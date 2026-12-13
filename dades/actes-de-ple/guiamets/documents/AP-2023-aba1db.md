@@ -92,7 +92,6 @@ Per tant,
 **PRIMER.-** Aprovar inicialment el pressupost general per a l’exercici de 2024 d’acord amb l’ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jordi Maria Olivé Avila - DNI ** (SIG) el dia 19/12/2023 a les 10:05:06 i JORDI SOLDEVILA AMOROS - DNI ** (SIG) el dia 19/12/2023 a les 10:17:42
 ```
 
@@ -135,7 +134,6 @@ objectiu d’estabilitat pressupostària, la regla de la despesa i l’objectiu 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jordi Maria Olivé Avila - DNI ** (SIG) el dia 19/12/2023 a les 10:05:06 i JORDI SOLDEVILA AMOROS - DNI ** (SIG) el dia 19/12/2023 a les 10:17:42
 ```
 
@@ -168,7 +166,6 @@ En l'expedient d’acreditació, aprovació i publicitat de la massa salarial de
 1.- L’article primer, apartat vint-i-setè de la Llei 27/2013, de 27 de desembre, de racionalització i sostenibilitat de l’Administració local (LRSL), que modifica la Llei 7/1985, de 2 d’abril, de Bases de Règim Local (LBRL), introdueix un nou article 103.bis, sobre la massa salarial del personal 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jordi Maria Olivé Avila - DNI ** (SIG) el dia 19/12/2023 a les 10:05:06 i JORDI SOLDEVILA AMOROS - DNI ** (SIG) el dia 19/12/2023 a les 10:17:42
 ```
 
@@ -197,6 +194,5 @@ Secretari Interventor Alcalde President
 Jordi M. Olivé Àvila Jordi Soldevila Amoros 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jordi Maria Olivé Avila - DNI ** (SIG) el dia 19/12/2023 a les 10:05:06 i JORDI SOLDEVILA AMOROS - DNI ** (SIG) el dia 19/12/2023 a les 10:17:42
 ```

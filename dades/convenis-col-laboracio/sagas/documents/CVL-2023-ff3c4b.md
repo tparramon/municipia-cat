@@ -97,7 +97,6 @@ guarderia rural.
 <!-- pàgina 3 -->
 
 li ex,
-RIERA DE MERLÈS Ajuntament
 es Berguedà ae pera X de SAGÀS
 
 B) L' Ajuntament donarà el permís necessari per a l'execució de les actuacions
@@ -135,7 +134,6 @@ Guarderia Rural de l'Espai Natural Protegit de la Riera de Merlès per a l'any 2
 
 — es,
 
-RIERA DE MERLÈS Ajuntament
 Consell Comarcal dstoge ia A
 Berguedà ae diu de SAGÀS
 
@@ -179,7 +177,6 @@ requeriment de la comissió de seguiment i d'acord amb l'empresa contractada.
 
 <!-- pàgina 5 -->
 
-RIERA DE MERLÈS Ajuntament
 Consell Comarcal Ar danèmiomer
 es Berguedà ae pos X de SAGÀS
 
@@ -217,7 +214,6 @@ Jurisdicció Contenciosa-Administrativa.
 <!-- pàgina 6 -->
 
 li ia"
-RIERA DE MERLÈS Ajuntament
 es Berguedà ae pera X de SAGÀS
 
 de Cinquè. Vigència

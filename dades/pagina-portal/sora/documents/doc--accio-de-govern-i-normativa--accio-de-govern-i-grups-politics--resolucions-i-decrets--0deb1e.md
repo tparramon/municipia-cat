@@ -48,7 +48,6 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -121,7 +120,6 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -178,13 +176,11 @@ Fent ús de les atribucions que tinc atorgades com a Alcalde-President de la Cor
 
 1 Sense prejudici de la comprovació posterior per part de l’Administració del Cost real de l’Obra i realitzar la liquidació definitiva reclamant a l’interessat la resta computable de resta la liquidació provisional al resultat de la liquidació definitiva amb la base imposable, com hem esmentat, del cost real total. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 3
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/105_LLICÈNCIA D'OBRES EL ROCAL_20052025** 
 
@@ -237,13 +233,11 @@ S’informa als interessats que l’Ajuntament tractarà i guardarà les dades a
 
 **Drets-** Teniu dret a accedir, rectificar i suprimir les dades, així com qualssevol altres drets que els corresponguin **Informació Addicional** -Podeu consultar la informació addicional detallada sobre protecció de dades en la web municipal. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 4
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -283,7 +277,6 @@ Ho certifico i en dono fe, el Secretari-Interventor, Arnau Bonell i López
 Sora, a la data i hora que resten enregistrades a la diligència de signatura electrònica del document. 
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 5
 

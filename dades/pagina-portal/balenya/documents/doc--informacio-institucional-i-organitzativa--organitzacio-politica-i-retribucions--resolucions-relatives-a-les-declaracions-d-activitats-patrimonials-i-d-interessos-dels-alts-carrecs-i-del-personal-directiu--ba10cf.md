@@ -145,18 +145,13 @@ Retribució C. Si C NO
 Dieta/indemnització C SI C. NO
 pa Res a declarar en aquest epigraf
 
-Pàgina 2
 
 C. Pista, 2 - 08550 BALENYÀ (BARCEIONA) - TEL 93 889 83 85 - FAX 93 889 80 72 - Email: balenyatbalenya.cat
 
-Aquest document és una còpia eledrònica autèntica del document original en suport paper.
 
-AJUNTAMENT DE BALENYA
 
 <!-- pàgina 3 -->
 
-DOCUMENT ÒRGAN REFERÈNCIA
-I DECLARA SECRETARIA 1023-000001-2023
 
 SIGNATURES
 Ge ur de Verificació: 332h9C99-f023-4507-9744-4b6a 12206163 1. MUX, 08/08/2023 10:30
@@ -222,18 +217,13 @@ Parentiu:
 
 X Res a declarar en aquest epígraf
 
-Pàgina 3
 
 C. Pislo, 2 - 08550 BALENYÀ (BARCELONA) - TEL 93 889 83 85 - FAX 93 889 80 72 - Email: balenyaGbalenya.cat
 
-Aquest document és una còpia eledrònica autèntica del document original en suport paper.
 
-AJUNTAMENT DE BALENYA
 
 <!-- pàgina 4 -->
 
-DOCUMENT ÒRGAN REFERÈNCIA
-I DECLARA SECRETARIA 1023-000001-2023
 
 SIGNATURES
 Ge ur de Verificació: 332h9C99-f023-4507-9744-4b6a 12206163 1. MUX, 08/08/2023 10:30
@@ -271,11 +261,8 @@ igualment s'informa a les persones tilulars de les dades que podran exercir els 
 , cancel-lació i oposició en els termes i amb les condicions establertes a la llei, dirigint un escrit adreçat a
 l'Ajuntament de Balenyà amb indicació expressa de les actuacions a realitzar.
 
-Pàgina 4
 
 C. Pista, 2 - 08550 BALENYÀ (BARCEIONAJ - TEL. 93 889 83 85 - FAX 93 889 80 72 Email: balenyatbalenya.cat
 
-Aquest document és una còpia eledrònica autèntica del document original en suport paper.
 
-AJUNTAMENT DE BALENYA
 

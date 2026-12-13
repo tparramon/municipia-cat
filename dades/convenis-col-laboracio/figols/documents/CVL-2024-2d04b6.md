@@ -69,11 +69,9 @@ C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvmv.bergueda.cat
 
 <!-- pàgina 2 -->
 
-eEy
 
 —
 
-Consell Comarcal El Berguedà
 Berguedà terra de futurs
 
 CLÀUSULES:
@@ -122,15 +120,12 @@ EMAS
 GESTIÓ AMBIENTAL — (RE EN E
 VERIFICADA
 
-C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvmv.bergueda.cat
 
 <!-- pàgina 3 -->
 
-eEy
 
 —
 
-Consell Comarcal El Berguedà
 Berguedà terra de futurs
 
 QUARTA.- Proposta de persones seleccionades
@@ -177,15 +172,12 @@ Les decisions i els acords de la comissió han de tenir la conformitat de les du
 La comissió o, en el seu defecte, la persona responsable del mecanisme de seguiment,
 vigilància i control, es consideraran el mecanisme de seguiment, vigilància i control de
 
-C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvmv.bergueda.cat
 
 <!-- pàgina 4 -->
 
-eEy
 
 es
 
-Consell Comarcal El Berguedà
 Berguedà terra de futurs
 
 l'execució del conveni als efectes de la Llei 40/2015, d'1 d'octubre, de règim jurídic del sector
@@ -232,7 +224,6 @@ NOVENA.- Jurisdicció competent.
 Les parts es comprometen a resoldre de forma amistosa en un primer moment a través de la
 comissió o, en el seu defecte, de la persona responsable del mecanisme de seguiment, vigilància
 
-C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvmv.bergueda.cat
 
 <!-- pàgina 5 -->
 

@@ -68,8 +68,6 @@ Pàgina 1 de 11
 
 sl AJUNTAMENT
 
-DE
-TIURANA Núm. Expedient: 11/2017-CONTR
 
 Vist que en data 07 de juny de 2017, es va emetre Informe de Secretaria sobre la legislació
 aplicable i el procediment a seguir.
@@ -122,7 +120,6 @@ l'adjudicatari està al corrent de la Seguretat Social i de l'Agència Tributàr
 l convenint ambdues parts, en qualitat d'adjudicador i adjudicatari, el present
 contracte, ho formalitzen en aquest document administratiu, conformement a les seguents:
 
-AJUNTAMENT DE TIURANA
 Plaça de l'Alzinera, 1/ 25791 Tiurana J Tel. 973056046/ mòbil 682302033
 
 vvvvyv.tiurana.cat l ajuntamentOtiurana.cat Í turisme Etiurana.cat Pàgina 2 de 11
@@ -131,8 +128,6 @@ vvvvyv.tiurana.cat l ajuntamentOtiurana.cat Í turisme Etiurana.cat Pàgina 2 de
 
 sl AJUNTAMENT
 
-DE
-TIURANA Núm. Expedient: 11/2017-CONTR
 
 CLÀUSULES
 
@@ -179,7 +174,6 @@ ET AUNTAMENT
 —
 —m—— emet
 
-AJUNTAMENT DE TIURANA
 Plaça de l'Alzinera, 1/ 25791 Tiurana / Tel. 973056046/ mòbil 682302033
 
 vvvvyv.tiurana.cat l'ajuntamentetiurana.cat l turisme Otiurana.cat Pàgina 3 de 11
@@ -188,8 +182,6 @@ vvvvyv.tiurana.cat l'ajuntamentetiurana.cat l turisme Otiurana.cat Pàgina 3 de 
 
 sr AJUNTAMENT
 
-DE
-TIURANA Núm. Expedient: 11/2017-CONTR
 
 ANNEXI
 
@@ -244,7 +236,6 @@ La durada de l'explotació serà de l'10 de juny de 2017 al 09 de juny de 2018.
 
 Per la prestació del servei s'estableixen els horaris mínims seguents:
 
-AJUNTAMENT DE TIURANA
 Plaça de l'Alzinera, 1J 25791 Tiurana J Tel. 973056046/ mòbil 682302033
 
 vvvvyy.tiurana.cat l ajuntamentetiurana.cat I turisme Otiurana.cat Pàgina 4 de 11
@@ -257,8 +248,6 @@ i
 
 sl AJUNTAMENT
 
-DE
-TIURANA Núm. Expedient: 11/2017-CONTR
 
 En tot cas, s'estableixen els seguents imports màxims als consumibles qualificats com a
 ESSENCIALS Il OBLIGATORIS per al servei:
@@ -306,7 +295,6 @@ necessàries per tal d'assegurar la correcta prestació del servei.
 degudament visat per l'autoritat municipal, en què els usuaris poden fer constar les que
 considerin pertinents.
 
-AJUNTAMENT DE TIURANA
 Plaça de l'Alzinera, 1/ 25791 Tiurana J Tel. 973056046/J mòbil 682302033
 
 vyvyv.tiurana.cat l ajuntamentetiurana.cat I turismeOtiurana.cat Pàgina 6 de 11
@@ -317,8 +305,6 @@ Al HH do
 
 des AJUNTAMENT
 
-DE
-TIURANA Núm. Expedient: 11/2017-CONTR
 
 HORARI D'ESTIU (de l'1 de maig al 30 de setembre, ambdós inclosos):
 
@@ -368,7 +354,6 @@ de l'execució, tenint en compte la llista del preus de venda al públic.
 El contractista haurà d'assumir les despeses derivades dels subministraments necessaris per al
 desenvolupament del servei, a requeriment previ de l'Ajuntament.
 
-AJUNTAMENT DE TIURANA
 Plaça de l'Alzinera, 1/ 25791 Tiurana J Tel. 973056046/J mòbil 682302033
 
 myv.tiurana.cat l ajuntamentetiurana.cat I turisme Otiurana.cat Pàgina 5 de 11
@@ -377,8 +362,6 @@ myv.tiurana.cat l ajuntamentetiurana.cat I turisme Otiurana.cat Pàgina 5 de 11
 
 dE AJUNTAMENT
 
-DE
-TIURANA Núm. Expedient: 11/2017-CONTR
 
 4.3- El contractista estarà obligat a facilitar a l'Ajuntament un sistema àgil i fidedigne
 d'informació sobre la prestació del servei, així com els comptes d'ingressos i despeses i els
@@ -429,7 +412,6 @@ h) Cal que es mantingui el local i totes les instalacions destinades a l'explota
 condicions adequades de sanitat i higiene, tant de la planta de baix com de la superior,
 incloent la terrasa i la terrasa-mirador.
 
-AJUNTAMENT DE TIURANA
 Plaça de l'Alzinera, 1/ 25791 Tiurana J Tel. 973056046/ mòbil 682302033
 
 vvivyv.tiurana.cat l ajuntamentOtiurana.cat I turisme Otiurana.cat Pàgina 7 de 11
@@ -441,8 +423,6 @@ i
 
 Sr AJUNTAMENT
 
-DE
-TIURANA Núm. Expedient: 11/2017-CONTR
 
 SETENA.- DRETS DEL CONTRACTISTA
 
@@ -513,7 +493,6 @@ A efectes contractuals, es considera falta sancionable qualsevol acció o omissi
 contractista que suposi malmetre les condicions establertes en aquest document.
 És competent per imposar les multes l'Alcalde, amb l'audiència prèvia de l'afectat.
 
-AJUNTAMENT DE TIURANA
 Plaça de l'Alzinera, 1/ 25791 Tiurana ( Tel. 973056046/ mòbil 682302033
 
 vyv.tiurana.cat l ajuntamentOtiurana.cat I turismeEtiurana.cat Pàgina 8 de 11
@@ -522,8 +501,6 @@ vyv.tiurana.cat l ajuntamentOtiurana.cat I turismeEtiurana.cat Pàgina 8 de 11
 
 des AJUNTAMENT
 
-DE
-TIURANA Núm. Expedient: 11/2017-CONTR
 
 d) No admetre els usuaris en el gaudiment del servei, quan aquells compleixin tots els
 requisits necessaris.
@@ -584,7 +561,6 @@ determinat o en altres d'anàlogues.
 c) Les actuacions de l'empresari que impedeixin o menyscabin les potestats de direcció i
 de control del servei públic que corresponguin a l'Ajuntament.
 
-AJUNTAMENT DE TIURANA
 Plaça de l'Alzinera, 1J 25791 Tiurana J Tel. 973056046/J mòbil 682302033
 
 vvvvyv.tiurana.cat l ajuntamentetiurana.cat I turismeltiurana.cat Pàgina 10 de 11
@@ -593,8 +569,6 @@ vvvvyv.tiurana.cat l ajuntamentetiurana.cat I turismeltiurana.cat Pàgina 10 de 
 
 si AJUNTAMENT
 
-DE
-TIURANA Núm. Expedient: 11/2017-CONTR
 
 "Les multes que es puguin imposar per les infraccions que es regulen en aquest títol no
 impedeixen, si la infracció ocasiona danys i perjudicis a l'Ajuntament, que aquest pugui
@@ -650,7 +624,6 @@ b) No prestar el servei de manera regular i continuada, llevat de causes de for�
 c) Cedir l'execució de les obres o l'explotació del servei a terceres persones, sense el
 consentiment o l'autorització de l'Ajuntament.
 
-AJUNTAMENT DE TIURANA
 Plaça de l'Alzinera, 1J 25791 Tiurana J Tel. 973056046/ mòbil 682302033
 
 vvvvvv.tiurana.cat l ajuntamentetiurana.cat I turisme Otiurana.cat Pàgina 9 de 11
@@ -658,8 +631,6 @@ vvvvvv.tiurana.cat l ajuntamentetiurana.cat I turisme Otiurana.cat Pàgina 9 de 
 <!-- pàgina 11 -->
 
 ss AJUNTAMENT
-DE
-TIURANA Núm. Expedient: 11/2017-CONTR
 
 L'extinció del contracte requereix el tràmit previ d'audiència del contractista. La notificació
 que a aquest efecte se li tramet ha de fixar les deficiències concretes advertides i ha de
@@ -710,7 +681,6 @@ ll
 1
 LE Ú
 
-AJUNTAMENT DE TIURANA
 Plaça de l'Alzinera, 1/ 25791 Tiurana / Tel. 973056046/ mòbil 682302033
 
 vvyvyv.tiurana.cat l ajuntamentOtiurana.cat Í turismeOtiurana.cat Pàgina 11 de 11

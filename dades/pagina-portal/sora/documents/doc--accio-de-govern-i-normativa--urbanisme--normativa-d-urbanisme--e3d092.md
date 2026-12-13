@@ -96,7 +96,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 |2.12. Quadre de les característiques dels elements del catàleg ............................... 63|
 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós
 
 <!-- pàgina 6 -->
 
@@ -136,7 +135,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 |**4. PLÀNOLS ....................................................................................................................... 93**|
 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós
 
 <!-- pàgina 7 -->
 
@@ -158,7 +156,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 |Fig. 13 Línies i horaris de les línies de Sagalés que arriben al municipi. .............................. 36|
 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós
 
 <!-- pàgina 8 -->
 
@@ -190,7 +187,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 |TRNNSS|Text refós de les Normes subsidiàries de planejament de Sora|
 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós
 
 <!-- pàgina 9 -->
 
@@ -199,7 +195,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 
 # **1. MEMÒRIA INFORMATIVA** 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **5**
 
@@ -230,7 +225,6 @@ L'objecte del present document és l'elaboració de l'instrument de planejament 
 
 La promoció del PEM és a iniciativa de l’Ajuntament de Sora. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **7**
 
@@ -330,7 +324,6 @@ En data 16 de setembre de 2008, el Govern de Catalunya va aprovar definitivament
 
 L’àmbit d’aquest pla territorial correspon a les comarques de l’Anoia, el Bages, el Berguedà, Osona i el Solsonès. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **9**
 
@@ -346,7 +339,6 @@ _Fig. 1 Plànol O.8.Espais oberts, estratègies d’assentaments i actuacions d�
 
 El sistema d’espais oberts el forma tot aquell sòl que, d’acord amb el planejament urbanístic vigent, té règim de sòl no urbanitzable. A aquest sistema d’espais oberts es diferencien tres tipus bàsics de sòl, segons el grau de protecció que el Pla els atorga: 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **10**
 
@@ -398,7 +390,6 @@ El **sòl de protecció territorial** comprèn el sòl no urbanitzable que no es
 
 - Preservació de corredors d’infraestructures 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **11**
 
@@ -424,7 +415,6 @@ Per últim, pel que fa al **sòl de protecció preventiva** comprèn el sòl no 
 
 Els elements proposats de catalogar inclosos en aquest sòl són: 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **12**
 
@@ -470,7 +460,6 @@ Posteriorment, es va aprovar definitivament per la Comissió Territorial d’Urb
 
 La CTUCC va aprovar definitivament en sessió de 18 de desembre de 2020 la Modificació puntual de les NNSS de planejament per l’ajustament de límits entre les qualificacions de sòl 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **13**
 
@@ -503,7 +492,6 @@ S’haurà de conservar en la seva integritat l’actual xarxa de camins rurals.
 
 Per obrir nous camins, vies rurals o pistes forestals que no estiguin previstos en aquestes Normes subsidiàries de planejament caldrà obtenir, prèviament a la llicència municipal corresponent, l’informe favorable del Departament d’Agricultura, Ramaderia i Pesca i del Departament de Medi Ambient. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **14**
 
@@ -554,7 +542,6 @@ En els edificis i construccions tradicionals existents o ampliacions, l’articl
 
 Les obres d’ampliació de les construccions abans referenciades es limiten a 10% de la superfície existent, admetent-se un mínim de 100 m<sup>2</sup> i respectant les característiques de l’edifici que s’amplia. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **15**
 
@@ -614,7 +601,6 @@ S'entén com a zona forestal:
 
 c) Els erms que, per llurs característiques, siguin adequats per a l'aforestació o la reforestació. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **16**
 
@@ -662,7 +648,6 @@ Els elements proposats de catalogar inclosos en aquest sòl són:
 |c38|El Coll|c64|El Portell Estret|
 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **17**
 
@@ -711,7 +696,6 @@ Can Mateu, Can Jan, Granja Corbatera, Ca l'Amadeu, Cal-Bernadí, Can Sangles, L�
 
 En data 18 de desembre de 1985 es va aprovar definitivament pel Conseller de Política Territorial i Obres Públiques de la Generalitat de Catalunya el Pla especial d’ordenació del Parc Comarcal del Castell de Montesquiu. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **18**
 
@@ -743,7 +727,6 @@ De forma conseqüent amb les circumstàncies suara esmentades, els objectius gen
 
 - ORDENACIÓ I RACIONALITZACIÓ  DELS SISTEMES D’EXPLOTACIÓ AGRÍCOLA. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **19**
 
@@ -773,7 +756,6 @@ Dins de l’àmbit dels sòls del PEPCCM inclosos a Sora, no es troba cap edific
 
 _Fig. 4 Vista des del sud del municipi de Sora. Font: Google Maps_ 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **20**
 
@@ -797,7 +779,6 @@ Actualment la població de nacionalitat estrangera representa el 3,4% de la pobl
 
 La població més nombrosa és la franja d’edat dels 16 als 64 anys (131 habitants), amb un cert equilibri entre les franges  dels o als 15 anys (35 habitants) i els majors de 65 anys (39 habitants). La relació per sexes és lleugerament superior per homes (115) què per dones (90). 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **21**
 
@@ -823,7 +804,6 @@ _Fig. 7 Sectors econòmics de caràcter agrícola. Any 2009. Font: Institut d’
 
 > **2** Font: Gran Enciclopèdia Catalana. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **22**
 
@@ -847,7 +827,6 @@ _Fig. 9. Sectors econòmics de caràcter agrícola. Any 2009. Font: Institut d�
 
 Pel que fa a la indústria, el 1989 es va aprovar el projecte d’urbanització del pla parcial industrial del terme de Sora, segons el qual es començà a construir el polígon industrial de la Teuleria. Aquest polígon és situat prop del veïnat del Serradet, al costat de la carretera de Sant Quirze de Besora a Borredà, i s’hi han instal·lat empreses de sectors diversos. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **23**
 
@@ -878,7 +857,6 @@ Van ser edificacions creades a la vora d'un marge on hi havia una planta baixa e
 
 Les primeres construccions eren formades per senzilles cases de camp on vivia una sola família. Són dites **masia horitzontal** . 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **24**
 
@@ -917,7 +895,6 @@ El municipi de Sora està caracteritzat per un relleu accidentat, amb vessants a
 
 La riera de Sora i la Riera de Cussó i els seus afluents, drenen les aigües del municipi en direcció nord, nord-oest per la riera de Sora i en direcció sud-oest, oest, per anar a buscar, posteriorment, el riu Ter. Aquests cursos determinen la geomorfologia del municipi. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **25**
 
@@ -954,7 +931,6 @@ La localització del municipi de Sora en la serralada Prepirinenca, al nord de l
 
 D’entre les espècies presents a la zona se’n destacaria: 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **26**
 
@@ -997,7 +973,6 @@ Finalment cap edificació del catàleg es troba totalment en un HIC prioritari, 
 
 A continuació es detallen els elements proposats de catalogar i els hàbitats d’interès comunitari afectats: 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **27**
 
@@ -1044,7 +1019,6 @@ Igual que a l’apartat anterior, el present apartat resta àmpliament desenvolu
 
 Segons la configuració abrupta del relleu del municipi, és d'esperar inestabilitats gravitatòries puntuals en aquells punts amb pendents i escassa vegetació, o bé en aquelles zones a on el sòl està menys consolidat. Es poden detectar algunes zones amb risc gravitatori potencial amb caiguda de roques a les zones més muntanyoses del sud i entorn dels cursos d'aigua subsidiaris de la riera de Sora. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **28**
 
@@ -1110,7 +1084,6 @@ Per altra banda els estudis realitzats per la Diputació de Barcelona i en concr
 
 Dels elements que es proposa catalogar, 12 se situen en zones amb possibilitats que hi hagi petits esllavissaments, d’aquests poc més de la meitat (8 elements) es proposen incloure’ls en el catàleg. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **29**
 
@@ -1167,7 +1140,6 @@ Pel que fa a la caiguda de roques (CR), un total de 5 edificis es localitzen en 
 
 On CG. Caiguda de Roques / PE. Petits esllavisaments On: Erosionabilitat Potencial : Alta, mitja o baixa 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **30**
 
@@ -1198,7 +1170,6 @@ Cap de les edificacions que es proposen catalogar està dins la d'afectació pel
 
 Quant a la Zona de policia, aquesta es delimita a 100 m a cada banda del Domini públic hidràulic (DPH). A Sora, no es té zonificat tot el DPH, per la qual cosa no es pot determinar amb exactitud la Zona de policia, així doncs, aquesta s’ha considerat la delimitada a 100 m de 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **31**
 
@@ -1246,7 +1217,6 @@ Cap carretera del municipi de Sora s'associa a un perill del transport de mercad
 
 - <u>Risc químic en els conductes de matèries perilloses:</u> No existeixen conductes de matèries perilloses (Oleoductes, Etilenoduct, gasoducte) en el municipi de Sora industrials. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **32**
 
@@ -1280,7 +1250,6 @@ _Font: Decret 176/2009, de 10 de novembre, pel qual s’aprova el Reglament de l
 
 Les edificacions de Can Barral (c41) i el Casal (c42), es localitzen al límit del SNU (zona acústica A3) i el sòl urbà industrial (Zona acústica B3). 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **33**
 
@@ -1323,7 +1292,6 @@ A nivell de recorreguts a peu, només a la banda sud del terme municipal trobem 
 
 El municipi té realitzat el Catàleg de camins municipals de Sora, d’octubre de 2014. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **34**
 
@@ -1350,7 +1318,6 @@ Assegurar la correcta conservació dels camins ramaders, així com d'altres elem
 
 No hi consta cap camí ramader classificat dins del terme municipal de Sora. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **35**
 
@@ -1370,7 +1337,6 @@ A nivell de transport públic, Sora disposa d’un servei d’autobusos operats 
 
 _Fig. 13 Línies i horaris de les línies de Sagalés que arriben al municipi. Font: Sagalés_ 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **36**
 
@@ -1415,7 +1381,6 @@ A més del marc legal exposat, s’ha tingut en compte la guia per a la redacci�
 
 Es recull en el següent quadre els elements inventariats al Document d’avanç del PEM: 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **37**
 
@@ -1478,7 +1443,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 |i-51<br>i-52|EL SOLERÀS<br>CAN POLA|DS EL SOLERAS<br>DS CAN POLA|08272A003000760000BA<br>08272A003000400000BZ|432008<br>433792|4661230<br>4661214|
 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **38**
 
@@ -1542,7 +1506,6 @@ Els elements que es cataloguen dins del present PEM, reben una nova codificació
 |i-11|c06|EL PRAT DE LES CODINES|i-54|c45|CASARAMONA|
 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **39**
 
@@ -1589,7 +1552,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 
 - **(*)** L’element amb codi d’inventari i-19 (El Querol), a l’aprovació definitiva del PEM va rebre el codi c13 com a element catalogat, però queda exclòs del present Catàleg per acord d’aprovació definitiva de la CTUCC, de data 15 de desembre de 2021. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **40**
 
@@ -1600,7 +1562,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 
 # **2. MEMÒRIA JUSTIFICATIVA** 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **41**
 
@@ -2519,7 +2480,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 |**c46**<br>LA BAUMA|324<br>157|5.914 Clau C (Agrícola)|Habitatge||Deficient|Ruïna|Risc d'incendi baix|<br>Risc geològic gravitacional (peti<br>esllavissaments)|ts<br>Unitat de paisat<br>Alt Ter|ge<br>Sòl de protecció<br>preventiva||X|X|X<br>X|X|X<br>X|
 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **65**
 
@@ -2551,7 +2511,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 |**c64**<br>EL PORTELL ESTRET|654|110|183.127-7.012Clau F (Forestal)|Habitatge||Bo|Bo|Risc d'incendi moderat|Risc geològic (pendent >20%)|Unitat de paisatge<br>El Lluçanès|Sòl de protecció<br>especial|Inventari del Patrimoni<br>Arquitectònic de Catalunya|X<br>X||X|X<br>X||X|X|
 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **66**
 
@@ -2562,7 +2521,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 
 # **3. NORMATIVA** 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **67**
 
@@ -2605,7 +2563,6 @@ L’àmbit d’aquest Pla especial comprèn tot el sòl no urbanitzable del term
 
    - Pla especial d’ordenació del Parc Comarcal del Castell de Montesquiu, aprovat definitivament el 18 de desembre de 1985. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **69**
 
@@ -2642,7 +2599,6 @@ Els objectius concrets són:
 
 - c) La conservació i recuperació del patrimoni construït del sòl no urbanitzable anterior al primer planejament urbanístic general, per raons arquitectòniques o històriques, mitjançant la regulació de les condicions d’edificació i la dotació de noves activitats compatibles amb el medi que les envolta. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **70**
 
@@ -2697,7 +2653,6 @@ El present Pla especial està integrat pels documents següents:
 
 3. D’acord amb els criteris de catalogació descrits a la memòria d’aquest document, es podrà revisar i actualitzar aquest pla especial amb l’objectiu d’incloure nous elements que hagin 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **71**
 
@@ -2744,7 +2699,6 @@ En el cas que no es resolgués la contradicció o imprecisió per cap de les vie
 
    - g) Plànols de l’estat actual i dels canvis a introduir a escales adequades. Aixecament planimètric complet de l’edificació en plantes, alçats i seccions, tant generals com de 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **72**
 
@@ -2779,7 +2733,6 @@ detall de les diferents parts que els componguin, així com detalls constructius
 
    - a) En els sòls no urbanitzables s'haurà de complir amb els 25 metres que estableix l'article 40 de Decret Legislatiu 2/2009 d'agost, pel qual s'aprova el Text refós de la Llei de carreteres. En aquest sentit, en la zona compresa entre la línia d’edificació i la carretera 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **73**
 
@@ -2820,7 +2773,6 @@ Les definicions i condicions de regulació dels elements inclosos en el present 
 
    - a) Masia 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **74**
 
@@ -2865,7 +2817,6 @@ Són els volums annexos o aïllats que no tenen valors per ser catalogats. En ge
 
 c) Els coberts auxiliars oberts s’han deixat en blanc en les fitxes dels diferents elements. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **75**
 
@@ -2912,7 +2863,6 @@ Comprèn les activitats vinculades a l’emmagatzematge, la conservació, la man
 
 Es comprenen en aquest ús els equipaments les activitats d’interès públic, social o comunitari destinats a oferir un servei al municipi de tipus religiós, docent, esportiu, 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **76**
 
@@ -2949,7 +2899,6 @@ cultural, sanitari o assistencial. S’entén per servei comunitari el servei so
 
 - 5è. Els volums que admetin l’ús d’habitatge també admetran l’ús d’habitatge turístic, d’acord amb l’establert per la legislació sectorial en la matèria, però només s’admetrà un habitatge per volum complementari que reuneixi els requisits anteriors. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **77**
 
@@ -2988,7 +2937,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 
    - 4t. En aquests establiments es poden realitzar activitats complementàries amb música ambiental, de ball i altres actuacions en directe, sempre que el local reuneixi les condicions de seguretat i d’insonorització i estigui degudament autoritzat. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **78**
 
@@ -3029,7 +2977,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 
    - 2n. Els equipaments poden ser públics o privats. La implantació d’un equipament no atorgarà al propietari el dret a reclamar-ne l’expropiació. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **79**
 
@@ -3068,7 +3015,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 
       - 1r.  Caldrà conservar específicament aquells aspectes i elements de l’edifici que li confereixen un valor afegit d’acord amb la documentació específica prevista per a cada fitxa normativa. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **80**
 
@@ -3099,7 +3045,6 @@ En aquest article es recull els diferents tipus d’intervenció de caràcter ge
 
    - 1r. Es considera prioritari preservar i respectar el volum principal edificat i possibilitar la seva rehabilitació, així com la de les seves construccions complementàries tradicionals, com ara graners, pallisses, corrals, tanques... 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **81**
 
@@ -3140,7 +3085,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 
       - La forma i els acabats dels tancaments existents. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **82**
 
@@ -3179,7 +3123,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 
    - 2n. Per tot allò que es pugui fer de nou, recuperar o rehabilitar, s’utilitzaran prioritàriament sistemes passius d’estalvi energètic com l’orientació, la ventilació natural i les proteccions solars o l’acumulació en massa, la inèrcia tèrmica, entre d’altres. Es 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **83**
 
@@ -3208,7 +3151,6 @@ De manera general, no es permetrà la divisió horitzontal, per tal de preservar
 
 - b) Sempre que no s’alterin les característiques originals de l’edificació, el que inclou tant la seva estructura, la configuració dels volums existents, així com aquells elements singulars que existeixin a l’exterior de l’edifici. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **84**
 
@@ -3243,7 +3185,6 @@ En aquells casos en què les edificacions incloses al catàleg ja continguin en 
 
 3. Malgrat tot, existeixen elements que per la seva tipologia i l’ús que es desenvolupa requereix alguna ampliació localitzada. Excepcionalment, quan no sigui possible recuperar, adequar o transformar volums complementaris existents o quan la superfície d’aquests sigui insuficient, es podrà admetre l’ampliació sempre que es justifiqui la seva necessitat per raons d’accessibilitat, habitabilitat, per permetre el desenvolupament de 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **85**
 
@@ -3281,7 +3222,6 @@ l’activitat o ús col·lectiu o pel programa familiar de l’habitatge o per u
 
 - i) No es permetrà l’ampliació en les edificacions que prèviament se’ls hagi autoritzat la divisió horitzontal. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **86**
 
@@ -3318,7 +3258,6 @@ En els casos en els que s’identifiquin, caldrà valorar la necessitat de fer u
 
 Cal ordenar l’espai lliure de l’element catalogat i de les seves funcions reduint al màxim el grau d’urbanització del conjunt. Protegir els elements singulars identificats (patis, eres...). Condicionar l’accés als punts d’interès històric general o local. Evitar perjudicar les funcions productives. Garantir la continuïtat de les funcions ecològiques. Facilitar l’accés i condicionar les àrees de visita o d’estada. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **87**
 
@@ -3355,7 +3294,6 @@ Les intervencions en els elements catalogats hauran d’evitar l’afectació a 
 
    - 3r. De manera prèvia a la realització d’una actuació o canvi d’ús a una edificació situada en un àmbit amb un pendent del 20% o superior, serà necessari realitzar un estudi de detall del perill de despreniments i esllavissades. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **88**
 
@@ -3390,7 +3328,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 
 1. Amb caràcter general, i prèviament a qualsevol intervenció, caldrà garantir els serveis necessaris per a desenvolupar l’activitat en condicions adequades a l’ús i a l’entorn rural en què s’emplaça: subministra d’aigua, depuració d’aigües residuals i subministrament 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **89**
 
@@ -3429,7 +3366,6 @@ energètic. L’autorització d’algun canvi d’ús pot estar condicionada a d
 
       - 2n. Els elements catalogats hauran de regularitzar l’estat administratiu de l’aprofitament d’aigües pel qual s’abasteixen, en cas de no disposar de la corresponent inscripció, en el tràmit del corresponent projecte de reforma, rehabilitació, reconstrucció, ampliació o canvi d’ús, sol·licitant la corresponent 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **90**
 
@@ -3464,7 +3400,6 @@ autorització d’aprofitament d’aigües subterrànies o bé la concessió d�
 
 3. No obstant el que estableix l’apartat anterior, els terrenys compresos en una finca classificats com a sòl no urbanitzable es poden dividir tot i que un dels lots resultants no assoleixi la superfície mínima exigida, sempre que aquest lot estigui vinculat funcionalment a alguna actuació autoritzada entre les previstes a : 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **91**
 
@@ -3487,7 +3422,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 
 4. No s’admetran segregacions de finques en sòl no urbanitzable que donin lloc a finques independents sense accés directe a la xarxa viària rural. 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **92**
 
@@ -3498,7 +3432,6 @@ Pla especial de catàleg de masies, cases rurals i altres construccions en sòl 
 
 # **4. PLÀNOLS** 
 
-Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable de Sora. Text refós 
 
 **93**
 

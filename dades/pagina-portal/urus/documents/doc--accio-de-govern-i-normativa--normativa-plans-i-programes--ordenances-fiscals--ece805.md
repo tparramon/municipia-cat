@@ -49,9 +49,7 @@ d’ **URÚS**
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 ### **Article 1. Fonament i naturalesa.** 
 
@@ -87,9 +85,7 @@ Estaran exempts els serveis que es realitzin arran de:
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 ### **Article 6. Quota tributària.** 
 
@@ -133,9 +129,7 @@ En cas que titulars de drets funeraris atorgats ofereixin la reversió dels mate
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 - Reversions de drets funeraris sobre nínxols del cementiri nou..  700,00 € 
 

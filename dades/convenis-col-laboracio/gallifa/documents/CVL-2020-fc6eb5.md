@@ -75,10 +75,7 @@ cevocAccvoc.cat - http://vvvvyv.ccvoc.cat/
 
 <!-- pàgina 2 -->
 
-Document signat electrònicament. La seva autenticitat es pot verificar a https://seu.ccvoc.cat/seu/validació
 
-——r—É ens
-DEL VALLES OCCIDENTAL MF / Gallifa
 
 ll.- Que el Consell Comarcal del Vallès Occidental i tots els ajuntaments de la comarca,
 excepte Sabadell i Terrassa, van subscriure el 12 de març de 1998, un conveni de
@@ -131,15 +128,11 @@ disposicions d'aquesta llei són d'aplicació a totes les Comunitats autònomes,
 perjudici de les seves competències exclusives en matèria de règim local
 assumides en els seus estatuts d'autonomia, en el marc de la normativa bàsica
 
-Carretera N-150, Rm. 15 - 08227 - Terrassa : Tel. 93 727 35 34
-cevocAccvoc.cat - http://vvvvyv.ccvoc.cat/
 
 <!-- pàgina 3 -->
 
-Document signat electrònicament. La seva autenticitat es pot verificar a https://seu.ccvoc.cat/seu/validació
 
 ———— mei
-DEL VALLES OCCIDENTAL MF / Gallifa
 estatal i amb estricta subjecció als principis d'estabilitat pressupostària,
 
 sostenibilitat financera i racionalització de les estructures administratives.
@@ -194,15 +187,10 @@ Per això, s'establiran els termes i les condicions generals i específiques en 
 terme la col-laboració d'acord amb l'establert a l'article 49 de la Llei 40/2015, d'1 d'octubre,
 de Règim Jurídic del Sector Públic.
 
-Carretera N-150, Rm. 15 - 08227 - Terrassa : Tel. 93 727 35 34
-cevocAccvoc.cat - http://vvvvyv.ccvoc.cat/
 
 <!-- pàgina 4 -->
 
-Document signat electrònicament. La seva autenticitat es pot verificar a https://seu.ccvoc.cat/seu/validació
 
-——r—É ens
-DEL VALLES OCCIDENTAL MF / Gallifa
 
 SEGON.-. ACTUACIONS A REALITZAR PER CADA ADMINISTRACIÓ PÚBLICA
 INTERVINENT
@@ -256,15 +244,10 @@ Si es produeix alguna demora en aquests terminis el Consell Comarcal iniciarà l
 de compensació, de conformitat amb el que preveu la legislació vigent, quan l'Ajuntament
 sigui deutor del Consell Comarcal per l'objecte d'aquest conveni.
 
-Carretera N-150, Rm. 15 - 08227 - Terrassa : Tel. 93 727 35 34
-cevocAccvoc.cat - http://vvvvyv.ccvoc.cat/
 
 <!-- pàgina 5 -->
 
-Document signat electrònicament. La seva autenticitat es pot verificar a https://seu.ccvoc.cat/seu/validació
 
-——r—É ens
-DEL VALLES OCCIDENTAL MF / Gallifa
 
 QUART.- COMISSIÓ DE SEGUIMENT
 
@@ -319,15 +302,10 @@ f) La manca de finançament per part de la Generalitat que en garanteixi la viab
 
 g) La pèrdua de competència per qualsevol de les parts.
 
-Carretera N-150, Rm. 15 - 08227 - Terrassa : Tel. 93 727 35 34
-cevocAccvoc.cat - http://vvvvyv.ccvoc.cat/
 
 <!-- pàgina 6 -->
 
-Document signat electrònicament. La seva autenticitat es pot verificar a https://seu.ccvoc.cat/seu/validació
 
-——r—É ens
-DEL VALLES OCCIDENTAL MF / Gallifa
 
 SETÈ.- TERMINI DE VIGÈNCIA DEL CONVENI Il PRÒRROGA
 
@@ -378,12 +356,9 @@ contradiguin s'oposin, o resultin incompatibles amb el disposat a la LO 3/2018 i
 protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure
 circulació.
 
-Carretera N-150, Rm. 15 - 08227 - Terrassa : Tel. 93 727 35 34
-cevocAccvoc.cat - http://vvvvyv.ccvoc.cat/
 
 <!-- pàgina 7 -->
 
-Document signat electrònicament. La seva autenticitat es pot verificar a https://seu.ccvoc.cat/seu/validació
 
 Ajuntament de
 Gallifa

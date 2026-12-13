@@ -49,7 +49,6 @@ Codi per a validació: **GZWXZ-3WRQ0-1KW0V Pàgina 1 de 7**
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -83,7 +82,6 @@ ESTAT
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -118,7 +116,6 @@ ALTRES DADES
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -150,7 +147,6 @@ Codi per a validació: **GZWXZ-3WRQ0-1KW0V Pàgina 4 de 7**
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -183,7 +179,6 @@ Codi per a validació: **GZWXZ-3WRQ0-1KW0V Pàgina 5 de 7**
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -217,7 +212,6 @@ Codi per a validació: **GZWXZ-3WRQ0-1KW0V Pàgina 6 de 7**
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 

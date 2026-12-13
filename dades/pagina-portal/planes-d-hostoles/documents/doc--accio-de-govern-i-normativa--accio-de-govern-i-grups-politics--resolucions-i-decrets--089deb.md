@@ -46,7 +46,6 @@ L’article 52.1 del TRLRHL estableix que la concertació de les operacions de c
 
 <!-- pàgina 2 -->
 
-DOCUMENT ANONIMITZAT 
 
 **Ajuntament de les Planes d’Hostoles** Vall d’Hostoles gestió del pressupost en la forma prevista a l’article 10 de la La Garrotxa LCSP restaran excloses de l’aplicació de la Llei. 
 
@@ -74,7 +73,6 @@ Les Planes d’Hostoles (Girona), a la data de la signatura electrònica
 
 <!-- pàgina 3 -->
 
-DOCUMENT ANONIMITZAT
 
 Ajuntament de
 les Planes d'Hostoles
@@ -129,7 +127,6 @@ C/ Rvd. Ramon Costa,1 17172 Les Planes d'Hostoles Tel. 972 44 80 06 Fax 972 44 8
 
 <!-- pàgina 4 -->
 
-DOCUMENT ANONIMITZAT 
 
 **Ajuntament de** 
 
@@ -167,7 +164,6 @@ En aquest sentit, si la Sra. no retornés el salari referit (setembre) i sense p
 
 <!-- pàgina 5 -->
 
-DOCUMENT ANONIMITZAT
 
 Ajuntament de
 
@@ -202,7 +198,6 @@ C/ Rvd. Ramon Costa,1 17172 Les Planes d'Hostoles Tel. 972 44 80 06 Fax 972 44 8
 
 <!-- pàgina 6 -->
 
-DOCUMENT ANONIMITZAT 
 
 **Ajuntament de les Planes d’Hostoles** 
 
@@ -244,7 +239,6 @@ Signat i datat electrònicament
 
 <!-- pàgina 7 -->
 
-DOCUMENT ANONIMITZAT 
 
 ### **Ajuntament de** 
 
@@ -284,7 +278,6 @@ Signat i datat electrònicament
 
 <!-- pàgina 8 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -324,7 +317,6 @@ Signat: MARC PUIG BOSCH Alcalde
 
 <!-- pàgina 9 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -374,7 +366,6 @@ Tercer. Correspon a l’alcaldia adoptar les mesures de protecció de la legalit
 
 <!-- pàgina 10 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -398,7 +389,6 @@ Marc Puig i Bosch
 
 <!-- pàgina 11 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -438,7 +428,6 @@ La Garrotxa
 
 <!-- pàgina 12 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -456,7 +445,6 @@ Marc Puig i Bosch
 
 <!-- pàgina 13 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -490,7 +478,6 @@ Marc Puig i Bosch
 
 <!-- pàgina 14 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -526,7 +513,6 @@ La Garrotxa
 
 <!-- pàgina 15 -->
 
-DOCUMENT ANONIMITZAT
 
 uti
 Ajuntament de
@@ -590,7 +576,6 @@ C/ Rvd, Ramon Costa,1 17172 Les Planes d'Hostoles Tel. 972 44 80 06 Fax 972 44 8
 
 <!-- pàgina 16 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -618,7 +603,6 @@ a comptar des de l’endemà de la recepció de la notificació del present decr
 
 <!-- pàgina 17 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -658,7 +642,6 @@ Signat: MARC PUIG BOSCH Alcalde
 
 <!-- pàgina 18 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -692,7 +675,6 @@ Signat: MARC PUIG BOSCH Alcalde
 
 <!-- pàgina 19 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -740,7 +722,6 @@ per
 
 <!-- pàgina 20 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -786,7 +767,6 @@ Cinquè.- Donar compte d’aquest decret al Ple de la Corporació en la primera 
 
 <!-- pàgina 21 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -827,7 +807,6 @@ Degut a que, un cop atorgada la subvenció, no es podrà executar el Festival de
 
 <!-- pàgina 22 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 

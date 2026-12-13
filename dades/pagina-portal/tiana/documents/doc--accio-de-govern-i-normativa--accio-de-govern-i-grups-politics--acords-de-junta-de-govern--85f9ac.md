@@ -50,7 +50,6 @@ JGL150622
 
 <!-- pàgina 2 -->
 
-JGL150622 
 
 **<mark>EXTERIOR PERIMETRAL DE LA PISCINA MUNICIPAL. 10.- DESPESA ADQUISICIÓ OBSEQUI VOLUNTARIS ESCOLA ADULTS TIMO. 11.EXEMPCIÓ PAGAMENT UTILITZACIÓ ESPAIS MUNICIPALS.</mark>** 
 
@@ -79,7 +78,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 3 -->
 
-JGL150622 
 
 per aprofitament elèctric a la finca sita al Cr. Gosch, XX, segons projecte presentat i de conformitat amb l’informe emès per l’Arquitecte Municipal que diu el següent: 
 
@@ -123,7 +121,6 @@ _PRESSUPOST OBRA     5.651,00€_
 
 <!-- pàgina 4 -->
 
-JGL150622 
 
 _FIANÇA GESTIO RESIDUS                 €_ 
 
@@ -159,7 +156,6 @@ _2.- Planejament derivat aplicable:_
 
 <!-- pàgina 5 -->
 
-JGL150622 
 
 _La finca NO figura en la relació de bens protegits pel Pla Especial de Protecció i Catàleg del Patrimoni Arquitectònic i Ambiental de Tiana.( PEPCPAA) La finca NO pertany a un dels conjunts urbans identificats en el PEPCPAA tot i que no si estableix cap limitació._ 
 
@@ -197,7 +193,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 6 -->
 
-JGL150622 
 
 - 3.089,88 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). 
 
@@ -229,7 +224,6 @@ _ES PROPOSA CP4 INSTAL·LACIÓ SOLAR FOTOVOLTAICA (<10KW) PER APROFITAMENT ELÈC
 
 <!-- pàgina 7 -->
 
-JGL150622 
 
 _4.- Informe_ 
 
@@ -265,7 +259,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 8 -->
 
-JGL150622 
 
 **- Exp. 1662/22.-** S’acorda restar assabentats de la comunicació prèvia d’obres realitzada per l’empresa Portena Energy, S.L., en representació de MVP ,  per realitzar treballs consistents en la instal·lació solar fotovoltaica per aprofitament elèctric a la finca sita a l'Av. Onze de setembre, XX, segons projecte presentat i de conformitat amb l’informe emès per l’Arquitecte Municipal que diu el següent: 
 
@@ -301,7 +294,6 @@ _Aquest document no autoritza la ocupació de la via pública amb contenidors, s
 
 <!-- pàgina 9 -->
 
-JGL150622 
 
 _PRESSUPOST OBRA     8.800,00€ FIANÇA GESTIÓ RESIDUS    €_ 
 
@@ -333,7 +325,6 @@ _Classificació del sòl:     SÒL URBÀ_
 
 <!-- pàgina 10 -->
 
-JGL150622 
 
 _Qualificació del sòl:    CLAU 20A/B ZONA EDIFICACIÓ AÏLLADA_ 
 
@@ -375,7 +366,6 @@ _PER TAL DE OBTENIR LA REDUCCIÓ DEL IBI CALDRA PRESENTAR ELS CERTIFICATS DE POS
 
 <!-- pàgina 11 -->
 
-JGL150622 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 3.616,28 euros, s’aprova la següent liquidació: 
 
@@ -403,7 +393,6 @@ _La finca NO pertany a un dels conjunts urbans identificats en el PEPCPAA tot i 
 
 <!-- pàgina 12 -->
 
-JGL150622 
 
 _Ordenança de Paisatge Urbà ES COMPLEIX_ 
 
@@ -441,7 +430,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 13 -->
 
-JGL150622 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -475,7 +463,6 @@ _CONDICIONS DE LA LLICÈNCIA_
 
 <!-- pàgina 14 -->
 
-JGL150622 
 
 _1.- PREVI A L’INICI DE LES OBRES, SEMPRE I QUAN ES MUNTI UNA BASTIDA, CALDRÀ PRESENTAR VISAT L’ASSUMEIX DE DIRECCIÓ DEL MUNTATGE DE LA BASTIDA._ 
 
@@ -507,7 +494,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 15 -->
 
-JGL150622 
 
 # **<mark>Antecedents de fet</mark>** 
 
@@ -535,7 +521,6 @@ JGL150622
 
 <!-- pàgina 16 -->
 
-JGL150622 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte menor per  la realització del Castell de Focs de la Festa Major de Sant Cebrià 2022, a favor de PIROTECNIA TOMAS SL,, per un import 4.800 euros + 1.008 euros (21% IVA), de conformitat amb l’oferta presentada per registre en de data 31 de maig de 2022 amb registre E-RE- 1357.</mark> 
 
@@ -568,7 +553,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 17 -->
 
-JGL150622 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 4 de maig de 2021.</mark> 
 
@@ -592,7 +576,6 @@ JGL150622
 
 <!-- pàgina 18 -->
 
-JGL150622 
 
 Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regidora assistents amb esmenes pel que fa a l’import i a l’aplicació pressupostària. 
 
@@ -622,7 +605,6 @@ ADO 2.20210011799  Aportació municipal a compte IBI 2021.
 
 <!-- pàgina 19 -->
 
-JGL150622 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regidora assistents.</mark> 
 
@@ -682,7 +664,6 @@ JGL150622
 
 <!-- pàgina 21 -->
 
-JGL150622 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 2 de juny de 2022, obrant a l’expedient.</mark> 
 
@@ -708,7 +689,6 @@ JGL150622
 
 <!-- pàgina 22 -->
 
-JGL150622 
 
 <mark>Tercer. Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -742,7 +722,6 @@ JGL150622
 
 <!-- pàgina 23 -->
 
-JGL150622 
 
 <mark>no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. En conseqüència, la Junta de Govern Local</mark> 
 
@@ -770,7 +749,6 @@ Vist el que es disposa a  l’Ordenança Fiscal núm. 15 reguladora de la taxa p
 
 <!-- pàgina 24 -->
 
-JGL150622 
 
 instal·lacions esportives municipals: 
 
@@ -802,7 +780,6 @@ La Junta de Govern Local ACORDA:
 
 <!-- pàgina 25 -->
 
-JGL150622 
 
 - 20 de juny de 10h a 14:45h. 
 
@@ -856,7 +833,6 @@ JGL150622
 
 <!-- pàgina 26 -->
 
-JGL150622 
 
 - Camp de Futbol Municipal (de dilluns a divendres): 
 
@@ -896,7 +872,6 @@ JGL150622
 
 <!-- pàgina 27 -->
 
-JGL150622 
 
 <mark>I no havent més assumptes a tractar, s’aixeca la sessió essent les nou del matí i cinquanta-cinc minuts ,  i s’estén la present acta que jo, la Secretària , certifico.</mark> 
 

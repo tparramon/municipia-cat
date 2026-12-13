@@ -63,7 +63,6 @@ LLUIS CADENA ANDREU (27/09/2021 08:55), (06/10/2021 08:46)
 
 I
 
-Consell Comarcal El Berguedà
 Berguedà terra de futurs
 
 La disposició addicional 1 del Decret 160/1996, de 14 de maig, pel qual es regula el servei
@@ -114,7 +113,6 @@ C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvvv.bergueda.cat
 
 I
 
-Consell Comarcal El Berguedà
 Berguedà terra de futurs
 
 establerta al Decret 160/96, de 14 de maig, abans esmentat, que articuli
@@ -168,7 +166,6 @@ C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvvv.bergueda.cat VERiFICAgA
 
 I
 
-Consell Comarcal El Berguedà
 Berguedà terra de futurs
 
 En el supòsit que l'Ajuntament presti directament el servei escolar de menjador, el
@@ -211,8 +208,6 @@ l'adjudicació, una còpia legitimada de la pòlissa d'assegurança de Responsab
 subscrita i del rebut corresponent. Anualment haurà de lliurar al Consell Comarcal del
 Berguedà, còpia del rebut corresponent al pagament de la mateixa.
 
-H
-as Ra ( AENOR
 
 sestión
 
@@ -222,7 +217,6 @@ C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvvv.bergueda.cat
 
 I
 
-Consell Comarcal El Berguedà
 Berguedà terra de futurs
 
 En la pòlissa d'assegurança sol-licitada es preveurà la renúncia a possibles reclamacions
@@ -269,12 +263,8 @@ d'esbarjo complementaris.
 
 - Capacitat màxima de les instal-lacions referida al nombre de comensals.
 
-H
-as Ra ( AENOR
 
-EMAS
 
-C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvvv.bergueda.cat VERiFICAgA
 
 <!-- pàgina 6 -->
 
@@ -282,7 +272,6 @@ dj
 
 —
 
-Consell Comarcal El Berguedà
 Berguedà terra de futurs
 
 - — Previsió de torns de menjador quan sigui necessari pel nombre d'usuaris.
@@ -332,12 +321,8 @@ D) Facilitar les seguents dades i documentació en les dates indicades:
 1. Supervisió i control de la documentació administrativa que permet assegurar
 que el servei es presta amb garanties suficients:
 
-H
-as Ra ( AENOR
 
-EMAS
 
-C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvvv.bergueda.cat VERiFICAgA
 
 <!-- pàgina 7 -->
 
@@ -345,7 +330,6 @@ dj
 
 —
 
-Consell Comarcal El Berguedà
 Berguedà terra de futurs
 
 1.1. Pla de funcionament aprovat pel Consell Escolar (segons clàusula
@@ -396,12 +380,8 @@ menjador escolar ha d'elaborar un informe sobre el funcionament del servei, que
 ha de ser tramès al Consell Comarcal del Berguedà. Entre les dades a especificar
 cal contemplar, la mitjana d'usuaris reals, el nombre de torns i espais utilitzats,
 
-H
-as Ra ( AENOR
 
-EMAS
 
-C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvvv.bergueda.cat VERiFICAgA
 
 <!-- pàgina 8 -->
 
@@ -409,7 +389,6 @@ dj
 
 —
 
-Consell Comarcal El Berguedà
 Berguedà terra de futurs
 
 el número de monitors i si escau, de personal de cuina, detallar la forma de
@@ -460,12 +439,8 @@ educatius de titularitat del Departament d'Educació per al curs 2021-2022 i el 
 l'ajut individual de menjador escolar per a l'alumnat escolaritzat fora del seu municipi
 de residència en centres educatius privats concertats i municipals, d'acord amb la
 
-H
-as Ra ( AENOR
 
-EMAS
 
-C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvvv.bergueda.cat VERiFICAgA
 
 <!-- pàgina 9 -->
 
@@ -473,7 +448,6 @@ dj
 
 —
 
-Consell Comarcal El Berguedà
 Berguedà terra de futurs
 
 planificació feta al mapa escolar per al curs escolar 2021-2022. Aquesta resolució també
@@ -518,19 +492,14 @@ serà competent la jurisdicció contenciosa administrativa.
 I, en prova de conformitat i acceptació, les parts signen el present conveni, per triplicat
 exemplar, en el lloc i data que s'indiquen a l'encapçalament.
 
-H
-as Ra ( AENOR
 
-EMAS
 
-C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvvv.bergueda.cat VERiFICAgA
 
 <!-- pàgina 10 -->
 
 dj
 
 —
-Consell Comarcal El Berguedà
 Berguedà terra de futurs
 Sr. Josep Lara i Tristante Sr. Lluís Cadena Andreu
 President del Consell Comarcal Alcalde de l'Ajuntament de del

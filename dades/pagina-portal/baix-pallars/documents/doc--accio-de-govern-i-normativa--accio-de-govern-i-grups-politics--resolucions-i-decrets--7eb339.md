@@ -75,7 +75,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 — Alçada dels murs de pedra superiors a 90 cmts,
 
@@ -141,7 +140,6 @@ comunicació prèvia efectuada,
 2.- Si els actes a què fa referència l'apartat 1 estan en curs d'execució, l'òrgan competent
 n'ha d'ordenar la suspensió provisional, juntament amb l'acord d'incoació del procediment.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentebaixpallars.ddl.net
 
 Los datos persorales que nos ha proporcionado forman parte de nuestros ficheros utilizéndolos a efeclos de geslión operaliva.
@@ -149,7 +147,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 L'ordre de suspensió s'ha de comunicar a les persones afectades perquè la compleixin
 immediatament i perquè, en el termini de quinze dies, puguin formular les atlegacions i
@@ -213,7 +210,6 @@ nou.
 d'efectuar, quan sigui pertinent, el requeriment per a la seva legalització en el termes que
 estableix l'artície 116.1.c).
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentebaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestres ficheros ulilizàndolos a efectos de gestión operativa. i
@@ -221,7 +217,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 L'article 116 del mateix Decret determina que:
 
@@ -285,7 +280,6 @@ Tercer.- Requerir als interessats perquè en el termini de dos mesos a comptar d
 de la notificació, sol-liciti la preceptiva llicència urbanística dels tancats metàl-lics de
 la finca segons normativa, i aporti la seguent documentació:
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentebaixpallars.ddi,net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operative.
@@ -293,7 +287,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 — Certificat censal on consti que l'activitat agrícola — ramadera existeix i no
 s'ha donat de baixa des de la presentada anteriorment al 21-07-2010. De no

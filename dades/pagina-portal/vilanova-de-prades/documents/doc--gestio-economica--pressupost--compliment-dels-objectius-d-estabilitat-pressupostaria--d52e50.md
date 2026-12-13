@@ -51,7 +51,6 @@ ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat
 
 <!-- pàgina 2 -->
 
-Ajuntament de Vilanova de Prades 
 
 previstes, la sufi **c** iència dels crèdits per atendre el co **m** pliment de les obligacions exigi **b** les i les despeses de funcionament dels serveis i, en conseqüència, l'e **f** ectiva anivellació del pressupost. 
 
@@ -75,7 +74,6 @@ Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat 
 
 <!-- pàgina 3 -->
 
-Ajuntament de Vilanova de Prades 
 
    - Reial Decret **L** egislatiu 2/2004, de 5 de març, (TRLR **H** L) que aprova 
 
@@ -107,11 +105,9 @@ Al pressupost general, s’hi adjunten les bases d’execució, qu **e** contene
 
 S’ha creat al pressupo **s** t de despeses, al capítol 5, l’aplicació pressupostària 929/50000 relativa al F **o** ns de  Contingència,  amb  una  dotaci **ó** de  2.000 €, 
 
-Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat
 
 <!-- pàgina 4 -->
 
-Ajuntament de Vilanova de Prades 
 
 superior al 5 % de la despesa no financera, destinada a necessitats no discrecionals i no prev **i** stes. Les  condicions d’ús es regule **n** a les Bases d’Execució del Pressup **o** st, tenint en compte que no es dispo **s** arà d’aquesta partida fins que no sigui necessari. 
 
@@ -175,11 +171,9 @@ El càlcul del superàvit **o** dèficit financer s'obté de la diferència entr
 |**TOTAL**|**-637,28**|
 
 
-Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat
 
 <!-- pàgina 5 -->
 
-Ajuntament de Vilanova de Prades 
 
 # **3.2.3. Càlcul de la capacitat o necessitat de finançament** 
 
@@ -214,11 +208,9 @@ La despesa computabl **e** serà la no financera,  exclosos els interessos del d
 
 Corporacions Locals i + **/** - els ajustos que estableix la “3a versió de la Guia per la determinació de la **R** egla de la despesa de l’article 12 de la Llei 2/2012 Orgànica d’estabilitat **p** ressupostària i sostenibilitat financera per a les 
 
-Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat
 
 <!-- pàgina 6 -->
 
-Ajuntament de Vilanova de Prades 
 
 Corporacions Local **s** ”, de la IGAE, a la qual aplicarem la tax **a** de referència de creixement del PIB a mig termini de l’economia espanyola (2,1%) i, si s’escau, afegirem els increments normatius amb caràcter permanent (i anàlogament les dismin **u** cions 
 
@@ -267,7 +259,6 @@ www.vilanovadeprades.cat
 
 <!-- pàgina 7 -->
 
-Ajuntament de Vilanova de Prades 
 
 |(-)Transferènciasper fons<br>dels sistemes de finançament(4)|0,00|0,00|
 |---|---|---|
@@ -294,5 +285,4 @@ Firmado CPISR-1 C digitalmente por CPISR-1 C Joan Joan Anton Anton Font Monclús
 
 Joan Anton Font Monclús 
 
-Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat
 

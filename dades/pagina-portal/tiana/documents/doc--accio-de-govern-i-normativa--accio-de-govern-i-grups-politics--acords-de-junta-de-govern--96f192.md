@@ -100,7 +100,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Aprovar, a petició de la regidoria de drets socials, la liquidació corresponent a la prestació del servei de SAD del mes de FEBRER de 2026, concepte d'ingrés 31102 "Taxa prestació de serveis d’ajut a la llar", per un import de MIL SET CENTS VINT-INOU EUROS AMB QUINZE CÈNTIMS, (1.729,15 euros)  d'acord amb l’informe tècnic que consta a l’expedient (RD-1-26-359). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 3618/2025. AMPLIACIÓ DEL TERMINI D'INFORMACIÓ PÚBLICA DE LA MUTACIÓ DEL DOMINI PÚBLIC PER ALTERACIÓ SUBJECTIVA DE LA QUALIFICACIÓ JURÍDICA DE LA PARCEL·LA EAD, C. CALS FRARES, 29-33** 
 
@@ -116,7 +115,6 @@ Segon. Publicar el present acord al Butlletí Oficial de la Província de Barcel
 
 <!-- pàgina 4 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 1795/2026. PADRÓ CEMENTIRI 2026** 
 
@@ -126,7 +124,6 @@ Segon.- El termini de pagament en període voluntari restarà comprès entre el 
 
 Tercer.- Sotmetre-ho a informació pública i audiència dels interessats per un termini de vint dies naturals. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.EXPEDIENT 2106/2025. APROVACIÓ JUSTIFICACIÓ CONVENI DINAMITZADOR ACIST** 
 
@@ -138,7 +135,6 @@ La Junta de Govern Local acorda
 
 - Aprovar la justificació corresponen a la dinamització de l’Associació de Comerciants i Serveis Tianencs 2025 per un import de 7.500€ d’acord amb la factura presentada el 3 de març de 2026 i de conformitat amb l’informe tècnic del servei i d’intervenció. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **6.- EXPEDIENT 1314/2026. AUTORITZACIÓ ACTIVITAT VERMUT FLORAL 2026** 
 
@@ -178,7 +174,6 @@ El titular de la llicència municipal d’activitat recreativa de caràcter extr
 
 Segon - Donar trasllat de la resolució a l’entitat Descorxats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 1710/2026. SOL·LICITUD AMB ANUALITAT PAMUS 2026** 
 
@@ -188,7 +183,6 @@ Primer.- Sol·licitar a l’Àrea Metropolitana de Barcelona,  a l’emparament 
 
 Segon.- Trametre a l’Àrea Metropolitana de Barcelona les fitxes corresponents, documentació relativa a les despeses derivades dels contractes de neteja viària del municipi, neteja de dependències i manteniment d’espais verds i altra documentació relativa a les actuacions indicades. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.EXPEDIENT 2499/2025. APROVACIÓ AJUTS D'ESCOLARITZACIÓ I MENJADOR DE L’ESCOLA BRESSOL MUNICIPAL** 
 
@@ -196,7 +190,6 @@ Primer. Aprovar la relació d’ajuts F/2026/36 Escolarització i Menjador de l�
 
 Segon. Aprovar la disposició, obligació i el pagament dels ajuts amb càrrec a l’aplicació pressupostària 3200-48000 “Beques Àrea d’Educació” de l’exercici vigent. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 6
 
@@ -212,7 +205,6 @@ F/2026/38 MENJADOR TIZIANA per un import total de 2.262,25 euros, que comença p
 
 Segon. Aprovar la disposició, obligació i el pagament dels ajuts amb càrrec a l’aplicació pressupostària 3200-48000 “Beques Àrea d’Educació” de l’exercici vigent. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 1641/2026. DESPESA. SERVEIS PER LA COMUNICACIÓ INSTITUCIONAL AMB LA PRODUCCIÓ DE CONTINGUTS AUDIOVISUALS I SUPORT EN LA COMUNICACIÓ MUNICIPAL** 
 
@@ -224,7 +216,6 @@ Tercer. Designar l’alcalde responsable del contracte.
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-2234 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 7
 
@@ -234,7 +225,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar, a petició de la àrea d’informàtica, l'expedició d'un pagament a justificar a càrrec de l'aplicació pressupostària 9200-22002 "Material Informàtic de totes les dependències” per import de mil cinc-cents euros (1.500,00 euros) a favor de l’auxiliar d’informàtica, per afrontar compres de material informàtic, d'acord amb l'informe favorable d'Intervenció. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 1634/2026. DESPESA. CONTRACTACIÓ D'UN TALLERFORMACIÓ “LA PARAULA CONTRA LA VIOLÈNCIA DE GÈNERE” A L’ESCOLA D’ADULTS** 
 
@@ -246,7 +236,6 @@ Tercer. Designar Carme Lloret Alemany, tècnica d’educació, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD: 2026-2237. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **13.- EXPEDIENT 1407/2026. DESPESA. INSTAL·LACIÓ D’UNA LONA DE COBERTURA PER A LA PISCINA D’ESTIU MUNICIPAL** 
 
@@ -262,7 +251,6 @@ Tercer. Designar Agnès Colomer, tècnica d’esports, responsable del contracte
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-1905. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 1650/2026. DESPESA. ACTIVITAT ESPORTIVA DE CAIAC I BIG SUP PER A L'ALUMNAT DE PFI I PTT** 
 
@@ -274,7 +262,6 @@ Tercer. Designar Carme Lloret, tècnica d’educació, responsable del contracte
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-2236. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **15.- EXPEDIENT 1645/2026. DESPESA. FESTIVAL DE MÚSICA TUN TUN A LA SALA ALBÉNIZ** 
 
@@ -290,7 +277,6 @@ Tercer. Designar Sara Torruella i Martínez, dinamitzadora de joventut, responsa
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-2492. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 1666/2026. DESPESA. RELACIÓ DE FACTURES** 
 
@@ -302,7 +288,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2026-39 comprensiva de 12 fulls per un import de  175.748,26 euros en els termes que consten a l’informe d’intervenció (Exp. 1666/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **17.- EXPEDIENT 3831/2025. LLICÈNCIA URBANÍSTICA PER LA INSTAL·LACIÓ D’UNA CANALITZACIÓ SOTERRADA AL CARRER MARE DE DEU DE LA MERCÈ, XX** 
 
@@ -354,7 +339,6 @@ Exempt de taxes  de l’ICIO.
 
 Aval per a garantir la reposició del domini públic afectat: 800€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **18.- EXPEDIENT 2618/2025. MODIFICACIÓ DE LA LICÈNCIA URBANÍSTICA PEL CANVI DE DISPOSICIÓ DE LA CANALITZACIÓ AL PS. DE LA VILESA, XX** 
 
@@ -366,25 +350,21 @@ Restar assabentats de la comunicació realitzada per l'empresa LADUNA BLAVA, SL 
 
 data 10 de desembre de 2025 al Ps. de la Vilesa, XX, per al canvi de disposició de la canalització de conformitat amb l'informe emès per l'enginyer municipal i que consta a l’expedient. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **19.- EXPEDIENT 889/2026. DEVOLUCIÓ DE LA FIANÇA PER LA REPOSICIÓ D’ELEMENTS DE LA VIA PÚBLICA MALMESOS EN EL DECURS DE L'OBRA AL C. LLEIDA, XX** 
 
 Aprovar, de conformitat amb els informes favorables dels serveis tècnics i de tresoreria que consten a l'expedient, la devolució sol·licitada per A. V. R. del C. Lleida, XX, de la fiança constituïda el 16 d'abril de 2025 per un import de 600€, en concepte de garantia per la reposició d’elements de la via pública malmesos en el decurs de l'obra (Exp. obres 774/25). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **20.- EXPEDIENT 637/2026. DEVOLUCIÓ FIANÇA PER LA REPOSICIÓ D'ARBRAT PER LA TALA D'UN ARBRE AL C. CAN GUINART XX** 
 
 Aprovar, de conformitat amb els informes favorables emesos per l'enginyer de Forests, per la tècnica de medi ambient i per tresoreria que consten a l’expedient, la devolució sol·licitada per F. P. Ll. , amb DNI XXX6518XX, de la fiança constituïda en el seu dia, per un import de 2.820,11€, en concepte de garantia de reposició d'arbrat per la tala d'un arbre al C. Can Guinart XX (Exp. 3979/2025). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **21.- EXPEDIENT 1485/2026. DEVOLUCIÓ FIANÇA PER LA REPOSICIÓ D'ARBRAT PER LA TALA DE DOS ARBRES AL C. CAMÍ CAN BASORA, XX** 
 
 Aprovar, de conformitat amb els informes favorables emesos per l'enginyer de Forests, per la tècnica de medi ambient i per tresoreria que consten a l’expedient, la devolució sol·licitada per R. G. Á., amb DNI XXX0751XX, de la fiança constituïda en el seu dia, per un import de 389,52€, en concepte de garantia de reposició d'arbrat per la tala dos arbres al C. Camí Can Basora, XX (Exp. 2804/2025). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 13
 
@@ -394,7 +374,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Aprovar, de conformitat amb els informes favorables emesos per l'enginyer de Forests, per la tècnica de medi ambient i per tresoreria que consten a l’expedient, la devolució sol·licitada per S. T. S., amb DNI XXX8996XX, de la fiança constituïda en el seu dia, per un import de 4.467,12€, en concepte de garantia de reposició d'arbrat per la tala dos arbres a la Riera de Tiana, XX (Exp. 350/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **23.EXPEDIENT 394/2023. DEVOLUCIÓ DE LA GARANTIA PER LA CONSTRUCCIÓ DELS LOCALS ASSOCIATIUS AL CARRER CALS FRARES** 
 
@@ -404,7 +383,6 @@ Es retira de l’ordre del dia.
 
 Procedir a la devolució de 19,90€ de la liquidació tributària 35433 per talar un arbre al C. Neus Català, XX, atès que s’ha abonat dues vegades: el 18 de febrer i el 3 de març de 2026. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **25.-EXPEDIENT 1759/2026. AUTORITZACIÓ PARADA INFORMATIVA A LA VIRREINA DE JUNTS PER CATALUNYA** 
 
@@ -416,7 +394,6 @@ Segon. Pel que fa a la ocupació sol·licitada a la plaça situada al carrer Ciu
 
 <!-- pàgina 15 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **26.- EXPEDIENT 1639/2026. DENEGACIÓ PARADES DE VENDA DE ROSES PER SANT JORDI** 
 
@@ -426,7 +403,6 @@ Primer. Denegar les següents sol·licituds de parades per venda de roses el dia
 
 Segon. Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **27.- TEMES SOBREVINGUTS** 
 

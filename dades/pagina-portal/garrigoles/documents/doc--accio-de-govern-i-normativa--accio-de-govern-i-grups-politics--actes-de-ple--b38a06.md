@@ -111,9 +111,7 @@ No obstant això, el Ple, amb superior criteri acordarà allò que cregui més c
 
 ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000103 
 
 AJUNTAMENT 
 
@@ -167,11 +165,8 @@ Un cop tornada a examinar la documentació històrica que s’adjunta en aquest 
 
 <!-- pàgina 4 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000103 
 
 AJUNTAMENT 
 
@@ -204,13 +199,10 @@ Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <!-- pàgina 5 -->
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000103 
 
 AJUNTAMENT 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 5988f693-2481-430f-a296-ac703195a26a Origen: Ciutadà Identificador document original: ES_L01081000_2021_15063460 Data d'impressió: 17/12/2021 11:20:54 Pàgina 5 de 9 
 
@@ -251,15 +243,12 @@ Totes les parts es reconeixen mútua i recíprocament la capacitat legal suficie
 
 EXPOSEN 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <!-- pàgina 6 -->
 
-ÒRGAN 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5988f693-2481-430f-a296-ac703195a26a Origen: Ciutadà Identificador document original: ES_L01081000_2021_15063460 Data d'impressió: 17/12/2021 11:20:54 Pàgina 6 de 9 
 
-EXPEDIENT X2021000103 
 
 AJUNTAMENT 
 
@@ -290,15 +279,11 @@ Primer. Que l’objectiu d’aquest conveni és determinar de mutu acord el preu
 
 Finca registral número 576, inscrita en el Registre de la Propietat de Girona número 3, al tom 2926, llibre 15, foli 148, inscripció 1a i amb el codi registral únic: 17011000484561. 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <!-- pàgina 7 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000103 
 
 AJUNTAMENT 
 
@@ -335,15 +320,11 @@ Tretzè. Que la validesa d'aquest document queda condicionada a l'aprovació per
 
 I, perquè així consti, com a prova de conformitat amb el contingut d'aquest conveni, les parts el signen per duplicat, en el lloc i data indicats” 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <!-- pàgina 8 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000103 
 
 AJUNTAMENT 
 
@@ -386,15 +367,11 @@ Expedient número 02/2021, referent a la modificació de crèdits del pressupost
 ||||**302.517,99**||
 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <!-- pàgina 9 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000103 
 
 AJUNTAMENT 
 
@@ -429,5 +406,4 @@ _<mark>Sotmesa la proposta a votació, és aprovada amb els vots a favor del sen
 
 <mark>Alcalde                                                                                                        El Secretari Josep Gibert Marti                                                                                      Jordi Turon Serra</mark> 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 

@@ -54,7 +54,6 @@ IDENTIFICADORS
 
 Núm.: **2024/5** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 SIGNATURES 
 
@@ -134,7 +133,6 @@ IDENTIFICADORS
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -221,7 +219,6 @@ IDENTIFICADORS
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -266,11 +263,9 @@ El document ha estat signat per :
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -402,7 +397,6 @@ IDENTIFICADORS
 
 Núm.: **2024/5** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -471,7 +465,6 @@ IDENTIFICADORS
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 **SIGNAT** 21/08/2024 13:50 
 
@@ -593,11 +586,9 @@ Acorda:
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -662,7 +653,6 @@ IDENTIFICADORS
 
 Núm.: **2024/5** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -725,7 +715,6 @@ IDENTIFICADORS
 
 Núm.: **2024/5** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -792,11 +781,9 @@ Primer. Fotocòpia compulsada de les tres darreres declaracions de l’Impost so
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -855,11 +842,9 @@ Ajuntament de Sora
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -932,7 +917,6 @@ IDENTIFICADORS
 
 Núm.: **2024/5** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -991,11 +975,9 @@ L’Ajuntament es reserva la facultat d’interpretar el contingut del present p
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -1060,7 +1042,6 @@ IDENTIFICADORS
 
 Núm.: **2024/5** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 **SIGNAT** 21/08/2024 13:50 
 
@@ -1123,7 +1104,6 @@ IDENTIFICADORS
 
 Núm.: **2024/5** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 **SIGNAT** 21/08/2024 13:50 
 
@@ -1181,7 +1161,6 @@ IDENTIFICADORS
 
 Núm.: **2024/5** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -1238,7 +1217,6 @@ Ha resolt:
 
 <!-- pàgina 20 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
@@ -1293,11 +1271,9 @@ II.- Que els AJUNTAMENTS DE MONTESQUIU, ORÍS, SANT QUIRZE DE BESORA, SANT VICEN
 
 <!-- pàgina 21 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 **SIGNAT** 21/08/2024 13:50 
 
@@ -1376,11 +1352,9 @@ Que la minuta d’aquest conveni va ser aprovada per acord de XXXXXX de l’Ajun
 
 <!-- pàgina 22 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 **SIGNAT** 21/08/2024 13:50 
 
@@ -1441,11 +1415,9 @@ Com a entitat gestora de la PTX:
 
 <!-- pàgina 23 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -1500,7 +1472,6 @@ IDENTIFICADORS
 
 Núm.: **2024/5** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -1563,11 +1534,9 @@ Els ens signataris del present conveni s’obliguen a donar compliment a la norm
 
 <!-- pàgina 25 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 **SIGNAT** 21/08/2024 13:50 
 
@@ -1618,11 +1587,9 @@ Encarregat del tractament L’AJUNTAMENT DE TORELLÓ actua com a ENCARREGAT PRIN
 
 <!-- pàgina 26 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -1671,11 +1638,9 @@ Responsabilitat
 
 <!-- pàgina 27 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -1716,11 +1681,9 @@ El tractament de dades de caràcter personal per part del subencarregat quedarà
 
 <!-- pàgina 28 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -1775,11 +1738,9 @@ El present conveni serà vigent mentre sigui vigent LA CONCESSIÓ DEL RECURS PTX
 
 <!-- pàgina 29 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -1830,11 +1791,9 @@ Les qüestions derivades de l'aplicació i interpretació d'aquest conveni que n
 
 <!-- pàgina 30 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 **SIGNAT** 21/08/2024 13:50 
 
@@ -1885,11 +1844,9 @@ També pot comportar la necessitat de licitar les obres de forma independent.
 
 <!-- pàgina 31 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -1940,11 +1897,9 @@ La gestió, justificació i resta d'actuacions relacionades amb les despeses der
 
 <!-- pàgina 32 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 **SIGNAT** 21/08/2024 13:50 
 
@@ -2003,11 +1958,9 @@ En qualsevol moment abans de la finalització del termini previst en l'apartat a
 
 <!-- pàgina 33 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -2056,11 +2009,9 @@ b) Si és superior, la resta de parts del Conveni, en el termini d'un mes des de
 
 <!-- pàgina 34 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 **SIGNAT** 21/08/2024 13:50 
 
@@ -2117,11 +2068,9 @@ Per Resolució INT/2646/2024, de 8 de juliol, s’ha obert la convocatòria per 
 
 <!-- pàgina 35 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -2172,11 +2121,9 @@ _First. Objecte del Conveni_
 
 <!-- pàgina 36 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -2241,11 +2188,9 @@ _Second. Àmbits objectiu, subjectiu i territorial_
 
 <!-- pàgina 37 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -2298,11 +2243,9 @@ _Fourth. Conseqüències aplicables en cas d'incompliment_
 
 <!-- pàgina 38 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -2377,11 +2320,9 @@ _Sixth. Modificació del Conveni_
 
 <!-- pàgina 39 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -2454,11 +2395,9 @@ _Eleventh. Responsabilitat enfront tercers_
 
 <!-- pàgina 40 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 
@@ -2523,7 +2462,6 @@ IDENTIFICADORS
 
 Núm.: **2024/5** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_2024-07-22.-2024-0098.-ACTA Ple Ordin 22-7-2024_21082024** 
 
 ESTAT 
 

@@ -168,7 +168,6 @@ DATOS DEL CONTRATISTA
 NIF: 77616900L - JORDI SABE TORT - SPAIN (ESPANA)
 - SPAIN (ESPANA)
 
-Fecha y Hora: 25/10/2012 10:11:03
 
 http://tpe.meh.es/regcon2/contratos/Justificante.aspxftipo-CONTRATO l 02/03/2016
 
@@ -255,7 +254,6 @@ DATOS DEL CONTRATISTA
 NIF: 53121001V - MARCOS PEREZ REDONDO - SPAIN (ESPANA)'
 - SPAIN (ESPANA)
 
-Fecha y Hora: 19/06/2012 17:39:50
 
 http://rpc.meh.es/regcon2/contratos/Y ustificante.aspxftipo-CONTRATO
 
@@ -330,7 +328,6 @@ DATOS DEL CONTRATISTA
 
 CIF: A59082644 - CONSTRUCCIONES DEUMAL SA - SPAIN (ESPANA)
 
-Fecha y Hora: 25/05/2012 10:16:24
 
 http://rpe.meh.es/regcon2/contratos/Justificante.aspx"tipo-CONTRATO
 
@@ -403,7 +400,6 @@ DATOS DEL CONTRATISTA
 CIF: B61743779 - ELECTRICITAT TECNICA VILA SL.- SPAIN (ESPANA)
 CIF: B655289141 - SERVEIS BAIX MONTSENY 2000 SLU - SPAIN (ESPANA)
 
-Fecha y Hora: 30/05/2012 18:55:37
 
 http://rpe.meh.es/regcon2/contratos/Justificante.aspx tipo CONTRATO 02/03/2016
 
@@ -466,7 +462,6 @@ DATOS DEL CONTRATISTA
 
 CIF: B65511735 - CALAM TAPIAS CONSTRUCCIONS SL - SPAIN (ESPANA)
 
-Fecha y Hora: 22/06/2012 11:39:08
 
 http://rpe.meh.es/regcon2/ contratos/Justificante.aspxPtipocCONTRATO 02/03/2016
 
@@ -554,7 +549,6 @@ DATOS DEL CONTRATISTA
 
 CIF: B08111411 : AUTO GRANOLLERS SL - SPAIN (ESPANA)
 
-Fecha y Hora: 11/07/2012 14:36:56
 
 http://rpe.meh.es/regeon2/contratos/Justificante.aspx"tipocCONTRATO
 
@@ -618,7 +612,6 @@ Fecha Primer Envio: 13/08/2012.
 
 CIF: G64921224 - ASSOCIACIO ZONA MUSICA SANT ESTEVE - SPAIN (ESPANA)
 
-Fecha y Hora: 13/08/2012 12:54:54
 
 http://rpc.meh.es/regcon2/contratos/Justificante.aspx tipo CONTRATO 02/03/2016
 
@@ -680,7 +673,6 @@ DATOS DEL CONTRATISTA
 
 CIF: B63054225 - J RIERA MAGATZEM CONSTRUCCI SL - SPAIN (ESPANA)
 
-Fecha y Hora: 17/09/2012 09:48:36
 
 http://rpe.meh.es/regeon2/contratos/Justificante,aspxetipo- CONTRATO 02/03/2016
 

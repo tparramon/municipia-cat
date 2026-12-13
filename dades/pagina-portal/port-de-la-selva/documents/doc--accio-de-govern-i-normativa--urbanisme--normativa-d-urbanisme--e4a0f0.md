@@ -42,7 +42,6 @@ C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Em
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net 
 
 # **1 ANTECEDENTS** 
 
@@ -63,7 +62,6 @@ S’admeten les activitats o els equipaments d’interès públic que necessàri
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net 
 
 a) Les activitats col·lectives de caràcter esportiu, cultural, d'educació en el lleure i d'esbarjo que es desenvolupin a l'aire lliure, amb les obres i instal·lacions mínimes i imprescindibles per a l'ús de què es tracti. 
 
@@ -88,7 +86,6 @@ Zona dels Horts de la riera de Rubiés,  Serra Carbonera i espais de connexió l
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net 
 
 - Zones d’especial valor agrícola i espais destinats a càmping. 
 
@@ -107,7 +104,6 @@ En data 17 de febrer de 2016, es va sol·licitar al la Oficina Territorial d’A
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net 
 
 En data 26 d’abril de 2016 hem rebut notificació de la resolució de l’avaluació ambiental prèvia, emès per l’esmentada Oficina Territorial d’Acció i Avaluació Ambiental de Girona, en el sentit que no cal sotmetre a avaluació ambiental estratègica ordinària atès que no té efectes significatius sobre el medi, amb les següents condicions: 
 
@@ -138,43 +134,36 @@ La Comissió Territorial d’Urbanisme, en sessió d’1 de juny de 2017, ha pre
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 8 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 9 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 10 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 11 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 12 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 13 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net 
 
 
 Caldrà doncs ajustar la normativa de la present Modificació Puntual a l’acord de la Comissió Territorial d’Urbanisme i procedir a la seva verificació per l’òrgan que ha atorgat l’aprovació provisional (Ple Municipal). 
@@ -195,7 +184,6 @@ d) Les instal·lacions i les obres necessàries per a serveis tècnics com les t
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net 
 
 de residus, la producció d'energia a partir de fonts renovables i les altres instal·lacions ambientals d'interès públic. 
 
@@ -231,7 +219,6 @@ A la clau d.4 també queden restringides a les masies existents, i majoritàriam
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net 
 
 És per això que, al tractar-se de la zonificació en Sòl No Urbanitzable de més baixa protecció en el POUM, al trobar-se incloses en zones tant del PDUSC (NU-C1) com del PTP de les comarques gironines (Sòl de Protecció Especial), i al ser zones de transició entre sòls urbans i sòls no urbanitzables d’elevada protecció, creiem que la Zona de Rústic Protegit, clau d.3, és la idònia per albergar-hi les activitats que hem esmentat. 
 
@@ -269,7 +256,6 @@ Comprèn el sòl no urbanitzable que no té un especial valor agrícola ni fores
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net 
 
 valor paisatgístic i botànic destacat, però que, ateses les condicions actuals del municipi, resulta inadequat al desenvolupament urbà. 
 
@@ -323,7 +309,6 @@ d) Les instal·lacions i les obres necessàries per a serveis tècnics com les t
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net 
 
 d'energia elèctrica, d'abastament i subministrament d'aigua i de sanejament, el tractament de residus, la producció d'energia a partir de fonts renovables i les altres instal·lacions ambientals d'interès públic. 
 
@@ -355,7 +340,6 @@ Per a l’autorització dels projectes d’usos, obres, instal·lacions i constr
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net 
 
 Comprèn el sòl no urbanitzable que no té un especial valor agrícola ni forestal i es troba conformat, generalment, per conreus de secà i erms, així com matoll i bosquines sense un valor paisatgístic i botànic destacat, però que, ateses les condicions actuals del municipi, resulta inadequat al desenvolupament urbà. 
 
@@ -395,7 +379,6 @@ En terrenys contigus al Parc Natural, el planejament que en resulti ha de planif
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net 
 
 A nivell paisatgístic, caldrà que els projectes que es desenvolupin no generin un impacte negatiu al Parc Natural. 
 
@@ -425,7 +408,6 @@ _Arquitecte_
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net 
 
 _DOCUMENTACIÓ ANNEXA_
 
@@ -433,97 +415,81 @@ _DOCUMENTACIÓ ANNEXA_
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 22 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 23 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 24 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 25 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 26 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 27 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 28 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 29 -->
 
 <!-- Start of picture text -->
 Lluís Gratacós i Soler<br>Arquitecte<br><!-- End of picture text -->
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 30 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 31 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 32 -->
 
 <!-- Start of picture text -->
 Lluís Gratacós i Soler<br>Arquitecte<br><!-- End of picture text -->
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 33 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 34 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 35 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 
 <!-- pàgina 36 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net
 

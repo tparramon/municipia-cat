@@ -599,7 +599,6 @@ Fecha Obtención 08/11/2023 Pág. 2
 
 <!-- pàgina 22 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 3 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -624,7 +623,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 3
 
 <!-- pàgina 23 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 4 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -651,7 +649,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 4
 
 <!-- pàgina 24 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 5 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -673,7 +670,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 5
 
 <!-- pàgina 25 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 6 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -696,7 +692,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 6
 
 <!-- pàgina 26 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 7 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -724,7 +719,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 7
 
 <!-- pàgina 27 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 8 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -751,7 +745,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 8
 
 <!-- pàgina 28 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 9 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -780,7 +773,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 9
 
 <!-- pàgina 29 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 10 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -807,7 +799,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 10
 
 <!-- pàgina 30 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 11 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -835,7 +826,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 11
 
 <!-- pàgina 31 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 12 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -865,7 +855,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 12
 
 <!-- pàgina 32 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 13 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -891,7 +880,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 13
 
 <!-- pàgina 33 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 14 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -916,7 +904,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 14
 
 <!-- pàgina 34 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 15 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -944,7 +931,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 15
 
 <!-- pàgina 35 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 16 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -966,7 +952,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 16
 
 <!-- pàgina 36 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 17 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -995,7 +980,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 17
 
 <!-- pàgina 37 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 18 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -1019,7 +1003,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 18
 
 <!-- pàgina 38 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 19 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -1041,7 +1024,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 19
 
 <!-- pàgina 39 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 20 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -1067,7 +1049,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 20
 
 <!-- pàgina 40 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 21 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -1090,7 +1071,6 @@ Fecha Obtención 08/11/2023 14:12 Pág. 21
 
 <!-- pàgina 41 -->
 
-Fecha Obtención 08/11/2023 14:12 Pág. 22 
 
 ##### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -1117,7 +1097,6 @@ DE L’ENS LOCAL
 
 <!-- pàgina 43 -->
 
-Fecha Obtención 08/11/2023 14:15 Pág. 1 
 
 ##### **LIBRO A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -1147,7 +1126,6 @@ Fecha Obtención 08/11/2023 14:15 Pág. 1
 
 <!-- pàgina 44 -->
 
-Fecha Obtención 08/11/2023 14:15 Pág. 2 
 
 ##### **LIBRO A** 
 
@@ -1179,7 +1157,6 @@ Fecha Obtención 08/11/2023 14:15 Pág. 2
 
 <!-- pàgina 45 -->
 
-Fecha Obtención 08/11/2023 14:15 Pág. 3 
 
 ##### **LIBRO A** 
 
@@ -1208,7 +1185,6 @@ Fecha Obtención 08/11/2023 14:15 Pág. 3
 
 <!-- pàgina 46 -->
 
-Fecha Obtención 08/11/2023 14:15 Pág. 4 
 
 ##### **LIBRO A** 
 
@@ -1238,7 +1214,6 @@ Fecha Obtención 08/11/2023 14:15 Pág. 4
 
 <!-- pàgina 47 -->
 
-Fecha Obtención 08/11/2023 14:15 Pág. 5 
 
 ##### **LIBRO A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -1267,7 +1242,6 @@ Fecha Obtención 08/11/2023 14:15 Pág. 5
 
 <!-- pàgina 48 -->
 
-Fecha Obtención 08/11/2023 14:15 Pág. 6 
 
 ##### **LIBRO A** 
 
@@ -1297,7 +1271,6 @@ Fecha Obtención 08/11/2023 14:15 Pág. 6
 
 <!-- pàgina 49 -->
 
-Fecha Obtención 08/11/2023 14:15 Pág. 7 
 
 ##### **LIBRO A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -1325,7 +1298,6 @@ Fecha Obtención 08/11/2023 14:15 Pág. 7
 
 <!-- pàgina 50 -->
 
-Fecha Obtención 08/11/2023 14:15 Pág. 8 
 
 ##### **LIBRO A** 
 
@@ -1353,7 +1325,6 @@ Fecha Obtención 08/11/2023 14:15 Pág. 8
 
 <!-- pàgina 51 -->
 
-Fecha Obtención 08/11/2023 14:15 Pág. 9 
 
 ##### **LIBRO A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -1378,7 +1349,6 @@ Fecha Obtención 08/11/2023 14:15 Pág. 9
 
 <!-- pàgina 52 -->
 
-Fecha Obtención 08/11/2023 14:15 Pág. 10 
 
 ##### **LIBRO A** 
 
@@ -1406,7 +1376,6 @@ Fecha Obtención 08/11/2023 14:15 Pág. 10
 
 <!-- pàgina 53 -->
 
-Fecha Obtención 08/11/2023 14:15 Pág. 11 
 
 ##### **LIBRO A** 
 
@@ -1435,7 +1404,6 @@ Fecha Obtención 08/11/2023 14:15 Pág. 11
 
 <!-- pàgina 54 -->
 
-Fecha Obtención 08/11/2023 14:15 Pág. 12 
 
 ##### **LIBRO A** 
 
@@ -1465,7 +1433,6 @@ Fecha Obtención 08/11/2023 14:15 Pág. 12
 
 <!-- pàgina 55 -->
 
-Fecha Obtención 08/11/2023 14:15 Pág. 13 
 
 ##### **LIBRO A** 
 
@@ -1495,7 +1462,6 @@ Fecha Obtención 08/11/2023 14:15 Pág. 13
 
 <!-- pàgina 56 -->
 
-Fecha Obtención 08/11/2023 14:15 Pág. 14 
 
 ##### **LIBRO A** 
 
@@ -1524,7 +1490,6 @@ Fecha Obtención 08/11/2023 14:15 Pág. 14
 
 <!-- pàgina 57 -->
 
-Fecha Obtención 08/11/2023 14:15 Pág. 15 
 
 ##### **LIBRO A** 
 
@@ -1561,7 +1526,6 @@ HISTORICOARTÍSTIC
 
 <!-- pàgina 59 -->
 
-Fecha Obtención 08/11/2023 14:16 Pág. 1 
 
 **LIBRO C** 
 
@@ -1599,7 +1563,6 @@ A L’ENS LOCAL
 
 <!-- pàgina 61 -->
 
-Fecha Obtención 08/11/2023 14:17 Pág. 1 
 
 ##### **LIBRO E LIBRO E: LOS CEDIDOS A ADMONES. O PART. PERO REVERTIBLES** 
 
@@ -1636,7 +1599,6 @@ CONFORMEN L’INVENTARI DE BÉNS I DRETS MUNICIPALS
 
 <!-- pàgina 63 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 1 
 
 **FICHA. INMUEBLES Código Bien 1** 
 
@@ -1669,7 +1631,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 1
 
 <!-- pàgina 64 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 2 
 
 ||**FICHA. IN**|**MUEBLES**<br>|**Código Bien**|**1**|
 |---|---|---|---|---|
@@ -1696,7 +1657,6 @@ EL 15 DE MARÇ DE 2019, A TRAVÉS DE CONVENI, LA SOCIETAT PARATO SL CEDEIX GRATU
 
 <!-- pàgina 65 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 3 
 
 ||**FICHA. INMUE**|**BLES**|**Código Bien**||**2**|
 |---|---|---|---|---|---|
@@ -1729,7 +1689,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 3
 
 <!-- pàgina 66 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 4 
 
 ||**FICHA. IN**|**MUEBLES**<br>|**Código Bien**|**2**||
 |---|---|---|---|---|---|
@@ -1755,7 +1714,6 @@ EL 15 DE MARÇ DE 2019, A TRAVÉS DE CONVENI, LA SOCIETAT PARATO SL CEDEIX GRATU
 
 <!-- pàgina 67 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 5 
 
 **FICHA. INMUEBLES Código Bien 3 Inmueble:** TERRENY ENTORN DE PROTECCIÓ CASTELL DE FORNILS **Libro** A **Subepígrafe:** I.2.b) **Epígrafe:** I **Clasificación:** FINCAS RÚSTICAS **Propiedad / Ubicación:** 
 
@@ -1782,7 +1740,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 5
 
 <!-- pàgina 68 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 6 
 
 ||**FICHA. IN**|**MUEBLES**<br>|**Código Bien**|**3**||
 |---|---|---|---|---|---|
@@ -1808,7 +1765,6 @@ EL 15 DE MARÇ DE 2019, A TRAVÉS DE CONVENI, LA SOCIETAT PARATO SL CEDEIX GRATU
 
 <!-- pàgina 69 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 7 
 
 ||**FICHA. INMUEBLES**|**Código Bien**<br>**5**|
 |---|---|---|
@@ -1840,7 +1796,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 7
 
 <!-- pàgina 70 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 8 
 
 ||**FICHA.**|**INMUE**|**BLES**||**Códi**|**go Bien**|**5**|
 |---|---|---|---|---|---|---|---|
@@ -1870,7 +1825,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 8
 
 <!-- pàgina 71 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 9 
 
 **FICHA. INMUEBLES Código Bien 40 Inmueble:** SOLAR AJUNTAMENT I LOCAL SOCIAL **Libro** A **Subepígrafe:** I.2.a) **Epígrafe:** I **Clasificación:** FINCAS URBANAS **Propiedad / Ubicación:** 
 
@@ -1901,7 +1855,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 9
 
 <!-- pàgina 72 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 10 
 
 ||**FICHA. IN**|**MUEBLES**<br>|**Código Bien**|**40**|
 |---|---|---|---|---|
@@ -1929,7 +1882,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 10
 
 <!-- pàgina 73 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 11 
 
 ||**FICHA. INMUEBLES**<br>**Código**|**Bien**<br>|**41**|
 |---|---|---|---|
@@ -1964,7 +1916,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 11
 
 <!-- pàgina 74 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 12 
 
 |**FICHA.**|**INMU**|**EBLES**||**Código Bien**|**41**||
 |---|---|---|---|---|---|---|
@@ -1997,7 +1948,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 12
 
 <!-- pàgina 75 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 13 
 
 **FICHA. INMUEBLES Código Bien 42 Inmueble:** LOCAL SOCIAL **Libro** A **Subepígrafe:** I.2.a) **Epígrafe:** I **Clasificación:** EDIFICIOS 
 
@@ -2024,7 +1974,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 13
 
 <!-- pàgina 76 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 14 
 
 ||**FICHA. I**|**NMUEBLES**||**Código Bien**<br>**42**||
 |---|---|---|---|---|---|
@@ -2049,7 +1998,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 14
 
 <!-- pàgina 77 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 15 
 
 ||**FICHA. INMUEBLES**|**Código**|**Bien**<br>|**43**|
 |---|---|---|---|---|
@@ -2081,7 +2029,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 15
 
 <!-- pàgina 78 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 16 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**43**|
 |---|---|---|---|---|
@@ -2100,7 +2047,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 16
 
 <!-- pàgina 79 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 17 
 
 ||**FICHA. INMUEBLES**|**Código Bien**|**44**|
 |---|---|---|---|
@@ -2133,7 +2079,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 17
 
 <!-- pàgina 80 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 18 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**44**||
 |---|---|---|---|---|---|
@@ -2153,7 +2098,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 18
 
 <!-- pàgina 81 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 19 
 
 **FICHA. INMUEBLES Código Bien 45 Inmueble:** SOLAR MINI-DEIXALLERIA MUNICIPAL **Libro** A **Subepígrafe:** I.2.b) **Epígrafe:** I **Clasificación:** FINCAS RÚSTICAS **Propiedad / Ubicación:** 
 
@@ -2180,7 +2124,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 19
 
 <!-- pàgina 82 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 20 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**45**|
 |---|---|---|---|---|
@@ -2199,7 +2142,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 20
 
 <!-- pàgina 83 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 21 
 
 **FICHA. INMUEBLES Código Bien 47 Inmueble:** CEMENTIRI DE SANT MARTÍ SACALM **Libro** A **Subepígrafe:** I.2.b) **Epígrafe:** I **Clasificación:** CEMENTERIOS 
 
@@ -2226,7 +2168,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 21
 
 <!-- pàgina 84 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 22 
 
 ||**FICHA. I**|**NMUEBLES**|**Código Bien**|**47**||
 |---|---|---|---|---|---|
@@ -2245,7 +2186,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 22
 
 <!-- pàgina 85 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 23 
 
 ||**FICHA. INMUEBLES**<br>**Código**|**Bien**<br>|**55**|
 |---|---|---|---|
@@ -2278,7 +2218,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 23
 
 <!-- pàgina 86 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 24 
 
 ||**FICHA. I**|**NMUEBLES**|**Código Bien**|**55**||
 |---|---|---|---|---|---|
@@ -2297,7 +2236,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 24
 
 <!-- pàgina 87 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 25 
 
 ||**FICHA. INMUEBLES**|**Código Bien**|**113**|
 |---|---|---|---|
@@ -2328,7 +2266,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 25
 
 <!-- pàgina 88 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 26 
 
 |**FICHA. IN**|**MUEBLES**|**Código Bien**|**113**||
 |---|---|---|---|---|
@@ -2347,7 +2284,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 26
 
 <!-- pàgina 89 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 27 
 
 **FICHA. INMUEBLES Código Bien 114 Inmueble:** ÀREA INFANTIL I D'ESBARJO ZONA COLL DE CONDREU **Libro** A **Subepígrafe:** I.2.a) **Epígrafe:** I **Clasificación:** INSTALACIONES DEPORTIVAS Y DE RECREO AL AIRE LIBRE **Propiedad / Ubicación:** 
 
@@ -2372,7 +2308,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 27
 
 <!-- pàgina 90 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 28 
 
 ||**FICHA. IN**|**MUEBLES**||**Código Bien**|**114**||
 |---|---|---|---|---|---|---|
@@ -2394,7 +2329,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 28
 
 <!-- pàgina 91 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 29 
 
 ||**FICHA. INMUEBLES**|**Código Bien**<br>|**115**|
 |---|---|---|---|
@@ -2425,7 +2359,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 29
 
 <!-- pàgina 92 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 30 
 
 |**FICHA. I**<br>**DATOS URBANÍSTICOS**<br><br>|**NMUE**|**BLES**<br>|**Cód**<br>|**igo Bien**<br>|**115**<br>||
 |---|---|---|---|---|---|---|
@@ -2453,7 +2386,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 30
 
 <!-- pàgina 93 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 31 
 
 ||**FICHA. INMUEBLES**<br>**Código**|**Bien**<br>|**116**|
 |---|---|---|---|
@@ -2485,7 +2417,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 31
 
 <!-- pàgina 94 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 32 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**116**|
 |---|---|---|---|---|
@@ -2504,7 +2435,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 32
 
 <!-- pàgina 95 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 33 
 
 ||**FICHA. INMUEBLES**|**Código Bien**|**118**|
 |---|---|---|---|
@@ -2539,7 +2469,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 33
 
 <!-- pàgina 96 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 34 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**118**|
 |---|---|---|---|---|
@@ -2558,7 +2487,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 34
 
 <!-- pàgina 97 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 35 
 
 **FICHA. INMUEBLES Código Bien 120 Inmueble:** SOLAR DIPÒSIT D'AIGUA CAN COLL **Libro** A **Subepígrafe:** I.2.a) **Epígrafe:** I **Clasificación:** FINCAS RÚSTICAS **Propiedad / Ubicación:** 
 
@@ -2585,7 +2513,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 35
 
 <!-- pàgina 98 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 36 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**120**|
 |---|---|---|---|---|
@@ -2604,7 +2531,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 36
 
 <!-- pàgina 99 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 37 
 
 ||**FICHA. INMUEBLES**|**Código**|**Bien**<br>|**122**|
 |---|---|---|---|---|
@@ -2636,7 +2562,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 37
 
 <!-- pàgina 100 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 38 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**122**|
 |---|---|---|---|---|
@@ -2655,7 +2580,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 38
 
 <!-- pàgina 101 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 39 
 
 ||**FICHA. INMUEBLES**<br>**Código**|**Bien**<br>|**124**|
 |---|---|---|---|
@@ -2687,7 +2611,6 @@ Fecha Obtención 08/11/2023 14:19 Pág. 39
 
 <!-- pàgina 102 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 40 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**124**|
 |---|---|---|---|---|
@@ -2706,13 +2629,11 @@ Fecha Obtención 08/11/2023 14:19 Pág. 40
 
 <!-- pàgina 103 -->
 
-Fecha Obtención 08/11/2023 14:19 Pág. 41 
 
 **FICHA. INMUEBLES Código Bien 124**
 
 <!-- pàgina 104 -->
 
-Fecha Obtención 08/11/2023 14:18 Pág. 1 
 
 
 |||**DRET**|**A FAVOR**|**C**|**ódigo Bien**|**4**|**8**|
@@ -2743,7 +2664,6 @@ Fecha Obtención 08/11/2023 14:18 Pág. 1
 
 <!-- pàgina 105 -->
 
-Fecha Obtención 08/11/2023 14:18 Pág. 2 
 
 
 ||**DRET A FAVOR**|**Código Bien**|**48**|
@@ -2759,7 +2679,6 @@ ESPAI DE 25X25 METRES PER TAL D'UBICAR-HI UN DIPÒSIT DE 12x12 METRES I LA CASET
 
 <!-- pàgina 106 -->
 
-Fecha Obtención 08/11/2023 14:18 Pág. 3 
 
 |||**DRET**|**C**<br>**A FAVOR**|**ódigo Bien**|**5**|**2**|
 |---|---|---|---|---|---|---|
@@ -2790,7 +2709,6 @@ Fecha Obtención 08/11/2023 14:18 Pág. 3
 
 <!-- pàgina 107 -->
 
-Fecha Obtención 08/11/2023 14:18 Pág. 4 
 
 
 **DRET A FAVOR Código Bien 52 Tasador: V. Mercado: F. Valor.: V. Seguro: F. Valor.: V.R.U.: F. Valor.: DESCRIPCIÓ AMPLIADA** 
@@ -2799,7 +2717,6 @@ EXPROPIACIÓ D'UN ESPAI DE 4X4 METRES EN PLANTA (16 M2) EN EL POL 1 PARC 44 PROP
 
 <!-- pàgina 108 -->
 
-Fecha Obtención 08/11/2023 14:18 Pág. 5 
 
 
 |||**DRET**|**C**<br>**A FAVOR**|**ódigo Bien**|**5**|**3**|
@@ -2831,7 +2748,6 @@ Fecha Obtención 08/11/2023 14:18 Pág. 5
 
 <!-- pàgina 109 -->
 
-Fecha Obtención 08/11/2023 14:18 Pág. 6 
 
 **DRET A FAVOR Código Bien 53 Tasador: V. Mercado: F. Valor.: V. Seguro: F. Valor.: V.R.U.: F. Valor.: DESCRIPCIÓ AMPLIADA** 
 
@@ -2839,7 +2755,6 @@ EXPROPIACIÓ D'UN ESPAI DE 4X4 METRES EN PLANTA (16 M2) EN EL POL 1 PARC 44 PROP
 
 <!-- pàgina 110 -->
 
-Fecha Obtención 08/11/2023 14:18 Pág. 7 
 
 
 |||**DRET**|**C**<br>**A FAVOR**|**ódigo Bien**|**5**|**4**|
@@ -2871,7 +2786,6 @@ Fecha Obtención 08/11/2023 14:18 Pág. 7
 
 <!-- pàgina 111 -->
 
-Fecha Obtención 08/11/2023 14:18 Pág. 8 
 
 |**DRET A FAVOR**|**Código Bien**|**54**|
 |---|---|---|
@@ -2979,7 +2893,6 @@ Fecha Obtención 08/11/202314:21 Pág. 4
 
 <!-- pàgina 116 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 1 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**||**4**|
@@ -3005,7 +2918,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 1
 
 <!-- pàgina 117 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 2 
 
 
 ||**FITXA.**|**VIES P**|**ÚBLIQUES**|**Có**|**digo Bien**|**4**|
@@ -3032,7 +2944,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 2
 
 <!-- pàgina 118 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 3 
 
 
 |**FITXA. VIES**|**PÚBLIQUES**|**Cód**|**igo Bien**|**4**|
@@ -3075,7 +2986,6 @@ Fecha Obtención Pág.
 
 <!-- pàgina 120 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 5 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**4**|
@@ -3090,7 +3000,6 @@ EL CAMÍ NOU DEL COLL ÉS UN CAMÍ VEÏNAL AMB DUES SECCIONS: UNA SECCIÓ ASFALT
 
 <!-- pàgina 121 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 6 
 
 
 |**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**||**57**|
@@ -3121,7 +3030,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 6
 
 <!-- pàgina 122 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 7 
 
 
 |**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**|**57**|
@@ -3153,14 +3061,12 @@ Fecha Obtención 08/11/2023 14:20 Pág. 7
 
 <!-- pàgina 123 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 8 
 
 
 **FITXA. VIES PÚBLIQUES Código Bien 57 DESCRIPCIÓ AMPLIADA**
 
 <!-- pàgina 124 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 9 
 
 
 #### **FITXA. VIES PÚBLIQUES Código Bien 57** 
@@ -3193,7 +3099,6 @@ EL CAMÍ ESTÀ INCLÒS AL CATÀLEG DE BÉNS A PROTEGIR DEL POUM DE SUSQUEDA (C-0
 
 <!-- pàgina 125 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 10 
 
 **FITXA. VIES PÚBLIQUES Código Bien 57** 
 
@@ -3201,7 +3106,6 @@ DE PATRIMONI AMBIENTAL I PAISATGÍSTIC, AMB LA CATEGORIA C: BÉ AMB PROTECCIÓ U
 
 <!-- pàgina 126 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 11 
 
 ||**FITXA. VIES**|**Código Bien**<br>**PÚBLIQUES**||**58**||
 |---|---|---|---|---|---|
@@ -3234,7 +3138,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 11
 
 <!-- pàgina 127 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 12 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**58**|
@@ -3267,7 +3170,6 @@ AL POUM DE SUSQUEDA EL CAMÍ ESTÀ INCLÒS DINS LA XARXA BÀSICA LOCAL (X2): CON
 
 <!-- pàgina 128 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 13 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**<br>|**59**|
@@ -3298,7 +3200,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 13
 
 <!-- pàgina 129 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 14 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**59**|
 |---|---|---|
@@ -3324,7 +3225,6 @@ LA PART DEL CAMÍ QUE FOU SUBMERGIDA PER L'EMBASSAMENT (A LA DOCUMENTACIÓ: "CAM
 
 <!-- pàgina 130 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 15 
 
 
 ||**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**||**60**||
@@ -3358,7 +3258,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 15
 
 <!-- pàgina 131 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 16 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**60**|
@@ -3394,7 +3293,6 @@ EL CAMÍ VA SER INCLÒS INVENTARI DE CAMINS RURALS I CAMINS I PISTES FORESTALS D
 
 <!-- pàgina 132 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 17 
 
 ||**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**||**61**||
 |---|---|---|---|---|---|---|
@@ -3427,7 +3325,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 17
 
 <!-- pàgina 133 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 18 
 
 
 ||**FITXA.**|**VIES PÚBLIQUES**||**Código Bien**|**61**|
@@ -3448,7 +3345,6 @@ L'EXISTÈNCIA I EL TRAÇAT DEL CAMÍ ESTAN DOCUMENTATS FOTOGRAMÈTRICAMENT PELS 
 
 <!-- pàgina 134 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 19 
 
 
 |**FITXA. VIES PÚBLIQUES**||**Código Bien**<br>|**62**|
@@ -3480,7 +3376,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 19
 
 <!-- pàgina 135 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 20 
 
 |**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**|**62**|
 |---|---|---|---|
@@ -3519,7 +3414,6 @@ FIGURA AMB EL NOM DE "CAMÍ DEL BONEGRE" A LA CARTOGRAFIA OFICIAL VIGENT DE L'IN
 
 <!-- pàgina 136 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 21 
 
 ||**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**||**63**||
 |---|---|---|---|---|---|---|
@@ -3552,7 +3446,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 21
 
 <!-- pàgina 137 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 22 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**63**|
@@ -3580,7 +3473,6 @@ EL CAMÍ FIGURA AMB EL NOM DE "CAMÍ DEL PUIG", "CAMÍ DE PUIG DE RAJOLS" I "CAM
 
 <!-- pàgina 138 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 23 
 
 
 ||**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**|**64**||
@@ -3614,7 +3506,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 23
 
 <!-- pàgina 139 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 24 
 
 
 ||**FITXA.**|**VIES PÚBLIQUES**||**Código Bien**||**64**|
@@ -3627,7 +3518,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 24
 
 <!-- pàgina 140 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 25 
 
 
 **FITXA. VIES PÚBLIQUES Código Bien 64** 
@@ -3646,7 +3536,6 @@ PEL QUE FA A L'AMPLADA I AL TIPUS DE FERM, DES DE L'ORIGEN AL SUI, EL CAMÍ INVE
 
 <!-- pàgina 141 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 26 
 
 ||**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**<br>**65**|
 |---|---|---|---|
@@ -3678,7 +3567,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 26
 
 <!-- pàgina 142 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 27 
 
 
 ||**FITXA.**|**VIES PÚB**|**LIQUE**|**S**|**Código Bien**<br>**65**||
@@ -3698,7 +3586,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 27
 
 <!-- pàgina 143 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 28 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**65**|
@@ -3711,7 +3598,6 @@ EL CAMÍ DEL FORNILS ÉS UN CAMÍ CAMÍ ORIGINALMENT DE FERRADURA AMB UNA AMPLAD
 
 <!-- pàgina 144 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 29 
 
 ||**FITXA. VIES**|<br>**PÚBLIQUES**|**Código Bien**||**66**|
 |---|---|---|---|---|---|
@@ -3744,7 +3630,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 29
 
 <!-- pàgina 145 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 30 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**66**|
@@ -3809,7 +3694,6 @@ Fecha Obtención 08/11/2023 14:20<br>Pág. 31<br><!-- End of picture text -->
 
 <!-- pàgina 147 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 32 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**67**|
@@ -3876,7 +3760,6 @@ AL POUM DE SUSQUEDA EL CAMÍ ESTÀ INCLÒS PARCIALMENT DINS LA XARXA DE TRÀNSIT
 
 <!-- pàgina 149 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 34 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**68**|
@@ -3903,7 +3786,6 @@ L'EXISTÈNCIA I EL TRAÇAT DEL CAMÍ ESTAN DOCUMENTATS FOTOGRAMÈTRICAMENT PELS 
 
 <!-- pàgina 150 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 35 
 
 ||**FITXA. VIES**|**Código Bien**<br>**PÚBLIQUES**||**69**|
 |---|---|---|---|---|
@@ -3936,7 +3818,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 35
 
 <!-- pàgina 151 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 36 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**69**|
@@ -3961,7 +3842,6 @@ EL CAMÍ HISTÒRIC JA FIGURA AL MAPA DE LA PROVÍNCIA DE GIRONA DE FRANCISCO COE
 
 <!-- pàgina 152 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 37 
 
 
 ||**FITXA. VIES**|**Código Bien**<br>**PÚBLIQUES**||**7**|**0**|
@@ -3995,7 +3875,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 37
 
 <!-- pàgina 153 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 38 
 
 
 |**Relación Inv**|**FITXA.**<br>**ersiones:**|**VIES PÚBLIQUES**||**Código Bien**<br>**70**|
@@ -4011,7 +3890,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 38
 
 <!-- pàgina 154 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 39 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**70**|
@@ -4026,7 +3904,6 @@ EL CAMÍ ESTÀ INCLÒS AL CATÀLEG DE BÉNS A PROTEGIR DEL POUM DE SUSQUEDA (C-0
 
 <!-- pàgina 155 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 40 
 
 ||**FITXA. VIES**|**Código Bien**<br>**PÚBLIQUES**||**71**|
 |---|---|---|---|---|
@@ -4059,7 +3936,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 40
 
 <!-- pàgina 156 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 41 
 
 
 ||**FITXA.**|**VIES PÚBLIQUES**||**Código Bien**|**71**|
@@ -4073,7 +3949,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 41
 
 <!-- pàgina 157 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 42 
 
 
 **FITXA. VIES PÚBLIQUES Código Bien 71** 
@@ -4098,7 +3973,6 @@ EL CAMÍ ESTÀ INCLÒS AL CATÀLEG DE BÉNS A PROTEGIR DEL POUM DE SUSQUEDA (C-0
 
 <!-- pàgina 158 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 43 
 
 
 ||**FITXA. VIES**|<br>**PÚBLIQUES**|**Código Bien**|**72**||
@@ -4132,7 +4006,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 43
 
 <!-- pàgina 159 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 44 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**72**|
@@ -4169,7 +4042,6 @@ EL CAMÍ ESTÀ INCLÒS AL CATÀLEG DE BÉNS A PROTEGIR DEL POUM DE SUSQUEDA (C-0
 
 <!-- pàgina 160 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 45 
 
 ||**FITXA. VIES**|<br>**PÚBLIQUES**|**Código Bien**|**73**||
 |---|---|---|---|---|---|
@@ -4202,7 +4074,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 45
 
 <!-- pàgina 161 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 46 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**73**|
@@ -4236,7 +4107,6 @@ EL CAMÍ FIGURA AL CADASTRE ANTIC, DIBUIXAT DAMUNT DEL VOL DE 1954 I LA TITULARI
 
 <!-- pàgina 162 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 47 
 
 
 ||**FITXA. VIES PÚBLIQUES**|**Código Bien**||**74**||
@@ -4270,7 +4140,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 47
 
 <!-- pàgina 163 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 48 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**74**|
@@ -4305,7 +4174,6 @@ EL CAMÍ ESTÀ INCLÒS AL CATÀLEG DE BÉNS A PROTEGIR DEL POUM DE SUSQUEDA (C-0
 
 <!-- pàgina 164 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 49 
 
 ||**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**||**75**||
 |---|---|---|---|---|---|---|
@@ -4338,7 +4206,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 49
 
 <!-- pàgina 165 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 50 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**75**|
@@ -4376,7 +4243,6 @@ EL CAMÍ ESTÀ INCLÒS AL CATÀLEG DE BÉNS A PROTEGIR DEL POUM DE SUSQUEDA (C-0
 
 <!-- pàgina 166 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 51 
 
 ||**FITXA. VIES PÚBLIQUES**|**Código Bien**||**76**|
 |---|---|---|---|---|
@@ -4409,7 +4275,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 51
 
 <!-- pàgina 167 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 52 
 
 
 ||**FITXA**|**. VIES PÚBLIQUES**||**Código Bien**|**76**|
@@ -4433,7 +4298,6 @@ EL CAMÍ VA SER INCLÒS EN L'INVENTARI DE CAMINS RURALS I CAMINS I PISTES FOREST
 
 <!-- pàgina 168 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 53 
 
 ||**FITXA. VIES PÚBLIQUES**|**Código Bien**||**77**||
 |---|---|---|---|---|---|
@@ -4466,7 +4330,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 53
 
 <!-- pàgina 169 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 54 
 
 
 ||**FITXA.**|**VIES PÚBLIQUES**||**Código Bien**|**77**|
@@ -4489,7 +4352,6 @@ L'EXISTÈNCIA I EL TRAÇAT DEL CAMÍ ESTAN DOCUMENTATS FOTOGRAMÈTRICAMENT PELS 
 
 <!-- pàgina 170 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 55 
 
 ||**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**||**78**||
 |---|---|---|---|---|---|---|
@@ -4522,7 +4384,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 55
 
 <!-- pàgina 171 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 56 
 
 
 ||**FITXA.**|**VIES PÚBLIQUES**||**Código Bien**|**78**|
@@ -4546,7 +4407,6 @@ AL POUM DE SUSQUEDA EL CAMÍ ESTÀ INCLÒS DINS LA XARXA DE TRÀNSIT RESTRINGIT 
 
 <!-- pàgina 172 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 57 
 
 
 |**FITXA. VIES**|<br>**PÚBLIQUES**|**Código Bien**|**79**||
@@ -4580,7 +4440,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 57
 
 <!-- pàgina 173 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 58 
 
 
 ||**FITXA.**|**VIES PÚBLIQUES**||**Código Bien**|**79**|
@@ -4602,7 +4461,6 @@ L'EXISTÈNCIA I EL TRAÇAT DEL CAMÍ ESTAN DOCUMENTATS FOTOGRAMÈTRICAMENT PELS 
 
 <!-- pàgina 174 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 59 
 
 
 ||**FITXA. VIES**|**Código Bien**<br>**PÚBLIQUES**||**80**|
@@ -4636,7 +4494,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 59
 
 <!-- pàgina 175 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 60 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**80**|
@@ -4668,7 +4525,6 @@ EL CAMÍ ESTÀ INCLÒS AL CATÀLEG DE BÉNS A PROTEGIR DEL POUM DE SUSQUEDA (C-0
 
 <!-- pàgina 176 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 61 
 
 
 ||**FITXA. VIES**|**PÚBLIQUES**||**Código Bien**||**81**|
@@ -4702,7 +4558,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 61
 
 <!-- pàgina 177 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 62 
 
 
 ||**FITXA.**|**VIES PÚBLIQUES**||**Código Bien**|**81**|
@@ -4720,7 +4575,6 @@ EL CAMÍ DEL SANT MARTÍ SACALM A LA SERRA DE LA MASÓ PEL PLA SENADOR ÉS UN CA
 
 <!-- pàgina 178 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 63 
 
 ||**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**||**82**||
 |---|---|---|---|---|---|---|
@@ -4753,7 +4607,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 63
 
 <!-- pàgina 179 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 64 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**82**|
@@ -4779,7 +4632,6 @@ L'EXISTÈNCIA I EL TRAÇAT DEL CAMÍ ESTAN DOCUMENTATS FOTOGRAMÈTRICAMENT PELS 
 
 <!-- pàgina 180 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 65 
 
 ||**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**||**83**||
 |---|---|---|---|---|---|---|
@@ -4812,7 +4664,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 65
 
 <!-- pàgina 181 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 66 
 
 
 |**Código Bien**<br>**83**<br>**FITXA. VIES PÚBLIQUES**|
@@ -4828,7 +4679,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 66
 
 <!-- pàgina 182 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 67 
 
 ||**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**||**84**||
 |---|---|---|---|---|---|---|
@@ -4861,7 +4711,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 67
 
 <!-- pàgina 183 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 68 
 
 
 ||**FITXA.**|**VIES PÚBLIQUES**||**Código Bien**|**84**|
@@ -4878,7 +4727,6 @@ EL CAMÍ DEL PAS DELS BOUS ÉS UNA VARIANT DEL CAMÍ DE SUSQUEDA A SANT MARTÍ S
 
 <!-- pàgina 184 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 69 
 
 
 ||**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**||**85**||
@@ -4912,7 +4760,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 69
 
 <!-- pàgina 185 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 70 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**85**|
@@ -4947,7 +4794,6 @@ ES TRACTA D'UN CAMÍ RAMADER SEGONS LA RETOLACIÓ DE LA SÈRIE 5000 DEL MAPA TOP
 
 <!-- pàgina 186 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 71 
 
 
 ||**FITXA. VIES**|**PÚBLIQUES**||**Código Bien**||**86**||
@@ -4981,7 +4827,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 71
 
 <!-- pàgina 187 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 72 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**86**|
@@ -5011,7 +4856,6 @@ EL CAMÍ HISTÒRIC APAREIX DIBUIXAT AL QUADERN DEL INSTITUTO GEOGRÁFICO, DE L'A
 
 <!-- pàgina 188 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 73 
 
 
 |**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**||**87**||
@@ -5045,7 +4889,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 73
 
 <!-- pàgina 189 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 74 
 
 
 |**Relación Inv**|**FITXA.**<br>**ersiones:**|**VIES PÚBLIQUE**|**S**|**Código Bien**<br>**87**|
@@ -5073,7 +4916,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 74
 
 <!-- pàgina 190 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 75 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**87**|
@@ -5086,7 +4928,6 @@ EL CAMÍ DE SUSQUEDA A OSOR ÉS UN CAMÍ DE FERRADURA AMB UNA AMPLADA MITJANA DE
 
 <!-- pàgina 191 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 76 
 
 ||**FITXA. VIES**|**Código Bien**<br>**PÚBLIQUES**||**88**|
 |---|---|---|---|---|
@@ -5119,7 +4960,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 76
 
 <!-- pàgina 192 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 77 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**88**|
@@ -5155,7 +4995,6 @@ AL POUM EL CAMÍ ESTÀ PARCIALMENT INCLÒS DINS LA XARXA D'ITINERARIS PAISATGÍS
 
 <!-- pàgina 193 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 78 
 
 ||**FITXA. VIES**|**Código Bien**<br>**PÚBLIQUES**||**89**|
 |---|---|---|---|---|
@@ -5188,7 +5027,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 78
 
 <!-- pàgina 194 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 79 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**89**|
@@ -5215,7 +5053,6 @@ EL CAMÍ HISTÒRIC ESTÀ DOCUMENTAT CARTOGRÀFICAMENT AL MAPA DEL MONTSENY, LES 
 
 <!-- pàgina 195 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 80 
 
 ||**FITXA. VIES**|**Código Bien**<br>**PÚBLIQUES**||**90**|
 |---|---|---|---|---|
@@ -5248,7 +5085,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 80
 
 <!-- pàgina 196 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 81 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**90**|
@@ -5285,7 +5121,6 @@ AL POUM EL CAMÍ ESTÀ INCLÒS DINS LA XARXA COMPLEMENTÀRIA (X3P: XARXA VIÀRIA
 
 <!-- pàgina 197 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 82 
 
 ||**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**||**91**||
 |---|---|---|---|---|---|---|
@@ -5318,7 +5153,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 82
 
 <!-- pàgina 198 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 83 
 
 
 ||**FITXA.**|**VIES PÚBLIQUES**||**Código Bien**|**91**|
@@ -5341,7 +5175,6 @@ AL POUM EL CAMÍ ESTÀ PARCIALMENT INCLÒS DINS LA XARXA D'ITINERARIS PAISATGÍS
 
 <!-- pàgina 199 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 84 
 
 ||**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**||**92**||
 |---|---|---|---|---|---|---|
@@ -5374,7 +5207,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 84
 
 <!-- pàgina 200 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 85 
 
 
 ||**FITXA.**|**VIES PÚBLIQUES**||**Código Bien**|**92**|
@@ -5393,7 +5225,6 @@ AL POUM EL CAMÍ ESTÀ PARCIALMENT INCLÒS DINS LA XARXA D'ITINERARIS PAISATGÍS
 
 <!-- pàgina 201 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 86 
 
 
 ||**FITXA. VIES**|**PÚBLIQUES**||**Código Bien**||**93**||
@@ -5427,7 +5258,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 86
 
 <!-- pàgina 202 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 87 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**93**|
@@ -5449,7 +5279,6 @@ EL CAMÍ FIGURA AL CADASTRE ANTIC DE LES PLANES D'HOSTOLES, DIBUIXAT DAMUNT DEL 
 
 <!-- pàgina 203 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 88 
 
 
 |**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**||**94**||
@@ -5483,7 +5312,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 88
 
 <!-- pàgina 204 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 89 
 
 
 ||**FITXA.**|**VIES PÚBLIQUES**||**Código Bien**|**94**|
@@ -5502,7 +5330,6 @@ EL CAMÍ FIGURA AL PRIMER MAPA OFICIAL DEL TERME MUNICIPAL DE SUSQUEDA, LA PLANI
 
 <!-- pàgina 205 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 90 
 
 ||**FITXA. VIES**|**PÚBLIQUES**||**Código Bien**||**95**|
 |---|---|---|---|---|---|---|
@@ -5535,7 +5362,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 90
 
 <!-- pàgina 206 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 91 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**95**|
@@ -5565,7 +5391,6 @@ I TAMBÉ CONSTA AL QUADERN DEL INSTITUTO GEOGRÁFICO, DE L'ANY 1928, QUE ACOMPAN
 
 <!-- pàgina 207 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 92 
 
 ||**FITXA. VIES**|**Código Bien**<br>**PÚBLIQUES**||**96**|
 |---|---|---|---|---|
@@ -5598,7 +5423,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 92
 
 <!-- pàgina 208 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 93 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**96**|
@@ -5624,7 +5448,6 @@ D'ACORD AMB LA DESCRIPCIÓ REGISTRAL DE LA FINCA 413, QUE COMPRÈN LA PRESA I L'
 
 <!-- pàgina 209 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 94 
 
 ||**FITXA. VIES**|<br>**PÚBLIQUES**|**Código Bien**|**97**||
 |---|---|---|---|---|---|
@@ -5657,7 +5480,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 94
 
 <!-- pàgina 210 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 95 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**97**|
@@ -5694,7 +5516,6 @@ AL POUM DE SUSQUEDA EL CAMÍ ESTÀ INCLÒS DINS LA XARXA BÀSICA LOCAL (X2): CON
 
 <!-- pàgina 211 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 96 
 
 ||**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**||**98**|
 |---|---|---|---|---|---|
@@ -5727,7 +5548,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 96
 
 <!-- pàgina 212 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 97 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**98**|
@@ -5763,7 +5583,6 @@ Fecha Obtención 08/11/2023 14:20<br>Pág. 98<br>FITXA. VIES PÚBLIQUES Código 
 
 <!-- pàgina 214 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 99 
 
 
 ||**FITXA.**|**VIES PÚBLIQUES**||**Código Bien**|**99**|
@@ -5780,7 +5599,6 @@ EL CAMÍ DE LA CINGLE DEL FAR ÉS UN CAMÍ QUE DONA ACCÉS AL SANTUARI DE LA MAR
 
 <!-- pàgina 215 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 100 
 
 
 ||**FITXA. VIES**|**Código Bien**<br>**PÚBLIQUES**||**100**|
@@ -5814,7 +5632,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 100
 
 <!-- pàgina 216 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 101 
 
 
 ||**FITXA**|**. VIES PÚBLIQUES**||**Código Bien**||**100**|
@@ -5833,7 +5650,6 @@ A AQUESTA SECCIÓ DEL CAMÍ, AMB CARÀCTER GENERAL, SÓN D'APLICACIÓ LES MATEIX
 
 <!-- pàgina 217 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 102 
 
 ||**FITXA. VIES**|**Código Bien**<br>**PÚBLIQUES**|**1**|**01**|
 |---|---|---|---|---|
@@ -5866,7 +5682,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 102
 
 <!-- pàgina 218 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 103 
 
 
 ||**FITXA**|**. VIES PÚBLIQUES**||**Código Bien**||**101**|
@@ -5885,7 +5700,6 @@ EL CAMÍ PROPORCIONA UN ACCÉS DIRECTE AL COLL DE CONDREU SORTINT DEL GRAU DEL G
 
 <!-- pàgina 219 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 104 
 
 ||**FITXA. VIES**|<br>**PÚBLIQUES**|**Código Bien**||**102**|
 |---|---|---|---|---|---|
@@ -5918,7 +5732,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 104
 
 <!-- pàgina 220 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 105 
 
 
 ||**FITXA**|**. VIES PÚBLIQUES**||**Código Bien**||**102**|
@@ -5935,7 +5748,6 @@ D'ACORD AMB LA TRADICIÓ ORAL, EL CAMÍ DE LA TRIA A LA CODINA CORRESPON AL CAM�
 
 <!-- pàgina 221 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 106 
 
 
 ||**FITXA. VIES**|**PÚBLIQUES**|**Código Bien**|**1**|**03**||
@@ -5969,7 +5781,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 106
 
 <!-- pàgina 222 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 107 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**103**|
@@ -5997,7 +5808,6 @@ EL CAMÍ FIGURA AL CADASTRE ANTIC, DIBUIXAT DAMUNT DEL VOL DE 1954. AL MAPA PARC
 
 <!-- pàgina 223 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 108 
 
 
 |**FITXA. VIES**|**PÚBLIQUES**|||**Código Bien**|**108**||
@@ -6031,7 +5841,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 108
 
 <!-- pàgina 224 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 109 
 
 
 ||**FITXA**|**. VIES PÚBLIQUES**||**Código Bien**||**108**|
@@ -6050,7 +5859,6 @@ Fecha Obtención 08/11/2023 14:20<br>Pág. 110<br>FITXA. VIES PÚBLIQUES Código
 
 <!-- pàgina 226 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 111 
 
 
 ||**FITXA**|**. VIES PÚBLIQUES**||**Código Bien**||**109**|
@@ -6069,7 +5877,6 @@ Fecha Obtención 08/11/2023 14:20<br>Pág. 112<br>FITXA. VIES PÚBLIQUES Código
 
 <!-- pàgina 228 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 113 
 
 
 ||**FITXA**|**. VIES PÚBLIQUES**||**Código Bien**||**110**|
@@ -6083,7 +5890,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 113
 
 <!-- pàgina 229 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 114 
 
 ||**FITX**|**A. VIES PÚBLIQUES**|||**Código Bien**|**111**|
 |---|---|---|---|---|---|---|
@@ -6116,7 +5922,6 @@ Fecha Obtención 08/11/2023 14:20 Pág. 114
 
 <!-- pàgina 230 -->
 
-Fecha Obtención 08/11/2023 14:20 Pág. 115 
 
 
 ||**FITXA**|**. VIES PÚBLIQUES**||**Código Bien**|**111**|
@@ -7549,7 +7354,6 @@ AQUEST BÉ RECULL TOTES LES INVERSIONS REALITZADES EN MOBILIARI GENERAL DE L'ANY
 
 <!-- pàgina 281 -->
 
-Fecha Obtención 08/11/2023 14:23 Pág. 1 
 
 ||**F**|**ICHA. VEHÍCULOS**|||**Código Bien**||**30**|
 |---|---|---|---|---|---|---|---|
@@ -7584,7 +7388,6 @@ Fecha Obtención 08/11/2023 14:23 Pág. 1
 
 <!-- pàgina 282 -->
 
-Fecha Obtención 08/11/2023 14:23 Pág. 2 
 
 |**FICHA. VEHÍCULOS**||**Código Bien**|**30**|
 |---|---|---|---|
@@ -7595,7 +7398,6 @@ Fecha Obtención 08/11/2023 14:23 Pág. 2
 
 <!-- pàgina 283 -->
 
-Fecha Obtención 08/11/2023 14:21 Pág. 1 
 
 
 **FICHA. BIENES HISTÓRICO-ARTÍSTICOS Código Bien 56** 
@@ -7625,7 +7427,6 @@ Fecha Obtención 08/11/2023 14:21 Pág. 1
 
 <!-- pàgina 284 -->
 
-Fecha Obtención 08/11/2023 14:21 Pág. 2 
 
 
 |**FI**|**CHA. BIENES HISTÓRICO-ARTÍSTICOS**|**Có**|**digo Bien**||**56**|
@@ -7656,7 +7457,6 @@ Fecha Obtención 08/11/2023 14:21 Pág. 2
 
 <!-- pàgina 285 -->
 
-Fecha Obtención 08/11/2023 14:21 Pág. 3 
 
 ||**FICHA. BIEN**|**ES HISTÓRICO-ARTÍSTICOS**||**Código Bien**||**56**||
 |---|---|---|---|---|---|---|---|

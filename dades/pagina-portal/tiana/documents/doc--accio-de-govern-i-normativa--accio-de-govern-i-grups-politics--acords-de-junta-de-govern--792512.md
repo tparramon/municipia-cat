@@ -48,7 +48,6 @@ JGL071222
 
 <!-- pàgina 2 -->
 
-JGL071222 
 
 **<mark>9.- EXPEDIENT 3284/2022. DESPESA DECORACIÓ FIRA DE NADAL</mark>** 
 
@@ -82,7 +81,6 @@ JGL071222
 
 <!-- pàgina 3 -->
 
-JGL071222 
 
 # **<mark>---------------------</mark>** 
 
@@ -112,7 +110,6 @@ JGL071222
 
 <!-- pàgina 4 -->
 
-JGL071222 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -143,7 +140,6 @@ JGL071222
 
 <!-- pàgina 5 -->
 
-JGL071222 
 
 <mark>Vista la proposta presentada per Décimo Arte, obrant a l’expedient.</mark> 
 
@@ -173,7 +169,6 @@ JGL071222
 
 <!-- pàgina 6 -->
 
-JGL071222 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures: 13218.</mark> 
 
@@ -203,7 +198,6 @@ JGL071222
 
 <!-- pàgina 7 -->
 
-JGL071222 
 
 # **<mark>ACORDA:</mark>** 
 
@@ -237,7 +231,6 @@ JGL071222
 
 <!-- pàgina 8 -->
 
-JGL071222 
 
 <mark>l´Ajuntament de Tiana de data 30 d'agost de 2022.</mark> 
 
@@ -268,7 +261,6 @@ JGL071222
 
 <!-- pàgina 9 -->
 
-JGL071222 
 
 <mark>contractació d'un espectacle infantil a la Fira de Nadal.</mark> 
 
@@ -298,7 +290,6 @@ JGL071222
 
 <!-- pàgina 10 -->
 
-JGL071222 
 
 **<mark>Tercer.</mark>** <mark>Notificar a l’interessat amb el peu de recurs que correspongui.</mark> **<mark>Quart.</mark>** <mark>Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures: AD 13395.</mark> 
 
@@ -328,7 +319,6 @@ JGL071222
 
 <!-- pàgina 11 -->
 
-JGL071222 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -390,7 +380,6 @@ JGL071222
 
 <!-- pàgina 13 -->
 
-JGL071222 
 
 <mark>Per acord del Ple de l’Ajuntament del dia 5 de juliol de 2022 es van aprovar les bases reguladores d’ajuts municipals per al curs escolar 2022-2023, corresponents a escolarització (llibres de text, material fungible i sortides curriculars) de segon cicle d’educació infantil, primària i secundària, obrint-se la corresponent convocatòria.</mark> 
 
@@ -412,7 +401,6 @@ JGL071222
 
 <!-- pàgina 14 -->
 
-JGL071222 
 
 <mark>les bases reguladores d’ajuts municipals per al curs escolar 2022-2023, corresponents a menjador i escolarització (llibres de text, material fungible i sortides curriculars) de segon cicle d’educació infantil, primària i secundària, obrint-se la corresponent convocatòria.</mark> 
 
@@ -436,7 +424,6 @@ JGL071222
 
 <!-- pàgina 15 -->
 
-JGL071222 
 
 <mark>Vista la proposta presentada per FOODLONA, S.L., obrant a l’expedient.</mark> 
 
@@ -466,7 +453,6 @@ JGL071222
 
 <!-- pàgina 16 -->
 
-JGL071222 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures: 220220013117.</mark> 
 
@@ -494,7 +480,6 @@ JGL071222
 
 <!-- pàgina 17 -->
 
-JGL071222 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -528,7 +513,6 @@ JGL071222
 
 <!-- pàgina 18 -->
 
-JGL071222 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 30 d'agost de 2022.</mark> 
 
@@ -555,7 +539,6 @@ JGL071222
 
 <!-- pàgina 19 -->
 
-JGL071222 
 
 # **<mark>16.- EXPEDIENT 2940/2022. DESPESA ELABORACIÓ DEL DASHBOARD D’INDICADORS MUNICIPALS.</mark>** 
 
@@ -587,7 +570,6 @@ JGL071222
 
 <!-- pàgina 20 -->
 
-JGL071222 
 
 <mark>31 d’octubre.</mark> 
 
@@ -623,7 +605,6 @@ JGL071222
 
 <!-- pàgina 21 -->
 
-JGL071222 
 
 <mark>Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -653,7 +634,6 @@ JGL071222
 
 <!-- pàgina 22 -->
 
-JGL071222 
 
 <mark>l’expedient.</mark> 
 
@@ -681,7 +661,6 @@ JGL071222
 
 <!-- pàgina 23 -->
 
-JGL071222 
 
 **<mark>Tercer.</mark>** <mark>Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -711,7 +690,6 @@ JGL071222
 
 <!-- pàgina 24 -->
 
-JGL071222 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -738,7 +716,6 @@ JGL071222
 
 <!-- pàgina 25 -->
 
-JGL071222 
 
 
 # **<mark>Valor estimat del contracte</mark>** <mark>: 53.902,80 euros.</mark> 
@@ -757,7 +734,6 @@ JGL071222
 
 <!-- pàgina 26 -->
 
-JGL071222 
 
 <mark>posteriors; i demés disposicions concordants i de legal aplicació.</mark> 
 
@@ -778,7 +754,6 @@ JGL071222
 
 <!-- pàgina 27 -->
 
-JGL071222 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -881,7 +856,6 @@ _<mark>8. Caldrà desmantellar tota la instal.lació que quedi fora de server i 
 
 <!-- pàgina 30 -->
 
-JGL071222 
 
 <mark>contractació CT/SV-40/22 incoat per a la contractació mixta del subministrament, instal·lació i posada en marxa i servei de manteniment d'un gestor de cues d'espera per a la nova Oficina d’Atenció al Ciutadà de l'Ajuntament de Tiana.</mark> 
 
@@ -903,7 +877,6 @@ JGL071222
 
 <!-- pàgina 31 -->
 
-JGL071222 
 
 <mark>Per la present, de conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, del 25 d’abril, la Junta de Govern Local</mark> 
 
@@ -922,7 +895,6 @@ JGL071222
 
 <!-- pàgina 32 -->
 
-JGL071222 
 
 <mark>s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0.</mark> 
 
@@ -948,7 +920,6 @@ JGL071222
 
 <!-- pàgina 33 -->
 
-JGL071222 
 
 **<mark>PRIMER.- Aprovar</mark>** <mark>el conveni de col·laboració entre l’AMB i l’Ajuntament per definir el marc de relació  segons el qual es durà a terme la instal·lació, explotació i manteniment de punts de recàrrega per a vehicles  elèctrics situats a la via pública del municipi de Tiana , segons figura a l’annex I del Conveni.</mark> 
 

@@ -81,7 +81,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 ordenances urbanístiques municipals, subjectes a sanció de conformitat amb el que
 estableixen aquesta Llei i el reglament que la desplegui, han de donar lloc a les actuacions
@@ -154,7 +153,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 107.1 Els òrgans competents per incoar procediments de protecció de la legalitat urbanística
 vuinerada són: ,
@@ -226,7 +224,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 — —Projecte visat per arquitecte, amb memòries i justificacions normatives,
 estudi bàsic de seguretat i salut, plànols, fotografies i pressupost.

@@ -55,8 +55,6 @@ rebudes, el Consell de Presidència va acordar subvencionar les seguents actuaci
 
 <!-- pàgina 2 -->
 
-Consell Comarcal
-Berguedà
 
 Acció subvencionable a: Actuacions en camins d'accés a nuclis, habitatges disseminats
 
@@ -110,8 +108,6 @@ finalitat de facilitar la gestió Sant Julià de Cerdanyola, Santa
 
 <!-- pàgina 3 -->
 
-Consell Comarcal
-Berguedà
 
 ramadera extensiva de vaquí i fer- Maria de Merlès, Vallcebre,
 la compatible amb altres usos. Viver i Serrateix, Capolat, la
@@ -158,8 +154,6 @@ Il. Licitar i executar les actuacions.
 
 <!-- pàgina 4 -->
 
-Consell Comarcal
-Berguedà
 
 ll. Comunicar a l'Ajuntament tota desviació pressupostària que pugui sorgir, que l'haurà
 d'autoritzar abans que aquesta sigui executada.
@@ -216,9 +210,7 @@ RELACIÓ DE LES ACTUACIONS/ MUNICIPI
 
 sé
 
-Consell Comarcal
 
-Berguedà
 
 Arranjament de diversos trams
 del camí Ral de Berga a
@@ -246,7 +238,6 @@ Asfaltat d'un tram del camí del .
 8 Congost Gósol 21.780,00€ /j 47.500,00 € 0,00€
 Arranjament del camí del Guardiola
 comes tiri de 29.660,86 € J 21.780,00 € 0,00€
-Berguedà
 10 Camí de Pla de Caus Montclar 1 20.342,91 € / 29.660,86 € 0,00€
 Reparació de paviment de
 11I diversos trams delcamí de la i Montmajori 43.685,66 € J 20.342,91 € 0,00€
@@ -276,9 +267,7 @@ AJUNTAMENTS
 
 ò
 
-Consell Comarcal
 
-Berguedà
 
 Subministrament
 de vint-i-tres
@@ -328,8 +317,6 @@ de muntanya i a l'Aran per a l'any 2023,
 
 <!-- pàgina 7 -->
 
-Consell Comarcal
-Berguedà
 
 l, en prova de conformitat, les parts signen digitalment
 

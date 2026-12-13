@@ -54,7 +54,6 @@ JGL130919
 
 <!-- pàgina 2 -->
 
-JGL130919 
 
 <mark>mediambientals que tindrà efectes a partir del dia 1 d’octubre de 2019, que implica, per mandat legal, el traspàs automàtic a la seva filial FCC Medio Ambiente S.A., de tots els seus actius i contractes, inclòs el contracte del servei públic de recollida i trasllat dels residus sòlids urbans i de la neteja viària subscrit amb aquest ajuntament.</mark> 
 
@@ -78,7 +77,6 @@ JGL130919
 
 <!-- pàgina 3 -->
 
-JGL130919 
 
 <mark>d’ordenança reguladora de sorolls i vibracions a càrrec d’AXIOMA CONSULTORS ACÚSTICS (B-17686320). (Exp. 1776/19)</mark> 
 
@@ -105,7 +103,6 @@ JGL130919
 
 <!-- pàgina 4 -->
 
-JGL130919 
 
 **<mark>- Exp. 1675/19.-</mark>** <mark>Autoritzar a Nedgia Catalunya, S.A., de conformitat amb l’informe emès per l’Enginyer Municipal, per realitzar treballs consistents en obrir una rasa de 0,4 x 1m per a la instal·lació d’una escomesa de gas al Cr. Castellar, 12, segons documentació presentada.</mark> 
 
@@ -133,7 +130,6 @@ JGL130919
 
 <!-- pàgina 5 -->
 
-JGL130919 
 
 <mark>consistents en la instal•lació solar fotovoltaica per aprofitament elèctric, segons projecte presentat.</mark> 
 
@@ -162,7 +158,6 @@ JGL130919
 
 <!-- pàgina 6 -->
 
-JGL130919 
 
 **<mark>- Exp. 1592/19.-</mark>** <mark>Autoritzar a VDF, per realitzar a la finca sita al Cr. València, XX, treballs consistents en substituir escala de ferro d'accés al soterrani.</mark> 
 
@@ -192,7 +187,6 @@ JGL130919
 
 <!-- pàgina 7 -->
 
-JGL130919 
 
 <mark>Aquest document no autoritza el muntatge de bastida.</mark> 
 
@@ -220,7 +214,6 @@ JGL130919
 
 <!-- pàgina 8 -->
 
-JGL130919 
 
 <mark>L'autorització resta condicionada a la conformitat de la comunitat de propietaris en la forma legalment o estatutària establerta.</mark> 
 
@@ -248,7 +241,6 @@ JGL130919
 
 <!-- pàgina 9 -->
 
-JGL130919 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -271,7 +263,6 @@ JGL130919
 
 <!-- pàgina 10 -->
 
-JGL130919 
 
 # **<mark>Exp. 1063/19</mark>** 
 

@@ -97,7 +97,6 @@ L’article 3.d) de la LDH defineix l’habitatge buit com el que està desocupa
 
 Segons l’article 41.3 de la LDH, l’administració ha d’incoar un expedient administratiu que impulsi els actes d’instrucció necessaris per a determinar els fets sobre els quals ha de dictar resolució. 
 
-Pla per a la mobilització d’habitatges buits-Programa d’inspecció 2017 – 2018 
 
 4
 
@@ -155,7 +154,6 @@ Sense voluntat d’enumeració exhaustiva, es podran valorar també altres indic
 
 ## III. **Audiència** 
 
-Pla per a la mobilització d’habitatges buits-Programa d’inspecció 2017 – 2018 
 
 5
 
@@ -189,7 +187,6 @@ El suport públic per complir amb el deure de conservació i rehabilitació anir
 
 - 1) Col·laboració en situacions d’impossibilitat econòmica de fer-ho per part del propietari, mitjançant concessió de subvencions per a actuacions de rehabilitació d’habitatges desocupats 
 
-Pla per a la mobilització d’habitatges buits-Programa d’inspecció 2017 – 2018 
 
 6
 
@@ -231,7 +228,6 @@ Lloguer d’habitatges a través del a Xarxa de Mediació del Lloguer Social. Pr
 
 - e) Rehabilitació i control d’habitabilitat: 
 
-Pla per a la mobilització d’habitatges buits-Programa d’inspecció 2017 – 2018 
 
 7
 
@@ -265,7 +261,6 @@ Aquest programa d’inspecció té una durada per als anys 2017-2018.
 
 Amb la finalitat de reforçar la igualtat de tracte dels ciutadans establert a l’article 14 de la Constitució Espanyola i evitar l’arbitrarietat, s’ha elaborat aquest programa que estableix i justifica els objectius preferents per assolir el mandat contingut als articles 41.3 i 42.1 de la Llei 18/2007, del dret a l’habitatge, relatius a la detecció d’utilitzacions i situacions anòmales dels habitatges consistents en la seva desocupació permanent i injustificada, i a la seva necessitat de potenciar la 
 
-Pla per a la mobilització d’habitatges buits-Programa d’inspecció 2017 – 2018 
 
 8
 
@@ -299,7 +294,6 @@ Caldrà comprovar també, si s’escau, a les companyies de serveis dels consums
 
 - c) SEGUIMENT DELS HABITATGES OBJECTE D’EXPEDIENT: Caldrà efectuar un seguiment de l’estat d’ocupació dels habitatges en situació d’utilització anòmala, procedint a la comprovació periòdica de les dades obtingudes així com inspeccions in situ. 
 
-Pla per a la mobilització d’habitatges buits-Programa d’inspecció 2017 – 2018 
 
 9
 
@@ -347,7 +341,6 @@ Per això, es proposen diferents actuacions, tant de les entitats financeres com
 
 a) Oferir habitatges de lloguer a preu social (100-200€) 
 
-Pla per a la mobilització d’habitatges buits-Programa d’inspecció 2017 – 2018 
 
 10
 
@@ -391,7 +384,6 @@ El Pla  per a la mobilització d’habitatges buits redactat, es  desenvoluparà
 
 Atès que l'Administració local, de conformitat amb el que disposen l’article 84.2.b) de l’Estatut d’autonomia de Catalunya, l’article 8 de la Llei 18/2007, del 28 de desembre, del dret a l’habitatge i l’article 2.1 de la Llei d’expropiació forçosa, té potestat per procedir a expropiar forçosament l’ús temporal d’habitatges buits per dotar-se d’un parc social d’habitatges assequibles de lloguer, segons prescriu l’article 15 de la Llei 4/2016, del 23 de desembre, de mesures de protecció del dret a l’habitatge de les persones en risc d’exclusió residencial (en endavant Llei 4/2016), per 
 
-Pla per a la mobilització d’habitatges buits-Programa d’inspecció 2017 – 2018 
 
 11
 
@@ -429,7 +421,6 @@ L’import de l’expropiació temporal es determina mitjançant l’acord de le
 
 - Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text refós de la Llei municipal i de règim local de Catalunya (TRLMRLC). 
 
-Pla per a la mobilització d’habitatges buits-Programa d’inspecció 2017 – 2018 
 
 12
 
@@ -493,7 +484,6 @@ Aquest procediment consta dels següents tràmits:
 
 - Certificat de la Secretaria sobre les al·legacions presentades 
 
-Pla per a la mobilització d’habitatges buits-Programa d’inspecció 2017 – 2018 
 
 13
 
@@ -535,7 +525,6 @@ Providència de l’Alcaldia Informe de la Secretaria Resolució de l’Alcaldia
 
 Providència de l’Alcaldia Informe de la Secretaria Resolució de l’Alcaldia Requeriment als interessats Diligència d’entrada Informe dels serveis tècnics municipals Informe de la Intervenció Dictamen de la Comissió Informativa Acord del Ple: full d’apreuament municipal Comunicació als interessats Diligència d’entrada Escrit de remissió d’expedient al Jurat d’Expropiació de Catalunya 
 
-Pla per a la mobilització d’habitatges buits-Programa d’inspecció 2017 – 2018 
 
 14
 
@@ -561,7 +550,6 @@ Jordi  Xena  i  Ibáñez
 
 Aquest pla ha estat aprovat pel Ple de l’ajuntament en sessió de data 25 de maig de 2017, i s’ha publicat en el BOPB de data 9 de juny de 2017. 
 
-Pla per a la mobilització d’habitatges buits-Programa d’inspecció 2017 – 2018 
 
 15
 

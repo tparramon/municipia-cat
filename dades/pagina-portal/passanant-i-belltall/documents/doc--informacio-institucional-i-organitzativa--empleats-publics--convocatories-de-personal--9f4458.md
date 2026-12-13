@@ -111,7 +111,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 Maria Carmen Cuenca Medina - DNI ** (TCAT) el dia 30/10/2024 a les 11:14:40, Ana Elena Alfageme Ruiz - DNI ** (SIG) el dia 30/10/2024 a les 12:20:54
- i Antonio Garcia Jimenez - DNI ** (TCAT) el dia 30/10/2024 a les 14:27:25
 ```
 
 <!-- pàgina 3 -->
@@ -168,7 +167,6 @@ Formular la proposta de contractació a l’Alcaldia d’aquest Ens, com a perso
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 Maria Carmen Cuenca Medina - DNI ** (TCAT) el dia 30/10/2024 a les 11:14:40, Ana Elena Alfageme Ruiz - DNI ** (SIG) el dia 30/10/2024 a les 12:20:54
- i Antonio Garcia Jimenez - DNI ** (TCAT) el dia 30/10/2024 a les 14:27:25
 ```
 
 <!-- pàgina 4 -->
@@ -198,6 +196,5 @@ Anna Elena Alfageme i Ruiz Antoni Garcia i Jiménez Maria Carmen Cuenca i Medina
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 Maria Carmen Cuenca Medina - DNI ** (TCAT) el dia 30/10/2024 a les 11:14:40, Ana Elena Alfageme Ruiz - DNI ** (SIG) el dia 30/10/2024 a les 12:20:54
- i Antonio Garcia Jimenez - DNI ** (TCAT) el dia 30/10/2024 a les 14:27:25
 ```
 

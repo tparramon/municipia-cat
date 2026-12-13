@@ -78,7 +78,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Eco
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
@@ -375,7 +374,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Des
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
@@ -556,7 +554,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Des
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
@@ -867,7 +864,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Des
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
@@ -1065,7 +1061,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Des
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
 
 
 https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/DesgloseIG.aspx?T=G&C=69 
@@ -1076,7 +1071,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Des
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
@@ -1129,7 +1123,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Rem
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
 
 
 https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/RemanenteActual.aspx 
@@ -1142,9 +1135,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Rem
 
 Entidad Local:
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
 09-08-067-AA-000  iCentelles
 
@@ -1203,7 +1194,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/An
 
 11/8/2020 Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
 Entidad Local:
 
@@ -1284,7 +1274,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
 
 **Saldo de obligaciones pendientres de aplicar al Presupuesto/Obligaciones reconocidas netas** 
 
@@ -1303,7 +1292,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 11/8/2020 Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
 Entidad Local:
 
@@ -1385,9 +1373,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 11/8/2020
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
 Entidad Local:
 
@@ -1462,7 +1448,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
 
 |Entidades no dependientes|0,00|0,00|0,00|0,00|
 |---|---|---|---|---|
@@ -1496,7 +1481,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 11/8/2020 Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
 Entidad Local:
 
@@ -1579,7 +1563,6 @@ Entidades dependientes de la 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
 
 |corporación local (clasificadas como<br>Admin Pub)|||||||||||
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -1615,7 +1598,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/F1_
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
 
 
 # **Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
@@ -1679,7 +1661,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
@@ -1748,7 +1729,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
 
 |**de gasto**|**Reconocidas Netas**|**Reconocidas Netas**|
 |---|---|---|
@@ -1783,7 +1763,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 11/8/2020 Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
 Entidad Local:
 
@@ -1840,7 +1819,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/An
 
 11/8/2020 Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
 Entidad Local: /09-08-067-AA-000) (Centelles
 
@@ -1876,9 +1854,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales20 1 9/aspx/A
 
 11/8/2020
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
 Entidad Local: /09-08-067-AA-000/) (Centelles
 
@@ -1942,7 +1918,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/An
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
 
 a que se refiere este cuestionario y el importe total del gasto presupuestario (realizado y a realizar). 
 
@@ -1967,7 +1942,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
 
 
 # **Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
@@ -2012,7 +1986,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Med
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
 
 No 
 

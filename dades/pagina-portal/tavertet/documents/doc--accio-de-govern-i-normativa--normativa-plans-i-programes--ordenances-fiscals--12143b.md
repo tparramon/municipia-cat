@@ -63,7 +63,6 @@ Una vegada acceptada per l'Administració la sol·licitud de divisió, les dades
 
 <!-- pàgina 2 -->
 
-Dimarts, 31 de desembre de 2013 
 
 
 2.4. En els supòsits de separació matrimonial judicial, anul·lació o divorci, amb atribució de l'ús de l'habitatge a un dels cotitulars, es pot sol·licitar l'alteració de l'ordre dels subjectes passius per a fer constar, en primer lloc, qui és beneficiari de l'ús. 
@@ -175,7 +174,6 @@ La potència fiscal expressada en cavalls fiscals és l'establerta d'acord amb e
 
 <!-- pàgina 4 -->
 
-Dimarts, 31 de desembre de 2013 
 
 
 Llevat de determinació legal en contra, per a la determinació de les diverses classes de vehicles s'estarà al que es disposa en el Reglament general de vehicles. 
@@ -211,7 +209,6 @@ En la posterior transmissió dels esmentats terrenys s'entendrà que el nombre d
 
 <!-- pàgina 5 -->
 
-Dimarts, 31 de desembre de 2013 
 
 
 ## Article 6. Beneficis fiscals de concessió potestativa o quantia variable. 

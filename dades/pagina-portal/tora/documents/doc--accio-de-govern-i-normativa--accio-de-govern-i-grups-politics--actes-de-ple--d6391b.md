@@ -80,7 +80,6 @@ Tot seguit, el Sr. Alcalde manifesta que l’ordre del dia queda configurat de l
 
 2 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -120,7 +119,6 @@ Per resolució d’alcaldia, s’incoa l’expedient de modificació de pressupo
 
 3 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -158,7 +156,6 @@ Crèdit extraordinari: Altes en aplicacions de despesa
 
 4 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -199,7 +196,6 @@ En data 14 desembre de 2021 i registre d’entrada núm. 2021/1188, l’Associac
 
 5 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -237,7 +233,6 @@ Atès tot el que s’ha exposat, es proposa que el ple de l’Ajuntament de Tor�
 
 6 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -269,7 +264,6 @@ _“ APROVACIÓ,   SI   S’ESCAU,  DE    LA    MO DIFICACI Ó    D EL   RÈGIM 
 
 7 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -277,7 +271,6 @@ _1. El 5 de juliol de 2019, el Ple va adoptar, entre altres, l’acord relatiu a
 
 8 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -310,7 +303,6 @@ _Per tot l’exposat, es proposa al Ple de la Corporació l’adopció dels seg�
 
 9 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -341,7 +333,6 @@ La Sra. Mercè VALLS i QUEROL portaveu del Grup municipal de Junts per Torà (JU
 
 10 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -379,7 +370,6 @@ D’acord  amb  els  antecedents  i  fonaments  de  dret  indicats,  es  proposa
 
 11 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -394,7 +384,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 11 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -414,11 +403,9 @@ El Sr. Alcalde diu que es per poder pagar les liquidacions de contractes de treb
 
 12 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 13
 
@@ -460,7 +447,6 @@ La Sra. Mercè VALLS QUEROL diu que és insuficient que es vagi a recollir el di
 
 La Sra. Mercè VALLS QUEROL, diu que hi ha una sèrie de mesures a fer per la deixalleria que hi ha. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 15
 
@@ -494,7 +480,6 @@ El Sr. Alcalde li diu que tot i que no se li votarà a favor també diu que aque
 
 **Vots  en  contra:  5  dels  regidors** (  el  Sr.  Magí  Coscollola  i  Andreu,  el  Sr.  Joan  CLOSA  i VILADRICH,  el  Sr.  Francesc  Xavier  NIÑEROLA  i  XUCLÀ  del  Grup  municipal  d’Esquerra Republicana de Catalunya – Acord Municipal (ERC-AM) i la Sra. Isabel TORRES CRESPO i la Sra. Montserrat MIRÓ FOIX del Grup municipal d’Endavant Torà- Primàries Catalunya ( PRIMÀRIES)). 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 16
 
@@ -557,7 +542,6 @@ El Sr. Alcalde diu que si s’abstenen la moció quedaria aprovada.
 
 **Acord:** Aprovar la proposta d’acord que tot seguit es transcriu **,** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 18
 
@@ -619,7 +603,6 @@ De conformitat amb el que estableix l’article 42 del Reglament d'Organització
 
 **<u>NÚMERO DATA TÍTOL</u>** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 20
 
@@ -659,7 +642,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |215/2021|27/12/2021|Aprovació  de  la  setena  modificació  del  pressupost  per  generació<br>d'ingressos|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 21
 
@@ -691,7 +673,6 @@ Segon- Donar compte de la sentència número 382/2021 del Jutjat Contenciós Adm
 
 Donat que en data 11 de març de 2020 es va dictar sentència pel Jutjat Contenciós Administratiu número 1 de Lleida en el present procediment i davant la qual L’Ajuntament va interposar recurs d’apel·lació, que un cop admès i efectuada la corresponent tramitació, es va dictar sentència pel TSJ de Catalunya en data 13 de juliol de 2021 notificada al JCA número 1 de Lleida el 8 d’octubre de 2021 en què es resolia _“Estimar el presente recurso de apelación, declarando la nulidad de pleno derecho de la sentencia de instancia. Devolver las actuaciones al Juzgado Contencioso Administrativo Nº 1 de Lleida para que proceda a dar cumplimiento al trámite de alegaciones del artículo 33.2 LJCA”._ En data 16 de desembre de 2021 recau sentència número 382/2021 del Jutjat Contenciós Administratiu número 1 de Lleida que declara la inadmissibilitat del RCA de lesivitat 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 22
 
@@ -721,7 +702,6 @@ Diu que es va intentar posar-ho al pressupost i al no poder ser així llavors es
 
 El Sr. Alcalde diu que una d’aquestes partides aprovades ja hi ha una primera valoració. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 23
 
@@ -779,7 +759,6 @@ El Sr. Alcalde diu que una part de les masies del municipi, com és la masia de 
 
 El Sr. Alcalde diu que és un veí de l’altre costat que no deixa connectar. Essent les 00:25 s’incorporà a la sessió el Sr. Francesc Xavier NIÑEROLA XUCLÀ. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 24
 
@@ -821,7 +800,6 @@ Essent les 00:40 h  es donen per finalitzades les intervencions dels regidors/es
 
 Tal com es tradició seguidament es transcriuen les intervencions del públic: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 25
 
@@ -833,7 +811,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 Essent les 00:45h acaben les intervencions del públic. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 26
 

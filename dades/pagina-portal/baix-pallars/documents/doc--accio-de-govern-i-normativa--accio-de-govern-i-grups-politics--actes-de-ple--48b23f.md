@@ -65,7 +65,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 5.- Informes d'Alcaldia.
 6.- Precs i preguntes.
@@ -112,7 +111,6 @@ XVIII de l'església de Sant Miquel de Bresca"
 
 l
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
@@ -120,7 +118,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 108/2015 — 27/11/15 Adjudicació de l'obra "Reparacions de paviment i
 proteccions al carrer Sant Sebastià de Gerri de la Sal"
@@ -162,7 +159,6 @@ membres que integren la Corporació, acorda:
 
 Primer.- Aprovar el límit de despesa no financera que es situa en 374.182,95 €.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -170,7 +166,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Segon.- Aprovar inicialment el Pressupost General d'aquest Ajuntament per
 l'exercici econòmic 2016, el qual resumit per capítols és el seguent:
@@ -220,14 +215,12 @@ TOTAL DESPESES........44u4u4auauuanunmuaninianminanananinianiniananininiinimarim
 4
 
 C/ Sant Sebastià, 1 — 25590 - Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 Tercer.- Aprovar inicialment la plantilla de personal, comprensiva de tots els llocs
 de treball.
@@ -268,8 +261,6 @@ Setè.- Remetre còpia de l'expedient d'aprovació del pressupost a l'Administra
 l'Estat, així com al Departament de Governació i Relacions Institucionals de la
 Generalitat de Catalunya.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificació, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
@@ -278,7 +269,6 @@ Puede ejercer sus derechos de acceso, rectificació, cancelación y oposición, 
 
 sr
 
-Ajuntament de Baix Pallars
 
 QUART.- SORTEIG DELS MEMBRES DE LA MESA ELECTORAL PER LES
 ELECCIONS AGRÀRIES DEL DIA 28 DE FEBRER DE 2016.
@@ -320,7 +310,6 @@ Quart.- Comunicar el present acord a l'Oficina del cens per a les eleccions agr�
 pel seu coneixement i als efectes oportuns.
 
 C/ Sant Sebastià, 1 — 25590 - Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
@@ -329,7 +318,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ds
 
-Ajuntament de Baix Pallars
 
 CINQUÈ.- INFORMES D'ALCALDIA.
 
@@ -352,8 +340,6 @@ CN. Ale:
 
 semino Laguia
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada

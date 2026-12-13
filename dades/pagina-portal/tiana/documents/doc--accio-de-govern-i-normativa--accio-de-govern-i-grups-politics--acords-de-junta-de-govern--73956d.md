@@ -54,7 +54,6 @@ Comunicació de la Junta de Govern de la Diputació aprovant el Programa Anual 2
 
 <!-- pàgina 2 -->
 
-JGL250419 
 
 Millora Forestal de l’Associació de Propietaris Forestals Serralada Litoral Central. 
 
@@ -78,7 +77,6 @@ Sra. Esther Pujol Martí, 1.179 euros; Sra. Núria Blasco Cervera, 945 euros; Sr
 
 <!-- pàgina 3 -->
 
-JGL250419 
 
 4.- Autorització de despeses: 
 
@@ -106,7 +104,6 @@ Caldrà aportar una fiança de 440 euros, en concepte de gestió de residus als 
 
 <!-- pàgina 4 -->
 
-JGL250419 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -138,7 +135,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 5 -->
 
-JGL250419 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -184,7 +180,6 @@ Superfície cadastral: 3.578,00 m2
 
 <!-- pàgina 6 -->
 
-JGL250419 
 
 Superfície mesurada: 3.737,70m2 
 
@@ -222,7 +217,6 @@ Restar assabentats de la comunicació de data 2 d'octubre de 2018 de la Sra. Raq
 
 <!-- pàgina 7 -->
 
-JGL250419 
 
 Complementari de Millora de l’Ocupabilitat 2019 (2a edició) aprovat per la Junta de Govern de la Diputació el dia 11 d’abril de 2019. 
 

@@ -54,7 +54,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 ASSISTENTS
 REGIDORS I REGIDORES ELECTES CANDIDATURES
@@ -98,7 +97,6 @@ Entitats Locals, es a dir, l'acta d'arqueig, justificants d'existències en met�
 valors de l'Ajuntament dipositats en la Caixa municipal i en Entitats Bancàries, així
 com la documentació relativa a l'Inventari del Patrimoni Municipal.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -108,7 +106,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ss
 
-Ajuntament de Baix Pallars
 
 Seguidament, per la senyora Secretària es procedeix a cridar als Regidors i
 Regidores electes de major i menor edat, amb l'objecte de constituir la Mesa d'edat,
@@ -156,14 +153,12 @@ de Baix Pallars, amb lleialtat al Rei, i guardar i fer guardar la Constitució
 com a norma fonamental de l'Estat2,"
 
 C/ Sant Sebastià, 1 — 25590 - Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 A continuació es procedeix per la senyora Secretària a nomenar cada un dels
 Regidors i Regidores, els quals, d'un en un, emeten el seu jurament o promesa de
@@ -220,7 +215,6 @@ CANDIDATS VOTS OBTINGUTS
 
 - Josep M. Semino Laguia 6
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -228,7 +222,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 Realitzat l'escrutini, i havent obtingut el regidor senyor Josep M. Semino Laguia la
 majoria absoluta de vots en la primera votació, és proclamat Alcalde per la Mesa
@@ -270,8 +263,6 @@ La Secretària
 
 ino Laguia
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.

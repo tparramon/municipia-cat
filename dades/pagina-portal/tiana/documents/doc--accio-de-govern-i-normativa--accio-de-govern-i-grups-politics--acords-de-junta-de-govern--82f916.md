@@ -88,7 +88,6 @@ Aprovar, a petició de la Regidoria de Drets Socials, la liquidació corresponen
 
 d'acord amb l'informe favorable d'intervenció. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **3.- EXPEDIENT 2560/2025. AJUTS MENJADOR CURS 2025-2026. ESCOLA LOLA ANGLADA I TIZIANA** 
 
@@ -116,7 +115,6 @@ Segon. Aprovar la disposició, obligació i el pagament dels ajuts amb càrrec a
 
 <!-- pàgina 4 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 2499/2025. AJUTS ESCOLARITZACIÓ I MENJADOR CURS 20252026. ESCOLA BRESSOL MUNICIPAL** 
 
@@ -142,7 +140,6 @@ Segon. Aprovar la disposició, obligació i el pagament dels ajuts amb càrrec a
 
 <!-- pàgina 5 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 2760/2025. AJUTS ACTIVITATS EXTRAESCOLARS CURS 20252026** 
 
@@ -162,7 +159,6 @@ Primer. Aprovar la relació F/2025/123 per un import total de 2.104,51 euros, qu
 
 Segon. Aprovar la disposició, obligació i el pagament dels ajuts amb càrrec a l’aplicació pressupostària 3200-48000 “Beques Àrea d’Educació”: A_2025-7504. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 614/2026. OCUPACIÓ DE LA VIA PÚBLICA PARADA ALIANÇA CATALANA PER LA DIADA DE SANT JORDI** 
 
@@ -202,7 +198,6 @@ Cinquè. Aquesta autorització quedarà sense efecte en cas d’incompliment de 
 
 Sisè. Notificar la presenta resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 523/2026. DESPESA. ABATIMENT CONTROLAT DE 14 EXEMPLARS DE POPULUS ALBA BOLLEANA AL CAMÍ DELS FRANCESOS** 
 
@@ -214,7 +209,6 @@ Tercer. Designar Antoni Tubau, tècnic de medi ambient, responsable del contract
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD220260000278. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 318/2026. DESPESA. DISSENY DE LA CARTELLERA DELS ACTES DEL 8M** 
 
@@ -230,7 +224,6 @@ Tercer. Designar Sara Torruella Martínez, dinamitzadora de joventut, responsabl
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD220260000276. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **11.- EXPEDIENT 591/2026. DESPESA. CONTRACTACIÓ ESPECTACLE "EL PARC"** 
 
@@ -242,7 +235,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220260000277. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **12.EXPEDIENT 598/2026. DESPESA. CONTRACTACIÓ ESPECTACLE "MOLTES MERCÈS"** 
 
@@ -258,7 +250,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220260000280. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **13.- EXPEDIENT 524/2026. DESPESA. SUBMINISTRAMENT DE 240 UNITATS DE BOSSES TOTE BAG, ADHESIUS, VINILS GENÈRICS, IMANTS I TARGETES** 
 
@@ -270,13 +261,11 @@ Tercer. Designar Antoni Tubau, tècnic de medi ambient, responsable del contract
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-282. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- DESPESA. RELACIÓ DE FACTURES** 
 
 - Aprovar la relació comptable de factures F-2026-12 comprensiva de 7 fulls per un import de  147.294,29 euros en els termes que consten a l’informe d’intervenció (Exp. 560/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **15.- EXPEDIENT 4607/2025. LLICÈNCIA URBANÍSTICA AL CAMÍ DELS FRANCESOS, XX** 
 
@@ -306,7 +295,6 @@ Ordenança Fiscal 23 Taxa de llicència urbanística: 70,50€.
 
 Fiances art.16 OME Aval elements urbanístics públics malmesos: 105,75€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 3046/2025. LLICÈNCIA URBANÍSTICA AL CAMÍ MIG D'ALELLA, XX** 
 
@@ -338,7 +326,6 @@ Ordenança Fiscal 23 Taxa de llicència urbanística: 47,62€.
 
 Fiances art.16 OME Aval elements urbanístics públics malmesos: 71,43€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **17.- EXPEDIENT 4645/2025. LLICÈNCIA URBANÍSTICA A L'AV. ISAAC ALBÉNIZ, XX** 
 
@@ -380,7 +367,6 @@ Ordenança Fiscal 23 Taxa de llicència urbanística: 146,90€.
 
 Fiances art.16 OME Aval elements urbanístics públics malmesos:  220,30€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **18.- EXPEDIENT 4098/2025. LLICÈNCIA URBANÍSTICA. PRÒRROGA DE L’AUTORITZACIÓ PER CIRCULAR EN SENTIT CONTRARI PEL CAMÍ DEL MIG D’ALELLA ELS MESOS DE FEBRER I MARÇ** 
 
@@ -420,7 +406,6 @@ Segon. Imposar les següents mesures complementàries d’obligat compliment:
 
 6.    Retirada d’elements de la via pública: qualsevol retirada de pilones, senyals o mobiliari urbà haurà de ser prèviament autoritzada pels Serveis Tècnics Municipals. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **19.- EXPEDIENT 322/2026. DEVOLUCIÓ GARANTIA PER REPOSICIÓ ARBRAT AL C. CALS FRARES XX I C. CAN GAIETÀ XX** 
 
@@ -430,13 +415,11 @@ Aprovar la devolució sol·licitada per la comunitat de veïns del C. Cals Frare
 
 <!-- pàgina 14 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **20.- EXPEDIENT 456/2026. DEVOLUCIÓ GARANTIA PER REPOSICIÓ ARBRAT AL C. DOCTOR FÀBREGAS, XX** 
 
 Aprovar la devolució sol·licitada per E. H. H. amb DNI XXX1717XX, de la fiança constituïda en el seu dia, per un import de 779,04€, en concepte de garantia de reposició de quatre arbres al C. Doctor Fàbregas, XX (Exp.2792/2024). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **21.- EXPEDIENT 1221/2021. DEVOLUCIÓ DE LA GARANTIA DEL CONTRACTE DE SERVEIS DEL PROJECTE D’INTERVENCIÓ SOCIOEDUCATIVA A LA LLAR** 
 
@@ -450,7 +433,6 @@ Primer. Aprovar la devolució de la garantia definitiva dipositada pel Sr. D. H.
 
 Segon. Notificar la present resolució a l’interessat. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **22.- TEMES SOBREVINGUTS** 
 

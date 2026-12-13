@@ -56,9 +56,7 @@ Les categories de dades personals indicades a cada una de les activitats de trac
 
 ÒRGAN 
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT DEC 
 
 SECRETARIA 
 
@@ -107,9 +105,7 @@ SIGNATURES 1.- Maria Pilar Pagès Andrés (AUT) (Alcaldessa), 09/06/2022 18:16 2
 
 ÒRGAN 
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT DEC 
 
 SECRETARIA 
 
@@ -141,9 +137,7 @@ SIGNATURES 1.- Maria Pilar Pagès Andrés (AUT) (Alcaldessa), 09/06/2022 18:16 2
 
 ÒRGAN SECRETARIA 
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT DEC 
 
 Codi Segur de Verificació: 16216b59-6847-4015-ae84-27470dd675b8 Origen: Administració Identificador document original: ES_L01081000_2022_17434631 Data d'impressió: 10/06/2022 12:44:36 Pàgina 4 de 16 
 
@@ -164,11 +158,8 @@ SIGNATURES 1.- Maria Pilar Pagès Andrés (AUT) (Alcaldessa), 09/06/2022 18:16 2
 
 <!-- pàgina 5 -->
 
-ÒRGAN SECRETARIA 
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT DEC 
 
 Codi Segur de Verificació: 16216b59-6847-4015-ae84-27470dd675b8 Origen: Administració Identificador document original: ES_L01081000_2022_17434631 Data d'impressió: 10/06/2022 12:44:36 Pàgina 5 de 16 
 
@@ -193,11 +184,8 @@ SIGNATURES 1.- Maria Pilar Pagès Andrés (AUT) (Alcaldessa), 09/06/2022 18:16 2
 
 <!-- pàgina 6 -->
 
-ÒRGAN SECRETARIA 
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT DEC 
 
 Codi Segur de Verificació: 16216b59-6847-4015-ae84-27470dd675b8 Origen: Administració Identificador document original: ES_L01081000_2022_17434631 Data d'impressió: 10/06/2022 12:44:36 Pàgina 6 de 16 
 
@@ -228,11 +216,8 @@ SIGNATURES 1.- Maria Pilar Pagès Andrés (AUT) (Alcaldessa), 09/06/2022 18:16 2
 
 <!-- pàgina 7 -->
 
-ÒRGAN SECRETARIA 
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT DEC 
 
 Codi Segur de Verificació: 16216b59-6847-4015-ae84-27470dd675b8 Origen: Administració Identificador document original: ES_L01081000_2022_17434631 Data d'impressió: 10/06/2022 12:44:36 Pàgina 7 de 16 
 
@@ -264,11 +249,8 @@ d’obligacions legals (art. 6.1.c RGPD), segons la Llei 31/1995, de 8 de novemb
 
 <!-- pàgina 8 -->
 
-ÒRGAN SECRETARIA 
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT DEC 
 
 Codi Segur de Verificació: 16216b59-6847-4015-ae84-27470dd675b8 Origen: Administració Identificador document original: ES_L01081000_2022_17434631 Data d'impressió: 10/06/2022 12:44:36 Pàgina 8 de 16 
 
@@ -298,11 +280,8 @@ SIGNATURES 1.- Maria Pilar Pagès Andrés (AUT) (Alcaldessa), 09/06/2022 18:16 2
 
 <!-- pàgina 9 -->
 
-ÒRGAN SECRETARIA 
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT DEC 
 
 Codi Segur de Verificació: 16216b59-6847-4015-ae84-27470dd675b8 Origen: Administració Identificador document original: ES_L01081000_2022_17434631 Data d'impressió: 10/06/2022 12:44:36 Pàgina 9 de 16 
 
@@ -326,9 +305,7 @@ SIGNATURES 1.- Maria Pilar Pagès Andrés (AUT) (Alcaldessa), 09/06/2022 18:16 2
 
 <!-- pàgina 10 -->
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT DEC 
 
 SECRETARIA 
 
@@ -360,9 +337,7 @@ SIGNATURES 1.- Maria Pilar Pagès Andrés (AUT) (Alcaldessa), 09/06/2022 18:16 2
 
 <!-- pàgina 11 -->
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT DEC 
 
 SECRETARIA 
 
@@ -407,11 +382,8 @@ SIGNATURES 1.- Maria Pilar Pagès Andrés (AUT) (Alcaldessa), 09/06/2022 18:16 2
 
 <!-- pàgina 12 -->
 
-ÒRGAN SECRETARIA 
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT DEC 
 
 Codi Segur de Verificació: 16216b59-6847-4015-ae84-27470dd675b8 Origen: Administració Identificador document original: ES_L01081000_2022_17434631 Data d'impressió: 10/06/2022 12:44:36 Pàgina 12 de 16 
 
@@ -444,11 +416,8 @@ SIGNATURES 1.- Maria Pilar Pagès Andrés (AUT) (Alcaldessa), 09/06/2022 18:16 2
 
 <!-- pàgina 13 -->
 
-ÒRGAN SECRETARIA 
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT DEC 
 
 Codi Segur de Verificació: 16216b59-6847-4015-ae84-27470dd675b8 Origen: Administració Identificador document original: ES_L01081000_2022_17434631 Data d'impressió: 10/06/2022 12:44:36 Pàgina 13 de 16 
 
@@ -473,11 +442,8 @@ SIGNATURES 1.- Maria Pilar Pagès Andrés (AUT) (Alcaldessa), 09/06/2022 18:16 2
 
 <!-- pàgina 14 -->
 
-ÒRGAN SECRETARIA 
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT DEC 
 
 Codi Segur de Verificació: 16216b59-6847-4015-ae84-27470dd675b8 Origen: Administració Identificador document original: ES_L01081000_2022_17434631 Data d'impressió: 10/06/2022 12:44:36 Pàgina 14 de 16 
 
@@ -507,11 +473,8 @@ SIGNATURES 1.- Maria Pilar Pagès Andrés (AUT) (Alcaldessa), 09/06/2022 18:16 2
 
 <!-- pàgina 15 -->
 
-ÒRGAN SECRETARIA 
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT DEC 
 
 Codi Segur de Verificació: 16216b59-6847-4015-ae84-27470dd675b8 Origen: Administració Identificador document original: ES_L01081000_2022_17434631 Data d'impressió: 10/06/2022 12:44:36 Pàgina 15 de 16 
 
@@ -547,7 +510,6 @@ S’enumeren seguidament les dades de caràcter personal agrupades per categorie
 
 <!-- pàgina 16 -->
 
-REFERÈNCIA 1330-000002-2018 
 
 DOCUMENT DEC Codi Segur de Verificació: 16216b59-6847-4015-ae84-27470dd675b8 Origen: Administració Identificador document original: ES_L01081000_2022_17434631 Data d'impressió: 10/06/2022 12:44:36 Pàgina 16 de 16 
 

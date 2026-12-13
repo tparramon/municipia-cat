@@ -74,7 +74,6 @@ L’alcaldessa sotmet a la votació del ple, la següent proposta d’acord:
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS Núm.: **2019/12** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **309782_2019/12_ACTA PLE 27112019_12122019** 
 
@@ -121,7 +120,6 @@ En el BOE de 8 de novembre de 2014, es va publicar l’Ordre HAP/2082/2014, de 7
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS Núm.: **2019/12** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **309782_2019/12_ACTA PLE 27112019_12122019** 
 
@@ -180,7 +178,6 @@ L’alcaldessa sotmet a la votació del ple, la següent proposta d’acord
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS Núm.: **2019/12** 
 
 **DOCUMENT** 
 
@@ -243,7 +240,6 @@ Per tot això, PROPOSO AL PLE, l’adopció dels següents
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2019/12** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **309782_2019/12_ACTA PLE 27112019_12122019** 
 

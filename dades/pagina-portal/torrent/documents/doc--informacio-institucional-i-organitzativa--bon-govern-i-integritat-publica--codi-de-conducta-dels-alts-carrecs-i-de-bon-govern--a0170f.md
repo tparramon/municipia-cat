@@ -69,7 +69,6 @@ Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 AJUNTAMENT
 
 DE
-TORRENT
 (Baix Empordà)
 GIRONA
 
@@ -132,14 +131,10 @@ confiança dipositada mitjançant el sufragi universal.
 Col-laboració i coordinació interadministrativa: establir mecanismes de coordinació entre
 les administracions, i cercar i implantar fórmules d'integració d'informació i serveis.
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT
 
-DE
-TORRENT
 (Baix Empordà)
 GIRONA
 
@@ -192,9 +187,7 @@ Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 97261 03 17
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT
 
-TORRENT
 
 (Baix Empordà)
 GIRONA
@@ -245,14 +238,10 @@ codi.
 
 Les funcions d'aquest mecanisme de control intern són:
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT
 
-DE
-TORRENT
 (Baix Empordà)
 GIRONA
 
@@ -300,5 +289,4 @@ Sa am
 
 Muntament de EES
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 

@@ -46,7 +46,6 @@ JGL261022
 
 <!-- pàgina 2 -->
 
-JGL261022 
 
 **<mark>EN EL MARC DEL PROGRAMA TREBALL, TALENT I TECNOLOGIA DE LA DIPUTACIÓ DE BARCELONA. 7.EXPEDIENT 2836/2022. DESPESA ORGANITZACIÓ CERCAVILA PER A INFANTS I JOVES FESTA CASTANYADA. 8.- EXPEDIENT 1691/2021. APROVACIÓ CERTIFICACIÓ OBRES INSTITUT.</mark>** 
 
@@ -80,7 +79,6 @@ JGL261022
 
 <!-- pàgina 3 -->
 
-JGL261022 
 
 <mark>- Aprovar la relació comptable de factures</mark> **<mark>F/2022/63</mark>** <mark>comprensiva de</mark> **<mark>10</mark>** <mark>fulls, per un import de</mark> **<mark>160.017,08€</mark>** <mark>en els termes que consten a l’informe d’intervenció. (Exp. 2815/2022).</mark> 
 
@@ -106,7 +104,6 @@ JGL261022
 
 <!-- pàgina 4 -->
 
-JGL261022 
 
 <mark>en concepte escolarització curs 22-23. (EXP 2591/2022)</mark> 
 
@@ -132,7 +129,6 @@ S'ACORDA:
 
 <!-- pàgina 5 -->
 
-JGL261022 
 
 PRIMER.- Autoritzar i procedir al pagament de 3.500 euros a l'Associació de Comerciants i Serveis de Tiana (ACIST) corresponent a la meitat del conveni de col·laboració de l'any 2022, d'import total 7.000 euros. 
 
@@ -154,7 +150,6 @@ Vist que l’objectiu del projecte és transformar els diferents sectors econòm
 
 <!-- pàgina 6 -->
 
-JGL261022 
 
 - b)         La manca de llocs de treball a les pròpies organitzacions, llocs de tècnic intermig, que puguin ser els impulsors d’aquests canvis 
 
@@ -186,7 +181,6 @@ Primer.- Aprovar la sol·licitud de pròrroga del termini d’execució del proj
 
 <!-- pàgina 7 -->
 
-JGL261022 
 
 el marc del programa Treball, Talent i Tecnologia de la Diputació de Barcelona fins el 30 de juny de 2023. 
 
@@ -218,7 +212,6 @@ Segon.- Donar trasllat d’aquest acord a la Diputació de Barcelona a través d
 
 <!-- pàgina 8 -->
 
-JGL261022 
 
 <mark>10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -246,7 +239,6 @@ JGL261022
 
 <!-- pàgina 9 -->
 
-JGL261022 
 
 
 <mark>- Procedir al pagament , a l'Àrea Metropolitana de Barcelona, dels imports indicats, en compliment de la clàusula cinquena del conveni.</mark> 
@@ -277,7 +269,6 @@ JGL261022
 
 <!-- pàgina 10 -->
 
-JGL261022 
 
 <mark>de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -309,7 +300,6 @@ JGL261022
 
 <!-- pàgina 11 -->
 
-JGL261022 
 
 <mark>temperatures i els consums  energètics als equipaments municipals.</mark> 
 
@@ -363,7 +353,6 @@ JGL261022
 
 <!-- pàgina 12 -->
 
-JGL261022 
 
 - <mark>La gestió energètica correspon íntegrament als ajuntaments.</mark> 
 
@@ -407,7 +396,6 @@ JGL261022
 
 <!-- pàgina 13 -->
 
-JGL261022 
 
 <mark>provar el conveni amb el Consell Comarcal del Bages per a la prestació de serveis de disponibilitat, formació, suport, manteniment i desenvolupament sobre el sistema de gestió de cementiris municipals, desenvolupat en el marc del projecte CBGESCEM.</mark> 
 
@@ -437,7 +425,6 @@ JGL261022
 
 <!-- pàgina 14 -->
 
-JGL261022 
 
 <mark>obrant a l’expedient.</mark> 
 
@@ -467,7 +454,6 @@ JGL261022
 
 <!-- pàgina 15 -->
 
-JGL261022 
 
 <mark>als albarans i factures: AD-2022-12016.</mark> 
 
@@ -505,7 +491,6 @@ JGL261022
 
 <!-- pàgina 16 -->
 
-JGL261022 
 
 <mark>2.950€ + 21% d’IVA: 619,50€ ), a favor de RMC oficina de disseny, amb NIF 38865763H amb càrrec a l’aplicació pressupostària de despesa  9240 – 22602 Comunicació Institucional de l’exercici 2022.</mark> 
 
@@ -533,7 +518,6 @@ JGL261022
 
 <!-- pàgina 17 -->
 
-JGL261022 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -566,7 +550,6 @@ JGL261022
 
 <!-- pàgina 18 -->
 
-JGL261022 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic. De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -594,7 +577,6 @@ JGL261022
 
 <!-- pàgina 19 -->
 
-JGL261022 
 
 <mark>del matí i vint-i-cinc minuts,  i s’estén la present acta que jo, la Secretària , certifico.</mark> 
 

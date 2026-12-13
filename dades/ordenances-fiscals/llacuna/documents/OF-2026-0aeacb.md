@@ -57,7 +57,6 @@ Plaça Major, 1   -   08779 LA LLACUNA   -   Tel. 93 897 60 63   -   Fax. 93 897
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 |_Tarifa 1 . Pagament Inicial_|_EUR_|
 |---|---|
@@ -88,7 +87,6 @@ llacuna@diba.cat – www.ajuntamentlallacuna.cat
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 ||Categoria<br>dels<br>carrers<br>UNICA|
 |---|---|
@@ -122,7 +120,6 @@ Plaça Major, 1   -   08779 LA LLACUNA   -   Tel. 93 897 60 63   -   Fax. 93 897
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 **<u>Tercer.-</u>** Els acords  definitius  en  matèria  de  derogació,  aprovació  i modificació  d’Ordenances fiscals per a l’exercici de 2026, així com el text refós aprovat, seran objecte de publicació en el Butlletí Oficial de la Província. 
 

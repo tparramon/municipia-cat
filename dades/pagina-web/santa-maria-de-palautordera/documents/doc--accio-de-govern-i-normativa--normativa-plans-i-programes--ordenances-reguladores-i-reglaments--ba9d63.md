@@ -42,11 +42,9 @@ L’alcalde, Jordi Xena i Ibàñez SIGNAT ELECTRÒNICAMENT
 
 <!-- pàgina 2 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: b3c184b3-d3e1-4549-b31a-66998e97f242 Origen: Administració Identificador document original: ES_L01081000_2023_2385113 Data d'impressió: 14/09/2023 14:06:37 Pàgina 2 de 5 
 
-EXPEDIENT X2022000840 
 
 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 04/08/2023 13:28 
 
@@ -89,11 +87,9 @@ Es seguiran el procés de preinscripció i els criteris d’admissió establerts
 
 <!-- pàgina 3 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: b3c184b3-d3e1-4549-b31a-66998e97f242 Origen: Administració Identificador document original: ES_L01081000_2023_2385113 Data d'impressió: 14/09/2023 14:06:37 Pàgina 3 de 5 
 
-EXPEDIENT X2022000840 
 
 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 04/08/2023 13:28 
 
@@ -152,11 +148,9 @@ a.- Respectar i acomplir la normativa interna de l’escola bressol municipal.
 
 <!-- pàgina 4 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: b3c184b3-d3e1-4549-b31a-66998e97f242 Origen: Administració Identificador document original: ES_L01081000_2023_2385113 Data d'impressió: 14/09/2023 14:06:37 Pàgina 4 de 5 
 
-EXPEDIENT X2022000840 
 
 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 04/08/2023 13:28 
 
@@ -203,7 +197,6 @@ De tot el que no estigui previst en aquest Reglament, serà d’aplicació suple
 
 ÒRGAN EXPEDIENT SECRETARIA X2022000840 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 04/08/2023 13:28 
 
-EXPEDIENT X2022000840 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: b3c184b3-d3e1-4549-b31a-66998e97f242 Origen: Administració Identificador document original: ES_L01081000_2023_2385113 Data d'impressió: 14/09/2023 14:06:37 Pàgina 5 de 5 
 

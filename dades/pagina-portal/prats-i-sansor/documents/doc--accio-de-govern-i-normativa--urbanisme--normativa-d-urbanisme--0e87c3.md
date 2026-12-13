@@ -86,7 +86,6 @@ OAM37CTCVVCM39UNYECC24ROYEV9ER686
 
 RB vevrvv.gencat.cat
 
-GENERALITAT DE CATALUNYA
 
 qi
 (ll) Departament de Territori
@@ -162,7 +161,6 @@ Doc.original signat per:
 Raquel Gonzàlez Gàllego
 10/06/2020 Data creació còpia:
 15/06/2020 08:40:41
-Data caducitat còpia:
 15/06/2023 00:00:00
 
 Pàgina 2 de 5
@@ -180,7 +178,6 @@ QAM37CTCVVCM39UNYECC24ROYEV9ER686
 
 NU vevvyv.gencat.cat
 
-GENERALITAT DE CATALUNYA
 
 Generalitat de Catalunya SCUAP/O0381/2010 / 040966 / C/3730966
 
@@ -248,7 +245,6 @@ Raquel Gonzàlez Gàllego d'aquest document a l'adreça vveb csv.gencat.cat
 
 15/06/2020 08:40:41
 
-Data caducitat còpia:
 
 15/06/2023 00:00:00
 Pàgina 3 de 5
@@ -259,7 +255,6 @@ Pàgina 3 de 5
 
 SL vvvv.gencat.cat
 
-GENERALITAT DE CATALUNYA
 
 Generalitat de Catalunya SCUAP/O0381/2010 / 040966 / C/3730966
 
@@ -336,7 +331,6 @@ OAM37CTCVVCM39UNYECC24ROYEV9ER686
 
 Data creació còpia:
 15/06/2020 08:40:41
-Data caducitat còpia:
 15/06/2023 00:00:00
 
 Pàgina 4 de 5
@@ -347,7 +341,6 @@ Pàgina 4 de 5
 
 AL vevvyv.gencat.cat
 
-GENERALITAT DE CATALUNYA
 
 DD Generalitat de Catalunya SCUAP/O0381/2010 / 040966 / C/3730966
 
@@ -396,7 +389,6 @@ Raquel Gonzàlez Gàllego d'aquest document a l'adreça vveb csv.gencat.cat
 
 15/06/2020 08:40:41
 
-Data caducitat còpia:
 
 15/06/2023 00:00:00
 Pàgina 5 de 5

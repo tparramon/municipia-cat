@@ -168,10 +168,7 @@ requisits i les condicions que determinen la concessió o el gaudiment de la sub
 
 <!-- pàgina 3 -->
 
-DOCUMENT
-CONV
 
-ÒRGAN . . REFERÈNCIA
 PROMOCIÓ ECONÒMICA 2240-000027-2023
 
 Codi Segur de Verificació:
@@ -257,10 +254,7 @@ previstes a l'annex.
 
 <!-- pàgina 4 -->
 
-DOCUMENT
-CONV
 
-ÒRGAN . . REFERÈNCIA
 PROMOCIÓ ECONÒMICA 2240-000027-2023
 
 Codi Segur de Verificació:
@@ -335,10 +329,7 @@ s'obre la convocatòria anticipada per a l'any 2023, en relació amb les actuaci
 
 <!-- pàgina 5 -->
 
-DOCUMENT
-CONV
 
-ÒRGAN . . REFERÈNCIA
 PROMOCIÓ ECONÒMICA 2240-000027-2023
 
 Codi Segur de Verificació:

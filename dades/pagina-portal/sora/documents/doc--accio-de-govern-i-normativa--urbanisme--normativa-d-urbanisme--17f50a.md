@@ -80,8 +80,6 @@ Generalitat de Catalunya 1
 Ú Depariament de Política Territorial
 i Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 3 -->
 
@@ -122,8 +120,6 @@ ts
 
 4 i Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 Departament de Política Territorial
 
@@ -200,8 +196,6 @@ ev .. l S gener als es podran desen volupar mit ançant
 Generalitat de Catalunya
 4 Gepartament de Política Territorial
 Li Obres Públiques
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 6 -->
 
@@ -235,9 +229,7 @@ ha
 
 4 i Obres Públiques
 
-Direcció General d'Urbanisme
 
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 7 -->
 
@@ -292,7 +284,6 @@ la gamma cromàtica de la zona.
 
 Li) Obres Públiques
 Diracció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 (I) Generalitat de Catalunya
 
@@ -343,7 +334,6 @@ NM Generalltgt de Catalunya 'Ú
 El i Obres Públiques
 
 Direcció General d'Urbanlame
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 9 -->
 
@@ -401,9 +391,7 @@ b r ll Generalitat de Catalunya
 I
 ALL i Obres Públiques
 
-Direcció General d'Urbanisme
 
-Comissió d'Urbanisme de Barcelona
 
 l Departament de Política Territorial
 
@@ -432,8 +420,6 @@ Generalitat de Catalunya
 9 Departament de Política Territorial
 i Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 11 -->
 
@@ -473,8 +459,6 @@ Generalitat de Catalunya LM
 Departament de Politica Territorial
 di Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 10
 
@@ -524,7 +508,6 @@ ul li Departament de Politica Territorial
 LL i Obres Públiques
 Direcció Generat d'Urbanisme
 
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 13 -->
 
@@ -580,8 +563,6 @@ I 8 Generalitat de Catalunya I
 
 d i Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 14 -->
 
@@ -627,8 +608,6 @@ i Generalitat de Catalunye
 he Departament de Política Territorial
 ji Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 am aa m— TT 777777771)
 
@@ -684,7 +663,6 @@ e) Els elements decoratius que sobresurtin de la façana.
 TITE. Generalitat de Catalunya I.
 i (i) Departament de Política Territorial
 ha i Obres Públiques
-Direcció General d'Urbanisme
 Comissió d'Urbanisme de Barcetona
 
 <!-- pàgina 16 -->
@@ -737,8 +715,6 @@ eneralitat de Catalunya Ol
 Ú Esc de Política Territorial
 i Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 17 -->
 
@@ -790,8 +766,6 @@ separacions laterals i de fons.
 
 i Departament de Política Territorial
 Ll i Obres Públiques
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 i Generalitat de Catalunya
 
@@ -847,7 +821,6 @@ i
 
 Direcció General d'Urganisme
 
-Comissió d'Urbanisme de Barcelona
 
 i Departament de Política Territorial
 
@@ -894,7 +867,6 @@ Generalitat de Catalunya M
 i 1 Qbres Públiques
 
 8 Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 20 -->
 
@@ -950,8 +922,6 @@ així com els que ho resultin per aplicació de disposicions de caire superior.
 IE Generalitat de Catalunya
 / / Departament de Política Territorial
 ea i Qbres Públiques
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 772
 
@@ -1003,8 +973,6 @@ les de les empreses privades, els despatxos professionals i els centres docents 
 
 1 Departament de Política Territorial
 i Obres Públiques
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 H Generalitat de Catalunya
 " I
@@ -1056,8 +1024,6 @@ regiran per la Normativa especifica d'aquest ús.
 TE Generalitat de Catalunya En
 2 i) Departament de Política Territorial
 Ll i Obres Públiques
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 23 -->
 
@@ -1109,8 +1075,6 @@ industrial.
 22 Departament de Política Territorial
 di Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 24 -->
 
@@ -1149,8 +1113,6 @@ i Generalitat de Catalunya In
 Departament de Folítica Territorial
 i Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 23
 
@@ -1198,8 +1160,6 @@ A Generalitat de Catalunya
 Departament de Política Territorial
 i Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 24
 
@@ -1241,7 +1201,6 @@ Departament de Política Territorial
 i Obres Públiques
 
 sió Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 27 -->
 
@@ -1266,7 +1225,6 @@ Generalitat de Catalunya
 i Departament de Potítica Territorial
 4 j Obres Púbtiques
 26 Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 28 -->
 
@@ -1318,8 +1276,6 @@ Generalitat de Catalunya
 Departament de Política Territorial
 i Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 27
 
@@ -1355,8 +1311,6 @@ UE Generalitat de Catalunya I
 III Departament de Política Territorial
 i Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 28
 
@@ -1400,9 +1354,7 @@ VE Generalitat de Catalunya
 Departament de Política Territorial
 29 i Obres Públiques
 
-Direcció General d'Urbanisme
 
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 31 -->
 
@@ -1480,8 +1432,6 @@ Fusteria Fosca
 MN Generalitat de Catalunya
 I L'epartament de Política Territorial
 Z i Obres Públiques
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 31 J
 
@@ -1508,8 +1458,6 @@ $- Industrial: tallers vinculats a l'habitatge amb superfície £ 100 m2.
 Í Departament de Política Territorial
 di Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 32
 
@@ -1593,8 +1541,6 @@ Generalitat de Catalunya ll
 33 (I Departament de Política Territorial
 LL i Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 gç
 
@@ -1618,9 +1564,7 @@ S- Industrial: tallers vinculats a l'habitatge amb superfície $ 100 m2.
 Generalitat de Catalunya
 34 Departament de Política Territorial
 d ji Qbres Públiques
-Direcció General d'Urbanisme
 
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 36 -->
 
@@ -1698,8 +1642,6 @@ Lepartament de Política Territorial
 Ou
 i Qdres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 37 -->
 
@@ -1726,7 +1668,6 @@ Generalitat de Catalunya I
 Departament de Política Territorlal
 4 i Obres Públiques
 
-Direcció General d'Urbanisme
 Comissit d'Urbanisme de Barcelona
 
 36
@@ -1778,9 +1719,7 @@ Alçada lliure mínima:
 Generalitat de Catalunya
 Departament de Política Territorial
 d i Obres Públiques
-Direcció General d'Urbanisme
 
-Comissió d'Urbanisme de Barcelona
 
 27
 
@@ -1803,8 +1742,6 @@ TEL Generalitat de Catalunya
 Canpariamert de roltca Tartiimrial
 
 ms Rubi LES
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 38
 
@@ -1859,8 +1796,6 @@ Alçada lliure:
 TH Genoratitat de Catalunya ma
 ll Departament da Política Territorial
 i Obres Públiques
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 vl
 
@@ -1993,8 +1928,6 @@ MITE Generalitat de Catalunya
 ll Departament de Púlllica: Territorial
 a 1 Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 42
 
@@ -2042,8 +1975,6 @@ Generalltat de Catalunya
 43 Departament de Política Territorial
 d i Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 45 -->
 
@@ -2096,7 +2027,6 @@ No es fixa l'edificabilitat per tractar-se d'un equipament tècnic.
 4 i Obres Públiques
 
 Direcció Generat d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 46 -->
 
@@ -2118,8 +2048,6 @@ No es fixa l'edificabilitat per tractar-se d'un equipament tècnic.
 Departament de Política Territorial
 dl i Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 45
 
@@ -2170,7 +2098,6 @@ TVE Generalitat de Catalunya o
 ll Departament de Felilica Territorial
 46 LL i Obres Públiques I
 
-Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Barcelona )
 
@@ -2229,7 +2156,6 @@ Guraràlitat de Catalunya
 47 Departament de Política Territortal
 i Obres Públiques
 
-Direcció General d'Urbanisme
 Comissió d Urbanisme de Barcelona
 
 <!-- pàgina 49 -->
@@ -2278,8 +2204,6 @@ Generalitat de Catalunya
 Departament de Política Territorial
 i Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 48
 
@@ -2332,8 +2256,6 @@ S'haurà de conservar en la seva integritat l'actual xarxa de camins rurals
 49 El Generalitat de Catalunya
 ii Departament de Política Territorial
 i Obres Públiques
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 Ci
 
@@ -2390,7 +2312,6 @@ Ya Generalitat de Calalunya ll
 Departament de Politica Territorial
 NULL i Otres Públiques
 
-Direcció General d'Urbanisme
 
 sú
 
@@ -2403,7 +2324,6 @@ tipus de tanca haurà de justificar-se atenent a la situació concreta.
 
 51 Direcció General d'Urbanisme
 
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 53 -->
 
@@ -2451,8 +2371,6 @@ del Reglament de Gestió.
 52 hi Penart: s 3 A ra Em úca Territorial
 I i Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 54 -->
 
@@ -2505,8 +2423,6 @@ fems i purins.
 - Departament de Política Territorial
 i Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 LM4t
 
@@ -2565,8 +2481,6 @@ Generalitat de Catalunya
 
 (IB Departament de Política Territorial
 i Obres Públiques
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 56 -->
 
@@ -2621,8 +2535,6 @@ d'aquests.
 i Generalitat da Catalunya
 55 i Departament de Política Territorial
 di i Qbres Públiques
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 57 -->
 
@@ -2674,9 +2586,7 @@ Generalital de Calalunya Mi
 56 (hi Departament de Politica Territorial
 
 i Obres Públiques
-Direcció General d'Urbanisme
 
-Comissió d'Urbanisme de Barcelona
 
 53
 
@@ -2708,9 +2618,7 @@ Separació camins: 10 m. de la vora.
 I h Generalitat de Catalunya
 57 (UI) Departament de Politica Territorial
 4 4 i Obres Públiques
-Direcció General d'Urbanisme
 
-Comissió d'Urbanisme de Barcelona
 
 <!-- pàgina 59 -->
 
@@ -2730,8 +2638,6 @@ incorporada en aquest Planejament per l'àmbit que l'afecta.
 Departament de Política Tertitorial
 4 i Obres Públiques
 
-Direcció General d'Urbanisme
-Comissió d'Urbanisme de Barcelona
 
 Gi
 

@@ -64,9 +64,7 @@ https://www.gencat.cat/dogc
 
 2/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 9800 - 23.11.2026 
 
 CVE-DOGC-A-26320004-2026 
 
@@ -90,19 +88,14 @@ Normes urbanístiques de la Modificació puntual de les Normes subsidiàries de 
 
 (26.320.004) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 9800 - 23.11.2026 
 
 CVE-DOGC-A-26320004-2026 
 
@@ -155,19 +148,14 @@ Front mínim de parcel·la 25 metres
 
 1 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 9800 - 23.11.2026 
 
 CVE-DOGC-A-26320004-2026 
 
@@ -196,9 +184,6 @@ S’admet l’ús comercial vinculat a l’activitat industrial amb superfície 
 
 2 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 

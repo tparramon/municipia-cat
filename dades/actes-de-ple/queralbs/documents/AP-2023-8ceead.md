@@ -69,7 +69,6 @@ Al respecte, intervé la senyora Marta Carbonell Laguna que exposa que va viure 
 
 A continuació la senyora Carbonell fa un repàs a la història i assenyala una manca d despropòsits que destaca novament la manca de transparència i que tota voluntat de treball pel govern es rep un silenci. Hi ha una deixadesa com és la concessió de Núria, on es prenen decisions importants i no hi ha cap tipus de projecte de futur, i insisteix que no es compta amb tot el consistori i demana perquè no es compta amb la ciutadania, no 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 3 -->
 
@@ -95,7 +94,6 @@ Atès que el següent a la candidat que va obtenir la sisena posició a les elec
 
 D’acord amb la instrucció de la Junta Electoral Central de data 10 de juliol de 2003 sobre la substitució dels càrrecs representatius locals, és procedent adoptar la següent, 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 4 -->
 
@@ -121,7 +119,6 @@ Renuncia al càrrec de regidora perquè no hi veu altre opció, considera que no
 
 L’alcaldessa no comparteix res del que ha comentat i creu que el consistori actual sempre ha pensat amb el poble, i a vegades les circumstàncies de país impedeixen dur a terme segons quins projectes, de forma molt similar al que ha passat en altres mandats que malgrat la bona voluntat dels seus membres no han pogut tirar endavant projectes de poble com desitjarien. Per altra banda, s’ha de ser conscient que s’han dut a terme 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 5 -->
 
@@ -147,7 +144,6 @@ Sotmesa la proposta a votació aquesta és aprovada per unanimitat dels membres 
 
 L’Alcaldessa informa dels diferents ajuts rebuts durant a l’any 2023 i els demanats pel 2024, i destaca els ajuts a infraestructures viàries obtinguts i la millora de la xarxa viària i accessos a diferents llocs a masies i captacions d’aigua. Pel que fa a la Generalitat destaca l’ajut a la gestió forestal sostenible que ha permès dur a terme diferents actuacions a diferents pistes a través de les diferents línies de subvencions. Des de 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 6 -->
 
@@ -169,7 +165,6 @@ En relació amb les obres de diversos carrers i l’empresa que duia a terme aqu
 
 # **4.0. Propostes d'acord** 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 7 -->
 
@@ -180,7 +175,6 @@ Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralb
 La tresoreria municipal ha elaborat l’informe sobre el compliment dels terminis previstos en la Llei 15/2010, de 5 de juliol, de modificació de la llei 3/2004, de 29 de desembre, per la que s’estableix mesures de lluita contra la morositat en les operacions comercial. En compliment del que disposen els articles 4.4 i 5.4 de la llei 15/2010, el tresorer o en el seu defecte l’interventor de la corporació local, ha d’elaborar un informe trimestral sobre el compliment dels terminis que preveu aquesta llei per al pagament de les obligacions de l’entitat, que inclourà necessàriament el nombre i la quantia de les obligacions pendents en les que s’estengui incomplint el termini de pagament. Per tot això es proposa donar compte de l’informe de la tresoreria municipal sobre el compliment de la llei de morositat a l’Ajuntament de Queralbs del primer, segon i tercer trimestre de l’exercici 2023. 
 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 8 -->
 
@@ -201,7 +195,6 @@ En compliment d’aquesta obligació, els serveis econòmics d’aquest Ajuntame
 Es dona compte de la tramesa d’informació al Ministeri d’Hisenda i Administracions públiques, prevista l’article 16.1 de l’ordre HAP/2105/2012 de 1 d’octubre de 2012. 
 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 9 -->
 
@@ -225,7 +218,6 @@ El mateix article 177 del TRLRHL especifica que els crèdits extraordinaris i su
 
 Mitjançant Decret de l’Alcaldia es va aprovar la Liquidació del Pressupost de l’exercici 2022, amb un Romanent de Tresoreria per a despeses generals positiu 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 10 -->
 
@@ -253,7 +245,6 @@ Aprovat per 4 vots a favor (M Immaculada Constans Ruiz, Joan Riu Riu, Carmen Luc
 
 # **MOTIVACIÓ** 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 11 -->
 
@@ -285,7 +276,6 @@ La principal normativa d’aplicació ve determinada per:
 
 - Reial Decret 1463/2007, de 2 de novembre, pel que s’aprova el reglament de desenvolupament de la Llei 18/2001, de 12 de desembre, d’Estabilitat Pressupostària, en la seva aplicació a les entitats locals. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 12 -->
 
@@ -331,7 +321,6 @@ El Ple Municipal resol:
 ||**827.787,99**|
 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 13 -->
 
@@ -359,7 +348,6 @@ Aprovat per 4 vots a favor (M Immaculada Constans Ruiz, Joan Riu Riu, Carmen Luc
 
 # **I. Antecedents** 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 14 -->
 
@@ -387,7 +375,6 @@ Per tot això, s’emet la següent,
 
 El Ple Municipal resol: 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 15 -->
 
@@ -417,7 +404,6 @@ L’Ajuntament de Queralbs i Ferrocarrils de la Generalitat de Catalunya en data
 
 La durada de la concessió era de dos anys a comptar a partir de la signatura de l’acta de formalització, i aquest termini fou per tal de poder disposar d’un estudi a fi de concretar el futur de Vall de Núria i la durada d’una possible concessió a més llarg termini. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 16 -->
 
@@ -441,7 +427,6 @@ En data 30 de març de 2023, el Ple Municipal de l’Ajuntament de Queralbs va r
 
 D’ençà de l’adopció de l’acord del Ple Municipal ambdues parts han avançat substancialment les negociacions per tal de poder formalitzar una concessió pels propers vint anys, si bé és necessari disposar d’un termini més llarg per tal de poder determinar i plasmar en els documents corresponents aquesta adjudicació directa a favor de Ferrocarrils de la Generalitat de Catalunya de la concessió demanial de la part dels terrenys comunals del municipi de Queralbs i de les edificacions i instal·lacions 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 17 -->
 
@@ -463,7 +448,6 @@ El Ple està previst realitzar-se el mes de novembre de 2023 i per tant és nece
 
 L’Alcaldessa resol: 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 18 -->
 
@@ -495,7 +479,6 @@ Pel que fa als serveis urbans, la xarxa d'aigua presenta moltes deficiències. A
 
 Les escales que a la zona del carrer del Mig enllacen peatonalment els vials a diferents cotes, es troben malmeses. Els graons enllosats tenen esquerdes per on creix herba entre peces. Les travesses de tren que forma la tabica també està en mal estat. Amb la fusta malmesa per efecte de l'aigua i gelades, no queda a nivell amb l'estesa del graó, suposant risc de caiguda. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 19 -->
 
@@ -531,7 +514,6 @@ Es conservarà la barana existent, que es recol·lectarà després de les obres.
 
 Es millorarà la xarxa d'aigua municipal. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 20 -->
 
@@ -571,7 +553,6 @@ La competència per a dictar aquesta resolució li correspon al Ple de l’Ajunt
 
 El Ple Municipal resol 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 21 -->
 
@@ -607,7 +588,6 @@ L'article 2 indica la finalitat i els principis que persegueix el Decret i la pr
 
 El Decret recull Igualment que els animals són éssers vius dotats de sensibilitat física i psíquica i de moviment voluntari i que, per tant, han de rebre el tracte que, atenent bàsicament les necessitats etològiques, els procuri el benestar. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 22 -->
 
@@ -633,7 +613,6 @@ Amb el pas del temps la sensibilitat animalista ha crescut significativament i e
 
 L'opció de retirar els gats de la colònia i traslladar-los a un refugi és econòmicament inviable i no soluciona la qüestió. Aquestes actuacions estimulen l'aparició de l'anomenat "efecte buit" pel qual, d'acord amb l'aparició d'un espai per colonitzar, permet que en poc temps es torni a instal·lar una altra colònia de gats no controlada. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 23 -->
 
@@ -663,7 +642,6 @@ Per tot l’exposat es proposa al Ple Municipal els següents **ACORDS** :
 
 **SEGON.-** Comunicar aquesta resolució a la Diputació de Girona pel seu coneixement i als efectes oportuns. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 24 -->
 
@@ -693,7 +671,6 @@ Per tot l’exposat, realitzada la tramitació legalment establerta, es proposa 
 
 <u>Quart. Que es transmeti aquesta moció als ajuntaments del Ripollès, a la Diputació de Girona,</u> al Departament de Territori de la Generalitat de Catalunya i a la subdelegació del govern d’Espanya a Girona. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 25 -->
 
@@ -723,7 +700,6 @@ Malgrat tot, el Departament d’Interior no compleix amb les seves necessitats i
 
 En els darrers dies, a més a més el Departament d’Interior, davant la situació d’indisponibilitat acordada, s’ha endut de manera temporal els vehicles dels parcs de bombers voluntaris, agreujant encara més la sensació d’abandonament. Per sort davant la insistència del col·lectiu, els vehicles han retornat als seus parcs respectius. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 26 -->
 
@@ -761,7 +737,6 @@ Els Consells Comarcals són, conjuntament amb els ajuntaments, l’administraci�
 
 Els Consells han patit des del seu inici un dèficit estructural de finançament. Amb els anys, els Consells han esdevingut l’espai idoni per a compartir, mancomunar i concertar 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 27 -->
 
@@ -783,7 +758,6 @@ Quart.- Instar al Govern de l’Estat, al Govern de la Generalitat i als grups p
 
 Cinquè.- Instar al Govern de l’Estat perquè en totes les convocatòries de Fons Europeus, els Consells Comarcals puguin ser-ne beneficiaris i garantir d’aquesta manera que els municipis amb menys recursos i menys població puguin accedir de manera conjunta a finançar les seves iniciatives amb fons europeus. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 28 -->
 
@@ -811,7 +785,6 @@ Atenent la trajectòria, el present i el futur de la Fundació MAP i coincidint 
 
 Atès que no es feu aquest atorgament en aquell moment i entenen que la motivació segueix ben viva i que la Fundació MAP compleix amb els criteris de concessió de la Creu de Sant Jordi que es concedeix a persones naturals o jurídiques que, pels seus mèrits, hagin prestat serveis destacats a Catalunya en la defensa de la seva identitat, cultura o civisme. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 29 -->
 
@@ -845,7 +818,6 @@ La complexitat que la realització d’aquestes tasques suposa i la seva import�
 
 Des de fa anys els Consells Comarcals del Ripollès i la Cerdanya presten el servei de gestió, liquidació i recaptació de tributs locals de l’IBI i de l’IAE, i la recaptació de tributs i altres ingressos de Dret públic, mitjançant el Consorci Servei de Recaptació Cerdanya - Ripollès. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 30 -->
 
@@ -871,7 +843,6 @@ L’abast de la delegació es concreta en els tributs i ingressos de dret públi
 
 # **AJUNTAMENT DE QUERALBS** 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 31 -->
 
@@ -903,7 +874,6 @@ Per poder exercir les funcions delegades en el present acord es percebran les co
 
 **Setè.** Facultar, tant àmpliament com en dret sigui menester l’Alcaldessa perquè en nom i representació d’aquest Ajuntament formalitzi i signi l’Annex al Conveni i també per 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 32 -->
 
@@ -929,7 +899,6 @@ S’informa que encara no ha sortit el Pla Únic d’Obres i Serveis de Cataluny
 
 En relació a les caravanes que hi ha a Fontalba durant la nit, certament existeix un problema, però bàsicament es deu a que durant la nit els forestals, que serien els competents per actuar no treballen, i és per això que l’ajuntament està buscant alternatives per tal de poder donar compliment a la normativa. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 33 -->
 
@@ -937,4 +906,3 @@ I no havent més assumptes a tractar l’alcaldessa aixeca la sessió, de la qua
 
 Signat electrònicament, 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat

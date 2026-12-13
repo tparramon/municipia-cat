@@ -101,7 +101,6 @@ A la sol·licitud de subvenció telemàtica caldrà adjuntar la documentació se
 
 - 5) Documentació annexa a la sol·licitud 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -199,7 +198,6 @@ La proposta de concessió de les subvencions serà elaborada per la comissió av
 
 Els membres d’aquest òrgan no podran tenir cap càrrec en cap de les associacions o entitats sol·licitants. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -233,7 +231,6 @@ Són obligacions dels/les beneficiaris/àries d’aquestes subvencions, a més d
 
 4. El pressupost total presentat amb la sol·licitud és vinculant en cas de resultar beneficiari/ària, si bé s’admetrà la possible compensació de desviacions entre les diverses despeses que l’integren. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -285,7 +282,6 @@ El segon pagament, del 30 % restant, es realitzarà després de la justificació
 
 1.- Les subvencions atorgades hauran de justificar-se, com a màxim, el divendres 14 de febrer de 2020. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -323,7 +319,6 @@ Els/les beneficiaris/àries quedaran exonerats de la presentació de garanties d
 
 1.- Amb posterioritat a l’acord de concessió i abans de la finalització del termini d’execució de l’activitat subvencionada, es podrà modificar, d’ofici o prèvia sol·licitud del/de la beneficiari/ària, l’import, l’activitat, el termini d’execució, el de justificació i altres 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -357,7 +352,6 @@ Els/les beneficiaris/àries hauran de fer constar la col·laboració de l’Ajun
 
 # **<u>26.- Causes de reintegrament</u>** 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 9 -->
 
@@ -385,4 +379,3 @@ Balenyà, 15 de febrer de 2019
 
 L’alcaldessa, Anna Magem i Marsó 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat

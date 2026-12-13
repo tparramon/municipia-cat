@@ -82,7 +82,6 @@ C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: ba
 |5. Per cada certificació de l'arquitecte o|
 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -127,7 +126,6 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a la
 
 # **Disposició Addicional. Modificació dels preceptes de l'ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors** 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -139,5 +137,4 @@ Aquesta ordenança fiscal, la redacció de la qual ha estat aprovada pel Ple de 
 
 Vist i plau, L’alcaldessa                                                     La secretària interventora Anna Magem i Marsó                                       Miriam Menéndez Galceran 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

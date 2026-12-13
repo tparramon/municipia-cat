@@ -205,10 +205,8 @@ DE
 oC
 SE
 o
-oJ
 58
 85
-GS
 
 <!-- pàgina 3 -->
 
@@ -310,7 +308,6 @@ DE
 oC
 SE
 o
-oJ
 28
 El
 OS
@@ -403,10 +400,8 @@ DE
 oC
 SE
 o
-oJ
 58
 85
-GS
 
 <!-- pàgina 5 -->
 
@@ -464,8 +459,6 @@ DE
 oC
 SS
 o
-oJ
 58
 85
-GS
 

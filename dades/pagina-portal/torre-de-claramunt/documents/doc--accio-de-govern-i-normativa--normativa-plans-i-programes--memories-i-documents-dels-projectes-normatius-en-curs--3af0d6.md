@@ -55,7 +55,6 @@ Per determinar aquest import es prendran en consideració els costos directes i
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** INFORME, DICTAMEN (TD13-013): **INF_Memòria econòmica - taxa recollida animals_07032025** 
 
@@ -69,9 +68,7 @@ El document ha estat signat per :
 
 ALTRES DADES 
 
-Codi per a validació: **PCWM7-VUPG3-03FGZ** Data d'emissió: **8 de Maig de 2025 a les 14:42:25 Pàgina 2 de 5** 
 
-1.- Tècnica superior de gestió econòmica de l'Ajuntament de la Torre de Claramunt. Signat 07/03/2025 10:53 
 
 indirectes, inclosos els de caràcter financer, amortització de l'immobilitzat i, si escau, els necessaris per garantir el manteniment i un desenvolupament raonable del servei o activitat per la prestació o realització dels quals s'exigeix la taxa, tot això amb independència del pressupost o organisme que ho satisfaci. El manteniment i el desenvolupament raonable del servei o activitat de què es tracti es calcularà d'acord amb el pressupost i el projecte aprovats per l'òrgan competent.  (Veure Annex ) 
 
@@ -101,11 +98,9 @@ Essent així, es compleix el previst a l’article 24, del text refós de la Lle
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** INFORME, DICTAMEN (TD13-013): **INF_Memòria econòmica - taxa recollida animals_07032025** 
 
-SIGNATURES El document ha estat signat per : 
 
 ESTAT 
 
@@ -113,9 +108,7 @@ ESTAT
 
 ALTRES DADES 
 
-Codi per a validació: **PCWM7-VUPG3-03FGZ** Data d'emissió: **8 de Maig de 2025 a les 14:42:25 Pàgina 3 de 5** 
 
-1.- Tècnica superior de gestió econòmica de l'Ajuntament de la Torre de Claramunt. Signat 07/03/2025 10:53 
 
 La seva modificació, te un impacte directe en la recaptació d’ ingressos del capítol 3 del pressupost aprovat,  i que suposa una millora en el resultat de la capacitat financera financera, i a  l’estalvi net,   per l’exercici 2025. 
 
@@ -123,11 +116,9 @@ Teresa Casaus de la Fuente Ferrer
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** INFORME, DICTAMEN (TD13-013): **INF_Memòria econòmica - taxa recollida animals_07032025** 
 
-SIGNATURES El document ha estat signat per : 
 
 ESTAT 
 
@@ -135,19 +126,15 @@ ESTAT
 
 ALTRES DADES 
 
-Codi per a validació: **PCWM7-VUPG3-03FGZ** Data d'emissió: **8 de Maig de 2025 a les 14:42:25 Pàgina 4 de 5** 
 
-1.- Tècnica superior de gestió econòmica de l'Ajuntament de la Torre de Claramunt. Signat 07/03/2025 10:53 
 
 ## **ANNEX**
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** INFORME, DICTAMEN (TD13-013): **INF_Memòria econòmica - taxa recollida animals_07032025** 
 
-SIGNATURES El document ha estat signat per : 
 
 ESTAT 
 
@@ -155,7 +142,5 @@ ESTAT
 
 ALTRES DADES 
 
-Codi per a validació: **PCWM7-VUPG3-03FGZ** Data d'emissió: **8 de Maig de 2025 a les 14:42:25 Pàgina 5 de 5** 
 
-1.- Tècnica superior de gestió econòmica de l'Ajuntament de la Torre de Claramunt. Signat 07/03/2025 10:53
 

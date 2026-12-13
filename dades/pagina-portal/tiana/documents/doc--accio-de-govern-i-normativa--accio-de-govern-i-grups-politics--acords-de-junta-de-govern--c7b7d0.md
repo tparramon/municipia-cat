@@ -84,7 +84,6 @@ Tercer. Aprovar la despesa per import de 109.078,25€ a càrrec de l’aplicaci
 
 Quart. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament de Tiana en la forma prevista a l'article 135 de la LCSP per a que en el termini de 35 dies naturals es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.-EXPEDIENT 4678/2025. DESPESA. RELACIÓ DE FACTURES** 
 
@@ -96,7 +95,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2025-114 comprensiva de 8 fulls per un import de  76.810,09 euros en els termes que consten a l’informe d’intervenció (Exp. 4678/2025). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **TEMES SOBREVINGUTS** 
 
@@ -116,7 +114,6 @@ Tercer. Designar responsable del contracte a Susanna Alonso, cap de serveis soci
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD-2025-81. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 I no havent més assumptes a tractar, s’aixeca la sessió a les nou i cinc minuts, i s’estén la present acta que jo, el secretari, certifico. 
 

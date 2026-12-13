@@ -378,7 +378,6 @@ Desembre 2022
 
 19. Provincia de Gerona. Zona de Amer-Susqueda. Acta de la operación practicada para reconocer la línea de término y señalar los mojones comunes a los términos de Amer y Susqueda. 1927. Archivo del Instituto Geográfico Nacional (www.ign.es). 
 
-Desembre 2022
 
 <!-- pàgina 12 -->
 
@@ -424,7 +423,6 @@ Inventari de camins municipals de Susqueda - Document per a l’aprovació inici
 
 12 
 
-Desembre 2022
 
 <!-- pàgina 13 -->
 
@@ -435,7 +433,6 @@ Fig. 1. _Croquis que manifiesta el terreno comprehendido entre los caminos de Vi
 
 13 
 
-Desembre 2022
 
 <!-- pàgina 14 -->
 
@@ -446,7 +443,6 @@ Fig. 2. Detall del mapa _Provincia de Gerona_ de Francisco Coello (1851).
 
 14 
 
-Desembre 2022
 
 <!-- pàgina 15 -->
 
@@ -457,7 +453,6 @@ Fig. 3. Detall del mapa del Montseny, les Guilleries i el Collsacabra de Juli Se
 
 15 
 
-Desembre 2022
 
 <!-- pàgina 16 -->
 
@@ -466,7 +461,6 @@ Inventari de camins municipals de Susqueda - Document per a l’aprovació inici
 
 Fig. 4. Detall del _Mapa Militar Itinerario de España_ (1914). 
 
-Desembre 2022
 
 <!-- pàgina 17 -->
 
@@ -475,7 +469,6 @@ Desembre 2022
 
 Fig. 5. Detall del plànol _Provincia de Gerona. Zona “Osor”. Hojas 1ª y 2ª (Planimetría)_ . Còpia de la Mancomunitat de Catalunya (ca. 1928). 
 
-Desembre 2022
 
 <!-- pàgina 18 -->
 
@@ -484,7 +477,6 @@ Desembre 2022
 
 Fig. 6. Detall de la planimetria municipal de Susqueda elaborada pel _Instituto Geográfico y Catastral_ (1928). 
 
-Desembre 2022
 
 <!-- pàgina 19 -->
 
@@ -493,7 +485,6 @@ Inventari de camins municipals de Susqueda - Document per a l’aprovació inici
 
 Fig. 7. Plànol topogràfic de Sant Martí Sacalm realitzat a partir de les planimetries de l’ _Instituto Geográfico y Catastral_ (1936). 
 
-Desembre 2022
 
 <!-- pàgina 20 -->
 
@@ -502,7 +493,6 @@ Desembre 2022
 
 Fig. 8. Detall de les minutes del MTN elaborades el 1929 i actualitzades el 1950 pel _Servicio Geográfico del Ejército_ . 
 
-Desembre 2022
 
 <!-- pàgina 21 -->
 
@@ -511,7 +501,6 @@ Inventari de camins municipals de Susqueda - Document per a l’aprovació inici
 
 Fig. 9. Detall de la planimetria municipal de Susqueda dibuixada sobre fotogrames del vol d’Hisenda, Sèrie H, de 1953-1954. 
 
-Desembre 2022
 
 <!-- pàgina 22 -->
 
@@ -562,7 +551,6 @@ Inventari de camins municipals de Susqueda - Document per a l’aprovació inici
 
 22 
 
-Desembre 2022
 
 <!-- pàgina 23 -->
 
@@ -590,7 +578,6 @@ Inventari de camins municipals de Susqueda - Document per a l’aprovació inici
 
 23 
 
-Desembre 2022
 
 <!-- pàgina 24 -->
 
@@ -652,7 +639,6 @@ El camí de Susqueda al Coll és un camí de ferradura amb una amplada mitjana d
 
 - 17206A002090300000XA 
 
-Desembre 2022
 
 <!-- pàgina 25 -->
 
@@ -724,7 +710,6 @@ L’existència i el traçat del camí estan documentats fotogramètricament pel
 
 25 
 
-Desembre 2022
 
 <!-- pàgina 26 -->
 
@@ -790,7 +775,6 @@ Al POUM de Susqueda el camí està inclòs dins la Xarxa complementària (X3p: x
 
 26 
 
-Desembre 2022
 
 <!-- pàgina 27 -->
 
@@ -862,7 +846,6 @@ i apareix també dibuixat al quadern del _Instituto Geográfico_ , de l’any 19
 
 27 
 
-Desembre 2022
 
 <!-- pàgina 28 -->
 
@@ -936,7 +919,6 @@ La primera representació cartogràfica del camí es troba al _Croquis que manif
 
 28 
 
-Desembre 2022
 
 <!-- pàgina 29 -->
 
@@ -1008,7 +990,6 @@ El camí de Rupit al Far és un camí de terra amb una amplada mitjana de 3,0 me
 
 29 
 
-Desembre 2022
 
 <!-- pàgina 30 -->
 
@@ -1074,7 +1055,6 @@ Es tracta d’un camí històric que està documentat cartogràficament al _Mapa
 
 30 
 
-Desembre 2022
 
 <!-- pàgina 31 -->
 
@@ -1142,7 +1122,6 @@ El camí figura al primer mapa oficial del terme municipal de Susqueda, la plani
 
 31 
 
-Desembre 2022
 
 <!-- pàgina 32 -->
 
@@ -1212,7 +1191,6 @@ Al POUM el camí està parcialment inclòs dins la Xarxa d’itineraris paisatg�
 
 32 
 
-Desembre 2022
 
 <!-- pàgina 33 -->
 
@@ -1284,7 +1262,6 @@ El tram cedit del camí de la Dreta té una longitud de 1,457 mtres i enllaça a
 
 El camí està senyalitzat formant part dels itinerari GR83 i PR222 (Camí ral de Sant  Benet al Far). 
 
-Desembre 2022
 
 <!-- pàgina 34 -->
 
@@ -1362,7 +1339,6 @@ A aquesta secció del camí, amb caràcter general, són d’aplicació les mate
 
 34 
 
-Desembre 2022
 
 <!-- pàgina 35 -->
 
@@ -1387,7 +1363,6 @@ L’inventari comprèn 48 camins<sup>14</sup> amb una longitud total de 123,99 k
 
 El camí 47 (Camí de Serrallonga) s’ha incorporat al camí 8 (Camí del Sui). 
 
-Desembre 2022
 
 <!-- pàgina 36 -->
 
@@ -1423,7 +1398,6 @@ Quant a morfologia i tipus de ferm, les vies asfaltades sumen una longitud de 15
 
 36 
 
-Desembre 2022
 
 <!-- pàgina 37 -->
 
@@ -1433,7 +1407,6 @@ Inventari de camins municipals de Susqueda - Document per a l’aprovació inici
 
 37 
 
-Desembre 2022
 
 <!-- pàgina 38 -->
 
@@ -1443,7 +1416,6 @@ Inventari de camins municipals de Susqueda - Document per a l’aprovació inici
 
 38 
 
-Desembre 2022
 
 <!-- pàgina 39 -->
 
@@ -1453,5 +1425,4 @@ Inventari de camins municipals de Susqueda - Document per a l’aprovació inici
 
 39 
 
-Desembre 2022
 

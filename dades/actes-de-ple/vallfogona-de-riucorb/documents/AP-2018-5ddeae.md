@@ -91,7 +91,6 @@ Aprovat per unanimintat amb tres vots a favor.
 ## **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 03/01/2019 a les 13:40:19 i Francesc Xavier Llobet Albareda - DNI ** (TCAT) el dia 03/01/2019 a les 13:42:04
 ```
 
@@ -130,7 +129,6 @@ Aprovat per unanimitat amb tres vots a favor.
 1. La Llei 6/2018, de 3 de juliol, de pressupostos generals de l'Estat per a l'any 2018 (BOE de 4 de juliol), regula en el seu títol III les despeses de personal i estableix per a l'any 2018, amb caràcter bàsic, en el seu article 18.dos, un marge d'increment global de les 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 03/01/2019 a les 13:40:19 i Francesc Xavier Llobet Albareda - DNI ** (TCAT) el dia 03/01/2019 a les 13:42:04
 ```
 
@@ -145,7 +143,6 @@ A més de l'anterior, assenyala també el citat article 18.dos que, si l'increme
 3. En data 19 de juliol de 2018 ha estat publicada al BOE la Resolució de 17 de juliol de 2018, conjunta de la Secretaria d’Estat de Pressupostos i Despeses i la Secretaria d’Estat de Funció Pública, per la que es dicten instruccions sobre el pagament al personal del sector públic estatal dels endarreriments corresponents a l’increment de l’1.5% i a l’ increment addicional del 0.25% previstos en la Llei 6/2018, de 3 de juliol, de Pressupostos Generals de l’Estat per l’any 2018. Segons aquestes Instruccions els endarreriments corresponents a l’ increment de l’1.5% i del 0,25% s’abonaran en la primera nòmina que s’ elabori des la publicació d’aquesta Resolució, llevat que l’habilitació responsable no disposi de la totalitat dels elements formals necessaris o en altres supòsits en que per motius tècnics no resulti possible, i en aquests casos s’abonarà en la primera nòmina que sigui possible. L’increment addicional del 0.25%, s’aplicarà amb efectes 1.07.2018 i es calcularà sobre les retribucions vigents a 31.12.2017. En els rebuts de nòmina figurarà el següent literal: “Abonament dels endarreriments increment 1.5% 2018” i “Abonament endarreriment increment 0.25% 2018”, fent constar de forma diferenciada cadascun dels conceptes retributius sobre els quals s’apliquen les pujades i les dates d’inici i fi a la que correspon la liquidació dels endarreriments. Les quantitats que hagin de ser abonades amb aquesta finalitat, hauran d’imputar-se a les mateixes aplicacions pressupostàries (concepte i 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -177,7 +174,6 @@ Reial decret legislatiu 5/2015, de 30 d’octubre, que aprova el Text refós de 
 PRIMER. Aprovar per a l'any 2018, amb efectes 1 de gener, un increment lineal de les retribucions dels empleats públics al servei d’aquest Ajuntament de l'1,5% respecte a les vigents a 31 de desembre de 2017, en termes d'homogeneïtat per als dos períodes de comparació, tant pel que fa a efectius de personal com a l'antiguitat d'aquest. SEGON. Aprovar amb efectes 1 de juliol de 2018 un increment salarial addicional lineal de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 03/01/2019 a les 13:40:19 i Francesc Xavier Llobet Albareda - DNI ** (TCAT) el dia 03/01/2019 a les 13:42:04
 ```
 
@@ -208,7 +204,6 @@ El 3 d’octubre de 2017, de forma massiva, la societat catalana va sortir al ca
 Després d’un any de presó preventiva, totalment injustificada i injusta, el passat 2 de novembre de 2018 es van donar a conèixer les peticions de penes que demana la Fiscalia i l’Advocacia de l’Estat per a tots els acusats per dur a terme l’organització de l’1-O, en el judici que començarà el proper mes de gener. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 03/01/2019 a les 13:40:19 i Francesc Xavier Llobet Albareda - DNI ** (TCAT) el dia 03/01/2019 a les 13:42:04
 ```
 
@@ -245,7 +240,6 @@ Article 97 del ROF estableix que les intervencions dels membres de la corporaci�
 ## **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 03/01/2019 a les 13:40:19 i Francesc Xavier Llobet Albareda - DNI ** (TCAT) el dia 03/01/2019 a les 13:42:04
 ```
 
@@ -298,7 +292,6 @@ Aprovat per unanimitat amb tres vots a favor
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 03/01/2019 a les 13:40:19 i Francesc Xavier Llobet Albareda - DNI ** (TCAT) el dia 03/01/2019 a les 13:42:04
 ```
 
@@ -326,7 +319,6 @@ ROMANENT LÍQUID DE TRESORERIA NO AFECTAT I DISPONIBLE: 42.410,00 €
 2.7. L’article 47.1 de la Llei 7/1985, de 2 d’abril, de Bases del règim local disposa que els acords de les corporacions locals s’adopten com a regla general, per majoria simple dels membres presents. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 03/01/2019 a les 13:40:19 i Francesc Xavier Llobet Albareda - DNI ** (TCAT) el dia 03/01/2019 a les 13:42:04
 ```
 
@@ -362,7 +354,6 @@ Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 03/01/2019 a les 13:40:19
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 03/01/2019 a les 13:40:19 i Francesc Xavier Llobet Albareda - DNI ** (TCAT) el dia 03/01/2019 a les 13:42:04
 ```
 
@@ -415,7 +406,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 Aprovat per unanimitat amb tres vots a favor 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 03/01/2019 a les 13:40:19 i Francesc Xavier Llobet Albareda - DNI ** (TCAT) el dia 03/01/2019 a les 13:42:04
 ```
 
@@ -442,7 +432,6 @@ Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 03/01/2019 a les 13:40:19
 6. L’article 28.f de la Llei 19/2013, de 9 de desembre, de Transparència, accés a la informació pública i bon govern disposa que és una infracció molt greu el fet de no complir amb l’obligació de destinar íntegrament els ingressos obtinguts per sobre dels previstos en el pressupost a la reducció del nivell de deute públic de conformitat amb allò que preveu l’ article 12.5 de la Llei orgànica 2/2012, de 27 d’abril, d’Estabilitat pressupostària i sostenibilitat financera i l’incompliment de l’obligació de destinar el superàvit pressupostari a la reducció del nivell d’endeutament net d’acord amb allò que preveu l’article 32 i la disposició sisena de la mateixa Llei. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 03/01/2019 a les 13:40:19 i Francesc Xavier Llobet Albareda - DNI ** (TCAT) el dia 03/01/2019 a les 13:42:04
 ```
 
@@ -499,7 +488,6 @@ d’acord amb el següent detall:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 03/01/2019 a les 13:40:19 i Francesc Xavier Llobet Albareda - DNI ** (TCAT) el dia 03/01/2019 a les 13:42:04
 ```
 
@@ -541,7 +529,6 @@ g) Un informe econòmic-financer, en el qual s'exposin les bases utilitzades per
 4. L’article 168.4 del RD 2/2004, de 5 de març, pel qual s’aprova el TRLRHL disposa l'acord d'aprovació, que serà únic, ha de detallar els pressupostos que integren el pressupost general, no pot aprovar-se cap d'ells separadament. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 03/01/2019 a les 13:40:19 i Francesc Xavier Llobet Albareda - DNI ** (TCAT) el dia 03/01/2019 a les 13:42:04
 ```
 
@@ -590,7 +577,6 @@ Finalment, disposa que si a l’iniciar-se l’exercici econòmic no hagués ent
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 03/01/2019 a les 13:40:19 i Francesc Xavier Llobet Albareda - DNI ** (TCAT) el dia 03/01/2019 a les 13:42:04
 ```
 
@@ -632,7 +618,6 @@ Aprovat per unanimitat amb tres vots a favor.
 Es tracta d'aprovar el plànol de delimitació definit per la Llei 5/2003, de 22 d'abril de mesures de prevenció dels incendis forestals en les urbanitzacions, els nuclis de població, 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 03/01/2019 a les 13:40:19 i Francesc Xavier Llobet Albareda - DNI ** (TCAT) el dia 03/01/2019 a les 13:42:04
 ```
 
@@ -667,7 +652,6 @@ Article 2 de la Llei 5/2003 " _Els ajuntaments han de determinar, mitjançant un
 **SEGON:** Notificar el present acord a la Diputació de Tarragona 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 03/01/2019 a les 13:40:19 i Francesc Xavier Llobet Albareda - DNI ** (TCAT) el dia 03/01/2019 a les 13:42:04
 ```
 
@@ -690,6 +674,5 @@ Secretari Interventor Alcalde President
 Maria Assumpció Canela Corbella Francesc Xavier Llobet Albareda 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 03/01/2019 a les 13:40:19 i Francesc Xavier Llobet Albareda - DNI ** (TCAT) el dia 03/01/2019 a les 13:42:04
 ```

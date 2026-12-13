@@ -50,7 +50,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL260620 
 
 Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és aprovat per unanimitat. 
 
@@ -78,7 +77,6 @@ Fem Ciutat SCCL, titular de la llicència per a la construcció de 80 habitatges
 
 <!-- pàgina 3 -->
 
-JGL260620 
 
 Direcció General d’Urbanisme comunica l’obertura de tràmit de consulta sobre el Pla Director Urbanístic d’aparcaments d’intercanvi modal transport públic – vehicle privat (P&R) a l’àmbit del sistema tarifari integrat de l’ATM de l’Àrea de Barcelona (re-2129). 
 
@@ -106,7 +104,6 @@ Es fa constar que de conformitat amb l’acordat pel Ple de l’Ajuntament en da
 
 <!-- pàgina 4 -->
 
-JGL260620 
 
 econòmiques , el règim de retiment de comptes i la periodicitat en què aquestes s’han de presentar al Ple, serà objecte d’una normativa reguladora. 
 
@@ -132,7 +129,6 @@ econòmiques , el règim de retiment de comptes i la periodicitat en què aquest
 
 <!-- pàgina 5 -->
 
-JGL260620 
 
 - Autoritzar a càrrec de l’aplicació pressupostària 2310-48011 “Ajuts Socials Habitatge”, una despesa de 47,66 euros per l'ajut de subministrament aigua. (Exp. 1368/20) 
 
@@ -154,7 +150,6 @@ JGL260620
 
 <!-- pàgina 6 -->
 
-JGL260620 
 
 **- Exp. 1137/20.-** Autoritzar a XXX, per realitzar a la finca sita a l'Av. President Lluís Companys, XXX, treballs consistents en la substitució de sòcols. 
 
@@ -184,7 +179,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 7 -->
 
-JGL260620 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -215,7 +209,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 8 -->
 
-JGL260620 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -244,7 +237,6 @@ Atès que el Ple de l’Ajuntament a la sessió celebrada el 5 de maig de 2015 v
 
 <!-- pàgina 9 -->
 
-JGL260620 
 
 Atès que aquest conveni ha estat objecte de successives pròrrogues, la darrera sol·licitada mitjançant acord plenari de 5 de novembre de 2019 que va ratificar el Decret de l’Alcaldia 235/19 de 23 d’octubre. 
 
@@ -270,7 +262,6 @@ Per acord de la Junta de Govern Local de 25 de març de 2020 i Decret de l’Alc
 
 <!-- pàgina 10 -->
 
-JGL260620 
 
 març de declaració de l’ estat d’ alarma i altres disposicions dictades per la Generalitat de Catalunya es va contractar el personal següent: 
 
@@ -308,7 +299,6 @@ CLASSIFICACIÓ: Sots-escala de Serveis especials Policia Local. DENOMINACIÓ: Ag
 
 <!-- pàgina 11 -->
 
-JGL260620 
 
 NIVELL DE TITULACIÓ:  GRADUAT/DA EN ESO, GRADUAT/ADA ESCOLAR, TÈCNIC/A CORRESPONENT A FORMACIÓ PROFESSIONAL DE PRIMER GRAU O UN ALTRE D’EQUIVALENT O SUPERIOR. 
 
@@ -340,7 +330,6 @@ A proposta de la Prefectura de la Policia Local, s’acorda:
 
 <!-- pàgina 12 -->
 
-JGL260620 
 
 # **9.- BASES I CONVOCATÒRIA PER A LA PROVISIÓ D’UNA PLAÇA DE CAPORAL DE LA POLICIA LOCAL PER PROMOCIÓ INTERNA.** 
 

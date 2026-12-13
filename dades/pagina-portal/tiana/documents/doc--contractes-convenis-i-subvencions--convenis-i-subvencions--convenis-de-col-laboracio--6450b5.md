@@ -63,7 +63,6 @@ Registre de sortida: Data de sortida: 30/04/2025, 12:27
 
 Codi Segur de Verificació (CSV): Document signat electrónicament mitjancant Actuació Administrativa Automatitzada. (Decret núm. 7850/19, de 17/06/2019). Podeu verificar l'autenticitat del document a l'adreca de validació: https://seuelectronica.diba.cat 
 
-Página 2
 
 <!-- pàgina 3 -->
 
@@ -91,7 +90,6 @@ Registre de sortida: Data de sortida: 30/04/2025, 12:27
 
 Codi Segur de Verificació (CSV): Document signat electrónicament mitjancant Actuació Administrativa Automatitzada. (Decret núm. 7850/19, de 17/06/2019). Podeu verificar l'autenticitat del document a l'adreca de validació: https://seuelectronica.diba.cat 
 
-Página 3
 
 <!-- pàgina 4 -->
 
@@ -117,7 +115,6 @@ Així, els article 25 ¡ 26 de la LRBRL estableixen les matéries ¡ serveis en 
 
 Registre de sortida: Data de sortida: 30/04/2025, 12:27 Codi Segur de Verificació (CSV): Document signat electrónicament mitjancant Actuació Administrativa Automatitzada. (Decret núm. 7850/19, de 17/06/2019). Podeu verificar l'autenticitat del document a l'adreca de validació: https://seuelectronica.diba.cat 
 
-Página 4
 
 <!-- pàgina 5 -->
 
@@ -151,11 +148,9 @@ El sentit de l'esmentat precepte de la LBRL ha estat definit pel Tribunal Consti
 
 Registre de sortida: 
 
-Data de sortida: 30/04/2025, 12:27 
 
 Codi Segur de Verificació (CSV): Document signat electrónicament mitjancant Actuació Administrativa Automatitzada. (Decret núm. 7850/19, de 17/06/2019). Podeu verificar l'autenticitat del document a l'adreca de validació: https://seuelectronica.diba.cat 
 
-Página 5
 
 <!-- pàgina 6 -->
 
@@ -185,13 +180,11 @@ Aquest mateix precepte, s'ha de posar en relació amb el seu apartat 2.c), que e
 
 Registre de sortida: 
 
-Data de sortida: 30/04/2025, 12:27 
 
 Codi Segur de Verificació (CSV): Document signat electrónicament Automatitzada. (Decret núm. 7850/19, de 17/06/2019). Podeu verificar l'autenticitat del document a l'adreca de validació: https://seuelectronica.diba.cat 
 
 Document signat electrónicament mitjancant Actuació Administrativa 
 
-Página 6
 
 <!-- pàgina 7 -->
 
@@ -215,13 +208,11 @@ Area de Bon Govern, Assisténcia Local i Cohesió Territorial Gerencia de Servei
 
 Registre de sortida: 
 
-Data de sortida: 30/04/2025, 12:27 
 
 Codi Segur de Verificació (CSV): Document signat electrónicament Automatitzada. (Decret núm. 7850/19, de 17/06/2019). Podeu verificar l'autenticitat del document a l'adreca de validació: https://seuelectronica.diba.cat 
 
 Document signat electrónicament mitjangant Actuació Administrativa 
 
-Página 7
 
 <!-- pàgina 8 -->
 
@@ -247,13 +238,11 @@ Regla primera. La delegació estará vigent des de l'endemá de la darrera publi
 
 Registre de sortida: 
 
-Data de sortida: 30/04/2025, 12:27 
 
 Codi Segur de Verificació (CSV): Document signat electrónicament Automatitzada. (Decret núm. 7850/19, de 17/06/2019). Podeu verificar l'autenticitat del document a l'adreca de validació: https://seuelectronica.diba.cat 
 
 Document signat electrónicament mitjancant Actuació Administrativa 
 
-Página 8
 
 <!-- pàgina 9 -->
 
@@ -277,13 +266,11 @@ Regla tercera. Les facultats delegades seran exercides pels órgans de la Diputa
 
 Registre de sortida: 
 
-Data de sortida: 30/04/2025, 12:27 
 
 Codi Segur de Verificació (CSV): Document signat electrónicament Automatitzada. (Decret núm. 7850/19, de 17/06/2019). Podeu verificar l'autenticitat del document a l'adreca de validació: https://seuelectronica.diba.cat 
 
 Document signat electrónicament mitjancant Actuació Administrativa 
 
-Página 9
 
 <!-- pàgina 10 -->
 
@@ -321,7 +308,6 @@ Document signat electrónicament mitjancant Actuació Administrativa
 
 Codi Segur de Verificació (CSV): Document signat electrónicament Automatitzada. (Decret núm. 7850/19, de 17/06/2019). Podeu verificar l'autenticitat del document a l'adreca de validació: https://seuelectronica.diba.cat 
 
-Página 10
 
 <!-- pàgina 11 -->
 
@@ -355,7 +341,6 @@ Registre de sortida: Data de sortida: 30/04/2025, 12:27
 
 Codi Segur de Verificació (CSV): Document signat electrónicament mitjancant Actuació Administrativa Automatitzada. (Decret núm. 7850/19, de 17/06/2019). Podeu verificar l'autenticitat del document a l'adreca de validació: https://seuelectronica.diba.cat 
 
-Página 11
 
 <!-- pàgina 12 -->
 
@@ -397,7 +382,6 @@ Registre de sortida: Data de sortida: 30/04/2025, 12:27
 
 Codi Segur de Verificació (CSV): Document signat electrónicament mitjancant Actuació Administrativa Automatitzada. (Decret núm. 7850/19, de 17/06/2019). Podeu verificar l'autenticitat del document a l'adreca de validació: https://seuelectronica.diba.cat 
 
-Página 12
 
 <!-- pàgina 13 -->
 
@@ -429,11 +413,9 @@ Gerencia de Serveis d'Assistencia al Govern Local
 
 Registre de sortida: 
 
-Data de sortida: 30/04/2025, 12:27 
 
 Codi Segur de Verificació (CSV): Document signat electrónicament mitjancant Actuació Administrativa Automatitzada. (Decret núm. 7850/19, de 17/06/2019). Podeu verificar l'autenticitat del document a l'adreca de validació: https://seuelectronica.diba.cat 
 
-Página 13
 
 <!-- pàgina 14 -->
 
@@ -465,11 +447,9 @@ Quart.- NOTIFICAR aquests acords als ajuntaments que figuren en l'Annex d'aquest
 
 Registre de sortida: 
 
-Data de sortida: 30/04/2025, 12:27 
 
 Codi Segur de Verificació (CSV): Document signat electrónicament mitjancant Actuació Administrativa Automatitzada. (Decret núm. 7850/19, de 17/06/2019). Podeu verificar l'autenticitat del document a l'adreca de validació: https://seuelectronica.diba.cat 
 
-Página 14
 
 <!-- pàgina 15 -->
 
@@ -501,11 +481,9 @@ https://seuelectronica.diba.cat
 
 Registre de sortida: 
 
-Data de sortida: 30/04/2025, 12:27 
 
 Document signat electrónicament mitjangant Actuació Administrativa 
 
 Codi Segur de Verificació (CSV): Document signat electrónicament Automatitzada. (Decret núm. 7850/19, de 17/06/2019). Podeu verificar l'autenticitat del document a l'adrecga de validació: https://seuelectronica.diba.cat 
 
-Página 15
 

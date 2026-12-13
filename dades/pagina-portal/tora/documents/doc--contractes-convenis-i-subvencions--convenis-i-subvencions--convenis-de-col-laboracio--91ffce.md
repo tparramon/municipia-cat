@@ -36,7 +36,6 @@ D'altra part, el senyor Magí Coscollola i Andreu, alcalde de Torà, en nom i re
 
 <!-- pàgina 2 -->
 
-Generalitat de Catalunya Departament d’Economia i Hisenda **Comissió Central de Subministraments** 
 
 
 4t Que la presidència de la Comissió Central de Subministraments, en virtut de l’Acord de delegació de competències ECO/31/2012, d'11 de gener, ha resolt el 25 de novembre de 2021 l’aprovació de la sol·licitud d’adhesió esmentada en el punt anterior, de la qual se’n donarà compte a la primera reunió de la Comissió Central de Subministraments. 
@@ -63,7 +62,6 @@ La Comissió Central de Subministraments facilitarà a l’Ajuntament de Torà l
 
 <!-- pàgina 3 -->
 
-Generalitat de Catalunya Departament d’Economia i Hisenda **Comissió Central de Subministraments** 
 
 
 # **4a COMUNICACIÓ D'INCIDÈNCIES** 
@@ -88,7 +86,6 @@ El present conveni entrarà en vigor a partir de la data de la darrera signatura
 
 <!-- pàgina 4 -->
 
-Generalitat de Catalunya Departament d’Economia i Hisenda **Comissió Central de Subministraments** 
 
 
 # **9a RESOLUCIÓ** 

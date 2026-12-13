@@ -32,7 +32,6 @@ BOP de Girona núm. 60 - 30 de mar <mark>ç</mark> de 2005
 
 <!-- pàgina 2 -->
 
-BOP de Girona núm. 60 - 30 de mar <mark>ç</mark> de 2005 
 
 11 
 
@@ -46,7 +45,6 @@ BOP de Girona núm. 60 - 30 de mar <mark>ç</mark> de 2005
 
 <!-- pàgina 3 -->
 
-BOP de Girona núm. 60 - 30 de mar <mark>ç</mark> de 2005 
 
 12 
 
@@ -60,7 +58,6 @@ BOP de Girona núm. 60 - 30 de mar <mark>ç</mark> de 2005
 
 <!-- pàgina 4 -->
 
-BOP de Girona núm. 60 - 30 de mar <mark>ç</mark> de 2005 
 
 13 
 

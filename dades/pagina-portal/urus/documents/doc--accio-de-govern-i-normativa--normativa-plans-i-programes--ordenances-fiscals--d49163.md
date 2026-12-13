@@ -87,9 +87,7 @@ a) Els vehicles oficials de l'Estat, Comunitats Autònomes i Entitats Locals ads
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 b) Els vehicles de representacions diplomàtiques, oficines consulars, agents diplomàtics i funcionaris consulars de carrera acreditats a Espanya, que siguin súbdits dels respectius països, externament identificats i a condició de reciprocitat en la seva extensió i grau. 
 
@@ -119,9 +117,7 @@ No procedirà l'aplicació d'aquesta exempció, quan per l'Administració munici
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 transport de productes o mercaderies de caràcter no agrícola o que no s'estimi necessari per a explotacions de dita naturalesa. 
 
@@ -155,9 +151,7 @@ Es podran transmetre els deutes acreditats  en la data d’extinció de la perso
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 3. Les obligacions tributàries pendents de les societats mercantils, en els supòsits d’extinció o dissolució sense liquidació, es transmetran a les persones o entitats que succeeixin , o siguin beneficiàries de l’operació. 
 
@@ -185,9 +179,7 @@ d’ **URÚS**
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 #### **Article 6-. Quota** 
 
@@ -235,9 +227,7 @@ Com a conseqüència del previst a l'apartat anterior, el quadre de tarifes vige
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 A l'efecte de l'aplicació de les anteriors tarifes, i la determinació de les diverses classes de vehicles, s'estarà al que es disposa en el text refós de la Llei sobre Tràfic, Circulació de Vehicles a Motor i Seguretat Vial, aprovat per Reial decret Legislatiu 6/2015, de 30 d'octubre, i disposicions complementàries, especialment el Reglament General de Vehicles, aprovat per Reial decret 2822/1998, de 23 de desembre. 
 
@@ -273,9 +263,7 @@ Tributaran com a «camió»
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 Els «vehicles especials» són vehicles autopropulsats o remolcats concebuts i construïts per realitzar obres o serveis determinats i que, per les seves característiques, estan exceptuats de complir alguna de les condicions tècniques exigides en el Codi o sobrepassen permanentment els límits establerts en aquest per a pesos o dimensions, així com la màquina agrícola i els seus remolcs. 
 
@@ -305,9 +293,7 @@ Quan escaigui el prorrateig de la quota per alta del vehicle, el subjecte passiu
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 Quan escaigui el prorrateig per baixa temporal o definitiva del vehicle, el subjecte passiu vindrà obligat a satisfer la part de la quota corresponent als trimestres de l'any que hagin transcorregut inclòs aquell en el qual hagi tingut lloc la referida baixa. 
 
@@ -337,9 +323,7 @@ L'oficina gestora, després de verificar que el pagament s'ha fet en la quantia 
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 2. En els supòsits de vehicles ja matriculats o declarats aptes per circular, l'Impost es gestiona a partir del Padró anual d'aquest. 
 
@@ -365,9 +349,7 @@ Els titulars dels vehicles, quan comuniquin a la Prefectura provincial de tràns
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 Les Prefectures provincials de trànsit no tramitaran els expedients, si no s'acredita el pagament de l'Impost en els termes establerts als apartats anteriors. 
 
@@ -397,9 +379,7 @@ Cas de no constar aquest consentiment perquè l’ORGT faci la consulta de l’e
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 Si com a conseqüència de la comprovació resultés que la quota satisfeta no és correcta, es procedirà de la següent manera: 
 
@@ -429,9 +409,7 @@ Per a l’efectivitat de la col·laboració social a què es refereixen els apar
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 #### **Article 12.- Infraccions i sancions** 
 

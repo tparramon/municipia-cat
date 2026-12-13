@@ -49,11 +49,9 @@ Administració Local
 
 <!-- pàgina 2 -->
 
-Número 177 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 15 de setembre de 2015 
 
 
 - Impost sobre Activitats Econòmiques de l’exercici de 2015: Abella de la Conca, Àger, Agramunt, Aitona, els Alamús, Alàs i Cerc, l’Albagés, Albatàrrec, Albesa, l’Albi, Alcanó, Alcarràs, Alcoletge, Alfarràs, Alfés, Algerri, Alguaire, Alins, Almacelles, Almatret, Almenar, Alòs de Balaguer, Alpicat, Alt Aneu, Naut Aran, Anglesola, Arbeca, Arres, Arsèguel, Artesa de Segre, Aspa, Avellanes i Santa Linya, Baix Pallars, Balaguer, Barbens, la Baronia de Rialb, Bassella, Bausen, Belianes, Bellaguarda, Bellcaire d’Urgell, Bell-lloc d’Urgell, Bellmunt d’Urgell, Bellpuig, Bellver de Cerdanya, Bellvís, Benavent de Segrià, Biosca, es Bòrdes, les Borges Blanques, Bossòst, Bovera, Cabanabona, Cabó, Camarasa, Canejan, Castell de Mur, Castellar de la Ribera, Castelldans, Castellnou de Seana, Castelló de Farfanya, Castellserà, Cava, Cervera, Cervià de les Garrigues, Ciutadilla, Clariana de Cardener, el Cogul, Coll de Nargó, la Coma i la Pedra, Conca de Dalt, Corbins, Cubells, l’Espluga Calba, Espot, Estamariu, Estaràs, Esterri d’Aneu, Esterri de Cardós, Farrera, Fígols i Alinyà, la Floresta, Fondarella, Foradada, la Fuliola, Fulleda, Gavet de la Conca, Gimenells i Pla de la Font, Golmés, Gósol, la Granadella, la Granja d’Escarp, Granyanella, Granyena de les Garrigues, Granyena de Segarra, Guimerà, la Guingueta d’Aneu, Guissona, Guixers, Isona i Conca Dellà, Ivars de Noguera, Ivars d’Urgell, Ivorra, Josa i Tuixén, Juncosa, Juneda, Les, Linyola, Lladorre, Lladurs, Llardecans, Llavorsí, Lles de Cerdanya, Llimiana, Llobera, Maials, Maldà, Massalcoreig, Massoteres, Menàrguens, Miralcamp, Mollerussa, la Molsosa, Montellà i Martinet, Montferrer i Castellbò, Montgai, Montoliu de Lleida, Montoliu de Segarra, Montornès de Segarra, Nalec, Navès, Odèn, Oliana, Oliola, Olius, les Oluges, els Omellons, els Omells de Na Gaia, Organyà, Os de Balaguer, Ossó de Sió, Penelles, Peramola, Pinell del Solsonès, Pinós, els Plans de Sió, el Poal, la Pobla de Cérvoles, la Pobla de Segur, Pont de Bar, Pont de Suert, Ponts, la Portella, Prats i Sansor, Preixana, Preixens, Prullans, Puiggròs, Puigverd d’Agramunt, Puigverd de Lleida, Rialp, Ribera d’Ondara, Ribera d’Urgellet, Riner, Riu de Cerdanya, Rosselló, Salàs de Pallars, Sanaüja, Sant Esteve de la Sarga, Sant Guim de Freixenet, Sant Guim de la Plana, Sant Llorenç de Morunys, Sant Martí de Riucorb, Sant Ramon, Sarroca de Bellera, Sarroca de Lleida, Senterada, la Sentiu de Sió, Seròs, Seu d’Urgell, Sidamon, el Soleràs, Solsona, Soriguera, Sort, Soses, Sudanell, Sunyer, Talarn, Talavera, Tàrrega, Tarrés, Tarroja de Segarra, Térmens, Tírvia, Tiurana, Torà, els Torms, Tornabous, la Torre de Cabdella, Torrebesses, Torrefarrera, Torrefeta i Florejacs, Torregrossa, Torrelameu, Torres de Segre, Torre-serona, Tremp, Vall de Boí, Vall de Cardós, Vallbona de les Monges, Vallfogona de Balaguer, les Valls d’Aguilar, les Valls de Valira, la Vansa i Fórnols, Verdú, Vielha e Mijaran, Vilagrassa, Vilaller, Vilamòs, Vilanova de l’Aguda, Vilanova de la Barca, Vilanova de Bellpuig, Vilanova de Meià, Vilanova de Segrià, el Vilosell,Vila-sana i Vinaixa. 
@@ -76,17 +74,14 @@ Taxes municipals i ens públics, amb el detall següent:
 ||||21.569,00|
 
 
-Administració Local 
 
 34
 
 <!-- pàgina 3 -->
 
-Número 177 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 15 de setembre de 2015 
 
 
 |ALOS DE BALAGUER|AIGUA 1 SEM.|2015|6.954,35|
@@ -134,17 +129,14 @@ Dimarts, 15 de setembre de 2015
 ||||22.124,63|
 
 
-Administració Local 
 
 35
 
 <!-- pàgina 4 -->
 
-Número 177 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 15 de setembre de 2015 
 
 
 |CORBINS|CEMENTIRI|2015|2.658,00|
@@ -193,17 +185,14 @@ Dimarts, 15 de setembre de 2015
 ||||984.402,85|
 
 
-Administració Local 
 
 36
 
 <!-- pàgina 5 -->
 
-Número 177 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 15 de setembre de 2015 
 
 
 |MONTELLA I MARTINET|CEMENTIRI|2015|2.682,00|
@@ -255,17 +244,14 @@ Dimarts, 15 de setembre de 2015
 ||||27.871,65|
 
 
-Administració Local 
 
 37
 
 <!-- pàgina 6 -->
 
-Número 177 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 15 de setembre de 2015 
 
 
 |SOLSONA|GUALS|2015|21.487,50|
@@ -315,17 +301,14 @@ Dimarts, 15 de setembre de 2015
 ||||8.945,00|
 
 
-Administració Local 
 
 38
 
 <!-- pàgina 7 -->
 
-Número 177 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 15 de setembre de 2015 
 
 
 |VILANOVA DE LA BARCA|CEMENTIRI<br>ESCOMBRARIES|2015<br>2015|3.392,55<br>40.822,61<br>44.215,16|
@@ -351,17 +334,14 @@ El sistema de recaptació en voluntària és, única i exclusivament, a través 
 
 El pagament efectuat directament a l’OAGRTL, mitjançant xec bancari, transferència, gir postal o qualsevol altre sistema no autoritzat, no alliberarà al deutor de la seva obligació de pagament, sense perjudici de les responsabilitats en que pugui incórrer el perceptor indegut. 
 
-Administració Local 
 
 39
 
 <!-- pàgina 8 -->
 
-Número 177 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 15 de setembre de 2015 
 
 
 ## Pagaments domiciliats 
@@ -398,6 +378,5 @@ El secretari general, Ramon Bernaus Abellana El president, Joan Reñé i Huguet
 
 Digitally signed by e-bop Date: 2015.09.14 12:50:29 CEST Reason: Location: es_ca 
 
-Administració Local 
 
 40

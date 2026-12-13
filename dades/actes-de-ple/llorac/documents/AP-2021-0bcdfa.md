@@ -80,7 +80,6 @@ Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 22/09/2021 a les 12:50:42
 **Proposta d'aprovació de la contractació de les obres incloses en el projecte de "Rehabilitació dels locals socials del municipi de Llorac"** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 22/09/2021 a les 12:50:42 i Jordi Canela Graells - DNI ** (SIG) el dia 22/09/2021 a les 12:54:47
 ```
 
@@ -109,7 +108,6 @@ L'article 116 LCSP estableix que la signatura de contractes per part de les admi
 **Tercer.-** Incorporar el certificat d'existència de crèdit o document que legalment el substitueix, i la fiscalització prèvia de la intervenció, en el seu cas, en els termes previstos a la Llei 47/2003, de 26 de novembre. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 22/09/2021 a les 12:50:42 i Jordi Canela Graells - DNI ** (SIG) el dia 22/09/2021 a les 12:54:47
 ```
 
@@ -148,7 +146,6 @@ Per part d'alcaldia s'ha posat de manifesta la necessitat d'iniciar els tràmits
 **Primer.-** Aprovar inicialment el Projecte de "Consolidació estructural urgent de l'església de Montargull i construcció d'un mirador", redactat per  Josep Amill Fontanals, amb un pressupost de 197.606,43 €, i 41.497,35 € en concepte d’Impost sobre el valor afegit (IVA) al tipus del 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 22/09/2021 a les 12:50:42 i Jordi Canela Graells - DNI ** (SIG) el dia 22/09/2021 a les 12:54:47
 ```
 
@@ -187,7 +184,6 @@ L’Art. 38.3 del Reial decret 424/2017, de 28 d'abril, pel qual es regula el R�
 “3. El pla d’acció s’ha de remetre a l’òrgan interventor de l’entitat local, que n’ha de valorar l’ adequació per solucionar les deficiències assenyalades i si s’escau els resultats obtinguts, i ha 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 22/09/2021 a les 12:50:42 i Jordi Canela Graells - DNI ** (SIG) el dia 22/09/2021 a les 12:54:47
 ```
 
@@ -224,7 +220,6 @@ S’haurà de trametre el Pla a l’òrgan interventor que valorar la seva adequ
 1. En compliment del que es disposa en els apartats 1 i 2 de l’esmentat art.  38 del RCI, l'Alcalde ha elaborat i formalitzat el Pla d'Acció, que se sotmet a aquesta Intervenció perquè 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 22/09/2021 a les 12:50:42 i Jordi Canela Graells - DNI ** (SIG) el dia 22/09/2021 a les 12:54:47
 ```
 
@@ -257,7 +252,6 @@ Aprovat per unanimitat amb tres vots a favor.
 ## **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 22/09/2021 a les 12:50:42 i Jordi Canela Graells - DNI ** (SIG) el dia 22/09/2021 a les 12:54:47
 ```
 
@@ -294,6 +288,5 @@ Assumpció Canela Corbella
 Jordi Canela Graells 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 22/09/2021 a les 12:50:42 i Jordi Canela Graells - DNI ** (SIG) el dia 22/09/2021 a les 12:54:47
 ```

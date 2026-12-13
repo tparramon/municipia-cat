@@ -32,11 +32,9 @@ PLA DE MESURES ANTIFRAU DE L’AJUNTAMENT DEL BRULL ANNEXES
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_PLA ANTIFRAU_23112023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -55,11 +53,9 @@ Codi per a validació: **DMUCU-F6X95-Z27MC Pàgina 2 de 8**
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_PLA ANTIFRAU_23112023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -91,11 +87,9 @@ Primer.Estar informat/s del següent:
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_PLA ANTIFRAU_23112023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -115,11 +109,9 @@ Quart. Conec que, en cas de que aquesta declaració d'absència de conflicte d'i
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_PLA ANTIFRAU_23112023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -165,11 +157,9 @@ A continuació s’enumeren les banderes vermelles més utilitzades, d’acord a
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_PLA ANTIFRAU_23112023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -227,11 +217,9 @@ d'obra i materials, estant tots dos per sota dels llindars de licitació oberta;
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_PLA ANTIFRAU_23112023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -249,11 +237,9 @@ L'Ajuntament del Brull té la condició d'Entitat Executora del Pla de Recuperac
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_PLA ANTIFRAU_23112023** 
 
-SIGNATURES 
 
 ESTAT 
 

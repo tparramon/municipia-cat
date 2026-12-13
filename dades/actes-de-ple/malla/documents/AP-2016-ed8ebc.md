@@ -67,7 +67,6 @@ Acta de Ple -  25 d’octubre 2016
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT                    de **MALLA** 
 
 L’Alcalde inicià la sessió preguntant als senyors regidors assistents si havien de fer cap observació a l’acta de la darrera sessió repartida juntament amb la convocatòria. Sense res a afegir, l’acta fou sotmesa a votació i quedà aprovada per unanimitat dels assistents. 
 
@@ -101,13 +100,10 @@ Aquest projecte ha estat redactat per “Alonso Enginyeria, SL.”, i presentat 
 
 En data 20 i 21 d’octubre de 2016 es van emetre Informe de Secretaria i Informe dels Serveis tècnics municipals, respectivament, sobre la Legislació aplicable i el procediment a seguir i en el qual es considerava que la motivació de la necessitat de projecte resulta suficient. Així mateix, sobre la idoneïtat del projecte presentat i la documentació que l’acompanya, i la relació de propietaris i béns afectats. 
 
-Pàgina **2** de **6** 
 
-Acta de Ple -  25 d’octubre 2016
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT                    de **MALLA** 
 
 Atès que l’òrgan competent per a l’aprovació del projecte és l’Alcalde President de la Corporació, d’acord amb la Disposició Addicional Segona del Text refós de la Llei de contractes del sector públic però, no obstant això, per part de l’Alcaldia hi ha la intenció que sigui el màxim òrgan de representació del municipi, que és el Ple, el qual, estantne assabentat, atorgui consentiment i el seu vot favorable per a l’aprovació incial i corresponent tramitació, del Projecte esmentat. 
 
@@ -133,13 +129,10 @@ En el cas d’imposició de nous tributs, les Ordenances fiscals hauran d’apro
 
 Quan es modifiquen les Ordenances fiscals, els acords de modificació hauran de contenir la nova redacció dels preceptes afectats. 
 
-Pàgina **3** de **6** 
 
-Acta de Ple -  25 d’octubre 2016
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT                    de **MALLA** 
 
 La publicació dels textos actualitzats de les ordenances fiscals municipals resulta necessària, a fi de donar compliment al que estableix l’article 85 de la  Llei 58/2003, de 17 de desembre, General Tributària, ja que aquestes han de complir  la doble funció de servir com a eina normativa fonamental de gestió dels tributs locals i alhora comunicació informativa amb els ciutadans. 
 
@@ -163,13 +156,10 @@ Vista la Memòria de l’Alcaldia, els informes de la Secretaria i la Intervenci
 |Ordenança Fiscal núm. 3|Reguladora de l’<br>tracció mecànica.|Impost sobre vehicles de<br>|
 
 
-Pàgina **4** de **6** 
 
-Acta de Ple -  25 d’octubre 2016
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT                    de **MALLA** 
 
 Ordenança Fiscal núm. 26 Reguladora de la Taxa per la prestació de serveis de cementiri municipal. 
 
@@ -195,13 +185,10 @@ Per part de l’Alcaldia i les respectives regidories es comenten les següents 
 
 - Es comenta el preu de la bàscula. 
 
-Pàgina **5** de **6** 
 
-Acta de Ple -  25 d’octubre 2016
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT                    de **MALLA** 
 
 Dit això i, al no haver-hi més assumptes a tractar, essent les vint hores i quaranta-cinc minuts del dia indicat a l’encapçalament, el Sr. Alcalde aixeca la sessió, de la qual, com a secretària, estenc aquesta acta. 
 
@@ -211,6 +198,4 @@ Vist-i-plau, L’Alcalde
 
 Laura Goula i Colomer Eudald Sentmartí Castañé 
 
-Pàgina **6** de **6** 
 
-Acta de Ple -  25 d’octubre 2016

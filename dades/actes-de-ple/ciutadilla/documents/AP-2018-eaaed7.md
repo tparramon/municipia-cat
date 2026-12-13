@@ -65,7 +65,6 @@ Pàgina 1 de 13
 <!-- pàgina 2 -->
 
 ```
-Acta Ple 19 de desembre de 2018
 ```
 
 
@@ -97,12 +96,10 @@ Per unanimitat és aprovada l’acta del ple ordinari del 12 de setembre de 2018
 |131|13/09/2018|Aprovació certificació únicai factura ConventRoser 2aFase|
 
 
-Pàgina 2 de 13
 
 <!-- pàgina 3 -->
 
 ```
-Acta Ple 19 de desembre de 2018
 ```
 
 
@@ -147,12 +144,10 @@ Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla
 |167|30/11/2018|Aprovació2a certificació CarrerSantIsidre|
 
 
-Pàgina 3 de 13
 
 <!-- pàgina 4 -->
 
 ```
-Acta Ple 19 de desembre de 2018
 ```
 
 
@@ -185,12 +180,10 @@ Per tot això, es **PROPOSA** l’aprovació de l’acord següent:
 
 **PRIMER** .- Aprovar inicialment el pressupost general per a l’exercici de 2019 d’acord amb l’objectiu d’estabilitat pressupostària i l’objectiu del deute públic; el qual, resumit per capítols i per a cadascun dels corresponents organismes i empreses que l’integren, és el següent: 
 
-Pàgina 4 de 13
 
 <!-- pàgina 5 -->
 
 ```
-Acta Ple 19 de desembre de 2018
 ```
 
 
@@ -213,12 +206,10 @@ El  vigent Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el
 
 La complexitat que la realització d'aquestes tasques suposa i així mateix la seva importància dins el més ampli àmbit de la Hisenda Local, aconsella la utilització de fórmules que permetin un eficaç o adequat exercici de les facultats esmentades, dins els sistemes que per a aquesta finalitat preveu la normativa local aplicable. 
 
-Pàgina 5 de 13
 
 <!-- pàgina 6 -->
 
 ```
-Acta Ple 19 de desembre de 2018
 ```
 
 
@@ -258,12 +249,10 @@ Per tot això, es **PROPOSA** l’aprovació de l’acord següent:
 
    - g. Declarar l’embargament de béns i el seu aixecament, si s’escau, així com totes les actuacions conduents a aquest fet. 
 
-Pàgina 6 de 13
 
 <!-- pàgina 7 -->
 
 ```
-Acta Ple 19 de desembre de 2018
 ```
 
 
@@ -309,12 +298,10 @@ II. Per a l'exercici de les facultats delegades, la Diputació de Lleida s’ate
 
 III. Per l’exercici de les funcions encomanades en el present acord, la Diputació de Lleida  percebrà la vigent taxa pel servei de recaptació en via executiva, prevista a l’ 
 
-Pàgina 7 de 13
 
 <!-- pàgina 8 -->
 
 ```
-Acta Ple 19 de desembre de 2018
 ```
 
 
@@ -340,12 +327,10 @@ IV. La devolució per ingressos indeguts la realitzarà el propi Ajuntament.
 
 V. En el mes de febrer es liquidarà la recaptació executiva obtinguda en l'exercici anterior, deduint la compensació econòmica de l’apartat 3). En els mesos d’abril, juliol i octubre es realitzarà una entrega a compte corresponent al 85% de la recaptació en procediment executiu del trimestre anterior. 
 
-Pàgina 8 de 13
 
 <!-- pàgina 9 -->
 
 ```
-Acta Ple 19 de desembre de 2018
 ```
 
 
@@ -381,12 +366,10 @@ VIII. Per cada concepte que tingui la consideració d'ingrés de Dret Públic i 
 
 **CINQUÈ** .- Entrada en vigor i termini de vigència 
 
-Pàgina 9 de 13
 
 <!-- pàgina 10 -->
 
 ```
-Acta Ple 19 de desembre de 2018
 ```
 
 
@@ -412,12 +395,10 @@ Per tot això, es **PROPOSA** l’aprovació de l’acord següent:
 
 **PRIMER** .- Aprovar el plec de clàusules administratives particulars que han de regir per l’adjudicació del contracte d’obra de la Pavimentació d’un tram de l’Avinguda Catalunya de Ciutadilla”, mitjançant procediment obert. 
 
-Pàgina 10 de 13
 
 <!-- pàgina 11 -->
 
 ```
-Acta Ple 19 de desembre de 2018
 ```
 
 
@@ -445,12 +426,10 @@ Per tot això, es **PROPOSA** l’aprovació de l’acord següent:
 
 **7. APROVACIÓ, SI ESCAU, DE L’INICI DE REDACCIÓ DEL PROJECTE DE REPARCEL·LACIÓ** 
 
-Pàgina 11 de 13
 
 <!-- pàgina 12 -->
 
 ```
-Acta Ple 19 de desembre de 2018
 ```
 
 
@@ -482,12 +461,10 @@ No se’n formulen
 
 No se’n formulen 
 
-Pàgina 12 de 13
 
 <!-- pàgina 13 -->
 
 ```
-Acta Ple 19 de desembre de 2018
 ```
 
 
@@ -507,4 +484,3 @@ Firmado digitalmente CPISR-1 C por CPISR-1 C Òscar Òscar Martínez Martínez i
 
 Òscar Martínez i Agustí 
 
-Pàgina 13 de 13

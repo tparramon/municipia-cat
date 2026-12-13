@@ -83,11 +83,9 @@ Atès que per a l’elecció d’interessats s’ha obert la convocatòria per t
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2022/8_ACTA PLE EXTRAORDINARI 24 NOVEMBRE 2022_28112022** 
 
-Núm.: **2022/8** 
 
 **SIGNAT** 28/11/2022 20:25 
 
@@ -138,11 +136,9 @@ Sobre la base de tot l'exposat, es proposa el següent
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2022/8_ACTA PLE EXTRAORDINARI 24 NOVEMBRE 2022_28112022** 
 
-Núm.: **2022/8** 
 
 **SIGNAT** 28/11/2022 20:25 
 
@@ -206,11 +202,9 @@ Per la qual se sotmet a aprovació del Ple de l’Ajuntament l’adopció dels s
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2022/8_ACTA PLE EXTRAORDINARI 24 NOVEMBRE 2022_28112022** 
 
-Núm.: **2022/8** 
 
 **SIGNAT** 28/11/2022 20:25 
 
@@ -283,11 +277,9 @@ Vist que és voluntat de l’Ajuntament de La Llacuna l’aprovació de l’orde
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2022/8_ACTA PLE EXTRAORDINARI 24 NOVEMBRE 2022_28112022** 
 
-Núm.: **2022/8** 
 
 **SIGNAT** 28/11/2022 20:25 
 
@@ -338,11 +330,9 @@ Vist l’article 174 del Decret Legislatiu 2/2003 , de 28 d’abril, pel qual s�
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2022/8_ACTA PLE EXTRAORDINARI 24 NOVEMBRE 2022_28112022** 
 
-Núm.: **2022/8** 
 
 **SIGNAT** 28/11/2022 20:25 
 
@@ -395,11 +385,9 @@ A continuació es procedeix a la votació i s’aprova per unanimitat de 4 vots 
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2022/8_ACTA PLE EXTRAORDINARI 24 NOVEMBRE 2022_28112022** 
 
-Núm.: **2022/8** 
 
 **SIGNAT** 28/11/2022 20:25 
 
@@ -450,11 +438,9 @@ El senyor Alcalde explica que aquest mateix matí s’ha signat un contracte rel
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2022/8_ACTA PLE EXTRAORDINARI 24 NOVEMBRE 2022_28112022** 
 
-Núm.: **2022/8** 
 
 **SIGNAT** 28/11/2022 20:25 
 

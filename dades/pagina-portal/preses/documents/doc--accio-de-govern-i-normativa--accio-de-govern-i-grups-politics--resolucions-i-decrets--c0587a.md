@@ -41,7 +41,6 @@ Página **1** de **4**
 
 <!-- pàgina 2 -->
 
-Núm. exp: 34/2017 
 
 Conforme disposen els articles 21.1.q) de la Llei 7/1985, de 2 d’abril, reguladora de les Bases de règim local i l’article 53.1.r) del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, la competència per l’atorgament de les llicències correspon a l’Alcaldia. 
 
@@ -67,11 +66,9 @@ _Setè_ .- Advertir que les condicions generals de la present llicència d’obr
 
 **1-** La llicència s’atorga fent **excepció del dret de propietat i sense perjudici de tercers** , i sens perjudici de les autoritzacions necessàries d’acord amb la legislació sectorial. **2-** L’execució  de  les  obres  que  empara  la  present  llicència,  amb  tot  allò  no  regulat expressament en aquestes condicions generals i a les particulars, s’haurà d’adaptar el que 
 
-Página **2** de **4**
 
 <!-- pàgina 3 -->
 
-Núm. exp: 34/2017 
 
 estableixen la llei i les ordenances Municipals. Aquesta llicència no eximeix el sol·licitant d’obtenir d’altres administracions, les llicències que legalment corresponguin. 
 
@@ -103,11 +100,9 @@ estableixen la llei i les ordenances Municipals. Aquesta llicència no eximeix e
 
 _Vuitè.-_ Liquidar l’import de **1.292,52 euros** en concepte de: “taxa per la tramitació d’expedients de llicències urbanístiques, d’acord amb la vigent Ordenança fiscal núm.13”, “impost sobre construccions, instal·lacions i obres, d’acord amb la vigent 
 
-Página **3** de **4**
 
 <!-- pàgina 4 -->
 
-Núm. exp: 34/2017 
 
 Ordenança  fiscal  núm.  5”,  “taxa  per  l’ocupació  o  aprofitament  especial  de  la  via pública, d’acord amb la vigent Ordenança fiscal núm. 19”. 
 
@@ -115,5 +110,4 @@ Així ho decreto i signo a les Preses, a la data de la signatura electrònica.
 
 Vist i plau En dono fe L’ALCALDE SECRETARIA INTERVENCIÓ Pere Vila Frigola Rafael Berga Vayreda 
 
-Página **4** de **4**
 

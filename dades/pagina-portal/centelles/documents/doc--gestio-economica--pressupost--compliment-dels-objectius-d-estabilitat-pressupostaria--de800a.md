@@ -135,7 +135,6 @@ C/Nou, 19 : 08540 Centelles -Tel. 988 810 375 : centellesQdiba.cat - vvvvv.cente
 <!-- pàgina 4 -->
 
 1 AJUNTAMENT DE
-CENTELLES
 
 El Romanent de Tresoreria que s'aprova ha estat calculat d'acord amb la normativa legal vigent.
 
@@ -181,7 +180,6 @@ Còpia electrònica autèntica de document paper Signat electrònicament per: An
 <!-- pàgina 6 -->
 
 ) AJUNTAMENT DE
-CENTELLES
 
 La regla de la despesa computa la despesa no financera (capítols 1 a 7) segons la normativa SEC,
 excloent interessos de deutes (en cas d'existir) i descomptant la despesa finançada amb fons
@@ -227,7 +225,6 @@ C/Nou, 19 : 08540 Centelles -Tel. 988 810 375 : centellesOdiba.cat : vvvviv.cent
 <!-- pàgina 7 -->
 
 vegi AJUNTAMENT DE
-CENTELLES
 
 F) Informe
 S'ha acomplert el que estableix l'art. 92 i seguents del Reial decret 500/1990 en matèria
@@ -276,7 +273,6 @@ C/Nou, 19 : 08540 Centelles -Tel. 938 810 375 : centellesQdiba.cat - vvvvv.cente
 <!-- pàgina 8 -->
 
 ial AJUNTAMENT DE
-CENTELLES
 
 c) L'evolució del deute, el compliment del límit del deute, les magnituds d'estalvi brut i net,
 l'estimació dels saldos de tresoreria, l'excés de finançament afectat i el romanent de

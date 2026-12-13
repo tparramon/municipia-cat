@@ -56,9 +56,7 @@ Codi Segur de Verificació: 7fa3f6ae-0cac-4263-8eef-4f842093676f Origen: Adminis
 
 <!-- pàgina 2 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000005-2026 
 
 Codi Segur de Verificació: 7fa3f6ae-0cac-4263-8eef-4f842093676f Origen: Administració Identificador document: ES_L01081000_2026_27490560 Data d'impressió: 14/04/2026 14:12:48 Pàgina 2 de 4 
 
@@ -101,9 +99,7 @@ Un cop efectuada la declaració d’urgència a què es refereix l’article 83 
 
 <!-- pàgina 3 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000005-2026 
 
 Codi Segur de Verificació: 7fa3f6ae-0cac-4263-8eef-4f842093676f Origen: Administració Identificador document: ES_L01081000_2026_27490560 Data d'impressió: 14/04/2026 14:12:48 Pàgina 3 de 4 
 
@@ -142,9 +138,7 @@ _Una vegada revisada la documentació aportada cal dir el següent:_
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000005-2026 
 
 Codi Segur de Verificació: 7fa3f6ae-0cac-4263-8eef-4f842093676f Origen: Administració Identificador document: ES_L01081000_2026_27490560 Data d'impressió: 14/04/2026 14:12:48 Pàgina 4 de 4 
 

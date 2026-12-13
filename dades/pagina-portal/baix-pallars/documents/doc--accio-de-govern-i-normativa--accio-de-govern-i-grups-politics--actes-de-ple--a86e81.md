@@ -71,7 +71,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 5.- Aprovació inicial de la segregació de finques de l'APC L-10.351 — Baén.
 
@@ -133,7 +132,6 @@ Puede ejercer sus Gerechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 . Decret 02/2014, de data 7 de gener de 2014, pel qual s'atorga llicència d'obres al
 Sr, ia la Sra. "1 per la rehabilitació de
@@ -194,7 +192,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 . Decret 13/2014, de data 6 de març de 2014, pel qual es concedeix llicència
 d'obres a la Sra. per la rehabilitació de coberta en habitatge
@@ -254,7 +251,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ea La ana a ea eres Rei
 
-Ajuntament de Baix Pallars
 
 . Decret 25/2014, de data 9 d'abril de 2014, pel qual s'incoa l'expedient per a
 l'adopció de mesures de restauració de la realitat física alterada de les actuacions
@@ -311,7 +307,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 QUART.- APROVACIÓ DE LA MODIFICACIÓ DE L'OBRA "CONSOLIDACIÓ
 D'UN VOLUM ROCOS A SELLUI" - PUOSC 2044/774.
@@ -372,7 +367,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 de l'APC L-10.351 (coto de Baén) que representen la separació del
 comunal de amb la resta de la forest, per tal de donar una unitat
@@ -430,7 +424,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposiciàn.
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 Vist que el plec de clàusules administratives particulars ha esdevingut definitiu per
 no haver-se presentat cap reclamació durant el termini d'informació pública.
@@ -492,7 +485,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 de 390,00 € mensuals i l'avançament de 18 mensualitats, pel termini de cinc anys
 prorrogables, des de la data de signatura del contracte.
@@ -548,7 +540,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-Ajuntament de Baix Pallars
 
 Suplent ter ROSA GRASA GUILLEM
 ed U0129
@@ -606,7 +597,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-Ajuntament de Baix Pallars
 
 Catalunya, com a Òrgan que té atribuida la tutela financera de les corporacions
 locals de Catalunya.
@@ -670,7 +660,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 12 -->
 
-Ajuntament de Baix Pallars
 
 10.2.- El Sr. Jaume Montaner Capdevila, regidor del grup municipal CIU, pregunta
 al Sr. Alcalde sobre la reunió mantinguda al pobte de Montcortés.

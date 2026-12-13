@@ -40,7 +40,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL280224 
 
 ## **<mark>TEMES SOBREVINGUTS</mark>** 
 
@@ -80,7 +79,6 @@ JGL280224
 
 <!-- pàgina 3 -->
 
-JGL280224 
 
 ## **<mark>4.- EXPEDIENT 323/2024. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS</mark>** 
 
@@ -118,7 +116,6 @@ JGL280224
 
 <!-- pàgina 4 -->
 
-JGL280224 
 
 <mark>d’ALIANCE-BROTHER, S.L., per un import de 1.149,50 euros IVA inclòs, de conformitat amb l’oferta presentada per registre en data 13 de febrer amb registre núm. 2024-E-RC-724.</mark> 
 
@@ -154,7 +151,6 @@ JGL280224
 
 <!-- pàgina 5 -->
 
-JGL280224 
 
 ## **<mark>7.- EXPEDIENT 2924/2023. URBANISME - COMUNICACIÓ DE PRIMERA OCUPACIÓ</mark>** 
 
@@ -190,7 +186,6 @@ JGL280224
 
 <!-- pàgina 6 -->
 
-JGL280224 
 
 <mark>-       Marta Escalas amb DNI xxx1659xx amb registre d’entrada 2024-E-RC-572 del 01/02/2024 a les 16:49 h.</mark> 
 
@@ -221,7 +216,6 @@ JGL280224
 
 <!-- pàgina 7 -->
 
-JGL280224 
 
 <mark>Vist l’expedient 26187/2023, incoat per a la licitació del servei de dinamització del club de lectura en francès per a la Biblioteca Can Baratau de Tiana, aprovat per acord de la Junta de Govern Local de data 5 de desembre de 2023.</mark> 
 
@@ -248,7 +242,6 @@ JGL280224
 
 <!-- pàgina 8 -->
 
-JGL280224 
 
 <mark>Quart. Designar com a responsable del present contracte a la directora de la biblioteca.</mark> 
 
@@ -286,7 +279,6 @@ JGL280224
 
 <!-- pàgina 9 -->
 
-JGL280224 
 
 <mark>l’ingrés de les quantitats indicades.</mark> 
 
@@ -326,7 +318,6 @@ JGL280224
 
 <!-- pàgina 10 -->
 
-JGL280224 
 
 ## **<mark>TEMES SOBREVINGUTS</mark>** 
 
@@ -362,7 +353,6 @@ JGL280224
 
 <!-- pàgina 11 -->
 
-JGL280224 
 
 <mark>Segon. Autoritzar i disposar una despesa per import de 1.414,62 euros (Preu: 1.169,11 euros + 21% d’IVA: 245,51 euros), a favor de URBAN PROJECT GENERAL WORK S.L.  , amb CIF B65924102, amb càrrec a l’aplicació pressupostària de despesa 1532-21000 REPARACIONS MANTENIMENT VIES PÚBLIQUES, ETC.   de l’exercici vigent.</mark> 
 
@@ -398,7 +388,6 @@ JGL280224
 
 <!-- pàgina 12 -->
 
-JGL280224 
 
 <mark>Fonaments de dret</mark> 
 
@@ -430,7 +419,6 @@ JGL280224
 
 <!-- pàgina 13 -->
 
-JGL280224 
 
 <mark>Aquest enfocament salutogènic (centrat en els determinants de la salut) connecta els factors individuals de la salut amb la realitat social i ambiental en què viuen les persones i permet fer plantejaments comunitaris de promoció de la salut.</mark> 
 
@@ -460,7 +448,6 @@ JGL280224
 
 <!-- pàgina 14 -->
 
-JGL280224 
 
 <mark>2. Cogovernança en salut</mark> 
 
@@ -548,7 +535,6 @@ JGL280224
 
 <!-- pàgina 16 -->
 
-JGL280224 
 
 |42<br>ASB|171,00 €|80,28 %|<br>137,28 €|
 |---|---|---|---|

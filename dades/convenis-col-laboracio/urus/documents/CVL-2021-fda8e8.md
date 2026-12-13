@@ -43,7 +43,6 @@ Pàgina 1 de 6
 
 <!-- pàgina 2 -->
 
-Conveni col·laboració assessorament jurídic Ajuntament d’Urús 
 
 - Expedients de contractació pública. 
 
@@ -67,11 +66,9 @@ Aquest conveni no regula els serveis que es deriven de la prestació del servei 
 
 L’activitat de prestació d’assistència tècnica en matèria d’assessorament jurídic municipal és de 50 euros/hora. La previsió que es desprèn d’aquest conveni és de 7 i mitja hores setmanals. 
 
-Pàgina 2 de 6
 
 <!-- pàgina 3 -->
 
-Conveni col·laboració assessorament jurídic Ajuntament d’Urús 
 
 |**Mensualitat**|**Preu mensual**|**TOTAL anual**|
 |---|---|---|
@@ -100,11 +97,9 @@ l’Ajuntament d’Urús assumirà envers el Consell Comarcal, amb independènci
 
 - Realitzar els tràmits administratius ordinaris derivats dels expedients. 
 
-Pàgina 3 de 6
 
 <!-- pàgina 4 -->
 
-Conveni col·laboració assessorament jurídic Ajuntament d’Urús 
 
 # **<u>Quarta. Incompliment de les obligacions</u>** 
 
@@ -130,11 +125,9 @@ Els convenis s’extingeixen pel compliment de les actuacions que en constitueix
 
 El Conveni, o qualsevol de les seves pròrrogues, s’extingiran de forma anticipada al termini de finalització de la seva vigència: 
 
-Pàgina 4 de 6
 
 <!-- pàgina 5 -->
 
-Conveni col·laboració assessorament jurídic Ajuntament d’Urús 
 
 - Per l’aprovació de modificacions normatives que contradiguin l’essència del present Conveni o per qualsevol circumstància que impossibiliti el compliment del seu objecte. 
 
@@ -156,11 +149,9 @@ El compliment dels objectius del conveni no requereix que una part tracti dades 
 
 En relació a les dades dels signants d’aquest conveni i dels representants i interlocutors de cada part que intervinguin en la seva execució, cada part tractarà les dades personals com a Responsable del Tractament, en el sentit de l’article 4.7 del Reglament general de protecció de dades (Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d’abril de 2016). La finalitat del tractament serà gestionar el conveni/contracte i portar a terme les actuacions que se’n deriven. La legitimació del tractament té el seu fonament en les relacions jurídiques formalitzades per mitjà d’aquest document (art. 6.1.b del Reglament general de protecció de dades). Per a l’exercici dels drets reconeguts al Reglament general de protecció de dades (accés a les dades, rectificació, portabilitat, supressió, sol·licitar-ne la limitació del tractament i oposició) cada part es podrà adreçar a l’altra a les referències que figuren a l’encapçalament d’aquest document. Les parts es declaren informades que poden consultar la informació de les polítiques de protecció de dades a les respectives pàgines web. 
 
-Pàgina 5 de 6
 
 <!-- pàgina 6 -->
 
-Conveni col·laboració assessorament jurídic Ajuntament d’Urús 
 
 # **<u>Vuitena. Jurisdicció</u>** 
 
@@ -174,4 +165,3 @@ Roser Bombardó Bagaria Montserrat Medalla Vila El secretari La secretària de d
 
 Antonio Macias Barrachina Dolors Porta Pous 
 
-Pàgina 6 de 6

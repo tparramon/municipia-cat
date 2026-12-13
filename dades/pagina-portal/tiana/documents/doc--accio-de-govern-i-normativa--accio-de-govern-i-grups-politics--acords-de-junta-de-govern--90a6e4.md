@@ -50,7 +50,6 @@ JGL190220
 
 <!-- pàgina 2 -->
 
-JGL190220 
 
 <mark>Agència Catalana de l’Aigua comunica l’aprovació de deu milions d’euros per donar suport als ens locals per reparar infraestructures de subministrament d’aigua en alta danyades pel temporal Glòria. (re-902).</mark> 
 
@@ -76,7 +75,6 @@ JGL190220
 
 <!-- pàgina 3 -->
 
-JGL190220 
 
 **<mark>1.800,00 euros,</mark>** <mark>a JAUME FARGAS, per a la realització del projecte Reacciona curs 19-20 (2n i 3rt trimestre). (Exp. 417/20)</mark> 
 
@@ -96,7 +94,6 @@ JGL190220
 
 <!-- pàgina 4 -->
 
-JGL190220 
 
 **<mark>Exp. 193/2019.-</mark>** <mark>Atès l’informe favorable de l’Àrea de Cultura, s’aprova la justificació de la subvenció 2019 atorgada a la Societat Recreativa Els Nou Pins, per un import total de 2.569,09 euros, i s’acorda procedir a l’abonament del 50% pendent.</mark> 
 
@@ -124,7 +121,6 @@ JGL190220
 
 <!-- pàgina 5 -->
 
-JGL190220 
 
 <mark>- 63,18 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost).</mark> 
 
@@ -155,7 +151,6 @@ JGL190220
 
 <!-- pàgina 6 -->
 
-JGL190220 
 
 <mark>- 191,35 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost).</mark> 
 
@@ -183,7 +178,6 @@ JGL190220
 
 <!-- pàgina 7 -->
 
-JGL190220 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 8.136 euros, s’aprova la següent liquidació:</mark> 
 
@@ -214,7 +208,6 @@ JGL190220
 
 <!-- pàgina 8 -->
 
-JGL190220 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 1.260 euros, s’aprova la següent liquidació:</mark> 
 
@@ -243,7 +236,6 @@ JGL190220
 
 <!-- pàgina 9 -->
 
-JGL190220 
 
 **<mark>- Exp. 128/20.-</mark>** <mark>Autoritzar a XXX, per realitzar a la finca sita al Cr. Vistalegre, X, treballs consistents en la pavimentació parcial del jardí.</mark> 
 
@@ -271,7 +263,6 @@ JGL190220
 
 <!-- pàgina 10 -->
 
-JGL190220 
 
 <mark>- 97,40 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost).</mark> 
 
@@ -302,7 +293,6 @@ JGL190220
 
 <!-- pàgina 11 -->
 
-JGL190220 
 
 <mark>Condicions de la llicència:</mark> 
 
@@ -337,7 +327,6 @@ JGL190220
 
 <!-- pàgina 12 -->
 
-JGL190220 
 
 <mark>Atès que segons resulta de l’informe dels serveis tècnics municipals que consta a l’expedient resta motivada la necessitat del contracte i que no s’altera el seu objecte per evitar l’aplicació de les regles generals de contractació, s’acorda:</mark> 
 
@@ -361,7 +350,6 @@ Atès que des de l’Àrea de Medi Ambient es proposa establir amb l’Associaci
 
 <!-- pàgina 13 -->
 
-JGL190220 
 
 - S’evitarà sempre que sigui possible l’aigua envasada, la qual es substituirà per gerres o ampolles que es puguin reomplir. 
 

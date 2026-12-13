@@ -81,7 +81,6 @@ Sr. Albert FÀBREGA: Motiu pel qual t’abstens?
 
 Sr. Josep MASMITJÀ: No n’hi ha cap  i no m’haig pas d’explicar. 
 
-Acta      Ple municipal       sessió ordinària núm. 2016/6     20/06/2016                             Pàg. 2/19
 
 <!-- pàgina 3 -->
 
@@ -220,7 +219,6 @@ Es dóna compte de la relació de Decrets d’Alcaldia dictats des de l’últim
 
 Sr. Albert FABREGA: Voldria dir que, a partir d’ara, a les sessions ordinàries del Ple no hi figurarà a cap punt de l’ordre del dia una relació detallada de les factures aprovades per Decret d’Alcaldia, tanmateix, recordo que està a disposició dels regidors l’expedient administratiu corresponent. Com que aquests punts tenen caràcter informatiu, no estan subjectes a votació. Passem al tercer punt de l’ordre del dia. Si vol donar lectora, Sra. Secretària interventora. 
 
-Acta      Ple municipal       sessió ordinària núm. 2016/6     20/06/2016                             Pàg. 5/19
 
 <!-- pàgina 6 -->
 
@@ -240,7 +238,6 @@ Donat que els camins municipals d’ús públic són béns demanials, en conseq�
 
 Atesos els fets i els fonaments de dret exposats, aquesta Alcaldia proposa al Ple l’adopció dels següents **ACORDS** : 
 
-Acta      Ple municipal       sessió ordinària núm. 2016/6     20/06/2016                             Pàg. 6/19
 
 <!-- pàgina 7 -->
 
@@ -266,7 +263,6 @@ Els cartells amb les característiques i símbols aprovats durant la temporada 2
 
 7. Les persones que intervinguin en les batudes han de complir les normes de seguretat derivades de la legislació vigent. Per raons de seguretat han de portar una peça de roba de colors d’alta visibilitat que cobreixi el tors, dins la gamma del groc al vermell. Així mateix, s’hauran de situar de manera que no es puguin posar en perill mútuament, prenent totes les mesures necessàries per tal de garantir un correcte desenvolupament de l’actuació de control de les espècies autoritzades, així com la seguretat dels participants i altres usuaris de l’espai. 
 
-Acta      Ple municipal       sessió ordinària núm. 2016/6     20/06/2016                             Pàg. 7/19
 
 <!-- pàgina 8 -->
 
@@ -296,7 +292,6 @@ Sr. Rafel QUINTANA: és per qüestions de seguretat i perque així ho mana la no
 
 Sr. Albert FÀBREGA: Finalitzades les intervencions, passem a la votació d’aquest punt. Vots a favor? Tres (Albert Fàbrega, Rafel Quintana, i Mª Rosa Teixidor) Abstencions? Una (Jordi Pairó). Vots en contra? Un (Josep Masmitjà). El punt s’entén aprovat per majoria simple. Passem al quart punt de l’ordre del dia. 
 
-Acta      Ple municipal       sessió ordinària núm. 2016/6     20/06/2016                             Pàg. 8/19
 
 <!-- pàgina 9 -->
 
@@ -318,7 +313,6 @@ _Primer._ Desistir de la sol·licitud, feta per l’anterior Consistori en data 
 
 _Segon._ Comunicar aquest Acord a la Gerència Territorial del Cadastre a Girona i al Servei de Recaptació de la Xarxa Local de Municipis, XALOC. 
 
-Acta      Ple municipal       sessió ordinària núm. 2016/6     20/06/2016                             Pàg. 9/19
 
 <!-- pàgina 10 -->
 
@@ -344,7 +338,6 @@ Com a conseqüència de l’aplicació del procediment de regularització, els t
 
 Paral·lelament la Direcció General del Cadastre també inicia el procediment d’assignació de valor cadastral en aquelles construccions indispensables per al desenvolupament d’explotacions agrícoles, ramaderes o forestals sense valor assignat per no haver-se efectuat un procediment de valoració col·lectiva de caràcter general 
 
-Acta      Ple municipal       sessió ordinària núm. 2016/6     20/06/2016                             Pàg. 10/19
 
 <!-- pàgina 11 -->
 
@@ -370,7 +363,6 @@ Segon. Instar a la Direcció General del Cadastre a que apliqui uns coeficients 
 
 Tercer. Posar a disposició dels interessats un model normalitzat d’al·legació per als casos d’errada material en el procediment de regularització, reclamant la devolució de la taxa, i facilitant la tramesa conjunta d’aquestes al·legacions a la corresponent Gerència Territorial del Cadastre. 
 
-Acta      Ple municipal       sessió ordinària núm. 2016/6     20/06/2016                             Pàg. 11/19
 
 <!-- pàgina 12 -->
 
@@ -400,7 +392,6 @@ SECRETÀRIA INTERVENTORA: Vist que en data 2 de juny de 2016 l'Alcalde va dictar
 
 _«DECRET D’ALCALDIA NÚM. 22/2016 Núm. Exp.: 2016/2_ 
 
-Acta      Ple municipal       sessió ordinària núm. 2016/6     20/06/2016                             Pàg. 12/19
 
 <!-- pàgina 13 -->
 
@@ -416,7 +407,6 @@ En data 14 d’abril de 2016, l’Alcaldia dicta el Decret núm. 2016/13, en vir
 
 En la sessió extraordinària del Ple municipal, núm. 2016/4, celebrada el 4 de maig de 2016, s’aprova l’expedient administratiu de contractació de les obres referenciades i el plec de clàusules administratives particulars; així mateix, s’autoritza la despesa derivada i, atès que el procediment d’adjudicació escollit és el procediment negociat sense publicitat, es convida a participar en la licitació a les següents tres empreses capacitades per a la realització de l’objecte del contracte: EXCAVACIONES Y PINTURAS, S.A., EXCAVACIONS MASDEVALL, S.L. i JOSEP VILANOVA, S.A. 
 
-Acta      Ple municipal       sessió ordinària núm. 2016/6     20/06/2016                             Pàg. 13/19
 
 <!-- pàgina 14 -->
 
@@ -443,7 +433,6 @@ Vist que a l’expedient hi consten acreditades les circumstàncies previstes a 
 
 _Primer_ . Adjudicar el contracte d’obres d’arranjament de diferents camins de municipi de Sant Ferriol a la mercantil JOSEP VILANOVA, S.A., amb NIF  A-17444092, per un import de SEIXANTA SET MIL NOU-CENTS CINQUANTA-VUIT EUROS AMB 
 
-Acta      Ple municipal       sessió ordinària núm. 2016/6     20/06/2016                             Pàg. 14/19
 
 <!-- pàgina 15 -->
 
@@ -471,7 +460,6 @@ Sr. Josep MASMITJÀ: Per què s’ha de nomenar responsable del contracte?
 
 Sr. Albert FÀBREGA: Això ho respondrà millor la secretària interventora. 
 
-Acta      Ple municipal       sessió ordinària núm. 2016/6     20/06/2016                             Pàg. 15/19
 
 <!-- pàgina 16 -->
 
@@ -497,7 +485,6 @@ Sr. Albert FÀBREGA: No n’hi ha cap.
 
 Sr. Albert FÀBREGA: En referència a l’escrit que el Sr. Masmitjà va presentar el 18 d’abril de 2016, l’equip de govern li volem aclarir que: “a) No és cert que es pugui convenir o no sobre la contractació d’una funcionària de l’Administració Local amb habilitació de caràcter nacional. La contractació esdevé obligatòria legalment quan, com és el nostre cas, la plaça de Secretaria-Intervenció estava ocupada de forma provisional i interina. b) També legalment la petició de cobertura de plaça per part d’un funcionari d’habilitació estatal desplaça la persona que interinament està ocupant aquesta plaça i extingeix la seva relació laboral (situació que, d’altra banda, era completament irregular segons els informes del Departament de Governació de la Generalitat de Catalunya). c) L’Ajuntament ha agraït, verbalment i per escrit, els serveis prestats a la Sra. Montserrat Jacomet. d) La situació actual i les que se’n puguin derivar en definitiva, són conseqüència i responsabilitat de l’anterior equip de govern que, va permetre i fomentar una situació global, tant laboral com administrativa, completament irregular. e) Com qualsevol altra qüestió, els informes i tota la informació referent a aquesta qüestió està a la seva disposició a les dependències de l’Ajuntament per a ser consultades” [S’adjunta en 
 
-Acta      Ple municipal       sessió ordinària núm. 2016/6     20/06/2016                             Pàg. 16/19
 
 <!-- pàgina 17 -->
 
@@ -527,7 +514,6 @@ Sr. Josep MASMITJÀ: Així, en aquest ajuntament el criteri és qui arriba prime
 
 En no haver-hi més assumptes a tractar, l’alcalde aixeca la sessió, de la qual, com a secretària interventora tresorera, estenc aquesta acta. 
 
-Acta      Ple municipal       sessió ordinària núm. 2016/6     20/06/2016                             Pàg. 17/19
 
 <!-- pàgina 18 -->
 
@@ -547,11 +533,9 @@ Firmado digitalmente CPISR-1 C MARIA por CPISR-1 C MARIA PUIGDEMONT PUIGDEMONT V
 
 Maria Puigdemont i Viñals 
 
-Acta      Ple municipal       sessió ordinària núm. 2016/6     20/06/2016                             Pàg. 18/19
 
 <!-- pàgina 19 -->
 
 # **Annex a l’acta: DOCUMENT NÚM. 1** 
 
 
-Acta      Ple municipal       sessió ordinària núm. 2016/6     20/06/2016                             Pàg. 19/19

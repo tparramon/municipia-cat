@@ -94,7 +94,6 @@ Es proposa l’aprovació de la convocatòria i bases de concurs de la plaça va
 
 Prèvia deliberació dels membres assistents, es proposa la següent votació: 
 
-Carrer de Dalt, 19. 43774. Pradell de la Teixeta - Tel: 977 828 004 - Fax: 977 828 200 - A/e: aj.pradell@altanet.org
 
 <!-- pàgina 3 -->
 
@@ -120,7 +119,6 @@ L’Alcalde, Miquel Cabré Just
 
 El Secretari, Josep Guillén Viñas 
 
-Carrer de Dalt, 19. 43774. Pradell de la Teixeta - Tel: 977 828 004 - Fax: 977 828 200 - A/e: aj.pradell@altanet.org
 
 <!-- pàgina 4 -->
 
@@ -171,7 +169,6 @@ e) No estar inhabilitat/da, per sentencia ferma, per a l’exercici de les funci
 
 f) No tenir cap malaltia o defecte, físic o psíquic, que impedeixi l’exercici de les funcions. 
 
-Carrer de Dalt, 19. 43774. Pradell de la Teixeta - Tel: 977 828 004 - Fax: 977 828 200 - A/e: aj.pradell@altanet.org
 
 <!-- pàgina 5 -->
 
@@ -208,7 +205,6 @@ El Tribunal qualificador, que es constituirà per valorar el procés selectiu, e
 
 President/a titular: Membre funcionari designat per Alcaldia. Suplent: Membre funcionari designat per Alcaldia. Vocal 1 titular: Membre designat a proposta de la Diputació de Tarragona. Suplent: Membre designat a proposta de la Diputació de Tarragona. Vocal 2 titular: Tècnic especialista de l’Escola d’Administració Pública de Catalunya Suplent: Tècnic especialista de l’Escola d’Administració Pública de Catalunya 
 
-Carrer de Dalt, 19. 43774. Pradell de la Teixeta - Tel: 977 828 004 - Fax: 977 828 200 - A/e: aj.pradell@altanet.org
 
 <!-- pàgina 6 -->
 
@@ -262,7 +258,6 @@ Els mèrits esmentats s’han d’acreditar documentalment dins del termini de p
 
 Un cop finalitzades les dos fases, el Tribunal Qualificador celebrarà una entrevista personal entre els aspirants que hagin superat les fases. Aquesta prova tindrà com a única finalitat l’establiment de l’ordre de prioritat per ser proposat pel nomenament. En qualsevol cas, el tribunal haurà d’argumentar la seva decisió. Aquesta fase tindrà una puntuació màxima de 5 punts. 
 
-Carrer de Dalt, 19. 43774. Pradell de la Teixeta - Tel: 977 828 004 - Fax: 977 828 200 - A/e: aj.pradell@altanet.org
 
 <!-- pàgina 7 -->
 
@@ -296,4 +291,3 @@ Contra les resolucions definitives i els actes de tràmit de l’alcalde, si aqu
 
 En tot allò no previst a les presents Bases, serà d’aplicació la Llei 7/2007, de 12 d’abril, de l’Estatut Basic de l’empleat Públic, la Llei 7/1985, de 2 d’abril, de Bases de Regim Local; el Decret Legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text refós de la Llei Municipal i de Regim Local de Catalunya, el Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglament de Personal al Servei de les Entitats Locals, i la resta de normativa aplicable. 
 
-Carrer de Dalt, 19. 43774. Pradell de la Teixeta - Tel: 977 828 004 - Fax: 977 828 200 - A/e: aj.pradell@altanet.org

@@ -84,7 +84,6 @@ PARCIAL EN CONCEPTE D'ARRES.
 IV.- RATIFICACIÓ DEL DECRET DE L'ALCALDIA NÚM. 1/2009, D'INICI DE
 L'EXPEDIENT PER LA CONTRACTACIÓ DE L'OBRA ORDINÀRIA CONSISTENT EN
 
-009980 -E
 
 <!-- pàgina 3 -->
 
@@ -141,7 +140,6 @@ l.- ADQUISICIÓ DIRECTA DE L' IMMOBLE DE NATURALESA RÚSTICA
 UBICAT AL POLÍGON 5 PARCEL:LA 207 DE PERAMOLA: APROVACIÓ DEL
 PLEC DE CLÀUSULES ADMINISTRATIVES PARTICULARS 1 SOL-LICITUD
 
-009954 -E
 
 <!-- pàgina 4 -->
 
@@ -249,7 +247,6 @@ procediment negociat sense publicitat a fi que puguin presentar-se com a mínim 
 ofertes per qualsevol interessat, recaient l'adjudicació en ei licitador
 justificadament triat per l'òrgan de contractació, després d'efectuar consultes amb
 
-009953 -E
 
 <!-- pàgina 6 -->
 
@@ -304,7 +301,6 @@ El Ple de la Corporació per unanimitat acorda ratificar el Decret esmentat.
 
 V.- APROVACIÓ DE L'EXPEDIENT l OBERTURA DEL PROCEDIMENT
 
-009954 -E
 
 Li
 
@@ -360,7 +356,6 @@ condicions s'entendrà definitivament aprovat sense necessitat de nou acord.
 
 Tercer.- Procedir a l'obertura del procediment d'adjudicació de l'esmentat
 
-0099585 -E
 
 <!-- pàgina 8 -->
 
@@ -464,7 +459,6 @@ ordinaris del pressupost.
 
 Per tot l'exposat, el Ple per unanimitat ACORDA:
 
-009957 -E
 
 <!-- pàgina 10 -->
 
@@ -515,7 +509,6 @@ altres, amb les seguents aportacions dels ens locals consorciats:
 - Consells Comarcals: 3.000 €
 - Diputació de Lleida: 6.000 €
 
-0099588 -E
 
 <!-- pàgina 11 -->
 
@@ -569,7 +562,6 @@ l'arquitecte Sr. L. M. Ortega Aznar (col. núm. 20704/7).
 Segon.- Establir el sistema de control seguent: El control periòdic de l'activitat
 comunicada es durà a terme cada vuit anys.
 
-009959 -E
 
 <!-- pàgina 12 -->
 
@@ -621,7 +613,6 @@ s'ajustarà estrictament al contingut de la normativa aplicable.
 l'Ajuntament si s'ultrapassen els terminis assenyalats a les condicions particulars
 de la Llicència. Pel que fa a les pròrrogues o peticions de nova llicència, es tindrà
 
-009990 -E
 
 <!-- pàgina 13 -->
 
@@ -674,7 +665,6 @@ Peramola, pel curs 2008-2009.
 Segon.- Comunicar aquest acord a l'interessat als efectes del seu coneixement i
 als previstos en els apartats anteriors.
 
-009994 -E
 
 <!-- pàgina 14 -->
 
@@ -780,7 +770,6 @@ reunió amb els bastoners per tal de poder participar a l'Aplec internacional de
 Sardana, que tindrà lloc a Luxemburg, els dies 31 de juliol, 1 i 2 d'agost de 2009.
 A continuació, explica els costos de dit Apiec, i concretament diu que Adifolt
 
-009993 -E
 
 <!-- pàgina 16 -->
 
@@ -798,7 +787,6 @@ L'alcalde
 
 La secretària
 
-009994 -E
 
 <!-- pàgina 17 -->
 
@@ -866,7 +854,6 @@ DE LA CARRETERA DE CORTIUDA".
 VI.- APROVACIÓ DEL PLA DE SEGURETAT I SALUT DE L'OBRA "MILLORES EN L'ABASTAMENT
 D'AIGUA POTABLE EN ALTA A PERAMOLA'".
 
-009995 -E
 
 <!-- pàgina 18 -->
 
@@ -927,7 +914,6 @@ observació.
 lII.- INICI DE L'EXPEDIENT PER LA CONTRACTACIÓ DE L'OBRA ORDINÀRIA
 CONSISTENT EN "URBANITZACIÓ DEL CARRER DE SANT MIQUEL" PEL
 
-009994 -E
 
 <!-- pàgina 19 -->
 
@@ -982,7 +968,6 @@ condicions del contracte amb un o diversos d'ells.
 
 Segon.- Que informi l'expedient la secretària-interventora municipal, en virtut
 
-009997 -E
 
 <!-- pàgina 20 -->
 
@@ -1035,7 +1020,6 @@ Catalunya.
 
 Per tot l'exposat, el Ple per unanimitat dels membres presents ACORDA:
 
-0099993 -E
 
 <!-- pàgina 21 -->
 
@@ -1088,7 +1072,6 @@ Secretària: actuarà com a secretària la Sra. Montserrat Bach Vilardell.
 
 Setè.- Dispensar la constitució de la garantia provisional.
 
-009999 -E
 
 <!-- pàgina 22 -->
 
@@ -1140,7 +1123,6 @@ administratives particulars aprovat per aquest Ajuntament, pel preu de seixanta-
 cinc mil quatre-cents vuitanta-sis euros (65.486,00 €), IVA inclòs, amb el seguent
 desglossament:
 
-010000 -E
 
 <!-- pàgina 23 -->
 
@@ -1248,7 +1230,6 @@ A continuació es sotmet a debat la proposta de l'Alcaldia i no prenent ningú l
 paraula es procedeix a la votació. El Ple, per unanimitat dels membres assistents,
 aprova la proposta de l'Alcaldia en idèntics termes als que ha estat formulada.
 
-010002 -E
 
 <!-- pàgina 25 -->
 
@@ -1347,7 +1328,6 @@ ubicada al polígon 501 parcella 30, fruit de les masses comunes de la
 concentració parcellària, motiu pel qual no es pot alienar fins que no s'hagin
 seguit els tràmits necessaris a l'efecte de què l'Ajuntament tingui el ple domini de
 
-0107004 -E
 
 <!-- pàgina 27 -->
 
@@ -1462,7 +1442,6 @@ Dades de la partida pressupostària
 
 Número: 5/601 Any del pressupost: 2009
 
-010006 -E
 
 <!-- pàgina 29 -->
 
@@ -1571,7 +1550,6 @@ i Obres Públiques, per al seu coneixement i als efectes oportuns.
 
 Quart.- Facultar l'Alcalde-President Sr. Joan Pallarès i Oliva tan àmpliament com
 
-0100083 -E
 
 <!-- pàgina 31 -->
 
@@ -1684,7 +1662,6 @@ tercers.
 
 - El termini per iniciar les obres serà d'un any i de tres per acabar-les.
 
-010010 -E
 
 <!-- pàgina 33 -->
 
@@ -1793,7 +1770,6 @@ relaciona en el mateix.
 
 . Decret de l'Alcaldia núm. 4/2009, de data 16 de febrer de 2009, en
 
-010012 -E
 
 <!-- pàgina 35 -->
 
@@ -1895,7 +1871,6 @@ sessió de la qual, com a secretària, n'estenc la present acta.
 La secretària Vist i plau
 È L'alcalde
 
-010014 -E
 
 <!-- pàgina 37 -->
 
@@ -2008,7 +1983,6 @@ La secretària / M, Visti plau
 
 en
 
-010016 -E
 
 <!-- pàgina 39 -->
 
@@ -2082,7 +2056,6 @@ UBICAT AL POLÍGON 5 PARCEL:LA 207 DE PERAMOLA.
 XI.- ATORGAMENT DE SUBVENCIÓ PER L'ARRANJAMENT DE LA RECTORIA DE
 CASTELL:LLEBRE.
 
-010017 -E
 
 <!-- pàgina 40 -->
 
@@ -2135,7 +2108,6 @@ ll... RATIFICACIÓ DEL DECRET DE L'ALCALDIA NÚM. 12/2009, DE
 SOL-LICITUD DE SUBVENCIÓ AL DEPARTAMENT DE MEDI AMBIENT I
 HABITATGE.
 
-0100183 -E
 
 <!-- pàgina 41 -->
 
@@ -2188,7 +2160,6 @@ Cinquè.- Ratificar aquesta resolució en la propera sessió plenària."
 El Ple de la Corporació per unanimitat dels membres presents acorda ratificar el
 Decret esmentat.
 
-0100193 -E
 
 <!-- pàgina 42 -->
 
@@ -2237,7 +2208,6 @@ reclamacions. Si no s'hi presenten reclamacions durant el període d'informació
 pública, el plec de condicions s'entendrà definitivament aprovat sense necessitat
 de nou acord.
 
-010020 -E
 
 <!-- pàgina 43 -->
 
@@ -2347,7 +2317,6 @@ Català de l'Esport per l'adquisició de material esportiu per un gimnàs, per p
 terme l'activitat de "Pilates", una subvenció per un import total de 1.652,00 € (IVA
 inclòs), dins del marc del Programa C1 de suport a campanyes i programes de
 
-010022 -E
 
 <!-- pàgina 45 -->
 
@@ -2453,7 +2422,6 @@ publicacions oficials suara esmentades.
 Tercer.- DISPOSAR que si no s'hi formula cap allegació, reclamació o
 suggeriment durant el termini d'informació pública, l'Ordenança que ara s'aprova
 
-010024 -E
 
 <!-- pàgina 47 -->
 
@@ -2595,7 +2563,6 @@ Article 12.-
 Si cal sacrificar un animal, s'ha de fer sota el control i la responsabilitat d'un veterinari, utilitzant
 métodes que impliquin el mínim sofriment.
 
-010026 -E
 
 <!-- pàgina 49 -->
 
@@ -2662,7 +2629,6 @@ Article 20.-
 Els posseidors d'animals han d'adoptar mesures per no embrutar amb les dejeccions fecals a les
 vies i/o espais públics i per evitar les miccions en les façanes d'edificis i en el mobiliari urbà.
 
-010027 -E
 
 <!-- pàgina 50 -->
 
@@ -2730,7 +2696,6 @@ m) Tenir espècies incloses en l'annex, del Decret Legislatiu 2/2008, de 15 d'ab
 el Text refós de la Llei de protecció dels animals, amb la categoria D, i també parts, ous, cries o
 productes obtinguts a partir d'aquests exemplars, llevat dels casos reglamentats o autoritzats.
 
-010023 -E
 
 <!-- pàgina 51 -->
 
@@ -2820,7 +2785,6 @@ de les espècies incloses en l'annex amb la categoria D, del Decret Legislatiu 2
 pel qual s'aprova el Text refós de la Llei de protecció dels animals, i també de parts, d'ous, de cries
 o de productes obtinguts a partir d'aquests exemplars, llevat dels casos reglamentats o autoritzats.
 
-0100293 -E
 
 <!-- pàgina 52 -->
 
@@ -2904,7 +2868,6 @@ d'animals per un període de dos mesos a cinc anys.
 Article 25
 1. Les infraccions lleus són sancionades amb multa de 60,10 euros a 300,51 euros: les greus, amb
 
-016030 -E
 
 <!-- pàgina 53 -->
 
@@ -2979,7 +2942,6 @@ l'animal al Registre Municipal d'animals potencialment perillosos.
 llocs i als espais d'ús públic en general, els gossos potencialment perillosos han d'anar
 obligatòriament lligats amb una cadena o corretja no extensible de menys de 2 metres i
 
-010031 -E
 
 <!-- pàgina 54 -->
 
@@ -3056,7 +3018,6 @@ Article 34.-
 1. Les iníraccions lleus són sancionades amb una mullta de 60,10 euros a 150,25 euros, les greus
 amb una multa de 150,25 euros a 1.502,53 euros i les molt greus, amb una multa de 1.502,53
 
-010032 -E
 
 eur
 ha,
@@ -3128,7 +3089,6 @@ idiosincràsia, amb la capacitat executiva, aplicant principis d'economia d'esca
 de planificació territorial. Així, en funció de la Carta Europea d'Autonomia Local es
 respecta escrupolosament el principi de subsidiarietat i es posen en mà comuna
 
-010033 -E
 
 <!-- pàgina 56 -->
 
@@ -3185,7 +3145,6 @@ Segon Baró, segúent:
 Registre de la Propietat de Solsona. Terreny qualificat de sòl rústic, de 1.108
 m:, en el terme de Peramola, partida "Peixera,
 
-010034 -E
 
 <!-- pàgina 57 -->
 
@@ -3241,7 +3200,6 @@ compravenda acordada, i també del crèdit de 462,15 euros, amb càrrec a la
 partida 1/226, per atendre el pagament de les despeses d'escriptura i inscripció en
 el Registre de la Propietat.
 
-0100353 -E
 
 <!-- pàgina 58 -->
 
@@ -3291,7 +3249,6 @@ Catalunya, documents cartogràfics que determinen els limits territorials dels
 termes municipals i de les demarcacions comarcals i que s'ajusten al que resulti
 dels expedients de delimitació i d'atermenament entre els diferents municipis
 
-010036 -E
 
 <!-- pàgina 59 -->
 
@@ -3347,7 +3304,6 @@ terme les actuacions necessàries per fer efectius aquests acords.
 XIII.- LLICÈNCIES D'OBRES.
 XIII.1.- EXP. 28/2008. SRA. MARIA BACH ARMENGOL, CAL CISTELLER.
 
-010037 -E
 
 <!-- pàgina 60 -->
 
@@ -3399,7 +3355,6 @@ Quart.- FIXAR les seguents condicions particulars de la llicència:
 
 - Caldrà aportar el Projecte d'Execució abans d'iniciar les obres.
 
-0100383 -E
 
 <!-- pàgina 61 -->
 
@@ -3452,7 +3407,6 @@ de 2009.
 
 L'alcalde proposa al Ple l'adopció dels segitents acords:
 
-010033 -E
 
 <!-- pàgina 62 -->
 
@@ -3510,7 +3464,6 @@ llicència d'obres per "Vallat de finca", al polígon 5 parcel-la 185, d'aquest 
 Atès l'informe tècnic de data 11 de març de 2009, subscrit per l'Arquitecte
 municipal que la informa favorablement.
 
-010040 -E
 
 <!-- pàgina 63 -->
 
@@ -3574,7 +3527,6 @@ de març de 2009 i la data d'avui, i que són els segúents:
 
 - Decret de l'Alcaldia núm. 8/2009, de data 12 de març de 2009, d'incoació
 
-010041 -E
 
 <!-- pàgina 64 -->
 
@@ -3629,7 +3581,6 @@ L'alcalde informa al Ple dels assumptes seguents:
 
 - Que l'obra de la portada d'aigua en alta està bastant avançada, s'ha fet
 
-010042 -E
 
 <!-- pàgina 65 -->
 
@@ -3682,7 +3633,6 @@ l'actuació dels regs asfàltics.
 canviarem l'ordinador, comprarem una impressora a color i llicències de
 produetes informàtics.
 
-010043 -E
 
 <!-- pàgina 66 -->
 
@@ -3708,7 +3658,6 @@ ha) ——
 
 La secretària
 
-010044 -E
 
 <!-- pàgina 67 -->
 
@@ -3774,7 +3723,6 @@ V.- APROVACIÓ PADRO D'AIGUES 2008.
 
 VI.- RATIFICACIÓ DE L'ACORD DEL PLE DE DATA 26 DE GENER DE 2009
 
-010045 -E
 
 <!-- pàgina 68 -->
 
@@ -3824,7 +3772,6 @@ En aquest moment s'incorpora a la sessió el regidor Sr. José Roca Sala.
 lll.. TRÀMIT D'AUDIÈNCIA EXPEDIENT NÚM. 1/2009, CONTRACTE DE
 PROMESA DE PERMUTA.
 
-010046 -E
 
 <!-- pàgina 69 -->
 
@@ -3875,7 +3822,6 @@ Local, sempre que no es trobin dins les matèries indelegables previstes a l'art
 22.4 esmentati 13 de la Llei 30/1992, de 26 de novembre, de règim jurídic de les
 administracions públiques i del procediment administratiu comú. Entre aquestes
 
-010047 -E
 
 <!-- pàgina 70 -->
 
@@ -3928,7 +3874,6 @@ Per això, el Ple, per unanimitat dels membres presents, ACORDA:
 
 Primer.- Aprovar el padró fiscal corresponent a l'exercici 2008 de la Taxa per
 
-010043 -E
 
 <!-- pàgina 71 -->
 
@@ -3981,7 +3926,6 @@ Vist l'acord adoptat pel Ple en sessió de data 26 de gener de 2009 en relació 
 l'acceptació de la subvenció atorgada per l'Agència Catalana de l'Aigua a
 l'Ajuntament de Peramola per a l'actuació abans esmentada.
 
-010049 -E
 
 <!-- pàgina 72 -->
 
@@ -4031,7 +3975,6 @@ número 2/2009).
 Atès l'informe tècnic de data 22 d'abril de 2009, subscrit per l'Arquitecte municipal
 Sr. Josep Coma i Solé que la informa favorablement.
 
-01050 -E
 
 <!-- pàgina 73 -->
 
@@ -4149,7 +4092,6 @@ A continuació es sotmet a debat la proposta de l'alcaldia i no prenent ningú l
 paraula es procedeix a la votació. El Ple per unanimitat dels membres presents
 aprova la proposta de l'Alcaldia en idèntics termes als que ha estat formulada.
 
-010052 -E
 
 <!-- pàgina 75 -->
 
@@ -4206,7 +4148,6 @@ Cinquè.- NOTIFICAR aquest acte al titular de la llicència així com a tots eis
 interessats en l'expedient, als efectes del seu coneixement i als previstos en els
 apartats anteriors.
 
-010053 -E
 
 <!-- pàgina 76 -->
 
@@ -4264,7 +4205,6 @@ tercers.
 
 - El termini per iniciar les obres serà d'un any i de tres per acabar-les.
 
-0100534 -E
 
 <!-- pàgina 77 -->
 
@@ -4374,7 +4314,6 @@ consistorial.
 A continuació es sotmet a debat la proposta de l'alcaldia i no prenent ningú la
 paraula es procedeix a la votació. El Ple per unanimitat dels membres presents
 
-010056 -E
 
 <!-- pàgina 79 -->
 
@@ -4430,7 +4369,6 @@ CASANOVAS, S.L.U., fra 1420, 3.774,05€: PERE VILAGINÉS SALA fra 1928,
 S.A. fra 546, 320€: MONFISCAL fra 6330, 575,06€: CAN BOIX fra 310, 530,87€:
 ARUM SERVEIS AMBIENTALS, SCP, fra 011, 743,36€.
 
-010057 -E
 
 <!-- pàgina 80 -->
 
@@ -4481,7 +4419,6 @@ La secretària dl NN, Visti plau
 
 NM, L'alcalde
 
-0100583 -E
 
 <!-- pàgina 81 -->
 
@@ -4539,7 +4476,6 @@ Reunit l'Ajuntament en sessió pública a fi de complir el que indica l'article
 26 de la Llei orgànica de règim electoral vigent i complertes totes les
 formalitats legals determinades queda formada la mesa electoral que
 
-010059 -E
 
 <!-- pàgina 82 -->
 
@@ -4572,7 +4508,6 @@ acta amb el vistiplau del Sr. Alcalde-president.
 
 La secretària
 
-010060 -E
 
 <!-- pàgina 83 -->
 
@@ -4637,7 +4572,6 @@ LA REALITZACIÓ DE PLANS D'OCUPACIÓ.
 
 VIII.- CERTIFICACIÓ NÚM. 1 l ÚLTIMA DE L'OBRA "MILLORES EN L'ABASTAMENT
 
-010061 -E
 
 <!-- pàgina 84 -->
 
@@ -4693,7 +4627,6 @@ Els ajuntaments poden destinar aquests diners a les mancomunitats i comunitats
 de municipis, en les que participen, i al consell comarcal corresponent, també es
 pot fer a favor dels consorcis dels quals formin part.
 
-010062 -E
 
 <!-- pàgina 85 -->
 
@@ -4746,7 +4679,6 @@ desproporcionada o temerària, o no, i cas que ho sigui sollicitar informe als
 arquitectes abans esmentats justificatiu de què es pot, o, no es pot, realitzar el
 contracte.
 
-010063 -E
 
 <!-- pàgina 86 -->
 
@@ -4800,7 +4732,6 @@ Sr. Joan Gurrera i Lluch, del despatx URBEG, SL: 300 mf de paviment de formigó
 i 30 m' de paviment de pedra. L'import d'aquestes millores ja es troba inclòs dins
 l'import de l'oferta econòmica.
 
-010064 -E
 
 <!-- pàgina 87 -->
 
@@ -4912,7 +4843,6 @@ Jornet-Llop-Pastor S.C.P. per import de 78.300 € (IVA inclòs), dels qual prop
 descomptar la totalitat de l'import abonat en el seu dia per l'Ajuntament de
 Peramola pels treballs realitzats fins al mes de gener de 2007, quedant l'import
 
-010046 -E
 
 <!-- pàgina 89 -->
 
@@ -4966,7 +4896,6 @@ la necessària per cobrir els costos salarials totals, inclosa la cotització em
 a la Seguretat Social, per tots els conceptes en la mateixa quantitat que la fixada
 pel salari segons el conveni col-lectiu vigent per a cada treballador contractat, sent
 
-010067 -E
 
 <!-- pàgina 90 -->
 
@@ -5020,7 +4949,6 @@ L'ABASTAMENT D'AIGUA POTABLE EN ALTA A PERAMOLA. MODIFICAT 2".
 
 Formulada pel tècnic director Sr. Joan Gurrera Lluch la certificació d'obra núm. 1 i
 
-010063 -E
 
 <!-- pàgina 91 -->
 
@@ -5073,7 +5001,6 @@ l'Alcaldia en idèntics termes als que ha estat formulada.
 X.- CERTIFICACIÓ NÚM. 1 l ÚLTIMA DE L'OBRA "RECUPERACIÓ DEL CAMÍ
 DE LES FONTS Il DEL PONT DE LA FONT DE LA VILA. Fase 1b".
 
-010069 -E
 
 <!-- pàgina 92 -->
 
@@ -5124,7 +5051,6 @@ l'Alcaldia en idèntics termes als que ha estat formulada.
 
 XIL.-LLICÈNCIES D'OBRES.
 
-010070 -E
 
 <!-- pàgina 93 -->
 
@@ -5245,7 +5171,6 @@ tercers.
 Quart.- APROVAR la liquidació tributs corresponents a la llicència segons
 ordenança, l'import dels quals és de 25 €.
 
-010072 -E
 
 <!-- pàgina 95 -->
 
@@ -5304,7 +5229,6 @@ periòdicament a abocadors controlats.
 
 - Es prendran mesures de protecció, seguretat i senyalització per evitar danys a
 
-010073 -E
 
 <!-- pàgina 96 -->
 
@@ -5361,7 +5285,6 @@ treballs) 345,60€, M2 PILAR MORE VILARUT fra 10, 25€: VILSOR, S.L. fra 9109,
 217,01€, BARS CAMPI S.L., fra 0597, 9,49€: TUGUES MATERIALS DE
 CONSTRUCCIÓ, S.L. fra 902083, 804,27€, CALÇATS VILADRICH 60,76€:
 
-010074 -E
 
 <!-- pàgina 97 -->
 
@@ -5411,7 +5334,6 @@ Comarcal de l'Alt Urgell la resta de temps.
 
 - Que va anar amb el Sr. Tordesillas a la Confederació, on els hi van presentar la
 
-010075 -E
 
 <!-- pàgina 98 -->
 
@@ -5535,7 +5457,6 @@ VIII.- SUBVENCIONS FESTES MAJORS.
 IX.- BASTONERS I GRUPS DE DANSES DE PERAMOLA — SOL:LICITUD DE SUBVENCIÓ.
 X.- AL-LEGACIONS AL PLA ÚNIC D'OBRES I SERVEIS DE CATALUNYA.
 
-010077 -E
 
 <!-- pàgina 100 -->
 
@@ -5590,7 +5511,6 @@ Els corresponents anuncis s'han publicat, en el tauler d'edictes de la Corporaci
 el BOP de Lleida núm. 49, de data 7/04/09, en el DOGC núm. 5346, de 25/03/09, i en
 el Perfil del contractant.
 
-010078 -E
 
 <!-- pàgina 101 -->
 
@@ -5649,7 +5569,6 @@ va acordar :
 "Primer.- Declarar exclosa l'oferta presentada per l'empresa CONSTRUCCIONS
 MANGAS I FILLS, S.L. per superar el preu de licitació.
 
-010079 -E
 
 <!-- pàgina 102 -->
 
@@ -5702,7 +5621,6 @@ tercer lloc "RIBALTA I FILLS S.A".
 Dits arquitectes han emès també informe, de data 22 de juny de 2009, de valoració de
 la justificació de la baixa temerària presentada per dita empresa, que informa que no
 
-010050 -E
 
 <!-- pàgina 103 -->
 
@@ -5810,7 +5728,6 @@ la Generalitat de Catalunya núm.5370, de data 30 de d'abril de 2009, i des del 
 d'abril de 2009 fins a la data d'expiració del termini d'informació pública es va exposar
 al tauler d'edictes de l'Ajuntament.
 
-010082 -E
 
 <!-- pàgina 105 -->
 
@@ -5867,7 +5784,6 @@ Pressupost d'ingressos exercici en curs:
 
 -  Pressupostinicial ..........................44.eeiiii 489.367,01
 
-010053 -E
 
 <!-- pàgina 106 -->
 
@@ -5946,7 +5862,6 @@ FONAMENTS DE DRET
 1. La liquidació posa de manifest, respecte al pressupost de despeses i per a cada
 partida pressupostària, els crèdits inicials, les seves modificacions i els crèdits
 
-010054 -E
 
 <!-- pàgina 107 -->
 
@@ -6063,7 +5978,6 @@ DOGC núm. 5384, de 21 de maig de 2009, de l'estudi informatiu i l'estudi d'impa
 ambiental "Millora general. Variant d'Oliana. Carretera C-14, pl 137-000 al 1444300.
 Tram: Oliana"(clau: EVIA-VL-04004-A1).
 
-0100846 -E
 
 <!-- pàgina 109 -->
 
@@ -6126,7 +6040,6 @@ L'afecció de les obres en la realització de la variant, tal i com és projecta
 exercirà un efecte molt negatiu en aquestes explotacions, posant en peril la seva viabilitat, com en alguna documents tècnics se'ns
 han exposat,
 
-010057 -E
 
 <!-- pàgina 110 -->
 
@@ -6193,7 +6106,6 @@ a — L'impuls als plans directors urbanistics i plans d'ordenació municipal, a
 Catalunya hi varen al.legar en el sentit de realitzar una protecció especial tant de les zonss d'Horta com cle l'activitat
 ramadera per la seva importància paisatgística i mediambiental i per ser un exemple d'ordenació del sector.
 
-010053 -E
 
 <!-- pàgina 111 -->
 
@@ -6260,7 +6172,6 @@ aquestes explotacions industrials (que necessiten uns condicionants ambientals a
 carretera, fai que es demani les modificacions pertinents consistents en el perllongament de la traça del túnel, be desplaçant-la
 lleugerament cap el vessant de la muntanya on les condicions d'excavació tambe sergà menys crítiques a be convertint el tram a
 
-010089 -E
 
 <!-- pàgina 112 -->
 
@@ -6322,7 +6233,6 @@ L'Alcalde proposa atorgar:
 
 - Uh ajut de 4.800 € a l'Associació Cultural i Festiva Jovent de Peramola.
 
-0100930 -E
 
 <!-- pàgina 113 -->
 
@@ -6377,7 +6287,6 @@ El pressupost d'execució per contracte d'aquesta memòria valorada ascendeix a
 representen el 9556 del cost d'execució per contracte de dita actuació, executani-se
 l'obra l'any 2010.
 
-010094 -E
 
 <!-- pàgina 114 -->
 
@@ -6433,7 +6342,6 @@ estrictament al contingut de la normativa aplicable.
 si s'ultrapassen els terminis assenyalats a les condicions particulars de la Llicència.
 Pel que fa a les pròrrogues o peticions de nova llicència, es tindrà en compte el que es
 
-0100932 -E
 
 <!-- pàgina 115 -->
 
@@ -6492,7 +6400,6 @@ Segon.- FIXAR les segúents condicions generals de la llicència:
 
 - Només es podran realitzar les obres sol'licitades, l'execució de les quals s'ajustarà
 
-01093 -E
 
 <!-- pàgina 116 -->
 
@@ -6557,7 +6464,6 @@ de sessió de Ple ordinària pel dia 22 de juny de 2009.
 
 - Decret de l'Alcaldia núm. 30/2009, de data 18 de juny de 2009, de contractació
 
-010094 -E
 
 <!-- pàgina 117 -->
 
@@ -6610,7 +6516,6 @@ al'legacions que facin els interessats, és clar.
 
 . Que va venir el President de la Confederació el primer dia que van començar a
 
-010095 -E
 
 <!-- pàgina 118 -->
 
@@ -6654,7 +6559,6 @@ ne stam, —L'alcalde
 a ——
 7 d
 
-010096 -E
 
 <!-- pàgina 119 -->
 
@@ -6719,7 +6623,6 @@ AVINGUDES ARBRADES.
 V.- SOL'LICITUD DE SUBVENCIÓ AL DEPARTAMENT DE GOVERNACIÓ i ADMINISTRACIONS
 PÚBLIQUES — PER A L'ADQUISICIÓ D'UN VEHICLE POLIVALENT i MULTIFUNCIONAL PER A LA
 
-010097 -E
 
 <!-- pàgina 120 -->
 
@@ -6767,7 +6670,6 @@ distribuida juntament amb la convocatòria, de la sessió anterior seguent:
 El Ple l'aprova per unanimitat dels membres presents, sense cap esmena ni
 observació.
 
-01009383 -E
 
 <!-- pàgina 121 -->
 
@@ -6821,7 +6723,6 @@ a l'atorgament de subvencions, en règim de concurrència competitiva, destinade
 actuacions de millora paisatgística de rambles, passeigs i avingudes arbrades dels
 municipis de Catalunya i d'aprovació de les bases reguladores que l'han de regir.
 
-010099 -E
 
 <!-- pàgina 122 -->
 
@@ -6875,7 +6776,6 @@ SERVEIS MUNICIPALS.
 Vista l'Ordre GAP/355/2009, de 14 de juliol, per la qual s'aproven les bases
 reguladores de la convocatòria per atorgar subvencions a municipis amb una població
 
-010100 -E
 
 <!-- pàgina 123 -->
 
@@ -6977,7 +6877,6 @@ Partida Explicació Import €
 8/0 Romanent de tresoreria 45.394,38
 1-15502 Subv. DMAH: Senyalització de Vies 21.686,90
 
-010102 -E
 
 <!-- pàgina 125 -->
 
@@ -7029,7 +6928,6 @@ Núm, exp. PRS 2009/10
 Continuitat de la prestació del servei d'ambulàncies als parcs de bombers voluntaris a
 l'Alt Urgell
 
-010103 -E
 
 <!-- pàgina 126 -->
 
@@ -7088,7 +6986,6 @@ d'incendis i salvament."
 
 L'Alcalde proposa al Ple l'adopció de l'acord seguent:
 
-010104 -E
 
 <!-- pàgina 127 -->
 
@@ -7142,7 +7039,6 @@ X.- AMPA DEL CEIP ST. MIQUEL DE PERAMOLA — SOL/LICiTUD DE SUBVENCIÓ.
 Es dóna lectura de l'escrit presentat pel Sr. Salvador Vergés i Majoral, President de
 l'AMPA del CEIP Sant Miquel de Peramola (R.E. núm. 342 de data 17 de julici de
 
-010105 -E
 
 <!-- pàgina 128 -->
 
@@ -7197,7 +7093,6 @@ Peramola.
 Segon.- Comunicar aquest acord a l'Associació de Bastoners i Grups de Danses de
 Peramola, als efectes del seu coneixement i als previstos en l'apartat anterior.
 
-010106 -E
 
 <!-- pàgina 129 -->
 
@@ -7256,7 +7151,6 @@ Cinquè.- NOTIFICAR aquest acte al titular de la llicència així com a tots els
 interessats en l'expedient, als efectes del seu coneixement 1 als previstos en els
 apartats anteriors.
 
-010107 -E
 
 <!-- pàgina 130 -->
 
@@ -7334,7 +7228,6 @@ periòdicament a abocadors controlats.
 Quart.- APROVAR la liquidació dels tributs corresponents a la llicència segons
 ordenança, l'import dels quals és de 6 €.
 
-0161083 -E
 
 <!-- pàgina 131 -->
 
@@ -7390,7 +7283,6 @@ qes Decret de l'Alcaldia núm. 39/2009, de data 24 de juliol de 2009, de
 .. Decret de l'Alcaldia núm. 41/2009, de data 29 de juliol de 2009, d'elevació a
 - 5 definitiva l'adjudicació provisional de l'obra "Centre Cívica Tragó".
 
-010109 -E
 
 <!-- pàgina 132 -->
 
@@ -7440,7 +7332,6 @@ presentarien una proposta de palnejament a l'octubre-novembre. El subdirector qu
 presentar aquesta proposta, és el que informarà el nostre POUM abans d'anar a
 Lleida.
 
-010110 -E
 
 <!-- pàgina 133 -->
 
@@ -7463,7 +7354,6 @@ de la qual, com a secretària, n'estenc la present acta.
 La secretària Vist i plau
 do, L'alcalde
 
-010111 -E
 
 <!-- pàgina 134 -->
 
@@ -7579,7 +7469,6 @@ distribuida juntament amb la convocatòria, de la sessió anterior segient:
 El Ple l'aprova per unanimitat dels membres presents, sense cap esmena ni
 observació.
 
-010113 -E
 
 <!-- pàgina 136 -->
 
@@ -7629,7 +7518,6 @@ a l'atorgament de subvencions, en règim de concurrència competitiva, destinade
 actuacions de millora paisatgística de rambles, passeigs i avingudes arbrades dels
 municipis de Catalunya i d'aprovació de les bases reguladores que l'han de regir.
 
-010114 -E
 
 <!-- pàgina 137 -->
 
@@ -7684,7 +7572,6 @@ SERVEIS MUNICIPALS.
 Vista l'Ordre GAP/355/2009, de 14 de juliol, per la qual s'apróven les bases
 reguladores de la convocatòria per atorgar subvencions a municipis amb una població
 
-010113 -E
 
 <!-- pàgina 138 -->
 
@@ -7799,7 +7686,6 @@ Partida Explicació To importé 1
 870 Romanent de tresoreria 45.394,38
 7-75502 Subv. DMAH: Senyalització de Vies 21.686,90
 
-010117 -E
 
 <!-- pàgina 140 -->
 
@@ -7851,7 +7737,6 @@ Núm. exp. PRS 2009/10
 Continuitat de la prestació del servei d'ambulàncies als parcs de bombers voluntaris a
 l'Alt Urgell
 
-0101193 -E
 
 <!-- pàgina 141 -->
 
@@ -7913,7 +7798,6 @@ d'incendis i salvament,"
 
 L'Alcalde proposa al Ple l'adopció de l'acord seguent:
 
-010119 -E
 
 <!-- pàgina 142 -->
 
@@ -7968,7 +7852,6 @@ X.- AMPA DEL CEIP ST. MIQUEL DE PERAMOLA — SOL:LICITUD DE SUBVENCIÓ.
 Es dóna lectura de l'escrit presentat pel Sr. Salvador Vergés i Majoral, President de
 l'AMPA del CEIP Sant Miquel de Peramola (R.E. núm. 342 de data 17 de juliol de
 
-010120 -E
 
 <!-- pàgina 143 -->
 
@@ -8084,7 +7967,6 @@ Cinquè.- NOTIFICAR aquest acte al titular de la llicència així com a tots els
 interessats en l'expedient, als efectes del seu coneixement i als previstos en els
 apartats anteriors.
 
-010122 -E
 
 <!-- pàgina 145 -->
 
@@ -8142,7 +8024,6 @@ periòdicament a abocadors controlats.
 Quart... APROVAR la liquidació dels tributs corresponents a la licència segons
 crdenança, l'import dels quals és de 6 €.
 
-010123 -E
 
 <!-- pàgina 146 -->
 
@@ -8200,7 +8081,6 @@ de la sessió de la Comissió Especial de Comptes.
 - Decret de l'Alcaldia núm. 41/2009, de data 29 de juliol de 2009, d'elevació a
 definitiva l'adjudicació provisional de l'obra "Centre Cívic a Tragó".
 
-010124 -E
 
 <!-- pàgina 147 -->
 
@@ -8250,7 +8130,6 @@ presentarien una proposta de palnejament a l'actubre-novembre. El subdirecior qu
 presentar aquesta proposta, és el que informarà el nostre PQUM abans d'arar a
 Lleida.
 
-010125 -E
 
 <!-- pàgina 148 -->
 
@@ -8275,7 +8154,6 @@ L'alcalde
 
 La secretària
 
-010126 -E
 
 <!-- pàgina 149 -->
 
@@ -8348,7 +8226,6 @@ SEGURETAT I SALUT i DESIGNACIÓ DE COORDINADOR DE SEGURETAT 1 SALUT.
 
 XIII.- RATIFICACIÓ DEL DECRET DE L'ALCALDIA NÚM. 47/2009, EN RELACIÓ A LA BAIXA EN
 
-010127 -E
 
 <!-- pàgina 150 -->
 
@@ -8399,5 +8276,4 @@ CASTELL DE PERAMOLA.
 Examinat l'expedient incoat per l'adquisició d'un bé immoble gratuit ubicat al Carrer
 Cap del Carrer núm. 12 del municipi de Peramola, a l'edifici conegut com CASTELL
 
-010123 -E
 

@@ -43,7 +43,6 @@ JGL050521
 
 <!-- pàgina 2 -->
 
-JGL050521 
 
 **<mark>11.- BASES I CONVOCATÒRIA BORSA DE TREBALL TÈCNIC/A AUXILIAR DE BIBLIOTECA.</mark>** 
 
@@ -68,7 +67,6 @@ JGL050521
 
 <!-- pàgina 3 -->
 
-JGL050521 
 
 _<mark>Socials Habitatge”,</mark>_ <mark>una despesa de</mark> **<mark>352,68</mark>** <mark>euros per l'ajut de subministrament de llum. (Exp. 1285/21)</mark> 
 
@@ -89,7 +87,6 @@ Autoritzar a càrrec de l'aplicació pressupostària 3370-63200 "Ampliació CAU/
 
 <!-- pàgina 4 -->
 
-JGL050521 
 
 Aprovar a càrrec de l'aplicació pressupostària 3422-22706 "Contracte gestió piscina", del pressupost 2021 prorrogat del 2020, una despesa de 1.249,69 euros, iva inclòs, a favor de LLop Gestió Esportiva S.L., amb NIF B-62538228, per ampliació de l'horari d'atenció al públic de la piscina d'estiu. (Exp. 1370/21) 
 
@@ -109,7 +106,6 @@ Aprovar a càrrec de l'aplicació pressupostària 3422-22706 "Contracte gestió 
 
 <!-- pàgina 5 -->
 
-JGL050521 
 
 <mark>obres és de 750 euros, s’aprova la següent liquidació:</mark> 
 
@@ -136,7 +132,6 @@ JGL050521
 
 <!-- pàgina 6 -->
 
-JGL050521 
 
 - <mark>32,50 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost).</mark> 
 
@@ -164,7 +159,6 @@ JGL050521
 
 <!-- pàgina 7 -->
 
-JGL050521 
 
 <mark>finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -192,7 +186,6 @@ JGL050521
 
 <!-- pàgina 8 -->
 
-JGL050521 
 
 - <mark>104 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost).</mark> 
 
@@ -224,7 +217,6 @@ JGL050521
 
 <!-- pàgina 9 -->
 
-JGL050521 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -252,7 +244,6 @@ JGL050521
 
 <!-- pàgina 10 -->
 
-JGL050521 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -278,7 +269,6 @@ Atès que segon resulta de l’informe tècnic  que consta a l’expedient resta
 
 <!-- pàgina 11 -->
 
-JGL050521 
 
 1.- Aprovar, a l’emparament de l’establert a l’article 118 de la Llei 9/2017 de Contractes del Sector Públic,  el contracte menor de servei de grua municipal retirada vehicles de la via pública, període maig a desembre 2021 d’acord amb l’oferta presentada i l’informe  que consta a l’expedient. 
 
@@ -302,7 +292,6 @@ JGL050521
 
 <!-- pàgina 12 -->
 
-JGL050521 
 
 <mark>(prorrogat de 2020)  per un import de 6.019,23 euros iva inclòs.</mark> 
 
@@ -330,7 +319,6 @@ JGL050521
 
 <!-- pàgina 13 -->
 
-JGL050521 
 
 <mark>de Contractes del Sector Públic,  el contracte menor dels treballs de reparació del parallamps instal·lat a l'edifici de l'església Sant Cebrià, d’acord amb l’oferta presentada i l’informe  que consta a l’expedient.</mark> 
 
@@ -361,7 +349,6 @@ JGL050521
 
 <!-- pàgina 14 -->
 
-JGL050521 
 
 # **<mark>Exp.  1338/2021</mark>** 
 

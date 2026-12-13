@@ -54,7 +54,6 @@ Restar assabentats dels assumptes de tràmit següents:
 
 <!-- pàgina 2 -->
 
-JGL280219 
 
 L’Institut Cartogràfic i Geològic de Catalunya comunica la publicació en el DOGC del 14 de febrer de la resolució PRE/291/2019 de 7 de febrer per la qual es dona publicitat a la delimitació entre els termes municipals de Montgat i Tiana. 
 
@@ -78,7 +77,6 @@ Sra. Esther Pujol Martí, 1.179 euros; Sra. Núria Blasco Cervera, 1.272 euros; 
 
 <!-- pàgina 3 -->
 
-JGL280219 
 
 de dades any 2019, segons documentació  que consta a l’expedient i 2.032,80 euros iva inclòs pel servei de delegat de protecció de dades 2019, a l’empresa Global Legal Data S.L.  (Exp. 1046/2018) 
 
@@ -102,7 +100,6 @@ De conformitat amb l’establert a l’Ordenança Fiscal núm. 23, reguladora de
 
 <!-- pàgina 4 -->
 
-JGL280219 
 
 de 194,76 euros (per arbre tallat de diàmetre superior als 30cm) a fi de garantir el plantat d'un nou arbre. 
 
@@ -128,7 +125,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 5 -->
 
-JGL280219 
 
 **- Exp. 392/2019.-** Autoritzar a M.G.S., per realitzar treballs consistents en reparació teulada. 
 
@@ -156,7 +152,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 6 -->
 
-JGL280219 
 
 1.- Aprovar el conveni de col·laboració entre l’Associació de Comerciants i Serveis de Tiana (ACIST) i aquest Ajuntament regulador en matèria de promoció econòmica i del comerç local per a l’any 2019, segons text que consta a l’expedient. 
 
@@ -186,7 +181,6 @@ Acordar, de conformitat amb l’informe de la tècnica de promoció econòmica  
 
 <!-- pàgina 7 -->
 
-JGL280219 
 
 # **Exp. 436/19** 
 

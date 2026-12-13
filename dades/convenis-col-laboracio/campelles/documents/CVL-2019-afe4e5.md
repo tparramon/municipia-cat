@@ -68,10 +68,7 @@ Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 2 -->
 
-f
 
-Y Consell Comarcal
-A del Ripollès
 
 que ofereixi un ens supramunicipal -diputació o consell comarcal-, o permet optar per
 contractar els serveis d'entitats privades especialitzades.
@@ -119,17 +116,10 @@ activitats i les prestacions que, d'acord amb els articles 66 i 67 del Decret le
 
 Document signat digitalment per:
 
-Josep Ruiz Mutioz (17/01/2019 15:31)
-Mireia Grau Sadurni (18/01/2018 08:37)
-JOAN DORDAS RIU (42/01/2019 16:14)
-Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 3 -->
 
-f
 
-Y Consell Comarcal
-A del Ripollès
 
 28 d'abril, pel qual s'aprova el Text refós de la Llei municipal i de règim local de Catalunya,
 són de competència local.
@@ -176,17 +166,10 @@ novembre de 2018, encarregar al Consell Comarcal la gestió de la contractació 
 
 Document signat digitalment per:
 
-Josep Ruiz Mutioz (17/01/2019 15:31)
-Mireia Grau Sadurni (18/01/2018 08:37)
-JOAN DORDAS RIU (42/01/2019 16:14)
-Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 4 -->
 
-f
 
-Y Consell Comarcal
-A del Ripollès
 
 servei del servei de delegat de protecció de dades i altres serveis connexos derivats de la
 normativa vigent en la matèria de protecció de dades.
@@ -241,17 +224,11 @@ jurídics que regulin la relació responsable-encarregat.
 
 Document signat digitalment per:
 
-Josep Ruiz Mutioz (17/01/2019 15:31)
-Mireia Grau Sadurni (18/01/2018 08:37)
-JOAN DORDAS RIU (42/01/2019 16:14)
-Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 5 -->
 
-Y Consell Comarcal
 ad
 
-f
 
 el Ripollès
 
@@ -320,17 +297,10 @@ Registre de les activitats de tractament.
 
 Document signat digitalment per:
 
-Josep Ruiz Mutioz (17/01/2019 15:31)
-Mireia Grau Sadurni (18/01/2018 08:37)
-JOAN DORDAS RIU (42/01/2019 16:14)
-Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 6 -->
 
-f
 
-Y Consell Comarcal
-A del Ripollès
 
 e Informe d'avaluació d'impacte i document descriptiu de les mesures de seguretat.
 
@@ -389,16 +359,10 @@ inicial de vigència del contracte que es formalitzi, comportarà que a l'ajunta
 
 Document signat digitalment per:
 
-Josep Ruiz Mutioz (17/01/2019 15:31)
-Mireia Grau Sadurni (18/01/2018 08:37)
-JOAN DORDAS RIU (42/01/2019 16:14)
-Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 7 -->
 
-f
 
-Y Consell Comarcal
 ad
 
 el Ripollès
@@ -450,17 +414,10 @@ conveni.
 
 Document signat digitalment per:
 
-Josep Ruiz Mutioz (17/01/2019 15:31)
-Mireia Grau Sadurni (18/01/2018 08:37)
-JOAN DORDAS RIU (42/01/2019 16:14)
-Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 8 -->
 
-f
 
-Y Consell Comarcal
-A del Ripollès
 
 - — Acceptar íntegrament el contingut dels plecs de clàusules administratives particulars i
 del plec de prescripcions tècniques, així com de les valoracions efectuades, les
@@ -508,17 +465,10 @@ altres serveis connexos en matèria de protecció de dades.
 
 Document signat digitalment per:
 
-Josep Ruiz Mutioz (17/01/2019 15:31)
-Mireia Grau Sadurni (18/01/2018 08:37)
-JOAN DORDAS RIU (42/01/2019 16:14)
-Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 9 -->
 
-f
 
-Y Consell Comarcal
-A del Ripollès
 
 b) Amb el certificat d'aquest acord, el Consell Comarcal del Ripollès elaborarà l'expedient per
 a la contractació d'aquest servei. Aquesta contractació la realitzarà de manera agregada amb
@@ -569,17 +519,10 @@ compliment de compromisos, incidències, etc.).
 
 Document signat digitalment per:
 
-Josep Ruiz Mutioz (17/01/2019 15:31)
-Mireia Grau Sadurni (18/01/2018 08:37)
-JOAN DORDAS RIU (42/01/2019 16:14)
-Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 10 -->
 
-f
 
-Y Consell Comarcal
-A del Ripollès
 
 Així mateix, a través del contracte el Consell Comarcal implantarà sistemes de seguiment i
 supervisió, a fi de garantir-ne el degut compliment i qualitat en l'execució, tals com sistemes
@@ -625,17 +568,10 @@ s'acordés no prorrogar el contracte.
 
 Document signat digitalment per:
 
-Josep Ruiz Mutioz (17/01/2019 15:31)
-Mireia Grau Sadurni (18/01/2018 08:37)
-JOAN DORDAS RIU (42/01/2019 16:14)
-Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 11 -->
 
-f
 
-Y Consell Comarcal
-A del Ripollès
 
 Així mateix, en cas que l'Ajuntament no vulgui prorrogar el contracte, ho haurà de comunicar
 formalment al Consell Comarcal, com a mínim 4 mesos abans de la data de finalització del
@@ -690,10 +626,6 @@ interpretació, modificació, resolució i efectes.
 
 Document signat digitalment per:
 
-Josep Ruiz Mutioz (17/01/2019 15:31)
-Mireia Grau Sadurni (18/01/2018 08:37)
-JOAN DORDAS RIU (42/01/2019 16:14)
-Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 12 -->
 
@@ -718,7 +650,3 @@ Mireia Grau i Sadurní Josep Ruiz i Mufioz
 
 Document signat digitalment per:
 
-Josep Ruiz Mutioz (17/01/2019 15:31)
-Mireia Grau Sadurni (18/01/2018 08:37)
-JOAN DORDAS RIU (42/01/2019 16:14)
-Eudald Ficas Mitjavila (05/02/2018 16:46)

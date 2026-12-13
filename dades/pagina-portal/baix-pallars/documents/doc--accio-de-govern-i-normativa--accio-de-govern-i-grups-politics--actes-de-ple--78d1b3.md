@@ -64,7 +64,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 Desenvolupament de la sessió:
 
@@ -126,7 +125,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 amar ra
 
-Ajuntament de Baix Pallars
 
 2, Que l'Ajuntament no disposa de mitjans propis suficients per tal d'assegurar el
 manteniment, la reparació i la viabilitat hivernal de les carreteres d'accés als seus
@@ -186,7 +184,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 El Consell Comarcal es compromet a dur a terme les anteriors actuacions amb
 mitjans propis i/o contractant serveis externs, al seu exclusiu càrrec.
@@ -248,7 +245,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 aa.
 
-Ajuntament de Baix Pallars
 
 L'Ajuntament es compromet a fer el pagament que resulti de la liquidació
 practicada conforme a l'equació esmentada,
@@ -303,7 +299,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 SEGON.- APROVACIÓ INICIAL DE L'ORDENANÇA REGULADORA DE
 L'ACAMPADA LLIURE A L'ENTORN DE L'ESTANY DE MONTCORTES.
@@ -363,7 +358,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 Article 2, Delimitació del concepte d'acampada lliure,
 
@@ -429,7 +423,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 2.- De caràcter greu: l'exercici de l'acampada lliure en llocs prohibits, quan no
 constitueixi infracció molt greu però s'hagi posat en perill el medi natural o la
@@ -496,7 +489,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 El Ple de la Corporació, per unanimitat dels membres presents, sis dels set
 membres que integren la Corporació, acorda:
@@ -555,7 +547,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-Ajuntament de Baix Pallars
 
 Vist l'escrit presentat per la Sra. Marta Avizanda Martínez i el Sr. Josep Piqué
 Palacín, en data 18 de juny de 2014, que consta a l'expedient, en el qual
@@ -613,7 +604,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-Ajuntament de Baix Pallars
 
 La Secretària Vi
 

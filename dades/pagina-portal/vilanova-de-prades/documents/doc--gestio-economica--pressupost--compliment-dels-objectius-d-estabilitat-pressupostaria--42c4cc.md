@@ -87,8 +87,6 @@ Vvvvvv.vilanovadeprades.cat
 
 itat Local: 4316870005
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 PRESSUPOST D'INGRESSOS
 
@@ -157,7 +155,6 @@ Eurostat.
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesGaltanet.org
 vvvvvv.vilanovadeprades.cat
@@ -168,8 +165,6 @@ Núm. Registre Entitat Local: 4316870005
 
 NIF :P4317000J
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 e Reglament 2223/1996 del Consell de la Unió Europea.
 e Reglament 2516/2000, del Consell de la Unió Europea
@@ -232,7 +227,6 @@ TOTAL 19.059,39
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 
 aj.vprades Galtanet.org
@@ -242,8 +236,6 @@ vvvvvv.vilanovadeprades.cat
 
 NIF :P4317000J
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 1.3. Càlcul de la capacitat o necessitat de finançament
 Per a determinar la capacitat de finançament es parteix del superàvit/dèficit no
@@ -294,15 +286,12 @@ j
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesQaltanet.org
 vvvvyv.vilanovadeprades.cat
 
 <!-- pàgina 5 -->
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 Liquidació 1 a 7
 Interessos (sense comissions)
@@ -363,15 +352,12 @@ interessos.
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesQaltanet.org
 vvyvvv.vilanovadeprades.cat
 
 <!-- pàgina 6 -->
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 2.2. Compliment de l'objectiu de la regla de despesa.
 
@@ -428,15 +414,12 @@ Capítol 7 0,00
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesQaltanet.org
 vvvvvv.vilanovadeprades.cat
 
 <!-- pàgina 7 -->
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 Despesa no financeral— 372.261,001
 Regla despesa liquidació 2016 a 164.808,36
@@ -466,7 +449,6 @@ NIF :P4317000J
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesQaltanet.org
 vvvvvv.vilanovadeprades.cat

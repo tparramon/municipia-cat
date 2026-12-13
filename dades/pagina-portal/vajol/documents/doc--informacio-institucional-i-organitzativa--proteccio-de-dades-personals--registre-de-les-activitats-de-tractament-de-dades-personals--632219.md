@@ -70,7 +70,6 @@ Data creació: Juliol de 2026
 
 <!-- pàgina 2 -->
 
-DOCUMENT DOC_AMPLIA 
 
 EXPEDIENT X2025000043 
 
@@ -123,9 +122,7 @@ SIGNATURES
 
 <!-- pàgina 3 -->
 
-DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2025000043 
 
 AJUNTAMENT 
 
@@ -179,9 +176,7 @@ SIGNATURES
 
 ÒRGAN AJUNTAMENT 
 
-DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2025000043 
 
 Codi Segur de Verificació: 16aaee5a-659a-47ea-86b3-4eec3d1d4722 Origen: Administració Identificador document: ES_L01170144_2026_36505022 Data d'impressió: 12/08/2026 19:03:24 Pàgina 4 de 10 
 
@@ -230,9 +225,7 @@ SIGNATURES
 
 ÒRGAN AJUNTAMENT 
 
-DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2025000043 
 
 Codi Segur de Verificació: 16aaee5a-659a-47ea-86b3-4eec3d1d4722 Origen: Administració Identificador document: ES_L01170144_2026_36505022 Data d'impressió: 12/08/2026 19:03:24 Pàgina 5 de 10 
 
@@ -284,9 +277,7 @@ SIGNATURES
 
 <!-- pàgina 6 -->
 
-DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2025000043 
 
 AJUNTAMENT 
 
@@ -342,9 +333,7 @@ SIGNATURES
 
 <!-- pàgina 7 -->
 
-DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2025000043 
 
 AJUNTAMENT 
 
@@ -404,9 +393,7 @@ SIGNATURES
 
 ÒRGAN AJUNTAMENT 
 
-DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2025000043 
 
 Codi Segur de Verificació: 16aaee5a-659a-47ea-86b3-4eec3d1d4722 Origen: Administració Identificador document: ES_L01170144_2026_36505022 Data d'impressió: 12/08/2026 19:03:24 Pàgina 8 de 10 
 
@@ -453,9 +440,7 @@ No es preveuen
 
 <!-- pàgina 9 -->
 
-DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2025000043 
 
 AJUNTAMENT 
 
@@ -516,9 +501,7 @@ Control i gestió de les interaccions realitzades a les xarxes socials per part 
 
 ÒRGAN AJUNTAMENT 
 
-DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2025000043 
 
 Codi Segur de Verificació: 16aaee5a-659a-47ea-86b3-4eec3d1d4722 Origen: Administració Identificador document: ES_L01170144_2026_36505022 Data d'impressió: 12/08/2026 19:03:24 Pàgina 10 de 10 
 

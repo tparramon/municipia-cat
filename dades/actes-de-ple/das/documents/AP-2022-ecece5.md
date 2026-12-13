@@ -83,7 +83,6 @@ Per unanimitat s’adopten els següents ACORDS:
 
 8. Comunicar al Registre de Contractes del Sector Públic les dades bàsiques del contracte incloent la identitat de l'adjudicatari, l'import d'adjudicació, juntament amb el desglossament corresponent de l'Impost sobre el Valor Afegit. 
 
-9. Facultar al Sr. Alcalde perquè signi tots els documents necessaris a l’efecte. 
 
 # **<u>4. APROVACIÓ DE LA PROPOSTA DE DECLARACIÓ DE DESERTA  DE LA MESA DE CONTRACTACIÓ DELS LOT 2, 3, I DE LES OBRES DE CONSTRUCCIÓ DE LOCAL SOCIAL DE DAS.-</u>** 
 
@@ -115,7 +114,6 @@ Per unanimitat s’adopten els següents ACORDS:
 
 5. Publicar a la plataforma de contractació la resolució de declaració de desert de la licitació dels lots 2, 3 i 4 de les obres de construcció del local social de Das, i obrir un nou anunci de licitació amb procediment negociat sense publicitat per a dits lots. 
 
-6. Facultar al Sr. Alcalde perquè signi tots els documents necessaris a l’efecte. 
 
 **5.** **<u>APROVACIÓ INICIAL ORDENANÇA REGULADORA DELS USOS DE LA MUNTANYA DE DAS CUP (14/GI)  I DE L’ORDENANÇA FISCAL, NÙM. 22 REGULADORA DE LA TAXA D’USOS DE LA MUNTANYA DE DAS (CUP 14/GI)</u>** 
 

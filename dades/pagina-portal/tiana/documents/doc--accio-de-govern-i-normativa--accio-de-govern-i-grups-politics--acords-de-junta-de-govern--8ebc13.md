@@ -52,7 +52,6 @@ Obert l’acte per la Presidència, es procedeix a tractar els temes inclosos a 
 
 <!-- pàgina 2 -->
 
-JGL210319 
 
 # **1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ.** 
 
@@ -76,7 +75,6 @@ RTVE informa de la gravació del programa CARRARIUS (programa divulgatiu sobre e
 
 <!-- pàgina 3 -->
 
-JGL210319 
 
 2.- Aprovar, d’acord amb els informes que consten a l’expedient, la relació d’incidències de diferent personal (serveis extraordinaris, dietes desplaçaments, dietes jornada, nocturnitat, dietes curs) per incloure en la nòmina del mes de març que han estat autoritzades per un import total de 2.518,61  euros (exp. 514/19). 
 
@@ -98,7 +96,6 @@ JGL210319
 
 <!-- pàgina 4 -->
 
-JGL210319 
 
 **Exp. 610/19.-** Autoritzar a M.P.P., per realitzar treballs consistents en treure xemeneia interior de l'habitatge. 
 
@@ -124,7 +121,6 @@ S’hauran de complir les condicions per obertura de rases en la via pública en
 
 <!-- pàgina 5 -->
 
-JGL210319 
 
 **- Exp. 558/19.-** Autoritzar a C.P.L., per realitzar a la finca sita al Cr. Sant Valentí, 1, treballs consistents en pintar la façana. 
 
@@ -154,7 +150,6 @@ Vist l’informe favorable d’intervenció,  s’acorda:
 
 <!-- pàgina 6 -->
 
-JGL210319 
 
 Aprovar les justificacions presentades per les diferents Entitats Esportives dins de la convocatòria de subvencions 2018, i procedir al pagament de la part pendent, segons consta a l’expedient. 
 
@@ -182,7 +177,6 @@ D’acord amb l’informe proposta que consta a l’expedient, s’acorda aprova
 
 <!-- pàgina 7 -->
 
-JGL210319 
 
 # **Exp. 594/19** 
 
@@ -210,7 +204,6 @@ Aprovar la participació a la sol·licitud conjunta que realitzaran els municipi
 
 <!-- pàgina 8 -->
 
-JGL210319 
 
 amb l'objectiu d'elaborar un projecte de col·laboració entre municipis que impulsi el comerç local i de proximitat. 
 
@@ -236,7 +229,6 @@ Atès que segons resulta de l’informe dels serveis tècnics de l’Àrea de Me
 
 <!-- pàgina 9 -->
 
-JGL210319 
 
 I no havent més assumptes a tractar , s’aixeca la sessió essent  dos quarts d’onze , i  s’estén la present acta que jo, el Secretari, certifico. 
 

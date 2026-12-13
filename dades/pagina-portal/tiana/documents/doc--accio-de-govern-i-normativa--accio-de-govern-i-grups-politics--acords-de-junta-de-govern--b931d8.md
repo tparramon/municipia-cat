@@ -40,7 +40,6 @@ JGL281222
 
 <!-- pàgina 2 -->
 
-JGL281222 
 
 **<mark>SUPORT PER A LA LICITACIÓ DE LA PISCINA MUNICIPAL D'ESTIU I LA PRESTACIÓ DEL SERVEI DE BAR.</mark>** 
 
@@ -68,7 +67,6 @@ JGL281222
 
 <!-- pàgina 3 -->
 
-JGL281222 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -92,7 +90,6 @@ JGL281222
 
 <!-- pàgina 4 -->
 
-JGL281222 
 
 
 <mark>Vista l'acta presentació informe de valoració i proposta econòmica de data 23 de novembre de 2022, i que es pot consultar al següent enllaç.</mark> 
@@ -118,7 +115,6 @@ JGL281222
 
 <!-- pàgina 5 -->
 
-JGL281222 
 
 
 <mark>Quart. Autoritzar una despesa addicional per import de 452,80 euros per a l'anualitat 2023 corresponent a la diferència entre l'autorització per import de 847,20 euros i l'import corresponent a la realització de les sessions per a l'anualitat 2023.</mark> 
@@ -141,7 +137,6 @@ JGL281222
 
 <!-- pàgina 6 -->
 
-JGL281222 
 
 <mark>Vist l’informe d’inici d’expedient de data 5 de desembre per a la contractació del servei de suport per a la licitació de la piscina municipal d'estiu i la prestació del servei de bar.</mark> 
 
@@ -169,7 +164,6 @@ JGL281222
 
 <!-- pàgina 7 -->
 
-JGL281222 
 
 <mark>Segon. Autoritzar i disposar una despesa per import de 4.594,37 euros (Preu: 3.797,00 + IVA 21%: 797,37), a favor de Lovic, disseny i control de Serveis Urbans, SL amb CIF B-43.839.679, a càrrec de l’aplicació pressupostària 9200-227006 “Honoraris jurídics, tècnics i altres professionals”.</mark> 
 
@@ -194,7 +188,6 @@ JGL281222
 
 <!-- pàgina 8 -->
 
-JGL281222 
 
 <mark>programa de polítiques del mercat de treball, que ha estat també subvencionat per la Diputació de Barcelona com a fruit de la coordinació de les actuacions en matèria d’ocupació,</mark> 
 
@@ -221,7 +214,6 @@ JGL281222
 
 <!-- pàgina 9 -->
 
-JGL281222 
 
 <mark>- Aprovar la relació comptable de factures F/2022/83 comprensiva de 6 fulls, per un import de 114.175,29 € en els termes que consten a l’informe d’intervenció. (Exp. 3439/2022).</mark> 
 
@@ -247,7 +239,6 @@ JGL281222
 
 <!-- pàgina 10 -->
 
-JGL281222 
 
 <mark>Reguladora de Bases del Règim Local, i l’article 53 del Text Refós de la llei municipal i de règim local de Catalunya, aprovat pel DL 2/2003, de 28 d’abril, quant a la competència en l’aprovació de l’Oferta Pública d’Ocupació, en relació amb el decret d’Alcaldia núm. 155/2022 de data 25 d’abril de 2022, que de conformitat amb l’article 23.2 de la LLRBRL delega expressament aquesta competència en la Junta de Govern Local.</mark> 
 
@@ -283,7 +274,6 @@ JGL281222
 
 <!-- pàgina 11 -->
 
-JGL281222 
 
 # **<u><mark>PLAÇA NOVA CREACIÓ PERSONAL FUNCIONARI</mark></u>** 
 
@@ -313,7 +303,6 @@ JGL281222
 
 <!-- pàgina 12 -->
 
-JGL281222 
 
 <mark>ADCP entre l’1 de setembre i el 30 de desembre de 2022.</mark> 
 
@@ -341,7 +330,6 @@ JGL281222
 
 <!-- pàgina 13 -->
 
-JGL281222 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 

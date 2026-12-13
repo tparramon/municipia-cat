@@ -83,7 +83,6 @@ No es podran condonar total ni parcialment les indemnitzacions i reintegrament a
 
 1. La taxa s’acreditarà quan s’iniciï  l’aprofitament especial, moment que, a aquests efectes, s’entén que coincideix amb el de concessió de la llicència, si la mateixa fou sol·licitada. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -119,7 +118,6 @@ No obstant, la no recepció del document de pagament esmentat no invalida l’ob
 
 5. Les variacions dels elements tributaris determinants de la quantia de la taxa de venciment periòdic hauran de declarar-se en el segon semestre de l’exercici immediat anterior al de l’acreditament. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -149,7 +147,6 @@ Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodue
 
 # **Disposició final** 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -159,5 +156,4 @@ vist i plau l’alcaldessa, Anna Magem i Marsó,
 
 La secretària interventora Miriam Menéndez Galceran, 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

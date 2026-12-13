@@ -131,7 +131,6 @@ D’una part el Sr. Marc Sucarrats i Sabatés, com a President del Consorci del 
 
 <mark>I d’una altra part la Sra. Montse Barniol i Carcassona, alcaldessa de l’Ajuntament d’Alpens i en representació d’aquest, la Sra. Eva Boixadé Calm alcaldessa de l'Ajuntament de Lluçà i en representació d'aquest, el Sr. Josep Maria Freixanet i Mayans alcalde de l’Ajuntament d’Olost i en</mark> CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C
 
 <!-- pàgina 3 -->
 
@@ -180,9 +179,7 @@ Tercer.- Objectius - L’objectiu principal fomentar l’educació musical i art
 
 Quart.- Característiques generals i funcionament L’oferta formativa de l’escola de música és divideix en quatre grans línies de formació: -la llarga durada (pràctica musical i teatral en petit grup i col·lectiva, potenciant la participació en grups instrumentals i vocals i que es realitza de forma continuada durant tot el curs escolar a través de les aules de cada municipi) 
 
-CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C
 
 <!-- pàgina 4 -->
 
@@ -243,9 +240,7 @@ El material i equipament de màxims és: pissarra de pentagrames, altaveu, tecla
 
 En cas de necessitats de força major amb caràcter puntual, l’EMAL es reserva el dret de poder buscar un espai alternatiu 
 
-CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C
 
 <!-- pàgina 5 -->
 
@@ -294,9 +289,7 @@ Vuitè.- Obligacions comunes <mark>- El curs es mantindrà sempre que hi assiste
 
 - <mark>Aquest conveni serà modificat per les noves determinacions que pugui establir el Departament d’Educació de la Generalitat de Catalunya.</mark> Novè.- Finançament de l’Escola de Música del Lluçanès <mark>L’Escola de Música i Arts del lluçanès té les següents fonts de finançament: - Quotes de l’alumnat. - Aportacions municipals - Subvencions - Participació,  patrocinis, aportacions privades. - Recurs propis</mark> 
 
-CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C
 
 <!-- pàgina 6 -->
 
@@ -365,7 +358,6 @@ Aquest conveni tindrà caràcter administratiu i obligarà a les entitats signat
 
 Setzè.- Les parts es reconeixen mútuament com a Responsables del tractament i s’obliguen a complir el Reglament europeu 2016/679, de 27 d’abril, general de protecció de dades (RGPD) i la Llei orgànica 3/2018, de 5 de desembre, de Protecció de Dades Personals i de garantia dels drets CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C
 
 <!-- pàgina 7 -->
 
@@ -418,9 +410,7 @@ Atès que el conveni havia finalitzat la seva vigència i atès la voluntat de r
 
 El servei es realitzarà únicament en aquells municipis que ho desitgin i tinguin necessitat i sempre es programarà les sessions conjuntament amb el propi Ajuntament. Aquest estarà coordinat i desenvolupat per personal del Consorci del Lluçanès el qual prestarà el servei d’atenció directe als usuaris del servei. 
 
-CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C
 
 <!-- pàgina 8 -->
 
@@ -471,9 +461,7 @@ I.       Que el Consorci del Lluçanès ha desenvolupat el projecte Xarxa d’Es
 
 II.        Que el Consorci del Lluçanès, a través del Projecte d’Atenció a les Persones, ha iniciat el projecte Envelliment Actiu al Lluçanès el qual substitueix, en part, al projecte XED i el programa el Lluçanès cap als 100. III. Que l’objectiu del projecte Envelliment Actiu al Lluçanès i el Lluçanès cal als 100 és el d’atenció a persones grans a través de sessions de treball en aspectes físics, cognitius i formatius. 
 
-CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C
 
 <!-- pàgina 9 -->
 
@@ -540,9 +528,7 @@ Són obligacions de cadascun dels ajuntaments que signen el present conveni:
 
 - Aportar la quantitat econòmica que es determini en el present conveni en concepte de cost parcial d’aquest servei. 
 
-CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C
 
 <!-- pàgina 10 -->
 
@@ -613,7 +599,6 @@ Aquest conveni entrarà en vigor amb la seva signatura i la seva durada és 4 an
 
 <u>SETÈ.-</u> Aquest conveni té caràcter administratiu i les qüestions litigioses sorgides sobre la interpretació, modificació, resolució i efectes seran resoltes per la jurisdicció contenciosa administrativa, amb expressa submissió als Jutjats i Tribunals de la ciutat de Barcelona. CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C
 
 <!-- pàgina 11 -->
 
@@ -664,9 +649,7 @@ Primer.-  Proposar com a festes locals del municipi de Sant Agustí de Lluçanè
 
 Segon.- Comunicar-ho als Serveis Territorials de Barcelona del Departament d’Empresa i Treball de la Generalitat de Catalunya. 
 
-CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C
 
 <!-- pàgina 12 -->
 
@@ -719,9 +702,7 @@ Vist el què disposa l’article 235 del Decret legislatiu 2/2003, de 28 d’abr
 
 Es proposa al Ple l’adopció dels següents acords: 
 
-CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C
 
 <!-- pàgina 13 -->
 
@@ -774,7 +755,6 @@ Antecedents.-
 
 1.- El Consorci Català pel desenvolupament Local (CCDL), per encàrrec de l’Associació Catalana de Municipis (ACM), va aprovar en la sessió de la seva Comissió Executiva de CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C
 
 <!-- pàgina 14 -->
 
@@ -815,7 +795,6 @@ ENDESA ENERGIA, SAU: Lots 1, 2 i 3. NEXUS ENERGIA, SA: Lots 1, 2 i 3. GAS NATURA
 
 5.- El Ple de l'Ajuntament de Sant Agustí de Lluçanès, en sessió ordinària de 27 de febrer de 2020, es va adherir al contracte derivat (Exp. 2015.05 D02) de l’Acord marc CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C
 
 <!-- pàgina 15 -->
 
@@ -866,9 +845,7 @@ Per tot això, i d’acord amb els antecedents abans esmentats i els fonaments d
 
 Primer.- Disposar l’adhesió de l’Ajuntament de Sant Agustí de Lluçanès al contracte 2019.03-D1 de l’Acord marc de subministrament d’energia elèctrica amb destinació a les entitats locals de Catalunya (Exp. 2019.03), per una durada de dotze mesos, a partir de l'1 de juliol de 2021, període que es podrà prorrogar per tres períodes més de 12 mesos cadascun. 
 
-CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C
 
 <!-- pàgina 16 -->
 
@@ -928,9 +905,7 @@ Tercer.- Comprometre la totalitat del crèdit de cada una de les aplicacions pre
 
 Quart.- Notificar aquest acord a ENDESA ENERGIA, S.A.U., empresa adjudicatària de l’Acord marc de subministrament d’energia elèctrica, tot donant-li els efectes de publicitat que siguin preceptius. 
 
-CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C
 
 <!-- pàgina 17 -->
 
@@ -994,9 +969,7 @@ Primer.- Aprovar la depuració de saldos dels comptes no pressupostaris per a la
 |20300|CANON AIGUA|519|Creditor|0,00|0,00|
 
 
-CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C
 
 <!-- pàgina 18 -->
 
@@ -1047,9 +1020,7 @@ Segon.- Autoritzar a l’alcalde Josep Pujol Boladeras per a la signatura dels d
 
 Sotmesa a votació, la proposta és aprovada per unanimitat de la totalitat del nombre legal de membres de la corporació, els qual formen la majoria absoluta. 
 
-CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C
 
 <!-- pàgina 19 -->
 
@@ -1096,9 +1067,7 @@ Sotmesa a votació, la proposta és aprovada per unanimitat de la totalitat del 
 
 <mark>De conformitat amb el què disposa l’article 42 del reglament d’organització, funcionament i règim jurídic de les entitats locals, aprovat pel reial decret 2568/1986, de 28 de novembre, l’alcalde dona compte de la relació de resolucions d’alcaldia (de la 31/2021 a la 44/2021), que s’han adoptat des de la convocatòria de l’última sessió</mark> 
 
-CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C
 
 <!-- pàgina 20 -->
 
@@ -1145,6 +1114,4 @@ L’alcalde El secretari
 
 **Signat electrònicament per qui s’indica.** 
 
-CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2021_122_PLE 05-2021 ORDINARI 15-07-2021 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e <u>st.agusti@diba.cat</u> CIF:P0819400C

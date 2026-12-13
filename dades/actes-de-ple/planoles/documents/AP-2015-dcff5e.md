@@ -60,7 +60,6 @@ La senyora Mª Montserrat Viñas Fort com a part interessada a l’assumpte surt
 
 <!-- pàgina 2 -->
 
-Ple: 8/2015 29 de juliol de 2015 
 
 
 **Ajuntament de Planoles** 
@@ -91,7 +90,6 @@ Segon.- Rellevar-lo de l’obligació de prestar fiança i establir que la resta
 
 <!-- pàgina 3 -->
 
-Ple: 8/2015 29 de juliol de 2015 
 
 
 **Ajuntament de Planoles** 
@@ -128,7 +126,6 @@ Escala de l’Administració general:
 
 <!-- pàgina 4 -->
 
-Ple: 8/2015 29 de juliol de 2015 
 
 
 **Ajuntament de** 
@@ -147,7 +144,6 @@ Ple: 8/2015 29 de juliol de 2015
 
 <!-- pàgina 5 -->
 
-Ple: 8/2015 29 de juliol de 2015 
 
 
 **Ajuntament de** 
@@ -182,7 +178,6 @@ Vist el que disposa l’article 3 de dita llei:
 
 <!-- pàgina 6 -->
 
-Ple: 8/2015 29 de juliol de 2015 
 
 
 **Ajuntament de Planoles** 

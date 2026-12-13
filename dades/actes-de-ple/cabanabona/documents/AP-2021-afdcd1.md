@@ -91,7 +91,6 @@ L’acta de l’anterior sessió extraordinària i urgent núm. 1/2021 de data 1
 
 Se sotmet a votació l’esborrany de l’acta de la sessió de Ple anterior i s’aprova per unanimitat dels regidors assistents al Ple, TRES membres presents en la 
 
-Sessió ordinària – 05.02.2021 Pàgina 2 de 21
 
 <!-- pàgina 3 -->
 
@@ -122,7 +121,6 @@ Per tot l’anterior es proposa al Ple l’adopció dels següents ACORDS:
 
 **PRIMER.-** Aprovar inicialment el pressupost general per a l’exercici de 2021, el qual, resumit per capítols, és el següent: 
 
-Sessió ordinària – 05.02.2021 Pàgina 3 de 21
 
 <!-- pàgina 4 -->
 
@@ -155,7 +153,6 @@ Sessió ordinària – 05.02.2021 Pàgina 3 de 21
 
 Se sotmet la proposta a votació  i s’aprova per unanimitat dels regidors assistents al Ple, TRES membres presents en la sessió dels TRES que legalment formen la corporació. Els regidors manifesten llur conformitat amb l’acta i no formulen cap esmena. 
 
-Sessió ordinària – 05.02.2021 Pàgina 4 de 21
 
 <!-- pàgina 5 -->
 
@@ -178,7 +175,6 @@ Vist l’informe del tècnic municipal de data 1 de febrer de 2021, en el qual e
 
 **TERCER.-** Considerar, en el cas que no es presentin reclamacions ni al·legacions a 
 
-Sessió ordinària – 05.02.2021 Pàgina 5 de 21
 
 <!-- pàgina 6 -->
 
@@ -211,7 +207,6 @@ _Per part del tècnic director de l’obra, la Sr. Marc Espinet Caselles, en dat
 |**_TOTAL PRESSUPOST EXECUCIÓ PER CONTRACTA_**|**_12.279,36_**|
 
 
-Sessió ordinària – 05.02.2021 Pàgina 6 de 21
 
 <!-- pàgina 7 -->
 
@@ -242,7 +237,6 @@ Atès que per acord de Ple de data 10 de setembre de 2020 es va adjudicar la con
 
 Per part del tècnic director de l’obra, la Sr. Marc Espinet Caselles, en data 31 de desembre de 2020 s’ha emès la certificació núm. 2 de l’obra de millora del carrer d’accés al cementiri 
 
-Sessió ordinària – 05.02.2021 Pàgina 7 de 21
 
 <!-- pàgina 8 -->
 
@@ -275,7 +269,6 @@ Se sotmet la proposta a votació i s’aprova per unanimitat dels regidors assis
 
 Atès que per acord de Ple de data 10 de setembre de 2020 es va adjudicar la contractació de l’obra de millora del carrer d’accés al cementiri municipal i al l’església de Sant Joan Baptista de Cabanabona, al licitador Construccions i Paviments Marsol 2000, S.L., amb CIF: 
 
-Sessió ordinària – 05.02.2021 Pàgina 8 de 21
 
 <!-- pàgina 9 -->
 
@@ -308,7 +301,6 @@ Se sotmet la proposta a votació i s’aprova per unanimitat dels regidors assis
 
 Per ordre del senyor Alcalde, la Secretària dona compte al Ple de la corporació de la relació dels decrets dictats des de la darrera sessió plenària, que van des del núm. 58/2020 de data 
 
-Sessió ordinària – 05.02.2021 Pàgina 9 de 21
 
 <!-- pàgina 10 -->
 
@@ -342,7 +334,6 @@ Sessió ordinària – 05.02.2021 Pàgina 9 de 21
 
 Els regidors que assisteixen al Ple es donen per assabentats de la relació de decrets dictats que s’especifica, sense plantejar-hi cap observació. 
 
-Sessió ordinària – 05.02.2021 Pàgina 10 de 21
 
 <!-- pàgina 11 -->
 
@@ -369,7 +360,6 @@ El Ple de la corporació s’ha donat per assabentat de l’informe sobre les ob
 
 Des del programa de comptabilitat ABSIS, s’ha facilitat els llistats necessaris per a poder introduir les dades segons els formularis sol·licitats pel propi ministeri, en els quals cal introduir les següents dades del pressupost actualitzat i d’execució: 
 
-Sessió ordinària – 05.02.2021 Pàgina 11 de 21
 
 <!-- pàgina 12 -->
 
@@ -417,7 +407,6 @@ _“_
 
 **_PRIMER_** _. D'acord amb a l'article 29.1 del Reial decret 424/2017, de 28 d'abril, pel qual es regula el règim jurídic del control intern en les entitats del Sector Públic Local el control_ 
 
-Sessió ordinària – 05.02.2021 Pàgina 12 de 21
 
 <!-- pàgina 13 -->
 
@@ -436,7 +425,6 @@ _En virtut d'aquest període legal de pagament l'Administració tindrà l'obliga
 
 _Així mateix, i per la relació entre elles, haurà d'avaluar-se el compliment de la normativa sobre el període mitjà de pagament a proveïdors regulat en el Reial decret 635/2014, de 25 de juliol, pel qual es desenvolupa la metodologia del càlcul del període mitjà de pagament a proveïdors de les Administracions Públiques i les condicions i el procediment de recursos dels règims de finançament, previstos en la Llei Orgànica 2/2012, de 27 d'abril, d'Estabilitat Pressupostària i Sostenibilitat Financera._ 
 
-Sessió ordinària – 05.02.2021 Pàgina 13 de 21
 
 <!-- pàgina 14 -->
 
@@ -467,7 +455,6 @@ _En concret i en absència d'Instrucció o Programa de Treball aprovat per la IG
 
 **_QUART_** _. Quant a l'estructura, contingut i tramitació dels esmentats informes s'ajustarà a allò que s'ha fixat en les normes tècniques de control financer i auditoria dictades per la Intervenció General de l'Administració de l'Estat i referent a això, en concret, estarem al que es disposa en la Resolució de 30 de juliol de 2015, de la Intervenció General de_ 
 
-Sessió ordinària – 05.02.2021 Pàgina 14 de 21
 
 <!-- pàgina 15 -->
 
@@ -490,7 +477,6 @@ _També seran enviats als òrgans que preveu l'article 5.2 del Reial decret 424/
 
 ## **_1. INTRODUCCIÓ_** 
 
-Sessió ordinària – 05.02.2021 Pàgina 15 de 21
 
 <!-- pàgina 16 -->
 
@@ -538,7 +524,6 @@ _1. Partint de l'ANÀLISI respecte de les dades que obren al programa comptable 
 
 - _a. Comprovar, per trimestres, els pagaments realitzats dins i fora del període legal de pagament._ 
 
-Sessió ordinària – 05.02.2021 Pàgina 16 de 21
 
 <!-- pàgina 17 -->
 
@@ -568,7 +553,6 @@ _Tot això referent al període de gestió de l’exercici 2020._
 |_21 – Reparacions,_<br>_manteniment i_<br>_conservació_|_0,00_|_0,00_|_0,00_|
 
 
-Sessió ordinària – 05.02.2021 Pàgina 17 de 21
 
 <!-- pàgina 18 -->
 
@@ -594,7 +578,6 @@ _Fora del període legal de pagament no s’ha dut a terme cap pagament._
 |---|---|
 
 
-Sessió ordinària – 05.02.2021 Pàgina 18 de 21
 
 <!-- pàgina 19 -->
 
@@ -614,7 +597,6 @@ Sessió ordinària – 05.02.2021 Pàgina 18 de 21
 |_Altres pagaments_<br>_realitzats per operacions_<br>_comercials_|_0,00_|_0,00_|_0,00_|
 
 
-Sessió ordinària – 05.02.2021 Pàgina 19 de 21
 
 <!-- pàgina 20 -->
 
@@ -641,7 +623,6 @@ Els regidors que assisteixen al Ple es donen per assabentats de l’informe anua
 
 En virtut de l’establert en l’article 10 de l’Ordre HAP/2105/2012, d’1 d’octubre, per la qual es desenvolupen les obligacions de subministrament d’informació previstes en la Llei Orgànica 2/2012, de 27 d’abril, d’Estabilitat Pressupostària i Sostenibilitat Financera, en data 31 de gener de 2021 per part de la Intervenció municipal s’ha emès informe sobre el seguiment del Pla d’Ajust, corresponent al quart trimestre de l’exercici 2020, en el qual s’informa el següent: _“Que assolides les mesures d'estalvi en personal i altres despeses que figuraven en el pla d'ajust aprovat en el marc de l'RDL 4/2012 de 24 de febrer, i amortitzat per sobre de les previsions el préstec relacionat amb aquest pla d'ajust, es poden considerar_ 
 
-Sessió ordinària – 05.02.2021 Pàgina 20 de 21
 
 <!-- pàgina 21 -->
 
@@ -674,4 +655,3 @@ Vist i plau, L’Alcalde,
 
 Lluís Clotet Oliva 
 
-Sessió ordinària – 05.02.2021 Pàgina 21 de 21

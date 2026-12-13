@@ -68,7 +68,6 @@ Exercici Comptable: 2025
 
 <!-- pàgina 2 -->
 
-Pàgina: 2 Data: 27/03/2026 
 
 **AJUNTAMENT DE LA FIGUERA** 
 
@@ -91,7 +90,6 @@ Pàgina: 2 Data: 27/03/2026
 
 <!-- pàgina 3 -->
 
-Pàgina: 3 Data: 27/03/2026 
 
 **AJUNTAMENT DE LA FIGUERA** 
 

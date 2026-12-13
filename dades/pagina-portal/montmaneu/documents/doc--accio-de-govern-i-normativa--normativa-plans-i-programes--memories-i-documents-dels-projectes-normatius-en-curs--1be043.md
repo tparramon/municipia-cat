@@ -38,11 +38,9 @@ Juliol de 2023 **<mark>xxCÒPIA PÚBLICAxx</mark>**
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -71,11 +69,9 @@ ENS DESTINATARI:
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -127,11 +123,9 @@ Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -179,11 +173,9 @@ MONTMANEU Data: Juliol 2023 **DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL** Rev
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -226,7 +218,6 @@ A nivell autonòmic:
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
@@ -236,7 +227,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 7 de 94** 
 
@@ -251,11 +241,9 @@ Data: Juliol 2023 Revisió: 1
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -306,11 +294,9 @@ Data: Juliol 2023 Revisió: 1
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -348,7 +334,6 @@ El municipi disposa de:
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
@@ -358,7 +343,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 10 de 94** 
 
@@ -381,11 +365,9 @@ MONTMANEU Data: Juliol 2023 **DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL** Rev
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -435,11 +417,9 @@ Pel que respecta a la xarxa de camins municipal, a continuació es mostra el lli
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -481,11 +461,9 @@ Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -532,7 +510,6 @@ Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
@@ -542,7 +519,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 14 de 94** 
 
@@ -566,11 +542,9 @@ Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -588,11 +562,9 @@ MONTMANEU Data: Juliol 2023 **DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL** Rev
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -617,11 +589,9 @@ MONTMANEU Data: Juliol 2023 **DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL** Rev
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -667,7 +637,6 @@ El municipi de Montmaneu no disposa de xarxa de distribució de gas.
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
@@ -677,7 +646,6 @@ ALTRES DADES
 
 **NO REQUEREIX SIGNATURES** 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 18 de 94** 
 
@@ -702,11 +670,9 @@ Dades extretes del Servei Meteorològic de Catalunya per a l’interval 2007-201
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -745,11 +711,9 @@ Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 
 
 <!-- pàgina 20 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -790,11 +754,9 @@ En resum, s’ha de realitzar una explicació de les funcions i responsabilitats
 
 <!-- pàgina 21 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -855,11 +817,9 @@ El Consell Assessor es compon de:
 
 <!-- pàgina 22 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -922,11 +882,9 @@ Les seves funcions són:
 
 <!-- pàgina 23 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -971,7 +929,6 @@ Les seves funcions són:
 
 <!-- pàgina 24 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
@@ -981,7 +938,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 24 de 94** 
 
@@ -1009,11 +965,9 @@ Data: Juliol 2023 Revisió: 1
 
 <!-- pàgina 25 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1056,11 +1010,9 @@ OAC Ajuntament de Montmaneu<br>Lloc  (horari laboral)<br>Alcalde (24 h)<br>C/ de
 
 <!-- pàgina 26 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1106,11 +1058,9 @@ Data: Juliol 2023 Revisió: 1
 
 <!-- pàgina 27 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1149,7 +1099,6 @@ Finalment a finals d’any es proposa una reunió amb els membres de l’organig
 
 <!-- pàgina 28 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
@@ -1157,7 +1106,6 @@ ESTAT **NO REQUEREIX SIGNATURES**
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 28 de 94** 
 
@@ -1206,11 +1154,9 @@ Els exercicis a fer amb periodicitat mínima anual són:
 
 <!-- pàgina 29 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1274,11 +1220,9 @@ Informe realitzat pel personal tècnic de l’Ajuntament i validat pel responsab
 
 <!-- pàgina 30 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1349,11 +1293,9 @@ Informe realitzat pel personal tècnic de l’Ajuntament i validat pel responsab
 
 <!-- pàgina 31 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1386,11 +1328,9 @@ MONTMANEU Data: Juliol 2023 **DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL** Rev
 
 <!-- pàgina 32 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1461,11 +1401,9 @@ Data: Juliol 2023 Revisió: 1
 
 <!-- pàgina 33 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1525,11 +1463,9 @@ Data: Juliol 2023 Revisió: 1
 
 <!-- pàgina 35 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1556,7 +1492,6 @@ Data: Juliol 2023 Revisió: 1
 
 <!-- pàgina 36 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
@@ -1566,7 +1501,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 36 de 94** 
 
@@ -1590,11 +1524,9 @@ Data: Juliol 2023 Revisió: 1
 
 <!-- pàgina 37 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1644,11 +1576,9 @@ MONTMANEU Data: Juliol 2023 **DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL** Rev
 
 <!-- pàgina 39 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1703,11 +1633,9 @@ A l'annex 1 es detallen criteris concrets per riscos concrets.
 
 <!-- pàgina 40 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1742,11 +1670,9 @@ Data: Juliol 2023 Revisió: 1
 
 <!-- pàgina 41 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1767,11 +1693,9 @@ Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 
 
 <!-- pàgina 42 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1792,11 +1716,9 @@ Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 
 
 <!-- pàgina 43 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1828,11 +1750,9 @@ Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 
 
 <!-- pàgina 44 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1861,11 +1781,9 @@ Data: Juliol 2023 Revisió: 1
 
 <!-- pàgina 45 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1897,11 +1815,9 @@ MONTMANEU Data: Juliol 2023 **DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL** Rev
 
 <!-- pàgina 46 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1938,11 +1854,9 @@ Rutes d’avís predefinides davant risc d’ **incendis forestals** :
 
 <!-- pàgina 47 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1972,11 +1886,9 @@ El pla de protecció civil preveu la integració i coordinació amb altres plans
 
 <!-- pàgina 48 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2031,11 +1943,9 @@ Així doncs, és òptim per aquest punt explicar, per a cadascun dels riscos que
 
 <!-- pàgina 49 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2086,11 +1996,9 @@ Existeixen diferents tipus d’emergència que poden requerir d’una acció de 
 
 <!-- pàgina 50 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2127,11 +2035,9 @@ Un cop confinada, la població ha de seguir l’evolució a través dels mitjans
 
 <!-- pàgina 51 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2170,11 +2076,9 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 52 de 94** 
 
@@ -2189,11 +2093,9 @@ Data: Juliol 2023 Revisió: 1
 
 <!-- pàgina 53 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2227,11 +2129,9 @@ Data: Juliol 2023 Revisió: 1
 
 <!-- pàgina 54 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2278,11 +2178,9 @@ MONTMANEU Data: Juliol 2023 **DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL** Rev
 
 <!-- pàgina 55 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2315,11 +2213,9 @@ Data: Juliol 2023 Revisió: 1
 
 <!-- pàgina 56 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2361,11 +2257,9 @@ MONTMANEU Data: Juliol 2023 **DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL** Rev
 
 <!-- pàgina 57 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2419,11 +2313,9 @@ MONTMANEU Data: Juliol 2023 **DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL** Rev
 
 <!-- pàgina 59 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2502,7 +2394,6 @@ ESTAT **NO REQUEREIX SIGNATURES**
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 60 de 94** 
 
@@ -2518,7 +2409,6 @@ ESTAT **NO REQUEREIX SIGNATURES**
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 61 de 94** 
 
@@ -2546,7 +2436,6 @@ ESTAT **NO REQUEREIX SIGNATURES**
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 63 de 94** 
 
@@ -2562,7 +2451,6 @@ ALTRES DADES
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 64 de 94** 
 
-SIGNATURES 
 
 ESTAT **NO REQUEREIX SIGNATURES** 
 
@@ -2578,7 +2466,6 @@ ESTAT **NO REQUEREIX SIGNATURES**
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 65 de 94** 
 
@@ -2594,7 +2481,6 @@ ESTAT **NO REQUEREIX SIGNATURES**
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 66 de 94** 
 
@@ -2610,7 +2496,6 @@ ESTAT **NO REQUEREIX SIGNATURES**
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 67 de 94** 
 
@@ -2676,7 +2561,6 @@ Montmaneu de  Ajuntament<br>DUPROCIM DEL MUNICIPI  DE  MONTMANEU  TÍTOL DEL PRO
 
 <!-- pàgina 73 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
@@ -2686,7 +2570,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 73 de 94** 
 
@@ -2702,7 +2585,6 @@ ALTRES DADES
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 74 de 94** 
 
-SIGNATURES 
 
 ESTAT **NO REQUEREIX SIGNATURES** 
 
@@ -2718,7 +2600,6 @@ ALTRES DADES
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 75 de 94** 
 
-SIGNATURES 
 
 ESTAT **NO REQUEREIX SIGNATURES** 
 
@@ -2736,7 +2617,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 76 de 94** 
 
@@ -2766,7 +2646,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 78 de 94** 
 
@@ -2782,7 +2661,6 @@ ALTRES DADES
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 79 de 94** 
 
-SIGNATURES 
 
 ESTAT **NO REQUEREIX SIGNATURES** 
 
@@ -2792,11 +2670,9 @@ Montmaneu de  Ajuntament<br>DUPROCIM DEL MUNICIPI  DE  MONTMANEU  TÍTOL DEL PRO
 
 <!-- pàgina 80 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2817,11 +2693,9 @@ Data: Juliol 2023 Revisió: 1
 
 <!-- pàgina 81 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2847,11 +2721,9 @@ Data: Juliol 2023 Revisió: 1
 
 <!-- pàgina 82 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2872,11 +2744,9 @@ Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 
 
 <!-- pàgina 83 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2900,11 +2770,9 @@ MONTMANEU **DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL (DUPROCIM)**
 
 <!-- pàgina 84 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2926,11 +2794,9 @@ MONTMANEU **DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL (DUPROCIM)**
 
 <!-- pàgina 85 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2952,7 +2818,6 @@ Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 
 
 <!-- pàgina 86 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
@@ -2962,7 +2827,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 86 de 94** 
 
@@ -2979,7 +2843,6 @@ MONTMANEU Data: Juliol 2023 **DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL** Rev
 
 <!-- pàgina 87 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
@@ -2989,7 +2852,6 @@ ALTRES DADES
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 87 de 94** 
 
-SIGNATURES 
 
 **NO REQUEREIX SIGNATURES** 
 
@@ -3001,7 +2863,6 @@ MONTMANEU<br>Data: Juliol 2023<br>DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL<b
 
 <!-- pàgina 88 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
@@ -3011,7 +2872,6 @@ ALTRES DADES
 
 **NO REQUEREIX SIGNATURES** 
 
-SIGNATURES 
 
 Codi per a validació: **UHD8V-I7PD6-KHK8C** Data d'emissió: **28 de Febrer de 2024 a les 10:52:47 Pàgina 88 de 94** 
 
@@ -3060,11 +2920,9 @@ MONTMANEU Data: Juliol 2023 **DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL** Rev
 
 <!-- pàgina 89 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3128,11 +2986,9 @@ Es pot consultar tota la informació actualitzada sobre què cal fer en cas d’
 
 <!-- pàgina 90 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3180,11 +3036,9 @@ MONTMANEU Data: Juliol 2023 **DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL** Rev
 
 <!-- pàgina 91 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3217,11 +3071,9 @@ Data: Juliol 2023 Revisió: 1
 
 <!-- pàgina 92 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3284,11 +3136,9 @@ Data: Juliol 2023 Revisió: 1
 
 <!-- pàgina 93 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3316,11 +3166,9 @@ Al municipi de Montmaneu s’han elaborat els següents protocols d’actuació 
 
 <!-- pàgina 94 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_Document Únic de Protecció Civil de Montmaneu (Pública)_signat_28072023** 
 
-SIGNATURES 
 
 ESTAT 
 

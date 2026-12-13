@@ -84,8 +84,6 @@ El secretari-interventor dona comptes de la liquidació del pressupost 2021, apr
 #### **2.3.1. Pressupost de despeses:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 3 -->
@@ -108,8 +106,6 @@ L’estalvi net es detalla a l’ANNEX 6
 #### **3.6. Romanents de crèdit:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 4 -->
@@ -147,11 +143,9 @@ OPCIÓ 1_Situació de suspensió de regles fiscals (liquidació 2020 i 2021) Aqu
 7. L’article 53 del Text refós de la Llei reguladora de les hisendes locals disposa que en el cas que es liquidi el pressupost en una situació d’estalvi net negatiu o de romanent de tresoreria 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 5 -->
@@ -203,8 +197,6 @@ Jordi Maria Olivé Àvila, Secretari-Interventor
 2. L’alcaldia ha resolt iniciar l’expedient d’aprovació de la liquidació així com encarregar a la intervenció municipal l’elaboració dels documents necessaris per a formar i l’emissió dels informes corresponents. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 6 -->
@@ -260,8 +252,6 @@ El PMP anual és de 23,26 dies .
 1. L’article 3.1 de la Llei orgànica 2/2012, de 27 d’abril, d’Estabilitat pressupostària i sostenibilitat financera (LOEPSF, en endavant) disposa que l’elaboració, aprovació i execució dels pressupostos i altres actuacions que afectin a les despeses o ingressos dels subjectes 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 7 -->
@@ -291,8 +281,6 @@ compresos en l’àmbit d’aplicació d’aquesta Llei es realitzarà en un mar
 La falta de justificació de la desviació, o quan així se li hagi requerit la falta d'inclusió de noves mesures en el pla economicofinancer o en el pla de reequilibri d'acord amb l'article 24.3 de la Llei Orgànica 2/2012, de 27 d'abril. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 8 -->
@@ -344,11 +332,9 @@ Per tant,
 **4.** DONAR COMPTE DE L'ADHESIÓ A L'ÀMBIT TERRITORIAL LEADER, APROVADA PER DECRET D'ALCALDIA NÚM. 43 DE DATA 25/05/2022 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 9 -->
@@ -380,8 +366,6 @@ Analitzat i debatut per la totalitat dels senyors assistents s'acorda aprovar aq
 ### **El secretari-interventor exposa el punt de l'ordre del dia.** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 10 -->
@@ -403,8 +387,6 @@ Es reconeixen mútuament la capacitat legal per formalitzar aquest conveni. **MA
 3. Que l’article 32.1 del Decret 320/2011, de 19 d’abril, de reestructuració del Departament d’Interior estableix que la Direcció General de Protecció Civil (en endavant, DGPC) exerceix, entre d’altres, la funció de desenvolupar el sistema de Protecció Civil a Catalunya, els recursos i estructures associades i els dispositius necessaris per 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 11 -->
@@ -426,8 +408,6 @@ coordinar-los, i també la d’organitzar, coordinar i supervisar el Centre de C
 10.  La xarxa Rescat és propietat de la Generalitat de Catalunya i la seva gestió tècnica ha estat encomanada pel Departament d’Interior al Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) mitjançant conveni de data 21 de desembre de 2012, que formalitza l’encàrrec de gestió i la cessió d’ús onerosa dels actius de la Xarxa de Radiocomunicacions d’Emergències i Seguretat de Catalunya. En data 28 de juliol de 2014, el CTTI i el Departament d’Interior van 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 12 -->
@@ -455,8 +435,6 @@ L’objecte d’aquest conveni és regular les condicions generals d’adhesió 
 El Departament s’obliga a: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 13 -->
@@ -490,8 +468,6 @@ L’Ajuntament s’obliga a:
 - Assumir el compromís que tots els equips i accessoris cedits de la xarxa Rescat només seran mantinguts pel COR, el qual gestionarà directament amb les empreses subministradores la reparació dels equips avariats i s’encarregarà de totes les gestions per resoldre les incidències que afectin els equips terminals (excepte material fungible). Per tal de facilitar aquesta gestió i poder oferir un servei àgil i eficient amb uns temps de resposta adequats, el COR, quan rebi un equip avariat de l’Ajuntament, en facilitarà provisionalment un altre d’operatiu de la mateixa marca i model amb la mateixa configuració, la mateixa programació i la mateixa identitat. Una vegada s’hagi reparat el terminal de l’Ajuntament, el COR el retornarà a l’Ajuntament i recollirà el terminal provisional. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 14 -->
@@ -525,8 +501,6 @@ Amb la signatura d’aquest conveni, l’Ajuntament es compromet a adquirir els 
 L’Ajuntament podrà adquirir l’equipament segons el procediment de contractació que estableixi, garantint la compatibilitat dels equips amb els estàndards de la tecnologia Tetra i les especificacions de la xarxa Rescat. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 15 -->
@@ -556,8 +530,6 @@ Aquest clàusula no expirarà amb la resolució d’aquest conveni, i les parts 
 ## **10. Condicions tècniques** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 16 -->
@@ -597,8 +569,6 @@ Les parts sotmetran a la consideració del Consell Rector de la Xarxa Rescat els
 I, com a prova de conformitat amb tot el que s’exposa i s’acorda, les parts signen aquest conveni. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 17 -->
@@ -624,8 +594,6 @@ Malgrat l’anterior, i tot i que ja s’ha pogut posar en servei una locomotora
 Atès que el Pla estratègic d’actuacions prioritàries i d’enquadrament del Museu del Ferrocarril de Móra la Nova en el Museu de la Ciència i la Tècnica de Catalunya, elaborat el 2016 per la Universitat Rovira i Virgili - URV, destaca que el sistema format pel Museu del Ferrocarril i el tren turístic _Lo Caspolino_ , que rep en tot l’estudi un tractament propi en tant 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 18 -->
@@ -657,8 +625,6 @@ Analitzat i debatut per la totalitat dels senyors assistents s'acorda aprovar aq
 L'Alcalde exposa el punt de l'ordre del dia. **MOCIÓ EN DEFENSA DELS JUTJATS DE PAU** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 19 -->
@@ -680,8 +646,6 @@ Unes 2.000 persones es van acostar als voltants del perímetre fronterer per la 
 Durant el salt, la policia espanyola i marroquina va atacar les persones que intentaven saltar fins a provocar la mort de, de moment, 37 persones negreafricanes (que van morir al costat marroquí). La brutalitat policial amb què els van rebre també va deixar 76 ferits, 13 d’ells en 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 20 -->
@@ -707,8 +671,6 @@ La Unió Europea és una altra expressió d'aquesta dinàmica hipòcrita que mir
 6.  Instar a les institucions europees i al govern de l’Estat, en particular, a garantir el dret a migrar amb total respecte als drets humans, socials, civils i polítics, per a totes les persones. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 21 -->
@@ -721,8 +683,6 @@ El secretari-interventor exposa el punt de l'ordre del dia.
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```
 
 <!-- pàgina 22 -->
@@ -732,6 +692,4 @@ Secretari Interventor Alcalde President
 Jordi M. Olivé Àvila Manel Sales Martori 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jordi Maria Olive Avila - DNI ** (SIG) el dia 11/11/2022 a les 12:19:53 i ** MANEL SALES (R: P4307100J) el dia 11/11/2022 a les 12:23:05
 ```

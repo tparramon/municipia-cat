@@ -67,7 +67,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 Desenvolupament de la sessió:
 
@@ -124,7 +123,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 Es
 
-Ajuntament de Baix Pallars
 
 En ús de les seves atribucions es reconeixen plena capacitat jurídica per a aquest acte i,
 EXPOSEN
@@ -179,7 +177,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Les lletres d'aquesta equació corresponen als seguents conceptes: (Q) és la quantitat a pagar per
 l'Ajuntament signant d'aquest conveni al Consell Comarcal del Pallars Sobirà, (D) és la diferència
@@ -235,7 +232,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 Quart.- Comunicar la present resolució al Consell Comarcal del Pallars Sobirà.
 
@@ -296,7 +292,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ds
 
-Ajuntament de Baix Pallars
 
 - —Tipus de bestiar: bestiar boví.
 - —Superfície afectada per l'aprofitament: 155,5723 ha.
@@ -351,7 +346,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 HS
 
-Ajuntament de Baix Pallars
 
 Podran presentar ofertes, per si mateixes o per mitjà de representants, les persones
 naturals o jurídiques, espanyoles o estrangeres, que tinguin plena capacitat d'obrar, i
@@ -406,7 +400,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 L'Ajuntament de Baix Pallars té allotjada la seva plataforma de contractació al Perfil del
 Contractant, però encara no ha posat en marxa el servei "elicita" de la Plataforma de
@@ -461,7 +454,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 Cada licitador no podrà presentar més d'una proposició sense perjudici de l'establert en
 els articles 142 i 143 de la Llei de Contractes del Sector Públic, 9/2017, de 8 de
@@ -516,7 +508,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-Ajuntament de Baix Pallars
 
 com prohibitives per a contractar amb l'Administració pública que s'assenyalen en
 l'article 71 de la LCSP 9/2017, de 8 de novembre.
@@ -572,7 +563,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-Ajuntament de Baix Pallars
 
 designin per l'òrgan de contractació entre el personal funcionari de carrera o personal
 laboral al servei de la Corporació, o membres electes d'aquesta, sense que el seu
@@ -631,7 +621,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 12 -->
 
-Ajuntament de Baix Pallars
 
 - Documentació justificativa de trobar-se al corrent en el compliment de les seves
 obligacions tributàries i amb la Seguretat Social.
@@ -691,7 +680,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 Es j
 
-Ajuntament de Baix Pallars
 
 12.1 Decisió de no adjudicar o celebrar el contracte i desistiment del
 procediment,
@@ -747,7 +735,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 14 -->
 
-Ajuntament de Baix Pallars
 
 Clàusula Quinzena.- Drets i Obligacions de l'adjudicatari i facultats de la
 Corporació.
@@ -803,7 +790,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 15 -->
 
-Ajuntament de Baix Pallars
 
 - Inspeccionar en qualsevol moment els béns objecte de concessió. Fiscalitzar la gestió
 del concessionari, si s'escau.
@@ -858,7 +844,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 16 -->
 
-Ajuntament de Baix Pallars
 
 211 f) de la LCSP les establertes com a obligacions essencials per l'òrgan de
 contractació.
@@ -915,7 +900,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ES
 
-Ajuntament de Baix Pallars
 
 persones físiques pel que fa al tractament de dades personals i a la lliure circulació
 d'aquestes dades (Reglament general de protecció de dades).
@@ -974,7 +958,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 Es
 
-Ajuntament de Baix Pallars
 
 PRIMER. Que es disposa a participar en la licitació de l'aprofitament ramader de les
 pastures del Comunal de Sant Quiri.
@@ -1031,7 +1014,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 19 -->
 
-Ajuntament de Baix Pallars
 
 Contractant, faig constar que conec el Plec que serveix de base al contracte i ho accepto
 íntegrament, prenent part de la licitació i oferint per l'adjudicació la quantitat de

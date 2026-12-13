@@ -273,7 +273,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 1
 
 <!-- pàgina 11 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 2 
 
 ||**FICHA. IN**|**MUEBLES**|**Có**|**digo Bien**|**1**||
 |---|---|---|---|---|---|---|
@@ -300,7 +299,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 2
 
 <!-- pàgina 12 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 3 
 
 ||**FICHA. INMUEBLES**|**Código Bien**||**2**|
 |---|---|---|---|---|
@@ -330,7 +328,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 3
 
 <!-- pàgina 13 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 4 
 
 ||**FIC**|**HA. INMU**|**EBLES**|**Código Bien**|**2**|
 |---|---|---|---|---|---|
@@ -360,7 +357,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 4
 
 <!-- pàgina 14 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 5 
 
 ||**FICHA. I**|**NMUEBLES**|**Código Bien**<br>**3**|
 |---|---|---|---|
@@ -395,7 +391,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 5
 
 <!-- pàgina 15 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 6 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**3**||
 |---|---|---|---|---|---|
@@ -412,7 +407,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 6
 
 <!-- pàgina 16 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 7 
 
 ||**FICHA. INMUEBLES**<br>**Código Bien**||**4**|
 |---|---|---|---|
@@ -447,7 +441,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 7
 
 <!-- pàgina 17 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 8 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**4**||
 |---|---|---|---|---|---|
@@ -470,7 +463,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 8
 
 <!-- pàgina 18 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 9 
 
 ||**FICHA. INMUEBLES**<br>**Código Bien**|**5**|
 |---|---|---|
@@ -504,7 +496,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 9
 
 <!-- pàgina 19 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 10 
 
 ||**FICHA. IN**|**MUEBLES**<br>**Có**|**digo Bien**|**5**|
 |---|---|---|---|---|
@@ -532,7 +523,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 10
 
 <!-- pàgina 20 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 11 
 
 ||**FICHA. INMUEBLES**<br>**Código**|**Bien**|**6**|
 |---|---|---|---|
@@ -565,7 +555,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 11
 
 <!-- pàgina 21 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 12 
 
 ||**FICHA. IN**|**MUEBLES**|**Có**|**digo Bien**<br>**6**|
 |---|---|---|---|---|
@@ -590,7 +579,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 12
 
 <!-- pàgina 22 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 13 
 
 ||**FICHA. I**|**NMUEBLES**|**Código Bien**|**7**|
 |---|---|---|---|---|
@@ -624,7 +612,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 13
 
 <!-- pàgina 23 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 14 
 
 ||**FICHA. I**|**NMUEBLES**|**Código Bien**<br>**7**|
 |---|---|---|---|
@@ -643,7 +630,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 14
 
 <!-- pàgina 24 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 15 
 
 ||**FICHA. INMUEBLES**|**Código Bien**|**8**|
 |---|---|---|---|
@@ -676,7 +662,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 15
 
 <!-- pàgina 25 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 16 
 
 ||**FICHA. I**|**NMUEBLES**|**Código Bien**<br>**8**||
 |---|---|---|---|---|
@@ -697,7 +682,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 16
 
 <!-- pàgina 26 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 17 
 
 ||**FICHA. INMUEBLES**|**Código Bien**|**9**|
 |---|---|---|---|
@@ -732,7 +716,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 17
 
 <!-- pàgina 27 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 18 
 
 ||**FICHA. I**|**NMUEBLES**|**Código Bien**<br>**9**||
 |---|---|---|---|---|
@@ -751,7 +734,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 18
 
 <!-- pàgina 28 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 19 
 
 ||**FICHA. INMUEBLES**<br>**Código**|**Bien**<br>|**10**|
 |---|---|---|---|
@@ -784,7 +766,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 19
 
 <!-- pàgina 29 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 20 
 
 ||**FICHA. IN**|**MUEBLES**<br>**C**|**ódigo Bien**|**10**||
 |---|---|---|---|---|---|
@@ -806,7 +787,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 20
 
 <!-- pàgina 30 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 21 
 
 ||**FICHA. INMUEBLES**|**Código Bien**||**11**|
 |---|---|---|---|---|
@@ -839,7 +819,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 21
 
 <!-- pàgina 31 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 22 
 
 ||**FICHA. IN**|**MUEBLES**|**Có**|**digo Bien**|**11**|
 |---|---|---|---|---|---|
@@ -864,7 +843,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 22
 
 <!-- pàgina 32 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 23 
 
 ||**FICHA. INMUEBLES**<br>**Código Bien**||**12**|
 |---|---|---|---|
@@ -898,7 +876,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 23
 
 <!-- pàgina 33 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 24 
 
 ||**FICHA. IN**|**MUEBLES**|**C**|**ódigo Bien**|**12**||
 |---|---|---|---|---|---|---|
@@ -920,7 +897,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 24
 
 <!-- pàgina 34 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 25 
 
 ||**FICHA. IN**|**MUEBLES**||**Código**|**Bien**<br>|**13**|
 |---|---|---|---|---|---|---|
@@ -955,7 +931,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 25
 
 <!-- pàgina 35 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 26 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**13**|
 |---|---|---|---|---|
@@ -974,7 +949,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 26
 
 <!-- pàgina 36 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 27 
 
 ||**FICHA. INMUEBLES**|**Código**|**Bien**<br>|**14**|
 |---|---|---|---|---|
@@ -1008,7 +982,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 27
 
 <!-- pàgina 37 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 28 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**14**||
 |---|---|---|---|---|---|
@@ -1028,7 +1001,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 28
 
 <!-- pàgina 38 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 29 
 
 ||**FICHA. IN**|**MUEBLES**|**Código**|**Bien**<br>|**15**|
 |---|---|---|---|---|---|
@@ -1063,7 +1035,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 29
 
 <!-- pàgina 39 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 30 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**15**|
 |---|---|---|---|---|
@@ -1082,7 +1053,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 30
 
 <!-- pàgina 40 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 31 
 
 ||**FICHA. INMUEBLES**<br>**Código Bien**||**17**|
 |---|---|---|---|
@@ -1116,7 +1086,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 31
 
 <!-- pàgina 41 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 32 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**17**|
 |---|---|---|---|---|
@@ -1139,7 +1108,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 32
 
 <!-- pàgina 42 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 33 
 
 ||**FICHA. INMUEBLES**<br>**Código Bien**||**18**|
 |---|---|---|---|
@@ -1175,7 +1143,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 33
 
 <!-- pàgina 43 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 34 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**18**||
 |---|---|---|---|---|---|
@@ -1198,7 +1165,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 34
 
 <!-- pàgina 44 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 35 
 
 ||**FICHA. INMUEBLES**<br>**Código Bien**<br>**19**|
 |---|---|
@@ -1235,7 +1201,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 35
 
 <!-- pàgina 45 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 36 
 
 |**FICHA. IN**|**MUEBLES**|**Código Bien**|**19**|
 |---|---|---|---|
@@ -1251,7 +1216,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 36
 
 <!-- pàgina 46 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 37 
 
 ||**FICHA. IN**|**MUEBLES**|**Código**|**Bien**<br>|**20**|
 |---|---|---|---|---|---|
@@ -1285,7 +1249,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 37
 
 <!-- pàgina 47 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 38 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**20**||
 |---|---|---|---|---|---|
@@ -1304,7 +1267,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 38
 
 <!-- pàgina 48 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 39 
 
 ||**FICHA. INMUEBLES**|**Código Bien**|**131**|
 |---|---|---|---|
@@ -1337,7 +1299,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 39
 
 <!-- pàgina 49 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 40 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**<br>|**131**||
 |---|---|---|---|---|---|
@@ -1354,7 +1315,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 40
 
 <!-- pàgina 50 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 41 
 
 ||**FICHA. INMUEBLES**|**Código**|**Bien**<br>|**133**|
 |---|---|---|---|---|
@@ -1389,7 +1349,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 41
 
 <!-- pàgina 51 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 42 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**133**|
 |---|---|---|---|---|
@@ -1408,7 +1367,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 42
 
 <!-- pàgina 52 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 43 
 
 ||**FICHA. INMUEBLES**<br>**Código**|**Bien**<br>|**134**|
 |---|---|---|---|
@@ -1442,7 +1400,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 43
 
 <!-- pàgina 53 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 44 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**134**||
 |---|---|---|---|---|---|
@@ -1463,7 +1420,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 44
 
 <!-- pàgina 54 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 45 
 
 ||**FICHA. INMUEBLES**|**Código**|**Bien**<br>|**135**|
 |---|---|---|---|---|
@@ -1496,7 +1452,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 45
 
 <!-- pàgina 55 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 46 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**|**135**|
 |---|---|---|---|---|
@@ -1515,7 +1470,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 46
 
 <!-- pàgina 56 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 47 
 
 ||**FICHA. INMUEBLES**|**Código**|**Bien**<br>|**16**|
 |---|---|---|---|---|
@@ -1549,7 +1503,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 47
 
 <!-- pàgina 57 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 48 
 
 ||**FICHA. IN**|**MUEBLES**|**Código Bien**<br>**16**||
 |---|---|---|---|---|
@@ -1570,7 +1523,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 48
 
 <!-- pàgina 58 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 49 
 
 ||**FICHA.**|**INMUEBLES**||**Código Bien**||**174**|
 |---|---|---|---|---|---|---|
@@ -1602,7 +1554,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 49
 
 <!-- pàgina 59 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 50 
 
 ||**FIC**|**HA. INMUEBLES**|**Código Bien**|**174**|
 |---|---|---|---|---|
@@ -1634,7 +1585,6 @@ CESSIÓ GRATUÏTA DE LA SRA. ANNA TURRÓ NOLLA
 
 <!-- pàgina 60 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 51 
 
 ||**FICHA. INMUEBLES**<br>**Código Bien**||**175**|
 |---|---|---|---|
@@ -1668,7 +1618,6 @@ Fecha Obtención 07/06/2021 7:36 Pág. 51
 
 <!-- pàgina 61 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 52 
 
 ||**FICHA. I**|**NMUEBLES**|**Código Bien**|**175**|
 |---|---|---|---|---|
@@ -1694,13 +1643,11 @@ CESSIÓ GRATUÏTA DE LA SRA. ANNA TURRÓ NOLLA. PART DE AL FINCA, EN CONCRET LA 
 
 <!-- pàgina 62 -->
 
-Fecha Obtención 07/06/2021 7:36 Pág. 53 
 
 **FICHA. INMUEBLES Código Bien 175**
 
 <!-- pàgina 63 -->
 
-Fecha Obtención 07/06/2021 7:38 Pág. 1 
 
 
 |**FITXA DE DRETS PERSONALS**||**Código Bien**<br>**1**|**39**|
@@ -1730,7 +1677,6 @@ Fecha Obtención 07/06/2021 7:38 Pág. 1
 
 <!-- pàgina 64 -->
 
-Fecha Obtención 07/06/2021 7:38 Pág. 2 
 
 ||**FITXA DE DRETS PERSONALS**||**Código Bien**|**1**|**58**|
 |---|---|---|---|---|---|
@@ -1757,7 +1703,6 @@ Fecha Obtención 07/06/2021 7:38 Pág. 2
 
 <!-- pàgina 65 -->
 
-Fecha Obtención 07/06/2021 7:35 Pág. 1 
 
 
 |||<br>**DRET A FAVOR**|**Código Bien**<br>**2**|**1**|
@@ -1789,7 +1734,6 @@ Fecha Obtención 07/06/2021 7:35 Pág. 1
 
 <!-- pàgina 66 -->
 
-Fecha Obtención 07/06/2021 7:35 Pág. 2 
 
 
 ||**DRET A FAVOR**|**Código Bien**|**21**|
@@ -1801,7 +1745,6 @@ Fecha Obtención 07/06/2021 7:35 Pág. 2
 
 <!-- pàgina 67 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 1 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**||**36**|
@@ -1833,7 +1776,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 1
 
 <!-- pàgina 68 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 2 
 
 
 ##### **FITXA. VIES PÚBLIQUES Código Bien 36** 
@@ -1870,7 +1812,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 2
 
 <!-- pàgina 69 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 3 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**||**37**|
@@ -1902,7 +1843,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 3
 
 <!-- pàgina 70 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 4 
 
 
 ##### **FITXA. VIES PÚBLIQUES Código Bien 37** 
@@ -1934,7 +1874,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 4
 
 <!-- pàgina 71 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 5 
 
 
 <!-- Start of picture text -->
@@ -1969,7 +1908,6 @@ Fecha Obtención Pág.
 
 <!-- pàgina 73 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 7 
 
 
 ||**FITXA. VIES PÚBLIQUES**|**Código B**|**ien**<br>|**39**|
@@ -2001,7 +1939,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 7
 
 <!-- pàgina 74 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 8 
 
 
 ##### **FITXA. VIES PÚBLIQUES Código Bien 39** 
@@ -2038,7 +1975,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 8
 
 <!-- pàgina 75 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 9 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código B**|**ien**<br>|**40**|
@@ -2070,7 +2006,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 9
 
 <!-- pàgina 76 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 10 
 
 
 **FITXA. VIES PÚBLIQUES Código Bien 40 INFORMACIÓN ECONÓMICA Datos Contables: Import:** 0 **Bruto Contable:** 0 **F. I.Am. Mejoras:** 0 **Base** 0 **Año** 15 **%** 6,67 **F. Amortización** 0 **F. Provisión** 0 0 **Neto Contable** 0 **Dot. Amortiz.** 
@@ -2097,7 +2032,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 10
 
 <!-- pàgina 77 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 11 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código B**|**ien**|**41**|
@@ -2129,7 +2063,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 11
 
 <!-- pàgina 78 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 12 
 
 
 ##### **FITXA. VIES PÚBLIQUES Código Bien 41** 
@@ -2162,7 +2095,6 @@ TREBALLS ARRANJAMENT CAMÍ DE PERALADA (DINS NUCLI DE MARZÀ)
 
 <!-- pàgina 79 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 13 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código**|**Bien**<br>|**42**|
@@ -2193,7 +2125,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 13
 
 <!-- pàgina 80 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 14 
 
 
 ##### **FITXA. VIES PÚBLIQUES Código Bien 42** 
@@ -2215,7 +2146,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 14
 
 <!-- pàgina 81 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 15 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código B**|**ien**<br>|**43**|
@@ -2247,7 +2177,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 15
 
 <!-- pàgina 82 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 16 
 
 
 **FITXA. VIES PÚBLIQUES Código Bien 43 INFORMACIÓN ECONÓMICA Datos Contables: Import:** 0 **Bruto Contable:** 0 **F. I.Am. Mejoras:** 0 **Base** 0 **Año** 15 **%** 6,67 **F. Amortización** 0 **F. Provisión** 0 0 **Neto Contable** 0 **Dot. Amortiz.** 
@@ -2274,7 +2203,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 16
 
 <!-- pàgina 83 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 17 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código B**|**ien**<br>|**44**|
@@ -2306,7 +2234,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 17
 
 <!-- pàgina 84 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 18 
 
 
 ##### **FITXA. VIES PÚBLIQUES Código Bien 44** 
@@ -2333,7 +2260,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 18
 
 <!-- pàgina 85 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 19 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código**|**Bien**<br>|**45**|
@@ -2365,7 +2291,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 19
 
 <!-- pàgina 86 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 20 
 
 
 ##### **FITXA. VIES PÚBLIQUES Código Bien 45** 
@@ -2392,7 +2317,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 20
 
 <!-- pàgina 87 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 21 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código**|**Bien**<br>|**46**|
@@ -2423,7 +2347,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 21
 
 <!-- pàgina 88 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 22 
 
 
 ##### **FITXA. VIES PÚBLIQUES Código Bien 46** 
@@ -2450,7 +2373,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 22
 
 <!-- pàgina 89 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 23 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código B**|**ien**<br>|**47**|
@@ -2482,7 +2404,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 23
 
 <!-- pàgina 90 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 24 
 
 
 **FITXA. VIES PÚBLIQUES Código Bien 47** 
@@ -2505,7 +2426,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 24
 
 <!-- pàgina 91 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 25 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código**|**Bien**<br>|**48**|
@@ -2537,7 +2457,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 25
 
 <!-- pàgina 92 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 26 
 
 
 ##### **FITXA. VIES PÚBLIQUES Código Bien 48** 
@@ -2574,7 +2493,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 26
 
 <!-- pàgina 93 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 27 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código B**|**ien**<br>|**49**|
@@ -2606,7 +2524,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 27
 
 <!-- pàgina 94 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 28 
 
 
 ##### **FITXA. VIES PÚBLIQUES Código Bien 49** 
@@ -2645,7 +2562,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 28
 
 <!-- pàgina 95 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 29 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código B**|**ien**|**51**|
@@ -2676,7 +2592,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 29
 
 <!-- pàgina 96 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 30 
 
 
 ##### **FITXA. VIES PÚBLIQUES Código Bien 51** 
@@ -2707,7 +2622,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 30
 
 <!-- pàgina 97 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 31 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código**|**Bien**<br>**52**|
@@ -2738,7 +2652,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 31
 
 <!-- pàgina 98 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 32 
 
 
 **FITXA. VIES PÚBLIQUES Código Bien 52** 
@@ -2769,7 +2682,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 32
 
 <!-- pàgina 99 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 33 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código**|**Bien**<br>|**53**|
@@ -2800,7 +2712,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 33
 
 <!-- pàgina 100 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 34 
 
 
 ##### **FITXA. VIES PÚBLIQUES Código Bien 53** 
@@ -2829,7 +2740,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 34
 
 <!-- pàgina 101 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 35 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código**|**Bien**<br>|**54**|
@@ -2861,7 +2771,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 35
 
 <!-- pàgina 102 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 36 
 
 
 ##### **FITXA. VIES PÚBLIQUES Código Bien** 
@@ -2894,7 +2803,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 36
 
 <!-- pàgina 103 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 37 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código**|**Bien**<br>|**55**|
@@ -2926,7 +2834,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 37
 
 <!-- pàgina 104 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 38 
 
 
 ##### **FITXA. VIES PÚBLIQUES Código Bien 55** 
@@ -2955,7 +2862,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 38
 
 <!-- pàgina 105 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 39 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código**|**Bien**|**56**|
@@ -2986,7 +2892,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 39
 
 <!-- pàgina 106 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 40 
 
 
 **FITXA. VIES PÚBLIQUES Código Bien 56** 
@@ -3021,7 +2926,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 40
 
 <!-- pàgina 107 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 41 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código**|**Bien**|**57**|
@@ -3052,7 +2956,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 41
 
 <!-- pàgina 108 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 42 
 
 ##### **FITXA. VIES PÚBLIQUES Código Bien 57** 
 
@@ -3081,7 +2984,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 42
 
 <!-- pàgina 109 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 43 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**||**58**|
@@ -3113,7 +3015,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 43
 
 <!-- pàgina 110 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 44 
 
 
 **FITXA. VIES PÚBLIQUES Código Bien 58** 
@@ -3144,7 +3045,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 44
 
 <!-- pàgina 111 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 45 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código B**|**ien**<br>|**59**|
@@ -3175,7 +3075,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 45
 
 <!-- pàgina 112 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 46 
 
 
 **FITXA. VIES PÚBLIQUES Código Bien 59** 
@@ -3194,7 +3093,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 46
 
 <!-- pàgina 113 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 47 
 
 
 |**Código B**<br>**FITXA. VIES PÚBLIQUES**|**ien**<br>|**60**|
@@ -3225,7 +3123,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 47
 
 <!-- pàgina 114 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 48 
 
 
 **FITXA. VIES PÚBLIQUES Código Bien 60** 
@@ -3248,7 +3145,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 48
 
 <!-- pàgina 115 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 49 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código**|**Bien**<br>|**123**|
@@ -3279,7 +3175,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 49
 
 <!-- pàgina 116 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 50 
 
 
 ##### **FITXA. VIES PÚBLIQUES Código Bien 123** 
@@ -3298,7 +3193,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 50
 
 <!-- pàgina 117 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 51 
 
 
 |**FITXA. VIES**|**PÚBLIQUES**||**Código Bien**||**124**|
@@ -3356,7 +3250,6 @@ Fecha Obtención Pág.
 
 <!-- pàgina 119 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 53 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código B**|**ien**<br>|**125**|
@@ -3388,7 +3281,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 53
 
 <!-- pàgina 120 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 54 
 
 
 ##### **FITXA. VIES PÚBLIQUES Código Bien 125** 
@@ -3407,7 +3299,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 54
 
 <!-- pàgina 121 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 55 
 
 
 |**FITXA. VIES P**|**ÚBLIQUES**||**Código Bien**|**1**|**26**||
@@ -3468,7 +3359,6 @@ Fecha Obtención Pág.
 
 <!-- pàgina 123 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 57 
 
 
 <!-- Start of picture text -->
@@ -3500,7 +3390,6 @@ Fecha Obtención Pág.
 
 <!-- pàgina 125 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 59 
 
 
 <!-- Start of picture text -->
@@ -3508,7 +3397,6 @@ FITXA. VIES PÚBLIQUES Código Bien  22<br>Via: C. AFORES<br>Inicio: VIAL D'ACCE
 
 <!-- pàgina 126 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 60 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**22**|
@@ -3533,7 +3421,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 60
 
 <!-- pàgina 127 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 61 
 
 
 <!-- Start of picture text -->
@@ -3572,7 +3459,6 @@ Fecha Obtención Pág.
 
 <!-- pàgina 129 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 63 
 
 
 <!-- Start of picture text -->
@@ -3580,7 +3466,6 @@ FITXA. VIES PÚBLIQUES Código Bien  24<br>Via: PL. DE L'ESGLESIA<br>Inicio: C. 
 
 <!-- pàgina 130 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 64 
 
 
 ||**FITXA**|**. VIES PÚBLIQUE**|**S**|**Código Bien**<br>**24**|
@@ -3601,7 +3486,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 64
 
 <!-- pàgina 131 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 65 
 
 
 <!-- Start of picture text -->
@@ -3644,7 +3528,6 @@ Fecha Obtención Pág.
 
 <!-- pàgina 133 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 67 
 
 
 <!-- Start of picture text -->
@@ -3681,7 +3564,6 @@ Fecha Obtención Pág.
 
 <!-- pàgina 135 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 69 
 
 
 |**FITXA. VIES PÚBLIQUES**||**Código Bien**||**27**||
@@ -3716,7 +3598,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 69
 
 <!-- pàgina 136 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 70 
 
 
 |**Relación Inv**|**FITXA.**<br>**ersiones:**|**VIES PÚBLIQUE**|**S**|**Código Bien**<br>**27**|
@@ -3740,7 +3621,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 70
 
 <!-- pàgina 137 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 71 
 
 
 <!-- Start of picture text -->
@@ -3748,7 +3628,6 @@ FITXA. VIES PÚBLIQUES Código Bien  28<br>Via: C. MAJOR<br>Inicio: C. DEL MAR F
 
 <!-- pàgina 138 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 72 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**28**|
@@ -3770,7 +3649,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 72
 
 <!-- pàgina 139 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 73 
 
 
 <!-- Start of picture text -->
@@ -3778,7 +3656,6 @@ FITXA. VIES PÚBLIQUES Código Bien  29<br>Via: CRÓ MAJOR<br>Inicio: C. MAJOR F
 
 <!-- pàgina 140 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 74 
 
 
 ||**FITXA.**|**VIES PÚBLIQUES**||**Código Bien**<br>**29**|
@@ -3795,7 +3672,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 74
 
 <!-- pàgina 141 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 75 
 
 
 <!-- Start of picture text -->
@@ -3803,7 +3679,6 @@ FITXA. VIES PÚBLIQUES Código Bien  30<br>Via: PL. MAJOR<br>Inicio: C. MAJOR Fi
 
 <!-- pàgina 142 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 76 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**30**|
@@ -3825,7 +3700,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 76
 
 <!-- pàgina 143 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 77 
 
 
 <!-- Start of picture text -->
@@ -3833,7 +3707,6 @@ FITXA. VIES PÚBLIQUES Código Bien  31<br>Via: C. DEL NORD<br>Inicio: C. DEL MA
 
 <!-- pàgina 144 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 78 
 
 
 ||**FITXA.**|**VIES PÚBLIQUES**||**Código Bien**<br>**31**|
@@ -3850,7 +3723,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 78
 
 <!-- pàgina 145 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 79 
 
 
 ||**FITX**|**A. VIES PÚBLIQUES**||**Código Bien**|**32**||
@@ -3885,7 +3757,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 79
 
 <!-- pàgina 146 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 80 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**32**|
@@ -3910,7 +3781,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 80
 
 <!-- pàgina 147 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 81 
 
 
 <!-- Start of picture text -->
@@ -3918,7 +3788,6 @@ FITXA. VIES PÚBLIQUES Código Bien  33<br>Via: C. PUIG DEL MAS<br>Inicio: C. QU
 
 <!-- pàgina 148 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 82 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**33**|
@@ -3938,7 +3807,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 82
 
 <!-- pàgina 149 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 83 
 
 
 <!-- Start of picture text -->
@@ -3946,7 +3814,6 @@ FITXA. VIES PÚBLIQUES Código Bien  34<br>Via: C. QUERMANÇÓ<br>Inicio: VIAL D
 
 <!-- pàgina 150 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 84 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**|**34**|
@@ -3966,7 +3833,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 84
 
 <!-- pàgina 151 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 85 
 
 
 <!-- Start of picture text -->
@@ -3974,7 +3840,6 @@ FITXA. VIES PÚBLIQUES Código Bien  35<br>Via: C. TRAMUNTANA<br>Inicio: C. DEL 
 
 <!-- pàgina 152 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 86 
 
 
 ||**FITXA.**|**VIES PÚBLIQUE**|**S**|**Código Bien**<br>**35**|
@@ -4003,14 +3868,12 @@ Fecha Obtención 07/06/2021 7:37 Pág. 86
 
 <!-- pàgina 153 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 87 
 
 
 **FITXA. VIES PÚBLIQUES Código Bien 35 DESCRIPCIÓ AMPLIADA**
 
 <!-- pàgina 154 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 88 
 
 
 |**FITXA. VIES PÚBLIQUES**|**Código Bien**||**50**|
@@ -4042,7 +3905,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 88
 
 <!-- pàgina 155 -->
 
-Fecha Obtención 07/06/2021 7:37 Pág. 89 
 
 
 ##### **FITXA. VIES PÚBLIQUES Código Bien 50** 
@@ -4104,7 +3966,6 @@ Fecha Obtención 07/06/2021 7:37 Pág. 89
 
 <!-- pàgina 157 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 2 
 
 ||**FITXA D´´ALTRES BÉNS**|**Código Bien**|**6**|**2**|
 |---|---|---|---|---|
@@ -4150,7 +4011,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 2
 
 <!-- pàgina 159 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 4 
 
 ||**FITXA D´´ALTRES BÉNS**||**Código Bien**|**6**|**4**|
 |---|---|---|---|---|---|
@@ -4506,7 +4366,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 4
 
 <!-- pàgina 173 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 18 
 
 ||**FITXA D´´ALTRES BÉNS**|**C**|**ódigo Bien**|**7**|**8**|
 |---|---|---|---|---|---|
@@ -4529,7 +4388,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 18
 
 <!-- pàgina 174 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 19 
 
 ||**FITXA D´´ALTRES BÉNS**||**Código Bien**|**7**|**9**|
 |---|---|---|---|---|---|
@@ -4552,7 +4410,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 19
 
 <!-- pàgina 175 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 20 
 
 ||**FITXA D´´ALTRES BÉNS**||**Código Bien**|**8**|**0**|
 |---|---|---|---|---|---|
@@ -4602,7 +4459,6 @@ Pág. 21
 
 <!-- pàgina 177 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 22 
 
 ||**FITXA D´´ALTRES BÉNS**||**Código Bien**|**8**|**2**|
 |---|---|---|---|---|---|
@@ -4647,7 +4503,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 22
 
 <!-- pàgina 179 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 24 
 
 ||**FITXA D´´ALTRES BÉNS**||**Código Bien**|**8**|**4**|
 |---|---|---|---|---|---|
@@ -4670,7 +4525,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 24
 
 <!-- pàgina 180 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 25 
 
 ||**FITXA D´´ALTRES BÉNS**|**Código Bien**|**8**|**5**|
 |---|---|---|---|---|
@@ -4694,7 +4548,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 25
 
 <!-- pàgina 181 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 26 
 
 ||**FITXA D´´ALTRES BÉNS**|**Código Bien**|**8**|**6**|
 |---|---|---|---|---|
@@ -4785,7 +4638,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 26
 
 <!-- pàgina 185 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 30 
 
 ||**FITXA D´´ALTRES BÉNS**|**Código Bien**|**9**|**0**|
 |---|---|---|---|---|
@@ -4810,7 +4662,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 30
 
 <!-- pàgina 186 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 31 
 
 ||**FITXA D´´ALTRES BÉNS**|**C**|**ódigo Bien**|**9**|**1**|
 |---|---|---|---|---|---|
@@ -4854,7 +4705,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 31
 
 <!-- pàgina 188 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 33 
 
 ||**FITXA D´´ALTRES BÉNS**||**Código Bien**|**9**|**3**|
 |---|---|---|---|---|---|
@@ -4877,7 +4727,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 33
 
 <!-- pàgina 189 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 34 
 
 ||**FITXA D´´ALTRES BÉNS**||**Código Bien**|**9**|**4**|
 |---|---|---|---|---|---|
@@ -5150,7 +4999,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 34
 
 <!-- pàgina 201 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 46 
 
 ||**FITXA D´´ALTRES BÉNS**||**Código Bien**|**1**|**06**|
 |---|---|---|---|---|---|
@@ -5196,7 +5044,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 46
 
 <!-- pàgina 203 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 48 
 
 ||**FITXA D´´ALTRES BÉNS**|**Código Bien**|**1**|**08**|
 |---|---|---|---|---|
@@ -5221,7 +5068,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 48
 
 <!-- pàgina 204 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 49 
 
 ||**FITXA D´´ALTRES BÉNS**|**Código Bien**|**1**|**09**|
 |---|---|---|---|---|
@@ -5287,7 +5133,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 49
 
 <!-- pàgina 207 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 52 
 
 ||**FITXA D´´ALTRES BÉNS**|**Código Bien**|**1**|**12**|
 |---|---|---|---|---|
@@ -5335,7 +5180,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 52
 
 <!-- pàgina 209 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 54 
 
 ||**FITXA D´´ALTRES BÉNS**|**Código Bien**|**1**|**14**|
 |---|---|---|---|---|
@@ -5404,7 +5248,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 54
 
 <!-- pàgina 212 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 57 
 
 ||**FITXA D´´ALTRES BÉNS**|**C**|**ódigo Bien**|**1**|**17**|
 |---|---|---|---|---|---|
@@ -5448,7 +5291,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 57
 
 <!-- pàgina 214 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 59 
 
 ||**FITXA D´´ALTRES BÉNS**||**Código Bien**|**1**|**19**|
 |---|---|---|---|---|---|
@@ -5601,7 +5443,6 @@ Pág. 64
 
 <!-- pàgina 220 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 65 
 
 
 Pág. 
@@ -5614,7 +5455,6 @@ Pág.
 
 <!-- pàgina 221 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 66 
 
 ||**FITXA D´´ALTRES BÉNS**|**Código Bien**|**1**|**32**|
 |---|---|---|---|---|
@@ -5701,7 +5541,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 66
 
 <!-- pàgina 225 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 70 
 
 ||**FITXA D´´ALTRES BÉNS**|**Código Bien**|**1**|**40**|
 |---|---|---|---|---|
@@ -5723,7 +5562,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 70
 
 <!-- pàgina 226 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 71 
 
 ||**FITXA D´´ALTRES BÉNS**|**Código Bien**|**1**|**41**|
 |---|---|---|---|---|
@@ -5744,7 +5582,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 71
 
 <!-- pàgina 227 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 72 
 
 ||**FITXA D´´ALTRES BÉNS**||**Código Bien**|**1**|**42**|
 |---|---|---|---|---|---|
@@ -5793,7 +5630,6 @@ Pág. 73
 
 <!-- pàgina 229 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 74 
 
 ||**FITXA D´´ALTRES BÉNS**|**Código Bien**|**1**|**44**|
 |---|---|---|---|---|
@@ -5814,7 +5650,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 74
 
 <!-- pàgina 230 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 75 
 
 ||<br>**FITXA D´´ALTRES BÉNS**|**Código Bien**|**1**|**45**|
 |---|---|---|---|---|
@@ -5863,7 +5698,6 @@ PER A LA OFICINA DE L'AJUNTAMENT
 
 <!-- pàgina 232 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 77 
 
 ||**FITXA D´´ALTRES BÉNS**|**Código Bien**|**1**|**50**|
 |---|---|---|---|---|
@@ -5956,7 +5790,6 @@ Pág.
 
 <!-- pàgina 235 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 80 
 
 
 Pág. 
@@ -5969,7 +5802,6 @@ Pág.
 
 <!-- pàgina 236 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 81 
 
 ||**FITXA D´´ALTRES BÉNS**||**Código Bien**|**1**|**48**|
 |---|---|---|---|---|---|
@@ -5991,7 +5823,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 81
 
 <!-- pàgina 237 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 82 
 
 ||**C**<br>**FITXA D´´ALTRES BÉNS**|**ódigo Bien**|**1**|**49**|
 |---|---|---|---|---|
@@ -6106,7 +5937,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 82
 
 <!-- pàgina 242 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 87 
 
 ||**FITXA D´´ALTRES BÉNS**||**Código Bien**|**1**|**56**|
 |---|---|---|---|---|---|
@@ -6131,7 +5961,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 87
 
 <!-- pàgina 243 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 88 
 
 ||**FITXA**|**D´´ALTRES BÉNS**||**Código Bien**|**1**|**57**|
 |---|---|---|---|---|---|---|
@@ -6156,7 +5985,6 @@ Fecha Obtención 07/06/2021 7:39 Pág. 88
 
 <!-- pàgina 244 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 89 
 
 ||**FITXA D´´ALTRES BÉNS**||**Código Bien**|**1**|**59**|
 |---|---|---|---|---|---|
@@ -6437,7 +6265,6 @@ UBICAT AL DESPATX SSTT MEDI AMBIENT (AJUNTAMENT) PLANTA 01
 
 <!-- pàgina 256 -->
 
-Fecha Obtención 07/06/2021 7:39 Pág. 101 
 
 ||**FITXA D´´ALTRES BÉNS**|**Código Bien**|**17**|**1**|
 |---|---|---|---|---|
@@ -6543,7 +6370,6 @@ Fecha Obtención 07/06/2021 Pág. 1
 
 <!-- pàgina 260 -->
 
-Fecha Obtención 07/06/2021 7:42 Pág. 2 
 
 ||**FICHA. VEHÍCULOS**|**Código Bien**|**147**|
 |---|---|---|---|
@@ -6562,7 +6388,6 @@ MATRÍCULA 0367-GYK. PER A TASQUES DE LA BRIGADA MUNICIPAL.
 
 <!-- pàgina 262 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 1 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -6593,7 +6418,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 1
 
 <!-- pàgina 263 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 2 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -6620,7 +6444,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 2
 
 <!-- pàgina 264 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 3 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -6647,7 +6470,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 3
 
 <!-- pàgina 265 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 4 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -6678,7 +6500,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 4
 
 <!-- pàgina 266 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 5 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -6704,7 +6525,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 5
 
 <!-- pàgina 267 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 6 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -6730,7 +6550,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 6
 
 <!-- pàgina 268 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 7 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -6756,7 +6575,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 7
 
 <!-- pàgina 269 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 8 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -6782,7 +6600,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 8
 
 <!-- pàgina 270 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 9 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -6809,7 +6626,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 9
 
 <!-- pàgina 271 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 10 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -6833,7 +6649,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 10
 
 <!-- pàgina 272 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 11 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -6861,7 +6676,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 11
 
 <!-- pàgina 273 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 12 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -6886,7 +6700,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 12
 
 <!-- pàgina 274 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 13 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -6911,7 +6724,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 13
 
 <!-- pàgina 275 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 14 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -6935,7 +6747,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 14
 
 <!-- pàgina 276 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 15 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -6960,7 +6771,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 15
 
 <!-- pàgina 277 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 16 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -6985,7 +6795,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 16
 
 <!-- pàgina 278 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 17 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -7011,7 +6820,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 17
 
 <!-- pàgina 279 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 18 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -7035,7 +6843,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 18
 
 <!-- pàgina 280 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 19 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -7061,7 +6868,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 19
 
 <!-- pàgina 281 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 20 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -7084,7 +6890,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 20
 
 <!-- pàgina 282 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 21 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -7109,7 +6914,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 21
 
 <!-- pàgina 283 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 22 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -7131,7 +6935,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 22
 
 <!-- pàgina 284 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 23 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -7156,7 +6959,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 23
 
 <!-- pàgina 285 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 24 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -7186,7 +6988,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 24
 
 <!-- pàgina 286 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 25 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -7215,7 +7016,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 25
 
 <!-- pàgina 287 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 26 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -7247,7 +7047,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 26
 
 <!-- pàgina 288 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 27 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -7280,7 +7079,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 27
 
 <!-- pàgina 289 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 28 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -7313,7 +7111,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 28
 
 <!-- pàgina 290 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 29 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -7342,7 +7139,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 29
 
 <!-- pàgina 291 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 30 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -7370,7 +7166,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 30
 
 <!-- pàgina 292 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 31 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -7401,7 +7196,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 31
 
 <!-- pàgina 293 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 32 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -7432,7 +7226,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 32
 
 <!-- pàgina 294 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 33 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -7463,7 +7256,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 33
 
 <!-- pàgina 295 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 34 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 
@@ -7494,7 +7286,6 @@ Fecha Obtención 07/06/2021 7:24 Pág. 34
 
 <!-- pàgina 296 -->
 
-Fecha Obtención 07/06/2021 7:24 Pág. 35 
 
 ###### **RELACIÓN DE BIENES Y MEJORAS REDUCIDO** 
 

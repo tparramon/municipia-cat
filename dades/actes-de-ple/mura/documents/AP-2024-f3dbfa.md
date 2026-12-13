@@ -85,7 +85,6 @@ IDENTIFICADORS Núm.: **2024/5**
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 ESTAT 
 
@@ -143,11 +142,9 @@ La mesa de contractació va acordar proposar a l’òrgan de contractació l’a
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 ESTAT 
 
@@ -200,11 +197,9 @@ Examinada la documentació de l’expedient, vist l'informe de Secretaria, i de 
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 ESTAT 
 
@@ -255,11 +250,9 @@ Vista el model de reglament elaborat per l’Area de Cultura de la Diputació de
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 **SIGNAT** 12/09/2024 09:18 
 
@@ -306,11 +299,9 @@ Vist tot això, PROPOSO AL PLE, l’adopció dels següents
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 ESTAT 
 
@@ -361,11 +352,9 @@ _a) Espais i equipaments que tenen la consideració de béns de domini públic:_
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 ESTAT 
 
@@ -428,11 +417,9 @@ _Els equipaments, per les seves característiques, poden acollir diferents activ
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 ESTAT 
 
@@ -505,7 +492,6 @@ IDENTIFICADORS
 
 Núm.: **2024/5** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 **SIGNAT** 12/09/2024 09:18 
 
@@ -562,11 +548,9 @@ _La sol·licitud d’ús de l’espai es pot presentar pels diferents mitjans pr
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 ESTAT 
 
@@ -629,7 +613,6 @@ IDENTIFICADORS
 
 Núm.: **2024/5** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 **SIGNAT** 12/09/2024 09:18 
 
@@ -690,11 +673,9 @@ _Mitjançant convocatòria pública, que s’ha de publicar en seu electrònica 
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 ESTAT 
 
@@ -751,11 +732,9 @@ _L’administració té la facultat de modificar i suspendre les activitats apro
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 ESTAT 
 
@@ -804,11 +783,9 @@ _La temporalitat de la cessió és com a màxim d’un any, és a dir que des qu
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 ESTAT 
 
@@ -871,11 +848,9 @@ _7. Tot espai on es desenvolupen espectacles públics o activitats recreatives h
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 ESTAT 
 
@@ -932,11 +907,9 @@ _22. Els sol·licitants es comprometen a liquidar pel seu compte els drets d’a
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 ESTAT 
 
@@ -991,11 +964,9 @@ _6. Utilitzar les sortides d’emergència per sortir de l’equipament sense ne
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 ESTAT 
 
@@ -1048,11 +1019,9 @@ _Segons el tipus d’acte o d’activitat que es desenvolupi a l’equipament, a
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 ESTAT 
 
@@ -1117,11 +1086,9 @@ _2. L’impediment de l’ús d’un servei públic per un altre o altres person
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 ESTAT 
 
@@ -1180,7 +1147,6 @@ IDENTIFICADORS
 
 Núm.: **2024/5** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 **SIGNAT** 12/09/2024 09:18 
 
@@ -1229,11 +1195,9 @@ _Aquest reglament ha estat aprovat inicialment pel Ple de l’Ajuntament en sess
 
 <!-- pàgina 21 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 ESTAT 
 
@@ -1290,11 +1254,9 @@ Vist això, proposo al Ple l’adopció dels següents
 
 <!-- pàgina 22 -->
 
-IDENTIFICADORS Núm.: **2024/5** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/5_Acta PLE-02/07/2024-6_20082024** 
 
 **SIGNAT** 12/09/2024 09:18 
 

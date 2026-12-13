@@ -45,7 +45,6 @@ Pàg. 1
 
 <!-- pàgina 2 -->
 
-Contractes menors - any 2013 
 
 |**_Empresa_**|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -72,11 +71,9 @@ Contractes menors - any 2013
 |MATERIALS SOLER SCP|Material vorera C. Consolat del Mar(ajuntament)|7.787,55 €|1.635,39 €|9.422,94 €|07/06/2013|
 
 
-Pàg. 2
 
 <!-- pàgina 3 -->
 
-Contractes menors - any 2013 
 
 |**_Empresa_**|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -106,11 +103,9 @@ Contractes menors - any 2013
 |TONI ALBÀ SL|Espectacle “Brots” Festa Major del Remei|1.500,00 €|315,00 €|1.815,00 €|07/08/2013|
 
 
-Pàg. 3
 
 <!-- pàgina 4 -->
 
-Contractes menors - any 2013 
 
 |**_Empresa_**|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -134,11 +129,9 @@ Contractes menors - any 2013
 |BLACK STUDIO|Armaris compactes iplataforma  arxiu definitiu|3.239,90 €|680,38 €|3.920,28 €|13/11/2013|
 
 
-Pàg. 4
 
 <!-- pàgina 5 -->
 
-Contractes menors - any 2013 
 
 |**_Empresa_**|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -167,11 +160,9 @@ Contractes menors - any 2013
 |GERARD NICOLAU ROVIRA|Millores eficiència energètica calefacciópavelló municipal|2.650,30 €|556,56 €|3.206,86 €|23/12/2013|
 
 
-Pàg. 5
 
 <!-- pàgina 6 -->
 
-Contractes menors - any 2013 
 
 |**_Empresa_**|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -179,5 +170,4 @@ Contractes menors - any 2013
 |EN SEGUROS ASOCIADOS<br>(ZURICH INSURANCE PLC.),|l’ajuntament de Santa Maria de Palautordera per l’any 2014.|||||
 
 
-Pàg. 6
 

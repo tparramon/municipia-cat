@@ -79,7 +79,6 @@ _El 26 de maig de 2014, la Comissió de Delimitació Territorial de Catalunya va
 
 _El 29 de juny de 2022, la diputada Alícia Romero Llano i el diputat Òscar Ordeig i Molist del Grup Parlamentari Socialistes i Units per Avançar van presentar al Registre General del Parlament de Catalunya la “Proposició de llei de canvi d’adscripció comarcal i veguerial dels municipis de Biosca i Torà” i van sol·licitar que es tramités pel procediment de lectura única._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 2
 
@@ -109,7 +108,6 @@ _Es proposa al Ple, l’adopció dels següents_ **_ACORDS:_**
 
 _Contra aquesta resolució, que posa fi a la via administrativa, es podrà interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Lleida, en el termini de dos mesos a comptar des del dia següent al de la seva notificació. Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 3
 
@@ -127,7 +125,6 @@ Pren la paraula la Sra. Isabel TORRES CRESPO, portaveu del Grup municipal d’En
 
 La Sra. Mercè VALLS QUEROL, portaveu del Grup municipal de Junts per Torà (JUNTS), diu que han sigut molts anys, moltes estones de conversa i en el 2015 ja es van trobar en la disjuntiva per 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 4
 
@@ -153,7 +150,6 @@ Essent les 21:30 h  es donen per finalitzades les intervencions dels regidors.
 
 El Sr. Alcalde agraeix la col·laboració del Sr. Alcalde de Biosca en tot aquest procés perquè sinó no s’hagués pogut fer. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 5
 
@@ -167,7 +163,6 @@ El Sr. Alcalde li diu que és una cosa històrica, pel que ha explicat de la lle
 
 Essent les 22:15h es donen per finalitzades les intervencions del públic. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 6
 

@@ -50,7 +50,6 @@ _Pàg._
 
 <!-- pàgina 2 -->
 
-_Data obtenció 06/11/2026 11:50:28A_ 
 
 **Ajuntament de Tiana** 
 
@@ -87,7 +86,6 @@ _Pàg._
 
 <!-- pàgina 3 -->
 
-_Data obtenció 06/11/2026 11:50:28A_ 
 
 **Ajuntament de Tiana** 
 
@@ -124,7 +122,6 @@ _Pàg._
 
 <!-- pàgina 4 -->
 
-_Data obtenció 06/11/2026 11:50:28A_ 
 
 **Ajuntament de Tiana** 
 
@@ -282,7 +279,6 @@ _Pàg._
 
 <!-- pàgina 8 -->
 
-_Data obtenció 06/11/2026 11:50:28A_ 
 
 **Ajuntament de Tiana** 
 
@@ -323,7 +319,6 @@ _Pàg._
 
 <!-- pàgina 9 -->
 
-_Data obtenció 06/11/2026 11:50:28A_ 
 
 **Ajuntament de Tiana** 
 
@@ -361,7 +356,6 @@ _Pàg._
 
 <!-- pàgina 10 -->
 
-_Data obtenció 06/11/2026 11:50:28A_ 
 
 **Ajuntament de Tiana** 
 
@@ -439,7 +433,6 @@ _Pàg._
 
 <!-- pàgina 12 -->
 
-_Data obtenció 06/11/2026 11:50:28A_ 
 
 **Ajuntament de Tiana** 
 
@@ -479,7 +472,6 @@ _Pàg._
 
 <!-- pàgina 13 -->
 
-_Data obtenció 06/11/2026 11:50:28A_ 
 
 **Ajuntament de Tiana** 
 
@@ -519,7 +511,6 @@ _Pàg._
 
 <!-- pàgina 14 -->
 
-_Data obtenció 06/11/2026 11:50:28A_ 
 
 **Ajuntament de Tiana** 
 
@@ -557,7 +548,6 @@ _Pàg._
 
 <!-- pàgina 15 -->
 
-_Data obtenció 06/11/2026 11:50:28A_ 
 
 **Ajuntament de Tiana** 
 
@@ -597,7 +587,6 @@ _Pàg._
 
 <!-- pàgina 16 -->
 
-_Data obtenció 06/11/2026 11:50:28A_ 
 
 **Ajuntament de Tiana** 
 

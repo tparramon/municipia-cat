@@ -84,11 +84,9 @@ B) RESOLUCIONS DE GOVERN.
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2024/2_ACTA_1 8 DE MARÇ_10042024** 
 
-Núm.: **2024/2** 
 
 ALTRES DADES 
 
@@ -131,11 +129,9 @@ Primer.- APROVAR el conveni de col·laboració a formalitzar entre els ajuntamen
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/2_ACTA_1 8 DE MARÇ_10042024** 
 
@@ -192,11 +188,9 @@ Tercer.- PUBLICAR de forma conjunta i única a informació pública i al tràmit
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/2_ACTA_1 8 DE MARÇ_10042024** 
 
@@ -221,11 +215,9 @@ observacions o suggeriments, per termini de trenta dies durant els quals podrà 
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/2_ACTA_1 8 DE MARÇ_10042024** 
 
@@ -487,11 +479,9 @@ Segon.- Donar publicitat de l’esmentat informe a la seu electrònica municipal
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/2_ACTA_1 8 DE MARÇ_10042024** 
 
@@ -601,11 +591,9 @@ Els membres del Ple es donen per assabentats.
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/2_ACTA_1 8 DE MARÇ_10042024** 
 

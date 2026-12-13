@@ -95,7 +95,6 @@ La Legislació aplicable a l'assumpte és la següent:
 — L'article 3 de la Llei Orgànica 2/2012, de 27 d'abril, d'Estabilitat Pressupostària i Sostenibilitat Financera. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -137,7 +136,6 @@ Per tot allò exposat, el Ple de l’Ajuntament d’Arbolí
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -173,7 +171,6 @@ Unanimitat dels membres presents a la sessió.
 Amb data 16/01/2025, es va incoar per l'Alcaldia el procediment per la modificació de l’ ordenança cívica d’Arbolí. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -214,7 +211,6 @@ Unanimitat dels membres presents a la sessió.
 **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -257,7 +253,6 @@ Vist que, segons l’informe de Secretaria, aquest encàrrec de gestió no contr
 Vist que, segons l’informe de Secretaria, el tràmit d'informació pública per a recollir al·legacions dels interessats al text inicial del conveni NO és preceptiu i que en aquest cas, no es considera convenient incloure aquest tràmit perquè l'encàrrec de gestió al Consell Esportiu ha estat molts 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -294,7 +289,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 #### **6.** ACORD D'APROVACIÓ DE FESTES LOCALS PEL 2026 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -335,7 +329,6 @@ Fernando Moreno Asunción
 Magda Seriol Samarra 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -386,7 +379,6 @@ La infracció de les prohibicions anteriors serà sancionada com a greu o molt g
 2. Llevat de casos especials, no es consideraran molestes les sortides de fums procedents de l’ús normal de les xemeneies dels habitatges, si bé hauran de dotar-se dels elements correctors necessaris per evitar molèsties al veïnatge . 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -437,7 +429,6 @@ c) Fer venda ambulant, en l'àmbit territorial d’aquesta normativa, excepte en
 3. L’ús i la defensa dels camins i les vies rurals dels quals n’és titular l’Ajuntament d’Arbolí està regulat a **_l’Ordenança reguladora de l’ús i la defensa dels camins i les vies rurals a fi i efecte de garantir-ne i promoure’n l’ús públic la conservació i millora_** , publicada al BOPT amb número CVE 2025-03696 i data 9 de maig de 2025. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -484,7 +475,6 @@ S’ha de mantenir net el municipi. Per aquest motiu, es prohibeix embrutar els 
 La realització d’alguna de les conductes prohibides per l’anterior apartat es considerarà com a infracció lleu o greu. A més de la sanció pecuniària anterior, es podrà imposar l’obligació, a qui en sigui responsable, de la restitució del medi físic alterat a la seva situació anterior. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -529,7 +519,6 @@ Els materials residuals més voluminosos o bé els petits en gran quantitat haur
 La infracció de les anteriors prohibicions serà sancionada com a lleu o greu. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -582,7 +571,6 @@ L’incompliment d’aquest article serà sancionat com a infracció lleu o greu
 Els titulars d'establiments enfront dels quals es realitzin operacions de càrrega o descàrrega relacionades amb la seva activitat, estan obligats a fer, tantes vegades com calgui, la neteja complementària de la via pública, a fi de mantenir-la en perfectes condicions. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -627,7 +615,6 @@ La seva infracció es considerarà lleu o greu.
 2. El titular de l’activitat està obligat a fer la neteja diària i sistemàtica de la via pública en la zona afectada per les obres. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -668,7 +655,6 @@ La infracció es considerarà greu o molt greu.
 1. Per a qualsevol ocupació de la via pública cal demanar autorització municipal amb un mínim de 48 hores . Si no és així, es considerarà una infracció greu o molt greu. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -717,7 +703,6 @@ La infracció de les prohibicions anteriors serà sancionada com a lleu o greu.
 - L’incompliment del que estableix aquest article es considerarà una infracció greu o molt greu. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -756,7 +741,6 @@ La infracció de les anteriors prohibicions serà sancionada com a lleu o greu.
 Queda prohibit el comerç ambulant en tot el terme municipal, llevat d’aquells supòsits que excepcionalment autoritzi l’Ajuntament. La infracció d’aquest article es considerarà molt greu. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -807,7 +791,6 @@ La infracció d’aquesta obligació es considerarà greu o molt greu.
 1.El posseïdor d'un animal, sense perjudici de la responsabilitat subsidiària del seu propietari, és responsable dels danys, perjudicis i molèsties que ocasioni a les persones, als objectes i a les vies. 2. A partir de l’edat reglamentada en la normativa vigent, els posseïdors d’animals de companyia estan obligats a vacunar-los contra malalties i a disposar de la corresponent cartilla sanitària. 3 Les persones propietàries de gossos estan obligades a censar-los en el cens municipal de l’Ajuntament d’Arbolí i xipats, dins del termini màxim de tres mesos comptats a partir de la 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -854,7 +837,6 @@ En cas contrari serà una infracció lleu.
 Es prohibeix, des de les 22 h de la nit fins a les 8 del matí, deixar en patis, terrasses, galeries o balcons, animals que amb els seus propis sorolls pertorbin el descans del veïnatge. La infracció es considerarà greu. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -899,7 +881,6 @@ L’incompliment d’aquest article es considerarà una infracció greu o molt g
 d’aquest article serà sancionat com a infracció greu o molt greu. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -974,7 +955,6 @@ Constitueixen infracció administrativa d’aquesta Ordenança les accions i omi
 - c) Utilització d’aparells sonors, si supera fins a 5 punts, els màxims legalment establerts. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -1055,7 +1035,6 @@ Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGD
 2. De les infraccions relatives a actes subjectes a llicència que es produeixin sense la seva prèvia o amb incompliment de les seves condicions, en seran responsables les persones físiques i 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -1108,7 +1087,6 @@ jurídiques que siguin titulars de la llicència i, si aquesta no existís, la p
 Podrà convenir-se, de forma voluntària, la substitució de la multa i la quantia de la indemnització per danys i perjudicis als béns, les instal·lacions, els arbres i el mobiliari urbà de titularitat municipal, per la realització física dels treballs que requereixi la reparació del dany i la recuperació del seu aspecte anterior. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -1119,7 +1097,6 @@ Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGD
 La present ordenança entrarà en vigor a partir de la seva publicació integra al BOP i una vegada transcorregut el termini de quinze dies previst a l’article 65.2 de la Llei 7/1985, de 2 d'abril, reguladora de les bases de règim local. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -1163,7 +1140,6 @@ Ambdues parts ens reconeixem la capacitat legal per signar aquest conveni.
 C. Major, 20 - 43365 ARBOLÍ (Tarragona) – NIF: P4301500G - Tel/Fax: 977 816014   e-mail:  aj.arboli@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -1209,7 +1185,6 @@ A l‘any 2025 l‘encàrrec acordat per servei de socorrisme ascendeix a un pre
 C. Major, 20 - 43365 ARBOLÍ (Tarragona) – NIF: P4301500G - Tel/Fax: 977 816014   e-mail:  aj.arboli@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -1231,7 +1206,6 @@ Per l’Ajuntament d’Arbolí Pel Consell Esportiu del Baix Camp L’Alcaldessa
 C. Major, 20 - 43365 ARBOLÍ (Tarragona) – NIF: P4301500G - Tel/Fax: 977 816014   e-mail:  aj.arboli@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```
 
@@ -1243,6 +1217,5 @@ AJUNTAMENT D'ARBOLÍ BAIX CAMP TARRAGONA
 C. Major, 20 - 43365 ARBOLÍ (Tarragona) – NIF: P4301500G - Tel/Fax: 977 816014   e-mail:  aj.arboli@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Fernando Moreno Asuncion - DNI ** (TCAT) el dia 02/07/2025 a les 15:46:20 i MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 02/07/2025 a les 15:58:22
 ```

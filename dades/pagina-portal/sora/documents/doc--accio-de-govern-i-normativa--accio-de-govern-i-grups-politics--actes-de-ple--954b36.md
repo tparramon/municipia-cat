@@ -139,7 +139,6 @@ AJUNTAMENT DE SORA
 
 - **F. TORN OBERT DE PARAULES, PRECS I PREGUNTES** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 3
 
@@ -196,7 +195,6 @@ Es comunica que s’ha nomenat mitjançant Decret d’Alcaldia Delegat de Protec
 
 **INTERVENCIONS:** Sense intervencions rellevants. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 4
 
@@ -259,7 +257,6 @@ Per allò exposat, el Ple de la corporació,
 
 5 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 6 -->
 
@@ -312,7 +309,6 @@ Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimit
 
 -Llei 7/1985, de 2 d'abril, Reguladora de les Bases del Règim Local. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 6
 
@@ -369,7 +365,6 @@ Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimit
 
 ## **ANTECEDENTS** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 7
 
@@ -426,7 +421,6 @@ Per allò exposat, el Ple de la Corporació
 
 **<mark>Tema:</mark>** <mark>DIBA_CONSOLIDACIÓ DE LA INFRAESTRUCTURA DEL PPI – CONTRIBUCIONS ESPECIALS / SOL·LICITUD SUBVENCIÓ RECURS CATÀLEG CONSOLIDACIÓ DE LA INFRAESTRUCTURA DEL PPI.</mark> **<mark>Expedient:</mark>** <mark>170/2024 – 58/2024</mark> 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 8
 
@@ -475,7 +469,6 @@ Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimit
 
 **CINQUÈ.-** Vist que el dia 25 de Juliol de 2024 entra factura amb un import de 605,00€ IVA INCLÒS amb el concepte “Arranjament dels camins del PPI 2024 (Diferents camins del municipi)” 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 9
 
@@ -530,7 +523,6 @@ FACTURA 2: - Preparació i subministre de l’obra de Rocalla: 12.705,00€
 
 10 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 11 -->
 
@@ -594,7 +586,6 @@ Per allò exposat, el Ple de la Corporació
 
 11 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 12 -->
 
@@ -651,7 +642,6 @@ Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimit
 
 ## **ANTECEDENTS** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 12
 
@@ -702,7 +692,6 @@ En <mark>cas d’ésser una dedicació parcial</mark> al <mark>50%, consta</mark
 
 13 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 14 -->
 
@@ -757,7 +746,6 @@ El document ha estat signat per :
 
 ## **<mark>Departament:</mark>** <mark>SECRETARIA-INTERVENCIÓ</mark> 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 14
 
@@ -808,7 +796,6 @@ Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimit
 
 15 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 16 -->
 
@@ -867,7 +854,6 @@ Per allò exposat, el Ple de la Corporació
 
 ## **<mark>Departament:</mark>** <mark>SECRETARIA-INTERVENCIÓ</mark> 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 16
 
@@ -924,7 +910,6 @@ Rebuts 14.546,09€ Liquidacions 4.158,62€
 
 Comprovat que l’aplicació de càrrecs, devolucions d’ingressos indeguts i compensacions a favor de l’ORGT s’ha practicat correctament, per la secretaria-intervenció s’ha informat favorablement el Compte de la gestió recaptatòria de l'any 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 17
 
@@ -983,7 +968,6 @@ Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimit
 
 **PRIMER.-** El Consorci Català pel desenvolupament Local (CCDL), per encàrrec de l’Associació Catalana de Municipis (ACM), va aprovar en la sessió de la seva Comissió Executiva de data 4 de juny de 2024, i prèvia tramitació del corresponent procediment administratiu a tal efecte de conformitat amb els plecs de clàusules administratives 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 18
 
@@ -1024,7 +1008,6 @@ ENDESA ENERGIA SAU: Lots 1, 2 i 3 FACTOR ENERGIA SA: Lots 1, 2 i 3 IBERDROLA CLI
 
 19 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 20 -->
 
@@ -1069,7 +1052,6 @@ recurs especial en matèria de contractació, l’empresa IBERDROLA CLIENTES SAU
 
 -Plec de clàusules administratives particulars aprovat per Resolució de la Presidència núm. 65/2024, de 24 de juliol de 2024 i publicats al perfil de contactant de l’entitat que regeixen el procediment d’adjudicació de les empreses seleccionades en els lots del grup tarifari de l'Acord marc de subministrament d’energia elèctrica amb destinació a les entitats locals de Catalunya (Exp. 2023.04 A02). 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 20
 
@@ -1125,7 +1107,6 @@ Per allò exposat, el Ple de la Corporació
 |AJUNTAMENT DE SORA|P0827200G|ES0031446443868001BW0F|2.0TD|EP<br>POLÍGON<br>SERRADET<br>(C/ROVIRA)<br>+<br>DIPÒSIT|
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 21
 
@@ -1176,7 +1157,6 @@ Els preus del terme de potència, d’acord amb el que estableixen els plecs, s�
 
 **<mark>Departament:</mark>** <mark>SECRETARIA-INTERVENCIÓ</mark> **<mark>Tema:</mark>** <mark>ADHESIÓ SUBMINISTRAMENT ELÈCTRIC</mark> 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 22
 
@@ -1225,7 +1205,6 @@ ENDESA ENERGIA SAU: Lots 1, 2 i 3 FACTOR ENERGIA SA: Lots 1, 2 i 3 IBERDROLA CLI
 
 **TERCER.-** Posteriorment, en data 24 de juliol de 2024, la Presidència d’aquest Consorci va adoptar la Resolució núm. 65/2024 per la que es resolgué, entre d’altres, aprovar l’expedient de contractació i el corresponent plec de clàusules administratives particulars 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 23
 
@@ -1266,7 +1245,6 @@ del procediment amb número de referència 2023.04.A02, per a l’adjudicació d
 
 24 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 25 -->
 
@@ -1317,7 +1295,6 @@ Per allò exposat, el Ple de la Corporació
 
 **PRIMER.- DISPOSAR** l’adhesió de l’Ajuntament de Sora al contracte 2023.04.A02 de l’Acord marc de subministrament d’energia elèctrica amb destinació a les entitats locals de Catalunya (Exp. 2023.04). 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 25
 
@@ -1371,7 +1348,6 @@ Els preus del terme de potència, d’acord amb el que estableixen els plecs, s�
 
 **QUART.- NOTIFICAR** aquest acord a l’empresa adjudicatària de l’Acord marc de subministrament d’energia elèctrica, tot donant-li els efectes de publicitat que siguin preceptius. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 26
 
@@ -1430,7 +1406,6 @@ Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimit
 
 27 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 28 -->
 
@@ -1483,7 +1458,6 @@ Per allò exposat, el Ple de la Corporació
 
 **Acord de Ple Ordinari de 22 de gener de 2025, pel qual l’Ajuntament de Sora aprova l’increment de 0,5% als funcionaris amb efectes d’1 de gener de 2024** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 28
 
@@ -1536,7 +1510,6 @@ Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimit
 
 -Acord Consell de Ministres 8 de Febrer de 2024 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 29
 
@@ -1593,7 +1566,6 @@ No havent-hi més assumptes a tractar s’aixeca la sessió a les 12:37h de la q
 
 Ho certifico i en dono fe, el Secretari-Interventor, Arnau Bonell i López Vistiplau, l’Alcalde-President, Josep Maria Isern Casaramona. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 30
 
@@ -1622,7 +1594,6 @@ AJUNTAMENT DE SORA
 
 Sora, a la data i hora que resten enregistrades a la diligència de signatura electrònica del document. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 31
 

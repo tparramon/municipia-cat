@@ -58,7 +58,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL310124 
 
 **<mark>---------------------</mark>** 
 
@@ -94,7 +93,6 @@ JGL310124
 
 <!-- pàgina 3 -->
 
-JGL310124 
 
 <mark>2. Els reclamants manifesten en la seva descripció dels fets que XXX cap a les 19:30 hores el seu fill va sofrir lesions, per un mal funcionament en una peça del gronxador al Parc de l’antic camp de futbol, sol·licitant l’abonament de les despeses ocasionades.</mark> 
 
@@ -124,7 +122,6 @@ JGL310124
 
 <!-- pàgina 4 -->
 
-JGL310124 
 
 <mark>-           El que reclamant no tingui el deure jurídic de suportar el dany cabalment per la seva pròpia conducta.</mark> 
 
@@ -148,7 +145,6 @@ _<mark>“La responsabilitat patrimonial objectiva de l’administració no supo
 
 <!-- pàgina 5 -->
 
-JGL310124 
 
 <mark>Segon.- Autoritzar i disposar una despesa de 450 euros , en concepte de franquícia, a favor del Sr. C. A. L. i de la Sra. T. M. F. , amb càrrec a l’aplicació pressupostària de despesa 9200-22604 “Despeses jurídiques, contenciós, responsabilitat patrimonial” de l’exercici vigent.</mark> 
 
@@ -186,7 +182,6 @@ JGL310124
 
 <!-- pàgina 6 -->
 
-JGL310124 
 
 # **<mark>6.- EXPEDIENT 221/2024. AUTORITZACIÓ UTILITZACIÓ PISTA ESCOLA TIZIANA.</mark>** 
 
@@ -226,7 +221,6 @@ JGL310124
 
 <!-- pàgina 7 -->
 
-JGL310124 
 
 <mark>valoració d’ofertes.</mark> 
 
@@ -255,7 +249,6 @@ JGL310124
 
 <!-- pàgina 8 -->
 
-JGL310124 
 
 # **<mark>8.- EXPEDIENT 114/2024. LLICÈNCIA URBANÍSTICA</mark>** 
 
@@ -291,7 +284,6 @@ _<mark>S’informa favorablement les obres de connexió de la xarxa de residuals
 
 <!-- pàgina 9 -->
 
-JGL310124 
 
 <mark>import de 38.360,23€ en els termes que consten a l’informe d’intervenció. (Exp. 245/2024).</mark> 
 
@@ -327,7 +319,6 @@ _<mark>=“Jordi Marsol i Llorens, enginyer industrial, en referència amb l’e
 
 <!-- pàgina 10 -->
 
-JGL310124 
 
 _<mark>de vidre,</mark>_ 
 
@@ -359,7 +350,6 @@ _<mark>7. Caldrà restituir els acabats superficials del carrer en tota la seva 
 
 <!-- pàgina 11 -->
 
-JGL310124 
 
 _<mark>8. Cal tenir cura de no afectar al traçat de qualsevol altre servei bé sigui en parel.lismes o encreuaments. Qualsevol desperfecte en la canalització d’un altre servei caldrà procedir a substitució íntegra del tram afectat de conformitat amb les indicacions de l’empresa titular del servei afectat.”=</mark>_ 
 
@@ -393,7 +383,6 @@ _<mark>1.Prèviament a l’inici de les obres s’acordarà amb els representant
 
 <!-- pàgina 12 -->
 
-JGL310124 
 
 _<mark>2.Caldrà sol.licitar la corresponent ocupació de la via pública amb una antelació mínima de 72 hores.</mark>_ 
 
@@ -431,7 +420,6 @@ _<mark>9.Cal tenir cura de no afectar al traçat de qualsevol altre servei bé s
 
 <!-- pàgina 13 -->
 
-JGL310124 
 
 # **<mark>Fonaments de dret</mark>** 
 
@@ -463,7 +451,6 @@ JGL310124
 
 <!-- pàgina 14 -->
 
-JGL310124 
 
 <mark>Vist l'informe de necessitats emès en data 26 de gener de 2024, mitjançant el qual es justifica la necessitat de la contractació del servei, la no divisió en lots, es determinen els criteris de valoració de les ofertes, la classificació del contractista, el termini d'execució dels treballs i els següents aspectes econòmics:</mark> 
 
@@ -485,7 +472,6 @@ JGL310124
 
 <!-- pàgina 15 -->
 
-JGL310124 
 
 <mark>amb ella.</mark> 
 
@@ -511,7 +497,6 @@ JGL310124
 
 <!-- pàgina 16 -->
 
-JGL310124 
 
 <mark>termini de deu dies hàbils es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0.</mark> 
 

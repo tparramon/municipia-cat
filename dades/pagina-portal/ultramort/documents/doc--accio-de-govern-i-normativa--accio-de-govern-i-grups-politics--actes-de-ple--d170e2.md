@@ -76,11 +76,8 @@ Sotmesa l’acta del dia  12 d’agost  de 2021 a votació, s’aprova per 5  vo
 
 <!-- pàgina 2 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000087 
 
 AJUNTAMENT 
 
@@ -133,11 +130,8 @@ _Sotmesa la proposta a votació, és aprovada per 5 vots a favor, elevant-se  a 
 
 <!-- pàgina 3 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000087 
 
 AJUNTAMENT 
 
@@ -188,11 +182,8 @@ Les obres de connexió a la xarxa d’aigua potable i la col·locació del compt
 
 <!-- pàgina 4 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000087 
 
 AJUNTAMENT 
 
@@ -237,11 +228,8 @@ Les parts es reconeixen mútuament la qualitat en què cadascuna intervé i tamb
 
 <!-- pàgina 5 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000087 
 
 AJUNTAMENT 
 
@@ -292,11 +280,8 @@ c) Assessorament telefònic a la mateixa àrea de medi ambient del Consell Comar
 
 <!-- pàgina 6 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000087 
 
 AJUNTAMENT 
 
@@ -349,11 +334,8 @@ _Sotmesa la proposta a votació, és aprovada per 5 vots a favor, elevant-se  a 
 
 <!-- pàgina 7 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000087 
 
 AJUNTAMENT 
 

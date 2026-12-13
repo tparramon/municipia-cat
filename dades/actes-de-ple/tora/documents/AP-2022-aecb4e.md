@@ -87,7 +87,6 @@ Tot seguit, el Sr. Alcalde manifesta que l’ordre del dia queda configurat de l
 
 2 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -123,7 +122,6 @@ _Locals, recentment modificat pel Reial Decret-Llei 26/2021, de 8 de novembre, p
 
 3 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -161,7 +159,6 @@ _- Acreditació del fet que el bé immoble es troba dins del perímetre delimita
 
 4 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -191,7 +188,6 @@ _Per gaudir d’aquesta exempció les entitats esmentades hauran de comunicar a 
 
 5 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -231,7 +227,6 @@ _2. Per a determinar la base imposable de l'impost, es multiplicarà el valor de
 
 6 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -261,7 +256,6 @@ _c) Nua propietat_
 
 7 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -295,7 +289,6 @@ _8. Per a determinar la base imposable, es multiplicarà el valor del terreny en
 
 8 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -332,7 +325,6 @@ _La quota serà el resultat d'aplicar a la base imposable el tipus de gravamen s
 
 9 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -361,7 +353,6 @@ Durant el període d’exposició pública de l’ordenança fiscal, els qui tin
 
 10 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -385,7 +376,6 @@ _“APROVACIÓ, SI S’ESCAU, DE L’APLICACIÓ DE L’INCREMENT RETRIBUTIU_ _<u
 
 11 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -427,7 +417,6 @@ _2.Els funcionaris a què es refereix el punt anterior percebran, en cadascuna d
 
 12 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -476,7 +465,6 @@ _Quan els funcionaris hagin prestat una jornada de treball reduïda durant els s
 
 13 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -506,7 +494,6 @@ _3. Les corporacions locals reflectiran anualment en els seus pressupostos la qu
 
 14 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -532,7 +519,6 @@ _D’acord amb el que s’ha exposat, el Ple de la Corporació acorda l’adopci
 
 15 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -570,7 +556,6 @@ Vist que en data 23 de febrer de 2022 es va dictar per l’alcaldia la Resoluci�
 
 16 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 17 -->
 
@@ -600,7 +585,6 @@ _Vista la urgència  en signar el contracte d’arrendament i donada l’oferta 
 
 17 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 18 -->
 
@@ -638,7 +622,6 @@ La Sra. Secretaria li diu que depèn de dos factors ja sigui per l’import i/o 
 
 18 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 19 -->
 
@@ -670,7 +653,6 @@ _D’acord amb els antecedents i fonaments de dret indicats, es proposa al ple d
 
 19 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 20 -->
 
@@ -694,7 +676,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 20 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 21 -->
 
@@ -734,7 +715,6 @@ _D’acord amb els antecedents i fonaments de dret indicats, es proposa al ple d
 
 21 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 22 -->
 
@@ -753,7 +733,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 22 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 23 -->
 
@@ -774,7 +753,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 23 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 24 -->
 
@@ -793,7 +771,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 24 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 25 -->
 
@@ -813,7 +790,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 25 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 26 -->
 
@@ -835,7 +811,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 26 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 27 -->
 
@@ -859,7 +834,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 27 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 28 -->
 
@@ -880,7 +854,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 28 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 29 -->
 
@@ -921,7 +894,6 @@ _Elaborada la liquidació del pressupost de l’exercici 2021 s’obté, a 31 de
 
 29 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 30 -->
 
@@ -965,7 +937,6 @@ _El PMP del quart trimestre informat al MINHAP ha estat de 14,30 dies._
 
 30 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 31 -->
 
@@ -1007,7 +978,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 31 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 32 -->
 
@@ -1035,7 +1005,6 @@ _De conformitat amb l’art.15.3 de l’Ordre HAP/2105/2012, d’1 d’octubre, 
 
 32 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 33 -->
 
@@ -1078,7 +1047,6 @@ De conformitat amb el que estableix l’article 42 del Reglament d'Organització
 
 33 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 34 -->
 
@@ -1133,7 +1101,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 34 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 35 -->
 
@@ -1189,7 +1156,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 35 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 36 -->
 
@@ -1243,7 +1209,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 36 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 37 -->
 
@@ -1281,7 +1246,6 @@ _Seguidament s’informa del període mig de pagament de l’Ajuntament de Torà
 
 37 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 38 -->
 
@@ -1290,7 +1254,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 38 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 39 -->
 
@@ -1304,7 +1267,6 @@ No n’hi ha
 
 39 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 40 -->
 
@@ -1362,7 +1324,6 @@ El Sr. Alcalde diu que cal senyalitzar-ho bé perquè presta confusió, abans d�
 
 40 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 41 -->
 
@@ -1407,4 +1368,3 @@ Essent les 22:40 h  es donen per finalitzades les intervencions dels regidors/es
 
 41 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597

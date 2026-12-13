@@ -108,7 +108,6 @@ Ivars de Noguera, a la data de la signatura electrònica.
 Vist i plau, 
 
 
-C/ del Pere, 1 CP 25122 Ivars de Noguera Tel. 973760334 e-mail: ajuntament@ivarsnoguera.ddl.net www.ccnoguera.cat/ivars/
 
 <!-- pàgina 4 -->
 
@@ -133,7 +132,6 @@ Objectiu: Fomentar la realització d’activitats de qualitat en el temps lliure
 Efectes pretesos: Animar a la gent gran a participar de l’activitat diària que es realitza en el municipi, a la vegada que fomenta l’autonomia i benestar personal, i fomentar la cohesió amb la resta de la població del municipi. 
 
 
-C/ del Pere, 1 CP 25122 Ivars de Noguera Tel. 973760334 e-mail: ajuntament@ivarsnoguera.ddl.net www.ccnoguera.cat/ivars/
 
 <!-- pàgina 5 -->
 
@@ -169,7 +167,6 @@ A continuació s’analitzen aquestes aportacions d’acord amb els àmbits d’
 |Educció|400,00|17,39%|
 
 
-C/ del Pere, 1 CP 25122 Ivars de Noguera Tel. 973760334 e-mail: ajuntament@ivarsnoguera.ddl.net www.ccnoguera.cat/ivars/
 
 <!-- pàgina 6 -->
 
@@ -186,14 +183,12 @@ L’Alcalde o  en la persona que delegui  efectuarà el control del compliment d
 Finalitzada la  vigència  del Pla, abans de l'elaboració  del  següent i  una vegada  a l'any com a mínim, l’alcalde o, en el qual  delegui, haurà  de presentar davant el  Ple una actualització dels plans  en una Memòria  en la  qual es contempli, almenys,  el grau  de compliment del Pla, l'eficàcia i  l'eficiència de l'atorgament de subvencions en la consecució dels objectius i  efectes pretesos i  conclusions, amb proposta de suggeriments per a l'elaboració del següent Pla Estratègic de Subvencions. 
 
 
-C/ del Pere, 1 CP 25122 Ivars de Noguera Tel. 973760334 e-mail: ajuntament@ivarsnoguera.ddl.net www.ccnoguera.cat/ivars/
 
 <!-- pàgina 7 -->
 
 # ANNEX 
 
 
-C/ del Pere, 1 CP 25122 Ivars de Noguera Tel. 973760334 e-mail: ajuntament@ivarsnoguera.ddl.net www.ccnoguera.cat/ivars/
 
 <!-- pàgina 8 -->
 

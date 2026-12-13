@@ -148,14 +148,11 @@ CERTIFICADO
 Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 2 de 8
 
 Codi Validació: ELSNEZ83J6MRZJFCRV6PT JGENV4
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
 EE fal
 
 <!-- pàgina 3 -->
 
-EA Ajuntament
-(UL) d'Abrera
 
 Quart.- Subscriure i signar, en nom i representació de l'Ajuntament d'Abrera, el present
 Conveni i tots aquells documents que siguin necessaris per garantir la seva efectivitat, amb
@@ -211,7 +208,6 @@ CERTIFICADO
 Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 3 de 8
 
 Codi Validació: ELSNEZ83J6MRZJFCRV6PT JGENV4
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
 El
 È
@@ -220,8 +216,6 @@ ESE
 
 <!-- pàgina 4 -->
 
-EA Ajuntament
-(UL) d'Abrera
 
 benèfica del tipus cultural per Resolució de la Conselleria de Justícia de la Generalitat de
 Catalunya, de 22 de setembre de 1997, amb el número 1100 del Registre de Fundacions.
@@ -277,7 +271,6 @@ CERTIFICADO
 Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 4 de 8
 
 Codi Validació: ELSNEZ83J6MRZJFCRV6PT JGENV4
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
 El
 È
@@ -286,8 +279,6 @@ ESE
 
 <!-- pàgina 5 -->
 
-EA Ajuntament
-(UL) d'Abrera
 
 a La Fundació Abadia de Montserrat com a col-laboració econòmica en les seves activitats,
 enguany relacionades amb el Festival Internacional d'Orgue (FIOM) 2023, mitjançant la
@@ -342,7 +333,6 @@ CERTIFICADO
 Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 5 de 8
 
 Codi Validació: ELSNEZ83J6MRZJFCRV6PT JGENV4
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
 El
 È
@@ -351,8 +341,6 @@ ESE
 
 <!-- pàgina 6 -->
 
-EA Ajuntament
-(UL) d'Abrera
 
 VI. Vetllar per què les activitats realitzades compleixin els objectius proposats i fomentin la
 participació, la igualat d'oportunitats, les polítiques d'igualtat i la cohesió social entre els
@@ -412,7 +400,6 @@ ll. — Fer figurar al peu la col-laboració de l'Ajuntament i l'emblema "Amb el
 Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 6 de 8
 
 Codi Validació: ELSNEZ83J6MRZJFCRV6PT JGENV4
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
 EE:
 Plaça de la Constitució, 1 08630. Abrera (Barcelona) : Tel 93 770 03 25 - informacioQabrera.cat - vvvvvv.abrera.cat ca
@@ -539,7 +526,6 @@ CERTIFICADO
 Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 8 de 8
 
 Codi Validació: ELSNEZ83J6MRZJFCRV6PT JGENV4
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
 El
 È

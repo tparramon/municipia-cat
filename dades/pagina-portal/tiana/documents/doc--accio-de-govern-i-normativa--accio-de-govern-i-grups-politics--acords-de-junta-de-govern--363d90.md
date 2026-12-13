@@ -52,7 +52,6 @@ El Secretari  procedeix a donar lectura de l’esborrany de l’acta de la sessi
 
 <!-- pàgina 2 -->
 
-JGL280319 
 
 # **2.- ASSUMPTES DE TRÀMIT.** 
 
@@ -78,7 +77,6 @@ Sra. Esther Pujol Martí, 1.272 euros; Sra. Núria Blasco Cervera, 1.272 euros; 
 
 <!-- pàgina 3 -->
 
-JGL280319 
 
 Autoritzar a càrrec de l’aplicació pressupostària _1532-21400 “Conservació i manteniment parc mòbil brigada d'obres",_ una despesa de **1.390,52** euros a J.C.G. (TALLERES TIANA), per la reparació del vehicle NISSAN CABSTAR matrícula B4285WS. (Exp. 639/19) 
 
@@ -102,7 +100,6 @@ Autoritzar a càrrec de l'aplicació pressupostària 2310-48010 "Ajuts Socials",
 
 <!-- pàgina 4 -->
 
-JGL280319 
 
 Autoritzar a càrrec de l'aplicació pressupostària 2310-48010 "Ajuts Socials ", una despesa de 147,00 euros , en concepte d'ajut per extraescolar menor curs 18/19. (Exp. 394/19) 
 
@@ -130,7 +127,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 5 -->
 
-JGL280319 
 
 l’Ordenança Fiscal núm. 23, reguladora de la Taxa per Llicències Urbanístiques per garantir el plantat d'un nou arbre (Exp 1853/18). 
 
@@ -162,7 +158,6 @@ Vist que el referit padró s’ajusta  a l'Ordenança fiscal reguladora de la Ta
 
 <!-- pàgina 6 -->
 
-JGL280319 
 
 2.- El termini de pagament en període voluntari restarà comprés entre el dia 2 de maig i el 2 de juliol de 2012, , en els llocs i condicions publicats per l'Organisme de Gestió Tributària de la Diputació de Barcelona, mitjançant edicte publicat en el BOP de data 11 de desembre de 2018. 
 
@@ -194,7 +189,6 @@ Adjudicar el servei de subministrament i col·locació de l’enjardinament de l
 
 <!-- pàgina 7 -->
 
-JGL280319 
 
 # **9.- LICITACIÓ SERVEI GESTIÓ PISCINA D’ESTIU** 
 
@@ -228,7 +222,6 @@ A l’emparament de les Bases específiques reguladores de l’atorgament de sub
 
 <!-- pàgina 8 -->
 
-JGL280319 
 
 persones en situació econòmica desfavorida i amb càrregues familiars, mantingudes per a l’any 2019 per acord plenari de 8 de gener de 2019, de conformitat amb l’establert a la base onzena, sobre gestió i tramitació, s’acorda: 
 

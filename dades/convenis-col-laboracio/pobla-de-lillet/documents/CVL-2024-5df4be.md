@@ -67,11 +67,9 @@ habitants i fins a 4.000, i que no tenen personal disponible per atendre la pobl
 
 <!-- pàgina 2 -->
 
-eEy
 
 —
 
-Consell Comarcal El Berguedà
 Berguedà terra de futurs
 
 i les seves necessitats. Els municipis necessiten vetllar pel benestar social de la
@@ -117,11 +115,9 @@ servei.
 
 <!-- pàgina 3 -->
 
-eEy
 
 —
 
-Consell Comarcal El Berguedà
 Berguedà terra de futurs
 
 Segon.- Responsabilitat de l'acció
@@ -200,7 +196,6 @@ ay
 
 —
 
-Consell Comarcal El Berguedà
 Berguedà terra de futurs
 
 Quart.- Vigència i resolució

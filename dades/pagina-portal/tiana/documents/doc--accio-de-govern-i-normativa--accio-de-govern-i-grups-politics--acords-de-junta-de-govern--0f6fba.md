@@ -62,7 +62,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts Socials”, una despesa de 633,36 euros al Sra. M. Y. F. U. amb NIE XXX3811XX en concepte ajut menjador escolar de febrer a juny 2026: AD 220260000483. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 500/2026. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
@@ -72,25 +71,21 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48012 del pressupost vigent, “Emergència social a l’habitatge”, una despesa de 181,54 euros al Sra. M. C. M. F. amb DNI XXX4356XX en concepte ajut deute subministrament llum: AD 220260000481. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 501/2026. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts Socials”, una despesa de 468,00 euros al Sra. M. C. M. F. amb DNI XX4356XX en concepte ajut odontològic:  AD 220260000479. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 618/2026. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts Socials”, una despesa de 260,00 euros al Sra. S. L. G. amb DNI XXX7106XX en concepte ajut acollida matinal curs 2025/2026: AD 220260000482. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 531/2026. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts Socials”, una despesa de 270,00 euros al Sra. M. F. M. amb DNI XXX8643XX en concepte ajut odontològic: AD220260000480. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 717/2026. CONVENI DE COL·LABORACIÓ AMB VISIGÒDIA 2026** 
 
@@ -126,7 +121,6 @@ Tercer. Publicar el conveni al Registre de convenis de col·laboració i coopera
 
 <!-- pàgina 5 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 600/2026. DESPESA. REDACCIÓ DE L’AVANTPROJECTE DE MILLORES A LA SALA ALBÉNIZ** 
 
@@ -138,7 +132,6 @@ Tercer. Designar Daniel Farrés Maresch, arquitecte municipal, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD-2026-434. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 594/2026. DESPESA. REVISIÓ ANUAL DEL RADAR MÒBIL** 
 
@@ -154,19 +147,16 @@ Tercer. Designar José Carlos Pesquera Marín, Cap de la Policia Local, responsa
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-283. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 702/2026. DESPESA. RELACIÓ DE FACTURES** 
 
 - Aprovar la relació comptable de factures F-2026-18 comprensiva de 6 fulls per un import de  71.334,97 euros en els termes que consten a l’informe d’intervenció (Exp. 702/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 740/2026. DESPESA. RELACIÓ DE FACTURES** 
 
 - Aprovar la relació comptable de factures F-2025-125 comprensiva de 2 fulls per un import de  6.110,50 euros en els termes que consten a l’informe d’intervenció (Exp. 740/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 3777/2024. SUBVENCIONS PER CONCESSIÓ D’AJUTS ECONÒMICS PER AL PROVEÏMENT D’AIGUA POTABLE EN HABITATGES EN SÒL RURAL** 
 
@@ -198,7 +188,6 @@ T. G., I.: 1.050€.
 
 Segon. Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **13.- EXPEDIENT 3067/2023. CONTRACTACIONS. MODIFICACIÓ CONTRACTE SERVEI INTEGRAL DE PREMSA I MITJANS DE COMUNICACIÓ LOT 2** 
 
@@ -238,7 +227,6 @@ Segon. Aprovar i disposar la despesa a favor de l'adjudicatari amb càrrec a l'a
 
 Tercer. Notificar aquest acord a l’adjudicatari. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 8
 
@@ -266,7 +254,6 @@ Segon.- Aprovar la disposició de despesa amb càrrec a l’aplicació pressupos
 
 Tercer.- Notificar aquest acord a l’empresa interessada. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 9
 
@@ -294,7 +281,6 @@ Segon.- Aprovar la disposició de despesa amb càrrec a l’aplicació pressupos
 
 Tercer.- Notificar aquest acord a l’empresa interessada. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 10
 
@@ -320,7 +306,6 @@ Segon.- Aprovar la disposició de despesa amb càrrec a l’aplicació pressupos
 
 Tercer.- Notificar aquest acord a l’empresa interessada. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **17.- EXPEDIENT 616/2026. LLICÈNCIA D'OCUPACIÓ. MUNTATGE PARADA DEL PARTIT ALIANÇA CATALANA A LA PLAÇA DELS PEIXOS** 
 

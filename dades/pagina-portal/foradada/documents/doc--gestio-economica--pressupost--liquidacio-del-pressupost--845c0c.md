@@ -90,7 +90,6 @@ AJUNTAMENT DE FORADADA
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE FORADADA 
 
 
 ## 1.4.4. Romanent de tresoreria: 
@@ -186,7 +185,6 @@ Aquest resultat el compararem amb l'obtingut en la liquidació del 2018 a la qua
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE FORADADA 
 
 
 ## 1.7. Anàlisi de l’objectiu de sostenibilitat 
@@ -223,7 +221,6 @@ El PMP del quart trimestre de 2019 informat al MINHAP ha estat de 34.42 dies.
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE FORADADA 
 
 
 - Els drets pendents de cobrament i les obligacions pendents de pagament el 31 de desembre. 
@@ -260,7 +257,6 @@ Foradada, a la data de la signatura electrònica.
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE FORADADA
 
 -1-9I9A198/L190U9JLdSUL.)-1-14940-U19A06/0p0pe10)/49m/109'9-N958//: Sd4y
 L5o1pej e EpemoJduu09 J9s jod jejionue ne Lmos e7'91qn)90,P L 9P 'GL0Z/6£

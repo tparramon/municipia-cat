@@ -48,7 +48,6 @@ JGL230621
 
 <!-- pàgina 2 -->
 
-JGL230621 
 
 <mark>és aprovat per unanimitat.</mark> 
 
@@ -67,7 +66,6 @@ Aprovar la relació R-O-2021-6 de reconeixement d'obligacions comptables de la n
 
 <!-- pàgina 3 -->
 
-JGL230621 
 
 - <mark>Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 “Ajuts Socials”, una despesa de 267,50 euros per l'ajut en concepte de valoració diagnòstica UTAE. (Exp. 1602/21)</mark> 
 
@@ -84,7 +82,6 @@ JGL230621
 
 <!-- pàgina 4 -->
 
-JGL230621 
 
 # **<mark>3.- LLICÈNCIES D’OBRES.</mark>** 
 
@@ -113,7 +110,6 @@ JGL230621
 
 <!-- pàgina 5 -->
 
-JGL230621 
 
 <mark>mitjançant la liquidació adjunta.</mark> 
 
@@ -139,7 +135,6 @@ JGL230621
 
 <!-- pàgina 6 -->
 
-JGL230621 
 
 <mark>Francesos, xxx treballs consistents en la reforma del bany.</mark> 
 
@@ -169,7 +164,6 @@ JGL230621
 
 <!-- pàgina 7 -->
 
-JGL230621 
 
 <mark>comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -197,7 +191,6 @@ JGL230621
 
 <!-- pàgina 8 -->
 
-JGL230621 
 
 <mark>- 50,51 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost).</mark> 
 
@@ -223,7 +216,6 @@ JGL230621
 
 <!-- pàgina 9 -->
 
-JGL230621 
 
 - <mark>52 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost).</mark> 
 
@@ -252,7 +244,6 @@ JGL230621
 
 <!-- pàgina 10 -->
 
-JGL230621 
 
 <mark>pressupost).</mark> 
 
@@ -276,7 +267,6 @@ JGL230621
 
 <!-- pàgina 11 -->
 
-JGL230621 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -299,7 +289,6 @@ JGL230621
 
 <!-- pàgina 12 -->
 
-JGL230621 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 3.510,75 euros, s’aprova la següent liquidació:</mark> 
 
@@ -326,7 +315,6 @@ JGL230621
 
 <!-- pàgina 13 -->
 
-JGL230621 
 
 **<mark>- Exp. 1839/21.-</mark>** <mark>Autoritzar a xxxx, per realitzar a la finca sita al Cr. Les Flors, xxx, treballs consistents en la substitució de banyera per plat de dutxa.</mark> 
 
@@ -355,7 +343,6 @@ JGL230621
 
 <!-- pàgina 14 -->
 
-JGL230621 
 
 <mark>mitjançant la liquidació adjunta.</mark> 
 
@@ -383,7 +370,6 @@ JGL230621
 
 <!-- pàgina 15 -->
 
-JGL230621 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -410,7 +396,6 @@ D'acord amb els informes tècnics que consten a l'expedient, s'acorda:
 
 <!-- pàgina 16 -->
 
-JGL230621 
 
 - Aprovar , a càrrec de l'aplicació pressupostària 3220-76400 "Aportació municipal conveni AMB ampliació IES" una despesa de 11.702,63 euros, corresponent al 73,06% (percentatge que li correspon a l'Ajuntament segons conveni signat amb l'AMB el 15-05-20) de la factura núm. FV21/009312 tramesa per l'Àrea Metropolitana de Barcelona, d'obres d'ampliació de l'institut Tiana. 
 
@@ -432,7 +417,6 @@ Exp. 1817/21
 
 <!-- pàgina 17 -->
 
-JGL230621 
 
 Exp. 1524/21 
 
@@ -454,7 +438,6 @@ Atès que segon resulta de l’informe tècnic  que consta a l’expedient resta
 
 <!-- pàgina 18 -->
 
-JGL230621 
 
 <mark>I no havent més assumptes a tractar, s’aixeca la sessió essent les onze i vint-i-cinc minuts ,  i s’estén la present acta que jo, la Secretària , certifico.</mark>
 

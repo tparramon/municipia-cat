@@ -93,7 +93,6 @@ Unanimitat
 De conformitat amb la iniciativa adoptada per aquest Ajuntament en anys anteriors, sobre concessió d’ajuts a la població en edat escolar compresa en els diferents cicles d’Educació Infantil fins Batxillerat i cicles formatius de FP o similars, per l’adquisició de llibres i material 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 LAURA LOPEZ LLOPIS - DNI ** (SIG) el dia 03/12/2021 a les 13:48:05 i JORDI SIERRA SALSENCH - DNI ** (SIG) el dia 03/12/2021 a les 13:49:16
 ```
 
@@ -136,7 +135,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 Unanimitat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 LAURA LOPEZ LLOPIS - DNI ** (SIG) el dia 03/12/2021 a les 13:48:05 i JORDI SIERRA SALSENCH - DNI ** (SIG) el dia 03/12/2021 a les 13:49:16
 ```
 
@@ -183,7 +181,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 LAURA LOPEZ LLOPIS - DNI ** (SIG) el dia 03/12/2021 a les 13:48:05 i JORDI SIERRA SALSENCH - DNI ** (SIG) el dia 03/12/2021 a les 13:49:16
 ```
 
@@ -234,7 +231,6 @@ Es dóna compte, en compliment de l'article 42 del Reglament d'organització, fu
 - Neteja viària 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 LAURA LOPEZ LLOPIS - DNI ** (SIG) el dia 03/12/2021 a les 13:48:05 i JORDI SIERRA SALSENCH - DNI ** (SIG) el dia 03/12/2021 a les 13:49:16
 ```
 
@@ -277,7 +273,6 @@ Els costos directes i indirectes s’han d’identificar amb les obligacions rec
 En els casos de gestió indirecta, mitjançant les diferents formes que preveu per al contracte de gestió de serveis públics (amb la nova regulació contractual podrà ser mitjançant concessió de serveis o contracte de serveis), el cost efectiu es determina per la totalitat de les 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 LAURA LOPEZ LLOPIS - DNI ** (SIG) el dia 03/12/2021 a les 13:48:05 i JORDI SIERRA SALSENCH - DNI ** (SIG) el dia 03/12/2021 a les 13:49:16
 ```
 
@@ -314,7 +309,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 4. La intervenció ha elaborat l’informe definitiu relatiu a l’auditoria del registre de factures per a l’ exercici 2020 d’acord amb allò que disposa l’article 12 de la Llei 25/2013, de 27 de desembre, d'impuls de la factura electrònica i creació del registre comptable de factures en el Sector Públic. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 LAURA LOPEZ LLOPIS - DNI ** (SIG) el dia 03/12/2021 a les 13:48:05 i JORDI SIERRA SALSENCH - DNI ** (SIG) el dia 03/12/2021 a les 13:49:16
 ```
 
@@ -351,7 +345,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 #### Unanimitat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 LAURA LOPEZ LLOPIS - DNI ** (SIG) el dia 03/12/2021 a les 13:48:05 i JORDI SIERRA SALSENCH - DNI ** (SIG) el dia 03/12/2021 a les 13:49:16
 ```
 
@@ -396,7 +389,6 @@ Consta en l’expedient l’informe d’Intervenció de projecte de pressupost d
 Consta en l’expedient l’Informe d’Intervenció sobre el compliment dels objectius d’ estabilitat, regla de la despesa i deute públic de conformitat amb l’art. 16.2 del RD 1463 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -438,7 +430,6 @@ g) Un informe econòmic-financer, en el qual s'exposin les bases utilitzades per
 - plans i programes d’inversió i finançament que, per un termini de quatre anys, podran formular els municipis i altres entitats locals d’àmbit supramunicipal 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 LAURA LOPEZ LLOPIS - DNI ** (SIG) el dia 03/12/2021 a les 13:48:05 i JORDI SIERRA SALSENCH - DNI ** (SIG) el dia 03/12/2021 a les 13:49:16
 ```
 
@@ -473,7 +464,6 @@ L’òrgan competent per l’aprovació del pressupost, així com l’aprovació
 #### **En conseqüència, S'ACORDA:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 LAURA LOPEZ LLOPIS - DNI ** (SIG) el dia 03/12/2021 a les 13:48:05 i JORDI SIERRA SALSENCH - DNI ** (SIG) el dia 03/12/2021 a les 13:49:16
 ```
 
@@ -516,7 +506,6 @@ Contra l’acord definitiu d’aprovació de la plantilla es podrà interposar r
 Contra la present resolució, per tractar-se d’un acte administratiu de tràmit no qualificat, no procedeix la interposició de cap tipus de recurs 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 LAURA LOPEZ LLOPIS - DNI ** (SIG) el dia 03/12/2021 a les 13:48:05 i JORDI SIERRA SALSENCH - DNI ** (SIG) el dia 03/12/2021 a les 13:49:16
 ```
 
@@ -525,14 +514,12 @@ LAURA LOPEZ LLOPIS - DNI ** (SIG) el dia 03/12/2021 a les 13:48:05 i JORDI SIERR
 Secretari Interventor Alcalde Laura López Llopis Jordi Sierra Salsench 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 LAURA LOPEZ LLOPIS - DNI ** (SIG) el dia 03/12/2021 a les 13:48:05 i JORDI SIERRA SALSENCH - DNI ** (SIG) el dia 03/12/2021 a les 13:49:16
 ```
 
 <!-- pàgina 14 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 LAURA LOPEZ LLOPIS - DNI ** (SIG) el dia 03/12/2021 a les 13:48:05 i JORDI SIERRA SALSENCH - DNI ** (SIG) el dia 03/12/2021 a les 13:49:16
 ```
 
@@ -576,7 +563,6 @@ _[enganxar el full “7A. FORMULARI CE2 A” i 7A. FORMULARI CE2 B”]_
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -621,6 +607,5 @@ LAURA LOPEZ LLOPIS - DNI ** (SIG) el dia 03/12/2021 a les 13:48:05 i JORDI SIERR
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 LAURA LOPEZ LLOPIS - DNI ** (SIG) el dia 03/12/2021 a les 13:48:05 i JORDI SIERRA SALSENCH - DNI ** (SIG) el dia 03/12/2021 a les 13:49:16
 ```

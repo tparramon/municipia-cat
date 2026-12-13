@@ -86,7 +86,6 @@ Les persones que participin en aquest procés selectiu formaran part de la borsa
 
 2.1. Constituïda la borsa, com a mitjans de crida a les persones candidates per a cobrir les futures necessitats de personal temporal que sigui necessari, s’utilitzarà la comunicació telefònica i el correu  electrònic. Es realitzaran  dues  trucades  telefòniques 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 3 -->
 
@@ -106,7 +105,6 @@ En aquest sentit la persona interessada pot sol·licitar a l’Ajuntament la sus
 
 En el cas que la persona interessada al·legui alguna de les causes esmentades 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 4 -->
 
@@ -144,7 +142,6 @@ Per ser admeses i prendre part en la convocatòria, les persones aspirants han d
 
 - <mark>T</mark> enir la nacionalitat espanyola, d’acord amb les lleis vigents, o tenir la nacionalitat de qualsevol dels estats membres de la Unió Europea o d'aquells estats als quals, en virtut de tractats internacionals celebrats per la Unió Europea i ratificats per Espanya, sigui d’aplicació la lliure circulació de persones treballadores, de conformitat amb el Reial decret legislatiu 5/2015, pel qual s’aprova el Text refós de 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 5 -->
 
@@ -168,7 +165,6 @@ Les persones estrangeres referides en els apartats anteriors, i les persones est
 
 - <mark>P</mark> osseir el certificat de C1  de català expedit per l’òrgan competent o alguna de les titulacions equivalents d’acord amb el Decret 37/2024, de 6 de febrer, sobre avaluació i certificació de coneixement de llengua general de català i l’Ordre VCP/491/2009, de 12 de novembre, pel qual es refonen i actualitzen els títols, diplomes i certificats equivalents als certificats de coneixements de català de la 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 6 -->
 
@@ -194,7 +190,6 @@ L’equivalència de les titulacions haurà de ser acreditada per la persona asp
 
    - <mark>D</mark> iploma de nivell intermedi o superior d’espanyol que estableix el Reial decret 1137/2002, de 31 d’octubre, o equivalent, o certificació acadèmica que acrediti haver superat totes les proves adreçades a la seva obtenció. 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 7 -->
 
@@ -230,7 +225,6 @@ En tots els  casos, la documentació que s’ha d’adjuntar amb la sol·licitud
 
 - Justificant del pagament de la taxa de drets d’examen, si és el cas. 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 8 -->
 
@@ -260,7 +254,6 @@ La sol·licitud i tota documentació adjunta ha de presentar-se dins el termini 
 
 ## **<u>Base 5a. Termini de presentació de sol·licituds</u>** 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 9 -->
 
@@ -290,7 +283,6 @@ Per a més informació podeu trucar a l’Ens, al telèfon 977868049, en horari 
 
 La Comissió de valoració serà col·legiada i la seva composició s’haurà d’ajustar als principis d’imparcialitat i professionalitat dels seus membres, i es tendirà, així mateix, a la paritat entre home i dona. 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 10 -->
 
@@ -320,7 +312,6 @@ D’acord amb el principi d’unitat d’acte en l’actuació dels òrgans col�
 
 La participació en la Comissió de valoració pot donar lloc a la indemnització reglamentària, en concepte d’assistència, d’acord amb el que estableix el Reial decret 462/2002, de 24 de maig, sobre indemnitzacions per raó del servei. 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 11 -->
 
@@ -344,7 +335,6 @@ En tot cas, en qualsevol moment les persones membres de la Comissió poden reque
 
 El sistema de selecció serà per concurs-oposició, amb la fase prèvia de coneixements de llengua catalana i castellana per aquelles persones aspirants que no ho hagin acreditat prèviament segons l’establert en aquestes Bases: 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 12 -->
 
@@ -374,7 +364,6 @@ Cas que no es pugui fer la mitjana per no superar un cas pràctic amb un mínim 
 
 el resultat final serà de NO APTE/A. 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 13 -->
 
@@ -398,7 +387,6 @@ Les persones aspirants no podran sortir del recinte on es duguin a terme les pro
 
 L’incompliment d’aquestes normes o bé les actituds de falta de respecte o consideració envers la resta de persones aspirants del procés selectiu o envers la pròpia Comissió comportaran l’expulsió de la persona aspirant en qüestió de forma immediata del procés selectiu, la qual cosa es farà constar de forma expressa en l’acta emesa per la Comissió i suposarà la pèrdua dels drets d’examen. 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 14 -->
 
@@ -424,7 +412,6 @@ La Comissió de valoració efectuarà una entrevista per valorar l’adequació 
 
 Documents justificatius: informe de la vida laboral de la persona sol·licitant estès per la Tresoreria General de la Seguretat Social, i a més a més la presentació de contractes de treball, fulls de nòmina, certificats o qualsevol altre mitjà que acrediti la naturalesa dels serveis prestats i a on han quedar clares les funcions i grup de classificació/categoria professional. Si no consten aquestes dades, s’haurà de presentar qualsevol altre document que les acrediti. 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 15 -->
 
@@ -464,7 +451,6 @@ formació rebuda que es valorarà en el cas que sigui repetitiva.
 
 Certificats ACTIC: ACTIC bàsic: 0,15 punts ACTIC mitjà: 0,20 punts 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 16 -->
 
@@ -492,7 +478,6 @@ Certificat de coneixements de llenguatge administratiu: 0,2 punts Certificat de 
 
 A efectes d’equivalència de titulació, només s’admeten les reconegudes pel Ministeri d’Educació i Formació Professional amb caràcter general i vàlides a tots els efectes. Si es tracta d’una titulació obtinguda a l’estranger cal que estigui homologada pel Ministeri. Les equivalències hauran de ser acreditades per la persona aspirant. 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 17 -->
 
@@ -518,7 +503,6 @@ Un cop finalitzades les proves i la valoració del concurs de mèrits s’ha de 
 
 La Comissió de valoració proposarà a l’alcaldia/presidència de l’Ens la constitució de la borsa de treball amb les persones aspirants que hagin superat aquest procés selectiu. Per Decret de l’alcaldia/presidència es constituirà la Borsa de Treball que es regirà per l’establert en aquestes Bases i que contindrà una llista de persones per ordre de la puntuació total obtinguda, de major a 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 18 -->
 
@@ -542,7 +526,6 @@ En aquest sentit, a més dels originals o còpies compulsades o autèntiques de 
 
 2n. La capacitat funcional s’haurà d’acreditar mitjançant la presentació de Certificat mèdic oficial acreditatiu de no patir cap malaltia ni defecte físic o psíquic que impossibiliti el desenvolupament de les tasques pròpies dels llocs a cobrir, expedit dins els tres mesos anteriors a la seva presentació. Les persones aspirants amb discapacitat proposades hauran d'aportar un informe de l’equip de valoració multiprofessional competent que acrediti el tipus i grau de discapacitat que presenten, així com la capacitat funcional per al desenvolupament de les funcions pròpies de la convocatòria en els termes previstos al Decret 66/1999, de 9 de març. 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 19 -->
 
@@ -568,7 +551,6 @@ Tota la documentació que es presenti en llengua estrangera ha d’anar acompany
 
 L’alcaldia/presidència de la corporació, a petició pròpia o a proposta de la presidència de la Comissió de valoració, pot demanar, als efectes procedents, en qualsevol moment l’acreditació dels requisits i mèrits quan cregui que hi ha inexactituds o falsedats en les quals hagin pogut incórrer les persones aspirants. 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 20 -->
 
@@ -596,7 +578,6 @@ En el cas que la persona aspirant no superi satisfactòriament el període de pr
 
 Primera **.** En tot allò no previst en aquestes bases s’ha d’aplicar la normativa següent: <mark>-</mark> Llei 7/1985, de 2 d’abril, de bases de règim local 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 
 <!-- pàgina 21 -->
 
@@ -628,5 +609,4 @@ Contra els actes i resolucions de la Comissió de valoració, en tant que es tra
 
 A Capafonts, a la data de la signatura Sergi Serra Monné, Alcalde 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 14/06/2024 a les 14:49:57
 

@@ -98,7 +98,6 @@ El procediment sancionador es regirà per les normes establertes al Reial Decret
 
 <!-- pàgina 3 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 EXPEDIENT 
 
@@ -149,7 +148,6 @@ b) La col·locació de  rètols, anuncis, cartells i instal·lacions en general,
 
 <!-- pàgina 4 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 4 de 55 
 
@@ -200,11 +198,9 @@ Tot obstacle que destorbi la lliure circulació dels vianants i vehicles haurà 
 
 <!-- pàgina 5 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 5 de 55 
 
-EXPEDIENT X2025001331 
 
 
 La Policia Local podrà ordenar la retirada de obstacles de la via pública o, en cas d’absència, demora o negativa del titular,  procedir d’ofici a la seva retirada, en els següents casos : 
@@ -251,11 +247,9 @@ Fora dels casos d’emergència o prestació d’un servei públic puntual, els 
 
 <!-- pàgina 6 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 6 de 55 
 
-EXPEDIENT X2025001331 
 
 
 - **8.7** A les zones on estigui restringit l’accés de vehicles. 
@@ -298,11 +292,9 @@ No es permetrà a les calçades i zones reservades als vianants la realització 
 
 <!-- pàgina 7 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 7 de 55 
 
-EXPEDIENT X2025001331 
 
 
 circulin per la calçada, ho faran el més a prop possible de la vorera, senyalitzaran les maniobres i respectaran en tot moment les normes de circulació com qualsevol altre vehicle. 
@@ -345,11 +337,9 @@ circulin per la calçada, ho faran el més a prop possible de la vorera, senyali
 
 <!-- pàgina 8 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 8 de 55 
 
-EXPEDIENT X2025001331 
 
 
 - **_17.6_** Els conductors i passatgers de motocicletes i de ciclomotors han de portar obligatòriament casc homologat,  correctament cordat i en les condicions idònies per assegurar la seva finalitat protectora. 
@@ -388,7 +378,6 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 9 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 9 de 55 
 
@@ -437,7 +426,6 @@ X2025001331
 
 <!-- pàgina 10 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 10 de 55 
 
@@ -492,11 +480,9 @@ Tota parada estarà sotmesa a les següents normes:
 
 <!-- pàgina 11 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 11 de 55 
 
-EXPEDIENT X2025001331 
 
 
 - **_28.1_** Com a regla general, el conductor no podrà abandonar el vehicle, i si ho fa per motius excepcionals, haurà de tenir-lo a l'abast per a retirar-lo en el mateix moment que sigui requerit o les circumstàncies ho demanin. 
@@ -539,11 +525,9 @@ Queda prohibida la parada:
 
 <!-- pàgina 12 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 12 de 55 
 
-EXPEDIENT X2025001331 
 
 
 ## **_Article 30.- Estacionament_** . 
@@ -588,11 +572,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 13 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 13 de 55 
 
-EXPEDIENT X2025001331 
 
 
 el pas de dues columnes de vehicles. 
@@ -692,7 +674,6 @@ Els titulars de targetes de persones amb discapacitat i mobilitat reduïda i d'a
 
 <!-- pàgina 15 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 15 de 55 
 
@@ -745,11 +726,9 @@ La reserva d'estacionament de transport interurbà de viatgers a les vies urbane
 
 <!-- pàgina 16 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 16 de 55 
 
-EXPEDIENT X2025001331 
 
 
 ## **_Article 43. Contenidors_** . 
@@ -798,11 +777,9 @@ En cap cas i sota cap circumstància els vehicles que realitzin operacions de c�
 
 <!-- pàgina 17 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 17 de 55 
 
-EXPEDIENT X2025001331 
 
 
 ## **_Article 48. - Operacions de càrrega i descàrrega_** 
@@ -847,11 +824,9 @@ La Policia Local podrà procedir a la retirada de vehicles de la via pública i 
 
 <!-- pàgina 18 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 18 de 55 
 
-EXPEDIENT X2025001331 
 
 
    - a la seva retirada de la via, o quan el conductor estigui impossibilitat de conduir i no pugui sol·licitar la retirada del vehicle a persona o empresa. 
@@ -898,11 +873,9 @@ A títol enunciatiu procedeix la retirada d'un vehicle en els següents casos d'
 
 <!-- pàgina 19 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 19 de 55 
 
-EXPEDIENT X2025001331 
 
 
 - **_54.14_** Quan estigui estacionat a una vorera amb el conductor, sempre que el mateix no procedeixi a la immediata retirada del vehicle a requeriment de l'agent. 
@@ -939,7 +912,6 @@ No es cobraran despeses en els casos de sostracció i altres formes d'utilitzaci
 
 <!-- pàgina 20 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 20 de 55 
 
@@ -986,11 +958,9 @@ Per a l'efectiu compliment d'aquestes ordres, es podran imposar sancions coercit
 
 <!-- pàgina 21 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 21 de 55 
 
-EXPEDIENT X2025001331 
 
 
 administratius, conferint-li el termini de 10 dies perquè se'n faci càrrec, previ pagament de les taxes, formuli al legacions o hi renunciï voluntàriament. 
@@ -1080,11 +1050,9 @@ El procediment sancionador  es  regirà  per  les  normes estab      lertes  a  
 
 <!-- pàgina 23 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 23 de 55 
 
-EXPEDIENT X2025001331 
 
 
 procediment administratiu comú a les  Administracions Públiques  i a la  Llei 40/2015, d'1 d'octubre, de règim jurídic del Sector Públic, o a la normativa que en cada moment resulti d'aplicació. 
@@ -1115,9 +1083,7 @@ La present ordenança entrarà en vigor un cop s'hagi publicat completament el s
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 24 de 55 
 
-EXPEDIENT X2025001331 
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 
 ## **_LLISTAT DE SANCIONS_** 
@@ -1135,11 +1101,9 @@ _(Aquest quadre entrerà en vigor l'endemà del dia que finalitzi el termini est
 
 <!-- pàgina 25 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 25 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm<br>LSV|Art<br>35|Ap<br>Su<br>4|b<br>Descripció<br>I<br>AVANÇAR A UN CICLE O CONJUNT D'ELLS SENSE CANVIAR<br>COMPLETAMENT DE CARRIL, EXISTINT A LA CALÇADA MÉS<br>D'UN CARRIL PER SENTIT.|mport<br>200|
@@ -1165,11 +1129,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 26 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 26 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap|Sub|Descripció|Import|
@@ -1197,11 +1159,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 27 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 27 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art|Ap<br>Su|b<br>Descripció<br><br>|Import|
@@ -1230,11 +1190,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 28 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 28 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap|Sub|Descripció<br>I<br>ESTACIONAR<br>REMOLC<br>SEMIREMOLC<br>O<br>CARAVANA|mport|
@@ -1266,11 +1224,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 29 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 29 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap<br>Sub|Descripció<br>I<br>'|mport|
@@ -1295,11 +1251,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 30 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 30 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap|Sub|Descripció<br>Im|port|
@@ -1323,11 +1277,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 31 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 31 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art|Ap|Sub|Descripció<br>I|mport|
@@ -1349,11 +1301,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 32 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 32 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap|Sub|Descripció<br>Im|port|
@@ -1375,11 +1325,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 33 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 33 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap<br>Sub|Descripció<br>|Import|
@@ -1398,11 +1346,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 34 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 34 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap<br>Sub|Descripció<br>|Import|
@@ -1424,11 +1370,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 35 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 35 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap<br>Sub|Descripció|Import|
@@ -1454,11 +1398,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 36 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 36 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap<br>Sub|Descripció<br>I|mport|
@@ -1481,11 +1423,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 37 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 37 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap|Sub|Descripció<br>I|mport|
@@ -1508,11 +1448,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 38 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 38 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap|Sub|Descripció<br>I|mport|
@@ -1534,11 +1472,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 39 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 39 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap|Sub|Descripció|||Import|
@@ -1566,11 +1502,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 40 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 40 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap<br>Sub|Descripció<br>I|mport|
@@ -1595,11 +1529,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 41 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 41 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap<br>Sub|Descripció<br>I|mport|
@@ -1629,11 +1561,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 42 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 42 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm<br>RGC|Art<br><br>72|Ap<br>1|Sub<br>|Descripció<br>I<br>INCOPORAR-SE A LA CIRCULACIÓ PROCEDENT DE LES VIES<br>D'ACCÈS O ZONES DE SERVEI, O D'UNA PROPIETAT<br>LIMÍTROF, SENSE CEDIR EL PAS A ALTRES VEHICLES|mport<br>200|
@@ -1659,11 +1589,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 43 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 43 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap<br>Sub|Descripció|Import|
@@ -1686,11 +1614,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 44 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 44 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap|Sub|Descripció<br>I|mport|
@@ -1714,11 +1640,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 45 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 45 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap|Sub|Descripció<br>I|mport|
@@ -1743,11 +1667,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 46 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 46 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap|Sub|Descripció<br>I|mport|
@@ -1776,11 +1698,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 47 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 47 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap|Sub|Descripció<br>I|mport|
@@ -1811,11 +1731,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 48 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 48 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap|Sub|Descripció<br>Im<br>|port|
@@ -1842,11 +1760,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 49 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 49 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap<br>Sub|Descripció<br>I|mport|
@@ -1869,11 +1785,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 50 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 50 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap<br>Sub|Descripció<br>Im<br> <br> <br> <br>Ó<br> <br>|port|
@@ -1904,11 +1818,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 51 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 51 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap<br>Sub|Descripció<br>Im|port|
@@ -1936,11 +1848,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 52 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 52 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap|Sub|Descripció<br>Im|port|
@@ -1966,11 +1876,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 53 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 53 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art<br>|Ap<br>Sub|Descripció|Import|
@@ -1994,11 +1902,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 54 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 54 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm<br>RGC|Art<br>Ap<br>S<br>153|ub<br>Descripció<br>I<br>NO OBEIR UN SENYAL DE PROHIBICIÓ DE PAS ALS<br>VEHICLES, LA LON GITUD DELS QUALS, INCLOSA LA<br>CÀRREGA, SIGUI SUPERIOR A LA IN DICADA|mport<br>200|
@@ -2029,11 +1935,9 @@ EXPEDIENT X2025001331
 
 <!-- pàgina 55 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 3aa4a0c3-b88f-4ebc-9d9b-0ac54c6a7140 Origen: Ciutadà Identificador document original: ES_L01081000_2025_2970161 Data d'impressió: 22/07/2025 09:52:30 Pàgina 55 de 55 
 
-EXPEDIENT X2025001331 
 
 
 |Norm|Art|Ap|Sub|Descripció|Import|

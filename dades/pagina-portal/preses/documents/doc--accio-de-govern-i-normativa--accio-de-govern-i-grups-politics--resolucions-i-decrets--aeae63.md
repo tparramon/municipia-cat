@@ -69,11 +69,9 @@ _Si els adjudicataris no presenten els documents assenyalats, s’acordarà deix
 
 Vist que amb data 18 de maig de 2017 i registre d’entrada número 1-2017-001101-1 els interessats han presentat: 
 
-Página **2** de **4**
 
 <!-- pàgina 3 -->
 
-Núm. exp: 15/2017 
 
 _1. Autorització per a la consulta d’obligacions tributàries. 2. Resguard de constitució de la garantia definitiva, per un import del 5% de l’adjudicació, equivalent a CENT-SETANTA-CINC EUROS (175’- €), que han estat ingressats al compte  municipal número ES47 2100 8184 002300022161 “LA CAIXA” ._ 
 
@@ -99,11 +97,9 @@ A la vista de tot això, aquesta alcaldia, RESOL:
 
 **_5ª)_** _A l’inici de l’ocupació es farà una acta de lliurament de l’immoble, on s’hi farà constar l’estat del local, el mobiliari i els estris. Igualment, a la finalització de la mateixa es farà una acta de recepció de l’immoble, on s’hi farà constar l’estat en què es retorna el bar, així com l’inventari del mobiliari i l’altres estris que formen part integrant d’aquest. Si l’estat de l’immoble, mobiliari o estris es troben en mal estat que no es degui al transcurs del temps i la seva normal utilització o en falten, es farà constar a l’acta i el concessionari en respondrà._ 
 
-Página **3** de **4**
 
 <!-- pàgina 4 -->
 
-Núm. exp: 15/2017 
 
 **_6ª)_** _Qualsevol clàusula no detallada vindrà regulada per les existents en el plec de condicions que venien regint la concessió, aprovat per la Junta de Govern Local de data 5 de maig de 2015 (drets, obligacions, faltes del concessionari, assegurances, etc)._ 
 
@@ -117,5 +113,4 @@ Així ho decreto i signo a les Preses, data de la signatura electrònica.
 
 Vist i plau En dono fe L’ALCALDE SECRETARIA INTERVENCIÓ Pere Vila Frigola Rafael Berga Vayreda 
 
-Página **4** de **4**
 

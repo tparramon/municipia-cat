@@ -56,7 +56,6 @@ Obert l’acte per la Presidència, es procedeix a tractar els temes inclosos a 
 
 <!-- pàgina 2 -->
 
-JGL230519 
 
 # **1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ.** 
 
@@ -88,7 +87,6 @@ Festa infantil dia 7 de juny a la tarda, al parc del final del Carrer Cruspinera
 
 <!-- pàgina 3 -->
 
-JGL230519 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _2310-48010 “Ajuts Socials”,_ una despesa de 120,00 euros per l'ajut d'ulleres. (Exp. 952/19) 
 
@@ -112,7 +110,6 @@ JGL230519
 
 <!-- pàgina 4 -->
 
-JGL230519 
 
 - Autoritzar una despesa de 2904 euros a càrrec de l’aplicació pressupostària 3370-22609 “Actes i activitats joventut” per a les activitats estiu jove 2019 (Exp. 1038/19) 
 
@@ -134,7 +131,6 @@ JGL230519
 
 <!-- pàgina 5 -->
 
-JGL230519 
 
 8.- Aprovar , a proposta de l’Àrea de Cultura, el preu públic de venda de les miniatures dels gegants de Tiana: 75 euros la parella. (Exp. 1001/19). 
 
@@ -160,7 +156,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 6 -->
 
-JGL230519 
 
 **- Exp. 1052/2019.-** Autoritzar a R.B.B., per realitzar treballs consistents en canvi banyera per plat de dutxa i alicatat. 
 
@@ -188,7 +183,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 7 -->
 
-JGL230519 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -216,7 +210,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 8 -->
 
-JGL230519 
 
 **- Exp. 1007/2019.-** Autoritzar a L.R.N., per realitzar treballs consistents en canvi porta pàrquing. 
 
@@ -240,7 +233,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 9 -->
 
-JGL230519 
 
 **- Exp. 1047/19.-** Autoritzar a Sorea, en representació d'Aigües de Barcelona, de conformitat amb l’informe emès per l’Enginyer Municipal, per realitzar treballs consistents en la instal·lació de canonades d'abastament d'aigua al Camí Baix d'Alella, segons documentació presentada. 
 
@@ -266,7 +258,6 @@ Atès que per part de la Diputació s’ha concedit una subvenció de 3.000 euro
 
 <!-- pàgina 10 -->
 
-JGL230519 
 
 Atès que s’han portat a terme els tràmits davant el Servei d’Ocupació de Catalunya per a la contractació, a l’emparament del Programa Complementari de Millora de l’Ocupabilitat 2019 (2a edició), modalitat línia 1 de suport als plans locals d’ocupació (Codi 19/X/272784) dels següents llocs de treball: auxiliar tècnic/a de cultura; dinamitzador/a de joventut i cultura; auxiliar de jardineria i peó de jardineria. 
 
@@ -294,7 +285,6 @@ Autoritzar a l'empresa Sòlid Building, S.L., de conformitat amb l’informe em�
 
 <!-- pàgina 11 -->
 
-JGL230519 
 
 # **8.- CONVENI AMB L’ASSOCIACIÓ DE GENT GRAN** 
 
@@ -324,7 +314,6 @@ A proposta de l’Àrea d’Atenció a les Persones, s’acorda:
 
 <!-- pàgina 12 -->
 
-JGL230519 
 
 **10.- BASES REGULADORES I CONVOCATÒRIA URGENT PER COBRIR DOS LLOCS DE TREBALL D’INFORMADOR/A DELS PUNTS D’INFORMACIÓ DEL PARC DE LA SERRALDA.** 
 
@@ -354,7 +343,6 @@ Vist l’informe dels serveis tècnics, s’acorda:
 
 <!-- pàgina 13 -->
 
-JGL230519 
 
 2.- Autoritzar una despesa de fins a 5.000 euros, a càrrec de l’aplicació pressupostària 9200.20200 “Lloguer d’edificis per a dependències municipals” per atendre les despeses derivades d’aquest conveni. 3.- Autoritzar a l’Alcaldia per signar quants documents siguin necessaris per a l’efectiu compliment dels anteriors acords, i en especial per a la signatura del conveni indicat. 
 
@@ -378,7 +366,6 @@ Atès que segons resulta de l’informe dels serveis tècnics que consta a l’e
 
 <!-- pàgina 14 -->
 
-JGL230519 
 
 # **14.CONTRACTE DE GESTIÓ DEL SERVEI DE LA DEIXALLERIA** 
 
@@ -406,7 +393,6 @@ Per tot això, s’acorda:
 
 <!-- pàgina 15 -->
 
-JGL230519 
 
 1.- Aprovar el conveni regulador de la cessió de l’exposició “Fets donats”, elaborada amb motiu de la commemoració del Dia Internacional de la Dona del 8 de març de 2019, segons text que consta a l’expedient. 
 

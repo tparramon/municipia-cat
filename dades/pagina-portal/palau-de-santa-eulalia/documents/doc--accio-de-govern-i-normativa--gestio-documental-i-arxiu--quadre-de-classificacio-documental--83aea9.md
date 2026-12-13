@@ -67,7 +67,6 @@ QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx
 
 26/01/20267:56 
 
-QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx 
 
 |||2911|Arrendaments i concessions de nínxols|30/06/2018|||||
 |---|---|---|---|---|---|---|---|---|
@@ -114,13 +113,11 @@ QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx
 |||2763|Organització dejornades,cursos,conferències i tallers||||||
 
 
-2 de 12
 
 <!-- pàgina 3 -->
 
 26/01/20267:56 
 
-QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx 
 
 |||2759|Organització de la Festa Major|||||
 |---|---|---|---|---|---|---|---|
@@ -168,13 +165,11 @@ QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx
 |||1762|Impost sobre construccions,instal·lació i obres(ICIO)|||||
 
 
-3 de 12
 
 <!-- pàgina 4 -->
 
 26/01/20267:56 
 
-QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx 
 
 |||1763|Impost sobre l'increment de valor dels terrenys de naturalesa urbana<br>(plusvàlua)|||||TAAD 600|
 |---|---|---|---|---|---|---|---|---|
@@ -221,13 +216,11 @@ QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx
 |||1631|Suplements de crèdit delpressupostgeneral|||||TAAD 604|
 
 
-4 de 12
 
 <!-- pàgina 5 -->
 
 26/01/20267:56 
 
-QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx 
 
 ||SUBVENCIONS|2244|Subvencions atorgadesperpart de la corporació local||Entradagenèrica<br>TAAD 745|
 |---|---|---|---|---|---|
@@ -274,13 +267,11 @@ QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx
 |||2469|Autoritzacions per mantenir les franges de seguretat al voltant de xarxes<br>elèctriques o urbanitzacions(tallafocs)|||
 
 
-5 de 12
 
 <!-- pàgina 6 -->
 
 26/01/20267:56 
 
-QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx 
 
 ||PLANS MILLORA AMBIENTAL|2467|Campanyes deprevenció d'incendis|01/07/2019|||
 |---|---|---|---|---|---|---|
@@ -323,13 +314,11 @@ QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx
 |||1015|Cessaments de regidors||||
 
 
-6 de 12
 
 <!-- pàgina 7 -->
 
 26/01/20267:56 
 
-QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx 
 
 |||1166|Constitució degrups municipals i nomenament deportaveus|||||
 |---|---|---|---|---|---|---|---|
@@ -377,13 +366,11 @@ QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx
 |||2703|Eleccions de membres a tribunal dejurat|01/07/2019|||TAAD 630|
 
 
-7 de 12
 
 <!-- pàgina 8 -->
 
 26/01/20267:56 
 
-QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx 
 
 ||2717|Eleccions municipals||||TAAD 633|
 |---|---|---|---|---|---|---|
@@ -433,13 +420,11 @@ QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx
 ||2614|Horaris comercials|01/07/2019||||
 
 
-8 de 12
 
 <!-- pàgina 9 -->
 
 26/01/20267:56 
 
-QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx 
 
 |||2519|Inspeccions sanitàries: piscines, sorrals, torrents, fonts naturals i zones<br>esportives|||TAAD 710|
 |---|---|---|---|---|---|---|
@@ -486,13 +471,11 @@ QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx
 ||OFERTA OCUPACIO|1454|Oferta Pública d'Ocupació||||
 
 
-9 de 12
 
 <!-- pàgina 10 -->
 
 26/01/20267:56 
 
-QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx 
 
 ||PLANTILLA|1455|Plantilla delpersonal|||||
 |---|---|---|---|---|---|---|---|
@@ -538,13 +521,11 @@ QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx
 |||2940|Programes de seguretat ciutadana|01/07/2019||||
 
 
-10 de 12
 
 <!-- pàgina 11 -->
 
 26/01/20267:56 
 
-QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx 
 
 |||2862|Ajuts al menjador||||TAAD 541|
 |---|---|---|---|---|---|---|---|
@@ -592,13 +573,11 @@ QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx
 ||LLIC OBRES|3043|Llicènciesper instal·lació d'infraestructures de serveis|30/06/2018||Entradagenèrica||
 
 
-11 de 12
 
 <!-- pàgina 12 -->
 
 26/01/20267:56 
 
-QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx 
 
 |||2420|Llicències per constitució o modificació d'un règim de propietat horitzontal.<br>Justificar? Perquè no la 2436?|30/06/2020|||
 |---|---|---|---|---|---|---|
@@ -627,5 +606,4 @@ QdC_SERIES DOCUMENTALS eSET_20200630 (9).xlsx
 ||REHABILITACIO HABITATGES|2456|Ajutsper rehabilitar habitatges||||
 
 
-12 de 12
 

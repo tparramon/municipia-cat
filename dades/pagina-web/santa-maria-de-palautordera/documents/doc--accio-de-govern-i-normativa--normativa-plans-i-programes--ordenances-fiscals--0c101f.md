@@ -90,7 +90,6 @@ La quota a satisfer per aquesta taxa s’obté de l’aplicació de les tarifes 
 |---|---|
 
 
-O.F. 25 
 
 2
 
@@ -136,7 +135,6 @@ Si els danys fossin irreparables, l’Ajuntament entitat serà indemnitzat en qu
 
 No es podrà condonar total ni parcialment les indemnitzacions i reintegrament a què es refereix el 
 
-O.F. 25 
 
 3
 
@@ -181,5 +179,4 @@ El secretari, Vist i Plau, L’alcalde, Jose Jiménez Muñoz Jordi Xena i Ibàñ
 Ajuntament de
 Li Santa Maria de Palautordera
 
-O.F. 25
 

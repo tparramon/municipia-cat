@@ -70,7 +70,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 Li
 
-Ajuntament de Baix Pallars
 
 6.- Informes d'Alcaldia.
 7.- Precs i preguntes.
@@ -114,7 +113,6 @@ ordenant la seva inscripció al Llibre d'Actes creat a l'efecte.
 
 SEGON.- RELACIÓ DE DECRETS D'ALCALDIA.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -122,7 +120,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 Es presenta als membres de la Corporació la relació de Decrets d'Alcaldia dictats
 des de la darrera sessió plenària, la qual ha estat lliurada juntament amb la
@@ -235,16 +232,13 @@ Sol:licitud d'ajut a la Diputació de Lleida per "Contractació
 de personal pel desenvolupament turístic i cultural del
 municipi de Baix Pallars"
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 
-ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 18/2016 16/02/16 Liquidació de la taxa per ocupació o aprofitament especial
 del sòl, subsòl i vol de la via pública per a empreses
@@ -292,8 +286,6 @@ número 6871, de data 14 de maig de 2015.
 Vist que per acord del Ple de l'Ajuntament de Baix Pallars, en sessió extraordinària,
 celebrada el dia 27 d'abril de 2015, va acordar ratificar la dissolució del Consorci de
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
@@ -302,7 +294,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ss
 
-Ajuntament de Baix Pallars
 
 Gerri de la Sal per mutu acord de les parts consorciades, amb efectes del dia 31 de
 març de 2015, i la liquidació elaborada per la Sra. Aroa Yagúe Medina.
@@ -349,15 +340,12 @@ membres que integren la Corporació, acorda:
 Primer.- Aprovar la recepció global dels actius i dels passius del Consorci de Gerri
 de la Sal, per import de 126.713,48 euros, segons consta en els antecedents.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 Segon.- Comunicar el present acord a la Generalitat de Catalunya als efectes de
 tramitar la corresponent baixa a l'inventari del Consorci de Gerri de la Sal.
@@ -403,7 +391,6 @@ Tercer.- Facultar al Sr. Alcalde o membre de la Corporació en qui delegui, tan
 CINQUÈ.- MOCIÓ PER AL MANTENIMENT DEL SERVEI D'EMERGÈNCIES
 HELITRANSPORTADES.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -411,7 +398,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 Atès que el dia 23 d'octubre de 2015 l'Ajuntament de la Seu d'Urgell, a proposta
 del Grup Municipal d'Esquerra Republicana de Catalunya en aquesta ciutat, va
@@ -459,15 +445,12 @@ de Comptes de l'Ajuntament de Baix Pallars integrada pels membres seguents:
 
 — Vocals: Jordi Canut Bartra i Ramon Ros Laguia.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 — Secretari: La Secretària de l'Ajuntament o funcionari en qui delegui.
 
@@ -520,7 +503,6 @@ ples
 
 C/ Sant Sebastià, 1 - 25590 — Gerri de la Sal Tel. 973662049 R9X/ Pey es
 
-ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.

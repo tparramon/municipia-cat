@@ -88,7 +88,6 @@ Es proposa al Ple l’aprovació de les actes  de les sessions
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE LES LLOSSES Ctra. C-26 km. 181,6 17512 Les Llosses 
 
 
 <mark>Vots en contra 0 Abstencions 0</mark> 
@@ -141,7 +140,6 @@ Una vegada emès l’informe favorable per part de secretaria intervenció;
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE LES LLOSSES Ctra. C-26 km. 181,6 17512 Les Llosses 
 
 
 **3.** En cas de no presentar-se reclamacions, l’acord serà ferm. En cas contrari, el Ple disposarà del termini d’un mes, comptat des de la finalització del període d’exposició pública, per resoldre-les. 
@@ -182,7 +180,6 @@ Es proposa al Ple l’adopció **dels ACORDS següents** :
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE LES LLOSSES Ctra. C-26 km. 181,6 17512 Les Llosses 
 
 
 <mark>Vots en contra 0 Abstencions 0</mark> 
@@ -225,7 +222,6 @@ Tipus de contracte: Obra
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE LES LLOSSES Ctra. C-26 km. 181,6 17512 Les Llosses 
 
 
 Subtipus del contracte: Obra pública  arranjament  mur i pavimentació de la plaça 
@@ -268,7 +264,6 @@ Examinada la documentació que l'acompanya, vist l'informe de Secretaria, la pro
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE LES LLOSSES Ctra. C-26 km. 181,6 17512 Les Llosses 
 
 
 **CINQUÈ** Designar com a responsable del contracte a  l’arquitecte municipal com a director d’obres el senyor Lluís Jordà 
@@ -316,7 +311,6 @@ Assabentats
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE LES LLOSSES Ctra. C-26 km. 181,6 17512 Les Llosses 
 
 
 # **<u>7. Donar compte de l’execució trimestral del 2T  2019</u>** 
@@ -351,7 +345,6 @@ Assabentats
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE LES LLOSSES Ctra. C-26 km. 181,6 17512 Les Llosses 
 
 
 # **<u>8. Donar  compte del Decret d’aprovació del pla de disposició de Fons  (182/2019)</u>** 
@@ -396,7 +389,6 @@ D’acord l’art.16 de l’Ordre HAP/2105/2012, d’1 d’octubre, de subminist
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DE LES LLOSSES Ctra. C-26 km. 181,6 17512 Les Llosses 
 
 
 establir un ordre de prioritat en l’expedició de les ordres de pagament per tal d’ajustar els pagaments de la Tresoreria a les disponibilitats líquides d’efectiu. 
@@ -443,7 +435,6 @@ Inclou els pagaments corresponents a interessos del deute imputables al Capítol
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DE LES LLOSSES Ctra. C-26 km. 181,6 17512 Les Llosses 
 
 
 <u>2n. Els pagaments corresponents a crèdits del Capítol 1. Despeses de Personal:</u> 
@@ -480,7 +471,6 @@ AJUNTAMENT DE LES LLOSSES Ctra. C-26 km. 181,6 17512 Les Llosses
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DE LES LLOSSES Ctra. C-26 km. 181,6 17512 Les Llosses 
 
 
 Excepcionalment, es podran efectuar pagaments concrets amb xec, en virtut d'una norma, d’una sentència o dels contractes, convenis o resolucions que els siguin d'aplicació. El procediment de pagaments a justificar és un procediment excepcional i haurà d'estar motivat i justificat prèviament, de conformitat amb les bases d'execució del pressupost. 
@@ -515,7 +505,6 @@ S'estableixen terminis específics per al pagament de les següents obligacions:
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT DE LES LLOSSES Ctra. C-26 km. 181,6 17512 Les Llosses 
 
 
 - Els pagaments no pressupostaris per retencions practicades en nòmina, excepte l'impost sobre la renda de les persones físiques i les quotes a la Seguretat Social, es pagaran dins el període legal de pagament. 
@@ -603,7 +592,6 @@ Assabentats
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT DE LES LLOSSES Ctra. C-26 km. 181,6 17512 Les Llosses 
 
 
 # **<u>10. Donar compte de les Obligacions reconegudes i pagaments realitzats el darrer</u>** 
@@ -662,7 +650,6 @@ La Regidora  Sra. Marina Puigcorbé Sabata Esmenta que ha tingut converses amb d
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT DE LES LLOSSES Ctra. C-26 km. 181,6 17512 Les Llosses 
 
 
 El Regidor Sr Joan Sala Vernet diu que recentment ha passejat al Torrent de la Cabana i que pot manifestar que estava en molt bon estat i creu que és un model ha seguir. 

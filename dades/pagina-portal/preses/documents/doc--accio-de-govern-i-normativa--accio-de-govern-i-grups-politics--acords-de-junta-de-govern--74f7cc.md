@@ -54,7 +54,6 @@ Página **1** de **51**
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 7. Proposta d'aprovació d'una devolució de 2 trimestres, per baixa definitiva, de l'IVTM 2017 de la motocicleta amb matrícula [...]RS a favor del Sr. JMOS. 
 
@@ -90,11 +89,9 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 
 
 23. Punts d’urgència. 
 
-Página **2** de **51**
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 ### 24. Precs i preguntes. 
 
@@ -122,11 +119,9 @@ L’Alcalde comenta el despatx oficial, d’acord amb el llistat d’assentament
 
 2.5 Dos veïns de la ctra. d’Olot a la zona del barri de bosc de Tosca han manifestat la seva queixa per l’excés de soroll, trànsit i velocitat dels vehicles que circulen per la zona, arrel de l’obertura dels túnels de Bracons i la no construcció de la variant. Es demana que l’Ajuntament sancioni, instal·li un radar, panells lluminosos i semàfor intel·ligent. Tractant-se d’una infraestructura propietat de la Generalitat s’acorda traslladar l’escrit al Departament de Carreteres de la Generalitat. 
 
-Página **3** de **51**
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 2.6 S’ha rebut una instància interessant un espai on poder estacionar un camióhabitatge durant un màxim de dos mesos. S’acorda denegar l’autorització en no disposar l’Ajuntament de cap espai amb els serveis propis d’un “caravàning”. 
 
@@ -150,11 +145,9 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 
 
 3.6 Visita del Jurat de Viles Florides, als quals s’ha posat al corrent de les noves intervencions municipals al pati de Ca les Monges, i terrassa de l’Ajuntament (jardineres) i al parc de la Bòbila. 
 
-Página **4** de **51**
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 3.7 S’han traslladat els projectes d’adequació del parc de la Bòbila realitzats pels alumnes d’aquest centre al Sr. TA i a l’empresa Parcs 2000, per tal que determinin com es poden dur  a la pràctica. 
 
@@ -184,11 +177,9 @@ Vist que per motius d’urgència l’Alcaldia va aprovar els decrets que es rel
 
 - **_Decret d'Alcaldia núm. 19/2017, de data 20 de juny de 2017_** : Mitjançant aquest Decret s’exclou la mercantil EXCAVACIONES AMPURDAN, S.L, del procediment de licitació de l'obra de construcció i manteniment de les instal·lacions de la piscina municipal de les Preses i requeriment a ARTEA MEDIAMBIENTAL, S.L. 
 
-Página **5** de **51**
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 - **_Decret d'Alcaldia núm. 20/2017, de data 21 de juny de 2017_** : Mitjançant aquest Decret s’aprova definitivament els aspirants admesos a la convocatòria per a la selecció d'un lloc de treball d'oficial 1a. de la brigada municipal. 
 
@@ -216,11 +207,9 @@ _Segon.-_ Fer constar que, de conformitat amb el que disposa l’article 24 de R
 
 El lloc de cobrament es farà a l’Àrea de recaptació de l’Ajuntament de les Preses, per transferència bancària o per domiciliació bancària. 
 
-Página **6** de **51**
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 Finalitzat el termini assenyalat, els rebuts que no hagin estat liquidats seran exigits pel procediment d’apremi i meritarà recàrrec de constrenyiment, interès de demora i les costes que es produeixin. 
 
@@ -263,11 +252,9 @@ _Segon_ .- Comunicar el present acord als Serveis de Recaptació i Intervenció 
 
 _Tercer_ .- Notificar el present acord a l’interessat. 
 
-Página **7** de **51**
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 ### **8. Proposta d'aprovació d'una devolució de 2 trimestres de l'IVTM 2017, per baixa definitiva per exportació, a favor de la Sra. AN.** 
 
@@ -311,11 +298,9 @@ Vista la instància presentada en data  30 de juny de 2017 (RE núm. 1-2017-0014
 
 Vist els rebuts pendents de cobrament següents: 
 
-Página **8** de **51**
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 
 Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
@@ -353,11 +338,9 @@ f) Lloc, data i signatura del peticionari.
 
 3. El termini màxim per resoldre les sol·licituds d'ajornament i fraccionament és de 6 mesos. Transcorregut aquest termini sense que hagin estat resoltes de manera expressa, aquelles s'entendran desestimades. 
 
-Página **9** de **51**
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 4. Quan la sol·licitud de fraccionament es presenti en període voluntari, si al final d'aquest termini està pendent de resolució, no es dictarà la providència de constrenyiment. Quan es presenti en període executiu, se suspendran cautelarment les actuacions de cobrament fins a la resolució de la sol·licitud. 
 
@@ -391,11 +374,9 @@ _Quart.-_ Notificar aquest acord a l’interessat.
 
 ### **10. Proposta d'aprovació d'un fraccionament de l'IBI i ARBITRIS 2016 i de l'IBI, ARBITRIS i IVTM 2017, a favor del Sr. IAS.** 
 
-Página **10** de **51**
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 Vista la instància presentada en data  29 de juny de 2017 (RE núm. 1-2017-001446-1), pel Sr. IAS, amb NIF núm. [...]994L, on sol·licita el fraccionament sobre les quotes d’IBI i les quotes d’arbitris, en relació a la finca amb referència cadastral número Urbana [...]1HL de l’habitatge situat a CR CAMP DEL PRAT, [...], corresponents als exercicis 2016 i 2017, i les quotes d’IVTM corresponents a l’exercici 2017. 
 
@@ -428,11 +409,9 @@ d) Motiu de la petició.
 
 e) Garantia que s'ofereix. 
 
-Página **11** de **51**
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 f) Lloc, data i signatura del peticionari. 
 
@@ -463,11 +442,9 @@ _Primer.-_ Estimar la sol·licitud presentada pel senyor IAS, i alhora, aprovar 
 |5|20/12/2017|121,13 €|0,00 €|121,13 €|
 
 
-Página **12** de **51**
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 ||**_TOTAL:_**|**_605,65 €_**|**_0,00 €_**|**_605,65 €_**|
 |---|---|---|---|---|
@@ -501,11 +478,9 @@ Terminis **:**
 
 Ajornament Fraccionament - deutes entre 150,00 € i 3.000,00 €: 6 mesos 2 terminis 
 
-Página **13** de **51**
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 - deutes entre 3.000,01 € i 6.000,00 €: 
 
@@ -551,11 +526,9 @@ Vist l’article 43.1 de l’ordenança fiscal general núm. 1 reguladora de la 
 
 Atès que un cop revisades les dades que consten a l’Ajuntament i la petició formulada pel senyor PCP es considera plenament justificada la seva sol·licitud i suficients els motius al·legats. 
 
-Página **14** de **51**
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -588,7 +561,6 @@ Vist els rebuts pendents de cobrament següents:
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
@@ -622,11 +594,9 @@ f) Lloc, data i signatura del peticionari.
 
 4. Quan la sol·licitud de fraccionament es presenti en període voluntari, si al final d'aquest termini està pendent de resolució, no es dictarà la providència de constrenyiment. Quan es presenti en període executiu, se suspendran cautelarment les actuacions de cobrament fins a la resolució de la sol·licitud. 
 
-Página **16** de **51**
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 5. L'atorgament d'un fraccionament no pot comportar la devolució d'ingressos ja recaptats, i aquests tindran sempre la consideració de primer pagament a compte.” 
 
@@ -658,11 +628,9 @@ _Quart.-_ Notificar aquest acord a l’interessat.
 
 **13. Proposta d'acord d'unes baixes de rebuts del padró d'arbitris 2017 i altes de noves liquidacions.** 
 
-Página **17** de **51**
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 Vist que, en data 17 de maig de 2017 la Junta de la Junta de govern local, en la sessió ordinària, va aprovar el padró i llistes cobratòries de la taxa d’exaccions municipals per a l’any 2017. 
 
@@ -723,11 +691,9 @@ _Quart.-_ Notificar el present acord als interessats.
 
 Vista la resolució de la directora de l’Àrea de Gestió Tributària i Recaptació de Xaloc de data 8 de juny de 2017, amb registre d’entrada a l’ajuntament el dia 20 de juny de 2017, (REN núm. 1-2017-001360-1), mitjançant la qual DECLARA el deute provisionalment extingit per la quantitat de 1.408,69€, que correspon a principal, mentre no es rehabiliti dins del termini de prescripció, de conformitat amb els articles 
 
-Página **18** de **51**
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 61 i següents del reglament general de recaptació (RD 939/2005); i APROVA l’expedient de baixa per insolvència. 
 
@@ -735,11 +701,9 @@ Vist el llistat d’expedients executius fallits següents:
 
 - [...] 
 
-Página **19** de **51**
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 Ateses les determinacions del Reial Decret Legislatiu 2/2004, pel qual s’aprova el Text refós de la Llei reguladora de les Hisendes Locals; de la Llei estatal 58/2003, General Tributària i de la Llei estatal 39/2015, de l’1 d’octubre del Procediment Administratiu comú de les Administracions públiques. 
 
@@ -773,11 +737,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 _Primer.-_ Aprovar la relació de baixes dels rebuts elaborada per l’Àrea de Recaptació d’aquest Ajuntament, per un import total de 216,32€. 
 
-Página **20** de **51**
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 _Segon.-_ Aprovar la relació de liquidacions, elaborada per l’Àrea de Recaptació d’aquest Ajuntament, per un import total de 216,32€. 
 
@@ -817,11 +779,9 @@ Segon.- Encomanar i facultar al Sr. alcalde per realitzar totes les gestions nec
 
 Mitjançant instància amb registre d’entrada 1-2017-001251-1 de data 09/06/2017 l’arquitecte AVT, en representació del Sr. XVR sol·licita llicència d’obres per a la 
 
-Página **21** de **51**
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 construcció d’un habitatge unifamiliar a la carretera de Bellaire [...] de les Preses (CC de Bellaire), amb referència cadastral [...]0GZ. 
 
@@ -851,11 +811,9 @@ Conforme disposen els articles 21.1.q) de la Llei 7/1985, de 2 d’abril, regula
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
-Página **22** de **51**
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 _Primer.-_ Atorgar llicència d’obra a Sr. XVR, per a la construcció d’un habitatge unifamiliar a la carretera de Bellaire [...] de les Preses (CC), amb correspondència cadastral [...]0GZ, L’obra s’haurà d’ajustar al projecte bàsic redactat per l’arquitecte AVT (maig de 2017) i a les següents condicions: 
 
@@ -885,11 +843,9 @@ _Cinquè -_ Advertir que les condicions generals per a la present llicència d�
 
 **2** - L’execució de les obres que empara la present llicència, amb tot allò no regulat expressament en aquestes condicions generals i a les particulars, s’haurà d’adaptar el que estableixen la llei i les ordenances Municipals. Aquesta llicència no eximeix el sol·licitant d’obtenir d’altres administracions, les llicències que legalment corresponguin. 
 
-Página **23** de **51**
 
 <!-- pàgina 24 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 **3** - El **termini de vigència** de la llicència es comptarà a partir de la notificació a l’interessat de l’acord de concessió adoptat per la junta de govern, llevat que el propi interessat sol·licités per escrit el contrari i es resolgués favorablement aquesta petició. 
 
@@ -915,11 +871,9 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 
 
 **14** - En lloc visible de l’obra, haurà de figurar el **cartell** que es lliura amb la corresponent llicència. La infracció d’aquesta condició donarà lloc als perjudicis legals que causi. 
 
-Página **24** de **51**
 
 <!-- pàgina 25 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 **15** - Una vegada acabada l’obra l’interessat en el termini legal, haurà d’efectuar la corresponent **declaració d’alta** o variació de les condicions físiques de la finca, a efectes de la seva tributació en al **contribució** per riquesa urbana. 
 
@@ -941,11 +895,9 @@ Amb data 27 de juny de 2017 l’arquitecte tècnic municipal ha informat favorab
 
 Amb data 29 de juny de 2017 el secretari municipal ha informat favorablement la concessió de la llicència municipal interessada pel que fa a la legalització del porxo i desfavorablement pel que fa a la construcció de la tanca. 
 
-Página **25** de **51**
 
 <!-- pàgina 26 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 De la documentació que integra l'expedient s'infereix que l'actuació projectada, pel que fa a la legalització del porxo és correcta i ajustada a dret per tal com s'adequa a la normativa del Pla Especial de la Zona Volcànica de la Garrotxa i a les prescripcions i requisits exigits per  les vigents Normes Subsidiàries de Planejament de les Preses, aprovades definitivament per la Comissió Territorial d’Urbanisme de Girona en data 4 de desembre de 2002 (i Text refós aprovat pel Ple municipal en data 29 d’abril de 2003 i aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004. 
 
@@ -971,11 +923,9 @@ _Segon.-_ Advertir que les condicions generals per a la present llicència són 
 
 **4** - Les obres hauran de concloure’s abans que s’esgoti el **termini de vigència** de la llicència que s’assenyalarà en concedir-se. Aquestes obres comprenen els interiors i a més les corresponents a les façanes. No es permetrà que les obres restin sense acabar, almenys en la seva part exterior. Si així esdevingués, l’autoritat Municipal adoptarà les disposicions que calguin per posar-hi remei, i podrà ordenar que se’n executin les indispensables per personal al servei de l’ajuntament, amb càrrec a l’interessat. 
 
-Página **26** de **51**
 
 <!-- pàgina 27 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 **5** - La comissió de govern podrà autoritzar, en casos justificats una o més **prorrogues** , sempre que l’interessat ho sol·liciti abans de finir el termini que es troba en curs i s’acreditin les taxes corresponents. De no existir pròrroga la llicència estarà caducada en acabar el termini de vigència, assenyalat a l’esmentada llicència. 
 
@@ -1007,11 +957,9 @@ _Tercer.-_ Liquidar l’import de **440,41 euros** en concepte de: “taxa per l
 
 Mitjançant instància amb registre d’entrada núm. (RE núm. 903/2017), de data 11 de maig de 2017 el Sr. ERSG, sol·licita una llicència d’obres per enrajolar el pati amb gres d’Aragó o similar a l’existent i ampliar el coronament d’un mur lateral que acompanya la vorera amb pedra tosca, de l'habitatge ubicat a l'Avda. de la zona esportiva [...] de les Preses (amb referència cadastral [...]UW). 
 
-Página **27** de **51**
 
 <!-- pàgina 28 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 Amb la sol·licitud acompanya fotografies del lloc on s’ha d’executar l’obra i pressupostos emesos per l’empresa S.Piella 79. 
 
@@ -1037,11 +985,9 @@ Segon - Advertir a l’interessat que el termini per iniciar les obres és d’u
 
 _Tercer.-_ Advertir a l’interessat que si en el transcurs d’algun dels dos terminis sense haver començat les obres o bé sense haver-les acabat, comportarà la caducitat de la present llicència. Havent caducat la llicència, les obres no es podran iniciar ni prosseguir si no se’n demana i se n’obté una de nova. 
 
-Página **28** de **51**
 
 <!-- pàgina 29 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 _Quart. -_ Fer avinent a l’interessat que, per tal de donar compliment al que regeix en matèria de Seguretat i Salut, caldrà que el propi industrial que realitzarà l’obra, efectuï l’avaluació de riscos i adopti les mesures que calgui. 
 
@@ -1069,11 +1015,9 @@ _Cinquè.-_ Advertir que les condicions generals per a la present llicència d�
 
 **11** - El davant de la casa o del solar on es realitzin les obres de nova construcció, o que afectin la façana o part anterior de la coberta, es tancaran sempre amb un **clos** 
 
-Página **29** de **51**
 
 <!-- pàgina 30 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 **de protecció** , de fusta, maó o metàl·lic, que no impedeixi el trànsit públic. Les **bastides** hauran de reunir les condicions mínimes de seguretat previstes en la legislació vigent. 
 
@@ -1107,11 +1051,9 @@ Consta informe favorable emès per l’arquitecte tècnic municipal en data 27/0
 
 Consta informe  emès pel secretari municipal en data  29/06/2017. 
 
-Página **30** de **51**
 
 <!-- pàgina 31 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 De la documentació que integra l'expedient s'infereix que l'actuació projectada és correcta i ajustada a dret  per tal com s'adequa plenament a les prescripcions i requisits exigits per  les vigents Normes Subsidiàries de Planejament de les Preses, aprovades definitivament per la Comissió Territorial d’Urbanisme de Girona en data 4 de desembre de 2002 (i Text refós aprovat pel Ple municipal en data 29 d’abril de 2003 i aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004. 
 
@@ -1143,11 +1085,9 @@ _Sisè_ .- Advertir que les condicions generals per a la present comunicació d�
 
 **1** - La llicència s’atorga fent **excepció del dret de propietat i sense perjudici de tercers** , i sens perjudici de les autoritzacions necessàries d’acord amb la legislació sectorial. 
 
-Página **31** de **51**
 
 <!-- pàgina 32 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 **2** - L’execució de les obres que empara la present llicència, amb tot allò no regulat expressament en aquestes condicions generals i a les particulars, s’haurà d’adaptar el que estableixen la llei i les ordenances Municipals. Aquesta llicència no eximeix el sol·licitant d’obtenir d’altres administracions, les llicències que legalment corresponguin. 
 
@@ -1177,11 +1117,9 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 
 
 _Setè.-_ Liquidar l’import de **90,21 euros** en concepte de: “taxa per la tramitació d’expedients de llicències urbanístiques, d’acord amb la vigent Ordenança fiscal núm.13”, “impost sobre construccions, instal·lacions i obres, d’acord amb la vigent 
 
-Página **32** de **51**
 
 <!-- pàgina 33 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 Ordenança fiscal núm. 5”, “taxa per l’ocupació o aprofitament especial de la via pública, d’acord amb la vigent Ordenança fiscal núm. 19”. 
 
@@ -1209,11 +1147,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 _Primer.-_ Donar-se per assabentat de la comunicació d’obra efectuada en data 08/06/2017 pel Sr. DSP, D.N.I [...]10-T consistent en la _“Col·locació –aplacat - de pedra a façana frontal, lateral i tanca exterior de la casa unifamiliar aïllada del c/Clavell [...] de les Preses”._ 
 
-Página **33** de **51**
 
 <!-- pàgina 34 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 _Segon.-_ Advertir a l’interessat que, un cop efectuada la comunicació, l’obra es pot iniciar sota la seva única i exclusiva responsabilitat. 
 
@@ -1241,11 +1177,9 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 **9** - El titular de la llicència haurà de construir al seu càrrec la **vorera** , segons el model, rasant i amplada que figura a la corresponent ordenança reguladora de la zona. En cas de construir-se un **gual** per a l’entrada i sortida de vehicles, s’haurà de sol·licitar l’oportuna llicència. 
 
-Página **34** de **51**
 
 <!-- pàgina 35 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 **10** - Quan per causes imperioses de l’obra emparada per la present llicència s’hagi d’ **ocupar la via pública** , amb materials, grues, bastides, contenidors, instal·lacions, etc.... així com interrompre la normal circulació pel carrer o vorera, s’haurà de sol·licitar el corresponent permís, quedant el contractista sotmès a la legislació vigent en la matèria i a les ordres que en aquest sentit li transmeti l’Agutzil Municipal. 
 
@@ -1273,11 +1207,9 @@ Amb la instància acompanya declaració responsable i pressupost de l’empresa 
 
 Consta informe favorable emès per l’arquitecte tècnic municipal en data 27/06/2017. 
 
-Página **35** de **51**
 
 <!-- pàgina 36 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 Consta informe  emès pel secretari municipal en data 30/06/2017. 
 
@@ -1305,11 +1237,9 @@ _Cinquè.-_ Advertir que les condicions generals per a la present comunicació d
 
 **2** - L’execució de les obres que empara la present llicència, amb tot allò no regulat expressament en aquestes condicions generals i a les particulars, s’haurà d’adaptar el que estableixen la llei i les ordenances Municipals. Aquesta llicència no eximeix el 
 
-Página **36** de **51**
 
 <!-- pàgina 37 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 sol·licitant d’obtenir d’altres administracions, les llicències que legalment corresponguin. 
 
@@ -1335,11 +1265,9 @@ sol·licitant d’obtenir d’altres administracions, les llicències que legalm
 
 **13** - L’import dels drets que aquesta llicència pot comportar, l’interessat haurà d’ingressar-lo a la **dipositaria municipal** abans del dia 20 del mes següent al d’aquesta notificació, en conformitat en el que disposa el reglament general de recaptació, sense perjudici d’aplicació dels recàrrecs de pròrroga i apressament consegüents si no ho efectua en l’esmentat termini. 
 
-Página **37** de **51**
 
 <!-- pàgina 38 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 **14** - En lloc visible de l’obra, haurà de figurar el **cartell** que es lliura amb la corresponent llicència. La infracció d’aquesta condició donarà lloc als perjudicis legals que causi. 
 
@@ -1367,11 +1295,9 @@ D'acord amb la normativa aplicable:
 
 Llei 10/2001, de 13 de juliol, d'arxius i documents. Decret 13/2008, de 22 de gener, sobre accés, avaluació i tria de documents. 
 
-Página **38** de **51**
 
 <!-- pàgina 39 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 Ordre  de  15  d'octubre  de  1992, per  la  qual  s'aproven  els  criteris  generals d'avaluació i tria de documentació i el model de proposta corresponent. Ordre de 8 de febrer de 1994, per la qual s'aproven normes per a l'aplicació de les Taules d'Avaluació Documental. 
 
@@ -1399,11 +1325,9 @@ _Segon – Aprovar l’obra complementària d’adequació de l’espai destinat
 
 _Tercer - Aprovar el plec de clàusules administratives que regiran el contracte d'obres, el qual preveu la possibilitat que els licitadors puguin millora la seva oferta, mitjançant l’execució a càrrec seu i dins del_ 
 
-Página **39** de **51**
 
 <!-- pàgina 40 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 _preu del contracte de l’obra de condicionament de l’espai amb destí a aparcament de vehicles a realitzar al sector del Camp del Prat._ 
 
@@ -1431,11 +1355,9 @@ ARTEA MEDIAMBIENAL, S.L (15.05.2017) PERE BOADA COMAS,S.L (16.05.2017 – CORREU
 
 De conformitat amb el què disposa l’article 152.3 de la Llei de Contractes del Sector Públic en relació a l’article 85 del RD 1098/2001, de 12 d’octubre, pel qual s’aprova el Reglament de Contractes de les Administracions Públiques i atès que l’oferta presentada per EXCAVACIONES AMPURDAN, S.L, era inferior en menys de deu unitats percentuals a la mitjana aritmètica de les ofertes presentades es va acordar donar-li audiència per tal que justifiqués la valoració de la seva oferta i en precisés les 
 
-Página **40** de **51**
 
 <!-- pàgina 41 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 condicions, amb caràcter previ a formular proposta d’adjudicació del contracte a l’òrgan de contractació. 
 
@@ -1459,11 +1381,9 @@ _— El Reial decret 817/2009, de 8 de maig, pel qual es desenvolupa parcialment
 
 _—El Reglament General de la Llei de Contractes de les Administracions Públiques, aprovat pel Reial decret 1098/2001, de 12 d'octubre (articles vigents després de l'entrada en vigor del Reial decret 817/2009, de 8 de maig)._ 
 
-Página **41** de **51**
 
 <!-- pàgina 42 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 _— La Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques._ 
 
@@ -1489,11 +1409,9 @@ Vist que, en data 17 de maig de 2017 la Junta de la Junta de govern local, en la
 
 Vist que en data 1 de juny de 2017 es va signar el contracte administratiu especial per l’explotació del servei de bar restaurant i punt de suport en la gestió de la zona 
 
-Página **42** de **51**
 
 <!-- pàgina 43 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 esportiva de les Preses, d’una part el Sr. Pere Vila Frigola Alcalde-President i d’altra part el Sr. FPE i la Sra. MSG, els qual actuen en qualitat de socis de l’empresa TOSCA SC, amb NIF J55293799 i domicili al C. President Terradellas, 9 de les Preses. 
 
@@ -1531,11 +1449,9 @@ Vist que, juntament amb l’escrit esmentat l’interessat va presentar una mem�
 
 Vist que posteriorment mitjançant un nou escrit que va tenir registre d’entrada a l’Ajuntament el dia 04/07/2017 (R.E 1-2017-001477-1) l’Associació de Veïns del Bosc 
 
-Página **43** de **51**
 
 <!-- pàgina 44 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 de Tosca i Sant Miquel del Corb, representada per la Sra. EGV, NIF […]4-Q ha presentat nova documentació complementària. 
 
@@ -1565,11 +1481,9 @@ Decret 30/2015, de 3 de març, pel qual s'aprova el catàleg d'activitats i cent
 
 Ordenança reguladora de sorolls i les vibracions del terme municipal de les Preses (BOP de Girona núm. 24 de 3 de febrer de 2017), segons la qual l’ús predominant que 
 
-Página **44** de **51**
 
 <!-- pàgina 45 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 envolta el parc Xingurri és industrial i els valors límits d’immissió durant l’horari de l’activitat de 60 Db. 
 
@@ -1608,11 +1522,9 @@ _Quart.- Comunicar a_ l’Associació de Veïns del Bosc de Tosca i Sant Miquel 
 
 _Cinquè.-_ Aprovar la liquidació de les taxes corresponents. 
 
-Página **45** de **51**
 
 <!-- pàgina 46 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 _Sisè.-_ Notificar la present Resolució a l’interessat i al Consorci de medi ambient i salut pública (SIGMA). 
 
@@ -1642,11 +1554,9 @@ _Segon._ Advertir a l’interessat que, un cop efectuada la comunicació, l’ob
 
 _Tercer.-_ Fer avinent a l’interessat que, per tal de donar compliment al que regeix en matèria de Seguretat i Salut, caldrà que el propi industrial que realitzarà l’obra, efectuï l’avaluació de riscos i adopti les mesures que calgui. 
 
-Página **46** de **51**
 
 <!-- pàgina 47 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 _Quart.-_ Comunicar a l’interessat que el termini per iniciar l’obra és d’un mes des que es va comunicar l’obra al Registre General de l’Ajuntament i el termini per acabar-la de 6 mesos a partir de l’inici de l’obra. 
 
@@ -1678,11 +1588,9 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 **13** - L’import dels drets que aquesta llicència pot comportar, l’interessat haurà d’ingressar-lo a la **dipositaria municipal** abans del dia 20 del mes següent al d’aquesta notificació, en conformitat en el que disposa el reglament general de recaptació, sense perjudici d’aplicació 
 
-Página **47** de **51**
 
 <!-- pàgina 48 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 dels recàrrecs de pròrroga i apressament consegüents si no ho efectua en l’esmentat termini. 
 
@@ -1710,11 +1618,9 @@ El cost estimat de les obres, segons es de veure del pressupost aportat per l’
 
 Conforme disposen els articles 21.1.q) de la Llei 7/1985, de 2 d’abril, reguladora de les Bases de règim local i l’article 53.1.r) del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, la 
 
-Página **48** de **51**
 
 <!-- pàgina 49 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 competència per l’atorgament de les llicències correspon a l’Alcaldia. No obstant això, aquesta competència va ser delegada a la Junta de govern local per l’Alcaldia en data 22 de juny de 2015. 
 
@@ -1744,11 +1650,9 @@ següents:
 
 **5** - La comissió de govern podrà autoritzar, en casos justificats una o més **prorrogues** , sempre que l’interessat ho sol·liciti abans de finir el termini que es troba en curs i s’acreditin les taxes corresponents. De no existir pròrroga la llicència 
 
-Página **49** de **51**
 
 <!-- pàgina 50 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 estarà caducada en acabar el termini de vigència, assenyalat a l’esmentada llicència. 
 
@@ -1778,11 +1682,9 @@ _Setè.-_ Liquidar l’import de **450,00 euros** en concepte de: “taxa per la
 
 ### **24. Precs i preguntes.** 
 
-Página **50** de **51**
 
 <!-- pàgina 51 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/12, de data 05/07/2017 19:30:00_ 
 
 I no havent-hi cap altre assumpte a tractar, el Sr. alcalde aixeca la sessió, essent les 21:45 h de la nit, i per a constància del que s’hi ha tractat i dels acords presos, estenc aquesta acta que signa el Sr. alcalde i la certifico amb la meva signatura. 
 
@@ -1792,5 +1694,4 @@ En dono fe SECRETARIA INTERVENCIÓ Rafael Berga Vayreda
 
 Les Preses, data de la signatura electrònica. 
 
-Página **51** de **51**
 

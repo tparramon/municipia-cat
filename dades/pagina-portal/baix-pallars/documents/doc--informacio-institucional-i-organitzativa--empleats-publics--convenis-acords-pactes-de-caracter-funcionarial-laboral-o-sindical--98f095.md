@@ -192,7 +192,6 @@ Uri de validació hltps://símplifica.diputaciolleida, caVABSIS/absDatos/186/A S
 
 <!-- pàgina 5 -->
 
-CONSELL COMARCAL
 DEL PALLARS SOBIRÀ
 
 BAIX PALLARS
@@ -262,7 +261,6 @@ Url de validació hnttps://simplitica.diputaciolleida. caVABSIS/absDalos/1 86/AS
 
 <!-- pàgina 6 -->
 
-CONSELL COMARCAL
 DEi PALLARS SOBIRA
 AJUNTAMENT DE BAIX PALLARS
 
@@ -318,7 +316,6 @@ Uri de validació htlps://simplifica. diputaciolleida.caVABSIS/absDatos/1 86/A S
 
 <!-- pàgina 7 -->
 
-CONSELL COMARCAL
 DEL PALLARS SOBIRÀ
 
 AJUNTAMENT DE BAIX PALLARS
@@ -390,7 +387,6 @@ Url de validació hltps://simplifica. diputaciolleida. ca/ABSIS/absDatos/186/ASP
 
 <!-- pàgina 8 -->
 
-CONSELL COMARCAL
 DEL PALLARS SOBIRÀ
 
 AJUNTAMENT DE BAIX PALLARS

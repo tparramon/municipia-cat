@@ -83,7 +83,6 @@ La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Junts per Torà (J
 
    - s’expliquin els motius reals del seu cessament. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 2
 
@@ -109,7 +108,6 @@ El Sr. Alcalde diu que altres coses que ens diu inspecció és que les tècnique
 
 La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Junts per Torà (JUNTS) diu que en un Ple es va dir que ella no tenia la titulació. També diu que li ha arribat que per part 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 3
 
@@ -149,7 +147,6 @@ La Sra. Mercè VALLS i QUEROL, pregunta per l’actual situació de l’infermer
 
 La Sra. M. Angeles LOUZAN VAZQUEZ , diu que la incorporació d’un infermer és per fer  les funcions d’infermeria i la infermera continuarà de tècnic sociosanitari i destinarà més temps a les funcions de direcció;   ara estem treballant amb els protocols interns de les tasques a desenvolupar per cada professional, fa poc més de 4 mesos que ha agafat la regidoria i el 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 4
 
@@ -185,7 +182,6 @@ Consultori mèdic:
 
 2n. I com està previst en el futur? 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 5
 
@@ -217,7 +213,6 @@ Dono fe del seu contingut.                                        Vist-i-plau La
 
 Essent les 20:20 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 6
 

@@ -48,7 +48,6 @@ Comprovat que el quòrum dels assistents compleix allò que estableix l’articl
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 6. Proposta d'aprovació de la baixa de la taxa i rebut, de recollida de residus de cabanes amb aigua potable 2016, de la parcel·la 80 del polígon 1 de les Preses, a nom de la Sra. FPB. 
 
@@ -80,7 +79,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 ### **2. Comunicacions d’Alcaldia.** 
 
@@ -96,7 +94,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 - Avui s’ha rebut visita de la Sra. Dolors Guim del Servei Territorial de Cooperació Local a Girona, a l’objecte de verificar el desenvolupament de les obres que s’estant executant a la segona planta de l’edifici de l’Ajuntament. Ha recordant que han d’estar finalitzades com a molt tard el dia 31-12-16. Aprofitant la seva visita se li ha demanat que traslladés al cap del Servei Territorial de Cooperació Local, el Sr. Xavier Serra, el dubte de si la subvenció per les obres del carrer Murrià previstes al puosc 2012-2016 estaven anul·lades, serien objecte d’una nova convocatòria….. S’ha compromès a donar una resposta. 
 
@@ -124,7 +121,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 Primer.- Autoritzar, disposar i reconèixer l’obligació de la despesa (fase ADO) i aprovar la relació de despeses adjunta (relació comptable) que suma la quantitat de 59.799,71 euros (cinquanta-nou mil set-cents noranta-nou amb setanta-u) a càrrec de les corresponents aplicacions pressupostàries de l’exercici 2016 (exp. núm. 2016/13). 
 
@@ -152,7 +148,6 @@ Vista la instància presentada en data 24 d'agost de 2016, (REN núm. 1-2016-001
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 Vist l’informe emès pels serveis tècnics municipals, de data 15 de setembre de 2016, (inspecció en data de 1 de setembre de 2016), on fa referència que va portar la inspecció a la finca de referència, constatant que a l’interior de l’esmentada finca s’hi troben ubicades dues cabanes de petites dimensions construïdes amb materials reciclats (pedres, fustes, etc.), comprovant que a l’interior de les mateixes cabanes estan destinades al resguard d’eines i útils de conreu, sense que s’observi cap altre ús que pogués ser indici de generar escombraries domèstiques. 
 
@@ -195,7 +190,6 @@ En data 7 de juliol de 2016 (REN núm. 1-2016-001308-2) la Sra. Emma Rodriguez C
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 El titular de l’activitat, en la declaració responsable presentada, fa constar que l’activitat és compatible amb el planejament urbanístic. 
 
@@ -231,7 +225,6 @@ _Tercer -_ El titular de l’establiment està obligat a garantir que l’activi
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 _Quart_ -  Aquesta comunicació prèvia s’accepta sens perjudici dels drets de tercers i de totes les obligacions, controls, inspeccions i permisos que siguin necessaris per exercir l’activitat d’acord amb les normatives que, en el seu cas, li siguin d’aplicació. En cap cas atorga facultats sobre el domini públic, el servei públic o els béns col·lectius. 
 
@@ -266,7 +259,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 _Primer_ .- Aprovar la relació de baixes dels objectes tributaris elaborada per l’Àrea de Recaptació d’aquest Ajuntament. 
 
@@ -309,7 +301,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 _Primer_ .- Aprovar la relació de baixes dels conceptes tributàris d’entrada de vehicles de l’objecte tributàri 1395, per l’exercici 2016, elaborada per l’Àrea de Recaptació d’aquest Ajuntament. 
 
@@ -354,7 +345,6 @@ D’acord amb això exposat, emeto la següent proposta d’acord:
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 _Primer_ .- Acceptar la petició del Sr. JPD, amb NIF núm. (...)721E, on sol·licita la bonificació per habitatge de jubilats, de la _“Taxa per a la recollida, tractament i eliminació de residus”,_ de l’habitatge ubicat a la carretera de Santa coloma, 13 de les Preses. 
 
@@ -389,7 +379,6 @@ Vist que en data 20 de setembre de 2016 (REN núm. 1-2016-001770-2), el Consorci
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 Vista la següent relació de baixes dels objectes tributaris, per l’exercici 2016, elaborada per l’Àrea de Recaptació d’aquest Ajuntament: 
 
@@ -427,7 +416,6 @@ Vist que en data 1 d’agost de 2016 (REN núm. 1-2016-001476-1), ARICO FOREST, 
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 Vist que en data 2 d’agost de 2016 (RS núm. 2-2016-000782-2), es fa tramesa de la documentació aportada, per ARICO FOREST, SL, al Consorci de medi ambient i salut pública de la Garrotxa (SIGMA). 
 
@@ -457,7 +445,6 @@ _Primer_ .- Sol·licitar una subvenció a l'Àrea d'acció social de la Diputaci
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 Comunitat de N'gabacoro, a 10 Km. De Bamako, Mali, Àfrica. Formació i Sensibilització”, promogut per CC ONG AJUDA AL DESENVOLUPAMENT. 
 
@@ -495,7 +482,6 @@ I d’una altra part:
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 **Primer.-** Que es compromet a realitzar durant l’any 2016, tota una sèrie d’activitats relacionades amb la defensa forestal al municipi de les Preses. 
 
@@ -538,7 +524,6 @@ Vist que en el Pressupost de la Corporació de l’exercici 2016, al capítol IV
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 hi consta una aplicació pressupostària nominativa per a l’atorgament de subvencions a entitats. 
 
@@ -576,7 +561,6 @@ I d’una altra part:
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 **Tercer.-** En els materials de promoció impresos de totes les activitats o projectes inclosos en aquest conveni, s’hi haurà de fer aparèixer el logotip de l’Ajuntament de les Preses, en un lloc visible, o bé s’haurà de citar amb missatges audiovisuals. 
 
@@ -618,7 +602,6 @@ Vist que per motius d’urgència l’Alcaldia va aprovar els decrets que es rel
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 Tradicional i Popular Marboleny per desenvolupar els proper dies 23 i 28 d'agost el Festival Internacional de Música i Dansa de les Preses - Esdansa. 
 

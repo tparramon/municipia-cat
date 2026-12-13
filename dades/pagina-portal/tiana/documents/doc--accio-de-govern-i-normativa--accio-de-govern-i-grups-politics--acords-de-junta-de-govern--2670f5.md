@@ -45,7 +45,6 @@ JGL120521
 
 <!-- pàgina 2 -->
 
-JGL120521 
 
 **<mark>---------------------</mark>** 
 
@@ -69,7 +68,6 @@ JGL120521
 
 <!-- pàgina 3 -->
 
-JGL120521 
 
 <mark>una despesa de 744,15 euros (IVA inclòs) a NIETO GODOY JOSÉ ANTONIO (34.766.509P) per la cartelleria de calistenia del Parc Can Puigcarbó. (Exp. 1369/21)</mark> 
 
@@ -89,7 +87,6 @@ JGL120521
 
 <!-- pàgina 4 -->
 
-JGL120521 
 
 <mark>l'Institut de Seguretat Publica de Catalunya amb un preu d'inscripció individual de 18 euros (36 euros en total). (Exp. 1427/21)</mark> 
 
@@ -111,7 +108,6 @@ JGL120521
 
 <!-- pàgina 5 -->
 
-JGL120521 
 
 <mark>1.- Avocar la competència per a l’adopció de la present resolució de la Junta de Govern Local per raons d’urgència.</mark> 
 
@@ -131,7 +127,6 @@ JGL120521
 
 <!-- pàgina 6 -->
 
-JGL120521 
 
 <mark>de replanteig.</mark> 
 
@@ -162,7 +157,6 @@ JGL120521
 
 <!-- pàgina 7 -->
 
-JGL120521 
 
 <mark>conformitat amb l’informe emès per l’Enginyera Municipal, per realitzar treballs consistents en la instal·lació d'una arqueta tipus H in situ i 11 metres de canalització de tub 63 mm PVC per la instal·lació de xarxa de telecomunicacions a l'Av. Creu de Terme, 26, segons documentació presentada.</mark> 
 
@@ -186,7 +180,6 @@ JGL120521
 
 <!-- pàgina 8 -->
 
-JGL120521 
 
 <mark>obres és de 2.849,37 euros, s’aprova la següent liquidació:</mark> 
 
@@ -215,7 +208,6 @@ JGL120521
 
 <!-- pàgina 9 -->
 
-JGL120521 
 
 <mark>Vist l'informe de l'àrea de participació ciutadana i a proposta seva, s'acorda:</mark> 
 
@@ -240,7 +232,6 @@ JGL120521
 
 <!-- pàgina 10 -->
 
-JGL120521 
 
 **<mark>Exp. 1382/21</mark>** 
 

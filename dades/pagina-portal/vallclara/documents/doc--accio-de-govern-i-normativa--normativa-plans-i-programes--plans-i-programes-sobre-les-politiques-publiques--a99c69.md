@@ -60,8 +60,6 @@ Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 Pàgina 2 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 3 -->
@@ -93,8 +91,6 @@ Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 Pàgina 3 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 4 -->
@@ -106,8 +102,6 @@ El contingut del present document és confidencial i no pot ser reproduït, en l
 Pàgina 4 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 5 -->
@@ -149,8 +143,6 @@ El PRTR compta amb quatre eixos transversals que s’estructuren en 10 polítiqu
 Pàgina 5 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 6 -->
@@ -168,8 +160,6 @@ En el present PMA s’estructuren les mesures antifrau de manera proporcionada i
 Pàgina 6 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 7 -->
@@ -205,8 +195,6 @@ Entre la normativa aplicable a aquest PMA cal destacar la següent:
 Pàgina 7 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 8 -->
@@ -226,8 +214,6 @@ Dins de les competències atorgades pel Govern espanyol, l’Ajuntament de Vallc
 Pàgina 8 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 9 -->
@@ -241,8 +227,6 @@ S’adjunta com <u>ANNEX I , la Declaració Institucional de lluita contra el fr
 Pàgina 9 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 10 -->
@@ -258,8 +242,6 @@ De la mateixa manera, i com ja s’ha avançat, el present PMA s’aplicarà a t
 Pàgina 10 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 11 -->
@@ -293,8 +275,6 @@ Al Reglament (UE) 2021/241 del parlament europeu i del consell de 12 de febrer d
 Pàgina 11 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 12 -->
@@ -326,8 +306,6 @@ De la mateixa manera, el mateix article 4.2 estableix com a corrupció activa _�
 Pàgina 12 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 13 -->
@@ -373,8 +351,6 @@ A l'Annex III.C de l'Ordre HFP/1030/2021 estableix que el conflicte d'interessos
 Pàgina 13 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 14 -->
@@ -394,8 +370,6 @@ Tipus de conflicte d'interès:
 Pàgina 14 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 15 -->
@@ -446,8 +420,6 @@ En endavant, qualsevol canvi del Responsable Antifrau serà aprovat per la Junta
 Pàgina 15 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 16 -->
@@ -483,8 +455,6 @@ L’Ajuntament de Vallclara compta amb un Codi Ètic i de Conducta als alts càr
 Pàgina 16 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 17 -->
@@ -524,8 +494,6 @@ En resposta a tot l’exposat en el present apartat, s’adjunta com <u>ANNEX IV
 Pàgina 17 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 18 -->
@@ -561,8 +529,6 @@ La matriu de risc es divideix en dos grans blocs:
 Pàgina 18 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 19 -->
@@ -607,8 +573,6 @@ I, es tenen en consideració les següents variables:
 Pàgina 19 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 20 -->
@@ -647,8 +611,6 @@ L’impacte legal sorgeix de la següent taula:
 Pàgina 20 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 21 -->
@@ -689,8 +651,6 @@ El càlcul de les coordenades és exactament igual que l’anterior punt. Canvia
 Pàgina 21 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 22 -->
@@ -707,8 +667,6 @@ Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 Pàgina 22 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 23 -->
@@ -728,8 +686,6 @@ S’adjunta en l’ <u>ANNEX VIII</u> el mapa de riscos amb el risc residual fin
 Pàgina 23 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 24 -->
@@ -769,8 +725,6 @@ Les banderes vermelles o _red flags_ són senyals d’alarma, pistes o indicis d
 Pàgina 24 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 25 -->
@@ -820,8 +774,6 @@ Els àmbits sobre els que l’Ajuntament de Vallclara estableix indicadors de ri
 Pàgina 25 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 26 -->
@@ -871,8 +823,6 @@ En els procediments que es tramitin per l’execució d’actuacions del PRTR, h
 Pàgina 26 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 27 -->
@@ -914,8 +864,6 @@ L’Ajuntament de Vallclara durà a terme control i revisions internes durant to
 Pàgina 27 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 28 -->
@@ -927,8 +875,6 @@ Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 Pàgina 28 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 29 -->
@@ -982,8 +928,6 @@ A la major brevetat possible el Responsable Antifrau procedirà a:
 Pàgina 29 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 30 -->
@@ -999,8 +943,6 @@ Responsable, la qual podrà sol·licitar la informació addicional que consideri
 Pàgina 30 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 31 -->
@@ -1034,8 +976,6 @@ Sens perjudici de l’anterior, l’Ajuntament de Vallclara durà a terme, en to
 Pàgina 31 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 32 -->
@@ -1080,8 +1020,6 @@ De conformitat amb l’Ordre HFP/1030/2021, sobre el llistat d’autoavaluació 
 Pàgina 32 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 33 -->
@@ -1123,8 +1061,6 @@ Així mateix, es proporcionen els següents valors de referència:
 Pàgina 33 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 34 -->
@@ -1157,8 +1093,6 @@ S’adjunta com <u>ANNEX X</u> el corresponent pla d’actuació 2023.
 Pàgina 34 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 35 -->
@@ -1168,8 +1102,6 @@ Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 Pàgina 35 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 36 -->
@@ -1193,8 +1125,6 @@ L’objectiu d’aquesta política és promoure dins de l’organització una cu
 Pàgina 36 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 37 -->
@@ -1206,8 +1136,6 @@ En definitiva, l’Ajuntament de Vallclara té una política de tolerància zero
 Pàgina 37 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 38 -->
@@ -1220,8 +1148,6 @@ ANNEX II – Codi Ètic i de Conducta
 Pàgina 38 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 39 -->
@@ -1251,8 +1177,6 @@ En la mateixa línia, el personal de l’Ajuntament haurà de promoure i vetllar
 Pàgina 39 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 40 -->
@@ -1294,8 +1218,6 @@ El principis que regeixen el present Codi i que les persones i entitats subjecte
 Pàgina 40 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 41 -->
@@ -1335,8 +1257,6 @@ Els membres de l’Ajuntament no podran acceptar o oferir regals rebuts que exce
 Pàgina 41 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 42 -->
@@ -1378,8 +1298,6 @@ Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 Pàgina 42 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 43 -->
@@ -1415,8 +1333,6 @@ o competències, així com no facilitar informació que sap o té motius raonabl
 Pàgina 43 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 44 -->
@@ -1454,8 +1370,6 @@ Per evitar un conflicte d’interès s’haurà d’intentar evitar, entre d’a
 Pàgina 44 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 45 -->
@@ -1503,8 +1417,6 @@ En aquest sentit, destaquem l’article 23 de la Llei 40/2015 que clarifica quin
 Pàgina 45 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 46 -->
@@ -1530,8 +1442,6 @@ A partir d’aquest moment el present document es troba plenament en vigor en to
 Pàgina 46 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 47 -->
@@ -1575,8 +1485,6 @@ Entre les seves funcions destaquem la identificació de processos o procediments
 Pàgina 47 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 48 -->
@@ -1616,8 +1524,6 @@ El principi d’autonomia i llibertat consisteix en ser capaç de prendre decisi
 Pàgina 48 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 49 -->
@@ -1657,8 +1563,6 @@ Anualment, el Responsable rendirà comptes a l’òrgan de govern de l’Ajuntam
 Pàgina 49 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 50 -->
@@ -1674,8 +1578,6 @@ A partir d’aquest moment el Reglament es troba plenament en vigor en tots els 
 Pàgina 50 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 51 -->
@@ -1711,8 +1613,6 @@ A qui va dirigit: Responsable Antifrau i Alcalde
 Pàgina 51 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 52 -->
@@ -1771,8 +1671,6 @@ Formació :
 Pàgina 52 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 53 -->
@@ -1824,8 +1722,6 @@ Es proporcionarà formació a la resta de la plantilla i empleats en les següen
 Pàgina 53 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 54 -->
@@ -1875,8 +1771,6 @@ Contingut de les possibles comunicacions:
 Pàgina 54 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 55 -->
@@ -1922,8 +1816,6 @@ Idiomes i llenguatge : Idioma Català i/o espanyol. Llenguatge senzill i compren
 Pàgina 55 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 56 -->
@@ -1965,8 +1857,6 @@ Contingut de les possibles comunicacions:
 Pàgina 56 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 57 -->
@@ -1997,8 +1887,6 @@ L’incompliment de l’obligació de denunciar constituirà una infracció sego
 Pàgina 57 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 58 -->
@@ -2042,8 +1930,6 @@ En fer la comunicació, l'informant podrà indicar un domicili, correu electròn
 Pàgina 58 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 59 -->
@@ -2085,8 +1971,6 @@ El Responsable Antifrau, si considera que concorren indicis raonables de l'exist
 Pàgina 59 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 60 -->
@@ -2116,8 +2000,6 @@ El denunciant haurà de col·laborar amb el Responsable Antifrau en la investiga
 Pàgina 60 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 61 -->
@@ -2149,8 +2031,6 @@ S’estableix l’obligació de proveir informació prèvia, precisa i inequívo
 Pàgina 61 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 62 -->
@@ -2180,8 +2060,6 @@ Sens perjudici de l’anterior, el present protocol serà objecte de revisió i,
 Pàgina 62 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 63 -->
@@ -2215,8 +2093,6 @@ Primer . Estar informat del següent:
 Pàgina 63 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 64 -->
@@ -2234,8 +2110,6 @@ Quart . Conec que, una declaració d'absència de conflicte d'interessos que es 
 Pàgina 64 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 65 -->
@@ -2275,8 +2149,6 @@ A continuació, es procedeix a reproduir el resum dels resultats obtinguts:
 Pàgina 65 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 66 -->
@@ -2284,8 +2156,6 @@ Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 Pàgina 66 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 67 -->
@@ -2312,8 +2182,6 @@ Procediment:
 Pàgina 67 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 
 <!-- pàgina 68 -->
@@ -2352,7 +2220,5 @@ L’Ajuntament de Vallclara ha confeccionat el present Pla d’Actuació per tal
 Pàgina 68 de 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Susanna Andreu Casasola - DNI ** (SIG) el dia 24/02/2023 a les 14:32:36
 ```
 

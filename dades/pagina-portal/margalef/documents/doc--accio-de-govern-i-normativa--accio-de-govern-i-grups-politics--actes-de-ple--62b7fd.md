@@ -124,7 +124,6 @@ B) **"Projecte de renovació de la xarxa d'aigua potable al municipi”** ::
 |2|13.01.2017|Correus:<br>CD0CL30000044860043371N|Obres Febial Sl|
 
 
-Pl. Sant Miquel, 15, Tel. 977819167 www.margalef.org 43371 - **MARGALEF** (Tarragona) Fax 977819360 aj.margalef@altanet.org
 
 <!-- pàgina 4 -->
 
@@ -176,7 +175,6 @@ La mesa proposa aixecar a l'òrgan de contractació relació de les ofertes clas
 |2|**Construcciones y Reformas Jimarán SL**|**22,7572punts**|
 
 
-Pl. Sant Miquel, 15, Tel. 977819167 www.margalef.org 43371 - **MARGALEF** (Tarragona) Fax 977819360 aj.margalef@altanet.org
 
 <!-- pàgina 5 -->
 
@@ -249,5 +247,4 @@ Els decrets que passen a la present sessió plenària van del Decret de 30 de no
 
 No es formulen precs i preguntes, i no havent-hi més assumptes a tractar, el senyor President, aixeca la sessió a les tretze hores i trenta cinc minuts, de la qual com a Secretari, estenc aquesta acta. 
 
-Pl. Sant Miquel, 15, Tel. 977819167 www.margalef.org 43371 - **MARGALEF** (Tarragona) Fax 977819360 aj.margalef@altanet.org
 

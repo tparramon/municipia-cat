@@ -76,7 +76,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts Socials”, una despesa de 210,05 euros al Sr. A. B., amb NIE XXX8829XX en concepte ajuts extraescolars infants AD 2026-1353. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 1159/2026. LIQUIDACIÓ SAD MES DE GENER** 
 
@@ -86,7 +85,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Aprovar, a petició de la Regidoria de Drets Socials, la liquidació corresponent a la prestació del servei de SAD del mes de GENER de 2026, concepte d'ingrés 31102 "Taxa prestació de serveis d’ajut a la llar", per un import de DOS MIL DOS CENTS QUARANTA TRES EUROS AMB DOS CÈNTIMS, (2.243,02 euros) d'acord amb l’informe tècnic que consta a l’expedient. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 961/2026. CONVENI DE COL·LABORACIÓ AMB L’AGRUPACIÓ AMICS DE LA SARDANA DE TIANA** 
 
@@ -96,7 +94,6 @@ Segon. Autoritzar i disposar la despesa per import de 8.000 euros, a favor de l�
 
 Tercer. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 1104/2026. DESPESA. ESPECTACLE "QUE RARO, VERDAD?" DINS DELS ACTES DEL DIA MUNDIAL DEL CIRC** 
 
@@ -112,7 +109,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-1344. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 1101/2026. DESPESA. ESPECTACLE "STREET SALE" DINS DELS ACTES DEL DIA MUNDIAL DEL CIRC** 
 
@@ -124,7 +120,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-1343. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 761/2026. DESPESA. ESPECTACLE DE BAMBOLINES DEL MES D'ABRIL** 
 
@@ -142,7 +137,6 @@ contracte.
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-803. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **8.- EXPEDIENT 1028/2026. DESPESA. SUBMINISTRAMENT I INSTAL·LACIÓ D’ÒPTICA AMBRE PER SEMÀFOR AL PS. DE LA VILESA/C. CASTELLAR** 
 
@@ -154,7 +148,6 @@ Tercer. Designar Jose Carlos Pesquera Marín, Cap de la Policia, responsable del
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-1285. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.EXPEDIENT 857/2026. DESPESA. CONTRACTACIÓ SERVEI DE CALIBRATGE EQUIP DE SONOMETRIA DE LA POLICIA** 
 
@@ -170,7 +163,6 @@ Tercer. Designar José Carlos Pesquera Marín, Cap de la Policia, responsable de
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-1283. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 1120/2026. CONTRACTACIONS. ADHESIÓ AL CONTRACTE CENTRALITZAT DE SERVEIS DE TELECOMUNICACIONS DE LA DEMARCACIÓ DE TARRAGONA I, LLEIDA I BARCELONA** 
 
@@ -220,7 +212,6 @@ e) Habilitar el Consorci Localret, com a encarregat del tractament, per a tracta
 
 Tercer.- Designar Héctor Bojados, auxiliar d’informàtica, responsable del contracte per mantenir les comunicacions que procedeixi amb el Consorci Localret en relació amb el contracte centralitzat. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 1140/2026. DESPESA. RELACIÓ DE FACTURES** 
 
@@ -232,7 +223,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2026-27 comprensiva de 7 fulls per un import de  33.319,74euros en els termes que consten a l’informe d’intervenció (Exp. 1140/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 3063/2021. CONTRACTACIONS PATRIMONIALS. PRÒRROGA PER A ÚS PRIVATIU DEL LOCAL XX DEL PASSATGE MORAGAS** 
 
@@ -254,7 +244,6 @@ Primer. Prorrogar l’autorització per a ús privatiu del local XX del Passatge
 
 Segon. Notificar aquest acord a l’empresa interessada. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- EXPEDIENT 3063/2021. CONTRACTACIONS PATRIMONIALS. PRÒRROGA PER A ÚS PRIVATIU DEL LOCAL XX DEL PASSATGE MORAGAS** 
 
@@ -276,7 +265,6 @@ Primer. Prorrogar l’autorització per a ús privatiu del local XX del Passatge
 
 Segon. Notificar aquest acord a l’empresa interessada. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 607/2026. LLICÈNCIA PER LA TALA DE DOS PINS AL PS. DE LA VILESA, XX** 
 
@@ -292,7 +280,6 @@ El dipòsit previ serà retingut com a garantia. El termini per efectuar la repo
 
 Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 10
 
@@ -312,7 +299,6 @@ El dipòsit previ serà retingut com a garantia. El termini per efectuar la repo
 
 Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 693/2026. LLICÈNCIA PER LA TALA D'UN CEDRE AL C. SANT JAUME, XX** 
 
@@ -330,7 +316,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 El dipòsit previ serà retingut com a garantia. El termini per efectuar la reposició es considera de 9 mesos. Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **17.- EXPEDIENT 733/2026. LLICÈNCIA PER LA TALA D'UN PI AL PS. DE LA VILESA, XX** 
 
@@ -346,7 +331,6 @@ El dipòsit previ serà retingut com a garantia. El termini per efectuar la repo
 
 Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **TEMES SOBREVINGUTS** 
 
@@ -368,7 +352,6 @@ Tercer. Designar Antoni Tubau, tècnic de medi ambient, responsable del contract
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-1509. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 I no havent més assumptes a tractar, s’aixeca la sessió a les nou-i-quinze minuts, i s’estén la present acta que jo, el secretari, certifico. 
 

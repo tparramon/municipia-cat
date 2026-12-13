@@ -52,7 +52,6 @@ d’ **URÚS**
 
 ### d’ **URÚS** 
 
-(GIRONA) 
 
 ### **Article 1.- Fonament i naturalesa.** 
 
@@ -82,7 +81,6 @@ Constitueix el fet imposable de la Taxa l’activitat municipal, tècnica i admi
 
 d’ **URÚS** 
 
-(GIRONA) 
 
 ### **Article 5.- Base Imposable.** 
 
@@ -122,7 +120,6 @@ No es concedirà cap exempció ni bonificació en l’exacció de la Taxa.
 
 ### d’ **URÚS** 
 
-(GIRONA) 
 
 2. Quan les obres s’hagin iniciat o executat sense haver obtingut l’ oportuna llicència, la Taxa s’acreditarà quan s’iniciï efectivament l’activitat municipal conduent a determinar si l’obra en qüestió és o no autoritzable, amb independència de la iniciació de l’expedient administratiu que pugui introduir-se per a l’autorització d’aqueixes obres o el seu enderrocament si no fossin autoritzables. 
 
@@ -152,7 +149,6 @@ No es concedirà cap exempció ni bonificació en l’exacció de la Taxa.
 
 d’ **URÚS** 
 
-(GIRONA) 
 
 definitiu, llevat que el valor assenyalat en l'Impost sobre Béns Immobles no tingui aquest caràcter. 
 

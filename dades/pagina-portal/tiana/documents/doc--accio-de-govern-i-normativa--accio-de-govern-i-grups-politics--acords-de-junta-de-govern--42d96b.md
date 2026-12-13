@@ -42,7 +42,6 @@ JGL180123
 
 <!-- pàgina 2 -->
 
-JGL180123 
 
 **<mark>6.- EXPEDIENT 7/2023. ACCEPTACIÓ SUBVENCIÓ DIPUTACIÓ DE BARCELONA "PROGRAMA ESPECÍFIC DE RESILIÈNCIA 3.0" 7.EXPEDIENT 3444/2022. DESPESA CONTRACTACIÓ TREBALLS DE CREACIÓ DEL NOU VISOR DE PRESSUPOST I DE CONTRACTACIONS 8.- EXPEDIENT 29/2023. DESPESA OBSEQUIS TIANA NEGRA. 9.- EXPEDIENT 30/2023. DESPESA COL·LABORACIÓ TIANA NEGRA.</mark>** 
 
@@ -69,7 +68,6 @@ JGL180123
 
 <!-- pàgina 3 -->
 
-JGL180123 
 
 # **<mark>3.- PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS</mark>** 
 
@@ -97,7 +95,6 @@ JGL180123
 
 <!-- pàgina 4 -->
 
-JGL180123 
 
 <mark>de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, la Junta de Govern Local</mark> 
 
@@ -122,7 +119,6 @@ Vist l’expedient 2558/2022, incoat per a la licitació del servei de subminist
 
 <!-- pàgina 5 -->
 
-JGL180123 
 
 Vist que durant el termini de presentació d'ofertes han presentat proposta els següents candidats: 
 
@@ -145,7 +141,6 @@ Primer.  Adjudicar el contracte de subministrament, instal·lació, posada en ma
 
 <!-- pàgina 6 -->
 
-JGL180123 
 
 2.1  Subministrament de carcasses antivandàliques: **40 unitats** 
 
@@ -172,7 +167,6 @@ Condicionant les despeses posteriors a l'anualitat 2023 a l'existència de crèd
 
 <!-- pàgina 7 -->
 
-JGL180123 
 
 **Cinquè** . Designar com a responsable del present contracte a la Cap de la Policia Local. 
 
@@ -198,7 +192,6 @@ La Junta de Govern Local acorda:
 
 <!-- pàgina 8 -->
 
-JGL180123 
 
 # **<mark>7.EXPEDIENT 3444/2022. DESPESA CONTRACTACIÓ TREBALLS DE CREACIÓ DEL NOU VISOR DE PRESSUPOST I DE CONTRACTACIONS</mark>** 
 
@@ -230,7 +223,6 @@ JGL180123
 
 <!-- pàgina 9 -->
 
-JGL180123 
 
 <mark>realització dels treballs de creació del nou visor de pressupost i de contractacions de l’Ajuntament, a favor de POPULATE TOOLS SL, per un import de 8.712€, de conformitat amb l’oferta presentada per registre en data 11 de gener.</mark> 
 
@@ -264,7 +256,6 @@ JGL180123
 
 <!-- pàgina 10 -->
 
-JGL180123 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -291,7 +282,6 @@ JGL180123
 
 <!-- pàgina 11 -->
 
-JGL180123 
 
 <mark>Vist l’informe d’inici d’expedient de data 9 de gener de 2023 per a la contractació de col·laboradors de l'11è Festival Tiana Negra.</mark> 
 
@@ -321,7 +311,6 @@ JGL180123
 
 <!-- pàgina 12 -->
 
-JGL180123 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures: 220230000022.</mark> 
 
@@ -353,7 +342,6 @@ JGL180123
 
 <!-- pàgina 13 -->
 
-JGL180123 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte menor per a la contractació de col·laboradors de l'11è Festival Tiana Negra, a favor de LLLL, per un import de 300 euros (exempt d’IVA), de conformitat amb l’oferta presentada per registre de data 17 d’octubre de 2022.</mark> 
 
@@ -387,7 +375,6 @@ JGL180123
 
 <!-- pàgina 14 -->
 
-JGL180123 
 
 <mark>d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 

@@ -61,8 +61,6 @@ L’execució del pressupost d’ingressos corrent i del tancat així com els dr
 ### **4.3. Resultat pressupostari ajustat:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 3 -->
@@ -92,8 +90,6 @@ El total de romanents de crèdits és de 530.236,84 €. D’aquests crèdits n�
 ### **4.7. Liquidació en termes consolidats** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 4 -->
@@ -125,8 +121,6 @@ L’article 13.1 de la Llei orgànica 2/2012, de 27 d’abril, d’estabilitat p
 No es disposa de desenvolupament normatiu que informi de com determinar i aplicar aquest percentatge. No obstant això, els límits d’endeutament aplicables 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 5 -->
@@ -162,8 +156,6 @@ a) Pagaments a justificar
 Veure ANNEX 16. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 6 -->
@@ -187,8 +179,6 @@ Veure ANNEX 17.
 4. L’article 165.1 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’ aprova el Text refós de la Llei reguladora de les hisendes locals, estableix que el pressupost general atendrà el compliment del principi d’estabilitat. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 7 -->
@@ -206,8 +196,6 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 10. La disposició addicional setzena del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les Hisendes locals estableix que anualment, conjuntament amb la liquidació del pressupost, 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 8 -->
@@ -233,8 +221,6 @@ es donarà compte al Ple de l’entitat local i es publicarà al portal web el g
 2. La liquidació del pressupost de l’entitat local incompleix l’objectiu d’estabilitat pressupostària i/o la regla de la despesa. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 9 -->
@@ -254,8 +240,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 ### **Manuel González Fuentes Alcalde** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 10 -->
@@ -284,15 +268,11 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 11 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 12 -->
@@ -320,15 +300,11 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 13 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 14 -->
@@ -337,15 +313,11 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 15 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 16 -->
@@ -354,15 +326,11 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 17 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 18 -->
@@ -379,15 +347,11 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 19 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 20 -->
@@ -413,15 +377,11 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 21 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 22 -->
@@ -444,15 +404,11 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 23 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 24 -->
@@ -482,15 +438,11 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 25 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 26 -->
@@ -536,8 +488,6 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 27 -->
@@ -549,8 +499,6 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 28 -->
@@ -568,15 +516,11 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 29 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 30 -->
@@ -603,8 +547,6 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 31 -->
@@ -622,8 +564,6 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 #### **SENSE DADES** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 32 -->
@@ -633,15 +573,11 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 #### Sense dades 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 33 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 34 -->
@@ -651,15 +587,11 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 Sense dades 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 35 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 36 -->
@@ -669,15 +601,11 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 Sense dades 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 37 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 38 -->
@@ -687,15 +615,11 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 #### SENSE DADES 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 39 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 
 <!-- pàgina 40 -->
@@ -708,7 +632,5 @@ Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Manuel González Fuentes - DNI ** (SIG) el dia 1426/053/2026 a les 10:241:5543
 ```
 

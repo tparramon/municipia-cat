@@ -50,9 +50,7 @@ SIGNATURES 1.- TCAT P Rafael Berga Vayreda - DNI (Secretari - Interventor), 29/0
 
 ÒRGAN SECRETARIA GENERAL I NTERVENCIÓ 
 
-REFERÈNCIA 1032-000006-2020 
 
-DOCUMENT DEC 
 
 Codi Segur de Verificació: f2d7c4c8-61ab-46e5-a739 Origen: Administració Identificador document original: ES_L01081000_2020_8824926 Data d'impressió: 11/01/2021 10:44:14 Pàgina 1 de 1 
 
@@ -60,9 +58,7 @@ SIGNATURES 1.- TCAT P Pere Vila Frigola - DNI (Alcalde), 23/07/2020 17:10 2.- GE
 
 <!-- pàgina 5 -->
 
-REFERÈNCIA 1046-000009-2020 
 
-DOCUMENT DEC 
 
 Codi Segur de Verificació: 93f9cd81-888f-4af9-99e2 Origen: Administració Identificador document original: ES_L01081000_2020_8800567 Data d'impressió: 11/01/2021 10:44:15 Pàgina 1 de 2 
 
@@ -143,9 +139,7 @@ AJUNTAMENT DE LES PRESES
 
 ÒRGAN SECRETARIA GENERAL I NTERVENCIÓ 
 
-REFERÈNCIA 2240-000018-2020 
 
-DOCUMENT DEC 
 
 Codi Segur de Verificació: e70d7743-cbd7-4aa9-94b6 Origen: Administració Identificador document original: ES_L01081000_2020_8767733 Data d'impressió: 11/01/2021 10:44:16 Pàgina 1 de 1 
 
@@ -153,9 +147,7 @@ SIGNATURES 1.- TCAT P Pere Vila Frigola - DNI (Alcalde), 17/07/2020 12:14 2.- GE
 
 <!-- pàgina 8 -->
 
-REFERÈNCIA 1032-000005-2020 
 
-DOCUMENT DEC 
 
 Codi Segur de Verificació: b6635e62-44f1-4d58-92e5 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2020_8697862 Data d'impressió: 11/01/2021 10:44:17 Pàgina 1 de 1 
 
@@ -253,9 +245,7 @@ http://veva lespreses. cat — Seu electrònica: https /Avyyye Seu-e. cat/veebli
 
 <!-- pàgina 10 -->
 
-REFERÈNCIA 1046-000008-2020 
 
-DOCUMENT DEC 
 
 SECRETARIA GENERAL I NTERVENCIÓ 
 

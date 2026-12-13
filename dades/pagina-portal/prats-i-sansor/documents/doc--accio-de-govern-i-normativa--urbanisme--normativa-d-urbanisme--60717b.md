@@ -97,9 +97,7 @@ AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte
 
 <!-- pàgina 3 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
-PROPIETAT: DARDI S.L. 
 
 # **<u>MEMORIA EXPOSITIVA I DESCRIPTIVA</u>** 
 
@@ -141,7 +139,6 @@ Antoni Cañas Vega. Arquitecte
 
 <!-- pàgina 4 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
 PROPIETAT: 
 
@@ -175,15 +172,12 @@ Del que se'n extreu que la proposta del Pla de Millora en resulten els següents
 
 - - Superfície de cessió de vials: 25,00 m2 - Superfície total del polígon: 2.372,00 m2 - Sostre màxim edificable: 1.066,72 m2 (3.247,60 m3) - Nombre màxim d’habitatges: 2 habitatges adossats - Alçada màxima edificacions: 9,10 m - Separació mínima respecte els vials: 15,00 m - Separació mínima respecte els llindars de veïns: 5,00 m - Separació entre parcel·les 237 i 238: adossades - Ocupació màxima: Segons PMU 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
 
 3/53
 
 <!-- pàgina 5 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
-PROPIETAT: DARDI S.L. 
 
 ## **3. OBJECTE DEL PLA DE MILLORA URBANA** 
 
@@ -209,13 +203,11 @@ El marc urbanístic vigent és el següent:
 
 **.-** Pla Territorial parcial de l’Alt Pirineu i Aran, aprovat definitivament pel Govern de Catalunya el 25 de juliol de 2006 i publicat al DOGC núm. 4714 de 07 de setembre de 2006 a l’efecte de la seva executivitat immediata, reconeix l’àrea especialitzada residencial del Pla, i li assigna una estratègia específica 1, la qual assenyala la realitat de la implantació o la possibilitat de desenvolupament d’acord amb el planejament vigent. 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
 
 4/53
 
 <!-- pàgina 6 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
 PROPIETAT: 
 
@@ -256,15 +248,12 @@ En aquest document es modifiquen la seva qualificació urbanística, superfície
 
 **.-** Pla d’Ordenació Urbanístic Plurimunicipal (POUPM) aprovat definitivament pel Conseller en data 30 de juny de 2010, i publicat a efectes d’executivitat excepte determinats àmbits en data 14 de gener de 2011 i en una segona publicació de data 19 d’abril de 2011 a efectes de l’executivitat dels àmbits pendents (exp. 2010/040966/C). 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
 
 5/53
 
 <!-- pàgina 7 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
-PROPIETAT: DARDI S.L. 
 
 - El POUPM delimita un PAU anomenat “PAU-PARA-2” en l'àmbit del sector, amb objectius de completar la urbanització, cessions i conservació, i manté l’ordenació del Pla Parcial Urbanístic. 
 
@@ -298,13 +287,11 @@ Al sector “El Pla” li correspon la subclau 61-d3, amb les subzones següents
 
 El pendent de les dues parcel·les és pràcticament inexistent, essent el terreny pràcticament pla, amb una variació de cota estimat de màxim 10cm (+1097.14 / +1097.05), en sentit Est-Oest, segons es pot comprovar en el plànol topogràfic. 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
 
 6/53
 
 <!-- pàgina 8 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
 PROPIETAT: 
 
@@ -342,15 +329,12 @@ D’aquesta interpretació s’extreuen les següents conclusions:
 
 L'accés a les dues parcel·les es produeix pel seu costat nord, a través d'una zona cedida de 25 m2. La parcel·la original conjunta té forma bàsicament triangular, desenvolupant-se en sentit nord-sud, donant la façana més gran en la orientació sud. En la generació de les dues parcel·les, es divideix aquesta parcel·la en dues que segueixen adoptant la forma triangular de la parcel·la inicial. 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
 
 7/53
 
 <!-- pàgina 9 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
-PROPIETAT: DARDI S.L. 
 
 Amb aquesta forma cal determinar les separacions de 5,00 metres a llindars de veïns i de 15,00 metres a vial, quedant així restringit el perímetre edificable en el costat més nord, afavorint la zona enjardinada en la façana sud. 
 
@@ -372,15 +356,12 @@ Les edificacions es presenten retranquejades, sent la edificació de la parcel·
 
 La ocupació de la parcel·la 237 queda definida en 127,98 m2, la mateixa que la parcel·la 238 que es defineix una ocupació en planta de 127,98 m2. La resta del terreny queda lliure per jardí i accés. 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
 
 8/53
 
 <!-- pàgina 10 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
-PROPIETAT: DARDI S.L. 
 
 # **9. SUPERFICIES** 
 
@@ -429,15 +410,12 @@ En la present proposta definim una edificabilitat total de 646.34 m2 quedant aix
 
 **Qualificació:** La finca objecte a estudi està qualificada pel P.O.U.P.M. de Cerdanya (Pla Ordenació Urbanístic Plurimunicipal) concretament **61-d3-A** , urbanització “El Pla”. 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
 
 9/53
 
 <!-- pàgina 11 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
-PROPIETAT: DARDI S.L. 
 
 |**PARÀMETRE**|**UNITATS**|
 |---|---|
@@ -471,13 +449,11 @@ El pla d’etapes per a portar a terme aquest projecte seran:
 
 No s’alteren les dimensions del solar, ni dels vials, ni de les infraestructures colindants per tant aquest Pla de Millora només afecta a la definició dels paràmetres urbanístics per a construcció d’habitatges en les parcel·les objectes del Pla. 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
 
 10/53
 
 <!-- pàgina 12 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
 PROPIETAT: 
 
@@ -489,13 +465,11 @@ DARDI S.L.
 
 **Octubre de 2020** 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
 
 11/53
 
 <!-- pàgina 13 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
 PROPIETAT: 
 
@@ -504,266 +478,195 @@ DARDI S.L.
 # **12. RESOLUCIÓ ALCALDIA 19.02.2019 APROVACIÓ INICIAL PROJECTE DELIMITACIÓ PAU-PARA-3** 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
 
 12/53
 
 <!-- pàgina 14 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 13/53
 
 <!-- pàgina 15 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 14/53
 
 <!-- pàgina 16 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 15/53
 
 <!-- pàgina 17 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 16/53
 
 <!-- pàgina 18 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 17/53
 
 <!-- pàgina 19 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 18/53
 
 <!-- pàgina 20 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 19/53
 
 <!-- pàgina 21 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 20/53
 
 <!-- pàgina 22 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 21/53
 
 <!-- pàgina 23 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 22/53
 
 <!-- pàgina 24 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 23/53
 
 <!-- pàgina 25 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 24/53
 
 <!-- pàgina 26 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 25/53
 
 <!-- pàgina 27 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 26/53
 
 <!-- pàgina 28 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 27/53
 
 <!-- pàgina 29 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 28/53
 
 <!-- pàgina 30 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 29/53
 
 <!-- pàgina 31 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 30/53
 
 <!-- pàgina 32 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 31/53
 
 <!-- pàgina 33 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 32/53
 
 <!-- pàgina 34 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 33/53
 
 <!-- pàgina 35 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 34/53
 
 <!-- pàgina 36 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 35/53
 
 <!-- pàgina 37 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
 PROPIETAT: 
 
@@ -772,81 +675,60 @@ DARDI S.L.
 # **12a. INFORME TÈCNIC DEPARTAMENT DE TERRITORI I SOSTENIBILITAT** 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
 
 36/53
 
 <!-- pàgina 38 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 37/53
 
 <!-- pàgina 39 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 38/53
 
 <!-- pàgina 40 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 39/53
 
 <!-- pàgina 41 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 40/53
 
 <!-- pàgina 42 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 41/53
 
 <!-- pàgina 43 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 42/53
 
 <!-- pàgina 44 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
-PROPIETAT: DARDI S.L. 
 
 # **13. DESCRIPCIÓ FOTOGRÀFICA** 
 
@@ -856,15 +738,12 @@ Parcel·la 237 i 238 des de trobada de carrer Puig Peric i carrer del Segre
 
 Parcel·la 237 i 238 des de dintre parcel·la 238 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
 
 43/53
 
 <!-- pàgina 45 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
-PROPIETAT: DARDI S.L. 
 
 
 Parcel·la 237 i 238 des de dintre parcel·la 237 
@@ -876,9 +755,7 @@ Parcel·la 237 des de carrer Puig Peric AC.06. ESTUDI D’ARQUITECTURA. Antoni C
 
 <!-- pàgina 46 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
-PROPIETAT: DARDI S.L. 
 
 # **14. NORMES URBANISTIQUES** 
 
@@ -922,13 +799,11 @@ Les determinacions del present Pla de Millora Urbana es despleguen en  els segü
 
 La finca objecte a estudi està qualificada pel P.O.U.P.M. de Cerdanya (Pla Ordenació Urbanístic 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
 
 45/53
 
 <!-- pàgina 47 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
 PROPIETAT: 
 
@@ -972,15 +847,12 @@ NORMATIVA QUE INTERVÉ EN LA REGULACIÓ DEL PLA DE MILLORA URBANA
 
 - Llei 3/2012 Modificació del Text refós de la Llei d’urbanisme. (DOGC 29/2/2012) 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
 
 46/53
 
 <!-- pàgina 48 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
-PROPIETAT: DARDI S.L. 
 
 - Decret Legislatiu 1/2010 Text refós de la Llei d’urbanisme. (DOGC 5/8/2010) 
 
@@ -1022,15 +894,12 @@ PROPIETAT: DARDI S.L.
 
 **Octubre de 2020** 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
 
 47/53
 
 <!-- pàgina 49 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
-PROPIETAT: DARDI S.L. 
 
 # **15. ANNEXES** 
 
@@ -1038,64 +907,48 @@ PROPIETAT: DARDI S.L.
 
 **15.1.1 NOTA REGISTRAL PARCEL.LA 237** 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
 
 48/53
 
 <!-- pàgina 50 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 49/53
 
 <!-- pàgina 51 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 50/53
 
 <!-- pàgina 52 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
 
-PROPIETAT: DARDI S.L. 
 
 ## **15.1.2 NOTA REGISTRAL PARCEL.LA 238** 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
 
 51/53
 
 <!-- pàgina 53 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 52/53
 
 <!-- pàgina 54 -->
 
-PLA DE MILLORA URBANA Parcel·les 237 i 238 PRATS i SANSOR 
-
-PROPIETAT: DARDI S.L. 
 
 
-AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte 
+
 
 53/53
 

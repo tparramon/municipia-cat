@@ -52,7 +52,6 @@ Diputació de Barcelona comunica concessió d’un recurs material per a la real
 
 <!-- pàgina 2 -->
 
-JGL020519 
 
 ÀMB comunica l’aprovació d’una assignació econòmica de 1.902,13 euros per al finançament del primer projecte de la convocatòria 2018-2019 “Tiana més Verda”. 
 
@@ -76,7 +75,6 @@ Autoritzar a càrrec de l’aplicació pressupostària _2310-48011 “Ajuts Soci
 
 <!-- pàgina 3 -->
 
-JGL020519 
 
 dels Jocs Infantils dels Parcs durant l’any 2019, en els termes que consten a l’informe dels serveis tècnics que obre a l’expedient.  (Exp. 932/19) 
 
@@ -100,7 +98,6 @@ Caldrà aportar una fiança de 150 euros, en concepte de gestió de residus als 
 
 <!-- pàgina 4 -->
 
-JGL020519 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -128,7 +125,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 5 -->
 
-JGL020519 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -156,7 +152,6 @@ _2.- Aprovar, de conformitat amb els articles 122 i 124 de la referida Llei 9/20
 
 <!-- pàgina 6 -->
 
-JGL020519 
 
 _prescripcions tècniques particulars que han de regir la referida contractació pel procediment esmentat._ 
 
@@ -184,7 +179,6 @@ Atès que practicada la licitació s’han presentat dues ofertes, i la mesa de 
 
 <!-- pàgina 7 -->
 
-JGL020519 
 
 6.- Publicar la present adjudicació en el perfil del contractant, i, en el seu moment, la formalització del contracte. 
 

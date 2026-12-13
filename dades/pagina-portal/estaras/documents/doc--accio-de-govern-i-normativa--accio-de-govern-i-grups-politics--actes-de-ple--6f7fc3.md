@@ -81,7 +81,6 @@ S’aprova per unanimitat dels assistents el punt d’urgència.
 
 S’aprova l’acord per unanimitat dels assistents. 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 3 -->
 
@@ -111,7 +110,6 @@ Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 **PRIMER** . Executar les obres de condicionament i millora del sistema de barreja de cabals i tractament d’aigua dels nuclis d’Alta-Riba, Estaràs, Ferran, Gàver i Vergós Guerrejat, al terme municipal d’Estaràs amb CATALANA D’EXPLOTACIONS I MANTENIMENT, SLU (CEMSA) vist que no s'han vulnerat les regles de contractació fraccionant l'objecte d'aquest i que 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 4 -->
 
@@ -145,7 +143,6 @@ l'adjudicatari no ha subscrit altres contractes menors, que individual o conjunt
 
 S’aprova l’acord per unanimitat dels assistents. 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 5 -->
 
@@ -173,7 +170,6 @@ Els alcaldes i alcaldesses de Catalunya volem MANIFESTAR que:
 
 1. Creiem fermament en la Democràcia. I per aquest motiu només entenem un Estat que garanteixi la separació de poders i que respecti i asseguri els principis bàsics d’aquest ordre social. 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 6 -->
 
@@ -193,7 +189,6 @@ Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 S’aprova per unanimitat dels assistents. 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 7 -->
 
@@ -236,7 +231,6 @@ Vist que per donar l’impuls necessari a aquesta acció, cal dotar-la de les ei
 
 **Primer** .- Subscriure en representació de l’ajuntament el present protocol en tots el seus punts conjuntament amb els altres ajuntaments que formen part de la Ruta verda del riu Sió. 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 8 -->
 
@@ -270,7 +264,6 @@ En relació al decret número 36/2020, la regidora Montse Coberó s’absté en 
 
 S’aprova per unanimitat la ratificació del decret número 48/2020. 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 9 -->
 
@@ -299,7 +292,6 @@ Decrets 2020:
 |52|Aprovació factures mes de setembre 2020|
 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 10 -->
 
@@ -335,7 +327,6 @@ Informaria ’m públicament de tot els que fos rellevant al respecte. Vam facil
 
 En el Consell Comarcal de la Segarra, els dos representants del municipi d’Estaràs han recolzat un document unitari relatiu a les energies renovables. Tal document ha comptat amb 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 11 -->
 
@@ -367,5 +358,4 @@ Yasmina Masana Caston - DNI 47691184V (TCAT) Fecha: 2021.03.18 11:58:27 +01'00'
 
 Jaume Trilla Firmado digitalmente Torné - DNI por Jaume Trilla Torné - DNI 40868321N (TCAT) 40868321N Fecha: 2021.03.18 (TCAT) 16:48:33 +01'00' Jaume Trilla Torné 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 

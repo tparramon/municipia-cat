@@ -70,8 +70,6 @@ N.LF.: P-9300009-I / Núm del Registre d'Entitats Locals 0602008 / Núm del Regi
 
 <!-- pàgina 2 -->
 
-Consell Comarcal
-del Priorat
 
 III.- L'evolució dels contractes programa, en matèria de serveis socials, han
 demostrat que constitueixen una eina que s'ha erigit com a un instrument idoni per
@@ -117,15 +115,12 @@ legislació de règim local.
 
 Número: 2021-0010 Data: 07/04/2021
 
-CONVENI
 
 Palau deis Comtes d'Azara i Plaça de la Quartera, 1t / 43730 Falset ( Tel. 977830119 ( Fax. 977830564 / consellcomarcaldpriorat.cat
 N.LF.: P-9300009-I / Núm del Registre d'Entitats Locals 0602008 / Núm del Registre d'Entitats Locals de Catalunya: 29
 
 <!-- pàgina 3 -->
 
-Consell Comarcal
-del Priorat
 
 VIII.- En aquest sentit, l'article 25.1, del Text refós de la Llei de l'organització
 comarcal de Catalunya, aprovat pel Decret Legislatiu 4/2003, determina que les
@@ -174,15 +169,12 @@ regulades pels títols X i XI del Decret legislatiu 2/2003, de 28 d'abril, pel q
 
 Número: 2021-0010 Data: 07/04/2021
 
-CONVENI
 
 Palau dels Comtes d'Azara / Plaça de la Quariera, 1 i 43730 Falset / Tel. 977830119 ( Fax. 977830564 / consellcomarcalQpriorat.cat
 N.LF.: P-89300009-I / Núm del Registre d'Entitats Locals 0602008 / Núm del Registre d'Entitats Locals de Catalunya: 29
 
 <!-- pàgina 4 -->
 
-Consell Comarcal
-del Priorat
 
 s'aprova el Text refós de la Llei municipal i de règim local de Catalunya. Les
 delegacions o els encàrrecs de gestió han d'anar acompanyats de la
@@ -230,7 +222,6 @@ del sistema públic de serveis socials i la garantia de més proximitat als usua
 Palau dels Comtes d'Azara / Plaça de la Quartera, 1 l 43730 Falset Tel. 977830119 l Fax. 977830554 l consellcomarcalÈpriorat.cat
 N.LF.: P-9300009-I ( Núm del Registre d'Entitats Locals 0602008 / Núm del Registre d'Entitats Locals de Catalunya: 29
 
-CONVENI
 
 07/04/2021
 
@@ -242,9 +233,7 @@ a.
 
 L
 
-Consell Comarcal
 
-del Priorat
 
 8. L'article 16.2 de la LSS preveu que els serveis socials bàsics s'organitzen
 territorialment i estan dotats d'un equip multidisciplinari que ha de fomentar el
@@ -297,7 +286,6 @@ les unitats de convivència i els grups en Situació de risc.
 Palau dels Comtes d'Azara / Plaça de la Quartera, 1 / 43730 Falset l Tel. 877830119 ( Fax. 977830564 / consellcomarcalEpriorat.cat
 N.LF.: P-8300009-I / Núm del Registre d'Entitats Locals 0602008 / Núm del Registre d'Entitats Locals de Catalunya: 29
 
-CONVENI
 
 07/04/2021
 
@@ -305,8 +293,6 @@ Número: 2021-0010 Data
 
 <!-- pàgina 6 -->
 
-Consell Comarcal
-del Priorat
 
 i) Prestar serveis d'ajuda a domicili, teleassistència i suport a la unitat familiar
 o de convivència, sens perjudici de les funcions dels serveis sanitaris a
@@ -362,7 +348,6 @@ objectiva que n'acrediti la necessitat.
 Palau dels Comtes d'Azara ( Plaça de la Quartera, 1 l 43730 Falset i Tel. 977830119 / Fax. 977830554 ( consellcomarcalpriorat.cat
 N.I.F.: P-9300009-I i Núm del Registre d'Entitats Locals 0602008 1 Núm del Registre d'Entitats Locals de Catalunya: 29
 
-CONVENI
 
 07/04/2021
 
@@ -370,8 +355,6 @@ Número: 2021-0010 Data
 
 <!-- pàgina 7 -->
 
-Consell Comarcal
-del Priorat
 
 15.- L'Annex I, del Decret 142/2010, d'11 d'octubre, pel qual s'aprova la Cartera de
 Serveis Socials 2010/2011, defineix els serveis bàsics d'atenció social com el conjunt
@@ -428,15 +411,12 @@ bàsics. L'àrea bàsica de serveis socials s'organitza sobre una població mín
 
 Número: 2021-0010 Data: 07/04/2021
 
-CONVENI
 
 Palau dels Comtes d'Azara i Plaça de la Quartera, 1 i 43730 Falset / Tel. 977830119 / Fax. 977830564 / consellcomarcalEpriorat.cat
 N.L.F.: P-9300009-I / Núm del Registre d'Entitats Locals 0602008 / Núm del Registre d'Entitats Locals de Catalunya: 29
 
 <!-- pàgina 8 -->
 
-Consell Comarcal
-del Priorat
 
 mil habitants, prenent com a base el municipi. L'àrea bàsica de serveis socials ha
 d'agrupar els municipis de menys de vint mil habitants. En aquest cas, la gestió
@@ -481,7 +461,6 @@ planificadores de la Generalitat.
 
 Número: 2021-0010 Data: 07/04/2021
 
-CONVENI
 
 Palau dels Comtes d'Azara / Plaça de la Quartera, 1 l 43730 Falset ( Tel. 977830119 / Fax. 977830554 i consellcomarcalbpriorat.cat
 N.LF.: P-9300009-I ( Núm del Registre d'Entitats Locals 0602008 / Núm del Registre d'Entitats Locals de Catalunya: 29
@@ -490,8 +469,6 @@ N.LF.: P-9300009-I ( Núm del Registre d'Entitats Locals 0602008 / Núm del Regi
 
 3
 
-Consell Comarcal
-del Priorat
 
 b) L'assessorament i la formació dels recursos humans en matèria de serveis
 socials i l'exercici d'un primer nivell de supervisió i control, sens perjudici de
@@ -539,7 +516,6 @@ d'igualtat, prorrogat per les anualitats 2020 i 2021.
 Palau dels Comtes d'Azara / Plaça de la Quartera, 1 / 43730 Falset ( Tel. 977830119 ( Fax. 977830564 / consellcomarcalEpriorat.cat
 N.LF.: P-9300009-I/ Núm del Registre d'Entitats Locals 0602008 / Núm del Registre d'Entitats Locals de Catalunya: 29
 
-CONVENI
 
 07/04/2021
 
@@ -551,9 +527,7 @@ Número: 2021-0010 Data
 
 Nu
 
-Consell Comarcal
 
-del Priorat
 
 29.- L'article 65.1 de la LSS estableix que les administracions han de garantir l'accés
 universal als serveis socials bàsics i han de tendir a la gratuitat d'aquests, tenint en
@@ -604,7 +578,6 @@ organismes públics i entitats de dret públic, vinculats o dependents, o les
 Palau dels Comtes d'Azara i Plaça de la Quartera, 1 l 43730 Falset Tel. 977830119 / Fax. 977830564 I consellcomarcalEpriorat.cat
 N.L.F.: P-9300009-I / Núm del Registre d'Entitats Locals 0602008 / Núm del Registre d'Entitats Locals de Catalunya: 29
 
-CONVENI
 
 07/04/2021
 
@@ -614,8 +587,6 @@ Número: 2021-0010 Data
 
 Els
 
-Consell Comarcal
-del Priorat
 
 universitats públiques entre si, o amb subjectes de dret privat per a una finalitat
 comuna. El conveni que tractem aquí, es un contracte interadministratius tal com
@@ -665,15 +636,12 @@ preveu la legislació pressupostaria.
 
 Número: 2021-0010 Data: 07/04/2021
 
-CONVENI
 
 Palau dels Comtes d'Azara / Plaça de la Quartera, 1 / 43730 Falset / Tel. 977830119 l Fax. 977830564 / consellcomarcalEpriorat.cat
 N.LF.: P-8300009-I / Núm del Registre d'Entitats Locals 0602008 / Núm del Registre d'Entitats Locals de Catalunya: 29
 
 <!-- pàgina 12 -->
 
-Consell Comarcal
-del Priorat
 
 e) Consequències aplicables en cas d'incompliment de les obligacions i
 compromisos assumits per cadascuna de les parts i, si s'escau, els criteris per
@@ -727,15 +695,12 @@ a aquestes l'excés que correspongui a cada una, en el termini màxim d'un mes
 
 Número: 2021-0010 Data
 
-CONVENI
 
 Palau dels Comtes d'Azara i Plaça de la Quartera, 1 l 43730 Falset / Tel. 977830119 / Fax. 977830554 ( conselicomarcaGpriorat.cat
 N.L.F.: P-8300009-I / Núm del Registre d'Entitats Locals 0602008 / Núm del Registre d'Entitats Locals de Catalunya: 29
 
 <!-- pàgina 13 -->
 
-Consell Comarcal
-del Priorat
 
 des que s'hagi aprovat la liquidació. Si, un cop transcorregut el termini màxim
 d'un mes, no s'ha produit el reintegrament, s'ha d'abonar a les parts
@@ -784,16 +749,13 @@ d'establir aquest conveni de col-laboració que subjecten als segúents
 
 Número: 2021-0010 Data: 07/04/2021
 
-CONVENI
 
 Palau dels Comtes d'Azara l Plaça de la Quartera, 1 / 43730 Falset / Tel. 977830119 ( Fax. 977830564 i consellcomarcalOpriorat.cat
 N.LF.: P-9300009-I / Núm del Registre d'Entitats Locals 0602008 / Núm del Registre d'Entitats Locals de Catalunya: 29
 
 <!-- pàgina 14 -->
 
-Consell Comarcal
 
-del Priorat
 
 ACORDS
 
@@ -864,12 +826,9 @@ N.L.F.: P-9300009-I ( Núm del Registre d'Entitats Locals 0602008 / Núm del Reg
 
 Número: 2021-0010 Data: 07/04/2021
 
-CONVENI
 
 <!-- pàgina 15 -->
 
-Consell Comarcal
-del Priorat
 
 h)
 
@@ -940,12 +899,9 @@ N.LF.: P-9300009-I / Núm del Registre d'Entitats Locals 0602008 / Núm del Regi
 
 Número: 2021-0010 Data: 07/04/2021
 
-CONVENI
 
 <!-- pàgina 16 -->
 
-Consell Comarcal
-del Priorat
 
 Aquesta atenció és més eficaç i eficient des de la proximitat, des d'on es
 coneixen de manera més precisa les seves necessitats i des d'on es pot donar
@@ -1006,7 +962,6 @@ l'Administració de la Generalitat.
 
 Número: 2021-0010 Data: 07/04/2021
 
-CONVENI
 
 Palau dels Comtes d'Azara j Plaça de la Quartera, 1 l 43730 Falset ( Tel. 977830119 / Fax. 977830564 / consellcomarcalpriorat.ca:
 N.L.F.: P-9300009-I ( Núm del Registre d'Entitats Locals 0602008 / Núm del Registre d'Entitats Locals de Catalunya: 29
@@ -1015,8 +970,6 @@ N.L.F.: P-9300009-I ( Núm del Registre d'Entitats Locals 0602008 / Núm del Reg
 
 a
 
-Consell Comarcal
-del Priorat
 
 Les aportacions de l'Ajuntament es faran en funció dels paràmetres definits en
 l'annex 1 al present conveni.
@@ -1069,7 +1022,6 @@ l'article 49.h.2. de la Llei 40/2015, d'1 d'octubre, de Règim Jurídic del Sect
 Palau dels Comtes d'Azara l Plaça de la Quartera, 1 / 43730 Falset l Tel. 977830119 ( Fax. 977830564 ( consellcomarcalApriorat.cat
 N.L.F.: P-8300009-I / Núm del Registre d'Entitats Locals 0602008 / Núm del Registre d'Entitats Locals de Catalunya: 29
 
-CONVENI
 
 07/04/2021
 
@@ -1077,8 +1029,6 @@ Número: 2021-0010 Data
 
 <!-- pàgina 18 -->
 
-Consell Comarcal
-del Priorat
 
 amb la corresponent revisió de les obligacions econòmiques derivades del present
 conveni establertes en l'annex 1.
@@ -1118,12 +1068,9 @@ N.LF.: P-9300009-I / Núm del Registre d'Entitats Locals 0602008 / Núm del Regi
 
 Número: 2021-0010 Data: 07/04/2021
 
-CONVENI
 
 <!-- pàgina 19 -->
 
-Consell Comarcal
-del Priorat
 
 Per part del Consell Comarcal del Priorat
 
@@ -1161,7 +1108,6 @@ Palau dels Comtes d'Azara / Plaça de la Quartera, 1 / 43730 Falset l Tel. 97783
 
 N.LF.: P-8300009-I / Núm del Registre d'Entitats Locals 0602008 / Núm del Registre d'Entitats Locals de Catalunya: 29
 
-CONVENI
 
 07/04/2021
 

@@ -90,7 +90,6 @@ Oberta la sessió per la presidència, una vegada comprovada l’existència de 
 
 <!-- pàgina 2 -->
 
-Document anonimitzat 
 
 # **<mark>1.JUNTA DE GOVERN LOCAL APROVACIÓ DE ACTA ANTERIOR</mark>** 
 
@@ -122,7 +121,6 @@ De conformitat a allò establert als articles 29.8, 36.1, 63.4, 118, 131.3, 151.
 
 <!-- pàgina 3 -->
 
-Document anonimitzat 
 
 Donat el valor estimat dels contractes, pel que es podrà adjudicar com a contractes menors, ja que entra dins dels límits quantitatius contemplats en l'article 118.1 de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic. 
 
@@ -169,7 +167,6 @@ Vist l’informe favorable de l’arquitecte de data 7 de setembre de 2023 i d�
 
 <!-- pàgina 4 -->
 
-Document anonimitzat 
 
 187 preveu que no és un acte de llicència prèvia s’emet informe **FAVORABLE** sobre la sol·licitud, amb inclusió de les següents condicions: 
 
@@ -224,7 +221,6 @@ Un cop passat aquest període sense haver satisfet l’ import es procedirà al 
 
 <!-- pàgina 5 -->
 
-Document anonimitzat 
 
 L’ ingrés s’ha d’efectuar en el número de compte corrent de l’entitat “La Caixa” : ES58 2100-0235-870200092192. 
 
@@ -270,7 +266,6 @@ Termini inici obres: 6 mesos
 
 <!-- pàgina 6 -->
 
-Document anonimitzat 
 
 Termini d’execució d’obres: 1 any 
 
@@ -319,7 +314,6 @@ Vist l’informe favorable de l’arquitecte de data 7 de setembre de 2023 i d�
 
 <!-- pàgina 7 -->
 
-Document anonimitzat 
 
 “Donat que l’article 9 bis del text refós de la Llei d’urbanisme preveu la instal·lació de plaques solars sobre les cobertes sense la modificació dels instruments de planejament, i que l’article 187 preveu que no és un acte de llicència prèvia s’emet informe **FAVORABLE** sobre la sol·licitud, amb inclusió de les següents condicions: 
 
@@ -372,7 +366,6 @@ En data 14 de setembre de 2023 el Sr. ************** RE 2199/23, sol·licita lli
 
 <!-- pàgina 8 -->
 
-Document anonimitzat 
 
 Vist l’informe favorable de l’arquitecte de data 15 de setembre de 2023 i d’acord amb la normativa d’aplicació i, en concret: 
 
@@ -425,7 +418,6 @@ L’import de la present liquidació s’haurà de satisfer en període voluntar
 
 <!-- pàgina 9 -->
 
-Document anonimitzat 
 
 Un cop passat aquest període sense haver satisfet l’ import es procedirà al seu cobrament per via de constrenyiment. L’ ingrés s’ha d’efectuar en el número de compte corrent de l’entitat “La Caixa” : ES58 2100-0235-870200092192. 
 
@@ -462,7 +454,6 @@ Vist l’escrit del senyor: ************** , amb DNI: ************** , pel qual 
 
 <!-- pàgina 10 -->
 
-Document anonimitzat 
 
 |**Número de nínxol**|**Antic titular**|**Nou titular**|
 |---|---|---|
@@ -517,7 +508,6 @@ A la vista de la documentació presentada, es proposa a la Junta de Govern Local
 
 <!-- pàgina 11 -->
 
-Document anonimitzat 
 
 **Tercer.-** Notificar el present acord a la interessada, de conformitat amb la normativa de procediment administratiu comú i que els serveis municipals corresponents en prengui nota. 
 
@@ -563,7 +553,6 @@ Vist l’escrit de la senyora: ************** , amb DNI: ************** , pel qu
 
 <!-- pàgina 12 -->
 
-Document anonimitzat 
 
 A la vista de la documentació presentada, es proposa a la Junta de Govern Local l’adopció del següent acord: 
 
@@ -610,7 +599,6 @@ D’acord amb aquestes consideracions,
 
 <!-- pàgina 13 -->
 
-Document anonimitzat 
 
 **ABANS DE LA POSADA EN MARXA DE LA INSTAL·LACIÓ** l'interessat haurà de presentar a l'Ajuntament com a màxim el dia 21 de setembre de 2023 els manuals d'instruccions i les certificacions tècniques específiques corresponents als muntatges i instal·lacions afectades en el lloc de l'emplaçament pel personal tècnic de les persones titulars d'aquestes atraccions, en les quals s'ha de fer contar que el conjunt de l'atracció funciona correctament. Abans de la posta en marxa d’aquestes atraccions els certificats tècnics de correcte muntatge i funcionament esmentats hauran de ser presentats en original i visats pel Col·legi Professional corresponent. 
 
@@ -658,7 +646,6 @@ La instal·lació quedarà desmuntada i el lloc haurà de quedar en les mateixes
 
 <!-- pàgina 14 -->
 
-Document anonimitzat 
 
 **Segon.** Abans d’instal·lar-se hauran de passar per les oficines de l’Ajuntament per tal de liquidar la taxa municipal corresponent. Que tal i com es contempla a la modificació del punt a3 de l’article 6 de l’Ordenança fiscal número 12: Taxa d’utilització privativa o d’aprofitament de domini públic **,** ocupat per atraccions i parades de fira de fins a 5 metres: 8 € i les ocupin més de 5 metres: 12 € . 
 
@@ -701,7 +688,6 @@ Vista la publicació del Departament d’Acció Climàtica, Alimentació i Agend
 
 <!-- pàgina 15 -->
 
-Document anonimitzat 
 
 renovació de les xarxes de subministrament d'aigua en baixa i per a la millora de la digitalització dels sistemes de gestió de l'aigua urbana dels municipis de Catalunya, i es deleguen en la Direcció les facultats per a l'aprovació de les convocatòries corresponents i per resoldre l'atorgament de les subvencions. 
 
@@ -735,7 +721,6 @@ b.3 Instal·lació de cabalímetres amb sistema de telelectura en tots els dipò
 
 <!-- pàgina 16 -->
 
-Document anonimitzat 
 
 b.4 Implantació d'un mòdul d'integració i de gestió de les dades de tots els sistemes i mecanismes de control instal·lats, que permeti l'ajuda a la presa de decisions en l'operativa de la xarxa de distribució, el seguiment dels principals indicadors d'eficiència i una visualització de les dades de forma alfanumèrica o georeferenciada. 
 
@@ -775,7 +760,6 @@ S'acorda:
 
 <!-- pàgina 17 -->
 
-Document anonimitzat 
 
 |F/2023/1062<br>|04/09/2023<br>|FVR23-FVR23-0016730<br>|EUROESTRELLAS TER<br>|5.382,16<br>|
 |---|---|---|---|---|
@@ -820,7 +804,6 @@ Document anonimitzat
 
 <!-- pàgina 18 -->
 
-Document anonimitzat 
 
 |F/2023/1102|11/09/2023|202301O157216|BASSOLS ENERGIA<br>COMERCIAL S.L|98,85|
 |---|---|---|---|---|

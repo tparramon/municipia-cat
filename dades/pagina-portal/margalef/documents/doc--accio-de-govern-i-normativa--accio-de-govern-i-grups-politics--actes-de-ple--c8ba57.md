@@ -87,7 +87,6 @@ La mesa d’edat verificarà les credencials dels membres electes així com la s
 **Primer.-** Convidar a la Sra. JULIA DONAT COCA  per tal que prengui possessió del càrrec de Regidora de la Corporació, un cop hagi atorgat el seu jurament o promesa davant el Ple, de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 26/06/2023 a les 14:44:25 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 28/06/2023 a les 06:42:15
 ```
 
@@ -120,7 +119,6 @@ _“Jureu o prometeu per la vostra consciència i honor complir fidelment les ob
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 26/06/2023 a les 14:44:25 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 28/06/2023 a les 06:42:15
 ```
 
@@ -159,7 +157,6 @@ L’article 36 del ROF estableix l’obligació de les persones titulars de la S
 En conclusió, es procedeix a donar compte en el Ple de constitució de la nova corporació, 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 26/06/2023 a les 14:44:25 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 28/06/2023 a les 06:42:15
 ```
 
@@ -204,7 +201,6 @@ El registre de l'inventari data del 2018 i es mostra als càrrecs electes manife
 En data 28/5/2023 es van celebrar les eleccions locals, en virtut del que disposa Reial decret 207/2023, de 3 d'abril, pel qual es convoquen eleccions locals i a les Assemblees de Ceuta i Melilla per al 28 de maig de 2023 i el Decret 65/2023, de 28 de març, pel qual es convoquen les eleccions a la presidència de les entitats municipals descentralitzades de Catalunya de 2023. Conseqüència de les mateixes, han pres possessió del càrrec de regidor/a de la Corporació, els següents: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 26/06/2023 a les 14:44:25 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 28/06/2023 a les 06:42:15
 ```
 
@@ -257,7 +253,6 @@ Helena Masegosa Marin
 Alex Vilà Molina 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 26/06/2023 a les 14:44:25 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 28/06/2023 a les 06:42:15
 ```
 

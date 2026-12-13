@@ -89,7 +89,6 @@ Que per part de la secretària a. de l’Ajuntament es convoqui ple ordinari pel
 
 **NOVÉ PUNT:** Precs i preguntes 
 
-Vilanova de Prades, 22 de febrer de 2016 
 
 L’ALCALDE LA SECRETÀRIA A. 
 
@@ -121,7 +120,6 @@ Per ordre de l’Alcaldia, se us convoca al Ple ordinari que tindrà lloc el pro
 
 De conformitat amb el que disposa l’article 98b) del Decret Legislatiu 2/2003, de 28 d’abril, que aprova el Text refós de la llei municipal i de Règim Local de Catalunya, la documentació íntegra dels assumptes inclosos en l’ordre del dia, que ha de servir de base per el debat i si s’escau la votació, està a disposició dels regidors a la secretaria de la corporació. 
 
-Vilanova de Prades, 22 de febrer de 2016 
 
 La secretària a. 
 

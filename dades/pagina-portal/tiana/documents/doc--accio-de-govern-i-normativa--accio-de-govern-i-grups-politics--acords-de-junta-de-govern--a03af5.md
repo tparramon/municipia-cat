@@ -50,7 +50,6 @@ JGL040919
 
 <!-- pàgina 2 -->
 
-JGL040919 
 
 <mark>Aprovació inicial del Pla Director de Mobilitat de l’àmbit del sistema integrat de mobilitat metropolitana de Barcelona (SIMMB) per al període 2020-2025 i el corresponent estudi ambiental estratètig (EAE) elaborats pels serveis tècnics de l’Autoritat del Transport Metropolità, i obertura del tràmit d’informació institucional.</mark> 
 
@@ -76,7 +75,6 @@ JGL040919
 
 <!-- pàgina 3 -->
 
-JGL040919 
 
 <mark>- Aprovar la relació comptable de factures</mark> **<mark>F/2019/51</mark>** <mark>comprensiva de</mark> **<mark>7</mark>** <mark>fulls, per un import de</mark> **<mark>59.465,94€</mark>** <mark>en els termes que consten a l’informe d’intervenció. (Exp. 1733/19)</mark> 
 
@@ -106,7 +104,6 @@ JGL040919
 
 <!-- pàgina 4 -->
 
-JGL040919 
 
 <mark>- Exp. 1726/19.- Acordar l’establiment d’un preu públic  de 2 euros per a la venda del mocador de la Festa Major 2019.</mark> 
 
@@ -136,7 +133,6 @@ JGL040919
 
 <!-- pàgina 5 -->
 
-JGL040919 
 
 # **<mark>7.- LLICÈNCIA PARCEL·LACIÓ CARRER TELÈFON 32</mark>** 
 
@@ -162,7 +158,6 @@ _<mark>Els quatre punts que delimiten la parcel·la amb les corresponents coorde
 
 <!-- pàgina 6 -->
 
-JGL040919 
 
 |**_Punt_**|**_Coordenada X_**|**_Coordenada Y_**|
 |---|---|---|
@@ -198,7 +193,6 @@ _<mark>Els quatre punts que delimiten la parcel·la amb les corresponents coorde
 
 <!-- pàgina 7 -->
 
-JGL040919 
 
 |_G_<br>_B_|_438731,43_<br>_438743,19_|_4592376,93_<br>_4592378,60_|
 |---|---|---|

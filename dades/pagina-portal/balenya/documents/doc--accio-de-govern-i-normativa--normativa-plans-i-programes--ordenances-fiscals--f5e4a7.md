@@ -85,10 +85,8 @@ e879129f-dc79-4626-a3c6-0bfa31b82094
 |Setmana de 5 dies<br>16.30€|
 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-e879129f-dc79-4626-a3c6-0bfa31b82094
 ```
 
 <!-- pàgina 3 -->
@@ -139,10 +137,8 @@ e) <u>Servei cursos diversos: ..................................................
 
 - j) Taxa monogràfics Escola d’Adults de Balenyà: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-e879129f-dc79-4626-a3c6-0bfa31b82094
 ```
 
 <!-- pàgina 4 -->
@@ -185,10 +181,8 @@ Alternativament, poden presentar-se en el Servei Municipal competent els element
 
 5. Les quotes liquidades i no satisfetes s’exigiran per la via de constrenyiment. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-e879129f-dc79-4626-a3c6-0bfa31b82094
 ```
 
 <!-- pàgina 5 -->
@@ -207,9 +201,7 @@ La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació
 
 Vist i plau l’alcalde, la secretària interventora, Carles Valls Arnó, Miriam Menéndez Galceran, 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-e879129f-dc79-4626-a3c6-0bfa31b82094
 ```
 

@@ -35,8 +35,6 @@ SIGNA:
 1 PASTRANA SEVILLANO MANUEL, 24/02/2026 17:29
 2r (TCAT) (Secretària accidental), 27/02/2028 10:24
 
-DOCUMENT
-CONV
 
 ÒRGAN EXPEDIENT
 TRESORERIA X2026000383
@@ -121,10 +119,7 @@ AJUNTAMENT DE SANTA MARIA DE PALAUTORDERA
 
 <!-- pàgina 2 -->
 
-DOCUMENT
-CONV
 
-ÒRGAN REGISTRE D'ENTRADA
 SECRETARIA E2026002148
 
 Codi Segur de Verificació:
@@ -236,10 +231,7 @@ Aquests documents hauran de reunir tots els requisits legals exigibles i en ells
 
 <!-- pàgina 3 -->
 
-DOCUMENT
-CONV
 
-ÒRGAN REGISTRE D'ENTRADA
 SECRETARIA E2026002148
 
 Codi Segur de Verificació:
@@ -344,10 +336,7 @@ presentació de les justificacions.
 
 <!-- pàgina 4 -->
 
-DOCUMENT
-CONV
 
-ÒRGAN REGISTRE D'ENTRADA
 SECRETARIA E2026002148
 
 Codi Segur de Verificació:
@@ -452,10 +441,7 @@ professions corresponents a les prestacions objectes dels contractes.
 
 <!-- pàgina 5 -->
 
-DOCUMENT
-CONV
 
-ÒRGAN REGISTRE D'ENTRADA
 SECRETARIA E2026002148
 
 Codi Segur de Verificació:
@@ -564,10 +550,7 @@ DESÈ.- VIGÈNCIA DEL CONVENI
 
 <!-- pàgina 6 -->
 
-DOCUMENT
-CONV
 
-ÒRGAN REGISTRE D'ENTRADA
 — E2026002148
 
 Codi Segur de Verificació:

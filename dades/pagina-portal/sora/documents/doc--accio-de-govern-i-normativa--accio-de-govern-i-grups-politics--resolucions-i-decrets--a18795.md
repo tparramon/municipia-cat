@@ -110,13 +110,11 @@ Segon. L’activitat comunicada es pot iniciar sota l’exclusiva responsabilita
 
 Tercer. Quedar assabentat aquest Ajuntament que des de la data de comunicació de canvi de titularitat presentada en aquest Ajuntament, l’activitat situada a passa a ser titular de l’activitat la senyora Carlota L , amb NIF: la qual és responsable solidari dels danys que pugui derivar-se de l’actuació i queda subrogada de l’anterior titular de tots els drets i obligacions derivades de la mateixa. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 2
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -177,7 +175,6 @@ _El fet imposable són actuacions d’intervenció prèvia, com ara llicències 
 
 _Un canvi de titularitat no està inclòs entre els fets imposables, perquè no implica ni nova activitat ni modificació substancial_ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 3
 
@@ -224,13 +221,11 @@ Fent ús de les atribucions que tinc atorgades com a Alcalde-President de la Cor
 
 S’informa als interessats que l’Ajuntament tractarà i guardarà les dades aportades en la instància i en la documentació que l’acompanya per a la tramitació i gestió d'expedients administratius: **Responsable del Tractament-** Ajuntament de Sora **Finalitat Principal-** Tramitació, gestió d'expedients administratius i actuacions administratives derivades d'aquests. **Legitimació-** Compliment d'una missió realitzada en interès públic o en l'exercici de poders públics atorgats a aquest Ajuntament: Legislació invocada a fonaments de dret de la resolució. **Destinataris** - Les dades se cediran les Administracions competents en matèria urbanística i de gestió tributària. No hi ha previsió de transferències a tercers països. **Drets-** Teniu dret a accedir, rectificar i suprimir les dades, així com qualssevol altres drets que els corresponguin **Informació Addicional** -Podeu consultar la informació addicional detallada sobre protecció de dades en la web municipal. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 4
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -270,7 +265,6 @@ Ho certifico i en dono fe, el Secretari-Interventor, Arnau Bonell i López
 Sora, a la data i hora que resten enregistrades a la diligència de signatura electrònica del document. 
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 5
 

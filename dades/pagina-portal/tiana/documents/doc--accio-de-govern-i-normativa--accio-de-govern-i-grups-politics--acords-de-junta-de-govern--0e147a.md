@@ -46,7 +46,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL080420 
 
 **10.- BASES I CONVOCATÒRIA D’ AJUTS EXTRAORDINARIS I URGENTS PER SUBVENIR EL SECTOR COMERCIAL I DE SERVEIS AFECTAT PER L’EPIDÈMIA COVID-19.** 
 
@@ -72,7 +71,6 @@ S’ha facilitat la informació demanda per al Diputat de l’Àrea d’Infraest
 
 <!-- pàgina 3 -->
 
-JGL080420 
 
 10000647 (C-2): 212,34 euros. 10000741 (A-2): 1.892,37 euros. 
 
@@ -99,7 +97,6 @@ Vist que el referit padró s’ajusta  a l'Ordenança fiscal reguladora de la Ta
 
 <!-- pàgina 4 -->
 
-JGL080420 
 
 3.- Sotmetre-ho a informació pública i audiència dels interessats per un termini de vint dies naturals. 
 
@@ -125,7 +122,6 @@ Vista l’ instancia presentada per DUET TIANA S.A. sol·licitant que l’ Ajunt
 
 <!-- pàgina 5 -->
 
-JGL080420 
 
 gestió i explotació d’ equipaments esportius (piscina municipal coberta i instal·lacions annexes) a la Zona Esportiva Municipal (Carrer Eduard Fontseré) ha estat afectada per l’ establert a l’ article 10.3 del Reial Decret 463/2020 de 14 de març (publicat al BOE del 14 de març de 2020) on es disposa que “ se suspende la apertura al público de los museos, archivos, bibliotecas, monumentos así como los locales y establecimientos en los que se desarrollen espectáculos públicos, las actividades deportivas y de ocio indicados en el anexo del presente real decreto”. A l’ esmentat annex s’ inclouen “ piscinas” i “gimnasios”. 
 
@@ -149,7 +145,6 @@ Vist l’ informe dels serveis tècnics municipals on es justifica la necessitat
 
 <!-- pàgina 6 -->
 
-JGL080420 
 
 baranes a l’ antic camp de futbol”, d’ acord  amb la proposta dels serveis tècnics. 
 
@@ -173,7 +168,6 @@ D'una banda, el Dr. Bonaventura Clotet i el Dr. Oriol Mitjà lideren un assaig c
 
 <!-- pàgina 7 -->
 
-JGL080420 
 
 Aquest projecte s’anomena: #JoEmCorono. La proposta és pionera i es diferencia de la majoria d'assajos clínics que s'estan duent a terme a tot el món perquè no persegueix la curació dels pacients, sinó que posa el focus a tallar la transmissió: pretén prevenir que els contactes d'una persona infectada es contagiïn amb el coronavirus. 
 
@@ -196,7 +190,6 @@ Atesa la competència que la legislació local atribueix als òrgans municipals 
 
 <!-- pàgina 8 -->
 
-JGL080420 
 
 Atès que un dels col·lectius més vulnerables és el constituït per persones, principalment famílies amb infants a càrrec, que han perdut la feina arran del tancament de l’ empresa o que han estat objecte de reducció de plantilla o afectades per un ERTE. 
 
@@ -220,7 +213,6 @@ Atès que és voluntat de l’ Ajuntament atorgar, a aquestes persones afectades
 
 <!-- pàgina 9 -->
 
-JGL080420 
 
 Atesa la situació excepcional provocada pel desenvolupament de la pandèmia de la COVID-19 i la declaració de l’ estat d’ alarma per part de l’ Estat Espanyol, es fa necessari disposar de recursos econòmics per tal d’abordar les situacions de vulnerabilitat que aquesta crisi està provocant. 
 
@@ -245,7 +237,6 @@ Per això s’ acorda:
 
 <!-- pàgina 10 -->
 
-JGL080420 
 
 I no havent més assumptes a tractar, s’aixeca la sessió essent les dotze del migdia i s’estén la present acta que jo, el Secretari , certifico. 
 

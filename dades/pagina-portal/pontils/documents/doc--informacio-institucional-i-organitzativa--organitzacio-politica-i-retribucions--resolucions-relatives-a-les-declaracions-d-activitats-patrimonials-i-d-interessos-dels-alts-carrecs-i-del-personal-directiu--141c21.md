@@ -87,7 +87,6 @@ Regidor/a  o personal eventual de confiança: Regidor
 
 Amb la signatura d’aquesta declaració el/la declarant, es dona per informat/da de la normativa que regula la declaració d’activitats, béns i interessos, als efectes de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local i de la Llei 19/2014, de transparència, accés a la informació pública i bon govern. 
 
-Pontils, 14 de juny de 2019 Signatura
 
 <!-- pàgina 3 -->
 
@@ -131,7 +130,6 @@ Regidor/a  o personal eventual de confiança: Regidora
 
 Amb la signatura d’aquesta declaració el/la declarant, es dona per informat/da de la normativa que regula la declaració d’activitats, béns i interessos, als efectes de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local i de la Llei 19/2014, de transparència, accés a la informació pública i bon govern. 
 
-Pontils, 14 de juny de 2016 Signatura
 
 <!-- pàgina 5 -->
 
@@ -177,7 +175,6 @@ Regidor/a  o personal eventual de confiança: Regidor
 
 Amb la signatura d’aquesta declaració el/la declarant, es dona per informat/da de la normativa que regula la declaració d’activitats, béns i interessos, als efectes de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local i de la Llei 19/2014, de transparència, accés a la informació pública i bon govern. 
 
-Pontils, 14 de juny de 2019 Signatura
 
 <!-- pàgina 6 -->
 
@@ -215,5 +212,4 @@ Regidor/a  o personal eventual de confiança: Regidor
 
 Amb la signatura d’aquesta declaració el/la declarant, es dona per informat/da de la normativa que regula la declaració d’activitats, béns i interessos, als efectes de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local i de la Llei 19/2014, de transparència, accés a la informació pública i bon govern. 
 
-Pontils, 12 de juny de 2019 Signatura
 

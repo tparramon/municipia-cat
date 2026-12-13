@@ -64,7 +64,6 @@ caràcter interpretatiu i complementari:
 
 <!-- pàgina 2 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -84,7 +83,6 @@ Marc Puig Bosch
 
 <!-- pàgina 3 -->
 
-DOCUMENT ANONIMITZAT
 
 uni
 Ajuntament de
@@ -132,7 +130,6 @@ C/ Rvd. Ramon Costa,1 17172 Les Planes d'Hostoles Tel. 972 44 80 06 Fax 972 44 8
 
 <!-- pàgina 4 -->
 
-DOCUMENT ANONIMITZAT 
 
 **Ajuntament de** 
 
@@ -154,7 +151,6 @@ Marc Puig Bosch
 
 <!-- pàgina 5 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -194,7 +190,6 @@ Signat: MARC PUIG BOSCH Alcalde
 
 <!-- pàgina 6 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -230,7 +225,6 @@ En exercici de les competències que corresponen,
 
 <!-- pàgina 7 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -258,7 +252,6 @@ Alcalde
 
 <!-- pàgina 8 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -296,7 +289,6 @@ Atès que l’Ajuntament de les Planes d’Hostoles té previst fer l’exposici
 
 <!-- pàgina 9 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -318,7 +310,6 @@ La Garrotxa
 
 <!-- pàgina 10 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -370,7 +361,6 @@ S’ha considerat necessari establir un **model normalitzat de sol·licitud de d
 
 <!-- pàgina 11 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -410,7 +400,6 @@ Alcalde
 
 <!-- pàgina 12 -->
 
-DOCUMENT ANONIMITZAT 
 
 **Ajuntament de** 
 
@@ -442,7 +431,6 @@ Tercer. Resulta d’aplicació la resta de normativa pressupostària, comptable 
 
 <!-- pàgina 13 -->
 
-DOCUMENT ANONIMITZAT 
 
 **Ajuntament de les Planes d’Hostoles** Vall d’Hostoles La Garrotxa 
 
@@ -494,7 +482,6 @@ Primer.- Aprovar el reconeixement extrajudicial de crèdits a favor dels credito
 
 <!-- pàgina 14 -->
 
-DOCUMENT ANONIMITZAT 
 
 **Ajuntament de** 
 
@@ -520,7 +507,6 @@ Quart.- Donar compte del present decret al Ple de la Corporació en la primera s
 
 <!-- pàgina 15 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -560,7 +546,6 @@ La Garrotxa
 
 <!-- pàgina 16 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -590,7 +575,6 @@ Marc Puig Bosch
 
 <!-- pàgina 17 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -626,7 +610,6 @@ Infraccions previstes respectivament com a faltes molt greus en l’article 95.2
 
 <!-- pàgina 18 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -662,7 +645,6 @@ la presumpta comissió d’unes infraccions disciplinàries consistents en l’a
 
 <!-- pàgina 19 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -684,7 +666,6 @@ Signat: MARC PUIG BOSCH Alcalde
 
 <!-- pàgina 20 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -728,7 +709,6 @@ Aquest decret és aplicable a tot el personal al servei de l’Ajuntament de les
 
 <!-- pàgina 21 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -762,7 +742,6 @@ Signat: MARC PUIG BOSCH Alcalde
 
 <!-- pàgina 22 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -802,7 +781,6 @@ Signat: MARC PUIG BOSCH Alcalde
 
 <!-- pàgina 23 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 

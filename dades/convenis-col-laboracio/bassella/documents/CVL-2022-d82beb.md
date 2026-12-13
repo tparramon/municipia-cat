@@ -97,8 +97,6 @@ Cristina Barbens Casals (11/02/2022 10:16), (11/02/2022 10:17)
 
 <!-- pàgina 2 -->
 
-Consell Comarcal
-de l'Alt Urgell
 
 L'operació "CAMINS TRADICIONALS DELS PIRINEUS" consistirà en l'execució de
 les actuacions aprovades per la Junta de Govern de la Diputació de Lleida en la
@@ -154,14 +152,11 @@ Aquest tram també parteix d'Oliana, i va en sentit al poble d'Ogern. Transcorre
 fins a creuar-la i fins a la connexió amb el Solsonès (direcció Ceuró). El trach de
 l'avantprojecte s'ha modificat per fer-lo passar per un camí en millor estat.
 
-Unió Europea E
 Fons Europeu . i
 de Diputació de Lleida
 
 <!-- pàgina 3 -->
 
-Consell Comarcal
-de l'Alt Urgell
 
 VI.
 
@@ -213,14 +208,11 @@ l'IVA totalitza un muntant de 150.040,00 €.
 Es preveu també el compromís de cofinançament del 2576 per part del Consell
 Comarcal, d'acord amb el conveni signat amb la Diputació en data 3/3/2020.
 
-Unió Europea E
 Fons Europeu . i
 de Diputació de Lleida
 
 <!-- pàgina 4 -->
 
-Consell Comarcal
-de l'Alt Urgell
 
 VIII.
 
@@ -280,15 +272,12 @@ paràgraf precedent en la part que li correspongui.
 Tramitar l'aprovació de la documentació tècnica relativa a les inversions per a
 l'execució de les actuacions, i presentar-los a l'Ajuntament per a la seva conformitat.
 
-Unió Europea E
 
 A EB Europeu
 Diputació de Lleida
 
 <!-- pàgina 5 -->
 
-Consell Comarcal
-de l'Alt Urgell
 C
 
 Procedir, dins el termini establert, a totes les activitats de contractació necessàries
@@ -345,8 +334,6 @@ et
 
 <!-- pàgina 6 -->
 
-Consell Comarcal
-de l'Alt Urgell
 
 a. Autoritzar l'ús dels terrenys i de les instal-lacions objecte d'aquesta subvenció i
 d'aquest conveni durant el termini mínim de cinc anys a comptar de la finalització
@@ -396,7 +383,6 @@ de la signatura d'aquest conveni.
 l en prova de conformitat, les parts signen aquest conveni en document electrònic, a la
 data de la darrera de les signatures que hi constin.
 
-Unió Europea E
 
 A EB Europeu
 Diputació de Lleida

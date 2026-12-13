@@ -46,7 +46,6 @@ Obert l’acte per la Presidència, es procedeix a tractar els temes inclosos a 
 
 <!-- pàgina 2 -->
 
-JGL040419 
 
 # **1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ.** 
 
@@ -76,7 +75,6 @@ Informe de la Regidoria d’Educació per la proposta de places escolars a l’e
 
 <!-- pàgina 3 -->
 
-JGL040419 
 
 1.- Aprovar la relació comptable de factures F/2019/20 comprensiva de 18 fulls, per un import de 65.165,09€ en els termes que consten a l’informe d’intervenció. (Exp. 732/19) 
 
@@ -100,7 +98,6 @@ JGL040419
 
 <!-- pàgina 4 -->
 
-JGL040419 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _3410-22609 “Promoció Esportiva”,_ una despesa de 400,51 euros a MÚSICS DE GIRONA, per l'actuació a la Nit de Senders de Grup Meu Mar. (Exp. 661/19) 
 
@@ -122,7 +119,6 @@ JGL040419
 
 <!-- pàgina 5 -->
 
-JGL040419 
 
 - Autoritzar a càrrec de l'aplicació pressupostària 2310-48011 "Ajuts Socials Habitatge ", una despesa de 203,37 euros , en concepte d'ajut per deute subministrament aigua. (Exp. 621/19) 
 
@@ -146,7 +142,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 6 -->
 
-JGL040419 
 
 **- Exp. 657/19.-** Autoritzar a J.H.T., per realitzar treballs consistents en retirar xiprers morts, arranjament de la rampa del parking i refer 10m de tanca. 
 
@@ -172,7 +167,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 7 -->
 
-JGL040419 
 
 Caldrà que la sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -198,7 +192,6 @@ L’autorització resta condicionada a la conformitat de la Comunitat de Propiet
 
 <!-- pàgina 8 -->
 
-JGL040419 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -228,7 +221,6 @@ La llicència resta condicionada a l'aportació de la següent documentació:
 
 <!-- pàgina 9 -->
 
-JGL040419 
 
 Caldrà abonar en concepte d'ocupació de via pública la quantitat de 6.588 euros. 
 
@@ -252,7 +244,6 @@ Atès que la documentació presentada s’ajusta a l’establert al Reial Decret
 
 <!-- pàgina 10 -->
 
-JGL040419 
 
 # **6.- ACCEPTACIÓ SUBVENCIÓ DIPUTACIÓ CONSERVACIÓ DE LA INFRAESTRUCTURA ESTRATÈGICA DE PREVENCIÓ D’INCENDIS FORESTALS (PPI)** 
 
@@ -280,7 +271,6 @@ D’acord amb el que estableixen l’article 54 i  l’article 57 de la Llei Org
 
 <!-- pàgina 11 -->
 
-JGL040419 
 
 campanya electoral per a les properes Eleccions Municipals i Europees del dia 26 de maig, seran els següents: 
 
@@ -314,7 +304,6 @@ Per a la instal·lació de cartells i pancartes penjats a pals o fanals pel sist
 
 <!-- pàgina 12 -->
 
-JGL040419 
 
 **Exp. 564/19** 
 

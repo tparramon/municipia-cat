@@ -92,7 +92,6 @@ QUART. Actuacions i obligacions de "AFA de l'Institut de secundaria de Tiana
 
 ###### CINQUEÉ. Régim económic del conveni 
 
-Ajuntament de Tiana Placa de la Vila, 1 08391 Tiana(Barcelona)Tel. 933955011 mail: tianaQtiana.cat web: http://www.tiana.cat
 
 <!-- pàgina 4 -->
 
@@ -160,5 +159,4 @@ El Sr.
 Presidenta AFA |'Institut de Tiana Sra. Elionor Canas Vázquez 
 
 
-Ajuntament de Tiana Placa de la Vila, 1 08391 Tiana(Barcelona)Tel. 933955011 mail: tianaQtiana.cat web: http://www.tiana.cat
 

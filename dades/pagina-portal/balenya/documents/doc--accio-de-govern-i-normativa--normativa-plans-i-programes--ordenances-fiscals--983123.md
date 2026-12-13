@@ -92,7 +92,6 @@ C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: ba
 
 1. Quan el gaudiment dels aprofitaments especials hagi de durar menys d’un any, el període impositiu coincidirà amb aquell determinat en la llicència municipal. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -126,7 +125,6 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a la
 
 # **Article 12. Gestió per delegació** 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -146,5 +144,4 @@ La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació
 
 Vist i plau. L’alcalde, la secretària-interventora, Tomàs Girvent i Oliva Maria Remei Sala i Leal 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

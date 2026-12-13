@@ -70,7 +70,6 @@ En la columna de "Previsión Trimestre en curso - Previsión Recaudación/Pagos 
 
 F.1.1.9.M - Calendario y Presupuesto de Tesoreria
 
-Unidad: euros
 
 Ceres
 Recaudacion/Pages reales y estimados
@@ -114,7 +113,6 @@ En la columna de " en curso - ó: /Pagos en el " el importe del Fondo liquido ex
 
 F.1.1.9.M.T3 - Calendario y Presupuesto de Tesorería
 
-Unidad: euros
 
 Recaudación/Pagos reales y estimados
 di ión/D. di 3 id. Previ en curso
@@ -173,7 +171,6 @@ dació l dación/Pagos FIN DEL EJERCICIO" se corresponden con el TOTAL de Recaud
 
 F.1.1.9.T4 - Calendario y Presupuesto de Tesorería
 
-Unidad: euros
 
 (1) En el concepto "Fondos líquidos al inicio del periodo" se reflejar el importe existente al comienzo del ejercicio 2025 (a 01-01-2025).
 

@@ -29,7 +29,6 @@ a coordinación financiera con las Entidades Locales
 
 Pàgina 1 de 1
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 Entidad Local: /09-08-067-AV-001/ (F. Pca. Res. San Gabriel liese23
 V.1.1-10.34.251.163
@@ -92,7 +91,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales20 16/aspx/Economica.aspx
 
 <!-- pàgina 2 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 Oficina Virtual para la coordinación financiera con las Entidades Locales
 
@@ -111,7 +109,6 @@ MICA VIOCAL
 ADO
 NES PÒBLICAS
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 Entidad Local: (09-08-067-AV-001) JF. Pca. Res. San Gabriel
 
@@ -183,7 +180,6 @@ I
 
 <!-- pàgina 3 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 220.00jImpuesto sobre el alcohol y bebidas derivadas
 
@@ -499,7 +495,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales2016/aspx/DesgloselG.aspx
 
 <!-- pàgina 4 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 337)Tasas por aprovechamiento del vuelo
 
@@ -644,7 +639,6 @@ I
 
 <!-- pàgina 5 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 Pàgina 4 de S
 
@@ -955,7 +949,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales20 16/aspx/DesgloselG.asp
 
 <!-- pàgina 6 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 De sociedades y entidades no dependientes de las
 entidades locales
@@ -1043,7 +1036,6 @@ AUTONÒMICA V lOCaL
 
 Oficina Virtual para la coordinación financiera con las Entidades Locales
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 Entidad Local: (09-08-067-AV-0011 (F. Pca. Res. San Gabriel llese23)
 
@@ -1131,7 +1123,6 @@ https://serviciostelematicos.minhap. gob.es/Trimestrales20 1 6/aspx/DesgloselG.a
 
 <!-- pàgina 8 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 750.00ISubvenciones afectas a la amortización de préstamos y
 operaciones financieras.
@@ -1258,7 +1249,6 @@ plazo.
 
 830lReintegros de préstamos de fuera del sector público a corto
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 Pàgina 3 de 3
 
@@ -1392,7 +1382,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales20 1 6/aspx/DesgloselG.as
 
 <!-- pàgina 10 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 Oficina Virtual para la coordinaciòn financiera con las Entidades Locales
 
@@ -1408,7 +1397,6 @@ AUTONÒMICA V LOCAL
 
 Pàgina 1 de 5
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 Entidad Local: (09-08-067-AV-001) (F. Pca. Res. San Gabriel
 
@@ -1492,7 +1480,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales2016/aspx/DesgloselG.aspx
 
 <!-- pàgina 11 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 Pàgina 2 de 5
 
@@ -1632,7 +1619,6 @@ El (21/Reparaciones, mantenimiento y conservación 92.000,001Í 102.000,00/Í 58
 
 <!-- pàgina 12 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 Pàgina 3 de 5
 
@@ -1828,7 +1814,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales2016/aspx/DesgloselG.aspx
 
 <!-- pàgina 13 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 231jLocomoción
 
@@ -2032,7 +2017,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales20 1 6/aspx/DesgloselG.as
 
 <!-- pàgina 14 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 Subvenciones para bonificación de intereses y primas de
 seguros
@@ -2195,7 +2179,6 @@ AUTONÓMICA Y LOCAL
 
 Oficina Virtual para la coordinación financiera con las Entidades Locales
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 Entidad Local: (09-08-067-AV-001) IF. Pca. Res. San Gabriel lese23)
 
@@ -2284,7 +2267,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales20 16/aspx/DesgloselG.asp
 
 <!-- pàgina 16 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 Pàgina 2 de 4
 
@@ -2481,7 +2463,6 @@ https://serviciostelematicos.minhap. gob.es/Trimestrales20 1 6/aspx/DesgloselG.a
 
 <!-- pàgina 17 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 js20-20Ja Entidades locales
 
@@ -2709,7 +2690,6 @@ AUTONÒMICA Y LOCAL
 
 Oficina Virtual para la coordinaciòn financiera con las Entidades Locales
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 Entidad Local: (09-08-067-AV-001Í (F. Pca. Res. San Gabriel lles623)
 
@@ -2750,7 +2730,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales20 1 6/aspx/RemanenteActu
 
 <!-- pàgina 20 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 SECRETARIA GENERAL
 DE COORDINACIÓ N
@@ -2761,7 +2740,6 @@ DE ADMINISTRACIONES PÚBLICAS
 
 Oficina Virtual para la coordinación financiera con las Entidades Locales
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 Entidad Local: (09-08-067-AV-001/ /F. Pca. Res. San Gabriel
 
@@ -2847,7 +2825,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales2016/aspx/AnexoF 1 1 9 Ca
 
 <!-- pàgina 21 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 SECRETARIA DE ESTADO
 DE AOMINISTRACIONES PÒDLICAS
@@ -2858,7 +2835,6 @@ AUTONÒMICA Y LOCAL
 
 Oficina Virtual para la coordinación financiera con las Entidades Locales
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 mites
 
@@ -2936,7 +2912,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales20 16/aspx/AnexoF. 1 — 
 
 <!-- pàgina 22 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 SECRETARIA DE ESTADO
 DE ADMINISTRACIONES PO DLICAS
@@ -2947,7 +2922,6 @@ AUTONÒMICA Y LOCAL
 
 Oficina Virtual para la coordinación financiera con las Entidades Locales
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 lesez3)
 
@@ -3004,7 +2978,6 @@ AUTOMÓMICA Y10C4L
 
 Oficina Virtual para la coordinación financiera con las Entidades Locales
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 Entidad Local: (09-08-067-AV-001) (F. Pca. Res. San Gabriel Íl13623
 
@@ -3053,7 +3026,6 @@ AUTONÒMICA Y LOCAL
 
 Oficina Virtual para la coordinación financiera con las Entidades Locales
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2016
 
 Entidad Local: (09-08-067-AV-001) (F. Pca. Res. San Gabriel ller3623))
 

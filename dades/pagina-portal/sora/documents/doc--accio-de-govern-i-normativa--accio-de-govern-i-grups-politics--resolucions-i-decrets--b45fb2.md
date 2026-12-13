@@ -65,11 +65,9 @@ NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS Núm.: **2025/68** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/68_SILVIA ORRA PARCEL·LES_14042025** 
 
 ESTAT 
 
@@ -118,11 +116,9 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS Núm.: **2025/68** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/68_SILVIA ORRA PARCEL·LES_14042025** 
 
 ESTAT 
 
@@ -185,7 +181,6 @@ IDENTIFICADORS
 
 Núm.: **2025/68** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/68_SILVIA ORRA PARCEL·LES_14042025** 
 
 ESTAT 
 
@@ -230,17 +225,14 @@ _17.1 Els terrenys que tenen la condició de solar perquè estan compresos en un
 
 _17.2 En cap cas les operacions de divisió i d’agrupació a què fa referència aquest article no poden resultar lots edificats que incompleixin les condicions d’edificabilitat de parcel·la establertes pel planejament urbanístic._ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 4
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2025/68** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/68_SILVIA ORRA PARCEL·LES_14042025** 
 
 ESTAT 
 
@@ -285,17 +277,14 @@ _21.2 Si una finca comprèn terrenys que, en part, tenen la condició de solar i
 
 **_d)_** _La construcció de guals per a l’entrada i sortida de vehicles de les finques a la via pública._ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 5
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS Núm.: **2025/68** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/68_SILVIA ORRA PARCEL·LES_14042025** 
 
 ESTAT 
 
@@ -338,17 +327,14 @@ El document ha estat signat per :
 
 **_o)_** _La realització de qualsevol altres actes que la normativa urbanística vigent a Catalunya o altres normes aplicables, subjectin a llicència urbanística o d’obres, a declaració responsable o a comunicació prèvia, sempre que es tracti de construccions, d’instal·lacions o d’obres_ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 6
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS Núm.: **2025/68** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/68_SILVIA ORRA PARCEL·LES_14042025** 
 
 ESTAT 
 
@@ -387,11 +373,9 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS Núm.: **2025/68** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/68_SILVIA ORRA PARCEL·LES_14042025** 
 
 **SIGNAT** 14/04/2025 14:08 
 
@@ -417,7 +401,6 @@ Ho certifico i en dono fe, el Secretari-Interventor, Arnau Bonell i López
 Sora, a la data i hora que resten enregistrades a la diligència de signatura electrònica del document. 
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 8
 

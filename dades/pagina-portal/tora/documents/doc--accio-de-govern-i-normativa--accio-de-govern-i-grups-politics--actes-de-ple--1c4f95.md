@@ -88,7 +88,6 @@ N **ombre de regidors presents durant la votació: 9 Vots a favor: 9**
 
 **Acord:** Aprovar la proposta que tot seguit es transcriu, 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -122,7 +121,6 @@ _SEGUNDO.- Una modificación unilateral de un particular no puede ir en perjuici
 
 _TERCERO.- Esta modificación no se ajusta a la realidad física puesto que el camino que ahora se une a la finca objeto de alteración de la descripción catastral, ( polígono XX parcela XX), siempre se ha definido como camino público, en el Registro de la propiedad, ver certificación registral de fecha 16/04/2018 (Doc. 1), en la primera inscripción de 1987_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -159,7 +157,6 @@ S’adjunta la relació de decrets pendents de donar-ne compte al Ple:
 |208/2018|11/12/2018|Aprovació convocatòria Ple ordinari desembre 14/12/2018|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -195,7 +192,6 @@ El Sr. Alcalde informa al Ple que aquests dies ha parlat amb l’Alcalde de Bios
 
 El Sr. Josep M. ALSINA i SIMÓ, portaveu del grup municipal de Independents per a la Segarra - Junts per Torà (InSe), diu que creu que s’hauria de fer alguna cosa i de seguida. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -229,7 +225,6 @@ El Sr. Alcalde li diu que la Sra. Montse Oliva era una persona molt discreta i c
 
 El Sr. Alcalde li respon que ja li va dir a l’agutzil que donés més pas d’aigua a la Font. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -255,5 +250,4 @@ Magí COSCOLLOLA i ANDREU
 
 Essent les 22:35 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

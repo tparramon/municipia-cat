@@ -63,8 +63,6 @@ C. Nou, 4. 43528 ALFARA DE CARLES — Tel. i Fax: 977455005  vvyvyv.alfaracarles
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT
-D'ALFARA DE CARLES
 
 1. L'article 165.1 del RD 2/2004, de $ de març, pel qual s'aprova el Text refós de la Llei
 reguladora de les Hisendes locals disposa que el pressupost general atendrà al
@@ -112,8 +110,6 @@ C. Nou, 4. 43528 ALFARA DE CARLES — Tel. i Fax: 977455005 — vvyvyv.alfaracar
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT
-D'ALFARA DE CARLES
 
 4. CONCLUSIONS
 
@@ -164,8 +160,6 @@ C. Nou. 4. 43528 ALFARA DE CARLES —Tel. i Fax: 977455005 —vvvyv.alfaracarles
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT
-D'ALFARA DE CARLES
 
 Per a determinar la capacitat de finançament partim del superàvit/dèficit no financer al
 qual li hem aplicat els ajustos calculats en punt anterior i obtenim una
@@ -189,8 +183,6 @@ C. Nou, 4. 43528 ALFARA DE CARLES — Tel. i Fax: 977455005 vvivvv.alfaracarles.
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT
-D'ALFARA DE CARLES
 
 1.4. Anàlisi del compliment de l'objectiu d'estabilitat pressupostària
 
@@ -238,8 +230,6 @@ C. Nou, 4. 43528 ALFARA DE CARLES — Tel. i Fax: 977455005 —vvvvvv.alfaracarl
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT
-D'ALFARA DE CARLES
 
 (Y/-) Pagaments a socis privats realizats
 en el marc de les Associacions público - -
@@ -288,8 +278,6 @@ C. Nou, 4. 43528 ALFARA DE CARLES — Tel. i Fax: 977455005 —vvvvyv.alfaracarl
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT
-D'ALFARA DE CARLES
 
 El pressupost, en termes consolidats, de l'ajuntament compleix la regla de la despesa,
 amb un marge de 87.690, 13 euros.

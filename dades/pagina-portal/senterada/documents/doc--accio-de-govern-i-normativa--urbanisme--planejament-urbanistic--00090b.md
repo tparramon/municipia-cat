@@ -40,7 +40,6 @@ Pàgina 1 de 31
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 2 de 31
 
 <!-- pàgina 3 -->
 
@@ -57,7 +56,6 @@ Es redacta amb la finalitat de poder estudiar la nova redacció, i continuar la 
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 3 de 31
 
 <!-- pàgina 4 -->
 
@@ -75,7 +73,6 @@ Acordà el veredicte del que adjunto còpia tot seguit:
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 4 de 31
 
 <!-- pàgina 5 -->
 
@@ -86,7 +83,6 @@ Pàgina 4 de 31
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 5 de 31
 
 <!-- pàgina 6 -->
 
@@ -97,7 +93,6 @@ Pàgina 5 de 31
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 6 de 31
 
 <!-- pàgina 7 -->
 
@@ -113,7 +108,6 @@ Adjunto còpia tot seguit de la publicació:
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 7 de 31
 
 <!-- pàgina 8 -->
 
@@ -129,7 +123,6 @@ Adjunto còpia tot seguit de la notificació:
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 8 de 31
 
 <!-- pàgina 9 -->
 
@@ -143,7 +136,6 @@ Pàgina 8 de 31
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 9 de 31
 
 <!-- pàgina 10 -->
 
@@ -156,7 +148,6 @@ Aquesta sentència de nul.litat del PLA D’ORDENACIÓ URBANÍSTIC MUNICIPAL DE 
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 10 de 31
 
 <!-- pàgina 11 -->
 
@@ -179,7 +170,6 @@ Les persones que, amb anterioritat a la publicació de l’acord de suspensió h
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 11 de 31
 
 <!-- pàgina 12 -->
 
@@ -208,7 +198,6 @@ La inclusió del sòl en un sector de planejament derivat o en un polígon d’a
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 12 de 31
 
 <!-- pàgina 13 -->
 
@@ -228,7 +217,6 @@ Aprovada definitivament per la Comissió d’Urbanisme de Lleida en data 18 de m
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 13 de 31
 
 <!-- pàgina 14 -->
 
@@ -242,7 +230,6 @@ I normativa que s’acompanya :
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 14 de 31
 
 <!-- pàgina 15 -->
 
@@ -253,7 +240,6 @@ Pàgina 14 de 31
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 15 de 31
 
 <!-- pàgina 16 -->
 
@@ -264,7 +250,6 @@ Pàgina 15 de 31
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 16 de 31
 
 <!-- pàgina 17 -->
 
@@ -275,7 +260,6 @@ Pàgina 16 de 31
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 17 de 31
 
 <!-- pàgina 18 -->
 
@@ -286,7 +270,6 @@ Pàgina 17 de 31
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 18 de 31
 
 <!-- pàgina 19 -->
 
@@ -297,7 +280,6 @@ Pàgina 18 de 31
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 19 de 31
 
 <!-- pàgina 20 -->
 
@@ -308,7 +290,6 @@ Pàgina 19 de 31
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 20 de 31
 
 <!-- pàgina 21 -->
 
@@ -319,7 +300,6 @@ Pàgina 20 de 31
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 21 de 31
 
 <!-- pàgina 22 -->
 
@@ -330,7 +310,6 @@ Pàgina 21 de 31
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 22 de 31
 
 <!-- pàgina 23 -->
 
@@ -341,7 +320,6 @@ Pàgina 22 de 31
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 23 de 31
 
 <!-- pàgina 24 -->
 
@@ -352,7 +330,6 @@ Pàgina 23 de 31
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 24 de 31
 
 <!-- pàgina 25 -->
 
@@ -365,7 +342,6 @@ En aquesta DELIMITACIÓ DE SÒL URBÀ solament es contemplava el nucli de SENTER
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 25 de 31
 
 <!-- pàgina 26 -->
 
@@ -396,7 +372,6 @@ La concreció del termini de suspensió.
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 26 de 31
 
 <!-- pàgina 27 -->
 
@@ -437,7 +412,6 @@ Les  obres  que s’hi autoritzin no comporten augment del valor ni en el cas d�
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 27 de 31
 
 <!-- pàgina 28 -->
 
@@ -482,7 +456,6 @@ Possibilitar la redacció del nou PLA D’ORDENACIÓ URBANÍSTIC MUNICIPAL DE SE
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 28 de 31
 
 <!-- pàgina 29 -->
 
@@ -538,7 +511,6 @@ Possibilitar la redacció del nou PLA D’ORDENACIÓ URBANÍSTIC MUNICIPAL DE SE
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 29 de 31
 
 <!-- pàgina 30 -->
 
@@ -562,7 +534,6 @@ Motivació Possibilitar la redacció del nou PLA D’ORDENACIÓ URBANÍSTIC MUNI
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 30 de 31
 
 <!-- pàgina 31 -->
 
@@ -580,5 +551,4 @@ Jordi PUJAL LLADÓS Arquitecte març del 2016
 
 **SUSPENSIÓ DE LLICÈNCIES** 
 
-Pàgina 31 de 31
 

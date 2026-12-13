@@ -50,7 +50,6 @@ Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és a
 
 <!-- pàgina 2 -->
 
-JGL041220 
 
 # **2.- ASSUMPTES DE TRÀMIT.** 
 
@@ -84,7 +83,6 @@ Exp. 2669/20.- Atenent el protocol específic per a l’adequació dels Col·leg
 
 <!-- pàgina 3 -->
 
-JGL041220 
 
 - **Proposta ubicació: Gimnàs de l’Escola Lola Anglada; Avinguda** 
 
@@ -123,7 +121,6 @@ Diputació de Barcelona comunica la concessió del recurs material de dues bicic
 
 <!-- pàgina 4 -->
 
-JGL041220 
 
 TENTACIONES GRAFICAS S.L,  pel disseny imatge i aplicacions del Tiana Negra 2021. (Exp. 2525/20) 
 
@@ -149,7 +146,6 @@ TENTACIONES GRAFICAS S.L,  pel disseny imatge i aplicacions del Tiana Negra 2021
 
 <!-- pàgina 5 -->
 
-JGL041220 
 
 REPROMABE S.L,  per la realització de cartells mesures COVID. (Exp. 2674/20) 
 
@@ -173,7 +169,6 @@ REPROMABE S.L,  per la realització de cartells mesures COVID. (Exp. 2674/20)
 
 <!-- pàgina 6 -->
 
-JGL041220 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _2310-48011 “Ajuts Socials Habitatge”,_ una despesa de **67,22** euros per l'ajut de subministrament de llum. (Exp. 2768/20) 
 
@@ -199,7 +194,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 7 -->
 
-JGL041220 
 
 - 512,42 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). 
 
@@ -229,7 +223,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 8 -->
 
-JGL041220 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 6.311,53 euros, s’aprova la següent liquidació: 
 
@@ -259,7 +252,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 9 -->
 
-JGL041220 
 
 - **Exp. 2726/20.-** Autoritzar a xxx, per realitzar a la finca sita al Cr. Castellar, xx, treballs consistents en pavimentar platja de la piscina. 
 
@@ -291,7 +283,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 10 -->
 
-JGL041220 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -317,7 +308,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 11 -->
 
-JGL041220 
 
 L’autorització resta condicionada a la conformitat de la Comunitat de Propietaris en la forma legalment o estatutària establerta. 
 
@@ -349,7 +339,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 12 -->
 
-JGL041220 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 1.264 euros, s’aprova la següent liquidació: 
 
@@ -379,7 +368,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 13 -->
 
-JGL041220 
 
 - **Exp. 2681/20.-** Autoritzar a xxx, per realitzar a la finca sita al Cr. Sant Francesc, xx, treballs consistents en pintar la façana. 
 
@@ -409,7 +397,6 @@ Previ a l'inici de les obres, sempre i quan s'hagi de muntar una bastida, caldr�
 
 <!-- pàgina 14 -->
 
-JGL041220 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 12.225 euros, s’aprova la següent liquidació: 
 
@@ -441,7 +428,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 15 -->
 
-JGL041220 
 
 A proposta de l’àrea d’esports s’acorda: 
 
@@ -469,7 +455,6 @@ Als efectes de procedir a la formalització i execució dels acords presos, es c
 
 <!-- pàgina 16 -->
 
-JGL041220 
 
 3.- Autoritzar la Sra. Alcaldessa Presidenta,  Marta Martorell Camps per comparèixer davant de Notari i atorgar les corresponents escriptures que siguin necessàries per a l’efectiu compliment dels anteriors acords. 
 
@@ -505,7 +490,6 @@ Atès que constituïda la mesa de contractació es va procedir a l’obertura de
 
 <!-- pàgina 17 -->
 
-JGL041220 
 
 - Millora termini de lliurament: no ofereix. 
 
@@ -551,7 +535,6 @@ Atès que la Mesa de Contractació ha formulat proposta de classificació de les
 
 <!-- pàgina 18 -->
 
-JGL041220 
 
 - SEMPROCAR S.L.U : 97,5 punts. 
 
@@ -583,7 +566,6 @@ Atès que segon resulta de l’informe tècnic  que consta a l’expedient resta
 
 <!-- pàgina 19 -->
 
-JGL041220 
 
 I no havent més assumptes a tractar, s’aixeca la sessió essent les dues de la tarda,   i s’estén la present acta que jo, el Secretari , certifico. 
 

@@ -69,7 +69,6 @@ En sessió Ordinària de Ple, celebrada el dia 13 de març de 2025, s’ha pres 
 
 Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimitat dels membres amb el següent resultat: 5 vots a favor dels Grups Polítics Fem Talamanca- Acord Municipal, Talamanca Unida- Ara Pacte Local i Partit dels Socialistes de CatalunyaCandidatura de Progrés. No s'han produït abstencions. No hi ha vots en contra. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 3 -->
 
@@ -110,7 +109,6 @@ La Secretària acctal. intervé per explicar que hi ha una errada en el títol d
 |**Decret 2025/26,**de 28.02.2025|CM Elaboració Memòria formes de gestió servei abastament<br>aigua i assessorament Comissió Estudi|
 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 4 -->
 
@@ -142,7 +140,6 @@ El període mig de pagament mesurat amb criteris estrictament econòmics pot pre
 
 De conformitat amb l’article 6.2 del RD 635/2014, les corporacions locals remetran al Ministeri d’Hisenda i Administracions Públiques i publicaran periòdicament, d’acord amb 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 5 -->
 
@@ -170,7 +167,6 @@ La Secretària acctal. abans de procedir a la lectura de la proposta d’acord e
 
 En sessió Ordinària de Ple,celebrada el dia 13 de març de 2025, s’ha pres l'acord següent: 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 6 -->
 
@@ -194,7 +190,6 @@ Atès que a data d’avui, ni VODAFONE ESPAÑA SAU ni VANTAGE TOWERS SLU han ins
 
 Atès que cal regularitzar diferents aspectes del contracte vigent així com de la seva Addenda i VANTAGE TOWERS SLU ha manifestat la voluntat de continuar tenint l’esmentada finca arrendada per continuar prestant els Serveis de telecomunicacions sense haver de modificar la ubicació de les instal·lacions. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 7 -->
 
@@ -220,7 +215,6 @@ Es proposa al Ple de la corporació, l’aprovació dels següents **ACORDS:**
 
 **Segon.-** Aprovar el Contracte privat d’arrendament de la porció d’un terreny que l’Ajuntament té cedit per destinar-lo a serveis, de 25 m² ubicat al paratge “La Font” Polígon 9 Parcel·la 17 amb RC08277A009000170000JI, per a la instal·lació i funcionament d’equips de 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 8 -->
 
@@ -252,7 +246,6 @@ Ambas partes declaran tener la capacidad legal suficiente para el otorgamiento d
 
 PRIMERA. - Que el ARRENDADOR manifiesta ser Propietario o titular de los derechos habilitantes para la pacífica explotación por su parte o por la de un tercero de la superficie en una determinada finca referida en el en el Anexo I, (En adelante el ESPACIO). 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 9 -->
 
@@ -288,7 +281,6 @@ En virtud del presente acuerdo, el ARRENDADOR cede a VANTAGE, que acepta, el ESP
 
 - 1.3.3 Asimismo podrá realizar la oportuna conexión por fibra óptica a la red y demás instalaciones, conexiones, canalizaciones o conducciones que resulten necesarias a tal fin a juicio de VANTAGE (sobre fachada, aéreas, subterráneas, etc.), otorgando a tal efecto en este acto el ARRENDADOR a VANTAGE el 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 10 -->
 
@@ -322,7 +314,6 @@ Cualquier discrepancia que el ARRENDADOR tenga sobre el contenido de una factura
 
 La factura llevará todas las menciones exigidas por las disposiciones legales y reglamentarias tanto fiscales como mercantiles.  La factura así confeccionada por VANTAGE tendrá los mismos efectos que si hubiera sido emitida 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 11 -->
 
@@ -344,7 +335,6 @@ A estos efectos, El ARRENDADOR entrega en este acto a VANTAGE las llaves necesar
 
 Igualmente, el ARRENDADOR, dentro de sus obligaciones de permitir el goce pacífico del espacio, realizará cuantas actuaciones sean necesarias y le pudieran corresponder para impedir actuaciones u omisiones que obstruyan, limiten o impidan el acceso a la Infraestructura de Telecomunicaciones. El incumplimiento de estas obligaciones provocará la anulación de la obligación de pago de la renta estipulada durante el tiempo en que se impida el ejercicio de este derecho. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 12 -->
 
@@ -370,7 +360,6 @@ Este pacto trae su causa, conocida y aceptada por el ARRENDADOR, del esfuerzo ec
 
 8.3 El ARRENDADOR, durante la vigencia del contrato,  no podrá ceder directa o indirectamente, total o parcialmente a terceros el presente Contrato de Arrendamiento, ni los derechos y/o créditos que se deriven del mismo, salvo por autorización expresa y por escrito de VANTAGE, salvo que dicha cesión sea realizada a administración o medio propio del Ayuntamiento. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 13 -->
 
@@ -400,7 +389,6 @@ En garantía del cumplimiento de las obligaciones que asume al amparo de este co
 
 - 10.1.3. En caso de que las condiciones y avances tecnológicos experimentados en la gestión de  los servicios de telecomunicaciones prestados a través de las INFRAESTRUCTURAS DE TELECOMUNICACIONES objeto del presente contrato hagan más convenientes otros emplazamientos o ubicaciones para la instalación de las estaciones que correspondan. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 14 -->
 
@@ -426,7 +414,6 @@ El ARRENDADOR se compromete a notificar a VANTAGE cualquier reclamación, acció
 
 El ARRENDADOR se compromete a no llevar a cabo actuación alguna que pueda modificar la situación, características y configuración de la FINCA y/o el ESPACIO que pueda afectar a las INFRAESTRUCTURAS DE TELECOMUNICACIONES y a los servicios de telecomunicaciones prestados a través de ellas. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 15 -->
 
@@ -458,7 +445,6 @@ c) abstenerse de dar, prometer, recibir o solicitar sobornos (ventajas financier
 
 d) mantener unas medidas proporcionadas y efectivas de cumplimiento de la normativa de lucha contra el soborno (incluidos regalos e invitaciones), diseñadas para asegurar el cumplimiento de la legislación indicada en el apartado 13.2(a), incluyendo el seguimiento del nivel de cumplimiento y la detección de posibles infracciones; y 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 16 -->
 
@@ -492,7 +478,6 @@ A efectos de cuantas notificaciones deriven del cumplimiento del presente contra
 
 - Email: talamanca@talamanca.cat 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 17 -->
 
@@ -536,7 +521,6 @@ Vantage Towers, S.L.U., como arrendatario del Espacio y titular de la infraestru
 
 2. Vantage Towers dispone de un Sistema de Gestión de Riesgos Laborales, que garantiza el acceso a las instalaciones, únicamente a empresas que han superado un proceso de homologación en materia de 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 18 -->
 
@@ -566,7 +550,6 @@ b) Integridad: La renuncia por cualquiera de las Partes a exigir en un momento d
 
 c) Nulidad: Cada Cláusula, y cada apartado dentro de cada Cláusula del presente contrato debe interpretarse separada e independientemente de las demás. Si cualquier Cláusula o apartado de Cláusula pasase a ser invalida, ilegal o inejecutable en virtud de alguna norma jurídica o fuera declarada nula o ineficaz por cualquier 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 19 -->
 
@@ -582,7 +565,6 @@ ________________________ _________________________ Fdo.: D. Salvador Mañé Papa
 
 _________________________ Fdo.: D. Hugo Renato Pereira Barbosa **VANTAGE TOWERS, S.L.U.** 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 20 -->
 
@@ -625,7 +607,6 @@ El ESPACIO cedido en arrendamiento por EL ARRENDADOR a VANTAGE está situado en:
 |Espacio m2|25|
 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 21 -->
 
@@ -638,11 +619,9 @@ Descripción de la concreta ubicación y características del ESPACIO arrendado:
 
 Coordenadas : 41.734856, 1.981247 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 22 -->
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 23 -->
 
@@ -686,7 +665,6 @@ _En caso de falta de cobertura de su operador, todo teléfono móvil permite rea
 
 _Finalizada la situación de emergencia, informe de lo sucedido a su interlocutor en VANTAGE TOWERS Acciones si quedas atrapado:_ 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 24 -->
 
@@ -705,7 +683,6 @@ Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@
 |**Caída de objetos en manipulación**(bultos, cajas,<br>archivadores, estanterías, máquinas, herramientas, …)<br>▪ Transporte y manipulación de cargas.<br>Almacenamiento<br>**RIESGOS**|▪ No sobrecargar las estanterías y armarios.<br>▪ Para acceder a zonas alejadas en estantes, no utilizar soportes inestables (cajas, sillas giratorias, estantes, etc.).<br>▪ Utilizar los medios adecuados de transporte y almacenamiento.<br>▪ Revisar los lugares de trabajo antes de su utilización y en previsión de caídas de objetos.<br>▪ Dejar libre en todo momento la vertical de la carga. Según se especifica en el Anexo 4 “Requisitos de obligado cumplimiento” de la<br>norma N-8-0007 de VANTAGE TOWERS.<br>▪ Asegurar que las medidas tomadas protegen a personas ajenas al trabajo de la caída de objetos, y se evita el acceso de personas n<br>autorizadas a zonas restringidas.<br>▪ Uso de EPIs adecuados, si procede.<br>**INSTRUCCIONES Y MEDIDAS PREVENTIVAS**|
 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 25 -->
 
@@ -732,7 +709,6 @@ Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@
 |**Exposición a ruido:**Grupos electrógenos en recintos<br>cerrados(Laeq,d < 80 dBA)|▪ En los casos en los que así esté señalizado, utilizar protección auditiva en proximidad de los grupos electrógenos en marcha.|
 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 26 -->
 
@@ -753,7 +729,6 @@ Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@
 |**Uso del Mobiliario y equipos de trabajo en Centros de**<br>**Trabajo (en adelante CT)**|▪ En trituradoras de papel, nunca introducir los dedos en las ranuras de entrada de papel, y al inclinarse sobre el equipo tener cuidado co<br>elementos colgantes (corbata, pelo suelto, …).<br>▪ En caso de que se acceda al interior de un equipo (por atasco de papel en fotocopiadoras, …), tomar las máximas precauciones, ya qu<br>puede haber partes muy calientes que pueden producir quemaduras.<br>▪ No sobrecargar los enchufes utilizando ladrones o regletas de forma abusiva.<br>▪ Si se necesita cambiar de lugar un equipo, avisar al interlocutor en VANTAGE TOWERS.<br>▪ Tener en cuenta consejos ergonómicos sobre uso saludable de dispositivos móviles (ver enlace:http://bit.ly/Listausosaludable )<br>▪ En caso de mal funcionamiento de cualquiera de los equipos o instalaciones, comunicarlo a su interlocutor en VANTAGE TOWERS.|
 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 27 -->
 
@@ -781,7 +756,6 @@ Ambas Partes declaran tener la capacidad legal suficiente para el otorgamiento d
 
 - II. Que, debido a ineficiencias del despliegue de la empresa responsable del suministro eléctrico, las Partes han detectado que no es posible en términos prácticos, técnicos y/o 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 28 -->
 
@@ -807,7 +781,6 @@ No obstante, mientras no entre en funcionamiento el contador propio, VTES abonar
 
 En cualquier caso, las Partes acuerdan que harán sus mejores esfuerzos para realizar todo el proceso tendente a conseguir la instalación de un contador de los consumos de VTES. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 29 -->
 
@@ -833,7 +806,6 @@ El ARRENDADOR, de acuerdo con el artículo 14 de la Ley 39/2015, de 1 de octubre
 
 En caso de cualquier cambio en los datos de comunicación y contacto, este deberá ser previamente comunicado por la parte que lo realice a la otra parte en el plazo máximo de un mes, mediante **notificación electrónica** . 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 30 -->
 
@@ -857,7 +829,6 @@ El presente documento entrará en vigor a la fecha de su firma y tendrá una dur
 
 .- Que VTES notifique al ARRENDADOR en cualquier momento y a su voluntad, la no necesidad de obtener acceso al suministro de energía objeto del presente adenda y por ende la extinción del presente adenda. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 31 -->
 
@@ -881,7 +852,6 @@ VTES como arrendatario del Espacio y titular de la infraestructura de telecomuni
 
 1. VTES acredita que cumple con sus obligaciones en materia de Prevención de Riesgos Laborales para el desarrollo de su actividad y que dichas obligaciones son auditadas anualmente por Audelco S.A.. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 32 -->
 
@@ -903,7 +873,6 @@ Por su parte, el ARRENDADOR al objeto de dar cumplimiento de sus obligaciones en
 
 Y VTES, bajo su condición de titular del lugar de trabajo sobre las infraestructuras de telecomunicaciones, informa sobre los posibles riesgos, medidas preventivas y de emergencia que genera su actividad. Se anexa esta información a la presenta Adenda. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 33 -->
 
@@ -919,7 +888,6 @@ Y, EN PRUEBA DE CONFORMIDAD, ambas partes firman el presente documento por dupli
 
 ______________________________ ____________________________ Fdo.: D. Salvador Mañé Papasey Fdo.: D. Jose Teodoro Soler Feliu **EL ARRENDADOR VANTAGE TOWERS, S.L.U.** _________________________ Fdo.: D. Hugo Renato Pereira Barbosa **VANTAGE TOWERS, S.L.U.** 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 34 -->
 
@@ -955,7 +923,6 @@ Antes de acceder al CoLT, infórmese sobre las vías de evacuación y ubicación
 
 - No abra puertas si notas que están calientes. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 35 -->
 
@@ -972,17 +939,14 @@ Acciones si quedas atrapado:
 - Ubícate en un sitio que consideres menos inseguro. Si puedes pide auxilio, precisando el lugar en donde te encuentras. 
 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 36 -->
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 37 -->
 
 ” 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 38 -->
 
@@ -1006,7 +970,6 @@ El passat 16 de gener de 2025, el Ple de l’Ajuntament de Talamanca va aprovar,
 
 <mark>D’acord amb l’art. 145 del DECRET 179/1995, de 13 de juny, pel qual s'aprova el Reglament d'obres, activitats i serveis dels ens locals:</mark> 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 39 -->
 
@@ -1036,7 +999,6 @@ Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@
 
 **<mark>Primer.-</mark>** <mark>Aprovar la pròrroga del termini de lliurament de la memòria per 1 mes addicional al termini de 2 mesos, a comptar des del dia següent a l’aprovació d’aquest punt per part del ple.</mark> 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 40 -->
 
@@ -1068,7 +1030,6 @@ Comprovat que l’aplicació de càrrecs, devolucions d’ingressos indeguts i c
 
 Es proposa al Ple l’adopció dels següents 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 41 -->
 
@@ -1096,7 +1057,6 @@ _<mark>El salario mínimo para cualesquiera actividades en la agricultura, en la
 
 _<mark>En el salario mínimo se computa únicamente la retribución en dinero, sin que el salario en especie pueda, en ningún caso, dar lugar a la minoración de la cuantía íntegra en dinero de aquel.</mark>_ 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 42 -->
 
@@ -1128,7 +1088,6 @@ _<mark>Este real decreto entrará en vigor el día siguiente al de su publicaci�
 
 Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimitat dels membres amb el següent resultat: 5 vots a favor dels Grups Polítics Fem Talamanca- Acord Municipal, Talamanca Unida- Ara Pacte Local i Partit dels Socialistes de CatalunyaCandidatura de Progrés. No s'han produït abstencions. No hi ha vots en contra. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 43 -->
 
@@ -1156,7 +1115,6 @@ L’Alcalde comenta que ho ha estat mirant i explica quin és el problema. Avan�
 
 El regidor proposa precintar o posar un cartell advertint del perill. L’Alcalde diu que es farà. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 44 -->
 
@@ -1172,7 +1130,6 @@ La regidora respon que no es qüestionen les hores treballades i que és conscie
 
 La Secretària explica que la gran majoria de gent ja no ve a l’oficina i ho fa tot telemàticament, i que els que no tenen accés a fer-ho telemàtic que podria ser la gent més gran, acostumen a tenir disponibilitat per venir presencialment perquè potser ja estan jubilats. Però que en qualsevol cas la tramitació presencial en general ha baixat molt i, específicament dijous a la tarda, no venia ningú. Sobre la cita prèvia, que a Talamanca no s’ha fet mai ni en pandèmia i sempre s’ha atès sense, es va valorar, però no es creu necessari. Sobre obrir un dijous al mes, segurament per la gent que necessiti fer un tràmit no sigui una solució pràctica haver-se d’esperar al dia que s’obri a la tarda. El personal i els tècnics responen moltes consultes per telèfon, correu electrònic, etc., però que de presencials cada vegada n’hi ha menys, perquè la gent també prefereix no haver de venir fins a Talamanca per una consulta. També es va estar consultat i es va constatar que hi ha altres 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 45 -->
 
@@ -1186,4 +1143,3 @@ Talamanca, a data de la signatura digital.
 
 Vist-i-plau L’Alcalde La Secretària acctal. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F

@@ -111,7 +111,6 @@ Obres de reparació d' esquerda a paret mitgera
 Àrea Política
 Resolució expedient aprovació nòmines juliol 2018
 
-Data registre 30/07/2018
 
 30/07/2018
 Àrea Política
@@ -120,7 +119,6 @@ Resolució expedient selecció personal laboral temporal
 substitució per vacances del peó brigada de manteniment
 Ajuntament de Alfara de Carles
 
-Data registre 30/07/2018
 
 30/07/2018
 Àrea Política
@@ -128,7 +126,6 @@ Data registre 30/07/2018
 Resolució expedient Contracte menor de subministrament de
 trofeus per a torneig de futbol sala
 
-Data registre 30/07/2018
 
 31/07/2018
 Àrea Política
@@ -136,7 +133,6 @@ Data registre 30/07/2018
 Resolució expedient aprovació de la relació factures núm.
 7/2018 corresponent al mes de juliol 2018
 
-Data registre 31/07/2018
 
 08/08/2018 Data registre 08/08/2018
 Àrea Secretaria
@@ -156,7 +152,6 @@ secretari
 Àrea Política
 Resolució expedient aprovació nòmines mes d'agost 2018
 
-Data registre 21/08/2018
 
 21/08/2018
 Àrea Política
@@ -164,13 +159,11 @@ Data registre 21/08/2018
 Resolució expedient contracte menor de servei socorrita piscina
 municipal 2018
 
-Data registre 21/08/2018
 
 10/09/2018
 Àrea Secretaria
 Canvi de coberta masia del Polígon
 
-Data registre 10/09/2018
 
 parcel.la t
 
@@ -266,13 +259,11 @@ Resolució expedient aprovació línies fonamentals 2019
 Resolució expedient aprovació relació factures 8-2018 agost
 2018
 
-Data registre 17/09/2018
 
 17/09/2018
 Àrea Política
 obres reforma de bany i distribució en Pladur al carrer
 
-Data registre 17/09/2018
 
 a nom de
 
@@ -294,13 +285,11 @@ municipals Departament Governació
 Àrea Política
 Resolució expedient aprovació nòmines setembre 2018
 
-Data registre 24/09/2018
 
 26/09/2018
 Àrea Secretaria
 Cessió de ninxo €
 
-Data registre 26/09/2018
 
 26/09/2018
 Àrea Secretaria
@@ -308,7 +297,6 @@ Data registre 26/09/2018
 Suspendre el cobrament del rebut de base
 43-008-322-2017-210000054 a nom de Raquel Ramon Nozal
 
-Data registre 26/09/2018
 
 27/09/2018
 Àrea Secretaria
@@ -316,13 +304,11 @@ Data registre 26/09/2018
 Baixa de rebut d' aigua a nom de l' Ajuntament d' Alfara de
 Carles, període 3er trimestre 2018.
 
-Data registre 27/09/2018
 
 03/10/2018
 Àrea Política
 Resolució expedient aprovació factures mes de setembre 2018
 
-Data registre 03/10/2018
 
 05/10/2018
 Àrea Política
@@ -330,7 +316,6 @@ Data registre 03/10/2018
 Canvi de titularitat de l'activitat dedicada a bestiar boví de lídia
 al Pol... parcel.la —a nom de, I
 
-Data registre 05/10/2018
 
 23
 
@@ -412,13 +397,11 @@ Extracte
 Àrea Política
 Comunicació d' obres al carrer No:
 
-Data registre 10/10/2018
 
 10/10/2018
 Àrea Secretaria
 Obres consolidació de teulada
 
-Data registre 10/10/2018
 
 10/10/2018
 Àrea Secretaria
@@ -426,7 +409,6 @@ Data registre 10/10/2018
 Llicencia d' obres polígon — parcel.les
 DISTRIBUCION ELECTRICA SLU
 
-Data registre 10/10/2018
 
 a ENDESA
 
@@ -434,7 +416,6 @@ a ENDESA
 Àrea Secretaria
 Alta al padró municipal, al carrer Nou, núm je
 
-Data registre 10/10/2018
 
 11/10/2018
 Àrea Política
@@ -446,7 +427,6 @@ Data registre. 11/10/2018
 Àrea Secretaria
 Excempció de l'IVTM del vehicle B-7
 
-Data registre 18/10/2018
 
 de la Sra.
 
@@ -454,7 +434,6 @@ de la Sra.
 Àrea Política
 Resolució expedient aprovació nòmines mes d'octubre 2018
 
-Data registre 23/10/2018
 
 24/10/2018
 Àrea Política
@@ -462,7 +441,6 @@ Data registre 23/10/2018
 Resolució expedient contracte menor d'obres sanejament
 clavegueram escales ajuntament 2. tram
 
-Data registre 24/10/2018
 
 25/10/2018
 Àrea Política
@@ -470,7 +448,6 @@ Data registre 24/10/2018
 Resolució expedient contracte menor subministrament lloguer
 llums de Nadal
 
-Data registre 25/10/2018
 
 25/10/2018
 Àrea Política
@@ -478,13 +455,11 @@ Data registre 25/10/2018
 Resolució expedient contracte menor de serveis actuació
 musical ELMA
 
-Data registre 25/10/2018
 
 25/10/2018
 Àrea Secretaria
 Alta al Padró d' habitants de la Sra
 
-Data registre 25/10/2018
 
 a al Carrer
 
@@ -492,7 +467,6 @@ a al Carrer
 Àrea Política
 Resolució expedient costos efectius dels serveis 2017
 
-Data registre 31/10/2018
 
 24
 
@@ -576,7 +550,6 @@ Extracte
 Resolució expedient contracte menor obres arranjament camins
 Departament Agricultura
 
-Data registre 31/10/2018
 
 31/10/2018
 Àrea Secretaria
@@ -585,7 +558,6 @@ Baixa del rebut expedient a BASE 2018/744577, corresponet al
 20on
 trimestre, a nom de l' Ajuntament d' Alfara de Carles.
 
-Data registre 31/10/2018
 
 31/10/2018
 Alcaldia
@@ -593,19 +565,16 @@ Alcaldia
 Convocatòria de 'Sessió extraordinària de 6 de novembre de
 2018:
 
-Data registre 31/10/2018
 
 08/11/2018
 Àrea Secretaria
 CESSIÓ DEL NINXO NÚM 104 FILA MIG VIA OEST
 
-Data registre 08/11/2018
 
 08/11/2018
 Àrea Secretaria
 Registre de la tinença de dos cavalls a nom del S
 
-Data registre 08/11/2018
 
 09/11/2018
 Alcaldia
@@ -613,19 +582,16 @@ Alcaldia
 Convocatòria de 'Sessió extraordinària i urgent de 12 de
 novembre de 2018:
 
-Data registre 09/11/2018
 
 12/11/2018
 Àrea Política
 Convocatòria de 'Ple extraordinari 15 de novembre de 2018
 
-Data registre 12/11/2018
 
 13/11/2018
 Àrea Política
 Resolució expedient aprovació factures octubre 2018
 
-Data registre 13/11/2018
 
 13/11/2018 Data registre. 13/11/2018
 Àrea Secretaria
@@ -644,7 +610,6 @@ adquisició fulls DIN-A4
 Resolució expedient contracte menor de subministrament
 adquisició carpetes expedient
 
-Data registre 15/11/2018
 
 15/11/2018
 Àrea Secretaria
@@ -652,7 +617,6 @@ Data registre 15/11/2018
 Deixar sense efecte decret i fer un de nou especificant imports
 a cobrar
 
-Data registre 15/11/2018
 
 25
 
@@ -734,7 +698,6 @@ Extracte
 Àrea Secretaria
 Alta padró a carrer
 
-Data registre 16/11/2018
 núm . de
 
 19/11/2018
@@ -743,7 +706,6 @@ núm . de
 Resolució alcaldia aprovació sol.licitud subvencions poder
 pal-liar els danys ocasionats aiguats octubre 2018.
 
-Data registre 19/11/2018
 
 19/11/2018
 Àrea Secretaria
@@ -751,7 +713,6 @@ Data registre 19/11/2018
 Proposta de requeriment per alta a Padró al carrer Sant Agustí
 26
 
-Data registre 19/11/2018
 
 20/11/2018 Data registre 20/11/2018
 
@@ -769,7 +730,6 @@ mercantil Toros Costa Dorada SL
 Àrea Secretaria
 Alta al padró d'habitants de
 
-Data registre 23/11/2018
 
 al carrer
 
@@ -777,7 +737,6 @@ al carrer
 Àrea Política
 Resolució expedient aprovació nòmines mes de novembre 2018
 
-Data registre 27/11/2018
 
 27/11/2018
 Àrea Política
@@ -785,19 +744,16 @@ Data registre 27/11/2018
 Resolució alcaldia incoació expedient d'aprovació del
 pressupost de la corporació exercici 2019
 
-Data registre 27/11/2018
 
 30/11/2018
 Àrea Política
 Resolució expedient aprovació factures novembre 2018
 
-Data registre 30/11/2018
 
 04/12/2018
 Àrea Secretaria
 Inscripció al Registre d' Activitats la llicencia: Edifici destinat a
 
-Data registre 04/12/2018
 
 Refugi, al polígon — parcel.la a nom d' Unió Excursionista de
 Catalunya
@@ -814,7 +770,6 @@ Altercom21, S.L
 Resolució alcaldia expedient aprovació paga extra de Nadal
 2018
 
-Data registre 11/12/2018
 
 26
 
@@ -902,7 +857,6 @@ Extracte
 Àrea Secretaria
 Obres per construir bassa de reg al polígon — parc
 
-Data registre 14/12/2018
 
 17/12/2018
 Àrea Política
@@ -910,25 +864,21 @@ Data registre 14/12/2018
 Resolució expedient contracte menor obres arranjament camins
 municipals
 
-Data registre 17/12/2018
 
 17/12/2018
 Àrea Secretaria
 Obra menor al consultori municipal carrer .
 
-Data registre 17/12/2018
 
 17/12/2018
 Àrea Secretaria
 Obra menor a li
 
-Data registre 17/12/2018
 
 17/12/2018
 Alcaldia
 Convocatòria de 'Ple ordinari de 20 de desembre de 2018:
 
-Data registre 17/12/2018
 
 18/12/2018
 Àrea Política
@@ -936,7 +886,6 @@ Data registre 17/12/2018
 Resolució expedient contracte menor obres Mur escollera carrer
 Trenquet
 
-Data registre 18/12/2018
 
 18/12/2018
 Àrea Política
@@ -944,7 +893,6 @@ Data registre 18/12/2018
 Resolució expedient contracte menro subministrament rellotge
 electrònic municipal
 
-Data registre 18/12/2018
 
 18/12/2018
 Àrea Política
@@ -952,7 +900,6 @@ Data registre 18/12/2018
 Resolució expedient contracte menor de serveis pèr pintar la
 façana de l'Ajuntament
 
-Data registre 18/12/2018
 
 18/12/2018
 Àrea Política
@@ -966,19 +913,16 @@ Data registre. 18/12/2018
 Àrea Política
 Resolució expedient aprovació nòmines mes de desembre 2018
 
-Data registre 19/12/2018
 
 20/12/2018
 Àrea Política
 Inici expedient de contractació de les obres del carrer nou.
 
-Data registre 20/12/2018
 
 27/12/2018
 Àrea Política
 Resolució expedient aprovació de factures desembre 2018
 
-Data registre 27/12/2018
 
 07/01/2019
 Àrea Política
@@ -986,7 +930,6 @@ Data registre 27/12/2018
 Resolució expedient contracte menor de serveis per actualitzar
 catàleg de béns municipals
 
-Data registre 07/01/2019
 
 27
 
@@ -1070,7 +1013,6 @@ Extracte
 Resolució expedient contracte menor subministrament aparell
 megafonia
 
-Data registre 07/01/2019
 
 07/01/2019
 Àrea Política
@@ -1078,13 +1020,11 @@ Data registre 07/01/2019
 Resolució expedient contracte menor de serveis per redacció
 text refós modificació puntual NN.SS. 2005
 
-Data registre 07/01/2019
 
 08/01/2019
 Alcaldia
 Convocatòria de 'Sessió extraordinària i urgent de Ple'
 
-Data registre 08/01/2019
 
 08/01/2019
 Àrea Política
@@ -1092,7 +1032,6 @@ Data registre 08/01/2019
 Resolució expedient contracte menor serveis per actualitzar el
 catàleg de Béns municipal
 
-Data registre 08/01/2019
 
 09/01/2019
 Àrea Política
@@ -1100,13 +1039,11 @@ Data registre 08/01/2019
 Resolució expedient contracte menor de serveis per redacció
 text refós de la modificació puntual de les NN.SS. 2005
 
-Data registre 09/01/2019
 
 14/01/2019
 Àrea Secretaria
 Alta al padró d'habitants 4
 
-Data registre 14/01/2019
 
 21/01/2019
 Àrea Política
@@ -1114,7 +1051,6 @@ Data registre 14/01/2019
 Resolució expedient contracte menor servei analítiques aigua
 consum humà
 
-Data registre 21/01/2019
 
 21/01/2019
 Àrea Política
@@ -1122,13 +1058,11 @@ Data registre 21/01/2019
 Resolució expedient contracte menor subministrament gasoil
 calefacció escola municipal
 
-Data registre 21/01/2019
 
 23/01/2019
 Àrea Secretaria
 Alta al padró municipal,
 
-Data registre 23/01/2019
 
 24/01/2019
 Àrea Política
@@ -1136,7 +1070,6 @@ Data registre 23/01/2019
 Resolució expedient Programa Treball i Formació 2018,
 SOC026/18/00061
 
-Data registre 24/01/2019
 
 29/01/2019
 Àrea Política
@@ -1144,7 +1077,6 @@ Data registre 24/01/2019
 Resolució alcaldia expedient aprovació nòmines mes de gener
 de 2019
 
-Data registre 29/01/2019
 
 30/01/2019
 Àrea Política
@@ -1152,7 +1084,6 @@ Data registre 29/01/2019
 Resolució expedient contracte menor Servei revisió extintors
 dependències municipals.
 
-Data registre 30/01/2019
 
 28
 
@@ -1234,7 +1165,6 @@ Extracte
 Àrea Secretaria
 Alta al padró municipal d'habitants a carrer
 
-Data registre 30/01/2019
 
 08/02/2019
 Àrea Política
@@ -1242,7 +1172,6 @@ Data registre 30/01/2019
 Resolució expedient contracte menor reparació revestiment
 piscina i proves de pressió
 
-Data registre 08/02/2019
 
 12/02/2019
 Alcaldia
@@ -1250,13 +1179,11 @@ Alcaldia
 Convocatòria de 'Sessió extraordinària i urgent de Ple de 14 de
 febrer de 2019:
 
-Data registre 12/02/2019
 
 13/02/2019
 Àrea Secretaria
 LLicència d' obres per treball NT.851.C6A
 
-Data registre 13/02/2019
 
 14/02/2019
 Àrea Política
@@ -1265,7 +1192,6 @@ Resolució alcaldia expedient aprovació addenda al Contracte
 Programa 2016-2019 del Pla local de joventut per als exercicis
 2018 i 2019
 
-Data registre 14/02/2019
 
 15/02/2019
 Àrea Secretaria
@@ -1273,7 +1199,6 @@ Data registre 14/02/2019
 Baixa de rebuts d' aigua a nom de Banc de Sabadell i procedir a
 noves liquidacions a nom de Banc de Santander
 
-Data registre 15/02/2019
 
 18/02/2019
 Àrea Política
@@ -1281,7 +1206,6 @@ Data registre 15/02/2019
 Resolució alcaldia expedient aprovació factures mes de gener
 de 2019
 
-Data registre 18/02/2019
 
 19/02/2019
 Àrea Política
@@ -1289,7 +1213,6 @@ Data registre 18/02/2019
 Resolució alcaldia expedient aprovació nòmines mes de febrer
 2019
 
-Data registre 19/02/2019
 
 20/02/2019
 Àrea Política
@@ -1297,7 +1220,6 @@ Data registre 19/02/2019
 Resolució alcaldia expedient contractació menor de servei de
 xaranga romeria Sant Julià 2019
 
-Data registre 20/02/2019
 
 21/02/2019
 Àrea Política
@@ -1305,7 +1227,6 @@ Data registre 20/02/2019
 Resolució expedient contracte menor servei de manteniment
 programari comptabilitat 2019
 
-Data registre 21/02/2019
 
 25/02/2019
 Àrea Política
@@ -1313,7 +1234,6 @@ Data registre 21/02/2019
 Resolució expedient contracte menor subministrament peus
 d'objectes museu municipal
 
-Data registre 25/02/2019
 
 25/02/2019
 Àrea Política
@@ -1321,7 +1241,6 @@ Data registre 25/02/2019
 Resolució alcaldia expedient de contractació del servei de
 reparació de la calefacció de l'escola municipal
 
-Data registre 25/02/2019
 
 29
 
@@ -1405,7 +1324,6 @@ Extracte
 Connexió d' aigua a la Xarxa general per a subministrar a la
 finca ,Planilla, a nom de M.T.S.C
 
-Data registre 27/02/2019
 
 28/02/2019
 Alcaldia
@@ -1413,7 +1331,6 @@ Alcaldia
 Convocatòria de 'Sessió extraordinària de Ple de 5 de març de
 2019'
 
-Data registre 28/02/2019
 
 08/03/2019
 Àrea Secretaria
@@ -1421,7 +1338,6 @@ Data registre 28/02/2019
 Proposta alcaldia designar representants de l'Administració
 Eleccions Gnerals 2019
 
-Data registre 08/03/2019
 
 08/03/2019
 Àrea Secretaria
@@ -1430,7 +1346,6 @@ Proposta alcaldia expedient proposar locals electorals per a la
 constitució de les meses electorals de les eleccions generals
 abril 2019
 
-Data registre 08/03/2019
 
 08/03/2019
 Àrea Política
@@ -1439,7 +1354,6 @@ Proposta alcaldia incoació expedient reservar llocs especials
 per a la col-locació gratuita de cartells per a la campanya
 electoral de les eleccions generals 2019
 
-Data registre 08/03/2019
 
 08/03/2019
 Àrea Política
@@ -1448,13 +1362,11 @@ Proposta alcaldia incoació expedient reservar locals oficials i
 llocs públics d'ús gratuit per celebrar actes de la campanya
 electoral de les eleccions generals abril 2019
 
-Data registre 08/03/2019
 
 11/03/2019
 Àrea Política
 Resolució expedient aprovació factures mes de febrer 2019
 
-Data registre 11/03/2019
 
 11/03/2019
 Alcaldia
@@ -1462,7 +1374,6 @@ Alcaldia
 Convocatòria de 'Sessió extraordinària i urgent de 12 de març
 de 2019'
 
-Data registre 11/03/2019
 
 12/03/2019
 Àrea Política
@@ -1470,25 +1381,21 @@ Data registre 11/03/2019
 Expedient per procedir a l'amortització definitiva d'una operació
 de crèdit
 
-Data registre 12/03/2019
 
 19/03/2019
 Alcaldia
 Convocatòria de 'Comissió Especial de Comptes:
 
-Data registre 19/03/2019
 
 20/03/2019
 Àrea Secretaria
 Error titularitat cadastral immobles
 
-Data registre 20/03/2019
 
 21/03/2019
 Àrea Política
 Expedient aprovació nòmines mes de març 2019
 
-Data registre 21/03/2019
 
 30
 
@@ -1564,7 +1471,6 @@ Extracte
 Alcaldia
 Convocatòria de 'Sessió extraordinària de 1 d'abril de 2019.
 
-Data registre 27/03/2019
 
 01/04/2019
 Àrea Política
@@ -1572,19 +1478,16 @@ Data registre 27/03/2019
 Expedient de contractació de serveis, reparació de la caldera de
 la calefacció de l'escola municipal
 
-Data registre 01/04/2019
 
 02/04/2019
 Àrea Política
 Expedient aprovació factures relació 3/2019
 
-Data registre 02/04/2019
 
 02/04/2019
 Àrea Secretaria
 Alta padró d' habitants al
 
-Data registre 02/04/2019
 
 03/04/2019
 Àrea Política
@@ -1593,7 +1496,6 @@ Expedient aprovació l'oferta pública d'ocupació de les places
 vacants de personal funcionari a la plantilla de personal de
 l'Ajuntament
 
-Data registre 03/04/2019
 
 04/04/2019
 Àrea Política
@@ -1602,7 +1504,6 @@ Expedient proposar representants de l'Administració per les
 properes eleccions municipals i europees de 26 de maig de
 2019
 
-Data registre 04/04/2019
 
 04/04/2019
 Àrea Política
@@ -1610,7 +1511,6 @@ Data registre 04/04/2019
 Expedient proposar locals electorals de les eleccions municipals
 i europees de 26 de maig de 2019
 
-Data registre 04/04/2019
 
 04/04/2019
 Àrea Política
@@ -1619,7 +1519,6 @@ Expedient reservar llocs especials per a la col-locació gratuita
 de cartells per a la campanya electoral de les eleccions
 municipals i europees 2019
 
-Data registre 04/04/2019
 
 04/04/2019
 Àrea Política
@@ -1628,7 +1527,6 @@ Expedient reservar locals oficials i llocs públics d'ús gratuit per
 celebrar actes de la campanya electoral de les eleccions
 municipals i europees maig 2019
 
-Data registre 04/04/2019
 
 05/04/2019
 Àrea Política
@@ -1636,7 +1534,6 @@ Data registre 04/04/2019
 Expedient contracte menor de subministrament de teles
 mosquiteres per a l'escola municipal
 
-Data registre 05/04/2019
 
 15/04/2019
 Àrea Política
@@ -1644,7 +1541,6 @@ Data registre 05/04/2019
 Expedient contracte menor de serveis formació curs
 desfebril.lador
 
-Data registre 15/04/2019
 
 31
 
@@ -1729,7 +1625,6 @@ Expedient petició assistència jurídica consistent en la defensa
 judicial en un procediment ordinari 30/2019-C interposat per
 Toros Costa Dorada SL, contra l'Ajuntament d'Alfara de Carles
 
-Data registre 18/04/2019
 
 18/04/2019
 Àrea Política
@@ -1738,7 +1633,6 @@ Expedient Atorgar poder a favor dels procuradors dels tribunals
 perquè defensin i representin indistintament a l'Ajuntament
 d'Alfara de Carles per qualsevol tipus de procediment judicial
 
-Data registre 18/04/2019
 
 23/04/2019
 Alcaldia
@@ -1746,13 +1640,11 @@ Alcaldia
 Convocatòria de 'Sessió extrordinària de Ple de 29 d'abril de
 2019:
 
-Data registre 23/04/2019
 
 24/04/2019
 Àrea Política
 Expedient aprovació nòmines mes d'abril de 2019
 
-Data registre 24/04/2019
 
 30/04/2019
 Àrea Política
@@ -1760,7 +1652,6 @@ Data registre 24/04/2019
 Expedient contracte menor de subministrament de paperetes
 per a les eleccions municipals 2019
 
-Data registre 30/04/2019
 
 30/04/2019
 Àrea Política
@@ -1768,7 +1659,6 @@ Data registre 30/04/2019
 Expedient contracte menor obres Reparació i canvi de
 canonada d'impuls de la piscina
 
-Data registre 30/04/2019
 
 30/04/2019
 Àrea Política
@@ -1776,7 +1666,6 @@ Data registre 30/04/2019
 Expedient contracte menor de subministrament adquisició
 persiana ajuntament
 
-Data registre 30/04/2019
 
 30/04/2019
 Àrea Política
@@ -1784,7 +1673,6 @@ Data registre 30/04/2019
 Expedient contracte menor servei de socorrista piscina estiu
 2019
 
-Data registre 30/04/2019
 
 30/04/2019
 Àrea Política
@@ -1792,19 +1680,16 @@ Data registre 30/04/2019
 Expedient contracte menor de serveis de neteja de franges
 forestals
 
-Data registre 30/04/2019
 
 02/05/2019
 Àrea Secretaria
 Alta a padró d' habitants
 
-Data registre 02/05/2019
 
 02/05/2019
 Àrea Secretaria
 alta a padró municipal
 
-Data registre 02/05/2019
 
 02/05/2019
 Àrea Política
@@ -1812,7 +1697,6 @@ Data registre 02/05/2019
 Expedient contracte menor servei de comptabilització i
 presentació informació al MINHAPF 2019
 
-Data registre 02/05/2019
 
 32
 
@@ -1894,19 +1778,16 @@ Extracte
 Àrea Política
 Expedient aprovació factures mes d'abril de 2019
 
-Data registre 06/05/2019
 
 06/05/2019
 Àrea Política
 Expedient aprovació conveni Programa Formació i Treball 2018
 
-Data registre 06/05/2019
 
 08/05/2019
 Àrea Secretaria
 Autorització pas tuberia aigua potable( pol... parc: )
 
-Data registre 08/05/2019
 
 09/05/2019
 Àrea Política
@@ -1914,7 +1795,6 @@ Data registre 08/05/2019
 Expedient contracte menor obres reparació danys terrenys fuita
 aigua piscina municipal
 
-Data registre 09/05/2019
 
 13/05/2019
 Àrea Política
@@ -1922,13 +1802,11 @@ Data registre 09/05/2019
 APROVACIÓ FORMA D'ORGANITZAR Il DOCUMENTAR EL
 REGISTRE DE JORNADA
 
-Data registre 13/05/2019
 
 14/05/2019
 Àrea Política
 Expedient aporvació nòmines mes de maig 2019
 
-Data registre 14/05/2019
 
 14/05/2019
 Àrea Política
@@ -1936,7 +1814,6 @@ Data registre 14/05/2019
 Expedient contracte menor subministrament rodes camió de la
 brigada municipal
 
-Data registre 14/05/2019
 
 15/05/2019
 Àrea Política
@@ -1944,13 +1821,11 @@ Data registre 14/05/2019
 Expedient contracte menor de serveis per realitzar la prevenció
 de riscos laborals
 
-Data registre 15/05/2019
 
 15/05/2019
 Àrea Secretaria
 OVP amb taules i cadires Braseria Ca la Pili
 
-Data registre 15/05/2019
 
 16/05/2019
 Àrea Política
@@ -1958,7 +1833,6 @@ Data registre 15/05/2019
 Expedient contracte menor de serveis per la reparació de les
 portes dels lavabos del Centre Cultural
 
-Data registre 16/05/2019
 
 16/05/2019
 Àrea Política
@@ -1966,13 +1840,11 @@ Data registre 16/05/2019
 Expedient contracte menor de serveis per correfoc festes
 majors 2019
 
-Data registre 16/05/2019
 
 20/05/2019
 Alcaldia
 Convocatòria de 'Sessió extraordinària de 23 de maig de 2019.'
 
-Data registre 20/05/2019
 
 33
 
@@ -2057,7 +1929,6 @@ D'EXPEDIENT DE CONVOCATÒRIA DE PROCÉS SELECTIU
 — CONSOLIDACIÓ D'OCUPACIÓ TEMPORAL ART. 19.Ú.9 de
 la LPGE 2018
 
-Data registre 23/05/2019
 
 24/05/2019
 Àrea Secretaria
@@ -2065,7 +1936,6 @@ Data registre 23/05/2019
 DECRET DE L'ALCALDIA APROVANT LES BASES I
 REALITZANT LA CONVOCATÒRIA
 
-Data registre 24/05/2019
 
 24/05/2019
 Àrea Secretaria
@@ -2073,7 +1943,6 @@ Data registre 24/05/2019
 Deixar sense efecte Decret 2019-75 per no estar adjuntades
 BASES a l' expedient
 
-Data registre 24/05/2019
 
 24/05/2019
 Àrea Secretaria
@@ -2081,7 +1950,6 @@ Data registre 24/05/2019
 DECRET DE L'ALCALDIA APROVANT LES BASES I
 REALITZANT LA CONVOCATÒRIA
 
-Data registre 24/05/2019
 
 24/05/2019
 Àrea Secretaria
@@ -2090,7 +1958,6 @@ D'EXPEDIENT DE CONVOCATÒRIA DE PROCÉS SELECTIU
 — ESTABILITZACIÓ OCUPACIÓ TEMPORAL ART. 19.Ú.9 de
 la LPGE 2018
 
-Data registre 24/05/2019
 
 24/05/2019
 Àrea Secretaria
@@ -2098,13 +1965,11 @@ Data registre 24/05/2019
 APROVACIÓ DE LES BASES I REALITZAR LA
 CONVOCATÒRIA
 
-Data registre 24/05/2019
 
 29/05/2019
 Àrea Secretaria
 Comunicació de la tinença de 4 arnes d' abelles
 
-Data registre 29/05/2019
 
 31/05/2019
 Àrea Secretaria
@@ -2113,31 +1978,26 @@ Atorgar poder a favor dels procuradors dels tribunals perquè
 defensin i representin indistintament a l'Ajuntament d'Alfara de
 Carles per qualsevol tipus de procediment judicial
 
-Data registre 31/05/2019
 
 07/06/2019
 Alcaldia
 Convocatòria de 'Ple de finalització de mandat 2015-2019'
 
-Data registre 07/06/2019
 
 11/06/2019
 Àrea Política
 Expedient aprovació nòmines paga extra de juny 2019
 
-Data registre 11/06/2019
 
 12/06/2019
 Alcaldia
 Convocatòria de 'Ple de constitució del mandat 2019-2023'
 
-Data registre 12/06/2019
 
 14/06/2019
 Àrea Secretaria
 Canvi hora Ple de Constitució.
 
-Data registre 14/06/2019
 
 34
 
@@ -2219,13 +2079,11 @@ Extracte
 Àrea Política
 Expedient aprovació nòmines juny 2019
 
-Data registre 20/06/2019
 
 20/06/2019
 Àrea Política
 Expedient aprovació facutres mes de maig de 2019
 
-Data registre 20/06/2019
 
 20/06/2019
 Àrea Política
@@ -2233,13 +2091,11 @@ Data registre 20/06/2019
 Expedient contrtacte menor de serveis contractació Xaranga
 festes 2019
 
-Data registre 20/06/2019
 
 20/06/2019
 Àrea Política
 Expedient contracte menor subministrament senyals de tràfic
 
-Data registre 20/06/2019
 
 28/06/2019
 Àrea Política
@@ -2247,13 +2103,11 @@ Data registre 20/06/2019
 Sol-licitud dels ajuts a ala Gestió Forestal Sostenible per a l'any
 2019.
 
-Data registre 28/06/2019
 
 28/06/2019
 Àrea Secretaria
 Nomenament dels Tinents d'Alcalde
 
-Data registre 28/06/2019
 
 28/06/2019
 Àrea Política
@@ -2261,7 +2115,6 @@ Data registre 28/06/2019
 Expedient contractació servei abulància correbous festes
 majors 2019
 
-Data registre 28/06/2019
 
 28/06/2019
 Alcaldia
@@ -2269,13 +2122,11 @@ Alcaldia
 Convocatòria de 'Sessió de Ple extraordinària d'organització de
 la Corporació per al mandat 2019-2023.'
 
-Data registre 28/06/2019
 
 03/07/2019
 Àrea Política
 Expedient aprovació factures mes de juny de 2019
 
-Data registre 03/07/2019
 
 03/07/2019
 Àrea Secretaria
@@ -2283,7 +2134,6 @@ Data registre 03/07/2019
 Alta al padró municipal d'habitants al carrer Sant Agustí 26, els
 Srs.: J.A.H i M.A.V.C
 
-Data registre 03/07/2019
 
 09/07/2019
 Àrea Política
@@ -2291,7 +2141,6 @@ Data registre 03/07/2019
 Concertació de l'operació de tresoreria per a fer front el
 pagament de les obres d'arranjament del carrer Nou.
 
-Data registre 09/07/2019
 
 10/07/2019
 Àrea Política
@@ -2299,7 +2148,6 @@ Data registre 09/07/2019
 Expedient contracte menor de serveis contractació orquestra
 Montesol
 
-Data registre 10/07/2019
 
 35
 
@@ -2383,13 +2231,11 @@ Extracte
 Expedient contracte menor de serveis muntatge carpa festes
 majors 2019
 
-Data registre 10/07/2019
 
 10/07/2019
 Àrea Política
 Expedient contracte menor de serveis contactació orquestra Neo
 
-Data registre 10/07/2019
 
 11/07/2019
 Àrea Política
@@ -2397,7 +2243,6 @@ Data registre 10/07/2019
 Expedient contacte menor de serveis contractació grup Jupiter
 Band
 
-Data registre 11/07/2019
 
 12/07/2019
 Àrea Política
@@ -2405,13 +2250,11 @@ Data registre 11/07/2019
 Expedient contracte menor subministrament copies expedient
 administratius
 
-Data registre 12/07/2019
 
 12/07/2019
 Àrea Secretaria
 Consulta urbanística pel Sr. E.M.A, de la parcel.la del Carrer
 
-Data registre 12/07/2019
 
 16/07/2019
 Àrea Política
@@ -2419,7 +2262,6 @@ Data registre 12/07/2019
 Expedient contracte menor de serveis per al servei de veterinari
 del correbous 2019
 
-Data registre 16/07/2019
 
 16/07/2019
 Àrea Política
@@ -2427,7 +2269,6 @@ Data registre 16/07/2019
 Aprovació del projecte d'adequació de les escales del carrer
 Palmeral.
 
-Data registre 16/07/2019
 
 19/07/2019 Data registre 19/07/2019
 SECRETARIA-INTERVENCIÓ
@@ -2439,19 +2280,16 @@ poligon 25.
 Àrea Política
 Expedient aprovació nòmines juliol 2019
 
-Data registre 22/07/2019
 
 24/07/2019
 Àrea Secretaria
 Convocatòria de 'Ple extraordinari 29 de juliol de 2019'
 
-Data registre 24/07/2019
 
 25/07/2019
 Àrea Secretaria
 O.V.P al carrer Major núm 34 a petició de A.R.S
 
-Data registre 25/07/2019
 
 29/07/2019
 Àrea Política
@@ -2459,7 +2297,6 @@ Data registre 25/07/2019
 Expedient contracte menor de subministrament polseres festes
 majors
 
-Data registre 29/07/2019
 
 36
 
@@ -2541,25 +2378,21 @@ Extracte
 Àrea Política
 Expedient contracte menor servei festa Imagina Ràdio
 
-Data registre 29/07/2019
 
 29/07/2019
 Àrea Política
 Expedient contracte menor de serveis per orquestra Vintage
 
-Data registre 29/07/2019
 
 29/07/2019
 Àrea Política
 Expedient contracte menor serveis orquestra Mediterrànea
 
-Data registre 29/07/2019
 
 29/07/2019
 Àrea Política
 Expedient contracte menor servei tobogan aquàtic
 
-Data registre 29/07/2019
 
 29/07/2019
 Alcaldia
@@ -2567,7 +2400,6 @@ Alcaldia
 Convocatòria de 'Sessió extraordinària i urgent de 29 de juliol
 de 2019:
 
-Data registre 29/07/2019
 
 30/07/2019
 Àrea Secretaria
@@ -2576,13 +2408,11 @@ PROPOSTA DE LIQUIDACIO DE REBUTS A NOM DE R.B.F,
 AIGUA DE LA VIVENDA DE LA PARTIDA FABARET POLÍGON
 25 PARCEL.LA 28
 
-Data registre 30/07/2019
 
 01/08/2019
 Àrea Secretaria
 Alta aigua per a ús de boca polígon 23 parcel.la 4
 
-Data registre 01/08/2019
 
 01/08/2019
 Àrea Política
@@ -2590,7 +2420,6 @@ Data registre 01/08/2019
 Expedient seleccionar la persona que substituirà el peó de
 manteniment durant les vacances.
 
-Data registre 01/08/2019
 
 02/08/2019
 Àrea Política
@@ -2599,7 +2428,6 @@ Expedient selecció personal laboral temporal substitució per
 vacances del peó brigada de manteniment Ajuntament de Alfara
 de Carles
 
-Data registre 02/08/2019
 
 05/08/2019
 Àrea Política
@@ -2607,7 +2435,6 @@ Data registre 02/08/2019
 Expedient per a l'aprovació de la relació factures núm. 7/2019
 corresponent al mes de juliol 2019
 
-Data registre 05/08/2019
 
 05/08/2019
 Àrea Política
@@ -2615,7 +2442,6 @@ Data registre 05/08/2019
 Expdedient contracte menor subministrament trofeus torneig
 futbol sala
 
-Data registre 05/08/2019
 
 05/08/2019
 Àrea Política
@@ -2623,7 +2449,6 @@ Data registre 05/08/2019
 Expedient contracte menor servei de vigilant de seguretat per a
 les festes majors 2019
 
-Data registre 05/08/2019
 
 37
 
@@ -2708,7 +2533,6 @@ Expedient contracte menor servei de verificació confecció i
 càrrega de fitxers per donar compliment a Hisenda, Governació
 o Sindicatura de Compte any 2019
 
-Data registre 06/08/2019
 
 06/08/2019
 Àrea Política
@@ -2717,7 +2541,6 @@ Expedient contracte menor servei lloguer de vaquetes pels
 actes de correbous per a les festes majors 2019 els dies 29 i 31
 d'agost.
 
-Data registre 06/08/2019
 
 06/08/2019
 Àrea Política
@@ -2726,13 +2549,11 @@ Expedient contracte menor servei lloguer de vaquetes pels
 actes de correbous per a les festes majors 2019 els dies 20 de
 juliol, 10 i 30 d'agost, l'1 i 28 de setembre
 
-Data registre 06/08/2019
 
 09/08/2019
 Àrea Secretaria
 Alta al padró municipal d'habitants de M.E.M.C.
 
-Data registre 09/08/2019
 
 12/08/2019
 Àrea Política
@@ -2740,37 +2561,31 @@ Data registre 09/08/2019
 Expedient autorització per portat a terme espectacle musical al
 refugi Caro de l'UEC
 
-Data registre 12/08/2019
 
 21/08/2019
 Àrea Política
 Expedient aprovació nòmines mes d'agost 2019
 
-Data registre 21/08/2019
 
 04/09/2019
 Àrea Secretaria
 Alta al padró municipal d'habitants a carrer Xerta núm 27
 
-Data registre 04/09/2019
 
 04/09/2019
 Àrea Secretaria
 Alta al padró municipal d' habitants a carrer Major 2
 
-Data registre 04/09/2019
 
 04/09/2019
 Àrea Secretaria
 Alta padró municipal d' habitants a polígon 9 parcel.la 168
 
-Data registre 04/09/2019
 
 04/09/2019
 Àrea Secretaria
 Baixa de rebuts i noves liquidacions. Paúls núm 24
 
-Data registre 04/09/2019
 
 23/09/2019
 Àrea Política
@@ -2778,13 +2593,11 @@ Data registre 04/09/2019
 Expedient per a l'aprovació de la relació factures núm. 8/2019
 corresponent al mes d'agost 2019
 
-Data registre 23/09/2019
 
 24/09/2019
 Àrea Política
 Expedient aprovació nòmines setembre 2019
 
-Data registre 24/09/2019
 
 38
 
@@ -2866,7 +2679,6 @@ Extracte
 Àrea Secretaria
 Alta al padró municipal d' habitants de E.T. a
 
-Data registre 27/09/2019
 
 01/10/2019
 Àrea Secretaria
@@ -2874,7 +2686,6 @@ Data registre 27/09/2019
 Canvi de nom, la titularitat de concessió del Ninxo 56 Via Nord
 Fila Mig
 
-Data registre 01/10/2019
 
 02/10/2019
 Àrea Política
@@ -2882,13 +2693,11 @@ Data registre 01/10/2019
 Expedient contracte menor subministrament de centraleta,
 telèfons i fibra òptica oficina ajuntament
 
-Data registre 02/10/2019
 
 02/10/2019
 Àrea Política
 Expedient aprovació factures mes de setembre 2019
 
-Data registre 02/10/2019
 
 07/10/2019
 Àrea Secretaria
@@ -2896,7 +2705,6 @@ Data registre 02/10/2019
 Baixa de rebuts emesos al Sr. J.C.V i fer noves liquidacions al
 propietari actual Sr. J.L.C.B
 
-Data registre 07/10/2019
 
 08/10/2019
 Àrea Política
@@ -2904,7 +2712,6 @@ Data registre 07/10/2019
 Expedient designació de representants de l'Administració a les
 eleccions generals de 10 de novembre de 2019.
 
-Data registre 08/10/2019
 
 08/10/2019
 Àrea Política
@@ -2912,7 +2719,6 @@ Data registre 08/10/2019
 Expedient designació de locals electorals a les eleccions
 generals de 10 de novembre de 2019.
 
-Data registre 08/10/2019
 
 08/10/2019
 Àrea Política
@@ -2921,7 +2727,6 @@ Expedient reserva de llocs per a la col-locació gratuita de
 cartells i en el seu cas de pancartes i banderoles a les eleccions
 generals de 10 de novembre de 2019
 
-Data registre 08/10/2019
 
 08/10/2019
 Àrea Política
@@ -2929,7 +2734,6 @@ Data registre 08/10/2019
 Expedient reserva de llocs per a actes de la campanya electoral
 a les eleccions generals de 10 de novembre de 2019.
 
-Data registre 08/10/2019
 
 11/10/2019
 Àrea Secretaria
@@ -2937,7 +2741,6 @@ Data registre 08/10/2019
 Baixa de rebuts a nom d' hereus d' Agustin.A.G i fer noves
 liquidacions a nom de Rosa G.F.
 
-Data registre 11/10/2019
 
 14/10/2019
 Àrea Secretaria
@@ -2945,7 +2748,6 @@ Data registre 11/10/2019
 Baixa de rebuts emesos a nom del Sr. José C.V. i noves
 liquidacions a nom de Hereus de José C.V.
 
-Data registre 14/10/2019
 
 15/10/2019
 Alcaldia
@@ -2953,7 +2755,6 @@ Alcaldia
 Convocatòria de 'Sessió de Ple extraordinària i urgent de 15
 d'octubre de 2019:
 
-Data registre 15/10/2019
 
 39
 
@@ -3037,7 +2838,6 @@ Extracte
 Baixa de rebuts a nom de Agustí C.B. i practicar noves
 liquidacions a nom de Hereus de Agustí C.B.
 
-Data registre 16/10/2019
 
 16/10/2019
 Àrea Secretaria
@@ -3045,7 +2845,6 @@ Data registre 16/10/2019
 Baixa de rebuts a nom de Juan C.V. i fer noves liquidacions a
 nom de Hereus de Juan C.V.
 
-Data registre 16/10/2019
 
 17/10/2019
 Alcaldia
@@ -3053,19 +2852,16 @@ Alcaldia
 Convocatòria de 'Sessió de Ple Ordinària de 22 d'octubre de
 2019'
 
-Data registre 17/10/2019
 
 23/10/2019
 Àrea Política
 Expedient aprovació nòmines mes d'octubre 2019
 
-Data registre 23/10/2019
 
 24/10/2019
 Àrea Política
 Expedient costos efectius dels serveis 2018
 
-Data registre 24/10/2019
 
 25/10/2019
 Àrea Política
@@ -3073,19 +2869,16 @@ Data registre 24/10/2019
 Expedient contracte menor adquisició i col-locació de noves
 trompetes de megafonia.
 
-Data registre 25/10/2019
 
 28/10/2019
 Àrea Secretaria
 Alta al padró municipal de Luis Eduardo P.G i Melisa A.C.
 
-Data registre 28/10/2019
 
 08/11/2019
 Àrea Política
 Expedient aprovació factures mes d'octubre 2019
 
-Data registre 08/11/2019
 
 13/11/2019
 Àrea Política
@@ -3101,7 +2894,6 @@ Data registre. 13/11/2019
 Expedient contracte de servei de reparació de camió de la
 brigada municipals
 
-Data registre 13/11/2019
 
 13/11/2019
 Àrea Política
@@ -3117,7 +2909,6 @@ Data registre. 13/11/2019
 Expedient contracte menor obres reforçar l'enllumenat públic
 dels carrers Carretera i Sant Agustí
 
-Data registre 13/11/2019
 
 40
 
@@ -3202,13 +2993,11 @@ Baixa de rebuts a nom del Sr. José F.A. i gestionar noves
 liquidacions a nom de Hereus de José F.A.del núm fix
 008100000174
 
-Data registre 14/11/2019
 
 14/11/2019
 Àrea Secretaria
 ALTA AL PADRÓ MUNICIPAL AL CARRER SANT JULIÀ 17
 
-Data registre 14/11/2019
 
 19/11/2019
 Àrea Política
@@ -3216,7 +3005,6 @@ Data registre 14/11/2019
 Expedient contracte menor subministrament gasoil calefacció
 escola
 
-Data registre 19/11/2019
 
 25/11/2019
 Àrea Secretaria
@@ -3224,19 +3012,16 @@ Data registre 19/11/2019
 Proposta d'adjudicació del contracte menor de subministrament
 hipoclorit
 
-Data registre 25/11/2019
 
 25/11/2019
 Àrea Secretaria
 ALTA AL PADRÓ MUNICIPAL DE N.R. A PLAÇA MAJOR 7
 
-Data registre 25/11/2019
 
 25/11/2019
 Àrea Secretaria
 Aprovació nòmines novembre 2019
 
-Data registre 25/11/2019
 
 28/11/2019
 Alcaldia
@@ -3244,7 +3029,6 @@ Alcaldia
 Convocatòria de 'Sessió de Ple extraordinària i urgent de 28 de
 novembre de 2019'
 
-Data registre 28/11/2019
 
 04/12/2019
 Àrea Secretaria
@@ -3252,7 +3036,6 @@ Data registre 28/11/2019
 Pròrroga obra consultori municipal -ALFARA DE CARLES,
 carrer Sant Agustí 20-22
 
-Data registre 04/12/2019
 
 09/12/2019
 Àrea Secretaria
@@ -3260,7 +3043,6 @@ Data registre 04/12/2019
 PERMIS PER POSAR ARNES D'ABELLES POLÍGON 7
 PARCEL.LA 41
 
-Data registre 09/12/2019
 
 11/12/2019
 Àrea Secretaria
@@ -3272,7 +3054,6 @@ Data registre. 11/12/2019
 Àrea Secretaria
 Resolució aprovació nòmines
 
-Data registre 13/12/2019
 
 16/12/2019
 Àrea Secretaria
@@ -3280,7 +3061,6 @@ Data registre 13/12/2019
 Sol/licitud de pròrroga per a la subvenció de dinamització
 territorial per als anys 2018 i 2019.
 
-Data registre 16/12/2019
 
 41
 
@@ -3365,7 +3145,6 @@ Sol-licitud de la subvenció per als espais naturals de Catalunya,
 als hàbitats i espècies, en el marc del Programa de
 desenvolupament rural de Catalunya 2014-2020
 
-Data registre 16/12/2019
 
 16/12/2019
 Àrea Secretaria
@@ -3373,13 +3152,11 @@ Data registre 16/12/2019
 Sol-licitud de pròrroga per a la subvenció de dinamització
 territorial per als anys 2018 i 2019.
 
-Data registre 16/12/2019
 
 18/12/2019
 Àrea Política
 Expedient contracte menor obres millora del camí de la Creu
 
-Data registre 18/12/2019
 
 18/12/2019
 Àrea Política
@@ -3387,7 +3164,6 @@ Data registre 18/12/2019
 Expedient contracte menor de servei elaboració codis QR ruta
 Panxampla
 
-Data registre 18/12/2019
 
 18/12/2019
 
@@ -3398,7 +3174,6 @@ admeses i excloses per prendre part en el de consolidació de
 l'ocupació temporal per cobrir una plaça d'auxiliar administratiu
 d'aquest Ajuntament (LPGE 2018)
 
-Data registre 18/12/2019
 
 18/12/2019
 Àrea Política
@@ -3408,13 +3183,11 @@ excloses per prendre part en el d'estabilització de l'ocupació
 temporal per cobrir una plaça d'auxiliar administratiu d'aquest
 Ajuntament (LPGE 2018)
 
-Data registre 18/12/2019
 
 20/12/2019
 Àrea Secretaria
 Resolució aprovació nòmines desembre 2019
 
-Data registre 20/12/2019
 
 24/12/2019
 Àrea Política
@@ -3422,7 +3195,6 @@ Data registre 20/12/2019
 Expedient per manifestar el compromís de participar en el
 programa Treball i Formació
 
-Data registre 24/12/2019
 
 24/12/2019
 Àrea Política
@@ -3430,25 +3202,21 @@ Data registre 24/12/2019
 Expedient contracte menor de serveis de subministrament de
 calendaris any 2020
 
-Data registre 24/12/2019
 
 24/12/2019
 Alcaldia
 Convocatòria de 'Sessió ordinària de 30 de desembre de 2019'
 
-Data registre 24/12/2019
 
 30/12/2019
 Àrea Política
 Expedient aprovació factures mes de desembre 2019
 
-Data registre 30/12/2019
 
 09/01/2020
 Àrea Secretaria
 ALTA AL PADRÓ MUNICIPAL AL SR. M.C.S. A AFORES 60.
 
-Data registre 09/01/2020
 
 42
 
@@ -3530,7 +3298,6 @@ Extracte
 Àrea Secretaria
 Alta al padró municipal d' habitants a Afores, 60
 
-Data registre 09/01/2020
 
 10/01/2020
 Àrea Secretaria
@@ -3538,7 +3305,6 @@ Data registre 09/01/2020
 Proposta d'adjudicació del contracte menor subministrament
 desfibril.lador
 
-Data registre 10/01/2020
 
 10/01/2020
 Àrea Secretaria
@@ -3547,13 +3313,11 @@ Baixa de rebuts de Banc de Sabadell i i emetre noves
 liquidacions a Banc de Santander, de rebuts de taxes dels anys
 2017,2018,2019, del Carrer
 
-Data registre 10/01/2020
 
 16/01/2020
 Àrea Secretaria
 Alta al padró municipal d'habitants al carrer Xerta
 
-Data registre 16/01/2020
 
 20/01/2020
 Àrea Secretaria
@@ -3561,7 +3325,6 @@ Data registre 16/01/2020
 Proposta d'adjudicació del contracte menor de subministrament
 bombetes LED
 
-Data registre 20/01/2020
 
 21/01/2020
 Àrea Secretaria
@@ -3569,7 +3332,6 @@ Data registre 20/01/2020
 Proposta d'adjudicació del contracte menor de subministrament
 de motoserra
 
-Data registre 21/01/2020
 
 24/01/2020
 Àrea Secretaria
@@ -3577,32 +3339,27 @@ Data registre 21/01/2020
 OBRES DE SUBSTITUCIÓ DE COBERTA ESGLÉSIA
 D'ALFARA DE CARLES
 
-Data registre 24/01/2020
 
 24/01/2020
 Àrea Secretaria
 ALTA AL PADRÓ MUNICIPAL D'HABITANTS AL CARRER
 
-Data registre 24/01/2020
 
 29/01/2020
 Àrea Secretaria
 Proposta d'adjudicació del contracte
 
-Data registre 29/01/2020
 
 29/01/2020
 Àrea Secretaria
 Baixa rebut, amb número fix 008800000406, aigua- Afores 23,
 4
 
-Data registre 29/01/2020
 
 30/01/2020
 Àrea Secretaria
 Resolució aprovació nòmines gener 2020
 
-Data registre 30/01/2020
 
 30/01/2020
 Àrea Política
@@ -3610,7 +3367,6 @@ Data registre 30/01/2020
 Aprovació definitiva llistat d'admesos procés de consolidació de
 personal.
 
-Data registre 30/01/2020
 
 43
 
@@ -3694,7 +3450,6 @@ Extracte
 Aprovació definitiva llistat admesos procés d'estabilització
 laboral.
 
-Data registre 30/01/2020
 
 03/02/2020
 Àrea Secretaria
@@ -3702,13 +3457,11 @@ Data registre 30/01/2020
 Baixa de rebuts a nom de J.C.V i dictar noves liquidacions a
 nom d' Hereus de J.C.V
 
-Data registre 03/02/2020
 
 06/02/2020
 Àrea Secretaria
 Baixa de rebuts d'aigua el número 224 i 275.
 
-Data registre 06/02/2020
 
 07/02/2020
 Àrea Secretaria
@@ -3716,13 +3469,11 @@ Data registre 06/02/2020
 Proposta d'adjudicació del contracte subministrament de gasoil
 calefacció escola municipal
 
-Data registre 07/02/2020
 
 10/02/2020
 Àrea Secretaria
 Proposta aprovació de factures gener 2020
 
-Data registre 10/02/2020
 
 10/02/2020
 Àrea Secretaria
@@ -3730,7 +3481,6 @@ Data registre 10/02/2020
 Proposta d'adjudicació del contracte servei ananlítiques aigua
 consum humà
 
-Data registre 10/02/2020
 
 11/02/2020
 Àrea Secretaria
@@ -3738,19 +3488,16 @@ Data registre 10/02/2020
 Proposta d'adjudicació del contracte manteniment programari
 comptabilitat 2020
 
-Data registre 11/02/2020
 
 26/02/2020
 Àrea Secretaria
 ALTA AL PADRÓ MUNICIPAL CARRER MAJOR 9
 
-Data registre 26/02/2020
 
 27/02/2020
 Àrea Secretaria
 Resolució aprovació nòmines febrer 2020
 
-Data registre 27/02/2020
 
 27/02/2020
 Àrea Secretaria
@@ -3758,7 +3505,6 @@ Data registre 27/02/2020
 Proposta d'adjudicació del contracte revisió extintors
 dependències municipals
 
-Data registre 27/02/2020
 
 27/02/2020
 Àrea Secretaria
@@ -3766,13 +3512,11 @@ Data registre 27/02/2020
 Proposta d'adjudicació del contracte menor subministrament
 senyals de tràfic
 
-Data registre 27/02/2020
 
 28/02/2020
 Àrea Secretaria
 Nomenament com a funcionari de carrera al Sr. J.
 
-Data registre 28/02/2020
 
 44
 
@@ -3856,7 +3600,6 @@ Extracte
 Resolució Alcaldia nomenament com a funcionària de carrera a
 la Sra. Ana "
 
-Data registre 28/02/2020
 
 05/03/2020
 Àrea Secretaria
@@ -3865,7 +3608,6 @@ Resolució concessió de la llicència d'obres majors, Restauració
 de les Cobertes de l' Església Parroquial de Sant Agustí d'Alfara
 de Carles.
 
-Data registre 05/03/2020
 
 11/03/2020
 Àrea Secretaria
@@ -3873,7 +3615,6 @@ Data registre 05/03/2020
 Proposta d'adjudicació del contracte neteja clavegueram carrers
 Paúls i Sant Agustí
 
-Data registre 11/03/2020
 
 11/03/2020
 Àrea Secretaria
@@ -3881,7 +3622,6 @@ Data registre 11/03/2020
 Proposta d'adjudicació del contracte actuació musical festes
 majors 2020
 
-Data registre 11/03/2020
 
 13/03/2020
 Àrea Secretaria
@@ -3889,7 +3629,6 @@ Data registre 11/03/2020
 Activació del Document Únic de Protecció Civil Municipal
 d'Alfara de Carles.
 
-Data registre 13/03/2020
 
 16/03/2020
 Àrea Secretaria
@@ -3897,7 +3636,6 @@ Data registre 13/03/2020
 Mesures excepcionals en relació a la prevenció del SARS-
 CoV-2 (coronavirus)
 
-Data registre 16/03/2020
 
 23/03/2020
 Àrea Secretaria
@@ -3905,13 +3643,11 @@ Data registre 16/03/2020
 Aprovació del conveni de treball i formació 2019 amb el Consell
 Comarcal del Baix Ebre.
 
-Data registre 23/03/2020
 
 25/03/2020
 Àrea Secretaria
 Proposta aprovació de factures febrer 2020
 
-Data registre 25/03/2020
 
 25/03/2020
 Àrea Secretaria
@@ -3919,7 +3655,6 @@ Data registre 25/03/2020
 Decret d'Alcaldia d'adhesió al "Manifest dels ens locals davant
 la crisi del coronavirus".
 
-Data registre 25/03/2020
 
 31/03/2020
 Àrea Secretaria
@@ -3927,13 +3662,11 @@ Data registre 25/03/2020
 Decret de l'alcaldia de pròrroga de les Mesures excepcionals en
 relació a la prevenció del SARS-CoV-2 (coronavirus)
 
-Data registre 31/03/2020
 
 01/04/2020
 Àrea Secretaria
 Resolució aprovació nòmines febrer 2020
 
-Data registre 01/04/2020
 
 01/04/2020
 Àrea Secretaria
@@ -3941,7 +3674,6 @@ Data registre 01/04/2020
 Suspensió del cobrament de taxes i tributs com a consequència
 del COVID-19.
 
-Data registre 01/04/2020
 
 45
 
@@ -4029,7 +3761,6 @@ Extracte
 Àrea Secretaria
 Proposta aprovació de factures març 2020
 
-Data registre 08/04/2020
 
 22/04/2020
 Àrea Secretaria
@@ -4037,19 +3768,16 @@ Data registre 08/04/2020
 Adhesió al servei de videoconferència per als ens locals
 LOCALRETMEET.
 
-Data registre 22/04/2020
 
 29/04/2020
 Àrea Secretaria
 Resolució aprovació nòmines abril 2020
 
-Data registre 29/04/2020
 
 29/04/2020
 Àrea Política
 Aprovació de la liquidació del pressupost del exercici 2019
 
-Data registre 29/04/2020
 
 06/05/2020
 Àrea Secretaria
@@ -4057,19 +3785,16 @@ Data registre 29/04/2020
 Proposta d'adjudicació del contracte menor escales carrer
 Palmeral
 
-Data registre 06/05/2020
 
 06/05/2020
 Àrea Secretaria
 Expedient participar en la compra d' EPl's
 
-Data registre 06/05/2020
 
 13/05/2020
 Àrea Secretaria
 Proposta d'adjudicació del contracte tallar pins escola municipal
 
-Data registre 13/05/2020
 
 18/05/2020
 Àrea Secretaria
@@ -4077,7 +3802,6 @@ Data registre 13/05/2020
 Proposta d'adjudicació del contracte arranjament camí del
 Toscar
 
-Data registre 18/05/2020
 
 18/05/2020
 Àrea Secretaria
@@ -4085,13 +3809,11 @@ Data registre 18/05/2020
 Proposta d'adjudicació del contracte arranjament obres camí
 Mas d'en Piquer
 
-Data registre 18/05/2020
 
 18/05/2020
 Àrea Secretaria
 Proposta aprovació de factures abril 2020
 
-Data registre 18/05/2020
 
 20/05/2020
 Àrea Secretaria
@@ -4099,19 +3821,16 @@ Data registre 18/05/2020
 Aprovació expedient de modificació de crèdits núm. 1/2020, en
 la modalitat d'incorporació de romanents de crèdit
 
-Data registre 20/05/2020
 
 25/05/2020
 Àrea Secretaria
 Resolució aprovació nòmines maig 2020
 
-Data registre 25/05/2020
 
 25/05/2020
 Àrea Secretaria
 Proposta d'adjudicació del contracte servei socorrista 2020
 
-Data registre 25/05/2020
 
 46
 
@@ -4195,7 +3914,6 @@ Alcaldia
 Convocatòria de 'Sessió de Ple extraordinària i urgent de 27 de
 maig de 2020'
 
-Data registre 26/05/2020
 
 02/06/2020
 Àrea Secretaria
@@ -4203,7 +3921,6 @@ Data registre 26/05/2020
 Manifest de rebuig respecte a la proposició de llei de la creació
 de l'Agència Catalana de la Natura.
 
-Data registre 02/06/2020
 
 03/06/2020
 Àrea Secretaria
@@ -4211,25 +3928,21 @@ Data registre 02/06/2020
 Expedient Convocar la Comissió Especial de Comptes exercici
 2019
 
-Data registre 03/06/2020
 
 09/06/2020
 Àrea Secretaria
 Proposta aprovació de factures maig 2020
 
-Data registre 09/06/2020
 
 15/06/2020
 Àrea Secretaria
 Resolució aprovació nòmines paga extra juny 2020
 
-Data registre 15/06/2020
 
 16/06/2020
 Àrea Secretaria
 Alta al padró municipal carrer Sant Agustí
 
-Data registre 16/06/2020
 
 de M.C.R.T
 
@@ -4239,7 +3952,6 @@ de M.C.R.T
 COMUNICACIÓ DE TINENÇA DE 15 CABRES
 D'AUTOCONSUM POLIGON PARCEL.LA
 
-Data registre 16/06/2020
 
 19/06/2020
 Àrea Secretaria
@@ -4249,13 +3961,11 @@ LA RESOLUCIÓ 2020-0000057 PER TINENÇA DE 15
 CABRES D'AUTOCONSUM DEL SR. ERNESTO M.A.
 POLÍGON —PARCEL.LA
 
-Data registre 19/06/2020
 
 22/06/2020
 Àrea Secretaria
 Proposta d'adjudicació del contracte desfibril.lador
 
-Data registre 22/06/2020
 
 25/06/2020
 Alcaldia
@@ -4263,7 +3973,6 @@ Alcaldia
 Convocatòria de 'Sessió de Ple de caràcter ordinari de 30 de
 juny de 2020.
 
-Data registre 25/06/2020
 
 26/06/2020 Data registre 26/06/2020
 Àrea de Serveis al Territori
@@ -4273,7 +3982,6 @@ Sollicitud del Pla D'acció Municipal per als anys 2020-2023.
 Àrea Secretaria
 Concessió tràmit d'audiència al Sr. C. A. B.
 
-Data registre 26/06/2020
 
 47
 
@@ -4361,19 +4069,16 @@ Extracte
 Àrea Secretaria
 Resolució aprovació nòmines juny 2020
 
-Data registre 29/06/2020
 
 01/07/2020
 Àrea Secretaria
 Proposta aprovació de factures juny 2020
 
-Data registre 01/07/2020
 
 01/07/2020
 Àrea Secretaria
 alta al padró R.B.F a carrer Sant Julià núm.
 
-Data registre 01/07/2020
 
 02/07/2020
 Àrea Secretaria
@@ -4381,19 +4086,16 @@ Data registre 01/07/2020
 Adquisició del solar del carrer palmeral per donació dels
 propietaris.
 
-Data registre 02/07/2020
 
 06/07/2020
 Àrea Secretaria
 Alta padró
 
-Data registre 06/07/2020
 
 06/07/2020
 Àrea Secretaria
 ALTA PADRÓ
 
-Data registre 06/07/2020
 
 14/07/2020
 Alcaldia
@@ -4401,19 +4103,16 @@ Alcaldia
 Convocatòria de 'Sessió de Ple extraordinària i urgent de Ple de
 14 de juliol de 2020:
 
-Data registre 14/07/2020
 
 23/07/2020
 Àrea Secretaria
 ALTA SUBMINISTAMENT AIGUA A CARRER NOU
 
-Data registre 23/07/2020
 
 27/07/2020
 Àrea Secretaria
 Resolució aprovació nòmines juliol 2020
 
-Data registre 27/07/2020
 
 10/08/2020
 Àrea Secretaria
@@ -4421,13 +4120,11 @@ Data registre 27/07/2020
 BAIXA DE REBUTS I FER NOVES LIQUIDACIONS AL
 PROPIETARI ACTUAL
 
-Data registre 10/08/2020
 
 12/08/2020
 Àrea Secretaria
 Proposta aprovació de factures juliol 2020
 
-Data registre 12/08/2020
 
 18/08/2020
 Àrea Secretaria
@@ -4435,13 +4132,11 @@ Data registre 12/08/2020
 Abonament de part restant de la defensa de l'anterior Alcalde
 pel cas de la ramaderia mur.
 
-Data registre 18/08/2020
 
 25/08/2020
 Àrea Secretaria
 Resolució aprovació nòmines agost 2020
 
-Data registre 25/08/2020
 
 48
 
@@ -4531,7 +4226,6 @@ Extracte
 Expedient aprovació modificació de crèdits número 3/2020 del
 pressupost exercici 2020
 
-Data registre 26/08/2020
 
 26/08/2020
 Àrea Secretaria
@@ -4539,7 +4233,6 @@ Data registre 26/08/2020
 Proposta d'adjudicació del contracte serveis treballs forestals la
 Gabarda
 
-Data registre 26/08/2020
 
 26/08/2020
 Àrea Secretaria
@@ -4547,13 +4240,11 @@ Data registre 26/08/2020
 Proposta d'adjudicació del contracte obres arranjament àrea
 Sant Julià
 
-Data registre 26/08/2020
 
 26/08/2020
 Àrea Secretaria
 Proposta d'adjudicació del contracte serveis compatables
 
-Data registre 26/08/2020
 
 27/08/2020
 Àrea Secretaria
@@ -4561,7 +4252,6 @@ Data registre 26/08/2020
 Proposta d'adjudicació del contracte confecció inventari i
 softvvare
 
-Data registre 27/08/2020
 
 28/08/2020
 Àrea Secretaria
@@ -4569,19 +4259,16 @@ Data registre 27/08/2020
 Proposta d'adjudicació del contracte festa adaptada imagina
 radio
 
-Data registre 28/08/2020
 
 28/08/2020
 Àrea Secretaria
 Proposta d'adjudicació del contracte actuació cantada jotes
 
-Data registre 28/08/2020
 
 02/09/2020
 Àrea Secretaria
 Proposta aprovació de factures agost 2020
 
-Data registre 02/09/2020
 
 03/09/2020
 Àrea Secretaria
@@ -4589,19 +4276,16 @@ Data registre 02/09/2020
 Proposta d'adjudicació del contracte arranjament tram camí Vall
 Cervera
 
-Data registre 03/09/2020
 
 14/09/2020
 Àrea d'Intervenció
 Expedient aprovació línies fonamentals del pressupost 2021
 
-Data registre 14/09/2020
 
 15/09/2020
 Àrea Secretaria
 Alta d'aigua al polígon
 
-Data registre 15/09/2020
 
 parcel.la. — (granja)
 
@@ -4609,13 +4293,11 @@ parcel.la. — (granja)
 Àrea Secretaria
 ALTA AL PADRÓ D'HABITANTS AL C/ SANT AGUSTÍ,
 
-Data registre 15/09/2020
 
 24/09/2020
 Àrea Secretaria
 Resolució aprovació nòmines setembre 2020
 
-Data registre 24/09/2020
 
 49
 
@@ -4703,13 +4385,11 @@ Extracte
 Àrea Secretaria
 Alta al padró al carrer Dalt
 
-Data registre 28/09/2020
 
 05/10/2020
 Àrea Secretaria
 Proposta aprovació de factures setembre 2020
 
-Data registre 05/10/2020
 
 05/10/2020
 Alcaldia
@@ -4717,19 +4397,16 @@ Alcaldia
 Convocatòria de 'Sessió de Ple Ordinària de 8 d'octubre de
 2020.
 
-Data registre 05/10/2020
 
 20/10/2020
 Àrea Secretaria
 Baixa de rebuts i fer noves liquidacions al Sr.
 
-Data registre 20/10/2020
 
 20/10/2020
 Àrea Secretaria
 Alta a Padró d' habitants al Sant Agustí
 
-Data registre 20/10/2020
 
 21/10/2020
 Àrea Secretaria
@@ -4737,13 +4414,11 @@ Data registre 20/10/2020
 Sol-licitud de la subvenció de Joves en pràctiques dins del
 programa de Garantia Juvenil 2020.
 
-Data registre 21/10/2020
 
 22/10/2020
 Àrea Secretaria
 Resolució aprovació nòmines octubre 2020
 
-Data registre 22/10/2020
 
 27/10/2020
 Àrea Secretaria
@@ -4751,31 +4426,26 @@ Data registre 22/10/2020
 Aprovació de les al-legacions al Pla Hidrològic Nacional
 2021-2027
 
-Data registre 27/10/2020
 
 28/10/2020
 Àrea Secretaria
 Resolució aprovació cost efectiu dels serveis 2019
 
-Data registre 28/10/2020
 
 30/10/2020
 Àrea Secretaria
 Proposta tràmit d'audiència
 
-Data registre 30/10/2020
 
 03/11/2020
 Àrea Secretaria
 Proposta aprovació de factures octubre 2020
 
-Data registre 03/11/2020
 
 06/11/2020
 Àrea Secretaria
 ALTA AL PADRÓ AL CARRER XERTA NÚM
 
-Data registre 06/11/2020
 
 12/11/2020
 Àrea Secretaria
@@ -4875,13 +4545,11 @@ Baixa de rebuts d'aigua a nom de Hereus de Juan
 amb número fix 008800000225. i fer noves liauidacions a
 nom de l'actual contribuient. Sra
 
-Data registre 16/11/2020
 
 19/11/2020
 Àrea Secretaria
 ALTA CONNEXIÓ D' AIGUA AL POLÍGON
 
-Data registre 19/11/2020
 PARCEL.LA
 
 19/11/2020
@@ -4891,7 +4559,6 @@ Proposta de requeriment, per tràmit expedient inclusió de
 Salmó Europeu en estadi d' ou per fer el creixement a la
 hatchery, piscifactoria Aiguanatura.
 
-Data registre 19/11/2020
 
 20/11/2020
 Alcaldia
@@ -4899,13 +4566,11 @@ Alcaldia
 Convocatòria de 'Sessió extraordinària i urgent de Ple de 24 de
 novembre de 2020.'
 
-Data registre 20/11/2020
 
 24/11/2020
 Àrea Secretaria
 Resolució aprovació nòmines novembre 2020
 
-Data registre 24/11/2020
 
 01/12/2020
 Àrea Secretaria
@@ -4913,19 +4578,16 @@ Data registre 24/11/2020
 Proposta d'adjudicació del contracte subministrament punt
 accés vvifi exterior
 
-Data registre 01/12/2020
 
 02/12/2020
 Àrea Secretaria
 Proposta aprovació de factures novembre 2020
 
-Data registre 02/12/2020
 
 03/12/2020
 Àrea Secretaria
 Proposta cessament activitat comunicació prèvia ambiental
 
-Data registre 03/12/2020
 
 03/12/2020
 Alcaldia
@@ -4933,25 +4595,21 @@ Alcaldia
 Convocatòria de 'Sessió extraordinària i urgent de Ple de 3 de
 desembre de 2020.'
 
-Data registre 03/12/2020
 
 09/12/2020
 Àrea Secretaria
 Alta al padró municipal d'habitants, c/ Sant Agustí
 
-Data registre 09/12/2020
 
 14/12/2020
 Àrea Secretaria
 Resolució aprovació nòmines paga extra Nadal 2020
 
-Data registre 14/12/2020
 
 15/12/2020
 Àrea d'Intervenció
 Aprovació expedient pressupost exercici 2021
 
-Data registre 15/12/2020
 
 15/12/2020
 Àrea d'Intervenció
@@ -5165,7 +4823,6 @@ Extracte
 Expedient per procedir a l'amortització de l'operació de crèdit
 vigent
 
-Data registre 18/12/2020
 
 18/12/2020
 Àrea d'Intervenció
@@ -5173,7 +4830,6 @@ Data registre 18/12/2020
 Inici de l'expedient d'aprovació de la quarta modificació de
 crèdit del pressupost de l'any 2020.
 
-Data registre 18/12/2020
 
 18/12/2020
 Alcaldia
@@ -5181,43 +4837,36 @@ Alcaldia
 Convocatòria de 'Sessió de Ple Ordinari de 23 de desembre de
 2020.
 
-Data registre 18/12/2020
 
 21/12/2020
 Àrea Secretaria
 Resolució aprovació nòmines desembre 2020
 
-Data registre 21/12/2020
 
 29/12/2020
 Àrea Secretaria
 Proposta de Resolució modificació de crèdits núm. 5 del 2020
 
-Data registre 29/12/2020
 
 30/12/2020
 Àrea d'Intervenció
 Expedient aprovació pròrroga el pressupost per a l'any 2021,
 
-Data registre 30/12/2020
 
 30/12/2020
 Àrea Secretaria
 Proposta aprovació de factures desembre 2020
 
-Data registre 30/12/2020
 
 18/01/2021
 Àrea Secretaria
 Alta al padró municipal d'habitants d
 
-Data registre 18/01/2021
 
 18/01/2021
 Àrea Secretaria
 Alta al padró municipal d' habitants de .
 
-Data registre 18/01/2021
 
 20/01/2021
 Alcaldia
@@ -5225,7 +4874,6 @@ Alcaldia
 Convocatòria de 'Sessió Extraordinària i Urgent de 20 de gener
 de 2021.
 
-Data registre 20/01/2021
 
 25/01/2021 Data registre 25/01/2021
 

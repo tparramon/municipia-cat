@@ -67,7 +67,6 @@ Pàgina  1 de 26
 
 ### **Altres incidències i permanència a la reunió:** Cap incidència. 
 
-Pàgina  2 de 26
 
 <!-- pàgina 3 -->
 
@@ -104,7 +103,6 @@ No es formula debat en la decisió anterior que s’adopta per assentiment, prè
 
 **02** 
 
-Pàgina  3 de 26
 
 <!-- pàgina 4 -->
 
@@ -138,7 +136,6 @@ Vistos els Decrets que van des del número 0377D17 de data 29/06/2017 al núm. 0
 
 Atès que els Decrets han estat aprovats per l’alcalde o la resta de regidors/es delegades per raó de matèria d’acord amb la distribució del Cartipàs Municipal. 
 
-Pàgina  4 de 26
 
 <!-- pàgina 5 -->
 
@@ -176,7 +173,6 @@ Atesa la **proposta de resolució** de data 16.10.2017 (MSL) que ha estat formul
 |**Resolució:**|0446D17|
 
 
-Pàgina  5 de 26
 
 <!-- pàgina 6 -->
 
@@ -219,7 +215,6 @@ No es formula debat en la decisió anterior que s’adopta per assentiment, prè
 
 **<u>NÚM. 0510P17:</u> MODIFICACIÓ DE CRÈDITS 09/2017 DEL PRESSUPOST GENERAL DE L’AJUNTAMENT DE L’EXERCICI 2017 (EXPEDIENT C:11/01 N:01/17 T:03).** 
 
-Pàgina  6 de 26
 
 <!-- pàgina 7 -->
 
@@ -261,7 +256,6 @@ Atès que en relació a la modificació de crèdits projectada, aquesta Administ
 
 - Existeixen recursos suficients per a finançar la present modificació de crèdits, mantenint-se l’equilibri pressupostari. 
 
-Pàgina  7 de 26
 
 <!-- pàgina 8 -->
 
@@ -306,7 +300,6 @@ El detall de les operacions detallada als punts anteriors és el que es concreta
 |36.323.21200|Reparació edificis i altres<br>construccions.<br>Serveis<br>ensenyament|34.685,57|4.000,00||S|38.685,57|
 
 
-Pàgina  8 de 26
 
 <!-- pàgina 9 -->
 
@@ -358,7 +351,6 @@ Pàgina  8 de 26
 |||**TOTAL DESPESES**|**7.791.526,93**|
 
 
-Pàgina  9 de 26
 
 <!-- pàgina 10 -->
 
@@ -389,7 +381,6 @@ D’altra banda s’ha fet la pertinent valoració per tenir un preu de referèn
 
 **El Sr. Borràs (ERC)** respon que sí, i explica que si seguim l’Escola Bressol, a continuació ve la “Granja Gené”, hi ha una part a davant que és zona verda que han d’urbanitzar i cedir, després ve la construcció de pisos. 
 
-Pàgina  10 de 26
 
 <!-- pàgina 11 -->
 
@@ -416,7 +407,6 @@ Atès l’apartat 5 de la Resolució ECO/2876/2014, de 16 de desembre, s’estab
 
 Atès l‘Ordre HAP/2082/2014, de 7 de novembre, per la que es modifica l‘Ordre HAP/2015/2012, d’1 d’octubre, a la nova redacció de l’article16 -Obligacions 
 
-Pàgina  11 de 26
 
 <!-- pàgina 12 -->
 
@@ -453,7 +443,6 @@ Atesa la **proposta de resolució** de data 03.08.2017 (MLP) que ha estat formul
 
 ### **<u>Debat i/ o explicació de vot</u>** 
 
-Pàgina  12 de 26
 
 <!-- pàgina 13 -->
 
@@ -485,7 +474,6 @@ Atesa la **proposta de resolució** de data 19.10.2017 (JPA) que ha estat formul
 
 **1.** Si l’ingrés o la presentació de la declaració o de l'autoliquidació s’efectuen un cop transcorregut el termini previst a l'article 10.6 d'aquesta ordenança, sense requeriment previ de l'Ajuntament, s'aplicaran els recàrrecs següents: 
 
-Pàgina  13 de 26
 
 <!-- pàgina 14 -->
 
@@ -514,7 +502,6 @@ La resta d'infraccions tributaries que es puguin cometre en els procediments de 
 
 ### **Article 6.** - **Quotes** 
 
-Pàgina  14 de 26
 
 <!-- pàgina 15 -->
 
@@ -551,7 +538,6 @@ Les baixes del cens caní produïdes durant el primer semestre natural d’un ex
 
 ### **<u><mark>ORDENANÇA FISCAL NÚM. 10</mark></u>** 
 
-Pàgina  15 de 26
 
 <!-- pàgina 16 -->
 
@@ -597,7 +583,6 @@ La quantia de la taxa es determinarà d’acord amb el següent quadre de tarife
 
 Per cada entrada de vehicle, amb o sense placa, amb independència d'haver obtingut o no autorització: 
 
-Pàgina  16 de 26
 
 <!-- pàgina 17 -->
 
@@ -641,7 +626,6 @@ La tarifa a què es refereix l'article anterior s'estructura en els epígrafs se
 |**1.06**|Cadafotocopia encoloren DIN A4|**1,00**|
 
 
-Pàgina  17 de 26
 
 <!-- pàgina 18 -->
 
@@ -682,7 +666,6 @@ Pàgina  17 de 26
 |**4.09**|Certificat/informe de compatibilitat urbanística delaLleide|**150,25**|
 
 
-Pàgina  18 de 26
 
 <!-- pàgina 19 -->
 
@@ -716,7 +699,6 @@ Per a les llicències de la Tarifa primera  es sumarà als **12,00** euros de de
 |Ocupació o reserva especial de la via pública o terrenys d’ús públic<br>que facin els industrials amb materials o productes de la indústria o<br>comerç a què dediquen la seva activitat, inclosos els vagons o<br>vagonetes metàl·liques anomenats “containers”, així com l’ocupació<br>amb runes, materials de construcció, sacs o contenidors per a la<br>seva recollida o dipòsit i altres aprofitaments anàlegs,al dia per m2 o<br>fracció...................................................................................................|**0,55**|
 
 
-Pàgina  19 de 26
 
 <!-- pàgina 20 -->
 
@@ -736,7 +718,6 @@ Pàgina  19 de 26
 
 ### **Article 2n. Fet imposable** 
 
-Pàgina  20 de 26
 
 <!-- pàgina 21 -->
 
@@ -764,7 +745,6 @@ Pàgina  20 de 26
 
 En qualsevol cas la declaració d’aprovació definitiva del present acord, ja sigui de caràcter total o parcial, exigirà per a la seva eficàcia, la prèvia resolució declarativa de l’alcalde en aquest sentit. 
 
-Pàgina  21 de 26
 
 <!-- pàgina 22 -->
 
@@ -797,7 +777,6 @@ Vist el text del protocol que s’ha elaborat així com els seus objectius, que 
 
 Un protocol d’actuació en casos de violència masclista recull els acords dins i entre institucions i agents socials, per tal de garantir l’atenció coordinada i eficaç a les dones, adolescents i infants que es troben en aquestes situacions, tot definint les competències respectives. 
 
-Pàgina  22 de 26
 
 <!-- pàgina 23 -->
 
@@ -830,7 +809,6 @@ El treball en xarxa resulta fonamental per dotar d’efectivitat al protocol i c
 
 - Establir una xarxa coordinada que vetlli pel desplegament i la millora del model d’intervenció, tot implicant activament totes les institucions, els organismes i els agents socials del territori rellevants per a l’abordatge de la violència masclista. 
 
-Pàgina  23 de 26
 
 <!-- pàgina 24 -->
 
@@ -871,7 +849,6 @@ Atès que ens trobem davant un problema social complex i multicausal, aquest pro
 
 Atesa la necessitat de tenir aprovat un Protocol local per a l’abordatge integral  de la violència masclista. 
 
-Pàgina  24 de 26
 
 <!-- pàgina 25 -->
 
@@ -918,7 +895,6 @@ Pel que fa als terminis per a la interposició dels recursos anteriors es compta
 
 - **Sisè.-** Adoptar les anteriors decisions per unanimitat dels membres presents. 
 
-Pàgina  25 de 26
 
 <!-- pàgina 26 -->
 
@@ -947,4 +923,3 @@ I no havent-hi més assumptes a tractar, el senyor alcalde dóna per finalitzada
 
 **ACTA APROVADA** . La redacció definitiva d’aquesta acta ha estat aprovada per Resolució núm. 0112P17 sense correccions. 
 
-Pàgina  26 de 26

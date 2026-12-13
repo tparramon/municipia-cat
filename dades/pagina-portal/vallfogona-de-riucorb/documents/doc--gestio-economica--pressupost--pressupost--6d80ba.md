@@ -60,9 +60,7 @@ e mail: ajuntament@vallfogonaderiucorb.cat
 13 
 
 
-AJUNTAMENT DE 
 
-VALLFOGONA DE RIUCORB 
 
 Capítol 4 – Transferències corrents: S'han consignat crèdits per atendre les diferents partides relatives a convenis, subvencions i transferències de corrent. 
 
@@ -105,7 +103,6 @@ Carrer de la Font, 4 – Tel/Fax 977 88 00 00 – 43427 VALLFOGONA DE RIUCORB ( 
 14 
 
 
-AJUNTAMENT DE 
 
 ## VALLFOGONA DE RIUCORB 
 
@@ -162,9 +159,7 @@ Carrer de la Font, 4 – Tel/Fax 977 88 00 00 – 43427 VALLFOGONA DE RIUCORB ( 
 15 
 
 
-AJUNTAMENT DE 
 
-VALLFOGONA DE RIUCORB 
 
 Vallfogona de Riucorb, 
 

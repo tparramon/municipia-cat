@@ -79,7 +79,6 @@ L’Ajuntament no podrà condonar total ni parcialment les indemnitzacions i rei
 
 2.- En rases amb amplades superiors a un metre, les tarifes s’incrementaran un 10% per cada 10 centímetres d’excés de l’amplada base de liquidació (1 metre). 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -117,7 +116,6 @@ El període impositiu serà el temps durant el qual es duu a terme l’aprofitam
 
 3. Totes les actuacions de gestió i recaptació que dugui a terme l'Organisme de Gestió Tributària s'ajustaran al que preveu la normativa vigent i a la seva Ordenança General de Gestió, Inspecció i Recaptació, aplicable als processos de gestió dels ingressos locals, la titularitat dels quals correspon als Municipis de la província de Barcelona que delegaren les seves facultats en la Diputació. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -129,5 +127,4 @@ vist i plau l’alcaldessa, Anna Magem i Marsó,
 
 el secretari interventor, Jordi Tena i Galindo, 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

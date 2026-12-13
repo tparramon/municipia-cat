@@ -70,7 +70,6 @@ Així mateix, el Reial Decret 887/2006, de 21 de juliol, que aprova el Reglament
 
 L’article 11 del mateix reial decret estableix que s’ha d’aprovar un pla estratègic, que inclogui les subvencions tant dels seus òrgans com dels organismes i altres ens públics que hi estiguin vinculats i que proposin l’establiment de subvencions. 
 
-pàgina **3** de 13
 
 <!-- pàgina 4 -->
 
@@ -102,7 +101,6 @@ L’establiment de subvencions per part de l’Ajuntament dins d’aquest perío
 
 Les subvencions que s’enquadren en aquest Pla estratègic seran atorgades o bé en règim de concurrència competitiva, que es correspon amb aquell en el que la concessió de subvencions s’estableix mitjançant una ordre de prelació de les sol·licituds presentades conforme els criteris de valoració fixats a les bases reguladores i en la convocatòria; o bé <u>en règim de concessió directa, en els casos que determina la llei.</u> 
 
-pàgina **4** de 13
 
 <!-- pàgina 5 -->
 
@@ -130,7 +128,6 @@ El marc normatiu general, a nivell local, de les subvencions concedides per l’
 
 - Les Bases d’execució del Pressupost que resultin aprovades per a cada exercici 
 
-pàgina **5** de 13
 
 <!-- pàgina 6 -->
 
@@ -163,7 +160,6 @@ Aquest Pla serà d’aplicació a les subvencions i ajuts que concedeixi l’Aju
 
 - Ajut: aquella disposició de fons públics realitzada sense contraprestació, a favor de persones físiques o jurídiques per raó del seu estat, situació o fet en què es trobin o suportin amb la finalitat de garantir les seves necessitats i drets bàsics, o d’altres 
 
-pàgina **6** de 13
 
 <!-- pàgina 7 -->
 
@@ -195,7 +191,6 @@ L’establiment de subvencions per part de l’Ajuntament de Passanant i Belltal
 
 Respecte el termini necessari per a la consecució, realització o assoliment de cadascuna de les línies de subvencions (incloses les subvencions concurrència), es regularà de forma expressa en la convocatòria o bases reguladores, en la resolució de subvenció directa o en el conveni regulador. 
 
-pàgina **7** de 13
 
 <!-- pàgina 8 -->
 
@@ -226,7 +221,6 @@ Es consideren beneficiaries totes les persones físiques o jurídiques, entitats
 
 Les formes jurídiques admissibles per a obtenir la condició de beneficiari són les que estableix l'article 11 de la Llei general de subvencions, que es concretaran en les respectives bases reguladores. 
 
-pàgina **8** de 13
 
 <!-- pàgina 9 -->
 
@@ -285,7 +279,6 @@ S’entén per objectiu estratègic el propòsit o la finalitat que, per ser pri
 
 Els objectius estratègics de la política de subvencions de l’Ajuntament de Passanant i Belltall són els següents: 
 
-pàgina **9** de 13
 
 <!-- pàgina 10 -->
 
@@ -321,7 +314,6 @@ En el detall del Pla es desenvolupen les diferents línies de subvenció. A cada
 
    - Sector al qual es dirigeix la línia 
 
-pàgina **10** de 13
 
 <!-- pàgina 11 -->
 
@@ -372,7 +364,6 @@ De conformitat amb l'article 12.1.c) del Reglament de la Llei General de Subvenc
 
 A fi de facilitar aquest seguiment així com determinar el grau en què es van assolint els objectius previstos per a cada política pública en cadascuna de les actuacions realitzades que compten amb finançament de l’Ajuntament, s'estableix un sistema que s’estructura en dues 
 
-pàgina **11** de 13
 
 <!-- pàgina 12 -->
 
@@ -409,7 +400,6 @@ Aquest Pla Estratègic de l’Ajuntament de Passanant i Belltall entrarà en vig
 
 Aquest Pla es publicarà en el BOP i en la pàgina web de l’Ajuntament de Passanant i Belltall 
 
-pàgina **12** de 13
 
 <!-- pàgina 13 -->
 
@@ -450,5 +440,4 @@ pàgina **12** de 13
 
 - **Concurrència o possibles incompatibilitats amb altres subvencions: -** 
 
-pàgina **13** de 13
 

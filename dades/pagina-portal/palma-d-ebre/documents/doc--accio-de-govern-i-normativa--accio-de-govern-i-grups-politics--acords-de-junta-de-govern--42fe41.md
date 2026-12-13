@@ -81,8 +81,6 @@ TERCER.- Comunicar-ho a Intervenció i a Tresoreria, a l'efecte de registrar les
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 3 -->
@@ -124,8 +122,6 @@ S'aprova per la unanimitat dels assistents en la present sessió de Junta de Gov
 - Termini de lliurament 1 mes a comptar des de la data de notificació del present acord. El preu del contracte es fixa en 245,00 €, i 51,45 € d'IVA. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 4 -->
@@ -165,8 +161,6 @@ S'aprova per la unanimitat dels assistents en la present sessió de Junta de Gov
 1. Justificada la necessitat de contractar la connexió de les llums de l'entrada del municipi pels motius referits en l'expedient de referència. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 5 -->
@@ -208,8 +202,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Roja
 **Segon.** Autoritzar la despesa per import de 181,50 €, IVA inclòs, amb el desglossament següent: 150,00 €, pressupost net, i 31,50 € en concepte d’Impost sobre el valor (IVA) afegit al 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 6 -->
@@ -245,8 +237,6 @@ S'aprova per la unanimitat dels assistents en la present sessió de Junta de Gov
 ###### **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 7 -->
@@ -284,8 +274,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Roja
 **Quart.** Notificar aquesta resolució a l'adjudicatari i al responsable del contracte, i comunicar a les àrees promotora i d'Intervenció. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 8 -->
@@ -323,8 +311,6 @@ S'aprova per la unanimitat dels assistents en la present sessió de Junta de Gov
 - L'art. 63.4 de la LCSP determina la informació a publicar en el perfil de contractant 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 9 -->
@@ -364,8 +350,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Roja
 ###### **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 10 -->
@@ -401,8 +385,6 @@ S'aprova per la unanimitat dels assistents en la present sessió de Junta de Gov
 **Primer.-** Executar el contracte d'adquisició d'una desbrossadora Husqvarna 553 RS, amb Agro Torta-Reina S.L., atesa la necessitat de que cal adquirir una nova desbrossadora, vist que no s'han vulnerat les regles de contractació fraccionant l'objecte del contracte, de conformitat amb les següents condicions: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 11 -->
@@ -444,11 +426,9 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 S'aprova per la unanimitat dels assistents en la present sessió de Junta de Govern Local. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 12 -->
@@ -492,8 +472,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Roja
 - A la finalització del contracte no es produirà la consolidació de les persones que han realitzat els treballs objecte del contracte com personal de l'Ajuntament. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 13 -->
@@ -525,8 +503,6 @@ S'aprova per la unanimitat dels assistents en la present sessió de Junta de Gov
 1. Justificada la necessitat de contractar les actuacions de festa major: Orquesta Excelsior, escape room "Segrest Nuclear", Banda Biruji, La Oreja de Tik Tok i la sonorització i il·luminació dels 2 grups de versions pels motius de la celebració de la festa major d'abril (Santa Caterina). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 14 -->
@@ -566,8 +542,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Roja
 **Segon.** Autoritzar la despesa per import de 11.555,50 €, IVA inclòs, amb el desglossament següent: 9.550,00 €, pressupost net, i 2.005,50 € en concepte d’Impost sobre el valor (IVA) afegit al tipus del 21%, amb càrrec a l'aplicació pressupostària 338/22608 del pressupost vigent, i, si escau, comprometre el crèdit necessari en el pressupost posterior de conformitat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 15 -->
@@ -605,8 +579,6 @@ S'aprova per la unanimitat dels assistents en la present sessió de Junta de Gov
 - L'art. 131 de la Llei 9/2017, de 8 de novembre, que aprova la Llei de contractes del sector públic (en endavant LCSP) preveu que els contractes menors es poden adjudicar 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 16 -->
@@ -646,8 +618,6 @@ directament a qualsevol empresari amb capacitat d’obrar i que disposi de l’h
 **Cinquè.** Publicar l'extracte de les dades bàsiques del present contracte al Portal de transparència i al perfil del contractant. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 17 -->
@@ -685,8 +655,6 @@ S'aprova per la unanimitat dels assistents en la present sessió de Junta de Gov
 - L'art. 346 de la LCSP requereix la comunicació de les dades bàsiques del contracte al Registre de Contractes del Sector Públic. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 18 -->
@@ -722,8 +690,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Roja
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 19 -->
@@ -761,8 +727,6 @@ S'aprova per la unanimitat dels assistents en la present sessió de Junta de Gov
 - L'execució del contracte es realitzaran amb subjecció al informe de necessitats. Codi CPV: 92312110-5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 20 -->
@@ -798,8 +762,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 Proposta aprovada per unanimitat dels membres assistents en la present Junta de Govern Local. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 21 -->
@@ -841,8 +803,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Roja
 - El contractista és responsable de la qualitat tècnica dels treballs que desenvolupi i de les prestacions i serveis realitzats, així com de les conseqüències que es dedueixin per a 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 22 -->
@@ -878,8 +838,6 @@ En data 10 de març s’ha presentat comunicació d’obres menors del carrer Ra
 En data 8 d'abril, l'arquitecta municipal ha emès informe i ha valorat l'import total de l'obra. Quedant de la següent manera: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 23 -->
@@ -924,8 +882,6 @@ Carrer Racó 5-7.
 a) Les obres de referència hauran d’executar-se d’acord amb el planejament urbanístic vigent al municipi de La Palma d’Ebre, resta de normes urbanístiques aplicables i amb observança estricta de les normes de seguretat establertes per les disposicions vigents. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 24 -->
@@ -964,8 +920,6 @@ Transcorregut el termini de pagament voluntari sense que s’hagi efectuat el pa
 - Recursos: De conformitat amb el que disposen els articles 14 i 77 del RD Legislatiu 2/2004, de 5 de març, que aprova el text refós de la Llei d’Hisendes Locals, contra els actes de gestió liquidadora i recaptatòria pot interposar recurs de reposició previ al contenciós administratiu davant la presidència de BASE_Gestió d’Ingressos, en el termini d’un mes a comptar des de la 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 25 -->
@@ -1006,8 +960,6 @@ En data 8 d'abril, l'arquitecta municipal ha emès informe i ha valorat l'import
 1.- Normativa aplicable. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 26 -->
@@ -1047,8 +999,6 @@ b) Les obres s’executaran amb estricta subjecció al projecte i documentació 
 c) No es permetrà el dipòsit de materials a la via pública i la instal·lació de qualsevol element relacionat amb l’execució de l’obra, sense disposar de l’oportuna llicència municipal. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 27 -->
@@ -1085,8 +1035,6 @@ Transcorregut el termini de pagament voluntari sense que s’hagi efectuat el pa
 - Advertències: El procediment iniciat només se suspendrà en els casos i condicions de l’article 14.2.i. del RD Legislatiu 2/2004, de 5 de març, que aprova el text refós de la Llei d’Hisendes Locals i 77 del Reglament General de Recaptació. Pot sol·licitar l’ajornament del pagament d’ acord amb l’article 44 del Reglament General de Recaptació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 28 -->
@@ -1127,8 +1075,6 @@ Text refós de la Llei d'urbanisme, aprovat pel Decret legislatiu 1/2010, del 3 
 Reglament sobre protecció de la legalitat urbanística, aprovat pel Decret 64/2014, de 13 de maig (RPLU). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 29 -->
@@ -1170,8 +1116,6 @@ e) Finalitzades les obres, el titular estarà obligat a,
 Retirar els materials sobrants, les bastides, tanques i barreres existents. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 30 -->
@@ -1212,8 +1156,6 @@ Transcorregut el termini de pagament voluntari sense que s’hagi efectuat el pa
 Per transferència bancària, fent constar el número d’expedient que figura en aquesta notificació. Caixa Agrària de la Palma d’Ebre (oficines) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 31 -->
@@ -1251,8 +1193,6 @@ La Legislació aplicable ve determinada per:
 — L'article 90 del Reglament General de la Llei 33/2003, de 3 de novembre, del Patrimoni de les Administracions Públiques, aprovat per Reial decret 1373 /2009, de 28 d'agost. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 32 -->
@@ -1286,8 +1226,6 @@ Del proper dia 29 d’abril al 4 de maig de 2025 es celebrarà al municipi la Fe
 La pòlissa de responsabilitat que té vigent l’Ajuntament és la concertada amb: Zurich, núm. de pòlissa 135753226, vigència fins el 26/02/2026. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 33 -->
@@ -1317,15 +1255,11 @@ Sara Alcoverro Rel
 Marina Rojals Del Àlamo 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 34 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 35 -->
@@ -1385,8 +1319,6 @@ Annex 1 del punt 2
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 36 -->
@@ -1414,8 +1346,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Roja
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 37 -->
@@ -1448,8 +1378,6 @@ Escala:<br>1/600<br>Hidrografía Límite zona verde<br>Límite de parcela  Mobil
 Este documento no es una certificación catastral, pero sus datos pueden ser verificados a través del "Acceso a datos catastrales no protegidos de la SEC" 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 Martes , 1 de Abril de 2025
@@ -1457,8 +1385,6 @@ Martes , 1 de Abril de 2025
 <!-- pàgina 38 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 39 -->
@@ -1503,8 +1429,6 @@ Annex 1 del punt 18
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 40 -->
@@ -1545,8 +1469,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Roja
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 41 -->
@@ -1590,8 +1512,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Roja
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 42 -->
@@ -1632,8 +1552,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Roja
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 43 -->
@@ -1666,8 +1584,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Roja
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 44 -->
@@ -1710,11 +1626,9 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Roja
 
 
 ```
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 45 -->
@@ -1762,8 +1676,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 46 -->
@@ -1807,14 +1719,10 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Roja
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 
 <!-- pàgina 47 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 17/04/2025 a les 10:06:45 i Marina Rojals - DNI ** (TCAT) el dia 17/04/2025 a les 10:12:29
 ```
 

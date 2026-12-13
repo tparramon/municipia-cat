@@ -64,8 +64,6 @@ La legislació i normativa aplicable és:
 - El Decret legislatiu 1/1997, de 31 d’octubre, pel qual s’aprova la refosa en un text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública. (DL 1/1997) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-FRANCESC CALPE MARQUET - DNI ** (SIG) el dia 28/03/2023 a les 11:20:18
 ```
 
 <!-- pàgina 3 -->
@@ -102,8 +100,6 @@ L’art. 78 del Decret 214/1990, 30 de juliol, pel qual s'aprova el Reglament de
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-FRANCESC CALPE MARQUET - DNI ** (SIG) el dia 28/03/2023 a les 11:20:18
 ```
 
 <!-- pàgina 4 -->
@@ -129,8 +125,6 @@ Els membres del tribunal es poden abstenir i les persones aspirants poden recusa
 Determinar que els anuncis successius es publicaran a la Seu electrònica de l’ Ajuntament. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-FRANCESC CALPE MARQUET - DNI ** (SIG) el dia 28/03/2023 a les 11:20:18
 ```
 
 <!-- pàgina 5 -->
@@ -144,7 +138,5 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 ## **L'alcalde Francesc Calpe Marquet** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-FRANCESC CALPE MARQUET - DNI ** (SIG) el dia 28/03/2023 a les 11:20:18
 ```
 

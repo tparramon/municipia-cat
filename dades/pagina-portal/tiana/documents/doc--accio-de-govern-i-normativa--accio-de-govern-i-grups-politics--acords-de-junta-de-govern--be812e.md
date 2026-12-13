@@ -40,7 +40,6 @@ JGL100523
 
 <!-- pàgina 2 -->
 
-JGL100523 
 
 **<mark>7.EXPEDIENT 1217/2023. DESPESA CONFECCIÓ D’UN NÚMERO ESPECIAL DE REVISTA PER AL TAST TIANA 8.- EXPEDIENT 1219/2023. ADQUISICIÓ DEL DUMPER DE LA BRIGADA D’OBRES, PER FINALITZACIÓ DEL RÈNTING. 9.- EXPEDIENT 883/2023. ALTA GUAL.</mark>** 
 
@@ -74,7 +73,6 @@ JGL100523
 
 <!-- pàgina 3 -->
 
-JGL100523 
 
 # **<mark>MUNICIPAL D’ESTIU .</mark>** 
 
@@ -105,7 +103,6 @@ JGL100523
 
 <!-- pàgina 4 -->
 
-JGL100523 
 
 # **<mark>3.- EXPEDIENT 1239/2023. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS</mark>** 
 
@@ -135,7 +132,6 @@ JGL100523
 
 <!-- pàgina 5 -->
 
-JGL100523 
 
 # **<mark>Fonaments de dret</mark>** 
 
@@ -163,7 +159,6 @@ JGL100523
 
 <!-- pàgina 6 -->
 
-JGL100523 
 
 # **<mark>6.- EXPEDIENT 878/2023. DEVOLUCIÓ DE FIANÇA.</mark>** 
 
@@ -195,7 +190,6 @@ JGL100523
 
 <!-- pàgina 7 -->
 
-JGL100523 
 
 <mark>d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -223,7 +217,6 @@ JGL100523
 
 <!-- pàgina 8 -->
 
-JGL100523 
 
 <mark>Vista la proposta presentada per Grau Maquinària i Servei Integral S.A. obrant a l’expedient 1451/2018.</mark> 
 
@@ -251,7 +244,6 @@ JGL100523
 
 <!-- pàgina 9 -->
 
-JGL100523 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures: AD-2023-2918</mark> 
 
@@ -283,7 +275,6 @@ JGL100523
 
 <!-- pàgina 10 -->
 
-JGL100523 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -311,7 +302,6 @@ JGL100523
 
 <!-- pàgina 11 -->
 
-JGL100523 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -341,7 +331,6 @@ JGL100523
 
 <!-- pàgina 12 -->
 
-JGL100523 
 
 # **<mark>ACORDA:</mark>** 
 
@@ -373,7 +362,6 @@ JGL100523
 
 <!-- pàgina 13 -->
 
-JGL100523 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -399,7 +387,6 @@ JGL100523
 
 <!-- pàgina 14 -->
 
-JGL100523 
 
 **<mark>13.- EXPEDIENT 896/2023. LLOGUER TARIMES PER A ESTANDS DEL TAST TIANA.</mark>** 
 
@@ -431,7 +418,6 @@ JGL100523
 
 <!-- pàgina 15 -->
 
-JGL100523 
 
 <mark>un import 4.145,70 IVA inclòs, de conformitat amb l’oferta presentada per registre en data 24 d’abril amb registre 2023-E-RC-1825.</mark> 
 
@@ -461,7 +447,6 @@ JGL100523
 
 <!-- pàgina 16 -->
 
-JGL100523 
 
 
 |Venda TIQUETS degustació (3 tastos + 1 postre)|14 €|
@@ -497,7 +482,6 @@ JGL100523
 
 <!-- pàgina 17 -->
 
-JGL100523 
 
 # **<mark>Fonaments de dret</mark>** 
 
@@ -525,7 +509,6 @@ JGL100523
 
 <!-- pàgina 18 -->
 
-JGL100523 
 
 # **<mark>16.- EXPEDIENT 3475/2022. LLICÈNCIA URBANÍSTICA.</mark>** 
 
@@ -575,7 +558,6 @@ _<mark>Caldrà dipositar una fiança per import de (121,06m2 x 125€m2 =</mark>
 
 <!-- pàgina 19 -->
 
-JGL100523 
 
 _<mark>15.132,50€ per tal de garantir la correcte execució de la vorera a cedir.</mark>_ 
 
@@ -613,7 +595,6 @@ _<mark>Fiança residus                      ,00€ Ocupació via pública       
 
 <!-- pàgina 20 -->
 
-JGL100523 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant les liquidacions adjuntes.</mark> 
 
@@ -651,7 +632,6 @@ JGL100523
 
 <!-- pàgina 21 -->
 
-JGL100523 
 
 <mark>ajuts rebuts.</mark> 
 
@@ -683,7 +663,6 @@ JGL100523
 
 <!-- pàgina 22 -->
 
-JGL100523 
 
 # **<mark>ACORDA:</mark>** 
 
@@ -717,7 +696,6 @@ JGL100523
 
 <!-- pàgina 23 -->
 
-JGL100523 
 
 <mark>l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -745,7 +723,6 @@ JGL100523
 
 <!-- pàgina 24 -->
 
-JGL100523 
 
 # **<mark>Antecedents de fet</mark>** 
 
@@ -775,7 +752,6 @@ JGL100523
 
 <!-- pàgina 25 -->
 
-JGL100523 
 
 <mark>Segon. Autoritzar i disposar una despesa per import de 3.920,00€ euros (Preu: 3.240,00 euros + 21% d’IVA: 680,00 euros), a favor de DOYMO S.A, amb CIF A61722740, amb càrrec a l’aplicació pressupostària de despesa 9200-22706 HONORARIS JURÍDICS/TÈCNICS I ALTRES PROFESSIONALS, de l’exercici vigent.</mark> 
 
@@ -805,7 +781,6 @@ JGL100523
 
 <!-- pàgina 26 -->
 
-JGL100523 
 
 <mark>Una vegada justificat el conveni de l’exercici 2022 per l’entitat Apropa’t, i a fi de procedir a la signatura del conveni de l’any en curs, la Junta de Govern Local</mark> 
 
@@ -835,7 +810,6 @@ JGL100523
 
 <!-- pàgina 27 -->
 
-JGL100523 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -861,7 +835,6 @@ JGL100523
 
 <!-- pàgina 28 -->
 
-JGL100523 
 
 # **<mark>Antecedents de fet</mark>** 
 
@@ -891,7 +864,6 @@ JGL100523
 
 <!-- pàgina 29 -->
 
-JGL100523 
 
 <mark>XXX9943XX, amb càrrec a l’aplicació pressupostària de despesa FESTIVALS ARTÍSTICS - 3380 22609  de l’exercici vigent.</mark> 
 
@@ -925,7 +897,6 @@ JGL100523
 
 <!-- pàgina 30 -->
 
-JGL100523 
 
 <mark>formalitzat el contracte en data 25 de gener de 2021 (lots 2 i 3) i 12 d’abril de 2021 (lot 1).</mark> 
 
@@ -949,7 +920,6 @@ JGL100523
 
 <!-- pàgina 31 -->
 
-JGL100523 
 
 # <mark>esmentat:</mark> 
 
@@ -968,7 +938,6 @@ JGL100523
 
 <!-- pàgina 32 -->
 
-JGL100523 
 
 <mark>―Exp. 1431-00092020 (lots 2 i 3) i/o exp. 1431-00022021 (lot 1)―, a la mercantil Seidor Solutions, SL amb CIF B61172219 d'acord amb el que es detalla tot seguit:</mark> 
 
@@ -988,7 +957,6 @@ JGL100523
 
 <!-- pàgina 33 -->
 
-JGL100523 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -1009,7 +977,6 @@ JGL100523
 
 <!-- pàgina 34 -->
 
-JGL100523 
 
 <mark>d’alcaldia 155/2022, de 25 d’abril, , la Junta de Govern Local</mark> 
 
@@ -1038,7 +1005,6 @@ JGL100523
 
 <!-- pàgina 35 -->
 
-JGL100523 
 
 <mark>- 389,52 euros com a dipòsit previs (194,76€ per cada arbre talat de diàmetre superior als 30cm de diàmetre, a fi de garantir el plantat d’un nou arbre).</mark> 
 
@@ -1067,7 +1033,6 @@ JGL100523
 
 <!-- pàgina 36 -->
 
-JGL100523 
 
 <mark>serà retornat un cop els serveis tècnics hagin informat favorablement la reposició.</mark> 
 
@@ -1101,7 +1066,6 @@ JGL100523
 
 <!-- pàgina 37 -->
 
-JGL100523 
 
 
 <mark>I no havent més assumptes a tractar, s’aixeca la sessió essent tres quarts de deu del matí, i  s’estén la present acta que jo, la Secretària , certifico.</mark> 

@@ -54,8 +54,6 @@ L’alcalde
 **Correu: aj.palma@altanet.org C/ Major, 11 – 43370 La Palma d’Ebre Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Gil Martí Jové el dia 23/11/2018 a les 09:12:56 i CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 09:41:33
 ```
 
 <!-- pàgina 3 -->
@@ -83,8 +81,6 @@ CPISR-1 C Gil Martí Jové el dia 23/11/2018 a les 09:12:56 i CPISR-1 C LUIS MAR
 **Correu: aj.palma@altanet.org C/ Major, 11 – 43370 La Palma d’Ebre Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Gil Martí Jové el dia 23/11/2018 a les 09:12:56 i CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 09:41:33
 ```
 
 <!-- pàgina 4 -->
@@ -100,7 +96,5 @@ El secretari interventor
 **Correu: aj.palma@altanet.org C/ Major, 11 – 43370 La Palma d’Ebre Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Gil Martí Jové el dia 23/11/2018 a les 09:12:56 i CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 09:41:33
 ```
 

@@ -71,7 +71,6 @@ I per tot l’exposat i amb aquesta finalitat han convingut en formalitzar el pr
 
 <!-- pàgina 3 -->
 
-Ajuntament de **Sant Ferriol** 
 
 
 En cas que l’Ajuntament no compleixi amb aquestes finalitats i/o condicions d’ús sobre els béns cedits, aquests revertiran automàticament de ple dret al patrimoni de Dipsalut, el qual tindrà dret a rebre, si escau, el valor dels danys i perjudicis causats i el del detriment experimentat pels béns. 
@@ -104,7 +103,6 @@ b.4. <mark>Substituir i/o reparar, tot assumint els costos, dels elements fungib
 
 <!-- pàgina 4 -->
 
-Ajuntament de **Sant Ferriol** 
 
 <mark>d) Reposar, en la mesura que sigui possible, amb la cessió de nous desfibril·ladors, aquells aparells que hagin estat sostrets o quedat inutilitzats com a conseqüència d’actes vandàlics, mitjançant la formalització d’una a</mark> ddenda a aquest conveni. <mark>Les despeses que origini aquesta mena de reparacions aniran a càrrec de l’Ajuntament.</mark> 
 
@@ -168,7 +166,6 @@ j. Assumir les despeses derivades de la resolució de les incidències tècnique
 
 <!-- pàgina 6 -->
 
-Ajuntament de **Sant Ferriol** 
 
 ## **<mark>Setena. Durada</mark>** 
 
@@ -190,7 +187,6 @@ Les parts es comprometen a guardar estricte secret de tota aquella informació a
 
 <!-- pàgina 7 -->
 
-Ajuntament de **Sant Ferriol** 
 
 ## **Novena. Comissió de seguiment** 
 
@@ -226,7 +222,6 @@ g) Per la impossibilitat legal o material, sobrevinguda de donar compliment a l�
 
 <!-- pàgina 8 -->
 
-Ajuntament de **Sant Ferriol** 
 
 ## 2. Reversió  dels béns 
 

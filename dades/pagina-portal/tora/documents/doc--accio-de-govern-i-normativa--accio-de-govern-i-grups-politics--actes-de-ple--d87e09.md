@@ -75,7 +75,6 @@ El tema de personar-nos es perquè el bufet d’advocats ens demana per escrit l
 
 2 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -109,7 +108,6 @@ Atès l’anterior, es proposa al Ple de l’Ajuntament l’adopció dels següe
 
 3 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -117,7 +115,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 3 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -153,7 +150,6 @@ La Sra. Isabel TORRES CRESPO, diu que actualment la gent està molt sensibilitza
 
 4 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -207,7 +203,6 @@ Del balanç resulta un total d’actiu de 5.597.701,74 € i un total de passiu 
 
 5 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -249,7 +244,6 @@ La memòria completa, amplia i comenta la informació continguda en el balanç, 
 
 6 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -257,7 +251,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 7 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -289,7 +282,6 @@ _Els apartats a i b només s’emeten a efectes informatius per l’esmentat ant
 
 8 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -317,7 +309,6 @@ _Es fan constar els acords i les resolucions adoptades contràries a les objecci
 
 9 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -348,7 +339,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 9 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -381,7 +371,6 @@ L’article 58 del DL 2/2003, de 28 d’abril pel qual s’aprova el Text refós
 
 10 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -425,7 +414,6 @@ Atès tot l’exposat, es proposa al Ple l’adopció dels següents **ACORDS:**
 
 11 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -455,7 +443,6 @@ El 21 de juny de 2021 es formalitza acta de preus contradictoris de les obres de
 
 12 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -465,7 +452,6 @@ En l’acta esmentada s’adjunta un annex amb la justificació de preus contrad
 
 13 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -487,7 +473,6 @@ El Sr. Alcalde diu que l’acta de preus contradictoris s’ha d’aprovar abans
 
 13 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 17 -->
 
@@ -519,7 +504,6 @@ Vist  que l’empresa adjudicatària presenta la factura núm. 4430 de data 16/0
 
 14 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 18 -->
 
@@ -529,7 +513,6 @@ Articles 198, 240 de la Llei 9/2017, de 8 de novembre, de contractes del sector 
 
 15 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 19 -->
 
@@ -565,5 +548,4 @@ Essent les 22:10 h  es donen per finalitzades les intervencions dels regidors.
 
 16 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

@@ -74,7 +74,6 @@ Oberta la sessió i declarada pública per la presidència a les 10 de la nit, u
 
 # **Ajuntament de les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -142,7 +141,6 @@ _2. La quantia de la taxa es determinarà aplicant les següents tarifes:_
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -181,7 +179,6 @@ Quan les reserves s’efectuïn per a dur a terme celebracions particulars, la p
 
 # **Ajuntament de les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -230,7 +227,6 @@ _La quantia de la taxa serà la resultant d’aplicar les següents tarifes:_
 
 # **Ajuntament de les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -318,7 +314,6 @@ Considerant l’expedient de formulació del pressupost, amb la documentació co
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -355,7 +350,6 @@ La Garrotxa
 
 # **Ajuntament de les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -393,7 +387,6 @@ Atès allò que estableix l’article 46 del Reial Decret 2001/1993, de 28 de ju
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -513,7 +506,6 @@ A banda dels control ex post de les activitats comunicades en el Pla s’intenta
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 

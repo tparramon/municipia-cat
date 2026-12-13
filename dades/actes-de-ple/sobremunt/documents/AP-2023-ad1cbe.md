@@ -63,11 +63,8 @@ En data 22 de novembre de 2021 la Comissió de Presidència de l’ACM aprova de
 
 ## **FONAMENTS JURÍDICS.-** 
 
-CODI DE L’EXPEDIENT: 127  NOM DE L’EXPEDIENT: 2023_127_PLE EXTRAORINARI ELECCIO MESES ELECCIONS AUTONOMIQUES 2023 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> 
 
-Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -91,11 +88,8 @@ El ple adopta per unanimitat els següents,
 
 **1.-** El CCDL, per encàrrec de l’ACM, promou periòdicament, la licitació de contractes amb destinació a les entitats locals de Catalunya mitjançant la utilització de les tècniques de racionalització de la contractació administrativa previstes a la vigent legislació en matèria de contractes del sector públic, principalment el denominat Acord 
 
-CODI DE L’EXPEDIENT: 127  NOM DE L’EXPEDIENT: 2023_127_PLE EXTRAORINARI ELECCIO MESES ELECCIONS AUTONOMIQUES 2023 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> 
 
-Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -119,11 +113,8 @@ En data 1 d’octubre de 2020, la Comissió executiva del CCDL aprova definitiva
 
 En data 22 de novembre de 2021 la Comissió de Presidència de l’ACM aprova definitivament la primera pròrroga de l’Acord marc del servei d’assessorament i mediació d’assegurances, per un període addicional de 12 mesos, a comptar des del 27 de març de 2022. 
 
-CODI DE L’EXPEDIENT: 127  NOM DE L’EXPEDIENT: 2023_127_PLE EXTRAORINARI ELECCIO MESES ELECCIONS AUTONOMIQUES 2023 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> 
 
-Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -153,11 +144,8 @@ El ple adopta per unanimitat els següents,
 
 (X) Lot 2. Responsabilitat civil i patrimonial, a favor de la mercantil Zurich Insurance PLC, Sucursal en España, per un import de 1.273,80€ euros, amb vigència des del 24/11/2023 al 24/11/2024, i amb possibilitat de prorrogar per períodes de dotze mesos addicionals, sempre i quan estigui vigent l’Acord marc de referència. 
 
-CODI DE L’EXPEDIENT: 127  NOM DE L’EXPEDIENT: 2023_127_PLE EXTRAORINARI ELECCIO MESES ELECCIONS AUTONOMIQUES 2023 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> 
 
-Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -177,11 +165,8 @@ En data 25 de novembre de 2019 i prèvia tramitació del corresponent expedient 
 
 En data 23 de desembre de 2019 es formalitzen els contractes dels lots 1,2,3 i 4 per un període inicial de vint-i-quatre mesos, a partir de l’1 de gener de 2020. Aquest període podrà  ésser prorrogat per dos períodes  de dotze mesos addicionals, com a 
 
-CODI DE L’EXPEDIENT: 127  NOM DE L’EXPEDIENT: 2023_127_PLE EXTRAORINARI ELECCIO MESES ELECCIONS AUTONOMIQUES 2023 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> 
 
-Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -207,7 +192,6 @@ En data 22 de novembre de 2021 la Comissió de Presidència de l’ACM aprova de
 
 Articles 227 i ss. de la nova LCSP, en relació a la DA 5a de la LBRL respecte a la creació i règim de centrals de contractació i l’adhesió a aquestes i articles concordants del TRLCSP en relació a les adhesions formalitzades abans de l’entrada en vigor de la nova LCSP. 
 
-CODI DE L’EXPEDIENT: 127  NOM DE L’EXPEDIENT: 2023_127_PLE EXTRAORINARI ELECCIO MESES ELECCIONS AUTONOMIQUES 2023 
 
 <u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
@@ -239,11 +223,8 @@ El ple adopta per unanimitat els següents,
 
 ## **4. Projecte millora camins** 
 
-CODI DE L’EXPEDIENT: 127  NOM DE L’EXPEDIENT: 2023_127_PLE EXTRAORINARI ELECCIO MESES ELECCIONS AUTONOMIQUES 2023 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> 
 
-Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 9 -->
 
@@ -277,7 +258,6 @@ En compliment d’allò que disposa l’article 118.3 de la LCSP:
 
 a) L’empresari proposat és Graves i Excavacions J. Pla SL  amb NIF B63083273  i compta amb la capacitat d’obrar i amb l’habilitació professional necessària. 
 
-CODI DE L’EXPEDIENT: 127  NOM DE L’EXPEDIENT: 2023_127_PLE EXTRAORINARI ELECCIO MESES ELECCIONS AUTONOMIQUES 2023 
 
 <u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
@@ -313,11 +293,8 @@ El ple adopta per unanimitat els següents,
 
 ## **<u>DESPESES</u>** 
 
-CODI DE L’EXPEDIENT: 127  NOM DE L’EXPEDIENT: 2023_127_PLE EXTRAORINARI ELECCIO MESES ELECCIONS AUTONOMIQUES 2023 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> 
 
-Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 11 -->
 
@@ -358,9 +335,7 @@ Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 **CONSIGNACI CONSIGNACI PARTIDA** **<u>CONCEPTE Ó ANTERIOR</u> ALTA** **<u>Ó FINAL</u>** 870,00 ROMANENT DESPESES GENERALS 35.936,98 35.936,98 CODI DE L’EXPEDIENT: 127  NOM DE L’EXPEDIENT: 2023_127_PLE EXTRAORINARI ELECCIO MESES ELECCIONS AUTONOMIQUES 2023 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> 
 
-Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 12 -->
 
@@ -387,6 +362,5 @@ Havent-se tractat tots el punts previstos en l'ordre del dia i no havent-hi més
 
 **Signat electrònicament per qui s’indica.** 
 
-CODI DE L’EXPEDIENT: 127  NOM DE L’EXPEDIENT: 2023_127_PLE EXTRAORINARI ELECCIO MESES ELECCIONS AUTONOMIQUES 2023 
 
 <u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat

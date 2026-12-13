@@ -139,9 +139,7 @@ Els tres membres presents al ple, que integren la totalitat de la corporació, e
 
 El ple de l'Ajuntament de Sant Agustí de Lluçanès, en sessió ordinària de 2 de febrer de 2023, va aprovar definitivament el projecte executiu d’urbanització del carrer del Darrere i camí, redactat per l’arquitecte tècnic Josep Vilaseca Tenas per encàrrec de l’Institut Català del Sòl (INCASOL), clau N/2648-02 i la relació de béns i drets afectats d’expropiació forçosa situats en el terme municipal de Sant Agustí de Lluçanès, iniciar 
 
-CODI DE L’EXPEDIENT: 116  NOM DE L’EXPEDIENT: 2024_116_PLE 03-2024 ORDINARI 14-05-2024 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e st.agusti@santagustidellucanes.cat CIF:P0819400C
 
 <!-- pàgina 3 -->
 
@@ -190,17 +188,13 @@ Primer.- Aprovar l’esmena a l’aprovació definitiva del projecte d’urbanit
 
 Segon.- Publicar-ho al Butlletí Oficial de la Província, al Diari Oficial de la Generalitat de Catalunya, al tauler d'anuncis i al web de l'Ajuntament. 
 
-CODI DE L’EXPEDIENT: 116  NOM DE L’EXPEDIENT: 2024_116_PLE 03-2024 ORDINARI 14-05-2024 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e st.agusti@santagustidellucanes.cat CIF:P0819400C
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2024/3_03-2024 ORDINARI 14-05-2024 _01062024** (versión 2) 
 
-Núm.: **2024/3** 
 
 ALTRES DADES 
 
@@ -245,17 +239,13 @@ Cinquè.- Aprovar la despesa de dos mil sis-cents trenta-nou euros amb noranta-c
 
 Sotmesa a votació, la proposta és aprovada per unanimitat de la totalitat del nombre legal de membres de la corporació, els qual formen la majoria absoluta. 
 
-CODI DE L’EXPEDIENT: 116  NOM DE L’EXPEDIENT: 2024_116_PLE 03-2024 ORDINARI 14-05-2024 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e st.agusti@santagustidellucanes.cat CIF:P0819400C
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/3** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/3_03-2024 ORDINARI 14-05-2024 _01062024** (versión 2) 
 
@@ -294,17 +284,13 @@ Atès el caràcter voluntari i base negocial que tenen els convenis interadminis
 
 Atès que la minuta de conveni a subscriure amb l’Institut Català del Sòl reuneix les formalitats previstes per aquests documents i relacionades a l'article 308 del ROAS. 
 
-CODI DE L’EXPEDIENT: 116  NOM DE L’EXPEDIENT: 2024_116_PLE 03-2024 ORDINARI 14-05-2024 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e st.agusti@santagustidellucanes.cat CIF:P0819400C
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/3** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/3_03-2024 ORDINARI 14-05-2024 _01062024** (versión 2) 
 
@@ -347,17 +333,13 @@ I, d’una altra part, la senyora Laia Serrat Danés, alcaldessa de l’Ajuntame
 
 El senyor Francesc Sutrias i Grau, intervé en nom i representació de l’Administració de la Generalitat de Catalunya, mitjançant la Secretaria de Territori, Urbanisme i Agenda Urbana del Departament de Territori, nomenat secretari per Decret 285/2022, de 25 d'octubre, publicat al DOGC núm. 8781, de 27 d’octubre de 2022, i actuant en virtut de la delegació de competències de la consellera de Territori, mitjançant la Resolució TER/285/2023, de 2 de febrer, publicada al DOGC núm. 8849, de 7 de febrer de 2023. 
 
-CODI DE L’EXPEDIENT: 116  NOM DE L’EXPEDIENT: 2024_116_PLE 03-2024 ORDINARI 14-05-2024 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e st.agusti@santagustidellucanes.cat CIF:P0819400C
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/3** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/3_03-2024 ORDINARI 14-05-2024 _01062024** (versión 2) 
 
@@ -396,9 +378,7 @@ Les parts es reconeixen mútuament la capacitat legal necessària per a la forma
 
 **V.** - El Conveni establia que l’INCASÒL licitaria i adjudicaria les obres i que el seu pressupost total seria de 520.000,00 € IVA inclòs. Aquest import es repartia entre l’INCASÒL, que aportava 
 
-CODI DE L’EXPEDIENT: 116  NOM DE L’EXPEDIENT: 2024_116_PLE 03-2024 ORDINARI 14-05-2024 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e st.agusti@santagustidellucanes.cat CIF:P0819400C
 
 <!-- pàgina 8 -->
 
@@ -443,17 +423,13 @@ D’acord amb el que s’estableix a la Clàusula tercera del Conveni formalitza
 
 **XI.-** En data 8 de juny de 2021, el secretari de l’Ajuntament de Sant Agustí de Lluçanès va emetre i signar un document on certificava les fases de les obres d’urbanització dels carrers del 
 
-CODI DE L’EXPEDIENT: 116  NOM DE L’EXPEDIENT: 2024_116_PLE 03-2024 ORDINARI 14-05-2024 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e st.agusti@santagustidellucanes.cat CIF:P0819400C
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2024/3_03-2024 ORDINARI 14-05-2024 _01062024** (versión 2) 
 
-Núm.: **2024/3** 
 
 ESTAT 
 
@@ -490,17 +466,13 @@ La Clàusula segona, que modifica parcialment l’annex del Conveni de 10 de des
 
 **XIII.-** Mitjançant ofici del cap del Servei d’Arquitectura de la Direcció General d’Ordenació del Territori i Urbanisme (actual Direcció General d’Ordenació del Territori, Urbanisme i Arquitectura) del Departament de Polítiques Digitals i Territori (actual Departament de Territori), de data 15 de març de 2022, es va comunicar a l’INCASÒL que, en relació amb les obres de pavimentació dels carrers del nucli antic de Sant Agustí de Lluçanès, previstes en el Conveni marc de 10 de desembre de 2020, l’Ajuntament ja havia executat, entre el 2014 i el 2017, obres vinculades a l’esmentat expedient per valor de 594.116,47 €, entre fons propis i altres ajuts. I solament restava per executar, a fi de poder completar el conjunt de la pavimentació del nucli antic, la zona anomenada carrer del Darrere (constituint-se com a Fase 4). I conclou que, ateses les inversions fetes prèviament pel propi Ajuntament, i tenint en compte que aquesta ultima fase es pot executar exclusivament amb l’aportació de la Generalitat de 75.000 €, segons el Conveni marc, 
 
-CODI DE L’EXPEDIENT: 116  NOM DE L’EXPEDIENT: 2024_116_PLE 03-2024 ORDINARI 14-05-2024 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e st.agusti@santagustidellucanes.cat CIF:P0819400C
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/3** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/3_03-2024 ORDINARI 14-05-2024 _01062024** (versión 2) 
 
@@ -545,17 +517,13 @@ D’acord amb el que s’ha exposat, les parts subscriuen aquest Conveni, amb su
 
 L’Ajuntament de Sant Agustí de Lluçanès manifesta que té la disponibilitat de l’espai sobre el qual es durà a terme l’actuació, cedint a l’INCASÒL el seu ús temporal per tal d’efectuar les obres previstes. 
 
-CODI DE L’EXPEDIENT: 116  NOM DE L’EXPEDIENT: 2024_116_PLE 03-2024 ORDINARI 14-05-2024 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e st.agusti@santagustidellucanes.cat CIF:P0819400C
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2024/3_03-2024 ORDINARI 14-05-2024 _01062024** (versión 2) 
 
-Núm.: **2024/3** 
 
 ESTAT 
 
@@ -604,17 +572,13 @@ L’INCASÒL comunicarà qualsevol circumstància que faci incrementar tant el c
 
 **CINQUENA.- LICITACIÓ DE LES OBRES** 
 
-CODI DE L’EXPEDIENT: 116  NOM DE L’EXPEDIENT: 2024_116_PLE 03-2024 ORDINARI 14-05-2024 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e st.agusti@santagustidellucanes.cat CIF:P0819400C
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/3** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/3_03-2024 ORDINARI 14-05-2024 _01062024** (versión 2) 
 
@@ -683,17 +647,13 @@ A. El Departament de Territori, a través de la Direcció General d’Ordenació
 
  A notificar al Departament de Territori i a l’Ajuntament de Sant Agustí de Lluçanès les dades de l’adjudicació i la data de replanteig de l’obra. 
 
-CODI DE L’EXPEDIENT: 116  NOM DE L’EXPEDIENT: 2024_116_PLE 03-2024 ORDINARI 14-05-2024 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e st.agusti@santagustidellucanes.cat CIF:P0819400C
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/3** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/3_03-2024 ORDINARI 14-05-2024 _01062024** (versión 2) 
 
@@ -758,17 +718,13 @@ Aquest Conveni tindrà vigència a comptar des de la data de la darrera signatur
 
 Les parts podran prorrogar aquest termini per quatre anys més, mitjançant la signatura de l’addenda corresponent, de conformitat amb l’article 49.h) de la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic. 
 
-CODI DE L’EXPEDIENT: 116  NOM DE L’EXPEDIENT: 2024_116_PLE 03-2024 ORDINARI 14-05-2024 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e st.agusti@santagustidellucanes.cat CIF:P0819400C
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/3** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/3_03-2024 ORDINARI 14-05-2024 _01062024** (versión 2) 
 
@@ -829,17 +785,13 @@ Per delegació (Resolució TER/285/2023, de 2 de febrer).
 
 ## **Secretari de Territori, Urbanisme i Agenda Urbana** 
 
-CODI DE L’EXPEDIENT: 116  NOM DE L’EXPEDIENT: 2024_116_PLE 03-2024 ORDINARI 14-05-2024 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e st.agusti@santagustidellucanes.cat CIF:P0819400C
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/3** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/3_03-2024 ORDINARI 14-05-2024 _01062024** (versión 2) 
 
@@ -888,17 +840,13 @@ No n’hi ha.
 
 No se’n formulen. 
 
-CODI DE L’EXPEDIENT: 116  NOM DE L’EXPEDIENT: 2024_116_PLE 03-2024 ORDINARI 14-05-2024 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e st.agusti@santagustidellucanes.cat CIF:P0819400C
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2024/3_03-2024 ORDINARI 14-05-2024 _01062024** (versión 2) 
 
-Núm.: **2024/3** 
 
 ESTAT 
 
@@ -923,6 +871,4 @@ L’alcaldessa El secretari
 
 **Signat electrònicament per qui s’indica.** 
 
-CODI DE L’EXPEDIENT: 116  NOM DE L’EXPEDIENT: 2024_116_PLE 03-2024 ORDINARI 14-05-2024 
 
-C. Alou, 6  08586 Sant Agustí de Lluçanès (Barcelona)  Tel/Fax 938527001  a/e st.agusti@santagustidellucanes.cat CIF:P0819400C

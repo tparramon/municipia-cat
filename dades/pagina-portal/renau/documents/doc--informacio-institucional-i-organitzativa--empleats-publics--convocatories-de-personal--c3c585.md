@@ -74,8 +74,6 @@ instàncies, el/la president/a de la corporació ha de dictar resolució en el t
 Les persones aspirants excloses i les omeses per no figurar en la llista provisional de persones admeses i excloses tenen un termini de 2 dies 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-MANEL CASTELLANOS ALVAREZ - DNI ** (TCAT) el dia 02/12/2025 a les 12:29:09
 ```
 
 <!-- pàgina 3 -->
@@ -115,8 +113,6 @@ Aquelles persones que superin l’exercici de coneixements seran convocades a co
 ## 12:15 hores 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-MANEL CASTELLANOS ALVAREZ - DNI ** (TCAT) el dia 02/12/2025 a les 12:29:09
 ```
 
 <!-- pàgina 4 -->
@@ -140,8 +136,6 @@ Contra la resolució de persones admeses i excloses que és un acte de tràmit n
 ## **L'Alcalde,** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-MANEL CASTELLANOS ALVAREZ - DNI ** (TCAT) el dia 02/12/2025 a les 12:29:09
 ```
 
 <!-- pàgina 5 -->
@@ -149,7 +143,5 @@ MANEL CASTELLANOS ALVAREZ - DNI ** (TCAT) el dia 02/12/2025 a les 12:29:09
 ## **Manel Castellanos Álvarez** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-MANEL CASTELLANOS ALVAREZ - DNI ** (TCAT) el dia 02/12/2025 a les 12:29:09
 ```
 

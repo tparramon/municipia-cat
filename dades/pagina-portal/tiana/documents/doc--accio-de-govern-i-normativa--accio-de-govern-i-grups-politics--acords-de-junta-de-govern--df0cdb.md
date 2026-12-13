@@ -78,13 +78,11 @@ Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del
 
 <!-- pàgina 3 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 2748/2026. SERVEI DE TELEASSISTÈNCIA 3R TRIMESTRE 2026** 
 
 Aprovar, a petició de la Regidoria de Drets Socials, la liquidació corresponent a la prestació del servei de TELEASSISTÈNCIA del  2n TRIMESTRE 2026 , concepte d'ingrés 31102 "Taxa prestació de serveis d’ajut a la llar", per un import de MIL NOUCENTS SEIXANTA-SET EUROS AMB QUINZE CÈNTIMS, (1.967,15 euros)  d'acord amb l’informe tècnic que consta a l’expedient. (RD-26-2551). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 2385/2026. MODIFICACIÓ DE LES DADES REGISTRALS DEL SERVEI BÀSIC D'ATENCIÓ SOCIAL** 
 
@@ -116,7 +114,6 @@ Tercer. Comunicar aquest acord al Departament de Drets Socials i Inclusió de la
 
 Quart. Facultar l'Alcaldia per a la signatura de la documentació i la realització de tots els tràmits necessaris per a l'execució d'aquest acord. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 3759/2026. AJUTS D'ESCOLARITZACIÓ DE PRIMÀRIA I SECUNDÀRIA 2026-2027** 
 
@@ -132,7 +129,6 @@ Tercer. Establir el termini de presentació de sol·licituds del 25 de setembre 
 
 Quart. Publicar la convocatòria al tauler d’edictes electrònic municipal i al Butlletí Oficial de la Província de Barcelona (BOPB). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 3162/2026. AJUTS D’ESCOLARITZACIÓ I MENJADOR DE L’ESCOLA BRESSOL MUNICIPAL PER AL CURS 2026-2027** 
 
@@ -144,7 +140,6 @@ Primer. Aprovar el pagament de l’ajut de servei de menjador de l’escola Salv
 
 Segon. Aprovar la disposició, el reconeixement de l’obligació i el pagament dels ajuts amb càrrec a l’aplicació pressupostària 3200-48000 “Beques Àrea d’Educació”, de l’exercici vigent (A -25-9-42). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 2272/2026. AJUTS ECONÒMICS ADREÇATS A FAMÍLIES AMB INFANTS EMPADRONATS AL MUNICIPI DE TIANA** 
 
@@ -158,7 +153,6 @@ Segon. Autoritzar i comprometre la despesa total pel curs 26-27 de 24.957,07€ 
 
 Tercer. Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.EXPEDIENT 1854/2026. CONVENI DE COL·LABORACIÓ ENTRE L’AJUNTAMENT I LA CREU ROJA ESPANYOLA A MONTGAT-TIANA** 
 
@@ -168,7 +162,6 @@ Segon. Autoritzar i disposar reconèixer la despesa per import de 19.600 euros, 
 
 Tercer. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 3860/2026. CONVENI AMB EL FESTIVAL REVELA'T PER LA CESSIÓ TEMPORAL DE L'EXPOSICIÓ DE MANEL ARMENGOL** 
 
@@ -176,7 +169,6 @@ Primer. Aprovar el conveni de col·laboració entre l’Ajuntament i l’Associa
 
 Segon. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **11.- EXPEDIENT 3744/2026. DESPESA. SUBMINISTRAMENT DE PROTECTORS DE 4 CARES PER ALS DEU PILARS QUE CONFIGUREN L'ESTRUCTURA DE LA PÈRGOLA DE LA PISTA DE L'ESCOLA TIZIANA** 
 
@@ -192,7 +184,6 @@ Tercer. Designar Lorena Soriano Sanchis, Arquitecta Municipal, responsable del c
 
 Quart. Comunicar a l'adjudicatari que ha d'incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-8229. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 3324/2026. DESPESA. SERVEI DE DINAMITZACIÓ DEL CONSELL D’INFANTS I ADOLESCENTS** 
 
@@ -204,7 +195,6 @@ Tercer. Designar Carme Lloret, tècnica d’educació, responsable del contracte
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte durant l’any 2026: AD 2026_8231 i per l’any 2027: AD 2026_9_57. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **13.- EXPEDIENT 3712/2026. DESPESA. RELACIÓ DE FACTURES** 
 
@@ -214,7 +204,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2026-85 comprensiva de 17 fulls per un import de  408.672,16 euros en els termes que consten a l’informe d’intervenció (Exp. 3712/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 3416/2026. LLICÈNCIA D'OBRES AL C. LA PAU, XX** 
 
@@ -236,7 +225,6 @@ IMPOSTOS, TAXES I FIANCES
 
 Pressupost de l’obra: 3.000€. Ordenança Fiscal 5 ICIO (4%): 120,00€. Ordenança Fiscal 23 Taxa de llicència urbanística (1%): 30,00€. Ordenança fiscal 8  Aval de 2.000€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **15.- EXPEDIENT 1850/2026. LLICÈNCIA D'OBRES AL CARRER DEL PINTOR** 
 
@@ -294,7 +282,6 @@ Taxes ICIO: 887,43€ (4%: 709,94€ i 1%: 177,49€).
 
 Aval fiança de 5.000,00 € per garantir la restitució del domini públic afectat. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **16.- EXPEDIENT 3578/2026. LLICÈNCIA PER LA TALA D'UNA MORERA AL CAMÍ DE CAN TOMEU, XX** 
 
@@ -318,7 +305,6 @@ El dipòsit previ serà retingut com a garantia. El termini per efectuar la repo
 
 Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **17.- EXPEDIENT 3515/2026. LLICÈNCIA PER LA TALA D'UN ARBRE AL C. CARME DONADA, XX** 
 
@@ -336,7 +322,6 @@ El dipòsit previ serà retingut com a garantia. El termini per efectuar la repo
 
 Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 11
 
@@ -350,7 +335,6 @@ Segon. Remetre a l'Alcaldia previ l'informe de fiscalització de la intervenció
 
 Tercer. Notificar la present resolució a l’interessat. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **19.- EXPEDIENT 2375/2026. DEVOLUCIÓ DE FIANÇA PER LA CORRECTA REPOSICIÓ DE LA VIA PÚBLICA AL CARRER RAFAEL BALLÚS, XX** 
 
@@ -360,7 +344,6 @@ Segon. El retorn queda condicionat a la comprovació prèvia, per part dels serv
 
 Tercer. Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **20.- EXPEDIENT 3829/2026. DEVOLUCIÓ DE L'AVAL D'ATENCIÓ INFANTIL** 
 
@@ -372,7 +355,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Aprovar, de conformitat amb els informes favorables emesos pel servei i de tresoreria que consten al expedient, la devolució sol·licitada per l'aval dipositat per Atenció Infantil Tiana, S.L, per import de SEIXANTA-VUIT MIL CINC-CENTS SET EUROS (68.507,00 €), constituït per garantir el correcte funcionament del servei de l’Escola Bressol Municipal, objecte de l'expedient del servei núm. 1077/2022. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **21.- EXPEDIENT 4123/2025. DEVOLUCIÓ DE L'AVAL DE CAN MATAS** 
 
@@ -390,7 +372,6 @@ Quart. Facultar l'Alcaldia perquè realitzi tots els tràmits necessaris per a l
 
 Cinquè. Notificar el present acord a la Diputació de Barcelona i als serveis municipals competents als efectes oportuns. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 13
 
@@ -414,7 +395,6 @@ Tercer. Mantenir plenament vigents i inalterats la resta de pronunciaments, cond
 
 Quart. Notificar el present acord de rectificació a la persona representant del partit polític consultant, així com a la Prefectura de la Policia Local de Tiana per al seu coneixement, control i efectes operatius oportuns a la via pública. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **24- TEMES SOBREVINGUTS** 
 

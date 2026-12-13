@@ -80,7 +80,6 @@ Tot seguit, el Sr. Alcalde passa a tractar els assumptes de l’ordre del dia se
 
 N **ombre de regidors presents durant la votació: 6 Vots a favor: 6** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -123,7 +122,6 @@ Conforme a l’Informe de la Intervenció Municipal, es proposa al Ple l’adopc
 
 **QUART.** DECLARACIÓ de possibilitat de lliure disponibilitat de l'import de 549.279,88 euros. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -161,7 +159,6 @@ _2.  Segons la normativa d’hisendes locals i el RD 500/90, quan s'hagi de real
 
 _El finançament es pot realitzar a càrrec del romanent líquid de tresoreria, amb nous o majors ingressos recaptats sobre els totals previstos en el pressupost corrent i mitjançant anul·lacions o baixes de crèdits de despeses d'altres partides no compromeses del pressupost vigent, les dotacions de les quals s'estimin reduïbles sense pertorbació del respectiu servei._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -198,7 +195,6 @@ _Aquest import correspon a l’aplicació del superàvit de la liquidació de l�
 
 # **Intervencions i opinions:** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -238,7 +234,6 @@ _2.  Segons la normativa d’hisendes locals i el RD 500/90, quan s'hagi de real
 
 _El finançament es pot realitzar a càrrec del romanent líquid de tresoreria, amb nous o majors ingressos recaptats sobre els totals previstos en el pressupost corrent i mitjançant anul·lacions o_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -275,7 +270,6 @@ _Crèdits extraordinaris:_
 
 # **_Finançament que es proposa:_** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -309,7 +303,6 @@ En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d�
 
 El Sr. Alcalde diu que la proposta és incrementar partides i/o suplementar altres perquè hi faltava crèdit, finançat amb la reducció de crèdit d’altres partides o incorporant nous ingressos procedents de subvencions, com és una de la Diputació de Lleida. L’Alcalde seguidament efectua una explicació detallada de les modificacions que es presenten i proposen, inicia la seva explicació en les partides de la piscina, en aquest cas manifesta que hi han dues coses a comentar, la primera és que s’ha hagut de tornar al sistema de la cloració amb clor perquè les analítiques eren molt justes i amb el sistema salí se’ns va dir que no es podia tenir una garantia de disposar de l’aigua en condicions, la segona és que hi han uns 2.000,00 € que corresponen al canvi de reg de la gespa. Respecte la llar d’infants és possible que s’hagi de canviar la caldera, demà dissabte se sabrà, però en vista d’aquesta possibilitat hem incorporat a la proposta de modificació del pressupost el supòsit més desfavorable ( el que correspon al pressupost més car), tot i que, possiblement serà menor. Continua l’explicació amb la partida que fa referència al mobiliari urbà, 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -333,7 +326,6 @@ Seguidament s’informa del període mig de pagament de l’Ajuntament de Torà 
 
 El període mig de pagament 3R. TRIM. 2017: **0,31 dies** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -355,7 +347,6 @@ _Vist que tots els ajuntaments de la comarca tenen delegada en el Consell Comarc
 
 _Vist que l’esmentada delegació no contempla aspectes que es consideren necessaris als efectes que el Consell Comarcal pugui exercir amb garantia i seguretat jurídica les atribucions delegades en matèria de gestió de residus;_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -391,7 +382,6 @@ _El Consell Comarcal de la Segarra va acceptar la delegació de l’ajuntament d
 
 _Cal procedir ara a complementar la delegació que es va realitzar als efectes que el Consell Comarcal pugui procedir a la contractació de la gestió del servei en la forma de concessió._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -427,7 +417,6 @@ _1.2.- D’acord amb els articles 243 i següents del Decret 179/1995, de 13 de 
 
 _<mark>2.1.- Aquesta delegació de competències tindrà vigència indefinida, si bé, podrà declarar-se extingida amb anterioritat pels següents motius:</mark>_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -465,7 +454,6 @@ _3.1.- Correspon al Consell Comarcal :_
 
 - _Recollida de piles als establiments que ho han sol·licitat._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -519,7 +507,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 - _Definir i proposar canvis en la ubicació definitiva dels contenidors, en llocs amb correcta accessibilitat pels camions._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -555,7 +542,6 @@ S’aprova per unanimitat dels assistents.
 
 _“_ APROVACIÓ, SI S’ESCAU, LA MOCIÓ SOBRE LA DECLARACIÓ INSTITUCIONAL PER LA LLIBERTAT DE LES PRESES I PRESOS POLÍTICS. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -585,7 +571,6 @@ _El Ple de l’Ajuntament de Torà acorda:_
 
 - _Expressar el ple suport a la Mesa i al Parlament de Catalunya, que s’han vist desposseïts de les seves competències per l’aplicació indigna de l’article 155 de la CE._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 17 -->
 
@@ -622,7 +607,6 @@ S’adjunta la relació de decrets pendents de donar-ne compte al Ple:
 |119/2017|26/10/2017|Inici expedient modificació pressupost núm. 2/2017 mitjançant<br>crèdit extraordinari i suplement de crèdit|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 18 -->
 
@@ -664,7 +648,6 @@ El Sr. Alcalde i la resta de regidors assistents parlen sobre el tema plantejat.
 
 En compliment de l’article 111 del Decret Legislatiu 2/2003, estenc la present acta. Dono fe del seu contingut. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 19 -->
 
@@ -672,5 +655,4 @@ Vist-i-plau La Secretària,                                                     
 
 Essent les 22:15 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

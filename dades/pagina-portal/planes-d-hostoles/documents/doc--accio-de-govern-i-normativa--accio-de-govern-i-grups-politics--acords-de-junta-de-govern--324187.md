@@ -71,7 +71,6 @@ Oberta la sessió per la presidència, una vegada comprovada l’existència de 
 
 <!-- pàgina 2 -->
 
-Document anonimitzat 
 
 
 <!-- Start of picture text -->
@@ -112,7 +111,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 3 -->
 
-Document anonimitzat 
 
 |**3.-**|**PETICIONS**|
 |---|---|
@@ -158,7 +156,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 4 -->
 
-Document anonimitzat 
 
 # **5.C.13.2.- SUBVENCIONS ENTITATS. CLUB DE FUTBOL LES PLANES** **<mark>SOL·LICITUD DE SUBVENCIÓ. CLUB DE FUTBOL LES PLANES</mark>** 
 
@@ -201,7 +198,6 @@ La Junta de Govern Local es dona per **assabentada.**
 
 <!-- pàgina 5 -->
 
-Document anonimitzat 
 
 # **7.-** **<u>0139/2436. ACTIVITATS INNÒCUES.</u>** 
 
@@ -243,7 +239,6 @@ Vist l’informe favorable de l’arquitecte de data 14 de març de 2023 i d’a
 
 <!-- pàgina 6 -->
 
-Document anonimitzat 
 
 « Donat que l’article 9 bis del text refós de la Llei d’urbanisme preveu la instal·lació de plaques solars sobre les cobertes sense la modificació dels instruments de planejament, que l’article 48 del Decret 64/2014 preveu que no s’ha de tramitar un PAE, i que l’article 187 preveu que és un acte de llicència prèvia al ser sòl no urbanitzable, s’emet informe **FAVORABLE** sobre la sol·licitud, amb inclusió de les següents condicions: 
 
@@ -296,7 +291,6 @@ Vist l’informe favorable de l’arquitecte de data 14 de març de 2023 i d’a
 
 <!-- pàgina 7 -->
 
-Document anonimitzat 
 
 « Donat que les obres no afecten l’estructura de l’edifici, ni parts importants a efectes urbanístics s’emet informe **FAVORABLE** sobre la sol·licitud, amb inclusió de les següents condicions: 
 
@@ -346,7 +340,6 @@ L’import de la present liquidació s’haurà de satisfer en període voluntar
 
 <!-- pàgina 8 -->
 
-Document anonimitzat 
 
 - a) Les notificacions de l’1 al 15, fins el dia 20 del mes següent. 
 
@@ -399,7 +392,6 @@ Liquidació:
 
 <!-- pàgina 9 -->
 
-Document anonimitzat 
 
 |**Total a liquidar**|**37,80 €**|
 |---|---|
@@ -445,7 +437,6 @@ Vist l’informe favorable de l’arquitecte de data 21 de març de 2023 i d’a
 
 <!-- pàgina 10 -->
 
-Document anonimitzat 
 
 -En el cas de que es determini una possible afectació d’estructura abans o durant el transcurs de l’obra o es modifiquin els paràmetres importants a efectes urbanístics, caldrà aportar el projecte tècnic i la resta de la documentació necessària per l’obra d’aquestes característiques. 
 
@@ -502,7 +493,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 11 -->
 
-Document anonimitzat 
 
 |F/2023/299<br>|09/03/2023<br>|202301O041620<br>|28,14<br>|BASSOLS ENERGIA COMERCIAL S.L<br>|
 |---|---|---|---|---|
@@ -561,7 +551,6 @@ Document anonimitzat
 
 <!-- pàgina 12 -->
 
-Document anonimitzat 
 
 |F/2023/351|13/03/2023|202301O042395|19,48|BASSOLS ENERGIA COMERCIAL S.L|
 |---|---|---|---|---|

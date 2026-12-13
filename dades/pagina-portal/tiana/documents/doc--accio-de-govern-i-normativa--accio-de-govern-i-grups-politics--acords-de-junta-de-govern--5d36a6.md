@@ -42,7 +42,6 @@ JGL120723
 
 <!-- pàgina 2 -->
 
-JGL120723 
 
 **<mark>6.- EXPEDIENT 2561/2021. RETORN DE FIANÇA DEFINITIVA 7.EXPEDIENT 1396/2023. CONVENIS AMB ENTITATS ESPORTIVES UTILITZACIÓ INSTAL·LACIONS.</mark>** 
 
@@ -75,7 +74,6 @@ El tema és retirat de l’ordre del dia per a major estudi.
 
 <!-- pàgina 3 -->
 
-JGL120723 
 
 <mark>Sotmesa la proposta a votació, és aprovada  per unanimitat dels assistents.</mark> 
 
@@ -99,7 +97,6 @@ JGL120723
 
 <!-- pàgina 4 -->
 
-JGL120723 
 
 <mark>Fonaments de dret</mark> 
 
@@ -128,7 +125,6 @@ JGL120723
 
 <!-- pàgina 5 -->
 
-JGL120723 
 
 # **<mark>7.EXPEDIENT 1396/2023. CONVENIS AMB ENTITATS ESPORTIVES UTILITZACIÓ INSTAL·LACIONS.</mark>** 
 

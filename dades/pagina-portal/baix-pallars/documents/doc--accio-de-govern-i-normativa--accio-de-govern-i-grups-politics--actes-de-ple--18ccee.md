@@ -64,7 +64,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 5.- Aprovació de l'Addenda per l'any 2015 del Conveni de col-laboració entre el
 Consell Comarcal del Pallars Sobirà i l'Ajuntament de Baix Pallars en matèria de
@@ -131,7 +130,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 Relació de Decrets d'Ajcaldia:
 
@@ -194,7 +192,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 . Decret 36/2015, de data 15 d'abril de 2015, pel qual es dona per assabentat del
 canvi de titularitat de l'explotació ramadera de bestiar boví de carn en pai
@@ -255,7 +252,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 . Decret 48/2015, de data 22 de maig de 2015, pel qual es sol-licita un ajut a la
 Diputació de Lleida per import de 5.893,66 € pel funcionament i administració dels
@@ -317,7 +313,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 . Decret 60/2015, de data 30 de juny de 2015, pel qual s'aproven els padrons
 fiscals de taxes per a l'exercici 2015.
@@ -377,7 +372,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 Atesa l'Ordre EMO/168/2015, de 25 de maig, publicada al DOGC núm. 6888, de 9
 de juny de 2015, per la que s'estableix el calendari oficial de festes laborals a
@@ -436,7 +430,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 Atès que en data 26 de juny de 2014 es va sol-licitar a la Direcció General de
 Qualitat Ambiental l'assistència tècnica per elaborar el mapa de capacitat acústica
@@ -495,7 +488,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 Addenda per l'any 2015 al Conveni de col-laboració entre el Consell Comarcat del
 Pallars Sobirà i l'Ajuntament de Baix Pallars en matèria de serveis socials i altres
@@ -562,7 +554,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 <!-- pàgina 10 -->
 
-Ajuntament de Baix Pallars
 
 RES CREUS BR ee S ee 4 o Aportació Ajuntaments -
 A Municipis le i Habitants 2044 Idescat es OR B ES
@@ -624,7 +615,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-Ajuntament de Baix Pallars
 
 i se sol-licità informe de Secretaria en relació amb el procediment i la legislació
 aplicable.
@@ -692,7 +682,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 12 -->
 
-Ajuntament de Baix Pallars
 
 (estalvi de costos, agilització i homogeneització de processos) i contribuint a l'impuis i a la
 difusió de l'ús de la factura electrònica a Catalunya.
@@ -761,7 +750,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 13 -->
 
-Ajuntament de Baix Pallars
 
 adherides són les seguents: CAIXAFACTURA, eFACTURA-Seres, PIMEFACTURA, TS-FACTURA,
 la plataforma d'EDICOM. Tanmateix, la llista actualitzada es podrà consultar al vveb:
@@ -831,7 +819,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 14 -->
 
-Ajuntament de Baix Pallars
 
 L'Ajuntament de Baix Pallars implantarà les mesures necessàries per tal de garantir
 l'acompliment de les disposicions legals en matèria de protecció de dades personals.
@@ -892,7 +879,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 15 -->
 
-Ajuntament de Baix Pallars
 
 Ú 2012/776 Millora del subministrament d'aigua 43.169,03/ De 0,00 38.852,13
 a Enseu )
@@ -953,7 +939,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 16 -->
 
-Ajuntament de Baix Pallars
 
 Atès que l'article 52.2.n) del Decret Legislatiu 2/2003, de 28 d'abril, estableix que
 correspon al Ple les contractacions quan el seu import superi el 1026 dels recursos
@@ -1013,7 +998,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 17 -->
 
-Ajuntament de Baix Pallars
 
 Setè.- Facultar al Sr. Alcalde o membre de la Corporació en qui delegui, per dur a
 terme totes les actuacions necessàries per a la tramitació i l'execució d'aquests
@@ -1095,7 +1079,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 18 -->
 
-Ajuntament de Baix Pallars
 
 - Romanent de crèdit a 31/12/2014.
 Pressupost definitiu 519.979,99 €
@@ -1156,7 +1139,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 19 -->
 
-Ajuntament de Baix Pallars
 
 NOVÈ.- APROVACIÓ DE LA MODIFICACIÓ DEL PRESSSUPOST 01/2015.
 
@@ -1213,7 +1195,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 20 -->
 
-Ajuntament de Baix Pallars
 
 1 Impostos directes 70.000,00 1.409,81 71.409,81
 3 Taxes, preus públics i altres 72.123,82 2.100,00 74.223,82
@@ -1274,7 +1255,6 @@ Puegde ejercer sus derechos de acceso, rectificación, cancelación y oposición
 
 <!-- pàgina 21 -->
 
-Ajuntament de Baix Pallars
 
 Primer.- Aprovar inicialment l'expedient de modificació de crèdits núm. 01/2015 del
 pressupost de l'exercici 2015, en la modalitat de nous i majors ingressos,
@@ -1332,7 +1312,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 22 -->
 
-Ajuntament de Baix Pallars
 
 ONZÈ.- INFORMES D'ALCALDIA.
 
@@ -1395,7 +1374,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 23 -->
 
-Ajuntament de Baix Pallars
 
 La Secretària Vist-i-plau
 sl L'alcalde

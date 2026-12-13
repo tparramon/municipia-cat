@@ -80,7 +80,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 administratives necessàries per a aclarir els fets i, subsegientment, o bé directament, si no
 es requereix informació prèvia, a la incoació d'un expedient de protecció de la legalitat
@@ -155,7 +154,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 L'article 117 del mateix Decret determina que:
 
@@ -218,7 +216,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Cinquè.- Notificar la present Resolució al Sr. GRES, propietari de la
 finca, i al Sr. é MMMERR, promotor de les obres, d'acord amb la Llei de

@@ -56,7 +56,6 @@ JGL160621
 
 <!-- pàgina 2 -->
 
-JGL160621 
 
 **13.MODIFICACIÓ DEL CONTRACTE D’OBRES DEL PROJECTE DE REFORMA DE CLIMATITZACIÓ DE LA SALA ALBENIZ 14.- CONTRACTE MENOR ARRANJAMENT ESPAI DESTINAT A APARCAMENTS ZONA VESSANTS** 
 
@@ -83,7 +82,6 @@ JGL160621
 
 <!-- pàgina 3 -->
 
-JGL160621 
 
 - Autoritzar i disposar a càrrec de l’aplicació pressupostària _2310-48011 “Ajuts Socials Habitatge”,_ una despesa de **780,00** euros per l’ajut de lloguer de l’habitatge. (Exp. 1618/21) 
 
@@ -101,7 +99,6 @@ Essent les 11:45 s’incorpora a la sessió el Tinent d’Alcaldia Sr. Albert Sa
 
 <!-- pàgina 4 -->
 
-JGL160621 
 
 pressupostària 9200-22604 “Despeses Jurídiques, contenciós, responsabilitat patrimonial”, a favor de la Sra. IVFB. (Exp. 1529/20) Autoritzar i disposar, a càrrec de l’aplicació pressupostària 1522-63203 “Formació sortides emergència d’edificis municipals”, que s’incorporarà al pressupost 2021, com a romanent, una despesa de 1.875,50 euros iva inclòs, a Alexandre Valdés Omedes, pels treballs de redacció del projecte i direcció de les obres de modificació de sortides d’emergència del pavelló. (Exp. 2055/20) 
 
@@ -121,7 +118,6 @@ Exp. 1562/21
 
 <!-- pàgina 5 -->
 
-JGL160621 
 
 1.- Aprovar les bases i la convocatòria d’ajuts de transport adaptat per a persones amb diversitat funcional, any 2021,  segons text que consta a l’expedient. 
 
@@ -147,7 +143,6 @@ APROVAR , de conformitat amb l'informe tècnic de l'àrea de medi ambient <mark>
 
 <!-- pàgina 6 -->
 
-JGL160621 
 
 <mark>pel solar del carrer Aigües XX, a nom de BE,E i acaba pel solar de Verge</mark> de Montserrat, XX,  a nom de GA,A  amb un import total de 6.670,34€ . 
 
@@ -175,7 +170,6 @@ A proposta de l’Àrea de Promoció Econòmica, s’acorda:
 
 <!-- pàgina 7 -->
 
-JGL160621 
 
 3.- Autoritzar la Sra. Alcaldessa Presidenta, Marta Martorell Camps <mark>per signar quants documents siguin necessaris per a l’efectiu compliment</mark> dels anteriors acords i especialment el conveni. 
 
@@ -199,7 +193,6 @@ Atès que la companyia d’assegurances de l’Ajuntament a la vista de la docum
 
 <!-- pàgina 8 -->
 
-JGL160621 
 
 municipals, considerant que els danys materials produïts van ser conseqüència del temporal “Glòria” , per la present s’acorda: 
 
@@ -223,7 +216,6 @@ L'aforament de l'espai no superarà mai les 10 persones.
 
 <!-- pàgina 9 -->
 
-JGL160621 
 
 Les persones usuàries hauran de portar en tot moment la mascareta. 
 
@@ -253,7 +245,6 @@ Atès que segon resulta de l’informe tècnic  que consta a l’expedient resta
 
 <!-- pàgina 10 -->
 
-JGL160621 
 
 **13.MODIFICACIÓ DEL CONTRACTE D'OBRES DEL PROJECTE DE REFORMA DE CLIMATITZACIÓ DE LA SALA ALBENIZ.** 
 
@@ -275,7 +266,6 @@ JGL160621
 
 <!-- pàgina 11 -->
 
-JGL160621 
 
 <mark>modificació.</mark> 
 
@@ -297,7 +287,6 @@ Atès que segon resulta de l’informe tècnic  que consta a l’expedient resta
 
 <!-- pàgina 12 -->
 
-JGL160621 
 
 # **<mark>15.- BASES I CONVOCATÒRIA CONCURS OPOSICIÓ CREACIÓ</mark> BORSA AGENTS INTERINS DE LA POLICIA LOCAL.** 
 
@@ -325,7 +314,6 @@ Exp. 1798/21
 
 <!-- pàgina 13 -->
 
-JGL160621 
 
 # **17.LICITACIÓ SERVEIS DE COMUNICACIÓ OFFLINE, ONLINE I DE COMMUNITY MANAGER.** 
 
@@ -351,7 +339,6 @@ Exp. 1802/21
 
 <!-- pàgina 14 -->
 
-JGL160621 
 
 4.- Autoritzar la Sra. Alcaldessa Presidenta, Marta Martorell Camps, per signar quants documents siguin necessaris per a l'efectiu compliment dels anteriors acords. 
 

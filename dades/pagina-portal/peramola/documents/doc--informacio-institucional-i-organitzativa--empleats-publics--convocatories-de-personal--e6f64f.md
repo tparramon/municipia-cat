@@ -48,7 +48,6 @@ Procés de selecció per cobrir un lloc de treball de Peó de la Brigada de mant
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 Per tant, en ús de les facultats que em confereixen les bases esmentades, **RESOLC** : 
 
@@ -86,7 +85,6 @@ Els membres del Tribunal es poden abstenir i els aspirants poden recusar-los si 
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 En el cas que algun dels membres del Tribunal incorri en qualsevol de les circumstàncies assenyalades en l'article esmentat s'abstindrà de participar en el procés selectiu i ho comunicarà al president del Tribunal que resoldrà el que sigui procedent. 
 
@@ -125,7 +123,6 @@ Lloc: Edifici de l’Ajuntament de Peramola, situat al Carrer Frederic Ribó, 8 
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 **Setè.-** Comunicar als aspirants que una vegada el Tribunal tingui les puntuacions les publicarà a la pàgina web municipal, www.peramola.cat. 
 

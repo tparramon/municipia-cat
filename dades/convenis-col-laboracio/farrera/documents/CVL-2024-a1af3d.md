@@ -56,7 +56,6 @@ Document electrònic garantit amb signatura electrònica. Podeu verificar la sev
 
 <!-- pàgina 2 -->
 
-Generalitat de Catalunya Departament d'Acció Climàtica, Alimentació i Agenda Rural 
 
 III. Que d’acord amb l’ article 15 de la Llei 6/1988, de 30 de març, la gestió de les forests d’utilitat pública correspon als titulars d’aquestes. L’administració forestal ha de gestionar els terrenys forestals declarats d’utilitat pública si així s’acorda entre el titular i l’administració forestal, mitjançant el conveni de gestió corresponent, el qual ha de determinar les obligacions de cada part i la reinversió dels ingressos. 
 
@@ -76,16 +75,13 @@ VII. Que atesa aquesta concordança d’objectius i d’acord amb el que preveu 
 
 És per això que les parts acorden subscriure el present conveni, que es regirà d’acord amb les següents: 
 
-Gran Via de les Corts Catalanes, 612-614 08007 Barcelona Tel. 93 304 67 00 Fax 93 304 67 09 
 
 
-Doc.original signat per: JUAN CASELLES JUANBARÓ 15/02/2024, Josep Vidal Fabrega 21/02/2024 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 11/03/2028 Data creació còpia: Original electrònic / Còpia electrònica autèntica 11/03/2024 12:09:40 CODI SEGUR DE VERIFICACIÓ Pàgina 2 de 8 `*0TOSSZ63LBMT4T4QMRPO9W7PCI6CC10I*` 0TOSSZ63LBMT4T4QMRPO9W7PCI6CC10I
 
 <!-- pàgina 3 -->
 
-Generalitat de Catalunya Departament d'Acció Climàtica, Alimentació i Agenda Rural 
 
 # **CLÀUSULES** 
 
@@ -125,20 +121,16 @@ Les actuacions a realitzar pel personal tècnic del DACC són les següents:
 
 - Assessorament de qualsevol subvenció i inversió de l’entitat local relacionada amb els boscos. 
 
-Gran Via de les Corts Catalanes, 612-614 08007 Barcelona Tel. 93 304 67 00 Fax 93 304 67 09 
 
 
-Doc.original signat per: JUAN CASELLES JUANBARÓ 15/02/2024, Josep Vidal Fabrega 21/02/2024 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 11/03/2028 Original electrònic / Còpia electrònica autèntica CODI SEGUR DE VERIFICACIÓ 
 
-`*0TOSSZ63LBMT4T4QMRPO9W7PCI6CC10I*` 0TOSSZ63LBMT4T4QMRPO9W7PCI6CC10I 
 
 Data creació còpia: 11/03/2024 12:09:40 Pàgina 3 de 8
 
 <!-- pàgina 4 -->
 
-Generalitat de Catalunya Departament d'Acció Climàtica, Alimentació i Agenda Rural 
 
 - Organització, control i direcció de les actuacions aprovades al Pla anual d’aprofitaments forestals. 
 
@@ -174,18 +166,14 @@ El fons comú per a la realització conjunta de tasques de gestió i divulgació
 
 - Actuacions d’investigació i  divulgació forestal de forma conjunta. 
 
-Gran Via de les Corts Catalanes, 612-614 08007 Barcelona Tel. 93 304 67 00 Fax 93 304 67 09 
 
 
-Doc.original signat per: JUAN CASELLES JUANBARÓ 15/02/2024, Josep Vidal Fabrega 21/02/2024 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 11/03/2028 Data creació còpia: Original electrònic / Còpia electrònica autèntica 11/03/2024 12:09:40 CODI SEGUR DE VERIFICACIÓ Pàgina 4 de 8 
 
-`*0TOSSZ63LBMT4T4QMRPO9W7PCI6CC10I*` 0TOSSZ63LBMT4T4QMRPO9W7PCI6CC10I
 
 <!-- pàgina 5 -->
 
-Generalitat de Catalunya Departament d'Acció Climàtica, Alimentació i Agenda Rural 
 
 # **Setena. Comissió Mixta** 
 
@@ -221,28 +209,22 @@ Les parts es comprometen a resoldre de manera amistosa les possibles controvèrs
 
 I en prova de conformitat, les parts signen per duplicat el present conveni i a un sol efecte, en el lloc i dia assenyalats a les signatures electròniques. 
 
-Gran Via de les Corts Catalanes, 612-614 08007 Barcelona Tel. 93 304 67 00 Fax 93 304 67 09 
 
 
-Doc.original signat per: JUAN CASELLES JUANBARÓ 15/02/2024, Josep Vidal Fabrega 21/02/2024 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 11/03/2028 Original electrònic / Còpia electrònica autèntica CODI SEGUR DE VERIFICACIÓ 
 
-`*0TOSSZ63LBMT4T4QMRPO9W7PCI6CC10I*` 0TOSSZ63LBMT4T4QMRPO9W7PCI6CC10I 
 
 Data creació còpia: 11/03/2024 12:09:40 Pàgina 5 de 8
 
 <!-- pàgina 6 -->
 
-Generalitat de Catalunya Departament d'Acció Climàtica, Alimentació i Agenda Rural 
 
 El secretari general del Departament L’alcalde de l’Ajuntament de Farrera d'Acció Climàtica, Alimentació i Agenda Rural 
 
 Josep Vidal i Fàbrega Joan Caselles Juanbaró Secretari general P.D. Resolució ACC/469/2022, de 24 de febrer, DOGC núm. 8616, de 1.3.2022 
 
-Gran Via de les Corts Catalanes, 612-614 08007 Barcelona Tel. 93 304 67 00 Fax 93 304 67 09 
 
 
-Doc.original signat per: JUAN CASELLES JUANBARÓ 15/02/2024, Josep Vidal Fabrega 21/02/2024 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 11/03/2028 Data creació còpia: Original electrònic / Còpia electrònica autèntica 11/03/2024 12:09:40 CODI SEGUR DE VERIFICACIÓ Pàgina 6 de 8 `*0TOSSZ63LBMT4T4QMRPO9W7PCI6CC10I*` 0TOSSZ63LBMT4T4QMRPO9W7PCI6CC10I

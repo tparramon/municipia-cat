@@ -52,7 +52,6 @@ JGL010622
 
 <!-- pàgina 2 -->
 
-JGL010622 
 
 **<mark>11.- AUTORITZACIÓ INSTAL·LACIÓ TEMPORAL DE CASETA DE PIROTÈCNIA PER A LA REVETLLA DE SANT JOAN ELS ANYS 2022, 2023, 2024 I 2025.</mark>** 
 
@@ -90,7 +89,6 @@ JGL010622
 
 <!-- pàgina 3 -->
 
-JGL010622 
 
 **30.- DESPESA TALLER DE CUINA, ESTIU JOVE. 31.- ENCÀRREC A ÀREA METROPOLITANA FORMALITZACIÓ ENERGÈTICA. 32.- DESPESA CONSTRUCCIÓ PÈRGOLA.** 
 
@@ -116,7 +114,6 @@ JGL010622
 
 <!-- pàgina 4 -->
 
-JGL010622 
 
 <mark>regidora assistents.</mark> 
 
@@ -154,7 +151,6 @@ _Es mantindrà la tanca perimetral. El cromatisme a adoptar per les superfícies
 
 <!-- pàgina 5 -->
 
-JGL010622 
 
 _- Ordenança de construcció sostenible    ES COMPLEIX_ 
 
@@ -186,7 +182,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 6 -->
 
-JGL010622 
 
 - 1.001,98 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
@@ -259,7 +254,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 8 -->
 
-JGL010622 
 
 - 200,27 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
@@ -319,7 +313,6 @@ _1.- Normativa planejament aplicable: Identificació planejament: PGM_
 
 <!-- pàgina 10 -->
 
-JGL010622 
 
 _Classificació del sòl: SÒL URBÀ Qualificació del sòl: CLAU 20a/9 ZONA EDIFICACIÓ AÏLLADA Paràmetres aplicables: NN.UU. Pla General Metropolità_ 
 
@@ -357,7 +350,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les
 
 <!-- pàgina 11 -->
 
-JGL010622 
 
 obres és de 4.822,00€, s’aprova la següent liquidació: 
 
@@ -387,7 +379,6 @@ _Ordenança de Paisatge Urbà ES COMPLEIX_
 
 <!-- pàgina 12 -->
 
-JGL010622 
 
 _ES PROPOSA CP4 INSTAL·LACIÓ SOLAR FOTOVOLTAICA (<10KW) PER APROFITAMENT ELÈCTRIC_ 
 
@@ -419,7 +410,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 13 -->
 
-JGL010622 
 
 # **Exp. 1359/22** 
 
@@ -475,7 +465,6 @@ Aprovar de conformitat amb l'informe emès per l'Enginyera Tècnica Agrícola, l
 
 <!-- pàgina 15 -->
 
-JGL010622 
 
 Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regidora assistents. 
 
@@ -505,7 +494,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 16 -->
 
-JGL010622 
 
 # **ACORDA:** 
 
@@ -537,7 +525,6 @@ Vist el document comptable provisional emès per intervenció.
 
 <!-- pàgina 17 -->
 
-JGL010622 
 
 Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 4 de maig de 2021. 
 
@@ -561,7 +548,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 18 -->
 
-JGL010622 
 
 # **9.- DESPESA SERVEI DE VERMUT DE FESTA MAJOR.** 
 
@@ -591,7 +577,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 19 -->
 
-JGL010622 
 
 **Primer.** Adjudicar el contracte menor per  contractar el servei de vermut de Festa Major  a favor de MOR, per un import 418,87 euros + 41,88 euros (10% IVA), de conformitat amb l’oferta presentada per registre en data 25 de maig de 2022 amb registre E-RC- 2367. 
 
@@ -619,7 +604,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 20 -->
 
-JGL010622 
 
 Vist l’expedient 545/2022, incoat per a la licitació de l'autorització per a l'ocupació temporal del domini públic mitjançant la instal·lació d’una caseta de pirotècnia per a la revetlla de Sant Joan els anys 2022, 2023, 2024 i 2025, aprovat per acord de la Junta de Govern Local de data 30 de març de 2022. 
 
@@ -634,7 +618,6 @@ Vista la Llei 33/2003, de 3 de novembre de patrimoni de les administracions púb
 
 <!-- pàgina 21 -->
 
-JGL010622 
 
 públiques aprovat pel Reial decret 1098/2001, de 12 d’octubre, en tot allò no modificat ni derogat per les disposicions esmentades anteriorment. 
 
@@ -660,7 +643,6 @@ Autoritzar al Sr. Alberto Barcina, de conformitat amb l’informe emès per la P
 
 <!-- pàgina 22 -->
 
-JGL010622 
 
 Aprovar la següent liquidació: 
 
@@ -688,7 +670,6 @@ La primera ocupació resta condicionada al compliment dels següents requisits:
 
 <!-- pàgina 23 -->
 
-JGL010622 
 
 . Taxa llicències urbanístiques:   0,65 €/m2 x 459,40 m2 = 298,61 euros. 
 
@@ -716,7 +697,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 24 -->
 
-JGL010622 
 
 **15.- APROVACIÓ DE L'EXPEDIENT DE CONTRACTACIÓ DEL SERVEI DE LES PRESTACIONS RELATIVES A LA PREVENCIÓ DE CONTROL DE LA LEGIONEL·LOSI** 
 
@@ -733,7 +713,6 @@ Vist l'informe de necessitats emès pel tècnic de Medi Ambient en data 17 de ma
 
 <!-- pàgina 25 -->
 
-JGL010622 
 
 Vist els plecs de clàusules administratives particulars i el Plec de prescripcions tècniques que, juntament amb la resta de normativa que li sigui de legal aplicació, hauran de regir el contracte. 
 
@@ -753,7 +732,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 26 -->
 
-JGL010622 
 
 **Tercer.** Aprovar una autorització de despesa per import de 7.623,00 euros (Preu: 6.300,00 + IVA 21%: 1.323,00) amb càrrec a l'aplicació pressupostària de despesa 3113- 22700 del vigent pressupost municipal, d'acord amb el següent desglossament: 
 
@@ -796,7 +774,6 @@ Quart. Comunicar a l’interessat que haurà d’incloure la referència següen
 
 <!-- pàgina 28 -->
 
-JGL010622 
 
 Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regidora assistents. 
 
@@ -826,7 +803,6 @@ En conseqüència, la Junta de Govern Local ACORDA:
 
 <!-- pàgina 29 -->
 
-JGL010622 
 
 Primer. Adjudicar el contracte menor per a la impressió de tríptics i cartells,  a favor de IMPREMTA PAGÈS, per un import 165 + el 21% d’IVA 34.65 euros , de conformitat amb l’oferta presentada per registre en data 2022-E-RC-2349 24/05/2022. 
 
@@ -856,7 +832,6 @@ Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament d
 
 <!-- pàgina 30 -->
 
-JGL010622 
 
 Per la present, de conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -878,7 +853,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 31 -->
 
-JGL010622 
 
 Vist l’expedient 1538/2022, incoat per al subministrament, instal·lació (muntatge i desmuntatge) d’estands per a la celebració de la mostra gastronòmica de Tiana per a les anualitats 2022 i 2023. 
 
@@ -897,7 +871,6 @@ Vist el Decret 155/2022, de 25 d’abril de 2022, que atribueix a la Junta de Go
 
 <!-- pàgina 32 -->
 
-JGL010622 
 
 Per la present, de conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades pel decret esmentat es proposa a la Junta de Govern Local l'adopció del següent: 
 
@@ -923,7 +896,6 @@ La despesa corresponent a les anualitats posteriors al 2022, estaran condicionad
 
 <!-- pàgina 33 -->
 
-JGL010622 
 
 **Tercer** . Notificar aquest acord a les empreses que han participat en la licitació. 
 
@@ -946,7 +918,6 @@ Vist que en data 26 de maig s'ha requerit al Sr. JBH per a la presentació de la
 
 <!-- pàgina 34 -->
 
-JGL010622 
 
 Vista la Llei 33/2003, de 3 de novembre de patrimoni de les administracions públiques, així com el Decret 336/1988, de 17 d'octubre pel quals s'aprova el Reglament de Patrimoni dels ens locals, així com la Llei 9/2017, de 8 de novembre, de contractes del sector públic, per la qual es transposen a l’ordenament jurídic espanyol les Directives del Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE, de 26 de febrer de 2014; el Reial decret 817/2009, de 8 de maig, pel qual es desenvolupa parcialment la Llei 30/2007, de 30 d’octubre, de contractes del sector públic; Reglament general de la Llei de contractes de les administracions públiques aprovat pel Reial decret 1098/2001, de 12 d’octubre, en tot allò no modificat ni derogat per les disposicions esmentades anteriorment; 
 
@@ -966,7 +937,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 35 -->
 
-JGL010622 
 
 ·         Document justificatiu del dipòsit de la garantia corresponent que, en aquest cas és de 54 euros, de conformitat amb el que disposa l'article 68 del Reglament de Patrimoni dels Ens Locals. 
 
@@ -994,7 +964,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 36 -->
 
-JGL010622 
 
 1.- Adjudicar el contracte menor per serveis de neteja de solars 2022, a favor de SRE, per un import 6.914,55€ (8.366,61€ amb IVA), de conformitat amb l’oferta presentada en data 24 de maig de 2022. 
 
@@ -1022,7 +991,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 37 -->
 
-JGL010622 
 
 la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -1056,7 +1024,6 @@ Vist el document comptable provisional emès per intervenció.
 
 <!-- pàgina 38 -->
 
-JGL010622 
 
 Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 4 de maig de 2021. 
 
@@ -1084,7 +1051,6 @@ Sotmesa a votació la urgència dels temes següents, és aprovada per unanimita
 
 <!-- pàgina 39 -->
 
-JGL010622 
 
 # **24.- DESPESA ADQUISICIÓ SAFATES PER AL TAST TIANA.** 
 
@@ -1108,7 +1074,6 @@ ACORDA:
 
 <!-- pàgina 40 -->
 
-JGL010622 
 
 3.-Notificar a l’interessat amb el peu de recurs que correspongui. 
 
@@ -1138,7 +1103,6 @@ ACORDA:
 
 <!-- pàgina 41 -->
 
-JGL010622 
 
 manteniment de la secció de servei PPI DIPU, a favor de Treballs Forestals Presegue S.L. , per un import 2.395€ (2.897,95€ amb IVA), de conformitat amb l’oferta presentada en data 24 de maig de 2022. 
 
@@ -1168,7 +1132,6 @@ Vist el document comptable provisional emès per intervenció.
 
 <!-- pàgina 42 -->
 
-JGL010622 
 
 Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 4 de maig de 2021. 
 
@@ -1194,7 +1157,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 43 -->
 
-JGL010622 
 
 # **Exp. 1355/2022** 
 
@@ -1230,7 +1192,6 @@ La Junta de Govern Local acorda:
 
 <!-- pàgina 44 -->
 
-JGL010622 
 
 de 2022, prorrogat de l’exercici de 2021, realitzant el pagament una vegada signats els convenis: 
 
@@ -1258,7 +1219,6 @@ Vist l’informe d’inici d’expedient de data 23 de maig de 2022 per sessió 
 
 <!-- pàgina 45 -->
 
-JGL010622 
 
 Vista la proposta presentada per SAB, obrant a l’expedient. 
 
@@ -1288,7 +1248,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 46 -->
 
-JGL010622 
 
 Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regidora assistents. 
 
@@ -1320,7 +1279,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 47 -->
 
-JGL010622 
 
 **Primer.** Adjudicar el contracte menor per a la realització de Tallers de Manga dins de l’Estiu Jove, , a favor d’OA, per un import 225 euros +47.25 euros en concepte del 21% d’IVA, de conformitat amb l’oferta presentada per registre en data 2022-E-RC-2264 19/05/2022 . 
 
@@ -1354,7 +1312,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 48 -->
 
-JGL010622 
 
 contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -1378,7 +1335,6 @@ L’Àrea Metropolitana de Barcelona (AMB) -Àrea d’Ecologia- esta promovent l
 
 <!-- pàgina 49 -->
 
-JGL010622 
 
 Generalitat-AMB, validat per la Generalitat i acceptat per el Consell Metropolità de l’AMB en data 21 de maig de 2019 amb codi EC01-011982. 
 
@@ -1400,7 +1356,6 @@ Vista la comunicació prèvia realitzada per l’AMB en data 9 de maig de 2022, 
 
 <!-- pàgina 50 -->
 
-JGL010622 
 
 Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regidora assistents. 
 
@@ -1432,7 +1387,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 51 -->
 
-JGL010622 
 
 **Primer.** Adjudicar el contracte menor per a la construcció de pèrgola per a l’ombreig d’espai públic,  a favor de l’empresa PERSONALITZACIÓ D’ESPAIS PÚBLICS S.L. (PEPS ESPAIS), per un import de 8.941,90 (7.390 euros, més 1.551,90 del 21% d’iva) de conformitat amb l’oferta presentada . 
 

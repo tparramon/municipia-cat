@@ -97,9 +97,7 @@ Igualment, l’Ajuntament d’Urús mitjançant acord adoptat pel Plenari Munici
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 2. Per acord de ple es podrà sotmetre novament al règim de comunicació aquelles activitats i/o instal·lacions a què es refereix l’apartat anterior. 
 
@@ -127,9 +125,7 @@ L’anterior s’entén sense perjudici de la possible interrupció del termini 
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 5. Aquestes llicències podran ser transmissibles i podran ser objecte de reformes amb aplicació analògica de les normes que estableix el present Reglament per a les activitats de l’Annex III, amb excepció de la documentació que cal presentar que s’ajustarà al previst  al present apartat. 
 
@@ -169,9 +165,7 @@ a) Respecte a la finca que es projecta emplaçar l’activitat:
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 - la capacitat dels serveis públics municipals d’atendre els requeriments de l’activitat. 
 
@@ -201,9 +195,7 @@ El projecte de l’activitat, haurà d’ajustar-se, en la mesura del possible a
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 3. Igualment s’adjuntarà relació complerta, amb indicació del nom, cognom i adreça a efectes de notificació dels veïns immediats al local on es pretén exercir l’activitat i/o instal·lació. 
 
@@ -229,9 +221,7 @@ L’Arquitecte, l’Enginyer Municipal, el veterinari i/o cap local de sanitat, 
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 ### **Article 10.- Deficiències esmenables.** 
 
@@ -259,9 +249,7 @@ Si dels informes emesos en resultessin deficiències subsanables, es requerirà 
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 ### **Article 13.- Audiència prèvia a la resolució.** 
 
@@ -291,9 +279,7 @@ Així mateix, restarà en suspens el termini per resoldre durant el temps que me
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 de prova admès en Dret, inclòs el certificat acreditatiu del silenci produït, que podrà sol·licitar-se de l’òrgan competent per dictar resolució expressa i que s’haurà d’emetre en el termini de 15 dies. 
 
@@ -319,9 +305,7 @@ En qualsevol cas es procedirà al lliurament dels dos tipus de Llicencia Municip
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 procedirà al lliurament de l’oportuna Llicencia Municipal d’Obertura i Funcionament de l’establiment i/o Instal·lació a que es refereix la comunicació. 
 
@@ -351,9 +335,7 @@ Si transcorre un mes sense que l’ajuntament disposi res respecte a les modific
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 - Certificat lliurat per tècnic competent, VISAT PEL COL·LEGI CORRESPONENT, acreditatiu de que es compleixin les mesures correctores establertes al projecte aprovat en el seu dia, així com la resta de normativa de seguretat vigent i  de que l’esmentada activitat amb el seu desenvolupament normal no afecta al medi ambient ni a la salut de les persones (en base al model que redactaran a l’efecte els Serveis tècnics Municipals). 
 
@@ -377,9 +359,7 @@ Si transcorre un mes des de que s’efectuï la comunicació sense que l’ajunt
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 ### **Article 20.- Controls periòdics.** 
 
@@ -407,9 +387,7 @@ Es requerirà al titular perquè en el termini que els Serveis Tècnics assenyal
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 pertorbacions ocasionades, és o no convenient concedir un segon i darrer termini per al seu compliment. 
 
@@ -435,9 +413,7 @@ El règim sancionador de les infraccions administratives, que per acció o omiss
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 ### **Disposició transitòria primera.- Adequació de les activitats existents a la Llei 3/1998** 
 
@@ -463,9 +439,7 @@ d’ **URÚS**
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 - 3.2. Certificat de control  favorable, lliurat per una entitat acreditada per l’administració. 
 
@@ -535,9 +509,7 @@ Contingut de la documentació tècnica a què es refereix l’article 6 d’aque
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 - Compliment Normativa d’Higiene Alimentària: Justificar el compliment de la Reglamentació Tècnic Sanitària (menjadors col·lectius, bars, restaurants, escorxadors, carnisseries, peixateries, botigues d’alimentació, piscines, etc.) 
 

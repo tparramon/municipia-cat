@@ -96,7 +96,6 @@ Són subjectes passius de la taxa les persones que sol·licitin i es beneficiïn
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 3 -->
 
@@ -166,7 +165,6 @@ Disposició Addicional. Modificació dels preceptes de l'ordenança i de les ref
 fa a la normativa vigent, amb motiu de la promulgació de normes posteriors.
 
 Ajuntament de La Pobla de Lillet
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 Diputació
 Barcelona
@@ -217,7 +215,6 @@ Estan obligats al pagament de la prestació patrimonial de caràcter públic reg
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 5 -->
 
@@ -261,7 +258,6 @@ Llei 58/2003, de 17 de desembre, general tributària, beneficiàries o usuàries
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 6 -->
 
@@ -310,7 +306,6 @@ Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 9382360
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 7 -->
 
@@ -368,7 +363,6 @@ Tarifa de Fuites per tots els usos (€/m3) Primer bloc de domèstic
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 8 -->
 
@@ -408,7 +402,6 @@ Aquesta Ordenança no fiscal aprovada pel Ple de la Corporació en sessió celeb
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 9 -->
 
@@ -446,7 +439,6 @@ b) Els següents béns immobles propietat d'aquest Ajuntament:
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 10 -->
 
@@ -472,7 +464,6 @@ Si alguna de les quotes resulta impagada s’exigirà el pagament del deute a qu
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 11 -->
 
@@ -504,7 +495,6 @@ L’Ajuntament facilitarà la consulta informàtica dels deutes pendents als seu
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 12 -->
 
@@ -540,7 +530,6 @@ Aquests immobles no estaran exempts quan estiguin afectes a explotacions econòm
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 13 -->
 
@@ -574,7 +563,6 @@ b) Els rústics, en el cas que, per a cada subjecte passiu, la quota líquida co
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 14 -->
 
@@ -610,7 +598,6 @@ Aquests valors podran ser objecte de revisió, modificació o actualització en 
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 15 -->
 
@@ -638,7 +625,6 @@ b) Per als immobles el valor cadastral dels quals s’alteri abans de finalitzar
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 16 -->
 
@@ -666,7 +652,6 @@ En cas que els immobles es valorin com a béns de classe diferent de la que teni
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 17 -->
 
@@ -706,7 +691,6 @@ L’Ajuntament podrà agrupar en un únic document de cobrament totes les quotes
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 18 -->
 
@@ -742,7 +726,6 @@ h) Així mateix, per tal de determinar el final del període bonificable, caldr�
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 19 -->
 
@@ -778,7 +761,6 @@ g) Els actes de planejament i de gestió urbanístics que es determinin reglamen
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 20 -->
 
@@ -810,7 +792,6 @@ Una vegada transcorregut el termini d’impugnació previst en les citades notif
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 21 -->
 
@@ -842,7 +823,6 @@ No obstant, en casos excepcionals, l’Ajuntament pot acordar la suspensió del 
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 22 -->
 
@@ -872,7 +852,6 @@ Els tècnics d’aquest Organisme responsables de la col·laboració en matèria
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 23 -->
 
@@ -906,7 +885,6 @@ L’impost sobre construccions, instal·lacions i obres és un tribut indirecte 
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 24 -->
 
@@ -950,7 +928,6 @@ o) La realització de qualsevol altres actes que la normativa urbanística vigen
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 25 -->
 
@@ -988,7 +965,6 @@ Està exempta de pagament de l’impost la realització de qualsevol construcci�
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 26 -->
 
@@ -1020,7 +996,6 @@ No es reconeixerà cap benefici fiscal per a les construccions, instal·lacions 
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 27 -->
 
@@ -1063,7 +1038,6 @@ La quota de l'impost serà el resultat d'aplicar la base imposable al tipus de g
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 28 -->
 
@@ -1091,7 +1065,6 @@ A aquests efectes, la data de finalització de les construccions, instal·lacion
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 29 -->
 
@@ -1123,7 +1096,6 @@ En el cas que de la liquidació resultés un import a retornar, s’ordenarà la
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 30 -->
 
@@ -1166,7 +1138,6 @@ Ct: Coeficient corrector que pondera la tipologia de la construcció, instal·la
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 31 -->
 
@@ -1227,7 +1198,6 @@ NOTA: Aquests coeficients no cal que siguin multiplicadors dels de nova planta.
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 32 -->
 
@@ -1273,7 +1243,6 @@ Cu: Coeficient corrector que pondera l’ús projectat.
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 33 -->
 
@@ -1315,7 +1284,6 @@ Constitueix el fet imposable de la taxa la prestació de serveis públics en el 
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 34 -->
 
@@ -1370,7 +1338,6 @@ Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 9382360
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 35 -->
 
@@ -1409,7 +1376,6 @@ No obstant, la no recepció del document de pagament esmentat no invalida l’ob
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 36 -->
 
@@ -1445,7 +1411,6 @@ Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodue
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 37 -->
 
@@ -1493,7 +1458,6 @@ La quota tributària és el resultat d’aplicar les següents tarifes:
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 38 -->
 
@@ -1537,7 +1501,6 @@ Constitueix el fet imposable de la taxa la prestació de serveis i la realitzaci
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 39 -->
 
@@ -1592,7 +1555,6 @@ Són subjectes passius de la taxa, en concepte de contribuents, les persones fí
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 40 -->
 
@@ -1638,7 +1600,6 @@ Aquesta Ordenança ha estat modificada per acord de Ple en sessió en sessió ce
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 41 -->
 
@@ -1688,7 +1649,6 @@ Són subjectes passius de la taxa en concepte de contribuents, les persones fís
 
 ### **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 42 -->
 
@@ -1726,4 +1686,3 @@ L’Alcalde, Enric Pla i Aramberri
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403

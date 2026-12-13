@@ -64,9 +64,7 @@ comarca al Consorci per a la recollida i tractament d'escombreries i a
 
 <!-- pàgina 2 -->
 
-ESP
 
-Consell Comarcal del Pallars Jussà Ajuntament de Sarroca de Bellera
 
 l'extingir-se aquesta entitat, la competència va passar al Consell
 Comarcal del Pallars Jussà.
@@ -111,9 +109,7 @@ Catalunya, —0vpreveuen —yque la realització d'activitats de caràcter
 
 <!-- pàgina 3 -->
 
-ESP
 
-Consell Comarcal del Pallars Jussà Ajuntament de Sarroca de Bellera
 
 material, tècnic o de serveis de la competència dels Òrgans
 administratius, els organismes o les entitats públiques pot ésser
@@ -160,9 +156,7 @@ residus municipals
 
 <!-- pàgina 4 -->
 
-ESP
 
-Consell Comarcal del Pallars Jussà Ajuntament de Sarroca de Bellera
 
 - tractament de la fracció orgànica per a l'elaboració de compost
 a la planta de compostatge del Pallars Jussà
@@ -225,9 +219,7 @@ vigent en matèria de protecció de dades de caràcter personal.
 
 <!-- pàgina 5 -->
 
-ESP
 
-Consell Comarcal del Pallars Jussà Ajuntament de Sarroca de Bellera
 
 QUART.- Termini
 

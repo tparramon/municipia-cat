@@ -43,7 +43,6 @@ Núm. exp: 52 - 01 05 008 27/2016
 
 <!-- pàgina 2 -->
 
-Núm. exp: 52 - 01 05 008 27/2016 
 
 <mark>En relació al “Full d’activitat”, caldrà omplir-ne un per cada activitat o grup d’activitats afins (cicles) que desenvolupi l’entitat o l’associació. Es poden fer fotocòpies d’aquest full si s’organitza més d’una activitat.</mark> 
 
@@ -79,7 +78,6 @@ Núm. exp: 52 - 01 05 008 27/2016
 
 <!-- pàgina 3 -->
 
-Núm. exp: 52 - 01 05 008 27/2016 
 
 - <mark>Sr. Alcalde President de l’Ajuntament de Les Preses</mark> 
 
@@ -109,7 +107,6 @@ Núm. exp: 52 - 01 05 008 27/2016
 
 <!-- pàgina 4 -->
 
-Núm. exp: 52 - 01 05 008 27/2016 
 
 ## **<mark>ARTICLE 9. Criteris de Valoració</mark>** 
 
@@ -153,7 +150,6 @@ Núm. exp: 52 - 01 05 008 27/2016
 
 <!-- pàgina 5 -->
 
-Núm. exp: 52 - 01 05 008 27/2016 
 
 <mark>i) Si s’estigués en curs d’alguna de les causes de reintegrament, caldrà procedir al reintegrament de la quantia rebuda.</mark> 
 
@@ -191,7 +187,6 @@ Núm. exp: 52 - 01 05 008 27/2016
 
 <!-- pàgina 6 -->
 
-Núm. exp: 52 - 01 05 008 27/2016 
 
 <mark>funcionari de serveis econòmics en qui delegui.</mark> 
 
@@ -225,7 +220,6 @@ Núm. exp: 52 - 01 05 008 27/2016
 
 <!-- pàgina 7 -->
 
-Núm. exp: 52 - 01 05 008 27/2016 
 
 <mark>publicitat en el taulell d’edictes de la Corporació i mitjançant l’anunci de convocatòria del concurs per  l’atorgament de subvencions conforme a les mateixes, en el Butlletí oficial de la Província de Girona.</mark> 
 

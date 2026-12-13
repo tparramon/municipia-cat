@@ -81,7 +81,6 @@ Aquest crèdit extraordinari es finançarà amb baixes d’altres aplicacions pr
 
 A l’expedient hi consta la memòria d’alcaldia amb el detall dels crèdits a incorporar i el seu finançament. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 2
 
@@ -116,7 +115,6 @@ Finançament:
 
 Baixes o anul·lacions en concepte de despeses: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 3
 
@@ -149,7 +147,6 @@ Intervencions : En compliment de l’article 110 d) i g) del Decret Legislatiu 2
 
 El Sr. Alcalde diu que comencem la sessió extraordinària del Ple (modalitat de crèdit extraordinari) 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 4
 
@@ -179,7 +176,6 @@ Dono fe del seu contingut.                                        Vist-i-plau La
 
 Essent les 18:30 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 5
 

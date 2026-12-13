@@ -71,7 +71,6 @@ D'acord amb el que es disposa en la memòria social de la Modificació puntual d
 
 <!-- pàgina 2 -->
 
-Dilluns, 25 de juliol de 2016 
 
 
 ## 4. REQUISITS I CONDICIONS D'ACCÉS. 
@@ -130,7 +129,6 @@ f) En cas de no estar legalment obligat a presentar la declaració de renda cald
 
 <!-- pàgina 3 -->
 
-Dilluns, 25 de juliol de 2016 
 
 
 - Informe de vida laboral actualitzat. 
@@ -188,7 +186,6 @@ Les puntuacions corresponents a les situacions descrites en aquest apartat, en c
 
 <!-- pàgina 4 -->
 
-Dilluns, 25 de juliol de 2016 
 
 
 - Altres supòsits en que no es disposi d'habitatge (8 punts). 
@@ -250,7 +247,6 @@ La publicació de les llistes en el taulell d'anuncis i a la pàgina web de l'aj
 
 <!-- pàgina 5 -->
 
-Dilluns, 25 de juliol de 2016 
 
 
 ## 8.4. Llista d'espera. 
@@ -296,7 +292,6 @@ En el cas que la desestimació del recurs de reposició es produís per silenci 
 
 <!-- pàgina 6 -->
 
-Dilluns, 25 de juliol de 2016 
 
 
 termini per a la interposició del recurs contenciós administratiu serà de sis mesos a comptar des de l'endemà del dia en que el referit recurs de reposició s'entengui desestimat. 

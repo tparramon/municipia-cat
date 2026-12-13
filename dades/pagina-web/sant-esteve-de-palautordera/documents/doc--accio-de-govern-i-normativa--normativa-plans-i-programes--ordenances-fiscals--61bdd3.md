@@ -86,7 +86,6 @@ Les exempcions previstes a les lletres f) i g) no seran aplicables als subjectes
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 3 -->
 
@@ -123,7 +122,6 @@ S'estableix una bonificació del 50 per cent de la quota de l'impost a favor del
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 4 -->
 
@@ -172,7 +170,6 @@ L’antiguitat del vehicle es comptarà des de la data de fabricació; si aquest
 
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 5 -->
 
@@ -213,7 +210,6 @@ No obstant això, a efectes d'aplicació del prorrateig de la quota en els supò
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 6 -->
 
@@ -242,7 +238,6 @@ Les modificacions del padró de l'impost es fonamentaran en les dades dels vehic
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 7 -->
 
@@ -275,7 +270,6 @@ b) Si la quantia ingressada excedís del deute correcte, l’ORGT comunicarà al
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 8 -->
 
@@ -310,7 +304,6 @@ Així mateix, la quantia i l’abast del benefici fiscal seran, per a cada exerc
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 9 -->
 
@@ -325,5 +318,4 @@ Les modificacions produïdes per Llei de Pressupostos Generals de l’Estat o al
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 

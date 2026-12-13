@@ -68,7 +68,6 @@ d) Regular les matèries que necessitin concreció o desenvolupament per part de
 
 <!-- pàgina 29 -->
 
-Divendres, 30 de desembre de 2016 
 
 
 2. Aquest acord es notificarà a l'interessat, indicant-li que es posa de manifest l'expedient i concedint-li un termini de 15 dies perquè al·legui tot allò que consideri convenient i presenti els justificants, documents i proves que consideri oportuns. 
@@ -112,7 +111,6 @@ Primera.- S'autoritza l'Alcalde per a dictar totes les instruccions que siguin n
 
 <!-- pàgina 30 -->
 
-Divendres, 30 de desembre de 2016 
 
 
 Segona.- Aquesta ordenança fiscal aprovada pel Ple en sessió celebrada a Tavertet, a dos de novembre de 2016 començarà a regir el dia 1r de l'any 2017 i continuarà vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats restaran vigents. 
@@ -162,7 +160,6 @@ En el cas de béns immobles de característiques especials, quan la condició de
 
 <!-- pàgina 38 -->
 
-Divendres, 30 de desembre de 2016 
 
 
 2. Contra els actes de gestió tributària, competència de l'Ajuntament, els interessats poden formular recurs de reposició, previ al contenciós administratiu, en el termini d'un mes a comptar des de l'endemà al de la notificació expressa o al de la finalització del període d'exposició pública dels padrons corresponents. 
@@ -202,7 +199,6 @@ Disposició addicional.- Modificació dels preceptes de l'ordenança i de les re
 
 <!-- pàgina 39 -->
 
-Divendres, 30 de desembre de 2016 
 
 
 Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
@@ -304,7 +300,6 @@ També, i en el cas de baixa per cessament en l'exercici de l'activitat, les quo
 
 <!-- pàgina 44 -->
 
-Divendres, 30 de desembre de 2016 
 
 
 ## Article 11.- Règim de declaració i d'ingrés 
@@ -398,7 +393,6 @@ Article 4.- Beneficis fiscals de concessió obligatòria i quantia fixa.
 
 <!-- pàgina 49 -->
 
-Divendres, 30 de desembre de 2016 
 
 
 Les modificacions del padró es fonamentaran en les dades del Registre Públic de Trànsit i en la comunicació de la Prefectura de Trànsit relativa a altes, baixes, transferències i canvis de domicili. Tanmateix, es podran incorporar també altres informacions sobre baixes i canvis de domicili de què pugui disposar l'Ajuntament. 
@@ -440,7 +434,6 @@ Totes les actuacions de gestió i recaptació que dugui a terme l'Organisme de G
 
 <!-- pàgina 50 -->
 
-Divendres, 30 de desembre de 2016 
 
 
 a) Assistència en la realització de declaracions en supòsits d'alta, baixa, transferència del vehicle i canvi de domicili del titular. 
@@ -492,7 +485,6 @@ d) Expropiació forçosa.
 
 <!-- pàgina 58 -->
 
-Divendres, 30 de desembre de 2016 
 
 
 1. Els òrgans gestors comprovaran que l'autoliquidació s'hagi efectuat mitjançant l'aplicació correcta de les normes d'aquesta Ordenança i, per tant, que els valors atribuïts i les bases i quotes obtingudes són les resultants d'aquestes normes. 
@@ -574,7 +566,6 @@ L'impost sobre construccions, instal·lacions i obres és un tribut indirecte el
 
 <!-- pàgina 62 -->
 
-Divendres, 30 de desembre de 2016 
 
 
 Article 9è.- Règim de declaració i d'ingrés. 
@@ -608,7 +599,6 @@ A aquests efectes, la data de finalització de les construccions, instal·lacion
 
 <!-- pàgina 63 -->
 
-Divendres, 30 de desembre de 2016 
 
 
 En el cas que de la liquidació resultés un import a retornar, s'ordenarà la devolució en el termini previst a l'article 31 de la Llei general tributària. 
@@ -710,7 +700,6 @@ Pr: Pressupost de referència, que serà la suma de les valoracions parcials.
 
 <!-- pàgina 66 -->
 
-Divendres, 30 de desembre de 2016 
 
 
 ## 1. COEFICIENT TIPOLÒGIC (Ct). 
@@ -761,7 +750,6 @@ Article 4t.- Responsables i successors.
 
 <!-- pàgina 67 -->
 
-Divendres, 30 de desembre de 2016 
 
 
 ## Article 5è.- Beneficis fiscals. 

@@ -86,7 +86,6 @@ A efectes de l’aplicació de l’exempció prevista en aquesta lletra, es tind
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 3 -->
 
@@ -117,7 +116,6 @@ E) Els organismes públics d’investigació i els establiments d’ensenyament 
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 4 -->
 
@@ -152,7 +150,6 @@ f) Les federacions i associacions de les entitats sense finalitats lucratives a 
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 5 -->
 
@@ -179,7 +176,6 @@ No s’aprova cap.
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 6 -->
 
@@ -218,7 +214,6 @@ Quan al moment de practicar la liquidació es desconegui l’import net del volu
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 7 -->
 
@@ -254,7 +249,6 @@ També, i en el cas de baixa per cessament en l'exercici de l'activitat, les quo
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 8 -->
 
@@ -287,7 +281,6 @@ Per delegació del Ministeri d'Hisenda, l'Ajuntament o l’Ens al qual hagi dele
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 9 -->
 
@@ -312,7 +305,6 @@ Les modificacions produïdes per Llei de Pressupostos Generals de l'Estat o altr
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 10 -->
 
@@ -336,5 +328,4 @@ C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fa
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 

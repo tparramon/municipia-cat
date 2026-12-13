@@ -91,7 +91,6 @@ _Pàg.:_
 
 **Ajuntament de Centelles** 
 
-_Data obtenció:_ 31 / 01 / 2019 
 
 Període des d 01/01/2018 fins 31/12/2018 
 
@@ -159,9 +158,7 @@ _Pàg.:_ 2
 
 **Ajuntament de Centelles** 
 
-_Data obtenció:_ 31 / 01 / 2019 
 
-Període des d 01/01/2018 
 
 fins 31/12/2018 
 
@@ -229,9 +226,7 @@ _Pàg.:_ 3
 
 **Ajuntament de Centelles** 
 
-_Data obtenció:_ 31 / 01 / 2019 
 
-Període des d 01/01/2018 
 
 fins 
 

@@ -46,7 +46,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL270923 
 
 **<mark>16.- EXPEDIENT 2504/2023. DESPESA COMPRA I INSTAL·LACIÓ DE MAQUINÀRIA PER A LA CUINA DEL CASAL. 17.- EXPEDIENT 543/2023. CONTRACTACIÓ SERVEI DE DEFINICIÓ DEL NOU SERVEI DE NETEJA VIÀRIA I LA REDACCIÓ DELS PLECS DE PRESCRIPCIONS TÈCNIQUES.</mark>** 
 
@@ -74,7 +73,6 @@ JGL270923
 
 <!-- pàgina 3 -->
 
-JGL270923 
 
 ## **<mark>2.- EXPEDIENT 2522/2023. PROPOSTA DE DESPESA - RELACIÓ DE FACTURES.</mark>** 
 
@@ -112,7 +110,6 @@ JGL270923
 
 <!-- pàgina 4 -->
 
-JGL270923 
 
 <mark>1350.</mark> 
 
@@ -150,7 +147,6 @@ JGL270923
 
 <!-- pàgina 5 -->
 
-JGL270923 
 
 ## **<mark>ACORDA:</mark>** 
 
@@ -188,7 +184,6 @@ JGL270923
 
 <!-- pàgina 6 -->
 
-JGL270923 
 
 <mark>de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -224,7 +219,6 @@ JGL270923
 
 <!-- pàgina 7 -->
 
-JGL270923 
 
 <mark>Autoritzar, a petició de la Coordinadora de Serveis Socials, l'expedició d'un pagament a justificar a càrrec de l'aplicació pressupostària</mark> _<mark>2310-48010 "Ajuts Socials"</mark>_ <mark>per import de cent cinquanta euros (150,00 euros) a favor de la Sra. Marta Serlavós Serra, Coordinadora de Serveis Socials, per atendre despeses derivades de petits imprevistos i urgències de l'Àrea de Serveis Socials, d'acord amb l'informe favorable d'Intervenció.</mark> 
 
@@ -258,7 +252,6 @@ JGL270923
 
 <!-- pàgina 8 -->
 
-JGL270923 
 
 <mark>Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48010 del pressupost vigent, "Ajuts Socials", una despesa de 250,00 euros per ajut en concepte de despeses bàsiques.</mark> 
 
@@ -290,7 +283,6 @@ JGL270923
 
 <!-- pàgina 9 -->
 
-JGL270923 
 
 <mark>La Junta de Govern Local ACORDA:</mark> 
 
@@ -330,7 +322,6 @@ JGL270923
 
 <!-- pàgina 10 -->
 
-JGL270923 
 
 <mark>1 alzina morta a Can Tramuntana, a favor d' Ambitec Servicios Ambientales S.A.U., per un import de 2.952,40 euros IVA inclòs, de conformitat amb l’oferta presentada per registre en data 19/09/2023.</mark> 
 
@@ -366,7 +357,6 @@ JGL270923
 
 <!-- pàgina 11 -->
 
-JGL270923 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -404,7 +394,6 @@ JGL270923
 
 <!-- pàgina 12 -->
 
-JGL270923 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 , de 20 de juny, que atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -438,7 +427,6 @@ JGL270923
 
 <!-- pàgina 13 -->
 
-JGL270923 
 
 ## **<mark>Fonaments de dret</mark>** 
 
@@ -470,7 +458,6 @@ JGL270923
 
 <!-- pàgina 14 -->
 
-JGL270923 
 
 <mark>Vist l’informe d’inici d’expedient de data  19 de setembre de 2023 per al lloguer d’un autocar per fer una sortida al Liceu Barcelona</mark> 
 
@@ -508,7 +495,6 @@ JGL270923
 
 <!-- pàgina 15 -->
 
-JGL270923 
 
 ## **<mark>CALENDARIS I PUNTS DE LLIBRE 2024 DE LES BIBLIOTEQUES DEL MARESME.</mark>** 
 
@@ -544,7 +530,6 @@ JGL270923
 
 <!-- pàgina 16 -->
 
-JGL270923 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures: 220230008035</mark> 
 
@@ -581,7 +566,6 @@ JGL270923
 
 <!-- pàgina 17 -->
 
-JGL270923 
 
 
 ## **<mark>23.- EXPEDIENT 2017/2023. RENÚNCIA D'UNA LLICÈNCIA URBANÍSTICA</mark>** 
@@ -622,7 +606,6 @@ JGL270923
 
 <!-- pàgina 18 -->
 
-JGL270923 
 
 
 ## **<mark>25.- EXPEDIENT 2492/2023. APORTACIÓ AL FONS CATALÀ DE COOPERACIÓ AL DESENVOLUPAMENT PER A LA POBLACIÓ VÍCTIMA DEL TERRATRÈMOL AL MARROC.</mark>** 
@@ -649,7 +632,6 @@ JGL270923
 
 <!-- pàgina 19 -->
 
-JGL270923 
 
 <mark>i el compromís amb la solidaritat activa de la ciutadania i de les seves organitzacions a la societat civil, compromeses en el mateix esforç de solidaritat i cooperació transformadora.</mark> 
 
@@ -721,7 +703,6 @@ _<mark>El titular haurà de satisfer a l'administració municipal l'import de la
 
 <!-- pàgina 21 -->
 
-JGL270923 
 
 <mark>de vegetació invasora a la Riera d’en Font i al Torrent de Montcerdà, a Tiana, es determinen els criteris de valoració de les ofertes, la classificació del contractista, el termini d'execució dels treballs i els següents aspectes econòmics:</mark> 
 
@@ -749,7 +730,6 @@ JGL270923
 
 <!-- pàgina 22 -->
 
-JGL270923 
 
 <mark>Segon. Aprovar els Plecs de clàusules administratives particulars que, juntament amb els plecs de prescripcions tècniques particulars i la memòria justificativa de la necessitat del contracte, hauran de regir el present contracte.</mark> 
 
@@ -783,7 +763,6 @@ JGL270923
 
 <!-- pàgina 23 -->
 
-JGL270923 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -815,7 +794,6 @@ JGL270923
 
 <!-- pàgina 24 -->
 
-JGL270923 
 
 <mark>En base als antecedents exposats la Junta de Govern Local  formula la següent PROPOSTA DE RESOLUCIÓ:</mark> 
 

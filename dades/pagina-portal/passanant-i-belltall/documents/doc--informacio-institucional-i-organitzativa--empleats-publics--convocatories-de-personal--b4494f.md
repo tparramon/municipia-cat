@@ -64,7 +64,6 @@ Les funcions del lloc de treball seran les corresponents al grup/subgrup profess
 
 - Realització de qualsevol altra tasca afí a l’àrea. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 3 -->
 
@@ -100,7 +99,6 @@ Es valoraran coneixements de comptabilitat municipal, procediments de contractac
 
 - <u>Període de prova: dos (2) mesos (art. 14 ET)</u> 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 4 -->
 
@@ -120,7 +118,6 @@ b) Posseir la capacitat funcional per a realitzar les tasques.
 
 Les persones aspirants que tinguin alguna discapacitat física s’atendran al que estableix l’article 38.3, segon paràgraf, de la Llei 13/1982, de 7 d’abril 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 5 -->
 
@@ -138,7 +135,6 @@ La prova, si escau, s’ha de qualificar d’apte/a o no apte/a, i és necessari
 
 El requisit del coneixement de català es pot complir i s'ha d'acreditar, com a màxim, fins al moment d'inici de la prova de català esmentada en el paràgraf anterior. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 6 -->
 
@@ -160,7 +156,6 @@ nivell C2
 
 En cas que les persones aspirants no puguin acreditar documentalment la possessió d’un coneixement adequat del castellà, han de superar, com a fase prèvia, una prova o l’exercici de coneixements orals i escrits de llengua castellana. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 7 -->
 
@@ -186,7 +181,6 @@ Les sol·licituds que es presentin d’acord amb el que preveu l’art. 16 de la
 
 En el cas de que s’opti per presentar la documentació presencialment a les oficines de l’ajuntament, prèviament s’haurà comunicar via telefònica al següent número 644020878. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 8 -->
 
@@ -218,7 +212,6 @@ Per poder valorar els treballs desenvolupats, tant al Sector Públic com al Sect
 
 En quant a la formació complementària (jornades, cursos i seminaris d’especialització, etc.), s’hauran d’acreditar mitjançant certificat del centre emissor en el que s’especifiqui la durada en hores o en crèdits, l’assistència i/o aprofitament. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 9 -->
 
@@ -240,7 +233,6 @@ Pel sol fet de concórrer a la convocatòria s’entén que els aspirants accept
 
 Els successius anuncis es publicaran exclusivament al tauler d’anuncis i a la seu electrònica de l’Ajuntament. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 10 -->
 
@@ -262,7 +254,6 @@ En l’esmentada resolució s’han d’indicar els llocs en què es troben expo
 
 Si el Tribunal així ho estima convenient, com a mesura d’agilització del procés selectiu, es podrà disposar la realització en el mateix dia de la prova de llengua catalana i de la prova de llengua castellana i/o de les entrevistes i/o d’altres mèrits que requereixin la presència de les persones participants. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 11 -->
 
@@ -290,7 +281,6 @@ PRESIDENT : Un funcionari d’igual o superior categoria i el seu suplent. VOCAL
 
 SECRETARI/ÀRIA: Un funcionari d’igual o superior categoria i el seu suplent. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 12 -->
 
@@ -308,7 +298,6 @@ Els membres dels Tribunals qualificadors es poden abstenir i les persones aspira
 
 La possibilitat de recusació és extensiva als membres assessors del Tribunal des del moment de la seva incorporació. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 13 -->
 
@@ -326,7 +315,6 @@ De cada sessió s’aixecarà Acta per la secretaria que especificarà les perso
 
 Durant la realització de les proves de català i castellà, o en el seu cas, durant la realització d’entrevistes o d’altres mèrits que requereixin de presencialitat, en qualsevol moment les persones membres dels Tribunals qualificadors poden requerir a les persones aspirants l’acreditació de la seva identitat mitjançant la presentació de qualsevol document oficial identificatiu. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 14 -->
 
@@ -348,7 +336,6 @@ Segona part: S’hi avaluarà l’expressió oral amb la lectura en veu alta d�
 
 La durada màxima d’aquesta prova serà determinada pel Tribunal qualificador. El resultat de l’exercici serà d’APTE/A o de NO APTE/A. Els aspirants que no obtinguin la qualificació d’apte quedaran eliminats d’aquest procés de selecció. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 15 -->
 
@@ -374,7 +361,6 @@ La puntuació final de la fase de concurs serà la suma de tots els punts obting
 
 En aquesta fase es valoraran els mèrits que els/les aspirants hagin al·legat i acreditat documentalment, d’acord amb el barem següent: 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 16 -->
 
@@ -408,7 +394,6 @@ Per cada mes complet.........................0,20 punts.
 
 <mark>En cas de computar-se com a serveis prestats els realitzats en grups professionals de personal laboral, seran també objecte de valoració els serveis prestats com a personal indefinit no fix i els prestats amb contractes formatius de treball regulats en l’article 11 del Text refós de la Llei de l’Estatut dels treballadors, aprovat pel Reial decret legislatiu 2/2015, de 23 d’octubre. No seran objecte de valoració altres tipus de prestacions com la dels becaris.</mark> 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 17 -->
 
@@ -440,7 +425,6 @@ SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2
 
 Total puntuació màxima .....10 punts 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 18 -->
 
@@ -464,7 +448,6 @@ No es tindran en compte els cursos en els quals no figurin les hores realitzades
 
 Puntuació màxima .....  5 punts 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 19 -->
 
@@ -496,7 +479,6 @@ Es comptarà el nivell més elevat.
 
 Puntuació màxima: 0,5 punts 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 20 -->
 
@@ -528,7 +510,6 @@ El Tribunal de selecció proposarà a la presidència de la Corporació el nomen
 
 En cas d’empat, s’acudirà per dirimir-lo a la puntuació atorgada als mèrits enunciats en la Base Setena per l’ordre establert. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 21 -->
 
@@ -548,7 +529,6 @@ En aquest sentit, a més dels originals o còpies compulsades o autèntiques de 
 
 2n. La capacitat funcional s’haurà d’acreditar mitjançant la presentació de Certificat mèdic oficial acreditatiu de no patir cap malaltia ni defecte físic o psíquic que impossibiliti el desenvolupament de les tasques pròpies dels llocs a cobrir, expedit dins els tres mesos anteriors a la seva presentació. Les persones aspirants discapacitades proposades hauran d'aportar un informe de l’equip de valoració multiprofessional competent que acrediti el tipus i grau de discapacitat que presenten, així com la capacitat funcional per al desenvolupament de les funcions pròpies de la plaça en els termes previstos al Decret 66/1999, de 9 de març. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 22 -->
 
@@ -566,7 +546,6 @@ Les persones aspirants que dintre del termini indicat no presentin la documentac
 
 En aquest cas, la presidència ha de dur a terme el nomenament de les persones que havent superat el procés selectiu compleixin tots els requisits indicats i tinguin la següent puntuació més alta i tinguin cabuda en el nombre de places convocades, a conseqüència de l’anul·lació. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 23 -->
 
@@ -588,7 +567,6 @@ Un cop publicat el nomenament del personal funcionari, les persones aspirants af
 
 Les persones aspirants que injustificadament no s'incorporin al servei de la corporació perdran tots els drets derivats del procés de selecció i del nomenament subsegüent com a funcionaris de carrera. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 24 -->
 
@@ -606,7 +584,6 @@ El nomenament com a personal funcionari de carrera serà publicat al Butlletí O
 
 La manca de jurament o promesa o de la presa de possessió en els terminis normativament establerts, llevat de casos de força major, comportarà la pèrdua de tots els drets. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 25 -->
 
@@ -626,7 +603,6 @@ Quan sorgeixi una necessitat de personal es contactarà la persona que tingui ma
 
 - Quan un empleat/da temporal finalitzi la seva relació de serveis s’incorporarà de nou a la borsa en la mateixa posició que tenia sempre i quan la valoració de l’Ens hagi estat favorable i supeditada, en tot cas, al compliment de la normativa corresponent de durada màxima de les relacions laborals/funcionarials temporals. A aquest efecte l’Ens emetrà, si escau, un informe sobre la idoneïtat de la prestació dels serveis i el manteniment de la persona a la borsa un cop finalitzada la relació de serveis. Els informes negatius que  s’emetin  sobre  la prestació  del  servei dels  empleats/ades es trametran a l’empleat/ada a fi i efecte d’al·legacions. Posteriorment l’Ens resoldrà sobre l’exclusió o no de la persona a la borsa. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 26 -->
 
@@ -646,7 +622,6 @@ Seran causes d’exclusió de la borsa de treball:
 
 - Haver estat impossible la localització de la persona en tres propostes de treball amb el benentès que és d’exclusiva responsabilitat d’aquesta facilitar una adreça de correu electrònic i telèfon, i comunicar els canvis que s’hi produeixin. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 27 -->
 
@@ -684,7 +659,6 @@ Les sol·licituds que es presentin durant la vigència d’aquestes bases passar
 
 - <mark>Reial decret-llei 14/2021, de 6 de juliol, de mesures urgents per a la reducció de la temporalitat en l’ocupació pública.</mark> 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 28 -->
 
@@ -716,7 +690,6 @@ Totes les comunicacions derivades de la convocatòria s’efectuaran mitjançant
 
 - b) <mark>Recurs contenciós administratiu davant els Jutjats contenciosos administratius de Tarragona en el termini de dos mesos des de la recepció de la present notificació a l’empara de l’establert a l’art. 46 de la Llei 29/1998, de 13 de juliol, reguladora de la jurisdicció contenciosa administrativa.</mark> 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 29 -->
 
@@ -728,7 +701,6 @@ SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2
 
 No obstant això, podrà interposar-se qualsevol altre recurs que s’estimi més adient per a la defensa dels respectius drets. La qual cosa es fa pública per a general coneixement de les persones interessades i als efectes oportuns. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 30 -->
 
@@ -756,7 +728,6 @@ SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2
 
 11. <mark>La contractació administrativa: concepte i fonts. Principis bàsics de la Llei de contractes de les administracions públiques. Àmbit d’aplicació subjectiva. Classificació dels contractes. La selecció del contractista. Drets i obligacions del contractista i de l'Administració.</mark> 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 31 -->
 
@@ -780,7 +751,6 @@ SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2
 
 21. <mark>Transparència i els drets i garanties de l’administrat.</mark> 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 32 -->
 
@@ -812,7 +782,6 @@ Que vista la convocatòria per cobrir un lloc de treball d’auxiliar administra
 
 Que DECLARO sota jurament que no he estat inhabilitat per a l'exercici de les funcions públiques, ni he estat separat/da, mitjançant expedient disciplinari del servei de cap administració pública i que no pateixo cap malaltia ni estic afectat per cap impediment físic o psíquic que impossibiliti el normal exercici de les funcions pròpies de la plaça a proveir. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 33 -->
 
@@ -824,7 +793,6 @@ Signatura
 
 Sr. Alcalde de l'Ajuntament de Passanant i Belltall 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 34 -->
 
@@ -838,7 +806,6 @@ SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2
 
 (Indicar: institució, activitat, data inici i final<sup>**i**</sup> **,** jornada i torn) 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 35 -->
 
@@ -850,14 +817,12 @@ SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2
 
 (Indicar: tipus de curs, hores lectives, i empresa o institució a on s’ha realitzat) 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 36 -->
 
 <!-- Start of picture text -->
  Titulacions de cicles formatius de grau i graus universitaris relacionats amb disseny gràfic,<br>promoció turística i la comunicació<br>(Indicar: tipus de cicle, nota)<br>Coneixement de llengua catalana<br>(Indicar: Data del certificat de llengua catalana nivell C2 del MERC)<br>Acreditació de competència en tecnologia de la informació i la comunicació ACTIC<br>(Indicar: Nivell)<br>ESPECIFICACIONS QUANT A LA UTILITZACIÓ D’AQUESTA PLANTILLA<br><!-- End of picture text -->
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 
 <!-- pàgina 37 -->
 
@@ -871,5 +836,4 @@ Adolf Barceló Penas Secretari-interventor
 
 i  Format de data: dd/mm/aaaa. Exemple: 01/01/2019. ii  Format de data: dd/mm/aaaa. Exemple: 01/01/2019. 
 
-SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 02/05/2023 a les 11:18:28
 

@@ -52,7 +52,6 @@ El Secretari  procedeix a donar lectura de l’esborrany de l’acta de la sessi
 
 <!-- pàgina 2 -->
 
-JGL140319 
 
 # **2.- ASSUMPTES DE TRÀMIT.** 
 
@@ -80,7 +79,6 @@ Junts Tiana sol·licita autorització per ocupar la via pública, segons relaci�
 
 <!-- pàgina 3 -->
 
-JGL140319 
 
 adjudicació acordada per la Junta de Govern Local el dia 8 de novembre de 2018. (Exp. 1738/18). 
 
@@ -110,7 +108,6 @@ adjudicació acordada per la Junta de Govern Local el dia 8 de novembre de 2018.
 
 <!-- pàgina 4 -->
 
-JGL140319 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _1522-22701 “Prestació Serveis de Manteniment”,_ una despesa de 1.910,11 euros a PROYSAT,  per a la instal·lació de l'alarma del nou local del CAU. 
 
@@ -134,7 +131,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 5 -->
 
-JGL140319 
 
 - **Exp. 542/19.-** Autoritzar a H.C.R., per realitzar treballs consistents en la reparació de terrassa 4 m2. 
 
@@ -164,7 +160,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 6 -->
 
-JGL140319 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -192,7 +187,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 7 -->
 
-JGL140319 
 
 # **5.- CONVENI AMB L’AGRUPACIÓ AMICS DE LA SARDANA** 
 
@@ -220,7 +214,6 @@ JGL140319
 
 <!-- pàgina 8 -->
 
-JGL140319 
 
 Atès que la Junta de Govern Local a la sessió celebrada el dia 8 de novembre de 2018 va adjudicar el contracte menor per a la prestació del servei de classes d’anglès a l’Escola Timó, durant el curs 2018-2019 (del 12 de novembre de 2018 al 21 de juny de 2019) a Adela Iliescu. 
 
@@ -248,7 +241,6 @@ Atès que la Junta de Govern Local a la sessió celebrada el dia 1 de febrer de 
 
 <!-- pàgina 9 -->
 
-JGL140319 
 
 J.M. M.M. d’una finca sita al Carrer Santa Maria , consistent en segregar una finca de 63,8225 m2 , amb un reste de 59,2523m2. (exp. 616/16). 
 
@@ -272,7 +264,6 @@ Atès que aprovat inicialment per la Junta de Govern Local el dia 11 d’octubre
 
 <!-- pàgina 10 -->
 
-JGL140319 
 
 Atès que aquesta al·legació va ser  informada pels serveis tècnics de l’Àrea Metropolitana de Barcelona i resolta per acord de la Junta de Govern Local de 13 de desembre de 2018, estimant-la parcialment en la forma següent: 
 
@@ -296,7 +287,6 @@ El recurs de reposició ha estat informat pels serveis tècnics de l’Àrea Met
 
 <!-- pàgina 11 -->
 
-JGL140319 
 
 banda, això obligaria a actuar en la zona del “marge peu” de totes les façanes de les finques del carrer, ja que al baixar la cota respecte d’aquest punt,  aquestes façanes quedarien totes descarnades. 
 

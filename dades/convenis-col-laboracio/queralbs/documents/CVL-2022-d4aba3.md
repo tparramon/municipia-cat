@@ -75,7 +75,6 @@ MARIA IMMACULADA CONSTANS RUIZ (10/06/2022 17:09)
 
 ss
 
-7 Consell Comarcal
 ar del Ripollès
 
 Concretament es va aprovar la modificació de les clàusules 5.1, 5.2. 5.3 i 7.1 del Conveni de
@@ -125,8 +124,6 @@ Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 7
 
 <!-- pàgina 3 -->
 
-7 Consell Comarcal
-ar del Ripollès
 
 SETÈ.- DRETS Il OBLIGACIONS DE L'AJUNTAMENT
 
@@ -169,13 +166,10 @@ quatre anys, des del dia 1 de desembre de 2023 fins el dia 30 de novembre de 202
 
 Aquests terminis no es podran prorrogar.
 
-Consell Comarcal del Ripollès - NIF: P67/00004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 70 26 54 : ccripolles Oripolles.cat
 
 <!-- pàgina 4 -->
 
 Consell Comarcal
-ar del Ripollès
 
 Segona.- Àmbit d'aplicació
 
@@ -186,5 +180,3 @@ len prova de conformitat, les parts signen aquest document i a un sol efecte
 
 Signat i datat electrònicament
 
-Consell Comarcal del Ripollès - NIF: P67/00004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 70 26 54 : ccripolles Oripolles.cat

@@ -47,7 +47,6 @@ JGL210421
 
 <!-- pàgina 2 -->
 
-JGL210421 
 
 # **<mark>11.CESSIÓ TERRENY INSTAL.LACIÓ CENTRES TRANSFORMACIÓ PP VESSANTS II</mark>** 
 
@@ -69,7 +68,6 @@ JGL210421
 
 <!-- pàgina 3 -->
 
-JGL210421 
 
 <mark>El Sr. Jaume Dabra s’absté d’intervenir en aquest tema.</mark> 
 
@@ -87,7 +85,6 @@ JGL210421
 
 <!-- pàgina 4 -->
 
-JGL210421 
 
 # **<mark>3.- LLICÈNCIES D’OBRES.</mark>** 
 
@@ -115,7 +112,6 @@ JGL210421
 
 <!-- pàgina 5 -->
 
-JGL210421 
 
 - <mark>40 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost).</mark> 
 
@@ -141,7 +137,6 @@ JGL210421
 
 <!-- pàgina 6 -->
 
-JGL210421 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -167,7 +162,6 @@ JGL210421
 
 <!-- pàgina 7 -->
 
-JGL210421 
 
 <mark>Si fos necessari muntar una bastida caldrà sol·licitar un permís específic acompanyada d’un assumeix de direcció visat.</mark> 
 
@@ -193,7 +187,6 @@ JGL210421
 
 <!-- pàgina 8 -->
 
-JGL210421 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -221,7 +214,6 @@ JGL210421
 
 <!-- pàgina 9 -->
 
-JGL210421 
 
 <mark>als efectes que disposa el decret 89/2010 de 29 de juny.</mark> 
 
@@ -251,7 +243,6 @@ JGL210421
 
 <!-- pàgina 10 -->
 
-JGL210421 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -278,7 +269,6 @@ JGL210421
 
 <!-- pàgina 11 -->
 
-JGL210421 
 
 <mark>Caldrà aportar una fiança de 150 euros, en concepte de gestió de residus als efectes que disposa el decret 89/2010 de 29 de juny.</mark> 
 
@@ -308,7 +298,6 @@ JGL210421
 
 <!-- pàgina 12 -->
 
-JGL210421 
 
 <mark>mitjançant la liquidació adjunta.</mark> 
 
@@ -334,7 +323,6 @@ JGL210421
 
 <!-- pàgina 13 -->
 
-JGL210421 
 
 <mark>1.- Les tanques no fixes amb fil pastor són tanques formades per un únic filferro que es situa paral·lel al terreny a una alçada entre 80 i 120 cm i es subjecta mitjançant pals de fusta o bé lligat directament a l’arbre. Aquesta tanca pot anar electrificada o no.</mark> 
 
@@ -358,7 +346,6 @@ JGL210421
 
 <!-- pàgina 14 -->
 
-JGL210421 
 
 <mark>del pressupost).</mark> 
 
@@ -386,7 +373,6 @@ A proposta de la Regidoria d'Esports, s'acorda:
 
 <!-- pàgina 15 -->
 
-JGL210421 
 
 - Autoritzar a Duet Sports Jordí Marí, la utilització de la zona d’entrenament de porters annexa al terreny de joc , del camp de futbol municipal,  els dimecres i divendres, de 9:30 a 10:30, amb la finalitat de poder donar servei a activitats dirigides als usuaris, actualment afectades per les restriccions de la covid19, com aforaments del 30% en espais tancats. Aquesta autorització no comprèn ni els vestidors ni els lavabos. 
 
@@ -418,7 +404,6 @@ _- Obra 6: Inversions derivades dels pressupostos participatius: 100.000 euros."
 
 <!-- pàgina 16 -->
 
-JGL210421 
 
 Constatat que la suma dels projectes d'inversions dona 432.749,96 i l'anualitat concedida l'ay 2021 és de 432.748,96 euros, s'acorda modificar l'acord anterior, i sol·licitar de l'Àrea Metropolitana de Barcelona que l'obra núm. 4, sigui la següent: 
 
@@ -446,7 +431,6 @@ Donar trasllat a l'Àrea Metropolitana de Barcelona per a la seva modificació.
 
 <!-- pàgina 17 -->
 
-JGL210421 
 
 # **9.- CONTRACTE MENOR SERVEIS ESTERILITZACIÓ DE GATS I GATES.** 
 
@@ -473,7 +457,6 @@ JGL210421
 
 <!-- pàgina 18 -->
 
-JGL210421 
 
 <mark>juny i juliol, de 10 a 20 hores. De dilluns a diumenge dels mesos d'agost i setembre, d'11 a 20 hores.</mark> 
 
@@ -496,7 +479,6 @@ JGL210421
 
 <!-- pàgina 19 -->
 
-JGL210421 
 
 <mark>I no havent més assumptes a tractar, s’aixeca la sessió essent les dotze i vint-i-cinc del migdia, i s’estén la present acta que jo, la Secretària, certifico.</mark>
 

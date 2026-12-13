@@ -175,7 +175,6 @@ Segon. Aprovar l'import dels ajuts concedits a les famílies beneficiàries, d'a
 
 Tercer. Disposar el pagament dels ajuts concedits a les famílies beneficiàries pels imports indicats en l'acord segon, d'acord amb el procediment comptable i pressupostari municipal, amb càrrec a la partida 3200-48000 Beques àrea d’educació de l’exercici vigent (A-2026-4843). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 3260/2026. APROVACIÓ DE LA CONVOCATÒRIA D’AJUTS ECONÒMICS INDIVIDUALS PER AL SERVEI DE MENJADOR ESCOLAR DE PRIMÀRIA PER AL CURS 2026-2027** 
 
@@ -211,7 +210,6 @@ Tercer. Publicar la convocatòria i les bases reguladores al tauler d’edictes 
 
 Quart. Notificar aquest acord als serveis municipals corresponents als efectes de la seva tramitació i execució. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **4.- EXPEDIENT 3372/2026. JUSTIFICACIÓ DE LA SUBVENCIÓ CONCEDIDA A L'ASSOCIACIÓ LA MUNTANYA** 
 
@@ -227,7 +225,6 @@ Tercer. Notificar la present resolució als serveis municipals competents als ef
 
 Quart. Notificar la present resolució a l'Associació La Muntanya. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 3370/2026. JUSTIFICACIÓ DE LA SUBVENCIÓ CONCEDIDA A LA COLLA GEGANTERA DE TIANA** 
 
@@ -249,7 +246,6 @@ Sisè. Notificar la present resolució al serveis competents als efectes de tram
 
 Setè. Notificar la present resolució a la Colla Gegantera de Tiana. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 945/2026. JUSTIFICACIÓ DE LA SUBVENCIÓ CONCEDIDA A LA FESTA DELS RACONS 2026** 
 
@@ -261,7 +257,6 @@ Tercer.- Efectuar el pagament del 30% restant de l’import total del conveni (2
 
 Quart- Notificar aquest acord a l’entitat beneficiària, als efectes oportuns. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 717/2026. JUSTIFICACIÓ DE LA SUBVENCIÓ CONCEDIDA A VISIGÒDIA 2026** 
 
@@ -271,7 +266,6 @@ Segon.- Efectuar el pagament del 30% restant de l’import total del conveni (2.
 
 Tercer.- Notificar aquest acord a l’entitat beneficiària, als efectes oportuns. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 3367/2026. JUSTIFICACIÓ DE LA SUBVENCIÓ CONCEDIDA A LA SOCIETAT RECREATIVA NOU PINS** 
 
@@ -295,7 +289,6 @@ Setè. Notificar la present resolució l’àrea competent als efectes de tramit
 
 Vuitè. Notificar la present resolució a la Societat Recreativa Els Nou Pins. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 3288/2026. JUSTIFICACIÓ DE LA SUBVENCIÓ CONCEDIDA L'AGRUPAMENT ESCOLTA I GUIA ROGER DE FLOR** 
 
@@ -313,7 +306,6 @@ Quart. Notificar la present resolució a les àrees competents als efectes de tr
 
 Cinquè. Notificar la resolució a l’entitat interessada. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 3371/2026. JUSTIFICACIÓ DE LA SUBVENCIÓ CONCEDIDA A LA PENYA BARCELONISTA DE TIANA** 
 
@@ -325,7 +317,6 @@ Tercer. Notificar la present resolució als serveis municipals competents als ef
 
 Quart. Notificar la present resolució a la Penya Barcelonista de Tiana. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 970/2025. JUSTIFICACIÓ DE LA SUBVENCIÓ CONCEDIDA A LA COLLA GEGANTERA I GRALLERA** 
 
@@ -337,7 +328,6 @@ Primer.- Aprovar la documentació presentada per la Colla Gegantera i Grallera i
 
 Segon.- Notificar aquest acord a l’entitat beneficiària, als efectes oportuns. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 3373/2026. JUSTIFICACIÓ DE LA SUBVENCIÓ CONCEDIDA AL COR VEUS VIRREINA** 
 
@@ -349,7 +339,6 @@ Tercer. Notificar la present resolució als serveis municipals competents als ef
 
 Quart. Notificar la present resolució al Cor de Veus de la Virreina. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- EXPEDIENT 3365/2026. JUSTIFICACIÓ DE LA SUBVENCIÓ CONCEDIDA L'ASSOCIACIÓ DE VEÏNS DE LA VIRREINA** 
 
@@ -371,7 +360,6 @@ Cinquè. Notificar la present resolució a les àrees competents als efectes de 
 
 Sisè. Notificar la resolució a les entitats interessades. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 3363/2026. JUSTIFICACIÓ DE LA SUBVENCIÓ CONCEDIDA A L'AULA D'EXTENSIÓ UNIVERSITÀRIA** 
 
@@ -387,7 +375,6 @@ Cinquè. Notificar la present resolució a les àrees competents als efectes de 
 
 Sisè. Notificar la resolució a les entitats interessades. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **15.- EXPEDIENT 1255/2025. JUSTIFICACIÓ DE LA SUBVENCIÓ CONCEDIDA A LA CREU ROJA A MONTGAT-TIANA** 
 
@@ -399,7 +386,6 @@ Primer.- Donar conformitat a la memòria d’activitats i justificació econòmi
 
 Segon.- Autoritzar i disposar, a petició de la Regidoria de Benestar Social, el pagament de 5.880,00 euros en concepte de liquidació (30% restant) del conveni de col·laboració, entre l’Ajuntament i l’entitat, corresponent a l’any 2025, amb càrrec a la partida pressupostària 2310 48010 CREU ROJA del pressupost 2025 (AD_202513480). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **16.EXPEDIENT 1340/2026. CONTRACTACIONS. SUBMINISTRAMENT I INSTAL·LACIÓ D’ESPAIS ACTIUS AL PARC JOAN ARMENGOL** 
 
@@ -411,7 +397,6 @@ Tercer. Aprovar una autorització de despesa per import de 43.299,85 euros (IVA 
 
 Tercer. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament en la forma prevista a l'article 135 de la LCSP per a que en el termini de 15 dies a comptar des de l’endemà de la publicació es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **17.EXPEDIENT 2762/2026. CONTRACTACIONS. SUBMINISTRAMENT I INSTAL·LACIÓ DE JOCS INFANTILS AL PARC DELS VESSANTS** 
 
@@ -427,7 +412,6 @@ Tercer. Aprovar una autorització de despesa per import de 42.097,58 euros (IVA 
 
 Tercer. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament en la forma prevista a l'article 135 de la LCSP per a que en el termini de 15 dies a comptar des de l’endemà de la publicació es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **18.- EXPEDIENT 2463/2026. DESPESA. LLOGUER I INSTAL·LACIÓ DE L’ENLLUMENAT DECORATIU NADALENC I DEL TAST TIANA 2026-2029** 
 
@@ -439,7 +423,6 @@ Tercer. Autoritzar una despesa per import de 77.904,64 euros (IVA inclòs) per a
 
 Tercer. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament de Tiana en la forma prevista a l'article 135 de la LCSP per a que en el termini de 15 dies naturals es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 15
 
@@ -455,7 +438,6 @@ Tercer. Designar Núria Darbra, arquitecta tècnica municipal, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD  2026-7494. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **20.- EXPEDIENT 2074/2026. DESPESA. PINTAT INTERIOR DE L’EDIFICI DE LA LLAR DE LES PERSONES GRANS** 
 
@@ -471,7 +453,6 @@ Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència 
 
 <!-- pàgina 17 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **21.- EXPEDIENT 1558/2026. DESPESA. SUBSTITUCIÓ DEL PAVIMENT DEL GIMNÀS DE LA LLAR DE LES PERSONES GRANS** 
 
@@ -483,7 +464,6 @@ Tercer. Designar Núria Darbra, arquitecta Tècnica Municipal, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-7495. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **22.- EXPEDIENT 338/2026. DESPESA. REFORÇ DE LA TANCA PERIMETRAL DE LA PISTA DE L’ESCOLA TIZIANA.** 
 
@@ -499,7 +479,6 @@ Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència 
 
 <!-- pàgina 18 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **23.- EXPEDIENT 2650/2026. DESPESA. SUBMINISTRAMENT I INSTAL·LACIÓ D'UNA ZONA D'OMBRA I PROTECCIÓ AL PATI DE L'ESCOLA LOLA ANGLADA** 
 
@@ -511,7 +490,6 @@ Tercer. Designar Lorena Soriano Sanchis, Arquitecta Municipal, responsable del c
 
 Quart. Comunicar a l'adjudicatari que ha d'incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-7506. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **24.- EXPEDIENT 1843/2026. DESPESA. OBRES D’ADEQUACIÓ DE LA ZONA INFANTIL DEL PARC SALVADOR ESPRIU** 
 
@@ -527,7 +505,6 @@ Tercer. Designar  Lorena Soriano, Arquitecta Municipal, responsable del contract
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-7504. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **25.- EXPEDIENT 3142/2026. DESPESA. REPARACIÓ DE LA CALÇADA EN DOS CARRERS DEL MUNICIPI AFECTADA PER LES ARRELS DE L'ARBRAT (AVINGUDA ONZE DE SETEMBRE I CARRER PAU GIRALT)** 
 
@@ -539,7 +516,6 @@ Tercer. Designar Núria Darbra, Arquitecta Tècnica Municipal, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-7515. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **26.- EXPEDIENT 3277/2026. DESPESA. ARRANJAMENT DE LA PISTA DEL PARC DE CAN PUIGCARBÓ** 
 
@@ -555,7 +531,6 @@ Tercer. Designar Agnès Colomer Alsina, tècnica d’Esports, responsable del co
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-7492. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **27.- EXPEDIENT 2142/2026. DESPESA. OBRES PER A LA MILLORA DEL CAMÍ DE CAN ROCA** 
 
@@ -567,7 +542,6 @@ Tercer. Designar Lorena Soriano, arquitecta municipal, responsable del contracte
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: 2142/2026. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **28.- EXPEDIENT 3220/2026. DESPESA. CONTRACTACIÓ DE L’ESPECTACLE LIVE KARAOKE SHOW PER LA FESTA MAJOR SANT CEBRIÀ 2026** 
 
@@ -585,7 +559,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-7496. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **29.- EXPEDIENT 2510/2026. DESPESA. OBRES DE SUBSTITUCIÓ DEL PAVIMENT DE LES AULES DE DANSA A LA PLANTA SEGONA DE L´ESCOLA MUNICIPAL DE MÚSICA I DANSA** 
 
@@ -597,7 +570,6 @@ Tercer. Designar Lorena Soriano Sanchis, arquitecta municipal,  responsable del 
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026_7502. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **30.- EXPEDIENT 3226/2026. DESPESA. CONTRACTACIÓ DE L’ORQUESTRA PRINCIPAL DE LA BISBAL PER A LA FESTA MAJOR 2026** 
 
@@ -615,7 +587,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-7497. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **31.- EXPEDIENT 3227/2026. DESPESA. CONTRACTACIÓ DE L’ORQUESTRA MITJANIT PER A LA FESTA MAJOR DE SANT CEBRIÀ 2026** 
 
@@ -627,7 +598,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-7498. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **32.EXPEDIENT 3228/2026. DESPESA. ACTUACIÓ DE L'ASSOCIACIÓ MUSICAL MONTGATINA A LA FESTA MAJOR DE SANT CEBRIÀ 2026** 
 
@@ -645,7 +615,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-7508. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **33.- EXPEDIENT 3347/2026. DESPESA. CONTRACTACIÓ DE LA COBLA CONTEMPORÀNIA PER A LA FESTA MAJOR DE SANT CEBRIÀ 2026** 
 
@@ -657,7 +626,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-7509. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **34.EXPEDIENT 3270/2026. DESPESA. CONTRACTACIÓ DE LA SONORITZACIÓ DELS ACTES DE LA FESTA MAJOR SANT CEBRIÀ 2026** 
 
@@ -675,7 +643,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-7510. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **35.- EXPEDIENT 631/2026. DESPESA. SUBMINISTRAMENT D’UNA CARPA PER A LA REALITZACIÓ D’ACTES DE FESTA MAJOR SANT CEBRIÀ 2026** 
 
@@ -687,7 +654,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-7518. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **36.- EXPEDIENT 3240/2026. DESPESA. SERVEIS PER LA IMPRESSIÓ D'ELEMENTS GRÀFICS PER A LA DIFUSIÓ DE LA FESTA MAJOR DE SANT CEBRIÀ 2026** 
 
@@ -703,7 +669,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-7499. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **37.- EXPEDIENT 1948/2026. DESPESA. CONTRACTACIÓ DELS SERVEIS PREVENTIUS DELS ACTES DE FESTA MAJOR DE SANT CEBRIÀ 2026** 
 
@@ -715,7 +680,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-7517. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **38.- EXPEDIENT 3239/2026. DESPESA. LLOGUER DE TANQUES ANTIAVALOT PER A LA FESTA MAJOR 2026** 
 
@@ -731,7 +695,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-7500. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **39.- EXPEDIENT 3368/2026. DESPESA. SUBMINISTRAMENT D'UNA LUPA ELECTRÒNICA PER A LA BIBLIOTECA CAN BARATAU** 
 
@@ -743,7 +706,6 @@ Tercer. Designar Pilar Aznar Alarcón, directora de la biblioteca, responsable d
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-7512. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **40.- EXPEDIENT 3276/2026. DESPESA. CONTRACTACIÓ DEL DISSENY GRÀFIC PER A LA CREACIÓ DE LA IDENTITAT VISUAL DE CAN RIERA** 
 
@@ -759,7 +721,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-7513. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **41.- EXPEDIENT 2353/2026. DESPESA. SERVEIS PER A LA REDACCIÓ DEL PLA D’AUTOPROTECCIÓ DE LA FESTA MAJOR DE TIANA 2026** 
 
@@ -771,7 +732,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-7499. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **42.- EXPEDIENT 4631/2025. DESPESA. ELABORACIÓ DEL PLA MUNICIPAL D’IGUALTAT** 
 
@@ -787,7 +747,6 @@ Tercer. Designar Sara Torruella Martínez, dinamitzadora de joventut i lleure, r
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-7507. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **43.- EXPEDIENT 3003/2026. LLICÈNCIA URBANÍSTICA A LA RIERA DE TIANA, XX CASA XX** 
 
@@ -825,7 +784,6 @@ Ordenança Fiscal 23 Taxa de llicència urbanística: 115,61€.
 
 Fiances art.16 OME Aval elements urbanístics públics malmesos: 173,41€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **44.- EXPEDIENT 1392/2026. LLICÈNCIA URBANÍSTICA AL CAMÍ MIG D'ALELLA, XX** 
 
@@ -861,7 +819,6 @@ Ordenança Fiscal 23 Taxa de llicència urbanística: 437,50€.
 
 Fiances art.16 OME Aval elements urbanístics públics malmesos: 656,25€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **45.- EXPEDIENT 3022/2026. LLICÈNCIA DE PRIMERA OCUPACIÓ AL PASSEIG DE LA VILESA, XX** 
 
@@ -881,7 +838,6 @@ Segon.- La llicència resta condicionada al compliment dels següents requisits:
 
 Tercer.- Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **46.- EXPEDIENT 2627/2026. AUTORITZACIÓ DE GUAL A L’AV. ONZE DE SETEMBRE, XX** 
 
@@ -893,7 +849,6 @@ Placa de gual: 13,53€.
 
 Segon. Notificar la present resolució a l’ORGT. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 I no havent més assumptes a tractar, s’aixeca la sessió a les nou-i-trenta-un minuts, i s’estén la present acta que jo, el secretari, certifico. 
 

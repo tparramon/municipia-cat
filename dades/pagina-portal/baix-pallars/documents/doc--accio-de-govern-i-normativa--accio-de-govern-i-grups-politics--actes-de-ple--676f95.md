@@ -72,7 +72,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 7. Aprovació inicial del pressupost de l'exercici 2014,
 8.- Aprovació de mocions.
@@ -133,7 +132,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 . Decret 82/2013, de data 2 d'octubre de 2013, pel qual s'atorga llicència d'obres al
 Sr. i per repassar les goteres de la teulada i posar canalera a l
@@ -195,7 +193,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 Daean a a
 
-Ajuntament de Baix Pallars
 
 . Decret 93/2013, de data 23 d'octubre de 2013, pel qual es denega la llicència
 d'obres al Sr. per la neteja del solar i enderroc de les parets de
@@ -254,7 +251,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 . Decret 104/2013, de data 27 de novembre de 2013, pel qual s'aprova i es dóna
 conformitat a la relació de factures de despeses varies dels mesos de maig a
@@ -316,7 +312,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 . Decret 115/2013, de data 33 de desembre de 2013, pel qual s'aprova l'expedient
 de modificació de crèdits 03/2013, amb la modalitat de transferència de crèdits
@@ -375,7 +370,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 Atès que la petició es formula per la majoria simple dels partícips en el Conveni de
 cessió d'ús de salins de Gerri de la Sal,
@@ -432,7 +426,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 Vist que en data 21 de novembre de 2013 es va requerir al licitador que va
 presentar la millor oferta perquè presentés la documentació justificativa de trobar-
@@ -492,7 +485,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposicióa,
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 la casa del metge, situada al Carrer Sant Sebastià, s/n, de Gerri de la Sal,
 prorrogat per tàcita reconducció, per haver-se liquidat totalment la compendació de
@@ -559,7 +551,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-Ajuntament de Baix Pallars
 
 Sens perjudici de la utilització d'altres mitjans de publicitat, aquest Ajuntament publicarà els
 anuncis que consideri necessaris en el Perfil del contractant, al qual tindrà accés segons les
@@ -626,7 +617,6 @@ Puede ejercer sus derechos de acceso, tectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-Ajuntament de Baix Pallars
 
 mitjançant tèlex, fax o telegrama en el mateix dia, consignant-se el número de l'expedient,
 títol complet de l'objecte del contracte i nom del licitador.
@@ -695,7 +685,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 12 -->
 
-Ajuntament de Baix Pallars
 
 Novena.- Criteris d'adjudicació.
 
@@ -762,7 +751,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 <!-- pàgina 13 -->
 
-Ajuntament de Baix Pallars
 
 Tretzena.- Fiança.
 
@@ -838,7 +826,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 14 -->
 
-Ajuntament de Baix Pallars
 
 Dissetena.- Formalització del contracte.
 
@@ -906,7 +893,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 15 -->
 
-Ajuntament de Baix Pallars
 
 ANNEX II: Declaració persona jurídica,
 
@@ -1030,7 +1016,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 17 -->
 
-Ajuntament de Baix Pallars
 
 Vista la modificació del pressupost segúent:
 
@@ -1085,7 +1070,6 @@ Puede ejercer Sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 18 -->
 
-Ajuntament de Baix Pallars
 
 El Ple de la Corporació, per majoria dels membres presents, amb quatre vots a
 favor dels regidors Srs. Josep M. Semino Laguia, Albert Font Gasa, M, Teresa Doria
@@ -1145,7 +1129,6 @@ Puede ejercer sus derechos de acceso, rectilicación, cancelación y oposición,
 
 <!-- pàgina 19 -->
 
-Ajuntament de Baix Pallars
 
 A.1. OPERACIONS CORRENTS
 
@@ -1212,7 +1195,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 aa ena
 
-Ajuntament de Baix Pallars
 
 Setè,- Remetre còpia de l'expedient d'aprovació del pressupost a l'Administració de
 l'Estat, així com al Departament de Governació i Relacions Institucionals de la
@@ -1278,7 +1260,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 Ca
 
-Ajuntament de Baix Pallars
 
 basa en terminis i no en supòsits com l'anterior aprovada l'any 1985 (perill per a la
 vida o la salut de la dona embarassada, presumpció de defectes del fetus i violació)
@@ -1338,7 +1319,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 22 -->
 
-Ajuntament de Baix Pallars
 
 8.3.- Moció en contra de la proposta del Ministerio de Justícia de supressió
 dels Jutjats capitals de comarca a la demarcació de Lleida.
@@ -1401,7 +1381,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 Dar
 
-Ajuntament de Baix Pallars
 
 judicial a la realitat comarcal de Catalunya, Considerem, que la proposta del
 Ministre en cap cas aporta cap solució als problemes reals que té l'administració de
@@ -1467,7 +1446,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 xy
 
-Ajuntament de Baix Pallars
 
 Catalunya. L'acte va aplegar una quarantena d'entitats de la societat civil, inclosos
 els principals agents econòmics i socials del país, a més d'una àmplia majoria
@@ -1529,7 +1507,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 25 -->
 
-Ajuntament de Baix Pallars
 
 Primer.- Quedar assabentat del contingut dels informes trimestrals de tresoreria i
 d'intervenció corresponents a l'exercici 2012, els quals figuren integrament i en el

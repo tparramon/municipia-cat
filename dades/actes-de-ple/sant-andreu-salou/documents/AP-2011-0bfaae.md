@@ -68,10 +68,7 @@ Secretari de la Corporació.
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT
-DE
 
-17454 SANT ANDREU SALOU
 (GIRONA)
 
 A continuació el secretari dóna lectura a les disposicions
@@ -117,10 +114,7 @@ la Llei Orgànica 5/1985, de 19 de juny, després de la qual cosa
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT
-DE
 
-17454 SANT ANDREU SALOU
 (GIRONA)
 s'obté com a resultat que als reunits no els afecta cap causa
 
@@ -165,10 +159,7 @@ enla forma seguent:
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT
-DE
 
-17454 SANT ANDREU SALOU
 (GIRONA)
 
 Regidors que integren la Corporació
@@ -215,10 +206,7 @@ elecciones de Concejales.
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT
-DE
 
-17454 SANT ANDREU SALOU
 (GIRONA)
 
 Es presenten com a candidats per a alcalde els regidors que
@@ -261,10 +249,7 @@ fidelment les obligacions del càrrec d'ALCALDE amb lleialtat al
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT
-DE
 
-17454 SANT ANDREU SALOU
 (GIRONA)
 
 Rei, guardar i fe guardar la Constitució com a norma fonamental

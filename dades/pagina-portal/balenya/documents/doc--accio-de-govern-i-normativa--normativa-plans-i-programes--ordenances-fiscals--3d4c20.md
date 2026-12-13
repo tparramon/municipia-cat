@@ -74,7 +74,6 @@ f)  El 0,90 euros per m<sup>2</sup> de superfície afectada per extracció d’�
 
 g)  El 0,30  euros per m<sup>2</sup> de superfície afectada per la tala de masses arbòries o de vegetació arbustiva. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -128,7 +127,6 @@ Quan l’activitat estigui subjecta a activitat comunicada, si el desistiment es
 
 1. No es concedirà cap exempció ni bonificació en l’exacció de la taxa. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -154,7 +152,6 @@ C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: ba
 
 4. En el cas de la llicència o comunicació prèvia relativa a la primera utilització i ocupació dels edificis i les construccions, s'acompanyarà certificació del facultatiu director que acrediti la data del finiment de les obres i del fet que aquestes s'han efectuat d'acord amb el projecte aprovat o amb les modificacions posteriors i les condicions imposades, i que l'edificació està en condicions de ser utilitzada de conformitat amb l’ús autoritzat. Es prendrà com a cost real i efectiu dels edificis i les construccions el declarat davant de l'Ajuntament pel subjecte passiu un cop finalitzades les obres o el comprovat pel propi 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -184,7 +181,6 @@ Els preceptes d’aquesta Ordenança fiscal que, per raons sistemàtiques reprod
 
 Aquesta ordenança fiscal, la redacció definitiva de la qual ha estat aprovada pel Ple de la Corporació en sessió celebrada el 28-9-89, i modificada pel Ple en sessions dels dies 5 d'octubre de 1990, 14 de novembre de 1995, 30 d'octubre de 1996, 30 d’octubre de 2000, 30 d’octubre de 2006, 21 de desembre de 2009, 2 de novembre de 2010, 29 d’octubre de 2014, 28 d’octubre de 2015 i 30 d’octubre del 2017, entrarà en vigor el mateix dia de la 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -194,5 +190,4 @@ Vist i plau, L'alcaldessa, Anna Magem i Marsó,
 
 La secretàrai interventora, Miriam Menéndez Galceran 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

@@ -55,7 +55,6 @@ S’obre la sessió i es declara pública per la presidència a les 5 de la tard
 
 <!-- pàgina 2 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 **Exp: 233/2020** 
@@ -100,7 +99,6 @@ Per tot el que s’exposa, **s’ACORDA:**
 
 <!-- pàgina 3 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 |454.21002|Reparacions infraestructures i béns<br>naturals malmesos per les tempestes<br>abril 2020|0,00|<br>10.000,00|10.000,00|
@@ -143,7 +141,6 @@ Vist el Decret d’Alcaldia número 65/2020, pel que s’aprova l’adhesió de 
 
 <!-- pàgina 4 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 la situació d’Estat d’Alarma establerta, quedant el mateix Decret a ratificació del Ple de l’Ajuntament. 
@@ -178,7 +175,6 @@ com aquesta, que pretén la creació d’una Agència que s’ha de subrogar en 
 
 <!-- pàgina 5 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 Guilleries des del món municipal, ni els de la resta de comarques del territori, ni cap president d’aquests ens locals ha sigut cridat a comparèixer en seu parlamentària per manifestar el punt de vista dels municipis que es veuran més afectats per l’actuació de la nova Agència que es pretén crear. 
@@ -201,7 +197,6 @@ Per tot l’exposat, els representants dels ens locals ubicats dins massissos de
 
 <!-- pàgina 6 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 simplifiqui, començant per unificar en un sol departament les competències relatives al medi ambient, al medi natural i al món rural. 
@@ -228,7 +223,6 @@ Atès que la reducció i correcta gestió dels residus municipals per part dels 
 
 <!-- pàgina 7 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 Atès que el Consell Comarcal de la Selva, conscient d'aquesta problemàtica, va aprovar la revisió del Programa d'acció comarcal per a la gestió integral de residus municipals (PGIRM) i el pla d’acció 2017-2021, amb l’objectiu general d’optimitzar la gestió dels residus i posar a l abast de tots els municipis, els mitjans que permetin adaptar la comarca a les exigències actuals i futures. 
@@ -251,7 +245,6 @@ _A Santa Coloma de Farners, a la data que figura en la signatura electrònica_
 
 <!-- pàgina 8 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 D’una banda la il·lustríssima senyora Eva Viñolas Marín alcaldessa de l’Ajuntament de Susqueda, en nom i representació de la referida corporació i autoritzat per l’acord del ple de data 02 de juny de 2020. 
@@ -276,7 +269,6 @@ _L’objecte d’aquest conveni és promoure la millor gestió possible per als 
 
 <!-- pàgina 9 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 _controlat, es considera adient la suma i la integració d’esforços, aprofitant les sinèrgies per facilitar l’ordenació de les millors vies de gestió dels residus._ 
@@ -305,7 +297,6 @@ _Per tot el que s’ha exposat, es subscriu el present conveni de_
 
 <!-- pàgina 10 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 _Primera.- El present conveni de delegació de competències té per objecte regular l’exercici, per part del Consell Comarcal de la Selva, dels serveis de tractament i/o disposició de les següents fraccions de residus municipals de Susqueda:_ 
@@ -340,7 +331,6 @@ _Tercera.- Per tal de finançar les competències delegades, l’Ajuntament de S
 
 <!-- pàgina 11 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 _La modificació de les quotes aprovades per l’Ajuntament de Lloret de Mar, dels tipus impositius d’IVA, de cànon i de l’import de retorn de cànon aplicable, suposarà la immediata revisió corresponent dels imports anteriors de manera automàtica._ 
@@ -376,7 +366,6 @@ _d) Tractament de voluminosos:_
 
 <!-- pàgina 12 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 _Tractament de voluminosos a gestor autoritzat 46,52 €/Tn Els residus voluminosos són residus no especials d’origen municipal (residus domèstics i residus assimilables procedents dels comerços, indústries i institucions), inclosos com a fracció recollida selectivament. Concretament, els voluminosos són els residus que, per les seves dimensions considerables, no es poden posar en els contenidors del carrer i són difícils de transportar fins a les deixalleries. Alguns dels residus considerats com a voluminosos són els mobles i trastos vells, els matalassos, les catifes, les persianes i els electrodomèstics de grans dimensions, entre d’altres. En cap cas es pot considerar residu voluminós qualsevol residu tòxic i/o perillós com el fibrociment, bombones, runes, restes vegetals o residus sanitaris, entre d’altres._ 
@@ -399,7 +388,6 @@ _Sisena.- Es podrà constituir a sol·licitud de l’Ajuntament de Susqueda, una
 
 <!-- pàgina 13 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 - _Resoldre els dubtes i controvèrsies que puguin sorgir._ 
@@ -430,7 +418,6 @@ _El Consell Comarcal de la Selva no utilitzarà les dades de caràcter personal 
 
 <!-- pàgina 14 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 _L’externalització de serveis assumits pel Consell Comarcal de la Selva en base a aquest conveni, requerirà l’autorització prèvia de l’Ajuntament i es regularà en un contracte amb els continguts exigits per l’article 21 del Reglament LOPD (RD 1720/2007)._ 
@@ -461,7 +448,6 @@ _Dotzena.- D’acord amb els articles 110 i 112 de la Llei 26/2010, de 3 d’ago
 
 <!-- pàgina 15 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 _Tretzena.- Aquest conveni té naturalesa administrativa d’acord amb la Llei 40/2015, de 1 d’octubre, de Règim Jurídic del Sector Públic i per tant les qüestions litigioses que puguin sorgir en la interpretació i compliment d’aquest conveni se sotmetran a la jurisdicció contenciosa administrativa._ 
@@ -486,7 +472,6 @@ Atès que Localret té la funció de fer sentir la veu dels municipis en aquells
 
 <!-- pàgina 16 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 Atès que Localret també té la missió de prestar serveis i oferir assessorament als ens locals en la preparació i execució de les polítiques locals per al desenvolupament de la societat del coneixement i en el desplegament de les TIC al territori i per al conjunt dels ciutadans. Els usos i beneficis de les noves tecnologies han de ser accessibles a tot el territori i al conjunt dels ciutadans, evitant l’anomenada “escletxa digital”. 
@@ -515,7 +500,6 @@ Posat a debat, **s’aprova per unanimitat** que, amb el quòrum de la totalitat
 
 <!-- pàgina 17 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 **Exp: 204/2020** 
@@ -548,7 +532,6 @@ Atès que els Ajuntaments, com administracions més properes a la  ciutadania i 
 
 <!-- pàgina 18 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 Atès les administracions públiques poden tenir un paper cabdal a l’hora de  reorientar la política de consum i la reducció de residus, contribuint a invertir-ne el  creixement promovent un consum responsable implementant plans i accions per a  fer conscient a la població i als agents econòmics. 
@@ -581,7 +564,6 @@ Si una cosa ha caracteritzat la monarquia espanyola de les darreres dècades han
 
 <!-- pàgina 19 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 Ara, i en plena crisi sanitària i social que viu el país arran l’emergència del coronavirus, la monarquia espanyola i el rei Felip VI admeten sense vergonya les possibles irregularitats en els comptes del rei emèrit. 
@@ -604,7 +586,6 @@ Per tots els motius exposats anteriorment, es proposa l’adopció del següents
 
 <!-- pàgina 20 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 **Cinquè.-** Traslladar aquests acords a la mesa del Congrés dels Diputats, i a la mesa del Senat. 
@@ -627,7 +608,6 @@ El govern espanyol ha retallat el 55% dels fons destinats a Catalunya per implem
 
 <!-- pàgina 21 -->
 
-Ple extraordinari de 2 de juny de 2020 Exp. Ple: 174/2020 
 
 
 Catalunya tindrà serioses dificultats extraordinàries per recuperar el nostre teixit productiu en la situació posterior a l’emergència sanitària. L’Estat va retallar aquests diners que suposadament havien de servir per fer front al pagament de les prestacions i, malauradament, constatem que aquesta finalitat no s’està veient satisfeta. 

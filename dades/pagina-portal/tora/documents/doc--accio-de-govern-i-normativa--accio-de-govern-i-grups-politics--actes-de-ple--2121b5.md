@@ -81,7 +81,6 @@ El Sr. Alcalde diu que l’apreciació de la urgència de la convocatòria de la
 
 2 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -117,7 +116,6 @@ _S'han incorporat a l'expedient el Plec de clàusules administratives particular
 
 3 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -153,7 +151,6 @@ _Per tot això, es proposa al Ple de la Corporació, l’adopció dels següents
 
 4 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -189,7 +186,6 @@ _Grup: E (Hidràuliques) Subgrup: 7 Categoria: 2 (150.000 €-360.000 €)_
 
 5 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -235,7 +231,6 @@ _El VEC del contracte és_ **_247.023,34 €_**
 
 6 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -269,7 +264,6 @@ _Les competències que estableix la Llei 9/2017, de 8 de novembre de contractes 
 
 7 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -297,7 +291,6 @@ La Sra. Laia CEREROLS i SALA, agraeix l’explicació rebuda i seguidament expli
 
 8 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -337,7 +330,6 @@ _L’Ajuntament de Torà es troba sota el règim de comunicació  davant de l’
 
 9 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -379,7 +371,6 @@ El Sr. Alcalde diu que un dels requisits per finançar l’obra és tenir finan�
 
 10 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -414,7 +405,6 @@ _S'han incorporat a l'expedient el Plec de clàusules administratives particular
 
 11 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -453,7 +443,6 @@ _Per tot això, es proposa al el Ple de la Corporació, l’adopció dels següe
 
 12 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -487,7 +476,6 @@ _Grup: C (Edificacions) Subgrup: 2 Categoria: 3 (360.000 €-840.000 €)_
 
 13 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -531,7 +519,6 @@ _Les empreses hauran d’acreditar els dos requisits següents:_
 
 14 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -565,7 +552,6 @@ _PRESIDENT Titular: Sra. Mª Ángeles Louzan Vázquez, Regidora amb_ _<u>delegac
 
 15 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -601,7 +587,6 @@ El Sr. Alcalde diu que és el mateix que l’altra obra, aquesta són 709.000 �
 
 16 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 17 -->
 
@@ -631,7 +616,6 @@ _En ús de les facultats que em confereixen els articles 21 i concordants de la 
 
 17 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 18 -->
 
@@ -667,7 +651,6 @@ _- En general, totes aquelles competències que la normativa bàsica sobre contr
 
 18 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 19 -->
 
@@ -695,7 +678,6 @@ El Sr. Alcalde diu que aquestes obres per import pengen del ple, llavors cada pa
 
 19 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 20 -->
 
@@ -717,5 +699,4 @@ Essent les 22:00 h  es donen per finalitzades les intervencions dels regidors.
 
 20 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

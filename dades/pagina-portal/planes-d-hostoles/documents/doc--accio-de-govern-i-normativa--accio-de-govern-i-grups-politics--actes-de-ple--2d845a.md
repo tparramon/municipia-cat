@@ -94,7 +94,6 @@ A continuació el Secretari de la Corporació procedeix a nomenar a cadascun del
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -137,7 +136,6 @@ Distribuint-se els resultats de les paperetes de la següent manera.
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -172,7 +170,6 @@ _Vull començar el meu discurs fent diferents agraïments. El primer és per a t
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 

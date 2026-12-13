@@ -65,9 +65,7 @@ http://www.gencat.cat/dogc
 
 2/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -107,19 +105,14 @@ Aquest Acord té per objecte la regulació de les condicions de treball dels emp
 
 2. En el cas que les parts de la Comissió paritària local de seguiment no es posin d’acord sobre qualsevol qüestió que afecti a la interpretació o aplicació d'aquest Acord, formularan una consulta a la Comissió paritària general de seguiment, que resoldrà sobre l’objecte de la consulta en el termini màxim d’un mes. La decisió de la Comissió paritària general de seguiment serà vinculant per a les parts un cop els hi sigui comunicada. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -159,19 +152,14 @@ Les entitats definides a l’article 1 d’aquest Acord se sotmeten, amb caràct
 
 ### Article 10 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -215,19 +203,14 @@ Les modalitats de jornada
 
 a. La jornada de treball dels empleats públics pot ser ordinària o especial. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -273,19 +256,14 @@ b Parcial: és l'establerta per a aquells llocs de treball on el seu ocupant ha 
 
 1. Es reconeix el dret dels empleats públics a adaptar la duració i distribució de la jornada de treball per fer efectiu el seu dret a la conciliació de la vida personal, familiar i professional. En aquest sentit, es reconeix amb caràcter general, excepte en aquells casos en què es pugui produir un perjudici en la prestació del servei públic, un marge de flexibilitat horària de mitja hora en l’entrada i en la sortida que s’haurà de recuperar en la 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 6 -->
 
 6/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -329,19 +307,14 @@ d. En el cas de realització d’hores extraordinàries els dies 25 de desembre,
 
 8. L'empleat públic escollirà les dates per fer efectius els descansos compensatoris a què té dret, previ acord amb el cap de l’òrgan al qual estigui adscrit l’empleat públic. En tot cas, n’haurà de gaudir dins del trimestre natural en el qual es realitzin i es poden acumular a dies festius o diumenges, i a períodes de vacances, 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 7 -->
 
 7/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -387,19 +360,14 @@ b. A aquests efectes, es considerarà diumenge o festiu el temps que va entre le
 
 2. El còmput de les vacances es realitzarà per dies hàbils computats de dilluns a divendres per a aquells col·lectius de les entitats definides a l’article 1 d’aquest Acord, la jornada diària dels quals sigui la mateixa al llarg de tot l’any. Per als col·lectius que tenen establerts períodes horaris diferents al llarg de l’any (amb una jornada diària diferent en funció del mes de l’any o en funció de torns o quadrants), l’equivalència del gaudi d’aquest dret s’haurà de computar en hores i no en jornades (equivalent a 165 hores per al col·lectiu de personal que realitza una jornada ordinària de 37,5 hores de mitjana en còmput anual i de 176 hores per al col·lectiu de personal que realitza una jornada ordinària de 40 hores de mitjana en còmput anual). 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 8 -->
 
 8/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -439,19 +407,14 @@ La petició i la concessió
 
 2. L’òrgan que tingui atribuïda la competència per concedir permisos i llicències en cap cas podrà denegar les peticions degudament justificades que es formulin amb l’antelació deguda llevat que, per les necessitats del servei públic, no sigui possible el seu gaudiment, la qual cosa s’haurà de motivar. Així mateix, l’òrgan competent tampoc podrà demorar-ne la resolució de forma que, quan es concedeixin, no resultin possibles o d’utilitat per al sol·licitant. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 9 -->
 
 9/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -491,19 +454,14 @@ En el cas de filiació biològica, el període de permís pot començar abans o 
 
 En el cas d’adopció o acolliment, el període de permís per maternitat computa a partir de la sentència judicial o resolució administrativa. Si es tracta d’una adopció internacional, el permís pot començar fins a sis setmanes abans. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 10 -->
 
 10/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -533,19 +491,14 @@ o. El permís per a atendre fills discapacitats, per part dels progenitors amb f
 
 p. El permís prenatal, per a les dones embarassades, consisteix en el dret d’absentar-se del lloc treball per a 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 11 -->
 
 11/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -585,19 +538,14 @@ Les reduccions de jornada
 
 2. Qualsevol modificació legal en la seva configuració i/o regulació serà directament aplicable al personal inclòs dins l’àmbit d’aplicació d’aquest Acord sense que calgui procedir a una modificació expressa del seu text. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 12 -->
 
 12/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -641,19 +589,14 @@ La reducció de la jornada per cura de fill menor afectat per càncer o una altr
 
 ### Article 31 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 13 -->
 
 13/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -697,19 +640,14 @@ Es pot sol·licitar una reducció en relació amb la jornada ordinària o parcia
 
 7. En el cas d’excedència voluntària per raó de violència de gènere, l’Administració ha de notificar a la persona afectada, amb un mes d’antelació, que fineix l’excedència i que disposa d’un mes, a comptar des del finiment de l’excedència, per a demanar-ne l’ampliació o per a reincorporar-se. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 14 -->
 
 14/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -753,19 +691,14 @@ L’excedència voluntària per violència de gènere
 
 2. Durant els sis primers mesos, tindran dret a la reserva del lloc de treball que ocupessin; aquest període és computable als efectes d'antiguitat, carrera i drets del règim de Seguretat Social aplicable. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 15 -->
 
 15/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -807,19 +740,14 @@ El règimen retributiu
 
 3. Es reconeix el dret dels empleats públics locals a no ser discriminats retributivament per raó de sexe. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 16 -->
 
 16/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -854,19 +782,14 @@ Aquests intervals comprenen tota l’escala possible entre el nivell inicial o d
 
 Aquest complement es detallarà en la nòmina de forma individualitzada i podrà desagregar-se en subfactors 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 17 -->
 
 17/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -900,19 +823,14 @@ Les indemnitzacions per raons de servei
 
 3. Les persones que es trobin en una incapacitat temporal a causa d’una situació derivada de risc durant l’embaràs, hospitalització o intervenció quirúrgica, siguin víctimes de violència de gènere o pateixin algunes de les malalties greus que es descriuen a l’annex del Reial decret 1148/2011, de 29 de juliol, per a l’aplicació i el desenvolupament, en el sistema de la Seguretat Social, de la prestació econòmica per cura de menors afectats per càncer o una altra malaltia greu o la normativa que en el futur la complementi o substitueixi, percebran, des del primer dia, un complement de la prestació econòmica de la Seguretat Social, fins al cent per cent de les retribucions fixes i periòdiques que es percebien el mes anterior a aquell en què va tenir lloc l’inici de la incapacitat. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 18 -->
 
 18/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -948,19 +866,14 @@ Durant la vigència d’aquest Acord, s’adoptaran les mesures necessàries per
 
 2. Per tal de proveir les vacants que es vagin produint durant el procés selectiu, les ofertes d’ocupació pública que s’aprovin durant la vigència de l’acord podran preveure que les convocatòries de processos selectius incrementin en un 10% addicional les places objecte de l’oferta, de conformitat amb les característiques i especificitats de les categories les places de les quals s’ofereixen. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 19 -->
 
 19/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -1014,19 +927,14 @@ f. El nivell de classificació.
 
 2. Les entitats definides a l’article 1 d’aquest Acord, abans d’aprovar els llocs de treball tipus, negociaran amb la representació legal dels empleats públics les seves característiques retributives, i els requisits i la forma de provisió del lloc, que s’elaboraran preferentment mitjançant processos de valoració de llocs de treball. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 20 -->
 
 20/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -1076,19 +984,14 @@ El període de prova o de pràctiques
 |Grup A2|4 mesos|
 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 21 -->
 
 21/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -1132,19 +1035,14 @@ c. La no superació del període de prova.
 
 d. Per l’acomiadament disciplinari i suspensió ferma de funcions, en el supòsit de contractació laboral, i per separació del servei en casos de funcionaris interins com també la pena principal o accessòria d’inhabilitació absoluta o especial per a càrrec públic amb caràcter ferm. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 22 -->
 
 22/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -1184,19 +1082,14 @@ La carrera professional i la promoció professional
 
 La carrera professional 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 23 -->
 
 23/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -1240,19 +1133,14 @@ La promoció interna i el seu accés
 
 6. L'adscripció a les vacants existents dels empleats públics, que accedeixin pel sistema de promoció interna a una altra escala, s'efectuarà conforme a les preferències que aquells manifestin, segons l'ordre amb el qual figurin en la classificació definitiva del procés selectiu i sempre que reuneixin els requisits establerts per a la seva cobertura segons l’instrument d’ordenació de recursos humans de què disposin les entitats definides a 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 24 -->
 
 24/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -1304,19 +1192,14 @@ e. Principi de presumpció d'innocència.
 
 2. Són faltes molt greus les previstes com a tals a l’Estatut bàsic de l’empleat públic i, en tot cas, les següents: a. L’incompliment del deure de respecte a la Constitució i a l’Estatut d’autonomia de Catalunya, en l’exercici de la funció pública. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 25 -->
 
 25/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -1376,19 +1259,14 @@ f. Les conductes constitutives de delicte dolós relacionades amb el servei o qu
 
 g. L'incompliment del deure de reserva professional, pel que fa als assumptes que coneix per raó del seu 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 26 -->
 
 26/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -1448,19 +1326,14 @@ a. Separació del servei dels funcionaris, que, en el cas dels funcionaris inter
 
 b. Acomiadament disciplinari del personal laboral, que només podrà sancionar la comissió de faltes molt greus i comportarà la inhabilitació per ser titular d'un nou contracte de treball amb funcions similars a les que desenvolupaven. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 27 -->
 
 27/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -1510,19 +1383,14 @@ El procediment disciplinari i les mesures provisionals
 
 9. Quan la suspensió no sigui declarada ferma, el temps de durada es computarà com de servei actiu, i s'acordarà la immediata reincorporació de l’empleat públic al seu lloc de treball, amb reconeixement de tots els drets econòmics i d'altres que siguin procedents des de la data de suspensió. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 28 -->
 
 28/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -1574,19 +1442,14 @@ Les entitats definides a l’article 1 d’aquest Acord estan obligades a respec
 
 El contingut i fases del Pla d’igualtat 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 29 -->
 
 29/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -1634,19 +1497,14 @@ c. Rebre la informació que li remeti el seu sindicat.
 
 1. Els centres de treball de les entitats definides a l’article 1 d’aquest Acord, que ocupin més de 250 empleats públics, sigui quina sigui la classe del seu contracte, les seccions sindicals pertanyents a sindicats amb presència en òrgans de representació legal dels empleats públics, estaran representades, a tots els efectes, per delegats sindicals elegits per i entre els seus afiliats. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 30 -->
 
 30/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -1687,19 +1545,14 @@ c. A la utilització d'un local adequat en el qual puguin desenvolupar les seves
 
 d. Les seccions sindicals gestionaran una borsa d’hores amb el crèdit horari de tots els seus membres (comitè d’empresa, junta de personal, delegats sindicals i delegats de personal). Els membres de les seccions sindicals podran fer ús d’aquesta borsa d’hores sempre que la suma total de les hores realitzades en un mes no superi el total de la borsa. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 31 -->
 
 31/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -1746,19 +1599,14 @@ El dret de reunió dels empleats públics locals
 |Més de 250|30|
 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 32 -->
 
 32/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -1804,19 +1652,14 @@ b. Coordinar les actuacions dels diferents serveis municipals amb el servei de p
 
 c. Promoure la seguretat i salut dels empleats públics mitjançant l'aplicació de mesures i el desenvolupament de les activitats necessàries per la prevenció del riscos derivats del treball, desenvolupant els principis generals 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 33 -->
 
 33/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -1864,19 +1707,14 @@ Tots els centres de treball municipals o amb personal municipal hauran de dispos
 
 L’organització proporcionarà al personal al seu servei la formació necessària per a la correcta prevenció de riscos del seu lloc de treball, preferentment en el propi centre de treball. S’utilitzarà una metodologia pràctica i 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 34 -->
 
 34/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -1908,19 +1746,14 @@ La coordinació de les activitats preventives
 
 3. Quan les entitats definides a l’article 1 d’aquest Acord contractin o subcontractin obres o serveis que es duguin a terme en els seus centres de treball, requeriran l’obligatorietat de complir totes i cada una de les condicions que garanteixin la seguretat i salut dels empleats públics, com també dels treballadors de les empreses contractades o subcontractades. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 35 -->
 
 35/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -1966,19 +1799,14 @@ c. Quan la informació estigui subjecta a les limitacions indicades, només pot 
 
 d. Ser informats per les entitats definides a l’article 1 d’aquest Acord sobre els danys produïts en la salut del personal al seu servei quan aquest n’hagués tingut coneixement; els delegats es poden presentar, encara que sigui fora de la seva jornada laboral, al lloc dels fets a fi de conèixer-ne les circumstàncies. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 36 -->
 
 36/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -2020,19 +1848,14 @@ Les parts signatàries d'aquest Acord convenen que, en el termini màxim de sis 
 
 Queden derogats la totalitat dels acords, convenis i pactes anteriors, com també quantes instruccions, acords parcials i altres disposicions de caràcter col·lectiu o individual d'igual o inferior rang que puguin oposar-se, ser 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 37 -->
 
 37/37 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6826 - 9.3.2015 
 
 CVE-DOGC-A-15064114-2015 
 
@@ -2051,9 +1874,6 @@ Quadre relatiu als graus de parentesc i afinitat
 
 (15.064.114) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 

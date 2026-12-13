@@ -42,7 +42,6 @@ JGL290323
 
 <!-- pàgina 2 -->
 
-JGL290323 
 
 # **<mark>DEL CIRC.</mark>** 
 
@@ -76,7 +75,6 @@ JGL290323
 
 <!-- pàgina 3 -->
 
-JGL290323 
 
 **<mark>22.- EXPEDIENT 796/2023. CONCESSIÓ PRÒRROGA LLICÈNCIA DE SERVEIS.</mark>** 
 
@@ -108,7 +106,6 @@ JGL290323
 
 <!-- pàgina 4 -->
 
-JGL290323 
 
 <mark>fulls, per un import de 1.203,24€, en els termes que consten a l’informe d’intervenció. (Exp. 858/2023).</mark> 
 
@@ -142,7 +139,6 @@ JGL290323
 
 <!-- pàgina 5 -->
 
-JGL290323 
 
 <mark>contractar l'espectacle "Maña"  el 15 d'abril de 2023 a les 21.00  h dins del dels actes del Dia Mundial del Circ.</mark> 
 
@@ -172,7 +168,6 @@ JGL290323
 
 <!-- pàgina 6 -->
 
-JGL290323 
 
 <mark>amb CIF XXX0248XX, amb càrrec a l’aplicació pressupostària de despesa Cicle Festiu - 3380 22609 -  de l’exercici vigent.</mark> 
 
@@ -206,7 +201,6 @@ JGL290323
 
 <!-- pàgina 7 -->
 
-JGL290323 
 
 <mark>administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -236,7 +230,6 @@ JGL290323
 
 <!-- pàgina 8 -->
 
-JGL290323 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 20 de març de 2023, obrant a l’expedient.</mark> 
 
@@ -264,7 +257,6 @@ JGL290323
 
 <!-- pàgina 9 -->
 
-JGL290323 
 
 **<mark>Quart</mark>** <mark>. Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures: 2023-1417.</mark> 
 
@@ -296,7 +288,6 @@ JGL290323
 
 <!-- pàgina 10 -->
 
-JGL290323 
 
 # **<mark>ACORDA:</mark>** 
 
@@ -330,7 +321,6 @@ JGL290323
 
 <!-- pàgina 11 -->
 
-JGL290323 
 
 <mark>general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -358,7 +348,6 @@ JGL290323
 
 <!-- pàgina 12 -->
 
-JGL290323 
 
 <mark>2.- Autoritzar i disposar, a càrrec de l'aplicació pressupostària 2310-48000 "Subvenció Esplai Gent Gran" una despesa de 4.700 euros de l'exercici 2023.</mark> 
 
@@ -388,7 +377,6 @@ JGL290323
 
 <!-- pàgina 13 -->
 
-JGL290323 
 
 # <mark>Local</mark> 
 
@@ -419,7 +407,6 @@ JGL290323
 
 <!-- pàgina 14 -->
 
-JGL290323 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -445,7 +432,6 @@ JGL290323
 
 <!-- pàgina 15 -->
 
-JGL290323 
 
 
 **<mark>Segon</mark>** <mark>. Aprovar les següents disposicions de despesa per import de 8.828,16 euros a favor del veterinari Sr. J. M. C.,  amb DNI XXX4029XX i amb càrrec a l’aplicació pressupostària de despesa que es detalla tot seguit:</mark> 
@@ -469,7 +455,6 @@ JGL290323
 
 <!-- pàgina 16 -->
 
-JGL290323 
 
 # **<mark>ELECTORAL DE ZONA, DE LOCALS I ESPAIS PER A LA CAMPANYA ELECTORAL ELECCIONS MUNICIPALS 28 DE MAIG .</mark>** 
 
@@ -502,7 +487,6 @@ JGL290323
 
 <!-- pàgina 17 -->
 
-JGL290323 
 
 <mark>- Parc de l’antic camp de futbol (Pg. Vilesa).</mark> 
 
@@ -528,7 +512,6 @@ JGL290323
 
 <!-- pàgina 18 -->
 
-JGL290323 
 
 <mark>1.- Autoritzar i disposar una despesa a favor de la Sra. E. M. D. , amb NIF XXX9622XX  , per import de 5.445 euros (4.500 euros + 945 euros d’iva) a càrrec de l’aplicació pressupostària 9200-22604 “Despeses jurídiques, contenciós, responsabilitat patrimonial”, per a la defensa de l’Ajuntament en el recurs d’apel·lació interposat per Brofar Concesiones y Servicios S.L. contra la sentència del Jurtjat Contenciós Administratiu 4 de Barcelona, procediment ordinari 262/2020-A.</mark> 
 
@@ -550,7 +533,6 @@ JGL290323
 
 <!-- pàgina 19 -->
 
-JGL290323 
 
 <mark>Vista la providència d’inici de l’expedient 741/2023, amb referència contractació CT/SV-02/23 incoat per a la contractació del servei de manteniment de jocs infantils dels parcs públics de Tiana.</mark> 
 
@@ -572,7 +554,6 @@ JGL290323
 
 <!-- pàgina 20 -->
 
-JGL290323 
 
 <mark>corporació, essent les seves prescripcions, d’acord amb la seva clàusula quarta, automàticament modificades per les modificacions legislatives posteriors; i demés disposicions concordants i de legal aplicació.</mark> 
 
@@ -593,7 +574,6 @@ JGL290323
 
 <!-- pàgina 21 -->
 
-JGL290323 
 
 <mark>contractant de l'Ajuntament de Tiana en la forma prevista a l'article 135 de la LCSP per a que en el termini de deu dies hàbils es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0.</mark> 
 
@@ -625,7 +605,6 @@ JGL290323
 
 <!-- pàgina 22 -->
 
-JGL290323 
 
 <mark>Vista la proposta presentada per M. J. E. , obrant a l’expedient.</mark> 
 
@@ -653,7 +632,6 @@ JGL290323
 
 <!-- pàgina 23 -->
 
-JGL290323 
 
 <mark>Cicle Festiu - 3380 22609 -  de l’exercici vigent.</mark> 
 
@@ -687,7 +665,6 @@ JGL290323
 
 <!-- pàgina 24 -->
 
-JGL290323 
 
 # **<mark>Fonaments de dret</mark>** 
 
@@ -713,7 +690,6 @@ JGL290323
 
 <!-- pàgina 25 -->
 
-JGL290323 
 
 # **<mark>24.EXPEDIENT 889/2023. DESPESA CONTRACTACIÓ ESPECTACLE "GIRAFA"</mark>** 
 
@@ -745,7 +721,6 @@ JGL290323
 
 <!-- pàgina 26 -->
 
-JGL290323 
 
 <mark>"Girafa"  el 15 d'abril de 2023 a les 11.30 h dins del dels actes del Dia Mundial del Circ, a favor de XIRRIQUITEULA TEATRE, S.L, per un import de 1.210,00 euros (1.000,00 € + 21% IVA 210,00 euros), de conformitat amb l’oferta presentada per registre en data 2023-E-RE-943 de 22 de març de 2023</mark> 
 
@@ -775,7 +750,6 @@ JGL290323
 
 <!-- pàgina 27 -->
 
-JGL290323 
 
 # **<mark>TEMES SOBREVINGUTS</mark>** 
 
@@ -807,7 +781,6 @@ JGL290323
 
 <!-- pàgina 28 -->
 
-JGL290323 
 
 # **<mark>ACORDA:</mark>** 
 
@@ -839,7 +812,6 @@ JGL290323
 
 <!-- pàgina 29 -->
 
-JGL290323 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -865,7 +837,6 @@ JGL290323
 
 <!-- pàgina 30 -->
 
-JGL290323 
 
 <mark>I no havent més assumptes a tractar, s’aixeca la sessió essent les nou del matí i quaranta minuts,  i  s’estén la present acta que jo, la Secretària , certifico.</mark> 
 

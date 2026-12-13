@@ -48,7 +48,6 @@ JGL280922
 
 <!-- pàgina 2 -->
 
-JGL280922 
 
 **9.- EXPEDIENT 2225/2022. URBANISME - COMUNICACIÓ DE PRIMERA OCUPACIÓ** 
 
@@ -80,7 +79,6 @@ JGL280922
 
 <!-- pàgina 3 -->
 
-JGL280922 
 
 - Aprovar la relació comptable de factures **F/2022/58** de factures **d'ENDESA S.A** comprensiva de **8** fulls, per un import de **22.410,25€** en els termes que consten a l’informe d’intervenció. (Exp. 2542/22). 
 
@@ -104,7 +102,6 @@ Vist l’informe d’adjudicació de contractació menor de data 14 de setembre 
 
 <!-- pàgina 4 -->
 
-JGL280922 
 
 Vist el document comptable provisional emès per intervenció. 
 
@@ -134,7 +131,6 @@ Quart. Comunicar a l’interessat que haurà d’incloure la referència següen
 
 <!-- pàgina 5 -->
 
-JGL280922 
 
 
 # **<mark>4.EXPEDIENT 2524/2022. DESPESA ADQUISICIÓ ROBA D'HIVERN BRIGADA BLAVA.</mark>** 
@@ -165,7 +161,6 @@ JGL280922
 
 <!-- pàgina 6 -->
 
-JGL280922 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte menor per subministrament roba d’hivern per a la brigada blava a favor de Gourment Uniformidad SL, per un import 1.230€ (MES IVA DE 258,30€), de conformitat amb l’oferta presentada per registre en data 2022-E-RC-3834 20/9/22</mark> 
 
@@ -199,7 +194,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 7 -->
 
-JGL280922 
 
 <mark>de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -226,7 +220,6 @@ JGL280922
 
 <!-- pàgina 8 -->
 
-JGL280922 
 
 
 # **<mark>7.- EXPEDIENT 2547/2022. DESPESA REPARACIÓ FAÇANA EDIFICI AJUNTAMENT.</mark>** 
@@ -257,7 +250,6 @@ JGL280922
 
 <!-- pàgina 9 -->
 
-JGL280922 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte menor per reparació de la façana de l'Ajuntament en planta baixa,  a favor de ARC SL estudi Tècnic de Reparació, per un import 8.048,60€ (més IVA de 1.690,21€), de conformitat amb l’oferta presentada per registre en data 2022-E-RC-3932 21/9/22</mark> 
 
@@ -289,7 +281,6 @@ JGL280922
 
 <!-- pàgina 10 -->
 
-JGL280922 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -317,7 +308,6 @@ JGL280922
 
 <!-- pàgina 11 -->
 
-JGL280922 
 
 <mark>protecció de la legalitat urbanística, de l’acte de primera ocupació practicada per SBF, respecte l'obra de reforma i ampliació d'un habitatge unifamiliar aïllat, a l'Av. Onze de setembre, XX a l’emparament de la llicència núm. 2682/21, concedida per acord de la Junta de Govern Local de data 24 de novembre de 2021.</mark> 
 
@@ -347,7 +337,6 @@ JGL280922
 
 <!-- pàgina 12 -->
 
-JGL280922 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -367,7 +356,6 @@ JGL280922
 
 <!-- pàgina 13 -->
 
-JGL280922 
 
 <mark>L’ajuntament desenvoluparà un projecte de Plans d’Ocupació “Projecte de manteniment d'espais verds a Tiana”. Es tracta d’un projecte que proposa la contractació laboral de persones aturades o en situació de demandants de millora d’ocupació, preferentment de perfils vulnerables, per dur a terme actuacions de caràcter temporal i d’interès general i social, i que facilita als participants adquirir experiència professional i millorar llur qualificació i l’ocupabilitat. S’ha de garantir, almenys, la contractació del 50 % de dones en el projecte.</mark> 
 
@@ -397,7 +385,6 @@ JGL280922
 
 <!-- pàgina 14 -->
 
-JGL280922 
 
 <mark>1.- Sol·licitar la inclusió</mark> ́ <mark>en el Pla Metropolità de suport a les polítiques socials municipals 2020-2023, segona convocatòria 2022-2023, amb el projecte “Projecte de manteniment d'espais verds a Tiana” emmarcat en el Pla d’acció contra el canvi climàtic.</mark> 
 
@@ -430,7 +417,6 @@ Vist el document comptable provisional emès per intervenció.
 
 <!-- pàgina 15 -->
 
-JGL280922 
 
 Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 30 d'agost de 2022. 
 
@@ -458,7 +444,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 16 -->
 
-JGL280922 
 
 <mark>i vint minuts ,  i s’estén la present acta que jo, la Secretària , certifico.</mark> 
 

@@ -48,7 +48,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL250320 
 
 Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és aprovat per unanimitat. 
 
@@ -73,7 +72,6 @@ Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és a
 
 <!-- pàgina 3 -->
 
-JGL250320 
 
 # **4.- ACCEPTACIÓ AJUT DIPUTACIÓ PREVENCIÓ INCENDIS** 
 
@@ -99,7 +97,6 @@ Atès que l’Ajuntament i l’ AMB tenen iniciades gestions per formalitzar un 
 
 <!-- pàgina 4 -->
 
-JGL250320 
 
 2.-Donar trasllat d’ aquest acord a l’ Àrea Metropolitana de Barcelona,  als efectes de formalitzar aquesta sol·licitud. 
 
@@ -126,7 +123,6 @@ Atesa la necessitat de màxima urgència per a la contractació de personal de s
 
 <!-- pàgina 5 -->
 
-JGL250320 
 
 obligacions derivades del Real Decret 463/2020 de 14 de març de declaració de l’ estat d’ alarma i altres disposicions dictades per la Generalitat de Catalunya, s’ acorda: 
 
@@ -156,7 +152,6 @@ Per als no domiciliats: mantenir el calendari aprovat ( del 4 de maig al 6 de ju
 
 <!-- pàgina 6 -->
 
-JGL250320 
 
 Per als domiciliats: primera fracció: 1 de juliol (abans 4 de maig), segona fracció: 1 d’ octubre (abans 3 d’ agost), tercera fracció: 1 de desembre (abans 2 de novembre). 
 

@@ -73,11 +73,9 @@ Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 05
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ORDENANÇA (TD01-013): **ORDEN_FISCAL NUM 4 IIVTNU_19102023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -114,15 +112,12 @@ Ajuntament
 
 CODI DE L’EXPEDIENT: 184  NOM DE L’EXPEDIENT: 2023_184_MODIFICACIO DE LES ORDENANCES FISCALS PER A L ANY 2024 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ORDENANÇA (TD01-013): **ORDEN_FISCAL NUM 4 IIVTNU_19102023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -157,19 +152,15 @@ No es produirà la subjecció a l'impost en les transmissions de terrenys respec
 
 L'interessat haurà de declarar la transmissió com a no subjecta, així com aportar els títols que documentin la transmissió i l'adquisició. Tindran la condició d'interessats, a aquests efectes, les persones o entitats a què es refereix l'article 3r d'aquesta Ordenança. 
 
-CODI DE L’EXPEDIENT: 184  NOM DE L’EXPEDIENT: 2023_184_MODIFICACIO DE LES ORDENANCES FISCALS PER A L ANY 2024 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 ORDENANÇA (TD01-013): **ORDEN_FISCAL NUM 4 IIVTNU_19102023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -210,19 +201,15 @@ En la posterior transmissió dels immobles a què es refereix aquest apartat, pe
 
 ### **Article 4t.- Successors i responsables** 
 
-CODI DE L’EXPEDIENT: 184  NOM DE L’EXPEDIENT: 2023_184_MODIFICACIO DE LES ORDENANCES FISCALS PER A L ANY 2024 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 ORDENANÇA (TD01-013): **ORDEN_FISCAL NUM 4 IIVTNU_19102023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -263,19 +250,15 @@ Respecte al concepte d'unitat familiar, s'estarà a allò que es disposa a la Ll
 
 3. També estan exempts d’aquest impost els corresponents increments de valor quan l'obligació de satisfer aquell recaigui sobre les persones o entitats següents: 
 
-CODI DE L’EXPEDIENT: 184  NOM DE L’EXPEDIENT: 2023_184_MODIFICACIO DE LES ORDENANCES FISCALS PER A L ANY 2024 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 ORDENANÇA (TD01-013): **ORDEN_FISCAL NUM 4 IIVTNU_19102023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -314,17 +297,13 @@ Es concedirà una bonificació del 30 per cent de la quota de l’Impost, en les
 
 A aquests efectes es considera habitatge habitual la residència on figuri empadronat el causant. No obstant, s'entendrà que l'habitatge no perd el caràcter d'habitual a efectes d'aquesta bonificació, quan la baixa en el padró hagi estat motivada per causes de salut suficientment acreditades. 
 
-CODI DE L’EXPEDIENT: 184  NOM DE L’EXPEDIENT: 2023_184_MODIFICACIO DE LES ORDENANCES FISCALS PER A L ANY 2024 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ORDENANÇA (TD01-013): **ORDEN_FISCAL NUM 4 IIVTNU_19102023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -361,17 +340,13 @@ Quan el terreny, encara que sigui de naturalesa urbana en el moment del meritame
 
 4. En la constitució i la transmissió de drets reals de gaudi limitatius del domini, per determinar l'import de l'increment de valor cal prendre la part del valor del terreny proporcional als valors dels drets esmentats, calculat mitjançant l'aplicació de les normes fixades a l'efecte en l'impost sobre transmissions patrimonials i actes jurídics documentats i, en particular, dels preceptes següents: 
 
-CODI DE L’EXPEDIENT: 184  NOM DE L’EXPEDIENT: 2023_184_MODIFICACIO DE LES ORDENANCES FISCALS PER A L ANY 2024 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ORDENANÇA (TD01-013): **ORDEN_FISCAL NUM 4 IIVTNU_19102023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -416,17 +391,13 @@ Els drets reals no inclosos en apartats anteriors s'imputaran pel capital, preu 
 
 5. En la constitució o transmissió del dret a elevar una o més plantes sobre un edifici o un terreny o del dret a construir sota el sòl, sense que això pressuposi l'existència d'un dret real de superfície, el quadre de percentatges anuals, previst a l’article 8 d’aquesta Ordenança, s’aplicarà sobre la part del valor cadastral que representi, respecte a aquest valor, el mòdul de proporcionalitat fixat en l'escriptura de transmissió o, si no n'hi ha, el que resulti d'establir la proporció corresponent entre la superfície o volum de les plantes per construir en el sòl o el subsòl i la totalitat de superfície o volum edificats un cop construïdes aquestes plantes. 
 
-CODI DE L’EXPEDIENT: 184  NOM DE L’EXPEDIENT: 2023_184_MODIFICACIO DE LES ORDENANCES FISCALS PER A L ANY 2024 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ORDENANÇA (TD01-013): **ORDEN_FISCAL NUM 4 IIVTNU_19102023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -465,19 +436,15 @@ En cas que no s'especifiqui el nombre de noves plantes, caldrà atenir-se, per t
 
 ### **Article 8è.- Tipus de gravamen i quota** 
 
-CODI DE L’EXPEDIENT: 184  NOM DE L’EXPEDIENT: 2023_184_MODIFICACIO DE LES ORDENANCES FISCALS PER A L ANY 2024 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 ORDENANÇA (TD01-013): **ORDEN_FISCAL NUM 4 IIVTNU_19102023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -535,17 +502,13 @@ En cas que el període de generació sigui inferior a un any, es prendrà el nom
 
 1. Quan es declari o es reconegui per resolució judicial o administrativa fermes que ha tingut lloc la nul·litat, la rescissió o la resolució de l'acte o el contracte determinant de la transmissió del terreny o de la constitució o transmissió del dret real de gaudi sobre 
 
-CODI DE L’EXPEDIENT: 184  NOM DE L’EXPEDIENT: 2023_184_MODIFICACIO DE LES ORDENANCES FISCALS PER A L ANY 2024 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ORDENANÇA (TD01-013): **ORDEN_FISCAL NUM 4 IIVTNU_19102023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -582,17 +545,13 @@ aquest, el subjecte passiu tindrà dret a la devolució de l'impost pagat, sempr
 
 5. A l’autoliquidació o declaració esmentada s’hi adjuntaran els documents on hi constin els actes o els contractes que originin la imposició, com també els justificants dels elements tributaris necessaris per practicar la liquidació corresponent i els que acreditin les exempcions i bonificacions que se sol·licitin. 
 
-CODI DE L’EXPEDIENT: 184  NOM DE L’EXPEDIENT: 2023_184_MODIFICACIO DE LES ORDENANCES FISCALS PER A L ANY 2024 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ORDENANÇA (TD01-013): **ORDEN_FISCAL NUM 4 IIVTNU_19102023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -633,17 +592,13 @@ No es concedirà la pròrroga quan la sol·licitud es presenti després d’have
 
 9. Els notaris per tal de donar compliment a l'obligació de comunicar a l'Ajuntament una relació comprensiva de tots els documents que han autoritzat i en els que s'hi continguin els fets, els actes o els negocis jurídics que posin de relleu la realització del fet imposable d'aquest impost, remetran mensualment i per via telemàtica a la plataforma del Consell General del Notariat un índex informatitzat, el qual, una vegada processat i verificat, es posarà a disposició de l'Ajuntament per tal que pugui obtenir-lo mitjançant comunicacions 
 
-CODI DE L’EXPEDIENT: 184  NOM DE L’EXPEDIENT: 2023_184_MODIFICACIO DE LES ORDENANCES FISCALS PER A L ANY 2024 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ORDENANÇA (TD01-013): **ORDEN_FISCAL NUM 4 IIVTNU_19102023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -686,17 +641,13 @@ Els notaris advertiran expressament als compareixents en els documents que autor
 
 3. Els òrgans gestors de l'Organisme de Gestió Tributària comprovaran el compliment de tots els requisits necessaris pel gaudiment dels beneficis fiscals de concessió potestativa i caràcter pregat d'acord amb el seu esperit i finalitat i, en el supòsit que 
 
-CODI DE L’EXPEDIENT: 184  NOM DE L’EXPEDIENT: 2023_184_MODIFICACIO DE LES ORDENANCES FISCALS PER A L ANY 2024 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ORDENANÇA (TD01-013): **ORDEN_FISCAL NUM 4 IIVTNU_19102023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -731,7 +682,5 @@ Aquesta Ordenança aprovada pel Ple en sessió de data 16 d’octubre de 2023 co
 
 ## **Signat electrònicament per qui s’indica.** 
 
-CODI DE L’EXPEDIENT: 184  NOM DE L’EXPEDIENT: 2023_184_MODIFICACIO DE LES ORDENANCES FISCALS PER A L ANY 2024 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 

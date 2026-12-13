@@ -42,7 +42,6 @@ JGL040123
 
 <!-- pàgina 2 -->
 
-JGL040123 
 
 **<mark>6.- EXPEDIENT 3447/2022.- DESPESA SO I LLUM CAVALCADA DE REIS.</mark>** 
 
@@ -72,7 +71,6 @@ JGL040123
 
 <!-- pàgina 3 -->
 
-JGL040123 
 
 Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents. 
 
@@ -91,7 +89,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 4 -->
 
-JGL040123 
 
 <mark>Atès que s’ha comprovat d’ofici que la mercantil proposada adjudicatària es troba inscrita al Registro Oficial de Licitadores y empresas clasificadas del Estado i que s'acredita que es troba al corrent del compliment de les obligacions tributàries, de la Seguretat Social i de no tenir deutes amb l'Ajuntament de Tiana, així com que figuren inscrites a l'epígraf corresponent de l'IAE.</mark> 
 
@@ -116,7 +113,6 @@ JGL040123
 
 <!-- pàgina 5 -->
 
-JGL040123 
 
 **<mark>Tercer</mark>** <mark>. Aprovar les següents disposicions de despesa per import de 3.890,16 euros a favor de la mercantil SEGURDADES, SL amb CIF B- 43.706.498  i amb càrrec a l’aplicació pressupostària de despesa que es detalla tot seguit:</mark> 
 
@@ -145,7 +141,6 @@ JGL040123
 
 <!-- pàgina 6 -->
 
-JGL040123 
 
 <mark>electrògens per la cavalcada de reis 2023.</mark> 
 
@@ -173,7 +168,6 @@ JGL040123
 
 <!-- pàgina 7 -->
 
-JGL040123 
 
 <mark>B65612798, amb càrrec a l’aplicació pressupostària de despesa CICLE FESTIU /FESTIVALS ARTÍSTICS – 3380 22609 – del vigent pressupost de l’exercici 2023.</mark> 
 
@@ -207,7 +201,6 @@ JGL040123
 
 <!-- pàgina 8 -->
 
-JGL040123 
 
 <mark>administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -237,7 +230,6 @@ JGL040123
 
 <!-- pàgina 9 -->
 
-JGL040123 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 29/12/22, obrant a l’expedient.</mark> 
 
@@ -263,7 +255,6 @@ JGL040123
 
 <!-- pàgina 10 -->
 
-JGL040123 
 
 <mark>vigent pressupost de l’exercici 2023.</mark> 
 
@@ -297,7 +288,6 @@ JGL040123
 
 <!-- pàgina 11 -->
 
-JGL040123 
 
 <mark>administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -327,7 +317,6 @@ JGL040123
 
 <!-- pàgina 12 -->
 
-JGL040123 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -355,7 +344,6 @@ JGL040123
 
 <!-- pàgina 13 -->
 
-JGL040123 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -387,7 +375,6 @@ JGL040123
 
 <!-- pàgina 14 -->
 
-JGL040123 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte la contractació de l’espectacle Bambolines gener 2023, a favor d’Escena.upart S.L., per un import de 1.050,00 euros + 220,50 euros = 1.270,50 euros, de conformitat amb l’oferta presentada per registre en data 2 de gener de 2023 amb referència 2023-E-RC-7.</mark> 
 

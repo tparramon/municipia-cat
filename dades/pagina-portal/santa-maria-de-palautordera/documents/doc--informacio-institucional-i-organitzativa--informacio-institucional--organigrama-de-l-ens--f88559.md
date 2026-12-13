@@ -47,12 +47,10 @@ Ajuntament de Santa Maria de Palautordera<br>Equip de<br>Govern/<br>Consistori<b
 # **Organigrama Serveis Territorials** 
 
 
-<!-- Start of picture text -->
 Ajuntament de Santa Maria de Palautordera<br>Equip de<br>Govern<br>Nivell<br>polític<br>Coordinador/a<br>Nivell<br>directiu<br>Arquitecte/a<br>Nivell  Municipal-<br>tècnic Coordinador/a<br>Enginyer/a<br>Tècnic/a Enginyer/a  Arquitecte/a  Tècnic/a Mitjà/na<br>d'obres Tècnic/a Tècnic/a  Medi Ambient<br>º<br>Nivell<br>operatiu Administratiu/va<br>SSTT<br>Auxiliar de<br>Serveis Tècnics<br><!-- End of picture text -->
 
 <!-- pàgina 4 -->
 
-<!-- Start of picture text -->
 Ajuntament de Santa Maria de Palautordera<br>Nivell  Equip de<br>Govern<br>polític<br>Nivell<br>Coordinador/a<br>directiu<br>Nivell<br>tècnic<br>Nivell<br>operatiu<br>Paleta- Cap<br>Brigada<br>Municipal<br> Of.1a   Of.1a<br>Paleta Lampista<br> Of.2a   Of.2a<br> Of.2a Brigada Manteniment Jardineria<br>Operari/ària<br>Manteniment   Operari/ària   Peó Jardineria<br>Serveis i<br>Arbreda i Vies  Manteniment (a extingir)<br>Públiques<br><!-- End of picture text -->
 
 <!-- pàgina 5 -->
@@ -60,7 +58,6 @@ Ajuntament de Santa Maria de Palautordera<br>Nivell  Equip de<br>Govern<br>polí
 # **Organigrama Seguretat Ciutadana** 
 
 
-<!-- Start of picture text -->
 Ajuntament de Santa Maria de Palautordera<br>Equip de<br>Govern<br>Nivell<br>polític<br>Escala  Coordinador/a<br>Executiva<br>Inspector - Cap<br>Policia Local<br>Escala<br>Intermèdia Sots-Inspector<br>Sergent<br>Escala<br>Bàsica<br>Caporal<br>Auxiliar<br>Administratiu/va<br>Agent<br>Policia Local<br><!-- End of picture text -->
 
 <!-- pàgina 6 -->
@@ -68,7 +65,6 @@ Ajuntament de Santa Maria de Palautordera<br>Equip de<br>Govern<br>Nivell<br>pol
 # **Organigrama Serveis Personals** 
 
 
-<!-- Start of picture text -->
 Ajuntament de Santa Maria de Palautordera<br>Equip de<br>Govern<br>Nivell<br>polític<br>Nivell  Coordinador/a<br>directiu<br>Responsable  Director/a<br>Coordinador/a<br>S.A.D. Escola Adults-<br>de Serveis<br>Professor/a<br>Director/a  Socials<br>Biblioteca<br>Nivell<br>tècnic<br>Tècnic/a Mitjà/na  Tècnic/a de<br>de Cultura,  Educador/a  Treballador/a  Professor/a  Tècnic/a  Promoció<br>Joventut i  Social Social Escola d'Adults Ensenyament Econòmica<br>Igualtat Gènere<br>Nivell<br>operatiu<br>Tècnic/a Auxiliar  Informador/a  Dinamitzador/a<br>Biblioteca Juvenil cultura i joventut<br>Auxiliar<br>Auxiliar Tècnic/a<br>Informació<br>de Ràdio<br>Turisme<br>Peó<br>Conserge Escola Manteniment<br>Instal·lacions<br><!-- End of picture text -->
 
 Ajuntament de Santa Maria de Palautordera. Organigrames 
@@ -80,7 +76,6 @@ Ajuntament de Santa Maria de Palautordera. Organigrames
 # **Organigrama Directiu/de comandaments** 
 
 
-<!-- Start of picture text -->
 Ajuntament de Santa Maria de Palautordera<br>Equip de<br>Govern/<br>Nivell<br>Consistori<br>polític<br>Nivell directiu/  Coordinador/a<br>comandament<br>Cap  Arquitecte/a<br>d'Administració  Interventor/a Municipal- Coor<br>General- Secret dinador/a Inspector/a- Cap<br>ari/ària Policia Local Responsable<br>Director/a Escola<br>Coordinador/a<br>Adults-<br>de Serveis<br>Professor/a<br>Socials<br>Paleta- Cap<br>Brigada<br>Municipal<br>Serveis PersonalsServeis Generals<br>Serveis Generals Serveis TerritorialsServeis Generals Seguretat Ciutadana<br><!-- End of picture text -->
 
 7

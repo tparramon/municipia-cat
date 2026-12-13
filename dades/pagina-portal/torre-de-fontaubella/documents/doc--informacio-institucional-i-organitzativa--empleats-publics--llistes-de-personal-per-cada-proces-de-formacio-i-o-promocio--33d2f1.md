@@ -64,8 +64,6 @@ La legislació i normativa aplicable és:
 - Els articles 133, 134 i 167 i següents del Text Refós de les disposicions legals vigents en matèria de Règim Local aprovat pel Reial decret Legislatiu 781/1986, de 18 d'abril. (RD 781/1986) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 28/11/2023 a les 16:38:00
 ```
 
 <!-- pàgina 3 -->
@@ -97,8 +95,6 @@ Fins que no es formalitzin els contractes, les persones aspirants no tindran dre
 **PRIMER.-** Contractar el Sr.Pere Martínez Intillaque en règim laboral pel lloc de treball «Auxiliar administratiu», (equivalent al grup de classificació C, subgrup 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 28/11/2023 a les 16:38:00
 ```
 
 <!-- pàgina 4 -->
@@ -124,7 +120,5 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 ## **L'Alcalde,** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 28/11/2023 a les 16:38:00
 ```
 

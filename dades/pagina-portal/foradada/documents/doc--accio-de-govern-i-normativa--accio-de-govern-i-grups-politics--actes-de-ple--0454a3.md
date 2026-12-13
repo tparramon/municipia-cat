@@ -62,7 +62,6 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>DECRET NÚM. 14 de 26 de febrer de 2016. Mitjançant el qual es resol aprovar la relació de factures</u> 55 a 66/2016. 
@@ -113,7 +112,6 @@ Resultat pressupostari de l’exercici:
 
 <!-- pàgina 3 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 # **AJUNTAMENT DE** FORADADA 

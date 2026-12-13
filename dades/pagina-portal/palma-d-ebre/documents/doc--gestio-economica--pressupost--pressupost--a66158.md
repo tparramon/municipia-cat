@@ -95,8 +95,6 @@ No hi ha hagut modificacions significatives en relació al pressupost de l’exe
 **Correu: aj.palma@altanet.org C/ Major, 11 – 43370 La Palma d’Ebre** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil Martí Jové el dia 26/11/2018 a les 08:29:38
 ```
 
 <!-- pàgina 3 -->
@@ -148,8 +146,6 @@ Capítol 1 – Despeses de personal: augment d’un 9,06 %, bàsicament per la c
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil Martí Jové el dia 26/11/2018 a les 08:29:38
 ```
 
 <!-- pàgina 4 -->
@@ -175,8 +171,6 @@ El secretari,
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil Martí Jové el dia 26/11/2018 a les 08:29:38
 ```
 
 <!-- pàgina 5 -->
@@ -206,8 +200,6 @@ Vist i plau L’alcalde
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil Martí Jové el dia 26/11/2018 a les 08:29:38
 ```
 
 <!-- pàgina 6 -->
@@ -256,8 +248,6 @@ CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil M
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil Martí Jové el dia 26/11/2018 a les 08:29:38
 ```
 
 <!-- pàgina 7 -->
@@ -307,11 +297,9 @@ CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil M
 **Correu: aj.palma@altanet.org C/ Major, 11 – 43370 La Palma d’Ebre Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil Martí Jové el dia 26/11/2018 a les 08:29:38
 ```
 
 <!-- pàgina 8 -->
@@ -364,8 +352,6 @@ Aquests crèdits d’incorporació voluntària s’incorporaran, si existeixen r
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil Martí Jové el dia 26/11/2018 a les 08:29:38
 ```
 
 <!-- pàgina 9 -->
@@ -414,8 +400,6 @@ La despesa computable de l'exercici 2017 serà la no financera,  exclosos els in
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil Martí Jové el dia 26/11/2018 a les 08:29:38
 ```
 
 <!-- pàgina 10 -->
@@ -465,8 +449,6 @@ Aquest resultat el compararem amb l'obtingut en la liquidació del 2016 a la qua
 **Correu: aj.palma@altanet.org C/ Major, 11 – 43370 La Palma d’Ebre Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil Martí Jové el dia 26/11/2018 a les 08:29:38
 ```
 
 <!-- pàgina 11 -->
@@ -516,8 +498,6 @@ El PMP del quart trimestre informat al MINHAP ha estat de -12,11 dies.
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil Martí Jové el dia 26/11/2018 a les 08:29:38
 ```
 
 <!-- pàgina 12 -->
@@ -551,8 +531,6 @@ L’article 21 de la LOEPSF,  estableix que les entitats locals que no hagin ass
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil Martí Jové el dia 26/11/2018 a les 08:29:38
 ```
 
 <!-- pàgina 13 -->
@@ -601,11 +579,9 @@ CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil M
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil Martí Jové el dia 26/11/2018 a les 08:29:38
 ```
 
 <!-- pàgina 14 -->
@@ -654,8 +630,6 @@ El secretari interventor
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil Martí Jové el dia 26/11/2018 a les 08:29:38
 ```
 
 <!-- pàgina 15 -->
@@ -711,8 +685,6 @@ L’alcalde
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil Martí Jové el dia 26/11/2018 a les 08:29:38
 ```
 
 <!-- pàgina 16 -->
@@ -735,8 +707,6 @@ Les inversions incloses en el pressupost de 2019 per a executar en l’exercici 
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil Martí Jové el dia 26/11/2018 a les 08:29:38
 ```
 
 <!-- pàgina 17 -->
@@ -784,8 +754,6 @@ En conseqüència, les previsions d’ingressos són suficients per atendre el c
 **Correu: aj.palma@altanet.org C/ Major, 11 – 43370 La Palma d’Ebre Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil Martí Jové el dia 26/11/2018 a les 08:29:38
 ```
 
 <!-- pàgina 18 -->
@@ -805,7 +773,5 @@ L’alcalde
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C LUIS MARTIN MONTULL el dia 23/11/2018 a les 14:56:05 i CPISR-1 C Gil Martí Jové el dia 26/11/2018 a les 08:29:38
 ```
 

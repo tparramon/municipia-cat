@@ -46,7 +46,6 @@ JGL050723
 
 <!-- pàgina 2 -->
 
-JGL050723 
 
 # **<mark>SERVEIS SOCIALS</mark>** 
 
@@ -84,7 +83,6 @@ JGL050723
 
 <!-- pàgina 3 -->
 
-JGL050723 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 21-6-23, obrant a l’expedient.</mark> 
 
@@ -108,7 +106,6 @@ JGL050723
 
 <!-- pàgina 4 -->
 
-JGL050723 
 
 **<mark>Tercer.</mark>** <mark>Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -140,7 +137,6 @@ JGL050723
 
 <!-- pàgina 5 -->
 
-JGL050723 
 
 <mark>de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -172,7 +168,6 @@ JGL050723
 
 <!-- pàgina 6 -->
 
-JGL050723 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -200,7 +195,6 @@ JGL050723
 
 <!-- pàgina 7 -->
 
-JGL050723 
 
 <mark>als albarans i factures: AD 2023-5330.</mark> 
 
@@ -230,7 +224,6 @@ JGL050723
 
 <!-- pàgina 8 -->
 
-JGL050723 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -260,7 +253,6 @@ JGL050723
 
 <!-- pàgina 9 -->
 
-JGL050723 
 
 <mark>Sotmesa la proposta a votació, és aprovada  per unanimitat dels assistents.</mark> 
 
@@ -287,7 +279,6 @@ JGL050723
 
 <!-- pàgina 10 -->
 
-JGL050723 
 
 <mark>Atès que, d’acord amb el disposat per l’article 122 de la LCSP, procedeix l'aprovació dels plecs de clàusules administratives particulars que hauran de regir la contractació del servei, prèviament a l’autorització de la despesa o conjuntament amb ella.</mark> 
 
@@ -309,7 +300,6 @@ JGL050723
 
 <!-- pàgina 11 -->
 
-JGL050723 
 
 <mark>d'acord amb el següent desglossament:</mark> 
 
@@ -358,7 +348,6 @@ JGL050723
 
 <!-- pàgina 13 -->
 
-JGL050723 
 
 <mark>Sotmesa la proposta a votació, és aprovada  per unanimitat dels assistents.</mark> 
 
@@ -389,7 +378,6 @@ _<mark>La finca NO pertany a un dels conjunts urbans identificats en el PEPCPAA<
 
 <!-- pàgina 14 -->
 
-JGL050723 
 
 _<mark>tot i que no si estableix cap limitació.</mark>_ 
 
@@ -431,7 +419,6 @@ _<mark>PRESSUPOST OBRA     31.500,00€ Fiança residus                         
 
 <!-- pàgina 15 -->
 
-JGL050723 
 
 
 <mark>I no havent més assumptes a tractar, s’aixeca la sessió essent les nou del matí i deu minuts,  i  s’estén la present acta que jo, la Secretària , certifico.</mark> 

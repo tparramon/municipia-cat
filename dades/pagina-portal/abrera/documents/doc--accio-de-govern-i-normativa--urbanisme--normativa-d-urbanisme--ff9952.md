@@ -514,9 +514,7 @@ A. Al projecte es considerarà un consum
 
 21 /4 / 2004
 
-BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE BARCELONA
 
-Núm. 96 / Pàg. 23
 
 mínim d'aigua calenta a la temperatura de
 452C o superior, de 140 litres per habitatge
@@ -779,9 +777,7 @@ en els corresponents catàlegs o plans urbanís-
 
 <!-- pàgina 4 -->
 
-Núm. 96 / Pàg. 24
 
-BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE BARCELONA
 
 21 /4 / 2004
 

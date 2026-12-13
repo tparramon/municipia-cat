@@ -114,7 +114,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 TOTAL DE DEUTORS PENDENTS DE COBRAMENT....9.2ò àrea 361.882,41
 
@@ -164,7 +163,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 Respecte al pressupost d'ingressos, i per a cada concepte, la liquidació posa de
 manifest les previsions inicials, les seves modificacions i les previsions definitives,
@@ -225,7 +223,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Davant meu
 La Secretària

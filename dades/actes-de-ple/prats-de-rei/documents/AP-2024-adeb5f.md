@@ -74,9 +74,7 @@ Vist  que, amb ocasió de la delegació, en data 08/01/2018 es formalitzà la si
 
 Considerant que l’Ajuntament, en sessió de Ple de data 22/10/2018, va aprovar la delegació de les competències municipals derivades de la potestat sancionadora per a la instrucció i resolució de procediments per infraccions previstes a la legislació i altra normativa de residus relacionats amb les competències de gestió de residus 
 
-CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINARIA 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 3 -->
 
@@ -94,9 +92,7 @@ Es proposa el següent acord:
 
 **Tercer.-** RECONÈIXER  -de conformitat amb la clàusula 11a del conveni regulador de la delegació- la quantia de 11.735,26€ com a import pendent en concepte 
 
-CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINARIA 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 4 -->
 
@@ -122,9 +118,7 @@ d’amortització dels béns o inversions adquirits per a la prestació del serv
 
 Vist que la Junta de Govern de la Diputació de Barcelona, en data 13/06/2024, va adoptar un acord (núm. reg. 333/2024) sobre "Dictamen pel qual es proposa, per delegació de la Presidència, aprovar les concessions del fons de prestació «Finançament de programes de suport a la mobilitat equitativa», en el marc de la convocatòria del Catàleg 2024 del Pla de cooperació Xarxa de Governs Locals 2024-2027” atorgant a aquest Ajuntament la quantitat de 1.743,21 euros. 
 
-CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINARIA 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 5 -->
 
@@ -156,7 +150,6 @@ CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINAR
 
 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 6 -->
 
@@ -186,9 +179,7 @@ El Circuit té per objecte, mitjançant aquest Protocol, formalitzar la relació
 
 - g. Promoure bones pràctiques que fomentin la inclusió social, i la participació dels públics i la ciutadania en condicions d’igualtat. 
 
-CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINARIA 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 7 -->
 
@@ -260,9 +251,7 @@ En el moment de sol·licitar l’adhesió al Protocol, els ajuntaments, les enti
 
 - c. Informar periòdicament a l’Oficina de Difusió Artística sobre la totalitat de les funcions i concerts professionals inclosos a la programació estable del seu municipi i lliurar les dades estadístiques que es requereixin des del Circuit (avaluacions de les funcions) per tal d’elaborar un informe anual sobre la programació de la demarcació de Barcelona. Per tal de comunicar l’esmentada informació, la Diputació de Barcelona facilitarà l’accés a una aplicació informàtica d’accés restringit pròpia o externa. En la difusió de l’informe anual es respectarà la confidencialitat de les dades referides a cada municipi. 
 
-CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINARIA 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 9 -->
 
@@ -296,9 +285,7 @@ Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electro
 
 8. Convocar taules de treball, integrades per tècnics municipals, per afavorir la participació i recollir els interessos municipals sobre la gestió de la difusió artística a l’àmbit local. 
 
-CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINARIA 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 10 -->
 
@@ -334,7 +321,6 @@ CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINAR
 
 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 11 -->
 
@@ -372,7 +358,6 @@ CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINAR
 
 > 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 12 -->
 
@@ -398,9 +383,7 @@ Els ajuntaments, les entitats municipals descentralitzades, els organismes autò
 
 Els ajuntaments, les entitats municipals descentralitzades i els organismes autònoms locals en el mateix acord d’adhesió hauran de certificar que compleixen tots els requisits per participar en el Circuit, tal i com es recull al punt quart d’aquest Protocol. 
 
-CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINARIA 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 13 -->
 
@@ -438,9 +421,7 @@ Es proposa l’aprovació dels següents,
 
 # **ACORDS** 
 
-CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINARIA 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 14 -->
 
@@ -468,9 +449,7 @@ El Consell comarcal de l’Anoia és una administració supramunicipal que té c
 
 El Consell comarcal de l’Anoia disposa d’una àrea dedicada a la promoció turística de la comarca de l’Anoia i dels seus municipis, així com a la creació, desenvolupament i gestió de projectes i productes turístics per tal d’acomplir aquesta finalitat. 
 
-CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINARIA 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 15 -->
 
@@ -492,9 +471,7 @@ Tercer.- Facultar l’Alcaldessa per a la signatura del conveni i de qualsevol a
 
 **La proposta va ser aprovada per unanimitat** . 
 
-CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINARIA 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 16 -->
 
@@ -516,9 +493,7 @@ proposem l’aprovació dels següents
 
 2. Instar el Parlament a que d'acord amb les entitats municipalistes treballi en una nova llei de Governs locals i de finances locals de Catalunya, que ha de permetre donar resposta a les necessitats del món local i avançar cap a un model més suficient, més anivellador i més solidari. 
 
-CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINARIA 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 17 -->
 
@@ -540,9 +515,7 @@ Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electro
 
 10. Instar el govern de la Generalitat a elaborar el pla sectorial del fons de participació de les entitats locals en els tributs de Catalunya que analitzi la situació financera dels municipis, estableixi prioritats i distribueixi equitativament els recursos del fons de 
 
-CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINARIA 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 18 -->
 
@@ -580,9 +553,7 @@ En compliment d’allò que disposa l’article 42 del RD 2568/1986, de 28 de no
 |ENDESA ENERGIA SAU|02.08.2024 AL 02.09.2024|192,44 €|
 
 
-CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINARIA 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 19 -->
 
@@ -617,9 +588,7 @@ Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electro
 |ENDESA ENERGIA SAU|<br>AJUNTAMENT-DEL 30.06.2023 AL|247,65 €|
 
 
-CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINARIA 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 20 -->
 
@@ -665,9 +634,7 @@ Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electro
 |HERMES|FRA. 404029 EL PUNT AVUI QUOTA||
 
 
-CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINARIA 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 21 -->
 
@@ -718,9 +685,7 @@ Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electro
 |SL|AIGUA ESCOLA|95,57 €|
 
 
-CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINARIA 14/2024 DEL 26/11/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 22 -->
 
@@ -751,7 +716,6 @@ No es formula cap prec ni pregunta.
 
 I no havent cap altre assumpte a tractar, l’alcaldia, aixeca la sessió a les vuit menys sis minuts del vespre (19:54h), de la qual s’expedeix la present acta, que com a secretària en dono fe amb la meva signatura. 
 
-CODI DE L’EXPEDIENT: 527  NOM DE L’EXPEDIENT: 2024_527_SESSIO DE PLE ORDINARIA 14/2024 DEL 26/11/2024 
 
 Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: 
 

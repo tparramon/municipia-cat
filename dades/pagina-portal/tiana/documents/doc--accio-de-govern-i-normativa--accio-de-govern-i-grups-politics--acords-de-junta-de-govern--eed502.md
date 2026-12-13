@@ -48,7 +48,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL201223 
 
 **<mark>13.- EXPEDIENT 3356/2023. LIQUIDACIÓ OCUPACIÓ VIA PÚBLICA. 14.- EXPEDIENT 2978/2023. ACCEPTACIÓ SUBVENCIÓ DIPUTACIÓ. 15.- EXPEDIENT 1486/2023. JUSTIFICACIÓ DESPESA. 16.- EXPEDIENT 3251/2023. JUSTIFICACIÓ DE DESPESA. 17.- EXPEDIENT 2449/2023. JUSTIFICACIÓ DESPESA.</mark>** 
 
@@ -80,7 +79,6 @@ JGL201223
 
 <!-- pàgina 3 -->
 
-JGL201223 
 
 ## **<mark>3.- EXPEDIENT 3340/2023. PROPOSTA DE DESPESA. LLOGUER TARIMA REBUDA REIS A LA PLAÇA DE LA VILA.</mark>** 
 
@@ -118,7 +116,6 @@ JGL201223
 
 <!-- pàgina 4 -->
 
-JGL201223 
 
 <mark>albarans i factures: AD 2023-9-63.</mark> 
 
@@ -156,7 +153,6 @@ JGL201223
 
 <!-- pàgina 5 -->
 
-JGL201223 
 
 <mark>FESTIVALS ARTÍSTICS, 3380 22609-  de l’exercici 2024.</mark> 
 
@@ -196,7 +192,6 @@ JGL201223
 
 <!-- pàgina 6 -->
 
-JGL201223 
 
 <mark>desembre de 2023 amb registre 2023-E-RC-4960</mark> 
 
@@ -234,7 +229,6 @@ JGL201223
 
 <!-- pàgina 7 -->
 
-JGL201223 
 
 ## <mark>ACORDA:</mark> 
 
@@ -272,7 +266,6 @@ JGL201223
 
 <!-- pàgina 8 -->
 
-JGL201223 
 
 <mark>durada no sigui superior a quatre anys.</mark> 
 
@@ -314,7 +307,6 @@ JGL201223
 
 <!-- pàgina 9 -->
 
-JGL201223 
 
 <mark>de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -350,7 +342,6 @@ JGL201223
 
 <!-- pàgina 10 -->
 
-JGL201223 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -384,7 +375,6 @@ JGL201223
 
 <!-- pàgina 11 -->
 
-JGL201223 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 11 de desembre obrant a l’expedient.</mark> 
 
@@ -418,7 +408,6 @@ JGL201223
 
 <!-- pàgina 12 -->
 
-JGL201223 
 
 ## <mark>ANTECEDENTS</mark> 
 
@@ -440,7 +429,6 @@ JGL201223
 
 <!-- pàgina 13 -->
 
-JGL201223 
 
 <mark>el valor afegit de la cooperació local, aportant cooperació directa del l’Ajuntament, mitjançant el disseny i la implementació d’accions de cooperació tècnica horitzontal i recíproca entre institucions públiques locals Nord-Sud, Nord- Nord i Sud-Sud.</mark> 
 
@@ -472,7 +460,6 @@ JGL201223
 
 <!-- pàgina 14 -->
 
-JGL201223 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat.</mark> 
 
@@ -514,7 +501,6 @@ _<mark>b.- Amb finalitats comercials o industrials. Per cada m2 i dia o fracció
 
 <!-- pàgina 15 -->
 
-JGL201223 
 
 <mark>2.- Donar trasllat d’aquest acord a la Diputació de Barcelona a través del portal de tràmits.</mark> 
 
@@ -550,7 +536,6 @@ JGL201223
 
 <!-- pàgina 16 -->
 
-JGL201223 
 
 <mark>material escolar a primària, obrint el període de presentació de sol·licituds, supeditada a què a la finalització del període d’exposició al públic no es presentin reclamacions o al·legacions contra les bases reguladores.</mark> 
 
@@ -588,7 +573,6 @@ JGL201223
 
 <!-- pàgina 17 -->
 
-JGL201223 
 
 <mark>Vist l'informe jurídic emès per la Secretària General de la corporació, obrant a l'expedient.</mark> 
 
@@ -619,7 +603,6 @@ JGL201223
 
 <!-- pàgina 18 -->
 
-JGL201223 
 
 <mark>considerant que la despesa corresponent a les anualitats posteriors al 2024, estaran condicionades a l'existència de crèdit adequat i suficient per a finançar les obligacions derivades del contracte a l'exercici corresponent, de conformitat amb l'Ordre del Ministeri d’Hisenda 1357/2013, de 11 de juny i així s’ha fet constar al plec de clàusules administratives particulars. Pel que fa a l'IVA cal assenyalar que els contractes d’activitats i/o projectes educatius resten exempts d’IVA en virtut del disposat a l'article 20 de la Llei 37/1992, de 28 de desembre de l'Impost de Valor Afegit.</mark> 
 
@@ -643,7 +626,6 @@ JGL201223
 
 <!-- pàgina 19 -->
 
-JGL201223 
 
 <mark>a Correus  sigui la que figura en el nostre poder, donat que els documents no figuren estampats amb el segell de Correus.</mark> 
 
@@ -677,7 +659,6 @@ JGL201223
 
 <!-- pàgina 20 -->
 
-JGL201223 
 
 <mark>la ampliación concreta del plazo no vencido.</mark> 
 
@@ -747,7 +728,6 @@ JGL201223
 
 <!-- pàgina 22 -->
 
-JGL201223 
 
 <mark>SOL·LICITANT: ..... M. P. M.</mark> 
 
@@ -785,7 +765,6 @@ JGL201223
 
 <!-- pàgina 23 -->
 
-JGL201223 
 
 <mark>següent:</mark> 
 
@@ -827,7 +806,6 @@ _<mark>Un cop realitzades les obres dels guals caldrà fer petició d’alta de 
 
 <!-- pàgina 24 -->
 
-JGL201223 
 
 
 ## **<mark>24.- EXPEDIENT 2729/2023. LLICÈNCIA URBANÍSTICA</mark>** 
@@ -858,7 +836,6 @@ _<mark>Revisant el pressupost no contempla aquest asfaltat de la pastilla, per a
 
 <!-- pàgina 25 -->
 
-JGL201223 
 
 ## **<mark>25.- EXPEDIENT 3387/2023. PROPOSTA DE DESPESA - RELACIÓ FACTURES.</mark>** 
 
@@ -898,7 +875,6 @@ JGL201223
 
 <!-- pàgina 26 -->
 
-JGL201223 
 
 <mark>Primer. Adjudicar el contracte menor per a l’adjudicació de la reparació i millores elements participants a la cavalcada de reis 2024, a favor de J. S. V. , per un import de 5.553,90 euros IVA inclòs, de conformitat amb l’oferta presentada per registre en data 12 de desembre amb registre 2023-E-RC-4957</mark> 
 

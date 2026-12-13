@@ -80,7 +80,6 @@ OFICINA ATENCIÓ CIUTADANA
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 4ca18229-6455-4b6e-a26a-11c384b329cb Origen: Administració Identificador document original: ES_L01172039_2025_29796606 Data d'impressió: 12/02/2025 12:02:34 Pàgina 2 de 20 
 
-ÒRGAN 
 
 EXPEDIENT 
 
@@ -127,7 +126,6 @@ OFICINA ATENCIÓ CIUTADANA SIGNATURES
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 4ca18229-6455-4b6e-a26a-11c384b329cb Origen: Administració Identificador document original: ES_L01172039_2025_29796606 Data d'impressió: 12/02/2025 12:02:34 Pàgina 3 de 20 
 
-ÒRGAN 
 
 EXPEDIENT 
 
@@ -166,7 +164,6 @@ OFICINA ATENCIÓ CIUTADANA
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 4ca18229-6455-4b6e-a26a-11c384b329cb Origen: Administració Identificador document original: ES_L01172039_2025_29796606 Data d'impressió: 12/02/2025 12:02:34 Pàgina 4 de 20 
 
-ÒRGAN 
 
 EXPEDIENT 
 
@@ -215,7 +212,6 @@ OFICINA ATENCIÓ CIUTADANA SIGNATURES
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 4ca18229-6455-4b6e-a26a-11c384b329cb Origen: Administració Identificador document original: ES_L01172039_2025_29796606 Data d'impressió: 12/02/2025 12:02:34 Pàgina 5 de 20 
 
-ÒRGAN 
 
 EXPEDIENT X2024000296 
 
@@ -260,7 +256,6 @@ DOCUMENT ACTA_PLE
 
 OFICINA ATENCIÓ CIUTADANA 
 
-ÒRGAN 
 
 EXPEDIENT 
 
@@ -306,7 +301,6 @@ OFICINA ATENCIÓ CIUTADANA
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 4ca18229-6455-4b6e-a26a-11c384b329cb Origen: Administració Identificador document original: ES_L01172039_2025_29796606 Data d'impressió: 12/02/2025 12:02:34 Pàgina 8 de 20 
 
-ÒRGAN 
 
 EXPEDIENT 
 
@@ -515,7 +509,6 @@ OFICINA ATENCIÓ CIUTADANA
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 4ca18229-6455-4b6e-a26a-11c384b329cb Origen: Administració Identificador document original: ES_L01172039_2025_29796606 Data d'impressió: 12/02/2025 12:02:34 Pàgina 15 de 20 
 
-ÒRGAN 
 
 EXPEDIENT X2024000296 
 
@@ -584,7 +577,6 @@ DOCUMENT ACTA_PLE
 
 OFICINA ATENCIÓ CIUTADANA 
 
-ÒRGAN 
 
 EXPEDIENT 
 
@@ -635,7 +627,6 @@ DOCUMENT ACTA_PLE
 
 OFICINA ATENCIÓ CIUTADANA 
 
-ÒRGAN 
 
 EXPEDIENT 
 
@@ -675,7 +666,6 @@ OFICINA ATENCIÓ CIUTADANA SIGNATURES
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 4ca18229-6455-4b6e-a26a-11c384b329cb Origen: Administració Identificador document original: ES_L01172039_2025_29796606 Data d'impressió: 12/02/2025 12:02:34 Pàgina 19 de 20 
 
-ÒRGAN 
 
 EXPEDIENT X2024000296 
 
@@ -702,7 +692,6 @@ OFICINA ATENCIÓ CIUTADANA SIGNATURES
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 4ca18229-6455-4b6e-a26a-11c384b329cb Origen: Administració Identificador document original: ES_L01172039_2025_29796606 Data d'impressió: 12/02/2025 12:02:34 Pàgina 20 de 20 
 
-ÒRGAN 
 
 EXPEDIENT X2024000296 
 

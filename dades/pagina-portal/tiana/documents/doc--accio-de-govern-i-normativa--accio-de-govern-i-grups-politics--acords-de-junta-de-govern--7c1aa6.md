@@ -38,7 +38,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL170124 
 
 **<mark>16.- EXPEDIENT 113/2024. DESPESES ORGANITZATIVES DEL 12È FESTIVAL TIANA NEGRA. 17.- EXPEDIENT 14/2024. PROPOSTA DE DESPESA DEL PREMI AGUSTÍ VEHÍ, VILA DE TIANA 2024 18.- EXPEDIENT 121/2024. CONTRACTACIÓ SERVEI SO I LLUM FESTIVAL TIANA NEGRA. 19.- EXPEDIENT 3067/2023.- LICITACIÓ SERVEI INTEGRAL DE PREMSA.</mark>** 
 
@@ -68,7 +67,6 @@ JGL170124
 
 <!-- pàgina 3 -->
 
-JGL170124 
 
 <mark>d’una persona usuària de serveis socials, d’acord amb l’informe favorable d’Intervenció.</mark> 
 
@@ -104,7 +102,6 @@ JGL170124
 
 <!-- pàgina 4 -->
 
-JGL170124 
 
 <mark>significativa a l’avanç global cap als Objectius de Desenvolupament Sostenible (ODS) de les Nacions Unides.</mark> 
 
@@ -144,7 +141,6 @@ JGL170124
 
 <!-- pàgina 5 -->
 
-JGL170124 
 
 <mark>SERVICES , amb CIF B65322869, amb càrrec a l’aplicació pressupostària de despesa 9200-22706 “Honoraris jurídics/tècnics i altres professionals”  de l’exercici vigent.</mark> 
 
@@ -184,7 +180,6 @@ JGL170124
 
 <!-- pàgina 6 -->
 
-JGL170124 
 
 <mark>d'autocar per a l'esquiada familiar promoguda per l'Ajuntament el proper 27 de gener ,  a favor d’AUTOCARES IZARO, S.A., per un import de 748,44 euros IVA inclòs, de conformitat amb l’oferta presentada per registre en data 13/12/2023 amb registre núm. 2023-E-RC-4983.</mark> 
 
@@ -249,7 +244,6 @@ JGL170124
 
 <!-- pàgina 8 -->
 
-JGL170124 
 
 _<mark>actives</mark>_ <mark>al Parc Can Puigcarbó de Tiana.</mark> 
 
@@ -285,7 +279,6 @@ _<mark>actives</mark>_ <mark>al Parc Can Puigcarbó de Tiana.</mark>
 
 <!-- pàgina 9 -->
 
-JGL170124 
 
 <mark>Tiana de data 17 d’octubre de 2023.</mark> 
 
@@ -321,7 +314,6 @@ JGL170124
 
 <!-- pàgina 10 -->
 
-JGL170124 
 
 <mark>23/Y/347811, en concepte de Pla Municipal de Prevenció d’Incendis Forestals, d’import 3.240 euros.</mark> 
 
@@ -359,7 +351,6 @@ _<mark>INFORMA</mark>_
 
 <!-- pàgina 11 -->
 
-JGL170124 
 
 _<mark>En data 19 de juliol del 2023 aquesta administració resol la llicència urbanística a favor del sol.licitant consistent en l’execució d’una nova línia elèctrica subterrània BT a 3x230V/400V per a poder donar alimentació a l‘immoble referenciat.</mark>_ 
 
@@ -391,7 +382,6 @@ _<mark>El pressupost d’execució material corresponent a aquest nou traçat é
 
 <!-- pàgina 12 -->
 
-JGL170124 
 
 <mark>Vist l’informe d’inici d’expedient de data  8 de gener de 2024 per al lloguer d’un piano de 1/2 cua Yamaha C3 per al concert de dissabte dia 27 de gener a la Sala Albéniz.</mark> 
 
@@ -427,7 +417,6 @@ JGL170124
 
 <!-- pàgina 13 -->
 
-JGL170124 
 
 **<mark>14.- EXPEDIENT 54/2024. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS.</mark>** 
 
@@ -463,7 +452,6 @@ JGL170124
 
 <!-- pàgina 14 -->
 
-JGL170124 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -503,7 +491,6 @@ JGL170124
 
 <!-- pàgina 15 -->
 
-JGL170124 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 17 d’octubre de 2023.</mark> 
 
@@ -539,7 +526,6 @@ JGL170124
 
 <!-- pàgina 16 -->
 
-JGL170124 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -573,7 +559,6 @@ JGL170124
 
 <!-- pàgina 17 -->
 
-JGL170124 
 
 **<mark>DE RELLEU, LA JUBILACIÓ PARCIAL A JORNADA DEL 50% D’UNA TREBALLADORA SOCIAL.</mark>** 
 
@@ -605,7 +590,6 @@ L’objecte d’aquesta convocatòria és la selecció per a la contractació la
 
 <!-- pàgina 18 -->
 
-JGL170124 
 
 oposició, per cobrir una jubilació parcial  d’una treballador/a social. 
 
@@ -645,7 +629,6 @@ La durada del contracte de relleu serà fins que la persona titular de la plaça
 
 <!-- pàgina 19 -->
 
-JGL170124 
 
 - Reial Decret Legislatiu  2/2015, de 23 d’octubre, pel qual s’aprova el Text 
 
@@ -679,7 +662,6 @@ Les funcions del lloc de treball de TREBALLADOR/A SOCIAL inclouen, entre d’alt
 
 <!-- pàgina 20 -->
 
-JGL170124 
 
 que li siguin atribuïdes. 
 
@@ -713,7 +695,6 @@ transversals, especialment els que cerquen la integració i la participació soc
 
 <!-- pàgina 21 -->
 
-JGL170124 
 
 ## **Base 4a. Titulació mínima exigida** 
 
@@ -741,7 +722,6 @@ g) Acreditar el coneixement adequat, oral i escrit, de la llengua catalana, i en
 
 <!-- pàgina 22 -->
 
-JGL170124 
 
 Secretaria de Política Lingüística o Certificat d'haver superat una prova de nivell igual o superior al requerit en un procés de selecció convocat per l’Ajuntament de Tiana dins del mateix any o haver participat i obtingut plaça en processos anteriors en què hi hagi establerta una prova de català de nivell igual o superior al requerit . 
 
@@ -773,7 +753,6 @@ El compliment d’aquestes condicions s'ha de produir en la data d'acabament del
 
 <!-- pàgina 23 -->
 
-JGL170124 
 
 ## **Base 6a. Publicitat** 
 
@@ -801,7 +780,6 @@ El termini per a la presentació de La presentació de les sol·licituds és de 
 
 <!-- pàgina 24 -->
 
-JGL170124 
 
 La veracitat de les dades que es fan constar a la sol·licitud és responsabilitat de qui ho signa. 
 
@@ -829,7 +807,6 @@ A la sol·licitud s’hi haurà d'acompanyar la documentació que acrediti el co
 
 <!-- pàgina 25 -->
 
-JGL170124 
 
 - Formació complementària, amb indicació del nombre d’hores lectives de cada curs o seminari. 
 
@@ -855,7 +832,6 @@ L’acreditació del pagament de la taxa només serà admesa en el termini d’e
 
 <!-- pàgina 26 -->
 
-JGL170124 
 
 Tota  la documentació caldrà presentar-la com a màxim fins al moment de finalització del termini de presentació d’instàncies amb l’excepció del català que podrà acreditarse fins al dia de la prova. 
 
@@ -879,7 +855,6 @@ Les possibles reclamacions s'han de resoldre en els 15 dies hàbils següents a 
 
 <!-- pàgina 27 -->
 
-JGL170124 
 
 En el cas que no proposés l’exclusió de cap persona aspirant en la mateixa resolució es fixarà el dia, l’hora i el lloc de l’inici de les proves que s’hagin de realitzar. 
 
@@ -907,7 +882,6 @@ Es requerirà l'assistència de personal tècnic del Consorci de Normalització 
 
 <!-- pàgina 28 -->
 
-JGL170124 
 
 El tribunal disposarà, si així ho creu convenient, la incorporació d'assessors/es especialistes perquè col·laborin amb els seus membres en la valoració de les proves. L'informe que emetin no tindrà caràcter vinculant, però serà tingut en compte a l'hora de determinar la puntuació dels/de les aspirants. 
 
@@ -939,7 +913,6 @@ L’actuació de les persones aspirants en els exercicis o proves que es puguin 
 
 <!-- pàgina 29 -->
 
-JGL170124 
 
 conjuntament s’iniciarà amb l’aspirant el primer cognom del qual comenci per la lletra que surti del sorteig i així successivament. 
 
@@ -999,7 +972,6 @@ L’experiència professional s’acredita mitjançant l’Informe actualitzat d
 
 <!-- pàgina 31 -->
 
-JGL170124 
 
 prestats i categoria laboral o grup, amb indicació de l’inici i fi de la prestació de serveis. 
 
@@ -1031,7 +1003,6 @@ En cas d’empat en la puntuació final, l’ordre s’establirà a favor de la 
 
 <!-- pàgina 32 -->
 
-JGL170124 
 
 A la vista de la proposta del tribunal i de la documentació presentada per la persona aspirant, sempre que siguin conformes amb el que disposen aquestes bases, l’Alcaldia resoldrà motivadament el procés selectiu, nomenant les persones aspirants aprovades. 
 
@@ -1059,7 +1030,6 @@ La persona que no accepti la proposta de contractació mantindrà la seva posici
 
 <!-- pàgina 33 -->
 
-JGL170124 
 
 Tercer.  Les persones que s'hagin de contractar hauran de presentar a l’Ajuntament, quan siguin convocades, els documents acreditatius de les condicions exigides a la base cinquena així com la declaració jurada de no haver estar separat/da mitjançant expedient disciplinari del servei de cap administració pública, ni de trobar-se inhabilitat/da per a l'exercici de les funcions públiques. 
 
@@ -1081,7 +1051,6 @@ Així mateix, la Jurisdicció competent per resoldre les controvèrsies en relac
 
 <!-- pàgina 34 -->
 
-JGL170124 
 
 Contra la convocatòria i les seves bases, que esgoten la via administrativa, els interessats podran interposar recurs de reposició en el termini d’un mes davant de l’Alcaldia, previ al contenciós administratiu en el termini de dos mesos davant el Jutjat Contenciós Administratiu de Barcelona o, a la seva elecció, el que correspongui al seu domicili a partir de l’endemà al de publicació del seu anunci en el Butlletí Oficial de la Província. 
 
@@ -1101,7 +1070,6 @@ Els aspirants amb la formalització i presentació de la sol·licitud, donen el 
 
 <!-- pàgina 35 -->
 
-JGL170124 
 
 l’administració en matèria de serveis socials. La responsabilitat dels ajuntaments. 
 
@@ -1137,7 +1105,6 @@ l’administració en matèria de serveis socials. La responsabilitat dels ajunt
 
 <!-- pàgina 36 -->
 
-JGL170124 
 
 16. El municipi. Concepte i elements. L’organització municipal. Òrgans necessaris i òrgans complementaris a la normativa de règim local. El funcionament dels òrgans col·legiats. Les competències municipals. Els serveis municipals de prestació obligatòria. 
 
@@ -1163,7 +1130,6 @@ Vist els plecs de clàusules administratives particulars i el Plec de prescripci
 
 <!-- pàgina 37 -->
 
-JGL170124 
 
 Vist l'informe jurídic emès per la Secretària General de la corporació, obrant a l'expedient. 
 
@@ -1183,7 +1149,6 @@ Primer. Aprovar l’expedient de contractació, mitjançant procediment obert am
 
 <!-- pàgina 38 -->
 
-JGL170124 
 
 Segon. Aprovar els Plecs de clàusules administratives particulars que, juntament amb els plecs de prescripcions tècniques particulars i la memòria justificativa de la necessitat del contracte, hauran de regir el present contracte. 
 
@@ -1219,7 +1184,6 @@ Tercer. Procedir al tràmit de publicació de la licitació al Perfil del contra
 
 <!-- pàgina 39 -->
 
-JGL170124 
 
 <mark>Primer. Adjudicar el contracte menor per a la Dinamització del projecte ESCOLTA Jove durant el període de gener a març del 2024, a favor de, +Educació  SCCL per un import de 6405,00 euros factura exempta d’IVA, de conformitat amb l’oferta presentada per registre  2024-E-RE-52 i en data  9/1/2024 .</mark> 
 

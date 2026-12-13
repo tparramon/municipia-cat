@@ -96,7 +96,6 @@ Els principis generals d’actuació vinculen tot el personal al servei de l’A
 
 3.10. **Responsabilitat i respecte,** responsabilitat entesa com el fet d’assumir les conseqüències legals i morals de les accions i omissions passades i presents, estant disposats a donar compte d’ells. Respecte, tractant amb atenció i consideració totes les persones i institucions, sense perjudicis ni discriminacions, amb tota la dignitat que correspon. 
 
-Tel i fax 972 72 72 73 – NIF P1704100E – Pl. Ajuntament s/n – 17534 Campelles ajuntament@campelles.cat - http://www.campelles.cat
 
 <!-- pàgina 4 -->
 
@@ -175,5 +174,4 @@ Tanmateix l’Ajuntament en el marc d’aquest codi, adquireix el compromís dav
 
 Campelles, 30 de març de 2017 
 
-Tel i fax 972 72 72 73 – NIF P1704100E – Pl. Ajuntament s/n – 17534 Campelles ajuntament@campelles.cat - http://www.campelles.cat
 

@@ -31,9 +31,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 2 de 63 
 
@@ -45,7 +43,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 3 de 63 
 
@@ -57,7 +54,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 4 de 63 
 
@@ -69,7 +65,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 5 de 63 
 
@@ -81,7 +76,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 6 de 63 
 
@@ -93,9 +87,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 7 de 63 
 
@@ -109,7 +101,6 @@ SIGNATURES
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 8 de 63 
 
@@ -123,7 +114,6 @@ SIGNATURES
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 9 de 63 
 
@@ -135,7 +125,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 10 de 63 
 
@@ -147,7 +136,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 11 de 63 
 
@@ -159,7 +147,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 12 de 63 
 
@@ -171,7 +158,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 13 de 63 
 
@@ -183,7 +169,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 14 de 63 
 
@@ -195,7 +180,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 15 de 63 
 
@@ -207,9 +191,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 16 de 63 
 
@@ -219,9 +201,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 <!-- pàgina 17 -->
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -237,9 +217,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -255,9 +233,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -271,9 +247,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -289,9 +263,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -307,9 +279,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -325,9 +295,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -343,9 +311,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -361,9 +327,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -379,9 +343,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -397,9 +359,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -413,9 +373,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -431,7 +389,6 @@ SIGNATURES
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 29 de 63 
 
@@ -445,9 +402,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -463,9 +418,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -481,9 +434,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -499,9 +450,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -515,9 +464,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -531,9 +478,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -549,9 +494,7 @@ SIGNATURES
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 36 de 63 
 
@@ -563,9 +506,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 37 de 63 
 
@@ -579,9 +520,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -597,9 +536,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -613,9 +550,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -629,9 +564,7 @@ SIGNATURES
 
 <!-- pàgina 41 -->
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -649,9 +582,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -667,9 +598,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -685,9 +614,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -703,9 +630,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -721,9 +646,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -739,9 +662,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -757,9 +678,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -775,9 +694,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -793,9 +710,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -811,9 +726,7 @@ SIGNATURES
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 51 de 63 
 
@@ -825,9 +738,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -843,9 +754,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -861,9 +770,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -879,9 +786,7 @@ SIGNATURES
 
 ÓRGANO 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 JOVENTUT 
 
@@ -897,9 +802,7 @@ SIGNATURES
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 56 de 63 
 
@@ -911,9 +814,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
-DOCUMENT PROJECT 
 
 Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 57 de 63 
 
@@ -925,7 +826,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 58 de 63 
 
@@ -937,7 +837,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 59 de 63 
 
@@ -949,7 +848,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 60 de 63 
 
@@ -961,7 +859,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 61 de 63 
 
@@ -973,7 +870,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 62 de 63 
 
@@ -985,7 +881,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari - Ap
 
 ÓRGANO JOVENTUT 
 
-REFERÈNCIA X2018000806 
 
 DOCUMENT PROJECT Código Seguro de Verificación: 8acd72c3-6a2d-432b-b08f-9922bc0478fa Origen: Administración Identificador document original: ES_L01081000_2018_1027830 Fecha de impresión: 26/07/2018 09:43:55 Página 63 de 63 
 

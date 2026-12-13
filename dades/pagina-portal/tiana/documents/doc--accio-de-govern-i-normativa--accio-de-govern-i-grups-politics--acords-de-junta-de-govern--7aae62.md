@@ -52,7 +52,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL051223 
 
 **<mark>14.- EXPEDIENT 3214/2023. PROPOSTA DE DESPESA ACTUACIÓ A L'ENCESA 15.- EXPEDIENT 3212/2023. PROPOSTA DE DESPESA PER ACTUACIÓ A L'ENCESA</mark>** 
 
@@ -86,7 +85,6 @@ JGL051223
 
 <!-- pàgina 3 -->
 
-JGL051223 
 
 **<mark>4.- EXPEDIENT 2624/2023. RESOLUCIÓ SOL·LICITUDS AJUTS PER A LA REALITZACIÓ D’ACTIVITATS EXTRAESCOLARS, ESPORTIVES, LLEURE I ARTÍSTIQUES AL CURS 2023-2024.</mark>** 
 
@@ -124,7 +122,6 @@ JGL051223
 
 <!-- pàgina 4 -->
 
-JGL051223 
 
 <mark>ACORDA:</mark> 
 
@@ -162,7 +159,6 @@ JGL051223
 
 <!-- pàgina 5 -->
 
-JGL051223 
 
 <mark>durada no sigui superior a quatre anys.</mark> 
 
@@ -242,7 +238,6 @@ JGL051223
 
 <!-- pàgina 7 -->
 
-JGL051223 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -278,7 +273,6 @@ JGL051223
 
 <!-- pàgina 8 -->
 
-JGL051223 
 
 <mark>Fonaments de dret</mark> 
 
@@ -314,7 +308,6 @@ JGL051223
 
 <!-- pàgina 9 -->
 
-JGL051223 
 
 <mark>l’expedient.</mark> 
 
@@ -352,7 +345,6 @@ JGL051223
 
 <!-- pàgina 10 -->
 
-JGL051223 
 
 <mark>Vist l’informe d’inici d’expedient de data 27 de novembre de 2023 per contractar el servei tècnic per l’acte de l’encesa de l’arbre 2023.</mark> 
 
@@ -386,7 +378,6 @@ JGL051223
 
 <!-- pàgina 11 -->
 
-JGL051223 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -422,7 +413,6 @@ JGL051223
 
 <!-- pàgina 12 -->
 
-JGL051223 
 
 <mark>Tercer. Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -460,7 +450,6 @@ JGL051223
 
 <!-- pàgina 13 -->
 
-JGL051223 
 
 <mark>Segon. Autoritzar i disposar una despesa per import de 484,00 euros (Preu: 400,00 euros + 21% d’IVA: 84,00 euros), a favor de MÚSICS DE CATALUNYA, SCCL, amb CIF   F17678640 , amb càrrec a l’aplicació pressupostària de despesa Cicle Festiu / Festival Artístics - 3380 22609 -  de l’exercici vigent.</mark> 
 
@@ -498,7 +487,6 @@ JGL051223
 
 <!-- pàgina 14 -->
 
-JGL051223 
 
 <mark>Primer. Adjudicar el contracte menor per Actuació d'en M. V. a l'Encesa 2023, a favor de ACTURA 12 S.L.,, per un import 484,00 euros (Preu: 400,00 euros + 21% d’IVA: 84,00 euros), de conformitat amb l’oferta presentada per registre en data 2023-ERC-4713 a data 24 de novembre de 2023.</mark> 
 
@@ -534,7 +522,6 @@ JGL051223
 
 <!-- pàgina 15 -->
 
-JGL051223 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -570,7 +557,6 @@ JGL051223
 
 <!-- pàgina 16 -->
 
-JGL051223 
 
 <mark>Vista la proposta presentada pel Sr. A. S. E. obrant a l’expedient.</mark> 
 
@@ -606,7 +592,6 @@ JGL051223
 
 <!-- pàgina 17 -->
 
-JGL051223 
 
 <mark>CT/SV-20/23 incoat per a la contractació del servei de dinamització del club de lectura en francès per a la biblioteca Can Baratau de Tiana.</mark> 
 
@@ -631,7 +616,6 @@ JGL051223
 
 <!-- pàgina 18 -->
 
-JGL051223 
 
 <mark>Acorda</mark> 
 
@@ -658,7 +642,6 @@ JGL051223
 
 <!-- pàgina 19 -->
 
-JGL051223 
 
 ## **<mark>Antecedents</mark>** 
 

@@ -52,7 +52,6 @@ JGL120220
 
 <!-- pàgina 2 -->
 
-JGL120220 
 
 <mark>Restar assabentats dels assumptes de tràmit següents:</mark> 
 
@@ -80,7 +79,6 @@ JGL120220
 
 <!-- pàgina 3 -->
 
-JGL120220 
 
 <mark>- Autoritzar a càrrec de l’aplicació pressupostària</mark> _<mark>2310-48010 “Ajuts Socials”,</mark>_ <mark>una despesa de</mark> **<mark>420,00</mark>** <mark>euros per l'ajut de tractament psicològic a menor. (Exp. 261/20)</mark> 
 
@@ -104,7 +102,6 @@ JGL120220
 
 <!-- pàgina 4 -->
 
-JGL120220 
 
 # **<mark>4.- LLICÈNCIES D’OBRES</mark>** 
 
@@ -133,7 +130,6 @@ JGL120220
 
 <!-- pàgina 5 -->
 
-JGL120220 
 
 <mark>L’autorització resta condicionada a la conformitat de la Comunitat de Propietaris en la forma legalment o estatutària establerta.</mark> 
 
@@ -163,7 +159,6 @@ JGL120220
 
 <!-- pàgina 6 -->
 
-JGL120220 
 
 
 **<mark>- Exp. 9/20.-</mark>** <mark>Autoritzar a XXX, per realitzar a la finca sita al Cr. Santa Maria, XX, treballs consistents en la reparació d'envà pluvial.</mark> 
@@ -195,7 +190,6 @@ JGL120220
 
 <!-- pàgina 7 -->
 
-JGL120220 
 
 <mark>- 29,51 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost).</mark> 
 
@@ -224,7 +218,6 @@ JGL120220
 
 <!-- pàgina 8 -->
 
-JGL120220 
 
 <mark>Caldrà aportar una fiança de 150 euros, en concepte de gestió de residus als efectes que disposa el decret 89/2010 de 29 de juny.</mark> 
 
@@ -256,7 +249,6 @@ JGL120220
 
 <!-- pàgina 9 -->
 
-JGL120220 
 
 <mark>comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -287,7 +279,6 @@ JGL120220
 
 <!-- pàgina 10 -->
 
-JGL120220 
 
 <mark>Previ a l'inici de les obres, caldrà presentar visat l'assumeix de direcció del muntatge de la bastida.</mark> 
 
@@ -318,7 +309,6 @@ JGL120220
 
 <!-- pàgina 11 -->
 
-JGL120220 
 
 <mark>comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -350,7 +340,6 @@ JGL120220
 
 <!-- pàgina 12 -->
 
-JGL120220 
 
 **<mark>- Exp. 935/19.-</mark>** <mark>Autoritzar a XXX, en representació de XXX, per realitzar a la finca sita al Cr. Sant Jaume, XX, una ampliació de la llicència concedida per la Junta de Govern Local el dia 16 de maig de 2019, pels treballs consistents en el reforç estructural de l'habitatge, segons documentació presentada.</mark> 
 
@@ -379,7 +368,6 @@ JGL120220
 
 <!-- pàgina 13 -->
 
-JGL120220 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 5.931 euros, s’aprova la següent liquidació:</mark> 
 
@@ -410,7 +398,6 @@ JGL120220
 
 <!-- pàgina 14 -->
 
-JGL120220 
 
 <mark>1.- Aprovar la bonificació a favor de la Sra. XXX respecte de la finca ubicada al Carrer Santiago Rusiñol, XX d’un 55% de la quota íntegra de l’Impost sobre Béns Immobles Urbans per tenir la condició de família monoparental prevista a l’article 5.3 de l’Ordenança Fiscal núm. 1, reguladora de l’impost, per a l’exercici 2020.</mark> 
 
@@ -436,7 +423,6 @@ _<mark>=”</mark>_ <mark>Atès que la Junta de Govern Local a la sessió celebr
 
 <!-- pàgina 15 -->
 
-JGL120220 
 
 <mark>=” 1.- Aprovar l’actuació dels treballs  de renovació i instal·lació de la gespa artificial i elements complementaris de la instal·lació, al camp de</mark> futbol municipal, i acordar la seva execució. 
 
@@ -472,7 +458,6 @@ Millores tècniques: es compleixen; 15 punts.
 
 <!-- pàgina 16 -->
 
-JGL120220 
 
 Temps de garantia: 2 anys més. 2 punts. 
 
@@ -504,7 +489,6 @@ Temps de garantia: 2 anys més. 2 punts.
 
 <!-- pàgina 17 -->
 
-JGL120220 
 
 Manteniment de la gespa: 4 anys més . 2 punts. 
 
@@ -543,7 +527,6 @@ Atès que la suma total obtinguda per les diferents empreses va ser:
 
 <!-- pàgina 18 -->
 
-JGL120220 
 
 <mark>- GALITEC DESARROLLOS TECNOLOGICOS S.L. (B36495604):</mark> 29,67 punts. 
 
@@ -577,7 +560,6 @@ s’acorda:
 
 <!-- pàgina 19 -->
 
-JGL120220 
 
 euros ( 182.137,72 euros + 38.248,92 euros d’iva) , amb subjecció al Plec de Condicions que ha regit la licitació i l’oferta presentada, per tractar-se de la millor classificada. 
 

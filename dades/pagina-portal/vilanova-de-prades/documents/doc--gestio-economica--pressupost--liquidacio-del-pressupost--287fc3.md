@@ -68,7 +68,6 @@ Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat 
 
 <!-- pàgina 2 -->
 
-Ajuntament de Vilanova de Prades 
 
 # **Resultat pressupostari de l’exercici:** 
 
@@ -115,11 +114,9 @@ Ajuntament de Vilanova de Prades
 |**IV. Romanent de tresoreria per a despeses generals (I - II - III)**||**147.897,67**|
 
 
-Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat
 
 <!-- pàgina 3 -->
 
-Ajuntament de Vilanova de Prades 
 
 # **Romanents de crèdit:** 
 
@@ -161,11 +158,9 @@ L'entitat local presenta una capacitat de finançament per import de **113.055,9
 |**Resultat**|L'ajuntament és es|table||
 
 
-Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat
 
 <!-- pàgina 4 -->
 
-Ajuntament de Vilanova de Prades 
 
 
 # **Compliment de la regla de la despesa** 
@@ -196,11 +191,9 @@ Aquest resultat el compararem amb l'obtingut en la liquidació del 2016 a la qua
 |_Altres_||_0,00_|
 
 
-Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat
 
 <!-- pàgina 5 -->
 
-Ajuntament de Vilanova de Prades 
 
 
 |**_Despeses no financeres en termes SEC excepte_**<br>**_interessos del deute_**|**_234.930,39_**|**_270.757,32_**|
@@ -234,11 +227,9 @@ L’article 13.1 de la Llei orgànica 2/2012, de 27 d’abril, d’estabilitat p
 
 No es disposa de desenvolupament normatiu que informi de com determinar i aplicar aquest percentatge. No obstant això, els límits d’endeutament aplicables a cadascuna de les entitats locals es regulen al TRLRHL, és a dir, el 110% dels ingressos corrents liquidats consolidats. 
 
-Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat
 
 <!-- pàgina 6 -->
 
-Ajuntament de Vilanova de Prades 
 
 
 El volum de deute viu a 31/12/2017, en termes de percentatge sobre els ingressos corrents ajustats minorant els ingressos afectats, és el següent: 
@@ -277,11 +268,9 @@ L'article 191.3 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’
 
 - Els romanents de crèdit 
 
-Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat
 
 <!-- pàgina 7 -->
 
-Ajuntament de Vilanova de Prades 
 
 - El romanent de tresoreria per a despeses  generals 
 
@@ -316,11 +305,9 @@ Ajuntament de Vilanova de Prades
 
 - Reglament 2516/2000, del Consell de la Unió Europea. 
 
-Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat
 
 <!-- pàgina 8 -->
 
-Ajuntament de Vilanova de Prades 
 
 
 # **4. CONCLUSIONS** 
@@ -349,5 +336,4 @@ El secretari interventor
 
 Joan Anton Font Monclús 
 
-Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat
 

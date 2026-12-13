@@ -59,7 +59,6 @@ Oberta la sessió i declarada pública per la presidència a les 9 del vespre, u
 
 # **Ajuntament de les Planes d’Hostoles** 
 
-Vall d’Hostoles La Garrotxa 
 
 vegada comprovada l’existència de quòrum d’assistència necessari es procedeix a tractar els següents  assumptes: 
 
@@ -173,7 +172,6 @@ Ma Àngels Serra i Badosa, Primera Tinent d’Alcalde Josep Arnau i Arnau, Segon
 
 **Ajuntament de les Planes d’Hostoles** 
 
-Vall d’Hostoles La Garrotxa 
 
 1. Regidoria d’Educació 
 
@@ -255,7 +253,6 @@ No es produeixen manifestacions
 
 # **Ajuntament de les Planes d’Hostoles** 
 
-Vall d’Hostoles La Garrotxa 
 
 ## **<u><mark>3. RÈGIM DE SESSIONS DEL PLE I DE LA JUNTA DE GOVERN LOCAL</mark></u>** 
 
@@ -299,7 +296,6 @@ S’aprova per **majoria absoluta (8 a favor i 1 abstenció)** dels membres assi
 
 # **Ajuntament de les Planes d’Hostoles** 
 
-Vall d’Hostoles La Garrotxa 
 
 #### **Intervenció dels Srs./es Regidors/es** 
 
@@ -348,7 +344,6 @@ Procés de votació:
 
 # **Ajuntament de les Planes d’Hostoles** 
 
-Vall d’Hostoles La Garrotxa 
 
 S’aprova per **majoria absoluta (8 a favor i 1 abstenció)** dels membres assistents a la sessió plenària, que representen, en conjunt,  la majoria absoluta del nombre legal de membres de la Corporació. 
 

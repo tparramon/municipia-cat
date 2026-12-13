@@ -51,9 +51,7 @@ d’ **URÚS**
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 ## **Article 1.- Fonament i naturalesa** 
 
@@ -85,9 +83,7 @@ Les restants empreses del “Grup Telefònica” estan subjectes al pagament de 
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 A aquests efectes, s’inclouen entre les empreses explotadores dels dits serveis les empreses distribuïdores i comercialitzadores dels mateixos. 
 
@@ -127,9 +123,7 @@ c) Els que succeeixin per qualsevol concepte en la titularitat d’explotacions 
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 S’exceptuen de responsabilitat les adquisicions efectuades en un procediment concursal. 
 
@@ -165,9 +159,7 @@ b) Serveis prestats als consumidors necessaris per a la recepció del subministr
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 c) Lloguers, cànons, o drets d’interconnexió percebuts d’altres empreses subministradores de serveis que utilitzin la xarxa de l’entitat que té la condició de subjecte passiu. 
 
@@ -203,9 +195,7 @@ e) Les quantitats procedents d’alienacions de béns i drets que formen part de
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 a) En els supòsits d’altes per inici d’activitat, es liquidarà la quota corresponent als trimestres que resten per finalitzar l’exercici, inclòs el trimestre en què té lloc l’alta. 
 
@@ -237,9 +227,7 @@ La quantia total d’ingressos declarats pels subministraments a què es referei
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 ## **Article 8.- Gestió per delegació** 
 
@@ -265,9 +253,7 @@ d’ **URÚS**
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 **Disposició addicional primera. –Modificació dels preceptes de l’ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors.** 
 

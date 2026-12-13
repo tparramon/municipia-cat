@@ -52,7 +52,6 @@ _Pàg._
 
 <!-- pàgina 2 -->
 
-_Data obtenció 29/01/2020 1:52:44P_ 
 
 **Ajuntament de Tiana** 
 
@@ -91,7 +90,6 @@ _Pàg._
 
 <!-- pàgina 3 -->
 
-_Data obtenció 29/01/2020 1:52:44P_ 
 
 **Ajuntament de Tiana** 
 
@@ -130,7 +128,6 @@ _Pàg._
 
 <!-- pàgina 4 -->
 
-_Data obtenció 29/01/2020 1:52:44P_ 
 
 **Ajuntament de Tiana** 
 
@@ -169,7 +166,6 @@ _Pàg._
 
 <!-- pàgina 5 -->
 
-_Data obtenció 29/01/2020 1:52:44P_ 
 
 **Ajuntament de Tiana** 
 
@@ -208,7 +204,6 @@ _Pàg._
 
 <!-- pàgina 6 -->
 
-_Data obtenció 29/01/2020 1:52:44P_ 
 
 **Ajuntament de Tiana** 
 
@@ -247,7 +242,6 @@ _Pàg._
 
 <!-- pàgina 7 -->
 
-_Data obtenció 29/01/2020 1:52:44P_ 
 
 **Ajuntament de Tiana** 
 
@@ -325,7 +319,6 @@ _Pàg._
 
 <!-- pàgina 9 -->
 
-_Data obtenció 29/01/2020 1:52:44P_ 
 
 **Ajuntament de Tiana** 
 
@@ -364,7 +357,6 @@ _Pàg._
 
 <!-- pàgina 10 -->
 
-_Data obtenció 29/01/2020 1:52:44P_ 
 
 **Ajuntament de Tiana** 
 
@@ -403,7 +395,6 @@ _Pàg._
 
 <!-- pàgina 11 -->
 
-_Data obtenció 29/01/2020 1:52:44P_ 
 
 **Ajuntament de Tiana** 
 

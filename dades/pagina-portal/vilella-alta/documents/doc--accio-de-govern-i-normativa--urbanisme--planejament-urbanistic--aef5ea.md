@@ -117,7 +117,6 @@ Pel que fa a la resta del territori municipal, el PTP del Camp de Tarragona cons
 
 **Normes de planejament urbanístic. Municipis del Camp de Tarragona** 
 
-Servei de Planificació Urbanística. Direcció General d’Ordenació del Territori i Urbanisme
 
 <!-- pàgina 6 -->
 
@@ -160,7 +159,6 @@ Dins del nucli urbà de la Vilella Alta, en la part de ponent del mateix, es pro
 
 **Normes de planejament urbanístic. Municipis del Camp de Tarragona** 
 
-Servei de Planificació Urbanística. Direcció General d’Ordenació del Territori i Urbanisme
 
 <!-- pàgina 8 -->
 
@@ -192,7 +190,6 @@ Servei de Planificació Urbanística. Direcció General d’Ordenació del Terri
 
 **Normes de planejament urbanístic. Municipis del Camp de Tarragona** 
 
-Servei de Planificació Urbanística. Direcció General d’Ordenació del Territori i Urbanisme
 
 <!-- pàgina 9 -->
 
@@ -257,7 +254,6 @@ Servei de Planificació Urbanística. Direcció General d’Ordenació del Terri
 
 **Normes de planejament urbanístic. Municipis del Camp de Tarragona** 
 
-Servei de Planificació Urbanística. Direcció General d’Ordenació del Territori i Urbanisme
 
 <!-- pàgina 10 -->
 
@@ -291,7 +287,6 @@ Servei de Planificació Urbanística. Direcció General d’Ordenació del Terri
 
 **Normes de planejament urbanístic. Municipis del Camp de Tarragona** 
 
-Servei de Planificació Urbanística. Direcció General d’Ordenació del Territori i Urbanisme
 
 <!-- pàgina 11 -->
 
@@ -315,5 +310,4 @@ Partida de la Font
 
 **Normes de planejament urbanístic. Municipis del Camp de Tarragona** 
 
-Servei de Planificació Urbanística. Direcció General d’Ordenació del Territori i Urbanisme
 

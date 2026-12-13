@@ -50,7 +50,6 @@ Restar assabentats dels assumptes de tràmit següent:
 
 <!-- pàgina 2 -->
 
-JGL120820 
 
 Sol·licitud per celebrar un acte de comiat per la defunció de XXXXX, el dia 15 d’agost al cementiri municipal, de 19,30 a 20 hores, amb assistència d’aproximadament 15 persones. (re. 2851). 
 
@@ -77,7 +76,6 @@ Comunicació de l’Agència de l’Habitatge sobre presumpta iniciativa de vend
 
 <!-- pàgina 3 -->
 
-JGL120820 
 
 
 - Autoritzar a càrrec de l’aplicació pressupostària 2310-48010 “Ajuts Socials”, una despesa de 183,12 euros per l'ajut de menjador curs 20192020. (Exp. 470/20) 
@@ -100,7 +98,6 @@ _=” 1.- Aprovar, de conformitat amb l’article 117 de la Llei 9/2017 de contr
 
 <!-- pàgina 4 -->
 
-JGL120820 
 
 _procediment obert simplificat, dels serveis de suport a la gestió del sistema esportiu municipal._ 
 
@@ -139,7 +136,6 @@ Atès que la mesa de contractació ha formulat proposta de classificació de les
 
 <!-- pàgina 5 -->
 
-JGL120820 
 
 - Atlas Sport Consulting S.L.: 90,87 punts. 
 
@@ -171,7 +167,6 @@ Vist l’informe de l’enginyera municipal, s’acorda accedir al sol·licitat 
 
 <!-- pàgina 6 -->
 
-JGL120820 
 
 la normativa sanitària que estigui vigent en relació a la pandèmia de la COVID19. 
 

@@ -152,7 +152,6 @@ Pàgina **1** de **34**
 **Vigència:** 15/12/2008 **Última modificació:** 
 
 
-Pàgina **4** de **34** 
 
 # **_EXPOSICIÓ DE MOTIUS_** 
 
@@ -199,7 +198,6 @@ La voluntat de regular la protecció i la tinença responsable dels animals adap
 **Vigència:** 15/12/2008 **Última modificació:** 
 
 
-Pàgina **5** de **34** 
 
 # **_TÍTOL I. OBJECTE  I FINALITATS_** 
 
@@ -237,7 +235,6 @@ Als efectes d’aquesta ordenança s’entén per:
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **6** de **34** 
 
 
 <mark>consideren animals de companyia en el supòsit que perdin la seva finalitat productiva i el propietari decideixi inscriure'ls com a animals de companyia en el Registre d'animals de companyia.</mark> 
@@ -270,7 +267,6 @@ Pàgina **6** de **34**
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **7** de **34** 
 
 
 14. <u>Gat comunitari: individu de l’espècie</u> _Felis catus,_ que viu en llibertat, però vinculat a un territori, i que no pot ser abordat o mantingut fàcilment pels essers humans atès el seu baix o nul grau de socialització, però que desenvolupa la seva vida entorn aquests per a la seva subsistència. 
@@ -305,7 +301,6 @@ Pàgina **7** de **34**
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **8** de **34** 
 
 
 # **_TÍTOL II. CENS MUNICIPAL I IDENTIFICACIÓ DELS ANIMALS DE COMPANYIA_** 
@@ -359,7 +354,6 @@ Els propietaris o posseïdors d’animals de companyia estan obligats a:
 **Vigència:** 15/12/2008 **Última modificació:** 
 
 
-Pàgina **9** de **34** 
 
    - e. Dades d’identificació veterinària de l’animal: 
 
@@ -409,7 +403,6 @@ Per raons de seguretat, els gossos destinats a activitats esportives, salvaguard
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **10** de **34** 
 
 
 **Article 12è. Transaccions amb animals de companyia.** 
@@ -446,7 +439,6 @@ L’obtenció o renovació de la llicència administrativa per a la tinença i c
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **11** de **34** 
 
 
 - e. A l’efecte de facilitar la justificació del compliment d’aquest requisit, en aquells casos en què no existeixi delegació perquè els ajuntaments puguin sancionar, els directors territorials del Departament de Medi Ambient notificaran a l’ajuntament corresponent les sancions imposades que hagin comportat mesures accessòries. També es pot presentar una declaració jurada de l’interessat si no ha estat sancionat per infraccions greus o molt greus. 
@@ -483,7 +475,6 @@ La inscripció al cens municipal es completarà amb el lliurament al propietari 
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **12** de **34** 
 
 
 3. Mantenir-los en instal·lacions indegudes des del punt de vista higienicosanitari, de benestar i de seguretat de l’animal. 
@@ -522,7 +513,6 @@ Pàgina **12** de **34**
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **13** de **34** 
 
 
 sofriment o bé que suposin degradació, paròdies, burles o tractaments antinaturals, o que poden ferir la sensibilitat de les persones que els contemplen. 
@@ -573,7 +563,6 @@ Els propietaris o posseïdors de gossos considerats potencialment perillosos hau
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **14** de **34** 
 
 
 l’obtenció d’una autorització administrativa municipal, que s’atorgarà sens perjudici de les autoritzacions establertes per altres administracions. 
@@ -606,7 +595,6 @@ l’obtenció d’una autorització administrativa municipal, que s’atorgarà 
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **15** de **34** 
 
 
 2. Les instal·lacions ambulants amb animals, i exposicions zoològiques, necessiten, a més, l’informe municipal específic per a la tinença d’animals que serà previ a l’autorització o llicència municipal. 
@@ -639,7 +627,6 @@ La persona posseïdora d’un animal, sens perjudici de la responsabilitat subsi
 
 <!-- pàgina 16 -->
 
-Pàgina **16** de **34** 
 
 
 # **Vigència:** 15/12/2008 **Última modificació:** 
@@ -678,7 +665,6 @@ Pàgina **16** de **34**
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **17** de **34** 
 
 
 7. Les instal·lacions que alberguin gossos potencialment perillosos o amb perillositat constatada han de tenir les característiques següents, a fi d’evitar que en surtin i cometin danys a tercers: 
@@ -715,7 +701,6 @@ Pàgina **17** de **34**
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **18** de **34** 
 
 
 # **Article 26è. Animals dins vehicles estacionats** 
@@ -756,7 +741,6 @@ No tenen la consideració legal de gossos potencialment perillosos els que perta
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **19** de **34** 
 
 
 # **Article 31è. Autoritzacions necessàries** 
@@ -797,7 +781,6 @@ Qualsevol veterinari radicat al municipi està obligat a comunicar a les autorit
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **20** de **34** 
 
 
 2. L’eliminació de l’animal mort o sacrificat s’haurà de fer d’acord amb la normativa vigent i amb les especificacions que determinin les autoritats sanitàries. 
@@ -832,7 +815,6 @@ Pàgina **20** de **34**
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **21** de **34** 
 
 
 4. El certificat veterinari final o informe emès per un veterinari clínic haurà d’especificar la potencial perillositat de l’animal a l’efecte de considerar-lo potencialment perillós, a més d’altres dades sanitàries. 
@@ -873,7 +855,6 @@ També aquell animal que, de forma constatada pel personal municipal, hagi provo
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **22** de **34** 
 
 
 sanitària i estar al corrent de les obligacions, excepte en casos justificats determinats per l’autoritat municipal. 
@@ -910,7 +891,6 @@ sanitària i estar al corrent de les obligacions, excepte en casos justificats d
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **23** de **34** 
 
 
 # **Article 44è. Espais prohibits per rentar i abeurar els animals.** 
@@ -951,7 +931,6 @@ Es prohibeix donar aliments als animals en les vies públiques, espais públics 
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **24** de **34** 
 
 
 2. Caldrà col·locar en l’entrada de l’establiment i en un lloc ben visible una placa indicadora de la prohibició. 
@@ -1002,7 +981,6 @@ Pàgina **24** de **34**
 
 <!-- pàgina 25 -->
 
-Pàgina **25** de **34** 
 
 
 # **Vigència:** 15/12/2008 **Última modificació:** 
@@ -1049,7 +1027,6 @@ L’adopció d’un animal haurà de generar un contracte d’adopció que ha de
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **26** de **34** 
 
 
 # **_TÍTOL VII. RÈGIM SANCIONADOR_** 
@@ -1094,7 +1071,6 @@ A més de les infraccions tipificades en la legislació esmentada a l’article 
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **27** de **34** 
 
 
 10. Transportar animals amb vulneració dels requisits establerts per la Llei de protecció dels animals i per aquesta ordenança. 
@@ -1135,7 +1111,6 @@ Pàgina **27** de **34**
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **28** de **34** 
 
 
 26. Permetre l’entrada d’animals als establiments de concurrència pública quan estigui prohibit per la normativa. 
@@ -1180,7 +1155,6 @@ Pàgina **28** de **34**
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **29** de **34** 
 
 
 # **Article 58è. Infraccions greus** 
@@ -1227,7 +1201,6 @@ Són infraccions molt greus les següents:
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **30** de **34** 
 
 
 6. Sacrificar animals de companyia fora dels casos esmentats al Decret legislatiu 2/2008, de 15 d’abril, pel qual s’aprova el Text refós de la Llei de protecció d’animals, i a la llei 7/2023 de 28 de març, de protecció dels drets i el benestar dels animals. 
@@ -1271,7 +1244,6 @@ La imposició de la multa pot comportar el comís dels animals objecte de la inf
 **Vigència:** 15/12/2008 **Última modificació:** 
 
 
-Pàgina **31** de **34** 
 
 La imposició de la multa també comporta, en tots els casos, el comís dels arts de caça o captura i dels instruments amb què s'ha dut a terme, els quals poden de ser retornats a la persona propietària un cop abonada la sanció, llevat que es tracti d'arts de caça o captura prohibits. 
 
@@ -1324,7 +1296,6 @@ La inobservança dels requeriments efectuats i el fet de no disposar de les auto
 **Vigència:** 15/12/2008 **Última modificació:** 
 
 
-Pàgina **32** de **34** 
 
 l’animal a un establiment adequat o a les caneres municipals i adoptar qualsevol altra mesura addicional que es consideri necessària. 
 
@@ -1362,7 +1333,6 @@ Els propietaris o posseïdors d’aquests animals han de facilitar l’accés al
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **33** de **34** 
 
 
 # **Capítol V. Procediment sancionador** 
@@ -1403,7 +1373,6 @@ Resten derogades totes les disposicions municipals d’igual o inferior rang, en
 
 **Vigència:** 15/12/2008 **Última modificació:** 
 
-Pàgina **34** de **34** 
 
 
 # **Disposicions finals** 

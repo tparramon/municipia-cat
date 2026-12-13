@@ -84,9 +84,7 @@ https://www.gencat.cat/dogc
 
 2/15 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8826 - 4.1.2023 
 
 CVE-DOGC-A-22363078-2023 
 
@@ -116,19 +114,14 @@ BASES I CONVOCATORIA PER LES QUALS S'HA DE REGIR EL CONCURS – OPOSICIÓ PER LA
 
 PRIMERA.- OBJECTE DE LES BASES 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/15 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8826 - 4.1.2023 
 
 CVE-DOGC-A-22363078-2023 
 
@@ -174,19 +167,14 @@ Pel que fa a les principals funcions a desenvolupar en aquests llocs de treball,
 
 - Anàlisi i seguiment de la duració i pròrroga dels contractes com avisar als responsables i/o gestors dels terminis pels correcte seguiment i execució dels contractes. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/15 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8826 - 4.1.2023 
 
 CVE-DOGC-A-22363078-2023 
 
@@ -242,19 +230,14 @@ CVE-DOGC-A-22363078-2023
 
 - Adoptar en el tractament de dades de caràcter personals les mesures d'indole tècnica i organitzativa establertes per la Corporació i acomplir la normativa vigent en matèria de protecció de dades de caràcter 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/15 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8826 - 4.1.2023 
 
 CVE-DOGC-A-22363078-2023 
 
@@ -294,19 +277,14 @@ g) No patir malaltia ni defecte físic que impedeixi el normal exercici de la fu
 
 Els requisits establerts en les normes anteriors hauran d'acomplir-se l'últim dia de presentació de sol·licituds. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 6 -->
 
 6/15 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8826 - 4.1.2023 
 
 CVE-DOGC-A-22363078-2023 
 
@@ -360,19 +338,14 @@ Les persones candidates que no acreditin documentalment els coneixements de llen
 
 - La valoració dels serveis prestats en l'Administració pública i ens instrumentals del sector públic, en virtut d'un nomenament o d'un contracte de naturalesa laboral, es farà a través de la certificació de la Secretaria o de l'òrgan competent en matèria de personal de l'Administració corresponent, dels serveis prestats en l'ens 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 7 -->
 
 7/15 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8826 - 4.1.2023 
 
 CVE-DOGC-A-22363078-2023 
 
@@ -412,19 +385,14 @@ El Tribunal Qualificador dels exercicis i mèrits de les persones aspirants es d
 
 El Tribunal no es podrà constituir ni actuar sense l'assistència de més de la meitat dels seus membres titulars o suplents, i serà necessària la presència del president/a i del secretari/a. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 8 -->
 
 8/15 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8826 - 4.1.2023 
 
 CVE-DOGC-A-22363078-2023 
 
@@ -470,19 +438,14 @@ SEGONA PROVA (fins a 30 a punts)
 
 Primer exercici: prova teòrica. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 9 -->
 
 9/15 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8826 - 4.1.2023 
 
 CVE-DOGC-A-22363078-2023 
 
@@ -536,19 +499,14 @@ Fins a un màxim de 2 punts.
 
 S'hauran d'acreditar documentalment. Els cursos on no consti el nombre d'hores no seran valorats. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 10 -->
 
 10/15 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8826 - 4.1.2023 
 
 CVE-DOGC-A-22363078-2023 
 
@@ -590,19 +548,14 @@ En el moment que hi hagi la necessitat de cobrir interinament una plaça vacant 
 
 Durant el període de prova es realitzarà una avaluació per part de la persona responsable del servei o secció, que tindrà en compte l'aplicació de coneixements pràctics i de la formació, la capacitat per a la realització de tasques i grau de fiabilitat en aquestes, disposició de complir o acceptar suggeriments i indicacions, la relació i integració en equips de treball i col·laboració amb la resta de treballadors, capacitat d'assumir tasques 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 11 -->
 
 11/15 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8826 - 4.1.2023 
 
 CVE-DOGC-A-22363078-2023 
 
@@ -640,19 +593,14 @@ En relació amb el tractament de dades personals, queden informats de les següe
 |---|---|
 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 12 -->
 
 12/15 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8826 - 4.1.2023 
 
 CVE-DOGC-A-22363078-2023 
 
@@ -698,19 +646,14 @@ Organització estatal i autonòmica
 
 11. L'administració electrònica. Gestor d'expedients electrònic, sistemes d'identificació electrònic, documents electrònics, entre altres. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 13 -->
 
 13/15 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8826 - 4.1.2023 
 
 CVE-DOGC-A-22363078-2023 
 
@@ -760,19 +703,14 @@ CVE-DOGC-A-22363078-2023
 
 32. Invalidesa dels contractes. Recurs en matèria de contractació. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 14 -->
 
 14/15 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8826 - 4.1.2023 
 
 CVE-DOGC-A-22363078-2023 
 
@@ -798,19 +736,14 @@ Secretària interventora
 
 (22.363.078) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 15 -->
 
 15/15 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8826 - 4.1.2023 
 
 
 CVE-DOGC-A-22363078-2023 
@@ -861,8 +794,5 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 Página 1 de 1 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc

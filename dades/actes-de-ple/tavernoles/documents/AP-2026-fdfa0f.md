@@ -78,7 +78,6 @@ Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3587a956-de5a-44c3-b8c0-d32cbf0f1c93 Origen: Administració Identificador documento: ES_L01082750_2026_26622230 Data d'impressió: 29/01/2026 10:32:53 Pàgina 2 de 10 
 
-EXPEDIENT 1032-000001-2026 
 
 2.- Jose Antonio De la Mora Costas (TCAT) (Alcalde), 29/01/2026 10:02 
 
@@ -105,15 +104,12 @@ En l’article 1 del Reial Decret-Llei estableix:
 
 _“1. En el año 2025, las retribuciones del personal al servicio del sector público podrán experimentar un incremento global máximo del 2,5 por ciento respecto a las vigentes a 31 de diciembre de 2024, incluido en estas últimas el incremento retributivo adicional y consolidable del 0,5 por ciento recogido en el artículo 6.2 del Real Decretoley 4/2024, de 26 de junio, por el que se prorrogan determinadas medidas para afrontar las consecuencias económicas y sociales derivadas de los conflictos en Ucrania y Oriente Próximo y se adoptan medidas urgentes en materia fiscal, energética y social. Este incremento retributivo se considerará en términos de homogeneidad para los dos períodos de la comparación, tanto por lo que respecta a efectivos de personal como a la antigüedad de este y tendrá efectos económicos desde el 1 de enero de 2025._ 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 3 -->
 
-EXPEDIENT 1032-000001-2026 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3587a956-de5a-44c3-b8c0-d32cbf0f1c93 Origen: Administració Identificador documento: ES_L01082750_2026_26622230 Data d'impressió: 29/01/2026 10:32:53 Pàgina 3 de 10 
 
-ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 29/01/2026 09:54 
 
 2.- Jose Antonio De la Mora Costas (TCAT) (Alcalde), 29/01/2026 10:02 
 
@@ -144,7 +140,6 @@ Per tot això, El Ple aprova per unanimitat dels sis regidors presents, del set 
 
 1.- L’Oficina de Patrimoni Cultural de la Diputació de Barcelona, dins el seu programa de suport al patrimoni cultural dels municipis, manté una política d’assessorament i cooperació en matèria de patrimoni documental, gestió documental i arxius municipals. 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 4 -->
 
@@ -152,7 +147,6 @@ Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3587a956-de5a-44c3-b8c0-d32cbf0f1c93 Origen: Administració Identificador documento: ES_L01082750_2026_26622230 Data d'impressió: 29/01/2026 10:32:53 Pàgina 4 de 10 
 
-EXPEDIENT 1032-000001-2026 
 
 SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 29/01/2026 09:54 
 
@@ -185,15 +179,12 @@ Normativa aplicable:
 
 - La Llei 26/2010, de 3 d’agost, de règim jurídic i de procediment de les administracions públiques de Catalunya. 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 5 -->
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3587a956-de5a-44c3-b8c0-d32cbf0f1c93 Origen: Administració Identificador documento: ES_L01082750_2026_26622230 Data d'impressió: 29/01/2026 10:32:53 Pàgina 5 de 10 
 
-EXPEDIENT 1032-000001-2026 
 
-ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 29/01/2026 09:54 
 
 2.- Jose Antonio De la Mora Costas (TCAT) (Alcalde), 29/01/2026 10:02 
 
@@ -228,15 +219,12 @@ _III.- L’Ajuntament/Ens xxxxxxxxxxxxxxxx ha manifestat el seu interès en cont
 
 _IV.- La Diputació de Barcelona ha aprovat la pròrroga d’aquest conveni fins a 31 d’octubre de 2028 mitjançant decret de la Presidència Delegada de l’Àrea de Cultura de data xxxxxxxxxxxxxx_ 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 6 -->
 
-EXPEDIENT 1032-000001-2026 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3587a956-de5a-44c3-b8c0-d32cbf0f1c93 Origen: Administració Identificador documento: ES_L01082750_2026_26622230 Data d'impressió: 29/01/2026 10:32:53 Pàgina 6 de 10 
 
-ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 29/01/2026 09:54 
 
 2.- Jose Antonio De la Mora Costas (TCAT) (Alcalde), 29/01/2026 10:02 
 
@@ -271,13 +259,11 @@ Quan es modifiquen les ordenances fiscals, els acords de modificació hauran de 
 
 La publicació dels textos actualitzats de les ordenances fiscals municipals resulta necessària, a fi de donar compliment al que estableix l’article 85 de la Llei 58/2003, de 17 de desembre, general tributària, ja que aquestes han de complir la doble funció de servir com a eina normativa fonamental de gestió dels tributs locals i alhora comunicació informativa amb els ciutadans. 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 7 -->
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3587a956-de5a-44c3-b8c0-d32cbf0f1c93 Origen: Administració Identificador documento: ES_L01082750_2026_26622230 Data d'impressió: 29/01/2026 10:32:53 Pàgina 7 de 10 
 
-EXPEDIENT 1032-000001-2026 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 29/01/2026 09:54 2.- Jose Antonio De la Mora Costas (TCAT) (Alcalde), 29/01/2026 10:02 
 
@@ -306,15 +292,12 @@ La disposició addicional sisena de la Llei 26/2009, de 23 de desembre, de mesur
 
 Per tot això, el Ple aprova per unanimitat dels set regidors presents, del set que composen el Ple, els següents 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 8 -->
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3587a956-de5a-44c3-b8c0-d32cbf0f1c93 Origen: Administració Identificador documento: ES_L01082750_2026_26622230 Data d'impressió: 29/01/2026 10:32:53 Pàgina 8 de 10 
 
-EXPEDIENT 1032-000001-2026 
 
-ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 29/01/2026 09:54 
 
 2.- Jose Antonio De la Mora Costas (TCAT) (Alcalde), 29/01/2026 10:02 
 
@@ -349,15 +332,12 @@ Vist el que disposa l’article 46.1 i 2 de la Llei 7/1985, de 2 d’abril, regu
 
 En base als antecedents i fonaments anteriors, el Ple per unanimitat dels set membres assistents, del set que composen el Ple, adopten els següents 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 9 -->
 
-ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 29/01/2026 09:54 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3587a956-de5a-44c3-b8c0-d32cbf0f1c93 Origen: Administració Identificador documento: ES_L01082750_2026_26622230 Data d'impressió: 29/01/2026 10:32:53 Pàgina 9 de 10 
 
-EXPEDIENT 1032-000001-2026 
 
 2.- Jose Antonio De la Mora Costas (TCAT) (Alcalde), 29/01/2026 10:02 
 
@@ -392,13 +372,11 @@ El Ple per unanimitat dels set membres assistents, del set que composen el Ple a
 
 El regidor Josep Urpí pren la paraula i explica els motius de la seva renúncia per motius personals. L’alcalde li agraeix la seva tasca com a regidor i li desitja molta sort i que per qualsevol cosa que necessiti està a la seva disposició. 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 10 -->
 
 ÒRGAN SECRETARIA INTERVENCIO 
 
-EXPEDIENT 1032-000001-2026 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3587a956-de5a-44c3-b8c0-d32cbf0f1c93 Origen: Administració Identificador documento: ES_L01082750_2026_26622230 Data d'impressió: 29/01/2026 10:32:53 Pàgina 10 de 10 
 
@@ -417,4 +395,3 @@ El Secretari Jordi Gros Roca
 
 Vist-i-plau, L’Alcalde Pep de la Mora Costas 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat

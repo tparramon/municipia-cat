@@ -155,7 +155,6 @@ Versió 2.0
 
 <!-- pàgina 7 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 # **G. Calendari de conservació i d’eliminació.** 
@@ -173,7 +172,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 8 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -190,7 +188,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 9 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -208,7 +205,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 10 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -230,7 +226,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 11 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -248,7 +243,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 12 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -266,7 +260,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 13 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -282,7 +275,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 14 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -301,7 +293,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 15 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -317,7 +308,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 16 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -331,7 +321,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 17 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -346,7 +335,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 18 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -360,7 +348,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 19 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -375,7 +362,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 20 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -389,7 +375,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 21 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -411,7 +396,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 22 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -427,7 +411,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 23 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -443,7 +426,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 24 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -459,7 +441,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 25 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -475,7 +456,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 26 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -492,7 +472,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 27 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -514,7 +493,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 28 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -530,7 +508,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 29 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -548,7 +525,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 30 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -571,7 +547,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 31 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -588,7 +563,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 32 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -609,7 +583,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 33 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -630,7 +603,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 34 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -654,7 +626,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 35 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -674,7 +645,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 36 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -695,7 +665,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 37 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -714,7 +683,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 38 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -733,7 +701,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 39 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -750,7 +717,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 40 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -769,7 +735,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 41 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -789,7 +754,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 42 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -803,7 +767,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 43 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -818,7 +781,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 44 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -834,7 +796,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 45 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -851,7 +812,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 46 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -867,7 +827,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 47 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -884,7 +843,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 48 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -900,7 +858,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 49 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -922,7 +879,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 50 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -939,7 +895,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 51 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -955,7 +910,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 52 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -971,7 +925,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 53 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -986,7 +939,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 54 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1002,7 +954,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 55 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1018,7 +969,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 56 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1034,7 +984,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 57 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1054,7 +1003,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 58 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1070,7 +1018,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 59 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1085,7 +1032,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 60 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1104,7 +1050,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 61 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1124,7 +1069,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 62 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1140,7 +1084,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 63 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1158,7 +1101,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 64 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1179,7 +1121,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 65 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1200,7 +1141,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 66 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1224,7 +1164,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 67 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1247,7 +1186,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 68 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1267,7 +1205,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 69 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1288,7 +1225,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 70 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1306,7 +1242,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 71 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1328,7 +1263,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 72 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1356,7 +1290,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 73 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1380,7 +1313,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 74 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1402,7 +1334,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 75 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1421,7 +1352,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 76 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1441,7 +1371,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 77 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1459,7 +1388,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 78 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1479,7 +1407,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 79 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1503,7 +1430,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 80 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1520,7 +1446,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 81 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1538,7 +1463,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 82 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1554,7 +1478,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 83 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1574,7 +1497,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 84 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1589,7 +1511,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 85 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1603,7 +1524,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 86 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1617,7 +1537,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 87 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1633,7 +1552,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 88 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1650,7 +1568,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 89 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1666,7 +1583,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 90 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1682,7 +1598,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 91 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1699,7 +1614,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 92 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1718,7 +1632,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 93 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1734,7 +1647,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 94 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1752,7 +1664,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 95 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1770,7 +1681,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 96 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1790,7 +1700,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 97 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1812,7 +1721,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 98 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1832,7 +1740,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 99 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1850,7 +1757,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 100 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1872,7 +1778,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 101 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1889,7 +1794,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 102 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1906,7 +1810,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 103 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1929,7 +1832,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 104 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|
@@ -1951,7 +1853,6 @@ Calendari de conservació i eliminació Versió 2.0
 
 <!-- pàgina 105 -->
 
-Calendari de conservació i eliminació Versió 2.0 
 
 
 |**XAM 19.01**|**~~XAM~~**<br>**19.04**|**XAM 10.02.01**|**XAM 10.02.02**|**XAM 10.02.03**|**XAM 10.03.01**|**XAM 10.03.02**|**XAM 10.03.03**|

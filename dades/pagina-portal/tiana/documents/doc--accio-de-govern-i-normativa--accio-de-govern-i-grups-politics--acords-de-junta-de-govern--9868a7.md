@@ -52,7 +52,6 @@ Assisteix també la interventora accidental Sra. Àngels Ros Artea.
 
 <!-- pàgina 2 -->
 
-JGL310724 
 
 **<mark>15.- EXPEDIENT 1694/2024. LLICÈNCIA URBANÍSTICA</mark>** 
 
@@ -102,7 +101,6 @@ JGL310724
 
 <!-- pàgina 3 -->
 
-JGL310724 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -134,7 +132,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 4 -->
 
-JGL310724 
 
 <mark>obrant a l’expedient.</mark> 
 
@@ -166,7 +163,6 @@ JGL310724
 
 <!-- pàgina 5 -->
 
-JGL310724 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -200,7 +196,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 6 -->
 
-JGL310724 
 
 <mark>Tercer. Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -236,7 +231,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 7 -->
 
-JGL310724 
 
 <mark>Segon. Autoritzar i disposar una despesa d’import de 6.292 euros (Preu: 5200 euros + 21% d’IVA: 1.092 euros) a favor de PRODUCCIONS ARTÍSTIQUES VICTORI, SL., amb CIF B60746591, amb càrrec a l’aplicació pressupostària de despesa 3380 22609 “CICLE FESTIU” de l’exercici vigent.</mark> 
 
@@ -272,7 +266,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 8 -->
 
-JGL310724 
 
 <mark>ACORDA:</mark> 
 
@@ -302,7 +295,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 9 -->
 
-JGL310724 
 
 <mark>ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -342,7 +334,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL310724 
 
 <mark>de 20 de juny, que atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -414,7 +405,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 12 -->
 
-JGL310724 
 
 <mark>2022, 2023 i 1er semestre del 2024, concepte d’ingrés 339.00 “Taxa mercats” segons la relació que consta a l’expedient, per un import total de 8.405,01 euros, en la forma següent:</mark> 
 
@@ -439,7 +429,6 @@ _<mark>=” 7.- REVISIÓ DE PREUS.</mark>_
 
 <!-- pàgina 13 -->
 
-JGL310724 
 
 _<mark>Quan hagi transcorregut un any des de l’adjudicació definitiva del contracte, el preu es revisarà anualment de conformitat amb l’IPC. “=</mark>_ 
 
@@ -462,7 +451,6 @@ _<mark>L’Ajuntament no resta obligat a exhaurir l’ esmentat import en atenci
 
 <!-- pàgina 14 -->
 
-JGL310724 
 
 _<mark>podrien ascendir a una quantitat inferior a l’ indicada.  (...)”</mark>_ 
 
@@ -498,7 +486,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 15 -->
 
-JGL310724 
 
 <mark>De conformitat amb l’establert a l’Ordenança Fiscal núm. 23, reguladora de la Taxa per Llicències Urbanístiques, s’aprova la següent liquidació:</mark> 
 
@@ -532,7 +519,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 16 -->
 
-JGL310724 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 54.688,34 euros, s’aprova la següent liquidació:</mark> 
 
@@ -572,7 +558,6 @@ _<mark>«</mark>_ **_<mark>Segon.-</mark>_** _<mark>En relació a la formulació
 
 <!-- pàgina 17 -->
 
-JGL310724 
 
 <mark>En data 19 de juny de 2024 l’arquitecte municipal ha emès informe tècnic indicant que l’obra consisteix en modificar l’obertura existent a la façana oest per replicar la finestra que té confrontada; que l’obra entra a l’àmbit d’aplicació de l’acord de suspensió de llicències d’obres de 5 d’abril de 2024.</mark> 
 
@@ -609,7 +594,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 18 -->
 
-JGL310724 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -643,7 +627,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 19 -->
 
-JGL310724 
 
 <mark>Vista la proposta presentada per Associació Musical Montgatina obrant a l’expedient. Vist l’informe d’adjudicació de contractació menor de data 26 de juliol de 2024, obrant a l’expedient.</mark> 
 
@@ -679,7 +662,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 20 -->
 
-JGL310724 
 
 <mark>Vista la proposta presentada per Medirflash S.L: obrant a l’expedient.</mark> 
 
@@ -715,7 +697,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 21 -->
 
-JGL310724 
 
 ## **<mark>SAU.</mark>** 
 
@@ -745,7 +726,6 @@ JGL310724
 
 <!-- pàgina 22 -->
 
-JGL310724 
 
 <mark>explotació de la deixalleria municipal de Tiana.</mark> 
 
@@ -775,7 +755,6 @@ _<mark>Possibilitat i durada de les pròrrogues: Sí, una pròrroga anual, la vi
 
 <!-- pàgina 23 -->
 
-JGL310724 
 
 <mark>-Bascula -Karcher Mitjans personals que s'adscriuen al servei -Distribució Encarregat (40h/especialista (27.5h) -Adequació horaris i nombre usuaris -Supervisor/Encarregats (no especifica hores) -Previsió de baixes i absències -Bossa hores (12.5h/any) Gestió Interna de la instal·lació -Obertura i tancament telèfon -Enquesta satisfacció -Bústia queixes -Registre incidències Gestió de residus -Residus admesos segons normativa -Gestor de residus destinataris autoritzats -Transport dels residus d'acord normativa -Fibrociment (proposen la gestió)</mark> 
 
@@ -807,7 +786,6 @@ JGL310724
 
 <!-- pàgina 24 -->
 
-JGL310724 
 
 <mark>9. Formació de personal. 80h anuals.</mark> 
 
@@ -842,7 +820,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 25 -->
 
-JGL310724 
 
 ## <mark>activitats de caràcter cultural al municipi.</mark> 
 
@@ -924,7 +901,6 @@ JGL310724
 
 <!-- pàgina 27 -->
 
-JGL310724 
 
 <mark>compromet a: -Participar amb l’arribada de la Flama del Canigó -Participació amb la celebració amb els actes de la Diada -Correfoc FM. (recerca de colles, coordinació de l’acte, material, EPI’s i sopar de germanor al finalitzar el correfoc) -Realització de tallers interns i manteniment de material -Contractar una assegurança específica per la tipologia d’activitat que realitzen. Possibilitat de realitzar elements i promocionals de la colla (samarretes, mocadors, gots,..) CINQUENA. Règim econòmic del conveni L’import global de la despesa prevista per l’any 2024 és d’un import màxim de 2.000 € (IVA inclòs). L’Ajuntament de Tiana, al firmar aquest conveni es compromet a aportar els 2.000 € (IVA inclòs). La Colla de diables Trempera Nostramo, per la seva part és l’encarregada de buscar patrocinadors per assumir despeses que sobrepassin dels 2.000 € (IVA inclòs). SISENA. Sistema de pagament El pagament es realitzarà de la següent manera:</mark> 
 
@@ -962,7 +938,6 @@ JGL310724
 
 <!-- pàgina 28 -->
 
-JGL310724 
 
 <mark>A la vegada, també farà constar aquest suport a tots els mitjans de difusió i propaganda possibles: web, cartells, xarxes socials, radio, etc.</mark> 
 
@@ -992,7 +967,6 @@ Vista l’existència de l’Associació Tiana Remeiera, una entitat sense ànim
 
 <!-- pàgina 29 -->
 
-JGL310724 
 
 ## Tiziana. 
 
@@ -1028,7 +1002,6 @@ Amb aquests antecedents la Junta de Govern Local
 
 <!-- pàgina 30 -->
 
-JGL310724 
 
 **Tercer.-** Donar trasllat dels anteriors acords a l’Associació Tiana Remeiera. 
 
@@ -1056,7 +1029,6 @@ L’entitat té per finalitat la divulgació del coneixement i les propietats de
 
 <!-- pàgina 31 -->
 
-JGL310724 
 
 relacionades amb el medi ambient i el cultiu de plantes remeieres tal com figura al seus estatus. 
 
@@ -1084,7 +1056,6 @@ L’Ajuntament, a través de la Regidoria d’Urbanisme Sostenible i Espai Públ
 
 <!-- pàgina 32 -->
 
-JGL310724 
 
 L’Ajuntament es reserva el dret a exigir pels mitjans legals oportuns el restabliment dels danys detectats i valorats. 
 
@@ -1122,7 +1093,6 @@ Tota l’activitat desenvolupada a la zona de l’hort és exclusivament respons
 
 <!-- pàgina 33 -->
 
-JGL310724 
 
 l’entitat. A aquest efectes, l’entitat es fa responsable de l’espai i de no cedir el mateix a terceres persones i/o entitats. 
 
@@ -1158,7 +1128,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 34 -->
 
-JGL310724 
 
 <mark>Sotmesa a votació la urgència del tema següent, aquesta és aprovada per unanimitat.</mark> 
 
@@ -1182,7 +1151,6 @@ _<mark>Per tant queda clar que l’objectiu de la protecció dels ambients urban
 
 <!-- pàgina 35 -->
 
-JGL310724 
 
 _<mark>urbans.</mark>_ 
 
@@ -1228,7 +1196,6 @@ _<mark>El titular de la llicència està obligat a comunicar als Serveis Tècnic
 
 <!-- pàgina 36 -->
 
-JGL310724 
 
 _<mark>Previ a l’inici de les obres caldrà presentar davant l'ajuntament, juntament amb la sol·licitud de la llicència d'obres, un document d'acceptació que sigui signat per un gestor de residus autoritzat per a garantir el correcte destí dels residus separats per tipus. en aquest document constarà el codi de gestor, el domicili de l'obra i l'import rebut en concepte de dipòsit per a la posterior gestió.”=</mark>_ 
 

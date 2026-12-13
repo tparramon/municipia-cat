@@ -25,21 +25,17 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 6215f411-e730-4fb2-85bd-c7257ac87a
 
 <!-- pàgina 2 -->
 
-REFERÈNCIA 9999-000079-2020 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6215f411-e730-4fb2-85bd-c7257ac87a3d Origen: Administració Identificador document original: ES_L01081000_2020_9254184 Data d'impressió: 21/09/2020 10:57:19 Pàgina 2 de 4 
 
-ÒRGAN REFERÈNCIA AJUNTAMENT 9999-000079-2020 SIGNATURES 1.- CPISR-1 C MARIA GRÀCIA SERRATS PARETAS (Alcaldessa), 21/09/2020 10:21 
 
 2.- JOANA MARIA LLOR SERRA - DNI 46334458S (TCAT) (SecretÃ ria - Interventora), 21/09/2020 10:29
 
 <!-- pàgina 3 -->
 
-REFERÈNCIA 9999-000079-2020 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6215f411-e730-4fb2-85bd-c7257ac87a3d Origen: Administració Identificador document original: ES_L01081000_2020_9254184 Data d'impressió: 21/09/2020 10:57:19 Pàgina 3 de 4 
 
-ÒRGAN REFERÈNCIA AJUNTAMENT 9999-000079-2020 SIGNATURES 1.- CPISR-1 C MARIA GRÀCIA SERRATS PARETAS (Alcaldessa), 21/09/2020 10:21 
 
 2.- JOANA MARIA LLOR SERRA - DNI 46334458S (TCAT) (SecretÃ ria - Interventora), 21/09/2020 10:29
 

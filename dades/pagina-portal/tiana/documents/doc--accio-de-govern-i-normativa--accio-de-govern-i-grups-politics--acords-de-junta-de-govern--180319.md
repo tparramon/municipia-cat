@@ -94,7 +94,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48012 del pressupost vigent, “Ajuts emergència social a l’habitatge”, una despesa de 1.362,28 euros a la Sra. H. M. amb NIE XXX5098XX en concepte d’ajut lloguer de maig a agost 2026. (AD-2026-4616). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 2165/2026. CONVENI DE COL·LABORACIÓ AMB L’ACIST 2026** 
 
@@ -130,7 +129,6 @@ Cinquè. Notificar la present resolució als interessats als efectes oportuns.
 
 Sisè. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **4.- EXPEDIENT 2359/2026. CONVENI DE COL·LABORACIÓ AMB EL CONSELL COMARCAL DEL MARESME PER A L’ÚS I GESTIÓ DE LES BORSES DE** 
 
@@ -172,7 +170,6 @@ Cinquè. Notificar la present resolució a la interessada als efectes oportuns.
 
 Sisè. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament de Tiana, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 516/2026. CONTRACTACIÓ. SERVEI DE PRESTACIONS RELATIVES A LA PREVENCIÓ I CONTROL DE LA LEGIONEL·LOSI DE LES INSTAL·LACIONS I EQUIPAMENTS MUNICIPALS** 
 
@@ -188,7 +185,6 @@ Quart. Procedir al tràmit de publicació de la licitació al Perfil del contrac
 
 <!-- pàgina 7 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 2092/2026. CONTRACTACIÓ DEL SERVEI DE GESTIÓ DE L'ESCOLA MUNICIPAL DE MÚSICA I DANSA** 
 
@@ -200,7 +196,6 @@ Tercer. Aprovar una autorització de despesa per import de 64.629,06 € (any 20
 
 Quart. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament en la forma prevista a l'article 135 de la LCSP per a que en el termini de 20 dies es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 2237/2026. AUTORITZACIÓ CERCAVILA AMB MOTIU DE L'ARRIBADA DE LA FLAMA DEL CANIGÓ** 
 
@@ -224,7 +219,6 @@ Setè. Condicionar l’autorització al compliment de totes les mesures de segur
 
 Vuitè. Notificar aquest acord a l’entitat sol·licitant als efectes oportuns. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 2409/2026. DESPESA. IMPRESSIÓ DE LES APLICACIONS DISSENYADES PER AL TAST TIANA 2026** 
 
@@ -240,7 +234,6 @@ Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència 
 
 <!-- pàgina 9 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.EXPEDIENT 2342/2026. DESPESA. IMPRESSIÓ DEL PROGRAMA DESPLEGABLE DE LA FIRA GASTRONÒMICA I DEL VI -TAST TIANA- 2026** 
 
@@ -252,7 +245,6 @@ Tercer. Designar Mite Diez i Alicia Aguilera, administratives, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-4469. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 2374/2026. DESPESA PER LA REALITZACIÓ DE L'ACTIVITAT "ESCALA-CAIXES" DINS DELS ACTES DE FM PETITA** 
 
@@ -268,7 +260,6 @@ Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència 
 
 <!-- pàgina 10 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 1913/2026. DESPESA. SUBMINISTRAMENT I INSTAL·LACIÓ DE TENDALL TRENCAT PER VENTADA A L’ESCOLA BRESSOL MUNICIPAL** 
 
@@ -280,7 +271,6 @@ Tercer. Designar Núria Darbra, arquitecta tècnica municipal, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-4411. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 2355/2026. DESPESA. ADQUISICIÓ DELS OBSEQUIS PER LA TROBADA DE PUNTARIES 2026** 
 
@@ -296,7 +286,6 @@ Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència 
 
 <!-- pàgina 11 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- EXPEDIENT 2356/2026. DESPESA. IMPRESSIÓ PROGRAMES DE FESTA MAJOR PETITA DE SANT ANTONI 2026** 
 
@@ -308,13 +297,11 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260004622. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 2343/2026. DESPESA. RELACIÓ DE FACTURES** 
 
 - Aprovar la relació comptable de factures F-2026-48 comprensiva de 9 fulls per un import de  136.926,71 euros en els termes que consten a l’informe d’intervenció (Exp. 2343/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **15.- EXPEDIENT 1916/2026. LLICÈNCIA URBANÍSTICA A LA RIERA DE TIANA, XX** 
 
@@ -348,7 +335,6 @@ Ordenança Fiscal 23 Taxa de llicència urbanística: 54,00€.
 
 Fiances art.16 OME Aval elements urbanístics públics malmesos 81€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 1856/2026. LLICÈNCIA URBANÍSTICA A L'AV. JOAN GARÍ, XX** 
 
@@ -384,7 +370,6 @@ Ordenança Fiscal 23 Taxa de llicència urbanística: 95,77€.
 
 Fiances art.16 OME Aval elements urbanístics públics malmesos: 143.66€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **17.- EXPEDIENT 1435/2026. LLICÈNCIA URBANÍSTICA AL C. LOLA ANGLADA, XX** 
 
@@ -424,7 +409,6 @@ Fiances art.16 OME Aval elements urbanístics públics malmesos 78,45€.
 
 <!-- pàgina 15 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **18.- EXPEDIENT 2114/2026. LLICÈNCIA PER TALAR UN CEDRE A L'AV. CREU DE TERME, XX** 
 
@@ -436,7 +420,6 @@ Autoritzar a l’empresa Tramvia del Parc 90, S.L., representada pel Sr. X. R. G
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació que s’adjuntarà a la notificació. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **19.- EXPEDIENT 2166/2026. LLICÈNCIA PER TALAR UNA CASAUSARINA AL C. MOSSÈN CINTO VERDAGUER, XX** 
 
@@ -454,7 +437,6 @@ El dipòsit previ serà retingut com a garantia. El termini per efectuar la repo
 
 els serveis tècnics hagin informat favorablement la reposició. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **20.- EXPEDIENT 1200/2025. PRÒRROGA D’AUTORITZACIÓ, ÚS PRIVATIU I EXPLOTACIÓ DEL BAR DEL CAMP MUNICIPAL DE FUTBOL** 
 
@@ -464,7 +446,6 @@ Segon. Requerir el pagament de l’import corresponent al cànon de la primera m
 
 Tercer. Advertir que la manca de pagament del cànon en el termini establert comporta la renúncia a la pròrroga concedida, la resolució de la llicència i l’obligació de restitució de l’establiment, de conformitat amb les bases reguladores. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **21.- EXPEDIENT 485/2024. PRÒRROGA D’AUTORITZACIÓ, ÚS PRIVATIU I EXPLOTACIÓ DEL BAR DEL PARC DE L'ANTIC CAMP DE FUTBOL** 
 
@@ -472,7 +453,6 @@ Primer. Prorrogar el contracte de concessió d’ús i explotació del quiosc -b
 
 Segon. Notificar aquest acord a l’empresa interessada. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **22.- EXPEDIENT 1471/2025. PRÒRROGA D'AUTORITZACIÓ, ÚS PRIVATIU I EXPLOTACIÓ DEL BAR DEL PAVELLÓ POLIESPORTIU MUNICIPAL** 
 
@@ -488,7 +468,6 @@ Segon. Requerir el pagament de l’import corresponent al cànon de a nova anual
 
 Tercer. Advertir que la manca de pagament del cànon en el termini establert comporta la renúncia a la pròrroga concedida, la resolució de la llicència i l’obligació de restitució de l’establiment, de conformitat amb les bases reguladores. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **23.- EXPEDIENT 921/2025. MODIFICACIÓ DE LA SEGONA ANUALITAT DEL CONTRACTE DE SUBMINISTRAMENT DE LLOGUER I INSTAL·LACIÓ D’ESTANDS PER AL TAST TIANA 2025-2026** 
 
@@ -510,7 +489,6 @@ Sisè. Notificar aquest acord a l’empresa adjudicatària PANTERA EVENTS GRUP, 
 
 Setè. Formalitzar la modificació contractual en els termes legalment previstos i publicar l’anunci de modificació en el perfil del contractant, amb incorporació dels informes i al·legacions que constin a l’expedient. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **TEMES SOBREVINGUTS** 
 
@@ -520,7 +498,6 @@ Sotmesa la proposta de la urgència perquè cal pagar urgentment el servei a l�
 
 Primer. Ordenar el pagament a favor de l’empresa GLOBAL MEDIA & ENTERTAINMENT, S.A., amb NIF A79816690, per un import de 2.504,70 euros, IVA inclòs, a càrrec a l’aplicació pressupostària 4391-22614 Promoció activitat comercial amb compliment del contracte de publicitat adjudicat el 28 de maig de 2026. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **25.- EXPEDIENT 2437/2026. SUBMINISTRAMENT I INSTAL·LACIÓ DE LA IL·LUMINACIÓ PER AL TAST TIANA** 
 
@@ -540,7 +517,6 @@ Tercer. Designar com a responsable del contracte a les administratives Mite Diez
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-4629. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 I no havent més assumptes a tractar, s’aixeca la sessió a les nou-i-trenta-cinc minuts, i s’estén la present acta que jo, el secretari, certifico. 
 

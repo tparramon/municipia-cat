@@ -100,9 +100,7 @@ Quota tributària:
 
 2. Tanmateix, en el moment de la sol·licitud o comunicació caldrà efectuar el dipòsit previ d’una quantia equivalent a l’import, conegut o estimat, de la taxa. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F 
 
-Plana 3 / 5
 
 <!-- pàgina 4 -->
 
@@ -143,7 +141,5 @@ Disposició Addicional.- Modificació dels preceptes de l'ordenança i de les re
 
 Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F 
 
-Plana 5 / 5
 

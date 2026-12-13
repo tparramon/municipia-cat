@@ -70,7 +70,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ds
 
-Ajuntament de Baix Pallars
 
 5.- Aprovació de la sol-licitud de modificació del projecte de "Ampliación de
 plataforma en la carretera N-260 del p.h 292--690 al 293--090 y reposición del
@@ -132,7 +131,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 HS
 
-Ajuntament de Baix Pallars
 
 convocatòria d'aquesta sessió perquè els membres de la Corporació en tinguin
 
@@ -205,7 +203,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 Es
 
-Ajuntament de Baix Pallars
 
 terrassa de Gerri de la Sal.
 
@@ -337,7 +334,6 @@ APROVACIÓ DE L'ACCEPTACIÓ DE LA DELEGACIÓ DE
 
 COMPETÈNCIES DE L'ALCALDIA.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 
 ajuntamentQbaixpallars.ddl.net
 
@@ -346,7 +342,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 Vist que per Decret d'Alcaldia núm. 1102/2016, de data 26 de setembre de 2016,
 s'acorda delegar l'exercici de la competència per a la resolució de la concessió de la
@@ -391,7 +386,6 @@ importància dins el més ampli àmbit de la Hisenda Local, aconsella la utilitz
 fórmules que permetin un eficaç o adequat exercici de les facultats esmentades,
 dins els sistemes que per a aquesta finalitat preveu la normativa local aplicable.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
@@ -401,7 +395,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ds
 
-Ajuntament de Baix Pallars
 
 Considerant convenient la delegació d'aquestes funcions a la Diputació de Lleida, a
 través de l'Organisme Autònom de Gestió i Recaptació de Tributs Locals, o forma de
@@ -457,7 +450,6 @@ valor defectuós i de qualsevol altre motiu de data de valors.
 
 i) Efectuar peritatges i valoracions de béns embargats.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 
 ajuntamentQbaixpallars.ddi.net
 
@@ -466,7 +458,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 j) Autoritzar i presidir les subhastes.
 
@@ -521,7 +512,6 @@ e — 100 90 dels interessos a favor de l'ajuntament.
 e 100 900 del recàrrec de qualsevol tipus (5, 10 o 2090) a favor de l'
 ajuntament.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
@@ -531,7 +521,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 sr
 
-Ajuntament de Baix Pallars
 
 Tarifa 423 Taxa per la gestió dels expedients dels quals s' ha delegat
 únicament la via executiva de constrenyiment.-
@@ -585,7 +574,6 @@ les dates que s'hagin produit en el darrer trimestre, especificada, per motiu de
 data, per tal que l'entitat en tingui coneixement i pugui sol.licitar els aclariments o
 objeccions que cregui oportuns.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -593,7 +581,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 7) D'acord amb el punt 2 de l'article 173 del Reial Decret Legislatiu 2/2004, de 5 de
 març, pel qual s'aprova el Text refós de la Llei Reguladora de les Hisendes Locals, la
@@ -646,7 +633,6 @@ Generalitat de Catalunya, per a coneixement general, d'acord amb el que es preve
 en l'article 7.2 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el
 Text refós de la Llei Reguladora de les Hisendes Locals.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentAQbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -654,7 +640,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-Ajuntament de Baix Pallars
 
 CINQUÈ.- APROVACIÓ DE LA SOL:LICITUD DE MODIFICACIÓ DEL PROJECTE
 DE "AMPLIACIÓN DE PLATAFORMA EN LA CARRETERA N-260 DEL P./C.

@@ -66,9 +66,7 @@ https://www.gencat.cat/dogc
 
 2/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8542 - 12.11.2021 
 
 CVE-DOGC-A-21309044-2021 
 
@@ -90,19 +88,14 @@ normativa_cat.pdf
 
 (21.309.044) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8542 - 12.11.2021 
 
 CVE-DOGC-A-21309044-2021 
 
@@ -112,19 +105,14 @@ Art. 81 - UA2: Marge Gran 1. Objecte de la Unitat d'Actuació: Els objectius d'a
 
 Article 83-bis. UA5_Casa de la Vila 1 Objectius del polígon d’actuació Els objectius del polígon són obtenir un espai destinar a sistema viari i sistema d’equipaments. L’espai destinat a sistema viari ha de facilitar la circulació i accés de les persones entre la plaça de l’Ajuntament amb la  zona d’equipaments emplaçada a la banda de llevant del municipi  a través del pas de vianants existent. L’espai destinat a equipaments permetrà l’ampliació de l’edifici de l’ajuntament i millorar així, la seva funcionalitat. 2. Característiques físiques: 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8542 - 12.11.2021 
 
 CVE-DOGC-A-21309044-2021 
 
@@ -134,9 +122,6 @@ La superfície del polígon és de 61,18 m² 3.Característiques urbanístiques:
 
 El sistema d’actuació serà el d’expropiació. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 

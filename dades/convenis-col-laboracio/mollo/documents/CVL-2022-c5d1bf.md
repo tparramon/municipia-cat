@@ -81,8 +81,6 @@ Pàgina 1 de 9
 <!-- pàgina 2 -->
 
 N Generalitat de Catalunya
-Centre de Telecomunicacions
-dl i Tecnologies de la Informació
 
 VI.
 
@@ -91,7 +89,6 @@ VII.
 CTTI - Contractació administrativa
 
 Generalitat de Catalunya
-Centre de Telecomunicacions
 i Tecnologies de la Informació
 
 Així mateix, i en virtut de l'article 4.2 de l'esmentat Decret 26/1999, el CTTI està
@@ -149,20 +146,15 @@ o. Lo. o. o. Lo. Data creació còpia:
 
 Original electrònic / Còpia electrònica autèntica 11/04/2022 1019-54
 
-CODI SEGUR DE VERIFICACIÓ
 
-Pàgina 2 de 9
 
 <!-- pàgina 3 -->
 
 I Generalitat de Catalunya
-Centre de Telecomunicacions
-dl i Tecnologies de la Informació
 
 CTTI - Contractació administrativa
 
 Generalitat de Catalunya
-Centre de Telecomunicacions
 i Tecnologies de la Informació
 
 CLÀUSULES
@@ -227,23 +219,18 @@ vveb csv gencat cat fins al 11/04/2025
 
 Original electrònic / Còpia electrònica autèntica
 
-CODI SEGUR DE VERIFICACIÓ
 
 Data creació còpia:
 11/04/2022 10:13:54
 
-Pàgina 3 de 9
 
 <!-- pàgina 4 -->
 
 N Generalitat de Catalunya
-Centre de Telecomunicacions
-dl i Tecnologies de la Informació
 
 CTTI - Contractació administrativa
 
 Generalitat de Catalunya
-Centre de Telecomunicacions
 i Tecnologies de la Informació
 
 - —Cedir a l'Ajuntament un espai de la torre de suport d'antenes, un espai de la
@@ -303,23 +290,18 @@ vveb csv gencat cat fins al 11/04/2025
 
 Original electrònic / Còpia electrònica autèntica
 
-CODI SEGUR DE VERIFICACIÓ
 
 Data creació còpia:
 11/04/2022 10:13:54
 
-Pàgina 4 de 9
 
 <!-- pàgina 5 -->
 
 I Generalitat de Catalunya
-Centre de Telecomunicacions
-dl i Tecnologies de la Informació
 
 CTTI - Contractació administrativa
 
 Generalitat de Catalunya
-Centre de Telecomunicacions
 i Tecnologies de la Informació
 
 Novena.- Resolució
@@ -379,23 +361,18 @@ vveb csv gencat cat fins al 11/04/2025
 
 Original electrònic / Còpia electrònica autèntica
 
-CODI SEGUR DE VERIFICACIÓ
 
 Data creació còpia:
 11/04/2022 10:13:54
 
-Pàgina 5 de 9
 
 <!-- pàgina 6 -->
 
 N Generalitat de Catalunya
-Centre de Telecomunicacions
-dl i Tecnologies de la Informació
 
 CTTI - Contractació administrativa
 
 Generalitat de Catalunya
-Centre de Telecomunicacions
 i Tecnologies de la Informació
 
 seguiment de l'objecte del Conveni i es proposaran les modificacions que les parts
@@ -453,21 +430,16 @@ vveb csv gencat cat fins al 11/04/2025
 
 Original electrònic / Còpia electrònica autèntica
 
-CODI SEGUR DE VERIFICACIÓ
 
 Data creació còpia:
 11/04/2022 10:13:54
 
-Pàgina 6 de 9
 
 <!-- pàgina 7 -->
 
 I Generalitat de Catalunya
-Centre de Telecomunicacions
-dl i Tecnologies de la Informació
 
 Generalitat de Catalunya
-Centre de Telecomunicacions
 i Tecnologies de la Informació
 
 l, com a prova de conformitat, ambdues parts signen aquest Conveni juntament amb el
@@ -494,5 +466,3 @@ XAV ER MILA VIDAL vveb csv.gencat. cat fins al 11/04/2025
 Da042022, . ns an Data creació còpia:
 JOSEP a GUITART Original electrònic / Còpia electrònica autèntica 11/04/2022 10:13:54
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 7 de 9

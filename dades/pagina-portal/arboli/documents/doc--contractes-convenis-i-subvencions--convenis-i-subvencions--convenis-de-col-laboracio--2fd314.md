@@ -72,7 +72,6 @@ A la vista d’aquests antecedents, és d’interès d’ambdues parts, subscriu
 L’objecte del conveni és l’aplicació i desenvolupament del Pla ImpulsDipta – Pla de cooperació mitjançant concertació, quadrienni 2024-2027, fruit de la negociació i del 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 21/08/2024 a les 16:28:15, FERNANDO MORENO ASUNCIÓN - DNI ** (TCAT) el dia 26/08/2024 a les 15:11:01,
 Maite Velayos Esplugas - DNI ** (SIG) el dia 28/08/2024 a les 08:06:52 i ** Noemí Llauradó i Sans (R:P4300000I) el dia 29/08/2024 a les 18:57:29
 ```
@@ -120,7 +119,6 @@ El finançament del programa de transició ecològica (inversió) i del programa
 Si escau, el finançament del programa de despesa corrent es produeix sempre que les actuacions justificades compleixin els requisits de l’article 15 del Pla ImpulsDipta. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 21/08/2024 a les 16:28:15, FERNANDO MORENO ASUNCIÓN - DNI ** (TCAT) el dia 26/08/2024 a les 15:11:01,
 Maite Velayos Esplugas - DNI ** (SIG) el dia 28/08/2024 a les 08:06:52 i ** Noemí Llauradó i Sans (R:P4300000I) el dia 29/08/2024 a les 18:57:29
 ```
@@ -152,7 +150,6 @@ En el cas del programa de transició ecològica (inversió) i del programa d’i
 3.2.  L’Ajuntament ha de justificar l’execució del conveni de concertació d’acord amb la previsió dels articles 31 a 34 del Pla ImpulsDipta. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 21/08/2024 a les 16:28:15, FERNANDO MORENO ASUNCIÓN - DNI ** (TCAT) el dia 26/08/2024 a les 15:11:01,
 Maite Velayos Esplugas - DNI ** (SIG) el dia 28/08/2024 a les 08:06:52 i ** Noemí Llauradó i Sans (R:P4300000I) el dia 29/08/2024 a les 18:57:29
 ```
@@ -184,7 +181,6 @@ L’Ajuntament ha de  justificar el sanejament d’acord amb el que preveu l’a
 3.3.  L’Ajuntament se sotmet a les actuacions de comprovació i verificació per part de la unitat de Concertació i Coordinació Municipal o de la unitat de la Diputació de Tarragona que tingui atribuïda aquesta funció. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 21/08/2024 a les 16:28:15, FERNANDO MORENO ASUNCIÓN - DNI ** (TCAT) el dia 26/08/2024 a les 15:11:01,
 Maite Velayos Esplugas - DNI ** (SIG) el dia 28/08/2024 a les 08:06:52 i ** Noemí Llauradó i Sans (R:P4300000I) el dia 29/08/2024 a les 18:57:29
 ```
@@ -216,7 +212,6 @@ En cas de serveis sobre els quals l’ens local tingui atribuïda la seva gesti�
 En tot cas, en els casos següents l’Ajuntament ha de publicar una notícia al web municipal i, com a mínim, a una de les xarxes socials que l’ens local tingui activa en la qual indiqui l’objecte concret i el suport de la Diputació de Tarragona: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 21/08/2024 a les 16:28:15, FERNANDO MORENO ASUNCIÓN - DNI ** (TCAT) el dia 26/08/2024 a les 15:11:01,
 Maite Velayos Esplugas - DNI ** (SIG) el dia 28/08/2024 a les 08:06:52 i ** Noemí Llauradó i Sans (R:P4300000I) el dia 29/08/2024 a les 18:57:29
 ```
@@ -252,7 +247,6 @@ Quan es consideri necessari comunicar amb més intensitat algunes de les actuaci
 4.5 Si la Diputació de Tarragona no compleix amb les seves obligacions, l’Ajuntament queda alliberat de les seves obligacions sense perjudici de les accions legals que pugui interposar. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 21/08/2024 a les 16:28:15, FERNANDO MORENO ASUNCIÓN - DNI ** (TCAT) el dia 26/08/2024 a les 15:11:01,
 Maite Velayos Esplugas - DNI ** (SIG) el dia 28/08/2024 a les 08:06:52 i ** Noemí Llauradó i Sans (R:P4300000I) el dia 29/08/2024 a les 18:57:29
 ```
@@ -286,7 +280,6 @@ L’acta de la sessió de la Comissió de seguiment serà signada per la persona
 3. En qualsevol cas, l’import dels recursos fixats en el conveni de concertació per a cada programa que no hagi estat justificat abans del 30 de setembre de l’any 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 21/08/2024 a les 16:28:15, FERNANDO MORENO ASUNCIÓN - DNI ** (TCAT) el dia 26/08/2024 a les 15:11:01,
 Maite Velayos Esplugas - DNI ** (SIG) el dia 28/08/2024 a les 08:06:52 i ** Noemí Llauradó i Sans (R:P4300000I) el dia 29/08/2024 a les 18:57:29
 ```
@@ -320,7 +313,6 @@ Si, un cop transcorregut el termini indicat en el requeriment per corregir aquel
 La resolució donarà lloc a la liquidació del conveni amb l’objecte de determinar les obligacions i compromisos de cadascuna de les parts. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 21/08/2024 a les 16:28:15, FERNANDO MORENO ASUNCIÓN - DNI ** (TCAT) el dia 26/08/2024 a les 15:11:01,
 Maite Velayos Esplugas - DNI ** (SIG) el dia 28/08/2024 a les 08:06:52 i ** Noemí Llauradó i Sans (R:P4300000I) el dia 29/08/2024 a les 18:57:29
 ```
@@ -351,7 +343,6 @@ I, en prova de conformitat, se signa electrònicament aquest conveni, la vigènc
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 21/08/2024 a les 16:28:15, FERNANDO MORENO ASUNCIÓN - DNI ** (TCAT) el dia 26/08/2024 a les 15:11:01,
 Maite Velayos Esplugas - DNI ** (SIG) el dia 28/08/2024 a les 08:06:52 i ** Noemí Llauradó i Sans (R:P4300000I) el dia 29/08/2024 a les 18:57:29
 ```
@@ -469,7 +460,6 @@ Un cop excloses les actuacions en els programes anteriors establerts com a oblig
 * Opcional: Omplir en cas de saber l'actuació concreta a executar. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 MAGDA SERIOL SAMARRA - DNI ** (TCAT) el dia 21/08/2024 a les 16:28:15, FERNANDO MORENO ASUNCIÓN - DNI ** (TCAT) el dia 26/08/2024 a les 15:11:01,
 Maite Velayos Esplugas - DNI ** (SIG) el dia 28/08/2024 a les 08:06:52 i ** Noemí Llauradó i Sans (R:P4300000I) el dia 29/08/2024 a les 18:57:29
 ```
@@ -485,7 +475,6 @@ Maite Velayos Esplugas - DNI ** (SIG) el dia 28/08/2024 a les 08:06:52 i ** Noem
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```

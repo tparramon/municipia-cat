@@ -50,7 +50,6 @@ Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és a
 
 <!-- pàgina 2 -->
 
-JGL211020 
 
 Restar assabentats dels assumptes de tràmit següents: 
 
@@ -80,7 +79,6 @@ Informe sobre tancament de camins d’ús públic quan es realitzin activitats c
 
 <!-- pàgina 3 -->
 
-JGL211020 
 
 setembre, que han estat autoritzades pe un total de  1.271,19 euros. (Exp. 2287/20) 
 
@@ -104,7 +102,6 @@ setembre, que han estat autoritzades pe un total de  1.271,19 euros. (Exp. 2287/
 
 <!-- pàgina 4 -->
 
-JGL211020 
 
 MAGNETRON S.A,  per la compra de microfonia per a la Sala Albeniz. (Exp. 2362/20) 
 
@@ -130,7 +127,6 @@ Quantitats que haurà d’ingressar dins dels terminis legalment establerts mitj
 
 <!-- pàgina 5 -->
 
-JGL211020 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -158,7 +154,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 6 -->
 
-JGL211020 
 
 - **Exp. 2112/20.-** Autoritzar a XXX, per realitzar a la finca sita al Ps. de la Vilesa, XX, treballs consistents en reformar la cuina. 
 
@@ -190,7 +185,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 7 -->
 
-JGL211020 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 5.130 euros, s’aprova la següent liquidació: 
 
@@ -218,7 +212,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 8 -->
 
-JGL211020 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -248,7 +241,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 9 -->
 
-JGL211020 
 
 - 19,90 euros per l'import de la taxa per l'expedició de llicències d'obres (tarifa mínima). 
 
@@ -276,7 +268,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 10 -->
 
-JGL211020 
 
 **5.CONFORMITAT AMB EL PROGRAMA GENERAL D’INVERSIONS 2020/2023 PGI DE LA DIPUTACIÓ DE BARCELONA.** 
 
@@ -306,7 +297,6 @@ Per això  s’acorda:
 
 <!-- pàgina 11 -->
 
-JGL211020 
 
 1.- Aprovar les bases reguladores de la convocatòria per a l’ampliació de la  borsa de treball d’auxiliar administratiu/va mitjançant concurs oposició lliure, segons text que consta a l’expedient. 
 

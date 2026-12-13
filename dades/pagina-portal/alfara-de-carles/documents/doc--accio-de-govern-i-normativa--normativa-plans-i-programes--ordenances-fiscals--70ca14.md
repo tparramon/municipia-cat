@@ -65,7 +65,6 @@ _5.2 Mitjançant la declaració responsable, el titular o la persona que el repr
 
 _6.1 Se sotmeten al règim de comunicació prèvia les activitats de baix risc incloses a l’annex II de la LSA i les activitats no classificades que s’incloguin a l’annex 1 de la Llei 3/2010, de 18 de febrer, de prevenció i seguretat en matèria d’incendis en establiments, activitats, infraestructures i edificis._ 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 3 -->
 
@@ -91,7 +90,6 @@ _7.4 La presentació de la declaració responsable o de la comunicació prèvia 
 
 # **_Article 8. Verificació formal_** 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 4 -->
 
@@ -125,7 +123,6 @@ _Si en el marc de la verificació formal de la declaració responsable o de la c
 
 _11.1 Si en el marc de la verificació formal de la declaració responsable o de la comunicació prèvia es detecta que l’activitat no compleix amb l’ordenament jurídic o resulta impossible complir amb els requisits legals exigibles, això comporta, amb_ 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 5 -->
 
@@ -153,7 +150,6 @@ _14.2 La comunicació de canvi de titularitat ha de formalitzar-se en el termini
 
 _14.3 No es poden transmetre les comunicacions ni les declaracions responsables que són objecte d'un procediment d'inspecció, d'un expedient sancionador, d'un procediment de mesures provisionals o de qualsevol altre procediment d'exigència de_ 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 6 -->
 
@@ -177,7 +173,6 @@ _16.1 L’Ajuntament pot declarar la caducitat de l’eficàcia de la comunicaci
 
 _16.2 La declaració de caducitat s’ha de tramitar d’ofici, donant audiència a les persones interessades i si s’acorda, s’ha de fer dins el termini de sis mesos d’haver-los notificat l’obertura de l’expedient. La declaració de caducitat no genera dret a indemnització._ 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 7 -->
 
@@ -204,7 +199,6 @@ _17.4 Qualsevol activitat que estigui inclosa a l’annex 1 de la Llei 3/2010, i
 
 _18.1 El règim de declaració responsable i de comunicació prèvia regulat per la present Ordenança no eximeix de l’obligació d’obtenir altres autoritzacions o de complimentar altres formes d’intervenció que siguin preceptives de conformitat amb les normes vigents i les ordenances municipals._ 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 8 -->
 
@@ -232,7 +226,6 @@ _20.1 Les actuacions de control les ha de realitzar el personal tècnic de l’A
 
 _20.2 Prèviament a l’actuació de control l’Ajuntament ha de comunicar al titular de l’activitat o a la persona de contacte de l’establiment, el dia i l’hora de la realització de la visita de control, així com la documentació que ha d’estar a disposició del tècnic/a responsable de l’actuació de control._ 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 9 -->
 
@@ -260,7 +253,6 @@ _L'inici de la tramitació de l'expedient ha de tenir en compte les següents ci
 
 _21.4 L’òrgan competent, de manera excepcional i per causes justificades, pot acordar l’ampliació dels terminis per a esmenar les deficiències o el compliment dels requisits exigits per la normativa aplicable._ 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 10 -->
 
@@ -296,7 +288,6 @@ _En l’exercici de les seves funcions, les persones que exerceixen les tasques 
 
 - _b) Fer-se acompanyar en les visites d'inspecció per la persona titular o per la persona representant de l'activitat i pel personal expert i tècnic de l'empresa o de l'establiment._ 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 11 -->
 
@@ -336,7 +327,6 @@ _26.3. L’acta que s’aixequi ha de contenir les dades següents:_
 
 - _d) Data, hora i durada de la inspecció._ 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 12 -->
 
@@ -368,7 +358,6 @@ _27.4 Les infraccions previstes a la present Ordenança són complementàries de
 
 # **_Article 28. Òrgan competent_** 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 13 -->
 
@@ -400,7 +389,6 @@ _30.3. Quan de la comissió d’una infracció se’n derivi la comissió d’un
 
 # **_Article 31. Mesura de suspensió cautelar de l’activitat_** 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 14 -->
 
@@ -430,7 +418,6 @@ _32.3. Les mesures de caràcter provisional podran ser la prestació de fiances,
 
 _32.4. Llevat de supòsits d’urgència o quan pugui resultar frustrada la seva finalitat, aquestes mesures, degudament justificades, s’imposaran prèvia audiència de les persones interessades i seran executades de conformitat amb el capítol VII del títol IV de la Llei 39/2015._ 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 15 -->
 
@@ -464,7 +451,6 @@ _Són d’aplicació a les matèries objecte d’aquesta Ordenança la totalitat
 
 _<u>Disposició addicional primera. Les concessions administratives relatives a la prestació</u> o gestió de serveis públics es regiran pels plecs i projectes que integrin llurs contractes i s’aprovin a tal efecte i no se subjectaran al règim d’intervenció d’aquesta Ordenança._ 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 16 -->
 
@@ -494,7 +480,6 @@ _2. Els procediments administratius sancionadors iniciats abans de l’entrada e
 
 _En tot allò no regulat específicament per aquesta Ordenança és d’aplicació la legislació sectorial corresponent._ 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 17 -->
 
@@ -502,5 +487,4 @@ C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.
 
 _Els preceptes d'aquesta Ordenança que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament i els que incloguin remissions a preceptes d'aquesta, s'entenen automàticament modificats o substituïts en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa._ 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 

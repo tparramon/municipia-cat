@@ -62,7 +62,6 @@ TERCER.- ACCEPTACIÓ DE LA SUBVENCIÓ
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Ciutadà Identificador document original: ES_L01081000_2025_2835408 Data d'impressió: 10/02/2025 15:10:38 Pàgina 2 de 5 
 
-REGISTRE D'ENTRADA E2025000191 
 
 - ÒRGAN REGISTRE D'ENTRADA SECRETARIA E2025000191 SIGNATURES 1.- Jordi Xena Ibañez (TCAT) (alcalde), 16/12/2024 16:09 2.-  ASIER CASTAÑOS BEASCOECHEA (R: G59934240), 08/01/2025 17:00 3.(TCAT) (secretari), 09/01/2025 11:59 
 
@@ -109,7 +108,6 @@ Només es subvencionen les despeses que es produeixin per les activitats realitz
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Ciutadà Identificador document original: ES_L01081000_2025_2835408 Data d'impressió: 10/02/2025 15:10:38 Pàgina 3 de 5 
 
-REGISTRE D'ENTRADA E2025000191 
 
 ÒRGAN REGISTRE D'ENTRADA SECRETARIA E2025000191 SIGNATURES 1.- Jordi Xena Ibañez (TCAT) (alcalde), 16/12/2024 16:09 2.-  ASIER CASTAÑOS BEASCOECHEA (R: G59934240), 08/01/2025 17:00 3.(TCAT) (secretari), 09/01/2025 11:59 
 
@@ -146,7 +144,6 @@ Igualment caldrà donar compliment a les previsions del títol II de la Llei 19/
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Ciutadà Identificador document original: ES_L01081000_2025_2835408 Data d'impressió: 10/02/2025 15:10:38 Pàgina 4 de 5 
 
-REGISTRE D'ENTRADA E2025000191 
 
 ÒRGAN REGISTRE D'ENTRADA SECRETARIA E2025000191 SIGNATURES 1.- Jordi Xena Ibañez (TCAT) (alcalde), 16/12/2024 16:09 2.-  ASIER CASTAÑOS BEASCOECHEA (R: G59934240), 08/01/2025 17:00 3.(TCAT) (secretari), 09/01/2025 11:59 
 
@@ -187,7 +184,6 @@ La presentació de la declaració responsable faculta a l’Ajuntament a verific
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Ciutadà Identificador document original: ES_L01081000_2025_2835408 Data d'impressió: 10/02/2025 15:10:38 Pàgina 5 de 5 
 
-REGISTRE D'ENTRADA E2025000191 
 
 ÒRGAN REGISTRE D'ENTRADA SECRETARIA E2025000191 SIGNATURES 1.- Jordi Xena Ibañez (TCAT) (alcalde), 16/12/2024 16:09 2.-  ASIER CASTAÑOS BEASCOECHEA (R: G59934240), 08/01/2025 17:00 3.(TCAT) (secretari), 09/01/2025 11:59 
 

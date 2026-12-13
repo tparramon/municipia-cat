@@ -84,7 +84,6 @@ C/ AF MAS MALGOIG n° 0 S/N, C/ AF MAS TAÑA n° 0 S/N,
 
 C/ CTRA. TAVERNOLES n° 0 KM1,5, CALLE/ CAMI DE DALT (TAVERNOLES) n° 3 , CR/ BV-5213 n° 0 JTOCAN CADENA, CR/ PARADOR n° 0 KM1'6.EDI.BASC 
 
-Para cualquier aclaración les ofrecemos nuestro teléfono: Más información disponible en **www.edistribucion.com** 
 
 **800 76 07 06** 
 
@@ -115,7 +114,6 @@ Folgueroles - Diseminado Folgueroles C/ AF GRANJA PAYAS n° 0 EDIANTENA-TLF-M, 0
 
 CR/ PARADOR n° 0 CSASN PUIGSESLL, 0 MASS/N PRAT, 0 MASS/N TEULERIA, CR/ RODA n° 0 MASS/N CASICA, 0 TORS/N CASICA 
 
-Para cualquier aclaración les ofrecemos nuestro teléfono: Más información disponible en **www.edistribucion.com** 
 
 **800 76 07 06** 
 
@@ -144,7 +142,6 @@ EDISTRIBUCIÓN informa a sus clientes y público en general que, para incrementa
 
 Roda de Ter - Roda de Ter C/ DISSEMINATS n° 0 FUNDICION 
 
-Para cualquier aclaración les ofrecemos nuestro teléfono: Más información disponible en **www.edistribucion.com** 
 
 **800 76 07 06** 
 
@@ -175,7 +172,6 @@ Masies de Roda, Les - Diseminado Masies de Roda, Les C/ AF MAS ELS CHOPOS n° 0 
 
 Roda de Ter C/ AF FABRICA SALAMI n° 0 S/N 
 
-Para cualquier aclaración les ofrecemos nuestro teléfono: Más información disponible en **www.edistribucion.com** 
 
 **800 76 07 06** 
 

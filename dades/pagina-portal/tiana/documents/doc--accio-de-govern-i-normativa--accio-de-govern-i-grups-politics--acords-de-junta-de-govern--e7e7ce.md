@@ -42,7 +42,6 @@ JGL310523
 
 <!-- pàgina 2 -->
 
-JGL310523 
 
 # **<mark>ANGLADA.</mark>** 
 
@@ -72,7 +71,6 @@ JGL310523
 
 <!-- pàgina 3 -->
 
-JGL310523 
 
 # **<mark>MAJOR PETITA.</mark>** 
 
@@ -96,7 +94,6 @@ JGL310523
 
 <!-- pàgina 4 -->
 
-JGL310523 
 
 <mark>al dia 24 de maig  , el qual és aprovat per unanimitat.</mark> 
 
@@ -127,7 +124,6 @@ JGL310523
 
 <!-- pàgina 5 -->
 
-JGL310523 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 18 de maig, obrant a l’expedient.</mark> 
 
@@ -155,7 +151,6 @@ JGL310523
 
 <!-- pàgina 6 -->
 
-JGL310523 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures: 220230003236.</mark> 
 
@@ -187,7 +182,6 @@ JGL310523
 
 <!-- pàgina 7 -->
 
-JGL310523 
 
 <mark>10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -221,7 +215,6 @@ JGL310523
 
 <!-- pàgina 8 -->
 
-JGL310523 
 
 # **<mark>Fonaments de dret</mark>** 
 
@@ -249,7 +242,6 @@ JGL310523
 
 <!-- pàgina 9 -->
 
-JGL310523 
 
 # **<mark>7.- EXPEDIENT 1483/2023. DESPESA CONTRACTACIÓ DOS ESCAPES ROOM PER L’ANIVERSARI DE LA BIBLIOTECA</mark>** 
 
@@ -281,7 +273,6 @@ JGL310523
 
 <!-- pàgina 10 -->
 
-JGL310523 
 
 <mark>registre en data 19 de maig de 2023 amb registre 2023-E-RC-2298</mark> 
 
@@ -315,7 +306,6 @@ JGL310523
 
 <!-- pàgina 11 -->
 
-JGL310523 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -343,7 +333,6 @@ JGL310523
 
 <!-- pàgina 12 -->
 
-JGL310523 
 
 <mark>treballs d'impressió del material per a la campanya rasca i guanya de l’ACIST.</mark> 
 
@@ -373,7 +362,6 @@ JGL310523
 
 <!-- pàgina 13 -->
 
-JGL310523 
 
 <mark>Venus SL, amb CIF B-58593971, amb càrrec a l’aplicació pressupostària de despesa 4391 22614 Promoció Activitat Comercial,  de l’exercici vigent.</mark> 
 
@@ -407,7 +395,6 @@ JGL310523
 
 <!-- pàgina 14 -->
 
-JGL310523 
 
 <mark>administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -437,7 +424,6 @@ JGL310523
 
 <!-- pàgina 15 -->
 
-JGL310523 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 19 de maig, obrant a l’expedient.</mark> 
 
@@ -465,7 +451,6 @@ JGL310523
 
 <!-- pàgina 16 -->
 
-JGL310523 
 
 <mark>Quart. Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures: AD 2023-3679</mark> 
 
@@ -497,7 +482,6 @@ JGL310523
 
 <!-- pàgina 17 -->
 
-JGL310523 
 
 # **<mark>ACORDA:</mark>** 
 
@@ -525,7 +509,6 @@ JGL310523
 
 <!-- pàgina 18 -->
 
-JGL310523 
 
 <mark>d’Intervenció.</mark> 
 
@@ -557,7 +540,6 @@ JGL310523
 
 <!-- pàgina 19 -->
 
-JGL310523 
 
 <mark>seva durada no sigui superior a quatre anys.</mark> 
 
@@ -589,7 +571,6 @@ Vist l’informe d’adjudicació de contractació menor de data 24/05/2023 obra
 
 <!-- pàgina 20 -->
 
-JGL310523 
 
 Vist el document comptable provisional emès per intervenció. 
 
@@ -617,7 +598,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 21 -->
 
-JGL310523 
 
 <mark>als albarans i factures: Expedient 1511/2023, número AD 220230003892</mark> 
 
@@ -649,7 +629,6 @@ La primera ocupació resta condicionada al compliment dels següents requisits:
 
 <!-- pàgina 22 -->
 
-JGL310523 
 
 # **<mark>PRIMERA OCUPACIÓ</mark>** 
 
@@ -678,7 +657,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 23 -->
 
-JGL310523 
 
 - <mark>Aprovar el conveni amb la Creu Roja , relatiu a  kits Creu Roja 2023, segons text que consta a l’expedient.</mark> 
 
@@ -706,7 +684,6 @@ JGL310523
 
 <!-- pàgina 24 -->
 
-JGL310523 
 
 <mark>d'aliments i higiene a famílies en situació de vulnerabilitat any 2023, segons text que consta a l’expedient.</mark> 
 
@@ -763,7 +740,6 @@ JGL310523
 
 <!-- pàgina 26 -->
 
-JGL310523 
 
 <mark>16/2015, de 21 de juliol, de simplificació de l’activitat administrativa de l’Administració de la Generalitat i dels governs locals de Catalunya i d’impuls de l’activitat econòmica; pel Reglament d’obres, activitats i serveis de les corporacions locals (ROAS), i la resta de normes de dret administratiu, normativa sectorial i, supletòriament, de dret privat aplicables en el seu cas.</mark> 
 
@@ -788,7 +764,6 @@ JGL310523
 
 <!-- pàgina 27 -->
 
-JGL310523 
 
 **<mark>Segon.</mark>** <mark>Adjudicar el contracte de subministrament i manteniment de programari de Microsoft, basat en l’acord marc de subministrament i manteniment de programari de Microsoft i VMware del Consorci Localret ―Exp. 1431-00092020 (lots 2 i 3) i/o exp. 1431-00022021 (lot 1)―, a la mercantil Seidor Solutions, SL amb CIF B61172219 d'acord amb el que es detalla tot seguit:</mark> 
 
@@ -821,7 +796,6 @@ JGL310523
 
 <!-- pàgina 28 -->
 
-JGL310523 
 
 <mark>pressupost dels serveis, tal i com consta documentat a l’expedient.</mark> 
 
@@ -856,7 +830,6 @@ JGL310523
 
 <!-- pàgina 29 -->
 
-JGL310523 
 
 **<mark>Cinquè.</mark>** <mark>Notificar aquests acords a l’empresa adjudicatària, al Consorci Localret (a través de l’EACAT), així com, si és el cas, a la resta d’empreses licitadores.</mark> 
 
@@ -888,7 +861,6 @@ JGL310523
 
 <!-- pàgina 30 -->
 
-JGL310523 
 
 <mark>10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -921,7 +893,6 @@ JGL310523
 
 <!-- pàgina 31 -->
 
-JGL310523 
 
 <mark>Aprovar l'abonament de 1.797 euros en concepte d'ajut social personal, al treballador C. O. G.,  a càrrec de l'aplicació pressupostària 9200-16204 "Fons ajuts socials personal".</mark> 
 
@@ -951,7 +922,6 @@ JGL310523
 
 <!-- pàgina 32 -->
 
-JGL310523 
 
 <mark>10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -981,7 +951,6 @@ JGL310523
 
 <!-- pàgina 33 -->
 
-JGL310523 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 18 de maig, obrant a l’expedient.</mark> 
 
@@ -1010,7 +979,6 @@ JGL310523
 
 <!-- pàgina 34 -->
 
-JGL310523 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures: 2023-3681</mark> 
 
@@ -1044,7 +1012,6 @@ JGL310523
 
 <!-- pàgina 35 -->
 
-JGL310523 
 
 <mark>Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -1072,7 +1039,6 @@ Vist l’informe d’inici d’expedient de data 26/05/2023 per a la contractaci
 
 <!-- pàgina 36 -->
 
-JGL310523 
 
 Vista la proposta presentada per AUTOCARS MONTGAT obrant a l’expedient. 
 
@@ -1102,7 +1068,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 37 -->
 
-JGL310523 
 
 **Quart.** Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures 220230004021 
 
@@ -1133,7 +1098,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 38 -->
 
-JGL310523 
 
 _<mark>="1.- Fonaments de dret 1.- Normativa planejament aplicable: Identificació planejament: PGM Classificació del sòl: Urbà Qualificació del sòl: Clau 8a ZONA DE VERD PRIVAT PROTEJIT Normativa aplicable: NNUU PGM</mark>_ 
 
@@ -1171,7 +1135,6 @@ _<mark>2.- PREVI A L’INICI DE LES OBRES CALDRÀ PRESENTAR DAVANT L'AJUNTAMENT,
 
 <!-- pàgina 39 -->
 
-JGL310523 
 
 _<mark>SIGNAT PER UN GESTOR DE RESIDUS AUTORITZAT PER A GARANTIR EL CORRECTE DESTÍ DELS RESIDUS SEPARATS PER TIPUS. EN AQUEST DOCUMENT CONSTARÀ EL CODI DE GESTOR, EL DOMICILI DE L'OBRA I L'IMPORT REBUT EN CONCEPTE DE DIPÒSIT PER A LA POSTERIOR GESTIÓ.</mark>_ 
 
@@ -1245,7 +1208,6 @@ _<mark>6) El titular de la llicència esta obligat a comunicar als Serveis Tècn
 
 <!-- pàgina 41 -->
 
-JGL310523 
 
 <mark>conformitat amb l'informe emès per l'Arquitecte municipal que diu el següent:</mark> 
 
@@ -1285,7 +1247,6 @@ _<mark>PRESSUPOST OBRA     12.690,00€ Fiança residus                       ,0
 
 <!-- pàgina 42 -->
 
-JGL310523 
 
 - <mark>507,60 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost).</mark> 
 
@@ -1341,7 +1302,6 @@ _<mark>6.Cal tenir cura de no afectar al traçat de qualsevol altre servei bé s
 
 <!-- pàgina 44 -->
 
-JGL310523 
 
 <mark>Sotmesa la proposta a votació, és aprovada, amb esmena,   per unanimitat dels assistents.</mark> 
 
@@ -1367,7 +1327,6 @@ JGL310523
 
 <!-- pàgina 45 -->
 
-JGL310523 
 
 - <mark>Reglament sobre protecció de la legalitat urbanística, aprovat pel Decret 64/2014, de 13 de maig.</mark> 
 
@@ -1403,7 +1362,6 @@ JGL310523
 
 <!-- pàgina 46 -->
 
-JGL310523 
 
 # **<mark>JUDICIAL DAVANT AUDIÈNCIA PROVINCIAL.</mark>** 
 

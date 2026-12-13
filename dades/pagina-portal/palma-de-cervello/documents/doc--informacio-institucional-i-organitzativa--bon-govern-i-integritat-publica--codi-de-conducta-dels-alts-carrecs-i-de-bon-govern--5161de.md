@@ -65,7 +65,6 @@ Aquest codi té dos **objectius** fonamentals:
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -122,7 +121,6 @@ C/ Sant Cristòfol, s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -169,11 +167,9 @@ El document ha estat signat per :
 
 - Formular, a l’inici del mandat i/o del nomenament, la declaració de béns i drets patrimonials i de les activitats que es desenvolupen en el moment del 
 
-C/ Sant Cristòfol, s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **CERT_PLE_APROVACIO DE CODI DE CONDUCTA DELS ALTS CARRECS_16012023** 
 
@@ -216,7 +212,6 @@ Davant d’aquestes situacions, les persones subjectes a l’àmbit d’aplicaci
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **CERT_PLE_APROVACIO DE CODI DE CONDUCTA DELS ALTS CARRECS_16012023** 
 
@@ -259,11 +254,9 @@ Les **funcions** d’aquest mecanisme de control intern són:
 
 1En cas que s’acordi crear-ne. 
 
-C/ Sant Cristòfol, s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **CERT_PLE_APROVACIO DE CODI DE CONDUCTA DELS ALTS CARRECS_16012023** 
 
@@ -310,5 +303,4 @@ Ajuntament de la Palma de Cervelló, dilluns, 16 de gener de 2023
 
 **_Document signat electrònicament_** 
 
-C/ Sant Cristòfol, s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 

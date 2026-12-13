@@ -29,7 +29,6 @@ Març 2019
 <!-- pàgina 2 -->
 
 Gabinet Tècnic
-d'Auditoria i Consultoria, s.a.
 
 o ÍNDEX
 
@@ -134,7 +133,6 @@ Registre Mercantil de Barcelona. Tom 10.296, Llibre 9.349, Foli 42, Full B-27.83
 <!-- pàgina 4 -->
 
 Gabinet Tècnic ,
-d'Auditoria i Consultoria, s.a.
 
 Els Comptes Anuals de l'exercici 2018 resten pendents
 d'elaboració a data del present informe. D'aquesta manera, cal
@@ -170,7 +168,6 @@ contractes diversos, etc.).
 <!-- pàgina 5 -->
 
 Gabinet Tècnic 3
-d'Auditoria i Consultoria, s.a.
 
 24
 
@@ -227,7 +224,6 @@ Olot.
 <!-- pàgina 6 -->
 
 Gabinet Tècnic 4
-d'Auditoria i Consultoria, s.a.
 
 e Servei d'abastament domiciliari d'aigua potable:
 
@@ -256,7 +252,6 @@ l'Empresa Municipal Presenca de Recursos i Serveis, SL (Empris)
 <!-- pàgina 7 -->
 
 Gabinet Tècnic S
-d'Auditoria i Consultoria, s.a.
 
 3
 
@@ -308,7 +303,6 @@ actualitzat a 31 de desembre de 2018 (Nota 5.3).
 <!-- pàgina 8 -->
 
 Gabinet Tècnic 6
-d'Auditoria i Consultoria, s.a.
 
 4
 
@@ -362,7 +356,6 @@ seves modificacions han d'ésser aprovats sense dèficit.
 <!-- pàgina 9 -->
 
 Gabinet Tècnic 7
-d'Auditoria i Consultoria, s.a.
 
 La liquidació del pressupost de l'exercici 2018 s'ha aprovat per Decret
 d'Alcaldia en data 28 de febrer de 2019, restant pendent de donar compte al Ple
@@ -404,7 +397,6 @@ l'execució del pressupost de despeses per operacions de capital ha estat del
 <!-- pàgina 10 -->
 
 Gabinet Tècnic 3
-d'Auditoria i Consultoria, s.a.
 
 4.2.1.2
 
@@ -445,7 +437,6 @@ les despeses.
 <!-- pàgina 11 -->
 
 Gabinet Tècnic 9
-d'Auditoria i Consultoria, s.a.
 
 4.2.2
 
@@ -496,7 +487,6 @@ per a la formalització de contractes menors.
 <!-- pàgina 12 -->
 
 Gabinet Tècnic 10
-d'Auditoria i Consultoria, s.a.
 
 42.3.2
 
@@ -550,7 +540,6 @@ e Altres 65.826
 <!-- pàgina 13 -->
 
 Gabinet Tècnic u
-d'Auditoria i Consultoria, s.a.
 
 4.2.5
 
@@ -601,7 +590,6 @@ de 2019.
 <!-- pàgina 14 -->
 
 Gabinet Tècnic P
-d'Auditoria i Consultoria, s.a.
 
 4.3 ——- Pressupost d'ingressos
 4.3.1. - Aspectes genèrics
@@ -642,7 +630,6 @@ a) Els ingressos per conceptes tributaris tenen el segient desglossament:
 <!-- pàgina 15 -->
 
 Gabinet Tècnic 13
-d'Auditoria i Consultoria, s.a.
 
 Índex
 percentual
@@ -682,7 +669,6 @@ Gabinet Tècnic
 
 14
 
-d'Auditoria i Consultoria, s.a.
 
 4.3.3
 
@@ -733,7 +719,6 @@ e Concessions 26.065
 <!-- pàgina 17 -->
 
 Gabinet Tècnic 15
-d'Auditoria i Consultoria, s.a.
 
 4.3.6. —- Drets pendents de cobrament
 
@@ -782,7 +767,6 @@ estat aprovats pel Ple de l'AJUNTAMENT.
 <!-- pàgina 18 -->
 
 Gabinet Tècnic 16
-d'Auditoria i Consultoria, s.a.
 
 i
 
@@ -830,7 +814,6 @@ de l'aplicada per AJUNTAMENT.
 
 // Gabinet Tècnic 17
 
-d'Auditoria i Consultoria, s.a.
 
 S - BALANÇ
 5.1. —- Deutors i Creditors no pressupostaris
@@ -859,7 +842,6 @@ comptablement imposicions a termini amb entitats de crèdit per un import de
 <!-- pàgina 20 -->
 
 Gabinet Tècnic 18
-d'Auditoria i Consultoria, s.a.
 
 5.3. - Immobilitzat
 De la revisió d'aquesta àrea cal remarcar:
@@ -898,7 +880,6 @@ euros.
 <!-- pàgina 21 -->
 
 Gabinet Tècnic 19
-d'Auditoria i Consultoria, s.a.
 
 6 - ANÀLISI DE LA SITUACIÓ ECONÒMICO-FINANCERA AL 31 DE
 DESEMBRE DE 2018
@@ -933,7 +914,6 @@ El Romanent de Tresoreria al 31 de desembre de 2018 es descriu a continuació:
 <!-- pàgina 22 -->
 
 Gabinet Tècnic
-d'Auditoria i Consultoria, s.a.
 
 Concepte
 
@@ -1022,7 +1002,6 @@ s'haurien d'imputar al capítol VI (Nota 4.2.3.3).
 <!-- pàgina 23 -->
 
 Gabinet Tècnic 21
-d'Auditoria i Consultoria, s.a.
 
 6.4
 
@@ -1130,7 +1109,6 @@ Magnituds ajustades 1.046 353 708
 <!-- pàgina 25 -->
 
 Gabinet Tècnic 23
-d'Auditoria i Consultoria, s.a.
 
 6.7 - Considerant les esmentades magnituds, les ratios financeres expressives de la
 
@@ -1165,7 +1143,6 @@ l'AJUNTAMENT es pot qualificat com a sanejada.
 
 Es Gabinet Tècnic 24
 
-d'Auditoria i Consultoria, s.a.
 
 7 —- EVOLUCIÓ EXPERIMENTADA PER LES PRINCIPALS MAGNITUDS
 DE L'ECONOMIA MUNICIPAL EN EL PERÍODE 2015 A 2018
@@ -1253,7 +1230,6 @@ posició d'equilibri o superàvit pressupostari.
 <!-- pàgina 28 -->
 
 Gabinei Tècnic 26
-d'Auditoria i Consultoria, s.a.
 
 — Complir la regla de la despesa, la qual es defineix com la variació de
 la despesa computable, respecte de la de l'any anterior, la qual no
@@ -1277,7 +1253,6 @@ Joan il Ferúàftídez
 /
 
 Gabinet Tècnic
-d'Auditoria i Consultoria, s.a.
 
 ANNEXOS
 

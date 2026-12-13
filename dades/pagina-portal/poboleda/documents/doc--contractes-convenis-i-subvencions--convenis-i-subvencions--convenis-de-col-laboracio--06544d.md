@@ -82,7 +82,6 @@ Els convenis interadministratius corresponen als signats entre dues o més admin
 L’article 57 de la LBRL en matèria de relacions interadministratives disposa en el seu apartat primer: _“1. La cooperació econòmica, tècnica i administrativa entre l’Administració local i les administracions de l’Estat i de les comunitats autònomes, tant en serveis locals com en assumptes d’interès comú, es desenvolupa amb caràcter voluntari, sota les formes i en els termes previstos en les lleis, i poden tenir lloc, en tot cas, mitjançant els consorcis o els convenis administratius que subscriguin._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sandra Anglès Lorca - DNI ** (SIG) el dia 14/06/2022 a les 11:00:53 i Josep Maria Díaz Franquet - DNI ** (SIG) el dia 14/06/2022 a les 11:05:22
 ```
 
@@ -119,7 +118,6 @@ A més, tal com disposa l’article 50.1 LRJSP, és un tràmit preceptiu per a l
 Tal i com s’indica als antecedents, consta a l’expedient memòria justificativa per la subscripció del conveni que es proposa, amb el redactat que s’adjunta/annexa com a esborrany de conveni. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sandra Anglès Lorca - DNI ** (SIG) el dia 14/06/2022 a les 11:00:53 i Josep Maria Díaz Franquet - DNI ** (SIG) el dia 14/06/2022 a les 11:05:22
 ```
 
@@ -146,7 +144,6 @@ Tot això, sense perjudici de la col·laboració i petició d’assistències t�
 en els termes que recull l’esborrany que s’adjunta al present informe-proposta. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sandra Anglès Lorca - DNI ** (SIG) el dia 14/06/2022 a les 11:00:53 i Josep Maria Díaz Franquet - DNI ** (SIG) el dia 14/06/2022 a les 11:05:22
 ```
 
@@ -179,14 +176,12 @@ Sandra Anglès Lorca
 Josep Maria Díaz Franquet 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sandra Anglès Lorca - DNI ** (SIG) el dia 14/06/2022 a les 11:00:53 i Josep Maria Díaz Franquet - DNI ** (SIG) el dia 14/06/2022 a les 11:05:22
 ```
 
 <!-- pàgina 6 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sandra Anglès Lorca - DNI ** (SIG) el dia 14/06/2022 a les 11:00:53 i Josep Maria Díaz Franquet - DNI ** (SIG) el dia 14/06/2022 a les 11:05:22
 ```
 
@@ -219,13 +214,11 @@ a) Convenis interadministratius signats entre dues o més administracions públi
 II. D’acord amb l’art. 48 de la _Llei 40/2015, d’1 d’octubre, de règim jurídic de les Administracions Públiques_ : “ _Les administracions públiques, els seus organismes públics i entitats de dret públic vinculats o dependents i les universitats públiques, en l’àmbit de les seves competències respectives, poden subscriure convenis amb subjectes de dret públic i privat, sense que això pugui suposar cessió de la titularitat de la competència_ ”. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sandra Anglès Lorca - DNI ** (SIG) el dia 14/06/2022 a les 11:00:53 i Josep Maria Díaz Franquet - DNI ** (SIG) el dia 14/06/2022 a les 11:05:22
 ```
 
 <!-- pàgina 8 -->
 
-LOGO DE CADA AJUNTAMENT 
 
 - III. De conformitat amb l’art.7 de la _Llei 33/2010, de l’1 d’octubre, de polítiques de joventut_ la competència en aquesta matèria és exclusiva de la Generalitat. Tanmateix, seguidament recull que els governs local si la Generalitat poden actuar en aquesta matèria de conformitat a la normativa vigent que li sigui aplicable. “SECCIÓ SEGONA 
 
@@ -254,13 +247,11 @@ Tot això, sense perjudici de la col·laboració i petició d’assistències t�
 **Art. 10** **<u>de la Llei 33/2010, de l’1 d’octubre, de polítiques de joventut:</u>** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sandra Anglès Lorca - DNI ** (SIG) el dia 14/06/2022 a les 11:00:53 i Josep Maria Díaz Franquet - DNI ** (SIG) el dia 14/06/2022 a les 11:05:22
 ```
 
 <!-- pàgina 9 -->
 
-LOGO DE CADA AJUNTAMENT 
 
 “/...d) Promocionar i fomentar la gestió conjunta dels serveis necessaris per a executar polítiques relacionades amb les persones joves entre els ens locals, tenint en compte les estructures de participació juvenil en l’àmbit local...” 
 
@@ -291,13 +282,11 @@ El resultat que es pretén assolir és:
 - donar als joves totes les oportunitats possibles per què siguin ciutadans amb tots els drets i amb tots els deures. En definitiva, intentar crear un marc que garanteixi la llibertat, la dignitat i el benestar de les persones joves per a construir un futur més just i més lliure. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sandra Anglès Lorca - DNI ** (SIG) el dia 14/06/2022 a les 11:00:53 i Josep Maria Díaz Franquet - DNI ** (SIG) el dia 14/06/2022 a les 11:05:22
 ```
 
 <!-- pàgina 10 -->
 
-LOGO DE CADA AJUNTAMENT 
 
 Per dur a terme l'objecte del present Conveni, les parts signatàries es comprometen al següent: 
 
@@ -340,13 +329,11 @@ L'eventual incompliment d’obligacions i compromisos donarà lloc al reintegram
 L'incompliment de les obligacions contingudes en el present conveni podrà, així mateix, donar lloc a una possible indemnització dels danys i perjudicis ocasionats, segons els procediments establerts en la legislació vigent. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sandra Anglès Lorca - DNI ** (SIG) el dia 14/06/2022 a les 11:00:53 i Josep Maria Díaz Franquet - DNI ** (SIG) el dia 14/06/2022 a les 11:05:22
 ```
 
 <!-- pàgina 11 -->
 
-LOGO DE CADA AJUNTAMENT 
 
 **QUARTA.** <u>Mecanismes de seguiment, vigilància i control d'execució del conveni.</u> 
 
@@ -385,13 +372,11 @@ El quòrum necessari per a la vàlida constitució de la comissió serà el de m
       2. Per a cadascuna de les partides que componen l'estat de despeses, una relació classificada de les despeses de l'activitat, amb identificació de la persona creditora i del document, el seu import, data d'emissió i, en el 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sandra Anglès Lorca - DNI ** (SIG) el dia 14/06/2022 a les 11:00:53 i Josep Maria Díaz Franquet - DNI ** (SIG) el dia 14/06/2022 a les 11:05:22
 ```
 
 <!-- pàgina 12 -->
 
-LOGO DE CADA AJUNTAMENT 
 
 seu cas, data de pagament. 
 
@@ -434,13 +419,11 @@ e) Per qualsevols altra causa prevista en les lleis.
 1. El present conveni de col·laboració té naturalesa administrativa conforme al que es disposa en el capítol VI del títol preliminar de la Llei 40/2015, d'1 d'octubre, de Règim Jurídic del Sector Públic. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sandra Anglès Lorca - DNI ** (SIG) el dia 14/06/2022 a les 11:00:53 i Josep Maria Díaz Franquet - DNI ** (SIG) el dia 14/06/2022 a les 11:05:22
 ```
 
 <!-- pàgina 13 -->
 
-LOGO DE CADA AJUNTAMENT 
 
 2. Les qüestions litigioses sorgides sobre la interpretació, modificació, resolució i efectes que poguessin derivar-se de l'aplicació del present Conveni , hauran de solucionar-se, de mutu acord, a través de la Comissió de Seguiment prevista en la clàusula 4.1. 
 
@@ -459,13 +442,11 @@ DOCUMENT SIGNAT ELECTRÒNICAMENT
 **L’alcalde de La Morera de Montsant, L’alcalde de Cornudella de Montsant** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sandra Anglès Lorca - DNI ** (SIG) el dia 14/06/2022 a les 11:00:53 i Josep Maria Díaz Franquet - DNI ** (SIG) el dia 14/06/2022 a les 11:05:22
 ```
 
 <!-- pàgina 14 -->
 
-LOGO DE CADA AJUNTAMENT 
 
 A Cornudella de Montsant, a ___ de ________________ de 2022. 
 
@@ -493,7 +474,6 @@ Les parts indicades es reconeixen mútua i recíprocament la capacitat legal suf
 
 <!-- pàgina 15 -->
 
-LOGO DE CADA AJUNTAMENT 
 
 - III. De conformitat amb l’art.7 de la _Llei 33/2010, de l’1 d’octubre, de polítiques de joventut_ la competència en aquesta matèria és exclusiva de la Generalitat. Tanmateix, seguidament recull que els governs local si la Generalitat poden actuar en aquesta matèria de conformitat a la normativa vigent que li sigui aplicable. “SECCIÓ SEGONA 
 
@@ -525,7 +505,6 @@ Tot això, sense perjudici de la col·laboració i petició d’assistències t�
 
 <!-- pàgina 16 -->
 
-LOGO DE CADA AJUNTAMENT 
 
 “/...d) Promocionar i fomentar la gestió conjunta dels serveis necessaris per a executar polítiques relacionades amb les persones joves entre els ens locals, tenint en compte les estructures de participació juvenil en l’àmbit local...” 
 
@@ -559,7 +538,6 @@ El resultat que es pretén assolir és:
 
 <!-- pàgina 17 -->
 
-LOGO DE CADA AJUNTAMENT 
 
 Per dur a terme l'objecte del present Conveni, les parts signatàries es comprometen al següent: 
 
@@ -601,7 +579,6 @@ L'eventual incompliment d’obligacions i compromisos donarà lloc al reintegram
 
 <!-- pàgina 18 -->
 
-LOGO DE CADA AJUNTAMENT 
 
 **QUARTA.** <u>Mecanismes de seguiment, vigilància i control d'execució del conveni.</u> 
 
@@ -641,7 +618,6 @@ El quòrum necessari per a la vàlida constitució de la comissió serà el de m
 
 <!-- pàgina 19 -->
 
-LOGO DE CADA AJUNTAMENT 
 
 seu cas, data de pagament. 
 
@@ -685,7 +661,6 @@ Seran causes de resolució:
 
 <!-- pàgina 20 -->
 
-LOGO DE CADA AJUNTAMENT 
 
 2. Les qüestions litigioses sorgides sobre la interpretació, modificació, resolució i efectes que poguessin derivar-se de l'aplicació del present Conveni , hauran de solucionar-se, de mutu acord, a través de la Comissió de Seguiment prevista en la clàusula 4.1. 
 

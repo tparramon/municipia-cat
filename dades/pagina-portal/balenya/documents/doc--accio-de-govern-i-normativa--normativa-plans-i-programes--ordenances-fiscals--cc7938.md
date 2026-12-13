@@ -78,7 +78,6 @@ L’Ajuntament no podrà condonar total ni parcialment les indemnitzacions i rei
 |Tarifa tercera:<br>a) Palomilles d’amarratge, per unitat  ...................................|................. 0,601012|
 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -112,7 +111,6 @@ Pals a la via pública, suport B.T .............................................
 
 1. La taxa s’exigirà en règim d’autoliquidació. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -142,7 +140,6 @@ No obstant, la no recepció del document de pagament esmentat no invalida l’ob
 
 3. Totes les actuacions de gestió i recaptació que dugui a terme l'Organisme de Gestió Tributària s'ajustaran al que preveu la normativa vigent i a la seva Ordenança General de 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -154,5 +151,4 @@ La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació
 
 vist i plau l’alcalde la secretària interventora, Tomàs Girvent i Oliva Maria Remei Sala i Leal 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

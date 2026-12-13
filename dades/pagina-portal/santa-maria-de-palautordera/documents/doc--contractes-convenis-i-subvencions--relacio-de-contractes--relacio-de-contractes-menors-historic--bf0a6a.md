@@ -46,7 +46,6 @@ Pàg. 1
 
 <!-- pàgina 2 -->
 
-Contractes menors - any 2011 
 
 |**_EMPRESES_**|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -72,11 +71,9 @@ Contractes menors - any 2011
 |ASSOCIACIÓ CULTURAL DOS<br>PER QUATRE|Cicle de Música Catalana_“Port Bo”_|1.300,00 €|0,00 €|1.300,00 €|01/08/2011|
 
 
-Pàg. 2
 
 <!-- pàgina 3 -->
 
-Contractes menors - any 2011 
 
 |**_EMPRESES_**<br>|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -99,11 +96,9 @@ Contractes menors - any 2011
 |COMERCIAL ILURO,SA|Nouquadre de bombes i derivació BAR.|553,50 €|99,63 €|653,13 €|05/10/2011|
 
 
-Pàg. 3
 
 <!-- pàgina 4 -->
 
-Contractes menors - any 2011 
 
 |**_EMPRESES_**<br>|**_Descripció_**<br>|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -119,11 +114,9 @@ Contractes menors - any 2011
 |MATERIALS SOLER|Contractació del subministrament de materials i maquinària per<br>les obres de manteniment de la xarxa d’aigua potable:<br>Subministrament material|9.471,71 €|1.704,91 €|11.176,62 €|19/10/2011|
 
 
-Pàg. 4
 
 <!-- pàgina 5 -->
 
-Contractes menors - any 2011 
 
 |**_EMPRESES_**<br>|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -149,16 +142,13 @@ Contractes menors - any 2011
 |RAMON LADO GONZÁLEZ|Convalidació de les despeses per a la realització de feines a la<br>via pública del camí dels Bruguers|2.932,72 €|527,89 €|3.460,61 €|28/12/2011|
 
 
-Pàg. 5
 
 <!-- pàgina 6 -->
 
-Contractes menors - any 2011 
 
 |**_EMPRESES_**|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
 |TALLERS PALAU|Convalidació de les despeses pel servei d’arreglar baranes,<br>posar xarxa lateral i portes accés tribuna i camp, en el camp de<br>futbol de la Font Martina|5.215,00 €|938,70 €|6.153,70 €|28/12/2011|
 
 
-Pàg. 6
 

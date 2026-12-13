@@ -66,7 +66,6 @@ Un cop el Secretari-Interventor ha comprovat l’existència del quòrum necessa
 
 <!-- pàgina 2 -->
 
-EXPEDIENT X2023000182 
 
 DOCUMENT ÒRGAN ACTA AJUNTAMENT Codi Segur de Verificació: 4f03abd2-1cf3-4701-ab68-4ea50af9c1d0Origen: Ciutadà SIGNATURES 1.- XAVIER SANTAMARÍA JELONCH (SIG), 20/12/2023 10:17 Identificador document original: ES_L01170031_2023_24426541 2.-  JORDI GARRIGA (R: P1700300E), 20/12/2023 10:20 Data d'impressió: 21/05/2025 12:52:05 Pàgina 2 de 17 
 
@@ -113,7 +112,6 @@ Llegits els acords d’alcaldia del 101/2023 al 110/2023, els assistents es done
 
 DOCUMENT ACTA Codi Segur de Verificació: 4f03abd2-1cf3-4701-ab68-4ea50af9c1d0 Origen: Ciutadà Identificador document original: ES_L01170031_2023_24426541 Data d'impressió: 21/05/2025 12:52:05 Pàgina 3 de 17 
 
-EXPEDIENT X2023000182 
 
 ÒRGAN AJUNTAMENT SIGNATURES 1.- XAVIER SANTAMARÍA JELONCH (SIG), 20/12/2023 10:17 2.-  JORDI GARRIGA (R: P1700300E), 20/12/2023 10:20 
 
@@ -150,7 +148,6 @@ EXPEDIENT X2023000182
 
 DOCUMENT ACTA Codi Segur de Verificació: 4f03abd2-1cf3-4701-ab68-4ea50af9c1d0 Origen: Ciutadà Identificador document original: ES_L01170031_2023_24426541 Data d'impressió: 21/05/2025 12:52:05 Pàgina 4 de 17 
 
-EXPEDIENT X2023000182 
 
 ÒRGAN AJUNTAMENT SIGNATURES 1.- XAVIER SANTAMARÍA JELONCH (SIG), 20/12/2023 10:17 2.-  JORDI GARRIGA (R: P1700300E), 20/12/2023 10:20 
 
@@ -195,7 +192,6 @@ simplificació de l'activitat administrativa de l'Administració de la Generalit
 
 DOCUMENT ACTA Codi Segur de Verificació: 4f03abd2-1cf3-4701-ab68-4ea50af9c1d0 Origen: Ciutadà Identificador document original: ES_L01170031_2023_24426541 Data d'impressió: 21/05/2025 12:52:05 Pàgina 5 de 17 
 
-EXPEDIENT X2023000182 
 
 SIGNATURES 1.- XAVIER SANTAMARÍA JELONCH (SIG), 20/12/2023 10:17 2.-  JORDI GARRIGA (R: P1700300E), 20/12/2023 10:20 
 
@@ -234,7 +230,6 @@ _“Per tot això considero que cal procedir amb la seva APROVACIÓ DEFINITIVA d
 
 <!-- pàgina 6 -->
 
-EXPEDIENT X2023000182 
 
 DOCUMENT ÒRGAN ACTA AJUNTAMENT Codi Segur de Verificació: 4f03abd2-1cf3-4701-ab68-4ea50af9c1d0Origen: Ciutadà SIGNATURES 1.- XAVIER SANTAMARÍA JELONCH (SIG), 20/12/2023 10:17 Identificador document original: ES_L01170031_2023_24426541 2.-  JORDI GARRIGA (R: P1700300E), 20/12/2023 10:20 Data d'impressió: 21/05/2025 12:52:05 Pàgina 6 de 17 
 
@@ -308,7 +303,6 @@ DOCUMENT ÒRGAN EXPEDIENT ACTA AJUNTAMENT X2023000182 Codi Segur de Verificació
 
 <!-- pàgina 8 -->
 
-EXPEDIENT X2023000182 
 
 DOCUMENT ÒRGAN ACTA AJUNTAMENT Codi Segur de Verificació: 4f03abd2-1cf3-4701-ab68-4ea50af9c1d0Origen: Ciutadà SIGNATURES 1.- XAVIER SANTAMARÍA JELONCH (SIG), 20/12/2023 10:17 Identificador document original: ES_L01170031_2023_24426541 2.-  JORDI GARRIGA (R: P1700300E), 20/12/2023 10:20 Data d'impressió: 21/05/2025 12:52:05 Pàgina 8 de 17 
 
@@ -351,7 +345,6 @@ DOCUMENT ÒRGAN ACTA AJUNTAMENT Codi Segur de Verificació: 4f03abd2-1cf3-4701-a
 
 DOCUMENT ACTA Codi Segur de Verificació: 4f03abd2-1cf3-4701-ab68-4ea50af9c1d0 Origen: Ciutadà Identificador document original: ES_L01170031_2023_24426541 Data d'impressió: 21/05/2025 12:52:05 Pàgina 9 de 17 
 
-EXPEDIENT X2023000182 
 
 ÒRGAN AJUNTAMENT SIGNATURES 1.- XAVIER SANTAMARÍA JELONCH (SIG), 20/12/2023 10:17 2.-  JORDI GARRIGA (R: P1700300E), 20/12/2023 10:20 
 
@@ -386,7 +379,6 @@ De l’altra, en Baltasar Navarro Martínez, la Montserrat Santonja i Cepero i B
 
 <!-- pàgina 10 -->
 
-EXPEDIENT X2023000182 
 
 DOCUMENT ÒRGAN ACTA AJUNTAMENT Codi Segur de Verificació: 4f03abd2-1cf3-4701-ab68-4ea50af9c1d0Origen: Ciutadà SIGNATURES 1.- XAVIER SANTAMARÍA JELONCH (SIG), 20/12/2023 10:17 Identificador document original: ES_L01170031_2023_24426541 2.-  JORDI GARRIGA (R: P1700300E), 20/12/2023 10:20 Data d'impressió: 21/05/2025 12:52:05 Pàgina 10 de 17 
 
@@ -423,7 +415,6 @@ En cas de venda o transmissió de la finca, el propietari farà coneixedor al co
 
 DOCUMENT ACTA Codi Segur de Verificació: 4f03abd2-1cf3-4701-ab68-4ea50af9c1d0 Origen: Ciutadà Identificador document original: ES_L01170031_2023_24426541 Data d'impressió: 21/05/2025 12:52:05 Pàgina 11 de 17 
 
-EXPEDIENT X2023000182 
 
 ÒRGAN AJUNTAMENT SIGNATURES 1.- XAVIER SANTAMARÍA JELONCH (SIG), 20/12/2023 10:17 2.-  JORDI GARRIGA (R: P1700300E), 20/12/2023 10:20 
 
@@ -501,7 +492,6 @@ DOCUMENT ACTA Codi Segur de Verificació: 4f03abd2-1cf3-4701-ab68-4ea50af9c1d0 O
 
 ÒRGAN AJUNTAMENT SIGNATURES 1.- XAVIER SANTAMARÍA JELONCH (SIG), 20/12/2023 10:17 2.-  JORDI GARRIGA (R: P1700300E), 20/12/2023 10:20 
 
-EXPEDIENT X2023000182 
 
 
 **Ajuntament d’Albanyà** 
@@ -537,7 +527,6 @@ Aquesta modificació es finança amb càrrec al Romanent de Tresoreria de l'exer
 
 DOCUMENT ACTA Codi Segur de Verificació: 4f03abd2-1cf3-4701-ab68-4ea50af9c1d0 Origen: Ciutadà Identificador document original: ES_L01170031_2023_24426541 Data d'impressió: 21/05/2025 12:52:05 Pàgina 14 de 17 
 
-EXPEDIENT X2023000182 
 
 ÒRGAN AJUNTAMENT SIGNATURES 1.- XAVIER SANTAMARÍA JELONCH (SIG), 20/12/2023 10:17 2.-  JORDI GARRIGA (R: P1700300E), 20/12/2023 10:20 
 
@@ -625,7 +614,6 @@ Per tot això, es proposa al Ple  el següent acord:
 
 <!-- pàgina 17 -->
 
-EXPEDIENT X2023000182 
 
 DOCUMENT ÒRGAN ACTA AJUNTAMENT Codi Segur de Verificació: 4f03abd2-1cf3-4701-ab68-4ea50af9c1d0Origen: Ciutadà SIGNATURES 1.- XAVIER SANTAMARÍA JELONCH (SIG), 20/12/2023 10:17 Identificador document original: ES_L01170031_2023_24426541 2.-  JORDI GARRIGA (R: P1700300E), 20/12/2023 10:20 Data d'impressió: 21/05/2025 12:52:05 Pàgina 17 de 17 
 

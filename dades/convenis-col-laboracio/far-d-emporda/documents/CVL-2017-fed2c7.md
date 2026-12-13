@@ -69,7 +69,6 @@ instrument més en la gestió dels residus municipals, tant per la fracció org�
 $
 
 ASUNTAMENT
-Consell Comarcal EL FAR D'EMPORDÀ
 
 de l'Alt Empordà
 
@@ -121,7 +120,6 @@ foment del compostatge casolà a l'Alt Empordà, amb la finalitat d'anar augment
 
 U)
 
-Consell Comarcal EL FAR D'EMPORDÀ
 
 de l'Alt Empordà
 progressivament el nombre de compostadors instal-lats a la comarca. L'ajuntament

@@ -82,7 +82,6 @@ P1714800H- c. Maj«, 2 -17178 Les Preses- Tel. 972 69 32 32- Fax. _9n_ 69 34 34-
 
 <!-- pàgina 2 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 1032-000004-2020 ...... llJIIES 1.- TCAT P Pere Vila Frigola - DNI •·-·-·• (Alcalde), 22104/2020 14:11 2.GENESYS. 2020DECR000026 2210412020 
 
@@ -150,7 +149,6 @@ P1714800H - c. Maj«, 2 -17178 Les Preses- Tel. 972 69 32 32 - Fax. _9n_ 69 34 3
 
 <!-- pàgina 3 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 2750-000001-2020 ...... llJIIES 1.- TCAT P Pere Vila Frigola - DNI •·-·-·• (Alcalde), 14104/2020 14:36 2.GENESYS. 2020DECR000025 1410412020 
 
@@ -218,7 +216,6 @@ Codi Segur de Verificació: 363fa340-ffee-4517-9a76-522c4197745b Origen: Adminis
 
 <!-- pàgina 5 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 1038-000003-2020 
 
@@ -266,7 +263,6 @@ P1714800H- C. Major, 2- 17178Les Preses- Tel. _9n_ 69 32 32- Fax.. 972 69 34 34-
 
 <!-- pàgina 6 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 1038-000003-2020 
 
@@ -308,7 +304,6 @@ P1714800H- C. Major, 2- 17178Les Preses- Tel. _9n_ 69 32 32- Fax. 972 69 34 34- 
 
 <!-- pàgina 7 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 1038-000003-2020 
 
@@ -370,7 +365,6 @@ Atés l'increment de defuncions produ'ides a Catalunya a causa de la malaltia Co
 
 <!-- pàgina 9 -->
 
-DEC """""'""' 
 
 ORGNI • SECRETARIA GENERAL 1 NTERVENCIO 
 
@@ -449,7 +443,6 @@ P1714800H- C. Major, 2- 17178Les Preses- Tel. _9n_ 69 32 32- Fax.. 972 69 34 34-
 
 <!-- pàgina 11 -->
 
-DEC """""'""' 
 
 ORGNI • SECRETARIA GENERAL 1 NTERVENCIO 
 
@@ -497,7 +490,6 @@ P1714800H - C. Major, 2-17178 Les Preses- Tel. 972 69 32 32- Fax. 972 69 34 34 -
 
 <!-- pàgina 12 -->
 
-DEC """""'""' 
 
 ORGNI • SECRETARIA GENERAL 1 NTERVENCIO 
 
@@ -547,7 +539,6 @@ P1714800H . C. Major, 2-17178 Les Preses. Tel. 972 69 32 32. Fax. 972 69 34 34 .
 
 <!-- pàgina 13 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 1376-000002-2020 
 
@@ -595,7 +586,6 @@ P1714800H- C. Major, 2-17178 Les Preses - Tel. 972 69 32 32- Fax. 972 69 34 34 -
 
 <!-- pàgina 14 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 1376-000002-2020 
 
@@ -643,7 +633,6 @@ P1714800H - C. Major, 2-17178 Les Preses- Tel. 972 69 32 32- Fax. 972 69 34 34- 
 
 <!-- pàgina 15 -->
 
-DEC """""'""' 
 
 ORGNI • SECRETARIA GENERAL 1 NTERVENCIO 
 
@@ -703,7 +692,6 @@ P1714800H - C. Major, 2-17178 Les Preses- Tel. 972 69 32 32- Fax. 972 69 34 34 -
 
 <!-- pàgina 16 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 1376-000002-2020 
 
@@ -741,7 +729,6 @@ P1714800H - C. Major, 2-17178 Les Preses- Tel. 972 69 32 32- Fax. 972 69 34 34 -
 
 <!-- pàgina 17 -->
 
-DEC """""'""' 
 
 ORGNI • SERVEIS ECONOMICS 1 TRESORERIA 
 

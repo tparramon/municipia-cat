@@ -28,10 +28,7 @@ NIF: P-4316000-A Entitat núm.4315890004
 
 <!-- pàgina 2 -->
 
-Ajuntament de
-Vallclara
 
-CONCA DE BARBERÀ
 
 8
 
@@ -102,11 +99,8 @@ NIF: P-4316000-A
 
 <!-- pàgina 3 -->
 
-Ajuntament de
 
-Vallclara
 
-CONCA DE BARBERÀ
 
 Biblioteca pública 0,00 0,00 0,00 0,00 0,00 0,00 0,00
 Tractament de residus 0,00 0,00 798,27 0,00 4.202,00 0,00 1.528,19 I
@@ -171,9 +165,7 @@ Entitat núm.4315890004
 <!-- pàgina 4 -->
 
 8 Ajuntament de
-Vallclara
 
-CONCA DE BARBERÀ
 
 Equipaments culturals 497,31 0,00 144,03 0,00 0,00 0,00
 Participar en la vigilància de
@@ -223,10 +215,7 @@ NIF: P-4316000-A Entitat núm.4315890004
 
 <!-- pàgina 5 -->
 
-Ajuntament de
-Vallclara
 
-CONCA DE BARBERÀ
 
 $
 
@@ -301,10 +290,7 @@ NIF: P-4316000-A
 
 8
 
-Ajuntament de
 
-Vallclara
-CONCA DE BARBERÀ
 Biblioteca pública 0,00 0,00 0,00 0,00 0,00 0,00 0,00
 Tractament de residus 0,00 0,00 798,27 0,00 4.202,00 0,00 1.528,19 3
 Protecció civil 0,00 0,00 0,00 0,00 0,00 0,00 0,00
@@ -366,9 +352,7 @@ NIF: P-4316000-A
 
 8 Ajuntament de
 
-Vallclara
 
-CONCA DE BARBERÀ
 
 Equipaments culturals 497,31 0,00 144,03 0,00 0,00 0,00 196,01). 837,36
 Participar en la vigilància de Gen

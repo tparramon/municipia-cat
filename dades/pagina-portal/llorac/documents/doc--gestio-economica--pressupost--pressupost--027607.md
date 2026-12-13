@@ -50,7 +50,6 @@ email: ajuntament@llorac.cat
 2 
 
 
-AJUNTAMENT DE LLORAC 
 
 En el Pressupost de l'Ajuntament, s'hi inclou l’expressió xifrada, conjunta i sistemàtica de les obligacions que, com a màxim, poden reconèixer i els drets que es preveuen liquidar durant l’exercici. 
 
@@ -91,7 +90,6 @@ email: ajuntament@llorac.cat
 3 
 
 
-AJUNTAMENT DE LLORAC 
 
 1.3. Vinculacions jurídiques 
 
@@ -171,7 +169,6 @@ Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà)
 5 
 
 
-AJUNTAMENT DE LLORAC 
 
 6. Les entitats locals regularan en les bases d'execució del pressupost l'òrgan competent per autoritzar el règim de transferències establert. 
 
@@ -208,7 +205,6 @@ Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà)
 6 
 
 
-AJUNTAMENT DE LLORAC 
 
 En el supòsit que els crèdits s'estimin insuficients, la Intervenció ha d’incoar un expedient en el qual es justifiqui l'efectivitat dels cobraments o la fermesa de compromís, així com l'aplicació pressupostària que ha de ser incrementada. 
 
@@ -255,7 +251,6 @@ email: ajuntament@llorac.cat
 7 
 
 
-AJUNTAMENT DE LLORAC 
 
 El romanent incorporat només pot ser utilitzat durant l'exercici de 2016, d'acord amb allò que estableix l'apartat 4 de l'article 47 mencionat. Al final de l'exercici s’ha d’anul·lar el romanent incorporat i no utilitzat. Aquesta limitació, i d'acord amb allò que preveu l'apartat 5 d'aquest article, no s’ha d’aplicar al romanent de crèdit que empari projectes finançats amb ingressos afectats, els quals s'han d'incorporar obligatòriament, llevat que es desisteixi de forma total o parcial d'iniciar o continuar l'execució de la despesa o que esdevingui impossible realitzar-la. 
 
@@ -296,7 +291,6 @@ email: ajuntament@llorac.cat
 8 
 
 
-AJUNTAMENT DE LLORAC 
 
 2. GESTIÓ PRESSUPOSTÀRIA I DESPESA PÚBLICA 
 
@@ -333,7 +327,6 @@ Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà)
 9 
 
 
-AJUNTAMENT DE LLORAC 
 
 # Base 18. L’autorització i disposició de despeses 
 
@@ -372,7 +365,6 @@ email: ajuntament@llorac.cat
 10 
 
 
-AJUNTAMENT DE LLORAC 
 
 II. La concessió de bestretes reintegrables. 
 
@@ -411,7 +403,6 @@ Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà)
 11 
 
 
-AJUNTAMENT DE LLORAC 
 
 Quan, per la naturalesa de la despesa, les fases d’autorització-disposició-reconeixement de l’obligació siguin simultànies, es podran acumular i es tramitaran el document comptable ADO. 
 
@@ -448,7 +439,6 @@ Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà)
 12 
 
 
-AJUNTAMENT DE LLORAC 
 
 Les nòmines mensuals fan la funció de document O, el qual s’ha de trametre a l'alcalde perquè n’ordeni el pagament. 
 
@@ -489,7 +479,6 @@ Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà)
 13 
 
 
-AJUNTAMENT DE LLORAC 
 
 Base 26. Ajuts a grups polítics d'aquest Ajuntament 
 
@@ -532,7 +521,6 @@ email: ajuntament@llorac.cat
 14 
 
 
-AJUNTAMENT DE LLORAC 
 
 de novembre, general de subvencions i el reglament de desenvolupament aprovat pel RD 887/2006, de 21 de juliol, pel qual s'aprova el reglament de la llei 38/2003, de 17 de novembre, General de Subvencions. 
 
@@ -663,7 +651,6 @@ email: ajuntament@llorac.cat
 17 
 
 
-AJUNTAMENT DE LLORAC 
 
 receptors de presentar el compte justificatiu en els terminis prèviament fixats per l'Alcaldia, generalment de tres mesos. No es podran expedir noves ordres de pagament a justificar pels mateixos conceptes pressupostaris a perceptors que encara tinguessin fons pendents de justificació. 
 
@@ -700,7 +687,6 @@ email: ajuntament@llorac.cat
 18 
 
 
-AJUNTAMENT DE LLORAC 
 
 Els perceptors d'aquests fons estan obligats a justificar l'aplicació de les quantitats percebudes al llarg de l'exercici pressupostari en què es constitueix la bestreta (article 190 del TRLRHL). En cap cas no es poden atendre amb càrrec als crèdits de bestreta de caixa fixa despeses individuals superiors a 1.000 €. 
 
@@ -737,7 +723,6 @@ Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà)
 19 
 
 
-AJUNTAMENT DE LLORAC 
 
 L’única justificació admesa és el “rebut” o document mercantil equiparable, que podrà ser en suport paper o per de mitjans electrònics, informàtics o telemàtics, sempre que es compleixin els requisits i garanties que s’estableixi per cada tipus d’operació, document i/o procediment. 
 
@@ -780,7 +765,6 @@ email: ajuntament@llorac.cat
 20 
 
 
-AJUNTAMENT DE LLORAC 
 
 Correspon a la Tresoreria, com a oficina encarregada de la custòdia de valors mobiliaris propietat de l'Ajuntament, cobrar puntualment cupons, censos, deixes i altres ingressos corresponents i informar diàriament a la intervenció de les actuacions realitzades per a la formalització oportuna. 
 
@@ -815,7 +799,6 @@ email: ajuntament@llorac.cat
 21 
 
 
-AJUNTAMENT DE LLORAC 
 
 del Consell de Ministres de 30/05/2008, pel que es dona aplicació a la previsió dels articles 152 i 147 de la Llei General Pressupostària respecte a l’exercici de la funció interventora. 
 
@@ -858,7 +841,6 @@ email: ajuntament@llorac.cat
 22 
 
 
-AJUNTAMENT DE LLORAC 
 
 En la fase O es contrauen tots els acords o decrets pels quals, amb el corresponent informe previ de la intervenció, es reconeguin i liquidin enfront de creditors determinats, amb càrrec als crèdits d’aquest pressupost. 
 
@@ -893,7 +875,6 @@ Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà)
 23 
 
 
-AJUNTAMENT DE LLORAC 
 
 # Base 55. Línies fonamentals del Pressupost 
 
@@ -928,7 +909,6 @@ Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà)
 24 
 
 
-AJUNTAMENT DE LLORAC 
 
 La ràtio trimestral d'operacions pagades de cada entitat i la seva sèrie històrica. 
 

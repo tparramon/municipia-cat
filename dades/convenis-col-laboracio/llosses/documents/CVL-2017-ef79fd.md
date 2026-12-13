@@ -84,9 +84,7 @@ aripolles.cat / 17500 RIPOLL — NIF: P6700004B
 
 FE
 ts
-Consell Comarcal Ripollès Desenvolupament
 
-del Ripollès
 
 de la Xarxa ltinerànnia que transcorren per la comarca del Ripollès en tres nivells de
 prioritat. Aquest document també conté el pressupost global, desglossat per partides,
@@ -138,9 +136,6 @@ C/PROGRÉS, 22 / TELÈFON 972 70 32 11 — FAX 972 70 26 54 — A/e: ceripollesE
 
 <!-- pàgina 3 -->
 
-R
-Consell Comarcal Ripollès Desenvolupament
-del Ripollès
 
 El Consell Comarcal també contractarà les obres de manteniment, la reposició de la
 senyalització vertical i el repintat de la senyalització horitzontal dels senders
@@ -189,13 +184,9 @@ En el cas que qualsevol de les parts que subscriuen aquest conveni decideixin la
 resolució anticipada hauran de comunicar-ho per escrit a les altres parts, amb un mes
 d'antelació.
 
-C/PROGRÉS, 22 / TELÈFON 972 70 32 11 — FAX 972 70 26 54 — A/e: ceripollesEripolles.cat / 17500 RIPOLL — NIF: P6700004B
 
 <!-- pàgina 4 -->
 
-R
-Consell Comarcal Ripollès Desenvolupament
-del Ripollès
 
 CINQUENA. - El Conveni subscrit en data 22 de setembre de 2014 resulta d'obligat
 compliment per totes les parts, en tot allò que no estigui expressament regulat en
@@ -215,9 +206,7 @@ Joan Manso i Bosoms Marta Arxé i Llagostera
 President Secretària accidental
 Per l'Agència de Desenvolupament Davant meu,
 
-del Ripollès
 
 Josep Maria Farrés i Penela Gerard Soldevila i Freixa
 President Secretari
 
-C/PROGRÉS, 22 / TELÈFON 972 70 32 11 — FAX 972 70 26 54 — A/e: ceripollesEripolles.cat / 17500 RIPOLL — NIF: P6700004B

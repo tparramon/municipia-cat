@@ -85,7 +85,6 @@ La Sra. Mercè VALLS QUEROL, portaveu del  grup municipal de Junts per Torà (JU
 
 La Sra. secretària li respon que tots els punts són urgents sinó no estarien en la convocatòria, i seguidament li justifica punt per punt, li diu que tenint en compte que provablement el mes de desembre no es convocaria cap ple ordinari, i que estan subjectes a terminis, a més molts estan interrelacionats com són els punts 5, 6 7  i 8;  ara bé, si considera que els punts no són urgents ja sap el que ha de fer. Respecte la convocatòria de plens extraordinaris, li respon que fins que no s’aprova el cartipàs amb el règim de sessions ordinàries, tots els plens són extraordinaris, i els que s’han fet fins ara són per motius específics, entre d’altres, per temes de disponibilitat d’agenda d’algun/a regidora, pels terminis en l’aprovació de documents tècnics, per l’aprovació d’una moció, 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -115,7 +114,6 @@ I el pressupost per administració resultat de la suma del PEC més el projecte,
 
 1.3.- Atès que en data 26 de juliol de 2019 es va crear pel Ple la Comissió de l’Aigua, la qual té caràcter de comissió informativa especial i que respon a un assumpte concret, concretament a 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -155,7 +153,6 @@ En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d�
 
 No n’hi ha atès que ja va ser explicat i dictaminat en la comissió de l’aigua. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -185,7 +182,6 @@ a) Les prestacions i indemnitzacions de la Seguretat Social.
 
 b) Les cotitzacions al sistema de la Seguretat Social a càrrec de l’ocupador. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -196,7 +192,6 @@ Atès que l’art. 3.Cinc del Reial Decret-llei 24/2018, de 21 de desembre, pel 
 
 Per a l’any 2019 els imports del complement de destí corresponent al nivell del lloc de treball que es desenvolupa, s’estableixen en les següents quanties referides a dotze mensualitats : 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -216,7 +211,6 @@ En conseqüència, es proposa al Ple de l’Ajuntament de Torà, l’aprovació 
 
 **TERCER** .-  Habilitar els mecanismes pressupostaris (transferències de crèdit entre partides) i d’altra índole necessaris per a fer efectiu aquest acord.” 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -252,7 +246,6 @@ El finançament es pot realitzar a càrrec del romanent líquid de tresoreria, a
 
 4. Cal tenir en compte l’article 165.1 del TRLRHL, amb relació als articles 3 i 11 de la Llei Orgànica 2/2012, de 27 d’abril, d’estabilitat pressupostària i sostenibilitat financera (LOEPSF). 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -297,7 +290,6 @@ El Sr. Alcalde explica la modificació del pressupost que s’ha d’adequar les
 
 La Sra. Mercè VALLS QUEROL, portaveu del grup municipal de Junts per Torà (JUNTS) pregunta a l’ Alcalde que li recordi quins camins hi ha en aquesta partida. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -331,7 +323,6 @@ _Primer.- L’estat d’execució a 31/12/2018 de les inversions financerament s
 
 _Durant l’any 2018 es va aprovar les següents actuacions com a IFS, per aplicar la distribució del superàvit de l’exercici 2017, acordant pel Ple de la Corporació la respectiva modificació del pressupost:_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -378,7 +369,6 @@ La Sra. Secretària explica que aquesta informació ja estava a la liquidació d
 
 **Acord:** El Ple de la corporació es dóna per assabentat de l’informe de la secretaria  interventora en relació a la distribució del superàvit de la liquidació de l’exercici 2018. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -408,7 +398,6 @@ _4. La disposició addicional setzena del Reial Decret Legislatiu 2/2004, de 5 d
 
 _5. L'apartat 13.3.1 de la Nota informativa sobre tutela financera dels ens locals en matèria d'estabilitat pressupostària i sostenibilitat financera de 4 d’abril de 2019 de la Direcció general de Política Financera, Assegurances i Tresor del Departament de la Vicepresidència i Economia i Hisenda de la Generalitat de Catalunya disposa, entre d'altres, que el romanent de tresoreria per a despeses generals positiu s'ha de destinar, en funció dels recursos líquids disponibles a sanejar les obligacions pendents d'aplicar al pressupost i al compliment dels compromisos de despesa assumits per l'existència de romanents de crèdits incorporables. Cal tenir present l’establert en l’apartat 13.3.2 referent al compliment del termini legal de pagament a proveïdors i l’apartat 13.4 en relació al destí del romanent de tresoreria per a despeses generals de signe positiu per l’import màxim de la capacitat de finançament generada en l’exercici liquidat._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -444,7 +433,6 @@ _5. La previsió d'estabilitat de la liquidació de l'exercici 2019 és de 214.4
 
 **_Ajuntaments subjectes a l’art. 32 LOEPSF_** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -490,7 +478,6 @@ _Per la qual cosa, les_ **_dates límits relatives a inversions financerament so
 |_Reconeixement obligació_**_(O)_**|_abans 31/12/2019_|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -534,7 +521,6 @@ _Essent les dates que som és recomanable que les IFS voluntàries es destinin a
 
 _Seguidament cal efectuar l’anàlisi de l’estat d’execució de les IFS procedents de la distribució del superàvit del 2017._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -575,7 +561,6 @@ _Tenint en compte que abans de finalitzar el 31/12/2018 no es va poder efectuar 
 
 _Així mateix aquesta intervenció posa de manifest que si es preveu que a 31/12/2019 les IFS procedents de la distribució del superàvit 2017 no estaran en fase O, despesa reconeguda, també s’hauria d’efectuar una amortització anticipada, per l’import de despesa autoritzada però no reconeguda, abans de finalitzar 31/12/2019. Amb la qual cosa, caldria aprovar la modificació del_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 17 -->
 
@@ -599,7 +584,6 @@ _No obstant, l’alcaldia decidirà allò que cregui oportú.”_
 
 # **Intervencions:** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 18 -->
 
@@ -636,7 +620,6 @@ Vista la memòria econòmica que consta a l’expedient de les Inversions financ
 
 2.  Segons la normativa d’hisendes locals i el RD 500/90, quan s'hagi de realitzar alguna despesa que no pugui demorar-se fins a l'exercici següent i en el pressupost de la corporació no hi hagi crèdit, o sigui insuficient o no ampliable, el president ha d'ordenar la incoació de l'expedient de concessió de crèdit extraordinari o de suplement de crèdit. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 19 -->
 
@@ -674,7 +657,6 @@ No hi ha comentaris està explicat al punt precedent.
 
 # **<u>8.- APROVACIÓ, SI ESCAU, DE LA MODIFICACIÓ NÚM. 5/2019 DEL PRESSUPOST DE L’EXERCICI 2019 MITJANÇANT SUPLEMENT DE CRÈDIT I/O CRÈDIT EXTRAORDINARI (APLICACIÓ DEL SUPERÀVIT PRESSUPOSTARI)</u>** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 20 -->
 
@@ -708,7 +690,6 @@ _Per tant, PROPOSO al Ple l’adopció de l’acord següents_ **_ACORDS:_**
 
 **_SEGON.-_** _El detall de la modificació es:_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 21 -->
 
@@ -748,7 +729,6 @@ No hi ha comentaris està explicat en el punt 6.
 
 _“APROVACIÓ DEL CONVENI DE COL·LABORACIÓ ENTRE EL CONSELL COMARCAL DE LA_ _<u>SEGARRA I L’AJUNTAMENT DE TORÀ PER LA PRESTACIÓ DE LES FUNCIONS DEL DELEGAT DE PROTECCIÓ DE DADES.</u>_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 22 -->
 
@@ -782,7 +762,6 @@ _L’Ajuntament de Torà, representat pel seu alcalde, l’il·lm., Senyor Magí
 
 _El Reglament General de Protecció de Dades de la Unió Europea (RGPD) ha introduït novetats molt importants, d’entre les quals cal destacar la necessitat que els responsables i encarregats del tractament de dades de caràcter personal hauran de designar un Delegat de protecció de dades, en els supòsits que el propi Reglament així ho determini. Les corporacions públiques són_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 23 -->
 
@@ -800,7 +779,6 @@ _El Consell Comarcal disposa de personal que ha realitzat la formació en matèr
 
 **_3._** _D’altra banda, l’article 11 de la Llei 40/2015, d’1 d’octubre, de Règim jurídic del sector públic preveu que la realització d’activitats de caràcter material o tècnic de la competència dels òrgans administratius, els organismes o les entitats públiques pot ésser encarregada a altres òrgans, organismes o entitats públiques de la mateixa administració o d’una altra de diferent, sempre que entre les seves competències hi hagi aquestes activitats, per raons d’eficàcia o quan no es tinguin els mitjans tècnics idonis per dur-la a terme. Així mateix, l’apartat 3.b) d’aquest article preveu que_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 24 -->
 
@@ -842,7 +820,6 @@ _Aquestes funcions genèriques del delegat de protecció de dades es poden concr
 
 - _Contractació d’encarregats de tractament, inclòs el contingut dels contractes o actes jurídics que regulin la relació responsable-encarregat._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 25 -->
 
@@ -896,7 +873,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 - _Determinació de la necessitat de realitzar avaluacions d’impacte sobre la protecció de dades._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 26 -->
 
@@ -938,7 +914,6 @@ _La durada d’aquest conveni és d’un any, amb tot es podrà prorrogar anualm
 
 # **_Cinquè. Modificació del conveni_** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 27 -->
 
@@ -992,7 +967,6 @@ _La Legislació aplicable a l'assumpte és la següent:_
 
 - _Els articles 9 i ss, 47 i ss, 140 i ss de la Llei 40/2015, d'1 d'octubre, de Règim Jurídic del Sector Públic._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 28 -->
 
@@ -1030,5 +1004,4 @@ Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU
 
 Essent les 22:30 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

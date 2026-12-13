@@ -42,7 +42,6 @@ Pàgina 1 de 8
 
 DOCUMENT SENTENC Codi Segur de Verificació: 373fce49-12e3-4816-b47f-1b28ccef9f7a Origen: Administració Identificador document original: ES_L01081000_2022_1986695 Data d'impressió: 03/11/2023 14:31:27 Pàgina 2 de 8 
 
-EXPEDIENT X2022000002 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -62,17 +61,13 @@ Por su parte el consistorio demandado defiende la validez de la resolución impu
 **SEGUNDO** .- Expuestas las posiciones de las partes conviene precisar algunos antecedente judiciales de interés para la resolución del presente caso. De este modo contra el decreto de pago del ejercicio 2015 la parte interpuso recurso que fue conocido por el Juzgado de lo Contencioso – Administrativo nº 6 de Barcelona que dictó la sentencia desestimatoria nº 176/2020 de 20 de octubre; esa resolución fue confirmada por el Tribunal Superior de Justicia de Catalunya en fecha 29 de octubre de 2021; contra el decreto de pago del ejercicio 2016 la parte presentó recurso del que conoció el Juzgado de lo Contencioso – Administrativo nº 3 de Barcelona dictándose sentencia con fecha 17 de mayo de 2019 desestimatoria de sus pretensiones; esa sentencia fue confirmada por la Sentencia del Tribunal Superior de Justicia de Catalunya de 21 de enero de 2021; contra el decreto de alcaldía por el que se deniega la solicitud para la devolución de los últimos cuatro años como ingresos indebidos, el Juzgado de lo Contencioso – Administrativo nº 10 de Barcelona dictó la sentencia de 8 de octubre de 2018 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 2 de 8
 
 <!-- pàgina 3 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT SENTENC Codi Segur de Verificació: 373fce49-12e3-4816-b47f-1b28ccef9f7a Origen: Administració Identificador document original: ES_L01081000_2022_1986695 Data d'impressió: 03/11/2023 14:31:27 Pàgina 3 de 8 
 
-EXPEDIENT X2022000002 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -90,17 +85,13 @@ _La quantitat esmentada en el paràgraf anterior s'abonarà igualment l'any de c
 _Sobre la interpretación de esta cláusula, la Sentencia de esta Sala, Sección Tercera, núm. 176/2021, de 20 de enero, dictada respecto a un ejercicio posterior sobre este mismo convenio, indicaba que las aportaciones pactadas no tienen en absoluto nada que ver con el régimen de_ 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 3 de 8
 
 <!-- pàgina 4 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT SENTENC Codi Segur de Verificació: 373fce49-12e3-4816-b47f-1b28ccef9f7a Origen: Administració Identificador document original: ES_L01081000_2022_1986695 Data d'impressió: 03/11/2023 14:31:27 Pàgina 4 de 8 
 
-EXPEDIENT X2022000002 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -116,17 +107,13 @@ _Consta en el expediente administrativo que el 29 de diciembre de 2.014 la apela
 _En inspección practicada por los servicios técnicos municipales ya el día 28 de enero de 2.015 se observó que se estaban efectuando obras de clausura del depósito controlado para la clausura de las fases 0, 1 y 2 y se estaba en fase de preclausura del resto del ámbito del vertedero, de forma que, aunque el vertedero había sido cerrado a la entrada de nuevos_ 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 4 de 8
 
 <!-- pàgina 5 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT SENTENC Codi Segur de Verificació: 373fce49-12e3-4816-b47f-1b28ccef9f7a Origen: Administració Identificador document original: ES_L01081000_2022_1986695 Data d'impressió: 03/11/2023 14:31:27 Pàgina 5 de 8 
 
-EXPEDIENT X2022000002 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -148,9 +135,7 @@ _Llegados a este punto hay que recordar que la Directiva 1999/31/CE, del Consejo
 _Configuran las líneas básicas de su regulación la clasificación de los vertederos en tres categorías, la definición de los tipos de residuos aceptables en cada una de dichas categorías, el establecimiento de una serie de requisitos técnicos exigibles a las instalaciones, la obligación de gestionar los vertederos después de su clausura y una nueva estructura e imputación de los costes de las actividades de vertido de residuos._ 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 5 de 8
 
 <!-- pàgina 6 -->
 
@@ -158,7 +143,6 @@ Pàgina 5 de 8
 
 DOCUMENT SENTENC Codi Segur de Verificació: 373fce49-12e3-4816-b47f-1b28ccef9f7a Origen: Administració Identificador document original: ES_L01081000_2022_1986695 Data d'impressió: 03/11/2023 14:31:27 Pàgina 6 de 8 
 
-EXPEDIENT X2022000002 
 
 
 _En aplicación de esa Directiva se aprobó la Ley 10/1998, de 21 de abril, de Residuos, y en desarrollo de la misma, el artículo 14 del Decreto 1481/2001, de 27 de diciembre, establece:_ 
@@ -178,17 +162,13 @@ _De ahí que, no habiendo presentado la actora la resolución de la ACR que acue
 Y por último, sin desconocer el resto de resoluciones judiciales recaídas en procedimientos con el mismo objeto que el presente, conviene citar la reciente sentencia nº 84/2022 de 11 de marzo dictada por el Juzgado de lo Contencioso Administrativo n° 5 de Barcelona, que conoce del recurso contra el requerimiento de pago de los ejercicios 2017 a 2020, en base al convenio de 1 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 6 de 8
 
 <!-- pàgina 7 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT SENTENC Codi Segur de Verificació: 373fce49-12e3-4816-b47f-1b28ccef9f7a Origen: Administració Identificador document original: ES_L01081000_2022_1986695 Data d'impressió: 03/11/2023 14:31:27 Pàgina 7 de 8 
 
-EXPEDIENT X2022000002 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -214,17 +194,13 @@ Así lo acuerdo, mando y firmo.
 La Magistrada 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 7 de 8
 
 <!-- pàgina 8 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT SENTENC Codi Segur de Verificació: 373fce49-12e3-4816-b47f-1b28ccef9f7a Origen: Administració Identificador document original: ES_L01081000_2022_1986695 Data d'impressió: 03/11/2023 14:31:27 Pàgina 8 de 8 
 
-EXPEDIENT X2022000002 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -244,7 +220,5 @@ En relación con el tratamiento de datos con fines jurisdiccionales, los derecho
 Todo ello conforme a lo previsto en el Reglamento EU 2016/679 del Parlamento Europeo y del Consejo, en la Ley Orgánica 3/2018, de 6 de diciembre, de protección de datos personales y garantía de los derechos digitales y en el Capítulo I Bis, del Título III del Libro III de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial. 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 8 de 8
 

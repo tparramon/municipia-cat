@@ -52,7 +52,6 @@ No obstant, per Secretaria Intervenció s’explica als regidors que des de l’
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 # **2. INFORMES D’ALCALDIA** 
@@ -87,7 +86,6 @@ Això porta a parlar de les finques comunals ocupades per particulars ja amb emp
 
 <!-- pàgina 3 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 rebre el 1r PREMI EN ADMINISTRACIÓ ELECTRÒNICA. Es va entregar a Barcelona i és compartit amb Preixens, com a municipis de Catalunya amb menys de 500 habitants que tenen la web habilitada per a dur a terme tràmits administratius. 
@@ -132,7 +130,6 @@ _L’article 23 queda redactat de la següent manera:_
 
 <!-- pàgina 4 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 _“El Director general serà nomenat pel Consell d’Administració a proposta del President i tindrà la condició de personal laboral d’Alta Direcció”._ 
@@ -175,7 +172,6 @@ _29.2 El Consorci es sotmet als terminis d’aprovació de comptes, d’aprovaci
 
 <!-- pàgina 5 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 _29.3 Les bases d'execució del pressupost regularan la gestió pressupostària pel que fa, entre d'altres, a les competències per a l'autorització o disposició de despeses, als dipòsits del fons i persones autoritzades per al seu moviment i a l'operatòria en pagaments. Tots els actes, documents i expedients de l’Administració del Consorci i de totes les entitats depenents d’aquest, amb independència de la seva naturalesa jurídica, de la que se’n derivin drets i obligacions de contingut econòmic estaran subjectes al control i la fiscalització interna per la Intervenció del Consorci en els termes establerts als articles 213 a 222 de Real Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la llei reguladora de les hisendes locals._ 
@@ -222,7 +218,6 @@ _L’article 33 queda redactat de la següent manera:_
 
 <!-- pàgina 6 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 _3. Per impossibilitat legal o material de complir les seves finalitats._ 
@@ -257,7 +252,6 @@ Atès que l’acord d’aprovació de la modificació dels estatuts proposada s�
 
 <!-- pàgina 7 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 # **A C O R D S:** 
@@ -286,7 +280,6 @@ Tenint en compte que els serveis jurídics municipals van emetre un informe jur�
 
 <!-- pàgina 8 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 **PRIMER. Desestimar el recurs de reposició presentat per la Sra. T. C. C.** en data 29 de desembre de 2014 contra l’acord de ple de 20 de novembre de 2014 pels següents motius (donant resposta a cadascun dels fets i fonaments del recurs): 
@@ -311,7 +304,6 @@ Els informes són preceptius i no vinculants. S’obtingué resposta de la Gener
 
 <!-- pàgina 9 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 - Setè. No té sentit dir que “queda acreditada PLENAMENT la titularitat pública del camí ja que l’ajuntament en cap moment ha tingut cap prova d’això. 

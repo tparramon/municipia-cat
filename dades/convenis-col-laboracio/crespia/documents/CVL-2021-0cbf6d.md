@@ -55,7 +55,6 @@ Ambdues parts es reconeixen mútuament  la capacitat i competència suficient pe
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 2 de 61 
 
-EXPEDIENT X2020001250 
 
 - SIGNATURES 1.- QUER BOSCH FRANCESC XAVIER (Alcalde de CrespiÃ ), 23/06/2021 15:14 
 
@@ -91,7 +90,6 @@ L’objecte d’aquest conveni és regular l´exercici, per part del Consell Com
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 3 de 61 
 
@@ -158,7 +156,6 @@ Les  instal·lacions assignades per a les principals fraccions recollides són:
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 4 de 61 
 
@@ -216,7 +213,6 @@ La delegació inclou les funcions a realitzar pel Consell Comarcal següents:
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 5 de 61 
 
@@ -264,7 +260,6 @@ La delegació de la competència sancionadora comporta la cessió al Consell Com
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 6 de 61 
 
@@ -300,7 +295,6 @@ El Consell Comarcal del Pla de l’Estany gestionarà els ingressos econòmics o
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 7 de 61 
 
@@ -348,7 +342,6 @@ Es podrà constituir a sol·licitud de l’Ajuntament Crespià, una comissió mi
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 8 de 61 
 
@@ -394,7 +387,6 @@ En el cas que sigui el Consell Comarcal del Pla de l’Estany qui vulgui desisti
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 9 de 61 
 
@@ -430,7 +422,6 @@ El Consell Comarcal tractarà les dades en concepte d’encarregat del tractamen
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -470,7 +461,6 @@ El Consell Comarcal farà pública la  delegació al BOPG, sens perjudici que l�
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 11 de 61 
 
@@ -496,7 +486,6 @@ I, com a prova de conformitat amb el contingut d’aquest conveni el signen elec
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -547,7 +536,6 @@ SIGNATURES 1.- QUER BOSCH FRANCESC XAVIER (Alcalde de CrespiÃ ), 23/06/2021 15:
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 13 de 61 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -596,7 +584,6 @@ SIGNATURES 1.- QUER BOSCH FRANCESC XAVIER (Alcalde de CrespiÃ ), 23/06/2021 15:
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -627,7 +614,6 @@ SIGNATURES 1.- QUER BOSCH FRANCESC XAVIER (Alcalde de CrespiÃ ), 23/06/2021 15:
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 15 de 61 
 
@@ -679,7 +665,6 @@ Les previsions de caràcter econòmic, es determinen segons el període de vigè
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 16 de 61 
 
@@ -805,7 +790,6 @@ El tractament del residu verd i la fusta es realitza a través d’una empresa e
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 18 de 61 
 
@@ -860,7 +844,6 @@ Pel que fa al servei de tractament i/o valorització de residus voluminosos proc
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 19 de 61 
 
@@ -911,7 +894,6 @@ El servei de recollida de residus previst per aquest municipi que s’ha d’ins
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 20 de 61 
 
@@ -948,7 +930,6 @@ El detall del model de recollida per a cada nucli és el que apareix a la taula 
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -996,7 +977,6 @@ Un cop adjudicat el nou contracte s’actualitzarà el repartiment.
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -1046,7 +1026,6 @@ El tractament de la matèria orgànica es realitza a la planta de compostatge de
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 23 de 61 
 
@@ -1098,7 +1077,6 @@ Aquests conceptes fan referència als imports derivats de la venda del paper i e
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 24 de 61 
 
@@ -1138,7 +1116,6 @@ ANNEX 1. PRESTACIÓ DEL NOU SERVEI DE RECOLLIDA I TRANSPORT DE RESIDUS
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 25 de 61 
 
@@ -1176,7 +1153,6 @@ Representa com a màxim el 15% del total del pes dels residus que generem diàri
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 26 de 61 
 
@@ -1254,7 +1230,6 @@ Els usuaris d’aquest servei són:
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -1332,7 +1307,6 @@ e. 4.206 habitants de Porqueres
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 28 de 61 
 
@@ -1392,7 +1366,6 @@ Altres condicions del servei a tenir en compte:
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 29 de 61 
 
@@ -1440,7 +1413,6 @@ L'operativa bàsica del servei consisteix en el següent:
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 30 de 61 
 
@@ -1472,7 +1444,6 @@ Caldrà que l’adjudicatari apliqui els criteris de qualitat descrits a continu
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 31 de 61 
 
@@ -1508,7 +1479,6 @@ Normativa per Es limitarà a un volum de 80 litres per les restes vegetals de mi
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 32 de 61 
 
@@ -1541,7 +1511,6 @@ SIGNATURES 1.- QUER BOSCH FRANCESC XAVIER (Alcalde de CrespiÃ ), 23/06/2021 15:
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -1581,7 +1550,6 @@ Material: Es considera la fracció tèxtil sanitari d’activitats econòmiques,
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -1637,7 +1605,6 @@ La tipologia d’incidències a registrar haurà de ser de com a mínim:
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 35 de 61 
 
@@ -1691,7 +1658,6 @@ I per una altra ruta:
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 36 de 61 
 
-EXPEDIENT X2020001250 
 
 SIGNATURES 
 
@@ -1740,7 +1706,6 @@ Per Cap d’Any i la nit de Nadal es realitzarà el servei en un horari i/o dia 
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -1762,7 +1727,6 @@ _1.2.7.1. RECOLLIDA PORTA A PORTA DE FRACCIÓ FORM I ENVASOS_
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -1797,7 +1761,6 @@ _1.2.7.2. RECOLLIDA PORTA A PORTA DE FRACCIÓ FORM I PAPER I CARTRÓ_
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -1839,7 +1802,6 @@ SIGNATURES 1.- QUER BOSCH FRANCESC XAVIER (Alcalde de CrespiÃ ), 23/06/2021 15:
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -1884,7 +1846,6 @@ SIGNATURES
 
 DOCUMENT Conveni 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -1922,7 +1883,6 @@ SIGNATURES 1.- QUER BOSCH FRANCESC XAVIER (Alcalde de CrespiÃ ), 23/06/2021 15:
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -1954,7 +1914,6 @@ _1.2.7.7. RECOLLIDA PORTA A PORTA COMERCIAL EXCLUSIU DE LA FRACCIÓ RESTA_
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -2014,7 +1973,6 @@ Inicialment, es preveu codificar el tancament de les dues fraccions mitjançant 
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 44 de 61 
 
@@ -2070,7 +2028,6 @@ En cas de detectar una bossa impròpia de la fracció, serà reservada per tal q
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -2114,7 +2071,6 @@ _1.3.6.2. RECOLLIDA DE LA FRACCIÓ ORGÀNICA I PAPER I CARTRÓ_
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 46 de 61 
 
@@ -2150,7 +2106,6 @@ _1.3.6.3. RECOLLIDA DE FRACCIÓ RESTA_
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 47 de 61 
 
@@ -2200,7 +2155,6 @@ SIGNATURES 1.- QUER BOSCH FRANCESC XAVIER (Alcalde de CrespiÃ ), 23/06/2021 15:
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -2229,7 +2183,6 @@ SIGNATURES 1.- QUER BOSCH FRANCESC XAVIER (Alcalde de CrespiÃ ), 23/06/2021 15:
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -2280,7 +2233,6 @@ DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c7307
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -2302,7 +2254,6 @@ SIGNATURES 1.- QUER BOSCH FRANCESC XAVIER (Alcalde de CrespiÃ ), 23/06/2021 15:
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -2349,7 +2300,6 @@ Finalitzada la fira, l’adjudicatari procedirà a la retirada per separat de ca
 
 DOCUMENT Conveni 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -2380,7 +2330,6 @@ Aquest servei consisteix en la realització de les reparacions de **DESCRIPCIÓ 
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -2448,7 +2397,6 @@ L’adjudicatari haurà d’aportar, com a mínim, el següent utillatge a l’i
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -2506,7 +2454,6 @@ Caldrà que els contenidors compleixin les següents especificacions mínimes:
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 55 de 61 
 
@@ -2562,7 +2509,6 @@ _1.5.2.2. TIPOLOGIA I QUANTITAT_ El nombre i les dimensions dels contenidors que
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 56 de 61 
 
@@ -2603,7 +2549,6 @@ Haurà de preveure que els contenidors disposin de les següents característiqu
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 57 de 61 
 
@@ -2657,7 +2602,6 @@ Caldrà que el subministrament de materials s’hagi realitzat íntegrament aban
 
 ÒRGAN 
 
-EXPEDIENT X2020001250 
 
 SERVEIS GENERALS SECRETARIA 
 
@@ -2725,7 +2669,6 @@ En aquest cas la implantació serà progressiva:
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 59 de 61 
 
@@ -2791,7 +2734,6 @@ Els licitadors podran reservar alguns contenidors retirats de la via pública pe
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 60 de 61 
 
@@ -2838,7 +2780,6 @@ En aquest apartat es descriuen els vehicles que estan en servei actualment i que
 
 ÒRGAN SERVEIS GENERALS SECRETARIA 
 
-EXPEDIENT X2020001250 
 
 DOCUMENT Conveni Codi Segur de Verificació: 36cd740d-9bb1-423e-8131-042574c73074 Origen: Administració Identificador document original: ES_L06090026_2021_1738337 Data d'impressió: 06/07/2021 10:05:06 Pàgina 61 de 61 
 

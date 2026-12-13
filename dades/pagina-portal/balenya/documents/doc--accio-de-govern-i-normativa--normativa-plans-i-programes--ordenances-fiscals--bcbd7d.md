@@ -76,7 +76,6 @@ Les exempcions previstes a les lletres f) i g) no seran aplicables als subjectes
 
 - i) Els tractors, remolcs i semiremolcs i maquinària proveïts de la Cartilla d’Inspecció Agrícola. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -100,7 +99,6 @@ Per tal d’acreditar que es reuneixen les condicions per obtenir la bonificaci�
 
 En cap cas les bonificacions establertes en aquest punt seran acumulables, aplicant-se la de major quantia. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -134,7 +132,6 @@ C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: ba
 |**E) Remolcs i semiremolcs arrossegatsper vehicles de tracció mecànica**||
 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -168,7 +165,6 @@ Llevat de determinació legal en contra, per a la determinació de les diverses 
 
 Tanmateix, en el supòsit de renúncia del vehicle en favor de l’Ajuntament de la imposició per al seu posterior desballestament, es prendrà com a data de la baixa, la de la recepció per part de l’Ajuntament. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -194,7 +190,6 @@ Quan l’adquisició tingui lloc en un altre exercici, correspondrà a l’adqui
 
 1. En el cas de vehicles ja matriculats o declarats aptes per a la matriculació, el pagament de les quotes anuals de l’impost es realitzarà en el període de cobrament que es fixarà cada any i que es farà públic mitjançant els corresponents edictes al Butlletí Oficial de la 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -224,7 +219,6 @@ En cas de no aportar dins el termini assenyalat la documentació indicada, l’O
 
 5. Als efectes de complir amb el que s’estableix a l’article 8.4 d’aquesta ordenança, l’ORGT comunicarà a la Prefectura Provincial de Trànsit, per mitjans telemàtics i abans del dia 1 de gener de cada exercici, els rebuts impagats de l’any  en curs. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -252,7 +246,6 @@ Aquesta ordenança fiscal, aprovada pel Ple en sessió celebrada a Balenyà el d
 
 # **Disposició addicional primera. Beneficis fiscals concedits a l’empara de la present ordenança** 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 9 -->
 
@@ -266,5 +259,4 @@ Les modificacions produïdes per Llei de Pressupostos Generals de l’Estat o al
 
 Vist i plau, L’alcaldessa La secretària interventora Anna Magem i Marsó, Miriam Menéndez Galceran, 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

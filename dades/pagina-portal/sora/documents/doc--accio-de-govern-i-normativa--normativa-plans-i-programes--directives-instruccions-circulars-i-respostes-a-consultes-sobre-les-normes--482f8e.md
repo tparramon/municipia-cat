@@ -40,11 +40,9 @@ Instrucció interna per a la regulació de la IA a l’Ajuntament de Sora Març 
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-INSTRUCCIONS (TD01-015): **INSTRUCCIÓ IA SORA** 
 
 SIGNATURES El document ha estat signat per : 
 
@@ -99,11 +97,9 @@ Pàgina 2 de 16
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-INSTRUCCIONS (TD01-015): **INSTRUCCIÓ IA SORA** 
 
 SIGNATURES El document ha estat signat per : 
 
@@ -127,15 +123,12 @@ Codi per a validació: **1HU1Z-92KKK-5QYMO Pàgina 3 de 16**
 |Disposició final única. Entrada en vigor ...............................................................................................................16|
 
 
-Pàgina 3 de 16
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-INSTRUCCIONS (TD01-015): **INSTRUCCIÓ IA SORA** 
 
 SIGNATURES 
 
@@ -191,15 +184,12 @@ Amb aquesta iniciativa, l’Ajuntament de Sora reafirma el seu compromís amb un
 
    - c) Garantir el compliment de la normativa de protecció de dades personals i la qualitat de la informació utilitzada en l’entrenament dels sistemes. 
 
-Pàgina 4 de 16
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-INSTRUCCIONS (TD01-015): **INSTRUCCIÓ IA SORA** 
 
 SIGNATURES 
 
@@ -251,15 +241,12 @@ Els sistemes de IA utilitzats en l’àmbit municipal han de complir amb els seg
 
 - b) Principi de confiança. L'Ajuntament ha de garantir que l'ús d’aquests sistemes i la prestació de serveis digitals assegurin la identitat, integritat, conservació i, si s'hi correspon, la confidencialitat de la informació i les transaccions que es duguin a terme mitjançant mitjans electrònics, especialment en relació amb la protecció de dades personals. 
 
-Pàgina 5 de 16
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-INSTRUCCIONS (TD01-015): **INSTRUCCIÓ IA SORA** 
 
 SIGNATURES 
 
@@ -303,15 +290,12 @@ Codi per a validació: **1HU1Z-92KKK-5QYMO Pàgina 6 de 16**
 
    - d) Actuacions que  impliquin l’ús de sistemes d’IA,  per oferir  informació o assessorament a ciutadans o a tercers, sense que es generi una resolució o una actuació administrativa per part de l’Ajuntament. 
 
-Pàgina 6 de 16
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-INSTRUCCIONS (TD01-015): **INSTRUCCIÓ IA SORA** 
 
 SIGNATURES 
 
@@ -365,15 +349,12 @@ Codi per a validació: **1HU1Z-92KKK-5QYMO Pàgina 7 de 16**
 
 > "El mecanisme de signatura emprat en les actuacions administratives automatitzades: el segell electrònic o CSV."  *Adaptar el mecanisme de signatura emprat en cada cas* 
 
-Pàgina 7 de 16
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-INSTRUCCIONS (TD01-015): **INSTRUCCIÓ IA SORA** 
 
 SIGNATURES 
 
@@ -423,15 +404,12 @@ Quan es prevegi l’ús de sistemes destinats a l’explotació o extracció d�
 
    - a) Sistemes que afecten als drets fonamentals, com la llibertat, la privacitat o la no discriminació. 
 
-Pàgina 8 de 16
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-INSTRUCCIONS (TD01-015): **INSTRUCCIÓ IA SORA** 
 
 SIGNATURES 
 
@@ -485,15 +463,12 @@ Codi per a validació: **1HU1Z-92KKK-5QYMO Pàgina 9 de 16**
 
 En els casos en que es contracti a un proveïdor extern o es desenvolupi en règim de col·laboració, el document que reculli els termes del servei o la col·laboració ha de preveure els següents elements: 
 
-Pàgina 9 de 16
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-INSTRUCCIONS (TD01-015): **INSTRUCCIÓ IA SORA** 
 
 SIGNATURES El document ha estat signat per : 
 
@@ -539,15 +514,12 @@ Codi per a validació: **1HU1Z-92KKK-5QYMO Pàgina 10 de 16**
 
 4. Així mateix, es pot autoritzar la cessió de dades per a l’entrenament d’eines desenvolupades per tercers, sempre que es prenguin les mesures necessàries per garantir la protecció, anonimització i ús adequat de la informació. 
 
-Pàgina 10 de 16
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-INSTRUCCIONS (TD01-015): **INSTRUCCIÓ IA SORA** 
 
 SIGNATURES 
 
@@ -609,15 +581,12 @@ Codi per a validació: **1HU1Z-92KKK-5QYMO Pàgina 11 de 16**
 
 4 En tant l'Ajuntament no hagi definit una estratègia transversal de governança de les dades, es tindran en compte com a mínim les previsions establertes en aquest article. 
 
-Pàgina 11 de 16
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-INSTRUCCIONS (TD01-015): **INSTRUCCIÓ IA SORA** 
 
 SIGNATURES 
 
@@ -669,15 +638,12 @@ Codi per a validació: **1HU1Z-92KKK-5QYMO Pàgina 12 de 16**
 
 5L’Ajuntament ha de valorar si ha d’adaptar algun instrument vigent que ja contingui aquesta qüestió o si l’ha d’elaborar amb el suport de les guies pràctiques elaborades en el marc del projecte Local.IA. 
 
-Pàgina 12 de 16
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-INSTRUCCIONS (TD01-015): **INSTRUCCIÓ IA SORA** 
 
 SIGNATURES 
 
@@ -737,15 +703,12 @@ Codi per a validació: **1HU1Z-92KKK-5QYMO Pàgina 13 de 16**
 
    - i) Impulsar la formació i sensibilització del personal al servei de l’Ajuntament en matèria d’IA. 
 
-Pàgina 13 de 16
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-INSTRUCCIONS (TD01-015): **INSTRUCCIÓ IA SORA** 
 
 SIGNATURES 
 
@@ -793,15 +756,12 @@ Codi per a validació: **1HU1Z-92KKK-5QYMO Pàgina 14 de 16**
 
 2. L’Ajuntament ha d’establir mecanismes per verificar que els treballadors han rebut i comprès aquesta informació, així com per resoldre possibles dubtes sobre la seva aplicació. 
 
-Pàgina 14 de 16
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-INSTRUCCIONS (TD01-015): **INSTRUCCIÓ IA SORA** 
 
 SIGNATURES 
 
@@ -857,15 +817,12 @@ Codi per a validació: **1HU1Z-92KKK-5QYMO Pàgina 15 de 16**
 
 - 6 L’Ajuntament pot crear el seu propi registre o inventari de sistemes d’IA o adherir-se als que s’impulsin des de la Generalitat de Catalunya o altres institucions. 
 
-Pàgina 15 de 16
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-INSTRUCCIONS (TD01-015): **INSTRUCCIÓ IA SORA** 
 
 SIGNATURES El document ha estat signat per : 
 
@@ -907,5 +864,4 @@ L’Il·lustríssim Alcalde-President, Sr. Josep Maria Isern Casaramona
 
 _Ho certifico i en dono fe,_ el Secretari-Interventor, Sr. Arnau Bonell i López 
 
-Pàgina 16 de 16
 

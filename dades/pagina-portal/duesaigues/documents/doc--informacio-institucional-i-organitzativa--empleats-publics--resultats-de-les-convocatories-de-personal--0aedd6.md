@@ -70,8 +70,6 @@ Pel personal funcionari de carrera, l’art. 82 del D214/1990 disposa que l’al
 Pel personal laboral fix, l’art. 93 del D 214/1990 preveu que l’òrgan competent al qual s’ha elevat la proposta de persones candidates ha de procedir a la formalització per escrit dels contractes en el termini d’un mes. Fins que no es formalitzin els contractes, les persones aspirants no tindran dret a cap percepció econòmica. Abans de la formalització dels contractes s’han de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-NOÈLIA TARRAGÓ REGODESEBES - DNI ** (SIG) el dia 20/05/2023 a les 21:55:16
 ```
 
 <!-- pàgina 3 -->
@@ -101,8 +99,6 @@ justificar els requisits o les condicions exigits a la convocatòria. Transcorre
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-NOÈLIA TARRAGÓ REGODESEBES - DNI ** (SIG) el dia 20/05/2023 a les 21:55:16
 ```
 
 <!-- pàgina 4 -->
@@ -112,7 +108,5 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 ## **Alcaldessa** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-NOÈLIA TARRAGÓ REGODESEBES - DNI ** (SIG) el dia 20/05/2023 a les 21:55:16
 ```
 

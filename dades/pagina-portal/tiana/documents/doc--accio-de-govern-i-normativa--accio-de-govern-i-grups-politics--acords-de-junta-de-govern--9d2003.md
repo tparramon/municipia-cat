@@ -46,7 +46,6 @@ JGL260521
 
 <!-- pàgina 2 -->
 
-JGL260521 
 
 # **<mark>2.- DESPESES, PAGAMENTS I EXACCIONS.</mark>** 
 
@@ -64,7 +63,6 @@ JGL260521
 
 <!-- pàgina 3 -->
 
-JGL260521 
 
 - Autoritzar a càrrec de l’aplicació pressupostària 2310-48010 “Ajuts Socials”, una despesa de 300,00 euros per l'ajut de tractament odontològic. (Exp. 783/21) 
 
@@ -88,7 +86,6 @@ Autoritzar a C.O.G, administratiu de Recursos Humans, l'assistència a la jornad
 
 <!-- pàgina 4 -->
 
-JGL260521 
 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
@@ -114,7 +111,6 @@ JGL260521
 
 <!-- pàgina 5 -->
 
-JGL260521 
 
 **<mark>- Exp. 1469/21.-</mark>** <mark>Autoritzar a xxx, per realitzar a la finca sita al Cr. Pep Ventura, xxx, treballs consistents en la substitució de banyera per plat de dutxa.</mark> 
 
@@ -142,7 +138,6 @@ JGL260521
 
 <!-- pàgina 6 -->
 
-JGL260521 
 
 <mark>municipis en la lluita contra la segregació escolar”, on es va acordar promoure l’adhesió dels ajuntaments de municipis de menys de 10.000 habitants.</mark> 
 
@@ -176,7 +171,6 @@ JGL260521
 
 <!-- pàgina 7 -->
 
-JGL260521 
 
 <mark>protecció de la legalitat urbanística, de l’acte de primera ocupació practicada per xxx, respecte d’un habitatge unifamiliar, construït al Cr. Els Vessants, xxx, a l’emparament de la llicència núm. 1028/19, concedida per acord de la Junta de Govern Local de data 30 de maig de 2019.</mark> 
 
@@ -199,7 +193,6 @@ JGL260521
 
 <!-- pàgina 8 -->
 
-JGL260521 
 
 <mark>S'acorda:</mark> 
 

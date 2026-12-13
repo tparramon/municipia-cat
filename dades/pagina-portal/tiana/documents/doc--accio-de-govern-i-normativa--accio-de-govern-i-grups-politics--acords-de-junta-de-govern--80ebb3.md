@@ -42,7 +42,6 @@ JGL050423
 
 <!-- pàgina 2 -->
 
-JGL050423 
 
 **<mark>SALA DE PLENS.</mark>** 
 
@@ -78,7 +77,6 @@ JGL050423
 
 <!-- pàgina 3 -->
 
-JGL050423 
 
 **<mark>25.- EXPEDIENT 3327/2022. LLICÈNCIA D’OBRES 26.- EXPEDIENT 2074/2019. ASSABENTAT SUCCESSIÓ DEL CONTRACTISTA DEL SUBMINISTRAMENT I SERVEI DEL SISTEMA DE VIDEOACTA.</mark>** 
 
@@ -109,7 +107,6 @@ JGL050423
 
 <!-- pàgina 4 -->
 
-JGL050423 
 
 <mark>ha presentat justificació per import de 7.943,55€.</mark> 
 
@@ -141,7 +138,6 @@ JGL050423
 
 <!-- pàgina 5 -->
 
-JGL050423 
 
 <mark>Per tant, en l'exercici de les competències conferides en virtut de la delegació efectuada mitjançant el Decret núm. 155/2022, de data 25 d’abril de 2023, la Junta de Govern Local, a proposta de l'Àrea de Cultura,</mark> 
 
@@ -171,7 +167,6 @@ JGL050423
 
 <!-- pàgina 6 -->
 
-JGL050423 
 
 <mark>2023.</mark> 
 
@@ -203,7 +198,6 @@ JGL050423
 
 <!-- pàgina 7 -->
 
-JGL050423 
 
 # **<mark>6.- EXPEDIENT 942/2023. DESPESA AMPLIACIÓ MEGAFONIA SALA DE PLENS.</mark>** 
 
@@ -235,7 +229,6 @@ JGL050423
 
 <!-- pàgina 8 -->
 
-JGL050423 
 
 <mark>subministrament del sistema de videoacta de l’ACM, a favor de eCityclic, per un import 3.379,53 IVA inclòs, de conformitat amb l’oferta presentada per registre en data 27 de març de 2023 amb registre 990.</mark> 
 
@@ -269,7 +262,6 @@ JGL050423
 
 <!-- pàgina 9 -->
 
-JGL050423 
 
 <mark>general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -297,7 +289,6 @@ JGL050423
 
 <!-- pàgina 10 -->
 
-JGL050423 
 
 <mark>contractar l'espectacle del mes de maig del cicle de teatre familiar Bambolines.</mark> 
 
@@ -327,7 +318,6 @@ JGL050423
 
 <!-- pàgina 11 -->
 
-JGL050423 
 
 <mark>(1.017,50 € + 213,68 €)), a favor de Vania Produccions S.L., amb CIF B 61033262, amb càrrec a l’aplicació pressupostària de PROGRAMACIÓ ESTABLE – 3340 22609 -  de l’exercici vigent.</mark> 
 
@@ -361,7 +351,6 @@ _<mark>- Actuació 3: Conservació dependències edificis municipals: 68.000</ma
 
 <!-- pàgina 12 -->
 
-JGL050423 
 
 _<mark>euros.</mark>_ 
 
@@ -395,7 +384,6 @@ _<mark>2.- Trametre a l’Àrea Metropolitana de Barcelona les fitxes correspone
 
 <!-- pàgina 13 -->
 
-JGL050423 
 
 # **<mark>10.- EXPEDIENT 3468/2022. ADJUDICACIÓ DEL CONTRACTE DEL SERVEI DE SUPORT ADMINISTRATIU I DE GESTIÓ AL SISTEMA ESPORTIU MUNICIPAL.</mark>** 
 
@@ -418,7 +406,6 @@ JGL050423
 
 <!-- pàgina 14 -->
 
-JGL050423 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte del servei de suport administratiu i de gestió al sistema esportiu municipal a la mercantil ITIK CONSULTORIA DE L’ESPORT I EL LLEURE, SL, en les següents condicions:</mark> 
 
@@ -443,7 +430,6 @@ JGL050423
 
 <!-- pàgina 15 -->
 
-JGL050423 
 
 <mark>Realitzada l’actualització del padró de la taxa de conservació del cementiri per a l’exercici 2023, procedeix la seva aprovació i posterior tramesa a l’Organisme de Gestió Tributària per al seu cobrament.</mark> 
 
@@ -472,7 +458,6 @@ De conformitat amb l’establert a l’article 47 del Plec de Condicions que va 
 
 <!-- pàgina 16 -->
 
-JGL050423 
 
 tresoreria municipal, als efectes del seu cobrament, d’acord amb el procediment recaptatori legalment establert. 
 
@@ -502,7 +487,6 @@ tresoreria municipal, als efectes del seu cobrament, d’acord amb el procedimen
 
 <!-- pàgina 17 -->
 
-JGL050423 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -536,7 +520,6 @@ JGL050423
 
 <!-- pàgina 18 -->
 
-JGL050423 
 
 <mark>1.- Aprovar, en els termes que han estat tramesos, el Compte de Gestió de Recaptació de Multes de Circulació de l’any 2022.</mark> 
 
@@ -572,7 +555,6 @@ JGL050423
 
 <!-- pàgina 19 -->
 
-JGL050423 
 
 <mark>l’expedient.</mark> 
 
@@ -600,7 +582,6 @@ JGL050423
 
 <!-- pàgina 20 -->
 
-JGL050423 
 
 **<mark>Tercer.</mark>** <mark>Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -633,7 +614,6 @@ JGL050423
 
 <!-- pàgina 21 -->
 
-JGL050423 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -665,7 +645,6 @@ JGL050423
 
 <!-- pàgina 22 -->
 
-JGL050423 
 
 # **<mark>Fonaments de dret</mark>** 
 
@@ -691,7 +670,6 @@ JGL050423
 
 <!-- pàgina 23 -->
 
-JGL050423 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -772,7 +750,6 @@ _Les peces que cal col·locar en aquesta vorera son les de tipus V57vg de la cas
 
 <!-- pàgina 26 -->
 
-JGL050423 
 
 # _Antecedents_ 
 
@@ -811,7 +788,6 @@ _- No obstant, donada la mida de l’arbre, que podríem considerar com a substi
 
 <!-- pàgina 28 -->
 
-JGL050423 
 
 **_Conclusions_** _S’informa favorablement a la tallada de l’exemplar actual i a plantació d’un nou exemplar de lledoner (Celtis australis) segons l’esquema 1 del present informe, i garantint un marc de plantació mínim (distància entre el centre dels arbres) de 5,00 metres._ 
 
@@ -842,7 +818,6 @@ _<mark>2.- Planejament derivat aplicable:</mark>_
 
 <!-- pàgina 29 -->
 
-JGL050423 
 
 _<mark>La finca NO figura en la relació de bens protegits pel Pla Especial de Protecció i Catàleg del Patrimoni Arquitectònic i Ambiental de Tiana.( PEPCPAA)</mark>_ 
 
@@ -879,7 +854,6 @@ _<mark>PRESSUPOST OBRA          3.100,00€ Fiança residus                     
 
 <!-- pàgina 30 -->
 
-JGL050423 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant les liquidacions adjuntes.</mark> 
 
@@ -915,7 +889,6 @@ _<mark>S’informa favorablement l’expedient</mark>_
 
 <!-- pàgina 31 -->
 
-JGL050423 
 
 _<mark>Aquest document NO autoritza la ocupació de la via pública amb contenidors, sacs de runa O BASTIDA. Aquest document NO autoritza el muntatge de BASTIDA.</mark>_ 
 
@@ -945,7 +918,6 @@ _<mark>="Fonaments de dret</mark>_
 
 <!-- pàgina 32 -->
 
-JGL050423 
 
 _<mark>1.- Normativa planejament aplicable: Identificació planejament: PGM Classificació del sòl: Sòl NO URBANITZABLE Qualificació del sòl: CLAU 20/ ZONA EDIFICACIÓ AÏLLADA Paràmetres aplicables: NN.UU. Pla General Metropolità</mark>_ 
 
@@ -984,7 +956,6 @@ _<mark>PRESSUPOST OBRA    1.740,00€ Fiança                       3.500,00€ 
 
 <!-- pàgina 33 -->
 
-JGL050423 
 
 <mark>- 19,90 euros per l'import de la taxa per l'expedició de llicències d'obres (tarifa mínima).</mark> 
 
@@ -1005,7 +976,6 @@ JGL050423
 
 <!-- pàgina 34 -->
 
-JGL050423 
 
 <mark>parcial d’una part del seu patrimoni social, format per dues branques d’activitat independents, “eCityclic” i “Software para empreses”, que són traspassades en bloc per successió universal, respectivament, a “Ecityclic Solutions SL” i a “Actium Digital 2019 SL”.</mark> 
 
@@ -1023,7 +993,6 @@ JGL050423
 
 <!-- pàgina 35 -->
 
-JGL050423 
 
 <mark>Vista que la mercantil interessada ha presentat còpia de la inscripció de l'operació al Registre Mercantil de Lleida d'acord amb el previst a l'article 46.1 de la Llei 39/2009, de 3 d'abril, de modificacions estructurals de les societats mercantils.</mark> 
 
@@ -1049,7 +1018,6 @@ JGL050423
 
 <!-- pàgina 36 -->
 
-JGL050423 
 
 **<mark>27.- EXPEDIENT 349/2023. APROVACIÓ DE L'EXPEDIENT DE CONTRACTACIÓ DEL SERVEI PER A LA GESTIÓ DE LA PISCINA MUNICIPAL D'ESTIU DESCOBERTA DE TIANA PER A LES TEMPORADES 2023-2024 I 2024-2025</mark>** 
 
@@ -1093,7 +1061,6 @@ JGL050423
 
 <!-- pàgina 38 -->
 
-JGL050423 
 
 **<mark>Quart.</mark>** <mark>Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament de Tiana en la forma prevista a l'article 135 de la LCSP per a que en el termini de deu dies hàbils es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0.</mark> 
 

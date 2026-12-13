@@ -81,7 +81,6 @@ Es dóna compte, en compliment de l'article 42 del Reglament d'organització, fu
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -105,7 +104,6 @@ Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSEND
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -139,7 +137,6 @@ La corporació es dóna per assabentada.
 Informe emès d’acord amb l’art. 172 en relació amb el contingut de l’art. 175 del Reial Decret 2568/1986, De 28 de novembre, pel qual s’aprova el Reglament d’organització, funcionament i règim jurídic de les entitats locals. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -172,7 +169,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 **5.** RESOLUCIÓ APROVACIÓ EXPEDIENT DE RECONEIXEMENTS EXTRAJUDICIALS DE CRÈDITS – DESPESES SENSE CONSIGNACIÓ (413) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -215,7 +211,6 @@ La legislació i normativa aplicable es:
 2. L’article 173.5 del TRLRHL determina que no podran adquirir-se compromisos de despeses per quantia superior a l’import dels crèdits autoritzats a l’estat de despeses, i que seran nuls de ple dret els acords, resolucions i actes administratius que infringeixin l’expressada norma, sens perjudici de les responsabilitats corresponents. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -234,7 +229,6 @@ Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSEND
 8. L’article 28 de la Llei 19/2013, de 9 de desembre, de Transparència, accés a la informació pública i bon govern disposa que constitueix una infracció molt greu, entre d’altres, els compromisos de despesa, reconeixement d’obligacions i ordenació de pagaments sense crèdit suficient per a realitzar-los o amb infracció d’allò disposat a la Llei 47/2003, de 26 de novembre, General Pressupostària o en la de pressupostos o altra normativa pressupostària que sigui d’ aplicació, també l’omissió del tràmit d’intervenció prèvia d eles despeses, obligacions o pagaments, quan sigui preceptiu o del procediment de resolució de discrepàncies davant d’ objeccions suspensives de la intervenció, regulat a la normativa pressupostària. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -257,7 +251,6 @@ Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSEND
 16. La Sentència de Tribunal Suprem (Sala del Contenciós-Administratiu, Secció Tercera, recaiguda en el Recurs de 12 de novembre de 1990) va resoldre que en virtut del principi de economia processal s’ha d’evitar la declaració de nul·litat quan amb ella no s'aconseguís un efecte pràctic, per ser racionalment de preveure que retrotretes les actuacions en el moment en què es va cometre la infracció formal, el procés hagués finalitzat amb una resolució idèntica a la dictada. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -290,7 +283,6 @@ S'aprova per unanimitat (3 JUNTS).
 3. L’interventor ha emès informes favorables. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -317,7 +309,6 @@ Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSEND
 9. L’article 3 de la LOEPSF estableix que l’elaboració, aprovació i execució dels pressupostos, entre d’altres, se sotmetrà al principi d’estabilitat pressupostària. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -346,7 +337,6 @@ Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSEND
 **Primer.** Aprovar l’expedient de crèdit extraordinari CE 1/22 per al pressupost del present exercici, per import de 97.415,99.€ d’acord amb el document **Annex.** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -381,7 +371,6 @@ Atès que l’acord de l’Ajuntament ha de ser adoptat per Ple, tal com estable
 - D'acord amb l'article 37.2 del Reial decret legislatiu 2/2015, de 23 d’octubre, pel qual s’ aprova el text refós de la Llei de l’Estatut dels treballadors, en el qual s’indica que de les catorze festes laborals, dues tindran caràcter local 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -418,7 +407,6 @@ Vist el Decret 2022-0000037 de 24 de maig de 2022 que literalment diu així:
 _reguladores dels ajuts per a la preparació de les estratègies de desenvolupament local._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -459,7 +447,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 S'aprova per unanimitat la modificació de l'Ordenança Fiscal (3 JUNTS). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -492,7 +479,6 @@ Els acords d'aprovació d'ordenances fiscals hauran d'adoptar-se simultàniament
 - El Ple de la Corporació és l’òrgan competent per aprovar-la, segons diu l’art. 17 del TRLRHL. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -525,7 +511,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 Atès que als assumptes de presidència ja s'ha exposat tot àmpliament, els regidors no tenen cap pregunta. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -538,14 +523,12 @@ Secretari Interventor Alcalde President
 Susanna Andreu Casasola Rosendo Roig Nadal 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
 <!-- pàgina 18 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -565,14 +548,12 @@ CONCA DE BARBERÀ
 C/Placeta, 12 - 43439  Vallclara  Tel. 977 86 92 12   Fax. 877 05 08 35 **- ajuntament@vallclara.cat** - **<u>www.vallclara.cat</u>** NIF: P-4316000-A           Entitat núm.4315890004 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
 <!-- pàgina 20 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -605,14 +586,12 @@ El finançament de la despesa serà el següent:
 C/Placeta, 12 - 43439  Vallclara  Tel. 977 86 92 12   Fax. 877 05 08 35 **- ajuntament@vallclara.cat** - **<u>www.vallclara.cat</u>** NIF: P-4316000-A           Entitat núm.4315890004 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
 <!-- pàgina 22 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -662,7 +641,6 @@ Els drets d’examen per a l’accés a cadascuna de les convocatòries són els
 C/Placeta, 12 - 43439  Vallclara  Tel. 977 86 92 12 **- ajuntament@vallclara.cat** - **<u>www.vallclara.cat</u>** NIF: P-4316000-A           Entitat núm.4315890004 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```
 
@@ -689,6 +667,5 @@ Després de l’aprovació definitiva d’aquesta Ordenança, entrarà en vigor 
 C/Placeta, 12 - 43439  Vallclara  Tel. 977 86 92 12 **- ajuntament@vallclara.cat** - **<u>www.vallclara.cat</u>** NIF: P-4316000-A           Entitat núm.4315890004 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (SIG) el dia 29/07/2022 a les 17:41:18 i ROSENDO ROIG NADAL - DNI ** (SIG) el dia 29/07/2022 a les 17:47:40
 ```

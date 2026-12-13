@@ -62,11 +62,9 @@ Administració Local
 
 <!-- pàgina 2 -->
 
-Número 217 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 10 de novembre de 2020 
 
 
 L’article 110 del Tractat de Roma de 1957 establia que qualsevol país que volgués ser membre de la CEE havia de garantir la igualtat entre treballadores i treballadors, i l’aplicació del principi d’igualtat de retribució entre treballadors i treballadores per la mateixa feina. 
@@ -89,17 +87,14 @@ També trobem la Llei 39/1999, de 5 de novembre, per promoure la conciliació de
 
 A Catalunya, des de l’Estatut d’Autonomia de 1979, s’han elaborat diverses lleis en aquest àmbit com ara la Llei 11/1989, del 10 de juliol, de creació de l’Institut Català de la Dona; la Llei 4/2001, de 9 d’abril, de modificació de l’apartat 2 de l’article 63 de la Llei 13/1989, de 14 de desembre d’organització, procediment i règim jurídic de l’Administració de la Generalitat de Catalunya, per la qual s’estableixen amb caràcter pioner a nivell europeu de l’Estat Espanyol, els informes d’impacte de gènere, quan han d’acompanyar tota la normativa elaborada per l’Administració de la Generalitat, la Llei 5/2008, de 24 d’abril, del dret de les dones 
 
-Administració Local 
 
 74
 
 <!-- pàgina 3 -->
 
-Número 217 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 10 de novembre de 2020 
 
 
 a eradicar la violència masclista i la recentment aprovada Llei 17/2015,de 21 de juliol, d’igualtat efectiva de dones i homes, la qual preveu en el seu article 15.2 que els ens locals que tinguin òrgans específics de representació del personal al seu servei han d’aprovar un pla d’igualtat de dones i homes, que ha d’estar definit en el conveni col·lectiu o en el pacte o acord de condicions de treball. 
@@ -142,17 +137,14 @@ En aquesta penúltima fase es realitzar una revisió exhaustiva del pla d’igua
 
 Finalitzat les quatre fases anteriors i després d’executar les accions incloses en el Pla, es realitzarà el seguiment i l’avaluació de les mesures dissenyades que s’hagin implantat. 
 
-Administració Local 
 
 75
 
 <!-- pàgina 4 -->
 
-Número 217 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 10 de novembre de 2020 
 
 
 ## 5. Diagnosi 
@@ -199,17 +191,14 @@ Els responsables de l’alcaldia així com els responsables del pla d’igualtat
 
 El període de vigència d’aquest Pla d’igualtat de l’Ajuntament dels Omells de Na Gaia és des del 15.06.2020 fins al 15.06.2024. 
 
-Administració Local 
 
 76
 
 <!-- pàgina 5 -->
 
-Número 217 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 10 de novembre de 2020 
 
 
 Així doncs, les mesures proposades s’hauran d’implementar en un període de 4 anys. Al final del període de vigència, l’ajuntament elaborarà un nou diagnòstic amb l’objectiu de decidir si el pla existents ha de ser prorrogat o es necessari que s’actualitzi les mesures i accions establertes o fins i tot realitzar un nou pla d’igualtat de l’ajuntament dels Omells de Na Gaia. 
@@ -248,17 +237,14 @@ La periodicitat en què es durà a terme el seguiment i avaluació del pla d’i
 |Indicadors|● Criteris i proves en el procés de selecció de personal.<br>● Actualment, consten en la plantilla de l’ajuntament, dues contractacions indefinides<br>(1 administrativa i 1 personal de neteja)<br>Després d’una anàlisi més acurada dels resultats, es comprova que fins l’any 2010, al<br>personal que encadenava successius contractes temporals se’l feia “indefinit no fix” i<br>que des d’aquell any, els nous contractes s’han fet d’interinitat, fins a cobertura de<br>plaça, la qual no s’ha pogut cobrir per les limitacions de les successives lleis de<br>pressupostos.<br>A l’administració pública, els contractes indefinits “no fixos” són contractes temporals<br>celebrats en frau de Llei, als quals aquesta sanciona amb la conversió del vincle<br>temporal en indefinit, però sense donar-los la categoria de fixos de plantilla, per no<br>haver superat els corresponents processos selectius.|
 
 
-Administració Local 
 
 77
 
 <!-- pàgina 6 -->
 
-Número 217 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 10 de novembre de 2020 
 
 
 |Propostes<br>d’acció|Executar processos d’estabilització de l’ocupació temporal.<br>El responsable en serà l’alcalde.|
@@ -290,17 +276,14 @@ Dimarts, 10 de novembre de 2020
 ||● Analitzar si hi ha cap diferència per raó de sexes en les condicions físiques dels llocs|
 
 
-Administració Local 
 
 78
 
 <!-- pàgina 7 -->
 
-Número 217 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 10 de novembre de 2020 
 
 
 ||de treball ,política de seguretat i salut laboral.|
@@ -330,17 +313,14 @@ Dimarts, 10 de novembre de 2020
 |Periodització|Durant l’any 2023|
 
 
-Administració Local 
 
 79
 
 <!-- pàgina 8 -->
 
-Número 217 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 10 de novembre de 2020 
 
 
 ## Llenguatge i comunicació 
@@ -378,7 +358,6 @@ Les dues treballadores de l’Ajuntament han contestat la present enquesta de la
 
 Digitally signed by e- La qual cosa es fa pública per al seu general coneixement. BOP Date: 2020.11.09 12:29:05 CET Omells de Na Gaia, 9 de novembre de 2020 Reason: L’alcalde, Delfí Escoté Salla Location: es_ca 
 
-Administració Local 
 
 80
 

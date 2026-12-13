@@ -86,8 +86,6 @@ L’article 21 de la LOEPSF disposa que en cas d'incompliment de l'objectiu d'es
 C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-PERE SANMARTI MILLAN - DNI ** (SIG) el dia 15/12/2020 a les 10:43:09
 ```
 
 <!-- pàgina 3 -->
@@ -151,8 +149,6 @@ Es realitzen els ajustos SEC següents:
 C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-PERE SANMARTI MILLAN - DNI ** (SIG) el dia 15/12/2020 a les 10:43:09
 ```
 
 <!-- pàgina 4 -->
@@ -191,8 +187,6 @@ La despesa computable serà la no financera,  exclosos els interessos del deute,
 C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-PERE SANMARTI MILLAN - DNI ** (SIG) el dia 15/12/2020 a les 10:43:09
 ```
 
 <!-- pàgina 5 -->
@@ -237,8 +231,6 @@ En el següent quadre es pot observar el detall dels càlculs a fi de comprovar 
 C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-PERE SANMARTI MILLAN - DNI ** (SIG) el dia 15/12/2020 a les 10:43:09
 ```
 
 <!-- pàgina 6 -->
@@ -278,7 +270,5 @@ Pere Sanmartí Millan
 C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-PERE SANMARTI MILLAN - DNI ** (SIG) el dia 15/12/2020 a les 10:43:09
 ```
 

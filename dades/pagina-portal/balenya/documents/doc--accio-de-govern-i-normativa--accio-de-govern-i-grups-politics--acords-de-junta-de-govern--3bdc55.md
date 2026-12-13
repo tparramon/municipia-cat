@@ -58,7 +58,6 @@ Una vegada comprovada per la secretària l’existència del “quòrum” que c
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000001-2026 
 
 Codi Segur de Verificació: 6f1994ef-1989-49c3-ab64-f559fda2a705 Origen: Administració Identificador document: ES_L01081000_2026_26620491 Data d'impressió: 20/04/2026 10:48:13 Pàgina 2 de 6 
 
@@ -95,7 +94,6 @@ Taxa per llicència urbanística (0,3% ppt., mínim 10’00€): ...............
 
 <!-- pàgina 3 -->
 
-EXPEDIENT 1046-000001-2026 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 6f1994ef-1989-49c3-ab64-f559fda2a705 Origen: Administració Identificador document: ES_L01081000_2026_26620491 Data d'impressió: 20/04/2026 10:48:13 Pàgina 3 de 6 
 
@@ -134,7 +132,6 @@ _En conseqüència l’informe és favorable, amb les següents condicions:_
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 6f1994ef-1989-49c3-ab64-f559fda2a705 Origen: Administració Identificador document: ES_L01081000_2026_26620491 Data d'impressió: 20/04/2026 10:48:13 Pàgina 4 de 6 
 
-EXPEDIENT 1046-000001-2026 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
@@ -169,7 +166,6 @@ Quan les obres que s’autoritzin es trobin properes a fils telefònics o instal
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000001-2026 
 
 Codi Segur de Verificació: 6f1994ef-1989-49c3-ab64-f559fda2a705 Origen: Administració Identificador document: ES_L01081000_2026_26620491 Data d'impressió: 20/04/2026 10:48:13 Pàgina 5 de 6 
 
@@ -204,7 +200,6 @@ Caldrà realizar les obres sota la direcció facultativa. La renúncia o l’abs
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000001-2026 
 
 Codi Segur de Verificació: 6f1994ef-1989-49c3-ab64-f559fda2a705 Origen: Administració Identificador document: ES_L01081000_2026_26620491 Data d'impressió: 20/04/2026 10:48:13 Pàgina 6 de 6 
 

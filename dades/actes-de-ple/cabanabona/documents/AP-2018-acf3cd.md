@@ -107,8 +107,6 @@ Pàgina 1 de 9
 
 ts
 
-AJUNTAMENT DE
-CABANABONA
 
 DESENVOLUPAMENT DE LA SESSIÓ
 
@@ -161,15 +159,11 @@ observacions al respecte.
 
 LEGISLACIÓ APLICABLE
 
-Sessió ordinària — 01.06.2018
-Pàgina 2 de 9
 
 <!-- pàgina 3 -->
 
 ds
 
-AJUNTAMENT DE
-CABANABONA
 
 La Llei 7/1985, de 2 d'abril, reguladora de les bases del règim local.
 
@@ -236,15 +230,11 @@ euros.
 Certificacions de CaixaBanx, BBVA i Caixa Guissona, en relació al seu saldo a
 favor de l'entitat local, a finals d'exercici.
 
-Sessió ordinària — 01.06.2018
-Pàgina 3 de 9
 
 <!-- pàgina 4 -->
 
 ss
 
-AJUNTAMENT DE
-CABANABONA
 
 Tercer. Retre els esmentats comptes de la corporació, esdevinguts com a resultat de
 l'exercici econòmic 2017 a la Sindicatura de Comptes, d'acord amb el que determinen els
@@ -299,15 +289,11 @@ Per tot el que es proposa al ple l'adopció del segient
 
 ACORD
 
-Sessió ordinària — 01.06.2018
-Pàgina 4 de 9
 
 <!-- pàgina 5 -->
 
 ss
 
-AJUNTAMENT DE
-CABANABONA
 
 PRIMER. Aprovar inicialment el Document únic de protecció civil del municipi de
 Cabanabona, redactat pels serveis tècnics del Consell Comarcal de la Noguera.
@@ -358,15 +344,11 @@ L'article 20.2 c) del Reglament General de Recaptació estableix que els deutes 
 de notificació col-lectiva i periòdica hauran de pagar-se en un termini no inferior a dos
 mesos naturals, d'acord amb l'article 87.2 del Reglament.
 
-Sessió ordinària — 01.06.2018
-Pàgina 5 de 9
 
 <!-- pàgina 6 -->
 
 Es
 
-AJUNTAMENT DE
-CABANABONA
 
 Atès tot l'exposat,
 PROPOSO AL PLE l'adopció del segient acord :
@@ -416,15 +398,11 @@ ANTECEDENTS
 1. Pel Decret de l'Alcaldia de data 18 de novembre s'inicia l'expedient per a l'aprovació de
 la modificació de crèdit com a consequència de noves despeses que s'han de realitzar i
 
-Sessió ordinària — 01.06.2018
-Pàgina 6 de 9
 
 <!-- pàgina 7 -->
 
 ss
 
-AJUNTAMENT DE
-CABANABONA
 
 per les quals no hi ha consignació pressupostària suficient i considerant que es disposa
 dels mitjans de finançament que preveu la legislació vigent, mitjançant transferències de
@@ -479,16 +457,12 @@ Finançament:
 
 Import a
 
-Sessió ordinària — 01.06.2018
-Pàgina 7 de 9
 
 <!-- pàgina 8 -->
 
 ss
 
-AJUNTAMENT DE
 
-CABANABONA
 Partida descripció incrementar
 920/22799 Altres treballs realitzats per empreses 8.500,00
 920/63500. Adquisició mobiliari 4.000,00
@@ -533,15 +507,11 @@ qual va ser enviat a l'Oficina virtual de coordinació amb les Hisendes Locals, 
 
 plataforma telemàtica establerta a tal efecte.
 
-Sessió ordinària — 01.06.2018
-Pàgina 8 de 9
 
 <!-- pàgina 9 -->
 
 y
 
-AJUNTAMENT DE
-CABANABONA
 
 10.- DONAR COMPTE DE L'INFORME D'INTERVENCIÓ SOBRE EL COMPLIMENT DE
 LES OBLIGACIONS TRIMESTRALS DE SUBMINISTRAMENT D'INFORMACIÓ
@@ -576,5 +546,3 @@ ull
 
 Maria Trullols Roselló
 
-Sessió ordinària — 01.06.2018
-Pàgina 9 de 9

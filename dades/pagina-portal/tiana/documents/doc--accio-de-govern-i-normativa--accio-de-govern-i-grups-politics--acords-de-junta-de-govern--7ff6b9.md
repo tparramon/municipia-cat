@@ -50,7 +50,6 @@ Restar assabentats dels assumptes de tràmit següents:
 
 <!-- pàgina 2 -->
 
-JGL281020 
 
 Àrea Metropolitana comunica l’adjudicació a HAGS-SELEC S.A. del contracte de subministrament i instal·lació d’elements de joc al Parc del Tramvia , per un import de 30.421,12 euros. (Exp. 2385/20). 
 
@@ -73,7 +72,6 @@ Aprovar les dietes per assistència a sessions de la Junta de Govern Local d’a
 
 <!-- pàgina 3 -->
 
-JGL281020 
 
 Autoritzar a càrrec de l'aplicació pressupostària 3340-48903 “Conveni diables " , una despesa de 1.400 euros , per la formalització d’un conveni amb la Colla de Diables Trempera Nostramo any 2020, per tal d’atendre les seves activitats, segons text que consta a l’expedient. (Exp. 2354/20) 
 
@@ -98,7 +96,6 @@ Autoritzar a càrrec de l’aplicació pressupostària _2310-48011 “Ajuts Soci
 
 <!-- pàgina 4 -->
 
-JGL281020 
 
 Autoritzar a càrrec de l’aplicació pressupostària _2310-48010 “Ajuts Socials”,_ una despesa de **273,23 euros** (IVA inclòs) per ajut deute menjador escolar. (Exp. 2324/20) 
 
@@ -123,7 +120,6 @@ Autoritzar a càrrec de l’aplicació pressupostària _2310-48010 “Ajuts Soci
 
 <!-- pàgina 5 -->
 
-JGL281020 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _3230-22609 "Educació Ambiental a l'Escola",_ una despesa de **1.875,00 euros** (IVA inclòs) a XAVIER FOLQUÉ MONTAÑA (FEMNATURA) per a la realització d'activitats ambientals a les escoles el 1r trimestre del Curs 2020-21. (Exp. 2429/20) 
 
@@ -152,7 +148,6 @@ dipositades en un abocador autoritzat.
 
 <!-- pàgina 6 -->
 
-JGL281020 
 
 Abans de l’inici de les obres caldrà avisar als Tècnics Municipals per l’acta de replanteig. 
 
@@ -184,7 +179,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 7 -->
 
-JGL281020 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 2700 euros, s’aprova la següent liquidació: 
 
@@ -216,7 +210,6 @@ Previ a l'inici de les obres, sempre i quan s'hagi de muntar una bastida, caldr�
 
 <!-- pàgina 8 -->
 
-JGL281020 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 3.600 euros, s’aprova la següent liquidació: 
 
@@ -242,7 +235,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 9 -->
 
-JGL281020 
 
 1.- Aprovar el conveni de col·laboració amb la Creu Roja de Montgat-Tiana per a l’any 2020, per a la realització d’activitats, segons text que consta a l’expedient. 
 
@@ -268,7 +260,6 @@ Atès que a la declaració d’obra nova, a part dels habitatges previstos tamb�
 
 <!-- pàgina 10 -->
 
-JGL281020 
 
 pàrking , i podrà fer a costa seva les obres necessàries per a l’ús i conservació de la servitud, i anirà al seu càrrec les despeses derivades de les reparacions per possibles filtracions d’aigua,  segons text que consta a l’expedient. 
 

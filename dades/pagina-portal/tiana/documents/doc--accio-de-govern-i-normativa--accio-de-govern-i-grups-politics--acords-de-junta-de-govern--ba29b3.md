@@ -98,19 +98,16 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48010 del pressupost vigent, "Ajuts Socials", una despesa de 105,31 euros al Sr. A. B.  amb NIE XXX8829XX en concepte d’ajut per extraescolar. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 652/2025. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48010 del pressupost vigent, "Ajuts Socials", una despesa de 600,00 euros a la Sra. M. F. M. amb DNI XXX8643XX en concepte d’ajut tractament odontològic. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 919/2025. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48011 del pressupost vigent, "Ajuts Socials Habitatge", una despesa de 244,95 euros al Sr. F. P. L. amb DNI XXX0298XX en concepte d’ajut per deute de subministraments. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 994/2025. ADJUDICACIÓ HABITATGE SERVEIS SOCIALS A CAN GAIETÀ.** 
 
@@ -120,7 +117,6 @@ ACORDA
 
 - Adjudicar el pis atribuït a la gestió de Serveis Socials,  actualment disponible a la promoció d’habitatge públic de Can Gaietà, gestionada per Visoren S.A., a L. B. amb NIE XXX5097XX, pis de dues habitacions. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 885/2025. CONTRACTE CESSIÓ BANDA SONORA PEL·LÍCULA DEL TRAMVIA.** 
 
@@ -158,7 +154,6 @@ Segon.- .Autoritzar el Sr. Alcalde President Isaac Salvatierra Pujol, per signar
 
 Quart. Publicar el contracte al Portal de la Transparència de l’Ajuntament de Tiana, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 886/2025. DESPESA TALLER FORMATIU.** 
 
@@ -170,7 +165,6 @@ Tercer. Designar responsable del contracte a CARME LLORET , Tècnica Educació.
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte segons el número de referència de l’AD 220250001612 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 3067/2023. PRÒRROGA DEL CONTRACTE DEL SERVEI INTEGRAL DE PREMSA I MITJANS DE COMUNICACIÓ. LOT 2** 
 
@@ -196,7 +190,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 **Segon.** Notificar aquest acord a l’empresa interessada 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.EXPEDIENT 887/2025. DESPESA LLOGUER DE LES TARIMES NECESSÀRIES PER AL MUNTATGE DEL TAST TIANA .** 
 
@@ -208,7 +201,6 @@ Tercer. Designar responsable del contracte a Mite Diez, administrativa.
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: 220250001610. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **11.- EXPEDIENT 268/2025. AUTORITZACIÓ PARADA MERCAT AMBULANT.** 
 
@@ -238,19 +230,16 @@ Autoritzar a la Sra. K. B.  a posar una parada de venda de roba per a dona de 8 
 
 Donar trasllat d’aquest acord a la interessada i a la policia local, als efectes oportuns. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 538/2025. DEVOLUCIÓ FIANÇA.** 
 
 Aprovar, de conformitat amb l'informe emès per el Cap de Policia Local i de l’informe emès per Tresoreria favorables que consten al expedient, la devolució sol·licitada per ALUMBRADROS VARIOS S.A , (ALUVISA) amb CIF; B82846817, de la fiança constituïda en el seu dia per un import de 1.769,62€, en concepte d’aval de data 07/03/2018, exp. 114/2018. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- EXPEDIENT 804/2025. SOL·LICITUD DE DEVOLUCIÓ DE GARANTIA PER TALA D'ARBRES** 
 
 Aprovar, de conformitat amb l'informe emès per l'Enginyer de Forests, Tècnic de Medi Ambient i de l’informe emès per Tresoreria favorables que consten a l’expedient, la devolució sol·licitada per M. S. N. ,( DNI; xxx0901xx), de la fiança constituïda en el seu dia, per un import de 1.847,86€, en concepte de garantia de reposició d'arbrat (Exp. 3588/2024). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 707/2025. SOL·LICITUD DE DEVOLUCIÓ DE GARANTIA PER TALA D'ARBRES** 
 
@@ -262,13 +251,11 @@ Aprovar, de conformitat amb l'informe emès per l'Enginyer de Forests, Tècnica 
 
 Medi Ambient i de l’informe emès per Tresoreria favorables que consten a l’expedient, la devolució sol·licitada per J. I. M. ,( DNI; XXX3328XX), de la fiança constituïda en el seu dia, per un import de 194,76€, en concepte de garantia de reposició d'arbrat (Exp. 1118/2023). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **15.- EXPEDIENT 67/2024. LIQUIDACIÓ DELS DISTINTIUS D’APARCAMENT A L’AJUNTAMENT DE MONTGAT, DE L’ANY 2024.** 
 
 Restar assabentats de l’informe del Tresorer Municipal respecte a la liquidació dels distintius d’aparcament a l’Ajuntament de Montgat, de l’any 2024, per un import total de 13.718,00 euros i procedir al seu pagament a l’Ajuntament. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 872/2025. LLICÈNCIA URBANÍSTICA** 
 
@@ -296,7 +283,6 @@ El titular de la llicència està obligat a comunicar als Serveis Tècnics Munic
 
 PRESSUPOST OBRA 2.500€ Ordenança Fiscal 5 ICIO (4%) 100€ Ordenança Fiscal 23 Taxa de llicència urbanística (1%) 25€ Ordenança fiscal 8 Caldrà dipositar un aval de 1.000€"= 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **17.- EXPEDIENT 774/2025. LLICÈNCIA URBANÍSTICA** 
 
@@ -320,7 +306,6 @@ El termini d’inici de l’obra una vegada es disposa de la llicència urbanís
 
 3.-IMPOSTOS, TAXES I FIANCES PRESSUPOST OBRA 2.800€ Ordenança Fiscal 5 ICIO (4%) 112€ Ordenança Fiscal 23 Taxa de llicència urbanística (1%) 28€ Ordenança fiscal 8 Caldrà dipositar un aval de 600€"= 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 9
 
@@ -368,7 +353,6 @@ Aval elements urbanístics públics malmesos 28.120,26€
 
 <!-- pàgina 11 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **19.- EXPEDIENT 512/2025. LLICÈNCIA URBANÍSTICA** 
 
@@ -394,7 +378,6 @@ El titular de la llicència està obligat a comunicar als Serveis Tècnics Munic
 
 PRESSUPOST OBRA 2.500€ Ordenança Fiscal 5 ICIO (4%) 100€ Ordenança Fiscal 23 Taxa de llicència urbanística (1%) 25€ Ordenança fiscal 8 Caldrà dipositar un aval de 1.000€"= 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **20.- EXPEDIENT 1019/2025. APROVACIÓ CRÈDITS INCOBRABLES TRAMESOS PER L'OGT.** 
 
@@ -416,7 +399,6 @@ ACORDA:
 
 2.- Donar de baixa en comptes, de conformitat amb el que disposa l’article 62 del Reglament General de Recaptació, i l’ordenança general de l’ORGT de la Diputació, sense perjudici de fer efectius els dèbits en cas que els deutors esdevinguin a una millor fortuna. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **21.- EXPEDIENT 996/2025.- APROVACIÓ DESPESES - RELACIÓ DE FACTURES.** 
 
@@ -426,7 +408,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2025-15 comprensiva de 7 fulls per un import de 4.172,99 euros, que correspon a factures de FACTOR ENERGIA S.A., en els termes que consten a l’informe d’intervenció. (Exp. 996/2025). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **22.- EXPEDIENT 1014/2025. CONVENI AMB EL CONSELL COMARCAL** 
 
@@ -470,7 +451,6 @@ Cinquè. Publicar el conveni al Registre de convenis de col·laboració i cooper
 
 la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament de Tiana, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **23.- EXPEDIENT 970/2025. CONVENI AMB LA COLLA GEGANTERA I GRALLERA ANY 2025.** 
 
@@ -508,7 +488,6 @@ Quart. Notificar la present resolució a l’interessat als efectes oportuns.
 
 Cinquè. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament de Tiana, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **24.- EXPEDIENT 894/2025. DESPESA GESTIÓ DEL PLA DE CARRERS MUNICIPAL.** 
 
@@ -520,7 +499,6 @@ Tercer. Designar responsable del contracte a l’Arquitecte Municipal, Daniel Fa
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD202500014 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **25- EXPEDIENT 807/2025. APROVACIÓ DE L'EXPEDIENT DE CONTRACTACIÓ DEL SERVEI DE MILLORA PAISATGÍSTICA ALS PARTERRES LATERAL DEL CARRER LES COSTES.** 
 
@@ -556,7 +534,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 **Tercer.** Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament de Tiana en la forma prevista a l'article 135 de la LCSP per a que en el termini de 10 dies hàbils es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 16
 
@@ -594,7 +571,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 **Tercer** . Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament de Tiana en la forma prevista a l'article 135 de la LCSP per a que en el termini de **15 dies naturals** es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **TEMES SOBREVINGUTS** 
 
@@ -608,7 +584,6 @@ ACORDA:
 
 - Adjudicar el pis atribuït a la gestió de Serveis Socials,  actualment disponible a la promoció d’habitatge públic de Can Gaietà, gestionada per Visoren S.A., a B. B. R. amb NIE XXX8364XX, pis de tres habitacions. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 I no havent més assumptes a tractar, s’aixeca la sessió a un quart de deu del matí, i s’estén la present acta que jo, el secretari, certifico. 
 

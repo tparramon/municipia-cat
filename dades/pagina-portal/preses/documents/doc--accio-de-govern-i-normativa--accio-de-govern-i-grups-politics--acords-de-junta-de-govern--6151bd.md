@@ -48,7 +48,6 @@ Comprovat que el quòrum dels assistents compleix allò que estableix l’articl
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 7. Proposta d'aprovació de canvi de noM de l'activitat ubicada a la carretera de la Parcel·laria, 15, de FABREGA SOBRERROCA RECUPERACIONS INDUSTRIALS SL a FABREGA RECUPERACIONS INDUSTRIALS SL. 
 
@@ -86,7 +85,6 @@ S’aprova per unanimitat dels assistents.
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 - Dipsalut informa que ha inclòs l’Escola la Bòbila al programa “Sigues tu”, que pretén facilitar l’aprenentatge d’habilitats bàsiques per a la vida i promoure estils de vida saludables, donant eines als mestres, als docents i a les famílies per avançar en aquesta direcció. 
 
@@ -116,7 +114,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 - DEIXALLES: Es va tenir una reunciçó amb el Sr. DLl de Sigma, per tal d’aclarir les factures presentades així com la situació definitiva una vegada s’hagin desplegat tots els contenidors (s’acabará la darrera setmana Octubre i a primers de Novembre les empreses del polígon-a la xarxa de recollida municipal-  ja tindran el contenidor i nova recollida pels dies acordats). 
 
@@ -146,7 +143,6 @@ Amb la instància primera acompanya un projecte de parcel·lació redactat per l
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 Amb la instancia segona acompanya minuta proforma del document públic que reflecteix la divisió de terrenys sol·licitada. 
 
@@ -174,7 +170,6 @@ Sol urbà. Zona de casc antic. Clau 5. Façana mínima de parcel·la = 7,00 m Fo
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 Cinquè.- Notificar als interessats la concessió de la llicència. 
 
@@ -223,7 +218,6 @@ _Segon_ .- Liquidar l’import per ocupació de via pública que ascendeix a 81,
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 _Tercer_ .- Comunicar el present acord als Serveis de Recaptació i Intervenció per la seva comptabilització o efectes oportuns. 
 
@@ -251,7 +245,6 @@ _Primer.-_ Acceptar el canvi de nom de l’assabentat de l’activitat anteriorm
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 _Segon.-_ El titular de l’establiment està obligat a garantir que l’activitat en tot moment compleixi les condicions de tranquil·litat, seguretat, salubritat i altres exigides per la normativa estatal, autonòmica, municipal i vigents. Així mateix, cal mantenir el compliment de la declaració responsable i de les condicions que, si s’escau, figuren en l’acta de control. 
 
@@ -288,7 +281,6 @@ _Segon_ .- Comunicar el present acord als Serveis de Recaptació i Intervenció 
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 _Tercer_ .- Notificar el present acord a l’interessat. 
 
@@ -324,7 +316,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 _Primer_ .- Aprovar la baixa de la llicència d’ocupació temporal del despatx núm. 1 del Centre d’Empreses a l’empresa JOMEC GRUP, SC, amb NIF núm. B17445818, amb efectes a partir de l’1 d’octubre de 2016. 
 
@@ -354,7 +345,6 @@ Vist que en data 22 de setembre de 2015 la Junta de Govern Local va resoldre apr
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 Vista la documentació tècnica complementària per a la construcció d’un tancament vertical a la referida pista poliesportiva, segons projecte redactat per PlanaHurtós enginyers amb un pressupost d’execució per contracta de 14.993,98 euros. 
 
@@ -382,7 +372,6 @@ Vist que, d’acord amb l’Inventari municipal i les vigents Normes Subsidiàri
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 Atès que ha finalitzat la concessió administrativa que regia aquesta l’activitat de casa de colònies i atès que l’Ajuntament considera convenient procedir a una nova licitació per seguir destinant els referits béns a l’activitat de casa de colònies. 
 
@@ -412,7 +401,6 @@ _Cinquè_ .- Publicar en el BOP i en el Perfil de contractant de l’Ajuntament 
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 Mitjançant instància amb registre d’entrada número 1-2016-001849-1 de 30/09/2016, la Sra. L.A.L i la Sra. H.G. A, sòcies de l’empresa NITS A LA FESCA, SC, amb NIF núm. J55237291, amb domicili social al carrer Lligador, núm. 7, 1r  d’Olot, han sol·licitat fer efectiva la pròrroga de la concessió administrativa corresponent a l’ús privatiu del bé de domini públic de l’espai destinat a bar-restaurant de la piscina municipal a l’edifici del veïnat de la Boada, 3 de les Preses per a seguir desenvolupant-hi l’explotació  del servei de bar-restaurant. 
 
@@ -434,7 +422,6 @@ Cinquè.- Fer avinent a les interessades que la concessió és susceptible de se
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 supòsit que la piscina romangués oberta durant el mes de setembre de 2018, fins al seu efectiu tancament. En aquest cas hauran de comunicar la seva voluntat de prorrogar la concessió abans del dia 1 d’octubre de l’any 2017. 
 
@@ -464,7 +451,6 @@ Vista la instància presentada, en data  13 d'octubre de 2016 (RE núm. 1876/201
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 comunicació per omplir un solar a la ctra. Parcel·lària 11, amb referència cadastral 5967911DG5656N 0001 WD. 
 
@@ -492,7 +478,6 @@ Quart.- Comunicar a l’interessat que el termini per iniciar les obres serà de
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 _Cinquè.-_ Advertir a l’interessat que si en el transcurs d’algun dels dos terminis sense haver començat les obres o bé sense haver-les acabat, comportarà la caducitat de la present llicència. Havent caducat la llicència, les obres no es podran iniciar ni prosseguir si no se’n demana i se n’obté una de nova. 
 
@@ -524,7 +509,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 **15** - Una vegada acabada l’obra l’interessat en el termini legal, haurà d’efectuar la corresponent **declaració d’alta** o variació de les condicions físiques de la finca, a efectes de la seva tributació en al **contribució** per riquesa urbana. 
 
@@ -553,7 +537,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 _Primer_ .- Aprovar els referits llistats de devolució d’ingressos indeguts, tot reconeixent el dret a la devolució d’ingressos indeguts pels conceptes tributaris descrits i procedint a la seva devolució al interessat. 
 
@@ -583,7 +566,6 @@ _Primer.-_ Donar-se per assabentat de la comunicació presentada en data  22 de 
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 comunicació per cobrir la terrassa i reparar la façana, ubicada a la Plaça Mossèn Joan Pagès, 2, 17178 de les Preses, d’acord amb les determinacions establertes en l’informe favorable emès, en data 18 d'octubre de 2016, per l’arquitecte tècnic, Sr. Ernest Oliveras Aumallé. 
 
@@ -617,7 +599,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 **10** - Quan per causes imperioses de l’obra emparada per la present llicència s’hagi d’ **ocupar la via pública** , amb materials, grues, bastides, contenidors, instal·lacions, etc.... així com interrompre la normal circulació pel carrer o vorera, s’haurà de sol·licitar el corresponent permís, quedant el contractista sotmès a la legislació vigent en la matèria i a les ordres que en aquest sentit li transmeti l’Agutzil Municipal. 
 
@@ -647,7 +628,6 @@ Vist que, la documentació que integra l'expedient s'infereix que l'actuació pr
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 i aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004. 
 
@@ -679,7 +659,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 **1** - La llicència s’atorga fent **excepció del dret de propietat i sense perjudici de tercers** , i sens perjudici de les autoritzacions necessàries d’acord amb la legislació sectorial. 
 
@@ -707,7 +686,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/14, de data 19/10/2016 19:21:30_ 
 
 _Setè.-_ Liquidar l’import de **20,00 euros** en concepte de: _“taxa per la tramitació d’expedients de llicències urbanístiques, d’acord amb la vigent Ordenança fiscal núm.13”, “impost sobre construccions, instal·lacions i obres, d’acord amb la vigent Ordenança fiscal núm. 5”, “taxa per l’ocupació o aprofitament especial de la via pública, d’acord amb la vigent Ordenança fiscal núm. 19”._ 
 

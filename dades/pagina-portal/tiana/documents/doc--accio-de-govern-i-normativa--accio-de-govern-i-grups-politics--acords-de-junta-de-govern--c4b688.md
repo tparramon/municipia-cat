@@ -40,7 +40,6 @@ JGL240523
 
 <!-- pàgina 2 -->
 
-JGL240523 
 
 **<mark>5.- EXPEDIENT 421/2023. LIQUIDACIÓ TAXA MES D'ABRIL, SERVEI DE TELEASSISTÈNCIA.</mark>** 
 
@@ -69,7 +68,6 @@ JGL240523
 
 <!-- pàgina 3 -->
 
-JGL240523 
 
 <mark>Es dona compte de l’esborrany de l’acta de la darrera sessió, corresponent al dia 17 de maig , el qual és aprovat per unanimitat.</mark> 
 
@@ -97,7 +95,6 @@ JGL240523
 
 <!-- pàgina 4 -->
 
-JGL240523 
 
 <mark>durada no sigui superior a quatre anys.</mark> 
 
@@ -125,7 +122,6 @@ JGL240523
 
 <!-- pàgina 5 -->
 
-JGL240523 
 
 
 <mark>Vista l'acta de la mesa de contractació sobre la reunió celebrada en data 07 de març de 2023, i que es pot consultar al següent enllaç.</mark> 
@@ -144,7 +140,6 @@ JGL240523
 
 <!-- pàgina 6 -->
 
-JGL240523 
 
 **<mark>1.     Oferta econòmica per a les dues anualitats</mark>** <mark>: 17.463,20 euros (Preu: 15.716,00 + IVA 21%: 1.747,20 euros).</mark> 
 
@@ -164,7 +159,6 @@ JGL240523
 
 <!-- pàgina 7 -->
 
-JGL240523 
 
 **<mark>Sisè</mark>** <mark>. Notificar aquest acord a totes les entitats que han participat en el procediment</mark> **<mark>.</mark>** 
 
@@ -194,7 +188,6 @@ JGL240523
 
 <!-- pàgina 8 -->
 
-JGL240523 
 
 <mark>de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -222,7 +215,6 @@ JGL240523
 
 <!-- pàgina 9 -->
 
-JGL240523 
 
 # **<mark>6.- EXPEDIENT 1442/2023. DESPESA COMPRA PRODUCTES PER A LA PAELLA DE LA GENT GRAN.</mark>** 
 
@@ -252,7 +244,6 @@ JGL240523
 
 <!-- pàgina 10 -->
 
-JGL240523 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte menor per la compra del material necessari per cuinar una paella per a la gent gran de Tiana, a favor de G. C. LL.  per un import de 1.036,55 IVA inclòs, de conformitat amb l’oferta presentada per registre en data 9 de maig amb registre 2023-E-RC-2052.</mark> 
 
@@ -282,7 +273,6 @@ JGL240523
 
 <!-- pàgina 11 -->
 
-JGL240523 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -306,7 +296,6 @@ JGL240523
 
 <!-- pàgina 12 -->
 
-JGL240523 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -334,7 +323,6 @@ JGL240523
 
 <!-- pàgina 13 -->
 
-JGL240523 
 
 <mark>durada no sigui superior a quatre anys.</mark> 
 
@@ -364,7 +352,6 @@ JGL240523
 
 <!-- pàgina 14 -->
 
-JGL240523 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 18 de maig, obrant a l’expedient.</mark> 
 
@@ -390,7 +377,6 @@ JGL240523
 
 <!-- pàgina 15 -->
 
-JGL240523 
 
 **<mark>Tercer.</mark>** <mark>Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -422,7 +408,6 @@ JGL240523
 
 <!-- pàgina 16 -->
 
-JGL240523 
 
 <mark>Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -450,7 +435,6 @@ JGL240523
 
 <!-- pàgina 17 -->
 
-JGL240523 
 
 <mark>de l'Escola Tiziana i l'Escola Lola Anglada:  F/2023/27 i F/2023/28, per imports de 567,21€ i 1.538,04€ en els termes que consten a l’informe d’intervenció. (Exp. 1416/23).</mark> 
 
@@ -480,7 +464,6 @@ De conformitat amb els preceptes citats anteriorment i altres de procedent i gen
 
 <!-- pàgina 18 -->
 
-JGL240523 
 
 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -545,7 +528,6 @@ _<mark>="Fonaments de dret</mark>_
 
 <!-- pàgina 20 -->
 
-JGL240523 
 
 _<mark>1.- Normativa planejament aplicable: Identificació planejament: PGM Classificació del sòl: Urbà Qualificació del sòl: Clau 12 Zona Casc Antic Paràmetres aplicables:</mark>_ 
 
@@ -577,7 +559,6 @@ _<mark>La descripció de les finques resultants es correcte i es correspon amb l
 
 <!-- pàgina 21 -->
 
-JGL240523 
 
 # **<mark>QUATRE PLACES D’AGENT DE LA POLICIA LOCAL.</mark>** 
 
@@ -601,7 +582,6 @@ Les funcions a desenvolupar són les que els puguin ser encomanades d’acord am
 
 <!-- pàgina 22 -->
 
-JGL240523 
 
 D’acord amb la disposició addicional vuitena de la Llei 16/1991, de 10 de juliol, de les policies locals, introduïda per la Llei 5/2020, de 29 d’abril, de mesures fiscals, financeres, administratives i del sector públic i de creació de l’impost sobre les instal·lacions que incideixen en el medi ambient, aquestes bases preveuen, pel que fa referència a la igualtat entre dones i homes, allò que disposa la Llei esmentada quant a la presència equilibrada de dones i homes en els diferents col·lectius professionals municipals. 
 
@@ -659,7 +639,6 @@ Les sol·licituds han d'anar acompanyades d'un currículum vitae de l'aspirant, 
 
 <!-- pàgina 24 -->
 
-JGL240523 
 
 Els drets d'examen es fixen en la quantitat de 37,50 euros, i han de ser satisfets prèviament  pels aspirants, que han d'adjuntar el corresponent resguard acreditatiu del pagament en el moment de la presentació de la sol·licitud. 
 
@@ -711,7 +690,6 @@ Si té coneixement que una de les persones participants no posseeix la totalitat
 
 <!-- pàgina 26 -->
 
-JGL240523 
 
 convocatòria. Les inexactituds o falsedats comprovades es posaran en coneixement de les autoritats competents a l’efecte pertinent. 
 
@@ -737,7 +715,6 @@ El dia, l'hora i el lloc d'inici de la primera prova es publicarà al tauler d�
 
 <!-- pàgina 27 -->
 
-JGL240523 
 
 La data, l’hora i el lloc de realització de la segona prova i següents seran determinats pel tribunal i se’n donarà publicitat juntament amb els resultats de la prova anterior, i per qualsevol altre mitjà, si així ho creu necessari, per tal de facilitar-ne la màxima divulgació. Amb aquesta publicació es considerarà realitzada l’oportuna notificació als interessats. 
 
@@ -757,7 +734,6 @@ Si el tribunal té coneixement que algun dels aspirants no reuneix íntegrament 
 
 <!-- pàgina 28 -->
 
-JGL240523 
 
 ## **_SETENA. DESENVOLUPAMENT DE LA FASE DE CONCURS_** 
 
@@ -793,7 +769,6 @@ En aquest apartat només podrà puntuar una titulació. La puntuació total d'aq
 
 <!-- pàgina 29 -->
 
-JGL240523 
 
 ## D) _Formació professional:_ 
 
@@ -819,7 +794,6 @@ C1..................... 0,50 punts
 
 <!-- pàgina 30 -->
 
-JGL240523 
 
 C2......................1 punt 
 
@@ -847,7 +821,6 @@ Per realitzar aquestes proves, el tribunal ha de comptar amb l’assessorament d
 
 <!-- pàgina 31 -->
 
-JGL240523 
 
 Consisteix en la realització d'exercicis  de coneixements sintàctics i de comprensió de la llengua catalana i, si escau, en la realització d'una entrevista amb una persona experta que permeti valorar-ne els coneixements orals. 
 
@@ -869,7 +842,6 @@ Consisteix en contestar, en un període màxim d'una hora, un qüestionari de 50
 
 <!-- pàgina 32 -->
 
-JGL240523 
 
 <mark>Les preguntes en què hi hagi 2 o més respostes encerclades es consideraran nul·les i descomptaran 0,02 de la puntuació.</mark> 
 
@@ -921,7 +893,6 @@ El resultat final de l’exercici es qualifica d’apte o no apte. Per superar-l
 
 <!-- pàgina 34 -->
 
-JGL240523 
 
 ## **<u>6è Exercici. Reconeixement mèdic</u>** 
 
@@ -951,7 +922,6 @@ El sisè exercici es qualificarà d’apte o no apte.
 
 <!-- pàgina 35 -->
 
-JGL240523 
 
 9.4 Prèviament a la realització del sisè exercici, el tribunal farà públic una llista ordenada dels aspirants amb les puntuacions finals atorgades a cada un d'ells, i cridarà els primers del llistat, en nombre igual al de places a cobrir, per tal que passin el reconeixement mèdic. 
 
@@ -975,7 +945,6 @@ Consisteix en la superació del Curs de Formació Bàsica que organitza l’Inst
 
 <!-- pàgina 36 -->
 
-JGL240523 
 
 Durant la seva estada a l’Institut de Seguretat Pública de Catalunya l’alumnat resta sotmès al Decret 95/2010, de 20 de juliol, pel qual s’aprova el Reglament de règim interior de l’Institut de Seguretat Pública de Catalunya, sens perjudici de la normativa que els sigui aplicable pel que fa a la seva vinculació administrativa. 
 
@@ -993,7 +962,6 @@ Quan les persones aspirants no puguin ser avaluades en la fase de pràctiques pe
 
 <!-- pàgina 37 -->
 
-JGL240523 
 
 Aquest període també es veurà temporalment interromput en cas d'altres permisos i llicències autoritzats superiors a set dies naturals d'absència continuada o quinze dies naturals d'absència acumulada. 
 
@@ -1011,7 +979,6 @@ Els aspirants que hagin superat el període de pràctiques seran proposats a l'a
 
 <!-- pàgina 38 -->
 
-JGL240523 
 
 ## **_ONZENA. CONSTITUCIÓ I FUNCIONAMENT DE LA BORSA DE TREBALL_** 
 
@@ -1037,7 +1004,6 @@ JGL240523
 
 <!-- pàgina 39 -->
 
-JGL240523 
 
 <mark>vigent, seran incorporades de nou a la borsa amb la mateixa posició que van</mark> obtenir en les proves selectives. 
 
@@ -1061,7 +1027,6 @@ Contra les resolucions definitives i els actes de tràmit de l’alcalde, si aqu
 
 <!-- pàgina 40 -->
 
-JGL240523 
 
 actes decideixen directament o indirectament el fons de l’assumpte, determinen la impossibilitat de continuar el procés selectiu, o produeixen indefensió o perjudici irreparable a drets i interessos legítims, els interessats podran interposar, d’acord amb l’article 123 i 124 de la Llei 39/2015, d’1 d’octubre, de règim jurídic de les administracions públiques i del procediment administratiu comú, potestativament, recurs de reposició en el termini d’un mes a comptar a partir de l’endemà de la seva publicació o notificació, davant de l’alcalde, o bé recurs contenciós administratiu d’acord amb l’article 46 de la Llei 29/1998, de 13 de juliol, reguladora de la jurisdicció contenciosa administrativa, en el termini de dos mesos a comptar a partir de l’endemà de la seva publicació o notificació, davant la Sala Contenciosa Administrativa del Tribunal Superior de Justícia de Catalunya, d’acord amb el que preveu l’article 10 de la Llei esmentada. 
 
@@ -1115,7 +1080,6 @@ D’acord amb la Llei 15/1999, de 13 de desembre, de Protecció de Dades de Car�
 
 <!-- pàgina 42 -->
 
-JGL240523 
 
 Consisteix a recórrer, durant el màxim temps possible i a una velocitat progressiva marcada per una cinta magnetofònica, un trajecte d'anada i tornada de 20 metres. 
 
@@ -1155,7 +1119,6 @@ Córrer al màxim de les possibilitats 50 metres.
 
 <!-- pàgina 43 -->
 
-JGL240523 
 
 ## **Barem d'aptitud física dones** 
 
@@ -1193,7 +1156,6 @@ JGL240523
 
 <!-- pàgina 44 -->
 
-JGL240523 
 
 6. El canvi social (part I): la societat multicultural, la igualtat d'oportunitats dels homes i les dones 
 
@@ -1239,7 +1201,6 @@ JGL240523
 
 <!-- pàgina 45 -->
 
-JGL240523 
 
 7. Codi deontològic policial 
 
@@ -1285,7 +1246,6 @@ Causes d'exclusió per manca d'aptitud psicofísica:
 
 <!-- pàgina 46 -->
 
-JGL240523 
 
 pròtesis o empelts cardiovasculars. 
 
@@ -1331,7 +1291,6 @@ pròtesis o empelts cardiovasculars.
 
 <!-- pàgina 47 -->
 
-JGL240523 
 
 4.6 Malaltia inflamatòria crònica intestinal. Síndrome de malabsorció. 
 
@@ -1365,7 +1324,6 @@ JGL240523
 
 <!-- pàgina 48 -->
 
-JGL240523 
 
 anatòmicament i funcionalment. 
 
@@ -1401,7 +1359,6 @@ anatòmicament i funcionalment.
 
 <!-- pàgina 49 -->
 
-JGL240523 
 
 <mark>7.3 Trastorns de l'espectre de l'esquizofrènia i altres trastorns psicòtics en totes les seves expressions, inclosos els existents en els antecedents, encara que es</mark> trobin asimptomàtics. 
 
@@ -1437,7 +1394,6 @@ JGL240523
 
 <!-- pàgina 50 -->
 
-JGL240523 
 
 <mark>10.1 Refracció subjectiva que superi algun dels següents en un o en els dos ulls: miopia de 3 diòptries (-3Dp), hipermetropia de 3 diòptries (+3Dp), astigmatisme</mark> de qualsevol signe de 2 diòptries (+/-2Dp). 
 
@@ -1477,7 +1433,6 @@ AV binocular amb correcció <0.8
 
 <!-- pàgina 51 -->
 
-JGL240523 
 
 <mark>10.12 Neuritis òptica, edema papil·la, neuropatia isquèmica, glaucoma o atrofia</mark> òptica. 
 
@@ -1513,7 +1468,6 @@ JGL240523
 
 <!-- pàgina 52 -->
 
-JGL240523 
 
 ## **12. Pell, fàneres i glàndules exocrines.** 
 
@@ -1553,7 +1507,6 @@ JGL240523
 
 <!-- pàgina 53 -->
 
-JGL240523 
 
 <mark>14.6 Detecció de marcadors biològics de consum de drogues d'abús o de medicaments susceptibles de ser utilitzats amb finalitats no terapèutiques a un</mark> nivell considerat d'abús. 
 
@@ -1581,7 +1534,6 @@ JGL240523
 
 <!-- pàgina 54 -->
 
-JGL240523 
 
 # **<mark>ACORDA</mark>** 
 
@@ -1603,7 +1555,6 @@ _<mark>D'acord amb el que disposa l'article 42, apartats 2 i 3, de la Llei 11/20
 
 <!-- pàgina 55 -->
 
-JGL240523 
 
 _<mark>protecció d’incendis, aquesta activitat no li resulta d’aplicació la LLei 3/2010, de 18 de febrer de prevenció i seguretat en matèria d’incendis en els establiments, activitats, infraestructures i edificis atès que de conformitat amb l’art. 23.2a) només s’aplica als aforaments superiors a 1000 persones, per espais oberts.</mark>_ 
 
@@ -1657,7 +1608,6 @@ _<mark>2.L’aforament màxim es limita a 250 persones distribuïdes alternativa
 
 <!-- pàgina 57 -->
 
-JGL240523 
 
 _<mark>3.El nombre, l’amplària i la disposició de les sortides d’evacuació són les contemplades i definides a la documentació tècnica aportada.</mark>_ 
 
@@ -1683,7 +1633,6 @@ _<mark>12.Els residus poden tenir la consideració de domèstics i caldrà depos
 
 <!-- pàgina 58 -->
 
-JGL240523 
 
 _<mark>13.En matèria acústica, les immissions a l’exterior produïdes per l’activitat es limitaran a les establertes als nivells d’immissió a l’exterior que preveu l’Ordenança municipal de sorolls i vibracions.</mark>_ 
 
@@ -1705,7 +1654,6 @@ _<mark>Caldrà transmetre còpia a la Policia Local de la resolució adoptada.�
 
 <!-- pàgina 59 -->
 
-JGL240523 
 
 <mark>3.- Donar trasllat del present acord a LJ. M. R.  , representant de Can Reón, S.L. i a la policia local, als efectes oportuns.</mark> 
 

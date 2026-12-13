@@ -53,7 +53,6 @@ JGL310321
 
 <!-- pàgina 2 -->
 
-JGL310321 
 
 **<mark>AROMÀTICA I ARBUSTIVA. VILES FLORIDES 12. CONTRACTE MENOR TREBALLS DE JARDINERIA - VILES FLORIDES.</mark>** 
 
@@ -84,7 +83,6 @@ JGL310321
 
 <!-- pàgina 3 -->
 
-JGL310321 
 
 <mark>subministrament de substrast i terra amb humus. (Exp. 999/21)</mark> 
 
@@ -109,7 +107,6 @@ JGL310321
 
 <!-- pàgina 4 -->
 
-JGL310321 
 
 <mark>en paviments de formigó i asfalt.</mark> 
 
@@ -140,7 +137,6 @@ La primera ocupació resta condicionada al compliment dels següents requisits:
 
 <!-- pàgina 5 -->
 
-JGL310321 
 
 **<mark>5.- HORARIS TANCAMENT AL PÚBLIC BIBLIOTECA CAN BARATAU</mark>** 
 
@@ -173,7 +169,6 @@ JGL310321
 
 <!-- pàgina 6 -->
 
-JGL310321 
 
 <mark>- Inversions: fins a un màxim de  202.749,96 euros:</mark> 
 
@@ -208,7 +203,6 @@ JGL310321
 
 <!-- pàgina 7 -->
 
-JGL310321 
 
 <mark>- Proposar la contractació del  Sr. xxxx com a peó paleta, per al període comprès entre l’1 d’abril i el 30 de novembre de 2021, per ser el candidat que ha obtingut més puntuació.</mark> 
 
@@ -240,7 +234,6 @@ JGL310321
 
 <!-- pàgina 8 -->
 
-JGL310321 
 
 <mark>Exp. 462/21</mark> 
 
@@ -268,7 +261,6 @@ JGL310321
 
 <!-- pàgina 9 -->
 
-JGL310321 
 
 <mark>Atès que segon resulta de l’informe tècnic  que consta a l’expedient resta motivada la necessitat de l’actuació, manteniment de parcs petits,  i atès que no s’altera el seu objecte per evitar l’aplicació de les regles generals de contractació , s’acorda:</mark> 
 
@@ -295,7 +287,6 @@ JGL310321
 
 <!-- pàgina 10 -->
 
-JGL310321 
 
 # **<mark>Exp. 757/21</mark>** 
 
@@ -321,7 +312,6 @@ JGL310321
 
 <!-- pàgina 11 -->
 
-JGL310321 
 
 <mark>comprès entre l'1 de setembre i el 31 de desembre de 2020, com a conseqüència de la pandèmia de la COVID19.</mark> 
 

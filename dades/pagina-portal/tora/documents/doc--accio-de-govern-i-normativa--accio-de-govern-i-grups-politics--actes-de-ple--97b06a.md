@@ -89,7 +89,6 @@ _“APROVACIÓ, SI ESCAU, DE LA MEMÒRIA TÈCNICA “RENOVACIÓ DE LA XARXA_ _<u
 
 _1.1.- Vista la memòria valorada de les obres per a la “Renovació de la xarxa d’abastament d’aigua de la zona de Vallferosa i Fontanet del municipi de Torà” redactada per l’enginyer tècnic d’obres_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -127,7 +126,6 @@ _Atès tot l’exposat, es proposa al Ple, l’adopció dels següents_ **_ACORD
 
 En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d’abril, pel què s’aprova el text refós de la Llei Municipal i de Règim Local de Catalunya (TRLMRLC), es fa constar que el resum de les intervencions i opinions emeses és el següent: No n’hi ha atès que ja va ser explicat i dictaminat en la comissió de l’aigua. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -169,7 +167,6 @@ _Atès tot l’exposat, es proposa al Ple, l’adopció dels següents_ **_ACORD
 
 **_SEGON.-_** _Sotmetre l’expedient al tràmit d’informació pública per un termini de trenta dies, mitjançant la publicació d’anuncis en el BOP, a l’e-tauler i al tauler d’anuncis de l’Ajuntament, a fi_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -205,7 +202,6 @@ _1.1.- Vista la memòria valorada de les obres per la “Instal·lació del clav
 
 _2.1. La normativa aplicable és la següent:_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -239,7 +235,6 @@ En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d�
 
 El Sr. Alcalde diu que ara l’obra de Llanera serà la de l’aigua i la de Torà serà l’edifici polivalent, l’esquema inicial de fer 1 actuació a Torà i una a Llanera es manté. Com que aquesta actuació seria la que puntuaria menys no es presentarà al PUOSC perquè no hi ha massa diners en aquesta convocatòria i si es presenta massa actuacions correm el perill de no poder tenir el suficient finançament per cada una, no obstant això, es  considera oportú aprovar-la perquè està feta i així avancem els tràmits, encara que de moment no s’executarà a menys que hi hagués algun canvi al PUOSC. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -271,7 +266,6 @@ _e) Actuacions de millora de la connectivitat tecnològica._
 
 _f) Actuacions destinades a serveis públics. Les actuacions han de ser aplicables al capítol 6 (“inversions reals”) del pressupost de l'ens local sol·licitant, i poden presentar fins a tres sol·licituds_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -333,7 +327,6 @@ _Format per dues actuacions:_
 
 - ❖ _Pla inversió actuació núm.1: Rehabilitació edifici sociocultural polivalent al municipi de Torà_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -361,5 +354,4 @@ Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU
 
 Essent les 22:45 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

@@ -83,7 +83,6 @@ El Sr. Alcalde diu que el PUOSC no ha ampliat el termini d’adjudicació sinó 
 
 2 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -121,7 +120,6 @@ La Sra. Mercè VALLS i QUEROL, diu que el votaran a favor el projecte, després 
 
 3 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -155,7 +153,6 @@ El Sr. Alcalde diu que la intenció es que el projecte s’anés mirant, el proj
 
 4 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -179,7 +176,6 @@ El Sr. Alcalde diu que hi hauran sales compartides però les sales que demanin p
 
 5 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -230,7 +226,6 @@ Davant l’existència de despeses que no poden demorar-se fins a l’exercici s
 
 6 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -260,7 +255,6 @@ Crèdit a suplementar: Altes en aplicacions de despesa
 
 7 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -293,7 +287,6 @@ El Sr. Alcalde diu que és la modificació del pressupost per poder treure la li
 
 8 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -307,5 +300,4 @@ Vistiplau La Secretària                                                        
 
 9 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

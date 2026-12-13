@@ -163,7 +163,6 @@ Els regidors queden assabentats dels decret d’Alcaldia des de la darrera sessi
 |2020DECR000023|1278-000001-2020|29/02/2020 DEC SIGNATURES CORPORATIVES 21022020|
 
 
-Tel. 972 727 273 – NIF P1704100E - Pl. Ajuntament, 2  - 17534  Campelles <u>ajuntament@campelles.cat</u> - www.campelles.cat
 
 <!-- pàgina 3 -->
 
@@ -212,7 +211,6 @@ Es proposa al Ple l’adopció de l’acord següent:
 
 **4.2. APROVACIÓ DE LA MODIFICACIÓ DE LES BASES D'EXECUCIÓ DEL PRESSUPOST 2020** 
 
-Tel. 972 727 273 – NIF P1704100E - Pl. Ajuntament, 2  - 17534  Campelles <u>ajuntament@campelles.cat</u> - www.campelles.cat
 
 <!-- pàgina 4 -->
 
@@ -252,7 +250,6 @@ Vistos i comprovats els estats comptables del pressupost d’aquest Ajuntament i
 
 Vist l’article 4.1.b) de l’ordre HAP/2105/2012, d’1 d’octubre, per la qual es desenvolupen les obligacions de subministrament d’informació previstes en la Llei Orgànica 2/2012, de 27 d’abril, d’Estabilitat Pressupostària i Sostenibilitat Financera, on no només introdueix el control del deute públic financer si no també el control del deute comercial; 
 
-Tel. 972 727 273 – NIF P1704100E - Pl. Ajuntament, 2  - 17534  Campelles <u>ajuntament@campelles.cat</u> - www.campelles.cat
 
 <!-- pàgina 5 -->
 
@@ -285,7 +282,6 @@ D’altra banda, segons l’article 18 de la LO 2/2012, les Administracions Púb
 
 Per tot això, es dóna compte de les dades trameses al MINHAP corresponents a l’execució del pressupost del PRIMER trimestre de 2020 següents: Calendari i pressupost de Tresoreria: 
 
-Tel. 972 727 273 – NIF P1704100E - Pl. Ajuntament, 2  - 17534  Campelles <u>ajuntament@campelles.cat</u> - www.campelles.cat
 
 <!-- pàgina 6 -->
 
@@ -345,7 +341,6 @@ L’acceptació de la delegació d’aquestes competències per part del Consell
 
 En data 25 de setembre de 2019 es va subscriure el corresponent contracte, que té una vigència de 4 anys, a comptar des del dia de l’inici de la prestació efectiva del servei. Aquest termini es pot prorrogar com a màxim un any més. 
 
-Tel. 972 727 273 – NIF P1704100E - Pl. Ajuntament, 2  - 17534  Campelles <u>ajuntament@campelles.cat</u> - www.campelles.cat
 
 <!-- pàgina 7 -->
 
@@ -371,7 +366,6 @@ Per tot l’exposat, es proposa al Ple l’adopció dels acords següents:
 
 **<u>Segon.</u>** Aprovar la modificació de les clàusules 5.1, 5.2. 5.3 i 7.1 del Conveni de delegació de les competències per a la gestió dels residus municipals, que tindran el següent contingut literal: 
 
-Tel. 972 727 273 – NIF P1704100E - Pl. Ajuntament, 2  - 17534  Campelles <u>ajuntament@campelles.cat</u> - www.campelles.cat
 
 <!-- pàgina 8 -->
 
@@ -407,7 +401,6 @@ _Pel cas que l’ajuntament acordés la revocació de la delegació dels serveis
 
 **<u>Sisè.</u>** Publicar aquesta modificació del conveni en el web del Registre de convenis de col·laboració i cooperació de la Generalitat, que és accessible des del Portal de la Transparència. 
 
-Tel. 972 727 273 – NIF P1704100E - Pl. Ajuntament, 2  - 17534  Campelles <u>ajuntament@campelles.cat</u> - www.campelles.cat
 
 <!-- pàgina 9 -->
 
@@ -451,7 +444,6 @@ Es proposa al Ple l’adopció de l’acord següent:
 
 <mark>Aprovat per 4 vots a favor (Jordi Baeta Galceran, Pere Carrera Sola, Salvi Abadal Iborra, Simon Rovira Puig)</mark> 
 
-Tel. 972 727 273 – NIF P1704100E - Pl. Ajuntament, 2  - 17534  Campelles <u>ajuntament@campelles.cat</u> - www.campelles.cat
 
 <!-- pàgina 10 -->
 
@@ -497,7 +489,6 @@ Es proposa al Ple l’adopció de l’acord següent:
 
 1. Donar suport a la moció en tots els seus termes. 
 
-Tel. 972 727 273 – NIF P1704100E - Pl. Ajuntament, 2  - 17534  Campelles <u>ajuntament@campelles.cat</u> - www.campelles.cat
 
 <!-- pàgina 11 -->
 
@@ -531,7 +522,6 @@ Si bé és cert que es té coneixement que hi ha nombroses iniciatives i suggeri
 
 Davant de la situació de crisi sanitària arran de la propagació del COVID-19 han estat nombroses les defuncions que s’han produït i que s’ha hagut d’aplicar un IVA que no pertoca amb un servei essencial com és el servei funerari a causa de la inoperància de l’estat i el silenci sobre aquesta qüestió. És per aquest motiu que des de l’Ajuntament de Ripoll es vol fer arribar al govern de l’estat d’aplicar de forma urgent una modificació del tipus d’IVA pel què fa als serveis funeraris, i per això es proposa que els serveis funeraris el tipus d’IVA sigui del 4% al considerar els mateixos serveis essencials i bàsics, més tenint en compte la situació en que vivim. 
 
-Tel. 972 727 273 – NIF P1704100E - Pl. Ajuntament, 2  - 17534  Campelles <u>ajuntament@campelles.cat</u> - www.campelles.cat
 
 <!-- pàgina 12 -->
 
@@ -567,7 +557,6 @@ Per tot això, s’emet la següent, Disposició
 
 La Junta de Govern Local resol: 
 
-Tel. 972 727 273 – NIF P1704100E - Pl. Ajuntament, 2  - 17534  Campelles <u>ajuntament@campelles.cat</u> - www.campelles.cat
 
 <!-- pàgina 13 -->
 
@@ -607,4 +596,3 @@ L’alcalde president aixeca la sessió, de la qual, com a secretari, estenc aqu
 
 _Signat electrònicament,_ 
 
-Tel. 972 727 273 – NIF P1704100E - Pl. Ajuntament, 2  - 17534  Campelles <u>ajuntament@campelles.cat</u> - www.campelles.cat

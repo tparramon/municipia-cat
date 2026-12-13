@@ -69,7 +69,6 @@ IDENTIFICADORS Núm.: **2025/67**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/67_ATORGAMENT REC_11042025** 
 
 ESTAT 
 
@@ -132,7 +131,6 @@ IDENTIFICADORS
 
 Núm.: **2025/67** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/67_ATORGAMENT REC_11042025** 
 
 ESTAT 
 
@@ -175,7 +173,6 @@ _2. Sempre que no es tracti de procediments selectius o de concurrència competi
 
 _3. En els procediments iniciats a sol·licitud dels interessats, l'òrgan competent podrà recaptar del sol·licitant la modificació o millora voluntàries dels termes d'aquella. D'això s'estendrà acta succinta, que s'incorporarà al procediment._ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 3
 
@@ -185,7 +182,6 @@ IDENTIFICADORS Núm.: **2025/67**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/67_ATORGAMENT REC_11042025** 
 
 ESTAT 
 
@@ -224,7 +220,6 @@ _d) Si abans d’expirar el termini esmentat s’aprecia l’existència de defi
 
 Fent ús de les atribucions que tinc atorgades com a Alcalde-President de la Corporació de Sora per l’article 53.1 del Decret Legislatiu 2/2003, de 28 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 4
 
@@ -232,7 +227,6 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/67_ATORGAMENT REC_11042025** 
 
 ESTAT 
 
@@ -289,7 +283,6 @@ IDENTIFICADORS
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/67_ATORGAMENT REC_11042025** 
 
 **SIGNAT** 
 
@@ -325,7 +318,6 @@ Ho certifico i en dono fe, el Secretari-Interventor, Arnau Bonell i López
 Sora, a la data i hora que resten enregistrades a la diligència de signatura electrònica del document. 
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 6
 

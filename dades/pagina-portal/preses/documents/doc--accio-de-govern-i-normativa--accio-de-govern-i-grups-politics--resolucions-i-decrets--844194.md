@@ -53,7 +53,6 @@ Existeix crèdit suficient, adequat i contret a l’aplicació pressupostària n
 
 DOCUMENT DEC Codi Segur de Verificació: Origen: Administració Identificador document original: ES_L01081000_2022_19428198 Data d'impressió: 09/11/2022 11:18 22 Pàgina 2 de 3 
 
-EXPEDIENT X2022000867 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -111,7 +110,6 @@ _— La_ **_Sra. Teresa Amat Planchat_** _, major d’edat, amb DNI núm. en qua
 
 DOCUMENT DEC 
 
-EXPEDIENT X2022000867 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -152,7 +150,6 @@ Signat electrònicament.
 
 DOCUMENT DEC Codi Segur de Verificació: Origen: Administració Identificador document original: ES_L01081000_2022_19327911 Data d'impressió: 09/11/2022 11:18 23 Pàgina 1 de 2 
 
-EXPEDIENT X2022000857 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 21/10/2022 15 03 2.- Ajuntament de les Preses. 2022DECR000074 21/10/2022 
 
@@ -201,7 +198,6 @@ Ajuntament de les Preses. Reunió Zoom <u>https://localret-cat.zoom.us/j/9488899
 
 DOCUMENT DEC Codi Segur de Verificació: Origen: Administració Identificador document original: ES_L01081000_2022_19327911 Data d'impressió: 09/11/2022 11:18 23 Pàgina 2 de 2 
 
-EXPEDIENT X2022000857 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 21/10/2022 15 03 2.- Ajuntament de les Preses. 2022DECR000074 21/10/2022 
 
@@ -216,7 +212,6 @@ Signat electrònicament,
 
 DOCUMENT DEC Codi Segur de Verificació: Origen: Administració Identificador document original: ES_L01081000_2022_19241640 Data d'impressió: 09/11/2022 11:18 24 Pàgina 1 de 1 
 
-EXPEDIENT X2022000335 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/10/2022 20:47 2.- Ajuntament de les Preses. 2022DECR000073 19/10/2022 
 

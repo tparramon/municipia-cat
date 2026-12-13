@@ -48,7 +48,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL271223 
 
 **<mark>---------------------</mark>** 
 
@@ -88,7 +87,6 @@ JGL271223
 
 <!-- pàgina 3 -->
 
-JGL271223 
 
 <mark>cavalcada de Reis 2024, a favor de BARCELONA TRES-CENTS SEIXANTA GRAUS, SL., per un import de 4.889,13  euros IVA inclòs, de conformitat amb l’oferta presentada per registre en data 12 de desembre de 2023 amb registre 2023-E-RC4958</mark> 
 
@@ -124,7 +122,6 @@ JGL271223
 
 <!-- pàgina 4 -->
 
-JGL271223 
 
 <mark>durada no sigui superior a quatre anys.</mark> 
 
@@ -164,7 +161,6 @@ JGL271223
 
 <!-- pàgina 5 -->
 
-JGL271223 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 , de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -196,7 +192,6 @@ JGL271223
 
 <!-- pàgina 6 -->
 
-JGL271223 
 
 <mark>per atendre despeses derivades d’organització i compra de material per a activitats del Cicle de Nadal i Reis, d'acord amb l’informe favorable de la Regidoria i d’Intervenció.</mark> 
 
@@ -230,7 +225,6 @@ JGL271223
 
 <!-- pàgina 7 -->
 
-JGL271223 
 
 <mark>L’associació de comerciants és una entitat que dinamitza l’activitat comercial del municipi i treballa conjuntament amb la Regidoria de Promoció Econòmica per aplicar el pla de dinamització comercial. L’activitat realitzada per l’associació de comerciants es considera molt important per a la dinamització comercial del municipi i es considera necessari professionalitzar la seva gestió.</mark> 
 
@@ -270,7 +264,6 @@ JGL271223
 
 <!-- pàgina 8 -->
 
-JGL271223 
 
 <mark>de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -304,7 +297,6 @@ JGL271223
 
 <!-- pàgina 9 -->
 
-JGL271223 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat.</mark> 
 
@@ -342,7 +334,6 @@ _<mark>2. L'ordenació d'aquesta zona, continguda en aquestes Normes, i la que e
 
 <!-- pàgina 10 -->
 
-JGL271223 
 
 _<mark>Article 330 - Edificabilitat</mark>_ 
 
@@ -378,7 +369,6 @@ _<mark>c. Condicions d'edificació, com són les referents a l'alçada, façana 
 
 <!-- pàgina 11 -->
 
-JGL271223 
 
 _<mark>d. Característiques de l'ordenació en els seus aspectes diversos.</mark>_ 
 
@@ -424,7 +414,6 @@ _<mark>Que la finca sita en la calle Cruspinera número XX de Tiana, linda tambi
 
 <!-- pàgina 12 -->
 
-JGL271223 
 
 _<mark>y con tres plantas, otro de uso aparcamiento y con una planta y los tres restantes de uso almacén y de una planta.</mark>_ 
 
@@ -454,7 +443,6 @@ _<mark>- La planta baja tiene una superficie útil de 95,82 metros cuadrados y u
 
 <!-- pàgina 13 -->
 
-JGL271223 
 
 _<mark>- La planta primera tiene una superficie útil de 106,47 metros cuadrados y una superficie construida de 128,37 metros cuadrados. Además, cuenta con un espacio no habitable y, por lo tanto, no computable a efectos de edificabilidad de 1,25 metros cuadrados de superficie útil y 1,75 metros cuadrados de superficie construida.</mark>_ 
 
@@ -488,7 +476,6 @@ _<mark>Por lo que hace el volumen de almacén situado en el primer espacio exter
 
 <!-- pàgina 14 -->
 
-JGL271223 
 
 # _<mark>metros cuadrados.</mark>_ 
 
@@ -520,7 +507,6 @@ _<mark>El porcentaje de participación de esta entidad respecto a la parcela es 
 
 <!-- pàgina 15 -->
 
-JGL271223 
 
 # _<mark>ENTIDAD NÚMERO TRES.</mark>_ 
 
@@ -548,7 +534,6 @@ _<mark>En total, la entidad 3 cuenta con una superficie útil de 104,77 metros c
 
 <!-- pàgina 16 -->
 
-JGL271223 
 
 _<mark>Por lo que hace los espacios no habitables y que no cuentan a efectos al cómputo de edificabilidad, la entidad cuenta con una superficie útil de 53,05 metros cuadrados y una superficie construida de 66,10 metros cuadrados además de que cuenta con una servitud de paso hasta el pozo, de uso común entre la entidad 1 y la entidad 2 y que cuenta con una superficie útil de 1,25 metros cuadrados y una superficie construida de 1,75 metros cuadrados.</mark>_ 
 
@@ -582,7 +567,6 @@ _<mark>S’informa favorablement la parcel·lació.”=</mark>_
 
 <!-- pàgina 17 -->
 
-JGL271223 
 
 <mark>A data de la signatura d’aquest document resten per ingressar dita aportació els Ajuntaments de El Masnou , Tordera, Cabrils i Montgat. Sent excepció l’Ajuntament de Vilassar de Mar que ha fet una aportació a dit compte bancari de 2000€ i a qui es farà retorn de la diferència corresponent a  9.55€”=</mark> 
 

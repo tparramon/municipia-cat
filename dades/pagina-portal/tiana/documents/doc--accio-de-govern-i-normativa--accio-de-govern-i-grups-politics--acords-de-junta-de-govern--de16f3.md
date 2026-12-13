@@ -54,7 +54,6 @@ JGL140922
 
 <!-- pàgina 2 -->
 
-JGL140922 
 
 # **<mark>TEMES SOBREVINGUTS</mark>** 
 
@@ -88,7 +87,6 @@ Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48011 del p
 
 <!-- pàgina 3 -->
 
-JGL140922 
 
 # **<mark>4.- ADQUISICIÓ MOBILIARI BIBLIOTECA.</mark>** 
 
@@ -122,7 +120,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 4 -->
 
-JGL140922 
 
 conformitat amb l’oferta presentada per registre en de data 9 de març de 2022, referència 2022-E-RE-578 
 
@@ -160,7 +157,6 @@ De conformitat amb els preceptes citats anteriorment i altres de procedent i gen
 
 <!-- pàgina 5 -->
 
-JGL140922 
 
 Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -192,7 +188,6 @@ Vista la proposta presentada per Electrònica Girona 2012, SL, obrant a l’expe
 
 <!-- pàgina 6 -->
 
-JGL140922 
 
 Vist l’informe d’adjudicació de contractació menor de data 06.09.2022, obrant a l’expedient. 
 
@@ -224,7 +219,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 7 -->
 
-JGL140922 
 
 # **7.- DESPESA PER A LA CREACIÓ I IMPLANTACIÓ DE LA IDENTITAT VISUAL DE L'AJUNTAMENT.** 
 
@@ -256,7 +250,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 8 -->
 
-JGL140922 
 
 **Segon:** Autoritzar i disposar una despesa per import de 5.566,00 euros (Preu: 4.600,00 euros + 21% d’IVA: 966,00), a favor de JSS amb NIF xxx9990xx, amb càrrec a l’aplicació pressupostària de despesa SG 924022602 de l’exercici 2022. 
 
@@ -292,7 +285,6 @@ De conformitat amb els preceptes citats anteriorment i altres de procedent i gen
 
 <!-- pàgina 9 -->
 
-JGL140922 
 
 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -320,7 +312,6 @@ A l’emparament de les Bases específiques reguladores de l’atorgament de sub
 
 <!-- pàgina 10 -->
 
-JGL140922 
 
 1.- Aprovar la convocatòria per a la concessió de subvencions a l’impost de béns immobles per a persones amb una situació econòmica desfavorida i amb càrregues familiars, per a l’any 2022. 
 

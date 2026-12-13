@@ -46,7 +46,6 @@ JGL280623
 
 <!-- pàgina 2 -->
 
-JGL280623 
 
 # **<mark>PÚBLICA RESTAURANT AVI MINGO.</mark>** 
 
@@ -84,7 +83,6 @@ JGL280623
 
 <!-- pàgina 3 -->
 
-JGL280623 
 
 # **<mark>MANTENIMENT ESCOLA DE MÚSICA CURS 2021-2022. 22.EXPEDIENT 1849/2023. SUBVENCIÓ GENERALITAT MANTENIMENT ESCOLA DE DANSA, CURS 2021-2022.</mark>** 
 
@@ -113,7 +111,6 @@ JGL280623
 
 <!-- pàgina 4 -->
 
-JGL280623 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -141,7 +138,6 @@ JGL280623
 
 <!-- pàgina 5 -->
 
-JGL280623 
 
 <mark>als albarans i factures: (20230004575).</mark> 
 
@@ -176,7 +172,6 @@ JGL280623
 
 <!-- pàgina 6 -->
 
-JGL280623 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -203,7 +198,6 @@ JGL280623
 
 <!-- pàgina 7 -->
 
-JGL280623 
 
 <mark>restaurant els divendres i dissabtes compresos entre el 30 de juny del 2023 i el 18 de setembre de 2023, segons informe de l'Enginyer municipal que diu el següent:</mark> 
 
@@ -265,7 +259,6 @@ _<mark>11. L’enllumenat exterior ha de donar compliment al Decret 190/2015, de
 
 <!-- pàgina 9 -->
 
-JGL280623 
 
 _<mark>ambiental de l'enllumenament per a la protecció del medi nocturn. 12. Els horaris i els dies específics del tancament de carrer hauran d’estar fixats per la Policia local sempre dins de la franja horària màxima compresa entre les 20h i les 00h.</mark>_ 
 
@@ -295,7 +288,6 @@ _<mark>Caldrà fer efectiu el pagament de les taxes d’ocupació del domini pú
 
 <!-- pàgina 10 -->
 
-JGL280623 
 
 
 # **<mark>8.EXPEDIENT 421/2023. ACCÉS AL SERVEI DE TELEASSISTÈNCIA O D'AJUDA A DOMICILI</mark>** 
@@ -326,7 +318,6 @@ JGL280623
 
 <!-- pàgina 11 -->
 
-JGL280623 
 
 <mark>d’alcaldia 229/2023 de 20 de juny  que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -352,7 +343,6 @@ JGL280623
 
 <!-- pàgina 12 -->
 
-JGL280623 
 
 <mark>practicada per J. V. F.  en representació de Mima Industrial Llobregat SRL, respecte a l'obra de construcció d'un edifici plurifamiliar aïllat de 12 habitatges, piscina i aparcament a l’emparament de la llicència núm. 1725/21, concedida per acord de la Junta de Govern Local de data 28 de juliol de 2021.</mark> 
 
@@ -380,7 +370,6 @@ JGL280623
 
 <!-- pàgina 13 -->
 
-JGL280623 
 
 <mark>La primera ocupació resta condicionada al compliment dels següents requisits:</mark> 
 
@@ -410,7 +399,6 @@ JGL280623
 
 <!-- pàgina 14 -->
 
-JGL280623 
 
 <mark>- Concedir llicència per a la tinença i conducció d’animals potencialment perillosos a Sra. L. O. D.  , amb domicili al Passeig Vilesa, XXX, respecte d’una gossa de raça American Bully (número d’identificació 985113000631XXX) , de nom C.</mark> 
 
@@ -441,7 +429,6 @@ JGL280623
 
 <!-- pàgina 15 -->
 
-JGL280623 
 
 <mark>seva durada no sigui superior a quatre anys.</mark> 
 
@@ -473,7 +460,6 @@ JGL280623
 
 <!-- pàgina 16 -->
 
-JGL280623 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -501,7 +487,6 @@ JGL280623
 
 <!-- pàgina 17 -->
 
-JGL280623 
 
 <mark>als albarans i factures: AD 2023-4471.</mark> 
 
@@ -536,7 +521,6 @@ JGL280623
 
 <!-- pàgina 18 -->
 
-JGL280623 
 
 # **<mark>Antecedents de fet</mark>** 
 
@@ -564,7 +548,6 @@ JGL280623
 
 <!-- pàgina 19 -->
 
-JGL280623 
 
 <mark>Els premis atorgats de la 19a edició del Concurs de Música Jove Maresmusic no consisteixen en un pagament monetari, sinó en la participació en diferents esdeveniments musicals, el valor aproximat dels quals és:</mark> 
 
@@ -589,7 +572,6 @@ JGL280623
 
 <!-- pàgina 20 -->
 
-JGL280623 
 
 <mark>jove emergents amb els següents objectius:</mark> 
 
@@ -625,7 +607,6 @@ JGL280623
 
 <!-- pàgina 21 -->
 
-JGL280623 
 
 <mark>Les inscripcions es podran fer directament a la Web del concurs:</mark> <u><mark>www.maresmusic.cat.</mark></u> 
 
@@ -653,7 +634,6 @@ JGL280623
 
 <!-- pàgina 22 -->
 
-JGL280623 
 
 <mark>les cançons presentades dins del termini establerts, i es resoldrà en un únic acte administratiu la tria dels cinc grups i solistes semifinalistes.</mark> 
 
@@ -678,7 +658,6 @@ JGL280623
 
 <!-- pàgina 23 -->
 
-JGL280623 
 
 <mark>Fase classificatòria:</mark> 
 
@@ -739,7 +718,6 @@ JGL280623
 
 <!-- pàgina 25 -->
 
-JGL280623 
 
 <mark>*presència del català (fins a 5 punts si el català és majoritari en totes les cançons proposades pel grup)</mark> 
 
@@ -760,7 +738,6 @@ JGL280623
 
 <!-- pàgina 26 -->
 
-JGL280623 
 
 <mark>Sotmesa la proposta a votació, és aprovada  per unanimitat dels assistents.</mark> 
 
@@ -787,7 +764,6 @@ _<mark>Que s’han fet els tràmits pertinents i des de l’Agència d’habitat
 
 <!-- pàgina 27 -->
 
-JGL280623 
 
 _<mark>Per tal de poder fer la valoració favorable de la mesa d’emergències i així assegurar el pagament i accedir al pis disponible per a Serveis Socials de Visoren ens proposen que des de la Junta de Govern Local de l’Ajuntament de Tiana es demani a l’Agència de l’habitatge de Catalunya la valoració favorable d’aquesta.”=</mark>_ 
 
@@ -815,7 +791,6 @@ _<mark>Per tal de poder fer la valoració favorable de la mesa d’emergències 
 
 <!-- pàgina 28 -->
 
-JGL280623 
 
 <mark>l’informe d’intervenció. (Exp. 1769/2023).</mark> 
 
@@ -844,7 +819,6 @@ JGL280623
 
 <!-- pàgina 29 -->
 
-JGL280623 
 
 <mark>convocatòria pública), s’acorda:</mark> 
 

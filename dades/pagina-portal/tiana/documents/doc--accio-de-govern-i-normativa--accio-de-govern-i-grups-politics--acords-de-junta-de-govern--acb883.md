@@ -52,7 +52,6 @@ JGL020222
 
 <!-- pàgina 2 -->
 
-JGL020222 
 
 **<mark>LA INTENSITAT DE L'ENLLUMENAT PÚBLIC CRS. CENTRE I LOLA ANGLADA. 11.- ADJUDICACIÓ DEL CONTRACTE MENOR DEL SERVEI DE CONSERGERIA DEL PAVELLÓ D'ESPORTS.</mark>** 
 
@@ -78,7 +77,6 @@ JGL020222
 
 <!-- pàgina 3 -->
 
-JGL020222 
 
 <mark>c/Creu de Terme 6, propietat del Sr. FMM, s'acorda autoritzar, disposar i abonar  una despesa de 450 euros , (import de la franquícia de l'assegurança de responsabilitat civil), a càrrec de l'aplicació pressupostària 9200-22400 "Primes assegurances" , a favor de l’assegurança Allianz companyia de seguros y Reaseguros S.A.” amb CIF: A28007748. (Exp. 1076/21)</mark> 
 
@@ -94,7 +92,6 @@ JGL020222
 
 <!-- pàgina 4 -->
 
-JGL020222 
 
 
 <mark>Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assistents.</mark> 
@@ -119,7 +116,6 @@ JGL020222
 
 <!-- pàgina 5 -->
 
-JGL020222 
 
 <mark>l’informe emès per l’Enginyera Municipal que diu el següent:</mark> 
 
@@ -155,7 +151,6 @@ _<mark>S’hauran de complir en la realització dels treballs, les CONDICIONS PE
 
 <!-- pàgina 6 -->
 
-JGL020222 
 
 
 <mark>Abans de l’inici de les obres caldrà avisar als Tècnics Municipals per a l’acta de replanteig.</mark> 
@@ -183,7 +178,6 @@ JGL020222
 
 <!-- pàgina 7 -->
 
-JGL020222 
 
 <mark>. Taxa llicències urbanístiques:   0,65 €/m2 x 300,17 m2 = 195,11 euros.</mark> 
 
@@ -210,7 +204,6 @@ JGL020222
 
 <!-- pàgina 8 -->
 
-JGL020222 
 
 # **<mark>Exp. 3239/21</mark>** 
 
@@ -238,7 +231,6 @@ JGL020222
 
 <!-- pàgina 9 -->
 
-JGL020222 
 
 <mark>Autoritzar a l'arrendatari el Sr. JV, la instal·lació d'una caseta prefabricada, per guardar les eines a l'espai dels horts municipals a la parcel·la xxx. ja que hi ha diferents casetes d'aquestes característiques a diverses parcel·les, segons l'informe tècnic de data 25/01/22.</mark> 
 
@@ -264,7 +256,6 @@ JGL020222
 
 <!-- pàgina 10 -->
 
-JGL020222 
 
 # **<mark>LA INTENSITAT DE L'ENLLUMENAT PÚBLIC CRS. CENTRE I LOLA ANGLADA.</mark>** 
 
@@ -288,7 +279,6 @@ JGL020222
 
 <!-- pàgina 11 -->
 
-JGL020222 
 
 <mark>Tercer. Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -315,7 +305,6 @@ JGL020222
 
 <!-- pàgina 12 -->
 
-JGL020222 
 
 <mark>ACORD</mark> 
 
@@ -340,7 +329,6 @@ JGL020222
 
 <!-- pàgina 13 -->
 
-JGL020222 
 
 Vista la providència de l'alcaldia de data 1 de febrer de 2022 per a que s'iniciï l'expedient per a l'aprovació del conveni esmentat a l'encapçalament. 
 
@@ -370,7 +358,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 14 -->
 
-JGL020222 
 
 <mark>Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assistents.</mark> 
 

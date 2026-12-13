@@ -92,7 +92,6 @@ Segon. Autoritzar i disposar la despesa per import de 3.000 euros, a favor de Cl
 
 Tercer. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament de Tiana, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 4155/2025.  CONVENI AMB EL TIANA CLUB PETANCA** 
 
@@ -102,7 +101,6 @@ Segon. Autoritzar i disposar la despesa per import de 1.500 euros (IVA inclòs),
 
 Tercer. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament de Tiana, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.-EXPEDIENT 2250/2025. JUSTIFICACIÓ CONVENI AGRUPACIÓ AMICS DE LA SARDANA** 
 
@@ -116,7 +114,6 @@ Segon. No procedir a l’abonament del 20% pendent (1.600 euros), atès que l’
 
 Tercer. Reclamar a l’entitat la devolució de 357,20 euros, corresponents a la part que no han pogut justificar. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 1750/2025. JUSTIFICACIÓ CONVENI ASSOCIACIÓ VISIGÒDIA** 
 
@@ -126,7 +123,6 @@ Segon.- Procedir el pagament del 20% restant (1.600 euros) del conveni de col·l
 
 Tercer.-  Notificar aquest acord a l’entitat beneficiària, als efectes oportuns. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 1722/2025. SUBVENCIONS PER ACTIVITATS ESPORTIVES 2025** 
 
@@ -141,7 +137,6 @@ Tercer.- Notificar la present resolució als interessats.
 
 <!-- pàgina 5 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **7.- EXPEDIENT 2212/2025. DESPESA. ADJUDICACIÓ LICITACIÓ SERVEI DE MANTENIMENT DELS EQUIPS DE CLIMATITZACIÓ DE LA SALA ALBÉNIZ** 
 
@@ -155,7 +150,6 @@ Quart. Designar com a responsable del present contracte a l’enginyer municipal
 
 Cinquè. Notificar aquest acord al candidat que ha participat en el procediment. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 4047/2025. DESPESA. MILLORES DE JARDINERIA DEL PARC DE SALVADOR ESPRIU – CIUTADELLA** 
 
@@ -171,7 +165,6 @@ Tercer. Designar responsable del contracte a Antoni Tubau, tècnic de medi ambie
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2025-11512. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 2486/2025. DESPESA. SUBMINISTRAMENT DE 70 M2 DE TARIMA AL PARC DE CAN PUIGCARBÓ** 
 
@@ -183,7 +176,6 @@ Tercer. Designar responsable del contracte a Antoni Tubau, tècnic de medi ambie
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2025-11267. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **10.EXPEDIENT 4066/2025. DESPESA. SUBMINISTRAMENT DE 20 PAPERERES** 
 
@@ -201,7 +193,6 @@ Tercer. Designar responsable del contracte a Antoni Tubau, tècnic de medi ambie
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2025-11403. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 4197/2025. DESPESA. CONTRACTE DE MANTENIMENT DE LES ÀREES DE JOCS INFANTILS DURANT 8 MESOS** 
 
@@ -213,7 +204,6 @@ Tercer. Designar responsable del contracte a Lorena Soriano, arquitecta municipa
 
 Quart. Comunicar a l'adjudicatari que ha d'incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220259000066. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 3783/2025. DESPESA. INSTAL·LACIÓ DE 41 BANCS I 19 UNITATS DE CADIRA** 
 
@@ -231,7 +221,6 @@ Tercer. Designar responsable del contracte a Antoni Tubau, tècnic de medi ambie
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2025-10879. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- EXPEDIENT 2484/2025. DESPESA. SUBMINISTRAMENT BANS I CADIRES PER A LA SUBSTITUCIÓ DE MOBILIARI A DIFERENTS PARCS** 
 
@@ -243,7 +232,6 @@ Tercer. Designar responsable del contracte a Antoni Tubau, tècnic de medi ambie
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2025-10898. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 4046/2025. DESPESA. SUBMINISTRAMENT DE PLANTES AUTÒCTONES I TERRA VEGETAL PER A PLANTACIÓ** 
 
@@ -261,7 +249,6 @@ Tercer. Designar responsable del contracte a Antoni Tubau, tècnic de medi ambie
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2025-11511. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **15.- EXPEDIENT 3787/2025. DESPESA. SUBMINISTRAMENT DE 25 M2 DE TARIMA PER TAL DE DISPOSAR DE MATERIAL EN STOCK** 
 
@@ -273,7 +260,6 @@ Tercer. Designar responsable del contracte a Antoni Tubau, tècnic de medi ambie
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2025-11266. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 9
 
@@ -289,7 +275,6 @@ Tercer. Designar responsable del contracte a Antoni Tubau, tècnic de medi ambie
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2025-11780. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **17.- EXPEDIENT 4101/2025. DESPESA. TREBALLS D'ADAPTACIÓ DE PASSOS DE VIANANTS AL C. CIUTADELLA, 10, CREUAMENT C. DR BARRAQUER-C. JOAN MIRÓ, AL C. MARE DE DÉU DE LA MERCÈ I A L'AV, ISAAC ALBÉNIZ, 8** 
 
@@ -305,7 +290,6 @@ Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència 
 
 <!-- pàgina 11 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **18.- EXPEDIENT 4175/2025. DESPESA. EXECUCIÓ DE SOLERA DE FORMIGÓ DE AL PARC DE CAN PUIGCARBÓ** 
 
@@ -317,13 +301,11 @@ Tercer. Designar responsable del contracte a Antoni Tubau, tècnic de medi ambie
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2025-11781. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **19.- EXPEDIENT 4310/2025. DESPESA. RELACIÓ DE FACTURES** 
 
 - Aprovar la relació comptable de factures F-2025-107 comprensiva de 7 fulls per un import de  70.203,69 euros en els termes que consten a l’informe (Exp. 4310/2025). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **20.- EXPEDIENT 4345/2025. AUTORITZACIÓ FESTA DE NADAL DE L'ESCOLA BRESSOL MUNICIPAL A LA PL. DE LA VILA I JARDINS LOLA ANGLADA** 
 
@@ -341,7 +323,6 @@ Segon.- Informar que s’ha procedit a la tramitació del material sol·licitat 
 
 Tercer.- Comunicar a l’AFA i als pares i mares de l’EBM del present acord. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **21.- EXPEDIENT 4314/2025. LLICÈNCIA URBANÍSTICA AV. ISAAC ALBÉNIZ, XX** 
 
@@ -373,7 +354,6 @@ Ordenança Fiscal 5 ICIO (4%): 7,60€.
 
 Ordenança Fiscal 23 Taxa de llicència urbanística ( tarifa mínima): 19,90€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **22.- EXPEDIENT 4276/2025. LLICÈNCIA URBANÍSTICA CARRER PINTOR ÀLVAR SUÑOL, XX** 
 
@@ -405,7 +385,6 @@ Pressupost obra: 3.500€. Ordenança Fiscal 5 ICIO (4%): 140€.
 
 Ordenança Fiscal 23 Taxa de llicència urbanística (1%): 35€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **23.- EXPEDIENT 930/2021. ANUL·LACIÓ LLICÈNCIA URBANÍSTICA AV. ONZE DE SETEMBRE, XX** 
 
@@ -413,13 +392,11 @@ Primer. Tenir coneixement de la renúncia per anul·lació, presentada el 15 de 
 
 Segon. Un cop comprovat que les obres no s’han dut a terme, procedir a l’anul·lació de la liquidació tributària número 29036, per un import de 134,64 €, i girar-ne una de nova per l'import de 33,66 €, d’acord amb l’informe emès pels serveis tècnics municipals. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **24.- EXPEDIENT 2961/2025. DEVOLUCIÓ DE GARANTIA C. MATAS, XX** 
 
 Vist els informes favorables dels serveis tècnics i de tresoreria que consten en l'expedient, s’aprova la devolució de la fiança constituïda per un import de 117,45 € pel Sr. S. G. S., amb DNI XXX2070XX, amb data de 7 de febrer de 2025. Aquesta fiança es va constituir com a aval de garantia per danys als elements urbanístics públics en l'expedient 3889-2024, per a la construcció d'una piscina al carrer Matas, XX. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **25.- EXPEDIENT 2597/2025. DEVOLUCIÓ DE GARANTIA PER TALA D'ARBRES AL C. SANT ISIDRE, XX** 
 
@@ -429,7 +406,6 @@ Vist els informes favorables del tècnic de medi ambient i de tresoreria que con
 
 <!-- pàgina 15 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **26.- EXPEDIENT 3898/2025. LICITACIÓ. APROVACIÓ EXPEDIENT CONTRACTE OBRES DE REPARACIÓ DE LES VORERES A LA RONDA ERNEST LLUCH** 
 
@@ -467,7 +443,6 @@ Tercer. Aprovar la despesa per fer front al contracte, per import de 105.260,10 
 
 Quart. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament de Tiana en la forma prevista a l'article 135 de la LCSP per a que en el termini de vint (20) dies naturals es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **27.- EXPEDIENT 4119/2025. LICITACIÓ. APROVACIÓ EXPEDIENT CONTRACTE D'URBANITZACIÓ PLA SECTOR CAN MATAS, APARCAMENT I ACCESSOS ÀMBIT PÚBLIC CAN MATAS** 
 
@@ -509,7 +484,6 @@ Tercer. Aprovar la despesa per fer front al contracte, per import de 717.133,45 
 
 Quart. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament de Tiana en la forma prevista a l'article 135 de la LCSP per a que en el termini de vint (20) dies naturals es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **28.- EXPEDIENT 4152/2025. LICITACIÓ. APROVACIÓ D'EXPEDIENT DEL CONTRACTE D'OBRES DE COBERTA PARCIAL D'UN PATI D'ESPORTS A L'ESCOLA TIZIANA** 
 
@@ -551,7 +525,6 @@ equipaments municipals de l’exercici vigent (A_2025-12563).
 
 Quart. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament de Tiana en la forma prevista a l'article 135 de la LCSP per a que en el termini de vint (20) dies naturals es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **29.- TEMES SOBREVINGUTS** 
 

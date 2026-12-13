@@ -52,7 +52,6 @@ JGL280819
 
 <!-- pàgina 2 -->
 
-JGL280819 
 
 <mark>Informe tècnic de la Regidoria d’Educació per a la informació de quotes d’escolarització a l’escola bressol municipal “El més petit de tots”, curs 2019-2020.</mark> 
 
@@ -78,7 +77,6 @@ JGL280819
 
 <!-- pàgina 3 -->
 
-JGL280819 
 
 **Exp. 1640/2019.-** Autoritzar a la Sra. SG, de conformitat amb l’informe emès per l’Enginyer Tècnic Agrícola, per realitzar a la finca sita al Cr.Lleida, XX, treballs consistents en la tala d'un arbre (Araucaria heterophylla). 
 
@@ -100,7 +98,6 @@ El dipòsit previ serà retingut com a garantia. El termini per efectuar la repo
 
 <!-- pàgina 4 -->
 
-JGL280819 
 
 # **<mark>5.- COMUNICACIÓ ACTIVITAT PÀRKING</mark>** 
 
@@ -125,7 +122,6 @@ JGL280819
 
 <!-- pàgina 5 -->
 
-JGL280819 
 
 <mark>Exp. 2134/18</mark> 
 
@@ -151,7 +147,6 @@ JGL280819
 
 <!-- pàgina 6 -->
 
-JGL280819 
 
 <mark>2.- Autoritzar una despesa de 1.565,55 euros a càrrec de l’aplicació pressupostària 3421.22706 “Gestió piscina estiu”.</mark> 
 

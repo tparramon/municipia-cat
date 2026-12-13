@@ -82,7 +82,6 @@ Essent les 21:10h s’incorpora a la sessió la Sra. M. Angeles LOUZAN i VÁZQUE
 
 **<u>2.- APROVACIÓ, SI S’ESCAU, DE LA RATIFICACIÓ DE LA RESOLUCIÓ D’ALCALDIA NÚM. 97/2018 DE DATA 25 DE JUNY DE 2018 REFERENT A L’APROVACIÓ DE LA SOL·LICITUD DE SUBVENCIÓ 1,5% CULTURAL PER AL PROJECTE BÀSIC “REHABILITACIÓN INTERIOR DE LA TORRE DE VALLFEROSA Y ADECUACIÓN DEL ENTORNO" PRESENTADA DAVANT DEL MINISTERI DE FOMENT.</u>** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -110,7 +109,6 @@ _Visto que en el Pleno de la corporación del pasado 4 de agosto de 2017 aprobó
 
 _Visto que el detalle de financiación es el que sigue:_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -130,7 +128,6 @@ En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d�
 
 El Sr. Alcalde diu que aquesta subvenció ja es va demanar l’any passat, i que malgrat encara no s’ha resolt s’hi va trucar per saber com estava i ens van indicar que havíem obtingut una puntuació de alta, 63 punts, però per sota de 65 punts, que és la puntuació requerida per ser seleccionats. Enguany es torna a demanar l’ajut pel mateix projecte l’únic que enlloc de sol·licitar el 75% hem sol·licitat el 70% per tal de millorar el barem de la puntuació. Avui també hem sol·licitat un ajut a l’IEI pel mateix projecte per tal de poder ajustar el finançament. En aquest acord també es ratifica 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -168,7 +165,6 @@ S’adjunta la relació de decrets pendents de donar-ne compte al Ple:
 |96/2018|22/06/2018|Contractació de personal laboral temporal no permanent d'empleats|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -208,7 +204,6 @@ La Sra. Mercè VALLS i QUEROL, diu que tenia entès que la direcció de la resid
 
 El Sr. Alcalde diu que totes les places que hi ha a la residència de Torà són públiques i l’assignació ve determinada per Benestar social. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -238,7 +233,6 @@ _1. La deriva repressiva de l’Estat espanyol ha degenerat en una doble pervers
 
 _2. El Tribunal Constitucional no ha resolt en l’esfera que li corresponia el conflicte de naturalesa política que se li plantejava, i ha derivat a la via penal les actuacions pròpies d’un parlament. Amb aquesta actuació, s’ha vulnerat de manera flagrant i greu el principi_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -254,7 +248,6 @@ _6. Finalment, no es pararà de denunciar l’existència de presos i preses pol
 
 **_SEGON.-_** _Comunicar l’aprovació d’aquesta moció a l’ACM i al Parlament de Catalunya.”_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -288,7 +281,6 @@ El Sr. Màrius diu que la columna de la creu s’hauria de canviar perquè està
 
 El Sr. Alcalde li respon que quan s’hagi cosexat es farà alguna cosa. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -322,7 +314,6 @@ Núria CASTELLÀ i GOU
 
 Magí COSCOLLOLA i ANDREU 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -340,5 +331,4 @@ El Sr. Alcalde li respon que va enviar els danys de la Creu a la companyia d’a
 
 Acaben les intervencions del públic essent les 22:40h. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

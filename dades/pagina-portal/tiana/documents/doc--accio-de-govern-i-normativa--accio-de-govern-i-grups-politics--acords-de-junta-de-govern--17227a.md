@@ -46,7 +46,6 @@ JGL090621
 
 <!-- pàgina 2 -->
 
-JGL090621 
 
 **<mark>MATARÓ. BROFAR (RESIDÈNCIA SANT CEBRIÀ) 11.- PREU PÚBLIC ACTIVITAT ESPORTIVA.</mark>** 
 
@@ -73,7 +72,6 @@ JGL090621
 
 <!-- pàgina 3 -->
 
-JGL090621 
 
 S.L, (B-64145550) pel control d'accés als actes  de Sant Antoni. 1670/21) 
 
@@ -95,7 +93,6 @@ S.L, (B-64145550) pel control d'accés als actes  de Sant Antoni. 1670/21)
 
 <!-- pàgina 4 -->
 
-JGL090621 
 
 - Exp. 1656/21.- Autoritzar i disposar a càrrec de l'aplicació pressupostària 4391-22614 "Promoció al comerç local", dins del actes de celebració de "Festivalet"  del Tast Tiana,  les despeses següents: 
 
@@ -117,7 +114,6 @@ JGL090621
 
 <!-- pàgina 5 -->
 
-JGL090621 
 
 # **<mark>3.- LLICÈNCIES D’OBRES.</mark>** 
 
@@ -145,7 +141,6 @@ JGL090621
 
 <!-- pàgina 6 -->
 
-JGL090621 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -172,7 +167,6 @@ JGL090621
 
 <!-- pàgina 7 -->
 
-JGL090621 
 
 <mark>obres és de 5.900 euros, s’aprova la següent liquidació:</mark> 
 
@@ -200,7 +194,6 @@ JGL090621
 
 <!-- pàgina 8 -->
 
-JGL090621 
 
 **<mark>- Exp. 1555/21.-</mark>** <mark>Autoritzar a xxx en representació de la Comunitat de Propietaris, per realitzar a la finca sita al Ps. de la Vilesa, xxx, treballs consistents en la reparació de la terrassa.</mark> 
 
@@ -227,7 +220,6 @@ JGL090621
 
 <!-- pàgina 9 -->
 
-JGL090621 
 
 <mark>- 218,30 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost).</mark> 
 
@@ -254,7 +246,6 @@ JGL090621
 
 <!-- pàgina 10 -->
 
-JGL090621 
 
 <mark>per l’Enginyera Tècnica Agrícola, per realitzar a la finca sita al c/Santiago Rusiñol xxx, per treballs consistents en la tala d'un arbre, un cedre (Cedrus atlantica glauca).</mark> 
 
@@ -282,7 +273,6 @@ JGL090621
 
 <!-- pàgina 11 -->
 
-JGL090621 
 
 **<mark>- Exp. 1516/21.-</mark>** <mark>Autoritzar a xxx en representació de xxx, per realitzar a la finca sita a la Riera de Tiana, xxx, treballs consistents en la rehabilitació de porxo existent.</mark> 
 
@@ -310,7 +300,6 @@ JGL090621
 
 <!-- pàgina 12 -->
 
-JGL090621 
 
 <mark>consistents en l'ampliació de la instal•lació solar fotovoltaica per aprofitament elèctric, segons projecte presentat.</mark> 
 
@@ -338,7 +327,6 @@ JGL090621
 
 <!-- pàgina 13 -->
 
-JGL090621 
 
 **<mark>- Exp. 1481/21.-</mark>** <mark>Autoritzar a xxx en representació de xxx, per realitzar a la finca sita al Camí Can Garra, xxx, obres consistents en la construcció de mur de contenció interior de la finca, segons projecte presentat.</mark> 
 
@@ -366,7 +354,6 @@ JGL090621
 
 <!-- pàgina 14 -->
 
-JGL090621 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -393,7 +380,6 @@ JGL090621
 
 <!-- pàgina 15 -->
 
-JGL090621 
 
 <mark>(tarifa mínima).</mark> 
 
@@ -421,7 +407,6 @@ JGL090621
 
 <!-- pàgina 16 -->
 
-JGL090621 
 
 - <mark>67,48 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost).</mark> 
 
@@ -449,7 +434,6 @@ JGL090621
 
 <!-- pàgina 17 -->
 
-JGL090621 
 
 <mark>Condicions de la llicència:</mark> 
 
@@ -477,7 +461,6 @@ JGL090621
 
 <!-- pàgina 18 -->
 
-JGL090621 
 
 <mark>De conformitat amb l’establert a l’Ordenança Fiscal núm. 23, reguladora de la Taxa per Llicències Urbanístiques, s’aprova la següent liquidació:</mark> 
 
@@ -506,7 +489,6 @@ JGL090621
 
 <!-- pàgina 19 -->
 
-JGL090621 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -529,7 +511,6 @@ JGL090621
 
 <!-- pàgina 20 -->
 
-JGL090621 
 
 **<mark>- Exp. 1411/21.-</mark>** <mark>Autoritzar a xxx, per realitzar a la finca sita al Ps. de la Vilesa, xxx, treballs consistents en la reforma de la cuina.</mark> 
 
@@ -578,7 +559,6 @@ Atès que segon resulta de l’informe tècnic  que consta a l’expedient resta
 
 <!-- pàgina 22 -->
 
-JGL090621 
 
 # **1308/2021.** 
 
@@ -602,7 +582,6 @@ Autoritzar a xxx, per instal·lar una caseta de pirotècnia al Cr. Mar /accés P
 
 <!-- pàgina 23 -->
 
-JGL090621 
 
 <mark>81.3 del Reial decret legislatiu 5/2015 de 30 d’octubre, pel qual s’aprova el Text Refós de la Llei de l’Estat Bàsic de l’Empleat Públic, i amb el procediment de comissió de serveis establert als article 48 i 51 del Reial Decret 128/2018 de 16 de març, pel qual es regula el règim  jurídic dels funcionaris d’Administració Local, amb habilitació de caràcter nacional, s’acorda:</mark> 
 
@@ -631,7 +610,6 @@ JGL090621
 
 <!-- pàgina 24 -->
 
-JGL090621 
 
 <mark>pugui prorrogar d'acord amb la normativa vigent.</mark> 
 
@@ -661,7 +639,6 @@ JGL090621
 
 <!-- pàgina 25 -->
 
-JGL090621 
 
 <mark>Es dona trasllat al Col·legi de Secretaris, Interventors i Tresorers d’Administració Local de Catalunya (CSITAL) d’aquest anunci perquè en doni publicitat en el seu web durant el mateix termini de deu dies.”=</mark> 
 
@@ -686,7 +663,6 @@ JGL090621
 
 <!-- pàgina 26 -->
 
-JGL090621 
 
 # **<mark>Exp. 1691/21</mark>** 
 
@@ -712,7 +688,6 @@ JGL090621
 
 <!-- pàgina 27 -->
 
-JGL090621 
 
 <mark>va posar mitjançant Denúncia en coneixement de la Fiscalia als efectes de dirimir possibles responsabilitats penals.</mark> 
 
@@ -738,7 +713,6 @@ JGL090621
 
 <!-- pàgina 28 -->
 
-JGL090621 
 
 <mark>les diligències prèvies núm. 585/2020 tramitades pel Jutjat d’Instrucció núm. 4 de Mataró.</mark> 
 
@@ -786,7 +760,6 @@ Atès que durant el decurs de l’obra es va apreciar que hi havia partides no c
 
 <!-- pàgina 30 -->
 
-JGL090621 
 
 3) Adequació dels conductes de xapa a la nova normativa d’obligat compliment. 
 
@@ -810,7 +783,6 @@ Vist l’informe dels serveis tècnics municipals , s’acorda:
 
 <!-- pàgina 31 -->
 
-JGL090621 
 
 que representa un increment envers el pressupost adjudicat inicialment, del 9,622%. 
 

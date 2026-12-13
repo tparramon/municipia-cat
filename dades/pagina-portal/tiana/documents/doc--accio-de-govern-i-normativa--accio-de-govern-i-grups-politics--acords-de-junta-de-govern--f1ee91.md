@@ -86,7 +86,6 @@ JGL260723
 
 <!-- pàgina 3 -->
 
-JGL260723 
 
 **<mark>29.- EXPEDIENT 2077/2023. DESPESA ESPECTACLE DE CIRC ITINERANT "OPEN DOOR"</mark>** 
 
@@ -124,7 +123,6 @@ JGL260723
 
 <!-- pàgina 4 -->
 
-JGL260723 
 
 # **<mark>"POTSER NO HI HA FINAL"</mark>** 
 
@@ -156,7 +154,6 @@ JGL260723
 
 <!-- pàgina 5 -->
 
-JGL260723 
 
 **<mark>Segon.</mark>** <mark>Autoritzar i disposar una despesa per import de 3.250,00 euros (exempts d’IVA), a favor de Associació Sociocultural de circ, amb CIF G-65190431, amb càrrec a l’aplicació pressupostària de despesa CICLE FESTIU / FESTIVALS ARTÍSTICS - 3380 22609 -  de l’exercici vigent.</mark> 
 
@@ -190,7 +187,6 @@ JGL260723
 
 <!-- pàgina 6 -->
 
-JGL260723 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 18/07/2023, obrant a l’expedient.</mark> 
 
@@ -220,7 +216,6 @@ JGL260723
 
 <!-- pàgina 7 -->
 
-JGL260723 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -254,7 +249,6 @@ JGL260723
 
 <!-- pàgina 8 -->
 
-JGL260723 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -282,7 +276,6 @@ JGL260723
 
 <!-- pàgina 9 -->
 
-JGL260723 
 
 
 # **<mark>Antecedents de fet</mark>** 
@@ -309,7 +302,6 @@ JGL260723
 
 <!-- pàgina 10 -->
 
-JGL260723 
 
 <mark>anys.</mark> 
 
@@ -339,7 +331,6 @@ JGL260723
 
 <!-- pàgina 11 -->
 
-JGL260723 
 
 <mark>Considerant que l’Ajuntament anualment cal que adquireixi materials per subministrar als veïns i veïnes de Tiana com són els bujols de 20 litres de resta i orgànica així com altres bujols de característiques similars i diferents  volums per la recollida de grans productors i que al tractar-se d’una compra recorrent ha de ser subjecte a una licitació dels subministres. La Junta de Govern Local</mark> 
 
@@ -369,7 +360,6 @@ JGL260723
 
 <!-- pàgina 12 -->
 
-JGL260723 
 
 **<mark>PRIMER.</mark>** <mark>L'execució de les obres municipals requereix la prèvia elaboració, supervisió, aprovació i replanteig del corresponent projecte que definirà amb precisió l'objecte de l’obra. . L'aprovació del projecte correspondrà a l'òrgan de contractació tret que estigui específicament atribuïda a un altre òrgan per una norma jurídica.</mark> 
 
@@ -399,7 +389,6 @@ _<mark>Article 9. Classes</mark>_
 
 <!-- pàgina 13 -->
 
-JGL260723 
 
 _<mark>9.1 Les obres locals poden ser d’urbanització i ordinàries.</mark>_ 
 
@@ -435,7 +424,6 @@ _<mark>12.1 A l’efecte de l’elaboració dels projectes corresponents, les ob
 
 <!-- pàgina 14 -->
 
-JGL260723 
 
 _<mark>a) Obres de primer establiment, reforma o gran reparació.</mark>_ 
 
@@ -463,7 +451,6 @@ _<mark>b) Un pressupost, integrat o no per altres de parcials, amb l’expressi�
 
 <!-- pàgina 15 -->
 
-JGL260723 
 
 _<mark>c) El plec de prescripcions tècniques particulars, on es faci la descripció de les obres i se’n reguli l’execució.</mark>_ 
 
@@ -497,7 +484,6 @@ _<mark>a) La relació detallada i la valoració dels béns que s’hagin d’ocu
 
 <!-- pàgina 16 -->
 
-JGL260723 
 
 _<mark>Article 26</mark>_ 
 
@@ -527,7 +513,6 @@ _<mark>b) L’impost sobre el valor afegit que gravi l’execució de l’obra, 
 
 <!-- pàgina 17 -->
 
-JGL260723 
 
 _<mark>27.3 El pressupost de l’obra, quan aquesta la porti a terme la mateixa administració, és el d’execució material, incrementat en el percentatge que representin les quantitats que hagin de percebre, si s’escau, els empresaris col·laboradors pel treball o la gestió que aportin. En el pressupost s’ha d’incloure, com a partida independent, l’impost sobre el valor afegit que correspongui.</mark>_ 
 
@@ -585,7 +570,6 @@ _<mark>30.2 Els plànols han de ser suficientment descriptius perquè se’n pug
 
 <!-- pàgina 19 -->
 
-JGL260723 
 
 _<mark>3 Els projectes han d’incloure, quan siguin necessaris, els plànols d’informació, generals, constructius i de replanteig, i de detall, sens perjudici d’altres d’exigibles segons el tipus de l’obra.</mark>_ 
 
@@ -613,7 +597,6 @@ _<mark>36.1 Quan els projectes d’obres no hagin estat elaborats pels serveis t
 
 <!-- pàgina 20 -->
 
-JGL260723 
 
 <mark>36</mark> _<mark>.2 Quan els ens locals no disposin de serveis tècnics propis, correspon emetre l’esmentat informe de comprovació al consell comarcal, a la diputació o a l’Administració de la Generalitat, les quals l’han de formular d’acord amb la normativa aplicable.</mark>_ 
 
@@ -673,7 +656,6 @@ _<mark>38.1 L’aprovació dels projectes d’obres ordinàries correspon als di
 
 <!-- pàgina 22 -->
 
-JGL260723 
 
 <mark>respecte a obres menors de reparació dels locals del CAU, bloc 1, consistents en:</mark> 
 
@@ -726,7 +708,6 @@ JGL260723
 
 <!-- pàgina 23 -->
 
-JGL260723 
 
 <mark>• Persianes: hi ha forats que han estat fets amb foc ( vandalisme provocat per gent aliena al Cau) i falten tapes que cobreixin el motor de les persianes</mark> 
 
@@ -759,7 +740,6 @@ JGL260723
 
 <!-- pàgina 24 -->
 
-JGL260723 
 
 <mark>del Règim Local.</mark> 
 
@@ -796,7 +776,6 @@ _<mark>En les obres locals s’han de tenir en compte les condicions tècniques,
 
 <!-- pàgina 25 -->
 
-JGL260723 
 
 _<mark>naturals i d’altre caràcter que estableixi la normativa sectorial que els sigui aplicable.</mark>_ 
 
@@ -831,7 +810,6 @@ _<mark>12.4 Es consideren obres de reparació les necessàries per esmenar un da
 
 <!-- pàgina 26 -->
 
-JGL260723 
 
 _<mark>gran reparació. En els altres casos, que no revesteixen complexitat tècnica constructiva, per no ser necessàries obres arquitectòniques bàsiques com les esmentades, es consideren obres de reparació menor.</mark>_ 
 
@@ -865,7 +843,6 @@ _<mark>25.1 A mes, si escau, el projecte ha d’incloure:</mark>_
 
 <!-- pàgina 27 -->
 
-JGL260723 
 
 _<mark>a) Un programa de desenvolupament dels treballs.</mark>_ 
 
@@ -895,7 +872,6 @@ _<mark>Memòria del projecte</mark>_
 
 <!-- pàgina 28 -->
 
-JGL260723 
 
 _<mark>26.1 La memòria ha de considerar els factors sòcio-econòmics, tècnics, administratius i estètics que defineixin les obres projectades i les seves característiques, com també la justificació de la solució adoptada, sens perjudici d’altres dades i, si s’escau, els elements que estableixi la normativa sectorial aplicable.</mark>_ 
 
@@ -925,7 +901,6 @@ _<mark>27.3 El pressupost de l’obra, quan aquesta la porti a terme la mateixa<
 
 <!-- pàgina 29 -->
 
-JGL260723 
 
 _<mark>administració, és el d’execució material, incrementat en el percentatge que representin les quantitats que hagin de percebre, si s’escau, els empresaris col·laboradors pel treball o la gestió que aportin. En el pressupost s’ha d’incloure, com a partida independent, l’impost sobre el valor afegit que correspongui.</mark>_ 
 
@@ -982,7 +957,6 @@ _<mark>30.1 Els plànols han de descriure les representacions gràfiques que per
 
 <!-- pàgina 31 -->
 
-JGL260723 
 
 _<mark>situar, replantejar i construir les obres.</mark>_ 
 
@@ -1011,7 +985,6 @@ _<mark>16.3 Els ens locals, de forma motivada, poden sol·licitar l’assistènc
 
 <!-- pàgina 32 -->
 
-JGL260723 
 
 _<mark>l’Administració de la Generalitat, la qual s’ha de prestar en els termes establerts en la legislació aplicable.</mark>_ 
 
@@ -1070,7 +1043,6 @@ _<mark>38.1 L’aprovació dels projectes d’obres ordinàries correspon als di
 
 <!-- pàgina 34 -->
 
-JGL260723 
 
 <mark>ACORDA</mark> 
 
@@ -1104,7 +1076,6 @@ JGL260723
 
 <!-- pàgina 35 -->
 
-JGL260723 
 
 <mark>-          La demora en el pagament del preu per part de l’Administració per un termini superior a sis mesos.</mark> 
 
@@ -1140,7 +1111,6 @@ JGL260723
 
 <!-- pàgina 36 -->
 
-JGL260723 
 
 # **<mark>Antecedents de fet</mark>** 
 
@@ -1172,7 +1142,6 @@ JGL260723
 
 <!-- pàgina 37 -->
 
-JGL260723 
 
 <mark>d’Analistes Socials), amb CIF B64816838, amb càrrec a l’aplicació pressupostària de despesa 3120-22611 Salut Social i comunitària i hàbits saludables de l’exercici vigent.</mark> 
 
@@ -1206,7 +1175,6 @@ JGL260723
 
 <!-- pàgina 38 -->
 
-JGL260723 
 
 <mark>inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -1242,7 +1210,6 @@ JGL260723
 
 <!-- pàgina 39 -->
 
-JGL260723 
 
 <mark>l’expedient.</mark> 
 
@@ -1274,7 +1241,6 @@ JGL260723
 
 <!-- pàgina 40 -->
 
-JGL260723 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -1342,7 +1308,6 @@ JGL260723 <mark>2023-E-RE-2141</mark>
 
 <!-- pàgina 42 -->
 
-JGL260723 
 
 <mark>subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -1368,7 +1333,6 @@ JGL260723
 
 <!-- pàgina 43 -->
 
-JGL260723 
 
 <mark>alienes a Pirotecnia Tomás, s'hagi de retardar l'espectacle (fins a un màxim de 24 H), l'organitzador es farà càrrec de totes les despeses que s'ocasionin com la vigilància de l'espectacle, dietes o salaris, pernoctacions, entre d'altres…</mark> 
 
@@ -1396,7 +1360,6 @@ JGL260723
 
 <!-- pàgina 44 -->
 
-JGL260723 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -1429,7 +1392,6 @@ JGL260723
 
 <!-- pàgina 45 -->
 
-JGL260723 
 
 <mark>Curasana Primeros Auxilios, S.L., per un import de 709,00 euros + 148,89 euros, corresponent al 21% d’IVA., de conformitat amb l’oferta presentada per registre en data 17 de juliol de 2023 i amb número 2023-E-RC-3125.</mark> 
 
@@ -1465,7 +1427,6 @@ JGL260723
 
 <!-- pàgina 46 -->
 
-JGL260723 
 
 <mark>competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -1499,7 +1460,6 @@ JGL260723
 
 <!-- pàgina 47 -->
 
-JGL260723 
 
 # **<mark>Fonaments de dret</mark>** 
 
@@ -1587,7 +1547,6 @@ _L’objecte del projecte és la descripció dels treballs a realitzar així com
 
 <!-- pàgina 50 -->
 
-JGL260723 
 
 contractació tret que estigui específicament atribuïda a un altre òrgan per una norma jurídica. 
 
@@ -1613,7 +1572,6 @@ _Article 8_
 
 <!-- pàgina 51 -->
 
-JGL260723 
 
 _Tenen la consideració d’obres locals les que executen els ens locals per a la prestació dels serveis de la seva competència, ja es tracti d’obres de nova planta, de reforma, de reparació, de conservació o de manteniment._ 
 
@@ -1651,7 +1609,6 @@ _Article 12_
 
 <!-- pàgina 52 -->
 
-JGL260723 
 
 _Classificació de les obres ordinàries_ 
 
@@ -1717,7 +1674,6 @@ e) Un estudi de l’impacte sobre el medi natural, quan l’obra projectada esti
 
 <!-- pàgina 54 -->
 
-JGL260723 
 
 f) Un estudi sobre el compliment de la normativa d’accessibilitat i de supressió de barreres arquitectòniques, d’acord amb la normativa sobre aquesta matèria. 
 
@@ -1749,7 +1705,6 @@ _b) L’impost sobre el valor afegit que gravi l’execució de l’obra, el tip
 
 <!-- pàgina 55 -->
 
-JGL260723 
 
 _27.3 El pressupost de l’obra, quan aquesta la porti a terme la mateixa administració, és el d’execució material, incrementat en el percentatge que representin les quantitats que hagin de percebre, si s’escau, els empresaris col·laboradors pel treball o la gestió que aportin. En el pressupost s’ha d’incloure, com a partida independent, l’impost sobre el valor afegit que correspongui._ 
 
@@ -1781,7 +1736,6 @@ _Les despeses indirectes, llevat d’aquelles que en el pressupost siguin valora
 
 <!-- pàgina 56 -->
 
-JGL260723 
 
 _naturalesa de l’obra projectada, la importància del pressupost i el possible termini d’execució._ 
 
@@ -1809,7 +1763,6 @@ _3 Els projectes han d’incloure, quan siguin necessaris, els plànols d’info
 
 <!-- pàgina 57 -->
 
-JGL260723 
 
 **SISÈ.** Quant a la eficàcia temporal del projecte, l’article 19 del ROAS preveu : 
 
@@ -1869,7 +1822,6 @@ _Competència i publicació_
 
 <!-- pàgina 59 -->
 
-JGL260723 
 
 _38.1 L’aprovació dels projectes d’obres ordinàries correspon als diferents òrgans dels ens locals, segons la distribució de competències en matèria de contractació que estableix l’article 264 de la Llei municipal i de règim local de Catalunya, llevat que l’execució d’aquests comporti l’expropiació forçosa; en aquest cas han de ser aprovats pel ple de la corporació 38.2 L’acord d’aprovació definitiva del projecte s’ha de publicar al Butlletí Oficial de la província, al Diari Oficial de la Generalitat de Catalunya i al butlletí informatiu local, si n’hi ha, i s’ha d’inserir al tauler d’anuncis de la corporació._ 
 
@@ -1895,7 +1847,6 @@ Tercer.- Notificar  individualment aquest acords a les persones directament afec
 
 <!-- pàgina 60 -->
 
-JGL260723 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -1929,7 +1880,6 @@ JGL260723
 
 <!-- pàgina 61 -->
 
-JGL260723 
 
 <mark>en data 19 d juliol de 2023 amb registre 2023-E-RE-2152.</mark> 
 
@@ -1965,7 +1915,6 @@ JGL260723
 
 <!-- pàgina 62 -->
 
-JGL260723 
 
 <mark>competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -1999,7 +1948,6 @@ JGL260723
 
 <!-- pàgina 63 -->
 
-JGL260723 
 
 # **<mark>Fonaments de dret</mark>** 
 
@@ -2029,7 +1977,6 @@ JGL260723
 
 <!-- pàgina 64 -->
 
-JGL260723 
 
 <mark>- Aprovar la relació comptable de factures</mark> **<mark>F/2023/53</mark>** <mark>comprensiva de</mark> **<mark>10</mark>** <mark>fulls, per un import de</mark> **<mark>118.463,15€</mark>** <mark>en els termes que consten a l’informe d’intervenció. (Exp.2120/2023).</mark> 
 
@@ -2060,7 +2007,6 @@ JGL260723
 
 <!-- pàgina 65 -->
 
-JGL260723 
 
 
 <mark>Aquest conveni té naturalesa administrativa i es regeix pels articles 47 i següents de la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic, i pels articles 108 i següents de la Llei 26/2010, del 3 d’agost, de règim jurídic i de procediment de les administracions públiques de Catalunya.</mark> 
@@ -2126,7 +2072,6 @@ JGL260723
 
 <!-- pàgina 67 -->
 
-JGL260723 
 
 <mark>esportives cada 30 de juny, i retorn d’aquestes l’1 de setembre; per tal de garantir que les entitats no fan ús de la instal·lació. L’Ajuntament custodiarà les claus durant els mesos de juliol i agost.</mark> 
 
@@ -2154,7 +2099,6 @@ JGL260723
 
 <!-- pàgina 68 -->
 
-JGL260723 
 
 
 # **<mark>Antecedents de fet</mark>** 
@@ -2181,7 +2125,6 @@ JGL260723
 
 <!-- pàgina 69 -->
 
-JGL260723 
 
 <mark>Vist l’informe de la secretària general que consta a l’expedient, la Junta de Govern local</mark> 
 
@@ -2212,7 +2155,6 @@ JGL260723
 
 <!-- pàgina 70 -->
 
-JGL260723 
 
 **<mark>Cànon de sortida</mark>** <mark>: 850,00 euros</mark> **<mark>Valor estimat del contracte</mark>** <mark>: 850,00 euros.</mark> 
 
@@ -2236,7 +2178,6 @@ JGL260723
 
 <!-- pàgina 71 -->
 
-JGL260723 
 
 **<mark>Segon.</mark>** <mark>Aprovar els Plecs de clàusules administratives particulars  i el plec de prescripcions tècniques  que  hauran de regir el present contracte.</mark> 
 
@@ -2266,7 +2207,6 @@ _<mark>- La modificació de l’actual pas de vianants que s’ubica a l’alça
 
 <!-- pàgina 72 -->
 
-JGL260723 
 
 
 _<mark>Atès que el projecte presentat s’ajusta al normativa vigent</mark>_ 
@@ -2303,7 +2243,6 @@ _<mark>9.2 Es qualifiquen com a obres d’urbanització aquelles que tinguin aqu
 
 <!-- pàgina 73 -->
 
-JGL260723 
 
 _<mark>9.3 Les altres obres locals es consideren obres ordinàries, ja siguin executades amb els fons propis de l’ens local o amb l’ajut d’altres administracions o de particulars.</mark>_ 
 
@@ -2349,7 +2288,6 @@ _<mark>12.5 Quan tenen per objecte fer front al deteriorament que es produeix pe
 
 <!-- pàgina 74 -->
 
-JGL260723 
 
 _<mark>consideració d’obres de conservació i manteniment</mark>_ 
 
@@ -2419,7 +2357,6 @@ _<mark>28.1 El càlcul dels preus de les diferents unitats d’obra s’ha de fo
 
 <!-- pàgina 76 -->
 
-JGL260723 
 
 _<mark>28.2 A aquest efecte, es consideren costos directes:</mark>_ 
 
@@ -2523,7 +2460,6 @@ _<mark>38.1 L’aprovació dels projectes d’obres ordinàries correspon als di
 
 <!-- pàgina 79 -->
 
-JGL260723 
 
 _<mark>local, si n’hi ha, i s’ha d’inserir al tauler d’anuncis de la corporació.</mark>_ <mark>En virtut del decret de delegació núm. 229/23  de data 20 de juny de 2023, la competència per a l’aprovació del present projecte d’obres correspon a la Junta de Govern local .</mark> 
 
@@ -2557,7 +2493,6 @@ _<mark>local, si n’hi ha, i s’ha d’inserir al tauler d’anuncis de la cor
 
 <!-- pàgina 80 -->
 
-JGL260723 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -2588,7 +2523,6 @@ JGL260723
 
 <!-- pàgina 81 -->
 
-JGL260723 
 
 <mark>Vista la proposta presentada per SECE , S.L obrant a l’expedient.</mark> 
 

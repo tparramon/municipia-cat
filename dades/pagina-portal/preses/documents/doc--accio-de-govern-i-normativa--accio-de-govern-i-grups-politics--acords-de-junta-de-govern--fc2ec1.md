@@ -52,7 +52,6 @@ Página **1** de **21**
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 7. Proposta d'aprovació de l'adhesió a l'acord, de 20 d'abril de 2017 entre l'Agencia de l'Habitatge de Catalunya i les entitats socials/ajuntaments integrants de la Xarxa d'Habitatges d'Inserció Social, per l'any 2017. 
 
@@ -90,11 +89,9 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 1
 
 Ho mana i signa l’alcalde, a les Preses, el 17 de maig de 2017. 
 
-Página **2** de **21**
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 ## **DESENVOLUPAMENT DE LA SESSIÓ:** 
 
@@ -124,11 +121,9 @@ L’Alcaldia comenta el despatx oficial, d’acord amb el llistat d’assentamen
 
 - 3.1 El dia 14 desplaçament a Montserrat per a celebrar el 40 aniversari de la Marboleny. La comitiva va ser rebuda per l’Abat de Montserrat el qual es va mostrar proper i agradable. Se li va fer entrega d’obsequis (esqueixos d’arbres 
 
-Página **3** de **21**
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 plantats davant el local de la Marboleny, els quals alhora provenen d’esqueixos entregats fa 40 anys per l’aleshores abat de Montserrat); imatges en bronze dels gegants de les Preses i productes diversos de la Garrotxa. Posteriorment assistència a la celebració d’una missa, dinar i sardanes. 
 
@@ -156,11 +151,9 @@ plantats davant el local de la Marboleny, els quals alhora provenen d’esqueixo
 
 ### **4. Proposta d'aprovació d'expedients de despesa.** 
 
-Página **4** de **21**
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 Vista la relació de despeses (exp. núm. 28/2017) que es detallen a la relació comptable. 
 
@@ -188,11 +181,9 @@ Vist que per motius d’urgència l’Alcaldia va aprovar els decrets que es rel
 
 - **_Decret d'Alcaldia núm. 14/2017, de data 9 de maig de 2017_** : Mitjançant aquest Decret es formula una sol·licitud de subvenció a la Diputació de Girona per al finançament de l'edició d'un llibre redactat pel Sr. Enric Plana Planella titulat “ _Els vells oficis i les noves professions a les Preses. Persones – Segle XX_ ”. 
 
-Página **5** de **21**
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -222,11 +213,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 _Primer_ .- Autoritzar el Sr. JTS perquè pugui desenvolupar a dintre de la parcel·la del polígon industrial núm. 5967911DG5656N0001WD una activitat controlada de passejos amb poni, sense afectació de la via pública, amb l’obligació de mantenir el lloc net, prèvia l’aportació en un termini no superior a 10 dies de la corresponent 
 
-Página **6** de **21**
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 assegurança de responsabilitat civil (i comprovant de pagament corresponent a la present anualitat 2017), i en qualsevol cas prèvia l’autorització de la propietat. 
 
@@ -258,11 +247,9 @@ Ateses les determinacions del Reial Decret Legislatiu 2/2004, pel qual s’aprov
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
-Página **7** de **21**
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 _Primer_ .- Aprovar el padró i llistes cobratòries de la taxa d’exaccions municipals per a l’any 2017, d’import provisional 201.648,73 euros. 
 
@@ -292,11 +279,9 @@ Vist que l’Ajuntament de les Preses vol dur a terme actuacions en matèria de 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
-Página **8** de **21**
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 _Primer._ Aprovar la sol·licitud de la subvenció a l’Organisme de Salut Pública de la Diputació de Girona (DIPSALUT) per a la participació al Programa  Pm08p - _“Sigues tu”,_ eines i actius per la salut (Centres de Primària). 
 
@@ -329,11 +314,9 @@ _Tercer._ Notificar el present acord als interessats amb indicació dels recurso
 
 Vista la instància presentada en data  15 de maig de 2017 (RE núm. 1-2017-0010492), pel Sr. ESP, amb NIF núm. (...)468Q, mitjançant la qual interessa el fraccionament del pagament de l’Impost Sobre Béns Immobles (IBI), exercici 2017, en relació amb l’habitatge amb referència cadastral urbana núm. (...)1YA, el qual es correspon amb l’habitatge situat a l’Av. de la Zona Esportiva, núm (...), de les Preses. 
 
-Página **9** de **21**
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
@@ -374,11 +357,9 @@ f) Lloc, data i signatura del peticionari.
 
 5. L'atorgament d'un fraccionament no pot comportar la devolució d'ingressos ja recaptats, i aquests tindran sempre la consideració de primer pagament a compte.” 
 
-Página **10** de **21**
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 Vist l’article 43.1 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
@@ -409,11 +390,9 @@ _Quart._ Notificar aquest acord a l’interessat.
 
 Vista la instància presentada en data  20 d'abril de 2017 (RE núm. 1-2017-000834-1), pel Sr. LLRT, amb NIF núm. (...)762B, mitjançant la qual interessa el fraccionament de l’arbitri corresponent a les escombraries en bars i cafeteries, any 2016, per raó de l’activitat desenvolupada a la finca amb referència cadastral Urbana número (...)2OX, així com el fraccionament de les quotes corresponents a l’IVTM en relació al vehicle amb matrícula (...)FVX anys 2016 i 2017. 
 
-Página **11** de **21**
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
@@ -453,11 +432,9 @@ f) Lloc, data i signatura del peticionari.
 
 4. Quan la sol·licitud de fraccionament es presenti en període voluntari, si al final d'aquest termini està pendent de resolució, no es dictarà la providència de constrenyiment. Quan es presenti en període executiu, se suspendran cautelarment les actuacions de cobrament fins a la resolució de la sol·licitud. 
 
-Página **12** de **21**
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 5. L'atorgament d'un fraccionament no pot comportar la devolució d'ingressos ja recaptats, i aquests tindran sempre la consideració de primer pagament a compte.” 
 
@@ -488,11 +465,9 @@ _Tercer.-_ Traslladar el present acord a l’Àrea de Recaptació Municipal als 
 
 _Quart.-_ Notificar aquest acord a l’interessat. 
 
-Página **13** de **21**
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 ### **14. Proposta d'aprovació d'una exempció de l'IVTM 2018, del vehicle amb matrícula (...)JWX, a favor del Sr. JCD.** 
 
@@ -532,11 +507,9 @@ _Tercer._ Notificar el present acord a l’interessat.
 
 Vist que, en data 5 de maig de 2017, (REN núm. 1-2017-000939-1), la Sra. RRN, amb NIF núm. (...)761D, va sol·licitar la bonificació de l’Impost de la “Taxa per a la recollida, tractament i eliminació de residus”. 
 
-Página **14** de **21**
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 Vist que a l’habitatge situat al VEÏNAT DE POCAFARINA, (...) de les Preses, només hi consta empadronada la Sra. RRN, nascuda el 23/07/1943. 
 
@@ -577,11 +550,9 @@ Vist que, des de l’Àrea de Recaptació d’aquest Ajuntament, s’ha presenta
 
 Ateses les determinacions de l’article 14.1.a) del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les Hisendes Locals i de l’article 221 de la Llei estatal 58/2003, de 17 de desembre, General Tributària. 
 
-Página **15** de **21**
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -622,11 +593,9 @@ _Tercer_ .- Notificar el present acord a la interessada.
 
 ### **18. Proposta de devolució de la fiança constituïda per Pere Boadas Comas, S.L per raó de l'execució de l'obra d’adequació i millora del carrer Puigsacalm.** 
 
-Página **16** de **21**
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 Vista la sol·licitud presentada en data 13 d’octubre de 2016 (REN 1928-01) per l’empresa PERE BOADAS COMAS, S.L, amb NIF B-17320268, interessant la devolució de la fiança d’import de 2.460,00 euros, dipositada per fer front a la correcta execució del contracte d’obra d’ADEQUACIÓ I MILLORA DEL CARRER PUIGSACALM, AL TERME MUNICIPAL DE LES PRESES (FASE 2). 
 
@@ -654,11 +623,9 @@ Ateses les determinacions del Reial Decret Legislatiu 2/2004, pel qual s’aprov
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
-Página **17** de **21**
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 _Primer.-_ Aprovar la baixa provisional dels rebuts extingits per insolvència de l'empresa SERVEIS D'IMPRESIONS I PROJECTES SL,  per un import de 124,13€ corresponent a la a la taxa de recollida de residus 2010 següents: 
 
@@ -700,11 +667,9 @@ _Tercer._ Notificar el present acord al senyor PMC.
 
 Vist l’escrit presentat pel Sr.ERM, en data 12 de maig de 2017 (RE núm. 1-2017000999-1), amb NIF núm. (...)163Y, mitjançant el qual manifesta el seu interès en 
 
-Página **18** de **21**
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 adquirir un dret funerari a la part nova del Cementiri municipal de les Preses _al seu favor i en favor de la_ senyora NJC, amb NIF núm. (...)043F 
 
@@ -734,11 +699,9 @@ Vista la possibilitat que siguin els veterinaris i entitats protectores amb vete
 
 Vist que aquesta possibilitat facilita els tràmits censals dels animals de companyia, reduint el temps entre la implantació del xip identificador i la seva inscripció al Registre General d’Animals de Companyia, garantint que un animal xipat o donat en adopció estigui correctament identificat i censat en el cens municipal. 
 
-Página **19** de **21**
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -766,11 +729,9 @@ D’acord amb això exposat, emeto la següent proposta d’acord:
 
 _Primer_ .- Sol·licitar a l’Organisme autònom de salut pública de la Diputació de Girona (Dipsalut), el suport per al programa _Pt11. Suport a la gestió de riscos derivats de la presència del mosquit tigre_ en el marc del Catàleg de serveis per l’any 2017, per cartografiar els possibles punts de cria del mosquit tigre a la via pública. 
 
-Página **20** de **21**
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/9, de data 17/05/2017 19:15:00_ 
 
 _Segon_ .- Encomanar i facultar al Sr. Alcalde per realitzar totes les gestions necessàries per implementar el present acord. 
 
@@ -784,5 +745,4 @@ En dono fe SECRETARIA INTERVENCIÓ Rafael Berga Vayreda
 
 Les Preses, data de la signatura electrònica. 
 
-Página **21** de **21**
 

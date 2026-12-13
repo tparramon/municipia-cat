@@ -65,7 +65,6 @@ _-Qualsevol futur canvi dels usos a l’àmbit d’aquest planejament que pugui 
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -122,7 +121,6 @@ _-Totes les futures actuacions s’hauran d’adequar a l'Ordenança reguladora 
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -177,7 +175,6 @@ _4. Els contractes menors s’han de publicar en la forma que preveu l’article
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -239,7 +236,6 @@ _a) En el cas dels contractes d’obres, subministraments i serveis, l’òrgan 
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 

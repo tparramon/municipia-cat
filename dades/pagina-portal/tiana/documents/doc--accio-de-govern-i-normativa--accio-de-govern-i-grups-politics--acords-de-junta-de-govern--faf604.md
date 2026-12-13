@@ -48,7 +48,6 @@ ________________<br><!-- End of picture text -->
 
 <!-- pàgina 2 -->
 
-JGL220420 
 
 # **1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ** 
 
@@ -77,7 +76,6 @@ Restar assabentats dels assumptes de tràmit següents:
 
 <!-- pàgina 3 -->
 
-JGL220420 
 
 - Aprovar la relació comptable de factures **F/2020/21** comprensiva de **25** fulls, per un import de **73.547,58€** en els termes que consten a l’informe d’intervenció. (Exp. 943/20) 
 
@@ -99,7 +97,6 @@ JGL220420
 
 <!-- pàgina 4 -->
 
-JGL220420 
 
 # **4.- AUTORITZACIÓ GUAL.** 
 
@@ -125,7 +122,6 @@ c.- Art. 1 del Decret Llei  7/2020 de 17 de març, de mesures urgents en matèri
 
 <!-- pàgina 5 -->
 
-JGL220420 
 
 2.- Fer avinent que, segons informació de l’ àrea d’ Educació, a l’ Escola Bressol Municipal “El més petit de tots” gestionada per Atenció Infantil Tiana, S.L. , i en compliment de la normativa esmentada, no es porta a terme cap activitat presencial des del dia 13 de març de 2020. Des del dilluns 16 de març s’estan realitzant activitats no presencials , amb previsió de donar-les per finalitzades el dia 30 d’abril. A partir de l’1 de maig, no es portarà a terme cap activitat. 
 
@@ -148,7 +144,6 @@ c.- Art. 1 del Decret Llei  7/2020 de 17 de març, de mesures urgents en matèri
 
 <!-- pàgina 6 -->
 
-JGL220420 
 
 2.- Fer avinent que, segons informació de l’ àrea d’ Educació, el servei de docent per al projecte de diversificació cultural a l’ Institut Tiana no es porta a terme des del 13 de març de 2020 per aplicació de la normativa indicada a l’ apartat 1. 
 
@@ -172,7 +167,6 @@ c.- Art. 1 del Decret Llei  7/2020 de 17 de març, de mesures urgents en matèri
 
 <!-- pàgina 7 -->
 
-JGL220420 
 
 cap activitat presencial des del dia 13 de març de 2020. Des del dilluns 16 de març s’estan realitzant activitats no presencials , amb previsió de donarles per finalitzades el dia 30 d’abril. A partir de l’1 de maig, no es portarà a terme cap activitat. 
 

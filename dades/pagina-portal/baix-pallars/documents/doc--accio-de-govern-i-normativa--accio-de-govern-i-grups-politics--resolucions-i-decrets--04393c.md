@@ -75,7 +75,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 Fonaments de Dret:
 
@@ -148,7 +147,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 Llei d'urbanisme i l'article 277 d'aquest Reglament, o l'execució subsidiària a càrrec de la
 persona interessada.
@@ -214,7 +212,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Així ho mano i signo.
 

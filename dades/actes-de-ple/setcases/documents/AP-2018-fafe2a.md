@@ -84,9 +84,7 @@ TOTAL 10.700
 
 <!-- pàgina 2 -->
 
-Plaça Major, 1
 
-Tel/Fax (972) 136089 — 136037
 17869 Setcases (Girona)
 P-1720400-I
 
@@ -155,8 +153,6 @@ Informe de fiscalització prèvia. , 12/07/2018
 
 <!-- pàgina 3 -->
 
-Plaça Major, 1
-Tel/Fax (972) 136089 — 136037
 
 Ajuntament de Setcases mos
 
@@ -224,7 +220,6 @@ DESTINACIÓ TURÍSTICA).
 
 Plaça Major. 1
 
-Tel/Fax (972) 136089 — 136037
 
 hé 17869 Setcases (Girona)
 Ajuntament de Setcases El2040:
@@ -289,7 +284,6 @@ Assumpte: Informe previ acta de preus contradictoris
 <!-- pàgina 5 -->
 
 Plaça Major, I
-Tel/Fax (972) 136089 — 136037
 
 Ajuntament de Setcases RNCICIÓ
 
@@ -352,9 +346,7 @@ posada en obra
 
 <!-- pàgina 6 -->
 
-Plaça Major, 1
 
-Tel/Fax (972) 136089 — 136037
 
 hi 17869 Setcases (Girona)
 Ajuntament de Setcases EA
@@ -413,8 +405,6 @@ locals, així com els organismes i entitats dependents, podran adherir-se a sist
 
 <!-- pàgina 7 -->
 
-Plaça Major, 1
-Tel/Fax (972) 136089 — 136037
 
 . 17869 Setcases (Girona)
 juntament de Setcases P-17204001
@@ -473,9 +463,7 @@ NATURA I MUNTANYA EN FAMÍLIA.
 
 <!-- pàgina 8 -->
 
-Plaça Major, 1
 
-Tel/Fax (972) 136089 — 136037
 
 m 17869 Setcases (Girona)
 Ajuntament de Setcases Pir0ns
@@ -543,8 +531,6 @@ intern en les entitats del sector públic local (RD 424/2017) estableix que podr
 
 <!-- pàgina 9 -->
 
-Plaça Major, 1
-Tel/Fax (972) 136089 — 136037
 
 Ajuntament de Setcases os
 
@@ -609,7 +595,6 @@ es proposa l'adopció dels seguents ACORDS:
 
 Plaça Major. 1
 
-Tel/Fax (972) 136089 — 136037
 
 . 17869 Setcases (Girona)
 Ajuntament de Setcases ea
@@ -673,7 +658,6 @@ Es proposa al Ple l'adopció dels acords seguents:
 <!-- pàgina 11 -->
 
 Plaça Major, I
-Tel/Fax (972) 136089 — 136037
 
 Ajuntament de Setcases me Se a
 
@@ -737,8 +721,6 @@ les diligències prèvies esmentades en la part explicativa.
 
 <!-- pàgina 12 -->
 
-Plaça Major, 1
-Tel/Fax (972) 136089 — 136037
 17869 Setcases (Girona)
 
 Ajuntament de Setcases a ics
@@ -805,8 +787,6 @@ Departament de Salut el juny de 2015, que en el capítol d'Autonomia i presa de 
 
 <!-- pàgina 13 -->
 
-Plaça Major, 1
-Tel/Fax (972) 136089 — 136037
 
 Ajuntament de Setcases ció
 
@@ -866,9 +846,7 @@ socials, centres culturals, centres municipals de salut, policia municipal, resi
 
 <!-- pàgina 14 -->
 
-Plaça Major, 1
 
-Tel/Fax (972) 136089 — 136037
 
 , 17869 Setcases (Girona)
 Ajuntament de Setcases croat
@@ -924,8 +902,6 @@ Votació
 
 <!-- pàgina 15 -->
 
-Plaça Major, 1
-Tel/Fax (972) 136089 — 136037
 
 Ajuntament de Setcases me er
 
@@ -984,9 +960,7 @@ drets fonamentals en l'àmbit de l'exercici del dret de representació política
 
 <!-- pàgina 16 -->
 
-Plaça Major, 1
 
-Tel/Fax (972) 136089 — 136037
 
 hi 17869 Setcases (Girona)
 Ajuntament de Setcases m1
@@ -1045,8 +1019,6 @@ Votació
 
 <!-- pàgina 17 -->
 
-Plaça Major, 1
-Tel/Fax (972) 136089 — 136037
 
 Ajuntament de Setcases eran
 
@@ -1111,7 +1083,6 @@ recursos propis a l'acollida de refugiats.
 
 Plaça Major, I
 
-Tel/Fax (972) 136089 — 136037
 
 . 17869 Setcases (Girona)
 Ajuntament de Setcases el 0400.
@@ -1176,8 +1147,6 @@ integració de les persones migrants i refugiades, facilitant l'accés als munic
 
 <!-- pàgina 19 -->
 
-Plaça Major, 1
-Tel/Fax (972) 136089 — 136037
 
 Ajuntament de Setcases atent
 
@@ -1239,9 +1208,7 @@ El regidor senyor Santi Molas comenta que està tot en marxa.
 
 <!-- pàgina 20 -->
 
-Plaça Major, 1
 
-Tel/Fax (972) 136089 — 136037
 
 . 17869 Setcases (Girona)
 Ajuntament de Setcases P 7204004
@@ -1306,7 +1273,6 @@ ja sigui fer això dels passos en 3D o passos elevats.
 <!-- pàgina 21 -->
 
 Plaça Major, I
-Tel/Fax (972) 136089 — 136037
 
 Ajuntament de Setcases CIÓ
 

@@ -45,7 +45,6 @@ JGL280421
 
 <!-- pàgina 2 -->
 
-JGL280421 
 
 **<mark>10.- CONTRACTE MENOR SUBSTITUCIÓ BARANA PARC JOAN ARMENGOL.</mark>** 
 
@@ -75,7 +74,6 @@ JGL280421
 
 <!-- pàgina 3 -->
 
-JGL280421 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _2310-48011 “Ajuts Socials Habitatge”,_ una despesa de **600,00** euros per l'ajut de lloguer mesos d'abril, maig i juny de 2021. (Exp. 1178/21) 
 
@@ -99,7 +97,6 @@ JGL280421
 
 <!-- pàgina 4 -->
 
-JGL280421 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _2310-48011 “Ajuts Socials Habitatge”,_ una despesa de **131,83** euros per l'ajut de subministrament d'aigua. (Exp. 1112/21) 
 
@@ -133,7 +130,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 5 -->
 
-JGL280421 
 
 **<mark>- Exp. 870/21.-</mark>** <mark>Autoritzar a XXX, en representació de la Comunitat de Propietaris, per realitzar a la finca sita al Cr. Joaquima Vedruna, XX, treballs consistents en la substitució de l'aforament per escomesa.</mark> 
 
@@ -161,7 +157,6 @@ JGL280421
 
 <!-- pàgina 6 -->
 
-JGL280421 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 1.080 euros, s’aprova la següent liquidació:</mark> 
 
@@ -188,7 +183,6 @@ JGL280421
 
 <!-- pàgina 7 -->
 
-JGL280421 
 
 **<mark>- Exp. 938/21.-</mark>** <mark>Autoritzar a xxx, en representació de la Comunitat de Propietaris, per realitzar a la finca sita al Cr. Verge del Carme, xxx treballs consistents en reparació d'humitats de la finca i arrebossat posterior.</mark> 
 
@@ -217,7 +211,6 @@ JGL280421
 
 <!-- pàgina 8 -->
 
-JGL280421 
 
 <mark>en paviments de formigó i asfalt.</mark> 
 
@@ -247,7 +240,6 @@ JGL280421
 
 <!-- pàgina 9 -->
 
-JGL280421 
 
 <mark>finca sita al Cr. Roselló, xxx, obres consistents en la reforma i ampliació de l'habitatge. (Exp. 314/18)</mark> 
 
@@ -276,7 +268,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 10 -->
 
-JGL280421 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -302,7 +293,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 11 -->
 
-JGL280421 
 
 - 823,08 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). 
 
@@ -328,7 +318,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 12 -->
 
-JGL280421 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -356,7 +345,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 13 -->
 
-JGL280421 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -382,7 +370,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 14 -->
 
-JGL280421 
 
 anul·lant la corresponent liquidació tributària núm. 28852 per import de 330,65 euros, i efectuant una nova liquidació. 
 
@@ -410,7 +397,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 15 -->
 
-JGL280421 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -434,7 +420,6 @@ Comunicar l’acceptació d’aquest fons de prestació, a través del formulari
 
 <!-- pàgina 16 -->
 
-JGL280421 
 
 # **<mark>EXP. 1288/21</mark>** 
 
@@ -460,7 +445,6 @@ Comunicar l’acceptació d’aquest fons de prestació, a través del formulari
 
 <!-- pàgina 17 -->
 
-JGL280421 
 
 9/2017 de Contractes del Sector Públic,  el contracte de subministrament de plaques per a retolació de carrers , d’acord amb l’oferta presentada i l’informe  que consta a l’expedient. 
 
@@ -487,7 +471,6 @@ JGL280421
 
 <!-- pàgina 18 -->
 
-JGL280421 
 
 <mark>motivada la necessitat de l’actuació, substitució de barana malmesa en la connexió del Parc Joan Armengol amb la Riera d’en Font i Carrer Can Jordana,  i atès que no s’altera el seu objecte per evitar l’aplicació de les regles generals de contractació , s’acorda:</mark> 
 
@@ -512,7 +495,6 @@ JGL280421
 
 <!-- pàgina 19 -->
 
-JGL280421 
 
 <mark>2021 (prorrogat de 2020)  per un import de 6.804,18   euros iva inclòs.</mark> 
 
@@ -538,7 +520,6 @@ JGL280421
 
 <!-- pàgina 20 -->
 
-JGL280421 
 
 <mark>llicència d’obres 1875/19.</mark> 
 
@@ -566,7 +547,6 @@ _<mark>La Sra. AFL la Sra. PSP la Sra. RLS</mark>_
 
 <!-- pàgina 21 -->
 
-JGL280421 
 
 _<mark>Un cop finalitzat el termini de presentació de pliques es va procedir a la seva obertura per part de la Mesa de contractació. Aquest document té per objecte valorar els criteris avaluables mitjançant judici de valor. Segons els plecs els criteris a avaluar mitjançant judici de valor són els següents:</mark>_ 
 
@@ -581,7 +561,6 @@ _<mark>El plec de clàusules tècniques deixa clar que la valoració s’ha de f
 
 <!-- pàgina 22 -->
 
-JGL280421 
 
 _<mark>Tanmateix, aquesta licitació ha deixat clar que els Plecs de condicions no són suficientment clars ni expressen correcta i clarament la voluntat de l’Ajuntament de cara al lloguer d’aquest espai públic municipal.</mark>_ 
 
@@ -597,7 +576,6 @@ _<mark>És per aquest motiu, que d’acord amb les consideracions exposades la t
 
 <!-- pàgina 23 -->
 
-JGL280421 
 
 <mark>3.- Acordar la devolució de la fiança provisional dipositada pels tres proposant , per prendre part a la licitació.</mark> 
 

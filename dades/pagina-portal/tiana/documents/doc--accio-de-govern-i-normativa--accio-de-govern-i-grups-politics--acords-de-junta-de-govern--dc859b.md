@@ -44,7 +44,6 @@ La sessió està presidida per l’Alcalde President, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL130923 
 
 **<mark>8.- EXPEDIENT 3220/2022. URBANISME - LLICÈNCIA URBANÍSTICA 9.- EXPEDIENT 2379/2023.- DESPESA LLOGUER SERVEI DE VIGILÀNCIA AMB DRON PER A LA FESTA MAJOR.</mark>** 
 
@@ -76,7 +75,6 @@ JGL130923
 
 <!-- pàgina 3 -->
 
-JGL130923 
 
 # **<mark>Antecedents de fet</mark>** 
 
@@ -106,7 +104,6 @@ JGL130923
 
 <!-- pàgina 4 -->
 
-JGL130923 
 
 <mark>Segon. Autoritzar i disposar una despesa per import de 6.352,62 euros (Preu: 5.250,10 euros + 21% d’IVA: 1.102,52 euros), a favor de IDWASTE S.L. , amb CIF. B55160071, amb càrrec a l’aplicació pressupostària de despesa 2022-1701-22606 Educació ambiental, que s'incorporarà preceptivament al pressupost 2023, com a romanent provinent de l'exercici 2022 amb número de retenció de crèdit 220220012699.</mark> 
 
@@ -139,7 +136,6 @@ JGL130923
 
 <!-- pàgina 5 -->
 
-JGL130923 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 , de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -167,7 +163,6 @@ JGL130923
 
 <!-- pàgina 6 -->
 
-JGL130923 
 
 <mark>Programa de Prevenció de Drogues “Joc de Claus” a portar a terme a l’IES Tiana, durant el curs 2023-2024, segons text que consta a l’expedient  on s’inclou una aportació econòmica de 1.500 euros a imputar a l’aplicació pressupostària 2410-47000 ”Conveni Treball i Formació .</mark> 
 
@@ -200,7 +195,6 @@ JGL130923
 
 <!-- pàgina 7 -->
 
-JGL130923 
 
 <mark>contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -229,7 +223,6 @@ JGL130923
 
 <!-- pàgina 8 -->
 
-JGL130923 
 
 <mark>en la vida social i econòmica de l’àrea metropolitana de Barcelona, amb uns efectes en els teixits econòmics i socials de dimensió i abast totalment desconeguts. Es tracta d’una situació inèdita en la nostra societat, que demana necessàriament, tant ara com en el futur, canvis molt significatius en aspectes relacionats amb el benestar de les persones, l’ocupació, les condicions de treball, els sistemes de producció de les empreses i els serveis de tot tipus, i que exigiran nous enfocaments centrats en una major corresponsabilitat dels actors públics i socials.</mark> 
 
@@ -248,7 +241,6 @@ JGL130923
 
 <!-- pàgina 9 -->
 
-JGL130923 
 
 <mark>L’article 87.2 de l’Estatut d’Autonomia de Catalunya estableix que “els municipis tenen dret a associar-se amb altres i a cooperar entre ells i amb altres ens públics per a exercir llurs competències, i també per a complir tasques d’interès comú. A aquests efectes, tenen capacitat per a establir convenis i crear mancomunitats, consorcis i associacions i participar-hi, i també adoptar altres formes d’actuació conjunta. Les lleis no poden limitar aquest dret si no és per a garantir l’autonomia dels altres ens que la tenen reconeguda”.</mark> 
 
@@ -276,7 +268,6 @@ JGL130923
 
 <!-- pàgina 10 -->
 
-JGL130923 
 
 <mark>que el pavelló poliesportiu municipal és insuficient per absorbir la demanda d’activitat esportiva de les entitats del municipi.</mark> 
 
@@ -303,7 +294,6 @@ JGL130923
 
 <!-- pàgina 11 -->
 
-JGL130923 
 
 <mark>De conformitat amb aquests antecedents i fonaments de dret, la Junta de Govern Local</mark> 
 
@@ -331,7 +321,6 @@ _<mark>Atès que en data 21 de juny de 2023 s’ha incorporat a l’expedient l�
 
 <!-- pàgina 12 -->
 
-JGL130923 
 
 _<mark>S’informa FAVORABLEMENT L’EXPEDIENT</mark>_ 
 
@@ -365,7 +354,6 @@ _<mark>6.- PREVI AL INICI DE LES OBRES CALDRÀ PRESENTAR EL PROJECTE D’EXECUCI
 
 <!-- pàgina 13 -->
 
-JGL130923 
 
 _<mark>7.- Caldrà disposar en tota la façana de la finca una tanca opaca de mínim 1,80m d’alçada. Es protegiran els arbres convenientment.</mark>_ 
 
@@ -403,7 +391,6 @@ _<mark>- Un cop acabada l’obra es lliurarà la vorera i la calçada urbanitzad
 
 <!-- pàgina 14 -->
 
-JGL130923 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 , de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -429,7 +416,6 @@ JGL130923
 
 <!-- pàgina 15 -->
 
-JGL130923 
 
 <mark>municipal que diu el següent:</mark> 
 
@@ -465,7 +451,6 @@ _<mark>4) Les obres no podran començar fins que es presenti la documentació se
 
 <!-- pàgina 16 -->
 
-JGL130923 
 
 _<mark>1.Projecte executiu visat</mark>_ 
 
@@ -497,7 +482,6 @@ _<mark>4) El titular de la llicència esta obligat a comunicar als Serveis Tècn
 
 <!-- pàgina 17 -->
 
-JGL130923 
 
 
 **<mark>Valor estimat del contracte</mark>** <mark>: El mateix que el preu de licitació</mark> 
@@ -516,7 +500,6 @@ JGL130923
 
 <!-- pàgina 18 -->
 
-JGL130923 
 
 <mark>Per la present, de conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 , de 20 de juny, la Junta de Govern Local</mark> 
 
@@ -545,7 +528,6 @@ JGL130923
 
 <!-- pàgina 19 -->
 
-JGL130923 
 
 **<mark>12.- EXPEDIENT 2062/2023. CONTRACTACIONS. SERVEI D'ESTUDI ASSISTIT - AULA ASSISTIDA DE REFORÇ ESCOLAR PER A SECUNDÀRIA DE L'INSTITUT TIANA PER ALS CURSOS 2023-2024 I 2024-2025</mark>** 
 
@@ -571,7 +553,6 @@ JGL130923
 
 <!-- pàgina 20 -->
 
-JGL130923 
 
 <mark>per la qual es transposen a l’ordenament jurídic espanyol les Directives del Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE, de 26 de febrer de 2014; el Reial decret 817/2009, de 8 de maig, pel qual es desenvolupa parcialment la Llei 30/2007, de 30 d’octubre, de contractes del sector públic; el Reglament general de la Llei de contractes de les administracions públiques aprovat pel Reial decret 1098/2001, de 12 d’octubre, en tot allò no modificat ni derogat per les disposicions esmentades anteriorment; així com pel Plec de Clàusules Administratives Generals aprovat per aquesta corporació, essent les seves prescripcions, d’acord amb la seva clàusula quarta, automàticament modificades per les modificacions legislatives posteriors; i demés disposicions concordants i de legal aplicació.</mark> 
 
@@ -610,7 +591,6 @@ JGL130923
 
 <!-- pàgina 22 -->
 
-JGL130923 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -643,7 +623,6 @@ JGL130923
 
 <!-- pàgina 23 -->
 
-JGL130923 
 
 <mark>seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -673,7 +652,6 @@ JGL130923
 
 <!-- pàgina 24 -->
 
-JGL130923 
 
 <mark>- Llei 7/1985, de 2 d’abril, Reguladora de les Bases del Règim Local - LRBRL-.</mark> 
 
@@ -706,7 +684,6 @@ JGL130923
 
 <!-- pàgina 25 -->
 
-JGL130923 
 
 <mark>samarretes amb la imatge de la Festa Major,  que queda fixat de la forma següent:</mark> 
 
@@ -742,7 +719,6 @@ JGL130923
 
 <!-- pàgina 26 -->
 
-JGL130923 
 
 <mark>procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 , de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -770,7 +746,6 @@ JGL130923
 
 <!-- pàgina 27 -->
 
-JGL130923 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 8 de setembre, obrant a l’expedient.</mark> 
 
@@ -800,7 +775,6 @@ JGL130923
 
 <!-- pàgina 28 -->
 
-JGL130923 
 
 <mark>assistents.</mark> 
 

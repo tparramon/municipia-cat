@@ -54,7 +54,6 @@ Página **1** de **18**
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/11, de data 19/06/2017 19:15:00_ 
 
 8. Proposta d'aprovació d'un fraccionament de l'IBI 2017, de l'habitatge ubicat a la Plaça de l'Artiga Bonica, [...], a favor de la Sra. EHE en representació del Sr. JFS. 
 
@@ -88,11 +87,9 @@ L’Alcalde comenta el despatx oficial, d’acord amb el llistat d’assentament
 
 1-2017-001317-2 de 15.06.2017 – Es rep comunicació del Consell Comarcal relatiu a l’obertura de l’expedient de contractació del servei de telecomunicacions mitjançant el procediment de compra agregada – L’Alcalde exposa que no afecta l’Ajuntament de 
 
-Página **2** de **18**
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/11, de data 19/06/2017 19:15:00_ 
 
 les Preses el qual no està adherit al procés de compra agregada del Consell Comarcal. 
 
@@ -122,11 +119,9 @@ Vista l’existència de la corresponent consignació pressupostària.
 
 Ateses les determinacions dels articles 184.1 i 185 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el text refós de la Llei reguladora de les Hisendes 
 
-Página **3** de **18**
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/11, de data 19/06/2017 19:15:00_ 
 
 locals (TRLHL) i de l’article 52 del Reial Decret 500/1990, de 20 d’abril, pel qual es desenvolupa el Capítol primer del Títol sisè de la Llei estatal 39/1988, de 28 de desembre, reguladora de les Hisendes locals, en matèria de pressupostos. 
 
@@ -156,11 +151,9 @@ _Segon.-_ Donar compte dels present acord davant el Ple de la Corporació.
 
 **6. Proposta d'aprovació d'una llicència d'ocupació temporal de la nau 2 del Centre d'Empreses de les Preses a favor de LVM Thermal Solutions (LVM).** 
 
-Página **4** de **18**
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/11, de data 19/06/2017 19:15:00_ 
 
 Vista la sol·licitud presentada per la Sra. LVM, amb NIF núm. [...]946K, en representació de l’empresa LVM Thermal Solutions, SL, amb NIF núm. B65034001, exposant que està interessada en la cessió de l’ús temporal de la nau núm. 2 del Centre d’empreses de les Preses, emplaçat al carrer Centre d’Empreses, 1-7 de les Preses (CP 17178). 
 
@@ -184,11 +177,9 @@ _Tercer.-_ Notificar aquests acords a l’interessat.
 
 **7. Proposta d'aprovació d'un fraccionament de l'IVTM 2016 i 2017 del vehicle amb matrícula [...]CRF i l'IVTM 2017 del vehicle amb matrícula [...]DKW, a favor de la Sra. AKG.** 
 
-Página **5** de **18**
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/11, de data 19/06/2017 19:15:00_ 
 
 Vista la instància presentada en data  8 de juny de 2017 (RE núm. 1-2017-001230-1), per la Sra. AKG, amb NIF núm. [...]65A, mitjançant la qual interessa el fraccionament de les quotes del impost de vehicles de tracció mecànica (en endavant IVTM) corresponent als exercicis 2016 i 2017 en relació al vehicle amb matrícula [...]CRF i de les quotes de l’IVTM corresponent als exercici 2017 en relació al vehicle amb matrícula [...]DKW. 
 
@@ -224,11 +215,9 @@ e) Garantia que s'ofereix.
 
 f) Lloc, data i signatura del peticionari. 
 
-Página **6** de **18**
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/11, de data 19/06/2017 19:15:00_ 
 
 2. El sol·licitant pot adjuntar a la seva petició els documents acreditatius o els justificants que consideri adequats per donar suport a la seva sol·licitud. 
 
@@ -261,11 +250,9 @@ _Segon.-_ Fer avinent a la sol·licitant que, d’acord amb les dades bancàries
 
 _Tercer.-_ Traslladar el present acord a l’Àrea de Recaptació Municipal als efectes de la seva comptabilització. 
 
-Página **7** de **18**
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/11, de data 19/06/2017 19:15:00_ 
 
 _Quart.-_ Notificar aquest acord a la interessada. 
 
@@ -306,11 +293,9 @@ f) Lloc, data i signatura del peticionari.
 
 2. El sol·licitant pot adjuntar a la seva petició els documents acreditatius o els justificants que consideri adequats per donar suport a la seva sol·licitud. 
 
-Página **8** de **18**
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/11, de data 19/06/2017 19:15:00_ 
 
 3. El termini màxim per resoldre les sol·licituds d'ajornament i fraccionament és de 6 mesos. Transcorregut aquest termini sense que hagin estat resoltes de manera expressa, aquelles s'entendran desestimades. 
 
@@ -341,11 +326,9 @@ _Tercer.-_ Traslladar el present acord a l’Àrea de Recaptació Municipal als 
 
 _Quart.-_ Notificar aquest acord a l’interessat. 
 
-Página **9** de **18**
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/11, de data 19/06/2017 19:15:00_ 
 
 ### **9. Proposta d'aprovació d'una devolució de 2 trimestres de l'IVTM 2017, per baixa definitiva del vehicle amb matrícula [...]BDB, a favor de la Sra. AGF.** 
 
@@ -387,11 +370,9 @@ _Tercer_ .- Notificar el present acord a la interessada.
 
 Vist que, en data 17 d’agost de 2009, l’Ajuntament de les Preses va aprovar per plenari l’adhesió al Catàleg de serveis de l’Organisme autònom de salut pública de la Diputació de Girona (Dipsalut), per accedir la prestació dels serveis que s’hi contemplen mitjançant cadascun dels diferents programes d’actuació, per tal de millorar l’aplicació normativa en matèria de salut pública. 
 
-Página **10** de **18**
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/11, de data 19/06/2017 19:15:00_ 
 
 Vist que en data 21 d’octubre de 2009, el president de l’Organisme autònom de salut pública de la Diputació de Girona (Dipsalut), va acceptar l’adhesió de l’Ajuntament de les Preses, al Catàleg de serveis de Dipsalut. 
 
@@ -421,11 +402,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 _Primer.-_ Sol·licitar al Departament de Governació, Administracions públiques i Habitatge de la Generalitat de Catalunya una subvenció per a inversions en camins públics locals per al període 2018-2020 pel màxim import possible. 
 
-Página **11** de **18**
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/11, de data 19/06/2017 19:15:00_ 
 
 _Segon_ .- Encomanar i facultar al Sr. Alcalde per realitzar totes les gestions necessàries per implementar el present acord. 
 
@@ -455,11 +434,9 @@ _Tercer.-_ Comunicar la present resolució, juntament amb els informes emesos pe
 
 Prèvia declaració d’urgència proposada per la Presidència i aprovada per unanimitat dels assistents, i de conformitat amb els articles 103.3 del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, i l’article 82.3 del ROF, es tracten les propostes següents: 
 
-Página **12** de **18**
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/11, de data 19/06/2017 19:15:00_ 
 
 ### **13.1. Proposta de llicència per a la tinença d'un gos potencialment perillós** 
 
@@ -495,11 +472,9 @@ _Segon_ – Inscriure al Registre d’Animals Potencialment Perillosos les dades
 
 _Tercer_ – Liquidar en concepte de taxa per la tramitació de llicències de gossos potencialment perillosos la suma de 80.00 € en aplicació de l’ordenança fiscal núm. 12 reguladora de la taxa per a la realització d’activitats jurídico-administratives de competència local. 
 
-Página **13** de **18**
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/11, de data 19/06/2017 19:15:00_ 
 
 ### **13.2. Proposta de llicència per a la tinença d'un gos potencialment perillós** 
 
@@ -531,11 +506,9 @@ _Segon_ – Inscriure al Registre d’Animals Potencialment Perillosos les dades
 
 _Tercer_ – Liquidar en concepte de taxa per la tramitació de llicències de gossos potencialment perillosos la suma de 80.00 € en aplicació de l’ordenança fiscal núm. 12 reguladora de la taxa per a la realització d’activitats jurídico-administratives de competència local. 
 
-Página **14** de **18**
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/11, de data 19/06/2017 19:15:00_ 
 
 ### **13.3. Proposta d'aprovació d'un subvenció a favor del Club Escola de Futbol Bosc de Tosca per l'any 2017.** 
 
@@ -569,11 +542,9 @@ I d’una altra part:
 
 **Segon.-** L’Ajuntament es compromet  a  subvencionar aquestes activitats amb la quantitat que es detalla a continuació: 
 
-Página **15** de **18**
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/11, de data 19/06/2017 19:15:00_ 
 
 |**Núm.**|**SUBVENCIÓ**|
 |---|---|
@@ -610,11 +581,9 @@ _Quart.-_ Comunicar aquest acord al Club Escola de Futbol Bosc de Tosca.
 
 Vist que en el Pressupost de la Corporació de l’exercici 2017, al capítol IV de despeses, hi consta una aplicació pressupostària nominativa per a l’atorgament de subvencions a entitats. 
 
-Página **16** de **18**
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/11, de data 19/06/2017 19:15:00_ 
 
 Vista la sol·licitud de subvenció presentada per l’Associació de veïns i propietaris de Bosc de Tosca i Sant Miquel del Corb, en data 19 de juny de 2017 (REN núm. 1351/2017). 
 
@@ -651,11 +620,9 @@ I d’una altra part:
 
 **Tercer.-** En els materials de promoció impresos de totes les activitats o projectes inclosos en aquest conveni, s’hi haurà de fer aparèixer el logotip de l’Ajuntament de les Preses, en un lloc visible, o bé s’haurà de citar amb missatges audiovisuals. 
 
-Página **17** de **18**
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/11, de data 19/06/2017 19:15:00_ 
 
 #### **“AMB LA COL·LABORACIÓ DE L’AJUNTAMENT DE LES PRESES”** 
 
@@ -691,5 +658,4 @@ I no havent-hi cap altre assumpte a tractar, el Sr. Alcalde aixeca la sessió, e
 
 Vist i plau En dono fe L’ALCALDE SECRETARIA INTERVENCIÓ Pere Vila Frigola Rafael Berga Vayreda Les Preses, data de la signatura electrònica. 
 
-Página **18** de **18**
 

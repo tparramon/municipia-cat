@@ -68,8 +68,6 @@ c/e: recepció Ocerdanya.org
 
 <!-- pàgina 2 -->
 
-CONSELL COMARCAL
-DE LA CERDANYA
 
 per les respectives Juntes Consultives i per resolució de la Direcció General
 d'Ecosistemes Forestals i Gestió del Medi, per la temporada corresponent.
@@ -120,15 +118,10 @@ altres en què així s'estableixi per llei o per reglament només són eficaços
 signats, són publicats íntegrament en els diaris o butlletins oficials corresponents
 de les administracions implicades.
 
-Plaça del Rec, 5 — 17520 Puigcerdà (La Cerdanya)
 
-Telèfon 972 884 884 — Fax 972 882 283
-c/e: recepció Ocerdanya.org
 
 <!-- pàgina 3 -->
 
-CONSELL COMARCAL
-DE LA CERDANYA
 
 D'acord amb l'article 11.3.b) de la Llei 40/2015, les encomanes de gesti ó que es
 formalitzin amb el corresponent conveni s 'hauran de publicar al Butlletí Oficial de
@@ -173,14 +166,9 @@ regulació purament contractual. I val a dir, que en el cas que ens ocupa, i per
 se d'una alienació de drets patrimonials incorporals, se'ls hi aplicarà, en relació a la
 seva preparació i adjudicació, les normes del dret patrimonial.
 
-Plaça del Rec, 5 — 17520 Puigcerdà (La Cerdanya)
-Telèfon 972 884 884 — Fax 972 882 283
-c/e: recepció Ocerdanya.org
 
 <!-- pàgina 4 -->
 
-CONSELL COMARCAL
-DE LA CERDANYA
 
 10.
 
@@ -233,14 +221,9 @@ Lleida, i la Reserva Nacional de Caça del Cadí, ubicada en els terrenys de les
 províncies de Lleida, Girona i Barcelona. En la citada Llei es detallen els termes
 municipals afectats per la Llei en questió.
 
-Plaça del Rec, 5 — 17520 Puigcerdà (La Cerdanya)
-Telèfon 972 884 884 — Fax 972 882 283
-c/e: recepció Ocerdanya.org
 
 <!-- pàgina 5 -->
 
-CONSELL COMARCAL
-DE LA CERDANYA
 
 14. Actualment, el "Plan de Conservación y Fomento cinegético" s'anomena "Pla tècnic
 de gestió cinegètica" i l'aprovació es realitza des de la Direcció General
@@ -290,14 +273,9 @@ i dels imports oferts.
 
 amb indicació de les dades i dates dels mateixos.
 
-Plaça del Rec, 5 — 17520 Puigcerdà (La Cerdanya)
-Telèfon 972 884 884 — Fax 972 882 283
-c/e: recepció Ocerdanya.org
 
 <!-- pàgina 6 -->
 
-CONSELL COMARCAL
-DE LA CERDANYA
 
 Transferència de l'import d'adjudicació als Ajuntaments i EMD, segons la distribució
 proporcional a la superfície establerta en el PTGC, menys el premi de gestió establert en
@@ -341,14 +319,9 @@ conjuntament amb el de lleialtat institucional i el de limitació competencial a
 comarcal corresponent, que en el marc d'aquest Conveni, el Consell Comarcal de l'Alt
 Urgell, assumeix l'encàrrec de gestió dels municipis propis del seu àmbit comarcal, i
 
-Plaça del Rec, 5 — 17520 Puigcerdà (La Cerdanya)
-Telèfon 972 884 884 — Fax 972 882 283
-c/e: recepció Ocerdanya.org
 
 <!-- pàgina 7 -->
 
-CONSELL COMARCAL
-DE LA CERDANYA
 
 l'atribueix al Consell Comarcal de la Cerdanya, en ares de la cooperació i col-laboració
 institucional, i en plena unitat d'acte, sense major tràmit ni participació.
@@ -393,14 +366,9 @@ de Responsable de Tractament.
 La base jurídica que legitima el tractament de les dades personals és l'execució del present
 conveni.
 
-Plaça del Rec, 5 — 17520 Puigcerdà (La Cerdanya)
-Telèfon 972 884 884 — Fax 972 882 283
-c/e: recepció Ocerdanya.org
 
 <!-- pàgina 8 -->
 
-CONSELL COMARCAL
-DE LA CERDANYA
 
 La finalitat del tractament és mantenir la relació del present conveni, en els aspectes
 econòmics i tècnics derivats, així com el desenvolupament i control del/els servei/s
@@ -442,14 +410,9 @@ vigent que qualsevol ens subjecte a aquest conveni apliqui.
 — L'acord unànime de les parts.
 — L'incompliment dels acords i compromisos assumits per qualsevol de les parts.
 
-Plaça del Rec, 5 — 17520 Puigcerdà (La Cerdanya)
-Telèfon 972 884 884 — Fax 972 882 283
-c/e: recepció Ocerdanya.org
 
 <!-- pàgina 9 -->
 
-CONSELL COMARCAL
-DE LA CERDANYA
 
 — Per decisió judicial declaratòria de la nul-litat del conveni.
 
@@ -487,6 +450,4 @@ de nivell at de signatura sn-RERA ROVIRA
 
 (SIG) DE Eli
 
-Plaça del Rec, 5 — 17520 Puigcerdà (La Cerdanya)
-Telèfon 972 884 884 — Fax 972 882 283
 c/e: recepcióOcerdanya.org

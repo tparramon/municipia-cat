@@ -78,11 +78,9 @@ C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: ma
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -139,17 +137,13 @@ VOTS A FAVOR VOTS EN CONTRA ABSTENCIONS Sr. Ramon Costa Calsina Sra. Veronica Hi
 
 # <u>Sessió extraordinària del 1 de desembre de 2023</u> 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -207,15 +201,12 @@ D’acord amb allò que estableix l’article 42 del Reial Decret 2568/1986, de 
 |CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE<br>DESEMBRE DE 2023|
 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 ESTAT 
 
@@ -256,17 +247,13 @@ Aquest increment addicional s’efectuarà en els mateixos termes que disposa l�
 
 1r.- S’aplicarà a les retribucions vigents a 31 de desembre de 2022, de forma que la suma d’ambdós increments retributius consolidarà, en tot cas un increment retributiu global màxim per l’exercici de 2023 del 3 per cent. 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -313,15 +300,12 @@ L’alcalde sotmet a debat i a la votació del ple, la següent proposta d’aco
 
 **“Aprovació del nou Conveni de col.laboració entre l’Administració de la Generalitat de Catalunya mitjançant el  Departament d’Educació i l’Ajuntament de Castellbell i el Vilar,** CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -372,17 +356,13 @@ Vist tot l’anterior, es proposa al Ple municipal l’adopció del següent
 
 **PRIMER.-** Aprovar el conveni de col·laboració entre el Departament d’Educació de la Generalitat de Catalunya i els ajuntaments de Castellbell i el Vilar, de Castellgalí, de Marganell, de Monistrol de Montserrat, del Pont de Vilomara i Rocafort i de Sant Vicenç de Castellet per al desplegament del Pla Educatiu d’Entorn del Bages Sud des del curs 2023-2024 fins l’acabament del curs 2026-2027, que es transcriu a continuació: 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -425,15 +405,12 @@ D’acord amb l’article 40 de la Llei 12/2009, del 10 de juliol, d’educació
 
 D’altra banda, estableix el mateix article que les administracions educatives han d’impulsar acords de col·laboració per potenciar conjuntament accions educatives en l’entorn. Aquestes actuacions han de tenir com a prioritat potenciar la convivència i la participació ciutadana i l’ús del català, amb la finalitat de garantir que tots els alumnes tinguin les mateixes oportunitats per conèixer i usar les dues llengües oficials. En l’article 19 del títol III de la mateixa llei es defineix com a comunitat educativa a “totes les persones i institucions que intervenen en el procés educatiu. En formen part els alumnes, les famílies, el professorat, els professionals de l’atenció CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -476,17 +453,13 @@ Per tot això, ambdues parts acorden la subscripció d’aquest conveni de confo
 
 # CLÀUSULES 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -551,17 +524,13 @@ La Comissió representativa-Institucional té les funcions següents:
 
 - Aprovar, anualment, el Pla d’actuació i la memòria. 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -638,17 +607,13 @@ Els Grups de treball es reuneixen amb la periodicitat que acordin els seus membr
 
 SISENA. Compromisos del Departament d’Educació 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -703,15 +668,12 @@ Posar a disposició del Pla educatiu d’entorn, sempre que sigui possible, les 
 
 Crear grups de treball o comissió impulsora de Servei comunitari, esports i llengua i cultura catalana en el marc del PEE per tal de detectar necessitats, establir objectius i proposar actuacions. CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -758,17 +720,13 @@ En el cas que es vulguin utilitzar les dades o imatges dels participants, caldr�
 
 Si es volen utilitzar les dades per a una finalitat diferent a la prevista en aquest conveni, s’haurà de disposar del consentiment, així com la del Departament d’Educació. 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -819,17 +777,13 @@ Aquest conveni té naturalesa administrativa, i li és d’aplicació el Capíto
 
 Les qüestions litigioses sobre la interpretació, modificació, resolució i efectes d’aquest conveni que no puguin ser resoltes d’acord amb el mecanisme de seguiment i control contemplat en la clàusula vuitena seran resoltes per la jurisdicció contenciosa administrativa. I, en prova de conformitat, les parts signen aquest conveni.” 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -876,17 +830,13 @@ L’alcalde sotmet a debat i a la votació del ple, la següent proposta d’aco
 
 **<u>Tercer</u>** <u>.- A la sessió ordinària de data 27 de març de 2023, l’Assemblea General de la</u> Mancomunitat va adoptar, amb el vot favorable de la unanimitat dels i de les representants assistents a la sessió, i que representava la majoria absoluta del nombre legal de membres que l’integren,   l’acord d’aprovar inicialment la modificació dels estatuts. 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -933,15 +883,12 @@ Per part d’aquest Ajuntament s’ha procedit a exposar al  tauler d’anuncis 
 
 - CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -992,17 +939,13 @@ Article 1er.- Constitució de la Mancomunitat.
 
 Els ajuntaments integrants de la Mancomunitat poden, per acord adoptat pels seus plens amb el vot favorable de la majoria absoluta del seu número legal de membres, atribuir l’exercici de les 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 SIGNATURES 
 
@@ -1067,17 +1010,13 @@ Article 4rt.- Personalitat i potestats.
 
 - i. Les prelacions i preferències i demés prerrogatives reconegudes a la Hisenda pública pels crèdits de la mateixa, sense perjudici de les que corresponguin a les Hisendes de l’Estat i de les Comunitats Autònomes, així com la inembargabilitat dels seus bens i drets en els termes previstos a les lleis. 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -1144,15 +1083,12 @@ Article 7è. Competències de l’Assemblea General.
 
 - CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -1203,17 +1139,13 @@ ESTAT
 
 3.- L'Assemblea podrà delegar l’exercici de les seves atribucions en el president o presidenta en els termes previstos en la legislació de règim local. 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 20 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -1260,17 +1192,13 @@ En tot cas, es requerirà l’assistència del president o presidenta i del secr
 
 De conformitat amb el que determina l’article 46.3 de la Llei 7/1985, de 2 d’abril, reguladora de les Bases de Règim Local, quan concorrin situacions excepcionals de força major, de greu risc col·lectiu, o catàstrofes públiques que impedeixin o dificultin de manera desproporcionada el normal funcionament del règim presencial de les sessions de l’Assemblea, aquesta podrà, apreciada la concurrència de la situació descrita pel president/a o de qui vàlidament el/la 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 21 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -1321,15 +1249,12 @@ Article 10è. – De la Presidència.
 
 4.- El president o presidenta podrà ser destituït/da en virtut de sentència judicial ferma i mitjançant el procediment que contemplen els articles 197 i 197 bis de  la Llei Orgànica 5/1985 de 19 de juny, de Règim Electoral General respecte de la moció de censura i la qüestió de confiança CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 22 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -1382,17 +1307,13 @@ En particular, correspondran al president o presidenta de la Mancomunitat les se
 
 - k) L’aprovació dels projectes d’obres i de serveis quan sigui competent per la seva contractació o concessió i estiguin previstos en el pressupost. 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 23 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -1439,17 +1360,13 @@ Article 12è.- De la vicepresidència.
 
 5.- En finalitzar el seu mandat, la persona que ostenti la Vicepresidència de la Mancomunitat, podrà continuar en funcions als sols efectes de l’administració ordinària fins la presa de possessió de la persona que la substitueixi en el càrrec. 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 24 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -1506,17 +1423,13 @@ Article 16è.- Recursos econòmics.
 
 1.- Els recursos econòmics de la Mancomunitat estaran constituïts per: 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 25 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -1577,17 +1490,13 @@ Article 20è.-Incorporació de municipis.
 
 - 3.-L'acord d'adhesió del nou municipi haurà de ser publicat per la Mancomunitat en el Diari Oficial de la Generalitat de Catalunya, al tauler d’anuncis de la seu electrònica del municipi que va a incorporar-se i en la de la Mancomunitat, i s’haurà d'inscriure en el Registre del Sector Públic Local de Catalunya. 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 26 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -1642,17 +1551,13 @@ Aquesta exclusió no allibera a l’Ajuntament del municipi exclòs de la seva o
 
 5.- Vistes les al·legacions presentades pel municipi, l'Assemblea de la Mancomunitat podrà acordar la separació obligatòria mitjançant acord favorable de la majoria absoluta dels seus membres legals. 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 27 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -1709,17 +1614,13 @@ Article 24è.- Modificació dels Estatuts.
 
 - g. Aprovació pel Ple dels Ajuntaments de cadascun dels municipis amb el vot favorable de la majoria absoluta del nombre legal dels seus membres 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 28 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -1774,15 +1675,12 @@ Article 27è. Disponibilitat de personal.
 
 3.- La Mancomunitat aprovarà anualment, juntament amb el pressupost, la plantilla i relació de llocs CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 29 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -1835,15 +1733,12 @@ Article 30è. Convenis de cooperació.
 
 2.- A través dels convenis de cooperació, les parts podran coordinar les seves polítiques de foment adreçades a un mateix sector o població, executar puntualment obres o serveis de la competència d'una de les parts, compartir les seus, locals o edificis que siguin necessaris per al desenvolupament de competències concurrents o pròpies, cedir i acceptar la cessió d'ús de béns patrimonials, desenvolupar activitats de caràcter prestacional i adoptar les mesures oportunes per CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 30 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -1908,17 +1803,13 @@ Es passa a votació la proposta, amb el següent resultat:
 
 VOTS A FAVOR VOTS EN CONTRA ABSTENCIONS 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 31 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -1965,17 +1856,13 @@ De conformitat amb el que disposa l’article 62 de l’esmentat Reglament, cald
 
 No obstant això, si s'escau, des de la  Unitat de recaptació es podrà rehabilitar el tribut no prescrit, en cas de comprovar una variació en el patrimoni del deutor, bé per revisió pròpia o a instància d’aquest Ajuntament, d’acord amb el que preveu l'article 63 de l’esmentat Reglament. 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 32 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -2026,17 +1913,13 @@ El passat 22 de novembre de 2023, la recent vicepresidenta quarta i ministra d�
 
 L’objectiu d’aquest, segons va avançar la ministra, és avançar en la modernització, la competitivitat i l’autonomia estratègica de l’economia espanyola, impulsant un creixement que sigui sostenible, just i inclusiu. 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 33 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 SIGNATURES 
 
@@ -2077,17 +1960,13 @@ La incertesa actual sobre la continuació d'aquesta mesura per a l'any 2024 gene
 
 **Segon.** - Que aquest acord de pròrroga de la suspensió fiscal per l’any 2024 s’aprovi abans del 31 de desembre de 2023, quan decau l’anterior suspensió. **Tercer.** - Instar el Govern de l’Estat a una revisió de la Llei d’Estabilitat Pressupostària i Sostenibilitat Financera, que flexibilitzi el seu impacte en els ens locals perquè aquests disposin de major autonomia. 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 34 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -2134,17 +2013,13 @@ Totes aquestes decisions que s’han pres a nivell Europeu, Estatal i de Catalun
 
 Aquestes circumstàncies han posat a prova la solidesa del sistema de finançament dels ens locals i hem pogut constatar que s’ha agreujat la situació, que ja era prou precària, de manca de recursos, d’atribució continuada d’obligacions sense finançament, d’assumpció del principal esforç en el compliment de les mesures per reduir l’endeutament públic, etc. 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 35 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -2191,17 +2066,13 @@ El repartiment entre les diferents administracions que es fa per part de l’Est
 
 **Sisè.-** Instar el Govern de la Generalitat que constitueixi una comissió amb les entitats municipalistes més representatives per treballar conjuntament els continguts de l’avantprojecte 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 36 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -2252,17 +2123,13 @@ Es passa a votació la inclusió dels punts de l’ordre del dia per la via d’
 
 <u>VOTS A FAVOR VOTS EN CONTRA ABSTENCIONS</u> Sr. Ramon Costa Calsina Sra. Veronica Hirano Effing Sr. Ignasi Milà Canals Sra. Montserrat Soler Roset Sr. Marc Costa Canal Sr. Emmanuel Palau Morales Sr. Rodolfo Fernàndez Getino 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 37 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -2317,15 +2184,12 @@ Considerant tot el que s'ha exposat anteriorment, el Grup Municipal Acord Per Ma
 
 1r. Fer els tràmits davant la Direcció General de Cultura Popular i Associacionisme Cultural i davant el Centre de Documentació de la DGCPAAC, per incloure el BALL DE LA COCA i la CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 38 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -2386,17 +2250,13 @@ Ir. La creació de la "COMISSIÓ DE LA FESTA DEL PANELLET" que organitzi els act
 
 - Dos representants dels Balladors del Ball de la Coca” 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 39 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -2451,17 +2311,13 @@ Sr. Ramon Costa Calsina Sra. Veronica Hirano Effing Sr. Ignasi Milà Canals Sra.
 
 Al costat de l'església de sant Esteve hi ha un antic safareig comunitari, de titularitat municipal (fitxa 08242-34 del mapa de patrimoni cultural) que es troba en un preocupant estat de conservació. 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 40 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -2520,17 +2376,13 @@ L’Alcalde exposa fa una  exposició de les actuacions realitzades i programade
 
 # **11.** **<u>Precs i preguntes</u>** 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat
 
 <!-- pàgina 41 -->
 
-IDENTIFICADORS Núm.: **2023/12** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2023/12_ACTA PLE 12 21/12/2023_11032024** 
 
 **SIGNAT** 13/06/2024 09:00 
 
@@ -2577,6 +2429,4 @@ L’Alcalde, La  Secretaria interina,
 
 _Signat i datat electrònicament_ , 
 
-CODI DE L’EXPEDIENT: 341  NOM DE L’EXPEDIENT: 2023_341_SESSIO ORDINARIA DEL PLE DIA 21 DE DESEMBRE DE 2023 
 
-C/ Sant Esteve, s/n – 08298 MARGANELL (Barcelona) - Tel.938357063 correu-e: marganell@diba.cat

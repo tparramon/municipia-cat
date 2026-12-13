@@ -93,7 +93,6 @@ L’Alcaldessa-Presidenta **:**
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS Núm.: **2026/2** 
 
 **DOCUMENT** 
 
@@ -156,7 +155,6 @@ Es procedeix a l’examen i deliberació dels assumptes inclosos a l’Ordre del
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS Núm.: **2026/2** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **_2026/2_ACTA PLE ORDINARI 14-04-2026 _23042026** (versión 2) 
 
@@ -225,7 +223,6 @@ Sra. Secretària: En principi els tècnics hem de preparar la resposta i ja deci
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS Núm.: **2026/2** 
 
 **DOCUMENT** 
 
@@ -290,7 +287,6 @@ Per tot l’exposat, es proposa al Ple de la Corporació:
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2026/2** 
 
 **DOCUMENT** 
 
@@ -548,7 +544,6 @@ Segons l’informe tècnic emès per l’arquitecta assessora d’aquest ajuntam
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS Núm.: **2026/2** 
 
 **DOCUMENT** 
 
@@ -668,7 +663,6 @@ Es proposa al Ple de la Corporació
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS Núm.: **2026/2** 
 
 **DOCUMENT** 
 
@@ -784,7 +778,6 @@ La competència per a l’adopció del present acord correspon al Ple municipal,
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS Núm.: **2026/2** 
 
 **DOCUMENT** 
 
@@ -847,7 +840,6 @@ Vist l'expedient elaborat pels serveis municipals, i trobant conforme els object
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS Núm.: **2026/2** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **_2026/2_ACTA PLE ORDINARI 14-04-2026 _23042026** (versión 2) 
 
@@ -915,7 +907,6 @@ Vist l'expedient elaborat pels serveis municipals, i trobant conforme els object
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS Núm.: **2026/2** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **_2026/2_ACTA PLE ORDINARI 14-04-2026 _23042026** (versión 2) 
 
@@ -972,7 +963,6 @@ Aquesta Intervenció, en virtut de les atribucions de control citades i establer
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS Núm.: **2026/2** 
 
 **DOCUMENT** 
 
@@ -1179,7 +1169,6 @@ El control d’aquestes subvencions es realitza mitjançant el acompliment del q
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS Núm.: **2026/2** 
 
 **DOCUMENT** 
 
@@ -1416,7 +1405,6 @@ _D’aquesta manera de l’esmentada Liquidació del Pressupost es dedueix el se
 
 <!-- pàgina 23 -->
 
-IDENTIFICADORS Núm.: **2026/2** 
 
 **DOCUMENT** 
 
@@ -1490,7 +1478,6 @@ Sra. Alcaldessa: Les deixem per al proper Ple del mes de maig.
 
 <!-- pàgina 24 -->
 
-IDENTIFICADORS Núm.: **2026/2** 
 
 **DOCUMENT** 
 
@@ -1549,7 +1536,6 @@ Sr. Santiago Soler: Funciona l’enregistrament de matrícules de les càmeres? 
 
 <!-- pàgina 25 -->
 
-IDENTIFICADORS Núm.: **2026/2** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **_2026/2_ACTA PLE ORDINARI 14-04-2026 _23042026** (versión 2) 
 
@@ -1606,7 +1592,6 @@ Sra. Alcaldessa: Sí, sí passa, dóna la sensació ... però passa, està compr
 
 <!-- pàgina 26 -->
 
-IDENTIFICADORS Núm.: **2026/2** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **_2026/2_ACTA PLE ORDINARI 14-04-2026 _23042026** (versión 2) 
 

@@ -84,7 +84,6 @@ No es podrà dividir la quota en aquells supòsits que, com a conseqüència de 
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 3 -->
 
@@ -119,7 +118,6 @@ Les quotes exigibles a l’adquirent són les corresponents als exercicis no pre
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 4 -->
 
@@ -156,7 +154,6 @@ i) Els declarats expressa i particularment monument o jardí històric d’inter
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 5 -->
 
@@ -188,7 +185,6 @@ b) Gaudiran d’una bonificació del 95 per cent de la quota els béns immobles 
 
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 6 -->
 
@@ -223,7 +219,6 @@ Aquests valors podran ser objecte de revisió, modificació o actualització en 
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 7 -->
 
@@ -254,7 +249,6 @@ b) Per als immobles el valor cadastral dels quals s’alteri abans de finalitzar
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 8 -->
 
@@ -283,7 +277,6 @@ En cas que els immobles es valorin com a béns de classe diferent de la que teni
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 9 -->
 
@@ -322,7 +315,6 @@ L’Ajuntament podrà agrupar en un únic document de cobrament totes les quotes
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 10 -->
 
@@ -357,7 +349,6 @@ h) Així mateix, per tal de determinar el final del període bonificable, caldr�
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 11 -->
 
@@ -392,7 +383,6 @@ f) Les variacions en la composició interna o en la quota de participació dels 
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 12 -->
 
@@ -427,7 +417,6 @@ Tampoc serà necessària la notificació individual de les liquidacions tributà
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 13 -->
 
@@ -462,7 +451,6 @@ b) Per a les notificades durant la segona quinzena del mes, fins el dia 5 del se
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 14 -->
 
@@ -495,7 +483,6 @@ b) Si no hi hagués resolució expressa, en el termini de sis mesos comptats des
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 15 -->
 
@@ -524,7 +511,6 @@ Així mateix, la quantia i l’abast del benefici fiscal seran, per a cada exerc
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 16 -->
 
@@ -535,5 +521,4 @@ Aquesta Ordenança aprovada pel ple en sessió extraordinària celebrada a Sant 
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 

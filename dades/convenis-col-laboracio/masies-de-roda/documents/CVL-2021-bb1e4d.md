@@ -47,7 +47,6 @@ IV.- En data 10 de gener de 2020 es va aprovar sol·licitar una subvenció en aq
 
 <!-- pàgina 2 -->
 
-REFERÈNCIA 1376-000008-2020 
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Administració Identificador document original: Data d'impressió: 17/05/2021 09:16:24 Pàgina 2 de 7 
 
@@ -84,7 +83,6 @@ Base pel càlcul del repartiment de l'aportació: superfícies del pantà de Sau
 
 <!-- pàgina 3 -->
 
-REFERÈNCIA 1376-000008-2020 
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Administració Identificador document original: Data d'impressió: 17/05/2021 09:16:24 Pàgina 3 de 7 
 
@@ -130,7 +128,6 @@ En virtut de tots aquests antecedents i per tal de deixar constància dels acord
 
 <!-- pàgina 5 -->
 
-REFERÈNCIA 1376-000008-2020 
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Administració Identificador document original: Data d'impressió: 17/05/2021 09:16:24 Pàgina 5 de 7 
 
@@ -180,7 +177,6 @@ Per tal de desenvolupar la redacció d’aquest pla el Consell Comarcal d’Oson
 
 <!-- pàgina 6 -->
 
-REFERÈNCIA 1376-000008-2020 
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Administració Identificador document original: Data d'impressió: 17/05/2021 09:16:24 Pàgina 6 de 7 
 
@@ -231,7 +227,6 @@ Correspon a l’Ajuntament de Les Masies de Roda:
 
 <!-- pàgina 7 -->
 
-REFERÈNCIA 1376-000008-2020 
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Administració Identificador document original: Data d'impressió: 17/05/2021 09:16:24 Pàgina 7 de 7 
 

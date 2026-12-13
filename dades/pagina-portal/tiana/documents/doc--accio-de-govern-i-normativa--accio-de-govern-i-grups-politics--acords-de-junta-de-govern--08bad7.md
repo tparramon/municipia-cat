@@ -68,13 +68,11 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts socials”, una despesa de 328,50 euros a la Sra. Y. L. M. C., amb passaport XXX6850XX en concepte d’ajut d’ulleres graduades (AD-2026-5161). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 2748/2026. LIQUIDACIÓ DEL SERVEI DE TELEASSISTÈNCIA DEL 1R TRIMESTRE DE 2026** 
 
 Aprovar, a petició de la Regidoria de Drets Socials, la liquidació corresponent a la prestació del servei de TELEASSISTÈNCIA del 1r TRIMESTRE 2026, concepte d'ingrés 31102 "Taxa prestació de serveis d’ajut a la llar", per un import de MIL VUITCENTS SEIXANTA-SIS EUROS AMB CINQUANTA-U CÈNTIMS, (1.866,51 euros) d'acord amb l’informe tècnic que consta a l’expedient. (RD-26-1524). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 2
 
@@ -92,7 +90,6 @@ Primer. Aprovar els criteris que han de regir el procés de selecció del person
 
 Segon. Comunicar aquest acord al Consell Comarcal del Maresme als efectes oportuns, fent-li arribar l'aprovació dels criteris de selecció esmentats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 2971/2026. APROVACIÓ CALENDARI ESCOLAR 2026-2027 DE L'ESCOLA BRESSOL MUNICIPAL** 
 
@@ -100,7 +97,6 @@ Primer. Aprovar el calendari escolar del curs 2026-2027 de l'Escola Bressol Muni
 
 Segon. Notificar aquest acord a l'empresa concessionària perquè en tingui coneixement i als efectes oportuns. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 2943/2026. DESPESA. ACTUACIÓ EN CARLUS DINS EL CICLE DE LES NITS DE MÚSICA AL JARDÍ LOLA ANGLADA** 
 
@@ -116,7 +112,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260005162. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 2973/2026. DESPESA. ACTUACIÓ DEL GRUP TRÈVOL DINS EL CICLE DE NITS DE MÚSICA AL JARDI LOLA ANGLADA** 
 
@@ -128,7 +123,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260005319. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **8.- EXPEDIENT 1146/2026. DESPESA. CONTRACTACIÓ DEL SERVEI DE COUBICACIÓ DELS EQUIPS DE REEMISSIÓ DE LES CÀMERES A LA TORRE** 
 
@@ -170,7 +164,6 @@ Any 2026: 1.510,20€ Any 2027: 3.020,45€ Any 2028: 3.020,45€ Any 2029: 3.02
 
 Quart. Notificar la present resolució als interessats als efectes oportuns. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 2937/2026. DESPESA. RELACIÓ DE FACTURES** 
 
@@ -188,7 +181,6 @@ Tercer. Facultar els serveis tècnics municipals perquè desenvolupin les actuac
 
 <!-- pàgina 7 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 2691/2026. LLICÈNCIA URBANÍSTICA AL C. PINTOR ÀLVAR SUÑOL, XX** 
 
@@ -220,7 +212,6 @@ Aval per a garantir la reposició del domini públic afectat: 600,00€.
 
 <!-- pàgina 8 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.EXPEDIENT 2585/2026. LLICÈNCIA URBANÍSTICA INSTAL·LACIÓ TELECOMUNICACIONS ALS EDIFICIS DEL C. NEUS CATALÀ** 
 
@@ -250,7 +241,6 @@ Taxa administrativa (1% PEM): 42,88€.
 
 Fiança per reposició del domini públic: 500,00€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 8
 
@@ -292,7 +282,6 @@ Segon. Revocar l’autorització concedida a la comunitat de propietaris del C. 
 
 Tercer. Notificar la present resolució a l’ORGT i als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- TEMES SOBREVINGUTS** 
 

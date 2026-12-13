@@ -97,7 +97,6 @@ Atès que d’acord amb l’anterior documentació, el resum del compte general 
 
 <u>Balanç</u> 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -141,7 +140,6 @@ La memòria completa, amplia i comenta la informació continguda en el balanç, 
 
 <u>Estat de conciliació: explica la discrepància entre els saldos comptables i els bancaris. S’adjunta al</u> compte general 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -174,7 +172,6 @@ _Vuitena.- Des de la data de tancament de l’exercici fins a la confecció s’
 |_2018_|_01_|_45400_|_61000_|_01_|_Actuacions puntuals i construcció_<br>_obra civil_|_17.086,79 €_|_Fase A_|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -196,7 +193,6 @@ _Dotzena.- Secretaria intervenció informa favorablement l’expedient del compt
 
 1.6.- Vist que l’expedient va estar exposat al públic mitjançant edicte publicat al Butlletí Oficial de la Província núm. 173 de data 6 de setembre de 2019 i al tauler d’anuncis de l’ajuntament, i a l’etauler de la Seu electrònica, durant el termini de quinze dies hàbils, en el qual els interessats han 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -226,7 +222,6 @@ Atès tot l’exposat, es proposa al Ple l’adopció dels següents **ACORDS:**
 
 **PRIMER.** Aprovar definitivament els comptes anuals corresponents a l’exercici 2018, integrats pels següents documents comptables: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -274,7 +269,6 @@ SECCIÓ: 001 MESA: U
 |2N VOCAL: Elena CUÑÉ MASANES|DNI|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -303,5 +297,4 @@ Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU
 
 Essent les 21:53 h  es donen per finalitzades les intervencions dels/de les regidors/es. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

@@ -58,7 +58,6 @@ C/Nou, 19 : 08540 Centelles -Tel. 988 810 375 : centellesQdiba.cat - vyv.centell
 <!-- pàgina 2 -->
 
 4 AJUNTAMENT DE
-CENTELLES
 
 A) Estat d'execució, pressupost de despeses
 
@@ -152,7 +151,6 @@ C/Nou, 19 : 08540 Centelles -Tel. 938 810 375 : centellesQdiba.cat : vyviv.cente
 Se,
 
 AJUNTAMENT DE
-CENTELLES
 
 El Romanent de Tresoreria que s'aprova ha estat calculat d'acord amb la normativa legal
 
@@ -197,7 +195,6 @@ C/Nou, 19 : 08540 Centelles -Tel. 938 810 375 : centellesbdiba.cat : vvvv.centel
 <!-- pàgina 5 -->
 
 sis AJUNTAMENT DE
-CENTELLES
 
 E) Límits legals derivats de la liquidació
 
@@ -250,7 +247,6 @@ C/Nou, 19 : 08540 Centelles Tel. 938 810 375 : centellesQdiba.cat : vvuy.centell
 <!-- pàgina 6 -->
 
 ) AJUNTAMENT DE
-CENTELLES
 
 en compte que la taxa de referència de creixement que va fixar el Consell de Ministres per el
 
@@ -304,7 +300,6 @@ C/Nou, 19 : 08540 Centelles :Tel. 938 810 375 - centellesQudiba.cat : vivvy.cent
 <!-- pàgina 7 -->
 
 AJUNTAMENT DE
-CENTELLES
 
 a a Pe ds,
 

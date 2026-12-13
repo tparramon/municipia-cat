@@ -67,8 +67,6 @@ correu-e: ajuntamentídduesaigues.cat —vveb: vvvvv.duesaigues.cat NIF: P-43054
 
 <!-- pàgina 2 -->
 
-Ajuntament de
-Duesaigúes
 
 La taxa específica, en els termes establerts en l'apartat dos.4.
 
@@ -114,14 +112,10 @@ ESTRUCTURALS
 La plantilla de personal d'aquest Ens, publicada al BOPT de 7 de febrer de 2023
 (actualització publicada al BOPT 2023 - 9569 de data 7/11/23), és actualment la segúent:
 
-Plaça Catalunya, 2. — 43773 Duesaigies Telèfon: 977 83 40 85 Fax: 977 83 43 39
-correu-e: ajuntamentídduesaigues.cat —vveb: vvvvv.duesaigues.cat NIF: P-4305400-F
 
 <!-- pàgina 3 -->
 
-Duesaigúes
 
-Ajuntament de
 
 1. PLANTILLA PERSONAL FUNCIONARIAL
 
@@ -175,13 +169,9 @@ no permanent amb funcions estructurals d'aquest Ens són les segúents:
 
 I Oficia/a primera.
 
-Plaça Catalunya, 2. — 43773 Duesaigies Telèfon: 977 83 40 85 Fax: 977 83 43 39
-correu-e: ajuntamentídduesaigues.cat —vveb: vvvvv.duesaigues.cat NIF: P-4305400-F
 
 <!-- pàgina 4 -->
 
-Ajuntament de
-Duesaigúes
 
 1 Peó.
 
@@ -233,13 +223,9 @@ globals, del total de 6 places de naturalesa estructural de l'Ens (sense computa
 de secretaria i la de taquiller/a en els termes indicats anteriorment), la seva totalitat
 continuaran cobertes amb personal no permanent.
 
-Plaça Catalunya, 2. — 43773 Duesaigies Telèfon: 977 83 40 85 Fax: 977 83 43 39
-correu-e: ajuntamentídduesaigues.cat —vveb: vvvvv.duesaigues.cat NIF: P-4305400-F
 
 <!-- pàgina 5 -->
 
-Ajuntament de
-Duesaigúes
 
 El detall de places estructurals que previsiblement seguiran cobertes per personal no
 permanent per àmbits és el segúent:
@@ -297,8 +283,6 @@ correu-e: ajuntament(Aduesaigues.cat
 
 <!-- pàgina 6 -->
 
-Ajuntament de
-Duesaigúes
 
 Funcions: Donar suport a les funcions educatives en hàbits alimentaris als infants i les
 atencions necessàries per garantir el bon funcionament del servei de menjador.
@@ -346,13 +330,9 @@ taxa de temporalitat per sota del 8 per cent a data 31 de desembre de 2024, s'ha
 en aquest cronograma l'execució de les convocatòries de les places corresponents a la
 taxa específica en el període 2023-2024.
 
-Plaça Catalunya, 2. — 43773 Duesaigies Telèfon: 977 83 40 85 Fax: 977 83 43 39
-correu-e: ajuntamentídduesaigues.cat —vveb: vvvvv.duesaigues.cat NIF: P-4305400-F
 
 <!-- pàgina 7 -->
 
-Ajuntament de
-Duesaigúes
 
 El cronograma d'actuació per a l'execució gradual de la convocatòria de les plaça, és el
 que a continuació s'indica.
@@ -399,13 +379,9 @@ temporal.
 Es donarà preferència per a les cobertures temporals a les persones aspirants que hagin
 superat algun exercici en els proves d'accés permanent de que es tracti, sempre i quan el
 
-Plaça Catalunya, 2. — 43773 Duesaigies Telèfon: 977 83 40 85 Fax: 977 83 43 39
-correu-e: ajuntamentídduesaigues.cat —vveb: vvvvv.duesaigues.cat NIF: P-4305400-F
 
 <!-- pàgina 8 -->
 
-Ajuntament de
-Duesaigúes
 
 procediment d'accés hagi estat l'ordinari, sense cap especialitat com les previstes en els
 processos d'estabilització pel sistema de concurs-oposició
@@ -456,13 +432,9 @@ Aquest instrument té per objectiu reduir la temporalitat de les places estructu
 i a tal fi conté mesures concretes a implementar que hauran de dur-se a terme en un horitzó
 temporal raonable.
 
-Plaça Catalunya, 2. — 43773 Duesaigies Telèfon: 977 83 40 85 Fax: 977 83 43 39
-correu-e: ajuntamentídduesaigues.cat —vveb: vvvvv.duesaigues.cat NIF: P-4305400-F
 
 <!-- pàgina 9 -->
 
-Ajuntament de
-Duesaigúes
 
 Aquest instrument té un caràcter dinàmic en quant al desplegament de les mesures que
 preveu i el seu contingut s'haurà d'adaptar, si escau, al context i marc jurídic.
@@ -481,6 +453,4 @@ incorporades en l'Oferta d'ocupació pública de l'any 2023, amb l'objectiu que 
 temporalitat de les places de naturalesa estructural d'aquest Ens no superi el 8 per cent en
 cadascun dels àmbits
 
-Plaça Catalunya, 2. — 43773 Duesaigies Telèfon: 977 83 40 85 Fax: 977 83 43 39
-correu-e: ajuntamentídduesaigues.cat —vveb: vvvvv.duesaigues.cat NIF: P-4305400-F
 

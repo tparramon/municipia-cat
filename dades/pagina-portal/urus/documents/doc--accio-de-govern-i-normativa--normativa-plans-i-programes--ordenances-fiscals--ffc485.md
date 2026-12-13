@@ -50,9 +50,7 @@ d’ **URÚS**
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 ### **Article 1.- Fonament i naturalesa.** 
 
@@ -90,9 +88,7 @@ b) quan s’ha comès una infracció tributària greu, de la totalitat del deute
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 c) En el supòsit de cessament de les activitats de la societat de l’import de les obligacions tributàries pendents en la data del cessament 
 
@@ -132,9 +128,7 @@ T= Pessetes a pagar o liquidar cada dos mesos L= lectura del comptador en m3
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 ### **Article 8.- Règim de declaració i d’ingrés.** 
 

@@ -68,13 +68,11 @@ NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 Núm.: **2025/35** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/35_2025-03-04.-Decret acceptació concessió recurs_04032025** 
 
 ESTAT 
 
@@ -121,11 +119,9 @@ NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 2
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/35_2025-03-04.-Decret acceptació concessió recurs_04032025** 
 
 **SIGNAT** 04/03/2025 13:43 
 
@@ -164,11 +160,9 @@ Fent ús de les atribucions que tinc atorgades com a Alcalde-President de la Cor
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/35_2025-03-04.-Decret acceptació concessió recurs_04032025** 
 
 **SIGNAT** 04/03/2025 13:43 
 

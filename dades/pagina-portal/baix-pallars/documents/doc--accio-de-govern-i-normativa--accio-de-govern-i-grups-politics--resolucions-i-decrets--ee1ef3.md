@@ -78,7 +78,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 ordenances urbanístiques municipals, subjectes a sanció de conformitat amb el que
 estableixen aquesta Llei i el reglament que la desplegui, han de donar lloc a les actuacions
@@ -144,7 +143,6 @@ l'efecte pertinent de conformitat amb la seva legislació reguladora.
 L'article 116 del mateix Decret determina que:
 Article 116. Resolució d'iniciació
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars,ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -152,7 +150,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 116.1 En el cas que el procediment de protecció de la legalitat urbanística vulnerada s'incoi
 amb vista a restaurar la realitat física alterada i l'ordre jurídic vulnerat per actes executats
@@ -203,7 +200,6 @@ Sisè.- Notificar la present Resolució al Sr. VMÉ : ma, propietari i
 promotor de les obres, d'acord amb la Llei de procediment administratiu, als efectes
 oportuns,
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars,ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
@@ -211,7 +207,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Aquest decret s'ha d'inscriure al llibre registre obert a tal efecte i se n'ha de donar
 compte al Plenari de la Corporació en propera sessió que faci pel seu coneixement.
@@ -227,7 +222,6 @@ que
 
 Núria Agulló i Salvà
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentebaixpallars.ddl,net
 
 Los datos personates que nos ha proporcionado forman parte de nuestros ficheros utilizéndolos a efectos de gestión operativa.

@@ -74,7 +74,6 @@ L’Ajuntament assumeix els següents compromisos de qualitat amb l’objectiu d
 |Expedir volants i certificats senzills en un|<br>Mitjana de**dies naturals d’em**<br>**certificats**<br>**(còmput**<br>**anual).**|**issió de**<br>Objectiu|
 
 
-C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.cat
 
 <!-- pàgina 3 -->
 
@@ -112,7 +111,6 @@ Per tal que la qualitat del servei sigui garantida, els usuaris han de:
 
 - Respectar el personal i la resta d’usuaris. 
 
-C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.cat
 
 <!-- pàgina 4 -->
 
@@ -148,7 +146,6 @@ _c_ ) Ofereixi una alternativa (p. ex., nova cita preferent).
 
 El reconeixement d’incompliment no dona lloc necessàriament a responsabilitat patrimonial. 
 
-C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.cat
 
 <!-- pàgina 5 -->
 
@@ -160,5 +157,4 @@ C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeula
 
 - Anualment, durant el primer trimestre de cada any, es publicaran al Portal de Transparència els resultats de l’avaluació dels indicadors de qualitat previstos en aquesta Carta de Serveis. 
 
-C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.cat
 

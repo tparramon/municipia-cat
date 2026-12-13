@@ -46,7 +46,6 @@ JGL101221
 
 <!-- pàgina 2 -->
 
-JGL101221 
 
 # **<mark>2.- DESPESES, PAGAMENTS I EXACCIONS.</mark>** 
 
@@ -68,7 +67,6 @@ JGL101221
 
 <!-- pàgina 3 -->
 
-JGL101221 
 
 <mark>- Autoritzar i disposar a càrrec de l’aplicació pressupostària 1701-22606 “Educació Ambiental", una despesa de 2.303,84 euros, (IVA inclòs) a IRENE TATO SANS amb NIF 38099408T, per l'adquisició de bosses de roba reutilitzable per a la fruita i verdura per una campanya de no plàstics al  mercat. (Exp.3201/21).</mark> 
 
@@ -87,7 +85,6 @@ JGL101221
 
 <!-- pàgina 4 -->
 
-JGL101221 
 
 **<mark>- Exp. 2260/21.-</mark>** <mark>Desestimar la sol·licitud de l'empresa xxx. en representació de l'empresa xxx., de conformitat amb l’informe emès per la Gerència de Serveis d'Espais Naturals de la Diputació de Barcelona i per l’Arquitecte Municipal, que s’adjuntarà a efectes de motivació, per realitzar a la finca sita al Polígon xxx parcel·la xxx El Rocà / Camí Mig d'Alella, treballs consistents en la construcció d'un hivernacle per a la producció de cànem.</mark> 
 
@@ -115,7 +112,6 @@ JGL101221
 
 <!-- pàgina 5 -->
 
-JGL101221 
 
 <mark>bases específiques de la concessió de subvencions a entitats culturals i socials, convocant concurs públic.</mark> 
 

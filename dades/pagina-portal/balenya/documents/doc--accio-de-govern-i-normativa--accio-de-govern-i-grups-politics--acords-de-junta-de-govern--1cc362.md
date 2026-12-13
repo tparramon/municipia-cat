@@ -58,7 +58,6 @@ DOCUMENT ACTA_JGL Codi Segur de Verificació: 8fac015b-08b1-473f-bf55-0b85aa2c03
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000022-2025 
 
 Codi Segur de Verificació: 8fac015b-08b1-473f-bf55-0b85aa2c03a3 Origen: Administració Identificador documento: ES_L01081000_2025_26313837 Data d'impressió: 22/12/2025 11:04:41 Pàgina 2 de 12 
 
@@ -99,9 +98,7 @@ Vist l’informe de l’arquitecte municipal, de data 4 de novembre de 2025, que
 
 <!-- pàgina 3 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000022-2025 
 
 Codi Segur de Verificació: 8fac015b-08b1-473f-bf55-0b85aa2c03a3 Origen: Administració Identificador documento: ES_L01081000_2025_26313837 Data d'impressió: 22/12/2025 11:04:41 Pàgina 3 de 12 
 
@@ -140,9 +137,7 @@ Es preveu conductes soterrats sota vorera per la telefonia.
 
 ÒRGAN 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000022-2025 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -173,9 +168,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 5 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000022-2025 
 
 Codi Segur de Verificació: 8fac015b-08b1-473f-bf55-0b85aa2c03a3 Origen: Administració Identificador documento: ES_L01081000_2025_26313837 Data d'impressió: 22/12/2025 11:04:41 Pàgina 5 de 12 
 
@@ -204,9 +197,7 @@ Vist el que disposa l’informe emès per l’enginyer tècnic municipal de data
 
 <!-- pàgina 6 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000022-2025 
 
 Codi Segur de Verificació: 8fac015b-08b1-473f-bf55-0b85aa2c03a3 Origen: Administració Identificador documento: ES_L01081000_2025_26313837 Data d'impressió: 22/12/2025 11:04:41 Pàgina 6 de 12 
 
@@ -247,9 +238,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 7 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000022-2025 
 
 Codi Segur de Verificació: 8fac015b-08b1-473f-bf55-0b85aa2c03a3 Origen: Administració Identificador documento: ES_L01081000_2025_26313837 Data d'impressió: 22/12/2025 11:04:41 Pàgina 7 de 12 
 
@@ -282,9 +271,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 8 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000022-2025 
 
 Codi Segur de Verificació: 8fac015b-08b1-473f-bf55-0b85aa2c03a3 Origen: Administració Identificador documento: ES_L01081000_2025_26313837 Data d'impressió: 22/12/2025 11:04:41 Pàgina 8 de 12 
 
@@ -317,9 +304,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 9 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000022-2025 
 
 Codi Segur de Verificació: 8fac015b-08b1-473f-bf55-0b85aa2c03a3 Origen: Administració Identificador documento: ES_L01081000_2025_26313837 Data d'impressió: 22/12/2025 11:04:41 Pàgina 9 de 12 
 
@@ -356,9 +341,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 10 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000022-2025 
 
 ÒRGAN 
 
@@ -433,9 +416,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 ÒRGAN 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000022-2025 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -455,9 +436,7 @@ REG. NUM FAC Import factura O P E Descripció aplicació Tercer<br>2025/1633 202
 
 <!-- pàgina 12 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000022-2025 
 
 Codi Segur de Verificació: 8fac015b-08b1-473f-bf55-0b85aa2c03a3 Origen: Administració Identificador documento: ES_L01081000_2025_26313837 Data d'impressió: 22/12/2025 11:04:41 Pàgina 12 de 12 
 

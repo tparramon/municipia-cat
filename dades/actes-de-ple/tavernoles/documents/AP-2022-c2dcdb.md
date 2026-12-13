@@ -74,11 +74,8 @@ La Regidora Francisca Clarà Rabal manifesta que en relació a l’acta del dia 
 
 <!-- pàgina 2 -->
 
-Òrgan SECRETARIA INTERVENCIO 
 
-REFERÈNCIA 1032-000005-2022 
 
-DOCUMENT ACTA_PLE 
 
 Codi Segur de Verificació: f2d8f491-9b8a-48cc-97bd-c05a835ca1b4 Origen: Administració Identificador document original: ES_L01082750_2022_12905376 Data Impressió: 28/07/2022 11:17:51 Pàgina 2 de 6 
 
@@ -117,9 +114,7 @@ En el seu defecte, i transcorregut aquest termini, ambdós documents es consider
 
 <!-- pàgina 3 -->
 
-REFERÈNCIA 1032-000005-2022 
 
-DOCUMENT ACTA_PLE 
 
 SECRETARIA INTERVENCIO 
 
@@ -162,11 +157,8 @@ El Ple aprova per unanimitat dels sis regidors presents, del set que composen el
 
 <!-- pàgina 4 -->
 
-Òrgan SECRETARIA INTERVENCIO 
 
-REFERÈNCIA 1032-000005-2022 
 
-DOCUMENT ACTA_PLE 
 
 Codi Segur de Verificació: f2d8f491-9b8a-48cc-97bd-c05a835ca1b4 Origen: Administració Identificador document original: ES_L01082750_2022_12905376 Data Impressió: 28/07/2022 11:17:51 Pàgina 4 de 6 
 
@@ -201,11 +193,8 @@ De conformitat amb el que disposa l’article 75 de la Llei 7/1985, de 2 d’abr
 
 <!-- pàgina 5 -->
 
-Òrgan SECRETARIA INTERVENCIO 
 
-REFERÈNCIA 1032-000005-2022 
 
-DOCUMENT ACTA_PLE 
 
 Codi Segur de Verificació: f2d8f491-9b8a-48cc-97bd-c05a835ca1b4 Origen: Administració Identificador document original: ES_L01082750_2022_12905376 Data Impressió: 28/07/2022 11:17:51 Pàgina 5 de 6 
 
@@ -232,11 +221,8 @@ A Catalunya, els jutges de pau són un instrument de la justícia que amb un mar
 
 <!-- pàgina 6 -->
 
-Òrgan SECRETARIA INTERVENCIO 
 
-REFERÈNCIA 1032-000005-2022 
 
-DOCUMENT ACTA_PLE 
 
 Codi Segur de Verificació: f2d8f491-9b8a-48cc-97bd-c05a835ca1b4 Origen: Administració Identificador document original: ES_L01082750_2022_12905376 Data Impressió: 28/07/2022 11:17:51 Pàgina 6 de 6 
 

@@ -73,7 +73,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 - 1 còpia Estudi d'Impacte i Integració Paisatgística.
 - Còpia de la documentació lliurada en format PDF.
@@ -143,7 +142,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 3.- Si els actes a què fa referència l'apartat i ja s'han executat o se n'ha ratificat l'ordre de
 suspensió, l'òrgan competent ha de requerir la persona interessada perquè, en el termini de
@@ -215,7 +213,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 En tot cas, s'ha d'advertir de les mesures de restauració de la realitat física alterada i l'ordre
 jurídic vulnerat que es podrien adoptar en el cas que l'acte no sigui legalitzable o no es

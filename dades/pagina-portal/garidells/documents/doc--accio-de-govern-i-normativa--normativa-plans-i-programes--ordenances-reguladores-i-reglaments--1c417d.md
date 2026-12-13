@@ -85,7 +85,6 @@ Per aquest motiu, les instal·lacions del local sociocultural, únicament es pod
 
 El primer dia laborable possible després de la utilització del local per la persona interessada, en horari laboral de la brigada municipal hauran de quedar novament la persona que ha gaudit de l’espai i personal de l’Ajuntament per tal de retornar les claus i comprovar que l’equipament es troba amb les mateixes condicions que es va trobar. 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 3 -->
 
@@ -111,7 +110,6 @@ Una vegada retornades les claus i comprovat conforme tot està igual, l’Ajunta
 
 8. Tots els drets de naturalesa econòmica que es generen a favor de l’Ajuntament com a conseqüència de l’ús de les instal·lacions del local sociocultural tindran la naturalesa jurídica d’ingressos de dret públic. 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 4 -->
 
@@ -137,7 +135,6 @@ L’Ajuntament podrà exigir als sol·licitants la documentació i la informaci�
 
 - Quan hi hagi dues o més peticions per a un mateix dia, tindrà preferència el sol·licitant que hagi presentat la instància en primer lloc. En casos excepcionals, l’Ajuntament podrà canviar aquest criteri de forma raonada o per causes de força major. 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 5 -->
 
@@ -159,7 +156,6 @@ SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/20
 
 ## **7. Preus de lloguer, costos d’ús, preus i venda d’entrades al local sociocultural.** 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 6 -->
 
@@ -189,7 +185,6 @@ _Ús exclusivament de l’espai cedit_
 
 Només estarà a disposició dels sol·licitants la sala principal del local sociocultural i els lavabos, ambdós expressament cedits i en l’horari fixat. En cap cas es podrà utilitzar 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 7 -->
 
@@ -225,7 +220,6 @@ No es podran afegir nous elements d’ornamentació sense autorització prèvia.
 
 ## _Equip de música_ 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 8 -->
 
@@ -259,7 +253,6 @@ Només es podran distribuir o vendre menjar i/o begudes en els actes per als qua
 
 No és permès de circular amb begudes i/o menjar fora dels espais cedits en què expressament s’hagi permès la distribució, la venda i/o el consum de menjar i/o begudes. 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 9 -->
 
@@ -281,7 +274,6 @@ SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/20
 
 Tots els materials i instal·lacions que no siguin retirats abans de l’entrega de les claus segons els terminis explicats anteriorment es consideraran abandonats, es retiraran i, si cal, es tractaran com a residus. Els sol·licitants seran responsables de qualsevol dany que pateixin aquests materials i/o instal·lacions abandonats, de qualsevol perjudici que pugui ocasionar el fet que no hagin estat retirats de el Local sociocultural en els terminis establerts i es faran càrrec de la despesa que pugui comportar la seva retirada i, arribat el cas, el seu tractament com a residu. 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 10 -->
 
@@ -307,7 +299,6 @@ Els sol·licitants seran els únics responsables que tots els treballs que es po
 
 La persona designada pels sol·licitants com a responsable de l’activitat tindrà la representació en les funcions de coordinar i organitzar l’activitat, i actuarà com a interlocutor amb l’Ajuntament durant la preparació, el muntatge, el desmuntatge i la celebració de l’activitat. 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 11 -->
 
@@ -337,7 +328,6 @@ La persona, entitat o empresa organitzadora de l’activitat a realitzar al loca
 
 L’Ajuntament, en el termini màxim de 30 dies a comptar des del retorn de l’equipament, material i claus, haurà de retornar la fiança. En el supòsit de que hi hagi hagut alguna 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 12 -->
 
@@ -376,7 +366,6 @@ El present Reglament, aprovat inicialment pel Ple de la Corporació en la sessi�
 |CAPÍTOL III. TRANSMISSIÓ DELS DRETS FUNERARIS ...................................................|... 18|
 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 13 -->
 
@@ -413,7 +402,6 @@ L’Ajuntament disposa dins del seu terme municipal d’un cementiri amb els req
 
 Aquests canvis normatius obliguen a adequar el Reglament municipal i ens donen l’oportunitat d’avançar en la satisfacció dels drets dels ciutadans, tant pel que fa al 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 14 -->
 
@@ -441,7 +429,6 @@ L’Ajuntament conserva les funcions no delegables que impliquen l’exercici de
 
 1. El cementiri municipal és un bé de domini públic afecte al servei públic, per la qual cosa la gestió es basa en els principis d’inalienabilitat, inembargabilitat i imprescriptibilitat, d’acord amb el que estableix la normativa local corresponent. 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 15 -->
 
@@ -479,7 +466,6 @@ L’Ajuntament ha de garantir la prestació adequada del servei, mitjançant una
 
 2. Els vehicles de qualsevol tipus no poden circular per dins dels recintes dels cementiris sense prèvia autorització, a excepció dels propis del servei o de vehicles auxiliars per a persones amb mobilitat reduïda. 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 16 -->
 
@@ -513,7 +499,6 @@ El dret funerari implica l’atribució a la persona titular de l'ús temporal e
 
 - Segons les preferències dels interessats. 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 17 -->
 
@@ -543,7 +528,6 @@ Pot atorgar-se una concessió de caràcter provisional:
 
 2. L’Ajuntament ha d’inscriure al llibre de registre de sepultures les concessions atorgades amb les dades necessàries per identificar els titulars i la durada de la concessió. 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 18 -->
 
@@ -573,7 +557,6 @@ El dret funerari està exclòs de tota transacció mercantil i disponibilitat a 
 
 No obstant això, tots els traspassos que autoritzi l’Ajuntament s’entenen sense perjudici a tercers sobrevinguts que resultin tenir-hi millor dret. 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 19 -->
 
@@ -605,7 +588,6 @@ SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/20
 
 Quan l’Ajuntament hagi revertit al seu favor un dret funerari, i amb posterioritat n’aparegui la darrera persona titular o compresa dins les condicions que esmenta l’article 14, es pot retornar el dret funerari, previ pagament de les taxes que preveuen les ordenances fiscals, corresponents als anys durant els quals l’hagi deixat de pagar. 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 20 -->
 
@@ -645,7 +627,6 @@ Les inhumacions realitzades fora del cementiri, en llocs prèviament autoritzats
 
 2. Per expedir les autoritzacions d’exhumació que preveu aquest Reglament, s’ha de requerir la presentació de la documentació següent: 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 21 -->
 
@@ -679,7 +660,6 @@ Per a la pràctica d’aquestes exhumacions es requereix la presència del titul
 
 3. L’Ajuntament pot disposar sempre de sepultures considerades de beneficència per a noves inhumacions, encara que això impliqui el buidatge de les restes cadavèriques que hi hagi per dipositar-les a la fossa comuna. S’han de respectar, però, els terminis reglamentaris que esmenta l’article 19.2 d’aquest Reglament. 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 22 -->
 
@@ -713,7 +693,6 @@ L’Ajuntament no és responsable dels robatoris i els desperfectes que es pugui
 
 Les mateixes normes s’aplicaran en aquells casos en que no se sàpiga la data d’expedició del títol, un cop aquesta hagi estat determinada seguint el que preveu la disposició addicional següent. 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 23 -->
 
@@ -747,7 +726,6 @@ Epígraf segon. Documents expedients o estesos per les oficines municipals
 
 1. Expedició de documents a instància de part. 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 24 -->
 
@@ -785,7 +763,6 @@ La utilització del local sociocultural i/o la utilització de taules i cadires.
 
 ## **ARTICLE 4. Subjectes passius** 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 25 -->
 
@@ -816,7 +793,6 @@ Les tarifes, queden establertes de la manera següent:
 |(lloguer per a l’ús de taules i/o cadires per<br>a algú que no ha llogat el local i les vol per<br>a utilitzar-lesprivadament)|taula<br>i fiança de 50€|
 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 26 -->
 
@@ -850,7 +826,6 @@ Les quantitats exigibles d’acord amb les tarifes es liquidaran per cada aprofi
 
 Les persones o entitats interessades en la concessió d’aprofitaments regulats en aquesta Ordenança han de sol·licitar la llicència i realitzar el dipòsit previ corresponent. 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 27 -->
 
@@ -882,7 +857,6 @@ Les sancions s’imposaran d’acord amb els preceptes i normes de la Llei Gener
 
 ## **DISPOSICIÓ ADDICIONAL** 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 28 -->
 
@@ -906,7 +880,6 @@ En concret, s’aplicaran les següents bonificacions:
 
 **c)** Per defecte, qualsevol llicència sol·licitada en sòl urbà residencial consolidat o no consolidat (ja sigui classificat com a N, N1, N2, N3, CJ, CA, etc) amb la finalitat de fer 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 
 <!-- pàgina 29 -->
 
@@ -924,5 +897,4 @@ Els Garidells a la data de la signatura electrònica.
 
 L’Alcalde. Marc Bigordà Prió. 
 
-SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 17/01/2025 a les 10:25:02
 

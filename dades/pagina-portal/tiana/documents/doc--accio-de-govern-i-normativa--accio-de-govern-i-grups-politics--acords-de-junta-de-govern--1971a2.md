@@ -68,7 +68,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48012 del pressupost vigent, “Ajuts emergència social a l’habitatge”, una despesa de 316,30 euros a la Sra. S. G. F. amb DNI XXX0968XX en concepte d’ajut deute subministraments. (AD-2026-3419). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 934/2026. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
@@ -82,7 +81,6 @@ reglament regulador dels ajuts socials.
 
 Segon. Notificar el present acord a la persona interessada. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 1785/2026. APROVACIÓ DEL CONVENI DE COL·LABORACIÓ ENTRE L’AJUNTAMENT I L'ASSOCIACIÓ DE GENT GRAN JUBILATS I PENSIONISTES DE TIANA** 
 
@@ -96,7 +94,6 @@ Quart. Notificar la present resolució a l’interessat als efectes oportuns.
 
 Cinquè. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 1560/2026. APROVACIÓ DEL CONVENI DE COL·LABORACIÓ AMB LA COLLA DE DIABLES TREMPERA NOSTRAMO 2026** 
 
@@ -112,7 +109,6 @@ Colla de Diables Trempera Nostramo a càrrec de l’aplicació pressupostària 3
 
 Tercer. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 284/2024. PRÒRROGA DEL CONVENI DE COL·LABORACIÓ AMB LA PENYA BARCELONISTA** 
 
@@ -124,7 +120,6 @@ Quart. Notificar la present resolució a la interessada als efectes oportuns.
 
 Cinquè. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **7.- EXPEDIENT 1335/2026. RECONEIXEMENT DE LA RESPONSABILITAT CONTRACTUAL DEL SERVEI DE MANTENIMENT I GESTIÓ DE DADES DEL SISTEMA INTEGRAL DE CONTROL HORARI “PORTAL HORARI”** 
 
@@ -172,7 +167,6 @@ Segon. Reconèixer el dret de l’empresa a percebre l’import total de 3.720 e
 
 Tercer. Aprovar i disposar la despesa amb càrrec a l’aplicació pressupostària 920022706 Honoraris jurídics/tècnics i altres professionals de l’exercici vigent. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **8.EXPEDIENT 1587/2026. CESSIÓ DE LES REPRODUCCIONS FOTOGRÀFIQUES REALITZADES A PARTIR DE L’OBRA DE MANEL ARMENGOL** 
 
@@ -188,13 +182,11 @@ Tercer. Designar responsable del contracte a Agnès Colomer, Tècnica d’Esport
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: 220260002276. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 1930/2026. DESPESA. RELACIÓ DE FACTURES** 
 
 - Aprovar la relació comptable de factures F-2026-41 comprensiva de 10 fulls per un import de  91.793,87 euros en els termes que consten a l’informe d’intervenció (Exp. 1930/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 6
 
@@ -230,7 +222,6 @@ Segon. L’autorització resta condicionada al compliment dels aspectes següent
 
 Tercer. Donar trasllat de la resolució a l’entitat AEG Roger de Flor i a la policia local. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 818/2026. CONCESSIÓ LLICÈNCIA PER OCUPACIÓ DE L’ESPAI PÚBLIC PER A LA INSTAL·LACIÓ D’UNA CASETA DE PIROTÈCNIA PER A LES REVETLLES DE SANT JOAN I SANT PERE** 
 
@@ -240,7 +231,6 @@ Segon. Designar l’enginyer municipal, responsable del contracte.
 
 Tercer. Donar trasllat de l’acord a l’adjudicatari. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **TEMES SOBREVINGUTS** 
 
@@ -272,7 +262,6 @@ Primer. Aprovar la convocatòria del procés de preinscripció i matrícula de l
 
 Segon. Sotmetre el present acord a informació pública. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 I no havent més assumptes a tractar, s’aixeca la sessió a les nou-i-vint minuts, i s’estén la present acta que jo, el secretari, certifico. 
 

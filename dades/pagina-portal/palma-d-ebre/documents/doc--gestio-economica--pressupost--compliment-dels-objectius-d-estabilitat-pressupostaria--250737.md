@@ -66,9 +66,6 @@ Tel.: 977 819 064 - Fax: 977 819 253
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE
-LA PALMA D'EBRE
-CIF: P-4310100-E
 
 e Reglament núm.549/2013, del Parlament Europeu i del Consell, de 21 de maig (DOCE.26-
 06-2013), que aprova el SEC 2010.
@@ -109,14 +106,10 @@ capital 0,00
 Correu: aj.palmamdaltanet.org
 
 C/ Major, 11 — 43370 La Palma d'Ebre
-Tel.: 977 819 064 - Fax: 977 819 253
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE
 
-LA PALMA D'EBRE
-CIF: P-4310100-E
 
 I TOTAL lo 7.853,51) Grau d'execució -4.606,54
 
@@ -165,13 +158,9 @@ disminucions de recaptació avalades per canvis normatius) i les obligacions rec
 finançades amb el superàvit de l'exercici 2014.
 
 Correu: aj.palma(daltanet.org C/ Major, 11 — 43370 La Palma d'Ebre
-Tel.: 977 819 064 - Fax: 977 819 253
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE
-LA PALMA D'EBRE
-CIF: P-4310100-E
 En el segúent quadre es pot observar el detall dels càlculs a fi de comprovar si es compleix amb
 
 l'objectiu de la regla de la despesa.
@@ -218,13 +207,9 @@ Total despesa computable REGLA DE LA DESPESA 385.972,47
 Marge de compliment 9.230,30
 Correu: aj.palmaGdaltanet.org C/ Major, 11 — 43370 La Palma d'Ebre
 
-Tel.: 977 819 064 - Fax: 977 819 253
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE
-LA PALMA D'EBRE
-CIF: P-4310100-E
 
 L'import corresponent a la despesa finançada amb fons finalistes provinents d'administracions
 públiques no s'hi ha computat la subvenció dels interessos dels préstecs, atès que aquest import ja
@@ -268,5 +253,4 @@ l De, N,
 El Secretari interventor
 
 Correu: aj.palma(altanet.org C/ Major, 11 — 43370 La Palma d'Ebre
-Tel.: 977 819 064 - Fax: 977 819 253
 

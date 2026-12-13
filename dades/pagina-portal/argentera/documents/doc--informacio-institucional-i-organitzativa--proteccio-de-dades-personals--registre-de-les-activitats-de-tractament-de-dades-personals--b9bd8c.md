@@ -76,7 +76,6 @@ Registre d’Activitats de Tractament
 |31.|Gestió residus .......................................................................................... 78|
 
 
-Versió 3 
 
 2
 
@@ -102,7 +101,6 @@ Ajuntament de L’Argentera Registre d’Activitats de Tractament Data: Versió:
 |46. Tauletes amb signatura biomètrica ........................................................ 115|
 
 
-Versió 3 
 
 3
 
@@ -118,7 +116,6 @@ Ajuntament de L’Argentera Registre d’Activitats de Tractament
 
 **Delegat de protecció de dades** Protecció de Dades i Transparència Àrea de Concertació i Assistència Municipal Diputació de Tarragona C/ Pere Martell, núm. 2 43001 Tarragona A/e:    sam.proteciodades@dipta.cat Telèfon: 977-29-66-99 
 
-Versió 3 
 
 4
 
@@ -178,13 +175,11 @@ Dades tractades:
 
 - Nom i cognoms 
 
-Versió 3 
 
 5
 
 <!-- pàgina 6 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -226,13 +221,11 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les  dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 6
 
 <!-- pàgina 7 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -286,13 +279,11 @@ Dades tractades:
 
 - Nom i cognoms 
 
-Versió 3 
 
 7
 
 <!-- pàgina 8 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -328,7 +319,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les  dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 8
 
@@ -382,13 +372,11 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 #### **Col·lectius vulnerables:** NO 
 
-Versió 3 
 
 9
 
 <!-- pàgina 10 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -427,7 +415,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les  dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 10
 
@@ -481,13 +468,11 @@ Categoria:
 
 Col·lectius vulnerables: NO 
 
-Versió 3 
 
 11
 
 <!-- pàgina 12 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -556,13 +541,11 @@ Administracions públiques  quan es pugui realitzar la  comunicació de dades co
 |--|No hi ha transferències<br>internacionals de dades||
 
 
-Versió 3 
 
 12
 
 <!-- pàgina 13 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -578,13 +561,11 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les  dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 13
 
 <!-- pàgina 14 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -632,13 +613,11 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 Col·lectius vulnerables: NO 
 
-Versió 3 
 
 14
 
 <!-- pàgina 15 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -683,7 +662,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 15
 
@@ -747,13 +725,11 @@ Categoria:
 
 #### **Categories de dades personals** 
 
-Versió 3 
 
 16
 
 <!-- pàgina 17 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -794,13 +770,11 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 ● **CODI TAAD 349.** Expedients de denominació dels carrers i espais públics. **Resolució:** Conservació permanent 
 
-Versió 3 
 
 17
 
 <!-- pàgina 18 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -810,7 +784,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 18
 
@@ -872,13 +845,11 @@ Categoria:
 
 *Càrrecs públics, personal al servei de les administracions públiques, personal al servei de l’Ajuntament, directius i responsables d’empreses i entitats i 
 
-Versió 3 
 
 19
 
 <!-- pàgina 20 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -927,7 +898,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-Pblic/Taules-d-Acc-s-i-Avaluaci-Documental/mmkw-7j6u</u> 
 
-Versió 3 
 
 20
 
@@ -943,13 +913,11 @@ Ajuntament de L’Argentera Registre d’Activitats de Tractament
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 21
 
 <!-- pàgina 22 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -1001,13 +969,11 @@ Categoria:
 
 **Col·lectius vulnerables:** NO 
 
-Versió 3 
 
 22
 
 <!-- pàgina 23 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -1063,7 +1029,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 - **Codi TAAD 048** Adquisició de béns immobles a títol lucratiu: **Resolució:** conservació permanent 
 
-Versió 3 
 
 23
 
@@ -1111,13 +1076,11 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 24
 
 <!-- pàgina 25 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -1167,13 +1130,11 @@ Categoria:
 
 #### **Col·lectius vulnerables:** NO 
 
-Versió 3 
 
 25
 
 <!-- pàgina 26 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -1205,13 +1166,11 @@ j) Les dades personal del representant a efectes padronals
 
 #### **Categories especials de dades:** NO 
 
-Versió 3 
 
 26
 
 <!-- pàgina 27 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -1238,7 +1197,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 ● **Codi TAAD 861** Treballs preliminars per a la formació dels censos generals i dels padrons municipals d’habitants. **Avaluació:** destrucció total en el termini de  tres mesos des de la data de publicació de les dades oficials per part de l’Institut Nacional d’Estadística (INE). 
 
-Versió 3 
 
 27
 
@@ -1252,13 +1210,11 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de  forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 28
 
 <!-- pàgina 29 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -1314,13 +1270,11 @@ Dades tractades:
 
 - NIF / DNI / Passaport / NIE 
 
-Versió 3 
 
 29
 
 <!-- pàgina 30 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -1366,13 +1320,11 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 30
 
 <!-- pàgina 31 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -1424,7 +1376,6 @@ Categoria:
 
 Dades tractades: 
 
-Versió 3 
 
 31
 
@@ -1480,13 +1431,11 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Termini: quinze anys per a tota la documentació aportada pel licitador que resulti adjudicatari; i també per a la documentació aportada per la resta de licitadors, llevat de l’acreditativa de llur aptitud per contractar i de la resta de requisits previs, que se'ls ha de retornar un cop adjudicat el contracte i que pot ser destruïda quan hagi transcorregut un any des de l’adjudicació i no hagi estat recollida. 
 
-Versió 3 
 
 32
 
 <!-- pàgina 33 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -1504,13 +1453,11 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 33
 
 <!-- pàgina 34 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -1554,13 +1501,11 @@ Col·lectius vulnerables: NO
 
 Dades tractades: 
 
-Versió 3 
 
 34
 
 <!-- pàgina 35 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -1604,7 +1549,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les  dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 35
 
@@ -1656,13 +1600,11 @@ Col·lectius vulnerables: NO
 
 Dades tractades: 
 
-Versió 3 
 
 36
 
 <!-- pàgina 37 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -1703,7 +1645,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 37
 
@@ -1759,13 +1700,11 @@ Col·lectius vulnerables: NO
 
 #### **Categories de dades personals** 
 
-Versió 3 
 
 38
 
 <!-- pàgina 39 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -1796,7 +1735,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 39
 
@@ -1854,13 +1792,11 @@ Categoria:
 
 **Col·lectius vulnerables:** NO 
 
-Versió 3 
 
 40
 
 <!-- pàgina 41 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -1907,13 +1843,11 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les  dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 41
 
 <!-- pàgina 42 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -1969,13 +1903,11 @@ Categoria:
 
 - Representants legals 
 
-Versió 3 
 
 42
 
 <!-- pàgina 43 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -2028,13 +1960,11 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-Pblic/Taules-d-Acc-s-i-Avaluaci-Documental/mmkw-7j6u</u> 
 
-Versió 3 
 
 43
 
 <!-- pàgina 44 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -2042,13 +1972,11 @@ Ajuntament de L’Argentera Registre d’Activitats de Tractament
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 44
 
 <!-- pàgina 45 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -2096,7 +2024,6 @@ Categoria:
 
 - Altres categories: 
 
-Versió 3 
 
 45
 
@@ -2153,7 +2080,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 - **Codi TAAD 351** Expedients de sol·licituds d’indemnitzacions per responsabilitat patrimonial i civil. **Avaluació** Disposició: destrucció total dels expedients llevat dels que tenen una rellevància social que són de conservació permanent. Termini: sis anys a partir de la remissió del Compte General a la Sindicatura de Comptes. . 
 
-Versió 3 
 
 46
 
@@ -2187,13 +2113,11 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 47
 
 <!-- pàgina 48 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -2243,13 +2167,11 @@ Dades tractades:
 
 - - Telèfon 
 
-Versió 3 
 
 48
 
 <!-- pàgina 49 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -2298,13 +2220,11 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les  dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 49
 
 <!-- pàgina 50 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -2356,13 +2276,11 @@ Categoria:
 
 **Col·lectius vulnerables:** NO 
 
-Versió 3 
 
 50
 
 <!-- pàgina 51 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -2415,13 +2333,11 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 ● **Codi TAAD 016** Expedients de convocatòries de selecció de personal: **Avaluació:** Disposició: Per a l’Administració local, conservació permanent de l’acta definitiva del tribunal qualificador i destrucció total de la resta de documentació un cop sigui ferma la resolució de la convocatòria i el nomenament del personal sempre que consti en els corresponents llibres de decrets o de la Junta de Govern Local. 
 
-Versió 3 
 
 51
 
 <!-- pàgina 52 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -2439,7 +2355,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les  dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 52
 
@@ -2491,13 +2406,11 @@ Observació sistemàtica d'una zona d'accés públic: NO
 
 Gran escala categories especials de dades/condemnes i infraccions penals a gran escala: NO 
 
-Versió 3 
 
 53
 
 <!-- pàgina 54 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -2567,7 +2480,6 @@ Ajuntament de L’Argentera Registre d’Activitats de Tractament
 
 **Categories especials de dades:** Salut i Dades biomètriques. 
 
-Versió 3 
 
 54
 
@@ -2602,7 +2514,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les  dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 55
 
@@ -2666,7 +2577,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - Nom i cognoms 
 
-Versió 3 
 
 56
 
@@ -2712,13 +2622,11 @@ Pel que fa als terminis de conservació s’aplicaran els que es corresponen a l
 
 ● **Codi TAAD 745** Expedients d’atorgament de subvencions. **Avaluació:** Disposició: conservació permanent de les subvencions nominatives. En el cas de les subvencions de lliure concurrència adjudicades, conservació permanent del projecte, la memòria i les actes d’avaluació, sempre que n’hi hagi i destrucció de la resta de documentació en el termini de  sis anys des de la remissió del Compte General a la Sindicatura de Comptes. 
 
-Versió 3 
 
 57
 
 <!-- pàgina 58 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -2728,13 +2636,11 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 58
 
 <!-- pàgina 59 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -2782,7 +2688,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 **Col·lectius vulnerables:** NO 
 
-Versió 3 
 
 59
 
@@ -2841,7 +2746,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 60
 
@@ -2897,13 +2801,11 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 #### **Categories de dades personals** 
 
-Versió 3 
 
 61
 
 <!-- pàgina 62 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -2953,13 +2855,11 @@ Enllaç a la informació: https://analisi.transparenciacatalunya.cat/Sector-P- <
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 62
 
 <!-- pàgina 63 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -3013,13 +2913,11 @@ Col·lectius vulnerables: NO
 
 - NIF / DNI / Passaport / NIE - Adreça postal o electrònica 
 
-Versió 3 
 
 63
 
 <!-- pàgina 64 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -3057,7 +2955,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de  forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 64
 
@@ -3121,13 +3018,11 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 Dades tractades: 
 
-Versió 3 
 
 65
 
 <!-- pàgina 66 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -3173,13 +3068,11 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de  forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 66
 
 <!-- pàgina 67 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -3235,13 +3128,11 @@ Col·lectius vulnerables: NO
 
 - Nom i cognoms 
 
-Versió 3 
 
 67
 
 <!-- pàgina 68 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -3283,13 +3174,11 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Enllaç a la informació: https://analisi.transparenciacatalunya.cat/Sector-P- <u>blic/Taules-d-Acc-s-i-Avaluaci-Documental/mmkw-7j6u</u> 
 
-Versió 3 
 
 68
 
 <!-- pàgina 69 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -3297,7 +3186,6 @@ Ajuntament de L’Argentera Registre d’Activitats de Tractament
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de  forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 69
 
@@ -3355,13 +3243,11 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 **Dades tractades:** 
 
-Versió 3 
 
 70
 
 <!-- pàgina 71 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -3406,13 +3292,11 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de  forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 71
 
 <!-- pàgina 72 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -3460,13 +3344,11 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - NIF / DNI / Passaport / NIE - Adreça postal o electrònica 
 
-Versió 3 
 
 72
 
 <!-- pàgina 73 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -3505,13 +3387,11 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de  forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 73
 
 <!-- pàgina 74 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -3567,13 +3447,11 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO a g
 
 Col·lectius vulnerables: NO 
 
-Versió 3 
 
 74
 
 <!-- pàgina 75 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -3624,7 +3502,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de  forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 75
 
@@ -3684,13 +3561,11 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 #### **Categories de dades personals** 
 
-Versió 3 
 
 76
 
 <!-- pàgina 77 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -3737,13 +3612,11 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les  dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 77
 
 <!-- pàgina 78 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -3795,13 +3668,11 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 **Col·lectius vulnerables:** NO 
 
-Versió 3 
 
 78
 
 <!-- pàgina 79 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -3852,7 +3723,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Enllaç a la informació: https://analisi.transparenciacatalunya.cat/Sector-P- <u>blic/Taules-d-Acc-s-i-Avaluaci-Documental/mmkw-7j6u</u> 
 
-Versió 3 
 
 79
 
@@ -3868,7 +3738,6 @@ Ajuntament de L’Argentera Registre d’Activitats de Tractament
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les  dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 80
 
@@ -3928,13 +3797,11 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 #### **Categories de dades personals Dades tractades:** 
 
-Versió 3 
 
 81
 
 <!-- pàgina 82 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -3981,7 +3848,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-Pblic/Taules-d-Acc-s-i-Avaluaci-Documental/mmkw-7j6u</u> 
 
-Versió 3 
 
 82
 
@@ -3997,13 +3863,11 @@ Ajuntament de L’Argentera Registre d’Activitats de Tractament
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 83
 
 <!-- pàgina 84 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -4055,13 +3919,11 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 #### **Categories de dades personals** 
 
-Versió 3 
 
 84
 
 <!-- pàgina 85 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -4109,7 +3971,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 85
 
@@ -4173,13 +4034,11 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - NIF / DNI / Passaport / NIE 
 
-Versió 3 
 
 86
 
 <!-- pàgina 87 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -4222,7 +4081,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-Pblic/Taules-d-Acc-s-i-Avaluaci-Documental/mmkw-7j6u</u> 
 
-Versió 3 
 
 87
 
@@ -4238,7 +4096,6 @@ Ajuntament de L’Argentera Registre d’Activitats de Tractament
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 88
 
@@ -4308,13 +4165,11 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - Signatura manuscrita 
 
-Versió 3 
 
 89
 
 <!-- pàgina 90 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -4355,7 +4210,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 ● **Res. 922.** Comunicació prèvia d’obres a particulars. **Avaluació.** Destrucció total: 6 anys 
 
-Versió 3 
 
 90
 
@@ -4369,7 +4223,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 91
 
@@ -4439,13 +4292,11 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - Signatura electrònica 
 
-Versió 3 
 
 92
 
 <!-- pàgina 93 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -4500,7 +4351,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-Pblic/Taules-d-Acc-s-i-Avaluaci-Documental/mmkw-7j6u</u> 
 
-Versió 3 
 
 93
 
@@ -4516,7 +4366,6 @@ Ajuntament de L’Argentera Registre d’Activitats de Tractament
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 94
 
@@ -4576,13 +4425,11 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - Propietaris o arrendataris 
 
-Versió 3 
 
 95
 
 <!-- pàgina 96 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -4642,7 +4489,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 ● **Codi TAAD 100** Expedient d'infraccions d'activitats molestes i indústries clandestines. **Resolució:** conservació permanent. 
 
-Versió 3 
 
 96
 
@@ -4666,7 +4512,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de  forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 97
 
@@ -4728,13 +4573,11 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 #### **Categories de dades personals Dades tractades:** 
 
-Versió 3 
 
 98
 
 <!-- pàgina 99 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -4782,7 +4625,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de  forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 99
 
@@ -4846,13 +4688,11 @@ Interessats
 
 **Col·lectius vulnerables** : SI *Menors, persones amb discapacitats psíquica, persones amb risc d’exclusió social,... 
 
-Versió 3 
 
 100
 
 <!-- pàgina 101 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -4901,13 +4741,11 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de  forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 101
 
 <!-- pàgina 102 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -4961,13 +4799,11 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 #### **Dades tractades:** 
 
-Versió 3 
 
 102
 
 <!-- pàgina 103 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -5016,13 +4852,11 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 ● **Codi TAAD 434** Llibre de registre general de sepultures i parcel·les. **Resolució:** conservació permanent. 
 
-Versió 3 
 
 103
 
 <!-- pàgina 104 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -5040,7 +4874,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de  forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 104
 
@@ -5098,7 +4931,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 **Col·lectius vulnerables** : NO 
 
-Versió 3 
 
 105
 
@@ -5155,7 +4987,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de  forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 106
 
@@ -5213,13 +5044,11 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - Membres de la corporació, veïns, altres persones amb rellevància municipal 
 
-Versió 3 
 
 107
 
 <!-- pàgina 108 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -5257,7 +5086,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de  forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 108
 
@@ -5317,13 +5145,11 @@ No es comunicaran les dades, tret que hi hagi una obligació legal.
 
 No es preveuen 
 
-Versió 3 
 
 109
 
 <!-- pàgina 110 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -5341,7 +5167,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de  forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 110
 
@@ -5385,13 +5210,11 @@ Dades de caràcter identificatiu: nom i cognoms, sexe, telèfon, DNI, adreça el
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Versió 3 
 
 111
 
 <!-- pàgina 112 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -5415,13 +5238,11 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de  forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió 3 
 
 112
 
 <!-- pàgina 113 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera 
 
@@ -5463,13 +5284,11 @@ Després de la petició de supressió, les dades podran quedar bloquejades duran
 
 Quan hagin transcorregut 3 mesos a partir que es rep la denúncia, sense iniciar 
 
-Versió 3 
 
 113
 
 <!-- pàgina 114 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -5485,13 +5304,11 @@ Les activitats de tractament que duu a terme l’Ajuntament es desenvolupen tant
 
 Així mateix, hi ha establert un procés de verificació, avaluació i revisió periòdica de l’eficàcia de les mesures implantades. 
 
-Versió 3 
 
 114
 
 <!-- pàgina 115 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -5531,13 +5348,11 @@ Circumstància aplicable: RGPD 9.2.f): “ _el tractament és necessari per a la
 
 Les dades no es comuniquen a tercers excepte a l'autoritat administrativa o judicial que els sol·liciti i en els casos en què s’hagi de complir amb una obligació legal. 
 
-Versió 3 
 
 115
 
 <!-- pàgina 116 -->
 
-Data: Versió: 03 22/01/2025 
 
 Ajuntament de L’Argentera Registre d’Activitats de Tractament 
 
@@ -5557,7 +5372,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'Avaluació d’Impacte en Protecció de Dades del tractament realitzat per l’Ajuntament. 
 
-Versió 3 
 
 116
 

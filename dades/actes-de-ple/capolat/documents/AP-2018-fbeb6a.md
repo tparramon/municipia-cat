@@ -87,7 +87,6 @@ Página **1** de **52**
 
 **12- Decret d’Alcaldia 78/2017** <u>; Atorgar la targeta d’aparcament a E.A.O, veí de</u> Capolat, segons proposta de Serveis Socials. 
 
-Página **2** de **52**
 
 <!-- pàgina 3 -->
 
@@ -106,7 +105,6 @@ Página **2** de **52**
 **19- Decret d’Alcaldia 85/2017** <u>;   Aprovar el pagament de:</u> 
 
 
-Página **3** de **52**
 
 <!-- pàgina 4 -->
 
@@ -143,7 +141,6 @@ Página **3** de **52**
 
 **28- Decret d’Alcaldia 7/2018** ;   Acceptar la concessió dels recursos econòmics consistents en: 
 
-Página **4** de **52**
 
 <!-- pàgina 5 -->
 
@@ -177,7 +174,6 @@ Página **4** de **52**
 
 Drets reconeguts nets .............................................................. 306.508,45€ Obligacions reconegudes netes ............................................... 311.373,15€ 
 
-Página **5** de **52**
 
 <!-- pàgina 6 -->
 
@@ -215,7 +211,6 @@ Una vegada comprovat els càrrecs presentats, per unanimitat del Ple, s’acorda
 
 **<u>Primer</u>** .- Aprovar la relació de despeses que compren la relació de factures de la **102/17 a 164/2017** juntament amb altres despeses per import de VINT-I- _UN MIL CINC CENTS SEIXANTA-SET EUROS AMB VUITANTA CÈNTIMS._ 
 
-Página **6** de **52**
 
 <!-- pàgina 7 -->
 
@@ -247,7 +242,6 @@ L’alcaldessa dóna lectura de la proposta que es sotmetrà aprovació:
 
 Vist el prepadró de de l'Impost sobre vehicles de tracció mecànica d'aquest municipi corresponent a l'exercici 2018 per 202 liquidacions per un import total de 3.145,27 euros. 
 
-Página **7** de **52**
 
 <!-- pàgina 8 -->
 
@@ -277,7 +271,6 @@ D’una banda el senyor David Font Simon, President del Consell Comarcal del Ber
 
 Per l’altra el/la Sr./a. Mireia Besora Sans alcalde/essa de l’Ajuntament de Capolat. 
 
-Página **8** de **52**
 
 <!-- pàgina 9 -->
 
@@ -303,7 +296,6 @@ La majoria d’aquests programes i serveis estan inclosos en e CP 2016-2019 i s�
 
 Tots els serveis inclosos en el CP que siguin de gestió municipal han d’estar inscrits en el registre corresponent (RESES) i han de complir amb la normativa sectorial vigent. 
 
-Página **9** de **52**
 
 <!-- pàgina 10 -->
 
@@ -361,7 +353,6 @@ A partir del mes de gener de l’any 2018, amb la voluntat de consolidar i promo
 
 - Fitxa 1: Els professionals dels serveis socials bàsics i el suport administratiu `o` Donar compliment o superar el ràtio de referència de 3 treballadors socials (TS) i 2 educadors socials (ES) per cada 15.000 habitants en el conjunt de l’Àrea Bàsica de Serveis Socials del Berguedà. A l’hora de distribuir l’atenció dels EBAS-Equips Bàsics d’Atenció Social als municipis, es tindran en compte els indicadors de necessitat social de cada zona (número d’expedients vigents, nombre d’infants en risc i sobretot en risc greu, nombre de persones en situació de dependència, PIA’S signats, entre d’altres). 
 
-Página **10** de **52**
 
 <!-- pàgina 11 -->
 
@@ -387,7 +378,6 @@ Fitxa 10: Programa de desenvolupament comunitari
 
 Durant el 2017, l’àmbit territorial del programa comunitari ha augmentat i s’ha passat de la intervenció al municipi de Berga a una intervenció amb perspectiva comarcal. Aquesta millora s’ha pogut implementar gràcies a una ampliació de la dotació pressupostària per part de Contracte Programa. La dedicació de la tècnica comunitària ha estat de 20 hores setmanals durant mig any. 
 
-Página **11** de **52**
 
 <!-- pàgina 12 -->
 
@@ -413,7 +403,6 @@ Fitxa 11.3: Competències delegades als consells comarcals en matèria de polít
 
 Des del Servei Comarcal de Joventut i com a execució de la competència delegada per la Direcció General de Joventut, en verificació del compliment de 
 
-Página **12** de **52**
 
 <!-- pàgina 13 -->
 
@@ -443,7 +432,6 @@ Durant el 2017 hi ha hagut una aportació econòmica dels 4 municipis que dispos
 
 Per al 2018 i 2019 hi haurà el cofinançament per part de 13 municipis de 10 a 50 joves, de 5 municipis de 51 a 150 joves, de 3 municipis de 151 a 250 joves, de 2 municipis de 251 a 350 joves i de 2 municipis de 351 a 750 joves. 5 municipis queden exempts de cofinançament perquè tenen menys de 10 joves. 
 
-Página **13** de **52**
 
 <!-- pàgina 14 -->
 
@@ -471,7 +459,6 @@ Fitxa 17: Serveis Integrals d’Acompanyament i Suport a la Inserció de les per
 
 Incorporació del servei d’orientació i assessorament laboral per a persones amb diversitat funcional. El servei consisteix en la creació d’itineraris d’inserció a l’empresa ordinària personalitzats per a les persones destinatàries, realitzant un estret acompanyament en totes les fases del procés: des de la capacitació en competències transversals fins a la introducció en l’àmbit laboral. Es compta amb un tècnic/a insertor/a laboral a jornada completa per realitzar-ne el seguiment, així com d’un prospector a mitja jornada per buscar, entre les 
 
-Página **14** de **52**
 
 <!-- pàgina 15 -->
 
@@ -501,7 +488,6 @@ Tal i com s’especifica en l’article cinquè del Contracte programa 2016-2019
 
 La justificació de la despesa es portarà a terme mitjançant l’informe de l’interventor/a municipal, d’acord amb el model que faciliti el Consell Comarcal. 
 
-Página **15** de **52**
 
 <!-- pàgina 16 -->
 
@@ -529,7 +515,6 @@ L’import de la subvenció es podrà veure modificat, en el supòsit que no s�
 
 Aquesta addenda és vigent de l’1 de gener de 2017 al 31 de desembre de 2019, tret de possibles modificacions que es desprenguin de les avaluacions anuals o que les parts signatàries acordin. També en funció de les modificacions que pugui determinar el Departament de Treball , Afers Socials i Famílies amb el Consell Comarcal el Berguedà. 
 
-Página **16** de **52**
 
 <!-- pàgina 17 -->
 
@@ -563,7 +548,6 @@ Es considera personal auxiliar d’atenció a la dependència, els perfils profe
 
 Aquesta normativa estableix la obligatorietat, per part del personal auxiliar d’atenció a les persones amb dependència, d’acreditar la seva qualificació 
 
-Página **17** de **52**
 
 <!-- pàgina 18 -->
 
@@ -597,7 +581,6 @@ D’acord amb la Llei 12/2007 de 11 d’octubre de Serveis socials, els serveis 
 
 Tota la població en general empadronada al municipi (comarca del Berguedà) i especialment persones i famílies amb una situació de vulnerabilitat social i/o econòmica. 
 
-Página **18** de **52**
 
 <!-- pàgina 19 -->
 
@@ -622,7 +605,6 @@ Al mateix temps, també es disposa del Servei d’assessorament jurídic i el d�
 Tots aquests serveis complementaris s’ofereixen anualment i de forma continuada, sen Els professionals dels equips bàsics han de participar en les reunions de coordinació i sessions de treball organitzades pel Consell Comarcal, i han de seguir els criteris tècnics que es marquin des del CCB, com a gestor de l’Àrea Bàsica de Serveis Socials. També han d’utilitzar el sistema d’informació social HESTIA.se cost afegit pels ajuntaments. 
 
 
-Página **19** de **52**
 
 <!-- pàgina 20 -->
 
@@ -657,7 +639,6 @@ Servei d’atenció domiciliària adreçat a totes aquelles persones o famílies
 
 **<u>La prestació del servei es realitza a</u>** <u>: domicili de la persona usuària del servei.</u> 
 
-Página **20** de **52**
 
 <!-- pàgina 21 -->
 
@@ -688,7 +669,6 @@ L’Ajuntament ha de fer una aportació econòmica mínima de **5,53€/h** , eq
 
 *En els conceptes de finançament del SAD caldrà especificar el cost de producció i el de previsió del servei seguint les indicacions que marqui el Consell Comarcal del Berguedà en el moment de portar a terme la justificació. 
 
-Página **21** de **52**
 
 <!-- pàgina 22 -->
 
@@ -730,7 +710,6 @@ Treballadora social i Treballadora Familiar referents al municipi i referent com
 
 ## **DEPARTAMENT DE: SERVEIS SOCIALS** 
 
-Página **22** de **52**
 
 <!-- pàgina 23 -->
 
@@ -772,7 +751,6 @@ Serveis socials municipals i tècnics de Tunstall Televida.
 
 Servei de suport a les persones amb dependència. El servei és de propietat del Consell Comarcal. Potencia i millora l’autonomia personal i la qualitat de vida de les persones dependents i llurs famílies. El servei presta material ortopèdic o ajudes tècniques diverses, com llits articulats, grues, ... 
 
-Página **23** de **52**
 
 <!-- pàgina 24 -->
 
@@ -818,7 +796,6 @@ El Consell Comarcal manté la contractació d’una referent comunitari de depen
 
 Totes les persones de la comarca, amb resolució de grau de dependència. 
 
-Página **24** de **52**
 
 <!-- pàgina 25 -->
 
@@ -856,7 +833,6 @@ Persones o famílies que resideixin i estiguin empadronades en algun dels munici
 
 Treballadors Socials i Educadors Socials dels Equips Bàsics de Serveis socials de cada municipi i l’equip intern de serveis socials del Consell Comarcal del Berguedà. 
 
-Página **25** de **52**
 
 <!-- pàgina 26 -->
 
@@ -898,7 +874,6 @@ Infants de 0-18 anys i les seves famílies sempre que presentin una situació de
 
 Educadores del Servei de suport a les Famílies i Educadors Socials referents dels Serveis Socials Bàsics 
 
-Página **26** de **52**
 
 <!-- pàgina 27 -->
 
@@ -942,7 +917,6 @@ Acompanyament i derivació al servei d’assessorament per a persones immigrades
 
 -Donar suport als municipis en el Servei de Primera Acollida i Acollida retroactiva de les persones estrangeres residents a la comarca i de les persones migrants. 
 
-Página **27** de **52**
 
 <!-- pàgina 28 -->
 
@@ -982,7 +956,6 @@ Página **27** de **52**
 
 **SERVEI: FITXA 8. PROGRAMA D’INCLUSIÓ SOCIAL** 
 
-Página **28** de **52**
 
 <!-- pàgina 29 -->
 
@@ -1024,7 +997,6 @@ Persones en risc o situació d’exclusió social, població en general i profes
 
 **<u>Nom i descripció del projecte</u>** <u>:</u> 
 
-Página **29** de **52**
 
 <!-- pàgina 30 -->
 
@@ -1062,7 +1034,6 @@ Creu Roja i Consell Comarcal del Berguedà.
 
 En el marc del desenvolupament comunitari es posa en marxa un conjunt de projectes que tenen com a missió millorar els processos de convivència comunitària, la cohesió i la integració social, des d’un planteig transversal. Les actuacions es porten a terme dels àmbits següents: educació/formació, salut, inserció social, entorn i espais públics, associacionisme/participació ciutadana, cultura, TIC, economia social, lleure/esports o civisme i valors. Aquests projectes o actuacions s’han d’adreçar a determinats col·lectius: dones, nouvinguts, infància, joves, aturats, gent gran, minories ètniques, etc., és a dir, als sectors de població més desfavorida i que pot abocar-se a l’exclusió i a la pobresa si no s’endeguen polítiques preventives **.** 
 
-Página **30** de **52**
 
 <!-- pàgina 31 -->
 
@@ -1106,7 +1077,6 @@ Des del Servei Comarcal de Joventut s’elabora el PIECJ (Protocol d’intervenc
 
 També contempla l’atenció que es fa a les persones de forma individualitzada i personalitzada, en quan a donar informació, orientació, assessorament, tramitació i gestió en temàtiques juvenils. 
 
-Página **31** de **52**
 
 <!-- pàgina 32 -->
 
@@ -1152,7 +1122,6 @@ Les visites d’inspecció i seguiment es realitzen a cada instal·lació juveni
 
 ### **<u>Persones beneficiàries</u>** <u>:</u> 
 
-Página **32** de **52**
 
 <!-- pàgina 33 -->
 
@@ -1194,7 +1163,6 @@ Actualment a la comarca del Berguedà hi ha 50 activitats per setmana santa i 31
 
 ### **<u>Professionals que hi intervenen</u>** <u>:</u> 
 
-Página **33** de **52**
 
 <!-- pàgina 34 -->
 
@@ -1236,7 +1204,6 @@ Anualment es realitzen unes 4500 consultes amb uns 4100 usuaris.
 
 **<u>Temporalització</u>** <u>: 2017 i continuïtat pel 2019.</u> 
 
-Página **34** de **52**
 
 <!-- pàgina 35 -->
 
@@ -1276,7 +1243,6 @@ Inclou el suport al desplegament d’actuacions a municipis fins a 500 habitants
 
 -Incrementar, apropar i optimitzar els recursos per desenvolupar polítiques de joventut i suport a plans locals i comarcals de Joventut al Berguedà. 
 
-Página **35** de **52**
 
 <!-- pàgina 36 -->
 
@@ -1308,7 +1274,6 @@ De 10 a 50 joves:
 
 ## **DEPARTAMENT DE: JOVENTUT** 
 
-Página **36** de **52**
 
 <!-- pàgina 37 -->
 
@@ -1354,7 +1319,6 @@ Totes les persones i/o entitats dels 31 municipis del Berguedà.
 
 **<u>Objectius</u>** <u>:</u> 
 
-Página **37** de **52**
 
 <!-- pàgina 38 -->
 
@@ -1402,7 +1366,6 @@ Accions locals d’igualtat, directament relacionades en la promoció de la igua
 
 **<u>Objectius</u>** <u>:</u> 
 
-Página **38** de **52**
 
 <!-- pàgina 39 -->
 
@@ -1440,7 +1403,6 @@ Tècnica Igualtat.
 
 ### **<u>Cost del programa per l’Ajuntament</u>** <u>:</u> 
 
-Página **39** de **52**
 
 <!-- pàgina 40 -->
 
@@ -1470,7 +1432,6 @@ ANNEX B – Previsió fitxa econòmica addenda 2018 i 2019Fitxes: CAPOLAT Aporta
 
 (Nivell 1-cofinançaments) (Nivell 2-subvenció) Fitxa 1 – Professionals dels Equips Bàsics de Serveis Socials Fitxa 2.1 – Servei d’Atenció Domiciliària Social (SAD SOCIAL) Fitxa 2.2 - Servei d’Atenció Domiciliària amb Dependència (SAD DP) Fitxa 2.3- Servei de teleassistència Fitxa 2.3- Berguedà Ajudes Tècniques (BAT) Fitxa 3 – Referent Comunitari (Dependència) Fitxa 4 – Programa de Prestacions Econòmiques de Caràcter Social Fitxa 5 Centre Obert (Berga) Fitxa 6.1- Servei Socioeducatiu Itinerant del Berguedà (SSIB) (Avià, Bagà, Gironella, Guardiola i Puig-reig) Fitxa 6.2 – Servei de Suport a les Famílies (SSF) Fitxa 7 – Migracions i Ciutadania (Agent acollida i CITE a. Jurídic) 94,00€ 
 
-Página **40** de **52**
 
 <!-- pàgina 41 -->
 
@@ -1500,7 +1461,6 @@ Com Alcaldessa, en ús de les meves competències, mitjançant Decret.
 
 **Primer.-** Modificar el padró de gestió de residus en funció de les característiques reals dels habitatges del municipi. 
 
-Página **41** de **52**
 
 <!-- pàgina 42 -->
 
@@ -1540,7 +1500,6 @@ Vist l’article 191 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual
 
 **<u>Segon.-</u>** Aprovar l’estat del romanent de tresoreria general a 31/12/2017, determinat per les següents quantitats: 
 
-Página **42** de **52**
 
 <!-- pàgina 43 -->
 
@@ -1579,7 +1538,6 @@ El ple de la corporació ACORDA:
 
 **PRIMER:** Aprovar inicialment el Pressupost General Únic de l’Ajuntament de Capolat per a l'exercici 2018, en els seus propis termes, així com les Bases d'Execució, de conformitat amb el següent resum, a nivell de capítols: 
 
-Página **43** de **52**
 
 <!-- pàgina 44 -->
 
@@ -1621,7 +1579,6 @@ Per unanimitat del plenari dels membres assistents s’acorda aprovar la relaci�
 
 L’Alcaldessa explica que s’ha de modificar l’ordenança fiscal número 9 amb caràcter urgent i per aquest motiu és necessari inclòure-la en aquest , es sotmet a votació la urgència, essent aprovada per unanimitat del smembres assistents. 
 
-Página **44** de **52**
 
 <!-- pàgina 45 -->
 
@@ -1645,7 +1602,6 @@ _Article 2n.- Fet imposable._
 
 1. Constitueix el fet imposable de la taxa el gaudiment de la utilització privativa o els aprofitaments especials constituïts en el sòl, subsòl o volada de les vies públiques municipals, a favor d’empreses o entitats que utilitzen el domini públic per a prestar els serveis de subministraments que resultin d’interès general o afectin la generalitat o una part important del veïnat. 
 
-Página **45** de **52**
 
 <!-- pàgina 46 -->
 
@@ -1667,7 +1623,6 @@ A aquests efectes, s’inclouen entre les empreses explotadores d'aquests servei
 
 4. Per efecte directe de l’article 13 de la Directiva 2002/20/CE del Parlament Europeu i del Consell, de 7 de març de 2002, relativa a l’autorització de xarxes i serveis de comunicacions electròniques (Directiva autorització), aquesta Ordenança no és d’aplicació a les empreses o entitats que prestin els serveis 
 
-Página **46** de **52**
 
 <!-- pàgina 47 -->
 
@@ -1693,7 +1648,6 @@ A títol enunciatiu, tenen la consideració d’ingressos bruts les facturacions
 
 - a) Subministraments o serveis d’interès general, propis de l’activitat de l’empresa, que corresponguin a consums dels abonats efectuats en el Municipi. 
 
-Página **47** de **52**
 
 <!-- pàgina 48 -->
 
@@ -1717,7 +1671,6 @@ c) Els ingressos financers, com ara interessos, dividends i qualssevol altres de
 
 d) Els treballs realitzats per l’empresa per al seu immobilitzat. 
 
-Página **48** de **52**
 
 <!-- pàgina 49 -->
 
@@ -1741,7 +1694,6 @@ _Article 8è.- Règim de declaració i d’ingrés._
 
 2. La data de la presentació finalitzarà l’últim dia del mes següent o l’immediat hàbil posterior a cada trimestre natural. Es presentarà a l’Ajuntament una autoliquidació per a cada tipus de subministrament efectuat en el terme municipal, especificant el volum d’ingressos percebuts per cada un dels grups integrants de la base imposable, segons detall de l’article 5è.3 d’aquesta Ordenança. L’especificació referida al concepte previst a la lletra c) de l’esmentat article, inclourà la identificació de la empresa o empreses subministradores de serveis a les quals s’hagin facturat quantitats en concepte de peatge. 
 
-Página **49** de **52**
 
 <!-- pàgina 50 -->
 
@@ -1765,7 +1717,6 @@ _Article 9è.- Gestió per delegació._
 
 4. No obstant l’anterior, en els casos en que la gestió hagi estat delegada en la Diputació de Barcelona, l’Ajuntament es reserva la facultat de realitzar per si 
 
-Página **50** de **52**
 
 <!-- pàgina 51 -->
 
@@ -1787,7 +1738,6 @@ La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació
 
 Per unanimitat del plenari dels membres assistents s’acorda aprovar la relació de despeses. ( 2 vots a favor de la Sra. Mireia Besora Sans, el Sr. Josep Mosoll Sant ). 
 
-Página **51** de **52**
 
 <!-- pàgina 52 -->
 
@@ -1805,4 +1755,3 @@ CPISR-1 Signat digitalment per CPISR-1 Mireia Mireia Besora Sans Data: 2018.11.1
 
 CPISR-1 C Signat digitalment per CPISR-1 C Susanna Susanna Espelt Piqué Data: 2018.11.23 12:42:47 +01'00' Espelt Piqué 
 
-Página **52** de **52**

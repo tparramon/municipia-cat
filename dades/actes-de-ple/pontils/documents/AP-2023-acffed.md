@@ -83,7 +83,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 18/12/2023 a les 13:03:34 i Sara Jan
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 18/12/2023 a les 13:03:34 i Sara Janer Ferrando - DNI ** (SIG) el dia 18/12/2023 a les 13:04:15
 ```
 
@@ -112,7 +111,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 18/12/2023 a les 13:03:34 i Sara Jan
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 18/12/2023 a les 13:03:34 i Sara Janer Ferrando - DNI ** (SIG) el dia 18/12/2023 a les 13:04:15
 ```
 
@@ -141,7 +139,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 18/12/2023 a les 13:03:34 i Sara Jan
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 18/12/2023 a les 13:03:34 i Sara Janer Ferrando - DNI ** (SIG) el dia 18/12/2023 a les 13:04:15
 ```
 
@@ -173,7 +170,6 @@ S'aprova per unanimitat
 ### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 18/12/2023 a les 13:03:34 i Sara Janer Ferrando - DNI ** (SIG) el dia 18/12/2023 a les 13:04:15
 ```
 
@@ -218,7 +214,6 @@ Consta en l’expedient l’informe d’Intervenció de projecte de pressupost d
 Consta en l’expedient l’Informe d’Intervenció sobre el compliment dels objectius d’estabilitat, regla de la despesa i deute públic de conformitat amb l’art. 16.2 del RD 1463/2007, de 2 de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 18/12/2023 a les 13:03:34 i Sara Janer Ferrando - DNI ** (SIG) el dia 18/12/2023 a les 13:04:15
 ```
 
@@ -253,7 +248,6 @@ g) Un informe econòmic-financer, en el qual s'exposin les bases utilitzades per
 4. L’article 168.4 del RD 2/2004, de 5 de març, pel qual s’aprova el TRLRHL  disposa l'acord d'aprovació, que serà únic, ha de detallar els pressupostos que integren el pressupost general, no pot aprovar-se cap d'ells separadament. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 18/12/2023 a les 13:03:34 i Sara Janer Ferrando - DNI ** (SIG) el dia 18/12/2023 a les 13:04:15
 ```
 
@@ -288,7 +282,6 @@ L’Annex de personal forma part del Pressupost de la Corporació local en compl
 L’art. 25 del Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglament de personal al servei de les entitats local, estableix que la plantilla de personal de les entitats locals ha d’estar integrada per la relació detallada per cossos, escales, subescales, classes i categories de les 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 18/12/2023 a les 13:03:34 i Sara Janer Ferrando - DNI ** (SIG) el dia 18/12/2023 a les 13:04:15
 ```
 
@@ -319,7 +312,6 @@ Si no es presenten reclamacions, aquest acord d’aprovació inicial esdevindrà
 Contra l’acord definitiu d’aprovació de la plantilla es podrà interposar recurs contenciós administratiu davant la Sala Contenciosa Administrativa del Tribunal Superior de Justícia de Catalunya, en el termini de 2 mesos, a comptar del dia següent de la última publicació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 18/12/2023 a les 13:03:34 i Sara Janer Ferrando - DNI ** (SIG) el dia 18/12/2023 a les 13:04:15
 ```
 
@@ -336,7 +328,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 Secretari Interventor Alcalde President Sílvia Pomés Roset Sara Janer Ferrando 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 18/12/2023 a les 13:03:34 i Sara Janer Ferrando - DNI ** (SIG) el dia 18/12/2023 a les 13:04:15
 ```
 
@@ -361,6 +352,5 @@ Annex 1 del punt 4
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 18/12/2023 a les 13:03:34 i Sara Janer Ferrando - DNI ** (SIG) el dia 18/12/2023 a les 13:04:15
 ```

@@ -61,7 +61,6 @@ Presidits per el Sr. Martí Sans Pairutó Alcalde-President de l’ Ajuntament, 
 **AJUNTAMENT  DE  BIURE** 
 
 
-(Alt Empordà) 
 
 9.- Aprovació, si s’escau, l’aplicació dels nous valors Cadastrals dels béns immobles urbans. 
 
@@ -96,14 +95,12 @@ Es fa lectura de les principals factures que s’han procedit al seu pagament.
 |17/2016|Permís per disposar de la Sala d’actes a Lluis Mario Emeterio|15/04/2016|
 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 3 -->
 
 **AJUNTAMENT  DE  BIURE** 
 
 
-(Alt Empordà) 
 
 |18/2016|Subvenció compensacions econòmiques, retribucions càrrecs electes|20/04/2016|
 |---|---|---|
@@ -134,13 +131,11 @@ _Les previsions inicials són a 309.750,00€, les modificacions a 71.365,42€,
 
 _Els drets pendents de cobrament  i les obligacions pendents de pagament a 31 de desembre són  83.775,09€ i  28.185,17€  , respectivament._ 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 4 -->
 
 # **AJUNTAMENT  DE  BIURE** 
 
-(Alt Empordà) 
 
 #### **_1.4.  Resultat pressupostari de l’exercici_** 
 
@@ -158,14 +153,12 @@ _4. PARTIDES PENDENTS APLICACIÓ_ **_2.448,75_** _- Cobraments pendents aplicaci
 
 **_ROMANENT DE TRESORERIA TOTAL (1+2-3+4)     215.472,84€_** _- Saldos de dubtós cobrament..............................50.801,92 - Excés de finançament afectat ............................        0,00_ 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 5 -->
 
 **AJUNTAMENT  DE  BIURE** 
 
 
-(Alt Empordà) 
 
 #### **_ROMANENT DE TRESORERIA PER A DESPESES GENERALS..._** **_<mark>187.204,37</mark>_** 
 
@@ -193,14 +186,12 @@ _En l’exercici liquidat no existeix excés de finançament afectat._
 
 _El pressupost general liquidat de l’exercici de 2015 compleix amb l’objectiu d’estabilitat pressupostària, per la qual cosa presenta una capacitat de finançament positiu de 16.065,41 euros._ 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 6 -->
 
 **AJUNTAMENT  DE  BIURE** 
 
 
-(Alt Empordà) 
 
 #### **_1.9. Ràtios deute_** 
 
@@ -222,14 +213,12 @@ _I la ràtio legal d’estalvi net és positiu (23,22%), per la qual cosa comple
 
 _Atès que la liquidació del pressupost genera un superàvit, no obstant vistes  les indicacions de l’òrgan de tutela financera de la Generalitat de Catalunya en relació a_ 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 7 -->
 
 **AJUNTAMENT  DE  BIURE** 
 
 
-(Alt Empordà) 
 
 _l’aplicació del romanent de tresoreria per a despeses generals de signe positiu,  els fons líquids de tresoreria existents a 31 de desembre ,  i que en l’execució del pressupost de 2015 ja es procedí a amortitzar anticipadament deute , no es considera procedent,  de moment , destinar el superàvit de  la liquidació del pressupost de 2015  a la reducció d’endeutament._ 
 
@@ -255,13 +244,11 @@ _El romanent de tresoreria._
 
 _4. L’article 165.1 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les hisendes locals, estableix que el pressupost general atendrà el compliment del principi d’estabilitat._ 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 8 -->
 
 # **AJUNTAMENT  DE  BIURE** 
 
-(Alt Empordà) 
 
 _L’article 21 de la LLOEPiSF,  estableix que les entitats locals que no hagin assolit l’objectiu d’estabilitat pressupostària estaran obligades a formular i aprovar un pla econòmic financer a un any._ 
 
@@ -277,14 +264,12 @@ _Per tant,_ **_RESOLC:_**
 
 **_3._** _Trametre una còpia de la liquidació del pressupost a la Delegació Territorial del Govern de la Generalitat i a la Delegació Provincial d’Hisenda i donar compliment al que estableix l’art.15.3 de l’Ordre HAP/2105/2012, d’1 d’octubre, per la qual es desenvolupen les obligacions de subministrament d’informació previstes a la Llei Orgànica 2/2012, de 27 d’abril, d’estabilitat pressupostària i sostenibilitat financera._ 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 9 -->
 
 **AJUNTAMENT  DE  BIURE** 
 
 
-(Alt Empordà) 
 
 ### **<u>3.- ACORDAR LA LICITACIÓ DEL PIS PROPIETAT DE L’AJUNTAMENT</u>** 
 
@@ -308,13 +293,11 @@ Vist que la Junta de Govern Local, en la seva sessió celebrada el dia 4 d’abr
 
 Vist que es va trametre tal comunicació a l’ Ajuntament de Biure en data 2 de maig de 2016. 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 10 -->
 
 # **AJUNTAMENT  DE  BIURE** 
 
-(Alt Empordà) 
 
 Atès que l’ Ajuntament de Figueres i l’ Ajuntament de Biure van redactar conjuntament el text del Conveni, 
 
@@ -344,13 +327,11 @@ _Biure, el dia 29 del mes març de 2016_
 
 _D’una banda el Ilustre Senyor Marti Sans Pairuto, amb NIF  40417599K, com a Alcalde de l’ Ajuntament de Biure,  conforme a les facultats que li atorga  l’article_ 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 11 -->
 
 # **AJUNTAMENT  DE  BIURE** 
 
-(Alt Empordà) 
 
 _53.1 del Decret Legislatiu 2/2003, de 28 d’abril, pel qual s'aprova el text refós de la Llei municipal i de règim local de Catalunya,_ 
 
@@ -382,13 +363,11 @@ _És objecte d’aquest conveni l’ocupació, en la modalitat de cessió d’ú
 
 _El present conveni tindrà vigència fins el 31 de desembre de 2016 i serà prorrogable per acord exprés de les parts per un termini màxim de dos anys més, per períodes anuals._ 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 12 -->
 
 # **AJUNTAMENT  DE  BIURE** 
 
-(Alt Empordà) 
 
 #### **_Tercer.- Despeses_** 
 
@@ -434,13 +413,11 @@ _En cap cas l’ Ajuntament de Figueres podrà arrendar, cedir o traspassar de q
 
 - _e) Fer-se càrrec i abonar si s’escau, els danys  i perjudicis de l’activitat generada per ells mateixos o els usuaris._ 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 13 -->
 
 # **AJUNTAMENT  DE  BIURE** 
 
-(Alt Empordà) 
 
 - _f) Fer-se càrrec del material propi que estigui dins les instal·lacions del Pavelló Municipal de Biure  i contractar una assegurança general que inclogui la instal·lació que forma part d’aquest conveni, quedant exclòs l’ Ajuntament de tota responsabilitat._ 
 
@@ -488,13 +465,11 @@ _Marta Felip Torres_
 
 _Marti Sans Pairuto_ 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 14 -->
 
 # **AJUNTAMENT  DE  BIURE** 
 
-(Alt Empordà) 
 
 ## **_ANNEX_** 
 
@@ -511,14 +486,12 @@ _Marti Sans Pairuto_
 |20.30 h. - 22.00 h.|ENTR|ENAMENTS CL|UBS FIGUERES BLOC 4|||
 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 15 -->
 
 **AJUNTAMENT  DE  BIURE** 
 
 
-(Alt Empordà) 
 
 ### **<u>5.APROVACIÓ, SI S’ESCAU, DE LA MODIFICACIÓ</u>** 
 
@@ -552,14 +525,12 @@ DETALL DEL FINANÇAMENT :
 
 Total finançament ................   7.000,00€ 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 16 -->
 
 **AJUNTAMENT  DE  BIURE** 
 
 
-(Alt Empordà) 
 
 ### **<u>6.- APROVACIÓ, SI S’ESCAU, DEL CONVENI AMB SPORA</u>** 
 
@@ -589,14 +560,12 @@ Per tot això, l’ Alcaldia proposa al Ple de la Corporació l’adopció dels 
 
 JUTGE DE PAU TITULAR: Pilar Arroyo Sala 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 17 -->
 
 **AJUNTAMENT  DE  BIURE** 
 
 
-(Alt Empordà) 
 
 **Segon.-** Comunicar el present acord a les persones que han presentat les sol·licituds per a optar al càrrec. 
 
@@ -616,14 +585,12 @@ Per això l’ Alcaldia proposa al Ple de la Corporació l’adopció dels segü
 
 **Segon.-** Facultar a l’ alcalde-president de l’ Ajuntament Sr. Martí Sans Pairutó per a la formulació de la sol·licitud. 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 18 -->
 
 **AJUNTAMENT  DE  BIURE** 
 
 
-(Alt Empordà) 
 
 La proposta d’Alcaldia al Ple queda aprovada per UNANIMITAT del número de fet dels membres de la Corporació ( 4 vots que corresponen als regidors assistents al Ple de 5 que el formen). 
 
@@ -647,14 +614,12 @@ Atesa la nota d’objecció formulada per la Intervenció en data 24 de març de
 
 Atès l’informe de Secretaria de data 29 de març de 2016. 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 19 -->
 
 **AJUNTAMENT  DE  BIURE** 
 
 
-(Alt Empordà) 
 
 Atès l’informe de l’òrgan al qual afecta l’objecció de data 31 de març de 2016 es proposa al Ple l’adopció del següent, 
 
@@ -674,20 +639,15 @@ Biure, 2 de maig de 2016
 |---|---|
 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 20 -->
 
 # **AJUNTAMENT  DE  BIURE** 
 
-(Alt Empordà) 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat
 
 <!-- pàgina 21 -->
 
 # **AJUNTAMENT  DE  BIURE** 
 
-(Alt Empordà) 
 
-17723 BIURE – Carrer Nou, 3 – Tel.972 52 92 91 – ajuntament@biure.cat – NIF P1724900D – www.biure.cat

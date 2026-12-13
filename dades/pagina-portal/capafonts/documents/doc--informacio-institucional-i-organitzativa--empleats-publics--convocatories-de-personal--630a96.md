@@ -123,7 +123,6 @@ En el cas que la persona interessada al·legui alguna de les causes esmentades n
 
 - 3.6 En l’exercici de les funcions atribuïdes a les places ofertes és d’aplicació la normativa sobre el règim d’incompatibilitats en el sector públic. 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 4 -->
 
@@ -151,7 +150,6 @@ Les persones estrangeres amb residència legal a Espanya podran accedir a les Ad
 
 En cas que les persones aspirants no puguin acreditar documentalment la possessió del nivell de català exigit, el procés de selecció ha de contenir una prova o l’exercici de 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 5 -->
 
@@ -187,7 +185,6 @@ En cas de titulacions obtingudes a l’estranger, han d’estar acompanyades del
 
 L’equivalència de les titulacions haurà de ser acreditada per la persona aspirant, mitjançant norma legal o certificació expedida pel Ministeri d’Educació i Formació Professional. 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 6 -->
 
@@ -225,7 +222,6 @@ Les instàncies també es podran presentar en qualsevol de les formes admeses pe
 
 Les persones amb discapacitat que necessitin algun tipus d’adaptació o adequació per a la realització de l’entrevista/prova de català i castellà han de presentar el dictamen actualitzat emès per l'Equip de Valoració i Orientació Laboral (EVO) que indiqui les adequacions necessàries durant el procés de selecció en els termes de l’article 6 del Decret 66/1999, de 9 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 7 -->
 
@@ -255,7 +251,6 @@ Expirat el termini de presentació d’instàncies, l’Ens dictarà resolució 
 
 Si no es presenten al·legacions el llistat esdevindrà definitiu transcorregut aquest termini sense necessitat d’una nova publicació. Es podrà prosseguir el tràmit incorporant a l’expedient l’informe del Registre general conforme no s’han presentat al·legacions així com una diligència 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 8 -->
 
@@ -291,7 +286,6 @@ Titular: Un/a funcionari/ària designat per la Corporació, que pertany a qualse
 
 - Suplent: Un/a funcionari/ària designat per la Corporació, que pertany a qualsevol de les Administracions Públiques, amb un nivell de titulació igual o superior a l'exigit per a l'ingrés en la plaça que es convoca. 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 9 -->
 
@@ -321,7 +315,6 @@ De la sessió que faci la Comissió de valoració s’ha d’estendre l’acta c
 
 En tot cas, el funcionament de la Comissió de valoració s’ha d’adequar a les normes pròpies dels òrgans col·legiats contingudes a la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic. 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 10 -->
 
@@ -351,7 +344,6 @@ Primera part. S’hi avaluaran el domini de l’expressió escrita, per mitjà d
 
 Carrer les Fonts, núm. 7 – CP-43364 Capafonts - Tel./Fax 977 868 049 – Correu ajuntament@capafonts.cat – P-4304000-E 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 11 -->
 
@@ -387,7 +379,6 @@ L’antiguitat en serveis prestats es valora a raó d’1 punt per temporada com
 
 Documents justificatius: informe de la vida laboral de la persona sol·licitant estès per la Tresoreria General de la Seguretat Social, i a més a més certificat expedit per l’administració pública on s’hagin prestat els serveis i a on han de quedar clares les funcions. 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 12 -->
 
@@ -419,7 +410,6 @@ En aquest sentit, a més dels originals o còpies compulsades o autèntiques de 
 
 1r. Les persones aspirants que no tinguin la nacionalitat espanyola han d’acreditar la concurrència dels requisits establerts en l’article 57 del Reial decret legislatiu 5/2015, de 30 d’octubre, pel que s’aprova el text refós de la Llei de l’Estatut bàsic de l’empleat públic mitjançant l’aportació de documentació suficient expedida per les autoritats competents. A més a més, en el cas de tractar-se del/de la cònjuge o descendent de cònjuge en els termes de l’art. 57.2 i 57.3 d’aquest Reial decret legislatiu, caldrà presentar una declaració jurada o promesa efectuada per la persona nacional de l’estat membre de la Unió Europea o dels estats als quals, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 13 -->
 
@@ -443,7 +433,6 @@ Les persones aspirants que dintre del termini indicat no presentin la documentac
 
 Tota la documentació que es presenti en llengua estrangera ha d’anar acompanyada de la corresponent traducció jurada a qualsevol de les dues llengües oficials de Catalunya. 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 14 -->
 
@@ -467,7 +456,6 @@ En el cas que la persona aspirant no superi satisfactòriament el període de pr
 
 C 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 15 -->
 
@@ -503,7 +491,6 @@ Si es vol impugnar la resolució d’aprovació d’aquestes bases, així com, l
 
 Contra els actes i resolucions de la Comissió de valoració, en tant que es tracta d’òrgans col·legiats dependents de l’alcaldia/presidència de la corporació els actes dels quals no exhaureixen la via administrativa, es pot interposar recurs d’alçada davant l'alcaldia/presidència en el termini i amb els efectes que estableixen els articles 121 i 122 de la Llei 39/2015, d’1 d’octubre. 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 16 -->
 
@@ -548,7 +535,6 @@ DADES A EFECTES DE NOTIFICACIONS EN PAPER*:
 
 Notificació electrònica 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 17 -->
 
@@ -571,7 +557,6 @@ He participat i obtingut plaça/lloc en un procés de selecció de personal a aq
 
 SI NO 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 18 -->
 
@@ -605,7 +590,6 @@ Que m’admeteu a la convocatòria dalt indicada i DECLARO que són certes les d
 
 Si aquest tràmit està subjecte al pagament de la/es taxa/es corresponent/s mitjançant autoliquidació s’haurà de presentar el justificant bancari corresponent juntament amb la instància. 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 19 -->
 
@@ -620,7 +604,6 @@ SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 
 ||relacionats amb la seva situació particular quan el tractament es<br>realitzi per l'acompliment d'una missió realitzada en interès públic o<br>en l'exercici de poders públics perl’Ajuntament. L’Ajuntamentdeixarà<br>de tractar aquestes dades excepte que acrediti motius legítims<br>imperiosos que prevalguin per sobre els interessos, drets i llibertats<br>de la persona interessada.|
 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 20 -->
 
@@ -637,7 +620,6 @@ SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 
 |**Transferències**<br>**internacionals**|No es preveuen.|
 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 21 -->
 
@@ -647,7 +629,6 @@ SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 
 ||En determinades circumstàncies previstes a l’art. 18 RGPD, els<br>interessats poden sol·licitar la limitació del tractament de les seves<br>dades. En aquest cas, únicament es conservaran per exercir o<br>defensar reclamacions.<br>D’acord amb l’article 28 de la llei 39/2015 i l’article 21 del RGPD, la<br>persona interessada pot oposar-se, en qualsevol moment, a que<br>l’Ajuntament tracti les seves dades o a que consulti o reculli els<br>documents que ja es trobin en poder de l’Ajuntament o hagin sigut<br>elaborats per qualsevol administració pública. Els motius pels quals<br>es pot oposar són els relacionats amb la seva situació particular quan<br>el tractament es realitzi per l'acompliment d'una missió realitzada en<br>interès públic o en l'exercici de poders públics perl’Ajuntament.<br>L’Ajuntamentdeixarà de tractar aquestes dades excepte que acrediti<br>motius legítims imperiosos que prevalguin per sobre els interessos,<br>drets i llibertats de la persona interessada.|
 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 
 <!-- pàgina 22 -->
 
@@ -664,5 +645,4 @@ A Capafonts, a la data de la signatura
 
 Sergi Serra Monne, Alcalde 
 
-SIGNAT ELECTRÒNICAMENT PER: SERGI SERRA MONNE - DNI ** (SIG) el dia 30/04/2024 a les 14:12:34
 

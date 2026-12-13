@@ -109,7 +109,6 @@ amb el vistiplau del Sr. Alcalde.
 La secretària Vist i plau
 dx, L'alcalde
 
-010362 -E
 
 <!-- pàgina 4 -->
 
@@ -175,7 +174,6 @@ CONSERVACIÓ D'IMMOBLES DE NOTABLE VALOR CULTURAL CONCEDIDA PER A LA NETEJA
 INTERIOR, ESTUDIS ARQUEOLÒGICS INICIALS I CONSOLIDACIÓ BÀSICA ESTRUCTURAL DEL
 CASTELL DE PERAMOLA, EXPEDIENT NÚM. 63649/2010.
 
-010363 -E
 
 <!-- pàgina 5 -->
 
@@ -227,7 +225,6 @@ distribuides juntament amb la convocatòria, de les sessions anteriors seguents:
 El Ple les aprova per unanimitat dels membres presents sense cap esmena ni
 observació.
 
-010364 -E
 
 <!-- pàgina 6 -->
 
@@ -276,7 +273,6 @@ e Mecanismes d'accés dels interessats al servei de notificacions a través de
 pantalles "marca blanca" o mitjançant la vveb municipal que accedirà al servei
 e-NOTUM seguint el protocol definit pel Consorci AOC.
 
-010365 -E
 
 <!-- pàgina 7 -->
 
@@ -378,7 +374,6 @@ A continuació es sotmet a debat la proposta de l'alcaldia i no prenent ningú l
 es procedeix a la votació. El Ple per unanimitat dels membres presents aprova la
 proposta de l'Alcaldia en idèntics termes als que ha estat formulada.
 
-010367 -E
 
 <!-- pàgina 9 -->
 
@@ -431,7 +426,6 @@ Quart.- NOTIFICAR aquests acords als adjudicataris.
 A continuació es sotmet a debat la proposta de l'Alcaldia i no prenent ningú la paraula
 es procedeix a la votació. El Ple, per unanimitat dels membres assistents, aprova la
 
-0103483 -E
 
 <!-- pàgina 10 -->
 
@@ -486,7 +480,6 @@ expedient núm. 63649/2010.
 Donat que les bases de la convocatòria de la subvenció atorgada, a dalt esmentada,
 establien que com a màxim el dia 17 de gener de 2011 s'havia de presentar la
 
-010349 -E
 
 <!-- pàgina 11 -->
 
@@ -538,7 +531,6 @@ Atès que en la mateixa comunicació s'advertia a la Sra. Josefa Vazquez Mata qu
 transcorria el termini de tres mesos sense que aportés la documentació esmentada es
 declararia la caducitat de l'expedient.
 
-010370 -E
 
 <!-- pàgina 12 -->
 
@@ -589,7 +581,6 @@ incorre el seu titular.
 
 - Només es podran realitzar les obres sol-licitades, l'execució de les quals s'ajustarà
 
-010371 -E
 
 <!-- pàgina 13 -->
 
@@ -640,7 +631,6 @@ favorablement l'atorgament de la llicència d'obres.
 Atès l'informe jurídic emès per la secretària interventora de data 26 de gener de 2011
 que informa favorablement la concessió de la llicència sol'licitada.
 
-010372 -E
 
 <!-- pàgina 14 -->
 
@@ -695,7 +685,6 @@ A continuació es sotmet a debat la proposta de l'alcaldia.
 
 Demana la paraula el regidor Sr. Roca i pregunta que com està el tema de la casa del
 
-010373 -E
 
 <!-- pàgina 15 -->
 
@@ -744,7 +733,6 @@ Segon.- FIXAR les seguents condicions generals de la llicència:
 
 - La llicència s'atorga salvat el dret de propietat i sens perjudici de tercers, i no podrà
 
-010374 -E
 
 <!-- pàgina 16 -->
 
@@ -796,7 +784,6 @@ Vista la instància, de data 21 de desembre de 2010 (R.E. núm. 4 de data 3/01/2
 subscrita per la Sra. Immaculada Ribera Rovira relativa a la sol-licitud de llicència
 d'obres per a la Reforma de la cuina de l'habitatge i sanejament de parets afectades
 
-010373 -E
 
 <!-- pàgina 17 -->
 
@@ -846,7 +833,6 @@ tercers.
 Quart.- APROVAR la liquidació de tributs corresponents a la llicència segons
 ordenança, l'import dels quals és de 45,85 €.
 
-010376 -E
 
 <!-- pàgina 18 -->
 
@@ -897,7 +883,6 @@ estrictament al contingut de la normativa aplicable.
 si s'ultrapassen els terminis assenyalats a les condicions particulars de la Llicència.
 Pel que fa a les pròrrogues o peticions de nova llicència, es tindrà en compte el que es
 
-010377 -E
 
 <!-- pàgina 19 -->
 
@@ -950,7 +935,6 @@ salut per a la gent gran".
 
 - Decret de l'Alcaldia núm. 62/2010, de data 31 de desembre de 2010,
 
-0103793 -E
 
 <!-- pàgina 20 -->
 
@@ -1012,7 +996,6 @@ NÚRIA GUÀRDIA VIGATÀ FRES 2010
 
 TOTAL 26.115,40 €
 
-0103793 -E
 
 <!-- pàgina 21 -->
 
@@ -1072,7 +1055,6 @@ del municipi que englobi tots els eixos del Pla Nacional de Joventut.
 - Augmentar la participació en la societat i l'emancipació juvenil al municipi.
 - En el març del PLJ 2008-11 de cada municipi, i la seva aplicació directa pel 2008-09.
 
-010380 -E
 
 <!-- pàgina 22 -->
 
@@ -1124,7 +1106,6 @@ L'alcalde
 
 La secretària
 
-010381 -E
 
 <!-- pàgina 23 -->
 
@@ -1184,7 +1165,6 @@ D'AIGUA.
 
 5.-APROVACIÓ, Sl S'ESCAU, DEL CONVENI D'ADHESIÓ AL PROTOCOL DE
 
-010382 -E
 
 <!-- pàgina 24 -->
 
@@ -1236,7 +1216,6 @@ dos mil cent cinquanta-quatre euros (2.154 €).
 Per tot l'exposat, el Ple de la Corporació per unanimitat dels membres presents,
 ACORDA:
 
-010383 -E
 
 <!-- pàgina 25 -->
 
@@ -1286,7 +1265,6 @@ lloguer de finques urbanes i de modificació de la Llei 24/1991, de l'habitatge,
 article 4 que regula el dipòsit de fiances de contractes de subministraments i serveis
 estableix que són objecte de dipòsit sense interès les fiances que les empreses de
 
-010364 -E
 
 <!-- pàgina 26 -->
 
@@ -1340,7 +1318,6 @@ COMARCA DE L'ALT URGELL.
 El Consell Comarcal va sol'licitar un ajut per a la redacció del Pla d'Assistència i
 Suport de Protecció Civil a l'Alt Urgell dins la convocatòria de la Ordre IRP/335/2010
 
-010355 -E
 
 <!-- pàgina 27 -->
 
@@ -1393,7 +1370,6 @@ MAJOR, 19.
 Vista la instància, de data 9 de febrer de 2011 (R.E. núm. 89 de data 10/02/2011),
 subscrita per la Sra. Gemma Rodés Clivillé relativa a la sol'licitud de llicència d'obres
 
-010356 -E
 
 <!-- pàgina 28 -->
 
@@ -1460,7 +1436,6 @@ ordenança, l'import dels quals és de 6 €.
 Cinquè.- NOTIFICAR aquest acte al titular de la llicència així com a tots els interessats
 en l'expedient, als efectes del seu coneixementi als previstos en els apartats anteriors.
 
-0103587 -E
 
 <!-- pàgina 29 -->
 
@@ -1513,7 +1488,6 @@ Tercer.- FIXAR les seguents condicions particulars de la llicència:
 construcció. Les deixalles es disposaran en contenidors adients i es traslladaran
 periòdicament a abocadors controlats.
 
-01038683 -E
 
 <!-- pàgina 30 -->
 
@@ -1560,7 +1534,6 @@ En aquest moment s'incorpora a la sessió el regidor Sr. Joan Puig López.
 Examinats s'aproven, per unanimitat dels membres presents, els pagaments i les
 factures seguents:
 
-010359 -E
 
 <!-- pàgina 31 -->
 
@@ -1612,7 +1585,6 @@ FEBRER
 JOAN PALLARÈS I OLIVA TELÈFON 30.00 €
 TOTAL — 12.038,34€
 
-040390 -E
 
 <!-- pàgina 32 -->
 
@@ -1667,7 +1639,6 @@ d'esperar a veure que diu.
 director Territorial d'Ensenyament del tema del transport d'Oliana a Ogern i que
 li van de dir que de moment no hi ha partida per cobrir això.
 
-010391 -E
 
 <!-- pàgina 33 -->
 
@@ -1687,7 +1658,6 @@ de la qual, com a secretària, n'estenc la present acta.
 La secretària Vist jplau
 Ícalde.
 
-0103932 -E
 
 <!-- pàgina 34 -->
 
@@ -1751,7 +1721,6 @@ CONTRACTACIÓ.
 7.- LLICÈNCIA DE PRIMERA OCUPACIÓ: SRA. MARIA BACH ARMENGOL — CARRER SANT
 MIQUEL, 7. (EXP. OBRES 28/2008).
 
-010393 -E
 
 <!-- pàgina 35 -->
 
@@ -1807,7 +1776,6 @@ distribuida juntament amb la convocatòria, de la sessió anterior seguent:
 
 - Sessió ordinària de data 28 de febrer de 2011 (núm. 3/2011).
 
-0103934 -E
 
 <!-- pàgina 36 -->
 
@@ -1863,7 +1831,6 @@ REQUERIMENTS PREVISTOS EN ELS ARTS. 135.2 1 140.3 (APARTAT SEGON) DE
 LA LLEI 30/2007, DE CONTRACTES DEL SECTOR PÚBLIC, EN ELS CASOS EN
 QUÈ EL PLE SIGUI L'ÒRGAN DE CONTRACTACIÓ.
 
-0103933 -E
 
 <!-- pàgina 37 -->
 
@@ -1916,7 +1883,6 @@ Seguretat Social, constitució de la garantia definitiva i, si s'escau, acredita
 què disposa dels mitjans compromesos d'acord art. 53.2), i tot això dintre dels
 10 dies hàbils seguents a la recepció del requeriment.
 
-010396 -E
 
 <!-- pàgina 38 -->
 
@@ -1968,7 +1934,6 @@ contractes no esmentats a l'apartat anterior que subscrigui l'entitat local.
 Resulta de la distribució transcrita la conclusió que els expedients de contractació en
 els quals el Ple és l'òrgan de contractació són aquells de major transcendència atesa
 
-010397 -E
 
 <!-- pàgina 39 -->
 
@@ -2022,7 +1987,6 @@ Quart.- Les competències delegades en favor de l'Alcaldia EN CAP CAS PODRAN
 SER DELEGADES EN FAVOR DE TERCERS i seran exercides personalment per
 l'òrgan delegat.
 
-0103993 -E
 
 <!-- pàgina 40 -->
 
@@ -2072,7 +2036,6 @@ finalització del termini d'exposició pública, d'acord amb l'establert a l'art
 Reial decret legislatiu 2/2004, de 5 de març, pel qual s'aprova el text refós de la Llei
 de les hisendes locals.
 
-010399 -E
 
 <!-- pàgina 41 -->
 
@@ -2127,7 +2090,6 @@ periòdicament a abocadors controlats.
 
 - El termini per iniciar les obres serà d'un any i de tres per acabar-les.
 
-010400 -E
 
 <!-- pàgina 42 -->
 
@@ -2179,7 +2141,6 @@ seu lloc.
 Demana la paraula el Sr. Roca i diu que l'arquitecte municipal té raó en això del
 precedent.
 
-010401 -E
 
 <!-- pàgina 43 -->
 
@@ -2232,7 +2193,6 @@ periòdicament a abocadors controlats.
 - Es prendran mesures de protecció, seguretat i senyalització per evitar danys a
 tercers.
 
-010402 -E
 
 <!-- pàgina 44 -->
 
@@ -2286,7 +2246,6 @@ Pelque fa a les pròrrogues o peticions de nova llicència, es tindrà en compte
 disposa a l'article 181 del Decret Legislatiu 1/2005, de 26 de juliol, pel qual s'aprova el
 Text refós de la Llei d'urbanisme
 
-010403 -E
 
 <!-- pàgina 45 -->
 
@@ -2338,7 +2297,6 @@ Vista la instància de data 28 de març de 2011 (reg. entrada núm. 182 de data
 a la sol-licitud de llicència de primera ocupació de les obres resultants de la "Reforma
 d'habitatge unifamiliar" (Exp. 28/2008).
 
-010404 -E
 
 <!-- pàgina 46 -->
 
@@ -2391,7 +2349,6 @@ Vist que sotmès el projecte citat a informació pública al Diari Segre (SEGRE 
 
 Vist que sotmès el projecte citat a informació pública en el tauler d'anuncis de la
 
-010405 -E
 
 <!-- pàgina 47 -->
 
@@ -2446,7 +2403,6 @@ preservació i la recuperació de l'edificació."
 
 Vistos els informes tècnic i jurídic emesos pels serveis municipals competents.
 
-010406 -E
 
 <!-- pàgina 48 -->
 
@@ -2498,7 +2454,6 @@ siguin necessaris per fer efectius l'acord precedent.
 
 A continuació l'alcalde dóna compte dels Decrets de l'Alcaldia núm. 9 a 12 de l'any
 
-010407 -E
 
 <!-- pàgina 49 -->
 
@@ -2552,7 +2507,6 @@ CONCEPCIÓ ESCOLIES CUGAT PLACA EUSEBI 105,00 €
 MONTSERRAT MERCADÉ MARIMON — 1/2011 - MEMÒRIA SOCIAL
 POUM 2.025,08 €
 
-010403 -E
 
 <!-- pàgina 50 -->
 
@@ -2778,7 +2732,6 @@ de la vigent Llei orgànica de règim electoral general i complertes totes les
 formalitats legals determinades queda formada la mesa electoral que
 s'indica amb les persones que s'expressen i per els càrrecs que es detallen:
 
-010413 -E
 
 <!-- pàgina 55 -->
 
@@ -2805,7 +2758,6 @@ amb el vistiplau del Sr. Alcalde.
 La secretària Vist i plau
 L'alcalde
 
-010414 -E
 
 <!-- pàgina 56 -->
 
@@ -2859,7 +2811,6 @@ CLAVEGUERAM DE PERAMOLA'.
 4.- APROVACIÓ INICIAL, SI S'ESCAU, DE LA MEMÒRIA VALORADA DE L'OBRA
 TITULADA "ARRANJAMENT DE LES ESCALES DEL CASINO DE PERAMOLA'".
 
-010415 -E
 
 <!-- pàgina 57 -->
 
@@ -2906,7 +2857,6 @@ distribuides juntament amb la convocatòria, de les sessions anteriors seguents:
 
 - Sessió ordinària de data 11 d'abril de 2011 (núm. 4/2011).
 
-010416 -E
 
 <!-- pàgina 58 -->
 
@@ -2961,7 +2911,6 @@ la taxa de la llicència d'obres a dalt esmentada, la secretària li pregunta a 
 Pallarès si vol aprovar la taxa per Decret de l'Alcaldia. L'alcalde Sr. Pallarès li respon
 que si, que ja l'aprovarà per Decret. ".
 
-010417 -E
 
 <!-- pàgina 59 -->
 
@@ -3015,7 +2964,6 @@ polígon 505 parcel:la 6 d'aquest municipi (Expedient núm. 5/2011).
 
 Atès l'informe tècnic data 28 de març de 2011, subscrit per l'arquitecte
 
-010413 -E
 
 <!-- pàgina 60 -->
 
@@ -3123,7 +3071,6 @@ són.":
 hi ha de dir : "L'Alcalde Sr. Pallarès li respon que cadascú té la seva manera de
 fer, que de diners no se'n ha tirat cap, que s'han fet coses. Que ell creu que els
 
-010420 -E
 
 <!-- pàgina 62 -->
 
@@ -3177,7 +3124,6 @@ se'n presentin s'entendrà aprovada definitivament.
 Segon.- Facultar l'alcalde Sr. Joan Pallarès Oliva per la signatura dels documents que
 siguin necessaris per fer efectius l'acord precedent.
 
-010421 -E
 
 <!-- pàgina 63 -->
 
@@ -3229,7 +3175,6 @@ Primer.- Sollicitar l'avançament de la contractació de l'actuació denominada
 "ARRANJAMENT DE LES ESCALES DEL CASINO DE PERAMOLA', inclosa dins del
 PUOSC per a l'any 2012.
 
-010422 -E
 
 <!-- pàgina 64 -->
 
@@ -3279,7 +3224,6 @@ d'execució per contracta, l'Ajuntament podria sufragar les despeses corresponen
 Donat que hi ha l'Ordre GRI/376/2002, de 4 de novembre, per la qual s'estableixen les
 bases generals per a l'atorgament d'ajuts als ens locals de Catalunya en situacions
 
-010423 -E
 
 <!-- pàgina 65 -->
 
@@ -3335,7 +3279,6 @@ quals confronta amb el terme municipal, havent-se rebut un total de 21 informes 
 V. En total s'han formulat 24 al-legacions i 2 escrits fora de termini. D'aquestes han
 estat estimades 12 (46,15 90), estimades en part 12 (46,15 20) i desestimades 2 (7,69
 
-010424 -E
 
 <!-- pàgina 66 -->
 
@@ -3387,7 +3330,6 @@ qualificat, no procedeix la interposició de cap tipus de recurs.
 
 A continuació es sotmet a debat la proposta de l'alcaldia.
 
-010423 -E
 
 <!-- pàgina 67 -->
 
@@ -3437,7 +3379,6 @@ del Ple per tal que el plenari pugui aprovar l'acta o no, tal icom marca la llei
 diu al Sr. Roca que si vol que hi consti alguna cosa concreta que li digui ara que vol
 que hi consti literalment i que ella ho farà constar.
 
-010426 -E
 
 <!-- pàgina 68 -->
 
@@ -3491,7 +3432,6 @@ tercers.
 
 - El termini per iniciar les obres serà d'un any i de tres per acabar-les.
 
-010427 -E
 
 <!-- pàgina 69 -->
 
@@ -3544,7 +3484,6 @@ estrictament al contingut de la normativa aplicable.
 - La llicència caducarà sense necessitat de cap comunicació per part de l'Ajuntament
 si s'ultrapassen els terminis assenyalats a les condicions particulars de la Llicència.
 
-0104283 -E
 
 <!-- pàgina 70 -->
 
@@ -3595,7 +3534,6 @@ obres resultants de la construcció d'un "Habitatge unifamiliar aillat" (Exp. 12
 Segons el certificat de final d'obra expedit pel tècnic director, les Obres estan
 acabades.
 
-0104293 -E
 
 <!-- pàgina 71 -->
 
@@ -3647,7 +3585,6 @@ Ple ordinari pel dia 2 de maig de 2011.
 
 Examinats s'aproven, per unanimitat, els pagaments i les factures seguents:
 
-010430 -E
 
 <!-- pàgina 72 -->
 
@@ -3699,7 +3636,6 @@ La direcció del projecte d'intervenció arqueològica corre a càrrec de Carles
 
 llicenciat en Geografia i Història per la Universidad Nacional de Educación a Distancia l'any
 
-010431 -E
 
 <!-- pàgina 73 -->
 
@@ -3750,7 +3686,6 @@ individuals amb l'objectiu d'ordenar, interpretar i, en la mesura de les possibi
 
 mètode, datar les successives etapes constructives de l'edifici.
 
-010432 -E
 
 <!-- pàgina 74 -->
 
@@ -3861,7 +3796,6 @@ un espai reomplert situat entre una tanca exterior que integra vestigis de difer
 
 mur nord de l'edifici del castell, on recentment s'hi ha descobert un trull. Concretament, es va
 
-010434 -E
 
 <!-- pàgina 76 -->
 
@@ -3908,7 +3842,6 @@ En aquesta fase es determinaria en línies generals l'actual distribució de l'i
 
 distribuidor, el gran celler cobert amb una ampla volta de perfil rebaixat i una residència amb
 
-010433 -E
 
 <!-- pàgina 77 -->
 
@@ -3959,7 +3892,6 @@ no l'havia vist.
 Demana la paraula el Sr. Tordesillas i diu que vol llegir un escrit que ha entrat avui al
 registre d'entrada de l'Ajuntament, i, a continuació, el llegeix. L'escrit és el seguent:
 
-010436 -E
 
 <!-- pàgina 78 -->
 
@@ -4006,7 +3938,6 @@ del precedent
 L'Alcalde Sr, Pallarès comenta que el pressupost presentat és per import de
 2.000,00 € IVA inclòs, pressupost que ell considera suficient donada
 
-010437 -E
 
 <!-- pàgina 79 -->
 
@@ -4055,7 +3986,6 @@ també que s'hagi trobat el projecte de Tragó.
 Reprèn la paraula el Sr. Tordesillas i comenta que en el planejament que hi havia
 sobre la taula fa quatre anys ja hi havia Can Boix com a sòl urbà. l, que no és per això
 
-010438 -E
 
 <!-- pàgina 80 -->
 
@@ -4074,7 +4004,6 @@ de la qual, com a secretària, n'estenc la present acta.
 La secretària Vist i plau
 L'alçgalde
 
-010433 -E
 
 <!-- pàgina 81 -->
 
@@ -4217,7 +4146,6 @@ La Secretària-Interventora assisteix amb la documentació que es refereix l'art
 36.2 del reglament d'organització, funcionament i règim jurídic de les corporacions
 locals.
 
-010442 -E
 
 <!-- pàgina 84 -->
 
@@ -4271,7 +4199,6 @@ Contestant Dolors Espluga Espluga, SÍ, HO PROMETO.
 Contestant Joan Puig Lopez, SÍ, HO PROMETO.
 Contestant Jaume Angrill Esteve, SÍ, HO PROMETO.
 
-010443 -E
 
 <!-- pàgina 85 -->
 
@@ -4327,7 +4254,6 @@ CANDIDATS VOTS OBTINGUTS
 Sr. Fermi Tordesillas Casals 2
 Sr. Joan Pallarès Oliva 5
 
-010444 -E
 
 <!-- pàgina 86 -->
 
@@ -4379,7 +4305,6 @@ acceptat, ara només els hi demana que si fan crítiques que aquestes siguin
 constructives. Exposa que el més important es tirar el municipi endavant amb el
 màxim de suport i amb la màxima comunicació que es pugui.
 
-0104453 -E
 
 <!-- pàgina 87 -->
 
@@ -4399,7 +4324,6 @@ acta amb el vistiplau del Sr. Alcalde-President.
 
 La secretària
 
-010446 -E
 
 <!-- pàgina 88 -->
 
@@ -4707,7 +4631,6 @@ de Lleida pel seu coneixement i efectes.
 A continuació se sotmet a debat la questió i no prenent ningú la paraula es
 procedeix a la votació.
 
-010452 -E
 
 <!-- pàgina 94 -->
 
@@ -4883,7 +4806,6 @@ PRO
 
 LO NS AA gan
 
-010456 -E
 
 <!-- pàgina 98 -->
 
@@ -4942,7 +4864,6 @@ APROVACIÓ DEFINITIVA.
 "REHABILITACIÓ Il AMPLIACIÓ D'UN TRAM DE LA XARXA DE CLAVEGUERAM DE
 PERAMOLA".
 
-0104317 -E
 
 <!-- pàgina 99 -->
 
@@ -5007,7 +4928,6 @@ del dia.
 
 1.- APROVACIÓ DE LES ACTES DE LES SESSIONS ANTERIORS.
 
-010458 -E
 
 <!-- pàgina 100 -->
 
@@ -5071,7 +4991,6 @@ Atès que en la tramitació de l'expedient s'ha observat el procediment establer
 l'article 20 de la Llei 3/2007, de 4 de juliol, d'obra pública, en relació amb els articles
 37 i concordats del Decret 179/1995, de 13 de juny, Reglament d'obres, activitats i
 
-010439 -E
 
 <!-- pàgina 101 -->
 
@@ -5131,7 +5050,6 @@ que aquí l'obra es podia fer millor perquè al mateix passar el tub s'havia de 
 tub de les aigues fecals i el tub de l'aigua de les teulades, però que no dóna el
 pressupost per fer-ho.
 
-0104640 -E
 
 <!-- pàgina 102 -->
 
@@ -5180,7 +5098,6 @@ DE PERAMOLA".
 
 Es proposa l'adjudicació del contracte per a l'execució de "REHABILITACIÓ I
 
-010464 -E
 
 <!-- pàgina 103 -->
 
@@ -5236,7 +5153,6 @@ concepte d'arquitecte municipal.
 Quart.- Notificar aquests acords a l'adjudicatari i a les empreses que no han resultat
 adjudicatàries.
 
-0104642 -E
 
 <!-- pàgina 104 -->
 
@@ -5296,7 +5212,6 @@ d'abril, reguladora de les bases del règim local, i el Decret Legislatiu 2/2003
 d'abril, pel qual s'aprova el text refós de la Llei municipal i de règim local de Catalunya,
 el Ple Municipal per unanimitat ACORDA:
 
-010443 -E
 
 <!-- pàgina 105 -->
 
@@ -5346,7 +5261,6 @@ obres.
 Aquest Ajuntament ha demanat pressupost a les empreses seguents, que s'ofereixen
 a executar l'esmentada obra pels preus i terminis d'execució que s'indiquen:
 
-010464 -E
 
 <!-- pàgina 106 -->
 
@@ -5402,7 +5316,6 @@ de juny de 2011) sobre el calendari de festes laborals de l'any 2012.
 Atès el que disposa l'article 37.2 de l'Estatut dels Treballadors i el que estableix
 l'article 46 del Reial Decret 2001/1983, de 28 de juliol.
 
-010463 -E
 
 <!-- pàgina 107 -->
 
@@ -5456,7 +5369,6 @@ do PROSSUDORI INICIAL 2 eimieeneasommnonnannymansimmt 812.181,71
 - Pressupost definitiu ....................4.2222ai aeri. 882.204,25
 - DIES lRCONEQUÈS .....................oouoee.ooummnaainamianraaaraararanras EESEESSEE: 648.548,74
 
-010466 -E
 
 <!-- pàgina 108 -->
 
@@ -5560,7 +5472,6 @@ per acabar-les.
 Donat el que es disposa a l'article 189 del Decret Legislatiu 1/2010, de 3 d'agost, pel
 qual s'aprova el Text refós de la Llei d'urbanisme, pel que fa a les pròrrogues.
 
-0104693 -E
 
 <!-- pàgina 110 -->
 
@@ -5612,7 +5523,6 @@ hagi aportat la documentació requerida, d'acord amb el estableix l'article 92.1
 30/1992, de 26 de novembre, de règim jurídic de les administracions públiques i del
 procediment administratiu comú, modificada per la Llei 4/1999, de 13 de gener, el Ple
 
-01046493 -E
 
 <!-- pàgina 111 -->
 
@@ -5662,7 +5572,6 @@ Text refós de la Llei d'urbanisme.
 
 Tercer.- FIXAR les seguents condicions particulars de la llicència:
 
-010470 -E
 
 <!-- pàgina 112 -->
 
@@ -5715,7 +5624,6 @@ Segon.- FIXAR les seguents condicions generals de la llicència:
 ser invocada per a excloure o disminuir la responsabilitat civil o penal en que pugui
 incorre el seu titular.
 
-010471 -E
 
 <!-- pàgina 113 -->
 
@@ -5766,7 +5674,6 @@ d'aquest municipi (Expedient núm. 17/2011).
 Atès l'informe tècnic de data 22 de juny de 2011, subscrit per l'Arquitecte municipal Sr.
 Josep Coma i Solé que informa favorablement l'atorgament de la llicència d'obres.
 
-010472 -E
 
 <!-- pàgina 114 -->
 
@@ -5818,7 +5725,6 @@ anteriors.
 Sisè.- FER PÚBLICS aquests acords a través del tauler d'anuncis de la casa
 consistorial.
 
-016473 -E
 
 <!-- pàgina 115 -->
 
@@ -5869,7 +5775,6 @@ Tercer.- FIXAR les seguents condicions particulars de la llicència:
 construcció. Les deixalles es disposaran en contenidors adients i es traslladaran
 periòdicament a abocadors controlats.
 
-010474 -E
 
 <!-- pàgina 116 -->
 
@@ -5922,7 +5827,6 @@ autoritzada.
 
 Per tot això, per unanimitat, S'ACORDA:
 
-010475 -E
 
 <!-- pàgina 117 -->
 
@@ -5974,7 +5878,6 @@ unitats.
 Finalment es procedeix a la votació. El Ple, per unanimitat, aprova la proposta
 d'alcaldia en idèntics termes en els que ha estat formulada.
 
-0104746 -E
 
 <!-- pàgina 118 -->
 
@@ -6025,7 +5928,6 @@ contractat en el present acord, ja Sigui per incompliment de les obligacions del
 cessionari o per raons d'interès públic, amb el preavís d'un mes d'antel'lació, sense
 que el cessionari tingui dret a indemnització de cap tipus per aquesta raó.
 
-010477 -E
 
 <!-- pàgina 119 -->
 
@@ -6124,7 +6026,6 @@ ambiental base de tal manera que l'establiment haurà de dur a terme cada sis
 
 Segon.- Notificar la present resolució a l'interessada.
 
-010479 -E
 
 <!-- pàgina 121 -->
 
@@ -6172,7 +6073,6 @@ seguent:
 
 "Atès que l'Ajuntament de Peramola està interessat en la realització de l'obra "Neteja
 
-017450 -E
 
 <!-- pàgina 122 -->
 
@@ -6235,7 +6135,6 @@ personal laboral amb caràcter no permanent — Socorrista aquàtic.
 
 - — Decret de l'Alcaldia núm. 25/2011, de data 20 de juny de 2011, de contractació de
 
-010451 -E
 
 <!-- pàgina 123 -->
 
@@ -6297,7 +6196,6 @@ S.L.
 
 PELLICER INFORMÀTICA, S.L. 1120 41,87 €
 
-010452 -E
 
 <!-- pàgina 124 -->
 
@@ -6411,7 +6309,6 @@ Subdirector d'Urbanisme, bàsicament pel planejament, per què ell és qui està
 directament a l'aprovació a Lleida, i va dir que ho volia veure. Informa a més que
 les al-legacions s'han contestat totes i que estan totes enviades, i que, a més,
 
-0104863 -E
 
 <!-- pàgina 125 -->
 
@@ -6466,7 +6363,6 @@ fer de cap més manera. Demana la paraula el Sr. Lopez i diu que es va invertint
 diners allà, i que ell entén que s'ha d'arranjar i que i està d'acord, però que
 s'hauria de posar com a condició que els del Casino es comprometen a que
 
-0104584 -E
 
 <!-- pàgina 126 -->
 
@@ -6497,7 +6393,6 @@ cals,
 
 a
 
-010453 -E
 
 <!-- pàgina 127 -->
 
@@ -6557,7 +6452,6 @@ DE DELIMITACIÓ ENTRE EL NOSTRE MUNICIPI I EL DE LA BARONIA DE RIALB (MM-281/b).
 6.- FITACIÓ DE LA DELIMITACIÓ ENTRE EL NOSTRE MUNICIPI I EL DE LA BARONIA DE RIALB
 (MM-281/b).
 
-0104586 -E
 
 <!-- pàgina 128 -->
 
@@ -6611,7 +6505,6 @@ Roser Roca per la seva dedicació a l'educació dels joves del municipi durant 5
 
 Acte seguit, la presidència obra la sessió i es passen a tractar els assumptes inclosos
 
-010487 -E
 
 <!-- pàgina 129 -->
 
@@ -6660,7 +6553,6 @@ Vist l'expedient format per la devolució de la fiança constituida per l'empres
 l FILLS, S.A., per respondre de l'obra "URBANITZACIÓ DEL CARRER DE SANT
 MIQUEL".
 
-010458 -E
 
 <!-- pàgina 130 -->
 
@@ -6711,7 +6603,6 @@ Primer.- Acceptar les condicions per a la concessió d'aigues públiques de l'ex
 Segon.- Comunicar aquest acord a la Confederació Hidrogràfica de l'Ebre als efectes
 oportuns.
 
-010459 -E
 
 <!-- pàgina 131 -->
 
@@ -6764,7 +6655,6 @@ proposta de l'Alcaldia en idèntics termes als que ha estat formulada.
 6.- FITACIÓ DE LA DELIMITACIÓ ENTRE EL NOSTRE MUNICIPI I EL DE LA
 BARONIA DE RIALB (MM-281/b).
 
-017440 -E
 
 <!-- pàgina 132 -->
 
@@ -6877,7 +6767,6 @@ Donat que l'objecte de dit Conveni és la determinació dels compromisos que ha
 d'assumir cadascun dels ajuntaments per a l'execució de l'actuació: contractació d'un
 agent d'ocupació i desenvolupament local (AODL).
 
-010492 -E
 
 <!-- pàgina 134 -->
 
@@ -6931,7 +6820,6 @@ Atès que la Resolució EMO/1467/2011, de 8 de juny, publicada al Diari Oficial 
 Generalitat de Catalunya núm. 5902 de 17 de juny de 2011, obre la convocatòria de
 subvencions per als programes de desenvolupament local.
 
-016443 -E
 
 <!-- pàgina 135 -->
 
@@ -6981,7 +6869,6 @@ DESENVOLUPAMENT LOCAL: PROJECTES DE FOMENT DE
 DESENVOLUPAMENT LOCAL: JORNADA: "UN TASTET DEL SUD DE L'ALT
 URGELL".
 
-010494 -E
 
 <!-- pàgina 136 -->
 
@@ -7034,7 +6921,6 @@ El Conseller de Cultura de la Generalitat de Catalunya va resoldre, en data 5 d'
 de 2010, concedir a l'Ajuntament de Peramola una subvenció per import de 15.000,00
 €, per a l'execució d'obres de restauració i conservació d'immobles de notable valor
 
-0106495 -E
 
 <!-- pàgina 137 -->
 
@@ -7085,7 +6971,6 @@ Preu del contracte 27.303,60 € (134 (2)
 Segon.- Aplicar la despesa de 27.303,60 € amb càrrec a la partida número 3/619 del
 pressupost de l'exercici 2011.
 
-0104094 -E
 
 <!-- pàgina 138 -->
 
@@ -7136,7 +7021,6 @@ actuació, executant-se l'obra l'any 2012.
 
 Atès que l'Ajuntament no disposa de cap altra font de finançament per fer front a la
 
-010497 -E
 
 <!-- pàgina 139 -->
 
@@ -7187,7 +7071,6 @@ aportat la documentació requerida, d'acord amb el estableix l'article 92.1 de l
 procediment administratiu comú, modificada per la Llei 4/1999, de 13 de gener, el Ple
 per unanimitat dels membres presents ACORDA:
 
-010493 -E
 
 <!-- pàgina 140 -->
 
@@ -7239,7 +7122,6 @@ A continuació es sotmet a debat la proposta de l'alcaldia i no prenent ningú l
 es procedeix a la votació. El Ple per unanimitat dels membres presents aprova la
 proposta de l'Alcaldia en idèntics termes als que ha estat formulada.
 
-0104439 -E
 
 <!-- pàgina 141 -->
 
@@ -7290,7 +7172,6 @@ tercers.
 
 - El termini per iniciar les obres serà d'un any i de tres per acabar-les.
 
-010500 -E
 
 <!-- pàgina 142 -->
 
@@ -7398,7 +7279,6 @@ incorre el seu titular.
 
 - L'ample mínim del nou traçat de camí ha d'ésser de 4 metres.
 
-010502 -E
 
 <!-- pàgina 144 -->
 
@@ -7456,7 +7336,6 @@ incorre el seu titular.
 - Només es podran realitzar les obres sol'licitades, l'execució de les quals s'ajustarà
 estrictament al contingut de la normativa aplicable.
 
-010503 -E
 
 <!-- pàgina 145 -->
 
@@ -7573,7 +7452,6 @@ PUBLICACIONS
 LAICCONA 833 - ANALÍTIQUES PISCINA 116,86 €
 IMPREMTA l ARTS GRÀFIQUES OLIANA — 44,62 - TALONARIS PISCINES 51,92€
 
-010505 -E
 
 <!-- pàgina 147 -->
 
@@ -7640,7 +7518,6 @@ coses, però que Sí que es podran discutir entre altres coses zones verdes, els
 pisos socials, ja que sortirà la llei Omnibus que en principi sembla que canviarà
 la regulació de certes coses de les zones urbanes.
 
-010506 -E
 
 <!-- pàgina 148 -->
 
@@ -7698,7 +7575,6 @@ Primer.- Manifestar el rebuig a les sentències del Tribunal Suprem espanyol, i 
 sentència del Tribunal Superior de Justícia de Catalunya, que posen el perill el
 sistema d'immersió lingúística als centres educatius de Catalunya.
 
-010507 -E
 
 <!-- pàgina 149 -->
 
@@ -7735,7 +7611,6 @@ de la qual, com a secretària, n'estenc la present acta.
 La secretària Visti plau
 L'alcalde
 
-010808 -E
 
 <!-- pàgina 150 -->
 

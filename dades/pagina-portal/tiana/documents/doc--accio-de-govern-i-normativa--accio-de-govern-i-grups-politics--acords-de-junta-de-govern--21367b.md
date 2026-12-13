@@ -46,7 +46,6 @@ JGL080921
 
 <!-- pàgina 2 -->
 
-JGL080921 
 
 # **11.CONTRACTE MENOR CONTROL MANTENIMENT INFORMÀTIC.** 
 
@@ -72,7 +71,6 @@ JGL080921
 
 <!-- pàgina 3 -->
 
-JGL080921 
 
 <mark>IVA) a ASSOCIACIÓ BENESTAR I DESENVOLUPAMENT  amb CIF G59435180, per la intervenció preventiva a la Festa Majors 2021. (Exp.2415/21)</mark> 
 
@@ -94,7 +92,6 @@ JGL080921
 
 <!-- pàgina 4 -->
 
-JGL080921 
 
 - Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48011 “Ajuts Socials Habitatge”, una despesa de 147,52 euros per l'ajut de subministrament d'aigua. (Exp. 2256/21) 
 
@@ -120,7 +117,6 @@ JGL080921
 
 <!-- pàgina 5 -->
 
-JGL080921 
 
 La Junta de Govern Local, a la sessió celebrada el dia 16 d'octubre de 2020 va acordar: 
 
@@ -144,7 +140,6 @@ Vist l'informe de l'Àrea d'Esports on proposa es porti a terme la segona pròrr
 
 <!-- pàgina 6 -->
 
-JGL080921 
 
 - L’adjudicatari, sempre que hi hagi activitat esportiva i/o li sigui requerit, ha d'estar present a la instal·lació (a excepció de l'activitat esportiva realitzada per l'Institut Tiana). 
 
@@ -174,7 +169,6 @@ Atès que la Junta de Govern Local a la sessió celebrada el dia 5 de maig va ac
 
 <!-- pàgina 7 -->
 
-JGL080921 
 
 _=” 1.- Aprovar els plecs de clàusules administratives i tècniques que hauran de regir la licitació per a la contractació del servei de "Suport a la gestió del procés de pressupostos participatius 2021", segons text que consta a l'expedient._ 
 
@@ -214,7 +208,6 @@ Fundació Pia Autònoma “Institut Pere Tarrés d’educació en l’esplai” 
 
 <!-- pàgina 8 -->
 
-JGL080921 
 
 Vist l’informe de l’àrea corresponent , s’acorda: 
 
@@ -248,7 +241,6 @@ _Després de visita a l'espai, s'ha comprovat que hi ha una taula localitzada a 
 
 <!-- pàgina 9 -->
 
-JGL080921 
 
 _Respecte a l'altre taula situada a la vorera del carrer del carrer del Centre (taula 3), al ser un carrer de plataforma única s'ha de comprovar i marcar en el plànol que es respecten els següents espais:_ 
 
@@ -278,7 +270,6 @@ Autoritzar a la Vermuteria Can Pau, de la qual és titular el Sr. xxx, la instal
 
 <!-- pàgina 10 -->
 
-JGL080921 
 
 # **9.- CONTRACTE MENOR MATERIAL CÀMERES SEGURETAT.** 
 
@@ -304,7 +295,6 @@ Atès que segon resulta de l’informe dels serveis tècnics municipals que cons
 
 <!-- pàgina 11 -->
 
-JGL080921 
 
 # **11.CONTRACTE MENOR CONTROL MANTENIMENT INFORMÀTIC.** 
 

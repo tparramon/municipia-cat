@@ -63,11 +63,9 @@ Página 1 de 8
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **Certificat_acord _codi_conducta** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -104,15 +102,12 @@ Es proposa al ple de la Corporació l’adopció dels següents:
 
 Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèfon 93 801 03 29 Fax 93 801 08 17  a/e torre@diba.cat 
 
-Página 2 de 8
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **Certificat_acord _codi_conducta** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -161,15 +156,12 @@ Aquest codi dona compliment al mandat previst en l’article 55.3 de la Llei 19/
 
 Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèfon 93 801 03 29 Fax 93 801 08 17  a/e torre@diba.cat 
 
-Página 3 de 8
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **Certificat_acord _codi_conducta** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -218,15 +210,12 @@ Les persones subjectes a l’àmbit d’aplicació d’aquest codi han d’actua
 
 Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèfon 93 801 03 29 Fax 93 801 08 17  a/e torre@diba.cat 
 
-Página 4 de 8
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **Certificat_acord _codi_conducta** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -267,15 +256,12 @@ Codi per a validació: **77586-XA89R-ZRW8G** Data d'emissió: **20 de Març de 2
 
    - Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèfon 93 801 03 29 Fax 93 801 08 17  a/e torre@diba.cat 
 
-Página 5 de 8
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **Certificat_acord _codi_conducta** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -310,11 +296,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **Certificat_acord _codi_conducta** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -361,11 +345,9 @@ Les funcions d’aquest mecanisme de control intern són:
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **Certificat_acord _codi_conducta** 
 
-SIGNATURES 
 
 ESTAT 
 

@@ -58,9 +58,7 @@ Fax: 972503375 -2-
 
 <!-- pàgina 3 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 
-NORMES URBANÍSTIQUES
 CAPÍTOL PRIMER: DISPOSICIONS GENERALS pam 18)
 ART.1 OBJECTE I ÀMBIT DE LES NORMES SUBSIDIÀRIES 19
 ART.2 VIGÈNCIA I REVISIÓ LES NORMES SUBSIDIÀRIES 19
@@ -111,13 +109,10 @@ D'ORDENACIÓ 22
 1. PARÀMETRES CORRESPONENTS A LA FORMA DE L'ESPAI PÚBLIC 2
 
 CARLES MODOLELL Il PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -3-
 
 <!-- pàgina 4 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 
-NORMES URBANÍSTIQUES
 
 ART.34 ALINEACIÓ DE VIAL
 
@@ -182,7 +177,6 @@ ART. 72 COMPOSICIÓ
 ART. 73 USOS
 
 CARLES MODOLELL Il PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -4-
 
 30
 3
@@ -196,9 +190,7 @@ NH
 
 <!-- pàgina 5 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 
-NORMES URBANÍSTIQUES
 ART.74 ENDERROCS 33
 ZONA 3. URBANA 34
 ART. 75 DEFINICIÓ I OBJECTE 34
@@ -258,7 +250,6 @@ Fax: 972503375
 
 NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORPÀ. TEXT REFÓS-OCTUBRE 2005
 
-NORMES URBANÍSTIQUES
 ÀMBIT IER. UNITAT D'ACTUACIÓ 1 (UA-1) 44
 ART. 99 DISTRIBUCIÓ DE SUPERFÍCIES I PERCENTATGES 44
 ART. 100 EDIFICABILITAT I DENSITAT 44
@@ -307,13 +298,10 @@ ART. 126 DENSITAT D'HABITATGES 55
 ART. 127 PARÀMETRES I CONDICIONS A RESPECTAR PER LES EDIFICACIONS 55
 
 CARLES MODOLELL Il PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -6-
 
 <!-- pàgina 7 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 
-NORMES URBANÍSTIQUES
 ART. 128 USOS 55
 APARTAT CINQUÈ.- RÈGIM DE SÒL NO URBANITZABLE 55
 SUBAPARTAT IER. DISPOSICIONS GENERALS 55
@@ -362,13 +350,10 @@ ART. 163 CLASSIFICACIÓ 68
 ART. 164 LIMIFACIONS DE L'ÚS INDUSTRIAL 69
 
 CARLES MODOLELL l PARERA Arquitecte Ç/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -7-
 
 <!-- pàgina 8 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 
-NORMES URBANÍSTIQUES
 CAPÍTOL QUART: GESTIÓ I EXECUCIÓ DEL PLANEJAMENT 70
 APARTAT PRIMER.- DESENVOLUPAMENT DEL PLANEJAMENT Tm
 SUBAPARTAT IER.- DISPOSICIONS GENERALS "0
@@ -419,12 +404,9 @@ ART. 201 LLICÈNCIA PER A ENDERROCS 85
 ART. 202 LLICÈNCIA DE TANCAMENT DE PARCEL.LES 86
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -8-
 
 <!-- pàgina 9 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 ART. 203 LLICÈNCIA DE TALA D'ARBRES 86
 ART. 204 LLICÈNCIA D'ACTIVITATS EXTRACTIVES 86
@@ -433,7 +415,6 @@ PRIMERA 88
 SEGONA 88
 
 CARLES MOROLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 910794
-Fax: 972503375 -9-
 
 set
 Ll pal ue
@@ -441,7 +422,6 @@ pr
 
 <!-- pàgina 10 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 
 CAPÍTOL PRIMER: DISPOSICIONS GENERALS ———
 
@@ -453,7 +433,6 @@ Art. 2
 
 Art. 3
 
-NORMES URBANÍSTIQUES
 
 Objecte i àmbit de les Normes Subsidiàries:
 
@@ -506,12 +485,9 @@ consequència del creixement econòmic i social o per disposició
 legal.
 
 CARLES MODOLELL. Il PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -10-
 
 <!-- pàgina 11 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 d. Sempre que, a criteri de la corporació Municipal, sigui convenient
 per motius econòmics o socials justificats.
@@ -570,8 +546,6 @@ Fax: 972503375 a dE
 
 <!-- pàgina 12 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 4. Així mateix, l'Ajuntament, previ informe favorable de la Comissió
 Provincial d'Urbani , podrà ocupar temporalment terrenys per a usos
@@ -628,12 +602,9 @@ Ordenació i gestió general.
 NRGoGNA
 
 CARLES MODOLELL li PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -12-
 
 <!-- pàgina 13 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 7 Interpretació dels documents de les Normes Subsidiàries
 
@@ -697,12 +668,9 @@ A AaA0QOoONDGQUNUBRG N- OC
 Mo
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -13-
 
 <!-- pàgina 14 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 CAPÍTOL SEGON: RÈGIM URBANÍSTIC DEL SÒL
 
@@ -755,12 +723,9 @@ règim urbanístic uniforme.
 paràmetres edificatoris, encara que l'extensió sigui uniforme i contínua.
 
 CARLES MODOLELL l PARERA Arquitecte Ç/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -14-
 
 <!-- pàgina 15 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 10 Titularitat dels sistemes
 
@@ -812,7 +777,6 @@ Aparcaments C10
 Canalitzacions i xarxa fluvial D
 
 CARLES MODOLELL Il PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -15-
 
 e
 e
@@ -875,8 +839,6 @@ dl
 
 <!-- pàgina 16 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Subapartat 1er. Sistema viari —
 
@@ -924,12 +886,9 @@ sempre respectant els mínims que s'indiquen en l'apartat 1. d'aquest
 article.
 
 CARLES MODOLELL I PARERA Arquitecte Ç/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -16-
 
 <!-- pàgina 17 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 3. En la projecció de la xarxa viària i les seves característiques es tindrà en
 compte i serà d'obligat compliment tot allò que s'indica en la Llei sobre
@@ -975,7 +934,6 @@ circs, festes) però mai per a usos privats ni tan sols de pas o d'accès a
 finques privades.
 
 CARLES MODOLELL i PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -17-
 
 <!-- pàgina 18 -->
 
@@ -1024,12 +982,9 @@ pou de captació d'aigua, el dipòsit d'emmagatzament d'aigua potable i
 la depuradora d'aigjes residuals.
 
 CARLES MODOLELL l PARERA Arquitecte Ç/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -18-
 
 <!-- pàgina 19 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 23 Cementiris
 
@@ -1078,12 +1033,9 @@ plans i projecte realitzats aprovats, previ informe de l'organisme
 corresponent.
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -19-
 
 <!-- pàgina 20 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 27 Usos
 
@@ -1138,8 +1090,6 @@ Fax: 972503375 -20 -
 
 <!-- pàgina 21 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 30 Determinació de sistemes en sòl urbà
 
@@ -1190,12 +1140,9 @@ apartat en tot el que no sigui reglamentat directament pels Plans Parcials
 que li modifiquin la categoria de sòl.
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -21-
 
 <!-- pàgina 22 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 3. Les normes d'aquest apartat s'aplicaran al sòl urbà en concordança
 amb el que determinen els plànols de "Zonificació General", tot seguint
@@ -1244,12 +1191,10 @@ Art. 36 Ample de carrer
 vial. En el casc antic la mida és puntual per a cada façana o parcel.la i
 
 CARLES MODOLELL I PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -22-
 
 <!-- pàgina 23 -->
 
 NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT RE FÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 s'estableix com la distància més curta entre façanes — parcel.les
 enfrontades.
@@ -1304,7 +1249,6 @@ línia paral.lela a la façana principal per aquest punt, tot i tenint en compte
 el que s'indica en el punt 3 d'aquest article.
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -23-
 
 o
 0
@@ -1367,7 +1311,6 @@ L ds
 
 <!-- pàgina 24 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 NORMES URBANISTIQUES
 
 Si la rasant es modifiqués, l'alçada es mesurarà des de la situació més
@@ -1416,12 +1359,9 @@ d'edificació s'estableix especificament per a cada zona.
 planta baixa i a efectes de separacions a límits de parcel.la.
 
 CARLES MODOLELL l PARERA Arquitecte Ç/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -24-
 
 <!-- pàgina 25 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 4. Els cossos sortints tancats i la part tancada dels cossos sortints
 semitancats, aquella que no queda oberta per tots costats a partir d'un
@@ -1472,12 +1412,9 @@ Art. 47 llla
 És la superfície de sòl urbà delimitada per alineacions de vial contigúes.
 
 CARLES MODOLELL Il PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -25-
 
 <!-- pàgina 26 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 48 Pati interior d'illa
 És l'espai lliure, total o parcialment, d'edificació, resultant d'aplicació a
@@ -1529,12 +1466,9 @@ deduits els sòls de cessió obligatòria a cada illa, solar, parcel.la, unitat
 d'actuació o sector de planejament.
 
 CARLES MODOLELL I PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -26-
 
 <!-- pàgina 27 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 4. S'entén per intensitat d'edificació per parcel.la l'índex resultant de dividir
 la superfície de sostre edificable màxim permès a la parcel.la per la seva
@@ -1592,8 +1526,6 @@ Fax: 972503375 EC idc
 
 <!-- pàgina 28 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 56 Planta pis
 
@@ -1634,12 +1566,9 @@ edificatòries motivades per les profunditats edificables, separacions
 d'edificacions i delimitacions pròpies de la zonificació general.
 
 CARLES MODOLELL Il PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -28-
 
 <!-- pàgina 29 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 60 Delimitació gràfica
 
@@ -1697,12 +1626,9 @@ Societat La Concòrdia.
 DEoONGQUPRGNA
 
 CARLES MODOLELL i PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -29-
 
 <!-- pàgina 30 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 13. Ca l'Aniol.
 
@@ -1754,11 +1680,9 @@ d'acord amb l'article 181 de la Llei del Sòl, que porti a terme les obres
 necessàries per a la conservació de l'immoble en el termini que es
 
 CARLES MODOLELL l PARERA Arquitecte CJ. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -30-
 
 <!-- pàgina 31 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 NORMES URBANISTIQUES
 
 determini. Si, esgotat el termini, el propietari no hagués executat les
@@ -1807,11 +1731,9 @@ ser del 100599.
 3. En aquesta zona no es fixa ni parcel.la ni façana mínima.
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -31-
 
 <!-- pàgina 32 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 NORMES URBANISTIQUES
 
 Art. 70 Alçades d'edificació i nombre de plantes.
@@ -1864,12 +1786,9 @@ En el cas de coberta plana a línia de façana es formaran murets cecs o
 balustrades amb les alçades màximes indicades en l'article 37.2 c.
 
 CARLES MODOLELL l PARERA Arquitecte Ç/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -32-
 
 <!-- pàgina 33 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 7. Queden expressament prohibits per a façanes i mitgeres totals o
 parcials, els materials constructius i d'acabats exteriors seguents:
@@ -1934,12 +1853,9 @@ simultàniament es produeix la tramitació i obtenció de llicència d'obra
 nova en la quat es fixarà un termini d'execució d'acord amb l'article 43
 
 CARLES MODOLELL l PARERA Arquitecte Ç/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -33-
 
 <!-- pàgina 34 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 de la Llei d'Adequació de l'Ordenament Urbanístic de Catalunya (Llei
 3/1984 de 9/1/1984).
@@ -1990,12 +1906,9 @@ casos.
 com a màxim.
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -34-
 
 <!-- pàgina 35 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 78 Cossos sortints
 
@@ -2045,12 +1958,9 @@ queda grafiada i acotada per a cada cas en els plànols C.a: C.b i C.c
 "Zonificació General".
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -35-
 
 <!-- pàgina 36 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 82 Alçades d'edificació
 
@@ -2103,14 +2013,11 @@ S'estableixen les seguents subzones en funció de la grandària de les
 parcel.les:
 
 CARLES MODOLELL Il PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -36-
 
 de Girona
 
 <!-- pàgina 37 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Qualificació Parcel.la mínima
 Subzona a Intensiva 400 mf
@@ -2159,12 +2066,9 @@ La resta fins a un màxim de 2,40 mts. pot ésser amb elements
 Calats i/o jardineria.
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -37-
 
 <!-- pàgina 38 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 g. Queda expressament prohibit a totes les subzones adossar a les
 partions laterals qualsevol tipus d'edificació, sigui principal com
@@ -2211,13 +2115,10 @@ Secundària a resta
 límits parcel.la 3 3 3
 
 CARLES MODOLELL I PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -38-
 
 <!-- pàgina 39 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 
-NORMES URBANÍSTIQUES
 
 Zona 6. Residencial en filera
 
@@ -2285,8 +2186,6 @@ Fax: 9/2503375 - 39 -
 
 <!-- pàgina 40 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 94 Usos
 S'admet l'ús residencial unifamiliar, comercial i d'oficines en planta
@@ -2324,12 +2223,10 @@ haver-hi cossos sortints de cap tipus i els elements sortints de la
 mateixa es regiran segons l' article 43. de les Normes Subsidiàries.
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -40-
 
 <!-- pàgina 41 -->
 
 NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÒS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Apartat E. Edificabilitat
 
@@ -2377,8 +2274,6 @@ Fax: 972503375 -44i-
 
 <!-- pàgina 42 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 3. En aquells supòsits en que l' edificació està alineada a vial , no podrà
 haver-hi cossos sortints de cap tipus i els elements sortints de la
@@ -2425,12 +2320,9 @@ cessions s'efectuaran segons indica en l'article 16 de la Llei
 d'Adequació de l'Ordenament Urbanístic de Catalunya.
 
 CARLES MODOLELL Il PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -42-
 
 <!-- pàgina 43 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 97 Aplicació de la Normativa a les Unitats d'Actuació i Pla Especial
 
@@ -2470,8 +2362,6 @@ Fax: 972503375 43.
 
 <!-- pàgina 44 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Àmbit 1er. Unitat d'actuació 1 (UA-1)
 
@@ -2506,8 +2396,6 @@ Fax: 972503375 - 44 -
 
 <!-- pàgina 45 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Àmbit 2on. Unitat d'actuació 2 (UA-2)
 
@@ -2543,12 +2431,9 @@ Densitat d'habitatges 16,00
 (Hab/Ha)
 
 CARLES MODOLELL l PARERA Arquitecte Ç/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -45-
 
 <!-- pàgina 46 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 103 i 104.- Unitat d' actuació 3 (UA-3)
 
@@ -2593,7 +2478,6 @@ Fax: 972503375 - 46 -
 
 Apartat B.. Àmbit 4art. Unitat d'actuació 3- (UA3-2)
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 
 NORMES
 
@@ -2640,7 +2524,6 @@ Fax: 972503375
 
 <!-- pàgina 48 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 
 Apartat C.. Àmbit 5è.
 
@@ -2692,8 +2575,6 @@ Fax: 972503375
 
 <!-- pàgina 49 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Àmbit 6è.
 
@@ -2730,8 +2611,6 @@ rià Pujolar 20 17600 Figueres. Tel: 972 510794
 
 <!-- pàgina 50 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Àmbit 7è.
 
@@ -2784,7 +2663,6 @@ rià Pujolar 20 17600 Figueres. Tel: 972 510794
 
 <!-- pàgina 51 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 NORMES URBANISTIQUES
 
 Art. 110 Determinacions del Planejament en sòl urbanitzable
@@ -2837,11 +2715,9 @@ jardins urbans, dotacions socials i culturals, escoles i guarderies, i
 altres serveis públics, d'acord amb els estàndards de la Llei del
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -51-
 
 <!-- pàgina 52 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 NORMES URBANISTIQUES
 
 Sòl, i els que, específicament per a cada zona, s'estableixen en
@@ -2892,7 +2768,6 @@ Zona 7. Creixement residencial (7).
 Zona 8. Polígon tolerància industrial (8).
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -52-
 
 <!-- pàgina 53 -->
 
@@ -2956,7 +2831,6 @@ e
 e
 LJ
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 NORMES URBANISTIQUES
 
 Subapartat 2on. Disposicions relatives a les zones en sòl urbanitzable
@@ -3003,8 +2877,6 @@ Fax: 972503375 .53-
 
 <!-- pàgina 54 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 121 Paràmetres i condicions a respectar per les edificacions
 1. Les edificacions seran d'ús unifamiliar aillat.
@@ -3046,12 +2918,9 @@ c/Parcs i jardins: 1094
 d/ Equipaments en general: 496
 
 CARLES MODOLELL. I PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -54-
 
 <!-- pàgina 55 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 125 Edificabilitat
 
@@ -3102,13 +2971,10 @@ terme municipal no precisa de més sòl apte per urbanitzar, són objecte
 de protecció per tal de mantenir els seus valors actuals.
 
 CARLES MODOLELL I PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -56-
 
 <!-- pàgina 56 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 
-NORMES URBANÍSTIQUES
 
 En els plànols n. 3.1, 3.2, 3.3, 3.4, 3.5, 3.6 i 3.7 "Estructura del Territori
 Municipal" a escala 1/5000 d'aquestes Normes Subsidiàries, queden
@@ -3164,12 +3030,9 @@ Zona 9. Agrícola-Ramader (9)
 Zona 10. Forestal (10)
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -56-
 
 <!-- pàgina 57 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Zona 11. Espais protegits (11)
 
@@ -3221,12 +3084,9 @@ agrícoles i ramaders i els espais arbrats confrontants que formen el
 seu entorn es conservaran. Podran realitzar obres de consolidació,
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -57-
 
 <!-- pàgina 58 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 conservació i millorament, així com d'ampliació. Les obres
 d'ampliació se subjectaran a les condicions arquitectòniques de
@@ -3291,7 +3151,6 @@ LE, :
 
 <!-- pàgina 59 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 NORMES URBANISTIQUES
 
 que fa al tractament d'aigúes residuals i les seves Xarxes de
@@ -3345,11 +3204,9 @@ Les activitats extractives es regularan pel que s'indica en els articles 162
 i 164 d'aquestes Normes.
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -59-
 
 <!-- pàgina 60 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 NORMES URBANISTIQUES
 
 Zona 11. Espais protegits
@@ -3398,7 +3255,6 @@ paisatge natural que justifiquen la qualificació dels terrenys com a
 forestals i reserves naturals.
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -60-
 
 <!-- pàgina 61 -->
 
@@ -3462,8 +3318,6 @@ e
 e
 0
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 CAPÍTOL TERCER: RÈGIM D'USOS
 
@@ -3509,12 +3363,9 @@ A efectes d'edificació, les Normes Subsidiàries defineixen els seguents
 USOS:
 
 CARLES MODOLELL Il PARERA Arquitecte ÇC/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -61-
 
 <!-- pàgina 62 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 a. De naturalesa normalment privada:
 
@@ -3636,12 +3487,9 @@ Casc antic (2)
 Urbana (3)
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -62-
 
 <!-- pàgina 63 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Suburbana (4)
 
@@ -3689,12 +3537,9 @@ Urbana (3)
 Suburbana (4)
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -63-
 
 <!-- pàgina 64 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 - En sòl urbanitzable:
 
@@ -3733,14 +3578,11 @@ Suburbana (4 i 4")
 Polígon tolerància industrial (8)
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -64-
 
 <!-- pàgina 65 -->
 
 CCRCCCCCCCCCCCCCCCCCCCCCCSSCCCGCCCCCCCOCECCCCCCCCCCCCCCC CCC CE
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 151 Ús de tallers
 
@@ -3792,12 +3634,9 @@ no està especificat l'ús docent tal com s'indica en l'article 20 d'aquestes
 Normes.
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -65-
 
 <!-- pàgina 66 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 3. Aquest ús s'admet en els sòls i zones que no formen part dels sistemes
 seguents:
@@ -3841,12 +3680,9 @@ Suburbana (4)
 Ciutat jardí (5)
 
 CARLES MOQDOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -66-
 
 <!-- pàgina 67 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 - — En Sòl urbanitzable:
 
@@ -3897,12 +3733,9 @@ l'educació física i dels esports en general, desenvolupades a l'aire lliure
 o en edificis apropiats.
 
 CARLES MOROLELL Il PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -67-
 
 <!-- pàgina 68 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 2. Aquest ús s'admet en els espais destinats a sistema d'equipaments.
 
@@ -3952,12 +3785,9 @@ Oficial d'Enginyers Industrials de Catalunya i les disposicions
 modificatives o que les desenvolupen.
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -68-
 
 <!-- pàgina 69 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 2. Les Normes Subsidiàries estableixen certes condicions sobre la
 localització d'aquest ús en diverses zones del sòl urbà, sense perjudici
@@ -3990,12 +3820,9 @@ el número 1 d'aquest article. No es permetrà l'ampliació si les indústries
 són prohibides a la corresponent zona.
 
 CARLES MODOLELL I PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -69-
 
 <!-- pàgina 70 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 CAPÍTOL QUART: GESTIÓ Il EXECUCIÓ DEL PLANEJAMENT
 
@@ -4044,12 +3871,9 @@ compensació i complerts els requisits de l'article 41 del Reglament de
 Gestió.
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -70-
 
 <!-- pàgina 71 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 167 Plans Parcials d'Ordenació
 
@@ -4112,9 +3936,7 @@ Fax: 972503375 -Nn-
 
 2.
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 
-NORMES URBANÍSTIQUES
 
 Quan el Pla Parcial no inclogui aquestes condicions, es contindran en
 l'acord d'aprovació inicial municipal.
@@ -4169,7 +3991,6 @@ Fax: 972503375 "72.
 <!-- pàgina 73 -->
 
 NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPQRDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 destinats a sistemes, segons el que estableix l'article 174 d'aquestes
 Normes.
@@ -4216,12 +4037,9 @@ sistema, sigui necessària la prèvia redacció d'un Pla Especial.
 per l'Ajuntament o Organisme corresponent.
 
 CARLES MODOLELL l PARERA Arquitecte Ç/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -73-
 
 <!-- pàgina 74 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 APARTAT SEGON.- Execució del Planejament
 
@@ -4270,12 +4088,9 @@ propietari del sòl així adquirit, del sector de planejament o Unitat
 d'Actuació corresponent.
 
 CARLES MODOLELL l PARERA Arquitecte ÇC/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -74-
 
 <!-- pàgina 75 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 177 Sistemes d'actuació
 
@@ -4322,12 +4137,9 @@ cessions corresponents és d'un any. Una vegada esgotat aquest termini,
 l'Ajuntament podrà executar-los d'ofici.
 
 CARLES MODOLELL Il PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -75-
 
 <!-- pàgina 76 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 180 Projectes de reparcel.lació
 
@@ -4377,9 +4189,7 @@ Fax: 972503375 -fb-
 
 <!-- pàgina 77 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 
-NORMES URBANÍSTIQUES
 
 2. A la sol.licitud de Cèdula Urbanística s'acompanyarà la descripció
 
@@ -4440,13 +4250,10 @@ Subsidiàries, Plans parcials o especials, Projectes i Ordenances
 definitivament aprovats.
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -71-
 
 <!-- pàgina 78 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 
-NORMES URBANÍSTIQUES
 
 Art. 185 Contingut de les llicències
 
@@ -4501,11 +4308,9 @@ finalitzi l'edificació, mitjançant la constitució de caució en metàl.lic, f
 
 CARLES MODQLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
 
-Fax: 972503375 -8-
 
 <!-- pàgina 79 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 NORMES URBANISTIQUES
 
 públics, aval o hipoteca, dipositats a la Corporació Local, per l'import de
@@ -4560,12 +4365,9 @@ a les condicions derivades de la qualificació urbanística de la
 finca.
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -79-
 
 <!-- pàgina 80 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 b 2. Fotografies o croquis en els que es pugui apreciar si existeix
 a l'obra enderroc, algun element d'interès especial per a
@@ -4617,13 +4419,10 @@ b. Questionari d'Estadística d'Edificació i habitatge del Ministeri
 d'Obres Públiques i Urbanisme.
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -80-
 
 <!-- pàgina 81 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 
-NORMES URBANÍSTIQUES
 
 ç. Document justificatiu en el seu cas, de què es tracta d'un
 
@@ -4685,8 +4484,6 @@ Fax: 972503375
 
 <!-- pàgina 82 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 c. La construcció d'envans pluvials.
 
@@ -4735,11 +4532,9 @@ gratuita obligatòria i les obres d'urbanització, en el cas de què el Pla
 Parcial s'executi pel sistema de compensació.
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -82-
 
 <!-- pàgina 83 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 NORMES URBANISTIQUES
 
 Quan el sistema d'actuació sigui el de cooperació, no podrà atorgar-se
@@ -4789,12 +4584,9 @@ Art. 196 Termini i pròrroga de llicència
 instal.lacions o operacions.
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -83-
 
 <!-- pàgina 84 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 2. Si es dóna el cas de què les obres, instal.lacions o operacions no es
 poden acabar en aquest termini, l'interessat podrà sol.licitar una
@@ -4850,12 +4642,9 @@ dels llindars de les finques, preexistències i qualificacions
 urbanístiques vigents.
 
 CARLES MODOLELL. l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -84-
 
 <!-- pàgina 85 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 Art. 199 Llicència de primer ús
 
@@ -4903,11 +4692,9 @@ llicència d'enderroc.
 1.b. de l'article 187 d'aquestes Normes Urbanístiques.
 
 CARLES MODOLELL Il PARERA Arquitecte Ç/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -85-
 
 <!-- pàgina 86 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 NORMES URBANISTIQUES
 
 3. En cas de ruina imminent, el tràmit de sol.licitud de llicència es farà
@@ -4958,11 +4745,9 @@ d'extracció, programa, mitjans i mesures de protecció del paisatge,
 arbrat i finques veines, certificat de domini del sòl o títol jurídic que
 
 CARLES MODOLELL Il PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -86-
 
 <!-- pàgina 87 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
 NORMES URBANISTIQUES
 
 autoritza al demandant, plànol topogràfic dels terrenys a escala 1:2000 i
@@ -4978,12 +4763,9 @@ eix eq AN
 eta
 
 CARLES MODOLELL l PARERA Arquitecte C/. Marià Pujolar 20 17600 Figueres. Tel: 972 510794
-Fax: 972503375 -87-
 
 <!-- pàgina 88 -->
 
-NORMES SUBSIDIÀRIES DE PLANEJAMENT DE CANTALLOPS D'EMPORDÀ. TEXT REFÓS-OCTUBRE 2005
-NORMES URBANÍSTIQUES
 
 DISPOSICIONS TRANSITÒRIES
 

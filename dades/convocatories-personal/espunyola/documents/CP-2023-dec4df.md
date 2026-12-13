@@ -71,7 +71,6 @@ _<u>https://www.oficinadetreball.gencat.cat/socfuncions/IniciInformes.do</u>_
 
 _introduir el DNI i el PIN que consta al DARDO / sol·licitar informe / situació laboral, administrativa i DONO / descarregar el document._ 
 
-Carretera de Solsona s/n – 08614 L’ESPUNYOLA – Tel. 93 823 10 55 – espunyola@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -107,7 +106,6 @@ _Els aspirants presentaran_ **_prioritàriament de forma telemàtica_** _a l’A
 
 _O presencialment al C/Lluis Millet nº 33 Baixos de Berga._ 
 
-Carretera de Solsona s/n – 08614 L’ESPUNYOLA – Tel. 93 823 10 55 – espunyola@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -149,7 +147,6 @@ _L’esmentada resolució es publicarà a la web de l’ajuntament de l’Espuny
 
 _Es concedirà un termini de cinc dies hàbils per esmenes i possibles reclamacions en els termes de l’article 68 de la Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú de les Administracions públiques._ 
 
-Carretera de Solsona s/n – 08614 L’ESPUNYOLA – Tel. 93 823 10 55 – espunyola@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -187,7 +184,6 @@ _1. Fase de proves; 2. Fase de valoració de mèrits; 3. Entrevista personal._
 
 _Aquesta fase consta de la següent prova de caràcter obligatori i eliminatori._ 
 
-Carretera de Solsona s/n – 08614 L’ESPUNYOLA – Tel. 93 823 10 55 – espunyola@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -225,7 +221,6 @@ _L’acreditació de la formació es farà mitjançant títols oficials o homolo
 
 _Consistirà en mantenir un diàleg amb el tribunal sobre qüestions vinculades a les funcions a desenvolupar, a les habilitats personals i a l’experiència professional de l’aspirant per tal de poder avaluar les competències necessàries per al lloc de treball._ 
 
-Carretera de Solsona s/n – 08614 L’ESPUNYOLA – Tel. 93 823 10 55 – espunyola@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -255,4 +250,3 @@ L’Espunyola ,a data de signatura.
 
 Albert Altarriba Romagosa L’Alcalde 
 
-Carretera de Solsona s/n – 08614 L’ESPUNYOLA – Tel. 93 823 10 55 – espunyola@diba.cat

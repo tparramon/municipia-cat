@@ -44,7 +44,6 @@ Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és a
 
 <!-- pàgina 2 -->
 
-JGL170620 
 
 Restar assabentats dels assumptes de tràmit següent: 
 
@@ -72,7 +71,6 @@ Restar assabentats dels assumptes de tràmit següent:
 
 <!-- pàgina 3 -->
 
-JGL170620 
 
 - **Exp. 1190/20.-** Autoritzar a XXX, per realitzar a la finca sita al Cr. Antoni Clapés, XXX treballs consistents en reformar el bany. 
 
@@ -103,7 +101,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 4 -->
 
-JGL170620 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -131,7 +128,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 5 -->
 
-JGL170620 
 
 L’execució efectiva de les obres resta subjecta a què la normativa reguladora o complementària de l’estat d’alarma  ho autoritzi o, en el seu cas, amb subjecció a les limitacions o requisits que la referida normativa imposi. 
 
@@ -158,7 +154,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 6 -->
 
-JGL170620 
 
 - 81,20 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
@@ -186,7 +181,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 7 -->
 
-JGL170620 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 

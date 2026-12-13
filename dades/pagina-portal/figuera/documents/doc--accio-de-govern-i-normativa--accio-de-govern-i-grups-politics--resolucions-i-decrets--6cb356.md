@@ -40,7 +40,6 @@ Ajuntament de la Figuera
 
 <!-- pàgina 2 -->
 
-Ajuntament de la Figuera 
 
 
 BÀSIC I EXECUTIU REHABILILTACIÓ INTEGRAL D’EDIFICI DESTINAT A TALLERS I RESIDENCIAL TURÍSTIC”. 
@@ -64,7 +63,6 @@ BÀSIC I EXECUTIU REHABILILTACIÓ INTEGRAL D’EDIFICI DESTINAT A TALLERS I RESI
 
 <!-- pàgina 3 -->
 
-Ajuntament de la Figuera 
 
 
 ||Unitat<br>Extracte|**Alcaldia**<br>NOMENAMENT<br>INTERVENTORA|ACCIDENTAL<br>DE<br>SECRETÀRIA<br>PER ABSÈNCIA DEL TITULAR|
@@ -83,7 +81,6 @@ Ajuntament de la Figuera
 
 <!-- pàgina 4 -->
 
-Ajuntament de la Figuera 
 
 
 |**2026-0000200**|Data decret <br>Unitat<br>Extracte|27/10/2026<br>**Registre**<br>INDEMNITZACIÓ<br>Europeu)|Data registre  27/10/2026<br>PER RAÓ DE SERVEI JMPG (Parlament|

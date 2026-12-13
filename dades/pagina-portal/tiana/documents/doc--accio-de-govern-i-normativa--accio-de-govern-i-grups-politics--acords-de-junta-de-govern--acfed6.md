@@ -42,7 +42,6 @@ JGL160222
 
 <!-- pàgina 2 -->
 
-JGL160222 
 
 **<mark>TEMES SOBREVINGUTS.</mark>** 
 
@@ -70,7 +69,6 @@ JGL160222
 
 <!-- pàgina 3 -->
 
-JGL160222 
 
 <mark>import de 2.569,32 en els termes que consten a l’informe d’intervenció. (Exp. 383/2022).</mark> 
 
@@ -90,7 +88,6 @@ JGL160222
 
 <!-- pàgina 4 -->
 
-JGL160222 
 
 <mark>(Exp.363/2022).</mark> 
 
@@ -108,7 +105,6 @@ JGL160222
 
 <!-- pàgina 5 -->
 
-JGL160222 
 
 <mark>policia local. (Exp. 447/22)</mark> 
 
@@ -130,7 +126,6 @@ JGL160222
 
 <!-- pàgina 6 -->
 
-JGL160222 
 
 <mark>(Exp.346/2022)</mark> 
 
@@ -156,7 +151,6 @@ Aprovar, de conformitat amb l’informe que consta a l'expedient  la devolució 
 
 <!-- pàgina 7 -->
 
-JGL160222 
 
 Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assistents. 
 
@@ -184,7 +178,6 @@ Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assis
 
 <!-- pàgina 8 -->
 
-JGL160222 
 
 <mark>seva durada no sigui superior a quatre anys, s’acorda:</mark> 
 
@@ -210,7 +203,6 @@ _<mark>El pressupost de les obres és de 3.546,28 €</mark>_
 
 <!-- pàgina 9 -->
 
-JGL160222 
 
 _<mark>Previ a l'inici de les obres, sempre i quan s'hagi de muntar una bastida, caldrà presentar l'assumeix de direcció del muntatge de la mateixa.</mark>_ 
 
@@ -240,7 +232,6 @@ _<mark>Per tal d'obtenir la bonificació de l'IBI, caldrà presentar al finalitz
 
 <!-- pàgina 10 -->
 
-JGL160222 
 
 # **<mark>9.- DIES DE TANCAMENT DE LA BIBLIOTECA CAN BARATAU.</mark>** 
 
@@ -280,7 +271,6 @@ La licitació es va publicar al perfil del contractant de l'Ajuntament de Tiana 
 
 <!-- pàgina 11 -->
 
-JGL160222 
 
 <mark>ofertes, segons consta al certificat emès per l'eina sobre digital 2.0:</mark> 
 
@@ -301,7 +291,6 @@ Vist els requeriments realitzats a les mercantils proposades adjudicatàries per
 
 <!-- pàgina 12 -->
 
-JGL160222 
 
 
 Han estat incorporats a l'expedient els certificats d'inscripció de les empreses proposades adjudicatàries al Registre de Licitadors de la Generalitat de Catalunya. 
@@ -322,7 +311,6 @@ Tercer. Aprovar la següent classificació de les empreses:
 
 <!-- pàgina 13 -->
 
-JGL160222 
 
 
 Quart. Adjudicar els següents lots del contracte d'execució del Projecte de conservació de la llera i erradicació de la flora invasora de la Riera d'en Font, a Tiana: 
@@ -343,7 +331,6 @@ Cinquè. Aprovar les següents disposicions de despesa:
 
 <!-- pàgina 14 -->
 
-JGL160222 
 
 Sisè. Designar responsable del contracte al Sr. Antoni Tubau, tècnic de medi ambient de l’Ajuntament de Tiana. 
 

@@ -83,8 +83,6 @@ Per confeccionar aquests resums numèrics s’han tingut en compte les variacion
 2n. Donar compte a la Diputació de Tarragona, com a encarregada de la gestió del Padró Municipal d’Habitants, del present acord per tal que comuniqui a l’INE la xifra de població a 1 de gener de 2019 que resulta d’aquesta rectificació, als efectes del que disposa la Resolució de 20 de juliol de 2018, de la Presidència de l'Institut Nacional d'Estadística i de la Direcció General de Cooperació Autonòmica i Local, sobre instruccions tècniques als Ajuntaments sobre la revisió anual del padró municipal i el procediment d'obtenció de la proposta de xifres oficials de població. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```
 
 <!-- pàgina 3 -->
@@ -124,8 +122,6 @@ Aquesta és una carretera amb un trànsit notable i, especialment, de camions, t
 L’estiu de 2017, el Servei de Carreteres de Generalitat, com a propietària de la via, va realitzar uns treballs de manteniment consistents en buidar totes les cunetes provocant 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```
 
 <!-- pàgina 4 -->
@@ -161,8 +157,6 @@ Per tot això es proposa al Ple de la corporació adoptar els següents acords: 
 ## **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```
 
 <!-- pàgina 5 -->
@@ -198,8 +192,6 @@ Primer. Aprovar la donació de la rectoria de Pontils
 Segon. Facultar a la Sra. Sara Janer Ferrando, alcaldessa de Pontils, per poder signar davant notari la donació de l'esmentat bé. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```
 
 <!-- pàgina 6 -->
@@ -237,8 +229,6 @@ l'article 213 del text refós de la Llei reguladora de les hisendes locals, apro
 d’octubre de 2018 va aprovar prestar el servei d’acord al model conceptual i jurídic de fiscalització i intervenció limitada prèvia per a despeses i obligacions aplicable pels ens locals del Camp de Tarragona i de les Terres de l’Ebre, que inclou: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```
 
 <!-- pàgina 7 -->
@@ -268,8 +258,6 @@ d’expedient per a, conforme l’article 13.1 del Reial decret 424/2017, de 28 
    - **e.** Resolució de 2 de juny de 2008, de la Intervenció General de l’Administració de l’ Estat, per la qual es publica l’Acord del Consell de Ministres de 30 de maig de 2008, 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```
 
 <!-- pàgina 8 -->
@@ -299,8 +287,6 @@ Quan una entitat que aplica el règim de control simplificat deixa de complir aq
 Aquest Ajuntament , d’acord amb les xifres de població resultants de la última revisió del padró municipal, té una població de dret de 117 habitants, i l’import de les previsions inicials d’ingressos de l’últim pressupost aprovat per l’entitat local i, si s’escau, el de les previsions inicials d’ingressos que, per l’entitat local i els seus organismes autònoms, es dedueixi de l’ estat de consolidació del pressupost a què fa referència l’apartat 1.c) de l’article 166 del text refós de la Llei reguladora de les hisendes locals, aprovat per Reial decret legislatiu 2/2004, de 5 de març (TRLRHL), corresponent a l’últim pressupost aprovat, és de  333.050€ , variables de població i pressupost que fan que estigui inclòs en l’àmbit d’aplicació del model 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```
 
 <!-- pàgina 9 -->
@@ -322,8 +308,6 @@ Serà el Ple de la Corporació l'òrgan competent que podrà acordar la substitu
 **8.** En relació a aquest règim de fiscalització i intervenció limitada prèvia de requisits bàsics respecte de despeses i obligacions, l’article 13 RD 424/2017, de 28 d’abril, preveu que, addicionalment, el Ple de la corporació pugui aprovar altres extrems addicionals que tindran la consideració de requisits o tràmits essencials. Aquests extrems haurien de tenir com a finalitat assegurar l’objectivitat, la transparència, la no discriminació i la igualtat de tracte en les actuacions públiques. El model d’assistència de la Diputació  de Tarragona està configurat de forma que inclou tots els requisits mínims fixats pel RD 424/2017, i que son idèntics als aplicats  per l’Administració de l’estat en el seu àmbit competència, de forma que la implantació del mateix implica que l’ajuntament no aprovarà extrems addicionals. D’ aquesta forma, el model aplicat per l’Ajuntament resultarà completament normalitzat amb tots els ajuntaments que l’adoptin, no només de la demarcació territorial de Tarragona, sinó de tot l’àmbit del territori català. El model així definit, respondrà i atendrà plenament les verificacions i requisits mínims exigibles. Alhora, el manteniment per a l’ajuntament de l’ aplicació que gestiona el model, serà íntegrament mantinguda per la Diputació, amb el conseqüent estalvi total de costos per a l’Ajuntament, i evitant qualsevol tasca instrumental d’ administració del mòdul informàtic, que serà íntegrament administrat per la  Diputació de Tarragona. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```
 
 <!-- pàgina 10 -->
@@ -343,8 +327,6 @@ CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Fer
 **Cinquè.-** Declarar expressament que qualsevol altra tipologia de despesa també estarà sotmesa a fiscalització i intervenció prèvia limitada de requisits bàsics, havent-se de comprovar els extrems generals regulats en el citat Reial Decret  424/2017, de 28 d’abril. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```
 
 <!-- pàgina 11 -->
@@ -376,8 +358,6 @@ DESPESES TOTALS 238.199 217.848 220.871 presenta durant tot el pla pressupostari
 OBJECTIU ESTABILITAT PRESSUPOSTÀRIA: 2020 2021 2022 Superàvit/Dèficit no financer 14.451 29.802 26.779,08 Ajustos -12.791 -12.791 -12.790,73 Capacitat / Necessitat de finançament 1.660 17.012 13.988 COMPLIMENT REGLA DE LA DESPESA 2020 2021 2022 Despesa màxima 177.964,52 177.671,44 161.844,03 Despesa pressupost 172.329,23 156.977,72 160.000,92 Marge Regla despesa 5.635,29 20.693,72 1.843,10 OBJECTIU DEL DEUTE 2020 2021 2022 Deute viu 0,00 0,00 0,00 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```
 
 <!-- pàgina 12 -->
@@ -413,8 +393,6 @@ OBJECTIU ESTABILITAT PRESSUPOSTÀRIA: 2020 2021 2022 Superàvit/Dèficit no fina
 Rati de deute viu 0,00% 0,00% 0,00% 2. Encarregar a la Intervenció Municipal que remeti aquesta informació al Ministeri d'Hisenda i Administracions Públiques, per donar compliment a les obligacions de subministrament d'informació previstes a la Llei Orgànica 2 /2012, de 27 d'abril, d'Estabilitat Pressupostària i Sostenibilitat Financera. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```
 
 <!-- pàgina 13 -->
@@ -434,8 +412,6 @@ S'aprova per unanimitat
 3. La intervenció ha emès informes en relació als resultats pressupostaris de la liquidació del pressupost, al compliment dels objectius que estableix la Llei d’Estabilitat pressupostària i sostenibilitat financera i l’estat de les inversions financerament sostenibles. 4 Elaborada la liquidació del pressupost de l'exercici 2018 a 31 de desembre del mateix exercici, s'obté el següent resultat: 5 .1. Pressupost de despeses: 1. Exercici en curs: Pressupost inicial de despeses: 446.400,00 Modificacions de despeses: 130.100,00 Pressupost definitiu de despeses: 576.500,00 Despeses autoritzades: 465.853,77 Despeses compromeses: 465.853,77 Obligacions reconegudes: 334.084,77 Despeses ordenades: 334.084,77 Pagaments realitzats: 286.366,50 Obligacions pendents de pagament: 47.718,27 2. Exercicis tancats : Obligacions reconegudes pendents de pagament a l’inici de l’exercici: 37.100,04 Baixes, anul·lacions, cancel·lacions: -16,94 Pagaments realitzats: 37.096,39 Obligacions reconegudes pendents de pagament al final de l’exercici: -13,29 CREDITORS PENDENTS DE PAGAMENT: 47.704,98 5.2. Pressupost d’ingressos: 1. Exercici en curs: Pressupost inicial d’ingressos: 446.400,00 Modificacions d’ingressos: 130.100,00 Pressupost definitiu d’ingressos: 576.500,00 Drets reconeguts: 274.840,11 Drets anul·lats: 36.192,84 Devolució d’ingressos: Recaptació neta: 163.884,77 Drets pendents de cobrament: 74.762,50 2. Exercicis tancats : Drets pendents de cobrament a l’inici de l’exercici: 126.579,30 Baixes: -434,23 Recaptació: 66.466,22 Drets pendents de cobrament al final de l’exercici: 59.678,85 DEUTORS PENDENT DE COBRAMENT: 134.441,35 5.3. Resultat pressupostari ajustat: RESULTAT PRESSUPOSTARI a 31/12/2018 DRETS RECONEGUTS NETS OBLIGACIONS RECONEGUDES NETES AJUSTOS RESULTAT PRESSUPOSTARI a. Operacions corrents 232.148,54 210.996,30 21.152,24 b. Operacions de capital 6.498,73 123.088,47 -116.589,74 1. Total operacions no financeres (a+b) 238.647,27 334.084,77 -95.437,50 c. Actius financers 0,00 d. Passius financers 0,00 2. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```
 
 <!-- pàgina 14 -->
@@ -467,8 +443,6 @@ Quadre 1. Càlcul de l'estabilitat Ingressos no financers 238.647,27 Despeses no
 Interessos 0,00 Ajustos de despeses Compte 413 0,00 Adquis. Pagam. Aplaçat 0,00 Interessos 0,00 Lísings 0,00 Execució d'avals 0,00 Aportacions de capital 0,00 Ingressos ajustats 199.812,28 Despeses ajustades 334.084,77 Necessitat de finançament -134.272,49 5.8. Compliment de la regla de la despesa A fi de determinar si l'entitat local, en termes consolidats, compleix amb la Regla de la Despesa, caldrà comparar l'import màxim establert en la liquidació del 2017 amb aquell que es desprèn de la liquidació del 2018. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```
 
 <!-- pàgina 15 -->
@@ -490,8 +464,6 @@ Període mig de pagament El PMP anual és de 3,23 dies.
 Fonaments de dret 1. L’article 191 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’ aprova el Text refós de la Llei reguladora de les hisendes locals, i l’article 89 del Reial 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```
 
 <!-- pàgina 16 -->
@@ -513,8 +485,6 @@ decret 500/1990, de 20 d’abril, disposen que el pressupost de l’ exercici es
 10. La disposició addicional sisena de la LOEPSF estableix que si les corporacions locals compleixen amb els nivells d’endeutament que fixa la legislació reguladora de les Hisendes locals en matèria d’autoritzacions d’ operacions d’endeutament, ha liquidat l’exercici anterior amb capacitat de finançament i romanent de tresoreria per a despeses generals positiu i el seu període mig de pagament no supera el valor de 30, podran destinar l’ import del superàvit un cop deduïdes, si escau, les despeses pendents d’ aplicar a pressupost, a finançar inversions financerament sostenibles amb el límit de la previsió de la capacitat de finançament de l’exercici següent. 11. La disposició addicional setzena del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```
 
 <!-- pàgina 17 -->
@@ -550,8 +520,6 @@ CREDITORS PENDENTS DE PAGAMENT: 47.704,98
 5.5. Estalvi net ESTALVI NET 60.144,19 5.6. Romanents de crèdit: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```
 
 <!-- pàgina 18 -->
@@ -579,8 +547,6 @@ Fonaments de dret
 2. L’article 93.1 del Reial decret 500/1990, de 20 d’abril, estableix que la liquidació del pressupost posa de manifest diversos aspectes: Respecte al pressupost de despeses i per a cada partida pressupostària: els crèdits inicials, les modificacions i els crèdits definitius, les despeses autoritzades i compromeses, les obligacions reconegudes, els pagaments 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```
 
 <!-- pàgina 19 -->
@@ -604,8 +570,6 @@ ordenats i els realitzats. Respecte al pressupost d’ingressos, i per a cada co
 12. L'article 28 de Llei 19/2013, de 9 de desembre, de Transparència, accés a la Informació Pública i Bon Govern, estableix que, constitueix infracció molt greu en matèria de gestió pressupostària: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```
 
 <!-- pàgina 20 -->
@@ -637,6 +601,4 @@ Alcalde President
 Sílvia Pomés Roset Sara Janer Ferrando 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Sílvia Pomés Roset el dia 30/04/2019 a les 13:49:53 i Sara Janer Ferrando - DNI ** (SIG) el dia 30/04/2019 a les 13:56:45
 ```

@@ -39,7 +39,6 @@ Registre d’Activitats de Tractament
 
 Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -102,7 +101,6 @@ Registre d’Activitats de Tractament
 
 <!-- pàgina 3 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -124,7 +122,6 @@ Telèfon: 977-29.66.99
 
 <!-- pàgina 4 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -180,9 +177,7 @@ Col·lectius vulnerables: NO
 
 <!-- pàgina 5 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -227,9 +222,7 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 6 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -322,7 +315,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -382,7 +374,6 @@ Dades tractades:
 
 <!-- pàgina 9 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -414,9 +405,7 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 10 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -518,9 +507,7 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 12 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -586,7 +573,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -650,7 +636,6 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 14 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -710,7 +695,6 @@ Col·lectius vulnerables: NO
 
 <!-- pàgina 15 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -746,7 +730,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -808,7 +791,6 @@ Versió: 5
 
 Registre d’Activitats de Tractament Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 - Telèfon 
 
@@ -856,7 +838,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -908,7 +889,6 @@ Categoria:
 
 <!-- pàgina 19 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -962,7 +942,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1150,7 +1129,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1204,9 +1182,7 @@ a) Nom i cognoms.
 
 <!-- pàgina 24 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1246,9 +1222,7 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 25 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1281,9 +1255,7 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 26 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1374,7 +1346,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1438,7 +1409,6 @@ Dades tractades:
 
 <!-- pàgina 29 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -1476,7 +1446,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1538,9 +1507,7 @@ Dades tractades:
 
 <!-- pàgina 31 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1584,9 +1551,7 @@ Termini: quinze anys per a tota la documentació aportada pel licitador que resu
 
 <!-- pàgina 32 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1704,7 +1669,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1762,7 +1726,6 @@ Dades tractades:
 
 <!-- pàgina 36 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -1798,7 +1761,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1858,7 +1820,6 @@ Dades tractades:
 
 <!-- pàgina 38 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -1905,7 +1866,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1959,9 +1919,7 @@ Categoria:
 
 <!-- pàgina 40 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2015,7 +1973,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2073,7 +2030,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2125,9 +2081,7 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 <!-- pàgina 43 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2151,9 +2105,7 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 44 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2215,7 +2167,6 @@ Dades tractades:
 
 <!-- pàgina 45 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -2265,7 +2216,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2329,7 +2279,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2373,9 +2322,7 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 <!-- pàgina 48 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2399,7 +2346,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2447,7 +2393,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2521,7 +2466,6 @@ Legitimació: * RGPD: 9.2.b) Tractament necessari per complir obligacions i per 
 
 <!-- pàgina 51 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -2555,9 +2499,7 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 52 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2623,9 +2565,7 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 <!-- pàgina 53 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2664,9 +2604,7 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 54 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2728,9 +2666,7 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 <!-- pàgina 55 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2773,7 +2709,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2823,9 +2758,7 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 <!-- pàgina 57 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2871,9 +2804,7 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 58 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2970,7 +2901,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3032,7 +2962,6 @@ Dades tractades:
 
 <!-- pàgina 61 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -3074,7 +3003,6 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 62 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -3136,9 +3064,7 @@ Dades tractades:
 
 <!-- pàgina 63 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3185,7 +3111,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3237,9 +3162,7 @@ Dades tractades:
 
 <!-- pàgina 65 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3281,7 +3204,6 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 66 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -3337,9 +3259,7 @@ Dades tractades:
 
 <!-- pàgina 67 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3374,7 +3294,6 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 68 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -3428,9 +3347,7 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO a g
 
 <!-- pàgina 69 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3478,9 +3395,7 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 70 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3540,7 +3455,6 @@ Dades tractades:
 
 <!-- pàgina 71 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -3580,7 +3494,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3634,9 +3547,7 @@ Dades tractades:
 
 <!-- pàgina 73 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3691,9 +3602,7 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 74 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3759,7 +3668,6 @@ Dades tractades:
 
 <!-- pàgina 75 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -3804,7 +3712,6 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 76 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -3860,7 +3767,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3911,9 +3817,7 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 78 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4014,9 +3918,7 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 80 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4125,7 +4027,6 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 82 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -4195,7 +4096,6 @@ Dades tractades:
 
 <!-- pàgina 83 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -4246,7 +4146,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4302,9 +4201,7 @@ Categoria:
 
 <!-- pàgina 85 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4359,9 +4256,7 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 <!-- pàgina 86 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4389,7 +4284,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4451,9 +4345,7 @@ Dades tractades:
 
 <!-- pàgina 88 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4494,7 +4386,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4554,9 +4445,7 @@ Interessats
 
 <!-- pàgina 90 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4604,9 +4493,7 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 91 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4682,7 +4569,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 92 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -4731,7 +4617,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4785,9 +4670,7 @@ Dades tractades:
 
 <!-- pàgina 94 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4833,9 +4716,7 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 95 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4885,9 +4766,7 @@ Categoria:
 
 <!-- pàgina 96 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4940,7 +4819,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4986,7 +4864,6 @@ Categoria:
 
 <!-- pàgina 98 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -5033,7 +4910,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -5093,7 +4969,6 @@ Versió: 5
 
 Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -5149,7 +5024,6 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 <!-- pàgina 101 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -5211,7 +5085,6 @@ No es preveuen
 
 <!-- pàgina 102 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 
@@ -5235,7 +5108,6 @@ Versió: 5
 
 Registre d’Activitats de Tractament Data: 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 ### **<mark>48. Tecnologies de la informació</mark>** 
 
@@ -5277,9 +5149,7 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 104 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -5305,9 +5175,7 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 105 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -5351,9 +5219,7 @@ Quan hagin transcorregut 3 mesos a partir que es rep la denúncia, sense iniciar
 
 <!-- pàgina 106 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -5379,9 +5245,7 @@ Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament Data: Versió
 
 <!-- pàgina 108 -->
 
-Data: Versió: 5 12/02/2025 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -5429,7 +5293,6 @@ Les dades no es comuniquen a tercers excepte a l'autoritat administrativa o judi
 
 <!-- pàgina 109 -->
 
-Data: Versió: 5 12/02/2025 
 
 Ajuntament de Palma d’Ebre Registre d’Activitats de Tractament 
 

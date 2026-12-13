@@ -90,7 +90,6 @@ Tercer.- Donar trasllat d'aquest acord a l'Oficina de Difusió Artística de l'�
 
 Quart.- Autoritzar al Sr. Alcalde, Isaac Salvatierra Pujol, per signar quants documents siguin necessaris per a l'efectiu compliment dels anteriors acords. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 2760/2025. AJUTS EXTRAESCOLARS 2025-2026** 
 
@@ -101,7 +100,6 @@ Segon. Aprovar la disposició, el reconeixement de l’obligació i el pagament 
 
 Tercer.- Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 2560/2025. AJUTS MENJADORS ESCOLARS DE LES ESCOLES LOLA ANGLADA I TIZIANA** 
 
@@ -115,7 +113,6 @@ Segon. Aprovar la disposició, obligació i el pagament dels ajuts amb càrrec a
 
 Tercer. Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 3672/2026. PREVENCIÓ DE RISCOS LABORALS. PLA D’AUTOPROTECCIÓ DE LA FESTA MAJOR 2026** 
 
@@ -129,7 +126,6 @@ Primer. Aprovar definitivament el Pla d'Autoprotecció de la Festa Major de Sant
 
 Segon. Disposar-ne la publicació i el trasllat a Protecció Civil de la Generalitat. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 3694/2026. DESPESA. INSTAL·LACIÓ DE TANQUES EN DIFERENTS ESPAIS PER LA FESTA MAJOR** 
 
@@ -145,7 +141,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260008223. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 3633/2026. DESPESA. REVISIÓ ANUAL DE L’ETILÒMETRE DE LA POLICIA LOCAL** 
 
@@ -157,7 +152,6 @@ Tercer. Designar Jose Carlos Pesquera Marín, cap de la policia local, responsab
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-8028. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 3716/2026. DESPESA. MANAMENT A JUSTIFICAR PER A L'ARROSSADA DE LA GENT GRAN** 
 
@@ -167,13 +161,11 @@ Autoritzar, a petició d’Alcaldia, l'expedició d'un pagament a justificar a c
 
 <!-- pàgina 6 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 3684/2026. DESPESA. MANAMENT PER ATENDRE LES DESPESES DE L'ENRUCADA** 
 
 Autoritzar, a petició de la regidoria d’esports, l'expedició d'un pagament a justificar a càrrec de l'aplicació pressupostària 3410-22609 promoció esportiva  per import de vuit-cents euros (800,00 euros) a favor de la regidora Sra. Jèssica Herrando, per atendre despeses sobrevingudes per a la correcta organització de l’enrucada, d'acord amb l'informe favorable d'Intervenció. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **10.- EXPEDIENT 3667/2026. DESPESA. SERVEIS PER A LA PRESTACIÓ DE L’ASSISTÈNCIA TÈCNICA ESPECIALITZADA PER REALITZAR L'ANÀLISI, DESCRIPCIÓ I VALORACIÓ DELS LLOCS DE TREBALL DE L'AJUNTAMENT** 
 
@@ -185,7 +177,6 @@ Tercer. Designar Carles Olivares, administratiu de Recursos Humans, responsable 
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-8224. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **11.- EXPEDIENT 3636/2026. DESPESA. RELACIÓ DE FACTURES** 
 
@@ -195,7 +186,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2026-84 comprensiva de 8 fulls per un import de  58.312,84 euros en els termes que consten a l’informe d’intervenció (Exp. 3636/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 3476/2026. LLICÈNCIA PER TALAR UNA PALMERA AL C. SANT DOMÈNECH, 9 BAIXOS** 
 
@@ -211,7 +201,6 @@ Primer. Estimar la sol·licitud de data 31 d’agost de 2026, presentada pel sen
 
 Segon. L’activitat autoritzada quedarà condicionada al compliment de la normativa municipal vigent en matèria d’ocupació de l’espai públic, convivència ciutadana, seguretat i neteja, i sense que es produeixin molèsties a tercers ni danys a l’espai públic. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 3025/206. FESTES (PLANIFICACIÓ, ORGANITZACIÓ O CELEBRACIÓ)** 
 
@@ -241,7 +230,6 @@ El personal d’acompanyament assumirà les següents funcions:
 
 2.-  Vetllar i aplicar les mesures de control adequades per tal d’assegurar que no es subministra o facilita ni es venen begudes alcohòliques a menors de 18 anys. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 I no havent més assumptes a tractar, s’aixeca la sessió a les nou-i-quinze minuts, i s’estén la present acta que jo, el secretari, certifico. 
 

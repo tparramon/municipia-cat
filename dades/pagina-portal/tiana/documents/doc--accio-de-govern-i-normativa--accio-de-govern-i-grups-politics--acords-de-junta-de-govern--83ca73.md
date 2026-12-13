@@ -46,7 +46,6 @@ JGL211222
 
 <!-- pàgina 2 -->
 
-JGL211222 
 
 **<mark>LLICÈNCIA TALA D’ARBRE EN ZONA URBANA. 11.- EXPEDIENT 3295/2022. URBANISME. LLICÈNCIA D'OBRES. 12.- EXPEDIENT 3137/2022. URBANISME - LLICÈNCIA D'OBRES. 13.- EXPEDIENT 3281/2022. URBANISME. LLICÈNCIA D'OBRES. 14.- EXPEDIENT 2441/2022. URBANISME - LLICÈNCIA D'OBRES. 15.- EXPEDIENT 3240/2022. URBANISME. LLICÈNCIA D'OBRES. 16.- EXPEDIENT 3236/2022. URBANISME. LLICÈNCIA D'OBRES. 17.- EXPEDIENT 2446/2022. URBANISME - LLICÈNCIA D'OBRES. 18.- EXPEDIENT 723/2022. ADJUDICACIÓ DEL CONTRACTE DEL SERVEI DE DINAMITZACIÓ DEL CONSELL D'INFANTS I ADOLESCENTS “TIANA AMB ELS TEUS ULLS”.</mark>** 
 
@@ -73,7 +72,6 @@ JGL211222
 
 <!-- pàgina 3 -->
 
-JGL211222 
 
 <mark>l’Alcalde declara constituïda vàlidament la Junta de Govern Local i es procedeix a tractar els assumptes previstos a l’ordre del dia.</mark> 
 
@@ -105,7 +103,6 @@ JGL211222
 
 <!-- pàgina 4 -->
 
-JGL211222 
 
 <mark>Constatat que a la relació aprovada mancaven les peticions de dues persones, i un cop valorades i informades pel comitè de personal, s'acorda:</mark> 
 
@@ -136,7 +133,6 @@ JGL211222
 
 <!-- pàgina 5 -->
 
-JGL211222 
 
 <mark>s’acorda autoritzar a MSR en representació de STR, per realitzar a la finca sita al Ps. de la Vilesa, xx A, obres consistents en la realització de bany en planta primera, segons projecte presentat i de conformitat amb l'informe emès per l'Arquitecte municipal que diu el següent:</mark> 
 
@@ -178,7 +174,6 @@ _<mark>2.- PREVI A L'INICI DE LES OBRES CALDRÀ PRESENTAR DAVANT L'AJUNTAMENT, J
 
 <!-- pàgina 6 -->
 
-JGL211222 
 
 _<mark>DIPÒSIT PER A LA POSTERIOR GESTIÓ.</mark>_ 
 
@@ -218,7 +213,6 @@ _<mark>1. PROJECTE EXECUTIU VISAT</mark>_
 
 <!-- pàgina 7 -->
 
-JGL211222 
 
 _<mark>2. Segons la modificació del Decret 89/2010, article 11.</mark>_ 
 
@@ -254,7 +248,6 @@ _<mark>8) Un cop acabada l'obra s'entregarà la vorera i la calçada en perfecte
 
 <!-- pàgina 8 -->
 
-JGL211222 
 
 <mark>per l'Arquitecte municipal que diu el següent:</mark> 
 
@@ -298,7 +291,6 @@ _<mark>2.- PREVI A L'INICI DE LES OBRES CALDRÀ PRESENTAR DAVANT L'AJUNTAMENT, J
 
 <!-- pàgina 9 -->
 
-JGL211222 
 
 _<mark>PRESSUPOST OBRA 136.697,69€ Fiança residus                    ,00€."=</mark>_ 
 
@@ -336,7 +328,6 @@ _<mark>5) Les obres no podran començar fins que es presenti la documentació se
 
 <!-- pàgina 10 -->
 
-JGL211222 
 
 _<mark>1. Assumeix DE DIRECCIÓ D’ARQUITECTE VISAT</mark>_ 
 
@@ -372,7 +363,6 @@ _<mark>Atès que els serveis tècnics municipals informen, que el pressupost de 
 
 <!-- pàgina 11 -->
 
-JGL211222 
 
 # <mark>mínima).</mark> 
 
@@ -406,7 +396,6 @@ _<mark>La finca NO pertany a un dels conjunts urbans identificats en el PEPCPAA 
 
 <!-- pàgina 12 -->
 
-JGL211222 
 
 _<mark>- Ordenança de construcció sostenible ES COMPLEIX</mark>_ 
 
@@ -488,7 +477,6 @@ _<mark>8) El titular de la llicència està obligat a comunicar als Serveis Tèc
 
 <!-- pàgina 14 -->
 
-JGL211222 
 
 # **<mark>13.- EXPEDIENT 3281/2022. URBANISME. LLICÈNCIA D'OBRES.</mark>** 
 
@@ -598,7 +586,6 @@ _<mark>="Fonaments de dret</mark>_
 
 <!-- pàgina 17 -->
 
-JGL211222 
 
 - _<mark>1.- Normativa planejament aplicable:</mark>_ 
 
@@ -646,7 +633,6 @@ _<mark>PRESSUPOST OBRA 92.385,60 € Fiança residus                  ,00€."=<
 
 <!-- pàgina 18 -->
 
-JGL211222 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 92.385,60 euros, s’aprova la següent liquidació:</mark> 
 
@@ -710,7 +696,6 @@ _<mark>8. Caldrà desmantellar tota la instal.lació que quedi fora de servei i 
 
 <!-- pàgina 20 -->
 
-JGL211222 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -752,7 +737,6 @@ _<mark>4) El titular de la llicència està obligat a comunicar als Serveis Tèc
 
 <!-- pàgina 21 -->
 
-JGL211222 
 
 <mark>(1% del pressupost).</mark> 
 
@@ -777,7 +761,6 @@ JGL211222
 
 <!-- pàgina 22 -->
 
-JGL211222 
 
 <mark>Per la present, de conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022 de 25 d'abril la Junta de Govern Local:</mark> 
 
@@ -802,7 +785,6 @@ JGL211222
 
 <!-- pàgina 23 -->
 
-JGL211222 
 
 <mark>Sector Públic.</mark> 
 
@@ -834,7 +816,6 @@ JGL211222
 
 <!-- pàgina 24 -->
 
-JGL211222 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -864,7 +845,6 @@ JGL211222
 
 <!-- pàgina 25 -->
 
-JGL211222 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -894,7 +874,6 @@ JGL211222
 
 <!-- pàgina 26 -->
 
-JGL211222 
 
 # **<mark>21.- EXPEDIENT 2526/2022. CONVOCATÒRIA SUBVENCIONS A ENTITATS CULTURALS I SOCIALS PER A L’ANY 2022.</mark>** 
 
@@ -922,7 +901,6 @@ JGL211222
 
 <!-- pàgina 27 -->
 
-JGL211222 
 
 <mark>Per acord del Ple de l’Ajuntament del dia 5 de juliol de 2022 es van aprovar les bases reguladores d’ajuts municipals per al curs escolar 2022-2023, corresponents a Activitats Extraescolars (Esportives, Artístiques, Socials i de Lleure) obrint-se la corresponent convocatòria.</mark> 
 
@@ -952,7 +930,6 @@ JGL211222
 
 <!-- pàgina 28 -->
 
-JGL211222 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -979,7 +956,6 @@ JGL211222
 
 <!-- pàgina 29 -->
 
-JGL211222 
 
 <mark>Per acord del Ple de l’Ajuntament del dia 5 de juliol de 2022 es van aprovar les bases reguladores d’ajuts municipals per al curs escolar 20222023, corresponents a menjador i escolarització (llibres de text, material fungible i sortides curriculars) de segon cicle d’educació infantil, primària i secundària, obrint-se la corresponent convocatòria.</mark> 
 
@@ -1002,7 +978,6 @@ JGL211222
 
 <!-- pàgina 30 -->
 
-JGL211222 
 
 <mark>l’Estat per a l’any 2022 referent a l’Oferta Pública d’Ocupació del personal del sector públic, i publicada al BOP del dia 23 de maig de 2022.</mark> 
 
@@ -1038,7 +1013,6 @@ JGL211222
 
 <!-- pàgina 31 -->
 
-JGL211222 
 
 |locutor/a||||Oposició|
 |---|---|---|---|---|
@@ -1073,7 +1047,6 @@ JGL211222
 
 <!-- pàgina 32 -->
 
-JGL211222 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 

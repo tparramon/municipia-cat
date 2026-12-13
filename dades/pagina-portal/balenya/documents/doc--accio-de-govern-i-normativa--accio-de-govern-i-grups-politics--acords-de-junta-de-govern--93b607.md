@@ -60,7 +60,6 @@ SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000002-2026 
 
 Codi Segur de Verificació: 661c7f9a-4e50-4e2f-87f5-61e97ee0cb23 Origen: Administració Identificador document: ES_L01081000_2026_26846570 Data d'impressió: 20/04/2026 10:50:23 Pàgina 2 de 18 
 
@@ -105,9 +104,7 @@ Practicada visita d’inspecció a dia 17 de novembre de 2025, i vista la docume
 
 <!-- pàgina 3 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000002-2026 
 
 Codi Segur de Verificació: 661c7f9a-4e50-4e2f-87f5-61e97ee0cb23 Origen: Administració Identificador document: ES_L01081000_2026_26846570 Data d'impressió: 20/04/2026 10:50:23 Pàgina 3 de 18 
 
@@ -150,9 +147,7 @@ Informades pels serveis tècnics de l’Ajuntament i amb les condicions particul
 
 <!-- pàgina 4 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000002-2026 
 
 Codi Segur de Verificació: 661c7f9a-4e50-4e2f-87f5-61e97ee0cb23 Origen: Administració Identificador document: ES_L01081000_2026_26846570 Data d'impressió: 20/04/2026 10:50:23 Pàgina 4 de 18 
 
@@ -194,7 +189,6 @@ _Es sol·licita llicència d’obres de reforma i ampliació d’un edifici i el
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 661c7f9a-4e50-4e2f-87f5-61e97ee0cb23 Origen: Administració Identificador document: ES_L01081000_2026_26846570 Data d'impressió: 20/04/2026 10:50:23 Pàgina 5 de 18 
 
-EXPEDIENT 1046-000002-2026 
 
 
 _Territorial d’Urbanisme de Barcelona celebrada el 15 de juny de l’any 2005, acord publicat el dia 2 de desembre de l’any 2005._ 
@@ -239,9 +233,7 @@ _En conseqüència l’informe és favorable, amb les següents condicions:_
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000002-2026 
 
 Codi Segur de Verificació: 661c7f9a-4e50-4e2f-87f5-61e97ee0cb23 Origen: Administració Identificador document: ES_L01081000_2026_26846570 Data d'impressió: 20/04/2026 10:50:23 Pàgina 6 de 18 
 
@@ -270,9 +262,7 @@ Abans d’obrir la vorera caldrà que el peticionari s’informi de si hi passa 
 
 <!-- pàgina 7 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000002-2026 
 
 Codi Segur de Verificació: 661c7f9a-4e50-4e2f-87f5-61e97ee0cb23 Origen: Administració Identificador document: ES_L01081000_2026_26846570 Data d'impressió: 20/04/2026 10:50:23 Pàgina 7 de 18 
 
@@ -305,9 +295,7 @@ D’acord amb l’art. 9.7 de l’Ordenança fiscal núm. 5 reguladora de l’Im
 
 <!-- pàgina 8 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000002-2026 
 
 ÒRGAN 
 
@@ -348,9 +336,7 @@ La base liquidadora provisional és l’import superior dels dos, pressupost d�
 
 ÒRGAN 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000002-2026 
 
 Codi Segur de Verificació: 661c7f9a-4e50-4e2f-87f5-61e97ee0cb23 Origen: Administració Identificador document: ES_L01081000_2026_26846570 Data d'impressió: 20/04/2026 10:50:23 Pàgina 9 de 18 
 
@@ -404,9 +390,7 @@ Es sol·licita llicència urbanística per a obres de construcció d’un habita
 
 ÒRGAN 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000002-2026 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -447,9 +431,7 @@ Quan les obres que s’autoritzin es trobin properes a fills telefònics o insta
 
 <!-- pàgina 11 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000002-2026 
 
 Codi Segur de Verificació: 661c7f9a-4e50-4e2f-87f5-61e97ee0cb23 Origen: Administració Identificador document: ES_L01081000_2026_26846570 Data d'impressió: 20/04/2026 10:50:23 Pàgina 11 de 18 
 
@@ -482,9 +464,7 @@ Caldrà comunicar a l’Ajuntament l’inici i l’acabament de les obres.
 
 <!-- pàgina 12 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000002-2026 
 
 Codi Segur de Verificació: 661c7f9a-4e50-4e2f-87f5-61e97ee0cb23 Origen: Administració Identificador document: ES_L01081000_2026_26846570 Data d'impressió: 20/04/2026 10:50:23 Pàgina 12 de 18 
 
@@ -521,9 +501,7 @@ Atès cartipàs vigent durant el període de referència pel qual s’assigna a 
 
 <!-- pàgina 13 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000002-2026 
 
 Codi Segur de Verificació: 661c7f9a-4e50-4e2f-87f5-61e97ee0cb23 Origen: Administració Identificador document: ES_L01081000_2026_26846570 Data d'impressió: 20/04/2026 10:50:23 Pàgina 13 de 18 
 
@@ -557,7 +535,6 @@ Per tot això exposat, potestats atorgades i normativa vigent reguladora, s’ac
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 661c7f9a-4e50-4e2f-87f5-61e97ee0cb23 Origen: Administració Identificador document: ES_L01081000_2026_26846570 Data d'impressió: 20/04/2026 10:50:23 Pàgina 14 de 18 
 
-EXPEDIENT 1046-000002-2026 
 
 
 <!-- Start of picture text -->
@@ -595,9 +572,7 @@ En data 19 de gener de 2026 la tècnica ha emès informe favorable a la document
 
 <!-- pàgina 15 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000002-2026 
 
 Codi Segur de Verificació: 661c7f9a-4e50-4e2f-87f5-61e97ee0cb23 Origen: Administració Identificador document: ES_L01081000_2026_26846570 Data d'impressió: 20/04/2026 10:50:23 Pàgina 15 de 18 
 
@@ -632,9 +607,7 @@ A efectes de determinació del procediment aplicable, i tenint en compte que es 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000002-2026 
 
 Codi Segur de Verificació: 661c7f9a-4e50-4e2f-87f5-61e97ee0cb23 Origen: Administració Identificador document: ES_L01081000_2026_26846570 Data d'impressió: 20/04/2026 10:50:23 Pàgina 16 de 18 
 
@@ -667,7 +640,6 @@ Condicionar l’ acord d’autorització i compromís a l’existència de crèd
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 661c7f9a-4e50-4e2f-87f5-61e97ee0cb23 Origen: Administració Identificador document: ES_L01081000_2026_26846570 Data d'impressió: 20/04/2026 10:50:23 Pàgina 17 de 18 
 
-EXPEDIENT 1046-000002-2026 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
@@ -704,9 +676,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 18 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000002-2026 
 
 Codi Segur de Verificació: 661c7f9a-4e50-4e2f-87f5-61e97ee0cb23 Origen: Administració Identificador document: ES_L01081000_2026_26846570 Data d'impressió: 20/04/2026 10:50:23 Pàgina 18 de 18 
 

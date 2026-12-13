@@ -54,7 +54,6 @@ JGL290120
 
 <!-- pàgina 2 -->
 
-JGL290120 
 
 <mark>Restar assabentats dels assumptes de tràmit següents:</mark> 
 
@@ -80,7 +79,6 @@ JGL290120
 
 <!-- pàgina 3 -->
 
-JGL290120 
 
 <mark>- Autoritzar a càrrec de l’aplicació pressupostària</mark> _<mark>2310-48011 “Ajuts Socials Habitatge”,</mark>_ <mark>una despesa de</mark> **<mark>105,18</mark>** <mark>euros per l'ajut de subministraments d'aigua. (Exp. 139/20)</mark> 
 
@@ -106,7 +104,6 @@ JGL290120
 
 <!-- pàgina 4 -->
 
-JGL290120 
 
 <mark>fiances constituïdes en el seu dia, per respondre les obres de construcció d’un habitatge unifamiliar al carrer Les Aigües, XX (Exp. 647/18).</mark> 
 
@@ -140,7 +137,6 @@ JGL290120
 
 <!-- pàgina 5 -->
 
-JGL290120 
 
 - <mark>483,60 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost).</mark> 
 
@@ -173,7 +169,6 @@ JGL290120
 
 <!-- pàgina 6 -->
 
-JGL290120 
 
 <mark>Caldrà aportar una fiança de 330 euros, en concepte de gestió de residus als efectes que disposa el decret 89/2010 de 29 de juny.</mark> 
 
@@ -206,7 +201,6 @@ JGL290120
 
 <!-- pàgina 7 -->
 
-JGL290120 
 
 <mark>comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -236,7 +230,6 @@ JGL290120
 
 <!-- pàgina 8 -->
 
-JGL290120 
 
 # **<mark>6.- AUTORITZACIÓ GUAL</mark>** 
 
@@ -266,7 +259,6 @@ _<mark>3.- Aprovar, de conformitat amb els articles 122 i 124 de la referida Lle
 
 <!-- pàgina 9 -->
 
-JGL290120 
 
 _<mark>prescripcions tècniques particulars que han de regir la referida contractació pel procediment esmentat.</mark>_ 
 
@@ -302,7 +294,6 @@ _<mark>4.- Convocar la corresponent licitació. “=</mark>_
 
 <!-- pàgina 10 -->
 
-JGL290120 
 
 <mark>Oferta econòmica: 145.000 euros. Millores tècniques: es compleixen; 15 punts. Temps de garantia: 2 anys més. 2 punts. Manteniment de la gespa: 4 anys més . 2 punts. Presentació d’assaigs d’acord control de qualitat Fifa: Sí. 1 punt.</mark> 
 
@@ -343,7 +334,6 @@ JGL290120
 
 <!-- pàgina 11 -->
 
-JGL290120 
 
 <mark>- SPORTS AND LANSCAPE S.L, (B67037168): 21 punts.</mark> 
 
@@ -377,7 +367,6 @@ JGL290120
 
 <!-- pàgina 12 -->
 
-JGL290120 
 
 <mark>2.- Autoritzar l’Alcaldessa Presidenta, Marta Martorell Camps, per a la signatura del contracte, d’acord amb les condicions específiques establertes, així com les possibles modificacions derivades de canvis en les destinacions dels residus.</mark> 
 
@@ -409,7 +398,6 @@ A proposta de l’Àrea de Comunicació, són adoptats els següents acords:
 
 <!-- pàgina 13 -->
 
-JGL290120 
 
 <mark>Atès que segons resulta de l’informe dels serveis tècnics municipals que consta a l’expedient resta motivada la necessitat del contracte, i que l’únic proveïdor existent al mercat amb lectors compatibles amb les targetes de lectura de banda magnètica, és ID-WASTE  S.L., s’acorda:</mark> 
 

@@ -52,7 +52,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL041120 
 
 # **1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ** 
 
@@ -80,7 +79,6 @@ Diputació de Barcelona comunica desestimació, per manca de recursos, dels ajut
 
 <!-- pàgina 3 -->
 
-JGL041120 
 
 del talús del camp de futbol i estudi previ de millora del Camí del Mig. (re4105). 
 
@@ -106,7 +104,6 @@ Aprovar una aportació a la campanya Mulla't de 585,26 euros recaptats a la jorn
 
 <!-- pàgina 4 -->
 
-JGL041120 
 
 EXTINSA S.L,  pel manteniment anual d'extintors i instal·lacions contra incendis a edificis municipals. (Exp. 2472/20) 
 
@@ -130,7 +127,6 @@ EXTINSA S.L,  pel manteniment anual d'extintors i instal·lacions contra incendi
 
 <!-- pàgina 5 -->
 
-JGL041120 
 
 - Autoritzar una despesa de 3.751 euros, iva inclòs, a càrrec de l’aplicació pressupostària 9200-22706 “Honoraris jurídics, tècnics i altres professionals”, pel serveis de  Llongueras Clotet Arquitectes per a la redacció del projecte executiu de la fase 2 dels locals associatius del Carrer Cals Frares. (CAU) (Exp. 2436/20) 
 
@@ -156,7 +152,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 6 -->
 
-JGL041120 
 
 **- Exp. 1896/20.-** Autoritzar a xxx, en representació xxx, per realitzar a la finca sita al Camí dels Nou Pins, xxx, obres consistents en la rehabilitació i reforma interior de la planta primera de la masia de Ca l'Andreu, segons projecte presentat. 
 
@@ -187,7 +182,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 7 -->
 
-JGL041120 
 
 - 223,24 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). 
 
@@ -213,7 +207,6 @@ Atès que la Junta de Govern Local a la sessió celebrada el dia 16 d’octubre 
 
 <!-- pàgina 8 -->
 
-JGL041120 
 
 comerços, autònoms i restauració per tal que puguin fer front a les pèrdues econòmiques derivades de les restriccions establertes a la resolució SLT/2546/2020 de 15 d’octubre. 
 
@@ -241,7 +234,6 @@ Atès que segon resulta de l’informe tècnic de l’àrea que consta a l’exp
 
 <!-- pàgina 9 -->
 
-JGL041120 
 
 Atès que segon resulta de l’informe tècnic de l’àrea que consta a l’expedient resta motivada la necessitat de l’actuació  i atès que no s’altera el seu objecte per evitar l’aplicació de les regles generals de contractació , s’acorda: 
 
@@ -267,7 +259,6 @@ Atès que segon resulta de l’informe tècnic de l’àrea que consta a l’exp
 
 <!-- pàgina 10 -->
 
-JGL041120 
 
 1.- Aprovar, a l’emparament de l’establert a l’article 118 de la Llei 9/2017 de Contractes del Sector Públic,  el contracte menor per al subministrament i instal·lació al Parc de Can Puigcarbó, d’aparells de calistenia  d’acord amb l’oferta presentada i l’informe  que consta a l’expedient. 
 

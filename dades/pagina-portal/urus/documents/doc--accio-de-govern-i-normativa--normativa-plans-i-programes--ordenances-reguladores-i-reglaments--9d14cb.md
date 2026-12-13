@@ -107,9 +107,7 @@ d’ **URÚS** (GIRONA)
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 pel que disposa la normativa de carreteres i en les normes municipals. Les mateixes prescripcions són aplicables a la interrupció de les obres, per raó de les circumstàncies o característiques especials del trànsit que pot dur-se a efecte a petició de l'organisme autònom Prefectura Central de Trànsit. 
 
@@ -139,9 +137,7 @@ Les infraccions al que disposa aquest apartat, així com la realització d'obres
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 danys al patrimoni públic o privat, encara que s’hagin pogut produir de manera fortuïta o aliena a la voluntat del conductor o titular del vehicle. 
 
@@ -171,9 +167,7 @@ b) En acostar-se a un pas de vianants no regulat per semàfor, o a un agent en t
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 c) Quan hi hagi animals en la via que el vehicle esta utilitzant o quan es pot preveure racionalment que hi irrompran. 
 
@@ -213,9 +207,7 @@ c) En els carrers sense vorera i, en els de gran afluència de vianants, els veh
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 <mark>A aquests efectes, quan el senyal imposi una obligació de detenció, el conductor del</mark> vehicle no pot reprendre la marxa fins a haver complert el que prescriu el senyal. 
 
@@ -257,9 +249,7 @@ e) Marques vials.
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 <mark>3. És prohibida qualsevol manipulació, modificació o ús indegut de la senyalització viària que la pugui deteriorar, induir a la confusió, reduir la seva visibilitat o la seva eficàcia, dificultar la seva interpretació o modificar el seu contingut.</mark> 
 
@@ -293,7 +283,6 @@ d’ **URÚS**
 
 ### d’ **URÚS** 
 
-(GIRONA) 
 
 <mark>5. L’Ajuntament, per garantir la seguretat viària, podrà requerir els titulars de vies, terrenys, polígons o passos privats que s’utilitzin per a la circulació de vehicles per una col·lectivitat indeterminada d’usuaris, i que tinguin accés directe a una via urbana, la col·locació dels senyals de circulació adients, per tal que els vehicles procedents dels mencionats llocs quan s’incorporin a una via pública ho facin d’acord amb l’ordenació viària d’aquesta via i amb prou garanties de seguretat.</mark> 
 
@@ -331,9 +320,7 @@ d) En les interseccions i a les seves proximitats.
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 <mark>f) En els carrils destinats a l'ús exclusiu del transport públic urbà, o en els reservats per</mark> a les bicicletes. 
 
@@ -373,9 +360,7 @@ f) Davant dels guals senyalitzats correctament.
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 ### **<mark>Article 16.- Normes de comportament.</mark>** 
 
@@ -411,9 +396,7 @@ Els ciclistes que circulin per la calçada, ho faran obligatòriament pels carri
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 Com a norma general es considerarà prohibit: 
 
@@ -455,9 +438,7 @@ d) zones d’estacionament expressament reservats a serveis d’urgència i segu
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 e) davant de les sortides d’emergència de locals destinats a establiments de pública concurrència, durant les hores d’activitat. 
 
@@ -491,7 +472,6 @@ Tots els conductors de vehicles de motor i ciclomotors resten obligats a col·la
 
 ### d’ **URÚS** 
 
-(GIRONA) 
 
 figura en la fitxa d’homologació del vehicle, corresponent al control a vehicle parat, avaluat de conformitat amb el mètode de mesurament establert en el mètode d’homologació aplicable al vehicle, d’acord a la reglamentació vigent. Nivell emissió sonora +4dB(A)= valor límit En el cas que la fitxa de característiques tècniques d’un vehicle, donada la seva antiguitat o altres raons, no indiqui el nivell d’emissió sonora per fer l’assaig seguint el procediment del vehicle aturat, l’esmentat nivell d’emissió sonora per a poder obtenir el valor límit: es determinarà d'acord amb el mètode de mesurament del procediment d'homologació aplicable al vehicle, segons la reglamentació vigent. La Inspecció tècnica haurà de dictaminar que el vehicle es troba en perfecte estat de manteniment. En aquestes condicions, es determinarà el nivell d’emissió sonora seguint la metodologia del vehicle aturat A partir d’aquest moment, el nivell d’emissió sonora que s’ha obtingut es posarà a la fitxa tècnica i serà el que es considerarà per determinar el valor límit d’emissió aplicable al vehicle. Valor obtingut + 4 dB(A)=valor límit El nivell d’emissió sonora corresponent a l‘assaig a vehicle aturat d’un ciclomotor, quan no figura a la fitxa d’homologació, és de 87 dB(A). 
 
@@ -523,9 +503,7 @@ a) sense obtenir l’autorització prèvia per a l’estacionament,
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 b) en els casos que estigui sotmesos a control horari, mantenint estacionat el vehicle en excés sobre el temps màxim permès, 
 
@@ -569,9 +547,7 @@ En espais prohibits en via pública qualificada d’atenció preferent, específ
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 20. Quan les bicicletes, cicles, patins elèctrics, VMP o anàlegs i ginys mecànics sense motor o similars estiguin lligats a elements de mobiliari urbà, arbres, fanals, semàfors, bancs, papereres o similars. 
 
@@ -609,9 +585,7 @@ Pel que fa als apartats a), b), c) i d) la retirada no comportarà cap despesa p
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 ### **CAPÍTOL VIII. VEHICLES ABANDONATS** 
 
@@ -643,9 +617,7 @@ c) Quan recollit un vehicle com a conseqüència d'avaria o accident de el matei
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
 

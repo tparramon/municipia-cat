@@ -209,11 +209,9 @@ uest document és una cò:
 
 través
 
-SIGNAT ELECTRÒNICAMENT PER:
 Meritxell Martorell Porqueres - DNI 4t (TCAT) el dia 09/08/2024 a les 10:41:07, - . - DNI xt (TCAT) el dia 12/08/2024 a les 09:30:24,
 xx (TCAT) el dia 12/08/2024 a les 10:22:58 i 4t Noemí Llauradó i Sans (R:P43000001) el dia 21/08/2024 a les 15:06:44
 
-Aq
 
 <!-- pàgina 3 -->
 
@@ -308,11 +306,9 @@ del servei de vali
 
 uest document és una cò:
 
-SIGNAT ELECTRÒNICAMENT PER:
 Meritxell Martorell Porqueres - DNI 4t (TCAT) el dia 09/08/2024 a les 10:41:07, (TCAT) el dia 12/08/2024 a les 09:30:24,
 - DNI tt (TCAT) el dia 12/08/2024 a les 10:22:58 i tt Noemí Llaurado 1 Sans 4x:P43000001I) el dia 21/08/2024 a les 15:06:44
 
-Aq
 través
 
 <!-- pàgina 4 -->
@@ -413,11 +409,9 @@ uest document és una cò:
 
 través
 
-SIGNAT ELECTRÒNICAMENT PER:
 Meritxell Martorell Porqueres - DNI 4t (TCAT) el dia 09/08/2024 a les 10:41:07, . . DNI 4t (TCAT) el dia 12/08/2024 a les 09:30:24,
 - DNI 4: (TCAT) el dia 12/08/2024 a les 10:22:58 i xi Noemí Llauradó i Sans (R:P43000001I) el dia 21/08/2024 a les 15:06:44
 
-Aq
 
 <!-- pàgina 5 -->
 
@@ -516,11 +510,9 @@ uest document és una cò:
 
 través
 
-SIGNAT ELECTRÒNICAMENT PER:
 Meritxell Martorell Porqueres - DNI tt (TCAT) el dia 09/08/2024 a les 10:41:07, - DNI xt (TCAT) el dia 12/08/2024 a les 09:30:24,
 - DNI tt (TCAT) el dia 12/08/2024 a les 10:22:58 i tt Noemí Llauradó i Sans (R:P4300000I) el dia 21/08/2024 a les 15:06:44
 
-Aq
 
 <!-- pàgina 6 -->
 
@@ -621,11 +613,9 @@ uest document és una cò:
 
 través
 
-SIGNAT ELECTRÒNICAMENT PER:
 Meritxell Martorell Porqueres - DNI tt (TCAT) el dia 09/08/2024 a les 10:41:07, - . - DNI xt (TCAT) el dia 12/08/2024 a les 09:30:24,
 - DNI 4: (TCAT) el dia 12/08/2024 a les 10:22:58 i xx Noemí Llauradó i Sans (R:P43000001I) el dia 21/08/2024 a les 15:06:44
 
-Aq
 
 <!-- pàgina 7 -->
 
@@ -728,11 +718,9 @@ uest document és una cò:
 
 través
 
-SIGNAT ELECTRÒNICAMENT PER:
 Meritxell Martorell Poraueres - DNI tt (TCAT) el dia 09/08/2024 a les 10:41:07, . . - DNI xt (TCAT) el dia 12/08/2024 a les 09:30:24,
 - DNI 4: (TCAT) el dia 12/08/2024 a les 10:22:58 i xi Noemí Llauradó i Sans (R:P43000001I) el dia 21/08/2024 a les 15:06:44
 
-Aq
 
 <!-- pàgina 8 -->
 
@@ -835,11 +823,9 @@ uest document és una cò:
 
 través
 
-SIGNAT ELECTRÒNICAMENT PER:
 Meritxell Martorell Porqueres - DNI 4t (TCAT) el dia 09/08/2024 a les 10:41:07, ....... ...,m.. —---. - DNI Xt (TCAT) el dia 12/08/2024 a les 09:30:24,
 - DNI 4: (TCAT) el dia 12/08/2024 a les 10:22:58 i xx Noemí Llauradó i Sans (R:P43000001I) el dia 21/08/2024 a les 15:06:44
 
-Aq
 
 <!-- pàgina 9 -->
 
@@ -937,11 +923,9 @@ uest document és una cò:
 
 través
 
-SIGNAT ELECTRÒNICAMENT PER:
 Meritxell Martorell Porqueres - DNI tt (TCAT) el dia 09/08/2024 a les 10:41:07, - . - DNI xt (TCAT) el dia 12/08/2024 a les 09:30:24,
 - DNI tt (TCAT) el dia 12/08/2024 a les 10:22:58 i tt Noemí Llauradó i Sans (R:P43000001I) el dia 21/08/2024 a les 15:06:44
 
-Aq
 
 <!-- pàgina 10 -->
 

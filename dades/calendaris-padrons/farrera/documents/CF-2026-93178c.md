@@ -126,7 +126,6 @@ Rambla Ferran, 18 25007 Lleida       Tel +34 973 23 04 01       tributslleida@di
 |Ajuntament de|Guimerà|IVTM|
 
 
-Rambla Ferran, 18 25007 Lleida       Tel +34 973 23 04 01       tributslleida@diputaciolleida.cat       www.tributslleida.cat
 
 <!-- pàgina 3 -->
 
@@ -183,7 +182,6 @@ Rambla Ferran, 18 25007 Lleida       Tel +34 973 23 04 01       tributslleida@di
 |Ajuntament de|Pobla de Cérvoles, la|IVTM|
 
 
-Rambla Ferran, 18 25007 Lleida       Tel +34 973 23 04 01       tributslleida@diputaciolleida.cat       www.tributslleida.cat
 
 <!-- pàgina 4 -->
 
@@ -240,7 +238,6 @@ Rambla Ferran, 18 25007 Lleida       Tel +34 973 23 04 01       tributslleida@di
 |Ajuntament de|Torrefarrera|IVTM|
 
 
-Rambla Ferran, 18 25007 Lleida       Tel +34 973 23 04 01       tributslleida@diputaciolleida.cat       www.tributslleida.cat
 
 <!-- pàgina 5 -->
 
@@ -282,7 +279,6 @@ Tot això d’acord amb l’establert als articles 8.1 i 46.1 de la Llei 29/1998
 
 Joan Talarn i Gilabert President 
 
-Rambla Ferran, 18 25007 Lleida       Tel +34 973 23 04 01       tributslleida@diputaciolleida.cat       www.tributslleida.cat 
 
 
 Signat per: Diputació de Lleida 

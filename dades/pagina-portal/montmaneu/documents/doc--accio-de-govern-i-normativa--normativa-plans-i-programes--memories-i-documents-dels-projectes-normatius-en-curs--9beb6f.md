@@ -34,7 +34,6 @@ Firmado digitalmente por PALLISE PALLISE SALVAT LAURA - 39910593G Nombre de reco
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -99,7 +98,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -129,7 +127,6 @@ A R Q U I T E C T E S:       CRISTINA ROCA MESTRES – LAURA PALLISÉ SALVAT    
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -149,7 +146,6 @@ A R Q U I T E C T E S:       CRISTINA ROCA MESTRES – LAURA PALLISÉ SALVAT    
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -194,7 +190,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -236,7 +231,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -279,7 +273,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -308,7 +301,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -347,7 +339,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -366,7 +357,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -385,7 +375,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -404,7 +393,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -448,7 +436,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -475,7 +462,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -549,7 +535,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -571,7 +556,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -587,7 +571,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -603,7 +586,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -619,7 +601,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 20 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -637,7 +618,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 21 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -671,7 +651,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 22 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -697,7 +676,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -705,7 +683,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 24 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -787,7 +764,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 25 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -855,7 +831,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 26 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -918,7 +893,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 27 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -964,7 +938,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 28 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -1016,7 +989,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 29 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1079,7 +1051,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 30 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1097,7 +1068,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 31 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1171,7 +1141,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 32 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1247,7 +1216,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 33 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1305,7 +1273,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -1315,7 +1282,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 35 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1341,7 +1307,6 @@ ALTRES DADES
 
 Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2022 a les 11:28:47 Pàgina 36 de 629** 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -1349,7 +1314,6 @@ SIGNATURES
 
 <!-- pàgina 37 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -1365,7 +1329,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 38 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -1381,7 +1344,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 39 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1453,7 +1415,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 40 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1499,7 +1460,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 41 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1517,7 +1477,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 42 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1586,7 +1545,6 @@ Agost 2007                                                        COAC · Oficin
 
 <!-- pàgina 43 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -1608,7 +1566,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 44 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1632,7 +1589,6 @@ HS-2 . V.3 (2010) OCT Oficina Consultota Tècnica COAC Col·legi d'Arquitectes d
 
 <!-- pàgina 45 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -1648,7 +1604,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 46 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -1664,7 +1619,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 47 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1682,7 +1636,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 48 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -1698,7 +1651,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 49 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1728,7 +1680,6 @@ SIGNATURES
 
 <!-- pàgina 51 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1748,7 +1699,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 52 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1766,7 +1716,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 53 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1834,7 +1783,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 54 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -1868,7 +1816,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 55 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -1884,7 +1831,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 56 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -1900,7 +1846,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 57 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -1916,7 +1861,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 58 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -1932,7 +1876,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 59 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1950,7 +1893,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 60 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -1966,7 +1908,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 61 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1992,7 +1933,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -2002,7 +1942,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 63 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -2018,7 +1957,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 64 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -2052,7 +1990,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 65 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -2121,7 +2058,6 @@ SIGNATURES
 
 <!-- pàgina 66 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -2185,7 +2121,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 67 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -2265,7 +2200,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 68 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -2330,7 +2264,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 69 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -2406,7 +2339,6 @@ Codi per a validació: YOYO3-N6XQM-UIRNA
 Data d'emissió: 29 de Març de 2022 a les 11:28:47
 Pàgina 70 de 629
 
-IDENTIFICADORS
 
 SIGNATURES ESTAT
 NO REQUEREIX SIGNATURES
@@ -2747,7 +2679,6 @@ El
 
 <!-- pàgina 71 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -2776,7 +2707,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 72 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -2826,7 +2756,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 73 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -2911,7 +2840,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 74 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -2996,7 +2924,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 75 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -3082,7 +3009,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 76 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3160,7 +3086,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 77 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3240,7 +3165,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 78 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -3314,7 +3238,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 79 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -3371,7 +3294,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 80 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3435,7 +3357,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 81 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3510,7 +3431,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 82 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -3571,7 +3491,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 83 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3637,7 +3556,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 84 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3705,7 +3623,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 85 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3771,7 +3688,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 86 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3789,7 +3705,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 87 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -3805,7 +3720,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 88 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3823,7 +3737,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 89 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -3839,7 +3752,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 90 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -3855,7 +3767,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 91 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3911,7 +3822,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 92 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -4045,7 +3955,6 @@ ICT, Infraestructures comunes de telecomunicacions, RD Llei 1/98 i **RD 346/2011
 
 <!-- pàgina 94 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -4077,7 +3986,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 95 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -4120,7 +4028,6 @@ OCT COAC     mod-nov/2021       1/12
 
 <!-- pàgina 96 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -4215,7 +4122,6 @@ OCT COAC     mod-nov/2021        2/12
 
 <!-- pàgina 97 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -4281,7 +4187,6 @@ OCT COAC     mod-nov/2021        3/12
 
 <!-- pàgina 98 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -4359,7 +4264,6 @@ OCT COAC     mod-nov/2021        4/12
 
 <!-- pàgina 99 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -4439,7 +4343,6 @@ OCT COAC     mod-nov/2021        5/12
 
 <!-- pàgina 100 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -4497,7 +4400,6 @@ OCT COAC     mod-nov/2021        6/12
 
 <!-- pàgina 101 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -4559,7 +4461,6 @@ OCT COAC     mod-nov/2021        7/12
 
 <!-- pàgina 102 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -4629,7 +4530,6 @@ OCT COAC     mod-nov/2021        8/12
 
 <!-- pàgina 103 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -4683,7 +4583,6 @@ OCT COAC     mod-nov/2021        9/12
 
 <!-- pàgina 104 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -4747,7 +4646,6 @@ OCT COAC     mod-nov/2021        10/12
 
 <!-- pàgina 105 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -4831,7 +4729,6 @@ OCT COAC     mod-nov/2021        11/12
 
 <!-- pàgina 106 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -4859,7 +4756,6 @@ OCT COAC     mod-nov/2021        12/12
 
 <!-- pàgina 107 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -4889,7 +4785,6 @@ LC21006  MEMÒRIA   –   REHABILITACIÓ HABITATGE DE CAN TIET VELL, C/ DE LA PA
 
 <!-- pàgina 108 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -4909,7 +4804,6 @@ A R Q U I T E C T E S:       CRISTINA ROCA MESTRES – LAURA PALLISÉ SALVAT    
 
 <!-- pàgina 109 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -4969,7 +4863,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 110 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -4989,7 +4882,6 @@ PROMOTOR:  DE COMPOSICIÓ ALINEACIÓ<br>ESTUDIS PRÈVIS COSSOS I ELEMENTS SORTIN
 
 <!-- pàgina 111 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5005,7 +4897,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 112 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5033,7 +4924,6 @@ ALTRES DADES Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 
 
 ESTAT **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -5043,7 +4933,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 115 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5059,7 +4948,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 116 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5075,7 +4963,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 117 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5091,7 +4978,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 118 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5129,7 +5015,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 121 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5143,7 +5028,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 122 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5177,7 +5061,6 @@ ESTAT **NO REQUEREIX SIGNATURES**
 
 <!-- pàgina 125 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -5201,7 +5084,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 **DOCUMENT** 
 
-IDENTIFICADORS 
 
 PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5223,7 +5105,6 @@ ESTAT **NO REQUEREIX SIGNATURES**
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -5237,7 +5118,6 @@ ESTAT **NO REQUEREIX SIGNATURES**
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -5271,7 +5151,6 @@ ESTAT **NO REQUEREIX SIGNATURES**
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -5285,7 +5164,6 @@ PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022**
 
 ESTAT 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -5297,7 +5175,6 @@ SIGNATURES
 
 <!-- pàgina 133 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5317,7 +5194,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -5327,7 +5203,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 135 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5347,7 +5222,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 ESTAT **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -5357,7 +5231,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 137 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5373,7 +5246,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 138 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5387,7 +5259,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 139 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5403,7 +5274,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 140 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5419,7 +5289,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 141 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -5437,7 +5306,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 142 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5461,7 +5329,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -5471,7 +5338,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 144 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5495,7 +5361,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -5503,7 +5368,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 146 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5519,7 +5383,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 147 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5539,7 +5402,6 @@ A R Q U I T E C T E S:       CRISTINA ROCA MESTRES – LAURA PALLISÉ SALVAT    
 
 <!-- pàgina 148 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5559,7 +5421,6 @@ A R Q U I T E C T E S:            LAURA PALLISÉ SALVAT - CRISTINA ROCA MESTRES 
 
 <!-- pàgina 149 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5598,7 +5459,6 @@ LT21006 PEA PLECS 1 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 150 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -5676,7 +5536,6 @@ LT21006 PEA PLECS 1 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 151 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -5754,7 +5613,6 @@ LT21006 PEA PLECS 1 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 152 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5812,7 +5670,6 @@ LT21006 PEA PLECS 1 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 153 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -5878,7 +5735,6 @@ LT21006 PEA PLECS 1 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 154 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -5936,7 +5792,6 @@ LT21006 PEA PLECS 1 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 155 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -6002,7 +5857,6 @@ LT21006 PEA PLECS 1 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 156 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -6064,7 +5918,6 @@ Pag 9 de 16
 
 <!-- pàgina 157 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -6140,7 +5993,6 @@ LT21006 PEA PLECS 1 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 158 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -6210,7 +6062,6 @@ LT21006 PEA PLECS 1 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 159 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -6270,7 +6121,6 @@ LT21006 PEA PLECS 1 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 160 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -6326,7 +6176,6 @@ LT21006 PEA PLECS 1 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 161 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -6386,7 +6235,6 @@ LT21006 PEA PLECS 1 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 162 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -6444,7 +6292,6 @@ LT21006 PEA PLECS 1 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 163 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -6496,7 +6343,6 @@ LT21006 PEA PLECS 1 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 164 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -6516,7 +6362,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 165 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -6550,7 +6395,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 166 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -6604,7 +6448,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 167 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -6642,7 +6485,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 168 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -6722,7 +6564,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 169 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -6799,7 +6640,6 @@ _Desinfecció i desinsectació_ dels locals de l'edifici que hagin pogut alberga
 
 <!-- pàgina 170 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -6826,7 +6666,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 171 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -6888,7 +6727,6 @@ L'ordre, forma d'execució i els mitjans a utilitzar de cadascuna de les parts d
 
 <!-- pàgina 172 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -6940,7 +6778,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 173 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7002,7 +6839,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 174 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7046,7 +6882,6 @@ Execució Totes aquelles terres, així com els materials que la D.F. declari de 
 
 <!-- pàgina 175 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7114,7 +6949,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 176 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7186,7 +7020,6 @@ _Col·locació i fixació provisional de la peça._ Les peces han de quedar reco
 
 <!-- pàgina 177 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -7254,7 +7087,6 @@ La designació o tipificació del formigó ha d’estar especificada a la D.T., 
 
 <!-- pàgina 178 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7288,7 +7120,6 @@ _Doblat_ . Segons article 66.3 de la instrucció EHE.
 
 <!-- pàgina 179 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7344,7 +7175,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 180 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7388,7 +7218,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 181 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7414,7 +7243,6 @@ de l'encofrat i el formigonament passin més de tres mesos, s'ha de fer una revi
 
 <!-- pàgina 182 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7460,7 +7288,6 @@ Components Maons, morter, elements d’enllaç entre les fulles de murs doblats 
 
 <!-- pàgina 183 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7498,7 +7325,6 @@ _Volta o doblat de volta._ Els recolzaments han de resistir les empentes vertica
 
 <!-- pàgina 184 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7568,7 +7394,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 185 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7613,7 +7438,6 @@ _Connectors amb vis cargolat col·locat sobre de bigues per fer d’unió amb un
 
 <!-- pàgina 186 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7693,7 +7517,6 @@ _Sistema de formació de pendents._ Podrà realitzar-se amb formigons alleugerit
 
 <!-- pàgina 187 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7741,7 +7564,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 188 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7767,7 +7589,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 189 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7799,7 +7620,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 190 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7822,7 +7642,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 191 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7867,7 +7686,6 @@ Element construït que tanca o limita un edifici, essent la part opaca de la fa�
 
 <!-- pàgina 192 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -7905,7 +7723,6 @@ Les fàbriques es treballaran sempre a una temperatura ambient que oscil·li ent
 
 <!-- pàgina 193 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7930,7 +7747,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 194 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -7964,7 +7780,6 @@ _Fulla interior, extradosat autoportant de plaques de guix laminat sobre perfila
 
 <!-- pàgina 195 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -8040,7 +7855,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 196 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -8120,7 +7934,6 @@ Pag 33 de 75
 
 <!-- pàgina 197 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -8200,7 +8013,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 198 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -8263,7 +8075,6 @@ _Guia._ Els perfils en forma d'O que conformin la guia, seran d'acer galvanitzat
 
 <!-- pàgina 199 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -8331,7 +8142,6 @@ Control i acceptació Es realitzaran les comprovacions corresponents d’identif
 
 <!-- pàgina 200 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -8369,7 +8179,6 @@ Defensa formada per barana composta de bastidor (pilastres i baranes), passamans
 
 <!-- pàgina 201 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -8437,7 +8246,6 @@ Les reixes s'ancoraran a elements resistents (mur, forjat, etc...). Si són ampi
 
 <!-- pàgina 202 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -8504,7 +8312,6 @@ Materials o productes que tenen propietats per impedir o retardar la propagació
 
 <!-- pàgina 203 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -8539,7 +8346,6 @@ UNE-EN ISO 140-4: Medición in situ del aislamiento acústico al ruido aéreo en
 
 <!-- pàgina 204 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -8570,7 +8376,6 @@ Paret sense missió portant.
 
 <!-- pàgina 205 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -8630,7 +8435,6 @@ Control i acceptació La porta ha d'obrir i tancar correctament. Tota la ferrame
 
 <!-- pàgina 206 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -8728,7 +8532,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 207 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -8796,7 +8599,6 @@ UNE-EN ISO 717: Evaluación del aislamiento acústico en los edificios y los ele
 
 <!-- pàgina 208 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -8824,7 +8626,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 209 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -8882,7 +8683,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 210 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -8934,7 +8734,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 211 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -8984,7 +8783,6 @@ _Arrebossat esquerdejat:_ Neteja i preparació de la superfície de suport. Apli
 
 <!-- pàgina 212 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -9052,7 +8850,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 213 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -9120,7 +8917,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 214 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -9146,7 +8942,6 @@ _Equip convector._ L’aire incrementa la seva temperatura al passar per un besc
 
 <!-- pàgina 215 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -9210,7 +9005,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 216 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -9260,7 +9054,6 @@ UNE-EN ISO 717: Evaluación del aislamiento acústico en los edificios y los ele
 
 <!-- pàgina 217 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -9280,7 +9073,6 @@ Són els elements que generen aigua o aire climatitzat per a la instal·lació. 
 
 <!-- pàgina 218 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -9313,7 +9105,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 219 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -9333,7 +9124,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 220 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -9399,7 +9189,6 @@ Les llumeneres és situaran 2m per sobre del nivell de terra; com a mínim es di
 
 <!-- pàgina 221 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -9459,7 +9248,6 @@ Els materials que s’utilitzin a la instal·lació en relació amb la seva afec
 
 <!-- pàgina 222 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -9541,7 +9329,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 223 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -9576,7 +9363,6 @@ _Caldera:_ Un cop situada ha de quedar connectada als diferents serveis, de mane
 
 <!-- pàgina 224 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -9614,7 +9400,6 @@ _Tubs soterrats: Col·locació sobre fons de rasa._ El pendent mínim serà d’
 
 <!-- pàgina 225 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -9694,7 +9479,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 226 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -9729,7 +9513,6 @@ _Ventilacions:_ La seva execució correspon al mateix que fa referència als bai
 
 <!-- pàgina 227 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -9776,7 +9559,6 @@ ut pericons, boneres, separadors de greixos, bombes, vàlvules.
 
 <!-- pàgina 228 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -9800,7 +9582,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 229 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -9856,7 +9637,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 230 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -9879,7 +9659,6 @@ d'estar a >= 300 mm de qualsevol conductor elèctric i s'ha de procurar que pass
 
 <!-- pàgina 231 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -9935,7 +9714,6 @@ _Escomesa:_ Les xarxes soterrades es protegiran de fenòmens de corrosió i esfo
 
 <!-- pàgina 232 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -9977,7 +9755,6 @@ En general l’execució de la instal·lació interior es realitzarà de manera 
 
 <!-- pàgina 233 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -10005,7 +9782,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL CARRER PA
 
 <!-- pàgina 234 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -10080,7 +9856,6 @@ ml conductors de posta a terra, línies d’enllaç amb la terra, línia princip
 
 <!-- pàgina 235 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -10120,7 +9895,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 236 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -10158,7 +9932,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 237 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -10176,7 +9949,6 @@ _Elements de connexió:_ Punts de connexió, de distribució, d’accés a l’u
 
 <!-- pàgina 238 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -10208,7 +9980,6 @@ LT21006 PEA PLECS 2 REHABILITACIÓ HABITATGE EXISTENT DE CAL TIET VELL <u>CARRER
 
 <!-- pàgina 239 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -10228,7 +9999,6 @@ A R Q U I T E C T E S:       CRISTINA ROCA MESTRES – LAURA PALLISÉ SALVAT    
 
 <!-- pàgina 240 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -10307,7 +10077,6 @@ ESTAT
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
-IDENTIFICADORS 
 
 ALTRES DADES Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2022 a les 11:28:47 Pàgina 241 de 629** 
 
@@ -10372,7 +10141,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -10443,7 +10211,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2022 a les 11:28:47 Pàgina 243 de 629** 
 
@@ -10510,7 +10277,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -10577,7 +10343,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -10648,7 +10413,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -10717,7 +10481,6 @@ ESTAT
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
-IDENTIFICADORS 
 
 ALTRES DADES Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2022 a les 11:28:47 Pàgina 247 de 629** 
 
@@ -10784,7 +10547,6 @@ ESTAT
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
-IDENTIFICADORS 
 
 ALTRES DADES Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2022 a les 11:28:47 Pàgina 248 de 629** 
 
@@ -10843,7 +10605,6 @@ Pàg.: 9
 
 <!-- pàgina 249 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -10902,7 +10663,6 @@ Pàg.: 10
 
 <!-- pàgina 250 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -10968,7 +10728,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -11024,7 +10783,6 @@ Pàg.: 12
 
 <!-- pàgina 252 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -11091,7 +10849,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -11159,7 +10916,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -11226,7 +10982,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -11282,7 +11037,6 @@ Pàg.: 16
 
 <!-- pàgina 256 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -11339,7 +11093,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 257 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -11397,7 +11150,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 18
 
 <!-- pàgina 258 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -11456,7 +11208,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -11510,7 +11261,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -11561,7 +11311,6 @@ Pàg.: 21
 
 <!-- pàgina 261 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -11609,7 +11358,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 262 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -11662,7 +11410,6 @@ Pàg.: 23
 
 <!-- pàgina 263 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -11710,7 +11457,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 264 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -11768,7 +11514,6 @@ Pàg.: 25
 
 <!-- pàgina 265 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -11821,7 +11566,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 266 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -11875,7 +11619,6 @@ Pàg.: 27
 
 <!-- pàgina 267 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -11936,7 +11679,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -11999,7 +11741,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -12047,7 +11788,6 @@ Pàg.: 30
 
 <!-- pàgina 270 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -12107,7 +11847,6 @@ ELEMENTS COMPOSTOS
 
 <!-- pàgina 271 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -12165,7 +11904,6 @@ Pàg.: 32
 
 <!-- pàgina 272 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -12221,7 +11959,6 @@ Pàg.: 33
 
 <!-- pàgina 273 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -12278,7 +12015,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 274 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -12334,7 +12070,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 35
 
 <!-- pàgina 275 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -12396,7 +12131,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -12443,7 +12177,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 37
 
 <!-- pàgina 277 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -12495,7 +12228,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 38
 
 <!-- pàgina 278 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -12561,7 +12293,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -12618,7 +12349,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -12665,7 +12395,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 41
 
 <!-- pàgina 281 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -12718,7 +12447,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 42
 
 <!-- pàgina 282 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -12774,7 +12502,6 @@ Pàg.: 43
 
 <!-- pàgina 283 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -12843,7 +12570,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -12866,7 +12592,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 285 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -12912,7 +12637,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -12943,7 +12667,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 47
 
 <!-- pàgina 287 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -12980,7 +12703,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 48
 
 <!-- pàgina 288 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -13019,7 +12741,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 49
 
 <!-- pàgina 289 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -13057,7 +12778,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 50
 
 <!-- pàgina 290 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -13101,7 +12821,6 @@ Pàg.: 51
 
 <!-- pàgina 291 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -13152,7 +12871,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -13180,7 +12898,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 293 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -13229,7 +12946,6 @@ PARTIDES D'OBRA
 
 <!-- pàgina 294 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -13269,7 +12985,6 @@ Pàg.: 55
 
 <!-- pàgina 295 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -13323,7 +13038,6 @@ ESTAT
 
 ALTRES DADES Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2022 a les 11:28:47 Pàgina 296 de 629** 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -13366,7 +13080,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -13409,7 +13122,6 @@ ESTAT
 
 ALTRES DADES Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2022 a les 11:28:47 Pàgina 298 de 629** 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -13438,7 +13150,6 @@ Pàg.: 59
 
 <!-- pàgina 299 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -13485,7 +13196,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -13519,7 +13229,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 61
 
 <!-- pàgina 301 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -13572,7 +13281,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -13617,7 +13325,6 @@ ESTAT
 
 ALTRES DADES Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2022 a les 11:28:47 Pàgina 303 de 629** 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -13654,7 +13361,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -13690,7 +13396,6 @@ Pàg.: 65
 
 <!-- pàgina 305 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -13731,7 +13436,6 @@ Pàg.: 66
 
 <!-- pàgina 306 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -13779,7 +13483,6 @@ Pàg.: 67
 
 <!-- pàgina 307 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -13821,7 +13524,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 308 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -13865,7 +13567,6 @@ Pàg.: 69
 
 <!-- pàgina 309 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -13918,7 +13619,6 @@ Pàg.: 70
 
 <!-- pàgina 310 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -13969,7 +13669,6 @@ Pàg.: 71
 
 <!-- pàgina 311 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -14018,7 +13717,6 @@ Pàg.: 72
 
 <!-- pàgina 312 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -14074,7 +13772,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 73
 
 <!-- pàgina 313 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -14132,7 +13829,6 @@ Pàg.: 74
 
 <!-- pàgina 314 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -14188,7 +13884,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 75
 
 <!-- pàgina 315 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -14252,7 +13947,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -14303,7 +13997,6 @@ Pàg.: 77
 
 <!-- pàgina 317 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -14359,7 +14052,6 @@ Pàg.: 78
 
 <!-- pàgina 318 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -14421,7 +14113,6 @@ Pàg.: 79
 
 <!-- pàgina 319 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -14477,7 +14168,6 @@ Pàg.: 80
 
 <!-- pàgina 320 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -14530,7 +14220,6 @@ Pàg.: 81
 
 <!-- pàgina 321 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -14585,7 +14274,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 82
 
 <!-- pàgina 322 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -14636,7 +14324,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 323 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -14691,7 +14378,6 @@ Pàg.: 84
 
 <!-- pàgina 324 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -14748,7 +14434,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 85
 
 <!-- pàgina 325 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -14802,7 +14487,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 86
 
 <!-- pàgina 326 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -14857,7 +14541,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 87
 
 <!-- pàgina 327 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -14912,7 +14595,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 88
 
 <!-- pàgina 328 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -14974,7 +14656,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -15024,7 +14705,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -15071,7 +14751,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 91
 
 <!-- pàgina 331 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -15121,7 +14800,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 332 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -15174,7 +14852,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 93
 
 <!-- pàgina 333 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -15232,7 +14909,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -15286,7 +14962,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -15337,7 +15012,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -15386,7 +15060,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 97
 
 <!-- pàgina 337 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -15443,7 +15116,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 98
 
 <!-- pàgina 338 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -15494,7 +15166,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 339 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -15546,7 +15217,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 100
 
 <!-- pàgina 340 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -15599,7 +15269,6 @@ Pàg.: 101
 
 <!-- pàgina 341 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -15665,7 +15334,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -15719,7 +15387,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -15767,7 +15434,6 @@ Pàg.: 104
 
 <!-- pàgina 344 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -15821,7 +15487,6 @@ Pàg.: 105
 
 <!-- pàgina 345 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -15886,7 +15551,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -15934,7 +15598,6 @@ Pàg.: 107
 
 <!-- pàgina 347 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -15990,7 +15653,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 108
 
 <!-- pàgina 348 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -16045,7 +15707,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 109
 
 <!-- pàgina 349 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -16109,7 +15770,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -16164,7 +15824,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -16209,7 +15868,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 112
 
 <!-- pàgina 352 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -16260,7 +15918,6 @@ Pàg.: 113
 
 <!-- pàgina 353 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -16313,7 +15970,6 @@ Pàg.: 114
 
 <!-- pàgina 354 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -16364,7 +16020,6 @@ Pàg.: 115
 
 <!-- pàgina 355 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -16409,7 +16064,6 @@ Pàg.: 116
 
 <!-- pàgina 356 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -16455,7 +16109,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 117
 
 <!-- pàgina 357 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -16508,7 +16161,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -16552,7 +16204,6 @@ Pàg.: 119
 
 <!-- pàgina 359 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -16606,7 +16257,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -16653,7 +16303,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 121
 
 <!-- pàgina 361 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -16708,7 +16357,6 @@ Pàg.: 122
 
 <!-- pàgina 362 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -16755,7 +16403,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 123
 
 <!-- pàgina 363 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -16807,7 +16454,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 364 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -16863,7 +16509,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 365 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -16918,7 +16563,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 366 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -16974,7 +16618,6 @@ Pàg.: 127
 
 <!-- pàgina 367 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -17034,7 +16677,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -17083,7 +16725,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 129
 
 <!-- pàgina 369 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -17136,7 +16777,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 130
 
 <!-- pàgina 370 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -17191,7 +16831,6 @@ Pàg.: 131
 
 <!-- pàgina 371 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -17241,7 +16880,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 132
 
 <!-- pàgina 372 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -17305,7 +16943,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -17360,7 +16997,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -17412,7 +17048,6 @@ Pàg.: 135
 
 <!-- pàgina 375 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -17469,7 +17104,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 376 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -17518,7 +17152,6 @@ Pàg.: 137
 
 <!-- pàgina 377 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -17568,7 +17201,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 138
 
 <!-- pàgina 378 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -17627,7 +17259,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -17676,7 +17307,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 380 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -17731,7 +17361,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -17761,7 +17390,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 142
 
 <!-- pàgina 382 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -17813,7 +17441,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 383 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -17863,7 +17490,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 384 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -17915,7 +17541,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 385 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -17973,7 +17598,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -18017,7 +17641,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 147
 
 <!-- pàgina 387 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -18067,7 +17690,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 388 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -18120,7 +17742,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 149
 
 <!-- pàgina 389 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -18174,7 +17795,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 150
 
 <!-- pàgina 390 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -18226,7 +17846,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 151
 
 <!-- pàgina 391 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -18284,7 +17903,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -18332,7 +17950,6 @@ Pàg.: 153
 
 <!-- pàgina 393 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -18393,7 +18010,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -18441,7 +18057,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 155
 
 <!-- pàgina 395 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -18499,7 +18114,6 @@ Pàg.: 156
 
 <!-- pàgina 396 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -18558,7 +18172,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -18601,7 +18214,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 158
 
 <!-- pàgina 398 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -18652,7 +18264,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 159
 
 <!-- pàgina 399 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -18705,7 +18316,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 160
 
 <!-- pàgina 400 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -18762,7 +18372,6 @@ Pàg.: 161
 
 <!-- pàgina 401 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -18818,7 +18427,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -18864,7 +18472,6 @@ Pàg.: 163
 
 <!-- pàgina 403 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -18918,7 +18525,6 @@ Pàg.: 164
 
 <!-- pàgina 404 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -18970,7 +18576,6 @@ Pàg.: 165
 
 <!-- pàgina 405 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -19021,7 +18626,6 @@ Pàg.: 166
 
 <!-- pàgina 406 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -19080,7 +18684,6 @@ Pàg.: 167
 
 <!-- pàgina 407 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -19136,7 +18739,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 408 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -19192,7 +18794,6 @@ Pàg.: 169
 
 <!-- pàgina 409 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -19248,7 +18849,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 410 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -19308,7 +18908,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -19355,7 +18954,6 @@ Pàg.: 172
 
 <!-- pàgina 412 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -19410,7 +19008,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 413 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -19475,7 +19072,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -19524,7 +19120,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -19552,7 +19147,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 416 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -19605,7 +19199,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -19651,7 +19244,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -19702,7 +19294,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -19744,7 +19335,6 @@ Pàg.: 180
 
 <!-- pàgina 420 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -19793,7 +19383,6 @@ Pàg.: 181
 
 <!-- pàgina 421 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -19855,7 +19444,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -19906,7 +19494,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -19949,7 +19536,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 424 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -20002,7 +19588,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 185
 
 <!-- pàgina 425 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -20060,7 +19645,6 @@ Pàg.: 186
 
 <!-- pàgina 426 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -20151,7 +19735,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 188
 
 <!-- pàgina 428 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -20204,7 +19787,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 189
 
 <!-- pàgina 429 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -20264,7 +19846,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -20313,7 +19894,6 @@ Pàg.: 191
 
 <!-- pàgina 431 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -20375,7 +19955,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -20426,7 +20005,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -20473,7 +20051,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 194
 
 <!-- pàgina 434 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -20535,7 +20112,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -20582,7 +20158,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 436 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -20636,7 +20211,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 197
 
 <!-- pàgina 437 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -20698,7 +20272,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -20749,7 +20322,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -20804,7 +20376,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -20857,7 +20428,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -20910,7 +20480,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -20970,7 +20539,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -21016,7 +20584,6 @@ Pàg.: 204
 
 <!-- pàgina 444 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -21064,7 +20631,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 445 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -21116,7 +20682,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 446 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -21161,7 +20726,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -21180,7 +20744,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 208
 
 <!-- pàgina 448 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -21198,7 +20761,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 449 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -21218,7 +20780,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 450 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -21246,7 +20807,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -21290,7 +20850,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 210
 
 <!-- pàgina 453 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -21308,7 +20867,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 454 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -21326,7 +20884,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 455 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -21346,7 +20903,6 @@ ________________________________________________________________________________
 
 <!-- pàgina 456 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -21399,7 +20955,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 457 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -21453,7 +21008,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -21502,7 +21056,6 @@ Pàg.: 213
 
 <!-- pàgina 459 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -21568,7 +21121,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -21626,7 +21178,6 @@ ESTAT
 
 ALTRES DADES Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2022 a les 11:28:47 Pàgina 461 de 629** 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -21672,7 +21223,6 @@ Pàg.: 216
 
 <!-- pàgina 462 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -21732,7 +21282,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -21786,7 +21335,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -21834,7 +21382,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 219
 
 <!-- pàgina 465 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -21897,7 +21444,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -21957,7 +21503,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -22006,7 +21551,6 @@ Pàg.: 222
 
 <!-- pàgina 468 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -22056,7 +21600,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 469 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -22110,7 +21653,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 224
 
 <!-- pàgina 470 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -22171,7 +21713,6 @@ Pàg.: 225
 
 <!-- pàgina 471 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -22225,7 +21766,6 @@ Pàg.: 226
 
 <!-- pàgina 472 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -22280,7 +21820,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 473 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -22338,7 +21877,6 @@ Pàg.: 228
 
 <!-- pàgina 474 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -22402,7 +21940,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -22452,7 +21989,6 @@ Pàg.: 230
 
 <!-- pàgina 476 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -22510,7 +22046,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -22561,7 +22096,6 @@ Pàg.: 232
 
 <!-- pàgina 478 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -22612,7 +22146,6 @@ Pàg.: 233
 
 <!-- pàgina 479 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -22661,7 +22194,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 234
 
 <!-- pàgina 480 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -22710,7 +22242,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 235
 
 <!-- pàgina 481 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -22763,7 +22294,6 @@ JUSTIFICACIÓ DE PREUS Pàg.: 236
 
 <!-- pàgina 482 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -22820,7 +22350,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 483 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -22878,7 +22407,6 @@ Pàg.: 238
 
 <!-- pàgina 484 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -22911,7 +22439,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 485 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -22956,7 +22483,6 @@ ESTAT
 
 ALTRES DADES Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2022 a les 11:28:47 Pàgina 486 de 629** 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -22987,7 +22513,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -23017,7 +22542,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -23053,7 +22577,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -23086,7 +22609,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -23120,7 +22642,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -23150,7 +22671,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -23180,7 +22700,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -23211,7 +22730,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -23242,7 +22760,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -23276,7 +22793,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -23313,7 +22829,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -23341,7 +22856,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 498 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -23376,7 +22890,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -23412,7 +22925,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -23451,7 +22963,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -23497,7 +23008,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -23548,7 +23058,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -23594,7 +23103,6 @@ ESTAT
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** ALTRES DADES Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2022 a les 11:28:47 Pàgina 504 de 629** 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -23631,7 +23139,6 @@ ESTAT
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** ALTRES DADES Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2022 a les 11:28:47 Pàgina 505 de 629** 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -23678,7 +23185,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -23728,7 +23234,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -23773,7 +23278,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -23819,7 +23323,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -23860,7 +23363,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -23900,7 +23402,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -23953,7 +23454,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -23995,7 +23495,6 @@ ESTAT
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** ALTRES DADES Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2022 a les 11:28:47 Pàgina 513 de 629** 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -24037,7 +23536,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -24077,7 +23575,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -24123,7 +23620,6 @@ ESTAT
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -24166,7 +23662,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -24211,7 +23706,6 @@ ESTAT
 
 ALTRES DADES 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -24264,7 +23758,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 520 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -24323,7 +23816,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -24387,7 +23879,6 @@ Pàg.: 2
 
 <!-- pàgina 522 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -24457,7 +23948,6 @@ EUR
 
 <!-- pàgina 523 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -24515,7 +24005,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 524 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -24593,7 +24082,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 525 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -24650,7 +24138,6 @@ Pàg.: 6
 
 <!-- pàgina 526 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -24708,7 +24195,6 @@ Pàg.: 7
 
 <!-- pàgina 527 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -24766,7 +24252,6 @@ Criteri de valoració econòmica: El preu inclou l'elaboració de la ferralla (t
 
 <!-- pàgina 528 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -24821,7 +24306,6 @@ Pàg.: 9
 
 <!-- pàgina 529 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -24872,7 +24356,6 @@ Pàg.: 10
 
 <!-- pàgina 530 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -24900,7 +24383,6 @@ AMIDAMENT DIRECTE 2,000<br>9 ED15E771 m Baixant de tub de PVC-U de paret estruct
 
 <!-- pàgina 531 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -24967,7 +24449,6 @@ Pàg.: 12
 
 <!-- pàgina 532 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -25023,7 +24504,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 533 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -25061,7 +24541,6 @@ ESTAT
 |**r01_Signed_17032022**|
 
 
-IDENTIFICADORS 
 
 ALTRES DADES Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2022 a les 11:28:47 Pàgina 534 de 629** 
 
@@ -25111,7 +24590,6 @@ Pàg.: 15
 
 <!-- pàgina 535 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -25171,7 +24649,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 536 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -25240,7 +24717,6 @@ EUR
 
 <!-- pàgina 537 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -25306,7 +24782,6 @@ Pàg.: 18
 
 <!-- pàgina 538 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -25404,7 +24879,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -25481,7 +24955,6 @@ Pàg.: 20
 
 <!-- pàgina 540 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -25555,7 +25028,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 541 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -25614,7 +25086,6 @@ Pàg.: 22
 
 <!-- pàgina 542 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -25666,7 +25137,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 543 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -25690,7 +25160,6 @@ AMIDAMENTS Pàg.: 24<br>TOTAL AMIDAMENT 10,080<br>2 EAQF8216 u Fulla per a porta
 
 <!-- pàgina 544 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -25732,7 +25201,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 545 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -25778,7 +25246,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 546 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -25802,7 +25269,6 @@ AMIDAMENTS Pàg.: 27<br>AMIDAMENT DIRECTE 2,000<br>9 EJ2311DG u Aixeta mesclador
 
 <!-- pàgina 547 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -25824,7 +25290,6 @@ AMIDAMENTS Pàg.: 28<br>2 EP11AG20 u Antena receptora de televisió digital terr
 
 <!-- pàgina 548 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -25885,7 +25350,6 @@ ESTAT
 
 ALTRES DADES Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2022 a les 11:28:47 Pàgina 549 de 629** 
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -25907,7 +25371,6 @@ EUR
 
 <!-- pàgina 550 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -25927,7 +25390,6 @@ A R Q U I T E C T E S:       CRISTINA ROCA MESTRES – LAURA PALLISÉ SALVAT    
 
 <!-- pàgina 551 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -25972,7 +25434,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 552 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -26009,7 +25470,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 553 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -26035,7 +25495,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 554 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -26071,7 +25530,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 555 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -26113,7 +25571,6 @@ EUR
 
 <!-- pàgina 556 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -26155,7 +25612,6 @@ EUR
 
 <!-- pàgina 557 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -26205,7 +25661,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -26238,7 +25693,6 @@ Pàg.: 8
 
 <!-- pàgina 559 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -26273,7 +25727,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 560 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -26312,7 +25765,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 561 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -26355,7 +25807,6 @@ EUR
 
 <!-- pàgina 562 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -26396,7 +25847,6 @@ Pàg.: 12
 
 <!-- pàgina 563 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -26433,7 +25883,6 @@ EUR
 
 <!-- pàgina 564 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -26483,7 +25932,6 @@ euros
 
 <!-- pàgina 565 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -26517,7 +25965,6 @@ Rehabilitació d´habitatge de Cal Tiet Vell
 
 <!-- pàgina 566 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -26539,7 +25986,6 @@ a R Q U I T E C T E S:            LAURA PALLISÉ SALVAT - CRISTINA ROCA MESTRES 
 
 <!-- pàgina 567 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -26567,7 +26013,6 @@ A R Q U I T E C T E S:       CRISTINA ROCA MESTRES. LAURA PALLISÉ SALVAT INFO@R
 
 <!-- pàgina 568 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -26641,7 +26086,6 @@ Dins l'obra s'han detectat aquests residus perillosos, els quals es separaran i 
 
 <!-- pàgina 569 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -26659,7 +26103,6 @@ Terres contaminades **-** especificar **-**
 
 <!-- pàgina 570 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -26681,7 +26124,6 @@ ESTUDI DE GESTIÓ DE RESIDUS                                                    
 
 <!-- pàgina 571 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -26703,7 +26145,6 @@ ESTUDI DE GESTIÓ DE RESIDUS                                                    
 
 <!-- pàgina 572 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -26725,7 +26166,6 @@ ESTUDI DE GESTIÓ DE RESIDUS                                                    
 
 <!-- pàgina 573 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -26761,7 +26201,6 @@ donarà comunicació per a la seva acceptació a la Propietat.
 
 <!-- pàgina 574 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -26793,7 +26232,6 @@ Previsió inicial de l'Estudi % de reducció per minimització Previsió final d
 
 <!-- pàgina 575 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -26825,7 +26263,6 @@ A R Q U I T E C T E S:       CRISTINA ROCA MESTRES – LAURA PALLISÉ SALVAT    
 
 <!-- pàgina 576 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -26877,7 +26314,6 @@ Tècnic redactor de l'Estudi Bàsic de Seguretat i Salut **CRISTINA ROCA MESTRES
 
 <!-- pàgina 577 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -26941,7 +26377,6 @@ LT21006 EBSS
 
 <!-- pàgina 578 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -27039,7 +26474,6 @@ LT21006 EBSS <u>REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANADELLA, 4 DE MO
 
 <!-- pàgina 579 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -27065,7 +26499,6 @@ Pag 4 de 10
 
 <!-- pàgina 580 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -27193,7 +26626,6 @@ LT21006 EBSS <u>REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANADELLA, 4 DE MO
 
 <!-- pàgina 581 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -27291,7 +26723,6 @@ LT21006 EBSS
 
 <!-- pàgina 582 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -27326,7 +26757,6 @@ Codi per a validació: **Y0YO3-N6XQM-UIKNA** Data d'emissió: **29 de Març de 2
 
 <!-- pàgina 583 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -27359,7 +26789,6 @@ LT21006 EBSS <u>REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANADELLA, 4 DE MO
 
 <!-- pàgina 584 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -27396,7 +26825,6 @@ LT21006 EBSS <u>REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANADELLA, 4 DE MO
 
 <!-- pàgina 585 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -27424,7 +26852,6 @@ LT21006 EBSS <u>REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANADELLA, 4 DE MO
 
 <!-- pàgina 586 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -27450,7 +26877,6 @@ LT21006 CONTROL QUALITAT REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANADELLA
 
 <!-- pàgina 587 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -27516,7 +26942,6 @@ Acer **T** : de baixa ductilitat
 
 <!-- pàgina 588 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -27548,7 +26973,6 @@ Els laboratoris i les entitats de control de qualitat de l’edificació hauran 
 
 <!-- pàgina 589 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -27584,7 +27008,6 @@ IDENTIFICACIÓ<br>Material:  Formigó HA amb característiques de resistència, 
 
 <!-- pàgina 590 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -27628,7 +27051,6 @@ L’entitat o el laboratori de control de qualitat acreditat redactarà un acta 
 
 <!-- pàgina 591 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -27706,7 +27128,6 @@ La definició de lots, nombre de provetes i criteris d’acceptació estaran d�
 
 <!-- pàgina 592 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -27740,7 +27161,6 @@ La Direcció d’Execució o una entitat o laboratori de control de qualitat far
 
 <!-- pàgina 593 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -27828,7 +27248,6 @@ Caldrà verificar que la informació i els valors declarats a la documentació p
 
 <!-- pàgina 594 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -27854,7 +27273,6 @@ especificacions de projecte,
 
 <!-- pàgina 595 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -27938,7 +27356,6 @@ Caldrà verificar que la informació i els valors declarats a l’autorització 
 
 <!-- pàgina 596 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -28016,7 +27433,6 @@ Caldrà verificar que la informació i els valors declarats a la documentació p
 
 <!-- pàgina 597 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -28052,7 +27468,6 @@ La Direcció Facultativa valorarà la conveniència d’efectuar, directament o 
 
 <!-- pàgina 598 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -28134,7 +27549,6 @@ En cas que no quedi expressament indicat, la direcció facultativa establirà el
 
 <!-- pàgina 599 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -28216,7 +27630,6 @@ En cas que no quedi expressament indicat, la direcció facultativa establirà el
 
 <!-- pàgina 600 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -28306,7 +27719,6 @@ El material que s’utilitzarà en l’execució de l’obra tindrà les caracte
 
 <!-- pàgina 601 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -28392,7 +27804,6 @@ En cas de dubte raonable, la Direcció Facultativa es reserva el dret de fer els
 
 <!-- pàgina 602 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -28426,7 +27837,6 @@ Valors de referència del Catálogo de Elementos Constructivos del CTE versió 0
 
 <!-- pàgina 603 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -28448,7 +27858,6 @@ LT21006 CONTROL QUALITAT REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANADELLA
 
 <!-- pàgina 604 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -28502,7 +27911,6 @@ LT21006 CONTROL QUALITAT REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANADELLA
 
 <!-- pàgina 605 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -28568,7 +27976,6 @@ LT21006 CONTROL QUALITAT REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANADELLA
 
 <!-- pàgina 606 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -28664,7 +28071,6 @@ LT21006 CONTROL QUALITAT REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANADELLA
 
 <!-- pàgina 607 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -28750,7 +28156,6 @@ Pag 5 de 14
 
 <!-- pàgina 608 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -28838,7 +28243,6 @@ Pag 6 de 14
 
 <!-- pàgina 609 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -28932,7 +28336,6 @@ Pag 7 de 14
 
 <!-- pàgina 610 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -29012,7 +28415,6 @@ LT21006 CONTROL QUALITAT REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANADELLA
 
 <!-- pàgina 611 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -29094,7 +28496,6 @@ Pag 9 de 14
 
 <!-- pàgina 612 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -29178,7 +28579,6 @@ LT21006 CONTROL QUALITAT REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANADELLA
 
 <!-- pàgina 613 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -29276,7 +28676,6 @@ Pag 11 de 14
 
 <!-- pàgina 614 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -29376,7 +28775,6 @@ Pag 12 de 14
 
 <!-- pàgina 615 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -29474,7 +28872,6 @@ Pag 13 de 14
 
 <!-- pàgina 616 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -29518,7 +28915,6 @@ LT21006 CONTROL QUALITAT REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANADELLA
 
 <!-- pàgina 617 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -29546,7 +28942,6 @@ A R Q U I T E C T E S:       CRISTINA ROCA MESTRES – LAURA PALLISÉ SALVAT    
 
 <!-- pàgina 618 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -29614,7 +29009,6 @@ LC18007 INSTRUCCIONS D’ÚS REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANAD
 
 <!-- pàgina 619 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -29676,7 +29070,6 @@ LC18007 INSTRUCCIONS D’ÚS REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANAD
 
 <!-- pàgina 620 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -29740,7 +29133,6 @@ LC18007 INSTRUCCIONS D’ÚS REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANAD
 
 <!-- pàgina 621 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -29790,7 +29182,6 @@ LC18007 INSTRUCCIONS D’ÚS REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANAD
 
 <!-- pàgina 622 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -29858,7 +29249,6 @@ LC18007 INSTRUCCIONS D’ÚS REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANAD
 
 <!-- pàgina 623 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -29936,7 +29326,6 @@ LC18007 INSTRUCCIONS D’ÚS REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANAD
 
 <!-- pàgina 624 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -29996,7 +29385,6 @@ LC18007 INSTRUCCIONS D’ÚS REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANAD
 
 <!-- pàgina 625 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -30070,7 +29458,6 @@ LC18007 INSTRUCCIONS D’ÚS REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANAD
 
 <!-- pàgina 626 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -30142,7 +29529,6 @@ LC18007 INSTRUCCIONS D’ÚS REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANAD
 
 <!-- pàgina 627 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -30214,7 +29600,6 @@ LC18007 INSTRUCCIONS D’ÚS REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANAD
 
 <!-- pàgina 628 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Montmaneu TOT r01_Signed_17032022** 
 
@@ -30290,7 +29675,6 @@ LC18007 INSTRUCCIONS D’ÚS REHABILITACIÓ HABITATGE UNIFAMILIAR C/ DE LA PANAD
 
 <!-- pàgina 629 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 

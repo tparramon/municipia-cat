@@ -77,7 +77,6 @@ Tot seguit, el Sr. Alcalde manifesta que l’ordre del dia queda configurat de l
 
 **8.-** Donar compte de la relació de decrets/resolucions d’alcaldia. 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -117,11 +116,9 @@ N **ombre de regidors presents durant la votació** : 8 **Vots a favor:** 8
 
 **Acord:** Aprovar la proposta d’acord que tot seguit es transcriu, 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -161,7 +158,6 @@ La Legislació aplicable a l'assumpte és la següent:
 
 - Llei 40/2015, d'1 d'octubre, de Règim Jurídic del Sector Públic. 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -197,7 +193,6 @@ _Cal procedir ara a complementar la delegació que es va realitzar als efectes q
 
 **_Segon.-_** _El Consell Comarcal de la Segarra, d’acord amb els articles 9.4 i 85 Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, i l’article 25 del Decret legislatiu 4/2003, de 4 de novembre, pel qual s’aprova el text refós de la Llei d’organització comarcal de Catalunya, disposa, entre les_ 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -233,7 +228,6 @@ _1.2.- D’acord amb els articles 243 i següents del Decret 179/1995, de 13 de 
 
 _2.1.- Aquesta delegació de competències tindrà vigència indefinida, si bé, podrà declararse extingida amb anterioritat pels següents motius:_ 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -275,7 +269,6 @@ _3.1.- Correspon al Consell Comarcal :_
 
 - _Recollida gratuïta domiciliària d’objectes voluminosos (trastos vells o de gran volum) i de residus el destí dels quals ha de ser la deixalleria o un gestor autoritzat._ 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -331,7 +324,6 @@ _3.2 .- Correspon a l’ajuntament_
 
 - _Realitzar si s’escau les aportacions que s’acordin per proveir el fons per la clausura de l’abocador comarcal_ 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -363,7 +355,6 @@ El Sr. Alcalde diu que ja se’ls hi ha dit i diuen que s’ha de traslladar.
 
 Sra. Mercè VALLS i QUEROL, insisteix en què això no ha der ser una excusa, i que des de el Consell Comarcal de la Segarra s’ha de fer un seguiment continuat. El servei ha de funcionar a tot el municipi (inclòs a les masies) i creu que s’ha anat a pitjor. 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -405,7 +396,6 @@ _Cervera, 15 de juny de 2020_
 
 _D’una part, el Sr. Francesc Lluch Majoral, president del Consell Comarcal de la Segarra, actuant en el seu nom i representació._ 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -439,7 +429,6 @@ _El Consell Comarcal de la Segarra es compromet a:_
 
 # **_Tercer. Compromisos de l’Ajuntament de Torà_** 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -483,7 +472,6 @@ _Justificació al Consell Comarcal per part de l’Ajuntament de la quantitat de
 
 La Legislació aplicable a l'assumpte és la següent: 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -523,7 +511,6 @@ El Sr. Alcalde diu que una cosa que s’ha fet és el camp de treball, així com
 
 **Acord:** Aprovar la proposta d’acord que tot seguit es transcriu, 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -559,7 +546,6 @@ _*Les hores s’estableixen en base a setmanes de 37,5h com a jornada completa._
 
 _.../..._ 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -597,7 +583,6 @@ Als ajuntaments, en ser la primera porta d’accés de la ciutadania i, alhora, 
 
 Però la crisi no ha acabat, i arriben altres situacions que ens exigeixen estar preparats per afrontar-les. Tant en la resposta inicial com ara, que ens cal aplicar mesures urgents per a la 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 17 -->
 
@@ -619,7 +604,6 @@ En conseqüència, es proposa al Ple de l’Ajuntament de **Torà** , l’adopci
 
 **QUART.-** Apel·lar al Govern de la Generalitat per a què es quantifiquin, conjuntament amb les entitats municipalistes, les despeses a què han hagut de fer front les administracions locals, per serveis impropis derivats de la pandèmia i per les noves regulacions i plans de desconfinament 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 18 -->
 
@@ -651,7 +635,6 @@ El govern espanyol ha anunciat que vol disposar del romanent dels ajuntaments pe
 
 El ple de l’Ajuntament de Torà manifesta que: 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 19 -->
 
@@ -677,7 +660,6 @@ La Sra. Secretaria els diu que en el punt cinquè del manifest consta el posicio
 
 **Acord:** Donar compte al Ple de la següent relació de decrets/resolucions d’alcaldia: 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 20 -->
 
@@ -715,7 +697,6 @@ La  Sra.  Laia  CEREROLS  i  SALA,  regidora  del  grup  municipal  de  Junts  p
 
 El Sr Alcalde li respon que correspon als vehicles que es troben abandonats en la via pública. 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 21 -->
 
@@ -753,7 +734,6 @@ La Sra. Mercè VALLS i QUEROL, pregunta per la resolució núm. 108/2020, ―Ins
 
 El Sr. Alcalde diu que són persones empadronades en un domicili però que no hi resideixen i la problemàtica sorgeix quan es demana un certificat de convivència i hi apareix gent que no hi viu. 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 22 -->
 
@@ -794,7 +774,6 @@ _Elaborada la liquidació del pressupost de l’exercici 2019 s’obté, a 31 de
 |_+ del Pressupost tancat_<br>|_159.077,43_|
 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 23 -->
 
@@ -838,7 +817,6 @@ _El càlcul de la capacitat o necessitat de finançament en els ens sotmesos a p
 
 **_<mark>295.227,66</mark>_** 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 24 -->
 
@@ -878,7 +856,6 @@ _Per aplicació de l’art.12 de la Llei Orgànica 2/2012, de 27 d’abril, d’
 
 _Per avaluar el compliment de la regla de la despesa en la liquidació del pressupost de l'exercici, la base de càlcul que utilitzarem serà la liquidació aprovada del pressupost de l'any anterior._ 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 25 -->
 
@@ -919,7 +896,6 @@ El pressupost general liquidat de l’exercici compleix amb la regla de la despe
 |**_Taxa de referència de creix.del PIB(2)_**|_2,70%_||
 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 26 -->
 
@@ -964,7 +940,6 @@ El PMP del quart trimestre informat al MINHAP ha estat de 18,27 dies.
 
 **1.6.** L’estalvi  brut  i  net  de  l’exercici  presenten  els  imports  de  256.512,45  €  i  22.534,98  € respectivament. 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 27 -->
 
@@ -1002,7 +977,6 @@ L’article 21 de la LOEPSF, estableix que les entitats locals que no hagin asso
 
 2.5.- Atesa la nova redacció de l'art. 32 de la LOEPSF, que regula la norma general del destí del superàvit pressupostari, en el cas que la liquidació del pressupost posi de manifest un superàvit pressupostari, aquest es destinarà a reduir el nivell d'endeutament net, sempre amb el límit del volum d'endeutament si aquest fos inferior a l'import del superàvit a destinar a la reducció del 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 28 -->
 
@@ -1030,7 +1004,6 @@ La Sra. Secretària explica els trets més destacables.
 
 ―DONAR COMPTE AL PLE DE L’AJUNTAMENT DE L’INFORME DE SECRETARIA INTERVENCIÓ SOBRE ELS ACORDS I LES RESOLUCIONS CONTRARIS A LES OBJECCIONS DE SECRETARIA INTERVENCIÓ, SOBRE ELS ACORDS ADOPTATS AMB OMISSIÓ DEL TRÀMIT DE FISCALITZACIÓ PRÈVIA I LES ANOMALIES DETECTADES EN MATÈRIA D’INGRESSOS DE L’AJUNTAMENT DE TORÀ DE L’ANY 2019. 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 29 -->
 
@@ -1058,7 +1031,6 @@ Vist que s’ha emès per la secretaria interventora de l’ajuntament de Torà 
 
 Resolució Data Concepte <u>d’alcaldia núm.</u> 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 30 -->
 
@@ -1082,7 +1054,6 @@ Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |189/2019|01/10/2019|Aixecament  objecció  formulada  per  la  contractació  de<br>personal residència ( infermer)|
 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 31 -->
 
@@ -1119,7 +1090,6 @@ Vist que la secretaria interventora de l’Ajuntament de Torà trametrà telemà
 
 # **Acord:** 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 32 -->
 
@@ -1147,7 +1117,6 @@ De conformitat amb el que estableix l’article 42 del Reglament d'Organització
 
 La Llei 15/2010, de 5 de juliol, de modificació de la Llei 3/2004, de 29 de desembre, pel qual s’estableixen mesures de lluita contra la morositat en les operacions comercials (LLCM), estableix al seu article quart l’obligatorietat de les Corporacions locals d’elaborar i remetre al Ministeri d’Economia i Hisenda un informe trimestral sobre el compliment dels terminis previstos per al pagament de les obligacions de cada Entitat Local. 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 33 -->
 
@@ -1174,7 +1143,6 @@ El  Sr.  Alcalde  informa  que  en  l´últim  mes  o  mes  i  mig  hi  hagut  d
 
 La  Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Junts per Torà (JUNTS), pregunta si aquest tema va sortir al Consell d’alcaldes del Consell Comarcal de la Segarra. I si les 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 34 -->
 
@@ -1220,7 +1188,6 @@ El Sr. Alcalde li diu que en tot moment s’ha informat de tot a l’alcalde de 
 
 - El Sr. Alcalde li respon que hi ha desperfectes pels actes vandàlics, ja s’han avisat als pares però no fan cas. 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 35 -->
 
@@ -1240,5 +1207,4 @@ Essent les 23:40 h  es donen per finalitzades les intervencions dels regidors.
 
 Essent les 23:50 h es donen per finalitzades les intervencions del públic. 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

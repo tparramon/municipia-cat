@@ -103,7 +103,6 @@ JOAN CARLES RODRÍGUEZ I CASADEVALL (24/01/2023 10:58)
 <!-- pàgina 2 -->
 
 3 AJUNTAMENT DE
-CENTELLES
 
 Consell Comarcal GD d'Osona
 
@@ -156,9 +155,7 @@ així com la revisió mèdica a l'inici del contracte laboral de cada treballado
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
 informa(dccosona.cat
 
@@ -166,10 +163,7 @@ Vyv.ccosona.cat
 
 <!-- pàgina 3 -->
 
-3 AJUNTAMENT DE
-CENTELLES
 
-Consell Comarcal GD d'Osona
 
 El Consell Comarcal d'Osona executarà el projecte que fonamenta la concessió de la
 subvenció i justificarà davant del Servei d'Ocupació de Catalunya el compliment dels
@@ -228,20 +222,13 @@ previstes a l'annex.
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informa(dccosona.cat
 
-Vyv.ccosona.cat
 
 <!-- pàgina 4 -->
 
-3 AJUNTAMENT DE
-CENTELLES
 
-Consell Comarcal GD d'Osona
 
 Les despeses anteriorment esmentades, i a les que farà front l'Ajuntament, seran liquidades
 de forma semestral, mitjançant factura, des de l'inici del contracte laboral del treballador.
@@ -290,10 +277,6 @@ document.
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informa(dccosona.cat
 
-Vyv.ccosona.cat

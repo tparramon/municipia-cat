@@ -76,7 +76,6 @@ Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR V
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -103,7 +102,6 @@ La Diputació de Tarragona, en sessió plenària de 26 d'abril de 2024, ha aprov
 La Diputació de Tarragona, en sessió plenària de 31 de maig de 2024, ha aprovat definitivament el Pla ImpulsDipta – Pla de cooperació mitjançant concertació amb municipis i entitats municipals descentralitzades , que té per objecte concretar de forma consensuada amb els ens locals l'activitat de cooperació com a instrument per articular l'assistència econòmica i tècnica que la Diputació de Tarragona presta als municipis i entitats municipals descentralitzades del Camp de Tarragona, Terres de l'Ebre i Baix Penedès. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -138,7 +136,6 @@ La legislació i normativa aplicable és la següent:
 - Decret 179/1995, de 13 de juny, pel qual s'aprova el Reglament d'Obres, Activitats i Serveis de les Entitats Locals de Catalunya (ROAS). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -171,7 +168,6 @@ L’òrgan competent per aprovar el conveni és el Ple per majoria simple.
 En matèria de transparència, l’article 14 de LTAIPBG estableix que la transparència en l’àmbit dels convenis de cooperació és aplicable a tots els convenis i encàrrecs de gestió subscrits 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -204,7 +200,6 @@ De conformitat amb l’establert a l’article 110.3 de la LRJPAP, aquest conven
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -241,7 +236,6 @@ e) Reintegraments de pagaments indeguts a càrrec del pressupost actual, pel que
 a) En els supòsits establerts als apartats  i  de l'article anterior, el reconeixement del dret  o _a b_ l'existència formal del compromís ferm d'aportació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -288,7 +282,6 @@ b) La inexistència, en l’estat de despeses del Pressupost, de crèdit destina
 4.- EXPOSAR al públic la modificació pressupostària número 1/2024, en la modalitat de crèdits extraordinaris, finançats mitjançant generació de crèdits pel termini de quinze (15) dies hàbils, mitjançant anuncis en el Butlletí Oficial de la Província de Tarragona, en el tauler electrònic i en 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -329,7 +322,6 @@ Vots en blanc: 3
 CINQUENA-. L' Ajuntament de La Bisbal de Falset té la voluntat d' alterar la denominació actual del municipi de La Bisbal de Falset substituint-lo per " La Bisbal de Montsant" d' acord a l'informe favorable de l' Institut d' Estudis Catalans i per aquest motiu en data 14/05/2024 va aprovar inicialment el canvi de nom del municipi i va sotmetre a informació pública  l' Acord 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -366,7 +358,6 @@ Per majoria absoluta
 3. L’article 177.4 del TRLRHL i l’article 36 del RD 500/1990, de 20 d’abril, estableixen que a l’ expedient s’hi especificarà la corresponent aplicació pressupostària així com el finançament 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -393,7 +384,6 @@ corresponent, el qual podrà ser amb càrrec al romanent líquid de tresoreria, 
 12. L’article 21.1 del RD 1463/2007, de 2 novembre, pel qual s’aprova el Reglament de la Llei 18/2001, de 12 de desembre, d’Estabilitat pressupostària, no serà necessària l’elaboració d’un 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -426,7 +416,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 Per majoria absoluta 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -466,7 +455,6 @@ _El nivell de cobrament dels drets reconeguts nets de l’exercici corrent a 30/
 _Per exercici tancats, els pagaments realitzats ascendeixen a 4.617,99 €  i el pendent de pagament a 837,30 €. La recaptació fins aquest darrer trimestre relativa a exercicis tancats ha estat de  23.538,72 € i el pendent de cobrament que queda pendent per exercicis tancats és de 60.907,74 €._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -507,7 +495,6 @@ Des d’ alcaldía s’ha traslladat la necessitat de donar compte al Ple del Pe
 ##### **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -541,7 +528,6 @@ Per majoria absoluta
 1. La Resolució de 14 de novembre de 2022, de la Secretaria d’Estat de Funció Pública, per la que es publica “l’Acord Marc per a una Administració del segle XXI”, BOE núm. 276, de 17 de novembre de 2022, adopta en el seu punt primer l’acord que el Govern de l’ Estat es compromet amb les organitzacions sindicals signants a promoure els canvis legislatius i normatius oportuns per assolir un increment en les retribucions del personal al servei de les administracions públiques i del seu sector públic institucional amb un horitzó temporal a tres anys (2022, 2023, 2024). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -566,7 +552,6 @@ La massa salarial del personal laboral es podrà incrementar en el percentatge m
 Sense perjudici del que es disposa en els apartats 1 a 4 de l’article 6 del RDL 4/2024, les despeses d'acció social i la productivitat o retribució variable del personal laboral es determinaran en termes d'homogeneïtat respecte al nombre d'efectius. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -597,7 +582,6 @@ L’increment de les retribucions dels membres electes de conformitat amb aquest
 ##### **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -625,7 +609,6 @@ Aprovar l’increment del 0,5% addicional de forma lineal per a tots els empleat
 En els rebuts de nòmina figurarà el següent literal: “Abonament dels endarreriments increment 2% 2024”, fent constar de forma diferenciada cadascun dels conceptes retributius sobre els quals s’apliquen les pujades i les dates d’inici i fi a la que correspon 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -652,14 +635,12 @@ Secretari Interventor Alcalde
 Helena Masegosa Marin Oscar Vidal Rodríguez 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
 <!-- pàgina 20 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -682,7 +663,6 @@ President/a: Sra. Sílvia Puerto i Lleixà Secretari: Sr. Francesc Llaó Calder�
 La diputada delegada fa la presentació de la mesa de concertació en la que es consensuarà el document bàsic de planificació definitiu que formarà part del conveni de concertació entre ambdues Administracions locals, d’acord amb allò previst a l’article 9 del Reglament regulador de la cooperació de la Diputació de Tarragona amb els ens locals mitjançant concertació i l’article 25 del Pla ImpulsDipta – Pla de cooperació mitjançant concertació amb municipis i entitats municipals descentralitzades i explica les principals característiques del Pla ImpulsDipta. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francesc LlaHelena Masego Caldero sa Marin- DNI ** (SIG) el dia 08/07/2024 a les 08:38:38 i Silvia Puerto Lleixà - DNI ** (TCAT) el dia 09/07/20TCAT) el dia 22/08/2024 a les 14:54:17 i OSCARVIDAL RODRIGUEZ- DNI ** (TCAT) el dia 22/08/24 a les 11:11:12024a les 14:56:05
 ```
 
@@ -723,7 +703,6 @@ S’analitza l’evolució de les subvencions que s’han inclòs en el Pla Impu
 S’informa del catàleg d’assistències que presta la Diputació de Tarragona a favor dels seus ens locals. Les assistències es poden consultar a la web de la Diputació de Tarragona i s’han de sol·licitar a la seu electrònica. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francesc LlaHelena Masego Caldero sa Marin- DNI ** (SIG) el dia 08/07/2024 a les 08:38:38 i Silvia Puerto Lleixà - DNI ** (TCAT) el dia 09/07/20TCAT) el dia 22/08/2024 a les 14:54:17 i OSCARVIDAL RODRIGUEZ- DNI ** (TCAT) el dia 22/08/24 a les 11:11:12024a les 14:56:05
 ```
 
@@ -746,7 +725,6 @@ El secretari de la mesa
 La diputada delegada 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francesc LlaHelena Masego Caldero sa Marin- DNI ** (SIG) el dia 08/07/2024 a les 08:38:38 i Silvia Puerto Lleixà - DNI ** (TCAT) el dia 09/07/20TCAT) el dia 22/08/2024 a les 14:54:17 i OSCARVIDAL RODRIGUEZ- DNI ** (TCAT) el dia 22/08/24 a les 11:11:12024a les 14:56:05
 ```
 
@@ -790,7 +768,6 @@ El Pla determina que s'han de destinar uns percentatges de l'import dotat a la c
 ** No s'ha de complir aquesta obligació si s'ha destinat part de la dotació a sanejar el romanent de tresoreria ajustat negatiu.(Art. 19.3) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francesc LlaHelena Masego Caldero sa Marin- DNI ** (SIG) el dia 08/07/2024 a les 08:38:38 i Silvia Puerto Lleixà - DNI ** (TCAT) el dia 09/07/20TCAT) el dia 22/08/2024 a les 14:54:17 i OSCARVIDAL RODRIGUEZ- DNI ** (TCAT) el dia 22/08/24 a les 11:11:12024a les 14:56:05
 ```
 
@@ -831,7 +808,6 @@ Un cop excloses les actuacions en els programes anteriors establerts com a oblig
 *Cal informar de l'import total i automàticament es distribueix linealment per anualitat. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francesc LlaHelena Masego Caldero sa Marin- DNI ** (SIG) el dia 08/07/2024 a les 08:38:38 i Silvia Puerto Lleixà - DNI ** (TCAT) el dia 09/07/20TCAT) el dia 22/08/2024 a les 14:54:17 i OSCARVIDAL RODRIGUEZ- DNI ** (TCAT) el dia 22/08/24 a les 11:11:12024a les 14:56:05
 ```
 
@@ -849,7 +825,6 @@ Francesc LlaHelena Masego Caldero sa Marin- DNI ** (SIG) el dia 08/07/2024 a les
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francesc LlaHelena Masego Caldero sa Marin- DNI ** (SIG) el dia 08/07/2024 a les 08:38:38 i Silvia Puerto Lleixà - DNI ** (TCAT) el dia 09/07/20TCAT) el dia 22/08/2024 a les 14:54:17 i OSCARVIDAL RODRIGUEZ- DNI ** (TCAT) el dia 22/08/24 a les 11:11:12024a les 14:56:05
 ```
 
@@ -883,7 +858,6 @@ Francesc LlaHelena Masego Caldero sa Marin- DNI ** (SIG) el dia 08/07/2024 a les
 * Opcional: Omplir en cas de saber l'actuació concreta a executar. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francesc LlaHelena Masego Caldero sa Marin- DNI ** (SIG) el dia 08/07/2024 a les 08:38:38 i Silvia Puerto Lleixà - DNI ** (TCAT) el dia 09/07/20TCAT) el dia 22/08/2024 a les 14:54:17 i OSCARVIDAL RODRIGUEZ- DNI ** (TCAT) el dia 22/08/24 a les 11:11:12024a les 14:56:05
 ```
 
@@ -898,7 +872,6 @@ Francesc LlaHelena Masego Caldero sa Marin- DNI ** (SIG) el dia 08/07/2024 a les
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francesc LlaHelena Masego Caldero sa Marin- DNI ** (SIG) el dia 08/07/2024 a les 08:38:38 i Silvia Puerto Lleixà - DNI ** (TCAT) el dia 09/07/20TCAT) el dia 22/08/2024 a les 14:54:17 i OSCARVIDAL RODRIGUEZ- DNI ** (TCAT) el dia 22/08/24 a les 11:11:12024a les 14:56:05
 ```
 
@@ -946,7 +919,6 @@ DESPESA 1: PARTIDA PRESSUPOSTARIA 210.00
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -996,7 +968,6 @@ Despesa 4: Partida pressupostària 22601
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -1049,7 +1020,6 @@ Despesa 6:  Partida pressupostària 22799
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 
@@ -1079,7 +1049,6 @@ El finançament de la despesa d’efectuarà:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/08/2024 a les 14:54:17 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 22/08/2024 a les 14:56:05
 ```
 

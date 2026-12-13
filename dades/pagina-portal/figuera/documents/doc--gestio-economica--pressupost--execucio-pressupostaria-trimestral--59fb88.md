@@ -49,8 +49,6 @@ En conseqüència es fa constar la informació tramesa al MHFP que s’annexa.
 Contra la present resolució, per tractar-se d'un acte administratiu de tràmit, no procedeix la interposició de cap tipus de recurs. No obstant això, les persones interessades hi poden formular al·legacions que han de ser resoltes en l'acte d'aquest procediment que resolgui definitivament en la via administrativa. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 3 -->
@@ -93,8 +91,6 @@ La función resumen SHA512 de dicho fichero es
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 4 -->
@@ -125,8 +121,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 5 -->
@@ -157,8 +151,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 6 -->
@@ -192,8 +184,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 7 -->
@@ -239,8 +229,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 8 -->
@@ -281,8 +269,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 9 -->
@@ -330,8 +316,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 10 -->
@@ -363,8 +347,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 11 -->
@@ -397,8 +379,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 12 -->
@@ -435,8 +415,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 +------------+---------------+----------------+--------------+-------------+---- 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 13 -->
@@ -472,8 +450,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 14 -->
@@ -514,8 +490,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 +------------+---------------+----------------+--------------+-------------+---- 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 15 -->
@@ -552,8 +526,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 16 -->
@@ -590,8 +562,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 17 -->
@@ -599,8 +569,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ---------+ |632         |   439.522,85 €|    439.522,85 €|   73.593,41 €|  73.593,41 €| | +------------+---------------+----------------+--------------+-------------+------------+ |633         |    23.796,94 €|     54.331,88 €|   74.284,88 €|  50.201,49 €| | +------------+---------------+----------------+--------------+-------------+------------+ |Total gastos| 1.701.234,61 €|  2.241.568,82 €|  620.192,93 €| 552.059,46 €| 2.279,37 €| +------------+---------------+----------------+--------------+-------------+------------+ Remanente de Tesorería (Situacion a final de trimestre vencido) +-----------------------------------------------------------------------------------+--------+---------------+ | | Código |    (euros)    | +-----------------------------------------------------------------------------------+--------+---------------+ |1.(+) FONDOS LÍQUIDOS | R29t   | 2.249.275,35 €| +-----------------------------------------------------------------------------------+--------+---------------+ |2.(+) TOTAL DERECHOS PENDIENTES DE COBRO | R09t   |    96.697,13 €| +-----------------------------------------------------------------------------------+--------+---------------+ |(+) Del Presupuesto corriente | R01    |    11.244,68 €| +-----------------------------------------------------------------------------------+--------+---------------+ |(+) De Presupuestos cerrados | R02    |    64.255,90 €| +-----------------------------------------------------------------------------------+--------+---------------+ |(+) De Otras operaciones no presupuestarias | R04    |    21.196,55 €| +-----------------------------------------------------------------------------------+--------+---------------+ |3.(-) TOTAL OBLIGACIONES PENDIENTES DE PAGO | R19t   |    78.489,09 €| +-----------------------------------------------------------------------------------+--------+---------------+ |(+) Del Presupuesto corriente | R11    |    68.133,47 €| +-----------------------------------------------------------------------------------+--------+---------------+ |(+) De Presupuestos cerrados | R12    |     5.114,16 €| +-----------------------------------------------------------------------------------+--------+---------------+ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 18 -->
@@ -608,8 +576,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 |(+) De Operaciones no presupuestarias | R15    |     5.241,46 €| +-----------------------------------------------------------------------------------+--------+---------------+ |4.(+) PARTIDAS PENDIENTES DE APLICACIÓN | R89t   |               | +-----------------------------------------------------------------------------------+--------+---------------+ |(-) Cobros realizados pendientes de aplicación definitiva | R06    |               | +-----------------------------------------------------------------------------------+--------+---------------+ |(+) Pagos realizados pendientes de aplicación definitiva | R16    |               | +-----------------------------------------------------------------------------------+--------+---------------+ |I. REMANENTE DE TESORERÍA TOTAL (1+2-3+4) | R39t   | 2.267.483,39 €| +-----------------------------------------------------------------------------------+--------+---------------+ |II. Saldos de dudoso cobro | R41    |    26.019,70 €| +-----------------------------------------------------------------------------------+--------+---------------+ |III. Exceso de financiación afectada | R42    |               | +-----------------------------------------------------------------------------------+--------+---------------+ |IV. REMANENTE DE TESORERÍA PARA GASTOS GENERALES (I-II-III) | R49t   | 2.241.463,69 €| +-----------------------------------------------------------------------------------+--------+---------------+ |V. Saldo de obligaciones pendientes de aplicar al Presupuesto a final de período (1)| R59t   |               | +-----------------------------------------------------------------------------------+--------+---------------+ |VI. Saldo de acreedores por devolución de ingresos a final de periodo | R69t   |               | +-----------------------------------------------------------------------------------+--------+---------------+ |VII. REMANENTE DE TESORERÍA PARA GASTOS GENERALES AJUSTADO(IV-V-VI) | R79t   | 2.241.463,69 €| +-----------------------------------------------------------------------------------+--------+---------------+ F.1.1.9 - Calendario y Presupuesto de Tesorería +-----------------------------------------------------+---------------+--------------+----------------+ |                      Concepto                       | Recaudación/Pagos reales            | + +---------------+---------------+----------------+ |                                                     |Recaudación/Pagos acumulada hasta el 31/12/2025 | 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 19 -->
@@ -645,8 +611,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ------+----------------+ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 20 -->
@@ -687,8 +651,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 21 -->
@@ -696,8 +658,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 +-----------------------------------------------------+---------------+--------------+----------------+ | | +-----------------------------------------------------+---------------+--------------+----------------+ |Observaciones | +-----------------------------------------------------+---------------+--------------+----------------+ | | +-----------------------------------------------------+---------------+--------------+----------------+ -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- INFORMES RESUMEN ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------F.3.2 - Informe Evaluacion - Resultado Estabilidad Presupuestaria Grupo Administracion Pública +-----------------------------+---------------+-------------+---------------+--------------------+----------------+ |                             |                             Estabilidad Presupuestaria                             | +-----------------------------+---------------+-------------+---------------+--------------------+----------------+ |                             |               |             |      Ajuste S.Europeo Cuentas      |                | +-----------------------------+---------------+-------------+---------------+--------------------+----------------+ |           Entidad           |   Ingreso no  |  Gasto no   | Ajustes propia| Ajustes por         | Capac/Nec.     | |                             |  financiero   | financiero  |Entidad |operaciones internas |Financ. Entidad | +-----------------------------+---------------+-------------+---------------+--------------------+----------------+ |09-43-058-AA-000 Figuera (La)| 2.655.986,07 €| 620.192,93 €|    -8.960,46 €| 0,00 €|  2.026.832,68 €| +-----------------------------+---------------+-------------+---------------+--------------------+----------------+ +-----------------------------------------------------------------------+-----------------------------------------------------------------------+ |                                                    Datos adicionales del formulario F.3.2.                                                     | +-----------------------------------------------------------------------+------- 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 22 -->
@@ -715,8 +675,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 23 -->
@@ -735,8 +693,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 24 -->
@@ -762,8 +718,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 +-----------------------------+-----------+------------+----------+----------------+-----------------+------------+---------------------+------------------+----------------------+-----------------+---------+--------------+--------------------+--------------+ |09-43-058-AA-000 Figuera (La)|   0,00 €  |   0,00 €   |  0,00 €  |      0,00 € |      0,00 €     |   0,00 €   |        0,00 €       |      0,00 €      | 0,00 €        |      0,00 €     |  0,00 € |    0,00 €    |        0,00 € |    0,00 €    | +-----------------------------+-----------+------------+----------+----------------+-----------------+------------+---------------------+------------------+----------------------+-----------------+---------+--------------+--------------------+--------------+ |   Total Corporación Local   |   0,00 €  |   0,00 €   |  0,00 €  |      0,00 € |      0,00 €     |   0,00 €   |        0,00 €       |      0,00 €      | 0,00 €        |      0,00 €     |  0,00 € |    0,00 €    |        0,00 € |    0,00 €    | +-----------------------------+-----------+------------+----------+----------------+-----------------+------------+---------------------+------------------+----------------------+-----------------+---------+--------------+---------------- 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 
 <!-- pàgina 25 -->
@@ -781,7 +735,5 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 | +-----------------------------+-----------+------------+----------+----------------+-----------------+------------+---------------------+------------------+----------------------+-----------------+---------+--------------+--------------------+--------------+ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 29/04/2026 a les 08:54:43
 ```
 

@@ -50,7 +50,6 @@ JGL100221
 
 <!-- pàgina 2 -->
 
-JGL100221 
 
 <mark>DOGC de 26 de gener publica les Ordres EDU/7/21 i EDU/8/21 de 22 de gener, aprovant les bases reguladores del procediment de concessió de subvencions, als ens locals de Catalunya, destinades al finançament de les escoles de música i de dansa, respectivament, de la seva titularitat, del curs 2018-2019 i del curs 2019-2020.  El termini de presentació de solꞏlicituds i la documentació justificativa s’establirà en la convocatòria que en el seu moment es publiqui.</mark> 
 
@@ -70,7 +69,6 @@ JGL100221
 
 <!-- pàgina 3 -->
 
-JGL100221 
 
 <mark>- Aprovar la relació comptable de factures F/2021/5 comprensiva de 6 fulls, per un import de 62.135,13 euros en els termes que consten a l’informe d’intervenció. (Exp. 416/21).</mark> 
 
@@ -100,7 +98,6 @@ JGL100221
 
 <!-- pàgina 4 -->
 
-JGL100221 
 
 _<mark>Policia + Equip personal"</mark>_ <mark>del pressupost prorrogat del 2020</mark> _<mark>,</mark>_ <mark>una despesa de</mark> **<mark>4.055,68 euros,</mark>** <mark>a MAC UNIFORME, per la compra d'uniformitat d'hivern d'agents nous. (Exp. 299/21)</mark> 
 
@@ -129,7 +126,6 @@ _<mark>Policia + Equip personal"</mark>_ <mark>del pressupost prorrogat del 2020
 
 <!-- pàgina 5 -->
 
-JGL100221 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 4.200 euros, s’aprova la següent liquidació:</mark> 
 
@@ -158,7 +154,6 @@ JGL100221
 
 <!-- pàgina 6 -->
 
-JGL100221 
 
 **<mark>- Exp. 236/21.-</mark>** <mark>Autoritzar a xxx, en representació de xxx, per realitzar a la finca sita al Camí dels Francesos, xxx obres consistents en la construcció d'un habitatge unifamiliar adossat, segons projecte presentat.</mark> 
 
@@ -191,7 +186,6 @@ JGL100221
 
 <!-- pàgina 7 -->
 
-JGL100221 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 19.270,33 euros, s’aprova la següent liquidació:</mark> 
 
@@ -222,7 +216,6 @@ JGL100221
 
 <!-- pàgina 8 -->
 
-JGL100221 
 
 <mark>finca sita al Cr. Edith Llaurador, xxx, treballs consistents en la millora de l'accés a la finca de Can Nolis.</mark> 
 
@@ -253,7 +246,6 @@ JGL100221
 
 <!-- pàgina 9 -->
 
-JGL100221 
 
 <mark>Caldrà que el solꞏlicitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -281,7 +273,6 @@ JGL100221
 
 <!-- pàgina 10 -->
 
-JGL100221 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 6.150 euros, s’aprova la següent liquidació:</mark> 
 
@@ -310,7 +301,6 @@ JGL100221
 
 <!-- pàgina 11 -->
 
-JGL100221 
 
 <mark>2.- Autoritzar una despesa anual a càrrec de l’aplicació pressupostària corresponent de 19.694,90 euros, adoptant el compromís d’incloure en els pressupostos municipals dels anys en vigor del conveni la quantitat suficient i adequada per atendre les despeses que se’n deriven.</mark> 
 

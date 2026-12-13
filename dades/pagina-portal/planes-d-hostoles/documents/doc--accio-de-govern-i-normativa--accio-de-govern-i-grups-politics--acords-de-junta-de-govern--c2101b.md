@@ -73,7 +73,6 @@ Oberta la sessió per la presidència, una vegada comprovada l’existència de 
 
 <!-- pàgina 2 -->
 
-Document anonimitzat 
 
 **<mark>1.JUNTA DE GOVERN LOCAL</mark>** 
 
@@ -108,7 +107,6 @@ Atès que, de conformitat amb la Llei de Contractes (LCSP), la Llei 9/2017, de 8
 
 <!-- pàgina 3 -->
 
-Document anonimitzat 
 
 Atès que l'òrgan de contractació manifesta haver comprovat el compliment d'aquesta regla. 
 
@@ -148,7 +146,6 @@ Es posa a la consideració dels membres de la Junta de Govern Local les sol·lic
 
 <!-- pàgina 4 -->
 
-Document anonimitzat 
 
 |**Sol·licitant**|**Activitat**|**Adreça**|**Nou titular**|
 |---|---|---|---|
@@ -187,7 +184,6 @@ Vist l’informe favorable emès pel Secretari de l’Ajuntament de data 18 de j
 
 <!-- pàgina 5 -->
 
-Document anonimitzat 
 
 - Per tal de donar compliment al que regeix en matèria de Seguretat i Salut, caldrà que el propi industrial que realitzarà l’obra, efectuï l’avaluació de riscos de cada una de les empreses que intervinguin, referida al centre de treball i que tingui en compte les seves característiques. 
 
@@ -236,7 +232,6 @@ A la sol·licitud s’acompanya còpia del DNI, assegurança de responsabilitat 
 
 <!-- pàgina 6 -->
 
-Document anonimitzat 
 
 A la vista del que s’exposa, es proposa a la Junta de Govern Local l’adopció del següent acord: 
 
@@ -278,7 +273,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 7 -->
 
-Document anonimitzat 
 
 # **<mark>DE MILLORA DE L’ESTAT ECOLÒGIC EN ZONES HUMIDES DE L’ESPAI</mark> NATURAL PROTEGIT DEL BRUGENT** 
 
@@ -307,7 +301,6 @@ Les actuacions subvencionables poden ser objecte de les subvencions regulades en
 
 <!-- pàgina 8 -->
 
-Document anonimitzat 
 
 <u>Annex 4-</u> Sistema de mòduls o de costos màxims de referència per a la justificació de les actuacions de manteniment d'hàbitats de prats i pastures mitjançant l'ús de la ramaderia i el pasturatge. 
 
@@ -335,7 +328,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 9 -->
 
-Document anonimitzat 
 
 # **FACTURES** 
 
@@ -388,7 +380,6 @@ Document anonimitzat
 
 <!-- pàgina 10 -->
 
-Document anonimitzat 
 
 |F/2023/846|11/07/2023|202301O118554|BASSOLS ENERGIA COMERCIAL S.L|29,64|
 |---|---|---|---|---|

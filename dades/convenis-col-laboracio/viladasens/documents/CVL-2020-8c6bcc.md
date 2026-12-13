@@ -87,7 +87,6 @@ L’Ajuntament de Viladasens abonarà anualment al Consell Comarcal la quantitat
 
 El cost de la recollida extra d'un contenidor en menys de 48 h, s'estableix en l'annex econòmic. 
 
-C/ Riera de Mus, 1 A - Tel. 972 21 32 62 - Fax 972 21 35 73 - 17003 **GIRONA** - www.girones.cat - E-mail: info@girones.cat
 
 <!-- pàgina 3 -->
 
@@ -127,7 +126,6 @@ Són causes de resolució d'aquest conveni: a) Per mutu acord de les parts.
 
 b) Incompliment de les obligacions i compromisos assumits per part d'algun dels signants. 
 
-C/ Riera de Mus, 1 A - Tel. 972 21 32 62 - Fax 972 21 35 73 - 17003 **GIRONA** - www.girones.cat - E-mail: info@girones.cat
 
 <!-- pàgina 4 -->
 
@@ -145,7 +143,6 @@ Joaquim Roca i Ventura Josep Massó Masós President Alcalde
 
 Jordi Batllori i Nouvilas Joan Maria Figueras i Xargay, Secretari Secretari 
 
-C/ Riera de Mus, 1 A - Tel. 972 21 32 62 - Fax 972 21 35 73 - 17003 **GIRONA** - www.girones.cat - E-mail: info@girones.cat
 
 <!-- pàgina 5 -->
 
@@ -157,4 +154,3 @@ C/ Riera de Mus, 1 A - Tel. 972 21 32 62 - Fax 972 21 35 73 - 17003 **GIRONA** -
 
 - Servei extra de recollida: 25 €/contenidor i servei. 
 
-C/ Riera de Mus, 1 A - Tel. 972 21 32 62 - Fax 972 21 35 73 - 17003 **GIRONA** - www.girones.cat - E-mail: info@girones.cat

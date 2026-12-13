@@ -54,7 +54,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL220720 
 
 # **DESENVOLUPAR EL PROGRAMA TEMPORAL D’INTERVENTOR/A DE LA RESIDÈNCIA I CENTRE DE DIA SANT CEBRIÀ** 
 
@@ -85,7 +84,6 @@ Sol·licituds d’autorització per treballar els dissabtes: obra Carrer Ciutat 
 
 <!-- pàgina 3 -->
 
-JGL220720 
 
 - Aprovar la relació comptable de factures **F/2020/37** comprensiva de **6** fulls, per un import de **14.325,58€** en els termes que consten a l’informe d’intervenció. (Exp. 1643/20). 
 
@@ -109,7 +107,6 @@ JGL220720
 
 <!-- pàgina 4 -->
 
-JGL220720 
 
 consta a l’expedient, per un import total de 4.820,52 euros, i procedir al seu pagament a càrrec de l’aplicació pressupostària 3200-48000 “Beques àrea d’educació”. 
 
@@ -137,7 +134,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 5 -->
 
-JGL220720 
 
 **- Exp. 1594/20.-** Autoritzar a XXX en representació de la Comunitat de Propietaris, per realitzar a la finca sita al Cr. Can Bruguera, XXX treballs consistents en la reparació de la façana. 
 
@@ -165,7 +161,6 @@ De conformitat amb l'establert a l'Ordenança Fiscal núm.23, reguladora de la T
 
 <!-- pàgina 6 -->
 
-JGL220720 
 
 El dipòsit previ serà retingut com a garantia. El termini per efectuar la reposició es considera de 9 mesos. Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
@@ -196,7 +191,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 7 -->
 
-JGL220720 
 
 La llicència resta condicionada: 
 
@@ -231,7 +225,6 @@ Atès que l’Enginyera municipal informa que la taula 1 compleix la normativa i
 
 <!-- pàgina 8 -->
 
-JGL220720 
 
 - S’autoritza la col·locació de la taula 1, mantenint la jardinera que té actualment com a element de protecció. 
 
@@ -259,7 +252,6 @@ JGL220720
 
 <!-- pàgina 9 -->
 
-JGL220720 
 
 Atès que finalitzada la vigència del contracte d’arrendament entre aquest Ajuntament i Telefònica Servicios Moviles S.A. (actualment TELXIUS TORRES ESPAÑA S.L.U) que té per objecte la utilització de l’espai necessari de l’edifici de propietat municipal, ubicat a  l’Avinguda Albèniz 22, per a la instal·lació d’equips de telecomunicació, des de l’enginyeria municipal s’han mantingut contactes en ordre a establir determinades modificacions,  s’acorda: 
 
@@ -287,7 +279,6 @@ Atès que es va publicar el corresponent edicte al perfil del contractant, seu e
 
 <!-- pàgina 10 -->
 
-JGL220720 
 
 Atès que finalitzat el termini de licitació es van presentar les empreses següents: 
 
@@ -325,7 +316,6 @@ S’acorda:
 
 <!-- pàgina 11 -->
 
-JGL220720 
 
 1.- Classificar les proposicions de les empreses presentades a la licitació per a l’adjudicació dels treballs de tancament de finestres de l’escola Tiziana , establint el següent ordre decreixent: 
 
@@ -357,7 +347,6 @@ SERVICIOS EMPRESARIALES DEL MARESME S.L. : 43,41 punts.
 
 <!-- pàgina 12 -->
 
-JGL220720 
 
 dels anteriors acords i, en particular, per a la signatura del contracte corresponent. 
 
@@ -395,7 +384,6 @@ Atès que en data 7 de juliol s’ha procedit a l’obertura dels sobres 3, cont
 
 <!-- pàgina 13 -->
 
-JGL220720 
 
    - Miquel Ortilles Rosset: 13.000 euros anuals. 
 
@@ -437,7 +425,6 @@ S’acorda:
 
 <!-- pàgina 14 -->
 
-JGL220720 
 
 **Atès que per part del Sr. Miquel Ortilles Rosset s’ha lliurat la documentació sol·licitada i s’ha donat per complimentat el requeriment practicat en relació a la documentació exigida pel Plec de Condicions i per la normativa d’aplicació.** 
 
@@ -467,7 +454,6 @@ A proposta de l’Àrea d’Educació, s’acorda:
 
 <!-- pàgina 15 -->
 
-JGL220720 
 
 1.- Prorrogar per un any (segon i últim) la vigència de la concessió administrativa de la gestió del servei públic local “Escola Municipal de Música i Dansa” que aquest Ajuntament té formalitzada amb “Formació Artística de Tiana S.L.” 
 
@@ -499,7 +485,6 @@ A proposta de l’Àrea de Cicles de Vida  s’acorda aprovar les bases del proc
 
 <!-- pàgina 16 -->
 
-JGL220720 
 
 desenvolupar el programa temporal d’interventor/a de la Residència i Centre de Dia Sant Cebrià, i constitució d’una borsa de treball, segons text que consta a l’expedient i acordar la convocatòria de l’esmentat procés. 
 

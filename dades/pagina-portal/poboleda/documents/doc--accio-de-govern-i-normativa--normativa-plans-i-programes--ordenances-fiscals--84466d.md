@@ -82,7 +82,6 @@ En el cas que els usuaris no facilitin les dades esmentades o que impedeixin les
 
 L'administració municipal pot suspendre, llevat que existeixin normes específiques que ho prohibeixin, la prestació del servei o la realització de l’activitat quan els qui estan obligats al pagament incompleixin l'obligació d'aportar les declaracions o les dades 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 3 -->
 
@@ -118,7 +117,6 @@ Quan existeixin raons socials, benèfiques, culturals o d’interès públic que
 
 Les tarifes es poden graduar per les raons esmentades en l'article anterior, inclosa la falta de capacitat econòmica, a part d'aquelles que es deriven de les conveniències del mateix servei i aprofitament (com la quantia o la intensitat de la utilització o 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 4 -->
 
@@ -154,7 +152,6 @@ La present Ordenança fiscal Deroga Expressament l’Ordenança Fiscal Nº18 vig
 
 La present Ordenança fiscal, aprovada provisionalment pel Ple de la corporació en sessió realitzada el dia 6 de novembre de 2015 i que ha quedat definitivament aprovada en data 17 de desembre de 2015, modificada en data 5 d’octubre de 2021, i modificada novament en sessió plenària de 4 d’octubre de 2022, es mantindrà en vigor des de l’1 de gener de 2023 fins a la seva modificació o derogació expressa. 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 5 -->
 
@@ -187,7 +184,6 @@ Per Entrega de cada regal 1 €
 
 Cost inferior a 1000€ 2€/entrada Cost entre 1001 i 3000€ 5€/entrada Cost superior als 3001€ 10€/entrada 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 6 -->
 
@@ -223,5 +219,4 @@ L’obligació de contribuir neix des del moment en què es produeixi el lliuram
 
 Aquest annex ha estat modificat pel Ple de la corporació en data 4 d’octubre de 2022, i estarà vigent fins que s'esdevingui la seva modificació o la seva derogació expresses. 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 

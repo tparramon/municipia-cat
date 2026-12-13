@@ -161,9 +161,7 @@ Plaça de la Constitució, 1 08630. Abrera (Barcelona) : Tel 93 770 03 25 - info
 
 Número: 2023-0713 Data: 05/04/2023
 
-CERTIFICADO
 
-2. Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 2 de 6
 
 o
 6)
@@ -200,7 +198,6 @@ bel
 El
 8)
 
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
 <!-- pàgina 3 -->
 
@@ -250,12 +247,9 @@ Plaça de la Constitució, 1 08630. Abrera (Barcelona) : Tel 93 770 03 25 - info
 
 Número: 2023-0713 Data: 05/04/2023
 
-CERTIFICADO
 
 Codi Validació: AMFSR9NA7EN9LHY7DJLLRSRQG
 
-Verificació: https://ajuntamentabrera.eadministracio.cat/
-2. Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 3 de 6
 
 <!-- pàgina 4 -->
 
@@ -308,11 +302,7 @@ Plaça de la Constitució, 1 08630. Abrera (Barcelona) : Tel 93 770 03 25 - info
 
 Número: 2023-0713 Data: 05/04/2023
 
-CERTIFICADO
 
-Codi Validació: AMFSR9NA7EN9LHY7DJLLRSRQG
-Verificació: https://ajuntamentabrera.eadministracio.cat/
-2. Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 4 de 6
 
 <!-- pàgina 5 -->
 
@@ -368,12 +358,8 @@ Plaça de la Constitució, 1 08630. Abrera (Barcelona) : Tel 93 770 03 25 - info
 
 Número: 2023-0713 Data: 05/04/2023
 
-CERTIFICADO
 
-Codi Validació: AMFSR9NA7EN9LHY7DJLLRSRQG
 
-Verificació: https://ajuntamentabrera.eadministracio.cat/
-2. Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 5 de 6
 
 <!-- pàgina 6 -->
 
@@ -410,10 +396,6 @@ Plaça de la Constitució, 1 08630. Abrera (Barcelona) : Tel 93 770 03 25 - info
 
 Número: 2023-0713 Data: 05/04/2023
 
-CERTIFICADO
 
-Codi Validació: AMFSR9NA7EN9LHY7DJLLRSRQG
 
-Verificació: https://ajuntamentabrera.eadministracio.cat/
-2. Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 6 de 6
 

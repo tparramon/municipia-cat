@@ -60,9 +60,7 @@ Codi Segur de Verificació: 9c9e18ab-7963-4f85-939d-403f6e31cf3c Origen: Adminis
 
 <!-- pàgina 2 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 Codi Segur de Verificació: 9c9e18ab-7963-4f85-939d-403f6e31cf3c Origen: Administració Identificador documento: ES_L01081000_2025_24745287 Data d'impressió: 22/12/2025 10:54:07 Pàgina 2 de 21 
 
@@ -109,9 +107,7 @@ La base liquidadora, segons la vigent ordenança fiscal nº5, és el valor super
 
 <!-- pàgina 3 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 Codi Segur de Verificació: 9c9e18ab-7963-4f85-939d-403f6e31cf3c Origen: Administració Identificador documento: ES_L01081000_2025_24745287 Data d'impressió: 22/12/2025 10:54:07 Pàgina 3 de 21 
 
@@ -142,9 +138,7 @@ Vist l’informe de l’arquitecte municipal, que diu el següent:
 
 ÒRGAN 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
@@ -183,9 +177,7 @@ En conseqüència l’informe és favorable amb les condicions següents:
 
 <!-- pàgina 5 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 Codi Segur de Verificació: 9c9e18ab-7963-4f85-939d-403f6e31cf3c Origen: Administració Identificador documento: ES_L01081000_2025_24745287 Data d'impressió: 22/12/2025 10:54:07 Pàgina 5 de 21 
 
@@ -218,9 +210,7 @@ Caldrà realitzar les obres amb estricta subjecció a la sol·licitud, als plàn
 
 <!-- pàgina 6 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 Codi Segur de Verificació: 9c9e18ab-7963-4f85-939d-403f6e31cf3c Origen: Administració Identificador documento: ES_L01081000_2025_24745287 Data d'impressió: 22/12/2025 10:54:07 Pàgina 6 de 21 
 
@@ -259,9 +249,7 @@ Documentació a presentar:
 
 <!-- pàgina 7 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 Codi Segur de Verificació: 9c9e18ab-7963-4f85-939d-403f6e31cf3c Origen: Administració Identificador documento: ES_L01081000_2025_24745287 Data d'impressió: 22/12/2025 10:54:07 Pàgina 7 de 21 
 
@@ -294,9 +282,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 8 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 Codi Segur de Verificació: 9c9e18ab-7963-4f85-939d-403f6e31cf3c Origen: Administració Identificador documento: ES_L01081000_2025_24745287 Data d'impressió: 22/12/2025 10:54:07 Pàgina 8 de 21 
 
@@ -333,9 +319,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 9 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 Codi Segur de Verificació: 9c9e18ab-7963-4f85-939d-403f6e31cf3c Origen: Administració Identificador documento: ES_L01081000_2025_24745287 Data d'impressió: 22/12/2025 10:54:07 Pàgina 9 de 21 
 
@@ -367,9 +351,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 10 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 Codi Segur de Verificació: 9c9e18ab-7963-4f85-939d-403f6e31cf3c Origen: Administració Identificador documento: ES_L01081000_2025_24745287 Data d'impressió: 22/12/2025 10:54:07 Pàgina 10 de 21 
 
@@ -402,9 +384,7 @@ La base liquidadora, segons la vigent ordenança fiscal nº5, és el valor super
 
 <!-- pàgina 11 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 Codi Segur de Verificació: 9c9e18ab-7963-4f85-939d-403f6e31cf3c Origen: Administració Identificador documento: ES_L01081000_2025_24745287 Data d'impressió: 22/12/2025 10:54:07 Pàgina 11 de 21 
 
@@ -445,9 +425,7 @@ Dipòsit reposició paviment................... ................................
 
 <!-- pàgina 12 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 ÒRGAN 
 
@@ -496,9 +474,7 @@ En conseqüència l’informe és favorable, amb les següents condicions:
 
 <!-- pàgina 13 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 Codi Segur de Verificació: 9c9e18ab-7963-4f85-939d-403f6e31cf3c Origen: Administració Identificador documento: ES_L01081000_2025_24745287 Data d'impressió: 22/12/2025 10:54:07 Pàgina 13 de 21 
 
@@ -529,9 +505,7 @@ Quan, amb la llicència d’obres, s’autoritzi l’obertura de rasa a la via p
 
 <!-- pàgina 14 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 Codi Segur de Verificació: 9c9e18ab-7963-4f85-939d-403f6e31cf3c Origen: Administració Identificador documento: ES_L01081000_2025_24745287 Data d'impressió: 22/12/2025 10:54:07 Pàgina 14 de 21 
 
@@ -566,9 +540,7 @@ El serveis tècnics municipals podran examinar si les obres o les instal·lacion
 
 <!-- pàgina 15 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 Codi Segur de Verificació: 9c9e18ab-7963-4f85-939d-403f6e31cf3c Origen: Administració Identificador documento: ES_L01081000_2025_24745287 Data d'impressió: 22/12/2025 10:54:07 Pàgina 15 de 21 
 
@@ -605,9 +577,7 @@ Atès que l’adopció d’aquest acord és competencia d’aquesta Junta de Gov
 
 <!-- pàgina 16 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -654,9 +624,7 @@ Una vegada revisada la documentació aportada cal dir el següent:
 
 <!-- pàgina 17 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 Codi Segur de Verificació: 9c9e18ab-7963-4f85-939d-403f6e31cf3c Origen: Administració Identificador documento: ES_L01081000_2025_24745287 Data d'impressió: 22/12/2025 10:54:07 Pàgina 17 de 21 
 
@@ -691,9 +659,7 @@ Atès la celebració de les següents Juntes/Plens durant els mesos de maig i ju
 
 <!-- pàgina 18 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 ÒRGAN 
 
@@ -740,9 +706,7 @@ Per tot això exposat, potestats atorgades i normativa vigent reguladora, s’ac
 
 <!-- pàgina 19 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 Codi Segur de Verificació: 9c9e18ab-7963-4f85-939d-403f6e31cf3c Origen: Administració Identificador documento: ES_L01081000_2025_24745287 Data d'impressió: 22/12/2025 10:54:07 Pàgina 19 de 21 
 
@@ -780,9 +744,7 @@ Balenyà, a la data de la signatura electrònica
 
 <!-- pàgina 20 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 Codi Segur de Verificació: 9c9e18ab-7963-4f85-939d-403f6e31cf3c Origen: Administració Identificador documento: ES_L01081000_2025_24745287 Data d'impressió: 22/12/2025 10:54:07 Pàgina 20 de 21 
 
@@ -819,9 +781,7 @@ Primer: Adjudicar el contracte de serveis de gestió pressupostària, econòmica
 
 <!-- pàgina 21 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000014-2025 
 
 Codi Segur de Verificació: 9c9e18ab-7963-4f85-939d-403f6e31cf3c Origen: Administració Identificador documento: ES_L01081000_2025_24745287 Data d'impressió: 22/12/2025 10:54:07 Pàgina 21 de 21 
 

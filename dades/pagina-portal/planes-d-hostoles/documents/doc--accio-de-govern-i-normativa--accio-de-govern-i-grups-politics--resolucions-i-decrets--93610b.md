@@ -50,7 +50,6 @@ Els Estatuts de l’ATM de l’Àrea de Girona, preveuen  l’adhesió d’altre
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -92,7 +91,6 @@ Article 3  - Adhesió de nous membres
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -139,7 +137,6 @@ Vall d’Hostoles La Garrotxa
 
 # **Ajuntament de les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 

@@ -107,7 +107,6 @@ Pàgina 1 de 9
 
 (I) Generalitat de Catalunya
 XX Departament de Territori
-i Sostenibilitat
 
 L'article 11 dels Estatuts de l'ATM, aprovats per Acord de Govern de la Generalitat de
 Catalunya de data 21 de febrer de 2017 (ACORD GOV/16/2017), faculta el Consorci per
@@ -177,7 +176,6 @@ Doc.onginal signat per- Document electrònic garantit amb signatura electrònica
 Ajuntament de Corbera de d'aquest document a l'adreça vveb csv.gencat.cat
 
 OE ALEMANY rà Original electrònic / Còpia electrònica autèntica 22/01/2020 14:46:04
-VALLS 16/12/2019, Pere Torres Data caducitat còpia:
 Grau 17/01/2020, Isidre Gavin 22/01/2023 00:00:00
 Valls 21/01/2020 Pàgina 2 de 9
 
@@ -185,7 +183,6 @@ Valls 21/01/2020 Pàgina 2 de 9
 
 (I) Generalitat de Catalunya
 XX Departament de Territori
-i Sostenibilitat
 
 a terme amb la tramitació de l'expedient corresponent d'acord amb la normativa vigent en
 matèria de subvencions i la que en cada cas resulti d'aplicació atenent a les bases per a
@@ -247,8 +244,6 @@ Doc original signat per: Document electrònic garantit amb signatura electrònic
 Ajuntament de Corbera de d'aquest document a l'adreça vveb csv.gencat.cat
 Llobregat 06/08/2019, XAV ER En o. o. o. o. Data creació còpia:
 Batea a ANY ADRIÀ Original electrònic / Còpia electrònica autèntica 22/01/2020 14:46:04
-VALLS 16/12/2019, Pere Torres Data caducitat còpia:
-Grau 17/01/2020, Isidre Gavin 22/01/2023 00:00:00
 
 Valls 21/01/2020 Pàgina 3 de 9
 
@@ -256,7 +251,6 @@ Valls 21/01/2020 Pàgina 3 de 9
 
 (I) Generalitat de Catalunya
 XX Departament de Territori
-i Sostenibilitat
 
 L'empresa Autocorb, SA, es compromet a la prestació del servei de transport de viatgers
 esmentat en les condicions que figuren en els annexos d'aquest Conveni.
@@ -330,15 +324,12 @@ Doc.onginal signat per- Document electrònic garantit amb signatura electrònica
 Ajuntament de Corbera de d'aquest document a l'adreça vveb csv.gencat.cat
 
 OE ALEMANY rà Original electrònic / Còpia electrònica autèntica 22/01/2020 14:46:04
-VALLS 16/12/2019, Pere Torres Data caducitat còpia:
-Grau 17/01/2020, Isidre Gavin 22/01/2023 00:00:00
 Valls 21/01/2020 Pàgina 4 de 9
 
 <!-- pàgina 5 -->
 
 (I) Generalitat de Catalunya
 XX Departament de Territori
-i Sostenibilitat
 
 amb caràcter provisional i a compte mitjançant transferència bancària a favor de
 l'empresa Autocorb, SA dins dels trenta dies seguents a la finalització de cada mes.
@@ -403,8 +394,6 @@ Doc original signat per: Document electrònic garantit amb signatura electrònic
 Ajuntament de Corbera de d'aquest document a l'adreça vveb csv.gencat.cat
 Llobregat 06/08/2019, XAV ER Data creació còpia:
 Batea a ANY ADRIÀ Original electrònic / Còpia electrònica autèntica 22/01/2020 14:46:04
-VALLS 16/12/2019, Pere Torres Data caducitat còpia:
-Grau 17/01/2020, Isidre Gavin 22/01/2023 00:00:00
 
 Valls 21/01/2020 Pàgina 5 de 9
 
@@ -419,7 +408,6 @@ Generalitat de Catalunya
 
 Departament de Territori
 
-i Sostenibilitat
 
 (34/07/2019 lL'alcaldelssa
 
@@ -490,8 +478,6 @@ Doc.onginal signat per- Document electrònic garantit amb signatura electrònica
 Ajuntament de Corbera de d'aquest document a l'adreça vveb csv.gencat.cat
 Llobregat 06/08/2019, XAV ER Data LA Ania.
 OE ALEMANY rà Original electrònic / Còpia electrònica autèntica 221012090 144904
-VALLS 16/12/2019, Pere Torres Data caducitat còpia:
-Grau 17/01/2020, Isidre Gavin 22/01/2023 00:00:00
 
 Pàgina 6 de 9
 
@@ -499,7 +485,6 @@ Pàgina 6 de 9
 
 ) Generalitat de Catalunya
 Departament de Territori
-i Sostenibilitat
 
 - la resolució unilateral per part de qualsevol de les parts signants, també la resolució per
 part de l'Administració de la Generalitat per motius d'interès públic degudament justificats,
@@ -560,7 +545,5 @@ Doc original signat per: Document electrònic garantit amb signatura electrònic
 Ajuntament de Corbera de d'aquest document a l'adreça vveb csv.gencat.cat
 Llobregat 06/08/2019, XAV ER Data creació còpia:
 ri LEMANY ADRIÀ Original electrònic / Còpia electrònica autèntica 22/01/2020 14:46:04
-VALLS 16/12/2019, Pere Torres Data caducitat còpia:
-Grau 17/01/2020, Isidre Gavin 22/01/2023 00:00:00
 
 Pàgina 7 de 9

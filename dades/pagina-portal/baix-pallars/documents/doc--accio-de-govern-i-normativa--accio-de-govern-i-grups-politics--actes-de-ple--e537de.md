@@ -60,7 +60,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 Desenvolupament de la sessió:
 
@@ -106,7 +105,6 @@ vivenda unifamiliar aillada, situada al Carrer Únic, núm. 8, del nucli d'Ancs.
 Vist que l'esmentada vivenda unifamiliar disposa de la cèdula d'habitabilitat de segona
 ocupació vigent, des del 5 de març de 2015 al 5 de març de 2030.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -116,7 +114,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 HS
 
-Ajuntament de Baix Pallars
 
 Vist que el Sr. Javier Aguilar Villajos es titular de diverses finques rústiques al terme
 d'Ancs, amb una superfície total de 1,7 hectàrees.
@@ -163,7 +160,6 @@ tenir obert el llibre d'explotació ramadera també al poble d'Ancs.
 - El Sr. Javier Aguilar Villajos s'obliga a sufragar les despeses que ocasionin els
 desperfectes produits pels animals en béns de titularitat pública o/i privada.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -171,7 +167,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 - El Sr. Javier Aguilar Villajos vindrà obligat a constituir una assegurança de
 responsabilitat civil pels danys i perjudicis que es puguin ocasionar a béns o persones

@@ -57,9 +57,6 @@ e mail: ajuntament A vallfogonaderiucorb.cat
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 Base 3. Expressió xifrada
 
@@ -98,14 +95,10 @@ d) Els crèdits reconeguts pel Ple derivats d'un reconeixement extrajudicial de 
 amb l'article 60.2 del RD 500/1990, fins i tot quan corresponguin a despeses realitzades en exercicis
 anteriors.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament Òvallfogonaderiucorb.cat
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 3. Les quantitats fixades en l'estat de despeses del pressupost es consignen amb caràcter limitat en
 relació amb el període de vigència del pressupost, d'acord amb la valoració de les necessitats
@@ -150,14 +143,10 @@ reclamació i publicitat del pressupost a què es refereix l'article 169 del TRL
 a despeses realitzades en exercicis anteriors, comportarà el reconeixement de l'obligació i s'hi
 hauran d'acreditar les circumstàncies que han portat a la realització de les despeses corresponents.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament Òvallfogonaderiucorb.cat
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 4. D'acord amb allò que estableix l'apartat 4 de l'article 177 del TRLRHL aprovat pel RDL 2/2004,
 de 5 de març, poden finançar el crèdit extraordinari o el suplement de crèdit:
@@ -201,16 +190,12 @@ Base 8. Transferències de crèdits
 S00/1990, de 20 d'abril, regulen el règim de les transferències de crèdit del pressupost de
 l'Ajuntament.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament vallfogonaderiucorb.cat
 
 <!-- pàgina 5 -->
 
 is
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 2. Es considera transferència de crèdit la modificació del pressupost de despeses que, sense alterar-
 ne la quantia global, fa que s'imputi l'import total o parcial d'un crèdit a altres aplicacions
@@ -252,14 +237,10 @@ a) Aportacions o compromisos ferms que provenen de persones físiques i/o juríd
 despeses pròpies conjuntament amb el consistori. És necessari que s'hagin produit els ingressos o,
 en el seu defecte, que consti en l'expedient un acord formal d'haver-se concedit l'aportació.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament vallfogonaderiucorb.cat
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 b) Alienació de béns de l'Ajuntament. Les quantitats que han de generar crèdit hauran d'estar
 efectivament recaptades.
@@ -303,14 +284,10 @@ Els òrgans competents per autoritzar els expedients de modificació dels crèdi
 
 El Ple de la corporació, previ informe de la Intervenció.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament(dvallfogonaderiucorb.cat
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 a) Per a expedients de transferències de crèdits que suposin modificacions entre diferents àrees de
 despesa.
@@ -351,14 +328,10 @@ no s'ha d'aplicar al romanent de crèdit que empari projectes finançats amb ing
 quals s'han d'incorporar obligatòriament, llevat que es desisteixi de forma total o parcial d'iniciar o
 continuar l'execució de la despesa o que esdevingui impossible realitzar-la.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament Ovallfogonaderiucorb.cat
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 Per poder procedir a la incorporació que es regula en aquesta base, hi ha d'haver mitjans de
 finançament equivalents a l'import de les incorporacions acordades.
@@ -399,14 +372,10 @@ Quan l'alcalde o el regidor delegat de l'àrea d'Hisenda estimi que el saldo d'u
 anul:lable sense pertorbació del servei podrà ordenar la incoació de l'expedient de baixa per anul-lació,
 que s'elevarà al Ple per a la seva aprovació.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament Ovallfogonaderiucorb.cat
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 En particular, es podrà recórrer a aquesta modificació de crèdit si la liquidació de l'exercici anterior
 tingués un romanent de tresoreria negatiu, d'acord amb allò que estableix a la legislació vigent.
@@ -446,16 +415,12 @@ La declaració de no disponibilitat de crèdits, així com la seva reposició a 
 No podran acordar-se autoritzacions de despeses ni transferències amb càrrec al saldo declarat no
 disponible i el seu import no podrà ser incorporat al pressupost de l'exercici segúent.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament vallfogonaderiucorb.cat
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT
 
-DE
 
-VALLFOGONA DE RIUCORB
 
 Base 17. Retenció de crèdit
 
@@ -496,14 +461,10 @@ podran agrupar en un sol acte administratiu dos o més fases d'execució del pre
 cosa, si a l'inici de l'expedient de despesa, es coneix la seva quantia exacta i el nom del perceptor,
 s'acumularan les dades d'autorització i disposició i es tramitarà en un únic document comptable AD.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament vallfogonaderiucorb.cat
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 L'autorització i disposició de despeses ordinàries, extraordinàries i urgents, dins dels límits del
 pressupost i d'acord amb allò que disposa la Llei 7/1985, de 2 d'abril, Llei reguladora de Bases de
@@ -550,14 +511,10 @@ IV. L'aprovació de les valoracions derivades dels expedients d'expropiació for
 
 V. La concessió de beques.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament Qvallfogonaderiucorb.cat
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 L'alcalde pot delegar l'autorització de la despesa en el regidor o regidors que consideri convenients.
 Aquesta delegació ha de ser expressa i en el decret corresponent cal fer esment dels seus límits i de
@@ -602,14 +559,10 @@ La mateixa delegació s'ha de considerar efectuada en el cas de subvencions conc
 l'exercici amb càrrec al pressupost corrent, però que es poden justificar i fer efectives en exercicis
 posteriors.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament valifogonaderiucorb.cat
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 També es considera efectuada la delegació anàloga quan es tracta de despeses en escoles municipals
 que han de continuar a l'exercici seguent i corresponen al mateix curs acadèmic iniciat durant en
@@ -658,9 +611,6 @@ e mail: ajuntament AOvallfogonaderiucorb.cat
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 Les despeses variables, d'acord amb les activitats que faci la corporació o de les circumstàncies
 personals dels perceptors, s'han de gestionar d'acord amb les normes generals que recullen aquestes
@@ -704,14 +654,10 @@ assignacions, en tot cas, estaran subjectes a les limitacions i condicions de l'
 
 Base 27. Règim general de la contractació
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntamentdvallfogonaderiucorb.cat
 
 <!-- pàgina 15 -->
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 La contractació d'obres, de concessió d'obres públiques, de gestió de serveis públics, de
 subministraments, de serveis, de col'laboració entre el sector públic i el sector privat i mixtes, es
@@ -755,14 +701,10 @@ de 17 de novembre, general de subvencions i el reglament de desenvolupament apro
 887/2006, de 21 de juliol, pel qual s'aprova el reglament de la llei 38/2003, de 17 de novembre,
 General de Subvencions.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament(Avallfogonaderiucorb.cat
 
 <!-- pàgina 16 -->
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 Base 31. Forma d'atorgament de les subvencions
 
@@ -806,14 +748,10 @@ del pagament dels premis als beneficiaris.
 Als justificants de pagament se'ls estamparà un segell que digui "aquesta factura ha estat presentada
 a l'ajuntament de ...... com a justificant de la subvenció amb número d'expedient ....... ",
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament Qvallfogonaderiucorb.cat
 
 <!-- pàgina 17 -->
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 Base 33. Pagament de les subvencions singularitzades
 
@@ -858,16 +796,12 @@ Una vegada hagi estat reconeguda i liquidada l'obligació, s'ha d'expedir la cor
 pagament, que és l'acte mitjançant el qual l'ordenador, en base a una obligació reconeguda i liquidada,
 expedeix la corresponent ordre de pagament.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament vallfogonaderiucorb.cat
 
 <!-- pàgina 18 -->
 
 La
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 Aquesta fase, d'acord amb la Instrucció de comptabilitat local de 20 de setembre de 2013, no tindrà
 reflex comptable.
@@ -914,16 +848,12 @@ Base 38. Pagaments efectius
 Els pagaments efectius a tercers i a proveidors per factures de subministraments i serveis s'han
 d'efectuar mitjançant transferència bancària, per tal que s'abonin al compte del respectiu creditor.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament Qvallfogonaderiucorb.cat
 
 <!-- pàgina 19 -->
 
-AJUNTAMENT
 
-DE
 
-VALLFOGONA DE RIUCORB
 
 Aquest està obligat a acreditar davant l'Ajuntament que és titular del compte al qual s'ha de fer
 l'abonament. En casos excepcionals es pot utilitzar altres mitjans de pagament si la Tresoreria ho
@@ -970,14 +900,10 @@ La Intervenció i la Tresoreria han de portar nota dels lliuraments expedits pen
 
 .. poder exigir en el moment oportú la justificació o responsabilitat que se'n derivi.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament vallfogonaderiucorb.cat
 
 <!-- pàgina 20 -->
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 Base 41. Registre
 
@@ -1024,14 +950,10 @@ la qual ha de constar la presa de raó de l'interventor. La disposició de fons 
 s'ha de fer sota la responsabilitat de l'habilitat, i mitjançant els sistemes comuns admesos en l'àmbit
 bancari.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament AÒvallfogonaderiucorb.cat
 
 <!-- pàgina 21 -->
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 La provisió inicial de fons per a bestretes de caixa fixa s'ha de registrar com un moviment intern de
 tresoreria, des de la tresoreria operativa de l'entitat a la tresoreria restringida de pagaments.
@@ -1074,16 +996,12 @@ la corresponent justificació.
 Amb caràcter general, l'aprovació del compte justificatiu comporta la imputació econòmica i
 pressupostària de les despeses que s'inclouen i la reposició dels fons al caixer.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament Qvallfogonaderiucorb.cat
 
 <!-- pàgina 22 -->
 
 ——l
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 El control i regulació de les bestretes de caixa fixa es farà segons les normes fixades per la
 Intervenció.
@@ -1125,16 +1043,12 @@ Base 45. Règim General
 
 Tots els cabals s'han d'ingressar a la Tresoreria i han de ser custodiats a la Caixa de la corporació.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntamentG)vallfogonaderiucorb.cat
 
 <!-- pàgina 23 -->
 
 —n—
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 Correspon a la Tresoreria, com a oficina encarregada de la custòdia de valors mobiliaris propietat de
 l'Ajuntament, cobrar puntualment cupons, censos, deixes i altres ingressos corresponents i informar
@@ -1178,14 +1092,10 @@ caràcter nacional.
 L'exercici de la funció interventora es regula per la normativa establerta per cada Ajuntament i per
 aquestes bases. En tot allò que no estigui regulat en la normativa local, serà d'aplicació la normativa
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament Qvalifogonaderiucorb.cat
 
 <!-- pàgina 24 -->
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 de l'Administració general de l'Estat vigent en cada moment, en concret el que es preveu al RD
 2188/1995, de 28 de desembre, pel qual es desenvolupa el règim de control intern exercir per la
@@ -1231,16 +1141,12 @@ es va resoldre la discrepància formulada per la Intervenció d'aquest Ajuntamen
 I caldrà que s'incorpori a l'expedient còpia de la resolució i un informe del departament gestor que
 justifiqui la resolució a adoptar.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament Qvallfogonaderiucorb.cat
 
 <!-- pàgina 25 -->
 
-AJUNTAMENT
 
-DE
 
-VALLFOGONA DE RIUCORB
 
 6. TANCAMENT DE L'EXERCICI PRESSUPOSTARI
 
@@ -1284,16 +1190,12 @@ Deutes del quart, i successius exercicis anteriors al que correspon la liquidaci
 El càlcul del dubtós cobrament s'ha de realitzar considerant els drets reconeguts nets pendents de
 cobrament dels capítols 1, 2, 3 i 5, sense incloure els ingressos garantits.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament Ovallfogonaderiucorb.cat
 
 <!-- pàgina 26 -->
 
-AJUNTAMENT
 
-DE
 
-VALLFOGONA DE RIUCORB
 
 7. INSTRUMENTS I PROCEDIMENTS PER ADOPTAR LA NORMATIVA
 PRESSUPOSTARIA ALS PRINCIPIS CONTINGUTS EN LA LLEI D'ESTABILITAT
@@ -1340,13 +1242,10 @@ vveb i s'inclourà en el corresponent pla de tresoreria immediatament posterior 
 publicació, les mesures de reducció del seu període mig de pagament a proveidors per a complir amb
 el termini màxim de pagament previst en la normativa sobre morositat.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament Ovallfogonaderiucorb.cat
 
 <!-- pàgina 27 -->
 
-DE
-VALLFOGONA DE RIUCORB
 
 Base 59. Informe trimestral de l'Interventor
 
@@ -1394,9 +1293,6 @@ e mail: ajuntament Qvallfogonaderiucorb.cat
 
 ——l
 
-AJUNTAMENT
-DE
-VALLFOGONA DE RIUCORB
 
 DILIGÈNCIA:
 
@@ -1407,6 +1303,5 @@ Vallfogona de Riucorb, 12 de novembre de 2015
 
 La secretària interventora acc.
 
-Carrer de la Font, 4 — Tel/Fax 977 88 00 00 — 43427 VALLFOGONA DE RIUCORB ( Conca de Barberà)
 e mail: ajuntament dvallfogonaderiucorb.cat
 

@@ -82,7 +82,6 @@ Les condicions particulars amb què es prestarà el servei estaran definides al 
 
 2.2.- L’Ajuntament només podrà recuperar la competència i per tant revocar la delegació quan hagi finalitzat la vigència del contracte del Consell Comarcal amb el concessionari del servei, 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -122,7 +121,6 @@ amb un preavís de com a mínim tres mesos anteriors a la finalització de la vi
 
 - Buidatge de contenidors i condicionament  de les àrees de reciclatge de les poblacions on es realitza el porta a porta. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -172,7 +170,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 # **Disposicions finals** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -188,5 +185,4 @@ El president del Consell Comarcal de L’alcalde de l’Ajuntament de Torà la S
 
 Francesc Lluch Majoral                                            Magí Coscollola Andreu 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

@@ -107,7 +107,6 @@ e) S´haurà de presentar una descripció del lloc on habitarà l´animal.
 
 f) Certificació de capacitat física i aptitud psicològica d´acord amb el que disposa l´article 3 del Reial Decret 287/2002, de 22 de març 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 3 -->
 
@@ -148,7 +147,6 @@ Qualsevol veterinari sigui privat o integrat a alguna Administració Pública, a
 
 ## **Article 15è** 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 4 -->
 
@@ -189,7 +187,6 @@ e) Comunicar a l´Ajuntament amb caràcter immediat qualsevol incidència que es
 
 f) Satisfer totes les despeses que comporti l´execució de les anteriors obligacions. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 5 -->
 
@@ -229,7 +226,6 @@ En cas de mort i desaparició d´un animal inscrit al Cens municipal, el seu pos
 
 Els canvis de domicili del propietari d´animals inscrits al Cens municipal hauran de ser notificats a l´Ajuntament en el termini de quinze dies des que es produeixin. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 6 -->
 
@@ -269,7 +265,6 @@ TÍTOL VI NORMES DE TRACTE DELS ANIMALS
 
 ## **Article 34è** 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 7 -->
 
@@ -321,7 +316,6 @@ TÍTOL VII PRESÈNCIA D´ANIMALS ALS ESPAIS PÚBLICS I ALS ESTABLIMENTS
 
 1. Resta prohibida l´entrada o tinença d´animals domèstics a qualsevol local destinat a la fabricació, emmagatzematge, transport, manipulació o venda d´aliments. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 8 -->
 
@@ -362,7 +356,6 @@ TÍTOL IX INFRACCIONS I SANCIONS
 
 ## **Article 42è** 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 9 -->
 
@@ -396,7 +389,6 @@ Article 18. No disposar de o no exhibir la cartilla sanitària Màxim 30€ Arti
 
 Article 19.c. No sotmetre l´animal agressor a observació veterinària Màxim 60€ Article 19.d. No presentar la documentació o el certificat veterinari Màxim 30€ Article 19.e. No comunicar incidències a l´Ajuntament Màxim 30€ 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 10 -->
 
@@ -428,5 +420,4 @@ Article 37.4. Entrada, circulació o permanença de gossos i d´altres animals a
 
 Des les infraccions consistents en actuacions d´animals en seran responsables solidaris llurs propietaris i posseïdors. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 

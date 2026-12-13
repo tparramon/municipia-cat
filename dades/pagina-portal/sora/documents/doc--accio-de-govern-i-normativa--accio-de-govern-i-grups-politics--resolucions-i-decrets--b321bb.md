@@ -51,7 +51,6 @@ IDENTIFICADORS
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/59_ATORGAMENT LLICÈNCIA MAS CASARAMONA_27032025** 
 
 ESTAT 
 
@@ -86,7 +85,6 @@ _2.3 Que les Normes regulen, entre altres, el tipus d’obres permeses en aquest
 
 ### **MARC JURÍDIC APLICABLE** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 2
 
@@ -96,7 +94,6 @@ IDENTIFICADORS Núm.: **2025/59**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/59_ATORGAMENT LLICÈNCIA MAS CASARAMONA_27032025** 
 
 ESTAT 
 
@@ -147,7 +144,6 @@ El document ha estat signat per :
 
 ### **FONAMENTS DE DRET** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 3
 
@@ -157,7 +153,6 @@ IDENTIFICADORS Núm.: **2025/59**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/59_ATORGAMENT LLICÈNCIA MAS CASARAMONA_27032025** 
 
 ESTAT 
 
@@ -198,7 +193,6 @@ _a) Es presenten acompanyades del nombre d’exemplars de la documentació tècn
 
 _b) L’ens local requereix simultàniament els informes interns o externs, preceptius o facultatius que s’hagin d’obtenir. La corporació pot sol·licitar al consell comarcal i a les administracions amb competència per a l’assistència_ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 4
 
@@ -208,7 +202,6 @@ IDENTIFICADORS Núm.: **2025/59**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/59_ATORGAMENT LLICÈNCIA MAS CASARAMONA_27032025** 
 
 ESTAT 
 
@@ -245,7 +238,6 @@ _3. L’ingrés a compte resultant de l’autoliquidació provisional que haurà
 
 Fent ús de les atribucions que tinc atorgades com a Alcalde-President de la Corporació de Sora per l’article 53.1 del Decret Legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya, 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 5
 
@@ -253,7 +245,6 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/59_ATORGAMENT LLICÈNCIA MAS CASARAMONA_27032025** 
 
 **SIGNAT** 27/03/2025 20:43 
 
@@ -306,7 +297,6 @@ IDENTIFICADORS
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/59_ATORGAMENT LLICÈNCIA MAS CASARAMONA_27032025** 
 
 **SIGNAT** 27/03/2025 20:43 
 
@@ -338,7 +328,6 @@ Ho certifico i en dono fe, el Secretari-Interventor, Arnau Bonell i López
 Sora, a la data i hora que resten enregistrades a la diligència de signatura electrònica del document. 
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 7
 

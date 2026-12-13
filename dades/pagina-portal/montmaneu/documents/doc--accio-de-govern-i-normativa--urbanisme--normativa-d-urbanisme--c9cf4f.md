@@ -43,7 +43,6 @@ Gener de 2023
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -104,7 +103,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -162,7 +160,6 @@ _X PLÀNOLS DE XARXES DE SERVEIS_
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -202,7 +199,6 @@ D’una banda, a l’article 96 del TRLU s’especifica que la modificació de q
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -232,7 +228,6 @@ L’àmbit definit per la present Modificació puntual del POUM es tracta d’un
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -271,7 +266,6 @@ L’àmbit geogràfic de la Modificació puntual del POUM es tracta d’un àmbi
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -321,7 +315,6 @@ Els usos i la situació de les edificacions existents s’identifiquen als plàn
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -361,7 +354,6 @@ Al sector d’usos industrials PPU-01 Plans de l’Hostal, els criteris principa
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -394,7 +386,6 @@ L’àmbit objecte de la present Modificació puntual del POUM s’inscriu en aq
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -436,7 +427,6 @@ La proposta manté els paràmetres definits a la fitxa del sector PPU-01: el sò
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -479,7 +469,6 @@ La Modificació puntual del POUM proposa 74.719 m2 de superfície destinada a si
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -529,7 +518,6 @@ Segons les dades del Cadastre l’àmbit de la Modificació puntual del POUM aba
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -585,7 +573,6 @@ El marc urbanístic d’aplicació ve regulat pel Decret legislatiu 1/2010, pel 
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -623,7 +610,6 @@ Per assolir-ho cal la intervenció pública, a través de l’activitat urbanís
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -683,7 +669,6 @@ D’acord amb l’article 58.7 del TRLU, es concreta la delimitació del sector,
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -732,7 +717,6 @@ La creació de la nova zona industrial aïllada tipus A (clau 7a) i la definici�
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -778,7 +762,6 @@ El desenvolupament d'aquest sector comportarà que els propietaris que hi estan 
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -816,7 +799,6 @@ En data 16 de setembre de 2020, la Gerència de Serveis d'Infraestructures Viàr
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -877,7 +859,6 @@ D’acord amb la legislació vigent, l’Ajuntament rep el 10% de l’aprofitame
 
 <!-- pàgina 20 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -930,7 +911,6 @@ D’acord amb el sistema d’actuació per compensació bàsica, els propietaris
 
 <!-- pàgina 21 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -980,7 +960,6 @@ A la taula següent s’estableixen les superfícies detallades de sòl correspo
 
 <!-- pàgina 22 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -1017,7 +996,6 @@ Firmado digitalmente por ANTONIO POCH VIVES / num:13772-3 Nombre de reconocimien
 
 <!-- pàgina 23 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -1037,7 +1015,6 @@ D’acord amb l’article 69, del Reglament de la Llei d’urbanisme, en els seu
 
 <!-- pàgina 24 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1083,7 +1060,6 @@ L’Ajuntament de Montmaneu assumeix expressament la iniciativa pública per for
 
 <!-- pàgina 25 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1135,7 +1111,6 @@ MODIFICACIÓ PUNTUAL DEL POUM DE MONTMANEU
 
 <!-- pàgina 26 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1201,7 +1176,6 @@ S’estableixen les superfícies que figuren al quadre següent, d’acord amb e
 
 <!-- pàgina 27 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -1252,7 +1226,6 @@ El sistema d’equipaments (clau EQ) comprèn els centres públics, els equipame
 
 <!-- pàgina 28 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1302,7 +1275,6 @@ Aquesta zona ordena els sòls adscrits de forma exclusiva a activitats d'ús ind
 
 <!-- pàgina 29 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1364,7 +1336,6 @@ Planta baixa .............................. 6,00 m (en general) Planta pis .....
 
 <!-- pàgina 30 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1418,7 +1389,6 @@ S’admeten cossos sortints tancats, semitancats o oberts amb un vol màxim de 2
 
 <!-- pàgina 31 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -1468,7 +1438,6 @@ Art. 155. Ús del subsòl, garatges i aparcaments.
 
 <!-- pàgina 32 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -1498,7 +1467,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 33 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -1532,7 +1500,6 @@ Tanmateix, es podrà avançar el ritme d’execució de les diferents fases si l
 
 <!-- pàgina 34 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -1572,7 +1539,6 @@ Tot i que la determinació detallada dels costos correspon al planejament deriva
 
 <!-- pàgina 35 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -1628,7 +1594,6 @@ L’import total de la transformació s’estima, per tant, en 76.890.000 €, q
 
 <!-- pàgina 36 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1692,7 +1657,6 @@ Aquests ingressos es concreten en:
 
 <!-- pàgina 37 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1730,7 +1694,6 @@ Firmado digitalmente por ANTONI ANTONIO POCH VIVES / num:13772-3 Nombre de recon
 
 <!-- pàgina 38 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1800,7 +1763,6 @@ NO REQUEREIX SIGNATURES
 
 ESTAT
 
-IDENTIFICADORS
 SIGNATURES
 
 MEMORIA (TD99-005): MEM MPPOUM Montmaneu Gener 2023-signed NOU
@@ -1976,7 +1938,6 @@ NO REQUEREIX SIGNATURES
 
 ESTAT
 
-IDENTIFICADORS
 SIGNATURES
 
 ) NOU
@@ -2138,7 +2099,6 @@ NO REQUEREIX SIGNATURES
 
 ESTAT
 
-IDENTIFICADORS
 SIGNATURES
 
 12
@@ -2196,7 +2156,6 @@ NO REQUEREIX SIGNATURES
 
 ESTAT
 
-IDENTIFICADORS
 SIGNATURES
 
 gned NOU
@@ -2249,7 +2208,6 @@ neueunuoui-pepaus OBipo94dsí10peoiyusmneD'eqip'opa092//:Sduy :qom e$eupej ue SI
 
 <!-- pàgina 47 -->
 
-IDENTIFICADORS
 
 DOCUMENT
 
@@ -2311,7 +2269,6 @@ Codi per a validació: 850BX-VDSVV2-TQLOY
 Data d'emissió: 21 de Juny de 2023 a les 11:44:12
 Pàgina 48 de 118
 
-IDENTIFICADORS
 
 SIGNATURES
 
@@ -2383,7 +2340,6 @@ NO REQUEREIX SIGNATURES
 
 ESTAT
 
-IDENTIFICADORS
 SIGNATURES
 
 MEMORIA (TD99-005): MEM MPPOUM Montmaneu Gener 2023-signed NOU
@@ -2439,7 +2395,6 @@ neueunuouu-pepnue OBipo94dsf10peouemeo'eqip'epoooe//:sdy :qem e$eupej us SIeubis
 
 <!-- pàgina 50 -->
 
-IDENTIFICADORS
 
 DOCUMENT
 
@@ -2575,7 +2530,6 @@ NO REQUEREIX SIGNATURES
 
 ESTAT
 
-IDENTIFICADORS
 SIGNATURES
 
 12
@@ -2694,7 +2648,6 @@ neueunuouu-pepnue OBipo94dsf10peouemeo'eqip'epoo9ey/:sdquy :qem e$oupej us Sieub
 
 <!-- pàgina 52 -->
 
-IDENTIFICADORS
 
 DOCUMENT
 
@@ -2778,7 +2731,6 @@ z OO
 
 <!-- pàgina 53 -->
 
-IDENTIFICADORS
 
 DOCUMENT
 
@@ -2839,7 +2791,6 @@ neugunuoLu-pepnue OBipo94ds(10peousmeo'eqip'opoo9e/:sduy :qem ese pej us SIeubis
 
 <!-- pàgina 54 -->
 
-IDENTIFICADORS
 
 DOCUMENT
 
@@ -2897,7 +2848,6 @@ neugunuoLu-pepnue OBipo94ds(10peousmeo'eqip'opoo9e/:sduy :qem ese pej us SIeubis
 
 <!-- pàgina 55 -->
 
-IDENTIFICADORS
 
 DOCUMENT
 
@@ -2990,7 +2940,6 @@ neugunuoLu-pepnue OBipo94ds(10peousmeo'eqip'opoo9e/:sduy :qem ese pej us SIeubis
 
 <!-- pàgina 56 -->
 
-IDENTIFICADORS
 
 DOCUMENT
 
@@ -3069,7 +3018,6 @@ NO REQUEREIX SIGNATURES
 
 ESTAT
 
-IDENTIFICADORS
 SIGNATURES
 
 L NOU
@@ -3129,7 +3077,6 @@ NO REQUEREIX SIGNATURES
 
 ESTAT
 
-IDENTIFICADORS
 SIGNATURES
 
 MEMORIA (TD99-005): MEM MPPOUM Montmaneu Gener 2023-signed NOU
@@ -3168,7 +3115,6 @@ neugunuoLu-pepnue OBipo94ds(10peousmeo'eqip'opoo9e/:sduy :qem ese pej us SIeubis
 
 <!-- pàgina 59 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3212,7 +3158,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 60 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3249,7 +3194,6 @@ Així mateix, en data 19 de febrer de 2021, l’alcalde de Montmaneu va resoldre
 
 <!-- pàgina 61 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3287,7 +3231,6 @@ D’altra banda, a l’Escriptura de rectificació i ratificació d'instrument p
 
 <!-- pàgina 62 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3321,7 +3264,6 @@ Creuant aquestes dades, amb els 2.207 m2 de la finca resultant 5 (part de la par
 
 <!-- pàgina 63 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3367,7 +3309,6 @@ Considerant la superfície de 287.116 m2 del sector de sòl urbanitzable i la su
 
 <!-- pàgina 64 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -3385,7 +3326,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 65 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -3406,7 +3346,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 66 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -3424,7 +3363,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 67 -->
 
-IDENTIFICADORS 
 
 ESTAT 
 
@@ -3440,7 +3378,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 68 -->
 
-IDENTIFICADORS 
 
 ESTAT 
 
@@ -3456,7 +3393,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 69 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -3470,7 +3406,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 70 -->
 
-IDENTIFICADORS 
 
 ESTAT 
 
@@ -3486,7 +3421,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 71 -->
 
-IDENTIFICADORS 
 
 ESTAT 
 
@@ -3502,7 +3436,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 72 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -3518,7 +3451,6 @@ ESTAT
 
 <!-- pàgina 73 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -3532,7 +3464,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 74 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -3548,7 +3479,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 75 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -3568,7 +3498,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 76 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -3584,7 +3513,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 77 -->
 
-IDENTIFICADORS 
 
 ESTAT 
 
@@ -3600,7 +3528,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 78 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -3616,7 +3543,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 79 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -3632,7 +3558,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 80 -->
 
-IDENTIFICADORS 
 
 ESTAT 
 
@@ -3648,7 +3573,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 81 -->
 
-IDENTIFICADORS 
 
 ESTAT 
 
@@ -3664,7 +3588,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 82 -->
 
-IDENTIFICADORS 
 
 SIGNATURES 
 
@@ -3680,7 +3603,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 83 -->
 
-IDENTIFICADORS 
 
 ESTAT 
 
@@ -3696,7 +3618,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 84 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -3714,7 +3635,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 85 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -3735,7 +3655,6 @@ SIGNATURES
 
 <!-- pàgina 86 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -3759,7 +3678,6 @@ segons correspongui, circumstància que aquí no es dona com sigui que la resta 
 
 <!-- pàgina 87 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -3785,7 +3703,6 @@ CODI DE L’EXPEDIENT: 13  NOM DE L’EXPEDIENT: 2021_13_LLICENCIA SEGREGACIO FI
 
 <!-- pàgina 88 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -3803,7 +3720,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 89 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -3824,7 +3740,6 @@ SIGNATURES
 
 <!-- pàgina 90 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -3844,7 +3759,6 @@ DOCUMENT IDENTIFICADORS<br>NOTIFICACIO (TD07-011):  NOTIF_DECLARACIO INNECESSARI
 
 <!-- pàgina 91 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3870,7 +3784,6 @@ CODI DE L’EXPEDIENT: 15  NOM DE L’EXPEDIENT: 2021_15_LLICENCIA SEGREGACIO FI
 
 <!-- pàgina 92 -->
 
-IDENTIFICADORS 
 
 ESTAT 
 
@@ -3888,7 +3801,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 93 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3929,7 +3841,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 94 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3976,7 +3887,6 @@ línies de diferent orientació amb camí d'accés
 
 <!-- pàgina 95 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -4023,7 +3933,6 @@ Montmaneu, amb una superfície,  SETANTA-SIS
 
 <!-- pàgina 96 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -4047,7 +3956,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 ESTAT 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -4061,7 +3969,6 @@ SIGNATURES
 
 <!-- pàgina 98 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -4087,7 +3994,6 @@ Té pendents les signatures de: 1.- Secretaria-Interventora de l'Ajuntament de M
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -4107,7 +4013,6 @@ ESTAT
 
 ESTAT 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
@@ -4121,7 +4026,6 @@ SIGNATURES
 
 <!-- pàgina 101 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -4139,7 +4043,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 102 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -4163,7 +4066,6 @@ ANGEL CARULLA CASANOVAS<br>C/ INDUSTRIA 79<br>08025 BARCELONA<br>Us comunico que
 
 <!-- pàgina 103 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -4191,7 +4093,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 104 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -4214,7 +4115,6 @@ CODI DE L’EXPEDIENT: 16  NOM DE L’EXPEDIENT: 2021_16_LLICENCIA SEGREGACIO FI
 
 <!-- pàgina 105 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -4253,7 +4153,6 @@ Proposta modificació puntual del POUM de Montmaneu
 
 <!-- pàgina 106 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -4271,7 +4170,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 107 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -4303,7 +4201,6 @@ col·legiat 9.955
 
 <!-- pàgina 108 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -4321,7 +4218,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 109 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -4379,7 +4275,6 @@ A més d’aquestes consideracions, s’ha de tenir en compte la simultaneïtat 
 
 <!-- pàgina 110 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -4436,7 +4331,6 @@ Així doncs, tenint en compte tota la tipologia de cabals que intervenen en el d
 
 <!-- pàgina 111 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -4482,7 +4376,6 @@ Per tant, el volum total d’aigües residuals que genera el sector s’estima e
 
 <!-- pàgina 112 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -4536,7 +4429,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 113 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -4578,7 +4470,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 114 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -4598,7 +4489,6 @@ Codi per a validació: **350BX-VDSW2-TQLOY** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 115 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -4637,7 +4527,6 @@ A partir de les dades del Mapa Geològic de Catalunya, l'exploració visual del 
 
 <!-- pàgina 116 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -4680,7 +4569,6 @@ A continuació i d’acord amb els amidaments realitzats, el moviment de terres 
 
 <!-- pàgina 117 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_MPPOUM Montmaneu Gener 2023-signed_NOU _03022023_NOU** 
 
@@ -4719,7 +4607,6 @@ NO REQUEREIX SIGNATURES
 
 ESTAT
 
-IDENTIFICADORS
 SIGNATURES
 
 MEMORIA (TD99-005): MEM MPPOUM Montmaneu Gener 2023-signed NOU

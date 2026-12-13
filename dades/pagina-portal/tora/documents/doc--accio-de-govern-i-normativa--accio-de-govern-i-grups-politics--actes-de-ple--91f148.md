@@ -88,7 +88,6 @@ La Sra. Secretaria efectua unes esmenes a l’acta de ple de data 29/11/2019 en 
 
 # **Nombre de regidors presents durant la votació: 9** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -120,7 +119,6 @@ _“ADHESIÓ DE L’AJUNTAMENT DE TORÀ A L’ACORD MARC DEL SERVEI D’ASSEGURA
 
 **_3.-_** _En data 10 de febrer de 2016, i prèvia tramitació del corresponent procediment administratiu a tal efecte, la Comissió Executiva del CCDL va acordar aprovar la cessió, com a modificació subjectiva de l’òrgan de contractació, del mencionat Acord marc, pel que fa a tots els seus lots, a favor de l’ACM, per tal que aquesta última es subrogués, en la posició del CCDL en relació amb_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -136,7 +134,6 @@ _En data 12 de desembre de 2017 i prèvia tramitació del corresponent procedime
 
 **_5.-_** _Per altra banda el CCDL també va tramitar la licitació de l’Acord marc del servei d’assegurances de danys a edificacions i instal·lacions amb destinació a les entitats locals de Catalunya (Exp. 2017.06), mitjançant procediment obert, d’acord amb els plecs de clàusules administratives particulars i prescripcions tècniques aprovats per acord de la Comissió Executiva del CCDL de 1 de desembre de 2017 i publicats al perfil de contractant de la citada entitat, en relació als articles concordants dels TRLCSP i resta e normativa concordant aplicable, en resultà, que el CCDL mitjançant l’acord adoptat en la sessió de la seva Comissió Executiva de data 8 de març de 2018, va aprovar adjudicar l’Acord marc del servei d’assegurances de danys a edificacions i instal·lacions amb destinació a les entitats locals de Catalunya (Exp. 2017.06), a l’empresa SEGUROS CATALANA DE OCCIDENTE, SA DE SEGUROS Y REASEGUROS, SOCIEDAD UNIPERSONAL, per un període màxim de vint-i-dos mesos a partir de l’1 d’abril de 2018, formalitzant-se les esmentades actuacions mitjançant la signatura del corresponent contracte en data 17 d’abril de 2018._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -156,7 +153,6 @@ _En data 5 d’abril de 2019 i prèvia tramitació s’ha aprova definitivament 
 
 _En data 28 de novembre de 2018 i prèvia tramitació del corresponent procediment a l’efecte d’acord amb el Reglament de funcionament de la Central de Contractació de l’ACM, fou aprovada una Resolució de l’esmentada Central de Contractació disposant aprovar definitivament la segona pròrroga de l’Acord marc del servei d’assessorament i mediació d’assegurances (Exp. 2015.01) per un període addicional de 12 mesos, des de l’1 de gener de 2019 i fins les 24 hores del dia 31 de desembre de 2019._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -190,7 +186,6 @@ _(___) Lot 7. Defensa Jurídica i reclamació de danys a favor de la mercantil A
 
 **_QUART._** _- Aprovar l’adhesió de  l’Ajuntament de Torà a l’Acord marc del servei d’assegurances amb destinació a les entitats locals de Catalunya (Exp. 2018.08) i contractar les pòlisses que a_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -228,7 +223,6 @@ _1.1.- Vista la memòria valorada de les obres per la pavimentació del camí d�
 
 _2.1. La normativa aplicable és la següent:_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -264,7 +258,6 @@ La Sra. Isabel TORRES CRESPO, portaveu del grup municipal d’Endavant Torà- Pr
 
 El Sr. Alcalde li respon que el camí és de titularitat municipal, hi ha un projecte de fer-ho tot nou però té un cost de 2 M €, en els anys s’ha intentat que la Diputació de Lleida es quedi aquest camí però no el volen. El tram que és terme de Pinós el fa el Consell Comarcal del Solsonès perquè al ser comarca de muntanya disposa de més diners per poder dur a terme aquestes actuacions en els camins de la comarca. Ara es tracta d’aprovar la memòria i així tramitar al subvenció davant la Diputació de Lleida. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -296,7 +289,6 @@ _“APROVACIÓ_ _<u>DE LA BONIFICACIÓ DE L’IMPOST SOBRE CONSTRUCCIONS</u>_ <u
 
 # _<u>1.- ANTECEDENTS</u>_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -324,7 +316,6 @@ _Atès que en l’art. 4.2 de l’Ordenança fiscal núm. 5, reguladora de l’i
 
 _Atès l’anterior, es proposa al Ple de l’Ajuntament l’adopció dels següents_ **_ACORDS:_** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -361,7 +352,6 @@ _Atès que els governs locals es troben davant de la necessitat d’analitzar, d
 
 _Atès que la planificació estratègica aplicada al territori és aquella que tracta d’establir un conjunt d’objectius duna organització territorial a llarg termini i definir les actuacions que permetran assolir els objectius esmentats._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -397,7 +387,6 @@ El Sr. Alcalde diu que en la convocatòria del PUOSC un dels criteris que puntua
 
 # **<u>6.- DONAR COMPTE DE LA RELACIÓ DE DECRETS/RESOLUCIONS D’ALCALDIA.</u>** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -433,7 +422,6 @@ De conformitat amb el que estableix l’article 42 del Reglament d'Organització
 |236/2019|28/11/2019|Aprovació de les liquidacions ingrés directe de la taxa del servei de<br>cementiri emeses en el mes de novembre|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -475,7 +463,6 @@ El Sr. Alcalde diu que el Consell Comarcal ha millorat el servei informàtic i s
 
 - La Sra. Mercè VALLS QUEROL, pregunta per l’estat de la claveguera del camí de les escombraries. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -527,7 +514,6 @@ El Sr. Alcalde diu que Llobera ha fet una moció i l’han enviat a d’altres a
 
    - La Sra. Isabel TORRES i CRESPO, demana fer una reunió de poble per parlar del tema de la delimitació de Llobera i a partir d’aquí s’hauria d’intentar negociar, tot i que reconeix que costa, però potser es podria arribar a un acord i tancar aquest tema d’una vegada. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -577,5 +563,4 @@ Des de el públic es demana/pregunta/es diu:
 
 Acaben les intervencions del públic essent les 23:15 h. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

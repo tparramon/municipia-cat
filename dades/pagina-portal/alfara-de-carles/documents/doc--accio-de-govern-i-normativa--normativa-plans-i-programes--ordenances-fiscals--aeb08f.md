@@ -66,7 +66,6 @@ s’efectuen els subministraments com si, no sent titulars d’aquestes, ho són
 
 3. A l’efecte dels apartats anteriors, tenen la consideració d’ingressos bruts procedents de la facturació aquells que, sent imputables a cada subjecte passiu, hagin estat obtinguts pels mateixos com a contraprestació pels serveis prestats en el terme municipal, en desenvolupament de l’activitat ordinària, excloent-se els ingressos originats per fets o activitats extraordinàries. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 3 -->
 
@@ -100,7 +99,6 @@ e) Les quantitats procedents d’alienacions de béns i drets que formen part de
 
 6. Els ingressos a que es refereix l’apartat 3 d’aquest article es minoraran exclusivament amb: 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 4 -->
 
@@ -136,7 +134,6 @@ c) En aquells supòsits en els quals la utilització o l’aprofitament no reque
 
 # **<u>Article 9. Règim de declaració i ingrés</u>** 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 5 -->
 
@@ -160,7 +157,6 @@ La quantia total dels ingressos declarats pels subministraments als que es refer
 
 3. En cap cas es condonaran les indemnitzacions ni els reintegraments als que fan referència els dos apartats anteriors. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 6 -->
 
@@ -191,5 +187,4 @@ Els preceptes de la present Ordenança fiscal que, per raons sistemàtiques repr
 
 La present Ordenança fiscal, aprovada provisionalment pel Ple de la corporació en sessió realitzada el dia ........................ i que ha quedat definitivament aprovada en data ..........................., regirà des del dia 1 de gener de 2018 i es mantindrà en vigor fins a la seva modificació o derogació expressa. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 

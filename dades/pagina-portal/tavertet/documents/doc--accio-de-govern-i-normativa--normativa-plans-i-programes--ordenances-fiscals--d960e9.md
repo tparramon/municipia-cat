@@ -63,7 +63,6 @@ d) En les representacions diplomàtiques i oficines consulars d’Espanya en l�
 
 <!-- pàgina 16 -->
 
-Divendres, 30 de desembre de 2011 
 
 
 Aquesta base es determina a partir dels mòduls que, per a cada tipus d’edificacions, obres o instal·lacions, s’estableixen a l’annex de la present Ordenança o, si el pressupost presentat per l’interessat és d’un import superior al que resulti de l’aplicació dels mòduls, en funció d’aquest pressupost. 
@@ -99,7 +98,6 @@ Article 10.- Actuacions inspectores i règim sancionador
 
 <!-- pàgina 17 -->
 
-Divendres, 30 de desembre de 2011 
 
 
 2. Les infraccions tributaries que es detectin o es cometin en els procediments de gestió, inspecció i recaptació d’aquest impost es tipificaran i sancionaran d’acord amb el que es preveu a la Llei general tributària i a l’Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipals. 
@@ -143,7 +141,6 @@ Mr = Mb × Ct × Cu
 
 <!-- pàgina 22 -->
 
-Divendres, 30 de desembre de 2011 
 
 
 ## Article 8.- Acreditament 
@@ -187,7 +184,6 @@ Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodue
 
 <!-- pàgina 23 -->
 
-Divendres, 30 de desembre de 2011 
 
 
 automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 

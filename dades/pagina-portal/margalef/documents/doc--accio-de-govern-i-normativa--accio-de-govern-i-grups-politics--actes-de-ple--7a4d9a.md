@@ -103,7 +103,6 @@ PRIMER-. Donar compte de l' aprovació per Resolució d' Alcaldia del Projecte d
 Presa la paraula per l' alcalde informa dels següents fets: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 16/02/2024 a les 12:56:30 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 19/02/2024 a les 12:44:57
 ```
 
@@ -140,7 +139,6 @@ Aprovar definitivament el pressupost pel 2024 de l' Ajuntament de Margalef.
 ## **ALTRES TEMES D'INTERES** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 16/02/2024 a les 12:56:30 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 19/02/2024 a les 12:44:57
 ```
 
@@ -193,7 +191,6 @@ SEGONA-. S'ha sol.licitat a l' arquitecte municipal dels Serveis Tècnics del Co
 - Articles 8 i següents del Decret 179/1995, de 13 de juny, pel qual s' aprova el Reglament d'obres, activitats i serveis de les entitats locals. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 16/02/2024 a les 12:56:30 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 19/02/2024 a les 12:44:57
 ```
 
@@ -246,7 +243,6 @@ Per Acord Plenari de data 28/06/2023 es va delegar en alcaldia les següents com
 PRIMER-. Donar compte de l' aprovació per Resolució d' Alcaldia del PROJECTE SIMPLIFICAT DE L’AMPLIACIÓ DE LA XARXA D’ABASTIMENT D’AIGUA 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 16/02/2024 a les 12:56:30 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 19/02/2024 a les 12:44:57
 ```
 
@@ -275,7 +271,6 @@ PRIMER-. Presa la paraula per l' Alcalde, Sr. Àlex Vilà Molina, manifesta que 
 6.- En data 10 de desembre del 2020 , la presidència d’aquest consorci dictà la Resolució núm. 74/2020, mitjançant la qual, entre d’altres extrems es resolgué ordenar a l’òrgan de contractació i/o Mesa de contractació que procedissin a efectuar les actuacions i tràmits corresponents per tal de donar compliment a la Resolució adoptada pel TCCSP núm. 382/2020 de 25 de novembre del 2020, en relació als lots 43, 45 i 46. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 16/02/2024 a les 12:56:30 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 19/02/2024 a les 12:44:57
 ```
 
@@ -300,7 +295,6 @@ Helena Masegosa Marin - DNI ** (SIG) el dia 16/02/2024 a les 12:56:30 i ALEX VIL
 15.- En data 10 de juliol de 2023 la Comissió de Presidència de l’ACM acorda l’aprovació definitiva de la segona pròrroga de l’Acord marc de subministrament de maquinària tècnica i elements de transport i de serveis de manteniment, amb destinació a les entitats locals de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 16/02/2024 a les 12:56:30 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 19/02/2024 a les 12:44:57
 ```
 
@@ -329,7 +323,6 @@ SEGONA-. Que per error, les dades econòmiques del lot aprovat pel Ple són han 
 VEHICLES OFERTATS: 1 (43820296) NOVA TRANSIT COURIER VAN TREND N1 1.5 Benzina 75KW (100CV) 2 places Durada contracte: 60 mesos Quilòmetres any: 15.000 km Quilòmetres a 5 anys: 75.000 km. Preu vehicle: 545,81 € al mes/vehicle IVA exclòs. Abonament quilòmetres no consumits: 0,0198 euros/km sense IVA Pagament quilòmetres per excés; 0,0299 euros/km sense IVA. Opció estimada de compra a 60 mesos: 13.855,00 euros més IVA. **Equipament inclòs: Climatitzador, Protecció Addicional Zona de càrrega terra Goma, Roda recanvi d'acer 16", Assistent d'arrencada en pendent (HLA), Control adaptatiu de la càrrega, 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 16/02/2024 a les 12:56:30 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 19/02/2024 a les 12:44:57
 ```
 
@@ -356,7 +349,6 @@ Alcalde President
 Helena Masegosa Marin Alex Vilà Molina 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 16/02/2024 a les 12:56:30 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 19/02/2024 a les 12:44:57
 ```
 

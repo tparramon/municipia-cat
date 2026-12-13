@@ -46,7 +46,6 @@ JGL231122
 
 <!-- pàgina 2 -->
 
-JGL231122 
 
 **<mark>DEIXALLERIA.</mark>** 
 
@@ -89,7 +88,6 @@ JGL231122
 
 <!-- pàgina 3 -->
 
-JGL231122 
 
 **<mark>25.- EXPEDIENT 3124/2022. DESPESA ESPECTACLE ENCESA ARBRE DE NADAL.</mark>** 
 
@@ -117,7 +115,6 @@ JGL231122
 
 <!-- pàgina 4 -->
 
-JGL231122 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -144,7 +141,6 @@ JGL231122
 
 <!-- pàgina 5 -->
 
-JGL231122 
 
 <mark>de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -176,7 +172,6 @@ JGL231122
 
 <!-- pàgina 6 -->
 
-JGL231122 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -204,7 +199,6 @@ JGL231122
 
 <!-- pàgina 7 -->
 
-JGL231122 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -236,7 +230,6 @@ JGL231122
 
 <!-- pàgina 8 -->
 
-JGL231122 
 
 
 <mark>Primer. Adjudicar el contracte menor per a l’adquisició de llibre, a favor de Navarro Aubanell S.A, per un import de 313,09 euros (257,75 euros + 21% d’IVA 54,34 euros), de conformitat amb l’oferta presentada per registre en data 7 de novembre i referència 2022-E-RC-4661</mark> 
@@ -265,7 +258,6 @@ JGL231122
 
 <!-- pàgina 9 -->
 
-JGL231122 
 
 <mark>d’alcaldia 155/2022, de 25 d’abril, que atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -294,7 +286,6 @@ JGL231122
 
 <!-- pàgina 10 -->
 
-JGL231122 
 
 <mark>Bases d execució del pressupost aprovades per acord del Ple de</mark> ́ <mark>l Ajuntament de Tiana de data 30 d'agost de 2022.</mark> ́ 
 
@@ -320,7 +311,6 @@ JGL231122
 
 <!-- pàgina 11 -->
 
-JGL231122 
 
 # **<mark>9.- EXPEDIENT 2839/2022. DESPESA ADQUISICIÓ CARAMELS CAVALCADA DE REIS.</mark>** 
 
@@ -350,7 +340,6 @@ JGL231122
 
 <!-- pàgina 12 -->
 
-JGL231122 
 
 <mark>Primer. Adjudicar el contracte menor per la compra dels  caramels per la cavalcada de pectina amb paper biodegrable impresos amb la imatge facilitada per l'Ajuntament, a favor de DALL, per un import 3.420,00 euros + 718.20 euros, de conformitat amb l’oferta presentada per registre en data l’11 de novembre amb registre 2022-E-RE-2747.</mark> 
 
@@ -418,7 +407,6 @@ _<mark>8.Caldrà desmuntar/ desmantellar tota la instal.lació i elements comple
 
 <!-- pàgina 14 -->
 
-JGL231122 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant les liquidacions adjuntes.</mark> 
 
@@ -444,7 +432,6 @@ JGL231122
 
 <!-- pàgina 15 -->
 
-JGL231122 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents,</mark> 
 
@@ -586,7 +573,6 @@ _<mark>6.Cal tenir cura de no afectar al traçat de qualsevol altre servei bé s
 
 <!-- pàgina 19 -->
 
-JGL231122 
 
 _<mark>o encreuaments. Qualsevol desperfecte en la canalització d’un altre servei caldrà procedir a substitució íntegra del tram afectat de conformitat amb les indicacions de l’empresa titular del servei afectat "=</mark>_ 
 
@@ -654,7 +640,6 @@ _<mark>6.Cal tenir cura de no afectar al traçat de qualsevol altre servei bé s
 
 <!-- pàgina 21 -->
 
-JGL231122 
 
 <mark>mitjançant les liquidacions adjuntes.</mark> 
 
@@ -684,7 +669,6 @@ JGL231122
 
 <!-- pàgina 22 -->
 
-JGL231122 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents, amb esmena pel que fa a l’import.</mark> 
 
@@ -714,7 +698,6 @@ JGL231122
 
 <!-- pàgina 23 -->
 
-JGL231122 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 09/11/22, obrant a l’expedient.</mark> 
 
@@ -742,7 +725,6 @@ JGL231122
 
 <!-- pàgina 24 -->
 
-JGL231122 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures: AD-2022-12794</mark> 
 
@@ -770,7 +752,6 @@ Aprovar les següents liquidacions:
 
 <!-- pàgina 25 -->
 
-JGL231122 
 
 Taxa llicències urbanístiques:   0,65 €/m2 x 755,60 m2 = 491,14 euros. 
 
@@ -806,7 +787,6 @@ Taxa llicències urbanístiques:   0,65 €/m2 x 755,60 m2 = 491,14 euros.
 
 <!-- pàgina 26 -->
 
-JGL231122 
 
 <mark>d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -838,7 +818,6 @@ JGL231122
 
 <!-- pàgina 27 -->
 
-JGL231122 
 
 <mark>de 2022, obrant a l’expedient.</mark> 
 
@@ -868,7 +847,6 @@ JGL231122
 
 <!-- pàgina 28 -->
 
-JGL231122 
 
 <mark>als albarans i factures: 220220012803.</mark> 
 
@@ -900,7 +878,6 @@ JGL231122
 
 <!-- pàgina 29 -->
 
-JGL231122 
 
 # **<mark>ACORDA:</mark>** 
 
@@ -934,7 +911,6 @@ JGL231122
 
 <!-- pàgina 30 -->
 
-JGL231122 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -962,7 +938,6 @@ JGL231122
 
 <!-- pàgina 31 -->
 
-JGL231122 
 
 <mark>Vist l’informe d’inici d’expedient de data 14/11/2022 .</mark> 
 
@@ -992,7 +967,6 @@ JGL231122
 
 <!-- pàgina 32 -->
 
-JGL231122 
 
 **<mark>Tercer.</mark>** <mark>Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -1025,7 +999,6 @@ JGL231122
 
 <!-- pàgina 33 -->
 
-JGL231122 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -1053,7 +1026,6 @@ JGL231122
 
 <!-- pàgina 34 -->
 
-JGL231122 
 
 <mark>accedir a realitzar les revisions anuals dels compostadors que es realitzen des dels serveis tècnics municipals.</mark> 
 
@@ -1079,7 +1051,6 @@ JGL231122
 
 <!-- pàgina 35 -->
 
-JGL231122 
 
 <mark>canvi climàtic  de l’exercici 2022."</mark> 
 
@@ -1113,7 +1084,6 @@ JGL231122
 
 <!-- pàgina 36 -->
 
-JGL231122 
 
 <mark>DE TREBALL D’AGENT DE LA POLICIA LOCAL DE l’AJUNTAMENT DE TIANA</mark> 
 
@@ -1187,7 +1157,6 @@ JGL231122
 
 <!-- pàgina 38 -->
 
-JGL231122 
 
 # <mark>3. Presentació de sol·licituds i procediment</mark> 
 
@@ -1211,7 +1180,6 @@ JGL231122
 
 <!-- pàgina 39 -->
 
-JGL231122 
 
 <mark>definitiva. Igualment, es donarà publicitat d’aquesta convocatòria i resta d’actes que se’n derivin mitjançant la seu electrònica de l’Ajuntament, www.tiana.cat.</mark> 
 
@@ -1259,7 +1227,6 @@ JGL231122
 
 <!-- pàgina 40 -->
 
-JGL231122 
 
 <mark>conjuntament amb la sol·licitud.</mark> 
 
@@ -1297,7 +1264,6 @@ JGL231122
 
 <!-- pàgina 41 -->
 
-JGL231122 
 
 - <mark>Declaració on la persona manifesta que:</mark> 
 
@@ -1335,7 +1301,6 @@ JGL231122
 
 <!-- pàgina 42 -->
 
-JGL231122 
 
 <mark>en l’art. 321 del Decret 214/1990, de 30 de juliol.</mark> 
 
@@ -1390,7 +1355,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 44 -->
 
-JGL231122 
 
 Diferencia entre ambdues empreses es 1.169,60€. 
 

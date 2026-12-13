@@ -45,7 +45,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL150420 
 
 # **1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ** 
 
@@ -71,7 +70,6 @@ Restar assabentats dels assumptes de tràmit següents:
 
 <!-- pàgina 3 -->
 
-JGL150420 
 
 alimentari destinat a la població en el context de la situació d’emergència sanitària . 
 
@@ -94,7 +92,6 @@ Factura 10000743  (A-3) per import de 1.308,90 euros.
 
 <!-- pàgina 4 -->
 
-JGL150420 
 
 **- Exp. 465/20.-** Autoritzar a xxx en representació de xxx, per realitzar a la finca sita a la Masia xxx, treballs consistents en la substitució de biga de la coberta. 
 
@@ -124,7 +121,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 5 -->
 
-JGL150420 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -153,7 +149,6 @@ L’execució efectiva de les obres resta subjecta a què la normativa regulador
 
 <!-- pàgina 6 -->
 
-JGL150420 
 
 treballs consistents en la instal•lació solar fotovoltaica per aprofitament elèctric, segons projecte presentat. 
 
@@ -182,7 +177,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 7 -->
 
-JGL150420 
 
 - 390 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). 
 
@@ -211,7 +205,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 8 -->
 
-JGL150420 
 
 L’execució efectiva de les obres resta subjecta a què la normativa reguladora o complementària de l' estat d' alarma ho autoritzi o, en el seu cas, amb subjecció a les limitacions o requisits que la referida normativa imposi. 
 
@@ -240,7 +233,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 9 -->
 
-JGL150420 
 
 - 12.06 euros per l'impost de construccions, instal·lacions i obres (95% bonificació). 
 
@@ -269,7 +261,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 10 -->
 
-JGL150420 
 
 L’execució efectiva de les obres resta subjecta a què la normativa reguladora o complementària de l' estat d' alarma ho autoritzi o, en el seu cas, amb subjecció a les limitacions o requisits que la referida normativa imposi. 
 
@@ -295,7 +286,6 @@ L’execució efectiva de les obres resta subjecta a què la normativa regulador
 
 <!-- pàgina 11 -->
 
-JGL150420 
 
 L’autorització resta condicionada a la conformitat de la Comunitat de Propietaris en la forma legalment o estatutària establerta. 
 
@@ -326,7 +316,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 12 -->
 
-JGL150420 
 
 - 60,50 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
@@ -355,7 +344,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 13 -->
 
-JGL150420 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -385,7 +373,6 @@ Les peces a emprar per l’execució del gual hauran de ser les del model v57vg 
 
 <!-- pàgina 14 -->
 
-JGL150420 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 750 euros, s’aprova la següent liquidació: 
 
@@ -413,7 +400,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 15 -->
 
-JGL150420 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -439,7 +425,6 @@ L’execució efectiva de les obres resta subjecta a què la normativa regulador
 
 <!-- pàgina 16 -->
 
-JGL150420 
 
 **- Exp. 782/20.-** Autoritzar a Roger Fernández Girona de Solar Profit Energy Services, S.L., en representació de xxx, per realitzar a la finca sita al Cr. Joan Miró,xxx, treballs consistents en la instal•lació solar fotovoltaica per a aprofitament elèctric, segons projecte presentat. 
 
@@ -469,7 +454,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 17 -->
 
-JGL150420 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -495,7 +479,6 @@ L’execució efectiva de les obres resta subjecta a què la normativa regulador
 
 <!-- pàgina 18 -->
 
-JGL150420 
 
 **- Exp. 729/20.-** Autoritzar a Edistribución Redes Digitales, S.L.U., de conformitat amb l’informe emès per l’Arquitecte Municipal, per realitzar treballs consistents en el desplaçament de línia aèria al Camí Mig d'Alella, 22, segons documentació presentada. 
 
@@ -523,7 +506,6 @@ L’autorització resta condicionada a la conformitat de la Comunitat de Propiet
 
 <!-- pàgina 19 -->
 
-JGL150420 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 12.000 euros, s’aprova la següent liquidació: 
 
@@ -553,7 +535,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 20 -->
 
-JGL150420 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -581,7 +562,6 @@ Caldrà aportar una fiança de 150 euros, en concepte de gestió de residus als 
 
 <!-- pàgina 21 -->
 
-JGL150420 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 2.400 euros, s’aprova la següent liquidació: 
 
@@ -611,7 +591,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 22 -->
 
-JGL150420 
 
 L’execució efectiva de les obres resta subjecta a què la normativa reguladora o complementària de l' estat d' alarma ho autoritzi o, en el seu cas, amb subjecció a les limitacions o requisits que la referida normativa imposi. 
 
@@ -639,7 +618,6 @@ Abans de l’inici de les obres caldrà avisar als Tècnics Municipals per l’a
 
 <!-- pàgina 23 -->
 
-JGL150420 
 
 S’hauran de complir les condicions per obertura de rases a la via pública en paviments de formigó i asfalt. 
 
@@ -665,7 +643,6 @@ L’execució efectiva de les obres resta subjecta a què la normativa regulador
 
 <!-- pàgina 24 -->
 
-JGL150420 
 
 **- Exp. 699/20.-** Autoritzar a xxx, per realitzar a la finca sita a l'Av. Onze de setembre, xxx treballs consistents en la col·locació de paviment a la terrassa. 
 
@@ -695,7 +672,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 25 -->
 
-JGL150420 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -723,7 +699,6 @@ L’execució efectiva de les obres resta subjecta a què la normativa regulador
 
 <!-- pàgina 26 -->
 
-JGL150420 
 
 cas, amb subjecció a les limitacions o requisits que la referida normativa imposi. 
 
@@ -753,7 +728,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 27 -->
 
-JGL150420 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -779,7 +753,6 @@ L’execució efectiva de les obres resta subjecta a què la normativa regulador
 
 <!-- pàgina 28 -->
 
-JGL150420 
 
 **- Exp. 551/20.-** Autoritzar a xxx, en representació de Grupo Soler Cano 2007, per realitzar a la finca sita a l'Av. Creu de Terme, xxx, treballs consistents en la instal·lació d'una grua-torre, segons projecte presentat. 
 
@@ -809,7 +782,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 29 -->
 
-JGL150420 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -835,7 +807,6 @@ L’execució efectiva de les obres resta subjecta a què la normativa regulador
 
 <!-- pàgina 30 -->
 
-JGL150420 
 
 **- Exp. 377/20.-** Autoritzar a xxx, per realitzar a la finca sita al Cr. Sant Isidre, xxx, obres consistents en la construcció d'una piscina, segons projecte presentat. 
 
@@ -863,7 +834,6 @@ L’execució efectiva de les obres resta subjecta a què la normativa regulador
 
 <!-- pàgina 31 -->
 
-JGL150420 
 
 # **Exp. 2083/19** 
 
@@ -892,7 +862,6 @@ _- Taxa per recollida de residus comercials: s’ adoptaran les mesures pertinen
 
 <!-- pàgina 32 -->
 
-JGL150420 
 
 Atès que l’Organisme de Gestió Tributària ha ampliat el període de cobrament en voluntària de l’IBI i de la taxa de recollida de residus fins al dia 1 de setembre de 2020, s’acorda: 
 
@@ -924,7 +893,6 @@ Acordar  la presentació de sol·licitud de subvenció a la Diputació de Barcel
 
 <!-- pàgina 33 -->
 
-JGL150420 
 
 La Junta de Govern Local a la sessió celebració celebrada el dia 8 d’abril va aprovar el padró de la taxa per manteniment del cementiri municipal. 
 
@@ -948,7 +916,6 @@ Atesa la competència que la legislació local atribueix als òrgans municipals 
 
 <!-- pàgina 34 -->
 
-JGL150420 
 
 Atès que un dels col·lectius més vulnerables és el constituït per persones, principalment famílies amb infants a càrrec, que han perdut la feina arran del tancament de l’ empresa o que han estat objecte de reducció de plantilla o afectades per un ERTE. 
 
@@ -972,7 +939,6 @@ Atès que és voluntat de l’ Ajuntament atorgar, a aquestes persones afectades
 
 <!-- pàgina 35 -->
 
-JGL150420 
 
 I no havent més assumptes a tractar, s’aixeca la sessió essent les dotze del migdia i s’estén la present acta que jo, el Secretari , certifico. 
 

@@ -53,7 +53,6 @@ Signat: MARC PUIG BOSCH Alcalde
 
 <!-- pàgina 2 -->
 
-DOCUMENT ANONIMITZAT
 
 U
 Ajuntament de
@@ -66,7 +65,6 @@ C/ Rvd. Ramon Costa,1 17172 Les Planes d'Hostoles Tel. 972 44 80 06 Fax 972 44 8
 
 <!-- pàgina 3 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 60/2026 de 4 de juny de 2026</mark>** 
@@ -103,14 +101,12 @@ Atesa la classificació del sòl, l’absència d’obligació legal i la manca 
 
 <!-- pàgina 4 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 # **<mark>Marc Puig i Bosch</mark>**
 
 <!-- pàgina 5 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 |**DECRET D’ALCALDIA**<br>**61/2026**|
@@ -142,7 +138,6 @@ Atès el disposat a l’article 53 i cc del Decret Legislatiu 2/2003, de 28 d'ab
 
 <!-- pàgina 6 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **Segon.-** Notificar el present acord als interessats d’acord amb la normativa de procediment administratiu. 
@@ -151,7 +146,6 @@ DOCUMENT ANONIMITZAT
 
 <!-- pàgina 7 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 62/2026 08 de juny de 2026</mark>** 
@@ -178,7 +172,6 @@ Les Planes d’Hostoles, a la data de la signatura electrònica.
 
 <!-- pàgina 8 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 63/26 De 11 de juny de 2026</mark>** 
@@ -213,7 +206,6 @@ DOCUMENT ANONIMITZAT
 
 <!-- pàgina 9 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 # **11. MANIFEST DELS MUNICIPIS DAVANT DEL PLATER** 
@@ -230,7 +222,6 @@ DOCUMENT ANONIMITZAT
 
 <!-- pàgina 10 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 |**DECRET D’ALCALDIA**|
@@ -262,7 +253,6 @@ Atès el disposat a l’article 53 i cc del Decret Legislatiu 2/2003, de 28 d'ab
 
 <!-- pàgina 11 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **Segon.-** Notificar el present acord als interessats d’acord amb la normativa de procediment administratiu. 
@@ -271,7 +261,6 @@ DOCUMENT ANONIMITZAT
 
 <!-- pàgina 12 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 65/2026 De 15 de juny de 2026</mark>** 
@@ -304,7 +293,6 @@ Signat: MARC PUIG BOSCH Alcalde
 
 <!-- pàgina 13 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 Àrea d’Hisenda 
@@ -348,7 +336,6 @@ I vist l’informe favorable de la Intervenció de Fons.
 
 <!-- pàgina 14 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **SEGON.- QUE** per part de la dependència d’Intervenció de Fons es procedeixi a la pràctica dels assentaments necessaris per a l’execució del present decret”. 
@@ -357,7 +344,6 @@ Les Planes d’Hostoles, en data de la signatura electrònica.
 
 <!-- pàgina 15 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 |**DECRET D’ALCALDIA**<br>**67/2026**|
@@ -395,7 +381,6 @@ Degut a que, un cop concedida la subvenció, no es podrà executar l’actuació
 
 <!-- pàgina 16 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 68/2026 De 26 de juny de 2026</mark>** 
@@ -428,7 +413,6 @@ Signat: MARC PUIG BOSCH Alcalde
 
 <!-- pàgina 17 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 69/2026 De 26 de juny de 2026</mark>** 

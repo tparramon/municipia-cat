@@ -81,7 +81,6 @@ Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim M
 - **la millora de les infraestructures educatives, incloent la climatització dels centres i l’eliminació progressiva dels barracons,** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -108,7 +107,6 @@ Fou amb aquests antecedents, pels quals l’ACM impulsà la creació del Consorc
 Complementàriament, el 16 de setembre de 2014, el Comitè executiu de l’ACM, acordà constituir una central de contractació d’acord amb previsió legal de la Llei reguladora de les Bases del Règim Local  (LRBRL), en els termes introduïts en l’apartat 3 de la Disposició 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -141,7 +139,6 @@ Per tot això, i d’acord amb els antecedents i els fonaments de dret assenyala
 Analitzat i debatut per la totalitat dels senyors assistents s'acorda aprovar aquest punt per unanimitat dels regidors assistents. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -164,7 +161,6 @@ ENDESA ENERGIA SAU: Lots 1, 2 i 3 FACTOR ENERGIA SA: Lots 1, 2 i 3 IBERDROLA CLI
 **6.-** En data 12 de novembre de 2024, es van formalitzar, entre el CCDL i les empreses adjudicatàries dels lots 1 i 3, el corresponent contracte de subministrament elèctric, licitat de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -210,7 +206,6 @@ Per tot això, i d’acord als antecedents abans esmentats i els fonaments de dr
 S’envia com a documentació annexa el “formulari CUPS lot 1” (document Excel) que inclou totes les CUPS anteriorment relacionades del lot 1 a efectes d’evitar errades de transcripció. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -251,7 +246,6 @@ Analitzat i debatut per la totalitat dels senyors assistents s'acorda aprovar aq
 ENDESA ENERGIA SAU: Lots 1, 2 i 3 FACTOR ENERGIA SA: Lots 1, 2 i 3 IBERDROLA CLIENTES SA: Lots 1, 2 i 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -276,7 +270,6 @@ Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim M
 **9.-** En data 11 de març de 2025, la Comissió Executiva del CCDL, va aprovar la cessió definitiva del procediment d’adjudicació de les empreses seleccionades en els lots del Grup Tarifari (lots 1 a 3) de l’Acord marc de subministrament d’energia elèctrica amb destinació a les entitats locals de Catalunya (exp. núm. 2023.04.A02), prèvia acceptació de l’ACM en la sessió de la Comissió de Presidència de data 11 de febrer de 2025. Es procedeix a la formalització. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -321,7 +314,6 @@ Les condicions econòmiques especificades per lots i tarifes són en tot moment 
 Els preus del contracte seran actualitzats, d’acord amb el què preveu la clàusula 24 del Plec de clàusules administratives particulars del procediment d’adjudicació de les empreses seleccionades en els lots del grup tarifari (Exp.2023.04-A02). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -364,7 +356,6 @@ Disposició addicional 3a. de la  LSCP, en relació a la Disposició addicional 
 Articles 227 i ss. de la  LCSP, en relació a la DA 5a de la LBRL respecte a la creació i règim de centrals de contractació i l’adhesió a aquestes. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -411,7 +402,6 @@ Els preus del terme de potència, d’acord amb el que estableixen els plecs, s�
 **Quart.-** Notificar aquest acord a ELECTRA CALDENSE ENERGIA, SA, empresa adjudicatària de l’Acord marc de subministrament d’energia elèctrica, tot donant-li els efectes de publicitat que siguin preceptius. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -456,7 +446,6 @@ _2.3. Per a determinar la capacitat de finançament partim del superàvit/dèfic
 _2.4 El pressupost general incompleix amb l’objectiu d’estabilitat pressupostaria per un import de -30.482,93 euros._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -493,7 +482,6 @@ _5.  El Pressupost general de l’exercici 2026, no s’ajusta al compliment de 
 3. L’article 177.4 del TRLRHL i l’article 36 del RD 500/1990, de 20 d’abril, estableixen que a l’ expedient s’hi especificarà la corresponent aplicació pressupostària així com el finançament corresponent, el qual podrà ser amb càrrec al romanent líquid de tresoreria, nous o majors ingressos recaptats sobre els totals previstos al pressupost corrent i mitjançant anul·lacions o 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -520,7 +508,6 @@ baixes de crèdits de despeses de d’altres aplicacions pressupostàries del pr
 12. L’article 21.1 del RD 1463/2007, de 2 novembre, pel qual s’aprova el Reglament de la Llei 18/2001, de 12 de desembre, d’Estabilitat pressupostària, no serà necessària l’elaboració d’un pla econòmic financer quan les modificacions de crèdit estiguin finançades amb romanent de tresoreria per a despeses generals, ja que, serà al final d’exercici quan caldrà determinar la seva procedència. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -549,7 +536,6 @@ Contra la present resolució, per tractar-se d'un acte administratiu de tràmit,
 Vist pel Ple, s'aprova per majoria absoluta, amb 5 vots a favor (Sr. Joaquim Martínez Castellví, Sr. Jordi Soldevila Amoros, Sr. Oriol Carreño Amoros, Sra. Maria del Mar Castellvi Puig i Sra. Merce Ramos Gil) i 1 abstenció (el Sr. Jordi Sales Martori) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -584,7 +570,6 @@ Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim M
 3.  L'article 51 de la LEF diu que una vegada fet efectiu el pagament o consignat en la forma prevista en l'article anterior podrà ocupar-se la finca per via administrativa. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -622,7 +607,6 @@ Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim M
 Contra la present resolució, per tractar-se d'un acte administratiu de tràmit, no procedeix la interposició de cap tipus de recurs. No obstant això, les persones interessades hi poden formular al·legacions que han de ser resoltes en l'acte d'aquest procediment que resolgui definitivament en la via administrativa. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -659,7 +643,6 @@ a) L'import dels recursos que dedicarà mensualment al pagament a proveïdors pe
 **Primer.** Aprovar el pla de tresoreria per a l’exercici 2026 el qual preveu (Annex 1): 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -676,14 +659,12 @@ El pla de tresoreria tindrà una vigència anual i es considerarà d’aplicaci�
 **Tercer.** Donar compte de la present resolució al proper ple de la Corporació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
 <!-- pàgina 20 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -700,7 +681,6 @@ Analitzat i debatut per la totalitat dels senyors assistents s'acorda aprovar aq
 - a.  Drets que s’han de donar de baixa o modificar per error material o de fet en les anotacions comptables que corresponen a l’annex 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -741,7 +721,6 @@ La legislació i normativa aplicable és:
 **Quart.** - Acordar la publicació d’aquest acord al Butlletí Oficial de la Província, al tauler d’ anuncis físic i a l’e-Tauler de l'Ajuntament. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -758,14 +737,12 @@ Secretari Interventor Alcalde President
 Sara Iborra Salvador Joaquim Martínez Castellvi 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
 <!-- pàgina 24 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
@@ -813,14 +790,12 @@ El finançament de la despesa serà el següent:
 Carrer Església nº 2 NIF: P4307100J Els Guiamets 43777 a/e: <u>aj.guiamets@altanet.org</u> Telèfon/Fax 977 413110 Nº Registre Entitats Locals 4307050006 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```
 
 <!-- pàgina 26 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -861,6 +836,5 @@ Annex 1 del punt 9
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Iborra Salvador - DNI ** (SIG) el dia 23/04/2026 a les 11:20:01 i Joaquim Martínez Castellví - ** (SIG) el dia 23/04/2026 a les 13:07:24
 ```

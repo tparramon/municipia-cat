@@ -70,7 +70,6 @@ Anualitat: 2021
 
 <!-- pàgina 2 -->
 
-Última actualització 04/01/2022 11:54 
 
 |02/04/2021|44/2021|Concórrer a la subvenció de la Generalitat per danys en infraestructures<br>~~itlGlòiiD~~|
 |---|---|---|
@@ -114,7 +113,6 @@ Anualitat: 2021
 
 <!-- pàgina 3 -->
 
-Última actualització 04/01/2022 11:54 
 
 |12/07/2021|82/2021|Adjudicació del contracte de serveis per desbrossar el camí del Mirador del<br>~~PantàaCaLaGallussa~~|
 |---|---|---|
@@ -158,7 +156,6 @@ Anualitat: 2021
 
 <!-- pàgina 4 -->
 
-Última actualització 04/01/2022 11:54 
 
 |21/09/2021|119/2021|Adjudicació del contracte de subministrament de banderes<br>~~Requeriment~~<br>~~de~~<br>~~documentació~~<br>~~prèvia~~<br>~~a~~<br>~~l’adjudicació~~<br>~~definitiva~~<br>~~de~~<br>~~la~~|
 |---|---|---|
@@ -213,7 +210,6 @@ Anualitat: 2021
 
 <!-- pàgina 5 -->
 
-Última actualització 04/01/2022 11:54 
 
 |16/11/2021|152/2021|Adjudicació del contracte de subministrament de rètols deprohibit ferpícnics|
 |---|---|---|

@@ -57,7 +57,6 @@ Data: 16/09/2016
 
 # **AJUNTAMENT DE LA POBLA DE MASSALUCA** 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -95,7 +94,6 @@ Data: 16/09/2016
 
 # **AJUNTAMENT DE LA POBLA DE MASSALUCA** 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -145,7 +143,6 @@ Exercici 2016
 
 # **AJUNTAMENT DE LA POBLA DE MASSALUCA** 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -192,7 +189,6 @@ Exercici 2016
 
 # **AJUNTAMENT DE LA POBLA DE MASSALUCA** 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -235,7 +231,6 @@ Data: 16/09/2016
 
 # **AJUNTAMENT DE LA POBLA DE MASSALUCA** 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -273,7 +268,6 @@ Data: 16/09/2016
 
 # **AJUNTAMENT DE LA POBLA DE MASSALUCA** 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -314,7 +308,6 @@ Data: 16/09/2016
 
 # **AJUNTAMENT DE LA POBLA DE MASSALUCA** 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -365,7 +358,6 @@ Data: 16/09/2016
 
 9 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -408,7 +400,6 @@ Exercici 2016
 
 10 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -449,7 +440,6 @@ Data: 16/09/2016
 
 11 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -489,7 +479,6 @@ Exercici 2016
 
 12 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -534,7 +523,6 @@ Exercici 2016
 
 # **AJUNTAMENT DE LA POBLA DE MASSALUCA** 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -577,7 +565,6 @@ Exercici 2016
 
 # **AJUNTAMENT DE LA POBLA DE MASSALUCA** 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -617,7 +604,6 @@ Data: 16/09/2016
 
 15 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -658,7 +644,6 @@ Exercici 2016
 
 **AJUNTAMENT DE LA POBLA DE MASSALUCA** 
 
-Pàgina: 
 
 16 
 
@@ -701,7 +686,6 @@ Data: 16/09/2016
 
 17 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -742,7 +726,6 @@ Data: 16/09/2016
 
 # **AJUNTAMENT DE LA POBLA DE MASSALUCA** 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -781,7 +764,6 @@ Data: 16/09/2016
 
 19 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -818,7 +800,6 @@ Data: 16/09/2016
 
 # **AJUNTAMENT DE LA POBLA DE MASSALUCA** 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -863,7 +844,6 @@ Data: 16/09/2016
 
 # **AJUNTAMENT DE LA POBLA DE MASSALUCA** 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -910,7 +890,6 @@ Data: 16/09/2016
 
 # **AJUNTAMENT DE LA POBLA DE MASSALUCA** 
 
-Pàgina: 
 
 Data: 16/09/2016 
 
@@ -958,7 +937,6 @@ Exercici 2016
 
 # **AJUNTAMENT DE LA POBLA DE MASSALUCA** 
 
-Pàgina: 
 
 Data: 16/09/2016 
 

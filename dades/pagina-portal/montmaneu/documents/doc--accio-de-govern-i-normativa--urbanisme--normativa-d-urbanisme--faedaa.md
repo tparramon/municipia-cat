@@ -45,13 +45,11 @@ Setembre de 2021
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -82,9 +80,7 @@ ALTRES DADES
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
-SIGNATURES 
 
 Codi per a validació: **R35GZ-5UX8V-KE3HE** Data d'emissió: **21 de Juny de 2023 a les 11:49:27 Pàgina 3 de 30** 
 
@@ -103,13 +99,11 @@ L’àmbit de la Modificació puntual afecta una superfície total discontínua 
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -149,11 +143,9 @@ _Quart. Les modificacions dels plans urbanístics que són objecte d’avaluaci�
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -215,11 +207,9 @@ El contingut del present document compleix amb els requeriments dels articles ci
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -253,13 +243,11 @@ L’objecte de la Modificació puntual manté les directrius que el POUM vigent 
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -287,13 +275,11 @@ Els objectius urbanístics que fixa la present Modificació puntual són els seg
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -328,11 +314,9 @@ Codi per a validació: **R35GZ-5UX8V-KE3HE** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -360,11 +344,9 @@ Vistes panoràmiques de l’àmbit sud (usos terciaris i industrials) i de l’�
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -402,11 +384,9 @@ _3. El sòl de protecció preventiva que mantingui la classificació de sòl no 
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT **NO REQUEREIX SIGNATURES** 
 
@@ -434,11 +414,9 @@ Detall del traçat orientatiu de l’Eix Transversal Ferroviari i de l’àmbit 
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT **NO REQUEREIX SIGNATURES** 
 
@@ -473,11 +451,9 @@ Retall del _Mapa 9.1. Valors estètics del Catàleg de Paisatge de les Comarques
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -512,11 +488,9 @@ El POUM de Montmaneu preveu sòl amb classificació d’urbanitzable, d’una ba
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -536,9 +510,7 @@ Els paràmetres urbanístics per al desenvolupament del sector d’usos industri
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -561,11 +533,9 @@ Codi per a validació: **R35GZ-5UX8V-KE3HE** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -595,7 +565,6 @@ Segons el planejament vigent, el sòl contigu a l’àmbit de la Modificació pu
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
@@ -605,7 +574,6 @@ ALTRES DADES
 
 **NO REQUEREIX SIGNATURES** 
 
-SIGNATURES 
 
 Codi per a validació: **R35GZ-5UX8V-KE3HE** Data d'emissió: **21 de Juny de 2023 a les 11:49:27 Pàgina 17 de 30** 
 
@@ -641,11 +609,9 @@ A la taula següent s’exposen els objectius ambientals prioritzats per ordre j
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -678,11 +644,9 @@ Els criteris específics proposats són coherents amb la motivació de la Modifi
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -714,7 +678,6 @@ en l’àmbit del sector de sòl urbanitzable delimitat PPU‐01 Plans de l’Ho
 
 <!-- pàgina 20 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
@@ -724,7 +687,6 @@ ALTRES DADES
 
 **NO REQUEREIX SIGNATURES** 
 
-SIGNATURES 
 
 Codi per a validació: **R35GZ-5UX8V-KE3HE** Data d'emissió: **21 de Juny de 2023 a les 11:49:27 Pàgina 20 de 30** 
 
@@ -756,11 +718,9 @@ Els espais lliures que proposa la Modificació es situen en relació amb el nucl
 
 <!-- pàgina 21 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -799,11 +759,9 @@ Utilitzant l’ _Eina de càlcul d’emissions de CO2 generades pel planejament 
 
 <!-- pàgina 22 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -850,13 +808,11 @@ La presentació dels efectes ambientals estimats com a previsibles sense l’ado
 
 <!-- pàgina 23 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -899,11 +855,9 @@ Fruit de l’anàlisi de la proposta de la Modificació puntual, de les particul
 
 <!-- pàgina 24 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -949,7 +903,6 @@ Mesures ambientals proposades per a la mitigació d’impactes.
 
 <!-- pàgina 25 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
@@ -959,7 +912,6 @@ ALTRES DADES
 
 **NO REQUEREIX SIGNATURES** 
 
-SIGNATURES 
 
 Codi per a validació: **R35GZ-5UX8V-KE3HE** Data d'emissió: **21 de Juny de 2023 a les 11:49:27 Pàgina 25 de 30** 
 
@@ -1000,11 +952,9 @@ Amb la correcta adopció del conjunt de mesures ambientals proposades s’estima
 
 <!-- pàgina 26 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1048,7 +998,6 @@ En cas que l’òrgan ambiental estableixi una periodicitat o contingut dels inf
 
 <!-- pàgina 27 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
@@ -1058,7 +1007,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **R35GZ-5UX8V-KE3HE** Data d'emissió: **21 de Juny de 2023 a les 11:49:27 Pàgina 27 de 30** 
 
@@ -1077,9 +1025,7 @@ Montmaneu, setembre de 2021.
 
 <!-- pàgina 28 -->
 
-IDENTIFICADORS 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1100,11 +1046,9 @@ Codi per a validació: **R35GZ-5UX8V-KE3HE** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 29 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1120,11 +1064,9 @@ Superfície  afectada C.1. REPARTIMENT MODAL municipi (km) municipi (km) C. MOBI
 
 <!-- pàgina 30 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** MEMORIA (TD99-005): **MEM_e-DAE_MPPOUM Montmaneu Setembre 2021 _03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 

@@ -41,7 +41,6 @@ INTERVENCIO SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari), 27/05/2022
 
 DOCUMENT CERT_PLE Codi Segur de Verificació: fe2b359c-6585-4aa4-9209-bafdb8a6ae78 Origen: Administració Identificador document original: ES_L01081000_2022_1967380 Data d'impressió: 02/06/2022 10:55:31 Pàgina 2 de 4 
 
-EXPEDIENT X2022001214 
 
 ÒRGAN INTERVENCIO SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari), 27/05/2022 14:25 2.- Jordi Xena Ibañez (TCAT) (Alcalde), 27/05/2022 14:31 
 
@@ -70,7 +69,6 @@ _correcció del frau, la corrupció i els conflictes d’interessos._
 
 DOCUMENT CERT_PLE Codi Segur de Verificació: fe2b359c-6585-4aa4-9209-bafdb8a6ae78 Origen: Administració Identificador document original: ES_L01081000_2022_1967380 Data d'impressió: 02/06/2022 10:55:31 Pàgina 3 de 4 
 
-EXPEDIENT X2022001214 
 
 ÒRGAN INTERVENCIO SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari), 27/05/2022 14:25 2.- Jordi Xena Ibañez (TCAT) (Alcalde), 27/05/2022 14:31 
 
@@ -115,7 +113,6 @@ _Aquesta alcaldia proposa al Ple de l’ajuntament l’adopció dels acords seg�
 
 DOCUMENT CERT_PLE Codi Segur de Verificació: fe2b359c-6585-4aa4-9209-bafdb8a6ae78 Origen: Administració Identificador document original: ES_L01081000_2022_1967380 Data d'impressió: 02/06/2022 10:55:31 Pàgina 4 de 4 
 
-EXPEDIENT X2022001214 
 
 ÒRGAN INTERVENCIO SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari), 27/05/2022 14:25 2.- Jordi Xena Ibañez (TCAT) (Alcalde), 27/05/2022 14:31 
 

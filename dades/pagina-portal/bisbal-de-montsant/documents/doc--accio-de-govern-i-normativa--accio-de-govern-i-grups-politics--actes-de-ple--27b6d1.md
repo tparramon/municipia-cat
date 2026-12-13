@@ -90,8 +90,6 @@ novembre, de les resolucions de la Presidència/Alcaldia, del núm. 1 al núm. 1
 Per majoria 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 
 <!-- pàgina 3 -->
@@ -135,8 +133,6 @@ L' Alcaldessa fa constatar la necessitat que l' Ajuntament s' adhereixi al conve
 I.- Que el Departament de Treball, Afers Socials i Famílies i el Consell Comarcal del Priorat van signar un Contracte Programa per a la coordinació, cooperació i col·laboració en matèria de serveis socials i altres programes relatius al benestar social i les polítiques d’igualtat per al 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 
 <!-- pàgina 4 -->
@@ -156,8 +152,6 @@ VI.- Que l’article 31 de la Llei 12/2007, d’11 d’octubre, de serveis socia
 VII.- D’acord amb les previsions dels articles 67 i 85 del Decret Legislatiu 2/2003, que aprova el Text refós de la Llei Municipal i de Règim Local de Catalunya, els municipis, independents o associats, han de prestar com a mínim, en poblacions de més de vint mil habitants, la prestació de serveis socials, corresponent a les comarques realitzar activitats i prestar serveis públics d’ interès supramunicipal, i assegurar també l’establiment i l’adequada prestació dels serveis municipals en el territori de la comarca, de la mateixa manera que l’exercici de les competències municipals, en els termes de la Llei d’organització comarcal de Catalunya i la legislació de règim local. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 
 <!-- pàgina 5 -->
@@ -183,8 +177,6 @@ X.- Que per tal de fer extensius aquests criteris i condicions de col·laboraci�
 3.- L’article 25.2 del Decret legislatiu 4/2003, de 4 de novembre, pel qual s'aprova el Text refós de la Llei de l'organització comarcal de Catalunya, preveu que en l’àmbit de les seves competències, la comarca pot prestar serveis d’acord amb els requisits que estableix la pròpia llei. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 
 <!-- pàgina 6 -->
@@ -210,8 +202,6 @@ CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUET
 10. L’article 17 de la LSS preveu com a funcions dels serveis socials bàsics les següents: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 
 <!-- pàgina 7 -->
@@ -253,8 +243,6 @@ CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUET
 11.- L’article 20 de la LSS disposa que són prestacions del sistema públic de serveis socials les actuacions, les intervencions tècniques, els programes, els projectes, els mitjans i les ajudes econòmiques i tecnològiques que s'ofereixen a persones, i que es destinen a complir les finalitats que estableix l'article 3 de la llei esmentada. Les prestacions del sistema públic de serveis socials poden ésser de servei, econòmiques o tecnològiques. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 
 <!-- pàgina 8 -->
@@ -292,8 +280,6 @@ CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUET
 - k.  Les que els atribueixen les lleis. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 
 <!-- pàgina 9 -->
@@ -319,8 +305,6 @@ Els municipis de més de vint mil habitants poden tenir més d'una àrea bàsica
 - b.  L'assessorament i la formació dels recursos humans en matèria de serveis socials i l'exercici d'un primer nivell de supervisió i control, sens perjudici de les competències atribuïdes a altres administracions.” 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 
 <!-- pàgina 10 -->
@@ -344,8 +328,6 @@ En aquest sentit, l’Ajuntament de La Bisbal de Falset, el Consell Comarcal del
 30.- L’article 66.1 de la LSS preveu que en les prestacions de serveis garantides no gratuïtes, la Generalitat ha d'establir en la Cartera de Serveis Socials el mòdul social i la participació econòmica dels usuaris en llur cost. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 
 <!-- pàgina 11 -->
@@ -373,8 +355,6 @@ Tanmateix, els convenis que incloguin compromisos financers han de ser financera
 Els convenis subscrits per l’Administració General de l’Estat són eficaços una vegada inscrits en el Registre electrònic estatal d’òrgans i instruments de cooperació del sector públic estatal, i 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 
 <!-- pàgina 12 -->
@@ -410,8 +390,6 @@ publicats al Butlletí Oficial de l’Estat. Prèviament, i amb caràcter facult
 39.- L’article 52 de la Llei de la Llei 40/2015 de 2 d’octubre, de règim jurídic del sector públic, el compliment i la resolució dels convenis dóna lloc a la seva liquidació amb l’objecte de determinar les obligacions i els compromisos de cadascuna de les parts. No obstant, en els convenis dels que derivin compromisos financers, s’entenen complerts quan el seu objecte s’ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 
 <!-- pàgina 13 -->
@@ -437,8 +415,6 @@ D’acord amb les manifestacions exposades, les parts expressen la seva voluntat
 ## **Primer.- Objecte** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 
 <!-- pàgina 14 -->
@@ -472,8 +448,6 @@ S’acorda que aquest conveni és l’eina de relació interadministrativa entre
 ## 2.2.- Per l’Ajuntament. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 
 <!-- pàgina 15 -->
@@ -507,8 +481,6 @@ Les parts defineixen com a principis rectors bàsics i eixos que han de regir el
 Els serveis i programes inclosos i derivats del Contracte Programa subscrit entre el Departament de Treball, Afers Socials i Famílies de la Generalitat de Catalunya i el Consell Comarcal del Priorat, (actualment el Contracte Programa 2016-2019, prorrogat pel 2020 i 2021), són els que consten referits en el mateix. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 
 <!-- pàgina 16 -->
@@ -546,8 +518,6 @@ L’Ajuntament aportarà tota la informació que requereixi la memòria del Regi
 Les parts signants es comprometen a complir els requeriments de la normativa vigent en matèria de protecció de dades de caràcter personal. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 
 <!-- pàgina 17 -->
@@ -591,8 +561,6 @@ Són causes de resolució d’aquest conveni:
 Les qüestions litigioses que puguin sorgir en la interpretació i el compliment del conveni seran resoltes per acord de les parts en el marc de la Comissió de Seguiment establerta a l’apartat dotzè. En cas contrari, es podran sotmetre a la jurisdicció contenciosa administrativa corresponent. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 
 <!-- pàgina 18 -->
@@ -628,8 +596,6 @@ L’ajuntament de  La Bisbal de Falset comunicarà, abans de 30 de desembre de 2
 La distribució del finançament del servei d’atenció domiciliària del municipi de La Bisbal de Falset , serà el següent: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 
 <!-- pàgina 19 -->
@@ -676,8 +642,6 @@ Esgotada l’aportació econòmica de l’Ajuntament de La Bisbal de Falset el C
 L’aportació econòmica a realitzar pel Consell Comarcal del Priorat ho serà en funció de les dotacions pressupostàries que tingui establertes en el seu pressupost. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 
 <!-- pàgina 20 -->
@@ -689,7 +653,5 @@ El Consell Comarcal emetrà i notificarà trimestralment a cada ajuntament el do
 Secretari Interventor Alcalde Helena Masegosa Marin Emilia Busquets Canal 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 14:13:13 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 14:44:54
 ```
 

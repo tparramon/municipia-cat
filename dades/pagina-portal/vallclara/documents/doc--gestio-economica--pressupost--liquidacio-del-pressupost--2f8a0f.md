@@ -67,7 +67,6 @@ C/Placeta, 12 - 43439 Vallclara fel.977 86 92 12 Fax. 877 05<sup>08 35- aiuntame
 
 ## Ajuntament de Vallclara 
 
-CONCA DE BARBERA 
 
 |1.Exercici en curs:||
 |---|---|
@@ -119,7 +118,6 @@ NIF:P-4316000-A Entitatnúm.4315890004
 
 ## Ajuntament de Vallclara 
 
-CONCA DE BARBERA 
 
 #### 2.3.4. Romanent de tresoreria: 
 
@@ -165,7 +163,6 @@ C/Placeta, 12 - 43439 Vallclara Tel 977 86 92 12 Fax 877<sup>05 08 35 - aiuntame
 
 ## Ajuntament de Vallclara 
 
-CONCA DE BARBERA 
 
 Aquests crédits d'incorporació voluntária s'incorporaran, si existeixen recursos suficients, una vegada acordada la distribució del superávit. 
 

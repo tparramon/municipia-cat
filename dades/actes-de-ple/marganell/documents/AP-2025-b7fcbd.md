@@ -86,7 +86,6 @@ IDENTIFICADORS
 
 Núm.: **2025/2** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2025/2_ACTA_PLE_2420 - PLE-20/03 /2025-2_Acta PLE-20/03/2025-2_26052025_26052025** (versión 3) 
 
 **SIGNAT** 08/09/2025 11:48 
 
@@ -154,7 +153,6 @@ IDENTIFICADORS Núm.: **2025/2**
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2025/2_ACTA_PLE_2420 - PLE-20/03 /2025-2_Acta PLE-20/03/2025-2_26052025_26052025** (versión 3) 
 
 SIGNATURES 
 
@@ -226,11 +224,9 @@ La Legislació aplicable ve establerta per:
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS Núm.: **2025/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2025/2_ACTA_PLE_2420 - PLE-20/03 /2025-2_Acta PLE-20/03/2025-2_26052025_26052025** (versión 3) 
 
 **SIGNAT** 08/09/2025 11:48 
 
@@ -279,11 +275,9 @@ L’article 3.1 en concordança amb l’article 2.1.c) de la Llei Orgànica 2/20
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2025/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2025/2_ACTA_PLE_2420 - PLE-20/03 /2025-2_Acta PLE-20/03/2025-2_26052025_26052025** (versión 3) 
 
 SIGNATURES 
 
@@ -336,11 +330,9 @@ Vist això i de  conformitat amb l'article 191.3 del Text Refós de la Llei Regu
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS Núm.: **2025/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2025/2_ACTA_PLE_2420 - PLE-20/03 /2025-2_Acta PLE-20/03/2025-2_26052025_26052025** (versión 3) 
 
 **SIGNAT** 08/09/2025 11:48 
 
@@ -401,11 +393,9 @@ Per tot això, PROPOSO AL PLE l’adopció dels seguents
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS Núm.: **2025/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2025/2_ACTA_PLE_2420 - PLE-20/03 /2025-2_Acta PLE-20/03/2025-2_26052025_26052025** (versión 3) 
 
 SIGNATURES 
 
@@ -467,11 +457,9 @@ SEGON.- REMETRE còpia de l’esmentat inventari al Departament de Governació i
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS Núm.: **2025/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2025/2_ACTA_PLE_2420 - PLE-20/03 /2025-2_Acta PLE-20/03/2025-2_26052025_26052025** (versión 3) 
 
 **SIGNAT** 08/09/2025 11:48 
 
@@ -526,11 +514,9 @@ Vist tot això, PROPOSO AL PLE
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS Núm.: **2025/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2025/2_ACTA_PLE_2420 - PLE-20/03 /2025-2_Acta PLE-20/03/2025-2_26052025_26052025** (versión 3) 
 
 **SIGNAT** 08/09/2025 11:48 
 
@@ -583,11 +569,9 @@ _“El Consorci del Bages per a la gestió de residus gestiona serveis públics 
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS Núm.: **2025/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2025/2_ACTA_PLE_2420 - PLE-20/03 /2025-2_Acta PLE-20/03/2025-2_26052025_26052025** (versión 3) 
 
 ESTAT 
 
@@ -644,11 +628,9 @@ No se’n formulen
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS Núm.: **2025/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2025/2_ACTA_PLE_2420 - PLE-20/03 /2025-2_Acta PLE-20/03/2025-2_26052025_26052025** (versión 3) 
 
 ALTRES DADES 
 

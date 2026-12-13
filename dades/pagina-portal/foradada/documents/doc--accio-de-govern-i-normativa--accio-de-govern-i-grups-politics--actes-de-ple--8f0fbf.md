@@ -60,7 +60,6 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>DECRET NÚM. 62 de 27 de juny de 2016. Mitjançant el qual es resol convocar la sessió</u> ordinària de ple de l’Ajuntament per al proper dia 4 de juliol de 2016 a les 19 hores. 
@@ -95,7 +94,6 @@ Tenint en compte que des del Departament de Treball, Afers socials i Famílies d
 
 <!-- pàgina 3 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 |**NUCLI**|**FESTES LOCALS**|
@@ -134,7 +132,6 @@ Es proposa al PLE:
 
 <!-- pàgina 4 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 4. Donar suport a les iniciatives de voluntariat promogudes per la CAL i encaminades a facilitar l’apropiació i l’ús del català oral entre persones i col·lectius, especialment entre la població nouvinguda. 
 

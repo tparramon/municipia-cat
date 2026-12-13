@@ -75,7 +75,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 com de complir altres deures d'ús, conservació i rehabilitació que puguin estar establerts
 en la legislació sectorial o en les ordenances locals.
@@ -119,7 +118,6 @@ D'acord amb l'article 90 del RPLU, l'ordre d'execució ha de detallar amb clared
 sió els actes que les persones obligades han d'executar i establir el termini per executar-
 los voluntàriament en proporció a la seva entitat i complexitat.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -127,7 +125,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 5. El termini màxim per dictar i notificar la resolució expressa que posi fi al procediment
 per dictar una ordre d'execució és de sis mesos des de l'acord o la resolució de la seva
@@ -174,15 +171,12 @@ mitjans seguents:
 
 a) Execució subsidiària a càrrec de la persona obligada. En aquest cas, cal tenir en
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
-ajuntamentabaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 compte l'article 93.2 del RPLU, i també, que s'ha de seguir el procediment de recaptació
 en via executiva per al cobrament de les despeses, els danys i els perjudicis produits
@@ -237,7 +231,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 - Senyalitzar el perill de caiguda de material en la zona més afectada a la cantonada de
 la façana que dóna a la Plaça de l'Alfolí de la Sal.
@@ -264,7 +257,6 @@ Josep M. Semino i Laguia
 Document signat electrònicament.
 
 C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 9/3662183
-ajuntamentabaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.

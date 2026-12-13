@@ -56,7 +56,6 @@ Obert l’acte per la Presidència, es procedeix a tractar els temes inclosos a 
 
 <!-- pàgina 2 -->
 
-JGL110419 
 
 El Secretari  procedeix a donar lectura de l’esborrany de l’acta de la sessió anterior, la qual és aprovada per unanimitat. 
 
@@ -86,7 +85,6 @@ Podem Tiana sol·licita autorització per instal·lar , el dimarts dia 23 d’ab
 
 <!-- pàgina 3 -->
 
-JGL110419 
 
 # **4.- LLICÈNCIES D’OBRES** 
 
@@ -116,7 +114,6 @@ Caldrà aportar, en concepte de gestió de residus als efectes que disposa el de
 
 <!-- pàgina 4 -->
 
-JGL110419 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -142,7 +139,6 @@ Aprovar, en els termes que han estat tramesos, el Compte de Gestió de Recaptaci
 
 <!-- pàgina 5 -->
 
-JGL110419 
 
 # **6.- COMPTE DE LA GESTIÓ RECAPTATÒRIA TRAMESA PER L’ORGT ANY 2108: TRIBUTS I MULTES.** 
 
@@ -174,7 +170,6 @@ Exp. 679/19
 
 <!-- pàgina 6 -->
 
-JGL110419 
 
 1.- Donar de baixa del padró de la taxa de cementiri corresponent a l'any 2019 els vuit nínxols que figuren a nom de l'Ajuntament de Tiana, per un import total de 88,16 euros, següents: 
 
@@ -207,7 +202,6 @@ JGL110419
 
 <!-- pàgina 7 -->
 
-JGL110419 
 
 **10.- CONVENI PER A LA INSTAL·LACIÓ D’ANTENES A LA FINCA DE CAN ANDREU.** 
 
@@ -239,7 +233,6 @@ _3.- Convocar la corresponent licitació._
 
 <!-- pàgina 8 -->
 
-JGL110419 
 
 _4.- Autoritzar la Sra. Alcaldessa Presidenta, Esther Pujol Martí, per signar quants documents siguin necessaris per a l’efectiu compliment dels anteriors acords._ 
 
@@ -263,7 +256,6 @@ Atès que practicada la licitació s’ha presentat una oferta, i la mesa de con
 
 <!-- pàgina 9 -->
 
-JGL110419 
 
 # **12.CONTRACTE MENOR PRESTACIÓ DE SERVEIS DINAMITZACIÓ DE L’ACIST.** 
 

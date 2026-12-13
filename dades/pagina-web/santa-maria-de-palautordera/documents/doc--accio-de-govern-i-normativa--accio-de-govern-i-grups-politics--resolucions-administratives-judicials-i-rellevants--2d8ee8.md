@@ -43,11 +43,9 @@ Pàgina 1 de 5
 
 <!-- pàgina 2 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT DOC_JUDICIAL Codi Segur de Verificació: 20aa9e70-f2a8-4abc-8471-1a1670160e12 Origen: Administració Identificador document original: ES_L01081000_2023_2157529 Data d'impressió: 03/11/2023 13:33:57 Pàgina 2 de 5 
 
-EXPEDIENT X2019000357 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -75,17 +73,13 @@ _La anulación en vía administrativa o por el orden jurisdiccional contencioso 
 _2. En todo caso, el daño alegado habrá de ser efectivo, evaluable económicamente e individualizado con relación a una persona o grupo de personas._ 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 2 de 5
 
 <!-- pàgina 3 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT DOC_JUDICIAL Codi Segur de Verificació: 20aa9e70-f2a8-4abc-8471-1a1670160e12 Origen: Administració Identificador document original: ES_L01081000_2023_2157529 Data d'impressió: 03/11/2023 13:33:57 Pàgina 3 de 5 
 
-EXPEDIENT X2019000357 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -111,17 +105,13 @@ Resulta igualmente de aplicación el principio de carga de la prueba contenido e
 De la prueba practicada en autos se concluye el recurrente al subir al tren y apoyarse en el soporte para ello, sufrió un corte profundo en la zona pretibial, 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 3 de 5
 
 <!-- pàgina 4 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT DOC_JUDICIAL Codi Segur de Verificació: 20aa9e70-f2a8-4abc-8471-1a1670160e12 Origen: Administració Identificador document original: ES_L01081000_2023_2157529 Data d'impressió: 03/11/2023 13:33:57 Pàgina 4 de 5 
 
-EXPEDIENT X2019000357 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -145,17 +135,13 @@ Se imponen las costas al Ayuntamiento demandado, con el límite total máximo de
 Contra esta Sentencia  no cabe  recurso ordinario alguno, a tenor de lo dispuesto en el art. 81 LRJCA, sin perjuicio de lo dispuesto en el art. 86 de la propia Ley en relación al recurso de casación en los supuestos y con los requisitos legalmente establecidos. 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 4 de 5
 
 <!-- pàgina 5 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT DOC_JUDICIAL Codi Segur de Verificació: 20aa9e70-f2a8-4abc-8471-1a1670160e12 Origen: Administració Identificador document original: ES_L01081000_2023_2157529 Data d'impressió: 03/11/2023 13:33:57 Pàgina 5 de 5 
 
-EXPEDIENT X2019000357 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -179,7 +165,5 @@ En relación con el tratamiento de datos con fines jurisdiccionales, los derecho
 Todo ello conforme a lo previsto en el Reglamento EU 2016/679 del Parlamento Europeo y del Consejo, en la Ley Orgánica 3/2018, de 6 de diciembre, de protección de datos personales y garantía de los derechos digitales y en el Capítulo I Bis, del Título III del Libro III de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial. 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 5 de 5
 

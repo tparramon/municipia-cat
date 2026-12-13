@@ -83,7 +83,6 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/2_EXTRAORDINARI I URGENT OCTUBRE_02012025** 
 
@@ -138,13 +137,11 @@ I per tal que se’n prengui coneixement i tingui els efectes que en dimanen, es
 
 **Expedient:** 139/2024 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 3
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/2_EXTRAORDINARI I URGENT OCTUBRE_02012025** 
 
@@ -189,13 +186,11 @@ Per tal de solucionar-la hom considera del tot necessari elaborar una Revisió G
 
 -Augmentar la seguretat jurídica:  es clarifiquen els drets i obligacions dels contribuents i s'eviten possibles conflictes derivats de la dispersió normativa. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 4
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/2_EXTRAORDINARI I URGENT OCTUBRE_02012025** 
 
@@ -240,7 +235,6 @@ Amb aquesta Revisió General, l'Ajuntament de Sora  afirma el seu compromís amb
 
 **SEGON) EXPOSAR AL PÚBLIC** la Revisió General aprovada mitjançant la publicació dels edictes reglamentaris en el tauler municipal d'anuncis i en el Butlletí Oficial de la Província durant el termini de trenta dies hàbils, dins del qual les persones interessades  podran examinar l'expedient i presentar les al·legacions que creguin pertinents. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 5
 
@@ -303,13 +297,11 @@ El Consorci Català pel desenvolupament Local (CCDL), per encàrrec de l’Assoc
 
 - HIDOELÉCTRICA DEL VALIRA, SA: Lot 6. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 6
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/2_EXTRAORDINARI I URGENT OCTUBRE_02012025** 
 
@@ -346,13 +338,11 @@ En data 22 de febrer de 2021, la Comissió de Presidència de l’ACM aprova def
 
 En data 25 d’abril de 2022, la Comissió de Presidència de l’ACM va aprovar definitivament la modificació iniciada el 28 de març que per la qual es passa d’una única actualització i un únic preu per tot l’any del contracte, a quatre actualitzacions que coincideixen amb l’inici de la pròrroga i l’inici de cadascun dels tres trimestres següents. Els preu quedaran fixats en base a la mitjana dels primers 5 dies de cotització OMIP corresponents al trimestre a actualitzar en el mes anterior al inici del trimestre a actualitzar. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 7
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/2_EXTRAORDINARI I URGENT OCTUBRE_02012025** 
 
@@ -397,7 +387,6 @@ Els motius pels quals l’Ajuntament considera, ara com ara, convenient adherir-
 
 - Avantatges tècniques: 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 8
 
@@ -458,13 +447,11 @@ Per allò exposat, el Ple de la Corporació,
 
 #### **ACORDA** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 9
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -518,7 +505,6 @@ El document ha estat signat per :
 |**2**|ES0031448195538001KF0F|3.0TD|DIPOSIT DE CUSSONS|
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 10
 
@@ -571,7 +557,6 @@ Els preus del terme de potència, d’acord amb el que estableixen els plecs, s�
 
 **Acord de Ple Extraordinari i urgent de 29 d’octubre de 2024, pel qual s’aprova la Modificació de crèdits 4 del Pressupost de la Corporació per al 2024.** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 11
 
@@ -622,13 +607,11 @@ Text Refós de la Llei Reguladora de les Hisendes Locals, aprovat pel Reial decr
 
 Per allò exposat, el Ple de la Corporació, 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 12
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/2_EXTRAORDINARI I URGENT OCTUBRE_02012025** 
 
@@ -671,7 +654,6 @@ Sora, a la data i hora que resten enregistrades a la diligència de signatura el
 
 _Aquesta acta ha estat redactada i confeccionada pel Secretari-Interventor Arnau Bonell i López atès que l’anterior Secretari-Interventor no va realitzar-la en l’exercici de les seves obligacions a l’Ajuntament de Sora._ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 13
 

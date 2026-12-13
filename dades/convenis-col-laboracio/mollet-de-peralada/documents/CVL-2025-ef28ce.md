@@ -46,7 +46,6 @@ Data creació còpia: 10/06/2025 12:20:10 Pàgina 1 de 4
 
 <!-- pàgina 2 -->
 
-Generalitat de Catalunya Departament d’Economia i Finances **Comissió Central de Subministraments** 
 
 4t Que la presidència de la Comissió Central de Subministraments, en virtut de l’Acord de delegació de competències ECO/31/2012, d'11 de gener, ha resolt el 30 d’abril de 2025 l’aprovació de la sol·licitud d’adhesió esmentada en el punt anterior, de la qual se’n donarà compte a la primera reunió de la Comissió Central de Subministraments. 
 
@@ -71,17 +70,13 @@ L’Ajuntament de Mollet de Peralada facilitarà en el primer trimestre de cada 
 La Comissió Central de Subministraments facilitarà a l’Ajuntament de Mollet de Peralada l'accés a les aplicacions informàtiques de gestió de l’aprovisionament per garantir el compliment del conveni, així  com tota aquella documentació que el proveïdor hagi facilitat a la Comissió Central de Subministraments sobre els seus béns, productes i serveis. 
 
 
-Doc.original signat per: ALFONS VILANOVA CALLÍS 28/05/2025, Neus Colet Arean  10/06/2025 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 10/06/2028 Original electrònic / Còpia electrònica autèntica CODI SEGUR DE VERIFICACIÓ 
 
-`*0QV9LSBPEVR4OVKK6H4IJ7YGWSYLTFM9*` 0QV9LSBPEVR4OVKK6H4IJ7YGWSYLTFM9 
 
-Data creació còpia: 10/06/2025 12:20:10 Pàgina 2 de 4
 
 <!-- pàgina 3 -->
 
-Generalitat de Catalunya Departament d’Economia i Finances **Comissió Central de Subministraments** 
 
 # **4a COMUNICACIÓ D'INCIDÈNCIES** 
 
@@ -104,17 +99,13 @@ Les qüestions litigioses que poguessin sorgir en la interpretació i compliment
 El present conveni entrarà en vigor a partir de la data de la darrera signatura d’aquest document amb una durada inicial de 4 anys, essent prorrogable de forma expressa, abans de la finalització del termini inicialment previst, per un període màxim de 4 anys més, si bé qualsevol de les parts podrà desistir en qualsevol moment, prèvia denúncia feta, almenys, amb dos mesos d’antelació. 
 
 
-Doc.original signat per: ALFONS VILANOVA CALLÍS 28/05/2025, Neus Colet Arean  10/06/2025 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 10/06/2028 Original electrònic / Còpia electrònica autèntica CODI SEGUR DE VERIFICACIÓ 
 
-`*0QV9LSBPEVR4OVKK6H4IJ7YGWSYLTFM9*` 0QV9LSBPEVR4OVKK6H4IJ7YGWSYLTFM9 
 
-Data creació còpia: 10/06/2025 12:20:10 Pàgina 3 de 4
 
 <!-- pàgina 4 -->
 
-Generalitat de Catalunya Departament d’Economia i Finances **Comissió Central de Subministraments** 
 
 # **9a RESOLUCIÓ** 
 
@@ -125,10 +116,7 @@ I perquè així consti, en prova de conformitat, ambdues parts signen electròni
 **La data de validesa d’aquest document serà la que consti en la darrera signatura electrònica.** 
 
 
-Doc.original signat per: ALFONS VILANOVA CALLÍS 28/05/2025, Neus Colet Arean  10/06/2025 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 10/06/2028 Original electrònic / Còpia electrònica autèntica CODI SEGUR DE VERIFICACIÓ 
 
-`*0QV9LSBPEVR4OVKK6H4IJ7YGWSYLTFM9*` 0QV9LSBPEVR4OVKK6H4IJ7YGWSYLTFM9 
 
-Data creació còpia: 10/06/2025 12:20:10 Pàgina 4 de 4

@@ -58,7 +58,6 @@ SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000018-2025 
 
 Codi Segur de Verificació: b9daa5aa-a362-423b-b9e2-dc3f2f432663 Origen: Administració Identificador documento: ES_L01081000_2025_25431949 Data d'impressió: 22/12/2025 10:59:57 Pàgina 2 de 15 
 
@@ -99,9 +98,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 3 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000018-2025 
 
 Codi Segur de Verificació: b9daa5aa-a362-423b-b9e2-dc3f2f432663 Origen: Administració Identificador documento: ES_L01081000_2025_25431949 Data d'impressió: 22/12/2025 10:59:57 Pàgina 3 de 15 
 
@@ -135,9 +132,7 @@ Codi Segur de Verificació: b9daa5aa-a362-423b-b9e2-dc3f2f432663 Origen: Adminis
 
 ÒRGAN 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000018-2025 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -175,9 +170,7 @@ Codi Segur de Verificació: b9daa5aa-a362-423b-b9e2-dc3f2f432663 Origen: Adminis
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000018-2025 
 
 Codi Segur de Verificació: b9daa5aa-a362-423b-b9e2-dc3f2f432663 Origen: Administració Identificador documento: ES_L01081000_2025_25431949 Data d'impressió: 22/12/2025 10:59:57 Pàgina 5 de 15 
 
@@ -208,9 +201,7 @@ Codi Segur de Verificació: b9daa5aa-a362-423b-b9e2-dc3f2f432663 Origen: Adminis
 
 <!-- pàgina 6 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000018-2025 
 
 SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
@@ -255,9 +246,7 @@ Així mateix, la Mesa de contractació va ratificar, per unanimitat, la proposta
 
 <!-- pàgina 7 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000018-2025 
 
 Codi Segur de Verificació: b9daa5aa-a362-423b-b9e2-dc3f2f432663 Origen: Administració Identificador documento: ES_L01081000_2025_25431949 Data d'impressió: 22/12/2025 10:59:57 Pàgina 7 de 15 
 
@@ -286,7 +275,6 @@ Article 52 i ss. del Decret Legislatiu 2/2003, de 28 d’abril pel qual s’apro
 
 <!-- pàgina 8 -->
 
-DOCUMENT ACTA_JGL 
 
 EXPEDIENT 
 
@@ -327,9 +315,7 @@ Per tot això, i d’acord als els antecedents abans esmentats i els fonaments d
 
 <!-- pàgina 9 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000018-2025 
 
 Codi Segur de Verificació: b9daa5aa-a362-423b-b9e2-dc3f2f432663 Origen: Administració Identificador documento: ES_L01081000_2025_25431949 Data d'impressió: 22/12/2025 10:59:57 Pàgina 9 de 15 
 
@@ -362,9 +348,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 10 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000018-2025 
 
 Codi Segur de Verificació: b9daa5aa-a362-423b-b9e2-dc3f2f432663 Origen: Administració Identificador documento: ES_L01081000_2025_25431949 Data d'impressió: 22/12/2025 10:59:57 Pàgina 10 de 15 
 
@@ -399,9 +383,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 11 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000018-2025 
 
 Codi Segur de Verificació: b9daa5aa-a362-423b-b9e2-dc3f2f432663 Origen: Administració Identificador documento: ES_L01081000_2025_25431949 Data d'impressió: 22/12/2025 10:59:57 Pàgina 11 de 15 
 
@@ -428,9 +410,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 ÒRGAN 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000018-2025 
 
 SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
@@ -496,9 +476,7 @@ Codi Segur de Verificació: b9daa5aa-a362-423b-b9e2-dc3f2f432663 Origen: Adminis
 
 <!-- pàgina 13 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000018-2025 
 
 SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
@@ -568,9 +546,7 @@ Codi Segur de Verificació: b9daa5aa-a362-423b-b9e2-dc3f2f432663 Origen: Adminis
 
 <!-- pàgina 14 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000018-2025 
 
 ÒRGAN 
 
@@ -605,9 +581,7 @@ Primer: Aprovar l’expedient de contractació de l’obra prevista pel Projecte
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000018-2025 
 
 Codi Segur de Verificació: b9daa5aa-a362-423b-b9e2-dc3f2f432663 Origen: Administració Identificador documento: ES_L01081000_2025_25431949 Data d'impressió: 22/12/2025 10:59:57 Pàgina 15 de 15 
 

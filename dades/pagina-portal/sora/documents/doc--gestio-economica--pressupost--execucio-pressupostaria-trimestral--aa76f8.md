@@ -59,9 +59,7 @@ _Pàg._
 
 <!-- pàgina 2 -->
 
-_Data obtenció 29/09/2025_ 
 
-_9:42:23AM_ 
 
 **Ajuntament de Sora** 
 
@@ -102,9 +100,7 @@ _Pàg._
 
 <!-- pàgina 3 -->
 
-_Data obtenció 29/09/2025_ 
 
-_9:42:23AM_ 
 
 **Ajuntament de Sora** 
 
@@ -144,9 +140,7 @@ _Pàg._
 
 <!-- pàgina 4 -->
 
-_Data obtenció 29/09/2025_ 
 
-_9:42:23AM_ 
 
 **Ajuntament de Sora** 
 

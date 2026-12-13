@@ -190,11 +190,9 @@ Retribució C SI C NO
 Dieta/lndemnització C SI C NO
 El Res a declarar en aquest epigraf
 
-Pàgina 2
 
 <!-- pàgina 3 -->
 
-DOCUMENT
 I DOC JUSTIF
 
 FERÈNCIA
@@ -277,11 +275,9 @@ Parentiu:
 
 (1) Res a declarar en aquest epigraf
 
-Pàgina 3
 
 <!-- pàgina 4 -->
 
-DOCUMENT
 DOC JUSTIF
 
 ÒRGAN REFERÈNCIA
@@ -378,5 +374,4 @@ Igualment s'informa a les persones titulars de les dades que podran exercir els 
 cancel-lació i oposició en els termes i amb les condicions establertes a la llei, dirigint un escrit adreçat a la
 presidència de la Diputació de Barcelona amb indicació expressa de les actuacions a realitzar.
 
-Pàgina 4
 

@@ -52,7 +52,6 @@ JGL300621
 
 <!-- pàgina 2 -->
 
-JGL300621 
 
 # **<mark>2.- DESPESES, PAGAMENTS I EXACCIONS.</mark>** 
 
@@ -70,7 +69,6 @@ Aprovar les dietes per assistència a sessions de la Junta de Govern Local i Ple
 
 <!-- pàgina 3 -->
 
-JGL300621 
 
 <mark>PARTIT DELS SOCIALISTES: 2 MEMBRES + 1 GRUP: 300 euros + 150 euros = 450 euros.</mark> 
 
@@ -94,7 +92,6 @@ JGL300621
 
 <!-- pàgina 4 -->
 
-JGL300621 
 
 <mark>(tarifa mínima).</mark> 
 
@@ -122,7 +119,6 @@ JGL300621
 
 <!-- pàgina 5 -->
 
-JGL300621 
 
 - <mark>46,10 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost).</mark> 
 
@@ -152,7 +148,6 @@ JGL300621
 
 <!-- pàgina 6 -->
 
-JGL300621 
 
 <mark>base setzena, per a persones en situació econòmica desfavorida i amb càrregues familiars, i de conformitat amb  l’establert a la base onzena, sobre gestió i tramitació, s’acorda:</mark> 
 
@@ -179,7 +174,6 @@ JGL300621
 
 <!-- pàgina 7 -->
 
-JGL300621 
 
 <mark>4.- Autoritzar i disposar la Sra. Alcaldessa Presidenta, Marta Martorell i Camps per signar quants documents siguin necessaris per a l’efectiu compliment dels anteriors acords i en especial per a la signatura del conveni.</mark> 
 
@@ -209,7 +203,6 @@ A proposta de l’Àrea d’Atenció a les Persones, s’acorda:
 
 <!-- pàgina 8 -->
 
-JGL300621 
 
 l’ Associació Tiana Solidària, segons text que consta a l’expedient, exercici 2021. 
 

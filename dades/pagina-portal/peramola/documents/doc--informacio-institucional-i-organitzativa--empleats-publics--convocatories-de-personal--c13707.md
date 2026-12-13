@@ -68,11 +68,9 @@ Administració Local
 
 <!-- pàgina 2 -->
 
-Número 83 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dilluns, 2 de maig de 2016 
 
 
 ­ Realitzar propostes de despesa per a la compra de materials i eines per la brigada d’obres i dur a terme la compra d’acord amb el vistiplau del regidor de l’àrea. 
@@ -111,17 +109,14 @@ Així mateix, podran presentar­se al procés de selecció les persones amb naci
 
 Els/les aspirants que no tinguin la nacionalitat espanyola hauran de demostrar un coneixement adequat de castellà i català, tant en l’expressió oral com en l’escrita. 
 
-Administració Local 
 
 59
 
 <!-- pàgina 3 -->
 
-Número 83 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dilluns, 2 de maig de 2016 
 
 
 b) Edat: Podran participar les persones que a la data final de presentació d’instàncies, tinguin complerts els 16 anys i no hagin arribat a l’edat de jubilació forçosa. 
@@ -156,17 +151,14 @@ g) Fotocòpia compulsada de tota la documentació acreditativa dels mèrits al�
 
 h) Fotocòpia compulsada de la documentació acreditativa dels coneixements de castellà, si s’escau. 
 
-Administració Local 
 
 60
 
 <!-- pàgina 4 -->
 
-Número 83 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dilluns, 2 de maig de 2016 
 
 
 i) L’experiència professional quedarà acreditada amb la presentació de l’informe de vida laboral expedit per la Seguretat Social conjuntament amb documents que acreditin les funcions desenvolupades (contractes, nòmines... etc.) En el cas de treballs realitzats a l’Administració Pública, serà suficient el certificat de serveis prestats expedit per cada administració on s’hagi desenvolupat la feina. En el cas de treball autònom, s’haurà d’acreditar mitjançant còpia compulsada de la llicència fiscal i certificació de cotització al règim autònom o certificació del període d’alta en l’impost d’activitats econòmiques. 
@@ -201,17 +193,14 @@ Fase prèvia: Coneixements llengües oficials. Constarà de les següents proves
 
 La primera prova consistirà en un exercici de Català corresponent al nivell B intermedi de coneixements de Català; la qualificació d’aquest exercici serà d’apte o no apte, restant eliminats/des del procés aquells/es aspirants que siguin considerats/des no aptes. Restaran exempts/es de realitzar aquesta prova tots 
 
-Administració Local 
 
 61
 
 <!-- pàgina 5 -->
 
-Número 83 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dilluns, 2 de maig de 2016 
 
 
 aquells/es aspirants que hagin acreditat estar en possessió del certificat de coneixements de llengua catalana del nivell B intermedi o equivalent de la Junta Permanent de Català o d’altre organisme. En el cas que l’aspirant aporti un certificat equivalent al de la Junta Permanent del Català, aquest haurà de presentar certificat d’equivalència de l’òrgan competent. 
@@ -260,17 +249,14 @@ Per acreditar els serveis prestats, caldrà presentar:
 
 Cursets i seminaris relacionats amb les funcions específiques de la plaça a cobrir: fins a un màxim de 2 punts. 
 
-Administració Local 
 
 62
 
 <!-- pàgina 6 -->
 
-Número 83 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dilluns, 2 de maig de 2016 
 
 
 - ­ Si no consta la seva durada o és inferior a les 10 hores, 0’10 punts/curs. 
@@ -309,17 +295,14 @@ El Tribunal efectuarà la proposta de nomenament en favor de l’aspirant que ha
 
 L’Òrgan de selecció no podrà declarar superat el procés selectiu a un nombre d’aspirants superior al de places convocades. 
 
-Administració Local 
 
 63
 
 <!-- pàgina 7 -->
 
-Número 83 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dilluns, 2 de maig de 2016 
 
 
 ### 13. Llista d’espera 
@@ -358,17 +341,14 @@ Un representant de l’Escola Administració Pública, a proposta de la mateixa 
 
 Personal funcionari o laboral fix del Consell Comarcal de l’Alt Urgell. 
 
-Administració Local 
 
 64
 
 <!-- pàgina 8 -->
 
-Número 83 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dilluns, 2 de maig de 2016 
 
 
 ### Vocals suplents 
@@ -399,17 +379,14 @@ El Tribunal que actuï en aquest procés selectiu, a l’efecte de les indemnitz
 
 3. Els actes de tràmit del Tribunal no podran ser objecte de recurs, sense perjudici que es puguin interposar reclamacions quan es tracti d’esmenar possibles errors materials en la confecció de la llista d’aprovats, errors mecanografiats en la transcripció de publicacions, errors aritmètics en les qualificacions o errors observables a simple vista. Aquests errors també podran ser corregits d’ofici pels òrgans de selecció. 
 
-Administració Local 
 
 65
 
 <!-- pàgina 9 -->
 
-Número 83 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dilluns, 2 de maig de 2016 
 
 
 4. El Tribunal està facultat per resoldre els dubtes o les discrepàncies que s’originin durant el desenvolupament del procés de selecció. 
@@ -446,17 +423,14 @@ No haver estat separat mitjançant expedient disciplinari del servei de qualsevo
 
 Estar en possessió del carnet de conduir B. 
 
-Administració Local 
 
 66
 
 <!-- pàgina 10 -->
 
-Número 83 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dilluns, 2 de maig de 2016 
 
 
 ­ En relació al coneixement de llengua catalana (nivell B intermedi o equivalent) declaro: (marcar una X al que procedeixi). 
@@ -509,7 +483,6 @@ L’Alcaldessa, Gemma Orrit Capdevila
 
 Digitally signed by e-bop Date: 2016.04.29 13:21:58 CEST Reason: Location: es_ca 
 
-Administració Local 
 
 67
 

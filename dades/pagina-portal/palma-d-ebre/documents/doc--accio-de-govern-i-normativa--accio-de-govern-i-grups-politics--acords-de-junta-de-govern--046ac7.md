@@ -81,8 +81,6 @@ TERCER.- Comunicar-ho a Intervenció i a Tresoreria, a l'efecte de registrar les
 ## **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 3 -->
@@ -122,8 +120,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió de Junta d
 **Primer.-** Executar el contracte de desinfecció de la xarxa d'aigua de l'edifici de l'escola, amb PHS Serkoten, atesa la necessitat de que s'ha detectat un positiu en la presència de legionel·la 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 4 -->
@@ -161,8 +157,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 5 -->
@@ -208,8 +202,6 @@ Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina R
 - El contracte s'entén complert pel contractista quan aquest hagi realitzat a satisfacció de l'Ajuntament la totalitat de la prestació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 6 -->
@@ -243,8 +235,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió de Junta d
 2. L'alcaldia ha presentat el pressupost de Jose Manuel Moreno Palomo per l'execució del contracte per un import de 900,83 €, IVA exclòs i 189,17 € d'IVA. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 7 -->
@@ -284,8 +274,6 @@ Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina R
 **Segon.** Autoritzar la despesa per import de 1.090,00 €, IVA inclòs, amb el desglossament següent: 900,83 €, pressupost net, i 189,17 € en concepte d’Impost sobre el valor (IVA) afegit al tipus del 21%, amb càrrec a l'aplicació pressupostària 920/62500 del pressupost vigent. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 8 -->
@@ -321,8 +309,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió de Junta d
 - L'art. 131 de la Llei 9/2017, de 8 de novembre, que aprova la Llei de contractes del sector públic (en endavant LCSP) preveu que els contractes menors es poden adjudicar directament a qualsevol empresari amb capacitat d’obrar i que disposi de l’habilitació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 9 -->
@@ -366,8 +352,6 @@ professional necessària per fer la prestació, complint les normes que establei
 **Sisè** . Traslladar l'extracte de les dades bàsiques del present contracte al Registre Públic de Contractes de la Generalitat de Catalunya. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 10 -->
@@ -403,8 +387,6 @@ Dins del termini previst es van presentar les ofertes següents:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 11 -->
@@ -440,8 +422,6 @@ La normativa aplicable és:
 - Acord del ple de data 06/05/2019 pel qual s'aprova el règim de fiscalització i intervenció limitada prèvia a comprovar en funció de la naturalesa de l'expedient. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 12 -->
@@ -475,8 +455,6 @@ Finalment, l’article 346 de la LCSP estableix que els poders adjudicadors comu
 **Quart.-** Notificar aquesta resolució a les empreses licitadores, a la unitat promotora de l’ expedient i la Sra Marina Rojals del Alamo. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 13 -->
@@ -517,8 +495,6 @@ En data 18 de novembre de 2025, l'arquitecta municipal ha emès informe i ha val
 Text refós de la Llei d'urbanisme, aprovat pel Decret legislatiu 1/2010, del 3 d'agost (TRLU). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 14 -->
@@ -558,8 +534,6 @@ c) No es permetrà el dipòsit de materials a la via pública i la instal·laci�
 d) La gestió de les runes haurà d’efectuar-se, de conformitat amb l’establert en Decret 89/2010, de 29 de juny pel qual s’aprova el Programa de gestió de residus de la construcció de Catalunya (PROGROC), es regula la producció i gestió dels residus de la construcció i demolició, i el cànon sobre la deposició controlada dels residus de la construcció. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 15 -->
@@ -598,8 +572,6 @@ Transcorregut el termini de pagament voluntari sense que s’hagi efectuat el pa
 Per transferència bancària, fent constar el número d’expedient que figura en aquesta notificació. Caixa Agrària de la Palma d’Ebre (oficines) CAIXABANK ES40 2100 0702 0602 0001 4256 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 16 -->
@@ -640,8 +612,6 @@ Reglament sobre protecció de la legalitat urbanística, aprovat pel Decret 64/2
 Reglament d’obres, activitats i serveis de les entitats locals, aprovat pel Decret 179/1995 (ROAS). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 17 -->
@@ -683,8 +653,6 @@ e) Finalitzades les obres, el titular estarà obligat a,
 - Construir el paviment definitiu de la vorera. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 18 -->
@@ -721,8 +689,6 @@ La qual cosa US NOTIFICO per al vostre coneixement i efectes oportuns.
 ## **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 19 -->
@@ -752,8 +718,6 @@ La tècnica municipal, en data 18/11/2025, ha emès informe FAVORABLE amb les co
 - Els desguassos s'orientaran cap a les vies d'evacuació d'aigües naturals existents. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 20 -->
@@ -809,8 +773,6 @@ La remissió ha d’entendre’s feta al Decret legislatiu 1/2010, del 3 d’ago
 - j.  L’obertura, la pavimentació i la modificació de camins rurals. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 21 -->
@@ -848,11 +810,9 @@ Primer. Els moviments de terra, l’explanació de terrenys, l’obertura, la pa
 5. L'article 14 RPLU disposa que les llicències s'atorguen d'acord amb les previsions de la legislació i el planejament urbanístic i les ordenances municipals sobre ús del sòl i edificació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 22 -->
@@ -878,8 +838,6 @@ SEGON. Les condicions particulars i generals, de conformitat amb el planejament 
 - Es proposa a que si en el decurs dels treballs es posa de manifest l’existència de restes arqueològiques i/o paleontològiques, s’aturaran les obres en els punts afectats i no es podran continuar fins a la seva completa excavació i documentació, d’acord amb el que 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 23 -->
@@ -916,8 +874,6 @@ CINQUÈ. Notificar el present acord als interessats.
 ## **TOTAL A LIQUIDAR: 420,00 €** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 24 -->
@@ -949,8 +905,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 S'aprova per unanimitat dels membres assistents en la present sessió de Junta de Govern Local. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 25 -->
@@ -998,8 +952,6 @@ Abans d’iniciar les obres caldrà presentar la següent documentació:
 2. D’acord amb l’art. 89 del Decret 179/1995, de 13 de juny, que aprova el Reglament d’obres, activitats i serveis de les entitats locals, estan subjectes a llicència prèvia els actes d’edificació i 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 26 -->
@@ -1051,8 +1003,6 @@ No obstant el que disposa l'article 187.1 i 2 TRLU s'han de tenir en compte les 
 - a.  Les obres d’urbanització incloses en els plans o els projectes d’urbanització. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 27 -->
@@ -1078,8 +1028,6 @@ Tal i com estableix l’art. 188.2 del Decret legislatiu 1/2010, del 3 d’agost
 La persona titular de la llicència urbanística per a l’execució d’obres ha de lliurar a l’Ajuntament una còpia de l’acta d’inici d’obres estesa per la direcció facultativa de les obres i, posteriorment, una còpia del certificat final d’obres expedit per aquesta mateixa direcció. Si les obres 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 28 -->
@@ -1109,8 +1057,6 @@ El titular de la llicència ha de lliurar a l’Ajuntament una còpia de l’act
 S'adverteix la persona sol·licitant que en el termini d’un mes comptat des de la finalització de l’ obra ha de presentar a l’Ajuntament un certificat de l’ens gestor referent a la quantitat i tipus de residus lliurat, d’acord amb l’article 15.2 del Decret 89/2010. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 29 -->
@@ -1147,8 +1093,6 @@ Transcorregut el termini de pagament voluntari sense que s’hagi efectuat el pa
 - Pagament: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 30 -->
@@ -1176,8 +1120,6 @@ La tècnica municipal, en data 01/12/2025, ha emès informe FAVORABLE CONDICIONA
 - la presentació d’un nou plànol que reculli les següents consideracions: Les instal·lacions que es realitzin pel nucli de població hauran d’anar pels vials del poble i no per les zones d’equipament en ser una autorització d’ocupació definitiva del domini públic del sòl. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 31 -->
@@ -1213,8 +1155,6 @@ En los casos en los que no existan dichas canalizaciones o no sea posible o razo
 Igualmente, en los mismos casos, los operadores podrán efectuar por fachadas despliegue de cables y equipos que constituyan redes públicas de comunicaciones posible, los despliegues, canalizaciones, instalaciones y equipos previamente instalados, debiendo adoptar las medidas oportunas para minimizar el impacto visual. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 32 -->
@@ -1236,8 +1176,6 @@ Este plan de despliegue o instalación a presentar por el operador se sujetará 
 El plan de despliegue o instalación de red pública de comunicaciones electrónicas se entenderá aprobado si, transcurrido el plazo máximo de tres meses desde su presentación, la Administración Pública competente no ha dictado resolución expresa. La Administración Pública competente podrá fijar un plazo de resolución inferior. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 33 -->
@@ -1263,8 +1201,6 @@ PRIMER.- Aprovar el Pla de desplegament de fibra òptica municipal a la Palma d'
 La presentació d’un nou plànol que reculli les següents consideracions: Les instal·lacions que es realitzin pel nucli de població hauran d’anar pels vials del poble i no per les zones d’equipament en ser una autorització d’ocupació definitiva del domini públic del sòl. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 34 -->
@@ -1298,8 +1234,6 @@ Llei 38/2003, de 17 de novembre, General de Subvencions.
 **En conseqüència, S'ACORDA:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 35 -->
@@ -1333,15 +1267,11 @@ Secretari Interventor Alcaldessa
 Maria Cristina Bel Salvadó Marina Rojals Del Àlamo 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 36 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 37 -->
@@ -1378,8 +1308,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 38 -->
@@ -1417,8 +1345,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 39 -->
@@ -1456,8 +1382,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 
 <!-- pàgina 40 -->
@@ -1484,7 +1408,5 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Cristina Bel Salvadó ** (SIG) el dia 04/12/2025 a les 10:04:22 i Marina Rojals - DNI ** (TCAT) el dia 05/12/2025 a les 00:55:15
 ```
 

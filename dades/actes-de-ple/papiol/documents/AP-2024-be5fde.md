@@ -76,7 +76,6 @@ IDENTIFICADORS
 
 Núm.: **2024/1** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ALTRES DADES 
 
@@ -125,11 +124,9 @@ ESTAT
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ALTRES DADES 
 
@@ -184,11 +181,9 @@ En relació a aquest punt, no es formula debat en l’adopció de l’acord ante
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 **SIGNAT** 16/04/2024 23:59 
 
@@ -247,11 +242,9 @@ En relació a aquest punt, <u>no es formula debat</u> en la pressa de raó o ass
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 SIGNATURES 
 
@@ -310,11 +303,9 @@ Atesa la proposta que ha estat formulada per l’òrgan instructor mitjançant l
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 **SIGNAT** 16/04/2024 23:59 
 
@@ -377,11 +368,9 @@ Atès que en relació al present expedient és aplicable essencialment la normat
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 **SIGNAT** 16/04/2024 23:59 
 
@@ -446,13 +435,11 @@ les següents mesures de complementàries en relació a la reincorporació espec
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
 **SIGNAT** 16/04/2024 23:59 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ALTRES DADES 
 
@@ -511,11 +498,9 @@ El contingut d’aquestes intervencions es recull en el document electrònic d�
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 **SIGNAT** 16/04/2024 23:59 
 
@@ -574,11 +559,9 @@ I que són també d’aplicació, la resta de les disposicions concordants amb l
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 **SIGNAT** 16/04/2024 23:59 
 
@@ -638,7 +621,6 @@ Núm.: **2024/1**
 
 **SIGNAT** 16/04/2024 23:59 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ALTRES DADES 
 
@@ -675,11 +657,9 @@ Les parts es reconeixen la capacitat legal necessària per obligar-se i
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 SIGNATURES 
 
@@ -730,13 +710,11 @@ L’aportació econòmica anual (Ai) a finançar per part de l’Ajuntament del 
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
 **SIGNAT** 16/04/2024 23:59 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ALTRES DADES 
 
@@ -783,11 +761,9 @@ L’import estimat de les aportacions de l’Ajuntament del Papiol per al finan�
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ESTAT 
 
@@ -846,11 +822,9 @@ Paral·lelament, l’Ajuntament satisfarà a l’AMB la part que li correspon fi
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 SIGNATURES 
 
@@ -895,11 +869,9 @@ L’AMB regularà els títols de transport propis del servei públic de transpor
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ESTAT 
 
@@ -948,13 +920,11 @@ Per al seguiment, vigilància i control de l’execució del conveni es crea una
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
 **SIGNAT** 16/04/2024 23:59 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ALTRES DADES 
 
@@ -1011,11 +981,9 @@ El compliment o la resolució del present conveni donarà lloc a la liquidació 
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ALTRES DADES 
 
@@ -1074,13 +1042,11 @@ I en prova de conformitat les parts signen aquest acord mitjançant signatura di
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
 **SIGNAT** 16/04/2024 23:59 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ALTRES DADES 
 
@@ -1141,11 +1107,9 @@ Vist el Conveni de col·laboració amb el Departament de Drets Socials de la Gen
 
 <!-- pàgina 20 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 **SIGNAT** 16/04/2024 23:59 
 
@@ -1196,11 +1160,9 @@ Atesa la proposta que ha estat formulada per l’òrgan instructor mitjançant l
 
 <!-- pàgina 21 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 SIGNATURES 
 
@@ -1257,7 +1219,6 @@ Vist que als articles 4, 6, 11, 12 i 13 relatius a les instruccions d’organitz
 
 <!-- pàgina 22 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **SIGNAT** 16/04/2024 23:59 
 
@@ -1314,7 +1275,6 @@ Formaran part de les juntes especials els representants que es trobin directamen
 
 <!-- pàgina 23 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 ESTAT 
 
@@ -1388,11 +1348,9 @@ Atès que en relació a les presents actuacions és essencialment aplicable la r
 
 <!-- pàgina 24 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ALTRES DADES 
 
@@ -1457,11 +1415,9 @@ Actuarà com a secretari/a amb veu i sense vot, el secretari general de la Corpo
 
 <!-- pàgina 25 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 **SIGNAT** 16/04/2024 23:59 
 
@@ -1518,11 +1474,9 @@ El secretari/a del Consell Educatiu del Papiol (CEP) estarà sempre present en l
 
 <!-- pàgina 26 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 **SIGNAT** 16/04/2024 23:59 
 
@@ -1583,11 +1537,9 @@ Finalitzada la deliberació en els termes indicats, s’ha procedit a la votaci�
 
 <!-- pàgina 27 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ESTAT 
 
@@ -1632,11 +1584,9 @@ Atesa la proposta que ha estat formulada per l’òrgan instructor mitjançant l
 
 <!-- pàgina 28 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ALTRES DADES 
 
@@ -1695,11 +1645,9 @@ Finalitzada la deliberació en els termes indicats, s’ha procedit a la votaci�
 
 <!-- pàgina 29 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 SIGNATURES 
 
@@ -1768,11 +1716,9 @@ Atès que en relació a les presents actuacions és essencialment aplicable la r
 
 <!-- pàgina 30 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 **SIGNAT** 16/04/2024 23:59 
 
@@ -1837,11 +1783,9 @@ Atesa la proposta que ha estat formulada per l’òrgan instructor mitjançant l
 
 <!-- pàgina 31 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ESTAT 
 
@@ -1892,11 +1836,9 @@ SIGNATURES
 
 <!-- pàgina 32 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ALTRES DADES 
 
@@ -1958,11 +1900,9 @@ Vist que per acord d’aquest Ple número 0306P23 de data 28/06/2023 en relació
 
 <!-- pàgina 33 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ESTAT 
 
@@ -2036,7 +1976,6 @@ IDENTIFICADORS
 
 Núm.: **2024/1** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 **SIGNAT** 16/04/2024 23:59 
 
@@ -2101,11 +2040,9 @@ Finalitzada la deliberació en els termes indicats, s’ha procedit a la votaci�
 
 <!-- pàgina 35 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ESTAT 
 
@@ -2182,7 +2119,6 @@ Núm.: **2024/1**
 
 **SIGNAT** 16/04/2024 23:59 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ALTRES DADES 
 
@@ -2229,7 +2165,6 @@ IDENTIFICADORS
 
 Núm.: **2024/1** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 SIGNATURES 
 
@@ -2296,11 +2231,9 @@ La Modificació puntual de PGM PAU les Escletxes es desenvolupa en el marc de le
 
 <!-- pàgina 38 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 SIGNATURES 
 
@@ -2387,7 +2320,6 @@ IDENTIFICADORS
 
 Núm.: **2024/1** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ESTAT 
 
@@ -2432,7 +2364,6 @@ IDENTIFICADORS
 
 Núm.: **2024/1** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 **SIGNAT** 16/04/2024 23:59 
 
@@ -2487,7 +2418,6 @@ IDENTIFICADORS
 
 Núm.: **2024/1** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 **SIGNAT** 16/04/2024 23:59 
 
@@ -2530,11 +2460,9 @@ D’acord amb tot l’exposat en els apartats precedents, es considera oportú i
 
 <!-- pàgina 42 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 SIGNATURES 
 
@@ -2594,11 +2522,9 @@ Atesa la proposta que ha estat formulada per l’òrgan instructor mitjançant l
 
 <!-- pàgina 43 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 ALTRES DADES 
 
@@ -2657,7 +2583,6 @@ IDENTIFICADORS
 
 Núm.: **2024/1** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 **SIGNAT** 16/04/2024 23:59 
 
@@ -2706,11 +2631,9 @@ Atès que l’anterior proposta d’acord ha estat subscrita per part del Grup p
 
 <!-- pàgina 45 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **_2024/1 _ACTA01PLE20240229_16042024** 
 
 **SIGNAT** 16/04/2024 23:59 
 

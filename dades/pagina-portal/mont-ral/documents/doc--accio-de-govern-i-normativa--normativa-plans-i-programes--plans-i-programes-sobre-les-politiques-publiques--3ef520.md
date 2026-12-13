@@ -93,21 +93,15 @@ TELEFÓNICA DE ESPAÑA
 
 **Il·lustració 1. Telefónica Global.** 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 5 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 6 -->
 
 **Il·lustració 1. Impactes econòmics.** 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 6 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 7 -->
 
@@ -126,7 +120,6 @@ Una part rellevant d'activitats i projectes d'innovació són implementats per l
 
 Pla de Desplegament de Xarxa FIBRA ÒPTICA TELEFÓNICA DE ESPAÑA 
 
-Pàgina 7 de 49
 
 <!-- pàgina 8 -->
 
@@ -145,11 +138,8 @@ A més d'aquests desenvolupaments que ens permeten oferir solucions innovadores 
 
 Al voltant del món, la digitalització està transformant per complert les economies i les societats. La velocitat del canvi és extraordinària i cap aspecte de les nostres vides restarà intacte. No vivim en una època de canvis, si no en un canvi d’època. En aquests context, el nostre repte és doble: hem d’aprofitar les noves oportunitats que ens ofereix la digitalització en favor de les societats i economies i al mateix temps mitigar els nous riscos associats a ella. Des de Telefónica hem de fer una crida a realitzar un esforç inclusiu i cooperatiu per definir un Nou Pacte Digital que renovi les nostres polítiques socials i econòmiques i modernitzi les nostres democràcies per a l’era digital. 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 8 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 9 -->
 
@@ -160,7 +150,6 @@ Una digitalització centrada a les persones ha d’assegurar que els ciutadans s
 
 Pla de Desplegament de Xarxa FIBRA ÒPTICA TELEFÓNICA DE ESPAÑA 
 
-Pàgina 9 de 49
 
 <!-- pàgina 10 -->
 
@@ -169,11 +158,8 @@ Pàgina 9 de 49
 
 **Il·lustració 6. Telefónica a Espanya (dades de 2018)** 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 10 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 11 -->
 
@@ -182,31 +168,22 @@ TELEFÓNICA DE ESPAÑA
 
 **Il·lustració 7. Telefónica a Catalunya (1 de 3).** 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 11 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 12 -->
 
 **Il·lustració 8. Telefónica a Catalunya (2 de 3).** 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 12 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 13 -->
 
 **Il·lustració 9. Telefónica a Catalunya  (3 de 3).** 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 13 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 14 -->
 
@@ -232,11 +209,8 @@ Alguns dels usos principals que possibilita aquesta xarxa seran la navegació d'
 
 Telefónica de España està desplegant una xarxa d'accés de nova generació basada en l'arquitectura de fibra fins a la llar (Fiber To The Home), és a dir, proporciona un accés de fibra 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 14 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 15 -->
 
@@ -257,7 +231,6 @@ Il·lustració 10. Arquitectura FTTH.
 
 Pla de Desplegament de Xarxa FIBRA ÒPTICA TELEFÓNICA DE ESPAÑA 
 
-Pàgina 15 de 49
 
 <!-- pàgina 16 -->
 
@@ -283,57 +256,38 @@ A continuació es presenten las àrees objectiu del desplegament dins del munici
 
 Pla de Desplegament de Xarxa FIBRA ÒPTICA TELEFÓNICA DE ESPAÑA 
 
-Pàgina 16 de 49
 
 <!-- pàgina 17 -->
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-TELEFÓNICA DE ESPAÑA 
 
-Pàgina 17 de 49
 
 <!-- pàgina 18 -->
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-TELEFÓNICA DE ESPAÑA 
 
-Pàgina 18 de 49
 
 <!-- pàgina 19 -->
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-TELEFÓNICA DE ESPAÑA 
 
-Pàgina 19 de 49
 
 <!-- pàgina 20 -->
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-TELEFÓNICA DE ESPAÑA 
 
-Pàgina 20 de 49
 
 <!-- pàgina 21 -->
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-TELEFÓNICA DE ESPAÑA 
 
-Pàgina 21 de 49
 
 <!-- pàgina 22 -->
 
 **Il·lustració 11. Àrea de desplegament FTTH.** 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 22 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 23 -->
 
@@ -363,11 +317,8 @@ En els casos d'ús de canalització subterrània existent, i només en casos exc
 
    - Es retiraran els materials sobrants i s’escombrarà i netejarà perfectament la zona afectada. 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 23 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 24 -->
 
@@ -388,11 +339,8 @@ En aquest apartat es descriuran les solucions constructives que s’utilitzaran 
 
 En el cas dels edificis que compten amb Infraestructures Comuns de Telecomunicacions (ICT), el cable òptic de Telefónica de España generalment accedeix a través d’una arqueta de entrada ja prevista en la normativa corresponent i mitjançant canalització existent, finalitza 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 24 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 25 -->
 
@@ -411,7 +359,6 @@ Des d’aquest punt d'interconnexió es realitza el desplegament de la xarxa de 
 
 Pla de Desplegament de Xarxa FIBRA ÒPTICA TELEFÓNICA DE ESPAÑA 
 
-Pàgina 25 de 49
 
 <!-- pàgina 26 -->
 
@@ -420,11 +367,8 @@ RITS<br>CDP Caja Caja<br>Derivación en Derivación en<br>PlantaPlanta<br>RO<br>
 
 **Il·lustració 14. . Vertical d’edifici amb desplegament per interior.** 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 26 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 27 -->
 
@@ -444,11 +388,8 @@ Es tracta d'una caixa de material plàstic dividida en diversos mòduls col·loc
 
 NOTA: en determinats escenaris, com edificis amb menor número d’habitatges, podria instal·lar-se una caixa amb funcionalitat similar a la detallada anteriorment, però de mides més petites (320 x 150 x 105 mm. aprox.) i possibilitat de donar servei a un menor número de usuaris. 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 27 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 28 -->
 
@@ -476,7 +417,6 @@ Si l'edificació no disposa d'aquests registres, o l'espai en els mateixos és i
 
 Pla de Desplegament de Xarxa FIBRA ÒPTICA TELEFÓNICA DE ESPAÑA 
 
-Pàgina 28 de 49
 
 <!-- pàgina 29 -->
 
@@ -501,11 +441,8 @@ En els casos en els quals per no existir canalitzacions a l'interior de l'edific
 
 Els cables i altres elements sobre façana s'instal·laran a una distància mínima del sòl de 2,5 metres (no accessible a vianants). 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 29 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 30 -->
 
@@ -534,11 +471,8 @@ Es tracta d'una caixa tancada de material plàstic que suporta condicions d'inte
 
 S'instal·la sobre façana i en certs casos també pot instal·lar-se en pal. 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 30 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 31 -->
 
@@ -549,11 +483,8 @@ En determinats escenaris, on no sigui necessari la segregació de cables des d�
 
 **Il·lustració 19. Caixa terminal òptica (CTO) exterior (mides reduïdes).** 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 31 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 32 -->
 
@@ -573,11 +504,8 @@ Aquest cable, de color negre, suporta condicions d'intempèrie (assegura la qual
 
 S’estenen des de la caixa terminal òptica, al llarg de la façana, en sentit horitzontal seguint el recorregut d'altres cables ja instal·lats prèviament, en cas d’haver-ne, fins a aconseguir el punt d'accés a la vertical de l'habitatge. 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 32 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 33 -->
 
@@ -594,7 +522,6 @@ En d’altres ocasions, en aquests entorns dispersos, el promotor immobiliari ha
 
 Pla de Desplegament de Xarxa FIBRA ÒPTICA TELEFÓNICA DE ESPAÑA 
 
-Pàgina 33 de 49
 
 <!-- pàgina 34 -->
 
@@ -602,11 +529,8 @@ Pàgina 33 de 49
 
 En les instal·lacions en exterior, en pal o pedestal, s'utilitzen els mateixos elements que en instal·lacions en exterior en façana: Caixa terminal òptica (CTO) exterior i Cables d’escomesa. 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 34 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 35 -->
 
@@ -636,11 +560,8 @@ ment de xarxes de comunicacions electròniques:
 
 Però és que, a més a més, aquests tres beneficiaris del projecte de Telefónica troben sinergies entre si. Per exemple, una millora en les AP afavorirà noves oportunitats de contractació pública per a empreses, que a la seva vegada requeriran recursos humans de la zona, els quals 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 35 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 36 -->
 
@@ -664,11 +585,8 @@ D’altra banda, existeix una clara correlació entre desplegaments de banda amp
 
 - Increment de la renda per càpita. 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 36 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 37 -->
 
@@ -696,7 +614,6 @@ TELEFÓNICA DE ESPAÑA
 
 Pla de Desplegament de Xarxa FIBRA ÒPTICA TELEFÓNICA DE ESPAÑA 
 
-Pàgina 37 de 49
 
 <!-- pàgina 38 -->
 
@@ -722,11 +639,8 @@ Gestió mediambiental sota ISO 14001:2015
 
 - El medi ambient és un tema transversal per a tota l'empresa, que involucra tant àrees operatives com de gestió, així com àrees de negoci i innovació. 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 38 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 39 -->
 
@@ -741,11 +655,8 @@ Una mostra de gestió responsable de la xarxa és que el 97% dels residus es van
 
 **Il·lustració 24. Una xarxa responsable** 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 39 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 40 -->
 
@@ -758,11 +669,8 @@ Integrem aquesta filosofia durant tot el cicle de vida de la nostra empresa. Ens
 
 **Il·lustració 25. Principis de l’Economia Circular en Telefónica.** 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 40 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 41 -->
 
@@ -779,7 +687,6 @@ La nostra estratègia empresarial està compromesa amb la revolució digital i, 
 
 Pla de Desplegament de Xarxa FIBRA ÒPTICA TELEFÓNICA DE ESPAÑA 
 
-Pàgina 41 de 49
 
 <!-- pàgina 42 -->
 
@@ -791,11 +698,8 @@ La connectivitat és la base sobre la qual es basa el nostre negoci i productes 
 **Il·lustració 27. Serveis ecosmart** 
 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 42 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 43 -->
 
@@ -812,11 +716,8 @@ En 2016 vam establir objectius d'energia i canvi climàtic per 2020 i 2030, alin
 
 Aquests objectius ens ajuden a aprofitar les oportunitats de la descarbonització, a ser més competitives i a proporcionar als nostres clients una xarxa neta. Aconseguirem reduir les nostres emissions de carboni reduint la despesa operativa a través de l'eficiència  i les energies renovables. 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 43 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 44 -->
 
@@ -826,11 +727,8 @@ Al 2018 continuarem avançant cap a aquests objectius, al 2019 nous valors es de
 
 En 2018 hem estat reconeguts, per cinquè any consecutiu, amb la màxima classificació **“A” en el CDP Climate Change** . Aquesta llista integra les empreses que compleixen els màxims criteris de _Carbon Disclosure Project_ en referència a l'estratègia, objectius i accions relacionades amb els riscos i oportunitats del canvi climàtic. A més, vam ser premiats per la nostra transparència i compromís amb els clients sobre el canvi climàtic, aconseguint 'una qualificació "a" en el CDP _Supply Chain Climate_ . 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 44 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 45 -->
 
@@ -853,7 +751,6 @@ Som un actor rellevant per impulsar l'agenda 2030 de les Nacions Unides i aconse
 
 Pla de Desplegament de Xarxa FIBRA ÒPTICA TELEFÓNICA DE ESPAÑA 
 
-Pàgina 45 de 49
 
 <!-- pàgina 46 -->
 
@@ -868,7 +765,6 @@ Per a cadascuna de les principals ODS identificades com a prioritats, s'han defi
 
 Pla de Desplegament de Xarxa FIBRA ÒPTICA TELEFÓNICA DE ESPAÑA 
 
-Pàgina 46 de 49
 
 <!-- pàgina 47 -->
 
@@ -888,11 +784,8 @@ D’altra banda, el govern d’Espanya va adoptar al 2013 la decisió de desenvo
 
 Els objectius, línies d’actuació i plans establerts en aquesta Agenda Digital s’articulen per a afavorir la creació d’oportunitats d’ocupació i el creixement econòmic mitjançant una adopció intel·ligent de les tecnologies digitals, contribuint d’aquesta manera a l’esforç col·lectiu d’impulsar la recuperació econòmica del país. Així mateix, l’objectiu últim de 
 
-Pla de Desplegament de Xarxa FIBRA ÒPTICA 
 
-Pàgina 47 de 49 
 
-TELEFÓNICA DE ESPAÑA
 
 <!-- pàgina 48 -->
 
@@ -916,7 +809,6 @@ Si es volen aconseguir objectius de tan gran abast, es fonamental per l’Admini
 
 Pla de Desplegament de Xarxa FIBRA ÒPTICA TELEFÓNICA DE ESPAÑA 
 
-Pàgina 48 de 49
 
 <!-- pàgina 49 -->
 
@@ -938,5 +830,4 @@ En conclusió, les xarxes de nova generació aporten grans avantatges per tota l
 
 Pla de Desplegament de Xarxa FIBRA ÒPTICA TELEFÓNICA DE ESPAÑA 
 
-Pàgina 49 de 49
 

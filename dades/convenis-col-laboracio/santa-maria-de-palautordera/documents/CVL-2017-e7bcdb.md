@@ -55,7 +55,6 @@ Per tot aixó, ambdues parts, de comu acord, i reconeixent-se plena capacitat pe
 
 ^ttSjtMŁsSs^sf 
 
-Ajuntament de Santa Maria de Palautordera 
 
 ## PRIMER.-OBJECTE 
 
@@ -113,7 +112,6 @@ No es subvencionen les despeses seguents:
 
 t»»*t<*»?<^*? 
 
-Ajuntament de Santa Maria de Palautordera 
 
 En la confecció de la memória económica s'hauran de tenir en compte els seguents aspectes: 
 
@@ -157,7 +155,6 @@ Excepcionalment, un cop aprovada la concessió de la subvenció, el beneficiari 
 
 <!-- pàgina 4 -->
 
-Ajuntament de Santa Maria de Palautordera 
 
 t»^«?»^»?<^*? 
 

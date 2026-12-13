@@ -177,9 +177,7 @@ Metadades Origen: Origen administració Estat d'elaboració: Original
 
 18/03/2020 l'ALCALDIA
 
-Anna Sentinella Amengual
 
-Signatura 1 de 1
 
 Ajuntament de Baix Pallars
 
@@ -244,17 +242,13 @@ Uri de validació
 
 htips://simplitica.diputaciolleida.es/validador/verificadorfima.asp 2NodeAbsisini-186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 4 -->
 
 (18/03/2020 I ALCALDIA
 
-Anna Sentinella Amengual
 
-Signatura 1 de 1
 
 ES
 
@@ -285,7 +279,6 @@ Així ho mano i signo,
 Gerri de la Sal, 17 de març de 2020.
 
 L'Alcaldessa
-Anna Sentinella Amengual
 
 Document signat electrònicament
 
@@ -305,7 +298,5 @@ Uri de validació
 
 htips://simplifica.diputaciolleida.es/validador/verificadorfirma. asp 2NodeAbsisini-186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 

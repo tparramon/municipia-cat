@@ -79,7 +79,6 @@ PuedB ejercer sus derechos de acceso, rectificació, cancelación y oposición, 
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 De manera sorprenent finalitza dient que "la construcció objecte del present expedient
 sancionador compleix tots els requisits legals per a la concessió de la corresponent llicència
@@ -149,7 +148,6 @@ Puede gjercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 Article 108. Òrgans competents per resoldre procediments de protecció de la
 legalitat urbanística vulnerada que no comportin la sanció d'infraccions
@@ -221,7 +219,6 @@ interessada, interromp el termini de prescripció de les ordres de restauració.
 L'article 128 del mateix decret determina que:
 Article 128 Multa coercitiva
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddl.net
 
 Los datos personailes que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa .
@@ -229,7 +226,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Les multes coercitives es poden imposar per una quantia de 300 a 3.000 euros, per lapses
 de temps que siguin suficients per complir el que ha estat ordenat. Aquestes multes no tenen
@@ -293,7 +289,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 Així ho mano i signo.
 Gerri de la Sal, 5 d'agost de 2015,
@@ -305,7 +300,6 @@ CN Al.
 
 Núria Agulló i Salvà
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentEbaixpallars.ddi.net
 
 Los datos personeies que nos ha proporcionado forman parte de nuestros ficheros utilizandolos a efectos de gestión operativa. .

@@ -48,7 +48,6 @@ Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és a
 
 <!-- pàgina 2 -->
 
-JGL170321 
 
 extraordinaris, quilometratges  i altres) per incloure a la nòmina del mes de març , que han estat autoritzades per un total de 2.882,22 euros. (Exp. 720/21) 
 
@@ -78,7 +77,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 3 -->
 
-JGL170321 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -92,7 +90,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 - 556,60 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
-Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -108,11 +105,9 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 4 -->
 
-JGL170321 
 
 - 19,90 euros per l'import de la taxa per l'expedició de llicències d'obres (tarifa mínima). 
 
-Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -124,7 +119,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 - 66,13 euros per l'import de la taxa per l'expedició de llicències d'obres (tarifa mínima). 
 
-Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
@@ -139,11 +133,9 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 5 -->
 
-JGL170321 
 
 - 20,16 euros per l'import de la taxa per l'expedició de llicències d'obres (tarifa mínima). 
 
-Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 

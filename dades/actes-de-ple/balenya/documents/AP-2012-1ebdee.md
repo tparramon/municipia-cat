@@ -43,7 +43,6 @@ En el cas d’imposició de nous tributs, les Ordenances fiscals hauran d’apro
 
 <!-- pàgina 2 -->
 
-Ple 09 / 30.10.12 (2) 
 
 legal esmentat estableix que les Ordenances fiscals contindran com a mínim la determinació dels elements tributaris, el règim de declaració i d’ingrés, així com les dates d’aprovació i d’inici de la seva aplicació. 
 
@@ -71,7 +70,6 @@ Vista la Memòria de l’Alcaldia i l’informe de Secretaria Intervenció, el P
 
 <!-- pàgina 3 -->
 
-Ple 09 / 30.10.12 (2) 
 
 _Es modifica l’art. 7, quedant de la següent manera:_ 
 
@@ -112,7 +110,6 @@ _Es modifica l’article 6è, que queda de la següent manera:_
 
 <!-- pàgina 4 -->
 
-Ple 09 / 30.10.12 (2) 
 
 |**Po**|**tència i classes de vehicles**|**EUR**|
 |---|---|---|
@@ -156,7 +153,6 @@ _Es modifica l’article 6è en els següents termes:_
 
 <!-- pàgina 5 -->
 
-Ple 09 / 30.10.12 (2) 
 
 La quota tributària es determinarà per l'aplicació de la  tarifa següent: 
 
@@ -194,7 +190,6 @@ Les restes  de cadàvers inhumats en qualsevol mena de sepultura podran passar a
 
 <!-- pàgina 6 -->
 
-Ple 09 / 30.10.12 (2) 
 
 l'Ajuntament i la sepultura desocupada revertirà al seu favor. 
 
@@ -236,7 +231,6 @@ _Es modifica l’article 6è, que queda de la forma següent:_
 
 <!-- pàgina 7 -->
 
-Ple 09 / 30.10.12 (2) 
 
 _Es modifica l’article 6è en els següents termes:_ 
 
@@ -281,7 +275,6 @@ Drets d'enganxament o desplaçament de la grua o vehicle remolcador fins al lloc
 
 <!-- pàgina 8 -->
 
-Ple 09 / 30.10.12 (2) 
 
 |d)Automòbils<br>fins 1 tona<br>festiusi noct.|100,00|3,00|15,00|75|
 |---|---|---|---|---|
@@ -333,7 +326,6 @@ _Es modifica l’article 6è, que queda de la següent manera:_
 
 <!-- pàgina 9 -->
 
-Ple 09 / 30.10.12 (2) 
 
 |Curset de natació......................................................................................... 45,50 euros|
 |---|
@@ -372,7 +364,6 @@ La quota a satisfer per aquesta taxa s’obté de l’aplicació de les tarifes 
 
 <!-- pàgina 10 -->
 
-Ple 09 / 30.10.12 (2) 
 
 |Epígraf<br>euros|
 |---|
@@ -412,7 +403,6 @@ La quantia de la taxa es determinarà aplicant les tarifes següents:
 
 <!-- pàgina 11 -->
 
-Ple 09 / 30.10.12 (2) 
 
 ||Euros|
 |---|---|
@@ -448,7 +438,6 @@ Ordenança Fiscal núm. 1 Impost sobre Béns Immobles
 
 <!-- pàgina 12 -->
 
-Ple 09 / 30.10.12 (2) 
 
 pública l’adaptació de l’Ordenança General de Gestió, Inspecció i Recaptació dels ingressos de dret públic municipals i el text de les Ordenances fiscals detallades seguidament: 
 
@@ -472,7 +461,6 @@ Sobre l’IVTM la Sra. alcaldessa explica que s’aplica un augment del 3%, teni
 
 <!-- pàgina 13 -->
 
-Ple 09 / 30.10.12 (2) 
 
 Comenta que l’ICIO baixa a un tipus del 3% com havia proposat el PSC anteriorment. 
 

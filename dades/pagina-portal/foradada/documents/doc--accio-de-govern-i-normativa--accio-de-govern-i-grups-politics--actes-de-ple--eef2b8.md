@@ -100,7 +100,6 @@ L’alcaldessa explica la necessitat de canviar de gestoria. Últimament hi ha h
 
 <!-- pàgina 3 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>DECRET NÚM. 23 de 18 de març de 2016. Mitjançant el qual es resol incoar l’expedient per donar de</u> baixa del padró d’habitants del municipi, per inscripció indeguda, per incompliment del requisit de residència de l’art. 54 del Reglament de Població, les persones següents: 
@@ -185,7 +184,6 @@ Tercer.- Obrir el termini d’ informació pública per un termini de 30 dies pe
 
 <!-- pàgina 5 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Quart.- Procedir a la inscripció en el Registre General de Protecció de Dades depenent de l’Autoritat Catalana de Protecció de Dades de resolució 
@@ -262,7 +260,6 @@ Cinquè.- Els òrgans responsables de cada fitxer han d’ adoptar les mesures t
 
 <!-- pàgina 6 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 - _b) Usos:_ Selecció de personal. Gestió de situacions administratives, elaboració de nòmines, gestió de permisos i llicències, control i organització del personal, avaluació de les accions que es porten a terme, contractació i selecció de personal. 
 
@@ -350,7 +347,6 @@ _j) Nivell de seguretat:_ Nivell mitjà.
 
 <!-- pàgina 7 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 ## **5. NOM DEL FITXER: EXPEDIENTS** 
@@ -491,7 +487,6 @@ Tenint en compte que la Llei 7/1985, de 2 d’abril, disposa al seu article 75.2
 
 <!-- pàgina 9 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 Tenint en compte l’article 2 del DECRET 69/2008, d’1 d’abril, de regulació d’un sistema de compensacions econòmiques a favor dels ajuntaments perquè abonin retribucions a determinats càrrecs electes locals, que desplega la norma continguda al número 75 de la Llei Reguladora de les Bases de Règim Local, ja esmentada, disposa que els ajuntaments que vulguin acollir-se a aquelles compensacions, han d’acordar l’abonament de les retribucions per l’exercici dels seus càrrecs conforme amb la dedicació acordada i disposar-ne l’alta en el règim general de la seguretat social, de les persones electes que percebin retribució, assumint el pagament de les quotes empresarials que corresponguin. Tot allò en el marc de la Llei 53/1984, de 26 de desembre, i 21/1987 de 21 de novembre, sobre incompatibilitats. 
 
@@ -529,7 +524,6 @@ En la negociació d’aquest acord s'han respectat els drets de l’article 15 b
 
 <!-- pàgina 10 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 requisits previstos al Capítol IV de la Llei 7/2007, per la qual s’aprova l’Estatut bàsic de l’empleat públic (EBEP) i el Títol II del RDL 1/1995. 
@@ -592,7 +586,6 @@ Considerant que el mateix escrit informava de la ruta que es seguiria i que un d
 
 <!-- pàgina 12 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Tenint en compte que el Consell Comarcal, a petició de X i segons el què disposa l’article 21 del Decret 166/98, de 8 de juliol, de regulació de l’accés motoritzat al medi natural, sol·licita l’autorització municipal per a realitzar aquesta activitat, 

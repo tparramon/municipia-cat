@@ -65,7 +65,6 @@ Així com trametre una còpia de l’expedient al Consell d’Empadronament per 
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>DECRET NÚM. 49 de 13 de maig de 2016. Mitjançant el qual es resol aprovar la relació de factures</u> 156 a 170/2016. 
@@ -156,7 +155,6 @@ Es sotmet a votació i s’aprova per UNANIMITAT de CINC VOTS A FAVOR dels regid
 
 <!-- pàgina 5 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 ## **4. APROVAR LA MODIFICACIÓ NÚMERO 3 DE LES NORMES SUBSIDIÀRIES DE FORADADA.** 

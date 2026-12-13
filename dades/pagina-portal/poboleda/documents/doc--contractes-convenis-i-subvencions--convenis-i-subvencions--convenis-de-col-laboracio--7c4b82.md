@@ -60,8 +60,6 @@ Per tot l'exposat, ambdues parts convenen la subscripció d’aquest conveni de 
 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 01/10/2020 a les 11:05:00
 ```
 
 <!-- pàgina 3 -->
@@ -95,8 +93,6 @@ D'acord amb allò que preveu l’article 12.1.e) del Decret 53/2015, de 14 d’a
 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 01/10/2020 a les 11:05:00
 ```
 
 <!-- pàgina 4 -->
@@ -134,8 +130,6 @@ a) Per acord unànime de les parts signants.
 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 01/10/2020 a les 11:05:00
 ```
 
 <!-- pàgina 5 -->
@@ -161,7 +155,5 @@ Pel Servei Català de Trànsit Per l’Ajuntament de Poboleda El conseller d’I
 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 01/10/2020 a les 11:05:00
 ```
 

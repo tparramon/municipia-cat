@@ -61,7 +61,6 @@ El secretar interventor informa del tema dels gossos de la senyora BETTINA MARTE
 
 El secretari llegeix l’acord : 
 
-Página **2** de **5**
 
 <!-- pàgina 3 -->
 
@@ -89,7 +88,6 @@ El secretari interventor diu que com que aquest punt no formava part de l’ordr
 
 S’aprova la seva urgència  AMB4 vots a favor i un en contra de la regidora Hugas. 
 
-Página **3** de **5**
 
 <!-- pàgina 4 -->
 
@@ -111,7 +109,6 @@ El regidor Hugas es mostra partidari de fer servir els equipaments socials tot l
 
 La regidora Hugas denuncia que hi un indret on hi ha una estesa de matalassos, deixalles, etc. La regidora Malo va dir que hi van anar els Mossos. El regidor Payet creu que és terme municipal de Vilopriu. 
 
-Página **4** de **5**
 
 <!-- pàgina 5 -->
 
@@ -125,5 +122,4 @@ Signat digitalment JOAQUIM JOSEP GIBERT Signat digitalment per JOAQUIM OLIVA per
 
 Signat : Joaquim Oliva i Sala.                                          Signat : Josep Martí i Gibert. 
 
-Página **5** de **5**
 

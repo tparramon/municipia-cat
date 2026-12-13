@@ -48,7 +48,6 @@ JGL201119
 
 <!-- pàgina 2 -->
 
-JGL201119 
 
 <mark>Diputació de Barcelona comunica la concessió d’un recurs tècnic consistent en projectes d’orientació i de suport a les transicions educatives (maleta de les famílies) (Codi 19/Y/277518) . (re-5849)</mark> 
 
@@ -74,7 +73,6 @@ JGL201119
 
 <!-- pàgina 3 -->
 
-JGL201119 
 
 <mark>SERVEIS VIALS DEL VALLES S.L,  per la compra de 5 senyals "senyalització excepcional". (Exp. 2256/19)</mark> 
 
@@ -99,7 +97,6 @@ JGL201119
 
 <!-- pàgina 4 -->
 
-JGL201119 
 
 <mark>instal•lació solar fotovoltaica per aprofitament elèctric, segons projecte presentat.</mark> 
 
@@ -129,7 +126,6 @@ JGL201119
 
 <!-- pàgina 5 -->
 
-JGL201119 
 
 **<mark>- Exp. 2195/19.-</mark>** <mark>Autoritzar a N.M.C., per realitzar treballs consistents en reforma de la  cuina.</mark> 
 
@@ -159,7 +155,6 @@ JGL201119
 
 <!-- pàgina 6 -->
 
-JGL201119 
 
 
 - **<mark>Exp. 2225/19.-</mark>** <mark>Autoritzar a B.P.S., per realitzar treballs consistents en reformar la cuina, el bany, canvi de parquet i les portes.</mark> 
@@ -189,7 +184,6 @@ JGL201119
 
 <!-- pàgina 7 -->
 
-JGL201119 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -217,7 +211,6 @@ JGL201119
 
 <!-- pàgina 8 -->
 
-JGL201119 
 
 <mark>- 60 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost).</mark> 
 
@@ -245,7 +238,6 @@ JGL201119
 
 <!-- pàgina 9 -->
 
-JGL201119 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 4.549,60 euros, s’aprova la següent liquidació:</mark> 
 
@@ -277,7 +269,6 @@ JGL201119
 
 <!-- pàgina 10 -->
 
-JGL201119 
 
 - <mark>573,24 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost).</mark> 
 
@@ -307,7 +298,6 @@ JGL201119
 
 <!-- pàgina 11 -->
 
-JGL201119 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 1.098 euros, s’aprova la següent liquidació:</mark> 
 
@@ -338,7 +328,6 @@ JGL201119
 
 <!-- pàgina 12 -->
 
-JGL201119 
 
 **<mark>- Exp. 2240/19.-</mark>** <mark>Autoritzar a la Comunitat de Propietaris, per realitzar a la finca sita al Cr. Mare de Deu de la Mercè, 36, treballs consistents en la reparació de paviment de la zona d'accés comunitari. L’autorització resta condicionada a la conformitat de la Comunitat de Propietaris en la forma legalment o estatutària establerta.</mark> 
 
@@ -365,7 +354,6 @@ JGL201119
 
 <!-- pàgina 13 -->
 
-JGL201119 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 2.750 euros, s’aprova la següent liquidació:</mark> 
 
@@ -396,7 +384,6 @@ JGL201119
 
 <!-- pàgina 14 -->
 
-JGL201119 
 
 <mark>comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -426,7 +413,6 @@ JGL201119
 
 <!-- pàgina 15 -->
 
-JGL201119 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -454,7 +440,6 @@ JGL201119
 
 <!-- pàgina 16 -->
 
-JGL201119 
 
 <mark>2.- Aprovar, de conformitat amb l’article 117 de la Llei 9/2017 de contractes del sector públic, l’expedient de contractació, per procediment obert, per a l’adjudicació dels treballs de renovació i instal·lació de la gespa artificial i elements complementaris de la instal·lació, al camp de futbol municipal.</mark> 
 

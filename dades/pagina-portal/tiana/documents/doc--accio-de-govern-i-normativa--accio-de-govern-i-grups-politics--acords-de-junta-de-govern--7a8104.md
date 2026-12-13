@@ -42,7 +42,6 @@ JGL150323
 
 <!-- pàgina 2 -->
 
-JGL150323 
 
 # **<mark>(PENJADORS).</mark>** 
 
@@ -74,7 +73,6 @@ JGL150323
 
 <!-- pàgina 3 -->
 
-JGL150323 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -108,7 +106,6 @@ JGL150323
 
 <!-- pàgina 4 -->
 
-JGL150323 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -136,7 +133,6 @@ JGL150323
 
 <!-- pàgina 5 -->
 
-JGL150323 
 
 # **<mark>SISTEMES DE SUBJECCIÓ PER CUBELLS PORTA A PORTA (PENJADORS).</mark>** 
 
@@ -164,7 +160,6 @@ JGL150323
 
 <!-- pàgina 6 -->
 
-JGL150323 
 
 # <mark>2023-E-RC-916.</mark> 
 
@@ -200,7 +195,6 @@ JGL150323
 
 <!-- pàgina 7 -->
 
-JGL150323 
 
 <mark>d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -228,7 +222,6 @@ JGL150323
 
 <!-- pàgina 8 -->
 
-JGL150323 
 
 <mark>l’expedient.</mark> 
 
@@ -256,7 +249,6 @@ JGL150323
 
 <!-- pàgina 9 -->
 
-JGL150323 
 
 **<mark>Tercer.</mark>** <mark>Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -282,7 +274,6 @@ JGL150323
 
 <!-- pàgina 10 -->
 
-JGL150323 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -311,7 +302,6 @@ En data 23 de novembre de 2022 el Sr. JJ. B. S.  en la seva qualitat de veí
 
 <!-- pàgina 11 -->
 
-JGL150323 
 
 del c/Bisbe Català nº xxx , presentà  escrit de **RECURS DE REPOSICIÓ** atès que no trobava ajustat a dret el Decret 424/2022 de desestimació d’al·legacions i aprovació definitiva del Projecte d’Urbanització . 
 
@@ -337,7 +327,6 @@ En data 23 de febrer de 2023, núm. 952 de Registre d’Entrada,  el  Sr. JJ. B.
 
 <!-- pàgina 12 -->
 
-JGL150323 
 
 _=”1. La interposición de cualquier recurso, excepto en los casos en que una disposición establezca lo contrario,_ **_no suspenderá la ejecución del acto impugnado. (..)_** 
 
@@ -361,7 +350,6 @@ _Atès que no s’aporta nova fonamentació en relació a l’al·legació prese
 
 <!-- pàgina 13 -->
 
-JGL150323 
 
 # **_SEGON:_** 
 
@@ -391,7 +379,6 @@ _El al·legant exposa que atès que la normativa del Pla Parcial estableix una a
 
 <!-- pàgina 14 -->
 
-JGL150323 
 
 _A banda de que la qüestió plantejada no és objecte del projecte d’urbanització, es pot aclarir que la modificació normativa de l’alçada màxima de l’aparcament hauria de tramitar-se via Modificació del Pla Parcial, però mai implicaria una modificació de la cota d’implantació de la planta baixa de les edificacions que el Pla Parcial va situar en la cota 124, i que en el preceptiu procés de exposició pública no va ser objecte de debat ni al·legat._ 
 
@@ -415,7 +402,6 @@ Tercer.- Notificar la present resolució als interessats amb indicació dels rec
 
 <!-- pàgina 15 -->
 
-JGL150323 
 
 # **<mark>12.- EXPEDIENT 2618/2022. ADJUDICACIÓ DEL CONTRACTE DE SERVEI EXTERN D'ASSISTÈNCIA TÈCNICA INFORMÀTICA DE L'AJUNTAMENT DE TIANA</mark>** 
 
@@ -442,7 +428,6 @@ JGL150323
 
 <!-- pàgina 16 -->
 
-JGL150323 
 
 <mark>40.656,00 euros a favor de la mercantil REYES INFORMÀTICA I TECNOLÒGIA, S.L. SL amb CIF B-64.041.239  i amb càrrec a l’aplicació pressupostària de despesa que es detalla tot seguit:</mark> 
 

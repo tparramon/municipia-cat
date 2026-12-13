@@ -46,7 +46,6 @@ JGL090222
 
 <!-- pàgina 2 -->
 
-JGL090222 
 
 # **<mark>---------------------</mark>** 
 
@@ -69,7 +68,6 @@ JGL090222
 
 <!-- pàgina 3 -->
 
-JGL090222 
 
 <mark>Local.(Exp. 362/2022).</mark> 
 
@@ -96,7 +94,6 @@ JGL090222
 
 <!-- pàgina 4 -->
 
-JGL090222 
 
 - Exp. 2111/21.- S’acorda restar assabentats de la comunicació prèvia d’obres realitzada per xxx en representació de l’empresa Funrunten, S.L., per treballs consistents en la instal·lació d’una grua torre al Cr. Josep Roselló / Rafael Ballús / Santiago Rusiñol, parcel·la xxx, de conformitat amb l’informe emès per l’Arquitecte Municipal que diu el següent: 
 
@@ -136,7 +133,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 5 -->
 
-JGL090222 
 
 - 19,90 euros per l'import de la taxa per l'expedició de llicències d'obres (tarifa mínima). 
 
@@ -158,7 +154,6 @@ Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assis
 
 <!-- pàgina 6 -->
 
-JGL090222 
 
 <mark>Quart. En data 13 d’agost del 2020 fou notificat davant d’aquest Consorci mitjançant la plataforma EACAT , una comunicació del Tribunal Catalan de Contractes del Sector Públic ( en endavant TCCSP ), en virtut de la qual es posava en coneixement d’aquesta entitat que l’empresa BANCO BILBAO VIZCAYA ARGENTARIA SA “ havia interposat recurs especial en matèria de contractació ( amb número de referencia N-2020-223) contra l’acord marc d’adjudicació del la Comissió Executiva del CCDL de data 23 de juliol del 2020, que afectava als lots 43,45 i 46.</mark> 
 
@@ -174,7 +169,6 @@ JGL090222
 
 <!-- pàgina 7 -->
 
-JGL090222 
 
 <mark>l'arquitecta tècnica municipal en el que s'informa favorablement l'adquisició d'un vehicle camionet de menys de 3.500 kg amb bolquet en la modalitat d'arrendament, d'acord amb les següents condicions:</mark> 
 
@@ -188,7 +182,6 @@ JGL090222
 
 <!-- pàgina 8 -->
 
-JGL090222 
 
 <mark>Articles 227 i ss. de la  LCSP, en relació a la DA 5a de la LBRL respecte a la creació i règim de centrals de contractació i l’adhesió a aquestes.</mark> 
 
@@ -214,7 +207,6 @@ JGL090222
 
 <!-- pàgina 9 -->
 
-JGL090222 
 
 <mark>2018.04).</mark> 
 
@@ -236,7 +228,6 @@ JGL090222
 
 <!-- pàgina 10 -->
 
-JGL090222 
 
 <mark>Quart. Notificar l’adopció d’aquest acord a l’ACM i a la mercantil Cronorent, SL i publica l'adjudicació al perfil del contractant i al registre públic de contractes.</mark> 
 
@@ -263,7 +254,6 @@ JGL090222
 
 <!-- pàgina 11 -->
 
-JGL090222 
 
 <mark>inclòs (8.500 euros + 1.785 euros d’iva), a favor de Llongueras Clotet Arquitectes SLP, amb càrrec a l’aplicació pressupostària 3370-63200 “Ampliació CAU/Pumtrack i Urbanisme”, que s’incorporarà com a romanent provinent de la liquidació de l’exercici 2021.</mark> 
 
@@ -286,7 +276,6 @@ JGL090222
 
 <!-- pàgina 12 -->
 
-JGL090222 
 
 <mark>En data 3 de desembre de 2021, a les 11 del matí es va celebrar reunió de la mesa de contractació per donar compte de la valoració dels sobres número 1, del que es va aixecar la següent acta:</mark> 
 
@@ -320,7 +309,6 @@ JGL090222
 
 <!-- pàgina 14 -->
 
-JGL090222 
 
 <mark>En data 10 de desembre a les 10h es va convocar celebrar reunió de la mesa de contractació per a l'obertura del sobre 2, del qual es va aixecar l’acta següent:</mark> 
 
@@ -344,7 +332,6 @@ JGL090222
 
 <!-- pàgina 15 -->
 
-JGL090222 
 
 <mark>La valoració de les ofertes del sobre 2 és la següent:</mark> 
 
@@ -385,7 +372,6 @@ JGL090222
 
 <!-- pàgina 16 -->
 
-JGL090222 
 
 <mark>Per acord de la Junta de Govern Local de data 15 de desembre de 2021 es va aprovar la següent classificació de les ofertes:</mark> 
 
@@ -406,7 +392,6 @@ JGL090222
 
 <!-- pàgina 17 -->
 
-JGL090222 
 
 <mark>Pressupost d'execució: 149.925,05 euros (Preu: 123.905,00 + IVA 21%: 26.020,05).</mark> 
 

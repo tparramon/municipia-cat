@@ -46,7 +46,6 @@ Comprovat que el quòrum dels assistents compleix allò que estableix l’articl
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 **6. Proposta d'aprovació d'una llicència d'obres per la construcció d'una nau industrial a la ctra. de la parcel·lària, 12, a nom de EUROVALL, CB.** 
 
@@ -82,7 +81,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 1
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 ## **DESENVOLUPAMENT DE LA SESSIÓ:** 
 
@@ -114,7 +112,6 @@ Al document d’entrada de la Gerència del Cadastre que comunica la possibilita
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 seguir el plantejament del Consorci Social de fer 0,10€ per habitat cada municipi, per tant 180€. 
 
@@ -146,7 +143,6 @@ Vist l’informe favorable emès, en data 22 de març de 2016, per l’arquitect
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 Vist que, la documentació que integra l'expedient s'infereix que l'actuació projectada és correcta i ajustada a dret  per tal com s'adequa plenament a les prescripcions i requisits exigits per  les vigents Normes Subsidiàries de Planejament de les Preses, aprovades definitivament per la Comissió Territorial d’Urbanisme de Girona en data 4 de desembre de 2002 (i Text refós aprovat pel Ple municipal en data 29 d’abril de 2003 i aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004. 
 
@@ -176,7 +172,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 estableixen la llei i les ordenances Municipals. Aquesta llicència no eximeix el sol·licitant d’obtenir d’altres administracions, les llicències que legalment corresponguin. 
 
@@ -206,7 +201,6 @@ _Setè.-_ Liquidar l’import de **70,80 euros** en concepte de: _“taxa per la
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 ### **6. Proposta d'aprovació d'una llicència d'obres per la construcció d'una nau industrial a la ctra. de la parcel·lària, 12, a nom de EUROVALL, CB.** 
 
@@ -234,7 +228,6 @@ _Tercer.-_ Fer avinent a l’interessat que, per tal de donar compliment al que 
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 Quart..- Comunicar a l’interessat que el termini per iniciar les obres serà de sis mesos a partir de la data de notificació d’aquesta, i que el termini per acabar les obres serà de 2 anys a partir de l’inici de l’obra. 
 
@@ -272,7 +265,6 @@ les següents:
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 permís, quedant el contractista sotmès a la legislació vigent en la matèria i a les ordres que en aquest sentit li transmeti l’Agutzil Municipal. 
 
@@ -302,7 +294,6 @@ Primer.- Atorgar la següent autorització d’acord amb les condicions generals
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 Segon.- Comunicar aquest acord a l’interessat i a SOREA, SA. 
 
@@ -332,7 +323,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 _Primer_ .- Aprovar la bonificació del 50% per vehicle híbrid, de l’Impost de vehicles de tracció mecànica (IVTM) 2016, del vehicle TOYOTA AURIS amb número de matrícula 6907JLS. 
 
@@ -362,7 +352,6 @@ Atès que l’article 1.1 del Reial Decret 1247/1995, de 14 de juliol, pel qual 
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 _“Podran ser considerats vehicles històrics a l'efecte d'aquest Reglament:_ 
 
@@ -394,7 +383,6 @@ _Primer_ .- Acceptar la petició de la Sra. A.F.V., amb NIF núm. (...)728D, on 
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 _Segon.-_ Aprovar la devolució del 50% de l’IVTM 2016, del rebut 1601000702, per un import de 68,00€. 
 
@@ -438,7 +426,6 @@ Vist que, en data 17 de novembre de 2016, (REN núm. 1-2016-001796-2), el Sr. R.
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 l’Impost de la “Taxa per a la recollida, tractament i eliminació de residus”, de l’habitatge situat al CR MAJOR, 20. 
 
@@ -476,7 +463,6 @@ Vista la següent relació de baixes dels rebuts, elaborada per l’Àrea de Rec
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 |INDOPLAST,SL|ARBITRIS 2015|1006|1506000579|230,00€|
 |---|---|---|---|---|
@@ -526,7 +512,6 @@ _Quart_ .- Notificar els presents acords a l’interessat.
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 ### **15. Proposta d'aprovació d'una liquidació complementària corresponent al quart trimestre del 2015, de l'Impost d'activitats Econòmiques (IAE), de l'empresa BUILDINGCENTER SAU.** 
 
@@ -560,7 +545,6 @@ Vist que, en data 1 de febrer de 2016 (RS núm. 1-2016-000083-1), es va fer tram
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 Vist l’informe favorable emès, en data 4 de març de 2016, (RE núm. 1-2016-000501-1, de data 15 de març de 2016), pels Serveis tècnics del Consorci de Medi ambient i salut pública (SIGMA). 
 
@@ -586,7 +570,6 @@ _Sisè.-_ Liquidar l’import de **167,37 euros** en concepte de _“taxa per la
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 _11/2009, de 6 de juliol, de regulació administrativa dels espectacles i les activitats recreatives”._ 
 
@@ -620,7 +603,6 @@ Acords:
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 _Primer_ .- Establir que el Sr. Pere Vila Frigola exercirà el càrrec d’Alcalde amb dedicació exclusiva. 
 
@@ -654,7 +636,6 @@ Ateses les determinacions dels articles 21, 22, 25 i 72 de la Llei estatal 7/198
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 Pressupost municipal. 
 
@@ -699,7 +680,6 @@ I d’una altra part:
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 **Setè.-** Si l’entitat subvencionada econòmicament no ha presentat les justificacions sol·licitades, l’entitat no podrà ser beneficiària de cap més transferència corrent o de capital per part de l’Ajuntament de les Preses, ni de cap dels seus organismes autònoms o empreses municipals. Si l’entitat, de forma excepcional,  ha rebut un avançament de part de l’import de l’ajut i no justifica la realització de l’activitat, no podrà ser beneficiària de cap més subvenció o s’haurà de sotmetre a un expedient de reintegrament. 
 
@@ -729,7 +709,6 @@ _Primer_ .- Sol·licitar una subvenció a l’Àrea de Medi Ambient de la Diputa
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 _Segon_ .- Encomanar i facultar a l’Alcaldia per realitzar totes les gestions necessàries per implementar el present acord. 
 
@@ -757,7 +736,6 @@ _Primer.-_ Donar-se per assabentat de la comunicació presentada en data  25 de 
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 _Segon.-_ Advertir a l’interessat que, un cop efectuada la comunicació, l’obra es pot iniciar sota la seva única i exclusiva responsabilitat. 
 
@@ -791,7 +769,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 24 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 **11** - El davant de la casa o del solar on es realitzin les obres de nova construcció, o que afectin la façana o part anterior de la coberta, es tancaran sempre amb un **clos de protecció** , de fusta, maó o metàl·lic, que no impedeixi el trànsit públic. Les **bastides** hauran de reunir les condicions mínimes de seguretat previstes en la legislació vigent. 
 
@@ -817,7 +794,6 @@ Vist que, la documentació que integra l'expedient s'infereix que l'actuació pr
 
 <!-- pàgina 25 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 Vist que, l’actuació es dóna en Sòl urbà amb la qualificació de via public. Que la titularitat del sòl on es porta l’actuació es de caràcter pública. 
 
@@ -849,7 +825,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 26 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 corresponents a les façanes. No es permetrà que les obres restin sense acabar, almenys en la seva part exterior. Si així esdevingués, l’autoritat Municipal adoptarà les disposicions que calguin per posar-hi remei, i podrà ordenar que se’n executin les indispensables per personal al servei de l’ajuntament, amb càrrec a l’interessat. 
 
@@ -883,7 +858,6 @@ Vista la instància presentada, en data  24 de desembre de 2015 (RE núm. 1-2015
 
 <!-- pàgina 27 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 l’Expedient Núm. 58/08, ubicada a la ctra. de Sant Miquel del Corb, 2, referència cadastral Urbana 000700200DG56F 0001 IU. 
 
@@ -911,7 +885,6 @@ Quart.- Comunicar a l’interessat que el termini per iniciar les obres serà de
 
 <!-- pàgina 28 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 _Cinquè.-_ Advertir a l’interessat que si en el transcurs d’algun dels dos terminis sense haver començat les obres o bé sense haver-les acabat, comportarà la caducitat de la present llicència. Havent caducat la llicència, les obres no es podran iniciar ni prosseguir si no se’n demana i se n’obté una de nova. 
 
@@ -947,7 +920,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 29 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 **15** - Una vegada acabada l’obra l’interessat en el termini legal, haurà d’efectuar la corresponent **declaració d’alta** o variació de les condicions físiques de la finca, a efectes de la seva tributació en al **contribució** per riquesa urbana. 
 
@@ -979,7 +951,6 @@ _Tercer_ .- Notificar als interessats amb indicació dels recursos que poden int
 
 <!-- pàgina 30 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/5, de data 06/04/2016 19:00:00_ 
 
 Vistes les liquidacions elaborades per l’Àrea de Recaptació d’aquest Ajuntament, corresponent al 1er trimestre del 2016, de l'Impost de Béns Immobles (IBI), següent: 
 

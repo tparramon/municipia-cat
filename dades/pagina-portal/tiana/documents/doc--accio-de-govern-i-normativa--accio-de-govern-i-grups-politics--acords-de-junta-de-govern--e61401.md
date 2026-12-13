@@ -48,7 +48,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL070224 
 
 **<mark>FACTURES. 17.EXPEDIENT 78/2024. PROGRAMA TEMPORAL DE SUPORT DE L'AJUNTAMENT MITJANÇANT CONTRACTACIÓ D'UN/A FUNCIONARI/FUNCIONÀRIA INTERÍ/INTERNIA CATEGORIA ADMINISTRATIU/VA.</mark>** 
 
@@ -82,7 +81,6 @@ JGL070224
 
 <!-- pàgina 3 -->
 
-JGL070224 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -118,7 +116,6 @@ JGL070224
 
 <!-- pàgina 4 -->
 
-JGL070224 
 
 <mark>Atès que els convenis tenen una durada d’un any natural, un exercici econòmic.</mark> 
 
@@ -162,7 +159,6 @@ JGL070224
 
 <!-- pàgina 5 -->
 
-JGL070224 
 
 <mark>CONVENI AFA ESCOLA BRESSOL MUNICIPAL EL MES PETIT DE TOTS: 1.000 euros, a càrrec de l’aplicació pressupostària 3200 48004.</mark> 
 
@@ -202,7 +198,6 @@ JGL070224
 
 <!-- pàgina 6 -->
 
-JGL070224 
 
 <mark>petició dels veïns i veïnes, a favor de CONSTRUCCIONS ROQUE CARRANZA, S.L., per un import 7.005,05€, IVA inclòs, de conformitat amb l’oferta presentada en data 23 de gener amb número de registre 2024-E-RC-374.</mark> 
 
@@ -238,7 +233,6 @@ JGL070224
 
 <!-- pàgina 7 -->
 
-JGL070224 
 
 <mark>la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -272,7 +266,6 @@ JGL070224
 
 <!-- pàgina 8 -->
 
-JGL070224 
 
 <mark>dossier de fitxes descriptives d’actuacions i inversions i un mapa amb la informació territorial.</mark> 
 
@@ -310,7 +303,6 @@ JGL070224
 
 <!-- pàgina 9 -->
 
-JGL070224 
 
 <mark>Can Mogas, al camí dels Francesos, 7., a favor de J. F. B. per un import de 2.994,75€ euros IVA inclòs, de conformitat amb l’oferta presentada per registre en data 24 de gener de 2024 amb registre núm.2024-E-RC-421.</mark> 
 
@@ -344,7 +336,6 @@ JGL070224
 
 <!-- pàgina 10 -->
 
-JGL070224 
 
 <mark>durada no sigui superior a quatre anys.</mark> 
 
@@ -384,7 +375,6 @@ JGL070224
 
 <!-- pàgina 11 -->
 
-JGL070224 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 , de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -416,7 +406,6 @@ JGL070224
 
 <!-- pàgina 12 -->
 
-JGL070224 
 
 <mark>2.- Autoritzar la cessió del material sol·licitat, atenent la seva disponibilitat: 2 altaveus i 2 micròfons.</mark> 
 
@@ -452,7 +441,6 @@ JGL070224
 
 <!-- pàgina 13 -->
 
-JGL070224 
 
 <mark>Tercer. Publicar el conveni als efectes del disposat a la normativa de transparència.</mark> 
 
@@ -492,7 +480,6 @@ JGL070224
 
 <!-- pàgina 14 -->
 
-JGL070224 
 
 <mark>del recinte del Casal de Tiana de l’Avinguda Isaac Albéniz, 8-10, per tal de visualitzar els partits del primer equip del FC Barcelona, sempre i quan l’espai no hagi estat reservat amb antelació per a alguna altra activitat autoritzada per l’Ajuntament.</mark> 
 
@@ -528,7 +515,6 @@ JGL070224
 
 <!-- pàgina 15 -->
 
-JGL070224 
 
 <mark>-          La PB TIANA no podrà cedir les claus per a l’accés a cap altra entitat o particular si l’Ajuntament no ho autoritza prèviament per escrit, ni podrà fer un ús diferent de l’espai del regulat en aquest conveni.</mark> 
 
@@ -566,7 +552,6 @@ JGL070224
 
 <!-- pàgina 16 -->
 
-JGL070224 
 
 **<mark>14.- EXPEDIENT 340/2024.- RENOVACIÓ PÒLISSA D’ASSEGURANÇA DE RESPONSABILITAT DELS DEPARTAMENTS DE SECRETARIA, INTERVENCIÓ, TRESORERIA I AUTORITATS.</mark>** 
 
@@ -602,7 +587,6 @@ JGL070224
 
 <!-- pàgina 17 -->
 
-JGL070224 
 
 <mark>albarans i factures: 220240000210.</mark> 
 
@@ -636,7 +620,6 @@ JGL070224
 
 <!-- pàgina 18 -->
 
-JGL070224 
 
 <mark>- Núm. 30/2021: 12.477,96 euros iva inclòs.</mark> 
 
@@ -674,7 +657,6 @@ JGL070224
 
 <!-- pàgina 19 -->
 
-JGL070224 
 
 <mark>que l’inventari sigui objecte d’actualització continuada sens perjudici de la seva rectificació i comprovació, que s’ha de fer cada any, en el primer cas, i cada cop que es renovi la corporació.</mark> 
 
@@ -710,7 +692,6 @@ JGL070224
 
 <!-- pàgina 20 -->
 
-JGL070224 
 
 <mark>desenvolupar el programa temporal de suport de l’Ajuntament, segons text que consta a l’expedient, i acordar la convocatòria de l’esmentat procés.</mark> 
 

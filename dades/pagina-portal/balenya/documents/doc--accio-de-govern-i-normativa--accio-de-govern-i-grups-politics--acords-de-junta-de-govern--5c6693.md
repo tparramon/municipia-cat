@@ -62,7 +62,6 @@ DOCUMENT ACTA_JGL Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 2 de 35 
 
@@ -109,9 +108,7 @@ Pressupost d’obres: 8.334 €
 
 <!-- pàgina 3 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 3 de 35 
 
@@ -152,9 +149,7 @@ _En conseqüència l’informe és favorable amb les següents condicions:_
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 4 de 35 
 
@@ -183,9 +178,7 @@ La concessió d’aquesta llicència no autoritza en cap cas la instal·lació d
 
 <!-- pàgina 5 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 5 de 35 
 
@@ -224,7 +217,6 @@ Documentació a presentar:
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
-EXPEDIENT 1046-000012-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 6 de 35 
 
@@ -255,9 +247,7 @@ I. Construccions, obres (3% pressupost, mínim 20’00€): ................... 
 
 <!-- pàgina 7 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 7 de 35 
 
@@ -304,9 +294,7 @@ Aquesta llicència d’obres caducarà si en finir qualsevol dels terminis assen
 
 <!-- pàgina 8 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 8 de 35 
 
@@ -337,9 +325,7 @@ En el cas que s’hagués d’ocupar la via pública, caldrà prèviament sol·l
 
 <!-- pàgina 9 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 9 de 35 
 
@@ -376,9 +362,7 @@ Si la presentació de l’autoliquidació o declaració s’efectua una vegada t
 
 <!-- pàgina 10 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 10 de 35 
 
@@ -409,9 +393,7 @@ En el cas que s’hagués d’ocupar la via pública, caldrà prèviament sol·l
 
 <!-- pàgina 11 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 11 de 35 
 
@@ -450,9 +432,7 @@ Si la presentació de l’autoliquidació o declaració s’efectua una vegada t
 
 <!-- pàgina 12 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 12 de 35 
 
@@ -489,7 +469,6 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 13 -->
 
-EXPEDIENT 1046-000012-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 13 de 35 
 
@@ -530,9 +509,7 @@ Vist que en data 19 de maig de 2025  la Junta de Govern va aprovar la classifica
 
 <!-- pàgina 14 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 ÒRGAN 
 
@@ -575,7 +552,6 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 15 -->
 
-DOCUMENT ACTA_JGL 
 
 EXPEDIENT 
 
@@ -627,9 +603,7 @@ Taxa per llicència urbanística (0,3% ppt., mínim 10’00€): ...............
 
 <!-- pàgina 16 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 ÒRGAN 
 
@@ -672,9 +646,7 @@ Es disposa de subministrament d’energia elèctrica.
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 17 de 35 
 
@@ -715,7 +687,6 @@ Primera utilització i ocupació de les edificacions executades simultàniament 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
-EXPEDIENT 1046-000012-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 18 de 35 
 
@@ -758,7 +729,6 @@ En conseqüència l’informe és favorable, amb les condicions següents:
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 19 de 35 
 
-EXPEDIENT 1046-000012-2025 
 
 SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
@@ -807,9 +777,7 @@ SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 20 de 35 
 
@@ -840,9 +808,7 @@ Caldrà reparar o indemnitzar els danys que es causin als elements d’urbanitza
 
 <!-- pàgina 21 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 21 de 35 
 
@@ -881,9 +847,7 @@ Si la presentació de l’autoliquidació o declaració s’efectua una vegada t
 
 <!-- pàgina 22 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 22 de 35 
 
@@ -912,7 +876,6 @@ Atès que el director de l’obra ha emès informe favorable al retorn de l’Av
 
 <!-- pàgina 23 -->
 
-EXPEDIENT 1046-000012-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 23 de 35 
 
@@ -949,7 +912,6 @@ Es requereix es porti a terme una actuació per tal de posar a cota de rasant la
 
 <!-- pàgina 24 -->
 
-EXPEDIENT 1046-000012-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 24 de 35 
 
@@ -962,7 +924,6 @@ L’empresa constructora adjudicatària de l’obra en data 8 de maig de 2025 po
 
 <!-- pàgina 25 -->
 
-EXPEDIENT 1046-000012-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 25 de 35 
 
@@ -972,7 +933,6 @@ DOCUMENT ACTA_JGL Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
-EXPEDIENT 1046-000012-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 26 de 35 
 
@@ -989,9 +949,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 27 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 27 de 35 
 
@@ -1026,9 +984,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 28 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 28 de 35 
 
@@ -1065,9 +1021,7 @@ Activitat: ACTIVITAT DEDICADA A BUGADERIA NO INDUSTRIAL Sol·licitant: M.B.M. (*
 
 <!-- pàgina 29 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 29 de 35 
 
@@ -1106,9 +1060,7 @@ Atès informe d’intervenció que, tot i les observacions presentades, dona con
 
 <!-- pàgina 30 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 30 de 35 
 
@@ -1133,9 +1085,7 @@ REG D. REG NUM FACT D. FACT Import factura O P E Descripció aplicació Tercer D
 
 <!-- pàgina 31 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 31 de 35 
 
@@ -1168,7 +1118,6 @@ Per tot el que s’ha exposat i en virtut de les competències que han estat del
 
 <!-- pàgina 32 -->
 
-EXPEDIENT 1046-000012-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 32 de 35 
 
@@ -1209,7 +1158,6 @@ DOCUMENT ACTA_JGL Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979
 
 <!-- pàgina 33 -->
 
-EXPEDIENT 1046-000012-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 33 de 35 
 
@@ -1248,9 +1196,7 @@ DOCUMENT ACTA_JGL Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979
 
 ÒRGAN 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 34 de 35 
 
@@ -1295,9 +1241,7 @@ Si la retribució sol·licitada més baixa és de 0 €, a l’efecte de l’apl
 
 <!-- pàgina 35 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000012-2025 
 
 Codi Segur de Verificació: 020ba475-9ce4-46ca-bf0c-be624f1979b8 Origen: Administració Identificador documento: ES_L01081000_2025_24450265 Data d'impressió: 22/12/2025 10:52:04 Pàgina 35 de 35 
 

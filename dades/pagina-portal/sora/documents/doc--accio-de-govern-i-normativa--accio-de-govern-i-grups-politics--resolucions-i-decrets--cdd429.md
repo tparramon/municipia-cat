@@ -36,11 +36,9 @@ ESTAT
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS Núm.: **2025/80** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/80_APROVACIÓ LLISTA DEFINITIVA_30042025** 
 
 ESTAT 
 
@@ -48,21 +46,16 @@ ESTAT
 
 ALTRES DADES 
 
-Codi per a validació: **B3XTL-36COL-QC8GC Pàgina 2 de 5** 
 
-SIGNATURES 
 
 - 1.- Bonell Lopez, Arnau, Secretari/a-Interventor/a, de Ajuntament de Sora.Signat 30/04/2025 10:38 
 
-2.- Isern Casaramona, Josep Maria, Alcalde/essa, de Ajuntament de Sora.Conformitat 30/04/2025 13:20
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS Núm.: **2025/80** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/80_APROVACIÓ LLISTA DEFINITIVA_30042025** 
 
 ESTAT 
 
@@ -70,13 +63,10 @@ ESTAT
 
 ALTRES DADES 
 
-Codi per a validació: **B3XTL-36COL-QC8GC Pàgina 3 de 5** 
 
-SIGNATURES 
 
 - 1.- Bonell Lopez, Arnau, Secretari/a-Interventor/a, de Ajuntament de Sora.Signat 30/04/2025 10:38 
 
-2.- Isern Casaramona, Josep Maria, Alcalde/essa, de Ajuntament de Sora.Conformitat 30/04/2025 13:20
 
 <!-- pàgina 4 -->
 
@@ -86,7 +76,6 @@ IDENTIFICADORS
 
 Núm.: **2025/80** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/80_APROVACIÓ LLISTA DEFINITIVA_30042025** 
 
 **SIGNAT** 
 
@@ -94,23 +83,18 @@ DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/80_APROVACI
 
 ALTRES DADES 
 
-Codi per a validació: **B3XTL-36COL-QC8GC Pàgina 4 de 5** 
 
-SIGNATURES 
 
 - 1.- Bonell Lopez, Arnau, Secretari/a-Interventor/a, de Ajuntament de Sora.Signat 30/04/2025 10:38 
 
-2.- Isern Casaramona, Josep Maria, Alcalde/essa, de Ajuntament de Sora.Conformitat 30/04/2025 13:20 
 
 ESTAT
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2025/80** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/80_APROVACIÓ LLISTA DEFINITIVA_30042025** 
 
 ESTAT 
 
@@ -118,9 +102,7 @@ ESTAT
 
 ALTRES DADES 
 
-Codi per a validació: **B3XTL-36COL-QC8GC Pàgina 5 de 5** 
 
-SIGNATURES 
 
 - 1.- Bonell Lopez, Arnau, Secretari/a-Interventor/a, de Ajuntament de Sora.Signat 30/04/2025 10:38 
 

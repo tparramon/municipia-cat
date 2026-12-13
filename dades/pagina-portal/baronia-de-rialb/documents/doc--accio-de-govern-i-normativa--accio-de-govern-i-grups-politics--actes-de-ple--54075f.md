@@ -75,9 +75,6 @@ Es proposa al Ple de l'Ajuntament, l'adopció dels Acords seguents:
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Primer. Procedir a realitzar el sorteig públic amb l'objecte de designar als Presidents i
 Vocals de cada Mesa Electoral, així com a dos suplents per cada un dels membres de la
@@ -138,9 +135,6 @@ revista municipal "EL Rialb Avui",
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Considerant que aquesta revista, de publicació periòdica, és una publicació informativa, de
 caràcter local, que consta amb un tiratge aproximat de 300 exemplars per edició, i que
@@ -195,9 +189,6 @@ Se sotmeten a votació i són aprovades per unanimitat dels membres de la Corpor
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 4. MOCIÓ DE REBUIG ALS ATACS DEL GOVERN ESPANYOL CONTRA LA LLEI
 DE MESURES URGENTS PER AFRONTAR L'EMERGÈNCIA EN L'AMBIT DE
@@ -253,9 +244,6 @@ tall en els subministraments bàsics d'energia.
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Una llei que, malauradament ha estat recorreguda al Tribunal Constitucional per part del
 govern central en funcions. El govern del PP ha interposat un recurs d'inconstitucionalitat

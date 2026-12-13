@@ -26,17 +26,14 @@ Desembre 2022
 
 ### **[Document en format DINA3]** 
 
-Desembre 2022
 
 <!-- pàgina 2 -->
 
 Inventari de camins municipals de Capafonts (esborrany) 
 
-Desembre 2022
 
 <!-- pàgina 3 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 ### **EQUIP DE TREBALL** 
 
@@ -51,11 +48,9 @@ Soci núm. 365 de l’Associació Catalana de Pèrits Judicials i Forenses Caste
 
 3 
 
-Desembre 2022
 
 <!-- pàgina 4 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 ## **ÍNDEX  DEL DOCUMENT** 
 
@@ -63,18 +58,14 @@ Inventari de camins municipals de Capafonts (esborrany)
 
 4 
 
-Desembre 2022
 
 <!-- pàgina 5 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 
-Desembre 2022
 
 <!-- pàgina 6 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 #### **1. JUSTIFICACIÓ** 
 
@@ -96,11 +87,9 @@ Quant a carrerades o camins ramaders, no n’hi ha cap de classificat d’acord 
 
 6 
 
-Desembre 2022
 
 <!-- pàgina 7 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 #### **2. OBJECTE D’ESTUDI I METODOLOGIA** 
 
@@ -152,11 +141,9 @@ D’acord amb l’article 2.2. del Decret Legislatiu 2/2009, de 25 d'agost, pel 
 
 7 
 
-Desembre 2022
 
 <!-- pàgina 8 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 #### **2.1. CRITERIS D’INCLUSIÓ** 
 
@@ -198,11 +185,9 @@ Amb caràcter general no s’han inclòs a l’Inventari:
 
 8 En la literatura administrativa del segle XIX i començaments del XX, els camins rurals eren els camins públics de tercera categoria (per sota dels camins veïnals de 1er i 2on ordre), d’accés a partides rurals, a finques i al poblament disseminat, que no podien acollir-se a les subvencions previstes per la legislació de camins veïnals. Malgrat llur naturalesa pública, el manteniment d’aquests camins corria a càrrec dels interessats: Els camins rurals són camins públics que figuren en la literatura legal i administrativa del segle XIX i primera meitat del XX: Art. 19: “Los Ayuntamientos han de cuidar de la construcción y conservación de los caminos rurales y de travesía en su territorio.” Instrucción para el gobierno económicopolítico de las provincias de 2 de marzo de 1823; Art 72.3: “En cuanto a los caminos rurales los ayuntamientos obligaran a los interesados en los mismos a su reparacion y conservación” Gaceta de madrid nº 277. Ley municipal 04-10-1877. 
 
-Desembre 2022
 
 <!-- pàgina 9 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 #### **2.3. CODIFICACIÓ I VARIABLES DESCRIPTIVES** 
 
@@ -256,11 +241,9 @@ Els camins no codificats prèviament han obtingut un número d’ordre procedent
 
 9 
 
-Desembre 2022
 
 <!-- pàgina 10 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 formes admeses en dret, s’informa del document o documents que acrediten l’adquisició del bé (o del dret), si aquests són coneguts, o que n’acrediten la possessió per part de l’Ajuntament. 
 
@@ -268,7 +251,6 @@ formes admeses en dret, s’informa del document o documents que acrediten l’a
 
 10 
 
-Desembre 2022
 
 <!-- pàgina 11 -->
 
@@ -295,11 +277,9 @@ En l’àmbit administratiu, l’arxiu de l’IGN ha proporcionat també les act
 
 11 
 
-Desembre 2022
 
 <!-- pàgina 12 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 #### <u>LLISTAT DE FONTS DOCUMENTALS</u> 
 
@@ -349,7 +329,6 @@ Inventari de camins municipals de Capafonts (esborrany)
 
 12 
 
-Desembre 2022
 
 <!-- pàgina 13 -->
 
@@ -358,7 +337,6 @@ Desembre 2022
 
 Fig. 1. Detall del Mapa Militar Itinerario de España (1895). 
 
-Desembre 2022
 
 <!-- pàgina 14 -->
 
@@ -367,7 +345,6 @@ Desembre 2022
 
 Fig. 2. Planimetria municipal de Capafonts (IGyE, 1922). 
 
-Desembre 2022
 
 <!-- pàgina 15 -->
 
@@ -376,7 +353,6 @@ Desembre 2022
 
 Fig. 3. Minuta del MTN (actualitzada el 1951). 
 
-Desembre 2022
 
 <!-- pàgina 16 -->
 
@@ -385,7 +361,6 @@ Desembre 2022
 
 Fig. 4. Detall del mapa de les muntanyes de Prades (1932). 
 
-Desembre 2022
 
 <!-- pàgina 17 -->
 
@@ -394,7 +369,6 @@ Desembre 2022
 
 Fig. 5. Detall del mapa _Montañas de Prades_ (1957). 
 
-Desembre 2022
 
 <!-- pàgina 18 -->
 
@@ -403,24 +377,20 @@ Desembre 2022
 
 Fig. 6. Detall del quadern de camp de l’acte d’atermenament de Capafonts amb la Mussara (1922). 
 
-Desembre 2022
 
 <!-- pàgina 19 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 
 Fig. 7. Plànol del polígon 6 del cadastre històric de Capafonts (1949-1951). 
 
 19 
 
-Desembre 2022 
 
 Fig. 7. Camins rals de Capafonts documentats al segle XVIII segons M. Fuentes i Gasó.
 
 <!-- pàgina 20 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 ##### TAULA 1. Referències a camins a l’amillarament de 1947. 
 
@@ -439,11 +409,9 @@ Inventari de camins municipals de Capafonts (esborrany)
 
 20 
 
-Desembre 2022
 
 <!-- pàgina 21 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 |55|Balañá Pocurull, Pedro|Barral|N- Serafina Costas Vidal<br>S- José Besora Balañá<br>E- Camino de Plans<br>W- Maria Vanrell Cots|22 - Camí dels Plans|
 |---|---|---|---|---|
@@ -461,11 +429,9 @@ Inventari de camins municipals de Capafonts (esborrany)
 
 21 
 
-Desembre 2022
 
 <!-- pàgina 22 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 |99|Besora Balañá, José|Camí de Reus|N- Camí de Reus<br>S- José Barbará Pocurull<br>E- Juan Llort Serra<br>W- Camí de Reus|4 - Camí de Reus|
 |---|---|---|---|---|
@@ -483,11 +449,9 @@ Inventari de camins municipals de Capafonts (esborrany)
 
 22 
 
-Desembre 2022
 
 <!-- pàgina 23 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 |144|Buldó Vanrell, Juan|de Vila|N- José Buldó Terés<br>S- José Voltó Pocurull<br>E- barranco<br>W- camino Pujol|21 - Camí de Pujol o Pas de Dalt la Vila|
 |---|---|---|---|---|
@@ -506,11 +470,9 @@ Inventari de camins municipals de Capafonts (esborrany)
 
 23 
 
-Desembre 2022
 
 <!-- pàgina 24 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 |231|Llort Pocarull, Joaquin|Tarrascona|N- barranco de Tarrascona<br>S- camino<br>E- Isidro Llort Balañá<br>W- Serafina Avellá Costas|16 - Camí de l'Escudelleta|
 |---|---|---|---|---|
@@ -529,11 +491,9 @@ Inventari de camins municipals de Capafonts (esborrany)
 
 24 
 
-Desembre 2022
 
 <!-- pàgina 25 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 |277|Pocurull Lort, Maria|Horta|N- Acequia de l’Horta<br>S- Camino<br>E- Pedro Buldó Pocurull<br>W- Jaime Llort Buldó||
 |---|---|---|---|---|
@@ -551,11 +511,9 @@ Inventari de camins municipals de Capafonts (esborrany)
 
 25 
 
-Desembre 2022
 
 <!-- pàgina 26 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 |310|Serralta Valta, Francisca|Plans|N- Policarpio Cots Vanrell<br>S- José Fort Besora<br>E- Salvador Balañá Guasch<br>W- Camí dels Plans|22 - Camí dels Plans|
 |---|---|---|---|---|
@@ -573,11 +531,9 @@ Inventari de camins municipals de Capafonts (esborrany)
 
 26 
 
-Desembre 2022
 
 <!-- pàgina 27 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 |370|Voltó Pocarull, José|Plans|N- Camí dels Plans<br>S- Camí dels Plans<br>E- Bautista Besora Balañá<br>W- Serafina Avellá Costas|22 - Camí dels Plans|
 |---|---|---|---|---|
@@ -595,11 +551,9 @@ Inventari de camins municipals de Capafonts (esborrany)
 
 27 
 
-Desembre 2022
 
 <!-- pàgina 28 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 |427|Vanrell Vilalta, Maria|Berrulles|N- Bautista Balañá Pitarch<br>S- José Balañá Pocurull<br>E- Camí de l’Iglesia<br>W- Francisco Puig Masip|1 - Camí de Montblanc|
 |---|---|---|---|---|
@@ -609,11 +563,9 @@ Inventari de camins municipals de Capafonts (esborrany)
 
 28 
 
-Desembre 2022
 
 <!-- pàgina 29 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 #### **4. RESULTATS** 
 
@@ -711,11 +663,9 @@ L’inventari comprèn 52 camins amb una longitud total de 62,80 km:
 
 29 
 
-Desembre 2022
 
 <!-- pàgina 30 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 #### **4.1. CAMINS VEÏNALS** 
 
@@ -740,7 +690,6 @@ Novembre 2022
 
 <!-- pàgina 31 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 |6Veïnal|Camí de Prades a Reus|1895<br>Camí dels Motllats<br>Camí de Reus|La Mussara "M2 - Se halla en el sitio denominado "Cruz<br>Rota" en la intersección de la margen S.E. del camino<br>de Prades a Reus"<br>La Febró "M2 - en la intersección del margen O del<br>camino de Prades a Reus [...] eje del camino de Prades<br>a Reus"<br>Pardes "M1 - en la intersección del margen O del<br>camino de Prades a Reus [...] eje del camino de Prades<br>a Reus"<br>Camino de Prades a Reus<br>Camino de Prades a Reus [La Febró, Prades]<br>Cº de Prades a Reus [La Mussara]<br>Cºde Prades y Capafons [La Mussara]|Camí de Reus|Camino de Prades a<br>Reus|pública|GR 65-5|
 |---|---|---|---|---|---|---|---|
@@ -757,7 +706,6 @@ Novembre 2022
 
 <!-- pàgina 32 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 #### **4.2. CAMINS RURALS** 
 
@@ -801,7 +749,6 @@ Novembre 2022
 
 <!-- pàgina 33 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 |_35_Rural|Pas dels Rancs|||
 |---|---|---|---|
@@ -830,7 +777,6 @@ Novembre 2022
 
 <!-- pàgina 34 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 #### **5. RESUM** 
 
@@ -860,7 +806,6 @@ Novembre 2022
 
 <!-- pàgina 35 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 #### **Figura 11. Mapa general** 
 
@@ -870,7 +815,6 @@ Novembre 2022
 
 <!-- pàgina 36 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 
 #### **Figura 12. Categories viàries** 
@@ -881,7 +825,6 @@ Novembre 2022
 
 <!-- pàgina 37 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 #### **Figura 13. Camins ramaders** 
 
@@ -891,7 +834,6 @@ Novembre 2022
 
 <!-- pàgina 38 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 #### **ANNEX 1. FITXES DESCRIPTIVES** 
 
@@ -901,7 +843,6 @@ Novembre 2022
 
 <!-- pàgina 39 -->
 
-Inventari de camins municipals de Capafonts (esborrany) 
 
 #### **ANNEX 2. ATLES DE L’INVENTARI** 
 

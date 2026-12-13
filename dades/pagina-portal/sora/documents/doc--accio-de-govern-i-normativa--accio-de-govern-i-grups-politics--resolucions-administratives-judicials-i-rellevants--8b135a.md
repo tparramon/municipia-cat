@@ -64,7 +64,6 @@ Registre entrada Núm: 202510062364
 
 Codi Segur de Verificació (CSV): b29C9601eddaef89ab41 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica de document "arti i
 - i ae en paper segons l'article 27 de la Llei
@@ -136,11 +135,9 @@ Administració de justicia a Catelunya : Administración de Justicia encara — 
 
 <!-- pàgina 4 -->
 
-Registre entrada Núm: 202510062364
 
 Codi Segur de Verificació (CSV): b29C9601eddaef89ab41 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica, de document en paper segons l'article 27 de la Llei
 de 1 d'octubre
@@ -211,11 +208,9 @@ Figina 2 na 4
 
 <!-- pàgina 5 -->
 
-Registre entrada Núm: 202510062364
 
 Codi Segur de Verificació (CSV): b29C9601eddaef89ab41 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica de document en "arti i
 En i a eaeci paper segons l'article 27 de la Llei
@@ -276,9 +271,7 @@ administració de justícia a Catalunya - Administración de Justicia en CG atal
 
 <!-- pàgina 6 -->
 
-Data: 19/03/2025 11:02:00
 
-Registre entrada Núm: 202510062364
 
 tèntica, de document en paper segons l'article 27 de la Llei
 de 1 d'octubre
@@ -324,7 +317,6 @@ Administració de justicia a Catalunya - Aoministración da Justicia en Cataluna
 
 Codi Segur de Verificació (CSV): b29C9601eddaef89ab41 Adreça de validació: https://seuelectronica.diba.cat
 
-Registre entrada Núm: 202510062364
 
 Data: 19/03/2025 1 1:08:00
 
@@ -399,11 +391,9 @@ administració de justicia a Catalunya - Administretión de Justicia en Cataluna
 
 <!-- pàgina 8 -->
 
-Registre entrada Núm: 202510062364
 
 Codi Segur de Verificació (CSV): b29C9601eddaef89ab41 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica, de document en paper segons l'article 27 de la Llei
 de 1 d'octubre
@@ -467,9 +457,7 @@ ràginz'i de 3
 
 <!-- pàgina 9 -->
 
-Data: 19/03/2025 11:02:00
 
-Registre entrada Núm: 202510062364
 
 tèntica de document en paper segons l'article 27 de la Llei
 de 1 d'octubre pap .
@@ -513,7 +501,6 @@ V9EC900L8C04 :UNN Lpenue 8n)si694 meD'eqip'eIU0n098J9N85//:SANV :019EpIEA Dp L$8
 
 <!-- pàgina 11 -->
 
-Registre entrada Núm: 202510062364
 
 Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
@@ -521,7 +508,6 @@ Sopa autentca de, document en paper segons l'article 27 de la Llei
 
 -
 
-Data: 19/03/2025 11:02:00
 
 octubre.
 
@@ -561,11 +547,9 @@ administrativa (en adelunte, LJCA") que estableve en su artículo 34 que:
 
 <!-- pàgina 12 -->
 
-Registre entrada Núm: 202510062364
 
 Codi Segur de Verificació (CSV): 779da036073338b6C9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica, de document en paper segons l'article 27 de la Llei
 de 1 d'octubre
@@ -618,11 +602,8 @@ Justicia de Cataluiia núm. 1352/2007, de 15 de fehrero, Irec. 94/20061 que enti
 
 <!-- pàgina 13 -->
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
-Registre entrada Núm: 202510062364
 
-Data: 19/03/2025 11:02:00
 
 tèntica, de document "arti i
 gn i a de docu en paper segons l'article 27 de la Llei
@@ -683,13 +664,10 @@ descstimatoria de cada uno de los actos impuguados.
 
 <!-- pàgina 14 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
 Sopa autentca de, document en paper segons l'article 27 de la Llei
 
-Data: 19/03/2025 11:02:00
 
 octubre.
 
@@ -732,13 +710,10 @@ interposición,
 
 <!-- pàgina 15 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
 Sopa autentca de, document en paper segons l'article 27 de la Llei
 
-Data: 19/03/2025 11:02:00
 
 octubre.
 
@@ -792,13 +767,10 @@ V9EC900L8C04 :UNN Lpenue 8n)si694 mD'eqip'e9IU0n098/9N85//:SANV :019LpIEA Dp L$8
 
 <!-- pàgina 17 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
 Sopa autentca de, document en paper segons l'article 27 de la Llei
 
-Data: 19/03/2025 11:02:00
 
 octubre.
 
@@ -840,11 +812,8 @@ Madrid, Don Andrés ce la Fuente Q'Conncr, el dia Z5
 
 <!-- pàgina 18 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica de document en paper segons l'article 27 de la Llei
 de 1 d'octubre pap .
@@ -882,11 +851,8 @@ de telecom.nicaciones: comercio al per menor de
 
 <!-- pàgina 19 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica, de document en "arti i
 en i q de docu paper segons l'article 27 de la Llei
@@ -929,11 +895,8 @@ lituler Real, que impone ia Ley 10/2010 de 28 de
 
 <!-- pàgina 20 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica de document en paper segons l'article 27 de la Llei
 de 1 d'octubre pap .
@@ -971,11 +934,8 @@ Comparscer ante cualesquiera JUzgados,
 
 <!-- pàgina 21 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica, de document en "arti i
 en i q de docu paper segons l'article 27 de la Llei
@@ -1009,11 +969,8 @@ trabajo, qubertativos, notariales, hipotecarics, de
 
 <!-- pàgina 22 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tè núca de document en paper segons l'article 27 de la Llei
 de 1 d'octubre.
@@ -1054,11 +1011,8 @@ EjerciLar todos los derechos y pirantear incidentes
 
 <!-- pàgina 23 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica, de document en paper segons l'article 27 de la Llei
 de 1 d'octubre pap 9
@@ -1097,11 +1051,8 @@ resslución, pudiendo presenter o dur su conformidad
 
 <!-- pàgina 24 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica, de document en paper segons l'article 27 de la Llei
 de 1 d'octubre
@@ -1141,11 +1092,8 @@ posesión de les piences mvebles o intuebles que
 
 <!-- pàgina 25 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica, de document en paper segons l'article 27 de la Llei
 de 1 d'octubre pap 9
@@ -1182,11 +1130,8 @@ pusdar comportar sohbrescim.enta del onroceso Por
 
 <!-- pàgina 26 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tè núca de document en paper segons l'article 27 de la Llei
 de 1 d'octubre.
@@ -1226,11 +1171,8 @@ Gupuesta la vigerncia de la Ley l/Z000 ce 7 de
 
 <!-- pàgina 27 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica, de document en paper segons l'article 27 de la Llei
 de 1 d'octubre pap 9
@@ -1264,11 +1206,8 @@ concep-o pa la parte podevdants como corsecuencia de
 
 <!-- pàgina 28 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica, de document en paper segons l'article 27 de la Llei
 de 1 d'octubre
@@ -1306,11 +1245,8 @@ AGi como l(acultando expresamente a los abngados
 
 <!-- pàgina 29 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica, de document en paper segons l'article 27 de la Llei
 de 1 d'octubre pap 9
@@ -1344,11 +1280,8 @@ anteriarmenrs, de las comprendidas er el arzículo
 
 <!-- pàgina 30 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica de document en paper segons l'article 27 de la Llei
 e 1 d'octubre.
@@ -1398,11 +1331,8 @@ noterial, conforme a lo previsto en la normaziva
 
 <!-- pàgina 31 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica, de d "arti i
 en i a de document en paper segons l'article 27 de la Llei
@@ -1437,11 +1367,8 @@ elaboración de perfiles preciscs para la provención
 
 <!-- pàgina 32 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica de document en paper segons l'article 27 de la Llei
 e 1 d'octubre.
@@ -1483,13 +1410,10 @@ persoralics y a la libre circulación de estos dabos
 
 <!-- pàgina 33 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
 Sopa autentca de, document en paper segons l'article 27 de la Llei
 
-Data: 19/03/2025 11:02:00
 
 octubre.
 
@@ -1519,11 +1443,8 @@ STGUE COCUMERNTACIÓN URL.
 
 <!-- pàgina 34 -->
 
-Registre entrada Núm: 202510062364
 
-Codi Segur de Verificació (CSV): 779d2036073338b6c9Í5 Adreça de validació: https://seuelectronica.diba.cat
 
-Data: 19/03/2025 11:02:00
 
 tèntica, de document en paper segons l'article 27 de la Llei
 de 1 d'octubre pap 9

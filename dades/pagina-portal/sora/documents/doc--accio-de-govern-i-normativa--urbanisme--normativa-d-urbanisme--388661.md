@@ -56,9 +56,7 @@ https://www.gencat.cat/dogc
 
 2/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 7904 - 26.6.2019 
 
 CVE-DOGC-A-19172031-2019 
 
@@ -86,19 +84,14 @@ D'acord amb els fets i els fonaments de dret exposats anteriorment,
 
 —1 Emetre informe ambiental estratègic en el sentit que la Modificació puntual de les Normes subsidiàries de planejament per l'establiment de paràmetres per ampliar granges ubicades en sòl no urbanitzable agrícola, i per a l'admissió i establiment de paràmetres per ampliar granges legalment implantades en sòl no urbanitzable forestal, al terme municipal de Sora, no s'ha de sotmetre a avaluació ambiental estratègica ordinària, atès que no comportarà efectes ambientals significatius. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 7904 - 26.6.2019 
 
 CVE-DOGC-A-19172031-2019 
 
@@ -130,19 +123,14 @@ Manresa, 3 de maig de 2019
 
 P. d. (Resolució TES/120/2015, DOGC núm. 6804, de 5.2.2015) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 7904 - 26.6.2019 
 
 CVE-DOGC-A-19172031-2019 
 
@@ -152,9 +140,6 @@ Directora dels Serveis Territorials a la Catalunya Central
 
 (19.172.031) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 

@@ -51,196 +51,140 @@ Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 Contra la present resolució, per tractar-se d'un acte administratiu de tràmit, no procedeix la interposició de cap tipus de recurs. No obstant això, les persones interessades hi poden formular al·legacions que han de ser resoltes en l'acte d'aquest procediment que resolgui definitivament en la via administrativa. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 3 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 4 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 5 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 6 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 7 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 8 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 9 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 10 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 11 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 12 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 13 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 14 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 15 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 16 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 17 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 18 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 19 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 20 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 21 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 22 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 23 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 24 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 25 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 26 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 27 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 28 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 
 <!-- pàgina 29 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Gema Roqueta Saura - DNI ** (SIG) el dia 27/04/2026 a les 07:34:33
 ```
 

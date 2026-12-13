@@ -72,7 +72,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 Julià Josep Plaza Briansó - DNI ** (SIG) el dia 23/01/2019 a les 21:43:19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Butlletí Oficial de la Província de Tarragona el dia 30/01/2019 a les 12:40:23
 ```
 
@@ -128,13 +127,10 @@ Per ser admesos/es en aquesta Borsa de Treball les persones aspirants hauran de 
 
 • Haver complert 16 anys i no excedir de l’edat de jubilació forçosa. Titulació: Batxillerat o equivalent. Es valoraran coneixements de disseny gràfic, planes web i xarxes socials. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Julià Josep Plaza Briansó - DNI ** (SIG) el dia 23/01/2019 a les 21:43:19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 30/01/2019 a les 12:40:23
 ```
 
 <!-- pàgina 3 -->
@@ -171,16 +167,13 @@ Per acreditar les condicions acadèmiques esmentades, es poden aportar els certi
 
 Les persones aspirants que tinguin alguna discapacitat física s’atendran al que estableix l’article 38.3, segon paràgraf, de la Llei 13/1982, de 7 d’abril d’integració social dels minusvàlids, de conformitat amb les condicions personals d’aptitud per a l’exercici de les funcions corresponents que s’han d’acreditar, en cada cas, mitjançant un dictamen 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Julià Josep Plaza Briansó - DNI ** (SIG) el dia 23/01/2019 a les 21:43:19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Butlletí Oficial de la Província de Tarragona el dia 30/01/2019 a les 12:40:23
 ```
 
 <!-- pàgina 4 -->
@@ -223,14 +216,11 @@ Un cop finalitzat el termini de presentació es publicarà la relació de sol·l
 
 Julià Josep Plaza Briansó - DNI ** (SIG) el dia 23/01/2019 a les 21:43:19 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Butlletí Oficial de la Província de Tarragona el dia 30/01/2019 a les 12:40:23
 ```
 
 <!-- pàgina 5 -->
@@ -261,13 +251,10 @@ Consistirà en les fases següents:
 
 A l’hora convocada, els aspirants, no exempts de realitzar la prova de llengua catalana, s’hauran de presentar a les dependències municipals per  realitzar l’exercici, de caràcter obligatori i eliminatori, que tindrà per objecte <u>l’avaluació del coneixement de la llengua catalana, mitjançant les proves disposades per l’òrgan de selecció amb l’assessorament de</u> tècnics competents en matèria de normalització lingüística. El temps per realitzar aquest 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Julià Josep Plaza Briansó - DNI ** (SIG) el dia 23/01/2019 a les 21:43:19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 30/01/2019 a les 12:40:23
 ```
 
 <!-- pàgina 6 -->
@@ -312,13 +299,10 @@ Per la realització de cursos, seminaris o programes de perfeccionament relacion
 
 - Per cursos superiors a 101 hores lectives: 0,50 punts per curs 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Julià Josep Plaza Briansó - DNI ** (SIG) el dia 23/01/2019 a les 21:43:19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 30/01/2019 a les 12:40:23
 ```
 
 <!-- pàgina 7 -->
@@ -366,13 +350,10 @@ La Comissió de Selecció  convocarà les persones aspirants per a l’avaluaci�
 
 L’entrevista personal analitzarà, a més, la trajectòria professional de les persones aspirants en relació als continguts del lloc de treball. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Julià Josep Plaza Briansó - DNI ** (SIG) el dia 23/01/2019 a les 21:43:19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 30/01/2019 a les 12:40:23
 ```
 
 <!-- pàgina 8 -->
@@ -407,13 +388,10 @@ Les persones proposades per a la contractació han d’estar a disposició per i
 
 Caldrà que aportin les dades bancàries a l’àrea econòmica. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Julià Josep Plaza Briansó - DNI ** (SIG) el dia 23/01/2019 a les 21:43:19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 30/01/2019 a les 12:40:23
 ```
 
 <!-- pàgina 9 -->
@@ -450,13 +428,10 @@ El Tribunal Qualificador no podrà constituir-se ni actuar, sense l’assistènc
 
 De conformitat amb el que disposa la Llei 39/2015, d’1 d’octubre i la Llei 29/1998 de 13 de juliol, enfront aquesta resolució, que és **definitiva en via administrativa** , es podran interposar els recursos següents: 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Julià Josep Plaza Briansó - DNI ** (SIG) el dia 23/01/2019 a les 21:43:19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 30/01/2019 a les 12:40:23
 ```
 
 <!-- pàgina 10 -->
@@ -478,8 +453,6 @@ Julià Josep Plaza i Briansó
 SIGNAT ELECTRÒNICAMENT PER: Julià Josep Plaza Briansó - DNI ** (SIG) el dia 23/01/2019 a les 21:43:19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 30/01/2019 a les 12:40:23
 ```
 
 <!-- pàgina 11 -->
@@ -513,13 +486,10 @@ Signatura
 
 **Sr. Alcalde de l'Ajuntament de Fores** 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Julià Josep Plaza Briansó - DNI ** (SIG) el dia 23/01/2019 a les 21:43:19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 30/01/2019 a les 12:40:23
 ```
 
 <!-- pàgina 12 -->
@@ -548,7 +518,6 @@ similars en administracions públiques
 
 (Indicar: institució, activitat, data inici i finall, jornada i torn)
 
-SIGNAT ELECTRÒNICAMENT PER:
 Julià Josep Plaza Briansó — DNI 7t (SIG) el dia 23/01/2019 a les 21:43:19
 
 susdit abepc a jàiitzimamentgder8e8è
@@ -556,8 +525,6 @@ travestgerèSciol beld/èjaNeugalodacia disca Bractlenitòn des Heend rambabr RR
 
 Aquest Aqguegmedecie nin £scòpiacòpiemutàntdea dedunenemene aleirènèsgi griginal
 
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 30/01/2019 a les 12:40:23
 
 I Diputació Tarragona
 
@@ -597,14 +564,11 @@ deEnds Eampall
 
 ee P
 
-SIGNAT ELECTRÒNICAMENT PER:
 Julià Josep Plaza Briansó — DNI 7t (SIG) el dia 23/01/2019 a les 21:43:19
 
 Aquest Aqgegmedecienin £scòpiacòpiemutàntdea dedunegument
 tuves ta TCE CODI RES tia LAS LOE Sa Sractreniean
 
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 30/01/2019 a les 12:40:23
 
 I Diputació Tarragona
 
@@ -636,15 +600,12 @@ i Format de data: dd'ímm/aaaa. Exemple: 01/01/2019.
 
 (GBOP T Butlletí Oficial de la Província de Tarragona J Data 31-01-2019/ CVE 2019-00895 J Pàg. 15-19 J https://dipta.cat/ebop/
 
-SIGNAT ELECTRÒNICAMENT PER:
 Julià Josep Plaza Briansó — DNI tt (SIG) el dia 23/01/2019 a les 21:43:19
 
 través tgaTé Bed pis RE Gja Dedaalòdeeia Ad seda PEacErenseèn ea deens Eampasp Ed DATES CI ad) L ii at d'amissió 20/05/2018 aa lPes 211140150
 
 Aquest Aquegmedeciame nin € scòpiacòntemutèntdea detunegeimente Ali reònà ei gràain gu stsdrad abepc a jàitamenentdeersesès . PoeRègu verificar la seva quuemtilèigeataa
 
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 30/01/2019 a les 12:40:23
 
 <!-- pàgina 16 -->
 
@@ -678,13 +639,10 @@ Tema 9. L'Estatut d'autonomia de Catalunya; estructura, contingut essencial i pr
 
 Tema 10. Competències de la Generalitat de Catalunya: exclusives, de desenvolupament legislatiu i executives. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Julià Josep Plaza Briansó - DNI ** (SIG) el dia 23/01/2019 a les 21:43:19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 30/01/2019 a les 12:40:23
 ```
 
 <!-- pàgina 17 -->
@@ -719,13 +677,10 @@ Tema 20. L'estructura del procediment administratiu: iniciació, ordenació, ins
 
 Tema 21. Revisió dels actes en via administrativa. Revisió d'ofici. Revocació dels actes administratius. Els recursos administratius: objecte i classes. Recurs d’alçada, potestatiu de 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Julià Josep Plaza Briansó - DNI ** (SIG) el dia 23/01/2019 a les 21:43:19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 30/01/2019 a les 12:40:23
 ```
 
 <!-- pàgina 18 -->
@@ -760,13 +715,10 @@ Tema 32. Drets i deures del personal al servei de l'Administració pública. El 
 
 Tema 33. L'Estatut dels treballadors: estructura i contingut. Els convenis col·lectius. La voluntat de les parts. El costum laboral. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Julià Josep Plaza Briansó - DNI ** (SIG) el dia 23/01/2019 a les 21:43:19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 30/01/2019 a les 12:40:23
 ```
 
 <!-- pàgina 19 -->
@@ -792,7 +744,5 @@ Tema 40. Els impostos: concepte i principis. Els impostos directes. Els impostos
 SIGNAT ELECTRÒNICAMENT PER: Julià Josep Plaza Briansó - DNI ** (SIG) el dia 23/01/2019 a les 21:43:19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 30/01/2019 a les 12:40:23
 ```
 

@@ -62,7 +62,6 @@ Oberta la sessió per la presidència, una vegada comprovada l’existència de 
 
 <!-- pàgina 2 -->
 
-Document anonimitzat 
 
 ## **<mark>1.JUNTA DE GOVERN LOCAL APROVACIÓ DE LES ACTES ANTERIORS</mark>** 
 
@@ -131,7 +130,6 @@ Vist l’informe favorable de l’arquitecte de data 29 de març de 2023 i d’a
 
 <!-- pàgina 4 -->
 
-Document anonimitzat 
 
 - Per tal de donar compliment al que regeix en matèria de Seguretat i Salut, caldrà que el propi industrial que realitzarà l’obra, efectuï l’avaluació de riscos de cada una de les empreses que intervinguin, referida al centre de treball i que tingui en compte les seves característiques. 
 
@@ -182,7 +180,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 5 -->
 
-Document anonimitzat 
 
 ## **5.- LLICÈNCIA  OBRES MENORS** 
 
@@ -227,7 +224,6 @@ Liquidació:
 
 <!-- pàgina 6 -->
 
-Document anonimitzat 
 
 |Taxa administrativa|30,00 €|
 |---|---|
@@ -280,7 +276,6 @@ Vist l’informe favorable de l’arquitecte de data 29 de març de 2023 i d’a
 
 <!-- pàgina 7 -->
 
-Document anonimitzat 
 
 **Segon.-** Terminis i liquidació: 
 
@@ -324,7 +319,6 @@ Vist l’informe favorable de l’arquitecte de data 14 d’abril de 2023 i d’
 
 <!-- pàgina 8 -->
 
-Document anonimitzat 
 
 “Donat que les obres no afecten l’estructura de l’edifici, ni parts importants a efectes urbanístics s’emet informe **FAVORABLE** sobre la sol·licitud, amb inclusió de les següents condicions: 
 
@@ -380,7 +374,6 @@ L’ ingrés s’ha d’efectuar en el número de compte corrent de l’entitat 
 
 <!-- pàgina 9 -->
 
-Document anonimitzat 
 
 ## **Posat a debat, s’aprova per unanimitat** 
 
@@ -426,7 +419,6 @@ Termini inici obres: 6 mesos
 
 <!-- pàgina 10 -->
 
-Document anonimitzat 
 
 Termini d’execució d’obres: 1 any 
 
@@ -471,7 +463,6 @@ Vist la sol·licitud de llicència d’obres per una actuació sotmesa a allò q
 
 <!-- pàgina 11 -->
 
-Document anonimitzat 
 
 Tipus d’obra per a la que es sol·licita llicència: **1ª. Fase de  REHABILITACIÓ INTEGRAL DE LA MASIA MAS LA VILA** 
 
@@ -519,7 +510,6 @@ Les obres s’hauran d’acabar en el termini fixat en la llicència o en les se
 
 <!-- pàgina 12 -->
 
-Document anonimitzat 
 
 **Es podrà sol·licitar pròrroga per la meitat del termini concedit a la llicència d’obres.** 
 
@@ -565,7 +555,6 @@ LIQUIDACIÓ:
 
 <!-- pàgina 13 -->
 
-Document anonimitzat 
 
 |**Article**|**Epígraf**|**Obres**|**Base**<br>**imposable**|**Tipus**<br>**grava**<br>**men**|**Quota**<br>**Tributària**|
 |---|---|---|---|---|---|
@@ -602,7 +591,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 14 -->
 
-Document anonimitzat 
 
 **EXP. D’OBRES MENORS  23/23  ************ 
 
@@ -648,7 +636,6 @@ L’import de la present liquidació s’haurà de satisfer en període voluntar
 
 <!-- pàgina 15 -->
 
-Document anonimitzat 
 
 b) Les notificacions del 16 a l’últim dia del mes, fins el dia 5 del segon mes següent. 
 
@@ -698,7 +685,6 @@ Terminis:
 
 <!-- pàgina 16 -->
 
-Document anonimitzat 
 
 Liquidació: 
 
@@ -742,7 +728,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 17 -->
 
-Document anonimitzat 
 
 ## **13.- LLICÈNCIA  OBRES MENORS** 
 
@@ -784,7 +769,6 @@ Liquidació:
 
 <!-- pàgina 18 -->
 
-Document anonimitzat 
 
 |ICIO|1.399,20|2,60 %<br>|36,38 €|
 |---|---|---|---|
@@ -830,7 +814,6 @@ Vist l’informe favorable de l’arquitecte de data 10 de maig de 2023 i d’ac
 
 <!-- pàgina 19 -->
 
-Document anonimitzat 
 
 - El possible materials d’enderroc i els residus de la construcció s’hauran de transportar a abocador autoritzat. 
 
@@ -876,7 +859,6 @@ Vist la sol·licitud de llicència d’obres per una actuació sotmesa a allò q
 
 <!-- pàgina 20 -->
 
-Document anonimitzat 
 
 |Expedient:**20/23**<br>Acord<br>de:<br>**09/03/2023**|**Junta**<br>**de**|**Govern**|**Municipal**|**de**|
 |---|---|---|---|---|
@@ -919,7 +901,6 @@ Conducció de les aigües pluvials i interiors a la xarxa corresponent.
 
 <!-- pàgina 21 -->
 
-Document anonimitzat 
 
 L’edifici o solar en què es realitzin les obres haurà de restar tancat o adequadament senyalitzat. Per l’ocupació de la via pública caldrà l’autorització prèvia. 
 
@@ -971,7 +952,6 @@ Està totalment prohibit dipositar o tirar les runes a la via pública o conteni
 
 <!-- pàgina 22 -->
 
-Document anonimitzat 
 
 **Quart.-** Aprovar la liquidació següent que es notifica amb aquest acord: 
 
@@ -1013,7 +993,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 23 -->
 
-Document anonimitzat 
 
 ## **16.- LLICÈNCIA  OBRES MENORS** 
 
@@ -1058,7 +1037,6 @@ Liquidació:
 
 <!-- pàgina 24 -->
 
-Document anonimitzat 
 
 |ICIO|5.389,40|2,60 %<br>|140,12 €|
 |---|---|---|---|
@@ -1101,7 +1079,6 @@ Vist l’informe favorable de l’arquitecte de data 17 de maig de 2023 i d’ac
 
 <!-- pàgina 25 -->
 
-Document anonimitzat 
 
 **Primer.-** Sens perjudici de tercers ni de propietat, s’atorga la llicència municipal d’obres que es relaciona a continuació, d’acord amb la sol·licitud i les directrius i condicions fixades en l’informe elaborat pels serveis tècnics municipals, el qual literalment diu el següent: 
 
@@ -1147,7 +1124,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 26 -->
 
-Document anonimitzat 
 
 ## **18.- LLICÈNCIA  OBRES MENORS** 
 
@@ -1196,7 +1172,6 @@ Liquidació:
 
 <!-- pàgina 27 -->
 
-Document anonimitzat 
 
 |ICIO|875,00€|2,60 %<br>|22,75 €|
 |---|---|---|---|
@@ -1232,7 +1207,6 @@ A la vista del que s’exposa, es proposa a la Junta de Govern Local l’adopci�
 
 <!-- pàgina 28 -->
 
-Document anonimitzat 
 
 ## Posat a debat, s’aprova per **unanimitat.** 
 
@@ -1281,7 +1255,6 @@ Document anonimitzat
 
 <!-- pàgina 29 -->
 
-Document anonimitzat 
 
 |F/2023/413|06/04/2023|CBK23 007998752|4,36|CAIXABANK S.A|
 |---|---|---|---|---|

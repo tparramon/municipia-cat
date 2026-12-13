@@ -76,7 +76,6 @@ les seves condicions de treball. Per negociació col-lectiva, als efectes d'aque
 
 <!-- pàgina 2 -->
 
-C/ Nou, 19 08540 Centelles
 Tel. 938810375. Fax 938812094
 
 Ajuntament a/e centellesQdiba.cat
@@ -141,7 +140,6 @@ en el seu cas, de la normativa reglamentària corresponent.
 
 <!-- pàgina 3 -->
 
-C/ Nou, 19 08540 Centelles
 H Tel. 938810375. Fax 938812094
 Ajuntament afe centellesOdiba.çat
 
@@ -201,7 +199,6 @@ locals de Catalunya de menys de 20.000 habitants (2015-2017), conforme es manife
 
 <!-- pàgina 4 -->
 
-C/ Nou, 19 08540 Centelles
 - Tel. 938810375. Fax 938812094
 Aj u ntament ale centellesQdiba.cat
 

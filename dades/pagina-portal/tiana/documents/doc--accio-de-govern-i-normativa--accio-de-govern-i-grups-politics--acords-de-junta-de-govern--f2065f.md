@@ -44,7 +44,6 @@ JGL201021
 
 <!-- pàgina 2 -->
 
-JGL201021 
 
 **<mark>9.- COMPLIMENT REQUERIMENT JUTJAT CONTENCIÓS ADMINISTRATIU 17 DE BARCELONA.</mark>** 
 
@@ -74,7 +73,6 @@ JGL201021
 
 <!-- pàgina 3 -->
 
-JGL201021 
 
 <mark>subministrament d'aigua. (Exp. 2737/21)</mark> 
 
@@ -95,7 +93,6 @@ JGL201021
 
 <!-- pàgina 4 -->
 
-JGL201021 
 
 # **<mark>3.- LLICÈNCIES D’OBRES</mark>** 
 
@@ -119,7 +116,6 @@ JGL201021
 
 <!-- pàgina 5 -->
 
-JGL201021 
 
 # **<mark>PAVIMENT PERIMETRAL DE LA PISCINA MUNICIPAL I ACTUALITZACIÓ DELS SEUS VESTIDORS.</mark>** 
 
@@ -143,7 +139,6 @@ JGL201021
 
 <!-- pàgina 6 -->
 
-JGL201021 
 
 <mark>Tercer.- Les al·legacions seran informades pel departament de Territori, que formularà una proposta d’estimació o desestimació i l’aprovació definitiva del projecte.</mark> 
 
@@ -170,7 +165,6 @@ JGL201021
 
 <!-- pàgina 7 -->
 
-JGL201021 
 
 <mark>i següents del Decret 64/2014 pel qual s’aprova el Reglament sobre protecció de la legalitat urbanística, de l’acte de primera ocupació practicada per xxxx., respecte la construcció d'un edifici plurifamiliar de vuit habitatges, construït al Cr. Matas, xxx, a l’emparament de la llicència núm. 156/19, concedida per acord de la Junta de Govern Local de data 25 d'abril de 2019.</mark> 
 
@@ -198,7 +192,6 @@ JGL201021
 
 <!-- pàgina 8 -->
 
-JGL201021 
 
 <mark>setembre, mitjançant el qual s’inadmet a tràmit la sol·licitud relativa a la incoació d’expedient de responsabilitat patrimonial per mobbing formulada</mark> 
 
@@ -226,7 +219,6 @@ JGL201021
 
 <!-- pàgina 9 -->
 
-JGL201021 
 
 <mark>Atès que en data 4 d’octubre de 2021 es va notificar a aquest Ajuntament, per part del Jutjat Contenciós Administratiu num. 15 de Barcelona,  que  XXXX. , ha interposat recurs contenciós administratiu (Procediment Ordinari 357/2021-A)  contra la “desestimació presumpta de la sol·licitud presentada a l’Ajuntament mitjançant escrit de 2 de juliol de 2019, en el qual es sol·licitava el pagament de l’import íntegre de les tarifes d’acord amb el previst en el contracte de la concessió d’obra pública de la construcció, conservació i explotació de l’edifici destinat a Llar-Residència per a persones grans i Centre de Dia (Residència i Centre de Dia Sant Cebrià de Tiana ) i el pagament de la quantitat de 2.552.697,41 euros corresponents amb la retribució pactada en el contracte de 23 de febrer de 2006 i no pagats per la limitació municipal que el Tribunal Superior de Justícia de Catalunya, mitjançant sentència num. 224/2018 va declarar il·legal i va reconèixer el dret de XXX a rebre una retribució íntegra”. L’òrgan judicial demana la remissió de l’expedient administratiu en el termini de vint dies.</mark> 
 
@@ -245,7 +237,6 @@ JGL201021
 
 <!-- pàgina 10 -->
 
-JGL201021 
 
 <mark>esmentat al Procurador dels Tribunals Sr. XXX.</mark> 
 
@@ -271,7 +262,6 @@ JGL201021
 
 <!-- pàgina 11 -->
 
-JGL201021 
 
 <mark>I no havent més assumptes a tractar, s’aixeca la sessió essent les dotze del migdia ,   i s’estén la present acta que jo, el Secretari , certifico.</mark>
 

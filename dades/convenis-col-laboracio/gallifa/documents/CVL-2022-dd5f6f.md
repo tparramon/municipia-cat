@@ -62,11 +62,9 @@ Codi de Verificació 2F3T6N1I4S6N1Y460U6Y Servei Serveis Jurídics Expedient 521
 
 Per tot el que s’ha exposat, ambdues parts acorden les següents 
 
-Carretera N-150, km. 15 - 08227 - Terrassa · Tel. 93 727 35 34 ccvoc@ccvoc.cat - http://www.ccvoc.cat/
 
 <!-- pàgina 3 -->
 
-Codi de Verificació 
 
 
 2F3T6N1I4S6N1Y460U6Y Servei Serveis Jurídics Expedient 521/2020 Document 27793/2020 Referència PAC 1.3.1. ATENCIÓ INFÀNCA I ADOLESCÈNCIA Quadre de Classificació G1029. Expedients de convenis 
@@ -100,11 +98,9 @@ Queda justificat a l’expedient administratiu el caràcter no contractual de l�
 
 De conformitat amb el que preveu l’article 48 de la Llei 40/2015, d’1 d’octubre, Llei de Règim Jurídic del Sector Públic, els compromisos financers que s’inclouen en la present addenda al conveni són financerament sostenibles, declarant les parts tenir capacitat per finançar els assumits durant la seva vigència. 
 
-Carretera N-150, km. 15 - 08227 - Terrassa · Tel. 93 727 35 34 ccvoc@ccvoc.cat - http://www.ccvoc.cat/
 
 <!-- pàgina 4 -->
 
-Codi de Verificació 
 
 
 2F3T6N1I4S6N1Y460U6Y Servei Serveis Jurídics Expedient 521/2020 Document 27793/2020 Referència PAC 1.3.1. ATENCIÓ INFÀNCA I ADOLESCÈNCIA Quadre de Classificació G1029. Expedients de convenis 
@@ -137,7 +133,6 @@ Els efectes de l’addenda al conveni es produiran des de la seva signatura, i f
 
 La present addenda al conveni s’extingirà pels mateixos supòsits especificats a l’acord sisè del Conveni marc. 
 
-Carretera N-150, km. 15 - 08227 - Terrassa · Tel. 93 727 35 34 ccvoc@ccvoc.cat - http://www.ccvoc.cat/
 
 <!-- pàgina 5 -->
 

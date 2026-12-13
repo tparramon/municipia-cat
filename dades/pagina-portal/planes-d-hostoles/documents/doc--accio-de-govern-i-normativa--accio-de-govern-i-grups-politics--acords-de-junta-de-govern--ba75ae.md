@@ -70,7 +70,6 @@ Oberta la sessió per la presidència, una vegada comprovada l’existència de 
 
 <!-- pàgina 2 -->
 
-Document anonimitzat 
 
 |**1.-**|**JUNTA DE GOVERN LOCAL**|
 |---|---|
@@ -106,7 +105,6 @@ Vist que l’Ajuntament de les Planes d’Hostoles ha de realitzar diverses cont
 
 <!-- pàgina 3 -->
 
-Document anonimitzat 
 
 |SONEPAR|217,83|263,57|LLUMS<br>LEDS<br>SALA<br>POLIVALENT|
 |---|---|---|---|
@@ -138,7 +136,6 @@ En data 14 de juny de 2022, el Sr. ************** , en representació de Valvi A
 
 <!-- pàgina 4 -->
 
-Document anonimitzat 
 
 En data 16 de juny de 2022, l’ arquitecte tècnic municipal va emetre informe favorable sobre la compatibilitat urbanística. 
 
@@ -172,7 +169,6 @@ Vista la petició efectuada per la Sra. ************** , en data 16 de gener de 
 
 <!-- pàgina 5 -->
 
-Document anonimitzat 
 
 D’ acord amb l’ article  48.F de l’Estatut Bàsic de l’ Empleat Públic en el qual s’estableix que “ Per lactància d’un fill més petit de dotze mesos té dret a una hora d’absència de la feina que pot dividir en dues fraccions. Aquest dret es pot substituir per una reducció de la jornada normal en mitja hora a l’inici i al final de la jornada, o en una hora a l’inici o al final de la jornada, amb la mateixa finalitat. Aquest dret el pot exercir indistintament l’un o l’altre dels progenitors, en cas que tots dos treballin” 
 
@@ -206,7 +202,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 6 -->
 
-Document anonimitzat 
 
 En data 7 de novembre de 2022 el Sr. ************** RE 3251/22, sol·licita llicència d’obres per obrir una finestra en l’edifici situat al carrer Major,6  de les Planes d’Hostoles. 
 
@@ -258,7 +253,6 @@ L’import de la present liquidació s’haurà de satisfer en període voluntar
 
 <!-- pàgina 7 -->
 
-Document anonimitzat 
 
 Un cop passat aquest període sense haver satisfet l’ import es procedirà al seu cobrament per via de constrenyiment. 
 
@@ -304,7 +298,6 @@ Termini inici obres: 6 mesos
 
 <!-- pàgina 8 -->
 
-Document anonimitzat 
 
 Termini d’execució d’obres: 1 any 
 
@@ -352,7 +345,6 @@ Vist l’informe favorable de l’arquitecte de data 5 de gener de 2023 i d’ac
 
 <!-- pàgina 9 -->
 
-Document anonimitzat 
 
 “Donat que les obres no afecten l’estructura de l’edifici, ni parts importants a efectes urbanístics s’emet informe **FAVORABLE** sobre la sol·licitud, amb inclusió de les següents condicions: 
 
@@ -391,7 +383,6 @@ A la vista de la documentació presentada, es proposa a la Junta de Govern Local
 
 <!-- pàgina 10 -->
 
-Document anonimitzat 
 
 a) Per cada inscripció en els registres municipals o transmissions de les concessions de nínxols a títol d’herència 
 
@@ -433,7 +424,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 11 -->
 
-Document anonimitzat 
 
 |F/2023/47<br>F/2023/48|16/01/2023<br>16/01/2023|202301O007637<br>202301O007839|BASSOLS ENERGIA COMERCIAL S.L<br>BASSOLS ENERGIA COMERCIAL S.L|3.805,45<br>925,67|
 |---|---|---|---|---|
@@ -485,7 +475,6 @@ Document anonimitzat
 
 <!-- pàgina 12 -->
 
-Document anonimitzat 
 
 |2023/94|06/11/2022|34/2022<br>ALBERT PEREZ MOLINA|330,00|
 |---|---|---|---|

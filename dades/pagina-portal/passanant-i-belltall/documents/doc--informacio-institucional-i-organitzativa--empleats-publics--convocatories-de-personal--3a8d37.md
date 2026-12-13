@@ -65,7 +65,6 @@ destacar el seguent:
 <!-- pàgina 2 -->
 
 AJUNTAMENT
-PASSANANT i BELLTALL
 "De conformitat amb el que estableixen les Bases per a la selecció de personal, del concurs
 oposició lliure, per a la constitució d'una borsa de treball, d'auxiliars administratius, subgrup
 C2 de titulació, per cobrir les necessitats que es produeixin a l'Ajuntament de Passanant i
@@ -125,7 +124,6 @@ aÇ Or, 1 VVeb: viv.passanantibelltall.cat
 <!-- pàgina 3 -->
 
 AJUNTAMENT
-PASSANANT i BELLTALL
 Del resultat total del procediment en dóna el seguent ordre de prelació
 
 DE
@@ -180,7 +178,6 @@ Correu electrònic: secretaria Qpassanantibelltall.cat
 <!-- pàgina 4 -->
 
 AJUNTAMENT DE
-PASSANANT i BELLTALL
 
 SEGON: Publicar la present resolució a la vveb municipal."
 Passanant i Belltall, 26 de juliol de 2017

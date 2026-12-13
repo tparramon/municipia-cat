@@ -54,7 +54,6 @@ Restar assabentats dels assumptes de tràmit següents:
 
 <!-- pàgina 2 -->
 
-JGL130121 
 
 Restar assabentats de les peticions presentades pels ajuntaments al programa metropolità de dinamització de mercat de treball en la primera convocatòria 2020-2021: Tiana pel canvi climàtic (42.539,16 euros) (exp. 2927/20). 
 
@@ -77,7 +76,6 @@ Donar compte de la sentència 4187/2020 dictada el dia 20 d’octubre pel TSJC r
 
 <!-- pàgina 3 -->
 
-JGL130121 
 
 - Associació cultural HEBE (G67222588): 1.100 euros 
 
@@ -111,7 +109,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 4 -->
 
-JGL130121 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -143,7 +140,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 5 -->
 
-JGL130121 
 
 **- Exp. 2803/20.-** Autoritzar a xxx, en representació de l'empresa Virasati, S.L., per realitzar a la finca sita a la Ronda d'Ernest Lluch, xxx, treballs consistents en la estabilització de l'estructura existent, segons documentació presentada. 
 
@@ -173,7 +169,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 6 -->
 
-JGL130121 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -205,7 +200,6 @@ Previ a l'inici de les obres, sempre i quan s'hagi de muntar una bastida, caldr�
 
 <!-- pàgina 7 -->
 
-JGL130121 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 1.589 euros, s’aprova la següent liquidació: 
 
@@ -237,7 +231,6 @@ Caldrà aportar per tal de garantir la reposició d’elements urbanístics malm
 
 <!-- pàgina 8 -->
 
-JGL130121 
 
 # euros. 
 
@@ -269,7 +262,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 9 -->
 
-JGL130121 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -301,7 +293,6 @@ La llicència resta condicionada a la presentació de la següent documentació:
 
 <!-- pàgina 10 -->
 
-JGL130121 
 
 - Caldrà aportar per tal de garantir la reposició d’elements urbanístics malmesos en el decurs de l’obra una fiança o aval per un import de 960 euros. 
 
@@ -333,7 +324,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 11 -->
 
-JGL130121 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -365,7 +355,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 12 -->
 
-JGL130121 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -389,7 +378,6 @@ Atès que la utilització d’aquest aplicatiu  beneficiarà la gestió dels pro
 
 <!-- pàgina 13 -->
 
-JGL130121 
 
 I no havent més assumptes a tractar, s’aixeca la sessió essent les dues i vint minuts del migdia,    i s’estén la present acta que jo, el Secretari , certifico. 
 

@@ -55,7 +55,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 aju
 ### Àrea de despesa 4 – Actuacions de caràcter econòmic. 
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 3 -->
 
@@ -97,7 +96,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 aju
 |||generals|36.000,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 4 -->
 
@@ -119,7 +117,6 @@ El resum del pressupost de despeses del present exercici de 2022, amb les modifi
 ||**TOTAL**|**3.625.866,09**|**3.084.071,68**|**6.709.937,77**|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F 
 
 Signat per: Diputació de Girona 
 

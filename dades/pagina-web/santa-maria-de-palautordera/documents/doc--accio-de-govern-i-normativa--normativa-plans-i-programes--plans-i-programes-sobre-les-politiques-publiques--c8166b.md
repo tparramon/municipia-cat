@@ -35,7 +35,6 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 3 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **INDEX (Volum II)** 
 
@@ -47,11 +46,9 @@ Fitxes “R” de reserves de sòl d’equipament
 
 Fitxes “P” de reserves en sectors i polígons 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 4 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **LLISTAT D’EQUIPAMENTS I RESERVES DE SÒL** 
 
@@ -102,11 +99,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 |E.40 Pista poliesportiva a Can Bosch|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 5 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 |**FUNERARI/CEMENTIRI**|
 |---|
@@ -153,11 +148,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 |P.06 PPU6"Can Bosch"|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 6 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -213,11 +206,9 @@ POUM<br><!-- End of picture text -->
 |de l’energia.|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 7 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -239,11 +230,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 |Altres|1 hort escolar, servei de menjador amb cuina pròpia,<br>biblioteca i aula de música|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 8 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -295,11 +284,9 @@ La zona de biblioteca, mediateca i gimnàs tenen un accés independent per tal q
 
 L’escola participa del projecte Escola verda. 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 9 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -333,11 +320,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 |Altres|1 hort escolar i menjador amb cuina pròpia|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 10 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -384,11 +369,9 @@ Localització
 POUM 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 11 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -406,11 +389,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 ||d’actes i gimnàs. No disposa de cuina pròpia.|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 12 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -452,11 +433,9 @@ Localització
 POUM 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 13 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -496,11 +475,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 ||Utilitza 3 aules i un despatx|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 14 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DENTIFICACIÓ** 
 
@@ -545,11 +522,9 @@ POUM
 Data de construcció 2005 Data última reforma               petites reformes 2009 Estat de l’equipament                  Bones condicions Grau d’accessibilitat            equipament accessible Sostenibilitat                         Instal·lades 6 plaques fotovoltaiques que no estan en funcionament. A l’accés hi ha un aparcament per a bicicletes. 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 15 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -574,11 +549,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 |Altres serveis|3 laboratoris, 4 aules de tecnologia, 2 aules<br>d’informàtica, aula de música, aula de dibuix, bar,<br>secretaria, consergeria, biblioteca i hort escolar|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 16 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 ## **IDENTIFICACIÓ** 
@@ -623,11 +596,9 @@ POUM
 
 Data de construcció - Data última reforma Reformes per fases Estat de l’equipament                  Bones condicions Grau d’accessibilitat - 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 17 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 |**DADES COMPLEMENTÀRIES**||
 |---|---|
@@ -640,11 +611,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 |Horari de servei|de 8.00h a 18.00 h|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 18 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -697,11 +666,9 @@ Localització
 POUM 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 19 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 |**DADES COMPLEMENTÀRIES**||
 |---|---|
@@ -713,11 +680,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 |Horari de servei|de 8.00h a 18.00 h|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 20 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -762,11 +727,9 @@ POUM
 Data de construcció 2007 Data última reforma       abans de posar-la en servei es van fer obres d’adequació i actualment necessita un manteniment constant. Estat de l’equipament                  Bones condicions Grau d’accessibilitat equipament accessible 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 21 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 |**DADES COMPLEMENTÀRIES**|||
 |---|---|---|
@@ -786,11 +749,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 |Altres|hort escolar||
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 22 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -844,11 +805,9 @@ Localització
 POUM 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 23 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -865,11 +824,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 |Població a la que dóna cobertura|tota la població del municipi||
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 24 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -916,11 +873,9 @@ Localització
 POUM<br><!-- End of picture text -->
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 25 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -933,11 +888,9 @@ Planta soterrani destinada a l’arxiu municipal l’ampliació i rehabilitació
 PB: OAC, serveis socials, padró, sala de Plens P1: Serveis tècnics i sales de reunions i material P2: Alcaldia i despatxos dels regidors 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 26 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -974,11 +927,9 @@ POUM<br><!-- End of picture text -->
 
 Data de construcció 1850 Data última reforma 2001 Estat de l’equipament                  Bones condicions Grau d’accessibilitat:   edifici accessible - ascensor Sostenibilitat:  S’han pres mesures per a la programació i sectorització del sistema de climatització. 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 27 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -993,11 +944,9 @@ Descripció dels espais
 L’edifici té dos accessos des de la façana principal i comunica interiorment amb l’edificació de la Quadra, amb la que comparteix els serveis en PB. 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 28 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -1049,11 +998,9 @@ Localització
 POUM 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 29 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -1070,18 +1017,14 @@ Equipament complementari La policia local compta amb un parc
 automobilístic de 5 vehicles. 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 30 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 31 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -1132,11 +1075,9 @@ Localització
 POUM 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 32 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -1151,11 +1092,9 @@ Descripció dels espais del Parc de bombers      522 m<sup>2</sup> espais en PB 
 
 Descripció dels espais dels magatzems 522 m<sup>2</sup> repartits entre la brigada municipal i els materials de cultura Nombre de vehicles de la brigada 2 dumpers, 1 Bobkat, 1 trituradora, 6 furgonetes, 1 camion,  2 escombradores i 2 camions-cistella 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 33 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -1206,7 +1145,6 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 |Estat de l’equipament|Bones condicions|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera 
 
 
 Localització 
@@ -1216,7 +1154,6 @@ POUM
 
 <!-- pàgina 34 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -1257,11 +1194,9 @@ POUM
 |Grau d’accessibilitat|edifici accessible|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 35 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -1278,11 +1213,9 @@ Dades estadístiques de la biblioteca a novembre 2010:
 
 Nombre de persones amb carnet de biblioteca 5.675 persones Mitjana d’usuaris al dia                                                      190 persones Préstecs realitzats el 2010 (data a novembre)                34.732 Connexions wifi el 2010 (data a novembre)                    4.320 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 36 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -1334,11 +1267,9 @@ POUM<br><!-- End of picture text -->
 |Observacions||
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 37 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -1355,11 +1286,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 |Altres espais|1 despatx pel “Banc del temps”|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 38 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -1406,11 +1335,9 @@ POUM
 Data de construcció 1977 Data última reforma 2008 Estat de l’equipament                     Precisa millores Grau d’accessibilitat       No és un edifici accessible Observacions                 És l’antic pavelló d’esports readaptat i convertit en envelat estable per acollir actes de la Festa major, balls, teatre i concerts. L’any 1982 es van projectar els vestuaris. 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 39 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 **DADES COMPLEMENTÀRIES** 
 
@@ -1423,11 +1350,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 |Equipament|Guarniment amb teles ignífugues i<br>làmpades, equip de llum per a l’escenari,<br>equip de música i altaveus|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 40 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -1474,11 +1399,9 @@ POUM
 Data de construcció 1923 (modernista) Data última reforma   Al febrer 2011 s’iniciarà una nova rehabilitació Grau d’accessibilitat            l’edifici serà accessible Observacions   Té connexió amb el pati de la Cova 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 41 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -1500,11 +1423,9 @@ Actualment l’Esplai utilitza l’edifici de la Cova com a aula de formació pe
 <!-- Start of picture text -->
 serveis<br>adaptats<br><!-- End of picture text -->
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 42 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -1551,11 +1472,9 @@ Localització
 |i serveis no adaptats||
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 43 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -1600,14 +1519,12 @@ Localització
 
 Data de construcció - Data última reforma FEIL   2009 Estat de l’equipament                  Bones condicions Grau d’accessibilitat            equipament accessible Observacions:     L’edifici està preparat per  a que pugui funcionar com a equipament cultural amb servei de restauració a través d’una concessió administrativa. Actualment i de forma provisional, hi ha els serveis de cultura i joventut. 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera 
 
 
 POUM Aprovació provisional
 
 <!-- pàgina 44 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -1647,11 +1564,9 @@ P1
 
 PB 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 45 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -1697,11 +1612,9 @@ POUM
 Data de construcció 1970 Data última reforma Adequació a l’ús 2008 Estat de l’equipament                  Bones condicions Grau d’accessibilitat                       espai accessible Observacions:     L’equipament està situat a les antigues quadres de Can Rahull i comparteix els serveis amb la Masia. 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 46 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -1718,11 +1631,9 @@ Equipament i característiques                                        Sala molt 
 per exposicions, equip de so, pantalla, projector, piano de cua, llums escenogràfiques i taula dimmer. Bona sonoritat. Aforament de la sala 100 persones. Escenari de petit format 3x8x0,30m. 100 cadires plegables. 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 47 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -1769,11 +1680,9 @@ POUM
 |Grau d’accessibilitat|Equipament accessible|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 48 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -1815,11 +1724,9 @@ Localització
 POUM 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 49 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -1864,11 +1771,9 @@ POUM
 Data de construcció - Estat de l’equipament                  Bones condicions Grau d’accessibilitat Observacions      Comunica amb el Parc del Reguissol. 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 50 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -1903,11 +1808,9 @@ POUM
 
 **IDENTIFICACIÓ** 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 51 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -1953,11 +1856,9 @@ Data de construcció 2007 Data última reforma       des de l’inici i fins  20
 POUM 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 52 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -1965,11 +1866,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 
 Espais esportius PAV-2 1 Pista doble esportiva (44 m x 23 m. 1.012 m²) Recinte amb tancaments fixos. Paviment fusta i elàstic. Handbol, bàsquet, futbol sala i d’altres. Altres sales. (11,60 m x 11 m 127 m²) Recinte amb tancaments fixos. Paviment sintètic i elàstic. Musculació i tonificació / sala d’escalfament. Usuaris Esportistes de competició i població en general. Grau d’accessibilitat dels espais esportius Esportistes: Accessos sense barreres / Recorreguts interiors adaptats / vestidors adaptats Espectadors: Accessos sense barreres / Recorreguts interiors adaptats / serveis adaptats Espais complementaris als esportius Grades amb 300 seients Magatzems: 2 Magatzems esportius, 50,00 m<sup>2</sup> Vestidors: 6 Col·lectius i 2 Individuals, 330,00 m<sup>2</sup> Serveis públics 1 sala de reunions 2 despatxos 1 bar i office 8 magatzems per material esportiu a l’espai sota grades, per ús d’entitats esportives Equipament Desfibrilador infants i adults 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 53 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 ## **IDENTIFICACIÓ** 
@@ -2006,11 +1905,9 @@ POUM
 Data de construcció 2009 Data última reforma - Estat de l’equipament                  Bones condicions Grau d’accessibilitat            equipament accessible Observacions                       El camp de futbol està preparat per a la instal·lació de gespa artificial. 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 54 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -2034,7 +1931,6 @@ Magatzems:    1 Magatzem esportiu. 9,70 m<sup>2</sup> Vestidors:    2 Col·lecti
 
 <!-- pàgina 55 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -2082,11 +1978,9 @@ POUM
 ||no adaptat|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 56 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -2102,11 +1996,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 |Altres espais|Local social del Club excursionista CEP|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 57 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -2155,11 +2047,9 @@ POUM
 |entrada de grava||
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 58 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -2175,11 +2065,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 ||1 Serveis públics no adaptats|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 59 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -2224,11 +2112,9 @@ Localització
 POUM 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 60 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -2250,11 +2136,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 Plànols dels nous vestidors del camp de futbol 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 61 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -2298,11 +2182,9 @@ POUM
 Data de construcció 1997 Data última reforma 2001 Estat de l’equipament                     Precisa millores Grau d’accessibilitat            equipament accessible Observacions            S’ha instal·lat una planta fotovoltaica a la coberta (2010) 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 62 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -2317,11 +2199,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 |Grau d’accessibilitat dels espais esportius|Esportistes: Accessos sense barreres|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 63 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -2368,11 +2248,9 @@ Localització
 POUM 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 64 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 |**DADES COMPLEMENTÀRIES**<br>**Tennis club Font Martina**||
 |---|---|
@@ -2391,11 +2269,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 ||2 Serveis públics  no adaptats|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 65 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -2424,11 +2300,9 @@ Protecció patrimonial                                           No
 |Grau d’accessibilitat|-|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 66 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -2450,11 +2324,9 @@ Piscina. Altres vasos. 18 m x 8 m. 144 m². 4 carrers. 2 - 1 m de profunditat. R
 
 Règim d’accés Lliure amb quota periòdica de soci Espais complementaris als esportius Oficines, saló d'actes. Salut i estètica: estètica, massatge. Termal: sauna, hidromassatge. Magatzems: 1 magatzem esportiu. 30,00 m² Vestidors: 2 col·lectius. 80,00 m² 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 67 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -2508,11 +2380,9 @@ d’ampliar els seus serveis a l’actual ubicació.
 POUM 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 68 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -2529,11 +2399,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 ||Vestidors:<br>2 col·lectius. 170,00 m²<br>1 adaptat|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 69 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -2581,11 +2449,9 @@ POUM
 |Grau d’accessibilitat|No és accessible|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 70 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -2593,11 +2459,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 
 Espais esportius POL-1 1 Pista bàsica poliesportiva. 40 m x 20 m. 800 m². Espai a l'aire lliure. Formigó amb tractament superficial. Futbol sala. Minibàsquet. Piscina recreativa. 405 m2. 0,5-1.39 m de profunditat 2 Pistes de tennis i 4 de petanca Usuaris Residents del barri Règim d’accés dels espais esportius Restringit a residents amb quota de soci Altres espais Local social d’aproximadament 35 m2 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 71 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -2645,11 +2509,9 @@ POUM
 |Grau d’accessibilitat|equipament accessible|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 72 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -2657,11 +2519,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 
 Espais esportius POL-1 1 Pista poliesportiva. 17 m x 9 m. 153m². Espai a l'aire lliure. Formigó amb tractament superficial. Futbol sala. Minibàsquet. 1 esplanada. 85m x 58 m. 4.930m². Terra dura. 1 Pista de tennis. 38 m x 18 m. Formigó porós 1 Pista de tennis. 39 m x 18 m. Formigó porós 1 Pista de tennis. 40 m x 18 m. Formigó porós 1 Pista de tennis. 41 m x 18 m. Formigó porós 3 Camps de petanca. 13 m x 3 m. Terra dura 1 Piscina recreativa. 25 m x 12 m. Profunditat 0-5-1,39 m. 1 Piscina petita. 12 m<sup>2</sup> . Profunditat > 0,5 m Usuaris Residents del barri Règim d’accés als espais esportius Restringit a residents Altres espais Local social 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 73 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -2709,11 +2569,9 @@ POUM
 |Grau d’accessibilitat|equipament no accessible|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 74 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -2721,11 +2579,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 
 Espais esportius POL-2 1 Pista doble poliesportiva. 42,5 m x 21 m. 892,5m². Xarxa bàsica. Espai a l'aire lliure. Formigó amb tractament superficial. Futbol sala. POL-1 1 Pista bàsica poliesportiva. 35 m x 16 m. 560 m². Espai a l'aire lliure. Formigó amb tractament superficial. Bàsquet. 1 Frontó. 27 m x 6 m. 162 m². 2 parets. Espai a l'aire lliure. Formigó amb tractament superficial. Tennis de pala (pàdel). 1 Pista de tennis. 36 m x 18 m. 648 m². Espai a l'aire lliure. Formigó porós. Tennis. 1 Pista de tennis. 36 m x 18 m. 648 m². Fora de servei. Espai a l'aire lliure. Formigó porós. Tennis. 6 Pistes de petanca. 15 m x 4 m. 60 Espai a l'aire lliure. Còdols / roques. Petanca. Usuaris Esportistes de competició. Població en general Règim d’accés Lliure amb quota periòdica de soci o abonat. Lliure gratuït. Lliure pagant entrada puntual o serveis Espais complementaris als esportius. 3 vestidors petits i 4 vestidors col·lectius Planta semisoterrani Tots ells amb serveis no adaptats 1 sala de maquinària i magatzem Altres espais. Planta primera Local social amb espai previst per a cuina i magatzem. Superfície construïda 206 m² més 37 m²  de porxo 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 75 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -2771,11 +2627,9 @@ POUM
 |Grau d’accessibilitat|equipament accessible|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 76 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -2795,11 +2649,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 |Règim d’accés|Lliure gratuït||
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 77 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -2849,11 +2701,9 @@ POUM
 |accessible||
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 78 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -2869,11 +2719,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 |Altres espais|bar i local social|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 79 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -2916,11 +2764,9 @@ POUM
 |Grau d’accessibilitat|equipament no accessible|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 80 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES COMPLEMENTÀRIES** 
 
@@ -2934,11 +2780,9 @@ Pla Director d’Equipaments de Santa Maria de Palautordera
 |Altres espais|magatzem|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 81 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -2988,7 +2832,6 @@ del cementiri són elements naturals protegits Observacions                 El l
 POUM 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 82 -->
 
@@ -3038,11 +2881,9 @@ Localització
 POUM 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 83 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DADES FÍSIQUES DE L’EDIFICI Granja escola “La Granja”** 
 
@@ -3081,11 +2922,9 @@ Espais esportius (Xarxa Escolar)
 |Altres espais|Oficines, sala de mestres, infermeria i sala de formació|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 84 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -3126,11 +2965,9 @@ POUM
 Data de construcció 2001 Observacions                              Bones condicions, Però l’edifici no disposa de serveis i la seva ubicació no està vinculada a un espai per a l’aparcament de vehicles. 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 85 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -3177,11 +3014,9 @@ POUM
 |Grau d’accessibilitat|no és accessible|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 86 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -3224,11 +3059,9 @@ POUM
 Data de construcció - Data última reforma - Estat de l’equipament                     Precisa millores 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 87 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -3264,11 +3097,9 @@ Localització
 Data de construcció 1497 Data última reforma 2010-2011 Estat de l’equipament                Quan es finalitzi la rehabilitació prevista, la masia tindrà unes bones condicions però caldrà completar les obres d’adequació a l’activitat que s’hi vulgui desenvolupar. 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 88 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 Planta baixa 
@@ -3277,11 +3108,9 @@ Planta baixa
 Planta primera 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 89 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -3311,11 +3140,9 @@ POUM
 Edar biològica amb reducció de nutrients 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 90 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -3359,11 +3186,9 @@ POUM
 Edar biològica amb reducció de nutrients 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 91 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 ## **IDENTIFICACIÓ** 
@@ -3406,11 +3231,9 @@ POUM
 |Estat de l’equipament|Bones condicions|
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 92 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -3449,11 +3272,9 @@ Restauració paisatgística prevista per l’any 2015
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 93 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -3490,11 +3311,9 @@ Data de construcció - Data última reforma S’han fet millores substancials de
 Estat de l’equipament                     Precisa millores 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 94 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -3537,11 +3356,9 @@ POUM
 Urbanització executada                                        Sí Edificació existent No Descripció de la finca          El solar destinat a habitatge dotacional, és totalment pla i està situat a la vora d’altres equipaments, un dels quals és el CAP. 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 95 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -3564,11 +3381,9 @@ POUM
 Data de construcció 1779 Estat de l’equipament                                 Deficient Relació amb l’entorn        El conjunt està situat a la vora del curs del riu i molt proper a la depuradora i està en desús des de que l’empresa paperera és va traslladar el 1943 a Gelida. 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 96 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -3608,11 +3423,9 @@ POUM
 Urbanització executada                                        Sí Edificació existent Sí Descripció de la finca                La parcel·la compta amb una edificació de dues plantes que necessita de rehabilitació. 
 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 97 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 ## **IDENTIFICACIÓ** 
@@ -3656,11 +3469,9 @@ POUM
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 98 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DENTIFICACIÓ** 
 
@@ -3695,11 +3506,9 @@ Urbanització executada                                        Sí Edificació e
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 99 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 ## **IDENTIFICACIÓ** 
@@ -3737,11 +3546,9 @@ Urbanització executada                                       No Edificació exi
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 100 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -3768,11 +3575,9 @@ Urbanització executada                                       No Edificació exi
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 101 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -3807,11 +3612,9 @@ Urbanització executada                                        Sí Edificació e
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 102 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -3837,11 +3640,9 @@ Urbanització executada                                        Sí Edificació e
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 103 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -3868,11 +3669,9 @@ Urbanització executada                                       No Edificació exi
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 104 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -3917,11 +3716,9 @@ POUM
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 105 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -3948,11 +3745,9 @@ Urbanització executada                                        Sí Edificació e
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 106 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -3994,11 +3789,9 @@ Urbanització executada                                        Sí Edificació e
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 107 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 ## **IDENTIFICACIÓ** 
@@ -4043,11 +3836,9 @@ POUM
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 108 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -4087,11 +3878,9 @@ Urbanització executada                                       No Edificació exi
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 109 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -4123,11 +3912,9 @@ Urbanització executada                                        sí Edificació e
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 110 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -4168,11 +3955,9 @@ Urbanització executada                                        Sí Edificació e
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 111 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -4197,11 +3982,9 @@ Urbanització executada                                        Sí Edificació e
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 112 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -4237,11 +4020,9 @@ POUM
 
 Urbanització executada                                        Sí Edificació existent No Descripció de la finca          El solar està situat al peu del Passeig Vitamènia i és contigu a la Llar d’infants el Cabirol. 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 113 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -4269,14 +4050,12 @@ POUM
 
 Ús actual del sector                                   Industrial Edificació existent en el sector Sí Estat de l’edificació                                    sense ús Descripció del sector          En aquesta parcel·la es conserva l’edificació de l’empresa Abanderado que ja no està en funcionament. Relació amb l’entorn L’àmbit es troba actualment dins la trama urbana consolidada i la seva transformació permetrà adequar-se a l’entorn immediat. És contigu al Pavelló Josep Llavina i Esteve, zona residencial i propera a la Tordera. 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera 
 
 
 Font: Google Earth
 
 <!-- pàgina 114 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -4301,11 +4080,9 @@ POUM
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 115 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -4330,11 +4107,9 @@ POUM
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 116 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -4361,11 +4136,9 @@ POUM
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 117 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 
@@ -4394,11 +4167,9 @@ Actualment el solar acumula el material provinent del desmuntatge del molí que 
 
 Font: Google Earth 
 
-Pla Director d’Equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 118 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **IDENTIFICACIÓ** 
 

@@ -51,7 +51,6 @@ _VUITÈ. Publicar en el perfil de contractant tota la documentació integrant de
 
 <!-- pàgina 2 -->
 
-REFERÈNCIA 1403-000004-2020 
 
 DOCUMENT DEC Codi Segur de Verificació: 11680290-659e-467e-9b40 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_15545766 Data d'impressió: 15/03/2022 09:59:59 Pàgina 2 de 9 
 
@@ -76,7 +75,6 @@ _“Pel supòsit que contractista obligat incompleixi l’obligació prevista a 
 
 <!-- pàgina 3 -->
 
-REFERÈNCIA 1403-000004-2020 
 
 DOCUMENT DEC Codi Segur de Verificació: 11680290-659e-467e-9b40 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_15545766 Data d'impressió: 15/03/2022 09:59:59 Pàgina 3 de 9 
 
@@ -119,7 +117,6 @@ _2n) Assenyalar el dia 14/01/2022, a les 9:30 hores per procedir en acte públic
 
 ÒRGAN CONTRACTACIÓ 
 
-REFERÈNCIA 1403-000004-2020 
 
 DOCUMENT DEC Codi Segur de Verificació: 11680290-659e-467e-9b40 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_15545766 Data d'impressió: 15/03/2022 09:59:59 Pàgina 4 de 9 
 
@@ -150,7 +147,6 @@ En concepte de maquinària, eines i equip de treball disponible, efectuades les 
 
 <!-- pàgina 5 -->
 
-REFERÈNCIA 1403-000004-2020 
 
 DOCUMENT DEC Codi Segur de Verificació: 11680290-659e-467e-9b40 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_15545766 Data d'impressió: 15/03/2022 09:59:59 Pàgina 5 de 9 
 
@@ -185,7 +181,6 @@ En relació als criteris ponderables de manera automàtica (SOBRE 3) l’oferta,
 
 ÒRGAN CONTRACTACIÓ 
 
-REFERÈNCIA 1403-000004-2020 
 
 DOCUMENT DEC Codi Segur de Verificació: 11680290-659e-467e-9b40 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_15545766 Data d'impressió: 15/03/2022 09:59:59 Pàgina 6 de 9 
 
@@ -220,7 +215,6 @@ En conseqüència, la Mesa proposa a l'òrgan de contractació l'adjudicació de
 
 <!-- pàgina 7 -->
 
-REFERÈNCIA 1403-000004-2020 
 
 DOCUMENT DEC Codi Segur de Verificació: 11680290-659e-467e-9b40 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_15545766 Data d'impressió: 15/03/2022 09:59:59 Pàgina 7 de 9 
 
@@ -261,7 +255,6 @@ Resultant d’aplicació als fets exposats els següents,
 
 ÒRGAN CONTRACTACIÓ 
 
-REFERÈNCIA 1403-000004-2020 
 
 DOCUMENT DEC Codi Segur de Verificació: 11680290-659e-467e-9b40 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_15545766 Data d'impressió: 15/03/2022 09:59:59 Pàgina 8 de 9 
 
@@ -296,7 +289,6 @@ D’acord amb aquests antecedents vist l'informe proposta de Secretaria, es cons
 
 <!-- pàgina 9 -->
 
-REFERÈNCIA 1403-000004-2020 
 
 DOCUMENT DEC Codi Segur de Verificació: 11680290-659e-467e-9b40 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_15545766 Data d'impressió: 15/03/2022 09:59:59 Pàgina 9 de 9 
 
@@ -617,7 +609,6 @@ Codi Segur de Verificació: 3453f538-c8b6-491b-a903 <mark>-</mark> Origen: Admin
 
 <!-- pàgina 18 -->
 
-REFERÈNCIA 1403-000004-2020 
 
 DOCUMENT DEC Codi Segur de Verificació: 3be0822c-0f35-463c-b398 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_15431607 Data d'impressió: 15/03/2022 10:00:03 Pàgina 1 de 7 
 
@@ -656,7 +647,6 @@ _NOVÈ. A fi de donar compliment als terminis legals i reglamentaris d’aplicac
 
 <!-- pàgina 19 -->
 
-REFERÈNCIA 1403-000004-2020 
 
 DOCUMENT DEC Codi Segur de Verificació: 3be0822c-0f35-463c-b398 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_15431607 Data d'impressió: 15/03/2022 10:00:03 Pàgina 2 de 7 
 
@@ -683,7 +673,6 @@ _“Pel supòsit que contractista obligat incompleixi l’obligació prevista a 
 
 <!-- pàgina 20 -->
 
-REFERÈNCIA 1403-000004-2020 
 
 DOCUMENT DEC Codi Segur de Verificació: 3be0822c-0f35-463c-b398 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_15431607 Data d'impressió: 15/03/2022 10:00:03 Pàgina 3 de 7 
 
@@ -724,7 +713,6 @@ Després de la lectura del contingut dels respectius SOBRES 3, no formulant-se p
 
 <!-- pàgina 21 -->
 
-REFERÈNCIA 1403-000004-2020 
 
 DOCUMENT DEC Codi Segur de Verificació: 3be0822c-0f35-463c-b398 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_15431607 Data d'impressió: 15/03/2022 10:00:03 Pàgina 4 de 7 
 
@@ -753,7 +741,6 @@ D’això exposat resulta que en relació als criteris avaluables de forma objec
 
 <!-- pàgina 22 -->
 
-REFERÈNCIA 1403-000004-2020 
 
 DOCUMENT DEC Codi Segur de Verificació: 3be0822c-0f35-463c-b398 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_15431607 Data d'impressió: 15/03/2022 10:00:03 Pàgina 5 de 7 
 
@@ -784,7 +771,6 @@ LA FUNDACIÓ TAC OSONA manifesta que en concepte de maquinària, eines i equip d
 
 ÒRGAN CONTRACTACIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/01/2022 09:57 2.- Ajuntament de les Preses. 2022DECR000002 19/01/2022 
 
-REFERÈNCIA 1403-000004-2020 
 
 DOCUMENT DEC Codi Segur de Verificació: 3be0822c-0f35-463c-b398 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_15431607 Data d'impressió: 15/03/2022 10:00:03 Pàgina 6 de 7 
 
@@ -819,7 +805,6 @@ D’acord amb aquests antecedents, en ús de les atribucions conferides pel Ple 
 
 <!-- pàgina 24 -->
 
-REFERÈNCIA 1403-000004-2020 
 
 DOCUMENT DEC Codi Segur de Verificació: 3be0822c-0f35-463c-b398 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_15431607 Data d'impressió: 15/03/2022 10:00:03 Pàgina 7 de 7 
 

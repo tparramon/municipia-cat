@@ -94,7 +94,6 @@ Finançament que es proposa:
 3.4. El finançament es pot fer a càrrec del romanent líquid de tresoreria, amb nous o maj ingressos recaptats sobre els totals previstos en el pressupost corrent i mitjançant anul·lacion baixes de crèdits de despeses d'altres partides no compromeses del pressupost vigent, dotacions de les quals s'estimin reduïbles sense pertorbació del respectiu servei. Excepcionalme amb operacions de crèdit amb les limitacions que estableix l’article 177.5 del TRLRHL. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 JOSEP ANTONI LOPEZ ALAÑA - DNI ** (SIG) el dia 24/12/2020 a les 12:49:54 i Judit Giró Corts - DNI ** (SIG) el dia 29/12/2020 a les 10:33:26
 ```
 
@@ -135,7 +134,6 @@ El compte general de l’exercici 2019, de l’Ajuntament de Capafonts, i d’ac
 - Compte de resultat econòmic patrimonial 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 JOSEP ANTONI LOPEZ ALAÑA - DNI ** (SIG) el dia 24/12/2020 a les 12:49:54 i Judit Giró Corts - DNI ** (SIG) el dia 29/12/2020 a les 10:33:26
 ```
 
@@ -186,7 +184,6 @@ Ajustos:
 Despeses finançats amb romanent de tresoreria per a despeses generals: 4.821,98€ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 JOSEP ANTONI LOPEZ ALAÑA - DNI ** (SIG) el dia 24/12/2020 a les 12:49:54 i Judit Giró Corts - DNI ** (SIG) el dia 29/12/2020 a les 10:33:26
 ```
 
@@ -227,7 +224,6 @@ I que, de conformitat amb aquest conveni, les parts
 PRIMER.- OBJECTE 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 JOSEP ANTONI LOPEZ ALAÑA - DNI ** (SIG) el dia 24/12/2020 a les 12:49:54 i Judit Giró Corts - DNI ** (SIG) el dia 29/12/2020 a les 10:33:26
 ```
 
@@ -278,7 +274,6 @@ Els membres corporatius acorden per unanimitat el següent:
 -Facultar expressament a l'Alcaldessa per la signatura del Conveni 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 JOSEP ANTONI LOPEZ ALAÑA - DNI ** (SIG) el dia 24/12/2020 a les 12:49:54 i Judit Giró Corts - DNI ** (SIG) el dia 29/12/2020 a les 10:33:26
 ```
 
@@ -293,7 +288,6 @@ No hi ha cap assumpte a tractar
 Secretari Interventor Alcalde Josep Antoni López Alañá Judit Giró Corts 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 JOSEP ANTONI LOPEZ ALAÑA - DNI ** (SIG) el dia 24/12/2020 a les 12:49:54 i Judit Giró Corts - DNI ** (SIG) el dia 29/12/2020 a les 10:33:26
 ```
 

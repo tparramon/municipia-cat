@@ -51,7 +51,6 @@ Sra. Anna Chavero Queraltó
 <!-- pàgina 2 -->
 
 ```
-Acta Ple 01 de setembre de 2015
 ```
 
 
@@ -80,7 +79,6 @@ Resultant que per Decret 174/2015, de 3 d’agost, es va efectuar la convocatòr
 <!-- pàgina 3 -->
 
 ```
-Acta Ple 01 de setembre de 2015
 ```
 
 
@@ -124,7 +122,6 @@ Prèvia determinació de les persones que poden concórrer al sorteig públic, d
 <!-- pàgina 4 -->
 
 ```
-Acta Ple 01 de setembre de 2015
 ```
 
 
@@ -161,7 +158,6 @@ Per tant,  s’aprova per unanimitat dels presents el següent **ACORD:**
 <!-- pàgina 5 -->
 
 ```
-Acta Ple 01 de setembre de 2015
 ```
 
 
@@ -198,7 +194,6 @@ Ajuntament  de Ciutadilla Plaça major, 1 25341 Ciutadilla
 <!-- pàgina 6 -->
 
 ```
-Acta Ple 01 de setembre de 2015
 ```
 
 
@@ -229,7 +224,6 @@ Atesa la voluntat de la Coordinadora d’Associacions per la Llengua Catalana (C
 <!-- pàgina 7 -->
 
 ```
-Acta Ple 01 de setembre de 2015
 ```
 
 
@@ -266,7 +260,6 @@ Atès el context de massiva desocupació en que ens trobem on el 19,6% de la pob
 <!-- pàgina 8 -->
 
 ```
-Acta Ple 01 de setembre de 2015
 ```
 
 
@@ -289,7 +282,6 @@ Constatem que aquests fets afecten directament en les rendes actuals d’aquest 
 <!-- pàgina 9 -->
 
 ```
-Acta Ple 01 de setembre de 2015
 ```
 
 
@@ -322,7 +314,6 @@ Catalunya anomenada «Garantia +55» i que significa:
 <!-- pàgina 10 -->
 
 ```
-Acta Ple 01 de setembre de 2015
 ```
 
 

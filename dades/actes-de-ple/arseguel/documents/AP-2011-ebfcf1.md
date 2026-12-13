@@ -74,8 +74,6 @@ per atendre necessitats socials a partir d'un estudi individualitzat.
 
 Sl
 
-Ajuntament
-d'Arsèguel
 
 Atès que es proposa la creació d'una bossa amb dotació pressupostària de
 15.000 € per part del Consell Comarcal i de 5.000,00 € entre la resta dels
@@ -124,8 +122,6 @@ Domenjó
 
 y
 
-Ajuntament
-d'Arsèguel
 
 En segon lloc s'informa sobre l'escrit de sol-licitud de declarar nul l'informe
 emès per la Senyora Christine Terrier
@@ -174,8 +170,6 @@ emetin informe no vinculant.
 
 sal
 
-Ajuntament
-d'Arsèguel
 
 Atès que per acord de ple de data 26 d'octubre de 2010 s'aprova la tramesa
 d'aquest expedient a la Comissió d'Urbanisme aquest expedient perquè emetin
@@ -223,8 +217,6 @@ Segon.- Donar trasllat de l'esmentat acord a l'interessat.
 
 Del
 
-Ajuntament
-d'Arsèguel
 
 La empresa Ambientech presenta pressupost en el marc dels projectes de
 "Viure als pobles" consistent en dur a terme els treballs de coordinació i
@@ -272,8 +264,6 @@ d'Arsèguel per a la cessió d'us i l'ús compartit d'una màquina llevaneus.
 
 cel
 
-Ajuntament
-d'Arsèguel
 
 Segon.- Donar trasllat de l'esmentat acord a l'Ajuntament de Cava i al Consell
 Comarcal de l'AltiUrgell.

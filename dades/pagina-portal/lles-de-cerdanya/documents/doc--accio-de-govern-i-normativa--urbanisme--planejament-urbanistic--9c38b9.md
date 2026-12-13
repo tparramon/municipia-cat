@@ -101,7 +101,6 @@ LLES DE CERDANYA
 
 <!-- pàgina 4 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
 |LLES|DE CERDANYA<br>PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS|
 |---|---|
@@ -133,9 +132,7 @@ PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS
 
 <!-- pàgina 5 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 ## 0. JUSTIFICACIÓ I OPORTUNITAT 
 
@@ -159,9 +156,7 @@ Actualment, la propietat del Balnerari Senillers ha decidit emprendre la recuper
 
 <!-- pàgina 6 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 ### **0.2 OBJECTIU** 
 
@@ -211,9 +206,7 @@ O-2 Planta Baixa i Alçat O-3     Planta Primera i Seccions
 
 <!-- pàgina 7 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 ### O-5     Serveis 
 
@@ -241,9 +234,7 @@ Annex 4 Treballs previs: Master Plan global de la finca del Balneari Senillers.
 
 <!-- pàgina 8 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 1. MEMÒRIA D’INFORMACIÓ 
 
@@ -275,9 +266,7 @@ A l’àmbit del pla especial hi ha 3 cossos construïts, amb un sostre total de
 
 <!-- pàgina 9 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 
 <!-- Start of picture text -->
@@ -297,9 +286,7 @@ Font: elaboració pròpia.
 
 <!-- pàgina 10 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 
 <!-- Start of picture text -->
@@ -343,9 +330,7 @@ Actualment l’edifici es troba sense ús i afectat per un gran nombre de lesion
 
 <!-- pàgina 11 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 **TIPUS DE LESIONS QUE TROBEM A L’EDIFICI I CAUSES QUE LES PROVOQUEN** 
 
@@ -402,9 +387,7 @@ Més enllà de la brutícia i els despreniments de revestiments i pintura podem 
 
 <!-- pàgina 12 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 |Atac de corc gran en bigues de fusta|greu|urgent|
 |---|---|---|
@@ -451,9 +434,7 @@ _37.1 En la zona de servitud només es poden realitzar els usos i les activitats
 
 <!-- pàgina 13 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 _37.4. El departament competent en matèria de carreteres pot autoritzar la utilització de la zona de servitud per a destinar-la a aparcament de vehicles, sempre que se situï en terrenys de titularitat pública, no estigui vinculat a cap concessió administrativa i es garanteixi la seguretat viària i l'explotació adequada de la carretera. L'atorgament d'aquesta autorització no comporta en cap circumstància l'assumpció de responsabilitats per part de l'administració atorgant pels danys ocasionats a les instal·lacions implantades o construïdes en la zona de servitud, als vehicles estacionats, a terceres persones o de qualsevol altre tipus.”_ 
 
@@ -477,9 +458,7 @@ Pel que fa a la xarxa viària, la LV-4036 que permet l’accés al Balneari Seni
 
 <!-- pàgina 14 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 ###### **Pla Territorial Parcial de l’Alt Pirineu i l’Aran** 
 
@@ -506,9 +485,7 @@ Mentre que en el 2.6.7 assenyala que, en el cas que siguin admissibles aquestes 
 
 <!-- pàgina 15 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 _substancial els valors de l’àrea de sòl de protecció especial on s’ubicarien. L’estudi haurà de considerar les següents variables, amb especial atenció a les relacionades amb els valors a protegir”_ 
 
@@ -554,9 +531,7 @@ En aquest sòl hi seran incompatibles totes aquelles actuacions d’edificació 
 
 <!-- pàgina 16 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 - d) Establiments de turisme rural i càmping (ampliació de les instal·lacions de càmping existents). 
 
@@ -585,9 +560,7 @@ Sector situat a !'Hotel de Senillers, en la carretera de Martinet a Lles de Cerd
 
 <!-- pàgina 17 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 3. **Condicions d'ordenació, edificació i ús** 
 
@@ -636,9 +609,7 @@ _Nivell C.2: Volumètrica:_
 
 <!-- pàgina 18 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 _Els edificis el valor dels quals es troba exclusivament en la forma i dimensió del seu volum, definit pel gàlib màxim existent actualment. Per tant, poden ser substituïts però ultrapassat el gàlib actual._ 
 
@@ -672,9 +643,7 @@ Al voltant del Balneari Senillers també hi ha ubicada una bassa d’aigua de pr
 
 <!-- pàgina 19 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 
 <!-- Start of picture text -->
@@ -706,9 +675,7 @@ El conjunt compta amb una instal·lació solar – tèrmica finançada a través
 
 <!-- pàgina 20 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 ###### **Instal·lació solar-tèrmica existent** 
 
@@ -726,9 +693,7 @@ Font: elaboració pròpia, a partir del treball de camp.
 
 <!-- pàgina 21 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 #### **1.5.2 CONDICIONS ESTABLERTES PEL PLANEJAMENT** 
 
@@ -774,9 +739,7 @@ El POUPM de la Cerdanya no estableix la necessitat de places d’aparcament en s
 
 <!-- pàgina 22 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 Per la seva banda, el Decret 344/2006, de 19 de setembre, de regulació dels estudis d'avaluació de la mobilitat generada, estableix les places mínimes destinades a l’aparcament de vehicles i bicicletes en relació a una sèrie d’usos que són d’aplicació en sòl no urbanitzable. 
 
@@ -812,9 +775,7 @@ Els usos permesos d’acord amb aquest pla especial encaixen amb els assenyalats
 
 <!-- pàgina 23 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 2. MEMÒRIA DE PROPOSTA 
 
@@ -842,9 +803,7 @@ La distribució dels usos previstos respon a les pròpies edificacions existents
 
 <!-- pàgina 24 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 
 <!-- Start of picture text -->
@@ -877,9 +836,7 @@ Es preveu que la rehabilitació de l’edifici del Balneari es pugui fer a parti
 
 <!-- pàgina 25 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 - L’homogeneïtat i igualtat en les condicions d’orientació entre els allotjaments, evitant bones i males vistes (entre sud i nord). 
 
@@ -913,9 +870,7 @@ A nivell orientatiu a continuació s’inclou una possible proposta d’adaptaci
 
 <!-- pàgina 26 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 
 <!-- Start of picture text -->
@@ -929,9 +884,7 @@ Planta sotacoberta<br><!-- End of picture text -->
 
 <!-- pàgina 27 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 #### **2.2.2 MASIA** 
 
@@ -968,9 +921,7 @@ Proposta per a la millora de distribució de l’ús d’habitatge actual que pe
 
 <!-- pàgina 28 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 
 Planta sotacoberta 
@@ -1002,9 +953,7 @@ Font: elaboració pròpia
 
 <!-- pàgina 29 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 #### **2.2.3 EDIFICIS DE SERVEIS** 
 
@@ -1044,9 +993,7 @@ L’ampliació total ascendeix als 624 m2, distribuïda en dos volums autònoms.
 
 <!-- pàgina 30 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 ##### **Noves edificacions** 
 
@@ -1076,9 +1023,7 @@ Les ampliacions previstes impliquen un augment de 1.076 m2, un 30% d’augment e
 
 <!-- pàgina 31 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 ### **2.4 NECESSITATS D’APARCAMENT** 
 
@@ -1125,9 +1070,7 @@ S’hi desenvoluparan els usos directament vinculats a les edificacions:
 
 <!-- pàgina 32 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
    - Aparcament per a vehicles de motor: Se situaran a l’accés del complex i a l’accés de cadascuna de les feixes. Complementàriament se’n preveu la ubicació a la part posterior del Balneari, vinculada a un camí ja existent que discorre per fora de l’àmbit del Pla Especial. Aquesta ubicació no tindrà impacte paisatgístic, ja que els vehicle se situen darrera del propi edifici del Balneari, i a la vegada no requeriran de l’obertura de nous camins d’accés. 
 
@@ -1157,9 +1100,7 @@ Es preveuen tres usos dels diferents espais exteriors:
 
 <!-- pàgina 33 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 
 <!-- Start of picture text -->
@@ -1192,9 +1133,7 @@ Les propostes descrites en els apartats anteriors s’han de concretar en uns pa
 
 <!-- pàgina 34 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 - Creació de nous edificis amb ús hoteler. Es planteja l’ampliació de l’ús hoteler que actualment s’hi dona a partir de la creació de 3 nous volums integrats en la topografia marcada per les feixes que configuren la parcel·la. En aquest cas es preveu la ubicació d’un màxim de 30 habitacions. 
 
@@ -1241,9 +1180,7 @@ S'estableix el següent calendari orientatiu o pla d’etapes:
 
 <!-- pàgina 35 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 - **Futures ampliacions** . Una vegada desenvolupats els primers projectes d’ampliació del conjunt es podrà avaluar el possible creixement fora els límits del PEU-LLE_4 Senilers, per incorporar usos complementaris. 
 
@@ -1299,9 +1236,7 @@ _a) Plans territorials sectorials relatius a equipaments o serveis._
 
 <!-- pàgina 36 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 - _b) Planejament urbanístic general i llurs revisions o modificacions, que comportin nova classificació de sòl urbà o urbanitzable._ 
 
@@ -1345,9 +1280,7 @@ Així doncs, tenint en compte que Lles de Cerdanya és un municipi amb una pobla
 
 <!-- pàgina 37 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 ## 4. NORMATIVA 
 
@@ -1389,9 +1322,7 @@ DOCUMENT 1: MEMÒRIA DOCUMENT 2 NORMES URBANÍSTIQUES DOCUMENT 3: PLÀNOLS D’I
 
 <!-- pàgina 38 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 ### DOCUMENT 5: ESTUDI AMBIENTAL 
 
@@ -1431,9 +1362,7 @@ Els cohabitatges es trobaran sota el règim de cooperativa d’habitatges en ces
 
 <!-- pàgina 39 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 integrats a les terrasses, en l’entorn sota la masia actual. Es permetrà un màxim de 30 habitacions. Es permetrà incorporar espais per a teràpies i formació, vinculades a l’ús com a SPA del conjunt hoteler. 
 
@@ -1479,9 +1408,7 @@ Pel que fa a l’ampliació, haurà d’integrar-se al volum actual pel que fa a
 
 <!-- pàgina 40 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 acollir l’ús hoteler, de manera que es faciliti la màxima continuïtat de les terrasses existents. El seu projecte haurà d’incorporar un estudi d’integració i impacte paisatgístic. 
 
@@ -1529,9 +1456,7 @@ acollir l’ús hoteler, de manera que es faciliti la màxima continuïtat de le
 
 <!-- pàgina 41 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 ### **TÍTOL III MESURES DE PROTECCIÓ AMBIENTAL** 
 
@@ -1579,9 +1504,7 @@ LLES DE CERDANYA
 
 <!-- pàgina 42 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 - f) Els criteris de jardineria que s’apliquin hauran de ser propers a la xerojardineria amb especies totalment adaptades a l’espai i amb baixos requeriments hídrics. 
 
@@ -1609,9 +1532,7 @@ LLES DE CERDANYA
 
 <!-- pàgina 43 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 ## 5. ESTUDI PAISATGÍSTIC 
 
@@ -1640,9 +1561,7 @@ La façana del Balneari de Senillers és un element característic del municipi 
 
 <!-- pàgina 44 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 _Béns urbanísticament protegits que sense complir les condicions deis anteriors, no havent estat objecte de declaració ni de catalogació, reuneixen valors històrics, artístics, estètics o tradicionals a considerar com a rellevants._ 
 
@@ -1671,9 +1590,7 @@ Font: elaboració pròpia
 
 <!-- pàgina 45 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 #### **5.2.3 NOUS VOLUMS D’ÚS HOTELER** 
 
@@ -1696,9 +1613,7 @@ Font: elaboració pròpia
 
 <!-- pàgina 46 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 ##### **Vista a vol d’ocell (realitzada amb dron o altre sistema)** 
 
@@ -1723,9 +1638,7 @@ Les possibilitats estudiades, tal i com es descriuen de manera més detallada pe
 
 <!-- pàgina 47 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 
 Accés en passera exterior sud de 150cm. Unifica els 4 balcons existents. 
@@ -1743,9 +1656,7 @@ Aquesta opció no tindrà impacte en la façana principal del balneari, i donada
 
 <!-- pàgina 48 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 
 Accés en passera exterior nord. 
@@ -1766,9 +1677,7 @@ Mantenint configuració actual interior i en façana.
 
 <!-- pàgina 49 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 Tot i que des del punt de vista de la qualitat espacial i usabilitat dels habitatges, la passera exterior a sud és l’opció que es valora més positivament, l’impacte visual de la proposta a la façana principal fa que s’hagi descartat aquesta possibilitat. 
 
@@ -1785,9 +1694,7 @@ Així doncs, **per preservar l’aspecte exterior de la façana existent, el pla
 
 <!-- pàgina 50 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 ##### **Plantes de les tres opcions admeses** 
 
@@ -1804,9 +1711,7 @@ Mantenint configuració actual interior i en façana.
 
 <!-- pàgina 51 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 #### **Millora de l’habitabilitat** 
 
@@ -1834,9 +1739,7 @@ Per reduir la transformació de la imatge de la masia des de l’entrada a l’e
 
 <!-- pàgina 52 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 **Vista de la nova façana est de la masia – entrada emplaçament** 
 
@@ -1861,9 +1764,7 @@ Per minimitzar la seva visió tant des de la vall com des del propi conjunt s’
 
 <!-- pàgina 53 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 - **Neteja i endreça de l’entorn** . Els nous volums s’ubicaran en espais sense ús estable actualment i en els quals s’instal·len usos temporals amb impacte en l’entorn. La normativa preveu en el seu article 13 Usos del sòl que caldrà “eliminar tots aquells elements i instal·lacions impròpies dins la finca que comportin una desendreça dels espais lliures. 
 
@@ -1881,9 +1782,7 @@ Font: elaboració pròpia
 
 <!-- pàgina 54 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 
 <!-- Start of picture text -->
@@ -1896,9 +1795,7 @@ Font: elaboració pròpia
 
 <!-- pàgina 55 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 ### **5.4 VALORACIÓ DE L’IMPACTE PAISATGÍSTIC** 
 
@@ -1937,9 +1834,7 @@ També comprovem que els impactes de cada sub-àmbit per separat també son posi
 
 <!-- pàgina 56 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 6. PLÀNOLS 
 
@@ -1947,9 +1842,7 @@ LLES DE CERDANYA
 
 <!-- pàgina 57 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 Annex 1 Diagnosi del Baneari de Sanillés **_Estudi històric i constructiu, aixecament gràfic i estudi de lesions estructurals_** 
 
@@ -1957,9 +1850,7 @@ Annex 1 Diagnosi del Baneari de Sanillés **_Estudi històric i constructiu, aix
 
 <!-- pàgina 58 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 ## Annex 2  Regulació del PEU-LLE-4 Senillers 
 
@@ -1967,9 +1858,7 @@ LLES DE CERDANYA
 
 <!-- pàgina 59 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 ## Annex 3 Fitxa cadastral 
 
@@ -1977,9 +1866,7 @@ LLES DE CERDANYA
 
 <!-- pàgina 60 -->
 
-PLA ESPECIAL URBANÍSTIC: LLE-4 SENILLERS 
 
-LLES DE CERDANYA 
 
 Annex 4  Master Plan global de la finca del Balneari Senillers. 
 

@@ -106,7 +106,6 @@ _____________________________________________________________________
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 3 -->
 
@@ -140,7 +139,6 @@ Article 5. Deures generals de convivència i civisme
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 4 -->
 
@@ -180,7 +178,6 @@ _____________________________________________________________________
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 5 -->
 
@@ -218,7 +215,6 @@ Les conductes tipificades com a infracció en el present capítol es fonamenten 
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 6 -->
 
@@ -258,7 +254,6 @@ Resta prohibit abandonar vehicles en un espai públic. Es considerarà que un ve
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 7 -->
 
@@ -302,7 +297,6 @@ _____________________________________________________________________
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 8 -->
 
@@ -334,7 +328,6 @@ _____________________________________________________________________
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 9 -->
 
@@ -380,7 +373,6 @@ _____________________________________________________________________
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 10 -->
 
@@ -412,7 +404,6 @@ CAPÍTOL VII PROTECCIÓ, CONSERVACIÓ I ÚS DELS CAMINS
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 11 -->
 
@@ -444,7 +435,6 @@ Aquestes limitacions o restriccions en l’ús comú general no generaran dret a
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 12 -->
 
@@ -486,7 +476,6 @@ h) Instal·lació de cartells, rètols o senyalització en els camins sense la p
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 13 -->
 
@@ -530,7 +519,6 @@ _____________________________________________________________________
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 14 -->
 
@@ -568,7 +556,6 @@ Els procediments de naturalesa sancionadora s’inicien sempre d’ofici per aco
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 15 -->
 
@@ -602,7 +589,6 @@ f. Indicació del dret a formular al·legacions i a l’audiència en el procedi
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 16 -->
 
@@ -642,7 +628,6 @@ _____________________________________________________________________
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 17 -->
 
@@ -688,7 +673,6 @@ _____________________________________________________________________
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 18 -->
 
@@ -738,7 +722,6 @@ Article 45. Tipificació de les infraccions
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 19 -->
 
@@ -780,5 +763,4 @@ _____________________________________________________________________
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 

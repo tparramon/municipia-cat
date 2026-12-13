@@ -75,7 +75,6 @@ Els jutges de pau i els seus substituts són elegits pel ple de l’ajuntament, 
 4. L’art. 102 de la LOPJ recull que poden ser nomenats jutges de pau, tant titular com substituts, els qui, encara que no siguin llicenciats en dret, reuneixin els requisits establerts en la LOPJ per a l’ingrés a la carrera judicial, i  no estiguin sotmesos a cap de les causes d’ incapacitat o d’incompatibilitat previstes per a l’exercici de les funcions judicials, llevat de l’ exercici de les activitats professionals o mercantils. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Luis Martin Montull - DNI ** (SIG) el dia 08/08/2023 a les 13:57:44 i Rosa Maria Berenguer Luaces - DNI ** (TCAT) el dia 10/08/2023 a les 10:50:18
 ```
 
@@ -104,7 +103,6 @@ Segons l’art. 7.2 del RJP, el certificat de l’acord adoptat per l’Ajuntame
 De conformitat amb l’art. 101.4 de la LOPJ i els  9 del RJP Si, una vegada escoltat el Ministeri Fiscal, la Sala de Govern del TSJCAT considera que la persona proposada per l’Ajuntament no reuneix les condicions exigides per la llei, serà aquesta mateixa Sala de Govern qui el designarà. En idèntics termes es procedirà quan en el termini de 3 mesos a comptar des que es produeixi la vacant en un Jutjat de Pau, l’Ajuntament no efectués la proposta de nomenament d’un/a Jutge/essa de Pau titular i quan l'ajuntament formuli únicament una proposta de jutge/essa de pau titular sense contemplar-ne la seva substitució.  En aquests casos la sala de govern pot reunir les dades i informes que estimi pertinents mitjançant el jutjat de primera instància i instrucció del partit o, si n'hi ha més d'un, del degà. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Luis Martin Montull - DNI ** (SIG) el dia 08/08/2023 a les 13:57:44 i Rosa Maria Berenguer Luaces - DNI ** (TCAT) el dia 10/08/2023 a les 10:50:18
 ```
 
@@ -137,7 +135,6 @@ La Sra. Alcaldessa respon que l'errada es va manifestar al abonar la primera nò
 El Sr. Joan Puig manifesta que no està d'acord en culpar la gestoria del suposat error al fixar el brut anual al ple anterior. I respecte a l'increment entén que les tasques que l'Alcadessa realitza al matí no són pròpies de l'Alcaldia. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Luis Martin Montull - DNI ** (SIG) el dia 08/08/2023 a les 13:57:44 i Rosa Maria Berenguer Luaces - DNI ** (TCAT) el dia 10/08/2023 a les 10:50:18
 ```
 
@@ -176,7 +173,6 @@ La normativa aplicable és:
 - d.  Llei Orgànica 5/1985, de 19 de juny, de Règim Electoral General (LOREG) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Luis Martin Montull - DNI ** (SIG) el dia 08/08/2023 a les 13:57:44 i Rosa Maria Berenguer Luaces - DNI ** (TCAT) el dia 10/08/2023 a les 10:50:18
 ```
 
@@ -217,7 +213,6 @@ El número de membres amb règim de dedicació exclusiva haurà de respectar els
 Pel que respecta al nombre de membres que podran gaudir de dedicació parcial, la Llei no el limita en cap cas, però en tot cas cal estar al que estableix l’art 75.2 de la LRBRL, que atribueix aquest dret als membres que ocupen un dels llocs definits en l’esmentat article, és a dir, Presidència o Vicepresidència, ostentin delegacions o desenvolupin tasques de responsabilitat que requereixen d’aquest tipus de dedicació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Luis Martin Montull - DNI ** (SIG) el dia 08/08/2023 a les 13:57:44 i Rosa Maria Berenguer Luaces - DNI ** (TCAT) el dia 10/08/2023 a les 10:50:18
 ```
 
@@ -256,7 +251,6 @@ Aquest límit no inclou ni les quotes de la Seguretat Social a càrrec de la Cor
 En qualsevol cas, per tal de determinar la retribució dels electes, s'han de valorar els imports de les compensacions econòmiques que pugui atorgar la Generalitat de Catalunya en base a la Resolució PRE/1096/2023, de 24 de març (DOGC núm. 8893, de 12.04.2023). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Luis Martin Montull - DNI ** (SIG) el dia 08/08/2023 a les 13:57:44 i Rosa Maria Berenguer Luaces - DNI ** (TCAT) el dia 10/08/2023 a les 10:50:18
 ```
 
@@ -287,7 +281,6 @@ Aquesta retribució es percebrà en  dotze pagues corresponents a les mensualita
 **Segon.-** Que s’estableixi el règim d’indemnitzacions per assistències a les sessions dels òrgans col·legiats que es detalla tot seguit: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Luis Martin Montull - DNI ** (SIG) el dia 08/08/2023 a les 13:57:44 i Rosa Maria Berenguer Luaces - DNI ** (TCAT) el dia 10/08/2023 a les 10:50:18
 ```
 
@@ -314,6 +307,5 @@ Secretari Interventor Alcaldessa
 Luis Martin Montull Rosa Maria Berenguer Luaces 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Luis Martin Montull - DNI ** (SIG) el dia 08/08/2023 a les 13:57:44 i Rosa Maria Berenguer Luaces - DNI ** (TCAT) el dia 10/08/2023 a les 10:50:18
 ```

@@ -85,7 +85,6 @@ cbdiT6cc-Gbb1-4did-b420-a26ae6ca0236 4 MUX 08/08/2023 10:32
 
 Aquest document és una còpia eledrònica autèntica del document original en suport paper.
 
-AJUNTAMENT DE BALENYA
 
 Qè AJUNTAMENT DE BALENYÀ
 
@@ -213,7 +212,6 @@ pl
 En
 3
 
-AJUNTAMENT DE BALENYA
 
 <!-- pàgina 4 -->
 
@@ -272,5 +270,4 @@ C. Pista, 2- 08550 BALENYÀ (BARCELONA) - TEL. 93 889 83 85 - AX 93 889 80 72 - 
 
 Aquest document és una còpia eledrònica autèntica del document original en suport paper.
 
-AJUNTAMENT DE BALENYA
 

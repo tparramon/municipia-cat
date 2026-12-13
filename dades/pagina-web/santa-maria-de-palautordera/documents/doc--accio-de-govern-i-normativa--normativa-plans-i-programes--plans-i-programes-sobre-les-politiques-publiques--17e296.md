@@ -66,7 +66,6 @@ Pla per a la mobilització d'habitatges buits / Programa dlnspecció 2015 - 2016
 
 Ajuntament de Santa Maria de Palautordera 2on ESBORRANY Marg2015 
 
-Ajuntament de Santa Maria de Palautordera 
 
 # PLA PER A LA MOBILITZACIÓ D'HABITATGES BUITS 
 
@@ -100,7 +99,6 @@ Pla per a la mobilització cThabitatges buits / Programa dlnspecció 2015 - 2016
 
 Ajuntament de Santa Maria de Palautorcfera 2on ESBORffANY Mars 2015 
 
-Ajuntament de Santa Maria de Palautordera 
 
 ## l. Incoació 
 
@@ -158,7 +156,6 @@ Pla per a la mobilització d'habitatges buits / Programa cTinspecció 2015 -2016
 
 Ajuntament de Santa Maria de Palautordera 2on ESBORRANY Mars 2015 
 
-Ajuntament de Santa Maria de Palautordera 
 
 Com en qualsevol procediment administratiu, cal donar 10 dies d'audiencia a 1'interessat ijustificar que els fets provats coincideixen amb la utilització anómala descrita a 1'article 41.1.a) de la Hel de dret a 1'habitatge 
 
@@ -194,7 +191,6 @@ Pla per a la mobilització d'habitatges buits / Programa dlnspecció 2015 - 2016
 
 Ajuntament de Santa Maria de Palautordera 2on ESBORRANY Marg2015 
 
-Ajuntament de Santa Maria de Palautordera 
 
 - 1) Col-laboració en situacions dlmpossibilitat económica de fer-ho per part del propietari, mitjanęant concessió de subvencions per a actuacions de rehabilitació d'habitatges desocupats (Generalitat de Catalunya) que es destinin a lloguer a traves de la borsa de mediació per al lloguer social de Santa Maria de Palautordera. 
 
@@ -230,7 +226,6 @@ Pla per a la mobilització d'habitatges buits / Programa dlnspecció 2015 - 2016
 
 Ajuntament de Santa Maria de Palautordera 2on ESBORRANY Marg2015 
 
-Ajuntament de Santa Maria de Palautordera 
 
 #### b) Borsa d'habitatges de lloguer Jove. 
 
@@ -272,7 +267,6 @@ Pla per a la mobilització d'habitatges buits / Programa dlnspecció 2015-2016 6
 
 Ajuntament de Santa Maria de Palautordera 2on ESBORRANY Marg 2015 
 
-Ajuntament de Santa Maria de Palautordera 
 
 ### 5.1 DURADA, FINALITAT, OBJECTE l CRITERIS DE PRIORITZACIÓ DEL PROGRAMA 
 
@@ -308,7 +302,6 @@ Pla per a la mobilització d'habitatges buits / Programa dlnspecció 2015 - 2016
 
 Ajuntament de Santa Maria de Palautordera 2on ESBORRANY Marg2015 
 
-Ajuntament de Santa Maria de Palautordera 
 
 En una segona fasę calcfra procedir a comprovar i actualitzar les dades de propietat i ocupació contingudes a l'expedient aixi com practicar inspeccions in situ. 
 
@@ -348,7 +341,6 @@ Pla per a la mobilització cfhabitatges byits / Programa dlnspecció 2015 - 2016
 
 Ajuntament de Santa Maria de Palautordera 2on ESBORRANY Mar? 2015 
 
-Ajuntament de Santa Maria de Palautordera 
 
 Wf**J^A**r 
 

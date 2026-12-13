@@ -84,7 +84,6 @@ N **ombre de regidors presents durant la votació** : 9 **Vots a favor:** 9
 
 ## **<u>2.- APROVACIÓ, SI ESCAU, DE LA PROPOSTA DE FIXACIÓ DE LES FESTES LOCALS DEL M UNI CI PI  DE  TO R À  PE R  A  L’ ANY  2021</u>** 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -120,7 +119,6 @@ La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Junts per Torà (J
 
 El Sr. Alcalde diu que les empreses volen que no caigui en pont o entre setmana, el dia 1 de setembre és el de sempre, i no s’ha fet un canvi d’impressions amb les empreses 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -154,7 +152,6 @@ _1. No es poden reconèixer altres beneficis fiscals en els tributs locals que e
 
 _2.  Les  lleis  per  les  quals  s’estableixin  beneficis  fiscals  en  matèria  de  tributs  locals  han  de determinar les fórmules de compensació que escaiguin; aquestes fórmules han de tenir en compte_ 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -184,7 +181,6 @@ _―Article 8è. Bonificacions de la quota Es considerarà una bonificació del 
 
 Atès l’anterior, es proposa al Ple de l’Ajuntament l’adopció dels següents **ACORDS:** 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -224,7 +220,6 @@ La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Junts per Torà (J
 
 El Sr. Felip DURAN i BLASI, regidor del grup municipal de Junts per Torà (JUNTS), diu que els veïns es queixaran sinó esta vigilat i creu que hi haurà problemes perquè la gent no és cívica. 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -266,7 +261,6 @@ La Sra. Mercè VALLS i QUEROL, diu que s’abstindran per la zona on s’ubicar�
 
 ## **S’aprova per  majoria absoluta** 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -298,7 +292,6 @@ _Atès que en l’art. 4.4 de l’Ordenança fiscal núm. 5, reguladora de l’i
 
 _―4. S’estableix una_ **_bonificació del 50%_** _sobre la quota de L’ impost sobre construccions, instal·lacions i obres, en les partides del pressupost presentat en que la construcció, instal·lació i obra sigui per incorporar sistemes per l’aprofitament tèrmic o elèctric de l’energia solar. L’aplicació_ 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -338,7 +331,6 @@ El Sr. Alcalde proposa aprovar la bonificació de tot l’ICIO perquè correspon
 
 La Sra. Laia CEREROLS i SALA, regidora del grup municipal de Junts per Torà (JUNTS), diu que això ho fan en altres municipis. 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -372,7 +364,6 @@ _1- Pel que fa a l'objecte del projecte:_
 
 _La  nostra  satisfacció  pel  projecte  de  dotar  a  Tora  d'un  espai  polivalent  especialment enfocat a afavorir la cohesió social i el desenvolupament sociocultural del municipi. Creiem_ 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -408,7 +399,6 @@ _En data 30 de gener de 2020, es presenta escrit d’al·legacions a la memòria
 
 - **_Es desestima l’al·legació_** _._ 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -444,7 +434,6 @@ _Atès tot l’exposat, es proposa al Ple, l’adopció dels següents_ **_ACORD
 
 **_PRIMER.-_** _Desestimar les al·legacions presentades, conjuntament per l’Associació del Patrimoni Artístic i Cultural de Torà, l’Associació de dones Toraneses i l’Associació de Joves de Torà, en relació a la memòria valorada de les obres per la Rehabilitació edifici sociocultural al municipi de Torà redactada pels serveis tècnics del Consell Comarcal de la Segarra, pels motius expressats en l’informe de l’arquitecte dels Serveis tècnics del Consell Comarcal de la Segarra, de data 23 de març de 2020 i que es reprodueix la part corresponent, en l’antecedent d’aquest acord._ 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -468,7 +457,6 @@ El Sr. Alcalde diu que es comunicarà un cop estigui aprovat per l’òrgan comp
 
 La Sra. M. Angeles LOUZAN i VÁZQUEZ, regidora del grup municipal d’Esquerra Republicana de Catalunya – Acord Municipal (ERC-AM), diu que és correcte desestimar les al·legacions però això no vol dir que no es tindran en compte. 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -510,7 +498,6 @@ La Sra. Mercè VALLS i QUEROL, portaveu del  grup municipal de Junts per Torà (
 
 El Sr. Alcalde diu que són una sèrie de requisits que s’havien de complir per obrir de nou la llar d’infants i la directora havia d’elaborar i informar  favorablement el Pla per complir cadascun dels requisits imposats pel Departament d’ Ensenyament. 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -548,7 +535,6 @@ El Tribunal Superior de Justícia ha resolt el fons de l’assumpte i ve a dir q
 
 La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Junts per Torà (JUNTS), demana disposar d’una còpia de la sentència del Tribunal Superior de Justícia de Catalunya. El Sr. Alcalde diu que es farà arribar a tots els regidors. 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -582,7 +568,6 @@ La Sra. Isabel TORRES CRESPO, portaveu del grup municipal d’Endavant Torà- Pr
 
 Seguidament el Sr. Alcalde i la La Sra. Isabel TORRES CRESPO, portaveu del grup municipal d’Endavant Torà- Primàries Catalunya ( PRIMÀRIES) expliquen la gestió de la Residència durant aquest període. 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 17 -->
 
@@ -624,5 +609,4 @@ Essent les 23:50 h  es donen per finalitzades les intervencions dels regidors.
 
 Essent les 23:55 h es donen per finalitzades les intervencions del públic. 
 
-Pl. del Vall, 1 - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

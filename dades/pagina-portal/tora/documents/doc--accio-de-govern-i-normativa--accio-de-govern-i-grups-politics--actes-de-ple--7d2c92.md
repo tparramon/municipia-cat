@@ -84,7 +84,6 @@ S’aprova per unanimitat dels assistents.
 
 **_Acord:_** _Quedar assabentats de la Resolució d’alcaldia núm. 121/2018 de data 30 de juliol de 2018, el text de la qual és el següent:_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -127,7 +126,6 @@ _Elaborada la liquidació del pressupost de l’exercici 2017 s’obté, a 31 de
 |_+ pagaments realitzats pendents d’aplicació definitiva_|_0,00_|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -164,7 +162,6 @@ _3. L’article 93.2 del RD 500/90 determina que, com a conseqüència de la liq
 
 _4. L’article 165.1 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les hisendes locals, estableix que el pressupost general atendrà el compliment del principi d’estabilitat._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -190,7 +187,6 @@ En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d�
 
 La secretària efectua una explicació de la liquidació. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -223,7 +219,6 @@ S’adjunta la relació de decrets pendents de donar-ne compte al Ple:
 |117/2018|23/07/2018|Contractació de personal laboral temporal per urgència d'empleats<br>públics per a l'Ajuntament ( cobertura de vacances personal de la|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -259,7 +254,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 # **Intervencions i opinions:** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -297,7 +291,6 @@ Seguidament s’informa del període mig de pagament de l’Ajuntament de Torà 
 
 El període mig de pagament 2n. TRIM. 2018 **:  8,37 dies** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -323,7 +316,6 @@ _El Text refós de la Llei de carreteres (Decret Legislatiu 2/2009), a l’artic
 
 - _b) Xarxa comarcal: és la que serveix de suport al trànsit generat entre les capitals comarcals i els principals municipis i nuclis de població i activitat de la mateixa comarca o de comarques limítrofes, al trànsit generat entre cadascun d'aquests centres i a la connexió d'aquests nuclis amb itineraris de la xarxa bàsica._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -353,7 +345,6 @@ _Entre els camins municipals que reuneixen el requisit establert per l’article
 
 **_(*)_** _Municipis on no hi ha cap nucli que tingui accés per una carretera inclosa a la xarxa._ **_(**)_** _Municipis on no hi ha cap carretera inclosa a les xarxes que passi pel terme municipal._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -377,7 +368,6 @@ _Com dèiem més amunt, és requisit previ per a la integració d'aquestes vies 
 
 _Considerem que la solució més ràpida i efectiva a aquesta problemàtica, compatible amb l’elaboració dels Plans Zonals, seria que el Departament de Territori i Sostenibilitat de la Generalitat de Catalunya assumís la redacció dels projectes i l’execució de les obres necessàries per a que els camins municipals que compleixin el requisit establert a l’article 4.1.b del reglament de carreteres s’adeqüessin als criteris tècnics proposats pel mateix Departament. En aquest sentit cal destacar que el 26 de juliol de 2018 Diputació de Lleida va aprovar, per unanimitat dels presents, una moció on es proposava una solució d’aquest tipus per a una quinzena de vies de la_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -403,7 +393,6 @@ El Sr. Josep M. ALSINA i SIMÓ, portaveu del grup municipal de Independents per 
 
 El Sr. Alcalde afegeix que inclòs els ofereixen més serveis i gratuïts com és l’assistència de tècnics i en canvi aquí els hem de pagar al Consell Comarcal. Respecte la moció, diu que està adaptada a cada municipi, i en aquest cas és el camí d’Ardèvol, es basa en què el nucli més poblat del municipi de Pinós és Ardèvol i diu que hauria d’estar connectat per carretera. En le’scrit 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -439,7 +428,6 @@ El Sr. Rubèn PASTOR i TOMÀS, regidor del grup municipal de Convergència i Uni
 
 El Sr. Alcalde diu que torna a haver-hi moltes dificultats per trobar orquestres que estiguin lliures, sobretot si la festa major cau en dissabte o diumenge, i com que l’any vinent la festa major de 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -465,5 +453,4 @@ Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU
 
 Essent les 22:45 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

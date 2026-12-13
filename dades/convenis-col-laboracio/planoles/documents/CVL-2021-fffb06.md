@@ -73,9 +73,7 @@ Dins de les funcions d’arquitecte municipal es prioritzaran la redacció d’i
 
 <u>Quart. Obligacions de l’Ajuntament de Planoles</u> 
 
-Consell Comarcal del Ripollès · NIF: P6700004B 
 
-Carrer del Progrés, 22 · 17500 Ripoll · ripolles.cat · 972 70 32 11 · FAX 972 70 26 54 · ccripolles@ripolles.cat
 
 <!-- pàgina 3 -->
 
@@ -105,9 +103,7 @@ Aquest conveni serà vigent a partir de la data de la seva signatura. La vigènc
 
 <u>Setè. Modificació del conveni</u> 
 
-Consell Comarcal del Ripollès · NIF: P6700004B 
 
-Carrer del Progrés, 22 · 17500 Ripoll · ripolles.cat · 972 70 32 11 · FAX 972 70 26 54 · ccripolles@ripolles.cat
 
 <!-- pàgina 4 -->
 
@@ -147,9 +143,7 @@ La base jurídica que legitima el tractament de les dades personals és la forma
 
 Les dades es conservaran durant el temps necessari per a complir amb la finalitat per a la qual es van recaptar i per a determinar les possibles responsabilitats que es poguessin derivar d'aquesta finalitat i del tractament de les dades, a més dels períodes establerts en la normativa d'arxius i documentació. 
 
-Consell Comarcal del Ripollès · NIF: P6700004B 
 
-Carrer del Progrés, 22 · 17500 Ripoll · ripolles.cat · 972 70 32 11 · FAX 972 70 26 54 · ccripolles@ripolles.cat
 
 <!-- pàgina 5 -->
 
@@ -174,6 +168,4 @@ Aquest conveni té naturalesa administrativa, sotmetent-se les parts als òrgans
 |Ajuntament de Planoles|Consell Comarcal del Ripollès|
 
 
-Consell Comarcal del Ripollès · NIF: P6700004B 
 
-Carrer del Progrés, 22 · 17500 Ripoll · ripolles.cat · 972 70 32 11 · FAX 972 70 26 54 · ccripolles@ripolles.cat

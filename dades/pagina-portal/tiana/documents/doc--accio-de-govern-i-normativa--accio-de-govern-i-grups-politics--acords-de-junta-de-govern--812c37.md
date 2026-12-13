@@ -84,7 +84,6 @@ Aprovar, a petició de la Regidoria de Drets Socials, la liquidació corresponen
 
 <!-- pàgina 3 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 4182/2025. CONTRACTACIONS. SERVEIS DE GESTIÓ DE LA DEIXALLERIA MUNICIPAL** 
 
@@ -98,7 +97,6 @@ Quart. Designar al tècnic de medi ambient responsable del contracte.
 
 Cinquè. Notificar aquest acord a totes les empreses candidates que han participat en el procediment. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 3959/2026. DESPESA. XERRADA INFORMATIVA EN EL MARC DEL BUM FEST** 
 
@@ -114,7 +112,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260009460. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 3110/2026. DESPESA. SUBSTITUCIÓ DE L’OMBRATGE DELS PARCS INFANTILS I DE LA PISTA ESCOLA TIZIANA** 
 
@@ -126,7 +123,6 @@ Tercer. Designar Lorena Soriano, Arquitecta municipal, responsable del contracte
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-9471. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.-  EXPEDIENT 4215/2026.  DESPESA. RELACIÓ DE FACTURES** 
 
@@ -144,7 +140,6 @@ els termes que consten a l’informe d’intervenció. (Exp. 4215/2026).
 
 - Aprovar la relació comptable de factures F-2026-93 comprensiva de 3 fulls per un import de 6.795,36 euros, que correspon a factures de ENDESA ENERGIA S.L., en els termes que consten a l’informe d’intervenció. (Exp. 4215/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 3446/2026. LLICÈNCIA DE PRIMERA OCUPACIÓ AL PASSEIG VILESA, XX** 
 
@@ -170,7 +165,6 @@ Segon.- La llicència resta condicionada al compliment dels següents requisits:
 
 Tercer.- Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 3000/2026. LLICÈNCIA DE PRIMERA OCUPACIÓ AL C. NEUS CATALÀ, XX** 
 
@@ -194,7 +188,6 @@ Segon.- La llicència resta condicionada al compliment dels següents requisits:
 
 Tercer.- Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 6
 
@@ -222,7 +215,6 @@ Segon.- La llicència resta condicionada al compliment dels següents requisits:
 
 Tercer.- Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **10.- EXPEDIENT 3294/2026. LLICÈNCIA DIVISIÓ HORITZONTAL AL C. SANT DOMÈNEC, XX** 
 
@@ -242,7 +234,6 @@ Quart. Recordar que, als efectes de la formalització notarial i registral i, si
 
 Cinquè. Notificar la resolució a la persona interessada i al seu representant, amb expressió dels recursos procedents. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 3634/2026. LLICÈNCIA D'OBRES PER FER UN GUAL AL CARRER POMPEU FABRA, XX** 
 
@@ -268,7 +259,6 @@ Ordenança Fiscal 5 ICIO (4%): 80,00€.
 
 Ordenança Fiscal 23 Taxa de llicència urbanística (1%): 20,00€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 3476/2026. LLICÈNCIA PER TALLAR UNA PALMERA AL C. SANT DOMENEC, XX** 
 
@@ -286,7 +276,6 @@ El dipòsit previ serà retingut com a garantia. El termini per efectuar la repo
 
 Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 9
 
@@ -300,7 +289,6 @@ Segon. Autoritzar l’ocupació d’un espai de 3x3 metres, amb tendal, una taul
 
 Tercer. Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 4357/2026. AUTORITZACIÓ PER INSTAL·LAR UNA PARADA INFORMATIVA DEL PARTIT ALIANÇA CATALANA AL PARC SALVADOR ESPRIU (24 D'OCTUBRE)** 
 
@@ -310,7 +298,6 @@ Segon. Autoritzar l’ocupació d’un espai de 3x3 metres, amb tendal, una taul
 
 Tercer. Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **15.- EXPEDIENT 4358/2026. AUTORITZACIÓ PER INSTAL·LAR UNA PARADA INFORMATIVA DEL PARTIT ALIANÇA CATALANA AL PARC SALVADOR ESPRIU (31 D'OCTUBRE)** 
 
@@ -326,7 +313,6 @@ Segon. Autoritzar l’ocupació d’un espai de 3x3 metres, amb tendal, una taul
 
 Tercer. Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 4359/2026. AUTORITZACIÓ PER INSTAL·LAR UNA PARADA INFORMATIVA DEL PARTIT ALIANÇA CATALANA AL PARC MASCARÓ (7 DE NOVEMBRE)** 
 
@@ -374,7 +360,6 @@ Cinquè. Publicar aquesta convocatòria al tauler d’anuncis de la seu electrò
 
 <!-- pàgina 13 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **18.- EXPEDIENT 2953/2025. LLICÈNCIA URBANÍSTICA A L'AV. CREU DE TERME, XX** 
 
@@ -432,7 +417,6 @@ Fiances art.16 OME Aval elements urbanístics públics malmesos: 24.398,00€
 
 Obligacions derivades del planejament 10% del increment de l’aprofitament urbanístic: 1.806,51€ 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 I no havent més assumptes a tractar, s’aixeca la sessió a les nou-i-vint-i-cinc minuts, i s’estén la present acta que jo, el secretari, certifico. 
 

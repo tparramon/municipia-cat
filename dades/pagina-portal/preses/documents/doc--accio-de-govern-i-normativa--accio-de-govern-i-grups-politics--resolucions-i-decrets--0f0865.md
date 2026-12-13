@@ -28,9 +28,7 @@ SIGNATURES 1.- Rafael Berga Vayreda - DNI (TCAT) (Secretari - Interventor), 31/1
 
 <!-- pàgina 2 -->
 
-REFERÈNCIA 1046-000016-2020 
 
-DOCUMENT DEC 
 
 Codi Segur de Verificació: 22fffc48-d8bc-4155-9150 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2020_10274802 Data d'impressió: 11/01/2021 10:46:13 Pàgina 1 de 1 
 
@@ -38,9 +36,7 @@ Codi Segur de Verificació: 22fffc48-d8bc-4155-9150 <mark>-</mark> Origen: Admin
 
 <!-- pàgina 3 -->
 
-REFERÈNCIA 1046-000015-2020 
 
-DOCUMENT DEC 
 
 Codi Segur de Verificació: 85cd5612-c2dc-4b75-be65 Origen: Administració Identificador document original: ES_L01081000_2020_10120996 Data d'impressió: 11/01/2021 10:46:14 Pàgina 1 de 2 
 
@@ -48,9 +44,7 @@ Codi Segur de Verificació: 85cd5612-c2dc-4b75-be65 Origen: Administració Ident
 
 <!-- pàgina 4 -->
 
-REFERÈNCIA 1046-000015-2020 
 
-DOCUMENT DEC 
 
 CONTRACTACIÓ 
 

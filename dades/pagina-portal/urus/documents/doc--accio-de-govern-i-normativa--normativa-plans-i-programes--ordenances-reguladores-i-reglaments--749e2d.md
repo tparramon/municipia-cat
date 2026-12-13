@@ -78,9 +78,7 @@ d’ **URÚS**
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 #### **Capítol I. Disposicions generals** 
 
@@ -124,9 +122,7 @@ d’ **URÚS**
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 2. Les tasques d’execució funerària són prioritàries davant de les tasques de manteniment, jardineria i conservació. 
 
@@ -162,9 +158,7 @@ L’Ajuntament d’Urús ha de garantir la prestació adequada del servei, mitja
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 identificables, atès que a cada bossa hi figuren inscrites la data i la sepultura d’on provenen, fins que un cop fosa la bossa les restes que conté queden apilades juntament amb la resta. 
 
@@ -194,9 +188,7 @@ El dret funerari implica l’atribució a la persona titular de l'ús temporal e
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 #### **Article 10. Títol de concessió** 
 
@@ -228,9 +220,7 @@ Transcorregut aquest termini, i sense causes que en justifiquin la pròrroga, s�
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 - _b)_ Si un cadàver és inhumat en una sepultura de la qual el termini que manca per a la fi de la concessió és inferior a l’establert legalment per al trasllat o remoció de cadàvers, el termini esmentat s’ha de prorrogar excepcionalment per un període de tres anys des de la data d’inhumació del cadàver, segons es tracti de casos normals o de malalties infeccioses, respectivament. 
 
@@ -290,9 +280,7 @@ Un cop declarada l’extinció del dret funerari motivada per qualsevol supòsit
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 #### **Article 17. Retorn del dret funerari** 
 
@@ -326,9 +314,7 @@ D’acord amb el Reglament de policia sanitària mortuòria, s’entén per cad�
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 - _a)_ Acreditació de forma suficient del fet de poder fer ús d’una sepultura determinada, mitjançant una de les formes següents: 
 
@@ -370,9 +356,7 @@ El trasllat d’un cadàver o de despulles cadavèriques d’una sepultura a una
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 #### **Article 23. Sepultures de beneficència** 
 
@@ -406,9 +390,7 @@ _Segona_ . L’Ajuntament pot efectuar l’explotació del servei del cementiri 
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 accepció més àmplia, i s’ha d’actuar de manera coordinada amb els serveis funeraris sense perjudici de la gestió unificada, quan les circumstàncies així ho aconsellin. 
 

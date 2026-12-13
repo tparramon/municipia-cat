@@ -44,7 +44,6 @@ JGL260122
 
 <!-- pàgina 2 -->
 
-JGL260122 
 
 # **<mark>ESPORTIU MUNICIPAL I NOVA LICITACIÓ.</mark>** 
 
@@ -72,7 +71,6 @@ JGL260122
 
 <!-- pàgina 3 -->
 
-JGL260122 
 
 DESEMBRE de  2021, concepte d'ingrés _311-02 "Taxa serveis treballadora familiar"_ , per un import de  VUIT-CENTS NORANTATRES EUROS AMB DOTZE cèntims, (893,12 euros)  d'acord amb l'informe favorable d'intervenció. (Exp. 465/21) 
 
@@ -96,7 +94,6 @@ DESEMBRE de  2021, concepte d'ingrés _311-02 "Taxa serveis treballadora familia
 
 <!-- pàgina 4 -->
 
-JGL260122 
 
 **510,00** euros per l'ajut de tractament psicòlogic de fill menor. (Exp.100/2022) 
 
@@ -123,7 +120,6 @@ Per tal d'obtenir la bonificació de l'IBI, caldrà presentar al finalitzar les 
 
 <!-- pàgina 5 -->
 
-JGL260122 
 
 qual necessita obrir una rasa de 0.4m d'ample x 1m de profunditat a Doctor Mascaró, 23 A, segons documentació presentada. 
 
@@ -154,7 +150,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 6 -->
 
-JGL260122 
 
 <mark>en paviments de formigó i asfalt.</mark> 
 
@@ -179,7 +174,6 @@ Es sotmet a votació la urgència d’incloure els temes següents, essent aprov
 
 <!-- pàgina 7 -->
 
-JGL260122 
 
 **5.- APROVACIÓ DE L'EXPEDIENT DE CONTRACTACIÓ DE SUBMINISTRAMENTS DE LA RENOVACIÓ DE LES LLICÈNCIES DE SOFTWARE ANTIVIRUS PER A L'AJUNTAMENT .** 
 
@@ -200,7 +194,6 @@ Atès que, d’acord amb el disposat per l’article 122 de la LCSP, procedeix l
 
 <!-- pàgina 8 -->
 
-JGL260122 
 
 regir la contractació del servei, prèviament a l’autorització de la despesa o conjuntament amb ella. 
 
@@ -220,7 +213,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 9 -->
 
-JGL260122 
 
 la LCSP per a que en el termini de cinc dies hàbils es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
@@ -246,7 +238,6 @@ En conseqüència, s'adopta la present resolució
 
 <!-- pàgina 10 -->
 
-JGL260122 
 
 DE 9.315,00€ més IVA (5.060€ consell infants) + (4.255 consell adolescents), de conformitat amb l’oferta presentada per registre en de data 19 DE GENER A LA REGIDORIA D’EDUCACIÓ TAL I COM MARCAVA LA CONVOCATÒRIA. 
 
@@ -270,7 +261,6 @@ Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assis
 
 <!-- pàgina 11 -->
 
-JGL260122 
 
 <mark>aprovar un nou expedient de contractació amb la documentació rectificada.</mark> 
 
@@ -320,7 +310,6 @@ JGL260122
 
 <!-- pàgina 13 -->
 
-JGL260122 
 
 **<mark>Tercer.</mark>** <mark>Aprovar els Plecs de clàusules administratives particulars, així com els Plecs de prescripcions tècniques que, juntament amb l'informe justificatiu de la necessitat del contracte, hauran de regir la present licitació.</mark> 
 
@@ -336,7 +325,6 @@ JGL260122
 
 <!-- pàgina 14 -->
 
-JGL260122 
 
 <mark>Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assistents.</mark> 
 

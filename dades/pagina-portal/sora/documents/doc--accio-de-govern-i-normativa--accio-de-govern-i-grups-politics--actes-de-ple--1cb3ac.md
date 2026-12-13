@@ -136,13 +136,11 @@ AJUNTAMENT DE SORA
 
 - **F. TORN OBERT DE PARAULES, PRECS I PREGUNTES** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 3
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2026/1_ACTA PLE EXTRAORDINARI 22 DESEMBRE_30012026** 
 
@@ -197,13 +195,11 @@ S’ha donat compte dels assumptes d’actualitat d’Alcaldia.
 
 ##### **C. TEMES ORDINARIS** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 4
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2026/1_ACTA PLE EXTRAORDINARI 22 DESEMBRE_30012026** 
 
@@ -262,13 +258,11 @@ ESTAT
 
 - Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text refós de la Llei municipal i de règim local de Catalunya (TRLMC). 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 5
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2026/1_ACTA PLE EXTRAORDINARI 22 DESEMBRE_30012026** 
 
@@ -329,7 +323,6 @@ _1. Llevat dels casos que preveu l’article 59.1 d’aquesta Llei, les entitats
 
 _2. Respecte dels impostos que preveu l’article 59.1, els ajuntaments que decideixin fer ús de les facultats que els confereix aquesta Llei a fi fixar els elements necessaris per determinar les quotes tributàries respectives, han d’acordar l’exercici d’aquestes facultats, i aprovar les ordenances fiscals oportunes._ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 6
 
@@ -392,7 +385,6 @@ _2. Les entitats locals han de publicar, en tot cas, els anuncis d’exposició 
 
 _3. Finalitzat el període d’exposició pública, les corporacions locals han d’adoptar els_ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 7
 
@@ -455,13 +447,11 @@ _a) Per la Constitució_
 
 _b) Pels tractats o convenis internacionals que continguin clàusules de naturalesa tributària i, en particular, pels convenis per evitar la doble imposició, en els termes que preveu l'article 96 de la Constitució._ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 8
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2026/1_ACTA PLE EXTRAORDINARI 22 DESEMBRE_30012026** 
 
@@ -527,7 +517,6 @@ _j) Les obligacions entre particulars resultants dels tributs._
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2026/1_ACTA PLE EXTRAORDINARI 22 DESEMBRE_30012026** 
 
@@ -600,13 +589,11 @@ Per tot allò exposat, en ús de les facultats conferides legalment, proposo al 
 
 **SEGON.- PUBLICAR** el text íntegre de les ordenances a l’anunci del Butlletí oficial de la Província, a l’e-tauler i al Portal de Transparència de l’Ajuntament de Sora. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 10
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2026/1_ACTA PLE EXTRAORDINARI 22 DESEMBRE_30012026** 
 
@@ -659,13 +646,11 @@ El document ha estat signat per :
 
 **INTERVENCIONS:** No consten 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 11
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2026/1_ACTA PLE EXTRAORDINARI 22 DESEMBRE_30012026** 
 
@@ -732,13 +717,11 @@ El document ha estat signat per :
 
 **SEGON.- FACULTAR** l’Alcalde-President perquè, en representació de l’Ajuntament, signi electrònicament la minuta de pròrroga del conveni, així com qualsevol altre document necessari per a la seva plena eficàcia. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 12
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2026/1_ACTA PLE EXTRAORDINARI 22 DESEMBRE_30012026** 
 
@@ -799,13 +782,11 @@ ESTAT
 
 I. Per disposició de l’article 22.2.i de la Llei 7/1985, de 2 d’abril, reguladora de les bases del règim local, correspon al Ple de l’Ajuntament: 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 13
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2026/1_ACTA PLE EXTRAORDINARI 22 DESEMBRE_30012026** 
 
@@ -858,7 +839,6 @@ No consten.
 
 No consten. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 14
 
@@ -895,7 +875,6 @@ Ho certifico i en dono fe, el Secretari-Interventor, Arnau Bonell i López Visti
 
 Sora, a la data i hora que resten enregistrades a la diligència de signatura electrònica del document. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 15
 

@@ -76,11 +76,8 @@ Quan una sola finca registral i/o cadastral estigui dividida físicament en dive
 
 2. Una vegada s'hagi establert i funcioni el servei esmentat, les quotes s'acreditaran el primer dia de cada any natural i el període impositiu comprendrà l’any natural, excepte en els supòsits d’inici o cessament en la recepció del servei; en aquest cas el període impositiu s’ajustarà a aquesta circumstància. 
 
-Carrer Església nº 2 Els Guiamets 43777 Telèfon/Fax 977 413110 
 
-NIF: P4307100J 
 
-a/e: aj.guiamets@altanet.org Nº Registre Entitats Locals 4307050006
 
 <!-- pàgina 3 -->
 
@@ -110,11 +107,8 @@ El cobrament de les quotes s'efectuarà semestralment, en el període que aprovi
 
 1. Són subjectes passius contribuents de la taxa, el fet imposable de la qual es defineix a l’article 8 d’aquesta Ordenança,  les persones físiques o jurídiques i les entitats a què es refereix l'article 35.4 de la Llei General Tributària que: 
 
-Carrer Església nº 2 Els Guiamets 43777 Telèfon/Fax 977 413110 
 
-NIF: P4307100J 
 
-a/e: aj.guiamets@altanet.org Nº Registre Entitats Locals 4307050006
 
 <!-- pàgina 4 -->
 
@@ -142,11 +136,8 @@ Per a exercicis successius, aquest acreditament s’haurà d’efectuar abans de
 
 2. A aquest efecte, s'aplicarà la tarifa següent: 
 
-Carrer Església nº 2 Els Guiamets 43777 Telèfon/Fax 977 413110 
 
-NIF: P4307100J 
 
-a/e: aj.guiamets@altanet.org Nº Registre Entitats Locals 4307050006
 
 <!-- pàgina 5 -->
 
@@ -177,7 +168,6 @@ Quan diferents finques registrals i/o cadastrals s’uneixin físicament per des
 
 Quan una sola finca registral i/o cadastral estigui dividida físicament en diverses unitats, es tributarà independentment per cada local comercial diferenciat. 
 
-Carrer Església nº 2 Els Guiamets 43777 Telèfon/Fax 977 413110 
 
 NIF: P4307100J a/e: aj.guiamets@altanet.org Nº Registre Entitats Locals 4307050006
 
@@ -205,11 +195,8 @@ El cobrament de les quotes s'efectuarà semestralment, en el període que aprovi
 
 Pel que respecta a les infraccions i sancions tributàries que, en relació a les taxes regulades en aquesta Ordenança, resultin procedents, s’aplicarà el que disposa la Llei General Tributària i l’Ordenança General. 
 
-Carrer Església nº 2 Els Guiamets 43777 Telèfon/Fax 977 413110 
 
-NIF: P4307100J 
 
-a/e: aj.guiamets@altanet.org Nº Registre Entitats Locals 4307050006
 
 <!-- pàgina 7 -->
 
@@ -237,11 +224,8 @@ Les infraccions es classifiquen en lleus, greus i molt greus.
 
 a. Infraccions **<u>lleus</u>** 
 
-Carrer Església nº 2 Els Guiamets 43777 Telèfon/Fax 977 413110 
 
-NIF: P4307100J 
 
-a/e: aj.guiamets@altanet.org Nº Registre Entitats Locals 4307050006
 
 <!-- pàgina 8 -->
 
@@ -301,11 +285,8 @@ En la graduació de la sanció es tindran en compte:
 
 A més de la sanció econòmica, l’Ajuntament podrà imposar: 
 
-Carrer Església nº 2 Els Guiamets 43777 Telèfon/Fax 977 413110 
 
-NIF: P4307100J 
 
-a/e: aj.guiamets@altanet.org Nº Registre Entitats Locals 4307050006
 
 <!-- pàgina 9 -->
 
@@ -327,9 +308,6 @@ La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació
 
 # **Joaquim Martínez Castellví** 
 
-Carrer Església nº 2 Els Guiamets 43777 Telèfon/Fax 977 413110 
 
-NIF: P4307100J 
 
-a/e: aj.guiamets@altanet.org Nº Registre Entitats Locals 4307050006
 

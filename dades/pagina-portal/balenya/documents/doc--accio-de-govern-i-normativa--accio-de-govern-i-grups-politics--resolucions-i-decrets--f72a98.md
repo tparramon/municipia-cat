@@ -88,7 +88,6 @@ Segon.- NOTIFICAR la present resolució als membres regidors del Ple de la corpo
 
 Signat electrònicament. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -179,7 +178,6 @@ RESOLC:
 
 **Tercer.- DONAR COMPTE** d’aquest Decret en el proper ple. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -216,7 +214,6 @@ RESOLC:
 
 **Segon.- ORDENAR** fer efectiu el seu pagament en la forma interessada 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 9 -->
 
@@ -284,7 +281,6 @@ Segon.- NOTIFICAR la present resolució als membres regidors de la Junta de Gove
 
 Signat electrònicament. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 12 -->
 
@@ -373,7 +369,6 @@ _*Per motius d’antiguitat hi pot haver persones amb una distribució diferent_
 
 ## Signat electrònicament 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 16 -->
 
@@ -761,7 +756,6 @@ Havent-se exposat al públic els acords del Ple durant el termini de trenta dies
 
 **Segon** : Publicar l’anunci de la seva aprovació definitiva al Butlletí Oficial de la Província de Barcelona i al tauler d’edictes electrònic de l’Ajuntament de Balenyà, 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 34 -->
 
@@ -784,7 +778,6 @@ RESOLC:
 
 **Segon.-** Notificar el present acord a l’IE Carles Capdevila. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 35 -->
 
@@ -815,7 +808,6 @@ Vist que la proposta ha estat informada favorablement per la Secretaria municipa
 
 Vist que la proposta ha estat objecte de negociació amb les organitzacions sindicals més representatives, per aplicació d'allò disposat als articles 36.3 i 37.1.c) i 37.1.l) del Reial Decret Legislatiu 5/2015, de 30 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut Bàsic de l'Empleat Públic -TREBEP-. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 36 -->
 
@@ -845,7 +837,6 @@ Convocatòria excepcional d’estabilització (places ocupades anteriors a 1 de 
 
 **TERCER.- COMUNICAR** l’oferta pública d’ocupació a la DGAL i a les Juntes de personals o seccions sindicals, així com a la Delegació del Govern de l’Estat a Barcelona. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 37 -->
 
@@ -864,7 +855,6 @@ RESOLC:
 
 **Segon.- ORDENAR** fer efectiu el seu pagament en la forma interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 38 -->
 
@@ -883,7 +873,6 @@ RESOLC:
 
 **Segon.- ORDENAR** fer efectiu el seu pagament en la forma interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 39 -->
 
@@ -1120,7 +1109,6 @@ Segon.- NOTIFICAR la present resolució als membres regidors de la Junta de Gove
 
 Signat electrònicament. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 51 -->
 
@@ -1143,7 +1131,6 @@ Per tot l’exposat,
 
 Primer. Aprovar les bases reguladores que figuren en l’annex d’aquesta resolució i convocar el procés d’estabilització, mitjançant el sistema selectiu excepcional de 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 52 -->
 
@@ -1175,7 +1162,6 @@ Escala: Administració general.
 
 Grup: A2 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 53 -->
 
@@ -1221,7 +1207,6 @@ Les **<u>funcions</u>** a desenvolupar són les següents:
 
 - Planificar, programar, redactar, executar i avaluar conjuntament amb la regidoria i el CEM el Projecte Educatiu de Poble. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 54 -->
 
@@ -1277,7 +1262,6 @@ Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –
 
 ## **3. Requisits generals de participació:** 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 55 -->
 
@@ -1305,7 +1289,6 @@ Aquest coneixement s’acreditarà de la manera següent:
 
 - La documentació acreditativa d'estar en possessió del certificat de coneixements de llengua catalana de nivell  C1 (nivell de suficiència de català) de la Secretaria de Política Lingüística, o equivalent. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 56 -->
 
@@ -1335,7 +1318,6 @@ Els/les aspirants que no comptin amb el certificat o títols esmentats, hauran d
 
 4.1 La sol·licitud per prendre part en el procés selectiu s’ha de presentar per registre general, és una instància genèrica disponible a la web de l’Ajuntament <u>http://www.balenya.cat/ (dins de Seu Electrònica, dins de tràmits i gestions). I s’ha</u> d’annexar la documentació que es detalla al llarg d’aquestes bases. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 57 -->
 
@@ -1377,7 +1359,6 @@ D’acord amb les següents especificacions:
 
 1) La valoració dels serveis prestats en l’Administració pública i ens instrumentals del sector públic, en virtut d’un nomenament o d’un contracte de naturalesa laboral, es farà a través de la certificació de la Secretaria o de l’òrgan competent en matèria de personal de l’Administració corresponent, dels serveis prestats en l’ens públic corresponent, en el qual hi haurà de constar de forma clara i expressa el càrrec de l’òrgan que té la competència per expedir el certificat i el grup, subgrup, el règim jurídic, categoria, especialitat de les 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 58 -->
 
@@ -1397,7 +1378,6 @@ Així mateix, amb la sol·licitud, les persones aspirants declaren responsableme
 
 Les persones aspirants també declaren responsablement amb la sol·licitud que tenen la capacitat funcional per acomplir les tasques pròpies de la plaça convocada, i que no estan separades del servei de cap Administració pública ni inhabilitades per ocupar càrrecs i desenvolupar funcions públiques. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 59 -->
 
@@ -1429,7 +1409,6 @@ No obstant això, la publicació referida podrà ser substituïda per una notifi
 
 5.6. El fet de figurar en la llista definitiva de candidatures admeses i excloses no implica el reconeixement de la possessió de tots els requisits exigits per a la contractació o nomenament, el compliment íntegre dels quals, sota la seva responsabilitat, hauran d’acreditar les persones aspirants d’acord amb la base 12 abans del nomenament com funcionari/ària. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 60 -->
 
@@ -1457,7 +1436,6 @@ La composició del tribunal vindrà determinada de la manera següent:
 
 6.4. El tribunal no podrà constituir-se ni actuar sense l’assistència de la meitat de les persones membres, siguin titulars o suplents i, en tot cas, la del/de la president/a i el/la 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 61 -->
 
@@ -1487,7 +1465,6 @@ Els mèrits es computaran amb referència a la data de finalització del termini
 
 En el cas de processos de concurs de la convocatòria excepcional, el barem de puntuació dels mèrits s’ha calculat sobre els **<u>100 punts</u>** que corresponen al 100% de la puntuació total del procés. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 62 -->
 
@@ -1529,7 +1506,6 @@ B.4) Altres mèrits: disposar de certificat acreditatiu d’haver treballar peri
 
 Els mèrits es justificaran de la forma prevista a la base 4.5, amb les següents especificacions: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 63 -->
 
@@ -1559,7 +1535,6 @@ Els certificats i documents acreditatius de l'especialització i/o la capacitaci
 
 Si persisteix l’empat, es seleccionarà la persona aspirant que obtingui millor puntuació en la valoració de l’experiència professional acreditada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 64 -->
 
@@ -1587,7 +1562,6 @@ Els/les aspirants que no tinguin la nacionalitat espanyola ni la dels altres est
 
 - Pel que fa als/a les descendents majors de vint-i-un anys, el fet de viure a càrrec del/de la nacional d’un estat membre de la Unió Europea o dels estats 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 65 -->
 
@@ -1613,7 +1587,6 @@ Si un/a dels/de les aspirants proposats/des es declara exclòs/a del procés sel
 
 12.1. A la vista de la proposta del tribunal i de la documentació presentada per l'aspirant, sempre que siguin conformes amb el que disposen aquestes bases, l’Alcaldia resoldrà motivadament el procés selectiu, contractant, segons s'escaigui, els/les aspirants aprovats/des. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 66 -->
 
@@ -1643,7 +1616,6 @@ Això no obstant, el període de prova se suprimirà, o la seva durada es reduir
 
 14.1 El tribunal està facultat per interpretar i resoldre els dubtes que es presentin en l’aplicació d’aquestes bases i per prendre els acords que siguin necessaris per al desenvolupament del procés selectiu. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 67 -->
 
@@ -1675,13 +1647,11 @@ Drets de les persones interessades: Sol·licitar l’accés, rectificació o sup
 
 A aquestes bases els serà d’aplicació la Llei 20/2021, de 28 de mesures urgents per a la reducció de la temporalitat en l’ocupació pública; el Reial Decret Legislatiu 5/2015, de 30 d’octubre, que aprova el Text refós de la Llei de l’Estatut Bàsic de l’Empleat 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 68 -->
 
 Públic; el Decret Legislatiu 1/1997, de 31 d’octubre, pel qual s’aprova la refosa en un text únic dels preceptes de determinats textos legals vigents a Catalunya; el RDL 2/2015, de 23 de octubre, pel qual s’aprova el text refós de la Llei de l’Estatut dels Treballadors; el Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglament de personal al servei de les entitats locals; la Llei 30/1984, de 2 d’agost, de mesures per a la reforma de la Funció Pública; el DL 2/2003, de 28 d’abril, pel que s’aprova el Text refós de la Llei municipal i de règim local de Catalunya, i altra normativa que resulti d’aplicació. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 69 -->
 
@@ -1706,7 +1676,6 @@ Primer. Aprovar les bases reguladores que figuren en l’annex d’aquesta resol
 
 Segon. Publicar el text íntegre de les bases reguladores i de la convocatòria al Butlletí Oficial de la Província de Barcelona (BOPB), al Diari Oficial de la Generalitat de Catalunya (DOGC) i a la Seu electrònica de l’Ajuntament. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 70 -->
 
@@ -1736,7 +1705,6 @@ Nivell complement de destí: 15 Nombre de places: 1 Sistema: Concurs de mèrits.
 
 Complement específic: 13.960,65€ 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 71 -->
 
@@ -1778,7 +1746,6 @@ Per tal de ser admès/a al procediment selectiu la persona aspirant, la persona 
 
 3.1.3. No haver estat separat/da mitjançant expedient disciplinari del servei de cap administració pública o dels òrgans constitucionals o estatutaris de les comunitats autònomes, ni trobar-se en inhabilitació absoluta o especial per a ocupacions o càrrecs públics per resolució judicial, per a l’accés al cos o escala de personal funcionari, o per 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 72 -->
 
@@ -1806,7 +1773,6 @@ També estan exemptes de fer la prova de català les persones candidates que, en
 
 - Grup C: Nivell superior de coneixements de llengua castellana. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 73 -->
 
@@ -1832,7 +1798,6 @@ Els/les aspirants que no comptin amb el certificat o títols esmentats, hauran d
 
 4.2 El termini per presentar la sol·licitud i la documentació annexa requerida és de 20 dies hàbils a comptar a partir de l’endemà de la publicació al Butlletí Oficial de la Província i al Diari Oficial de la Generalitat de Catalunya. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 74 -->
 
@@ -1874,7 +1839,6 @@ D’acord amb les següents especificacions:
 
 1) La valoració dels serveis prestats en l’Administració pública i ens instrumentals del sector públic, en virtut d’un nomenament o d’un contracte de naturalesa laboral, es farà a través de la certificació de la Secretaria o de l’òrgan competent en matèria de personal de l’Administració corresponent, dels serveis prestats en l’ens públic corresponent, en el qual hi haurà de constar de forma clara i expressa el càrrec de l’òrgan que té la competència per expedir el certificat i el grup, subgrup, el règim jurídic, categoria, especialitat de les funcions, la jornada desenvolupada i el període concret de prestació dels serveis. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 75 -->
 
@@ -1902,7 +1866,6 @@ També es determinarà la data, l'hora i el lloc de realització de la prova de 
 
 Per a l’admissió dels/de les aspirants, es tindran en compte les dades que aquests/es facin constar a la sol·licitud, essent de la seva responsabilitat la veracitat de les mateixes. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 76 -->
 
@@ -1932,7 +1895,6 @@ Qualsevol incompliment dels requisits establerts per aquestes bases i per la res
 
 6.1. Els tribunals qualificadors dels processos selectius estaran constituïts per un nombre senar de membres, no inferior a tres, amb els respectius suplents. En la composició del tribunal es vetllarà pel compliment del principi d’imparcialitat i de 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 77 -->
 
@@ -1962,7 +1924,6 @@ La composició del tribunal vindrà determinada de la manera següent:
 
 7.1 El sistema de selecció és el de **<u>concurs</u>** <u>, segons el que es determina en la base 2</u> d’aquestes bases per la plaça objecte de convocatòria. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 78 -->
 
@@ -1992,7 +1953,6 @@ A.3) Experiència en el sector privat en l’exercici de funcions anàlogues o e
 
 B) La **<u>formació acadèmica</u>** , que comportarà el 40% del total dels 100 punts de la puntuació màxima del concurs, fins a 40 punts, on es valora la formació reglada diferent i/o superior a l’exigida per accedir al cos, escala, categoria o equivalent, els cursos de formació contínua i de competències digitals, i altres mèrits, segons el detall: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 79 -->
 
@@ -2036,7 +1996,6 @@ Els certificats i documents acreditatius de l'especialització i/o la capacitaci
 
 8.7. A les presents bases i per a cada plaça en concret es determinarà el barem corresponent per valorar els mèrits d’experiència, formació acadèmica, formació contínua i altres aspectes que es considerin rellevants. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 80 -->
 
@@ -2066,7 +2025,6 @@ Si persisteix l’empat, es seleccionarà la persona aspirant que obtingui millo
 
 11.1 En el termini **de vint dies hàbils** a partir de la publicació dels resultats del procés selectiu l'aspirant o aspirants seleccionats presentaran a l’Àrea de Recursos Humans els documents que acreditin que compleixen les condicions exigides a la base tercera, que són els següents: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 81 -->
 
@@ -2090,7 +2048,6 @@ d) Certificat mèdic oficial acreditatiu de no patir cap malaltia ni defecte fí
 
 Els/les aspirants amb una discapacitat reconeguda han de presentar dictamen expedit per l’equip multiprofessional competent, o per l’òrgan tècnic competent, en els termes previstos al Decret 66/1999, de 9 de març, sobre l’accés a la funció pública de les persones amb discapacitat i dels equips de valoració multiprofessional. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 82 -->
 
@@ -2118,7 +2075,6 @@ El contracte laboral que se subscriurà contindrà el corresponent període de p
 
 Grup C: 2 mesos. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 83 -->
 
@@ -2142,7 +2098,6 @@ Així mateix, poden interposar potestativament recurs de reposició, previ al re
 
 14.4 Contra els actes de tràmit del tribunal de selecció que decideixin directament o indirectament el fons de l'assumpte, determinin la impossibilitat de continuar en el procés selectiu, produeixin indefensió o perjudici irreparable a drets o interessos legítims, les persones interessades poden interposar recurs d'alçada davant l'Alcaldia, en el termini d'un mes a comptar de l'endemà de la publicació de l’acte a la seu electrònica de la Corporació. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 84 -->
 
@@ -2166,7 +2121,6 @@ Drets de les persones interessades: Sol·licitar l’accés, rectificació o sup
 
 A aquestes bases els serà d’aplicació la Llei 20/2021, de 28 de mesures urgents per a la reducció de la temporalitat en l’ocupació pública; el Reial Decret Legislatiu 5/2015, de 30 d’octubre, que aprova el Text refós de la Llei de l’Estatut Bàsic de l’Empleat Públic; el Decret Legislatiu 1/1997, de 31 d’octubre, pel qual s’aprova la refosa en un text únic dels preceptes de determinats textos legals vigents a Catalunya; el RDL 2/2015, de 23 de octubre, pel qual s’aprova el text refós de la Llei de l’Estatut dels Treballadors; el Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglament de personal al servei de les entitats locals; la Llei 30/1984, de 2 d’agost, de mesures per a la reforma de la Funció Pública; el DL 2/2003, de 28 d’abril, pel que s’aprova el Text refós de la Llei municipal i de règim local de Catalunya, i altra normativa que resulti d’aplicació. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 85 -->
 
@@ -2189,7 +2143,6 @@ Per tot l’exposat,
 
 Primer. Aprovar les bases reguladores que figuren en l’annex d’aquesta resolució i convocar el procés d’estabilització, mitjançant el sistema selectiu excepcional de concurs de mèrits, per a la cobertura definitiva de la plaça que s’identifica en les bases contingudes en l’annex. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 86 -->
 
@@ -2227,7 +2180,6 @@ Sistema: Concurs de mèrits. Torn Lliure.
 
 Jornada: 30 hores setmanals. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 87 -->
 
@@ -2267,7 +2219,6 @@ Les **<u>funcions</u>** a desenvolupar són les següents:
 
 Per tal de ser admès/a al procediment selectiu la persona aspirant, la persona aspirant haurà de reunir, amb anterioritat a l’acabament del termini de presentació d’instàncies, els següents requisits: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 88 -->
 
@@ -2295,7 +2246,6 @@ Aquest coneixement s’acreditarà de la manera següent:
 
 Les persones candidates que no acreditin documentalment els coneixements de llengua catalana hauran de superar una prova específica de coneixements de llengua catalana del nivell corresponent, amb caràcter obligatori i eliminatori, la qual es qualificarà d'apte/a o no apte/a. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 89 -->
 
@@ -2327,7 +2277,6 @@ Els/les aspirants que no comptin amb el certificat o títols esmentats, hauran d
 
 4.3 També poden presentar-se en qualsevol de les altres formes previstes a l’article 16.4 de la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 90 -->
 
@@ -2367,7 +2316,6 @@ D’acord amb les següents especificacions:
 
 2) L’experiència laboral en empreses privades i entitats s’acreditarà mitjançant informe de vida laboral expedit per la TGSS, juntament amb el contracte de treball o certificat d’empresa. L’informe de vida laboral haurà d’estar actualitzat 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 91 -->
 
@@ -2395,7 +2343,6 @@ També es determinarà la data, l'hora i el lloc de realització de la prova de 
 
 Per a l’admissió dels/de les aspirants, es tindran en compte les dades que aquests/es facin constar a la sol·licitud, essent de la seva responsabilitat la veracitat de les mateixes. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 92 -->
 
@@ -2455,7 +2402,6 @@ La composició del tribunal vindrà determinada de la manera següent:
 
 7.1 El sistema de selecció és el de **<u>concurs</u>** <u>, segons el que es determina en la base 2</u> d’aquestes bases per a cada plaça objecte de convocatòria. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 94 -->
 
@@ -2485,7 +2431,6 @@ A.3) Experiència en el sector privat en l’exercici de funcions anàlogues o e
 
 B) La **<u>formació acadèmica</u>** , que comportarà el 40% del total dels 100 punts de la puntuació màxima del concurs, fins a 40 punts, on es valora la formació reglada 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 95 -->
 
@@ -2529,7 +2474,6 @@ Els certificats i documents acreditatius de l'especialització i/o la capacitaci
 
 8.4. El tribunal desestimarà les simples declaracions i els altres justificants que deixin lloc a dubtes sobre l'autenticitat dels mèrits o sobre la seva equivalència o prevalença respecte dels requerits, així com els documents que no continguin informació suficient per valorar adequadament aquests mèrits. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 96 -->
 
@@ -2561,7 +2505,6 @@ Si persisteix l’empat, es seleccionarà la persona aspirant que obtingui millo
 
 10.4. Quan es produeixin renúncies de els/les aspirants seleccionats/des, abans del seu nomenament o contractació, l’òrgan convocant podrà requerir del tribunal una relació complementària dels/de les aspirants que segueixin a els/les proposats/des, 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 97 -->
 
@@ -2587,7 +2530,6 @@ Tota la documentació que es presenti en llengua estrangera ha d’anar acompany
 
 - c) Fotocòpia confrontada del títol exigit per a l’ingrés en el grup o escala i subescala o certificació acadèmica original o, en tot cas, fotocòpia confrontada acreditativa d’haver realitzat tots els estudis necessaris per a la seva expedició, amb indicació de la convocatòria en què es van acabar. En el cas de presentar la certificació acadèmica dels estudis realitzats, s’haurà d’adjuntar la corresponent homologació o bé la credencial de reconeixement de la titulació per a l’exercici de la professió corresponent. Si el títol ha estat obtingut a 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 98 -->
 
@@ -2617,7 +2559,6 @@ El contracte laboral que se subscriurà contindrà el corresponent període de p
 
 13.1. Es pot preveure la realització d’un període prova per a les places de personal laboral. En aquest supòsit i mentre duri aquest període la persona contractada exercirà la seva tasca normalment i amb dret a percebre les retribucions d’acord amb les 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 99 -->
 
@@ -2647,7 +2588,6 @@ Així mateix, poden interposar potestativament recurs de reposició, previ al re
 
 14.4 Contra els actes de tràmit del tribunal de selecció que decideixin directament o indirectament el fons de l'assumpte, determinin la impossibilitat de continuar en el procés selectiu, produeixin indefensió o perjudici irreparable a drets o interessos legítims<sup>42</sup> , les persones interessades poden interposar recurs d'alçada davant 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 100 -->
 
@@ -2673,7 +2613,6 @@ Drets de les persones interessades: Sol·licitar l’accés, rectificació o sup
 
 A aquestes bases els serà d’aplicació la Llei 20/2021, de 28 de mesures urgents per a la reducció de la temporalitat en l’ocupació pública; el Reial Decret Legislatiu 5/2015, de 30 d’octubre, que aprova el Text refós de la Llei de l’Estatut Bàsic de l’Empleat Públic; el Decret Legislatiu 1/1997, de 31 d’octubre, pel qual s’aprova la refosa en un text únic dels preceptes de determinats textos legals vigents a Catalunya; el RDL 2/2015, de 23 de octubre, pel qual s’aprova el text refós de la Llei de l’Estatut dels Treballadors; el Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglament de personal al servei de les entitats locals; la Llei 30/1984, de 2 d’agost, de mesures per a la reforma de la Funció Pública; el DL 2/2003, de 28 d’abril, pel que s’aprova el Text refós de la Llei municipal i de règim local de Catalunya, i altra normativa que resulti d’aplicació. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 101 -->
 
@@ -2698,7 +2637,6 @@ Primer. Aprovar les bases reguladores que figuren en l’annex d’aquesta resol
 
 Segon. Publicar el text íntegre de les bases reguladores i de la convocatòria al Butlletí Oficial de la Província de Barcelona (BOPB), al Diari Oficial de la Generalitat de Catalunya (DOGC) i a la Seu electrònica de l’Ajuntament. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 102 -->
 
@@ -2730,7 +2668,6 @@ Grup i subgrup assimilat a personal funcionari: AP
 
 Nombre de places: 1 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 103 -->
 
@@ -2768,7 +2705,6 @@ Les funcions són:
 
 Per tal de ser admès/a als procediments selectius la persona aspirant ha de reunir, amb anterioritat a l’acabament del termini de presentació d’instàncies, els requisits següents: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 104 -->
 
@@ -2792,7 +2728,6 @@ Aquest coneixement s’acreditarà de la manera següent:
 
 - Document que acrediti el coneixement de català dins de l'ensenyament obligatori, cosa que resulta de la certificació que s'ha cursat de manera oficial a Catalunya la matèria de llengua catalana d'ensenyament obligatori i s'ha obtingut el títol que correspon després de l’any 1992. Aquest certificat l'expedeix qualsevol institut d'educació secundària públic en la forma que determina la Direcció General d'Ordenació i Innovació Educativa. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 105 -->
 
@@ -2816,7 +2751,6 @@ c) Certificat d'aptitud en espanyol per a persones estrangeres expedit per les e
 
 Els/les aspirants que no comptin amb el certificat o títols esmentats, hauran de realitzar una prova de llengua castellana de caràcter obligatori i eliminatori, la qual es qualificarà d'apte/a o no apte/a. Aquesta prova consistirà en un exercici de comprensió oral i un altre de caràcter escrit equivalent al nivell requerit d'acord amb l'establert a aquestes bases i per a cada procés selectiu en concret. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 106 -->
 
@@ -2848,7 +2782,6 @@ c) Fotocòpia del carnet de conduir.
 
 d) Certificat acreditatiu dels coneixements de català i en el cas de persones aspirants que no tinguin nacionalitat espanyola, de la certificació de coneixements de castellà, establerts per a cada convocatòria. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 107 -->
 
@@ -2878,7 +2811,6 @@ D’acord amb les següents especificacions:
 
 3) La formació s’acreditarà mitjançant fotocòpia de les titulacions o certificats formatius emesos pel centre corresponent en què constarà la denominació el centre emissor, el nombre d’hores, el programa formatiu i l’assistència, i l’aprofitament, si escau. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 108 -->
 
@@ -2904,7 +2836,6 @@ Per a l’admissió dels/de les aspirants, es tindran en compte les dades que aq
 
 La resolució acordarà la composició de l’òrgan seleccionador i de les persones assessores , amb els seus respectius suplents. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 109 -->
 
@@ -2928,7 +2859,6 @@ Qualsevol incompliment dels requisits establerts per aquestes bases i per la res
 
 5.7. La identificació de les persones aspirants admeses i excloses, les admeses en cada prova del procés i les finalment seleccionades es farà mitjançant la publicació del nom i cognoms i els quatre números del DNI, NIE o passaport, escollits aleatòriament, d’acord amb els criteris establerts en matèria de protecció de dades.<sup>33</sup> 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 110 -->
 
@@ -2954,7 +2884,6 @@ La composició del tribunal vindrà determinada de la manera següent:
 
 6.6 El tribunal haurà d’observar l’oportuna confidencialitat i el secret professional en tot el que fa referència a les qüestions tractades en les reunions que es duguin a terme. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 111 -->
 
@@ -2986,7 +2915,6 @@ La puntuació màxima de la prova teòrica serà de **20 punts** , sense que des
 
 7.2.4. Prova pràctica basada en les funcions del lloc de treball. La puntuació màxima de la prova pràctica serà **40 punts** . 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 112 -->
 
@@ -3016,7 +2944,6 @@ g) El tribunal podrà acordar que els/les aspirants llegeixin el seu treball o e
 
 h) Els/les aspirants seran convocats/des per a cada exercici en una sola crida. La no presentació d'un/a opositor/a a qualsevol dels exercicis determinarà automàticament la pèrdua del seu dret a participar en els exercicis successius, quedant l'opositor/a exclòs/a del procediment selectiu, llevat dels casos de 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 113 -->
 
@@ -3040,7 +2967,6 @@ El barem de puntuació dels mèrits, en el cas de processos realitzats pel siste
 
 9.2 En la configuració del barem de puntuació dels mèrits es té en compte majoritàriament: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 114 -->
 
@@ -3076,7 +3002,6 @@ B.2) Cursos: fins a un màxim de 2 punts.
 
 - B.3) Altres mèrits: disposar de carnets de conduir específics: fins a 1 punt. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 115 -->
 
@@ -3106,7 +3031,6 @@ Els certificats i documents acreditatius de l'especialització i/o la capacitaci
 
 10.1.2 L'ordre de qualificació definitiva estarà determinat per la suma de les puntuacions obtingudes en el conjunt dels exercicis de l’oposició, sempre que es superi aquesta fase i dels punts aconseguits en la fase de concurs. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 116 -->
 
@@ -3132,7 +3056,6 @@ a) Fotocòpia confrontada del DNI, NIE o passaport en vigor.
 
 b) Fotocòpia confrontada de la documentació que acrediti la nacionalitat en el cas que els/les aspirants no tinguin la nacionalitat espanyola. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 117 -->
 
@@ -3152,7 +3075,6 @@ d) Certificat mèdic oficial acreditatiu de no patir cap malaltia ni defecte fí
 
 Els/les aspirants amb una discapacitat reconeguda han de presentar dictamen expedit per l’equip multiprofessional competent, o per l’òrgan tècnic competent, en els termes previstos al Decret 66/1999, de 9 de març, sobre l’accés a la funció pública de les persones amb discapacitat i dels equips de valoració multiprofessional. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 118 -->
 
@@ -3176,7 +3098,6 @@ El contracte laboral que se subscriurà contindrà el corresponent període de p
 
 14.1. Es pot preveure la realització d’un període prova per a la plaça de personal laboral en cada cas concret. En aquest supòsit i mentre duri aquest període la persona contractada o la persona nomenada funcionària en pràctiques exercirà la seva tasca normalment i amb dret a percebre les retribucions d’acord amb les previsions 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 119 -->
 
@@ -3202,7 +3123,6 @@ La incorporació a la borsa permetrà a l’Ajuntament nomenar personal funciona
 
 a) L’existència de places vacants, quan no sigui possible la seva cobertura per funcionaris/àries de carrera, per un màxim de tres anys. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 120 -->
 
@@ -3228,7 +3148,6 @@ Així mateix, poden interposar potestativament recurs de reposició, previ al re
 
 16.3 Contra les resolucions definitives de l'Alcaldia<sup>41</sup> , les persones interessades podran interposar recurs potestatiu de reposició dins el termini d'un mes a comptar de l'endemà de la publicació o notificació, o directament recurs contenciós administratiu 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 121 -->
 
@@ -3256,7 +3175,6 @@ Drets de les persones interessades: Sol·licitar l’accés, rectificació o sup
 
 A aquestes bases els serà d’aplicació la Llei 20/2021, de 28 de mesures urgents per a la reducció de la temporalitat en l’ocupació pública; el Reial Decret Legislatiu 5/2015, de 30 d’octubre, que aprova el Text refós de la Llei de l’Estatut Bàsic de l’Empleat Públic; el Decret Legislatiu 1/1997, de 31 d’octubre, pel qual s’aprova la refosa en un text únic dels preceptes de determinats textos legals vigents a Catalunya; el RDL 2/2015, de 23 de octubre, pel qual s’aprova el text refós de la Llei de l’Estatut dels Treballadors; el Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglament de personal al servei de les entitats locals; la Llei 30/1984, de 2 d’agost, de mesures per a la reforma de la Funció Pública; el DL 2/2003, de 28 d’abril, pel que s’aprova el Text refós de la Llei municipal i de règim local de Catalunya, i altra normativa que resulti d’aplicació. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 122 -->
 
@@ -3272,7 +3190,6 @@ Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –
 
 **4.** Drets i deures dels/les empleats/des Públics/ques. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 123 -->
 
@@ -3295,7 +3212,6 @@ Segon.- Designar Instructor dels referits expedients a Oriol Usart Sánchez, Reg
 
 Tercer.- Traslladar aquest acord als interessats per a que en el termini de 15 dies al·leguin el que creguin convenient en la seva defensa i proposin les proves que estimin adients, d’acord amb el que disposa  l’article 10 del RD 320/94 de 25 de febrer. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 124 -->
 
@@ -3338,5 +3254,4 @@ L'esmentada generació es finançarà amb càrrec als majors drets reconeguts en
 
 **SEGON.** Donar trasllat a Ple de la Corporació de la present resolució en la primera sessió ordinària que aquest celebri, de conformitat amb allò que s'ha fixat en l'article 42 del Reial decret 2568/1986, de 28 de novembre. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

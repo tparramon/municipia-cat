@@ -81,8 +81,6 @@ LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 3 -->
@@ -102,8 +100,6 @@ Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 4 -->
@@ -129,8 +125,6 @@ Telèfon: 977-29-66-99
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 5 -->
@@ -140,8 +134,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 6 -->
@@ -197,8 +189,6 @@ Ple i Comissió Especial de Comptes, Comissions informatives
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 7 -->
@@ -236,8 +226,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 8 -->
@@ -247,8 +235,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 9 -->
@@ -306,8 +292,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 10 -->
@@ -329,8 +313,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 11 -->
@@ -340,8 +322,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 12 -->
@@ -393,8 +373,6 @@ Agenda de l’alcalde, resolucions i decrets, correspondència de cortesia (salu
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 13 -->
@@ -420,8 +398,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 14 -->
@@ -483,8 +459,6 @@ Dades tractades:
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 15 -->
@@ -540,8 +514,6 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 16 -->
@@ -589,8 +561,6 @@ Dades tractades:
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 17 -->
@@ -636,8 +606,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 18 -->
@@ -669,8 +637,6 @@ Gestió dels convenis que signi l'Ajuntament. Denominació de carrers i espais p
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 19 -->
@@ -724,8 +690,6 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 20 -->
@@ -745,8 +709,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 21 -->
@@ -800,8 +762,6 @@ Agenda càrrecs electes, casaments civils , fills predilectes i adoptius, guardo
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 22 -->
@@ -841,8 +801,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 23 -->
@@ -856,8 +814,6 @@ del tipus d’accés que hi fan, el control de la transmissió de les dades i de
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 24 -->
@@ -917,8 +873,6 @@ Dades tractades:
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 25 -->
@@ -978,8 +932,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 26 -->
@@ -1027,8 +979,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 27 -->
@@ -1038,8 +988,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 28 -->
@@ -1095,8 +1043,6 @@ f) Número de document nacional d'identitat o, tractant-se d'estrangers:
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 29 -->
@@ -1142,8 +1088,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 30 -->
@@ -1165,8 +1109,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 31 -->
@@ -1176,8 +1118,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 32 -->
@@ -1243,8 +1183,6 @@ No es preveuen
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 33 -->
@@ -1268,8 +1206,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 34 -->
@@ -1279,8 +1215,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 35 -->
@@ -1340,8 +1274,6 @@ Dades tractades:
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 36 -->
@@ -1381,8 +1313,6 @@ Termini: deu anys per a tota la documentació aportada pel licitador que resulti
 > Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 37 -->
@@ -1406,8 +1336,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 38 -->
@@ -1417,8 +1345,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 39 -->
@@ -1466,8 +1392,6 @@ Gestió del registre d'entrada i sortida de documents de l' Ajuntament, en els t
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 40 -->
@@ -1497,8 +1421,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 41 -->
@@ -1540,8 +1462,6 @@ Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 8
 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 42 -->
@@ -1583,8 +1503,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 43 -->
@@ -1594,8 +1512,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 44 -->
@@ -1649,8 +1565,6 @@ GAIP. APDCAT.
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 45 -->
@@ -1690,8 +1604,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 46 -->
@@ -1701,8 +1613,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 47 -->
@@ -1760,8 +1670,6 @@ Dades tractades:
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 48 -->
@@ -1797,8 +1705,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 49 -->
@@ -1808,8 +1714,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 50 -->
@@ -1867,8 +1771,6 @@ Atorgament de poders, registre d’apoderaments, tramitar les reclamacions de re
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 51 -->
@@ -1914,8 +1816,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 52 -->
@@ -1933,8 +1833,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 53 -->
@@ -1998,8 +1896,6 @@ Dades tractades:
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 54 -->
@@ -2037,8 +1933,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 55 -->
@@ -2090,8 +1984,6 @@ Gestió dels processos de selecció  i provisió del personal de l'Ajuntament
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 56 -->
@@ -2135,8 +2027,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 57 -->
@@ -2178,8 +2068,6 @@ Contractació, nomenaments, gestió de nòmines i complements retributius, indem
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 58 -->
@@ -2223,8 +2111,6 @@ LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 59 -->
@@ -2264,8 +2150,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 60 -->
@@ -2279,8 +2163,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 61 -->
@@ -2342,8 +2224,6 @@ Gestió de les subvencions municipals.
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 62 -->
@@ -2379,8 +2259,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 63 -->
@@ -2390,8 +2268,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 64 -->
@@ -2447,8 +2323,6 @@ Dades tractades:
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 65 -->
@@ -2484,8 +2358,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 66 -->
@@ -2527,8 +2399,6 @@ Dades tractades:
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 67 -->
@@ -2578,8 +2448,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 68 -->
@@ -2593,8 +2461,6 @@ del tipus d’accés que hi fan, el control de la transmissió de les dades i de
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 69 -->
@@ -2650,8 +2516,6 @@ Forces i cossos de seguretat de l'Estat
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 70 -->
@@ -2679,8 +2543,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 71 -->
@@ -2690,8 +2552,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 72 -->
@@ -2745,8 +2605,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 73 -->
@@ -2778,8 +2636,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 74 -->
@@ -2789,8 +2645,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 75 -->
@@ -2842,8 +2696,6 @@ Departament d'Agricultura, Ramaderia, Pesca, Alimentació i Medi Natural de la G
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 76 -->
@@ -2875,8 +2727,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 77 -->
@@ -2886,8 +2736,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 78 -->
@@ -2939,8 +2787,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 79 -->
@@ -2968,8 +2814,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 80 -->
@@ -2979,8 +2823,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 81 -->
@@ -3042,8 +2884,6 @@ Dades tractades:
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 82 -->
@@ -3073,8 +2913,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 83 -->
@@ -3084,8 +2922,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 84 -->
@@ -3139,8 +2975,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 85 -->
@@ -3162,8 +2996,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 86 -->
@@ -3211,8 +3043,6 @@ Gestió de la recollida i tractament de residus i vehicles abandonats.
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 87 -->
@@ -3256,8 +3086,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 88 -->
@@ -3271,8 +3099,6 @@ del tipus d’accés que hi fan, el control de la transmissió de les dades i de
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 89 -->
@@ -3330,8 +3156,6 @@ Departament de Territori i Sostenibilitat.
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 90 -->
@@ -3371,8 +3195,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 91 -->
@@ -3382,8 +3204,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 92 -->
@@ -3439,8 +3259,6 @@ Departament de Territori i Sostenibilitat.
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 93 -->
@@ -3472,8 +3290,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 94 -->
@@ -3483,8 +3299,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 95 -->
@@ -3538,8 +3352,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 96 -->
@@ -3577,8 +3389,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 97 -->
@@ -3588,8 +3398,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 98 -->
@@ -3649,8 +3457,6 @@ Departament de Territori i Sostenibilitat.
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 99 -->
@@ -3692,8 +3498,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 100 -->
@@ -3707,8 +3511,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 101 -->
@@ -3768,8 +3570,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 102 -->
@@ -3805,8 +3605,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 103 -->
@@ -3816,8 +3614,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 104 -->
@@ -3885,8 +3681,6 @@ Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 8
 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 105 -->
@@ -3932,8 +3726,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 106 -->
@@ -3983,8 +3775,6 @@ Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 8
 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 107 -->
@@ -4024,8 +3814,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 108 -->
@@ -4035,8 +3823,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 109 -->
@@ -4102,8 +3888,6 @@ Dades tractades:
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 110 -->
@@ -4133,8 +3917,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 111 -->
@@ -4144,8 +3926,6 @@ Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 112 -->
@@ -4207,8 +3987,6 @@ Gestió de la titularitat de les sepultures, enterraments, exhumacions, trasllat
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 113 -->
@@ -4252,8 +4030,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 114 -->
@@ -4297,8 +4073,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 115 -->
@@ -4348,8 +4122,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 116 -->
@@ -4363,8 +4135,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 117 -->
@@ -4416,8 +4186,6 @@ De les dades publicades a les xarxes socials (facebook, instagram,..) l’Ajunta
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 118 -->
@@ -4455,8 +4223,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 119 -->
@@ -4466,8 +4232,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 120 -->
@@ -4513,8 +4277,6 @@ No es preveuen
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 121 -->
@@ -4534,8 +4296,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 122 -->
@@ -4545,8 +4305,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 123 -->
@@ -4604,8 +4362,6 @@ Dades tractades:
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 124 -->
@@ -4637,8 +4393,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 125 -->
@@ -4648,8 +4402,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 126 -->
@@ -4695,8 +4447,6 @@ Dades de caràcter identificatiu: nom i cognoms, sexe, telèfon, DNI, adreça el
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 127 -->
@@ -4726,8 +4476,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 128 -->
@@ -4737,8 +4485,6 @@ AJUNTAMENT LA MORERA DE MONTSANT
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 129 -->
@@ -4782,8 +4528,6 @@ Les dades s’hauran de conservar durant els temps imprescindible per dur a term
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 130 -->
@@ -4811,8 +4555,6 @@ Així mateix, hi ha establert un procés de verificació, avaluació i revisió 
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 131 -->
@@ -4860,8 +4602,6 @@ Les dades no es comuniquen a tercers excepte a l'autoritat administrativa o judi
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 
 <!-- pàgina 132 -->
@@ -4891,7 +4631,5 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'A
 Plaça Priorat, núm. 6 – 43361 LA MORERA DE MONTSANT – Telèfon i fax 977 82 71 12 E-mail: aj.morera@altanet.org<sup>CIF P4309700E – CODI 4309600000</sup> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 24/02/2025 a les 12:29:07
 ```
 

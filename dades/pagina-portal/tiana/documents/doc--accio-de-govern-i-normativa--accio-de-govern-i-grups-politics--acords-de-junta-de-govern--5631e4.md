@@ -46,7 +46,6 @@ JGL070623
 
 <!-- pàgina 2 -->
 
-JGL070623 
 
 # **<mark>URBANÍSTIQUES</mark>** 
 
@@ -78,7 +77,6 @@ JGL070623
 
 <!-- pàgina 3 -->
 
-JGL070623 
 
 **<mark>25.- EXPEDIENT 1388/2023. CONTRACTACIÓ EDUCADORS AMBIENTALS PER AL TAST TIANA.</mark>** 
 
@@ -109,7 +107,6 @@ JGL070623
 
 <!-- pàgina 4 -->
 
-JGL070623 
 
 <mark>obrant a l’expedient.</mark> 
 
@@ -137,7 +134,6 @@ JGL070623
 
 <!-- pàgina 5 -->
 
-JGL070623 
 
 **<mark>Tercer.</mark>** <mark>Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -167,7 +163,6 @@ JGL070623
 
 <!-- pàgina 6 -->
 
-JGL070623 
 
 <mark>Autoritzar a J. I. M. , de conformitat amb l’informe emès per l’Enginyer de Forests, per realitzar a la finca sita a Castellar XX, per treballs consistents en la tala d'un arbre, un til·ler (Tilia spp.).</mark> 
 
@@ -196,7 +191,6 @@ _<mark>1.- Normativa planejament aplicable:</mark>_
 
 <!-- pàgina 7 -->
 
-JGL070623 
 
 _<mark>Identificació planejament: PGM Classificació del sòl: Sòl urbà Qualificació del sòl: CLAU 20a/ ZONA EDIFICACIÓ AÏLLADA Paràmetres aplicables: NN.UU. Pla General Metropolità</mark>_ 
 
@@ -240,7 +234,6 @@ _<mark>PRESSUPOST OBRA 21.125,00€ Fiança residus                   ,00€ Ocu
 
 <!-- pàgina 8 -->
 
-JGL070623 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant les liquidacions adjuntes.</mark> 
 
@@ -272,7 +265,6 @@ JGL070623
 
 <!-- pàgina 9 -->
 
-JGL070623 
 
 # **<mark>ACORDA:</mark>** 
 
@@ -304,7 +296,6 @@ JGL070623
 
 <!-- pàgina 10 -->
 
-JGL070623 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -330,7 +321,6 @@ JGL070623
 
 <!-- pàgina 11 -->
 
-JGL070623 
 
 # **<mark>8.EXPEDIENT 1548/2023. DESPESA REGALS PER ALS VOLUNTARIS DE L’ESCOLA ADULTS CURS 22-23</mark>** 
 
@@ -362,7 +352,6 @@ JGL070623
 
 <!-- pàgina 12 -->
 
-JGL070623 
 
 <mark>la vida pels ciutadans de Tiana i els de Montgat, a favor de BARNABOL, per un import 700€ amb iva inclòs, de conformitat amb l’oferta presentada per registre en data 26/05/2023 NÚMERO REG. 2404.</mark> 
 
@@ -394,7 +383,6 @@ JGL070623
 
 <!-- pàgina 13 -->
 
-JGL070623 
 
 # **<mark>SERVEIS SOCIALS</mark>** 
 
@@ -428,7 +416,6 @@ JGL070623
 
 <!-- pàgina 14 -->
 
-JGL070623 
 
 <mark>Vist l’informe d’inici d’expedient de data 30 de maig de 2023 per l’actuació de la cobla Maricel dins dels actes de FM Petita de Sant Antoni.</mark> 
 
@@ -458,7 +445,6 @@ JGL070623
 
 <!-- pàgina 15 -->
 
-JGL070623 
 
 <mark>(exempts d’IVA), a favor d'ASSOCIACIÓ MUSICAL SUBURENSE – G65009557, amb càrrec a l’aplicació pressupostària de despesa Cicle Festiu / Festivals Artístics- 3380 22609 - de l’exercici vigent.</mark> 
 
@@ -489,7 +475,6 @@ JGL070623
 
 <!-- pàgina 16 -->
 
-JGL070623 
 
 <mark>nens i nenes de 3 a 12 anys, sota la responsabilitat de l’AFA Tiziana.</mark> 
 
@@ -535,7 +520,6 @@ JGL070623
 
 <!-- pàgina 17 -->
 
-JGL070623 
 
 <mark>casal estiu 2023.</mark> 
 
@@ -615,7 +599,6 @@ _<mark>13) En tot moment s'haurà de garantir el pas de vianants en les voreres 
 
 <!-- pàgina 20 -->
 
-JGL070623 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant les liquidacions adjuntes.</mark> 
 
@@ -665,7 +648,6 @@ JGL070623
 
 <!-- pàgina 22 -->
 
-JGL070623 
 
 
 # **<mark>21.- EXPEDIENT 1629/2023. AUTORITZACIÓ DE PAGAMENTS A JUSTIFICAR</mark>** 
@@ -698,7 +680,6 @@ JGL070623
 
 <!-- pàgina 23 -->
 
-JGL070623 
 
 <mark>general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -726,7 +707,6 @@ JGL070623
 
 <!-- pàgina 24 -->
 
-JGL070623 
 
 <mark>Petita</mark> 
 
@@ -756,7 +736,6 @@ JGL070623
 
 <!-- pàgina 25 -->
 
-JGL070623 
 
 <mark>3380 22609- Cicle Festiu /Festivals Artístics  de l’exercici vigent.</mark> 
 
@@ -790,7 +769,6 @@ _<mark>4.- Informe S’INFORMA FAVORABLEMENT L’OBRA.</mark>_
 
 <!-- pàgina 26 -->
 
-JGL070623 
 
 # _<mark>Condicions de la llicència</mark>_ 
 
@@ -824,7 +802,6 @@ _<mark>PRESSUPOST OBRA        14.950,00€ IMPORT DE LA FIANÇA                 
 
 <!-- pàgina 27 -->
 
-JGL070623 
 
 <mark>2023. L’objecte del contracte és poder disposar de 3 educadors / informadors ambientals el divendres 9, dissabte 10 i diumenge 11 de juny amb un total de 35 hores dins del marc de l'acte del "Tast Tiana".</mark> 
 
@@ -854,7 +831,6 @@ JGL070623
 
 <!-- pàgina 28 -->
 
-JGL070623 
 
 <mark>(Preu: 1.085 euros + 21% d’IVA: 227,85 euros), a favor d'ECONIMBUS, SCCL, amb CIF F-66.789.819, amb càrrec a l’aplicació pressupostària de despesa 1701.22606 “Educació ambiental” del pressupost vigent.</mark> 
 
@@ -903,7 +879,6 @@ JGL070623
 
 <!-- pàgina 30 -->
 
-JGL070623 
 
 **<mark>Quart</mark>** <mark>. Condicionar la formalització del contracte a la presentació de la següent documentació:</mark> 
 
@@ -929,7 +904,6 @@ JGL070623
 
 <!-- pàgina 31 -->
 
-JGL070623 
 
 <mark>prèvia a l'adjudicació.</mark> 
 
@@ -955,7 +929,6 @@ JGL070623
 
 <!-- pàgina 32 -->
 
-JGL070623 
 
 # **<mark>28.- EXPEDIENT 1573/2023. LOCALS I LLOCS PÚBLICS PER A ACTES DE CAMPANYA ELECTORAL ELECCIONS GENERALS.</mark>** 
 

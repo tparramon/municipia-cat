@@ -63,7 +63,6 @@ Ver anexo de ámbito territorial
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 2 
 
 Referencia catastral: 0285503DG5808N0001GF Provincia: GIRONA Municipio: MOLLO Situación: LG CAN GASSIOT SUD -2 Suelo APARCAMENT G34 MOLLO 17868-GIRONA Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Uso local principal: Suelo sin edif., obras urbaniz., jardinería, constr. ruinosa Valor suelo: 874,70 € Valor construcción: 0,00 € Valor catastral: 874,70 € 
 
@@ -77,7 +76,6 @@ Referencia catastral: 0285506DG5808N0001LF Provincia: GIRONA Municipio: MOLLO Si
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 3 
 
 Referencia catastral: 0285507DG5808N0001TF Provincia: GIRONA Municipio: MOLLO Situación: LG CAN GASSIOT SUD -2 Suelo APARCAMENT G38 MOLLO 17868-GIRONA Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Uso local principal: Suelo sin edif., obras urbaniz., jardinería, constr. ruinosa Valor suelo: 1.458,00 € Valor construcción: 0,00 € Valor catastral: 1.458,00 € 
 
@@ -91,7 +89,6 @@ Referencia catastral: 0385303DG5808N0002MG Provincia: GIRONA Municipio: MOLLO Si
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 4 
 
 Referencia catastral: 0385303DG5808N0003QH Provincia: GIRONA Municipio: MOLLO Situación: LG CAN GASSIOT SUD -2 Bl:3 Suelo FINCA 15 MOLLO 17868-GIRONA Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Uso local principal: Suelo sin edif., obras urbaniz., jardinería, constr. ruinosa Valor suelo: 7.623,75 € Valor construcción: 0,00 € Valor catastral: 7.623,75 € 
 
@@ -105,7 +102,6 @@ Referencia catastral: 0385304DG5808N0003PH Provincia: GIRONA Municipio: MOLLO Si
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 5 
 
 Referencia catastral: 0385304DG5808N0004AJ Provincia: GIRONA Municipio: MOLLO Situación: LG CAN GASSIOT SUD -2 Bl:4 Suelo FINCA 16 MOLLO 17868-GIRONA Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Uso local principal: Suelo sin edif., obras urbaniz., jardinería, constr. ruinosa Valor suelo: 9.269,38 € Valor construcción: 0,00 € Valor catastral: 9.269,38 € 
 
@@ -117,7 +113,6 @@ Referencia catastral: 0521714DG5902S0001WJ Provincia: GIRONA Municipio: MOLLO Si
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 6 
 
 Referencia catastral: 0587701DG5808N0007BB Provincia: GIRONA Municipio: MOLLO Situación: CL CANIGO 1 N2:4 Es:7 Pl:00 Pt:01 MOLLO 17868-GIRONA Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Superficie: 153 m2 Uso local principal: Residencial Valor suelo: 19.525,46 € Valor construcción: 0,00 € Valor catastral: 19.525,46 € 
 
@@ -131,7 +126,6 @@ Referencia catastral: 0685413DG5808N0000KD Provincia: GIRONA Municipio: MOLLO Si
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 7 
 
 Referencia catastral: 0985701DG5808N0001KF Provincia: GIRONA Municipio: MOLLO Situación: PJ SERRAT EL 3 MOLLO 17868-GIRONA Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Superficie: 1.108 m2 Uso local principal: Deportivo Valor suelo: 78.897,94 € Valor construcción: 103.865,50 € Valor catastral: 182.763,44 € Referencia catastral: 0988306DG5808N0001HF Provincia: GIRONA Municipio: MOLLO Situación: CL GUARDIOLA 1 MOLLO 17868-GIRONA Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Superficie: 333 m2 Uso local principal: Industrial Valor suelo: 5.741,61 € Valor construcción: 27.906,48 € Valor catastral: 33.648,09 € 
 
@@ -143,7 +137,6 @@ Referencia catastral: 1086605DG5808N0001WF Provincia: GIRONA Municipio: MOLLO Si
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 8 
 
 Referencia catastral: 1086606DG5808N0001AF Provincia: GIRONA Municipio: MOLLO Situación: CL SOLA MORALES Suelo MOLLO 17868-GIRONA Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Uso local principal: Suelo sin edif., obras urbaniz., jardinería, constr. ruinosa Valor suelo: 54.014,09 € Valor construcción: 0,00 € Valor catastral: 54.014,09 € Referencia catastral: 1087116DG5818N0001DK Provincia: GIRONA Municipio: MOLLO Situación: CL ST SEBASTIÀ 33 Suelo MOLLO 17868-GIRONA Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Uso local principal: Suelo sin edif., obras urbaniz., jardinería, constr. ruinosa Valor suelo: 16.119,15 € Valor construcción: 0,00 € Valor catastral: 16.119,15 € Referencia catastral: 1087902DG5808N0001GF Provincia: GIRONA Municipio: MOLLO Situación: PS VALLESPIR Suelo MOLLO 17868-GIRONA Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Uso local principal: Suelo sin edif., obras urbaniz., jardinería, constr. ruinosa Valor suelo: 8.672,27 € Valor construcción: 0,00 € Valor catastral: 8.672,27 € 
 
@@ -153,7 +146,6 @@ Referencia catastral: 17114A002000520001IL Provincia: GIRONA Municipio: MOLLO Si
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 9 
 
 Referencia catastral: 17114A002000580001IR Provincia: GIRONA Municipio: MOLLO Situación: LG ESPINAVELL MOLLO 17868-GIRONA Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Uso local principal: Suelo sin edif., obras urbaniz., jardinería, constr. ruinosa Valor suelo: 121.246,06 € Valor construcción: 0,00 € Valor catastral: 121.246,06 € 
 
@@ -169,7 +161,6 @@ Referencia catastral: 17114A001000790000UI Provincia: GIRONA Municipio: MOLLO Si
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 10 
 
 Referencia catastral: 17114A001001450000UJ Provincia: GIRONA Municipio: MOLLO Situación: Polígono 1 Parcela 145 SECA. MOLLO (GIRONA) Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Superficie del suelo: 12.105 m2 Uso local principal: Agrario Valor suelo: 61,16 € Valor construcción: 0,00 € Valor catastral: 61,16 € 
 
@@ -183,7 +174,6 @@ Referencia catastral: 17114A001090050000UD Provincia: GIRONA Municipio: MOLLO Si
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 11 
 
 Referencia catastral: 17114A001090060000UX Provincia: GIRONA Municipio: MOLLO Situación: Polígono 1 Parcela 9006 VARIS. MOLLO (GIRONA) Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Superficie del suelo: 721 m2 Uso local principal: Agrario Valor suelo: 0,00 € Valor construcción: 0,00 € Valor catastral: 0,00 € 
 
@@ -197,7 +187,6 @@ Referencia catastral: 17114A001090180000UA Provincia: GIRONA Municipio: MOLLO Si
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 12 
 
 Referencia catastral: 17114A002000020000UW Provincia: GIRONA Municipio: MOLLO Situación: Polígono 2 Parcela 2 COLL PREG. MOLLO (GIRONA) Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Superficie del suelo: 594 m2 Uso local principal: Agrario Valor suelo: 0,93 € Valor construcción: 0,00 € Valor catastral: 0,93 € 
 
@@ -211,7 +200,6 @@ Referencia catastral: 17114A002000520000UK Provincia: GIRONA Municipio: MOLLO Si
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 13 
 
 Referencia catastral: 17114A002000530000UR Provincia: GIRONA Municipio: MOLLO Situación: Polígono 2 Parcela 53 ESPINAVEL. MOLLO (GIRONA) Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Superficie del suelo: 2.006 m2 Uso local principal: Agrario Valor suelo: 10,06 € Valor construcción: 0,00 € Valor catastral: 10,06 € 
 
@@ -225,7 +213,6 @@ Referencia catastral: 17114A002001820000UR Provincia: GIRONA Municipio: MOLLO Si
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 14 
 
 Referencia catastral: 17114A002090010000UG Provincia: GIRONA Municipio: MOLLO Situación: Polígono 2 Parcela 9001 VARIS. MOLLO (GIRONA) Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Superficie del suelo: 6.112 m2 Uso local principal: Agrario Valor suelo: 0,00 € Valor construcción: 0,00 € Valor catastral: 0,00 € 
 
@@ -239,7 +226,6 @@ Referencia catastral: 17114A003000570000UO Provincia: GIRONA Municipio: MOLLO Si
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 15 
 
 Referencia catastral: 17114A003000650000UI Provincia: GIRONA Municipio: MOLLO Situación: Polígono 3 Parcela 65 FREIXA. MOLLO (GIRONA) Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Superficie del suelo: 1.327 m2 Uso local principal: Agrario Valor suelo: 2,30 € Valor construcción: 0,00 € Valor catastral: 2,30 € 
 
@@ -251,7 +237,6 @@ Referencia catastral: 17114A004000340000UO Provincia: GIRONA Municipio: MOLLO Si
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 16 
 
 Referencia catastral: 17114A004000530000UA Provincia: GIRONA Municipio: MOLLO Situación: Polígono 4 Parcela 53 CAROL. MOLLO (GIRONA) Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Superficie del suelo: 563 m2 Uso local principal: Agrario Valor suelo: 0,65 € Valor construcción: 0,00 € Valor catastral: 0,65 € 
 
@@ -265,7 +250,6 @@ Referencia catastral: 17114A004090020000UI Provincia: GIRONA Municipio: MOLLO Si
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 17 
 
 Referencia catastral: 17114A004090030000UJ Provincia: GIRONA Municipio: MOLLO Situación: Polígono 4 Parcela 9003 VARIS. MOLLO (GIRONA) Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Superficie del suelo: 2.467 m2 Uso local principal: Agrario Valor suelo: 0,00 € Valor construcción: 0,00 € Valor catastral: 0,00 € 
 
@@ -279,7 +263,6 @@ Referencia catastral: 17114A004090090000UW Provincia: GIRONA Municipio: MOLLO Si
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 18 
 
 Referencia catastral: 17114A004090160000UG Provincia: GIRONA Municipio: MOLLO Situación: Polígono 4 Parcela 9016 VARIS. MOLLO (GIRONA) Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Superficie del suelo: 203 m2 Uso local principal: Agrario Valor suelo: 0,00 € Valor construcción: 0,00 € Valor catastral: 0,00 € 
 
@@ -293,7 +276,6 @@ Referencia catastral: 17114A005001290000UP Provincia: GIRONA Municipio: MOLLO Si
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 19 
 
 Referencia catastral: 17114A005090010000UF Provincia: GIRONA Municipio: MOLLO Situación: Polígono 5 Parcela 9001 VARIS. MOLLO (GIRONA) Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Superficie del suelo: 13.172 m2 Uso local principal: Agrario Valor suelo: 0,00 € Valor construcción: 0,00 € Valor catastral: 0,00 € 
 
@@ -307,7 +289,6 @@ Referencia catastral: 17114A005090040000UK Provincia: GIRONA Municipio: MOLLO Si
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 20 
 
 Referencia catastral: 17114A005090050000UR Provincia: GIRONA Municipio: MOLLO Situación: Polígono 5 Parcela 9005 VARIS. MOLLO (GIRONA) Titular: AJUNTAMENT DE MOLLO NIF/CIF: P1711400J Derecho: 100,00 % de Propiedad Superficie del suelo: 880 m2 Uso local principal: Agrario Valor suelo: 0,00 € Valor construcción: 0,00 € Valor catastral: 0,00 € 
 
@@ -333,7 +314,6 @@ Para cualquier aclaración, puede llamar a la Línea Directa del Catastro 902 37
 
 **Sede Electrónica del Catastro** Certificado Catastral Telemático 
 
-Página 21 
 
 # **ANEXO DE AMBITO TERRITORIAL DEL CERTIFICADO** 
 

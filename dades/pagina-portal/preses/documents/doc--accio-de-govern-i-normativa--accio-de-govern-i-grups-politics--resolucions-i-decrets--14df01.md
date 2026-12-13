@@ -48,7 +48,6 @@ Página **1** de **4**
 
 <!-- pàgina 2 -->
 
-Núm. exp: 30/2017 
 
 D’acord amb això exposat, RESOLC: 
 
@@ -82,7 +81,6 @@ Aquest aval pot ser bancari, dipositar-se a la caixa de la corporació en efecti
 
 **3** - El **termini de vigència** de la llicència es comptarà a partir de la notificació a l’interessat de l’acord de concessió adoptat per la junta de govern, llevat que el 
 
-Página **2** de **4**
 
 <!-- pàgina 3 -->
 
@@ -112,11 +110,9 @@ propi interessat sol·licités per escrit el contrari i es resolgués favorablem
 
 **14** - En lloc visible de l’obra, haurà de figurar el **cartell** que es lliura amb la corresponent llicència. La infracció d’aquesta condició donarà lloc als perjudicis legals que causi. 
 
-Página **3** de **4**
 
 <!-- pàgina 4 -->
 
-Núm. exp: 30/2017 
 
 **15** - Una vegada acabada l’obra l’interessat en el termini legal, haurà d’efectuar la corresponent **declaració d’alta** o variació de les condicions físiques de la finca, a efectes de la seva tributació en al **contribució** per riquesa urbana. **16** - La present llicència només autoritza l’execució de les obres que s’hi esmenten, sense que en cap cas dispensi de tramitar amb les formalitats del cas la llicència corresponent als **usos** els quals es destinés l’immoble construït. 
 
@@ -126,5 +122,4 @@ Així ho decreto i signo a les Preses, 27 de juliol de 2017.
 
 Vist i plau En dono fe L’ALCALDE ACCIDENTAL SECRETARIA INTERVENCIÓ Lluis Guillaumes Picart Rafael Berga Vayreda 
 
-Página **4** de **4**
 

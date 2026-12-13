@@ -58,7 +58,6 @@ La Garrotxa
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -135,7 +134,6 @@ Així mateix, la Mesa de contractació va ratificar, per unanimitat, la proposta
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -171,7 +169,6 @@ Per tot això, i d’acord als els antecedents abans esmentats i els fonaments d
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 

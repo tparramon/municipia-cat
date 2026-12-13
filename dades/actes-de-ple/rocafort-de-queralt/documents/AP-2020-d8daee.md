@@ -73,8 +73,6 @@ El Reial decret-llei 2/2020, de 21 de gener, pel que s’aproven mesures urgents
 A més de l'anterior, assenyala també el citat article 3.Dos que, si l'increment del Producte Interior Brut (PIB) a preus constants en 2019 arribés o superés el 2,5 per 100, s'afegiria, amb efectes d'1 de juliol de 2020, un altre 1 per 100 d'increment salarial. Per a un creixement inferior 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Anna Sans March - DNI ** (SIG) el dia 14/04/2020 a les 14:57:57 i Marc Roca Banet - DNI ** (SIG) el dia 17/04/2020 a les 12:58:00
 ```
 
 <!-- pàgina 3 -->
@@ -100,8 +98,6 @@ S’exceptuen en tot cas: a) les prestacions i indemnitzacions de la Seguretat S
 4. Pels casos que l’increment retributiu no aplica _ex lege_ , l’art. 37 del Reial decret legislatiu 5 /2015, de 30 d’octubre, que aprova el Text refós de la Llei de l’Estatut bàsic de l’empleat públic, estableix que seran objecte de negociació, en el seu àmbit respectiu i en relació amb les competències de cada administració pública i amb l’abast que legalment procedeixi en cada 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Anna Sans March - DNI ** (SIG) el dia 14/04/2020 a les 14:57:57 i Marc Roca Banet - DNI ** (SIG) el dia 17/04/2020 a les 12:58:00
 ```
 
 <!-- pàgina 4 -->
@@ -125,8 +121,6 @@ Abonar els endarreriments derivats d’aquest increment en la nòmina del mes qu
 **SEGON.** Aprovar que si l'increment del Producte Interior Brut a preus constants el 2019 arribés o superés el 2,5 per 100 en els termes establerts a l’art. 3.Dos.segon paràgraf del Reial decretllei 2/2020, de 21 de gener, pel que s’aproven mesures urgents en matèria de retribucions en l’ àmbit del sector públic, s'afegiria, amb efectes 1 de juliol de 2020, de forma lineal per a tots els empleats públics d’aquest Ajuntament, un altre 1 per 100 d'increment salarial. Per a un creixement inferior al 2,5 per 100 assenyalat, l’increment disminuirà proporcionalment en funció de la reducció que s’hagi produït sobre aquest 2,5 per cent, de forma que els increments globals resultants serien: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Anna Sans March - DNI ** (SIG) el dia 14/04/2020 a les 14:57:57 i Marc Roca Banet - DNI ** (SIG) el dia 17/04/2020 a les 12:58:00
 ```
 
 <!-- pàgina 5 -->
@@ -156,8 +150,6 @@ Tot i els avenços realitzats, les desigualtats i les discriminacions cap a les 
 Les situacions de vulnerabilitat són més crues per a les dones, i això es tradueix en una major precarietat laboral d’aquestes i una feminització de la pobresa, entre d’altres. De fet, la majoria de les víctimes de pobresa energètica són dones. Però la discriminació no queda aquí. Més d’ un 70% dels contractes a temps parcials ho són de dones. A més, la bretxa salarial és una realitat que no es tanca i que hem d’abordar per erradicar-la. Això contrasta amb l’àmbit educatiu, on les dones representen el 60% de les llicenciades i en canvi els càrrecs de més 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Anna Sans March - DNI ** (SIG) el dia 14/04/2020 a les 14:57:57 i Marc Roca Banet - DNI ** (SIG) el dia 17/04/2020 a les 12:58:00
 ```
 
 <!-- pàgina 6 -->
@@ -189,8 +181,6 @@ Per tots aquests motius, el Grup Polític que conformen el Ple d’aquest Ajunta
 **Quart.** Continuar treballant per la prevenció de qualsevol mena de discriminació cap a les dones i de l’assetjament sexual o per raó de sexe en qualsevol espai, fent especial incidència en l’àmbit laboral i els espais d’oci. Tot seguint treballant amb els Plans d’Igualtat i Protocols de prevenció i abordatge de l’assetjament en compliment de la Llei Catalana 17/2015, de 21 de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Anna Sans March - DNI ** (SIG) el dia 14/04/2020 a les 14:57:57 i Marc Roca Banet - DNI ** (SIG) el dia 17/04/2020 a les 12:58:00
 ```
 
 <!-- pàgina 7 -->
@@ -222,8 +212,6 @@ Queda aprovada la proposta per unanimitat dels set regidors assistents.
 L'Organisme Autònom de Desenvolupament de la Conca de Barberà del Consell Comarcal és un ens especialitzat en gestionar programes i serveis relacionats amb la promoció econòmica, suport a l'ocupació i desenvolupament local que compta amb una àrea tècnica de promoció 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Anna Sans March - DNI ** (SIG) el dia 14/04/2020 a les 14:57:57 i Marc Roca Banet - DNI ** (SIG) el dia 17/04/2020 a les 12:58:00
 ```
 
 <!-- pàgina 8 -->
@@ -249,8 +237,6 @@ Que la conselleria de Sostenibilitat, Paisatge i Agricultura va encomanar a Conc
 ## **En conseqüència, S'ACORDA:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Anna Sans March - DNI ** (SIG) el dia 14/04/2020 a les 14:57:57 i Marc Roca Banet - DNI ** (SIG) el dia 17/04/2020 a les 12:58:00
 ```
 
 <!-- pàgina 9 -->
@@ -287,8 +273,6 @@ Queda aprovada la proposta per unanimitat dels set regidors assistents.
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Anna Sans March - DNI ** (SIG) el dia 14/04/2020 a les 14:57:57 i Marc Roca Banet - DNI ** (SIG) el dia 17/04/2020 a les 12:58:00
 ```
 
 <!-- pàgina 10 -->
@@ -336,8 +320,6 @@ El finançament de la despesa serà el següent:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Anna Sans March - DNI ** (SIG) el dia 14/04/2020 a les 14:57:57 i Marc Roca Banet - DNI ** (SIG) el dia 17/04/2020 a les 12:58:00
 ```
 
 <!-- pàgina 11 -->
@@ -363,8 +345,6 @@ _3._ La secretària interventora ha emès els corresponents informes.
 7. L’article 47.1 de la LBRL disposa que els acords de les corporacions locals s’adopten com a regla general, per majoria simple dels membres presents. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Anna Sans March - DNI ** (SIG) el dia 14/04/2020 a les 14:57:57 i Marc Roca Banet - DNI ** (SIG) el dia 17/04/2020 a les 12:58:00
 ```
 
 <!-- pàgina 12 -->
@@ -394,8 +374,6 @@ Anna Sans March - DNI ** (SIG) el dia 14/04/2020 a les 14:57:57 i Marc Roca Bane
 **Crèdit extraordinària: Creació de partida nova per l’import proposat:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Anna Sans March - DNI ** (SIG) el dia 14/04/2020 a les 14:57:57 i Marc Roca Banet - DNI ** (SIG) el dia 17/04/2020 a les 12:58:00
 ```
 
 <!-- pàgina 13 -->
@@ -451,8 +429,6 @@ El finançament de la despesa serà el següent:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Anna Sans March - DNI ** (SIG) el dia 14/04/2020 a les 14:57:57 i Marc Roca Banet - DNI ** (SIG) el dia 17/04/2020 a les 12:58:00
 ```
 
 <!-- pàgina 14 -->
@@ -484,8 +460,6 @@ Llei 7/1985, reguladora de les bases de règim local. Text consolidat
 Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Anna Sans March - DNI ** (SIG) el dia 14/04/2020 a les 14:57:57 i Marc Roca Banet - DNI ** (SIG) el dia 17/04/2020 a les 12:58:00
 ```
 
 <!-- pàgina 15 -->
@@ -513,8 +487,6 @@ El foment de la memòria històrica és important com a eina de dignificació i 
 El 27 de gener es celebra el Dia Internacional de commemoració en memòria de les víctimes de l’Holocaust, dia instaurat per Nacions Unides per posar de manifest la memòria de qui va ser víctima de la barbàrie Nazi. A Catalunya, segons un estudi del Departament d'Exterior i Relacions Institucionals del Govern català, de la Universitat Pompeu Fabra i de l'entitat Amical Mauthausen, eleva a 8.964 el nombre de deportats republicans als camps nazis. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Anna Sans March - DNI ** (SIG) el dia 14/04/2020 a les 14:57:57 i Marc Roca Banet - DNI ** (SIG) el dia 17/04/2020 a les 12:58:00
 ```
 
 <!-- pàgina 16 -->
@@ -538,8 +510,6 @@ Per tots aquests motius, el Grup Municipal d’Esquerra Republicana de Catalunya
 **PRIMER.-** Que l’Ajuntament, en col·laboració amb les entitats de la memòria històrica i les persones que han investigat, actualitzi, elabori i publiqui un cens definitiu de les persones de Rocafort de Queralt deportades als camps nazis. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Anna Sans March - DNI ** (SIG) el dia 14/04/2020 a les 14:57:57 i Marc Roca Banet - DNI ** (SIG) el dia 17/04/2020 a les 12:58:00
 ```
 
 <!-- pàgina 17 -->
@@ -555,6 +525,4 @@ En no haver-hi altres assumptes per tractar, l’alcalde aixeca la sessió. En d
 Secretària interventora Alcalde Anna Sans March Marc Roca Banet 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Anna Sans March - DNI ** (SIG) el dia 14/04/2020 a les 14:57:57 i Marc Roca Banet - DNI ** (SIG) el dia 17/04/2020 a les 12:58:00
 ```

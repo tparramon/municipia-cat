@@ -57,11 +57,8 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 2 -->
 
-ÒRGAN 
 
-DOCUMENT CERT_PLE 
 
-EXPEDIENT X2021000128 
 
 AJUNTAMENT 
 
@@ -80,11 +77,8 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 3 -->
 
-ÒRGAN 
 
-DOCUMENT CERT_PLE 
 
-EXPEDIENT X2021000128 
 
 AJUNTAMENT 
 
@@ -151,11 +145,8 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 4 -->
 
-ÒRGAN 
 
-DOCUMENT CERT_PLE 
 
-EXPEDIENT X2021000128 
 
 AJUNTAMENT 
 
@@ -218,11 +209,8 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 5 -->
 
-ÒRGAN 
 
-DOCUMENT CERT_PLE 
 
-EXPEDIENT X2021000128 
 
 AJUNTAMENT 
 

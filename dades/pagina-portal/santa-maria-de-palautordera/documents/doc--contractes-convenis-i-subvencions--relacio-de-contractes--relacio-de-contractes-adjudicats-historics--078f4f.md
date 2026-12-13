@@ -309,7 +309,6 @@ DATOS DEL CONTRATISTA
 
 CIF: G08541245 - FUNDACIO GERMANS AYMAR I PUIG, FUNDACIO PRIVADA - SPAIN (ESPANA)
 
-Fecha y Hora: 12/03/2015 10:43:13
 
 http://rpe.meh.es/regcon2/contratos/Justificante.aspx tipo CONTRATO
 
@@ -382,7 +381,6 @@ DATOS DEL CONTRATISTA
 
 CIF: B61794483 - RADAN DESINFECCIONES TECNICAS, SL - SPAIN (ESPANA)
 
-Fecha y Hora: 27/05/2015 13:39:27
 
 http://tpe.meh.es/regeon2/contratos/Justificante.aspxtipo-CONTRATO
 
@@ -463,7 +461,6 @@ CIF: B62788024 - HELP GUAU SL - SPAIN (ESPANA)
 
 http://rpe.meh.es/regcon2/contratos/) ustificante.aspx2tipo CONTRATO
 
-Fecha y Hora: 28/05/2015 13:48:38
 
 : 02/03/2016
 
@@ -543,7 +540,6 @@ DATOS. DEL CONTRATISTA
 
 CIF: J60697000 - MATERIALS SOLER SCP - SPAIN (ESPANA) .
 
-Fecha y Hora: 05/08/2015 09:37:27
 
 http://rpe.meh.es/regeon2/contratos/Justificante.aspx tipo CONTRATO 02/03/2016
 
@@ -602,7 +598,6 @@ CIF: G63685853.- ASSOCIACI PROTECTORA DANIMALS DE GRANOLLERS - SPAIN (ESPANA)
 
 x
 
-Fecha y Hora: 14/10/2015 18:22:19
 
 http://rpe.meh.es/regcon2/contratos/Justificante.aspx tipo CONTRATO 02/03/2016
 
@@ -686,7 +681,6 @@ DATOS DEL CONTRATISTA
 
 CIF: A60401585 - COMPANYIA GENERAL DAIGES DE CATALUNYA SA - SPAIN (ESPANA)
 
-Fecha y Hora: 16/09/2015 17:58:13
 
 http://rpc.meh.es/regcon2/contratos/Justificante.aspx tipo CONTRATO - 02/03/2016
 
@@ -745,7 +739,6 @@ DATOS DEL CONTRATISTA
 
 CIF: F65801003 . MUSICOP SCCL - SPAIN (ESPANA)
 
-Fecha y Hora: 16/09/2015 18:40:17
 
 http.//rpe.meh.es/regeon2/contratos/Justificante.aspx"tipocCONTRATO l 02/03/2016
 
@@ -804,7 +797,6 @@ DATOS DEL CONTRATISTA
 
 CIF: A58074071 - SOCIEDAD DE AUTOMVILES REUNICOS SA - SPAIN (ESPANA)
 
-Fecha y Hora: 23/06/2015 11:52:03
 
 http://rpe.meh.es/regeon2/contratos/Justificante.aspx"tipocCONTRATO . 02/03/2016
 
@@ -859,7 +851,6 @@ DATOS DEL CONTRATISTA
 
 CIF: A80349590 - CEPSA CARD SA - SPAIN (ESPANA)
 
-Fecha y Hora: 28/12/2015 11:36:29
 
 http://rpe.meh.es/regcon2/contratos/Justificante.aspx tipo CONTRATO 02/03/2016
 
@@ -919,7 +910,6 @@ DATOS DEL CONTRATISTA
 
 CIF: G61784898 - FUNDACIO ACCIO BAIX MONTSENY - SPAIN (ESPANA)
 
-Fecha y Hora: 05/11/2015 09:59:37
 
 http://rpe.meh.es/regcon2/contratos/Justificante:aspx tipo CONTRATO l 02/03/2016
 
@@ -995,7 +985,6 @@ DATOS DEL CONTRATISTA
 
 CIF: J60697000 - MATERIALS SOLER SCP - SPAIN (ESPANA)
 
-Fecha y Hora: 06/10/2015 10:59:21
 
 http://rpc.meh.es/regcon2/contratos/Justificante.aspx tipo CONTRATO
 
@@ -1083,7 +1072,6 @@ DATOS DEL CONTRATISTA
 
 CIF: B65527673 - DI-SEQ EQUIPAMENTS I SERVEIS SL - SPAIN (ESPANA)
 
-Fecha y Hora: 12/11/2015 09:50:38
 
 http://rpe.meh.es/regeon2/contratos/Justificante. aspx2tipo-cCONTRATO
 
@@ -1150,7 +1138,6 @@ DATOS DEL CONTRATISTA
 
 CIF: B63054225 - J RIERA MAGATZEM CONSTRUCCIO SL - SPAIN (ESPANA)
 
-Fecha y Hora: 05/08/2015 09:25:50
 
 http://pe.meh.es/regeon2/contratos/Justificante.aspx tipo CONTRATO
 

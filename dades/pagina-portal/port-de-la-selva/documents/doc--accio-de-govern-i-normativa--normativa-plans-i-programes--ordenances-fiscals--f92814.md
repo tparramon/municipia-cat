@@ -133,7 +133,6 @@ Quotes mensuals:
 
 - Per activitat a la Piscina de Roses, dissabtes tarda, i per trimestre: 100,00 EUR. C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F 
 
-Plana 3 / 5
 
 <!-- pàgina 4 -->
 
@@ -175,5 +174,4 @@ corresponguin en cada cas, hom s'ajustarà al que disposa l'article 77 i següen
 
 C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F 
 
-Plana 5 / 5
 

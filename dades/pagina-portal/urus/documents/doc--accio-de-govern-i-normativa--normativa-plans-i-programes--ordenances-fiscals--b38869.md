@@ -113,13 +113,11 @@ Per accedir a la bonificació de l’impost sobre béns immobles caldrà que el 
 
 - La factura o certificat de l’instal·lador que acrediti que la instal·lació cobreix el 30% del consum total anual. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 4 -->
 
 # A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 - Els documents que acreditin que la instal·lació està executada i legalitzada davant de la Generalitat de Catalunya: Inscripció al RAC (Registre d’Autoconsum de Catalunya) o en cas de no tenir-lo, inscripció al RITSIC (Registre Instal·lacions Tècniques Seguretat Industrial de Catalunya), pels immobles no connectats a la xarxa. 
 
@@ -145,13 +143,11 @@ La concessió i denegació d’exempcions o bonificacions correspon a l’òrgan
 
 1. Són subjectes passius, a títol de contribuents, les persones naturals i jurídiques i les entitats a les quals es refereix l’article 35.4 de la llei 58/2003, de 17 de desembre, General Tributària, que ostentin la titularitat del dret que, en casa cas sigui constitutiu del fet imposable del present impost. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 5 -->
 
 # A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 En el supòsit de concurrència de varis concessionària sobre un mateix immoble de característiques especials, serà substitut del contribuent aquell que hagi de satisfer el major cànon, d’acord amb el que estableix l’article 63 del Reial Decret Legislatiu 2/2004, de 5 de març. 
 
@@ -191,13 +187,11 @@ b) Pels béns immobles de naturalesa rústica: 0,60%
 
 c) Pels béns immobles de característiques especials: 1,30% 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 6 -->
 
 # A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 ## **Article 8.- Quotes.** 
 
@@ -227,13 +221,11 @@ L’impost es merita el primer dia del període impositiu
 
 7.- Sens perjudici de les formes de col·laboració que s0estableixin, la inspecció d’aquest impost es portarà a terme pels òrgans competents de l’administració de l’estat. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 7 -->
 
 A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 ## **Article 12.- Afecció de béns.** 
 
@@ -257,7 +249,6 @@ Aquesta Ordenança aprovada pel Ple en sessió celebrada a Urús, a 7 de novembr
 
 En ús de les facultats concedides pels articles 133.2 i 142 de la Constitució i per l’article 106 de la Llei 7/1985, de 2 d’abril, reguladora de les Bases de Règim Local, i de conformitat amb el que es disposa en els articles 15 i següents del reial Decret Legislatiu  2/2004 pel qual s’aprova el text Refós de la Llei reguladora de les Hisendes 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 8 -->
 
@@ -287,13 +278,11 @@ Locals aquest Ajuntament estableix la "Taxa per la recollida d’escombraries", 
 
 Gaudiran d’exempció subjectiva aquells contribuents que hagin estat declarats pobres per precepte legal, ja estiguin inscrits en el Padró de Beneficència com a pobres de solemnitat, o obtinguin ingressos anuals inferiors als que corresponguin al salari mínim interprofessional. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 9 -->
 
 # A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 ## **Article 6.- Quota tributària.** 
 
@@ -320,13 +309,11 @@ d’ **URÚS** (GIRONA)
 
 1. S’acredita la Taxa i neix l’obligació de contribuir des del moment en què s’iniciï la prestació del servei, entenent-se iniciada, donada la naturalesa de recepció obligatòria del mateix, quan estigui establert i en funcionament el servei municipal de recollida d’escombraries domiciliàries en els carrers o llocs on figuren les cases o locals 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 10 -->
 
 # A J U N T A M E NT 
 
-d’ **URÚS** (GIRONA) 
 
 utilitzats pels contribuents subjectes a la Taxa; així com el dipòsit de la mateixa a l’abocador municipal. 
 
@@ -352,7 +339,6 @@ Contra el present Acord, conforme a l'article 19 del Text Refós de la Llei Regu
 
 Urús, 27 de desembre de 2024, L’alcaldessa. Maria Sans Pi Gibert. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat 
 
 
 Signat per: Diputació de Girona 

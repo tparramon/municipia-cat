@@ -91,7 +91,6 @@ Atès que en data 13 de desembre de 2017 el ple municipal va acordar la dissoluc
 
 Atès que s’han practicat les corresponents operacions de liquidació de la societat. 
 
-445657  A
 
 <!-- pàgina 3 -->
 
@@ -125,7 +124,6 @@ S’acorda pe Ple municipal, en funcions de junta general de CALP, l’adopció 
 
 PRIMER .  Ampliar l’objecte social de CALP en el sentit que inclogui l’organització de tot tipus d’activitats turístiques així com la realització d’obres municipals, manteniments i reparacions. 
 
-445658  A
 
 <!-- pàgina 4 -->
 
@@ -159,7 +157,6 @@ PRIMER .- Conferir poder a favor de FRANCESC GOMEZ SANCHEZ amb DNI núm 40.826.8
 
 - La sol·licitud del certificat de firma electrònica podrà realitzar-se entre les oficines de registre de l’ Agència Estatal de l’ Administració Tributària o davant altres oficines de registre delegades dels 
 
-445659  A
 
 <!-- pàgina 5 -->
 
@@ -175,7 +172,6 @@ S’informa que les càrregues econòmiques que es poguessin generar es repartir
 
 A petició de l’Alcalde, la secretaria llegeix el projecte de conveni constitutiu de la comunitat, redactat d’acord amb el que disposa l’art. 126 del TRLMRLC acordat a aquesta reunió conjunta prèvia dels representants amb el següent text 
 
-445660  A
 
 <!-- pàgina 6 -->
 
@@ -207,7 +203,6 @@ _TÍTOL PRIMER: DISPOSICIONS GENERALS_
 
 Article 1. Objecte, denominació, àmbit territorial i membres: 
 
-445661  A
 
 <!-- pàgina 7 -->
 
@@ -243,7 +238,6 @@ Les finalitats a aconseguir i els serveis a prestar per la Comunitat, sens perju
 
 - Promoure els serveis propis de la Comunitat així com la seva difusió i promoció de la seva utilització. 
 
-445662  A
 
 <!-- pàgina 8 -->
 
@@ -281,7 +275,6 @@ _TÍTOL SEGON: RÈGIM ORGÀNIC I FUNCIONAL_
 
    - c. La Secretaria 
 
-445663  A
 
 <!-- pàgina 9 -->
 
@@ -323,7 +316,6 @@ _TÍTOL SEGON: RÈGIM ORGÀNIC I FUNCIONAL_
 
 - f. Modificar el conveni. 
 
-445664  A
 
 <!-- pàgina 10 -->
 
@@ -363,7 +355,6 @@ _TÍTOL SEGON: RÈGIM ORGÀNIC I FUNCIONAL_
 
 1. Els recursos financers de la Comunitat de Municipis cardosencs estaran integrats per recursos externs que la comunitat pugui aconseguir. Per tant, la Comunitat podrà sol·licitar ser receptora de les subvencions i ajuts que es considerin més adequats i als quals legalment pugui presentar-se en nom propi o de forma subsidiària als ens associats. 
 
-445665  A
 
 <!-- pàgina 11 -->
 
@@ -407,7 +398,6 @@ Article 13. Separació de la comunitat
 
 Un cop rebuda la comunicació de separació d’algun membre, es reunirà el Consell per 
 
-445666  A
 
 <!-- pàgina 12 -->
 
@@ -443,7 +433,6 @@ Tramitació del procediment administratiu i entrada en vigor  de la Comunitat
 
 2. La comunitat iniciarà les seves activitats prèvia formalització de l’acta de constitució que subscriuran els ajuntaments comuners, un exemplar de la qual s’enviarà al Departament de Governació i Relacions Institucionals. 
 
-445667  A
 
 <!-- pàgina 13 -->
 
@@ -469,4 +458,3 @@ No n’hi ha
 
 I no havent-hi més assumptes que tractar i complint l'objecte de l'acte, l'Alcalde-President aixeca la Sessió sent les 14.25 hores, de la qual cosa com a Secretari en dono fe. 
 
-445668  A

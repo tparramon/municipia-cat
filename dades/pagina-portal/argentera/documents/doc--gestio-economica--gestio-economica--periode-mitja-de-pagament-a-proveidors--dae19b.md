@@ -82,8 +82,6 @@ Lurdes Bretón Díaz - DNI ** (SIG) el dia 20/01/2022 a les 20:17:48
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Lurdes Bretón Díaz - DNI ** (SIG) el dia 20/01/2022 a les 20:17:48
 ```
 
 <!-- pàgina 3 -->
@@ -119,8 +117,6 @@ Lurdes Bretón Díaz - DNI ** (SIG) el dia 20/01/2022 a les 20:17:48
 **Segon.-** Que de les factures pendents de pagar al final d’exercici 2021, s’ obtenen les següents dades: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Lurdes Bretón Díaz - DNI ** (SIG) el dia 20/01/2022 a les 20:17:48
 ```
 
 <!-- pàgina 4 -->
@@ -158,8 +154,6 @@ Lurdes Bretón Díaz - DNI ** (SIG) el dia 20/01/2022 a les 20:17:48
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Lurdes Bretón Díaz - DNI ** (SIG) el dia 20/01/2022 a les 20:17:48
 ```
 
 <!-- pàgina 5 -->
@@ -195,8 +189,6 @@ Lurdes Bretón Díaz - DNI ** (SIG) el dia 20/01/2022 a les 20:17:48
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Lurdes Bretón Díaz - DNI ** (SIG) el dia 20/01/2022 a les 20:17:48
 ```
 
 <!-- pàgina 6 -->
@@ -208,7 +200,5 @@ Lurdes Bretón Díaz - DNI ** (SIG) el dia 20/01/2022 a les 20:17:48
 Contra la present resolució, per tractar-se d’un acte administratiu de tràmit no qualificat, no procedeix la interposició de cap tipus de recurs 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Lurdes Bretón Díaz - DNI ** (SIG) el dia 20/01/2022 a les 20:17:48
 ```
 

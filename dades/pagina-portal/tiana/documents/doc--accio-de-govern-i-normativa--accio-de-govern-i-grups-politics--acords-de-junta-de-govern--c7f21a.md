@@ -44,7 +44,6 @@ JGL161122
 
 <!-- pàgina 2 -->
 
-JGL161122 
 
 **<mark>COMUNICACIÓ OFFLINE, ONLINE I COMUNITY MANAGER. 9.- EXPEDIENT 2705/2022. DESPESA ADQUISICIÓ LLIBRES. 10.- EXPEDIENT 2892/2022. PROPOSTA DE DESPESA TREBALLS SENYALITZACIÓ HORITZONTAL 11.- EXPEDIENT 2823/2022. CONTRACTACIÓ SUPORT TÈCNIC REDACCIÓ PROJECTE EXECUTIU.</mark>** 
 
@@ -78,7 +77,6 @@ JGL161122
 
 <!-- pàgina 3 -->
 
-JGL161122 
 
 <mark>d’intervenció. (Exp. 3045/2022).</mark> 
 
@@ -102,7 +100,6 @@ JGL161122
 
 <!-- pàgina 4 -->
 
-JGL161122 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -132,7 +129,6 @@ JGL161122
 
 <!-- pàgina 5 -->
 
-JGL161122 
 
 # **<mark>ACORDA:</mark>** 
 
@@ -164,7 +160,6 @@ JGL161122
 
 <!-- pàgina 6 -->
 
-JGL161122 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -192,7 +187,6 @@ JGL161122
 
 <!-- pàgina 7 -->
 
-JGL161122 
 
 # **<mark>7.- EXPEDIENT 3047/2022. DESPESA ADQUISICIÓ PILONES I BANC.</mark>** 
 
@@ -224,7 +218,6 @@ JGL161122
 
 <!-- pàgina 8 -->
 
-JGL161122 
 
 <mark>fusta. a favor de ADO Urban Furniture SL, per un import 920,50€ (més IVA de 193,31€), de conformitat amb l’oferta presentada per registre en data 2022-E-RC-4788 9/11/22</mark> 
 
@@ -250,7 +243,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 9 -->
 
-JGL161122 
 
 En conseqüència, la Junta de govern local 
 
@@ -284,7 +276,6 @@ En conseqüència, la Junta de govern local
 
 <!-- pàgina 10 -->
 
-JGL161122 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 30 d'agost de 2022.</mark> 
 
@@ -312,7 +303,6 @@ JGL161122
 
 <!-- pàgina 11 -->
 
-JGL161122 
 
 # **<mark>Antecedents de fet</mark>** 
 
@@ -342,7 +332,6 @@ JGL161122
 
 <!-- pàgina 12 -->
 
-JGL161122 
 
 **<mark>Segon:</mark>** <mark>Autoritzar i disposar una despesa per import de 5.942,91 euros (Preu: 4.911,50 euros + 21% d’IVA: 1.031,41 euros), a favor de TEMAVIAL SL, amb CIF B60736600, amb càrrec a l’aplicació pressupostària de despesa 1330-22199 de l’exercici 2022.</mark> 
 
@@ -370,7 +359,6 @@ JGL161122
 
 <!-- pàgina 13 -->
 
-JGL161122 
 
 # <mark>ACORDA:</mark> 
 
@@ -404,7 +392,6 @@ JGL161122
 
 <!-- pàgina 14 -->
 
-JGL161122 
 
 <mark>l´Ajuntament de Tiana de data 30 d'agost de 2022.</mark> 
 
@@ -432,7 +419,6 @@ JGL161122
 
 <!-- pàgina 15 -->
 
-JGL161122 
 
 <mark>Vist l’expedient 2323/2022, incoat per a la licitació de l’autorització per a l’ús privatiu del bar del camp de futbol per la serva explotació així com per a la realització de tasques de consergeria i manteniment.</mark> 
 
@@ -451,7 +437,6 @@ JGL161122
 
 <!-- pàgina 16 -->
 
-JGL161122 
 
 # <mark>ACORDA</mark> 
 
@@ -479,7 +464,6 @@ JGL161122
 
 <!-- pàgina 17 -->
 
-JGL161122 
 
 
 <mark>Acceptar, en tots els seus termes, la subvenció concedida per la Diputació de Barcelona, en el marc de la convocatòria del Catàleg 2022 del Pla de concertació Xarxa de Governs Locals 2020-2023 Codi 22/Y/330209, d'import 2.677,23, euros "Prevenció d'incendis forestals: Conservació de la infraestructura estratègica".</mark> 
@@ -507,7 +491,6 @@ JGL161122
 
 <!-- pàgina 18 -->
 
-JGL161122 
 
 <mark>socials”.</mark> 
 
@@ -549,7 +532,6 @@ _<mark>El projecte es limita a millorar-ne els tancaments existents i rehabilita
 
 <!-- pàgina 19 -->
 
-JGL161122 
 
 _<mark>S’informa favorablement l’expedient.</mark>_ 
 
@@ -583,7 +565,6 @@ Vist l’informe d’inici d’expedient de data 9 de novembre de 2022 per a la 
 
 <!-- pàgina 20 -->
 
-JGL161122 
 
 Vist el pressupost presentat per la mercantil Reyes, Informática y Tecnología, SL de 8 de novembre,  obrant a l'expedient. 
 
@@ -611,7 +592,6 @@ En conseqüència, la Junta de govern local
 
 <!-- pàgina 21 -->
 
-JGL161122 
 
 <mark>unanimitat dels assistents.</mark> 
 
@@ -645,7 +625,6 @@ JGL161122
 
 <!-- pàgina 22 -->
 
-JGL161122 
 
 <mark>ping-pong antivandàlica,  a favor de D.M.V. Sports Madison S.L, per un import 908,26 euros + 190 euros (21% IVA), de conformitat amb l’oferta presentada per registre en data  31 d’octubre amb referència 4643.</mark> 
 

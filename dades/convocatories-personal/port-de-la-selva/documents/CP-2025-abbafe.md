@@ -44,7 +44,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 aju
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
 
 
 **BASES REGULADORES DEL PROCÉS DE SELECCIÓ PER A LA CONSTITUCIÓ D’UNA BORSA DE TREBALL PER COBRIR AMB CARÀCTER INTERÍ EL LLOC DE TREBALL DE SECRETARI/ÀRIA DE L’AJUNTAMENT DEL PORT DE LA SELVA EN SUPÒSITS D’ABSÈNCIA O VACANT** 
@@ -61,11 +60,9 @@ De conformitat amb l’anterior, l’existència d’una borsa de treball de sec
 
 ## **1. OBJECTE DE LA CONVOCATÒRIA I FUNCIONS DEL LLOC DE TREBALL** 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
 
 
 Sens perjudici de la competència que atorga a la Comunitat Autònoma l’article 53 del Reial Decret 128/2018, l'objecte de la present convocatòria és la creació i regulació d’una borsa de treball per a la selecció de personal interí, mitjançant el sistema de selecció de concurs-oposició, i posterior nomenament de la Direcció General de l’Administració Local, per al desenvolupament de les funcions del lloc de treball de secretaria de classe segona de l’Ajuntament del Port de la Selva, subescala de secretaria d’entrada. 
@@ -91,11 +88,9 @@ Per poder prendre part en el procés de selecció és necessari que les persones
 a) Tenir la nacionalitat espanyola. 
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
 
 
 b) Haver complert setze anys i no excedir de l’edat de jubilació forçosa fixada per la llei. 
@@ -119,11 +114,9 @@ Aquests requisits s’han de reunir l’últim dia del termini de presentació d
 ## **3. TERMINI I FORMA DE PRESENTACIÓ DE SOL·LICITUDS DE PARTICIPACIÓ. ADMISSIÓ DE LES PERSONES ASPIRANTS** 
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
 
 
 Les persones aspirants que desitgin prendre part en aquesta convocatòria han de presentar una sol·licitud adreçada a l’alcaldessa presidenta de l’Ajuntament del Port de la Selva, de conformitat amb el model normalitzat que consta en l’Annex de les presents Bases, preferentment de forma electrònica, a la Seu Electrònica de l’Ajuntament (elportdelaselva.eadministracio.cat) o presencialment, en hores d’atenció al públic (de dilluns a divendres, de 10.00 a 14.00 hores), al Registre General de l’Ajuntament, ubicat al carrer del Mar, 1 d’aquesta població. També es poden presentar en les oficines de correus d’acord amb el que estableix l’article 16.4 de la Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques. 
@@ -154,11 +147,9 @@ No es valorarà cap mèrit que no compti amb la deguda acreditació.
 
 La Presidenta de la Corporació dictarà resolució en el termini màxim d’un mes des de la finalització del termini de presentació de sol·licituds de 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
 
 
 participació al procés selectiu, per declarar aprovades provisionalment les llistes de persones aspirants admeses i excloses. En l’esmentada resolució, s’han d’indicar els llocs on es troben exposades al públic les llistes completes certificades de les persones aspirants admeses i excloses. 
@@ -181,11 +172,9 @@ D’acord amb l’establert a l’article 60 del Text Refós de la Llei de l’E
 
 El personal d’elecció o de designació política, els funcionaris interins i el personal eventual no podran formar part dels òrgans de selecció. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
 
 
 La pertinença als òrgans de selecció serà sempre a títol individual, i no es podrà ostentar aquesta pertinença en representació o per compte d’altri. 
@@ -213,11 +202,9 @@ Els membres de l’òrgan de selecció es poden abstenir i les persones aspirant
 De cada sessió que faci l’òrgan de selecció, se n’ha d’estendre l’acta corresponent, signada pel secretari, que n’ha de donar fe, amb el vistiplau del president. També podrà ser signada per la resta de membres de l’òrgan de selecció, si així s’estableix per acord del mateix. 
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
 
 
 L’òrgan de selecció resoldrà per majoria tots els dubtes que puguin sorgir en relació amb l’aplicació i la interpretació d’aquestes bases, així com la forma d’actuació en els casos no previstos en les mateixes. 
@@ -264,11 +251,9 @@ El tribunal podrà acordar si les errades en la contestació de les preguntes de
 
 L’òrgan de selecció establirà una prova de caràcter eminentment pràctica relacionada amb les funcions pròpies i matèries del lloc de treball recollides al punt 1 o les matèries, que amb caràcter orientatiu, s’indiquen en l’anterior punt 6.1. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
 
 
 Les persones aspirants disposaran del temps que determini l’òrgan de selecció per a la realització de l’exercici que consistirà en la resolució d’un o dos supòsits pràctics plantejats per l’òrgan seleccionador. 
@@ -296,11 +281,9 @@ No es valoren els serveis prestats a les administracions públiques en qualitat 
 L’acreditació documental d’aquesta experiència es fa amb l’informe de vida laboral emès dins el mes anterior a l’acabament del termini de presentació d’instàncies, més certificat de serveis prestats quan es vulgui acreditar experiència prèvia. 
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
 
 
 b) Formació i perfeccionament: Es valorarà l’assistència a cursos, jornades i seminaris de formació, d’especialització o de perfeccionament, fins a un màxim de 4 punts i d’acord amb el següent barem: 
@@ -333,7 +316,6 @@ Les diplomatures que donin accés a un segon cicle o que estiguin incorporades d
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
 
 
 d) Competències en tecnologies i comunicació (ACTIC). Es valorarà estar en possessió del certificat bàsic o mitjà d’acreditació de competències en matèria de societat de la informació de la Generalitat de Catalunya, fins un màxim de 0,5 punts, segons la distribució següent: 
@@ -372,7 +354,6 @@ Aquesta fase, si així ho determina l’òrgan de selecció, consistirà:
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
 
 
 s’elaborarà i es valorarà per part d’una persona especialitzada. 
@@ -401,7 +382,6 @@ La crida dels integrants de la borsa per proposar-los el nomenament interí es r
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
 
 
 en contacte amb l’ens local dins del dia hàbil següent, es cridarà la persona següent de la llista de la borsa de treball. 
@@ -432,7 +412,6 @@ a) La renúncia expressa de la persona candidata a formar part de la borsa de tr
 
 b) La renúncia voluntària al nomenament interí durant la seva vigència. c) La declaració falsa, per part de l’aspirant, dels mèrits i requisits de participació en aquesta convocatòria. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 14 -->
 
@@ -458,11 +437,9 @@ b) Declaració responsable de no estar afectada per la normativa d’incompatibi
 Llevat de força major, en cas de no presentar en termini, la documentació, o resultar d’aquesta que no reuneix qualsevol dels requisits exigits, la persona aspirant proposada decaurà en tots els seus drets al nomenament i derivats de la superació del 
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 15 -->
 
-AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
 
 
 procés de selecció, sense perjudici de les possibles responsabilitats penals en les quals hagi pogut eventualment incórrer. 
@@ -496,11 +473,9 @@ D’acord amb l’ordre establert a la borsa de treball, la Presidenta de la Cor
 Contra els actes i resolucions de l’alcalde/essa de la corporació, es pot interposar, potestativament, recurs de reposició davant de l’òrgan que l’ha dictat, dins del termini d’un mes, comptat a partir del dia següent al de la seva publicació, o, directament, recurs contenciós administratiu davant el Jutjat Contenciós Administratiu Girona, dins del termini de 2 mesos comptats a partir del dia següent a aquell en què tingui lloc la publicació d’aquest acte. 
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 16 -->
 
-AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
 
 
 Contra els actes i les resolucions del Tribunal qualificador, per tractar-se d’un òrgan col·legiat dependent de l’alcalde/essa de la corporació els actes del qual no exhaureixen la via administrativa, es pot interposar recurs d’alçada davant l’alcalde/essa de l’ajuntament, en el termini i amb els efectes que estableixen els articles 121 i 122 de la Llei 39/2015, de 1 d’octubre, del procediment administratiu comú de les administracions públiques. 
@@ -512,22 +487,18 @@ L’acord d’aprovació de les bases és susceptible de recurs de reposició da
 El responsable del tractament de les dades personals és l’Ajuntament del Port de la Selva. La finalitat del tractament és la gestió del procés de provisió del lloc de treball ofert i de selecció de persones interessades en ocupar el lloc de treball ofert. Les dades es conserven indefinidament, llevat que la persona interessada en sol·liciti la supressió. La legitimació del tractament d’aquestes dades és el consentiment de la persona interessada i la missió realitzada en interès públic d’acord amb el Capítol I del Títol IV del text refós de la Llei de l’Estatut bàsic de l’empleat públic aprovat per Reial decret legislatiu 5/2015, de 30 d’octubre. Pel que fa als destinataris, les dades no es comuniquen a terceres persones alienes al procés selectiu. Durant el procés es podran publicar dades identificatives dels participants si així ho preveuen les bases de la convocatòria. Les persones interessades poden exercir els drets d’accés, rectificació, supressió, oposició al tractament i sol·licitud de la limitació del tractament adreçant-se a l’Ajuntament del Port de la Selva; també podran retirar el consentiment en qualsevol moment, sense que això afecti la licitud del tractament basat en el consentiment previ a la seva retirada. Els interessats tenen el dret a presentar una reclamació davant de l’Autoritat Catalana de Protecció de Dades. 
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 17 -->
 
-AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
 
 
 **ANNEX.  SOL·LICITUD PER PRENDRE PART EN EL PROCÉS SELECTIU PER A LA CONSTITUCIÓ D’UNA BORSA DE TREBALL PER COBRIR AMB CARÀCTER INTERÍ EL LLOC DE TREBALL DE SECRETARI/ÀRIA DE L’AJUNTAMENT DEL PORT DE LA SELVA EN SUPÒSITS D’ABSÈNCIA O VACANT** 
 
 SOL·LICITUD DE PARTICIPACIÓ EN EL PROCÉS DE SELECCIÓ 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 18 -->
 
-AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
 
 
 Dades personals 
@@ -555,11 +526,9 @@ Per tot això, **SOL·LICITO** :
 Primer. Que s’admeti la present sol·licitud de participació en el procés selectiu convocat per la constitució d’una borsa de treball, amb caràcter interí, per cobrir el lloc de treball de secretaria de l’ajuntament en supòsits d’absència o vacant. 
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 19 -->
 
-AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
 
 
 Segon. Que s’admeti, així mateix, la documentació que s’adjunta a la present sol·licitud: 
@@ -581,7 +550,6 @@ Segon. Que s’admeti, així mateix, la documentació que s’adjunta a la prese
 (Signatura) 
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F 
 
 Signat per: Diputació de Girona 
 

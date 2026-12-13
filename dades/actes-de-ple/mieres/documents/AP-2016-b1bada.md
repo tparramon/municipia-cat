@@ -51,7 +51,6 @@ C/ del Curreró, 5  - 17830  MIERES – amieres@mieres.cat  - Tel. 972.680.18 **
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE MIERES 
 
 # **2. PRENDRE CONEIXEMENT DE L’AGENDA PÚBLICA DE L’EQUIP DE GOVERN.** 
 
@@ -61,11 +60,9 @@ El senyor Enric Domène **c** h i Mallarach, alcalde-president dóna compte de l
 
 El Ple en resta assabentat **.** 
 
-C/ del Curreró, 5  - 17830  MIERES – amieres@mieres.cat  - Tel. 972.680.18 **4** Fax 972.680.300
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE MIERES 
 
 
 # **3. PRENDRE CONEIXEMENT DE LES RESOLUCIONS DE L’ALCALDIA, SI S’ESCAU.** 
@@ -102,7 +99,6 @@ Fax 972.680.300
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE MIERES 
 
 
 Els contractes menors no poden tenir una durada superior a un any **n** i ser objecte de pròrroga. 
@@ -133,11 +129,9 @@ Serveis
 |<br>km 5,4<br>08640 OLESA DE<br>MONTSERRAT<br>A62518121|<br>festa major|Lloguers|Total|247,81 €|
 
 
-C/ del Curreró, 5  - 17830  MIERES – amieres@mieres.cat  - Tel. 972.680.18 **4** Fax 972.680.300
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE MIERES 
 
 
 # Obres 
@@ -176,11 +170,9 @@ AJUNTAMENT DE MIERES
 
 La proposta és aprovada **p** er **unanimitat.** 
 
-C/ del Curreró, 5  - 17830  MIERES – amieres@mieres.cat  - Tel. 972.680.18 **4** Fax 972.680.300
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE MIERES 
 
 
 # **6. PROPOSTA D’APROVACIÓ DE FACTURES.** 
@@ -215,11 +207,9 @@ El senyor Enric Domènech i Mallarach, alcalde-president, proposa **a** l Ple mu
 |2016/150|<sup>Consell Comarc</sup><sup>**a**</sup><br>de la Garrotxa<br>l|Disciplina urbanística<br>maig2016|943|46500|242,94 €|
 
 
-C/ del Curreró, 5  - 17830  MIERES – amieres@mieres.cat  - Tel. 972.680.18 **4** Fax 972.680.300
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE MIERES 
 
 |2016/151|<sup>Consell Comarc</sup><sup>**a**</sup><br>de la Garrotxa<br>l|Assessorament<br>urbanístic maig2016|943|46500|284,04 €|
 |---|---|---|---|---|---|
@@ -246,11 +236,9 @@ AJUNTAMENT DE MIERES
 |2016/168|<sup>Consell Comarc</sup><sup>**a**</sup><br>de la Garrotxa<br>l|Servei assistència<br>secretaria intervenció<br>increment 1% segons<br>conveni|943|46500|8,88 €|
 
 
-C/ del Curreró, 5  - 17830  MIERES – amieres@mieres.cat  - Tel. 972.680.18 **4** Fax 972.680.300
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE MIERES 
 
 |Autonet&oil|Benzina cotxe brigada|920|22103|50,00 €|
 |---|---|---|---|---|
@@ -284,11 +272,9 @@ Consta també a l’expedie **n** t l’informe jurídic emès pel secretari-int
 
 El senyor Enric Domènec **h** i Mallarach, alcalde-president, proposa al **P** le l’adopció del següent acord: 
 
-C/ del Curreró, 5  - 17830  MIERES – amieres@mieres.cat  - Tel. 972.680.18 **4** Fax 972.680.300
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DE MIERES 
 
 1. Concedir al senyor Jos **e** p Ignasi Molins i Amat llicència urbanística **p** er a realitzar les obres de col·locació de ta **n** ca amb fil pastor elèctric a la finca de la **C** adellà proper al camí de Ruïtlles amb les s **e** güents condicions: 
 
@@ -320,11 +306,9 @@ En aquest punt, l’Alcalde **e** xplica que les  bases que regulen les sub **v*
 
 Vistes les explicacions s’a **p** rova deixar aquest punt a sobre la taula. 
 
-C/ del Curreró, 5  - 17830  MIERES – amieres@mieres.cat  - Tel. 972.680.18 **4** Fax 972.680.300
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DE MIERES 
 
 
 # **9. PROPOSTA D’ADHESIÓ A L’ENTITAT ASSOCIACIÓ DE MICROPOBLES DE CATALUNYA.** 
@@ -357,7 +341,6 @@ C/ del Curreró, 5  - 17830  MI
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DE MIERES 
 
 2. Comunicar aquests aco **r** ds al Parc Natural de la Zona Volcànica de la Garrotxa i de Turisme Garrotxa. 
 
@@ -373,11 +356,9 @@ Pel que fa a les instituci **o** ns públiques catalanes, el Fons Català d **e*
 
 <mark>Però és d’ençà del 19 d’a</mark> **<mark>b</mark>** <mark>ril de 2015 quan es va enfonsar un vaixell a</mark> **<mark>m</mark>** <mark>b centenars de persones que fugien del</mark> **<mark>s</mark>** <mark>seus països cercant refugi camí d’Eur</mark> **<mark>o</mark>** <mark>pa, que es va despertar una onada d’ind</mark> **<mark>i</mark>** <mark>gnació i rebuig de part de la ciutadania eur</mark> **<mark>o</mark>** <mark>pea a la manca de resposta dels Estats</mark> **<mark>a</mark>** <mark>mb les persones refugiades. Aquell dia m</mark> **<mark>o</mark>** <mark>lts ajuntaments catalans van mostrar la seva solidaritat amb el municipi de L</mark> **<mark>a</mark>** <mark>mpedusa, que esdevindria la principal ad</mark> **<mark>m</mark>** <mark>inistració pública que oferia acollida, aixo</mark> **<mark>p</mark>** <mark>luc i assistència a les persones que cercav</mark> **<mark>e</mark>** <mark>n refugi, sense tenir-ne les competències n</mark> **<mark>i</mark>** <mark>els recursos.</mark> 
 
-C/ del Curreró, 5  - 17830  MIERES – amieres@mieres.cat  - Tel. 972.680.18 **4** Fax 972.680.300
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT DE MIERES 
 
 <mark>Durant l’estiu de 2015</mark> **<mark>E</mark>** <mark>uropa va assistir a una greu crisi hu</mark> **<mark>m</mark>** <mark>anitària com a conseqüència del desplaçament forçat de centenars de milers de p</mark> **<mark>e</mark>** <mark>rsones, la gran majoria, ciutadans sirians, però també afganesos, eritreus, sudaneso</mark> **<mark>s</mark>** <mark>i iraquians. Els vam veure travessar el s</mark> **<mark>u</mark>** <mark>d-est d’Europa durant mesos passant per</mark> **<mark>T</mark>** <mark>urquia, Grècia, Macedònia, Sèrbia, Hongria, Àustria, Alemanya... Una situació que havia viscut la Mediterrània la primavera d’aquell any, esdevenint una veritable fo</mark> **<mark>s</mark>** <mark>sa comuna per milers de persones que f</mark> **<mark>u</mark>** <mark>gien de Líbia, del Sudan, Eritrea, Somàlia</mark> **<mark>,</mark>** <mark>Nigèria, Mali… Persones que escapaven</mark> **<mark>d</mark>** <mark>e l’horror de la guerra, esperant una nova v</mark> **<mark>i</mark>** <mark>da digna.</mark> 
 
@@ -389,11 +370,9 @@ En aquest sentit, l’acord **d** el passat 18 de març del Consell Europ **e** 
 
 Un cop més veiem com **e** ls governs dels Estats membres de la UE parteixen d’una premissa falsa: blindar le **s** fronteres d'Europa acabarà amb la crisi **h** umanitària a la Mediterrània. Traslladar l **e** s persones refugiades i migrants a un estat tercer no és acabar amb la crisi huma **n** itària, sinó expulsar-la de territori comunitari, i prioritzar les operacions de control i se **g** uretat en lloc de les de salvament a les ai **g** ües frontereres. Si volem acabar amb el tr **à** fic d’éssers humans i amb les morts a la **M** editerrània, cal voluntat política garantint vies segures i legals: visats humanitari **s** , possibilitat de sol·licitar l’asil en ambaixa **d** es i consolats europeus en els països d’ori **g** en i trànsit, etc. 
 
-C/ del Curreró, 5  - 17830  MIERES – amieres@mieres.cat  - Tel. 972.680.18 **4** Fax 972.680.300
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT DE MIERES 
 
 Aquest èxode ja ha costa **t** milers de vides i davant d’aquesta catàst **r** ofe humanitària totes les institucions pú **b** liques, així com la ciutadania en el se **u** conjunt, tenim l’obligació ètica, moral i **l** egal d’atendre, socórrer i acollir les pers **o** nes refugiades respectant els drets fona **m** entals de l’asil i de la protecció internacion **a** l recollits en les convencions internacional **s** , fonamentalment l’article 14 de la Declarac **i** ó Universal dels Drets Humans, la Carta de drets Fonamentals de la Unió Europea i la **C** onvenció sobre l’Estatut dels Refugiats, ai **x** í com el Protocol de 1967. 
 
@@ -415,11 +394,9 @@ El senyor Enric Domènec **h** i Mallarach, alcalde-president, proposa al **P** 
 
 - Denunciar l’expulsió d **e** les ONG que estan treballant en el salvament, l’acollida i l’acompanyament de l **e** s persones refugiades que estan en ruta o en camps de refugiats a Grècia i d’altres països acollidors de manera temporal o definitiva. 
 
-C/ del Curreró, 5  - 17830  MIERES – amieres@mieres.cat  - Tel. 972.680.18 **4** Fax 972.680.300
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT DE MIERES 
 
 - Assegurar el desplega **m** ent del Pla de Protecció Internacional a C **a** talunya, dotantlo del pressupost ad **e** quat i suficient per a poder implement **a** r les mesures concretes que establ **e** ix, que garanteixi una acollida estable i **d** e qualitat a les entitats executores i el **s** municipis catalans on aquestes persones **s** ’estableixin. 
 
@@ -445,11 +422,9 @@ En data 31 de març de 2 **0** 16 l’Ajuntament de Sant Jaume de Llierc **a** v
 
 L’esmentada moció insta a les parts a treballar conjuntament per **c** ercar consens i integrar tot el model de gestió de residus de les dues comarques, en **e** special allò que fa referència a les polítiqu **e** s d’inversió en noves infraestructures i gestió d’aquestes. 
 
-C/ del Curreró, 5  - 17830  MIERES – amieres@mieres.cat  - Tel. 972.680.18 **4** Fax 972.680.300
 
 <!-- pàgina 15 -->
 
-AJUNTAMENT DE MIERES 
 
 Vist que aquesta moció **h** a estat tramesa a tots els municipis de l **a** comarca de la Garrotxa i del Pla de l’Est **a** ny,  l’Ajuntament de Mieres se solidaritza a **m** b la voluntat de l’Ajuntament de Sant Jau **m** e expressada pel seu plenari en els term **e** s indicats en la moció. 
 
@@ -483,7 +458,6 @@ Fax 972.680.300
 
 <!-- pàgina 16 -->
 
-AJUNTAMENT DE MIERES 
 
 Per altra banda, en data 17 de juny de 2016 es va reunir la Tau **l** a de Mobilitat i Freqüentació de la Garro **t** xa, amb l’assistència del cap de la comis **s** aria de Mossos d’Esquadra de la Garrotx **a** , alcaldes dels municipis i tècnics de Turis **m** e Garrotxa, i es va acordar proposar a l’Aj **u** ntament de Mieres que instal·li en els camins problemàtics, el senyal de “prohibida la **c** irculació de motos”, prevista en el manual de senyalització d’Itinerànnia. 
 

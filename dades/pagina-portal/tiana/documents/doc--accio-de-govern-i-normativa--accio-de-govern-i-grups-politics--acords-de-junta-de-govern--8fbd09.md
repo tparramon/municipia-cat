@@ -52,7 +52,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL050221 
 
 Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és aprovat per unanimitat. 
 
@@ -82,7 +81,6 @@ Sol·licitud de Junts per Catalunya,  dins la campanya electoral, d’estar pres
 
 <!-- pàgina 3 -->
 
-JGL050221 
 
 # **3.- DESPESES, PAGAMENTS I EXACCIONS.** 
 
@@ -109,7 +107,6 @@ JGL050221
 
 <!-- pàgina 4 -->
 
-JGL050221 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _2310-48011 “Ajuts Socials Habitatge”,_ una despesa de 600,00 euros per l'ajut de lloguer gener, febrer i març 2021.(Exp. 220/21) 
 
@@ -138,7 +135,6 @@ JGL050221
 
 <!-- pàgina 5 -->
 
-JGL050221 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _3230-22609 “Educació Ambiental a l'Escola"_ del pressupost prorrogat del 2020 _,_ una despesa de 1.000,00 euros, a L'ORTIGA COOP, pels Tallers d'Alimentació Saludable  i Ecològica. (Exp. 282/21) 
 
@@ -156,7 +152,6 @@ JGL050221
 
 <!-- pàgina 6 -->
 
-JGL050221 
 
 # **4.- LLICÈNCIES D’OBRES** 
 
@@ -189,7 +184,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 7 -->
 
-JGL050221 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -217,7 +211,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 8 -->
 
-JGL050221 
 
 - 19,90 euros per l'import de la taxa per l'expedició de llicències d'obres (tarifa mínima). 
 
@@ -250,7 +243,6 @@ La llicència resta condicionada a la presentació de la següent documentació:
 
 <!-- pàgina 9 -->
 
-JGL050221 
 
 - Caldrà aportar un aval o fiança de 290 euros, en concepte de gestió de residus als efectes que disposa el decret 89/2010 de 29 de juny. 
 
@@ -281,7 +273,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 10 -->
 
-JGL050221 
 
 **- Exp. 131/21.-** Autoritzar a XXX, per realitzar a la finca sita al Ps. de la Vilesa, XXX, treballs consistents en la reparació de la piscina. 
 
@@ -312,7 +303,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 11 -->
 
-JGL050221 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -344,7 +334,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 12 -->
 
-JGL050221 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -377,7 +366,6 @@ Atès que segon resulta de l’informe tècnic  que consta a l’expedient resta
 
 <!-- pàgina 13 -->
 
-JGL050221 
 
 1.- Aprovar, a l’emparament de l’establert a l’article 118 de la Llei 9/2017 de Contractes del Sector Públic,  el contracte menor de serveis de reposició d’arbrat viari, d’acord amb l’oferta presentada i l’informe  que consta a l’expedient. 
 
@@ -403,7 +391,6 @@ Atès que l’Àrea Metropolitana de Barcelona va aprovar l’atorgament d’una
 
 <!-- pàgina 14 -->
 
-JGL050221 
 
 transparència i bon govern” presentat per l’Ajuntament, a executar abans del 31 d’octubre de 2021. 
 
@@ -432,7 +419,6 @@ Exp. 909/20
 
 <!-- pàgina 15 -->
 
-JGL050221 
 
 Atesa la Resolució del Departament de Salut  SLT/1/2021 de 4 de gener, per la qual es prorroguen i es modifiquen les mesures en matèria de salut pública per a la contenció del brot epidèmic de la pandèmia de COVID19 al territori de Catalunya , publicada al DOGC del dia 5 de gener de 2021  que ordena, entre altres, mesures de limitació dels horaris d’obertura al públic d’activitats d’hostaleria i restauració. 
 
@@ -456,7 +442,6 @@ Atès que aquesta situació implica de facto la modificació  de l’ execució 
 
 <!-- pàgina 16 -->
 
-JGL050221 
 
 
 I no havent més assumptes a tractar, s’aixeca la sessió essent tres quarts d’una ,  i s’estén la present acta que jo, el Secretari , certifico. 

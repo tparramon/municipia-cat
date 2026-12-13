@@ -53,9 +53,7 @@ D’acord amb la informació obtinguda de les bases de dades dels sistemes d’i
 
 <!-- pàgina 2 -->
 
-DOCUMENT INF 
 
-EXPEDIENT 
 
 Codi Segur de Verificació: 7f613e5f-4639-487c-9257-af6593b13695 Origen: Administració Identificador document original: ES_L01170216_2025_31964730 Data d'impressió: 31/07/2025 16:13:00 Pàgina 2 de 4 
 
@@ -69,7 +67,6 @@ X2025000241
 - **2) Interessos de demora pagats en el trimestre:** 
 
 ```
-7f613e5f-4639-487c-9257-af6593b13695
 ```
 
 <!-- pàgina 3 -->
@@ -82,14 +79,11 @@ DOCUMENT INF Codi Segur de Verificació: 7f613e5f-4639-487c-9257-af6593b13695 Or
 - **3) Factures o documents justificatius pendents de pagament al final del trimestre, amb indicació del número i quantia global de les obligacions pendents en les que s’estan incomplint els terminis de pagament previstos a la Llei 15/2010, de 5 de juliol, i període mig de pagament en dies:** 
 
 ```
-7f613e5f-4639-487c-9257-af6593b13695
 ```
 
 <!-- pàgina 4 -->
 
-DOCUMENT INF 
 
-EXPEDIENT 
 
 SERVEIS ECONÒMICS I TRESORERIA SIGNATURES 
 
@@ -105,6 +99,5 @@ Codi Segur de Verificació: 7f613e5f-4639-487c-9257-af6593b13695 Origen: Adminis
 Document signat electrònicament 
 
 ```
-7f613e5f-4639-487c-9257-af6593b13695
 ```
 

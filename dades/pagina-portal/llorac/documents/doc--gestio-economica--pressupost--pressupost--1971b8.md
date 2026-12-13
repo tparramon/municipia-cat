@@ -47,7 +47,6 @@ Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà)
 26 
 
 
-AJUNTAMENT DE LLORAC 
 
 # PROJECTE D’INVERSIÓ : 
 
@@ -80,7 +79,6 @@ Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà)
 27 
 
 
-AJUNTAMENT DE LLORAC 
 
 # 3.1.6. ANNEX DE BENEFICIS FISCALS 
 
@@ -95,7 +93,6 @@ Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà)
 28 
 
 
-AJUNTAMENT DE LLORAC 
 
 
 Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà) – NIF: P-4307400-D 
@@ -107,7 +104,6 @@ email: ajuntament@llorac.cat
 29 
 
 
-AJUNTAMENT DE LLORAC 
 
 
 Llorac,11 de novembre de 2016 

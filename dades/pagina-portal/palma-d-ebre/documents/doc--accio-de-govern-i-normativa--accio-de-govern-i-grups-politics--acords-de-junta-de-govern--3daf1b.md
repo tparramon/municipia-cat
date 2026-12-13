@@ -81,7 +81,6 @@ TERCER.- Comunicar-ho a Intervenció i a Tresoreria, a l'efecte de registrar les
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -120,7 +119,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió ordinària
 **Primer.-** Executar el contracte de compra de tóners per a la impressora HP, amb Sistemes d'organització S.A., atesa la necessitat de comprar els tòners instal·lats per poder acabar de gastar-los, vist que no s'han vulnerat les regles de contractació fraccionant l'objecte del contracte, de conformitat amb les següents condicions: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -161,7 +159,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 ##### **4.** ADJUDICACIÓ DEL CONTRACTE: DETERMINACIÓ DE PARÀMETRES EN CAPTACIONS, 2025 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -202,7 +199,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió ordinària
 - El pagament es realitzarà un cop presentada la factura al registre electrònic de factures de conformitat amb l'art. 198 de la LCSP. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -237,7 +233,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió ordinària
 ##### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -280,7 +275,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Roja
 - El contractista és responsable de la qualitat tècnica dels treballs que desenvolupi i de les prestacions i serveis realitzats, així com de les conseqüències que es dedueixin per a l'Ajuntament o per tercers de les omissions, errors, mètodes inadequats o conclusions incorrectes en l'execució del contracte. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -315,7 +309,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió ordinària
 3. S'ha incorporat a l'expedient el certificat d'existència de crèdit emesa per la intervenció. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -354,7 +347,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Roja
 **Tercer.** Nomenar responsable del contracte a Marina Rojals del Alamo. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -391,7 +383,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió ordinària
 - L’art. 29.8 de la LCSP, regula la durada dels contractes menors. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -436,7 +427,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Roja
 **Sisè** . Traslladar l'extracte de les dades bàsiques del present contracte al Registre Públic de Contractes de la Generalitat de Catalunya. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -475,7 +465,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió ordinària
 ##### **En conseqüència, S'ACORDA:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -512,7 +501,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -551,7 +539,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió ordinària
 - El termini es fixa en 1 mes a comptar des de la data de notificació del present acord. El preu del contracte es fixa en 700,00 €, i 147,00 € d'IVA. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -590,7 +577,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió ordinària
 ##### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -631,7 +617,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Roja
 - El contractista és responsable de la qualitat tècnica dels treballs que desenvolupi i de les prestacions i serveis realitzats, així com de les conseqüències que es dedueixin per a l'Ajuntament o per tercers de les omissions, errors, mètodes inadequats o conclusions incorrectes en l'execució del contracte. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -666,7 +651,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió ordinària
 3. S'ha incorporat a l'expedient el certificat d'existència de crèdit emesa per la intervenció. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -705,7 +689,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Roja
 **Tercer.** Nomenar responsable del contracte a Marina Rojals del Alamo. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -742,7 +725,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió ordinària
 - L’art. 29.8 de la LCSP, regula la durada dels contractes menors. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -781,7 +763,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Roja
 **Cinquè.** Publicar l'extracte de les dades bàsiques del present contracte al Portal de transparència, al perfil del contractant i al Registre Públic de Contractes de la Generalitat de Catalunya. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -825,7 +806,6 @@ Llei 38/1999, de 5 de novembre, d’ordenació de l’edificació (LOE).
 Decret 89/2010, de 29 de juny, pel qual s’aprova el Programa de gestió deresidus de la construcció de Catalunya (PROGROC). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -866,7 +846,6 @@ e) Finalitzades les obres, el titular estarà obligat a,
 - Posar el número corresponent a l’immoble. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -906,7 +885,6 @@ La qual cosa US NOTIFICO per al vostre coneixement i efectes oportuns.
 ##### **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -935,7 +913,6 @@ _"_ **_PRIMER._** _La sol·licitud presentada per la persona interessada reuneix
 _Amb base en l'anteriorment exposat, s'informa desfavorablement la concessió de la llicència, havent-se de procedir a denegar la llicència urbanística sol·licitada amb subjecció a les condicions generals establertes en la legislació vigent i especials que s'indiquen en l'informe dels serveis tècnics._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -976,7 +953,6 @@ Atès que s’ha delegat la present competència a la Junta de Govern Local, s'e
 ##### **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -1007,7 +983,6 @@ ENDESA ENERGIA SAU: Lots 1, 2 i 3 FACTOR ENERGIA SA: Lots 1, 2 i 3 IBERDROLA CLI
 **4.-** Posteriorment, en data 24 de juliol de 2024, la Presidència d’aquest Consorci va adoptar la Resolució núm. 65/2024 per la que es resolgué, entre d’altres, aprovar l’expedient de contractació i el corresponent plec de clàusules administratives particulars del procediment amb 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -1030,7 +1005,6 @@ Disposició addicional 3a. de la  LSCP, en relació a la Disposició addicional 
 Articles 227 i ss. de la  LCSP, en relació a la DA 5a de la LBRL respecte a la creació i règim de centrals de contractació i l’adhesió a aquestes. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -1066,7 +1040,6 @@ LOT 2. CUPS del Lot 1 Baixa tensió de 15 kW o mes, adjudicat a ENDESA ENERGÍA 
 S’envia com a documentació annexa el “formulari CUPS lot 2” (document Excel) que inclou totes les CUPS anteriorment relacionades del lot 2 a efectes d’evitar errades de transcripció. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -1097,14 +1070,12 @@ Secretaria interventora Alcaldessa
 Sara Alcoverro Rel Marina Rojals Del Àlamo 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
 <!-- pàgina 30 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -1162,14 +1133,12 @@ Annex 1 del punt 2
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
 <!-- pàgina 32 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -1212,14 +1181,12 @@ Total (Base imp). 14.498,00<br>Total IVA 21% 3.044,58<br>Total 17.542,58<br><!--
 1 / 1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
 <!-- pàgina 34 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -1267,7 +1234,6 @@ L’edifici disposa de 3 teulades que cobreixen successivament els diferents vol
 Les obres a realitzar són arranjar la planta 3a actualment sense ús específic i retirada de la coberta de fibrociment amb amiant situada en la tramada primera del davant i posteriorment es col·locarà una nova coberta ventilada de panells Sandwich rematats amb teules aràbigues ceràmiques. També s’inclouen totes aquelles actuacions 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ROSA MARIA POYO PERELLO / num:20667-9 el dia SaraAlcoverro Rel - DNI ** (SIG) el dia27/022//201/2025 a les 12:48:4025 a les11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -1320,7 +1286,6 @@ b) Altura reguladora màxima 10,50 metres. Dins de l’altura reguladora i del v
 Article 184 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ROSA MARIA POYO PERELLO / num:20667-9 el dia SaraAlcoverro Rel - DNI ** (SIG) el dia27/022//201/2025 a les 12:48:4025 a les11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -1367,7 +1332,6 @@ e) S'hi han d'autoritzar els increments d'habitatges o establiments sempre d'aco
 Segons el planejament urbanístic l’alçada màxima de l’edificació és de 10,5 m. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ROSA MARIA POYO PERELLO / num:20667-9 el dia SaraAlcoverro Rel - DNI ** (SIG) el dia27/022//201/2025 a les 12:48:4025 a les11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -1404,7 +1368,6 @@ La Palma d’Ebre, a la data de la signatura electrònica
 Rosa M. Poyo Perelló Arquitecta 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ROSA MARIA POYO PERELLO / num:20667-9 el dia SaraAlcoverro Rel - DNI ** (SIG) el dia27/022//201/2025 a les 12:48:4025 a les11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -1427,14 +1390,12 @@ Aquest formulari acompanya l’acord d’adhesió de l’entitat local al contra
 * indicar tarifa 3.0TD o 3.0TDVE 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
 <!-- pàgina 40 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 
@@ -1490,7 +1451,6 @@ Només en cas d’optar pel pagament domiciliat caldrà incloure el número de c
 Signatura electrònica 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 27/02/2025 a les 11:03:21 i Marina Rojals del Alamo - DNI ** (SIG) el dia 28/02/2025 a les 08:39:30
 ```
 

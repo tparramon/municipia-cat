@@ -73,7 +73,6 @@ Entre l’Ajuntament de Montgat i Tiana hi ha un conveni de delegació de compet
 
 - IX. Així mateix, els cinc Ajuntaments disposen ja d’un seguit de recursos, humans, materials i de coneixement, que en un context de cooperació poden multiplicar la seva efectivitat. 
 
-2 de 6
 
 <!-- pàgina 4 -->
 
@@ -109,7 +108,6 @@ Primer. **Objecte** .
 
 3. Les addendes a aquest conveni corresponents a cada actuació concretaran les condicions en què els ajuntaments podran accedir a aquests recursos compartits, atenent entre d’altres a la seva disponibilitat i a la forma de repartiment dels costos que s’originin amb el seu ús. 
 
-3 de 6
 
 <!-- pàgina 5 -->
 
@@ -141,7 +139,6 @@ Primer. **Objecte** .
 
 4. La comissió de seguiment podrà determinar la creació d’equips de treball tècnics específics per projectes o programes concrets. 
 
-4 de 6
 
 <!-- pàgina 6 -->
 
@@ -173,7 +170,6 @@ Són causes d’extinció o resolució d’aquest conveni, les següents:
 
 Aquest conveni es regeix per a la seva interpretació i desenvolupament per aquestes clàusules, i en tot allò que no hi sigui previst, pels articles 47 a 53 de la  Llei 40/2015, d’1 d’octubre, de Règim Jurídic del Sector Públic; pels articles 108 a 112 de la Llei 26/2010, de 3 d’agost, de règim jurídic i de procediment de les administracions públiques de Catalunya; així com pels articles 303 a 311 del Reglament d’obres, activitats i serveis dels ens locals, aprovat per Decret 179/1995, de 13 de juny. 
 
-5 de 6
 
 <!-- pàgina 7 -->
 
@@ -183,5 +179,4 @@ Aquest conveni té naturalesa administrativa. Totes les qüestions que puguin so
 
 I, com a prova de conformitat amb el contingut d’aquest conveni, les parts signen el present document electrònic a un sol efecte. 
 
-6 de 6
 

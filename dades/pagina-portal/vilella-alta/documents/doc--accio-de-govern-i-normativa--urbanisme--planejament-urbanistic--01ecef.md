@@ -66,7 +66,6 @@ ICC/AR-144-02
 
 <!-- pàgina 4 -->
 
-ICC/AR-144-02 
 
 ### **I. INTRODUCCIÓ I METODOLOGIA A L’ESTUDI PRELIMINAR DE PERILLOSITAT** 
 
@@ -90,7 +89,6 @@ La **magnitud** d’un fenomen és la capacitat de destrucció d’aquest. Està
 
 <!-- pàgina 5 -->
 
-ICC/AR-144-02 
 
 La **freqüència** o grau d’activitat (més o menys actiu) d’un fenomen s’ha calculat en base a indicadors d’activitat observats al camp (cicatrius recents, presència de blocs desenganxats del substrat rocós, grau de revegetació dels sectors de la capçalera i trajecte del fenomen, etc.) així com a partir de referència històrica. 
 
@@ -118,11 +116,9 @@ Per aconseguir  l’objectiu plantejat s’han portat a terme els següents treb
 
    - Dades pròpies d’arxiu 
 
-2 de 14
 
 <!-- pàgina 6 -->
 
-ICC/AR-144-02 
 
 - <u>Estudi fotointerpretatiu i anàlisi de la informació recopilada: Aquest estudi ha permès</u> efectuar una primera anàlisi de la zona, essent possible la identificació dels elements morfològics principals i una primera avaluació de la perillositat potencial. 
 
@@ -144,11 +140,9 @@ La població a l’any 1996 era de 133 habitants segons dades de la Generalitat 
 
 L’activitat principal és l’agricultura de secà. Principalment es conrea la vinya, també avellaners i algunes oliveres. Els conreus de regadiu es limita a algunes finques amb sistema de rec gota a gota. 
 
-3 de 14
 
 <!-- pàgina 7 -->
 
-ICC/AR-144-02 
 
 #### **I.5. Hidrologia superficial i climatologia** 
 
@@ -170,11 +164,9 @@ Al basament paleozoic es poden diferenciar les següents unitats:
 
 - **Pissarres del Devonià (Devonià Mitjà-Inferior).** Unitat estratigràficament més inferior del paleozoic. Està composta per pissarres negres o marronoses amb argiles i nivellets centimètrics de lidites. És una unitat fàcilment excavable i poc competent. La seva estructura interna està molt deformada amb plecs abundants. L’origen d’aquests plegaments no és clar, havent-se suposat tant un origen sinsedimentari com tectònic, tot i que almenys en part, no es pot descartar un origen més recent associat a antigues 
 
-4 de 14
 
 <!-- pàgina 8 -->
 
-ICC/AR-144-02 
 
 inestabilitats de vessant (de tipus profund). Aquests materials afloren a la carretera d’entrada a La Vilella, i als talussos de la carretera de la Vilella Baixa a Poboleda (T702), a la vertical del nucli urbà. Tota la zona urbana se situa sobre aquests materials. 
 
@@ -184,11 +176,9 @@ inestabilitats de vessant (de tipus profund). Aquests materials afloren a la car
 
 A la zona estudiada la formació superficial és de poc gruix i de molt escassa extensió cartogràfica, està constituïda per dipòsits de vessant amb fragments de pissarra i una matriu llimosa. El gruix de la formació superficial és, com a molt, de l’ordre d’un metre. Al fons de la vall del riuet d’Escaladei, fora de la zona d’interès, es desenvolupen unes terrasses de petites dimensions. 
 
-5 de 14
 
 <!-- pàgina 9 -->
 
-ICC/AR-144-02 
 
 ### **II. ESTUDI PREVI DE LA PERILLOSITAT NATURAL** 
 
@@ -204,11 +194,9 @@ El recobriment de formació superficial és molt prim, normalment són petits s�
 
 Les observacions realitzades han permès detectar alguns indicis d’inestabilitat al vessant situat al nord del nucli urbà (vessant A al plànol). Aquests indicis corresponen bàsicament a esquerdes en estructures en aparença fonamentades superficialment com són el mur nord del Cementiri, reforçat amb contraforts, o els murs i la parada d’autobusos urbans de la placeta d’entrada a la població i petites esquerdes dipòsit d’aigües situat a sobre del poble. Un altre possible indici a les pissarres negres es localitza talús a la carretera d’entrada al poble, que ha estat protegit amb una important escullera de blocs, i a les calcàries i gresos amb despreniments de petits blocs. Així mateix, cal destacar en aquest vessant una referència de la toponímia local a una possible inestabilitat a la zona de contacte entre les roques dures del 
 
-6 de 14
 
 <!-- pàgina 10 -->
 
-ICC/AR-144-02 
 
 cingle i els vessants de roques toves corresponent al topònim de la Solsida (ensulsiada o esllavissada). 
 
@@ -222,7 +210,6 @@ Atenent al reconeixement efectuat, tot i que les inestabilitats detectades, tant
 
 A la resta de l’àrea estudiada, incloent el nucli urbà de la Vilella alta, la perillositat cal considerar-la **baixa** atesa la poca pendent del terreny. 
 
-7 de 14
 
 <!-- pàgina 11 -->
 
@@ -235,7 +222,6 @@ A t indicat a la memòria 8 na
 
 <!-- pàgina 12 -->
 
-ICC/AR-144-02 
 
 
 Foto I.1.1 Vista general de la Vilella Alta des del Sud. Els talussos de la carretera T-702 estan excavats en la formació de pissarres, sobre la qual se situa el nucli urbà. Al fons a l’esquerra serra del Montsant. 
@@ -243,11 +229,9 @@ Foto I.1.1 Vista general de la Vilella Alta des del Sud. Els talussos de la carr
 
 Foto I.1.2 Contacte per falla entre la unitat de calcaries i gresos (esquerra ) i la unitat de pissarres (dreta). La unitat de pissarres és susceptible a crear inestabilitats tal com testimonia el mur d’escullera. Carretera d’entrada a la Vilella Alta. 
 
-9 de 14
 
 <!-- pàgina 13 -->
 
-ICC/AR-144-02 
 
 
 Foto I.1.3. Talús de roca de la unitat de calcaries i gresos. La roca es presenta molt fracturada, i s’observen caigudes de pedra de mida petita. Carretera d’accés a la Vilella Alta. 
@@ -255,20 +239,16 @@ Foto I.1.3. Talús de roca de la unitat de calcaries i gresos. La roca es presen
 
 Foto I.1.4. Esquerda a la parada d’autobusos de la Vilella Alta, a la placeta d’entrada a la població. 
 
-10 de 14
 
 <!-- pàgina 14 -->
 
-ICC/AR-144-02 
 
 
 Foto I.1.5. Vista de la formació de pissarres, a la pista d’accés al camí de Torroja. L’aigua que circula pel terra brolla d’ una petita surgència un 10 metres a la dreta. La unitat esta aquí inclinada cap a l’est. El contacte amb la formació de roques dures se situa a uns 100 metres a l’est. 
 
-11 de 14
 
 <!-- pàgina 15 -->
 
-ICC/AR-144-02 
 
 ### **III. CONCLUSIONS I RECOMANACIONS** 
 
@@ -284,11 +264,9 @@ Els sectors on no s’ha detectat cap fenomen actiu, no s’han avaluat amb una 
 
 **Nota** : Durant la realització d’aquest estudi s’ha contemplat la situació actual de la zona, en determinades situacions, una intervenció antròpica podria modificar l’estat actual de les condicions. 
 
-12 de 14
 
 <!-- pàgina 16 -->
 
-ICC/AR-144-02 
 
 **Sector:** Vessants situats al nord i al sud del nucli urbà (A i B al Plànol). 
 
@@ -312,11 +290,9 @@ III.2.1. Recomanacions generals per a tot el territori estudiat
 
 Les àrees on s’ha estimat una perillositat **Baixa o Molt Baixa** són terrenys aptes per a la urbanització. Es tracta de zones exposades a fenòmens de baixa activitat i magnitud moderada-baixa, o bé de zones on no s’ha detectat cap tipus de fenomen actiu. En tot cas, els informes geotècnics pertinents per a futures noves construccions, hauran d’adequar-se en cada cas concret per tal d’evitar possibles afeccions. 
 
-13 de 14
 
 <!-- pàgina 17 -->
 
-ICC/AR-144-02 
 
 #### III.2.3. Recomanacions per sectors amb una perillositat Baixa-Moderada 
 
@@ -329,5 +305,4 @@ Jordi Pujadas i Ferrer Geòleg
 
 Vist i plau Antoni Roca i Adrover Cap de la unitat de Geologia 
 
-14 de 14
 

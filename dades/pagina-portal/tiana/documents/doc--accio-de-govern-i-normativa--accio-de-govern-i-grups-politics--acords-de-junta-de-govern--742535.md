@@ -54,7 +54,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL251023 
 
 **<mark>14.- EXPEDIENT 2691/2023. LLICÈNCIA O AUTORITZACIÓ URBANÍSTICA 15.- EXPEDIENT 1414/2023. GUAL. 16.- EXPEDIENT 1066/2023. CONTRACTACIÓ D'EXECUCIÓ DOBRES DEL PROJECTE DE MILLORA HIDROLÒGICA I ERRADICACIÓ DE VEGETACIÓ INVASORA A LA RIERA D'EN FONT I AL TORRENT DE MONTCERDÀ A TIANA. 17.- EXPEDIENT 2724/2023. CONTRACTACIÓ MENOR DEL SERVEI DE MANTENIMENT DEL SISTEMA INTEGRAL DE CONTROL HORARI ‘PORTAL HORARIO’ PER L’AJUNTAMENT DE TIANA PER ALS MESOS DE NOVEMBRE I DESEMBRE DE 2023</mark>** 
 
@@ -82,7 +81,6 @@ JGL251023
 
 <!-- pàgina 3 -->
 
-JGL251023 
 
 <mark>Fonaments de dret</mark> 
 
@@ -111,7 +109,6 @@ JGL251023
 
 <!-- pàgina 4 -->
 
-JGL251023 
 
 <mark>En data 13 d’octubre s'ha procedit a l'obertura de les ofertes del procediment obert ordinari mitjançant l’aplicació sobre digital 2.0., i s’ha procedit a fer valoració ofertes.</mark> 
 
@@ -136,7 +133,6 @@ JGL251023
 
 <!-- pàgina 5 -->
 
-JGL251023 
 
 <mark>Cinquè. Notificar aquest acord a totes les entitats que han participat en el procediment.</mark> 
 
@@ -170,7 +166,6 @@ JGL251023
 
 <!-- pàgina 6 -->
 
-JGL251023 
 
 # <mark>Fonaments de dret</mark> 
 
@@ -208,7 +203,6 @@ JGL251023
 
 <!-- pàgina 7 -->
 
-JGL251023 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -246,7 +240,6 @@ JGL251023
 
 <!-- pàgina 8 -->
 
-JGL251023 
 
 <mark>obrant a l’expedient.</mark> 
 
@@ -282,7 +275,6 @@ JGL251023
 
 <!-- pàgina 9 -->
 
-JGL251023 
 
 <mark>Vist l’informe d’inici d’expedient de data  12 d’octubre de 2023 per a l’adjudicació de la impressió del calendari d’advent.</mark> 
 
@@ -320,7 +312,6 @@ JGL251023
 
 <!-- pàgina 10 -->
 
-JGL251023 
 
 # **<mark>TERME I CAN GAIETÀ.</mark>** 
 
@@ -352,7 +343,6 @@ JGL251023
 
 <!-- pàgina 11 -->
 
-JGL251023 
 
 
 <mark>Segon: Autoritzar i disposar una despesa per import de 9.250,39€ euros (Preu: 7.644,95€ euros + 21% d’IVA: 1.605,44 euros), a favor de SECE, amb CIF B66863648, amb càrrec a l’aplicació pressupostària 2022-3422-63301 Renovació enllumenat C.F. amb tecnologia LED que s’incorporarà preceptivament al pressupost 2023, com a romanent provinent de l’exercici 2022.</mark> 
@@ -385,7 +375,6 @@ JGL251023
 
 <!-- pàgina 12 -->
 
-JGL251023 
 
 <mark>ACORDA:</mark> 
 
@@ -417,7 +406,6 @@ JGL251023
 
 <!-- pàgina 13 -->
 
-JGL251023 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -447,7 +435,6 @@ JGL251023
 
 <!-- pàgina 14 -->
 
-JGL251023 
 
 # **<mark>13.- EXPEDIENT 1167/2023. LIQUIDACIÓ DESPESES DE LLUM I AIGUA DEL QUIOSC-BAR DEL PARC DE L'ANTIC CAMP DE FUTBOL.</mark>** 
 
@@ -483,7 +470,6 @@ _<mark>Un cop realitzades les obres del gual caldrà que sol·licitada alta del 
 
 <!-- pàgina 15 -->
 
-JGL251023 
 
 <mark>- 73,6 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost).</mark> 
 
@@ -517,7 +503,6 @@ JGL251023
 
 <!-- pàgina 16 -->
 
-JGL251023 
 
 
 <mark>En data 16 d’octubre s'ha procedit a l'obertura de les ofertes del procediment obert simplificat sumari mitjançant l’aplicació sobre digital 2.0., i s’ha procedit a fer valoració ofertes.</mark> 
@@ -542,7 +527,6 @@ JGL251023
 
 <!-- pàgina 17 -->
 
-JGL251023 
 
 <mark>Hidalgo, tècnic  de Medi Ambient.</mark> 
 
@@ -574,7 +558,6 @@ JGL251023
 
 <!-- pàgina 18 -->
 
-JGL251023 
 
 # <mark>ACORDA:</mark> 
 

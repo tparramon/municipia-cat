@@ -225,7 +225,6 @@ RESOLC:
 
 **Segon.- ORDENAR** fer efectiu el seu pagament en la forma interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -244,7 +243,6 @@ RESOLC:
 
 **Segon.- ORDENAR** fer efectiu el seu pagament en la forma interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -277,7 +275,6 @@ L’Alcalde La Secretària
 
 Carles Valls Arnó Míriam Menéndez Galceran 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 9 -->
 
@@ -501,7 +498,6 @@ RESOLC:
 
 **Segon.-** Notificar aquest acord a l’Associació del Carnestoltes. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 18 -->
 
@@ -733,7 +729,6 @@ Pot participar-hi qualsevol persona que estigui cursant 2n de Batxillerat i que 
 
 El termini de presentació de la corresponent sol·licitud serà el 3 de febrer de 2025. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 24 -->
 
@@ -781,7 +776,6 @@ L’import a concedir al treball premiat és de 500 euros. Els 500 euros addicio
 
 Els premis atorgats individualment superiors a 300€ resten subjectes a la corresponent retenció de l’IRPF vigent en el moment de la concessió. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 25 -->
 
@@ -805,7 +799,6 @@ El treball o treballs que surtin premiats en aquesta convocatòria, són compati
 
 **Segon.-** Publicar l’esmentada convocatòria al Butlletí Oficial de la Província, a  la web de l’Ajuntament i al taulell d’anuncis 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 26 -->
 
@@ -840,7 +833,6 @@ Les obres han de ser inèdites i escrites en català. Cal presentar-les en forma
 
 Els premis convocats són els següents: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 27 -->
 
@@ -872,7 +864,6 @@ Pot participar-hi qualsevol persona de més de divuit anys.
 
 Les persones que en una edició anterior hagin guanyat el _Premi extraordinari Mestre Miquel_ no podran optar a cap premi en aquesta edició. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 28 -->
 
@@ -910,7 +901,6 @@ La manca de resolució dins el termini indicat tindrà efectes desestimatoris.
 
 El premi s’entendrà acceptat tàcitament pel transcurs d’un mes a partir de la recepció de l’ acord d’aprovació de la concessió, sense manifestar expressament les seves objeccions 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 29 -->
 
@@ -926,7 +916,6 @@ La participació en el **XXXII PREMI LITERARI MIQUEL BOSCH I JOVER** implica l'a
 
 **Segon.-** Publicar l’esmentada convocatòria al Butlletí oficial de la Província, a la web de l’Ajuntament i al taulell d’anuncis. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 30 -->
 
@@ -949,11 +938,9 @@ PRIMER: Acceptar la concessió de la subvenció per un import de 6.185,46€ (ap
 
 SEGON: Fer la tramitació corresponent a través dels mitjans que preveu la Diputació de Barcelona (PMT). 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 31 -->
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 32 -->
 
@@ -980,7 +967,6 @@ Ho mana i signa l’Alcalde-President, senyor Carles Valls Arnó a Balenyà, a l
 
 L’Alcalde La Secretària Carles Valls Arnó Míriam Menéndez Galceran 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 33 -->
 
@@ -1083,7 +1069,6 @@ RD : 12025/1 Import : 2.856 euros Aplicació : 31202 Tercer : varis
 
 **SEGON** . Aprovar el dret reconegut del padró de les quotes de gimnàs del mes de gener per import 2.856,00 a l’aplicació pressupostària 31202. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 36 -->
 
@@ -1095,7 +1080,6 @@ L’Alcalde La Secretària
 
 Carles Valls Arnó Míriam Menéndez Galceran 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 37 -->
 
@@ -1210,7 +1194,6 @@ L’Alcalde La Secretària
 
 Carles Valls Arnó Míriam Menéndez Galceran 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 40 -->
 
@@ -1243,7 +1226,6 @@ Segon.- NOTIFICAR la present resolució als membres regidors de la Junta de Gove
 
 Signat electrònicament. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 41 -->
 
@@ -1280,7 +1262,6 @@ Vist que si es presenten al·legacions a l’aprovació inicial del pressupost, 
 
 Vist que aquesta possibilitat implicaria esperar al proper Ple ordinari, i alhora no disposar dels nous pressupostos per l’any 2025 impedint el desenvolupament i execució de les polítiques públiques previstes per aquest any, ni l’execució de la despesa ordinària prevista ni dels projectes que no es poden demorar més enllà del segon Ple ordinari anual, es considera pertinent retardar la sessió plenària fins el 30 de gener de 2025 donada aquesta circumstància excepcional. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 42 -->
 
@@ -1302,7 +1283,6 @@ PRIMER: Posposar el dia del Ple ordinari de dilluns 27 de gener de 2025 al dijou
 
 SEGON: Notificar el present acord als regidors de l’Ajuntament. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 43 -->
 
@@ -1331,7 +1311,6 @@ Atès que l’Associació del Carnestoltes ha de pagar els trofeus dels premis i
 
 La suma total de despeses és de 2650 euros per la qual s’acredita la disposició i suficiència del crèdit (Pressupost prorrogat 2024). 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 44 -->
 
@@ -1345,7 +1324,6 @@ RESOLC:
 
 **Quart.-** Notificar aquest acord a l’Associació del Carnestoltes. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 45 -->
 
@@ -1376,7 +1354,6 @@ L’article 112 del ROFRJEL estableix el règim de constitució de la Junta de G
 
 La Llei 7/1985 de 2 d’abril Reguladora de les Bases de Règim Local, i el decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text Refós de la Llei municipal i de règim local de Catalunya, regulen la delegació de competències per part de l’alcalde en la Junta de Govern Local. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 46 -->
 
@@ -1418,7 +1395,6 @@ D) L’adquisició de béns i drets quan el seu valor no superi el 10% dels recu
 
 - La de béns immobles, sempre que estigui prevista al pressupost. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 47 -->
 
@@ -1454,7 +1430,6 @@ Totes aquestes facultats delegades podran ser revocades i avocades de forma punt
 
 Ho mana i signa l’alcalde, en la data i hora que consta a la signatura, i en dóna fe la secretària 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 48 -->
 
@@ -1489,7 +1464,6 @@ Primer Tinent d’alcalde: Sr. Oriol Usart i Sánchez Segona Tinenta d’alcalde
 
 Els nomenaments podran ser revocats i avocats per l’alcaldia en qualsevol moment. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 49 -->
 
@@ -1505,7 +1479,6 @@ A aquests efectes, aquesta Alcaldia, quan hagi d’absentar-se del Terme Municip
 
 **Sisè.-** Publicar aquesta Resolució, en extracte que comprendrà els aspectes dispositius rellevants, al Butlletí Oficial de la Província de Barcelona, sens perjudici dels efectes del nomenament que s’han d’entendre plens des d’aquesta mateixa data. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 50 -->
 
@@ -1538,7 +1511,6 @@ L’Alcalde La Secretària
 
 Carles Valls Arnó Míriam Menéndez Galceran 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 51 -->
 
@@ -1569,7 +1541,6 @@ RESOLC:
 
 **Tercer.- ORDENAR** fer efectiu el seu pagament en la forma interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 52 -->
 
@@ -1600,7 +1571,6 @@ Atès les referències legals indicades, i en virtut de tot allò exposat i de l
 
 # RESOLC 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 53 -->
 
@@ -1614,7 +1584,6 @@ Regidoria de governació: Carles Valls i Arnó Regidoria d’urbanisme i habitat
 
 La delegació general a favor de cada regidor comporta la facultat de direcció i gestió del servei corresponent, així com la impulsió de tots els tràmits que pertoquen a cada àrea o servei atribuïts, elevant, si és el cas, proposta de resolució als òrgans de govern 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 54 -->
 
@@ -1632,7 +1601,6 @@ En tot cas aquesta Alcaldia podrà revocar o avocar en qualsevol moment el conei
 
 Ho mana i signa l’alcalde, en la data i hora que consta a la signatura, i en dóna fe la secretària. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 55 -->
 
@@ -1669,5 +1637,4 @@ Segon.- NOTIFICAR la present resolució als membres regidors del Ple de la corpo
 
 Signat electrònicament. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

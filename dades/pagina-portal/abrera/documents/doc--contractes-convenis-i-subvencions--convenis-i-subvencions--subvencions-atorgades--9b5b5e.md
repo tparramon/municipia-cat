@@ -166,11 +166,9 @@ Puntuació: 48
 
 Quantitat: 2.9/0,93 €
 
-Plaça de la Constitució, 1 08630. Abrera (Barcelona) : Tel 93 770 03 25 - informacioQabrera.cat - vvvv.abrera.cat
 
 BEMEEALAACAALAÀCEE AA I CESTEICADO gar
 
-Codi Validació: FDL3RCY 7RLYSFZFQC279P7J6X J Verificació: https://ajuntamentabrera.eadministracio.cat/
 Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 2 de 6
 
 <!-- pàgina 3 -->
@@ -218,16 +216,12 @@ Puntuació: 32,5
 
 Quantitat: 510,00 €
 
-Plaça de la Constitució, 1 08630. Abrera (Barcelona) : Tel 93 770 03 25 - informacioQabrera.cat - vvvv.abrera.cat
 
-BEMEEALAACAALAÀCEE AA I CESTEICADO gar
 
-Codi Validació: FDL3RCY 7RLYSFZFQC279P7J6X J Verificació: https://ajuntamentabrera.eadministracio.cat/
 Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 3 de 6
 
 <!-- pàgina 4 -->
 
-Es Ajuntament
 d'Abrera
 
 i
@@ -269,16 +263,12 @@ CIF: G66084641
 
 Puntuació: 31
 
-Plaça de la Constitució, 1 08630. Abrera (Barcelona) : Tel 93 770 03 25 - informacioQabrera.cat - vvvv.abrera.cat
 
-BEMEEALAACAALAÀCEE AA I CESTEICADO gar
 
-Codi Validació: FDL3RCY 7RLYSFZFQC279P7J6X J Verificació: https://ajuntamentabrera.eadministracio.cat/
 Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 4 de 6
 
 <!-- pàgina 5 -->
 
-Es Ajuntament
 "My d'Abrera
 as
 
@@ -317,16 +307,12 @@ les administracions públiques, i comunicar-lo als Serveis Econòmics.
 l perquè així hi consti als efectes de l'expedient, emeto el present certificat per ordre i amb
 el vist i plau del senyor alcalde, amb l'excepció prevista a l'art. 206 del Reglament
 
-Plaça de la Constitució, 1 08630. Abrera (Barcelona) : Tel 93 770 03 25 - informacioQabrera.cat - vvvv.abrera.cat
 
-BEMEEALAACAALAÀCEE AA I CESTEICADO gar
 
-Codi Validació: FDL3RCY 7RLYSFZFQC279P7J6X J Verificació: https://ajuntamentabrera.eadministracio.cat/
 Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 5 de 6
 
 <!-- pàgina 6 -->
 
-Es Ajuntament
 
 Ui) d'Abrera
 
@@ -335,10 +321,7 @@ d'Organització, Funcionament i Règim Jurídic de les Entitats Locals aprovat p
 
 DOCUMENT SIGNAT ELECTRÒNICAMENT
 
-Plaça de la Constitució, 1 08630. Abrera (Barcelona) : Tel 93 770 03 25 - informacioQabrera.cat - vvvv.abrera.cat
 
-BEMEEALAACAALAÀCEE AA I CESTEICADO gar
 
-Codi Validació: FDL3RCY 7RLYSFZFQC279P7J6X J Verificació: https://ajuntamentabrera.eadministracio.cat/
 Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 6 de 6
 

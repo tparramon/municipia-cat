@@ -50,7 +50,6 @@ JGL230322
 
 <!-- pàgina 2 -->
 
-JGL230322 
 
 # **8.- ADJUDICACIÓ HABITATGE LLOGUER CAN GAIETÀ – SERVEIS SOCIALS.** 
 
@@ -76,7 +75,6 @@ JGL230322
 
 <!-- pàgina 3 -->
 
-JGL230322 
 
 tallers d'educació ambiental, monitoratge i materials, a favor de l'Associació Bosc de Llum (CIF G66367673). (Exp.794/2022). 
 
@@ -94,7 +92,6 @@ tallers d'educació ambiental, monitoratge i materials, a favor de l'Associació
 
 <!-- pàgina 4 -->
 
-JGL230322 
 
 # **<mark>3.DESPESES PRESTACIONS ECONÒMIQUES SERVEIS SOCIALS.</mark>** 
 
@@ -120,7 +117,6 @@ Aprovar, a petició de la Regidoria de Benestar Social, la liquidació correspon
 
 <!-- pàgina 5 -->
 
-JGL230322 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -146,7 +142,6 @@ JGL230322
 
 <!-- pàgina 6 -->
 
-JGL230322 
 
 construcció d'un habitatge unifamiliar aparellat, segons projecte presentat i de conformitat amb l'informe emès per l'Arquitecte municipal que diu el següent: 
 
@@ -178,7 +173,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 7 -->
 
-JGL230322 
 
 - Ocupació de la via pública: 1.076,75 euros. 
 
@@ -220,7 +214,6 @@ _ES PROPOSA INSTAL·LACIÓ D’ELEVADOR HIDRÀULIC EN HABITATGE UNIFAMILIAR AMB 
 
 <!-- pàgina 8 -->
 
-JGL230322 
 
 _S’informa favorablement l’expedient._ 
 
@@ -250,7 +243,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 9 -->
 
-JGL230322 
 
 conformitat amb l'informe emès per l'Arquitecte municipal que diu el següent: 
 
@@ -290,7 +282,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 10 -->
 
-JGL230322 
 
 - 3.250 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
@@ -326,7 +317,6 @@ _ES PROPOSA CP4 INSTAL·LACIÓ SOLAR FOTOVOLTAICA (<10KW) PER APROFITAMENT ELÈC
 
 <!-- pàgina 11 -->
 
-JGL230322 
 
 ### _4.- Informe_ 
 
@@ -358,7 +348,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 12 -->
 
-JGL230322 
 
 # **6.- APROVACIÓ DE LA MODIFICACIÓ DEL CONTRACTE DE SUBMINISTRAMENT DE MATERIAL DE SEGURETAT DE LA BIBLIOTECA DE CAN BARATAU, LOT 2 - ARC ANTIFURTS** 
 
@@ -392,7 +381,6 @@ Atès que el Decret 165/2019, de 3 de juliol de 2019 atribueix a la Junta de Gov
 
 <!-- pàgina 13 -->
 
-JGL230322 
 
 contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -421,7 +409,6 @@ Quart. Publicar la present modificació al Registre Públic de contractes.
 
 <!-- pàgina 14 -->
 
-JGL230322 
 
 <mark>assistents.</mark> 
 
@@ -465,7 +452,6 @@ Vista la Llei 33/2003, de 3 de novembre, de patrimoni de les administracions pú
 
 <!-- pàgina 16 -->
 
-JGL230322 
 
 automàticament modificades per les modificacions legislatives posteriors; i demés disposicions concordants i de legal aplicació. 
 
@@ -487,7 +473,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 17 -->
 
-JGL230322 
 
 **Quart** . Notificar aquest acord als interessats que han participat al procediment. 
 

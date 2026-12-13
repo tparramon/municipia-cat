@@ -22,7 +22,6 @@ Juny 2017
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 
 ## **Índex** 
@@ -42,7 +41,6 @@ AJUNTAMENT DE PERAMOLA
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 ## 1. Introducció 
 
@@ -82,7 +80,6 @@ Les persones subjectes a l’àmbit d’aplicació d’aquest codi han d’actua
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 - **Integritat i exemplaritat** com a criteris essencials en l’exercici del seu càrrec i en benefici exclusiu dels interessos públics. 
 
@@ -112,7 +109,6 @@ AJUNTAMENT DE PERAMOLA
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 
 - **Modernització i millora contínua:** impulsar la modernització i la millora de la gestió contínua de l’Administració local, de manera que s’orienti a satisfer les necessitats de la ciutadania i s’incrementi la qualitat dels serveis. 
@@ -167,7 +163,6 @@ Davant d’aquestes situacions, les persones subjectes a l’àmbit d’aplicaci
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 6. Mecanisme de control intern 
 

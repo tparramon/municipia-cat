@@ -54,7 +54,6 @@ Obert l’acte per la Presidència, es procedeix a tractar els temes inclosos a 
 
 <!-- pàgina 2 -->
 
-JGL070319 
 
 # **1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ.** 
 
@@ -86,7 +85,6 @@ Departament de Treball, Afers Socials i Famílies comunica modificació de l’a
 
 <!-- pàgina 3 -->
 
-JGL070319 
 
 General Work S.L. , segons adjudicació aprovada per la Junta de Govern Local a la sessió del 13 de desembre de 2018. (Exp. 2229/18). 
 
@@ -112,7 +110,6 @@ General Work S.L. , segons adjudicació aprovada per la Junta de Govern Local a 
 
 <!-- pàgina 4 -->
 
-JGL070319 
 
 - Factura corresponent a millora enllumenat públic zona de l’Institut, presentada per SECE S.A., per import de 2.805,61 euros. 
 
@@ -138,7 +135,6 @@ JGL070319
 
 <!-- pàgina 5 -->
 
-JGL070319 
 
 consistents en la construcció d'arquetes de distribució a Riera de Tiana/Av. Joan Garí, Cr. Joan Fuster/Cr. Montalegre, Av. President Lluís Companys 29, Camí dels Francesos, Cr. Les Aigües, Cr. Els Vessants, Cr. Can Guinart 7, Rda. d'Ernest Lluch 74, 2, segons documentació presentada. 
 
@@ -166,7 +162,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 6 -->
 
-JGL070319 
 
 subterrània de Baixa Tensió a 4oo V per a nou subministrament a la Riera de Tiana, 121, segons documentació presentada. 
 
@@ -194,7 +189,6 @@ Aprovar, de conformitat amb els informes tècnics emesos, els següents preus p�
 
 <!-- pàgina 7 -->
 
-JGL070319 
 
 PREUS ORDINARIS: 5 euros participant individual amb llicència de la federació d’entitats excursionistes de Catalunya, 6 euros participant individual i 17 euros pack familiar. 
 
@@ -230,7 +224,6 @@ D’acord amb el que estableixen l’article 55 i  l’article 56 de la Llei Org
 
 <!-- pàgina 8 -->
 
-JGL070319 
 
 - Camp de futbol de Tiana (zona poliesportiva). 
 
@@ -260,7 +253,6 @@ d) – Obligació de l’empresa a sol·licitar autorització a l’Ajuntament p
 
 <!-- pàgina 9 -->
 
-JGL070319 
 
 documentació i certificació que li sigui sol·licitada així com a col·laborar amb la comissió de seguiment. 
 
@@ -290,7 +282,6 @@ A proposta de l’Àrea de Promoció Econòmica, s’acorda:
 
 <!-- pàgina 10 -->
 
-JGL070319 
 
 2.-  Autoritzar la Sra. Alcaldessa Presidenta, Esther Pujol Martí per signar quants documents siguin necessaris per a l’efectiu compliment dels anteriors acords i especialment per a la signatura del conveni. 
 
@@ -316,7 +307,6 @@ Atès que segons resulta de l’informe dels serveis tècnics de l’Àrea de Me
 
 <!-- pàgina 11 -->
 
-JGL070319 
 
 2.- Adjudicar el referit contracte  a Cultura Sostenible S.L. (B87607552)   per un import de 5.270,76  euros (iva inclòs), a càrrec de l’aplicació pressupostària 1701-22606 “Educació ambiental i comunicació ambiental.” 
 

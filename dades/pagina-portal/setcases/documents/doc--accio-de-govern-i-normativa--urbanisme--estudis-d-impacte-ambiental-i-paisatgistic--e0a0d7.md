@@ -170,7 +170,6 @@ _1_
 |3.9.3. Fonts i consum d’energia. Consum total i per sectors||
 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _2_
 
@@ -178,7 +177,6 @@ _2_
 
 3.9.4. Anàlisi de la gestió energètica municipal 3.9.5. Energies renovables 3.9.6. Impactes generats pels diferents tipus d’energia, contaminació lumínica i electromagnètica 3.9.7. Balanç d’energia B. Diagnosi estratègica 150 3.9.8. Anàlisi de la situació i de la gestió del vector en qüestió 3.9.9. Punts forts i punts febles. Oportunitats i amenaces **4. Aspectes de sostenibilitat econòmica** A. Memòria descriptiva 155 4.1. Estructura econòmica general del municipi 4.2. Àrees d’influència i dependència exterior del municipi 4.3. Mercat de treball i població activa 4.3.1. Població activa i mercat de treball 4.3.2. Estructura sectorial dels llocs de treball 4.3.3. Atur i nivells de protecció 4.4. Anàlisi del sector primari 4.4.1. L’agricultura 4.4.2. La ramaderia 4.4.3. L’explotació de boscos 4.5. Anàlisi del sector secundari 4.5.1. Nombre i tipus d’indústries per sectors d’activitat 4.5.2. Ubicació i característiques de les zones industrials 4.5.3. Classificació de les activitats econòmiques amb incidència ambiental 4.5.4. Incidència i riscos associats a les indústries 4.6. Anàlisi del sector terciari: comerç i serveis 4.6.1. Caracterització del sector terciari 4.6.2. Anàlisi de l’oferta comercial 4.6.3. Anàlisi de la intensitat comercial i els hàbits de consum de la població. 4.6.4. Anàlisi i característiques del sector serveis 4.6.5. Anàlisi de l’oferta turística, turisme rural, d’espais naturals i esportius B. Diagnosi estratègica 170 4.7. Anàlisi de la situació i de la gestió del vector en qüestió 4.8. Punts forts i punts febles. Oportunitats i amenaces **5. Aspectes de sostenibilitat social** A. Memòria descriptiva 177 5.1. Població 5.1.1. Evolució i estructura de la població 5.1.2. Moviment migratori 5.1.3. Unitats domèstiques 5.2. Habitatge 5.2.1. Evolució del nombre d’habitatges 5.2.2. Característiques dels habitatges 5.3. Salut i protecció social 5.3.1. Serveis sanitaris 5.3.2. Ús dels serveis mèdics i grau de satisfacció sanitària 5.3.3. Consum farmacèutic i automedicació 5.3.4. Principals factors de risc i causes de mortalitat 5.3.5. Serveis socials i recursos d’atenció ciutadana 5.3.6. Problemàtiques socials detectades 5.4. Educació 5.4.1. Població escolar. Nivells educatius per barris 5.4.2. Oferta educativa 5.4.3. Educació ambiental 5.5. Associacionisme i activitat cultural 5.5.1. Associacions i entitats 5.5.2. Equipaments municipals 5.5.3. Oferta cultural 5.5.4. Participació ciutadana 5.5.5. Identitat ciutadana 5.6. Seguretat ciutadana 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _3_
 
@@ -196,7 +194,6 @@ _3_
 
 BIBLIOGRAFIA 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _4_
 
@@ -220,7 +217,6 @@ _4_
 
 5. ASPECTES DE SOSTENIBILITAT SOCIAL 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _6_
 
@@ -252,7 +248,6 @@ El 2004, la Diputació de Girona modifica l’ideari i plantejament programàtic
 
 Per tal d’encaminar-se cap a un desenvolupament sostenible, els municipis de la comarca del Ripollès s’han adherit als principis de la Carta d’Aalborg i al programa d’ajuts de la Diputació de Girona, per tal d’elaborar les Agendes 21 locals de cada un dels municipis de la comarca. Aquesta és la primera experiència de la realització d’una Agenda 21 en la que tots els municipis de la comarca aposten alhora per engegar aquest projecte comú, el qual permetrà adquirir una visió local, regional i comarcal del Ripollès. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _5_
 
@@ -290,7 +285,6 @@ S’han tingut en compte, a l’hora de la recollida de dades dels municipis, to
 
 El contacte amb aquests organismes i administracions ha permès identificar els aspectes ambientals, territorials, socials i econòmics d’abast supramunicipal i impulsar el contacte entre tots per tal d’establir polítiques i actuacions coordinades. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _6_
 
@@ -326,7 +320,6 @@ El **Pla d’Acció definitiu** , aprovat pel Ple de cadascun dels ajuntaments d
 
 Es redactarà una **Declaració ambiental** , la qual serà un document de síntesi i de democratització del projecte, i un **pla de seguiment** de l’aplicació del PALS en el temps, mitjançant els òrgans de participació creats i els indicadors. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _7_
 
@@ -340,7 +333,6 @@ _Figura 1: Esquema metodològic de les Agendes 21 locals dels municipis de la co
 
 _Font: Elaboració pròpia._ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _8_
 
@@ -377,7 +369,6 @@ _Font: Elaboració pròpia a partir de cartografia de l’Institut Cartogràfic 
 
 El territori comprès en el terme municipal de Setcases forma part de la conca hidrogràfica del Ter. Aquest riu transcorre pels sectors NW i central del terme municipal. En el marge esquerre, els afluents principals són el clot de Coma Ermada, el torrent de Carboner, el clot d’en Felinc i el torrent de Vall Llobre. En el marge dret són el torrent de la Coma de l’Orri, la canal de Paderm, el riu de Pastuira i el clot de Pastissol. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _11_
 
@@ -412,7 +403,6 @@ _Figura 3: Mapa de límits administratius comarcals i municipal_
 
 _Font: Elaboració pròpia a partir de cartografia de l’Institut Cartogràfic de Catalunya._ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _12_
 
@@ -503,7 +493,6 @@ Observant el climodiagrama s’observa que a l’estiu, sobretot a al Juny i l�
 
 _Font: Servei Meteorològic de Catalunya_ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _16_
 
@@ -531,7 +520,6 @@ _Figura 10: Evolució de la humitat relativa a Ulldeter_
 <!-- Start of picture text -->
 80<br>70<br>60<br>50<br>40<br>30<br>20<br>10<br>0<br>Font: Servei Meteorològic de Catalunya<br>GENER<br><!-- End of picture text -->
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _17_
 
@@ -571,7 +559,6 @@ _Figura 13: Mapa d’irradiació mitjana anual_
 
 _Font: Elaboració pròpia a partir de la base cartogràfica del DMAH i de l’ICC_ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _18_
 
@@ -597,7 +584,6 @@ El terme municipal de Setcases es troba situat al NE de la comarca del Ripollès
 
 El substrat rocós es troba parcialment recobert pels dipòsits quaternaris al·luvials del Ter i dels seus afluents principals, com el torrent de la Coma de l’Orri, el riu de Pastuira, el torrent de Vall Llobre i el riu de Carboner, i també per dipòsits de vessant i per dipòsits d’origen glacial i fluvio-glacial. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _19_
 
@@ -608,7 +594,6 @@ _Figura 14: Mapa i tall geològic esquemàtic del Pirineu oriental_
 
 _Font: Muñoz J. A.(1985, 1992)_ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _20_
 
@@ -636,7 +621,6 @@ D’altra banda els dipòsits d’edat quaternària més característics del ter
 
 **<u>Dipòsits de fons de llera:</u>** Finalment cal esmentar els dipòsits quaternaris més recents que reblenen les lleres dels cursos principals d’aigua i dels seus afluents (epígraf 12). Es tracta de graves rodades i sorres en el cas de la llera dels cursos majors, i de graves subarrodonides, sorres i llims en el cas de les lleres dels torrents de jerarquia inferior. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _21_
 
@@ -648,7 +632,6 @@ Figura 15: Mapa geològic de Setcases<br><!-- End of picture text -->
 
 _Font: ITGE. Fulla de  Molló (núm.218)._ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _22_
 
@@ -672,7 +655,6 @@ El patrimoni geològic sol definir-se com el conjunt de recursos naturals, major
 
 Segons aquesta definició en el municipi de Setcases s’han escollit cinc exemples que es poden considerar com a punts d’interès geològic. Alguns d’aquests punts han estat compilats d’inventaris realitzats com ara el de Pallí _et al._ (2004) i el de Costa _et al._ (1999). La situació dels diferents punts es pot observar en la figura 16: 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _23_
 
@@ -683,7 +665,6 @@ _Figura 16: Situació dels punts d’interès geològic en el municipi de Setcas
 
 _Font: Compilació inventaris de Pallí et al. (2004 i de Costa et al 1999)_ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _24_
 
@@ -718,7 +699,6 @@ _Font: Elaboració pròpia._
 
 No es coneix cap estudi detallat sobre els sòls del municipi de Setcases. Els pocs treballs que tracten aquesta temàtica ho fan de manera molt general, a escala de tota la província de Girona (Roqué & Pallí, 1983). Les dades que seguidament s’exposen deriven d’aquests treballs, els quals es reflecteixen en la figura següent: 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _25_
 
@@ -741,7 +721,6 @@ El territori comprès en el terme municipal de Setcases forma part de la conca h
 
 L’aigua dels afluents del Ter principalment és de procedència nival i pluvial, rebent també els aports d’escolament sub-superficial a través de la part superior alterada i fissurada del substrat cambroordovicià. És per això que aquests cursos d’aigua es troben sotmesos a variacions de cabal estacionals. Només el torrent de la Coma de l’Orri i el torrent de Vall Llobre poden recollir a la seva capçalera part de les aigües procedents de les calcàries cambro-ordovicianes, les quals es constitueixen com a un aqüífer 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _26_
 
@@ -764,7 +743,6 @@ Les unitats hidrogeològiques són les següents:
 
 **<u>Unitats poc productives:</u>** Amb aquest nom es tenen en compte els materials Cambro-ordovicians, de caràcter poc permeable. Es tracta d’unitats poc productives i de menys interès hidrogeològic que totes les unitats descrites. Això no obstant cal tenir en compte que la part alterada i fissurada del Cambro-Ordovicià pot permetre un escolament hídric sub-superficial a través dels vessants, que pot tenir localment un cert interès hidrogeològic. D’aquesta forma aquests materials fissurats i alterats es 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _27_
 
@@ -824,7 +802,6 @@ El terme municipal de Setcases no és excessivament ric en recursos hídrics sub
 
 Es per això que cal vetllar, mitjançant una bona gestió de l’aigua i la instauració de mesures de protecció, pel manteniment de la quantitat i de la qualitat hidroquímica de les aigües subterrànies presents en el municipi. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _29_
 
@@ -862,7 +839,6 @@ _29_
 
 - Possibles futures extraccions hídriques desmesurades 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _30_
 
@@ -924,7 +900,6 @@ Els usos del sòl predominants en el municipi de Setcases són majoritàriament 
 
 Pel que fa a la ubicació d’aquests usos, les següents figures mostren com la zona urbanitzada de Setcases es situa al sud del municipi, seguint la vall del Ter, que fa sortida natural del territori en direcció a Vilallonga de Ter, Llanars i Camprodon. Mentre que la resta del terme està ocupada per grans extensions de diferents comunitats forestals, especialment boscos d’aciculifolis, i bosquines i prats, en les parts baixes de les diferents valls que formen aquest territori hi abunden els boscos de caducifolis. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _33_
 
@@ -964,7 +939,6 @@ _Taula 2: Planificació física a Catalunya._
 |Plans Territorials Parcials|
 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _34_
 
@@ -1015,7 +989,6 @@ Els estudis pendents d’encarregar són els següents
 
 - Impacte socioeconòmic de la implantació del TGV a les comarques gironines 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _35_
 
@@ -1059,7 +1032,6 @@ Aquest pla té caràcter de Pla territorial sectorial, d’acord amb la Llei 23/
 
 La proposta viària del PITC té com a objecte la Xarxa Bàsica i la Xarxa Comarcal. D’altra banda, les propostes del PITC es coordinen amb les Xarxes Transeuropees i amb el Plan Estratégico de Infraestructuras de Transporte (PEIT). En aquest marc, les noves infraestructures viàries hauran de reforçar l’estructura nodal del territori de Catalunya, garantint també, en la línia del Pla de carreteres de 1985, que efectivament cap municipi de Catalunya quedi situat a menys de 25 km de la xarxa bàsica; l’excés de longitud per carretera respecte a la longitud en línia recta entre dos punts bàsics del territori català mai serà superior a 50% en terreny pla i a 80% en terreny muntanyós; la velocitat a vol d’ocell 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _36_
 
@@ -1107,7 +1079,6 @@ El Pla d’Espais d’Interès Natural (PEIN) aprovat mitjançant el Decret 328/
 
 - Delimitar i establir les mesures necessàries per a la protecció bàsica d’aquests espais naturals. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _37_
 
@@ -1179,7 +1150,6 @@ En aquest sentit, les NSP-1996 consideren necessari que la normativa urbanístic
 
 > 3 Normes Subsidiàries del Planejament de Setcases-1996. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _39_
 
@@ -1291,7 +1261,6 @@ _"Això és Catalunya: Guia del Patrimoni Arquitectònic", Generalitat de Catalu
 
 _Catalunya Romànica, vol V. Enciclopèdia Catalana, Barcelona 1991_ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _41_
 
@@ -1335,7 +1304,6 @@ _Taula 6: Recompte de refugis_
 
 L’arquitectura tradicional de Setcases, que constituïa una bona mostra de l’arquitectura popular de la vall, ha estat enormement alterada i falsejada per noves construccions i per una discutible restauració de cases antigues per a segona residència. No se n’ha respectat ni l’estil ni els materials constructius (ús indiscriminat de la fusta envernissada, grans barbacanes abans inexistents, cabirons immensos enlloc de llindes, falta total de respecte de l’aparell de la pedra típic del lloc, o a la llicorella de les teulades). 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _42_
 
@@ -1402,7 +1370,6 @@ _Taula 9: Recompte de ponts_
 
 Els espais verds urbans són aquelles zones no urbanitzades del tram urbà destinades a zona verda. En aquest concepte s’engloben les places, els parcs, els jardins, alguna zona enjardinada del viari, etc. Hi ha vàries funcions d’aquests espais que defineixen la seva presència com a plenament necessàries en el sistema urbà: 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _43_
 
@@ -1487,7 +1454,6 @@ _Font: www.valldecamprodon.org, www.euro-senders.com._
 
 > 4 Definició extreta de http://www.euro-senders.com/web_cat/index.htm 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _45_
 
@@ -1519,7 +1485,6 @@ Setcases disposa des de l’any 2004, del Catàleg de Masies i Cases Rurals en S
 
 El creixement urbanístic que s’ha donat al nucli de Setcases en els darrers anys s’ha dut a terme de forma força compacta, mantenint la imatge de poble d’alta muntanya inherent a Setcases. D’aquesta forma, a l’entorn del nucli, donada la seva orografia abrupta i dificultosa, s’ha vist preservat de la proliferació d’urbanitzacions o altres edificacions aïllades i disperses, mantenint el valor ecològic del sòl no urbanitzable. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _46_
 
@@ -1545,7 +1510,6 @@ En el municipi de Setcases hi transcorren un gran nombre d’itineraris per a vi
 
 Aquest fet pot propiciar que es generi una activitat econòmica en el municipi en relació a aquest turisme, alhora que la conservació d’aquests senders, ha de fer que es conservin els seus voltants, per no perdre la qualitat que presenten els espais no urbanitzats del municipi. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _47_
 
@@ -1631,7 +1595,6 @@ Altres espècies que poden donar-se en aquestes pinedes són:
 
 Ussona Boixerola ( _Arctostaphylo uva-ursi_ ) Nabiu ( _Vaccinium myrtillus_ ) Ginebró Herba fetgera ( _Anemone hepatica_ ) Diverses molses 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _49_
 
@@ -1665,7 +1628,6 @@ A Setcases, la superfície ocupada per les avetoses és petita, però representa
 
 _Font: Serpa_ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _50_
 
@@ -1702,7 +1664,6 @@ Al municipi de Setcases, com comentàvem anteriorment, hi és prou abundant; de 
 
 Els boscos de bedolls ( _Betula pendula_ ) són molt escassos al nostre país, per bé que, com a espècie acompanyant de boscos caducifolis, els bedolls poden aparèixer de forma prou notòria, a les forests montanes d’indrets humits, com és el cas del Ripollès. Tanmateix, difícilment formen boscos on el bedoll en sigui el protagonista. No obstant això, a Setcases, algunes clapes de boscs caducifolis tenen una densitat elevada de bedolls, i, per aquesta raó, poden considerar-se bedollars. Alguns espècies acompanyants d’aquesta comunitat són les següents: 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _51_
 
@@ -1734,7 +1695,6 @@ Salze o sarga ( _Salix eleagnos_ ) Pollancres i afins Freixe de fulla petita ( _
 
 Pel que fa a la cobertura herbàcia, no és massa densa a causa de la poca llum que penetra des de les capes altes del bosc, però si que hi trobem espècies com: 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _52_
 
@@ -1766,7 +1726,6 @@ En el cas de Setcases, per ser un municipi amb un gran percentatge del seu sòl 
 
 Aquests prats poden créixer a altituds mitjanes, si bé el subsòl que ocupen sol ésser calcari. Igualment constitueixen espais oberts, molt sovint pasturats per bestiar domèstic, i amb clar predomini de les 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _53_
 
@@ -1806,7 +1765,6 @@ _Font: Serpa_
 
 Els conreus inactius són cada vegada més abundants al municipi, a causa del progressiu abandonament dels camps i feixes treballades, però alhora es van veient substituïts per altres comunitats més pròpies d’aquesta zona de muntanya mitjana. Els trobem a les zones baixes, però més especialment a les 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _54_
 
@@ -1846,7 +1804,6 @@ _Figura 36: Horts_
 
 _Font: Serpa_ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _55_
 
@@ -1880,7 +1837,6 @@ Al municipi de Setcases, aquesta comunitat apareix en bona part de la seva super
 
 Cal remarcar que una petita variació d’aquesta comunitat és la que està formada per prats de pèl caní <u>(Nardus stricta), acidòfils i higròfils, de l'alta muntanya pirinenca, el qual habita en indrets més acidòfils.</u> Ocupa un 0,04% del terme municipal, essent, doncs, molt poc significatiu, amb un total d’1,75 ha de Setcases. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _56_
 
@@ -1913,7 +1869,6 @@ _Figura 37: Pastures montanes_
 
 _Font: Serpa_ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _57_
 
@@ -1950,7 +1905,6 @@ _Font: Serpa_
 
 A Setcases, segons el Mapa d’hàbitats de Catalunya, trobem un total de 13,65 ha recobertes per aquest tipus de paisatge. D’aquesta manera, els hàbitats d’àrees urbanes i vegetació ruderal representa un 0,88% de la superfície del territori municipal de Setcases. A més, cal tenir en compte que hi trobem 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _58_
 
@@ -1973,7 +1927,6 @@ _Figura 39: Papallona apol·lo i altres espècies de ropalòcers a Ulldeter_
 
 _Foto: Ponç Feliu_ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _59_
 
@@ -1996,7 +1949,6 @@ Sangonera ( _Hirudo medicinalis_ ) Cuc de terra ( _Lumbricus terrestris_ ) _Pomo
 
 Escorpí negre ( _Euscorpius flavicaudis_ ) _Escorpí cec (Belisarius xambeui)_ Pseudoescorpí ( _Neobisium sp._ ) _Argiope bruennichi_ Taràntula ( _Lycosa radiata_ ) _Armadillium vulgare Glomeris marginata Theatops erytrocephala Lithobius variegata Scutigera coleoptrata_ Cavallet d’aigua ( _Anax imperator_ ) 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _60_
 
@@ -2010,7 +1962,6 @@ Espiadimoni ( _Aeshna cyanea_ ) Espiadimoni ( _Calopterix virgo_ ) _Lestes virid
 
 Pel que fa als PEIXOS, hi trobem diverses espècies al riu Ter i als seus afluents amb un mínim cabal, com és el cas del barb de muntanya ( _Barbus meridionalis_ ), la bagra ( _Leuciscus cephalus_ ) i la truita ( _Salmo trutta spp. fario_ ), tres espècies autòctones i ben representades en la xarxa fluvial del municipi. Tanmateix, altres espècies com la carpa ( _Cyprinus carpio_ ), la truita europea ( _Salmo trutta spp_ .) i la truita arc iris ( _Salmo gairdeni_ ) espècies introduïdes i al·lòctones, són freqüents a les parts baixes dels rius de la comarca, i probablement molt més escasses (si no absents) de les aigües dels rius del municipi. En les zones on hi són presents, representen una amenaça per a la fauna autòctona dels rius, que es troba amb alarmant regressió. No es descarta, prop del mateix terme municipal, la presència d’altres espècies que estan colonitzant els rius, com el peix sol ( _Lepomis gibbosus_ ) o també el gardí ( _Scardinius erythropthalmus_ ). 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _61_
 
@@ -2034,7 +1985,6 @@ _Font: Aleix Comas_
 
 El <u>GRUP DELS OCELLS</u> és el més estudiat i al voltant d’unes 150 espècies poden ser observades al llarg de tot l’any al municipi de Setcases, si bé bona part d’aquestes són migradores o hi passen només 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _62_
 
@@ -2063,7 +2013,6 @@ Les espècies més pròpies de l’alta muntanya pirinenca, són prou habituals 
 
 Finalment, hi trobem també ocells dels espais oberts, amb rapinyaires probablement nidificants com l’àguila marcenca ( _Circaetus gallicus_ ) o l’aligot comú ( _Buteo buteo_ ) i, a cotes baixes, molts ocells de prats i conreus, com el gratapalles ( _Emberiza cirlus_ ), la tórtora ( _Streptopelia turtur_ ), el bitxac ( _Saxicola torquata_ ), el rossinyol ( _Luscinia megarrhynchos_ ), el mussol comú ( _Athene noctua_ ), etc. Les parts urbanes, acullen altres espècies, com les orenetes ( _Delichon urbica_ i _Hirundo rustica_ ), els falciots ( _Apus apus_ ), els pardals ( _Passer domesticus_ ), els coloms ( _Columba livia_ ), la tórtora turca _(Streptopelia decaocto_ ), i diversos fringíl·lids ( _Serinus serinus o Carduelis sp_ .). 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _63_
 
@@ -2090,7 +2039,6 @@ Entenem per paisatge tot allò que hom percep quan mira el seu entorn. És, per 
 
 El paisatge general del terme municipal de Setcases és el típic dels municipis de mida petita o mitjana d’aquest sector dels Pirineus catalans; un terreny accidentat cobert a les cotes baixes per masses boscoses fragmentades pel pas de franges lineals com ara les carreteres on a banda i banda s’hi han desenvolupat petits nuclis de població i espais agrícoles. A les zones més elevades, trobem grans extensions sense presència humana i paisatges més amplis, sense massa bosc, on no hi pot créixer per la presència de neu durant bona part de l’any. Els cursos fluvials amaguen racons de gran bellesa i interès ecològic. Tots els geosistemes (unitats de paisatge) presents a la zona de projecte, són una combinació de tres valors: factors físics (el riu, turons i zones planeres), el biològic (comunitats vegetals i animals lligades a les característiques del territori) i l’antròpic (edificis, infraestructures, conreus, etc.). 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _64_
 
@@ -2132,7 +2080,6 @@ Fa referència al territori que es pot apreciar des d’un punt o zona determina
 
 La percepció visual d’un paisatge depèn de les condicions en que es realitzi l’observació (relacions observador-paisatge) i de la visibilitat del territori en aquest moment. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _65_
 
@@ -2162,7 +2109,6 @@ Tot seguit es presenta una fitxa resum de cada unitat paisatgística descrita al
 
 Cal recordar que el paisatge és una entitat molt subjectiva i a l’hora de valorar-la encara es fa més evident aquest fet. Per tant, cal tenir present que aquesta valoració s’ha realitzat des del punt de vista del redactor d’aquest capítol de paisatge. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _66_
 
@@ -2243,7 +2189,6 @@ Petita descripció Prats i conreus als fons de valls o les zones planes de punts
 |**Qualitat global: MITJANA-ALTA**|
 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _68_
 
@@ -2264,7 +2209,6 @@ Unitat definida per la presència central d’un curs fluvial (riu Ter), amb lí
 
 Visibilitat i exposició Visible des de qualsevol punt de la vall central amb panoràmica i també des dels vessants Presència espectadors Pocs espectadors permanents, en no ser indrets habitats. Més ocasionalment pescadors o altres usos al llarg dels rius **Valoració unitat: ALTA** <u><mark>QUALITAT SECUNDÀRIA DE LA UNITAT:</mark></u> Diversitat Elevada morfològica i cromàticament Elevada, amb espècies singulars de fauna i flora pròpies de zones Singularitat humides Mitjana-alta, sobretot dels indrets més elevats de l’entorn. Des de Qualitat de les vistes l’interior, bones imatges de curta distància, però poca panoràmica exterior. Diversitat cromàtica elevada, amb variació al llarg de l’any, ja que Cromatisme majoritàriament són espècies caducifòlies. Arbres de ribera, caducifolis diversos, bardisses, arbustives de Vegetació muntanya. Vegetació aquàtica al llit del riu Interessant. Moltes espècies exclusives d’aquests hàbitats, Fauna escassos a casa nostra; sobretot diversitat de peixos, ocells, amfibis i invertebrats Grau de naturalitat Elevat Elements antròpics Línies elèctriques, ponts, accessos puntuals al riu, etc. **Valoració** **<u>unitat:</u> ALTA** **<u><mark>QUALITAT TERCIÀRIA DE LA UNITAT:</mark></u>** Fragilitat de l’entorn Elevada **Valoració** **<u>unitat:</u> ALTA** **<mark>VALORACIÓ</mark>** **<u><mark>GLOBAL DE LA UNITAT:</mark></u> Qualitat global** : **ALTA** 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _69_
 
@@ -2343,7 +2287,6 @@ Petita descripció Prats d’alta muntanya, dels punts més elevats; espais ober
 
 Així doncs, l’anàlisi del paisatge ens defineix aquestes 5 grans unitats, per bé que altres subunitats paisatgístiques podrien també definir-se, com diferents tipologies dels boscos, com unitats de riu en funció del seu grau d’antropització, com els espais agrícoles en funció de si acullen pastura, hort o conreu extens, etc. Tanmateix, a nivell més ampli i basant-nos en la percepció inicial de l’observador, aquestes són les cinc unitats, les quals, com a síntesi global, presenten una qualitat paisatgística elevada, donada la seva situació, la conservació dels seus hàbitats i la composició paisatgística territorial. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _71_
 
@@ -2366,7 +2309,6 @@ _Figura 45: EIN al municipi de Setcases_
 
 _Font: Elaboració pròpia a partir de dades del Departament de Medi Ambient i Habitatge._ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _72_
 
@@ -2404,7 +2346,6 @@ Comarca del Berguedà: tota la zona situada al nord de la carretera C-149 (del l
 
 Comarca de la Garrotxa: tota la zona situada al nord de les carreteres C-153 (del límit comarcal amb el Ripollès a Olot) i N-260 (d’Olot al límit comarcal amb l’Alt Empordà). 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _73_
 
@@ -2433,7 +2374,6 @@ Concretament, són els hàbitats que apareixen en l'annex I de la Directiva i s�
 
 Els hàbitats naturals d'interès comunitari (prioritaris o no) no són hàbitats naturals protegits, sinó tan sols catalogats. S'ha de garantir la conservació d'unes mostres territorials d'aquests mitjançant la seva inclusió en la xarxa d'espais Natura 2000, que siguin mostres suficients que garanteixin la seva conservació en el territori de la UE. Per tant, la Directiva no proposa cap mecanisme de conservació per als hàbitats que no són d’interès comunitari (tot i que el seu esperit és la conservació de tots els hàbitats segons l’article 2), i que, pels que sí que ho són, només obliga a la seva conservació dins els espais que conformen o conformaran Natura 2000. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _74_
 
@@ -2470,7 +2410,6 @@ _Font: Elaboració pròpia a partir de dades del Departament de Medi Ambient i H
 
 La Directiva hàbitats crea la xarxa ecològica europea englobant les zones especials de conservació anomenada Natura 2000 (article 3 de la Directiva). 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _75_
 
@@ -2506,7 +2445,6 @@ _Figura 48: Espais de la Xarxa Natura 2000 en el municipi de Setcases_
 
 _Font: Elaboració pròpia a partir de dades del Departament de Medi Ambient i Habitatge._ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _76_
 
@@ -2529,7 +2467,6 @@ Existeixen diferents figures de protecció legal per aquests arbres a nivell de 
 
 Pel que fa als nivells de protecció per a espècies concretes de fauna i flora, algunes espècies de fauna prou valuoses o singulars són presents a Setcases, com són algunes espècies d’aus, sobretot rapinyaires, que estan catalogades com a prioritàries dins la normativa de la Directiva 97/62/CE de 27 d’octubre de 1997 (modificació de la Directiva 92/43/CEE, relativa a la conservació dels Hàbitats Naturals de fauna i flora silvestres), així com la Directiva79/409/CE del Consell, de 2 d’abril de 1979, relativa a la 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _77_
 
@@ -2645,7 +2582,6 @@ _Font: Elaboració pròpia a partir de dades del Departament de Medi Ambient i H
 
 La Reserva va ser creada al 1968 i es composa per un Director i una Junta que són els que s’encarreguen de gestionar la reserva mitjançant Plans Tècnics de Gestió Cinegètica (PTGC). Aquest s’estructura mitjançant censos, pla d’aprofitaments i pla de millora. A mès del Director i de la Junta, la reserva també disposa de Guarderia pròpia. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _79_
 
@@ -2749,7 +2685,6 @@ En les condicions establertes per reglament, es poden utilitzar aigües proceden
 
 2. Regadius i usos agraris. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _81_
 
@@ -2789,7 +2724,6 @@ D’altra banda, tot el terme municipal de Setcases també està ubicat dins una
 
 Aquestes zones de reserva genètica es poden trobar incloses en refugis de pesca o en zones de pesca controlada, limitant la pesca als exemplars de truita per pescador i dia que estableixen els PTGP de la zona de pesca controlada. Totes les zones lliures incloses en aquestes zones són sense mort. És prohibit l'ús d'esquer natural. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _82_
 
@@ -2832,7 +2766,6 @@ _Taula 19: Zones de pesca controlada de Setcases_
 
 _Font: DMAH_ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _83_
 
@@ -2876,7 +2809,6 @@ Els hàbitats corresponents a diferents tipus de boscos (principalment) i de pra
 
 Pel que fa als ambients més antròpics, cal destacar la presència del nucli urbà, que ocupa unes 6 ha al costat del riu Ter. En aquesta classificació dels hàbitats no s’hi ha inclòs l’estació d’esquí, ubicada al nord de l’àrea d’estudi, a uns 500 m del riu. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _84_
 
@@ -2910,7 +2842,6 @@ _Figura 51: Superposició dels hàbitats naturals amb el planejament urbanístic
 
 _Font: pròpia a partir de dades del Consorci Alba-Ter_ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _85_
 
@@ -2946,7 +2877,6 @@ A més a més, molts processos ecològics es donen a escales molt més grans que
 
 Els connectors biològics permeten el manteniment de les característiques de les zones preservades a través de mecanismes propis: la variabilitat i l’intercanvi genètic, la recolonització de noves àrees perifèriques -efecte reserva-, els moviments periòdics o estacionals, l’increment de la zona de campeig, 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _86_
 
@@ -2976,7 +2906,6 @@ Ja a escala supramunicipal, cal destacar altres espais naturals protegits amb el
 
 L’EIN de “Serra Cavallera”, situat a uns 6 km al sud del terme municipal de Setcases, és l’espai més oriental de la subunitat septentrional del Prepirineu oriental. Es troba situat entre les conques dels rius Freser i Ter. El relleu de la serra es determina per l’erosió diferencial dels seus materials, que s’atenua per lloms suaus coberts per planes residuals. És de caràcter predominantment forestal, amb boscos caducifolis humits i subhumits (fagedes, rouredes) i pinedes de pi roig. El poblament faunístic d’aquest espai és gairebé estrictament euro-siberià i boreoalpí. L’espai presenta una clara tendència marítima i humida que es reflecteix en el paisatge vegetal ric en comunitats higròfiles i hidròfiles, algunes d’elles 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _87_
 
@@ -2992,7 +2921,6 @@ Tots aquests espais, que presenten continuïtat amb els municipis veïns, són e
 
 D’altra banda, cal no oblidar el riu Ter, que neix dins el municipi de Setcases, i que és un dels espais connectors més importants de la província de Girona, degut a la seva longitud i a la diversitat i extensió d’ambients que connecta, actuant com artèria vital. Aquest corredor biològic adopta la forma més tradicional dins les diverses tipologies de connectors. Es composa de la llera del riu Ter, tota la vegetació de ribera associada i una zona de mitigació d’impactes, l’amplada de la qual ve determinada en molts casos per les infraestructures, activitats o edificacions ja existents vora el riu. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _88_
 
@@ -3001,7 +2929,6 @@ _88_
 <!-- Start of picture text -->
 metres<br>3.000<br>2.000<br>1.000<br>Límit de Catalunya Delimitació municipal Espais d'Interès Natural Aigua Boscos Conreus Matollars Plantacions Prats Vegetació escassa o nul·la Hidrografia Vegetació urbana Zones urbanitzades Pedreres Carreteres principals Carreteres secundaries 0<br>500<br>Connectors Elements fragmentadors<br>1.000<br>±<br>Molló<br>l'Alta Garrotxa<br>FRANÇA<br>Camprodon<br>Llanars<br>Vilallonga de Ter<br>Setcases<br>Serra Cavallera<br>Pardines<br>Capçaleres del Ter i del Freser<br>Ribes de Freser<br>Figura 52: Mapa de connectivitat<br>Font: Pròpia a partir de les bases digitals del DMAH (mapes de delimitació del PEIN i d'Hàbitats)<br><!-- End of picture text -->
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _89_
 
@@ -3037,7 +2964,6 @@ Per evitar el problema derivat de les rescloses, existeixen unes infraestructure
 
 La densitat d’aprofitaments hidràulics és espacialment alta al tram alt del riu Ter. Des de la Capçalera fins a Camprodon, es coneixen cabals en període estival de 0,019 m<sup>3</sup> /s sota Setcases i de 1,25 m<sup>3</sup> /s a Llanars. D’aquest cabal, se’n canalitza intermitentment quasi la totalitat per a usos hidroelèctrics. Les concessions deriven entre 1,4 m<sup>3</sup> /s i 2,9 m<sup>3</sup> /s; per tant, tenen la capacitat d’assecar totalment el riu en anys secs. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _90_
 
@@ -3085,7 +3011,6 @@ Com a impactes associats al sòl no urbà cal anomenar:
 
 - ⇒ Abocaments directes a la llera del riu per part de determinats polígons industrials que encara no disposen de connexió amb la depuradora. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _91_
 
@@ -3119,7 +3044,6 @@ Les característiques de la comarca del Ripollès, en general amb poca superfíc
 
 Tot el terme municipal de Setcases juga un paper molt important en quant a espai connector entre els Espais Naturals Protegits de les Capçaleres del Ter i el Freser i les zones més baixes de la comarca. D’altra banda, el municipi també compta amb el pas del riu Ter, el connector fluvial més important de la comarca. Cal que aquests espais connectors es conservin mitjançant una gestió adequada per, així, evitar-ne la seva lenta, però progressiva, degradació. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _92_
 
@@ -3133,7 +3057,6 @@ Per altra banda, al terme municipal de Setcases, hi ha alguns petits punts on el
 
 Finalment, en el cas de Setcases, si bé l’esquí suposa una font de riquesa i dinamisme econòmic, l’estació de Vall Ter 2000 pot suposar un impacte per a la fauna montana (sobretot per espècies d’alta muntanya com la perdiu blanca, el tritó pirinenc, ungulats, necròfags), especialment pel que fa a molèsties; malgrat tot, la manca d’activitat cinegètica dins la zona d’esquí constitueix un punt a favor important. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _93_
 
@@ -3216,7 +3139,6 @@ _Figura 53: Zonació del risc geològic_
 
 _Font: Costa et al. (1999)_ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _95_
 
@@ -3243,7 +3165,6 @@ Dins del terme municipal de Setcases les àrees més susceptibles de ser inundad
 _Figura 54: Àrees inundables als voltants del Ter al seu pas per Setcases_ 
 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _96_
 
@@ -3265,7 +3186,6 @@ En quant a la incidència del risc sísmic en l’activitat constructiva cal ten
 
 Com s’ha dit en els apartats anteriors en les àrees del municipi que es poden considerar de baix risc i amb risc, un dels processos geològics actius que es produeixen es corresponen a inestabilitats gravitatòries, normalment representades per moviments en massa i/o fluxos. Això no obstant, en vessants situades en el marge dret del Clot de Fra Joan i del torrent de Vall Llobre hi ha àrees sotmeses a procesos erosius intensos. A més a més en els sectors més elevats topogràficament del municipi es produeixen riscos associats als allaus de neu i als allaus d’arrossegalls. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _97_
 
@@ -3295,7 +3215,6 @@ Nom de municipis<br>Mapa de models de combustible de Cat<br>    Model  1<br>    
 
 _Font: Elaboració pròpia a partir de mapes del DMAH i de l’ICC_ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _98_
 
@@ -3341,7 +3260,6 @@ _Font: Departament de Medi Ambient i Habitatge_
 
 No s’han detectat incendis al municipi de Setcases durant el període comprès entre els anys 1994 i 2005. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _99_
 
@@ -3393,7 +3311,6 @@ No es té constància, segons dades recollides pel DMAH, d’accidents de tràns
 
 El fet de no haver-hi accidents registrats, fa pensar que el grau de sinistralitat en aquest municipi no és important, o bé que les carreteres disposen de mesures dissuasòries o obstacles per evitar el pas d’espècies cinegètiques dins els vials. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _100_
 
@@ -3423,7 +3340,6 @@ El principal risc natural del municipi de Setcases està considerat d'alt risc d
 
 A Setcases, durant el període 1974-1983, es van patir només 3 incendis forestals que van representar 44,5 hectàrees cremades. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _101_
 
@@ -3461,7 +3377,6 @@ Al municipi de Setcases no hi ha cap indústria susceptible de poder generar un 
 
 La major part d’activitats econòmiques del municipi, es dediquen al sector serveis (hostaleria, restauració...), havent-hi només una empresa d’extracció d’àrids. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _102_
 
@@ -3521,7 +3436,6 @@ Document l: Memòria descriptiva i diagnosi estratègica
 
 - - La implantació d’alguna indústria susceptible de generar algun risc per a la població 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _104_
 
@@ -3569,7 +3483,6 @@ _Taula 23: Evolució històrica de la IMD a les carreteres de la Generalitat_
 
 > 1 RACC (Real Automobil Club de Catalunya) i EuroRap (European Road Assesment Programe) 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _105_
 
@@ -3631,7 +3544,6 @@ _Font: Institut d’Estadística de Catalunya_
 
 L’índex de motorització ens indica quants vehicles hi ha en un supòsit de cada 1.000 habitants de la població. En la següent taula es pot observar l’increment constant de l’índex al llarg del anys. A l’any 2004 l’Índex de motorització de Setcases era de 1.048,65 vehicles/1.000hab., la qual cosa vol dir que hi 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _106_
 
@@ -3682,7 +3594,6 @@ _Font: Elaboració pròpia; Hipermapa; Atles electrònic de Catalunya. Departame
 
 Segons l’Ajuntament els punts negres de les carreteres del municipi, bàsicament és el pont d’entrada al nucli urbà de Setcases, que creuen que es necessari arreglar-lo i ampliar-lo. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _107_
 
@@ -3748,7 +3659,6 @@ _Taula 28: Mobilitat obligada per desplaçaments residència-treball. Mitjans de
 
 _Font: Institut d’Estadística de Catalunya_ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _108_
 
@@ -3855,7 +3765,6 @@ En els pocs espais lliures interns del nucli urbà de Setcases, on s’hi pot ac
 
 _Font: Elaboració pròpia_ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _110_
 
@@ -3893,7 +3802,6 @@ Si es relaciona aquesta dada amb l’enquesta de mobilitat obligada (2001, Insti
 
 > 3 Segons informació extreta del Projecte de millora dels serveis de transport públic al Ripollès. Ripollès Desenvolupament 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _111_
 
@@ -3915,7 +3823,6 @@ No s’ha facilitat dades, sobre les adaptacions dels diferents espais a les Per
 
 Per l’observació directa que s’ha fet, pel present estudi, es pot dir que en general no hi ha cap planificació d’adaptació dels espais públics per a persones amb mobilitat reduïda, tot i que en alguns carrers de la població, la mobilitat de les persones amb mobilitat reduïda pot ser relativament fàcil, ja que no hi ha diferenciació entre l’espai dels vianants i dels vehicles, la qual cosa fa que no hi hagin barreres arquitectòniques en les voreres, però que en certa mesura sigui perillós, al compartir usos els vianants i els vehicles a motor. En les zones de nova construcció aquests usos estan separats, s’han d’adaptar les noves voreres a les persones de mobilitat reduïda. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _112_
 
@@ -3965,7 +3872,6 @@ _112_
 
 - La estacionalitat del turisme, fa que les carreteres presentin intensitats més elevades, per tant dificulten la mobilitat i augmenta el risc d’accidentalitat 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _113_
 
@@ -4005,7 +3911,6 @@ La captació, potabilització, distribució i subministrament de l’aigua potab
 
 La normativa bàsica d’aplicació en el servei d’abastament d’aigua potable és a nivell estatal i està inclosa en el Real Decret 140/2003 de 7 de febrer, BOE número 45 de 21.02.03, d’harmonització amb la Directiva 98/83/CE de 3 de novembre. En aquesta normativa es fixa que totes les aigües destinades a consum humà han de satisfer els criteris de qualitat de l’annex I i completats amb proves analítiques i de les seves corresponents metodologies dels annexos IV i V. Aquesta normativa deroga el RD 1138/1990 de 14 de setembre i fixa les normes tècnicosanitàries per a la captació, tractament, distribució i control de qualitat de les aigües de consum públic. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _115_
 
@@ -4047,7 +3952,6 @@ Al municipi de Setcases, hi ha un important número de fonts, tot i que no exist
 
 Les fonts situades al nucli mateix de Setcases, estan connectades a la xarxa d’aigua municipal, i per tant disposen d’aigua de qualitat mitjana, mentre que a la resta de fonts no se’n garanteix la seva potabilitat degut a la manca d’analítiques. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _116_
 
@@ -4095,7 +3999,6 @@ Tanmateix, cal destacar que algunes cases i masies aïllades, així com, l’est
 
 El sistema de sanejament del nucli de Setcases està constituït per una xarxa de col·lectors que recullen les aigües residuals i pluvials dels diferents habitatges i establiments del municipi, les quals són 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _117_
 
@@ -4148,7 +4051,6 @@ La mitjana de fangs generats durant l’any 2005 va ser de 6,36 Kg de fangs al m
 
 El municipi de Setcases, no disposa de cap tractament ni cap dipòsit d’acumulació per a les aigües plujanes. Les aigües plujanes de tot el nucli urbà, es barregen amb les aigües negres i es porten a la depuradora. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _118_
 
@@ -4160,7 +4062,6 @@ Tot i que la barreja d’ambdues aigües sigui un problema d’increment de l’
 
 Al municipi de Setcases hi ha diversos torrents que es troben en un bon estat de conservació, per tant no són susceptibles de risc d’avingudes o inundacions. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _119_
 
@@ -4269,7 +4170,6 @@ Document l: Memòria descriptiva i diagnosi estratègica
 
 - El creixement de la població, que suposa majors consums d’aigua alhora de major quantitat d’aigua a tractar 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _121_
 
@@ -4318,7 +4218,6 @@ _Font: CORINARI90 (CORe INventory of AIR emissions methodology, 1990)_
 
 Segons estudis realitzats, el CO2 (el causant de l’efecte hivernacle) és el principal gas emès per les fonts mòbils degut a la combustió dels gasoils i gasolina. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _121_
 
@@ -4402,7 +4301,6 @@ _Taula 40: Característiques i principals fonts d’emissió dels contaminants m
 |Gas inodor i incolor. Tòxic a altes<br>concentracions i a exposicions curtes de<br>temps. Gran indicador del trànsit.|- Transport: principalment vehicles de<br>gasolina<br>- Centrals tèrmiques<br>- Combustió de carburants: gas natural,<br>líquids i sòlids<br>- Incineradores<br>- Cremacions agrícoles|- Analitzador automàtic per absorció de<br>radiació infraroja|
 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _123_
 
@@ -4438,7 +4336,6 @@ Al municipi de Setcases, tot i trobar-se en plena Vall de Camprodon, no hi ha ep
 
 Tanmateix, cal indicar que la climatologia és la típica d’un municipi del Prepirineu, amb una marcada inversió tèrmica degut a la seva situació geogràfica. El municipi es caracteritza per un hivern molt fred  i sec, que va del novembre fins al febrer, amb importants nevades, i uns mesos de primavera i estiu amb abundants pluges i temperatures suaus. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _124_
 
@@ -4448,7 +4345,6 @@ _124_
 
 El municipi de Setcases no disposa de cap pla de protecció especial per a la contaminació atmosfèrica. Les condicions intrínseques del municipi no el fan propens a una contaminació elevada; el seu grau d’edificació és baix, disposa d’una zona boscosa i agrícola i a més no hi ha activitats industrials destacables. De la mateixa manera, les condicions externes són igual de favorables, ja que es troba en una àrea de la comarca del Ripollès envoltada per importants zones boscoses, agrícoles i ramaderes. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _125_
 
@@ -4476,7 +4372,6 @@ Tanmateix, això no és un problema per a Setcases, on el parc mòbil és molt b
 
 Tot i comptar amb emissions de CO2 degut bàsicament a les fonts difuses, el municipi de Setcases no compta amb problemes continus ni esporàdics de contaminació atmosfèrica, degut a la capacitat dispersiva de l’atmosfera del municipi i al reduït nombre d’empreses amb focus potencialment contaminants de l’atmosfera. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _126_
 
@@ -4506,7 +4401,6 @@ _126_
 |-<br>La implantació al municipi d’alguna indústria potencialment contaminadora amb les seves<br>emissions a l’atmosfera|
 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _127_
 
@@ -4554,7 +4448,6 @@ La llei presenta diversos avantatges per la societat:
 
 - Els Ajuntaments disposaran d’un marc legislatiu per afrontar el tema de la contaminació acústica. Els obligaran a establir la capacitat acústica en el seu territori i prendre mesures en les zones on es superin els màxims. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _129_
 
@@ -4617,7 +4510,6 @@ _LAr: Nivell d’avaluació. Dia: 7 - 23 hores. Nit: 23 – 7 hores._
 
 _Font: Llei 16/2002, de 28 de juny, de protecció contra la contaminació acústica_ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _130_
 
@@ -4663,7 +4555,6 @@ Les fonts de soroll es poden classificar com a mòbils i fixes. Al municipi de S
 
 - El soroll generat per les activitats d’oci i serveis del municipi. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _131_
 
@@ -4689,7 +4580,6 @@ Actualment el municipi disposa d’un mapa de capacitat acústica que divideix e
 
 El municipi de Setcases no disposa de cap ordenança municipal de soroll, ja que fins avui aquest no ha representat cap problema per als habitants del municipi de Setcases. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _132_
 
@@ -4713,7 +4603,6 @@ Així doncs, el mapa de capacitat acústica esdevé una eina molt útil per a la
 
 A més els ciutadans poden exigir l’adaptació a normativa davant d’activitats concretes acústicament molestes. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _133_
 
@@ -4739,7 +4628,6 @@ _133_
 
 - La implantació d’alguna indústria al terme municipal de Setcases 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _134_
 
@@ -4773,7 +4661,6 @@ En funció de les seves característiques els residus municipals es poden classi
 
 - **Residus municipals voluminosos (RMV):** Són aquells residus que per la seva grandària no poden ser recollits a través dels mitjans convencionals utilitzats pels residus municipals ordinaris. És el cas dels electrodomèstics, dels mobles i d’altres andròmines. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _135_
 
@@ -4822,7 +4709,6 @@ El municipi de Setcases disposava, l’any 2004, de 3 contenidors de vidre tipus
 
 La quantitat recollida de vidre l’any 2004 va ser de 14.366 Kg que representa 93,89 Kg/hab/any, mentre que el promig del Ripollès és de 22,26 Kg/hab/any. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _136_
 
@@ -4880,7 +4766,6 @@ El municipi de Setcases disposava, l’any 2004, de 2 contenidor d’envasos lle
 
 La quantitat recollida de d’envasos lleugers l’any 2004 va ser de 818 Kg que representa 5,34 Kg/hab/any, mentre que el promig del Ripollès és de 6,81 Kg/hab/any. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _137_
 
@@ -4927,7 +4812,6 @@ L’Ajuntament de Setcases disposa des de l’any 2006, d’una ordenança munic
 
 Al municipi de Campdevànol hi ha l’abocador de runes de la societat Gestora de Runes de la Construcció, S.A., l’únic abocador autoritzat de la comarca per al tractament de runes, gestionat per la mateixa empresa i situat al cantó esquerra de la carretera de Campdevànol a Gombrèn, pK 2.0. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _138_
 
@@ -4965,7 +4849,6 @@ La major part dels residus industrials que es generen a Setcases són envasos, p
 
 A Setcases les activitats comercials del municipi són totes activitats de serveis (hostaleria, restauració...) havent-hi només una activitat extractiva d’àrids i activitats d’aprofitaments forestals. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _139_
 
@@ -5013,7 +4896,6 @@ La major quantitat de residus prové del sector boví, representant un 39% del t
 
 D’acord amb les dades aportades per l’Agència de Residus de Catalunya, en el municipi de Setcases no hi ha cap gestor autoritzat pels residus ramaders. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _140_
 
@@ -5031,7 +4913,6 @@ El municipi de Setcases disposa d’una Ordenança municipal d’aplicació agr�
 
 No s’ha detectat cap abocador incontrolat al municipi. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _141_
 
@@ -5075,7 +4956,6 @@ Tot i això, la contaminació per purins no és un problema que actualment afect
 
 Aquest pla va sorgir com a conseqüència de la detecció d’abocaments d’explotacions procedents de la comarca d’Osona a la comarca del Ripollès, ja que es desconeixia les explotacions en les que s’abocaven purins. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _143_
 
@@ -5107,7 +4987,6 @@ _143_
 
 - Baix control de la gestió dels purins 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _144_
 
@@ -5160,7 +5039,6 @@ A Catalunya, el consum final d’energia es reparteix de forma desigual entre el
 
 En l’àmbit de Catalunya, el gas natural és una font d’energia que s’ha anat imposant en els darrers anys, consolidant-se com la principal font d’energia, sobretot als sectors domèstic i comercial. A la indústria, s’utilitza per la generació de calor o fred, en cogeneració d’energies tèrmica i elèctrica. A nivell domèstic, el principal ús és per a calefacció, aigua calenta i cuina. Actualment, però, la seva extensió als municipis és molt desigual, variant també la tipologia d’usuaris. Malgrat ésser una font d’energia d’origen fòssil 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _145_
 
@@ -5200,7 +5078,6 @@ No es disposen de dades fiables per poder realitzar els càlculs de consum de co
 
 Tanmateix, cal indicar que a l’any 2005 hi havia un parc mòbil de només 166 vehicles. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _146_
 
@@ -5246,7 +5123,6 @@ Tampoc es promou la instal·lació de plaques solars en els habitatges de promoc
 
 A la zona del Ripollès on hi ha el municipi de Setcases, es podria utilitzar l’energia solar com a font d’energia. El mateix concepte es podria aplicar a l’aigua, que antigament en aquesta zona del país s’havia utilitzat molt com a font d’energia. La força hidràulica es podria utilitzar per a la producció 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _147_
 
@@ -5291,7 +5167,6 @@ El gas butà i propà de què disposa part del municipi de Setcases, es distribu
 
 Els combustibles líquids (gasoil i gasolina) són els principals causants de contaminació al terme municipal de Setcases. Aquests combustibles es consumeixen tant mitjançant el parc mòbil resident i estacional, com per algunes de les calderes utilitzades pels habitatges. La combustió d’aquests combustibles, generen quantitats importants de CO2, el principal responsable de l’efecte hivernacle. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _149_
 
@@ -5364,7 +5239,6 @@ Document l: Memòria descriptiva i diagnosi estratègica
 
 - - Impacte visual de les torres elèctriques 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _151_
 
@@ -5420,7 +5294,6 @@ _Figura 67: Índex d’autocupació. Setcases. Període 1991-2001_
 <!-- Start of picture text -->
 90,0 87,3<br>85,0<br>80,0<br>75,0 73,1<br>70,0<br>65,0<br>60,0 58,0<br>55,0<br>1991 1996 2001<br>Font: Elaboració pròpia a partir de dades de l’Institut<br>d’Estadística de Catalunya  Anys<br>Autocupació (%)<br><!-- End of picture text -->
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _155_
 
@@ -5460,7 +5333,6 @@ _Font: Institut d’Estadística de Catalunya_
 
 Els fluxos de mobilitat obligada per motius laborals indiquen que la majoria de desplaçaments són generats pels residents del propi municipi (74,3% de 109 fluxos) i que, d’aquests predominen els desplaçaments dins del propi municipi (47 interns, 34 externs). Els desplaçaments cap a fora del municipi per motius laborals (34 desplaçaments), són superiors als desplaçaments que es fan des de fora cap a dins del municipi (28 desplaçaments). Aquestes dades indiquen que hi ha una certa dependència laboral cap a l’exterior del municipi, però que, a la vegada, s’ofereixen llocs de treball a persones de fora del municipi. Si totes les persones residents ocupades es quedessin a treballar al propi municipi, hi hauria tan sols un 7,4% dels treballadors de Setcases que hauria de buscar una ocupació fora del municipi (6 persones). 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _156_
 
@@ -5502,7 +5374,6 @@ En el següent gràfic es pot veure l’evolució que ha seguit l’ocupació en
 
 Durant el període 1991-2001, la població ocupada de Setcases va patir una disminució durant els cinc primers anys que es va tornar a recuperar durant els següents cinc anys. Així doncs, la població total ocupada s’ha mantingut gairebé constant, en valors totals, des de l’inici i fins a la fi d’aquest decenni. Si es mesura en tant per cents sobre el total de la població, s’observa que l’any 1991 el 52,6% de la població estava ocupada, l’any 1996 representava el 41,8% i l’any 2001 el 45,5%. Així, s’observa que tot i que la població ocupada s’hagi recuperat durant els últims cinc anys d’estudi, l’any 2001 el percentatge de població ocupada en relació a la població total del municipi és menor que a l’any 1991. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _157_
 
@@ -5540,7 +5411,6 @@ Es considera sector primari aquelles activitats i ocupacions relacionades amb l�
 
 En la següent taula es pot veure l’evolució que ha seguit l’ocupació en el sector primari, al municipi de Setcases, durant el període 1991-2005. Cal tenir en compte però, que tal com s’ha comentat anteriorment les dades referents a l’any 2005 no són de la mateixa font que els altres anys. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _158_
 
@@ -5583,7 +5453,6 @@ _Taula 52: Distribució de la Superfície Agrària (hectàrees). Setcases. Anys 
 
 _Font: Institut d’Estadística de Catalunya._ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _159_
 
@@ -5629,7 +5498,6 @@ El nombre d’explotacions ramaderes al municipi va anar davallant progressivame
 
 Per tant, la tendència general que segueix el municipi es basa en una disminució progressiva tant del nombre d’explotacions com del nombre total de caps de bestiar. A continuació, es representa una 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _160_
 
@@ -5683,7 +5551,6 @@ En l’actualitat, la ramaderia de Setcases està cada cop més en desús, fet q
 
 Durant el període 1982-1999 la superfície forestal de Setcases va estar marcada per dues etapes. Durant els primers set anys, l’abandonament de la superfície agrícola utilitzada i l’existència de terres agràries que no s’estaven utilitzant van afavorir el creixement de la superfície forestal del municipi, que va passar de 1.722 ha l’any 1982 a 3.435 ha l’any 1989. Ara bé, durant el decenni 1989-1999, la 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _161_
 
@@ -5782,7 +5649,6 @@ L’any 1991, el sector secundari era el que menys pes tenia dins l’economia d
 
 Observant l’evolució que han seguit el nombre d’empreses de cada subsector del sector secundari, es pot tenir una visió més clara de com ha evolucionat el sector al municipi. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _163_
 
@@ -5831,7 +5697,6 @@ b) Afavorir un desenvolupament sostenible mitjançant un sistema d’intervenci�
 
 c) Reduir les càrregues administratives dels particulars i agilitzar els procediments administratius garantint la col·laboració i la coordinació de les administracions que han d’intervenir. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _164_
 
@@ -5875,7 +5740,6 @@ _*Dades econòmiques de municipis de Caja España (any 2005) ** no es tenen dade
 
 En la taula següent es pot observar l’evolució que han seguit el nombre d’establiments i professionals d’aquest sector. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _165_
 
@@ -5939,7 +5803,6 @@ _Taula 63: Establiments comercials al detall. Setcases. Any 2004_
 |Estancs (tabac)|10|
 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _166_
 
@@ -5989,7 +5852,6 @@ _Taula 64: Establiments d’empreses de serveis (no detall)_ _<u>per  branques d
 |1995|0|18|1|0|0|1|0|**20**|
 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _167_
 
@@ -6042,7 +5904,6 @@ _Taula 65: Residències i cases de pagès. Nombre i places. Setcases. Període 2
 
 _Font: Institut d’Estadística de Catalunya * Dades del Consell Comarcal del Ripollès_ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _168_
 
@@ -6091,7 +5952,6 @@ A més a més, dins el terme municipal de Setcases s’hi troba part de l’Espa
 
 Cal destacar també que, la Mancomunitat de Municipis de la Vall de Camprodon és un dels socis del Consorci Ripollès Desenvolupament. Des d’aquest consorci, entre d’altres coses, es promouen activitats per tal de promocionar el turisme als municipis del Ripollès, i per tant, a Setcases. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _169_
 
@@ -6123,7 +5983,6 @@ El nombre d’explotacions agrícoles i ramaderes del municipi va disminuir nota
 
 Tenint en compte que el municipi de Setcases ha estat un motor del sector primari en el conjunt de la comarca del Ripollès, és evident, que la reducció d’activitats agrícoles i ramaderes al municipi de Setcases ha contribuït notablement en la davallada que ha experimentat el sector primari a la comarca. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _170_
 
@@ -6155,7 +6014,6 @@ L’oferta laboral dins el sector secundari al municipi de Setcases ha estat sem
 
 El sector terciari amb el pas dels anys, ha esdevingut el motor de l’activitat econòmica del municipi, ja que l’any 1991 estava representat tan sols pel 39,2% de la població ocupada de Setcases, mentre que l’any 2001, el percentatge de població ocupada en aquest sector havia augmentat fins a un 61,7%. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _171_
 
@@ -6171,7 +6029,6 @@ L’estació d’esquí Vall Ter 2000, situada dins el terme municipal de Setcas
 
 La gran oferta d’establiments de serveis que té el municipi està lligada, principalment, a l’existència de l’estació d’esquí. Les dues escoles d’esquí que hi ha al municipi, la gran oferta d’allotjaments i restaurants i algunes botigues dedicades a la venda i lloguer de material d’esquí són fruit, majoritàriament, de la creació d’aquesta estació d’esquí. És evident doncs, que el món de l’esquí ha suposat un important creixement del sector terciari del municipi, centrat principalment, en l’evolució del sector serveis. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _172_
 
@@ -6219,7 +6076,6 @@ _Document I: Memòria descriptiva i diagnosi estratègica_
 
 - - Dependència laboral cap a l’exterior del municipi cada cop més accentuada 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _174_
 
@@ -6295,7 +6151,6 @@ _Font: Institut d’Estadística de Catalunya._
 
 Pel que fa a la relació entre la població masculina i femenina no es veuen diferències significatives (51,35% homes i 48,65% dones). El que ens mostren les piràmides d’edat és la pèrdua de població jove 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _177_
 
@@ -6339,7 +6194,6 @@ El moviments migratoris interns al municipi de Setcases durant el període 1988-
 
 Per últim, si s’analitzen els balanços migratoris, l’únic balanç migratori positiu és el referent des de i cap a la resta de Catalunya amb un increment net de 30 persones. La resta de balanços són negatius, els referents des de i cap al Ripollès (-3 habitants), la resta de la província (-3 habitants) i l’estat (-5 habitants). 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _178_
 
@@ -6398,7 +6252,6 @@ _Taula 72: Creixement de la població de Setcases (º/_ **_00_** _<u>)  Període
 
 _Font: Institut d’Estadística de Catalunya_ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _179_
 
@@ -6436,7 +6289,6 @@ _Font: Institut d’Estadística de Catalunya._
 
 L’any 1991 el 32,73% dels 55 habitatges principals de Setcases eren construïts abans del 1900, un 26,64% entre 1900 i 1940, un 18,18% entre 1941 i 1970, i un 25,45% entre 1971 i 1991. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _180_
 
@@ -6497,7 +6349,6 @@ _Font: Institut d’Estadística de Catalunya_
 
 > 4 _Que no presenta cap circumstància de les indicades._ 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _181_
 
@@ -6551,7 +6402,6 @@ No hi ha habitatges de protecció oficial al municipi de Setcases, tot i això d
 
 Al municipi hi ha un consultori local on puja el metge i la infermera un cop a la setmana, i un altre dia a la setmana  la infermera tota sola. El consultori està al primer pis de l’Ajuntament, això dificulta l’accés de la gent gran. L’ajuntament ha comprat un casal per posar-hi el consultori. El CAP més pròxim és el de Camprodon (a 11 quilòmetres) i l’hospital el de Campdevànol (a 42 quilòmetres). 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _182_
 
@@ -6608,7 +6458,6 @@ No s’han detectat factors de risc ni causes de mortalitat en el municipi que d
 
 Les principals causes de mortalitat, es trobarien en els factors clàssics que afecten a la població envellida en edat i els problemes coronaris associats a aquesta franja de població. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _183_
 
@@ -6657,7 +6506,6 @@ _Figura 83: Taxes d’escolarització al Ripollès. 1998-2003_
 
 La població escolar l’any 2001 era de 20 persones (11 nois i 9 noies), dels quals 8 en edat de cursar l’educació infantil (de 0 a 6 anys), 9 en edat de cursar l’educació primària (6-12 anys) i només 3 en edat de cursar l’educació secundària obligatòria (12-16 anys). 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _184_
 
@@ -6711,7 +6559,6 @@ No es té coneixement de cap escola o entitat que ofereixi ensenyament no formal
 
 No es té coneixement de cap entitat que ofereixi activitats d’educació ambiental al municipi de Setcases; tot i que sí que hi ha itineraris de natura, senderisme o cicloturisme dins el terme municipal. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _185_
 
@@ -6769,7 +6616,6 @@ Aquest apartat s’ha desenvolupat en el punt 3.4. Mobilitat, del present docume
 
 En el moment de la redacció d’aquests documents no s’ha rebut la informació demanada, referent a aquest punt. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _186_
 
@@ -6819,7 +6665,6 @@ El tractament i recollida dels residus sòlids urbans es gestiona des del consel
 
 El poble té depuradora des de fa 4 anys, però el problema és en temporada alta i durant el cap de setmana, que no dóna l’abast (està mal dimensionada). Els residus de clavegueram de l’estació es recullen en una fossa sèptica. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _187_
 
@@ -6841,7 +6686,6 @@ El municipi de Setcases no té fet el cens d’animals de companyia.
 
 El municipi no té serveis d’internet d’alta velocitat (línies d’ADSL), i des de l’ajuntament ho consideren molt necessari. Des de la Diputació s’havia engegat un estudi per implantar un sistema Wi-fi, però va fracassar. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _188_
 
@@ -6937,7 +6781,6 @@ Al municipi de Setcases no hi ha cap centre educatiu. Els centres educatius més
 
 Tot i això, es considera que la proximitat a Vilallonga de Ter i Camprodon, només a uns 5,5 i 11 quilòmetres respectivament, complementa l’oferta educativa que manca al municipi d’una manera suficient. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _190_
 
@@ -7021,7 +6864,6 @@ Document l: Memòria descriptiva i diagnosi estratègica
 
 - L’elevat cost de l’habitatge pot ser atès per població nouvinguda però en detriment de la població local amb recursos limitats 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _192_
 
@@ -7035,7 +6877,6 @@ _192_
 |-<br>La manca d’accés a les noves tecnologies pot suposar un fre al desenvolupament<br>econòmic del municipi|
 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_ 
 
 _193_
 
@@ -7099,7 +6940,6 @@ PLA DE CARRETERES DE 1995. Departament de Política Territorial.
 
 PLA D’INFRASTRUCTURES DE TRANSPORT DE CATALUNYA 2006-2026. Departament de Política Territorial. 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_
 
 <!-- pàgina 206 -->
 
@@ -7147,7 +6987,6 @@ Ajuntament
 
 CADAGUA 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_
 
 <!-- pàgina 207 -->
 
@@ -7205,7 +7044,6 @@ Mossos d’Esquadra de Ripoll
 
 Policia Local de Ripoll 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_
 
 <!-- pàgina 208 -->
 
@@ -7217,5 +7055,4 @@ Servei Territorial de Carreteres de Girona Servei Territorial de trànsit de Gir
 
 Vall de Núria 
 
-_Agenda 21 local Document I: Memòria descriptiva i diagnosi estratègica_
 

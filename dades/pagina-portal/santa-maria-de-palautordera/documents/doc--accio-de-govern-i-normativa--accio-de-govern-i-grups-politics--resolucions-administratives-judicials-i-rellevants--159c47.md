@@ -91,7 +91,6 @@ DILIGENCIA.- Seguidamente se cumple lo ordenado, remitiéndose copia de la anter
 resolución y de la presente diligencia a través de Lexnet a los representantes de cada una
 de las partes, doy fé.
 
-Administració de justicia a Catalunya — Administración de Justicia en Catalufia
 
 <!-- pàgina 3 -->
 
@@ -137,7 +136,6 @@ administrativo frente a 1) el Acuerdo del Pleno del AYUNTAMIENTO DE SANTA
 MARÍA DE PALAUTORDERA de fecha 25 de septiembre de 2014, por el que se
 acuerda intervenir el servicio de abastecimiento de agua potable si la actora
 
-Administració de justicia a Catalunya — Administración de Justicia en Catalufia
 
 <!-- pàgina 4 -->
 
@@ -191,7 +189,6 @@ Administrativa.
 DÉCIMO.- Por Providencia de la fecha se declaró el pleito concluso para
 Sentencia.
 
-Administració de justicia a Catalunya — Administración de Justicia en Catalufia
 
 <!-- pàgina 5 -->
 
@@ -246,7 +243,6 @@ la voluntad inequívoca de ahogarle económicamente con la finalidad de obtener
 un precio més ventajoso en la adquisición de las instalaciones o, directamente,
 de adquirirlas sin hacer frente a las correspondientes compensaciones.
 
-Administració de justicia a Catalunya — Administración de Justicia en Catalufia
 
 <!-- pàgina 6 -->
 
@@ -299,7 +295,6 @@ sefiala que el primero de los acuerdos no tiene un verdadero contenido efectivo,
 dado que solo contempla una previsión de futuro y que el último de ellos es
 irrecurrible en lo relativo al inicio del expediente de expropiación forzosa.
 
-Administració de justicia a Catalunya — Administración de Justicia en Catalufia
 
 <!-- pàgina 7 -->
 
@@ -352,7 +347,6 @@ primero de los actos no tiene verdadero contenido ejecutivo.
 
 Finalmente, en lo referido a la irrecurribilidad del último de los actos en lo relativo
 
-Administració de justicia a Catalunya — Administración de Justicia en Catalufia
 
 <!-- pàgina 8 -->
 
@@ -405,7 +399,6 @@ encargaró directamente, de forma temporal, del funcionamiento del servicio.
 
 Articulo 255 Procedimiento de la intervención
 
-Administració de justicia a Catalunya — Administración de Justicia en Catalufia
 
 <!-- pàgina 9 -->
 
@@ -463,7 +456,6 @@ quien se le entregarà, al finalizar la intervención, el saldo activo que resul
 después de haberse satisfecho todos los gastos, incluidas las retribuciones y
 emolumentos del interventor.
 
-Administració de justicia a Catalunya — Administración de Justicia en Catalufia
 
 <!-- pàgina 10 -->
 
@@ -622,5 +614,4 @@ Barcelona, a siete de febrero de dos mil diecisiete.
 
 LA LETRADA DE LA ADMINISTRACIÓN DE JUSTICIA
 
-Administració de justicia a Catalunya — Administración de Justicia en Catalufia
 

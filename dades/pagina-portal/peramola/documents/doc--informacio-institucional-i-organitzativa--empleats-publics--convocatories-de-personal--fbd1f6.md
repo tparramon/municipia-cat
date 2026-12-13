@@ -49,7 +49,6 @@ Pel que fa a les principals funcions a desenvolupar en aquest llocs de treball, 
 - Realitzar els treballs de desbrossament i de prevenció d’incendis. 
 
 
-AJUNTAMENT DE PERAMOLA 
 
 - Servei de manteniment i neteja de carreteres i vies urbanes. 
 
@@ -93,7 +92,6 @@ En cas de titulacions obtingudes a l’estranger hauran d’estar acompanyades d
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 universitària. 
 
@@ -124,7 +122,6 @@ Els/Les aspirants que tinguin la condició legal de discapacitats, per ser admes
 4.2. Les bases també estaran publicades íntegrament al tauler d’edictes i a la pàgina web de 
 
 
-AJUNTAMENT DE PERAMOLA 
 
 ## l’Ajuntament: 
 
@@ -158,10 +155,8 @@ c) Fotocopia del títol exigit per prendre part en la convocatòria, d’acord a
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 
-AJUNTAMENT DE PERAMOLA 
 
 base condicions dels aspirants. 
 
@@ -221,10 +216,8 @@ En l’esmentada resolució, que serà publicada a la pàgina web municipal (www
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 
-AJUNTAMENT DE PERAMOLA 
 
 exclusió o els que s’hagin pogut produir per omissió o error. 
 
@@ -288,10 +281,8 @@ Els aspirants s’han de convocar en una sola crida, i perdran el dret a partici
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 
-AJUNTAMENT DE PERAMOLA 
 
 La prova es qualificarà d’apte o no apte. Els aspirants que no obtinguin la qualificació d’apte/a quedaran eliminats d’aquest procés de selecció. 
 
@@ -360,12 +351,10 @@ B. Per formació complementària (fins a 5 punts).
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 La qualificació de l’entrevista serà d’un màxim de 5 punts, que se sumaran al resultat de les fases anteriors per determinar el resultat final del procés. 
 
 
-AJUNTAMENT DE PERAMOLA 
 
 B) L’obtenció del major nombre de punts a l’apartat de l’experiència professional. 
 
@@ -433,10 +422,8 @@ A) L’obtenció del major nombre de punts a la prova pràctica
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 
-AJUNTAMENT DE PERAMOLA 
 
 l’endemà de la seva publicació. 
 

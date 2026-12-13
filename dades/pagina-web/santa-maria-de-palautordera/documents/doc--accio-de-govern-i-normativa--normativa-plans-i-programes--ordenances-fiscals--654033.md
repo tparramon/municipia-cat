@@ -83,7 +83,6 @@ O.F. 6
 |**- Croquis per les companyies d'assegurances**|**26,53**|
 
 
-O.F. 6 
 
 2
 
@@ -121,7 +120,6 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a la
 
 **Disposició Addicional. Modificació dels preceptes de l'ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors** 
 
-O.F. 6 
 
 3
 
@@ -135,7 +133,6 @@ Aquesta ordenança aprovada provisionalment pel Ple de la Corporació en sessió
 
 El secretari, Vist i Plau, L’alcalde, Francesc Palau Sabater Jordi Xena i Ibàñez 
 
-O.F. 6 
 
 4
 

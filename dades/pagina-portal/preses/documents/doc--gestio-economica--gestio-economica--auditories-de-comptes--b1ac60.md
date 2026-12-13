@@ -31,7 +31,6 @@ Març 2019
 <!-- pàgina 2 -->
 
 Gabinet Tècnic
-d'Auditoria i Consultoria, s.a.
 
 ÍNDEX
 Pàgina
@@ -108,7 +107,6 @@ Registre Mercantil de Barcelona. Tom 10.296, Llibre 9.349, Foli 42, Full B-27.83
 <!-- pàgina 4 -->
 
 Gabinet Tècnic 2
-d'Auditoria i Consultoria, s.a.
 
 IH — INFORMACIÓ DISPOSADA
 
@@ -143,7 +141,6 @@ Consell d'Administració, convenis, contractes diversos, etc.).
 <!-- pàgina 5 -->
 
 Gabinet Tècnic 3
-d'Auditoria i Consultoria, s.a.
 
 HI
 
@@ -200,7 +197,6 @@ e Gerència
 
 Gabinet Tècnic
 
-d'Auditoria i Consultoria, s.a.
 
 IV - NOTES EXPLICATIVES AL BALANÇ I COMPTE DE PÈRDUES I
 
@@ -251,7 +247,6 @@ Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic.
 <!-- pàgina 7 -->
 
 Gabinet Tècnic 5
-d'Auditoria i Consultoria, s.a.
 
 e Altre normativa aplicable en funció de l'activitat duta a terme per
 l'Entitat.
@@ -285,7 +280,6 @@ homogènia i comparable.
 <!-- pàgina 8 -->
 
 Gabinet Tècnic 6
-d'Auditoria i Consultoria, s.a.
 
 IV.2.  —- Estructura abreujada dels Balanços i dels Comptes de Pèrdues i Guanys de la
 SOCIETAT corresponents al 31 de desembre de 2018 i 2017
@@ -340,7 +334,6 @@ així com el programa d'actuació, inversions i finançament es el 15 de setembr
 <!-- pàgina 9 -->
 
 Gabinei Tècnic
-d'Auditoria i Consultoria, s.a.
 
 El pressupost preventiu, les seves modificacions i, en consequència, el
 
@@ -387,7 +380,6 @@ L'execució del pressupost corrent d'ingressos de l'exercici 2018 ha estat del
 <!-- pàgina 10 -->
 
 Gabinet Tècnic 3
-d'Auditoria i Consultoria, s.a.
 
 DESPESES
 
@@ -435,7 +427,6 @@ adjunt:
 <!-- pàgina 11 -->
 
 Gabinet Tècnic 9
-d'Auditoria i Consultoria, s.a.
 
 IV.4.3
 
@@ -491,7 +482,6 @@ d'efectiu no sigui significatiu.
 
 És Gabinet Tècnic 10
 
-d'Auditoria i Consultoria, s.a.
 
 IV.5.2
 
@@ -587,7 +577,6 @@ SOCIETAT d'una indemnització per la rescissió d'una concessió.
 <!-- pàgina 14 -->
 
 Gabinet Tècnic
-d'Auditoria i Consultoria, s.a.
 
 IV
 
@@ -645,7 +634,6 @@ independentment del moment en què es realitza el seu cobrament o pagament.
 <!-- pàgina 15 -->
 
 Gabinet Tècnic 13
-d'Auditoria i Consultoria, s.a.
 
 IV.10.2. —- Els ingressos d'explotació presenten el seguent detall:
 
@@ -688,7 +676,6 @@ e Cotitzacions a la Seguretat Social 91.454
 <!-- pàgina 16 -->
 
 Gabinet Tècnic 14
-d'Auditoria i Consultoria, s.a.
 
 b) La plantilla mitja de l'exercici 2018 ha estat de 16 persones.
 
@@ -720,7 +707,6 @@ e Altres despeses corrents 16.926
 <!-- pàgina 17 -->
 
 Gabinet Tècnic 15
-d'Auditoria i Consultoria, s.a.
 
 V - ANÀLISI DE LA SITUACIÓ ECONÒMICO-FINANCERA AL 31 DE
 DESEMBRE DE 2018
@@ -748,7 +734,6 @@ e — Fons de maniobra (Actiu corrent — Passiu Corrent) 45
 <!-- pàgina 18 -->
 
 Gabinet Tècnic 16
-d'Auditoria i Consultoria, s.a.
 
 VI - FETS POSTERIORS
 
@@ -784,7 +769,6 @@ Joan Ra l Féfnàndez
 
 Es Gabinei Tècnic
 
-d'Auditoria i Consultoria, s.a.
 
 ANNEX I
 

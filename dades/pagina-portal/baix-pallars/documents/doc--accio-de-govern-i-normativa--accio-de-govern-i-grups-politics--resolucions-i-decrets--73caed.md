@@ -227,11 +227,9 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 Per descarregar una còpia d'aquest document pot consultar la úent url:
 
-Codi Segur de Validació
 
 5d67870324254ba5822f043818590538001
 
-Uri de validació
 
 https://simplifica. diputaciolleida. es/validador/verificadorfirma. asp2NoceAbsisini-186
 
@@ -258,11 +256,9 @@ Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 Per descarregar una còpia d'aquest document pot consultar la segiient url:
 
-Codi Segur de Validació
 
 9d6787C324254ba5822f043818590538001
 
-Uri de validació
 
 hitps://simplifica. diputaciolleida es/validador/verificadorfirma. asp2NodeAbsisini-186
 

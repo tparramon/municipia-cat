@@ -59,7 +59,6 @@ Es dona compte al Ple dels Decrets d’alcaldia dictats des de la darrera sessi�
 
 <!-- pàgina 2 -->
 
-EXPEDIENT X2023000071 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 2 de 38 
 
@@ -85,7 +84,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72
 
 <!-- pàgina 3 -->
 
-EXPEDIENT X2023000071 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 3 de 38 
 
@@ -111,7 +109,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 4 de 38 
 
-EXPEDIENT X2023000071 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -206,7 +203,6 @@ _L’Il·lustríssim senyor_ **_CÈSAR OLLÉ I GARCIA,_** _alcalde de l’ajunta
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 6 de 38 
 
-EXPEDIENT X2023000071 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -269,7 +265,6 @@ _per tal que esdevinguin veritables polítiques, potenciar que els ajuntaments a
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 7 de 38 
 
-EXPEDIENT X2023000071 
 
 SIGNATURES 
 
@@ -314,7 +309,6 @@ _Seran causes de resolució d’aquest conveni, les següents:_
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 8 de 38 
 
-EXPEDIENT X2023000071 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Cèsar Ollé Garcia (SIG) (Alcalde), 19/04/2023 14:13 2.- Míriam Garea Gil (SIG) (Secretària - Interventora), 25/04/2023 09:54 
 
@@ -341,7 +335,6 @@ _3.1 Aprovar el Pla Local de Joventut i/o el projecte d’activitats per l’òr
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 9 de 38 
 
-EXPEDIENT X2023000071 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -398,7 +391,6 @@ Les solucions locals als reptes energètics i climàtics ajuden a promoure una e
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 10 de 38 
 
-EXPEDIENT X2023000071 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Cèsar Ollé Garcia (SIG) (Alcalde), 19/04/2023 14:13 2.- Míriam Garea Gil (SIG) (Secretària - Interventora), 25/04/2023 09:54 
 
@@ -431,7 +423,6 @@ El decret es ratifica per 3 vots a favor (Cèsar Ollé Garcia, Olga Miró Sala, 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 11 de 38 
 
-EXPEDIENT X2023000071 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Cèsar Ollé Garcia (SIG) (Alcalde), 19/04/2023 14:13 2.- Míriam Garea Gil (SIG) (Secretària - Interventora), 25/04/2023 09:54 
 
@@ -462,7 +453,6 @@ Vist que els articles 6 i 7 de la Llei 27/2006, de 18 de juliol, per la qual es 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 12 de 38 
 
-EXPEDIENT X2023000071 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Cèsar Ollé Garcia (SIG) (Alcalde), 19/04/2023 14:13 2.- Míriam Garea Gil (SIG) (Secretària - Interventora), 25/04/2023 09:54 
 
@@ -499,7 +489,6 @@ En data 19 de juliol de 2022 el Consell de Govern del Consell Comarcal del Ripol
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 13 de 38 
 
-EXPEDIENT X2023000071 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 
 
@@ -538,7 +527,6 @@ _De l’altra, l’Il·lm. senyor/a, Alcalde/ssa de l’Ajuntament de ____, actu
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 14 de 38 
 
-EXPEDIENT X2023000071 
 
 ÒRGAN 
 
@@ -653,7 +641,6 @@ _La part genèrica té sis actuacions comarcals que contribueixen a la programac
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 17 de 38 
 
-EXPEDIENT X2023000071 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Cèsar Ollé Garcia (SIG) (Alcalde), 19/04/2023 14:13 2.- Míriam Garea Gil (SIG) (Secretària - Interventora), 25/04/2023 09:54 
 
@@ -681,7 +668,6 @@ _La Memòria de la intervenció i les seves fitxes s’adjunten com a Annex I al
 
 <!-- pàgina 18 -->
 
-EXPEDIENT X2023000071 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -729,7 +715,6 @@ _Conseqüentment, els criteris emprats per al repartiment són els següents:_
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 19 de 38 
 
-EXPEDIENT X2023000071 
 
 SIGNATURES 1.- Cèsar Ollé Garcia (SIG) (Alcalde), 19/04/2023 14:13 2.- Míriam Garea Gil (SIG) (Secretària - Interventora), 25/04/2023 09:54 
 
@@ -819,7 +804,6 @@ _Els costos i despeses objecte de repartiment són els següents:_
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 21 de 38 
 
-EXPEDIENT X2023000071 
 
 ÒRGAN 
 
@@ -874,7 +858,6 @@ _En cas que es produeixi una pròrroga en el termini d’execució del PST del R
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000071 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -934,7 +917,6 @@ _En cas que es produeixi una pròrroga en el termini d’execució del PST del R
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 23 de 38 
 
-EXPEDIENT X2023000071 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Cèsar Ollé Garcia (SIG) (Alcalde), 19/04/2023 14:13 2.- Míriam Garea Gil (SIG) (Secretària - Interventora), 25/04/2023 09:54 
 
@@ -1059,7 +1041,6 @@ _4) En el suposat cas que es produeixi una pròrroga en el termini d’execució
 
 <!-- pàgina 26 -->
 
-EXPEDIENT X2023000071 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -1146,7 +1127,6 @@ _Les dades es conservaran durant el temps necessari per a complir amb la finalit
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 28 de 38 
 
-EXPEDIENT X2023000071 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 
 
@@ -1185,7 +1165,6 @@ _Per a la solució de qualsevol qüestió litigiosa derivada del present acord d
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 29 de 38 
 
-EXPEDIENT X2023000071 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Cèsar Ollé Garcia (SIG) (Alcalde), 19/04/2023 14:13 2.- Míriam Garea Gil (SIG) (Secretària - Interventora), 25/04/2023 09:54 
 
@@ -1208,7 +1187,6 @@ _De l’altra, l’Il·lm. senyor/a, Alcalde/ssa de l’Ajuntament de ____, actu
 
 <!-- pàgina 30 -->
 
-EXPEDIENT X2023000071 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 30 de 38 
 
@@ -1244,7 +1222,6 @@ _A la vista de l’anterior, les parts es reconeixen mútuament capacitat per a 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 31 de 38 
 
-EXPEDIENT X2023000071 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Cèsar Ollé Garcia (SIG) (Alcalde), 19/04/2023 14:13 2.- Míriam Garea Gil (SIG) (Secretària - Interventora), 25/04/2023 09:54 
 
@@ -1275,7 +1252,6 @@ _La present addenda té per objecte regular els drets i obligacions de les parts
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 32 de 38 
 
-EXPEDIENT X2023000071 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -1308,7 +1284,6 @@ s. _En cas de pèrdua total o parcial de la subvenció per causes no imputables 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 33 de 38 
 
-EXPEDIENT X2023000071 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -1337,7 +1312,6 @@ _Conseqüentment, es preveu que el Consell Comarcal del Ripollès serà titular 
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000071 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -1395,7 +1369,6 @@ Vist el compte de recaptació per conceptes, exercicis i número de càrrec, tan
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 35 de 38 
 
-EXPEDIENT X2023000071 
 
 SIGNATURES 1.- Cèsar Ollé Garcia (SIG) (Alcalde), 19/04/2023 14:13 2.- Míriam Garea Gil (SIG) (Secretària - Interventora), 25/04/2023 09:54 
 
@@ -1438,7 +1411,6 @@ Per tot això, es proposa al Ple l’adopció dels acords següents:
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 36 de 38 
 
-EXPEDIENT X2023000071 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Cèsar Ollé Garcia (SIG) (Alcalde), 19/04/2023 14:13 2.- Míriam Garea Gil (SIG) (Secretària - Interventora), 25/04/2023 09:54 
 
@@ -1473,7 +1445,6 @@ Es proposa al Ple l’adopció dels següents acords:
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 37 de 38 
 
-EXPEDIENT X2023000071 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Cèsar Ollé Garcia (SIG) (Alcalde), 19/04/2023 14:13 2.- Míriam Garea Gil (SIG) (Secretària - Interventora), 25/04/2023 09:54 
 
@@ -1514,7 +1485,6 @@ L’alcalde aixeca la sessió, de la qual, com a secretària, estenc aquesta act
 
 <!-- pàgina 38 -->
 
-EXPEDIENT X2023000071 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9d770915-8e1b-4345-aaf7-8af5285d72c5 Origen: Administració Identificador document original: ES_L01170806_2023_21717251 Data d'impressió: 18/10/2024 14:52:10 Pàgina 38 de 38 
 

@@ -55,7 +55,6 @@ En virtut del que s’ha exposat, ambdues parts es reconeixen mútuament plena c
 
 a) El projecte contempla el buidatge i recuperació dels materials actualment dipositats a l’abocador comarcal del Clot de les Mules. Aquesta instal·lació ha estat en funcionament de l’any 1989 i es calcula que actualment pot arribar a emmagatzemar més de 800.000 tones de residus. Al mateix temps a les instal·lacions 
 
-Pàg. 2/10
 
 <!-- pàgina 3 -->
 
@@ -87,7 +86,6 @@ a) Les instal·lacions proposades per la gestió de residus són totalment innov
 
 - d’electricitat per assegurar el funcionament de la totalitat de la instal·lació. 
 
-Pàg. 3/10
 
 <!-- pàgina 4 -->
 
@@ -127,7 +125,6 @@ b) Els residus que es podran tractar en les instal·lacions seran:
 
 `o` Els residus procedents dels desmuntatge del abocador comarcal del Clot de les Mules. 
 
-Pàg. 4/10
 
 <!-- pàgina 5 -->
 
@@ -147,7 +144,6 @@ En aquest sentit, el projecte del CIGR s’ha de complementar amb la incorporaci
 
 El concepte general i les notes característiques del centre _Transition Green Lab_ (laboratori verd de transició) són les següents: 
 
-Pàg. 5/10
 
 <!-- pàgina 6 -->
 
@@ -169,7 +165,6 @@ b) Finançar anualment un informe extern sobre les instal·lacions i serveis del
 
 Aquest informe haurà de ser realitzat per una empresa no vinculada al concessionari del servei ni al Consell Comarcal de la Garrotxa, i serà contractat per l’Ajuntament de Beuda. Els controls i inspeccions consistiran, entre d’altres, en el  compliment de la normativa vigent i la incorporació de les Millors Tècniques Disponibles, així com les mesures de seguretat contra incendis, de qualitat ambiental i també dels riscos derivats de les condicions de seguretat de les instal·lacions. 
 
-Pàg. 6/10
 
 <!-- pàgina 7 -->
 
@@ -189,7 +184,6 @@ També, tramitar i, si escau, concedir els títols administratius habilitants ne
 
 **2.2.** Autoritzar administrativament els treballs previs i de seguiment que han de possibilitar desenvolupar el projecte constructiu del CIGR, en l’àmbit de les competències municipals. 
 
-Pàg. 7/10
 
 <!-- pàgina 8 -->
 
@@ -213,7 +207,6 @@ a) Donada la magnitud i singularitat de les instal·lacions, es proposa la const
 
 ● Seguiment del projecte i obres d’implantació: es considera que la comissió haurà de reunir-se amb una temporalitat que dependrà dels acords i consideracions dels seus membres per poder fer el seguiment efectiu de la implantació i compliment de les condicions marcades en el present Acord marc. 
 
-Pàg. 8/10
 
 <!-- pàgina 9 -->
 
@@ -233,10 +226,8 @@ c) La comissió donarà compte de les actuacions realitzades a la comissió de s
 
 En el cas que no es construís el Centre Integral de Gestió de Residus, romandran vigents les obligacions econòmiques pactades en el « _Conveni interadministratiu, entre el Consell Comarcal de la Garrotxa i l’Ajuntament de Beuda, en matèria de col·laboració per l’explotació i manteniment de l’abocador comarcal de residus_ », subscrit l’any 2021, fins que no se’n formalitzi un de nou que estableixi i reguli un nou Acord marc pel futur de l’abocador. 
 
-Pàg. 9/10
 
 <!-- pàgina 10 -->
 
 I en prova de conformitat, les parts signen aquest Acord marc a un sol efecte en el lloc i data indicats en les respectives signatures electròniques. 
 
-Pàg. 10/10

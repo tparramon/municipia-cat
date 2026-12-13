@@ -74,7 +74,6 @@ En cap cas l’ajuntament es farà responsable de les conseqüències derivades 
 
 6.2 En el cas que les persones físiques no disposin de sistemes d’acreditació digital de la identitat, el Consell Comarcal de l’Alt Camp facilitarà els mecanismes per disposar-ne. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 3 -->
 
@@ -100,7 +99,6 @@ Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@els
 
 # **Article 8. Rebuig de sol·licituds, escrits i comunicacions** 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 4 -->
 
@@ -132,7 +130,6 @@ Si malgrat concórrer alguna de les causes previstes, no s’ha rebutjat el docu
 
 10.1 La presentació de sol·licituds, escrits i comunicacions així com la tramesa d’escrits, sol·licituds comunicacions i notificacions electròniques pels diferents 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 5 -->
 
@@ -156,7 +153,6 @@ En el supòsit que s’intenti una presentació que no compleixi els requisits e
 
 12.1 Mentre no es trobi operatiu un sistema electrònic que compti amb les mesures de seguretat informàtica legalment exigibles, els documents electrònics que es rebin o s’enviïn a través del registre electrònic, quedaran emmagatzemats electrònicament amb totes les garanties d’integritat, disponibilitat, autenticitat, confidencialitat i conservació de la informació. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 6 -->
 
@@ -182,7 +178,6 @@ La incorporació de tràmits, l’aprovació de formularis normalitzats i el car
 
 1. El registre auxiliar telemàtic associat a la Extranet de les Administracions Catalanes (EACAT) es considera un registre electrònic dels previstos a la lletra a) del punt 2 de l’article 24 de la Llei 11/2007, de 22 de juny, d’accés electrònic dels ciutadans als serveis públics, habilitat per a la recepció i tramesa de les sol·licituds, escrits i comunicacions entre aquest ens i la resta d’administracions públiques adherides a l’EACAT i les anotacions corresponents als serveis d’administració electrònica, que el Consorci d’Administració Oberta de Catalunya i altres ens supramunicipals, previ conveni, prestin a aquesta corporació. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 7 -->
 
@@ -196,5 +191,4 @@ Aprovat inicialment en sessió plenària del dia 9 d’abril de 2013 i publicat 
 
 Publicada la seva aprovació definitiva en el BOPT nº131 del 6/6/2013 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 

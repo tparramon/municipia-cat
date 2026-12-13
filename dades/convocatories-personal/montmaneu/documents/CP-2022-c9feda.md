@@ -115,7 +115,6 @@ TEL: 938092010       Correu electrònic: montmaneu@montmaneu.cat      www.montma
 
 NIF: P0813200C 
 
-C/ Panadella, 8         08717 MONTMANEU
 
 <!-- pàgina 4 -->
 
@@ -145,7 +144,6 @@ Finalitzat el procediment aquest òrgan efectuarà les propostes de contractaci�
 
 El Tribunal no podrà constituir-se ni actuar sense l’assistència de més de la meitat dels seus membres, titulars o suplents. Les decisions s’adoptaran per majoria. En cas d’absència o malaltia, els membres titulars del Tribunal seran substituïts per altres treballadors de la corporació, sempre que sigui possible, de la mateixa unitat i categoria. 
 
-C/ Panadella, 8         08717 MONTMANEU 
 
 TEL: 938092010       Correu electrònic: montmaneu@montmaneu.cat      www.montmaneu.cat 
 
@@ -179,9 +177,7 @@ Té caràcter obligatori i eliminatori per a tots els aspirants que no tinguin l
 
 Les persones interessades en participar en la convocatòria presentaran una sol·licitud al registre general de l’Ajuntament, acompanyada de la documentació que més avall s’esmenta. 
 
-C/ Panadella, 8         08717 MONTMANEU 
 
-TEL: 938092010       Correu electrònic: montmaneu@montmaneu.cat      www.montmaneu.cat NIF: P0813200C
 
 <!-- pàgina 6 -->
 
@@ -215,7 +211,6 @@ Els aspirants exclosos/es o no inclosos/es en la llista disposaran de 5 dies nat
 
 Els aspirants que no esmenin o rectifiquin dins d’aquest termini el defecte o error imputable que hagi motivat la seva exclusió, quedaran definitivament exclosos/es de la convocatòria. 
 
-C/ Panadella, 8         08717 MONTMANEU 
 
 TEL: 938092010       Correu electrònic: montmaneu@montmaneu.cat      www.montmaneu.cat 
 
@@ -253,9 +248,7 @@ La puntuació de cada aspirant serà la mitjana aritmètica de les puntuacions a
 
 La puntuació total màxima d’aquesta fase del concurs és de 17 punts. Els aspirants que en aquesta fase no obtinguin una puntuació mínima de 7 punts, no passaran a la fase d’entrevista i quedaran exclosos del procés de selecció. 
 
-C/ Panadella, 8         08717 MONTMANEU 
 
-TEL: 938092010       Correu electrònic: montmaneu@montmaneu.cat      www.montmaneu.cat NIF: P0813200C
 
 <!-- pàgina 8 -->
 
@@ -296,9 +289,7 @@ Abans de la contractació, la persona seleccionada haurà de presentar els docum
 
 No es podrà efectuar la contractació de l'aspirant proposat si aquest, dins del termini indicat, llevat de casos de força major, no presenta la documentació exigida, o si del seu examen se'n dedueix que hi manca un o més requisits essencials. Si això s’esdevé, quedaran anul·lades totes les seves actuacions, sense perjudici de la 
 
-C/ Panadella, 8         08717 MONTMANEU 
 
-TEL: 938092010       Correu electrònic: montmaneu@montmaneu.cat      www.montmaneu.cat NIF: P0813200C
 
 <!-- pàgina 9 -->
 
@@ -324,9 +315,7 @@ Mentre una persona integrant de la borsa de treball tingui vigent un nomenament 
 
 Una vegada finalitzat el nomenament o contracte temporal la persona torna a la borsa de treball passant a ocupar el mateix lloc que ocupava inicialment en la 
 
-C/ Panadella, 8         08717 MONTMANEU 
 
-TEL: 938092010       Correu electrònic: montmaneu@montmaneu.cat      www.montmaneu.cat NIF: P0813200C
 
 <!-- pàgina 10 -->
 
@@ -354,9 +343,7 @@ El Tribunal queda facultat per a resoldre totes aquelles incidències o dubtes q
 
 # **9. IMPUGNACIONS** 
 
-C/ Panadella, 8         08717 MONTMANEU 
 
-TEL: 938092010       Correu electrònic: montmaneu@montmaneu.cat      www.montmaneu.cat NIF: P0813200C
 
 <!-- pàgina 11 -->
 
@@ -374,6 +361,4 @@ L’Alcalde,
 
 Àngel Farré Carulla 
 
-C/ Panadella, 8         08717 MONTMANEU 
 
-TEL: 938092010       Correu electrònic: montmaneu@montmaneu.cat      www.montmaneu.cat NIF: P0813200C

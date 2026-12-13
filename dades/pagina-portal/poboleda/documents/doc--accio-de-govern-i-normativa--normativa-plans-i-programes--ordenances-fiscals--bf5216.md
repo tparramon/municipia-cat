@@ -56,7 +56,6 @@ C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) 
 
 - h) Les transmissions de terrenys de naturalesa urbana derivades d'operacions a les quals resulta aplicable el règim especial de fusions, escissions, aportacions de branques d’activitat o aportacions no dineràries especials, a excepció dels terrenys que s'aporten a l'empara del que preveu l'article 87 i la disposició addicional segona de la Llei 27/2014, de 27 de novembre, de l'impost sobre societats, quan no estan integrats en una branca d'activitat. 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 3 -->
 
@@ -74,7 +73,6 @@ C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) 
 
 - o) Les transmissions de terrenys de naturalesa urbana que es realitzen a conseqüència de les operacions relatives als processos d'adscripció a una societat anònima esportiva de nova creació, sempre que s'ajustin a les normes de la Llei 10/1990, de 15 d'octubre, de l’esport i del Reial decret 1251/1999, de 16 de juliol, sobre societats anònimes esportives. 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 4 -->
 
@@ -96,7 +94,6 @@ En la posterior transmissió dels immobles als quals es refereix aquest apartat,
 
 - b) Les transmissions de béns que es troben dins del perímetre delimitat com a Conjunt Historicoartístic, o han estat declarats individualment d'interès cultural, segons el que s'estableix en la Llei 16/1985, de 25 de juny, del patrimoni històric espanyol, quan els seus propietaris o titulars de drets reals acrediten que han realitzat a càrrec seu obres de conservació, millora o rehabilitació en aquests immobles. 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 5 -->
 
@@ -118,7 +115,6 @@ El concepte d'unitat familiar és el que es defineix a la Llei 35/2006, de 28 de
 
 - c) Les entitats definides a la Llei 49/2002, de 23 de desembre, de règim fiscal de les entitats sense fins lucratius i dels incentius fiscals al  mecenatge, sempre que compleixin els requisits establerts a l’esmentada llei i al seu reglament aprovat per Reial decret 1270/2003, de 10 d'octubre. 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 6 -->
 
@@ -146,7 +142,6 @@ Per a gaudir d'aquesta exempció les entitats esmentades han de comunicar a l'Aj
 
 1. Són responsables tributaris les persones físiques i jurídiques determinades com a tals a la Llei general tributària. 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 7 -->
 
@@ -172,7 +167,6 @@ No obstant això, quan aquest valor és conseqüència d'una ponència de valors
 
 Quan el terreny, fins i tot sent de naturalesa urbana o integrat en un bé immoble de característiques especials, en el moment de la meritació de l'impost, no té determinat el valor cadastral, l'Ajuntament podrà practicar la liquidació quan el referit valor cadastral sigui determinat, referint aquest valor al moment de la meritació. 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 8 -->
 
@@ -192,7 +186,6 @@ C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) 
 
 - c) En la constitució o transmissió del dret a elevar una o més plantes sobre un edifici o un terreny o del dret a construir sota el sòl, sense que això pressuposi l'existència d'un dret real de superfície, el valor de referència és la part del valor cadastral que resulta del mòdul de proporcionalitat fixat en l'escriptura de transmissió o, si no n'hi ha, el que resulta d'establir la 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 9 -->
 
@@ -224,7 +217,6 @@ En cas que no s'especifiqui el nombre de noves plantes, cal atenir-se, per tal d
 |9 anys|0,09|
 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 10 -->
 
@@ -258,7 +250,6 @@ Atès que els coeficients màxims s’actualitzen anualment mitjançant norma de
 
 _«Sense contingut»_ 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 11 -->
 
@@ -280,7 +271,6 @@ En els actes o els contractes en els quals hi ha alguna condició, la seva quali
 
 - a) En els actes o els contractes entre vius, la de l'atorgament del document públic i, quan es tracta de documents privats, la de la  presentació davant l'Ajuntament. 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 12 -->
 
@@ -306,7 +296,6 @@ L’administració ha de comprovar els valors d’adquisició i de transmissió 
 
 - a) Un 1 per cent més un altre 1 per cent addicional per cada mes complet de retard amb que es presenti la declaració respecte al termini establert per 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 13 -->
 
@@ -336,7 +325,6 @@ a la presentació. En aquests supòsits s'exclouen l'interès de demora i les sa
 
 - e) Participació adquirida, quota de copropietat. 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 14 -->
 
@@ -366,7 +354,6 @@ f) Si s’escau, sol·licitud de beneficis fiscals que es consideren procedents.
 
 **Article 15.** _Règim sancionador._ 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 15 -->
 
@@ -382,5 +369,4 @@ Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodue
 
 Aquesta Ordenança aprovada pel Ple en sessió celebrada a Poboleda, a 29 de març de 2022 comença a regir l’endemà de la seva publicació i continua vigent mentre no se n'acorda la modificació o derogació. En cas de modificació parcial, els articles no modificats resten vigents. 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 

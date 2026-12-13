@@ -129,11 +129,9 @@ El senyor alcalde el dia 11 de juliol de 2016, ha dictat la resolució seguent:
 "Vista la Resolució TES/1186/2016, de 3 de maig, , de l'Agència Catalana de l'Aigua, del
 Departament de Territori i Sostenibilitat de la Generalitat de Catalunya, per la qual es fa
 
-Pàgina 2 de 10
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE
 LLUÇAÀ
 
 pública la convocatòria de subvencions adreçades als ens locals per a la realització
@@ -189,7 +187,6 @@ Tercer. Fer constar expressament, que aquest Ajuntament no ha sol-licitat cap aj
 altre organisme de les administracions públiques de Catalunya, de l'Estat o de la Unió
 Europea pel mateix concepte.
 
-Pàgina 3 de 10
 
 <!-- pàgina 4 -->
 
@@ -237,11 +234,9 @@ Primer. Aprovar la retribució que ha de percebre Sorea, SA, pels treballs de pr
 Servei d'Abastament d'Aigua potable a Lluçà, per un import de 1,2605 €/m3 amb efectes del.
 dia 1 de gener de 2016.
 
-Pàgina 4 de 10
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE
 LLUÇÀ
 
 —
@@ -313,7 +308,6 @@ David: Al Consell Escolar es va plantejar la: possibilitat de que l'any 2017 es 
 sisena hora. Es va debatre precipitadament pel curs vinent i en principi s'ha aturat degut a la
 polèmica generada aquesta proposta pel pobles del ZER.
 
-Pàgina 5 de 10
 
 <!-- pàgina 6 -->
 
@@ -361,11 +355,9 @@ El 26 de juliol hi ha una reunió amb els alcaldes del Lluçanès pel tema de la
 comarca. Actualment està a debat a la Mesa del Parlament, es demana celeritat en aquest
 tema.
 
-Pàgina 6 de 10
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE
 LLUÇÀ
 
 Dilluns surt el butlletí d'informació municipal.
@@ -413,7 +405,6 @@ S d'edictes de la Casa: Consistorial i l'e-tauler, de cada ajuntament, per a rec
 al-legacions, observacions o suggeriments, per termini de trenta dies durant els quals podrà
 ser examinat en la Secretaria dels respectius Ajuntaments agrupats.
 
-Pàgina 7 de 10
 
 <!-- pàgina 8 -->
 
@@ -460,11 +451,9 @@ comprensives de la fiscalització econòmica-financera interna i la comptabilita
 de Tresoreria, d'acord amb allò que disposa l'art.3 del Real Decreto-Ley 2/2015 d'11 de
 setembre.
 
-Pàgina 8 de 10
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DE
 LLUÇA
 
 Vistes les bases reguladores que es presenten per a la seva aprovació.
@@ -534,7 +523,6 @@ presentar una sola llista el maig de 2015, per tal potenciar el bon ambient soci
 Quan en 1 any i mig, actuacions municipals han pogut ser denunciades i no ho han sigut, no
 pots dir que la oposició és molt dura o indigne .
 
-Pàgina 9 de 10
 
 <!-- pàgina 10 -->
 
@@ -575,7 +563,5 @@ El setretari,
 
 tl
 
-AJUNTAMENT DE
 LLUÇÀ
 
-Pàgina 10 de 10

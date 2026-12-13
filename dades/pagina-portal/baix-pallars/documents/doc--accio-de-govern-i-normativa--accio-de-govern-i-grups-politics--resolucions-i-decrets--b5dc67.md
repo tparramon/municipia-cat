@@ -109,7 +109,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 |3.<br>Crèdits<br>gastats|||10.548,46||
 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada. 
 
@@ -193,7 +192,6 @@ Atesa la nova redacció de l'art. 32 de la LOEPSF, que regula la norma general d
 
 D’altra banda, l’art.15.3 de l’Ordre HAP/2105/2012, d’1 d’octubre, per la qual es desenvolupen les obligacions de subministrament d’informació previstes a la Llei Orgànica 2/2012, de 27 d’abril, d’estabilitat pressupostària i sostenibilitat financera, estableix que, abans del 31 de març de l’any següent a l’exercici en què es refereixen les liquidacions s’hauran de remetre els pressupostos liquidats i els comptes anuals formulats pels subjectes i entitats sotmesos al Pla General de Comptabilitat d’Empreses o a les seves adaptacions sectorials, amb els seus annexos i estats complementaris; les obligacions davant tercers, vençudes, líquides, exigibles no imputades a pressupost; la situació a 31 de desembre de l’exercici anterior del deute viu, inclosos els quadres d’amortització; la informació que permet relacionar el saldo resultant dels ingressos i despeses del Pressupost amb la capacitat o necessitat de finançament, calculada conforme a les normes del Sistema Europeu de Comptes i l’informe de la intervenció d’avaluació del compliment de l’objectiu d’estabilitat, de la regla de la despesa i del límit del deute. 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada. 
 
@@ -227,7 +225,6 @@ L’Alcaldessa Anna Sentinella Amengual
 
 Document signat electrònicament 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada. 
 

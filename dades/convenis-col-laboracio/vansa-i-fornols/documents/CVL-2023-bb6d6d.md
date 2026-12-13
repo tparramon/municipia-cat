@@ -70,8 +70,6 @@ c/e: recepció Qcerdanya.org
 
 <!-- pàgina 2 -->
 
-CONSELL COMARCAL
-DE LA CERDANYA
 
 Les institucions signants, degudament representades, comparteixen la voluntat
 de cooperació i colaboració interadministrativa, a través dels seus
@@ -120,15 +118,10 @@ signats, són publicats íntegrament en els diaris o butlletins oficials corresp
 de les administracions implicades.
 D'acord amb l'article 11.3.b) de la Llei 40/2015, les encomanes de gesti ó que es
 formalitzin amb el corresponent conveni s 'hauran de publicar al Butlletí Oficial de
-Plaça del Rec, 5 — 17520 Puigcerdà (La Cerdanya)
 
-Telèfon 972 884 884 — Fax 972 882 283
-c/e: recepció Qcerdanya.org
 
 <!-- pàgina 3 -->
 
-CONSELL COMARCAL
-DE LA CERDANYA
 
 10.
 
@@ -177,14 +170,9 @@ Les controvèrsies que es puguin generar en relació a l'execució del contracte
 s'hauran de resoldre en l'ordre jurisdiccional civil, per bé que els questions relatives
 a la preparació i adjudicació del contracte, es resoldran en l'ordre jurisdiccional
 
-Plaça del Rec, 5 — 17520 Puigcerdà (La Cerdanya)
-Telèfon 972 884 884 — Fax 972 882 283
-c/e: recepció Qcerdanya.org
 
 <!-- pàgina 4 -->
 
-CONSELL COMARCAL
-DE LA CERDANYA
 
 11.
 
@@ -239,14 +227,9 @@ de gestió cinegètica" i l'aprovació es realitza des de la Direcció General
 d'Ecosistemes Forestals i Gestió del Medi del Departament d'Acció Climàtica,
 Alimentació i Agenda Rural de la Generalitat de Catalunya.
 
-Plaça del Rec, 5 — 17520 Puigcerdà (La Cerdanya)
-Telèfon 972 884 884 — Fax 972 882 283
-c/e: recepció Qcerdanya.org
 
 <!-- pàgina 5 -->
 
-CONSELL COMARCAL
-DE LA CERDANYA
 
 l segons les anteriors consideracions, ambdues parts acorden subscriure el present
 Conveni, d'acord amb les seguents:
@@ -290,14 +273,9 @@ i dels imports oferts.
 (2) Certificació expedida per la Tresoreria General del consell dels ingressos obtinguts,
 amb indicació de les dades i dates dels mateixos.
 
-Plaça del Rec, 5 — 17520 Puigcerdà (La Cerdanya)
-Telèfon 972 884 884 — Fax 972 882 283
-c/e: recepció Qcerdanya.org
 
 <!-- pàgina 6 -->
 
-CONSELL COMARCAL
-DE LA CERDANYA
 
 Transferència de l'import d'adjudicació als Ajuntaments i EMD, segons la distribució
 proporcional a la superfície establerta en el PTGC, menys el premi de gestió establert en
@@ -343,14 +321,9 @@ Urgell, assumeix l'encàrrec de gestió dels municipis propis del seu àmbit com
 l'atribueix al Consell Comarcal de la Cerdanya, en ares de la cooperació i col-laboració
 institucional, i en plena unitat d'acte, sense major tràmit ni participació.
 
-Plaça del Rec, 5 — 17520 Puigcerdà (La Cerdanya)
-Telèfon 972 884 884 — Fax 972 882 283
-c/e: recepció Qcerdanya.org
 
 <!-- pàgina 7 -->
 
-CONSELL COMARCAL
-DE LA CERDANYA
 
 CINQUENA.- Seguiment del conveni i vigència
 
@@ -396,14 +369,9 @@ La finalitat del tractament és mantenir la relació del present conveni, en els
 econòmics i tècnics derivats, així com el desenvolupament i control del/els servei/s
 contractat/s i, Si escau, la remissió d'informació sobre les incidències relacionades amb
 
-Plaça del Rec, 5 — 17520 Puigcerdà (La Cerdanya)
-Telèfon 972 884 884 — Fax 972 882 283
-c/e: recepció Qcerdanya.org
 
 <!-- pàgina 8 -->
 
-CONSELL COMARCAL
-DE LA CERDANYA
 
 aquests. Les dades no seran cedides o comunicades a tercers, excepte en els supòsits
 previstos, segons la Llei.
@@ -445,14 +413,9 @@ vigent que qualsevol ens subjecte a aquest conveni apliqui.
 
 — Per impossibilitat sobrevinguda legal o material del seu compliment.
 
-Plaça del Rec, 5 — 17520 Puigcerdà (La Cerdanya)
-Telèfon 972 884 884 — Fax 972 882 283
-c/e: recepció Qcerdanya.org
 
 <!-- pàgina 9 -->
 
-CONSELL COMARCAL
-DE LA CERDANYA
 
 — Per qualsevol de les causes legalment establertes
 NOVENA — Litigis
@@ -480,6 +443,4 @@ Focha: 2023 03 07 084220 10100
 El president, Martí Riera Rovira,
 Consell Comarcal de l'Alt Urgell
 
-Plaça del Rec, 5 — 17520 Puigcerdà (La Cerdanya)
-Telèfon 972 884 884 — Fax 972 882 283
 c/e: recepció QOcerdanya.org

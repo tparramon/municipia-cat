@@ -89,7 +89,6 @@ Pressupost base de licitació IVA inclòs: 110.651,68€
 
 Durada de l'execució: 3 mesos Durada màxima: 3 mesos 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 3 -->
 
@@ -125,7 +124,6 @@ Examinada la documentació que l'acompanya, vist l'informe de Secretaria, i de c
 
 - Vocal Primer, Secretari de la Corporació. 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 4 -->
 
@@ -149,7 +147,6 @@ D’aquesta manera, i d’acord amb l’article 2 del Decret 246/1992, de 26 d�
 
 Vist que el Departament d’Interior, en compliment de les competències que exerceix en matèria de seguretat i emergències, té la responsabilitat en la gestió de la Xarxa de Radiocomunicacions d’Emergències i Seguretat de Catalunya (en endavant, xarxa Rescat,  una xarxa de radiocomunicacions mòbils, creada mitjançant el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya, que dona servei de manera transversal a diferents col·lectius en l’àmbit de la seguretat i les 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 5 -->
 
@@ -180,7 +177,6 @@ S’aprova per unanimitat dels assistents
 
 **1.-** El Consorci Català pel desenvolupament Local (CCDL), per encàrrec de l’Associació Catalana de Municipis (ACM), va aprovar en la sessió de la seva Comissió Executiva de data 1 d’octubre de 2020, i prèvia tramitació del corresponent procediment administratiu a tal efecte de conformitat amb els plecs de clàusules administratives particulars i prescripcions tècniques aprovats per Resolució de Presidència del CCDL de data 22 de juny de 2020 i publicats al perfil de contractant de l’entitat, la selecció de l’Acord marc de 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 6 -->
 
@@ -203,7 +199,6 @@ ENDESA ENERGIA, SAU: Lots 1, 2 i 3. NEXUS ENERGIA, SA: Lots 1, 2 i 3. GAS NATURA
 
 7.  Vist que aquest Ajuntament està adherit a l’acord marc de l’ACM de subministrament elèctric i està interessat en la renovació del contracte. 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 7 -->
 
@@ -234,7 +229,6 @@ Per tot això, i d’acord als els antecedents abans esmentats i els fonaments d
 
 **Segon.-** Aprovar la contractació del subministrament d’energia elèctrica dels punts de subministrament (CUPS) de titularitat del l’Ajuntament de Montornès de Segarra ordenats per lot, que s’inclouen al contracte: 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 8 -->
 
@@ -267,7 +261,6 @@ Les condicions econòmiques especificades per lots i tarifes són en tot moment 
 
 Els preus del contracte seran actualitzats, d’acord amb el què preveu la clàusula 24 del Plec de clàusules administratives particulars del procediment derivat (Exp.2019.03 D1). 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 9 -->
 
@@ -302,7 +295,6 @@ Antecedents.-
 
 - 4.3 Al·legació presentada per Fernando Pardos Llaquet en data 21/12/2020 amb número de registre 624. 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 10 -->
 
@@ -353,7 +345,6 @@ Data d’emissió de l’informe: 18/01/2021
 
 S’informa favorablement, amb el compliment dels següents condicionants que cal incloure a la normativa: 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 11 -->
 
@@ -394,7 +385,6 @@ S’informa que l’àmbit del Pla no afecta a cap jaciment paleontològic o pun
 
 ‐ Evitar edificar a les vores d’escarpaments i talussos. Si la zona inclou talussos naturals o artificials l’estudi geotècnic ha d’incloure l’anàlisi d’estabilitat dels talussos, ja que es poden veure afectats per un desenvolupament progressiu d’inestabilitzacions locals en forma de moviments de massa o de despreniments. ‐ Evitar les fonamentacions sobre terraplens o rebliments antròpics preexistents. Usualment, no solen ser aptes per a fonamentar estructures, i es poden generar assentaments diferencials importants en ser sotmesos a càrregues. 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 12 -->
 
@@ -435,7 +425,6 @@ S’emet informe favorable, amb les següents prescripcions a incorporar en les 
 
 - _Aportar un estudi d’impacte i integració paisatgística._ 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 13 -->
 
@@ -498,7 +487,6 @@ balcons de 0,20 m a les façanes del carrer del Portal.
 
 - S’incorpora el plànol d’estructura de la propietat del sòl. 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 14 -->
 
@@ -539,7 +527,6 @@ _D’altra banda, ja es va sol·licitar a les primeres al·legacions l’actuali
 
 Resposta: 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 15 -->
 
@@ -568,7 +555,6 @@ S’estima parcialment l’al·legació amb el termes indicats en la resposta ex
 
 Data de recepció: 29/12/2020 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 16 -->
 
@@ -595,7 +581,6 @@ b. En referència a l’opció de coberta plana o inclinada, cal recordar que es
 
 específicament les cobertes planes ni els terrats, sinó que preval la obligatorietat de mantenir l’actual configuració de cobertes inclinades de teula àrab. Es permet 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 17 -->
 
@@ -636,7 +621,6 @@ _preexistents que garantissin la conservació d’aquestes construccions i l’a
 
 - _S’hauria de garantir la possibilitat de reconstruir els murs existents dins també de la clau 17b, així com la creació de nous murs de pedra que garanteixin l’estabilitat i seguretat dels talussos del turó dins la clau 17b, i també d’aquesta_ 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 18 -->
 
@@ -665,7 +649,6 @@ D’acord amb aquesta condició i per tal de facilitar la comprensió de les det
 
 _En el cas de construccions que hagin estat legalment implantades amb anterioritat a l’entrada en vigor del POUPM, es consideren en situació de volum disconforme i per tant, li són d’aplicació les determinacions de l’article 108 del TRLU, segons el qual es podran realitzar obres de consolidació, i rehabilitació i els canvi d’ús, sempre d’acord amb les condicions bàsiques del nou planejament._ b. En referència a la possibilitat de reconstruir els murs existents dins la clau 17b o la creació de nous murs de pedra per garantir l’estabilitat del talús, es consideren intervencions admeses ja que tenen per objectiu la millora de 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 19 -->
 
@@ -696,7 +679,6 @@ Data de recepció: 21/12/2020 Registre entrada: 622
 
 Exposa: 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 20 -->
 
@@ -741,7 +723,6 @@ S’estima l’al·legació.
 
 - II. Article 85 del Text Refós de la Llei d’Urbanisme. 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 21 -->
 
@@ -813,7 +794,6 @@ Considerant que s’ha emès informe de Secretaria sobre la Legislació aplicabl
 
 Vist l’informe d'Intervenció pel qual s’informa favorablement la proposta d'Alcaldia i, també s’ha elaborat Informe d'Intervenció sobre Avaluació de Regles Fiscals. 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 23 -->
 
@@ -853,7 +833,6 @@ Realitzada la tramitació legalment establerta, l’alcalde proposo al Ple l'ado
 |15321|64000|Direcció d'obra millora del<br>paviment de diversos vials|0|2.800,00|2.800,00|
 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 24 -->
 
@@ -930,7 +909,6 @@ L’acord s’aprova per majoria simple.
 |15|10/03/2021|Aprovació factures mes de febrer|
 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 26 -->
 
@@ -966,7 +944,6 @@ C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montorn
 |41|01/06/2021|Aprovació inici expedient contractació mitjançant procediment<br>obert “Adequació i modernització dels serveis que donen a la<br>ciutadania i l’accessibilitat en l’edifici de l’Ajuntament de|
 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 27 -->
 
@@ -1001,7 +978,6 @@ Vist el conveni de col·laboració entre el Consell Comarcal de la Segarra i els
 
 Vist que l’objecte del conveni és definir la cooperació interadministrativa entre el Consell Comarcal de la Segarra i l’Ajuntament de Montornès de Segarra per a la gestió i prestació dels serveis de joventut que s’estableixen en el contracte programa que el 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 28 -->
 
@@ -1028,7 +1004,6 @@ Vist el conveni de col·laboració entre el Consell Comarcal de la Segarra i l�
 
 Atès que en data 23 d’abril de 2021 el Consell Comarcal ha notificat a l’Ajuntament l’actualització de l’Annex número 1 per a l’anualitat de 2021. 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 29 -->
 
@@ -1037,7 +1012,6 @@ C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montorn
 
 Atès que l’aportació màxima total prevista per al 2021 és de 1652,88€: 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 30 -->
 
@@ -1056,7 +1030,6 @@ En ús de les atribucions que tinc conferides,
 
 **Tercer.-** Notificar l’esmentat acord al Consell Comarcal de la Segarra.” 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 31 -->
 
@@ -1087,7 +1060,6 @@ Vist la urgència de tramitar la sol·licitud de la subvenció degut als termini
 
 - Memòria amb nom “REFORÇ ESPLANADA ACCÉS SUD AL MAS DE BONDIA” redactada per l’arquitecte tècnic CESC ROSELL i MIRET, amb data 29/01/2020amb un pressupost de 58.894,64€ IVA INCLÒS. 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 32 -->
 
@@ -1165,7 +1137,6 @@ Examinada la documentació que l'acompanya, vist l'informe de Secretaria, i de c
 
 Es justifica la celebració del contracte pels motius de no disponibilitat de personal de l’ajuntament per a dur-ho a terme i per donar resposta a la necessitat de  realitzar una actuació a l’edifici de l’Ajuntament, realitzant una modernització del serveis a la 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 34 -->
 
@@ -1202,7 +1173,6 @@ La regidora Laura, informa que la part de mur que ha caigut és propietat privad
 
 L’alcalde informa que en el moment que hi ha una part mes delicada com la cantonera, implica que la part de la bassa caigui. El tema del material a utilitzar, comenta que hi ha un informe de l’arquitecte municipal que indica que ho pot fer o bé amb pedra o bé amb escullera. 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 35 -->
 
@@ -1239,7 +1209,6 @@ La regidora Laura Cortada també comunica que el PROCICAT autoritza fer festes m
 
 L’alcalde comunica que efectivament estan autoritzades però amb unes condicions determinades. Informa que si es compleix la normativa del PROCICAT, no té cap 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 36 -->
 
@@ -1274,5 +1243,4 @@ La secretària L’alcalde Vist i plau
 
 Yasmina Fecha: Masana 2021.07. DIONÍS OÑA Firmado digitalmente Caston - DNI 47691184 12 14:03:07 MARTÍN - DNI 40871569V (AUT) por DIONÍS OÑA MARTÍN - DNI 40871569V (AUT) Fecha: 2021.06.07 13:21:41 +02'00' V (TCAT) +02'00' Dionís Oña Martín 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 

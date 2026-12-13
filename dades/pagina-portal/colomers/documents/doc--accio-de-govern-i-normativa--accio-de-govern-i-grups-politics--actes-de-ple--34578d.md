@@ -111,7 +111,6 @@ AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà
 |09/03/2020|SOM ENERGIA SCCL|62,15|**20000079**<br>**FE2000206221**<br>SOM ENERGIA SCCL. Energia elèctrica<br>Miguel Cervantes s/n del 20/01/2020 al<br>18/02/2020.|**20.01.920.22100**<br>ENERGIA ELECTRICA<br>EDIFICIS MUNICIPALS|20000077/0/0/0|
 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
 972 768 066 
 
@@ -148,9 +147,7 @@ AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà
 
 **TOTAL: 22.903,05** 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 5 -->
 
@@ -187,7 +184,6 @@ Aprovar les factures que es relacionen a continuació:
 |09/04/2020|GRENKE ALQUILER S.L.|125,85|**20000098**<br>**60016/2020**<br>GRENKE ALQUILER S.L. Lloguer<br>mensual centraleta del 01/04/20 al<br>30/04/20.|**20.01.920.22200**<br>SERVEIS DE<br>TELECOMUNICACIONS|20000147/0/0/0|
 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
 972 768 066 
 
@@ -225,9 +221,7 @@ AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà
 
 Atès allò que disposen l’article 185 del RDL 2/2004 de 5 de març que aprova el Text refós de la Llei reguladora de les hisendes locals, els articles 55 i 60 del RD 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 7 -->
 
@@ -262,9 +256,7 @@ Aprovar les factures que es relacionen a continuació:
 |25/05/2020|GRAFICS RETOLS S.L.|110,11|**20000127**<br>**190327**<br>GRAFICS RETOLS S.L. Lona impresa<br>de 200x100 cm.<br>**20000128**<br>**49-109768**|**20.01.334.22609**<br>ACTIVITATS CULTURALS I<br>ESPORTIVES|20000171/0/0/0|
 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 8 -->
 
@@ -295,9 +287,7 @@ AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà
 
 **TOTAL: 14.481,72** 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 9 -->
 
@@ -321,7 +311,6 @@ Es dona compte al Ple de la correspondència oficial i disposicions legals que h
 
 > AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 10 -->
 
@@ -347,7 +336,6 @@ Covid-19 i degut a que aquest Ajuntament no pot garantir les mesures de segureta
 
 > AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 11 -->
 
@@ -386,7 +374,6 @@ Vistos els informes de la tècnic assessor de l’Ajuntament consistents en:
 
 Amb data 24 de febrer de 2020, el Sr. Jordi Bonal Aguilar, en representació de Immo-Peralada SL, presenta la següent documentació: 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
 972 768 066 
 
@@ -446,9 +433,7 @@ La finca té forma irregular, ocupada parcialment per diferents construccions am
 
 #### **Proposta** 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 13 -->
 
@@ -480,9 +465,7 @@ La documentació aportada considera que l’accés a l’entitat 2 és un soterr
 
 El coeficient calculat a la memòria és la quota de participació, que segons l’article 3 de la LPH, a cada pis i local se li atribuirà una quota de participació amb relació al total del valor de l’immoble. 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 14 -->
 
@@ -522,7 +505,6 @@ I, perquè consti i als efectes oportuns, es signa el present informe ”.
 
 “ **Identificació de l’expedient** Número d’expedient: 08.20 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
 972 768 066 
 
@@ -602,9 +584,7 @@ d’incendi)
 
  Acreditació de la representació en el supòsit que s’actuï per mitjà de representant. Model normalitzat 1. 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E
 
 <!-- pàgina 16 -->
 
@@ -666,9 +646,7 @@ Segons documentació presentada les obres consistiran en les actuacions necessà
 
 #### **Valoració de la proposta** 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 17 -->
 
@@ -720,9 +698,7 @@ Pressupost a aplicar a efectes de l’impost de construccions, instal·lacions i
 
 #### **ICIO** 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 18 -->
 
@@ -764,7 +740,6 @@ Per la qual cosa, el Ple de la Corporació, per unanimitat dels assistents, ACOR
 
 - Cal justificar el compliment del CTE dels DB necessaris per les actuacions a realitzar, si s’escau. 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
 972 768 066 
 
@@ -818,7 +793,6 @@ S’emet informe desfavorable, amb data 31 de març de 2020 per manca de la docu
 
 - Cal que justifiquin les mesures de seguretat previstes per l’execució dels treballs esmentats, tant a les façanes com a la coberta. Caldrà adoptar, en cas necessari, el projecte complementari de bastida per la realització de la reparació de les cobertes signat per tècnic competent o presentar documentació pertinent dels mitjans auxiliars per desenvolupar-les. 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
 972 768 066 
 
@@ -892,7 +866,6 @@ Amb data 27 d’abril de 2020, el Sr. Bellapart presenta la següent documentaci
 
    - Decret 380/2006, de 10 d’octubre, pel qual s’aprova el Reglament de la planificació hidrològica. 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
 972 768 066 
 
@@ -946,9 +919,7 @@ Per la qual cosa, el Ple de la Corporació, per unanimitat dels assistents, ACOR
 
 - Caldrà aportar projecte bàsic d’obres visat i signat per tècnic competent ja que les actuacions proposades es consideren obres majors segons l’article 21 de les 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 22 -->
 
@@ -1000,7 +971,6 @@ Decret 380/2006, de 10 d’octubre, pel qual s’aprova el Reglament de la plani
 
 #### Sòl urbà no consolidat 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
 972 768 066 
 
@@ -1044,9 +1014,7 @@ Per la qual cosa, el Ple de la Corporació, per unanimitat dels assistents, ACOR
 
 Vist l’informe de la tècnic assessor de l’Ajuntament consistent en: 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 24 -->
 
@@ -1092,9 +1060,7 @@ Per la qual cosa, el Ple de la Corporació, per unanimitat dels assistents, ACOR
 
 Vist l’informe de la tècnic assessor de l’Ajuntament consistent en: 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 25 -->
 
@@ -1164,7 +1130,6 @@ AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà
 
 Classificació del sòl: Sòl urbà consolidat Qualificació urbanística: Zona Eixample Modern (Clau 3) Regulació d’usos Habitatge Definició: Abasta un àmbit de creixement realitzat modernament al marge dels creixements històrics que s’ha formalitzat amb unes configuracions particulars. 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
 972 768 066 
 
@@ -1212,9 +1177,7 @@ Per la qual cosa, el Ple de la Corporació, per unanimitat dels assistents, exce
 
 ## **5.1  DECRET DE L’ALCALDIA** 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 27 -->
 
@@ -1257,9 +1220,7 @@ Atesa la necessitat urgent de disposar d’un Tècnic Assessor Municipal per por
 
 <u>Primer.-</u> Declarar la baixa del contracte de la Sra. TATIANA BONMATÍ CUADRADO, amb DNI: 40358222F, amb efectes del dia 9 d’abril de 2020. 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 28 -->
 
@@ -1289,9 +1250,7 @@ TERCER.- Comunicar aquest acord Notificar a l’Associació de Municipis de Cata
 
 ## **5.4  DECRET DE L’ALCALDIA** 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 29 -->
 
@@ -1325,7 +1284,6 @@ Vist l’informe favorable emès per l’Arquitecta tècnica assessora municipal
 
 > AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 30 -->
 
@@ -1387,9 +1345,7 @@ Vist l’informe favorable emès per l’Arquitecta tècnica assessora municipal
 
 - Decret 64/2014, de 13 de maig, pel qual s’aprova el Reglament sobre protecció de la legalitat urbanística. 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 31 -->
 
@@ -1477,9 +1433,7 @@ HE RESOLT:
 
 <u>Primer.-</u> ATORGAR la llicència sol·licitada, amb les següents condicions: 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 33 -->
 
@@ -1551,9 +1505,7 @@ En conseqüència l’informe és **FAVORABLE** , amb les condicions especials s
 
 - <u>Ubicació: La ubicació de l’activitat es situarà a la zona nord-est del Parc del Ter. Cal tenir</u> en compte que és una activitat ambulant i en cap cas es poden realitzar muntatges de forma permanent. Es delimitarà l’espai d’ocupació junt amb el servei tècnic municipal. 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 35 -->
 
@@ -1585,7 +1537,6 @@ HE RESOLT:
 
 > AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 36 -->
 
@@ -1613,7 +1564,6 @@ El Reial decret 424/2017, de 28 d'abril, pel qual es regula el règim jurídic d
 
 > AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 37 -->
 
@@ -1647,7 +1597,6 @@ Vist, el contingut de la publicació de les bases de la convocatòria de subvenc
 
 > AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 38 -->
 
@@ -1681,7 +1630,6 @@ Així mateix, se l’adverteix que els danys i perjudicis que es puguin produir 
 
 > AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 39 -->
 
@@ -1735,7 +1683,6 @@ Per a l’exercici d’aquesta fiscalització prèvia limitada, el ple de la Dip
 
 > AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 41 -->
 
@@ -1753,9 +1700,7 @@ Per tot això, vist l’informe emès per la Intervenció de Fons en els termes 
 
 **TERCER.** Aprovar el règim de fiscalització i intervenció limitada prèvia de requisits bàsics sobre despeses i obligacions per a l’exercici de la funció interventora a l’entitat local i als seus ens dependents amb pressupost limitatiu, si s’escau, en els termes que preveu l’article 13 del RCIL. 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 42 -->
 
@@ -1783,7 +1728,6 @@ El Ple de la Corporació, d’acord amb allò que estableix l’article 46 del R
 
 > AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
-972 768 066 **FAX -** 972 768 212 ajuntament@colomers.cat
 
 <!-- pàgina 43 -->
 
@@ -1815,7 +1759,6 @@ Aquest assumpte es deixa pendent  de tractar sobre la taula a l’espera de teni
 
 ## **<u>12è.- INFORMACIONS D’ALCALDIA</u>** 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
 972 768 066 
 
@@ -1835,7 +1778,6 @@ I, no havent-hi cap més assumpte de que tractar, la Presidència aixeca la sess
 
 EL PRESIDENT                                                    EL  SECRETARI 
 
-AJUNTAMENT   DE  COLOMERS - Plaça de la Vila, 1 - 17144-Colomers, Baix Empordà  - NIF P-1706000-E 
 
 972 768 066 
 

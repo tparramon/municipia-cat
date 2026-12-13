@@ -84,9 +84,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/Ec
 
 Entidad Local:
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 09-08-067-AA-000) (Centelles
 
@@ -159,7 +157,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 220.04 Impuesto sobre hidrocarburos
 
@@ -585,7 +582,6 @@ Servicios asistenciales
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 342 (Servicios educativos
 
@@ -896,7 +892,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 450.02Transferencias corrientes en cumplimiento de convenios
 suscritos con la Comunidad Autónoma en materia de
@@ -1280,7 +1275,6 @@ I
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 De concesiones administrativas con contraprestación no
 periódica
@@ -1322,7 +1316,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local:
 
@@ -1395,7 +1388,6 @@ https://serviciostelematicosext. hacienda.gob.es/sgcief/trimestrales201 9/aspx/D
 suscritos con la Comunidad Autónoma en materia de
 Educación.
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Transferencias de capital en cumplimiento de convenios
 750.50 suscritos con la Comunidad Autónoma en materia de
@@ -1569,7 +1561,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 841 Devolución de fianzas li
 85 Enajenación de acciones y participaciones del sector público. II
@@ -1617,7 +1608,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local:
 
@@ -1686,7 +1676,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 124.02 Sueldos del Grupo B
 124.03 Sueldos del Grupo C1
@@ -1753,7 +1742,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 —— I I I I I l
 El (22 Material, suministros y otros L 2.a97.286,50/). 2.556.653,55/).1.803.260,78/). 1.801.350,19//.—240.807,68)
@@ -1824,7 +1812,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Des
 
 A
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 240 Gastos de edición y distribución
 
@@ -2042,7 +2029,6 @@ I
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 453
 
@@ -2253,7 +2239,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local:
 
@@ -2367,7 +2352,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 682 lEdificios y otras construcciones
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 689 (Otros gastos en inversiones de bienes patrimoniales
 
@@ -2545,7 +2529,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 821.20 lA Entidades locales
 
@@ -2636,7 +2619,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local: /09-08-067-AA-000) (Centelles
 
@@ -2753,11 +2735,9 @@ $
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local:
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 09-08-067-AA-000) (Centelles
 
@@ -2883,9 +2863,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local:
 
@@ -2984,9 +2962,7 @@ $%%%#&
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local:
 
@@ -3095,7 +3071,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local:
 
@@ -3178,7 +3153,6 @@ Entidades dependientes de la 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 corporación local (clasificadas como
 Admin Pub)
@@ -3229,9 +3203,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/F1 
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local:
 
@@ -3308,9 +3280,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/An
 
 Entidad Local:
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 09-08-067-AA-000) (Centelles
 
@@ -3367,7 +3337,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/An
 
 24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local:
 
@@ -3424,7 +3393,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/An
 
 24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local: (09-08-067-AA-000) (Centelles i 08620). vas:
 
@@ -3456,9 +3424,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/An
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local: (09-08-067-AA-000) (Centelles
 
@@ -3527,7 +3493,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/An
 
 24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local: /09-08-067-AA-000) (Centelles (13620) va0.s-
 
@@ -3569,7 +3534,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/F3 
 
 24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local:
 
@@ -3621,7 +3585,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/F3 
 
 24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local:
 

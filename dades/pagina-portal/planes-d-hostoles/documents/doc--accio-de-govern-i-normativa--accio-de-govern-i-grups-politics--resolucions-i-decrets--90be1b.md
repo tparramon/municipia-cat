@@ -51,7 +51,6 @@ Ha de dir:
 
 <!-- pàgina 2 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 Les Planes d'Hostoles, a data de signatura electrònica. 
@@ -60,7 +59,6 @@ L'alcalde Marc Puig i Bosch
 
 <!-- pàgina 3 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 91/26 De 8 de setembre de 2026</mark>** 
@@ -91,7 +89,6 @@ DOCUMENT ANONIMITZAT
 
 <!-- pàgina 4 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **L’Alcalde** 
@@ -100,7 +97,6 @@ DOCUMENT ANONIMITZAT
 
 <!-- pàgina 5 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de les Planes d’Hostoles** 
 
@@ -122,7 +118,6 @@ Ester Peracaula Baró (signatura electrònica eliminada)
 
 <!-- pàgina 6 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de les Planes d’Hostoles** 
 
@@ -144,7 +139,6 @@ Ester Peracaula Baró (signatura electrònica eliminada)
 
 <!-- pàgina 7 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 ### **<mark>DECRET D’ALCALDIA /2026 De 10 de setembre de 2026</mark>** 
@@ -167,7 +161,6 @@ En data 10 de setembre de 2026, es va emetre per la Intervenció d’aquesta Cor
 
 <!-- pàgina 8 -->
 
-DOCUMENT ANONIMITZAT 
 
 _a) ... b) En les Corporacions locals , la intervenció o unitat que exerceixi les seves funcions.”_ 
 
@@ -193,7 +186,6 @@ _(...)_
 
 <!-- pàgina 9 -->
 
-DOCUMENT ANONIMITZAT 
 
 _f) Informació sobre les diferències existents en els objectius i previsions, això com a les mesures i la resta de variables considerades per a l’elaboració de les línies fonamentals dels pressupostos de l’exercici següent, en relació a les utilitzades per a l’elaboració del marc pressupostari establert en l’art.6. En el cas de produir-se tals diferències, ha de procedir-se a la remissió de la informació actualitzada relativa a l’esmentat marc pressupostari._ 
 
@@ -221,7 +213,6 @@ _Les línies fonamentals dels pressupostos per a l’exercici següent contenint
 
 <!-- pàgina 10 -->
 
-DOCUMENT ANONIMITZAT 
 
 _a) Definició de les principals polítiques que inspiren el pressupost amb indicació de les mesures d’ingressos i despeses en les quals es basen._ 
 
@@ -249,7 +240,6 @@ ES RESOL,
 
 <!-- pàgina 11 -->
 
-DOCUMENT ANONIMITZAT 
 
 de 
 

@@ -86,12 +86,10 @@ Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclar
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 3 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 # **1. MARC NORMATIU, DESCRIPCIÓ DEL MUNICIPI I ASPECTES PREVIS** 
 
@@ -123,12 +121,10 @@ Pàgina | 1
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 4 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 450/2017, de 5 de maig, i el seu Programa de mesures, aprovat per Acord GOV/1/2017, de 3 de gener. 
 
@@ -147,12 +143,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 5 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 ## **1.2 DESCRIPCIÓ GENERAL DEL MUNICIPI** 
 
@@ -189,12 +183,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 6 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |Vinyes|12,8|1,0|
 |---|---|---|
@@ -229,12 +221,10 @@ Pàgina | 4
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 7 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 ### **1.2.3 Activitats econòmiques del municipi** 
 
@@ -262,12 +252,10 @@ Pàgina | 5
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 8 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 **Mapa 3** . Distribució de la tipologia de cultius en el municipi.. 
 
@@ -295,12 +283,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 9 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 ## **1.3 VINCULACIÓ DEL PLA D’EMERGÈNCIA AMB EL PES** 
 
@@ -319,12 +305,10 @@ Pàgina | 1
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 10 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 A més, el PES especifica els indicadors de sequera hidrològica en les diferents unitats. En el cas de la unitat _Prades-Llaberia_ , la determinació de l’estat de sequera ve donada per l’indicador anomenat SPI ( _Standard Precipitation Índex_ ). 
 
@@ -345,12 +329,10 @@ Pàgina | 2
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 11 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 # **2. QUANTIFICACIÓ DELS RECURSOS DISPONIBLES** 
 
@@ -373,12 +355,10 @@ Pàgina | 3
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 12 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 ### **2.1.1 Infraestructures de captació** 
 
@@ -425,12 +405,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 13 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Mes**|**2021**|**2022**|**2023**|**Mitjana**|
 |---|---|---|---|---|
@@ -472,12 +450,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 14 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 # **3. QUANTIFICACIÓ DE LA DEMANDA** 
 
@@ -529,12 +505,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 15 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**2023**|**Domèstic**|**Industrial**|**Municipal**|**TOTAL**|
 |---|---|---|---|---|
@@ -583,12 +557,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 16 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 A continuació es mostra l’evolució del consum d’aigua en el municipi: 
 
@@ -616,12 +588,10 @@ Pàgina | 8
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 17 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 **Font:** Elaboració pròpia a partir de les dades proporcionades per Ajuntament (2024). 
 
@@ -647,12 +617,10 @@ Pàgina | 9
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 18 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 ## **3.2 ESTIMACIÓ DE LES PÈRDUES I DEL RENDIMENT DE LA XARXA** 
 
@@ -696,12 +664,10 @@ Pàgina | 10
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 19 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 # **4. ESTABLIMENT DE LES DOTACIONS I VOLUMS A LLIURAR** 
 
@@ -739,12 +705,10 @@ Pàgina | 11
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 20 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 A continuació, es mostra l’evolució de les dotacions en situació de normalitat a l’any: 
 
@@ -789,12 +753,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 21 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Escenari**|Alerta|Excepcionalitat|Emergència|
 |---|---|---|---|
@@ -850,12 +812,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 22 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 ### **4.4.2 Escenari d’excepcionalitat** 
 
@@ -912,12 +872,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 23 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 # **5. DESCRIPCIÓ I AVALUACIÓ DE L’IMPACTE DE LES MESURES** 
 
@@ -972,12 +930,10 @@ Pàgina | 15
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 24 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 ## **5.1 MESURES EN SITUACIÓ DE NORMALITAT I PREALERTA** 
 
@@ -1024,12 +980,10 @@ Pàgina | 16
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 25 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Codi**|**Mesura**|
 |---|---|
@@ -1074,12 +1028,10 @@ Pàgina | 17
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 26 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |A17|Garantir el subministrament d’usuaris sensibles|
 |---|---|
@@ -1095,12 +1047,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 27 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**|**Informació i conscienciació als abonats de bones pràctiques en el**<br>**consum d’aigua domèstica**|
 |---|---|
@@ -1158,12 +1108,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 28 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 ||Alerta<br>Exc|epcionalitat|Emergència|
 |---|---|---|---|
@@ -1201,12 +1149,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 29 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**|**Detecció i recerca activa de fuites**|
 |---|---|
@@ -1263,12 +1209,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 30 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**|**Creació del Comitè Municipal de Sequera**|
 |---|---|
@@ -1302,12 +1246,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 31 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**|**Seguiment dels informes i mesures de l’ACA**|
 |---|---|
@@ -1348,12 +1290,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 32 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**<br>**Monitorització del consum dels usuaris**|
 |---|
@@ -1405,12 +1345,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 33 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |•|Reducció del cabals mínims.|
 |---|---|
@@ -1427,12 +1365,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 34 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**|**Limitació del consum d’aigua de reg de jardins i zones verdes**|
 |---|---|
@@ -1487,12 +1423,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 35 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 - Estat d’excepcionalitat: es redueix el consum un 50%. 
 
@@ -1529,12 +1463,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 36 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**|**Prohibició de l’ompliment total o parcial d’elements d’ús estètic de**<br>**l’aigua**|
 |---|---|
@@ -1565,12 +1497,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 37 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**|**Prohibició de la neteja de carrers, paviments, façanes o similars**<br>**utilitzant mànegues o sistemes que utilitzin làmina d’aigua per**<br>**eliminar la brutícia**|
 |---|---|
@@ -1620,12 +1550,10 @@ Pàgina | 29
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 38 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**|**Prohibició de l’ús d’aigua per eliminar pols o matèria en suspensió**|
 |---|---|
@@ -1660,12 +1588,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 39 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**|**Prohibició d’activitats lúdiques i recreatives amb aigua**|
 |---|---|
@@ -1724,12 +1650,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 40 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |Restriccions en l’ús recreatiu|
 |---|
@@ -1745,12 +1669,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 41 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**<br>**Limitació de l’ompliment de piscines**|
 |---|
@@ -1799,12 +1721,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 42 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |La quantificació dels m<sup>3</sup>que es preveuen esta|lviar es mostra a la taula seg|üent:|
 |---|---|---|
@@ -1834,12 +1754,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 43 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**|**Limitació de la neteja de qualsevol tipus de vehicle**|
 |---|---|
@@ -1891,12 +1809,10 @@ Pàgina | 35
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 44 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |La quantificació dels m|<sup>3</sup>que es preveuen|estalviar es mostra a la tau|la següent:|
 |---|---|---|---|
@@ -1933,12 +1849,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 45 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**|**Limitació de l’ús d’aigua en granges**|
 |---|---|
@@ -1975,12 +1889,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 46 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**<br>**Limitació de l’ús d’aigua en camps esportius**|
 |---|
@@ -2007,12 +1919,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 47 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**|**Limitació de l’ús d’aigua d’usos industrials**|
 |---|---|
@@ -2066,12 +1976,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 48 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |Conflictes amb indústries en cas que es consideri necessari aplicar mesures restrictives.|
 |---|
@@ -2084,12 +1992,10 @@ Pàgina | 40
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 49 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**|**Reducció de la pressió de la xarxa en horari nocturn**|
 |---|---|
@@ -2141,12 +2047,10 @@ Pàgina | 41
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 50 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Altres impactes derivats de l’aplicació de la mesura**|
 |---|
@@ -2164,12 +2068,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 51 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**|**Garantir el subministrament als usuaris sensibles**|
 |---|---|
@@ -2203,12 +2105,10 @@ Pàgina | 43
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 52 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**|**Aplicar règim sancionador en l’incompliment de les**<br>**obligacions**|
 |---|---|
@@ -2239,12 +2139,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 53 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 |**Nom de l’actuació**|**Publicació de bans municipals per informar a la ciutadania**|
 |---|---|
@@ -2303,12 +2201,10 @@ Pàgina | 45
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 54 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 - Es prohibeixen les activitats lúdiques i recreatives que requereixin l’ús d’aigua 
 
@@ -2368,12 +2264,10 @@ Pàgina | 46
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 55 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 # **6. RESUM DE LES MESURES APLICADES** 
 
@@ -2408,12 +2302,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 56 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 # **7. DEFINICIÓ DELS MECANISMES DE SEGUIMENT I CONTROL DE L’ESTAT DE SEQUERA I APLICACIÓ DEL PLA** 
 
@@ -2465,12 +2357,10 @@ Pàgina | 48
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 57 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 
 <!-- Start of picture text -->
@@ -2482,12 +2372,10 @@ Pàgina | 49
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 58 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 # **8. APLICACIÓ I REVISIÓ DEL PLA DAVANT EPISODIS DE SEQUERA** 
 
@@ -2517,12 +2405,10 @@ Pàgina | 50
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 59 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 # **9. BIBLIOGRAFIA** 
 
@@ -2550,12 +2436,10 @@ Pàgina | 51
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 60 -->
 
-Pla d’emergència i estalvi en situació de sequera en el municipi de Vallclara 
 
 Institut d’Estadística de Catalunya. (2023). _Població estacional ETCA, per trimestre_ . <u>https://www.idescat.cat/pub/?id=epe&n=9523&geo=com:27#Plegable=geo</u> 
 
@@ -2570,7 +2454,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 61 -->
@@ -2581,7 +2464,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 
 <!-- pàgina 62 -->
@@ -2589,6 +2471,5 @@ Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentamen
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:08:44
-Registrat d'entrada el dia 24/09/2024 a les 10:23:29 amb el número d'assentament 4315890004-1-2024-000530-2
 ```
 

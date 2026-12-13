@@ -46,7 +46,6 @@ Excusa la seva assistència el Sr. Alcalde Isaac Salvatierra Pujol.
 
 <!-- pàgina 2 -->
 
-JGL260423 
 
 **<mark>FORQUILLES PER AL TAST TIANA.</mark>** 
 
@@ -76,7 +75,6 @@ JGL260423
 
 <!-- pàgina 3 -->
 
-JGL260423 
 
 **<mark>---------------------</mark>** 
 
@@ -110,7 +108,6 @@ Vist el document comptable provisional emès per intervenció.
 
 <!-- pàgina 4 -->
 
-JGL260423 
 
 Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023. 
 
@@ -140,7 +137,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 5 -->
 
-JGL260423 
 
 Vist l’informe d’inici d’expedient de data 13/04/23 per subministrament de roba d’estiu per a la brigada d’obres 
 
@@ -170,7 +166,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 6 -->
 
-JGL260423 
 
 **Tercer.** Notificar a l’interessat amb el peu de recurs que correspongui. 
 
@@ -202,7 +197,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 7 -->
 
-JGL260423 
 
 En conseqüència, la Junta de Govern Local 
 
@@ -238,7 +232,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 8 -->
 
-JGL260423 
 
 <mark>l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -267,7 +260,6 @@ JGL260423
 
 <!-- pàgina 9 -->
 
-JGL260423 
 
 # **<mark>Antecedents de fet</mark>** 
 
@@ -297,7 +289,6 @@ JGL260423
 
 <!-- pàgina 10 -->
 
-JGL260423 
 
 <mark>euros, de conformitat amb l’oferta amb registre 2023-E-RC-1722.</mark> 
 
@@ -331,7 +322,6 @@ JGL260423
 
 <!-- pàgina 11 -->
 
-JGL260423 
 
 <mark>de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022 de 25 d'abril,  que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -359,7 +349,6 @@ Vist l’informe d’inici d’expedient de data 18 d’abril de 2023 per a la c
 
 <!-- pàgina 12 -->
 
-JGL260423 
 
 Vista la proposta presentada per J. A. S. obrant a l’expedient. 
 
@@ -393,7 +382,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 13 -->
 
-JGL260423 
 
 <mark>dels assistents.</mark> 
 
@@ -423,7 +411,6 @@ JGL260423
 
 <!-- pàgina 14 -->
 
-JGL260423 
 
 # **<mark>ACORDA:</mark>** 
 
@@ -456,7 +443,6 @@ JGL260423
 
 <!-- pàgina 15 -->
 
-JGL260423 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -482,7 +468,6 @@ JGL260423
 
 <!-- pàgina 16 -->
 
-JGL260423 
 
 # **<mark>12.- EXPEDIENT 898/2023. DESPESA ADQUISICIÓ COPES TAST TIANA.</mark>** 
 
@@ -512,7 +497,6 @@ JGL260423
 
 <!-- pàgina 17 -->
 
-JGL260423 
 
 <mark>inclòs, de conformitat amb l’oferta presentada per registre en data 11 d’abril amb registre 2023-E-RC-1605.</mark> 
 
@@ -541,7 +525,6 @@ JGL260423
 
 <!-- pàgina 18 -->
 
-JGL260423 
 
 <mark>quants documents siguin necessaris per a l’efectiu compliment de l’anterior acord.</mark> 
 
@@ -567,7 +550,6 @@ JGL260423
 
 <!-- pàgina 19 -->
 
-JGL260423 
 
 <mark>acord.</mark> 
 
@@ -597,7 +579,6 @@ JGL260423
 
 <!-- pàgina 20 -->
 
-JGL260423 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -621,7 +602,6 @@ JGL260423
 
 <!-- pàgina 21 -->
 
-JGL260423 
 
 <mark>Sotmesa la proposta a votació, es aprovada per dos vots a favor (Sra. Capell i Sr. Marí) i dues abstencions (Sr. Sales i Sr. Sanchez).</mark> 
 
@@ -650,7 +630,6 @@ JGL260423
 
 <!-- pàgina 22 -->
 
-JGL260423 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -684,7 +663,6 @@ JGL260423
 
 <!-- pàgina 23 -->
 
-JGL260423 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -711,7 +689,6 @@ JGL260423
 
 <!-- pàgina 24 -->
 
-JGL260423 
 
 
 **<mark>20.EXPEDIENT 1120/2023. DESPESA CONTRACTACIÓ ACOMPANYAMENT A L’EXECUCIÓ DEL PROGRAMA TTT.</mark>** 
@@ -744,7 +721,6 @@ JGL260423
 
 <!-- pàgina 25 -->
 
-JGL260423 
 
 <mark>l’execució del programa TTT, a favor de T. T. C. , per un import de 1.633,50€, de conformitat amb l’oferta presentada per registre en data 17 d’abril amb número 1711.</mark> 
 
@@ -772,7 +748,6 @@ JGL260423
 
 <!-- pàgina 26 -->
 
-JGL260423 
 
 <mark>Per la present, de conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril,  la Junta de Govern Local</mark> 
 
@@ -819,7 +794,6 @@ JGL260423
 
 <!-- pàgina 28 -->
 
-JGL260423 
 
 <mark>2 d’abril, de bases de règim local, i en ús de les facultats que em confereix la legislació vigent, la Junta de Govern Local</mark> 
 

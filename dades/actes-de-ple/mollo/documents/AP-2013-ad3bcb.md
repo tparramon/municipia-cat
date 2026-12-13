@@ -213,7 +213,6 @@ Examinats per la Comissió Especial de Comptes d’aquest ajuntament el compte g
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ 
 
 - T. 972.74.03.87 i 649.56.33.21 www.mollo.cat 
 
@@ -245,7 +244,6 @@ Atès que en sessió del 30 d’octubre de 2012 la Comissió Executiva del Conso
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ 
 
 - T. 972.74.03.87 i 649.56.33.21 
 
@@ -281,7 +279,6 @@ Atès que mitjançant escrit presentat al Consorci Català pel Desenvolupament L
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ 
 
 - T. 972.74.03.87 i 649.56.33.21 www.mollo.cat 
 
@@ -311,7 +308,6 @@ Per tot això, d’acord als antecedents abans esmentats i als fonaments de dret
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ 
 
 - T. 972.74.03.87 i 649.56.33.21 www.mollo.cat 
 
@@ -405,7 +401,6 @@ Es pot dir que en matèria d’habitatge hi ha dos grans grups de competències 
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ 
 
 - T. 972.74.03.87 i 649.56.33.21 www.mollo.cat 
 
@@ -431,7 +426,6 @@ Tercer **.-** Traslladar la petició al Departament de Territori i Sostenibilita
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ 
 
 - T. 972.74.03.87 i 649.56.33.21 www.mollo.cat 
 
@@ -457,7 +451,6 @@ Primer.- Manifestar el nostre clar rebuig a l’esborrany de Llei Orgànica de M
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ 
 
 - T. 972.74.03.87 i 649.56.33.21 www.mollo.cat 
 
@@ -485,7 +478,6 @@ Finalment, el 26 de juny de 2013 s’ha constituït el Pacte Nacional pel Dret a
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ 
 
 - T. 972.74.03.87 i 649.56.33.21 www.mollo.cat 
 

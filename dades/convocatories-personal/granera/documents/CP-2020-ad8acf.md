@@ -93,7 +93,6 @@ _f_ ) Neteja i manteniments dels Equipaments municipals g) Altres tasques de car
 
 ## **4. PUBLICITAT DE LES BASES I CONVOCATÒRIA** 
 
-Plaça de l’Església, s/n  –  08183 GRANERA  –  Tel. 93 866 81 52  –   granera@diba.cat  –  www.granera.cat
 
 <!-- pàgina 3 -->
 
@@ -131,7 +130,6 @@ Horari: de dilluns a divendres de 10h a 14h.
 
 Dins la Seu electrònica de l’Ajuntament de Granera: <u>http://www.granera.cat/serveis-i-tramits/tramits-i-gestions/instancia-generica.html</u> Enllaç directe: 
 
-Plaça de l’Església, s/n  –  08183 GRANERA  –  Tel. 93 866 81 52  –   granera@diba.cat  –  www.granera.cat
 
 <!-- pàgina 4 -->
 
@@ -171,7 +169,6 @@ Les errades materials de fet es podran esmenar, en qualsevol moment, d’ofici o
 
 La llista provisional s’elevarà a definitiva, sense necessitat d’una nova publicació, si en el termini de 5 dies hàbils establerts no s’hi presenten reclamacions. 
 
-Plaça de l’Església, s/n  –  08183 GRANERA  –  Tel. 93 866 81 52  –   granera@diba.cat  –  www.granera.cat
 
 <!-- pàgina 5 -->
 
@@ -209,7 +206,6 @@ Els mèrits d’experiència professional insuficientment justificats o no compu
 
    - Per curs de durada de fins a 10 h: 0,20 punts 
 
-Plaça de l’Església, s/n  –  08183 GRANERA  –  Tel. 93 866 81 52  –   granera@diba.cat  –  www.granera.cat
 
 <!-- pàgina 6 -->
 
@@ -255,7 +251,6 @@ S’estableix un període de prova de DOS mesos.
 
 Els aspirants que, tot i haver superat el procés selectiu, no siguin proposats per ser nomenats, s’incorporaran, si no manifesten expressament que no hi estan interessats, a una borsa de treball de l’Ajuntament de Granera que s’utilitzarà per cobrir les vacants temporals de peó que es produeixin. 
 
-Plaça de l’Església, s/n  –  08183 GRANERA  –  Tel. 93 866 81 52  –   granera@diba.cat  –  www.granera.cat
 
 <!-- pàgina 7 -->
 
@@ -289,4 +284,3 @@ Per tot allò que no sigui previst en aquestes bases, es procedirà en virtut de
 
 Granera, 15/07/2020 L’alcalde, Pere Genescà i Girbau. _(signat i datat electrònicament)_ 
 
-Plaça de l’Església, s/n  –  08183 GRANERA  –  Tel. 93 866 81 52  –   granera@diba.cat  –  www.granera.cat

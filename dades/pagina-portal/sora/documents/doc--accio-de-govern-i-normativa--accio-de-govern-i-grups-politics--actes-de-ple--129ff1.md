@@ -112,7 +112,6 @@ AJUNTAMENT DE SORA
 
 - **D. TORN OBERT DE PARAULES, PRECS I PREGUNTES** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 3
 
@@ -171,7 +170,6 @@ AJUNTAMENT DE SORA
 
 ### **MARC LEGAL APLICABLE** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 4
 
@@ -230,7 +228,6 @@ El document ha estat signat per :
 
 - o) Llei 25/2013, de 27 de desembre, d’impuls de la factura electrònica i creació del registre comptable de factures en el sector públic. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 5
 
@@ -291,7 +288,6 @@ ESTAT
 
 6 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat
 
 <!-- pàgina 7 -->
 
@@ -342,7 +338,6 @@ No consten.
 
 No havent-hi més assumptes a tractar s’aixeca la sessió a les 12:10h de la qual, com a Secretari-Interventor de la Corporació, estenc aquesta Acta, amb el vistiplau de l’Alcalde-President. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 7
 
@@ -373,7 +368,6 @@ Ho certifico i en dono fe, el Secretari-Interventor, Arnau Bonell i López Visti
 
 Sora, a la data i hora que resten enregistrades a la diligència de signatura electrònica del document. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 8
 

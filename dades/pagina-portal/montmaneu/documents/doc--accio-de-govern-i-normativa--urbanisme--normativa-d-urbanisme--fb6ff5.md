@@ -43,11 +43,9 @@ Gener de 2023
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -88,11 +86,9 @@ EIIP.01 LOCALITZACIÓ. Escala 1:1.000 EIIP.02 FOTOGRAFIES DES DELS PUNTS DE VIST
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -124,11 +120,9 @@ La carretera N-II travessa el terme municipal pel port de la Panadella, mentre q
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -155,11 +149,9 @@ Per la seva ubicació geogràfica, el sector de planejament està situat a uns 7
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -190,11 +182,9 @@ Tanmateix, la Modificació puntual transforma sòl no urbanitzable en sistemes v
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -221,11 +211,9 @@ Al sector d’usos industrials PPU-01 Plans de l’Hostal, els criteris principa
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -255,11 +243,9 @@ d’aquest pla, on es delimiten els espais que seran considerats d’interès na
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -288,11 +274,9 @@ Alguns dels criteris i de les accions dirigits prioritàriament a la protecció,
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -324,11 +308,9 @@ L’actual desenvolupament del sector de sòl urbanitzable delimitat PPU-01 Plan
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -355,11 +337,9 @@ L’àmbit objecte de la present Modificació puntual del POUM s’inscriu en aq
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -395,11 +375,9 @@ Els principals trets distintius de la unitat de paisatge Costers de la Segarra s
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -433,11 +411,9 @@ Detall del plànol Valors històrics, simbòlics i socials, i miradors i itinera
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -460,11 +436,9 @@ Els conreus predominen en aquesta unitat, arribant gairebé al 60% de la seva su
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -503,11 +477,9 @@ S’ha estudiat la visibilitat de l’àmbit a des de les principals vies de com
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -559,7 +531,6 @@ La façana nord i la façana est de les edificacions industrials, són els eleme
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
@@ -569,7 +540,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **1H9LR-52XM4-M4RXV** Data d'emissió: **21 de Juny de 2023 a les 11:48:13 Pàgina 16 de 26** 
 
@@ -587,7 +557,6 @@ Vista 3. carretera de Santa Coloma
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
@@ -597,7 +566,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **1H9LR-52XM4-M4RXV** Data d'emissió: **21 de Juny de 2023 a les 11:48:13 Pàgina 17 de 26** 
 
@@ -615,11 +583,9 @@ Vista 6. carretera BV-2234
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -644,11 +610,9 @@ D’acord amb les exigències i els usos a què obliga un desenvolupament indust
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -688,11 +652,9 @@ Tot i que es tracta d’un sector de planejament d’ús industrial ja previst a
 
 <!-- pàgina 20 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -716,7 +678,6 @@ Antoni Poch Vives, arquitecte
 
 <!-- pàgina 21 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_EIIP MPOUM MONTMANEU Gener 2023 signed _NOU_03022023** 
 
@@ -726,7 +687,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **1H9LR-52XM4-M4RXV** Data d'emissió: **21 de Juny de 2023 a les 11:48:13 Pàgina 21 de 26** 
 
@@ -742,8 +702,6 @@ NO REQUEREIX SIGNATURES
 
 ESTAT
 
-IDENTIFICADORS
-SIGNATURES
 
 -M4RXV
 
@@ -788,8 +746,6 @@ NO REQUEREIX SIGNATURES
 
 ESTAT
 
-IDENTIFICADORS
-SIGNATURES
 
 ESTUDI (TD13-011): ESTUDI EllP MPOUM MONTMANEU Gener 2023 signed
 
@@ -833,8 +789,6 @@ NO REQUEREIX SIGNATURES
 
 ESTAT
 
-IDENTIFICADORS
-SIGNATURES
 
 ESTUDI (TD13-011): ESTUDI EllP MPOUM MONTMANEU Gener 2023 signed
 
@@ -876,7 +830,6 @@ neugunuoLu-pepnue OBipo94dsl10peouemeo'eqip'opoo9e//:sduuy :qem ese pej us SIeub
 
 <!-- pàgina 25 -->
 
-IDENTIFICADORS
 
 DOCUMENT
 
@@ -886,7 +839,6 @@ NOU 03022023
 
 ESTAT
 
-SIGNATURES
 
 ALTRES DADES
 
@@ -943,8 +895,6 @@ LC
 o
 z
 
-IDENTIFICADORS
-SIGNATURES
 
 13
 

@@ -83,7 +83,6 @@ Els substituts podran exigir del contribuent l’import de la quota tributària 
 
 2. La derivació de responsabilitat requerirà que, prèvia audiència de l’interessat, es dicti acte administratiu, en els termes previstos a la Llei general tributària. 
 
-O.F. 3 
 
 2
 
@@ -115,7 +114,6 @@ Les bonificacions establertes en aquest apartat no són acumulables. Quan les co
 
 Les bonificacions establertes en aquest apartat no són acumulables. 
 
-O.F. 3 
 
 3
 
@@ -145,7 +143,6 @@ No es reconeixerà cap benefici fiscal per a les construccions, instal·lacions 
 
 3. No formen part de la base imposable: - L’Impost sobre el valor afegit, les taxes, preus públics i altres prestacions patrimonials de caràcter públic local relacionades, en el seu cas, amb la construcció, instal·lació o obra. 
 
-O.F. 3 
 
 4
 
@@ -177,7 +174,6 @@ Això no obstant, quan la construcció, instal·lació o obra de què es tracti 
 
 4. L’import referit a l’anterior apartat 3, que tindrà caràcter d’ingrés a compte,  es podrà fer efectiu des del moment en què es sol·liciti la llicència preceptiva, o s’efectuï la comunicació prèvia o la declaració responsable,conjuntament amb el dipòsit de la taxa per l’activitat administrativa duta a terme. El termini per fer l’ingrés del pagament provisional a compte de l’ICIO conclou, en tot cas, deu dies després de la notificació de la concessió de la llicència o de la presentació de la comunicació prèvia o de la declaració responsable. 
 
-O.F. 3 
 
 5
 
@@ -203,7 +199,6 @@ Cas que de la liquidació resultés un import a retornar, s’ordenarà la devol
 
 11. Les sol·licituds de devolució, total o parcial, de l’import satisfet a compte de l’impost, per no haver iniciat o realitzat totalment la construcció, instal·lació o obra per a la qual es va fer el pagament, hauran d’anar acompanyades d’un informe emès pels serveis tècnics d’urbanisme de l’Ajuntament, en el qual es faci constar l’acceptació municipal de la renúncia total o parcial a 
 
-O.F. 3 
 
 6
 
@@ -235,7 +230,6 @@ Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodue
 
 Aquesta Ordenança, aprovada provisionalment pel Ple en sessió celebrada en el 31 d’octubre de 2024, entrarà en vigor el dia 1 de gener de 2025 i continuarà vigent mentre no s’acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats continuaran vigents. 
 
-O.F. 3 
 
 7
 
@@ -243,7 +237,6 @@ O.F. 3
 
 El secretari, Vist i Plau, L’alcalde, Jose Jiménez Muñoz Jordi Xena i Ibàñez 
 
-O.F. 3 
 
 8
 
@@ -293,7 +286,6 @@ Els coeficients correctors que es faran servir són el següents:
 |Soterranis 1er. i 2on. en tot tipus d’edificis.||
 
 
-O.F. 3 
 
 9
 
@@ -344,7 +336,6 @@ NOTA: Aquests coeficients no cal que siguin multiplicadors dels de nova planta.
 |Construccions auxiliars o annexes. Edificis industrials, tallers i fàbriques.|1,00|
 
 
-O.F. 3 
 
 10
 

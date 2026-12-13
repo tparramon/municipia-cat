@@ -62,7 +62,6 @@ Que, per tant els assumptes inclosos en l’ordre del dia serà el següent:
 
 A la vista de tot l’exposat, i dels documents que conformen l’expedient, es proposa al Ple de l’Ajuntament de Lladorre l’aprovació, si s’escau, dels següents, **ACORDS:** 
 
-446099  A
 
 <!-- pàgina 3 -->
 
@@ -89,7 +88,6 @@ A la vista de tot l’exposat, i dels documents que conformen l’expedient, es 
 
 **Cinquè.** Certificar al Ministeri d'Hisenda i Funció Pública, a través de la Secretaria d'Estat de Pressupostos i Despeses, el nombre de places estructurals ocupades de forma temporal existent en cadascun dels àmbits afectats. 
 
-446100  A
 
 <!-- pàgina 4 -->
 
@@ -111,4 +109,3 @@ Signat digitalment Salvador Tomàs per Salvador Tomàs Bosch - DNI Bosch - DNI 3
 
 Cristina Carbó Riart Salvador Tomàs Bosch 
 
-446101  A

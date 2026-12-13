@@ -64,7 +64,6 @@ Les actes de les sessions anteriors: la de la sessió ordinària de 2 de novembr
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 procediment negociat sense publicitat. 
@@ -95,7 +94,6 @@ procediment negociat sense publicitat.
 
 <!-- pàgina 3 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>DECRET NÚM. 125 de 4 de desembre de 2015. Mitjançant el qual es resol aprovar la relació de</u> factures 469 a 481. 
@@ -204,7 +202,6 @@ Per aquest motiu, com a alcaldessa del municipi de Foradada, proposo al ple l’
 
 <!-- pàgina 7 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 **<u>SEGON.-</u>** <u>Trametre aquest acord a la presidenta i als grups del Parlament de Catalunya, al</u> president de la Generalitat de Catalunya, a l’Associació de Municipis per la Independència (AMI) i a l’Associació Catalana de Municipis (ACM). 
@@ -239,7 +236,6 @@ Per tant,
 
 <!-- pàgina 8 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 **Despeses que cal finançar:** 
@@ -294,7 +290,6 @@ En data 11 de desembre de 2015, s’han elaborat per part de secretaria interven
 
 <!-- pàgina 9 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 jurídics i econòmics relatius als equilibris bàsics del pressupost i al compliment dels objectius que estableix la LOEPSF, així com sobre el procediment a seguir per a l'aprovació del pressupost. 
@@ -335,7 +330,6 @@ Per tant,
 
 <!-- pàgina 10 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 1. Aprovar el pressupost general per a l’exercici 2016, el qual, resumit per capítols, és el següent: 
@@ -390,7 +384,6 @@ Es sotmet a votació i s’aprova per UNANIMITAT de QUATRE VOTS A FAVOR dels reg
 
 <!-- pàgina 11 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 ## **<u>PUNTS D’URGÈNCIA</u>** 
@@ -423,7 +416,6 @@ Sotmeto a la consideració del ple, per a la seva aprovació:.
 
 <!-- pàgina 12 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 - L’acceptació de la subvenció PUOSC per import de 129.248,33€. 

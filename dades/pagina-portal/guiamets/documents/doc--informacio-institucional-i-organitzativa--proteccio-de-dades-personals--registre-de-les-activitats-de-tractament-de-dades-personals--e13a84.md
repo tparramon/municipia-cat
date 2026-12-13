@@ -67,9 +67,7 @@ Ajuntament dels Guiamets Registre d’Activitats de Tractament Data: 05-02-2025 
 |**27. INTERVENCIONS SOBRE EL MEDI (QUEIXES I CONSULTES MEDI AMBIENTALS) ........................ 60**|
 
 
-Model Versió : 28 
 
-Página **2** de **97**
 
 <!-- pàgina 3 -->
 
@@ -95,17 +93,12 @@ Página **2** de **97**
 |**45. TAULETES AMB SIGNATURA BIOMÈTRICA ..................................**|**...............................**|**......................... 96**|
 
 
-Model Versió : 28 
 
-Página **3** de **97**
 
 <!-- pàgina 4 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -121,17 +114,12 @@ Protecció de Dades i Transparència Àrea de Concertació i Assistència Munici
 
 Telèfon: 977-29-66-99 
 
-Model Versió : 28 
 
-Página **4** de **97**
 
 <!-- pàgina 5 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -187,17 +175,12 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **5** de **97**
 
 <!-- pàgina 6 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -213,17 +196,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **6** de **97**
 
 <!-- pàgina 7 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -277,13 +255,10 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Es conservaran durant el temps necessari per complir amb la finalitat per a la qual es van demanar i per determinar les possibles responsabilitats que es puguin derivar d'aquesta 
 
-Model Versió : 28 
 
-Página **7** de **97**
 
 <!-- pàgina 8 -->
 
-Edició: 2 
 
 Ajuntament dels Guiamets Registre d’Activitats de Tractament Data: 05-02-2025 
 
@@ -295,17 +270,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **8** de **97**
 
 <!-- pàgina 9 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -359,13 +329,10 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Es conservaran durant el temps necessari per complir amb la finalitat per a la qual es van demanar i per determinar les possibles responsabilitats que es puguin derivar d'aquesta 
 
-Model Versió : 28 
 
-Página **9** de **97**
 
 <!-- pàgina 10 -->
 
-Edició: 2 
 
 Ajuntament dels Guiamets Registre d’Activitats de Tractament Data: 05-02-2025 
 
@@ -377,17 +344,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **10** de **97**
 
 <!-- pàgina 11 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -459,17 +421,12 @@ Dades tractades:
 
 - Crèdits, préstecs, avals 
 
-Model Versió : 28 
 
-Página **11** de **97**
 
 <!-- pàgina 12 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -513,17 +470,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **12** de **97**
 
 <!-- pàgina 13 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -581,17 +533,12 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **13** de **97**
 
 <!-- pàgina 14 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -609,17 +556,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **14** de **97**
 
 <!-- pàgina 15 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -681,17 +623,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. Registre de convenis. 
 
-Model Versió : 28 
 
-Página **15** de **97**
 
 <!-- pàgina 16 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -713,17 +650,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **16** de **97**
 
 <!-- pàgina 17 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -775,17 +707,13 @@ Dades tractades:
 
 Jutjats 
 
-Model Versió : 28 
 
-Página **17** de **97**
 
 <!-- pàgina 18 -->
 
-Edició: 2 
 
 Registre d’Activitats de Tractament Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
@@ -811,17 +739,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **18** de **97**
 
 <!-- pàgina 19 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -883,17 +806,12 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **19** de **97**
 
 <!-- pàgina 20 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -963,17 +881,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 - permanent. 
 
-Model Versió : 28 
 
-Página **20** de **97**
 
 <!-- pàgina 21 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -991,17 +904,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **21** de **97**
 
 <!-- pàgina 22 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -1059,17 +967,12 @@ i) Quantes altres dades puguin ser necessaris per a l'elaboració del Cens Elect
 
 Institut Nacional d'Estadística. 
 
-Model Versió : 28 
 
-Página **22** de **97**
 
 <!-- pàgina 23 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -1097,17 +1000,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **23** de **97**
 
 <!-- pàgina 24 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -1165,17 +1063,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **24** de **97**
 
 <!-- pàgina 25 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -1195,17 +1088,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **25** de **97**
 
 <!-- pàgina 26 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -1269,17 +1157,13 @@ Dades tractades:
 
 #### **Categories de persones destinatàries** 
 
-Model Versió : 28 
 
-Página **26** de **97**
 
 <!-- pàgina 27 -->
 
-Edició: 2 
 
 Registre d’Activitats de Tractament Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Sindicatura de comptes. Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. Registre de contractes. Perfil del contractant. Plataforma de contractació. 
 
@@ -1309,15 +1193,11 @@ Termini: deu anys per a tota la documentació aportada pel licitador que resulti
 
 ● **Codi TAAD 638** Operacions de crèdit per a inversions. **Resolució:** Destrucció total en el termini de sis anys des de la data de remissió del Compte General de l’exercici de cancel·lació del crèdit a la Sindicatura de Comptes 
 
-Model Versió : 28 
 
-Página **27** de **97**
 
 <!-- pàgina 28 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
 Ajuntament dels Guiamets Registre d’Activitats de Tractament 
 
@@ -1327,17 +1207,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **28** de **97**
 
 <!-- pàgina 29 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -1389,15 +1264,11 @@ Quan es pugui realitzar la  comunicació de dades conforme a l’article 6 del R
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **29** de **97**
 
 <!-- pàgina 30 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
 Ajuntament dels Guiamets Registre d’Activitats de Tractament 
 
@@ -1413,17 +1284,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **30** de **97**
 
 <!-- pàgina 31 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -1481,17 +1347,12 @@ No es comunicaran les dades, tret que hi hagi una obligació legal.
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **31** de **97**
 
 <!-- pàgina 32 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -1507,17 +1368,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **32** de **97**
 
 <!-- pàgina 33 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -1573,17 +1429,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **33** de **97**
 
 <!-- pàgina 34 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -1597,17 +1448,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **34** de **97**
 
 <!-- pàgina 35 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -1657,17 +1503,12 @@ No es preveuen
 
 Es conserven com a màxim un mes, excepte comunicació a Forces i Cossos de seguretat i/o Jutjats. 
 
-Model Versió : 28 
 
-Página **35** de **97**
 
 <!-- pàgina 36 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -1675,17 +1516,12 @@ Registre d’Activitats de Tractament
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **36** de **97**
 
 <!-- pàgina 37 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -1741,17 +1577,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
-Model Versió : 28 
 
-Página **37** de **97**
 
 <!-- pàgina 38 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -1779,17 +1610,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **38** de **97**
 
 <!-- pàgina 39 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -1847,17 +1673,12 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **39** de **97**
 
 <!-- pàgina 40 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -1885,17 +1706,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **40** de **97**
 
 <!-- pàgina 41 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -1959,17 +1775,12 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **41** de **97**
 
 <!-- pàgina 42 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -2011,17 +1822,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **42** de **97**
 
 <!-- pàgina 43 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -2081,17 +1887,12 @@ Dades tractades:
 
 #### **Categories especials de dades** : No 
 
-Model Versió : 28 
 
-Página **43** de **97**
 
 <!-- pàgina 44 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -2119,17 +1920,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **44** de **97**
 
 <!-- pàgina 45 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -2191,17 +1987,12 @@ Dades tractades:
 
 -Circumstància aplicable: RGPD: 9.2.b) Tractament necessari per complir obligacions i per exercir els drets específics del responsable del tractament o l’interessat, en l’àmbit del dret laboral i de la seguretat i la protecció social 
 
-Model Versió : 28 
 
-Página **45** de **97**
 
 <!-- pàgina 46 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -2235,17 +2026,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **46** de **97**
 
 <!-- pàgina 47 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -2303,17 +2089,12 @@ Dades tractades:
 
 - Nom i cognoms 
 
-Model Versió : 28 
 
-Página **47** de **97**
 
 <!-- pàgina 48 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -2379,17 +2160,12 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 En la tramitació d’expedients  per assetjament, No es cedeixen dades a tercers. Accés restringit de les dades a les persones que gestionen la prevenció i tractament de 
 
-Model Versió : 28 
 
-Página **48** de **97**
 
 <!-- pàgina 49 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -2411,17 +2187,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **49** de **97**
 
 <!-- pàgina 50 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -2485,17 +2256,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 28 
 
-Página **50** de **97**
 
 <!-- pàgina 51 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -2519,17 +2285,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **51** de **97**
 
 <!-- pàgina 52 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -2581,17 +2342,12 @@ Tramitació, modificació i gestió del pressupost. Realitzar el registre d'oper
 
 Sindicatura de Comptes de la Generalitat de Catalunya, Tribunal de Comptes, Ministeri d’Hisenda, Entitats  bancàries. 
 
-Model Versió : 28 
 
-Página **52** de **97**
 
 <!-- pàgina 53 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -2613,17 +2369,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **53** de **97**
 
 <!-- pàgina 54 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -2683,17 +2434,12 @@ Direcció General Cadastre.
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **54** de **97**
 
 <!-- pàgina 55 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -2711,17 +2457,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **55** de **97**
 
 <!-- pàgina 56 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -2783,13 +2524,10 @@ No es preveuen
 
 Es conservaran durant el temps necessari per complir amb la finalitat per a la qual es van demanar i per determinar les possibles responsabilitats que es puguin derivar d'aquesta 
 
-Model Versió : 28 
 
-Página **56** de **97**
 
 <!-- pàgina 57 -->
 
-Edició: 2 
 
 Ajuntament dels Guiamets Registre d’Activitats de Tractament Data: 05-02-2025 
 
@@ -2803,17 +2541,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **57** de **97**
 
 <!-- pàgina 58 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -2873,17 +2606,12 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **58** de **97**
 
 <!-- pàgina 59 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -2907,17 +2635,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **59** de **97**
 
 <!-- pàgina 60 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -2973,15 +2696,11 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **60** de **97**
 
 <!-- pàgina 61 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
 Ajuntament dels Guiamets Registre d’Activitats de Tractament 
 
@@ -3003,17 +2722,13 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **61** de **97**
 
 <!-- pàgina 62 -->
 
-Edició: 2 
 
 Registre d’Activitats de Tractament Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 #### **<mark>28. REGISTRE D’ANIMALS</mark>** 
 
@@ -3063,17 +2778,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **62** de **97**
 
 <!-- pàgina 63 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -3089,17 +2799,13 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **63** de **97**
 
 <!-- pàgina 64 -->
 
-Edició: 2 
 
 Registre d’Activitats de Tractament Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 #### **<mark>29. GOSSOS PERILLOSOS</mark>** 
 
@@ -3159,17 +2865,12 @@ Usos també amb fins històrics, estadístics i científics
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **64** de **97**
 
 <!-- pàgina 65 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -3187,17 +2888,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **65** de **97**
 
 <!-- pàgina 66 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -3257,13 +2953,10 @@ No es preveuen
 
 Es conservaran durant el temps necessari per complir amb la finalitat per a la qual es van demanar i per determinar les possibles responsabilitats que es puguin derivar d'aquesta finalitat i del tractament de les dades. És aplicable el que disposa la normativa d'arxius i documentació 
 
-Model Versió : 28 
 
-Página **66** de **97**
 
 <!-- pàgina 67 -->
 
-Edició: 2 
 
 Ajuntament dels Guiamets Registre d’Activitats de Tractament Data: 05-02-2025 
 
@@ -3273,17 +2966,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **67** de **97**
 
 <!-- pàgina 68 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -3337,17 +3025,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **68** de **97**
 
 <!-- pàgina 69 -->
 
-Edició: 2 
 
 Registre d’Activitats de Tractament Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 #### **Termini previst per suprimir les diferents categories de dades** 
 
@@ -3375,17 +3059,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **69** de **97**
 
 <!-- pàgina 70 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -3441,17 +3120,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 28 
 
-Página **70** de **97**
 
 <!-- pàgina 71 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -3481,17 +3155,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **71** de **97**
 
 <!-- pàgina 72 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -3547,17 +3216,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 28 
 
-Página **72** de **97**
 
 <!-- pàgina 73 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -3579,17 +3243,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **73** de **97**
 
 <!-- pàgina 74 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -3637,17 +3296,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 28 
 
-Página **74** de **97**
 
 <!-- pàgina 75 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -3675,17 +3329,13 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **75** de **97**
 
 <!-- pàgina 76 -->
 
-Edició: 2 
 
 Registre d’Activitats de Tractament Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 #### **<mark>35. LLICÈNCIES / COMUNICACIONS URBANÍSTIQUES</mark>** 
 
@@ -3739,17 +3389,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
-Model Versió : 28 
 
-Página **76** de **97**
 
 <!-- pàgina 77 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -3787,17 +3432,13 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **77** de **97**
 
 <!-- pàgina 78 -->
 
-Edició: 2 
 
 Registre d’Activitats de Tractament Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 #### **<mark>36. PROTECCIÓ LEGALITAT URBANÍSTICA</mark>** 
 
@@ -3855,17 +3496,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **78** de **97**
 
 <!-- pàgina 79 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -3897,17 +3533,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **79** de **97**
 
 <!-- pàgina 80 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -3971,17 +3602,13 @@ Registre d’activitats. Registre d’activitats sanitàries.  Consultes i gesti
 
 #### **Categories de persones destinatàries** 
 
-Model Versió : 28 
 
-Página **80** de **97**
 
 <!-- pàgina 81 -->
 
-Edició: 2 
 
 Registre d’Activitats de Tractament Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
@@ -4017,17 +3644,13 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **81** de **97**
 
 <!-- pàgina 82 -->
 
-Edició: 2 
 
 Registre d’Activitats de Tractament Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 #### **<mark>38. MERCATS, FIRES I PARADES</mark>** 
 
@@ -4085,13 +3708,10 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a les taules d’avaluació documental  del Departament de Cultura de la Generalitat de Catalunya, entre d’altres: 
 
-Model Versió : 28 
 
-Página **82** de **97**
 
 <!-- pàgina 83 -->
 
-Edició: 2 
 
 Ajuntament dels Guiamets Registre d’Activitats de Tractament Data: 05-02-2025 
 
@@ -4101,17 +3721,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **83** de **97**
 
 <!-- pàgina 84 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -4177,17 +3792,12 @@ Departament de Benestar Social i Família de la Generalitat de Catalunya, quan p
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
-Model Versió : 28 
 
-Página **84** de **97**
 
 <!-- pàgina 85 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -4203,17 +3813,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **85** de **97**
 
 <!-- pàgina 86 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -4277,17 +3882,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **86** de **97**
 
 <!-- pàgina 87 -->
 
-Edició: 2 
 
 Registre d’Activitats de Tractament Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 #### **Termini previst per suprimir les diferents categories de dades** 
 
@@ -4325,17 +3926,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **87** de **97**
 
 <!-- pàgina 88 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -4397,17 +3993,13 @@ Usos també amb fins històrics, estadístics i científics
 
 Circumstància aplicable: RGPD 9.2.g) tractament necessari per raons d’interès públic 
 
-Model Versió : 28 
 
-Página **88** de **97**
 
 <!-- pàgina 89 -->
 
-Edició: 2 
 
 Registre d’Activitats de Tractament Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 #### **Categories de persones destinatàries** 
 
@@ -4429,17 +4021,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **89** de **97**
 
 <!-- pàgina 90 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -4489,17 +4076,12 @@ En el supòsit de publicacions a xarxes socials es realitza cessió de les dades
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **90** de **97**
 
 <!-- pàgina 91 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -4515,17 +4097,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **91** de **97**
 
 <!-- pàgina 92 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -4571,17 +4148,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 #### **Termini previst per suprimir les diferents categories de dades** 
 
-Model Versió : 28 
 
-Página **92** de **97**
 
 <!-- pàgina 93 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -4597,17 +4169,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **93** de **97**
 
 <!-- pàgina 94 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -4649,13 +4216,10 @@ Després de la petició de supressió, les dades podran quedar bloquejades duran
 
 Quan hagin transcorregut 3 mesos a partir que es rep la denúncia, sense iniciar actuacions d’investigació (tret que la finalitat de la conservació sigui deixar en evidència el funcionament del sistema). En aquests supòsits, només podrà constar la comunicació de forma anonimitzada, i no es pot aplicar l’obligació de bloqueig de l’article 32 LOPDGDD 
 
-Model Versió : 28 
 
-Página **94** de **97**
 
 <!-- pàgina 95 -->
 
-Edició: 2 
 
 Ajuntament dels Guiamets Registre d’Activitats de Tractament Data: 05-02-2025 
 
@@ -4667,17 +4231,12 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **95** de **97**
 
 <!-- pàgina 96 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -4717,17 +4276,12 @@ Les dades no es comuniquen a tercers excepte a l'autoritat administrativa o judi
 
 Les dades es conserven en la UE. 
 
-Model Versió : 28 
 
-Página **96** de **97**
 
 <!-- pàgina 97 -->
 
-Edició: 2 
 
-Data: 05-02-2025 
 
-Ajuntament dels Guiamets 
 
 Registre d’Activitats de Tractament 
 
@@ -4743,7 +4297,5 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'Avaluació d’Impacte en Protecció de Dades del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **97** de **97**
 

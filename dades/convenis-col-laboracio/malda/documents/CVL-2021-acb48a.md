@@ -83,11 +83,8 @@ Pàgina 1 de 9
 <!-- pàgina 2 -->
 
 N Generalitat de Catalunya
-Centre de Telecomunicacions
-dl i Tecnologies de la Informació
 
 Generalitat de Catalunya
-Centre de Telecomunicacions
 i Tecnologies de la Informació
 
 IV. — D'acord amb els articles 4.1.1 i 4.1.2 del Decret 26/1999, de 9 de febrer, pel qual
@@ -137,17 +134,11 @@ XAV ER MILA VIDAL vveb csv.gencat. cat fins al 12/04/2025
 ANNA MARIA SALLA XUCLÀ jai òni i Ani i Data creació còpia:
 EI P004 Original electrònic / Còpia electrònica autèntica 12/04/2022 11:46:26
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 2 de 9
 
 <!-- pàgina 3 -->
 
-I Generalitat de Catalunya
-Centre de Telecomunicacions
-dl i Tecnologies de la Informació
 
 Generalitat de Catalunya
-Centre de Telecomunicacions
 i Tecnologies de la Informació
 
 CLÀUSULES
@@ -197,17 +188,11 @@ XAV ER MILA VIDAL vveb csv.gencat. cat fins al 12/04/2025
 ANNA MARIA SALLA XUCLÀ jai òni i Ani i Data creació còpia:
 EI P004 Original electrònic / Còpia electrònica autèntica 12/04/2022 11:46:26
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 3 de 9
 
 <!-- pàgina 4 -->
 
-I Generalitat de Catalunya
-Centre de Telecomunicacions
-dl i Tecnologies de la Informació
 
 Generalitat de Catalunya
-Centre de Telecomunicacions
 i Tecnologies de la Informació
 
 - El CTTI es compromet a mantenir les instal-lacions de la seva titularitat de forma
@@ -256,17 +241,11 @@ ANNA MARIA SALLA XUCLA Original electrònic / Còpia electrònica autèntica 12/
 
 15/07/0024
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 4 de 9
 
 <!-- pàgina 5 -->
 
-I Generalitat de Catalunya
-Centre de Telecomunicacions
-dl i Tecnologies de la Informació
 
 Generalitat de Catalunya
-Centre de Telecomunicacions
 i Tecnologies de la Informació
 
 En aquest sentit, les parts es comprometen a buscar els mecanismes necessaris per
@@ -313,17 +292,12 @@ XAV ER MILA VIDAL vveb csv.gencat. cat fins al 12/04/2025
 ANNA MARIA SALLA XUCLÀ jai òni i Ani i Data creació còpia:
 EI P004 Original electrònic / Còpia electrònica autèntica 12/04/2022 11:46:26
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 5 de 9
 
 <!-- pàgina 6 -->
 
 N Generalitat de Catalunya
-Centre de Telecomunicacions
-dl i Tecnologies de la Informació
 
 Generalitat de Catalunya
-Centre de Telecomunicacions
 i Tecnologies de la Informació
 
 Onzena.- Conseqúuències en cas d'incompliment
@@ -375,18 +349,12 @@ XAV ER MILA VIDAL vveb csv.gencat. cat fins al 12/04/2025
 ANNA MARIA SALLA XUCLÀ jai òni i Ani i Data creació còpia:
 EI P004 Original electrònic / Còpia electrònica autèntica 12/04/2022 11:46:26
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 6 de 9
 
 <!-- pàgina 7 -->
 
-I Generalitat de Catalunya
 
-Centre de Telecomunicacions
-dl i Tecnologies de la Informació
 
 Generalitat de Catalunya
-Centre de Telecomunicacions
 i Tecnologies de la Informació
 Catorzena.- Publicitat
 En compliment del que preveu l'article 110.3 de la Llei 26/2010, de 3 d'agost, de règim
@@ -420,5 +388,3 @@ ANNA MARIA SALLA XUCLA Original electrònic / Còpia electrònica autèntica 12/
 
 15/07/0024
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 7 de 9

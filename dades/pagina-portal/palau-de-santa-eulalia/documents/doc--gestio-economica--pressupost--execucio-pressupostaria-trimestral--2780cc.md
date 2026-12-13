@@ -92,7 +92,6 @@ C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulal
 |2025DECR000168|X2025000224|28/08/2025|<br>DEC DECRET APROVACIO LINIES FONAMENTALS<br>PRESSUPOST 2026|
 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 3 -->
 
@@ -130,7 +129,6 @@ El Secretari intervé per explicar que una part es despesa d’inversió i una a
 
 **3.- DONAR COMPTE DE L’INFORME 9/2025, RELATIU AL COMPTE GENERAL DE LES CORPORACIONS  LOCALS, EXERCICI 2023 REALITZAT PER SINDICATURA DE COMPTES.** 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 4 -->
 
@@ -160,7 +158,6 @@ El resultat d’aquesta actuació de control permanent planificable obligatori, 
 
 Amb la finalitat de donar compliment al requerit pels articles 213 i 220.4 del Reial decret legislatiu 2/2004, de 5 de març, amb el que s’aprova el text refós 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 5 -->
 
@@ -194,7 +191,6 @@ D’acord amb l’apartat tretzè de la Resolució de 30 de juliol de 2015, de l
 
 L’informe provisional va ser enviat en data 08/07/2025 per donar compliment al tràmit d’al·legacions, en no haver-se formulat al·legacions, l’informe provisional esdevé definitiu. 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 6 -->
 
@@ -230,7 +226,6 @@ Com a resultat dels treballs realitzats, és procedent efectuar la/les recomanac
 
 Les deficiències que s’indiquen a continuació, es consideren significatives, i per tant es proposa que s’adoptin les corresponents mesures correctores: 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 7 -->
 
@@ -246,7 +241,6 @@ La responsabilitat de la Intervenció General és expressar una opinió sobre si
 
 L’objectiu de l’actuació de control és obtenir evidència d’auditoria suficient i adequada com a base per expressar l’opinió, mitjançant l’aplicació de procediments i proves, que a judici de l’òrgan de control, aportin seguretat raonable de que els actes, operacions i procediment de gestió estan lliures d’incorrecció material, a causa de frau o error. 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 8 -->
 
@@ -280,7 +274,6 @@ c) No es compleix, per a cada trimestre, el termini màxim de pagament previst a
 
 d) S’ha tramès al MINHAP tota la informació prevista a l’article 16.6 de la Ordre HAP/2105/2012 dins de termini. 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 9 -->
 
@@ -312,7 +305,6 @@ La base 29 d’execució del pressupost de 2025, en relació a la informació so
 
 2. En la mateixa sessió plenària, s’ha de donar compte de l’última informació tramesa per la Intervenció General al Ministeri d’Hisenda en relació amb els pressupostos de les entitats relacionades en la 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 10 -->
 
@@ -330,37 +322,30 @@ Per tot això, l’Alcalde/President proposa al ple de la corporació l’adopci
 
 # **_1.1. Resum per capítols Pressupost general entitat local_** 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 11 -->
 
 - **_1.2. Detall per aplicacions pressupostàries del Pressupost de despeses:_** 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 12 -->
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 13 -->
 
 # 1.3. **_Detall per conceptes d’ingrés del Pressupost d’ingressos:_** 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 14 -->
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 15 -->
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 16 -->
 
 **Segon.-** Donar-se per assabentat de la informació establerta a l’article 16 de l’OHAP/2105/2012, d’1 d’octubre, per la qual es desenvolupen les obligacions trimestrals de subministrament d’informació previstes en la 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 17 -->
 
@@ -392,7 +377,6 @@ Recaudación/Pagos reales y estimados<br>Trimestre cerrado Recaudación/Pagos ac
 
 ## **6.- APROVACIÓ DE LA RELACIÓ DE LLOCS DE TREBALL.** 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 18 -->
 
@@ -420,7 +404,6 @@ En data 8 d’octubre de 2025 s’emet informe favorable de Secretaria.
 
 - Els articles 61 a 64 del text refós de la Llei de l'Estatut dels Treballadors, aprovat per Reial decret Legislatiu 2/2015, de 23 d'octubre. 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 19 -->
 
@@ -453,7 +436,6 @@ c. Comprovar tota la documentació que entra a l’àmbit i deriva a la signatur
 
 d. Donar recolzament administratiu en la tramitació dels expedients del seu àmbit de treball, realitzant tasques concretes del procediment, d’acord amb les instruccions rebudes i els models i circuits establerts. 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 20 -->
 
@@ -485,7 +467,6 @@ b. Supervisa i dona suport en la redacció de documentació diversa, com ara: Ce
 
 a. Atén i aclareix les consultes externes (per part de ciutadans o entitats) i internes (per part d’altres àrees o departaments de l’Ajuntament), ja sigui personalment, per via telefònica o de forma telemàtica. 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 21 -->
 
@@ -517,7 +498,6 @@ d. Deriva la correspondència rebuda als seus destinataris i prepara la correspo
 
 **10. Gestió dels anuncis al BOP, liquidació dels anuncis de pagament, tractament i  revisió del text de l’anunci a publicar i gestionar la publicació i el calendari.** 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 22 -->
 
@@ -541,7 +521,6 @@ La publicació dels textos actualitzats de les ordenances fiscals municipals res
 
 Així mateix, la Disposició addicional quarta, apartat 3, de la Llei General Tributària, i l’article 12 del text refós de la Llei reguladora de les Hisendes Locals possibiliten que les Entitats locals adaptin l’aplicació de la normativa tributària general al règim d’organització i funcionament propi de cada Entitat, previsió aquesta que justifica la proposta d’aprovar i mantenir actualitzada, 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 23 -->
 
@@ -567,7 +546,6 @@ Durant el període d’exposició pública de l’Ordenança, els qui tinguin un
 
 **- Ordenança Fiscal Núm. 9 – Reguladora de la taxa per recollida** **<u>d’escombraries.</u>** 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 24 -->
 
@@ -603,7 +581,6 @@ Vist l’informe de l’arquitecte assessor municipal de 21 de juliol de 2025.
 
 Vist que l’acord de Ple  24 de juliol de 2025 conte un error atès que no especifica la durada de la suspensió. 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 25 -->
 
@@ -627,7 +604,6 @@ Examinada la documentació que l'acompanya i de conformitat amb allò que s'ha f
 
 2. Catalunya ha desenvolupat una legislació pròpia sobre el dret a viure amb dignitat el procés de la mort, concretada en la Llei 21/2000, de 29 de desembre, sobre els drets d’informació concernents a la salut i l’autonomia del pacient i la documentació clínica corresponent, així com en el Decret 175/2002, de 25 de juny, pel qual es regula el Registre de voluntats 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 26 -->
 
@@ -647,7 +623,6 @@ Per  tot  l’anterior,  el  Ple  de Palau de Santa Eulàlia  aprova  la  següe
 
 **Primer.-** Afirmar que la llibertat de la persona no s’ha de perdre en cap moment de la vida, ni tampoc en el procés final que ens porta a la mort. 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 27 -->
 
@@ -673,7 +648,6 @@ C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulal
 
 **10.- MOCIÓ PER A LA GESTIÓ I DESENVOLUPAMENT DEL PARC AGRARI DE L’EMPORDÀ.** 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 28 -->
 
@@ -685,7 +659,6 @@ El futur del sector agrari de l’Empordà s’entreveu incert, condicionat per 
 
 Per tot plegat, les entitats, institucions, empreses i persones signants, en defensa de l’espai agrari de l’Empordà, **DECLAREN** : 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 29 -->
 
@@ -717,7 +690,6 @@ b. Creació d’un **Sistema d'Informació Geogràfica** del Parc Agrari de l’
 
 c. Creació d’una **oferta formativa** per: 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 30 -->
 
@@ -749,7 +721,6 @@ d. Impulsar accions de comunicació per apropar la ciutadania al projecte i prom
 
 **11.-  MOCIÓ PER  L'ADHESIO AL PACTE NACIONAL PER LA LLENGUA.** 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 31 -->
 
@@ -769,7 +740,6 @@ Per tot això, es proposa al Ple de l’Ajuntament els següents,
 
 **QUART.** Crear una taula local per la llengua o un espai estable de coordinació entre l’Ajuntament, el Consorci per a la Normalització Lingüística, entitats i persones de l’àmbit associatiu, educatiu, cultural, econòmic, esportiu, sanitari, etc., per abordar conjuntament els reptes locals de la llengua. 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 
 <!-- pàgina 32 -->
 
@@ -801,5 +771,4 @@ L’Alcalde aixeca la sessió, de la qual, com a Secretari, estenc aquesta acta.
 
 Document signat electrònicament, 
 
-C/Nou,7 – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.ca
 

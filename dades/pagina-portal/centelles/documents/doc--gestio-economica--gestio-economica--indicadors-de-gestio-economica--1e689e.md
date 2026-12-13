@@ -56,7 +56,6 @@ Pàg.
 
 <!-- pàgina 2 -->
 
-Data obtenció 19/02/2018 Pàg. 2 
 
 
 ## J) RÀTIOS DEL COMPTE DEL RESULTAT ECONÒMIC PATRIMONIAL 
@@ -82,7 +81,6 @@ Data obtenció 19/02/2018 Pàg. 2
 
 <!-- pàgina 3 -->
 
-Data obtenció 19/02/2018 Pàg. 1 
 
 Pàg. 
 
@@ -95,7 +93,6 @@ DEL PRESSUPOST CORRENT EXERCICI  2016<br>EXECUCIÓ DEL PRESSUPOST DE DESPESES = 
 
 <!-- pàgina 4 -->
 
-Data obtenció 19/02/2018 Pàg. 2 
 
 
 # **INDICADORS PRESSUPOSTARIS** 

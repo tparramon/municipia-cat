@@ -50,7 +50,6 @@ Obert l’acte per la Presidència, es procedeix a tractar els temes inclosos a 
 
 <!-- pàgina 2 -->
 
-JGL100119 
 
 # **1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ.** 
 
@@ -80,7 +79,6 @@ Podem Tiana  (Ma. Carmen Esteve), sol·licita autorització per fer una botifarr
 
 <!-- pàgina 3 -->
 
-JGL100119 
 
 - Autoritzar  a càrrec de l'aplicació pressupostària 9200-22200 "Despeses telèfon de totes les dependències municipals" , una despesa de 1.668,36 euros iva inclòs, la instal·lació i manteniment de fibra òptica redundant a la central de la Policia Local, per un període d'un any i d'acord amb l'oferta presentada,  a COZENTIC S.L.  (Exp. 2292/18) 
 
@@ -100,7 +98,6 @@ Vista la proposta de declaració de crèdits incobrables tramesa per l’oficina
 
 <!-- pàgina 4 -->
 
-JGL100119 
 
 # **Exp. 31/19** 
 
@@ -124,7 +121,6 @@ Atès que l’agent de la policia local Sr. V.P.E. ha sol·licitat la seva jubil
 
 <!-- pàgina 5 -->
 
-JGL100119 
 
 pel qual s’estableix el coeficient reductor de l’edat de jubilació a favor dels policies locals. 
 
@@ -160,7 +156,6 @@ A proposta de la Prefectura de la Policia Local, s’acorda:
 
 <!-- pàgina 6 -->
 
-JGL100119 
 
 3.- Autoritzar la Sra. Alcaldessa Presidenta, Esther Pujol Martí, per signar quants documents siguin necessaris per a l’efectiu compliment de l'anterior acord. 
 
@@ -188,7 +183,6 @@ A proposta de la Biblioteca Municipal Can Baratau s’acorda:
 
 <!-- pàgina 7 -->
 
-JGL100119 
 
 l’expedient, que té per objecte la publicació de fotografies a la xarxa d’Instagram amb la temàtica relativa al món del vi. 
 

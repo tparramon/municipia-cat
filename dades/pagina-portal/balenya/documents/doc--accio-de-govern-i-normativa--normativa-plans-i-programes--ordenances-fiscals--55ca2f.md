@@ -78,7 +78,6 @@ No obstant, quan l’entitat formi part d’un grup de societats en el sentit de
 
 A aquests efectes existeix un grup quan una societat ostenti, directament o indirecta, el control d’una altra o d’altres. En particular, es presumeix que hi ha control quan una 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -108,7 +107,6 @@ H) Els subjectes passius als que els sigui d'aplicació l'exempció en virtut de
 
 I) A l’empara del que disposa l’article 15.2 de la Llei 49/2002, de 23 de desembre, de règim fiscal de les entitats sense finalitats lucratives i dels incentius fiscals al mecenatge, estaran exemptes, per les explotacions econòmiques detallades en l’article 7 de dita llei que desenvolupin, en compliment del seu objecte o finalitat específica, les següents entitats 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -140,7 +138,6 @@ f) Les federacions i associacions de les entitats sense finalitats lucratives a 
 
 9. Les reduccions regulades en els apartats 7 i 8 anteriors abasten exclusivament a la quota tributària, integrada per la quota de tarifa ponderada pel coeficient previst en l’article 8 i modificada, si s'escau, per aplicació del coeficient de situació fixat en l’article 9 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -168,7 +165,6 @@ La quota tributària serà la resultant d'aplicar les tarifes de l'impost, el co
 
 D'acord amb el que preveu l'article 86 del text refós de la Llei reguladora de les hisendes locals, aprovat per Reial decret legislatiu 2/2004, de 5 de març, sobre les quotes municipals fixades en les tarifes de l'impost s’aplicarà, en tot cas, un coeficient de ponderació, 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -204,7 +200,6 @@ Quan al moment de practicar la liquidació es desconegui l’import net del volu
 |Coeficient aplicable|3,80|1,16|---|---|---|.....|
 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -234,7 +229,6 @@ No obstant l'anterior, si la impugnació afecta a un acte censal no es suspendr�
 
 4. Les liquidacions d'ingrés directe han de ser satisfetes en els períodes fixats en l'article 62 de la Llei general tributària. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -264,7 +258,6 @@ Aquesta ordenança fiscal aprovada pel Ple en sessió celebrada el dia 11 de nov
 
 Els beneficis fiscals concedits a l’empara d’aquesta ordenança i que es puguin estendre a exercicis successius al del seu reconeixement, mantindran la seva vigència per a aquests exercicis futurs sempre i quan es prevegi la seva concessió a l’ordenança fiscal 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 9 -->
 
@@ -288,7 +281,6 @@ CT  ALFONS AMICH CT ALZINAR CT BALMES CT BARCELONA CT  BARCELONA PUIGCERDÀ CR  
 
 CR  MONTSENY 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 10 -->
 
@@ -352,5 +344,4 @@ Vist i plau, L'alcaldessa, Anna Magem Marsó,
 
 la secretària interventora, Miriam Menéndez Galceran, 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

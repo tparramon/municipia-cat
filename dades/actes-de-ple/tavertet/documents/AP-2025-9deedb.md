@@ -121,11 +121,9 @@ Pel que s’ha exposat, el Ple de la Corporació, per tres vots a favor i un en 
 
 3- Facultar tan àmpliament com en dret sigui necessari al senyor alcalde, Albert Prado Olmos, a l'efecte que pugui executar aquest acord. 
 
-C. Balmes, 1 – 08511 Tavertet (Barcelona) – Tel. 938.525.023 – e-mail: tavertet@diba.cat
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS Núm.: **2025/5** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_PLE EXTRAORDINARI_31072025** (versión 3) 
 
@@ -174,11 +172,9 @@ De conformitat amb les atribucions conferides en matèria de contractació admin
 
 Pel que s’ha exposat, el Ple de la Corporació, per tres vots a favor i una abstenció (Sr. Antoni Molina), dels regidors assistents, que representa la majoria absoluta del nombre legal de membres de la Corporació **Acorda** 
 
-C. Balmes, 1 – 08511 Tavertet (Barcelona) – Tel. 938.525.023 – e-mail: tavertet@diba.cat
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS Núm.: **2025/5** 
 
 **DOCUMENT** 
 
@@ -225,11 +221,9 @@ En tot cas l’adjudicació no podrà efectuar-se fins que el projecte no hagi e
 
 **2.-** En data 2 de juliol de 2025, es va publicar al Butlletí Oficial de l’Estat la Resolució de la Secretaria d’Estat de Pressupostos i Despeses, de 2 de juliol de 2025, per la qual 
 
-C. Balmes, 1 – 08511 Tavertet (Barcelona) – Tel. 938.525.023 – e-mail: tavertet@diba.cat
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2025/5** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_PLE EXTRAORDINARI_31072025** (versión 3) 
 
@@ -280,11 +274,9 @@ Les quantitats que han de ser abonades amb aquesta finalitat hauran d'imputar-se
 
 **Segon.-** En l’elaboració del pressupost de l’Ajuntament de Tavertet 2025 es va preveure en el càlcul del capítol 1, un increment del 3,5 per cent. Així doncs, hi ha crèdit suficient per fer front a aquest increment retributiu. 
 
-C. Balmes, 1 – 08511 Tavertet (Barcelona) – Tel. 938.525.023 – e-mail: tavertet@diba.cat
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS Núm.: **2025/5** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_PLE EXTRAORDINARI_31072025** (versión 3) 
 
@@ -331,11 +323,9 @@ Dedicació parcial al 25% 17.424,64 euros
 
 Vist el pressupost de l’Ajuntament de Tavertet per a l’exercici de 2025, en el que existeix consignació suficients i adequada. 
 
-C. Balmes, 1 – 08511 Tavertet (Barcelona) – Tel. 938.525.023 – e-mail: tavertet@diba.cat
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS Núm.: **2025/5** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_PLE EXTRAORDINARI_31072025** (versión 3) 
 
@@ -382,7 +372,6 @@ Els articles 34 a 38 del Reial decret 500/1990, de 20 d'abril, pel qual es desen
 
 Pel que s’ha exposat, el Ple de la Corporació, per tres vots a favor i una abstenció (Sr. Antoni Molina), dels regidors assistents, que representa la majoria absoluta del nombre legal de membres de la Corporació **Acorda** 
 
-C. Balmes, 1 – 08511 Tavertet (Barcelona) – Tel. 938.525.023 – e-mail: tavertet@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -431,11 +420,9 @@ ESTAT
 ||920|16000|Seguretat social|55.345,38 €|4.715,00 €|60.060,38 €|
 
 
-C. Balmes, 1 – 08511 Tavertet (Barcelona) – Tel. 938.525.023 – e-mail: tavertet@diba.cat
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS Núm.: **2025/5** 
 
 **DOCUMENT** 
 
@@ -486,4 +473,3 @@ L’Alcalde, Albert Prado Olmos
 
 El Secretari Valentí Costa Casademunt 
 
-C. Balmes, 1 – 08511 Tavertet (Barcelona) – Tel. 938.525.023 – e-mail: tavertet@diba.cat

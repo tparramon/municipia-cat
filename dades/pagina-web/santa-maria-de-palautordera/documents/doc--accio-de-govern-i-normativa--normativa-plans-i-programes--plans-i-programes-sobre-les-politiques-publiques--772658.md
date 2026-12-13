@@ -91,7 +91,6 @@ L’expedient es pot iniciar de formes diferents:
 
 - a) D’ofici: 
 
-Pla per a la mobilització d’habitatges buits  /  Programa d’inspecció 2015 – 2016 
 
 2
 
@@ -143,7 +142,6 @@ Sense voluntat d’enumeració exhaustiva, es podran valorar també altres indic
 
 Com en qualsevol procediment administratiu, cal donar 10 dies d’audiència a l’interessat i justificar que els fets provats coincideixen amb la utilització anòmala descrita a l’article 41.1.a) de la llei de dret a l’habitatge 
 
-Pla per a la mobilització d’habitatges buits  /  Programa d’inspecció 2015 – 2016 
 
 3
 
@@ -175,7 +173,6 @@ L’article 30 LDH regula el deure legal de conservació i rehabilitació, que e
 
 - 1) Col·laboració en situacions d’impossibilitat econòmica de fer-ho per part del propietari, mitjançant concessió de subvencions per a actuacions de rehabilitació d’habitatges desocupats (Generalitat de Catalunya) que es destinin a lloguer a través de la borsa de mediació per al lloguer social de Santa Maria de Palautordera. 
 
-Pla per a la mobilització d’habitatges buits  /  Programa d’inspecció 2015 – 2016 
 
 4
 
@@ -211,7 +208,6 @@ Tramitació d’ajuts al pagament del lloguer. Tramitació d’ajuts al propieta
 
 d) Tramitació d’ajuts personalitzats a l’allotjament amb coordinació amb serveis socials. 
 
-Pla per a la mobilització d’habitatges buits  /  Programa d’inspecció 2015 – 2016 
 
 5
 
@@ -243,7 +239,6 @@ Per tot això, la funció d’inspecció constitueix una eina fonamental per a s
 
 Aquest programa d’inspecció té una durada per als anys 2015-2016. 
 
-Pla per a la mobilització d’habitatges buits  /  Programa d’inspecció 2015 – 2016 
 
 6
 
@@ -275,7 +270,6 @@ Caldrà comprovar també, si s’escau, a les companyies de serveis dels consums
 
 En una segona fase caldrà procedir a comprovar i actualitzar les dades de propietat i ocupació contingudes a l’expedient així com practicar inspeccions in situ. 
 
-Pla per a la mobilització d’habitatges buits  /  Programa d’inspecció 2015 – 2016 
 
 7
 
@@ -313,7 +307,6 @@ La normativa bàsica d’aplicació a la inspecció d’habitatges buits és la 
 
 La Disposició addicional única del Reial decret llei 27/2012, de 15 de novembre, de mesures urgents per a reforçar la protecció als deutors hipotecaris, encomana al govern que promogui amb 
 
-Pla per a la mobilització d’habitatges buits  /  Programa d’inspecció 2015 – 2016 
 
 8
 
@@ -355,7 +348,6 @@ Per això, es proposen diferents actuacions, tant de les entitats financeres com
 
 - f) Fer el seguiment dels compromisos adquirits per les entitats financeres. 
 
-Pla per a la mobilització d’habitatges buits  /  Programa d’inspecció 2015 – 2016 
 
 9
 
@@ -379,7 +371,6 @@ L’alcalde,
 
 Jordi  Xena  i  Ibáñez 
 
-Pla per a la mobilització d’habitatges buits  /  Programa d’inspecció 2015 – 2016 
 
 10
 

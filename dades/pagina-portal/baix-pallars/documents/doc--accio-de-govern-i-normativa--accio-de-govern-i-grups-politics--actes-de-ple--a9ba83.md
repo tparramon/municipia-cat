@@ -65,7 +65,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 Desenvolupament de la sessió:
 
@@ -119,7 +118,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 El Ple de la Corporació, per unanimitat dels membres presents, sis dels set membres
 que integren la Corporació, acorda:
@@ -202,7 +200,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Tercer.- Aprovar inicialment la plantilla de personal, comprensiva de tots els llocs de
 treball.
@@ -253,7 +250,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 Vuitè.- Remetre còpia de l'expedient d'aprovació del pressupost a l'Administració de
 l'Estat, així com al Departament de Governació i Relacions Institucionals de la
@@ -305,7 +301,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 QUART.- APROVACIÓ DE LES AL:-LEGACIONS A LA SOL-LICITUD DE PERMÍS
 D'INVESTIGACIÓ MINERA A "PERAMEA — BRETUI".

@@ -63,9 +63,7 @@ Atès que la minuta de conveni ha estat aprovada per Acord de data 28/11/2017 (P
 
 Per tot això, ambdues parts, de comú acord, i reconeixent-se plena capacitat per a aquest acte, formalitzen aquest conveni, que es regirà pels següents: 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-2 Codi Segur de Verificació (CSV): 21cc735c7ca17bf6ba20   Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 2**
 
@@ -97,9 +95,7 @@ Es objecte del present conveni regular la relació entre la Diputació de Barcel
 
 8. Comprometre’s a no fer cap modificació que derivi en un canvi de naturalesa de la propietat ni canvi substancial que afecti a la naturalesa, els objectius o les condicions d’execució de l’operació promoguda per la Diputació de Barcelona per un període mínim de cinc anys des de l’últim 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-3 Codi Segur de Verificació (CSV): 21cc735c7ca17bf6ba20   Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 3**
 
@@ -125,9 +121,7 @@ pagament de la subvenció procedent dels fons FEDER, tot d’acord amb les previ
 
 ## b) **Compromisos de la Diputació de Barcelona:** 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-4 Codi Segur de Verificació (CSV): 21cc735c7ca17bf6ba20   Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 4**
 
@@ -159,9 +153,7 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 La Diputació de Barcelona subvencionarà la totalitat de la despesa relativa al projecte d’Instal·lació de calderes de biomassa forestal a l’Ajuntament de Balenyà, tenint en compte que una part d’aquest import ve dels fons FEDER, segons la subvenció concedida a la Diputació de Barcelona en el marc del 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-5 Codi Segur de Verificació (CSV): 21cc735c7ca17bf6ba20   Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 5**
 
@@ -279,9 +271,7 @@ Són competents per resoldre en darrera instància els conflictes i les incidèn
 
 I en prova de conformitat, les persones que l’atorguen signen el present conveni, 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-9 Codi Segur de Verificació (CSV): 21cc735c7ca17bf6ba20   Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 9**
 

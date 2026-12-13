@@ -94,11 +94,9 @@ https://simplifica. diputaciolleida. es/validador/verificadorfirma. asp2NodeAbsi
 
 sis
 
-Aiuntament de Baix Pallars
 
 (15/05/2018 lALCALDE
 
-Josep Maria Semino Laguia
 
 Signatura 1 de 1
 
@@ -156,17 +154,14 @@ Codi Segur de Validació
 
 cde29f1015104279909855332€b54422001
 
-Uri de validació
 
 https://simplifica.diputaciolleida. es/validador/venficadorfirma asp2NodeAbsisini-186
 
 <!-- pàgina 3 -->
 
-Aiuntament de Baix Pallars
 
 (45/05/2018 l ALCALDE
 
-Josep Maria Semino Laguia
 
 Signatura 1 de 1
 
@@ -226,7 +221,6 @@ Per descarregar una còpia d'aq
 
 juest document pot consultar la segiient url:
 
-Codi Segur de Validació
 
 cde29fb1b104279909855332db54422001
 
@@ -238,11 +232,9 @@ https.//simplifica. diputaciolleida es/validador/verificadorfirma asp2NodeAbsisi
 
 (15/05/2018 l ALCALDE
 
-Josep Maria Semino Laguia
 
 Signatura 1 de 1
 
-Aiuntament de Baix Pallars
 
 L'article 21 de la LOEPSF, estableix que les entitats locals que no hagin assolit
 l'objectiu d'estabilitat pressupostària estaran obligades a formular i aprovar un pla
@@ -296,11 +288,9 @@ Per descarregar una còpia d'
 
 t document pot consultar la segient url:
 
-Codi Segur de Validació
 
 cde29fMb1b104279909855332d€b54422001
 
-Uri de validació
 
 https://simplifica. diputaciolleida. es/validador/verificadorfirma asp7NodeAbsisini-186
 
@@ -308,7 +298,6 @@ https://simplifica. diputaciolleida. es/validador/verificadorfirma asp7NodeAbsis
 
 Es
 
-Aiuntament de Baix Pallars
 
 Tercer.- Donar compte al Ple de la Corporació de l'aprovació de la liquidació en la
 primera sessió que aquest celebri, d'acord amb el que estableixen els articles 193.4

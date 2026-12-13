@@ -70,8 +70,6 @@ IMaria Carme Freixa (16/03/2015 12:34)
 
 <!-- pàgina 2 -->
 
-Y Consell Comarcal
-A del Ripollès
 
 a
 
@@ -121,8 +119,6 @@ activitats i les prestacions que, d'acord amb els articles 66 i 67 del Decret le
 
 <!-- pàgina 3 -->
 
-Y Consell Comarcal
-A del Ripollès
 
 a
 
@@ -171,8 +167,6 @@ desembre de 2018, encarregar al Consell Comarcal la gestió de la contractació 
 
 <!-- pàgina 4 -->
 
-Y Consell Comarcal
-A del Ripollès
 
 a
 
@@ -229,7 +223,6 @@ jurídics que regulin la relació responsable-encarregat.
 
 <!-- pàgina 5 -->
 
-Y Consell Comarcal
 ad
 
 el Ripollès
@@ -299,8 +292,6 @@ Registre de les activitats de tractament.
 
 <!-- pàgina 6 -->
 
-Y Consell Comarcal
-A del Ripollès
 
 a
 
@@ -361,7 +352,6 @@ inicial de vigència del contracte que es formalitzi, comportarà que a l'ajunta
 
 <!-- pàgina 7 -->
 
-Y Consell Comarcal
 ad
 
 el Ripollès
@@ -413,8 +403,6 @@ conveni.
 
 <!-- pàgina 8 -->
 
-Y Consell Comarcal
-A del Ripollès
 
 - — Acceptar íntegrament el contingut dels plecs de clàusules administratives particulars i
 del plec de prescripcions tècniques, així com de les valoracions efectuades, les
@@ -462,8 +450,6 @@ altres serveis connexos en matèria de protecció de dades.
 
 <!-- pàgina 9 -->
 
-Y Consell Comarcal
-A del Ripollès
 
 b) Amb el certificat d'aquest acord, el Consell Comarcal del Ripollès elaborarà l'expedient per
 a la contractació d'aquest servei. Aquesta contractació la realitzarà de manera agregada amb
@@ -514,8 +500,6 @@ compliment de compromisos, incidències, etc.).
 
 <!-- pàgina 10 -->
 
-Y Consell Comarcal
-A del Ripollès
 
 Així mateix, a través del contracte el Consell Comarcal implantarà sistemes de seguiment i
 supervisió, a fi de garantir-ne el degut compliment i qualitat en l'execució, tals com sistemes
@@ -561,8 +545,6 @@ s'acordés no prorrogar el contracte.
 
 <!-- pàgina 11 -->
 
-Y Consell Comarcal
-A del Ripollès
 
 Així mateix, en cas que l'Ajuntament no vulgui prorrogar el contracte, ho haurà de comunicar
 formalment al Consell Comarcal, com a mínim 4 mesos abans de la data de finalització del
@@ -617,8 +599,6 @@ interpretació, modificació, resolució i efectes.
 
 <!-- pàgina 12 -->
 
-Y Consell Comarcal
-A del Ripollès
 
 a
 

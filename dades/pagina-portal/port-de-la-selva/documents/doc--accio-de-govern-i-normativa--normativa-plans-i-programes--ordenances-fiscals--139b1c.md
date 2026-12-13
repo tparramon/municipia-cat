@@ -82,7 +82,6 @@ S’exceptuen de responsabilitat les adquisicions efectuades en un procediment c
 
 - b) En supòsits de cessament de les activitats, per les obligacions tributàries devengades, que es trobin pendents en la data de cessament, sempre que no haguessin fet el necessari per al seu pagament o haguessin pres mesures causants de la manca de pagament. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 3 -->
 
@@ -116,7 +115,6 @@ La falsedat o inexactitud en la manifestació efectuada constituirà infracció 
 
 - i) Els tractors, remolcs i semiremolcs i maquinària proveïts de la Cartilla d’Inspecció Agrícola. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 4 -->
 
@@ -150,7 +148,6 @@ Les exempcions sol·licitades amb posterioritat al meritament de l’impost, ref
 |De 12 fins a 15,99 cavalls fiscals|132,94|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 5 -->
 
@@ -191,7 +188,6 @@ Llevat de determinació legal en contra, per a la determinació de les diverses 
 
 ## **Article 7è. Període impositiu i acreditament de l’impost** 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 6 -->
 
@@ -247,7 +243,6 @@ Les modificacions del padró es fonamentaran en les dades del Registre Públic d
 
 1. Els gestors administratius podran actuar com a col·laboradors socials de l’ajuntament, a l’empara del que preveu l’article 92 de la Llei general tributària. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 8 -->
 
@@ -271,5 +266,4 @@ Així mateix, la quantia i l’abast del benefici fiscal seran, per a cada exerc
 
 Les modificacions produïdes per Llei de Pressupostos Generals de l’Estat o altra norma de rang legal que afectin a qualsevol element d’aquest impost seran d’aplicació automàtica dins l’àmbit d’aquesta Ordenança. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 

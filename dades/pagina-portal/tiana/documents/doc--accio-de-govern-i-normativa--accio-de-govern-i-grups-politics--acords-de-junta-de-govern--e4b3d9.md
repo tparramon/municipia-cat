@@ -54,7 +54,6 @@ Assisteix també la interventora accidental Sra. Àngels Ros Artea.
 
 <!-- pàgina 2 -->
 
-JGL040924 
 
 **<mark>14.- EXPEDIENT 2522/2024. SOL·LICITUD SUBVENCIÓ AL DEPARTAMENT D'INTERIOR, SERVEI CATALÀ DE TRÀNSIT. 15.- EXPEDIENT 1238/2023. CONTRACTACIÓ MIXTA DEL SUBMINISTRAMENT D'UN SOFTWARE DE GESTIÓ POLICIAL I DEL SERVEI D'IMPLANTACIÓ I MANTENIMENT PER A LA POLICIA LOCAL DE TIANA</mark>** 
 
@@ -168,7 +167,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 5 -->
 
-JGL040924 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 , de 20 de juny, que atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -202,7 +200,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 6 -->
 
-JGL040924 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 17 d’octubre de 2023.</mark> 
 
@@ -236,7 +233,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 7 -->
 
-JGL040924 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -274,7 +270,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 8 -->
 
-JGL040924 
 
 ## **<mark>Fonaments de dret</mark>** 
 
@@ -306,7 +301,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 9 -->
 
-JGL040924 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -342,7 +336,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL040924 
 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 28 d’agost de 2024, obrant a l’expedient.</mark> 
@@ -379,7 +372,6 @@ JGL040924
 
 <!-- pàgina 11 -->
 
-JGL040924 
 
 <mark>Vista la proposta presentada per l’empresa LA CUINA DE CAN VILARÓ, SL  (A. A. V. ) obrant a l’expedient.</mark> 
 
@@ -415,7 +407,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 12 -->
 
-JGL040924 
 
 <mark>Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48010 del pressupost vigent, "Ajuts Socials", una despesa de 150,00 euros en concepte d’ajut per tractament terapèutic, a A. G. M.  amb DNI xxx85.74xx.</mark> 
 
@@ -447,7 +438,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 13 -->
 
-JGL040924 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -471,7 +461,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 14 -->
 
-JGL040924 
 
 <mark>anualitat cadascuna:</mark> 
 
@@ -498,7 +487,6 @@ JGL040924
 
 <!-- pàgina 15 -->
 
-JGL040924 
 
 <mark>amb els plecs de prescripcions tècniques particulars i la memòria justificativa de la necessitat del contracte, hauran de regir el present contracte.</mark> 
 
@@ -538,7 +526,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 16 -->
 
-JGL040924 
 
 <mark>de 04/07/2024 a les 11:17:28 h</mark> 
 
@@ -576,7 +563,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 17 -->
 
-JGL040924 
 
 
    - <mark>”Conveni Fundació Projecte Home”</mark> 
@@ -657,7 +643,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 19 -->
 
-JGL040924 
 
 ## **<mark>Tiana per a l’any 2024 Reunits</mark>** 
 
@@ -813,7 +798,6 @@ JGL040924
 
 <!-- pàgina 23 -->
 
-JGL040924 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -959,7 +943,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 27 -->
 
-JGL040924 
 
 ## **<mark>20.- EXPEDIENT 2568/2024. AUTORITZACIÓ INSTAL·LACIÓ BARRES DE BAR FESTA MAJOR AL PARC DE L'ANTIC CAMP DE FUTBOL.</mark>** 
 
@@ -997,7 +980,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 28 -->
 
-JGL040924 
 
 <mark>Vist l’informe d’inici d’expedient de data 29 d’agost pel subministració cabines sanitàries Festa Major 2024.</mark> 
 
@@ -1031,7 +1013,6 @@ JGL040924
 
 <!-- pàgina 29 -->
 
-JGL040924 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -1065,7 +1046,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 30 -->
 
-JGL040924 
 
 <mark>Tercer. Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -1101,7 +1081,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 31 -->
 
-JGL040924 
 
 <mark>Segon. Autoritzar i disposar una despesa per import de 16.309,83 euros (Preu: 13.479,20 euros + 21% d’IVA: 2.830,63 euros), a favor de BARCELONA TRESCENTS SEIXANTA GRAUS,SL. , amb CIF B66279852, amb càrrec a l’aplicació pressupostària de despesa 3340 22706 “SERVEIS TÈCNICS - ACTES AJUNTAMENT” de l’exercici vigent.</mark> 
 

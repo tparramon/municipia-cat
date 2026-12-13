@@ -44,7 +44,6 @@ JGL141222
 
 <!-- pàgina 2 -->
 
-JGL141222 
 
 **<mark>8.- EXPEDIENT 3305/2022. DESPESA ADQUISICIÓ CLAUS ACCÉS A LA SALA ALBENIZ.</mark>** 
 
@@ -79,7 +78,6 @@ JGL141222
 
 <!-- pàgina 3 -->
 
-JGL141222 
 
 <mark>d’intervenció. (Exp. 3322/2022).</mark> 
 
@@ -113,7 +111,6 @@ JGL141222
 
 <!-- pàgina 4 -->
 
-JGL141222 
 
 <mark>obrant a l’expedient.</mark> 
 
@@ -143,7 +140,6 @@ JGL141222
 
 <!-- pàgina 5 -->
 
-JGL141222 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -173,7 +169,6 @@ JGL141222
 
 <!-- pàgina 6 -->
 
-JGL141222 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte menor per a la contractació de dues persones per al control d’accés a la festa de cap d’any, a favor de, PROTECTA CONTROL 2005 S.L per un import 405 euros més 85.05 euros  en concepte d’IVA, de conformitat amb l’oferta presentada per registre en 2022-E-RC-5084 i en data 29/11/2022 .</mark> 
 
@@ -231,7 +226,6 @@ JGL141222
 
 <!-- pàgina 8 -->
 
-JGL141222 
 
 <mark>De conformitat amb els informes tècnics que consten a l'expedient, s'acorda:</mark> 
 
@@ -263,7 +257,6 @@ JGL141222
 
 <!-- pàgina 9 -->
 
-JGL141222 
 
 <mark>d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -291,7 +284,6 @@ JGL141222
 
 <!-- pàgina 10 -->
 
-JGL141222 
 
 <mark>Vista la proposta presentada per Ambitec Servicios Ambientales S.A.U., obrant a l’expedient.</mark> 
 
@@ -319,7 +311,6 @@ JGL141222
 
 <!-- pàgina 11 -->
 
-JGL141222 
 
 <mark>3422 63200 de l’exercici 2022.</mark> 
 
@@ -354,7 +345,6 @@ JGL141222
 
 <!-- pàgina 12 -->
 
-JGL141222 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -382,7 +372,6 @@ JGL141222
 
 <!-- pàgina 13 -->
 
-JGL141222 
 
 - Autoritzar i disposar la despesa relativa a l’aportació econòmica prevista al conveni, d’import 5.000 euros,  a càrrec de l’aplicació pressupostària 2310-48001 “Subvenció Entitats Socials”. 
 
@@ -414,7 +403,6 @@ JGL141222
 
 <!-- pàgina 14 -->
 
-JGL141222 
 
 <mark>obrant a l’expedient.</mark> 
 
@@ -444,7 +432,6 @@ JGL141222
 
 <!-- pàgina 15 -->
 
-JGL141222 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 

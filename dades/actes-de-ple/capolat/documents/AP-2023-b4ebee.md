@@ -89,7 +89,6 @@ A continuació es dona compte dels següents decrets d’alcaldia que s’han di
 
 Es sotmet a aprovació i queda aprovada per la regidora Rosa M. Ollé i per l’Alcaldessa, Mireia Besora Sans. 
 
-CODI DE L’EXPEDIENT: 209  NOM DE L’EXPEDIENT: 2023_209_PLE ORDINARI 19.12.2023
 
 <!-- pàgina 3 -->
 
@@ -115,7 +114,6 @@ Atès que, l'Ajuntament Ple en sessió ordinària celebrat el dia 15 de febrer d
 
 Vista la memòria de modificació no substancial, redactada per l’Enginyer Joaquim Macià Roset, Graduat en Enginyeria, col·legiat número 14.241, com a director de l’obra “Projecte constructiu de nou pou de captació d’aigua per a l’abastament del nucli de Coforb”. 
 
-CODI DE L’EXPEDIENT: 209  NOM DE L’EXPEDIENT: 2023_209_PLE ORDINARI 19.12.2023
 
 <!-- pàgina 4 -->
 
@@ -149,7 +147,6 @@ Es sotmet a votació i queda aprovat per la regidora Rosa M. Ollé Santaulàlia 
 
 **PROPOSTA APROVACIÓ CONVENI MARC INTERADMINISTRATIU DE COL·LABORACIÓ ENTRE EL CONSELL COMARCAL DEL BERGUEDÀ I ELS AJUNTAMENTS DE LA COMARCA PER A L’ORGANITZACIÓ I FINANÇAMENT EN MATÈRIA DE SERVEIS SOCIALS I ALTRES PROGRAMES RELATIUS AL BENESTAR SOCIAL 2023-2025** 
 
-CODI DE L’EXPEDIENT: 209  NOM DE L’EXPEDIENT: 2023_209_PLE ORDINARI 19.12.2023
 
 <!-- pàgina 5 -->
 
@@ -183,7 +180,6 @@ _Es proposa al Ple,_
 
 **SEGON.** Facultar àmpliament a la Sra. Alcaldessa per a l’execució del present acord.” 
 
-CODI DE L’EXPEDIENT: 209  NOM DE L’EXPEDIENT: 2023_209_PLE ORDINARI 19.12.2023
 
 <!-- pàgina 6 -->
 
@@ -217,7 +213,6 @@ _Es proposa al Ple,_
 
 _Es sotmet a votació i queda aprovat per la regidora Rosa M. Ollé Santaulàlia i per l’Alcaldessa, Mireia Besora Sans._ 
 
-CODI DE L’EXPEDIENT: 209  NOM DE L’EXPEDIENT: 2023_209_PLE ORDINARI 19.12.2023
 
 <!-- pàgina 7 -->
 
@@ -243,7 +238,6 @@ Els béns i drets afectes per la servitud figuren relacionats en un annex a aque
 
 e) El document en què es determinen les fases d'execució, que poden ser consecutives, dels treballs que cal efectuar per complir les obligacions establertes per l'article 3 de la LPIF, tant pel que fa al termini en què s'han de dur a terme com respecte de l'àmbit territorial afectat. 
 
-CODI DE L’EXPEDIENT: 209  NOM DE L’EXPEDIENT: 2023_209_PLE ORDINARI 19.12.2023
 
 <!-- pàgina 8 -->
 
@@ -277,7 +271,6 @@ _Es sotmet a votació i queda aprovat per la regidora Rosa M. Ollé Santaulàlia
 
 # **<u>9.- ASSUMPTES SOBREVINGUTS</u>** 
 
-CODI DE L’EXPEDIENT: 209  NOM DE L’EXPEDIENT: 2023_209_PLE ORDINARI 19.12.2023
 
 <!-- pàgina 9 -->
 
@@ -289,4 +282,3 @@ No hi ha precs i preguntes rellevants que hagin de constar en acta de Ple.
 
 I sense més assumptes a tractar, s’aixeca la sessió sent les 19:30 hores, del que jo certifico. 
 
-CODI DE L’EXPEDIENT: 209  NOM DE L’EXPEDIENT: 2023_209_PLE ORDINARI 19.12.2023

@@ -81,7 +81,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 L'article 199 del mateix Decret Legislatiu de la Llei d'Urbanisme, determina que:
 Article 199.- Procediment de protecció de la legalitat urbanística.
@@ -152,7 +151,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 L'article 116 del mateix Decret determina que:
 
@@ -223,7 +221,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Tercer.- Ordenar la suspensió immediata de les obres que s'estan realitzant a FR
 

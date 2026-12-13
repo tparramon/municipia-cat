@@ -84,7 +84,6 @@ Pl. Escoles, 10 – Telèfon  973 124004  Fax 973 124140 – 25177  Bellaguarda 
 |||322.811,11|
 
 
-Pl. Escoles, 10 – Telèfon  973 124004  Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.cat
 
 <!-- pàgina 3 -->
 
@@ -128,7 +127,6 @@ Pl. Escoles, 10 – Telèfon  973 124004  Fax 973 124140 – 25177  Bellaguarda 
 ||Material ferreteria|860,44|
 
 
-Pl. Escoles, 10 – Telèfon  973 124004  Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.cat
 
 <!-- pàgina 4 -->
 

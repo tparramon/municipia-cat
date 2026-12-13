@@ -60,7 +60,6 @@ L’acta de la sessió anterior ha estat distribuïda entre els membres del ple 
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>DECRET NÚM. 97 de 2 d’octubre de 2015. Mitjançant el qual es resol concedir a la societat</u> C.-C. S.L. la  llicència  sol·licitada, d’ACTIVITATS RECREATIVES amb emplaçament a carrer del Pi, 4 amb les dades amb una sèrie de condicionants fixats a l’informe ambiental. 
@@ -87,7 +86,6 @@ _<u>AJUNTAMENT DE FORADADA</u>_
 
 <!-- pàgina 3 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 propietat de l’Ajuntament, tan sols mentre duri la recol·lecció de les cebes en la parcel.la 16 del polígon 502 i per un període màxim de 40 dies; denegar qualsevol altra autorització que superi el termini esmentat, supeditant-la sempre a la presentació d’una nova sol·licitud al registre municipal, especificant el motiu i termini de l’actuació; així com condicionar aquest permís a què es deixi la finca en les mateixes condicions en què s’ha trobat i no s’alteri el seu estat de conservació. 
@@ -118,7 +116,6 @@ Es sotmet a votació i s’aprova per UNANIMITAT de QUATRE VOTS A FAVOR dels reg
 
 <!-- pàgina 4 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 # **4. APROVAR LA MODIFICACIÓ DE L’ORDENANÇA REGULADORA DE LA TAXA D’ESCOMBRARIES PER A L’ANUALITAT 2016 I SEGÜENTS.** 
@@ -194,7 +191,6 @@ El text de l’article que es modifica és el següent:
 
 <!-- pàgina 6 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 # <u>Article 6è. Quota tributària</u> 
@@ -245,7 +241,6 @@ Considerant que el passat dia 26 d’octubre de 2015, es va emetre informe jurí
 
 <!-- pàgina 7 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 informe econòmic amb les conseqüències de la supressió de la taxa. 
@@ -280,7 +275,6 @@ Per tot això, PROPOSO AL PLE l’adopció dels següents:
 
 <!-- pàgina 8 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 El text de l’article que es modifica és el següent: 
@@ -323,7 +317,6 @@ SEGON. Exposar al públic l’anterior acord mitjançant un anunci que s’inser
 
 <!-- pàgina 9 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 qual els interessats podran examinar l’expedient i presentar les al·legacions que creguin oportunes.. 
@@ -358,7 +351,6 @@ _En municipis de més de 20.000 habitants, una cada mes. En municipis amb poblac
 
 <!-- pàgina 10 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 _En el mateix sentit, l’article 98 del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text refós de la Llei municipal i de règim local de Catalunya._ 

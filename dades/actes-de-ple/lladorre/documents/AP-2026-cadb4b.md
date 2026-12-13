@@ -112,7 +112,6 @@ D’acord amb el disposat amb l’article 2 i següents de dita ordenança, podr
 
 **Ajuntament de Lladorre** 
 
-Carrer Únic S/N, LLADORRE. 25576 (Lleida). Tel. 973623000. Fax: 973623052
 
 <!-- pàgina 3 -->
 
@@ -151,7 +150,6 @@ Vist que l'obligació econòmica pendent es considera indegudament adquirida per
 
 **Ajuntament de Lladorre** 
 
-Carrer Únic S/N, LLADORRE. 25576 (Lleida). Tel. 973623000. Fax: 973623052
 
 <!-- pàgina 4 -->
 
@@ -199,7 +197,6 @@ policia local.
 
 **Ajuntament de Lladorre** 
 
-Carrer Únic S/N, LLADORRE. 25576 (Lleida). Tel. 973623000. Fax: 973623052
 
 <!-- pàgina 5 -->
 
@@ -242,7 +239,6 @@ A la vista dels següents antecedents:
 
 **Ajuntament de Lladorre** 
 
-Carrer Únic S/N, LLADORRE. 25576 (Lleida). Tel. 973623000. Fax: 973623052
 
 <!-- pàgina 6 -->
 
@@ -286,7 +282,6 @@ Vista la proposta de resolució PR/2026/53 de 24 / d’abril / 2026.
 
 **Ajuntament de Lladorre** 
 
-Carrer Únic S/N, LLADORRE. 25576 (Lleida). Tel. 973623000. Fax: 973623052
 
 <!-- pàgina 7 -->
 
@@ -328,7 +323,6 @@ _És necessari que un regidor de l’ajuntament, propietari aquest de la totalit
 
 **Ajuntament de Lladorre** 
 
-Carrer Únic S/N, LLADORRE. 25576 (Lleida). Tel. 973623000. Fax: 973623052
 
 <!-- pàgina 8 -->
 
@@ -362,7 +356,6 @@ _CINQUÈ . Notificar aquest Acord als interessats i al Servei de personal i inte
 
 **Ajuntament de Lladorre** 
 
-Carrer Únic S/N, LLADORRE. 25576 (Lleida). Tel. 973623000. Fax: 973623052
 
 <!-- pàgina 9 -->
 
@@ -390,4 +383,3 @@ El Sr. Alcalde dona compte dels Decrets des del 2026-0033 al 2026-0089
 
 **Ajuntament de Lladorre** 
 
-Carrer Únic S/N, LLADORRE. 25576 (Lleida). Tel. 973623000. Fax: 973623052

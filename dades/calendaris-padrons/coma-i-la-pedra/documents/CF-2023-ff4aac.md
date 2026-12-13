@@ -54,11 +54,9 @@ Administració Local
 
 <!-- pàgina 2 -->
 
-Número 39 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Divendres, 24 de febrer de 2023 
 
 
 |Ajuntament d’Alcanó|Festes|2023 001|
@@ -113,17 +111,14 @@ Divendres, 24 de febrer de 2023
 |Ajuntament de Tarrés|Abast. aigua|2022 003|
 
 
-Administració Local 
 
 85
 
 <!-- pàgina 3 -->
 
-Número 39 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Divendres, 24 de febrer de 2023 
 
 
 |Ajuntament de Tarrés|Abast. aigua|2022 002|
@@ -173,17 +168,14 @@ De conformitat amb allò que preveu l’article 36 del Reial Decret 939/2005, de
 
 En qualsevol de les entitats bancàries col·laboradores següents: 
 
-Administració Local 
 
 86
 
 <!-- pàgina 4 -->
 
-Número 39 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Divendres, 24 de febrer de 2023 
 
 
 Abanca, Banco Santander, Banc Sabadell, Bankinter, BBVA, Bankia, Caixabank, Caja Rural Burgos, Segovia i Castelldans, Caixa Guissona, Caja Rural de Aragón, Deutsche Bank, Ibercaja, Kutxabanc, Unicaja Banco. 
@@ -204,6 +196,5 @@ El president, Joan Talarn i Gilabert
 
 Digitally signed by e- BOP Date: 2023.02.23 11:16:37 CET Reason: Location: es_ca 
 
-Administració Local 
 
 87

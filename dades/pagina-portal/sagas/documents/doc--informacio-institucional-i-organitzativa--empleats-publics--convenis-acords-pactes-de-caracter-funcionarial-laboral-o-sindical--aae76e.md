@@ -66,9 +66,7 @@ https://www.gencat.cat/dogc
 
 2/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -108,19 +106,14 @@ La Comissió paritària local de seguiment
 
 2. En el cas que les parts de la Comissió paritària local de seguiment no es posin d'acord sobre qualsevol qüestió que afecti la interpretació o aplicació d'aquest Acord, formularan una consulta a la Comissió paritària general de seguiment, que resoldrà sobre l'objecte de la consulta en el termini màxim d'un mes. La decisió de la Comissió paritària general de seguiment serà vinculant per a les parts un cop els hi sigui comunicada. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -162,19 +155,14 @@ Les entitats definides a l'article 1 d'aquest Acord se sotmeten, amb caràcter p
 
 L'organització del treball 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -210,19 +198,14 @@ Les hores de la borsa seran recuperables dins del període de tres mesos des de 
 
 Si l'empleat públic causa baixa en l'ens adherit, les hores no gaudides de la borsa no seran objecte de cap mena de compensació. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -272,19 +255,14 @@ Les modalitats de dedicació no ordinàries
 
 a) Major dedicació: és l'establerta per a aquells llocs de treball en què existeix una variació de la dedicació en termes quantitatius, coneguda i planificada, i que consisteix en la realització d'una jornada setmanal superior a 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 6 -->
 
 6/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -326,19 +304,14 @@ Les hores realitzades fora de la jornada
 
 3. Excepte en aquells casos d'extraordinària i urgent necessitat o de força major, amb caràcter preceptiu i amb 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 7 -->
 
 7/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -384,19 +357,14 @@ El descans diari i interdiari
 
 3. Qualsevol que sigui el règim d'organització del treball, entre el finiment d'una jornada i el començament de la següent, com a mínim, hi haurà 12 hores. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 8 -->
 
 8/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -440,19 +408,14 @@ Aquests dies es podran gaudir des de l'endemà al de compliment dels corresponen
 
 7. Els dies de vacances, els derivats dels permisos per conciliació de la vida personal, familiar i laboral, i per raó de violència de gènere, i els dies d'assumptes personals es poden acumular sempre que ho permetin les 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 9 -->
 
 9/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -498,19 +461,14 @@ Els permisos i llicències
 
 a) Permís per a assumptes propis: és de sis dies per cada any complet de servei o la part proporcional que 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 10 -->
 
 10/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -546,19 +504,14 @@ Aquest permís podrà gaudir-se a jornada completa o a temps parcial, quan les n
 
 En els casos de part prematur i en aquells en què, per qualsevol altra causa, el nounat hagi de romandre hospitalitzat a continuació del part, aquest permís s'ampliarà en tants dies com el nounat es trobi hospitalitzat, amb un màxim de tretze setmanes addicionals. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 11 -->
 
 11/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -594,19 +547,14 @@ Aquest permís podrà distribuir-se pel progenitor que vagi a gaudir del mateix 
 
 En el cas que tots dos progenitors treballin i transcorregudes les sis primeres setmanes, el període de gaudi d'aquest permís podrà dur-se a terme de manera interrompuda dins dels dotze mesos a comptar o bé des del naixement del fill o filla, o bé des de la resolució judicial per la qual es constitueix l'adopció o bé de la decisió 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 12 -->
 
 12/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -638,19 +586,14 @@ Aquestes mesures seran adoptades i mantingudes en el temps en tant que resultin 
 
 2. En els casos dels permisos previstos en els apartats a), c), i d) el temps transcorregut durant el gaudi d'aquests permisos es computarà com de servei efectiu amb caràcter general, garantint-se la plenitud de drets econòmics de la funcionària i, si escau, de l'altre progenitor funcionari, durant tot el període de durada del permís, i, si escau, durant els períodes posteriors al gaudi d'aquest, si d'acord amb la normativa aplicable, el 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 13 -->
 
 13/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -692,19 +635,14 @@ Les reduccions de jornada
 
 #### Article 28 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 14 -->
 
 14/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -748,19 +686,14 @@ La reducció de jornada per discapacitat legalment reconeguda
 
 1. Els empleats públics amb discapacitat legalment reconeguda que, per aquest motiu, han de rebre tractament 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 15 -->
 
 15/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -802,19 +735,14 @@ Les excedències
 
 7. En el cas d'excedència voluntària per raó de violència de gènere, l'Administració ha de notificar a la persona afectada, amb un mes d'antelació, que fineix l'excedència i que disposa d'un mes, a comptar des del finiment de l'excedència, per a demanar-ne l'ampliació o per a reincorporar-se. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 16 -->
 
 16/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -858,19 +786,14 @@ L'excedència voluntària per violència de gènere
 
 2. Durant els sis primers mesos, tindran dret a la reserva del lloc de treball que ocupessin; aquest període és computable als efectes d'antiguitat, carrera i drets del règim de Seguretat Social aplicable. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 17 -->
 
 17/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -912,19 +835,14 @@ El règim retributiu
 
 2. Mentre no es desenvolupi la legislació bàsica recollida al Capítol III -dels drets retributius- del Títol III de la Llei 7/2007 de 12, d'abril, de l'Estatut bàsic de l'empleat públic, l'estructura i el règim de les retribucions seran els establerts per la normativa aplicable a la funció pública local i, en particular, els que resulten del Reial decret 861/1986, de retribucions dels funcionaris de l'Administració local i del Decret 214/1990, pel qual s'aprova el Reglament de personal al servei de les entitats locals. En el cas que, durant la vigència d'aquest Acord, es modifiqui el sistema de retribucions, es duran a terme les adaptacions necessàries al nou marc normatiu vigent. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 18 -->
 
 18/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -962,19 +880,14 @@ Aquests intervals comprenen tota l'escala possible entre el nivell inicial o de 
 
 b) Complement específic: està destinat a retribuir les condicions particulars d'algun lloc de treball atenent l'especial dificultat tècnica, el grau de dedicació, la responsabilitat, la incompatibilitat o les condicions en què es desenvolupa el treball (perillositat o penositat). Aquest complement ve determinat per la valoració de llocs de treball que acompanya la relació de llocs de treball i ha de figurar a la relació de llocs de treball en el moment de la creació del lloc de treball. Aquest complement és de caràcter funcional i la seva percepció dependrà exclusivament de l'exercici de l'activitat professional en funció del lloc de treball assignat i que es produeixin efectivament les condicions de treball peculiars que comporten l'assignació del subfactor corresponent 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 19 -->
 
 19/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -1012,19 +925,14 @@ Les retribucions en situació de malaltia
 
 4. L'ens local adherit dissenyarà un pla de control de l'absentisme, que publicarà al portal de transparència. També publicarà en aquest mitjà, cada sis mesos, les dades relatives a l'absentisme, classificats per causa. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 20 -->
 
 20/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -1064,19 +972,14 @@ La selecció i l'accés
 
 2. Amb caràcter general, l'accés es farà pel sistema de concurs oposició, excepte per als grups Agrupació professional, que serà concurs. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 21 -->
 
 21/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -1130,19 +1033,14 @@ f) El nivell de classificació.
 
 La plantilla serà la que resulti adequada, en cada moment, per al bon funcionament dels serveis públics que 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 22 -->
 
 22/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -1189,19 +1087,14 @@ El període de prova o de pràctiques
 |Agrupacions professionals|1 mes|
 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 23 -->
 
 23/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -1247,19 +1140,14 @@ Article 54
 
 La formació 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 24 -->
 
 24/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -1295,19 +1183,14 @@ La carrera professional i la promoció professional
 
 2. La carrera professional és el conjunt ordenat d'oportunitats d'ascens i expectatives de progrés professional conforme als principis d'igualtat, mèrit i capacitat. Amb aquest objecte, les entitats definides a l'article 1 d'aquest Acord han de promoure l'actualització i perfeccionament de la qualificació professional dels seus empleats públics. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 25 -->
 
 25/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -1347,19 +1230,14 @@ La promoció interna i el seu accés
 
 6. L'adscripció a les vacants existents dels empleats públics, que accedeixin pel sistema de promoció interna a una altra escala, s'efectuarà conforme a les preferències que aquells manifestin, segons l'ordre amb el qual figurin en la classificació definitiva del procés selectiu i sempre que reuneixin els requisits establerts per a la seva cobertura segons l'instrument d'ordenació de recursos humans de què disposin les entitats definides a l'article 1 d'aquest Acord. En tot cas, per a l'elecció de destinacions, tindran preferència sobre aquells aspirants que provinguin del torn lliure en la respectiva convocatòria. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 26 -->
 
 26/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -1415,19 +1293,14 @@ b) Tota actuació que suposi discriminació per raó d'origen racial o ètnic, r
 
 c) L'abandonament del servei, així com no fer-se càrrec voluntàriament de les tasques o funcions que tenen 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 27 -->
 
 27/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -1489,19 +1362,14 @@ h) La intervenció en un procediment administratiu havent-hi motius d'abstenció
 
 i) La negativa a acomplir tasques que li són ordenades pels superiors per satisfer necessitats de compliment urgent. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 28 -->
 
 28/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -1561,19 +1429,14 @@ d) Trasllat forçós, amb o sense canvi de localitat de residència, pel períod
 
 e) Demèrit, que consistirà en la penalització a efectes de carrera, promoció o mobilitat voluntària. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 29 -->
 
 29/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -1619,19 +1482,14 @@ El procediment disciplinari i les mesures provisionals
 
 #### Capítol II 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 30 -->
 
 30/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -1683,19 +1541,14 @@ El contingut i fases del Pla d'igualtat
 
 1. El Pla d'igualtat és un conjunt ordenat de mesures, adoptades després de fer un diagnòstic de situació, tendents a assolir la igualtat de tracte i d'oportunitats entre dones i homes, i a eliminar la discriminació per raó 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 31 -->
 
 31/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -1745,19 +1598,14 @@ c) Rebre la informació que li remeti el seu sindicat.
 
 2. El nombre de delegats sindicals per cada secció sindical dels sindicats que hagin obtingut el 10 per 100 dels vots en l'elecció a l'òrgan corresponent de representació legal dels empleats públics es determinarà segons 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 32 -->
 
 32/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -1801,19 +1649,14 @@ d) Les seccions sindicals gestionaran una borsa d'hores amb el crèdit horari de
 
 Les mesures de protecció del dret 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 33 -->
 
 33/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -1856,19 +1699,14 @@ El dret de reunió
 |Més de 250|30|
 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 34 -->
 
 34/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -1914,19 +1752,14 @@ b) Coordinar les actuacions dels diferents serveis municipals amb el servei de p
 
 c) Promoure la seguretat i salut dels empleats públics mitjançant l'aplicació de mesures i el desenvolupament de les activitats necessàries per a la prevenció dels riscos derivats del treball, desenvolupant els principis 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 35 -->
 
 35/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -1974,19 +1807,14 @@ Les obligacions específiques en matèria de prevenció de riscos laborals
 
 - L'organització proporcionarà al personal al seu servei la formació necessària per a la correcta prevenció de riscos del seu lloc de treball, preferentment en el mateix centre de treball. S'utilitzarà una metodologia pràctica i es buscarà la implicació activa de l'empleat públic en la prevenció. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 36 -->
 
 36/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -2016,19 +1844,14 @@ La coordinació de les activitats preventives
 
 3. Quan les entitats definides a l'article 1 d'aquest Acord contractin o subcontractin obres o serveis que es duguin a terme en els seus centres de treball, requeriran l'obligatorietat de complir totes i cada una de les condicions que garanteixin la seguretat i salut dels empleats públics, com també dels treballadors de les empreses contractades o subcontractades. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 37 -->
 
 37/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -2076,19 +1899,14 @@ d) Ser informats per les entitats definides a l'article 1 d'aquest Acord sobre e
 
 e) Rebre, de les entitats definides a l'article 1 d'aquest Acord, les informacions que hagin obtingut de les persones o els òrgans encarregats de les activitats de protecció i prevenció, com també dels organismes competents per a la seguretat a la salut del personal, sense perjudici del que disposa l'article 40 de la Llei 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 38 -->
 
 38/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -2132,19 +1950,14 @@ Aquesta modalitat de prestació de serveis serà aplicable a tots els empleats p
 
 1. Es poden acollir, voluntàriament, a aquesta modalitat de prestació de serveis, amb caràcter general, tots els empleats públics que ocupen llocs de treball les funcions dels quals es poden portar a terme a distància, fora 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 39 -->
 
 39/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -2196,19 +2009,14 @@ h) El personal que de manera interina o temporal hagi estat seleccionat en el ma
 
 i) Els contractes en pràctiques i el contractes per a la formació i l'aprenentatge no admeten acord en 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 40 -->
 
 40/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -2252,19 +2060,14 @@ e) Tindrà una duració mínima d'un any, si bé podrà ser objecte de pròrrogu
 
 f) La prestació de serveis en la modalitat de teletreball està vinculada a les tasques pròpies de cada lloc de treball o al projecte o activitat a executar i no a la persona, per la qual cosa en cas de canvi de lloc de treball, programa o activitat, caldrà iniciar novament procedir a autoritzar la prestació de serveis en la modalitat de 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 41 -->
 
 41/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -2304,19 +2107,14 @@ h) Deure de realitzar, amb anterioritat a l'inici del teletreball, la formació 
 
 Mitjançant la negociació col·lectiva, s'establiran mecanismes de compensació per a fer font a les despeses de 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 42 -->
 
 42/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -2354,19 +2152,14 @@ En el cas que concorrin causes de funcionament deficient dels equips informàtic
 
 7. La persona teletreballadora rebrà formació sobre un ús adequat i segur de les eines informàtiques. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 43 -->
 
 43/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -2406,19 +2199,14 @@ d) Règim de control i seguiment periòdic dels objectius del treball i avaluaci
 
 2. L'ens local o ens instrumental podrà adoptar les mesures de control, que consideri oportunes, per a verificar el compliment per la persona teletreballadora de les seves obligacions i deures laborals, guardant la proporcionalitat necessària i el respecte a la dignitat, privacitat i intimitat de l'empleat públic. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 44 -->
 
 44/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -2454,19 +2242,14 @@ La jornada setmanal en règim de teletreball admet una flexibilitat total, respe
 
 La prestació de serveis en la modalitat de teletreball no comporta una especial dedicació horària, sinó una flexibilitat de la jornada i en els horaris ordinaris. Tanmateix, l'ens local o ens instrumental fixarà uns períodes mínims d'interconnexió per la realització del treball que seran coincidents amb intervals horaris determinats, on les necessitats del servei facin necessari la intercomunicació amb l'administració, i la persona teletreballadora. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 45 -->
 
 45/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -2516,19 +2299,14 @@ d) No superar la formació específica per a la prestació del servei en la moda
 
 5. L'empleat públic podrà renunciar a la prestació del servei en la modalitat de teletreball mitjançant comunicació a l'ens local o instrumental amb una antelació mínima de quinze dies a la data de finalització sol·licitada. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 46 -->
 
 46/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -2578,19 +2356,14 @@ c) Quan es declarin episodis ambientals de contaminació o altres situacions d'e
 
 Als municipis rurals, entenent com a tals els municipis de Catalunya amb una població inferior a 2.000 habitants, per garantir l'atenció presencial a la ciutadania i la seva compatibilitat amb la prestació del servei en la modalitat de teletreball, davant de circumstàncies excepcionals i urgents degudament justificades, es podrà requerir a la persona teletreballadora, tenint en compte les seves circumstàncies personals, que s'incorpori al seu lloc de treball de forma presencial el més aviat possible. En aquests casos, quan la petició d'incorporació de la persona teletreballadora es produeixi iniciada la jornada laboral, el temps que s'inverteixi en el desplaçament al lloc de treball presencial, tindrà la consideració de temps de treball. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 47 -->
 
 47/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -2634,19 +2407,14 @@ Les parts signatàries d'aquest Acord convenen que, en el termini màxim de sis 
 
 Queden derogats la totalitat dels acords, convenis i pactes anteriors, com també quantes instruccions, acords parcials i altres disposicions de caràcter col·lectiu o individual d'igual o inferior rang que puguin oposar-se, ser 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 48 -->
 
 48/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -2666,19 +2434,14 @@ ANNEX 1 - Graus de parentesc.pdf
 
 (23.125.083) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 49 -->
 
 49/49 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8915 - 15.5.2023 
 
 CVE-DOGC-A-23125083-2023 
 
@@ -2688,9 +2451,6 @@ Annex 1: Quadre relatiu als graus de parentesc i afinitat
 <!-- Start of picture text -->
 Col·laterals afins Afins  Consaguinis Col·laterals consanguinis<br>Besavis 3r<br>Padrins 2n<br>Cosins 4t<br>Sogres 1r  Pares 1r<br>Oncles 3r<br>Cònjuge 1r  Persona<br>Fills del  Interessada<br>Cònjuge 1r  Germans 2n<br>Cunyat 2n<br>Nora/gendre 1r  Fills 1r  Nebots 3r<br>Néts 2n<br>Renéts 3r<br>1r grau<br>2n grau<br>3r grau<br>4t grau<br><!-- End of picture text -->
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 

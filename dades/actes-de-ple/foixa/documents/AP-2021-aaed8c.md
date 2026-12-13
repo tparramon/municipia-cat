@@ -58,7 +58,6 @@ Plaça de Foixà, 1 17132 Foixà Tel. 972 76 92 59 Fax. 972 76 71 11 a/e: ajunta
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e6d29256-b7d4-46f3-800d-66aa6c5e245e Origen: Ciutadà Identificador documento original: ES_L01081000_2021_13077671 Data d'impressió: 26/06/2021 19:23:56 Pàgina 2 de 4 
 
-EXPEDIENTE X2021000344 
 
 SIGNATURES 1.- CPISR-1 C Ferran Teixidó Monfort (Secretari - Interventor), 26/06/2021 19:20 2.- CPISR-1 C Josep Oliveras Galí (Alcalde), 26/06/2021 19:22 
 
@@ -85,7 +84,6 @@ En data 2.03.2021 la Mesa de contractació efectua acte d’obertura del sobre 2
 |AGLOMERATS GIRONA,<br>S.A.|122.880,26 €|136.533,64 €|13.653,38 €|
 
 
-Plaça de Foixà, 1 17132 Foixà Tel. 972 76 92 59 Fax. 972 76 71 11 a/e: ajuntament@foixa.cat <u>www.ddgi.cat/foixa</u> 
 
 126
 
@@ -93,7 +91,6 @@ Plaça de Foixà, 1 17132 Foixà Tel. 972 76 92 59 Fax. 972 76 71 11 a/e: ajunta
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e6d29256-b7d4-46f3-800d-66aa6c5e245e Origen: Ciutadà Identificador documento original: ES_L01081000_2021_13077671 Data d'impressió: 26/06/2021 19:23:56 Pàgina 3 de 4 
 
-EXPEDIENTE X2021000344 
 
 ÓRGANO EXPEDIENTE AJUNTAMENT X2021000344 SIGNATURES 1.- CPISR-1 C Ferran Teixidó Monfort (Secretari - Interventor), 26/06/2021 19:20 2.- CPISR-1 C Josep Oliveras Galí (Alcalde), 26/06/2021 19:22 
 
@@ -126,7 +123,6 @@ QUART : Traslladar el present acord als licitadors que han concorregut al proced
 
 127 
 
-Plaça de Foixà, 1 17132 Foixà Tel. 972 76 92 59 Fax. 972 76 71 11 a/e: ajuntament@foixa.cat <u>www.ddgi.cat/foixa</u>
 
 <!-- pàgina 4 -->
 
@@ -134,7 +130,6 @@ Plaça de Foixà, 1 17132 Foixà Tel. 972 76 92 59 Fax. 972 76 71 11 a/e: ajunta
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e6d29256-b7d4-46f3-800d-66aa6c5e245e Origen: Ciutadà Identificador documento original: ES_L01081000_2021_13077671 Data d'impressió: 26/06/2021 19:23:56 Pàgina 4 de 4 
 
-EXPEDIENTE X2021000344 
 
 SIGNATURES 1.- CPISR-1 C Ferran Teixidó Monfort (Secretari - Interventor), 26/06/2021 19:20 2.- CPISR-1 C Josep Oliveras Galí (Alcalde), 26/06/2021 19:22 
 
@@ -147,6 +142,5 @@ L'ALCALDE EL SECRETARI
 
 DILIGENCIA: Per fer constar que la present acta s'ha aprovat per l'Ajuntament en Ple en sessió de data 25.06.2021. En dono fe. El Secretari 
 
-Plaça de Foixà, 1 17132 Foixà Tel. 972 76 92 59 Fax. 972 76 71 11 a/e: ajuntament@foixa.cat <u>www.ddgi.cat/foixa</u> 
 
 128

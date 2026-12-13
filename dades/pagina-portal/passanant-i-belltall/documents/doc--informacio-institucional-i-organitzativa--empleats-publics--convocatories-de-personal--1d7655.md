@@ -88,7 +88,6 @@ Les tasques a desenvolupar en aquesta plaça de conserge, comprendrà les tasque
 
 4.1.- Per prendre part en el procés selectiu els aspirants hauran de reunir els requisits previstos en els punts següents en la data de finalització del termini de presentació de sol·licituds. 
 
-SIGNAT ELECTRÒNICAMENT PER: Magí Ninot Aloy - DNI ** (TCAT) el dia 10/06/2020 a les 19:06:45
 
 <!-- pàgina 3 -->
 
@@ -114,7 +113,6 @@ SIGNAT ELECTRÒNICAMENT PER: Magí Ninot Aloy - DNI ** (TCAT) el dia 10/06/2020 
 
 5.2.- Les sol·licituds per prendre part en el procés de selecció preferentment s'han de presentar per mitjà de la seu electrònica de l’Ajuntament de Passanant i Belltall. www.passanantibelltall.cat –seu electrònica- i s’ha de dirigir a l’Alcalde. S’hi ha d’adjuntar tota la documentació requerida, el model de sol·licitud i el model Annex I. 
 
-SIGNAT ELECTRÒNICAMENT PER: Magí Ninot Aloy - DNI ** (TCAT) el dia 10/06/2020 a les 19:06:45
 
 <!-- pàgina 4 -->
 
@@ -150,7 +148,6 @@ Aquests models estaran disponibles a la pàgina Seu electrònica de l’Ajuntame
 
 a) Experiència: s’acredita amb l’Informe de vida laboral. I a més: Serveis prestats a les Administracions Públiques: mitjançant certificació de l’òrgan competent, amb indicació 
 
-SIGNAT ELECTRÒNICAMENT PER: Magí Ninot Aloy - DNI ** (TCAT) el dia 10/06/2020 a les 19:06:45
 
 <!-- pàgina 5 -->
 
@@ -174,7 +171,6 @@ b) Cursos de formació: fotocòpia de la certificació, amb especificació de l�
 
 6.3.- Les reclamacions presentades es resoldran en els 5 dies següents a la finalització del termini previst per a la seva presentació. L’Alcalde de la corporació o 
 
-SIGNAT ELECTRÒNICAMENT PER: Magí Ninot Aloy - DNI ** (TCAT) el dia 10/06/2020 a les 19:06:45
 
 <!-- pàgina 6 -->
 
@@ -200,7 +196,6 @@ També formarà part del tribunal, amb dret a veu i sense vot un/a assessor/a en
 
 7.4.- L’òrgan de selecció actuarà amb plena autonomia funcional, garantint la legalitat del procés i l’objectivitat de la decisió selectiva. Resoldrà els dubtes que puguin sorgir en aplicació de les presents bases i prendrà els acords necessaris pel manteniment 
 
-SIGNAT ELECTRÒNICAMENT PER: Magí Ninot Aloy - DNI ** (TCAT) el dia 10/06/2020 a les 19:06:45
 
 <!-- pàgina 7 -->
 
@@ -222,7 +217,6 @@ Exercici addicional: Coneixement de la llengua castellana. Consistirà en un exe
 
 Consistirà en les fases següents: 
 
-SIGNAT ELECTRÒNICAMENT PER: Magí Ninot Aloy - DNI ** (TCAT) el dia 10/06/2020 a les 19:06:45
 
 <!-- pàgina 8 -->
 
@@ -270,7 +264,6 @@ Cal presentar còpia dels contractes i la relació de vida laboral.
 
 **Total puntuació màxima ..... 2 punts** 
 
-SIGNAT ELECTRÒNICAMENT PER: Magí Ninot Aloy - DNI ** (TCAT) el dia 10/06/2020 a les 19:06:45
 
 <!-- pàgina 9 -->
 
@@ -292,7 +285,6 @@ SIGNAT ELECTRÒNICAMENT PER: Magí Ninot Aloy - DNI ** (TCAT) el dia 10/06/2020 
 
 10.1 En el termini de 10 dies des de la publicació a la pàgina web municipal, l’aspirant proposat, sense necessitat de requeriment previ, haurà de presentar a l’Ajuntament de Passanant i Belltall la documentació següent: Declaració jurada de no estar inhabilitat per a l’exercici de les funcions públiques ni estar separat mitjançant expedient disciplinari del servei de qualsevol administració pública. (Model ANNEX II). Certificat mèdic oficial acreditatiu de no patir cap malaltia ni defecte físic o psíquic que impossibiliti el desenvolupament de les tasques pròpies de la plaça a cobrir. Declaració de no estar inclòs en cap dels supòsits d’incompatibilitat previstos a la legislació vigent o declaració que se sol·licitarà l’autorització de compatibilitat. 
 
-SIGNAT ELECTRÒNICAMENT PER: Magí Ninot Aloy - DNI ** (TCAT) el dia 10/06/2020 a les 19:06:45
 
 <!-- pàgina 10 -->
 
@@ -312,7 +304,6 @@ SIGNAT ELECTRÒNICAMENT PER: Magí Ninot Aloy - DNI ** (TCAT) el dia 10/06/2020 
 
 11.5 El funcionament d’aquesta borsa es flexible, així, l’ordre de crida de la Borsa de reposició serà per ordre numèric correlatiu de la puntuació obtinguda. Per efectuar l’oferta de treball a la persona aspirant que correspongui, des del Departament de Recursos Humans se li enviarà un correu electrònic amb confirmació de lectura perquè es posi en contacte amb el/la persona responsable d’aquest Servei. 
 
-SIGNAT ELECTRÒNICAMENT PER: Magí Ninot Aloy - DNI ** (TCAT) el dia 10/06/2020 a les 19:06:45
 
 <!-- pàgina 11 -->
 
@@ -342,7 +333,6 @@ La causa de no disponibilitat s’haurà de justificar documentalment en el term
 
 12.- RÈGIM D’IMPUGNACIONS I AL·LEGACIONS. 
 
-SIGNAT ELECTRÒNICAMENT PER: Magí Ninot Aloy - DNI ** (TCAT) el dia 10/06/2020 a les 19:06:45
 
 <!-- pàgina 12 -->
 
@@ -360,7 +350,6 @@ L’assistència dels membres del tribunal es retribuirà d’acord amb el que d
 
 Els actes de l’òrgan de selecció vinculen directament a l’administració convocant, encara que aquesta podrà procedir a la seva revisió de conformitat amb allò que es preveu als articles 106 i 111 de la llei 39/2015, supòsit en el què caldrà practicar de nou les proves o els tràmits afectats per les irregularitats 
 
-SIGNAT ELECTRÒNICAMENT PER: Magí Ninot Aloy - DNI ** (TCAT) el dia 10/06/2020 a les 19:06:45
 
 <!-- pàgina 13 -->
 
@@ -404,7 +393,6 @@ Prendre part en les proves selectives indicades i assumeixo el compromís de jur
 
 - Que reuneixo totes les condicions que s'exigeixen a les bases de la convocatòria, 
 
-SIGNAT ELECTRÒNICAMENT PER: Magí Ninot Aloy - DNI ** (TCAT) el dia 10/06/2020 a les 19:06:45
 
 <!-- pàgina 14 -->
 
@@ -425,7 +413,6 @@ Si la sol·licitud es presenta per mitjans electrònics aquesta documentació s�
 
 # **<u>l·lm. Sr. Alcalde de l'Ajuntament de Passanant i Belltall</u>** 
 
-SIGNAT ELECTRÒNICAMENT PER: Magí Ninot Aloy - DNI ** (TCAT) el dia 10/06/2020 a les 19:06:45
 
 <!-- pàgina 15 -->
 
@@ -455,5 +442,4 @@ Localitat, data
 
 Signatura 
 
-SIGNAT ELECTRÒNICAMENT PER: Magí Ninot Aloy - DNI ** (TCAT) el dia 10/06/2020 a les 19:06:45
 

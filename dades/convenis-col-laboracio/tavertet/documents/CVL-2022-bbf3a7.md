@@ -106,7 +106,6 @@ JOAN CARLES RODRÍGUEZ Il CASADEVALL (27/05/2022 14:15)
 
 <!-- pàgina 2 -->
 
-Consell Comarcal GD d'Osona
 
 7. En general l'aprovació del Pla i l'establiment del règim de cooperació i delegació s'enquadren en la
 Llei 4/1997, de 20 de maig de Protecció Civil de Catalunya, així com en el Decret Legislatiu 2/2003,
@@ -168,17 +167,12 @@ cassos d'emergència, es prioritzarà en funció de l'emergència i dels serveis
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informafèccosona.cat
 
-vnnr.ccosona. cat
 
 <!-- pàgina 3 -->
 
-Consell Comarcal GD d'Osona
 
 b. Correspon a l'Ajuntament de Tavertet
 
@@ -237,17 +231,12 @@ total anual de 625,4 euros, segons el detall de la taula de l'Annex I.
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informafèccosona.cat
 
-vnnr.ccosona. cat
 
 <!-- pàgina 4 -->
 
-Consell Comarcal GD d'Osona
 
 a —L'aportació municipal es farà efectiva anualment dins del primer trimestre de l'any, contra
 liquidació de la tresoreria comarcal.
@@ -303,17 +292,12 @@ DESÈ.- Jurisdicció competent
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informafèccosona.cat
 
-vnnr.ccosona. cat
 
 <!-- pàgina 5 -->
 
-Consell Comarcal GD d'Osona
 
 Les questions litigioses que puguin sorgir de la interpretació i el compliment del present Conveni, es
 aquells casos en que no s'assoleix l'acord entre les parts que l'han formalitzat, seran de coneixement
@@ -346,10 +330,6 @@ certificat electrònic.
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informafèccosona.cat
 
-vnnr.ccosona. cat

@@ -94,9 +94,7 @@ Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 Les sol·licituds per prendre part en el procés de selecció s’han de presentar al Registre General de l’Ajuntament de Sobremunt, dins el termini improrrogable 
 
-Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u>
 
 <!-- pàgina 3 -->
 
@@ -132,9 +130,7 @@ La llista provisional s’elevarà a definitiva, sense necessitat d’una nova p
 
 El president de la corporació estimarà o desestimarà les reclamacions formulades. Si se n’acceptés alguna, es procedirà a notificar –personalment al recurrent en els termes de la Llei 39/2015, i tot seguit, s’esmenarà la llista provisional de persones admeses i excloses i s’exposarà al tauler d’anuncis de l’ajuntament i procedirà a nomenar el tribunal qualificador que serà publicat a la 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> 
 
-Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -172,9 +168,7 @@ Es cridarà les persones en convocatòria única, i si no es presentessin a qual
 
 En benefici del respecte al principi constitucional d’igualtat entre les persones 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> 
 
-Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -206,9 +200,7 @@ Acabada la qualificaci ó́ de tots els exercicis, el Tribunal publicar à̀ la 
 
 Les persones que hagin superat totes les proves formaran part d’una borsa de personal temporal. Aquest personal podr à̀ ser cridat per ordre de puntuaci ó́ i en funci ó́ de la seva disponibilitat, per prestar serveis de forma temporal i per cobrir necessitats 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> 
 
-Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -240,9 +232,7 @@ En el supòsit de consultes fetes per Internet, i per garantir el respecte i la 
 
 Per impugnar aquesta convocatòria, les bases reguladores d'aquest procés 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> 
 
-Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 7 -->
 

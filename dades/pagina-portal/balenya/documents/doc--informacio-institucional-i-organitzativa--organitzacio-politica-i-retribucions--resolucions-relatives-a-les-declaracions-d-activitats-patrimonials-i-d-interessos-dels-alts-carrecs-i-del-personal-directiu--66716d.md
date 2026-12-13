@@ -66,10 +66,7 @@ AJUNTAMENT DE BALENYA
 
 <!-- pàgina 2 -->
 
-DOCUMENT ÒRGAN REFERÈNCIA
-I DOC JUSTIF SECRETARIA 1023-000001-2015
 
-: . la V : .: SIGNATURES
 
 Ge ur de Verificació: faf11052-0629-4d61-3891-12d9007422C7 1 MUX 26/01/2023 09:26
 Identificador document original: ES L01081000 2023 16980372
@@ -161,14 +158,10 @@ Th
 Es
 i
 
-AJUNTAMENT DE BALENYA
 
 <!-- pàgina 3 -->
 
-DOCUMENT ÒRGAN REFERÈNCIA
-I DOC JUSTIF SECRETARIA 1023-000001-2015
 
-: . la V : .: SIGNATURES
 
 Ge ur de Verificació: faf11052-0629-4d61-3891-12d9007422C7 1 MUX 26/01/2023 09:26
 Identificador document original: ES L01081000 2023 16980372
@@ -255,14 +248,12 @@ Th
 Es
 i
 
-AJUNTAMENT DE BALENYA
 
 <!-- pàgina 4 -->
 
 REFERÈNCIA
 
 DOCUMENT ÒRGAN
-I DOC JUSTIF SECRETARIA 1023-000001-2019
 
 : i iú: .J ., . . SIGNATURES
 
@@ -319,5 +310,4 @@ Pàgina 1
 
 Aquest document és una còpia eledrònica autèntica del document original en suport paper.
 
-AJUNTAMENT DE BALENYA
 

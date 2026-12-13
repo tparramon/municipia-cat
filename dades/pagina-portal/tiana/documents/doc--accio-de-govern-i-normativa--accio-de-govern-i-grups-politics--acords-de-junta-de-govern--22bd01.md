@@ -50,7 +50,6 @@ JGL101121
 
 <!-- pàgina 2 -->
 
-JGL101121 
 
 **<mark>---------------------</mark>** 
 
@@ -74,7 +73,6 @@ JGL101121
 
 <!-- pàgina 3 -->
 
-JGL101121 
 
 <mark>20/11/21.(Exp.2968/21).</mark> 
 
@@ -99,7 +97,6 @@ JGL101121
 
 <!-- pàgina 4 -->
 
-JGL101121 
 
 # **Exp. 2311/21** 
 
@@ -127,7 +124,6 @@ Aprovar les següents liquidacions:
 
 <!-- pàgina 5 -->
 
-JGL101121 
 
 <mark>Atès que segon resulta de l’informe dels serveis tècnics de l’Àrea d’Urbanisme,   que consta a l’expedient resta motivada la necessitat de contractar la redacció d’estudis de mobilitat del Carrer Matas i de la Zona de Vessants , s’acorda:</mark> 
 
@@ -150,7 +146,6 @@ JGL101121
 
 <!-- pàgina 6 -->
 
-JGL101121 
 
 <mark>NINA.</mark> 
 
@@ -179,7 +174,6 @@ JGL101121
 
 <!-- pàgina 7 -->
 
-JGL101121 
 
 <mark>de prescripcions tècniques que regiran el contracte de serveis de gestió de l’arbrat viari.</mark> 
 
@@ -207,7 +201,6 @@ JGL101121
 
 <!-- pàgina 8 -->
 
-JGL101121 
 
 <mark>- Taxa per manteniment de cementiri municipal: Del 2 de maig al 5 de juliol</mark> 
 
@@ -233,7 +226,6 @@ El projecte de conservació de la llera i erradicació de flora invasora de la r
 
 <!-- pàgina 9 -->
 
-JGL101121 
 
 El pressupost base de licitació del lot 1, és de 47.651,74 euros i del lot 2, 93.236,71 euros, total 140.888,45 euros. 
 
@@ -259,7 +251,6 @@ Quart.- Facultar l’Alcaldessa perquè subscrigui tots els documents que siguin
 
 <!-- pàgina 10 -->
 
-JGL101121 
 
 
 **<mark>11.- APROVACIÓ INICIAL DEL PROJECTE D’ELIMINACIÓ DE FLORA INVASORA I TREBALLS A LA LLERA DE LA RIERA D’EN FONT.</mark>** 
@@ -282,7 +273,6 @@ JGL101121
 
 <!-- pàgina 11 -->
 
-JGL101121 
 
 <mark>d’eliminació de flora invasora i treballs a la llera de la Riera d’en Font, amb l’objectiu de recuperar l’espai fluvial de la Riera d’en Font, entre la zona de Can Jordana fins a la zona de confluència amb el Torrent dels Grills, millorar la biodiversitat d’aquest espai fluvial i permetre a la ciutadana gaudir d’aquest riera, que degudament diligenciat obra a l’expedient.</mark> 
 

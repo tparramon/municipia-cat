@@ -82,7 +82,6 @@ Esmenes a l’acta de data 7 de setembre de 2018, efectuades pel Sr. Alcalde, en
 
 La Sra. Secretària diu que en el punt segon de l’ordre del dia referent a donar compte del decret d’aprovació de la liquidació del pressupost prorrogat de l’exercici 2017, en el primer punt de la part resolutiva del decret on hi diu “aprovar la liquidació del pressupost prorrogat de l’exercici 7” hi ha de dir “aprovar la liquidació del pressupost prorrogat de l’exercici 2017.” 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -124,7 +123,6 @@ _b) Compleix l'objectiu de deute públic, no obstant, l’Ajuntament està sotm�
 
 _c) Compleix la regla de despesa._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -150,7 +148,6 @@ _Les competències de la comissió especial de comptes s'entenen sens perjudici 
 
 _L’article 101.3 del DL 2/2003, de 28 d’abril pel qual s’aprova el Text refós de la Llei municipal i de règim local de Catalunya disposa que el Compte General i la documentació complementària han d'ésser a disposició dels membres de la comissió, perquè els puguin examinar i consultar, com a mínim quinze dies abans de la primera de les reunions._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -198,7 +195,6 @@ La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Convergència i Un
 
 **Acord:** Aprovar la proposta d’acord que tot seguit es transcriu, 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -220,7 +216,6 @@ _En l’expedient relatiu a l’adopció de model de_ **_control intern simplifi
 
 # **_FONAMENTS DE DRET_** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -240,7 +235,6 @@ _L’Ajuntament de Torà, d’acord amb les xifres de població resultants de la
 
 _L’article 40 del RD 424/2017 estableix que les entitats acollides al règim de control intern simplificat hauran d’exercir la funció interventora, en les seves dues modalitats de règim ordinari i especial de fiscalització i intervenció limitada prèvia, respecte a la gestió econòmica de l’Entitat Local, no sent d’aplicació obligatòria la funció de control financer, sense perjudici de l’aplicació de l’auditoria de comptes en els supòsits previstos en l’article 29.3.A) del mateix RD 424/2017 i d’aquelles actuacions la realització de les quals per l’òrgan interventor deriva d’una obligació legal._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -262,7 +256,6 @@ _En tot cas, de no acordar-se de forma expressa la referida substitució, serà 
 
 **_5.-_** _Els articles 7 i següents del RD 424/2017 estableixen que la funció interventora, que podrà ser exercida com a fiscalització prèvia o com a intervenció prèvia, segons el cas, té per objecte controlar, abans que siguin aprovats, els actes de l’entitat local i dels seus organismes autònoms, sigui quina sigui la seva qualificació, i, en els supòsits en què ho determini la normativa aplicable, els consorcis adscrits, que donen lloc al reconeixement de drets o a la realització de despeses, així com els ingressos i pagaments que se’n derivin, i la inversió o l’aplicació en general dels seus fons públics, amb la finalitat d’assegurar que la seva gestió s’ajusti a les disposicions aplicables en cada cas._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -286,7 +279,6 @@ _S’entén que el crèdit és adequat quan financi obligacions a contreure o na
 
 **_c._** _Els altres aspectes que, per la seva transcendència en el procés de gestió, determini el ple a proposta del president i previ informe de l’òrgan interventor.  A aquests efectes, independentment que el Ple hagi dictat acord o no, es consideren, en tot cas, transcendents en el procés de gestió els aspectes que fixi l’acord de Consell de Ministres vigent respecte l’exercici de la funció interventora en règim de requisits bàsics, en els supòsits que siguin aplicables a les entitats locals, que s’han de comprovar en tots els tipus de despesa que comprèn._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -302,7 +294,6 @@ _En raó dels anteriors antecedents, fonaments de dret, a proposta de l’Alcald
 
 **_SEGON .-_** _Adopció del règim de_ **_fiscalització i intervenció limitada prèvia_** _de requisits bàsics per a l’exercici de la funció interventora sobre despeses i obligacions, en els termes que preveu l’article 13.2 de l’esmentat Reial Decret 424/2017, de 28 d’abril, i respecte dels extrems fixats per l'Acord del Consell de Ministres previst en l'article 152.1 de la Llei 47/2003, de 26 de novembre, General Pressupostària (actualment es consideren, en tot cas, extrems transcendents, i per tant bàsics, els establerts en la Resolució de 2 de Juny de 2008 de la IGAE, per la qual es publica l'Acord del Consell de Ministres de 30 de maig de 2008, per la qual es dóna aplicació a la previsió dels arts. 152 i 147 de la Llei General Pressupostària, respecte a l'exercici de la funció interventora en règim de requisits bàsics, modificada i actualitzada per Resolució de 4 de juliol de 2011 i en la Resolució de 25 de juliol de 2018, de la IGAE, per la qual es publica l’Acord del Consell de Ministres de 20 de juliol de 2018, pel qual es dóna aplicació a la previsió dels articles 152 i 147 de la Llei General Pressupostària, respecte a l’exercici de la funció interventora en règim de requisits_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -338,7 +329,6 @@ _“RESOLUCIÓ D’ALCALDIA NÚM. 146/2018_
 
 _<u>APROVACIÓ DE L’INCREMENT RETRIBUTIU DEL PERSONAL FUNCIONARI I LABORAL DE L’AJUNTAMENT DE TORÀ D’ACORD AMB LA LLEI DE PRESSUPOSTOS GENERALS DE L’ESTAT PER A L’ANY 2018</u>_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -366,7 +356,6 @@ El Sr. Alcalde explica que degut aquests anys de crisi econòmica es van establi
 
 Els regidors entren en un debat en relació als salaris d’algun personal, que potser alguns són baixos per la tipologia de feina que fan. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -394,7 +383,6 @@ _a) En la situació d’incapacitat derivada de contingències comunes: del prim
 
 _b) En la situació d’incapacitat temporal derivada de contingències professionals, la prestació reconeguda per la Seguretat Social, entitat gestora, mútua o empresa col·laboradora autoritzada es complementarà, durant tot el període de durada d’aquesta_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -416,7 +404,6 @@ _1.ª Respecto al personal funcionario incluido en el Régimen General de Seguri
 
 _Atès que aquesta disposició modifica el règim establert a l’article 9 del Reial Decret Llei 20/2012, de 13 de juliol, de mesures per garantir l’estabilitat pressupostària i de foment de la competitivitat, que fixava, en el cas que la incapacitat temporal derivés de contingències comunes, com a límits_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -450,7 +437,6 @@ El Sr. Alcalde explica que es tracta de l’increment de les situacions IT del p
 
 # **II. PART DE CONTROL** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -487,7 +473,6 @@ S’adjunta la relació de decrets pendents de donar-ne compte al Ple:
 
 En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d’abril, pel què s’aprova el text refós de la Llei Municipal i de Règim Local de Catalunya (TRLMRLC), es fa constar que el resum de les intervencions i opinions emeses és el següent: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 17 -->
 
@@ -521,7 +506,6 @@ El Sr. Alcalde diu que la setmana vinent el Sr. M. S trucarà a l’Alcalde de B
 
 - El Sr. Màrius CODINA i CLOSA, regidor no adscrit, felicita a l’equip de govern perquè ha netejat el camí del darrera, també planteja una sèrie de propostes per millorar l’estètica del camí perquè hi ha caixes de difunts. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 18 -->
 
@@ -553,5 +537,4 @@ Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU
 
 Essent les 23:30 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

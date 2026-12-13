@@ -48,7 +48,6 @@ JGL290921
 
 <!-- pàgina 2 -->
 
-JGL290921 
 
 # **<mark>---------------------</mark>** 
 
@@ -72,7 +71,6 @@ JGL290921
 
 <!-- pàgina 3 -->
 
-JGL290921 
 
 <mark>- Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 “Ajuts Socials”, una despesa de 250,00 euros per l'ajut de Casal d'Estiu. (Exp. 2319/21)</mark> 
 
@@ -94,7 +92,6 @@ JGL290921
 
 <!-- pàgina 4 -->
 
-JGL290921 
 
 <mark>xxx, treballs consistents en la reparació de façanes, actuació en cobertes i terrasses, segons projecte presentat.</mark> 
 
@@ -122,7 +119,6 @@ JGL290921
 
 <!-- pàgina 5 -->
 
-JGL290921 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -148,7 +144,6 @@ JGL290921
 
 <!-- pàgina 6 -->
 
-JGL290921 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -176,7 +171,6 @@ JGL290921
 
 <!-- pàgina 7 -->
 
-JGL290921 
 
 <mark>(1% del pressupost).</mark> 
 
@@ -203,7 +197,6 @@ JGL290921
 
 <!-- pàgina 8 -->
 
-JGL290921 
 
 # **<mark>Exp. 2519/21</mark>** 
 
@@ -231,7 +224,6 @@ JGL290921
 
 <!-- pàgina 9 -->
 
-JGL290921 
 
 <mark>- Autoritzar la Sra. Alcaldessa Presidenta, Marta Martorell Camps per signar quants documents siguin necessaris per a l'efectiu compliment dels anteriors acords i especialment per a la signatura del conveni.</mark> 
 
@@ -259,7 +251,6 @@ JGL290921
 
 <!-- pàgina 10 -->
 
-JGL290921 
 
 <mark>Vists els anteriors fets, i atès que segon resulta de l’informe dels serveis tècnics municipals resta motivada la necessitat de l’actuació d'adquisició de 7 bateries i un router per a la xarxa de videovigilància, s’acorda:</mark> 
 
@@ -289,7 +280,6 @@ a) Exp. 2021/0016245, per import de 120.000 euros per finançar el projecte "Act
 
 <!-- pàgina 11 -->
 
-JGL290921 
 
 b) Exp. 2021/0016246, per import de 20.000 euros per finançar l'actuació "Adquisició tarimes", al 0% d'interès a retornar en 5 anualitats. 
 
@@ -319,7 +309,6 @@ Aprovar, a proposta  de l'àrea de promoció econòmica i dels informes  tècnic
 
 <!-- pàgina 12 -->
 
-JGL290921 
 
 <mark>I no havent més assumptes a tractar, s’aixeca la sessió essent dos quarts d’una ,   i s’estén la present acta que jo, el Secretari , certifico.</mark>
 

@@ -35,11 +35,9 @@ Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -75,11 +73,9 @@ Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -111,11 +107,9 @@ Conscients de les limitacions, però també de les enormes potencialitats que te
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -149,11 +143,9 @@ Per al Collsacabra i la seva gent aquest pla representa un repte, una oportunita
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -197,11 +189,9 @@ El conjunt del pla s’ha elaborat entre novembre de 2024 i setembre de 2025.
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -227,11 +217,9 @@ Els territoris rurals també han deixat de ser concebuts únicament com a espais
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -257,11 +245,9 @@ Per tant, un municipi petit pot ser sostenible culturalment si no està sol. La 
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -288,11 +274,9 @@ Font: Pla estratègic CollsacabraFutur, a partir de dades de l’ICGC
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -336,11 +320,9 @@ Aquest doble factor de territori gran amb població reduïda accentua la dispers
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -383,11 +365,9 @@ En general es donen dos fenòmens complementaris: un cert despoblament sobretot 
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -449,11 +429,9 @@ Amb dades de 2022, destaca l’alt nivell de formació assolida amb índex de pe
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -511,11 +489,9 @@ Segons dades de l’Observatori Socioeconòmic d’Osona (6è Informe de competi
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -563,11 +539,9 @@ Aquesta situació econòmica es tradueix en un patró de consum i despesa més c
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -609,11 +583,9 @@ La realitat territorial i social del Collsacabra es defineix per una combinació
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -661,11 +633,9 @@ Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -697,11 +667,9 @@ Com a tants petits municipis del món rural, els pressupostos dedicats a la cult
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -754,11 +722,9 @@ Si analitzem l’actuació d’altres agents públics, es pot veure que el Conse
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -790,11 +756,9 @@ En canvi, no s’acostuma a explorar la implicació del possible teixit industri
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -840,11 +804,9 @@ Vist per municipis i nuclis s’identifiquen els següents espais:
 
 <!-- pàgina 20 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -880,11 +842,9 @@ Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 
 
 <!-- pàgina 21 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -930,11 +890,9 @@ Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 
 
 <!-- pàgina 22 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -970,11 +928,9 @@ Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 
 
 <!-- pàgina 23 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1011,11 +967,9 @@ Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 
 
 <!-- pàgina 24 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1087,11 +1041,9 @@ Altres (no són entitats culturals o festives, però organitzen activitats d’a
 
 <!-- pàgina 25 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1135,11 +1087,9 @@ Cal remarcar la presència d’un nombre significatiu de persones que a títol i
 
 <!-- pàgina 26 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1173,11 +1123,9 @@ A l’Esquirol, les festes majors esdevenen un moment àlgid del calendari: la F
 
 <!-- pàgina 27 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1213,11 +1161,9 @@ Val la pena destacar el Concurs Parroquial de Poesia de Cantonigròs, de 1944 a 
 
 <!-- pàgina 28 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1259,11 +1205,9 @@ Globalment, vista la programació dels tres municipis agrupada per àmbits, es p
 
 <!-- pàgina 29 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1305,7 +1249,6 @@ Aquest escenari posa de manifest la necessitat d’impulsar una estratègia comu
 
 <!-- pàgina 30 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
@@ -1315,7 +1258,6 @@ ALTRES DADES
 
 **NO REQUEREIX SIGNATURES** 
 
-SIGNATURES 
 
 Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 2025 a les 11:52:11 AM Pàgina 30 de 51** 
 
@@ -1357,11 +1299,9 @@ Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 
 
 <!-- pàgina 31 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1381,7 +1321,6 @@ Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 
 
 <!-- pàgina 32 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
@@ -1391,7 +1330,6 @@ ALTRES DADES
 
 **NO REQUEREIX SIGNATURES** 
 
-SIGNATURES 
 
 Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 2025 a les 11:52:11 AM Pàgina 32 de 51** 
 
@@ -1417,7 +1355,6 @@ Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 
 
 <!-- pàgina 33 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
@@ -1427,7 +1364,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 2025 a les 11:52:11 AM Pàgina 33 de 51** 
 
@@ -1458,11 +1394,9 @@ Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 
 
 <!-- pàgina 34 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1500,7 +1434,6 @@ Aquests valors emanen de diferents fonts, referents de les polítiques culturals
 
 <!-- pàgina 35 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
@@ -1510,7 +1443,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 2025 a les 11:52:11 AM Pàgina 35 de 51** 
 
@@ -1548,11 +1480,9 @@ Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 
 
 <!-- pàgina 36 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1594,11 +1524,9 @@ Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 
 
 <!-- pàgina 37 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1644,7 +1572,6 @@ Es tracta de potenciar la marca ja existent de “CollsacabraViu Cultura” i tr
 
 <!-- pàgina 38 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
@@ -1654,7 +1581,6 @@ ALTRES DADES
 
 **NO REQUEREIX SIGNATURES** 
 
-SIGNATURES 
 
 Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 2025 a les 11:52:11 AM Pàgina 38 de 51** 
 
@@ -1678,11 +1604,9 @@ Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 
 
 <!-- pàgina 39 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1722,11 +1646,9 @@ L’antiga fàbrica Can Quel, actualment en desús, ha de jugar un rol de centre
 
 <!-- pàgina 40 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1764,7 +1686,6 @@ Cal que la gent jove tingui més protagonisme en la vida cultural local. Es trac
 
 <!-- pàgina 41 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
@@ -1774,7 +1695,6 @@ ALTRES DADES
 
 **NO REQUEREIX SIGNATURES** 
 
-SIGNATURES 
 
 Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 2025 a les 11:52:11 AM Pàgina 41 de 51** 
 
@@ -1796,11 +1716,9 @@ Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 
 
 <!-- pàgina 42 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1846,11 +1764,9 @@ Són comissions o entitats ja existents o de nova creació que implementen els p
 
 <!-- pàgina 43 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1874,11 +1790,9 @@ Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 
 
 <!-- pàgina 44 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1918,11 +1832,9 @@ El Collsacabra en general i l’Esquirol en particular necessiten un espai on fo
 
 <!-- pàgina 45 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1952,11 +1864,9 @@ Codi per a validació: **5RSZS-DZHL3-MQKBD** Data d'emissió: **9 de Octubre de 
 
 <!-- pàgina 46 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2006,11 +1916,9 @@ En un primer moment es proposa el següent cronograma d’implementació de les 
 
 <!-- pàgina 47 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2046,11 +1954,9 @@ Per a més detall i aprofundiment es suggereix consultar el recurs documental el
 
 <!-- pàgina 48 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2096,11 +2002,9 @@ SUBIRATS, Joan. (2014). Políticas sociales. Manual Atalaya de apoyo a la gesti�
 
 <!-- pàgina 49 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2138,11 +2042,9 @@ Carles (Rupit) Mamen Gallego, Veus del Collsacabra (l’Esquirol) Alba, Roser i 
 
 <!-- pàgina 50 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2168,11 +2070,9 @@ David Roselló i Cerezuela, director de Nexe Cultural SL
 
 <!-- pàgina 51 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_Pla estrategic de la cultura del Collsacabra_09102025** 
 
-SIGNATURES 
 
 ESTAT 
 

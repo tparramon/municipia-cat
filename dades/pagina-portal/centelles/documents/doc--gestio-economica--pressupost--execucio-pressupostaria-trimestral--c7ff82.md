@@ -78,7 +78,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/Econom
 
 24/11/2017 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
@@ -279,7 +278,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/Desglo
 
 24/11/2017 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
 
 |450.02 Transferencias corrientes en cumplimiento de convenios<br>suscritos con la Comunidad Autónoma en materia de<br>Servicios SocialesyPolíticas de Igualdad.||||||
 |---|---|---|---|---|---|
@@ -382,7 +380,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/Desglo
 
 24/11/2017 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
@@ -447,7 +444,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/Desglo
 
 24/11/2017 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
 
 |750.30 Transferencias de capital en cumplimiento de convenios<br>suscritos con la Comunidad Autónoma en materia de<br>Educación||||||
 |---|---|---|---|---|---|
@@ -564,7 +560,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/Desglo
 
 24/11/2017 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
@@ -836,7 +831,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/Desglo
 
 24/11/2017 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
 
 |**empresariales y otros organismos públicos dependientes**||||||
 |---|---|---|---|---|---|
@@ -886,7 +880,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/Desglo
 
 24/11/2017 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
@@ -1088,7 +1081,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/Desglo
 
 24/11/2017 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
 
 https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/DesgloseIG.aspx?T=G&C=69 
 
@@ -1098,7 +1090,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/Desglo
 
 24/11/2017 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
@@ -1152,7 +1143,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/AnexoF
 
 24/11/2017 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
 
 |**pendientes de**<br>**aplicación**<br>**definitiva**||||
 |---|---|---|---|
@@ -1186,7 +1176,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/AnexoF
 
 24/11/2017 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
 
 
 ## **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
@@ -1235,7 +1224,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/Remane
 
 24/11/2017 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
 
 
 # **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
@@ -1314,7 +1302,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/AnexoF
 
 24/11/2017 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
 
 
 https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/AnexoF_1_1_A3DotacionPlantillasRetribuciones.aspx 
@@ -1325,7 +1312,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/AnexoF
 
 24/11/2017 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
 
 
 # **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
@@ -1389,7 +1375,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/AnexoB
 
 24/11/2017 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
@@ -1422,7 +1407,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/AnexoB
 
 24/11/2017 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
 
 
 # **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 

@@ -53,7 +53,6 @@ Página **1** de **29**
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 7. Proposta d'exempció de l'IVTM, per discapacitat del 33%, del vehicle amb matrícula […] a favor de la Sra. […]. 
 
@@ -89,11 +88,9 @@ _Primer.-_ Aprovar l’Acta de la sessió ordinària núm. 02/2018, de data 24 d
 
 ## **2. Despatx oficial.** 
 
-Página **2** de **29**
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 L’Alcalde comenta el despatx oficial, d’acord amb el llistat d’assentaments d’entrada al Registre General de la Corporació en el període comprès entre els dies 24 de gener a 7 de febrer de 2018 (1-2018-000174-1 a 1-2018-000277-1), el qual ha estat entregat prèviament als membres de la Junta de govern local i queda incorporat a l’expedient de la sessió. En destaca els següents registres: 
 
@@ -121,11 +118,9 @@ L’Alcalde comenta el despatx oficial, d’acord amb el llistat d’assentament
 
 ## **4. Proposta d'aprovació d'expedients de despesa.** 
 
-Página **3** de **29**
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 Vista la relació de despeses (exp. núm. 8/2018) que es detallen a la relació comptable. 
 
@@ -156,11 +151,9 @@ Vistes les liquidacions elaborades per l’Àrea de Recaptació d’aquest Ajunt
 
 Ateses les determinacions de l’Ordenança fiscal núm. 6, reguladora de l’Impost sobre l’Increment dels Terrenys de Naturalesa Urbana, i de l’article 104 i següents del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text Refós de la Llei reguladora de les Hisendes Locals. 
 
-Página **4** de **29**
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -188,11 +181,9 @@ _“D’acord amb el Reglament de Vehicles Històrics (aprovat per Reial Decret 
 
 <u>Vehicles històrics amb una antiguitat mínima de 30 anys: 50% Vehicles històrics amb una antiguitat mínima de 35 anys: 100%</u> 
 
-Página **5** de **29**
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 _Per poder gaudir de les bonificacions referides en els apartats a) i b) anteriors, els interessats hauran de sol·licitar a l’Ajuntament la seva concessió mitjançant instància en la què hi constarà, com a mínim, la identificació, les característiques del vehicle, la seva matrícula i la data de fabricació o, si aquesta no es conegués, es prendrà com a referència la data de la seva primera matriculació o, en el seu defecte, la data en què aquest tipus o variant es va deixar de fabricar. Caldrà adjuntar la documentació acreditativa. L’Administració municipal, en cas d’atorgar la bonificació, expedirà un document acreditatiu”._ 
 
@@ -228,11 +219,9 @@ _“Els vehicles per a persones de mobilitat reduïda que es refereix l'apartat 
 
 _Així mateix, estan exempts els vehicles matriculats a nom de minusvàlids per al seu ús exclusiu. Aquesta exempció s'aplicarà en tant es mantinguin aquestes circumstàncies,_ 
 
-Página **6** de **29**
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 _tant als vehicles conduïts per persones amb discapacitat com als destinats al seu transport._ 
 
@@ -265,11 +254,9 @@ Vist que en data 1 d’agost de 2014 es va signar el “ _Conveni per la regulac
 
 Vist que en JGL de data 1 de febrer de 2017 es va aprovar la pròrroga del citat conveni per un període d’un any fins el dia 31 de juliol de 2018. 
 
-Página **7** de **29**
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 Vista la sol·licitud presentada per la Sra. […] en representació de l’empresa DELSYS HLDG GROUP, SLU de data 1 de febrer de 2018 (REN. núm. 228/2018), on demana la pròrroga per un any més del citat conveni, que finalitza el proper 31 de juliol de 2018. 
 
@@ -305,11 +292,9 @@ En data 19 d'octubre de 2017 (RS núm. 2-2017-001063-2) es va fer tramesa de la 
 
 Els serveis tècnics del Consell Comarcal de la Garrotxa han emès informe favorable, d'acord amb l'acta signada el dia 14 de novembre de 2017, del control ambiental periòdic de l'activitat Olser Imprempta SLU, en la que es feia referència a: 
 
-Página **8** de **29**
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 _“Favorable: Es garanteix que l'activitat i les instal·lacions compleixen les prescripcions i les determinacions fixades en la llicencia ambiental, incloent-hi, si aplica, les modificacions no substancials amb efectes sobre les persones o el medi ambient que han estat comunicades a l'administració competent._ 
 
@@ -333,11 +318,9 @@ _Quart.-_ El titular de l’establiment està obligat a garantir que l’activit
 
 _Cinquè.-_ Aquesta comunicació prèvia s’accepta sens perjudici dels drets de tercers i de totes les obligacions, controls, inspeccions i permisos que siguin necessaris per exercir l’activitat d’acord amb les normatives que, en el seu cas, li siguin d’aplicació. En cap cas atorga facultats sobre el domini públic, el servei públic o els béns col·lectius. 
 
-Página **9** de **29**
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 _Sisè.-_ Liquidar l’import de **814,37 euros** en concepte de _“taxa per la tramitació de les activitats subjectes a autorització, llicència i comunicació prèvia previstes a la Llei 20/2009, de 4 de desembre, de prevenció i control ambiental de les activitats i de les activitats innòcues i a la llei 11/2009, del 6 de juliol, de regulació administrativa dels espectacles i les activitats recreatives”._ 
 
@@ -361,11 +344,9 @@ _Primer.-_ Concedir la renovació de l’autorització per a l’abocament d’a
 
 _Segon.-_ Fer constar que la concessió d’aquest permís obliga a l’empresa Olser Imprempta SLU, al compliment de les condicions determinades en aquesta resolució i en l’Ordenança d’abocament d’aigües residuals del Consell Comarcal de la Garrotxa (BOP de Girona núm. 130, de 2 de juliol de 2007), i fer-li avinent que en cas d’incompliment d’aquestes obligacions o de qualssevol altres de les referides en l’Ordenança comarcal,  pot donar lloc a la sanció corresponent i, finalment, a la revocació del permís de recepció de les aigües residuals al sanejament públic d’Olot. 
 
-Página **10** de **29**
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 _Tercer.-_ Fer avinent que, transcorregut el termini d’autorització, l’empresa es fa responsable de tramitar la seva renovació davant d’aquest Ajuntament. 
 
@@ -391,11 +372,9 @@ _Tercer.-_ El titular de l’establiment està obligat a garantir que l’activi
 
 _Quart.-_ Aquesta comunicació prèvia s’accepta sens perjudici dels drets de tercers i de totes les obligacions, controls, inspeccions i permisos que siguin necessaris per 
 
-Página **11** de **29**
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 exercir l’activitat d’acord amb les normatives que, en el seu cas, li siguin d’aplicació. En cap cas atorga facultats sobre el domini públic, el servei públic o els béns col·lectius. 
 
@@ -421,11 +400,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 _Primer_ .- Sol·licitar una subvenció a l’Organisme autònom de salut pública de la Diputació de Girona (Dipsalut), per a l’execució del programa (Pm07. Programa de suport econòmic per a la realització d’activitats de promoció de la salut) en el marc del Catàleg de serveis per l’any 2016, consistent en els tallers de memòria per a gent gran, per un import de 1.020,00 euros (IVA inclòs). 
 
-Página **12** de **29**
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 _Segon_ .- Encomanar i facultar a l’Alcaldia per realitzar totes les gestions necessàries per implementar el present acord. 
 
@@ -457,11 +434,9 @@ Les obres a legalitzar consisteixen en:
 
 Enderroc de l’escala exterior que donava accés a la planta primera des del pati. Modificació i formació de noves obertures a la façana lateral, entre les quals 3 portes de garatge/Substitució de fusteries. Col·locació de nou paviment interior. Arremolinat de parets interiors. 
 
-Página **13** de **29**
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 Adequació de la instal·lació elèctrica. Pintats exteriors i interiors. 
 
@@ -491,11 +466,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 _Primer._ Atorgar a CONSTRUCCIONS PERE BARCONS, SL llicència de legalització de les obres interiors executades a la casa ubicada al C/Sant Sebastià núm. 8 de les Preses, amb referència cadastral Urbana 5560108DG5656S 0001 DZ, segons projecte executiu redactat per l’arquitecte […] visat el 23 de gener de 2018 (núm. de visat 2018400120). 
 
-Página **14** de **29**
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 _Segon_ - Advertir que les condicions generals per a la present legalització d’obra són en allò que resulti aplicable, les següents: 
 
@@ -521,11 +494,9 @@ _Segon_ - Advertir que les condicions generals per a la present legalització d�
 
 **11** - El davant de la casa o del solar on es realitzin les obres de nova construcció, o que afectin la façana o part anterior de la coberta, es tancaran sempre amb un **clos de protecció** , de fusta, maó o metàl·lic, que no impedeixi el trànsit públic. Les **bastides** hauran de reunir les condicions mínimes de seguretat previstes en la legislació vigent. 
 
-Página **15** de **29**
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 **12** - El contractista serà l’únic responsable que el personal que intervé a l’obra, es trobi emparat per les prestacions de la **seguretat social** així com també de les mesures de seguretat que s’ha de prendre en la seva execució. 
 
@@ -551,11 +522,9 @@ Vist que en data 01/11/2017 (RE/ 2271), el Sr. […] va sol·licitar a l’Ajunt
 
 <mark>Vist que en data 30/01/2018, i una vegada realitzada la corresponent visita de comprovació, el tècnic municipal ha informat favorablement la sol·licitud de primera</mark> 
 
-Página **16** de **29**
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 <mark>ocupació del total edifici i, per tant, aquesta s’entén plenament eficaç i realitzada d’acord amb els requisits legalment establerts.</mark> 
 
@@ -587,11 +556,9 @@ _Primer.-_ Atorgar, al Sr. […] amb NIF núm. […], el dret funerari en règim
 
 _Segon.-_ Comunicar a la interessada, que la taxa anual de conservació del Cementiri municipal corresponent al nínxol número 47 es carregarà al seu compte bancari. 
 
-Página **17** de **29**
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 Caldrà passar per l’àrea de gestió tributària de l’Ajuntament de les Preses, per tal de domiciliar el tribut. 
 
@@ -621,11 +588,9 @@ Consta informe  emès pel secretari municipal en data 07/02/2018.
 
 De la documentació que integra l'expedient s'infereix que l'actuació projectada és correcta i ajustada a dret  per tal com s'adequa plenament a les prescripcions i requisits exigits per  les vigents Normes Subsidiàries de Planejament de les Preses, aprovades definitivament per la Comissió Territorial d’Urbanisme de Girona en data 4 de desembre de 2002 (i Text refós aprovat pel Ple municipal en data 29 d’abril de 2003 i aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004. 
 
-Página **18** de **29**
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 L’actuació es dóna en Sòl urbà, zona de casc antic, clau 5. La titularitat del sòl on es porta l’actuació és de caràcter privat. 
 
@@ -657,11 +622,9 @@ _Sisè_ .- Advertir que les condicions generals per a la present llicència d’
 
 **2** - L’execució de les obres que empara la present llicència, amb tot allò no regulat expressament en aquestes condicions generals i a les particulars, s’haurà d’adaptar 
 
-Página **19** de **29**
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 el que estableixen la llei i les ordenances Municipals. Aquesta llicència no eximeix el sol·licitant d’obtenir d’altres administracions, les llicències que legalment corresponguin. 
 
@@ -687,11 +650,9 @@ el que estableixen la llei i les ordenances Municipals. Aquesta llicència no ex
 
 **13** - L’import dels drets que aquesta llicència pot comportar, l’interessat haurà d’ingressar-lo a la **dipositaria municipal** abans del dia 20 del mes següent al d’aquesta notificació, en conformitat en el que disposa el reglament general de recaptació, sense perjudici d’aplicació dels recàrrecs de pròrroga i apressament consegüents si no ho efectua en l’esmentat termini. 
 
-Página **20** de **29**
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 **14** - En lloc visible de l’obra, haurà de figurar el **cartell** que es lliura amb la corresponent llicència. La infracció d’aquesta condició donarà lloc als perjudicis legals que causi. 
 
@@ -719,11 +680,9 @@ El cost estimat de les obres, segons es de veure del pressupost aportat per l’
 
 Conforme disposen els articles 21.1.q) de la Llei 7/1985, de 2 d’abril, reguladora de les Bases de règim local i l’article 53.1.r) del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, la 
 
-Página **21** de **29**
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 competència per l’atorgament de les llicències correspon a l’Alcaldia. No obstant això, aquesta competència va ser delegada a la Junta de govern local per l’Alcaldia en data 22 de juny de 2015. 
 
@@ -751,11 +710,9 @@ _Sisè_ .- Advertir que les condicions generals per a la present comunicació d�
 
 **4** - Les obres hauran de concloure’s abans que s’esgoti el **termini de vigència** de la llicència que s’assenyalarà en concedir-se. Aquestes obres comprenen els interiors i a més les corresponents a les façanes. No es permetrà que les obres restin sense acabar, almenys en la seva part exterior. Si així esdevingués, l’autoritat Municipal adoptarà les disposicions que calguin per posar-hi remei, i podrà ordenar que se’n 
 
-Página **22** de **29**
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 executin les indispensables per personal al servei de l’ajuntament, amb càrrec a l’interessat. 
 
@@ -785,11 +742,9 @@ executin les indispensables per personal al servei de l’ajuntament, amb càrre
 
 _Setè.-_ Liquidar l’import de **524,40 euros** en concepte de: “taxa per la tramitació d’expedients de llicències urbanístiques, d’acord amb la vigent Ordenança fiscal 
 
-Página **23** de **29**
 
 <!-- pàgina 24 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 núm.13”, “impost sobre construccions, instal·lacions i obres, d’acord amb la vigent Ordenança fiscal núm. 5”. 
 
@@ -817,11 +772,9 @@ _Primer_ . - Atorgar llicència d’obra a JOSALBELI, SL per a la realització d
 
 _Segon.-_ Advertir a l’interessat que, un cop comunicada la present llicència, l’obra es pot iniciar sota la seva única i exclusiva responsabilitat. 
 
-Página **24** de **29**
 
 <!-- pàgina 25 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 _Tercer.-_ Fer avinent a l’interessat que, per tal de donar compliment al que regeix en matèria de Seguretat i Salut, caldrà que el propi industrial que realitzarà l’obra, efectuï l’avaluació de riscos i adopti les mesures que calgui. 
 
@@ -849,11 +802,9 @@ _Sisè_ .- Advertir que les condicions generals per a la present comunicació d�
 
 **9** - El titular de la llicència haurà de construir al seu càrrec la **vorera** , segons el model, rasant i amplada que figura a la corresponent ordenança reguladora de la zona. En cas de construir-se un **gual** per a l’entrada i sortida de vehicles, s’haurà de sol·licitar l’oportuna llicència. 
 
-Página **25** de **29**
 
 <!-- pàgina 26 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 **10** - Quan per causes imperioses de l’obra emparada per la present llicència s’hagi d’ **ocupar la via pública** , amb materials, grues, bastides, contenidors, instal·lacions, etc.... així com interrompre la normal circulació pel carrer o vorera, s’haurà de sol·licitar el corresponent permís, quedant el contractista sotmès a la legislació vigent en la matèria i a les ordres que en aquest sentit li transmeti l’Agutzil Municipal. 
 
@@ -877,11 +828,9 @@ Mitjançant instància amb registre d’entrada 1-2018-000036-2 de data 05 de ge
 
 El sol·licitant proposa realitzar la fira al Polígon Industrial III de les Preses i manifesta que en total es preveu que hi hagin entre 150 i 250 parades, d’entre 6 i 15 metres, repartides de forma uniforme –conforme als criteris establerts als estatuts del propi gremi. Addicionalment i com a valor afegit de la fira manifesta que es procuraria encabir un espai per a entitats sense ànim de lucre i ajut social, per tal de donar-se a 
 
-Página **26** de **29**
 
 <!-- pàgina 27 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 conèixer al públic assistent. Finalment es preveu la realització d’un dinar popular consistent en una arrossada, oberta a tothom, prèvia compra de tiquet. 
 
@@ -907,11 +856,9 @@ Vist que per acord de la Junta de Govern Local de data 10 de gener de 2018 es va
 
 _Primer.- Atorgar la renovació de la llicència d’ocupació temporal de l’espai de domini públic d’ús comú especial per camins de titularitat municipal adjacents a les parcel·les cadastrals 20, 29, 39 i 78 del polígon 1 del Cadastre de rústica de les Preses, situades totes dins el Parc de Pedra Tosca, salvat el dret de propietat i sens perjudici de tercers, a l’empresa RUCS I SOMERES, SC, amb CIF núm. J17991118,_ **_per dur a terme l’activitat de passejades amb rucs, exclusivament, els dissabtes i diumenges de les 11 a la 1 del migdia_** _, sens perjudici de supòsits ocasionals de passejades per encàrrec i dins la ruta especificada._ 
 
-Página **27** de **29**
 
 <!-- pàgina 28 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 _Segon.- Comunicar a l’interessat que el període de vigència d’aquesta llicència, que origina una situació de possessió en precari revocable per raons d’interès públic i sense dret a indemnització_ **_, finalitzarà el dia 31 de desembre de 2018_** _._ 
 
@@ -939,11 +886,9 @@ Tercer.- Comunicar el present acord a l’empresa RUCS I SOMERES, SC.”
 
 ## **17. Precs i preguntes.** 
 
-Página **28** de **29**
 
 <!-- pàgina 29 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/3, de data 07/02/2018 19:30:00_ 
 
 I no havent-hi cap altre assumpte a tractar, el Sr. alcalde aixeca la sessió, essent les 23:00 h de la nit, i per a constància del que s’hi ha tractat i dels acords presos, estenc aquesta acta que signa el Sr. alcalde i la certifico amb la meva signatura. 
 
@@ -953,5 +898,4 @@ En dono fe SECRETARIA INTERVENCIÓ Rafael Berga Vayreda
 
 Les Preses, data de la signatura electrònica. 
 
-Página **29** de **29**
 

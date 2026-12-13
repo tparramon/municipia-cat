@@ -78,7 +78,6 @@ k) Per la realització d'obres de dessecament i sanejament i de defensa de terre
 
 l) Per la construcció de galeries subterrànies per a l'allotjament de xarxes i canonades de distribució d'aigua, gas i electricitat i perquè siguin utilitzades per xarxes de serveis de comunicació i informació. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 3 -->
 
@@ -106,7 +105,6 @@ d) En les contribucions especials per a la construcció de galeries subterrànie
 
 En cas d’insuficiència de dades o de situació dubtosa, es liquidaran les contribucions especials directament sobre les persones naturals o jurídiques que apareguin en el Registre de la Propietat com a propietàries o posseïdores dels béns immobles, o en el Registre Mercantil, com a titulars de les explotacions o 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 4 -->
 
@@ -132,7 +130,6 @@ e) L'interès del capital invertit en les obres o serveis quan l’Ajuntament ha
 
 4. Quan es tracti d'obres o serveis a que es refereix l'Article 3n.1.c) d'aquesta ordenança, o de les que realitzin els concessionaris amb aportacions del municipi a que es refereix l'apartat 2.b) del mateix Article, la base imposable de les contribucions especials es determinarà en funció de l'import d'aquestes aportacions, sense perjudici de les puguin imposar altres administracions 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 5 -->
 
@@ -158,7 +155,6 @@ públiques per raó de la mateixa obra o servei. En tot cas, hom respectarà el 
 
 1. La base imposable de les contribucions especials es repartirà entre els subjectes passius, tenint en compte la classe i la naturalesa de les obres i serveis, d’acord amb les regles següents: a) Amb caràcter general s’aplicaran conjuntament o de forma separada, com a mòduls de repartiment, els metres lineals de façana dels immobles, la seva superfície, el seu volum edificable i el valor cadastral a l’efecte de l’Impost de Béns Immobles. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 6 -->
 
@@ -178,7 +174,6 @@ c) En el cas de les obres a que es refereix l’article 4.1) d’aquesta ordenan
 
 4. En el cas que l’import de les contribucions especials es repartís tenint en compte la seva superfície, aquesta s’entendrà referida a la superfície que ocupa en planta pel que fa a edificacions. Es podrà optar per aplicar superfície de 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 7 -->
 
@@ -196,7 +191,6 @@ parcel·la quan es tracti d’immobles que comptin amb zona enjardinada, celober
 
 5. Si els pagaments realitzats com a bestreta els haguessin efectuat persones que no tenen la condició de subjectes passius es la data de la meritació del tribut o bé excedissin  de la quota individual definitiva que els correspongui, l’Ajuntament practicarà d’ofici la devolució corresponent, llevat que l’interessat manifesti la seva conformitat amb la imputació a la quota de contribucions especials de l’import ingressat com a bestreta que excedeixi de la quota definitiva. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 8 -->
 
@@ -224,7 +218,6 @@ b) Si alguna de les entitats realitza les obres o estableix o amplia els serveis
 
 La gestió, liquidació, inspecció i la recaptació de les contribucions especials es realitzaran de forma, terminis i condicions que s’estableixen en la Llei d’Hisendes 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 9 -->
 
@@ -250,7 +243,6 @@ Locals, Llei General Tributària, i en les disposicions dictades per al seu dese
 
 1. Els propietaris o titulars afectats per les obres es podran constituir en associació administrativa de contribuents i podran promoure la realització d’obres o l’establiment o ampliació de serveis per part de l’Ajuntament, i es comprometran a pagar la part que s’hagi d’aportar a aquest municipi quan la seva 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 10 -->
 
@@ -282,5 +274,4 @@ Aquesta ordenança fiscal, la redacció definitiva de la qual ha estat aprovada 
 
 BOP DE TARRAGONA Núm.282  del 07/12/2012 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 

@@ -55,7 +55,6 @@ Pàgina: 1 Data: 18/02/2019
 
 2 
 
-Pàgina: 2 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -98,7 +97,6 @@ P7500003D      CONSELL COMARCAL DE L'URGELL
 
 3 
 
-Pàgina: 3 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -135,7 +133,6 @@ Pàgina: 3 Data: 18/02/2019
 
 4 
 
-Pàgina: 4 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -174,7 +171,6 @@ Pàgina: 4 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 5 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -212,7 +208,6 @@ Pàgina: 5 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 6 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -250,7 +245,6 @@ Pàgina: 6 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 7 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -288,7 +282,6 @@ Pàgina: 7 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 8 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -326,7 +319,6 @@ Pàgina: 8 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 9 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -363,7 +355,6 @@ Pàgina: 9 Data: 18/02/2019
 
 10 
 
-Pàgina: 10 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -400,7 +391,6 @@ Pàgina: 10 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 11 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -438,7 +428,6 @@ Pàgina: 11 Data: 18/02/2019
 
 12 
 
-Pàgina: 12 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -476,7 +465,6 @@ Pàgina: 12 Data: 18/02/2019
 
 13 
 
-Pàgina: 13 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -514,7 +502,6 @@ Pàgina: 13 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 14 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -552,7 +539,6 @@ Pàgina: 14 Data: 18/02/2019
 
 15 
 
-Pàgina: 15 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -590,7 +576,6 @@ Pàgina: 15 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 16 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -625,7 +610,6 @@ Pàgina: 16 Data: 18/02/2019
 
 17 
 
-Pàgina: 17 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -663,7 +647,6 @@ Pàgina: 17 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 18 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -699,7 +682,6 @@ Pàgina: 18 Data: 18/02/2019
 
 19 
 
-Pàgina: 19 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -738,7 +720,6 @@ Pàgina: 19 Data: 18/02/2019
 
 20 
 
-Pàgina: 20 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -776,7 +757,6 @@ Pàgina: 20 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 21 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -815,7 +795,6 @@ Pàgina: 21 Data: 18/02/2019
 
 22 
 
-Pàgina: 22 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -853,7 +832,6 @@ Pàgina: 22 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 23 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -891,7 +869,6 @@ Pàgina: 23 Data: 18/02/2019
 
 24 
 
-Pàgina: 24 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -933,7 +910,6 @@ B25737552      EDUARD SEGUI FONTANERIA, S.L.U.
 
 25 
 
-Pàgina: 25 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -971,7 +947,6 @@ Pàgina: 25 Data: 18/02/2019
 
 26 
 
-Pàgina: 26 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1009,7 +984,6 @@ Pàgina: 26 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 27 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1047,7 +1021,6 @@ Pàgina: 27 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 28 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1085,7 +1058,6 @@ Pàgina: 28 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 29 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1123,7 +1095,6 @@ Pàgina: 29 Data: 18/02/2019
 
 30 
 
-Pàgina: 30 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1161,7 +1132,6 @@ Pàgina: 30 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 31 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1196,7 +1166,6 @@ Pàgina: 31 Data: 18/02/2019
 
 32 
 
-Pàgina: 32 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1235,7 +1204,6 @@ Pàgina: 32 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 33 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1273,7 +1241,6 @@ Pàgina: 33 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 34 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1311,7 +1278,6 @@ Pàgina: 34 Data: 18/02/2019
 
 35 
 
-Pàgina: 35 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1350,7 +1316,6 @@ Pàgina: 35 Data: 18/02/2019
 
 36 
 
-Pàgina: 36 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1389,7 +1354,6 @@ Pàgina: 36 Data: 18/02/2019
 
 37 
 
-Pàgina: 37 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1427,7 +1391,6 @@ Pàgina: 37 Data: 18/02/2019
 
 38 
 
-Pàgina: 38 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1461,7 +1424,6 @@ Pàgina: 38 Data: 18/02/2019
 
 39 
 
-Pàgina: 39 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1499,7 +1461,6 @@ Pàgina: 39 Data: 18/02/2019
 
 40 
 
-Pàgina: 40 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1537,7 +1498,6 @@ Pàgina: 40 Data: 18/02/2019
 
 41 
 
-Pàgina: 41 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1575,7 +1535,6 @@ Pàgina: 41 Data: 18/02/2019
 
 42 
 
-Pàgina: 42 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1613,7 +1572,6 @@ Pàgina: 42 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 43 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1651,7 +1609,6 @@ Pàgina: 43 Data: 18/02/2019
 
 44 
 
-Pàgina: 44 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1689,7 +1646,6 @@ Pàgina: 44 Data: 18/02/2019
 
 45 
 
-Pàgina: 45 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1727,7 +1683,6 @@ Pàgina: 45 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 46 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1765,7 +1720,6 @@ Pàgina: 46 Data: 18/02/2019
 
 47 
 
-Pàgina: 47 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1802,7 +1756,6 @@ Pàgina: 47 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 48 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1840,7 +1793,6 @@ Pàgina: 48 Data: 18/02/2019
 
 49 
 
-Pàgina: 49 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1877,7 +1829,6 @@ Pàgina: 49 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 50 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1915,7 +1866,6 @@ Pàgina: 50 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 51 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1954,7 +1904,6 @@ Pàgina: 51 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 52 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -1993,7 +1942,6 @@ Pàgina: 52 Data: 18/02/2019
 
 53 
 
-Pàgina: 53 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -2028,7 +1976,6 @@ Pàgina: 53 Data: 18/02/2019
 
 54 
 
-Pàgina: 54 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -2066,7 +2013,6 @@ Pàgina: 54 Data: 18/02/2019
 
 55 
 
-Pàgina: 55 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -2105,7 +2051,6 @@ Pàgina: 55 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 56 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -2144,7 +2089,6 @@ Pàgina: 56 Data: 18/02/2019
 
 57 
 
-Pàgina: 57 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -2183,7 +2127,6 @@ Pàgina: 57 Data: 18/02/2019
 
 58 
 
-Pàgina: 58 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -2221,7 +2164,6 @@ Pàgina: 58 Data: 18/02/2019
 
 59 
 
-Pàgina: 59 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -2259,7 +2201,6 @@ Pàgina: 59 Data: 18/02/2019
 
 60 
 
-Pàgina: 60 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -2296,7 +2237,6 @@ Pàgina: 60 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 61 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -2334,7 +2274,6 @@ Pàgina: 61 Data: 18/02/2019
 
 # **AJUNTAMENT DE GUIMERA** 
 
-Pàgina: 62 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -2372,7 +2311,6 @@ Pàgina: 62 Data: 18/02/2019
 
 63 
 
-Pàgina: 63 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -2408,7 +2346,6 @@ Pàgina: 63 Data: 18/02/2019
 
 64 
 
-Pàgina: 64 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 
@@ -2446,7 +2383,6 @@ Pàgina: 64 Data: 18/02/2019
 
 65 
 
-Pàgina: 65 Data: 18/02/2019 
 
 ## Exercici comptable: 2017 
 

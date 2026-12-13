@@ -69,7 +69,6 @@ La convocatòria està subjecte a limitació pressupostària, al compliment de l
 
 <!-- pàgina 2 -->
 
-Divendres, 28 de juliol de 2017 
 
 
 Aquestes subvencions estan destinades a facilitar l'escolarització dels infants amb edats compreses entre 3 i 16 anys (o que cursin entre P3 i 4t d'ESO), empadronats al municipi de Balenyà en el moment de sol·licitar la beca. 
@@ -127,7 +126,6 @@ A la sol·licitud de subvenció caldrà adjuntar la documentació següent:
 
 <!-- pàgina 3 -->
 
-Divendres, 28 de juliol de 2017 
 
 
 - Certificat d'inscripció com a demandant d'ocupació al servei d'Ocupació de Catalunya i no perceptor de prestacions en cas d'estar a l'atur i no percebre cap prestació. 
@@ -181,7 +179,6 @@ Per a la valoració de les sol·licituds presentades, es tindran en compte els s
 
 <!-- pàgina 4 -->
 
-Divendres, 28 de juliol de 2017 
 
 
 |FAMÍLIA (15)||Puntuació<br>màxima|Puntuació<br>assignada|
@@ -302,7 +299,6 @@ Un cop acordada la concessió de les subvencions, aquestes seran notificades a l
 
 <!-- pàgina 6 -->
 
-Divendres, 28 de juliol de 2017 
 
 
 La manca de resolució dins el termini indicat tindrà efectes desestimatoris. 
@@ -356,7 +352,6 @@ Tots els aspectes no contemplats en aquests criteris s'hauran d'ajustar a la Lle
 
 <!-- pàgina 7 -->
 
-Divendres, 28 de juliol de 2017 
 
 
 Aquesta justificació es presentarà pel/per la beneficiari/ària mitjançant els models normalitzats que es podran trobar al Registre General de l'ajuntament. 
@@ -408,7 +403,6 @@ Les subvencions atorgades a l'empara d'aquestes bases seran objecte de publicita
 
 <!-- pàgina 8 -->
 
-Divendres, 28 de juliol de 2017 
 
 
 resistència o obstrucció a les actuacions de comprovació i de control financer i en els altres supòsits previstos en la normativa de la LGS. 
@@ -440,7 +434,6 @@ _Continua en la pàgina següent_
 
 <!-- pàgina 9 -->
 
-Divendres, 28 de juliol de 2017 
 
 
 |DADES DE LA SUBVENCIÓ|

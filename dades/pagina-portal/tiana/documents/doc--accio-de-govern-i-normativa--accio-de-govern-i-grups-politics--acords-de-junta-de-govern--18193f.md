@@ -50,7 +50,6 @@ JGL101019
 
 <!-- pàgina 2 -->
 
-JGL101019 
 
 <mark>Institut d’Estadística de Catalunya comunica calendari de l’enquesta de condicions de vida 2019. (re4955)</mark> 
 
@@ -76,7 +75,6 @@ JGL101019
 
 <!-- pàgina 3 -->
 
-JGL101019 
 
 - <mark>F/2019/56 per import total de 508,81€</mark> 
 
@@ -113,7 +111,6 @@ JGL101019
 
 <!-- pàgina 4 -->
 
-JGL101019 
 
 <mark>d'armari expositor de revistes a la secció infantil de la Bibliteca. (Exp. 1990/19)</mark> 
 
@@ -141,7 +138,6 @@ Aprovar, a petició de la Regidoria de Benestar Social, la liquidació correspon
 
 <!-- pàgina 5 -->
 
-JGL101019 
 
 **<mark>- Exp. 1817/2019.-</mark>** <mark>Autoritzar a S.C.A., treballs consistents en enrajolar el jardí.</mark> 
 
@@ -166,7 +162,6 @@ JGL101019
 
 <!-- pàgina 6 -->
 
-JGL101019 
 
 **<mark>- Exp. 1901/19.-</mark>** <mark>Autoritzar a J.A.C., en representació de la Comunitat de Propietaris, per realitzar treballs consistents en la neteja de coronament i impermeabilització.</mark> 
 
@@ -194,7 +189,6 @@ JGL101019
 
 <!-- pàgina 7 -->
 
-JGL101019 
 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
@@ -221,7 +215,6 @@ JGL101019
 
 <!-- pàgina 8 -->
 
-JGL101019 
 
 <mark>vehicles, amb subjecció a les condicions indicades en l’esmentat informe que s’adjuntarà a la notificació del present acord.</mark> 
 

@@ -79,7 +79,6 @@ B) Conservació general del cementiri per any.................................. 
 
 2. En situacions d’escassa capacitat econòmica, les tarifes contingudes en el punt anterior es reduiran en un 50%. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -113,7 +112,6 @@ Malgrat el previst a l’apartat anterior, si una vegada verificada la autoliqui
 
 # **Article 10.- Infraccions i sancions** 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -139,11 +137,9 @@ Aquesta  ordenança fiscal,  la redacció definitiva de la qual  ha estat  aprov
 
 Vist i plau, 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
 L'alcaldessa, La secretària interventora, Anna Magem i Marsó, Miriam Menéndez Galceran, 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

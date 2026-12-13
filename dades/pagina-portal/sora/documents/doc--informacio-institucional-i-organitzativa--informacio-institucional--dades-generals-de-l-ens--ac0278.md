@@ -97,7 +97,6 @@ Moltes gràcies de nou a tots pel vostre esforç i dedicació a aquest projecte.
 
 Equip de l’Observatori de Govern Local Juny de 2025 Observatori de Govern Local 
 
-Ajuntament Sora 
 
 7
 
@@ -160,7 +159,6 @@ Excepte que el descriptor indiqui el contrari, les dades econòmiques fan refer�
 
 en euros. 
 
-Ajuntament Sora 
 
 9
 
@@ -170,7 +168,6 @@ Informe de l'enquesta de l'Observatori de govern local
 
 Municipis de fins a 500 habitants 
 
-Ajuntament Sora 
 
 11
 
@@ -229,7 +226,6 @@ Periodicitat del Ple. Percentatge de municipis per a cadascuna de les periodicit
 <!-- Start of picture text -->
 120<br>100<br>80<br>60<br>40<br>20<br>0<br>2016 2018 2020 2022 2024<br>102,2<br>83,8 85,7<br>66,0 71,5<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 13
 
@@ -273,7 +269,6 @@ Ajuntament Sora
 |Tram pressupostari|100,0|0,0|
 
 
-Ajuntament Sora 
 
 14
 
@@ -331,7 +326,6 @@ Ajuntament Sora
 |Tram pressupostari|20,8|44,4|36,9|30,0|41,0|
 
 
-Ajuntament Sora 
 
 15
 
@@ -376,7 +370,6 @@ Ajuntament Sora
 |Tram pressupostari|0,0|73,3|26,7|
 
 
-Ajuntament Sora 
 
 16
 
@@ -429,7 +422,6 @@ Ajuntament Sora
 |Mitjana del tram pressupostari|0,0|0,4|4,0|
 
 
-Ajuntament Sora 
 
 17
 
@@ -478,7 +470,6 @@ Ajuntament Sora
 |Mitjana del tram pressupostari|6.033,4|
 
 
-Ajuntament Sora 
 
 18
 
@@ -505,7 +496,6 @@ Ajuntament Sora
 |No delega|49,2|
 
 
-Ajuntament Sora 
 
 19
 
@@ -552,7 +542,6 @@ Ajuntament Sora
 |Mitjana del tram pressupostari|24,9|
 
 
-Ajuntament Sora 
 
 20
 
@@ -600,7 +589,6 @@ Ajuntament Sora
 <!-- Start of picture text -->
 35<br>30<br>25<br>20<br>15<br>10<br>5<br>0<br>2016 2018 2020 2022 2024<br>80<br>70<br>60<br>50<br>40<br>30<br>20<br>10<br>0<br>2016 2018 2020 2022 2024<br>32,1<br>25,8 26,2 26,7 27,7<br>74,2 73,8 73,3 72,3<br>67,9<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 21
 
@@ -644,7 +632,6 @@ Ajuntament Sora
 <!-- Start of picture text -->
 0.000<br>6.000<br>2.000<br>8.000<br>4.000<br>0<br>2016 2018 2020 2022 2024<br>17.155,2 17.972,4 18.969,5 18.249,1<br>15.926,4<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 22
 
@@ -674,7 +661,6 @@ Percentatge d'ajuntaments que han impulsat processos de participació ciutadana.
 |Tram pressupostari|13,0|
 
 
-Ajuntament Sora 
 
 23
 
@@ -732,7 +718,6 @@ Mitjana del número de consorcis en què participen els municipis. [n=328]
 |Mitjana del tram pressupostari|0,4|
 
 
-Ajuntament Sora 
 
 24
 
@@ -760,7 +745,6 @@ Ajuntament Sora
 |Mitjana del tram pressupostari|2,1|
 
 
-Ajuntament Sora 
 
 25
 
@@ -810,7 +794,6 @@ Ajuntament Sora
 <!-- Start of picture text -->
 Prestació [n=328] Gestió [n=58]<br>Sí 22,9 Directa 48,3<br>No 0,0 Indirecta 51,7<br>Delegada o dispensada 77,1 Directa i indirecta 0,0<br>Forma jurídica més freqüent<br>Directa<br>Directa sense organització diferenciada<br>48,3<br>Indirecta concessió<br>A qui delega o dispensa [n=253] 51,7<br>Consell Comarcal 99,6<br>Indirecta<br>Altres 0,4<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 26
 
@@ -874,7 +857,6 @@ Ajuntament Sora
 |Indirecta||||
 
 
-Ajuntament Sora 
 
 27
 
@@ -944,7 +926,6 @@ Ajuntament Sora
 |Altres|0,0|
 
 
-Ajuntament Sora 
 
 28
 
@@ -1010,7 +991,6 @@ Ajuntament Sora
 |Indirecta||
 
 
-Ajuntament Sora 
 
 29
 
@@ -1046,7 +1026,6 @@ Gestió [n=10]<br>Directa 70,0<br>Indirecta 20,0<br>Directa i indirecta 10,0<br>
 |Altres|2,7|
 
 
-Ajuntament Sora 
 
 30
 
@@ -1100,7 +1079,6 @@ Ajuntament Sora
 |Altres|5,9|
 
 
-Ajuntament Sora 
 
 31
 
@@ -1150,7 +1128,6 @@ Ajuntament Sora
 |Indirecta|conce|ssió / concert||||
 
 
-Ajuntament Sora 
 
 32
 
@@ -1196,7 +1173,6 @@ Ajuntament Sora
 |Tram pressupostari|2,9|
 
 
-Ajuntament Sora 
 
 33
 
@@ -1239,7 +1215,6 @@ Ajuntament Sora
 |No tenim problemes per a la prestació dels serveis públics municipals|4,5|
 
 
-Ajuntament Sora 
 
 34
 
@@ -1280,7 +1255,6 @@ Ajuntament Sora
 |Tram pressupostari|45,6|
 
 
-Ajuntament Sora 
 
 35
 
@@ -1343,7 +1317,6 @@ Ingressos capítols I i II per habitant (€/habitant).
 <!-- Start of picture text -->
 450<br>400<br>350<br>300<br>250<br>200<br>150<br>100<br>50<br>0<br>2016 2018 2020 2022 2024<br>431,6 434,2 418,0 400,3<br>360,2<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 36
 
@@ -1393,7 +1366,6 @@ Ajuntament Sora
 <!-- Start of picture text -->
 60<br>50<br>40<br>30<br>20<br>10<br>0<br>2016 2018 2020 2022 2024<br>54,1 53,3<br>49,9 50,3 48,0<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 37
 
@@ -1447,7 +1419,6 @@ Ajuntament Sora
 <!-- Start of picture text -->
 100<br>80<br>60<br>40<br>20<br>0<br>2016 2018 2020 2022 2024<br>89,0 88,8 88,9 90,6 91,2<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 38
 
@@ -1498,7 +1469,6 @@ Ajuntament Sora
 <!-- Start of picture text -->
 70<br>60<br>50<br>40<br>30<br>20<br>10<br>0<br>2016 2018 2020 2022 2024<br>16<br>14<br>12<br>10<br>8<br>6<br>4<br>2<br>0<br>2016 2018 2020 2022 2024<br>6<br>5<br>4<br>3<br>2<br>1<br>0<br>2016 2018 2020 2022 2024<br>70,5 73,0 73,2 73,0 74,3<br>15,5<br>14,0 12,5 12,6 13,2<br>5,2 5,0<br>4,2 4,4<br>3,5<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 39
 
@@ -1550,7 +1520,6 @@ Ajuntament Sora
 <!-- Start of picture text -->
 35<br>30<br>25<br>20<br>15<br>10<br>5<br>0<br>2016 2018 2020 2022 2024<br>3,2<br>2,8<br>2,4<br>2,0<br>1,6<br>1,2<br>0,8<br>0,4<br>0, 0<br>2016 2018 2020 2022 2024<br>20<br>16<br>12<br>8<br>4<br>0<br>2016 2018 2020 2022 2024<br>36,2 37,6<br>33,6 33,2<br>28,8<br>3,0 2,9<br>2,6<br>2,0 1,9<br>19,7<br>18,3 18,3 17,5 17,5<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 40
 
@@ -1609,7 +1578,6 @@ Ajuntament Sora
 <!-- Start of picture text -->
 50<br>45<br>40<br>35<br>30<br>25<br>20<br>15<br>10<br>5<br>0<br>2016 2018 2020 202220242<br>45,9<br>43,4 42,6<br>36,9<br>31,6<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 41
 
@@ -1629,7 +1597,6 @@ Ajuntament Sora
 <!-- Start of picture text -->
 40<br>35<br>30<br>25<br>20<br>15<br>10<br>5<br>0<br>2016 2018 2020 2022 2024<br>39,1<br>27,2<br>24,1 23,1 25,1<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 42
 
@@ -1685,7 +1652,6 @@ Ajuntament Sora
 <!-- Start of picture text -->
 5<br>4<br>3<br>2<br>1<br>0<br>2016 2018 2020 2022 2024<br>4,7 4,8 4,8 4,9<br>4,2<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 43
 
@@ -1742,7 +1708,6 @@ Ajuntament Sora
 <!-- Start of picture text -->
 80<br>70<br>60<br>50<br>40<br>30<br>20<br>10<br>0<br>2016 2018 2020 2022 2024<br>74,6<br>66,2 68,4 63,4 61,6<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 44
 
@@ -1796,7 +1761,6 @@ Ajuntament Sora
 <!-- Start of picture text -->
 80<br>70<br>60<br>50<br>40<br>30<br>20<br>10<br>0<br>2016 2018 2020 2022 2024<br>75,1 76,0 75,5<br>66,4 67,7<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 45
 
@@ -1841,7 +1805,6 @@ Ajuntament Sora
 <!-- Start of picture text -->
 0,8<br>0,7<br>0,6<br>0,5<br>0,4<br>0,3<br>0,2<br>0,1<br>0, 0<br>10 2016 2018 2020 2022 2024<br>8<br>6<br>4<br>2<br>0<br>2016 2018 2020 2022 2024<br>0,8<br>0,5 0,5<br>0,4 0,4<br>7,7 8,1<br>6,6 6,8 7,1<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 46
 
@@ -1869,7 +1832,6 @@ Ajuntament Sora
 |Mitjana del tram pressupostari|13,7|35,1|1,3|
 
 
-Ajuntament Sora 
 
 47
 
@@ -1925,7 +1887,6 @@ Ajuntament Sora
 <!-- Start of picture text -->
 1.800<br>1.600<br>1.400<br>1.200<br>1.000<br>800<br>600<br>400<br>200<br>0<br>2016 2018 2020 2022 2024<br>1.633,8<br>1.227,9 1.312,8 1.382,3<br>1.110,5<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 48
 
@@ -1979,7 +1940,6 @@ Ajuntament Sora
 <!-- Start of picture text -->
 20<br>0<br>-20<br>-40<br>-60<br>-80<br>-10 0<br>2016 2018 2020 2022 2024<br>19,7<br>10,7<br>-25,7 -22,8<br>-90,3<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 49
 
@@ -2018,7 +1978,6 @@ Ajuntament Sora
 <!-- Start of picture text -->
 2,0<br>1,6<br>1,2<br>0,8<br>0,4<br>0, 0<br>2016 2018 2020 2022 2024<br>2,1 2,1<br>2,0<br>1,8<br>1,0<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 50
 
@@ -2053,7 +2012,6 @@ Ajuntament Sora
 <!-- Start of picture text -->
 70<br>60<br>50<br>40<br>30<br>20<br>10<br>0<br>40 2016 2018 2020 2022 2024<br>35<br>30<br>25<br>20<br>15<br>10<br>5<br>0<br>2016 2018 2020 2022 2024<br>8<br>7<br>6<br>5<br>4<br>3<br>2<br>1<br>0<br>2016 2018 2020 2022 2024<br>63,8 69,1 66,9 62,4 60,7<br>36,1 37,9<br>32,5 30,9<br>23,5<br>7,4<br>3,7<br>2,2<br>1,5 1,4<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 51
 
@@ -2110,7 +2068,6 @@ Ajuntament Sora
 |Tram pressupostari|100,0|100,0|100,0|100,0|100,0|
 
 
-Ajuntament Sora 
 
 52
 
@@ -2125,7 +2082,6 @@ Ajuntament Sora
 |Tram pressupostari|21,4|
 
 
-Ajuntament Sora 
 
 53
 
@@ -2172,7 +2128,6 @@ Incidència dels capítols I i II d’ingressos sobre el total del pressupost d�
 
 ingressos capítol I + capítol II x 100 total ingressos 
 
-Ajuntament Sora 
 
 54
 
@@ -2226,7 +2181,6 @@ ingressos capítol IV x 100 total ingressos
 
 despesa capítol I habitants 
 
-Ajuntament Sora 
 
 55
 
@@ -2283,7 +2237,6 @@ Distribució dels capítols I, II, III i IV del pressupost de despesa sobre el t
 |total despeses corrents||total despeses corrents||
 
 
-Ajuntament Sora 
 
 56
 
@@ -2314,7 +2267,6 @@ ingressos corrents - despeses corrents habitants
 <!-- Start of picture text -->
 despeses corrents despeses de capital<br>x 100 x 100<br>total despeses total despeses<br>despeses financeres<br>x 100<br> total despeses<br><!-- End of picture text -->
 
-Ajuntament Sora 
 
 57
 
@@ -2329,7 +2281,6 @@ Els municipis participants en l'edició de 2024 són els següents:
 
 Abella de la Conca Clariana de Cardener Granyena de Segarra Aguilar de Segarra Colera Gratallops Alàs i Cerc Colldejou Gualta Albanyà Collsuspina Guimerà Alcanó Colomers Guixers Alfara de Carles Conca de Dalt Isòvol Alfés Conesa Ivars de Noguera Algerri Copons Ivorra Alins Crespià Jafre Almatret Cubells Josa i Tuixén Alòs de Balaguer Das Juià Alpens Duesaigües Juncosa Alt Àneu El Brull La Baronia de Rialb Arbolí El Cogul La Bisbal de Falset Argelaguer El Lloar La Coma i la Pedra Argençola El Masroig La Febró Arnes El Milà La Figuera Arres El Molar La Floresta Arsèguel El Pont d'Armentera La Guingueta d'Àneu Aspa El Pont de Bar La Masó Baix Pallars El Rourell La Molsosa Barberà de la Conca El Soleràs La Morera de Montsant Bassella El Vilosell La Nou de Berguedà Bausen Els Garidells La Palma d'Ebre Bellaguarda Els Guiamets La Pera Bellmunt del Priorat Els Omellons La Pobla de Cérvoles Bellmunt d'Urgell Els Omells de na Gaia La Pobla de Massaluca Bellprat Els Torms La Quar Beuda Es Bòrdes La Selva de Mar Biosca Espinelves La Sentiu de Sió Biure Espolla La Tallada d'Empordà Blancafort Esponellà La Torre de Fontaubella Boadella i les Escaules Espot La Vajol Borredà Estamariu La Vansa i Fórnols Bovera Estaràs La Vilella Alta Brunyola i Sant Martí Sapresa Esterri de Cardós La Vilella Baixa Cabacés Farrera L'Albagés Cabanabona Fígols L'Argentera Cabanelles Fígols i Alinyà Les Avellanes i Santa Linya Cabó Figuerola del Camp Les Llosses Calonge de Segarra Fogars de Montclús Les Oluges Campelles Foixà Les Piles Canejan Fontanilles Les Valls d'Aguilar Cantallops Foradada L'Espluga Calba Capafonts Forès L'Espunyola Capçanes Freginals L'Estany Capolat Fulleda Lladorre Caseres Gaià Lladurs Castell de l'Areny Gallifa Llardecans Castell de Mur Garrigàs Llavorsí Castellar de la Ribera Garrigoles Lles de Cerdanya Castellar de n'Hug Gavet de la Conca Llimiana Castellar del Riu Gisclareny Llobera Castellfollit de Riubregós Gombrèn Llorac Castellfollit del Boix Gósol Lluçà Cava Granera Madremanya Cistella Granyanella Maià de Montcal Ciutadilla Granyena de les Garrigues Maldà 
 
-Ajuntament Sora 
 
 58
 
@@ -2339,7 +2290,6 @@ Malla Renau Margalef Ribera d'Ondara Marganell Riner Masarac Riu de Cerdanya Mas
 
 Tírvia Tiurana Torrebesses Torrent Torre-serona Torroja del Priorat Toses Ullastret Ulldemolins Ultramort Urús Vall de Cardós Vallbona de les Monges Vallcebre Vallclara Vallfogona de Ripollès Vallfogona de Riucorb Veciana Vespella de Gaià Vidrà Vilada Viladamat Viladasens Vilallonga de Ter Vilamacolum Vilamaniscle Vilamòs Vilanant Vilanova de l'Aguda Vilanova de Meià Vilanova de Prades Vilanova de Sau Vilaür Vilaverd Vilopriu Vinaixa Vinebre Viver i Serrateix 
 
-Ajuntament Sora 
 
 59
 
@@ -2354,7 +2304,6 @@ Els municipis participants en l'edició de 2022 són els següents:
 
 Abella de la Conca Castell de Mur Granyena de les Garrigues Aguilar de Segarra Castellar de la Ribera Granyena de Segarra Alàs i Cerc Castellar de n'Hug Gratallops Albagés, l' Castellar del Riu Gualta Albanyà Castellfollit de Riubregós Guiamets, els Alcanó Castellfollit del Boix Guimerà Alfara de Carles Cava Guingueta d'Àneu, la Alfés Cistella Guixers Algerri Ciutadilla Isòvol Alins Clariana de Cardener Ivars de Noguera Alió Cogul, el Ivorra Almatret Colera Jafre Alòs de Balaguer Colldejou Josa i Tuixén Alpens Collsuspina Juià Alt Àneu Colomers Juncosa Arbolí Coma i la Pedra, la Lladorre Argelaguer Conca de Dalt Lladurs Argençola Conesa Llardecans Argentera, l' Copons Llavorsí Arnes Crespià Lles de Cerdanya Arres Cubells Llimiana Arsèguel Das Lloar, el Aspa Duesaigües Llobera Avellanes i Santa Linya, les Espinelves Llorac Baix Pallars Espluga Calba, l' Llosses, les Barberà de la Conca Espolla Lluçà Baronia de Rialb, la Esponellà Madremanya Bassella Espot Maià de Montcal Bausen Espunyola, l' Maldà Bellaguarda Estamariu Malla Bellmunt del Priorat Estany, l' Margalef Bellmunt d'Urgell Estaràs Marganell Bellprat Esterri de Cardós Masarac Beuda Farrera Masó, la Biosca Febró, la Masroig, el Bisbal de Falset, la Fígols Massoteres Biure Fígols i Alinyà Meranges Blancafort Figuera, la Mieres Boadella i les Escaules Figuerola del Camp Milà, el Bolvir Floresta, la Molar, el Bòrdes, Es Fogars de Montclús Mollet de Peralada Borredà Foixà Molló Bovera Fontanilles Molsosa, la Brull, el Foradada Montclar Brunyola i Sant Martí Sapresa Forès Montferri Cabacés Freginals Montmajor Cabanabona Fulleda Montmaneu Cabanelles Gaià Montoliu de Lleida Cabó Gallifa Montoliu de Segarra Calonge de Segarra Garidells, els Montornès de Segarra Campelles Garrigàs Mont-ral Canejan Garrigoles Montseny Cantallops Gavet de la Conca Morera de Montsant, la Capafonts Gisclareny Mura Capçanes Gombrèn Nalec Capolat Gósol Navès Caseres Granera Nou de Berguedà, la Castell de l'Areny Granyanella Odèn 
 
-Ajuntament Sora 
 
 60
 
@@ -2370,7 +2319,6 @@ Urús
 
 Vajol, la Vall de Cardós Vallbona de les Monges Vallcebre Vallclara Vallfogona de Ripollès Vallfogona de Riucorb Valls d'Aguilar, les Vansa i Fórnols, la Veciana Vespella de Gaià Vidrà Vilada Viladamat Viladasens Vilallonga de Ter Vilamacolum Vilamaniscle Vilamòs Vilanant Vilanova de l'Aguda Vilanova de Meià Vilanova de Prades Vilanova de Sau Vilaür Vilaverd Vilella Alta, la Vilella Baixa, la Vilopriu Vilosell, el Vinaixa Vinebre Viver i Serrateix 
 
-Ajuntament Sora 
 
 61
 
@@ -2385,7 +2333,6 @@ Els municipis participants en l'edició de 2020 són els següents:
 
 Abella de la Conca Castell de l'Areny Gósol Aguilar de Segarra Castell de Mur Granera Alàs i Cerc Castellar de la Ribera Granyanella Albagés, l' Castellar de n'Hug Granyena de les Garrigues Albanyà Castellar del Riu Granyena de Segarra Albiol, l' Castellfollit de Riubregós Gratallops Alcanó Castellfollit del Boix Gualta Alfara de Carles Cava Guiamets, els Alfés Cistella Guimerà Algerri Ciutadilla Guingueta d'Àneu, la Alins Clariana de Cardener Guixers Alió Cogul, el Isòvol Almatret Colera Ivars de Noguera Alòs de Balaguer Colldejou Ivorra Alpens Collsuspina Jafre Alt Àneu Colomers Josa i Tuixén Arbolí Coma i la Pedra, la Juià Argelaguer Conca de Dalt Juncosa Argençola Conesa Lladorre Argentera, l' Copons Lladurs Arnes Crespià Llardecans Arres Cubells Llavorsí Arsèguel Das Lles de Cerdanya Aspa Duesaigües Llimiana Avellanes i Santa Linya, les Espinelves Lloar, el Baix Pallars Espluga Calba, l' Llobera Barberà de la Conca Espolla Llorac Baronia de Rialb, la Esponellà Llosses, les Bassella Espot Lluçà Bausen Espunyola, l' Madremanya Bellaguarda Estamariu Maià de Montcal Bellmunt del Priorat Estany, l' Maldà Bellmunt d'Urgell Estaràs Malla Bellprat Esterri de Cardós Margalef Beuda Farrera Marganell Biosca Febró, la Masarac Bisbal de Falset, la Fígols Masó, la Biure Fígols i Alinyà Masroig, el Blancafort Figuera, la Massoteres Boadella i les Escaules Figuerola del Camp Meranges Bolvir Floresta, la Mieres Bòrdes, Es Fogars de Montclús Milà, el Borredà Foixà Molar, el Bovera Fontanals de Cerdanya Mollet de Peralada Brull, el Fontanilles Molló Brunyola i Sant Martí Sapresa Foradada Molsosa, la Cabacés Forès Montclar Cabanabona Freginals Montferri Cabanelles Fulleda Montmajor Cabó Gaià Montmaneu Calonge de Segarra Gallifa Montoliu de Lleida Campelles Garidells, els Montoliu de Segarra Canejan Garrigàs Montornès de Segarra Cantallops Garrigoles Mont-ral Capafonts Gavet de la Conca Montseny Capçanes Ger Morera de Montsant, la Capolat Gisclareny Mura Caseres Gombrèn Nalec 
 
-Ajuntament Sora 
 
 62
 
@@ -2395,7 +2342,6 @@ Navès Rodonyà Nou de Berguedà, la Rourell, el Nulles Rubió Odèn Rupià Ogas
 
 Tírvia Tiurana Torms, els Torre de Fontaubella, la Torrebesses Torrent Torre-serona Torroja del Priorat Toses Ullastret Ulldemolins Ultramort Urús Vajol, la Vall de Cardós Vallbona de les Monges Vallcebre Vallclara Vallfogona de Ripollès Vallfogona de Riucorb Valls d'Aguilar, les Vansa i Fórnols, la Veciana Vespella de Gaià Vidrà Vilada Viladamat Viladasens Vilallonga de Ter Vilamacolum Vilamaniscle Vilamòs Vilanant Vilanova de l'Aguda Vilanova de Meià Vilanova de Prades Vilanova de Sau Vilaür Vilaverd Vilella Alta, la Vilella Baixa, la Vilopriu Vilosell, el Vinaixa Vinebre Viver i Serrateix 
 
-Ajuntament Sora 
 
 63
 
@@ -2410,7 +2356,6 @@ Els municipis participants en l'edició de 2018 són els següents:
 
 Abella de la Conca Castell de Mur Fulleda Aguilar de Segarra Castellar de la Ribera Gaià Alàs i Cerc Castellar de n'Hug Gallifa Albanyà Castellar del Riu Garrigàs Alcanó Castellfollit de Riubregós Garrigoles Alfara de Carles Castellfollit del Boix Gavet de la Conca Alfés Cava Ger Algerri Cava Gisclareny Alins Cistella Gombrèn Alió Ciutadilla Gósol Almatret Clariana de Cardener Granera Alòs de Balaguer Colldejou Granyanella Alpens Collsuspina Granyena de les Garrigues Alt Àneu Colomers Granyena de Segarra Arbolí Conca de Dalt Gratallops Argelaguer Conesa Gualta Argençola Copons Guimerà Arnes Crespià Guixers Arres Cubells Isòvol Arsèguel Das Ivars de Noguera Aspa Duesaigües Ivorra Baix Pallars El Brull Jafre Barberà de la Conca El Cogul Josa i Tuixén Bassella El Lloar Juià Bausen El Milà Juncosa Bellaguarda El Molar La Baronia de Rialb Bellmunt del Priorat El Pont de Bar La Bisbal de Falset Bellmunt d'Urgell El Rourell La Coma i la Pedra Bellprat El Soleràs La Febró Beuda El Vilosell La Figuera Biosca Els Garidells La Floresta Biure Els Guiamets La Guingueta d'Àneu Blancafort Els Omellons La Masó Boadella i les Escaules Els Omells de na Gaia La Molsosa Bolvir Els Torms La Morera de Montsant Borredà Es Bòrdes La Nou de Berguedà Bovera Espinelves La Palma d'Ebre Brunyola Espolla La Pera Cabacés Esponellà La Pobla de Cérvoles Cabanabona Espot La Pobla de Massaluca Cabanelles Estamariu La Quar Cabó Estaràs La Selva de Mar Calonge de Segarra Esterri de Cardós La Sentiu de Sió Campelles Farrera La Tallada d'Empordà Campins Fígols La Torre de Fontaubella Campllong Figuerola del Camp La Vajol Canejan Fogars de Montclús La Vansa i Fórnols Cantallops Foixà La Vilella Alta Capafonts Fontanals de Cerdanya La Vilella Baixa Capçanes Fontanilles L'Albagés Capolat Foradada L'Albiol Caseres Forès L'Argentera Castell de l'Areny Freginals Les Avellanes i Santa Linya 
 
-Ajuntament Sora 
 
 64
 
@@ -2418,7 +2363,6 @@ Ajuntament Sora
 
 Les Llosses Pinell de Solsonès Sarroca de Bellera Les Oluges Pinós Sarroca de Lleida Les Piles Pira Savallà del Comtat Les Valls d'Aguilar Planoles Senan L'Espluga Calba Poboleda Senterada L'Espunyola Pontils Serra de Daró L'Estany Pontons Setcases Lladorre Pontós Siurana Lladurs Porrera Sobremunt Llardecans Pradell de la Teixeta Sora Llavorsí Prat de Comte Soriguera Lles de Cerdanya Prats i Sansor Sunyer Llimiana Preixana Susqueda Llobera Preixens Tagamanent Llorac Prullans Talamanca Lluçà Puiggròs Talavera Madremanya Puigverd d'Agramunt Tarrés Maià de Montcal Pujalt Tarroja de Segarra Maldà Queralbs Tavèrnoles Malla Rabós Tavertet Margalef Regencós Terrades Marganell Renau Tírvia Masarac Ribera d'Ondara Tiurana Masllorenç Riner Torrebesses Massoteres Riu de Cerdanya Torrent Meranges Riudaura Torre-serona Mieres Riumors Torroja del Priorat Mollet de Peralada Rocafort de Queralt Toses Molló Rodonyà Ullastret Montclar Rubió Ulldemolins Montferri Rupià Ultramort Montmajor Rupit i Pruit Urús Montmaneu Sagàs Vall de Cardós Montoliu de Lleida Salàs de Pallars Vallbona de les Monges Montoliu de Segarra Saldes Vallcebre Montornès de Segarra Sales de Llierca Vallclara Mont-ral Sanaüja Vallfogona de Ripollès Montseny Sant Agustí de Lluçanès Vallfogona de Riucorb Mura Sant Andreu Salou Veciana Nalec Sant Aniol de Finestres Vespella de Gaià Navès Sant Esteve de la Sarga Vidrà Nulles Sant Ferriol Vilada Odèn Sant Guim de la Plana Viladamat Ogassa Sant Jaume de Frontanyà Viladasens Oliola Sant Joan de Mollet Vilallonga de Ter Ordis Sant Julià de Cerdanyola Vilamacolum Orís Sant Llorenç de la Muga Vilamaniscle Orpí Sant Martí d'Albars Vilamòs Osor Sant Martí Sesgueioles Vilanant Ossó de Sió Sant Martí Vell Vilanova de l'Aguda Palau de Santa Eulàlia Sant Miquel de Campmajor Vilanova de Meià Palau-sator Sant Mori Vilanova de Prades Palol de Revardit Sant Pere Sallavinera Vilanova de Sau Pardines Sant Sadurní d'Osormort Vilaür Parlavà Santa Cecília de Voltregà Vilaverd Passanant i Belltall Santa Fe del Penedès Vilopriu Pedret i Marzà Santa Llogaia d'Àlguema Vinaixa Penelles Santa Maria de Besora Vinebre Perafita Santa Maria de Merlès Viver i Serrateix Peramola Santa Maria de Miralles 
 
-Ajuntament Sora 
 
 65
 
@@ -2433,7 +2377,6 @@ Els municipis participants en l'edició de 2016 són els següents:
 
 Abella de la Conca Castellar de la Ribera Gaià Aguilar de Segarra Castellar de n'Hug Gallifa Alàs i Cerc Castellar del Riu Garrigàs Albanyà Castellfollit de Riubregós Garrigoles Alcanó Castellfollit del Boix Gavet de la Conca Alfara de Carles Cava Ger Alfés Cistella Gisclareny Algerri Ciutadilla Gombrèn Alins Clariana de Cardener Gósol Alió Colldejou Granera Almatret Collsuspina Granyanella Alòs de Balaguer Colomers Granyena de les Garrigues Alpens Conca de Dalt Granyena de Segarra Alt Àneu Conesa Gratallops Arbolí Copons Gualta Argelaguer Crespià Guimerà Argençola Cubells Guixers Arnes Das Isòvol Arres Duesaigües Ivars de Noguera Arsèguel El Brull Ivorra Aspa El Cogul Jafre Baix Pallars El Lloar Josa i Tuixén Bassella El Milà Juià Bausen El Molar Juncosa Bellaguarda El Pont de Bar La Baronia de Rialb Bellmunt del Priorat El Rourell La Bisbal de Falset Bellmunt d'Urgell El Soleràs La Coma i la Pedra Bellprat El Vilosell La Febró Beuda Els Garidells La Figuera Biosca Els Guiamets La Floresta Biure Els Omellons La Guingueta d'Àneu Blancafort Els Omells de na Gaia La Masó Boadella i les Escaules Els Torms La Molsosa Bolvir Es Bòrdes La Morera de Montsant Bovera Espinelves La Nou de Berguedà Brunyola Espolla La Palma d'Ebre Cabacés Esponellà La Pera Cabanabona Espot La Pobla de Cérvoles Cabanelles Estamariu La Pobla de Massaluca Cabó Estaràs La Quar Calonge de Segarra Esterri de Cardós La Selva de Mar Campelles Farrera La Sentiu de Sió Campins Fígols La Tallada d'Empordà Campllong Figuerola del Camp La Torre de Fontaubella Canejan Fogars de Montclús La Vajol Cantallops Foixà La Vansa i Fórnols Capafonts Fontanals de Cerdanya La Vilella Alta Capçanes Fontanilles La Vilella Baixa Capolat Foradada L'Albagés Caseres Forès L'Albiol Castell de l'Areny Freginals L'Argentera Castell de Mur Fulleda Les Avellanes i Santa Linya 
 
-Ajuntament Sora 
 
 66
 
@@ -2441,7 +2384,6 @@ Ajuntament Sora
 
 Les Llosses Pinós Sarroca de Lleida Les Oluges Pira Savallà del Comtat Les Piles Planoles Senan Les Valls d'Aguilar Poboleda Senterada L'Espluga Calba Pontils Serra de Daró L'Espunyola Pontons Setcases L'Estany Pontós Siurana Lladorre Porrera Sobremunt Lladurs Pradell de la Teixeta Sora Llardecans Prat de Comte Soriguera Llavorsí Prats i Sansor Sunyer Lles de Cerdanya Preixana Susqueda Llimiana Preixens Tagamanent Llobera Prullans Talamanca Llorac Puiggròs Talavera Lluçà Puigverd d'Agramunt Tarrés Madremanya Pujalt Tarroja de Segarra Maià de Montcal Queralbs Tavèrnoles Maldà Rabós Tavertet Malla Regencós Terrades Margalef Renau Tírvia Marganell Ribera d'Ondara Tiurana Masarac Riner Torrebesses Massoteres Riu de Cerdanya Torrent Meranges Riudaura Torre-serona Mieres Riumors Torroja del Priorat Mollet de Peralada Rocafort de Queralt Toses Molló Rubió Ullastret Montclar Rupià Ulldemolins Montferri Rupit i Pruit Ultramort Montmajor Sagàs Urús Montmaneu Salàs de Pallars Vall de Cardós Montoliu de Segarra Saldes Vallbona de les Monges Montornès de Segarra Sales de Llierca Vallcebre Mont-ral Sanaüja Vallclara Montseny Sant Agustí de Lluçanès Vallfogona de Ripollès Mura Sant Andreu Salou Vallfogona de Riucorb Nalec Sant Aniol de Finestres Veciana Navès Sant Esteve de la Sarga Vespella de Gaià Nulles Sant Ferriol Vidrà Odèn Sant Guim de la Plana Vilada Ogassa Sant Jaume de Frontanyà Viladamat Oliola Sant Joan de Mollet Viladasens Ordis Sant Julià de Cerdanyola Vilallonga de Ter Orís Sant Llorenç de la Muga Vilamacolum Orpí Sant Martí d'Albars Vilamaniscle Osor Sant Martí Sesgueioles Vilamòs Ossó de Sió Sant Martí Vell Vilanant Palau de Santa Eulàlia Sant Miquel de Campmajor Vilanova de l'Aguda Palau-sator Sant Mori Vilanova de Meià Palol de Revardit Sant Pere Sallavinera Vilanova de Prades Pardines Sant Sadurní d'Osormort Vilanova de Sau Parlavà Santa Cecília de Voltregà Vilaür Passanant i Belltall Santa Fe del Penedès Vilaverd Pedret i Marzà Santa Llogaia d'Àlguema Vilopriu Penelles Santa Maria de Besora Vinebre Perafita Santa Maria de Merlès Viver i Serrateix Peramola Santa Maria de Miralles Pinell de Solsonès Sarroca de Bellera 
 
-Ajuntament Sora 
 
 67
 

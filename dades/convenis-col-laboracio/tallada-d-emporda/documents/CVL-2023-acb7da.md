@@ -55,7 +55,6 @@ DEL BAIX EMPORDA
 CONVENI ENTRE EL CONSELL COMARCAL DEL BAIX EMPORDÀ I L'AJUNTAMENT DE
 LA TALLADA D'EMPORDÀ D'ENCÀRREC DE GESTIÓ PER LA LICITACIÓ I L'EXECUCIÓ
 DE L'OBRA D'OBERTURA DE LES FRANGES DE PROTECCIÓ D'INCENDIS A FAVOR DEL
-CONSELL COMARCAL
 
 REUNITS:
 
@@ -142,8 +141,6 @@ Maria Lourdes Palomino Pellicer
 Secretària
 
 ze aa : --
-CONSELL COMARCAL
-DEL BAIX EMPORDA
 
 € per finançar la gestió prèvia a la licitació i execució de les obres d'execució de les franges de
 protecció d'incendis, i de 12.252,83 € (iva inclòs) per l'execució de les obres d'obertura de les
@@ -216,8 +213,6 @@ CIF: P6700009A
 <!-- pàgina 3 -->
 
 a
-CONSELL COMARCAL
-DEL BAIX EMPORDA
 
 En prova d'acceptació i de conformitat, les parts concurrents en la representació legal que
 exerceixen, signen el present conveni, juntament amb els secretaris de les corporacions
@@ -260,8 +255,6 @@ n Document signat electrò:
 
 <!-- pàgina 4 -->
 
-CONSELL COMARCAL
-DEL BAIX EMPORDA
 
 ANNEX I.
 
@@ -344,8 +337,6 @@ Verificació: http:
 
 <!-- pàgina 5 -->
 
-CONSELL COMARCAL
-DEL BAIX EMPORDA
 
 Impressió de la carta
 
@@ -430,8 +421,6 @@ Verificació: http:
 
 <!-- pàgina 6 -->
 
-CONSELL COMARCAL
-DEL BAIX EMPORDA
 
 e)
 
@@ -524,8 +513,6 @@ Verificació: http:
 <!-- pàgina 7 -->
 
 — doni 8 gn
-CONSELL COMARCAL
-DEL BAIX EMPORDA
 
 h) Difusió i informació a la població
 o Sessions informatives

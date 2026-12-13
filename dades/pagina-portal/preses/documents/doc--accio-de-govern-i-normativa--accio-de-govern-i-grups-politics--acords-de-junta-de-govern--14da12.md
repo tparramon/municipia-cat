@@ -52,7 +52,6 @@ Página **1** de **23**
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 ### 8. Precs i preguntes. 
 
@@ -82,11 +81,9 @@ R.E 1-2017-002156-2 – Es rep, provinent de la Diputació de Girona, carta info
 
 R.E 1-2017-002164-2 – Des de la Direcció General d’Administració Local s’informa que s’ha denegat provisionalment la concessió de subvenció per a inversions en camins públics locals. Es concedeix un termini de 10 dies hàbils per a formular al·legacions. 
 
-Página **2** de **23**
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 R.E 1-2017-002180-1 – RCR ARQUITECTES agraeixen la carta de felicitació amb motiu d’haver estat guardonats amb el Premi Pritzker 2017. 
 
@@ -102,11 +99,9 @@ R.E 1-2017-002094-2 – La companyia Mag Marc, sol·licita les instal·lacions m
 
 16/10/2017 – Reunió a la seu del Patronat de Turisme Costa Brava- Girona (Avda. Sant Francesc, 29) per tractar d’iniciar el projecte del bosc terapèutic de Can Serra. El projecte s'inspira en el que es va dur a terme a Alemanya, al Land de MecklenburgPomerània Occidental, conjuntament amb 53 balnearis i centres de salut, i en el qual s'inclou el bosc terapèutic com un nou producte de turisme de salut. El pla promou el model de bosc en custòdia; és a dir, el propietari obté una petita compensació dels ingressos, un percentatge a l'entorn del 15%, a canvi d'un contracte per l'ús terapèutic de la finca. Es busca la complicitat del propietari a l'hora de negociar, per exemple, el temps de la cessió –cada conveni és diferent, però el mínim són cinc anys. Els set boscos que configurarien la primera xarxa són Palau-sacosta, a Girona, que seria el primer de caire urbà; Can Fornaca, a Caldes de Malavella, que fa un any ja havia posat en marxa el projecte en solitari; <u>Can Serra, a les Preses; les Arenes, a Sant</u> Hilari Sacalm, amb el valor afegit de trobar-se a les Guilleries, i els Aigols, a Vidrà, que surt dels límits de la demarcació. Hi ha dos boscos que s'hi han afegit de fa poc i la cartografia no està encara detallada: s'ha arribat a un acord amb l'Ajuntament de Tossa de Mar pel bosc de Sant Grau i amb el propietari del bosc de Requesens, a la Jonquera, al costat del castell. Cada bosc tindrà un projecte concret amb un pressupost a l'entorn dels 30.000 euros per a cadascun, que inclou l'arranjament de senders i de la vegetació. A més de definir un itinerari, també es preveu la necessitat d'ubicar-hi un espai de descans pensat per fer-hi activitats de relaxació o meditació. Els boscos en custòdia no seran d'accés lliure i caldrà entrar-hi amb guiatge, per això es preveu formar guies forestals terapèutics. Els boscos de titularitat pública, com el de Palau-sacosta, són d'accés lliure. La idea és començar al juny la implementació dels itineraris a Palau-sacosta i a Can Fornaca i més tard els de Can Serra i al bosc de les Arenes. La previsió és que tots els boscos estiguin operatius a la tardor. 
 
-Página **3** de **23**
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 Membres de la Comissió de Festes posen de manifest que el Planeta Màgic va obrir portes i bar per prestar servei de bar la nit que actuava TXARANGO. 
 
@@ -136,11 +131,9 @@ Amb la sol·licitud acompanya plànols d’emplaçament i de secció de les obre
 
 Consta informe favorable emès per l’arquitecte tècnic municipal en data 10/10/2017. 
 
-Página **4** de **23**
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 Consta informe  emès pel secretari municipal en data 16/10/2017. 
 
@@ -166,11 +159,9 @@ _Quart.- Comunicar a l’interessat que les obres s’hauran d’executar en un 
 
 _Cinquè.- Advertir a l’interessat que si en el transcurs d’algun dels dos terminis sense haver començat les obres o bé sense haver-les acabat, comportarà la caducitat de la present llicència. Havent caducat la llicència, les obres no es podran iniciar ni prosseguir si no se’n demana i se n’obté una de nova._ 
 
-Página **5** de **23**
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 _Sisè.- Advertir que les condicions generals per a la present llicència d’obra són les següents:_ 
 
@@ -192,11 +183,9 @@ _11- El davant de la casa o del solar on es realitzin les obres de nova construc
 
 _13- L’import dels drets que aquesta llicència pot comportar, l’interessat haurà d’ingressar-lo a la dipositaria municipal abans del dia 20 del mes següent al d’aquesta notificació, en conformitat en el que disposa el reglament general de recaptació, sense perjudici d’aplicació dels recàrrecs de pròrroga i apressament consegüents si no ho efectua en l’esmentat termini._ 
 
-Página **6** de **23**
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 _14- En lloc visible de l’obra, haurà de figurar el cartell que es lliura amb la corresponent llicència. La infracció d’aquesta condició donarà lloc als perjudicis legals que causi. 15- Una vegada acabada l’obra l’interessat en el termini legal, haurà d’efectuar la corresponent declaració d’alta o variació de les condicions físiques de la finca, a efectes de la seva tributació en al contribució per riquesa urbana._ 
 
@@ -218,11 +207,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 Primer.- Donar-se per assabentat de la comunicació de primera utilització i ocupació de l’edifici plurifamiliar situat al c/Murrià 41, distribuït en tres habitatges adossats, i subjecte al règim de propietat horitzontal. La correspondència cadastral del referit edifici és: Urbana 5560108DG5656S0001DZ. 
 
-Página **7** de **23**
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 Segon – Comunicar la present resolució a l’interessat. 
 
@@ -258,11 +245,9 @@ I d’una altra part:
 
 — El **Sr. JPP** , major d’edat, amb DNI núm. 40248[...], en qualitat de president de l’associació 
 
-Página **8** de **23**
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 **SOCIETAT DE CAÇADORS DE LES PRESES** amb CIF núm. G17358994, a la que representa en aquest acte, amb domicili als efectes de notificacions CR MAJOR , 2 - 17178 LES PRESES. 
 
@@ -301,11 +286,9 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 
 |ALCALDE|PRESIDENT”|
 
 
-Página **9** de **23**
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 _Segon.-_ Facultar al Sr. alcalde per a la signatura del present conveni. 
 
@@ -341,11 +324,9 @@ I d’una altra part:
 
 #### **CONVENEN** 
 
-Página **10** de **23**
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 **Primer.-** Que  l’associació CORAL PUIGSACALM es compromet a realitzar durant l’any 2017 concerts arreu de les comarques gironines, actes religiosos, misses, celebracions i col·laboracions amb diferents entitats del municipi de les Preses. 
 
@@ -384,11 +365,9 @@ _Tercer.-_ Publicar la present concessió a la Base de dades nacional de subvenc
 
 _Quart.-_ Comunicar aquest acord a la Coral Puigsacalm. 
 
-Página **11** de **23**
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 ### **7.3. Proposta d'aprovació d'una liquidació complementaria corresponent al 2n trimestre d'IAE 2017, de l’empresa Construccions J Pallas SL, ubicada al carrer de les Noves Tecnologies, 6.** 
 
@@ -419,11 +398,9 @@ En data 5 d’octubre de 2017 (RS núm. 2-2017-001005-2) es va fer tramesa de la
 
 Els serveis tècnics del Consell Comarcal de la Garrotxa en data 16 d’octubre de 2017 (REN núm. 1-2017-002184-2, de data 18 d’octubre de 2017), van avaluar i considerar suficient la documentació aportada i van emetre informe favorable. 
 
-Página **12** de **23**
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 De conformitat amb la Llei 16/2015, del 21 de juliol, de simplificació de l’activitat administrativa de l’Administració de la Generalitat i dels governs locals de Catalunya i d’impuls de l’activitat econòmica; l’article 20 de la Llei 3/2010, de 18 de febrer de prevenció i seguretat en matèria d’incendis en establiments, activitats, infraestructures i edificis; així com els articles 21.1.q) de la LBRL i 53.1.r) del Decret Legislatiu 2/2003, de 28 d’abril pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya. 
 
@@ -445,11 +422,9 @@ _Sisè.-_ Notificar el present acord a l’empresa TRANSPORTS BADOSA SA i al Con
 
 Vist que l’article 333 del Text Refós de la Llei de Contractes del Sector Públic, aprovat pel Reial decret Legislatiu 3/2011, de 14 de novembre, estableix, amb caràcter general, l’obligació dels òrgans de contractació de totes les administracions públiques i de la resta d’entitats incloses en l’àmbit d’aplicació d’aquesta Llei, de comunicar al Registre de contractes del sector públic, per a la seva inscripció, les dades bàsiques dels contractes adjudicats, com també, si escau, les seves modificacions, pròrrogues, variacions de terminis o de preu, el seu import final i extinció. 
 
-Página **13** de **23**
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 Vista l’Ordre ECO/47/2013, de 15 de març, per la qual es regula el funcionament i s’aprova l’aplicació del Registre públic de contractes de la Generalitat de Catalunya, publicada al DOGC núm. 6344 de 27 de març de 2013. L’article 1.2 d’aquesta Ordre disposa que el Registre públic de contractes de la Generalitat de Catalunya es constitueix en un instrument adient per permetre el compliment a les obligacions d’informació de dades dels contractes públics que adjudiquin les entitats de l’Administració local catalana que ho sol·licitin, d’acord amb el que disposa la legislació de contractes del sector públic. 
 
@@ -469,11 +444,9 @@ Amb  data  14 de gener  de 2014  la Junta de Govern Local va acordar atorgar una
 
 En el mateix conveni es preveia entre d'altres, com a causa de resolució de la concessió l'impagament del cànon. També s'hi preveia que la resolució per aquesta causa comportaria l'adopció de les mesures pertinents de rescabalament dels danys i perjudicis causats. 
 
-Página **14** de **23**
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 Amb data 24 de febrer de 2015 la Junta de Govern Local va acordar prorrogar la vigència de la referida llicència d'ocupació temporal per a l'ús privatiu de la nau 4, fins al dia 31 de desembre de 2017, extrem que va ser comunicat a l'interessat en data 11/03/2015. 
 
@@ -497,11 +470,9 @@ Val a dir que l’adreça de correu electrònic "e[...]@yahoo.es" havia estat em
 
 Posat en contacte telefònic l'Alcalde de I'Ajuntament de les Preses amb el Sr. AFS en la seva condició de legal representant d'EXCAT INTERNACIONAL, S.L, a l’objecte d’informar-lo de la comunicació intentada, aquest va facilitar al primer una nova 
 
-Página **15** de **23**
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 adreça  de  correu  electrònic <u>t[...]@yahoo.es, on realitzar les notificacions i</u> comunicacions. 
 
@@ -521,11 +492,9 @@ Amb data 17 d'octubre a requeriment de l’instructor de l'expedient l'arquitect
 
 Fonaments de dret: 
 
-Página **16** de **23**
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 Amb data 14 de gener de 2014 la Junta de Govern de I'Ajuntament de les Preses va atorgar a EXCAT INTERNACIONAL, S.L, una concessió demanial pera l'ús privatiu de la nau 4, ubicada a l'equipament municipal anomenat Centre d'Empreses situat al polígon industrial d'aquesta població. El Centre d'Empreses va ser creat a iniciativa de I'Ajuntament de les Preses com un instrument per al desenvolupament econòmic i social en l'àmbit local i comarcal, essent el seu objectiu principal fer compatibles el creixement econòmic, l'equilibri territorial, el desenvolupament de polítiques de respecte al medi ambient i de polítiques socials encaminades a evitar l'exclusió social. 
 
@@ -541,11 +510,9 @@ Malgrat aquesta exclusió, la normativa de contractes del sector públic pot res
 
 La "legislació específica" o "normes especials" de les concessions demanials, segons les expressions utilitzades pel TRLCSP, és el resultat de la concurrència de diversos conjunts normatius, és a dir, la legislació sectorial aplicable -en el cas que existeixi- ; 
 
-Página **17** de **23**
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 les disposicions sobre aquest tipus de concessions contingudes en la legislació de patrimoni de les administracions públiques, i, en el cas present, la legislació de règim local. 
 
@@ -561,11 +528,9 @@ La regulació des de la perspectiva del patrimoni de les administracions i des d
 
 Segons l'article 228 del TRLMRLC, l'extinció de la concessió demanial _"és efectuada per via administrativa pels mateixos ens locals, un cop instruït l'expedient i escoltats els interessats"._ En aquest mateix sentit, l'article 71 del RPEL estableix: _"L'exercici de la facultat de l'ens local de cessar l'ús privatiu del bé de domini públic requereix, sigui quin sigui el títol que l'empari i encara que aquest sigui en concepte de precari, la incoació de l'expedient administratiu contradictori dirigit a_ 
 
-Página **18** de **23**
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 _determinar la naturalesa de l'ocupació." En el mateix sentit l’article 152 del RPEL estableix: L'extinció dels drets constituïts sobre els béns de domini públic i comunals en virtut d'autorització, concessió o qualsevol altre títol i de les situacions possessòries a què han pogut donar lloc és efectuada_ 
 
@@ -589,11 +554,9 @@ En el cas examinat, s'ha respectat l'exigència de procediment "contradictori". 
 
 Consta així mateix la posada a disposició del referit Decret a l'interessat, primer mitjançant el servei de notificacions electròniques del Consorci AOC, e-NOTUM, i posteriorment de manera personal, segons és de veure de la diligencia aixecada per l'agutzil municipal en data 13 de setembre de 2017, de la qual resulta que havent-se personat en data 13/09/2017, a la seu de l'entitat XXX, situada al c/Bisbe Lorenzana, XXXX, 17800 d’Olot, hi troba el Sr. AFS, legal representant d'EXCAT INTERNACIONAL, S.L, el qual després de llegir i prendre coneixement del contingut del Decret d'Alcaldia 43/2017, de 16 d'agost de 2017, el retorna i refusa signar el corresponent rebut de notificació, la qual cosa comporta en aplicació de l'article 41.5 de la Llei 39/2015, d'1 d'octubre de Procediment Administratiu Comú de les 
 
-Página **19** de **23**
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 Administracions Públiques, que es tingui per efectuat el tràmit de comunicació i la continuació del procediment. 
 
@@ -605,11 +568,9 @@ L'article 100 de la LPAP, amb caràcter de norma bàsica (disposició final sego
 
 D'acord amb l'article 59 de la LPAP, per a l'exercici de la potestat de desnonament serà necessària la prèvia declaració d'extinció o caducitat del títol que atorgava el dret d'utilització   dels   béns   de   domini   públic.   Aquesta   declaració,   així   com   els pronunciaments que siguin pertinents en relació amb la liquidació de la corresponent situació  possessòria i la determinació  de  la indemnització que, si és el cas, sigui procedent, s'efectuaran en via administrativa, després de la instrucció del pertinent procediment , en el qual caldrà donar audiència a l'interessat. La resolució que es dicti, que serà executiva, sense perjudici dels recursos que siguin procedents, s'haurà de notificar al detenidor, i se'l requerirà perquè desocupi el bé. Per a això se li concedirà un termini no superior a vuit dies. Si el tenidor no atén el requeriment, es procedirà de la manera prevista en el capítol V del títol VI de la Llei 30/1992, de 26 de novembre, de Règim Jurídic de les Administracions Públiques i del Procediment Administratiu Comú (actual capítol VIl , del  títol  IV  de  la  Llei  39/2015 , d' 1 d'octubre,  de  Procediment Administratiu  Comú  de  les Administracions  Públiques).  Es  podrà  sol·licitar  per  al llançament l’auxili de les Forces i Cossos de Seguretat, o imposar multes coercitives de fins a un cinc per cent del valor dels béns ocupats, reiterades per períodes de vuit dies fins que es produeixi el desallotjament. Les despeses que ocasioni el desallotjament aniran a càrrec del detenidor, podent fer-se efectiu el seu import per la via de constrenyiment. 
 
-Página **20** de **23**
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 En conclusió, sobre la base dels fets acreditats i en aplicació de la normativa reguladora de les concessions demanials, en general, i de les clàusules recollides en el conveni per la regulació de la llicència d'ocupació temporal per a la promoció de l'activitat econòmica i industrial de la nau 4 del centre d'empreses, emeto la següent proposta d’acord: 
 
@@ -627,11 +588,9 @@ Cinquè - Si l'interessat no dóna el seu consentiment, el secretari de l'ens lo
 
 En data 17 d’octubre de 2017 (REN núm. 1-2017-002168-1), el Sr. EPP en representació de l’empresa RESINAS OLOT SL, amb CIF B60641263, va comunicar la fusió per absorció de les societats RESINAS OLOT SL  i PLASTIQUES SOSKAI SLU, amb la baixa d’activitat en data 30 de setembre de 2017 (epígraf 4822) de l’empresa PLASTIQUES SOSKAI SLU i l’alta d’activitat en data 1 d’octubre de 2017 (epígraf 4822) de l’empresa RESINAS OLOT SL. 
 
-Página **21** de **23**
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 Vist que a l’AGENCIA TRIBUTARIA consta les variacions amb referència núm. 845700773463.0-PLASTIQUES SOSKAI SLU, on es reflecteix la data de cessament de l’activitat amb epígraf 4822, en data 30/09/2017 i l’alta de l’activitat amb epígraf 4822, en data 1/10/2017 i amb la referència núm. 893100371854.2-RESINAS OLOT SL. 
 
@@ -666,11 +625,9 @@ Vist que una de les obres a realitzar podria ser la instal·lació de gespa arti
 
 Vist el pressupost d’import 4.081,00 euros, corresponent a la redacció del projecte executiu per la instal·lació de gespa artificial i l’adequació de l’entorn del camp de 
 
-Página **22** de **23**
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/17, de data 18/10/2017 19:30:00_ 
 
 futbol municipal de les Preses, emès per l’enginyer tècnic agrícola VPM, de l’empresa e-natura enginyeria ambiental. 
 
@@ -690,5 +647,4 @@ Vist i plau En dono fe L’ALCALDE SECRETARIA INTERVENCIÓ Pere Vila Frigola Raf
 
 Les Preses, data de la signatura electrònica. 
 
-Página **23** de **23**
 

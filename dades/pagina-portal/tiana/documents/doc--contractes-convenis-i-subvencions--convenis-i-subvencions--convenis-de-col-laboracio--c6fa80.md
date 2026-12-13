@@ -176,7 +176,6 @@ vveb, cartells, Xarxes socials, radio, etc.
 L'entitat ha de fer arribar amb suficient antelació els elements detallats a continuació per a
 poder preparar la difusió a través dels canals de comunicació de l'Ajuntament.
 
-Ajuntament de Tiana Plaça de la Vila, 1 08391 Tiana(Barcelona)Tel. 933955011
 mail: ttanaQtiana.cat vveb: http:/ivmv tiana.cat
 
 <!-- pàgina 4 -->
@@ -204,6 +203,5 @@ Representant de l'entitat.
 
 er
 
-Ajuntament de Tiana Plaça de la Vila, 1 08391 Tiana(Barcelona)Tel. 933955011
 mail: ttanaOtiana.cat vveb: http:/vnytiana.cat
 

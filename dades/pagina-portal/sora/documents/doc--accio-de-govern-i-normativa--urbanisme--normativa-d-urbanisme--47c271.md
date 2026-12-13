@@ -64,9 +64,7 @@ https://www.gencat.cat/dogc
 
 2/5 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8596 - 1.2.2022 
 
 CVE-DOGC-A-22025062-2022 
 
@@ -90,19 +88,14 @@ NNUU_cat.pdf
 
 (22.025.062) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/5 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8596 - 1.2.2022 
 
 CVE-DOGC-A-22025062-2022 
 
@@ -138,19 +131,14 @@ El Pla especial del Catàleg de masies, cases rurals i altres construccions en s
 
 1 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/5 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8596 - 1.2.2022 
 
 CVE-DOGC-A-22025062-2022 
 
@@ -190,19 +178,14 @@ Independentment de la zona on se situïn, pel que fa als elements que formin par
 
 2 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/5 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8596 - 1.2.2022 
 
 CVE-DOGC-A-22025062-2022 
 
@@ -234,9 +217,6 @@ Si es tracta d’habitatge unifamiliar, l’edifici complirà amb les limitacion
 
 3 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 

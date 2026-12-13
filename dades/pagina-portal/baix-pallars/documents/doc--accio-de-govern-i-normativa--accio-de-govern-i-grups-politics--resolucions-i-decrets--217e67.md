@@ -142,7 +142,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 1252013 es va esvair al sol.licitar un aclariment d'interpretació sobre la normativa
 als serveis tècnics d'urbanisme de Lleida.
@@ -206,7 +205,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 -En el primer proyecto de obras menores, para la rehabilitación de cubierta, forjado
 y fachadas, consta el plano urbanístico de emplazamiento correcto, o sea con el
@@ -268,7 +266,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 Gerri de la Sal, a 2 d'abril de 2014,
 Carlos Labrada Ruiz.

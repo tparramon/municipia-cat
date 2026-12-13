@@ -78,7 +78,6 @@ PRIMER.- Aprovar el Compte General de l'Exercici de 2018, comprès pel Compte Ge
 
 SEGON.- Remetre el Compte General aprovat juntament amb tota la documentació que la integra a la fiscalització del Tribunal de Comptes _(i òrgan autonòmic, la Sindicatura de Comptes de Catalunya),_ tal com s'estableix en l'article 212.3 del Text Refós de la Llei Reguladora de les Hisendes Locals, aprovat pel Reial decret Legislatiu 2/2004, de 5 de març, i, en compliment dels mandats de la Llei Orgànica 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 3 -->
 
@@ -116,7 +115,6 @@ Realitzada la tramitació legalment establerta, es proposa al Ple l'adopció del
 
 ACORD : 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 4 -->
 
@@ -144,7 +142,6 @@ L’Alcalde proposa al Ple el següent
 
 ACORD: 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 5 -->
 
@@ -178,7 +175,6 @@ Altes en Aplicacions de Despeses
 
 Aquesta modificació del Pressupost Municipal no altera la quantia total d'aquest, s'imputa l'import total o parcial d'un crèdit a altres partides pressupostàries amb 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 6 -->
 
@@ -213,7 +209,6 @@ _Atès les facultats que m’han estat conferides,_
 
 ## **_RESOLC:_** 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 7 -->
 
@@ -257,5 +252,4 @@ VICENÇ ROIG VICENÇ ROIG SOLÉ - SOLÉ - DNI DNI 47104586B (AUT) 2020.01.21 12:
 
 L’Alcalde, Vistiplau, Vicenç Roig Solé 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 

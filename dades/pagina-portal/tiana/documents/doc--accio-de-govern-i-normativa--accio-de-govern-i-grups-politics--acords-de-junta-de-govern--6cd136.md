@@ -92,7 +92,6 @@ Tercer. Designar responsable del contracte a Sara Torruella Martínez , dinamitz
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: núm 22025000063 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 798/2025. DESPESA ADQUISICIÓ FUNDES PER A TAULES.** 
 
@@ -104,7 +103,6 @@ Tercer. Designar responsable del contracte a Mariona Sagués Pontacq, tècnica d
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: 220250001020. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 791/2025. DESPESA REPARACIÓ FAÇANA EST DE L'ESCOLA TIZIANA.** 
 
@@ -116,7 +114,6 @@ Tercer. Designar responsable del contracte a Núria Darbra Muñoz, arquitecta t�
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: 220250001120. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 3
 
@@ -126,7 +123,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2025-14 comprensiva de 12 fulls per un import de 174.507,54 euros en els termes que consten a l’informe d’intervenció. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 840/2025. DESPESA OBRES PAVIMENTACIÓ CARRER JOSEP PARÍS.** 
 
@@ -138,7 +134,6 @@ Tercer. Designar responsable del contracte a Núria Dabra, arquitecta tècnica m
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: 220250001059. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 795/2025. DESPESA OBRES VORERES DEL CARRER LA PAU I DE LA PLAÇA DE LA REPÚBLICA CATALANA** 
 
@@ -154,7 +149,6 @@ Tercer. Designar responsable del contracte a Núria Darbra Muñoz, arquitecta t�
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: 220250001060. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 538/2025. DEVOLUCIÓ FIANÇA.** 
 
@@ -174,7 +168,6 @@ ACORDA:
 
 - Autoritzar i disposar el pagament a l’Àrea Metropolitana de Barcelona, del tribut metropolità rústic de l’exercici 2024, corresponent a la finca del polígon 10, parcel·la 44 “Dipòsit d’aigua Vessants”, propietat de l’Ajuntament, per un import de 82,24 euros. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 1179/2024. APROVACIÓ JUSTIFICACIÓ CONVENI SOCIETAT CORAL JOVENTUT TIANENCA 2024.** 
 
@@ -182,7 +175,6 @@ Primer: Aprovar l’import de 10.967,18 euros com a justificació del conveni am
 
 Segon. Comunicar al departament d’intervenció per tal de realitzar el pagament de l’import restant del conveni 2024. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 5
 
@@ -192,7 +184,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Aprovar, a petició de la Regidoria de Drets Socials, la liquidació corresponent a la prestació del servei de SAD del mes **de GENER de 2025** , concepte d'ingrés _311-02 "Taxa serveis treballadora familiar"_ , per un import de  MIL DOS CENTS NORANTA SET EUROS AMB NOU CÈNTIMS, (1.297,09 euros)  d'acord amb l’informe tècnic que consta a l’expedient. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- EXPEDIENT 4122/2024. LLICÈNCIA URBANÍSTICA** 
 
@@ -234,7 +225,6 @@ El titular de la llicència està obligat a comunicar als Serveis Tècnics Munic
 
 PRESSUPOST OBRA 747.799,53€ Ordenança Fiscal 5 ICIO 29.911,98€ Ordenança Fiscal 23 Taxa de llicència urbanística 7.478,00€ Ordenança fiscal 8 Ocupació via pública 12.591,72€ Fiances art.16 OME Aval elements urbanístics públics malmesos 11.216,99€ 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 4123/2024. LLICÈNCIA URBANÍSTICA** 
 
@@ -278,7 +268,6 @@ replanteig de cotes i nivells.
 
 PRESSUPOST OBRA 3.381.570,99€ Ordenança Fiscal 5 ICIO 135.262,84€ Ordenança Fiscal 23 Taxa de llicència urbanística 33.815,71€ Ordenança fiscal 8 Ocupació via pública 42.941,61€ Fiances art.16 OME Aval elements urbanístics públics malmesos 50.723,56€ 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **TEMES SOBREVINGUTS** 
 
@@ -288,7 +277,6 @@ PRIMER. Concórrer a la subvenció del Departament de Territori, Habitatge i Tra
 
 SEGON. Autoritzar al Sr. Alcalde President, Isaac Salvatierra i Pujol per signar quants document siguin necessaris per tal de poder concórrer a l’esmentada subvenció de l’Agència de residus de Catalunya. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 666/2025. AUTORITZACIÓ UTILITZACIÓ PISTA ESCOLA TIZIANA.** 
 
@@ -308,7 +296,6 @@ ACORDA:
 
 3. Donar trasllat d’aquest acord a l’AFA de l’Escola Tiziana. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **17.- EXPEDIENT 865/2025. CONVENI DE COL·LABORACIÓ AMB "EL TEATRE DE L'AURORA".** 
 
@@ -406,7 +393,6 @@ Seran causes de la seva resolució o rescissió l’ incompliment d’alguna de 
 
 I, perquè així consti, i en prova de conformitat per ambdues parts, signen el present conveni, en el lloc i la data esmentats anteriorment.”= 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 I no havent més assumptes a tractar, s’aixeca la sessió a dos quarts de deu del matí, i s’estén la present acta que jo, el secretari, certifico. 
 

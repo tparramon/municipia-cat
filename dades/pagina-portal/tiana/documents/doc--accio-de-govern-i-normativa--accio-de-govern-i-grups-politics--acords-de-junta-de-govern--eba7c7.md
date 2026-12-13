@@ -50,7 +50,6 @@ JGL060722
 
 <!-- pàgina 2 -->
 
-JGL060722 
 
 # **<mark>TIANA</mark>** 
 
@@ -121,7 +120,6 @@ _<mark>5) El titular de la llicència esta obligat a comunicar als Serveis Tècn
 
 <!-- pàgina 4 -->
 
-JGL060722 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regidora assistents.</mark> 
 
@@ -160,7 +158,6 @@ _<mark>Aquest document NO autoritza el muntatge de BASTIDA.</mark>_
 
 <!-- pàgina 5 -->
 
-JGL060722 
 
 _<mark>CONDICIONS DE LA LLICÈNCIA</mark>_ 
 
@@ -192,7 +189,6 @@ _<mark>2.- Planejament derivat  aplicable:</mark>_
 
 <!-- pàgina 6 -->
 
-JGL060722 
 
 _<mark>si estableix cap limitació.</mark>_ 
 
@@ -230,7 +226,6 @@ _<mark>Fiança residus                    ,00€"=</mark>_
 
 <!-- pàgina 7 -->
 
-JGL060722 
 
 <mark>- 48,50 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost).</mark> 
 
@@ -260,7 +255,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 8 -->
 
-JGL060722 
 
 _="Que en relació a l’exp. d’obres per la construcció d’un habitatge unifamiliar nº 741/21 i a l'exp. 2015/21, la sol·licitant, va dipositar un aval per garantir l’execució de les obres d’urbanització del carrer, per un import de 15.439,70€._ 
 
@@ -295,7 +289,6 @@ _<mark>Que caldrà que el sol·licitant dipositi una nova fiança per import de 
 
 <!-- pàgina 9 -->
 
-JGL060722 
 
 # **<mark>Exp. 1866/22</mark>** 
 
@@ -323,7 +316,6 @@ JGL060722
 
 <!-- pàgina 10 -->
 
-JGL060722 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -351,7 +343,6 @@ JGL060722
 
 <!-- pàgina 11 -->
 
-JGL060722 
 
 <mark>als albarans i factures: AD-2022-7182.</mark> 
 
@@ -383,7 +374,6 @@ JGL060722
 
 <!-- pàgina 12 -->
 
-JGL060722 
 
 <mark>seva durada no sigui superior a quatre anys.</mark> 
 
@@ -417,7 +407,6 @@ JGL060722
 
 <!-- pàgina 13 -->
 
-JGL060722 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -445,7 +434,6 @@ JGL060722
 
 <!-- pàgina 14 -->
 
-JGL060722 
 
 # **<mark>9.- COMUNICACIÓ ACTIVITAT ESPECTACLE.</mark>** 
 
@@ -517,7 +505,6 @@ Aquest conveni suposa el compromís de 30.000 euros de la partida pressupostàri
 
 <!-- pàgina 16 -->
 
-JGL060722 
 
 al desenvolupament del comerç local.  Per cada actuació que es vulgui desenvolupar en cooperació amb l’ACIST i en el marc d’aquest conveni es seguirà el circuit de contractació ordinari. 
 
@@ -543,7 +530,6 @@ Per tant, en l'exercici de les competències conferides en virtut de la delegaci
 
 <!-- pàgina 17 -->
 
-JGL060722 
 
 **Cinquè** .- Comunicar l’acord anterior a la Intervenció,  a la Tresoreria Municipal, als efectes pressupostaris i comptables escaients i als interessats. 
 
@@ -565,7 +551,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 18 -->
 
-JGL060722 
 
 
 <mark>Valor estimat del contracte: 40.800,00 euros.</mark> 
@@ -586,7 +571,6 @@ JGL060722
 
 <!-- pàgina 19 -->
 
-JGL060722 
 
 <mark>no modificat ni derogat per les disposicions esmentades anteriorment; així com pel Plec de Clàusules Administratives Generals aprovat per aquesta corporació, essent les seves prescripcions, d’acord amb la seva clàusula quarta, automàticament modificades per les modificacions legislatives posteriors; i demés disposicions concordants i de legal aplicació.</mark> 
 
@@ -607,7 +591,6 @@ De conformitat amb els preceptes citats anteriorment i altres de procedent i gen
 
 <!-- pàgina 20 -->
 
-JGL060722 
 
 <mark>Quart. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament de Tiana en la forma prevista a l'article 135 de la LCSP per a que en el termini de deu dies hàbils es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0.</mark> 
 

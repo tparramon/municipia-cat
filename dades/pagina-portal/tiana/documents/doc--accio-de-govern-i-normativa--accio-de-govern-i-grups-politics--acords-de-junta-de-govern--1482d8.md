@@ -40,7 +40,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL0410923 
 
 **<mark>O D'AJUDA A DOMICILI 10.- EXPEDIENT 2590/2023. DESPESA ADEQUACIÓ I COMPLIMENT D’INDICADORS INFOPARTICIPA.</mark>** 
 
@@ -70,7 +69,6 @@ JGL0410923
 
 <!-- pàgina 3 -->
 
-JGL0410923 
 
 <mark>Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48010 del pressupost vigent, "Ajuts Socials", una despesa de 286,14 euros per ajut per trasllat.</mark> 
 
@@ -101,7 +99,6 @@ JGL0410923
 
 <!-- pàgina 4 -->
 
-JGL0410923 
 
 <mark>del dia 29.09.23, concepte d'ingrés 32600 "Taxa recollida de vehicles", per un import de  MIL TRES-CENTS SEIXANTA-NOU EUROS AMB SETANTA-CINC CÈNTIMS,  (1.369,75 euros)  d'acord amb l'informe favorable d'intervenció</mark> 
 
@@ -127,7 +124,6 @@ JGL0410923
 
 <!-- pàgina 5 -->
 
-JGL0410923 
 
 <mark>legalment prevista.</mark> 
 
@@ -163,7 +159,6 @@ JGL0410923
 
 <!-- pàgina 6 -->
 
-JGL0410923 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 , de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -189,7 +184,6 @@ JGL0410923
 
 <!-- pàgina 7 -->
 
-JGL0410923 
 
 <mark>corresponent a la prestació del servei de SAD del mes d' AGOST de 2023, concepte d'ingrés 311-02 "Taxa serveis treballadora familiar", per un import de  MIL CINC-CENTS DIVUIT EUROS AMB NORANTA-SET CÈNTIMS, (1.518,97 euros)  d'acord amb l'informe  favorable d'intervenció.</mark> 
 
@@ -219,7 +213,6 @@ JGL0410923
 
 <!-- pàgina 8 -->
 
-JGL0410923 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -255,7 +248,6 @@ JGL0410923
 
 <!-- pàgina 9 -->
 
-JGL0410923 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -283,7 +275,6 @@ JGL0410923
 
 <!-- pàgina 10 -->
 
-JGL0410923 
 
 <mark>obertura i reposició de rasa per intervenció xarxa 2m x 2m i obertura i reposició rasa de 2m i línia subterrània BT A 400V de nova línia subterrania, segons projecte presentat i de conformitat amb l'informe emès per l'Enginyer municipal que diu el següent:</mark> 
 
@@ -307,7 +298,6 @@ _<mark>3. El termini d'inici de l'obra una vegada es disposa de l'autorització 
 
 <!-- pàgina 11 -->
 
-JGL0410923 
 
 _<mark>mesos.</mark>_ 
 
@@ -337,7 +327,6 @@ _<mark>6. En tot moment s'haurà de garantir el pas de vianants en les voreres i
 
 <!-- pàgina 12 -->
 
-JGL0410923 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -361,7 +350,6 @@ JGL0410923
 
 <!-- pàgina 13 -->
 
-JGL0410923 
 
 
 # <mark>Valor estimat del contracte:</mark> 
@@ -379,7 +367,6 @@ JGL0410923
 
 <!-- pàgina 14 -->
 
-JGL0410923 
 
 <mark>febrer de 2014; el Reial decret 817/2009, de 8 de maig, pel qual es desenvolupa parcialment la Llei 30/2007, de 30 d’octubre, de contractes del sector públic; el Reglament general de la Llei de contractes de les administracions públiques aprovat pel Reial decret 1098/2001, de 12 d’octubre, en tot allò no modificat ni derogat per les disposicions esmentades anteriorment; així com pel Plec de Clàusules Administratives Generals aprovat per aquesta corporació, essent les seves prescripcions, d’acord amb la seva clàusula quarta, automàticament modificades per les modificacions legislatives posteriors; i demés disposicions concordants i de legal aplicació.</mark> 
 
@@ -420,7 +407,6 @@ JGL0410923
 
 <!-- pàgina 16 -->
 
-JGL0410923 
 
 <mark>d'ENDESA S.A comprensiva de 7 fulls, per un import de 10.756,62€ en els termes que consten a l’informe d’intervenció. (Exp. 2597/23).</mark> 
 
@@ -450,7 +436,6 @@ JGL0410923
 
 <!-- pàgina 17 -->
 
-JGL0410923 
 
 # **<mark>I AL TORRENT DE MONTCERDÀ, AIXÍ COM LA COORDINACIÓ DE SEGURETAT I SALUT DE LES MATEIXES.</mark>** 
 
@@ -482,7 +467,6 @@ JGL0410923
 
 <!-- pàgina 18 -->
 
-JGL0410923 
 
 <mark>de direcció de les obres corresponents al projecte de millora hidrològica i erradicació de vegetació invasora a la Riera d’en Font i al torrent de Montcerdà, així com la coordinació de Seguretat i salut de les mateixes , a favor de SERPA, enginyeria i consultoria ambiental, per un import de 6.473,5 € (5.350 € + 1.123,5 € d’IVA), de conformitat amb l’oferta presentada per registre en data el dia 20/09/23 amb referència registre d’entrada 2023-E-RC-3719.</mark> 
 

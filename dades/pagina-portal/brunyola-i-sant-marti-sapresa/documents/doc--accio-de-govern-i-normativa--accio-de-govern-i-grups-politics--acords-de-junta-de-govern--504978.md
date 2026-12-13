@@ -73,7 +73,6 @@ L’arquitecte assessor municipal va emetre informe al respecte que es reproduei
 
 _Que en data 18 de juny de 2019 i mitjançant instància amb registre d’entrada núm. E2019000472, s’ha sol·licitat llicència d’obres menors per pavimentar, enguixar murs i sostre i executar instal·lació elèctrica d’il·luminació en un magatzem del carrer escoles s/n de Sant Martí Sapresa._ 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 3 -->
 
@@ -99,7 +98,6 @@ _L’edificació es troba en sòl classificat d’urbà, Clau 2a i no es troba i
 
 _L’edifici es troba en sòl urbà consolidat i disposa de tots els serveis propis d’aquesta consideració._ 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 4 -->
 
@@ -137,7 +135,6 @@ La secretària interventora accidental ha emès informe jurídic favorable en da
 
 - La Llei 39/2015, d’ú d’octubre, del procediment administratiu comú de les administracions públiques. 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 5 -->
 
@@ -167,7 +164,6 @@ _<u>Primer.-</u>_ **ATORGAR** llicència urbanística al Sr. [...], per a la rea
 
 - Les obres seran realitzades amb subjecció estricta a les normes legals i reglamentaries en vigor, i segons la documentació que figura a l’expedient. Qualsevol modificació posterior, no es podrà efectuar, sense l’autorització de l’Administració Municipal. 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 6 -->
 
@@ -191,7 +187,6 @@ Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <
 |**TOTAL LIQUIDA**|**CIÓ**||**590,36 €**|
 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 7 -->
 
@@ -217,7 +212,6 @@ L’arquitecte assessor municipal va emetre informe al respecte que es reproduei
 
 **_URBANISME. INFORME DELS SSTT. EXPEDIENT D’OBRA MENOR . Assumpte:_** _LLICÈNCIA D’OBRES MENORS PER A LA D’UNA PORTA A LA TANCA EXISTENT AL VOLTANT DEL MAS DE CAN JAN_ **_Interessat:_** _[…]_ **_Emplaçament:_** _CAN JAN 1 VEÏNAT  DE SANT MARTÍ_ **_Expedient:_** _X2019000320_ 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 8 -->
 
@@ -243,7 +237,6 @@ _La documentació que obre a l’expedient, sobre l’assumpte de referència s�
 
 _A la fitxa del Text Refós del Pla Especial Urbanístic i Catàleg Específic de Masies i cases rurals en el sòl no urbanitzable del municipi, es justifica la intervenció a la masia o casa rural per raons principalment socioeconòmiques._ 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 9 -->
 
@@ -269,7 +262,6 @@ _Que considero que pot fer-se informe Favorable i conseqüentment,  es pot atorg
 
 _I perquè consti i tingui els efectes que corresponguin, signo aquest informe electrònicament_ **”** 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 10 -->
 
@@ -303,7 +295,6 @@ _<u>Primer.-</u>_ **ATORGAR** llicència urbanística al Sr. [...], per a la rea
 
 - La present llicència s’atorga llevat el dret de propietat i sense perjudici de tercers, per la qual cosa no pot ser invocada per excloure o disminuir la responsabilitat civil o penal en la qual pugui incórrer en l’exercici de l’activitat autoritzada. La mateixa no exclou altres autoritzacions d’organismes públics, les quals si escau, hauran d’acreditar-se davant l’Ajuntament i hauran de ser pertinents en funció de la legislació específica aplicable a les obres subjectes a llicència. 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 11 -->
 
@@ -363,7 +354,6 @@ L’arquitecte assessor municipal va emetre informe al respecte que es reproduei
 |_CATÀLEG_||
 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 13 -->
 
@@ -401,7 +391,6 @@ El secretari interventor ha emès informe jurídic DESFAVORABLE en data 4 de des
 
 - El Reglament sobre protecció de la legalitat urbanística, aprovat per Decret 64/2014, de 13 de maig. 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 14 -->
 
@@ -429,7 +418,6 @@ _<u>Primer.-</u>_ **ATORGAR** llicència urbanística al Sr. [...], per a la rea
 
 - El termini per iniciar les obres és de és 3 mesos en obres menors, i d’un any en obres majors, a partir de la data de recepció d’aquesta llicència, excepte que abans es sol·liciti i es concedeixi una pròrroga. El termini per acabar-les és de 6 mesos en el cas d’obres menors, i de 3 anys en el d’obres majors. La llicència caduca si en finir aquests terminis o les pròrrogues, no s’han començat o acabat les obres. 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 15 -->
 
@@ -454,7 +442,6 @@ Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <
 
 <u>Cinquè.-</u> **NOTIFICAR** aquest acord a la persona interessada i als serveis econòmics de l’Ajuntament. 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 16 -->
 
@@ -490,7 +477,6 @@ L’arquitecte assessor municipal va emetre informe al respecte que es reproduei
 
 _Que en data 20 de novembre de 2019 i mitjançant instància amb registre d’entrada núm. E/000012-2019, s’ha sol·licitat llicència d’obres majors per a la rehabilitació de la_ 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 17 -->
 
@@ -518,7 +504,6 @@ _L’edificació es troba en sòl classificat de no urbanitzable i qualificació
 
 _El Mas Can Padrosa ha estat inclòs pel planejament urbanístic en el catàleg a què es refereix l'article 50.2 del Decret Legislatiu 1/2005, de 26 de juliol, pel qual s’aprova el Text refós de la Llei d’urbanisme. La fitxa que li correspon és la SP 05._ 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 18 -->
 
@@ -600,7 +585,6 @@ _<u>Primer.-</u>_ **ATORGAR** llicència urbanística al Sr. [...], per a la rea
 
 - La llicència s’atorga amb subjecció a la documentació i informe tècnic més amunt transcrit i a les normes establertes en el Pla d’Ordenació Urbanística Municipal, seguint l’expedient els seus tràmits. 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 20 -->
 
@@ -649,7 +633,6 @@ Resultat:  Aprovat per unanimitat
 
 En data 19 de desembre el Sr. [...] va presentar sol·licitud de llicència urbanística per a la realització d’obres de rehabilitació a la casa situada al carrer Major número 1, de Sant Martí Sapresa. 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 22 -->
 
@@ -680,7 +663,6 @@ _El marc urbanístic i legal ve donat, en primer lloc, pel Real Decret legislati
 
 _A nivell municipal, el marc bé determinat pel Pla d’ordenació Urbanística Municipal de Brunyola i Sant Martí Sapresa (POUM), que fou aprovat definitivament en data 24_ 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 23 -->
 
@@ -706,7 +688,6 @@ _Si bé l’edificació es troba dins l’àmbit de la clau 2a, el planejador va
 
 _El projecte presentat s’ajusta a les determinacions del planejament vigent, pel que l’informe és FAVORABLE._ 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 24 -->
 
@@ -744,7 +725,6 @@ La secretària interventora accidental ha emès informe jurídic favorable en da
 
 - Els articles 71 i següents i 89 del Reglament d'Obres, Activitats i Serveis de les Entitats Locals de Catalunya, aprovat per Decret 179/1995, de 13 de juny. 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 25 -->
 
@@ -770,7 +750,6 @@ _<u>Primer.-</u>_ **ATORGAR** llicència urbanística al Sr. [...], per a la rea
 
 - El termini per iniciar les obres és de és 3 mesos en obres menors, i d’un any en obres majors, a partir de la data de recepció d’aquesta llicència, excepte que abans es sol·liciti i es concedeixi una pròrroga. El termini per acabar-les és de 6 mesos en el cas d’obres menors, i de 3 anys en el d’obres majors. La llicència caduca si en finir aquests terminis o les pròrrogues, no s’han començat o acabat les obres. 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 26 -->
 
@@ -794,7 +773,6 @@ Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <
 
 <u>Quart.-</u> **SOL·LICITAR** a l’interessat l’aportació del document d’acceptació signat per un gestor de residus autoritzat per tal de garantir la correcta destinació dels residus separats per tipus, fent-hi constar **el codi gestor, domicili de l’obra i import rebut en concepte de dipòsit** . L’interessat haurà de presentar a aquest ajuntament el CERTIFICAT ACREDITATIU de la gestió dels residus referent a la quantitat i tipus de residus lliurats, segons informe jurídic. 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 27 -->
 
@@ -820,7 +798,6 @@ L’arquitecte assessor municipal va emetre informe al respecte que es reproduei
 
 # **_ANTECEDENTS_** 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 28 -->
 
@@ -846,7 +823,6 @@ _L’ús actual és el previst a la fitxa del Catàleg. Habitatge familiar, regu
 
 _L’edificació es troba en sòl classificat de no urbanitzable i qualificat de zona de Protecció territorial amb clau N2_ 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 29 -->
 
@@ -888,7 +864,6 @@ _Es condiciona la executivitat de la llicència  a l’aportació, abans de l’
 
 _I perquè consti i tingui els efectes que corresponguin, signo aquest informe electrònicament ”_ 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 30 -->
 
@@ -922,7 +897,6 @@ _<u>Primer.-</u>_ **ATORGAR** llicència urbanística al Sr. [...], per a la rea
 
 - La present llicència s’atorga llevat el dret de propietat i sense perjudici de tercers, per la qual cosa no pot ser invocada per excloure o disminuir la responsabilitat civil o penal en la qual pugui incórrer en l’exercici de l’activitat autoritzada. La mateixa no exclou altres autoritzacions d’organismes públics, les quals si escau, hauran d’acreditar-se davant l’Ajuntament i hauran de ser pertinents en funció de la legislació específica aplicable a les obres subjectes a llicència. 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 31 -->
 
@@ -946,7 +920,6 @@ Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <
 ||= 2,7 %|||
 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 32 -->
 
@@ -976,7 +949,6 @@ L’arquitecte assessor municipal va emetre informe al respecte que es reproduei
 
 **_Assumpte:_** _LLICÈNCIA D’OBRES MAJORS PER A LA REHABILITACIÓ D’UNA MASIA_ **_Interessat:_** _[…]_ **_Emplaçament:_** _CAN GINESTARIES_ 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 33 -->
 
@@ -1004,7 +976,6 @@ _La documentació que obre a l’expedient, sobre l’assumpte de referència s�
 
 _A la fitxa del Text Refós del Pla Especial Urbanístic i Catàleg Específic de Masies i cases rurals en el sòl no urbanitzable del municipi, es justifica la intervenció a la masia o casa rural per raons principalment patrimonials i històriques._ 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 34 -->
 
@@ -1032,7 +1003,6 @@ _El projecte presentat s'ajusta a les determinacions del planejament vigent. El 
 
 _Que és possible d’informar_ **_FAVORABLEMENT_** _la sol·licitud presentada i, conseqüentment, atorgar la llicència municipal d’obres majors sol·licitades. Es condiciona la executivitat de la llicència  a l’aportació, abans de l’inici de les obres, de la següent documentació:_ 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 35 -->
 
@@ -1080,7 +1050,6 @@ La secretària interventora accidental ha emès informe jurídic favorable en da
 
 La Junta de Govern Local, per unanimitat dels membres de dret, adopta els següents 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 36 -->
 
@@ -1125,7 +1094,6 @@ justificants a fi de presentar-los a l’ajuntament en el termini màxim de 30 d
 
 Resultat:  Aprovat per unanimitat 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 
 <!-- pàgina 38 -->
 
@@ -1151,5 +1119,4 @@ L’alcalde/ssa aixeca la sessió, de la qual com a secretari/ària, estenc aque
 
 Signat electrònicament, 
 
-Plaça de brunyola, 5 – 17441 Brunyola i Sant Martí Sapresa (NIF P1703100F) <u>www.brunyola.cat</u> T. 972 42 32 14
 

@@ -79,7 +79,6 @@ _“Em solidaritzo amb els presos i preses i exiliats i exiliades. Declaro la fe
 
 “ _Per expressió democràtica de la voluntat ciutadana, manifesto el ferm compromís amb els valors de la república catalana i declaro que continuaré treballant en la construcció d’una Catalunya políticament lliure, socialment justa, econòmicament pròspera i territorialment equilibrada”_ 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 3 -->
 
@@ -145,5 +144,4 @@ TCAT P Sílvia Firmado digitalmente por Rico Tugues TCAT P Sílvia Rico Tugues -
 
 Jaume Trilla Torné 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 

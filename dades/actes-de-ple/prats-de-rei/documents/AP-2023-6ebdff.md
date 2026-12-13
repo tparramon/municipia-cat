@@ -116,7 +116,6 @@ En virtut del que disposa l'article 15 de l'Ordre EHA/2105/2012, d'1 d'octubre, 
 
 CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 3 -->
 
@@ -169,7 +168,6 @@ PROPOSO, elevar al Ple l’adopció del següent acord:
 
 **PRIMER** . Aprovar l’expedient de reconeixement extrajudicial de crèdit núm. 1 de 2023, finançada mitjançant la incorporació de romanent de tresoreria per a despeses generals del pressupost vigent de la corporació per un import total de **78.145,50** euros, per a la regularització de les despeses pagades i pendents d’aplicació definitiva al pressupost d’exercicis anteriors que es realitzarà a través de l’expedient núm. 1 de reconeixement extrajudicial CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 4 -->
 
@@ -262,7 +260,6 @@ El document ha estat signat per :
 |CODI DE L’EXPEDIE<br>220220002270|NT: 592  NOM D<br>1621 22700|E L’EXPEDIENT<br>DEL 7 DE NOV<br>10.353,94|: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023<br>EMBRE DE 2023<br> LIQUIDACIO 4 JULIOL-AGOST 2022|
 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 6 -->
 
@@ -322,7 +319,6 @@ Així mateix, la disposició addicional quarta, apartat 3, de la Llei general tr
 
 CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 7 -->
 
@@ -381,7 +377,6 @@ Ordenança Fiscal núm. 23 Reguladora de les mesures aplicables a l’abastament
 
 CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 8 -->
 
@@ -430,7 +425,6 @@ Davant les consideracions precedents, es creu procedent delegari clarificar les 
 
 CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 9 -->
 
@@ -501,7 +495,6 @@ Les facultats de recaptació executiva de la tarifa I i de la tarifa II, ja cons
 
 - **servei de recepció obligatòria de recollida, transport i tractament de residus domèstics i comercials** CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 10 -->
 
@@ -594,7 +587,6 @@ La delegació de funcions d’aquestes taxes tindrà efectes a partir de l’1 d
 
 · Resolució dels expedients de devolució d'ingressos indeguts · Resolució dels recursos que s'interposin contra els actes anteriors CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 11 -->
 
@@ -677,7 +669,6 @@ Qualsevol altre acte necessari per a l'efectivitat dels anteriors
 
 CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 12 -->
 
@@ -762,7 +753,6 @@ ESTAT
 
 CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 13 -->
 
@@ -851,7 +841,6 @@ ESTAT
 
 · Notificació de la provisió de constrenyiment dictada per l’Ajuntament · Recaptació dels deutes en període executiu · Liquidació d'interessos de demora · Resolució dels expedients de devolució d'ingressos indeguts CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 14 -->
 
@@ -928,7 +917,6 @@ Respecte a la tarifa primera de l’ordenança fiscal reguladora d’aquesta tax
 
 CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 15 -->
 
@@ -1017,7 +1005,6 @@ Les facultats de gestió i recaptació voluntària de la tarifa segona de l’or
 
 CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 16 -->
 
@@ -1104,7 +1091,6 @@ CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAOR
 
 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 17 -->
 
@@ -1209,7 +1195,6 @@ CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAOR
 
 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 18 -->
 
@@ -1264,7 +1249,6 @@ No obstant, pel que fa a la delegació de funcions de les taxes indicades en l�
 
 **Regla segona.-** L’exercici de les facultats delegades s’ajustarà als procediments, els tràmits i les mesures en general, relatives a la gestió tributària, CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 19 -->
 
@@ -1313,7 +1297,6 @@ En circumstàncies singulars, la presidència de l’ORGT podrà aprovar bestret
 
 - CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 20 -->
 
@@ -1368,7 +1351,6 @@ CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAOR
 
 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 21 -->
 
@@ -1421,7 +1403,6 @@ L'Organisme de Gestió Tributària reuneix la consideració d'encarregat del tra
 
 CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 22 -->
 
@@ -1466,7 +1447,6 @@ c) Portar, per escrit, un registre de totes les categories d’activitats de tra
 
 d) S’autoritza a l'encarregat a subencarregar les activitats materials o tècniques que puguin requerir els tractaments objecte de l'encàrrec i que no comportin una alteració de les competències delegades. Les activitats auxiliars contractades per l'ORGT poden consistir, entre d'altres, en la impressió, ensobrat i repartiment de notificacions, valoracions de béns, manteniment de sistemes informàtics o tècnics, així com recollida i CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 23 -->
 
@@ -1515,7 +1495,6 @@ A l'esmentat personal li serà aplicable el deure de confidencialitat establert 
 
 CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 24 -->
 
@@ -1568,7 +1547,6 @@ o) Designar un delegat de protecció de dades i comunicar-ne la identitat i les 
 
 CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 25 -->
 
@@ -1619,7 +1597,6 @@ En la mesura que els usuaris del responsable accedeixin el sistema d’informaci
 
 CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 26 -->
 
@@ -1664,4 +1641,3 @@ Els Prats de Rei, a data de signatura electrònica.
 
 CODI DE L’EXPEDIENT: 592  NOM DE L’EXPEDIENT: 2023_592_SESSIO DE PLE EXTRAORDINARIA 16/2023 DEL 7 DE NOVEMBRE DE 2023 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>

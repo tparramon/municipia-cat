@@ -190,9 +190,6 @@ SS
 o
 Qj
 28
-Es
-eds)
-OS
 
 "Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 2 de 6
 
@@ -276,9 +273,6 @@ SS
 o
 Qj
 28
-Es
-eds)
-OS
 
 TR Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 3 de 6
 
@@ -459,9 +453,6 @@ SS
 o
 Qj
 28
-Es
-eds)
-OS
 
 "Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 5 de 6
 
@@ -532,9 +523,6 @@ SS
 o
 Qj
 28
-Es
-eds)
-OS
 
 "re Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 6 de 6
 

@@ -129,9 +129,7 @@ Les categories de dades personals indicades a cada una de les activitats de trac
 
 <!-- pàgina 3 -->
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -196,17 +194,13 @@ SIGNATURES 1.- ALBERT MIRAVET MASIP (TCAT) (Secretari - Interventor), 18/10/2023
 
 - Compliment d’obligació legal (art. 6.1.c RGPD), segons els articles 15-17 de la Llei 7/1985, de 2 d’abril, reguladora de les bases del règim local. 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 4 -->
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 8a2187df-0583-4cb2-9e87-f1bc738ceed8 Origen: Administració Identificador document original: ES_L01171978_2023_23803590 Data d'impressió: 18/10/2023 11:35:39 Pàgina 3 de 25 
 
@@ -259,15 +253,11 @@ Legitimació
 
 - Compliment d’obligació legal (art. 6.1.c RGPD), segons la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques i la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic. 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 5 -->
 
-ÒRGAN 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -336,15 +326,11 @@ Terminis previstos per a la supressió de les diferents categories de dades
 
 - Compliment d’obligació legal (art. 6.1.c RGPD), segons la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques i la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic. 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 6 -->
 
-ÒRGAN 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -419,17 +405,13 @@ Terminis previstos per a la supressió de les diferents categories de dades
 
 - Compliment de la relació contractual (art. 6.1.b RPGD) i d’obligacions legals (art. 6.1.c RGPD), segons el Reial Decret Legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el text refós de la Llei de l’Estatut Bàsic de l’Empleat Públic (EBEP) i la normativa de desenvolupament. 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 7 -->
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 8a2187df-0583-4cb2-9e87-f1bc738ceed8 Origen: Administració Identificador document original: ES_L01171978_2023_23803590 Data d'impressió: 18/10/2023 11:35:39 Pàgina 6 de 25 
 
@@ -490,17 +472,13 @@ Terminis previstos per a la supressió de les diferents categories de dades
 
 - Compliment de la relació contractual (art. 6.1.b RGPD) i d’obligacions legals (art. 6.1.c RGPD), segons el Reial Decret Legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el text refós de la Llei de l’Estatut Bàsic de l’Empleat Públic (EBEP) i la normativa de desenvolupament, i el Reial Decret Legislatiu 2/2015, de 23 d’octubre, pel qual s’aprova el text refós de la Llei de l’Estatut dels Treballadors. 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 8 -->
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 8a2187df-0583-4cb2-9e87-f1bc738ceed8 Origen: Administració Identificador document original: ES_L01171978_2023_23803590 Data d'impressió: 18/10/2023 11:35:39 Pàgina 7 de 25 
 
@@ -547,15 +525,11 @@ Categories d’interessats
 
 - Compliment d’una relació contractual (art. 6.1.b RGPD) i d’obligacions legals (art. 6.1.c RGPD), segons la Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals i el Reial Decret 39/1997, de 17 de gener, pel qual s’aprova el Reglament dels serveis de prevenció. 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 9 -->
 
-ÒRGAN 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -608,15 +582,11 @@ Categories de destinataris països tercers
 
 - Compliment de la relació contractual (art. 6.1.b RGPD) i d’obligacions legals (art. 6.1.c RGPD). 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 10 -->
 
-ÒRGAN 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -675,15 +645,11 @@ Dades de categories especials
 
 - Consentiment de la persona interessada (art. 6.1.a RGPD), compliment d’una relació precontractual (art. 6.1.b RGPD) i missió realitzada en interès públic (art. 6.1.e RGPD), segons el Capítol I del Títol IV del Reial Decret Legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el text refós de la Llei de l’Estatut Bàsic de l’Empleat Públic. 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 11 -->
 
-ÒRGAN 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -750,15 +716,11 @@ Terminis previstos per a la supressió de les diferents categories de dades
 
 - Compliment d’obligació legal (art. 6.1.c RGPD), segons l’art. 75.7 de la Llei 7/1985, de 2 d’abril, reguladora de les bases del règim local, i els articles 11.1.b i 56 de la Llei 19/2014, de 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 12 -->
 
-ÒRGAN 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -821,15 +783,11 @@ SIGNATURES 1.- ALBERT MIRAVET MASIP (TCAT) (Secretari - Interventor), 18/10/2023
 
 - Compliment d’obligació legal (art. 6.1.c RGPD). 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 13 -->
 
-ÒRGAN 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -880,17 +838,13 @@ Categories de destinataris països tercers
 
 - Compliment de missió d’interès públic (art. 6.1.e RGPD). 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 14 -->
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 8a2187df-0583-4cb2-9e87-f1bc738ceed8 Origen: Administració Identificador document original: ES_L01171978_2023_23803590 Data d'impressió: 18/10/2023 11:35:39 Pàgina 13 de 25 
 
@@ -955,15 +909,11 @@ Terminis previstos per a la supressió de les diferents categories de dades
 
 - Compliment de les derivades d’una relació contractual (art. 6.1.b RGPD) i d’obligacions legals (art. 6.1.c RGPD), segons la Llei 58/2003, de 17 de desembre, general tributària i la Llei 9/2017, de 8 de novembre, de contractes del sector públic. 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 15 -->
 
-ÒRGAN 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -1028,15 +978,11 @@ Terminis previstos per a la supressió de les diferents categories de dades
 
 - Exercici de poders públics (art. 6.1.e RGPD). 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 16 -->
 
-ÒRGAN 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -1083,15 +1029,11 @@ Categories de destinataris països tercers
 
 - Compliment de missió d’interès públic (art. 6.1.e RGPD). 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 17 -->
 
-ÒRGAN 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -1140,15 +1082,12 @@ Categories de dades personals
 
 - Compliment d’obligació legal (art. 6.1.c RGPD). 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 18 -->
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 Codi Segur de Verificació: 8a2187df-0583-4cb2-9e87-f1bc738ceed8 Origen: Administració Identificador document original: ES_L01171978_2023_23803590 Data d'impressió: 18/10/2023 11:35:39 Pàgina 17 de 25 
 
@@ -1223,15 +1162,11 @@ Finalitat del tractament
 
 - Compliment d’obligacions legals (art. 6.1.c RGPD) i de missió d’interès públic (art. 6.1.e RGPD). 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 19 -->
 
-ÒRGAN 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -1268,15 +1203,11 @@ Categories d’interessats
 
 - Compliment de missió d’interès públic (art.6.1.e RGPD), consentiment de la persona interessada (art. 6.1.a RGPD) i prestació de serveis (art. 6.1.b RPGD). 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 20 -->
 
-ÒRGAN 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -1325,15 +1256,11 @@ SIGNATURES 1.- ALBERT MIRAVET MASIP (TCAT) (Secretari - Interventor), 18/10/2023
 
 - Compliment d’obligació legal (art. 6.1.c RGPD). 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 21 -->
 
-ÒRGAN 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -1366,15 +1293,12 @@ Codi Segur de Verificació: 8a2187df-0583-4cb2-9e87-f1bc738ceed8 Origen: Adminis
 
 - Consentiment de la persona interessada (art. 6.1.a RGPD). 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 22 -->
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 Codi Segur de Verificació: 8a2187df-0583-4cb2-9e87-f1bc738ceed8 Origen: Administració Identificador document original: ES_L01171978_2023_23803590 Data d'impressió: 18/10/2023 11:35:39 Pàgina 21 de 25 
 
@@ -1399,15 +1323,11 @@ Mesures tècniques i organitzatives de seguretat - Les previstes en els document
 
 Legitimació - Compliment d’obligació legal (art. 6.1.c RGPD). 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 23 -->
 
-ÒRGAN 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -1458,15 +1378,11 @@ Mesures tècniques i organitzatives de seguretat
 
 - Compliment d’una missió d’interès públic (art. 6.1.e RGPD). 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 24 -->
 
-ÒRGAN 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -1523,15 +1439,11 @@ Mesures tècniques i organitzatives de seguretat
 
 - Compliment de missió d’interès públic (art. 6.1.e RGPD). 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 25 -->
 
-ÒRGAN 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -1596,15 +1508,11 @@ SIGNATURES 1.- ALBERT MIRAVET MASIP (TCAT) (Secretari - Interventor), 18/10/2023
 
 - Compliment d’obligació legal (art. 6.1.c RGPD), segons la Directiva 2019/1937, del Parlament Europeu i del Consell, de 23 d’octubre de 2019, relativa a la protecció de les persones que informen sobre infraccions del Dret de la Unió i la Llei 2/2023, de 20 de febrer, reguladora de la protecció de les persones que informin sobre infraccions normatives i de lluita contra la corrupció. 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 
 <!-- pàgina 26 -->
 
-ÒRGAN 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2021000159 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -1639,5 +1547,4 @@ S’enumeren seguidament les dades de caràcter personal agrupades per categorie
 
 - **Dades categories especials:** salut, origen ètnic, vida sexual, orientació sexual; dades genètiques, dades biomètriques, ideologia, religió, afiliació sindical, creences, opinions polítiques, conviccions filosòfiques. 
 
-Plaça Major, 1. 17123 TORRENT. Telèfon 972 61 16 67. Fax 972 61 03 17
 

@@ -81,8 +81,6 @@ D’acord amb els termes previstos a la normativa de règim jurídic de les admi
 1) Fotocòpia del DNI del/de la representant legal 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 3 -->
@@ -120,8 +118,6 @@ El procediment de concessió de les subvencions regulades a les presents Bases R
 Les subvencions s’atorgaran a aquelles entitats sol·licitants que obtinguin millor valoració un cop aplicats els criteris objectius determinats en la convocatòria i a la present base. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 4 -->
@@ -145,8 +141,6 @@ Per a la valoració de les sol·licituds presentades, únicament es tindran en c
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 5 -->
@@ -166,8 +160,6 @@ Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 6 -->
@@ -208,8 +200,6 @@ L’import a concedir a cadascun dels projectes/activitats subvencionades es det
 En el cas que fruit d’aquesta valoració no s’esgoti el crèdit de la consignació pressupostària es procedirà a repartir els diners sobrants de manera proporcional en 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 7 -->
@@ -251,8 +241,6 @@ L’Alcaldia serà l’Òrgan competent per a l’aprovació de la valoració de
 S’examinaran conjuntament, en un sol procediment totes les sol·licituds presentades dins del termini establert, i es resoldrà en un únic acte administratiu. El procediment de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 8 -->
@@ -278,8 +266,6 @@ Són obligacions dels/les beneficiaris/àries d’aquestes subvencions, a més d
 3. El/la beneficiari/ària d’una subvenció està obligat a sotmetre’s a les actuacions de comprovació i de control financer que realitzi la Intervenció General de l’Ajuntament, i a aportar tota la informació que els sigui requerida en l’exercici de les actuacions anteriors i en relació a la subvenció concedida. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 9 -->
@@ -303,8 +289,6 @@ Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 11. En virtut de l’article 15.2 de la Llei 19/2014, de 29 de desembre, de transparència, accés a la informació pública i bon govern, els beneficiaris de subvencions d’import superior a 10.000 euros, si són persones jurídiques, hauran de comunicar a l’Ajuntament la informació relativa a les retribucions de llurs òrgans de direcció o administració, a l’efecte de fer-les públiques. L’incompliment d’aquestes obligacions originarà les responsabilitats que en cada cas corresponguin i la incoació del corresponent expedient de reintegrament de la subvenció. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 10 -->
@@ -344,8 +328,6 @@ Pel que fa als conceptes que podran ser objecte de subvenció, amb caràcter gen
 - Costos indirectes i/o generals de funcionament de l’entitat beneficiària de la subvenció (sous i salaris del personal administratiu o de manteniment, lloguer del domicili social, subministraments d’aigua, llum o gas, comunicacions telefòniques, missatgeria, material 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 11 -->
@@ -387,8 +369,6 @@ El pagament de la subvenció concedida s’efectuarà contra expedient de justif
 Per al foment d’activitats i projectes que s’executin durant l’any natural, com a màxim, el dia 1 de febrer de l’any següent al de la convocatòria. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 12 -->
@@ -428,8 +408,6 @@ En cas que la subvenció s’atorgui amb un pressupost estimat, s’han d’iden
 4) En cas que es declarin altres subvencions o ingressos que hagin finançat l’activitat subvencionada, caldrà detallar amb exactitud la seva naturalesa, procedència i import. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 13 -->
@@ -459,8 +437,6 @@ Els tres pressupostos que, en aplicació de l’article 31.3 de la Llei General 
 1.- En el cas que els documents presentats com a justificació fossin incorrectes o incomplets, es comunicarà a l’interessat/ada la necessitat de esmenar les anomalies detectades en un termini màxim improrrogable de deu dies hàbils, a comptar de l’endemà que sigui notificat, amb l’advertiment que de no fer-ho es procedirà a la revocació o a la reducció de la subvenció segons correspongui, amb la conseqüent obligació de reintegrament en cas que s’hagués avançat el seu pagament. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 14 -->
@@ -490,8 +466,6 @@ c) Quan el/la beneficiari/ària no hagi justificat adequadament la totalitat de 
 La subvenció atorgada serà compatible amb qualsevol altra concedida per altres administracions o ens públics o privats. Tanmateix, l’import total de les subvencions rebudes per la mateixa finalitat no podrà superar el cost total del projecte/activitat a desenvolupar. Les entitats beneficiàries hauran de comunicar la petició i/o obtenció de qualsevol subvenció pública concurrent que no s’hagi declarat amb la sol·licitud. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 15 -->
@@ -521,8 +495,6 @@ Les entitats beneficiàries hauran de fer constar la col·laboració de l’Ajun
 2.- Seran responsables subsidiaris de l’obligació de reintegrar els administradors de les persones jurídiques, que no realitzin els actes de la seva competència necessaris per al compliment de les obligacions, adoptessin acords que fessin possibles els incompliments o consentissin el de qui d’ells depenguin. Així mateix seran responsables en tot cas, els administradors de les persones jurídiques que hagin cessat en les seves activitats. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 16 -->
@@ -548,8 +520,6 @@ L’Alcaldessa
 Maria Carme Amenós i Fabregat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 17 -->
@@ -590,11 +560,9 @@ a) No haver estat condemnada mitjançant sentència ferma a la pena de pèrdua d
 - c) No haver donat lloc, per causa de què haguessin estat declarades culpables, a la resolució ferma de qualsevol contracte celebrat amb l’Administració. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 18 -->
@@ -644,8 +612,6 @@ Disposa de personal col·laborador o voluntari que realitza activitats que impli
 ___________ Socis/Sòcies de l’entitat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 20 -->
@@ -674,8 +640,6 @@ Objectius o resultats que es pretenen aconseguir
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 21 -->
@@ -713,8 +677,6 @@ Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 22 -->
@@ -738,8 +700,6 @@ _Accepta expressament, via correu postal o electrònic, SMS/IM o Xarxa social re
 _Podrà exercir els seus drets d’accés, rectificació, cancel·lació i oposició, en els termes establerts en la legislació vigent, dirigintse a l’Ajuntament, Plaça Major, 1 – 43425 Passanant. www.passanantibelltall.cat_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 23 -->
@@ -785,8 +745,6 @@ ACCEPTA TOTALMENT ACCEPTA PARCIALMENT REFORMULA
 RENUNCIA 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 24 -->
@@ -813,8 +771,6 @@ _Accepta expressament, via correu postal o electrònic, SMS/IM o Xarxa social re
 _Podrà exercir els seus drets d’accés, rectificació, cancel·lació i oposició, en els termes establerts en la legislació vigent, dirigintse a l’Ajuntament, Plaça Major, 1 – 43425 Passanant. www.passanantibelltall.cat_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 25 -->
@@ -850,8 +806,6 @@ Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 26 -->
@@ -892,8 +846,6 @@ El/La sotasignat declara sota la seva responsabilitat:
 - de l’Ajuntament de Passanant i Belltall, i seran conservats per un període no inferior a 6 anys. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 27 -->
@@ -909,8 +861,6 @@ Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 28 -->
@@ -940,8 +890,6 @@ Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 29 -->
@@ -976,8 +924,6 @@ Cal adjuntar a la **instància genèrica** telemàtica el document Excel amb la 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 30 -->
@@ -1001,11 +947,9 @@ Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 El/La sotasignant declara que no li ha estat concedida cap subvenció pública o privada, ni tampoc ha rebut cap ingrés de qualsevol naturalesa, amb la finalitat de finançar totalment o parcialment la mateixa activitat que ha estat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 
 <!-- pàgina 31 -->
@@ -1027,7 +971,5 @@ _Les dades personals seran incloses en un fitxer de l’Ajuntament de Passanant 
 _Podrà exercir els seus drets d’accés, rectificació, cancel·lació i oposició, en els termes establerts en la legislació vigent, dirigintse a l’Ajuntament, Plaça Major, 1 – 43425 Passanant. www.passanantibelltall.cat_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat ** (SIG) el dia 29/07/2026 a les 14:09:14
 ```
 

@@ -79,7 +79,6 @@ Les tarifes, per als supòsits contemplats en l'article 20.3.l) del Text Refós 
 
 Estarà bonificada la quota de la taxa: 
 
-Pàgina 3 de 6
 
 <!-- pàgina 4 -->
 
@@ -106,7 +105,6 @@ Les Entitats Locals no podran condonar total ni parcialment les indemnitzacions 
 
 La gestió, liquidació, inspecció i recaptació d'aquesta taxa es realitzarà segons el que es disposa en la Llei 58/2003, de 17 de desembre, General Tributària, i en les altres Lleis reguladores de la matèria, així com en les disposicions dictades per al seu desenvolupament. 
 
-Pàgina 4 de 6
 
 <!-- pàgina 5 -->
 
@@ -133,7 +131,6 @@ En tot el no previst en la present Ordenança s'estarà al que es disposa en el 
 
 # **DISPOSICIÓ FINAL** 
 
-Pàgina 5 de 6
 
 <!-- pàgina 6 -->
 
@@ -146,5 +143,4 @@ L’Alcalde,
 
 Jordi Selga Feixas 
 
-Pàgina 6 de 6
 

@@ -87,7 +87,6 @@ La tarifa a què es refereix en l’article anterior s’estructura en l’epíg
 ||•<br>Per fax rebut|0,50|
 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 3 -->
 
@@ -123,11 +122,9 @@ En tot allò relatiu a la qualificació d’infraccions tributàries i de les sa
 
 La present Ordenança fiscal, aprovada provisionalment pel Ple de la corporació en sessió realitzada el dia 6 de novembre de 2015 i que ha quedat definitivament aprovada en data 17 de desembre de 2015, modificada en data 10 de desembre de 2020, i 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 4 -->
 
 modificada novament en sessió plenària de 4 d’octubre de 2022, es mantindrà en vigor des de l’1 de gener de 2023 fins a la seva modificació o derogació expressa. 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 

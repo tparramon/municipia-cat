@@ -56,9 +56,7 @@ Codi Segur de Verificació: f2f5e2ab-0a2d-4055-857e-cfc48d147b13 Origen: Adminis
 
 <!-- pàgina 2 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000021-2025 
 
 Codi Segur de Verificació: f2f5e2ab-0a2d-4055-857e-cfc48d147b13 Origen: Administració Identificador documento: ES_L01081000_2025_26242051 Data d'impressió: 22/12/2025 11:04:06 Pàgina 2 de 21 
 
@@ -105,9 +103,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 3 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000021-2025 
 
 Codi Segur de Verificació: f2f5e2ab-0a2d-4055-857e-cfc48d147b13 Origen: Administració Identificador documento: ES_L01081000_2025_26242051 Data d'impressió: 22/12/2025 11:04:06 Pàgina 3 de 21 
 
@@ -148,9 +144,7 @@ Vist l’informe emès pels serveis tècnics de l’Ajuntament en el que es diu:
 
 <!-- pàgina 4 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000021-2025 
 
 Codi Segur de Verificació: f2f5e2ab-0a2d-4055-857e-cfc48d147b13 Origen: Administració Identificador documento: ES_L01081000_2025_26242051 Data d'impressió: 22/12/2025 11:04:06 Pàgina 4 de 21 
 
@@ -199,7 +193,6 @@ Sud: 15,05 m amb parcel·la veïna del carrer Sant Josep 17 Est: 5,77 m front de
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: f2f5e2ab-0a2d-4055-857e-cfc48d147b13 Origen: Administració Identificador documento: ES_L01081000_2025_26242051 Data d'impressió: 22/12/2025 11:04:06 Pàgina 5 de 21 
 
-EXPEDIENT 1046-000021-2025 
 
 SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
@@ -236,9 +229,7 @@ Nord: 15,01 m amb parcel·la veïna del Carrer Sant Josep 25
 
 <!-- pàgina 6 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000021-2025 
 
 ÒRGAN 
 
@@ -259,9 +250,7 @@ Sud: 15,05 m amb parcel·la veïna del carrer Sant Josep 17 Est: 23,07 m front d
 
 <!-- pàgina 7 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000021-2025 
 
 ÒRGAN 
 
@@ -306,9 +295,7 @@ _e) Superposició del plànol parcel·lari sobre un plànol de qualificacions ur
 
 <!-- pàgina 8 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000021-2025 
 
 Codi Segur de Verificació: f2f5e2ab-0a2d-4055-857e-cfc48d147b13 Origen: Administració Identificador documento: ES_L01081000_2025_26242051 Data d'impressió: 22/12/2025 11:04:06 Pàgina 8 de 21 
 
@@ -359,9 +346,7 @@ Oest: 5,80 m a parcel·la veïna del carrer Major 116
 
 <!-- pàgina 9 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000021-2025 
 
 SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
@@ -418,9 +403,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 10 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000021-2025 
 
 ÒRGAN 
 
@@ -449,9 +432,7 @@ Ubicació: carrer Sant Josep 23 Límits: Nord: 15,09 m amb parcel·la 4 del Carr
 
 <!-- pàgina 11 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000021-2025 
 
 Codi Segur de Verificació: f2f5e2ab-0a2d-4055-857e-cfc48d147b13 Origen: Administració Identificador documento: ES_L01081000_2025_26242051 Data d'impressió: 22/12/2025 11:04:06 Pàgina 11 de 21 
 
@@ -488,9 +469,7 @@ Primer: Adjudicar el contracte de l’obra prevista al projecte executiu de cons
 
 <!-- pàgina 12 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000021-2025 
 
 Codi Segur de Verificació: f2f5e2ab-0a2d-4055-857e-cfc48d147b13 Origen: Administració Identificador documento: ES_L01081000_2025_26242051 Data d'impressió: 22/12/2025 11:04:06 Pàgina 12 de 21 
 
@@ -523,9 +502,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 13 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000021-2025 
 
 Codi Segur de Verificació: f2f5e2ab-0a2d-4055-857e-cfc48d147b13 Origen: Administració Identificador documento: ES_L01081000_2025_26242051 Data d'impressió: 22/12/2025 11:04:06 Pàgina 13 de 21 
 
@@ -566,9 +543,7 @@ Informades pels serveis tècnics de l’Ajuntament i amb les condicions particul
 
 <!-- pàgina 14 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000021-2025 
 
 Codi Segur de Verificació: f2f5e2ab-0a2d-4055-857e-cfc48d147b13 Origen: Administració Identificador documento: ES_L01081000_2025_26242051 Data d'impressió: 22/12/2025 11:04:06 Pàgina 14 de 21 
 
@@ -601,7 +576,6 @@ _3. Ha tingut entrada nova documentació en resposta consistent en projecte ref�
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: f2f5e2ab-0a2d-4055-857e-cfc48d147b13 Origen: Administració Identificador documento: ES_L01081000_2025_26242051 Data d'impressió: 22/12/2025 11:04:06 Pàgina 15 de 21 
 
-EXPEDIENT 1046-000021-2025 
 
 
 # **_FONAMENTS DE DRET_** 
@@ -630,9 +604,7 @@ _En conseqüència l’informe és favorable, amb les següents condicions:_
 
 <!-- pàgina 16 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000021-2025 
 
 Codi Segur de Verificació: f2f5e2ab-0a2d-4055-857e-cfc48d147b13 Origen: Administració Identificador documento: ES_L01081000_2025_26242051 Data d'impressió: 22/12/2025 11:04:06 Pàgina 16 de 21 
 
@@ -663,9 +635,7 @@ Caldrà realitzar les obres amb estricta subjecció a la sol·licitud, als plàn
 
 <!-- pàgina 17 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000021-2025 
 
 Codi Segur de Verificació: f2f5e2ab-0a2d-4055-857e-cfc48d147b13 Origen: Administració Identificador documento: ES_L01081000_2025_26242051 Data d'impressió: 22/12/2025 11:04:06 Pàgina 17 de 21 
 
@@ -704,9 +674,7 @@ Així mateix l’informem que d’acord amb l’art. 27 de la LGT s’exigiran r
 
 <!-- pàgina 18 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000021-2025 
 
 Codi Segur de Verificació: f2f5e2ab-0a2d-4055-857e-cfc48d147b13 Origen: Administració Identificador documento: ES_L01081000_2025_26242051 Data d'impressió: 22/12/2025 11:04:06 Pàgina 18 de 21 
 
@@ -737,9 +705,7 @@ REG DAT REG NUM FRA DATA FACT IMPORT O P E Descripció aplicació Tercer<br>2025
 
 <!-- pàgina 19 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000021-2025 
 
 Codi Segur de Verificació: f2f5e2ab-0a2d-4055-857e-cfc48d147b13 Origen: Administració Identificador documento: ES_L01081000_2025_26242051 Data d'impressió: 22/12/2025 11:04:06 Pàgina 19 de 21 
 
@@ -769,9 +735,7 @@ Atès la celebració de les següents Juntes/Plens durant els mesos de SETEMBRE/
 
 <!-- pàgina 20 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000021-2025 
 
 ÒRGAN 
 
@@ -823,7 +787,6 @@ Ho mana i signa l’Alcalde-President, senyor Carles Valls Arnó a Balenyà, a l
 
 <!-- pàgina 21 -->
 
-EXPEDIENT 1046-000021-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: f2f5e2ab-0a2d-4055-857e-cfc48d147b13 Origen: Administració Identificador documento: ES_L01081000_2025_26242051 Data d'impressió: 22/12/2025 11:04:06 Pàgina 21 de 21 
 

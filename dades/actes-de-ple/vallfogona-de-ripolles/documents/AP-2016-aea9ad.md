@@ -95,7 +95,6 @@ Per tot l’anteriorment exposat, es proposa al Ple l’adopció dels acords seg
 
 **Segon.-** Exposar al públic els esmentats Plecs de Condicions, durant el termini de quinze dies naturals, mitjançant edicte en el BOP i tauler d'anuncis d'aquest ajuntament, a efectes d'examen i reclamacions. Es considerarà definitivament adoptat l’acord, en el cas que no es presentessin reclamacions, en el termini anteriorment indicat. 
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A
 
 <!-- pàgina 3 -->
 
@@ -139,7 +138,6 @@ Abonaments multiesport:
 |3 esports|10€|110 €|62 €|195 €|
 
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A
 
 <!-- pàgina 4 -->
 
@@ -173,7 +171,6 @@ _Segons plànol que s’acompanya annex al present document, que es grafia en co
 
 **_SEGONA:_** _L’AJUNTAMENT DE VALLFOGONA DE RIPOLLÈS, autoritza les obres de variant i reforma amb afectació al comunal en els trams compresos entre els nous suports T-6 a T-8 i T-10 a T-17, aquest últim col·locat al final del comunal (Santigosa), amb una llargada total aproximada de 260ml en el primer tram i de 970ml en el segon tram amb un total aproximat de 1.230ml, en la seva major part bosc. El conductor de comunicacions quedarà instal·lat dins la servitud de la línia._ 
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A
 
 <!-- pàgina 5 -->
 
@@ -211,7 +208,6 @@ Es sotmet la proposta a votació i s’aprova per cinc vots a favor, que represe
 |08/04/2016|l’adjudicatària Sra. D.S.S, import 47€|
 
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A
 
 <!-- pàgina 6 -->
 
@@ -240,7 +236,6 @@ AJUNTAMENT DE **VALLFOGONA DE RIPOLLÈS**
 |25/04/2016|Que secretaria emeti informe sobre la legislació aplicable i el<br>procediment a seguir, en relació  a la retribució de caràcter<br>extraordinari equivalent a les quantitats  que corresponen a 88<br>dies de la paga extraordinària i addicional del mes de desembre<br>de2012|
 
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A
 
 <!-- pàgina 7 -->
 
@@ -273,7 +268,6 @@ No n’hi ha.
 
 Les entitats del tercer sector social tenen un paper fonamental en la prestació de serveis sovint públics d’atenció a les persones. Aquestes entitats aporten un valor afegit, que per la seva naturalesa civil han ajudat històricament a innovar i a generar noves demandes ciutadanes d'atenció social i de salut. La seva naturalesa de base ciutadana, així com la seva vocació social, comunitària i no mercantil, ha generat una confiança ciutadana vers un teixit assistencial de primer ordre en àmbits on l’Administració no arriba directament. Milers d’entitats del tercer sector social realitzen a Catalunya un esforç diari i constant en l’atenció i defensa de les persones i de les situacions de vulnerabilitat social que pateixen. 
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A
 
 <!-- pàgina 8 -->
 
@@ -300,7 +294,6 @@ Per tots aquests motius, es proposa al Ple l’adopció dels següents
 
 **Tercer.** Denunciar l’actitud recentralitzadora de l’Estat espanyol que perjudica directament a les entitats socials d’àmbit local i autonòmic i el greuge que suposa el 
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A
 
 <!-- pàgina 9 -->
 
@@ -329,7 +322,6 @@ La proposta que per cada refugiat sirià que sigui retornat a Turquia des de Gr�
 
 És urgent que la Unió Europea es replantegi la gestió de la crisi de refugiats i es comprometi fermament amb l'assistència tant financera com humanitària dels milers de persones que fugen de la guerra i el terror als seus respectius països. S'ha d'exigir solidaritat als estats de la UE per tal de reubicar el màxim nombre de refugiats possible sense obsessionar-se amb les xifres. A Europa hi vivim 500 milions de ciutadans. 1 milió de refugiats suposa un increment poblacional del 
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A
 
 <!-- pàgina 10 -->
 
@@ -364,7 +356,6 @@ Es sotmet la moció a votació i s’aprova per cinc vots a favor, que represent
 
 ## **7.3.MOCIÓ PER LA PROMOCIÓ DE PRODUCCIÓ I CONSUM D'ENERGIES NETES PER CONSOLIDAR LA SOBIRANIA ENERGÈTICA LOCAL** 
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A
 
 <!-- pàgina 11 -->
 
@@ -387,7 +378,6 @@ La culminació de les polítiques repressives de l’estat central ha estat el _
 
 Aquestes mesures en matèria de política energètica defineixen les prioritats de l'actual administració de l'Estat cap a la potenciació de les grans empreses i oligopolis energètics, oposada al desenvolupament de polítiques energètiques 
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A
 
 <!-- pàgina 12 -->
 
@@ -418,7 +408,6 @@ El consum de productes d'higiene íntima representa per a les dones una necessit
 
 Actualment, les compreses i tampons -que no estan considerats com a material sanitari - estan gravats amb un 10%, fet que va en detriment del poder adquisitiu de les consumidores i representa una discriminació econòmica i social. En aquest sentit tant els productes d'higiene íntima femenina com els bolquers per a infància i 
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A
 
 <!-- pàgina 13 -->
 
@@ -449,7 +438,6 @@ b)Reconèixer, quant la Unió Europea ho permeti, la rebaixa al 4% de l'Impost d
 
 2.Fomentar l’educació  efectiva-sexual als jovent als instituts. La formació que s’ofereixi en aquest sentit als centres educatius s’ha de coordinar amb aquella que ofereixen les unitats d’Atenció a la Salut Sexual i Reproductiva (ASSIR) de l’Agència de Salut Pública de Catalunya, així com amb tots els agents implicats, com ara els centres de salut, els Serveis d’Informació i Atenció a les Dones, els Punts 
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A
 
 <!-- pàgina 14 -->
 
@@ -480,7 +468,6 @@ Atès que el Parlament de Catalunya representa el poble català, exerceix la pot
 
 Atès que el Parlament de Catalunya va aprovar el passat 9 de novembre Resolució 1/XI sobre l’inici del procés polític a Catalunya com a conseqüència dels resultats 
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A
 
 <!-- pàgina 15 -->
 
@@ -515,7 +502,6 @@ Es sotmet la moció a votació i s’aprova per cinc vots a favor, que represent
 
 **8.2.** La senyora alcaldessa informa que des del Consell comarcal s’està treballant en el nou concurs per a la recollida de deixalles, i s’estan fent els nous pressupostos que, fins ara, suposaria una despesa per la municipi de Vallfogona d’uns 14.000 € any. També s’hauria de decidir què fer amb la deixalleria mòbil, ja que des del consell es proposa passar a recollida de trastos un dia concret però només amb punts de recollida al nucli urbà al carrer. Els membres de la Corporació decideixen que, de moment, es miri de mantenir el sistema actual de deixalleria que dura tot el dia, ja que el sistema que es proposa nou pot perjudicar a la gent de pagès. 
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A
 
 <!-- pàgina 16 -->
 
@@ -550,7 +536,6 @@ AJUNTAMENT DE **VALLFOGONA DE RIPOLLÈS**
 
 **8.8.** El regidor senyor Esteve Font informa de les activitats que s’estan fent o organitzant des de la seva regidoria i que són: 
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A
 
 <!-- pàgina 17 -->
 
@@ -600,7 +585,6 @@ Per la Sra. alcaldessa es dóna compte de l’aprovació de la Liquidació del P
 |1.<br>Total<br>operacions<br>no|349.103,78|271.043,34|78.060,44|
 
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A
 
 <!-- pàgina 18 -->
 
@@ -650,7 +634,6 @@ Els membres del Ple es donen per assabentats.
 
 En data 11 de novembre de 2015 va tenir registre d’entrada el projecte en sòl no urbanitzable anomenat “PROJECTE DE LEGALITZACIÓ EN SÒL NO URBANITZABLE, VARIANT I REFORMA DE LÍNIA AÈRIA A 40KV MAJOR (VALLFOGONA-SANTA PAU E.R. VALLFOGONA I ANTIGA T-211, EL TERME DE VALLFOGONA DE RIPOLLÈS.” 
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A
 
 <!-- pàgina 19 -->
 
@@ -689,7 +672,6 @@ Es sotmet la proposta a votació i s’aprova per cinc vots a favor, que represe
 
 No se’n formulen. 
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A
 
 <!-- pàgina 20 -->
 
@@ -702,4 +684,3 @@ I no havent-hi més punts per tractar, l’alcaldessa aixeca la sessió a les vi
 <!-- Start of picture text -->
 La secretària,                                  Vist i plau,<br>                                                        La presidenta,<br>Míriam Garea i Gil                          M. Carme Freixa i Bosch<br><!-- End of picture text -->
 
-Puig‐Estela, 9 – 17862 VALLFOGONA DE RIPOLLÈS – Tel. 972 70 19 09 – Fax 972 70 05 12 – CIF P‐1722200‐A

@@ -72,7 +72,6 @@ Segon. Notificar la present proposta definitiva de resolució a la persona inter
 
 Així mateix, s’adverteix a la persona interessada de la possibilitat de reconèixer la seva responsabilitat i fer el pagament de manera voluntària, fet que implicarà una reducció del 20% sobre l’import de la sanció, per cadascun dels conceptes, que poden ser acumulables (40%), d’acord amb l’article 85 de la Llei 39/2015, d’1 d’octubre, de procediment administratiu comú de les administracions públiques. En aquest cas, la quantia de la multa ascendeix a un total de 40,00€ (quaranta euros). 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -103,7 +102,6 @@ Segon. Notificar la present proposta definitiva de resolució a la persona inter
 
 Així mateix, s’adverteix a la persona interessada de la possibilitat de reconèixer la seva responsabilitat i fer el pagament de manera voluntària, fet que implicarà una reducció del 20% sobre l’import de la sanció, per cadascun dels conceptes, que poden ser acumulables (40%), d’acord amb l’article 85 de la Llei 39/2015, d’1 d’octubre, de procediment administratiu comú de les administracions públiques. En aquest cas, la quantia de la multa ascendeix a un total de 40,00€ (quaranta euros). 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -134,7 +132,6 @@ Segon. Notificar la present proposta definitiva de resolució a la persona inter
 
 Així mateix, s’adverteix a la persona interessada de la possibilitat de reconèixer la seva responsabilitat i fer el pagament de manera voluntària, fet que implicarà una reducció del 20% sobre l’import de la sanció, per cadascun dels conceptes, que poden ser acumulables (40%), d’acord amb l’article 85 de la Llei 39/2015, d’1 d’octubre, de procediment administratiu comú de les administracions públiques. En aquest cas, la quantia de la multa ascendeix a un total de 40,00€ (quaranta euros). 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -287,11 +284,9 @@ Objecte: c/Alfons Amich núm. 38
 
 Segon.- Notificar aquest acord a la interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 10 -->
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 11 -->
 
@@ -312,7 +307,6 @@ PRIMER.- Procedir al retorn de la fiança per reposició de paviment, sol·licit
 
 SEGON.- Notificar el present acord a la interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 12 -->
 
@@ -337,7 +331,6 @@ Primer. IMPOSAR al Sr./a P.S.R. , una multa de 90,00€ (noranta euros), com a r
 
 Segon. Notificar la present proposta de resolució definitiva a la persona interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 13 -->
 
@@ -368,7 +361,6 @@ Segon. Notificar la present proposta definitiva de resolució a la persona inter
 
 Així mateix, s’adverteix a la persona interessada de la possibilitat de reconèixer la seva responsabilitat i fer el pagament de manera voluntària, fet que implicarà una reducció del 20% sobre l’import de la sanció, per cadascun dels conceptes, que poden ser acumulables (40%), d’acord amb l’article 85 de la Llei 39/2015, d’1 d’octubre, de procediment administratiu comú de les administracions públiques. En aquest cas, la quantia de la multa ascendeix a un total de 40,00€ (quaranta euros). 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 14 -->
 
@@ -409,13 +401,11 @@ Pressupost d’obres: 10.000 € ICIO (3% pressupost, mínim 20€) bonificació
 
 TOTAL: 55’00 € 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 15 -->
 
 Quart: Comunicar aquest acord a l’interessat. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 16 -->
 
@@ -452,7 +442,6 @@ Objecte: c/Sant Antoni M. Claret núm. 22
 
 Segon.- Notificar aquest acord a l’interessat. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 17 -->
 
@@ -548,11 +537,9 @@ Atès que de l’informe de la Guàrdia Municipal se’n desprèn que:
 
 ..Que l’àrea d’aportació està degudament senyalitzada, exposant clarament els residus que s’hi poden dipositar i els residus que no estan permesos. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 21 -->
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 22 -->
 
@@ -574,13 +561,11 @@ Segon. Notificar la present proposta definitiva de resolució a la persona inter
 
 Així mateix, s’adverteix a la persona interessada de la possibilitat de reconèixer la seva responsabilitat i fer el pagament de manera voluntària, fet que implicarà una reducció del 20% sobre l’import de la sanció, per cadascun dels conceptes, que poden ser 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 23 -->
 
 acumulables (40%), d’acord amb l’article 85 de la Llei 39/2015, d’1 d’octubre, de procediment administratiu comú de les administracions públiques. En aquest cas, la quantia de la multa ascendeix a un total de 40,00 euros (quaranta euros). 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 24 -->
 
@@ -607,11 +592,9 @@ Atès que de l’informe de la Guàrdia Municipal se’n desprèn que:
 
 “Referent a la instància presentada en data 19 d’octubre de 2021 per el/la Sr./a. J.S.D. amb DNI núm. ***9365** sobre la infracció de civisme amb expedient núm. X2021000053, aquests serveis manifesten el que segueix. ..Que l’àrea d’aportació està degudament senyalitzada, exposant clarament els residus que s’hi poden dipositar i els residus que no estan permesos. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 25 -->
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 26 -->
 
@@ -633,13 +616,11 @@ Segon. Notificar la present proposta definitiva de resolució a la persona inter
 
 Així mateix, s’adverteix a la persona interessada de la possibilitat de reconèixer la seva responsabilitat i fer el pagament de manera voluntària, fet que implicarà una reducció del 20% sobre l’import de la sanció, per cadascun dels conceptes, que poden ser 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 27 -->
 
 acumulables (40%), d’acord amb l’article 85 de la Llei 39/2015, d’1 d’octubre, de procediment administratiu comú de les administracions públiques. En aquest cas, la quantia de la multa ascendeix a un total de 40,00 euros (quaranta euros). 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 28 -->
 
@@ -768,7 +749,6 @@ Atès que de l’informe de la Guàrdia Municipal emès en data 16 de novembre d
 
 “Referent a l’al·legació presentada en data 9 de novembre de 2021 per la Sra. M.V.U.  amb DNI núm. ***7926**, sobre l’expedient sancionador amb número X2021000620, aquests serveis manifesten el que segueix: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 33 -->
 
@@ -781,7 +761,6 @@ Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – 
 ..Que s’adjunta respresentació gràfica dels fets. 
 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 34 -->
 
@@ -799,13 +778,11 @@ Segon. Notificar la present proposta de resolució definitiva a la persona inter
 
 Així mateix, s’adverteix a la persona interessada de la possibilitat de reconèixer la seva responsabilitat i fer el pagament de manera voluntària, fet que implicarà una reducció del 20% sobre l’import de la sanció, per cadascun dels conceptes, que poden ser acumulables (40%), d’acord amb l’article 85 de la Llei 39/2015, d’1 d’octubre, de procediment administratiu comú de les administracions públiques. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 35 -->
 
 En aquest cas, la quantia de la multa ascendeix a un total de 240,00€ (dos-cents quaranta euros). 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 36 -->
 
@@ -842,7 +819,6 @@ Objecte: c/Alzinar, 8
 
 Segon.- Notificar aquest acord a l’interessat. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 37 -->
 
@@ -883,7 +859,6 @@ Objecte: c/ carrer Riera núm. 61-63, carrer del Sol núm. 26, carrer Puigmal, c
 
 Segon.- Notificar aquesta resolució als interessats. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 38 -->
 
@@ -917,7 +892,6 @@ Els titulars d’aquestes autoritzacions, o els qui per compte d’ell actuïn c
 
 S’haurà de complir amb el que estableixen la Llei 31/1995, de 8 de novembre, de Prevenció de riscos laboral i el Real Decret  1627/1997,  de 24 d’octubre,  pel qual 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 39 -->
 
@@ -925,7 +899,6 @@ s’estableixen les disposicions mínimes de seguretat i salut en les obres de c
 
 Quan les obres que s’autoritzin es trobin properes a fils telefònics o instal·lacions de 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 40 -->
 
@@ -955,11 +928,9 @@ Caldrà realitzar les obres sota la direcció facultativa. La renúncia o l’ab
 
 El serveis tècnics municipals podran examinar si les obres o les instal·lacions realitzades s’ajusten a la llicència concedida i en cas que no sigui així, s’incoarà el corresponent expedient de disciplina urbanística. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 41 -->
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 42 -->
 

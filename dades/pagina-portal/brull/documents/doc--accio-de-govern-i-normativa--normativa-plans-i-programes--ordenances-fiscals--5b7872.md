@@ -69,11 +69,9 @@ h) La nova implantació, l’ampliació o la modificació de tota mena d’insta
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_5_ICIO _14102021** (versión 3) 
 
 SIGNATURES 
 
@@ -124,11 +122,9 @@ CODI DE L’EXPEDIENT: 179  NOM DE L’EXPEDIENT: 2021_179_MODIFICACIO ORDENANCE
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_5_ICIO _14102021** (versión 3) 
 
 SIGNATURES 
 
@@ -181,11 +177,9 @@ Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 05
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_5_ICIO _14102021** (versión 3) 
 
 SIGNATURES 
 
@@ -226,11 +220,9 @@ El tipus de gravamen serà del 4 per cent.
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_5_ICIO _14102021** (versión 3) 
 
 SIGNATURES 
 
@@ -263,11 +255,9 @@ Els efectes de les liquidacions complementàries seran els mateixos que els de l
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_5_ICIO _14102021** (versión 3) 
 
 ESTAT 
 
@@ -312,11 +302,9 @@ Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 05
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_5_ICIO _14102021** (versión 3) 
 
 ESTAT 
 
@@ -365,11 +353,9 @@ Mb: Mòdul bàsic, que a hores d’ara el COAC ha fixat en 511,00 EUR/m². Ct: C
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_5_ICIO _14102021** (versión 3) 
 
 SIGNATURES 
 
@@ -444,11 +430,9 @@ Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 05
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_5_ICIO _14102021** (versión 3) 
 
 SIGNATURES 
 
@@ -505,11 +489,9 @@ Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 05
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_5_ICIO _14102021** (versión 3) 
 
 SIGNATURES 
 

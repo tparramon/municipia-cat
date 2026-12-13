@@ -83,7 +83,6 @@ El passat 1 de  maig ja es va convidar un representant del municipi de Queralbs 
 
 # **<u>3.- APROVACIÓ, SI S’ESCAU, DE LA MOCIÓ DE SUPORT ALS AJUNTAMENTS INVESTIGATS PER L’AUDIÈNCIA NACIONAL.</u>** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -111,7 +110,6 @@ En relació als antecedents exposats i en ús del dret a la llibertat d’expres
 
 3. Donar ple suport a les persones que, a causa d’aquests requeriments puguin ser encausades o citades a declarar per part de l’Audiència Nacional, recordant el dret fonamental a la lliure expressió. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -147,7 +145,6 @@ S’adjunta la relació de decrets pendents de donar-ne compte al Ple:
 |30/2016|30/04/2016|Resolució borsa de treball d’una plaça d’auxiliar administratiu|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -181,7 +178,6 @@ El Sr. Roman RAGA i LLEIDA, regidor del grup municipal de Independents per a la 
 
 EL Sr. Alcalde li respon que el cost seria a càrrec de l’empresa instal·ladora, afegeix que abans de presentar una proposta formal, faran un estudi de viabilitat. Com que aviat s’obriran dos carrers del casc antic, si aquesta proposta fos recolzada pels regidors, s’hauria de concretar ràpidament. Seguidament l’Alcalde dona al Ple un seguit de detalls sobre aquesta canalització ( cessió de la parcel·la d’uns 27*23metres amb accés , l’obra comportaria una liquidació de l’ICIO per la qual cosa l’empresa sol·licitaria una bonificació que s’hauria d’establir en les ordenances fiscals (màxim 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -217,11 +213,9 @@ No n’hi ha.
 
 En compliment de l’article 111 del Decret Legislatiu 2/2003, estenc la present acta. Dono fe del seu contingut. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
 Vist-i-plau La secretària,                                                              L’Alcalde, Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

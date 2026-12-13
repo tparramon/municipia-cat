@@ -54,7 +54,6 @@ ________________<br><!-- End of picture text -->
 
 <!-- pàgina 2 -->
 
-JGL290720 
 
 # **1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ** 
 
@@ -86,7 +85,6 @@ Adjudicatari quiosc-bar Parc Antic Camp de Futbol comunica propostes de millora 
 
 <!-- pàgina 3 -->
 
-JGL290720 
 
 juliol  , dels Regidors i Regidores de la Corporació, següents: Gemma Rosés Hernánsaez, 1.600 euros, Marta Guàrdia Pujades, 1.700 euros, Albert Sales Castell, 1.600  euros Antonio Sánchez Rodriguez, 1.700 euros, Isaac Salvatierra Pujol, 400 euros, Cristina Comas Spada, 300 euros,  Núria Amado Roman 400 euros, Susanna Capell Aguayo 100 euros i Ramón Coll Artés 400 euros. (Exp. 1694/20) 
 
@@ -107,7 +105,6 @@ A l’anterior autorització s’absté d’intervenir la Regidora Sra. Gemma Ro
 
 <!-- pàgina 4 -->
 
-JGL290720 
 
 euros, iva inclòs, pel subministrament per part de ID WASTE S.L. de 500 cubells per a la recollida de residus de la matèria orgànica porta a porta. (Exp. 1160/20) 
 
@@ -135,7 +132,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 5 -->
 
-JGL290720 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -167,7 +163,6 @@ Condicions de la llicència:
 
 <!-- pàgina 6 -->
 
-JGL290720 
 
 _Article 61_ 
 
@@ -205,7 +200,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 7 -->
 
-JGL290720 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -234,7 +228,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 8 -->
 
-JGL290720 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -264,7 +257,6 @@ De conformitat amb l’establert a l’Ordenança Fiscal núm. 23, reguladora de
 
 <!-- pàgina 9 -->
 
-JGL290720 
 
 El dipòsit previ serà retingut com a garantia. El termini per efectuar la reposició es considera de 9 mesos. Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
@@ -293,7 +285,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 10 -->
 
-JGL290720 
 
 **- Exp. 1644/20.-** Autoritzar a XXXXX, per realitzar a la finca sita al XXXXX, treballs consistents en la reparació de la façana. 
 
@@ -328,7 +319,6 @@ _Es prohibeix la col·locació d’aparells de climatització i d’antenes para
 
 <!-- pàgina 11 -->
 
-JGL290720 
 
 _seves condicions estètiques i especialment per evitar volada d’elements sobre la via pública, excepció feta d’aquells supòsits en que, per la seva naturalesa, s’obtingui una autorització expressa de l’Ajuntament._ 
 
@@ -362,7 +352,6 @@ Condicions de la llicència:
 
 <!-- pàgina 12 -->
 
-JGL290720 
 
 -Previ a l'inici de les obres, sempre i quan es munti una bastida, caldrà presentar, visat, l'assumeix de direcció. 
 
@@ -395,7 +384,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 13 -->
 
-JGL290720 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -425,7 +413,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 14 -->
 
-JGL290720 
 
 - 19,90 euros per l'import de la taxa per l'expedició de llicències d'obres (tarifa mínima). 
 
@@ -455,7 +442,6 @@ La llicència resta condicionada a la presentació de la següent documentació:
 
 <!-- pàgina 15 -->
 
-JGL290720 
 
 - Projecte executiu visat. 
 
@@ -487,7 +473,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 16 -->
 
-JGL290720 
 
 Abans de l’inici de les obres caldrà avisar als Tècnics Municipals per l’acta de replanteig. 
 
@@ -517,7 +502,6 @@ La primera ocupació resta condicionada al compliment dels següents requisits:
 
 <!-- pàgina 17 -->
 
-JGL290720 
 
 **Exp. 1457/20** 
 
@@ -549,7 +533,6 @@ A proposta de l’Àrea de Promoció Econòmica, s’acorda:
 
 <!-- pàgina 18 -->
 
-JGL290720 
 
 Aprovar la proposta de compensació de pagaments i ingressos amb BROFAR CONCESIONES Y SERVICIOS S.L. i SERVEIS ASSISTENCIALS SANT CEBRIÀ , segons consta a l’expedient, amb un saldo a favor de l’Ajuntament de 106.573,81 euros. 
 
@@ -581,7 +564,6 @@ Ateses les necessitats, examinada l’oferta actual del mercat d’ordinadors po
 
 <!-- pàgina 19 -->
 
-JGL290720 
 
 Acordar, de conformitat amb l'informe de la tècnica de promoció econòmica que consta a l'expedient, l'autorització per a la instal·lació en el mercat setmanal de venda no sedentària , de les quatre  noves parades següents: 
 
@@ -617,7 +599,6 @@ La contractació d’aquests serveis podrà ser realitzada al marge d’aquesta 
 
 <!-- pàgina 20 -->
 
-JGL290720 
 
 l’Ajuntament de Tiana. D’aquesta circumstància, si és el cas,  l’Ajuntament de Tiana informarà el Consorci Localret. 
 
@@ -643,7 +624,6 @@ La vigència d’aquesta autorització es circumscriu a la de l’adhesió a la 
 
 <!-- pàgina 21 -->
 
-JGL290720 
 
 4. **-** Declarar que s’assumeix el compromís de realitzar la consignació pressupostària suficient per a la prestació d’aquest servei en els exercicis afectats per aquesta contractació centralitzada (que previsiblement s’iniciarà a principis de 2021, i tindrà una durada inicial d’1 any) en el Pressupost d’aquest Ajuntament de Tiana. 
 

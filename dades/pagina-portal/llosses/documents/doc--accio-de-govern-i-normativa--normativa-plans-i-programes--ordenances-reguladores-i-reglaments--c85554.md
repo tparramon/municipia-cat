@@ -46,7 +46,6 @@ www.ddgi.cat/llosses
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE LES LLOSSES 
 
 Ctra. C-26 km. 181,6 17512 Les Llosses 
 
@@ -83,13 +82,10 @@ Atenent els criteris exposats anteriorment i analitzades les àrees de risc, es 
 
 En no existir cap entitat dependent no es preveuen actuacions en aquesta matèria. 
 
-Telèfon i fax 972701901    |    ajuntament@lesllosses.cat | NIF P1710300C 
 
-www.ddgi.cat/llosses
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE LES LLOSSES 
 
 Ctra. C-26 km. 181,6 
 
@@ -130,13 +126,10 @@ D’acord amb els articles 220.3 del RDLeg 2/2004 i 36.1 del RD 424/2017, els in
 
 Aquest Pla serà publicat en el Portal de transparència de l’entitat, en virtut del que estableix l’article 6 de la Llei 19/2013, de 9 de desembre, de transparència, accés a la informació pública i bon govern. 
 
-Telèfon i fax 972701901    |    ajuntament@lesllosses.cat | NIF P1710300C 
 
-www.ddgi.cat/llosses
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE LES LLOSSES 
 
 
 Ctra. C-26 km. 181,6 
@@ -153,7 +146,5 @@ Ctra. C-26 km. 181,6
 |Ajuntament de LES<br>LLOSSES|2.2.2_La verificació de<br>l’existència d'obligacions<br>derivades de despeses<br>realitzades o béns<br>realitzats, o béns i<br>serveis rebuts sense<br>imputació pressupostària<br>(compte 413)|Obligatòria|Recursos<br>propis|
 
 
-Telèfon i fax 972701901    |    ajuntament@lesllosses.cat | NIF P1710300C 
 
-www.ddgi.cat/llosses
 

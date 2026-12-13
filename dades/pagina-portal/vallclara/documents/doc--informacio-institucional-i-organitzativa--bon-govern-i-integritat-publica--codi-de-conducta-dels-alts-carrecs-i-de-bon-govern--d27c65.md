@@ -42,7 +42,6 @@ C/Placeta, 12 - 43439  Vallclara  Tel. 977 86 92 12   Fax. 877 05 08 35 **- ajun
 
 <!-- pàgina 2 -->
 
-CONCA DE BARBERÀ 
 
 ## **1. Introducció** 
 
@@ -72,7 +71,6 @@ C/Placeta, 12 - 43439  Vallclara  Tel. 977 86 92 12   Fax. 877 05 08 35 **- ajun
 
 <!-- pàgina 3 -->
 
-CONCA DE BARBERÀ 
 
 ## **4. Principis ètics i de bon govern** 
 
@@ -102,7 +100,6 @@ C/Placeta, 12 - 43439  Vallclara  Tel. 977 86 92 12   Fax. 877 05 08 35 **- ajun
 
 <!-- pàgina 4 -->
 
-CONCA DE BARBERÀ 
 
 - **Qualitat:** assegurar la qualitat dels serveis que són competència de l’ens locals per garantir el compliment dels seus compromisos, tant pel que fa al procés com al resultat. 
 
@@ -130,7 +127,6 @@ C/Placeta, 12 - 43439  Vallclara  Tel. 977 86 92 12   Fax. 877 05 08 35 **- ajun
 
 <!-- pàgina 5 -->
 
-CONCA DE BARBERÀ 
 
 Existeix **conflicte d’interessos** quan concorren interessos públics i privats de tal manera que poden afectar l’actuació independent, objectiva, imparcial i honesta en l’exercici de les funcions i en la presa de decisions públiques. 
 
@@ -152,7 +148,6 @@ C/Placeta, 12 - 43439  Vallclara  Tel. 977 86 92 12   Fax. 877 05 08 35 **- ajun
 
 <!-- pàgina 6 -->
 
-CONCA DE BARBERÀ 
 
 - **Publicar,** en el portal de la transparència, **les entrevistes,** reunions o similars que mantinguin amb persones físiques o jurídiques que siguin considerades grups d’interès, d’acord amb el que preveu la Llei 19/2014 de transparència, accés a la informació i bon govern i la normativa de desplegament. 
 
@@ -186,7 +181,6 @@ C/Placeta, 12 - 43439  Vallclara  Tel. 977 86 92 12   Fax. 877 05 08 35 **- ajun
 
 <!-- pàgina 7 -->
 
-CONCA DE BARBERÀ 
 
 - Promoure la **difusió** i el coneixement del codi. 
 

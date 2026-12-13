@@ -80,7 +80,6 @@ c) Els aprofitaments poden ser anuals, quan s’autoritzin per a tot l’any nat
 
 3. Quan s’ha produït el gaudiment de l’aprofitament especial sense sol·licitar llicència, l’acreditament de la taxa té lloc en el moment  de l’inici d’aquest aprofitament. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 3 -->
 
@@ -111,7 +110,6 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a la
 
 Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 4 -->
 
@@ -119,5 +117,4 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 
 substituïts,  en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 

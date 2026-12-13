@@ -100,19 +100,16 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48012 del pressupost vigent, “Ajuts emergència social a l’habitatge”, una despesa de 1.089,82 euros a la Sra. H. M. amb NIE XXX5098XX en concepte d’ajut lloguer març i abril. AD-2026-1904. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 1130/2026. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts socials”, una despesa de 487,50 euros a la Sra. B. Y. G. V. amb NIE XXX4451XX en concepte d’ajut tractament terapèutic de maig i juny. AD2026-2080 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 1174/2026. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts socials”, una despesa de 1.008,00 euros a la Sra. N. K. amb NIE XXX4788XX en concepte d’ajut tractament logopèdic infants. AD-20262214 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 1605/2026. TALL DE CARRER PER AL DESMUNTATGE D’UNA GRUA AL C/ MARE DE DÉU DE LA MERCÈ, XX** 
 
@@ -136,7 +133,6 @@ Les taxes calculades s’hauran de liquidar prèviament a l’inici de l’activ
 
 Sisè. Aquesta autorització quedarà sense efecte en cas d’incompliment de les obligacions fiscals, de seguretat o de les condicions establertes. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **6.EXPEDIENT 416/2026. CONVENI DE COL·LABORACIÓ ENTRE L’AJUNTAMENT I L’AULA D’EXTENSIÓ UNIVERSITÀRIA MONTGAT-TIANA** 
 
@@ -172,7 +168,6 @@ Quart. Notificar la present resolució a la interessada als efectes oportuns.
 
 Cinquè. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 1347/2026. APROVACIÓ TARGETA D'ARMES** 
 
@@ -184,7 +179,6 @@ Primer.- Concedir i lliurar la targeta d’armes de la categoria 4.1, per a l’
 
 Segon.- Notificar aquest resolució a l’interessat.  Tercer.- Notificar i remetre còpia de la targeta d’armes del titular a la Intervenció d’armes de la Guàrdia Civil. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 1639/2026. AUTORITZACIÓ A APROPA'T PER POSAR PARADA DE ROSES AL PARC DE L'ANTIC CAMP DE FUTBOL** 
 
@@ -210,7 +204,6 @@ L'autorització és personal i intransferible.
 
 L'horari d'ocupació i venda serà de les 9.00 h a les 21.00 h del dia 23 d’abril. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXP. 1831/2025. SOL·LICITUD DE REVISIÓ D'OFICI DE L'ACORD DE SEGREGACIÓ FINCA CAMÍ DE CALS FRARES 29-33** 
 
@@ -218,7 +211,6 @@ Primer. Acordar la inadmissió de la sol·licitud presentada el 18 de març de 2
 
 Segon. Notificar el present acord al sol·licitant, adjuntant l’informe esmentat del secretari. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 3311/2025. DESPESA. DESPLEGAMENT D’UN SISTEMA DE LECTURA DE MATRÍCULES I CONTROL D’ACCESSOS EN L’ÀMBIT URBÀ** 
 
@@ -236,7 +228,6 @@ Cinquè. Notificar aquest acord a totes les entitats que han participat en el pr
 
 <!-- pàgina 8 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **11.- EXPEDIENT 1508/2026. DESPESA. CONTRACTE DEL SERVEI DE PERSONAL D’ATENCIÓ AL PÚBLIC PELS ACTES QUE ES PORTEN A TERME D’ABRIL A DESEMBRE A SALA ALBÉNIZ** 
 
@@ -248,7 +239,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220260001799. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **12.- EXPEDIENT 1520/2026. DESPESA. ESPECTACLE DE BAMBOLINES DEL MES DE MAIG “SÒMION, LA CIUTAT DELS OFICIS IMPOSSIBLES”** 
 
@@ -264,7 +254,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220260001802. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- EXPEDIENT 1510/2026. DESPESA. COMPRA DE 2.000 UNITATS DE COPES PER A LA FIRA GASTRONÒMICA I DEL VI, TAST TIANA** 
 
@@ -276,7 +265,6 @@ Tercer. Designar Mite Diez Pons i Alicia Aguilera Diaz, administratives, respons
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-1800. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 1517/2026. DESPESA. LLOGUER DE TARIMES PER ALS ESTANDS DEL TAST TIANA** 
 
@@ -292,7 +280,6 @@ Tercer. Designar Mite Diez Pons i Alicia Aguilera Diaz responsables del contract
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-1801. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **15.- EXPEDIENT 1630/2026. DESPESA. SUPORT MUNTATGE I DESMUNTATGE ACTIVITATS DIA MUNDIAL DEL CIRC** 
 
@@ -304,7 +291,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260002110. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 1651/2026. DESPESA. SERVEI TÈCNIC ESPECTACLES DE CARRER DIA MUNDIAL DEL CIRC** 
 
@@ -320,7 +306,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: 220260002235. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **17.- EXPEDIENT 1648/2026. DESPESA. ESPECTACLE B.O.B.A.S. DINS DE LA PROGRAMACIÓ DEL DIA MUNDIAL DEL CIRC** 
 
@@ -332,7 +317,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260002111. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **18.- EXPEDIENT 661/2024. DESPESA. SEGONA PRÒRROGA DEL CONTRACTE DE SERVEI DE DESENVOLUPAMENT "ESCOLTA JOVE"** 
 
@@ -348,7 +332,6 @@ Tercer. Designar Sara Torruella Martínez, dinamitzadora de joventut, responsabl
 
 Quart. Notificar aquest acord a l’empresa interessada. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **19.- EXPEDIENT 1556/2026. DESPESA. RELACIÓ DE FACTURES** 
 
@@ -358,7 +341,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2026-32 comprensiva de 9 fulls per un import de  149.223,08 euros en els termes que consten a l’informe d’intervenció (Exp. 1556/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **20.- EXPEDIENT 1620/2026. LLICÈNCIA PER A L'EXECUCIÓ D'UN GUAL AL C. VESSANTS, XX** 
 
@@ -392,7 +374,6 @@ Ordenança Fiscal 23 Taxa de llicència urbanística (taxa mínima): 19,90€.
 
 Ordenança fiscal 8 Dipositar un aval de 600€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **21.- EXPEDIENT 1550/2026. LLICÈNCIA URBANÍSTICA CALA A LA VORERA PER A LA REPARACIÓ D’EMBÚS DEL CLAVEGUERÓ DE LA FINCA DEL CARRER MATAS, XX** 
 
@@ -420,7 +401,6 @@ Ordenança Fiscal 5 ICIO (4%): 29,59€.
 
 Ordenança Fiscal 23 Taxa de llicència urbanística (1%): Taxa mínima 19,90€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **22.- EXPEDIENT 1329/2026. LLICÈNCIA URBANÍSTICA. TALA D'UNA MORERA AL CARRER BÒBILA JORDANA, XX** 
 
@@ -432,7 +412,6 @@ De conformitat amb l’establert a l’Ordenança Fiscal núm. 23, reguladora de
 
 - 545,50€ euros en concepte de dipòsit previ, en aplicació de la Ordenança Fiscal núm. 23 per no poder valorar i aplicar la Norma Granada (1 exemplar superior a 30cm de perímetre valor de 545,50€ per exemplar, per un total de 545,50€, a fi de garantir el plantat del nou arbre).Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació que s’adjuntarà. El dipòsit previ serà retingut com a garantia. El termini per efectuar la reposició es considera de 9 mesos. Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **23.- EXPEDIENT 1468/2026. DEVOLUCIÓ LIQUIDACIÓ TRIBUTÀRIA PER A LA INSTAL·LACIÓ DE PLAQUES FOTOVOLTÀIQUES AL CAMÍ DELS FRANCESOS,** 
 
@@ -446,7 +425,6 @@ Primer.- Aprovar la devolució sol·licitada per el Sr. E. de la T. M. de 242,99
 
 Segon.-  Notificar la present resolució a l’interessat. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **24.- TEMES SOBREVINGUTS** 
 

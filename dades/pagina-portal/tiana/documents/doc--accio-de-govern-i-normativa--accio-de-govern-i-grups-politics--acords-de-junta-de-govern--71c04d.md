@@ -54,7 +54,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL300920 
 
 **14.- APROVACIÓ DE LES CONDICIONS PER A LOCALS, ESTABLIMENTS O ESPAIS A L’AIRE LLIURE EN QUÈ ES DUEN A TERME ACTES I ESPECTACLES CULTURALS. (COVID19) 15.- CONTRACTE MENOR DE SERVEIS PROJECTE I DIRECCIÓ D’OBRES REURBANITZACIÓ DEL CARRER SANT BRU. 16.-  CONTRACTE MENOR DE SERVEIS PROJECTE I DIRECCIÓ D’OBRES DE REFORMA I AMPLIACIÓ DE CAN RIERA PER A USOS CULTURALS I DEPENDÈNCIES MUNICIPALS.** 
 
@@ -80,7 +79,6 @@ Petició del Sr. Enric Solà per realitzar un “Mini aquelarre”  al carrer de
 
 <!-- pàgina 3 -->
 
-JGL300920 
 
 Sol·licitud del Sr. Alejandro Alonso de treballar els dissabte, per finalitzar obres de rehabilitació d’habitatge al Pg. Vilesa 84 (fusteries , instal·lacions i acabats interiors) . (Exp. obres 1134/19) 
 
@@ -104,7 +102,6 @@ Aprovar la relació comptable de factures **F/2020/53** comprensiva de 5 fulls, 
 
 <!-- pàgina 4 -->
 
-JGL300920 
 
 S.L,  per la compra de 1.000 mascaretes KN95 i 60 litres de gel hidroalcohòlic. (Exp. 2158/20) 
 
@@ -128,7 +125,6 @@ Aprovar, a petició de la Regidoria de Benestar Social, la liquidació correspon
 
 <!-- pàgina 5 -->
 
-JGL300920 
 
 AMB CINQUANTA-CINC CÈNTIMS (1.490,55 euros), d'acord amb l'informe favorable d'intervenció. (Exp. 1503/20) 
 
@@ -159,7 +155,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 6 -->
 
-JGL300920 
 
 - 57,64 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
@@ -187,7 +182,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 7 -->
 
-JGL300920 
 
 L’autorització resta condicionada a la conformitat de la Comunitat de Propietaris en la forma legalment o estatutària establerta. 
 
@@ -220,7 +214,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 8 -->
 
-JGL300920 
 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
@@ -248,7 +241,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 9 -->
 
-JGL300920 
 
 - 22 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). 
 
@@ -280,7 +272,6 @@ Condicions de la llicència:
 
 <!-- pàgina 10 -->
 
-JGL300920 
 
 - La façana s'ha de pintar del color que figura en l'annex V de l'ordenança de Paisatge Urbà. 
 
@@ -309,7 +300,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 11 -->
 
-JGL300920 
 
 - 40 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). 
 
@@ -340,7 +330,6 @@ Previ a l'inici de les obres, en cas que s'hagi de muntar una bastida, caldrà p
 
 <!-- pàgina 12 -->
 
-JGL300920 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 1.740 euros, s’aprova la següent liquidació: 
 
@@ -372,7 +361,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 13 -->
 
-JGL300920 
 
 **- Exp. 1769/20.-** Autoritzar a xxx, per realitzar a la finca sita al Camí Can Garra, xx, treballs consistents en la connexió al clavegueram. 
 
@@ -404,7 +392,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 14 -->
 
-JGL300920 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -434,7 +421,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 15 -->
 
-JGL300920 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -465,7 +451,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 16 -->
 
-JGL300920 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -494,7 +479,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 17 -->
 
-JGL300920 
 
 - 87,72 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
@@ -525,7 +509,6 @@ Previ a l'inici de les obres, sempre i quan s'hagi de muntar una bastida, caldr�
 
 <!-- pàgina 18 -->
 
-JGL300920 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 2.430 euros, s’aprova la següent liquidació: 
 
@@ -556,7 +539,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 19 -->
 
-JGL300920 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -592,7 +574,6 @@ Aprovar, a proposta de la comissió tècnica de valoració,  la relació dels be
 
 <!-- pàgina 20 -->
 
-JGL300920 
 
 # **7.- ADJUDICACIÓ LOCAL NÚM. 1 PASSATGE MORAGAS.** 
 
@@ -621,7 +602,6 @@ A proposta de l’àrea de promoció econòmica, i d’acord amb l’informe que
 
 <!-- pàgina 21 -->
 
-JGL300920 
 
 # **9.- BASES I CONVOCATÒRIA DEL 1ER FESTIVAL DE MURALS TIANART** 
 
@@ -651,7 +631,6 @@ Atès que les finques UZ14, UZ15 i UZ18 es van adjudicar en concepte de cessió 
 
 <!-- pàgina 22 -->
 
-JGL300920 
 
 Atès que la finca UZ17 es va adjudicar en concepte de cessió obligatòria i gratuïta en concepte del 10’% de l’aprofitament urbanístic (43,53%) i en compensació i correspondència parcial per l’aportació de finca de propietat municipal aportada a la reparcel·lació (56,47%). Aquesta part sí participa en les despeses d’urbanització amb un saldo provisional de 32.093,41 euros que va ser transferit a la Junta de Compensació amb motiu de l’agrupació de les parcel·les UZ14, UZ15 , UZ17 i UZ18, que van constituir la parcel·la sobre la qual s’estan construint els habitatges de promoció pública. 
 
@@ -673,7 +652,6 @@ Ateses les limitacions actuals dels recursos humans adscrits al servei de la pol
 
 <!-- pàgina 23 -->
 
-JGL300920 
 
 2.- Autoritzar la Sra. Alcaldessa Presidenta per signar quants documents siguin necessaris per a l’efectiu compliment de l’anterior acord, i en particular el document formalitzador de la contractació. 
 
@@ -702,7 +680,6 @@ Atès que s’ha portat a terme el referit procés selectiu amb el resultat que 
 
 <!-- pàgina 24 -->
 
-JGL300920 
 
 Atès que la Junta de Govern Local a la sessió celebrada el dia 12 d’agost va acordar: 
 
@@ -736,7 +713,6 @@ Atès que la puntuació corresponent a les ofertes econòmiques és la següent:
 
 <!-- pàgina 25 -->
 
-JGL300920 
 
 - Atlas Sport Consulting S.L.: 46,87 punts. 
 
@@ -772,7 +748,6 @@ Complimentat el tràmit anterior, s’acorda:
 
 <!-- pàgina 26 -->
 
-JGL300920 
 
 4.- Notificar el present acord a l’empresa adjudicatària i a l’altra empresa participant a la licitació. 
 
@@ -802,7 +777,6 @@ Atès que segon resulta de l’informe dels serveis tècnics municipals que cons
 
 <!-- pàgina 27 -->
 
-JGL300920 
 
 2.- Adjudicar el referit contracte  a BXD ARQUITECTURA SLP amb  CIF B67339093,   per un import total de 9.900 euros iva inclòs, a càrrec de l’aplicació pressupostària 1532-61901 “Millores i reurbanització vials i espais públics”. 
 

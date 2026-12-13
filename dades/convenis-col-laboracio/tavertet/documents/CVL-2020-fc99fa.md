@@ -85,9 +85,6 @@ Allrert Prado Olmo (25/11/2020 13:10), (85/11/2020 13:12)
 
 <!-- pàgina 2 -->
 
-Consell
-Comarcal Ajuntament de
-d'Oson a Tavertet
 
 demandants d'ocupació no ocupats en el marc dels programa Treball i Formació
 promogut pel Servei Públic d'Ocupació de Catalunya, pel que fa a les retribucions dels
@@ -148,9 +145,6 @@ subvenció i justificarà davant l'òrgan concedent del Servei d'Ocupació de Ca
 
 <!-- pàgina 3 -->
 
-Consell
-Comarcal Ajuntament de
-d'Oson a Tavertet
 
 compliment dels requisits i les condicions que determinen la concessió o el gaudiment de la
 subvenció. El Consell Comarcal complirà amb la resta d'obligacions estipulades a l'Ordre
@@ -208,9 +202,6 @@ Comarcal. Si aquesta incidència es produeix, en el moment en que el Consell Com
 
 <!-- pàgina 4 -->
 
-Consell
-Comarcal Ajuntament de
-d'Oson a Tavertet
 
 d'Osona rebi l'import de la subvenció del Programa, compensarà a l'Ajuntament de Tavertet
 per l'import avançat.

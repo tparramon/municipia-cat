@@ -198,9 +198,7 @@ o número d'identificació fiscal.
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Ciutadà Identificador document original: ES_L01081000_2025_2895013 Data d'impressió: 19/03/2025 08:36:13 Pàgina 3 de 5 
 
-REGISTRE D'ENTRADA E2025002953 
 
-ÒRGAN SECRETARIA SIGNATURES 1.- MARC CAMACHO TORRES, 17/03/2025 16:12 2.(TCAT) (secretari), 18/03/2025 14:19 
 
 DOCUMENT CONV 
 
@@ -241,9 +239,7 @@ SETÈ.- OBLIGACIONS DELS/DE LES BENEFICIARIS/ÀRIES 1.- Els/les perceptors/res d
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Ciutadà Identificador document original: ES_L01081000_2025_2895013 Data d'impressió: 19/03/2025 08:36:13 Pàgina 4 de 5 
 
-REGISTRE D'ENTRADA E2025002953 
 
-ÒRGAN SECRETARIA SIGNATURES 1.- MARC CAMACHO TORRES, 17/03/2025 16:12 2.(TCAT) (secretari), 18/03/2025 14:19 
 
 DOCUMENT CONV 
 
@@ -267,7 +263,6 @@ DOCUMENT CONV Codi Segur de Verificació: Origen: Ciutadà Identificador documen
 
 REGISTRE D'ENTRADA 
 
-ÒRGAN SECRETARIA SIGNATURES 1.- MARC CAMACHO TORRES, 17/03/2025 16:12 2.(TCAT) (secretari), 18/03/2025 14:19 
 
 E2025002953 
 

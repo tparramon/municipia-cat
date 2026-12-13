@@ -66,7 +66,6 @@ Vist l'esborrany-minuta de l'acta de la sessió indicada que ha estat tramesa al
 
 Atès que un cop llegit el document anterior, que constitueix la **proposta de resolució** , no s'aprecien observacions o errades a corregir. 
 
-Pàgina  2 de 31
 
 <!-- pàgina 3 -->
 
@@ -104,7 +103,6 @@ Atesa la **proposta de resolució** de data 19.09.2016 (JPA) que ha estat formul
 
 ### **<u>Debat i/ o explicació de vot</u>** 
 
-Pàgina  3 de 31
 
 <!-- pàgina 4 -->
 
@@ -151,7 +149,6 @@ Atesa la **proposta de resolució** de data 19.09.2016 (LPC) que ha estat formul
 |**Expedient:**|C:02/01 N:06/16T:01|
 
 
-Pàgina  4 de 31
 
 <!-- pàgina 5 -->
 
@@ -190,7 +187,6 @@ Vist l’Acord Plenari núm. 1106P15 de data 9 de juliol  en el qual es designav
 
 Vist el primer quadre refós (Mandat 2015/2019) de les designacions de membres en òrgans col·legiats de caràcter no municipal, aprovat per acord de la Junta de Govern Local núm. 0903J16 de data 15 de febrer de 2016. 
 
-Pàgina  5 de 31
 
 <!-- pàgina 6 -->
 
@@ -228,7 +224,6 @@ Atesa la **proposta de resolució** de data 12.09.2016 (JPA) que ha estat formul
 
 - CONTENCIÓS ADMINISTRATIU davant els Jutjats del Contenciós Administratiu de Barcelona, en el termini de dos mesos. 
 
-Pàgina  6 de 31
 
 <!-- pàgina 7 -->
 
@@ -264,7 +259,6 @@ A la Casa Consistorial de l’Ajuntament del Papiol, en la data indicada i a les
 
 **1.** Prèvia deliberació, en relació als articles 15 dels vigents conveni col·lectiu i acord regulador, que tracten sobre les contractacions temporals, aquesta Comissió considera: 
 
-Pàgina  7 de 31
 
 <!-- pàgina 8 -->
 
@@ -300,7 +294,6 @@ Por convenio colectivo se podrán determinar las actividades en las que puedan c
 
 Prèvia deliberació i negociació aquest òrgan col·legiat actuant adopta el següent: 
 
-Pàgina  8 de 31
 
 <!-- pàgina 9 -->
 
@@ -335,7 +328,6 @@ La Llei de Pressupostos Generals de l’Estat per a l’any 2016 afegeix la Disp
 
 En el supuesto de gestación múltiple, este permiso podrá iniciarse el primer día de la semana 35 de embarazo, hasta la fecha de parto.” 
 
-Pàgina  9 de 31
 
 <!-- pàgina 10 -->
 
@@ -367,7 +359,6 @@ Això no obstant, per tal de no generar cap diferència amb la resta de personal
 
 L’art. 48.a) de l’TREBEP estableix el permís: 
 
-Pàgina  10 de 31
 
 <!-- pàgina 11 -->
 
@@ -398,7 +389,6 @@ Prèvia deliberació i negociació aquest òrgan col·legiat actuant adopta el s
 
 ## **Acord de modificació de l’article 10 del conveni col·lectiu i acord regulador núm. 04/2013/2016:** 
 
-Pàgina  11 de 31
 
 <!-- pàgina 12 -->
 
@@ -416,7 +406,6 @@ Pàgina  11 de 31
 
 ### **<u>El conveni col·lectiu de l’Ajuntament estableix:</u>** 
 
-Pàgina  12 de 31
 
 <!-- pàgina 13 -->
 
@@ -450,7 +439,6 @@ L’Ajuntament facilitarà l’assistència dels treballadors municipals als cur
 
 L’Ajuntament tindrà cura de l’ensenyament i perfeccionament de la llengua catalana per part dels treballadors, mitjançant l’organització de cursos, en la mesura que sigui possible. 
 
-Pàgina  13 de 31
 
 <!-- pàgina 14 -->
 
@@ -487,7 +475,6 @@ Pel que fa als terminis per a la interposició dels recursos anteriors es compta
 
 **Cinquè.-** Adoptar les anteriors decisions per unanimitat dels membres presents. 
 
-Pàgina  14 de 31
 
 <!-- pàgina 15 -->
 
@@ -526,7 +513,6 @@ Les següents figures de planejament derivat:
 
 Pla Parcial les Torrenteres, aprovat definitivament en data 22 de gener de 1992. 
 
-Pàgina  15 de 31
 
 <!-- pàgina 16 -->
 
@@ -569,7 +555,6 @@ L’Ajuntament del Papiol, amb la voluntat de resoldre la problemàtica creada p
 
    - 2.1- Procedència de la modificació del Pla General Metropolità del Papiol 
 
-Pàgina  16 de 31
 
 <!-- pàgina 17 -->
 
@@ -637,7 +622,6 @@ Els objectius generals que es pretenen adoptar en la present modificació puntua
 
 #### **6. Conclusions** 
 
-Pàgina  17 de 31
 
 <!-- pàgina 18 -->
 
@@ -672,7 +656,6 @@ Atesa la **proposta de resolució** de data 19.09.2016 (SCN) que ha estat formul
 
 - Serveis Territorials d’agricultura, ramaderia, pesca, alimentació i medi natural a Barcelona (Àrea de medi natural). 
 
-Pàgina  18 de 31
 
 <!-- pàgina 19 -->
 
@@ -708,7 +691,6 @@ Pàgina  18 de 31
 
 **L’alcalde** explica que el 2006 es va aprovar la “Modificació puntual de PGM Millora de les dotacions públiques i de l’ordenació industrial “UA2” Pla Parcial 
 
-Pàgina  19 de 31
 
 <!-- pàgina 20 -->
 
@@ -736,7 +718,6 @@ Aquest error no va ser detectat absolutament per ningú bàsicament perquè la p
 
 - c) Els dos projectes de clavegueram que teníem al Pressupost estan aprovats inicialment (Puigmadrona i Bosc d’en Blanc) i en aquests moments estan en fase de notificació als veïns, perquè hi ha el tema de domini públic i servituds, com que també hi ha tema de límit de terrenys, volem anar amb cura perquè ningú digui que se li ha posat el clavegueram pel mig. **El Sr. Alujas (JPP)** pregunta pel del C/ Joaquim Blume? Responent l **’alcalde** que l’any anterior va sorgir per intentar de colmatar les dos peces de clavegueram que queden a 
 
-Pàgina  20 de 31
 
 <!-- pàgina 21 -->
 
@@ -764,7 +745,6 @@ Per tant dins de les actuacions que facin dins l’expedient informatiu, s’ha 
 
 **L’alcalde** comenta que prenem nota de la brutícia de la pista polivalent, ho entenc més com un prec. 
 
-Pàgina  21 de 31
 
 <!-- pàgina 22 -->
 
@@ -792,7 +772,6 @@ Calculo que si a partir de la propera setmana tenim les reunions, a finals d’o
 
 ### **JPP06** 
 
-Pàgina  22 de 31
 
 <!-- pàgina 23 -->
 
@@ -817,7 +796,6 @@ Per nosaltres era molt important continuar amb la línia que havíem iniciat i m
 
 **El Sr. Alujas (JPP)** comenta que la pregunta també anava perquè dintre les atribucions del Consell del Poble era fer uns Pressupostos participatius i que el Consell pogués dir la seva en aquest tema. Portareu aquests Pressupostos de participació al Consell? 
 
-Pàgina  23 de 31
 
 <!-- pàgina 24 -->
 
@@ -845,7 +823,6 @@ El tema que sempre ens neguiteja més a tots nosaltres, és el tema del “botel
 
 L’any passat es va aprofitar algun dia de Festa Major per fer robatori, aquest any no ha passat, per tant la Policia podia estar voltant més per tenir més control i està visible, els Mossos feien altre tipus d’actuacions com a la Ctra. de l’Estació i en aquest àmbit. 
 
-Pàgina  24 de 31
 
 <!-- pàgina 25 -->
 
@@ -875,7 +852,6 @@ Ell aconsella i diu que es pot fer, cap problema, aviseu els veïns d’aquí i 
 
 Aquest avís es passa nota i s’avisa aquí darrera, no s’avisa la casa de més amunt perquè el tècnic de la Pirotècnia no ens diu que l’avisem, considera que l’àmbit d’afectació més immediat és aquest i és on avisem. 
 
-Pàgina  25 de 31
 
 <!-- pàgina 26 -->
 
@@ -903,7 +879,6 @@ A nivell personal, dilluns em va afectar a mi personalment moltes crítiques a n
 
 Un cop tornat a llegir tot, sóc dels que opina que motes crítiques en reds socials, especialment de Facebook que és on es van produir totes dilluns, no equivalen a 
 
-Pàgina  26 de 31
 
 <!-- pàgina 27 -->
 
@@ -933,7 +908,6 @@ Afortunadament no ha passat res però podia haver passat i “gorda”, la sensa
 
 És al mig del poble, plantejar si es poden fer Castell de focs? El meu fill encantat de la vida, la canalla és al·lucinant lo que viu el Castell de focs i és maquíssim, 
 
-Pàgina  27 de 31
 
 <!-- pàgina 28 -->
 
@@ -961,7 +935,6 @@ Durant aquest any i mig no sé com ha evolucionat aquest tema, quasi de casualit
 
 **El Sr. Querol (ERC)** explica que el passat dia 15 de setembre vaig rebre una trucada del Sr. Jordi Carbonell (Regidor de Medi ambient de Pallejà), va dir-me que havia rebut el document de CEMENTOS MOLINS que multiplicava per quatre el número de crema de tones i que em semblava i que podíem fer. 
 
-Pàgina  28 de 31
 
 <!-- pàgina 29 -->
 
@@ -988,7 +961,6 @@ A mi les al·legacions encara no m’han arribat, suposo que aquell dia vindran 
 
 **La Sra. Meca (JPP)** comenta que en les comissions anteriors bàsicament havíem estat els ajuntaments de Residu Mínim (RM), eren Torrelles, Castellbisbal, Molins i Corbera. Quan heu organitzat aquestes reunions han estat convocats i no s’han 
 
-Pàgina  29 de 31
 
 <!-- pàgina 30 -->
 
@@ -1021,7 +993,6 @@ presentat? Torrelles en particular era dels ajuntaments més actius en el tema d
 
 **El Sr. Querol (ERC)** afegeix que no està en contra, però les dades van ser molt poques, es van fer aquest dia 21 i vàrem dir nosaltres presentem al·legacions i esperem això altre de vosaltres, per part dels dos municipis. No va quedar descartat però tampoc vàrem agafar el protagonisme. 
 
-Pàgina  30 de 31
 
 <!-- pàgina 31 -->
 
@@ -1045,4 +1016,3 @@ I no havent-hi més assumptes a tractar, el senyor alcalde dóna per finalitzada
 
 **ACTA APROVADA** . La redacció definitiva d’aquesta acta ha estat aprovada per Resolució núm. 0108P16 sense correccions. 
 
-Pàgina  31 de 31

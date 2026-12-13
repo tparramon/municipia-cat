@@ -97,13 +97,10 @@ https:/simplifica. diputaciolleida.cat/ABSIS/absDatos/186/A SP/verificadorfima.a
 
 (27/09/2017 (ALCALDE
 
-Josep Maria Semino Laguia
 
-Signatura 2 de 2
 
 26/08/2017 Í SECRETARI-INTERVENTOR.
 
-Signatura 1 de 2
 Nuria Agulló Salvà
 
 Ajuntament de Baix Pallars
@@ -170,7 +167,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 Per descarregar una còpia d'aquest document pot consultar la seguent url:
 
-Codi Segur de Validació
 
 bcf05eb9935943d2ad5d80ef9C532606001
 
@@ -182,15 +178,12 @@ https://simplitica diputaciolleida.caVABSIS/absDatos/1 86/A SP/verificadorfirma.
 
 27/09/2017 lALCALDE
 
-Josep Maria Semino Laguia
 
-Signatura 2 de 2
 
 4
 
 (26/09/2017 ÍSECRETARINTERVEL
 
-Signatura 1 de 2
 Nuria Agulló Salvà
 
 Ajuntament de Baix Pallars
@@ -249,11 +242,9 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación Y Oposición,
 
 Per descarregar una còpia d'aquest document pot consultar la seguent url:
 
-Codi Segur de Validació
 
 bcf05eb9935943d2ad5d802f9C530606001
 
-Url de validació
 
 https://simplifica diputaciolleida.caVABSIS/absDatos/186/ASP/verificadorfima. asp
 
@@ -261,13 +252,10 @@ https://simplifica diputaciolleida.caVABSIS/absDatos/186/ASP/verificadorfima. as
 
 (27/09/2017 l'ALCALDE
 
-Josep Maria Semino Laguia
 
-Signatura 2 de 2
 
 126/09/2017 / SECRETARI-INTERVENTOR
 
-Signatura 1 de 2
 Nuria Agulló Salvà
 
 Ajuntament de Baix Pallars
@@ -286,11 +274,9 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 Per descarregar una còpia d'aquest document pot consultar la seguent uri:
 
-Codi Segur de Validació
 
 bcf05eb9935943d2ad5d802f9C532506001
 
-Url de validació
 
 https://simplifica. diputaciolleida.caVABSIS/absDatos/1 86/ASP/verilicadorfirma. asp
 

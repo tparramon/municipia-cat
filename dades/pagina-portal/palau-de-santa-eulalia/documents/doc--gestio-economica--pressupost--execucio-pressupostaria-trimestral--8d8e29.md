@@ -78,7 +78,6 @@ C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeula
 |**Drets reconeguts**|309.667,48|
 
 
-C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.cat
 
 <!-- pàgina 3 -->
 
@@ -109,7 +108,6 @@ C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeula
 
 ## 1.3.2. Resultat pressupostari de l’exercici 
 
-C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.cat
 
 <!-- pàgina 4 -->
 
@@ -118,7 +116,6 @@ C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeula
 
 # 1.3.3. Romanent de tresoreria 
 
-C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.cat
 
 <!-- pàgina 5 -->
 
@@ -126,7 +123,6 @@ C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeula
 
 # **2.1. Romanent de tresoreria per a despeses generals ajustat** 
 
-C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.cat
 
 <!-- pàgina 6 -->
 
@@ -154,7 +150,6 @@ C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeula
 |c)Total despeses corrents cap. 1,2 i 4|169.559,01|
 
 
-C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.cat
 
 <!-- pàgina 7 -->
 
@@ -197,5 +192,4 @@ C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeula
 
 Palau de Santa Eulàlia, a la data de la signatura electrònica 
 
-C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.cat
 

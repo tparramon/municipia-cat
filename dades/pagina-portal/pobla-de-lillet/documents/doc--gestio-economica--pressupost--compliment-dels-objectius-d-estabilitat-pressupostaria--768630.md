@@ -74,7 +74,6 @@ Això és a causa que els és d'aplicació l'apartat 1 del referit article 165 d
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 3 -->
 
@@ -107,7 +106,6 @@ Aquest càlcul del deute financer, tal com disposa l'article 15 de l'Ordre HAP/2
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 4 -->
 
@@ -144,7 +142,6 @@ En compliment de l’article 193.4. de la Llei Reguladora de les Hisendes Locals
 ## **Ajuntament de La Pobla de Lillet** 
 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 5 -->
 
@@ -177,7 +174,6 @@ CAPACITAT / NECESSITAT DE FINANÇAMENT Ingressos dels capítols 1 a 7 1.772.420,
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 6 -->
 
@@ -213,7 +209,6 @@ Els ajustaments SEC 95 en relació a la capacitat/necessitat de finançament sum
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 7 -->
 
@@ -268,7 +263,6 @@ Liquid. negativa PIE 2020: 32.118,17€ - 5.349,83€ (import liquidat 2022) = *
 ## **Ajuntament de La Pobla de Lillet** 
 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 8 -->
 
@@ -325,7 +319,6 @@ L’aplicació d’aquesta regla de la despesa suposa que al tancament de l’ex
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 9 -->
 
@@ -373,7 +366,6 @@ ajustos SEC 95 així com també l’import de la despesa finançada amb subvenci
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 10 -->
 
@@ -390,5 +382,4 @@ A La Pobla de Lillet, a data de signatura electrònica, el Secretari – Interve
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 

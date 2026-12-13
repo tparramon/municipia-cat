@@ -55,7 +55,6 @@ S’incorpora al Ple la regidora Lidia Farreras Galí, i es procedeix a la daci�
 
 <!-- pàgina 2 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 2 de 63 
 
@@ -96,7 +95,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429
 
 <!-- pàgina 3 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 3 de 63 
 
@@ -135,7 +133,6 @@ S’ha donat compte al Ple.
 
 <!-- pàgina 4 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 4 de 63 
 
@@ -212,7 +209,6 @@ No s’han constatat deficiències que requereixin l’adopció de mesures corre
 
 <!-- pàgina 6 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 6 de 63 
 
@@ -233,7 +229,6 @@ En ser el resultat de l’informe favorable, sense incidències significatives i
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 7 de 63 
 
-EXPEDIENT X2025000172 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2025000172 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 29/08/2025 12:53 
 
@@ -274,7 +269,6 @@ b) El detall per trimestres del PMP és el següent:
 
 <!-- pàgina 8 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 8 de 63 
 
@@ -293,7 +287,6 @@ c) S’ha tramès tota la informació relativa als PMP’s trimestrals del 2023 
 
 <!-- pàgina 9 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 9 de 63 
 
@@ -336,7 +329,6 @@ L’informe provisional va ser enviat en data 15/10/2024 per donar compliment al
 
 <!-- pàgina 10 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 10 de 63 
 
@@ -369,7 +361,6 @@ L’objectiu de l’actuació de control és obtenir evidència d’auditoria su
 
 <!-- pàgina 11 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 11 de 63 
 
@@ -406,7 +397,6 @@ Concepte no pressupostari/ compte PGCP: 40001 Descripció obligació pendent d'a
 
 <!-- pàgina 12 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 12 de 63 
 
@@ -433,7 +423,6 @@ El detall del moviment del compte “(413) Creditors per operacions pendents d�
 
 <!-- pàgina 13 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 13 de 63 
 
@@ -446,7 +435,6 @@ S’ha revisat que la memòria del Compte general si concreta la informació ind
 
 <!-- pàgina 14 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2025000172 Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb SIGNATURES Origen: Administració 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 29/08/2025 12:53 Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 14 de 63 
 
@@ -485,7 +473,6 @@ L’Alcalde/President de l’Entitat, és el responsable de dissenyar, implantar
 
 <!-- pàgina 15 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 15 de 63 
 
@@ -500,7 +487,6 @@ En ser el resultat de l’informe favorable sense incidències significatives i 
 
 <!-- pàgina 16 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 16 de 63 
 
@@ -543,7 +529,6 @@ en relació amb les factures respecte a les quals hagin transcorregut més de tr
 
 <!-- pàgina 17 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 17 de 63 
 
@@ -596,7 +581,6 @@ El resultat ha estat **favorable, amb al següent observació:**
 
 <!-- pàgina 18 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 18 de 63 
 
@@ -651,7 +635,6 @@ S’ha procedit a verificar també que els sistemes d’informació comptable en
 
 DOCUMENT 
 
-EXPEDIENT X2025000172 
 
 ACTA_PLE 
 
@@ -727,7 +710,6 @@ Pel que fa a l’anàlisi i verificació del compliment de l’article 12 de l�
 
 <!-- pàgina 21 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 21 de 63 
 
@@ -756,7 +738,6 @@ L’esmentada certificació pot consultar-se a <u>https://www.ccn.cni.es/index.p
 
 <!-- pàgina 22 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 22 de 63 
 
@@ -792,7 +773,6 @@ DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2025000172
 
 <!-- pàgina 24 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2025000172 Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb SIGNATURES Origen: Administració 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 29/08/2025 12:53 Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 24 de 63 
 
@@ -809,7 +789,6 @@ DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2025000172
 
 <!-- pàgina 25 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2025000172 Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb SIGNATURES Origen: Administració 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 29/08/2025 12:53 Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 25 de 63 
 
@@ -841,7 +820,6 @@ DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2025000172
 
 <!-- pàgina 26 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 26 de 63 
 
@@ -894,7 +872,6 @@ En aquesta entitat solament s’ha definit un òrgan gestor per a les factures a
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 28 de 63 
 
-EXPEDIENT X2025000172 
 
 ÒRGAN 
 
@@ -935,7 +912,6 @@ No consten factures retingudes en PGEF.E.
 
 <!-- pàgina 29 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 29 de 63 
 
@@ -955,7 +931,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429
 
 <!-- pàgina 30 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 30 de 63 
 
@@ -1094,7 +1069,6 @@ El Document Únic de Protecció Civil Municipal és el document que estableix el
 
 <!-- pàgina 33 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 33 de 63 
 
@@ -1123,7 +1097,6 @@ Aprovat per 4 vots a favor (Miquel Palles Blanco, Anna Maria Ruiz Blanch, Josep 
 
 <!-- pàgina 34 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 34 de 63 
 
@@ -1158,7 +1131,6 @@ D’acord amb els antecedents i fonaments de dret indicats, l’Alcalde proposa 
 
 <!-- pàgina 35 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 35 de 63 
 
@@ -1277,7 +1249,6 @@ Per tot això, ambdues parts, de comú acord, i reconeixent-se plena capacitat p
 
 <!-- pàgina 38 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2025000172 Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb SIGNATURES Origen: Administració 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 29/08/2025 12:53 Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 38 de 63 
 
@@ -1324,7 +1295,6 @@ _b. Presentar, un cop finalitzat el programa anual, una memòria tècnica d’ac
 
 <!-- pàgina 39 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2025000172 Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb SIGNATURES Origen: Administració 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 29/08/2025 12:53 Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 39 de 63 
 
@@ -1361,7 +1331,6 @@ _El/la beneficiari/ària haurà de justificar la realització de l’activitat c
 
 <!-- pàgina 40 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 40 de 63 
 
@@ -1410,7 +1379,6 @@ _En la confecció de la memòria econòmica s’hauran de tenir en compte els se
 
 <!-- pàgina 41 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 41 de 63 
 
@@ -1459,7 +1427,6 @@ _El beneficiari i els tercers relacionats amb l’objecte de la subvenció o la 
 
 <!-- pàgina 42 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 42 de 63 
 
@@ -1533,7 +1500,6 @@ Les parts, en l’exercici de les funcions pròpies dels seus càrrecs, es recon
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 44 de 63 
 
-EXPEDIENT X2025000172 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2025000172 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 29/08/2025 12:53 
 
@@ -1558,7 +1524,6 @@ En aquest sentit, l’article 66 del Decret legislatiu 2/2003, de 28 d’abril, 
 
 <!-- pàgina 45 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 45 de 63 
 
@@ -1636,7 +1601,6 @@ Els desfibril·ladors externs automàtics cedits en ús per Dipsalut són classi
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 47 de 63 
 
-EXPEDIENT X2025000172 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2025000172 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 29/08/2025 12:53 
 
@@ -1704,7 +1668,6 @@ Per a la consecució de les finalitats i els objectius d’aquest Conveni, l’A
 
 <!-- pàgina 49 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 49 de 63 
 
@@ -1739,7 +1702,6 @@ Si, fruit d’un estudi o d’altra evidència científica, o pel propi desenvol
 
 <!-- pàgina 50 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 50 de 63 
 
@@ -1772,7 +1734,6 @@ Les dades (imatge) que s’obtinguin pel funcionament del sistema de vídeo o fo
 
 <!-- pàgina 51 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 51 de 63 
 
@@ -1807,7 +1768,6 @@ Als efectes de seguiment de l’execució i, en general, de gestió de la cessi�
 
 <!-- pàgina 52 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2025000172 Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb SIGNATURES Origen: Administració 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 29/08/2025 12:53 Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 52 de 63 
 
@@ -1848,7 +1808,6 @@ Un cop finalitzat el termini de vigència del Conveni (i, per tant, de la cessi�
 
 <!-- pàgina 53 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 53 de 63 
 
@@ -1877,7 +1836,6 @@ Aprovat per 4 vots a favor (Miquel Palles Blanco, Anna Maria Ruiz Blanch, Josep 
 
 <!-- pàgina 54 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 54 de 63 
 
@@ -1920,7 +1878,6 @@ Vist el decret de l’Alcaldia on s’han proposat les modificacions de saldos q
 
 <!-- pàgina 55 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 55 de 63 
 
@@ -2010,7 +1967,6 @@ PROPOSTA D’ACORD APROVACIO REGULARITZACIO SALDOS EX TANCTS AMB PUBLICITAT
 
 <!-- pàgina 57 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 57 de 63 
 
@@ -2031,7 +1987,6 @@ Per tot això, i en virtut de l’article 22.2.e) de la Llei 7/1985, de 2 d’ab
 
 <!-- pàgina 58 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 58 de 63 
 
@@ -2044,7 +1999,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429
 
 <!-- pàgina 59 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 59 de 63 
 
@@ -2079,7 +2033,6 @@ Vist Ultramort assumeix que el dret de les seves famílies a rebre una educació
 
 <!-- pàgina 60 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 60 de 63 
 
@@ -2108,7 +2061,6 @@ L’Ajuntament disposa del compromís del Departament d’Educació de la Genera
 
 <!-- pàgina 61 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 61 de 63 
 
@@ -2145,7 +2097,6 @@ g) L’extinció per causa diferent a la prevista en l’apartat anterior, així
 
 <!-- pàgina 62 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb Origen: Administració Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 62 de 63 
 
@@ -2176,7 +2127,6 @@ Ambdues parts
 
 <!-- pàgina 63 -->
 
-EXPEDIENT X2025000172 
 
 DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2025000172 Codi Segur de Verificació: 6e10c5a9-c0dc-4996-9aef-a65b59a429fb SIGNATURES Origen: Administració 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 29/08/2025 12:53 Identificador document original: ES_L01172039_2025_32374681 Data d'impressió: 03/09/2025 10:02:48 Pàgina 63 de 63 
 

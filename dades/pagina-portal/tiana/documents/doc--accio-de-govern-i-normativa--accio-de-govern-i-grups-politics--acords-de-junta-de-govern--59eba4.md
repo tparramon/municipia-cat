@@ -50,7 +50,6 @@ JGL011221
 
 <!-- pàgina 2 -->
 
-JGL011221 
 
 # **<mark>12.- GUAL</mark>** 
 
@@ -74,7 +73,6 @@ JGL011221
 
 <!-- pàgina 3 -->
 
-JGL011221 
 
 <mark>- Aprovar la relació comptable de factures F/2021/84 comprensiva de 8 fulls, per un import de 37.605,37€ en els termes que consten a l’informe d’intervenció. (Exp. 3181/21).</mark> 
 
@@ -95,7 +93,6 @@ JGL011221
 
 <!-- pàgina 4 -->
 
-JGL011221 
 
 <mark>CONSTRUCCION, amb CIF G80468416  pel curs de rehabilitació energètica d'edificis del programa TTT. (Exp. 3172/21).</mark> 
 
@@ -114,7 +111,6 @@ JGL011221
 
 <!-- pàgina 5 -->
 
-JGL011221 
 
 # **<mark>3.- LLICÈNCIES D’OBRES</mark>** 
 
@@ -141,7 +137,6 @@ JGL011221
 
 <!-- pàgina 6 -->
 
-JGL011221 
 
 <mark>pressupost).</mark> 
 
@@ -171,7 +166,6 @@ JGL011221
 
 <!-- pàgina 7 -->
 
-JGL011221 
 
 <mark>2.- Adjudicar el referit contracte  a , CRISTINA MARTORELL VILASECA, amb NIF 46.235.595Y, per un import total de 4.336,75 euros iva inclòs,  a càrrec de l’aplicació pressupostària 9120-22601 "Atencions Institucionals".</mark> 
 
@@ -196,7 +190,6 @@ JGL011221
 
 <!-- pàgina 8 -->
 
-JGL011221 
 
 <mark>muntatge i execució de les obres d’instal·lació de diverses peces de mobiliari lúdic en els parcs municipals,  d’acord amb l’oferta presentada i l’informe   que consta a l’expedient.</mark> 
 
@@ -218,7 +211,6 @@ El Ple de l’Ajuntament a la sessió celebrada el dia 9 de setembre de 2019 <ma
 
 <!-- pàgina 9 -->
 
-JGL011221 
 
 Per part de l’esmentada empresa Atenció Infantil S.L. s’ha presentat un pla <mark>de viabilitat on sol·licita l’augment del 2,2% (corresponent a l’IPC) de les quotes a facturar a l’ajuntament pels serveis d’escolaritat, menjador i serveis complementaris, per al curs 2021-2022.</mark> 
 
@@ -248,7 +240,6 @@ Aprovar la proposta de compensació de l'estat de comptes amb la “Sociedad Gen
 
 <!-- pàgina 10 -->
 
-JGL011221 
 
 **<mark>10.- CONTRACTE MENOR SERVEIS ASSESSORAMENT PER AL DESENVOLUPAMENT DEL PLA DE COMUNICACIÓ .</mark>** 
 
@@ -274,7 +265,6 @@ Aprovar la proposta de compensació de l'estat de comptes, per la gestió de la 
 
 <!-- pàgina 11 -->
 
-JGL011221 
 
 4ar trimestre 2020, saldo a favor de TERSA: 5.133,20 euros. 
 
@@ -308,7 +298,6 @@ Aprovar la següent liquidació:
 
 <!-- pàgina 12 -->
 
-JGL011221 
 
 <mark>5/2015, de 30 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut Bàsic de l'empleat públic (EBEP), sobre nomenament de funcionaris de carrera</mark> 
 
@@ -330,7 +319,6 @@ JGL011221
 
 <!-- pàgina 13 -->
 
-JGL011221 
 
 <mark>motivat la seva exclusió.</mark> 
 

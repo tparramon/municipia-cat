@@ -48,7 +48,6 @@ Pl. Ajuntament, 1  - 17535  PLANOLES  - Tel. 972 73 60 00 – Fax 972 73 61 75 �
 
 <!-- pàgina 2 -->
 
-Acta Ple 07/17 05 de setembre de 2017 
 
 
 **Ajuntament de Planoles** 
@@ -87,11 +86,9 @@ Tercer.- COMUNICAR el present acord al CEINR.
 
 S’aprova per unanimitat de tots els membres assistents. 
 
-Pl. Ajuntament, 1  - 17535  PLANOLES  - Tel. 972 73 60 00 – Fax 972 73 61 75 – ajuntament@planoles.cat – NIF: P-1714300-I
 
 <!-- pàgina 3 -->
 
-Acta Ple 07/17 05 de setembre de 2017 
 
 
 **Ajuntament de Planoles** 
@@ -118,11 +115,9 @@ Segon.- NOTIFICAR aquest acord al Consell Comarcal del Ripollès.
 
 S’aprova per unanimitat de tots els membres assistents. 
 
-Pl. Ajuntament, 1  - 17535  PLANOLES  - Tel. 972 73 60 00 – Fax 972 73 61 75 – ajuntament@planoles.cat – NIF: P-1714300-I
 
 <!-- pàgina 4 -->
 
-Acta Ple 07/17 05 de setembre de 2017 
 
 
 **Ajuntament de Planoles** 
@@ -133,4 +128,3 @@ Ho certifico:
 
 Laura Legares Cererols Enric Gràcia i Barba Secretària interventora                                                                 Alcalde 
 
-Pl. Ajuntament, 1  - 17535  PLANOLES  - Tel. 972 73 60 00 – Fax 972 73 61 75 – ajuntament@planoles.cat – NIF: P-1714300-I

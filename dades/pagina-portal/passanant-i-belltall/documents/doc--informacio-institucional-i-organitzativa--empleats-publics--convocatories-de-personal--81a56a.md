@@ -76,7 +76,6 @@ _Les persones aspirants que tinguin alguna discapacitat física s’atendran al 
 
 - En el supòsit de presentar un títol equivalent a l’exigit, s’haurà d’adjuntar un certificat de l’òrgan competent que n’acrediti l’equivalència. 
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 03/03/2019 a les 20:36:23
 
 <!-- pàgina 3 -->
 
@@ -104,7 +103,6 @@ SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 
 
 Les persones aspirants que tinguin alguna discapacitat física s’atendran al que estableix l’article 38.3, segon paràgraf, de la Llei 13/1982, de 7 d’abril d’integració social dels minusvàlids, de conformitat amb les condicions personals d’aptitud per a l’exercici de les funcions corresponents que s’han d’acreditar, en cada cas, mitjançant un dictamen vinculant lliurat per l’equip multi professional competent, el qual s’ha de presentar abans del començament de les proves selectives. 
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 03/03/2019 a les 20:36:23
 
 <!-- pàgina 4 -->
 
@@ -120,5 +118,4 @@ L’Alcaldessa
 
 M. Carme Amenós i Fabregat 
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 03/03/2019 a les 20:36:23
 

@@ -81,7 +81,6 @@ Oberta la sessió per la presidència, una vegada comprovada l’existència de 
 
 <!-- pàgina 2 -->
 
-Document anonimitzat 
 
 **<u>15. CLUB CICLISTA BTT FORNELLS. CURSA BICICLETA DE MUNTANYA: LA TRAMUN</u>** 
 
@@ -112,7 +111,6 @@ Vist que l’Ajuntament de les Planes d’Hostoles ha de realitzar diverses cont
 
 <!-- pàgina 3 -->
 
-Document anonimitzat 
 
 |TÜVRHIENLAND<br>IBÉRIA INSPECTION<br>S.A|A59555466|662,40€|787,14€|Inspecció<br>instal·lacion<br>elèctriques<br>tensió|periòdica<br>s<br>baixa|
 |---|---|---|---|---|---|
@@ -152,7 +150,6 @@ Vist la sol·licitud de llicència d’obres per una actuació sotmesa a allò q
 
 <!-- pàgina 4 -->
 
-Document anonimitzat 
 
 Projecte visat núm.: Tècnics: Arquitecte : ************** 
 
@@ -257,7 +254,6 @@ LIQUIDACIÓ:
 
 <!-- pàgina 6 -->
 
-Document anonimitzat 
 
 |Taxa administrativa|**40,00€**|
 |---|---|
@@ -303,7 +299,6 @@ Vist l’informe favorable l’arquitecte municipal de 5 de juliol de 2023 , es 
 
 <!-- pàgina 7 -->
 
-Document anonimitzat 
 
 **Primer.-** Atorgar llicència per a dur a terme les obres citades en el quadre d’identificació, amb subjecció a les condicions generals que s’annexen a aquesta resolució, i amb les condicions particulars del punt següent. 
 
@@ -349,7 +344,6 @@ La concessió de la llicència no es pot considerar, en cap cas, com autoritzaci
 
 <!-- pàgina 8 -->
 
-Document anonimitzat 
 
 Acabades les obres, es comunicarà a l’Ajuntament adjuntant, si s’escau, certificat de final d’obra per poder efectuar les comprovacions i inspeccions corresponents així com la restauració dels serveis mínims obligatoris si és el cas. 
 
@@ -400,7 +394,6 @@ L’import de la present liquidació s’haurà de satisfer en període voluntar
 
 <!-- pàgina 9 -->
 
-Document anonimitzat 
 
 b) Les notificacions del 16 a l’últim dia del mes, fins el dia 5 del segon mes següent. 
 
@@ -442,7 +435,6 @@ Vist l’informe favorable de l’arquitecte de data 2 d’agost de 2023 i d’a
 
 <!-- pàgina 10 -->
 
-Document anonimitzat 
 
 Vist l’informe favorable emès pel Secretari de l’Ajuntament de data 3 d’agost de 2023., d’acord amb el que estableix l’article188.3 de la LUC . 
 
@@ -493,7 +485,6 @@ Vist l’informe favorable de l’arquitecte de data 9 d’agost de 2023 i d’a
 
 <!-- pàgina 11 -->
 
-Document anonimitzat 
 
 urbanístics, caldrà aportar el projecte tècnic i la resta de la documentació necessària per l’obra d’aquestes característiques. 
 
@@ -541,7 +532,6 @@ L’import de la present liquidació s’haurà de satisfer en període voluntar
 
 <!-- pàgina 12 -->
 
-Document anonimitzat 
 
 Un cop passat aquest període sense haver satisfet l’ import es procedirà al seu cobrament per via de constrenyiment. L’ ingrés s’ha d’efectuar en el número de compte corrent de l’entitat “La Caixa” : ES58 21000235-87-0200092192. 
 
@@ -577,7 +567,6 @@ Vist l’informe favorable de l’arquitecte de data 30 d’agost de 2023 i d’
 
 <!-- pàgina 13 -->
 
-Document anonimitzat 
 
 una de les empreses que intervinguin, referida al centre de treball i que tingui en compte les seves característiques. 
 
@@ -627,7 +616,6 @@ Vist l’informe favorable de l’arquitecte de data 30 d’agost de 2023 i d’
 
 <!-- pàgina 14 -->
 
-Document anonimitzat 
 
 urbanístics, caldrà aportar el projecte tècnic i la resta de la documentació necessària per l’obra d’aquestes característiques. 
 
@@ -675,7 +663,6 @@ L’ ingrés s’ha d’efectuar en el número de compte corrent de l’entitat 
 
 <!-- pàgina 15 -->
 
-Document anonimitzat 
 
 Posat a debat, s’aprova per **unanimitat.** 
 
@@ -715,7 +702,6 @@ Vist l’informe favorable emès pel Secretari de l’Ajuntament de data 30 d’
 
 <!-- pàgina 16 -->
 
-Document anonimitzat 
 
 Terminis: 
 
@@ -758,7 +744,6 @@ A la vista del que s’exposa, es proposa a la Junta de Govern Local l’adopci�
 
 <!-- pàgina 17 -->
 
-Document anonimitzat 
 
 **Segon.-** Liquidació de la taxa d’ocupació de via pública: 
 
@@ -802,7 +787,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 18 -->
 
-Document anonimitzat 
 
 **EXP. D’OBRES MAJORS  69/19  ************ 
 
@@ -838,7 +822,6 @@ A la vista del que s’exposa, es proposa a la Junta de Govern Local l’adopci�
 
 <!-- pàgina 19 -->
 
-Document anonimitzat 
 
 **Segon.-** Notificar el present acord a la interessada, d’acord amb la normativa de procediment administratiu. 
 
@@ -875,7 +858,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 20 -->
 
-Document anonimitzat 
 
 **16.- PATRIMONI. CONCESSIONS. DRETS FUNERARIS.** 
 
@@ -917,7 +899,6 @@ Vist l’escrit de la senyora: ************** , amb DNI: ************** , pel qu
 
 <!-- pàgina 21 -->
 
-Document anonimitzat 
 
 45 Cogolls ************ ************ 
 
@@ -964,7 +945,6 @@ a) Per cada inscripció en els registres municipals o transmissions de les conce
 
 <!-- pàgina 22 -->
 
-Document anonimitzat 
 
 Posat a debat, s’aprova per **unanimitat.** 
 
@@ -1010,7 +990,6 @@ Vist l’escrit de les senyores: M. ************** amb DNI: ************** i de 
 
 <!-- pàgina 23 -->
 
-Document anonimitzat 
 
 A la vista de la documentació presentada, es proposa a la Junta de Govern Local l’adopció del següent acord: 
 
@@ -1052,7 +1031,6 @@ L’article 9 de l’Ordre INT/358/2011, de 19 de desembre, per la qual es regul
 
 <!-- pàgina 24 -->
 
-Document anonimitzat 
 
 D’acord amb aquestes consideracions, 
 
@@ -1092,7 +1070,6 @@ La instal·lació quedarà desmuntada i el lloc haurà de quedar en les mateixes
 
 <!-- pàgina 25 -->
 
-Document anonimitzat 
 
 -Els buits o punts crítics d’ensopegada han de ser mitigats i eliminats. 
 
@@ -1129,7 +1106,6 @@ Es posa a la consideració dels membres de la Junta de Govern Local la relació 
 
 <!-- pàgina 26 -->
 
-Document anonimitzat 
 
 ||particular|||
 |---|---|---|---|
@@ -1183,7 +1159,6 @@ Relació de reserves dels locals municipals mitjançant el programa informàtic 
 
 <!-- pàgina 27 -->
 
-Document anonimitzat 
 
 |12/09/2023|Sala Polivalent|19:00|21:00|Country|
 |---|---|---|---|---|
@@ -1234,7 +1209,6 @@ Document anonimitzat
 
 <!-- pàgina 28 -->
 
-Document anonimitzat 
 
 |26/09/2023|Local Social de"la Caixa"|17:00|18:00|AMPA|
 |---|---|---|---|---|
@@ -1277,7 +1251,6 @@ A la Junta de Govern Local es proposa l’adopció de **l’ACORD** següent:
 
 <!-- pàgina 29 -->
 
-Document anonimitzat 
 
 − Els habitatges no poden ser ocupats amb més places de les indicades a la cèdula d'habitabilitat i, en qualsevol cas, la seva capacitat màxima no pot excedir de 15 places. 
 
@@ -1309,7 +1282,6 @@ Transcorregut el termini establert mitjançant la notificació de l’ acord de 
 
 <!-- pàgina 30 -->
 
-Document anonimitzat 
 
 Segons visita girada pel cap de la brigada on s’ha posat de manifest que el titular del vehicle ha incomplit el que ha estat ordenat. 
 
@@ -1341,7 +1313,6 @@ L’activitat a legalitzar es considera que pertany a l’Annex III grup 11.Acti
 
 <!-- pàgina 31 -->
 
-Document anonimitzat 
 
 - Projecte de comunicació d’activitat i adequació a la normativa de la capacitat de l’explotació ramadera “MASNOU”, situat al Mas Masnou de la Salut, les planes d’Hostoles. Realitzat i signat per l’enginyer tècnic agrícola Joan Coromina i Casas a data de 15/05/2023. 
 
@@ -1388,7 +1359,6 @@ Quedant legalitzada l’explotació ramadera de Boví, Oví i cabrum, semi-inten
 
 <!-- pàgina 32 -->
 
-Document anonimitzat 
 
 Així mateix, s’adverteix que la comunicació prèvia s’accepta sense perjudici de drets de tercers i de tots els permisos, autoritzacions i llicències que siguin necessaris per exercir l’activitat d’acord amb les normatives sectorials que, si s’escau, li siguin d’aplicació. 
 
@@ -1432,7 +1402,6 @@ Vist que hi ha crèdit suficient per fer front a les que encara resten pendents 
 
 <!-- pàgina 33 -->
 
-Document anonimitzat 
 
 Les entitats hauran de justificar el 100% d’aquestes subvencions en el termini màxim de 3 mesos des de recepció de la transferència, per mitjà del model de certificació que poden trobar a la pàgina web de l’ajuntament de les Planes d’Hostoles (www.lesplanes.cat), havent d’annexar a la mateixa còpia de les corresponents factures. 
 
@@ -1478,7 +1447,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 34 -->
 
-Document anonimitzat 
 
 |||FVR23- FVR23-|||
 |---|---|---|---|---|

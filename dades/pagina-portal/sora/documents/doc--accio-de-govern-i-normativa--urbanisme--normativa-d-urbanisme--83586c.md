@@ -70,7 +70,6 @@ MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccion
 |2.3. Desenvolupament de la modificació .......................................................................... 19|
 
 
-MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccions en SNU de Sora
 
 <!-- pàgina 6 -->
 
@@ -78,7 +77,6 @@ MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccion
 
 CTUB Comissió Territorial d’Urbanisme de Barcelona CTUCC Comissió Territorial d’Urbanisme de la Catalunya Central DOGC Diari Oficial de la Generalitat de Catalunya MPNNSS Modificació puntual de les Normes subsidiàries NNSS Normes subsidiàries de planejament PEIN Pla d’espais d’interès natural de Catalunya Pla especial de catàleg de masies, cases rurals i altres construccions PEM en sòl no urbanitzable RLUC Reglament Llei d’Urbanisme de Catalunya SNU Sòl no urbanitzable TRLUC Text refós de la Llei d’urbanisme de Catalunya TRNNSS Text refós de les Normes subsidiàries de planejament de Sora 
 
-MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccions en SNU de Sora
 
 <!-- pàgina 7 -->
 
@@ -87,7 +85,6 @@ MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccion
 
 # **1. MEMÒRIA JUSTIFICATIVA** 
 
-MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccions en SNU de Sora 
 
 **3**
 
@@ -190,7 +187,6 @@ Per tot plegat es justifica plenament la present modificació de l’actual plan
 
 L’article 96 del TRLUC estableix que la modificació de qualsevol dels elements d’una figura del planejament urbanístic se subjecta a les mateixes disposicions que en regeixen la 
 
-MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccions en SNU de Sora 
 
 **7**
 
@@ -227,7 +223,6 @@ La present MPNNSS de Sora es redacta de conformitat amb les determinacions estab
 
 - Decret legislatiu 1/2010, de 3 d’agost, pel qual s’aprova el Text refós de la Llei d’urbanisme (TRLUC) d’acord amb les modificacions introduïdes per la Llei 3/2012 de 22 de febrer i posteriors. 
 
-MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccions en SNU de Sora 
 
 **8**
 
@@ -268,7 +263,6 @@ Per altra banda, el mateix article determina que les modificacions dels plans ur
 
 Aquesta modificació té per objecte adaptar la normativa urbanística municipal a la redacció del Pla Especial de masies, cases rurals i altres construccions en sòl no urbanitzable. A tal efecte, vist que en la modificació proposada no s'adopten nous criteris respecte a l'estructura general i orgànica del territori, el model d'ordenació o de classificació de sòl preestablerts, no es modifiquen els sistemes d'espais lliures o equipaments ni s'augmenta l'edificabilitat o la densitat, es considera que s'ajusta als requeriments legals establerts per a la seva tramitació. 
 
-MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccions en SNU de Sora 
 
 **9**
 
@@ -294,7 +288,6 @@ _Fig. 1 Plànol d’ordenació del sòl del planejament vigent. Font: RPUC_
 
 El TRNNSS, en el seu Títol II, Capítol 3 de les Normes urbanístiques, regula la Reglamentació dels usos, concretament al seu article 54 determina les classes d’usos: 
 
-MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccions en SNU de Sora 
 
 **10**
 
@@ -349,7 +342,6 @@ En aquesta zona s’admet l’ús d’habitatge vinculat a l’activitat, les in
 
 Integrada pels sòls rústics poblats d’espècies arbòries o arbustives, de matoll o herbes; pels erms situats en els límits dels boscos que siguin necessaris per a la protecció d’aquests; pels erms que, per llurs característiques, siguin adequats per a l’aforestació 
 
-MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccions en SNU de Sora 
 
 **11**
 
@@ -388,7 +380,6 @@ Les obres d'ampliació venen limitades a un 10% de la superfície existent, adme
 
 Tal com s’ha esmentat a l’apartat 1.5 del present document, el planejament vigent es va aprovar molt abans que la legislació urbanística implantés els criteris vigents sobre usos i tractament de les masies i cases rurals en sòl no urbanitzable. Per tant, l’aplicació dels principis previstos a la Llei d’Urbanisme, Llei 1/2010, de 3 d’agost, entra en conflicte amb les NNSS, per la qual cosa es fa necessària la modificació d’alguns articles. Més concretament, els motius que justifiquen aquestes modificacions i els articles afectats són: 
 
-MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccions en SNU de Sora 
 
 **12**
 
@@ -423,7 +414,6 @@ Les Normes recullen que els sòls del terme municipal de Sora, inclosos dins de 
 
 En el Capítol 5 de la Normativa (Patrimoni arquitectònic i arqueològic), al seu article 23 es fa constar que en la Memòria descriptiva del TRNNSS s’inventaria una relació de masos (64 masos). 
 
-MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccions en SNU de Sora 
 
 **13**
 
@@ -466,7 +456,6 @@ c) Els plans i programes que, establint un marc per a l’autorització en el fu
 
 En el cas de la Modificació puntual associada al PEM, cal tenir en compte que no constitueix variacions fonamentals de les estratègies, les directrius i les propostes o de la cronologia del pla i, requereix el desenvolupament del PEM i no es preveu que provoqui efectes apreciables als aspectes ambientals significatius del municipi, ja que se centren en construccions disseminades ja existents en el SNU del municipi. Atès que aquesta modificació per fer viable 
 
-MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccions en SNU de Sora 
 
 **14**
 
@@ -495,7 +484,6 @@ La Llei 16/2017, de l’1 d’agost del canvi climàtic, determina que s’han d
 
 Per tant, aquesta modificació de planejament general, tal com estableix el Pla especial, com a instrument d’ordenació urbanística, estableix mecanismes per al compliment de la llei mitjançant l’establiment de mesures i criteris bioclimàtics en les construccions que son objecte del Pla. En general s’estableix que el Pla vetllarà en aquesta línia perquè les construccions siguin el màxim d'autosuficients energèticament i es dissenyin amb criteris de reducció de la demanda energètica, que aprofitin els recursos locals, que promoguin l’ús de materials de construcció de baix impacte ambiental i incorporin sistemes energètics provinents de fonts renovables. Aquestes condicions seran incorporades a la Normativa del Pla especial. 
 
-MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccions en SNU de Sora 
 
 **15**
 
@@ -506,7 +494,6 @@ MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccion
 
 # **2. PROPOSTA DE MODIFICACIÓ** 
 
-MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccions en SNU de Sora 
 
 **17**
 
@@ -527,7 +514,6 @@ Segons l'establert a l'article 3 del Decret 344/2006, de 19 de setembre, de regu
 
 La present Modificació puntual tan sols faculta al PEM per introduir alguns usos en construccions preexistents del sòl no urbanitzable que s’estructuren territorialment a partir de la xarxa de camins històrics preexistents. Atès que aquesta modificació no comporta una nova classificació del sòl urbà o urbanitzable i en cap cas afecta la mobilitat existent, es considera que no resulta preceptiu d’acompanyar el present document amb un estudi de l’avaluació de la mobilitat generada. 
 
-MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccions en SNU de Sora 
 
 **16**
 
@@ -556,7 +542,6 @@ A continuació es reprodueixen els articles segons el seu planejament vigent i l
 
 El Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable podrà establir que la superfície vinculada a l’element catalogat sigui inferior a la unitat mínima de conreu o forestal, sense que en cap cas, aquesta segregació pugui esdevenir una resta de 
 
-MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccions en SNU de Sora 
 
 **19**
 
@@ -609,7 +594,6 @@ Les tanques entre parcel·les tindran una alçada màxima de 2 metres, realitzad
 
 Les tanques d'obra que envolten les edificacions agrícoles, destinades a tancar un recinte, tindran una alçada màxima de 2 metres, estaran separades un mínim de 5 metres del límit de parcel·la i compliran el que es disposa en aquest article respecte les distàncies a eix de camí. 
 
-MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccions en SNU de Sora 
 
 **20**
 
@@ -723,7 +707,6 @@ Alçada màxima: 7 m. corresponents a P.B. + 1 P.P. Ocupació màxima: 250 m2. S
 
 3.- El Pla especial de catàleg de masies, cases rurals i altres construccions en sòl no urbanitzable, podrà establir les condicions de l’edificació dels elements catalogats, dins del marc establert per la legislació urbanística superior, sense ser necessària la modificació del planejament general. 
 
-MPNNSS associada al PE de catàleg de masies, cases rurals i altres construccions en SNU de Sora 
 
 **22**
 

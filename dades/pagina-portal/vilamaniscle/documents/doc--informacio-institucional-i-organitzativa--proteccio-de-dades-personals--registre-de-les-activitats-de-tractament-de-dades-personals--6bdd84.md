@@ -67,11 +67,8 @@ Data creació: Juliol de 2026
 
 <!-- pàgina 2 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2025000072 
 
 Codi Segur de Verificació: 23fc5f59-be29-4540-9265-d8d6b1176cce Origen: Administració Identificador document: ES_L01172272_2026_36503777 Data d'impressió: 13/08/2026 09:32:30 Pàgina 2 de 10 
 
@@ -119,11 +116,8 @@ SIGNATURES
 
 <!-- pàgina 3 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2025000072 
 
 Codi Segur de Verificació: 23fc5f59-be29-4540-9265-d8d6b1176cce Origen: Administració Identificador document: ES_L01172272_2026_36503777 Data d'impressió: 13/08/2026 09:32:30 Pàgina 3 de 10 
 
@@ -166,9 +160,7 @@ SIGNATURES
 
 <!-- pàgina 4 -->
 
-DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2025000072 
 
 AJUNTAMENT 
 
@@ -214,11 +206,8 @@ SIGNATURES
 
 <!-- pàgina 5 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2025000072 
 
 Codi Segur de Verificació: 23fc5f59-be29-4540-9265-d8d6b1176cce Origen: Administració Identificador document: ES_L01172272_2026_36503777 Data d'impressió: 13/08/2026 09:32:30 Pàgina 5 de 10 
 
@@ -263,11 +252,8 @@ SIGNATURES
 
 <!-- pàgina 6 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2025000072 
 
 Codi Segur de Verificació: 23fc5f59-be29-4540-9265-d8d6b1176cce Origen: Administració Identificador document: ES_L01172272_2026_36503777 Data d'impressió: 13/08/2026 09:32:30 Pàgina 6 de 10 
 
@@ -312,11 +298,8 @@ SIGNATURES 1.-  RAMON BONATERRA (R: P1724200I) (Alcalde), 10/08/2026 10:56
 
 <!-- pàgina 7 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2025000072 
 
 Codi Segur de Verificació: 23fc5f59-be29-4540-9265-d8d6b1176cce Origen: Administració Identificador document: ES_L01172272_2026_36503777 Data d'impressió: 13/08/2026 09:32:30 Pàgina 7 de 10 
 
@@ -368,11 +351,8 @@ SIGNATURES
 
 <!-- pàgina 8 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2025000072 
 
 Codi Segur de Verificació: 23fc5f59-be29-4540-9265-d8d6b1176cce Origen: Administració Identificador document: ES_L01172272_2026_36503777 Data d'impressió: 13/08/2026 09:32:30 Pàgina 8 de 10 
 
@@ -422,11 +402,8 @@ SIGNATURES
 
 <!-- pàgina 9 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2025000072 
 
 Codi Segur de Verificació: 23fc5f59-be29-4540-9265-d8d6b1176cce Origen: Administració Identificador document: ES_L01172272_2026_36503777 Data d'impressió: 13/08/2026 09:32:30 Pàgina 9 de 10 
 
@@ -475,9 +452,7 @@ SIGNATURES
 
 <!-- pàgina 10 -->
 
-DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2025000072 
 
 AJUNTAMENT 
 

@@ -98,7 +98,6 @@ Es dóna compte al Ple dels següents Decrets d’Alcaldia dictats des de l’ú
 |91/2022|24/10/2022|Concórrer pla inversions Diputació 2022-2023|
 
 
-Pl. Escoles, 10 – Telèfon  973 124004 Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.ddl.net
 
 <!-- pàgina 3 -->
 
@@ -171,7 +170,6 @@ Segon.- Notificar aquest acord al Consell Comarcal de les Garrigues
 
 El Consell Comarcal de les Garrigues va aprovar el ple de data 24 de novembre de 2022 el conveni de col·laboració amb el Consell Comarcal de les Garrigues en matèria de polítiques de joventut vinculat al contracte programa 2022-2025 Aquest ajuntament vol dur a terme diverses activitats enfocades cap a un sector considerat dels més actius i importants dins la nostra població. 
 
-Pl. Escoles, 10 – Telèfon  973 124004 Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.ddl.net
 
 <!-- pàgina 5 -->
 
@@ -205,7 +203,6 @@ Segon.- Notificar aquest acord al Consell Comarcal de les Garrigues
 
 El Consell Comarcal de les Garrigues va aprovar el ple de data 24 de novembre de 2022 el conveni en matèria de serveis socials i altres programes relatius al Benestar Social 2023 
 
-Pl. Escoles, 10 – Telèfon  973 124004 Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.ddl.net
 
 <!-- pàgina 6 -->
 
@@ -239,7 +236,6 @@ Tipus de contracte: Contracte d’obres
 |Durada máxima 30 de juny de 2023||
 
 
-Pl. Escoles, 10 – Telèfon  973 124004 Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.ddl.net
 
 <!-- pàgina 7 -->
 
@@ -281,7 +277,6 @@ Segon.- Publicar l’adjudicació i la formalització de la present contractaci�
 
 Tercer.- Notificar per mitjans electrònics aquesta resolució a totes les empreses que han participat en el procés de contractació, amb indicació dels recursos procedents, en compliment d’allò establert a l’article 151.1 i 3 de la LCSP. 
 
-Pl. Escoles, 10 – Telèfon  973 124004 Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.ddl.net
 
 <!-- pàgina 8 -->
 
@@ -314,7 +309,6 @@ Per acord de ple de data 8 de setembre de 2022, es va aprovar el plec de clàusu
 |Durada máxima 30 de juny de 2023||
 
 
-Pl. Escoles, 10 – Telèfon  973 124004 Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.ddl.net
 
 <!-- pàgina 9 -->
 
@@ -352,7 +346,6 @@ Primer.- Adjudicar el contracte per l’execució de les obres incloses en el pr
 
 Segon.- Publicar l’adjudicació i la formalització de la present contractació al Perfil del Contractant. 
 
-Pl. Escoles, 10 – Telèfon  973 124004 Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.ddl.net
 
 <!-- pàgina 10 -->
 
@@ -398,4 +391,3 @@ No havent-hi més intervencions i sense més assumptes a tractar, l’alcalde ai
 
 La Secretària-interventora, Vist i plau L’Alcalde, Firmado digitalmente por MARIA CARME MARIA CARME PIÑOL ABELLA - Firmado digitalmente por PIÑOL ABELLA - DNI DNI 78087549L (SIG) OLEGARI ALBERICH OLEGARI ALBERICH VIDAL Fecha: 2023.08.31 10:07:33 VIDAL - DNI - DNI 78076015P (AUT) MªCarme Piñol Abella 78087549L (SIG) +02'00' Olegari Alberich Vidal 78076015P (AUT) Fecha: 2023.08.31 10:12:52 +02'00' 
 
-Pl. Escoles, 10 – Telèfon  973 124004 Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.ddl.net

@@ -64,7 +64,6 @@ Un cop el secretari ha comprovat l’existència del quòrum que cal perquè es 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5fa9eb47-4be9-4c6c-b658-cc311f0d84f1 Origen: Administració Identificador document original: ES_L01081000_2024_2643809 Data d'impressió: 22/05/2024 12:26:33 Pàgina 2 de 8 
 
-EXPEDIENT X2024001113 
 
 SIGNATURES 1.- JOSE JIMENEZ MUÑOZ (TCAT) (secretari), 20/05/2024 14:17 2.- Mònica García Vila (TCAT) (Alcaldessa accidental), 20/05/2024 14:52 
 
@@ -86,9 +85,7 @@ Districte censal 01 Secció 001 Mesa A
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5fa9eb47-4be9-4c6c-b658-cc311f0d84f1 Origen: Administració Identificador document original: ES_L01081000_2024_2643809 Data d'impressió: 22/05/2024 12:26:33 Pàgina 3 de 8 
 
-EXPEDIENT X2024001113 
 
-SECRETARIA 
 
 ÒRGAN 
 
@@ -109,9 +106,7 @@ Districte censal 01 Secció 001 Mesa C
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5fa9eb47-4be9-4c6c-b658-cc311f0d84f1 Origen: Administració Identificador document original: ES_L01081000_2024_2643809 Data d'impressió: 22/05/2024 12:26:33 Pàgina 4 de 8 
 
-EXPEDIENT X2024001113 
 
-SECRETARIA 
 
 ÒRGAN 
 
@@ -132,9 +127,7 @@ Districte censal 01 Secció 002 Mesa B
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5fa9eb47-4be9-4c6c-b658-cc311f0d84f1 Origen: Administració Identificador document original: ES_L01081000_2024_2643809 Data d'impressió: 22/05/2024 12:26:33 Pàgina 5 de 8 
 
-EXPEDIENT X2024001113 
 
-SECRETARIA 
 
 ÒRGAN 
 
@@ -153,9 +146,7 @@ Districte censal 01 Secció 003 Mesa A
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5fa9eb47-4be9-4c6c-b658-cc311f0d84f1 Origen: Administració Identificador document original: ES_L01081000_2024_2643809 Data d'impressió: 22/05/2024 12:26:33 Pàgina 6 de 8 
 
-EXPEDIENT X2024001113 
 
-SECRETARIA 
 
 ÒRGAN 
 
@@ -176,9 +167,7 @@ Districte censal 01 Secció 003 Mesa C
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5fa9eb47-4be9-4c6c-b658-cc311f0d84f1 Origen: Administració Identificador document original: ES_L01081000_2024_2643809 Data d'impressió: 22/05/2024 12:26:33 Pàgina 7 de 8 
 
-EXPEDIENT X2024001113 
 
-SECRETARIA 
 
 ÒRGAN 
 
@@ -201,7 +190,6 @@ Districte censal 01 Secció 004 Mesa B
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5fa9eb47-4be9-4c6c-b658-cc311f0d84f1 Origen: Administració Identificador document original: ES_L01081000_2024_2643809 Data d'impressió: 22/05/2024 12:26:33 Pàgina 8 de 8 
 
-EXPEDIENT X2024001113 
 
 SIGNATURES 1.- JOSE JIMENEZ MUÑOZ (TCAT) (secretari), 20/05/2024 14:17 2.- Mònica García Vila (TCAT) (Alcaldessa accidental), 20/05/2024 14:52 
 

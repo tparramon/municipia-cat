@@ -51,7 +51,6 @@ JGL240719
 
 <!-- pàgina 2 -->
 
-JGL240719 
 
 <mark>Informe sanitari tramès per la Secretaria de Salut Pública de la Generalitat, relatiu a les condicions higièniques sanitàries de l’allotjament infantil i juvenil La Conreria.</mark> 
 
@@ -74,7 +73,6 @@ JGL240719
 
 <!-- pàgina 3 -->
 
-JGL240719 
 
 **<mark>- Exp. 1445/19</mark>** <mark>.- Aprovar, d’acord amb els informes que consten a l’expedient, la relació d’incidències de diferent personal (serveis extraordinaris, dietes desplaçaments, dietes jornada, nocturnitat, dietes curs) per incloure en la nòmina del mes de juliol,  que han estat autoritzades per un import total de 2.754,74 euros .</mark> 
 
@@ -97,7 +95,6 @@ JGL240719
 
 <!-- pàgina 4 -->
 
-JGL240719 
 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat</mark> 
@@ -124,7 +121,6 @@ JGL240719
 
 <!-- pàgina 5 -->
 
-JGL240719 
 
 <mark>Caldrà abonar en concepte d'ocupació de la via pública la quantitat de 1.009 euros.</mark> 
 
@@ -160,7 +156,6 @@ JGL240719
 
 <!-- pàgina 6 -->
 
-JGL240719 
 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat</mark> dipositades en un abocador autoritzat. 
@@ -185,7 +180,6 @@ JGL240719
 
 <!-- pàgina 7 -->
 
-JGL240719 
 
 <mark>de 129,84 euros (per arbre tallat de diàmetre entre 20-30cm) a fi de garantir</mark> el plantat d'un nou arbre. 
 
@@ -213,7 +207,6 @@ JGL240719
 
 <!-- pàgina 8 -->
 
-JGL240719 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat</mark> dipositades en un abocador autoritzat. 
 
@@ -247,7 +240,6 @@ JGL240719
 
 <!-- pàgina 9 -->
 
-JGL240719 
 
 <mark>El titular de la llicència està obligat a comunicar als Serveis Tècnics Municipals l'inici de les obres i requerirà la presència dels mateixos per tal</mark> que doni el vistiplau al replanteig de cotes i nivells. 
 
@@ -272,7 +264,6 @@ JGL240719
 
 <!-- pàgina 10 -->
 
-JGL240719 
 
 <mark>1.- Sol·licitar subvenció, a l’emparament de la resolució TES/1249/2019 , de 8 de maig, de l’Agència de Residus de Catalunya, del Departament de Territori i Sostenibilitat de la Generalitat de Catalunya, relativa als següents  projectes de foment de la recollida selectiva de residus municipals:</mark> 
 
@@ -299,7 +290,6 @@ JGL240719
 
 <!-- pàgina 11 -->
 
-JGL240719 
 
 # **<mark>6.FORMALITZACIÓ RÈNTING ADQUISICIÓ EQUIPS MULTIFUNCIÓ I D’IMPRESSIÓ.</mark>** 
 

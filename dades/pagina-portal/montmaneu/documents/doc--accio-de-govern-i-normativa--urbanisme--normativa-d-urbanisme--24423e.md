@@ -63,11 +63,9 @@ Maria Dolors Fustagueras Firmado digitalmente por Turull - DNI 78084161N Maria D
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -97,11 +95,9 @@ La finalitat d’aquesta modificació és l’ajust dels paràmetres normatius p
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -130,11 +126,9 @@ De cara  la mobilitat generada, les transformacions previstes no generen necess�
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -163,11 +157,9 @@ De manera més precisa, es concentra la part dispositiva de l’estudi a la carr
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -212,11 +204,9 @@ Ràtios de generació de vehicles pesants per cada 1.000 m<sup>2</sup> de sostre
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -273,11 +263,9 @@ Suposant un percentatge més conservador del repartiment de sostre, del 80% log�
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -324,7 +312,6 @@ Diferenciant entre mobilitat obligada i personal, tenim el següent (Font EMQ-06
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
@@ -334,7 +321,6 @@ ALTRES DADES
 
 **NO REQUEREIX SIGNATURES** 
 
-SIGNATURES 
 
 Codi per a validació: **CR4SI-GK5NJ-496PJ** Data d'emissió: **21 de Juny de 2023 a les 11:45:22 Pàgina 8 de 32** 
 
@@ -350,11 +336,9 @@ Distribució horària dels desplaçaments segons el tipus de dia (EMQ 2006)
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -396,11 +380,9 @@ Amb hores punta de l’ordre de l’11% de la IMD, els volums horaris màxims o 
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -423,7 +405,6 @@ Per tant, es considera agrupar el sòl privat on es desenvoluparà l’activitat
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
@@ -433,7 +414,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **CR4SI-GK5NJ-496PJ** Data d'emissió: **21 de Juny de 2023 a les 11:45:22 Pàgina 11 de 32** 
 
@@ -448,11 +428,9 @@ En aquesta situació, els moviments predominants seran tots ells cap a la inters
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -474,11 +452,9 @@ La solució, tipològicament és correcta, però requereix major informació per
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -505,11 +481,9 @@ Donades les circumstàncies de que bona part dels vehicles que utilitzaran aques
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -536,11 +510,9 @@ La nova variant de la carretera BV-2234 a Carbassí es planteja en plataforma de
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -582,11 +554,9 @@ Hi ha una xarxa de camins prou densa com per permetre itineraris segurs entre la
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -611,11 +581,9 @@ Es plantejarà un pas de vianants i bicicletes a la carretera B-221 a tocar de l
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -646,11 +614,9 @@ Mobilitat per edat, mode i gènere. Font: EMEQ 2006, àmbit Catalunya
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -694,11 +660,9 @@ Atès tot l’exposat anteriorment, pel que fa a la mobilitat generada per la Mo
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -724,11 +688,9 @@ Francesc Vidal i Roig Enginyer de Camins, Canals i Ports
 
 <!-- pàgina 20 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -746,11 +708,9 @@ Codi per a validació: **CR4SI-GK5NJ-496PJ** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 21 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -765,7 +725,6 @@ Codi per a validació: **CR4SI-GK5NJ-496PJ** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 22 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
@@ -775,7 +734,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **CR4SI-GK5NJ-496PJ** Data d'emissió: **21 de Juny de 2023 a les 11:45:22 Pàgina 22 de 32** 
 
@@ -784,7 +742,6 @@ Codi per a validació: **CR4SI-GK5NJ-496PJ** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 23 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
@@ -794,7 +751,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **CR4SI-GK5NJ-496PJ** Data d'emissió: **21 de Juny de 2023 a les 11:45:22 Pàgina 23 de 32** 
 
@@ -803,7 +759,6 @@ Codi per a validació: **CR4SI-GK5NJ-496PJ** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 24 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
@@ -813,7 +768,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **CR4SI-GK5NJ-496PJ** Data d'emissió: **21 de Juny de 2023 a les 11:45:22 Pàgina 24 de 32** 
 
@@ -822,7 +776,6 @@ Codi per a validació: **CR4SI-GK5NJ-496PJ** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 25 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
@@ -832,7 +785,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **CR4SI-GK5NJ-496PJ** Data d'emissió: **21 de Juny de 2023 a les 11:45:22 Pàgina 25 de 32** 
 
@@ -841,11 +793,9 @@ Codi per a validació: **CR4SI-GK5NJ-496PJ** Data d'emissió: **21 de Juny de 20
 
 <!-- pàgina 26 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -893,7 +843,6 @@ ESTAT **NO REQUEREIX SIGNATURES**
 
 <!-- pàgina 30 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ESTUDI (TD13-011): **ESTUDI_Mobilitat Generada Montmaneu_SGN signed_03022023_NOU** 
 
@@ -901,7 +850,6 @@ ESTAT **NO REQUEREIX SIGNATURES**
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **CR4SI-GK5NJ-496PJ** Data d'emissió: **21 de Juny de 2023 a les 11:45:22 Pàgina 30 de 32**
 
@@ -911,7 +859,6 @@ Codi per a validació: **CR4SI-GK5NJ-496PJ** Data d'emissió: **21 de Juny de 20
 
 ALTRES DADES Codi per a validació: **CR4SI-GK5NJ-496PJ** Data d'emissió: **21 de Juny de 2023 a les 11:45:22 Pàgina 31 de 32** 
 
-SIGNATURES 
 
 ESTAT **NO REQUEREIX SIGNATURES** 
 

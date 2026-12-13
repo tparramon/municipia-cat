@@ -68,7 +68,6 @@ rats Ri sió del:
 SANTA MARIA DE
 PAATORDERA ELSECRETARE L'p
 
-Pàgina 1 de 612
 
 Gesdatos S.L. - Documort de seguretat,
 
@@ -134,7 +133,6 @@ dades 66
 6.1. Accessos a dades per compte de tercers.
 6.4.4. INOGUCCIÓ .........aeuenan anna ana mesa sera
 
-Pàgina 3 de 612
 
 Gesdatos S.L, - Documertt dé seguretat
 
@@ -258,7 +256,6 @@ ANNEX B. PROCEDIMENTS GENERALS
 
 B.1. Contingut mínim de ta notificació al sot-licitant de l'EXpIOtació ..........eveeee 162
 B.2. Procediment de notificació i gestió d'incidènci 182
-Pàgina 4 de 612
 
 <!-- pàgina 4 -->
 
@@ -319,7 +316,6 @@ B.16.1.2. Obligacions dels usuaris generals respecte a fitxers automatitzats 2 .
 B.16.1.3. Obligacions dels usuaris generals respecte a fitxers automatitzats 3 ... 189
 B.16.2, Obligacions dels usuaris generals respecte a fitxers no automatitzats .... 191
 
-Pàgina 5 de 612
 
 Gesdatos S.L - Document de eegurelat
 
@@ -379,7 +375,6 @@ C.4.19.3. Usuaris extems ..
 C.4.20. Relació de process:
 C.5. Dades del fitxer CONTROL DE PRESENCIA
 
-Pàgina 7 de 612
 
 Gasdatos S.L - Document de seguretat
 
@@ -436,7 +431,6 @@ C.2.18. Relació de gestor de ficheros.
 C.2.19. Relació d'usuaris del fitxer ..
 C.2.19.1. Perfils d'usuari.
 
-Pàgina 6 de 612
 
 Sesdatos S.L. - Document de seguretat
 
@@ -493,7 +487,6 @@ C.7.2. Llocs fisics d'emmagatz
 C.7.3. Seus des de les que s'accedix al fibrer.
 C.7.4. Servidors que allotgen al fitxer
 
-Pàgina 8 de 612
 
 .. 248
 .. 248
@@ -580,7 +573,6 @@ C.9.6. Aplicacions vinculades al tractament del fitxer.
 C.9.7. Relació de tractaments fora dels locals al fitxer.
 C.9.8. Registre d'eixides de suports de dades dal fitxer..........
 
-Pàgina 9 de 612
 
 accedir a les dades dei fitxer......
 
@@ -714,7 +706,6 @@ C.11.10. Registre de suports reutilitzats o rebutjats del fitxer..
 C.11.11. Registre d'explotacions internes ordinàries autoritzades del fitxer.
 C.11.12. Registre d'explotacions intemes extraordinàries del fitxer
 
-Pàgina 10 de 612
 
 Gasdatos S.L - Document de seguretst
 
@@ -771,7 +762,6 @@ C.15.18. Relació da gestor de ficheros
 C.15.19. Relació d'usuaris del fitxer.
 C.15.19.1. Perfils d'usuari
 
-Pàgina 12 de 612
 
 <!-- pàgina 6 -->
 
@@ -891,7 +881,6 @@ C.22.5. Llocs de treball que allotgen al fitxer.
 C.22.7. Relació de tractaments fora dels locals realitzats al fitxer.
 C.22.8. Registre d'eixides de suports de dades del fitxer.............
 
-Pàgina 15 de 612
 
 -. C.19.2. Llocs físics d' emmagatzemament del fitxe:
 
@@ -1011,7 +1000,6 @@ C.24.10. Registre de suports reutilitzats o rebutjats del fitxer...
 C.24.11. Registre d'explotacions internes ordinàries autoritzades del fitxe:
 C.24.12. Registre d'explotacions intemes extraordinàries del fitxer
 
-Pàgina 16 de 612
 
 <!-- pàgina 7 -->
 
@@ -1075,7 +1063,6 @@ C.28.14. Registre d'informes mensuals del registre d'accessos al iitxer ..
 C.26.15. Procediment de còpiss de seguretat relatiu aj fitxer.
 C.26.18. Registre d'accessos a través de xarxes de telècomunicacions
 
-Pàgina 17 de 612
 
 N
 
@@ -1134,7 +1121,6 @@ C.30.19.3. Usuaris extems ..
 C.30.20. Relació de processos autoritzats per a accedir a les dades del fitxer... 458
 C.31. Dades del fitxer SERVEIS SOCIALS ç 459
 
-Pàgina 19 de 612
 
 Geadatos S,i. - Document de segurelat,
 
@@ -1191,7 +1177,6 @@ C.28.18. Retació de gestor de ficheros
 C.28.19. Relació d'usuaris del fitxer.
 C.28.19.1. Perfils d'usuari
 
-Pàgina 18 de 612
 
 Gesdatos S.L - Document de seguratat
 
@@ -1366,7 +1351,6 @@ D.9.4. Relació de tractaments fora dels locals realitzats al fitxer..
 D.9.5. Registre d'eixides de suports de dades del fitxer...
 D.9.6. Registre d'entrades de suports de dades del tixer.
 
-Pàgina 23 de 612
 
 - D.4. Dades del fitxer CULTURA
 
@@ -1425,7 +1409,6 @@ D.6. Dades del fitxer GEST
 D.6.1. Identificació del ftxer..................eooua rao ee mor
 D.6.2. Llocs físics d'emmagatzemament del fitxer
 
-Pàgina 22 de 612
 
 Gesdatos S.L. - Document de seguretal,
 
@@ -1488,7 +1471,6 @@ D.12.7. Registre d'explotacions intemes ordinàries autoritzades del fitxer.
 D.12.8. Registre d'explotacions interes extraordinàries del fitxer ......
 D.12.9. Registre d'informes mensuals del registre d'accessos aj fitxer
 
-Pàgina 24 de 612
 
 PEoSSnpeepDs:
 
@@ -1576,7 +1558,6 @@ D.15.9. Registre d'informes mensuals del registre d'accessos al fitxer :838
 D.15.12: Relació d'usuaris del fitxer. ..539
 D.15.12.1. Perfils d'usuari
 
-Pàgina 25 de 612
 
 Gesdatos S.L - Document de seguretat
 
@@ -1636,7 +1617,6 @@ D.22.3. Suports i documents del fitxer...
 D.22.4. Relació de tractaments fora dels Tocals realitzats al fitxer.
 D.22.5. Registre d'eixides de suports de dades del fitxer...
 
-Pàgina 27 de 612
 
 ent del fixer..
 
@@ -1697,7 +1677,6 @@ D.18.12.3. Usuaris extems
 D.19. Dades dal fitxer POLICIA LOCAL
 D.19.1. Identificació del fitxer...
 
-Pàgina 26 de 612
 
 Gesdalos S.L. - Dostrment da seguretat
 
@@ -1759,7 +1738,6 @@ D.25.7. Registre d'explotacions internes ordinàries autoritzades
 D.25.8. Registre d'explotacions internes extraordinàries del fitxar...
 D.25.9. Registre d'informes mensuals del registre d'accessos al fitxer ..
 
-Pàgina 28 de 612
 
 al fitxer 574:
 
@@ -1983,7 +1961,6 @@ especials que s'aborden en aquest document.
 Article 88 RDLOPD. El document de seguretat,
 1. El responsable del fitxer o tractament elaborarà un document de seguretat
 
-Pàgina 30 de 612
 
 Gesdatos S.L, - Document de BEguretat
 
@@ -2037,7 +2014,6 @@ durant el termini minim de tres anys, sense perjudici dels terminis previstos en
 altres normes. Una vegada complits els terminis haurà de procedir-ss a la seua
 supressió.
 
-Pàgina 32 de 612
 
 ee —i
 
@@ -2225,7 +2201,6 @@ responsable corresponent i sempre que, per a això, es respecten 8ls principis,
 normes i directrius de la Llei Orgànica 15/1999, les mesures del RD 172012007, jel
 que establix el presenf document.
 
-Pàgina 37 de 612
 
 Gesdalos S.L. - Document de segurelat,
 
@@ -2275,7 +2250,6 @@ concedir, alterar o anul-lar l'accés autoritzat respecte dels citats usuaris.
 Hi ha un procediment d'identificació i autenticació que es detalla en els annexos
 C.x.13, i que complix en relació amb cadascun d'ells les mesures exigides segons el
 
-Pàgina 39 de 612
 
 Gesdalos S.L. - Document de seguretal
 
@@ -2330,14 +2304,12 @@ puga accedir a recursos amb drets distints dels autoritzats.
 
 4. Exclusivament el personal autoritzat per a això en el document de
 
-Pàgina 38 de 612
 
 Gesdatos S.L. - Document de seguretat
 
 nivell de seguretat aplicat i l'assignació del qual, distribució i emmagatzemament
 garantix la seua confidencialitat i integritat.
 
-Pàgina 40 de 612
 
 a
 
@@ -2412,7 +2384,6 @@ en els annexos C.x.14 i D.x.9.
 Opcionalment, pot utilitzar 8l model, d'informe que es conté en l'annex E. 16, imprimir.
 lo, signar-lo i custodiar-lo degudament.
 
-Pàgina 41 de 612
 
 Gesdatos S.L. - Document ds seguretat
 
@@ -2452,7 +2423,6 @@ Accessos a dades a través de xarxes de comunicacions, siguen O no públiques,
 indicant si s'han adoptat les pertinents al nivell de seguretat requerit pet fitxer que
 corresponga, .
 
-Pàgina 43 de 612
 
 Gesdalos S.L. - Document de seguretat
 
@@ -2503,7 +2473,6 @@ Haurà de conservar-se una còpia de suport de les dades i dels procediments
 de recuperació dels maleixos en un lloc diferent d'aquell que es troben els
 . equips informàtics que els lraclen, que haurà de complir en tot cas les
 
-Pàgina 42 de 612
 
 Gesdatos S.L. - Document de seguretat .
 
@@ -2552,7 +2521,6 @@ l'imprès que es conté en l'annex E.7 o si escau una notificació que continga,
 mínim, 8l contingut descrit en el citat article. Aquestes incidències es registraran en el
 registre contingut en els annexos C.x.17 i D.X.10 o, si escau, en et registre que s'haja
 
-Pàgina 44 de 612
 
 <!-- pàgina 14 -->
 
@@ -2603,7 +2571,6 @@ Els tractaments de dades que es realitzen fora dèls locals de la ubicació del 
 haurien de ser autoritzats pel responsable del fitxer o per la persona que, si escau,
 aquest delegue aquesta autorització, mitjançant l'imprès que s'adjunta en l'annex E.1.
 
-Pàgina 45 de 612
 
 Gesdatos 8.L. - Document de seguretat
 
@@ -2724,7 +2691,6 @@ ha assignat la funció de coordinar i controlar i8s mesures de seguretat aplicab
 Aquest tipus de figura admet distintes alternatives:
 
 8. Existeix un únic Responsable de Seguretat.
-Pàgina 48 de 612
 
 a ad
 
@@ -2783,7 +2749,6 @@ En cas d'haver-se designat algun Gestor de Ficheros es pot consultar en els anne
 C.x.18 o D.x.11 reiatius al fitxer concret les persona designades i les .funcions
 delegades en 8ll mateix en relació amb el fitxer oportú.
 
-Pàgina 49 de 612
 
 Gendatos S.L. - Document de seguretat
 
@@ -2842,7 +2807,6 @@ fiixers no automatitzats. Són les quals l'article 105 del RDLOPD denomina mesur
 comunes. Quan es detallen aqueixes mesures i per no sar repetitius no es
 transcriuen de nou els artictes.
 
-Pàgina 51 de 612
 
 Gasdatos S.L - Documiant de segurelat
 
@@ -2888,7 +2852,6 @@ Una relació d'este personal es conté en l'annex A. 12.
 Una relació de les funcions dels usuaris. d'Atenció a l'Interessat/s se conté en
 l'annexe 8.13.
 
-Pàgina 50 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -2944,7 +2907,6 @@ procedir-se d'aquesta manera.
 En relació amb la gestió dels suports i documents que continguen dades personas el
 RDLOPD es refereix a diversos aspectes:
 
-Pàgina 52 de 612
 
 <!-- pàgina 16 -->
 
@@ -3004,7 +2966,6 @@ degut emmagatzematge de la informació (criteris d'arxiu) com l'accés a la mate
 El: RDLOPO obliga (en tots els nivells) que es dispose de criteris d'arxiu que
 garantisquen la correcta conservació dels documents, la localització i consulta de la
 
-Pàgina 53 de 612
 
 Gesdalos S.L. - Document de gagurelat
 
@@ -3054,7 +3015,6 @@ les seguents: .
 es funcions.
 2.Confecció d'una relació actualitzada d'usuaris i perfils d'usuaris, i els accessos
 
-Pàgina 55 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -3156,7 +3116,6 @@ haurien d'adaptar-se a les circumstàncies. .
 
 ' NIVELL: ALT
 
-Pàgina 56 de 612
 
 Le.
 
@@ -3235,7 +3194,6 @@ d'usuaris i determinant un període de validesa per à les mateixes.
 
 Nu
 
-Pàgina 57 de 612
 
 Gesdatos S.L - Documart da seguratat
 
@@ -3264,7 +3222,6 @@ Un controi de les versions anteriors en: el que es conté el número de versió 
 Oocument de Seguretat editat, els apartats modificats i la data en què s'han produit
 estos es conté en els annexos H e I.
 
-Pàgina 59 de 612
 
 Gesdatos S.L - Document de seguretat
 
@@ -3314,7 +3271,6 @@ conèixer les seues conclusions, es conté en l'annex F. 1.
 
 4.2. Controls periòdics
 
-Pàgina 58 de 612
 
 Gesdatos S.L - Document de segurelat
 
@@ -3373,7 +3329,6 @@ La primera de les regles es refereix que es tracta de drets independents, és a 
 que l'exercici de cap d'ells aqueix requisit previ per a l'exercici d'un altre.
 
 La segona d'elles és la qual exigeix que es concedisca a l'interessat un mitjà senzill i
-Pàgina 60 de 612
 
 <!-- pàgina 18 -->
 
@@ -3436,7 +3391,6 @@ compte del responsable, les. soblicituds d'exercici pels afectats dels seus dret
 d'accés, rectificació, cancel-lació o oposició.
 
 5.3. Dret d'Accés
-Pàgina 61 de 612
 
 Gesdatos S.L. - Document de seguretal
 
@@ -3508,7 +3462,6 @@ l'interessat podrà interposar la reclamació prevista en l'article 18 de la Lle
 15/1999, de 13 de desembre.
 
 En el cas que no dispose de dades de caràcter personal de l'afectat haurà
-Pàgina 63 de 612
 
 "—Gesdalos S.L. - Document de seguretat,
 
@@ -3595,7 +3548,6 @@ En el cas que no dispose de dades de caràcter personal dels afectats naurà
 d'igualment comunicar-se'l en el mateix termini. I
 
 Si la solicitud fóra admesa í el responsable mo acompanyara a la seua
-Pàgina 62 de 612
 
 —g
 
@@ -3673,7 +3625,6 @@ Quan l'oposició es realitze amb base en la lletra a) de l'article anterior, en 
 haurien de fer-se constar els motius fundats i legitims, relatius a una concreta
 situació personal de l'afectat, que justifiquen l'exercici d'aquest dret.
 
-Pàgina 64 de 612
 
 <!-- pàgina 19 -->
 
@@ -3749,7 +3700,6 @@ garantisquen l'interès legítim de l'interessat.
 
 Ll
 
-Pàgina 65 de 612
 
 Sesdalos S.L. - Document de seguretat
 
@@ -3801,7 +3751,6 @@ En aquells casos en els quals dades personals d'un fitxer o tractament
 s'incorporen i tracten de manera e. iva en els sist de l'enca t el
 - fesponsable' haurà d'anotar-lo en el seu document de seguretat. Quan tal
 
-Pàgina 67 de 612
 
 Gesdatos S.L. - Document de seguretal
 
@@ -3855,7 +3804,6 @@ suports que els continguen o als recursos del sistema d'informació que els
 tracte, a un encarregat de tractament que preste els seus serveis en els
 focals del primer haurà de fer-se constar aquesta circumstància en el
 
-Pàgina 66 de 612
 
 Gesdatos S.L. - Document de segurelat
 
@@ -3889,7 +3837,6 @@ arreplegarà expressament la prohibició d'accedir a les dades personals i
 l'obligació de secret respecte a les dades que el personal haguera pogut
 conèixer amb motiu de la prestació del servei. h
 
-Pàgina 68 de 612
 
 <!-- pàgina 20 -->
 
@@ -3930,7 +3877,6 @@ d'assegurances, .
 
 E
 
-Pàgina 71 de 612
 
 " Gesdatoa S.L. - Document de seguretat
 
@@ -3961,7 +3907,6 @@ IDENTIFICACIÓ.I FINALITAT OEL FITXER
 il PROCEDIMENTS DE LLICÈNCIES,
 AUTORITZACIONS ' o ADMINISTRATIVES,
 ACTIVITATS, MERCAT MUNICIPAL,
-Pàgina 70 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -4020,7 +3965,6 @@ Rambla de Catalunya 126
 
 8008. Barcelona
 
-Pàgina 73 de 612
 
 - Gesdatos S.L. - Document de eeguretal
 
@@ -4042,7 +3986,6 @@ i i Rambla de Catalunya 126
 
 08008. Barcelona
 
-Pàgina 75 de 612
 
 Gasdatos S.L. - Document de segurelat
 
@@ -4072,7 +4015,6 @@ del Fitxer.
 A.2.3. PMHB (PADRO MUNICIPAL D HABITANTS)
 IDENTIFICACIÓ I FINALITAT DEL FITXER
 
-Pàgina 74 de 612
 
 Geedatos S.L - Document de seguretat
 
@@ -4107,7 +4049,6 @@ Bàsic
 dl GESTIÓ DEL REGISTRE DE DECLARACIÓ DE
 i BENS l INTERESSOS. DELS CÀRRECS
 
-Pàgina 76 de 612
 
 <!-- pàgina 22 -->
 
@@ -4142,7 +4083,6 @@ ENCARREGAT DEL TRACTAMENT
 No s'ha declarat cap encarregat del tractament.
 
 CESSIÓ O COMUNICACIÓ DE DADES
-Pàgina 77 de 612
 
 Gesdalos S.L. - Document de seguretat
 
@@ -4180,7 +4120,6 @@ st REGISTRE D ENTRADA SORTIDA DE DOC
 REGISTRAR LOS 0ò—DOCUMENTOS —QUE
 si ENTRAN EN LAS Ò DEPENDENCIAS
 
-Pàgina 79 de 612
 
 Gesdatos S.L. - Document da seguretat
 
@@ -4219,7 +4158,6 @@ ORIGEN I PROCEDÈNCIA DE LES DADES
 
 al públic.
 
-Pàgina 78 de 612
 
 Gesdatos S.L. - Document de segurelat
 
@@ -4252,7 +4190,6 @@ CESSIÓ O COMUNICACIÓ DE DADES
 
 No es produeixen cessions o comunicacions de dades,
 
-Pàgina 80 de 612
 
 da ad
 
@@ -4300,7 +4237,6 @@ ORIGEN I PROCEDÈNCIA DE LES DADES
 
 El propi interessat o el seu representant legal.
 
-Pàgina 81 de 612
 
 Geudatos S.L. - Documert de esguretal i
 
@@ -4359,7 +4295,6 @@ A.2.8. EXPEDIENTS SANCIONADORS
 IDENTIFICACIÓ I FINALITAT DEL FITXER
 
 EXPEDIENTS SANCIONADORS ol
-Pàgina 82 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -4395,7 +4330,6 @@ Hisenda pública i gestió d'administració tributaria.
 
 DISPOSICIÓ GENERAL DE CREACIÓ
 
-Pàgina 84 de 612
 
 <!-- pàgina 24 -->
 
@@ -4436,7 +4370,6 @@ Rambla de Catalunya 126
 
 Barcelona
 
-Pàgina 85 de 612
 
 Sesdalos S.L. - Documart de seguratat
 
@@ -4515,7 +4448,6 @@ DISPOSICIÓ GENERAL DE CREACIÓ
 BOP. Nom. 251 / 20 / octubre / 2009
 
 Creació de fitxers que contenen dades de
-Pàgina 86 de 612
 
 B63048334
 
@@ -4557,7 +4489,6 @@ El 210315012-E
 Gestió de les Llars d'Infants, l'Escola d'adults,
 l'Escola de Música, el Casal d'estiu.
 
-Pàgina 88 de 612
 
 ra
 
@@ -4601,7 +4532,6 @@ Mixt
 
 ENCARREGAT DEL TRACTAMENT
 
-Pàgina 89 de 612
 
 Gesdates S.L. - Document de seguretal,
 
@@ -4666,7 +4596,6 @@ Alt
 
 Gestió de les actuacions administratives í amb
 
-Pàgina 90 de 612
 
 Gesdalos S.L, - Document de seguratat
 
@@ -4707,7 +4636,6 @@ polítics,
 Publicacions. Altres finalitats. Procediment administratiu.
 
 DISPOSICIÓ GENERAL DE CREACIÓ
-Pàgina 92 de 612
 
 <!-- pàgina 26 -->
 
@@ -4743,7 +4671,6 @@ ENCARREGAT DEL TRACTAMENT
 
 No s'ha declarat cap encarregat del tractament.
 
-Pàgina 93 de 612
 
 Sesdatos S.L. - Document de seguretat
 
@@ -4772,7 +4699,6 @@ ENCARREGAT DEL TRACTAMENT
 
 No s'ha declarat cap encarregat del tractament.
 
-Pàgina 95 de 612
 
 Gesdatos S.L — Document da seguretat
 
@@ -4854,7 +4780,6 @@ DISPOSICIÓ GENERAL DE CREACIÓ
 FIGHERO.
 
 ORIGEN I PROCEDÈNCIA DE LES DADES
-Pàgina 96 de 612
 
 EL QUE SE APRUEBA LA CREACION DEL
 
@@ -4889,7 +4814,6 @@ Diputació de Barcelona
 
 Rambla de Catalunya 126
 
-Pàgina 97 de 612
 
 Gesdatos S.L. - Document de seguretal
 
@@ -4916,7 +4840,6 @@ P0800000B
 
 08008. Barcelona
 
-Pàgina 99 de 612
 
 Serdatos S.L. - Document de seguretat
 
@@ -4955,7 +4878,6 @@ Serveis socials.
 
 DISPOSICIÓ GENERAL DE CREACIÓ
 
-Pàgina 98 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -5000,7 +4922,6 @@ il BOP Barcelona 256 24 / octubre / 2009
 i
 J
 
-Pàgina 100 de 612
 
 <!-- pàgina 28 -->
 
@@ -5021,7 +4942,6 @@ Bàsic
 
 USUARIS SERVEIS MUNICIPALS
 
-Pàgina 101 de 612
 
 Gesdatos S.L - Document de seguretat
 
@@ -5051,7 +4971,6 @@ BOP Barcelona 251 20 / octubre / 2009
 
 LLICÈNCIES URBANÍSTIQUES
 
-Pàgina 103 de 612
 
 Gesdatos S.L, - Document de seguretat
 
@@ -5079,7 +4998,6 @@ BOP Barcelona 255 24 / octubre / 2009
 
 Bàsic
 
-Pàgina 102 de 612
 
 Gasdatos S.L. - Document de seguretat
 
@@ -5103,7 +5021,6 @@ A BOP Barcelona 251 20 / octubre / 2009
 
 BOP Barcelona 277 19 / novembre / 2005
 
-Pàgina 104 de 612
 
 <!-- pàgina 29 -->
 
@@ -5153,7 +5070,6 @@ Públic
 
 BOP Barcetona 251 20 / octubre / 2009
 
-Pàgina 105 de 612
 
 Sesdatos S.L - Document de seguretat
 
@@ -5170,7 +5086,6 @@ Bàsic
 
 SERVEIS D'ATENCIÓ AL CIUTADÀ
 
-Pàgina 107 de 612
 
 Gesdatos S.L, - Document de segurelat
 
@@ -5196,7 +5111,6 @@ Públic
 
 BOP Barcelona 251 20 / octubre / 2009
 
-Pàgina 106 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -5228,7 +5142,6 @@ PMHB (PADRO MUNICIPAL O HABITANTS)
 
 Públic
 
-Pàgina 108 de 612
 
 <!-- pàgina 30 -->
 
@@ -5262,7 +5175,6 @@ Públic
 
 BOP Barcelona 281 24 / novembre / 2005
 
-Pàgina 109 de 612
 
 Sesdatos S.L - Document de segurelat
 
@@ -5289,7 +5201,6 @@ Alt
 
 GESTIÓ ECONÒMICA/CONTRACTES .
 
-Pàgina 111 de 612
 
 Gesdatos S.L - Document, de seguretat
 
@@ -5320,7 +5231,6 @@ EDUCACIÓ
 
 Públic
 
-Pàgina 110 de 612
 
 Gesdatos S.L. - Document de seguretal
 
@@ -5352,7 +5262,6 @@ EXPEDIENTS I PROCEDIMENTS MUNICIPALS
 
 Públic
 
-Pàgina 112 de 612
 
 <!-- pàgina 31 -->
 
@@ -5390,7 +5299,6 @@ Alt
 
 ul BOP Barcelona 276 18 / novembre / 2005 .
 
-Pàgina 113 de 612
 
 Gegdatos S.L. - Oocumerit de seguretat,
 
@@ -5452,7 +5360,6 @@ ANIMALS DOMÈSTICS
 
 Bàsic
 
-Pàgina 114 de 612
 
 Gendatos S.L. - Document de saguretal
 
@@ -5476,7 +5383,6 @@ Públic
 
 BOP Barcelona 251 20 / octubre / 2009
 
-Pàgina 116 de 612
 
 <!-- pàgina 32 -->
 
@@ -5568,7 +5474,6 @@ SERVEIS D'ATENCIÓ AL CIUTADÀ
 
 E Bàsic
 
-Pàgina 118 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -5600,7 +5505,6 @@ GESTION DE TRIBUTOS Y MULTAS
 
 Públic
 
-Pàgina 120 de 612
 
 <!-- pàgina 33 -->
 
@@ -5630,7 +5534,6 @@ BOP Barcelona 255 24 / octubre / 2009
 
 BOP Barcelona 255 24 / octubre /'2008
 
-Pàgina 121 de 612
 
 Gesdates S.L. - Document de seguretat
 
@@ -5668,7 +5571,6 @@ Públic
 
 BOP Barcelona 255 24 / octubre / 2009
 
-Pàgina 123 de 612
 
 Sesdatog S.L. - Dacumert de maguretet
 
@@ -5681,7 +5583,6 @@ Públic
 see o h
 POLICIA LOCAL I
 
-Pàgina 122 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -5897,7 +5798,6 @@ d'obertura mitjançant clau o dltre dispositiu equivalent.
 
 Sesdalos S.L. - Onoument de seguretat
 
-Pàgina 129 de 612
 
 adequades i quedaran a la disposició de l'Agència de Protecció de
 
@@ -5943,7 +5843,6 @@ subscripció dels contractes d'encarregat/s del tractament
 
 83 Detectar els supòsits de prestació de serveis sense accés a dades Í
 
-Pàgina 131 de 612
 
 Gendatas S.L - Document de seguretat
 
@@ -6007,7 +5906,6 @@ mesures de seguretat exigides per als fitxers no automatitzats.
 
 Sesdatos S.L. - Oocument de seguretat
 
-Pàgina 130 de 612
 
 RDLOPD j comprovar la subscripció de contractes de prohibició d'accés a dades
 
@@ -6051,7 +5949,6 @@ establix el document de seguretat
 
 88.7 RDLOPD l'implantar (o si és el cas, modificar) controls periòdics per a
 
-Pàgina 132 de 612
 
 <!-- pàgina 36 -->
 
@@ -6125,7 +6022,6 @@ les dades detallades en els paràgrafs anteriors estiguen sota el
 
 Gesgalos S.L.- Occumert de seguretat
 
-Pàgina 133 de 612
 
 102 RDLOPD
 
@@ -6198,7 +6094,6 @@ realització de proves amb dades reals.
 
 Encarregar-sè que, anteriorment a la implantació o modificació
 
-Pàgina 135 de 612
 
 oo Gesdaloa S.L - Dicument de çaguratal
 
@@ -6280,7 +6175,6 @@ autoritzat)
 
 Gasdatos 8... - Document de seguretat
 
-Pàgina 124 de 632
 
 dels sistames d'informació, les proves no 8s realitzen amb dades
 reals, llevat que s'assegure el nivell de seguretat corresponent al
@@ -6334,7 +6228,6 @@ L l'exercici dels drets d'oposició al tractament, accés, rectificació i
 canceldació. (Això es farà amb els criterís previstos en la seua
 respectiva legislació, o en aquells casos en els quals no existisca
 
-Pàgina 136 de 612
 
 a La
 
@@ -6469,7 +6362,6 @@ Dades
 
 FUNCIONS RDLOPD ASIGNADES RESPECTE A FITXERS NO AUTOMATITZATS I
 
-Pàgina 139 de 612
 
 Gesdalos S.E - Document da segurmatat
 
@@ -6532,7 +6424,6 @@ RDLOPD
 89.1 I Definir les funcions i obligacions del personal en relació amb els
 fitxers no automatitzats
 
-Pàgina 138 de 612
 
 RDLORD
 
@@ -6583,7 +6474,6 @@ RDLOPD " alt continguts en documents
 
 FUNCIONS LOPD ASIGNADES
 
-Pàgina 140 de 612
 
 <!-- pàgina 38 -->
 
@@ -6678,7 +6568,6 @@ estar operativa es troba allada da la xarxa informàtica per motius de
 seguretat,Quan el servei de la linia principal cau,. s'activa de manera manual
 l'esmentada linta de hactup.
 
-Pàgina 143 de 612
 
 Gasdalos S.L - Document de seguretat
 
@@ -6722,7 +6611,6 @@ sutorizat)
 
 A.10. Descripció de l'entorn de xarxa
 
-Pàgina 142 de 612
 
 Sesdelos S.L - Document de seguretat
 
@@ -6761,7 +6649,6 @@ AJUNTAMENT MASIA DE CAN RAHULL
 
 - LFE TORRE SANT JOSEP AJUNTAMENT
 
-Pàgina 144 de 612
 
 ai
 
@@ -6805,7 +6692,6 @@ PALAUTORDERA
 
 Abigall Carrasco Garcia
 
-Pàgina 145 de 612
 
 ' Gesdatos 8. - Dogument da seguretat
 
@@ -6847,7 +6733,6 @@ Si Policia Local / Sergent
 - LFE TORRE SANT JOSEP 0 AJUNTAMENT
 el PALAUTORDERA :
 
-Pàgina 147 de 612
 
 Gesdalos S.L. - Document de seguretat,
 
@@ -6920,7 +6805,6 @@ i Sandra Judith Hereu
 
 4 Informació/registre / ADMINISTRATIVA DE L'OAC
 
-Pàgina 148 de 612
 
 <!-- pàgina 40 -->
 
@@ -6949,7 +6833,6 @@ j Masia de Can Balmes
 
 1 AJUNTAMENT MASIA DE CAN RAHULL.
 
-Pàgina 149 de 612
 
 AJUNTAMENT MASIA DE CAN RAHULL
 
@@ -6984,7 +6867,6 @@ Policia Locat / Agent de policia
 
 Torre de Sant Josep
 
-Pàgina 151 de 612
 
 Gesdatos B.C - Occument de seguretat,
 
@@ -7032,7 +6914,6 @@ AJUNTAMENT MASIA DE CAN RAHULL
 
 4. LFE TORRE SANT QJOSER AJUNTAMENT
 
-Pàgina 150 de 612
 
 - LFE TORRE SANT JOSEP AJUNTAMENT
 PALAUTORDERA
@@ -7074,7 +6955,6 @@ Torre de Sant Josep
 
 . (FE TORRE SANT JOSEP AJUNTAMENT
 
-Pàgina 152 de 612
 
 en
 
@@ -7180,7 +7060,6 @@ JOSEP. AJUNTAMENT
 
 Victor Vilalba
 
-Pàgina 155 de 612
 
 Gesdatos S.L. - Document de seguretal
 
@@ -7214,7 +7093,6 @@ PALAUTORDERA
 
 - LFE TORRE SANT JOSEP . AJUNTAMENT
 
-Pàgina 154 de 612
 
 Gesdatos S.L. - Documant de regurelat
 
@@ -7237,7 +7115,6 @@ Laura Clavell Planas
 
 Serveis Socials / Treballadora Social
 
-Pàgina 156 de 612
 
 <!-- pàgina 42 -->
 
@@ -7271,7 +7148,6 @@ Policia Local / Agent de Policia
 
 Juan Ribas Sellares
 
-Pàgina 157 de 612
 
 Gesdalos S.L - Document de seguretat
 
@@ -7295,7 +7171,6 @@ Ll Abigail Carrasco Garcia
 
 dE: j Cultura i Juventut / Onamitzadora
 
-Pàgina 159 de 612
 
 Ls
 E
@@ -7361,7 +7236,6 @@ queden emmagatzemats en suport de disc dur. Nò es fan /.
 A LFE 0TORRE Ò—SANT —JOSEP AJUNTAMENT
 4 PALAUTORDERA :
 
-Pàgina 160 de 612
 
 a Le
 
@@ -7400,7 +7274,6 @@ Seat Redó
 A.15. Retació de fitxers temporals
 No existeixen fitxers temporals.
 
-Pàgina 161 de 612
 
 "Gesdates S.L. - Document de seguretat
 
@@ -7466,7 +7339,6 @@ les sancions previstes per a este tipus de faltes especificades en la normativa 
 
 aplicable a l'organització.
 
-Pàgina 163 de 612
 
 Sesdatos S.L, - Document de i
 
@@ -7520,7 +7392,6 @@ l'execució de l'esmentat procediment, a-través de la COMISSIÓ DE SEGURETAT.
 
 - ANIMALS PERILLOSOS
 
-Pàgina 162 de 612
 
 Sasdatos S.L - Document de seguretat
 
@@ -7583,7 +7454,6 @@ D. En el cas que s'hagin vist afectats fitxers amb dades de nivell mitjà o alt 
 necessari dur a terme algun procedi de P ió de dades, s'autoritzarà
 l'execució de l'esmentat procediment, a través del Responsable del Seguretat
 
-Pàgina 164 de 612
 
 <!-- pàgina 44 -->
 
@@ -7648,7 +7518,6 @@ recepció que haurà d'estar degudament autoritzada.
 - CEMENTIRI
 - CENS D'ANIMALS
 
-Pàgina 165 de 612
 
 Sesdatos S.L - Documart de seguretat
 
@@ -7706,7 +7575,6 @@ responsable de seguretat junt amb la sol-licitud d'alta. Este una vegada activat
 
 - EXPEDIENTS SANCIONADORS
 
-Pàgina 167 de 612
 
 Gendatos S.L, - Document de seguretat
 
@@ -7778,7 +7646,6 @@ degudament autoritzada.
 
 - LLICÈNCIES URBANÍSTIQUES
 
-Pàgina 166 de 612
 
 Gesdatos S.L. Document de segurelal
 
@@ -7841,7 +7708,6 @@ usuari ho inclourà en la relació d'usuaris d'este document. .
 
 - REGISTRE DE DECLARACIÓ DE BÈNS
 
-Pàgina 168 de 612
 
 <!-- pàgina 45 -->
 
@@ -7922,7 +7788,6 @@ L'imprés en què es notífiquen les obligacions, degudament firmat, es. remetr�
 responsable de seguretat junt amb la solHicitud de baixa. Este una vegada desactivat
 l'usuari ho exclourà en la relació d'usuaris d'este document.
 
-Pàgina 169 de 612
 
 Geadatos S.L. - Document da seguretat
 
@@ -7970,7 +7835,6 @@ corresponent annex. st
 
 B.5. Procediment de rebutjat i reutilització de suports
 
-Pàgina 171 de 612
 
 - ANIMALS PERILLOSOS
 - CEMENTIRI
@@ -8027,7 +7891,6 @@ L'imprés en què es notfiquen les obligacions, degudament firmat, es remetrà a
 responsable de seguretat junt amb la sol-licitud de baixa. Este una vegada desactivat
 l'usuari ho excigurà en la relació d'usuaris d'este document.
 
-Pàgina 170 de 612
 
 Gesdatos S.L. - Document de ssguretal.
 
@@ -8068,7 +7931,6 @@ de seguretat i en la pròpia cinta donant com a baixa l'anterior dia.
 - CULTURA
 - ESPORTS
 
-Pàgina 172 de 612
 
 <!-- pàgina 46 -->
 
@@ -8113,7 +7975,6 @@ informàtic, ha de procedir al xifrat de les dades o ta utilització de qualsevo
 mecanisme que garanteixi que la informació no sigui intel- ligible nf manipulada per
 tercers,
 
-Pàgina 173 de 612
 
 a
 
@@ -8185,7 +8046,6 @@ de mesura que evite l'accés a manipulació de la informació per tercers.
 
 - REGISTRE DE PARELLES
 
-Pàgina 175 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -8236,7 +8096,6 @@ qualsevol altre mecanisme que garantisca que la informació no siga intel-ligibl
 
 - ANIMALS PERILLOSOS
 
-Pàgina 174 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -8289,7 +8148,6 @@ tiriga atribuida esta tasca.
 3, Davant de qualsevol altra questió en esta matèria: - Acudir al responsable de
 seguretat que tinga atribuida esta tasca.
 
-Pàgina 176 de 612
 
 a
 
@@ -8375,7 +8233,6 @@ Geedalos S.L. - Document de seguretat
 
 B.8.1.2. Procediment d'exercici de drets. Atenció de l'exercici dels drets
 d'accés, rectificació, cancel-lació i oposició
-Pàgina 177 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -8435,7 +8292,6 @@ moment que puga ser accedida per persona no autoritzada.
 
 - SERVEIS SOCIALS
 
-Pàgina 179 de 612
 
 Gendatog S.L, - Dacumant de seguretal,
 
@@ -8506,7 +8362,6 @@ Gestió de la sollicitud pel Responsable d'Atenció a l'interessat
 
 - POLICIA LOCAL
 
-Pàgina 178 de 612
 
 Gesdatos S.L . Document de seguretat
 
@@ -8566,7 +8421,6 @@ B.9.3. Procediment d'ubicació d'àrees restringides
 
 Es troben en àrees en les quals l'accés està protegit amb portés d'accés dotades de
 
-Pàgina 180 de 612
 
 <!-- pàgina 48 -->
 
@@ -8625,7 +8479,6 @@ posterior.
 - ANIMALS PERILLOSOS
 - CEMENTIRI
 
-Pàgina 181 de 612
 
 a) .
 Ú Gesdatos $.L - Document de seguretat
@@ -8670,7 +8523,6 @@ Obligacions amb els fitxers automatitzats:
 
 1. OBLIGACIONS GENERALS
 
-Pàgina 183 de 612
 
 Gasdatos S.L. - Document de seguretat . -
 
@@ -8739,7 +8591,6 @@ objecte del trasllat.
 
 - RELACIONS INSTITUCIONALS
 
-Pàgina 182 de 612
 
 Serdatos S.L. - Document de segurelal
 
@@ -8795,7 +8646,6 @@ de caràcter personal a l'ordinador personal, disquets, portàtil o a qualsevol 
 suport sense autorització expressa del Responsable de Seguretat corresponent.
 
 4.Guardar fots els Titxers amb dades de caràcter personal en la carpeta indicada pel
-Pàgina 184 de 612
 
 l'E ET)
 
@@ -8859,7 +8709,6 @@ Seguretat competent qualsevol fet que puga haver compromés eixa custòdia.
 quan haja d'absentar-se temporalment d'esta ubicació, a fi d'evitar accessos no
 autoritzats.
 
-Pàgina 185 de 612
 
 Gesdalos S.L. - Documart da seguretal
 
@@ -8915,7 +8764,6 @@ seguretat que els corresponguen.
 5. Els usuaris té prohibit l'anviament d'informació de caràcter personal de nivell alt,
 excepte autorització expressa del Responsable de Seguretat que tinga assignada
 
-Pàgina 187 de 612
 
 Gesdatos S.L. - Documert de seguretat
 
@@ -8974,7 +8822,6 @@ relació laboral amb l'organització.
 
 2. Guardar tots els suports físics l/a documènts que continguen informació amb
 
-Pàgina 186 de 612
 
 Gesdatos S.L. - Document de seguretat.
 
@@ -9034,7 +8881,6 @@ lesa
 
 - POLICIA LOCAL
 
-Pàgina 188 de 612
 
 <!-- pàgina 50 -->
 
@@ -9092,7 +8938,6 @@ s8u treball, accedir a fitxers o documents a l'accés del qual no està autoritz
 de posar-ho del Responsable de Seguretat corresponent,
 
 6. Comunicar al Responsable de Seguretat, conforme al procediment de notificació,
-Pàgina 189 de 612
 
 Gasdatos S.L. - Document de seguretat
 
@@ -9160,7 +9005,6 @@ o cuando deba ausentarse temporalmente de esta ubicación, a fin de evitar acces
 notificación, las incidencias de seguridad de las que tenga conocimiento. .
 
 5. Queda prohibido el traslado de cualquier listado o documento andlogo con
-Pàgina 191 de 612
 
 Geadatos S.L, . Document de seguretat
 
@@ -9211,7 +9055,6 @@ l'organització, a bé per a la realització d'actes que pogueren ser considerat
 
 Estes obligacions nomès seran exigibles als usuaris de fitxers automatitzats, en tant
 
-Pàgina 190 de 612
 
 Saesdatos S.L. - Document de seguretat
 
@@ -9279,7 +9122,6 @@ las medidés de seguridad contenidas en este documento.
 
 - XALOC
 
-Pàgina 192 de 612
 
 <!-- pàgina 51 -->
 
@@ -9349,7 +9191,6 @@ han de ser esborrats una vegada hagen deixat de ser necessaris per als fins que 
 motivar la seua creació i, mentres estiguen vigents, hauran de ser emmagatzemats
 en la carpeta designada pel Responsable de Seguretat.
 
-Pàgina 193 de 612
 
 Gesdates 8.L.- Document de seguretat
 
@@ -9427,7 +9268,6 @@ B.17.2. Obligacions dels usuaris d'atenció 2
 caràcter personal coneguda en funció del treball desenvolupat, inclús una vegada
 conclosa la relació laboral amb l'organització.
 
-Pàgina 195 de 612
 
 Gasdatos 8 L- Documant de seguretat
 
@@ -9488,7 +9328,6 @@ G. l en general, l'acupació de la xarxa corporativa, sistemes Informàtics i
 qualsevol mitjà posat a l'abast de l'usuari vulnerant el dret de tercers, els propis de
 l'organització, o bé per a la realització d'actes que pogueren ser considerats itícits.
 
-Pàgina 194 de 612
 ,
 Gasdatos S.L. - Document da seguretat
 2. Mantindre en secret les seues claus d'accés al sistema, havent d'informar del
@@ -9550,7 +9389,6 @@ intervenen en les relacions pròpies de l'activitat exercida, Per això, el come
 
 . electrònic siga quina siga la direcció assignada, es configura com una ferramenta de
 
-Pàgina 196 de 612
 
 <!-- pàgina 52 -->
 
@@ -9605,7 +9443,6 @@ l'organització, o hé per a la realització d'actes que pogueren ser considerat
 - CEMENTIRI
 ". - CENS D'ANIMALS
 
-Pàgina 197 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -9666,7 +9503,6 @@ per la tegislació sobre protecció de dades.
 
 - ANIMALS PERILLOSOS
 
-Pàgina 199 de 612
 
 4 - CULTURA
 
@@ -9736,7 +9572,6 @@ A causa de l'especial accés que té el persona informàtic se li atribuixen une
 responsabilitats complementàries:
 
 1. Guardar secret de tota la informació de caràcter personal, 0 que afecte esta, de la
-Pàgina 198 de 612
 
 Gesdalos S.L. - Document de ceguretat
 
@@ -9883,7 +9718,6 @@ se CEMENTIRI .
 - SERVEIS SOCIALS
 - XALOC
 
-Pàgina 201 de 612
 
 Gesdetos S.L. - Document de seguretat
 
@@ -9914,7 +9748,6 @@ No s'han descrit llocs de treball que allotgen a aquest fitxer
 
 C.1.8. Aplicacions vinculades al tractament del fitxer
 
-Pàgina 203 de 612
 
 Gesdatos S.L. - Document de seguretat
 ANNEX C. DADES DELS FITXERS FÍSICS AUTOMATITZATS
@@ -9964,7 +9797,6 @@ passeig Vitamènia 81.
 
 J -Camara de video-vigilancia.
 
-Pàgina 202 de 612
 
 Gesdatos S.L. - Document de segureiel
 
@@ -10008,7 +9840,6 @@ Control Acces Aplicació
 
 j Procediment basat en Usuari / Contrasenya
 
-Pàgina 204 de 612
 
 <!-- pàgina 54 -->
 
@@ -10042,7 +9873,6 @@ Sistema Operatiu / Nivell de xarxa
 
 3 dies
 
-Pàgina 205 de 612
 
 Sesdatos S.L. - Document de seguretat
 
@@ -10075,7 +9905,6 @@ emmegatzemats en suport de disc dur. No es fan servir cintes.
 
 etvroric Attachment Storage (NAS)
 
-Pàgina 207 de 612
 
 Sesdalos S.L. - Document de seguratat
 
@@ -10120,7 +9949,6 @@ fer copies de seguretat diaries de totes i cada una de les
 maquines servidores que resten en el sistema virtual,
 ll protegint. aixi dades com sistemes operatius i
 
-Pàgina 206 de 612
 
 Gesdatos S.L - Document de tg uretat
 
@@ -10166,7 +9994,6 @@ Nom del programa: CEMENTIRI
 
 1/2008
 
-Pàgina 208 de 612
 
 ' 1
 xer pa nm
@@ -10216,7 +10043,6 @@ Enriqueta Clopes Torra
 
 informació/registre / Auxiliar administrativa
 
-Pàgina 209 de 612
 
 Gasdatos S.L - Document de segurelat
 
@@ -10267,7 +10093,6 @@ Camara de video-vigilancia.
 Manuals de ycontingencia en fase de
 desenvolupament i actualització
 
-Pàgina 211 de 612
 
 Gesdalos S.L. - Documeni de srgurèlat,
 
@@ -10292,7 +10117,6 @@ C.1.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer h : .
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 210 de 612
 
 Gesdatog S.L, - Document de seguretat,
 
@@ -10322,7 +10146,6 @@ C.2.5. Llocs de treball que allotgen al fitxer
 No s'han descrit llocs de treball que allotgen a aquest fitxer
 
 C.2.5. Aplicacions vinculades al tractament del fitxer
-Pàgina 212 de 612
 
 <!-- pàgina 56 -->
 
@@ -10362,7 +10185,6 @@ d'entrades i eixides de suports de l'organització no es'realitza a través de l
 manera que, per a obtenir el llistat actualitzat d'entrades i eixides de suports i
 documents, haurà de consultar dita apartada'on obtindrà informació sobre la
 
-Pàgina 213 de 612
 
 v
 
@@ -10413,7 +10235,6 @@ del servidor. com extems.
 
 El
 
-Pàgina 215 de 612
 
 J
 Gesdalos S.L. - Document de seguretat
@@ -10475,7 +10296,6 @@ si
 
 ontrac I compres / iva d'administració general
 
-Pàgina 216 de 612
 
 ———nr——eyi ee
 
@@ -10515,7 +10335,6 @@ D'acces a fitxer
 
 6/2008
 
-Pàgina 217 de 612
 
 Qesdatcs S.L. - Document da seguretat
 
@@ -10598,7 +10417,6 @@ policia local / Auxiliar administrativa Policia
 LFE 0 TORRE 0SANT — JOSEP — AJUNTAMENT
 PALAUTORDERA
 
-Pàgina 218 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -10641,7 +10459,6 @@ Sergi Ortiz Paniagua
 
 Pdlicia Local / Agent de Polica
 
-Pàgina 220 de 612
 
 <!-- pàgina 58 -->
 
@@ -10727,7 +10544,6 @@ C.2.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer .
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 223 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -10779,7 +10595,6 @@ orre de Sant Josep
 
 Palicia Local
 
-Pàgina 222 de 612
 
 Gesdatos S.L - Documeril de seguretal
 
@@ -10814,7 +10629,6 @@ No s'han descrit seus que accedisquen a aquest fitxer
 C.3.4. Servidors que allotgen al fitxer
 No s'han descrit servidors que allotgen a este fitxer.
 
-Pàgina 224 de 612
 
 i
 
@@ -10904,7 +10718,6 @@ Uirosoreria intervenció / INTERVENTORA
 
 AJUNTAMENT MASIA DE CAN RAHULL
 
-Pàgina 227 de 612
 
 Gesdalos S.L. - Document da seguretat
 
@@ -10926,7 +10739,6 @@ No s'han registrat incidències d'accés relatives a aquest fitxer
 
 C.3.15. Procediment de còpies de seguretat relatiu al fitxer
 
-Pàgina 226 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -10949,7 +10761,6 @@ C.3.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 228 de 612
 
 <!-- pàgina 60 -->
 
@@ -10999,7 +10810,6 @@ centre de proces de dades (CPD), ubicat a les
 / dependencies de la. Torre de Sant Josep,
 passeig Vitamènia 81. :
 
-Pàgina 229 de 612
 
 Geaditos S.L. - Documert da seguretat
 
@@ -11078,7 +10888,6 @@ Servidor d'aplicacions i gestor de BBDD
 
 Servidor gestor de sistema virtual
 
-Pàgina 230 de 612
 
 Gesdatos S.L - Document de seguretat
 
@@ -11116,7 +10925,6 @@ Còpies de Seguretat en disc dur
 
 El sistema informàtic de l'Ajuntament de Santa Maria de
 
-Pàgina 232 de 612
 
 —
 
@@ -11179,7 +10987,6 @@ En un suport extem
 ij Els fitxerg de tegia de coples de segi queden
 i emmagatzemats en suport de disc dur. No és fan servir cintes.
 
-Pàgina 233 de 612
 
 Gesdales S.L, - Document de seguratat
 
@@ -11192,7 +10999,6 @@ C.4.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 235 de 612
 
 Gesdalos S.L - Document de eeguretel
 
@@ -11264,7 +11070,6 @@ passeig Vitamènia 81.
 
 -Camara de video-vigilancia.
 
-Pàgina 236 de 612
 
 <!-- pàgina 62 -->
 
@@ -11291,7 +11096,6 @@ No s'han descrit llocs de treball que allotgen a aquest fitxer
 
 C.5.6. Aplicacions vinculades al tractament del fitxer
 
-Pàgina 237 de 612
 
 ,
 
@@ -11327,7 +11131,6 @@ Sistema Operatiu / Nivell de xarxa.
 
 15 caràcters
 
-Pàgina 239 de 612
 
 Sasdatos 8.L. - Document de seguretat
 
@@ -11370,7 +11173,6 @@ C.5.13. Procediments de control d'accés lògic que afecten el fitxer
 
 BE Procediment basat en Usuari / Contrasenya
 
-Pàgina 238 de 612
 
 Sesdatos S.L - Document de seguretat ——
 
@@ -11401,7 +11203,6 @@ maquines servidores que resten en el sistema virtual,
 
 protegint així dades com sistemes operatus i
 
-Pàgina 240 de 612
 
 <!-- pàgina 63 -->
 
@@ -11460,7 +11261,6 @@ Gloria Berbel Santamaria
 
 recursos humans / Tècnica de recursos humans
 
-Pàgina 243 de 612
 
 Gesdatos S.L. - Document da seguretat
 
@@ -11479,7 +11279,6 @@ PUJADATEC
 
 Habitual
 
-Pàgina 242 de 612
 
 Gegdatos S.L . Document de seguretat
 
@@ -11490,7 +11289,6 @@ C.5.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer .
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 246 de 612
 
 <!-- pàgina 64 -->
 
@@ -11539,7 +11337,6 @@ Vitamènia
 
 81
 
-Pàgina 245 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -11575,7 +11372,6 @@ INTRANET CORPORATIVA
 
 MS SHAREPOINT SERVICES
 
-Pàgina 247 de 612
 
 Beodatos S.L - Cocumemi da'seguratat
 
@@ -11616,7 +11412,6 @@ Masia de Can Balmes
 
 Santa Maria de Palautordera
 
-Pàgina 246 de 612
 
 Gasdalos S.L - Document de seguretat
 
@@ -11708,7 +11503,6 @@ individualment. Es fa servir el aplicatiu BACRUP EXEC
 SYSTEM RECOVERY FOR SERVERS, que crea una
 sarie d'imatges que es guarden en discs durs, tan intems
 
-Pàgina 249 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -11736,7 +11530,6 @@ dl Mitjançant aplicació Baciup System Recovaiy.
 
 En un suport extem
 
-Pàgina 251 de 612
 
 Gesdalos S.L. - Document de seguretat
 
@@ -11790,7 +11583,6 @@ Abigail Carrasco Garcia
 
 Cultura i Juventut / Dinamitzadora
 
-Pàgina 252 de 612
 
 <!-- pàgina 66 -->
 
@@ -11815,7 +11607,6 @@ C.6.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer - :
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 253 de 612
 
 Sesdatos S.L. - Document de seguretal —,
 
@@ -11851,7 +11642,6 @@ diaries
 P (LFE TORRE SANT JOSEP AJUNTAMENT
 El PALAUTORDERA
 
-Pàgina 254 de 612
 
 Geodatos S.L. - Document de seguretat
 
@@ -12040,7 +11830,6 @@ Cultura i Juventut / Dinamitzador
 
 Ei Masia de Can Balmes
 
-Pàgina 261 de 612
 
 Sasdatos S.L - Doctmart de seguretat
 
@@ -12095,7 +11884,6 @@ l'- Finestra enreixada.
 
 -Camara de vidso-vigilancia.
 
-Pàgina 263 de 612
 
 Gesdatos S.L - Document de seguretat
 
@@ -12110,7 +11898,6 @@ C.7.20. Relació de processos autoritzats pera accedir a les dades del
 fitxer
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 262 de 612
 
 Manuals de contingencia en fase de
 desenvolupament i actualització :
@@ -12154,7 +11941,6 @@ ABSIS REGISTRE E/S
 
 VVINDOVVS
 
-Pàgina 264 de 612
 
 <!-- pàgina 69 -->
 
@@ -12200,7 +11986,6 @@ MS SQL 2008
 - CPD TORRE DE SANT JOSEP
 - USUARIS CAN RAHULL
 
-Pàgina 265 de 612
 
 Gesdalos S.L. - Document de seguretat : i
 
@@ -12237,7 +12022,6 @@ di SYSTEM RECOVERY FOR SERVERS, que crea una
 serie d'imatges que es guarden en discs durs, tan intems
 del servidor, com extems.
 
-Pàgina 267 de 612
 
 Geadatos S.L. - Dosument de eaguretat
 
@@ -12284,7 +12068,6 @@ C.8.13. Procediments de control d'accés lògic que afecten el fitxer
 
 Sistema Operatiu / Niveil de xarxa
 
-Pàgina 266 de 612
 
 Gesdales S.L. - Document de seguretat
 
@@ -12315,7 +12098,6 @@ ió general
 
 Josep M2 Tomàs Bernad
 
-Pàgina 268 de 612
 
 <!-- pàgina 70 -->
 
@@ -12359,7 +12141,6 @@ AJUNTAMENT MASIA DE CAN RAHULL
 
 4) lectura/escritura
 
-Pàgina 269 de 612
 
 Gesgatos S.L. - Document de seguretat
 
@@ -12400,7 +12181,6 @@ passeig Vitamènia 81.
 
 -Camara de video-vigilancia.
 
-Pàgina 271 de 612
 
 Sesdatos $.L. - Documant de seguretat
 
@@ -12427,7 +12207,6 @@ C.8.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer I
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 270 de 612
 
 Sesdatos S.L. - Document de seguretat
 
@@ -12438,7 +12217,6 @@ h Servidor d'aplicacions i gestor de BBDD
 
 C.9.5. Llocs de treball que allotgen al fitxer
 No s'han descrit llocs de treball que allotgen a aquest fitxer
-Pàgina 272 de 612
 
 <!-- pàgina 71 -->
 
@@ -12490,7 +12268,6 @@ En l'annex B' del present Document de Seguretat, en concret, en l'apartat
 "Procediments d'entrada i eixida" de suports i documents" s'ha indicat que al llistat
 d'entrades i eixides de suports de l'organització no es realitza a través de l'eina. De
 
-Pàgina 273 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -12523,7 +12300,6 @@ ii Manteniment dels sistemes informàtics, Servidor. de
 
 02:30
 
-Pàgina 275 de 612
 
 Gesdatos S.L, - Document de seguratat.
 
@@ -12569,7 +12345,6 @@ i - GIA
 
 i 15 caràcters
 
-Pàgina 274 de 612
 
 Sasdatos S.L. - Documant de seguretat
 
@@ -12606,7 +12381,6 @@ del servidor, com extems.
 - CPD TORRE DE SANT JOSEP
 - USUARIS CAN RAHULL
 
-Pàgina 276 de 612
 
 <!-- pàgina 72 -->
 
@@ -12644,7 +12418,6 @@ i Noves Tecnologies / Tècnic auxiliar informàtic.
 
 Dpt Infarmàtic
 
-Pàgina 277 de 612
 
 Gesdatos S.L. - Document de seguretal,
 
@@ -12684,7 +12457,6 @@ C.9.20. Relació de processos autoritzats per a accedirra les dades del
 fitxer
 No s'han identificat processos autoritzats per. a aquest fitxer.
 
-Pàgina 279 de 612
 
 Gesdalos S.L. - Documant de seguretat
 
@@ -12733,7 +12505,6 @@ C.9.19. Relació d'usuaris del fitxer
 
 C.9.19.1. Perfils d'usuari
 
-Pàgina 278 de 612
 
 " Gesdatos S.L. - Document de seguretat
 
@@ -12779,7 +12550,6 @@ dl - Finestra enreixada.
 
 -Camarg de video-vigilancia.
 
-Pàgina 280 de 612
 
 . 1
 a al
@@ -12817,7 +12587,6 @@ C.10.6. Aplicacions vinculades al tractament del fitxer
 
 MS OFFICE
 
-Pàgina 281 de 612
 
 Geedatos 5.L. - Document de seguretat
 
@@ -12846,7 +12615,6 @@ Control Acces Xarxa
 
 Procediment basat en Usuari /. Contrasenya
 
-Pàgina 283 de 612
 
 Gesdatos S.L, - Document da segurelat
 
@@ -12883,7 +12651,6 @@ C.10.10. Registre de suports reutilitzats o rebutjats del fitxer
 No s'han registrat suports reutilitzats o vaig destruirdos que continguen dades de
 l'esmentat fitxer. :
 
-Pàgina 282 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -12900,7 +12667,6 @@ dades i fitxers fora de servei temporalment.
 
 dl Manteniment dels sistemes informàtics. Servidor de
 
-Pàgina 284 de 612
 
 <!-- pàgina 74 -->
 
@@ -12937,7 +12703,6 @@ LFE TORRE SANT QJOSEP AJUNTAMENT
 PALAUTORDERA
 LFE CAN RAHULL AJUNTAMENT PALAUTORDERA
 
-Pàgina 285 de 612
 
 Gasdatos S.L - Document de seguretat
 
@@ -12963,7 +12728,6 @@ Administratius
 
 lecturafescritura
 
-Pàgina 287 de 612
 
 Gesdalos S.L. - Document de segurelat
 
@@ -12994,7 +12758,6 @@ aquest fitxer.
 
 C.10.17. Registre d'incidències relatives al fitxer
 
-Pàgina 286 de 612
 
 Gesdalos S.L. - Document de eaguratat
 
@@ -13028,7 +12791,6 @@ j lectura/oscritura
 C.10.19.3. Usuaris externs .
 No s'han identificat usuaris per a aquest fitxer.
 
-Pàgina 288 de 612
 
 <!-- pàgina 75 -->
 
@@ -13047,7 +12809,6 @@ C.10.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 289 de 612
 
 Gosdiatos S.L. - Document de soguralat
 
@@ -13093,7 +12854,6 @@ fer copies de seguretat diaries de totes i cada una de les
 
 maquines servidores que resten en el sistema virtual,
 
-Pàgina 291 de 612
 
 Geedatos S.L. - Document de seguretat
 
@@ -13130,7 +12890,6 @@ C.11.8. Registre d'eixides de suports de dades del fitxer
 En l'annex-B del present Document, de Seguretat, en concret, en l'apartat
 "Procediments d'entrada i eixida de suports i documents" s'ha indicat que el llistat
 
-Pàgina 290 de 612
 
 Gasdatos S.L. - Document de seguralat
 
@@ -13246,7 +13005,6 @@ Dl - Porta tancada amb clau.
 
 Manuals —de . contingencia en fase de
 
-Pàgina 295 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -13278,7 +13036,6 @@ C.11.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 294 de 612
 
 Gesdatlos S.L. - Document de segurelat
 
@@ -13312,7 +13069,6 @@ No
 
 dE) - CPD TORRE DE SANT JOSEP
 
-Pàgina 296 de 612
 
 l
 
@@ -13347,7 +13103,6 @@ USUARIS TORRE DE SANT JOSEP
 USUARIS CAN RAHULL
 - USUARIS TORRE DE SANT JOSEP
 
-Pàgina 297 de 612
 
 Gesdatos S.L. - Documoni da seguretat
 
@@ -13453,7 +13208,6 @@ disponibilidad. . os
 Es pot recuperar, si cal, tot el sistema operatiu i dades
 d'un servidor. Es pot fer recuperació d'axius
 
-Pàgina 300 de 612
 
 <!-- pàgina 78 -->
 
@@ -13485,13 +13239,11 @@ Em de còples de (
 Es treu un joc de coples de seguretat cap a un altre edifici diferent at
 que ja emmagatzerna la copia principal. diariament.
 
-Pàgina 301 de 612
 
 Ss9sdalos S.L. - Documert de seguratat
 
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 303 de 612
 
 Gerdatos S.L - Document de seguretat
 
@@ -13521,7 +13273,6 @@ No s'han identificat usuaris per a aquest fitxer.
 C.12.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer
 
-Pàgina 302 de 612
 
 Gesdetos S.L. - Document de seguretat
 
@@ -13555,7 +13306,6 @@ centra de proces de dades (CPD), ubicat a les
 ls. de conti i en fase de
 desenvolupament i actualització
 
-Pàgina 304 de 612
 
 <!-- pàgina 79 -->
 
@@ -13600,7 +13350,6 @@ manera que, per a obtenir el llistat actualitzat d'entrades i eixides de suports
 documents, haurà de consultar dita apartada on obtindrà infommació sobre la
 localització del citat llistat. . .
 
-Pàgina 305 de 612
 
 15 caràcters
 
@@ -13631,7 +13380,6 @@ de virtualització, una aplicació especifica s'encarrega de
 
 El fer copies de seguretat diaries de totes i cada una de les
 
-Pàgina 307 de 612
 
 C.13.9. Registre d'entrades de suports de dades del fitxer
 
@@ -13667,7 +13415,6 @@ INTRANET CORPORATIVA
 DELTA NOMINA .
 GESTOR EXFEDIENTS
 
-Pàgina 306 de 612
 
 Gesdatos S.L - Document de segurelat
 
@@ -13703,7 +13450,6 @@ emmagatzemats en 8uport de disc dur. No es fan servir cintes.
 
 Disc dur .
 
-Pàgina 308 de 612
 
 <!-- pàgina 80 -->
 
@@ -13812,7 +13558,6 @@ C.13.20. Relació de processos autoritzats per a accedir ales dades del
 fitxer
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 310 de 612
 
 " Sesdatos S.L - Document de seguretat
 
@@ -13858,7 +13603,6 @@ o C.14.10. Registre de suports reutilitzats o rebutjafs del fitxer
 No s'han registrat suports reutilitzats o vaig destruirdos que continguen dades de
 l'esmentat fitxer.
 
-Pàgina 312 de 612
 
 1
 l
@@ -13912,7 +13656,6 @@ ai 8 reintents
 C.14.14. Registre d'informes mensuals def registre d'accessos al fitxer
 
 No s'han registrat incidències d'accés relatives a aquest fitxer
-Pàgina 313 de 612
 
 Gesdatos S.L. - Document de asguretat
 
@@ -13954,7 +13697,6 @@ Estadistica-Padró 1 ADMINISTRATIVA
 
 D'ADMINISTRACIÓ GENERAL
 
-Pàgina 315 de 612
 
 Gesdalos S.L. - Documant de seguretat
 
@@ -13976,7 +13718,6 @@ aquest fitxer.
 
 C.14417. Registre d'incidències relatives al fitxer
 
-Pàgina 314 de 612
 
 Gesgatos S.L. - Document de seguretat
 
@@ -14000,7 +13741,6 @@ No s'han identificat usuaris per a aquest fitxer.
 fitxer I h
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 316 de 612
 
 <!-- pàgina 82 -->
 
@@ -14043,7 +13783,6 @@ passeig Vitamènia 81.
 
 -Camara de video-vigilancia.
 
-Pàgina 317 de 612
 
 Gesdalos S.L - Document de seguretat
 
@@ -14099,7 +13838,6 @@ C.15.6. Aplicacions vinculades dl tractament del fitxer
 MS OFFICE
 VVINDOVVS
 
-Pàgina 318 de 612
 
 Gesdatos S.L - Document de seguretat
 
@@ -14141,7 +13879,6 @@ H
 Si 3 mesos
 4 .
 
-Pàgina 320 de 612
 
 ed
 
@@ -14179,7 +13916,6 @@ Manteniment dels sistemes informàtics. Servidor de
 dades i fitxers fora de servei temporalment.
 
 A) 20 / març/ 2008
-Pàgina 321 de 612
 
 Gesdàtos S.L. - Document de seguretat
 
@@ -14208,7 +13944,6 @@ Dpt Informàtic
 
 SI
 
-Pàgina 323 de 612
 
 Gosdatos S.L. - Documènt de seguretat
 
@@ -14254,7 +13989,6 @@ El del servidor, com extems.
 
 cl USUARIS CAN RAHULL
 
-Pàgina 322 de 612
 
 Gesdatos S.L. - Document de seguratat
 
@@ -14277,7 +14011,6 @@ Altre
 
 ll D'acces a fitxer
 
-Pàgina 324 de 612
 
 <!-- pàgina 84 -->
 
@@ -14322,7 +14055,6 @@ Secretaria / SECRETARI
 
 8) AJUNTAMENT MASIA DE CAN RAHULL
 
-Pàgina 325 de 612
 
 Gosdates S.L. - Document de seguretat
 
@@ -14356,7 +14088,6 @@ passeig Vitamènia 81. h ,
 
 - Porta tancada amb clau.
 
-Pàgina 327 de 612
 
 Gesdatos S.L: - Document de seguretat
 
@@ -14369,7 +14100,6 @@ C.15.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer h ' a
 "No s'han identificat processos autoritzats per a aquest fitxer..— :
 
-Pàgina 326 de 612
 
 Sasdatos S.L. - Document de seguretat
 
@@ -14491,7 +14221,6 @@ Emmagatzemament de còpies de seguretat secundari (redundant).
 Es treu un joc de copies de seguretat cap a un altre edifici diferent al
 que ja emmagatzema la copia principal. diariament.
 
-Pàgina 331 de 612
 
 Gesdalos 8.1. - Dacumert de seguralat
 
@@ -14562,7 +14291,6 @@ secretaria / Administrativa de secretaria
 lLFE 0 TORRE Ò SANT - JOSEP —Ò— AJUNTAMENT
 d PALAUTORDERA
 
-Pàgina 332 de 612
 
 <!-- pàgina 86 -->
 
@@ -14585,7 +14313,6 @@ C.16.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 333 de 612
 
 Gasdatos S.L - Document de seguretat
 
@@ -14615,7 +14342,6 @@ Servidor gestor de sistema virtual
 
 Servidor gestor de bacups
 
-Pàgina 335 de 612
 
 Sesdalos S.L. "Document de seguratat
 
@@ -14655,7 +14381,6 @@ i passeig Vitamènia 81.
 
 - Porta tancada amb clau.
 
-Pàgina 334 de 612
 
 Gesdatos S.L. - Document de segurelat,
 
@@ -14693,7 +14418,6 @@ No:
 - CPD TORRE DE SANT JOSEP
 - USUARIS CAN RAHULL
 
-Pàgina 336 de 612
 
 — mé.
 
@@ -14765,7 +14489,6 @@ H Procediment basat en Usuari / Contrasenya
 
 Les seguents aplicacions:
 
-Pàgina 337 de 612
 
 Gesdalos S.L. - Document de seguretal
 
@@ -14793,7 +14516,6 @@ Sl configuracions, la plataforma virtual dona servei d'alta
 
 il El sistema informàtic de l'Ajuntament de Santa Maria de /.
 
-Pàgina 339 de 612
 
 Gesdatas S.L. - Document de seguretat
 
@@ -14823,7 +14545,6 @@ il 3 mesos
 
 5 reintents
 
-Pàgina 338 de 612
 
 Gesdatos S.L - Document de seguretal
 
@@ -14843,7 +14564,6 @@ jj PALAUTORDERA
 
 ia de coples de t queden
 
-Pàgina 340 de 612
 
 <!-- pàgina 88 -->
 
@@ -14866,7 +14586,6 @@ Escriptori cemot
 
 Manteniment i suport
 
-Pàgina 341 de 612
 
 La
 
@@ -14918,7 +14637,6 @@ PALAUTORDERA xo
 
 lectura
 
-Pàgina 343 de 612
 
 Geedatos S.L. - Document da seguretat ,
 
@@ -15004,7 +14722,6 @@ lectura/escritura
 
 Modesto Femandez Martinez
 
-Pàgina 344 de 612
 
 " 1
 Mmrats si pd
@@ -15037,7 +14754,6 @@ lectura/escritura
 
 Lourdes Molins Galindo,
 
-Pàgina 345 de 612
 
 Gardatos S.L. - Document de seguretat
 
@@ -15076,7 +14792,6 @@ LFE CAN RAHULL AJUNTAMENT PALAUTORDERA
 
 lectura
 
-Pàgina 347 de 612
 
 ergi Puy Torres a : ol
 
@@ -15173,7 +14888,6 @@ H lectura/escritura
 
 tldefonso Rubio Aguayo : l
 
-Pàgina 348 de 612
 
 <!-- pàgina 90 -->
 
@@ -15226,7 +14940,6 @@ Policia Local
 
 lectura/escritura
 
-Pàgina 349 de 612
 
 'Sasdatos S.L. - Document de seguretat
 
@@ -15274,7 +14987,6 @@ dl -Camara de video-vigilancia.
 ii Manuals de —contingencia en fase de
 desenvolupament i actualització
 
-Pàgina 351 de 612
 
 Gesdalos S.L. - Documant de seguretat
 
@@ -15312,7 +15024,6 @@ No s'han identificat usuaris per a aquest fitxer.
 fitxer DL
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 350 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -15424,7 +15135,6 @@ ei Procediment basat en Usuari / Contrasenya
 i :
 di Sistema Operatiu / Nivell de xarxa
 
-Pàgina 353 de 612
 
 Gesdatos S.L. - Document da segurelat
 
@@ -15460,7 +15170,6 @@ c ió I compres / A i jó general
 
 Josep M' Tomàs Bernad
 
-Pàgina 355 de 612
 
 Gesdatos S.L. - Document de aeguretat
 
@@ -15499,7 +15208,6 @@ del servidor, com extems.
 
 Si
 
-Pàgina 354 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -15546,7 +15254,6 @@ No s'han identificat usuaris per a aquest fixer.
 fitxer
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 357 de 612
 
 Sesdatos S.L. - Document de seguretat
 
@@ -15574,7 +15281,6 @@ Servidor de contingut multimedia
 
 C.19.5. Llocs de treball que allotgen at fitxer
 No s'han descrit llocs de treball que allotgen a aquest fitxer
-Pàgina 359 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -15612,7 +15318,6 @@ El passeig Vitamènia 81.
 
 -Camara de video-vigilancia.
 
-Pàgina 358 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -15650,7 +15355,6 @@ C.19.11. Registre d'explotacions internes ordinàries autoritzades del
 fitxer .
 No s'han registrat explotacions intemes ordinàries autoritzades a aquest Titxer.
 
-Pàgina 360 de 612
 
 — ee —a
 
@@ -15708,7 +15412,6 @@ i maquines servidores que resten en el sistema virtual,
 protegint així dades. com sistemes operatius i
 configuracions, ia plataforma virtual dona servei d'alta
 
-Pàgina 361 de 612
 
 Gesdatos S.L - Document de 6eguralat, "
 
@@ -15738,7 +15441,6 @@ C.19.19.1. Perfils d'usuari
 Administratius
 
 C.19.19.2. Usuaris intems
-Pàgina 363 de 612
 
 Gasdatos S.L, - Document ds seguretat
 
@@ -15820,7 +15522,6 @@ lectura
 C.19.19.3. Usuaris externs
 No s'han identificat usuaris per a aquest fitxer.
 
-Pàgina 364 de 612
 
 <!-- pàgina 94 -->
 
@@ -15830,7 +15531,6 @@ Sesdatos S.L. - Document de seguretat
 fitxer . .
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 365 de 612
 
 Sesdalos S.L. - Document de seguretat
 
@@ -15867,7 +15567,6 @@ MS SQL
 C.20.7. Relació de tractaments fora dels locals realitzats al fitxer
 No s'han realitzat tractaments fora dels locals sobre aquest fitxer.
 
-Pàgina 367 de 612
 
 Basdatos S.L. - Document de seguretat
 
@@ -15920,7 +15619,6 @@ passeig Vitamènia 81.
 
 i -Camara de video-vigilancia.
 
-Pàgina 366 de 612
 
 Sasdatos S.L - Document de seguretal
 
@@ -15966,7 +15664,6 @@ Les seguents aplicacions:
 
 /1- GESTOR EXPEDIENTS
 
-Pàgina 368 de 612
 
 ro —
 hac at
@@ -15986,7 +15683,6 @@ Procediment basat en Usuari / Contrasenya
 C.20.14. Registre d'informes mensuals del registre d'accessos al fitxer
 No s'han registrat incidències d'accés relatives a aquest fitxer
 
-Pàgina 369 de 612
 
 Gasdatos S.L. - Document de seguretat
 
@@ -16056,7 +15752,6 @@ El En un supart extern
 
 Disc dur
 
-Pàgina 370 de 612
 
 Gesdalos S.L, - Documert da seguretal
 
@@ -16131,7 +15826,6 @@ C.20.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 373 de 612
 
 Geodatos S.L. - Documert de sagurelat
 
@@ -16162,7 +15856,6 @@ No
 cj - USUARIS CAN RAHULL
 - USUARIS TORRE DE SANT JOSEP
 
-Pàgina 375 de 612
 
 Seedatos S.L. - Document da segurelat
 
@@ -16203,7 +15896,6 @@ il passeig Vitamènia 81.
 
 - Finestra enyeixada.
 
-Pàgina 374 de 612
 
 Gesdatos S.L. - Document de segurelat
 
@@ -16238,7 +15930,6 @@ manera que, per a obtenir el llistat actualitzat d'entrades i eixides de suports
 documents, haurà de consultar dita apartada on obtiridrà informació sobre la
 localització del citat llistat.
 
-Pàgina 376 de 612
 
 <!-- pàgina 97 -->
 
@@ -16283,7 +15974,6 @@ ABSIS REGISTRE E/S
 
 - GESTOR EXPEDIENTS
 
-Pàgina 377 de 612
 
 Gesdatog S.L. - Document da seguretat
 
@@ -16315,7 +16005,6 @@ Càples de Seguretat en disc dur
 Els fitxers generats de l'estrategia de copies de seguretat queden
 emmagatzemats en suport de disc dur. No es fan servir cintes.
 
-Pàgina 379 de 612
 
 Gandatos S.L. - Documeni de seguretat
 
@@ -16343,7 +16032,6 @@ Pajautordera recau sobre una plataforma de tecnologia
 de virtualització, una aplicació especifica s'encarrega de
 fer caples de seguretat diaries de totes i cada una de les
 
-Pàgina 378 de 612
 
 Gesdalos 8.1. - Document da seguretat
 
@@ -16375,7 +16063,6 @@ C.21.19.1. Perfils d'usuari
 No s'han identificat perfils d'usuari per a aquest fitxer
 
 C.2149.2. Usuaris intems.—: —.
-Pàgina 380 de 612
 
 <!-- pàgina 98 -->
 
@@ -16397,7 +16084,6 @@ C.21.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer :
 No s'han identificat processos autoritzats per a. aquest fitxer.
 
-Pàgina 381 de 612
 
 Sesdatos S.L. - Document de seguretat
 
@@ -16469,7 +16155,6 @@ centre de proces de dades (CPD), ubicat a les
 dependencies de ja Tore de Sant Josep,
 passeig Vitamènia 81. . .
 
-Pàgina 382 de 612
 
 Sasdatos S.L - Document de seguretat
 
@@ -16493,7 +16178,6 @@ No
 - USUARIS CAN RAHULL
 
 u- USUARIS CAN RAHULL
-Pàgina 384 de 612
 
 <!-- pàgina 99 -->
 
@@ -16551,7 +16235,6 @@ C.22.12. Registre d'explotacions internes extraordinàries del fitxer
 
 C.22.13. Procediments de control d'accés lògic que afecten el fitxer
 
-Pàgina 385 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -16591,7 +16274,6 @@ di del servidor, com extems.
 - LFE TORRE SANT JOSEP AJUNTAMENT
 PALAUTORDERA :
 
-Pàgina 387 de 612
 
 Gesdatos 8.L - Document de seguretat
 
@@ -16620,7 +16302,6 @@ Procediment basat en Usuari / Contrasenya
 
 Sistema Operatiu / Nivell de xarxa
 
-Pàgina 386 de 612
 
 Gosdatos S.L. - Document de segurgtal.
 
@@ -16688,7 +16369,6 @@ urbanisme / ARQUITECTE TÈCNICA
 LFE Ò TORRE Ò SANT 0ÒòJOSEP 0Ó. AJUNTAMENT
 PALAUTORDERA
 
-Pàgina 389 de 612
 
 Gesdalos S.L. Document de seguretat
 
@@ -16713,7 +16393,6 @@ C.22. 20. Relació de processos autoritzats per a accedir a les dades del
 fitxer
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 391 de 612
 
 Gesdatos 3.L - Document de seguretat
 
@@ -16741,7 +16420,6 @@ he l general
 
 AJUNTAMENT MASIA DE CAN RAHULL
 
-Pàgina 390 de 612
 
 Gesdalos S.L. - Document desena
 
@@ -16788,7 +16466,6 @@ passeig Vitamènia 81.
 Els Sistemes d'Informació de l'Ajuntament del.
 Santa Maria Palautordera estan constituits peri
 
-Pàgina 392 de 612
 
 <!-- pàgina 101 -->
 
@@ -16820,7 +16497,6 @@ Servidor d'aplicacions i gastor de BBDD
 
 Servidor gestor de sistema virtual
 
-Pàgina 393 de 612
 
 Gesdatos S.L. - Ogeumant da seguretat,
 
@@ -16912,7 +16588,6 @@ documents, haurà de. consultar dita apartada on obtindrà informació sobre. la
 localització del citat llistat.
 
 C.23.10. Registre de suporés reutilitzats o rebutjats del fitxer
-Pàgina 394 de 612
 
 Gendàtos S.L. - Document de seguretat.
 
@@ -16936,7 +16611,6 @@ Manteniment dels sistemes informàtics. Servidor de
 
 dades i fitxers fora de servel temporalment,
 
-Pàgina 396 de 612
 
 <!-- pàgina 102 -->
 
@@ -16979,7 +16653,6 @@ J- USUARIS CAN RAHULL
 id PALAUTORDERA : ee ó
 4 - LFE CAN RAHULL AJUNTAMENT PALAUTORDERA
 
-Pàgina 397 de 612
 
 Gesdatos S.L. - Documant da ceguretat
 
@@ -17025,7 +16698,6 @@ del fitxer i .
 No s'han registrat accessos a dades a través de xarxes de telecomunicacions a
 aquest fitxar. —
 
-Pàgina 398 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -17052,7 +16724,6 @@ Secretaria / Auxiliar Administrativa :
 
 i AJUNTAMENT MASIA DE CAN RAHULL
 
-Pàgina 400 de 612
 
 <!-- pàgina 103 -->
 
@@ -17200,7 +16871,6 @@ Les seguents aplicacions:
 
 - GIA
 
-Pàgina 405 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -17234,7 +16904,6 @@ Disc dur
 
 Netvvort Attachment Storage (NAS)
 
-Pàgina 407 de 612
 
 Gesdalos S.L - Document de ceguretat
 
@@ -17274,7 +16943,6 @@ fer coples de seguretat diaries de totes i cada una de les
 maquines servidores que resten en el sistema virtual,
 protegint així dades com sistemes operàtius i
 
-Pàgina 406 de 612
 
 Gesdatos S.L. - Documant de seguretat
 
@@ -17361,7 +17029,6 @@ C.24.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer oo.
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 409 de 612
 
 Gesdatos 3.L. - Document de segurètat
 
@@ -17394,7 +17061,6 @@ Maguines PC configurades com a éstacions de treball on
 n'hi han installades les diferents eines que habitualment,
 fan servir els usuaris de la xarxa.
 
-Pàgina 411 de 612
 
 Gesdatos S.L - Document de seguretat
 
@@ -17427,7 +17093,6 @@ dl PALAUTORDERA
 ds
 a passeig
 
-Pàgina 410 de 612
 
 Geedalos S.L. - Document de seguretat
 
@@ -17467,7 +17132,6 @@ C.25.11. Registre d'explotacions internes ordinàries autoritzades del
 fitxer
 No s'han registrat explotacions internes ordinàries autoritzades a aquest fitxer.
 
-Pàgina 412 de 612
 
 <!-- pàgina 106 -->
 
@@ -17514,7 +17178,6 @@ disponibilidad.
 
 Al configuracions, la plataforma virtual dona servei d'alta/.
 
-Pàgina 413 de 612
 
 Gesdatos S.L. . Document de seguretat
 
@@ -17541,7 +17204,6 @@ xi - Escola d'Adults
 
 - Escola D'Adults
 
-Pàgina 415 de 612
 
 Geedatos S.L - Document de seguretat
 
@@ -17582,7 +17244,6 @@ Emmagatzemament de còpies de seguretat secundari (redundant).
 Es treu un Joc de copies de seguretat cap a un altre edifici diferent al
 que ja emmagatzema ta copia principal. diarament.
 
-Pàgina 414 de 612
 
 i
 
@@ -17625,7 +17286,6 @@ il AJUNTAMENT MASIA DE CAN RAHULL
 
 lectura/escritura i
 
-Pàgina 416 de 612
 
 y
 I
@@ -17646,7 +17306,6 @@ C.25.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer h . :
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 417 de 612
 
 Gesdatos 8.L - Document de seguretat
 
@@ -17670,7 +17329,6 @@ sl No
 - USUARIS CAN RAHULL
 - USUARIS TORRE DE SANT JOSEP
 
-Pàgina 419 de 612
 
 Gesdatos S.L. - Document de segurelal
 
@@ -17700,7 +17358,6 @@ Escola d'Adults
 
 J passeig
 
-Pàgina 418 de 612
 
 Gesgalos 8.L. - Document de seguretat,
 
@@ -17750,7 +17407,6 @@ ABSIS
 
 ABSIS REGISTRE E/S
 
-Pàgina 420 de 612
 
 <!-- pàgina 108 -->
 
@@ -17816,7 +17472,6 @@ C.26.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer I
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 423 de 612
 
 Gendatos $.L. - Document de segurelst
 
@@ -17937,7 +17592,6 @@ Na s'han descrit llocs de treball que allotgen a aquest fitxer
 
 l MS OFFICE 1
 
-Pàgina 425 de 612
 
 Gesdalos S.L. - Document da seguretat,
 
@@ -17980,7 +17634,6 @@ Les seguents aplicacions:
 
 - IXION
 
-Pàgina 427 de 612
 
 Geadatos S.L. - Document de seguretat
 
@@ -18014,7 +17667,6 @@ manera que, per a obtenir el listat actualitzat d'entrades i eixides de suports 
 documents, haurà de consultar dita apartada on obtindrà informació sobre la
 localització del citat llistat. .
 
-Pàgina 426 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -18044,7 +17696,6 @@ Sistema Operatiu / Nivell da xarxa
 
 C.27.14. Registre d'informes mensuals del registre d'accessos al fitxer
 
-Pàgina 428 de 612
 
 <!-- pàgina 110 -->
 
@@ -18093,7 +17744,6 @@ di 11 1 març / 2008 05:30
 i D'acces a fitxer
 
 C.27.18. Relació de gestor de ficheros
-Pàgina 431 de 612
 
 Sesdatos S.L. - Document de segurelat
 
@@ -18125,7 +17775,6 @@ osep Mt Tomàs Bernad
 
 Noves Tecnologies / Tècnic auxiliar informàtic
 
-Pàgina 430 de 612
 
 Gesdatos S.L. Document de seguretal
 
@@ -18169,7 +17818,6 @@ Policia Local / Sergent
 
 Torre de Sant Josep
 
-Pàgina 432 de 612
 
 I
 
@@ -18261,7 +17909,6 @@ Torre de Sant Josep
 
 Policia Local ,
 
-Pàgina 435 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -18299,7 +17946,6 @@ Policia Local
 
 lectura/escritura
 
-Pàgina 434 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -18330,7 +17976,6 @@ C.27.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer .
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 436 de 612
 
 <!-- pàgina 112 -->
 
@@ -18374,7 +18019,6 @@ passeig Vitamènia 81.
 
 Gsedalos S.L. - Document de seguretat
 
-Pàgina 437 de 612
 
 Gasdatos S.L. - Document do seguretat
 
@@ -18414,7 +18058,6 @@ No s'han registrat explotacions internes extraordinàries autoritzades a aquest 
 
 C.28.13. Procediments de control d'accés lògic que afecten el fitxer
 
-Pàgina 439 de 612
 
 EE Manuals de ycontingencia en fase de
 desenvolupament í actualització
@@ -18454,7 +18097,6 @@ desconegut
 
 Sí
 
-Pàgina 438 de 612
 
 Gesdalos, S.L - Document de seguretal
 
@@ -18490,7 +18132,6 @@ gi 3 dies
 
 15 caràcters
 
-Pàgina 440 de 612
 
 rei
 
@@ -18536,7 +18177,6 @@ Sí
 -. LFE TORRE SANT JOSEP 0 AJUNTAMENT
 
 PALAUTORDERA .
-Pàgina 441 de 612
 
 Gesdalos S.L - Document de seguretat
 
@@ -18577,7 +18217,6 @@ C.28.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer :
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 443 de 612
 
 Gasdalos S.L. - Documert de seguretat
 
@@ -18639,7 +18278,6 @@ centre de proces de dades (CPD), ubicat a les
 dependencies ds la Tors de Sant Josep,
 passeig Vitamènia 81.
 
-Pàgina 444 de 612
 
 <!-- pàgina 114 -->
 
@@ -18683,7 +18321,6 @@ C.28.6. Aplicacions vinculades al tractament del fitxer
 
 i MS OFFICE
 
-Pàgina 445 de 612
 
 Gesdalos S.L. - Document da seguretat
 
@@ -18720,7 +18357,6 @@ Bdies
 
 6 caràcters
 
-Pàgina 447 de 612
 
 Gesdalos 8.L. - Document de seguretat
 
@@ -18765,7 +18401,6 @@ C.29.12. Registre d'explotacions intsmes extraordinàries del fitxer
 
 No s'han registrat explotacions internes extraordinàries autoritzades. a aquest fitxer.
 
-Pàgina 446 de 612
 
 Geedatos S.L. - Document de seguretat.
 
@@ -18851,7 +18486,6 @@ Noves Ti les / Tècnic auxiliar í
 
 A Opt Informàtic
 
-Pàgina 449 de 612
 
 Gesdatos S.L. - Documert de sí
 
@@ -18905,7 +18539,6 @@ PALAUTORDERA os
 
 di Carme Riera Roca
 
-Pàgina 450 de 612
 
 Gesdalos SL. z Document de seguretat
 
@@ -18942,7 +18575,6 @@ passeig Vitamènia 81.
 
 -Camara de video-vigilancia.
 
-Pàgina 452 de 612
 
 <!-- pàgina 116 -->
 
@@ -18987,7 +18619,6 @@ En l'annex B del present Document de Seguretat, en concrei, en l'apartat
 d'entrades i eixides de suports de l'organització no es realitza a través de l'eina. De
 manera que, per a obtenir el llistat actualitzat d'entrades i eixides de suports i
 
-Pàgina 453 de 612
 
 Gesdatos S.L. - Document de seguratat
 
@@ -19030,7 +18661,6 @@ C.30.15. Procediment de còpies de seguretat relatiu al fitxer i
 
 Còpies de Seguretat 8n disc dur
 
-Pàgina 455 de 612
 
 '
 
@@ -19115,7 +18745,6 @@ Còpies de Seguretat en disc dur
 
 Els fitxers generats de l'estrategia de copies de seguretat queden
 
-Pàgina 456 de 612
 
 '
 
@@ -19160,7 +18789,6 @@ No s'ha identificat algun gestor de ficheros per a aquest fitxer.
 
 C.30.19. Relació d'usuaris del fitxer
 
-Pàgina 457 de 612
 
 Gesdalos 8.L. - Document de soguratat
 
@@ -19204,7 +18832,6 @@ passeig Vitamènia 81.
 
 ULFE TORRE SANT JOSEP AJUNTAMENT Li
 
-Pàgina 459 de 612
 
 Gesdalos S.L. - Documert de seguretat,
 
@@ -19231,7 +18858,6 @@ C.30.20. Relació de processos autoritzats per a accedir a les dades del
 fitxer
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 458 de 612
 
 Gesdales S.L. - Document de seguretat
 
@@ -19274,7 +18900,6 @@ C.31.6. Aplicacions vinculades al tractament del fitxer
 
 MS OFFICE
 
-Pàgina 460 de 612
 
 <!-- pàgina 118 -->
 
@@ -19308,7 +18933,6 @@ sí
 - USUARIS TORRE DE SANT JOSEP
 
 C.31.7. Relació de tractaments fora dels locals realitzats aj fitxer
-Pàgina 461 de 612
 
 Gesdalos S.L. - Document de seguretat
 
@@ -19331,7 +18955,6 @@ Sistama Operatiu / Nivell de xarxa
 — 13 reintents
 
 C.31.14. Registre d'informes mensuals del registre d'accessos al fitxer
-Pàgina 463 de 612
 
 Geedatos S.L. - Document de geguretet
 
@@ -19384,7 +19007,6 @@ Les seguents aplicacions:
 
 d- GESTOR EXPEDIENTS
 
-Pàgina 462 de 612
 
 Gesdatas S.L - Document de seguretat
 
@@ -19427,7 +19049,6 @@ individualment. Es fa servir el aplicatiu BACRUP EXEC
 
 SYSTEM RECOVERY FOR SERVERS, que crea una
 
-Pàgina 464 de 612
 
 <!-- pàgina 119 -->
 
@@ -19554,7 +19175,6 @@ CIRCUNSTANCIAS SOCIALES,
 
 responsable :
 
-Pàgina 469 de 612
 
 Gesgdalos S.L. - Document de eegurelat
 
@@ -19591,7 +19211,6 @@ No s'han registrat explotacions intemes extraordinàries autoritzades a aquest f
 
 C.32.13. Procediments de control d'accés lògic que afecten el fitxer
 
-Pàgina 471 de 612
 
 Gasdalos S.L - Document de seguretat.
 
@@ -19622,7 +19241,6 @@ i n'hi han instal: tades les diferents eines que habitualment,
 
 él desconegut
 
-Pàgina 470 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -19654,7 +19272,6 @@ C.32.15. Procediment de còpies de seguretat relatiu al fitxer
 
 Extemalitzat
 
-Pàgina 472 de 612
 
 <!-- pàgina 121 -->
 
@@ -19693,7 +19310,6 @@ C.32.19.1. Perfils d'usuari '
 No s'han identificat perfils d'usuari per a aquest fitxer
 
 C.32.19.2. Usuaris interns
-Pàgina 473 de 612
 
 Gosdatos S.L. - Document da seguretat
 
@@ -19738,7 +19354,6 @@ No s'han identificat usuaris per a aquest fitxer.
 fitxer
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 474 de 612
 
 Gesdatos S.L - Document de asguretat
 
@@ -19782,7 +19397,6 @@ manera que, per a obtenir el llistat actualitzat d'entrades i eixides de suports
 documents, haurà de consultar dita apartada on obtindrà informació sobre la
 localització del citat llistat. i ol
 
-Pàgina 476 de 612
 
 <!-- pàgina 122 -->
 
@@ -19818,7 +19432,6 @@ I Les seguents aplicacions:
 
 5 reintents
 
-Pàgina 477 de 612
 
 Gesdatos S.L - Document de seguretat
 
@@ -19853,7 +19466,6 @@ C.33.20. Relació de processos autoritzats per a accedir a les dades del .
 fitxer .
 No s'han identificat processos autoritzats per a aquest fitxer.
 
-Pàgina 479 de 612
 
 Saegdatos S.L. - Documant de seguretat
 
@@ -19877,7 +19489,6 @@ No s'han declarat usuaris que acces uesta còpia.
 C.33.16. Registre d'accessos a través de xarxes de telecomunicacions
 del fitxer .
 
-Pàgina 478 de 612
 
 Sesdatos S.L. - Document de segurelat
 
@@ -19892,7 +19503,6 @@ La localització del Encarregat del Tractament es la seguent:
 
 diputacio.benQdiba.es
 
-Pàgina 480 de 612
 
 ad
 
@@ -19949,7 +19559,6 @@ desenvolupament i actualització
 
 , D.1.3. Suports i documents del fitxer
 
-Pàgina 481 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -19994,7 +19603,6 @@ Policia Local Agent de polícia
 
 Policia Local
 
-Pàgina 483 de 612
 
 Geedalos S.L. - Documert de seguretat
 
@@ -20038,7 +19646,6 @@ No s'han registrat explotacions intemes extraordinàries autoritzades a aquest f
 
 No s'han registrat incidències d'accés relatives a aquest fitxer
 
-Pàgina 482 de 612
 
 4 lectura/escriptura
 
@@ -20080,7 +19687,6 @@ Lidia Auladell Lobato
 
 cl Policia Local Agent de Policia
 
-Pàgina 484 de 612
 
 <!-- pàgina 124 -->
 
@@ -20128,7 +19734,6 @@ lectura/escriptura
 
 Sergi Ortiz Panlagua
 
-Pàgina 485 de 612
 
 Gesdatoe S.L - Document de seguretat
 
@@ -20145,7 +19750,6 @@ I informació/registre ADMINISTRATIVA DE L'OAC
 D.1.12.3. Usuaris extems
 No s'han identificat usuaris per a aquest fitxer.
 
-Pàgina 487 de 612
 
 Gesdatog S.L, - Document de seguretat
 
@@ -20235,7 +19839,6 @@ Manuals de ycontingencia en fase de
 
 jupamenti ac ió
 
-Pàgina 488 de 612
 
 etat
 
@@ -20293,7 +19896,6 @@ No s'han registrat incidències d'accés relatives a aquest fitxer
 D.2.10. Registre d'incidències relatives al fitxer i i
 No s'han registrat incidències d'accés relatives a aquest fítxer h
 
-Pàgina 489 de 612
 
 Besdatos S.L. - Document da seguretat
 7
@@ -20328,7 +19930,6 @@ desenvolupament i actualització
 
 D.3.3. Suports i documents del fitxer
 
-Pàgina 491 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -20351,7 +19952,6 @@ lecturafescriptura
 D.2.12.3. Usuaris externs
 No s'han identificat usuaris par a aquest fitxer.
 
-Pàgina 490 de 612
 
 Gesdalos S.L. - Document de segurelat
 
@@ -20396,7 +19996,6 @@ D.3.9. Registre d'informes mensuals del registre d'accessos al fitxer
 
 D.3.10. Registre d'incidències relatives al fitxer
 No s'han registrat incidències d'accés relatives a aquest fitxer
-Pàgina 492 de 612
 
 <!-- pàgina 126 -->
 
@@ -20415,7 +20014,6 @@ D.3.12.2. Usuaris interns
 D.3.12.3. Usuaris externs
 No s'han identificat usuaris per a aquest fitxer.
 
-Pàgina 493 de 612
 
 Gesdalos S.L. - Document de segurelat
 
@@ -20525,7 +20123,6 @@ il Abigail Carrasco Garcia
 
 El Cultura i Juventut Dinamitzadora
 
-Pàgina 496 de 612
 
 mm q
 
@@ -20547,7 +20144,6 @@ No s'han identificat usuaris per a aquest fitxer.
 '
 '
 
-Pàgina 497 de 612
 
 'Gendatos S.L - Document de seguratat Ll
 
@@ -20582,7 +20178,6 @@ documents, haurà de -consultar dita apartada on obtindrà informació sobre.ta
 
 tocalització del citat llistat.
 
-Pàgina 499 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -20616,7 +20211,6 @@ nfraestructura informàtica
 ti Manuals de —contingencia en fase de
 3 desenvolupament i actualització
 
-Pàgina 498 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -20652,7 +20246,6 @@ CULTURA i JUVENTUT
 
 Abigail Carrasco Garcia
 
-Pàgina 500 de 612
 
 <!-- pàgina 128 -->
 
@@ -20667,7 +20260,6 @@ lectura/escriptura
 D.5.12.3. Usuaris externs '
 No s'han identificat usuaris per a aquest fitxer.
 
-Pàgina 501 de 612
 
 D.6.3. Suports i documents del fitxer
 
@@ -20742,7 +20334,6 @@ Porta tancada amb ctau
 ÍManuals de contingencia. en fase de
 desenvolupament i actualització
 
-Pàgina 502 de 612
 
 Geedatos S.L. - Document de seguretat
 
@@ -20777,7 +20368,6 @@ Tresoreriafintervenció Tècnica de gestió i intervenció
 
 lectura/escriptura
 
-Pàgina 504 de 612
 
 <!-- pàgina 129 -->
 
@@ -20979,7 +20569,6 @@ di lectura"
 D.8.12.3. Usuaris extems
 No s'han identificat usuaris per a aquest fitxer.
 
-Pàgina 511 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -21026,7 +20615,6 @@ D.8.10. Registre d' incidències relatives al fitxer
 
 No s'han registrat incid d'accés relatives a aquest fitxer
 
-Pàgina 510 de 612
 
 Sesdatos S.L. - Documant de seguratat
 
@@ -21076,7 +20664,6 @@ desenvolupament i actualització
 
 LFE Masia de Can Balmes
 
-Pàgina 512 de 612
 
 L
 
@@ -21122,7 +20709,6 @@ d'entrades i eixides de suports de l'organització no es realitza a través de l
 manera que, per a obtenir el llistat actualitzat d'entrades i eixides de suports i
 documents, haurà de consultar dita apartada on obtindrà informació sobre la
 
-Pàgina 513 de 612
 
 Gaesdalos S.L. - Document de seguretat
 
@@ -21158,7 +20744,6 @@ Ra un conjunt determinat de servidors ubicats en el
 El dependencies de la Torre de Sant Josep,
 passeig Vitamènia 81.
 
-Pàgina 515 de 612
 
 Geedatos S.L. - Document de seguretat
 localització del citat llistat.
@@ -21192,7 +20777,6 @@ informació/registre Auxiliar administrativa
 D.9.12.3. Usuaris externs
 No s'han identificat usuaris per a aquest fitxer.
 
-Pàgina 514 de 612
 
 Gasdatos 8 L. - Document de seguralat
 
@@ -21239,7 +20823,6 @@ Clau
 
 LFE CAN RAHULL AJUNTAMENT. PALAUTORDERA
 
-Pàgina 516 de 612
 
 <!-- pàgina 132 -->
 
@@ -21285,7 +20868,6 @@ D.10.12. Relació d'usuaris del fitxer
 
 D.10.12.1. Perfils d'usuari
 
-Pàgina 517 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -21323,7 +20905,6 @@ Policia Local Agent de Policia
 
 Policia Local
 
-Pàgina 519 de 612
 
 Gesdatos S.L. - Dociment de eegurelat
 
@@ -21351,7 +20932,6 @@ Policia Local
 
 lldefonso Rubio Aguayo
 
-Pàgina 518 de 612
 
 Gasdatos S.L. - Document de segurelat
 
@@ -21384,7 +20964,6 @@ Policia Local .
 
 lectura
 
-Pàgina 520 de 612
 
 <!-- pàgina 133 -->
 
@@ -21420,7 +20999,6 @@ lectura
 
 Margarita Boada Peruchet
 
-Pàgina 521 de 612
 
 Gesdatos S.L. - Document de seguretat -
 D.11. Dades del fitxer SERVEIS D'ATENCIÓ AL CIUTADÀ
@@ -21457,7 +21035,6 @@ desenvolupament i actualització
 
 D.11.3. Suports i documents del fitxer
 
-Pàgina 523 de 612
 
 Geadatos S.L. - Document de seguretat
 
@@ -21472,7 +21049,6 @@ A lectura/escriptura
 D.10.12.3. Usuaris extems
 No s'han identificat usuaris per a aquest fitxer,
 
-Pàgina 522 de 612
 
 Gesdatos 8.L - Document de segurelat
 
@@ -21512,7 +21088,6 @@ No s'han registrat explotacions internes extraordinàries autoritzades a aquest 
 D.11.9. Registre d'informes mensuals del registre d'accessos al fitxer
 No s'han registrat incidències d'accés relatives a aquest fitxer
 
-Pàgina 524 de 612
 
 <!-- pàgina 134 -->
 
@@ -21549,7 +21124,6 @@ lectura/escriptura
 D.11.12.3. Usuaris externs
 No s'han identificat usuaris per a aquest fitxer.
 
-Pàgina 525 de 612
 
 Gesdalos S.L. - Documant da seguretal
 
@@ -21627,7 +21201,6 @@ Porta tancada amb clau
 él Manuals de —contingencia en fase de
 4 desenvolupament i actualització
 
-Pàgina 526 de 612
 
 Sesdatos S.L - Document de seguretat
 
@@ -21670,7 +21243,6 @@ il urbanisme ARQUITECTE TÈCNICA
 
 lectura/escriptura
 
-Pàgina 528 de 612
 
 La:
 
@@ -21710,7 +21282,6 @@ lectura/escriptura
 D.12.12.3. Usuaris extems
 No s'han identificat usuaris per a aquest fitxer.
 
-Pàgina 529 de 612
 
 Gesdatos S.L. - Document da seguretat
 
@@ -21752,7 +21323,6 @@ No s'han registrat explotacions intemes extraordinàries autoritzades a aquest f
 D.13.9. Registre d'informes mensuals del registre d'accessos al fitxer
 No s'han registrat incidències d'accés relatives d aquest fitxer
 
-Pàgina 531 de 612
 
 Gesdalos S.L - Document da seguretat
 
@@ -21788,7 +21358,6 @@ desenvolupament i-actualització
 
 D.13.3. Suports i documents del fitxer
 
-Pàgina 530 de 612
 
 Gestatos S.L - Document de soguretat
 
@@ -21815,7 +21384,6 @@ leciura/escriptura
 D.13.12.3. Usuaris externs
 No s'han identificat usuaris per a aquest fitxer.
 
-Pàgina 532 de 612
 
 <!-- pàgina 136 -->
 
@@ -21900,7 +21468,6 @@ urbanisme ADMINISTRATIVA D'URBANISME
 
 il lectura/escriptura
 
-Pàgina 535 de 612
 
 Gesdatos S.L - Document de segurelat
 
@@ -21943,7 +21510,6 @@ No s'han registrat explotacions internes extraordinàries autoritzades a aquest 
 D.14.9. Registre d'informes mensuals del registre d'accessos al fitxer
 No s'han registrat incidències d'accés relatives a aquest fitxer
 
-Pàgina 534 de 612
 
 " Gesdalos S.L. - Documant de sapuralat
 
@@ -21954,7 +21520,6 @@ urbanisme Administrativa d'activitats
 D.14.12.3. Usuaris externs
 No s'han identificat usuaris per a aquest fitxer.
 
-Pàgina 536 de 612
 
 <!-- pàgina 137 -->
 
@@ -21999,7 +21564,6 @@ Porta tancada amb clau
 Manuals de vcontingencia en fase de
 desenvolupament i actualització os
 
-Pàgina 537 de 612
 
 Gesdatos S.L - Document de seguralat
 
@@ -22027,7 +21591,6 @@ recursos humans Tècnica de recursos humans
 D.15.12.3. Usuaris externs
 No s'han identificat usuaris per a aquest fitxer.
 
-Pàgina 539 de 612
 
 Gasdatòs S.L - Documart de seguretat
 
@@ -22068,7 +21631,6 @@ L)
 D.15.9. Registre d'informes mensuals del registre d'accessos al fitxer
 No s'han registrat incidències d'accés relatives a aquest fitxer -
 
-Pàgina 538 de 612
 
 Gaedatos S.L. - Document de seguratal.
 
@@ -22099,7 +21661,6 @@ i Porta tancada amb clau
 Manuals de ycontingencia en fase de
 desenvolupament i actualització
 
-Pàgina 540 de 612
 
 si
 
@@ -22149,7 +21710,6 @@ No s'han registrat incidències d'accés relatives a aquest fitxer
 D:16.19. Registre d'incidències relatives al fitxer .
 No s'han registrat incidències d'accés relatives.a aquest fitxer .
 
-Pàgina 541 de 612
 
 Gesdatos S.L. - Documert da sogre
 
@@ -22181,7 +21741,6 @@ desenvolupament i actualització
 
 D.17.3. Suports i documents del fitxer
 
-Pàgina 543 de 612
 
 Sesdatos S.L. - Documeni de seguretat
 
@@ -22216,7 +21775,6 @@ El lectura/escriptura
 D.18.12.3. Usuaris externs
 No s'han identificat usuaris per a aquest fitxer.
 
-Pàgina 542 de 612
 
 Sesdalos S.L. - Document de segurelat
 
@@ -22252,7 +21810,6 @@ No s'han registrat explotacions interes extraordinàries autoritzades a aquest f
 D.17.9. Registre d'informes mensuals del registre d'accessos al fitxer
 Na s'han registrat incidències d'accés relatives a aquest fitxer
 
-Pàgina 544 de 612
 
 ——
 
@@ -22294,7 +21851,6 @@ David Prats Pastor
 
 Policia Local Agent de policia
 
-Pàgina 545 de 612
 
 Gesdalos S.L. - Oocumert de seguretat
 
@@ -22344,7 +21900,6 @@ d lectura/escriptura
 
 Sergi Ortiz Paniagua
 
-Pàgina 547 de 612
 
 Gesdatos S.L. - Document de seguretet
 
@@ -22427,7 +21982,6 @@ lecturafescriptura
 D.17.12.3. Usuaris externs
 No s'han identificat usuaris per a aquest fitxer.
 
-Pàgina 549 de 612
 
 Gesdatos S.L. - Document de segurelat
 
@@ -22464,7 +22018,6 @@ documents, haurà de consultar dita apartada on obtindrà informació sobre la
 
 localització del citat llistat.
 
-Pàgina 551 de 612
 
 4
 
@@ -22494,7 +22047,6 @@ i Despatx ubicat a l'edifici de l'Escola Font Martina
 professorat de l'Escola d'Adults
 
 LFE CAN RAHULL AJUNTAMENT
-Pàgina 550 de 612
 
 D.18.6. Registre d'entrades de suports de dades del fitxer
 
@@ -22539,7 +22091,6 @@ lectura/ascriptura
 D.18.12:3. Usuaris externs
 No s'han identificat usuaris per a aquest fitxer.
 
-Pàgina 532 de 612
 
 cd
 
@@ -22590,7 +22141,6 @@ i centre de proces de dades (CPD), ubicat a les
 dependencies de la Torre de Sant Josep,
 ii passeig Vitamènia 81.
 
-Pàgina 553 de 612
 
 Gesdalos S.L. - Document de seguretat
 
@@ -22637,7 +22187,6 @@ D.19.12.1. Perfils d'usuari
 
 Policia Local
 
-Pàgina 555 de 612
 
 EE Manuals de ycontingencia en fase de
 i desenvolupament i actualització
@@ -22675,7 +22224,6 @@ l Policia Local Caporal
 
 Policia Local
 
-Pàgina 356 de 612
 
 <!-- pàgina 142 -->
 
@@ -22724,7 +22272,6 @@ Policia Local :
 
 lectura/escriptura
 
-Pàgina 557 de 612
 
 Gesdatos S.L. - Document de seg urelat
 
@@ -22761,7 +22308,6 @@ lectura/escriptura
 D.19:12.3. Usuaris extems QS
 No s'han identificat usuaris per 8 aquest fitxer.
 
-Pàgina 559 de 612
 
 Gèsdalos S.L. - Documant de eeguretal
 
@@ -22815,7 +22361,6 @@ l Policia Lacal
 
 lectura/escriptura
 
-Pàgina 558 de 612
 
 Geedatos S.L. L Document de seguretat
 D.20. Dades del fitxer PROMOCIÓ ECONÒMICA
@@ -22854,7 +22399,6 @@ Manuals de ycontingencia' en fase de
 
 D.20:3. Suports i documents del fitxer
 
-Pàgina 560 de 612
 
 rr
 
@@ -22910,7 +22454,6 @@ No s'han registrat explotacions intemes extraordinàries autoritzades a aquest f
 D.20.9. Registre d' informes mensuals del registre d'accessos al fitxer
 No s'han registrat incidències d'accés relatives a 8 aquest fitxer
 
-Pàgina 561 de 612
 
 Gesdatos S.L - ue
 
@@ -22947,7 +22490,6 @@ infraestructura informàtica
 Manuals de 'contingencia en fase de
 desenvolupament í actualització
 
-Pàgina 563 de 612
 
 Gesdatos 3.L. - Document de eeguretal
 
@@ -22972,7 +22514,6 @@ No s'han identificat usuaris per a aquest fitxer.
 D.20.12.3. Usuaris externs
 No s'han identificat usuaris per a aquest fitxer.
 
-Pàgina 562 de 612
 
 Gesdatos S.L. - Document de seguretat
 
@@ -23008,7 +22549,6 @@ No s'han registrat explotacions intemes extraordinàries autoritzades a aquest f
 D.21.9. Registre d'informes mensuals del registre d'accessos al-fitxer
 No s'han registrat incidències d'accés relatives a aquest fitxer
 
-Pàgina 564 de 612
 
 <!-- pàgina 144 -->
 
@@ -23126,7 +22666,6 @@ Porta tancada amb clau
 El Manuals de contingencia en fase de
 desenvolupament i actualització
 
-Pàgina 566 de 612
 
 Gesdalos S.L. - Document de seguretat
 
@@ -23157,7 +22696,6 @@ recursos humans Tècnica de recursas humans
 D.22.12.3. Usuaris externs
 No-s'han identificat usuaris per a aquest fitxer.
 
-Pàgina 568 de 612
 
 De
 
@@ -23238,7 +22776,6 @@ lectura/escriptura
 D.23.12.3. Usuaris externs
 No s'han identificat usuaris per a aquest fitxer.
 
-Pàgina 571 de 612
 
 Gesdatos 8.1. - Document de seguretat
 
@@ -23274,7 +22811,6 @@ D.23.9. Registre d'informes mensuals del registre d'accessos al fitxer
 
 D.23.10. Registre d'incidències relatives al fitxer
 No s'han regi incidències d'accés relatives a aquest fitxer
-Pàgina 570 de 612
 
 Gesdatos S.L. - Documant de geguretat
 D.24. Dades del fitxer SERVEIS SOCIALS
@@ -23312,7 +22848,6 @@ centre de proces de dades (CPD),. ubicat a les
 il dependencies de la Torre .de Sant Josep,
 passeig Vitamènia 81. .
 
-Pàgina 572 de 612
 
 <!-- pàgina 146 -->
 
@@ -23476,7 +23011,6 @@ localització det citat llistat.
 D.25.7. Registre d'explotacions internes ordinàries autoritzades del fitxer
 No s'han registrat explotacions intemes ordinàries autoritzades a aquest fitxer.
 
-Pàgina 377 de 612
 
 Gesdatos S.L. - Document de segurelat
 
@@ -23502,7 +23036,6 @@ ET EEES Te
 
 diputacio. bengdita. 88
 
-Pàgina 579 de 612
 
 Sesdatos S.L. - Oocument de seguretat
 
@@ -23535,7 +23068,6 @@ lectura/escriptura
 
 No s'han identificat usuaris.per a aquest fitxer.
 
-Pàgina 578 de 612
 
 Sasdatos S.L. - Document de seguretat
 
@@ -23549,7 +23081,6 @@ EA LETE
 Autorització del responsable del fitxer o responsable de seguretat o, sí és el
 cas, gestor del fitxer concret
 
-Pàgina 580 de 612
 
 <!-- pàgina 148 -->
 
@@ -23560,7 +23091,6 @@ E.2. Model d'autorització d'eixides de suports/dades
 Firma del responsable de sèguretat competent o, si és el cas del gestor del
 fitxer concret que autoritza l'eixida :
 
-Pàgina 581 de 612
 
 Sesdalos S.L - Document de seguretat
 
@@ -23571,7 +23101,6 @@ cas del gestor del fitxer concret
 
 Autorització det responsable del fitxer o responsable de seguretat o, si és el
 
-Pàgina 583 de 612
 
 Gesdatos S.L. - Doctmèni deosgureta
 E.3. Model d'autorització d'entrades de suports/dades
@@ -23589,7 +23118,6 @@ dades reals
 Autorització del r sp ble del fitxer o responsable de seguretat o, si és el
 cas del gestor del fitxer concret
 
-Pàgina 584 de 612
 
 4
 ma nt
@@ -23623,7 +23151,6 @@ Gosdatos S.L. - Document de seguretat
 
 E.6. Model de notificació d'incidències del nivell bàsic.
 
-Pàgina 585 de 612
 
 Gesdatos S.L. - Document de gaguretat
 
@@ -23639,7 +23166,6 @@ El. Model de notificació d'incidències del nivell mitjà / alt
 
 A ització del Resp ble de seguretat
 
-Pàgina 586 de 612
 
 E.8. Model d'autorització de la recuperació de dades
 AUTORITZACIÓ DE LA RECUPERACIÓ DE DADES
@@ -23652,7 +23178,6 @@ recuperació.
 
 Signat
 
-Pàgina 588 de 612
 
 <!-- pàgina 150 -->
 
@@ -23707,7 +23232,6 @@ per a adoptar les mesures oportunes sobre el mateix.
 6.Unicament lés persones autoritzades en un llistat d'accessos podran introduir,
 modificar o anul-lar les dades contingudes en els fitxers o documents objecte de
 
-Pàgina 589 de 612
 
 Gesdatos S.L. - Document de seguratal
 
@@ -23755,7 +23279,6 @@ relació laboral amb l'organització.
 2. Guardar tots els suports físics i/o documents que continguen informació amb
 dades de caràcter personal en un lloc segur, quan estos no siguen usats,
 
-Pàgina 591 de 612
 
 Gasdatos S.L. Document de seguretat
 
@@ -23807,7 +23330,6 @@ Seguretat competent.
 C.Buriar les mesures de -seguretat establides en el sisteme informàtic, intentant
 accedir a fitxers o programes l'accés del qual no li haja sigut permés. .
 
-Pàgina 590 de 612
 
 Gasdatos S.L - Document de seguretat
 
@@ -23867,7 +23389,6 @@ seguretat que els corresponguen.
 .excepte autorització expressa del Responsable de Seguretat que tinga assignada
 
 esta tasca. En tot cas, este enviament únicament podrà realitzar-se si s'adopten els
-Pàgina 592 de 612
 
 <!-- pàgina 151 -->
 
@@ -23934,7 +23455,6 @@ dels locals de la mateixa, sense autorització prèvia del Responsable de Segure
 En el supòsit d'existir trasllat o distribució de suports i documents es realitzarà xifrant
 les dites dades, o per mitjà d'un altre r i que impedis l'accés o
 
-Pàgina 593 de 612
 
 Seedalos S.L - Document de seguretat
 
@@ -23990,7 +23510,6 @@ particularmente fuera de la jornada laboral.
 protegidos impresos en la bandeja de salida de la impresora.
 
 8. Únicamente las personas autorizadas para ello en el listado de accesos
-Pàgina 595 de 612
 
 Gesdalos S.L - Document de segurelat
 
@@ -24046,7 +23565,6 @@ Seguretat que tinga assignada esta tasca, instal-lar qualsevol tipus de programe
 informàtics o dispósitius ni en els servidors centrals ni en l'ordinador emprat en el lloc
 de treball.
 
-Pàgina 594 de 612
 
 Gesdatos S.L - Document da seguretat
 
@@ -24071,5 +23589,4 @@ fitxer.
 Tot això declare davall la meua respor litat, a a de
 del
 
-Pàgina 596 de 612
 

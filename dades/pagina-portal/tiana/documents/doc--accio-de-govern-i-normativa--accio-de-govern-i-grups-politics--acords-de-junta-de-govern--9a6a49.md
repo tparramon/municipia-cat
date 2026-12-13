@@ -46,7 +46,6 @@ JGL140421
 
 <!-- pàgina 2 -->
 
-JGL140421 
 
 # **<mark>2.- DESPESES, PAGAMENTS I EXACCIONS.</mark>** 
 
@@ -68,7 +67,6 @@ Els membres de la Junta de Govern local acorden per unanimitat la incoació de l
 
 <!-- pàgina 3 -->
 
-JGL140421 
 
 <mark>extraordinaris, quilometratges  i altres) per incloure a la nòmina del mes d'abril, que han estat autoritzades per un total de 967,97 euros. (Exp. 1063/21)</mark> 
 
@@ -95,7 +93,6 @@ JGL140421
 
 <!-- pàgina 4 -->
 
-JGL140421 
 
 <mark>de la Mercè, xxx, treballs consistents en la reparació del bany i parquet de l'habitació principal per afectacions pluvials.</mark> 
 
@@ -125,7 +122,6 @@ JGL140421
 
 <!-- pàgina 5 -->
 
-JGL140421 
 
 <mark>- 19,90 euros per l'import de la taxa per l'expedició de llicències d'obres (tarifa mínima).</mark> 
 
@@ -189,7 +185,6 @@ JGL140421
 
 <!-- pàgina 7 -->
 
-JGL140421 
 
 <mark>S’adjunten com annex les fitxes descriptives de cada actuació i els certificats de disponibilitat i compatibilitat de terrenys.</mark> 
 
@@ -219,7 +214,6 @@ Atès que segon resulta de l’informe tècnic  que consta a l’expedient resta
 
 <!-- pàgina 8 -->
 
-JGL140421 
 
 <mark>disseny de material per a la difusió i divulgació d'activitats de les diferents regidories de l'Ajuntament ,  i atès que no s’altera el seu objecte per evitar l’aplicació de les regles generals de contractació , s’acorda:</mark> 
 

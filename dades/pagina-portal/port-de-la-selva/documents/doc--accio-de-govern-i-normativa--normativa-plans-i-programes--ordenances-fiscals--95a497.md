@@ -98,7 +98,6 @@ La declaració d’especial interès o utilitat municipal correspondrà al Ple d
 
 3. Es concedirà una bonificació del 90 per cent de la quota de l’impost a favor de les construccions, instal·lacions i obres que afavoreixin les condicions d’accessibilitat i habitabilitat dels discapacitats. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 3 -->
 
@@ -141,7 +140,6 @@ El tipus de gravamen serà del 2,93 per 100.
 
 2. El sol·licitant d’una llicència o la persona que presenti una declaració responsable o una comunicació prèvia per a realitzar les construccions, instal·lacions o obres que constitueixen el fet imposable de l’impost haurà de presentar en el moment de la sol·licitud o juntament amb la declaració responsable o la 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 4 -->
 
@@ -171,7 +169,6 @@ A aquests efectes, la data de finalització de les construccions, instal·lacion
 
 En el cas que de la liquidació resultés un import a retornar, s’ordenarà la devolució en el termini previst a l’article 31 de la Llei general tributària. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 5 -->
 
@@ -207,7 +204,6 @@ La fórmula que s’ha d’aplicar per a calcular la base imposable, que s’ass
 
 A aquests efectes, cada mòdul de referència concret es calcula de la manera següent: 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 6 -->
 
@@ -264,7 +260,6 @@ NOTA: Aquests coeficients no cal que siguin multiplicadors dels de nova planta.
 |- Hotels de 5 estrelles. Museus.Sales de|3,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 7 -->
 
@@ -282,7 +277,6 @@ Pr = V × Mb × Ct × Cu
 
 Definicions: 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 8 -->
 
@@ -315,5 +309,4 @@ Pr: Pressupost de referència, que serà la suma de les valoracions parcials.
 |- Altures demés de10metres.|0,15|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 

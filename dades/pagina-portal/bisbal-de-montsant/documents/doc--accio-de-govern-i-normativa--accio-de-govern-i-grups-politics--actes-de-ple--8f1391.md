@@ -82,7 +82,6 @@ Atès que la redacció del Pla abans esmentat obliga a desenvolupar un conjunt d
 El present Pla de Prevenció d’Incendis (d’ara en endavant PPI) es basa en el Decret 64/1995, de 7 de març, a l’article 17.3 estableix que les entitats locals situades zones d’alt risc d’incendis forestals han de disposar d’un pla de prevenció d’incendis forestal. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 24/02/2023 a les 13:02:37 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 27/02/2023 a les 12:10:21
 ```
 
@@ -131,7 +130,6 @@ La Sra. Alcaldesa presenta als reunits la següent proposta d' acord:
 " En data 9 de juny de 2022 per decret d' alcaldia es va acordar l' adhesió de La Bisbal de Falset com a territori d' actuació del programa Leader per al període 2023-2027 atès que en un principi era competencia d' alcaldia acordar l' adhesió en un primer moment. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 24/02/2023 a les 13:02:37 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 27/02/2023 a les 12:10:21
 ```
 
@@ -166,7 +164,6 @@ Donar compte del decret de data 9 de juny de 2022 i acordar l' adhesió del muni
 ## Per majoria 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 24/02/2023 a les 13:02:37 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 27/02/2023 a les 12:10:21
 ```
 
@@ -209,7 +206,6 @@ Consta en l’expedient l’informe d’Intervenció de projecte de pressupost d
 3.  Informe econòmic financer, en el que s’exposen les bases utilitzades per l’avaluació dels ingressos i de les operacions de crèdit previstes, la suficiència dels crèdits per atendre el compliment de les obligacions exigibles i les despeses de funcionament dels serveis i, en conseqüència l’efectiva anivellació del pressupost 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 24/02/2023 a les 13:02:37 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 27/02/2023 a les 12:10:21
 ```
 
@@ -242,7 +238,6 @@ g) Un informe econòmic-financer, en el qual s'exposin les bases utilitzades per
 3. L’article 168.4 del RD 2/2004, de 5 de març, pel qual s’aprova el TRLRHL  disposa que sobre la base dels pressupostos i estats de previsió de l’entitat local, organismes autònoms, el president de l'entitat formarà el pressupost general i el remetrà, informat per la Intervenció i amb els annexos i documentació complementària detallats en l'apartat 1 de l'article 166 i en el present article, al Ple de la corporació abans del dia 15 d'octubre per la seva aprovació, esmena o devolució. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 24/02/2023 a les 13:02:37 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 27/02/2023 a les 12:10:21
 ```
 
@@ -277,7 +272,6 @@ La plantilla de personal és, la relació detallada per cossos, escales, subesca
 L’Annex de personal forma part del Pressupost de la Corporació local en compliment de l’art. 168 del Reial decret legislatiu 2/2004, de 5 de març, pel que s’aprova el Text refós de la Llei reguladora de les Hisendes locals i l’art. 26 del Decret 214/1990, de 30 de juliol, pel qual s’ aprova el Reglament de personal al servei de les entitats locals. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 24/02/2023 a les 13:02:37 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 27/02/2023 a les 12:10:21
 ```
 
@@ -314,7 +308,6 @@ L’òrgan competent per l’aprovació del pressupost, així com l’aprovació
 L’aprovació inicial del pressupost general es considerarà definitiva si no es produeixen reclamacions en contra durant el termini d’exposició pública, i entrarà en vigor en l’exercici a qual es refereix. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 24/02/2023 a les 13:02:37 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 27/02/2023 a les 12:10:21
 ```
 
@@ -349,7 +342,6 @@ Per majoria dels vots
 4. La Presidència ha aprovat el Pla d’acció a dur a terme durant l’exercici 2022 per a esmenar les deficiències derivades de l’informe resum de control intern de l’exercici 2021. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 24/02/2023 a les 13:02:37 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 27/02/2023 a les 12:10:21
 ```
 
@@ -394,7 +386,6 @@ El Pla d’acció s’ha de formular en el termini màxim de tres mesos des de l
 1. En compliment del que es disposa en els apartats 1 i 2 de l’esmentat art. 38 del RCI, l'Alcalde ha elaborat i formalitzat el Pla d'Acció, que se sotmet a aquesta Intervenció perquè valori la seva adequació per a solucionar les deficiències assenyalades i en el seu cas els resultats obtinguts, i informe al Ple sobre la situació de la correcció de les febleses posades de manifest en l'exercici del control intern, permetent així que el Ple realitzi un seguiment periòdic de les mesures correctores implantades per a la millora de les gestió econòmic financera (art. 38.3 RCI). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 24/02/2023 a les 13:02:37 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 27/02/2023 a les 12:10:21
 ```
 
@@ -431,7 +422,6 @@ Alcalde
 Helena Masegosa Marin Emilia Busquets Canal 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```

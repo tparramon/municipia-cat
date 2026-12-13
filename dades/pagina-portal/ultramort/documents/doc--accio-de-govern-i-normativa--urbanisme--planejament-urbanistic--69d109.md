@@ -72,9 +72,7 @@ http://www.gencat.cat/dogc
 
 2/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 7252 - 22.11.2016 
 
 CVE-DOGC-A-16321063-2016 
 
@@ -106,19 +104,14 @@ Normativa_cat.pdf
 
 (16.321.063) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 7252 - 22.11.2016 
 
 CVE-DOGC-A-16321063-2016 
 
@@ -152,19 +145,14 @@ Amb les dades exposades, la superfície construïda total màxima que admet el P
 
 1 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 7252 - 22.11.2016 
 
 #### CVE-DOGC-A-16321063-2016 
 
@@ -186,9 +174,6 @@ La regulació d’usos s’ajustarà a les prescripcions següents:
 
 2 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 

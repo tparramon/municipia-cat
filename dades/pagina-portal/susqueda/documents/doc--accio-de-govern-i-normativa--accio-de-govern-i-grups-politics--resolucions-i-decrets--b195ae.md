@@ -57,7 +57,6 @@ Anualitat: 2020
 
 <!-- pàgina 2 -->
 
-Última actualització 17/08/2021 14:37 
 
 |18/03/2020|31/2020|Aprovació del pla de seguretat i salut per les obres de consolidació<br>del Castell de Fornils.|
 |---|---|---|
@@ -100,7 +99,6 @@ Anualitat: 2020
 
 <!-- pàgina 3 -->
 
-Última actualització 17/08/2021 14:37 
 
 |08/06/2020|68/2020|Relació provisional d’admesos i exclosos a la convocatòria de la plaça<br>autzil|
 |---|---|---|
@@ -141,7 +139,6 @@ Anualitat: 2020
 
 <!-- pàgina 4 -->
 
-Última actualització 17/08/2021 14:37 
 
 |22/08/2020|103/2020|<sup>Adjudicació del contracte per repassar les pistes forestals del municipi</sup><br>de Susqueda.|
 |---|---|---|
@@ -184,7 +181,6 @@ Anualitat: 2020
 
 <!-- pàgina 5 -->
 
-Última actualització 17/08/2021 14:37 
 
 |27/10/2020|140/2020|<sup>Contractació</sup><br>de<br>subministraments:<br>postal<br>de<br>Susqueda<br>#ARitmeDeVida|
 |---|---|---|

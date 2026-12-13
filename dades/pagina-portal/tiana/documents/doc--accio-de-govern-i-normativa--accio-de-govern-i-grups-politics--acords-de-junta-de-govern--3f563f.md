@@ -44,7 +44,6 @@ JGL120423
 
 <!-- pàgina 2 -->
 
-JGL120423 
 
 # **<mark>DE SANT JORDI.</mark>** 
 
@@ -72,7 +71,6 @@ JGL120423
 
 <!-- pàgina 3 -->
 
-JGL120423 
 
 <mark>- Aprovar la relació comptable de factures F/2022/78 de factures d'ENDESA S.A comprensiva de 7 fulls, per un import de 23.130,56€ en els termes que consten a l’informe d’intervenció. (Exp. 1024/2023).</mark> 
 
@@ -102,7 +100,6 @@ JGL120423
 
 <!-- pàgina 4 -->
 
-JGL120423 
 
 <mark>de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -134,7 +131,6 @@ JGL120423
 
 <!-- pàgina 5 -->
 
-JGL120423 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -162,7 +158,6 @@ JGL120423
 
 <!-- pàgina 6 -->
 
-JGL120423 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -192,7 +187,6 @@ JGL120423
 
 <!-- pàgina 7 -->
 
-JGL120423 
 
 # **<mark>ACORDA:</mark>** 
 
@@ -222,7 +216,6 @@ JGL120423
 
 <!-- pàgina 8 -->
 
-JGL120423 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -250,7 +243,6 @@ JGL120423
 
 <!-- pàgina 9 -->
 
-JGL120423 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -275,7 +267,6 @@ _<mark>Fonaments de dret 1.- Normativa planejament aplicable: Identificació pla
 
 <!-- pàgina 10 -->
 
-JGL120423 
 
 # _<mark>2.- Planejament derivat aplicable: Pla parcial Les Costes</mark>_ 
 
@@ -312,7 +303,6 @@ _<mark>NO HI HA CONDICIONS."=</mark>_
 
 <!-- pàgina 11 -->
 
-JGL120423 
 
 # **<mark>TEMES SOBREVINGUTS</mark>** 
 
@@ -340,7 +330,6 @@ _<mark>La finca NO figura en la relació de bens protegits pel Pla Especial de P
 
 <!-- pàgina 12 -->
 
-JGL120423 
 
 _<mark>PEPCPAA).</mark>_ 
 
@@ -378,7 +367,6 @@ _<mark>NO HI HA CONDICIONS."=</mark>_
 
 <!-- pàgina 13 -->
 
-JGL120423 
 
 <mark>Vist l’informe d’adjudicació de contractació menor obrant a l’expedient.</mark> 
 
@@ -406,7 +394,6 @@ JGL120423
 
 <!-- pàgina 14 -->
 
-JGL120423 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures: 962/2023 (AD- 220230002122).</mark> 
 
@@ -427,7 +414,6 @@ JGL120423
 
 <!-- pàgina 15 -->
 
-JGL120423 
 
 <mark>Atès que s’ha comprovat d’ofici que la mercantil proposada adjudicatària es troba inscrita al Registro Oficial de Licitadores y empresas clasificadas del Estado i que s'acredita que es troba al corrent del compliment de les obligacions tributàries, de la Seguretat Social i de no tenir deutes amb l'Ajuntament de Tiana, així com que figuren inscrites a l'epígraf corresponent de l'IAE.</mark> 
 
@@ -442,7 +428,6 @@ JGL120423
 
 <!-- pàgina 16 -->
 
-JGL120423 
 
 
 <mark>1.     Oferta econòmica per a una anualitat: 34.797,38 € euros ( IVA exclòs).</mark> 
@@ -460,7 +445,6 @@ JGL120423
 
 <!-- pàgina 17 -->
 
-JGL120423 
 
 <mark>Sisè. Notificar aquest acord a totes les entitats que han participat en el procediment.</mark> 
 

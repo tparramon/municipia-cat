@@ -50,7 +50,6 @@ JGL280721
 
 <!-- pàgina 2 -->
 
-JGL280721 
 
 **<mark>12.- CANVI APLICACIÓ PRESSUPOSTÀRIA DESPESES VILES FLORIDES.</mark>** 
 
@@ -80,7 +79,6 @@ JGL280721
 
 <!-- pàgina 3 -->
 
-JGL280721 
 
 <mark>import de 1.179,75 euros i A-17/2021 per import de 2.710,40 euros a favor de Estratègies Socials per al Territori i els Espais Lliures d'acord amb el contracte aprovat el 19 de febrer de 2020 (exp. 464/20), treballs de suport al procés de pressupostos participatius. (Exp. 2141/21)</mark> 
 
@@ -101,7 +99,6 @@ JGL280721
 
 <!-- pàgina 4 -->
 
-JGL280721 
 
 **<mark>- Exp. 2124/21.-</mark>** <mark>Autoritzar a xxx en representació de xxx, per realitzar a la finca sita al Cr. Rovira i Virgili, xxx, treballs consistents en la construcció d'una piscina, segons projecte presentat.</mark> 
 
@@ -129,7 +126,6 @@ JGL280721
 
 <!-- pàgina 5 -->
 
-JGL280721 
 
 <mark>pressupost).</mark> 
 
@@ -155,7 +151,6 @@ JGL280721
 
 <!-- pàgina 6 -->
 
-JGL280721 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 971 euros, s’aprova la següent liquidació:</mark> 
 
@@ -184,7 +179,6 @@ JGL280721
 
 <!-- pàgina 7 -->
 
-JGL280721 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -211,7 +205,6 @@ JGL280721
 
 <!-- pàgina 8 -->
 
-JGL280721 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -237,7 +230,6 @@ JGL280721
 
 <!-- pàgina 9 -->
 
-JGL280721 
 
 - <mark>80.990,16 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost).</mark> 
 
@@ -265,7 +257,6 @@ JGL280721
 
 <!-- pàgina 10 -->
 
-JGL280721 
 
 <mark>comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -293,7 +284,6 @@ JGL280721
 
 <!-- pàgina 11 -->
 
-JGL280721 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -323,7 +313,6 @@ JGL280721
 
 <!-- pàgina 12 -->
 
-JGL280721 
 
 <mark>l'import rebut en concepte de dipòsit per a la posterior gestió. L'import del dipòsit es fixa, per a tots els residus de la construcció i la demolició, en 11 €/tona de residus previstos en l'estudi de gestió, amb un mínim de 150 euros.</mark> 
 
@@ -349,7 +338,6 @@ JGL280721
 
 <!-- pàgina 13 -->
 
-JGL280721 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -377,7 +365,6 @@ JGL280721
 
 <!-- pàgina 14 -->
 
-JGL280721 
 
 <mark>protecció de la legalitat urbanística, de l’acte de primera ocupació practicada per xxx respecte la construcció d'un edifici plurifamiliar d'onze habitatges, construït a l'Av. Creu de Terme, xxx a l’emparament de la llicència núm. 2129/18, concedida per acord de la Junta de Govern Local de data 11 d'abril de 2019.</mark> 
 
@@ -403,7 +390,6 @@ JGL280721
 
 <!-- pàgina 15 -->
 
-JGL280721 
 
 <mark>La primera ocupació resta condicionada al compliment dels següents requisits:</mark> 
 
@@ -433,7 +419,6 @@ JGL280721
 
 <!-- pàgina 16 -->
 
-JGL280721 
 
 <mark>Taxa llicències urbanístiques:   0,65 €/m2 x 619,13 m2 = 402,43 euros.</mark> 
 
@@ -460,7 +445,6 @@ JGL280721
 
 <!-- pàgina 17 -->
 
-JGL280721 
 
 
 **<mark>7.- CONVENI AMB EL CLUB AE TIANA 5 UTILITZACIÓ INSTAL·LACIONS ESPORTIVES ESCOLA TIZIANA.</mark>** 
@@ -488,7 +472,6 @@ JGL280721
 
 <!-- pàgina 18 -->
 
-JGL280721 
 
 
 **<mark>9.- ADJUDICACIÓ LICITACIÓ CONTRACTACIÓ SERVEIS DE COMUNICACIÓ OFFLINE, ONLINE ETC. DE L'AJUNTAMENT</mark> Exp. 1802/21** 
@@ -511,7 +494,6 @@ Atès que finalitzat el termini de presentació d’ofertes es van presentar les
 
 <!-- pàgina 19 -->
 
-JGL280721 
 
 següents: 
 
@@ -545,7 +527,6 @@ EVOL Partners, S.L: 24.200 euros iva inclòs
 
 <!-- pàgina 20 -->
 
-JGL280721 
 
 JP PRO BARCELONA S.L 26.136 euros iva inclòs. 
 
@@ -569,7 +550,6 @@ Atès que per part de l’empresa Estudi de Comunicació Intus S.L. s’ha prese
 
 <!-- pàgina 21 -->
 
-JGL280721 
 
 <mark>Realitzat el procés selectiu per proveir una borsa de treball de tècnics auxiliars de biblioteca, vist el resultat de l’esmentat procés, s’acorda:</mark> 
 
@@ -593,7 +573,6 @@ JGL280721
 
 <!-- pàgina 22 -->
 
-JGL280721 
 
 <mark>regularitat que hagi acordat l’entitat local contractant sense altres interrupcions que les que es produirien si la gestió es prestés de forma directa. En cas d’extinció normal del contracte, el contractista haurà de prestar el servei fins que altre es faci càrrec de la seva gestió”.</mark> 
 
@@ -615,7 +594,6 @@ JGL280721
 
 <!-- pàgina 23 -->
 
-JGL280721 
 
 - <mark>3.278,11 euros a Cultius Tiana</mark> 
 
@@ -649,7 +627,6 @@ JGL280721
 
 <!-- pàgina 24 -->
 
-JGL280721 
 
 <mark>2.- Aprovar la corresponent convocatòria.</mark> 
 
@@ -677,7 +654,6 @@ _<mark>2.- Adjudicar el referit contracte  a ROAD ASSISTANCE CAR S.L. . NIF B-65
 
 <!-- pàgina 25 -->
 
-JGL280721 
 
 <mark>- Modificar l'error detectat en l'acord de la Junta de Govern de 5 de maig de 2021, , el qual resta en la forma següent:</mark> 
 
@@ -707,7 +683,6 @@ De conformitat amb l'informe tècnic que consta a l'expedient, s'acorda:
 
 <!-- pàgina 26 -->
 
-JGL280721 
 
 # **<mark>URGÈNCIES.</mark>** 
 
@@ -733,7 +708,6 @@ JGL280721
 
 <!-- pàgina 27 -->
 
-JGL280721 
 
 <mark>Festival Artístics".</mark> 
 

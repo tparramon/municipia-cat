@@ -75,7 +75,6 @@ C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fa
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 3 -->
 
@@ -102,7 +101,6 @@ Quan es tracti de la transmissió d'un immoble en el qual hi hagi sòl i constru
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 4 -->
 
@@ -137,7 +135,6 @@ En la posterior transmissió dels immobles a què es refereix aquest apartat, pe
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 5 -->
 
@@ -169,7 +166,6 @@ Per gaudir d'aquesta exempció les entitats esmentades hauran de comunicar a l'A
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 6 -->
 
@@ -206,7 +202,6 @@ Els subjectes passius hauran de sol·licitar la bonificació a què es refereix 
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 7 -->
 
@@ -234,7 +229,6 @@ Quan el terreny, encara que sigui de naturalesa urbana en el moment del meritame
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 8 -->
 
@@ -268,7 +262,6 @@ En cas que no s'especifiqui el nombre de noves plantes, caldrà atenir-se, per t
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 9 -->
 
@@ -306,7 +299,6 @@ Si com a conseqüència de l'actualització dels coeficients màxims establerts 
 
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 10 -->
 
@@ -351,7 +343,6 @@ En cas que el període de generació sigui inferior a un any, es prendrà el nom
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 11 -->
 
@@ -384,7 +375,6 @@ mesos complerts, sense considerar les fraccions de mes.
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 12 -->
 
@@ -421,7 +411,6 @@ No es concedirà la pròrroga quan la sol·licitud es presenti després d’have
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 13 -->
 
@@ -454,7 +443,6 @@ Els notaris advertiran expressament als compareixents en els documents que autor
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 14 -->
 
@@ -481,5 +469,4 @@ Aquesta Ordenança aprovada pel Ple en sessió celebrada el 26 de febrer de 2022
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 

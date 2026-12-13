@@ -38,7 +38,6 @@ CARRER PUIG, 2 – 25727 PRULLANS – TEL. 973 510255 – FAX 973 510255 – E-M
 |7.|Aprovació, vigència i revisió del codi ...................................................................... 5|
 
 
-CARRER PUIG, 2 – 25727 PRULLANS – TEL. 973 510255 – FAX 973 510255 – E-MAIL: ajuntament@prullans.ddl.net
 
 <!-- pàgina 3 -->
 
@@ -74,7 +73,6 @@ El present codi és aplicable als **alts càrrecs de l’Ajuntament de Prullans*
 
 Les persones subjectes a l’àmbit d’aplicació d’aquest codi han d’actuar, en l’exercici de les seves funcions, d’acord amb els principis ètics següents: 
 
-CARRER PUIG, 2 – 25727 PRULLANS – TEL. 973 510255 – FAX 973 510255 – E-MAIL: ajuntament@prullans.ddl.net
 
 <!-- pàgina 4 -->
 
@@ -106,7 +104,6 @@ Principis de bon govern
 
 - **Col·laboració i coordinació interadministrativa** : establir mecanismes de coordinació entre les administracions, i cercar i implantar fórmules d’integració 
 
-CARRER PUIG, 2 – 25727 PRULLANS – TEL. 973 510255 – FAX 973 510255 – E-MAIL: ajuntament@prullans.ddl.net
 
 <!-- pàgina 5 -->
 
@@ -138,7 +135,6 @@ Davant d’aquestes situacions, les persones subjectes a l’àmbit d’aplicaci
 
 - **No acceptar regals,** donacions de particulars i d’entitats públiques o privades, 
 
-CARRER PUIG, 2 – 25727 PRULLANS – TEL. 973 510255 – FAX 973 510255 – E-MAIL: ajuntament@prullans.ddl.net
 
 <!-- pàgina 6 -->
 
@@ -160,7 +156,6 @@ Compromisos en relació amb la ciutadania
 
 - **Mantenir la confidencialitat** i reserva respecte de la informació obtinguda per raó del càrrec, sens perjudici de les obligacions derivades de la normativa de transparència, i, en tot cas, sense obtenir cap avantatge propi ni aliè. 
 
-CARRER PUIG, 2 – 25727 PRULLANS – TEL. 973 510255 – FAX 973 510255 – E-MAIL: ajuntament@prullans.ddl.net
 
 <!-- pàgina 7 -->
 
@@ -178,5 +173,4 @@ El règim sancionador aplicable als alts càrrecs, en cas d’incompliment de le
 
 Aquest codi s’ha aprovat per l’òrgan competent i es mantindrà vigent mentre no se n’aprovi expressament la seva modificació o derogació. 
 
-CARRER PUIG, 2 – 25727 PRULLANS – TEL. 973 510255 – FAX 973 510255 – E-MAIL: ajuntament@prullans.ddl.net
 

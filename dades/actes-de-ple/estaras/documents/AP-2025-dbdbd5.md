@@ -92,8 +92,6 @@ PLAÇA Esglèsia 6, ESTARÀS. 25214 (Lleida). Tel. 973556388. Fax: 973556388
 
 <!-- pàgina 2 -->
 
-Ajuntament
-d'Estaràs
 
 Aprovació de l'acta de la sessió anterior
 
@@ -144,7 +142,6 @@ CAPÍTOL 2 IMPOSTOS INDIRECTES 3.000,00
 
 Ajuntament Estaràs
 
-PLAÇA Esglèsia 6, ESTARÀS. 25214 (Lleida). Tel. 973556388. Fax: 973556388
 
 Número: 2025-0005 Data: 23/12/2025
 
@@ -152,14 +149,10 @@ ACTA DEL PLE
 
 Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 2 de 5
 
-Codi Validació: SGNPRADSX33VV47ZRNY TN7T T3VV
 
-Verificació: https://estaras.eadministracio.cat/
 
 <!-- pàgina 3 -->
 
-Ajuntament
-d'Estaràs
 
 CAPÍTOL 3 — TAXES I ALTRES INGRESSOS 92.062,00
 
@@ -218,18 +211,12 @@ Donar compte dels decrets d'alcaldia del 48 al 62
 
 Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 3 de 5
 
-Codi Validació: SGNPRADSX33VV47ZRNY TN7T T3VV
 
-Verificació: https://estaras.eadministracio.cat/
 
-Ajuntament Estaràs I
 
-PLAÇA Esglèsia 6, ESTARÀS. 25214 (Lleida). Tel. 973556388. Fax: 973556388
 
 <!-- pàgina 4 -->
 
-Ajuntament
-d'Estaràs
 
 DECRET Subvenció Pla econòmic per a ens locals en matèria d'arranjament de camins. 71/
 2025- Juliol 2024-desembre 2025- adjudicació ADF LA SEGARRA 20
@@ -282,12 +269,9 @@ El
 Ajuntament Estaràs En di
 Elfssi- El
 
-PLAÇA Esglèsia 6, ESTARÀS. 25214 (Lleida). Tel. 973556388. Fax: 973556388
 
 <!-- pàgina 5 -->
 
-Ajuntament
-d'Estaràs
 
 DECRET LLICÈNCIA ROMPUDA FORESTAL 31/
 
@@ -306,10 +290,6 @@ ACTA DEL PLE
 
 Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 5 de 5
 
-Codi Validació: SGNPRADSX33VV47ZRNY TN7T T3VV
 
-Verificació: https://estaras.eadministracio.cat/
 
-Ajuntament Estaràs I
 
-PLAÇA Esglèsia 6, ESTARÀS. 25214 (Lleida). Tel. 973556388. Fax: 973556388

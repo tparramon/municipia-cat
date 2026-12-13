@@ -101,7 +101,6 @@ Nomes es subvencionen les despeses que es produeixin per les activitats realitza
 
 tłlłfł.. •*« ^.^ 
 
-Ajuntament de Santa Maria de Palautordera 
 
 •Elements de publicitat/comunicació (banderoles, cartells, etc.) que no incloguin els logos de la Diputació de Barcelona i de 1'Ajuntament. 
 
@@ -149,7 +148,6 @@ SETĘ.- OBLIGACIONS DELS/DE LES BENEFICIARIS/ARIES
 
 ^.•T**»S^*? 
 
-Ajuntament de Santa Maria de Palautordera 
 
 1.- Els/les perceptors/res de subvencions concedides per 1'Ajuntament, s'obliguen a executar les activitats subvencionades de conformitat amb els principis de bona administració, bona fe i presumpció de legalitat, aixi com a la seva justificació. 
 
@@ -209,7 +207,6 @@ d) Per les previstes especificament en les disposicions d'aquest Conveni.
 
 L'extinció, rescissió o resolució del present conveni i per qualsevol causa no comporta cap tipus dlndemnització económica per part de 1'Ajuntament de Santa Ma de Palautordera a 1'entitat UNIO DE BOTIGUERS l COMERCIANTS DE SANTA MARIA DE PALAUTORDERA. 
 
-Ajuntament de Santa Maria de Palautordera 
 
 Ualcalde El secretari . 
 

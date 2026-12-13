@@ -72,7 +72,6 @@ TERCER.- ACCEPTACIÓ DE LA SUBVENCIÓ
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Ciutadà Identificador document original: ES_L01081000_2025_2895006 Data d'impressió: 19/03/2025 12 57:22 Pàgina 2 de 5 
 
-REGISTRE D'ENTRADA E2025002952 
 
 SIGNATURES 1.-  RAFAEL ARDERIU (R: G60249737), 14/03/2025 15 30 2.(TCAT) (secretari), 19/03/2025 10:05 
 
@@ -133,7 +132,6 @@ DOCUMENT CONV Codi Segur de Verificació: Origen: Ciutadà Identificador documen
 
 REGISTRE D'ENTRADA 
 
-ÒRGAN SECRETARIA SIGNATURES 1.-  RAFAEL ARDERIU (R: G60249737), 14/03/2025 15 30 2.(TCAT) (secretari), 19/03/2025 10:05 
 
 E2025002952 
 
@@ -180,9 +178,7 @@ Igualment caldrà donar compliment a les previsions del títol II de la Llei 19/
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Ciutadà Identificador document original: ES_L01081000_2025_2895006 Data d'impressió: 19/03/2025 12 57:22 Pàgina 4 de 5 
 
-REGISTRE D'ENTRADA E2025002952 
 
-ÒRGAN SECRETARIA SIGNATURES 1.-  RAFAEL ARDERIU (R: G60249737), 14/03/2025 15 30 2.(TCAT) (secretari), 19/03/2025 10:05 
 
 DOCUMENT CONV 
 

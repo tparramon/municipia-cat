@@ -88,7 +88,6 @@ Signatura 2 de 2
 
 Josep Maria Semino Laguia
 
-Ajuntament de Baix Pallars
 
 15/12/2016 Í SECRETARI-INTERVENTOR
 
@@ -158,7 +157,6 @@ MS Reals Ser ASS DIRo EESEE EGIE A RE Ga Por ara a ONCE
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 "Sisè.- En el supòsit que no es complís la mesura ordenada en el termini d'un
 mes, l'òrgan competent en pot ordenar l'execució forçosa. "
@@ -229,7 +227,6 @@ Uri de validació bes Rimpliica dpulaciolleido-caVAB SIS Ds DaloS 00a S PIVonca 
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Atès el Recurs interposat i de conformitat amb l'article 77 de la Llei 26/2010, de 3
 d'agost, de règim jurídic i de procediment de les administracions públiques de
@@ -288,7 +285,6 @@ C/ Sant Sebastià, 1 - 25590 - Gerri de ta Sal Tel. 973662040 Fax. 973662183 f
 ajuntament bai ra Ha ddl.nat:
 URTGCMRECREC HXDC
 
-Per descarregar una còpia d'aquest document pot consultar la seguent url:
 Codi Segur de Validació fic debaD0 098445805 90 geriaaldiste4f0 0 0n ado forman parte de nuestros ficheros utitizandolos a efectos de gestión operativa
 
 OO Ct
@@ -297,7 +293,6 @@ Uri de validació hos Rimplitea diparaciolleida ca VA BS IS Saps DaI0S) BOAS PVe
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 Cinquè.- Notificar la present resolució al Sr. als efectes
 
@@ -333,7 +328,6 @@ C/ Sant Sebastià, 1 - 25590 - Gerri de la Sal Tel. 973662040 Fax. 973662183
 pat bai Uapo—-ddi net
 ajuntament DM OMaES der net
 
-Per descarregar una còpia d'aquest document pot consultar la seguent url:
 Codi Segur de Validació flcdeta sa 34488n9209eztaRixlta TR do oh ado forman parte de nuestros fi ners: slizàndolos a efectos de gestión peraiva,
 MO a
 

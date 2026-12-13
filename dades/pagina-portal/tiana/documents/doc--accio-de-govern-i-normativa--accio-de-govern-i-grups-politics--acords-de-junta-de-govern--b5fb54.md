@@ -50,7 +50,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL100124 
 
 <mark>declara constituïda vàlidament la junta de govern local i es procedeix a tractar els assumptes previstos a l’ordre del dia.</mark> 
 
@@ -130,7 +129,6 @@ JGL100124
 
 <!-- pàgina 4 -->
 
-JGL100124 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -160,7 +158,6 @@ JGL100124
 
 <!-- pàgina 5 -->
 
-JGL100124 
 
 <mark>article 48 i 51 del Reial Decret 128/2018 de 16 de març, pel qual es regula el règim jurídic dels funcionaris d’Administració Local, amb habilitació de caràcter nacional, la Junta de Govern Local</mark> 
 
@@ -198,7 +195,6 @@ JGL100124
 
 <!-- pàgina 6 -->
 
-JGL100124 
 
 ## <mark>7.- Participació</mark> 
 
@@ -242,7 +238,6 @@ JGL100124
 
 <!-- pàgina 7 -->
 
-JGL100124 
 
 <mark>monòleg “La més bella del món” dins del Festival Tiana Negra</mark> 
 
@@ -280,7 +275,6 @@ JGL100124
 
 <!-- pàgina 8 -->
 
-JGL100124 
 
 ## **<mark>IMATGE DEL FESTIVAL TIANA NEGRA 2024.</mark>** 
 
@@ -316,7 +310,6 @@ JGL100124
 
 <!-- pàgina 9 -->
 
-JGL100124 
 
 <mark>Quart. Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures : AD número 2024-1</mark> 
 
@@ -354,7 +347,6 @@ JGL100124
 
 <!-- pàgina 10 -->
 
-JGL100124 
 
 <mark>l’aplicació pressupostària de despesa 3300 22609 – Festivals Artístics -  de l’exercici vigent.</mark> 
 
@@ -394,7 +386,6 @@ JGL100124
 
 <!-- pàgina 11 -->
 
-JGL100124 
 
 <mark>muntatge del Festival Tiana Negra,  a favor de KLOUSNER SL, per un import de 871,20 euros IVA inclòs, de conformitat amb l’oferta presentada per registre en data 8/1/24 amb registre núm. 2024-E-RE-41</mark> 
 
@@ -430,7 +421,6 @@ JGL100124
 
 <!-- pàgina 12 -->
 
-JGL100124 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 

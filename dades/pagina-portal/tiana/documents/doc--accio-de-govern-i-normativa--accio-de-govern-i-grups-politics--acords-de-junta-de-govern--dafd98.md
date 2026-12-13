@@ -50,7 +50,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL251120 
 
 # **12.- DECLARACIÓ CRÈDITS INCOBRABLES TRAMESA PER L’ORGANISME DE GESTIÓ TRIBUTÀRIA. 13.APROVACIÓ ACTUALITZACIÓ PROTOCOL INSTAL·LACIONS ESPORTIVES – COVID19.** 
 
@@ -82,7 +81,6 @@ Aprovar les dietes per assistència a sessions del Ple i de  la Junta de Govern 
 
 <!-- pàgina 3 -->
 
-JGL251120 
 
 Amado Roman 400 euros, Susanna Capell Aguayo 400 euros i Jordi Marí Espuny  300 euros. (Exp. 2737/20) 
 
@@ -107,7 +105,6 @@ Autoritzar a càrrec de l’aplicació pressupostària 1710-61900 “Reparació 
 
 <!-- pàgina 4 -->
 
-JGL251120 
 
 Previ a la col·locació dels elements, caldrà presentar una mostra del material a disposar per tal d’obtenir el vist-i plau dels Serveis Tècnics Municipals. 
 
@@ -139,7 +136,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 5 -->
 
-JGL251120 
 
 - 206 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). 
 
@@ -171,7 +167,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 6 -->
 
-JGL251120 
 
 - 21,76 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). 
 
@@ -199,7 +194,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 7 -->
 
-JGL251120 
 
 instal•lació solar fotovoltaica per aprofitament elèctric, segons projecte presentat. (Exp. 61/20) 
 
@@ -229,7 +223,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 8 -->
 
-JGL251120 
 
 **- Exp. 2483/20.-** Autoritzar a xxx, per realitzar a la finca sita al Cr. Lleida, xxx, obres consistents en la construcció de dues piscines, segons projecte presentat. 
 
@@ -257,7 +250,6 @@ Atès que la documentació presentada s’ajusta a l’establert al Reial Decret
 
 <!-- pàgina 9 -->
 
-JGL251120 
 
 - Concedir llicència per a la tinença i conducció d’animals potencialment perillosos a la Sra. xxx, amb domicili a la finca xxx, sn, respecte d’un gos de raça Staffordshire Bull Terrier (número d’identificació xxx ) , de nom xxx. 
 
@@ -279,7 +271,6 @@ Atès que el Departament d’Interior de la Generalitat proposa la renovació d�
 
 <!-- pàgina 10 -->
 
-JGL251120 
 
 3.- Autoritzar la Sra. Alcaldessa Marta Martorell Camps, per signar quants documents siguin necessaris per a l’efectiu compliment de l’acord i especialment per a la signatura del conveni. 
 
@@ -307,7 +298,6 @@ Atès que segon resulta de l’informe tècnic  que consta a l’expedient resta
 
 <!-- pàgina 11 -->
 
-JGL251120 
 
 d’acord amb l’oferta presentada i l’informe  que consta a l’expedient. 
 
@@ -337,7 +327,6 @@ Atès que la Junta de Govern Local a la sessió celebrada el dia 10 de juliol de
 
 <!-- pàgina 12 -->
 
-JGL251120 
 
 _1.- Manifestar la voluntat de l’Ajuntament de Tiana de continuar formant part del contracte per la compra agregada del “Servei de telecomunicacions “ subscrits en data 1 de desembre de 2016, entre el Consell Comarcal del Maresme i les empreses Telefònica España S.A.U i Vodafone España, S.A.U, i en conseqüència, adherir-se a la pròrroga contractual proposada pel Consell Comarcal del Maresme, per al període comprès entre el dia 1 de desembre de 2019 al 30 de novembre de 2020._ 
 
@@ -367,7 +356,6 @@ Atès que el Consell Comarcal del Maresme ha comunicat que no tornarà a fer un 
 
 <!-- pàgina 13 -->
 
-JGL251120 
 
 terme la licitació (que no serà fins la primavera del 2021, com a mínim) ,amb motiu de la pandèmia COVID19. 
 
@@ -395,7 +383,6 @@ Atès que segons resulta dels informes emesos per serveis tècnics i per serveis
 
 <!-- pàgina 14 -->
 
-JGL251120 
 
 construcció, Sr.  José Maria Romero Turpin per realitzar els arranjaments, circumstància que cal acreditar davant la Diputació, s’acorda: 
 
@@ -419,7 +406,6 @@ Aprovar, a proposta de l’àrea d’esports, l'actualització de les condicions
 
 <!-- pàgina 15 -->
 
-JGL251120 
 
 d'aquestes,  amb motiu de la COVID-19, a les instal·lacions esportives municipals: pavelló i  camp de futbol , segons documentació que consta a l’expedient. 
 

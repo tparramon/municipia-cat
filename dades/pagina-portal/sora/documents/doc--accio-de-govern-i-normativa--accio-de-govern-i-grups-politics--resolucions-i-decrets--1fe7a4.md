@@ -73,11 +73,9 @@ NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/111_DECRET CONCESSIÓ APARCAMENT_30052025** 
 
 **SIGNAT** 02/06/2025 13:18 
 
@@ -124,7 +122,6 @@ _172.1 Corresponen a l'ens local competent en matèria d'ordenació del trànsit
 
 - _d) Fer les actuacions necessàries quan es detecti l'ús fraudulent de les places reservades a persones amb discapacitat situades en aparcaments d'ús públic que no estiguin a la via pública, tant exteriors com interiors, i estiguin vinculats o no a_ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 
 
 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
@@ -136,7 +133,6 @@ IDENTIFICADORS Núm.: **2025/111**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/111_DECRET CONCESSIÓ APARCAMENT_30052025** 
 
 **SIGNAT** 02/06/2025 13:18 
 
@@ -189,17 +185,14 @@ _172.3 Els ens locals, els cossos de seguretat i el departament de la Generalita
 
 - _En cas que concorrin circumstàncies que en facin perdre el dret, cal lliurar la targeta a l’ens local responsable._ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 
 
 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 3
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/111_DECRET CONCESSIÓ APARCAMENT_30052025** 
 
 **SIGNAT** 02/06/2025 13:18 
 
@@ -252,7 +245,6 @@ Fent ús de les atribucions que tinc atorgades com a Alcalde-President de la Cor
 
 1 Protecció de Dades Personals S’informa als interessats que l’Ajuntament tractarà i guardarà les dades aportades en la instància i en la documentació que l’acompanya per a la tramitació i gestió d'expedients administratius: 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 
 
 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
@@ -260,11 +252,9 @@ NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/111_DECRET CONCESSIÓ APARCAMENT_30052025** 
 
 **SIGNAT** 02/06/2025 13:18 
 
@@ -304,13 +294,11 @@ Responsable del Tractament-Ajuntament de Sora Finalitat Principal-Tramitació, g
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 Núm.: **2025/111** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/111_DECRET CONCESSIÓ APARCAMENT_30052025** 
 
 **SIGNAT** 02/06/2025 13:18 
 

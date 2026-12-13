@@ -55,7 +55,6 @@ JGL181219
 
 <!-- pàgina 2 -->
 
-JGL181219 
 
 # **<mark>________________</mark>** 
 
@@ -87,7 +86,6 @@ JGL181219
 
 <!-- pàgina 3 -->
 
-JGL181219 
 
 <mark>mes de desembre,  que han estat autoritzades per un import total de 3.938,50. (Exp. 2353/19)</mark> 
 
@@ -114,7 +112,6 @@ JGL181219
 
 <!-- pàgina 4 -->
 
-JGL181219 
 
 <mark>Servicios de Control S.L., servei manteniment control horari 2020. (Exp. 2484/19).</mark> 
 
@@ -142,7 +139,6 @@ JGL181219
 
 <!-- pàgina 5 -->
 
-JGL181219 
 
 # **<mark>4.- LLICÈNCIES D’OBRES</mark>** 
 
@@ -170,7 +166,6 @@ JGL181219
 
 <!-- pàgina 6 -->
 
-JGL181219 
 
 <mark>Caldrà aportar un aval o fiança de 150 euros, en concepte de gestió de residus als efectes que disposa el decret 89/2010 de 29 de juny.</mark> 
 
@@ -198,7 +193,6 @@ JGL181219
 
 <!-- pàgina 7 -->
 
-JGL181219 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -230,7 +224,6 @@ JGL181219
 
 <!-- pàgina 8 -->
 
-JGL181219 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -260,7 +253,6 @@ JGL181219
 
 <!-- pàgina 9 -->
 
-JGL181219 
 
 <mark>- 11,44 euros per l'impost de construccions, instal·lacions i obres (95% bonificació).</mark> 
 
@@ -292,7 +284,6 @@ Autoritzar a M.A.F.S., i de conformitat amb l’informe emès pels Serveis Tècn
 
 <!-- pàgina 10 -->
 
-JGL181219 
 
 # **6.- PROPOSTA COMPENSACIÓ AMB ÀREA METROPOLITANA DE BARCELONA.** 
 
@@ -322,7 +313,6 @@ P 220190017391  Aportació municipal a compte IBI 2019.
 
 <!-- pàgina 11 -->
 
-JGL181219 
 
 <mark>La Junta de Govern Local a la sessió celebrada el dia 10 de gener de 2019 va aprovar l’oferta pública d’ocupació per a l’any 2019, amb la inclusió d’una plaça d’agent de la policia local.</mark> 
 
@@ -349,7 +339,6 @@ JGL181219
 
 <!-- pàgina 12 -->
 
-JGL181219 
 
 # **<mark>Exp. 2478/19</mark>** 
 
@@ -373,7 +362,6 @@ La primera ocupació resta condicionada al compliment dels següents requisits:
 
 <!-- pàgina 13 -->
 
-JGL181219 
 
 # **Exp. 1991/19** 
 
@@ -399,7 +387,6 @@ El Ple de l’Ajuntament a la sessió del dia 5 de febrer de 2019  va aprovar le
 
 <!-- pàgina 14 -->
 
-JGL181219 
 
 Oberta la corresponent convocatòria, i de conformitat amb l’informe tècnic que consta a l’expedient, s’acorda: 
 
@@ -437,7 +424,6 @@ _3.- Convocar la corresponent licitació. “=_
 
 <!-- pàgina 15 -->
 
-JGL181219 
 
 Es van publicar els corresponents edictes al Perfil del Contractant del web de l’Ajuntament i Tauler d’Anuncis. 
 
@@ -479,7 +465,6 @@ En data 5 de novembre la Mesa de Contractació va procedir , en acte públic, a 
 
 <!-- pàgina 16 -->
 
-JGL181219 
 
 - PROJECTES, INSTAL·LACIONS I MANTENIMENTS ENERGÈTICS S.L. (B65648578): 14,5 punts. 
 
@@ -519,7 +504,6 @@ El resultat de l’obertura dels sobres B pel que fa a l’oferta econòmica va 
 
 <!-- pàgina 17 -->
 
-JGL181219 
 
 - FLUIDOS INDUSTRIALES Y DOMÉSTICOS S.A. (A58081134): 175.538,70 euros. 
 
@@ -559,7 +543,6 @@ En aplicació de la regla de valoració establerta al Plec, la puntuació que va
 
 <!-- pàgina 18 -->
 
-JGL181219 
 
 - GESTIÓN INTEGRAL DE INSTALACIONES S.L. (B60650801): 51,23 punts. 
 
@@ -601,7 +584,6 @@ En conseqüència, la puntuació total del sobre B va ser:
 
 <!-- pàgina 19 -->
 
-JGL181219 
 
 - PROJECTES, INSTAL·LACIONS I MANTENIMENTS ENERGÈTICS S.L. (B65648578): 79,39 punts. 
 
@@ -643,7 +625,6 @@ La suma tota de les puntuacions corresponents als sobres A i B, és la següent:
 
 <!-- pàgina 20 -->
 
-JGL181219 
 
 - GESTIÓN INTEGRAL DE INSTALACIONES S.L. (B60650801): 95,73 punts. 
 
@@ -683,7 +664,6 @@ Per tot això, s’acorda:
 
 <!-- pàgina 21 -->
 
-JGL181219 
 
 1.- Classificar les proposicions de les empreses presentades a la licitació  per a l’adjudicació del projecte d’obra ordinària reforma de la instal·lació de climatització de la Sala Albeniz, establint el següent ordre decreixent: 
 
@@ -717,7 +697,6 @@ JGL181219
 
 <!-- pàgina 22 -->
 
-JGL181219 
 
 4.- Autoritzar la Sra. Alcaldessa Presidenta, Marta Martorell Camps, per signar quants documents siguin necessaris per a l’efectiu compliment dels anteriors acords. “= 
 

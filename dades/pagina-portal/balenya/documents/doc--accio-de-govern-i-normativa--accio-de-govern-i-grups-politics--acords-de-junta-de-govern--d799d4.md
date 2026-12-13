@@ -66,7 +66,6 @@ SIGNATURES
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT 1046-000019-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 0ef5711a-aaf9-4f42-a31a-3068fe6e178a Origen: Administració Identificador documento: ES_L01081000_2025_25550574 Data d'impressió: 22/12/2025 11:01:27 Pàgina 2 de 16 
 
@@ -113,9 +112,7 @@ Vist que d’acord amb el que determinen els articles 118 i 131.3 de la Llei 9/2
 
 <!-- pàgina 3 -->
 
-EXPEDIENT 1046-000019-2025 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 0ef5711a-aaf9-4f42-a31a-3068fe6e178a Origen: Administració Identificador documento: ES_L01081000_2025_25550574 Data d'impressió: 22/12/2025 11:01:27 Pàgina 3 de 16 
 
@@ -154,9 +151,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 4 -->
 
-EXPEDIENT 1046-000019-2025 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 0ef5711a-aaf9-4f42-a31a-3068fe6e178a Origen: Administració Identificador documento: ES_L01081000_2025_25550574 Data d'impressió: 22/12/2025 11:01:27 Pàgina 4 de 16 
 
@@ -199,7 +194,6 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT 1046-000019-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 0ef5711a-aaf9-4f42-a31a-3068fe6e178a Origen: Administració Identificador documento: ES_L01081000_2025_25550574 Data d'impressió: 22/12/2025 11:01:27 Pàgina 5 de 16 
 
@@ -238,7 +232,6 @@ _Les obres que es pretenen s’ajusten adequadament al que disposen les NNSS i l
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT 1046-000019-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 0ef5711a-aaf9-4f42-a31a-3068fe6e178a Origen: Administració Identificador documento: ES_L01081000_2025_25550574 Data d'impressió: 22/12/2025 11:01:27 Pàgina 6 de 16 
 
@@ -277,9 +270,7 @@ Els titulars d’aquestes autoritzacions, o els qui per compte d’ell actuïn c
 
 <!-- pàgina 7 -->
 
-EXPEDIENT 1046-000019-2025 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 0ef5711a-aaf9-4f42-a31a-3068fe6e178a Origen: Administració Identificador documento: ES_L01081000_2025_25550574 Data d'impressió: 22/12/2025 11:01:27 Pàgina 7 de 16 
 
@@ -316,9 +307,7 @@ Caldrà retirar, en el termini de 7 dies després d’acabada l’obra, els mate
 
 <!-- pàgina 8 -->
 
-EXPEDIENT 1046-000019-2025 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 0ef5711a-aaf9-4f42-a31a-3068fe6e178a Origen: Administració Identificador documento: ES_L01081000_2025_25550574 Data d'impressió: 22/12/2025 11:01:27 Pàgina 8 de 16 
 
@@ -359,7 +348,6 @@ Si la presentació de l’autoliquidació o declaració s’efectua una vegada t
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT 1046-000019-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 0ef5711a-aaf9-4f42-a31a-3068fe6e178a Origen: Administració Identificador documento: ES_L01081000_2025_25550574 Data d'impressió: 22/12/2025 11:01:27 Pàgina 9 de 16 
 
@@ -402,9 +390,7 @@ La comunicació de les persones premiades es farà efectiva el mateix dia del so
 
 <!-- pàgina 10 -->
 
-EXPEDIENT 1046-000019-2025 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 0ef5711a-aaf9-4f42-a31a-3068fe6e178a Origen: Administració Identificador documento: ES_L01081000_2025_25550574 Data d'impressió: 22/12/2025 11:01:27 Pàgina 10 de 16 
 
@@ -445,9 +431,7 @@ I la resta de normativa prevista en els Plecs de clàsules administratives parti
 
 <!-- pàgina 11 -->
 
-EXPEDIENT 1046-000019-2025 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 0ef5711a-aaf9-4f42-a31a-3068fe6e178a Origen: Administració Identificador documento: ES_L01081000_2025_25550574 Data d'impressió: 22/12/2025 11:01:27 Pàgina 11 de 16 
 
@@ -486,9 +470,7 @@ A efectes de determinació del procediment aplicable, i tenint en compte que es 
 
 <!-- pàgina 12 -->
 
-EXPEDIENT 1046-000019-2025 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 0ef5711a-aaf9-4f42-a31a-3068fe6e178a Origen: Administració Identificador documento: ES_L01081000_2025_25550574 Data d'impressió: 22/12/2025 11:01:27 Pàgina 12 de 16 
 
@@ -529,9 +511,7 @@ Es sotmeten els efectes d’aquesta contractació a l’existència de crèdit a
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000019-2025 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 ÒRGAN 
 
@@ -570,7 +550,6 @@ Atès que **l** a Societat General d’Autors i Editors (SGAE) sol·licita l’a
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT 1046-000019-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 0ef5711a-aaf9-4f42-a31a-3068fe6e178a Origen: Administració Identificador documento: ES_L01081000_2025_25550574 Data d'impressió: 22/12/2025 11:01:27 Pàgina 14 de 16 
 
@@ -609,9 +588,7 @@ Atesa la necessitat de procedir a l’aprovació de diverses despeses correspone
 
 <!-- pàgina 15 -->
 
-EXPEDIENT 1046-000019-2025 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 0ef5711a-aaf9-4f42-a31a-3068fe6e178a Origen: Administració Identificador documento: ES_L01081000_2025_25550574 Data d'impressió: 22/12/2025 11:01:27 Pàgina 15 de 16 
 
@@ -640,9 +617,7 @@ Número de registre Data registre Número de document Data document Import factu
 
 <!-- pàgina 16 -->
 
-EXPEDIENT 1046-000019-2025 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 0ef5711a-aaf9-4f42-a31a-3068fe6e178a Origen: Administració Identificador documento: ES_L01081000_2025_25550574 Data d'impressió: 22/12/2025 11:01:27 Pàgina 16 de 16 
 

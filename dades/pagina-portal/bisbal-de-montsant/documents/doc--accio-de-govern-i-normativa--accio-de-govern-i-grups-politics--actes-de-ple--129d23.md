@@ -78,7 +78,6 @@ Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR V
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
@@ -112,7 +111,6 @@ PRIMER-. Que s'inici l'expdient corresponent pel canvi de denominació del munic
 SEGON-. Que s'oficii sol.licitut del preceptiu informe a l' Institut d'Estudis Catalans segons l'establert a l'art. 4 del Decret 139/2007 de 26 de juny. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
@@ -149,7 +147,6 @@ Per part de l’Àrea de Tresoreria s’ha emès l’informe on es conclou: Que 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
@@ -191,7 +188,6 @@ Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR V
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
@@ -231,7 +227,6 @@ Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR V
 #### Primer trimestre: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
@@ -271,7 +266,6 @@ Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR V
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
@@ -311,7 +305,6 @@ Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR V
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
@@ -356,7 +349,6 @@ Segon trimestre:
 #### Tercer trimestre: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
@@ -393,7 +385,6 @@ L’article 12.2 de la Llei 25/2013, de 27 de desembre, d'Impuls de la factura e
 L’art. 5. 1 apartat c) del RD 128/2018, de 16 de març, pel qual es regula el règim jurídic dels funcionaris d’administració local amb habilitació de caràcter nacional preveu entre les funcions de tresoreria l’elaboració dels informes que determini la normativa sobre morositat relativa al compliment dels terminis previstos legalment per al pagament de les obligacions de cada entitat local. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
@@ -422,7 +413,6 @@ Per majoria dels vots
 3. Aquests Acords es van dictar sota el paraigües de l’article 19.Dos de la Llei 31/2022, de 23 de desembre, de pressupostos generals de l’Estat per a l’any 2023, BOE núm. 308, de 24 de desembre de 2022, (en endavant LPGE 2023), que regula en el seu “Títol III. De les despeses de personal”, i concretament dins del “Capítol I” les despeses del personal al servei del sector públic, l’increment de les retribucions del personal al servei del sector públic per a l’any 2023 (art. 19 Dos.1 i art. 19.Dos.2.a). Pel que fa a l’increment del 0,5% addicional cal tenir en compte també la Resolució de 4 d'octubre de 2023, de la Secretaria d'Estat de Funció Pública, per la qual es publica l'Acord del Consell de Ministres de 3 d'octubre de 2023, que aprova l'increment de les retribucions del personal al servei del sector públic previst en l'article 19. Dos.2.a) de la LPGE 2023. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
@@ -449,7 +439,6 @@ En els rebuts de nòmina figurarà el següent literal: “Abonament dels endarr
 **Segon** . Notificar aquest Acord, en la part relativa al personal empleat públic, als representants dels treballadors. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
@@ -482,7 +471,6 @@ Per majoria dels vots
 El control permanent s’exercirà sobre l’entitat local i els organismes públics en què es realitza la funció interventora amb l’objectiu de comprovar, de forma contínua, que el funcionament de l’ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
@@ -509,7 +497,6 @@ El PACF inclourà totes aquelles actuacions que derivin d'una obligació i aquel
 6. L’article 12.1. de la Llei 19/2014, de 29 de desembre, de Transparència, accés a la informació pública i bon govern disposa que les administracions públiques publicaran els plans i programes anuals i plurianuals en els quals es fixin objectius concrets, així com les activitats, mitjans i temps previst per a la seva consecució. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
@@ -544,7 +531,6 @@ Afegeix que quan el període mig de pagament d'una administració pública, d'ac
 a) L'import dels recursos que dedicarà mensualment al pagament a proveïdors per poder reduir el seu període mitjà de pagament fins el termini màxim que fixa la normativa sobre morositat. b) El compromís d'adoptar les mesures quantificades de reducció de despeses, increment d'ingressos o altres mesures de gestió de cobraments i pagaments, que li permeti generar la tresoreria necessària per a la reducció del seu període mitjà de pagament a proveïdors fins el 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
@@ -581,7 +567,6 @@ Per majoria dels vots
 #### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
@@ -622,7 +607,6 @@ DONAR COMPTE del decret aprovant el pla de disposició de fons de l’ajuntament
 7. Pagaments en compliment de sentències. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
@@ -659,7 +643,6 @@ Per majoria dels vots
 3. Consta en l’expedient l’informe d’Intervenció on es conclou: " El pla pressupostari a mig termini per al període 2025-2027 elaborat per l’ alcaldia, d’acord amb el quadre 1 de l’annex que s’adjunta al present informe. El Pla pressupostari a mig termini compleix amb amb la regla de la despesa així mateix s’incompleix amb l’estabilitat, d’acord amb el quadre 2 de l’Annex. El rati de deute viu és inferior al 110% dels ingressos corrents previstos" 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
@@ -694,14 +677,12 @@ Helena Masegosa Marin
 Oscar Vidal Rodríguez 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
 <!-- pàgina 20 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
@@ -727,14 +708,12 @@ Annex 1 del punt 6
 1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 21/03/2024 a les 13:46:19
 ```
 
 <!-- pàgina 22 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -868,7 +847,6 @@ Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR V
 Transcripció del decret número 2024-0000017 de l'ens Ajuntament de la Bisbal de Falset signat per: OSCAR VIDAL RODRIGUEZ - DNI *** (TCAT) en data: 27/02/2024 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -878,7 +856,6 @@ Helena Masegosa Marin - DNI ** (TCAT) el dia 21/03/2024 a les 13:45:35 i OSCAR V
 <!-- pàgina 28 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```

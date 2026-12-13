@@ -106,9 +106,6 @@ En la primera sessió, el tribunal va observa falta de documentació, per part d
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Xavier Ribas Espinar - DNI ** (TCAT) el dia 13/12/2023 a les 13:39:19, Jose Arjona Cruz - DNI ** (SIG) el dia 14/12/2023 a les 09:13:26
- i Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/12/2023 a les 08:58:20
 ```
 
 <!-- pàgina 3 -->
@@ -153,12 +150,9 @@ El tribunal, amb l’assessorament de la Sra. Lluïsa Pascual Beltran i Alejandr
 Una vegada fetes les valoracions, es procedeix a aixecar la sessió, i es convoca pel dimecres dia 29 de novembre, a les 09.00h de manera telemàtica, per acabar de fer les valoracions dels mèrits, de l’aspirant Jordi Mingo Sanchez. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Xavier Ribas Espinar - DNI ** (TCAT) el dia 13/12/2023 a les 13:39:19, Jose Arjona Cruz - DNI ** (SIG) el dia 14/12/2023 a les 09:13:26
- i Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/12/2023 a les 08:58:20
 ```
 
 <!-- pàgina 4 -->
@@ -203,9 +197,6 @@ El resultats són els següents:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Xavier Ribas Espinar - DNI ** (TCAT) el dia 13/12/2023 a les 13:39:19, Jose Arjona Cruz - DNI ** (SIG) el dia 14/12/2023 a les 09:13:26
- i Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/12/2023 a les 08:58:20
 ```
 
 <!-- pàgina 5 -->
@@ -248,9 +239,6 @@ Segon. PROPOSAR la constitució de la borsa de treball d’administratiu/iva, es
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Xavier Ribas Espinar - DNI ** (TCAT) el dia 13/12/2023 a les 13:39:19, Jose Arjona Cruz - DNI ** (SIG) el dia 14/12/2023 a les 09:13:26
- i Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/12/2023 a les 08:58:20
 ```
 
 <!-- pàgina 6 -->
@@ -274,8 +262,5 @@ Forès, a la data de la signatura electrònica,
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Xavier Ribas Espinar - DNI ** (TCAT) el dia 13/12/2023 a les 13:39:19, Jose Arjona Cruz - DNI ** (SIG) el dia 14/12/2023 a les 09:13:26
- i Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/12/2023 a les 08:58:20
 ```
 

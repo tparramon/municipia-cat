@@ -137,7 +137,6 @@ El tècnic redactor Aprovació municipal
 
 es
 
-César Cifuentes Rodríguez
 
 <!-- pàgina 3 -->
 
@@ -199,7 +198,6 @@ El tècnic redactor
 
 es
 
-César Cifuentes Rodríguez
 
 Aprovació municipal
 
@@ -729,7 +727,6 @@ je : 90. Pey 0.
 o OD É CG é s04564m (I Eng 974 formiga ESO).
 el : ES Ra
 
-César Cifuentes Rodríguez
 
 <!-- pàgina 6 -->
 
@@ -1969,7 +1966,6 @@ El tècnic redactor Aprovació municipal
 
 es
 
-César Cifuentes Rodríguez
 
 <!-- pàgina 12 -->
 
@@ -2010,7 +2006,6 @@ Títol del plànol
 Data Escala (A1) Núm. plànol Nom arxiu inf. Octubre 2012 1:4.000 P4 El tècnic redactor Aprovació municipal 
 
 
-César Cifuentes Rodríguez
 
 <!-- pàgina 14 -->
 
@@ -2060,7 +2055,6 @@ Títol del plànol
 Data Escala (A1) Núm. plànol Nom arxiu inf. Octubre 2012 1:4.000 P5.1 El tècnic redactor Aprovació municipal 
 
 
-César Cifuentes Rodríguez
 
 <!-- pàgina 15 -->
 
@@ -2098,7 +2092,6 @@ Títol del plànol **Diagnosi actual de la capacitat del col·lectors T=10 anys*
 Data Escala (A1) Núm. plànol Nom arxiu inf. Octubre 2012 1:4.000 P5.2 El tècnic redactor Aprovació municipal 
 
 
-César Cifuentes Rodríguez
 
 <!-- pàgina 16 -->
 
@@ -2133,7 +2126,6 @@ Títol del plànol
 Data Escala (A1) Núm. plànol Nom arxiu inf. Octubre 2012 1:4.000 P7 El tècnic redactor Aprovació municipal 
 
 
-César Cifuentes Rodríguez
 
 <!-- pàgina 18 -->
 
@@ -2196,7 +2188,6 @@ El tècnic redactor Aprovació municipal
 
 2
 
-César Cifuentes Rodríguez
 
 <!-- pàgina 19 -->
 
@@ -2290,7 +2281,6 @@ El tècnic redactor Aprovació municipal
 
 2
 
-César Cifuentes Rodríguez
 
 <!-- pàgina 20 -->
 
@@ -2399,7 +2389,6 @@ El tècnic redactor Aprovació municipal
 
 2
 
-César Cifuentes Rodríguez
 
 <!-- pàgina 21 -->
 
@@ -2479,7 +2468,6 @@ El tècnic redactor
 
 2
 
-César Cifuentes Rodríguez
 
 Aprovació municipal
 
@@ -2544,7 +2532,6 @@ El tècnic redactor Aprovació municipal
 
 es
 
-César Cifuentes Rodríguez
 
 <!-- pàgina 23 -->
 
@@ -2628,7 +2615,6 @@ El tècnic redactor
 
 es
 
-César Cifuentes Rodríguez
 
 Aprovació municipal
 
@@ -2700,7 +2686,6 @@ O o El tècnic redactor Aprovació municipal
 o 2 o
 - Co S
 i o
-César Cifuentes Rodríguez
 
 <!-- pàgina 25 -->
 
@@ -2753,7 +2738,6 @@ El tècnic redactor
 Aprovació municipal 
 
 
-César Cifuentes Rodríguez
 
 <!-- pàgina 27 -->
 
@@ -2789,4 +2773,3 @@ Data Escala (A1) Núm. plànol Nom arxiu inf. Octubre 2012 1:1.000 P8
 El tècnic redactor Aprovació municipal 
 
 
-César Cifuentes Rodríguez

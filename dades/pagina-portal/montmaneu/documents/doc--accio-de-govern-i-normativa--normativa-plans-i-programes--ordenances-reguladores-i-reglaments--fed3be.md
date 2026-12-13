@@ -64,7 +64,6 @@ b) Fomentar la prevenció i la recuperació dels residus amb la finalitat d’ev
 
 c)Regular la recollida selectiva dels residus i el seu trasllat a les instal·lacions de tractament i recuperació, amb criteris de preservació i millora de la qualitat ambiental i d’acord a l’interès general. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 3 -->
 
@@ -90,7 +89,6 @@ b) Recollida de reforç porta a porta de la fracció orgànica, vidre, paper-car
 
 c)Recollida selectiva en àrees tancades amb control d’accés per a la recollida de les fraccions orgànica, resta, vidre, envasos, paper-cartró i altres residus generats en petites quantitats via les minideixalleries ubicades dins les àrees tancades (oli vegetal usat, tèxtil, RAES, làmpades i fluorescents, piles, tòners, pintures i dissolvents, radiografies, etc) pels 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 4 -->
 
@@ -122,7 +120,6 @@ c) Vidre: inclou els residus d’envasos d’un sol ús, utilitzats per a les am
 
 d) Envasos: comprèn tota mena d’envasos domèstics i embalatges fabricats amb materials plàstics, metalls o materials compostos de dues o més fraccions, com els tetra 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 5 -->
 
@@ -150,7 +147,6 @@ a) Recollida: l’operació consistent a recollir, classificar i/o agrupar resid
 
 b) Productor: qualsevol persona, física o jurídica, l’activitat de la qual produeixi residus com a productor inicial i qualsevol persona, física o jurídica, que efectuï operacions de tractament previ, de barreja o d’altre tipus que ocasionin un canvi de naturalesa o de composició d’aquests residus. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 6 -->
 
@@ -174,7 +170,6 @@ e) Deixalleria: instal·lació de recepció selectiva de residus municipals, on 
 
 S’entén com a prestació del servei de recollida de residus les operacions següents: 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 7 -->
 
@@ -200,7 +195,6 @@ d) Bujol: element de contenció rígid i estanc amb rodes, estandarditzat pel Se
 
 e)Contenidors: element de contenció rígid i tancat, generalment de 800 litres fins a 5.000 litres de capacitat destinat a la deposició de diferents fraccions de residus (orgànica, paper-cartró, envasos, vidre i resta). 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 8 -->
 
@@ -234,7 +228,6 @@ i) Els residus procedents de la construcció, ja siguin d’obres menors o major
 
 j) Els detritus humans. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 9 -->
 
@@ -266,7 +259,6 @@ m) Qualsevol altre material residual assimilable als assenyalats en els punts an
 
 1. Tots els usuaris del Servei han de col∙laborar en el manteniment i conservació del medi ambient tot procurant adoptar una conducta que tendeixi a prevenir la generació de 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 10 -->
 
@@ -290,7 +282,6 @@ residus i participar en la recollida selectiva de manera que es minimitzin els i
 
 8. Resta prohibit moure o manipular els contenidors, bujols i cubells que estiguin ubicats a la via pública a raó del Servei de recollida. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 11 -->
 
@@ -318,7 +309,6 @@ Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 3. El Consell Comarcal podrà realitzar subsidiàriament els treballs de neteja i recollida de residus que segons la present Ordenança correspongui d’efectuar directament als habitants o responsables d’establiments, imputant-los el cost dels serveis prestats, i sense perjudici de les sancions que en cada cas corresponguin, ni del que civilment fos exigible. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 12 -->
 
@@ -352,7 +342,6 @@ Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 4. Els usuaris estan obligats a dipositar llurs residus dintre dels elements de contenció (bosses, cubells, bujols, contenidors) i a lliurar les deixalles en condicions que no produeixin abocaments mentre es presta el servei. Si per incompliment d’aquest deure es vessen residus a la via pública, l’usuari en serà el responsable. Tots els residus lliurats, separats en origen per fraccions, hauran d’encabir-se dins de les bosses, bosses estandarditzades, cubells i bujols, segons en cada cas estigui establert. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 13 -->
 
@@ -380,7 +369,6 @@ Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 2. Els cubells estandarditzats per a la recollida selectiva de la brossa orgànica porta a porta seran aportats gratuïtament a tots els usuaris per part del Consell Comarcal, de 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 14 -->
 
@@ -408,7 +396,6 @@ forma general abans de l’inici de la prestació del servei i als nous empadron
 
 1. Els usuaris generadors de residus domèstics tenen el dret a tenir un cubell multi material estandarditzat de color blanc de 40 litres de capacitat amb tancament hermètic, per al lliurament al carrer de les fraccions vidre, envasos i paper i cartró. Aquests cubells aniran numerats amb un adhesiu específic i un TAG identificatiu per a cada habitatge. En casos especials i a criteri del Servei, es podrà donar més d’un cubell per habitatge. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 15 -->
 
@@ -428,7 +415,6 @@ Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 2. Aquests cubells i bujols estandarditzats seran aportats gratuïtament a tots els usuaris per part del Consell Comarcal, de forma general abans de l’inici de la prestació del servei i als nous empadronats; i, posteriorment i en concepte de reposició, en cas de causa 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 16 -->
 
@@ -450,7 +436,6 @@ justificada (pèrdua, desaparició o trencament del cubell), sempre i quan no ha
 
 3. Els usuaris domèstics han de dipositar la fracció resta en una bossa tancada i lligada. Aquestes bosses es dipositaran i lliuraran al servei de recollida dins el cubell per la fracció resta de 20 litres gris. En tot cas, els particulars hauran de seguir les 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 17 -->
 
@@ -482,7 +467,6 @@ e) La gestió del bujol respecte a la neteja, ubicació interior i a la via púb
 
 1. A efectes de la recollida, es consideren habitatges disseminats tots aquells als quals no se’ls pot prestar el servei de recollida a la mateixa porta per problemes d’accessibilitat o 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 18 -->
 
@@ -508,7 +492,6 @@ per representar una despesa desproporcionada. Es consideren habitatges dissemina
 
 3. En cas de voler més cubells, bujols o contenidors, l’establiment haurà d’adquirir-lo pel seu compte. El Consell Comarcal facilitarà, en qualsevol cas, els adhesius i TAG identificatius necessaris per a tots els bujols o contenidors que l’establiment utilitzi per al servei porta a porta. Posteriorment, podrà lliurar-se un nou cubell o contenidor en 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 19 -->
 
@@ -540,7 +523,6 @@ e)La gestió del cubell o contenidor respecte neteja, ubicació interior i a la 
 
 # **Article 26. Del lliurament de la brossa orgànica** 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 20 -->
 
@@ -572,7 +554,6 @@ Les fundes compostables tenen la finalitat de protegir els bujols utilitzats per
 
 # **Article 31. Dels drets i deures dels usuaris** 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 21 -->
 
@@ -600,7 +581,6 @@ Resta prohibit el següent:
 
 2. Dipositar en l’interior dels elements de contenció (cubells, bosses o cubells estandarditzats) per a la recollida selectiva porta a porta qualsevol material o residu que no s’ajusti al que preveu aquesta Ordenança. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 22 -->
 
@@ -640,7 +620,6 @@ En aquests casos, s’informarà a l’usuari el motiu pel qual no s’ha presta
 
 2. Els usuaris estan obligats a retirar l’element de contenció buit o sobre el qual no s’ha prestat el servei de la via pública, per incompliment de les condicions de lliurament, 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 23 -->
 
@@ -670,7 +649,6 @@ El Consell Comarcal sancionarà a qui amb la seva conducta causi destorbs a la p
 
 3. En cas de necessitar elements de contenció específicament per l’acte, el Consell Comarcal cedirà els bujols i contenidors necessaris per a la seva recollida selectiva i els instal·larà i recollirà en el lloc especificat. En el cas de l’orgànica caldrà que s’hi incorpori una funda compostable per evitar bosses de plàstic. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 24 -->
 
@@ -700,7 +678,6 @@ Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 1. El present Títol regularà les condicions en les quals el Consell Comarcal prestarà, i l’usuari utilitzarà, els serveis destinats a la recollida selectiva dels residus comarcals produïts pels habitants i establiments comercials, no inclosos en el Títol II, mitjançant àrees tancades amb control d’accés. També serà d’aplicació per als habitants i establiments comercials dels nuclis i habitatges disseminats dels municipis inscrits al model de recollida porta a porta segons el que s’indica en l’article 22. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 25 -->
 
@@ -732,7 +709,6 @@ Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 # **Article 42. Dels materials de contenció estandarditzats per a la recollida en àrees tancades** 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 26 -->
 
@@ -758,7 +734,6 @@ Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 7. Els residus tèxtils sanitaris i excrements d’animals domèstics, formen part de la fracció resta i es recolliran juntament amb aquesta fracció. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 27 -->
 
@@ -790,7 +765,6 @@ Resta prohibit el següent:
 
 3. Dipositar en l’interior dels elements de contenció ((bujols i contenidors estandarditzats) o en la via pública residus impropis de la fracció que correspongui. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 28 -->
 
@@ -826,7 +800,6 @@ Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 # **Article 48. De l’aprofitament i de la recollida selectiva dels materials residuals continguts en els residus municipals** 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 29 -->
 
@@ -854,7 +827,6 @@ El Consell Comarcal sancionarà a qui amb la seva conducta causi destorbs a la p
 
 5. Correspondrà al Consell Comarcal, la neteja dels contenidors, el seu entorn i la reparació o substitució dels que s’hagin fet malbé. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 30 -->
 
@@ -884,7 +856,6 @@ Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 5. Els envasos lleugers, caldrà deixar-los amb una bossa gran lligada, lliurada pel mateix Servei del Consell Comarcal el dia de mercat, davant la parada una vegada finalitzi l’activitat. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 31 -->
 
@@ -918,7 +889,6 @@ Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 2. A títol enunciatiu i no excloent els objectes que s’inclouen en aquest servei de recollida selectiva s’entén per residus voluminosos els electrodomèstics de gran volum (màquines de rentar, cuines, televisors, frigorífics, etc.), mobles i andròmines (armaris, taules, somiers, cadires, matalassos, etc.), equips d’electrònica i ofimàtica (ordinadors, monitors, impressores, etc.) i altres elements (bicicletes, bastiments, banyeres, radiadors, portes, finestres, tubs, etc.). 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 32 -->
 
@@ -944,7 +914,6 @@ Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 1. Compren residus d’origen domèstic que per la seva naturalesa no son assimilables a les fraccions recollides selectivament (fracció orgànica, paper i cartró, envasos lleugers, vidre i voluminosos) i que donat que disposen d’una gestió específica de reciclatge i/o valorització no s’han de recollir ni tractar com a fracció resta. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 33 -->
 
@@ -968,7 +937,6 @@ En tot cas correspon als generadors singulars comercials separar en origen la br
 
 2. Els residus comercials són aquells residus municipals generals per l’activitat pròpia del comerç al detall, a l’engròs, hostaleria, bars, mercats, oficines i serveis. Són equiparables a questa categoria de residus, a efectes de gestió, els residus originats a la indústria que tenen consideració d’assimilables a residus municipals d’acord amb la normativa vigent en matèria de residus. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 34 -->
 
@@ -992,7 +960,6 @@ La gestió dels residus comercials es pot realitzar seguint les modalitats segü
 
 1. L’Ajuntament pot considerar de prestació no obligatòria el servei de recollida de residus comercials a establiments que produeixin més de 1.000 litres diaris de residus. Tenint en compte les característiques dels residus generats per una activitat concreta pot considerar de prestació no obligatòria la recollida de totes o alguna de les fraccions generades. En aquests casos, els titulars d’aquests establiments o activitats han de disposar del corresponent contracte amb empreses autoritzades 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 35 -->
 
@@ -1018,7 +985,6 @@ En el supòsit que el comerç tingui concertada la recollida d’aquest tipus de
 
 1. Tenen condició de residus industrials els materials sòlids, gasosos o líquids resultants d’un procés de fabricació, de transformació, d’utilització, de consum o de neteja, el productor o el posseïdor dels quals té voluntat de desprendre-se’n i que, d’acord amb la Llei de residus, no poden ser considerats residus municipals. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 36 -->
 
@@ -1050,7 +1016,6 @@ Els establiments o les empreses que produeixen residus industrials o que en són
 
 # **CAPÍTOL I Classificació i tipificació** 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 37 -->
 
@@ -1090,7 +1055,6 @@ l) Lliurar residus fora dels horaris de recollida.
 
 m) Dipositar en l’interior dels elements de contenció per a la recollida selectiva qualsevol material o residu que no s’ajusti al que preveu aquesta ordenança. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 38 -->
 
@@ -1130,7 +1094,6 @@ m) Utilitzar el servei públic per part d’activitats econòmiques que han esta
 
 n) Utilitzar qualsevols dels elements de contenció presents a la via pública adscrits a la recollida municipal de residus per part d’activitats econòmiques i professionals (paletes, pintors, jardiners, tallers d’automoció, establiments d’electrodomèstics, mobles i matalassos, ...) perquè han de disposar de gestors de residus autoritzats. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 39 -->
 
@@ -1166,7 +1129,6 @@ Les sancions a imposar per infracció d’aquesta Ordenança son les següents:
 
 3. Les infraccions molt greus comeses pels usuaris domèstics es sancionaran amb multes de 251€ fins a 500€. Les infraccions molt greus comeses pels usuaris comercials i industrials es sancionaran amb multes que aniran de 3.001 € a 6.000 €. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 40 -->
 
@@ -1208,7 +1170,6 @@ Son criteris objectius:
 
 a) L’afectació de la salut i la seguretat de les persones. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 41 -->
 
@@ -1252,7 +1213,6 @@ Per mitjà de Decret de la Presidència, s’acordarà la incoació de l’exped
 
 L’instructor formularà el corresponent plec de càrrecs, d’acord amb el contingut descrit en el Decret Legislatiu 1/2009, pel qual s’aprova el Text refós de la Llei reguladora dels residus el qual es notificarà a la persona interessada, per a la seva resposta i aportació o proposició de proves. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 42 -->
 
@@ -1278,7 +1238,6 @@ Per a les infraccions tipificades com a lleus se seguirà el procediment abreuja
 
 5. Es produirà la caducitat si transcorreguts sis mesos des de l'inici de l'expedient no ha recaigut resolució sancionadora. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 43 -->
 
@@ -1316,7 +1275,6 @@ Les persones o entitats inspeccionades, a requeriment dels inspectors, han de:
 
 - c) Permetre als inspectors la comprovació directa de qualsevol acció que es relacioni amb la seva funció derivada d’aquesta Ordenança. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 
 <!-- pàgina 44 -->
 
@@ -1336,5 +1294,4 @@ Amb la promulgació de la present ordenança queda derogada qualsevol altra que 
 
 Aquesta ordenança entrarà en vigor l’endemà de la seva publicació i mantindrà la seva vigència mentre no se n’aprovi la modificació o derogació expressa. 
 
-Plaça Sant Miquel núm. 5 · 08700 Igualada ·  93 805 15 85 · www.anoia.cat
 

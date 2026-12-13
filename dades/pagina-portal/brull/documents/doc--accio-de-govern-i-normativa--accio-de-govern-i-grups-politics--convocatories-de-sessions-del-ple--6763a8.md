@@ -70,7 +70,6 @@ Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 05
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS Núm.: **2024/8** 
 
 **DOCUMENT** 
 
@@ -123,11 +122,9 @@ L’alcalde proposa al Ple l’adopció dels acords següents:
 
 Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimitat dels assistents amb el següent resultat: 6 vots a favor del Grup Polític Ara Brull. No s'han produït abstencions. No hi ha vots en contra. 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS Núm.: **2024/8** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2024/8_Acta PLE-23/09/2024-4 _26092024** (versión 2) 
 
@@ -174,7 +171,6 @@ L’alcalde proposa al Ple l’adopció dels acords següents:
 
 Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimitat dels assistents amb el següent resultat: 6 vots a favor del Grup Polític Ara Brull. No s'han produït abstencions. No hi ha vots en contra. 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 4 -->
 
@@ -239,11 +235,9 @@ Romanent de tresoreria per a despeses generals **:**
 
 2n.- Sotmetre l’expedient aprovat inicialment a informació  pública per un termini de 15 dies hàbils, mitjançant anunci al Butlletí Oficial de la Província de Barcelona i en el tauler electrònic de l’ajuntament. 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2024/8** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2024/8_Acta PLE-23/09/2024-4 _26092024** (versión 2) 
 
@@ -286,11 +280,9 @@ El darrer esclat el trobem amb **l’Agència de la Natura de Catalunya (ANACAT)
 
 És per aquest motiu que **reclamem al nou Govern de la Generalitat de Catalunya** a què procedeixi a la immediata paralització de l’aprovació del Decret d’Estatuts de l’Agència de la Natura de Catalunya, iniciï el necessari diàleg amb els aquí sotasignants que actuem per mitjà de País Rural, i accepti instar al Parlament de Catalunya a una revisió integral dels articles de la Llei de l’ANACAT, amb la finalitat de crear una nova 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS Núm.: **2024/8** 
 
 **DOCUMENT** 
 
@@ -329,7 +321,6 @@ Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimit
 
 **Nom del document** DEC_ALC_2024/118_AMPLIACIÓ VISITA PÚBLICA I CONDICIONAMENT DEL SECTOR DE PONENT DEL CONJUNT MONUMENTAL DEL MONTGRÒS DEC_ALC_2024/119_DELEGACIO MANCOMUNITAT_PACTE ESTAT_2024 DEC_ALC_2024/120_APROVACIO MODIFICACIO PRESSUPOST: GENERACIO <u>CREDIT</u> DEC_ALC_2024/121_CONTRACTACIO PERSONAL LABORAL TEMPORAL. PLA OCUPACIO DEC_ALC_2024/122_APROVAR RECONIEXER ORDENAR PAGAMENTS <u>JULIOL</u> DEC_ALC_2024/123_APROVACIO LLICENCIA OBRES I LIQUIDACIO DESPLAÇAMENT CAMI DEC_ALC_2024/124_APROVACIO MODIFICACIO GENERACIO CREDIT_ SECTORITZACIO AIGUA I TELEGESTIO AREA EMERGENCIA DEC_ALC_2024/125_DEC_ALC__LLICENCIA OBRES ESTESA FIBRA OPTICA_BV-5301 DEC_ALC_2024/126_APROVAR_RECONEIXER_PAGAR_FACTURES I PAGAMENTS AGOST DEC_ALC_2024/127_APROVAR LLICENCIA OBRES REFORMA ET 041 PARROQUIA I LIQUIDACIO DEC_ALC_2024/128_ADJUDICACIO <u>CONTRACTE MENOR SECTORITZACIO XARXA AIGUA EL BRULL</u> DEC_ALC_2024/129_ACCEPTACIO PROGRAMA SECTORIAL DE MILLORA DE LES XARXES D ABASTAMENT D AIGUA DEC_ALC_2024/130_PRORROGA ESTESA FIBRA_DENEGADA DEC_ALC_2024/131_APROVACIO LLICENCIA OBRES I LIQUIDACIO PER FINALITZACIO OBRES MASIA DEC_ALC_2024/132_AMPLIACIO RESOLUCIO 2024_129 DEC_ALC_2024/133_APROVACIO EXP MODIFICACIO PRESSUPOST. GENERACIO <u>CREDIT_CATALEG</u> DEC_ALC_2024/134_APROVACIO LLICENCIA OBRES I LIQUIDACIO_CONSOLIDACIO <u>CAMI</u> DEC_ALC_2024/135_APROVACIO MODIFICACIO PRESSUPOST. GENERACIO CREDIT: MILLORA INFRAESTRUCTURES <u>QUALITAT D L AIGUA CONSUM HUMA</u> DEC_ALC_2024/136_CONVOCATORIA PLE-23/09/2024-4 DEC_ALC_2024/137_DILIGENCIES <u>GOSSOS 915072_2024</u> 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 7 -->
 
@@ -360,5 +351,4 @@ Ajuntament
 
 **<u>2.- Precs i preguntes</u>** No n’hi ha. L’alcalde aixeca la sessió. L’alcalde La secretària El Brull, a data de signatura electrònica **Signat electrònicament per qui s’indica.** 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 

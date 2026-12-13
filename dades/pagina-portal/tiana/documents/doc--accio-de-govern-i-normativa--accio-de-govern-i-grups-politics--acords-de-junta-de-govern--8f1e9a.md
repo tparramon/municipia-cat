@@ -52,7 +52,6 @@ No n’hi ha.
 
 <!-- pàgina 2 -->
 
-JGL270121 
 
 # **3.- DESPESES, PAGAMENTS I EXACCIONS.** 
 
@@ -74,7 +73,6 @@ JGL270121
 
 <!-- pàgina 3 -->
 
-JGL270121 
 
 
 - Autoritzar a càrrec de l’aplicació pressupostària 3231-22609 “Projectes Escolars" del pressupost prorrogat del 2020, una despesa de 1.890,00 euros, a FUNBRAIN S.L, pel Projecte Ciència Tecnologia i Dona. (Exp. 208/21) 
@@ -97,7 +95,6 @@ JGL270121
 
 <!-- pàgina 4 -->
 
-JGL270121 
 
 Donar conformitat als següents abonaments presentats per Ndavant corresponents al mes de desembre de 2020: escola de música: 195,79 euros; escola bressol: 295,30 euros; escola bressol Cr. Josep París: 295,30 euros. 
 
@@ -126,7 +123,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 5 -->
 
-JGL270121 
 
 Camí dels Francesos,XXX, treballs consistents en la tala d'un arbre, una xicrandra (Jacaranda mimosifolia _)_ 
 
@@ -158,7 +154,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 6 -->
 
-JGL270121 
 
 **- Exp. 2892/20.-** Autoritzar a XXX, per realitzar a la finca sita a l'Av. Onze de setembre, XXX, treballs consistents en la substitució de paviment, enderroc de llar de foc i col·locació de gespa artificial. 
 
@@ -190,7 +185,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 7 -->
 
-JGL270121 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -223,7 +217,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 8 -->
 
-JGL270121 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -252,7 +245,6 @@ De conformitat amb l’establert a l’Ordenança Fiscal núm. 23, reguladora de
 
 <!-- pàgina 9 -->
 
-JGL270121 
 
 -    19,90 euros  per l'import de la taxa per l'expedició de llicències (tarifa mínima). 
 
@@ -284,7 +276,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 10 -->
 
-JGL270121 
 
 - 166,53 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). 
 
@@ -312,7 +303,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 11 -->
 
-JGL270121 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 4.405,50 euros, s’aprova la següent liquidació: 
 
@@ -351,7 +341,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 12 -->
 
-JGL270121 
 
 - 2.037,13 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
@@ -382,7 +371,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 13 -->
 
-JGL270121 
 
 # **Exp. 99/21** 
 
@@ -409,7 +397,6 @@ Atès que segon resulta de l’informe tècnic  que consta a l’expedient resta
 
 <!-- pàgina 14 -->
 
-JGL270121 
 
 1.- Aprovar, a l’emparament de l’establert a l’article 118 de la Llei 9/2017 de Contractes del Sector Públic,  el contracte menor per a l’administració i manteniment SW sistema videovigilància policia  per al període de gener a setembre 2021, d’acord amb l’oferta presentada i l’informe  que consta a l’expedient. 
 

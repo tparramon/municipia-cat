@@ -76,9 +76,7 @@ https://www.gencat.cat/dogc
 
 2/7 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8246 - 14.10.2020 
 
 CVE-DOGC-A-20280034-2020 
 
@@ -112,19 +110,14 @@ http://tes.gencat.cat/rpucportal/AppJava/cercaExpedient.do? reqCode=veureFitxa&c
 
 La consulta de l'expedient administratiu es podrà fer, presencialment, en qualsevol dels serveis territorials d'Urbanisme, de 9 a 14 hores, de dilluns a divendres feiners. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/7 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8246 - 14.10.2020 
 
 CVE-DOGC-A-20280034-2020 
 
@@ -144,19 +137,14 @@ NNUU_cat-00.pdf
 
 (20.280.034) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/7 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8246 - 14.10.2020 
 
 CVE-DOGC-A-20280034-2020 
 
@@ -196,19 +184,14 @@ La Modificació puntual de les Normes subsidiàries de Sora es formalitza mitjan
 
 1 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/7 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8246 - 14.10.2020 
 
 CVE-DOGC-A-20280034-2020 
 
@@ -250,19 +233,14 @@ S’introdueix l’articulat normatiu de la creació i definició del Sistema d�
 
 2 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 6 -->
 
 6/7 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8246 - 14.10.2020 
 
 CVE-DOGC-A-20280034-2020 
 
@@ -302,19 +280,14 @@ Ateses les diferents característiques dels equipaments, aquests reben un tracta
 
 3 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 7 -->
 
 7/7 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8246 - 14.10.2020 
 
 #### CVE-DOGC-A-20280034-2020 
 
@@ -352,9 +325,6 @@ Es defineixen les condicions d’ordenació i paràmetres concrets a cadascuna d
 
 4 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 

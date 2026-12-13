@@ -48,7 +48,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 1
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 2 
 
 ## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -79,7 +78,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 2
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 3 
 
 **LLIBRE A** 
 
@@ -111,7 +109,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 3
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 4 
 
 ## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -142,7 +139,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 4
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 5 
 
 |**A**<br>**LLIBRE**|**LIBRO A: BIENES, DERECHOS Y OB**|**LIGACIONES DEL E**|**NTE LOCAL**||||||||
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -170,7 +166,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 5
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 6 
 
 ## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -201,7 +196,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 6
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 7 
 
 ## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -232,7 +226,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 7
 
 Data obtenció 
 
-Data obtenció 12/12/2023 14:21 Pàg. 8 
 
 **LLIBRE** 
 
@@ -267,7 +260,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 8
 
 Data obtenció 
 
-Data obtenció 12/12/2023 14:21 Pàg. 9 
 
 **LLIBRE A** 
 
@@ -297,7 +289,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 9
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 10 
 
 **LLIBRE** 
 
@@ -330,7 +321,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 10
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 11 
 
 |**LLIBRE**|**A**|**LIBRO A: BIENES, DERE**|**CHOS Y OB**|**LIGACIONES DEL E**|**NTE LOCAL**||||||
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -358,7 +348,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 11
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 12 
 
 **LLIBRE** 
 
@@ -390,7 +379,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 12
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 13 
 
 **LLIBRE** 
 
@@ -424,7 +412,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 13
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 14 
 
 **LLIBRE** 
 
@@ -492,7 +479,6 @@ Pàg.
 
 Data obtenció 
 
-Data obtenció 12/12/2023 14:21 Pàg. 16 
 
 **LLIBRE** 
 
@@ -525,7 +511,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 16
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 17 
 
 **LLIBRE** 
 
@@ -556,7 +541,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 17
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 18 
 
 Pàg. 
 
@@ -664,7 +648,6 @@ Pàg.
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 21 
 
 **LLIBRE A** 
 
@@ -697,7 +680,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 21
 
 Data obtenció 
 
-Data obtenció 12/12/2023 14:21 Pàg. 22 
 
 **LLIBRE** 
 
@@ -730,7 +712,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 22
 
 Data obtenció 
 
-Data obtenció 12/12/2023 14:21 Pàg. 23 
 
 **LLIBRE A** 
 
@@ -761,7 +742,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 23
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 24 
 
 **LLIBRE** 
 
@@ -794,7 +774,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 24
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 25 
 
 Pàg. 
 
@@ -830,7 +809,6 @@ Pàg.
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 26 
 
 **LLIBRE** 
 
@@ -863,7 +841,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 26
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 27 
 
 Pàg. 
 
@@ -899,7 +876,6 @@ Pàg.
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 28 
 
 Pàg. 
 
@@ -972,7 +948,6 @@ Pàg.
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 30 
 
 **LLIBRE** 
 
@@ -1005,7 +980,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 30
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 31 
 
 **LLIBRE** 
 
@@ -1038,7 +1012,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 31
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 32 
 
 **LLIBRE** 
 
@@ -1070,7 +1043,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 32
 
 **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 33 
 
 **LLIBRE** 
 
@@ -1103,7 +1075,6 @@ Data obtenció 12/12/2023 14:21 Pàg. 33
 
 # **<mark>1390-Ajuntament de Mura</mark>** 
 
-Data obtenció 12/12/2023 14:21 Pàg. 34 
 
 |**A**<br>**LLIBRE**||**LIBRO A: BIENES,**|**DERECHOS Y OBLIGACIONES DEL E**|**NTE LOCAL**|||||||
 |---|---|---|---|---|---|---|---|---|---|---|

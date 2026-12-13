@@ -46,7 +46,6 @@ JGL290622
 
 <!-- pàgina 2 -->
 
-JGL290622 
 
 **<mark>---------------------</mark>** 
 
@@ -74,7 +73,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 3 -->
 
-JGL290622 
 
 <mark>despesa de</mark> **<mark>261,31</mark>** <mark>euros per l'ajut subministraments llum i gas. (Exp.1822/2022).</mark> 
 
@@ -104,7 +102,6 @@ _<mark>ES PROPOSA CP4 INSTAL·LACIÓ SOLAR FOTOVOLTAICA (>10KW) PER APROFITAMENT
 
 <!-- pàgina 4 -->
 
-JGL290622 
 
 _<mark>4.- Informe</mark>_ 
 
@@ -140,7 +137,6 @@ _<mark>PER TAL DE OBTENIR LA BONIFICACIÓ DEL IBI CALDRA PRESENTAR ELS DOCUMENTS
 
 <!-- pàgina 5 -->
 
-JGL290622 
 
 treballs consistents en la tala de dos arbres, un pi i un cedre (Pinus pinea i Cedrus deodara). 
 
@@ -168,7 +164,6 @@ De conformitat amb l’establert a l’Ordenança Fiscal núm. 23, reguladora de
 
 <!-- pàgina 6 -->
 
-JGL290622 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -191,7 +186,6 @@ El dipòsit previ serà retingut com a garantia. El termini per efectuar la repo
 
 <!-- pàgina 7 -->
 
-JGL290622 
 
 # <mark>ACORDA</mark> 
 
@@ -223,7 +217,6 @@ JGL290622
 
 <!-- pàgina 8 -->
 
-JGL290622 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -250,7 +243,6 @@ JGL290622
 
 <!-- pàgina 9 -->
 
-JGL290622 
 
 # **<mark>Exp. 1888/2022.</mark>** 
 
@@ -282,7 +274,6 @@ Primer. Adjudicar el contracte menor per a l'organització i contractació del c
 
 <!-- pàgina 10 -->
 
-JGL290622 
 
 Segon. Autoritzar i disposar una despesa per import de 5.082,00 euros (Preu: 4.200,00 euros + 21% d’IVA: 882,00 euros), a favor de BOLSON LAB, S.L.U, amb CIF B66637737, amb càrrec a l’aplicació pressupostària de despesa SG 92000 226 04 de l’exercici 2022, prorrogat del 2021. 
 
@@ -313,7 +304,6 @@ Vist que el termini d’execució del servei és de 4 mesos aproximadament a par
 
 <!-- pàgina 11 -->
 
-JGL290622 
 
 Vist l’informe d’adjudicació de contractació menor de data 23 de juny de 2022, obrant a l’expedient. 
 
@@ -341,7 +331,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 12 -->
 
-JGL290622 
 
 **Quart.** Comunicar a la interessada que haurà d’incloure la referència següent als albarans i factures: 220220007158 
 

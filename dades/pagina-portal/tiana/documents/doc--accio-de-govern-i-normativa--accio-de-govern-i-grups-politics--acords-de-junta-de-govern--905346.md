@@ -52,7 +52,6 @@ JGL190221
 
 <!-- pàgina 2 -->
 
-JGL190221 
 
 **<mark>---------------------</mark>** 
 
@@ -86,7 +85,6 @@ JGL190221
 
 <!-- pàgina 3 -->
 
-JGL190221 
 
 <mark>imports de 674,83€ i 2.270,81 en els termes que consten a l’informe d’intervenció. (Exp. 472/21).</mark> 
 
@@ -112,7 +110,6 @@ JGL190221
 
 <!-- pàgina 4 -->
 
-JGL190221 
 
 <mark>- Autoritzar a càrrec de l’aplicació pressupostària</mark> _<mark>2310-48011 “Ajuts Socials Habitatge”,</mark>_ <mark>una despesa de</mark> **<mark>600,00</mark>** <mark>euros per l'ajut de subministraments. (Exp. 364/21)</mark> 
 
@@ -134,7 +131,6 @@ JGL190221
 
 <!-- pàgina 5 -->
 
-JGL190221 
 
 
 <mark>- Autoritzar, a petició de la regidoria d'esports,  el dipòsit d'una fiança de 100 euros, a Associació Avant, per la cessió de forma gratuïta de dues cadires adaptades de muntanya model Joelette, amb motiu de la passejada del dia 27 de febrer per inauguració dels itineraris inclusius. (Exp. 522/21)</mark> 
@@ -163,7 +159,6 @@ JGL190221
 
 <!-- pàgina 6 -->
 
-JGL190221 
 
 <mark>Condició de la llicència:</mark> 
 
@@ -191,7 +186,6 @@ JGL190221
 
 <!-- pàgina 7 -->
 
-JGL190221 
 
 <mark>2.- Autoritzar la Sra. Alcaldessa Presidenta,  Marta Martorell Camps, per signar quants documents siguin necessaris per a l’efectiu compliment de l’anterior acord, i en especial per a la signatura del referit conveni.</mark> 
 
@@ -217,7 +211,6 @@ JGL190221
 
 <!-- pàgina 8 -->
 
-JGL190221 
 
 <mark>L’obra pendent d’executar corresponent a la fase 2  està al voltant del 2025%, constituint-se un aval per Fem Ciutat SCCL a favor de  l’ Ajuntament de Tiana, en garantia de la seva total execució.</mark> 
 
@@ -243,7 +236,6 @@ JGL190221
 
 <!-- pàgina 9 -->
 
-JGL190221 
 
 <mark>Atès que l’aplicació de càrrecs, devolucions d’ingressos indeguts i compensacions a favor de l’ORGT s’ha practicat correctament.</mark> 
 
@@ -279,7 +271,6 @@ JGL190221
 
 <!-- pàgina 10 -->
 
-JGL190221 
 
 <mark>2.- Participar a la fase comarcal, convocada pel Consell Comarcal del Maresme.</mark> 
 
@@ -308,7 +299,6 @@ JGL190221
 
 <!-- pàgina 11 -->
 
-JGL190221 
 
 <mark>1er trimestre, saldo a favor de SOREA: 1.342,63 euros. 2on trimestre, saldo a favor de SOREA: 2.449,67 euros. 3er trimestre, saldo a favor de SOREA: 6.072,84 euros. 4art trimestre, saldo a favor de SGAB: 280,05 euros.</mark> 
 

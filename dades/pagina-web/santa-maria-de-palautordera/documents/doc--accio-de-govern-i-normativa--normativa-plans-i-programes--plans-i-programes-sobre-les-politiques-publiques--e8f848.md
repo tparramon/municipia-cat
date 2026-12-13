@@ -81,7 +81,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 1
 ||8.1.4<br>Variació de la intensitat de precipitació en funció de la durada..............67|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 2
 
 <!-- pàgina 4 -->
 
@@ -115,7 +114,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 2
 |10.6|M|ATERIALS DE LA XARXA.......................................................................103|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 3
 
 <!-- pàgina 5 -->
 
@@ -148,7 +146,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 3
 ||14.4.2.1<br>Efluents domèstics .......................................................................132|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 4
 
 <!-- pàgina 6 -->
 
@@ -182,7 +179,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 4
 |15.2.16|Carrer d’Arton Puigvert.....................................................................156|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 5
 
 <!-- pàgina 7 -->
 
@@ -216,7 +212,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 5
 |15.11<br>CO|NTROL D’ABOCAMENTS.....................................................................182|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 6
 
 <!-- pàgina 8 -->
 
@@ -249,7 +244,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 6
 |16.5<br>VOLU|MS D’AIGUA.....................................................................................216|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 7
 
 <!-- pàgina 9 -->
 
@@ -262,7 +256,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 7
 |17.5|TOTAL........................................................................................................220|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 8
 
 <!-- pàgina 10 -->
 
@@ -280,7 +273,6 @@ Per a la realització de l’estudi, s’ha estructurat una base de dades amb in
 
 D’altra banda, amb l’objectiu d'obtindre un primer diagnòstic de la xarxa, s'ha dut a terme un model matemàtic bàsic de la xarxa que s’ha simulat amb el simulador hidràulic SWMM 5.0, amb el qual s'han analitzat els resultats. Aquest model s'ha 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 9
 
 <!-- pàgina 11 -->
 
@@ -290,7 +282,6 @@ Després del primer diagnòstic de la xarxa, s'han detectat les zones més sensi
 
 En l’apartat de solucions proposades es descriuen fil per randa les accions que es consideren necessàries per a garantir un funcionament correcte de les instal·lacions del sanejament. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 10
 
 <!-- pàgina 12 -->
 
@@ -303,7 +294,6 @@ Santa Maria de Palautordera és un municipi ubicat a la zona est del Vallès Ori
 
 La comunicació amb la resta de la comarca es fa per la carretera, que travessa la vila i que uneix la carretera de Granollers a Girona (C-25), amb la comarca d'Osona després d’enfilar-se pel Montseny. La distància del nucli urbà respecte de la cruïlla d’ambdues carreteres és de 4 quilòmetres. L’estació de ferrocarril està situada a 3 quilòmetres del nucli per la mateixa carretera. El nucli del municipi està envoltat per diverses rondes que faciliten la comunicació entre els diferents barris i sectors. D'altra banda, es pot accedir a la zona del Virgili, Temple i ca l'Abril a través d'una carretera coneguda popularment com "la drecera", seguint la qual s'arriba també a Sant Celoni. Santa Maria de 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 11
 
 <!-- pàgina 13 -->
 
@@ -325,7 +315,6 @@ A Santa Maria de Palautordera se celebra la Festa Major, anomenada també del Re
 
 **Masos:** vil•la rural de Pinells i vil•la de Romans, documentades ambdues l'any 908, i els masos de Can Pou, amb una finestra gòtica del s. XVI; Can Sala, refeta al s. XVII, i Can Barceló. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 12
 
 <!-- pàgina 14 -->
 
@@ -349,7 +338,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 12
 
 - Reial Decret 606/2003, de 23 de maig, pel qual es modifica el Reial Decret 849/1986, d'11 d'abril, pel qual s'aprova el Reglament del Domini Públic Hidràulic, que desenvolupa els Títols preliminar, I, IV, V, VI i VIII de la Llei 29/1985, de 2 d'agost, d'Aigües 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 13
 
 <!-- pàgina 15 -->
 
@@ -375,7 +363,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 13
 
 - Proposta modificada de Directiva del Consell per la qual s’estableix un marc comunitari d'actuació en l'àmbit de la política d'aigües (COM (97) 49 final (98/C 198/17) 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 14
 
 <!-- pàgina 16 -->
 
@@ -397,7 +384,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 14
 
 - Llei 29/1985, de 2 de agost, d'aigües 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 15
 
 <!-- pàgina 17 -->
 
@@ -435,7 +421,6 @@ De mode simplificat, el procés dut a terme per a l’elaboració del Pla direct
 
 # 10 Redacció del Pla director 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 16
 
 <!-- pàgina 18 -->
 
@@ -473,7 +458,6 @@ Entre les dades i informació que s'ha recopilat cal citar:
 
 - Dades sobre les connexions de la xarxa de sanejament de Sant Esteve a la de Santa Maria de Palautordera 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 17
 
 <!-- pàgina 19 -->
 
@@ -503,7 +487,6 @@ No obstant això, tenint en compte la **orografia del terreny** , es poden defin
 
 En les imatges següents es mostren els sectors de funcionament de la xarxa sobre ortofoto. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 19
 
 <!-- pàgina 21 -->
 
@@ -519,7 +502,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 19
 
 En la imatge següent es mostra la classificació de col·lectors de la xarxa per la seva pertinença als sectors definits anteriorment. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 20
 
 <!-- pàgina 22 -->
 
@@ -539,7 +521,6 @@ En aquest darrer sector, les aigües residuals generades pels nuclis d'El Virgil
 La imatge següent mostra la ubicació de la citada EDAR de Sant Celoni respecte als nuclis del Sector 5. 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 22
 
 <!-- pàgina 24 -->
 
@@ -550,7 +531,6 @@ Aquesta nova depuradora s’ha dissenyat per a una població equivalent de 4.040
 En les imatges següents es mostra el traçat dels interceptors comentats anteriorment així com la ubicació de l'EDAR de VILALBA SASSERA. 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 23
 
 <!-- pàgina 25 -->
 
@@ -599,14 +579,12 @@ La longitud total de la xarxa s'ha estimat en uns 60 km partint del treball topo
 <!-- Start of picture text -->
 Unitaris<br>Distribució de longitud de colectors Pluvials<br>Impulsions<br>2%<br>9%<br>89%<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 25
 
 <!-- pàgina 27 -->
 
 En la imatge següent es mostra la totalitat de la xarxa de sanejament inventariada (treballs topogràfics) classificada pel seu tipus de col·lector: 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 26
 
 <!-- pàgina 28 -->
 
@@ -626,14 +604,12 @@ S’observa en la imatge anterior, com el 91% dels pous del sistema són de tipu
 
 Quant a l’anàlisi del nombre de pous per longitud de xarxa, observem que el sistema de sanejament de Santa Maria de Palautordera presenta **1 pou cada 62 metres** . És una xifra un tant elevada per a una xarxa principalment unitària. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 27
 
 <!-- pàgina 29 -->
 
 A continuació es mostra el pla d’ubicació dels pous, classificats per la seua tipologia. 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 28
 
 <!-- pàgina 30 -->
 
@@ -681,7 +657,6 @@ EBAR SANT ESTEVE
 
 - Configuració: 1+1 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 29
 
 <!-- pàgina 31 -->
 
@@ -692,7 +667,6 @@ Pel fet que el sistema és de tipus unitari, es fa necessària la presència de 
 A continuació es mostra la ubicació i detalls de cada un d’ells. 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 30
 
 <!-- pàgina 32 -->
 
@@ -732,7 +706,6 @@ Pàg. 31
 S’ha inventariat un total de **363 embornals** , tal com mostra la següent imatge (en roig) 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 32
 
 <!-- pàgina 34 -->
 
@@ -745,7 +718,6 @@ En ambdós urbanitzacions només es va poder inventariar una petita part de la x
 
 En tot cas, per a analitzar el funcionament de la xarxa per mitjà de modelització matemàtica, s'ha estimat el traçat i característiques d’aquests col·lectors basant-se en la informació subministrada pels tècnics municipals. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 33
 
 <!-- pàgina 35 -->
 
@@ -767,7 +739,6 @@ En aquesta forma, la representació del relleu coexistia amb altres fets temàti
 
 No obstant aquestos avantatges, i altres que es podrien mencionar, les operacions analítiques sobre el relleu, eren summament laborioses i difícils de realitzar. D'aquesta manera, moltes aplicacions pràctiques quedaven limitades per l'organització analògica 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 34
 
 <!-- pàgina 36 -->
 
@@ -789,7 +760,6 @@ La Digitalització de la informació sobre altures continguda en el mapa topogr�
 
 Les corbes de nivell constituïxen una font especialment convenient per a generar un Model Digital del Terreny. La seva densitat varia del mode mes adequat per a obtenir una representació fidedigna del fenomen de l'altitud. Com és conegut les corbes guarden un interval major en les zones planes i estan mes pròximes en les zones de relleu mes mogut, justament la forma mes adequada per a representar el fenomen estudiat. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 35
 
 <!-- pàgina 37 -->
 
@@ -811,7 +781,6 @@ Els procediments d'interpolació són molt distints segons es desitge obtenir el
 
 La informació arreplegada en un MDT en forma de matriu d'altures, es pot visualitzar de molt diverses maneres. Una de les més senzilles és atorgar un color o un símbol gràfic a cada element de la matriu, de manera que el esmentat color o símbol sigui proporcional a l'altura existent en aquest punt. Una altra solució molt emprada és l'elaboració dels coneguts mapes d'isolíneas o corbes de nivell, els quals són fàcilment 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 36
 
 <!-- pàgina 38 -->
 
@@ -833,7 +802,6 @@ Utilitzant la informació topogràfica representada en un MDT és possible reali
 
 - 4 Càlcul de magnituds geomètriques: volum sota la superfície tridimensional que constitueix el MDT, càlcul del volum entre dues superfícies ondulades, una per exemple la del MDT real i l'altra la que existiria en cas de dur a terme una obra, per exemple la construcció d'una carretera; d'aquesta manera, és possible conéixer el volum de terres que és necessari moure (tant per a buidar porcions del terreny com per a omplir altres) en la realització de les diferents alternatives de construcció existents. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 37
 
 <!-- pàgina 39 -->
 
@@ -849,7 +817,6 @@ Per a la confecció del MDT s'ha utilitzat el Sistema d'Informació Geogràfica 
 
 El MDT empleat s'ha subdividit en 4 malles que cobreixen àrees de 14 km x 9.8 km, amb un sobrepasse cap a fora per a assegurar la continuïtat entre models limítrofs que varia des de 50 metres fins a 200 metres. Açò suposa una superfície total aproximada de 549 quilòmetres quadrats i aproximadament 22 milions de punts de cota per a tota 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 38
 
 <!-- pàgina 40 -->
 
@@ -864,7 +831,6 @@ _Modelo digital del terreny de Santa Maria de Palautordera_
 
 En la vista 3D s'han incorporat les ortofotos disponibles i s'ha creat una imatge virtual de la ciutat de Santa Maria de Palautordera. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 39
 
 <!-- pàgina 41 -->
 
@@ -909,7 +875,6 @@ Per les **seccions visitables** , la ubicació i separació dels pous de registr
 
 La **corba d’acord** entre dos clavegueres ha de ser molt suau, i l’angle que formen les dues traces no superior a 30 graus sexagesimals en el punt d’intersecció. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 41
 
 <!-- pàgina 43 -->
 
@@ -941,7 +906,6 @@ L’elecció depèn de diversos factors, tots ells molt variables d’una situac
 
 - Resistència a la corrosió 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 42
 
 <!-- pàgina 44 -->
 
@@ -985,7 +949,6 @@ Els conductes prefabricats, tant tubs com ovoides, hauran de complir, en el que 
 
 Distingim en primer lloc entre clavegueres visitables i no visitables, l’elecció d’un tipus o un altre depèn de la magnitud del cabal i del tipus de manteniment previst. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 43
 
 <!-- pàgina 45 -->
 
@@ -1005,7 +968,6 @@ Normalment han de col·locar-se boques d’embornals en els creuaments dels carr
 
 Les boques d’embornals estaran sempre protegides a través de reixes de fosa dúctil fixes o practicables, segons els models adjunts en la documentació gràfica. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 44
 
 <!-- pàgina 46 -->
 
@@ -1045,7 +1007,6 @@ Es normalitza en la present normativa exclusivament la tapa de forma circular, d
 
 El recolzament de la tapa sobre el marc s’ha de realitzar perfectament a través de tota la circumferència. L’ajust lateral entre marc i tapa no ha de sobrepassar els 4 mm. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 45
 
 <!-- pàgina 47 -->
 
@@ -1075,7 +1036,6 @@ Els elements prefabricats ofereixen indubtables avantatges de rapidesa i cost en
 
 Els graons han de ser d’acer inoxidable o d’ànima d’acer inoxidable forrat de plàstic (copolímer o polipropilè), sent preferibles aquests últims per la seva seguretat antipatinament. Seran de forma de U de 0.40 m x 0.20 m. Dels 0.20 m s’encasten deu centímetres. El gruix de les barres ha de ser de 20 mm. Per la distancia max. vertical entre graons és aconsellable no sobrepassar els 0.35 m. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 46
 
 <!-- pàgina 48 -->
 
@@ -1115,7 +1075,6 @@ Els materials han de ser resistents a l’erosió, i s’ha d’evitar que es pr
 
 En cas de que el ràpid coincideixi amb la unió de dos clavegueres o col·lectors, l’aigua procedent del ràpid no ha de produir interferència important en el regim de circulació de l’aigua en la claveguera receptora. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 47
 
 <!-- pàgina 49 -->
 
@@ -1143,7 +1102,6 @@ El sifó ha de ser ventilat i a la vegada permetre la ventilació de la clavegue
 
 Els esquemes necessaris per la millor interpretació de les normes, es defineixen en els plànols de detalls d’aquest Pla. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 48
 
 <!-- pàgina 50 -->
 
@@ -1177,7 +1135,6 @@ Veure les recomanacions de disseny hidràulic pel seu disseny.
 
 La recollida d’aigües superficials pluvials d’escorriment en la capçalera de la xarxa, correspon normalment a la incorporació de torrents a la xarxa urbana. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 49
 
 <!-- pàgina 51 -->
 
@@ -1203,7 +1160,6 @@ En una claveguera unitària la mínima velocitat serà de 1.5 m/seg. En un sifó
 
 En sistemes separatius, els sifons es projectaran amb dos conductes com a mínim, un pel mínim cabal i l’altre per la diferencia entre els cabals màxim i mínim. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 50
 
 <!-- pàgina 52 -->
 
@@ -1221,7 +1177,6 @@ Els sifons han de projectar-se amb una diferencia de cotes entre l’entrada i l
 
 El càlcul de les pèrdues en els sifons condueix a resultats que no són sinó aproximats i s’ha de preveure amb un coeficient de seguretat 1.2. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 51
 
 <!-- pàgina 53 -->
 
@@ -1236,7 +1191,6 @@ Segons dades oficials a Santa Maria de Palautordera hi ha una població empadron
 Seguint dades de les rectificacions padronals, a l’any 1975 a Santa Maria de Palautordera hi ha una població empadronada de 3.629 habitants i a 1 de gener de 2007 la població empadronada ha augmentat fins als 8.235 habitants. És a dir, en els darrers trenta-dos anys la població ha augmentat un 127% (4.606 persones) a un ritme de creixement anual acumulatiu (TCAA) des d’aquell any de 2,6 nous habitants per cada 100. 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 52
 
 <!-- pàgina 54 -->
 
@@ -1251,7 +1205,6 @@ L’estructura poblacional de Santa Maria de Palautordera no presenta grans dife
 
 Com a esdeveniment present cal destacar la recuperació de la població infantil (base de la piràmide), gràcies a la coincidència de dos factors com són, per una banda, l’increment de la natalitat de les generacions del baby boom, que havien posposat el 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 53
 
 <!-- pàgina 55 -->
 
@@ -1262,7 +1215,6 @@ De fet, tots els indicadors demogràfics que mesuren la natalitat presenten nota
 Evidentment, el rejoveniment de la població gràcies a l’increment de naixements, també es reforça per l’arribada al municipi de nova població jove i adulta, que alhora, reprodueix el comportament reproductiu abans explicat. 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 54
 
 <!-- pàgina 56 -->
 
@@ -1288,7 +1240,6 @@ D’aquesta manera s’han calculat aquest quatre escenaris:
 
 - Baix: TCAA 2% 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 55
 
 <!-- pàgina 57 -->
 
@@ -1299,7 +1250,6 @@ Aquesta hipòtesi fixa un increment mitjà d’unes _220 persones a l’any_ , q
 
 Cal tenir present, però, que a mesura que ens allunyem de l’any de partida, la incertesa de la previsió augmenta degut a la naturalesa canviant dels components de creixement demogràfics, en especial dels migratoris. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 56
 
 <!-- pàgina 58 -->
 
@@ -1310,7 +1260,6 @@ A continuació es mostren uns esquemes del POUM justificant el creixement de pob
 
 Seguint el POUM de Palautordera, la població potencial de Palautordera arribarà als **10.000 habitatges** . 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 57
 
 <!-- pàgina 59 -->
 
@@ -1331,7 +1280,6 @@ S’ha procedit a la caracterització quantitativa del regim pluviomètric de la
 Les dades de precipitació corresponents als observatoris del SMC de MontsenyTagamanent (990 m s.n.m), Corredor-Dosrius (460 m), Sta. Maria de Palautordera (215 m) i Malgrat de Mar (3 m). Els gràfics mostren conjuntament les dades dels anys 2003 a 2005, amb la finalitat de poder observar les condicions meteorològiques. 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 58
 
 <!-- pàgina 60 -->
 
@@ -1393,13 +1341,11 @@ No obstant, per a establir les categories d’estat per a la precipitació, es t
 Els valors de referència per a l’indicador s’estableixen segons les següents categories 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 60
 
 <!-- pàgina 62 -->
 
 Els indicadors reflecteixen els períodes de sequera esmentats. En termes generals, el període 2003-05 ha presentat condicions extremes, des de etapes plujoses fins a sequeres perllongades. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 61
 
 <!-- pàgina 63 -->
 
@@ -1413,14 +1359,12 @@ En el cas que ens ocupa, s’ha obtingut aquest model mallat, circumscrit a la z
 
 L’estudi pluviomètric ha segut realitzat amb dades de pluviòmetres i pluviògrafs de la conca, de comportament clarament mediterrani amb marcada alternança de períodes secs i períodes de crescudes catastròfiques. Els hietogrames de càlcul han estat elaborats a partir de tempestes reals, amb una anàlisi basada en el mètode original de Huff (1967); si bé ha estat necessari realitzar algunes modificacions, a causa de la poca quantitat i baixa representativitat de les dades disponibles. Després, i per a definir l'hietograma de disseny s'ha proposat ajustar les corbes dels hietogrames a una família de corbes que satisfacin una sèrie de requisits que en aquest cas han segut funcions beta biparamètricas. A més s'ha realitzat l'estudi de distribució espaial de la precipitació a la conca. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 62
 
 <!-- pàgina 64 -->
 
 Pla de isomàximes de precipitació (GIS) 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 63
 
 <!-- pàgina 65 -->
 
@@ -1434,7 +1378,6 @@ En síntesi, el mètode utilitzat pel llibre de la Direcció General de Carreter
 
 - Demostra una bona capacitat per reproduir les propietats estadístiques observades en el conjunt de dades emprades. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 64
 
 <!-- pàgina 66 -->
 
@@ -1443,7 +1386,6 @@ L’enfocament tradicional dels mètodes regionals permet estimar el valor de le
 Igualment, el treball esmentat inclou un mapa nacional d’isolínies amb la representació de la variació del valor mitjà de la màxima precipitació diària anual ( P ) que, juntament amb l’anterior, permet obtenir la precipitació màxima en 24 hores, corresponent a un conjunt de períodes de retorn compresos entre 2 i 500 anys, a qualsevol punt de la geografia peninsular espanyola. 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 65
 
 <!-- pàgina 67 -->
 
@@ -1529,7 +1471,6 @@ L’anàlisi de la intensitat de la precipitació en funció de la durada de la 
 
 A la publicació abans esmentada, s’inclouen un seguit de gràfics, elaborats per a un conjunt de 20 estacions pluviomètriques entre les quals es troben les de Barcelona i Tortosa com a més properes, que proporcionen una família de corbes intensitat - durada - freqüència per a pluges de curta durada (< 2h) i de llarga durada (2h - 72h) per a períodes de retorn de 2, 5, 10, 20, 30 i 50 anys). Per al present estudi es va decidir emprar la corba de Barcelona, ja que es la que pertany a la zona de les Conques Internes de Catalunya. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 67
 
 <!-- pàgina 69 -->
 
@@ -1547,7 +1488,6 @@ Els valors de les intensitats mitjanes màximes anteriors corresponen a un perí
 
 Així, les corbes IDF obtingudes es representen a la següent imatge. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 68
 
 <!-- pàgina 70 -->
 
@@ -1556,7 +1496,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 68
 D’acord amb la variació de la intensitat de pluja deduïda per a l’observatori de Barcelona, i fent servir la tècnica de blocs alternants ï en la qual, a partir del moment de màxima intensitat, que acostuma a situar-se a meitat de durada de l’aiguat, es van alternant intensitats màximes de pluja als moments immediatament anterior i posterior a aquest instant central-, s’han confeccionat dos hietogrames diferents, per a pluges de 12 i 24 hores de durada, tal com es reflecteix als gràfics següents 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 69
 
 <!-- pàgina 71 -->
 
@@ -1603,7 +1542,6 @@ Segons l’estudi “Delimitació de zones inundables per a la redacció de l’
 
 A continuació es mostren les corbes empleades per a la modelització del funcionament de la xarxa amb pluja. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 71
 
 <!-- pàgina 73 -->
 
@@ -1652,7 +1590,6 @@ La imatge següent il·lustra el mapa de conques digitalitzat per analitzar el r
 
 _Mapa general de conques a Sta. Maria de Palautordera_ 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 73
 
 <!-- pàgina 75 -->
 
@@ -1661,7 +1598,6 @@ _Conques al casc urbà_
 
 _Conques a Can Bosc_ 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 74
 
 <!-- pàgina 76 -->
 
@@ -1670,7 +1606,6 @@ _Conques a El Virgili - El Temple_
 
 _Conques a Moixerigues - Pont Trencat_ 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 75
 
 <!-- pàgina 77 -->
 
@@ -1691,7 +1626,6 @@ L’aigua residual generada és producte de les aigües domèstiques i industria
 
 Quant a les conques d’aigües residuals, s’ha assignat un nombre d’habitants per a cada conca, a partir de les dades d’edificació i densitat de població de Palautordera, i de la distribució d’usos del sòl realitzada. Partint d’esta informació s’ha avaluat l’aportació d’aigües fecals des de cada una de les conques modelitzades. Aquestes aportacions van ser introduïdes directament en el model matemàtic en cada un dels nusos considerats com a receptors d’aigües residuals. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 76
 
 <!-- pàgina 78 -->
 
@@ -1704,7 +1638,6 @@ Per al procés de modelització s’ha tingut en compte aquest cabal d’aigües
 
 Quant a les pluvials, hi ha constància d’un conjunt de sobreeixidors en les voltants amb el col·lector principal de Palautordera. A l’efecte d’anàlisis hidràuliques, es va considerar que el col·lector principal de Sant Esteve aporta un cabal d’aigües pluvials equivalent al 75% de la seua capacitat, davant d’esdeveniment significatiu de pluja. Aproximadament **2.75 m3/s** . 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 77
 
 <!-- pàgina 79 -->
 
@@ -1721,7 +1654,6 @@ SWMM es va desenvolupar per primera vegada en 1971, havent-hi experimentant des 
 és un codi reescrit completament a partir d’edicions anteriors. Funcionant davall Windows, EPA SWMM 5 proporciona un entorn integrat que permet introduir dades d’entrada per a l’àrea de drenatge, simular el comportament hidràulic, estimar la qualitat de l’aigua i veure tots aquests resultats en una gran varietat de formats. 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 78
 
 <!-- pàgina 80 -->
 
@@ -1753,7 +1685,6 @@ La variabilitat espaial en tots aquestos processos s’aconsegueix dividint una 
 
 Junt amb això, SWMM conté un conjunt flexible de eines de modelació de característiques hidràuliques utilitzat per a analitzar el flux a causa del vessament superficial i les aportacions externes de cabal a través d’una xarxa de canonades, canals, dispositius d’emmagatzemament i tractament, i la resta d’estructures. Aquestes eines inclouen la capacitat de: 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 79
 
 <!-- pàgina 81 -->
 
@@ -1781,7 +1712,6 @@ A més de modelar la generació i transport de la vessament superficial, SWMM po
 
 - Reducció de l’acumulació deguda a la neteja de carrers en temps sec 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 80
 
 <!-- pàgina 82 -->
 
@@ -1793,7 +1723,6 @@ La simplificació en la modelització de processos hidrològics complexos com la
 
 La principal limitació de la validesa d'aquest estudi resideix en el fet que el model no ha pogut ser calibrat amb dades reals. La veracitat del model es basa, no obstant, que els resultats obtinguts tant en les simulacions en temps sec com amb pluja per a la situació actual han estat validats per estimacions qualitatives del funcionament del sistema. Tot i les limitacions anteriorment citades, els resultats del model poden servir per a analitzar amb detall el funcionament del sistema de sanejament de Santa Maria de Palautordera i avaluar les seues deficiències. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 81
 
 <!-- pàgina 83 -->
 
@@ -1814,7 +1743,6 @@ Atès que per a aquest estudi no es va disposar de mesures de cabal en temps sec
 
 L’aigua residual generada és producte de les aigües domèstiques i industrials, amb les característiques particulars de les activitats productives que es verifiquen en la zona. Les dites indústries estan reflectides en l’annex NÚM.12. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 82
 
 <!-- pàgina 84 -->
 
@@ -1844,7 +1772,6 @@ SWMM considera distints processos hidrològics que es produeixen en l’eixida d
 
 La variabilitat espaial en tots aquestos processos s’aconsegueix dividint una determinada àrea d’estudi en àrees de captació d'aigua més petites i homogènies (N.d.T. denominades subconques). Cada una d'aquestes conté la seva pròpia fracció de subàrees permeables i impermeables. El flux superficial pot produir-se entre les distintes subàrees, entre les distintes subconques o entre els punts d’entrada al sistema de drenatge. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 83
 
 <!-- pàgina 85 -->
 
@@ -1902,7 +1829,6 @@ La visió conceptual del fenomen de la vessament utilitzat per SWMM s’il·lust
 
 Cada una de les conques es tracta com un depòsit no lineal. Les aportacions de cabal provenen dels diferents tipus de precipitació (pluja, neu) i de qualsevol altra conca situada aigües dalt. Hi ha diferents cabals d’eixida com ara la infiltració, l’evaporació i el vessament superficial.  La capacitat d'aquest “depòsit” és el valor màxim d’un paràmetre denominat emmagatzemament en depressió, que correspon amb el màxim emmagatzemament en superfície a causa de la inundació del terreny, el mullat superficial de la superfície del sòl i els cabals interceptats en el vessament superficial 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 85
 
 <!-- pàgina 87 -->
 
@@ -1921,7 +1847,6 @@ Els paràmetres per al càlcul de la pluja efectiva s'ajusten durant el procés 
 
 La circulació de l'excés de pluja es realitza per mitjà del model de l'Ona Cinemàtica. Els càlculs es basen en la teoria de l'embassament  no lineal, utilitzant les equacions de continuïtat i de l’ona cinemàtica (equació de Manning). Els principals paràmetres de 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 86
 
 <!-- pàgina 88 -->
 
@@ -1937,7 +1862,6 @@ La infiltració és el fenomen pel qual l’aigua de pluja penetra la superfíci
 
 Per al model de Santa Maria de Palautordera s'han simulat les conques la informació de les quals ha estat subministrada amb la documentació del Pla Director. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 87
 
 <!-- pàgina 89 -->
 
@@ -1961,7 +1885,6 @@ SWMM conté un conjunt flexible de ferramentes de modelació de característique
 
 El transport d'aigua per l'interior de qualsevol dels conductes representats en SWMM està governat per les equacions de conservació de la massa i de la quantitat de moviment tant per al flux gradualment variat com per al flux transitori (és a dir, les equacions de Saint Venant). L’usuari de SWMM pot seleccionar el nivell de sofisticació amb què desitja resoldre estes equacions. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 88
 
 <!-- pàgina 90 -->
 
@@ -1985,7 +1908,6 @@ Aquest tipus de model hidràulic no pot tenir en compte l’emmagatzemament d'ai
 
 El cabal màxim que pot fluir per l'interior d’un conducte és el cabal a tub ple determinat per l’equació de Manning. Qualsevol excés de cabal sobre aquest valor en el nuc d’entrada del conducte es perd del sistema o bé pot romandre estancat en la part 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 89
 
 <!-- pàgina 91 -->
 
@@ -2001,13 +1923,11 @@ Amb aquest tipus de model de transport és possible representar el flux pressuri
 
 El model de transport de l'Ona Dinàmica pot contemplar efectes com l’emmagatzemament en els conductes, els ressalts hidràulics, les pèrdues en les entrades i eixides dels pous de registre, el flux invers i el flux pressuritzat. Atès que resol de forma simultània els valors dels nivells d'aigua en els nusos i els cabals en les conduccions pot aplicar-se per a qualsevol tipus de configuració de xarxa de sanejament, inclús en el cas que continuen nusos amb múltiples divisions del flux aigües baix del mateix o inclusos malles en el seu traçat. Es tracta del mètode de resolució adequat per a sistemes en què els efectes de ressalt hidràulic, originats per les restriccions del flux aigües baix i la presència d’elements de regulació com ara 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 90
 
 <!-- pàgina 92 -->
 
 orificis i abocadors, siguin importants. El preu que generalment és necessari pagar per l’ocupació d'aquest mètode és la necessitat utilitzar increments de temps de càlcul molt més petits, de l’ordre d'1 minut o menys. Durant el càlcul SWMM reduirà automàticament l'increment de temps de càlcul màxim definit per l’usuari si és necessari per a mantenir l’estabilitat numèrica de l’anàlisi. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 91
 
 <!-- pàgina 93 -->
 
@@ -2020,34 +1940,29 @@ Les imatges següents mostren les característiques més significatives de la xa
 # 9.4.1 Cota de fons de los pous 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 92
 
 <!-- pàgina 94 -->
 
 # 9.4.2 Diàmetre dels col·lectors 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 93
 
 <!-- pàgina 95 -->
 
 # 9.4.3 Xarxa principal 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 94
 
 <!-- pàgina 96 -->
 
 # 9.4.4 Pendent de col·lectors 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 95
 
 <!-- pàgina 97 -->
 
 # 9.4.5 Estacions de bombament 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 96
 
 <!-- pàgina 98 -->
 
@@ -2062,7 +1977,6 @@ S’han detectat diferents col·lectors amb trams en contrapendent, és a dir am
 En les imatges següents es mostren alguns d’aquestos col·lectors, si bé posteriorment es detalla la proposta d’actuació en cada un d’ells. 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 97
 
 <!-- pàgina 99 -->
 
@@ -2075,7 +1989,6 @@ La imatge següent mostra aquests col·lectors d’escàs pendent.
 
 _Col·lectors amb pendents inferiors a 0.2%_ 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 98
 
 <!-- pàgina 100 -->
 
@@ -2088,7 +2001,6 @@ La imatge següent mostra aquells col·lectors amb pendents superiors a 6%.
 
 _Col·lectors amb pendents superiors a 10%_ 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 99
 
 <!-- pàgina 101 -->
 
@@ -2099,7 +2011,6 @@ Tal com s’ha comentat en anteriors ocasions, l’aixecament topogràfic de la 
 Les imatges següents mostren d’escassa informació sobre les xarxes existents d’aquestes zones. 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 100
 
 <!-- pàgina 102 -->
 
@@ -2108,14 +2019,12 @@ D’altra banda, hi ha un cert nombre de pous trobats però que no han pogut ser
 
 En el barri de Pont Trencat tampoc s'han trobat pous, per la qual cosa no s'ha pogut inventariar les característiques dels col·lectors d'aquesta zona 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 101
 
 <!-- pàgina 103 -->
 
 <!-- Start of picture text -->
 A riera<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 102
 
 <!-- pàgina 104 -->
 
@@ -2145,7 +2054,6 @@ El còmput general de materials de la xarxa aconsegueix les xifres següents:
 
 Es fa necessari anar homogeneïtzant els materials a emprar en la xarxa amb el pas del temps. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 103
 
 <!-- pàgina 105 -->
 
@@ -2156,7 +2064,6 @@ En aquest  capítol es justifiquen els resultats obtinguts de les simulacions de
 Es tracta d’una primera simulació de 48 hores, amb la pluja corresponent al període de retorn de 10 anys: 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 104
 
 <!-- pàgina 106 -->
 
@@ -2169,13 +2076,11 @@ En la imatge anterior s’observa quals són els col·lectors que transporten un
 
 Es tracta principalment dels col·lectors de l’avinguda de la Serra, carrer de Ramón i Cajal, carrer de Sabadell i el carrer paral·lel al Torrent de la Traveria. A les imatges següents es mostra la variació de cabal en aquests col·lectors. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 105
 
 <!-- pàgina 107 -->
 
 Posteriorment s’analitza en detall el funcionament d’aquestos col·lectors. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 106
 
 <!-- pàgina 108 -->
 
@@ -2184,7 +2089,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 106
 En aquesta ocasió es mostren els màxims nivells d’aigua que s’aconsegueixen en tots els pous de la xarxa per al moment més desfavorable, i correspon a les 10 hores des del començament de la pluja. 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 107
 
 <!-- pàgina 109 -->
 
@@ -2199,7 +2103,6 @@ En la imatge anterior s’observa com els principals problemes d’altes velocit
 
 En la imatge següent es mostra el Model Digital del Terreny per a corroborar els forts pendents d'aquestes zones i les altes velocitats de flux que generen. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 108
 
 <!-- pàgina 110 -->
 
@@ -2235,7 +2138,6 @@ La imatge següent mostra el grau d’ompliment dels col·lectors, on 1 indica q
 
 S’observen diferents zones problemàtiques on els col·lectors funcionen al 100% de la seva capacitat. Aquestes zones es senyalen amb la fletxa vermella i es detallen a continuació. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 110
 
 <!-- pàgina 112 -->
 
@@ -2249,7 +2151,6 @@ El casc urbà presenta tres grans col·lectors amb problemes de capacitat:
 # **<u>Col·lector Avinguda de la Serra (1)</u>** 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 111
 
 <!-- pàgina 113 -->
 
@@ -2285,7 +2186,6 @@ Pàg. 113
 # **<u>Carrer de Arenys de Mar</u>** 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 114
 
 <!-- pàgina 116 -->
 
@@ -2309,7 +2209,6 @@ Pàg. 115
 # **<u>Col.lector</u>** 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 116
 
 <!-- pàgina 118 -->
 
@@ -2321,7 +2220,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 116
 # **<u>Camí Vell de Sant Celoni</u>** 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 117
 
 <!-- pàgina 119 -->
 
@@ -2333,14 +2231,12 @@ Novembre  2009 _MEMÒRIA_ Pàg. 117
 # **<u>Avinguda del Vallès</u>** 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 118
 
 <!-- pàgina 120 -->
 
 # **<u>Carrer de la Noguera</u>** 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 119
 
 <!-- pàgina 121 -->
 
@@ -2351,7 +2247,6 @@ Supletòriament al anàlisi anterior, cal destacar l’estudi dels pous que es d
 La imatge següent mostra la ubicació d’aquests 58 pous: 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 120
 
 <!-- pàgina 122 -->
 
@@ -2361,7 +2256,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 120
 # 11.7 AIGUA ACUMULADA EN EL SISTEMA DESPRÈS DE L’ESTUDI DE PLUJA 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 121
 
 <!-- pàgina 123 -->
 
@@ -2381,7 +2275,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 121
 
 - Abocaments de la xarxa de clavegueram no controlats: en les urbanitzacions es produeixen abocaments directes sense depuració al medi natural. És un problema que ha de corregir-se amb la màxima urgència degut a la sensibilitat mediambiental que presenta l’entorn a Santa Maria de Palautordera 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 122
 
 <!-- pàgina 124 -->
 
@@ -2396,14 +2289,12 @@ La distribució d’aquest creixement es distribueix d’aquesta manera: **691 h
 
 La següent taula reflecteix el grau de consolidació de cadascun dels sectors de Santa Maria de Palautordera amd capacitat de creixement. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 123
 
 <!-- pàgina 125 -->
 
 # A continuació es mostren els sectors 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 124
 
 <!-- pàgina 126 -->
 
@@ -2421,7 +2312,6 @@ Tal com es justifica en el capítol dedicat a la descripció de les propostes, m
 
 Es fa necessari per tant d’instal·lar una sèrie d’interceptors que permeten derivar aquests cabals d’aigües residuals i pluvials cap a la xarxa existent. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 125
 
 <!-- pàgina 127 -->
 
@@ -2445,7 +2335,6 @@ No obstant, moltes d’aquestes correccions s’han incorporat a la llista d’a
 
 Al modelar aquesta xarxa, sense aplicar cap correcció, el programa llança un missatge d'error i no realitza la simulació. En canvi, es brinda, en l'ANNEX corresponent, per resultat un llistat complet dels errors que detecta. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 126
 
 <!-- pàgina 128 -->
 
@@ -2471,7 +2360,6 @@ Finalment, es van introduir en el model els canvis necessaris d'usos del sòl (i
 
 Sumats a aquestes variacions es van introduir successivament les modificacions corresponents a les actuacions a curt, mitjà  i llarg termini. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 127
 
 <!-- pàgina 129 -->
 
@@ -2511,7 +2399,6 @@ Estes actuacions previstes són:
 
 - Optimitzar les impulsions 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 128
 
 <!-- pàgina 130 -->
 
@@ -2533,7 +2420,6 @@ Aquestes vàlvules s'instal·laran en aquelles zones on confluïxen alguns dels 
 
 Després de l'anàlisi desenvolupada es detecten diverses zones susceptibles de presentar problemes de males olors si bé aquest estudi s'haurà de desenvolupar amb major detall una vegada adjudicada la concessió, i haurà d'anar acompanyat d'una sèrie de treballs de camp. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 129
 
 <!-- pàgina 131 -->
 
@@ -2563,7 +2449,6 @@ L'impacte de les DSU pot ser molt negatiu si són descontrolades. Com ja s’ha 
 
 Aquests paràmetres determinen l’existència del primer llavat o first flush, que comunament es defineix com el període inicial d’un episodi de pluja-vessament en què la concentració de contaminant és significativament superior a l'observada durant les etapes posteriors del ruixat. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 130
 
 <!-- pàgina 132 -->
 
@@ -2585,7 +2470,6 @@ Els tancs de tempestats així dissenyats presentaran les parts següents:
 
 - _Una cambra seca_ on s’ubica l’element regulador de cabal 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 131
 
 <!-- pàgina 133 -->
 
@@ -2615,7 +2499,6 @@ S’inclou en aquest grup els efluents propis de les àrees d’ús residencial,
 
 Tenint en compte la grandària i tipologia de l’àrea urbana, les característiques fisicoquímiques d’aquests efluents s’emmarcarien dins dels valors típics donats en la 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 132
 
 <!-- pàgina 134 -->
 
@@ -2646,7 +2529,6 @@ Taula 1. Valors típics de paràmetres de qualitat d’aigües residuals domèst
 
 Amb aquest concepte s'agrupen els abocaments generats en bars, cafeteries, restaurants, i semblants, supermercats i hipermercats, centres comercials i magatzems grans superfícies en general. L'activitat turística d'aquest nucli urbà es troba significativament desenvolupada, per la qual cosa aquesta activitat contribueix al fenomen de població estacional.  S'inclouen a més les aigües residuals produïdes en establiments de producció d'aliments de petita o mitjana magnitud, com a forns, 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 133
 
 <!-- pàgina 135 -->
 
@@ -2664,7 +2546,6 @@ Els compostos que poden trobar-se en les aigües residuals del tipus industrial 
 
 La major part de les indústries es concentren en el polígon industrial del nucli de població. No obstant, les benzineres i molts dels tallers es troben dispersos en el nucli antic de l’àrea urbana. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 134
 
 <!-- pàgina 136 -->
 
@@ -2684,7 +2565,6 @@ Per a optimitzar el nombre d'equips, es proposa realitzar el mesurament en conti
 
 Les tres ocasions de mostratge convé que es reparteixin de manera que es realitzin mesuraments en època seca, plujosa i mitja. Tenint la precaució, sempre que sigui possible, que almenys en les dues últimes es registri un esdeveniment significatiu de precipitació com a mínim. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 135
 
 <!-- pàgina 137 -->
 
@@ -2702,13 +2582,11 @@ Es recomana determinar de forma general a tots els punts de mostratge, els parà
 
 Per a la zona residencial seria desitjable mesurar clorurs. Per als punts pilots del grup 2 (hoteleria i alimentació), registrar també SSEE (bàsicament greixos). En el cas de les benzineres i tallers, resulta desitjable poder comptar amb valors d'hidrocarburs i altres compostos com a metalls pesats què es tingui coneixement o una sospita 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 136
 
 <!-- pàgina 138 -->
 
 fonamentada que es produeixen. Quant a la contaminació associada a l'aigua pluvial, la seva repercussió en la qualitat de l'aigua de la xarxa, quedaria englobada en les mesures en temps humit dels punts definits per als altres casos. No obstant, resultaria d'utilitat comptar amb dades puntuals (en un número inferior al requerit per a les altres mostres) de concentració d'hidrocarburs arrossegats per l’escorrentia pluvial 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 137
 
 <!-- pàgina 139 -->
 
@@ -2724,7 +2602,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 137
 |PVC-U|400|266 m|alta|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 138
 
 <!-- pàgina 140 -->
 
@@ -2734,7 +2611,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 138
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>PVC-U  400  85 m  alta<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 139
 
 <!-- pàgina 141 -->
 
@@ -2744,7 +2620,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 139
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>HA  1.000  1.150 m  alta<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 140
 
 <!-- pàgina 142 -->
 
@@ -2758,7 +2633,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 140
 |HA|600|480 m|mitjana|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 141
 
 <!-- pàgina 143 -->
 
@@ -2771,7 +2645,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 141
 |HA|800|470 m|mitjana|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 142
 
 <!-- pàgina 144 -->
 
@@ -2781,7 +2654,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 142
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>HA  800  420 m  alta<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 143
 
 <!-- pàgina 145 -->
 
@@ -2791,7 +2663,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 143
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>PVC-U-SN8  600  48 m  alta<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 144
 
 <!-- pàgina 146 -->
 
@@ -2801,7 +2672,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 144
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>HA  800  302 m  mitjana<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 145
 
 <!-- pàgina 147 -->
 
@@ -2811,7 +2681,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 145
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>HA  800  67 m  alta<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 146
 
 <!-- pàgina 148 -->
 
@@ -2821,7 +2690,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 146
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>HA  800  73 m  alta<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 147
 
 <!-- pàgina 149 -->
 
@@ -2831,7 +2699,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 147
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>HA  600  460 m  mitjana<br>HA  800  299 m  mitjana<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 148
 
 <!-- pàgina 150 -->
 
@@ -2841,7 +2708,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 148
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>PVC-U-SN8  400  159 m  mitjana<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 149
 
 <!-- pàgina 151 -->
 
@@ -2851,7 +2717,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 149
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>HA  500  168 m  mitjana<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 150
 
 <!-- pàgina 152 -->
 
@@ -2861,7 +2726,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 150
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>PVC-U-SN8  400  112 m  alta<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 151
 
 <!-- pàgina 153 -->
 
@@ -2871,7 +2735,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 151
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>PVC-U-SN8  400  80 m  mitjana<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 152
 
 <!-- pàgina 154 -->
 
@@ -2881,7 +2744,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 152
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>PVC-U-SN8  400  252 m  mitjana<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 153
 
 <!-- pàgina 155 -->
 
@@ -2892,7 +2754,6 @@ Actualment les aigües recollides en aquesta zona són derivades directament cap
 
 En cas que no sigui factible aquesta solució s'haurà de recórrer a la instal·lació d'una estació de bombament que dirigeisca les aigües d'aquesta zona fins al punt més alt d'aquest nou interceptor. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 154
 
 <!-- pàgina 156 -->
 
@@ -2904,7 +2765,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 154
 |HA|600|1157 m|mitjana|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 155
 
 <!-- pàgina 157 -->
 
@@ -2914,7 +2774,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 155
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>HA  500  283 m  mitjana<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 156
 
 <!-- pàgina 158 -->
 
@@ -2926,7 +2785,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 156
 |HA|600|65 m|alta|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 157
 
 <!-- pàgina 159 -->
 
@@ -2938,7 +2796,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 157
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>HA  600  48 m  alta<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 158
 
 <!-- pàgina 160 -->
 
@@ -2948,7 +2805,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 158
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>HA  500  125 m  mitjana<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 159
 
 <!-- pàgina 161 -->
 
@@ -2958,7 +2814,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 159
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>HA  500  262 m  mitjana<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 160
 
 <!-- pàgina 162 -->
 
@@ -2968,7 +2823,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 160
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>HA  500  56 m  mitjana<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 161
 
 <!-- pàgina 163 -->
 
@@ -2978,7 +2832,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 161
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>HA  800  160 m  mitjana<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 162
 
 <!-- pàgina 164 -->
 
@@ -2990,7 +2843,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 162
 |HA|500|320 m|mitjana|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 163
 
 <!-- pàgina 165 -->
 
@@ -3000,7 +2852,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 163
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>HA  600  84 m  mitjana<br>HA  800  66 m  alta<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 164
 
 <!-- pàgina 166 -->
 
@@ -3010,7 +2861,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 164
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>HA  600  46 m  mitjana<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 165
 
 <!-- pàgina 167 -->
 
@@ -3025,7 +2875,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 165
 |HA|500|483 m|Mitjana|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 166
 
 <!-- pàgina 168 -->
 
@@ -3035,7 +2884,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 166
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>HA  800  118 m  mitjana<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 167
 
 <!-- pàgina 169 -->
 
@@ -3049,7 +2897,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 167
 |HA|800|192 m|Mitjana|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 168
 
 <!-- pàgina 170 -->
 
@@ -3068,7 +2915,6 @@ Amb càlculs bàsics semblants als anteriors, s'estima que la profunditat mínim
 |HA|600|0.6 m|Mitjana|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 169
 
 <!-- pàgina 171 -->
 
@@ -3083,7 +2929,6 @@ La supressió d’aquests col·lectors permetrà millorar la gestió de les aig�
 |500|51 m|Mitjana|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 170
 
 <!-- pàgina 172 -->
 
@@ -3106,7 +2951,6 @@ Supressió col·lector (en negre) :
 |600|50 m|Alta|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 171
 
 <!-- pàgina 173 -->
 
@@ -3117,7 +2961,6 @@ Es tracta d'una partida que engloba l'eliminació de tots els trams en contrapen
 Els col·lectors que presenten aquests problemes corresponen als codis (segons alçament topogràfic): 165, 182, 219, 271, 289, 389, 467, 608, 711, 746, 760, 783, 784, 1081 i 1142 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 172
 
 <!-- pàgina 174 -->
 
@@ -3128,7 +2971,6 @@ En aquesta proposta genèrica es persegueix anar eliminant poc a poc tots aquell
 La imatge següent mostra aquests col·lectors d’escàs pendent. 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 173
 
 <!-- pàgina 175 -->
 
@@ -3141,7 +2983,6 @@ La imatge següent mostra aquells col·lectors amb pendents superiors a 6%.
 
 _Col·lectors amb pendents superiors a 10%_ 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 174
 
 <!-- pàgina 176 -->
 
@@ -3151,7 +2992,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 174
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>PVC-U SN8  400  5.300 m  alta<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 175
 
 <!-- pàgina 177 -->
 
@@ -3179,7 +3019,6 @@ El resultat de l’estudi serà un conjunt d’obres menors d’adequació dels 
 
 Durant el desenvolupament d’aquest Pla director s’han realitzat uns càlculs bàsics d’aquests sobreeixidors amb l’objectiu d’analitzar el seu funcionament i proposar les seves possibles millores. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 177
 
 <!-- pàgina 179 -->
 
@@ -3190,7 +3029,6 @@ Per a analitzar la cota adequada d’aquests sobreeixidors s’ha tingut en comp
 
 Situar els sobreeixidors a una cota de 0.8 m assegurarà la dilució i permetrà alleujar ràpidament el cabal en excés cap al llit. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 178
 
 <!-- pàgina 180 -->
 
@@ -3204,7 +3042,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 178
 |HA|500|1 m|Alta|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 179
 
 <!-- pàgina 181 -->
 
@@ -3222,7 +3059,6 @@ En aquest cas, la profunditat a partir de la qual es garanteix una dilució sufi
 |HA|1000|0.6 m|Alta|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 180
 
 <!-- pàgina 182 -->
 
@@ -3232,7 +3068,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 180
 <!-- Start of picture text -->
 Material  Diàmetre  Cota  Prioritat<br>HA  600  0.5 m  Mitjana<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 181
 
 <!-- pàgina 183 -->
 
@@ -3247,7 +3082,6 @@ A continuació es mostra la proposta d’ubicacions per a tots el punts de mostr
 
 Es tracta de 12 punts de mostratge per a cobrir la totalitat de la xarxa, fent un major ènfasi en les zones properes a les industries existents a Santa Maria de Palautordera. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 182
 
 <!-- pàgina 184 -->
 
@@ -3274,7 +3108,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 182
 |12|media|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 183
 
 <!-- pàgina 185 -->
 
@@ -3292,7 +3125,6 @@ L’àcid sulfhídric és un gas inflamable, incolor amb una olor característic
 
 Les característiques físiques del sulfur d’hidrogen permeten l’acumulació de concentracions molt importants d’aquest gas en l'interior dels col·lectors, circumstància que s’agreuja pel fet que la ventilació espontània d’aquestes instal·lacions està limitada bàsicament a les variacions del règim hidràulic (Pescod i Price, 1982). Els problemes derivats de la manca de ventilació s’incrementen amb la condensació de vapor d’aigua en la corona de la secció per efecte del gradient tèrmic entre l’atmosfera de la conducció i el terreny, sent aquesta superfície humida un hàbitat adient pels bacteris responsables de l’oxidació del sulfur a ASB (Islander t'al., 1991). No obstant, és necessària una seqüència de colonització perquè la producció d'ASB assoleixin els nivells que generen episodis de corrosió severa (figura 3.4). Els bacteris responsables de la formació d'Àcid Sulfúric Biogènic pertanyen al gènere Thiobacillus. Són organismes generalment aerobis acidòfils i cada grup metabòlic es caracteritza per estar facultat per a suportar un rang de pH característic dins de l'interval de 0,5 a 10 (Islander t'al., 1991; Kuenen t'al., 1991). Encara que existeixen determinats grups heteròtrofs facultatius, normalment són bacteris autòtrofs estrictes i necessiten formar comunitats mutualistes amb altres microorganismes per a poder superar l'autoinhibició del metabolisme que provoca la secreció de subproductes orgànics (Islander t'al., 1991). 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 184
 
 <!-- pàgina 186 -->
 
@@ -3306,7 +3138,6 @@ A Espanya s’han produït accidents importants, inclús defuncions, provocats p
 
 Sense que arribi a resultar tòxic, la influència de les olors sobre el normal desenvolupament de la vida humana, té més importància per la tensió psicològica que generen, que pel dany que puguin produir a l’organisme, en el cas del H2S en les concentracions esmentades. En condicions extremes, les olors desagradables poden conduir al deteriorament de la dignitat personal i comunitària, interferir en les relacions humanes i desanimar les inversions de capital en les zones amb major incidència de males olors. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 185
 
 <!-- pàgina 187 -->
 
@@ -3320,7 +3151,6 @@ El sulfur d’hidrogen present en els sistemes de sanejament és produït per l�
 
 La reducció dels sulfats (també denominada respiració dels sulfats) és un procés de reducció dissimilativa. L'ió sulfat és utilitzat com a acceptor d’electrons en l’oxidació de matèria orgànica de baix pes molecular, generalment subproductes de la fermentació anaeròbia (Widdel i Hansen, 1991, Vincke t'al., 2000), i. el sulfur d’hidrogen resultant es desprèn cap al mig com a residu del procés (Gottschalk, 1986). A pesar de la seva especificitat, a aquests organismes se’ls atribueix a més la capacitat de dur a terme diferents metabolismes, entre ells la reducció de metalls i d’oxigen, la fermentació de 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 186
 
 <!-- pàgina 188 -->
 
@@ -3330,7 +3160,6 @@ Una vegada establides les condicions necessàries per a l’activitat dels bacte
 
 Els principals efectes de la corrosió àcida tenen lloc en els paraments verticals exposats a les variacions del nivell de la làmina d’aigua (Boyer i Caballero, 1990) on, per un costat hi ha un periòdic subministrament d’aigua i nutrients per al desenvolupament del procés biològic (Mori t'al., 1992), i per uns altres els corrents d’aigua erosionen la superfície degradada del formigó i exposen les capes sanes a l’agressió per ASB. Atés que els compostos susceptibles de ser dissolts al mig àcid constitueixen proporcions del 70 al 80 % en volum de la matriu de ciment (Dauren, 1992; Llija, 1988; Neville, 1981) la resitència dels formigons a atacs àcids de llarg període és molt limitada. Ni l'ús de ciments Pòrtland resistent als sulfats, ni Pòrtland amb escòries d’alts forns, ni els ciments putzolànics ofereixen un increment significatiu en la resistència a l’atac per ASB (Llija, 1998). No obstant, l’ús d’àrids calcaris proporciona un volum addicional de material de sacrifici que redueix considerablement la velocitat de penetració de la corrosió, sent la vida d’aquest tipus de formigons enfront de l’atac per ASB de l’ordre de 3 a 5 vegades major que en el formigó amb àrids silicis (Llija, 1998; USEPA, 1985). 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 187
 
 <!-- pàgina 189 -->
 
@@ -3340,7 +3169,6 @@ La segona reacció que capitalitza el procés de corrosió per ASB és la formac
 
 Hi ha una relativa abundància d’expressions per a la predicció de la taxa o velocitat de formació de sulfur d’hidrogen en col·lectors (Holder i Hauser, 1987; Boon, 1995; Tanaka i Hvitved-Jacobsen, 2000). Les expressions més significatives s’apunten en la taula 3.3. Normalment, aquests models es fonamenten en la transferència de substrats a través de la biopelícula que formen els bacteris sulfat-reductores i en l’efecte multiplicador que exerceix la temperatura sobre l’activitat biològica. En el cas del model per a conduccions a secció parcialment plena, a més d’aquestos factors es té en consideració la interacció entre les fases aquosa i atmosfèrica, valorant l'intercanvi de sulfur d’hidrogen i d’oxigen a través de la làmina d’aigua en l’un i l’altre sentit. A causa de les consideracions particulars de cada estudi, la velocitat de formació de sulfur d’hidrogen apareix presentada de dos formes distintes: d’una banda, la notació _fS_ fa referència al flux de massa de àcid sulfhídric a través de la superfície de la biopelícula per unitat de temps en termes de g S/m2·h, i per un altre, la notació _rS_ respon a la variació de la concentració de àcid sulfhídric per unitat de volum d’aigua i per unitat de temps en termes de mg S/l·h. L’expressió corresponent a conduccions amb secció parcialment plena (conduccions per gravetat) s’hauria de notar amb el paràmetre _rS_ però, no obstant, s’ha optat per escriure-la en la seva forma diferencial tal com es recull en gran part de les referències (Beeldens i Van Gemert, 2000; Kienow _t'al._ , 1982; USEPA, 1985). 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 188
 
 <!-- pàgina 190 -->
 
@@ -3354,7 +3182,6 @@ Seguint els models de predicció desenvolupats anteriorment es procedeix a justi
 
 Per a això, i fent ús del model matemàtic elaborat amb l’eina SWMM, es procedeix a analitzar les diferents variables que poden provocar la generació i acumulació d’aquest gas: 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 189
 
 <!-- pàgina 191 -->
 
@@ -3383,7 +3210,6 @@ Es mostra a continuació els col·lectors que presenten una velocitat de flux in
 
 S’observa en la imatge anterior algunes zones amb baixes velocitats, degut en alguns casos a un lleuger sobredimensionament dels col·lectors. Alguns d’aquestos problemes es resoldran a l'executar les obres previstes en el pla d’actuacions objecte del present document. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 190
 
 <!-- pàgina 192 -->
 
@@ -3396,7 +3222,6 @@ En tot cas, entenem que durant el procés d’actualització dels plans director
 La imatge següent mostra el resultat de la simulació quant a capacitat dels col·lectors. En aquesta imatge es destaquen en VERMELL aquells col·lectors el flux dels quals supera el 75% de la seva capacitat. 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 191
 
 <!-- pàgina 193 -->
 
@@ -3431,7 +3256,6 @@ Per a eliminar o mitigar els problemes de generació de sulfhídrics es proposen
 |Diversa|mitjana|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 192
 
 <!-- pàgina 194 -->
 
@@ -3442,7 +3266,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 192
 Tenint en compte la incertesa sobre els cabals provinents de Sant Esteve de Palautordera, es recomana la construcció d’un tanc de tempestes que reguli aquest cabal d’entrada a la xarxa principal de Santa Maria de Palautordera. 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 193
 
 <!-- pàgina 195 -->
 
@@ -3452,7 +3275,6 @@ Aquest depòsit permetrà laminar el cabal de pluvials procedent de Sant Esteve 
 <!-- Start of picture text -->
 Capacitat  Prioritat<br>500 m3  alta<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 194
 
 <!-- pàgina 196 -->
 
@@ -3469,7 +3291,6 @@ L’altra alternativa estudiada consisteix en la instal·lació d’un intercept
 - Mínima afecció al medi ambient 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 195
 
 <!-- pàgina 197 -->
 
@@ -3483,7 +3304,6 @@ La imatge següent il·lustra el pendent del terreny en la traça seleccionada, 
 <!-- Start of picture text -->
 Material  Diàmetre  Longitud  Prioritat<br>HA  1.000  3.960 m  alta<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 196
 
 <!-- pàgina 198 -->
 
@@ -3497,7 +3317,6 @@ Aquest tanc regularia les aigües pluvials transportades des del carrer de La Cr
 <!-- Start of picture text -->
 Dimensions  Prioritat<br>500 m3  alta<br><!-- End of picture text -->
 
-Novembre  2009 _MEMÒRIA_ Pàg. 197
 
 <!-- pàgina 199 -->
 
@@ -3510,7 +3329,6 @@ La imatge següent il·lustra les principals zones de creixement previstes segon
 
 S’analitzen a continuació les necessitats en matèria de sanejament que s’han de produir conforme es vagin desenvolupant aquests sectors, i independentment de la seva manera de finançament. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 198
 
 <!-- pàgina 200 -->
 
@@ -3529,7 +3347,6 @@ Tres són els condicionants tècnics que permetran el funcionament correcte del 
 
 La xarxa a instal·lar serà separativa, derivant les aigües pluvials en dos sentits, cap al nou tanc de tempestes al nord, i cap a la riera al sud. Les aigües residuals seran connectades als diferents trams de 300 i 400 mm ja existents tal com es mostra en la següent imatge. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 199
 
 <!-- pàgina 201 -->
 
@@ -3543,7 +3360,6 @@ Les característiques d’aquesta actuació s’estimen de la manera següent:
 |PVC-U SN8|400|2.000 m|baixa|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 200
 
 <!-- pàgina 202 -->
 
@@ -3556,7 +3372,6 @@ Aquesta actuació es veurà complementada per la xarxa de col·lectors en baixa 
 
 La imatge següent il·lustra el traçat proposat per a l’interceptor en qüestió 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 201
 
 <!-- pàgina 203 -->
 
@@ -3568,7 +3383,6 @@ Les característiques d’aquesta actuació s’estimen de la manera següent:
 |HA|600|675 m|mitjana|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 202
 
 <!-- pàgina 204 -->
 
@@ -3581,7 +3395,6 @@ Es proposa una xarxa separativa amb col·lectors de 300 per a les aigües residu
 
 La imatge següent il·lustra aquesta proposta de col·lector de pluvials de diàmetre 500 (en groc) 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 203
 
 <!-- pàgina 205 -->
 
@@ -3590,7 +3403,6 @@ La imatge següent il·lustra els diàmetres actuals de la xarxa existent
 
 Per altra banda, es proposa un nou interceptor d’aigües residuals per Ronda del Sur que arreplegui totes les residuals del sector i les condueixi cap el col·lector del carrer 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 204
 
 <!-- pàgina 206 -->
 
@@ -3606,7 +3418,6 @@ Les característiques d’aquesta actuació s’estimen de la manera següent:
 |HA|500|870 m|mitjana|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 205
 
 <!-- pàgina 207 -->
 
@@ -3619,7 +3430,6 @@ En aquest capítol es justifica la viabilitat hidràulica del conjunt de propost
 L’imatge següent mostra la profunditat màxima de l'aigua en els diferents pous de la xarxa en el moment més desfavorable. 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 206
 
 <!-- pàgina 208 -->
 
@@ -3628,7 +3438,6 @@ Es pot apreciar com ha disminuït clarament el nivell màxim d'aigua aconseguit 
 A continuació es mostren els únics pous amb nivell màxim d'aigua superior als dos metres. 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 207
 
 <!-- pàgina 209 -->
 
@@ -3641,7 +3450,6 @@ S'ha de destacar que dels 58 pous on inicialment es produïen inundacions, nomé
 
 En les següents imatges, es mostra el nivell d'inundació d’aquests pous i la duració i magnitud de la inundació en el pou. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 208
 
 <!-- pàgina 210 -->
 
@@ -3674,7 +3482,6 @@ Pàg. 209
 
 Es pot comentar que la majoria dels problemes d'inundació en la xarxa són d'intensitat petita. Únicament un pou supera una duració d'una hora. Tenint en compte l'excepcional esdeveniment pluviomètric analitzat, aquesta situació es considera totalment acceptable. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 210
 
 <!-- pàgina 212 -->
 
@@ -3683,7 +3490,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 210
 A la imatge següent es mostren les velocitats de flux 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 211
 
 <!-- pàgina 213 -->
 
@@ -3692,19 +3498,16 @@ Novembre  2009 _MEMÒRIA_ Pàg. 211
 Una vegada implementades les millores proposades, alguns col·lectors segueixen amb una lleugera sobrecàrrega. No obstant això, la majoria d'ells entren en càrrega durant un temps relativament curt, en situació de pluja extrema. Les imatges següents mostren l'evolució en el temps de la capacitat d'uns d'aquests col·lectors. 
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 212
 
 <!-- pàgina 214 -->
 
 A continuació s’il·lustren en roig els col·lectors la capacitat dels quals aconsegueix el 100% per un període superior a una hora 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 213
 
 <!-- pàgina 215 -->
 
 Cal destacar la important disminució de col·lectors en càrrega en la xarxa amb esta nova situació. El gràfic següent representa l'evolució en el temps de la capacitat d'un dels col·lectors que entren en càrrega. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 214
 
 <!-- pàgina 216 -->
 
@@ -3737,7 +3540,6 @@ A continuació, es mostren els volums d'aigua que van entrar en la xarxa (vermel
 
 El volum introduït a la xarxa es pot comparar amb el volum rebut per la depuradora durant l’esdeveniment pluviomètric. La diferència de volums representa el volum d'aigua derivada al medi sense tractament a través als sobreeixidors de la xarxa. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 216
 
 <!-- pàgina 218 -->
 
@@ -3755,7 +3557,6 @@ Per a millorar l’ús dels recursos en aquest capítol s’agrupen, seguint un 
 
 A continuació es presenten en forma de llista totes les actuacions compromeses organitzades per la seva prioritat d’execució. 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 217
 
 <!-- pàgina 219 -->
 
@@ -3784,7 +3585,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 217
 
 **TOTAL CURT TERMINI.................** **<mark>. 3,385,092.65€</mark>** 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 218
 
 <!-- pàgina 220 -->
 
@@ -3826,7 +3626,6 @@ Novembre  2009 _MEMÒRIA_ Pàg. 218
 
 <mark>-3.1 -XARXA DE BAIXA PER DESENVOLUPAMENT DEL SECTOR PAL. NORD....... 1,009,769.20</mark> 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 219
 
 <!-- pàgina 221 -->
 
@@ -3845,5 +3644,4 @@ Novembre  2009 _MEMÒRIA_ Pàg. 219
 |**TOTAL EJECUCIÓN MATERIAL**|**10,143,938.42 €**|
 
 
-Novembre  2009 _MEMÒRIA_ Pàg. 220
 

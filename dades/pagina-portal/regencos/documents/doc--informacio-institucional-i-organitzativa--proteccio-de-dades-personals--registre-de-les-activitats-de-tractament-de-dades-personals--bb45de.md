@@ -65,7 +65,6 @@ Les categories de dades personals indicades a cada una de les activitats de trac
 
 ÒRGAN 
 
-REFERÈNCIA 1330-000002-2018 
 
 DOCUMENT CERT_PLE Codi Segur de Verificació: 407cf10a-8902-461a-9177-9b20f980c86e Origen: Administració Identificador document original: ES_L01081000_2020_9681123 Data d'impressió: 10/06/2022 13:03:10 Pàgina 2 de 10 
 
@@ -109,7 +108,6 @@ SIGNATURES 1.- ALBERT MIRAVET MASIP (SIG) (Secretari - Interventor), 29/10/2020 
 
 <!-- pàgina 3 -->
 
-REFERÈNCIA 1330-000002-2018 
 
 DOCUMENT CERT_PLE 
 
@@ -146,9 +144,7 @@ SIGNATURES 1.- ALBERT MIRAVET MASIP (SIG) (Secretari - Interventor), 29/10/2020 
 
 <!-- pàgina 4 -->
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT CERT_PLE 
 
 SECRETARIA 
 
@@ -179,9 +175,7 @@ SIGNATURES 1.- ALBERT MIRAVET MASIP (SIG) (Secretari - Interventor), 29/10/2020 
 
 <!-- pàgina 5 -->
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT CERT_PLE 
 
 SECRETARIA 
 
@@ -212,9 +206,7 @@ refós de la Llei de l’Estatut Bàsic de l’Empleat Públic (EBEP) i la norma
 
 <!-- pàgina 6 -->
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT CERT_PLE 
 
 SECRETARIA 
 
@@ -257,9 +249,7 @@ SIGNATURES 1.- ALBERT MIRAVET MASIP (SIG) (Secretari - Interventor), 29/10/2020 
 
 ÒRGAN 
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT CERT_PLE 
 
 SECRETARIA 
 
@@ -289,9 +279,7 @@ SIGNATURES 1.- ALBERT MIRAVET MASIP (SIG) (Secretari - Interventor), 29/10/2020 
 
 <!-- pàgina 8 -->
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT CERT_PLE 
 
 SECRETARIA 
 
@@ -335,9 +323,7 @@ SIGNATURES 1.- ALBERT MIRAVET MASIP (SIG) (Secretari - Interventor), 29/10/2020 
 
 ÒRGAN 
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT CERT_PLE 
 
 SECRETARIA 
 
@@ -370,9 +356,7 @@ SIGNATURES 1.- ALBERT MIRAVET MASIP (SIG) (Secretari - Interventor), 29/10/2020 
 
 ÒRGAN SECRETARIA 
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT CERT_PLE 
 
 SIGNATURES 1.- ALBERT MIRAVET MASIP (SIG) (Secretari - Interventor), 29/10/2020 19:33 
 

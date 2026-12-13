@@ -68,7 +68,6 @@ ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA
 
 <!-- pàgina 2 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 |_Article 36. Exempcions ........................................................................................................................ 27_|
 |---|
@@ -119,7 +118,6 @@ ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA
 
 <!-- pàgina 3 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ##### **EXPOSICIÓ DE MOTIUS** 
 
@@ -143,7 +141,6 @@ Respecte de l’aigua, el seu consum urbà (per tant vinculat a l’edificació)
 
 <!-- pàgina 4 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 La conclusió és que cal millorar l’eficiència en el sector de l’edificació, tant en la seva fase constructiva com en la de les activitats que s’hi realitzen, per tal d’incidir en la contenció, moderació o reducció del consum d’energia i de recursos naturals. Per tal d’aconseguir aquest objectiu cal comptar amb la col·laboració dels diversos actors que hi intervenen (administració pública, urbanistes, arquitectes, prescriptors, promotors, usuaris...), però especialment cal incidir en la fase del disseny de l’edifici, ja que les decisions que es prenen en aquesta fase determinaran en gran mesura el nivell de consum dels llargs anys d’utilització. 
 
@@ -157,7 +154,6 @@ Cal indicar que d’entre les moltes actuacions possibles en aquesta línia, a l
 
 <!-- pàgina 5 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ### **CAPÍTOL I. DISPOSICIONS GENERALS** 
 
@@ -189,7 +185,6 @@ L’objecte d’aquesta ordenança és reduir l’impacte ambiental de l’activ
 
 <!-- pàgina 6 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 #### **Article 3. Àmbit d’aplicació** 
 
@@ -203,7 +198,6 @@ En els supòsits obligatoris, en determinats casos es pot prescindir del seu com
 
 <!-- pàgina 7 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ### **CAPÍTOL II. DISPOSICIONS PER A LA SEVA INCLUSIÓ EN LA REDACCIÓ O REVISIÓ DE PLANEJAMENT URBANÍSTIC** 
 
@@ -237,7 +231,6 @@ En els projectes urbanístics, en funció del seu grau de detall, caldrà inclou
 
 <!-- pàgina 8 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 #### **Article 6. Disseny del viari** 
 
@@ -263,7 +256,6 @@ Caldrà emprar una estructura de vials en dues categories. Els vials de primer r
 
 <!-- pàgina 9 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 #### **Article 7. Reducció l’efecte de bombolla o illa de calor urbana** 
 
@@ -295,7 +287,6 @@ Els projectes de planejament hauran d’incloure un projecte específic de plant
 
 <!-- pàgina 10 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 1.4. Totes les lluminàries a l’exterior d’edificis disposaran de mecanismes de reducció programable de la potència lumínica durant les hores nocturnes que es determinin. 
 
@@ -331,7 +322,6 @@ Com a mínim haurà d’incloure també els punts següents:
 
 <!-- pàgina 11 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 6. Avaluació de places d'aparcament necessàries. 
 
@@ -363,7 +353,6 @@ Aquest estudi de mobilitat també ha d’incorporar la descripció de les mesure
 
 <!-- pàgina 12 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ### **CAPÍTOL III. DISPOSICIONS SOBRE L'ORDENACIÓ DE L'EDIFICACIÓ BIOCLIMÀTICA** 
 
@@ -395,7 +384,6 @@ Les determinacions dels articles següents afecten tot tipus d'edificació i d�
 
 <!-- pàgina 13 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 #### **Article 14. Obertures i proteccions** 
 
@@ -421,7 +409,6 @@ A més de les finestres, es considerarà la il·luminació zenital com una maner
 
 <!-- pàgina 14 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 #### **Article 17. Ventilació** 
 
@@ -455,7 +442,6 @@ Els projectes d’instal·lacions dels edificis han d’incorporar les directriu
 
 <!-- pàgina 15 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 1.7. No s’utilitzaran llums amb una eficiència energètica inferior a 50 lm/W per a la il·luminació d'espais privats (només seran admissibles per a la il·luminació puntual concentrada, o un ús molt ocasional). 
 
@@ -489,7 +475,6 @@ Complementàriament a l’aplicació de l’art.7.1 del Decret 21/2006, de 14 de
 
 <!-- pàgina 16 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 5.3. Seguint el model de separació de residus i recollida selectiva de Tiana i en compliment de l’Ordenança municipal per a la neteja de la via pública, dins cada habitatge caldrà preveure un espai fàcilment accessible de 150 dm en l’interior dels mateixos, que permeti la separació de les fraccions següents: Envasos lleugers, vidre, paper i cartró i rebuig. També la matèria orgànica amb l’especial consideració de les característiques del sistema de recollida selectiva porta a porta respecte a les necessitats d’espai i cubells per a la separació en origen. 
 
@@ -503,7 +488,6 @@ ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA
 
 <!-- pàgina 17 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ### **CAPÍTOL IV. DISPOSICIONS PER A L’ESCALFAMENT D’AIGUA AMB ENERGIA SOLAR TÈRMICA** 
 
@@ -545,7 +529,6 @@ Tots aquests usos s’han d’entendre en el sentit que defineixen els articles 
 
 <!-- pàgina 18 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 l’últim mes que s’escalfa i el primer mes en què es torna a escalfar en cas que no estigui tot l’any escalfada). La fracció solar anual mínima serà del 35%. 
 
@@ -581,7 +564,6 @@ L’Alcalde o regidor delegat dictarà les disposicions adients per adaptar les 
 
 <!-- pàgina 19 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 - quan els captadors solars oculten algun element arquitectònic singular i característic de l’edifici. 
 
@@ -609,7 +591,6 @@ En el cas de les piscines (especialment descobertes), es podrà emprar un subsis
 
 <!-- pàgina 20 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 6. Les instal·lacions d’energia solar tèrmica amb una superfície de captació solar igual o superior a 20 m<sup>2</sup> , hauran de disposar de comptador energètic que mesuri l’aportació d’energia solar al consum d’aigua calenta. 
 
@@ -645,7 +626,6 @@ Al projecte es considerarà un consum mínim d'aigua calenta a la temperatura de
 
 <!-- pàgina 21 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 |**Normes vigents**|**Habitatge unifamiliar**|**Habitatge plurifamiliar**|
 |---|---|---|
@@ -686,7 +666,6 @@ Al projecte d’edificis amb una activitat diferent a la residencial, per al cà
 
 <!-- pàgina 22 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 |Hostal/Pensió|35 l/llit|
 |---|---|
@@ -713,7 +692,6 @@ El dimensionat de la instal·lació solar es farà en funció de l’assolellame
 
 <!-- pàgina 23 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 #### **Article 29. Exempcions** 
 
@@ -733,7 +711,6 @@ Aquests casos s’hauran de justificar adequadament amb el corresponent estudi t
 
 <!-- pàgina 24 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ### **CAPÍTOL V. DISPOSICIONS PER A LA GENERACIÓ ELÉCTRICA FOTOVOLTAICA** 
 
@@ -764,7 +741,6 @@ Els mecanismes compensatoris es podran aplicar en els casos previstos en l’art
 
 <!-- pàgina 25 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 #### **Article 32. Potència mínima fotovoltaica** 
 
@@ -797,7 +773,6 @@ La potència final de projecte es justificarà a partir del valor del càlcul es
 
 <!-- pàgina 26 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 modificacions de la instal·lació en quant a la producció, el rendiment i potència solar, i la ubicació dels captadors solars s’haurà de sol·licitar la modificació de la llicència. 
 
@@ -832,7 +807,6 @@ modificacions de la instal·lació en quant a la producció, el rendiment i pot�
 
 <!-- pàgina 27 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 4. No s’admetrà una proposta d’implantació fotovoltaica a l’edifici quan: 
 
@@ -854,7 +828,6 @@ Aquests casos s’hauran de justificar adequadament amb el corresponent estudi t
 
 <!-- pàgina 28 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ### **CAPÍTOL VI. DISPOSICIONS PER A LA SELECCIÓ DE MATERIALS DE LA CONSTRUCCIÓ** 
 
@@ -896,7 +869,6 @@ Els criteris d’edificació a Tiana, han d’orientar-se cap a:
 
 <!-- pàgina 29 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 Aquests criteris han de servir de pauta als projectistes, prescriptors i promotors a l’hora de fer la selecció dels materials i mètodes constructius a utilitzar. Tanmateix, queda fora de les possibilitats d’aquesta ordenança establir el llistat de materials i mètodes constructius bandejables o preferits per criteris ambientals, tret d’alguns molts específics que es detallen a l’article 40. 
 
@@ -922,7 +894,6 @@ En cas de no assolir el 30% de reutilització o reciclatge, caldrà incloure a l
 
 <!-- pàgina 30 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 #### **Article 40. Materials no admissibles sota criteris ambientals i energètics** 
 
@@ -958,7 +929,6 @@ A més del materials que han estat prohibits per la legislació espanyola, en aq
 
 <!-- pàgina 31 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 - Cobertes de coure: a més de ser un material d’alt cost energètic, a l’exterior produeixen sulfat de coure i òxid de coure que passa a l’aigua de pluja i podria tenir algunes incompatibilitats amb l’ús de les aigües pluvials. 
 
@@ -976,7 +946,6 @@ ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA
 
 <!-- pàgina 32 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ### **CAPÍTOL VII. DISPOSICIONS PER L’ÚS EFICIENT DE L’AIGUA** 
 
@@ -1014,7 +983,6 @@ Aquestes disposicions tenen per objecte la introducció de mesures d’eficiènc
 
 <!-- pàgina 33 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 4. Edificis d’usos diversos: Els edificis d’usos diferents dels anteriors (oficines, per exemple) que disposin de zona verda de més de 100 m2 han d’incorporar un sistema per a l’aprofitament d’aigua de pluja per al reg. 
 
@@ -1042,7 +1010,6 @@ La introducció obligatòria de mecanismes eficients en el consum d’aigua pot 
 
 <!-- pàgina 34 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ##### 1. Nous subministraments 
 
@@ -1072,7 +1039,6 @@ No s’admetran altres models de subministrament d’aigua potable que el direct
 
 <!-- pàgina 35 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ##### 5. Cisternes de WC i flúxors 
 
@@ -1106,7 +1072,6 @@ La instal·lació mínima necessària serà: canals de recollida de l’aigua pl
 
 <!-- pàgina 36 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 de fibra de vidre-poliéster o polietilè d’alta densitat. A l’esquema hidràulic de l’annex  es mostren els distints equips necessaris i la seva disposició. 
 
@@ -1145,7 +1110,6 @@ Per calcular el potencial de generació d’aigües s’utilitzaran els barems e
 
 <!-- pàgina 37 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ##### 4. Instal·lacions necessàries 
 
@@ -1177,7 +1141,6 @@ La comunitat de veïns o el titular de l’activitat que disposin d’un sistema
 
 <!-- pàgina 38 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 mètodes de càlcul de l’annex. En cas que no es pugui assolir el volum d’acumulació resultant caldrà justificar-ho. 
 
@@ -1207,7 +1170,6 @@ Queden exempts de la possibilitat de triar la instal·lació dels equips de recu
 
 <!-- pàgina 39 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ### **CAPÍTOL VIII. DISPOSICIONS PER LA INTRODUCCIÓ DE VEGETACIÓ DE BAIX CONSUM D’AIGUA A LES ZONES URBANES** 
 
@@ -1243,7 +1205,6 @@ b. En el mateix sentit es recomana:
 
 <!-- pàgina 40 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 - Les superfícies impermeabilitzades destinades a aparcaments a l’aire lliure poden estar combinades amb espais de drenatge i de filtració de les aigües pluvials que arrosseguen contaminants com olis minerals i hidrocarburs. Aquests espais drenants es disposaran en franges  per tal de recollir les aigües pluvials de les àrees d’aparcament colindants construïdes amb pendent cap a ells. Aquests espais drenants disposaran vegetació i encoixinat per potenciar la seva funció de filtre.  També s’hi distribuiran arbres plantats de forma que ombregin part de la superfície pavimentada. 
 
@@ -1273,7 +1234,6 @@ Qualsevol Pla Urbanístic haurà de detectar els espais que de forma natural reb
 
 <!-- pàgina 41 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ##### 6. Talussos 
 
@@ -1303,7 +1263,6 @@ Quan es prevegui naturalitzar les cobertes d’un edifici caldrà seleccionar  e
 
 <!-- pàgina 42 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ##### 5. Patis enjardinats 
 
@@ -1337,7 +1296,6 @@ En les zones enjardinades es prendran mesures de reducció de l’evapotranspira
 
 <!-- pàgina 43 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 2. S’utilitzaran  tallavents per reduir la intensitat del vent sobre espais de vegetació mitjançant elements artificials, com tanques d’obra o de materials vegetals (bruc, per exemple), o bé amb tanques vives, com lineals d’arbustos o d’arbres de fulla perenne 
 
@@ -1379,7 +1337,6 @@ Els espais plantats amb gespa hauran de complir:
 
 <!-- pàgina 44 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 4. 3.  Arbredes de baixa inflamabilitat 
 
@@ -1397,7 +1354,6 @@ ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA
 
 <!-- pàgina 45 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ### **CAPÍTOL IX. CONTROL I INSPECCIÓ** 
 
@@ -1429,7 +1385,6 @@ Les instal·lacions (energia solar i reutilització aigües) que s'executin en c
 
 <!-- pàgina 46 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 #### **Article 59. Protecció del paisatge urbà** 
 
@@ -1461,7 +1416,6 @@ c/Art. 64 Ll 24/91 de l'Habitatge **.**
 
 <!-- pàgina 47 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 #### **Article 62. Infraccions** 
 
@@ -1499,7 +1453,6 @@ c/Arts. 61, 62 i 68 Ll 24/91 de l'Habitatge.
 
 <!-- pàgina 48 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ### **Disposició transitòria primera** 
 
@@ -1533,7 +1486,6 @@ Les determinacions especificades en aquesta ordenança quant als requisits forma
 
 <!-- pàgina 49 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 Reglament d’instal·lacions tèrmiques en els edificis, i altres normes d’àmbit estatal o autonòmic que puguin aparèixer en un futur. 
 
@@ -1553,7 +1505,6 @@ Aquesta ordenança entrarà en vigor 2 mesos després d’haver estat publicada 
 
 <!-- pàgina 50 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ### **CAPÍTOL X. ANNEXOS** 
 
@@ -1585,7 +1536,6 @@ Superfície il·luminada m<sup>2</sup> Superfície obertures horitzontals m<sup>
 
 <!-- pàgina 51 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 #### _DISPOSICIONS SOBRE L'ORDENACIÓ DE L'EDIFICACIÓ I L'EDIFICACIÓ BIOCLIMÀTICA_ 
 
@@ -1626,7 +1576,6 @@ ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA
 
 <!-- pàgina 52 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 #### _DISPOSICIONS SOBRE L'ORDENACIÓ DE L'EDIFICACIÓ I L'EDIFICACIÓ BIOCLIMÀTICA_ 
 
@@ -1665,7 +1614,6 @@ Mesures per evitar els efectes negatius del sobreescalfament (mesos amb excedent
 
 <!-- pàgina 53 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ## **ESCALFAMENT D'AIGUA AMB ENERGIA SOLAR TÈRMICA (2)** 
 
@@ -1689,7 +1637,6 @@ ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA
 
 <!-- pàgina 54 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 #### _DISPOSICIONS SOBRE L'ORDENACIÓ DE L'EDIFICACIÓ I L'EDIFICACIÓ BIOCLIMÀTICA_ 
 
@@ -1716,7 +1663,6 @@ El projecte de la instal·lació vindrà subscrit pel tècnic competent i visat 
 
 <!-- pàgina 55 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ##### _DISPOSICIONS SOBRE L'ORDENACIÓ DE L'EDIFICACIÓ I L'EDIFICACIÓ BIOCLIMÀTICA_ 
 
@@ -1779,7 +1725,6 @@ Materials de PVC, poliuretà, fibra de vidre, pintures sintètiques, adhesius am
 
 <!-- pàgina 56 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 #### _DISPOSICIONS SOBRE L'ORDENACIÓ DE L'EDIFICACIÓ I L'EDIFICACIÓ BIOCLIMÀTICA_ 
 
@@ -1816,7 +1761,6 @@ Edificis plurifamiliars m2 zona verda làmina piscina Piscina >30 m2 obligatori 
 
 <!-- pàgina 57 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 _DISPOSICIONS SOBRE L'ORDENACIÓ DE L'EDIFICACIÓ I L'EDIFICACIÓ BIOCLIMÀTICA_ 
 
@@ -1882,7 +1826,6 @@ Dimensionat del dipòsit d’acumulació segons mètode de càlcul de l'annex.
 
 <!-- pàgina 58 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 El projecte de la instal·lació vindrà subscrit pel tècnic competent i visat pel Col·legi Oficial corresponent. 
 
@@ -1897,7 +1840,6 @@ El projecte de la instal·lació vindrà subscrit pel tècnic competent i visat 
 
 <!-- pàgina 59 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 _DISPOSICIONS SOBRE L'ORDENACIÓ DE L'EDIFICACIÓ I L'EDIFICACIÓ BIOCLIMÀTICA_ 
 
@@ -1920,7 +1862,6 @@ Veure la resta de criteris optatius de jardineria al Capítol VIII de les Ordena
 
 <!-- pàgina 60 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 |**ADOPCIÓ DE CRITE**<br>**EDIFICIS.**|**RIS  AMBIENTALS I D’ECOEFICIÈ**|**NCIA EN ELS**<br>**ECOEFICIÈNCIA**<br>**PROJECTE BÀSIC**<br>**ESPECIFICACIÓ DE LES DISPOSICIONS**|**Respecte**<br>**l'Ordenança**<br>**municipal**|
 |---|---|---|---|
@@ -1967,7 +1908,6 @@ ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA
 
 <!-- pàgina 61 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 |**ADOPCIÓ DE CRITE**<br>**EDIFICIS.**|**RIS  AMBIENTALS I D’ECOEFICIÈNCIA EN ELS**<br> <br>**ECOEFICIÈN**<br>**PROJECTE B**<br>**(ESPECIFICACIÓ DE LES**|**CIA**<br>**ÀSIC**<br>**DISPOSICIO**|**NS**||
 |---|---|---|---|---|
@@ -2015,7 +1955,6 @@ ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA
 
 <!-- pàgina 62 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 #### **A2. Càlcul de volum d’acumulació d’aigües pluvials, grises i sobrants de piscina** 
 
@@ -2066,7 +2005,6 @@ consulteu **www.meteocat.net**
 
 <!-- pàgina 63 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 Si la fracció pluvial és menor del 100% 
 
@@ -2113,7 +2051,6 @@ El volum d’aigua grisa generada es calcularà a partir del barem de la taula s
 
 <!-- pàgina 64 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 |**Activitat**|**consum**<br>**diari mínim**<br>**(l/dia) per**<br>**persona**|<br>**nombre de**<br>**persones**|
 |---|---|---|
@@ -2150,7 +2087,6 @@ b) Si C >R   cal optar per reutilitzar aigües grises i pluvials i utilitzar el 
 
 <!-- pàgina 65 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 <u>Aigües grises + altres fonts (aigües pluvials i/ o piscina):</u> 
 
@@ -2174,7 +2110,6 @@ Vmínim serà el necessari per garantir un subministrament anual amb aigua recup
 
 <!-- pàgina 66 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 #### **A.3 Esquema hidràulic de les instal·lacions d’aprofitament d’aigües pluvials i d’aigües grises** 
 
@@ -2185,7 +2120,6 @@ Esquema d’aigües pluvials
 
 <!-- pàgina 67 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 ##### Esquema d’aigües grises 
 
@@ -2194,7 +2128,6 @@ ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA
 
 <!-- pàgina 68 -->
 
-ORDENANCES D’EDIFICACIÓ SOSTENIBLE DE TIANA 
 
 #### **A.4 Relació dels arbres més pirofítics i també els més resistents al foc.** 
 

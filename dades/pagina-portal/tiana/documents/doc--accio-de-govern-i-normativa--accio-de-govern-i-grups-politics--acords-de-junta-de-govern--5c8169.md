@@ -46,7 +46,6 @@ JGL111022
 
 <!-- pàgina 2 -->
 
-JGL111022 
 
 **<mark>10.- EXPEDIENT 2666/2022. DESPESA TREBALLS SUBSTITUCIÓ CANAL ELÈCTRICA EDIFICI AJUNTAMENT. 11.- EXPEDIENT 1578/2017. DEVOLUCIÓ FIANÇA LOCAL PASSATGE MORAGAS.</mark>** 
 
@@ -74,7 +73,6 @@ Exp. 2310/22.- Atès que la Junta de Govern Local en data 27 de juliol de 2022 v
 
 <!-- pàgina 3 -->
 
-JGL111022 
 
 Atès que la Sra. MBB, ha manifestat la voluntat de transmetre la titularitat de la llicència abans esmentada a favor de l'empresa Tecton Servicios Generales, S.L. 
 
@@ -99,7 +97,6 @@ Vist l’Article 86 del Reglament d’Obres, Activitats i Serveis dels Ens Local
 
 <!-- pàgina 4 -->
 
-JGL111022 
 
 Vist l’expedient 114/2018, incoat per a la licitació del subministrament, instal·lació i manteniment del primer any de quatre càmeres de seguretat ciutadana i videovigilància. 
 
@@ -121,7 +118,6 @@ Tercer. Notificar aquest acord a la cap de la Policia Local i a la intervenció 
 
 <!-- pàgina 5 -->
 
-JGL111022 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -155,7 +151,6 @@ Vist el document comptable provisional emès per intervenció.
 
 <!-- pàgina 6 -->
 
-JGL111022 
 
 Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 30 d'agost de 2022. 
 
@@ -183,7 +178,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 7 -->
 
-JGL111022 
 
 # **<mark>LA POLICIA LOCAL.</mark>** 
 
@@ -213,7 +207,6 @@ JGL111022
 
 <!-- pàgina 8 -->
 
-JGL111022 
 
 <mark>oferta).</mark> 
 
@@ -251,7 +244,6 @@ JGL111022
 
 <!-- pàgina 9 -->
 
-JGL111022 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -277,7 +269,6 @@ JGL111022
 
 <!-- pàgina 10 -->
 
-JGL111022 
 
 <mark>Retornar a la  Sra. Ariadna Fuertes la quantitat de 805 euros, corresponents a  la fiança constituïda en el seu dia amb motiu de l’adjudicació al seu favor del local núm. 5 del Passatge Moragas, i un cop deduïts 50 euros que no es retornen per desperfectes al local.</mark> 
 

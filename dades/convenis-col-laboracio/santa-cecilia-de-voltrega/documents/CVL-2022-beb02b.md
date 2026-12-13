@@ -105,7 +105,6 @@ JOAN CARLES RODRÍGUEZ Il CASADEVALL (06/04/2022 09:43)
 
 <!-- pàgina 2 -->
 
-Consell Comarcal GD d'Osona
 
 7. En general l'aprovació del Pla i l'establiment del règim de cooperació i delegació s'enquadren en la
 Llei 4/1997, de 20 de maig de Protecció Civil de Catalunya, així com en el Decret Legislatiu 2/2003,
@@ -162,15 +161,11 @@ Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
 
-08500 Vic
 
-Tel. 93 883 22 12
-informa(iccosona.cat
 vnnr.ccosona. cat
 
 <!-- pàgina 3 -->
 
-Consell Comarcal GD d'Osona
 
 un Gestió i cessió de la carpa per emergències a aquells municipis que ho sol licitin. En cassos
 d'emergència, es prioritzarà en funció de l'emergència i dels serveis d'emergència.
@@ -229,15 +224,10 @@ Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
 
-08500 Vic
 
-Tel. 93 883 22 12
-informa(iccosona.cat
-vnnr.ccosona. cat
 
 <!-- pàgina 4 -->
 
-Consell Comarcal GD d'Osona
 
 um. — L'Ajuntament de Santa Cecília de Voltregà, participarà en el finançament del servei de protecció
 civil comarcal. Aquesta participació es calcula a raó del nombre de riscos municipals de caràcter
@@ -292,15 +282,10 @@ Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
 
-08500 Vic
 
-Tel. 93 883 22 12
-informa(iccosona.cat
-vnnr.ccosona. cat
 
 <!-- pàgina 5 -->
 
-Consell Comarcal GD d'Osona
 
 Catalunya, per la normativa en matèria de Protecció civil i la resta de normativa sectorial que sigui
 materialment aplicable a l'objecte del Conveni i, subsidiàriament, per les normes generals
@@ -340,8 +325,4 @@ Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
 
-08500 Vic
 
-Tel. 93 883 22 12
-informa(iccosona.cat
-vnnr.ccosona. cat

@@ -41,9 +41,7 @@ IV.- Que les institucions que representen comparteixen la voluntat de cooperaci�
 
 <!-- pàgina 2 -->
 
-Conveni de col·laboració modificació POUMP 
 
-Pg. 2 de 7 
 
 
 relatius a la protecció del patrimoni edificat de la tipologia tradicional ceretana per tal de flexibilitzar-los i permetre la recuperació i rehabilitació d’aquestes edificacions establint les mesures necessàries per motivar la recuperació del patrimoni de forma permissiva i respectuosa. 
@@ -72,9 +70,7 @@ En virtut de tot això, formalitzen el present conveni amb subjecció als següe
 
 <!-- pàgina 3 -->
 
-Conveni de col·laboració modificació POUMP 
 
-Pg. 3 de 7 
 
 
 # **PRIMER.- Objecte:** 
@@ -105,9 +101,7 @@ L’Ajuntament es compromet a disposar de crèdit suficient als seus pressuposto
 
 <!-- pàgina 4 -->
 
-Conveni de col·laboració modificació POUMP 
 
-Pg. 4 de 7 
 
 
 El finançament de les despeses derivades de les actuacions emparades serà a càrrec de l’Ajuntament i fa necessària la consignació del crèdit suficient en els seus pressupostos per fer-li front, per aquest motiu, abans de l’inici del procediment de contractació i amb la finalitat de complir amb la normativa contractual que obliga al consell a tenir consignació pressupostària suficient, l’Ajuntament ingressarà al compte núm. ES42 0182 6035 4302 0174 1623, titularitat del Consell, la quantitat total equivalent a l’import del contracte. 
@@ -136,9 +130,7 @@ FUNCIONS DEL CONSELL
 
 <!-- pàgina 5 -->
 
-Conveni de col·laboració modificació POUMP 
 
-Pg. 5 de 7 
 
 
 - Supervisar l’execució del contracte. 
@@ -171,9 +163,7 @@ Es preveuen dos mecanismes:
 
 <!-- pàgina 6 -->
 
-Conveni de col·laboració modificació POUMP 
 
-Pg. 6 de 7 
 
 
 • Reunió de seguiment individual a petició tant del Consell com de l’Ajuntament es podran convocar totes les reunions que es considerin convenients per a abordar aspectes del projecte. 

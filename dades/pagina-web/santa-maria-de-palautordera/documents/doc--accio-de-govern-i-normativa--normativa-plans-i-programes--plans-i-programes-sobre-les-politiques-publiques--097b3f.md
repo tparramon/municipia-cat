@@ -39,9 +39,7 @@ Juliol 2021
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -94,9 +92,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -146,9 +142,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -218,9 +212,7 @@ Com a actors o agents implicats en l’educació fem referència a:
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 6 de 240 
 
@@ -276,11 +268,9 @@ Elaboració del Pla Local d’Educació de Santa Maria de Palautordera complet q
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 7 de 240 
 
@@ -324,9 +314,7 @@ El Grup Motor és l’equip político-tècnic de referència del Pla Local d’E
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 8 de 240 
 
@@ -394,9 +382,7 @@ El procés d’elaboració del Pla Local d’Educació es divideix en quatre fas
 
 <!-- pàgina 9 -->
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -460,7 +446,6 @@ Es te en compte la perspectiva de l’educació al llarg i a l’ample de la vid
 
 <!-- pàgina 10 -->
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
@@ -468,7 +453,6 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN 
 
-REGISTRE D'ENTRADA E2021009497 
 
 - SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 
 
@@ -516,9 +500,7 @@ El Grup Motor ha establert aquestes línies de treball per a confeccionar el Pla
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 11 de 240 
 
@@ -546,9 +528,7 @@ S’acorda que a la reunió del Grup Motor d’abril o a la de maig es portarà 
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -616,9 +596,7 @@ El Mapa de Dades Sociodemogràfiques i Educatives recull informació de naturale
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 13 de 240 
 
@@ -672,7 +650,6 @@ En segon lloc, cal que siguem conscients que les dades disponibles (a les que po
 
 <!-- pàgina 14 -->
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
@@ -680,7 +657,6 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN 
 
-REGISTRE D'ENTRADA E2021009497 
 
 SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC, 29/09/2021 18:35 3.- Francesc Palau Sabater (TCAT) (Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió ordinària de data 25/11/2021.), 14/12/2021 19:09 4.- SERVEIS AOC. Aprovat definitivament al no presentar-se al.legacions a l'acord  d'aprovació inicial adoptat en sessió plenària de data 25/11/2021. 
 
@@ -700,9 +676,7 @@ Per tant, en aquest Mapa de Dades trobareu dades estadístiques i numèriques, t
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -751,9 +725,7 @@ En les següents pàgines trobareu tot un seguit de dades quantitatives que refl
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 16 de 240 
 
@@ -783,7 +755,6 @@ En segon lloc, als anys 90 i començaments dels 2000 hi ha una segona onada migr
 
 <!-- pàgina 17 -->
 
-DOCUMENT INF 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 17 de 240 
 
@@ -810,7 +781,6 @@ Naixements entre 1998 i 2019.<br>140<br>116<br>103 104 120<br>93 88 95 95 94 92 
 
 ÒRGAN INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 DOCUMENT INF Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 18 de 240 
 
@@ -840,9 +810,7 @@ Dels infants i adolescents que l’any 2019 tenen entre 0 i 19 anys, un 92% son 
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 19 de 240 
 
@@ -862,9 +830,7 @@ Finalment, en la franja de les persones que tenen més de 60 anys, hi ha un perc
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -898,9 +864,7 @@ A la part baixa de la piràmide, s’observa clarament la davallada de la natali
 
 <!-- pàgina 21 -->
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 21 de 240 
 
@@ -934,9 +898,7 @@ Font: Ajuntament de Santa Maria de Palautordera
 
 <!-- pàgina 22 -->
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 22 de 240 
 
@@ -970,9 +932,7 @@ Font: Idescat, a partir del Padró municipal.
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 23 de 240 
 
@@ -1004,9 +964,7 @@ i La dada d’educació universitària de Santa Maria de Palautordera no és exa
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 24 de 240 
 
@@ -1032,9 +990,7 @@ La franja dels 16 als 24 anys és de 27 alumnes i recull la necessitat de contin
 
 <!-- pàgina 25 -->
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 25 de 240 
 
@@ -1072,9 +1028,7 @@ En la relació de les variables edat i sexe, els grups més afectats han estat:
 
 ÒRGAN INTERVENCIO SIGNATURES 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 26 de 240 
 
@@ -1116,9 +1070,7 @@ Cronològicament, podem observar un creixement de l’atur molt ràpid a partir 
 
 <!-- pàgina 27 -->
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 27 de 240 
 
@@ -1158,9 +1110,7 @@ Cal tenir en consideració que el 2020 ha sigut un any difícil per moltes perso
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 28 de 240 
 
@@ -1182,9 +1132,7 @@ Cal destacar com al novembre hi havia quasi tantes persones amb subsidi d’atur
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 29 de 240 
 
@@ -1253,7 +1201,6 @@ Font: estadística de l’ensenyament. Curs 2019/2020.
 
 <!-- pàgina 31 -->
 
-DOCUMENT INF 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 31 de 240 
 
@@ -1297,9 +1244,7 @@ i Dades de E.Infantil 2n cicle i educació primària del curs 2019/2020 són sen
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 32 de 240 
 
@@ -1335,9 +1280,7 @@ i Els resultats estan arrodonits a valors múltiples de 5. Per aquesta raó algu
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 33 de 240 
 
@@ -1361,9 +1304,7 @@ Un quart dels nenes i nenes (25,20%) que estudien fora són de la franja d’edu
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 34 de 240 
 
@@ -1401,9 +1342,7 @@ Font **:** Diputació de Barcelona Evolució graduació 2013-2019.
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 35 de 240 
 
@@ -1419,7 +1358,6 @@ Segons les dades facilitades pels centres educatius, pràcticament no hi ha alum
 
 <!-- pàgina 36 -->
 
-DOCUMENT INF 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 36 de 240 
 
@@ -1458,9 +1396,7 @@ Font: Centres educatius de Santa Maria de Palautordera
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 37 de 240 
 
@@ -1490,9 +1426,7 @@ i L’IE Tordera només s’han tingut en consideració els alumnes d’educaci�
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 38 de 240 
 
@@ -1534,9 +1468,7 @@ Com es veu a l’anterior gràfica, en els cursos 2018-2019 i 2019-2020 hi ha ha
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 39 de 240 
 
@@ -1553,9 +1485,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -1582,7 +1512,6 @@ SIGNATURES
 
 <!-- pàgina 41 -->
 
-DOCUMENT INF 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 41 de 240 
 
@@ -1615,9 +1544,7 @@ Com es mostra a la taula anterior, gran part de les famílies dels diferents cen
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 42 de 240 
 
@@ -1643,9 +1570,7 @@ Si comparem les dades d’un curs a un altre, s’aprecia com el nombre de famí
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -1683,7 +1608,6 @@ que dona accés a nous coneixements més enllà de l’escola; i una tercera par
 
 <!-- pàgina 44 -->
 
-DOCUMENT INF 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 44 de 240 
 
@@ -1755,9 +1679,7 @@ En aquest apartat es recull el conjunt de serveis municipals que intervenen en l
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 45 de 240 
 
@@ -1835,7 +1757,6 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 DOCUMENT INF Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 46 de 240 
 
@@ -1855,7 +1776,6 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 <!-- pàgina 47 -->
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
@@ -1863,7 +1783,6 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN 
 
-REGISTRE D'ENTRADA E2021009497 
 
 SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC, 29/09/2021 18:35 3.- Francesc Palau Sabater (TCAT) (Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió ordinària de data 25/11/2021.), 14/12/2021 19:09 
 
@@ -1899,7 +1818,6 @@ Destaca també l’existència d’una escola que pertany a un ZER, l’Escola P
 
 <!-- pàgina 48 -->
 
-DOCUMENT INF 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 48 de 240 
 
@@ -1931,9 +1849,7 @@ L’oferta d’espais i activitats fora escola és variada i per a totes les eda
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 49 de 240 
 
@@ -1973,9 +1889,7 @@ Formada per coordinadors/es de l’Institut Reguissol i l’Institut Escola La T
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 50 de 240 
 
@@ -2011,9 +1925,7 @@ Espai impulsat per l’Àrea de Medi ambient on en formen part vàries entitats 
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 51 de 240 
 
@@ -2055,9 +1967,7 @@ Esquema-resum dels quatre àmbits de l’educació al llarg i ample de la vida:
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 52 de 240 
 
@@ -2072,9 +1982,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2095,9 +2003,7 @@ SIGNATURES
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2121,9 +2027,7 @@ SIGNATURES
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2142,9 +2046,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 56 de 240 
 
@@ -2160,9 +2062,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2185,9 +2085,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 58 de 240 
 
@@ -2203,9 +2101,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2231,9 +2127,7 @@ Projectes/serveis/activitats<br>Titularitat<br>Destinataris<br>•<br>-  -  -  -
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 60 de 240 
 
@@ -2251,9 +2145,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2271,9 +2163,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2296,9 +2186,7 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2320,9 +2208,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 64 de 240 
 
@@ -2337,9 +2223,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2362,9 +2246,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2389,9 +2271,7 @@ SIGNATURES
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2414,9 +2294,7 @@ Projectes/serveis/activitats<br>Titularitat<br>Destinataris<br>Descripció<br>o 
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2440,9 +2318,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 69 de 240 
 
@@ -2458,9 +2334,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2486,9 +2360,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 71 de 240 
 
@@ -2504,9 +2376,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 72 de 240 
 
@@ -2522,9 +2392,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2544,9 +2412,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2572,9 +2438,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 75 de 240 
 
@@ -2590,9 +2454,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2610,9 +2472,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 77 de 240 
 
@@ -2628,9 +2488,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 78 de 240 
 
@@ -2646,9 +2504,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 79 de 240 
 
@@ -2664,9 +2520,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 80 de 240 
 
@@ -2686,9 +2540,7 @@ SIGNATURES
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2718,9 +2570,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 82 de 240 
 
@@ -2738,9 +2588,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 83 de 240 
 
@@ -2758,9 +2606,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2786,9 +2632,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 85 de 240 
 
@@ -2808,9 +2652,7 @@ Tecnologia (TTT)  Projecte Treball, Talent i  Projectes/serveis/activitats<br>Ba
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 86 de 240 
 
@@ -2828,9 +2670,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2850,9 +2690,7 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 88 de 240 
 
@@ -2872,9 +2710,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -2898,9 +2734,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 90 de 240 
 
@@ -2910,7 +2744,6 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 <!-- pàgina 91 -->
 
-DOCUMENT INF 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 91 de 240 
 
@@ -2954,7 +2787,6 @@ A continuació, veureu la síntesi de cadascun dels tallers. La informació reco
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
 REGISTRE D'ENTRADA 
 
@@ -2992,9 +2824,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 93 de 240 
 
@@ -3036,9 +2866,7 @@ L’ajuntament també impulsa **línies de treball i projectes compartits** , co
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 94 de 240 
 
@@ -3078,9 +2906,7 @@ Hi ha famílies que opten per escolaritzar al poble veí, Sant Esteve de Palauto
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 95 de 240 
 
@@ -3120,9 +2946,7 @@ Un altre punt negatiu en aquest sentit és la manca d’un pla d’orientació l
 
 <!-- pàgina 96 -->
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -3186,9 +3010,7 @@ Pel que fa a les activitats **extraescolars** , cada AMPA organitza les seves. A
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 97 de 240 
 
@@ -3231,7 +3053,6 @@ Hi ha una bona valoració del Projecte Palau, **d’adaptació curricular** al R
 
 <!-- pàgina 98 -->
 
-DOCUMENT INF 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 98 de 240 
 
@@ -3269,9 +3090,7 @@ Hi ha una **rivalitat històrica amb Sant Esteve** . Son imaginaris molt present
 
 <!-- pàgina 99 -->
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -3314,9 +3133,7 @@ D’altra banda, hi ha la percepció, compartida amb el Consell d’Infants, que
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 100 de 240 
 
@@ -3350,7 +3167,6 @@ Els pocs espais de trobada a nivell de poble han quedat aturats per la situació
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
 E2021009497 
 
@@ -3401,9 +3217,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 102 de 240 
 
@@ -3451,9 +3265,7 @@ Les **AMPA i AFA** també son un punt fort, tot i que si hi hagués més implica
 
 <!-- pàgina 103 -->
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 103 de 240 
 
@@ -3499,9 +3311,7 @@ Un altre punt feble que també va més enllà de l’àmbit local de Palau és *
 
 <!-- pàgina 104 -->
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 104 de 240 
 
@@ -3549,9 +3359,7 @@ El confinament va evidenciar la **bretxa digital** existent a Palau, que va teni
 
 ÒRGAN INTERVENCIO SIGNATURES 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 105 de 240 
 
@@ -3605,9 +3413,7 @@ L’ **oferta** d’activitats i els **equipaments** del poble són un punt fort
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 106 de 240 
 
@@ -3653,11 +3459,9 @@ També hi ha molt bona relació entre les famílies del poble, en general es per
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 107 de 240 
 
@@ -3687,9 +3491,7 @@ Es percep un dèficit de l’ **educació en valors** que cal revertir: “Com a
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 108 de 240 
 
@@ -3745,9 +3547,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 109 de 240 
 
@@ -3791,13 +3591,11 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 <!-- pàgina 110 -->
 
-DOCUMENT INF 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 110 de 240 
 
 ÒRGAN INTERVENCIO SIGNATURES 
 
-REGISTRE D'ENTRADA E2021009497 
 
 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC, 29/09/2021 18:35 3.- Francesc Palau Sabater (TCAT) (Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió ordinària de data 25/11/2021.), 14/12/2021 19:09 
 
@@ -3837,7 +3635,6 @@ Es valora positivament la feina de les **AMPA i AFA** de les escoles i instituts
 
 <!-- pàgina 111 -->
 
-DOCUMENT INF 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 111 de 240 
 
@@ -3879,9 +3676,7 @@ A l’institut es troba a faltar la figura de l’integrador social, sobretot pe
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 112 de 240 
 
@@ -3957,9 +3752,7 @@ hores i el Departament fatal...ens han donat un telèfon que no ens han dit com 
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 114 de 240 
 
@@ -4005,9 +3798,7 @@ Hi ha famílies que porten els infants a Sant Celoni per fer extraescolars. Aque
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 115 de 240 
 
@@ -4051,9 +3842,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 116 de 240 
 
@@ -4097,7 +3886,6 @@ A secundària es detecta la necessitat de treballar per la **igualtat de gènere
 
 ÒRGAN INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 DOCUMENT INF Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 117 de 240 
 
@@ -4125,9 +3913,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 118 de 240 
 
@@ -4176,9 +3962,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 119 de 240 
 
@@ -4230,9 +4014,7 @@ Es percep que a l’escola hi ha una **mirada cada vegada més oberta** cap a no
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 120 de 240 
 
@@ -4260,9 +4042,7 @@ En aquesta mateixa línia, hi ha la percepció de **metodologies** massa centrad
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 121 de 240 
 
@@ -4302,9 +4082,7 @@ Pel que fa al suport de les administracions, sembla que **l’administració pos
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -4346,9 +4124,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 123 de 240 
 
@@ -4384,9 +4160,7 @@ Finalment, es posa en valor la gran **adaptació** que han fet moltes entitats a
 
 <!-- pàgina 124 -->
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 124 de 240 
 
@@ -4426,9 +4200,7 @@ D’altra banda, es percep també una manca de **suport de l’administració** 
 
 <!-- pàgina 125 -->
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -4478,9 +4250,7 @@ Les associacions i entitats assumeixen moltes responsabilitats amb tasques amb l
 
 ÒRGAN INTERVENCIO SIGNATURES 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 126 de 240 
 
@@ -4524,7 +4294,6 @@ Tenim en _stand by_ la convocatòria d’una trobada amb els joves per pensar co
 
 ÒRGAN INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 DOCUMENT INF Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 127 de 240 
 
@@ -4542,9 +4311,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 128 de 240 
 
@@ -4590,9 +4357,7 @@ A continuació es presenten les quatre taules que sintetitzen els principals ele
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -4607,9 +4372,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -4625,9 +4388,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 131 de 240 
 
@@ -4643,9 +4404,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 132 de 240 
 
@@ -4660,9 +4419,7 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -4680,7 +4437,6 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN REGISTRE D'ENTRADA INTERVENCIO E2021009497 
 
-DOCUMENT INF 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 134 de 240 
 
@@ -4693,9 +4449,7 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -4713,9 +4467,7 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -4729,9 +4481,7 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 137 de 240 
 
@@ -4744,9 +4494,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -4790,9 +4538,7 @@ SIGNATURES
 
 <!-- pàgina 139 -->
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -4828,9 +4574,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 140 de 240 
 
@@ -4856,9 +4600,7 @@ El disseny del PLE de Santa Maria de Palautordera _s_ 'ha realitzat en diferents
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 141 de 240 
 
@@ -4880,9 +4622,7 @@ A continuació s’exposa el marc conceptual bàsic sobre el que es basa el PLE,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 142 de 240 
 
@@ -4910,9 +4650,7 @@ El **lideratge de l’administració local** i la perspectiva territorial són f
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 143 de 240 
 
@@ -4932,9 +4670,7 @@ Esquema. L’ecosistema educatiu de Santa Maria de Palautordera
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -4962,9 +4698,7 @@ El **Pacte per a la Infància a Catalunya** , signat el 19 de juliol de 2013 per
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 145 de 240 
 
@@ -4993,9 +4727,7 @@ Els governs locals es troben en una posició clau per desplegar els Objectius de
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 146 de 240 
 
@@ -5029,9 +4761,7 @@ A partir d'aquest marc conceptual, el Pla Local d’Educació es regeix per cinc
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 147 de 240 
 
@@ -5061,11 +4791,9 @@ Promoure **l'èxit educatiu** de tots els infants, adolescents i joves de Santa 
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 148 de 240 
 
@@ -5121,9 +4849,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 149 de 240 
 
@@ -5147,9 +4873,7 @@ Per a la consecució operativa d’aquesta proximitat de l’escolarització, aq
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5179,9 +4903,7 @@ Facilitar i acompanyar a tot l'alumnat i a les famílies a viure cada etapa educ
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5213,9 +4935,7 @@ La situació de pandèmia i les mesures continuades al llarg del curs 2020-2021 
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5245,9 +4965,7 @@ L’educació en el lleure és un element important en el procés educatiu d’u
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5283,9 +5001,7 @@ Línia de treball Eix 2.3 **Potenciar espais permanents per als joves del poble*
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5317,9 +5033,7 @@ L’accés a totes les activitats extraescolars per a infants i adolescents amb 
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5351,9 +5065,7 @@ Concretament, aquest àmbit es centra en dues línies de treball: la formació p
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5383,9 +5095,7 @@ EL CMFPA Ferran Soldevila és una oportunitat per a la població del municipi pe
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 157 de 240 
 
@@ -5413,9 +5123,7 @@ Amb l’objectiu d’aconseguir que Santa Maria de Palautordera esdevingui un es
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5447,9 +5155,7 @@ Línia de treball Eix 4.4 **Potenciar el treball transversal a l’ajuntament**
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 159 de 240 
 
@@ -5477,9 +5183,7 @@ La participació ciutadana, més especialment d’infants i adolescents, és un 
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5507,9 +5211,7 @@ La comunitat educativa té un paper clau en el foment de la cultura, i també ha
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 161 de 240 
 
@@ -5533,9 +5235,7 @@ Aquesta línia de treball té per objectiu aplicar la transversalitat com a mode
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 162 de 240 
 
@@ -5567,9 +5267,7 @@ La matriu, consensuada i validada pel Grup Motor, inclou també la vinculació a
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5588,9 +5286,7 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 164 de 240 
 
@@ -5605,9 +5301,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5626,9 +5320,7 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5647,9 +5339,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 167 de 240 
 
@@ -5666,9 +5356,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 168 de 240 
 
@@ -5685,9 +5373,7 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5706,9 +5392,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5725,9 +5409,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 171 de 240 
 
@@ -5745,9 +5427,7 @@ I  I<br>171<br>Implementar un Servei d’Intervenció Socieducativa (SIS) al mun
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 172 de 240 
 
@@ -5757,9 +5437,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5778,9 +5456,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 174 de 240 
 
@@ -5797,9 +5473,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5817,9 +5491,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5838,9 +5510,7 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5859,9 +5529,7 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5880,9 +5548,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5901,9 +5567,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -5920,7 +5584,6 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 <!-- pàgina 181 -->
 
-DOCUMENT INF 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 181 de 240 
 
@@ -5952,9 +5615,7 @@ La coresponsabilitat educativa, la transversalitat, el treball en xarxa, la pers
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 182 de 240 
 
@@ -5992,9 +5653,7 @@ Els següents plans d’acció bianuals podran tornar a fer una priorització de
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -6030,9 +5689,7 @@ Per fer una bona planificació del seguiment i l’avaluació del Pla Local d’
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 184 de 240 
 
@@ -6048,9 +5705,7 @@ de planificar resultats esperats, impacte o procés de satisfacció si és perti
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -6092,9 +5747,7 @@ En aquest sentit, s’ha definit el Pla de Comunicació amb 2 fases:
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 186 de 240 
 
@@ -6115,9 +5768,7 @@ Logotip consensuat pel Grup Motor
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 187 de 240 
 
@@ -6152,9 +5803,7 @@ SIGNATURES
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -6212,11 +5861,9 @@ Caldrà **desenvolupar estratègies de comunicació** al llarg de tot el procés
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 189 de 240 
 
@@ -6283,11 +5930,9 @@ SIGNATURES
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 190 de 240 
 
@@ -6319,11 +5964,9 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 191 de 240 
 
@@ -6377,9 +6020,7 @@ Elaboració del Pla Local d’Educació seguint les línies estratègiques de la
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -6427,9 +6068,7 @@ Remarca la importància del Grup Motor com a espai tecnicopolític que liderarà
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -6464,9 +6103,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 194 de 240 
 
@@ -6500,9 +6137,7 @@ SIGNATURES
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -6543,9 +6178,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 196 de 240 
 
@@ -6587,9 +6220,7 @@ La Fina Morales exposa que no hi ha tradició de recollir aquest tipus de dades 
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -6629,9 +6260,7 @@ La consultora remarca la importància d’una bona comunicació que acompanyi el
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -6677,9 +6306,7 @@ Es defineix el pla de comunicació amb 2 fases:
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -6721,11 +6348,9 @@ El PLE també serà un bon moment per recollir dades i sistematitzar la informac
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 200 de 240 
 
@@ -6749,11 +6374,9 @@ Hi ha una especial preocupació per la igualtat d’oportunitats a l’hora d’
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 201 de 240 
 
@@ -6799,9 +6422,7 @@ S’expliquen els objectius de la sessió: consensuar la síntesi diagnòstica a
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -6843,9 +6464,7 @@ SIGNATURES
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -6891,9 +6510,7 @@ SIGNATURES
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -6937,11 +6554,9 @@ Sense més assumptes que tractar, es tanca la sessió a les 11:30h de la qual co
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 205 de 240 
 
@@ -6989,9 +6604,7 @@ S’expliquen els objectius de la sessió (consultora): consensuar els reptes de
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 206 de 240 
 
@@ -7030,11 +6643,9 @@ Per tal de consensuar la proposta de reptes, es segueix la següent dinàmica pe
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 207 de 240 
 
@@ -7063,9 +6674,7 @@ Des de joventut es remarca la importància de tenir en compte la plataforma Deci
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 208 de 240 
 
@@ -7086,9 +6695,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 209 de 240 
 
@@ -7122,7 +6729,6 @@ SIGNATURES
 
 DOCUMENT INF Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 210 de 240 
 
-REGISTRE D'ENTRADA E2021009497 
 
 SIGNATURES 
 
@@ -7142,9 +6748,7 @@ Sense més assumptes que tractar, es tanca la sessió a les 11:30h de la qual co
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 211 de 240 
 
@@ -7186,9 +6790,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 212 de 240 
 
@@ -7238,9 +6840,7 @@ Per fer els plans d’acció bianual i el seguiment del desplegament del pla, la
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 213 de 240 
 
@@ -7274,9 +6874,7 @@ Hi ha la voluntat que les properes trobades de Grup Motor siguin presencials.
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 214 de 240 
 
@@ -7308,9 +6906,7 @@ SIGNATURES
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -7338,9 +6934,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 216 de 240 
 
@@ -7358,11 +6952,9 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 217 de 240 
 
@@ -7388,9 +6980,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -7416,9 +7006,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 219 de 240 
 
@@ -7447,11 +7035,9 @@ Passatge Margarida, 1 – Tel.: 93.848.47.98 - a/e: a8070908@xtec.catt
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 220 de 240 
 
@@ -7478,7 +7064,6 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN REGISTRE D'ENTRADA INTERVENCIO E2021009497 
 
-DOCUMENT INF 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 221 de 240 
 
@@ -7501,11 +7086,9 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 222 de 240 
 
@@ -7537,9 +7120,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 223 de 240 
 
@@ -7563,9 +7144,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 <!-- pàgina 224 -->
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -7592,11 +7171,9 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 225 de 240 
 
@@ -7622,11 +7199,9 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 226 de 240 
 
@@ -7648,7 +7223,6 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 <!-- pàgina 227 -->
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
@@ -7656,7 +7230,6 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN 
 
-REGISTRE D'ENTRADA E2021009497 
 
 SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC, 29/09/2021 18:35 3.- Francesc Palau Sabater (TCAT) (Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió ordinària de data 25/11/2021.), 14/12/2021 19:09 
 
@@ -7684,11 +7257,9 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 228 de 240 
 
@@ -7720,9 +7291,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 229 de 240 
 
@@ -7734,7 +7303,6 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 <!-- pàgina 230 -->
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
@@ -7742,7 +7310,6 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN 
 
-REGISTRE D'ENTRADA E2021009497 
 
 SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 
 
@@ -7769,9 +7336,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05
 
 ÒRGAN 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 INTERVENCIO 
 
@@ -7789,11 +7354,9 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 232 de 240 
 
@@ -7819,9 +7382,7 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 233 de 240 
 
@@ -7839,7 +7400,6 @@ contínua cap a un canvi en el model educatiu. Busquem aliances entre els centre
 
 <!-- pàgina 234 -->
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
@@ -7847,7 +7407,6 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN 
 
-REGISTRE D'ENTRADA E2021009497 
 
 SIGNATURES 
 
@@ -7877,11 +7436,9 @@ SIGNATURES
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 235 de 240 
 
@@ -7907,11 +7464,9 @@ SIGNATURES 1.- MENCIA GONZALEZ, LAURA (FIRMA), 26/07/2021 11:05 2.- SERVEIS AOC,
 
 ÒRGAN 
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 236 de 240 
 
@@ -7930,9 +7485,7 @@ Activitats de tarda :Escacs de 1r a 6è, Karate de 1r a 6è,Teatre + Expressió 
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 237 de 240 
 
@@ -7948,7 +7501,6 @@ pugui generar la contractació de vetlladores per atendre nens/es amb NEE usuàr
 
 <!-- pàgina 238 -->
 
-DOCUMENT INF 
 
 INTERVENCIO 
 
@@ -7956,7 +7508,6 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN 
 
-REGISTRE D'ENTRADA E2021009497 
 
 SIGNATURES 
 
@@ -7983,9 +7534,7 @@ SIGNATURES
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 239 de 240 
 
@@ -7999,9 +7548,7 @@ Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Adminis
 
 ÒRGAN INTERVENCIO 
 
-DOCUMENT INF 
 
-REGISTRE D'ENTRADA E2021009497 
 
 Codi Segur de Verificació: ca4856aa-e5c3-4985-b6ce-d6f41a95e9f9 Origen: Administració Identificador document original: ES_L01081000_2021_1774192 Data d'impressió: 11/02/2022 10:08:51 Pàgina 240 de 240 
 

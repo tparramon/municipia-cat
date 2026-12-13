@@ -88,8 +88,6 @@ Joan Anton Font Monclús - DNI ** (TCAT) el dia 22/11/2024 a les 19:52:51
 1r. Aprovar l’estructura organitzativa de l’Ajuntament que s’estableix en l’organigrama funcional i de llocs de treball. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Joan Anton Font Monclús - DNI ** (TCAT) el dia 22/11/2024 a les 19:52:51
 ```
 
 <!-- pàgina 3 -->
@@ -111,8 +109,6 @@ Aprovar i crear els llocs de treball de tota la corporació amb la seva correspo
 2.6. Finalment, pel que fa al procediment a seguir per l’aprovació de la relació de llocs de treball, analitzada la jurisprudència i atès el seu tractament com a acte administratiu, ha d’estarse a l’aprovació pel ple (art. 22.2.i LRBRL, la competència és indelegable) per majoria simple (art. 47.1 LRBRL). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Joan Anton Font Monclús - DNI ** (TCAT) el dia 22/11/2024 a les 19:52:51
 ```
 
 <!-- pàgina 4 -->
@@ -138,8 +134,6 @@ La relació de llocs de treball es publicarà íntegrament en el Butlletí Ofici
 **SISÈ:** Publicar íntegrament la relació de llocs de treball en el Butlletí Oficial de la Província de Tarragona i en el Diari Oficial de la Generalitat de Catalunya, així com, en el Portal de transparència. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Joan Anton Font Monclús - DNI ** (TCAT) el dia 22/11/2024 a les 19:52:51
 ```
 
 <!-- pàgina 5 -->
@@ -153,7 +147,5 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Joan Anton Font Monclús - DNI ** (TCAT) el dia 22/11/2024 a les 19:52:51
 ```
 

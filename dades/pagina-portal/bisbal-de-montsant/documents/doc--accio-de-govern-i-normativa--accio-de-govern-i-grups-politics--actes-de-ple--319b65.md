@@ -81,7 +81,6 @@ Aprovat per majoria absoluta dels vots assistents
 FETS 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -136,7 +135,6 @@ e) Annex de beneficis fiscals en tributs locals
 f) Annex amb informació relativa als convenis subscrits amb les comunitats autònomes en matèria de despesa social 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -169,7 +167,6 @@ També estableix que el pressupost entrarà en vigor a l’exercici corresponent
 Finalment, disposa que si a l’iniciar-se l’exercici econòmic no hagués entrat en vigor el pressupost corresponent es considerarà prorrogat el de l’exercici anterior. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -198,7 +195,6 @@ Tercer. Aprovar inicialment la plantilla de personal de l'Ajuntament segons el d
 Quart. Exposar el pressupost al públic mitjançant la inserció de l’anunci al Butlletí Oficial de la Província i al tauler d’anuncis de la corporació durant el termini de quinze dies hàbils, durant el qual els interessats podran presentar-hi reclamacions. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -231,7 +227,6 @@ Per majoria
 ## **Assistents:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -258,7 +253,6 @@ Presa la paraula pel Sr. Alcalde, manifesta que atesa la necessitat d’ arranja
 D'una part,. Francesc Barbero Escrivà Batlle-President de l’Ajuntament de Flix,  en nom i representació d'aquest ens local, amb CIF núm. P4306100A, i domicili a Flix, carrer Major 18, en virtut de ……….. Compareix assistit per el/la Secretari/ària municipal, qui en dona fe pública de conformitat amb la previsió de l’article 3.2.i) del Reial Decret 128/2018, de 16 de març, pel qual es regula el règim jurídic dels funcionaris d'Administració Local amb habilitació de caràcter nacional. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -297,7 +291,6 @@ Arranjament del Camí dels Esparavers en un termini no superior de 6 mesos des d
 L’arranjament consisteix en l’engravat del camí dels Esparavers. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -340,7 +333,6 @@ SEXTA.- PROTECCIÓ DE DADES.
 Les parts s'obliguen respecte a la protecció de les dades de caràcter personal que puguin recaptar-se i tractar-se per a fer efectiu el present conveni, al compliment del Reglament General de Protecció de Dades- Reglament (UE) 2016/679, de 27 d'abril, la Llei orgànica 3 /2018, de 5 de desembre, de Protecció de Dades Personals i garantia dels drets digitals i altra normativa que resulti d'aplicació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -381,7 +373,6 @@ La resolució del conveni per aquesta causa podrà comportar l'exigència de la 
 d) Per decisió judicial declaratòria de la nul·litat del conveni. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -414,7 +405,6 @@ En dona fe Secretaria ens local   “
 - Decret 179/1995, de 13 de juny, pel qual s'aprova el Reglament d'Obres, Activitats i Serveis de les Entitats Locals de Catalunya (arts. 303 a 311). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -456,7 +446,6 @@ Es dóna compte, en compliment de l'article 42 del Reglament d'organització, fu
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -498,7 +487,6 @@ PRIMERA-. l'1 de novembre de 2019, l' arquitecte Josep Maria Delmuns va presenta
 - Articles 234 i següents del Decret legislatiu 2/2003 de 28 d' abril, pel qual s' aprova el text refós de la Llei municipal i de règim local de Catalunya. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -541,7 +529,6 @@ PRIMERA-. El dia 22 de febrer de 2024, l' arquitecte Sr. Pau Jansà presenta un 
 SEGONA-. S'ha sol.licitat a l' arquitecte municipal dels Serveis Tècnics del Consell Comarcal informe de legalitat previ favorable. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -586,7 +573,6 @@ Per majoria
 El Real decret 424/2017, de 28 d'abril, pel que es regula el règim jurídic del control intern en les entitats del sector públic local, té per objecte la regulació dels procediments de control intern, la 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -611,7 +597,6 @@ Llei de Bases de Règim Local
 ## **En conseqüència, S'ACORDA:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -638,7 +623,6 @@ La nostra pagesia ha dit prou. El 6 de febrer de 2024 pagesos de les quatre dema
 La fiscalització i les exigències als productes provinents de fora de la Unió Europea és molt més laxa, ja que no exigeix ni guarets, ni respecte a la biodiversitat. Això fa que els pagesos de casa nostra tinguin una competència deslleial. A més, en aquests dos darrers anys els pagesos han perdut gran part de les seves collites, precaritzant encara més la seva situació. Per exemple, l’any 2022 es va perdre la meitat de la collita de cereal i l’any passat es va perdre prop del 70%. Pel que fa a l’oliva, a l’any 2023 es va perdre entre el 60 i el 90% de la producció i pel que fa al raïm va ser la pitjor collita en dècades. No en va, en els darrers 10 anys, el nombre de pagesos s’ha reduït en un 20% i la població activa del sector té una mitjana d’edat molt elevada, on gairebé la meitat tenen més de 65 anys i només un 9% en tenen menys de 40. Per tant, no tenim el relleu generacional garantit i és molt probable que en dues generacions quedin molt pocs pagesos per conrear i gestionar les nostres terres. És qüestió de seguretat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -673,7 +657,6 @@ Per majoria
 ## **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -706,7 +689,6 @@ L’aprovació indicada comprendrà la referent a la pròpia entitat local, orga
 - a. que es constitueixin amb una aportació majoritària, directa o indirecta, de les entitats citades en aquest apartat; 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -733,7 +715,6 @@ Derivat de l'anterior, el càlcul s'ha efectuat prenent com a data de referènci
 La limitació a l’increment de la massa salarial d’un exercici respecte l’anterior, segons la normativa pressupostària, està referida a l’increment de la massa salarial entre l’exercici pressupostari en curs i l’exercici previ; en termes anualitzats i d’homogenei_tat, tant pel que fa 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -760,7 +741,6 @@ En aquest sentit l’art. 19.Dos indica que en l’any 2023, les retribucions de
 ## **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 
@@ -773,7 +753,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 Secretari Interventor Alcalde Helena Masegosa Marin Oscar Vidal Rodríguez 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 27/02/2024 a les 12:43:31 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 27/02/2024 a les 12:45:52
 ```
 

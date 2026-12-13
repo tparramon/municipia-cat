@@ -70,7 +70,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts socials”, una despesa de 1.080 euros a la Sra. B. Y. G. V. amb Passaport XXX342XX en concepte d’ajut tractament terapèutic d’octubre a desembre. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 4322/2025. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
@@ -82,25 +81,21 @@ Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del
 
 pressupost vigent, “Ajuts socials”, una despesa de 367,00 euros al Sr. J. M. L. M. amb DNI XXX1702XX en concepte d’ajut material escolarització. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 4440/2025. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48012 del pressupost vigent, “Ajuts emergència social a l’habitatge”, una despesa de 977,57 euros a la Sra. M. À. A. M. amb DNI XXX6673XX en concepte d’ajut deute lloguer de maig i novembre. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 4187/2025. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts socials”, una despesa de 156,00 euros al Sr. A. B. NIE XXX8829XX en concepte d’ajut matrícula curs 25/26. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 834/2025. LIQUIDACIÓ SAD MES DE NOVEMBRE** 
 
 Aprovar, a petició de la Regidoria de Drets Socials, la liquidació corresponent a la prestació del servei de SAD del mes de NOVEMBRE de 2025, concepte d'ingrés 31102 "Taxa prestació de serveis d’ajut a la llar", per un import de  DOS MIL TRES CENTS DOS EUROS AMB VUITANTA CÈNTIMS, (2.302,80 euros)  d'acord amb l’informe tècnic que consta a l’expedient. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 4382/2025. AJUT SOCIAL PER DISCAPACITAT DE PRIMER GRAU D'UN FAMILIAR** 
 
@@ -134,7 +129,6 @@ Segon.- L’ajut tindrà efectes a partir de l’1 de desembre de 2025 i es reco
 
 <!-- pàgina 5 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 2760/2025. SUBVENCIONS. AJUTS EXTRAESCOLARS 20252026** 
 
@@ -200,13 +194,11 @@ EE Gas5n
 
 Tercer. Notificar la resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 4069/2025. DESPESA. JUSTIFICACIÓ MANAMENT DESPESA PIS D'EMERGÈNCIA** 
 
 Aprovar la justificació de la despesa presentada per la Regidoria, en relació al manament a justificar expedit al seu favor, per import de 600,00 euros, per atendre la comprar de material per al pis d’emergència social, d'acord amb l’informe favorable de la Regidoria i d’Intervenció. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 2383/2025. DESPESA. MILLORA DE L’ACCESSIBILITAT ALS CARRERS DEL CENTRE** 
 
@@ -222,7 +214,6 @@ Tercer. Designar responsable del contracte a Núria Darbra, arquitecta tècnica 
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2025 -12759. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 4477/2025. DESPESA. TALLER DE IOGA A L'ESPAI DIOPTRIA** 
 
@@ -234,7 +225,6 @@ Tercer. Designar responsable del contracte a Sara Torruella Martínez, dinamitza
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220250012852. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.EXPEDIENT 4470/2025. DESPESA. ELABORACIÓ L’ORDENANÇA MUNICIPAL DE MOBILITAT DE TIANA** 
 
@@ -252,7 +242,6 @@ Policia Local.
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220250012792. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **13.- EXPEDIENT 4467/2025. DESPESA. TALLER INTEL·LIGÈNCIA ARTIFICIAL** 
 
@@ -264,7 +253,6 @@ Tercer. Designar responsable del contracte a Sara Torruella Martínez, dinamitza
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220250012850. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 4307/2025. DESPESA. ARRANJAMENT I RETIRADA DEL TEULAT DE LA FONT DEL RONYÓ** 
 
@@ -280,7 +268,6 @@ Tercer. Designar responsable del contracte a Lorena Soriano, Arquitecta municipa
 
 Quart. Comunicar a l'adjudicatari que ha d'incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2025-12849. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **15.- EXPEDIENT 2678/2024. DESPESA. SERVEI DE DINAMITZACIÓ DEL CLUB DE LECTURA EN LLENGUA ANGLESA A LA BIBLIOTECA CAN BARATAU** 
 
@@ -294,7 +281,6 @@ Primer. Prorrogar el contracte del servei de dinamització del club de lectura e
 
 Segon. Notificar aquest acord a la persona interessada i comunicar-li que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220259000071. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.EXPEDIENT 2004/2025. DEVOLUCIÓ INGRÉS INDEGUT PISCINA MUNICIPAL** 
 
@@ -306,13 +292,11 @@ Es proposa el reconeixement de l’obligació i el pagament de l’import total 
 
 O. A.. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **17.- EXPEDIENT 4489/2025. DESPESA. RELACIÓ DE FACTURES** 
 
 Aprovar la relació comptable de factures F-2025-109 comprensiva de 12 fulls per un import de  204.517,55 euros en els termes que consten a l’informe (Exp. 4489/2025). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **18.- EXPEDIENT 4462/2025. LLICÈNCIA URBANÍSTICA CARRER NEUS CATALÀ, XX** 
 
@@ -346,7 +330,6 @@ Ordenança Fiscal 5 ICIO (4%): 140€.
 
 Ordenança Fiscal 23 Taxa de llicència urbanística (1%): 35€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **19.- EXPEDIENT 2099/2025. LLICÈNCIA URBANÍSTICA. ALTA D'UN GUAL COMUNITARI AL C. SANT JAUME, XX** 
 
@@ -362,7 +345,6 @@ Concepte per placa de gual: 13,53€.
 
 Tercer. Es dona trasllat de la present resolució a l'Organisme de Gestió Tributària per als efectes oportuns, amb la finalitat de donar d'alta aquest gual en el corresponent padró d'impostos per als exercicis posteriors. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **20.- TEMES SOBREVINGUTS** 
 

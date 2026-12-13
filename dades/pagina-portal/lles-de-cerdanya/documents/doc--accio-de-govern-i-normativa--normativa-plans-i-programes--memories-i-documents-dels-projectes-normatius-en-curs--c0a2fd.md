@@ -88,7 +88,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 3 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -127,7 +126,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 4 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -165,7 +163,6 @@ A nivell autonòmic:
 
 <!-- pàgina 5 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -201,7 +198,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 6 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -242,7 +238,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 7 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -276,7 +271,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 8 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -307,7 +301,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 9 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -338,7 +331,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 10 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -370,7 +362,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 11 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -414,7 +405,6 @@ _El terme municipal de Lles de Cerdanya no disposa de línia de distribució de 
 
 <!-- pàgina 12 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -451,7 +441,6 @@ _El municipi de Lles de Cerdanya no disposa de subestacions elèctriques, segons
 
 <!-- pàgina 13 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -481,7 +470,6 @@ VALORS DOMINANTS<br>VENTS<br>DOMINANTS<br><!-- End of picture text -->
 
 <!-- pàgina 14 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -525,7 +513,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 15 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -552,7 +539,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 16 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -589,7 +575,6 @@ En resum, s’ha de realitzar una explicació de les funcions i responsabilitats
 
 <!-- pàgina 17 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -641,7 +626,6 @@ Funcions:
 
 <!-- pàgina 18 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -697,7 +681,6 @@ Coordinar i executar les tasques d’allunyament, evacuació o confinament de la
 
 <!-- pàgina 19 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -745,7 +728,6 @@ Les seves funcions són:
 
 <!-- pàgina 20 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -785,7 +767,6 @@ Les seves funcions són:
 
 <!-- pàgina 21 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -807,7 +788,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 22 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -844,7 +824,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 23 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -880,7 +859,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 24 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -914,7 +892,6 @@ Es plantegen quatre sessions de formació i informació anuals. Per una banda, d
 
 <!-- pàgina 25 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -961,7 +938,6 @@ La realització de simulacres té per objecte l’activació total o parcial de 
 
 <!-- pàgina 26 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1012,7 +988,6 @@ Informe realitzat pel tècnic de l’ajuntament
 
 <!-- pàgina 27 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1052,7 +1027,6 @@ Els municipis han de preveure els aspectes a desenvolupar per garantir el restab
 
 <!-- pàgina 28 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1104,7 +1078,6 @@ Cal saber si la zona s’ha declarat o no zona afectada greument per una emergè
 
 <!-- pàgina 29 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1120,7 +1093,6 @@ Finalment, **és important destacar que l’activació formal dels plans municip
 
 <!-- pàgina 30 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1153,7 +1125,6 @@ Per l’avaluació del risc, s’utilitza el mètode general d’avaluació de r
 
 <!-- pàgina 31 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1164,7 +1135,6 @@ de l’avaluació del risc es dedueix que el risc no és tolerable, s’ha de co
 
 <!-- pàgina 32 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1178,7 +1148,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 33 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1191,7 +1160,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 34 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1222,7 +1190,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 35 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1242,7 +1209,6 @@ A partir de l’anàlisi de riscos realitzat d’acord al mapa de Protecció Civ
 
 <!-- pàgina 36 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1281,7 +1247,6 @@ A continuació es mostren el nombre total i tipus de vegetació afectada pels in
 
 <!-- pàgina 37 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1311,7 +1276,6 @@ Pel que respecta als sectors d’incendi, al municipi s’han identificat un tot
 
 <!-- pàgina 38 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1327,7 +1291,6 @@ Es considera xarxa bàsica de camins per a incendis forestals aquella que permet
 
 <!-- pàgina 39 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1366,7 +1329,6 @@ En aquest cas, cal prestar atenció a possibles accidents de mercaderies inflama
 
 <!-- pàgina 40 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1407,7 +1369,6 @@ L’ajuntament de Lles de Cerdanya posa fundents a disposició de la població a
 
 <!-- pàgina 41 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1457,7 +1418,6 @@ Les zones de col·locació de cadenes es consideren les mateixes que les zones d
 
 <!-- pàgina 42 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1481,7 +1441,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 43 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1510,7 +1469,6 @@ S’aprecia onatge a les llacunes i l’aigua s’enterboleix per la remoguda de
 
 <!-- pàgina 44 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1552,7 +1510,6 @@ Per a la comarca de Cerdanya, el llindar de situació meteorològica de perill (
 
 <!-- pàgina 45 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1568,7 +1525,6 @@ No es consideren riscos específics dins del terme municipal de Lles de Cerdanya
 
 <!-- pàgina 46 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1613,7 +1569,6 @@ Actes en l’àrea de perill:
 
 <!-- pàgina 47 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1653,7 +1608,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 48 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1678,7 +1632,6 @@ No es contemplen riscos específics al terme municipal de Lles de Cerdanya.
 
 <!-- pàgina 49 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1703,7 +1656,6 @@ A la següent taula apareixen els elements vulnerables afectats segons l’anàl
 
 <!-- pàgina 50 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1725,7 +1677,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 51 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1747,7 +1698,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 52 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1769,7 +1719,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 53 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1790,7 +1739,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 54 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1811,7 +1759,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 55 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1832,7 +1779,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 56 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1853,7 +1799,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 57 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1870,7 +1815,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 58 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1899,7 +1843,6 @@ Alguns elements vulnerables es troben desenvolupats en les següents fitxes:
 
 <!-- pàgina 59 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1924,7 +1867,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 60 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1949,7 +1891,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 61 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1974,7 +1915,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 62 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -1999,7 +1939,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 63 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2024,7 +1963,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 64 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2049,7 +1987,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 65 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2074,7 +2011,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 66 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2099,7 +2035,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 67 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2124,7 +2059,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 68 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2149,7 +2083,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 69 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2174,7 +2107,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 70 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2199,7 +2131,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 71 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2224,7 +2155,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 72 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2249,7 +2179,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 73 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2274,7 +2203,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 74 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2299,7 +2227,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 75 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2324,7 +2251,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 76 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2349,7 +2275,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 77 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2374,7 +2299,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 78 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2399,7 +2323,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 79 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2424,7 +2347,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 80 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2449,7 +2371,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 81 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2474,7 +2395,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 82 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2499,7 +2419,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 83 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2524,7 +2443,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 84 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2549,7 +2467,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 85 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2574,7 +2491,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 86 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2599,7 +2515,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 87 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2624,7 +2539,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 88 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2649,7 +2563,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 89 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2674,7 +2587,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 90 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2699,7 +2611,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 91 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2724,7 +2635,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 92 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2749,7 +2659,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 93 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2774,7 +2683,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 94 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2799,7 +2707,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 95 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2824,7 +2731,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 96 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2849,7 +2755,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 97 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2874,7 +2779,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 98 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2899,7 +2803,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 99 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2924,7 +2827,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 100 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2949,7 +2851,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 101 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2974,7 +2875,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 102 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -2999,7 +2899,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 103 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3024,7 +2923,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 104 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3049,7 +2947,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 105 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3074,7 +2971,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 106 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3099,7 +2995,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 107 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3124,7 +3019,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 108 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3149,7 +3043,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 109 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3175,7 +3068,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 110 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3200,7 +3092,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 111 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3225,7 +3116,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 112 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3250,7 +3140,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 113 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3277,7 +3166,6 @@ No es contemplem riscos específics al terme municipal de Lles de Cerdanya.
 
 <!-- pàgina 114 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3322,7 +3210,6 @@ A l’Annex I es detallen criteris concrets per riscos concrets.
 
 <!-- pàgina 115 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3357,7 +3244,6 @@ Per a emergències on sigui possible una previsió, abans d’activar el Pla d�
 
 <!-- pàgina 116 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3401,7 +3287,6 @@ En general, en produir-se l’activació del Pla, s’ha de procedir a:
 
 <!-- pàgina 117 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3427,7 +3312,6 @@ A continuació, es fa un recull de les actuacions principals a realitzar en cada
 
 <!-- pàgina 118 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3445,7 +3329,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 119 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3460,7 +3343,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 120 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3474,7 +3356,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 121 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3488,7 +3369,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 122 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3506,7 +3386,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 123 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3520,7 +3399,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 124 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3544,7 +3422,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 125 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3570,7 +3447,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 126 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3589,7 +3465,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 127 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3604,7 +3479,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 128 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3619,7 +3493,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 129 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3637,7 +3510,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 130 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3670,7 +3542,6 @@ Si no és possible reproduir aquest so, es farà servir el missatge d’avís pe
 
 <!-- pàgina 131 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3689,7 +3560,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 132 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3721,7 +3591,6 @@ També implica la necessitat de coordinar-se. La coordinació ordinària amb els
 
 <!-- pàgina 133 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3756,7 +3625,6 @@ S’estableix control d’accessos als punts següents :
 
 <!-- pàgina 134 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3794,7 +3662,6 @@ Quan hi hagi un pla de la Generalitat activat, aquesta responsabilitat correspon
 
 <!-- pàgina 135 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3827,7 +3694,6 @@ Es recomana seguir les recomanacions de la <u>Guia de gestió del centre d’aco
 
 <!-- pàgina 136 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3864,7 +3730,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 137 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3910,7 +3775,6 @@ Requerir a les entitats privades i als particulars la col·laboració necessàri
 
 <!-- pàgina 138 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3943,7 +3807,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 139 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3962,7 +3825,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 140 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -3984,7 +3846,6 @@ En cas que hi hagi un pla de la Generalitat activat, el Gabinet d’Informació 
 
 <!-- pàgina 141 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4038,7 +3899,6 @@ Els municipis han de preveure els aspectes a desenvolupar per garantir el restab
 
 <!-- pàgina 142 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4062,7 +3922,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 143 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4097,7 +3956,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 144 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4136,7 +3994,6 @@ _No es disposa de grup local sanitari degut a la capacitat tècnica i organitzat
 
 <!-- pàgina 145 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4164,7 +4021,6 @@ El llistat d’elements vulnerables pot ser consultat a l’apartat 3.2 Elements
 
 <!-- pàgina 146 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4194,7 +4050,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 147 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4224,7 +4079,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 148 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4266,7 +4120,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 149 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4286,7 +4139,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 150 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4334,7 +4186,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 151 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4380,7 +4231,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 152 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4404,7 +4254,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 153 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4434,7 +4283,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 154 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4467,7 +4315,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 155 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4487,7 +4334,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 156 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4505,7 +4351,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 157 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4523,7 +4368,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 158 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4537,7 +4381,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 159 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4557,7 +4400,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 160 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4571,7 +4413,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 161 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4590,7 +4431,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 162 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4606,7 +4446,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 163 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4654,7 +4493,6 @@ Les **mesures** previstes són:
 
 <!-- pàgina 164 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4690,7 +4528,6 @@ de Lles de Cerdanya,               de/d’                      de 202
 
 <!-- pàgina 165 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4724,7 +4561,6 @@ L’Ajuntament comunica que la població, barriada/ nucli aïllat …………�
 
 <!-- pàgina 166 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4758,7 +4594,6 @@ ATENCIÓ, ATENCIÓ: L’Ajuntament comunica a la població, barriada/ nucli aïl
 
 <!-- pàgina 167 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4832,7 +4667,6 @@ _En cas d'evacuació:_
 
 <!-- pàgina 168 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4914,7 +4748,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 169 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 
@@ -4952,7 +4785,6 @@ Document Únic de Protecció Civil Municipal de Lles de Cerdanya
 
 <!-- pàgina 170 -->
 
-Document Únic de Protecció Civil Municipal de Lles de Cerdanya 
 
 08/01/2025 
 

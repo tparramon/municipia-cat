@@ -176,10 +176,7 @@ s'estableix al pacte quart.
 
 <!-- pàgina 4 -->
 
-Àrea Metropolitana
-de Barcelona
 
-A AMB
 
 Ajuntament de Tiana
 
@@ -234,10 +231,7 @@ interpretació, aquest conveni queda sotmès a la Jurisdicció contenciosa admin
 
 <!-- pàgina 5 -->
 
-Àrea Metropolitana
-de Barcelona
 
-A AMB
 
 Ajuntament de Tiana
 

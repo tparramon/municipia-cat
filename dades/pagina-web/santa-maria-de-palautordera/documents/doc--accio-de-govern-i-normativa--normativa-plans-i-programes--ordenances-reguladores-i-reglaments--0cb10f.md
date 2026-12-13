@@ -52,9 +52,7 @@ El treball que es realitzarà amb el gos estarà enfocat a dues funcions claus: 
 
 ÒRGAN 
 
-DOCUMENT NORMES 
 
-EXPEDIENT X2022000482 
 
 SEGURETAT CIUTADANA 
 
@@ -101,11 +99,8 @@ Aquests controls seran ordenats prèviament pel superior jeràrquic de la Unitat
 
 <!-- pàgina 3 -->
 
-ÒRGAN SEGURETAT CIUTADANA 
 
-DOCUMENT NORMES 
 
-EXPEDIENT X2022000482 
 
 Codi Segur de Verificació: 70b77114-e9a2-4454-9d35-189e1db7b0e2 Origen: Administració Identificador document original: ES_L01081000_2022_1892834 Data d'impressió: 02/06/2022 10:21:47 Pàgina 3 de 6 
 
@@ -140,9 +135,7 @@ En el cas de registre de vehicles, s’evitarà que l’animal es desplaci desco
 
 ÒRGAN 
 
-DOCUMENT NORMES 
 
-EXPEDIENT X2022000482 
 
 SEGURETAT CIUTADANA 
 
@@ -177,11 +170,8 @@ En cap cas l’Ajuntament de Santa Maria de Palautordera cobrarà cap tipus d’
 
 <!-- pàgina 5 -->
 
-ÒRGAN SEGURETAT CIUTADANA 
 
-DOCUMENT NORMES 
 
-EXPEDIENT X2022000482 
 
 Codi Segur de Verificació: 70b77114-e9a2-4454-9d35-189e1db7b0e2 Origen: Administració Identificador document original: ES_L01081000_2022_1892834 Data d'impressió: 02/06/2022 10:21:47 Pàgina 5 de 6 
 
@@ -204,11 +194,9 @@ UNITAT CANINA BÀSICA: Es tracta del binomi format per un guia i un animal detec
 
 <!-- pàgina 6 -->
 
-ÒRGAN SEGURETAT CIUTADANA 
 
 DOCUMENT NORMES Codi Segur de Verificació: 70b77114-e9a2-4454-9d35-189e1db7b0e2 Origen: Administració Identificador document original: ES_L01081000_2022_1892834 Data d'impressió: 02/06/2022 10:21:47 Pàgina 6 de 6 
 
-EXPEDIENT X2022000482 
 
 SIGNATURES 1.- Albert Bardají Capell (SIG) (Inspector cap de la Policia Local), 02/03/2022 08:38
 

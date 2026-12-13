@@ -206,7 +206,6 @@ La documentació a presentar és:
 
 - Fotocòpia simple de la documentació acreditativa dels requisits i dels mèrits al·legats 
 
-Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT Telf,/Fax. 977 83 00 28 aj.bellmunt@altanet.org
 
 <!-- pàgina 7 -->
 
@@ -234,7 +233,6 @@ Per a més informació podeu trucar a l’Ajuntament, al telèfon 977 830028 en 
 
 El Tribunal qualificador serà col·legiat i la seva composició s’haurà d’ajustar als principis d’imparcialitat i professionalitat dels seus membres, i es tendirà, així mateix, a la paritat entre home i dona. 
 
-Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT Telf,/Fax. 977 83 00 28 aj.bellmunt@altanet.org
 
 <!-- pàgina 8 -->
 
@@ -264,7 +262,6 @@ Els membres del tribunal es poden abstenir i les persones aspirants poden recusa
 
 En tot cas, el funcionament del tribunal qualificador s’ha d’adequar a les normes pròpies dels òrgans col·legiats contingudes a la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic. 
 
-Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT Telf,/Fax. 977 83 00 28 aj.bellmunt@altanet.org
 
 <!-- pàgina 9 -->
 
@@ -296,7 +293,6 @@ No es computen els serveis prestats simultàniament amb d’altres igualment al�
 
    - Jornades de 20 a 39 hores - 0,25 punts 
 
-Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT Telf,/Fax. 977 83 00 28 aj.bellmunt@altanet.org
 
 <!-- pàgina 10 -->
 
@@ -328,7 +324,6 @@ En cas que cap dels aspirants superi el procés selectiu el tribunal ha de decla
 
 La puntuació final de les proves selectives i la llista d’aprovats s’ha de publicar al tauler d’anuncis, a la seu electrònica de l’Ajuntament i Portal de Transparència de l’ens. 
 
-Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT Telf,/Fax. 977 83 00 28 aj.bellmunt@altanet.org
 
 <!-- pàgina 11 -->
 
@@ -358,7 +353,6 @@ Les persones contractades hauran de superar un període de prova d’un mes. Aqu
 
 En finalitzar el període de prova, l’Ajuntament farà un informe d’avaluació de l’aspirant sobre l’aplicació dels seus coneixements i les seves capacitats a les activitats realitzades, la 
 
-Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT Telf,/Fax. 977 83 00 28 aj.bellmunt@altanet.org
 
 <!-- pàgina 12 -->
 
@@ -398,7 +392,6 @@ Contra les resolucions de l’Alcaldia, es pot interposar recurs potestatiu de r
 
 Contra els actes i resolucions dels tribunals qualificadors, en tant que es tracta d’òrgans col·legiats dependents de la Presidència de la corporació els actes dels quals no exhaureixen la via administrativa, es pot interposar recurs d’alçada davant l'alcalde en el 
 
-Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT Telf,/Fax. 977 83 00 28 aj.bellmunt@altanet.org
 
 <!-- pàgina 13 -->
 
@@ -452,5 +445,4 @@ L’alcalde,
 
 CPISR-1 JOSEP Firmado digitalmente por CPISR-1 JOSEP MARIA TORNÉ MARIA TORNÉ SECALL SECALL Fecha: 2018.09.17 14:19:32 +02'00' 
 
-Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT Telf,/Fax. 977 83 00 28 aj.bellmunt@altanet.org
 

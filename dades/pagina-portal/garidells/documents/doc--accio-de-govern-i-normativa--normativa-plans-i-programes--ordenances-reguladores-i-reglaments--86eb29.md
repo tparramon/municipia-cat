@@ -82,7 +82,6 @@ a)Quan s’ha comès una infracció tributària simple, de l’import de la sanc
 
 a)Els que siguin propietat de l’Estat, Comunitats Autònomes o de les entitats locals que estiguin directament afectes a la seguretat ciutadana i als serveis educatius i penitenciaris, així com els de l’Estat afectes a la Defensa Nacional. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 3 -->
 
@@ -112,7 +111,6 @@ Per gaudir d’aquesta exempció caldrà adjuntar a la sol·licitud la següent 
 
 b)Els declarats expressament i individualitzadament monument o jardí històric d’interès cultural, mitjançant Real Decret en la forma establerta per l’Article 9 de la Llei 16/85, de 25 de juny, del Patrimoni Històric Espanyol, i inscrit en el Registre General a que es refereix l’Article 12 com integrants del Patrimoni Històric, així 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 4 -->
 
@@ -140,7 +138,6 @@ c)La superfície de les forestes en què es realitzin repoblacions forestals o r
 
 El termini d’aplicació d’aquesta bonificació comprendrà des del període impositiu següent a aquell en què s’iniciïn les obres fins el posterior a l’acabament de les mateixes, sempre que durant quest termini es realitzin obres d’urbanització o construcció efectiva, i sense que, en cap cas, pugui excedir de tres períodes impositius. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 5 -->
 
@@ -168,7 +165,6 @@ Amb la sol·licitud caldrà adjuntar la següent documentació: -Acreditació de
 
 Aquesta bonificació es concedirà a petició de l’interessat, la qual podrà efectuarse en qualsevol moment anterior a l’acabament dels tres períodes impositius de duració de la mateixa i tindrà efectes, des del període impositiu següent a aquells en que se sol·liciti. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 6 -->
 
@@ -203,7 +199,6 @@ La quota líquida íntegra de l’impost serà el resultat d’aplicar a la base
 
 La quota líquida s’obtindrà minorant la quota íntegra amb l’import de les bonificacions que siguin d’aplicació. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 7 -->
 
@@ -225,7 +220,6 @@ La gestió, la liquidació, la recaptació i la revisió dels actes dictats en v
 
 Totes les quotes relatives a un mateix subjecte passiu per aquest impost quan es tracta de béns immobles rústics s’agrupen en un únic document de cobrament. Als efectes de l’exempció establerta a l’apartat 2 de l’Article 4 d’aquesta Ordenança, l’import del rebut es calcula per la suma de totes les quotes líquides que integren el document de cobrament. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 8 -->
 
@@ -255,7 +249,6 @@ Contra les esmentades liquidacions es pot interposar el recurs de reposició reg
 
 La quota íntegra de l’impost és el resultat d’aplicar a la base liquidable els tipus de gravamen següents en funció de la classe de béns immobles: 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 9 -->
 
@@ -299,7 +292,6 @@ Si els immobles tenen atribuïts diferents usos s’aplicarà el tipus correspon
 
 1.Per raons d’eficiència i economia en la gestió recaptatòria del tribut, estan exempts tots els béns immobles quina quota líquida és inferior a 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 10 -->
 
@@ -333,7 +325,6 @@ Per gaudir d’aquesta bonificació cal reunir els següents requisits:
 
 -La resolució que atorga el benefici determina la durada del mateix, que en tot cas mai pot ser superior a tres períodes impositius. Si durant el període de vigència de la bonificació finalitzen les obres d’urbanització, construcció o promoció immobiliària, en aquest cas per venda de l’immoble, el subjecte passiu beneficiari està obligat a comunicar aquesta circumstància a l’òrgan encarregat 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 11 -->
 
@@ -363,7 +354,6 @@ Anualment caldrà aportar un certificat expedit per la direcció facultativa de 
 
 2.Els subjectes passius d’aquest impost que són titulars o cotitulars de la família nombrosa gaudeixen d’una bonificació de la quota íntegra de l’impost sobre béns immobles de naturalesa urbana corresponent als immobles que constitueixen el domicili habitual, entenent aquest com aquell domicili en que es resideix més de 183 dies a l’any. L’aplicació del benefici es realitza sota les següents condicions: 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 12 -->
 
@@ -395,7 +385,6 @@ No procedirà la bonificació quan la instal·lació dels sistemes per a l’apr
 
 3.Als béns immobles d’organismes públics d’investigació i els d’ensenyament universitari se’ls aplica una bonificació del 0 per cent. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 13 -->
 
@@ -419,7 +408,6 @@ Aquesta ordenança fiscal, aprovada pel Ple en sessió realitzada el 4 de juliol
 
 BOP DE TARRAGONA – Núm.2019-11094, 16/12/2019 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 14 -->
 
@@ -487,7 +475,6 @@ La quota líquida s’obtindrà minorant la quota íntegra amb l’import de les
 -En el supòsit de que l’1 de gener del proper any entrin en vigor nous valors cadastrals, resultants del procediment de valoració col·lectiva de caràcter general que s’està elaborant, s’estableix el coeficient de 1 als efectes de determinar el valor base dels 
 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 16 -->
 

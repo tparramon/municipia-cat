@@ -84,7 +84,6 @@ DE
 
 **2.-** Posteriorment i prèvia tramitació del corresponent procediment administratiu a tal efecte d’acord amb el plec de clàusules administratives particulars aprovat per Resolució de la Presidència del Consorci de data 27 d’octubre de 2016 i publicats al perfil de contactant de l’entitat, el CCDL va procedir a adjudicar, en virtut de l’acord adoptat en la sessió de la seva Comissió Executiva de data 10 de novembre de 2016, el contracte derivat (Exp. D01-2015.05) de l’Acord marc pel subministrament d’energia elèctrica, mitjançant subhasta electrònica, a l’empresa ENDESA ENERGIA, SAU d’acord amb el detall de tarifes per lots que es relaciona a la part resolutiva del present acord i a l’empara dels articles 25 i ss. del PCAP que va regir la licitació de l’Acord marc del que deriva referenciat a l’apartat anterior, i que preveu de conformitat amb els articles concordants aplicables del Text Refós de la Llei de Contractes del Sector Públic (TRLCSP), com una de les fórmules per a l’adjudicació dels corresponents contractes derivats de subministrament, la possibilitat de realitzar una subhasta electrònica entre els empreses seleccionades en l’Acord marc. 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 3 -->
 
@@ -105,7 +104,6 @@ En data 12 de febrer de 2019, l’empresa adjudicatària del contracte derivat D
 
 En data 29 de març de 2019, i prèvia tramitació del procediment de la tercera pròrroga del contracte derivat de l’Acord marc pel subministrament elèctric amb destinació a les entitats locals de Catalunya (Exp. 2015.05.D01) adjudicat i subscrit amb l’empresa ENDESA ENERGÍA SAU, l’òrgan de contractació va acordar la finalització del procediment d’aprovació de la tercera pròrroga del contracte derivat, a l’haver manifestat l’adjudicatària del contracte la no acceptació de la pròrroga. 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 4 -->
 
@@ -134,7 +132,6 @@ Per tot això, i d’acord als els antecedents abans esmentats i els fonaments d
 
 # **ACORDS** 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 5 -->
 
@@ -184,7 +181,6 @@ Preus terme d’energia:
 |Sublot AT8|6.1AP5|74,936|
 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 6 -->
 
@@ -230,7 +226,6 @@ Els preus del terme de potència són fixats per la regulació vigent. _Ordre IE
 
 L’Acord s’aprova per unanimitat dels assistents. 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 7 -->
 
@@ -272,7 +267,6 @@ Per gaudir d'aquesta bonificació caldrà reunir els següents requisits:
 
 Amb la sol·licitud caldrà ajuntar la següent documentació: 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 8 -->
 
@@ -305,7 +299,6 @@ El Text refós de la Llei d’hisendes locals aprovat  per RDL 2/2004, de 5 de m
 
 Els acords de modificació hauran de contenir la nova redacció dels preceptes afectats. 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 9 -->
 
@@ -340,7 +333,6 @@ c-Que es tracti de vehicles híbrids que utilitzin benzina , amb emissions fins 
 
 Segon.  Els acords definitius en matèria de modificació d’ordenances fiscals per a l’exercici 2020 i següents es publicaran en el Butlletí Oficial de la Província sota els 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 10 -->
 
@@ -366,7 +358,6 @@ L’Acord s’aprova per unanimitat dels assistents.
 
 Definitivament, la democràcia a l'Estat espanyol mostra símptomes inequívocs d’estar tocada de mort. Oriol Junqueras, Carme Forcadell, Jordi Sànchez, Jordi Cuixart, Jordi Turull, Raül Romeva, Josep Rull, Quim Forn i Dolors Bassa han estat condemnats amb penes de presó. I Meritxell Borràs, Carles Mundó i Santi Vila han estat condemnats per desobediència amb multes econòmiques i inhabilitació. Aquest ha estat un judici polític que mai s’hagués hagut de produir. Tornem a dir alt i clar que en democràcia votar no és cap delicte. Les idees no es jutgen. I és per això que reclamem la llibertat de totes les persones preses i exiliades polítiques, perquè no han comès cap delicte. 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 11 -->
 
@@ -381,7 +372,6 @@ Vivim amb tristor i profunda indignació la sentència, que suposa una vulneraci
 
 **TERCER.** Mostrar el compromís amb el dret a l’autodeterminació, dret polític fonamental recollit en tractats internacionals com la Carta de les Nacions Unides i el Pacte Internacional de Drets Civils i Polítics, signats també per l’Estat espanyol, i reivindicar-lo com a dret en virtut del qual resoldre el conflicte polític existent, per via democràtica i pacífica. 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 12 -->
 
@@ -412,5 +402,4 @@ VICENÇ ROIG VICENÇ ROIG SOLÉ - DNI SOLÉ - DNI 47104586B 47104586B (AUT) (AUT
 
 L’Alcalde, Vistiplau, Vicenç Roig Solé 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 

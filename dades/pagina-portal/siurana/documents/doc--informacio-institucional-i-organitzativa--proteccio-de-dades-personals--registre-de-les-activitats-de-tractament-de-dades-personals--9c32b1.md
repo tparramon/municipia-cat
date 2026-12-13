@@ -48,9 +48,7 @@ a) el nom i les dades de contacte de l’encarregat o encarregats i de cada resp
 
 <!-- pàgina 2 -->
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 2 de 23 
 
@@ -83,9 +81,7 @@ Siurana d’Empordà, a la data de la signatura electrònica.
 
 <!-- pàgina 3 -->
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 3 de 23 
 
@@ -112,9 +108,7 @@ Data creació: Maig 2022
 
 <!-- pàgina 4 -->
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 4 de 23 
 
@@ -147,9 +141,7 @@ Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Adminis
 
 <!-- pàgina 5 -->
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 5 de 23 
 
@@ -181,9 +173,7 @@ Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Adminis
 
 <!-- pàgina 6 -->
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 6 de 23 
 
@@ -215,9 +205,7 @@ Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Adminis
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ 
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 7 de 23 
 
@@ -249,9 +237,7 @@ SIGNATURES 1.- JORDI SOTO HERRERA (SIG) (Alcalde), 18/05/2022 08:43 2.- Ajuntame
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ 
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 8 de 23 
 
@@ -278,9 +264,7 @@ SIGNATURES 1.- JORDI SOTO HERRERA (SIG) (Alcalde), 18/05/2022 08:43 2.- Ajuntame
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ 
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 9 de 23 
 
@@ -310,9 +294,7 @@ SIGNATURES 1.- JORDI SOTO HERRERA (SIG) (Alcalde), 18/05/2022 08:43 2.- Ajuntame
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ 
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 10 de 23 
 
@@ -342,9 +324,7 @@ SIGNATURES 1.- JORDI SOTO HERRERA (SIG) (Alcalde), 18/05/2022 08:43 2.- Ajuntame
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ 
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 11 de 23 
 
@@ -374,9 +354,7 @@ SIGNATURES 1.- JORDI SOTO HERRERA (SIG) (Alcalde), 18/05/2022 08:43 2.- Ajuntame
 
 <!-- pàgina 12 -->
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 12 de 23 
 
@@ -406,9 +384,7 @@ Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Adminis
 
 <!-- pàgina 13 -->
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 13 de 23 
 
@@ -438,9 +414,7 @@ Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Adminis
 
 <!-- pàgina 14 -->
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 14 de 23 
 
@@ -472,9 +446,7 @@ Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Adminis
 
 <!-- pàgina 15 -->
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 15 de 23 
 
@@ -503,9 +475,7 @@ Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Adminis
 
 <!-- pàgina 16 -->
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 16 de 23 
 
@@ -535,9 +505,7 @@ Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Adminis
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ 
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 17 de 23 
 
@@ -562,9 +530,7 @@ SIGNATURES 1.- JORDI SOTO HERRERA (SIG) (Alcalde), 18/05/2022 08:43 2.- Ajuntame
 
 <!-- pàgina 18 -->
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 18 de 23 
 
@@ -594,9 +560,7 @@ Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Adminis
 
 <!-- pàgina 19 -->
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 19 de 23 
 
@@ -626,9 +590,7 @@ Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Adminis
 
 ÒRGAN 
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -661,9 +623,7 @@ SIGNATURES 1.- JORDI SOTO HERRERA (SIG) (Alcalde), 18/05/2022 08:43 2.- Ajuntame
 
 <!-- pàgina 21 -->
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 21 de 23 
 
@@ -699,9 +659,7 @@ Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Adminis
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ 
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 22 de 23 
 
@@ -733,9 +691,7 @@ SIGNATURES 1.- JORDI SOTO HERRERA (SIG) (Alcalde), 18/05/2022 08:43 2.- Ajuntame
 
 <!-- pàgina 23 -->
 
-DOCUMENT DEC 
 
-EXPEDIENT X2022000034 
 
 Codi Segur de Verificació: 17525aee-ff3b-4c0f-95ae-7b03ab075348 Origen: Administració Identificador document original: ES_L01081000_2022_17070421 Data d'impressió: 23/05/2022 16:29:07 Pàgina 23 de 23 
 

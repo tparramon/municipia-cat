@@ -85,7 +85,6 @@ al-legar i presentar els documents i justificacions que estimin pertinents, conf
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE FORADADA
 
 112.3 del Reglament sobre protecció de la legalitat urbanística, aprovat pel Decret 64/2014,
 
@@ -145,7 +144,6 @@ DEUTORS PENDENT DE COBRAMENT: 290.244,19 €
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE FORADADA
 
 Resultat pressupostari de l'exercici:
 

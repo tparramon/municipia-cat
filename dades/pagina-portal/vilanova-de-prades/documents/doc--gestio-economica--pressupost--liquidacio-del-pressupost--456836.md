@@ -68,7 +68,6 @@ CPISR-1 C Joan Anton Font Monclús el dia 07/06/2019 a les 20:54:30
 
 <!-- pàgina 2 -->
 
-Ajuntament de Vilanova de Prades 
 
 # **Resultat pressupostari de l’exercici:** 
 
@@ -117,13 +116,10 @@ Ajuntament de Vilanova de Prades
 Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 07/06/2019 a les 20:54:30
 ```
 
 <!-- pàgina 3 -->
 
-Ajuntament de Vilanova de Prades 
 
 # **Estalvi net** 
 
@@ -165,13 +161,10 @@ L'entitat local presenta una necessitat de finançament per import de **43.056,5
 Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 07/06/2019 a les 20:54:30
 ```
 
 <!-- pàgina 4 -->
 
-Ajuntament de Vilanova de Prades 
 
 |Adquis. Pagam. Aplaçat|0,00|
 |---|---|
@@ -211,13 +204,10 @@ Aquest resultat el compararem amb l'obtingut en la liquidació del 2017 a la qua
 Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 07/06/2019 a les 20:54:30
 ```
 
 <!-- pàgina 5 -->
 
-Ajuntament de Vilanova de Prades 
 
 |+/-Pagaments a socis privats realitzats en el marc de les<br>Associacions público privades.||0,00|
 |---|---|---|
@@ -259,8 +249,6 @@ No es disposa de desenvolupament normatiu que informi de com determinar i aplica
 Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 07/06/2019 a les 20:54:30
 ```
 
 <!-- pàgina 6 -->
@@ -310,13 +298,10 @@ Major, 3 | 43439 Vilanova de Prades 977 869 056
 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 07/06/2019 a les 20:54:30
 ```
 
 <!-- pàgina 7 -->
 
-Ajuntament de Vilanova de Prades 
 
 3.4. L’article 191.2 del RDL 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les hisendes locals, i l’article 101.1 del Reial decret 500/1990, així com la el punt 24.2 de la memòria, de l'Ordre HAP/1781/2013, de 20 de setembre per la qual s'aprova la Instrucció Model Normal de Comptabilitat Local i del punt 18.6 de la memòria, de l’Ordre HAP/1782/2013, de 20 de setembre, per la qual s’aprova la Instrucció del model Simplificat de Comptabilitat Local, es preveu que per quantificar el romanent de tresoreria s’han de deduir els drets pendents de cobrament que es considerin de difícil o impossible recaptació. 
 
@@ -353,13 +338,10 @@ Ajuntament de Vilanova de Prades
 Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 07/06/2019 a les 20:54:30
 ```
 
 <!-- pàgina 8 -->
 
-Ajuntament de Vilanova de Prades 
 
 4.1. S'ha complert allò que estableixen els articles 92 a 105 del Reial decret 500/1990, de 20 d'abril, de desenvolupament de la Llei d’hisendes locals, en matèria pressupostària. 
 
@@ -386,7 +368,5 @@ Joan Anton Font Monclús
 Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 07/06/2019 a les 20:54:30
 ```
 

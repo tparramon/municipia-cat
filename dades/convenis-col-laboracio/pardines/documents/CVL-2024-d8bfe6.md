@@ -75,7 +75,6 @@ Amadeu Rosell Martí (21/03/2024 13:42)
 <!-- pàgina 2 -->
 
 Consell Comarcal Ri.
-del Ripollès
 
 dir es Castel anal
 
@@ -130,7 +129,6 @@ Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 7
 <!-- pàgina 3 -->
 
 Consell Comarcal Ri.
-del Ripollès
 
 dir es Castel anal
 
@@ -179,13 +177,10 @@ direccionals i rondinos) i pintar/repintar les marques grogues horitzontals.
 les Capçaleres del Ter i del Freser, s'han descomptat aquells Rilòmetres coincidents
 amb la xarxa bàsica ITINERANNIA, el manteniment els quals anirà a càrrec del Parc
 
-Consell Comarcal del Ripollès : NIF: P6700004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54 : ccripolles Oripolles.cat
 
 <!-- pàgina 4 -->
 
 Consell Comarcal Ri.
-del Ripollès
 
 dir es Castel anal
 
@@ -212,13 +207,10 @@ camins de la comarca del Ripollès, amb un cost total de 59.494,54 euros IVA INC
 
 La distribució per cadascun dels municipis és la seguent,
 
-Consell Comarcal del Ripollès : NIF: P6700004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54 : ccripolles Oripolles.cat
 
 <!-- pàgina 5 -->
 
 Consell Comarcal
-del Ripollès
 
 qi Desarad. cerenl
 
@@ -226,7 +218,6 @@ MANTENIMENT I SENYALITZACIÓ DE LA XARXA DE SENDERS ITINERANNIA l'CAMINS DEL RIP
 
 IMPORT (IVA INCEOS)
 
-Consell Comarcal del Ripollès : NIF: P6700004B
 
 Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54 : ccripolles Qripolles.cat
 
@@ -340,15 +331,12 @@ senyalització de la xarxa de senders Itinerannia i camins dels municipis del Ri
 
 En consequència, amb la voluntat d'obligar-se, totes les parts CONVENEN:
 
-Consell Comarcal del Ripollès : NIF: P6700004B
 
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54 : ccripolles Oripolles.cat
 
 <!-- pàgina 7 -->
 
 Le Consell Comarcal R.
 
-del Ripollès
 
 ds Cesi emal
 
@@ -396,9 +384,7 @@ Obtenir tots els permisos, autoritzacions i/o llicències, tan de particulars co
 administracions, necessàries per executar el manteniment i senyalització de la xarxa de
 senders Itinerannia i camins que discorren pel seu municipi.
 
-Consell Comarcal del Ripollès : NIF: P6700004B
 
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54 : ccripolles Oripolles.cat
 
 <!-- pàgina 8 -->
 
@@ -407,7 +393,6 @@ Le Consell Comarcal R.
 del Ripollès diag his Cesar
 
 TERCER.- Obligacions del Consell Comarcal del Ripollès i de l'Agència de Desenvolupament
-del Ripollès
 
 a) El Consell Comarcal del Ripollès s'encarregarà de contractar o encarregar el
 manteniment i senyalització de la xarxa de senders Itinerannia i camins dels municipis
@@ -449,8 +434,6 @@ municipi 2024". Aquest import es repartirà sobre el total del cost final de
 l'execució d'aquests treballs, i el percentatge que en resulti serà utilitzat per
 fer-ne el repartiment entre tots els municipis.
 
-Consell Comarcal del Ripollès : NIF: P6700004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54 : ccripolles Oripolles.cat
 
 <!-- pàgina 9 -->
 
@@ -512,9 +495,7 @@ presentarà un informe anual de les tasques realitzades.
 
 El Consell Comarcal assumirà, així mateix, la direcció facultativa de les obres.
 
-Consell Comarcal del Ripollès : NIF: P6700004B
 
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54 : ccripolles Oripolles.cat
 
 <!-- pàgina 10 -->
 
@@ -568,15 +549,12 @@ protecció de dades, podrà presentar una reclamació, en primer lloc, davant de
 Protecció de dades corresponent i, si escau, davant l'Autoritat Catalana de Protecció de Dades
 https://apdcat.gencat.cat/
 
-Consell Comarcal del Ripollès : NIF: P6700004B
 
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54 : ccripolles Oripolles.cat
 
 <!-- pàgina 11 -->
 
 Consell Comarcal R.
 
-del Ripollès
 
 dis Cistell pament
 
@@ -631,12 +609,9 @@ President
 
 Per l'Agència de Desenvolupament
 
-del Ripollès
 
 Josep Maria Farrés i Penela
 
 President
 
-Consell Comarcal del Ripollès : NIF: P6700004B
 
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54 : ccripolles Oripolles.cat

@@ -99,9 +99,7 @@ Página 1 de 44
 
    - 1067 Actes del Consell Escolar Municipal 
 
-Versió juny 2026 
 
-Página 2 de 44
 
 <!-- pàgina 3 -->
 
@@ -149,9 +147,7 @@ Página 2 de 44
 
 ## **11 Participació i atenció ciutadana** 
 
-Versió juny 2026 
 
-Página 3 de 44
 
 <!-- pàgina 4 -->
 
@@ -163,9 +159,7 @@ _Genèrica_
 
 1181 Adhesions a organitzacions associatives d'ens locals 1182 Baixes a organitzacions associatives d'ens locals 1183 Constitució de comunitats de municipis 1184 Constitució de consorcis 1185 Constitució de fundacions 1186 Constitució de mancomunitats 1187 Constitució d'empreses 1188 Constitució d'entitats municipals descentralitzades 1189 Constitució d'organismes autònoms 1190 Constitució i dissolució d'organismes 1191 Dissolució de comunitats de municipis 1192 Dissolució de consorcis 1193 Dissolució de fundacions 1194 Dissolució de mancomunitats 1195 Dissolució d'empreses 1196 Dissolució d'entitats municipals descentralitzades 1197 Dissolució d'organismes autònoms 1198 Participació en comunitats de municipis 1199 Participació en consorcis 
 
-Versió juny 2026 
 
-Página 4 de 44
 
 <!-- pàgina 5 -->
 
@@ -203,9 +197,7 @@ Página 4 de 44
 ||1233 <br>1238|Manual / programa d'identitat visual de la corporació local<br> Celebracions de cerimònia de casament civil|
 
 
-Versió juny 2026 
 
-Página 5 de 44
 
 <!-- pàgina 6 -->
 
@@ -248,9 +240,7 @@ Página 5 de 44
 
 1274 Delegacions i avocacions de competències, i creacions de serveis 
 
-Versió juny 2026 
 
-Página 6 de 44
 
 <!-- pàgina 7 -->
 
@@ -288,9 +278,7 @@ Página 6 de 44
 ||1302|Gestió dels dipòsits de documentació|
 
 
-Versió juny 2026 
 
-Página 7 de 44
 
 <!-- pàgina 8 -->
 
@@ -332,9 +320,7 @@ Página 7 de 44
 |3050|Registre d'incidències de seguretat|
 
 
-Versió juny 2026 
 
-Página 8 de 44
 
 <!-- pàgina 9 -->
 
@@ -402,9 +388,7 @@ _Genèrica_ 3125 Registre general de documents
 
 - 1351 Inscripcions al Registre de marques i patents 
 
-Versió juny 2026 
 
-Página 9 de 44
 
 <!-- pàgina 10 -->
 
@@ -445,9 +429,7 @@ _Genèrica_ 1379 Contractacions d'obres
 
 1380 Contractacions d'obres derivades d'acord marc 1381 Contractacions d'obres per procediment amb diàleg competitiu 
 
-Versió juny 2026 
 
-Página 10 de 44
 
 <!-- pàgina 11 -->
 
@@ -486,9 +468,7 @@ Página 10 de 44
 ||1425|Contractacions de subministrament per procediment amb diàleg competitiu|
 
 
-Versió juny 2026 
 
-Página 11 de 44
 
 <!-- pàgina 12 -->
 
@@ -527,9 +507,7 @@ Página 11 de 44
 ||3108|Contractacions d'obres per procediment obert simplificat sumari|
 
 
-Versió juny 2026 
 
-Página 12 de 44
 
 <!-- pàgina 13 -->
 
@@ -597,9 +575,7 @@ Página 12 de 44
 
 - 3054 Plans d'acollida al lloc de treball 
 
-Versió juny 2026 
 
-Página 13 de 44
 
 <!-- pàgina 14 -->
 
@@ -659,17 +635,13 @@ _Genèrica_ 3011 Provisió de llocs de treball
 
 1487 Finalitzacions de prestació de serveis per jubilació 
 
-Versió juny 2026 
 
-Página 14 de 44
 
 <!-- pàgina 15 -->
 
 1488 Pèrdues de la condició de funcionari 1489 Renúncies voluntàries de la condició de funcionari 1490 Rescissions de contracte del personal laboral _Genèrica_ 2990 Finalitzacions de prestació de serveis 3216 Carrera professional 3234 Avaluació professional **5 Jornada de treball** 1492 Calendaris laborals 1493 Comunicacions de l'exercici del dret de vaga _Genèrica_ 1494 Expedients sobre l'exercici del dret a fer vaga 1495 Gestió de les targetes identificatives del personal 1496 Llistes de control horari 1497 Jornada i/o horari laboral 1498 Organització dels serveis mínims per exercir el dret de vaga 1499 Relacions d'indisposats, fulls d'incidències **6 Permisos, llicències, vacances i assumptes personals** 1501 Concessions de llicències al personal 1502 Concessions de permisos al personal 1503 Concessions de vacances al personal _Genèrica_ 3025 Concessions de llicències i permisos al personal **7 Sistema retributiu i previsió social** 1504 Ajuts socials i familiars al personal (fons social) 1505 Baixes i altes per incapacitat temporal, abans incapacitat laboral transitòria (ILT) 1506 Certificats anuals de l'Impost Rendiment Persones Físiques (IRPF) 1507 Concessions de bestreta 1508 Domiciliacions bancàries de la nòmina 1509 Embargaments salarials per retencions judicials _Genèrica_ 1510 Expedients de nòmines 1511 Fitxes d'incidències en les nòmines 1512 Fulls de nòmines 1514 Gratificacions i complements a les retribucions del personal 1515 Incorporacions (altes i baixes) al sistema de la Seguretat Social 
 
-Versió juny 2026 
 
-Página 15 de 44
 
 <!-- pàgina 16 -->
 
@@ -691,9 +663,7 @@ _Genèrica_ 1538 Formació del personal 1539 Planificació de la formació del p
 
 - 1549 Plans d'emergència 1550 Expedients del Comitè de Seguretat i Salut laboral 
 
-Versió juny 2026 
 
-Página 16 de 44
 
 <!-- pàgina 17 -->
 
@@ -759,9 +729,7 @@ _Genèrica_ 2991 Expedients disciplinaris per faltes del personal
 
 1565 Expedients dels béns inventariats 
 
-Versió juny 2026 
 
-Página 17 de 44
 
 <!-- pàgina 18 -->
 
@@ -806,9 +774,7 @@ Página 17 de 44
 
 1599 Utilitzacions d'equipaments i béns municipals, i ocupacions temporals de la via pública 
 
-Versió juny 2026 
 
-Página 18 de 44
 
 <!-- pàgina 19 -->
 
@@ -874,9 +840,7 @@ Página 18 de 44
 
 - 1629 Reconeixements extrajudicials de crèdit 
 
-Versió juny 2026 
 
-Página 19 de 44
 
 <!-- pàgina 20 -->
 
@@ -932,9 +896,7 @@ Página 19 de 44
 
 - 1681 Registre d'ordres de pagament 1682 Registre d'ordres de pagament extrapressupostaris 1683 Registre d'ordres d'ingrés 1684 Registre d'ordres d'ingrés extrapressupostaris 1685 Resums comptables 1720 Actes d'arqueig 1721 Llibres d'actes d'arqueig 
 
-Versió juny 2026 
 
-Página 20 de 44
 
 <!-- pàgina 21 -->
 
@@ -974,9 +936,7 @@ Página 20 de 44
 ||1754|Informes financers i econòmics|
 
 
-Versió juny 2026 
 
-Página 21 de 44
 
 <!-- pàgina 22 -->
 
@@ -1017,9 +977,7 @@ Página 21 de 44
 ||1955|Modificacions del padró de la taxa pel servei de recollida d'escombraries (altes, baixes i canvis de|
 
 
-Versió juny 2026 
 
-Página 22 de 44
 
 <!-- pàgina 23 -->
 
@@ -1057,9 +1015,7 @@ Página 22 de 44
 ||2218|Llista cobratòria de l'impost municipal sobre despeses sumptuàries|
 
 
-Versió juny 2026 
 
-Página 23 de 44
 
 <!-- pàgina 24 -->
 
@@ -1101,9 +1057,7 @@ Página 23 de 44
 ||2271|Programes d'actuació urbanística|
 
 
-Versió juny 2026 
 
-Página 24 de 44
 
 <!-- pàgina 25 -->
 
@@ -1146,9 +1100,7 @@ Página 24 de 44
 ||2310|Certificats i informes de compatibilitat urbanística|
 
 
-Versió juny 2026 
 
-Página 25 de 44
 
 <!-- pàgina 26 -->
 
@@ -1164,9 +1116,7 @@ _Genèrica_
 
 - 2326 Expedients informatius sobre acotats de les instal·lacions dels serveis de circulació 2327 Registre d'immobilitzacions de vehicles 2328 Retirada de vehicles per la grua municipal 2329 Sol·licituds de circulació de vehicles especials 2332 Instal·lacions de marquesines, tendalls i banderoles 2333 Comunicacions prèvies per a la col·locació de cartells i tanques de propaganda visibles des de la vi 2334 Autoritzacions d'ocupació temporal de la via pública 2335 Ocupacions de la via pública per a fer filmacions 2336 Ocupacions de la via pública per a fires, atraccions i circ 2337 Ocupacions de la via pública per a la instal·lació de grua desmuntable 2338 Ocupacions de sòl públic o privat per a la instal·lació de terrasses 2339 Ocupacions de la via pública per a la realització d'obres 2340 Ocupacions de la via pública per a la venda de material pirotècnic 2341 Ocupacions de la via pública per a realitzar puntualment actes, concentracions o mudances 2342 Ocupacions de la via pública per establiments o parades 2343 Ocupacions de la via pública per pintar murals 
 
-Versió juny 2026 
 
-Página 26 de 44
 
 <!-- pàgina 27 -->
 
@@ -1206,9 +1156,7 @@ Página 26 de 44
 ||2998|Ocupacions de la via pública per a la instal·lació de sacs de runa|
 
 
-Versió juny 2026 
 
-Página 27 de 44
 
 <!-- pàgina 28 -->
 
@@ -1274,9 +1222,7 @@ _Genèrica_
 
 2404 Comunicacions prèvies per a construccions i instal·lacions de nova planta, i les obres d'ampliació, r 
 
-Versió juny 2026 
 
-Página 28 de 44
 
 <!-- pàgina 29 -->
 
@@ -1338,9 +1284,7 @@ _Genèrica_
 
 _Genèrica_ 
 
-Versió juny 2026 
 
-Página 29 de 44
 
 <!-- pàgina 30 -->
 
@@ -1381,9 +1325,7 @@ Página 29 de 44
 
 2461 Plans d'estalvi energètic 2462 Plans d'acció ambiental _Genèrica_ 2463 Plans de protecció de l'entorn 
 
-Versió juny 2026 
 
-Página 30 de 44
 
 <!-- pàgina 31 -->
 
@@ -1451,9 +1393,7 @@ Página 30 de 44
 
 **3 Gestió de residus** 
 
-Versió juny 2026 
 
-Página 31 de 44
 
 <!-- pàgina 32 -->
 
@@ -1477,9 +1417,7 @@ Página 31 de 44
 
 2518 Queixes o reclamacions per infraccions sanitàries 2519 Inspeccions sanitàries: piscines, sorrals, torrents, fonts naturals i zones esportives 2520 Vigilància de productes de consum 2522 Registre i gestió de les dades de contaminació acústica 2523 Registre i gestió de les dades de contaminació atmosfèrica 2524 Registre i gestió de les dades de contaminació electromagnètica 2525 Registre i gestió de les dades de contaminació lumínica 2526 Expedients sancionadors de control alimentari 2527 Expedients sancionadors en matèria de salut pública 3098 Anàlisis d'aigua de sanejament 3102 Permisos d'abocament amb camió cisterna a l'Estació Depuradora d'Aigües Residuals (EDAR) 3172 Cens d'instal·lacions amb risc de legionel·losi 
 
-Versió juny 2026 
 
-Página 32 de 44
 
 <!-- pàgina 33 -->
 
@@ -1543,9 +1481,7 @@ Página 32 de 44
 
 - 2569 Llicències municipals per a espectacles públics o activitats recreatives de caràcter extraordinari 2570 Comunicacions prèvies d'habitatges d'ús turístic 
 
-Versió juny 2026 
 
-Página 33 de 44
 
 <!-- pàgina 34 -->
 
@@ -1582,9 +1518,7 @@ Página 33 de 44
 
 ## **3 Regulació del comerç, les fires i els mercats** 
 
-Versió juny 2026 
 
-Página 34 de 44
 
 <!-- pàgina 35 -->
 
@@ -1632,9 +1566,7 @@ Página 34 de 44
 
 - 2643 Activitats per al suport i la dinamització turística 
 
-Versió juny 2026 
 
-Página 35 de 44
 
 <!-- pàgina 36 -->
 
@@ -1652,9 +1584,7 @@ _Genèrica_ 2644 Promoció turística
 
 2663 Fulls d'inscripció familiar del padró municipal d'habitants 2664 Padrons municipals d'habitants 2665 Rectificacions del padró municipal d'habitants 2666 Registre d'altes del padró municipal d'habitants 2667 Registre de baixes del padró municipal d'habitants 2668 Registre de canvis de domicili del padró municipal d'habitants 2669 Revisions anuals del padró municipal d'habitants 2674 Baixes per inscripció indeguda o caducitat del permís de residència de persones estrangeres 2675 Declaracions d'alta del padró municipal d'habitants 2676 Declaracions de baixa del padró municipal d'habitants 2677 Declaracions de canvi de característiques personals 2678 Declaracions de canvi de domicili del padró municipal d'habitants 2679 Renovacions / confirmacions de l'empadronament per a persones estrangeres 2680 Treballs preliminars per a la formació dels censos generals i dels padrons municipals d'habitants 
 
-Versió juny 2026 
 
-Página 36 de 44
 
 <!-- pàgina 37 -->
 
@@ -1706,9 +1636,7 @@ _Genèrica_
 
 - **2 Gestió dels equipaments culturals, de l'esport i el lleure** 
 
-Versió juny 2026 
 
-Página 37 de 44
 
 <!-- pàgina 38 -->
 
@@ -1748,9 +1676,7 @@ _Genèrica_
 
 # **11 Serveis per a l'educació** 
 
-Versió juny 2026 
 
-Página 38 de 44
 
 <!-- pàgina 39 -->
 
@@ -1818,9 +1744,7 @@ Página 38 de 44
 
 - 2809 Registre d'escolars 
 
-Versió juny 2026 
 
-Página 39 de 44
 
 <!-- pàgina 40 -->
 
@@ -1873,9 +1797,7 @@ _Genèrica_
 |2842|Padrons i registres de malalts atesos|
 
 
-Versió juny 2026 
 
-Página 40 de 44
 
 <!-- pàgina 41 -->
 
@@ -1937,9 +1859,7 @@ Página 40 de 44
 
 - 2882 Padrons i registres de les persones amb necessitats d'atenció social 
 
-Versió juny 2026 
 
-Página 41 de 44
 
 <!-- pàgina 42 -->
 
@@ -1981,9 +1901,7 @@ _Genèrica_
 
 - 2920 Renúncies de concessions i arrendaments de nínxols 
 
-Versió juny 2026 
 
-Página 42 de 44
 
 <!-- pàgina 43 -->
 
@@ -2051,9 +1969,7 @@ Página 42 de 44
 
 - 2948 Denúncies i infraccions de les ordenances municipals 
 
-Versió juny 2026 
 
-Página 43 de 44
 
 <!-- pàgina 44 -->
 
@@ -2119,7 +2035,5 @@ Página 43 de 44
 
 - 3145 Gestió i control de l'armament dels cossos de seguretat 
 
-Versió juny 2026 
 
-Página 44 de 44
 

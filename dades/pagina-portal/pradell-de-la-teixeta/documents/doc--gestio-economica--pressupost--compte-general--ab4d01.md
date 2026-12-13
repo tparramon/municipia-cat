@@ -70,8 +70,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 3 -->
@@ -122,8 +120,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 4 -->
@@ -174,8 +170,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 **4** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 5 -->
@@ -227,8 +221,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 6 -->
@@ -255,8 +247,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 **6** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 7 -->
@@ -297,8 +287,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 8 -->
@@ -350,8 +338,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 9 -->
@@ -388,8 +374,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 **9** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 10 -->
@@ -413,8 +397,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 **10** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 11 -->
@@ -449,8 +431,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 12 -->
@@ -465,8 +445,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 13 -->
@@ -478,8 +456,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 **13** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 14 -->
@@ -500,8 +476,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 15 -->
@@ -532,8 +506,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 **15** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 16 -->
@@ -582,8 +554,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 17 -->
@@ -615,8 +585,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 **17** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 18 -->
@@ -663,8 +631,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 19 -->
@@ -716,8 +682,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 20 -->
@@ -772,8 +736,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 21 -->
@@ -832,8 +794,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 22 -->
@@ -885,8 +845,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 23 -->
@@ -906,8 +864,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 24 -->
@@ -964,8 +920,6 @@ Regidor de Protecció cívil, educació, espots, urbanisme, associacions, salut,
 **24** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 25 -->
@@ -1002,8 +956,6 @@ En el seu cas, les entitats del grup, multigrup i associades de les que forma pa
 **25** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 26 -->
@@ -1030,8 +982,6 @@ Els serveis públics gestionats de forma indirecta, convenis i altres formes de 
 **26** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 27 -->
@@ -1073,8 +1023,6 @@ Les principals normes de valoració utilitzades per l’Entitat en l’elaboraci
 **27** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 28 -->
@@ -1116,8 +1064,6 @@ La dotació de l’amortització es reconeix com una despesa en el resultat de l
 **28** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 29 -->
@@ -1151,8 +1097,6 @@ Cal establir si la vida útil de cada actiu intangible és definida o indefinida
 **29** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 30 -->
@@ -1184,8 +1128,6 @@ En el cas dels deutors per operacions de gestió i altres comptes a cobrar, s’
 **30** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 31 -->
@@ -1215,8 +1157,6 @@ Una cobertura es qualifica de cobertura comptable si compleix els requisits exig
 **31** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 32 -->
@@ -1250,8 +1190,6 @@ Entre els principis, destacar el del Meritatge, el qual estableix que les transa
 **32** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 33 -->
@@ -1277,8 +1215,6 @@ Un passiu contingent és una obligació possible, sorgida arran de successos pas
 **33** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 34 -->
@@ -1306,8 +1242,6 @@ Si la subvenció és per cancel·lació de passius: s’imputen al resultat de l
 **34** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 35 -->
@@ -1327,8 +1261,6 @@ La valoració inicial implica que es valoren al valor comptable que correspondri
 **35** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 36 -->
@@ -1365,8 +1297,6 @@ Aquest apartat fa referència, si és el cas, als costos estimats de desmantella
 **36** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 37 -->
@@ -1400,8 +1330,6 @@ S’informa dels béns rebuts en adscripció, a nivell de partida del balanç, a
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 38 -->
@@ -1439,8 +1367,6 @@ S’informa dels béns que es troben destinats a l’ús general.
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 39 -->
@@ -1482,8 +1408,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 40 -->
@@ -1516,8 +1440,6 @@ L’ens manifesta que no disposa patrimoni municipal del sòl.
 **40** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 41 -->
@@ -1531,8 +1453,6 @@ Els moviments d’aquest epígraf del Balanç de Situació han estat durant l’
 Llistat sense dades 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 42 -->
@@ -1567,8 +1487,6 @@ En aquest punt, sempre que tingui incidència significativa en l’exercici pres
 **42** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 43 -->
@@ -1596,8 +1514,6 @@ S’indica per cada classe d’actius, l’import pel qual s’ha reconegut inic
 **43** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 44 -->
@@ -1625,8 +1541,6 @@ Estat resum de la conciliació entre la classificació d’actius financers del 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 45 -->
@@ -1647,8 +1561,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 46 -->
@@ -1683,8 +1595,6 @@ Si és el cas, l’entitat proporciona la informació sobre els resultats nets p
 **46** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 47 -->
@@ -1723,8 +1633,6 @@ Per als actius financers que es valores a cost amortitzat, s’informa sobre la 
 **47** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 48 -->
@@ -1757,8 +1665,6 @@ S’indica en aquest punt qualsevol altra informació de caràcter substantiu qu
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 49 -->
@@ -1791,8 +1697,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 50 -->
@@ -1828,8 +1732,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 51 -->
@@ -1864,8 +1766,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 52 -->
@@ -1900,8 +1800,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 53 -->
@@ -1935,8 +1833,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 **53** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 54 -->
@@ -1970,8 +1866,6 @@ Per a cada línia de crèdit, informació sobre : l’import disponible, el lím
 **54** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 55 -->
@@ -1989,8 +1883,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 56 -->
@@ -2017,8 +1909,6 @@ Per als passius financers a cost amortitzat, informació sobre la seva distribuc
 Llistat sense dades 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 57 -->
@@ -2048,8 +1938,6 @@ Informació addicional a incloure, si procedeix, sobre Passius Financers referen
 - c) Altres situacions diferents a l’impagament que hagin atorgat al prestador el drets a reclamar el pagament anticipat. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 58 -->
@@ -2083,8 +1971,6 @@ Informació a nivell  de partida de balanç sobre: circumstàncies que motiven l
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 59 -->
@@ -2111,8 +1997,6 @@ En el cas que existeixin diferències de canvi s’especifica el seu import en e
 **59** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 60 -->
@@ -2149,8 +2033,6 @@ En aquest apartat s’informa de l’import i característiques de les transfer�
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 61 -->
@@ -2193,8 +2075,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 62 -->
@@ -2236,8 +2116,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 63 -->
@@ -2274,8 +2152,6 @@ En el cas d’existir qualsevol circumstància de caràcter substantiu que afect
 **63** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 64 -->
@@ -2299,8 +2175,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 3. Per cada tipus d’actiu contingent, informació sobre la seva naturalesa i l’evolució previsible, així com els factors dels quals depèn. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 65 -->
@@ -2326,8 +2200,6 @@ En aquest punt s’informa de l’import dels beneficis fiscals per raons mediam
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 66 -->
@@ -2359,8 +2231,6 @@ L’entitat presenta el compte del resultat econòmic patrimonial classificant l
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 67 -->
@@ -2394,8 +2264,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 **67** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 68 -->
@@ -2441,8 +2309,6 @@ Llistat sense dades
 **68** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 69 -->
@@ -2502,8 +2368,6 @@ Informació sobre les operacions no pressupostàries de tresoreria que comprenen
 **69** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 70 -->
@@ -2538,8 +2402,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 **70** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 71 -->
@@ -2575,8 +2437,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 **71** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 72 -->
@@ -2611,8 +2471,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 **72** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 73 -->
@@ -2640,8 +2498,6 @@ Informació, per tipus de contractes, sobre els imports adjudicats segons els di
 **73** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 74 -->
@@ -2685,8 +2541,6 @@ Les modificacions pressupostaries realitzades presenten el següent resum:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 75 -->
@@ -2731,8 +2585,6 @@ Els romanents de crèdit del pressupost son:
 **75** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 76 -->
@@ -2771,8 +2623,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 **76** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 77 -->
@@ -2813,8 +2663,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 **77** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 78 -->
@@ -2851,8 +2699,6 @@ La informació sobre els drets anul·lats, cancel·lats i sobre la recaptació n
 **78** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 79 -->
@@ -2871,8 +2717,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 80 -->
@@ -2928,8 +2772,6 @@ Llistat sense dades
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 81 -->
@@ -2972,8 +2814,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 82 -->
@@ -2996,8 +2836,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 83 -->
@@ -3031,8 +2869,6 @@ El detall de les obligacions reconegudes pendents de pagar procedents de pressup
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 84 -->
@@ -3119,8 +2955,6 @@ El detall dels drets reconeguts pendents de cobrar d’exercicis tancats, es pre
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 85 -->
@@ -3175,8 +3009,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 86 -->
@@ -3231,8 +3063,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 87 -->
@@ -3281,8 +3111,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 **87** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 88 -->
@@ -3315,8 +3143,6 @@ Les variacions d’obligacions i drets a cobrar de pressupostos tancats, han sup
 **88** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 89 -->
@@ -3338,8 +3164,6 @@ Els compromisos d’ingrés concertats durant l’exercici, així com els concer
 Llistat sense dades 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 90 -->
@@ -3369,8 +3193,6 @@ Informació individualitzada dels projectes de despesa que estan en execució a 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 91 -->
@@ -3401,8 +3223,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 **91** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 92 -->
@@ -3425,8 +3245,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 **92** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 93 -->
@@ -3444,8 +3262,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 94 -->
@@ -3476,8 +3292,6 @@ A continuació s’ informa per a cada despesa amb finançament afectat de les d
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 95 -->
@@ -3502,8 +3316,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 96 -->
@@ -3528,8 +3340,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 **96** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 97 -->
@@ -3551,8 +3361,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 98 -->
@@ -3564,8 +3372,6 @@ Informació sobre el romanent de tresoreria segons el següent detall:
 **98** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 99 -->
@@ -3595,8 +3401,6 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 100 -->
@@ -3653,8 +3457,6 @@ Permeten conèixer la situació econòmica-financera de l’entitat.
 **100** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 101 -->
@@ -3697,8 +3499,6 @@ No és obligatori la inclusió d'aquesta informació atès que només estan obli
 **101** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 102 -->
@@ -3720,7 +3520,5 @@ Des de la data de tancament de l'exercici fins a la de confecció d'aquests Comp
 **102** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 

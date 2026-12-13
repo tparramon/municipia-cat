@@ -82,11 +82,9 @@ BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA
 |Disposición adicional cuarta. Cumplimiento del pago de los vencimientos de deudas financieras. . . . . . . . . . .|26|
 
 
-Página 2
 
 <!-- pàgina 3 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 |Disposición adicional quinta. Plazo de pago a proveedores. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .|26|
 |---|---|
@@ -109,11 +107,9 @@ BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA
 |Disposición final séptima. Entrada en vigor. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .|31|
 
 
-Página 3
 
 <!-- pàgina 4 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 # TEXTO CONSOLIDADO Última modificación: 18 de noviembre de 2026 
 
@@ -139,11 +135,9 @@ Paralelamente, las tensiones financieras desencadenadas en los mercados europeos
 
 Esta situación exige aplicar una política económica contundente basada en dos ejes complementarios que se refuerzan: La consolidación fiscal, es decir, la eliminación del déficit público estructural y la reducción de la deuda pública, y las reformas estructurales. Pero más allá de esta respuesta inmediata, es necesario consolidar el marco de política económica y fiscal que permite asegurar de forma permanente el crecimiento económico y la creación de empleo. Este es un reto que debemos alcanzar de la mano de Europa, participando activamente en el diseño de las políticas y estrategias que definen la nueva gobernanza económica, y aplicando con rigor las exigencias que de ella dimanan. 
 
-Página 4
 
 <!-- pàgina 5 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 La garantía de la estabilidad presupuestaria es una de las claves de la política económica que contribuirá a reforzar la confianza en la economía española, facilitará la captación de financiación en mejores condiciones y, con ello, permitirá recuperar la senda del crecimiento económico y la creación de empleo. Este convencimiento llevó en septiembre de 2011 a reformar el artículo 135 de la Constitución Española, introduciendo al máximo nivel normativo de nuestro ordenamiento jurídico una regla fiscal que limita el déficit público de carácter estructural en nuestro país y limita la deuda pública al valor de referencia del Tratado de Funcionamiento de la Unión Europea. El nuevo artículo 135 establece el mandato de desarrollar el contenido de este artículo en una Ley Orgánica antes del 30 de junio de 2012. Con la aprobación de la presente Ley Orgánica de Estabilidad Presupuestaria y Sostenibilidad Financiera de las Administraciones Públicas se da pleno cumplimiento al mandato constitucional. 
 
@@ -161,11 +155,9 @@ El capítulo II (Principios generales), destinado a los principios generales de 
 
 El capítulo III (Estabilidad presupuestaria y sostenibilidad financiera) dedicado a la estabilidad presupuestaria y sostenibilidad financiera, introduce importantes novedades en nuestra legislación. Todas las Administraciones Públicas deben presentar equilibrio o superávit, sin que puedan incurrir en déficit estructural. No obstante, el Estado y las 
 
-Página 5
 
 <!-- pàgina 6 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 Comunidades Autónomas podrán presentar déficit estructural en las situaciones excepcionales tasadas en la Ley: Catástrofes naturales, recesión económica o situación de emergencia extraordinaria, situaciones que deberán ser apreciadas por la mayoría absoluta del Congreso de los Diputados. 
 
@@ -187,11 +179,9 @@ Se da un tratamiento distinto en el supuesto de déficit por circunstancias exce
 
 La Ley contempla medidas automáticas de corrección. Así, el cumplimiento de los objetivos de estabilidad se tendrá en cuenta tanto para autorizar las emisiones de deuda, como para la concesión de subvenciones o la suscripción de convenios. Además, en caso de incumplimiento de un plan económico-financiero, la administración responsable deberá aprobar automáticamente una no disponibilidad de créditos y constituir un depósito. Finalmente, en los supuestos de no adoptarse por las Comunidades Autónomas los acuerdos de no disponibilidad o de no acordarse las medidas propuestas por la comisión de expertos, la Ley habilita al amparo del artículo 155 de la Constitución a la adopción de medidas para obligar a su cumplimiento forzoso. En términos parecidos se establece la posibilidad de imponer a las Corporaciones Locales medidas de cumplimiento forzoso, o disponer en su caso la disolución de la Corporación Local. 
 
-Página 6
 
 <!-- pàgina 7 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 El capítulo V (Transparencia) desarrolla el principio de la transparencia, reforzando sus elementos, entre los que destacan que cada Administración Pública deberá establecer la equivalencia entre el Presupuesto y la contabilidad nacional, ya que esta es la información que se remite a Europa para verificar el cumplimiento de nuestros compromisos en materia de estabilidad presupuestaria. Asimismo, con carácter previo a su aprobación, cada Administración Pública deberá dar información sobre las líneas fundamentales de su Presupuesto, con objeto de dar cumplimiento a los requerimientos de la normativa europea, especialmente a las previsiones contenidas en la Directiva 2011/85/UE del Consejo, de 8 de noviembre de 2011, sobre los requisitos aplicables a los marcos presupuestarios de los Estados miembros. Finalmente, se amplía la información a suministrar con objeto de mejorar la coordinación en la actuación económico-financiera de todas las Administraciones Públicas. 
 
@@ -207,11 +197,9 @@ La disposición derogatoria deroga expresamente la Ley Orgánica 5/2001, de 13 d
 
 Por último, entre las disposiciones finales, se relacionan los títulos competenciales constitucionales de la presente ley orgánica. Igualmente se realizan las necesarias menciones adaptadas a los regímenes propios de Ceuta y Melilla, Navarra y País Vasco y se habilita al Consejo de Ministros para que dicte las disposiciones reglamentarias que sean precisas para el desarrollo de la presente ley orgánica. 
 
-Página 7
 
 <!-- pàgina 8 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ## CAPÍTULO I 
 
@@ -263,11 +251,9 @@ por estabilidad presupuestaria la posición de equilibrio financiero.
 
 2. Se entenderá por sostenibilidad financiera la capacidad para financiar compromisos de gasto presentes y futuros dentro de los límites de déficit, deuda pública y morosidad de 
 
-Página 8
 
 <!-- pàgina 9 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 deuda comercial conforme a lo establecido en esta Ley, la normativa sobre morosidad y en la normativa europea. 
 
@@ -301,11 +287,9 @@ Las Administraciones Públicas suministrarán toda la información necesaria par
 
 1. Las Administraciones Públicas que incumplan las obligaciones contenidas en esta Ley, así como las que provoquen o contribuyan a producir el incumplimiento de los compromisos asumidos por España de acuerdo con la normativa europea o las disposiciones contenidas 
 
-Página 9
 
 <!-- pàgina 10 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 en tratados o convenios internacionales de los que España sea parte, asumirán en la parte que les sea imputable las responsabilidades que de tal incumplimiento se hubiesen derivado. 
 
@@ -349,11 +333,9 @@ Administraciones Públicas pudieran recabar para el eficaz ejercicio de sus comp
 
 2. Ninguna Administración Pública podrá incurrir en déficit estructural, definido como déficit ajustado del ciclo, neto de medidas excepcionales y temporales. No obstante, en caso de reformas estructurales con efectos presupuestarios a largo plazo, de acuerdo con la normativa europea, podrá alcanzarse en el conjunto de Administraciones Públicas un déficit 
 
-Página 10
 
 <!-- pàgina 11 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 estructural del 0,4 por ciento del Producto Interior Bruto nacional expresado en términos nominales, o el establecido en la normativa europea cuando este fuera inferior. 
 
@@ -385,11 +367,9 @@ Cuando se aprueben cambios normativos que supongan disminuciones de la recaudaci
 
 5. Los ingresos que se obtengan por encima de lo previsto se destinarán íntegramente a reducir el nivel de deuda pública. 
 
-Página 11
 
 <!-- pàgina 12 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ## **Artículo 13.** _Instrumentación del principio de sostenibilidad financiera._ 
 
@@ -425,11 +405,9 @@ b) El compromiso de adoptar las medidas cuantificadas de reducción de gastos, i
 
 Los créditos presupuestarios para satisfacer los intereses y el capital de la deuda pública de las Administraciones se entenderán siempre incluidos en el estado de gastos de sus 
 
-Página 12
 
 <!-- pàgina 13 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 Presupuestos y no podrán ser objeto de enmienda o modificación mientras se ajusten a las condiciones de la Ley de emisión. 
 
@@ -461,11 +439,9 @@ En forma sucesiva y tras el correspondiente debate en Pleno, el Congreso de los 
 
 Si aprobados los objetivos de estabilidad presupuestaria y de deuda pública por el Congreso, los mismos fuesen rechazados por el Senado, dichos objetivos se someterán a 
 
-Página 13
 
 <!-- pàgina 14 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 nueva votación en el Pleno del Congreso, aprobándose si este los ratifica por mayoría simple. 
 
@@ -493,11 +469,9 @@ A partir de la mencionada propuesta, el Gobierno previo informe de Consejo de Po
 
 4. Antes del 15 de octubre de cada año, el Ministro de Hacienda y Administraciones Públicas elevará al Gobierno un segundo informe sobre el grado de cumplimiento de los objetivos de estabilidad presupuestaria y de deuda pública y de la regla de gasto del ejercicio inmediato anterior, así como de la evolución real de la economía y las desviaciones respecto de la previsión inicial contenida en el informe al que se refiere el artículo 15.5 de esta Ley. Para la elaboración de este informe se tendrá en cuenta la información que, en aplicación de la normativa europea, haya de remitirse a las autoridades europeas y la información 
 
-Página 14
 
 <!-- pàgina 15 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 actualizada remitida por las Comunidades Autónomas al Ministerio de Hacienda y Administraciones Públicas. 
 
@@ -533,11 +507,9 @@ Una vez que el Ministerio de Hacienda y Administraciones Públicas realice la co
 
 En el caso de las Corporaciones Locales incluidas en el ámbito subjetivo definido en los artículos 111 y 135 del Texto Refundido de la Ley Reguladora de las Haciendas Locales, cuando el órgano interventor detecte que el período medio de pago de la Corporación Local supera en más de 30 días el plazo máximo de pago previsto en la normativa de morosidad 
 
-Página 15
 
 <!-- pàgina 16 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 durante dos meses consecutivos a contar desde la actualización de su plan de tesorería de acuerdo con lo previsto en el artículo 13.6, formulará una comunicación de alerta, en el plazo de quince días desde que lo detectara, a la Administración que tenga atribuida la tutela financiera de las Corporaciones Locales y a la junta de gobierno de la Corporación Local. La Administración que tenga atribuida la tutela financiera podrá establecer medidas cuantificadas de reducción de gastos, incremento de ingresos u otras medidas de gestión de cobros y pagos, que la Corporación Local deberá adoptar de forma que le permita generar la tesorería necesaria para la reducción de su periodo medio de pago a proveedores. Cuando sea la Comunidad Autónoma quien tenga atribuida la citada tutela financiera deberá informar de aquellas actuaciones al Ministerio de Hacienda y Administraciones Públicas. 
 
@@ -559,11 +531,9 @@ Una vez que el plan económico-financiero presentado por la Comunidad Autónoma 
 
 Asimismo, la concesión de avales, reavales u otra clase de garantías a las operaciones de crédito de personas físicas o jurídicas, públicas o privadas, incluidas las entidades de la Comunidad Autónoma no incluidas en el ámbito de aplicación del artículo 2.1.b) de esta Ley, precisará de autorización del Estado. Esta autorización se podrá realizar de forma gradual por tramos de importes a avalar y garantizar, y será preceptiva hasta que el Ministerio de 
 
-Página 16
 
 <!-- pàgina 17 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 Hacienda y Administraciones Públicas constate que se ha cumplido el objetivo de estabilidad presupuestaria, de deuda pública o de la regla de gasto. 
 
@@ -597,11 +567,9 @@ c) La Comunidad Autónoma deberá incluir en la actualización de su plan de tes
 
 2. El plan económico-financiero contendrá como mínimo la siguiente información: 
 
-Página 17
 
 <!-- pàgina 18 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 a) Las causas del incumplimiento del objetivo establecido o, en su caso, del incumplimiento de la regla de gasto. 
 
@@ -639,11 +607,9 @@ En el cómputo del plazo máximo de un mes previsto anteriormente no se computar
 
 3. Los planes económico-financieros y los planes de reequilibrio elaborados por las Comunidades Autónomas serán remitidos al Consejo de Política Fiscal y Financiera, que comprobará la idoneidad de las medidas incluidas y la adecuación de sus previsiones a los objetivos que se hubieran fijado. A efectos de valorar esta idoneidad, se tendrá en cuenta el uso de la capacidad normativa en materia fiscal. 
 
-Página 18
 
 <!-- pàgina 19 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 Si el Consejo de Política Fiscal y Financiera considerase que las medidas contenidas en el plan presentado no garantizan la corrección de la situación de desequilibrio, requerirá a la Comunidad Autónoma afectada la presentación de un nuevo plan. 
 
@@ -673,11 +639,9 @@ En caso de que el informe verifique que no se ha dado cumplimiento a las medidas
 
 5. Los informes a los que se refiere este artículo se publicarán para general conocimiento. 
 
-Página 19
 
 <!-- pàgina 20 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ## **_Sección 3.ª Medidas coercitivas_** 
 
@@ -701,11 +665,9 @@ En caso de no atenderse el requerimiento, el Gobierno, con la aprobación por ma
 
 2. En el supuesto de que una Corporación Local no adoptase el acuerdo de no disponibilidad de créditos o no constituyese el depósito previsto en el artículo 25.1.b) o las medidas propuestas por la comisión de expertos prevista en el artículo 25.2, el Gobierno, o en su caso la Comunidad Autónoma que tenga atribuida la tutela financiera, requerirá al Presidente de la Corporación Local para que proceda a adoptar, en el plazo indicado al 
 
-Página 20
 
 <!-- pàgina 21 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 efecto, la adopción de un acuerdo de no disponibilidad, la constitución del depósito obligatorio establecido en el artículo 25.1.b), o la ejecución de las medidas propuestas por la comisión de expertos. En caso de no atenderse el requerimiento, el Gobierno, o en su caso la Comunidad Autónoma que tenga atribuida la tutela financiera, adoptará las medidas necesarias para obligar a la Corporación Local al cumplimiento forzoso de las medidas contenidas en el requerimiento. 
 
@@ -747,11 +709,9 @@ f) Cualquier otra información necesaria para calcular la ejecución presupuesta
 
 5. Con el fin de dar cumplimiento al principio de transparencia y a las obligaciones de publicidad derivadas de las disposiciones de la Ley, el Ministerio de Hacienda y Administraciones Públicas podrá publicar información económico-financiera de las 
 
-Página 21
 
 <!-- pàgina 22 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 Administraciones Públicas con el alcance, metodología y periodicidad que se determine conforme a los acuerdos y normas nacionales y las disposiciones comunitarias. 
 
@@ -791,11 +751,9 @@ c) Los principales supuestos en los que se basan dichas proyecciones de ingresos
 
 d) Una evaluación de cómo las medidas previstas pueden afectar a la sostenibilidad a largo plazo de las finanzas públicas. 
 
-Página 22
 
 <!-- pàgina 23 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 3. Las proyecciones adoptadas en el plan presupuestario a medio plazo se basarán en previsiones macroeconómicas y presupuestarias elaboradas conforme a las metodologías y procedimientos establecidos en el proceso presupuestario anual. 
 
@@ -835,11 +793,9 @@ Reserva, con la finalidad de atender a las necesidades futuras del sistema.
 
 2. El acceso a estos mecanismos vendrá precedido de la aceptación por la Comunidad Autónoma o la Corporación Local de condiciones particulares en materia de seguimiento y remisión de información y de aquellas otras condiciones que se determinen en las disposiciones o acuerdos que dispongan la puesta en marcha de los mecanismos, así como de adopción de medidas de ajuste extraordinarias, en su caso, para cumplir con los objetivos de estabilidad presupuestaria, y deuda pública y con los plazos legales de pago a proveedores establecidos en esta Ley, la normativa sobre morosidad y en la normativa europea. 
 
-Página 23
 
 <!-- pàgina 24 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 3. El Ministerio de Hacienda y Administraciones Públicas publicará información relativa al plan de ajuste. El cumplimiento de las medidas incluidas en el plan de ajuste determinará el desembolso por tramos de la ayuda financiera establecida. 
 
@@ -879,11 +835,9 @@ Asimismo, en función del riesgo que se derive del seguimiento de los planes de 
 
 En el caso de actuaciones de control en Corporaciones Locales, la Intervención General de la Administración del Estado, podrá contar con la colaboración de empresas privadas de auditoría, que deberán ajustarse a las normas e instrucciones que aquella determine. La financiación necesaria para estas actuaciones se realizará con cargo a los mismos fondos que se utilicen para dotar las medidas extraordinarias de apoyo a la liquidez. 
 
-Página 24
 
 <!-- pàgina 25 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 7. A partir de la aplicación de las medidas previstas en el apartado 5 del artículo 20, el Ministerio de Hacienda y Administraciones Públicas podrá proponer a la Comunidad Autónoma su acceso a los mecanismos adicionales de financiación vigentes. Si transcurrido un mes, desde la propuesta formulada por el Ministerio de Hacienda y Administraciones Públicas, la Comunidad Autónoma no manifestara de manera justificada su rechazo, se entenderá automáticamente incluida en el mecanismo adicional de financiación propuesto. La Comunidad Autónoma sólo podrá justificar su rechazo si acredita que puede obtener la liquidez y a un precio menor del que le proporciona el mecanismo propuesto por el Estado. 
 
@@ -905,11 +859,9 @@ BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA
 
 2. En el caso de que, en aplicación de lo dispuesto en el artículo 161.2 de la Constitución, la impugnación de una Ley de Presupuestos produzca la suspensión de su vigencia se considerarán automáticamente prorrogados los Presupuestos del ejercicio 
 
-Página 25
 
 <!-- pàgina 26 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 anterior hasta la aprobación de los Presupuestos del ejercicio siguiente al impugnado, hasta la aprobación de una ley que derogue, modifique o sustituya las disposiciones impugnadas o, en su caso, hasta el levantamiento de la suspensión de la ley impugnada. 
 
@@ -945,11 +897,9 @@ c) Si cumplido lo previsto en las letras a) y b) anteriores la Corporación Loca
 
 Para aplicar lo previsto en el párrafo anterior, además será necesario que el período medio de pago a los proveedores de la Corporación Local, de acuerdo con los datos publicados, no supere el plazo máximo de pago previsto en la normativa sobre morosidad. 
 
-Página 26
 
 <!-- pàgina 27 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 3. Excepcionalmente, las Corporaciones Locales que en el ejercicio 2013 cumplan con lo previsto en el apartado 1 respecto de la liquidación de su presupuesto del ejercicio 2012, y que además en el ejercicio 2014 cumplan con lo previsto en el apartado 1, podrán aplicar en el año 2014 el superávit en contabilidad nacional o, si fuera menor, el remanente de tesorería para gastos generales resultante de la liquidación de 2012, conforme a las reglas contenidas en el apartado 2 anterior, si así lo deciden por acuerdo de su órgano de gobierno. 
 
@@ -977,11 +927,9 @@ No obstante, siempre que a dicha fecha no se superara el valor máximo de endeud
 
 b) El déficit estructural del conjunto de Administraciones Públicas se deberá reducir, al menos, un 0,8 por ciento del Producto Interior Bruto nacional en promedio anual. Esta reducción se distribuirá entre el Estado y las Comunidades Autónomas en función de los porcentajes de déficit estructural que hubiesen registrado el 1 de enero de 2012. En caso de 
 
-Página 27
 
 <!-- pàgina 28 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 Procedimiento de Déficit Excesivo, la reducción del déficit se adecuara a lo exigido en el mismo. 
 
@@ -1019,11 +967,9 @@ La presente Ley orgánica se aprueba en desarrollo del artículo 135 de la Const
 
 1. Se faculta al Consejo de Ministros en el ámbito de sus competencias, para dictar cuantas disposiciones reglamentarias sean necesarias para el desarrollo de la presente Ley, así como para acordar las medidas necesarias para garantizar la efectiva implantación de las previsiones de esta Ley. En particular, por Real Decreto del Consejo de Ministros se 
 
-Página 28
 
 <!-- pàgina 29 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 desarrollarán las condiciones y el procedimiento de retención de los importes a satisfacer por los recursos de los regímenes de financiación de las Comunidades Autónomas para pagar directamente a los proveedores, así como el resto de medidas necesarias para la aplicación de lo dispuesto en esta Ley en relación con la sostenibilidad de la deuda comercial. 
 
@@ -1063,11 +1009,9 @@ Cuatro. La letra g) del apartado dos del artículo decimonoveno queda redactada 
 
 «g) En el Impuesto sobre Hidrocarburos, la regulación del tipo impositivo autonómico.» 
 
-Página 29
 
 <!-- pàgina 30 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 Cinco. Se añade una disposición adicional séptima a la Ley Orgánica 8/1980, de 22 de septiembre, de Financiación de las Comunidades Autónomas, con la siguiente redacción: 
 
@@ -1093,11 +1037,9 @@ En el supuesto anterior el importe máximo deducido o retenido mensualmente no p
 
 Las Ciudades con Estatuto de Autonomía de Ceuta y de Melilla se regirán en materia de estabilidad presupuestaria por las disposiciones contenidas en la presente Ley Orgánica que resulten de aplicación a las Corporaciones Locales, sin perjuicio de las especialidades que se deriven de su condición de miembros del Consejo de Política Fiscal y Financiera de las Comunidades Autónomas, y de que, a efectos de lo dispuesto en el artículo 13.5 de la presente norma, se deba considerar el régimen de endeudamiento que para las mismas se establece en sus respectivos Estatutos de Autonomía, teniendo carácter supletorio el texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo. 
 
-Página 30
 
 <!-- pàgina 31 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ## **Disposición final sexta.** 
 
@@ -1127,5 +1069,4 @@ El Presidente del Gobierno, MARIANO RAJOY BREY
 
 Este documento es de carácter informativo y no tiene valor jurídico. 
 
-Página 31
 

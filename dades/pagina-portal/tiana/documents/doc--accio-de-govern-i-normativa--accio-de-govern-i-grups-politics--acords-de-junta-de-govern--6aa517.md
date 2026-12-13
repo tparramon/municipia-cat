@@ -52,7 +52,6 @@ JGL110320
 
 <!-- pàgina 2 -->
 
-JGL110320 
 
 <mark>Secretaria de Salut Pública tramet material de sensibilització i informació ciutadana en relació amb el nou Coronavirus (COVID-19). (re1285).</mark> 
 
@@ -80,7 +79,6 @@ JGL110320
 
 <!-- pàgina 3 -->
 
-JGL110320 
 
 - <mark>Autoritzar a càrrec de l’aplicació pressupostària</mark> _<mark>2310-48011 “Ajuts Socials Habitatge”,</mark>_ <mark>una despesa de</mark> **<mark>600,00</mark>** <mark>euros per l'ajut de lloguer de tres mesos (març, abril i maig 2020). (Exp. 671/20)</mark> 
 
@@ -103,7 +101,6 @@ JGL110320
 
 <!-- pàgina 4 -->
 
-JGL110320 
 
 <mark>import de</mark> **<mark>sis</mark>** **_<mark>-cents euros (600 euros)</mark>_** <mark>, per atendre les despeses derivades de la compra de material informàtic per a diverses dependències (Exp. 696/20)</mark> 
 
@@ -131,7 +128,6 @@ JGL110320
 
 <!-- pàgina 5 -->
 
-JGL110320 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 3.819 euros, s’aprova la següent liquidació:</mark> 
 
@@ -164,7 +160,6 @@ JGL110320
 
 <!-- pàgina 6 -->
 
-JGL110320 
 
 <mark>A proposta dels serveis tècnics municipals, s’acorda:</mark> 
 
@@ -196,7 +191,6 @@ JGL110320
 
 <!-- pàgina 7 -->
 
-JGL110320 
 
 <mark>I no havent més assumptes a tractar, s’aixeca la sessió essent les dotze del migdia i s’estén la present acta que jo, el Secretari , certifico.</mark> 
 

@@ -64,7 +64,6 @@ NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/38_2025-03-04.-Decret acceptació concessió recurs_programes educatius_04032025** 
 
@@ -115,7 +114,6 @@ NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 2
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/38_2025-03-04.-Decret acceptació concessió recurs_programes educatius_04032025** 
 

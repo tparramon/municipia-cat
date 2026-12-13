@@ -121,7 +121,6 @@ _Vist l’informe emès per la secretaria en data 29 de gener d’enguany, i que
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 07512bdc-cad5-4b65-a727-9ea69ee87a7f Origen: Administració Identificador document original: ES_L01081000_2025_2906304 Data d'impressió: 01/04/2025 09:50:23 Pàgina 3 de 27 
 
-EXPEDIENT X2025000744 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- JOSE JIMENEZ MUÑOZ (TCAT) (secretari), 31/03/2025 10:07 2.- Jordi Xena Ibañez (TCAT) (alcalde), 31/03/2025 13:33 
 
@@ -244,7 +243,6 @@ _“Competència per a atorgar les llicències/autoritzacions per a l’ús dels
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 07512bdc-cad5-4b65-a727-9ea69ee87a7f Origen: Administració Identificador document original: ES_L01081000_2025_2906304 Data d'impressió: 01/04/2025 09:50:23 Pàgina 6 de 27 
 
-EXPEDIENT X2025000744 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- JOSE JIMENEZ MUÑOZ (TCAT) (secretari), 31/03/2025 10:07 2.- Jordi Xena Ibañez (TCAT) (alcalde), 31/03/2025 13:33 
 
@@ -285,7 +283,6 @@ _Atès que la Llei Orgànica 2/2012 d'Estabilitat i Sostenibilitat Financera, de
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 07512bdc-cad5-4b65-a727-9ea69ee87a7f Origen: Administració Identificador document original: ES_L01081000_2025_2906304 Data d'impressió: 01/04/2025 09:50:23 Pàgina 7 de 27 
 
-EXPEDIENT X2025000744 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- JOSE JIMENEZ MUÑOZ (TCAT) (secretari), 31/03/2025 10:07 2.- Jordi Xena Ibañez (TCAT) (alcalde), 31/03/2025 13:33 
 
@@ -334,7 +331,6 @@ _e) Vencimientos mensuales de deuda a corto y largo plazo._
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 07512bdc-cad5-4b65-a727-9ea69ee87a7f Origen: Administració Identificador document original: ES_L01081000_2025_2906304 Data d'impressió: 01/04/2025 09:50:23 Pàgina 8 de 27 
 
-EXPEDIENT X2025000744 
 
 ÒRGAN 
 
@@ -379,7 +375,6 @@ _Aquesta alcaldia proposa al Ple de l’Ajuntament:_
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 07512bdc-cad5-4b65-a727-9ea69ee87a7f Origen: Administració Identificador document original: ES_L01081000_2025_2906304 Data d'impressió: 01/04/2025 09:50:23 Pàgina 9 de 27 
 
-EXPEDIENT X2025000744 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- JOSE JIMENEZ MUÑOZ (TCAT) (secretari), 31/03/2025 10:07 2.- Jordi Xena Ibañez (TCAT) (alcalde), 31/03/2025 13:33 
 
@@ -424,7 +419,6 @@ S’adona de la proposta de l’alcaldia que ha estat dictaminada favorablement 
 
 <!-- pàgina 10 -->
 
-EXPEDIENT X2025000744 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 07512bdc-cad5-4b65-a727-9ea69ee87a7f Origen: Administració Identificador document original: ES_L01081000_2025_2906304 Data d'impressió: 01/04/2025 09:50:23 Pàgina 10 de 27 
 
@@ -469,7 +463,6 @@ _L’aprovació del REC en cap cas esmena els defectes de l’expedient. La seva
 
 <!-- pàgina 11 -->
 
-EXPEDIENT X2025000744 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 07512bdc-cad5-4b65-a727-9ea69ee87a7f Origen: Administració Identificador document original: ES_L01081000_2025_2906304 Data d'impressió: 01/04/2025 09:50:23 Pàgina 11 de 27 
 
@@ -516,7 +509,6 @@ _— El Reial decret 598/1985, de 30 d'abril, sobre incompatibilitats del person
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2025000744 
 
 Codi Segur de Verificació: 07512bdc-cad5-4b65-a727-9ea69ee87a7f Origen: Administració Identificador document original: ES_L01081000_2025_2906304 Data d'impressió: 01/04/2025 09:50:23 Pàgina 12 de 27 
 
@@ -563,7 +555,6 @@ _Aquesta alcaldia proposa al Ple de l’ajuntament:_
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- JOSE JIMENEZ MUÑOZ (TCAT) (secretari), 31/03/2025 10:07 2.- Jordi Xena Ibañez (TCAT) (alcalde), 31/03/2025 13:33 
 
-EXPEDIENT X2025000744 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 07512bdc-cad5-4b65-a727-9ea69ee87a7f Origen: Administració Identificador document original: ES_L01081000_2025_2906304 Data d'impressió: 01/04/2025 09:50:23 Pàgina 13 de 27 
 
@@ -645,7 +636,6 @@ _1. D’acord amb l’article 8.1 de la Llei 40/2015, d’1 d’octubre, de Règ
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2025000744 
 
 ÒRGAN 
 
@@ -676,7 +666,6 @@ _Aquest Ajuntament, actualment, no està en condicions d’exercir aquesta compe
 
 <!-- pàgina 16 -->
 
-EXPEDIENT X2025000744 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 07512bdc-cad5-4b65-a727-9ea69ee87a7f Origen: Administració Identificador document original: ES_L01081000_2025_2906304 Data d'impressió: 01/04/2025 09:50:23 Pàgina 16 de 27 
 
@@ -760,7 +749,6 @@ _Atès que la realització dels treballs derivats de la delegació de la compet�
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2025000744 
 
 Codi Segur de Verificació: 07512bdc-cad5-4b65-a727-9ea69ee87a7f Origen: Administració Identificador document original: ES_L01081000_2025_2906304 Data d'impressió: 01/04/2025 09:50:23 Pàgina 18 de 27 
 
@@ -807,7 +795,6 @@ _La notificació no es portarà a terme quan sigui improbable que l’incident c
 
 <!-- pàgina 19 -->
 
-EXPEDIENT X2025000744 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 07512bdc-cad5-4b65-a727-9ea69ee87a7f Origen: Administració Identificador document original: ES_L01081000_2025_2906304 Data d'impressió: 01/04/2025 09:50:23 Pàgina 19 de 27 
 
@@ -858,7 +845,6 @@ _3. Obligacions específiques de l’Ajuntament com a Responsable del Tractament
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2025000744 
 
 ÒRGAN 
 
@@ -909,7 +895,6 @@ _Aquesta alcaldia proposa al Ple de l’ajuntament l’adopció dels acords seg�
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 07512bdc-cad5-4b65-a727-9ea69ee87a7f Origen: Administració Identificador document original: ES_L01081000_2025_2906304 Data d'impressió: 01/04/2025 09:50:23 Pàgina 21 de 27 
 
-EXPEDIENT X2025000744 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- JOSE JIMENEZ MUÑOZ (TCAT) (secretari), 31/03/2025 10:07 2.- Jordi Xena Ibañez (TCAT) (alcalde), 31/03/2025 13:33 
 
@@ -948,7 +933,6 @@ _● Que massa sovint s’utilitzen trens curts que no poden assumir la capacita
 
 <!-- pàgina 22 -->
 
-EXPEDIENT X2025000744 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 07512bdc-cad5-4b65-a727-9ea69ee87a7f Origen: Administració Identificador document original: ES_L01081000_2025_2906304 Data d'impressió: 01/04/2025 09:50:23 Pàgina 22 de 27 
 
@@ -1011,7 +995,6 @@ _● Establir un pla de treball efectiu, creïble i amb terminis concrets, que p
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 07512bdc-cad5-4b65-a727-9ea69ee87a7f Origen: Administració Identificador document original: ES_L01081000_2025_2906304 Data d'impressió: 01/04/2025 09:50:23 Pàgina 23 de 27 
 
-EXPEDIENT X2025000744 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- JOSE JIMENEZ MUÑOZ (TCAT) (secretari), 31/03/2025 10:07 2.- Jordi Xena Ibañez (TCAT) (alcalde), 31/03/2025 13:33 
 
@@ -1046,7 +1029,6 @@ _La mateixa situació es dona quan per anar a Sant Celoni a l’hospital, a comp
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 07512bdc-cad5-4b65-a727-9ea69ee87a7f Origen: Administració Identificador document original: ES_L01081000_2025_2906304 Data d'impressió: 01/04/2025 09:50:23 Pàgina 24 de 27 
 
-EXPEDIENT X2025000744 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- JOSE JIMENEZ MUÑOZ (TCAT) (secretari), 31/03/2025 10:07 2.- Jordi Xena Ibañez (TCAT) (alcalde), 31/03/2025 13:33 
 
@@ -1079,7 +1061,6 @@ Els grups municipals de Junts i PSC presenten una esmena en el sentit de convert
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 07512bdc-cad5-4b65-a727-9ea69ee87a7f Origen: Administració Identificador document original: ES_L01081000_2025_2906304 Data d'impressió: 01/04/2025 09:50:23 Pàgina 25 de 27 
 
-EXPEDIENT X2025000744 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- JOSE JIMENEZ MUÑOZ (TCAT) (secretari), 31/03/2025 10:07 2.- Jordi Xena Ibañez (TCAT) (alcalde), 31/03/2025 13:33 
 
@@ -1165,7 +1146,6 @@ Aquesta acta està complementada pel document d’àudio adjunt, que està degud
 
 <!-- pàgina 27 -->
 
-EXPEDIENT X2025000744 
 
 ÒRGAN 
 

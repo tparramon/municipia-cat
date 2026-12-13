@@ -104,7 +104,6 @@ Foment de les polítiques actives d'ocupació. Programes de formació Suport a l
 
 <!-- pàgina 3 -->
 
-Dijous, 26 de febrer de 2015 
 
 
 - Optimitzar l'ús dels recursos naturals i promoure l'ús dels renovables racionalitzant els serveis i la gestió ambiental. 
@@ -162,7 +161,6 @@ La Junta General del Consorci està formada per un/a representant de cada ajunta
 
 <!-- pàgina 4 -->
 
-Dijous, 26 de febrer de 2015 
 
 
 També podran assistir, prèvia convocatòria, a les sessions de la Junta General, amb veu i sense vot, les entitats següents: Consell Comarcal d'Osona, Agrària de Torelló, SCCL, Associació Mediambiental Vall del Ges.Net, Comissions Obreres, Gremi Provincial de Torners i Indústries Diverses de la Fusta, Grup de Defensa del Ter, Unió General de Treballadors i Universitat de Vic. 
@@ -288,7 +286,6 @@ El compte general de la corporació, prèvia la tramitació i els informes prece
 
 <!-- pàgina 6 -->
 
-Dijous, 26 de febrer de 2015 
 
 
 ## Article 15.- La Gerència.- 
@@ -350,7 +347,6 @@ El consorci estarà assistit per un/a Secretari/ària i per un/a Interventor/a, 
 
 <!-- pàgina 7 -->
 
-Dijous, 26 de febrer de 2015 
 
 
 igualment en un dels ens consorciats. Aquests funcionaris actuaran per delegació de les respectives Secretaria o Intervenció de l'ens d'adscripció. 
@@ -408,7 +404,6 @@ El Consorci confeccionarà anualment un pressupost únic que constituirà l'expr
 
 <!-- pàgina 8 -->
 
-Dijous, 26 de febrer de 2015 
 
 
 econòmic. L'exercici pressupostari coincidirà amb l'any natural. L'estructura del pressupost i la modificació dels seus crèdits s'adaptarà a la que es determini legalment per a l'administració local. 
@@ -464,7 +459,6 @@ La remissió que a aquests Estatuts es fa a les normes legals, s'entendrà refer
 
 <!-- pàgina 9 -->
 
-Dijous, 26 de febrer de 2015 
 
 
 Disposició final 

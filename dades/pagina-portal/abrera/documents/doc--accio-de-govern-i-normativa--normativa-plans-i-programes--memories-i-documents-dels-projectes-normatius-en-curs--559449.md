@@ -57,7 +57,6 @@ https://www.seu-e.cat/ca/web/abrera/govern-obert-i-transparencia/participacio/pr
 
 30/6/25, 13:49 
 
-Processos participatius en tràmit - Ajuntament d\'Abrera 
 
 ## ▼ Consulta pública prèvia a l’elaboració del Reglament orgànic municipal de l’Ajuntament d’Abrera 
 
@@ -84,7 +83,6 @@ Necessitat i oportunitat de la seva aprovació
 
 **Ens ajudes a millorar?** 
 
-https://www.seu-e.cat/ca/web/abrera/govern-obert-i-transparencia/participacio/processos-participatius-en-tramit 
 
 2/6
 
@@ -92,7 +90,6 @@ https://www.seu-e.cat/ca/web/abrera/govern-obert-i-transparencia/participacio/pr
 
 30/6/25, 13:49 
 
-Processos participatius en tràmit - Ajuntament d\'Abrera 
 
 El municipi d'Abrera, en exercici de la seva potestat reglamentària i el principi d'autonomia local, busca dotar-se d'una organització i funcionament propis que es trobi adaptat a la normativa actualment vigent. 
 
@@ -126,7 +123,6 @@ La iniciativa busca aprovar una nova regulació local pròpia, detallada i actua
 
 **Ens ajudes a millorar?** 
 
-https://www.seu-e.cat/ca/web/abrera/govern-obert-i-transparencia/participacio/processos-participatius-en-tramit 
 
 3/6
 
@@ -134,7 +130,6 @@ https://www.seu-e.cat/ca/web/abrera/govern-obert-i-transparencia/participacio/pr
 
 30/6/25, 13:49 
 
-Processos participatius en tràmit - Ajuntament d\'Abrera 
 
 ## ► Consulta pública prèvia a l’elaboració del Reglament del servei de l’Escola Bressol Municipal Món Petit d’Abrera 
 
@@ -155,7 +150,6 @@ Dades que avaluen aspectes del teu ajuntament.
 
 **Ens ajudes a millorar?** 
 
-https://www.seu-e.cat/ca/web/abrera/govern-obert-i-transparencia/participacio/processos-participatius-en-tramit 
 
 4/6
 
@@ -163,7 +157,6 @@ https://www.seu-e.cat/ca/web/abrera/govern-obert-i-transparencia/participacio/pr
 
 30/6/25, 13:49 
 
-Processos participatius en tràmit - Ajuntament d\'Abrera 
 
 Govern obert i transparència (https://www.seue.cat/ca/web/abrera/govern-obert-itransparencia) 
 
@@ -201,7 +194,6 @@ Data i hora oficials: 30 juny 2025, 13:49h
 
 Servei prestat per Consorci Administració Oberta de Catalunya (http://www.aoc.cat) **<u>Ens ajudes a millorar?</u>** 
 
-https://www.seu-e.cat/ca/web/abrera/govern-obert-i-transparencia/participacio/processos-participatius-en-tramit 
 
 5/6
 
@@ -209,7 +201,6 @@ https://www.seu-e.cat/ca/web/abrera/govern-obert-i-transparencia/participacio/pr
 
 30/6/25, 13:49 
 
-Processos participatius en tràmit - Ajuntament d\'Abrera 
 
 Col·labora la Xarxa de Governs Oberts de Catalunya (https://governobert.gencat.cat/ca/que- 
 
@@ -223,7 +214,6 @@ Us ajudem a cercar i/o sol·licitar informació
 
 **Ens ajudes a millorar?** 
 
-https://www.seu-e.cat/ca/web/abrera/govern-obert-i-transparencia/participacio/processos-participatius-en-tramit 
 
 6/6
 

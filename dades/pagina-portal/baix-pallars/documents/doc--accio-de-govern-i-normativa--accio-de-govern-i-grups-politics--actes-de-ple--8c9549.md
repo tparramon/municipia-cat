@@ -91,7 +91,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ss
 
-Ajuntament de Baix Pallars
 
 Llicència d'obres. Inf. N2722015, 772015, 862015, 872015, 952015, 032016 i 372016.
 
@@ -160,7 +159,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 L'article 81. En general és un article per al règim de llicència ambiental o superior i al
 final aquí serà règim de comunicació.
@@ -221,7 +219,6 @@ Resposta al punt 1.4.
 
 23
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpaliars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa i
@@ -229,7 +226,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancetación y aposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 L'article 101.S.a no existia abans del 2015 però en qualsevol cas es va demanar fer
 intervenir més parcel-les en la primera llicència. En l'actualitat aquelles parcel-les han
@@ -286,7 +282,6 @@ Sobre l'habitatge s'ha obert un expedient independent i es troba en estudi.
 
 24
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentenaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operaliva
@@ -294,7 +289,6 @@ Puede gjercer Sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 Al'legació n'1.8.
 
@@ -355,7 +349,6 @@ Parlen de nous accessos però els accessos són els de sempre no hi ha nous.
 Al'legació n21.11.
 25
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentebaixpaliars.ddl.net
 
 Los datos personales que nos ha proporcionado formen parte de nuestros ficheros utilizàndolos a efectos de gestión operativa. i
@@ -363,7 +356,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 Exposen que: "No compleix amb el que es determina a la disposició transitòria primera e) i f) del Pla
 Territorial Parcidi de l'Alt Pirineu i Aran":
@@ -423,7 +415,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 El Ple de la Corporació, per unanimitat dels membres presents, cinc dels set
 membres que integren ta Corporació, acorda:
@@ -478,7 +469,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 a i al Sr. EN
 
@@ -532,7 +522,6 @@ l'expedient ja tramès amb anterioritat.
 
 28
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentebaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nueslros ficheros ulilizàndolos a efeclos de gestión operativa.
@@ -542,7 +531,6 @@ Puede ejercer sus derechos de acceso, rectificación,. cancelación y oposición
 
 ss
 
-Ajuntament de Baix Pallars
 
 SISÈ.- Considerar a una persona interessada en un expedient administratiu li dóna
 dret d'accedir a tot l'expedient en tràmit però tot l'expedient no es sotmet a
@@ -583,7 +571,6 @@ no Laguia
 
 29
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa —

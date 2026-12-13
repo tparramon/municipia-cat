@@ -84,7 +84,6 @@ QdC_SERIES DOCUMENTALS eSET_01072019
 
 05/08/201909:07 
 
-QdC_SERIES DOCUMENTALS eSET_01072019 
 
 ||PERMUTA<br>AGERMANAMENTS|1616<br>1256|Permutes de béns<br>Agermanaments|
 |---|---|---|---|
@@ -148,13 +147,11 @@ QdC_SERIES DOCUMENTALS eSET_01072019
 |||1745<br>1746|Liquidacions del cànon de laigua i dinfraestructures hidràuliques<br>Liquidacions del cànon de residus municipals|
 
 
-2 de 8
 
 <!-- pàgina 3 -->
 
 05/08/201909:07 
 
-QdC_SERIES DOCUMENTALS eSET_01072019 
 
 |||1518<br>1764|Liquidacions TC1, TC2<br>Matrícules de l'impost d'activitats econòmiques(IAE)|
 |---|---|---|---|
@@ -215,13 +212,11 @@ QdC_SERIES DOCUMENTALS eSET_01072019
 |||2540<br>3001|Consultesprèvies de classificació de lactivitat<br>Declaracions responsables en matèria de salut alimentària|
 
 
-3 de 8
 
 <!-- pàgina 4 -->
 
 05/08/201909:07 
 
-QdC_SERIES DOCUMENTALS eSET_01072019 
 
 ||LLIC ACTIVITATS|2553<br>2544|Llicències i comunicacionsprèvies d'activitats amb incidència ambiental<br>Llicències i comunicacionsprèvies d'activitats innòcues i de baix risc|
 |---|---|---|---|
@@ -280,13 +275,11 @@ QdC_SERIES DOCUMENTALS eSET_01072019
 |||1314|g p<br>Sol·licituds d'accés a la documentació i/o la informació(consulta)|
 
 
-4 de 8
 
 <!-- pàgina 5 -->
 
 05/08/201909:07 
 
-QdC_SERIES DOCUMENTALS eSET_01072019 
 
 |||3096<br>2932|Sol·licituds d'informació de caràctergeneral<br>Declaracions de zona catastròfica|
 |---|---|---|---|
@@ -347,13 +340,11 @@ QdC_SERIES DOCUMENTALS eSET_01072019
 ||SERVEIS PUBLICS|2753<br>2614|Gestió dequipaments culturals, esportius i de lleure<br>Horaris comercials|
 
 
-5 de 8
 
 <!-- pàgina 6 -->
 
 05/08/201909:07 
 
-QdC_SERIES DOCUMENTALS eSET_01072019 
 
 |||2519|Inspeccions sanitàries: piscines, sorrals, torrents, fonts naturals i zones<br>esportives|
 |---|---|---|---|
@@ -414,13 +405,11 @@ QdC_SERIES DOCUMENTALS eSET_01072019
 |||1503<br>1494|Concessions de vacances alpersonal<br>Expedients sobre l'exercici del dret a fer vaga|
 
 
-6 de 8
 
 <!-- pàgina 7 -->
 
 05/08/201909:07 
 
-QdC_SERIES DOCUMENTALS eSET_01072019 
 
 |||1497<br>1499|Modificacions de lajornada i/o de l'horari laboral<br>Relacions d'indisposats fulls d'incidències|
 |---|---|---|---|
@@ -478,13 +467,11 @@ QdC_SERIES DOCUMENTALS eSET_01072019
 |||2303|sus e ea<br>Expropiacions urbanístiques|
 
 
-7 de 8
 
 <!-- pàgina 8 -->
 
 05/08/201909:07 
 
-QdC_SERIES DOCUMENTALS eSET_01072019 
 
 ||2296|Modificacions delsprojectes de reparcel·lació i compensació|
 |---|---|---|
@@ -505,5 +492,4 @@ QdC_SERIES DOCUMENTALS eSET_01072019
 |REHABILITACIO HABITATGES|2456|Ajutsper rehabilitar habitatges|
 
 
-8 de 8
 

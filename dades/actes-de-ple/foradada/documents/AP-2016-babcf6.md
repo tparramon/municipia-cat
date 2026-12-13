@@ -86,7 +86,6 @@ factures 209 a 224/2016.
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE FORADADA
 
 DECRET NÚM. 62 de 27 de juny de 2016. Mitjançant el qual es resol convocar la sessió
 ordinària de ple de l'Ajuntament per al proper dia 4 de juliol de 2016 a les 19 hores.
@@ -142,7 +141,6 @@ ES PROPOSA fixar els seguents dies festius:
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE FORADADA
 
 NUCLI — l FESTES LOCALS
 
@@ -208,7 +206,6 @@ Ep
 Ei i x
 ei
 
-AJUNTAMENT DE FORADADA
 
 4. Donar suport a les iniciatives de voluntariat promogudes per la CAL i encaminades a
 facilitar l'apropiació i l'ús del català oral entre persones i col-lectius, especialment entre la

@@ -84,7 +84,6 @@ Versió 13.05.2019
 
 **15. Comunicació, protocol i relacions externes** 1232 Adopció i modificació de la simbologia de la corporació local 1233 Manual / programa d'identitat visual de la corporació local 1238 Celebracions de cerimònia de casament civil 
 
-Versió 13.05.2019 
 
 2
 
@@ -162,7 +161,6 @@ Catalunya
 
 1314 Sol·licituds d'accés a la documentació i/o la informació (consulta) 
 
-Versió 13.05.2019 
 
 3
 
@@ -240,7 +238,6 @@ informàtics
 
 1388 Contractacions de concessió d'obra pública 
 
-Versió 13.05.2019 
 
 4
 
@@ -308,7 +305,6 @@ Versió 13.05.2019
 
 1504 Ajuts socials i familiars al personal (fons social) 
 
-Versió 13.05.2019 
 
 5
 
@@ -384,7 +380,6 @@ consistori
 
 1589 Alteracions de la qualificació jurídica dels béns per afectació 
 
-Versió 13.05.2019 
 
 6
 
@@ -460,7 +455,6 @@ Companyies asseguradores
 
 - 1680 Registre de recaptació 
 
-Versió 13.05.2019 
 
 7
 
@@ -536,7 +530,6 @@ de dades dels contribuents)
 
 2005 Padrons de taxes i preus públics 
 
-Versió 13.05.2019 
 
 8
 
@@ -592,7 +585,6 @@ Versió 13.05.2019
 
 2252 Normes subsidiàries i complementàries / de planejament urbanístic 2253 Pla d'ordenació urbanística municipal (POUM) 2255 Plans directors urbanístics 2256 Projectes de delimitació de sòl urbà (PDSU) 2266 Plans especials urbanístics 2267 Plans especials urbanístics de reforma interior (PERI) 2269 Plans de millora urbana (PEMU) 2271 Programes d'actuació urbanística 2278 Plans parcials d'ordenació 2282 Estudis de detall 2285 Projectes d'actuacions específiques d'interès públic en sòl no urbanitzable 
 
-Versió 13.05.2019 
 
 9
 
@@ -618,7 +610,6 @@ Versió 13.05.2019
 
 **06. Regulació de les obres de particulars i de tercers** 2401 Autoritzacions d'obres i usos provisionals 2403 Certificats d'antiguitat i legalitat urbanística 2410 Comunicacions prèvies urbanístiques 2411 Inspecció i control en matèria urbanística 2412 Llicències de segregació 
 
-Versió 13.05.2019 
 
 10
 
@@ -678,7 +669,6 @@ les característiques del paisatge
 
 2500 Retirada de vehicles abandonats 
 
-Versió 13.05.2019 
 
 11
 
@@ -754,7 +744,6 @@ recreatives
 
 2582 Expedients sancionadors molt greus en matèria d'activitats econòmiques i 
 
-Versió 13.05.2019 
 
 12
 
@@ -826,7 +815,6 @@ Recreatives
 
 2713 Celebracions de referèndums i plebiscits 
 
-Versió 13.05.2019 
 
 13
 
@@ -896,7 +884,6 @@ Versió 13.05.2019
 
 2824 Gestió dels equipaments per al benestar i la salut 
 
-Versió 13.05.2019 
 
 14
 
@@ -972,7 +959,6 @@ Versió 13.05.2019
 
 **02. Actuacions dels cossos de seguretat i protecció ciutadana** 2941 Al·legacions a denúncies de trànsit 2942 Atestats de trànsit de la policia local 
 
-Versió 13.05.2019 
 
 15
 
@@ -1006,7 +992,6 @@ Versió 13.05.2019
 
 2972 Registre d'armes 
 
-Versió 13.05.2019 
 
 16
 

@@ -31,43 +31,31 @@ Codi Segur de Verificació: e0588198-134c-44ed-a512-8880c7cd0fd2 Origen: Adminis
 
 <!-- pàgina 2 -->
 
-REFERÈNCIA: 9999-000011-2019 
 
-DOCUMENT ACTA_PLE 
 
 Codi Segur de Verificació: e0588198-134c-44ed-a512-8880c7cd0fd2 Origen: Administració Identificador document original: ES_L01081000_2019_4372554 Data d'impressió: 28/03/2019 16:22:33 Pàgina 2 de 5 
 
-ÓRGANO 
 
 AJUNTAMENT 9999-000011-2019 SIGNATURES 1.- CPISR-1 C MARIA GRÀCIA SERRATS PARETAS (Alcaldessa), 27/02/2019 12:03 
 
-2.- JOANA MARIA LLOR SERRA - DNI 46334458S (SIG) (Secretària - Interventora), 27/02/2019 13:25
 
 <!-- pàgina 3 -->
 
-REFERÈNCIA: 9999-000011-2019 
 
-DOCUMENT ACTA_PLE 
 
-AJUNTAMENT 
 
 Codi Segur de Verificació: e0588198-134c-44ed-a512-8880c7cd0fd2 Origen: Administració Identificador document original: ES_L01081000_2019_4372554 Data d'impressió: 28/03/2019 16:22:33 Pàgina 3 de 5 
 
-ÓRGANO 
 
 SIGNATURES 1.- CPISR-1 C MARIA GRÀCIA SERRATS PARETAS (Alcaldessa), 27/02/2019 12:03 
 
-2.- JOANA MARIA LLOR SERRA - DNI 46334458S (SIG) (Secretària - Interventora), 27/02/2019 13:25
 
 <!-- pàgina 4 -->
 
-REFERÈNCIA: 9999-000011-2019 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e0588198-134c-44ed-a512-8880c7cd0fd2 Origen: Administració Identificador document original: ES_L01081000_2019_4372554 Data d'impressió: 28/03/2019 16:22:33 Pàgina 4 de 5 
 
-AJUNTAMENT 
 
-ÓRGANO 
 
 SIGNATURES 
 
@@ -75,17 +63,13 @@ SIGNATURES
 
 <!-- pàgina 5 -->
 
-REFERÈNCIA: 9999-000011-2019 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e0588198-134c-44ed-a512-8880c7cd0fd2 Origen: Administració Identificador document original: ES_L01081000_2019_4372554 Data d'impressió: 28/03/2019 16:22:33 Pàgina 5 de 5 
 
-AJUNTAMENT 
 
-ÓRGANO 
 
 SIGNATURES 
 
 1.- CPISR-1 C MARIA GRÀCIA SERRATS PARETAS (Alcaldessa), 27/02/2019 12:03 
 
-2.- JOANA MARIA LLOR SERRA - DNI 46334458S (SIG) (Secretària - Interventora), 27/02/2019 13:25
 

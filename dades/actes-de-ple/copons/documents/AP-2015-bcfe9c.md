@@ -115,7 +115,6 @@ e Candidat: FRANCESC SALAMÉ I SABATER (JC-AM)
 
 <!-- pàgina 3 -->
 
-Ajuntament de Copons
 
 Els regidors assistents procedeixen a la votació. Un cop fet l'escrutini per la Mesa d'edat,
 dóna el resultat seguent:
@@ -203,7 +202,6 @@ govern.
 
 <!-- pàgina 5 -->
 
-Ajuntament de Copons
 
 Com he dit a l'inici del discurs, amb el nostre compromís i l'ajuda de tothom esperem ser
 dignes de la confiança dipositada a les urnes.

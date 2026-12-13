@@ -77,9 +77,7 @@ Pàgina 1
 <!-- pàgina 2 -->
 
 Diputació
-Barcelona
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 de la comarca del Berguedà, alhora que la seva escola Santa Margarida forma part de
@@ -126,17 +124,11 @@ Segon. - Àmbit d'aplicació territorial
 El present conveni formalitza la participació de l'alumnat del municipi de Gósol (província
 de Lleida) en el programa Anem al teatre a la comarca del Berguedà pel període 2020-
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Codi Segur de Verificació (CSV): Adreça de validació: https://seuelectronica.diba.cat
-Pàgina 2
 
 <!-- pàgina 3 -->
 
-Diputació
-Barcelona
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 2024. L'Ajuntament de Gósol es compromet a assumir totes i cadascuna de les
@@ -193,17 +185,11 @@ diferents nivells educatius.
 A més, s'ofereix a les escoles una guia didàctica de cada obra que es supervisa
 directament des de la Gerència d'Educació de la Diputació de Barcelona.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Codi Segur de Verificació (CSV): Adreça de validació: https://seuelectronica.diba.cat
-Pàgina 3
 
 <!-- pàgina 4 -->
 
-Diputació
-Barcelona
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 L'Anem al teatre pot programar sessions de Teatre i literatura, adreçades als alumnes
@@ -256,17 +242,11 @@ b) Les tasques principals de l'empresa contractista són les seguents:
 e La contractació i pagament de les companyies.
 e La contractació i pagament dels serveis derivats de l'activitat, com ara el lloguer
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Codi Segur de Verificació (CSV): Adreça de validació: https://seuelectronica.diba.cat
-Pàgina 4
 
 <!-- pàgina 5 -->
 
-Diputació
-Barcelona
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 de material tècnic, si s'escau.
@@ -326,17 +306,11 @@ docents, l'empresa contractista confirmarà al centre docent la seva inscripció
 el procediment de pagament de les entrades. L'empresa contractista donarà
 resposta a totes les sol:licituds dels centres docents.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Codi Segur de Verificació (CSV): Adreça de validació: https://seuelectronica.diba.cat
-Pàgina 5
 
 <!-- pàgina 6 -->
 
-Diputació
-Barcelona
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 El centre docent haurà d'efectuar el pagament de l'import de les entrades abans
@@ -385,17 +359,11 @@ La Diputació de Barcelona no tindrà en consideració per a la programació de 
 teatre els equipaments que no acompleixin les mesures legals vigents en matèria de
 seguretat, climatització i higiene.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
-Codi Segur de Verificació (CSV): Adreça de validació: https://seuelectronica.diba.cat
 
-Pàgina 6
 
 <!-- pàgina 7 -->
 
-Diputació
-Barcelona
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 Setè.- Preu d'entrada dels alumnes
@@ -444,17 +412,11 @@ manteniment del vveb)
 
 e Guies didàctiques.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Codi Segur de Verificació (CSV): Adreça de validació: https://seuelectronica.diba.cat
-Pàgina 7
 
 <!-- pàgina 8 -->
 
-Diputació
-Barcelona
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 A més, atenent a la disponibilitat pressupostària, la Diputació de Barcelona podrà
@@ -501,17 +463,11 @@ necessari.
 
 c) Participar econòmicament en el finançament del programa.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Codi Segur de Verificació (CSV): Adreça de validació: https://seuelectronica.diba.cat
-Pàgina 8
 
 <!-- pàgina 9 -->
 
-Diputació
-Barcelona
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 Onzè.- Compromisos de la Diputació de Barcelona
@@ -589,17 +545,11 @@ tres mesos.
 
 No es preveu la possibilitat de prorrogar el present conveni.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
-Codi Segur de Verificació (CSV): Adreça de validació: https://seuelectronica.diba.cat
 
-Pàgina 9
 
 <!-- pàgina 10 -->
 
-Diputació
-Barcelona
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 Tretzè.- Comissió de seguiment
@@ -646,17 +596,11 @@ de Barcelona establirà les mesures necessàries per compensar les quantitats no
 ingressades amb altres ajuts de qualsevol tipologia que l'ens hagi de rebre per part de
 la Diputació de Barcelona, sens perjudici del dret a resoldre/extingir el conveni.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Codi Segur de Verificació (CSV): Adreça de validació: https://seuelectronica.diba.cat
-Pàgina 10
 
 <!-- pàgina 11 -->
 
-Diputació
-Barcelona
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 Setzè.- Règim jurídic
@@ -684,15 +628,10 @@ PUIG - (AUT) : SG)
 (AUT) Fecha: 2021.03.31 (SIG) — Fecha: 2021.04.20
 11:47:00 40200 18:32:30 40200
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Codi Segur de Verificació (CSV): Adreça de validació: https://seuelectronica.diba.cat
-Pàgina 11
 
 <!-- pàgina 12 -->
 
-Diputació
-Barcelona
 
 Metadades del document
 
@@ -729,10 +668,8 @@ Adreça de validació
 
 https://seuelectronica.diba.cat
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
 Codi Segur de Verificació (CSV):
 
 Adreça de validació: https://seuelectronica.diba.cat
 
-Pàgina 12

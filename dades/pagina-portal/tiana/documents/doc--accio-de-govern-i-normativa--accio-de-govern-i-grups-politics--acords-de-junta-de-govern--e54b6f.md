@@ -42,7 +42,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL290420 
 
 Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és aprovat per unanimitat. 
 
@@ -67,7 +66,6 @@ Sentència del Jutjat Contenciós Administratiu núm. 8 de Barcelona de 22 d’a
 
 <!-- pàgina 3 -->
 
-JGL290420 
 
 - Exp. 924/20. Aprovar la següent factura reintegrable, expedida per ESG 2013 SL (CONDIS) i corresponent al subministrament de material alimentari destinat a la població en el context de la situació d’emergència sanitaris: 
 
@@ -89,7 +87,6 @@ JGL290420
 
 <!-- pàgina 4 -->
 
-JGL290420 
 
 - Autoritzar a càrrec de l’aplicació pressupostària 2310-48010 “Ajuts Socials”, una despesa de 142,61 euros per a ajut de menjador escolar. (Exp. 724/20) 
 
@@ -114,7 +111,6 @@ Autoritzar a XXXX, de conformitat amb l’informe emès per la Policia Local, la
 
 <!-- pàgina 5 -->
 
-JGL290420 
 
 # **Exp. 933/20** 
 
@@ -143,7 +139,6 @@ Atès l’informe de la regidoria d’educació, es disposa:
 
 <!-- pàgina 6 -->
 
-JGL290420 
 
 1.- Acceptar la donació efectuada a l’Ajuntament, per la persona que resta identificada a l’expedient, de cinc portable tablet computer model Lenovo TB-X606, (amb una valoració estimada de 945 euros ) destinades a les escoles públiques del municipi a fi de col·laborar en la tasca de seguiment de les classes online per part de l’alumnat , dins del context d’alarma sanitària produïda per la COVID-19. 
 

@@ -83,7 +83,6 @@ Aprovat per la majoria dels vots assistents
 3. Dins del termini previst han presentat oferta: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 CPISR-1 C Helena Masegosa Marin el dia 16/08/2018 a les 11:34:39 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 16/08/2018 a les 11:36:45
 ```
 
@@ -126,7 +125,6 @@ PRIMER-. Adjudicar el contracte de pavimentació i arranjament de la pista de Sa
 SEGON-. Condicionar la present adjudicació a la presentació per part de l' adjudicatari de la documentació justificativa que disposa efectivament dels mitjans que es compromet a 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 CPISR-1 C Helena Masegosa Marin el dia 16/08/2018 a les 11:34:39 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 16/08/2018 a les 11:36:45
 ```
 
@@ -163,7 +161,6 @@ Aprovat per la majoria dels vots assistents
 ### **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 CPISR-1 C Helena Masegosa Marin el dia 16/08/2018 a les 11:34:39 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 16/08/2018 a les 11:36:45
 ```
 
@@ -188,14 +185,12 @@ Secretari Interventor Alcalde President
 Helena Masegosa Marin Joaquin Vila Gisbert 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 CPISR-1 C Helena Masegosa Marin el dia 16/08/2018 a les 11:34:39 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 16/08/2018 a les 11:36:45
 ```
 
 <!-- pàgina 6 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 CPISR-1 C Helena Masegosa Marin el dia 16/08/2018 a les 11:34:39 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 16/08/2018 a les 11:36:45
 ```
 
@@ -266,7 +261,6 @@ En el BOE de 8 de novembre de 2014 es va publicar l’Ordre HAP/2082/2014, de 7 
 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 CPISR-1 C Eudald Aragones CHelenaMasegosaMasals el dia 11/05/2018 a les rin el dia 16/08/2018 a les 114:58:30:34:39 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 16/08/2018 a les 11:36:45
 ```
 
@@ -309,7 +303,6 @@ Segons els càlculs realitzats l’Ajuntament presenta en la liquidació de l’
 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 CPISR-1 C Eudald Aragones CHelenaHelenaMasegosaMasals el dia 11/05/2018 a les rin el dia 16/08/2018 a les 1rin el dia 16/08/2018 a les 114:58:30:34:39 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 16/08/2018 a les 11:36:45:34:39 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 16/08/2018 a les 11:36:45
 ```
 
@@ -359,7 +352,6 @@ Pel que fa al reconeixement d’ ingressos de capital, donada la seva naturalesa
 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 CPISR-1 C Eudald Aragones CHelenaMasegosaMasals el dia 11/05/2018 a les rin el dia 16/08/2018 a les 114:58:30:34:39 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 16/08/2018 a les 11:36:45
 ```
 
@@ -387,7 +379,6 @@ de no recurrents, observem una evolució erràtica en funció de les inversions 
 Els criteris utilitzats en les previsions de liquidació per l’exercici 2018, tenint en compte les dades històriques i el pressupost aprovat pel 2018, han estat els següents: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 CPISR-1 C Eudald Aragones CHelenaHelenaMasegosaMasals el dia 11/05/2018 a les rin el dia 16/08/2018 a les 1rin el dia 16/08/2018 a les 114:58:30:34:39 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 16/08/2018 a les 11:36:45:34:39 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 16/08/2018 a les 11:36:45
 ```
 
@@ -439,7 +430,6 @@ Capítol 1 : consignació del Pla de Tresoreria 2018 Capítol 2 : consignació p
 6 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 CPISR-1 C Eudald Aragones CHelenaMasegosaMasals el dia 11/05/2018 a les rin el dia 16/08/2018 a les 114:58:30:34:39 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 16/08/2018 a les 11:36:45
 ```
 
@@ -475,7 +465,6 @@ Capítol 1 : previsió liquidació 2018 amb un increment del 1%. Capítol 2 : pr
 7 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 CPISR-1 C Eudald Aragones CHelenaMasegosaMasals el dia 11/05/2018 a les rin el dia 16/08/2018 a les 114:58:30:34:39 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 16/08/2018 a les 11:36:45
 ```
 
@@ -518,7 +507,6 @@ CPISR-1 C Eudald Aragones CHelenaMasegosaMasals el dia 11/05/2018 a les rin el d
 8 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 CPISR-1 C Eudald Aragones CHelenaMasegosaMasals el dia 11/05/2018 a les rin el dia 16/08/2018 a les 114:58:30:34:39 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 16/08/2018 a les 11:36:45
 ```
 
@@ -545,7 +533,6 @@ L’aplicació de les mesures proposades en el PEF permetran complir amb l’obj
 9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 CPISR-1 C Eudald Aragones CHelenaMasegosaMasals el dia 11/05/2018 a les rin el dia 16/08/2018 a les 114:58:30:34:39 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 16/08/2018 a les 11:36:45
 ```
 
@@ -581,7 +568,6 @@ Tarragona, 11 de maig  de 2018
 10 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 CPISR-1 C Eudald Aragones CHelenaMasegosaMasals el dia 11/05/2018 a les rin el dia 16/08/2018 a les 114:58:30:34:39 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 16/08/2018 a les 11:36:45
 ```
 

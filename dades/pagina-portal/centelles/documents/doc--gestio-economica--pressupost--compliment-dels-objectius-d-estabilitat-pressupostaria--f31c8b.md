@@ -92,8 +92,6 @@ Drets reconeguts nets
 
 <!-- pàgina 2 -->
 
-ORGANISME AUTÒNOM LOCAL
-RESIDÈNCIA SANT GABRIEL
 C/ Fortià Solà, 6.. Tel. 8810026
 08540 CENTELLES
 
@@ -150,8 +148,6 @@ es dóna cap dels supòsits que a continuació es relacionen:
 
 <!-- pàgina 3 -->
 
-ORGANISME AUTÒNOM LOCAL
-RESIDÈNCIA SANT GABRIEL
 C/ Fortià Solà, 6.. Tel. 8810026
 08540 CENTELLES
 
@@ -209,8 +205,6 @@ Estalvi net
 
 <!-- pàgina 4 -->
 
-ORGANISME AUTÒNOM LOCAL
-RESIDÈNCIA SANT GABRIEL
 C/ Fortià Solà, 6. Tel. 8810026
 08540 CENTELLES
 

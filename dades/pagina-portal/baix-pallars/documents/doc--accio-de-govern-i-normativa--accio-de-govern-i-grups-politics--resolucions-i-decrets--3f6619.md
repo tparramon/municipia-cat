@@ -78,7 +78,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 i.- Totes les accions o les omissions que presumptament comportin vulneració de les
 determinacions contingudes en aquesta Llei, en el planejament urbanístic o en tes
@@ -153,7 +152,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 b) Suspendre provisionalment les obres que estiguin en curs d'execució.
 

@@ -84,13 +84,11 @@ Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del
 
 <!-- pàgina 3 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 330/2026. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts Socials”, una despesa de 12,55 euros a la Sra. A. C. T., amb NIE XXX3560XX en concepte ajut targeta transport  (Exp. 330/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 3095/2024. MODIFICACIÓ CONTRACTE CONSERGERIA LOT 2- CAMP DE FUTBOL** 
 
@@ -126,7 +124,6 @@ Segon. Aprovar i disposar la despesa a favor de l'adjudicatari amb càrrec a l'a
 
 Tercer. Notificar l’acord a l’empresa contractista. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 312/2026. DESPESA. CONTRACTACIÓ DE L'ANIMACIÓ FAMILIAR DE CARNESTOLTES** 
 
@@ -142,7 +139,6 @@ Tercer. Designar responsable del contracte a Mariona Sagués Pontacq, tècnica d
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220260000179. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 491/2026.DESPESA. LLOGUER DE LA TARIMA PER A LA FESTA DE CARNESTOLTES FAMILIAR** 
 
@@ -154,7 +150,6 @@ Tercer. Designar responsable del contracte a Mariona Sagués, tècnica de cultur
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220260000183. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 408/2026. DESPESA. CONTRACTACIÓ DE L'ESPECTACLE LIVE KARAOKE SHOW PER A LA FESTA DEL CARNESTOLTES** 
 
@@ -172,7 +167,6 @@ Tercer. Designar responsable del contracte a Mariona Sagués Pontacq, tècnica d
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220260000181. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 411/2026. DESPESA. CONTRACTACIÓ DEL MANTENIMENT DE LES 18 ALARMES INSTAL·LADES ALS EQUIPAMENTS MUNICIPALS** 
 
@@ -184,7 +178,6 @@ Tercer. Designar responsable del contracte al cap de la Policia Local, José Car
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-182. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 477/2026. DESPESA. RELACIÓ DE FACTURES** 
 
@@ -194,7 +187,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 7 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 476/2026. DESPESA. RELACIÓ DE FACTURES** 
 
@@ -206,7 +198,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2026-11 comprensiva de 16 fulls per un import de  282.938,85 euros en els termes que consten a l’informe d’intervenció (Exp. 476/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 3618/2025. PROCEDIMENT DE MUTACIÓ DEL DOMINI PÚBLIC DE LA FINCA DEL C. CALS FRARES, 29-33** 
 
@@ -214,7 +205,6 @@ Primer. Iniciar el procediment de mutació del domini públic, per alteració su
 
 Segon. Sotmetre l’expedient a informació pública per un termini de quinze dies, mitjançant els anuncis corresponents al BOPB, al tauler d’edictes i al portal web municipal. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **12.- EXPEDIENT 4059/2025. LLICÈNCIA DE PRIMERA OCUPACIÓ DE DOS** 
 
@@ -234,7 +224,6 @@ S’aprova la següent liquidació:
 
 - Taxa llicències urbanístiques: 0,65 €/m2 x 3.943,50 m2 = 2.563,27 euros. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- EXPEDIENT 172/2026. RENÚNCIA DE LA LLICÈNCIA PER LA TALA D'UN ARBRE AL C. NEUS CATALÀ, XX** 
 
@@ -244,7 +233,6 @@ Modificar la liquidació tributària núm. LT 35433, amb els següents efectes:
 
 - Liquidació definitiva limitada a la taxa per expedició de llicències urbanístiques, amb un import de 19,90 €. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 350/2026. LLICÈNCIA PER LA TALA DE 2 PINS A LA RIERA DE TIANA, XX** 
 
@@ -264,7 +252,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **15.EXPEDIENT 591/2023. SUBVENCIONS PER CONCURRÈNCIA COMPETITIVA 2023** 
 
@@ -280,7 +267,6 @@ Un cop presentada i comprovada la documentació justificativa, es procedirà a l
 
 Tercer.- Notificar la present resolució a les entitats beneficiàries. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.EXPEDIENT 1302/2024. SUBVENCIONS PER CONCURRÈNCIA COMPETITIVA 2024** 
 
@@ -296,7 +282,6 @@ Un cop presentada i comprovada la documentació justificativa, es procedirà a l
 
 Tercer.- Notificar la present resolució a les entitats beneficiàries. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **17.EXPEDIENT 1736/2025. SUBVENCIONS PER CONCURRÈNCIA COMPETITIVA 2025** 
 
@@ -312,7 +297,6 @@ Un cop presentada i comprovada la documentació justificativa, es procedirà a l
 
 Tercer.- Notificar la present resolució a les entitats beneficiàries. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **18.- EXPEDIENT 656/2025. CONTRACTACIONS. APROVACIÓ EXPEDIENT OBRES MILLORA I ADEQUACIÓ DEL PORXAT AAVV VIRREINA** 
 
@@ -356,7 +340,6 @@ Tercer. Aprovar la despesa per fer front al contracte, per import de 59.000,00 e
 
 Quart. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament de Tiana en la forma prevista a l'article 135 de la LCSP per a que en el termini de vint (20) dies naturals es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **19.- TEMES SOBREVINGUTS** 
 

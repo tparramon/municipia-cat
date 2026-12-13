@@ -72,7 +72,6 @@ Segon. Notificar la present proposta definitiva de resolució a la persona inter
 
 Així mateix, s’adverteix a la persona interessada de la possibilitat de reconèixer la seva responsabilitat i fer el pagament de manera voluntària, fet que implicarà una reducció del 20% sobre l’import de la sanció, per cadascun dels conceptes, que poden ser acumulables (40%), d’acord amb l’article 85 de la Llei 39/2015, d’1 d’octubre, de procediment administratiu comú de les administracions públiques. En aquest cas, la quantia de la multa ascendeix a un total de 40,00€ (quaranta euros). 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -103,7 +102,6 @@ Segon. Notificar la present proposta definitiva de resolució a la persona inter
 
 Així mateix, s’adverteix a la persona interessada de la possibilitat de reconèixer la seva responsabilitat i fer el pagament de manera voluntària, fet que implicarà una reducció del 20% sobre l’import de la sanció, per cadascun dels conceptes, que poden ser acumulables (40%), d’acord amb l’article 85 de la Llei 39/2015, d’1 d’octubre, de procediment administratiu comú de les administracions públiques. En aquest cas, la quantia de la multa ascendeix a un total de 40,00€ (quaranta euros). 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -136,7 +134,6 @@ Vistos els anteriors antecedents i fonaments jurídics i la resta de normes de g
 
 **Primer:** _Desestimar_ l’al·legació formulada pel senyor B. en relació a la denúncia núm. 810224271 formulada pel procediment sancionador seguit contra ell en data 12 de setembre de 2021, d’acord amb l’informe emès pels serveis de vigilància municipal 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -144,7 +141,6 @@ on es manifesta que no s’accepta l’al·legació sobre la denúncia amb núm.
 
 **Segon:** Traslladar aquest acord a l’ORGT multes, perquè procedeixin a la notificació de la resolució a la persona interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -177,7 +173,6 @@ I. Construccions, obres (3% pressupost, bonificació 95%): ................... 2
 
 _Es sol·licita llicència d’obres per a la instal·lació solar fotovoltaica de 13,30kWp en panells fotovoltaics sobre la coberta d’un edifici existent a l’emplaçament de referència, destinat a magatzem d’eines agrícoles de la finca de referència, edifici en Sòl no urbanitzable, i sol·licitud de bonificació de les taxes de l’ICIO. Superfície ocupada per a la instal·lació de 65,63m2. Indica la memòria que “Segons l'estudi previ realitzat, es_ 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -205,7 +200,6 @@ _a) Memòria justificativa de l’actuació i la seva finalitat, amb el grau de 
 
 _b) Plànols a escala adequada relatius a l’emplaçament i la situació precisos de la finca o finques on es projecta l’actuació, amb indicació de la seva referència_ 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -235,7 +229,6 @@ _En aquest sentit s’aporta còpia de la llicència d’obres per a la construc
 
 Aquesta llicència d’obres caducarà si en finir qualsevol dels terminis assenyalats no s’han començat o acabat les obres. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 9 -->
 
@@ -263,7 +256,6 @@ En el cas que s’hagués d’ocupar la via pública, caldrà prèviament sol·l
 
 Caldrà retirar, en el termini de 7 dies després d’acabada l’obra, els materials sobrants, les bastides, les tanques i les barreres. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 10 -->
 
@@ -275,5 +267,4 @@ Caldrà realitzar les obres sota la direcció facultativa. La renúncia o l’ab
 
 El serveis tècnics municipals podran examinar si les obres o les instal·lacions realitzades s’ajusten a la llicència concedida i en cas que no sigui així, s’incoarà el corresponent expedient de disciplina urbanística. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 

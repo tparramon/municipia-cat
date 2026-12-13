@@ -75,10 +75,7 @@ Canina de la Conca S.L.
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT
 
-DE
-VALLCLARA
 
 CONCA DE BARBERA
 
@@ -128,9 +125,6 @@ electrònics i online, i per això, l'ordinador ha de disposar, de molts aplicat
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT
-DE
-VALLCLARA
 
 CONCA DE BARBERÀ
 
@@ -180,9 +174,6 @@ pagament de factures
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT
-DE
-VALLCLARA
 
 CONCA DE BARBERA
 
@@ -300,10 +291,7 @@ cartells.
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT
 
-DE
-VALLCLARA
 CONCA DE BARBERA
 
 60/2012 1 Eleccions al Parlament. Reserva com a locals 05/10/2012
@@ -362,9 +350,6 @@ pagament de factures
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT
-DE
-VALLCLARA
 
 CONCA DE BARBERÀ
 
@@ -416,9 +401,6 @@ de la Diputació de Tarragona."
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT
-DE
-VALLCLARA
 
 CONCA DE BARBERÀ
 No havent res més a dir, s'aprova per unanimitat el calendari fiscal per l'exercici
@@ -460,10 +442,7 @@ dels corresponents organismes i empreses que l'integren, és el seguent:
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT
-DE
 
-VALLCLARA
 CONCA DE BARBERA
 
 u lDespeses béns corrents i serveis 85.555,00 € L) impostos indirectes 4 000,00 €
@@ -517,8 +496,6 @@ AJUNTA
 
 MENT
 
-DE
-VALLCLARA
 PARTIDA DENOMINACIÓ l CONSIGNACIOJFONS PROPIS oci pea I RE
 gentils Teulada capella Sant 50.000,00 € 30.000,00 € LE 20.000,00 €
 se Comptadors enllumenat 12 000,00 € 800,00 € SE 11.400,00 €
@@ -557,9 +534,6 @@ reguladora de les hisendes locals."
 ,
 
 Ne)
-AJUNTAMENT
-DE
-VALLCLARA
 
 CONCA DE BARBERÀ
 No havent res més a dir al respecte, s'aprova per majoria absoluta els
@@ -608,9 +582,6 @@ en representació d'aquesta corporació local.
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT
-DE
-VALLCLARA
 
 CONCA DE BARBERA
 
@@ -661,9 +632,6 @@ continguts, així com a tota la comunitat educativa, per tal que
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT
-DE
-VALLCLARA
 
 CONCA DE BARBERÀ
 continui aplicant-lo en el dia a dia, sense atendre aquestes sentències
@@ -715,10 +683,7 @@ refós de la Llei de Contractes del Sector Públic.
 <!-- pàgina 13 -->
 
 A
-AJUNTAMENT
 
-DE
-VALLCLARA
 
 CONCA DE BARBERÀ
 El Text Refós de la Llei municipal i de règim local de Catalunya de 28 d'abril

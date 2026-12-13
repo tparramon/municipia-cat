@@ -78,7 +78,6 @@ TERCER. Actuacions i obligacions de l'Ajuntament de Tiana L'Ajuntament de Tiana 
 
 1.- LAFA de l'Escola Municipal de Música ¡ Dansa de Tiana es compromet a participar en projectes que tinguin com a objecte l'educació ¡ la formació adrecada a l'alumnat, als docents, a les famílies ¡ a la comunitat educativa en general. 
 
-Ajuntament de Tiana Placa de la Vila, 1 08391 Tiana(Barcelona)Tel. 933955011 mail: tianaOtiana.cat web: http://www.tiana.cat
 
 <!-- pàgina 3 -->
 
@@ -105,7 +104,6 @@ Es realitzará un primer pagament del 70% a la signatura del conveni ¡ el 30% r
 
 1.- Justificació económica. El termini per presentar el compte justificatiu de la subvenció será el 31 de gener de 2027 Aquesta justificació económica ha de ser pel mateix import económic, com a mínim, del lliurat per l'Ajuntament de Tiana, es a dir, de 2.000 euros. 
 
-Ajuntament de Tiana Placa de la Vila, 1 08391 Tiana(Barcelona)Tel. 933955011 mail: tianaOtiana.cat web: http://www.tiana.cat
 
 <!-- pàgina 4 -->
 
@@ -151,5 +149,4 @@ Sra. Eva Serés Salas
 
 El secretari 
 
-Ajuntament de Tiana Placa de la Vila, 1 08391 Tiana(Barcelona)Tel. 933955011 mail: tianaOtiana.cat web: http://www.tiana.cat
 

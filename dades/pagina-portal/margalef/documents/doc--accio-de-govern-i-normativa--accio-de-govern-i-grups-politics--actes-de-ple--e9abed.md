@@ -80,7 +80,6 @@ Helena Masegosa Marin - DNI ** (TCAT) el dia 22/02/2024 a les 09:31:15 i ALEX VI
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/02/2024 a les 09:31:15 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 23/02/2024 a les 10:06:13
 ```
 
@@ -115,7 +114,6 @@ Per la Intervenció municipal,  s’ha emès informe en relació amb al proposta
 ## **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/02/2024 a les 09:31:15 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 23/02/2024 a les 10:06:13
 ```
 
@@ -148,7 +146,6 @@ La massa salarial aprovada serà publicada a la seu electrònica de la corporaci
 **Segon.** Per calcular la massa salarial de l'any 2024 s'ha tingut en compte, com a criteris orientadors, els establerts per autoritzar la massa salarial del personal laboral del sector públic de la Generalitat de Catalunya i l'Ordre HAP/1057/2013, de 10 de juny, per la qual es determina la forma, l'abast i els efectes del procediment d'autorització de la massa salarial que regula l'article 27.tres de la Llei 17/2012, de 27 de desembre, de pressupostos generals de l'Estat per 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/02/2024 a les 09:31:15 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 23/02/2024 a les 10:06:13
 ```
 
@@ -173,7 +170,6 @@ En aquest sentit l’art. 98.Dos indica que en l’any 2023, les retribucions de
 **Cinquè.** Encara que no es digui expressament, aquesta aprovació s’ha de considerar de competència del Ple atesa la seva directa vinculació al Pressupost anual i a la plantilla de personal, l’aprovació de les quals correspon a aquest òrgan municipal d’acord amb els articles 22.2.e) de la Llei 7/1985, de 2 d’abril, de bases de règim local, l’art. 52.2.f) del Text refós de la 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/02/2024 a les 09:31:15 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 23/02/2024 a les 10:06:13
 ```
 
@@ -212,7 +208,6 @@ Mitjançant Acord de Ple de data 21/08/2023 es va aprovar per majoria de vots l'
 En data 28/09/2023 es va fer pública l'exposició dels documents per tal que poguessin ser consultats i al mateix temps s'hi poguessin presentar les reclamacions que s'estimin convenients. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/02/2024 a les 09:31:15 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 23/02/2024 a les 10:06:13
 ```
 
@@ -249,7 +244,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/02/2024 a les 09:31:15 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 23/02/2024 a les 10:06:13
 ```
 
@@ -261,7 +255,6 @@ Helena Masegosa Marin - DNI ** (TCAT) el dia 22/02/2024 a les 09:31:15 i ALEX VI
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 22/02/2024 a les 09:31:15 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 23/02/2024 a les 10:06:13
 ```
 

@@ -72,7 +72,6 @@ P1714800H - c. Maj«, 2 -17178 Les Preses- Tel. 972 69 32 32 - Fax. _9n_ 69 34 3
 
 ORGNI • ftEFeRENaA. SECRETARIA GENERAL 1 NTERVENCIO l2753-000001-2020 
 
-DEC """""'""' 
 
 Codi Segur de Verificació: 1 cf9e94f-11644cac-922c--· - · - · Origen: Administració ldentificadordocumeotoriginal: ES L01081000 2020 8514610 Data d'impressió: 1110112021 10:4336 - - Pagina 1 de3 
 
@@ -118,7 +117,6 @@ P1714800H- C. Major, 2 -17178les Preses- Tel. 972 69 32 32- Fax. 972 69 34 34- i
 
 ftEFeRENaA. l2753-000001-2020 
 
-DEC """""'""' 
 
 ORGNI • SECRETARIA GENERAL 1 NTERVENCIO 
 
@@ -166,7 +164,6 @@ P1714800H- C. Major, 2 -17178les Preses- Tel. 972 69 32 32- Fax.. 972 69 34 34- 
 
 <!-- pàgina 4 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 2753-000001-2020 
 
@@ -378,7 +375,6 @@ P1714800H - C. Major, 2- 17178Les Preses - Tel. _9n_ 69 32 32- Fax.. 972 69 34 3
 
 ftEFeRENaA. l2769-000001-2020 
 
-DEC """""'""' 
 
 ORGNI • SECRETARIA GENERAL 1 NTERVENCIO 
 
@@ -438,7 +434,6 @@ d'obertura del bar-restaurant ubicat a l'estació de Codella el día 12 de juny 
 
 <!-- pàgina 9 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 2769-000001-2020 
 
@@ -476,7 +471,6 @@ P1714800H - C. Major, 2 - 17178 Les Preses- Tel. _9n_ 69 32 32- Fax.. 972 69 34 
 
 <!-- pàgina 10 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 3067-000001-2020 
 
@@ -534,7 +528,6 @@ P1714800H - C. Major, 2- 17178Les Preses - Tel. _9n_ 69 32 32- Fax.. 972 69 34 3
 
 <!-- pàgina 11 -->
 
-DEC """""'""' 
 
 ORGNI • SECRETARIA GENERAL 1 NTERVENCIO 
 
@@ -590,7 +583,6 @@ P1714800H. C. Major, 2- 17178Les Preses- Tel. _9n_ 69 32 32- Fax.. 972 69 34 34-
 
 ftEFeRENaA. l3067-000001-2020 
 
-DEC """""'""' 
 
 ORGNI • SECRETARIA GENERAL 1 NTERVENCIO 
 
@@ -682,7 +674,6 @@ P1714800H - C. Major, 2- 17178Les Preses - Tel. _9n_ 69 32 32- Fax.. 972 69 34 3
 
 <!-- pàgina 14 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 1046-00000&-2020 ...... llJIIES 1.- TCAT P Pere Vila Frigola - DNI •· - · - ·• (Alcalde), 05106/2020 14:34 2.GENESYS. 2020DECR000029 0510612020 
 
@@ -746,7 +737,6 @@ P1714800H- C. Major, 2- 17178 Les Preses - Tel. 972 69 32 32 - Fax. 972 69 34 34
 
 <!-- pàgina 15 -->
 
-DEC """""'""' 
 
 ORGNI • SECRETARIA GENERAL 1 NTERVENCIO 
 

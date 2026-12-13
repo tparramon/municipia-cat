@@ -97,7 +97,6 @@ Atorgament: Les llicències s’atorgaran mitjançant concurs públic entre tots
 
 Sistema: Se subjectarà als principis d’objectivitat, publicitat i concurrència. 
 
-Reglament_horts_municipals 
 
 10/10/2014
 
@@ -143,7 +142,6 @@ a. Un cop assignades les parcel·les segons el sorteig, no s’admeten canvis de
 
 - g. Les portes d’accés general s’han de tancar cada cop que s’entra o surt del recinte d’horts. Restarà prohibit entrar i/o circular per l’interior de l’hort amb vehicles a motor. 
 
-Reglament_horts_municipals 
 
 10/10/2014
 
@@ -183,7 +181,6 @@ Reglament_horts_municipals
 
 - x. En cap cas podrà néixer per als usuaris cap tipus de dret a ser indemnitzat per cap concepte, ni de millora aportada a la parcel·la, ni per pèrdua de conreus, ni per d’altres incidències que poguessin derivar-se de l’autorització d’ús de la parcel·la. L’únic supòsit en que naixerà el dret 
 
-Reglament_horts_municipals 
 
 10/10/2014
 
@@ -225,7 +222,6 @@ L’Ajuntament de Santa Maria de Palautordera no es farà responsable dels robat
 
 ## **Disposició final primera** 
 
-Reglament_horts_municipals 
 
 10/10/2014
 
@@ -235,7 +231,6 @@ L’òrgan competent per a la selecció dels usuaris de les llicències d’ocup
 
 Aquest reglament s’ha aprovat definitivament al no presentar-se al·legacions a l’acord d’aprovació inicial pres en sessió plenària de data 31 de juliol de 2014, i s’ha publicat el text íntegre en el BOP de data 3 d’octubre de 2014. 
 
-Reglament_horts_municipals 
 
 10/10/2014
 
@@ -251,7 +246,6 @@ El compareixent reconeix el dret de propietat de l'Ajuntament de Santa Maria de 
 
 ................................................................................., ........ d .............................................. de 20.... Per part de l'ajuntament Per part de l’adjudicatari 
 
-Reglament_horts_municipals 
 
 10/10/2014
 
@@ -271,7 +265,6 @@ I per a que així consti realitzo la present declaració.
 
 Signat 
 
-Reglament_horts_municipals 
 
 10/10/2014
 

@@ -135,7 +135,6 @@ L’assistència tècnica comprèn les següents funcions generals en l’àmbit
 
 - Atenció a consultes. 
 
-3 de 11
 
 <!-- pàgina 4 -->
 
@@ -163,7 +162,6 @@ Es designarà un tècnic concret per a la prestació del servei a l’Ajuntament
 
 No obstant això, la persona concreta assignada a cada Ajuntament podrà modificar-se, tenint en compte les necessitats de gestió i organització del Servei, que ha de poder donar cobertura a tots els municipis, alhora que gestionar i optimitzar els recursos propis. Possibles altes o baixes de personal, modificacions en els temps necessaris de dedicació dels municipis, noves 
 
-4 de 11
 
 <!-- pàgina 5 -->
 
@@ -191,7 +189,6 @@ La possibilitat de dedicar aquests recursos dependrà de què en l’equip confo
 
 Aquestes tasques addicionals es prestaran des de les dependències del Consell Comarcal, tot i que podran requerir visites o reunions in situ en funció del tipus de feina o projecte a realitzar. En tot moment, la persona encarregada 
 
-5 de 11
 
 <!-- pàgina 6 -->
 
@@ -226,7 +223,6 @@ L’aportació municipal es farà efectiva semestralment contra liquidació de l
 
 Si es dona la circumstància de períodes en els quals el Consell Comarcal no hagi pogut atendre al servei, d’acord al pacte cinquè, aquests no seran liquidats, o seran liquidats proporcionalment a la dedicació prestada, si escau. 
 
-6 de 11
 
 <!-- pàgina 7 -->
 
@@ -252,7 +248,6 @@ En qualsevol moment abans de la finalització del termini de vigència les parts
 
 Les parts s’obliguen al compliment de tot allò que estableix la Llei orgànica 3/2018, de 5 de de desembre, de protecció de dades personals i garantia dels drets digitals i el Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d’abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d’aquestes dades i per la qual es deroga la Directica 94/46/CE (Reglament general de protecció de dades). 
 
-7 de 11
 
 <!-- pàgina 8 -->
 
@@ -276,7 +271,6 @@ El conveni s’ha d’inscriure en el Registre de convenis de col·laboració i 
 
 En cas que durant el període de vigència qualsevol de les parts vulgui renunciar als objectius d’aquest conveni podrà fer-ho mitjançant un escrit adreçat a l’altra part signatària, que, en el termini màxim de dos mesos, adoptarà l’acord pertinent per tal de deixar sense efecte el conveni. Si la renúncia és formulada per l’Ajuntament, la seva efectivitat es produirà al finalitzar l’any natural, el que suposarà l’assumpció dels costos fins al 31 de desembre de l’any en que es sol·licita la renúncia. 
 
-8 de 11
 
 <!-- pàgina 9 -->
 
@@ -302,10 +296,8 @@ El present conveni queda fora de l'àmbit d'aplicació de la Llei 9/2017, de 8 d
 
 Les parts es comprometen a intentar resoldre de bona fe, en el si de la Comissió de Seguiment, qualsevol diferència que sobre la interpretació de present conveni pugui sorgir. En defecte d'això, seran competents per a conèixer de les qüestions litigioses els òrgans jurisdiccionals de l'ordre contenciós-administratiu, conforme a l'article 14 de la Llei 29/1998, de 13 de juliol, reguladora de la Jurisdicció contenciós-administrativa. 
 
-9 de 11
 
 <!-- pàgina 10 -->
 
 I en prova de conformitat i d’acceptació, totes les parts signen digitalment aquest conveni, i entrarà en vigor a la data de la darrera signatura. 
 
-10 de 11

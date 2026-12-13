@@ -51,7 +51,6 @@ L’article 36 de la Llei Orgànica 3/2018, de 5 de desembre, de Protecció de D
 
 DOCUMENT DEC Codi Segur de Verificació: 67ebff09-c4cd-419a <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_19818233 Data d'impressió: 07/12/2022 12:24 55 Pàgina 2 de 2 
 
-EXPEDIENT X2022000251 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 25/11/2022 10 57 2.- Ajuntament de les Preses. 2022DECR000084 25/11/2022 
 
@@ -164,7 +163,6 @@ AJUNTAMENT DE LES PRESES
 
 DOCUMENT DEC 
 
-EXPEDIENT X2021000538 
 
 Codi Segur de Verificació: 928b576b-3f8e-4c5b-908e Origen: Administració Identificador document original: ES_L01081000_2022_19803276 Data d'impressió: 07/12/2022 12:24 55 Pàgina 2 de 3 
 
@@ -209,7 +207,6 @@ Aquests documents poden ser substituïts per una autorització en favor de l’�
 
 DOCUMENT DEC 
 
-EXPEDIENT X2021000538 
 
 Codi Segur de Verificació: 928b576b-3f8e-4c5b-908e SIGNATURES Origen: Administració 1.- Pere Vila Frigola (TCAT) (Alcalde), 24/11/2022 14:18 Identificador document original: ES_L01081000_2022_19803276 2.- Ajuntament de les Preses. 2022DECR000083 24/11/2022 Data d'impressió: 07/12/2022 12:24 55 Pàgina 3 de 3 
 
@@ -226,7 +223,6 @@ Les Preses, a la data de la signatura electrònica.
 
 DOCUMENT DEC Codi Segur de Verificació: 5cc96666-eba4-4fde-b753 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022 <mark>_</mark> Data d'impressió: 07/12/2022 12:24 56 Pàgina 1 de 8 
 
-EXPEDIENT X2021000758 
 
 ÒRGAN CONTRACTACIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/11/2022 14:47 2.- Ajuntament de les Preses. 2022DECR000082 19/11/2022 
 
@@ -263,7 +259,6 @@ _Les parts es reconeixen la capacitat legal per formalitzar aquest document i ac
 
 DOCUMENT DEC Codi Segur de Verificació: 5cc96666-eba4-4fde-b753 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_19704715 Data d'impressió: 07/12/2022 12:24 56 Pàgina 2 de 8 
 
-EXPEDIENT X2021000758 
 
 SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/11/2022 14:47 2.- Ajuntament de les Preses. 2022DECR000082 19/11/2022 
 
@@ -296,7 +291,6 @@ _VIII. Que per la seva part, l’Ajuntament de les Preses va mostrar la seva vol
 
 DOCUMENT DEC Codi Segur de Verificació: 5cc96666-eba4-4fde-b753 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_19704715 Data d'impressió: 07/12/2022 12:24 56 Pàgina 3 de 8 
 
-EXPEDIENT X2021000758 
 
 SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/11/2022 14:47 2.- Ajuntament de les Preses. 2022DECR000082 19/11/2022 
 
@@ -342,7 +336,6 @@ _I d’altra banda, també constitueix l’objecte d’aquest conveni regular le
 
 DOCUMENT DEC Codi Segur de Verificació: 5cc96666-eba4-4fde-b753 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022 <mark>_</mark> Data d'impressió: 07/12/2022 12:24 56 Pàgina 4 de 8 
 
-EXPEDIENT X2021000758 
 
 SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/11/2022 14:47 2.- Ajuntament de les Preses. 2022DECR000082 19/11/2022 
 
@@ -385,7 +378,6 @@ _1.5    En matèria de contractació pública, acatar el que disposa la normativ
 
 DOCUMENT DEC Codi Segur de Verificació: 5cc96666-eba4-4fde-b753 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_19704715 Data d'impressió: 07/12/2022 12:24 56 Pàgina 5 de 8 
 
-EXPEDIENT X2021000758 
 
 SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/11/2022 14:47 2.- Ajuntament de les Preses. 2022DECR000082 19/11/2022 
 
@@ -420,7 +412,6 @@ _L’equip tècnic haurà d’actuar d’acord amb les directrius, recomanacions
 
 DOCUMENT DEC Codi Segur de Verificació: 5cc96666-eba4-4fde-b753 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_19704715 Data d'impressió: 07/12/2022 12:24 56 Pàgina 6 de 8 
 
-EXPEDIENT X2021000758 
 
 SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/11/2022 14:47 2.- Ajuntament de les Preses. 2022DECR000082 19/11/2022 
 
@@ -465,7 +456,6 @@ _La comissió o, en el seu defecte, el responsable del mecanisme de seguiment, v
 
 DOCUMENT DEC Codi Segur de Verificació: 5cc96666-eba4-4fde-b753 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_19704715 Data d'impressió: 07/12/2022 12:24 56 Pàgina 7 de 8 
 
-EXPEDIENT X2021000758 
 
 SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/11/2022 14:47 2.- Ajuntament de les Preses. 2022DECR000082 19/11/2022 
 
@@ -514,7 +504,6 @@ _Atès l’interès de l’Ajuntament en poder executar les obres subvencionades
 
 DOCUMENT DEC Codi Segur de Verificació: 5cc96666-eba4-4fde <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_19704715 Data d'impressió: 07/12/2022 12:24 56 Pàgina 8 de 8 
 
-EXPEDIENT X2021000758 
 
 ÒRGAN CONTRACTACIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/11/2022 14:47 2.- Ajuntament de les Preses. 2022DECR000082 19/11/2022 
 
@@ -537,7 +526,6 @@ Signat electrònicament,
 
 DOCUMENT DEC Codi Segur de Verificació: 4d2d8d1a-0fa3-4e2b-9d04 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_19719850 Data d'impressió: 07/12/2022 12:24 56 Pàgina 1 de 2 
 
-EXPEDIENT X2022000912 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 18/11/2022 13 21 2.- Ajuntament de les Preses. 2022DECR000081 18/11/2022 
 
@@ -586,7 +574,6 @@ Ajuntament de les Preses Unir-se a la reunió Zoom <u>https://localretcat.zoom.u
 
 DOCUMENT DEC Codi Segur de Verificació: 4d2d8d1a-0fa3-4e2b-9d04 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_19719850 Data d'impressió: 07/12/2022 12:24 56 Pàgina 2 de 2 
 
-EXPEDIENT X2022000912 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 18/11/2022 13 21 2.- Ajuntament de les Preses. 2022DECR000081 18/11/2022 
 
@@ -603,7 +590,6 @@ Signat electrònicament,
 
 DOCUMENT DEC 
 
-EXPEDIENT X2022000670 
 
 Codi Segur de Verificació: 26d77b03-3ed5-472e-ab37 SIGNATURES Origen: Administració 1.- Pere Vila Frigola (TCAT) (Alcalde), 17/11/2022 16 20 Identificador document original: ES_L01081000_2022_19687791 2.- Ajuntament de les Preses. 2022DECR000080 17/11/2022 Data d'impressió: 07/12/2022 12:24 58 Pàgina 1 de 3 
 
@@ -640,7 +626,6 @@ DEDRETO:
 
 DOCUMENT DEC 
 
-EXPEDIENT X2022000670 
 
 Codi Segur de Verificació: 26d77b03-3ed5-472e-ab37 SIGNATURES Origen: Administració 1.- Pere Vila Frigola (TCAT) (Alcalde), 17/11/2022 16 20 Identificador document original: ES_L01081000_2022_19687791 2.- Ajuntament de les Preses. 2022DECR000080 17/11/2022 Data d'impressió: 07/12/2022 12:24 58 Pàgina 2 de 3 
 
@@ -659,7 +644,6 @@ Pere Vila Frigola ALCALDE
 
 DOCUMENT DEC 
 
-EXPEDIENT X2022000670 
 
 Codi Segur de Verificació: 26d77b03-3ed5-472e-ab37 SIGNATURES Origen: Administració 1.- Pere Vila Frigola (TCAT) (Alcalde), 17/11/2022 16 20 Identificador document original: ES_L01081000_2022_19687791 2.- Ajuntament de les Preses. 2022DECR000080 17/11/2022 Data d'impressió: 07/12/2022 12:24 58 Pàgina 3 de 3 
 
@@ -670,7 +654,6 @@ Signat electrònicament.
 
 DOCUMENT DEC Codi Segur de Verificació: 7ad858b3-d68f-40bc-a8ce <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_19601916 Data d'impressió: 07/12/2022 12:24 58 Pàgina 1 de 1 
 
-EXPEDIENT X2022000900 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 11/11/2022 13 06 2.- Ajuntament de les Preses. 2022DECR000079 11/11/2022 
 
@@ -723,7 +706,6 @@ Signat electrònicament,
 
 DOCUMENT DEC Codi Segur de Verificació: f5dabd04-2912-47e9-a859 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_19563450 Data d'impressió: 07/12/2022 12:24 58 Pàgina 1 de 1 
 
-EXPEDIENT X2022000892 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 09/11/2022 12:17 2.- Ajuntament de les Preses. 2022DECR000078 09/11/2022 
 
@@ -754,7 +736,6 @@ D’acord amb els fets exposats, aquesta Alcaldia resol:
 
 <!-- pàgina 21 -->
 
-EXPEDIENT X2022000880 
 
 DOCUMENT ÒRGAN DEC SECRETARIA GENERAL I INTERVENCIÓ Codi Segur de Verificació: 4b313d96-5405-451b-9697 SIGNATURES Origen: Administració 1.- Pere Vila Frigola (TCAT) (Alcalde), 04/11/2022 12 34 Identificador document original: ES_L01081000_2022_19503390 2.- Ajuntament de les Preses. 2022DECR000077 04/11/2022 Data d'impressió: 07/12/2022 12:25 00 Pàgina 1 de 2 
 
@@ -807,7 +788,6 @@ Unir-se a la reunió Zoom
 
 DOCUMENT DEC 
 
-EXPEDIENT X2022000880 
 
 Codi Segur de Verificació: 4b313d96-5405-451b-9697 SIGNATURES Origen: Administració 1.- Pere Vila Frigola (TCAT) (Alcalde), 04/11/2022 12 34 Identificador document original: ES_L01081000_2022_19503390 2.- Ajuntament de les Preses. 2022DECR000077 04/11/2022 Data d'impressió: 07/12/2022 12:25 00 Pàgina 2 de 2 
 
@@ -822,7 +802,6 @@ Signat electrònicament,
 
 DOCUMENT DEC Codi Segur de Verificació: b7e44238-0f30-4f86-81a4 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_19480455 Data d'impressió: 07/12/2022 12:25 00 Pàgina 1 de 2 
 
-EXPEDIENT X2022000050 
 
 
 **Núm. de Decret i Data: 2022DECR000076 03/11/2022** 
@@ -863,7 +842,6 @@ D’acord amb els fets exposats, aquesta Alcaldia resol:
 
 DOCUMENT DEC Codi Segur de Verificació: b7e44238-0f30-4f86-81a4 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_19480455 Data d'impressió: 07/12/2022 12:25 00 Pàgina 2 de 2 
 
-EXPEDIENT X2022000050 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 03/11/2022 13 05 2.- Ajuntament de les Preses. 2022DECR000076 03/11/2022 
 

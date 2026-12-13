@@ -89,9 +89,7 @@ Tampoc estan subjectes els següents:
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 <mark>de la Llei del sòl i rehabilitació urbana, aprovat per Reial decret legislatiu 7/2015, de 30 d'octubre. No obstant això, si el valor de les parcel•les adjudicades a un propietari excedeix del que proporcionalment correspon als terrenys aportats pel mateix, l'excés d'adjudicació si estarà subjecte a aquest Impost.</mark> 
 
@@ -117,9 +115,7 @@ d’ **URÚS**
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 <mark>Fons de Reestructuració Ordenada Bancària (FROB) als Fons, previst en l'apartat 10 de la disposició addicional desena de la Llei 9/2012, de 14 de novembre, de reestructuració i resolució d'entitats de crèdit.</mark> 
 
@@ -147,9 +143,7 @@ d’ **URÚS**
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 <mark>a) En les transmissions de terrenys o en la constitució o transmissió de drets reals de gaudiment limitatius del domini a títol lucratiu, la persona física o jurídica, o l’entitat a que es refereix l’article 35è.4 de la Llei general tributària, que adquireixi el terreny o a favor de la qual es constitueixi o transmeti el dret real que es tracti.</mark> 
 
@@ -179,9 +173,7 @@ Per a poder gaudir d’aquest benefici fiscal caldrà acreditar les següents co
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 Primera. Que les obres s'hagin fet en els anys en el transcurs dels quals s’hagi posat de manifest l’increment de valor, després de l’obtenció de la corresponent llicència municipal i de conformitat amb les normes reguladores del règim de protecció d’aquesta classe de béns. 
 
@@ -207,9 +199,7 @@ A la sol·licitud d’exempció, s’hi ha d’adjuntar la prova documental acre
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 <mark>anteriors a la transmissió o des del moment de l'adquisició si dit termini fos inferior als dos anys.</mark> 
 
@@ -243,9 +233,7 @@ g) Els titulars de concessions administratives objecte de reversió respecte del
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 h) La Creu Roja Espanyola. 
 
@@ -273,9 +261,7 @@ i) Les persones o entitats a favor de les quals s’hagi reconegut l’exempció
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 <mark>2.2. En la constitució i la transmissió de drets reals de gaudi limitatius del domini, per determinar l'import de l'increment de valor cal prendre la part del valor del terreny proporcional als valors dels drets esmentats, calculat mitjançant l'aplicació de les normes fixades a l'efecte en l'impost sobre transmissions patrimonials i actes jurídics documentats i, en particular, dels preceptes següents:</mark> 
 
@@ -307,9 +293,7 @@ d’ **URÚS**
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 plantes a construir en el vol o subsòl i la total superfície o volums edificats una vegada construïdes aquelles. 
 
@@ -370,9 +354,7 @@ d’ **URÚS** (GIRONA)
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 <mark>2. Es concedirà d'una bonificació del 75 per cent de la quota íntegra de l'impost, en les transmissions de terrenys, i en la transmissió o constitució de drets reals de gaudiment limitatiu del domini de terrenys, en els que es desenvolupin activitats econòmiques que siguin declarades d'especial interès o utilitat municipal per concórrer circumstàncies socials, culturals, històric artístiques o de foment de l'ocupació que justifiquin aquesta</mark> declaració. 
 
@@ -404,9 +386,7 @@ d’ **URÚS**
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 <mark>e) En el supòsits de no subjecció, tret que per llei es disposi una altra cosa, per al càlcul del període de generació de l’increment de valor posat de manifest en una posterior transmissió del terreny, es prendrà com a data d’adquisició, als efectes d’allò disposat en el paràgraf anterior, aquella en què es va produir l’anterior meritació de l’impost.</mark> 
 
@@ -434,9 +414,7 @@ d’ **URÚS**
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 <mark>3. L’autoliquidació o declaració haurà de ser presentada en els següents terminis, des de la data en què es produeixi la meritació de l’impost:</mark> 
 
@@ -468,9 +446,7 @@ Quan hi hagi diverses persones obligades al pagament de l’impost es practicara
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 7. Les dades contingudes a les autoliquidacions o declaracions confeccionades per l’obligat tributari amb l’assistència de l’Administració tributària municipal no vincularan a aquesta en l’exercici de les competències de comprovació i inspecció, que puguin desenvolupar-se amb posterioritat 
 
@@ -500,9 +476,7 @@ d’ **URÚS**
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 previ de l'Ajuntament, s'aplicaran els recàrrecs en els termes establerts a l’article 27 de la Llei 58/2003; sense perjudici, si escau, de la imposició de sancions per la comissió de les infraccions segons correspongui. 
 
@@ -534,9 +508,7 @@ previ de l'Ajuntament, s'aplicaran els recàrrecs en els termes establerts a l�
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 <mark>liquidacions corresponents. Així mateix, possibilitarà la presentació d'autoliquidacions per internet, per part dels interessats i dels gestors tributaris, que actuaran en règim de col·laboració social.</mark> 
 

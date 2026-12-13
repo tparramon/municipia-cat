@@ -74,7 +74,6 @@ D'acord amb el que disposa l'art. 169.3 del R.D, Legislatiu 2/2004 de 5 de març
 
 <!-- pàgina 2 -->
 
-Dijous, 9 de desembre de 2010 
 
 
 ## _b) PRESSUPOST DE LA FUNDACIÓ RESIDENCIA D’AVIS DE LA POBLA DE LILLET_ 
@@ -144,7 +143,6 @@ Dijous, 9 de desembre de 2010
 
 <!-- pàgina 3 -->
 
-Dijous, 9 de desembre de 2010 
 
 
 ## _d) PROMOCIÓ ECONÒMICA LILLET SL_ 

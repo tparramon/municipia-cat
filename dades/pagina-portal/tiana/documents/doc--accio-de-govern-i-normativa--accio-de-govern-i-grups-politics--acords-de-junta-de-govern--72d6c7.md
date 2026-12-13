@@ -56,7 +56,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL161020 
 
 # **1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ** 
 
@@ -84,7 +83,6 @@ Fundació El Maresme de discapacitats sol·licita ajut econòmic per finançar e
 
 <!-- pàgina 3 -->
 
-JGL161020 
 
 36 euros, a MSR INFORMATICA S.L, pel manteniment SW sistema videovigilància Policia (oct a des de 2020). (Exp. 2197/20) 
 
@@ -111,7 +109,6 @@ Autoritzar a càrrec de l’aplicació pressupostària 1701-22609 “Educació A
 
 <!-- pàgina 4 -->
 
-JGL161020 
 
 - Autoritzar a càrrec de l’aplicació pressupostària 2310-48011 “Ajuts Socials Habitatge”, una despesa de 600,00 euros per l'ajut de lloguer (oct, nov i des 2020). (Exp. 2089/20) 
 
@@ -131,7 +128,6 @@ JGL161020
 
 <!-- pàgina 5 -->
 
-JGL161020 
 
 - Autoritzar a càrrec de l'aplicació pressupostària 2310-48001 "Subvencions a Entitats Socials", una despesa de 5.000,00 euros en concepte de renovació del conveni de kits de suport social per a col·lectius vulnerables any 2020. (Exp. 2223/20) - Autoritzar a càrrec de l’aplicació pressupostària 3370-22609 “Actes i activitats de Joventut”, una despesa de 2.967,54 euros a ASSOCIACIÓ ESPORTIVA I EDUCATIVA DINÀMIC,  per la Dinamització de l'Espai Jove. (Exp. 2292/20) 
 
@@ -150,7 +146,6 @@ JGL161020
 
 <!-- pàgina 6 -->
 
-JGL161020 
 
 pandèmia de la COVID-19, de la quantitat de 5.407,30 euros, que inclou despeses d’assegurança, aval, despeses salarials i 3% del preu de les prestacions. (Exp. 2335/20) 
 
@@ -184,7 +179,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 7 -->
 
-JGL161020 
 
 - 40,78 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
@@ -212,7 +206,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 8 -->
 
-JGL161020 
 
 - **Exp. 1961/20.-** Autoritzar a xxx, per realitzar a la finca sita al Cr. Els Vessants, xx, treballs consistents en l'ampliació d'accés al gual. 
 
@@ -243,7 +236,6 @@ El dipòsit previ serà retingut com a garantia. El termini per efectuar la repo
 
 <!-- pàgina 9 -->
 
-JGL161020 
 
 de la fiança constituïda en el seu dia, per respondre les obres de construcció d’un habitatge unifamiliar al carrer Pau Giralt, xxx (Exp. obres 326/19). 
 
@@ -271,7 +263,6 @@ Autoritzar, de conformitat amb l’informe emès per la Policia Local i els Serv
 
 <!-- pàgina 10 -->
 
-JGL161020 
 
 Escalfapé, xx, amb subjecció a les condicions indicades en l’esmentat informe que s’adjuntarà a la notificació del present acord. 
 
@@ -303,7 +294,6 @@ Atès que en data 24 de setembre de 2018 es va formalitzar amb el Sr. Miguel Ang
 
 <!-- pàgina 11 -->
 
-JGL161020 
 
 camp de futbol de la zona poliesportiva, de conformitat amb l’ acord de la Junta de Govern Local de 10 de juliol de 2018, per un període de dos anys, prorrogables per dos més. 
 
@@ -329,7 +319,6 @@ Atès que segon resulta de l’informe dels serveis tècnics municipals que cons
 
 <!-- pàgina 12 -->
 
-JGL161020 
 
 2.- Adjudicar el referit contracte  a  Tratamiento, Acondicionamiento de Laderas i Obras SA (TALIO),   amb   NIF A64966179,   per un import total  de 17.935,42   euros iva inclòs, segons oferta presentada, i  a càrrec de l’aplicació pressupostària _1711-22706 “Contractació Servei i Gestió d'arbrat”_ . 
 
@@ -355,7 +344,6 @@ Atès que s’ha portat a terme el referit procés selectiu amb el resultat que 
 
 <!-- pàgina 13 -->
 
-JGL161020 
 
 # **Exp. 909/2020** 
 
@@ -378,7 +366,6 @@ Atès que aquesta situació implica de facto la suspensió de l’ execució del
 
 <!-- pàgina 14 -->
 
-JGL161020 
 
 # **12.- BASES I CONVOCATÒRIA AJUTS EXTRAORDINARIS I URGENTS PER SUBVENIR EL SECTOR COMERCIAL I DE SERVEIS AFECTAT PER LA PANDÈMIA COVID19** 
 

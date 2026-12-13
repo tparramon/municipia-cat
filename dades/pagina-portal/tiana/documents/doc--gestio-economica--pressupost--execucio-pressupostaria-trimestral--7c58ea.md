@@ -52,7 +52,6 @@ _Pàg._
 
 <!-- pàgina 2 -->
 
-_Data obtenció 17/04/2019 10:40:04A_ 
 
 **Ajuntament de Tiana** 
 
@@ -91,7 +90,6 @@ _Pàg._
 
 <!-- pàgina 3 -->
 
-_Data obtenció 17/04/2019 10:40:04A_ 
 
 **Ajuntament de Tiana** 
 
@@ -130,7 +128,6 @@ _Pàg._
 
 <!-- pàgina 4 -->
 
-_Data obtenció 17/04/2019 10:40:04A_ 
 
 **Ajuntament de Tiana** 
 
@@ -167,7 +164,6 @@ _Pàg._
 
 <!-- pàgina 5 -->
 
-_Data obtenció 17/04/2019 10:40:04A_ 
 
 **Ajuntament de Tiana** 
 
@@ -206,7 +202,6 @@ _Pàg._
 
 <!-- pàgina 6 -->
 
-_Data obtenció 17/04/2019 10:40:04A_ 
 
 **Ajuntament de Tiana** 
 
@@ -245,7 +240,6 @@ _Pàg._
 
 <!-- pàgina 7 -->
 
-_Data obtenció 17/04/2019 10:40:04A_ 
 
 **Ajuntament de Tiana** 
 
@@ -285,7 +279,6 @@ _Pàg._
 
 <!-- pàgina 8 -->
 
-_Data obtenció 17/04/2019 10:40:04A_ 
 
 **Ajuntament de Tiana** 
 
@@ -321,7 +314,6 @@ _Pàg._
 
 <!-- pàgina 9 -->
 
-_Data obtenció 17/04/2019 10:40:04A_ 
 
 **Ajuntament de Tiana** 
 
@@ -360,7 +352,6 @@ _Pàg._
 
 <!-- pàgina 10 -->
 
-_Data obtenció 17/04/2019 10:40:04A_ 
 
 **Ajuntament de Tiana** 
 
@@ -442,7 +433,6 @@ _Pàg._
 
 <!-- pàgina 12 -->
 
-_Data obtenció 17/04/2019 10:40:04A_ 
 
 **Ajuntament de Tiana** 
 
@@ -481,7 +471,6 @@ _Pàg._
 
 <!-- pàgina 13 -->
 
-_Data obtenció 17/04/2019 10:40:04A_ 
 
 **Ajuntament de Tiana** 
 

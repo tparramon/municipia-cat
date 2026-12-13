@@ -124,7 +124,6 @@ de les mateixes, garantint-ne la coordinació tècnica amb l'Ajuntament.
 
 <!-- pàgina 3 -->
 
-A AMB
 
 Tercera.-
 
@@ -192,7 +191,6 @@ l'estalvi s'aplicarà a reduir l'aportació de l'Ajuntament.
 
 <!-- pàgina 4 -->
 
-A AMB
 
 Desena.-
 

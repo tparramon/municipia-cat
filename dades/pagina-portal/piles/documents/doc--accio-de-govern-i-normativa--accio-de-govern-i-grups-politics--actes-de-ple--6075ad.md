@@ -54,12 +54,10 @@ Sense procedir a la seva lectura, ja que es va fer arribar còpia de la mateixa 
 
 <!-- pàgina 2 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 objecció. Sense cap comentari es procedeix a la seva votació i s’aprova per unanimitat. 
 
@@ -97,12 +95,10 @@ PROPOSTA DE L'ALCALDIA DE DATA 7 de març de 2017
 
 <!-- pàgina 3 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
 
-Núm. Exp.: 2017-043 
 
 Al·legacions: 
 
@@ -144,11 +140,9 @@ Es proposa desestimar la petició presentada donat que en tot el document no hi 
 
 <!-- pàgina 4 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 Seguint els suggeriments dels Serveis Territorials d’Urbanisme a Tarragona cal donar continuïtat a l’expedient iniciat per la regularització del nucli de Biure de Gaià i, posteriorment caldrà realitzar-ho per a tots els nuclis del municipi. 
@@ -179,11 +173,9 @@ No hi ha proposta de resolució al respecte en que es sol·licita que es valori 
 
 <!-- pàgina 5 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 ## - Quart: 
@@ -218,11 +210,9 @@ Sol·licita incloure el “corral”, totalment enderrocat, com a urbana amb la 
 
 <!-- pàgina 6 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 Considerem que si, com sembla, ja hi existia una edificació cal estimar l’al·legació presentada per tal de conservar els drets edificatoris del sòl urbà anteriors a l’enderroc. 
@@ -255,11 +245,9 @@ Donat que en aquesta zona no està limitada la profunditat edificable, ho és to
 
 <!-- pàgina 7 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 TERCER. Aprovar provisionalment el Pla d’ordenació urbanística municipal, en el qual s’han inclòs les al·legacions acceptades, així com la resta de documentació que el conforma. 
@@ -296,11 +284,9 @@ PROPOSTA DE L'ALCALDIA DE DATA 1 de març de 2017 núm.9
 
 <!-- pàgina 8 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 confronta el terme municipal i es van demanar els informes als organismes afectats per raó de les seves competències 
@@ -339,9 +325,7 @@ Relació de fets
 
 <!-- pàgina 9 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
-Núm. Exp.: 2017-043 
 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
@@ -362,11 +346,9 @@ diferents tipus de conreus, els boscos, els rius, les construccions rurals, les 
 
 <!-- pàgina 10 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 <mark>- Uns paisatges agrícoles gestionats integralment, preservats de la urbanització i les infraestructures, que resultin accessibles al gaudi i l’ús social amb respecte pels</mark> valors naturals i estètics. 
@@ -399,11 +381,9 @@ Núm. Exp.: 2017-043
 
 <!-- pàgina 11 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 <mark>- Un paisatge del patrimoni històric vinculat a les construccions defensives, a les construccions religioses i a les construccions productives, dotat d’un contingut i de significació territorial i paisatgística.</mark> 
@@ -432,11 +412,9 @@ Primer. L’adhesió de l’Ajuntament de Les Piles, al compromís del Consell C
 
 <!-- pàgina 12 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 Segon: El procés per la elaboració d’aquest document s’ajustarà a: 
@@ -480,7 +458,6 @@ Tercer.- Que, en garantia de la devolució de l'avançament sol·licitat, l’Aj
 
 **Ajuntament de Les Piles** <u>aj.piles@altanet.org</u> c/ Major 23 Bx http://www.lespiles.cat 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 dels crèdits esmentats, de manera que, per quedar alliberada del deute, la Generalitat de Catalunya els ha de fer efectius directament a aquesta Diputació. 
@@ -517,11 +494,9 @@ Podran optar al concurs objecte d’aquesta convocatòria les persones majors de
 
 <!-- pàgina 14 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 Que tinguin plena capacitat d’obrar i no estiguin sotmeses a cap de les prohibicions que s’estableix en la Llei de contractes del sector públic, ni als de la Llei 53/84, de 26 de desembre, d’incompatibilitats del personal al servei de les administracions públiques. 
@@ -554,11 +529,9 @@ La plaça de major del poble de les Piles de Gaià.
 
 <!-- pàgina 15 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 a. Cedir l’espai i connexions necessàries per desenvolupar l’activitat de la barra durant l’acte de la nit jove. 
@@ -601,11 +574,9 @@ d’aquestes bases i vetllar pel bon funcionament de l’activitat abans i duran
 
 <!-- pàgina 16 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 7. Demanar autorització a l’Ajuntament, per connectar qualsevol element elèctric, com a mínim amb 5 dies d’antelació a la celebració de la Nit Jove. La potència màxima de la barra de bar és de 5 kws. 
@@ -644,11 +615,9 @@ l’ajuntament. Es cobrarà 1,00€ per got i es retornarà l’import integra e
 
 <!-- pàgina 17 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 L’incompliment d’alguna d’elles comportarà que l’entitat no pugui muntar el servei de bar a la Nit Jove durant l‘any següent i que no li sigui retornada la fiança. 
@@ -687,11 +656,9 @@ Des del dia que es publica la convocatòria fins el 5 de Juny del 2017.
 
 <!-- pàgina 18 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 La concessió de les Llicències per la utilització privativa del domini públic es farà per Decret d’Alcaldia i es notificarà a les persones interessades en el termini màxim de 10 dies a comptar des de la finalització del termini de presentació de sol·licituds. 
@@ -728,11 +695,9 @@ a l’obligació de respectar els principis d’objectivitat, publicitat i concu
 
 <!-- pàgina 19 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 Podran optar al concurs objecte d’aquesta convocatòria les persones majors de 18 anys que compleixin els requisits descrits en el punt següent. Que tinguin plena capacitat d’obrar i no estiguin sotmeses a cap de les prohibicions que s’estableix en la Llei de contractes del sector públic, ni als de la Llei 53/84, de 26 de desembre, d’incompatibilitats del personal al servei de les administracions públiques. 
@@ -761,11 +726,9 @@ La plaça de major del poble de les Piles de Gaià.
 
 <!-- pàgina 20 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 6. Obligacions i potestats de l’Ajuntament 
@@ -808,11 +771,9 @@ La sol·licitud a la qual s’atorgui la llicència d’ocupació temporal per p
 
 <!-- pàgina 21 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 6. Pel bon funcionament de l’activitat és necessària la participació d’un mínim de tres persones. 
@@ -853,7 +814,6 @@ l’ajuntament. Es cobrarà 1,00€ per got i es retornarà l’import integra e
 
 **Ajuntament de Les Piles** <u>aj.piles@altanet.org</u> c/ Major 23 Bx http://www.lespiles.cat 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 20. La participació en aquest concurs suposa l’acceptació d’aquestes obligacions. L’incompliment d’alguna d’elles comportarà que l’entitat no pugui muntar el servei de bar a la Festa Major durant l‘any següent i que no li sigui retornada la fiança. 
@@ -894,11 +854,9 @@ Des del dia que es publica la convocatòria fins el 5 de Juny del 2017.
 
 <!-- pàgina 23 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2017-043 
 
 
 ## 11. Resolució i notificació: 

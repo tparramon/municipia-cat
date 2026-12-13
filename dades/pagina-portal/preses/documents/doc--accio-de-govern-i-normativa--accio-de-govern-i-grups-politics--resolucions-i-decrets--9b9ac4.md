@@ -37,7 +37,6 @@ El cost estimat de les obres, segons es de veure del pressupost aportat per l’
 
 <!-- pàgina 2 -->
 
-Núm. exp: 332 - 01 11 006 78/2017 
 
 Conforme disposen els articles 21.1.q) de la Llei 7/1985, de 2 d’abril, reguladora de les Bases de règim local i l’article 53.1.r) del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, la competència per l’atorgament de les llicències correspon a l’Alcaldia. 
 
@@ -63,7 +62,6 @@ Sisè.- Advertir a l’interessat que les condicions generals de la present llic
 
 <!-- pàgina 3 -->
 
-Núm. exp: 332 - 01 11 006 78/2017 
 
 **3-** El **termini de vigència** de la llicència es comptarà a partir de la notificació a l’interessat de l’acord de concessió adoptat per la junta de govern, llevat que el propi interessat sol·licités per escrit el contrari i es resolgués favorablement aquesta petició. 
 
@@ -83,7 +81,6 @@ Núm. exp: 332 - 01 11 006 78/2017
 
 <!-- pàgina 4 -->
 
-Núm. exp: 332 - 01 11 006 78/2017 
 
 **13-** L’import dels drets que aquesta llicència pot comportar, l’interessat haurà d’ingressar-lo a la **dipositaria municipal** abans del dia 20 del mes següent al d’aquesta notificació, en conformitat en el que disposa el reglament general de recaptació, sense perjudici d’aplicació dels recàrrecs de pròrroga i apressament consegüents si no ho efectua en l’esmentat termini. 
 

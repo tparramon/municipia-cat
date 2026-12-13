@@ -68,7 +68,6 @@ La quota a satisfer per aquesta taxa s’obté de l’aplicació de les tarifes 
 
 Tarifa primera. Ocupació de la via pública amb mercaderies i runes euros a)  per dia ........................................................................................... 0,094660/m<sup>2</sup> b)  per mes ......................................................................................... 1,893188/m<sup>2</sup> Tarifa segona. Ocupació via pública amb tanques, puntals, estintols i bastides a)  per dia ........................................................................................... 0,063106/m<sup>2</sup> b)  per mes ......................................................................................... 1,262125/m<sup>2</sup> 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -106,7 +105,6 @@ El període impositiu és el temps durant el qual s’ha efectuat el gaudiment d
 
 2. Les persones o entitats interessades en la concessió d’aprofitaments regulats en aquesta ordenança hauran de sol·licitar prèviament la llicència corresponent, i formular una 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -132,5 +130,4 @@ La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació
 
 vist i plau l’alcaldessa La secretària interventora, Anna Magem i Marsó Miriam Menéndez Galceran 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

@@ -69,7 +69,6 @@ Oberta la sessió per la presidència, una vegada comprovada l’existència de 
 
 <!-- pàgina 2 -->
 
-Document anonimitzat 
 
 **<mark>1.JUNTA DE GOVERN LOCAL APROVACIÓ DE ACTA ANTERIOR</mark>** 
 
@@ -99,7 +98,6 @@ Dissabte.
 
 <!-- pàgina 3 -->
 
-Document anonimitzat 
 
 • Necessitaran aparcament per organització i assistències el dissabte 06/04 des de les 8h. Dissabte 06/04/2024 
 
@@ -173,7 +171,6 @@ Es posa a la consideració dels membres de la Junta de Govern Local la relació 
 
 <!-- pàgina 5 -->
 
-Document anonimitzat 
 
 |**Sol·licitant/**<br>**Entitat**|**Activitat**|**Lloc sol·licitat /**<br>**Material**|**Data**|||
 |---|---|---|---|---|---|
@@ -203,7 +200,6 @@ Atès que el període de sol·licitud dels programes del Catàleg de Serveis de 
 
 <!-- pàgina 6 -->
 
-Document anonimitzat 
 
 - Pt03, suport a la gestió municipal directa d'abastaments d'aigua de consum humà. 
 
@@ -259,7 +255,6 @@ Terminis: Termini inici obres: 6 mesos Termini d’execució d’obres: 1 any
 
 <!-- pàgina 7 -->
 
-Document anonimitzat 
 
 Liquidació: 
 

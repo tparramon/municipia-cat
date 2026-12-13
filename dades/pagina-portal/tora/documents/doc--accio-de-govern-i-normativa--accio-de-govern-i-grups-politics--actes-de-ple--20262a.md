@@ -79,7 +79,6 @@ _Havent rebut l’addenda de l’esmentat conveni, document objecte d’aprovaci
 
 2 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -122,7 +121,6 @@ _*El  cost  total  en  concepte  de  gestió  dels  participants  es  dividirà 
 
 3 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -173,7 +171,6 @@ Per tot, l’exposat es proposa al Ple de la Corporació adoptar els següents *
 
 4 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -207,7 +204,6 @@ _2.  La  disposició  addicional  sisena  de  la  LOEPSF  estableix    que  si  
 
 5 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -246,7 +242,6 @@ La  Sra.  Isabel  TORRES  CRESPO,  portaveu  del  grup  municipal  d’Endavant 
 
 6 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -276,7 +271,6 @@ Per tot l’exposat, i a proposta de la Intervenció, es proposa al ple de la co
 
 7 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -298,7 +292,6 @@ _Amb la finalitat de planificar l’execució d’aquesta modalitat de control, 
 
 8 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -330,7 +323,6 @@ _Atès que aquesta entitat va informar al ple sobre l’aplicació del règim de
 
 9 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -364,7 +356,6 @@ _És per això que, als efectes d’allò previst en els articles 4.3 i 34.1 del
 
 1 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -386,7 +377,6 @@ _Aquest Pla serà publicat en el Portal de transparència de l’entitat, en vir
 
 1 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -402,7 +392,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 1 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -422,7 +411,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 13 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -454,5 +442,4 @@ Essent les 21:00 h  es donen per finalitzades les intervencions dels regidors.
 
 14 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

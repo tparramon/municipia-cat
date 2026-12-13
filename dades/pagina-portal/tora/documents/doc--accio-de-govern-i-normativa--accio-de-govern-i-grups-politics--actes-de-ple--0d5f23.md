@@ -90,7 +90,6 @@ Tot seguit, el Sr. Alcalde passa a tractar els assumptes de l’ordre del dia se
 
 S’adjunta la relació de decrets pendents de donar-ne compte al Ple: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -125,7 +124,6 @@ El Sr. Josep M. ALSINA i SIMÓ, portaveu del grup municipal de Independents per 
 
 El Sr. Alcalde li respon que correspon a la subvenció de garantia juvenil i la contractació del jove en pràctiques. El decret 180/2018 diu que es va fer un concurs per cobrir la plaça de la biblioteca municipal, va guanyar el concurs la/el L. T i per temes d’estudi  no s’ho podia compaginar, va renunciar i seguidament es va adjudicar a la persona següent però  va trobar una altra feina i va 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -156,7 +154,6 @@ En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d�
 
 La Sra. Secretària explica que s’ha canviat la metodologia de càlcul. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -194,7 +191,6 @@ Per tot l’exposat, el Ple de l’Ajuntament de Torà pren els següents **ACOR
 
 En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d’abril, pel què s’aprova el text refós de la Llei Municipal i de Règim Local de Catalunya (TRLMRLC), es fa constar que el resum de les intervencions i opinions emeses és el següent: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -220,7 +216,6 @@ _Després d’un any de presó preventiva, totalment injustificada i injusta, el
 
 _Aquestes peticions de presó desorbitades, sota els delictes de rebelió, sedició i malversació, parteixen d’un relat d’acusació totalment fals respecte al que va succeir aquells dies, on l’única violència que es va poder veure va ser la que van practicar els cossos de seguretat espanyols contra persones que únicament volien exercir el dret a vot._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -254,7 +249,6 @@ En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d�
 
 El Sr. Alcalde diu que aquesta moció està consensuada entre l’ACM i l’AMI. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -288,7 +282,6 @@ El Sr. Alcalde diu que avui ha parlat amb l’Alcalde de Biosca, i li ha dit que
 
 El Sr. Alcalde diu que aquest matí el Sr. Màrius CODINA i CLOSA, regidor no adscrit, ha portat una nota simple d’un terreny anomenat “peixera” i seguidament comenta al Ple el contingut de la mateixa. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -326,5 +319,4 @@ Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU
 
 Essent les 23:20 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

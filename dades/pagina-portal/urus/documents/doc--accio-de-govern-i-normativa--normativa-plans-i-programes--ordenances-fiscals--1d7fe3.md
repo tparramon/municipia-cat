@@ -136,7 +136,6 @@ C) Els següents subjectes passius:
 
 A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 - Les persones físiques. 
 
@@ -164,7 +163,6 @@ a) Tingui la majoria dels drets de vot.
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 b) Tingui la facultat de nomenar o destituir a la majoria dels membres de l’òrgan d’administració. 
 
@@ -226,7 +224,6 @@ f) Les federacions i associacions de les entitats sense finalitats lucratives a 
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 7. A l’empara del que preveu la nota comuna primera a la divisió 6 de les tarifes de l’impost, quan els locals en què es realitzin les activitats classificades en aquesta divisió restin tancats més de tres mesos per la realització d’obres majors per a les quals es requereixi l’obtenció de llicència urbanística, la quota tributària del període impositiu corresponent es reduirà en proporció al nombre de dies que resti tancat el local. 
 
@@ -254,7 +251,6 @@ La quota tributària serà la resultant d'aplicar les tarifes de l'impost, el co
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 ### **Article 10 . Coeficient de ponderació.** 
 
@@ -288,7 +284,6 @@ Quan al moment de practicar la liquidació es desconegui l’import net del volu
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 ### **Article 12. Període impositiu i meritació.** 
 
@@ -316,7 +311,6 @@ No obstant l'anterior, si la impugnació afecta a un acte censal no es suspendr�
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 4. Les liquidacions d'ingrés directe han de ser satisfetes en els períodes fixats en l'article 62 de la Llei general tributària. 
 
@@ -344,7 +338,6 @@ Per delegació del Ministeri d'Hisenda, l'Ajuntament o l’Ens al qual hagi dele
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 ### **Disposició addicional primera.** 
 

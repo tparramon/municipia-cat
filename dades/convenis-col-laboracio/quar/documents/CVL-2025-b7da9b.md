@@ -151,13 +151,9 @@ o Eines i serveis del Consorci AOC.
 
 Número: 2025-0006 Data: 05/05/2025
 
-CONVENI
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 2 de 7
 
-Verificació: https://bergueda.eadministracio.cat/
 
-Codi Validació:
 
 <!-- pàgina 3 -->
 
@@ -220,13 +216,9 @@ Local desenvolupat per la Generalitat de Catalunya.
 
 Número: 2025-0006 Data: 05/05/2025
 
-CONVENI
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 3 de 7
 
-Verificació: https://bergueda.eadministracio.cat/
 
-Codi Validació:
 
 <!-- pàgina 4 -->
 
@@ -286,13 +278,10 @@ Complir totes les altres obligacions que resultin d'aquest conveni.
 
 Número: 2025-0006 Data: 05/05/2025
 
-CONVENI
 
 Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 4 de 7
 
-Verificació: https://bergueda.eadministracio.cat/
 
-Codi Validació:
 
 <!-- pàgina 5 -->
 
@@ -356,13 +345,9 @@ de dades personals i garantia dels drets digitals i el Reglament (UE) 2016/679 d
 
 Número: 2025-0006 Data: 05/05/2025
 
-CONVENI
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 5 de 7
 
-Verificació: https://bergueda.eadministracio.cat/
 
-Codi Validació:
 
 <!-- pàgina 6 -->
 
@@ -385,10 +370,7 @@ de La Quar
 
 Número: 2025-0006 Data: 05/05/2025
 
-CONVENI
 
 Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 6 de 7
 
-Verificació: https://bergueda.eadministracio.cat/
 
-Codi Validació:

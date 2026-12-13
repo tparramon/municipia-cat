@@ -355,8 +355,6 @@ i Formació, modificada per l'Ordre EMT/68/2022, de 20 d'abril
 
 <!-- pàgina 8 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 ÍNDEX
 1. o INTRODUCCIÓ ...emmannanonaannanonaaanmanmamemonaaansamemaanmemmanemansamemmmmmmemtmmermnmmnmmemmmmmmnmmnmmmmemnmmmnmenmens 3
@@ -400,8 +398,6 @@ interpretació i el compliment del CONVeni ..............22222202202220n2a0uuaau
 
 <!-- pàgina 9 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 1. INTRODUCCIÓ
 
@@ -451,8 +447,6 @@ renda garantida de ciutadania.
 
 <!-- pàgina 10 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 En el supòsit en què en l'àmbit territorial de l'entitat beneficiària no hi hagi suficients
 persones destinatàries de la renda garantida de ciutadania que s'adequin al lloc de
@@ -505,8 +499,6 @@ mitjançant un certificat emès per la Tresoreria General de la Seguretat Social
 
 <!-- pàgina 11 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 Les persones destinatàries d'aquesta Resolució, han de complir els requisits específics
 en el moment de la selecció, i el requisit d'estar en situació de demandants d'ocupació
@@ -555,8 +547,6 @@ especifica el seguent:
 
 <!-- pàgina 12 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 Punt 3: Objectius i projectes estratègics d'Ocupació
 
@@ -609,8 +599,6 @@ donaran una cobertura addicional al territori.
 
 <!-- pàgina 13 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 Respecte als processos de selecció, les ofertes de treball es faran extensibles a
 
 persones de municipis de la comarca que reuneixen els requisits.
@@ -658,9 +646,7 @@ territorial és la seguent:
 
 <!-- pàgina 14 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
 
-21 de desembre.
 
 Alella 12 MG52 Peó de Suport als serveis municipals pel
 mesos construcció manteniment de via pública i edificis
@@ -728,9 +714,7 @@ mesos ciutadà i suport a la contractació
 
 <!-- pàgina 15 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
 
-21 de desembre.
 
 St. Andreu 12 DONA Administratiu/va I Suport administratiu amb atenció al
 Llavaneres mesos públic a diferents regidories
@@ -793,8 +777,6 @@ de 2025.
 
 <!-- pàgina 16 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 4. EXECUCIÓ DEL PROJECTES
 
@@ -868,8 +850,6 @@ professionals i transversals, a més d'haver adquirit la tècnica i els coneixem
 
 <!-- pàgina 17 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 per desenvolupar feines relacionades, dins del món de les obres de via pública i
 de la rehabilitació d'habitatges.
@@ -943,8 +923,6 @@ tràmits en línia. L'atenció és sobretot presencial i molt personalitzada.
 
 <!-- pàgina 18 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 e Revisar i simplificar els procediments administratius.
 e Digitalitzar la documentació.
@@ -1027,8 +1005,6 @@ e Millora de l'ocupabilitat de la persona contractada.
 
 <!-- pàgina 19 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 ARENYS DE MUNT
 
@@ -1108,8 +1084,6 @@ e —Reparar petits desperfectes del paviment existent, així com rampes, escale
 
 <!-- pàgina 20 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 e — Preparar bases de ciments i col'locació de panots.
 
@@ -1191,8 +1165,6 @@ socials
 
 <!-- pàgina 21 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 Els resultats esperats consisteixen en aconseguir que els espais i equipaments
 públics que representen les entrades al poble i els que aglutinen major nombre
@@ -1258,8 +1230,6 @@ informatives a les persones usuàries de la piscina.
 
 <!-- pàgina 22 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 e Atendre reclamacions i incidències del servei presencial o en línia.
 
@@ -1331,8 +1301,6 @@ MG52
 
 <!-- pàgina 23 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 Suport de neteja a la brigada municipal
 
@@ -1403,9 +1371,7 @@ e Reforç en estructures i material urbà que permeti la rehabilitació de mater
 
 <!-- pàgina 24 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
 
-21 de desembre.
 
 malmès per inclemències, ús continu o incivisme
 e Millora en l'accessibilitat.
@@ -1476,8 +1442,6 @@ PANP
 
 <!-- pàgina 25 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 12 MESOS
 Gestió administrativa interna i inventari informàtic
@@ -1577,9 +1541,7 @@ e Disposar d'un estat d'execució del pressupost actualitzat.
 
 <!-- pàgina 26 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
 
-21 de desembre.
 
 e Establir un canal de comunicació amb tercers àgil i eficaç.
 e Millora de l'ocupabilitat de la persona treballadora.
@@ -1658,8 +1620,6 @@ tenir.
 
 <!-- pàgina 27 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 De retruc, es beneficia el conjunt de la ciutadania, ja que permet, per una part una
 millor preservació del seu patrimoni documental i, per tant, de la seva memòria
@@ -1736,8 +1696,6 @@ De 07:00 a 14:00 hores.
 
 <!-- pàgina 28 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 Suport a la neteja i manteniment d'espais públics del municipi.
 
@@ -1817,8 +1775,6 @@ Atenció al ciutadà presencial, telefònica i telemàtica.
 
 <!-- pàgina 29 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 e Derivació de registres/consultes al tècnic/departament responsable per fer les
 gestions pertinents.
@@ -1890,8 +1846,6 @@ Millora del manteniment de la via pública
 
 <!-- pàgina 30 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 Peó de construcció
 1
@@ -1973,8 +1927,6 @@ Neteja de les zones de treball a les dependències de la brigada.
 
 <!-- pàgina 31 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 e o Manteniment d'edificis.
 e Suport en la celebració d'actes públics.
@@ -2051,9 +2003,7 @@ De 07:00 a 14:00 hores
 
 <!-- pàgina 32 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
 
-21 de desembre.
 
 Els treballs de neteja i manteniment de la via pública, sobretot a les zones de fora
 del casc urbà, jardinets i zones boscoses de l'entorn urbà que requereixen d'un
@@ -2138,9 +2088,7 @@ De 08:00 a 15:00 hores (flexible)
 
 <!-- pàgina 33 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
 
-21 de desembre.
 
 El municipi de Palafolls es caracteritza per una arrelada tradició de participació
 ciutadana a través de diverses entitats locals, que collaboren amb l'Ajuntament
@@ -2224,8 +2172,6 @@ Pel que fa a la persona participant, es preveu que millori el seu nivell d'ocupa
 
 <!-- pàgina 34 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 les seves competències de base, transversals i tècnic-professionals a través de
 l'experiència laboral assolida de 12 mesos i la formació vinculada al contracte de
@@ -2295,8 +2241,6 @@ Aquelles tasques de suport relacionades amb l'àmbit d'actuació.
 
 <!-- pàgina 35 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 S'espera que l'execució del projecte comporti un benefici social des de dues vessants:
 d'una banda, a la ciutadania i al municipi, i de l'altra banda, a la persona contractada
@@ -2375,8 +2319,6 @@ Administrativa
 
 <!-- pàgina 36 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 De 08:00 a 15:00 hores (flexible)
 
@@ -2454,8 +2396,6 @@ De 08:00 a 15:00 hores (flexible)
 
 <!-- pàgina 37 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 L'objecte del projecte és facilitar a les persones en situació d'atur amb més
 dificultats d'accedir al mercat de treball, la millora de la seva ocupabilitat
@@ -2542,8 +2482,6 @@ J
 
 <!-- pàgina 38 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 (de dilluns a divendres,
 35h/setmana)
@@ -2626,8 +2564,6 @@ e Tasques de suport administratiu en general als tècnics/ques de les diferents
 
 <!-- pàgina 39 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 e S'establirà uns dies puntuals per a la recepció de l'escola bressol.
 e Digitalització dels documents administratius.
@@ -2709,8 +2645,6 @@ Av. Maresme
 
 <!-- pàgina 40 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 Av. II República
 
@@ -2787,8 +2721,6 @@ Administrativa
 
 <!-- pàgina 41 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 De 08:30 a 15:30 hores.
 
@@ -2853,8 +2785,6 @@ i Can Balmanya.
 
 <!-- pàgina 42 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 El servei de neteja viària del projecte, haurà donat suport i fet el manteniment viari
 del casc urbà, parcs, jardins i les seguents Urbanitzacions de Sant Pol de Mar:
@@ -2931,8 +2861,6 @@ De 7:00 a 14:00 hores.
 
 <!-- pàgina 43 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 Millorar l'estat de les voreres i altres zones de la via pública mitjançant petits
 arranjaments i reparacions.
@@ -3006,8 +2934,6 @@ Peó de jardineria
 
 <!-- pàgina 44 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 De 7:00 a 14:00 hores.
 
@@ -3081,8 +3007,6 @@ ajudat a contribuir l'accés a un contracte de treball dels col-lectius més des
 
 <!-- pàgina 45 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 Ajuntament de Teià:
 
@@ -3151,8 +3075,6 @@ conservació per part dels ciutadans.
 
 <!-- pàgina 46 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 Millorar la neteja viària del casc urbà i d'algunes urbanitzacions atenent amb mes
 eficiència les incidències rebudes a l'àrea de manteniment.
@@ -3226,8 +3148,6 @@ e Suport en la neteja de fulles d'embornals.
 
 <!-- pàgina 47 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 e Suport en el programa anual de millores en parcs i jardins a Tiana.
 
@@ -3308,8 +3228,6 @@ Enjardinat i manteniment de patis d'edificis municipals.
 
 <!-- pàgina 48 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 e Jardineres del casc antic.
 e Desherbat en zones diverses.
@@ -3385,8 +3303,6 @@ municipals.
 
 <!-- pàgina 49 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 Gestió i resolució d'expedients de serveis de neteja viària, serveis de recollida de
 residus, deixalleria, sensibilització i comunicació ambiental, taxes de residus, i
@@ -3469,8 +3385,6 @@ Suport en la revisió, manteniment i millora de les senyalitzacions dels carrers
 
 <!-- pàgina 50 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 passos de vianants i de la via pública, en general. Suport en les reparacions de
 pintura dels equipaments municipals
@@ -3546,8 +3460,6 @@ Treball i Formació.
 
 <!-- pàgina 51 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 ATUR REGISTRAT, TAXA D'ATUR I COL:LECTIUS D'ESPECIAL INTERÈS
 
@@ -3598,8 +3510,6 @@ Per sectors, només el de la indústria experimenta una reducció en relació al
 
 <!-- pàgina 52 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 La mateixa informació per sexe, indica un descens de l'atur femení en la indústria i els
 serveis respecte del mes passat, i en tots els sectors menys en el primari en termes
@@ -3643,8 +3553,6 @@ a diferents sectors i cobrir necessitats de caràcter no estructural.
 
 <!-- pàgina 53 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 5. ACOMPANYAMENT, COORDINACIÓ, INFORMACIÓ
 SEGUIMENT DELS PROJECTES
@@ -3708,8 +3616,6 @@ e Acompanyament i suport al tècnic del SOC durant les visites de seguiment in s
 
 <!-- pàgina 54 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 Preparació de l'informe de seguiment de cada participant
 Elaboració de la justificació i gestió de possibles requeriments de la subvenció, si
@@ -3766,8 +3672,6 @@ i els objectius assolits, en el termini que estableixi el Consell Comarcal.
 
 <!-- pàgina 55 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 5.2 Protocols de comunicació i gestió de la informació (metodologia)
 
@@ -3824,8 +3728,6 @@ resolució.
 
 <!-- pàgina 56 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 Els contractes d'experiència laboral dels projectes han de tenir una durada de 12
 mesos, a jornada completa de 35 hores setmanals, de dilluns a divendres, i s'han de
@@ -3879,8 +3781,6 @@ endavant) del territori, que seran les encarregades de fer la derivació de les 
 
 <!-- pàgina 57 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 que compleixin els requisits de l'Ordre EMT/176/2021, de 9 de setembre, per la qual
 s'aproven les bases reguladores per a la concessió de subvencions per al Programa
@@ -3933,8 +3833,6 @@ realitzar les accions formatives obligatòries. La formació comptarà com a tem
 
 <!-- pàgina 58 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 treball efectiu dins de la jornada laboral, serà de caràcter obligatori i es realitzarà dins
 l'horari laboral. En cas d'absència a la mateixa, la persona participant haurà d'aportar
@@ -3990,9 +3888,7 @@ mèdica, fent-li arribar document de renúncia o acceptació de la mateixa.
 
 <!-- pàgina 59 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
 
-21 de desembre.
 
 Abans de l'inici del projecte i l'inici de les activitats, el Consell Comarcal haurà de
 
@@ -4051,8 +3947,6 @@ centre de treball de l'Ajuntament.
 
 <!-- pàgina 60 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 e Seguir els protocols de PRL marcats pel Consell Comarcal en cas d'accident laboral
 de la persona que executa el projecte a l'Ajuntament.
@@ -4107,8 +4001,6 @@ i en aquest sentit, es podran tractar les dades personals facilitades per a la r
 
 <!-- pàgina 61 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 de les activitats objecte del present conveni en els termes que en ell s'estableixen i
 
 d'acord amb les instruccions facilitades pels responsables del seu seguiment.
@@ -4155,9 +4047,7 @@ no se superi la totalitat del cost de les actuacions subvencionables.
 
 <!-- pàgina 62 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
 
-21 de desembre.
 
 Els ajuntaments hauran d'assumir el pagament de les despeses derivades de la
 
@@ -4212,8 +4102,6 @@ participant:
 
 <!-- pàgina 63 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 e Liquidació provisional: Un cop signat el conveni, el Consell emetrà una liquidació
 
@@ -4269,8 +4157,6 @@ se sotmetrà a la jurisdicció contenciosa administrativa.
 
 <!-- pàgina 64 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 13. ANNEX 1
 
@@ -4312,8 +4198,6 @@ Programa Treball i Formació, per a la participació de les entitats locals (SOC
 
 <!-- pàgina 65 -->
 
-PROGRAMA TREBALL I FORMACIÓ. CONVOCATÒRIA 2024 (SOC — TRFO EELL) RESOLUCIÓ EMT/4378/2023, de
-21 de desembre.
 
 14. ANNEX 2
 

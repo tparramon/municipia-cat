@@ -48,7 +48,6 @@ JGL130722
 
 <!-- pàgina 2 -->
 
-JGL130722 
 
 # **<mark>PROTECCIÓ OFICIAL DE L'AJUNTAMENT DE TIANA</mark>** 
 
@@ -78,7 +77,6 @@ Autoritzar a SRP, de conformitat amb l’informe emès per la Policia Local i el
 
 <!-- pàgina 3 -->
 
-JGL130722 
 
 Aprovar la següent liquidació: 
 
@@ -128,7 +126,6 @@ _<mark>No obstant això, qualsevol de les parts podrà decidir de deixar sense e
 
 <!-- pàgina 5 -->
 
-JGL130722 
 
 _<mark>amb altres ens públics per a exercir llurs competències, i també per a complir tasques d’interès comú. A aquests efectes, tenen capacitat per a establir convenis i crear mancomunitats, consorcis i associacions i participar-hi, i també adoptar altres formes d’actuació conjunta. Les lleis no poden limitar aquest dret si no és per a garantir l’autonomia dels altres ens que la tenen reconeguda</mark>_ <mark>”.</mark> 
 
@@ -156,7 +153,6 @@ L’Ajuntament de Tiana i l’Associació de comerciants i serveis de Tiana treb
 
 <!-- pàgina 6 -->
 
-JGL130722 
 
 L’Associació i l’Ajuntament han participat en la redacció del pla de dinamització comercial del municipi amb el suport de la Diputació de Barcelona que estableix una base de treball on pot existir col·laboració entre l’administració i les entitats comercials per millorar la dinamització comercial del territori. 
 
@@ -182,7 +178,6 @@ ACORDA:
 
 <!-- pàgina 7 -->
 
-JGL130722 
 
 **Segon.-** Autoritzar una despesa de 7.000 euros a càrrec de l’aplicació pressupostària 4311-48900 “Conveni dinamitzador ACIST” destinada a activitats relacionades amb el desenvolupament del comerç local. 
 
@@ -211,7 +206,6 @@ Vist l’expedient 689/2022, incoat per a la licitació de servei gestió dels c
 
 <!-- pàgina 8 -->
 
-JGL130722 
 
 Vist que durant el termini de presentació d'ofertes han presentat proposta els següents candidats: 
 
@@ -236,7 +230,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 9 -->
 
-JGL130722 
 
 # **3. Atenció als usuaris dissabte al matí** : Sí. 
 

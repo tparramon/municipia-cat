@@ -201,7 +201,6 @@ El
 8)
 
 1. Verificació: https://ajuntamentabrera.eadministracio.cat/
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 2 de 6
 
 sar
 
@@ -289,8 +288,6 @@ bel
 El
 8)
 
-1. Verificació: https://ajuntamentabrera.eadministracio.cat/
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 3 de 6
 
 sar
 
@@ -347,8 +344,6 @@ CERTIFICADO
 
 Codi Validació: 6HFMVV4H7ZGVVTPYM4P3LXDJRXG
 
-1. Verificació: https://ajuntamentabrera.eadministracio.cat/
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 4 de 6
 
 ser
 
@@ -410,8 +405,6 @@ CERTIFICADO
 
 Codi Validació: 6HFMVV4H7ZGVVTPYM4P3LXDJRXG
 
-1. Verificació: https://ajuntamentabrera.eadministracio.cat/
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 5 de 6
 
 ser
 
@@ -454,8 +447,6 @@ CERTIFICADO
 
 Codi Validació: 6HFMVV4H7ZGVVTPYM4P3LXDJRXG
 
-1. Verificació: https://ajuntamentabrera.eadministracio.cat/
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 6 de 6
 
 ser
 

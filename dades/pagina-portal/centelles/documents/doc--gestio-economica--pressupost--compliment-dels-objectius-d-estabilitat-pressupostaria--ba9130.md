@@ -70,7 +70,6 @@ Pendents de pagament 63.125,60
 
 <!-- pàgina 2 -->
 
-C/. Nou, 15 - 08540 CENTELLES
 Tel. 93 881 03 75. Fax 93 881 20 94
 e-mail: centellesEGdiba.cat
 
@@ -142,7 +141,6 @@ que
 
 Es
 
-C/. Nou, 15 - 08540 CENTELLES
 
 Ajuntament Tel. 93 881 O3 75. Fax 93 881 20 94
 e-mail: centellesEdiba.cat
@@ -201,7 +199,6 @@ Estalvi net 1.217.525.24
 
 e-mail: centellesOdiba.cat
 
-C/. Nou, 15 - 08540 CENTELLES
 Aju ntament Tel. 93 881 03 75. Fax 93 881 20 94
 de Centelles CIF P-0808600-C
 

@@ -50,7 +50,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL180920 
 
 Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és aprovat per unanimitat. 
 
@@ -78,7 +77,6 @@ Diputació de  Barcelona comunica la concessió d’ajut tècnic consistent en �
 
 <!-- pàgina 3 -->
 
-JGL180920 
 
 Codi 20/Y/294092, dins del catàleg de l’any 2020. Acceptació tàcita.  (re3079 ) 
 
@@ -104,7 +102,6 @@ Resolució de la Directora General de l’Autonomia Personal i la Discapacitat, 
 
 <!-- pàgina 4 -->
 
-JGL180920 
 
 - Atès l’informe de l’Àrea d’Educació , on s’indica que atesa la situació de pandèmia i necessitats de seguretat davant la COVID19 que regula disposar de grups estables , amb espais oberts a l’aula i als patis,  autoritzar a càrrec de l'aplicació pressupostària 3230-22609 "Projectes Escolars" una despesa de mil nou-cents vint-i-tres euros amb noranta cèntims (1.923,90 euros) IVA inclòs, per atendre el subministrament i muntatge d'unes tanques de fusta a l'Escola Bressol Municipal, dins el projecte de l'hort i millora de la zona del pati, per part de l'empresa CONSTRUCTORA SORIGUÉ SAU. (Exp. 2025/20). 
 
@@ -128,7 +125,6 @@ JGL180920
 
 <!-- pàgina 5 -->
 
-JGL180920 
 
 l’ampliació de la potència elèctrica actualment contractada, amb EDISTRIBUCIONS Redes Digitales S.L. Unipersonal i procedir al seu pagament (Exp. 1276/20) 
 
@@ -153,7 +149,6 @@ Exp. 2046/20
 
 <!-- pàgina 6 -->
 
-JGL180920 
 
 1.- Acceptar totalment , en els termes de la concessió i les condicions de la seva execució, la subvenció concedida per la Diputació  del Catàleg de la Xarxa de Governs Locals de l'any 2020, per a l'actuació "Impuls a l'activitat esportiva dels petits municipis" per un import de 3.400 euros, codi 20/Y/292996. 
 
@@ -181,7 +176,6 @@ Atès que segon resulta de l’informe de l’Àrea d’Igualtat  que consta a l
 
 <!-- pàgina 7 -->
 
-JGL180920 
 
 2.- Adjudicar el referit contracte  a SURT. Fundació de dones. Fundació Privada;  amb   NIF G-64404213,   per un import total de 7.744 euros iva inclòs, a càrrec de l’aplicació pressupostària 2311-22602 “Despeses per la igualtat”. 
 
@@ -207,7 +201,6 @@ Atès que és voluntat de les regidories competents la posada en marxa a Tiana d
 
 <!-- pàgina 8 -->
 
-JGL180920 
 
 - Encarregar a la Fundació Itinerarium (G-65505216) la posada en marxa d’un circuit inclusiu al municipi, incloent els serveis d’estudi, senyalització, direcció, foment, disseny i altres, segons oferta presentada, per un import de 7.502 euros, iva inclòs, a càrrec de l’aplicació pressupostària 1530-63101 “Vies Públiques (ampliació camí del mig/millora accessibilitat i mobiliari carrers i camins)”. 
 

@@ -62,7 +62,6 @@ email: ajuntament@llorac.cat
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE LLORAC 
 
 .- Control i vigilància de la xarxa d’aigua - Comunicar les incidències o propostes dels usuaris al seu immediat superior. 
 
@@ -90,9 +89,7 @@ b) Posseir la capacitat funcional per a realitzar les tasques.
 
 <mark>En cas de titulacions obtingudes a l’estranger, han d’estar acompanyades de l’ordre ministerial de reconeixement del títol expedit, de conformitat amb la normativa reguladora de la homologació i consolidació dels títols i estudis estrangers.</mark> 
 
-Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà) – NIF: P-4307400-D 
 
-email: ajuntament@llorac.cat
 
 <!-- pàgina 3 -->
 
@@ -120,13 +117,10 @@ LLORAC
 
 <mark>La llista d’admesos i exclosos es podrà consultar al tauler d’anuncis de l'Ajuntament i a la pàgina web</mark> <u><mark>http://www.llorac.cat i el termini per presentar les sol·licituds per participar en el procés selectiu</mark></u> <mark>comença l’endemà d’aquesta data i finalitza als 20 dies naturals, és a dir, el dia 9 d’abril.</mark> 
 
-Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà) – NIF: P-4307400-D 
 
-email: ajuntament@llorac.cat
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE LLORAC 
 
 <mark>Per a més informació podeu trucar al telèfon de l’Ajuntament,</mark> _<mark>al 977881380.,</mark>_ <mark>en horari d’atenció al públic, dimecres i el primer dissabte de mes</mark> _<mark>de 10 hores a 13 hores</mark>_ <mark>,o al correu electrònic ajuntament@llorac.cat.</mark> 
 
@@ -156,9 +150,7 @@ _SECRETARI/ÀRIA: (pot ser un dels vocals o no)._
 
 <mark>El tribunal pot disposar la incorporació d’assessors especialistes per a totes o alguna de les proves. Els assessors no tenen vot.</mark> 
 
-Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà) – NIF: P-4307400-D 
 
-email: ajuntament@llorac.cat
 
 <!-- pàgina 5 -->
 
@@ -192,13 +184,10 @@ _<mark>La durada màxima d’aquesta prova serà determinada pel tribunal. El re
 
 <mark>Queden exempts de la realització d’aquesta prova els aspirants que acreditin documentalment estar en possessió del certificat A,  de coneixements bàsics de llengua catalana o superior de la Junta Permanent de Català o titulació equivalent, segons l’establert en aquestes bases i es consideraran com a aptes.</mark> 
 
-Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà) – NIF: P-4307400-D 
 
-email: ajuntament@llorac.cat
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE LLORAC 
 
 # <mark>2. Llengua castellana</mark> 
 
@@ -230,13 +219,10 @@ _<mark>Les qualificacions de les proves que no es valorin amb l’apte o no apte
 
 _<mark>La puntuació dels aspirants en cadascuna de les proves és la mitjana aritmètica de les qualificacions atorgades per cadascun dels membres assistents del tribunal qualificador.El resultat final de l’oposició és la suma de les puntuacions obtingudes en el conjunt de les proves puntuables realitzades.</mark>_ 
 
-Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà) – NIF: P-4307400-D 
 
-email: ajuntament@llorac.cat
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE LLORAC 
 
 # **<u><mark>Fase de concurs:</mark></u>** 
 
@@ -272,13 +258,10 @@ AJUNTAMENT DE LLORAC
 
 - <mark>Altres titulacions (màxim 1,5 punts): Les titulacions acadèmiques oficials, quan siguin rellevants per als llocs de treball a proveir, es valoren en funció dels coneixements requerits, competència i especialització d’aquests llocs. No es valoren com a mèrits les titulacions acadèmiques de nivell inferior que siguin necessàries per assolir-ne altres de nivell superior que es puguin al·legar com a requisit o com a mèrit.</mark> 
 
-Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà) – NIF: P-4307400-D 
 
-email: ajuntament@llorac.cat
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE LLORAC 
 
 <mark>A efectes d’equivalència de titulació, només s’admeten les reconegudes pel Ministeri d’Educació i Ciència amb caràcter general i vàlides a tots els efectes.</mark> 
 
@@ -306,9 +289,7 @@ _<mark>Els aspirants proposats han de presentar els documents acreditatius de le
 
 _<mark>Els aspirants que dintre del termini indicat no presentin la documentació, no podran ser contractats, sens perjudici de la responsabilitat en què hagin pogut incórrer en el cas de falsedat en la seva instància. Això, tret de casos de força major, els quals han de ser degudament comprovats i</mark>_ 
 
-Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà) – NIF: P-4307400-D 
 
-email: ajuntament@llorac.cat
 
 <!-- pàgina 9 -->
 
@@ -342,13 +323,10 @@ _<mark>Els aspirants que tinguin la condició de funcionaris públics resten exe
 
 <mark>Contra els actes i resolucions dels tribunals qualificadors, en tant que es tracta d’òrgans col·legiats dependents de la Presidència de la corporació els actes dels quals no exhaureixen la via administrativa, es pot interposar recurs d’alçada davant l’alcalde, en el termini i amb els efectes que estableixen els articles 114 i 115 de la Llei 30/1992, de 26 de novembre.</mark> 
 
-Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà) – NIF: P-4307400-D 
 
-email: ajuntament@llorac.cat
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DE LLORAC 
 
 <mark>Si es vol impugnar l’acord d’aprovació d’aquestes bases, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar des del dia següent de la seva notificació.</mark> 
 

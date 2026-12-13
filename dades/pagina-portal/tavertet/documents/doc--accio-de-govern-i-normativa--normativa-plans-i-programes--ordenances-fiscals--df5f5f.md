@@ -132,11 +132,9 @@ INSTITUT METROPOLITÀ DEL TAXI
 
 <!-- pàgina 3 -->
 
-BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
 28 / 3 / 2003 
 
-Núm. 75 / Pàg. 3 
 
 # Índex 
 
@@ -224,11 +222,9 @@ CONSORCI DEL PARC AGRARI DEL BAIX LLOBREGAT
 
 <!-- pàgina 95 -->
 
-BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
 28 / 3 / 2003 
 
-Núm. 75 / Pàg. 95 
 
 # Administració Local 
 
@@ -342,9 +338,7 @@ Tercer. - Aprovar provisionalment per a l'exercici 2003 i següents la modificac
 
 <!-- pàgina 96 -->
 
-BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
-Núm. 75 / Pàg. 96 
 
 28 / 3 / 2003 
 

@@ -101,7 +101,6 @@ En virtut de l’anterior: Resolc:
 
 **Ajuntament de les Planes d’Hostoles** 
 
-Vall d’Hostoles La Garrotxa 
 
 |2023/932|31/07/2023|110-23|1.936,00|SYNCRO EVENTS, S.L|
 |---|---|---|---|---|
@@ -149,7 +148,6 @@ Vall d’Hostoles La Garrotxa
 
 **Ajuntament de les Planes d’Hostoles** 
 
-Vall d’Hostoles La Garrotxa 
 
 |2023/972|07/08/2023|202301O137480|169,87|BASSOLS ENERGIA COMERCIAL S.L|
 |---|---|---|---|---|

@@ -46,7 +46,6 @@ Així mateix, en data 15 de febrer de 2023, l’ Arquitecte municipal de les Pla
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -92,7 +91,6 @@ L’article 199 del Decret Legislatiu 1/2010, de 3 d’agost, pel qual s'aprova 
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -128,7 +126,6 @@ Al mateix temps, l’article 212, apartats 1 i 2, i l’article 213, novament de
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 

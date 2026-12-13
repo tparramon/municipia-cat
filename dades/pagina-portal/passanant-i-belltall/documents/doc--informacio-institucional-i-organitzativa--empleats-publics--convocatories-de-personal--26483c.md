@@ -124,7 +124,6 @@ Per ser admesos/es en aquest procés de selecció per cobrir un lloc de treball 
 - expedient disciplinari, del servei de qualsevol administració pública. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jiménez - DNI ** (TCAT) el dia 08/02/2019 a les 20:40:29 i Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 12/02/2019 a les 13:29:04
 ```
 
@@ -161,7 +160,6 @@ Per acreditar les condicions acadèmiques esmentades, es poden aportar els certi
 Les persones aspirants que tinguin alguna discapacitat física s’atendran al que estableix l’article 38.3, segon paràgraf, de la Llei 13/1982, de 7 d’abril d’integració social dels minusvàlids, de conformitat amb les condicions personals d’aptitud per a l’exercici de les funcions corresponents que s’han d’acreditar, en cada cas, mitjançant un dictamen vinculant lliurat per l’equip multiprofessional competent, el qual s’ha de presentar abans del començament de les proves selectives. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jiménez - DNI ** (TCAT) el dia 08/02/2019 a les 20:40:29 i Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 12/02/2019 a les 13:29:04
 ```
 
@@ -200,7 +198,6 @@ Cal acompanyar a la sol·licitud la documentació següent:
 Un cop finalitzat el termini de presentació es publicarà la relació de sol·licituds admeses i excloses i se seguiran el terminis establerts a l’apartat 7 d’aquestes bases. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jiménez - DNI ** (TCAT) el dia 08/02/2019 a les 20:40:29 i Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 12/02/2019 a les 13:29:04
 ```
 
@@ -235,7 +232,6 @@ Consistirà en les fases següents:
 A l’hora convocada, els aspirants, no exempts de realitzar la prova de llengua catalana, s’hauran de presentar a les dependències municipals per  realitzar l’exercici, de caràcter obligatori i eliminatori, que tindrà per objecte <u>l’avaluació del coneixement de la llengua catalana, mitjançant les proves disposades per l’òrgan de selecció amb l’assessorament de</u> tècnics competents en matèria de normalització lingüística. El temps per realitzar aquest 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jiménez - DNI ** (TCAT) el dia 08/02/2019 a les 20:40:29 i Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 12/02/2019 a les 13:29:04
 ```
 
@@ -284,7 +280,6 @@ Per la realització de cursos, seminaris o programes de perfeccionament relacion
 - Per cursos superiors a 101 hores lectives: 0,50 punts per curs 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jiménez - DNI ** (TCAT) el dia 08/02/2019 a les 20:40:29 i Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 12/02/2019 a les 13:29:04
 ```
 
@@ -331,7 +326,6 @@ Es comptarà el nivell més elevat.
 La Comissió de Selecció  convocarà les persones aspirants per a l’avaluació de les característiques personals requerides per al lloc de treball i podrà utilitzar els sistemes d’avaluació que consideri més adequats: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jiménez - DNI ** (TCAT) el dia 08/02/2019 a les 20:40:29 i Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 12/02/2019 a les 13:29:04
 ```
 
@@ -370,7 +364,6 @@ Quan existeixi la necessitat de contractar una persona, l’oferta s’adreçar�
 Les sol·licituds que es presentin durant la vigència d’aquestes bases passaran a formar part de la borsa de treball per cobrir necessitats similars a les exposades en aquestes bases. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jiménez - DNI ** (TCAT) el dia 08/02/2019 a les 20:40:29 i Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 12/02/2019 a les 13:29:04
 ```
 
@@ -409,7 +402,6 @@ La Comissió Tècnica d’Avaluació actuarà amb funcions de Tribunal Qualifica
 El Tribunal Qualificador no podrà constituir-se ni actuar, sense l’assistència de més de la meitat dels seus membres, i les decisions s’adoptaran per majoria de vots, essent indispensables presencialment a la convocatòria el president i secretari, que quedaran facultats per resoldre qualsevol incident, dubte o discrepància que pugui produir-se durant 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jiménez - DNI ** (TCAT) el dia 08/02/2019 a les 20:40:29 i Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 12/02/2019 a les 13:29:04
 ```
 
@@ -440,7 +432,6 @@ L’alcaldessa En dono fe, El secretari
 M. Carme Amenós i Fabregat Antoni Garcia i Jiménez 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jiménez - DNI ** (TCAT) el dia 08/02/2019 a les 20:40:29 i Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 12/02/2019 a les 13:29:04
 ```
 

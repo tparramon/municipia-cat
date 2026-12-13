@@ -141,7 +141,6 @@ Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 9382360
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 5 -->
 
@@ -304,7 +303,6 @@ Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 9382360
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 8 -->
 
@@ -369,7 +367,6 @@ Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 9382360
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 9 -->
 
@@ -443,7 +440,6 @@ Ajust aplicable únicament en l’avaluació del compliment dels objectius de la
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 10 -->
 
@@ -533,7 +529,6 @@ STAT  MUNICIPAL  HABITATGE LA POBLA DE LILLET<br>Ingressos a efectes de comptabi
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 13 -->
 
@@ -546,7 +541,6 @@ AJUSTOS ALS USOS NO FINANCERS EN TERMES SEC<br>13. Altres ((+/-) especificar)<br
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 14 -->
 
@@ -615,7 +609,6 @@ Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 9382360
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 15 -->
 
@@ -665,7 +658,6 @@ Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 9382360
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 16 -->
 
@@ -708,7 +700,6 @@ Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 9382360
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 17 -->
 
@@ -767,5 +758,4 @@ Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 9382360
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 

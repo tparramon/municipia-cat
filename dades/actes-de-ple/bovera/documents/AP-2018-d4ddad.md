@@ -57,7 +57,6 @@ C/ Major,20-22         25178 BOVERA (Lleida) Telèfon 973 13 31 39         Fax 9
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE BOVERA 
 
 
 # **Desenvolupament de la sessió** 
@@ -88,11 +87,9 @@ Desprès que el Sr. Alcalde mostri al ple el projecte de la sala de vetlla. El S
 
 El Ple aprova la proposta amb els vots favorables dels quatre regidors del grup de CiU, els tres regidors del grup IXB – AM hi voten en contra. 
 
-C/ Major,20-22         25178 BOVERA (Lleida) Telèfon 973 13 31 39         Fax 973 13 31 39       e-mail: ajuntament@bovera.ddl.net
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE BOVERA 
 
 
 # **2. Aprovació, de la cessió gratuïta del dret de superfície sobre la finca ubicada al Carrer Baix núm. 1 del municipi de Bovera** 
@@ -125,11 +122,9 @@ Atesos els antecedents exposats **MANIFESTA** a l’Ajuntament la seva intenció
 
 L’anterior de conformitat amb les següents condicions i obligacions a assumir per l’Ajuntament: 
 
-C/ Major,20-22         25178 BOVERA (Lleida) Telèfon 973 13 31 39         Fax 973 13 31 39       e-mail: ajuntament@bovera.ddl.net
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE BOVERA 
 
 
 # <u>Obligacions i condicions que assumeix l’Ajuntament:</u> 
@@ -172,11 +167,9 @@ A  Lleida a ____________ de març de 2018 .
 
 Signat: ____________ 
 
-C/ Major,20-22         25178 BOVERA (Lleida) Telèfon 973 13 31 39         Fax 973 13 31 39       e-mail: ajuntament@bovera.ddl.net
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE BOVERA 
 
 
 # **DELIBERACIÓ** 
@@ -207,4 +200,3 @@ Finalment, i no havent-hi més assumptes a tractar, s’aixeca la sessió quan s
 
 Vist-i-plau La Secretària L’Alcalde CPISR-1 C Firmado digitalmente CPISR-1 C Firmado digitalmente por ÀNGELS por CPISR-1 C ÀNGELS SOLÉ Oscar CPISR-1 C Oscar Acero Giral Fecha: 2018.07.10 Acero Giral Fecha: 2018.07.10 12:56:50 +02'00' SOLÉ 12:56:29 +02'00' Ma. Àngels Solé Pellisé Òscar Acero Giral 
 
-C/ Major,20-22         25178 BOVERA (Lleida) Telèfon 973 13 31 39         Fax 973 13 31 39       e-mail: ajuntament@bovera.ddl.net

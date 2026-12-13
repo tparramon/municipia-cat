@@ -130,10 +130,7 @@ realitzarà segons la disponibilitat pressupostària:
 PLA DE TREBALL 2025
 
 Registre de Convenis - Cons. del Parc Agrari del Baix Llobregat
-Conveni núm. 1 de data 09/01/2026
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Codi Segur de Verificació (CSV): Adreça de validació: https://seuelectronica.diba.cat
 
 <!-- pàgina 3 -->
 
@@ -195,12 +192,8 @@ l en prova de conformitat, signen el present Pla de Treball en el lloc i data in
 duplicat i a un sol efecte,
 
 Registre de Convenis - Cons. del Parc Agrari del Baix Llobregat
-Conveni núm. 1 de data 09/01/2026
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Codi Segur de Verificació (CSV): Adreça de validació: https://seuelectronica.diba.cat
-Pàgina 3
 
 <!-- pàgina 4 -->
 
@@ -246,12 +239,9 @@ President/a Ens EVA MARIA MARTINEZ MORALES Signa 09/01/2026, 11:18
 Secretaria Delegada (SIG) — Dona fe 09/01/2026, 13:55
 
 Registre de Convenis - Cons. del Parc Agrari del Baix Llobregat
-Conveni núm. 1 de data 09/01/2026
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
 Codi Segur de Verificació (CSV):
 
 Adreça de validació: https://seuelectronica.diba.cat
 
-Pàgina 4

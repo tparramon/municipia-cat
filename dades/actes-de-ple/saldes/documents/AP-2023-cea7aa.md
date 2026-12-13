@@ -177,7 +177,6 @@ Els edictes de convocatòria de la informació pública han d'enviar-se en el te
 <u>Ajuntament de Saldes.                                                                                CIF P-0818900- C</u> 
 
 
-Pl. Pedraforca, s/n 08697 Saldes (Berguedà) Tel. 93 825 80 05  Fax 93 825 80 69 saldes@diba.cat <u>www.saldes.cat</u> 
 
 - b) El termini d'exposició al públic del projecte o de l'instrument. 
 
@@ -249,7 +248,6 @@ x   En un 2,5%
 
 <u>Ajuntament de Saldes.                                                                                CIF P-0818900- C</u> 
 
-Pl. Pedraforca, s/n 08697 Saldes (Berguedà) Tel. 93 825 80 05  Fax 93 825 80 69 saldes@diba.cat <u>www.saldes.cat</u> 
 
 
    No s’adeqüen encara en aquesta nòmina, en trobar-se pendent de l’aprovació del ple. 
@@ -288,7 +286,6 @@ x     Tots els conceptes salarials s’incrementen un 2,5 %
 
 <u>Ajuntament de Saldes.                                                                                CIF P-0818900- C</u> 
 
-Pl. Pedraforca, s/n 08697 Saldes (Berguedà) Tel. 93 825 80 05  Fax 93 825 80 69 saldes@diba.cat <u>www.saldes.cat</u> 
 
 
 X     Es manté la retribució pactada en el contracte (sempre que sigui igual o superior al SMI 2022) 
@@ -371,7 +368,6 @@ _Primer_ .- Aprovar el Compte de gestió i recaptació rendit per la ORGT a l’
 
 <u>Ajuntament de Saldes.                                                                                CIF P-0818900- C</u> 
 
-Pl. Pedraforca, s/n 08697 Saldes (Berguedà) Tel. 93 825 80 05  Fax 93 825 80 69 saldes@diba.cat <u>www.saldes.cat</u> 
 
 
 _Segon_ .- Notificar el present acord al Organisme de Gestió Tributària de la Diputació de Barcelona.” 
@@ -406,7 +402,6 @@ Tractat l’assumpte, per unanimitat dels assitents s’adopta  l’acord següe
 
 <u>Ajuntament de Saldes.                                                                                CIF P-0818900- C</u> 
 
-Pl. Pedraforca, s/n 08697 Saldes (Berguedà) Tel. 93 825 80 05  Fax 93 825 80 69 saldes@diba.cat <u>www.saldes.cat</u> 
 
 
 projecte “Impuls de la Gestió digital i el Govern obert municipal”, en el marc de la xarxa de suport al Govern digital de la Diputació de Barcelona. 
@@ -439,7 +434,6 @@ La Corporació municipal per unanimitat aprova el següent:
 
 <u>Ajuntament de Saldes.                                                                                CIF P-0818900- C</u> 
 
-Pl. Pedraforca, s/n 08697 Saldes (Berguedà) Tel. 93 825 80 05  Fax 93 825 80 69 saldes@diba.cat <u>www.saldes.cat</u> 
 
 
 **TERCER** .- Considerar que, en el cas que no es presentessin al·legacions en el termini indicat, l’acord esdevindrà definitiu. 
@@ -478,7 +472,6 @@ Aula de Cultura. (Antigua escola Pedraforca), 20 EUR les 3 primeres hores, 5 EUR
 
 <u>Ajuntament de Saldes.                                                                                CIF P-0818900- C</u> 
 
-Pl. Pedraforca, s/n 08697 Saldes (Berguedà) Tel. 93 825 80 05  Fax 93 825 80 69 saldes@diba.cat <u>www.saldes.cat</u> 
 
 
 Local polivalent. (Centre Cívic), 50 EUR les 3 primeres hores, 5 EUR/hora les posteriors. Aula Centre Cívic. (Centre Cívic), 20 EUR les 3 primeres hores, 5 EUR/hora les posteriors. Aula auxiliar. (Centre Cívic), 20 EUR les 3 primeres hores, 5 EUR/hora les posteriors. Pista poliesportiva (amb ús de vestidors). diürn: 30 EUR les 3 primeres hores, 5 EUR/hora les posteriors, nocturn: 50 EUR les 3 primeres hores, 10 EUR/hora les posteriors. Local polivalent. (Maçaners), 20 EUR les 3 primeres hores, 5 EUR/hora les posteriors. Baixos escola. (Maçaners), 20 EUR les 3 primeres hores, 5 EUR/hora les posteriors. Habitatges dotacionals i altres habitatges de propietat municipal.  5,52 € m2 Es considera Horari nocturn pels mesos de novembre a març de 18hs a 8hs, i pels mesos d'abril a octubre de 21hs a 7hs. 
@@ -548,7 +541,6 @@ b) La modernització arquitectònica i de sostenibilitat energètica dels edific
 <u>Ajuntament de Saldes.                                                                                CIF P-0818900- C</u> 
 
 
-Pl. Pedraforca, s/n 08697 Saldes (Berguedà) Tel. 93 825 80 05  Fax 93 825 80 69 saldes@diba.cat <u>www.saldes.cat</u> 
 
 Per tant, en una primera fase, la finalitat del projecte “EQUIPAMENTS 2030: RESPONSABLES I EDUCADORS” és adequar i complir els PILARS següents: 
 
@@ -598,7 +590,6 @@ Es dona compte al ple, dels Decrets de l’alcaldia números del 94 del 2022 al 
 
 # <u>Ajuntament de Saldes.                                                                                CIF P-0818900- C</u> 
 
-Pl. Pedraforca, s/n 08697 Saldes (Berguedà) Tel. 93 825 80 05  Fax 93 825 80 69 saldes@diba.cat <u>www.saldes.cat</u> 
 
 |10/2023|Aprovació factures|
 |---|---|

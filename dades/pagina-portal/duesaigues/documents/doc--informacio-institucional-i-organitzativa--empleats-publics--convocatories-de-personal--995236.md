@@ -77,8 +77,6 @@ _Admesos:_
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-NOÈLIA TARRAGÓ REGODESEBES - DNI ** (SIG) el dia 23/11/2020 a les 13:41:33
 ```
 
 <!-- pàgina 3 -->
@@ -117,8 +115,6 @@ Els membres de la Comissió de valoració es poden abstenir i els aspirants pode
 Tercer. El mateix dia de la publicació de les llistes definitives s’ha d’anunciar la data, l’hora i el lloc de realització dels exercicis, mitjançant exposició pública en la seu electrònica de l’Ajuntament. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-NOÈLIA TARRAGÓ REGODESEBES - DNI ** (SIG) el dia 23/11/2020 a les 13:41:33
 ```
 
 <!-- pàgina 4 -->
@@ -134,7 +130,5 @@ Determinar que els anuncis successius es publicaran a la seu electrònica de l�
 ## **Alcaldessa** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-NOÈLIA TARRAGÓ REGODESEBES - DNI ** (SIG) el dia 23/11/2020 a les 13:41:33
 ```
 

@@ -47,7 +47,6 @@ CPISR-1 C CPISR-1 C PERE VILA Rafael Berga FRIGOLA
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 6. Proposta d'aprovació d'una llicència d'obres a nom del Sr. P.D.M. ubicada al veïnat de Bellaire, 6. 
 
@@ -83,7 +82,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 1
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 22. Proposta d'aprovació del canvi de titularitat dels drets funeraris dels nínxols núm. 26 i 27, i permuta dels drets funeraris del nínxol núm. 47 pel nínxol 25, a favor de la senyora M.P.M.C.. 
 
@@ -121,7 +119,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 1
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 - REN. 838 – 290416 – De Diputació Girona : certificat Ple Diputació del 190416 donant suport a la moció de la CUP als ajuntaments investigats per l’Audiència Nacional i el Dret a Decidir. 
 
@@ -151,7 +148,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 1
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 modificacions. Faran fotos de tots els habitatges i llavors es reuniran amb ajuntament i tècnics per treballar conjuntament amb les divergències detectades. 
 
@@ -181,7 +177,6 @@ Tercer.- Expedir les corresponents ordres de pagament contra la Tresoreria munic
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 ## **5. Proposta d'aprovació d'una denegació d'una comunicació d'obres per instal·lar electricitat agrícola a la parcel·la 21 del polígon 2 de les Preses, a nom del Sr. A.R.V..** 
 
@@ -209,7 +204,6 @@ Vista la instància presentada, en data 6 d'abril de 2016 (RE núm. 1-2016-00062
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 Vist que la documentació presentada per l’interessat és suficient i adequada, la qual consta en l’expedient amb referència núm. 144 - 01 11 006 29/2016. 
 
@@ -237,7 +231,6 @@ _Cinquè.-_ Advertir a l’interessat que si en el transcurs d’algun dels dos 
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 Sisè.- Advertir que els requisits particulars d’aquest comunicació són els següents: 
 
@@ -273,7 +266,6 @@ _Setè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 dels recàrrecs de pròrroga i apressament consegüents si no ho efectua en l’esmentat termini. 
 
@@ -303,7 +295,6 @@ _Segon.-_ Comunicar el present acord a la Tresoreria municipal i a l’Intervenc
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 Vista la instància en data 18 d'abril de 2016, (REN núm. 1-2016-000734-1), on la Sra. N.H., en representació del Sr. G.H., sol·licita la baixa del rebut **1601000801,** corresponent a l’exercici 2016, per la matriculació a França amb data 16 d’abril de 2015, amb la matrícula núm. DQ-917-TA. 
 
@@ -338,7 +329,6 @@ Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la 
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 - deutes entre 150,00 € i 3.000,00 €: 6 mesos 
 
@@ -378,7 +368,6 @@ Vist l’article 43.1 de l’ordenança fiscal general núm. 1 reguladora de la 
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 per contribuent sigui superior a 3.000,00 € i el termini de pagament sigui superior a 8 mesos.” 
 
@@ -411,7 +400,6 @@ Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la 
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 ## <u>Terminis d’ajornament i fraccionament:</u> 
 
@@ -453,7 +441,6 @@ Vist l’article 43.1 de l’ordenança fiscal general núm. 1 reguladora de la 
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 “1. Com a regla general, el sol·licitant ha d'oferir una garantia de pagament en forma d'aval prestat per bancs, caixes d'estalvis, cooperatives de crèdit o societats de garantia recíproca autoritzats a operar en tot l'Estat, quan l’import del deute tributari per contribuent sigui superior a 3.000,00 € i el termini de pagament sigui superior a 8 mesos.” 
 
@@ -484,7 +471,6 @@ Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la 
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 “3. Com a norma general, i a petició de l’obligat/da tributari, abans de la finalització del període voluntari (per a deutes en període de cobrament voluntari) o en qualsevol moment abans de l’acord d’alienació dels béns embargats (per a deutes en via executiva), es podran atorgar els següents terminis: 
 
@@ -524,7 +510,6 @@ d) Motiu de la petició.
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 Vist l’article 43.1 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
@@ -554,7 +539,6 @@ _Quart.-_ Notificar aquest acord a l’interessat.
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 ## **12. Proposta d'aprovació d'una liquidació de plusvàlues del protocol 875/2016 a nom de N.F. i I.F. d'una finca situada a l'Av. Zona Esportiva, 23** 
 
@@ -591,7 +575,6 @@ Ateses les determinacions de l’Ordenança fiscal núm. 6, reguladora de l’Im
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text Refós de la Llei reguladora de les Hisendes Locals. 
 
@@ -625,7 +608,6 @@ _Tercer_ .- Notificar als interessats amb indicació dels recursos que poden int
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 ## **15. Proposta d'aprovació d'una liquidació de plusvàlua del protocol 984/2016 a nom del Sr. M.R.P.al carrer de la Fageda, 13.** 
 
@@ -659,7 +641,6 @@ _Primer.-_ Aprovar la devolució de la fiança de 660,00 euros, dipositada pel S
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 _Segon.-_ Comunicar el present acord a la Tresoreria municipal i a la Intervenció municipal de l’Ajuntament, perquè procedeixi a la devolució de la fiança al Sr. J.M.S., i a la seva comptabilització. 
 
@@ -691,7 +672,6 @@ _Segon_ .- Comunicar als interessats que la taxa anual de conservació del Cemen
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 Alhora podrà **<u>abonar l’import de 5,40 euros corresponent a l’expedició del present títol funerari, el qual podrà passar a recollir per l’Àrea de Recaptació municipal de l’Ajuntament</u>** <u>. Podeu fer efectiu aquest import presencialment davant de</u> l’Ajuntament de les Preses, o en qualsevol dels comptes bancaris titularitat de l’Ajuntament següents: 
 
@@ -721,7 +701,6 @@ Oficina de La Caixa (Les Preses): ES47 2100.8184.00.2300022161 Oficina del Banc 
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 _Tercer.-_ Aprovar la liquidació de la corresponent taxa de canvi de titularitat del nínxol número 344 i comunicar-ho a l’Àrea de Recaptació per a fer les modificacions oportunes al Padró fiscal d’Arbitris per l’any 2016. 
 
@@ -751,7 +730,6 @@ Vist l’escrit presentat per la Sra. L.C.S., en data 6 de maig de 2016 (RE núm
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -779,7 +757,6 @@ _Segon_ .- Aprovar, sens perjudici del dret de titularitat i del dret de tercers
 
 <!-- pàgina 24 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 municipal de les Preses ( _titularitat del Sr. F.M.P., difunt)_ amb el dret funerari del nínxol número 25 del Cementiri municipal de les Preses ( _titularitat de l’ajuntament de les Preses),_ a favor de la senyora M.P.M.C.. 
 
@@ -809,7 +786,6 @@ Atès que l’Ordenança núm. 14, reguladora de la _“Taxa per a la recollida,
 
 <!-- pàgina 25 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 _1.- La quota tributària de la taxa per la prestació del servei de recollida, tractament i eliminació de residus comercials consistirà en una quantitat fixa, per unitat de local, que es determinarà en funció de la naturalesa i el destí dels immobles als quals es desenvolupi l’activitat generadora del residu._ 
 
@@ -849,7 +825,6 @@ D’acord amb els criteris d’adjudicació establerts a la clàusula 10ª del P
 
 <!-- pàgina 26 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 20 punts – menor preu ofert – 59.332,66 € + IVA (7.891,24 €) 10 punts - 24 punts – 30 punts – 3 punts – 13 punts - 
 
@@ -879,7 +854,6 @@ S’aixeca la reunió, estenent-se la present acta que es signa en prova de conf
 
 <!-- pàgina 27 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 Joan Castaño Augé Anna Puig Soler 
 
@@ -913,7 +887,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 28 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 ### “ **CONVENI DE COL·LABORACIÓ ENTRE AJUNTAMENT** 
 
@@ -958,7 +931,6 @@ I d’una altra part:
 
 <!-- pàgina 29 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 justifica la realització de l’activitat, no podrà ser beneficiària de cap més subvenció o s’haurà de sotmetre a un expedient de reintegrament. 
 
@@ -994,7 +966,6 @@ Reunits a les Preses,      de maig de 2016.
 
 <!-- pàgina 30 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 D’una part: 
 
@@ -1033,7 +1004,6 @@ I d’una altra part:
 
 <!-- pàgina 31 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 **Novè.-** L’import atorgat, en virtut d’aquest conveni, s’aplicarà al finançament d’activitats incloses en l’objecte social que figura en els estatuts de l’entitat. 
 
@@ -1069,7 +1039,6 @@ _Primer._ - Aprovar la sol·licitud d’una subvenció d’acord amb la convocat
 
 <!-- pàgina 32 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 _Segon.-_ Encomanar i facultar a l’Alcaldia per realitzar totes les gestions necessàries per implementar el present acord dintre del termini de presentació de sol·licituds que finalitza el proper dia 30 de maig de 2016. 
 
@@ -1103,7 +1072,6 @@ _Primer_ .- Aprovar el “Conveni de gestió de la xarxa de desfibril·ladors de
 
 <!-- pàgina 33 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -1135,7 +1103,6 @@ _Per tot l'exposat, formalitzen aquest conveni de gestió de béns amb subjecci�
 
 <!-- pàgina 34 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 **_Primer._** _L’objecte del conveni és establir els termes i condicions de la gestió de la xarxa de desfibril·ladors de l’Ajuntament de les Preses, composta per 2 desfibril·ladors fixos i 1 desfibril·lador mòbil._ 
 
@@ -1171,7 +1138,6 @@ _D’acord amb Dipsalut, l’Ajuntament de les Preses podrà requerir canvis d�
 
 <!-- pàgina 35 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 - _Incloure els desfibril·ladors fixos en el sistema d’informació Aivianet per realitzar el control i la vigilància remota i així garantir que cabines i desfibril·ladors estan operatius i en disposició a ser utilitzats._ 
 
@@ -1197,7 +1163,6 @@ _L’Ajuntament de les Preses es compromet a comunicar a Dipsalut qualsevol inci
 
 <!-- pàgina 36 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 - _No modificar la ubicació dels béns cedits sense l'autorització expressa de Dipsalut durant el termini de vigència d’aquest conveni._ 
 
@@ -1229,7 +1194,6 @@ _Dipsalut proporcionarà material de divulgació (vídeos, tríptics, espais rad
 
 <!-- pàgina 37 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 **_Desè_** _. La cessió gratuïta de desfibril·ladors és indefinida i d’acord amb la clàusula dotzena del conveni de cessió gratuïta de desfibril·ladors, signat entre Dipsalut i l’Ajuntament de les Preses, si els béns cedits no es destinen a les finalitats establertes en aquest conveni, aquests revertiran automàticament de ple dret al patrimoni de Dipsalut, el qual tindrà dret a rebre, si escau, el valor dels danys i perjudicis causats i el del detriment experimentat pels béns._ 
 
@@ -1261,7 +1225,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 38 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 ### “ **CONVENI DE COL·LABORACIÓ ENTRE AJUNTAMENT I** 
 
@@ -1304,7 +1267,6 @@ I d’una altra part:
 
 <!-- pàgina 39 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 justifica la realització de l’activitat, no podrà ser beneficiària de cap més subvenció o s’haurà de sotmetre a un expedient de reintegrament. 
 
@@ -1340,7 +1302,6 @@ Vist l’article 42 de l’ordenança fiscal general núm. 1 reguladora de la ge
 
 <!-- pàgina 40 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 “1. Les sol·licituds d'ajornament o fraccionament, que cal presentar a l’Ajuntament o a XALOC, han de contenir, necessàriament, les dades següents: 
 
@@ -1378,7 +1339,6 @@ _Primer.-_ Estimar la sol·licitud presentada pel senyor A.A.P., i alhora, aprov
 
 <!-- pàgina 41 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 quotes d’IBI, en relació a la finca amb referència cadastral número Urbana 5358405DG5655N0023SS de l’habitatge situat a AV DE L'ESTACIO, 2 3C, corresponent a l’exercici 2016 d’acord amb els imports i terminis següents: 
 
@@ -1411,7 +1371,6 @@ Vist que, el pressupost conforme al cost estimat de les obres sol·licitades puj
 
 <!-- pàgina 42 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 Atès que, d’acord amb l’article 21.1.q) de la Llei 7/1985, de 2 d’abril, reguladora de les Bases de règim local i l’article 53.1.r) del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, la competència per l’atorgament de les llicències correspon a l’Alcaldia. No obstant això, aquesta competència va ser delegada a la Junta de govern local per l’Alcaldia en data 22 de juny de 2015. 
 
@@ -1441,7 +1400,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 43 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 **6-** El sentit d’obertura de les portes i finestres de la planta baixa, tret d’una disposició en contra, no podrà envair l’espai destinat a voreres o calçada de la via pública. 
 
@@ -1473,7 +1431,6 @@ Vista la instància presentada en data 11 de maig de 2016 (RE núm. 1-2016-00096
 
 <!-- pàgina 44 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
@@ -1513,7 +1470,6 @@ f) Lloc, data i signatura del peticionari.
 
 <!-- pàgina 45 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 5. L'atorgament d'un fraccionament no pot comportar la devolució d'ingressos ja recaptats, i aquests tindran sempre la consideració de primer pagament a compte.” 
 
@@ -1546,7 +1502,6 @@ Vistes les bases específiques aprovades pel Ple de la Diputació de Girona, en 
 
 <!-- pàgina 46 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/7, de data 18/05/2016 19:00:00_ 
 
 per facilitar l’accés a les noves tecnologies, per l’any 2016, publicades en el BOP de Girona núm. 7, de data 13 de gener de 2016. 
 

@@ -107,7 +107,6 @@ Si no hi ha intervencions, passem a la votació de l’acta de la sessió ordin�
 
 Passem al segon punt de l’ordre del dia que té per títol “Despatx oficial”. 
 
-Pàg. 3/98
 
 <!-- pàgina 4 -->
 
@@ -189,7 +188,6 @@ Es dona compte de la relació de Decrets d’alcaldia dictats des de l’última
 |87/2022|04/08/2022|Decret pel qual es concedeix llicència urbanística de legalització de les<br>obres compreses en la «_Certificació as built de les obres executades_»<br>(sense llicència) en relació al «_Projecte de modificació de la explotació_<br>_ramadera ubicada a la finca Mas Salvanera ubicada al terme municipal de_<br>_Beuda. La Garrotxa (Girona)»._|
 
 
-Pàg. 5/98
 
 <!-- pàgina 6 -->
 
@@ -241,7 +239,6 @@ _La tramesa d’aquesta informació al Ministeri d’Hisenda s’ha d’efectuar
 
 _A aquests efectes, el dia 9 de setembre de 2022 s’emet una Memòria d’alcaldia sobre les Línies Fonamentals que serviran de base per a l’elaboració del Pressupost municipal per a l’exercici econòmic 2023; tot i que cal destacar la dificultat de calcular previsions_ 
 
-Pàg. 7/98
 
 <!-- pàgina 8 -->
 
@@ -307,7 +304,6 @@ Any 2022                                            Any 2023 NS / NC NS / NC (Mo
 |---|---|
 
 
-Pàg. 9/98
 
 <!-- pàgina 10 -->
 
@@ -357,7 +353,6 @@ _2) Interessos de demora pagats en el trimestre:_
 
 _3) Factures o documents justificatius pendents de pagament al final del trimestre, amb indicació del número i quantia global de les obligacions pendents en les que s’estan incomplint els terminis de pagament previstos a la Llei 15/2010, de 5 de juliol, i període mitjà de pagament en dies:_ 
 
-Pàg. 11/98
 
 <!-- pàgina 12 -->
 
@@ -378,7 +373,6 @@ A aquests efectes, en data 20 de setembre de 2022 s’han emès els informes tri
 
 # **b) Saldo de deute viu i venciments del deute en els propers deu anys** 
 
-Pàg. 13/98
 
 <!-- pàgina 14 -->
 
@@ -400,7 +394,6 @@ SECRETÀRIA INTERVENTORA: En compliment del que disposa l’article 10.2 de la L
 
 _«De la consulta del Registre Comptable de Factures i de la comptabilitat:_ 
 
-Pàg. 14/98
 
 <!-- pàgina 15 -->
 
@@ -423,7 +416,6 @@ Aquest punt només té efectes informatius i no està sotmès a votació. El Ple
 
 Posteriorment, el Consell Comarcal va acceptar l’encàrrec de gestió sol·licitat per a l’assistència tècnica en diferents funcions relacionades amb les tecnologies de la informació i de l’administració electrònica  que prestarà el Servei de Sistemes d’Informació. 
 
-Pàg. 15/98
 
 <!-- pàgina 16 -->
 
@@ -453,7 +445,6 @@ Segons l’informe tècnic de la responsable del Servei de Sistemes d’Informac
 
 - Increment en un 24% del nombre de peticions de suport que rep el Servei de Sistemes d’Informació. 
 
-Pàg. 16/98
 
 <!-- pàgina 17 -->
 
@@ -491,7 +482,6 @@ Considerant que l’Ajuntament de Beuda no disposa de mitjans tècnics i persona
 
 - Articles 3.1, 25.1.c), i 28.1.a) i 2 del Decret legislatiu 4/2003, de 4 de novembre, pel qual s’aprova el Text refós de la Llei de l’organització comarcal de Catalunya. 
 
-Pàg. 17/98
 
 <!-- pàgina 18 -->
 
@@ -537,7 +527,6 @@ De conformitat amb els antecedents i fonaments de dret exposats, aquesta alcaldi
 
 **QUART.** Autoritzar i Disposar la despesa (fases AD), de caràcter plurianual, derivada de la formalització de l’encàrrec de gestió amb càrrec a l’aplicació 2022 1 920 46506 “Consell Comarcal – Assistència tècnica sistemes informació i adm. electrònica” del Pressupost municipal vigent; així com també, comprometre’s a consignar crèdit pressupostari adequat i suficient en els exercicis 
 
-Pàg. 18/98
 
 <!-- pàgina 19 -->
 
@@ -561,7 +550,6 @@ No obstant això, poden optar per interposar recurs de reposició davant el mate
 
 Les administracions públiques poden formular el requeriment previ al recurs contenciós administratiu davant el mateix òrgan que ha dictat aquesta Resolució, en el termini de dos mesos, d’acord amb l’article 44 de la Llei 29/1998, de 13 de juliol, reguladora de la jurisdicció contenciosa administrativa, o bé directament interposar un recurs contenciós administratiu davant els jutjats de l’ordre contenciós administratiu corresponents, en el termini de dos mesos. Ambdós terminis es comptaran des de l’endemà de la notificació d’aquesta resolució. 
 
-Pàg. 19/98
 
 <!-- pàgina 20 -->
 
@@ -592,7 +580,6 @@ _La finalitat és la d’assessorar i resoldre incidències en matèria de siste
 |_Xarxa avançat_|_Muntatge xarxa: disseny de la xarxa,_<br>_instal·lació equipament, etc._<br>_Altres de similars característiques_|_Cost hora_<br>_A2_|
 
 
-Pàg. 20/98
 
 <!-- pàgina 21 -->
 
@@ -630,7 +617,6 @@ _I suposaria externalitzar part de les funcions o tasques que actualment desenvo
 
 - _Altres de similars característiques consensuades prèviament amb l’Ajuntament._ 
 
-Pàg. 21/98
 
 <!-- pàgina 22 -->
 
@@ -662,7 +648,6 @@ _La finalitat d’aquesta assistència és la de potenciar el suport en la millo
 |_d’administració_<br>_electrònica_|_en matèria d’administració electrònica._|_C1_|
 
 
-Pàg. 22/98
 
 <!-- pàgina 23 -->
 
@@ -696,7 +681,6 @@ _La finalitat és la d’assessorar i resoldre incidències en matèria de siste
 |_Equipament_|_Configuració_<br>_estacions_<br>_de_<br>_treball_<br>_(ordinadors,_<br>_portàtils...)_<br>_Configuració perifèrics (impressores, escàners...)_<br>_Resolució incidències usuaris_<br>_Formació als usuaris_<br>_Altres de similars característiques_|_Cost_<br>_hora C1_|
 
 
-Pàg. 23/98
 
 <!-- pàgina 24 -->
 
@@ -728,7 +712,6 @@ _La finalitat és la d’oferir suport als ajuntaments de la comarca que vulguin
 
 # _<u>1.5. Emmagatzematge de dades</u>_ 
 
-Pàg. 24/98
 
 <!-- pàgina 25 -->
 
@@ -767,7 +750,6 @@ _L'ajuntament es compromet a:_
 
 _El cost de les assistències tècniques dutes a terme es calcularà en funció de les hores efectivament prestades multiplicades pel preu/hora que consti a la vigent Ordenança P005, reguladora del preu públic corresponent a la prestació dels serveis de recepció voluntària_ 
 
-Pàg. 25/98
 
 <!-- pàgina 26 -->
 
@@ -805,7 +787,6 @@ _Tot el no previst en el present conveni es resoldrà de comú acord entre les d
 
 - _Els atorgants, després de llegir el present conveni de col·laboració regulador de l’encàrrec de gestió, mostren la seva conformitat, ratifiquen el seu contingut i el signen a un sol_ 
 
-Pàg. 26/98
 
 <!-- pàgina 27 -->
 
@@ -829,7 +810,6 @@ En la prestació del servei de recollida d'animals abandonats o perduts, els aju
 
 L’article 167.1 del Reglament d’obres i serveis dels ens locals, aprovat pel Decret 179/1995, de 13 de juny, complementa les comarques de competències municipals, atès que de conformitat amb el que estableix el seu programa d’actuació comarcal, pot prestar serveis de competència municipal, en cas de dispensa de la prestació dels serveis mínims o en els supòsits especials establerts per la legislació de règim local en virtut de delegació o conveni. 
 
-Pàg. 27/98
 
 <!-- pàgina 28 -->
 
@@ -853,7 +833,6 @@ Tanmateix, l’actual conveni de delegació finalitza la seva durada el proper 3
 
 - Articles 7,  25 i 27 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local. 
 
-Pàg. 28/98
 
 <!-- pàgina 29 -->
 
@@ -893,7 +872,6 @@ Per tot l’anterior, es proposa al Ple de la Corporació l’adopció dels seg�
 
 - d) La potestat sancionadora, entesa com la capacitat d’imposar i cobrar les sancions i els costos de custòdia, i d’altres que es puguin derivar, tant de la pèrdua com de l’abandonament dels animals recollits, d’acord amb la Llei de protecció i defensa dels animals, l’ordenança governativa i les corresponents ordenances fiscals d’aplicació. 
 
-Pàg. 29/98
 
 <!-- pàgina 30 -->
 
@@ -919,7 +897,6 @@ Les administracions públiques poden formular el requeriment previ al recurs con
 
 mesos, d’acord amb l’article 44 de la Llei 29/1998, de 13 de juliol, reguladora de la jurisdicció 
 
-Pàg. 30/98
 
 <!-- pàgina 31 -->
 
@@ -947,7 +924,6 @@ _2.El Programa d’Actuació Comarcal (PAC) de la Garrotxa aprovat en sessió pl
 
 - _b) Les que li atribueixin les lleis del Parlament. L'atribució de competències per lleis sectorials s'ha de fer tenint en compte la tipologia de les comarques, sens perjudici de l'atribució directa de competències als ajuntaments dels municipis que compleixin els requisits mínims de població, capacitat econòmica o capacitat de gestió, d'acord amb els criteris objectius que estableixin les mateixes lleis sectorials._ 
 
-Pàg. 31/98
 
 <!-- pàgina 32 -->
 
@@ -973,7 +949,6 @@ _8.Considerant  les competències d’ambdues parts i reconeixent-se mútuament 
 
 # **1.** **_Objecte del conveni_** 
 
-Pàg. 32/98
 
 <!-- pàgina 33 -->
 
@@ -1011,7 +986,6 @@ _El Consell Comarcal de la Garrotxa s’obliga a:_
 
 _L’Ajuntament s’obliga a:_ 
 
-Pàg. 33/98
 
 <!-- pàgina 34 -->
 
@@ -1055,7 +1029,6 @@ _v. Per renúncia. En aquest cas haurà de ser per anys naturals i s’haurà de
 
 # **7.** **_Vigència_** 
 
-Pàg. 34/98
 
 <!-- pàgina 35 -->
 
@@ -1081,7 +1054,6 @@ _I perquè consti als efectes oportuns les parts signen aquest conveni, a la dat
 
 _Termes i condicions que regiran en el tractament de dades personals que portarà a terme el Consell Comarcal de la Garrotxa com a encarregat del tractament en base a la delegació de_ 
 
-Pàg. 35/98
 
 <!-- pàgina 36 -->
 
@@ -1113,7 +1085,6 @@ _d) Comunicarà les dades a altres encarregats del tractament de l'Ajuntament, d
 
 - _e) Quan per complir la prestació del servei, hagués de transferir dades a un país tercer (no membre de la Unió Europea), n’informarà al responsable de manera prèvia, excepte que la_ 
 
-Pàg. 36/98
 
 <!-- pàgina 37 -->
 
@@ -1151,7 +1122,6 @@ _El Consell podrà subcontractar la prestació d’altres serveis quan siguin ne
 
 _8. Els encàrrecs de treballs indicats en el punt anterior comportaran un tractament de dades per part de SIGMA i de les empreses contractistes. Prèviament a l’inici dels treballs el Consell formalitzarà amb aquests encarregats del tractament les seves obligacions d’acord amb_ 
 
-Pàg. 37/98
 
 <!-- pàgina 38 -->
 
@@ -1175,7 +1145,6 @@ L’article 25.1.c) de la mateixa norma, atribueix a les comarques, entre d’al
 
 L’article 167.1 del Reglament d’obres i serveis dels ens locals, aprovat pel Decret 179/1995, de 13 de juny, complementa les comarques de competències municipals, atès que de conformitat amb el que estableix el seu programa d’actuació comarcal, pot prestar serveis de competència municipal, en cas de dispensa de la prestació dels serveis mínims o en els 
 
-Pàg. 38/98
 
 <!-- pàgina 39 -->
 
@@ -1199,7 +1168,6 @@ A la reunió del Consell d’Alcaldes del Consell Comarcal de la Garrotxa, duta 
 
 Atès que l’Ajuntament de Beuda no disposa de personal amb la titulació necessària per realitzar les funcions pròpies d’aquestes matèries ni els mitjans materials suficients o adequats, es proposa aprovar un nou conveni d’encàrrec de gestió a favor del Consell Comarcal de la Garrotxa perque continuï prestant assistència tècnica i jurídica en relació amb les competències municipals en matèria d’activitats, establiments, infraestructures i edificis, tot 
 
-Pàg. 39/98
 
 <!-- pàgina 40 -->
 
@@ -1243,7 +1211,6 @@ De conformitat amb els antecedents i fonaments de dret exposats, aquesta alcaldi
 
 **SEGON.** Aprovar el conveni de col·laboració interadministrativa, entre el Consell Comarcal de la 
 
-Pàg. 40/98
 
 <!-- pàgina 41 -->
 
@@ -1267,7 +1234,6 @@ També serà el Consell Comarcal qui  inscriurà el conveni formalitzat en el Re
 
 No obstant això, poden optar per interposar recurs de reposició davant el mateix òrgan que l’ha dictada, en el termini d’un mes a comptar des de l’endemà de la seva publicació, conforme els articles 123 i 124 de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les Administracions públiques, en concordança amb l’article 52 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local. 
 
-Pàg. 41/98
 
 <!-- pàgina 42 -->
 
@@ -1293,7 +1259,6 @@ _2. Des de fa temps, el Consell Comarcal de la Garrotxa proporciona als Ajuntame
 
 _En data 3 de març de 2000 el Ple del Consell Comarcal de la Garrotxa va aprovar un primer conveni que li transferia les funcions de tramitació, redacció d’informes i controls posteriors de les sol·licituds de llicència municipal d’obertura d’establiments incloses en l’annex III de la Llei 3/98, de 27 de febrer de la intervenció integral de l’administració ambiental (LIIAA)._ 
 
-Pàg. 42/98
 
 <!-- pàgina 43 -->
 
@@ -1319,7 +1284,6 @@ _Vist  les competències d’ambdues parts i reconeixent-se mútuament capacitat
 
 _El conveni té per objecte la formalització de l’encàrrec de gestió sol·licitat per l’Ajuntament de Beuda al Consell Comarcal de la Garrotxa, per a l’assistència tècnica en matèria de les_ 
 
-Pàg. 43/98
 
 <!-- pàgina 44 -->
 
@@ -1365,7 +1329,6 @@ _L’Ajuntament de Beuda farà efectives a la tresoreria del Consell Comarcal le
 
 _El termini de vigència d’aquest conveni s’estableix a partir de la seva signatura i fins als quatre_ 
 
-Pàg. 44/98
 
 <!-- pàgina 45 -->
 
@@ -1405,7 +1368,6 @@ _Les   modificacions   del   present   conveni   tenen   caràcter   excepcional
 
 # **_Setè.- Marc normatiu del present conveni_** 
 
-Pàg. 45/98
 
 <!-- pàgina 46 -->
 
@@ -1429,7 +1391,6 @@ _Els atorgants, després de llegir el present conveni regulador de l’encàrrec
 
 # **_ANNEX 1.  INTERVENCIÓ ADMINISTRATIVA EN RELACIÓ AMB L’ASSISTÈNCIA TÈCNICA PERTASQUES O FUNCIONS D’ASSESSORAMENT, EMISSIÓ D’INFORMES, REALITZACIÓ D’ACTES DE CONTROL I/O D’INSPECCIÓ._** 
 
-Pàg. 46/98
 
 <!-- pàgina 47 -->
 
@@ -1473,7 +1434,6 @@ _RELACIONADA AMB LA REGULARITZACIÓ D’ESTABLIMENTS DE TITULARITAT MUNICIPAL_
 
 - _Emissió d’informes de tràmit en relació amb l’estat administratiu de l’expedient i al procediment per a la seva regularització._ 
 
-Pàg. 47/98
 
 <!-- pàgina 48 -->
 
@@ -1511,7 +1471,6 @@ _1. La prestació dels serveis comportarà el tractament de dades personals resp
 
 _2. Seran objecte de tractament les dades dels responsables de les activitats econòmiques, d’instal·lacions municipals i veïns del municipi que puguin ser subjectes d’alguna actuació_ 
 
-Pàg. 48/98
 
 <!-- pàgina 49 -->
 
@@ -1545,7 +1504,6 @@ _h) Col·laborarà amb l'Ajuntament si ha d’efectuar avaluacions d’impacte r
 
 _i) Posarà a disposició de l'Ajuntament la informació necessària per demostrar que compleix les seves obligacions, així com per realitzar les auditories o les inspeccions que efectuïn el responsable o un altre auditor autoritzat pel responsable._ 
 
-Pàg. 49/98
 
 <!-- pàgina 50 -->
 
@@ -1575,7 +1533,6 @@ _10. L’atenció a l’exercici dels seus drets per part de les persones afecta
 
 _11. En finalitzar la prestació del servei el Consell lliurarà a l'Ajuntament les dades personals i, si escau, els suports on constin. No obstant, si l'Ajuntament ho determinés, el Consell Comarcal lliurarà a un nou encarregat, que l'Ajuntament haurà de comunicar per escrit, les dades personals i, si escau, els suports on constin._ 
 
-Pàg. 50/98
 
 <!-- pàgina 51 -->
 
@@ -1601,7 +1558,6 @@ El Consorci de Medi Ambient i Salut Pública de la Garrotxa, SIGMA, en tant que 
 
 Així mateix, el Consell Comarcal disposa d’un pla d’inspeccions i controls que s’aprova periòdicament i regula les inspeccions i controls en activitats, equipaments i espais col·lectius. 
 
-Pàg. 51/98
 
 <!-- pàgina 52 -->
 
@@ -1641,7 +1597,6 @@ Atès que l’Ajuntament de Beuda no disposa de personal amb la titulació neces
 
 - Decret 52/2005, de 5 d’abril, de creació i regulació del Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya. 
 
-Pàg. 52/98
 
 <!-- pàgina 53 -->
 
@@ -1673,7 +1628,6 @@ De conformitat amb els antecedents i fonaments de dret exposats, aquesta alcaldi
 
 Així mateix, informar que serà el Consell Comarcal de la Garrotxa qui publicarà en el BOPG l’anunci de la formalització del conveni de col·laboració. 
 
-Pàg. 53/98
 
 <!-- pàgina 54 -->
 
@@ -1699,7 +1653,6 @@ _D’una part, el senyor Santi Reixach i Garriga, president del Consell Comarcal
 
 _De l'altra, Bernat Sanz Fernàndez, alcalde de l’Ajuntament de Beuda, en exercici de les facultats  que  li  confereix  l’article  53.1.a  del  Decret  Legislatiu  2/2003  de  28  d’abril,  pel qual s’aprova el Text refós de la Llei Municipal i de Règim Local de Catalunya, facultat per la signatura del present conveni mitjançant acord de Ple de la corporació de data XXX de 2022 i assistit pel secretari/a de la corporació._ 
 
-Pàg. 54/98
 
 <!-- pàgina 55 -->
 
@@ -1725,7 +1678,6 @@ _3. El Consorci de Medi Ambient i Salut Pública de la Garrotxa, SIGMA ( en enda
 
 _4. El Consell disposa d’un pla d’inspeccions i controls que s’aprova periòdicament i regula les inspeccions i controls en activitats, equipaments i espais col·lectius._ 
 
-Pàg. 55/98
 
 <!-- pàgina 56 -->
 
@@ -1761,7 +1713,6 @@ _El conveni té per objecte la formalització de l’encàrrec de gestió sol·l
 
 - _Coordinació i col·laboració amb altres ens públics supramunicipals com l’Agència de Salut Pública o el Dipsalut així com entitats municipalistes._ 
 
-Pàg. 56/98
 
 <!-- pàgina 57 -->
 
@@ -1803,7 +1754,6 @@ _El present conveni es pot extingir per les causes següents:_
 
 _a) Per l’expiració de la vigència del conveni._ 
 
-Pàg. 57/98
 
 <!-- pàgina 58 -->
 
@@ -1837,7 +1787,6 @@ _De conformitat amb la Llei 7/1985, de 2 d’abril, reguladora de les bases de r
 
 # **_Vuitè.-Modificació dels preceptes i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors_** 
 
-Pàg. 58/98
 
 <!-- pàgina 59 -->
 
@@ -1861,7 +1810,6 @@ Senyor Bernat SANZ: Si no hi ha cap intervenció, passem a la votació d’aques
 
 # **Antecedents** 
 
-Pàg. 59/98
 
 <!-- pàgina 60 -->
 
@@ -1881,7 +1829,6 @@ El temps ha anat modificant al llarg dels anys la manera de prestar aquests serv
 
 En aquest sentit, si el Consell Comarcal de la Garrotxa ha estat facultat, des de les primeres delegacions del servei, per prestar el servei mitjançant qualsevol forma de gestió, directa o indirecta admesa per la legislació de règim local i aprovant els corresponents procediments de licitació necessaris per du a terme els serveis delegats, amb l’aprovació del present conveni també ho estarà per exercir la potestat expropiatòria quan sigui necessari en execució dels encàrrecs que li formula l’Agència Catalana de l’Aigua (ACA) o en d’altes supòsits que concorrin durant l’execució del servei. 
 
-Pàg. 60/98
 
 <!-- pàgina 61 -->
 
@@ -1911,7 +1858,6 @@ Vista la proposta d’acord d’alcaldia per aprovar el conveni de col·laboraci
 
 - Reial decret 128/2018, de 16 de març, pel qual es regula el règim jurídic dels funcionaris d’Administració Local amb habilitació de caràcter nacional. 
 
-Pàg. 61/98
 
 <!-- pàgina 62 -->
 
@@ -1945,7 +1891,6 @@ f) Qualssevol altres potestats necessàries per a la correcta prestació dels se
 
 **SISÈ.** Encarregar l’esmentada publicació en el DOGC i BOPG al Consell Comarcal de la Garrotxa, el qual també ho comunicarà al Registre de convenis de col·laboració i cooperació de la Generalitat, de conformitat amb l’article 110.3 de la LRJAPC i la Disposició addicional novena de la Llei 19/2014, de 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
-Pàg. 62/98
 
 <!-- pàgina 63 -->
 
@@ -1971,7 +1916,6 @@ _De l'altra, Bernat Sanz Fernàndez, alcalde de l’Ajuntament de Beuda, en exer
 
 _I. El municipi, per la gestió dels seus interessos i en l’àmbit de les seves competències, pot promoure activitats i prestar serveis que contribueixin a satisfer les necessitats i aspiracions de la comunitat veïnal en els termes que preveu l’article 25 la Llei 7/1985, de 2 d’abril, reguladora_ 
 
-Pàg. 63/98
 
 <!-- pàgina 64 -->
 
@@ -1993,7 +1937,6 @@ _En aquest sentit si el CCG ha estat facultat (des de les primeres delegacions d
 
 _VII. De conformitat amb els articles 7,25 i 27 i relacionats de la Llei 7/1985, de 2 d’abril reguladora de les bases del règim local (LRBRL), el Decret legislatiu 2/2003, de 28 d’abril pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya (TRLMC), Decret Legislatiu 4/2003 de 4 de novembre, pel qual s’aprova el Text refós de la Llei sobre l’organització comarcal de Catalunya, el Decret 179/1995, de 13 de juny, del Reglament d’obres, activitats i serveis dels ens locals, la Llei 40/2015, d’1 d’octubre de Règim Jurídic del sector públic, la Llei 26/2010, de 3 d’agost de règim jurídic i de procediment de les_ 
 
-Pàg. 64/98
 
 <!-- pàgina 65 -->
 
@@ -2031,7 +1974,6 @@ _b) Actualitzar i aprovar el Pla del Cicle de la Garrotxa, que serà la base per
 
 _c) Mantenir informat a l’ajuntament de totes aquelles actuacions que puguin afectar el normal funcionament dels serveis._ 
 
-Pàg. 65/98
 
 <!-- pàgina 66 -->
 
@@ -2069,7 +2011,6 @@ _El CCG, directament o mitjançant l’entitat prestadora dels serveis, podrà s
 
 _En el cas de finiment del present conveni per qualsevol causa, l’Ajuntament se subrogarà en la posició del CCG com a creditor en el cas d’operacions financeres, receptor de crèdits atorgats i encara no aplicats a la finalitat per a la qual s’haguessin sol·licitat, o com a beneficiar dels possibles ajuts o subvencions atorgats. En aquest darrer supòsit, es tindrà en compte l’import de l‘ajut o de la subvenció que ja estigués efectivament executat o meritada la despesa_ 
 
-Pàg. 66/98
 
 <!-- pàgina 67 -->
 
@@ -2103,7 +2044,6 @@ _De conformitat amb l’article 27.1 de la Llei 7/1985, de 2 d’abril, regulado
 
 _Així mateix, i d’acord amb l’art. 49.h.2º de la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic, en qualsevol moment abans de la finalització del termini, els signants podran acordar unànimement i de forma expressa la pròrroga per un període de fins a quatre anys addicionals._ 
 
-Pàg. 67/98
 
 <!-- pàgina 68 -->
 
@@ -2137,7 +2077,6 @@ _Aquest conveni té naturalesa administrativa de manera que les controvèrsies q
 
 _El règim jurídic del conveni està constituït pels presents pactes i per tot allò establert pel Decret 179/1995, de 13 de juny, del Reglament d’obres, activitats i serveis dels ens locals, la Llei 40/2015, d’1 d’octubre de Règim Jurídic del sector públic, la Llei 26/2010, de 3 d’agost de_ 
 
-Pàg. 68/98
 
 <!-- pàgina 69 -->
 
@@ -2159,7 +2098,6 @@ Senyor Bernat SANZ: Si no hi ha cap intervenció, passem a la votació d’aques
 
 **08. Proposta per aprovar inicialment la modificació de crèdits núm. 3/2022 del Pressupost municipal vigent, en les modalitats de generació de crèdits, i de crèdits extraordinaris i suplements de crèdit finançats amb baixes per anul·lació i el fons de contingència** 
 
-Pàg. 69/98
 
 <!-- pàgina 70 -->
 
@@ -2189,7 +2127,6 @@ _En el Pressupost municipal d’enguany ja preveu en l’estat d’ingressos les
 
 - _c) Baixa per anul·lació total del crèdit consignat a l’aplicació pressupostària 2022 1 231 227998 “Treballs tècnics – Igualtat de gènere” d’import 500,00 euros, atès que enguany no s’executarà l’actuació prevista; consegüentment, se’n pot disposar com a crèdit sobrant disponible._ 
 
-Pàg. 70/98
 
 <!-- pàgina 71 -->
 
@@ -2214,7 +2151,6 @@ Pàg. 70/98
 
 _Excepcionalment, per tal de compensar els efectes ocasionats per la inflació, a aquest increment s’hi ha de sumar un increment addicional per l’any 2022 de l’1,5%, de manera que, amb efectes de l’1 de gener de 2022 l’increment de les retribucions és del 3,5%, de conformitat amb el que disposa el Reial decret llei 18/2022, de 18 d’octubre, pel qual s’aproven mesures de reforç de la protecció dels consumidors d’energia i de contribució a la reducció dels consum de gas natural en aplicació del “Pla + Seguridad para tu energia (+SE), així com mesures en matèria de retribucions del personal al servei del sector públic i de protecció de les persones treballadores agràries eventuals afectades per la sequera._ 
 
-Pàg. 71/98
 
 <!-- pàgina 72 -->
 
@@ -2248,7 +2184,6 @@ _Per últim, per a les despeses de gratificacions per serveis extraordinaris pre
 
 — La Constitució espanyola, de 27 de desembre de 1978. 
 
-Pàg. 72/98
 
 <!-- pàgina 73 -->
 
@@ -2296,7 +2231,6 @@ D’acord amb l’anterior, aquesta alcaldia proposa al ple l’adopció dels se
 |2022 1 311 22699|Material sanitariprotecció Covid-19|500,00 €|
 
 
-Pàg. 73/98
 
 <!-- pàgina 74 -->
 
@@ -2350,7 +2284,6 @@ Pàg. 73/98
 
 **SEGON.** Exposar aquest expedient al públic, mitjançant la publicació d’un edicte en el Butlletí Oficial de la Província de Girona (BOPG) i en el tauler d’edictes electrònic (eTauler) de l’Ajuntament, per un termini de quinze dies hàbils, durant els quals els interessats el podran examinar i presentar reclamacions davant el Ple municipal. L’expedient es considerarà definitivament aprovat, sense necessitat d’adoptar cap nou acord, si durant el termini esmentat no s’han presentat reclamacions; en cas contrari, el Ple disposarà del termini d’un mes per a resoldre- 
 
-Pàg. 74/98
 
 <!-- pàgina 75 -->
 
@@ -2378,7 +2311,6 @@ Això no obstant, atès que el plenari és un òrgan col·legiat que celebra les
 
 # **_Antecedents_** 
 
-Pàg. 75/98
 
 <!-- pàgina 76 -->
 
@@ -2406,7 +2338,6 @@ _D’aquesta manera, a partir d’ara, a més de la xarxa bàsica d’Itinerànn
 
 _Disculpeu la urgència, que ve donada pels terminis de l'ajut esmentat de la Direcció General de Polítiques de Muntanya i del Litoral.»_ 
 
-Pàg. 76/98
 
 <!-- pàgina 77 -->
 
@@ -2452,7 +2383,6 @@ ponent, l'itinerari Sant Sepulcre, l'itinerari Pedrons de Segueró, el tram corr
 l'itinerari 4 Alta Garrotxa: Mare de Déu del Mont-Coll de Finestrelles-Falgars-Sant Llorenç de Sous-
 Mare de Déu del Mont i el tram del GR2 corresponent al municipi:
 
-Pàg. 77/98
 
 <!-- pàgina 78 -->
 
@@ -2472,7 +2402,6 @@ Atès que el punt quart de la part dispositiva de l’esmentat Decret d’alcald
 
 **SEGON.** Comunicar aquesta Resolució al Consell Comarcal de la Garrotxa, mitjançant la plataforma EACAT. 
 
-Pàg. 78/98
 
 <!-- pàgina 79 -->
 
@@ -2496,7 +2425,6 @@ c) Enfortir l’avaluació _ex post_ , ja que juntament amb el deure de revisar 
 
 **IV.** Un cop publicat el Pla Anual Normatiu, de conformitat amb l’article 133 de la LPACAP, s’ha de substanciar una consulta pública prèvia a través del portal web de l’Ajuntament per tal 
 
-Pàg. 79/98
 
 <!-- pàgina 80 -->
 
@@ -2524,7 +2452,6 @@ Solament es pot prescindir dels tràmits de consulta, audiència i informació p
 
 Atès que el Pla Anual Normatiu conté les iniciatives reglamentàries que s’eleven per a la seva aprovació l’any següent, correspon al Ple municipal aprovar-lo en exercici de les competències que li atribueixen els articles 22.2.d) i 49 de la LRBRL i, en el mateix sentit, els articles 52.2.d) i 178 del TRLMRLC. Essent suficient la majoria simple del Ple municipal per aprovar el Pla Anual Normatiu, atès que d’acord amb els articles 47 de la LRBRL i 114 del TRLMRLC només es requereix de majoria absoluta del nombre legal dels membres del Ple per aprovar i modificar el reglament orgànic de la  pròpia corporació. 
 
-Pàg. 80/98
 
 <!-- pàgina 81 -->
 
@@ -2556,7 +2483,6 @@ Senyor Bernat SANZ: Si no hi ha cap intervenció, passem a la votació d’aques
 
 **11. Proposta per ratificar el Decret d’alcaldia, de data 8 d’octubre de 2022, pel qual es modifica el Pla Anual Normatiu de l’Ajuntament per al 2022 i, en unitat d’acte, es sotmet a consulta pública prèvia l’establiment i ordenació de diferents preus públics, mitjançant l’elaboració d’una ordenança fiscal reguladora dels preus públics** 
 
-Pàg. 81/98
 
 <!-- pàgina 82 -->
 
@@ -2586,7 +2512,6 @@ _Per tant, amb caràcter previ a l’elaboració o modificació dels reglaments 
 
 _a) Els problemes que es pretenen solucionar amb la iniciativa._ 
 
-Pàg. 82/98
 
 <!-- pàgina 83 -->
 
@@ -2614,7 +2539,6 @@ _Consegüentment, abans de procedir a l’elaboració de l’ordenança fiscal r
 
 _D’acord amb els antecedents i fonaments de dret exposats, en ús de les atribucions que em confereix la legislació de règim local,_ 
 
-Pàg. 83/98
 
 <!-- pàgina 84 -->
 
@@ -2650,7 +2574,6 @@ Atès que el punt quart de la part dispositiva de l’esmentat Decret d’alcald
 
 es modifica el Pla Anual Normatiu de l’Ajuntament per al 2022 i, en unitat d’acte, es sotmet a 
 
-Pàg. 84/98
 
 <!-- pàgina 85 -->
 
@@ -2676,7 +2599,6 @@ Tanmateix, l’esmentada entitat ens ha comunicat que seria convenient que es no
 
 En compliment del que disposa l’article 38.c) del Reglament d’organització, funcionament i règim jurídic de les entitats locals, aprovat pel Reial decret 2568/1986, de 28 de novembre: « _Dins dels trenta dies següents al de la sessió constitutiva, l’alcalde convocarà la sessió o sessions extraordinàries del Ple de la Corporació que siguin precises, a fi de resoldre els següents punts: c) Nomenaments de representants de la Corporació en òrgans col·legiats, que siguin de la competència del Ple.»_ 
 
-Pàg. 85/98
 
 <!-- pàgina 86 -->
 
@@ -2706,7 +2628,6 @@ Per tot això,  aquesta alcaldia proposa al Ple l’adopció dels següents **AC
 
 **PRIMER.** Aprovar el calendari fiscal de cobrament en període voluntari de l’Ajuntament de Beuda corresponent a l’exercici 2023 que es relaciona a continuació: 
 
-Pàg. 86/98
 
 <!-- pàgina 87 -->
 
@@ -2743,7 +2664,6 @@ _El control intern de l’activitat econòmico-financera és una exigència cons
 
 _La funció de control intern de la gestió econòmica financera i pressupostària de les entitats locals es regula, amb caràcter general, en l’article 92 bis de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local (en endavant, LRBRL) i en els articles 213 i següents del Text refós de la Llei_ 
 
-Pàg. 87/98
 
 <!-- pàgina 88 -->
 
@@ -2765,7 +2685,6 @@ _Segons l’article 4.3 del RCIL, l'objectiu final és assegurar un model efica�
 
 _Amb la finalitat de planificar l’execució d’aquesta modalitat de control intern, l’article 31 del RCIL estableix que l'òrgan interventor ha d'elaborar un Pla Anual de Control Financer (PACF) que recollirà totes les actuacions planificables de control permanent i d’auditoria pública a realitzar_ 
 
-Pàg. 88/98
 
 <!-- pàgina 89 -->
 
@@ -2791,7 +2710,6 @@ _D’acord amb l’article 220.1 del TRLRHL, «_ _<mark>El control financiero te
 
 > 1 En relació amb la funció interventora, a l’Ajuntament de Beuda se li aplica el règim de control intern simplificat, aprovat en la sessió plenària de data 2 de juliol de 2018. 
 
-Pàg. 89/98
 
 <!-- pàgina 90 -->
 
@@ -2819,7 +2737,6 @@ _<mark>3. Identificados y evaluados los riesgos, el órgano interventor elaborar
 
 _<mark>4. El Plan Anual de Control Financiero podrá ser modificado como consecuencia de la ejecución de controles en virtud de solicitud o mandato legal, variaciones en la estructura de</mark>_ 
 
-Pàg. 90/98
 
 <!-- pàgina 91 -->
 
@@ -2857,7 +2774,6 @@ _En ambdós supòsits, tindran els següents requisits:_
 
 _─ S’ha de concloure amb l’emissió d’un informe escrit en el qual constin els fets comprovats, conclusions obtingudes i recomanacions (art. 35.1 del RCIL)._ 
 
-Pàg. 91/98
 
 <!-- pàgina 92 -->
 
@@ -2895,7 +2811,6 @@ _<mark>b) Las entidades públicas empresariales locales.</mark>_
 
 _<mark>c) Las fundaciones del sector público local obligadas a auditarse por su normativa específica. d) Los fondos y los consorcios a los que se refiere el artículo 2.2 de este Reglamento.</mark>_ 
 
-Pàg. 92/98
 
 <!-- pàgina 93 -->
 
@@ -2929,7 +2844,6 @@ _D’acord amb l’article 29.2 del RCIL, el control permanent s'exercirà sobre
 
 - _a) L’auditoria de sistemes per verificar que els corresponents registres comptables de factures compleixen amb les condicions de funcionament que preveu la Llei 25/2013,_ 
 
-Pàg. 93/98
 
 <!-- pàgina 94 -->
 
@@ -2961,7 +2875,6 @@ _<mark>c) La adecuada y correcta justificación de la subvención por parte de b
 
 _<mark>d) La realidad y la regularidad de las operaciones que, de acuerdo con la justificación</mark>_ 
 
-Pàg. 94/98
 
 <!-- pàgina 95 -->
 
@@ -2995,7 +2908,6 @@ _Atès que l’exercici del control financer de subvencions s’ha de modular pe
 
 _L’execució dels treballs de control financer, ja siguin en la modalitat de control permanent, d’auditoria pública o control financer de subvencions, incloses en el present Pla es realitzaran per l’òrgan interventor (secretaria intervenció) de forma continua o amb posterioritat, d’acord amb de que preveu el Reial decret 424/2017, de 28 d’abril, pel qual es regula el règim jurídic del control intern en les entitats del sector públic local, les normes tècniques de control financer i auditoria pública dictades per la IGAE (Intervenció General d’Administració Local) i les particularitats establertes per la Llei 38/2003, de 17 de novembre, general de subvencions, en matèria de subvencions i ajudes públiques._ 
 
-Pàg. 95/98
 
 <!-- pàgina 96 -->
 
@@ -3027,7 +2939,6 @@ _D’acord amb l’article 31.4 del RCIL, el present PACF podrà ser modificat p
 
 _■ Com a conseqüència de l’execució de controls, o de la necessitat d’incloure controls específics en virtut de sol·licitud o mandat legal._ 
 
-Pàg. 96/98
 
 <!-- pàgina 97 -->
 
@@ -3062,7 +2973,6 @@ _Igualment, s’haurà de publicar a la seu electrònica, la informació comptab
 |_Ajuntament de Beuda_|_L’informe d’avaluació del compliment_<br>_de la normativa en matèria de morositat_<br>_previst a l’article 12.2 de la Llei 25/2013_|_Actuació_<br>_obligatòria_|_Propis_|
 
 
-Pàg. 97/98
 
 <!-- pàgina 98 -->
 
@@ -3078,4 +2988,3 @@ Vist i plau La secretària interventora                                         
 
 Beuda, datat i signat electrònicament 
 
-Pàg. 98/98

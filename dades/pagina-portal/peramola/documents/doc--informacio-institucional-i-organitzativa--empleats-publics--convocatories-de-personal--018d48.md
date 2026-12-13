@@ -60,11 +60,9 @@ Administració Local
 
 <!-- pàgina 2 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 - Habilitació: DA 6a/8a Llei 20/2021 
@@ -113,17 +111,14 @@ Base 2a. Requisits de les persones aspirants
 
 Per ser admeses i prendre part en el procés selectiu, les persones aspirants han de reunir, a la data d’acabament del termini de presentació de sol·licituds, els requisits que s’indiquen a continuació, que s’han de mantenir fins a la data de contractació. 
 
-Administració Local 
 
 311
 
 <!-- pàgina 3 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 a) Tenir la nacionalitat espanyola, sense perjudici d’allò disposat en l’article 57 del Reial Decret Legislatiu 5/2015 de l’EBEP pel que fa a l’accés dels nacionals d’altres estats. 
@@ -150,17 +145,14 @@ g)En el cas de persones aspirants que no tinguin la nacionalitat espanyola i no 
 
 La prova, si escau, s’ha de qualificar d’apte/a o no apte/a, sent necessari obtenir la valoració d’apte/a per passar a la fase de concurs. 
 
-Administració Local 
 
 312
 
 <!-- pàgina 4 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 Restaran exemptes de la realització d’aquesta prova les persones aspirants que aportin amb la presentació de la sol·licitud algun dels següents documents: 
@@ -189,17 +181,14 @@ La documentació que s’ha d’adjuntar amb la sol·licitud és:
 
  Còpia simple del document nacional d’identitat, o del passaport, vigent. En el cas de no ser nacional espanyol/a o de qualsevol país de la Unió Europea, caldrà presentar també una fotocòpia del permís de residència vigent. 
 
-Administració Local 
 
 313
 
 <!-- pàgina 5 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 - Còpia simple del certificat acreditatiu dels coneixements de llengua catalana i castellana, si escau, 
@@ -230,17 +219,14 @@ Les dades personals incloses en la sol·licitud de participació seran tractats 
 
 Base 4a. Termini de presentació de sol·licituds 
 
-Administració Local 
 
 314
 
 <!-- pàgina 6 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 El termini per presentar sol·licituds és de 20 dies hàbils a partir de l’endemà de la publicació de l’extracte de la convocatòria en el DOGC. 
@@ -271,17 +257,14 @@ Els Tribunals qualificadors han de tenir la següent composició:
 
  VOCAL 1: titular i suplent, amb titulació igual o superior a l’exigida per a l’ingrés en la plaça que es convoca. 
 
-Administració Local 
 
 315
 
 <!-- pàgina 7 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
  VOCAL 2: titular i suplent, amb titulació igual o superior a l’exigida per a l’ingrés en la plaça que es convoca. 
@@ -308,17 +291,14 @@ El Tribunal qualificador es podrà constituir, convocar, realitzar les sessions,
 
 En relació amb les sessions que siguin totalment o parcialment a distància, el personal membre titular o suplents podran trobar-se en diferents llocs sempre i quan s’asseguri la seva identitat, el contingut de les manifestacions, el moment en que es produeixen, així com la interactivitat i intercomunicació a temps real i 
 
-Administració Local 
 
 316
 
 <!-- pàgina 8 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 la disponibilitat dels mitjans durant tota la sessió. Es consideren mitjans vàlids el correu electrònic, les audioconferències i les videoconferències. 
@@ -349,17 +329,14 @@ Segona part: S’hi avaluarà l’expressió oral amb la lectura en veu alta d�
 
 La durada màxima d’aquesta prova serà determinada pel Tribunal qualificador. El resultat de l’exercici serà d’APTE/A o de NO APTE/A, i caldrà obtenir la qualificació d’APTE/A per a participar en el procés selectiu. 
 
-Administració Local 
 
 317
 
 <!-- pàgina 9 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 Resten exemptes de la realització d’aquesta prova les persones aspirants que acreditin documentalment, fins el moment de la realització d’aquesta prova, estar en possessió del certificat de nivell requerit segons l’establert en aquestes bases i es consideraran com a aptes. 
@@ -400,17 +377,14 @@ El certificat de serveis prestats de la resta d’Administracions o ens del sect
 
 - El període concret de prestació dels serveis. 
 
-Administració Local 
 
 318
 
 <!-- pàgina 10 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 Als efectes del còmput dels mèrits professionals es computa un mes com a 30 dies naturals. No es tindran en compte les fraccions inferiors a un mes. 
@@ -441,17 +415,14 @@ Per acreditar els treballs realitzat en l’empresa privada caldrà aportar com 
 ||Grau o similars: màxim 2 punts|
 
 
-Administració Local 
 
 319
 
 <!-- pàgina 11 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 -  Pels cursos de formació rebuts o impartits, en el marc de l'Acord de Formació per a l'ocupació o dels Plans per a la Formació Contínua del Personal de les administracions públiques (AFEDAP) o similars, els cursos rebuts o impartits de formació universitària de postgrau, que estiguin orientats a l'acompliment de funcions en l’escala o en la categoria professional a la qual es desitja accedir (només es valoraran els cursos de formació rebuts en els darrers 10 anys): 
@@ -482,17 +453,14 @@ Sens perjudici del dret a interposar el corresponent recurs d’alçada, una veg
 
 Si fruit de la revisió es detecta una errada material, aquest haurà de ser esmenada i es procedirà a modificar la puntuació de la qual se’n donarà la corresponent publicitat. La sol·licitud de revisió no interromp el termini de presentació del corresponent recurs d’alçada. 
 
-Administració Local 
 
 320
 
 <!-- pàgina 12 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 El Tribunal desestimarà les simples declaracions i justificants que donin lloc a dubtes sobre l’autenticitat dels mèrits o sobre la seva equivalència o prevalença respecte dels requerits, així com els documents que no continguin informació suficient per valorar adequadament els mèrits. 
@@ -523,17 +491,14 @@ En aquest sentit, a més dels originals o còpies compulsades o autèntiques de 
 
 1r. Les persones aspirants que no tinguin la nacionalitat espanyola han d’acreditar la concurrència dels requisits establerts en l’article 57 del Reial decret legislatiu 5/2015, de 30 d’octubre, pel que s’aprova el text refós de la Llei de l’Estatut bàsic de l’empleat públic mitjançant l’aportació de documentació suficient expedida per les autoritats competents. 
 
-Administració Local 
 
 321
 
 <!-- pàgina 13 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 2n. La capacitat funcional s’haurà d’acreditar mitjançant la presentació de Certificat mèdic oficial acreditatiu de no patir cap malaltia ni defecte físic o psíquic que impossibiliti el desenvolupament de les tasques pròpies dels llocs a cobrir, expedit dins els tres mesos anteriors a la seva presentació. Les persones aspirants discapacitades proposades hauran d'aportar un informe de l’equip de valoració multiprofessional competent que acrediti el tipus i grau de discapacitat que presenten, així com la capacitat funcional per al desenvolupament de les funcions pròpies de la plaça en els termes previstos al Decret 66/1999, de 9 de març. 
@@ -558,17 +523,14 @@ Tota la documentació que es presenti en llengua estrangera ha d’anar acompany
 
 Base 9a. Incidències 
 
-Administració Local 
 
 322
 
 <!-- pàgina 14 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 La Presidència de la corporació, a petició pròpia o a proposta de la Presidència del Tribunal qualificador, pot demanar, als efectes procedents, en qualsevol moment l’acreditació dels requisits i mèrits quan cregui que hi ha inexactituds o falsedats en les quals hagin pogut incórrer les persones aspirants. 
@@ -601,17 +563,14 @@ En el moment que hi hagi la necessitat de cobrir interinament una plaça vacant 
 
 Primer. L’Ajuntament intentarà contactar amb la persona candidata, telefònicament un màxim de 3 vegades i mitjançant la tramesa d’un correu electrònic. 
 
-Administració Local 
 
 323
 
 <!-- pàgina 15 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 Correspon als aspirants l’obligació de facilitar i actualitzar en tot moment l’adreça de correu electrònic i els números de contacte telefònic adequats. 
@@ -644,17 +603,14 @@ Vuitè. En els casos en què en finalitzar, hi hagi un informe negatiu de la per
 
 Novè. La borsa tindrà una vigència de 4 anys des de la seva constitució. 
 
-Administració Local 
 
 324
 
 <!-- pàgina 16 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 Base 13a. Normativa d’aplicació 
@@ -695,17 +651,14 @@ Base 14a. Règim de recursos
 
 Si es vol impugnar la resolució d’aprovació d’aquestes bases, així com, la resta de resolucions de la Presidència, es pot interposar recurs potestatiu de reposició, dins del termini d'un mes, comptat a partir del dia següent al de la seva publicació o directament recurs contenciós administratiu davant del Jutjat Contenciós Administratiu de Lleida, dins del termini de dos mesos comptats a partir del dia següent al de la publicació d'aquest acte, de conformitat amb els articles 123 i 124 de la Llei 39/2015, d’1 d’octubre i els articles 8, 14, 25 i 46 de la Llei 29/1998, de 13 de juliol, reguladora de la jurisdicció contenciosa administrativa. 
 
-Administració Local 
 
 325
 
 <!-- pàgina 17 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 Contra els actes i resolucions del Tribunal qualificador, en tant que es tracta d’òrgans col·legiats dependents de la presidència de la corporació els actes dels quals no exhaureixen la via administrativa, es pot interposar recurs d’alçada davant la Presidència en el termini i amb els efectes que estableixen els articles 121 i 122 de la Llei 39/2015, d’1 d’octubre. 
@@ -736,17 +689,14 @@ MITJA DE NOTIFICACIÓ*:
 
 Notificació en paper 
 
-Administració Local 
 
 326
 
 <!-- pàgina 18 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 ## DADES A EFECTES DE NOTIFICACIONS EN PAPER*: 
@@ -785,17 +735,14 @@ Còpia simple dels documents justificatius dels mèrits al·legats guardant escr
 |---|---|---|---|---|---|---|---|---|
 
 
-Administració Local 
 
 327
 
 <!-- pàgina 19 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 |dades: .........|M’op<br>.......|oso<br>a<br>que<br>l’Ens<br>consulti<br>les<br>següents<br>......................................................................................................................|
@@ -819,17 +766,14 @@ MODEL DECLARACIÓ DE MÈRITS (ANNEX A LA INSTÀNCIA)
 |Àrea o unitat a la que està adscrita la plaça: ______________________________|
 
 
-Administració Local 
 
 328
 
 <!-- pàgina 20 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 EXPOSA: Que per a participar en el procés selectiu de la plaça dalt identificada, es formula en Annex a la instància relació de mèrits, i es procedeix a l’auto-baremació dels mateixos i a acompanyar de forma correlativa a com s’indica la documentació acreditativa dels mèrits al·legats en els termes establerts a les Bases reguladores del procés de selecció. 
@@ -856,17 +800,14 @@ TEMPS DE SERVEIS PRESTATS SEGONS EL BAREM INDICAT EN LES BASES (MÀXIM 35 PUNTS)
 |De<br>___-_|__<br>__-____|_-___-____<br>_|_<br>a|||||
 
 
-Administració Local 
 
 329
 
 <!-- pàgina 21 -->
 
-Número 247 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 28 de desembre de 2022 
 
 
 <!-- Start of picture text -->
@@ -890,7 +831,6 @@ Peramola, a la data de la signatura electrònica L’alcalde accidental, Joan Pu
 
 BOP Date: 2022.12.27 14:55:16 CET Reason: Location: es_ca 
 
-Administració Local 
 
 330
 

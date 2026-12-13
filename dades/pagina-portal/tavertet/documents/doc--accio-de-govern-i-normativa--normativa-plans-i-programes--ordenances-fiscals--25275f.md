@@ -93,11 +93,8 @@ BOPB Butlletí Oficial de la Província de Barcelona
 
 <!-- pàgina 2 -->
 
-A J U N T A M E N T
 
-DE
 
-TAVERTET
 
 Ajuntament de Tavertet
 
@@ -161,19 +158,13 @@ o
 
 Pàg. 2-68 https://bop.diba.cat
 
-CVE 2018046272
 
-Data 24-12-2018
 
-BOPB Butlletí Oficial de la Província de Barcelona
 
 <!-- pàgina 33 -->
 
-A J U N T A M E N T
 
-DE
 
-TAVERTET
 
 5. El procediment sancionador ha de concloure sempre mitjançant resolució expressa o per caducitat, en
 un termini de sis mesos comptadors des de la notificació d'inici del procediment fins la notificació de la
@@ -236,21 +227,14 @@ Barcelona
 
 o
 
-Pàg. 33-68 https://bop.diba.cat
 
-CVE 2018046272
 
-Data 24-12-2018
 
-BOPB Butlletí Oficial de la Província de Barcelona
 
 <!-- pàgina 34 -->
 
-A J U N T A M E N T
 
-DE
 
-TAVERTET
 
 a) En el cas d'actes amb acord, els interessos de demora es calcularan fins el dia en què hagi
 d'entendre's dictada la liquidació per transcurs del termini establert legalment.
@@ -300,20 +284,13 @@ Barcelona
 
 o
 
-Pàg. 34-68 https://bop.diba.cat
 
-CVE 2018046272
 
-Data 24-12-2018
 
-BOPB Butlletí Oficial de la Província de Barcelona
 
 <!-- pàgina 35 -->
 
-A J U N T A M E N T
 
-DE
-TAVERTET
 Ajuntament de Tavertet
 ORDENANÇA FISCAL NÚM. 2.
 IMPOST SOBRE ACTIVITATS ECONÒMIQUES.
@@ -371,21 +348,14 @@ Barcelona
 
 o
 
-Pàg. 35-68 https://bop.diba.cat
 
-CVE 2018046272
 
-Data 24-12-2018
 
-BOPB Butlletí Oficial de la Província de Barcelona
 
 <!-- pàgina 40 -->
 
-A J U N T A M E N T
 
-DE
 
-TAVERTET
 
 2. Les vies públiques que no apareguin relacionades a l'índex alfabètic abans esmentat seran considerades
 de la categoria que tingui assignat un coeficient més baix i romandran en la susdita classificació fins al
@@ -446,21 +416,14 @@ Barcelona
 
 o
 
-Pàg. 40-68 https://bop.diba.cat
 
-CVE 2018046272
 
-Data 24-12-2018
 
-BOPB Butlletí Oficial de la Província de Barcelona
 
 <!-- pàgina 41 -->
 
-A J U N T A M E N T
 
-DE
 
-TAVERTET
 
 garantia suficient. En casos excepcionals, però, l'òrgan competent pot acordar la suspensió del
 procediment, sense presentació de garantia, quan el recurrent justifiqui la impossibilitat de presentar-la o
@@ -520,21 +483,14 @@ Barcelona
 
 o
 
-Pàg. 41-68 https://bop.diba.cat
 
-CVE 2018046272
 
-Data 24-12-2018
 
-BOPB Butlletí Oficial de la Província de Barcelona
 
 <!-- pàgina 42 -->
 
-A J U N T A M E N T
 
-DE
 
-TAVERTET
 Disposició addicional primera.
 
 Els beneficis fiscals concedits a l'empara d'aquesta ordenança i que es puguin estendre a exercicis
@@ -556,21 +512,14 @@ Barcelona
 
 o
 
-Pàg. 42-68 https://bop.diba.cat
 
-CVE 2018046272
 
-Data 24-12-2018
 
-BOPB Butlletí Oficial de la Província de Barcelona
 
 <!-- pàgina 43 -->
 
-A J U N T A M E N T
 
-DE
 
-TAVERTET
 
 Ajuntament de Tavertet
 
@@ -633,21 +582,14 @@ Barcelona
 
 o
 
-Pàg. 43-68 https://bop.diba.cat
 
-CVE 2018046272
 
-Data 24-12-2018
 
-BOPB Butlletí Oficial de la Província de Barcelona
 
 <!-- pàgina 53 -->
 
-A J U N T A M E N T
 
-DE
 
-TAVERTET
 
 1 Els òrgans de gestió tributària corresponents han de practicar les liquidacions d'aquest impost, si no hi
 escau l'autoliquidació, les quals s'han de notificar íntegrament al subjecte passiu, tot indicant-hi els terminis
@@ -710,21 +652,14 @@ Barcelona
 
 o
 
-Pàg. 53-68 https://bop.diba.cat
 
-CVE 2018046272
 
-Data 24-12-2018
 
-BOPB Butlletí Oficial de la Província de Barcelona
 
 <!-- pàgina 54 -->
 
-A J U N T A M E N T
 
-DE
 
-TAVERTET
 
 s'entendrà que són automàticament modificats i/o substituits, en el moment en què es produeixi la modificació
 dels preceptes legals i reglamentaris de què porten causa.
@@ -742,20 +677,13 @@ Barcelona
 
 o
 
-Pàg. 54-68 https://bop.diba.cat
 
-CVE 2018046272
 
-Data 24-12-2018
 
-BOPB Butlletí Oficial de la Província de Barcelona
 
 <!-- pàgina 55 -->
 
-A J U N T A M E N T
 
-DE
-TAVERTET
 Ajuntament de Tavertet
 ORDENANÇA FISCAL NÚM. 5.
 IMPOST SOBRE CONSTRUCCIONS, INSTAL:LACIONS Il OBRES.
@@ -814,21 +742,14 @@ Barcelona
 
 o
 
-Pàg. 55-68 https://bop.diba.cat
 
-CVE 2018046272
 
-Data 24-12-2018
 
-BOPB Butlletí Oficial de la Província de Barcelona
 
 <!-- pàgina 58 -->
 
-A J U N T A M E N T
 
-DE
 
-TAVERTET
 
 determinarà en funció del pressupost presentat per l'obligat tributari, que ha d'estar visat prèviament pel
 Col-legi Oficial corresponent quan això constitueixi un requisit preceptiu.
@@ -891,21 +812,14 @@ Barcelona
 
 o
 
-Pàg. 58-68 https://bop.diba.cat
 
-CVE 2018046272
 
-Data 24-12-2018
 
-BOPB Butlletí Oficial de la Província de Barcelona
 
 <!-- pàgina 59 -->
 
-A J U N T A M E N T
 
-DE
 
-TAVERTET
 
 11. Les sol:licituds de devolució, total o parcial, de l'import satisfet a compte de l'impost, per no haver iniciat
 o realitzat totalment la construcció, instal-lació o obra per a la qual es va fer el pagament, hauran d'anar
@@ -967,20 +881,13 @@ Barcelona
 
 o
 
-Pàg. 59-68 https://bop.diba.cat
 
-CVE 2018046272
 
-Data 24-12-2018
 
-BOPB Butlletí Oficial de la Província de Barcelona
 
 <!-- pàgina 63 -->
 
-A J U N T A M E N T
 
-DE
-TAVERTET
 Pr - V x Mb x Ct x Cu.
 Definicions:
 
@@ -1015,21 +922,14 @@ Barcelona
 
 o
 
-Pàg. 63-68 https://bop.diba.cat
 
-CVE 2018046272
 
-Data 24-12-2018
 
-BOPB Butlletí Oficial de la Província de Barcelona
 
 <!-- pàgina 64 -->
 
-A J U N T A M E N T
 
-DE
 
-TAVERTET
 
 Ajuntament de Tavertet
 Ordenança Fiscal núm. 21.
@@ -1092,21 +992,14 @@ Barcelona
 
 o
 
-Pàg. 64-68 https://bop.diba.cat
 
-CVE 2018046272
 
-Data 24-12-2018
 
-BOPB Butlletí Oficial de la Província de Barcelona
 
 <!-- pàgina 67 -->
 
-A J U N T A M E N T
 
-DE
 
-TAVERTET
 
 23. Tramitació del procediment de comprovació de la comunicació de canvis no i 40
 substancials amb incidència ambiental de les activitats i instal-lacions subjectes a
@@ -1167,21 +1060,14 @@ Barcelona
 
 o
 
-Pàg. 67-68 https://bop.diba.cat
 
-CVE 2018046272
 
-Data 24-12-2018
 
-BOPB Butlletí Oficial de la Província de Barcelona
 
 <!-- pàgina 68 -->
 
-A J U N T A M E N T
 
-DE
 
-TAVERTET
 
 declaració responsable o el de comunicació prèvia, les quotes que s'hauran de liquidar seran el ... per cent
 de les que s'assenyalen en l'article 6, sempre que l'activitat s'hagués iniciat efectivament.
@@ -1222,11 +1108,7 @@ Barcelona
 
 o
 
-Pàg. 68-68 https://bop.diba.cat
 
-CVE 2018046272
 
-Data 24-12-2018
 
-BOPB Butlletí Oficial de la Província de Barcelona
 

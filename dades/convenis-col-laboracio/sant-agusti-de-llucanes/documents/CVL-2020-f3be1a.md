@@ -65,8 +65,6 @@ Pàgina 1
 
 <!-- pàgina 2 -->
 
-Diputació
-Barcelona
 
 i. En l'exercici de les competències de cooperació local establert en els articles 31 i 36 de
 la LBRL, en base als quals, la Diputació presta suport jurídic, tècnic i econòmic als
@@ -112,14 +110,10 @@ manifestar de manera favorable al Conveni-tipus.
 Dit Conveni-tipus aprovat va servir de base per formalitzar els convenis específics amb tots
 els ajuntaments que han encomanat la gestió del padró a la Diputació de Barcelona.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 2
 
 <!-- pàgina 3 -->
 
-Diputació
-Barcelona
 
 b) Modificacions posteriors del Conveni-tipus:
 
@@ -166,14 +160,10 @@ persones com de les obligacions de les persones i entitats que tracten dades de 
 personal i deroga l'anterior Llei Orgànica 15/1999, de 13 de desembre, de Protecció de
 dades de caràcter personal.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 3
 
 <!-- pàgina 4 -->
 
-Diputació
-Barcelona
 
 En principi, d'acord amb el que es preveu a la clàusula desena del conveni anterior,
 aquestes modificacions derivades de l'aplicació de la normativa vigent, la Diputació les ha
@@ -218,14 +208,10 @@ Quant a l'encomanda de gestió:
 
 - Llei 40/2018, d'1 d'octubre, de règim jurídic del sector públic (article 11).
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 4
 
 <!-- pàgina 5 -->
 
-Diputació
-Barcelona
 
 - — Llei 7/1985, de 2 d'abril, reguladora de les bases de règim local (LBRL) (article 17.1,
 31 i 36).
@@ -270,14 +256,10 @@ accessos corresponents per dur a terme les obligacions que corresponen a l'ens.
 5) Migració de les dades de la base de dades municipals a la de Diputació de
 Barcelona, en el seu cas.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 5
 
 <!-- pàgina 6 -->
 
-Diputació
-Barcelona
 
 V. ACTUALITZACIÓ DEL CONVENI-TIPUS
 
@@ -319,14 +301,10 @@ Padró d'habitants del municipi.
 2. L'encomanda no suposa cessió de titularitat de la competència municipal ni dels
 elements substantius del seu exercici.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 6
 
 <!-- pàgina 7 -->
 
-Diputació
-Barcelona
 
 3. Amb el suport tècnic, material i de serveis de la Diputació, correspondrà a l'Ajuntament
 
@@ -394,14 +372,10 @@ informàtics utilitzats.
 Lliurar a la Diputació les dades necessàries per a la correcta realització de
 l'encomanda.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 7
 
 <!-- pàgina 8 -->
 
-Diputació
-Barcelona
 
 Cinquena.- MESURES DE SEGURETAT ADOPTADES PER LA DIPUTACIÓ
 
@@ -448,14 +422,10 @@ detectats.
 4. L'Ajuntament encomanant podrà sol'licitar a la Diputació de Barcelona en tot moment, el
 lliurament del Pla d'adequació a l'ENS.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 8
 
 <!-- pàgina 9 -->
 
-Diputació
-Barcelona
 
 Sisena.- UTILITZACIÓ DE LES DADES PSEUDONIMITZADES DEL PADRÓ
 D'HABITANTS AMB FINALITATS ESTADÍSTIQUES
@@ -502,14 +472,10 @@ dades personals del Padró d'habitants, sinó per compte i a sol-licitud de l'Aj
 que encomana, i d'acord amb el que es preveu a l'article 16.3 de la LBRL o per altre
 obligació legal.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 9
 
 <!-- pàgina 10 -->
 
-Diputació
-Barcelona
 
 Les cessions derivades de les sol:licituds formulades a l'empara d'aquesta norma
 requeriran sempre la resolució prèvia que ho autoritzi, adoptada per l'òrgan competent
@@ -560,14 +526,10 @@ informarà immediatament el responsable.
 c) La Diputació portarà, per escrit, un registre de totes les categories d'activitats de
 tractament efectuades per compte del responsable, que contingui:
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 10
 
 <!-- pàgina 11 -->
 
-Diputació
-Barcelona
 
 i. o El nom i les dades de contacte de l'encarregat o dels encarregats i de cada
 responsable per compte del qual actua l'encarregat i, si escau, del representant
@@ -620,14 +582,10 @@ immediata i en cap cas més enllà de l'endemà del dia laborable en què s'ha r
 sol-licitud, juntament, si escau, amb altres informacions que puguin ser rellevants per
 resoldre la sol:licitud.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 11
 
 <!-- pàgina 12 -->
 
-Diputació
-Barcelona
 
 i) Notificació de violacions de seguretat de les dades
 
@@ -676,14 +634,10 @@ m) La Diputació posa a disposició la bústia de la persona Delegada de Protecc
 derivada del present conveni. Sent el canal preferent per a la comunicació amb els
 DPD dels ajuntaments.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 12
 
 <!-- pàgina 13 -->
 
-Diputació
-Barcelona
 
 n) La Diputació retornarà al responsable del tractament les dades de caràcter personal i,
 si escau, els suports on constin, una vegada complerta la prestació tal i com s'indica a
@@ -732,14 +686,10 @@ electrònic, fora dels locals sota el control del responsable del tractament.
 iii. L'execució dels procediments de recuperació de dades que l'encarregat del
 tractament es vegi en l'obligació d'executar.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 13
 
 <!-- pàgina 14 -->
 
-Diputació
-Barcelona
 
 g) Correspondrà a l'Ajuntament comunicar en el menor temps possible als interessats les
 violacions de la seguretat de les dades, quan sigui probable que la violació suposi un
@@ -784,14 +734,10 @@ diferents de les previstes, hagin de dur a terme la Diputació o l'Ajuntament qu
 encomana en compliment de la normativa aplicable, llevat del cas que les alteracions
 fossin tan substancials que exigissin la formalització d'un nou Conveni.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 14
 
 <!-- pàgina 15 -->
 
-Diputació
-Barcelona
 
 Onzena.- EXTINCIÓ DEL CONVENI
 
@@ -820,14 +766,10 @@ derivar responsabilitats de l'execució de la prestació. A partir d'aquest mome
 Diputació de Barcelona quedarà desvinculada del tractament que de les dites dades
 en pugui fer l'ens local o un tercer com a encarregat del tractament.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 15
 
 <!-- pàgina 16 -->
 
-Diputació
-Barcelona
 
 Metadades del document
 
@@ -861,6 +803,4 @@ Adreça de validació
 
 QR
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 16

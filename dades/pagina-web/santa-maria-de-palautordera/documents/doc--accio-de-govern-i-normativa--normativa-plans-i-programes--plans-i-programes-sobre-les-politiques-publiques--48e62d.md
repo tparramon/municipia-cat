@@ -123,7 +123,6 @@ _Pla director del servei d’abastament del municipi de Santa Maria de Palautord
 |07|Actuacions Pla Director. Adequació infraestructures per mancances actuals<br>_Full 01 de 17_<br>**Actuació A1.1**Noves fonts d’abastament externes.|_Full 01 de 01_|Hipòtesis I – Plànol pressió i velocitats.|
 
 
-Pàgina 2 de 81
 
 <!-- pàgina 4 -->
 
@@ -134,7 +133,6 @@ Pàgina 2 de 81
 
 <!-- pàgina 5 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 _OBJECTE DEL PLA DIRECTOR_ 
 
@@ -143,13 +141,11 @@ _OBJECTE DEL PLA DIRECTOR_
 
 El Pla Director d’abastament d’aigua potable del municipi de _Santa Maria de Palautordera_ té com a objectiu avaluar l’estat actual de les instal·lacions i fer una prognosi del seu estat futur, concloent amb actuacions específiques per assegurar un correcte funcionament de la xarxa. 
 
-Pàgina 3 de 81
 
 <!-- pàgina 6 -->
 
 _ANTECEDENTS_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 # **2 ANTECEDENTS** 
@@ -160,13 +156,11 @@ El nucli residencial principal del municipi és _Santa Maria de Palautordera_ . 
 
 La característica principal que marca la climatologia del municipi és el fet de trobar-se en una vall al peu del massís del _Montseny_ . El clima es pot considerar mediterrani, amb temperatures més fredes del que són habitual per aquest tipus de clima. A més, la serralada litoral allunya el municipi de la suavització de temperatures provocades per la influència marítima. És freqüent l’aparició de boires i la corresponent inversió tèrmica, que fan baixar les temperatures. El règim pluviomètric de la zona es pot considerar una mica més elevat del propi d’un clima mediterrani. 
 
-Pàgina 4 de 81
 
 <!-- pàgina 7 -->
 
 _BASES DE PARTIDA DEL PLA DIRECTOR D’ABASTAMENT_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 - **3 BASES DE PARTIDA DEL PLA DIRECTOR D’ABASTAMENT: EL** 
@@ -179,13 +173,11 @@ _El Pla d’Ordenació Urbanística Municipal_ és un instrument d’ordenació 
 
 En base al creixement previst per l’ _Avanç del Pla d’Ordenació Urbanística Municipal_ , es farà la prognosi de la demanda futura d’aigua del municipi i es planejaran les actuacions per garantir les condicions de servei de la xarxa d’abastament pels pròxims anys. 
 
-Pàgina 5 de 81
 
 <!-- pàgina 8 -->
 
 _MARC LEGAL I NOVA CULTURA DE L’AIGUA_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 # **4 MARC LEGAL I NOVA CULTURA DE L’AIGUA** 
 
@@ -218,11 +210,9 @@ Decret legislatiu 3/2003, de 4 de novembre, pel que s’aprova el Text Refós de
 
 Decret Legislatiu 2/2003, de 28 d’abril, pel que s’aprova el TR de la Llei Municipal i de règim Local de Catalunya (DOGC núm. 3887 de 20/05/2003) 
 
-Pàgina 6 de 81
 
 <!-- pàgina 9 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 # **5 GLOSSARI** 
 
@@ -269,11 +259,9 @@ En la redacció del present pla director d’abastament d’aigua potable s’ut
 
 - Rendiment: és el consum registrat més les pèrdues aparents respecte a la dotació en alta. 
 
-Pàgina 7 de 81
 
 <!-- pàgina 10 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 _LES INFRAESTRUCTURES ACTUALS D’ABASTAMENT_ 
 
@@ -300,11 +288,9 @@ ZONA A : Nuclis gestionats per la  ZONA C : Urbanització de Can<br>Comunitat d�
 
 **Fig. 1** Localització de les diferents xarxes i presència dels gestors als diferents nuclis del municipi. 
 
-Pàgina 8 de 81
 
 <!-- pàgina 11 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 ### 6.1.1 CARACTERÍSTIQUES PRINCIPALS DELS ABONATS 
 
@@ -332,13 +318,11 @@ Com es pot observar a la Fig. 2 la gran majoria d’abonats són del tipus domè
 
 En fer referència a la zona del _Nucli_ (Zona A), on s’inclou tots els nuclis gestionats en l’actualitat per _La Comunitat d’Aigües_ ( _Nucli Urbà, Can Barceló, Can Portell, Can Sala, La Serra i  polígons industrials Balmes, Can Vernedes, La Serra_ ) s’han d’afegir aproximadament 80 abonats que pertanyen al nucli de _Els Bruguers_ , que s’han integrat recentment en aquesta xarxa. A l’hora d’avaluar els comportaments dels abonats del _Nucli Urbà_ ( _Zona A_ ) _,_ cal fer notar que en aquesta zona és habitual que molts dels abonats, a més de la connexió amb la xarxa pública d’aigua potable, s’abasten de fonts pròpies d’aigua subterrània  per a usos específics. En no conèixer la quantitat real d’aigua adduïda d’aquests pous, és difícil estimar la quantitat d’aigua efectiva consumida per aquests abonats i, tot i que aquest fet pot introduir desviacions importants en la previsions de consums d’aquestes zones, en aquest document es treballarà sota la hipòtesis que aquest “autoabastament” mantindrà constant el seu ordre de magnitud en el temps. 
 
-Pàgina 9 de 81
 
 <!-- pàgina 12 -->
 
 _LES INFRAESTRUCTURES ACTUALS D’ABASTAMENT_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 Respecte al nucli de _Can Pagà,_ la informació disponible no és precisa, però s’estima que el nombre d’abonats en aquesta xarxa és de 144. Tots ells són del tipus domèstic. La tipologia d’habitatge present a la zona consisteix en grans parcel·les amb habitatges unifamiliars aïllats de grans dimensions, fet que condiciona l’ús i els consums d’aigua. No s’han pogut obtenir dades referents al consum de _Can Pagà_ , per això, per preveure el comportament dels seus abonats, s’ha utilitzat una dotació en alta estàndard de 250 litres habitant i dia i dades provinents de fonts estadístiques. 
 
@@ -365,11 +349,9 @@ Industrial Industrial<br>NucliNucli<br>9%9%<br>Domèstic Domèstic<br>NucliNucli
 
 **Fig. 5** Volums distribuïts per cada gestor dintre del terme municipal de _Santa Maria de Palautordera._ El volum total distribuït per l’any 2007 pels diferents gestors va ser 479.069 m3/any. 
 
-Pàgina 10 de 81
 
 <!-- pàgina 13 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 ### 6.1.2 INVENTARI 
 
@@ -440,13 +422,11 @@ ANY<br>UBICACIÓ CODI ELEMENT  DESCRIPCIÓ  CONST.<br>06  Xarxa<br>06  00  Xarxa
 |12|02|_Cambra Nº 2_|Cilíndric;600 m<sup>~~3~~</sup>||
 
 
-Pàgina 11 de 81
 
 <!-- pàgina 14 -->
 
 _LES INFRAESTRUCTURES ACTUALS D’ABASTAMENT_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 |**UBICACIÓ**|**CODI**|**ELEMENT**|**DESCRIPCIÓ**|**ANY**<br>**CONST.**|
 |---|---|---|---|---|
@@ -497,13 +477,11 @@ Una altra font d’abastament, en servei des de l’any 2006, és una captació 
 
 La capacitat de producció de la font d’abastament principal està subjecte a una gran variabilitat, i el seu cabal derivat es pot veure afectat per vàries limitacions com períodes de sequera o les característiques organolèptiques de l’aigua captada. Tot i que, segons el gestor d’aquesta zona, aquestes limitacions han estat comprovades empíricament, per avaluar la fiabilitat d’aquesta font caldrien dades de més qualitat, sèries temporals més 
 
-Pàgina 12 de 81
 
 <!-- pàgina 15 -->
 
 _LES INFRAESTRUCTURES ACTUALS D’ABASTAMENT_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 llargues i un tractament estadístic més profund de les dades del cabal derivat d’aquesta font, però únicament es disposa dels valors mensuals del cabal derivat l’any 2008, que són els representats al gràfic de la Fig. 6, insuficients per concloure de forma fefaent que aquesta oferta és deficient. 
 
@@ -548,13 +526,11 @@ Les fonts d’abastament d’aquest nucli són els pous de la _Fontmartina_ i un
 
 Els pous de la _Fontmartina 1 i 2_ estan situats a la llera del riu _La Tordera_ , i extrauen aigua provinent de l’aqüífer al·luvial de _La Tordera_ , segons la seva concessió el cabal màxim que es pot extreure és de 6,11 l/s. Aquest pous tenen una cota d’uns 200 m i les seves coordenades són aproximadament, _Pou 1_ : X454041 Y4616756 i _Pou 2_ : X454040 Y4616855. Tots dos pous tenen una profunditat aproximada d’onze metres i, ambdós tenen instal·lades bombes de 15 CV de potència. Existeix un sistema de cloració a la sortida dels pous, però 
 
-Pàgina 13 de 81
 
 <!-- pàgina 16 -->
 
 _LES INFRAESTRUCTURES ACTUALS D’ABASTAMENT_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 en l’actualitat està fora de servei ja que la desinfecció es realitza al dipòsit de capçalera desprès que l’aigua passi per un sistema de filtratge. L’encesa i parada dels pous està governat per un sistema de telecontrol. Tot i que aquests pous han estat parats durant tot l’any 2007 i gran part de l’any 2006, la seva capacitat extractiva s’estima en aproximadament 105.000 m<sup>3</sup> /any. 
 
@@ -588,13 +564,11 @@ SISTEMA DE RESERVA<br>Volum de reserva  830 m 3<br>Cabal permanent  241 m 3 /dia
 
 **Taula 3** Característiques principals del sistema de reserva del Nucli de Can Bosc. 
 
-Pàgina 14 de 81
 
 <!-- pàgina 17 -->
 
 _LES INFRAESTRUCTURES ACTUALS D’ABASTAMENT_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 ### 6.2.3 CAN PAGÀ 
 
@@ -642,13 +616,11 @@ El dipòsit de _Can Pagà_ és l’únic dipòsit d’aquesta xarxa. Disposa d�
 
 cilíndrica construïda d’obra amb lliscat interior, i una capacitat aproximada de 300 m3. 
 
-Pàgina 15 de 81
 
 <!-- pàgina 18 -->
 
 _LES INFRAESTRUCTURES ACTUALS D’ABASTAMENT_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 ## **6.3 DESCRIPCIÓ GENERAL DE LA XARXA** 
 
@@ -693,13 +665,11 @@ La pressió de la xarxa està limitada per diferents vàlvules reguladores per t
 |_PE_|200|427||
 
 
-Pàgina 16 de 81
 
 <!-- pàgina 19 -->
 
 _LES INFRAESTRUCTURES ACTUALS D’ABASTAMENT_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 ||**DIÀMETRE**|**LONGITUD**||
 |---|---|---|---|
@@ -777,13 +747,11 @@ A més de la distribució a l’urbanització de _Can Bosc_ , existeixen punts d
 
 **Taula 7** Inventari de la xarxa de Can Bosc. 
 
-Pàgina 17 de 81
 
 <!-- pàgina 20 -->
 
 _LES INFRAESTRUCTURES ACTUALS D’ABASTAMENT_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 Totes les canonades són de PVC i el diàmetre predominant és de 90 mm. 
 
@@ -845,11 +813,9 @@ Es realitzen les següents analítiques:
 <!-- Start of picture text -->
 TIPUS  NOMBRE<br>Anàlisi completa (dipòsit<br>1<br>capçalera)<br>Anàlisi completa (xarxa)  1<br><!-- End of picture text -->
 
-Pàgina 18 de 81
 
 <!-- pàgina 21 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 <!-- Start of picture text -->
@@ -884,11 +850,9 @@ A _Can Pagà_ , únicament el bombament que eleva l’aigua de la mina al dipòs
 
 **Fig. 9** Volum d’aigua injectat a la xarxa del _Nucli_ durant l’any 2008. Dades del comptador de sortida de l’ _ETAP Olivar_ més captació _Aqüeducte ATLL_ . Valors de m<sup>3</sup> /mes 
 
-Pàgina 19 de 81
 
 <!-- pàgina 22 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 _LES INFRAESTRUCTURES ACTUALS D’ABASTAMENT_ 
 
@@ -907,11 +871,9 @@ El criteri que preval a l’explotació del sistema d’abastament és mantenir 
 
 A la xarxa del _Nucli Urbà_ , la captació preferent és la captació superficial de _La Tordera_ . Pel cas de _Can Bosc_ , amb la configuració actual, l’única font possible de subministrament és la captació al pou _A-42 d’ATLL_ . 
 
-Pàgina 20 de 81
 
 <!-- pàgina 23 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 - **7 DADES ECONÒMIQUES DEL SERVEI** 
 
@@ -973,13 +935,11 @@ _Industrials Balmes, Can Vernedes i La Serra_ ( _Comunitat d’Aigües SL_ ). Ta
 
 Les dades comparades dels diferents gestors s’han realitzat amb l’exercici 2007, així que corresponen a les mostrades a la Taula 11. Tot i així, de recent aprovació, i en substitució a aquesta que va ser aprovada l’any 2003, en l’actualitat les tarifes vigents són les mostrades a la següent taula: 
 
-Pàgina 21 de 81
 
 <!-- pàgina 24 -->
 
 _DADES ECONÒMIQUES DEL SERVEI_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 ### 7.1.2 CAN BOSC 
 
@@ -1042,13 +1002,11 @@ Com ja s’ha comentat, aquesta xarxa s’alimenta de la xarxa de distribució S
 
 **Abonats i tipologia (oct 2008)** Domèstic 939 **Taula 14** Nuclis que s’abasten des de la xarxa de _Sant_ Celoni ( _Ca l’Abril, El Temple, Moixerigues i Pont Trencat_ ) (SOREA). Tarifa vigent l’any 2008 (aprovada el 2005) i nombre d’abonats del servei (dades actualitzades  l’octubre de 2008). 
 
-Pàgina 22 de 81
 
 <!-- pàgina 25 -->
 
 _DADES ECONÒMIQUES DEL SERVEI_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 |FACTURACIÓ NU|CLI URBÀ, CAN B|ARCELÓ, CAN PO|RTELL, CAN SA|LA, LA SERRA I|POLÍGONS INDUS|TRIALS BALMES|, CAN VERNEDE|S, LA SERRA CA|N BOSC.**ANY 20**|**07 (COMUNITAT**|**D’AIGÜES SL)**||
@@ -1091,13 +1049,11 @@ _Aigües de Can Pagà SL_ , que gestionava la xarxa d’aquesta urbanització
 
 **Taula 15** Facturació durant l’any 2007 (Ingressos Tarifaris) dels diferents gestors a les seves respectives xarxes. No es tenen dades de l’any 2007. 
 
-Pàgina 23 de 81
 
 <!-- pàgina 26 -->
 
 _DADES ECONÒMIQUES DEL SERVEI_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 <!-- Start of picture text -->
@@ -1105,13 +1061,11 @@ FACTURACIÓ NUCLI URBÀ, CAN BARCELÓ, CAN PORTELL, CAN  70.000<br>SALA, LA SERR
 
 **Taula 16** Facturació de l’any 2007 (Ingressos Tarifaris) per període de facturació i tipologia d’abonat. 
 
-Pàgina 24 de 81
 
 <!-- pàgina 27 -->
 
 _DADES ECONÒMIQUES DEL SERVEI_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 Durant aquest període aquests mateixos gestors van rebre uns ingressos en concepte de drets de connexió i altres ingressos no tarifaris derivats de l’expansió d’instal·lacions, abastament  a tercers, treballs realitzats per les empreses en benefici del seu propi immobilitzat o altres. En el cas d’algun dels gestor, la quantia d’aquests ingressos és important i redueixen el total de costos susceptible de ser recuperats a través dels ingressos tarifaris. 
 
@@ -1169,13 +1123,11 @@ Els diferents gestors, a excepció d’ _Aigües de Can Paga SL,_ han facilitat 
 
 Respecte als costos associats al servei de la _Comunitat d’Aigües_ , _S.L._ , cal fer notar que els costos reconeguts per aquest gestor en concepte de _Fonts de reposició i Amortització_ 
 
-Pàgina 25 de 81
 
 <!-- pàgina 28 -->
 
 _DADES ECONÒMIQUES DEL SERVEI_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 _tècnica_ són un 45% dels costos totals del servei. Aquest percentatge no està en consonància amb els valors típics del sector, en part perquè el gestor inclou en aquesta partida la demanda d’un “deute històric” de l’Ajuntament amb l’empresa concessionària per regularitzar l’amortització d’uns actius. En tot cas, a l’espera  que es resolgui el conflicte, per no desvirtuar els valors i que siguin xifres comparables, en els apartats d’aquest document on es realitza una projecció de costos, s’utilitzarà un valor més d’acord amb la mitjana del sector (aprox. 20%), reduint aquesta partida fins a un valor orientatiu de 45.000 €. 
 
@@ -1221,13 +1173,11 @@ En resum, amb aquestes dades com a base de partida, a la Taula 21 s’ha realitz
 
 Pel que fa als costos associats a la xarxa de _Can Bosc_ , el detall de les diferents partides reconegudes pel gestor ( _SOREA_ ) es pot veure en detall a la Taula 20. Amb aquests valors el 
 
-Pàgina 26 de 81
 
 <!-- pàgina 29 -->
 
 _SITUACIÓ DEL SERVEI D’AIGUA, COMPARATIVA AMB LES RÀTIOS DEL SECTOR_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 - **8 SITUACIÓ DEL SERVEI D’AIGUA. COMPARATIVA AMB LES RÀTIOS DEL SECTOR.** 
 
@@ -1300,13 +1250,11 @@ Les ràtios a avaluar del servei són les següents:
 
 - Control del consum usuaris, aforaments %: abonats amb aforament respecte al total d’abonats. 
 
-Pàgina 27 de 81
 
 <!-- pàgina 30 -->
 
 _SITUACIÓ DEL SERVEI D’AIGUA, COMPARATIVA AMB LES RÀTIOS DEL SECTOR_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 ## **8.2 AVALUACIÓ DE LES RÀTIOS** 
@@ -1343,13 +1291,11 @@ _Pla director del servei d’abastament del municipi de Santa Maria de Palautord
 
 **Taula 22** Avaluació de ràtios. Comparativa amb valors de referència al sector. 
 
-Pàgina 28 de 81
 
 <!-- pàgina 31 -->
 
 _SITUACIÓ DEL SERVEI D’AIGUA, COMPARATIVA AMB LES RÀTIOS DEL SECTOR_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 ## **8.3 INFORME ESTAT ACTUAL I PRINCIPALS MANCANCES** 
@@ -1388,13 +1334,11 @@ ZONA A : Nuclis gestionats per la<br>Comunitat d’Aigües SL.<br>ZONA B : Urban
 
 correctament dimensionat i estructurat. 
 
-Pàgina 29 de 81
 
 <!-- pàgina 32 -->
 
 _SITUACIÓ DEL SERVEI D’AIGUA, COMPARATIVA AMB LES RÀTIOS DEL SECTOR_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 ||||**CONCEPTE**||**AVALUACIÓ**|
@@ -1450,13 +1394,11 @@ _Pla director del servei d’abastament del municipi de Santa Maria de Palautord
 |||<br> <br> <br> <br>requeriments sanitaris  els darrers dos anys.|DIPÒSITS|A2.5.2<br>**ZONA B**|Els dipòsits d’aquesta zona no estan protegits<br>amb tanques perimetrals.|
 
 
-Pàgina 30 de 81
 
 <!-- pàgina 33 -->
 
 _SITUACIÓ DEL SERVEI D’AIGUA, COMPARATIVA AMB LES RÀTIOS DEL SECTOR_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 |**CONCEPTE**||**AVALUACIÓ**|**CONCEPTE**||**AVALUACIÓ**|
@@ -1506,13 +1448,11 @@ _Pla director del servei d’abastament del municipi de Santa Maria de Palautord
 |||sí presenta esquerdes visibles.||..<br>**ZONA C**|senyalitzats.|
 
 
-Pàgina 31 de 81
 
 <!-- pàgina 34 -->
 
 _SITUACIÓ DEL SERVEI D’AIGUA, COMPARATIVA AMB LES RÀTIOS DEL SECTOR_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 |**CONCEPTE**||**AVALUACIÓ**|**CONCEPTE**||**AVALUACIÓ**|
@@ -1573,11 +1513,9 @@ _Pla director del servei d’abastament del municipi de Santa Maria de Palautord
 |||<br>millora més important.|||revisió i renovació de les vàlvules existents a la<br>xarxa.|
 
 
-Pàgina 32 de 81
 
 <!-- pàgina 35 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 ### _SITUACIÓ DEL SERVEI D’AIGUA, COMPARATIVA AMB LES RÀTIOS DEL SECTOR_ 
 
@@ -1628,11 +1566,9 @@ _Pla director del servei d’abastament del municipi de Santa Maria de Palautord
 |||||..<br>**ZONA D**||
 
 
-Pàgina 33 de 81
 
 <!-- pàgina 36 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 _SITUACIÓ DEL SERVEI D’AIGUA, COMPARATIVA AMB LES RÀTIOS DEL SECTOR_ 
 
@@ -1676,13 +1612,11 @@ _SITUACIÓ DEL SERVEI D’AIGUA, COMPARATIVA AMB LES RÀTIOS DEL SECTOR_
 ||A7.5.4<br>**ZONA D**|Per aquesta zona s’ha assimilat el seu<br>rendiment al rendiment global de la xarxa de<br>_Sant Celoni_que va ser a l’any 2007 del 78 %.||||
 
 
-Pàgina 34 de 81
 
 <!-- pàgina 37 -->
 
 _SITUACIÓ DEL SERVEI D’AIGUA, COMPARATIVA AMB LES RÀTIOS DEL SECTOR_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 |**CONCEPTE**||**AVALUACIÓ**|
@@ -1694,13 +1628,11 @@ _Pla director del servei d’abastament del municipi de Santa Maria de Palautord
 
 **Taula 23** Valoració de l’estat actual de la xarxa. 
 
-Pàgina 35 de 81
 
 <!-- pàgina 38 -->
 
 _ESTUDI DE LA DEMANDA FUTURA_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 # **9 ESTUDI DE LA DEMANDA FUTURA** 
 
@@ -1753,11 +1685,9 @@ Les últimes dades publicades per l’IDESCAT sobre la dimensió mitjana de les 
 
 **Taula 24** Creixement comparat de _Catalunya_ i _Santa Maria de Palautordera_ . 
 
-Pàgina 36 de 81
 
 <!-- pàgina 39 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 <!-- Start of picture text -->
@@ -1789,13 +1719,11 @@ Tot i que el creixement urbanístic contemplat al _POUM_ té un perfil eminentme
 
 Les dotacions de tipus industrial poden tenir una gran variabilitat, en funció del tipus d’activitat econòmica desenvolupada o, en el cas d’indústries,  dels seus processos productius. Usualment, les característiques d’aquestes activitats econòmiques no són conegudes a priori, pel que s’adoptaran valors mitjans de dotacions com una primera aproximació. D’aquesta manera, la incorporació de 12,5 ha de sòl per ús industrial i terciari ha de suposar un augment del consum d’aproximadament 100.000 m<sup>3</sup> /any. 
 
-Pàgina 37 de 81
 
 <!-- pàgina 40 -->
 
 _ESTUDI DE LA DEMANDA FUTURA_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 ## **9.3 EVOLUCIÓ DEL NOMBRE D’ABONATS DEL SERVEI** 
@@ -1835,11 +1763,9 @@ forma:
 
 comptadors a tots el punts de consum, que de forma orientativa s’han estimat en 15 punts. 
 
-Pàgina 38 de 81
 
 <!-- pàgina 41 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 ## **9.4 EVOLUCIÓ DE LA DEMANDA** 
 
@@ -1866,11 +1792,9 @@ Industrial Nucli<br>7%<br>Domèstic Nucli<br>25% Municipal<br>13%<br>Els Bruguer
 
 Si únicament consideréssim el cabal consumit de la xarxa pública d’abastament, les dotacions serien poc plausibles i podrien introduir desviacions significatives en les previsions de demanda futura. Així, per aquest apartat es parteix de la hipòtesi que aquest “autoabastament” mantindrà constant el seu valor absolut, és a dir, que els abonats que disposin de pou continuaran consumint la mateixa quantitat de la xarxa pública que fins ara. Però que tots els nous abonats que s’incorporin fruit del 
 
-Pàgina 39 de 81
 
 <!-- pàgina 42 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 |**Característ**|**iques Abonat**<br>**Consum Xarx**|**Domèstic Tipus**<br>**a Municipal**|**A**<br>**Autoabast**|**ament**|
 |---|---|---|---|---|
@@ -1932,11 +1856,9 @@ les projeccions de demanda del sistema.
 
 **Taula 29** Característiques de l’abonat tipus C utilitzat per calcular les projeccions de demanda del sistema. Totes les dades són estimades. 
 
-Pàgina 40 de 81
 
 <!-- pàgina 43 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 _ESTUDI DE LA DEMANDA FUTURA_ 
 
@@ -1964,11 +1886,9 @@ Així doncs, per preveure l’evolució de la demanda, es consideren les actuaci
 
 Segons les indicacions del propi Ajuntament, la distribució temporal d’aquestes actuacions ha de ser la següent: 
 
-Pàgina 41 de 81
 
 <!-- pàgina 44 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 <!-- Start of picture text -->
@@ -1981,13 +1901,11 @@ _Pla director del servei d’abastament del municipi de Santa Maria de Palautord
 
 _de Palautordera._ 
 
-Pàgina 42 de 81
 
 <!-- pàgina 45 -->
 
 _ESTUDI DE LA DEMANDA FUTURA_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 ### Incorporant aquest calendari es pot realitzar una previsió del consum de la xarxa 
@@ -2023,13 +1941,11 @@ d’abastament.
 
 **Taula 32** Projecció del consum del sistema (en baixa) incorporant el calendari d’actuacions previstes. 
 
-Pàgina 43 de 81
 
 <!-- pàgina 46 -->
 
 _ESTUDI DE LA DEMANDA FUTURA_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 Cal tenir en compte que les previsions futures estimades en aquest apartat assumeixen els valors reals de l’ús per càpita i el hàbits de consums actuals de _Santa Maria de Palautordera_ , i s’apliquen a la població projectada fins a l’any 2026. Aquestes estimacions poden ser acceptables a curt termini en un marc de creixement demogràfic i econòmic progressiu. No obstant això, aquesta previsió pot veure’s fortament influenciada per una variació en el ritme de creixement de la població, o bé per una disminució en les dotacions actuals, que estan molt condicionades per les polítiques tarifàries i per l’eficiència a l’hora de gestionar les xarxes de subministrament. 
 
@@ -2065,11 +1981,9 @@ Dels valors recollits a la Taula 33 cal fer notar la notable importància que te
 
 S’ha de remarcar també que, per una part, l’absència de dades del gestor de _Can Pagà_ ha obligat a estimar els seus consums i, per l’altra, la _Comunitat d’ Aigües_ també ha introduït estimacions en els consums municipals. Aquests valors poden introduir desviacions sobre les posteriors projeccions del consum, és per això que cal comprovar la precisió dels criteris que s’utilitzen per arribar a aquests valors i aquest document emplaça a localitzar i quantificar tots aquests consums no controlats. 
 
-Pàgina 44 de 81
 
 <!-- pàgina 47 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 Amb tot, aquestes estimacions realitzades, tant pel redactor d’aquest document com pel gestor del _Nucli_ (Zona A), únicament suposen un  9% del consum total del municipi (aproximadament 66.000 m<sup>3</sup> /any) i no són per sí soles capaces d’explicar el “sorprenent” rendiment de la xarxa resultant. 
 
@@ -2096,11 +2010,9 @@ Caldria programar un pla d’actuació de renovació del parc de comptadors amb 
 
 - Pla de renovació del parc de comptadors: un altre dels motius de la baixada en algunes zones del rendiment són els cabals no mesurats i els subcomptatges produïts per comptadors vells o mal instal·lats i que poden tenir una lectura deficient. 
 
-Pàgina 45 de 81
 
 <!-- pàgina 48 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 ### _ESTUDI DE LA DEMANDA FUTURA_ 
 
@@ -2141,13 +2053,11 @@ La dotació en alta per a la població total censada l’any 2007 és de 291 l/h
 
 **Taula 34** Evolució de la dotació segons el creixement previst. 
 
-Pàgina 46 de 81
 
 <!-- pàgina 49 -->
 
 _ESTUDI DE LA DEMANDA FUTURA_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 En les projeccions presentades es planteja un escenari l’any 2022 amb una població de 
@@ -2182,13 +2092,11 @@ Partint dels polígons d’actuació detallats al _POUM_ i del nombre d’habita
 
 **Taula 35** Dotacions en baixa dels polígons d’actuació programats. 
 
-Pàgina 47 de 81
 
 <!-- pàgina 50 -->
 
 _AVALUACIÓ DELS RECURSOS HÍDRICS_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 # **10 AVALUACIÓ DELS RECURSOS HÍDRICS** 
@@ -2213,13 +2121,11 @@ Concloent; les instal·lacions actuals i la disponibilitat de recursos actuals s
 
 **Fig. 18** Prognosi de les necessitats d’aigua al municipi. En aquestes projeccions s’ha estimat de forma aproximada la composició del “mix” de l’aigua en un sistema on es compartissin els recursos. La capacitat de producció de cadascuna de les fonts d’abastament s’ha realitzat projectant les dades històriques disponibles. _Els Pous Font Martina_ amb les dades dels anys 2003, 2004 i 2005 van produir aproximadament 105.000 m<sup>3</sup> /any, i es preveu que es pugui tornar a aprofitar la seva aigua a partir del 2010, un cop es construeixi una estació de filtració. La _Mina Can Pagà_ mai ha estat mesurada, tot i així, s’ha valorat en 50.000 m<sup>3</sup> /any la seva capacitat de producció. De la captació superficial de _La Tordera_ únicament s’ha tingut accés a les dades completes de l’any 2008, i suposen un total de 492.589 m<sup>3</sup> /any. Les _Fonts Externes_ representades al gràfic indiquen el volum d’aigua procedent en l’actualitat del _Pou A-42_ (ATLL) o del seu substitutiu a partir de l’any 2010, la connexió amb l’ITAM _Tordera_ . 
 
-Pàgina 48 de 81
 
 <!-- pàgina 51 -->
 
 _XARXA ACTUAL I NECESSITATS FUTURES (DIAGNOSI I PROGNOSI D’ABASTAMENT)_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 # **11 XARXA ACTUAL I NECESSITATS FUTURES (DIAGNOSI I PROGNOSI D’ABASTAMENT)** 
 
@@ -2253,13 +2159,11 @@ Pressure Day 1, 12:00 AM<br>15.00<br>30.00<br>45.00<br>60.00<br>m<br>Velocity<br
 
 **Fig. 20** Pressions esperades a la xarxa de distribució actual en condicions de consum punta. 
 
-Pàgina 49 de 81
 
 <!-- pàgina 52 -->
 
 _XARXA ACTUAL I NECESSITATS FUTURES (DIAGNOSI I PROGNOSI D’ABASTAMENT)_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 Com ja s’ha comentat en algun apartat anterior, els consums en aquesta zona són reduïts i això comporta unes sol·licitacions relativament baixes que la xarxa actual pot suportar sempre i quan no contemplem el funcionament del cabal contra incendis. 
 
@@ -2287,13 +2191,11 @@ Les pressions mínimes de la zona  es localitzen en zones pròximes al dipòsit.
 
 **Fig. 21** Simulació de la xarxa actual de Can Pagà en condicions de consum punta. Representació de pressions i velocitat a la xarxa. 
 
-Pàgina 50 de 81
 
 <!-- pàgina 53 -->
 
 _XARXA ACTUAL I NECESSITATS FUTURES (DIAGNOSI I PROGNOSI D’ABASTAMENT)_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 <!-- Start of picture text -->
@@ -2324,13 +2226,11 @@ La xarxa actual no té prou capacitat per satisfer el cabal contra incendis i ex
 
 **Fig. 24** Pressions a la xarxa de distribució en l’actualitat en condicions de consum punta. 
 
-Pàgina 51 de 81
 
 <!-- pàgina 54 -->
 
 _XARXA ACTUAL I NECESSITATS FUTURES (DIAGNOSI I PROGNOSI D’ABASTAMENT)_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 ### 11.2.2.3 CAN PAGÀ 
 
@@ -2388,13 +2288,11 @@ SISTEMA DE RESERVA<br>Volum de reserva  300 m 3<br>Població  392 hab.<br>Cabal 
 
 Com es pot comprovar en aquesta taula, per la situació actual de la xarxa, el sistema no presenta problemes de reserva, atès que es disposa d’un temps de regulació superior a l’equivalent a un  dia de cabal punta. 
 
-Pàgina 52 de 81
 
 <!-- pàgina 55 -->
 
 _XARXA ACTUAL I NECESSITATS FUTURES (DIAGNOSI I PROGNOSI D’ABASTAMENT)_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 ### 11.2.4 QUALITAT DE L’AIGUA 
 
@@ -2419,13 +2317,11 @@ Una altra anàlisi complementària a realitzar és suposar que el sistema de clo
 
 **Fig. 26** Concentració de clor residual lliure que es pot esperar a la xarxa de distribució ZONA A. Concentració a la sortida del dipòsit de capçalera de (1 ppm=1 mg/l). 
 
-Pàgina 53 de 81
 
 <!-- pàgina 56 -->
 
 _XARXA ACTUAL I NECESSITATS FUTURES (DIAGNOSI I PROGNOSI D’ABASTAMENT)_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 ### 11.2.4.2 CAN BOSC 
@@ -2440,13 +2336,11 @@ _Pla director del servei d’abastament del municipi de Santa Maria de Palautord
 
 **Fig. 29** Temps de permanència al dipòsit de Can Pagà. La renovació total de l’aigua no es produeix fins a les 65 h en condicions de consum mitjà diari i a les 43 h en condicions de consum punta. 
 
-Pàgina 54 de 81
 
 <!-- pàgina 57 -->
 
 _XARXA ACTUAL I NECESSITATS FUTURES (DIAGNOSI I PROGNOSI D’ABASTAMENT)_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 <!-- Start of picture text -->
@@ -2483,13 +2377,11 @@ Pressure Day 1, 12:00 AM<br>0.00<br>15. 0 0<br>45.00<br>60.00<br>m<br>Velocity<b
 
 Val la pena comentar que la configuració de la xarxa canvia radicalment. Tot i que per a l’escala utilitzada en la Fig. 19 i la Fig. 31 la xarxa sembla que té un comportament molt similar, el cert és que les pressions a la xarxa tenen un comportament més homogeni i, a 
 
-Pàgina 55 de 81
 
 <!-- pàgina 58 -->
 
 _XARXA ACTUAL I NECESSITATS FUTURES (DIAGNOSI I PROGNOSI D’ABASTAMENT)_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 més, la xarxa és capaç de suportar puntes molt notables de consum sense que, per això, les pressions variïn de forma significativa. A la Fig. 32 es pot comprovar d’una forma més clara els canvis produïts a la xarxa, i com aquests influeixen a les pressions esperades a la xarxa. 
 
@@ -2538,13 +2430,11 @@ A les accions proposades en aquest _Pla Director_ , es proposen tot un seguit de
 
 Els problemes de qualitat de l’aigua, quan parlem de concentració de clor residual lliure, són problemes principalment associats al temps de permanència de l’aigua dins les conduccions sense ser consumida, és a dir, depèn bàsicament de la longitud i tipologia de la xarxa, de la distribució dels consums i de la quantia d’aquests consums. En l’estat actual de definició de les diferents zones de creixement urbanístic, no és possible conèixer com es comportarà, però sí és previsible que la xarxa en aquests sectors sigui fonamentalment mallada, pel que es preveu que el seu comportament hidràulic i la renovació de l’aigua al seu interior es vegin millorats respecte a l’actualitat. 
 
-Pàgina 56 de 81
 
 <!-- pàgina 59 -->
 
 _XARXA ACTUAL I NECESSITATS FUTURES (DIAGNOSI I PROGNOSI D’ABASTAMENT)_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 11.3.5 MANCANCES XARXA ACTUAL MITJANÇANT MODELITZACIÓ 
 
@@ -2563,13 +2453,11 @@ Després d’haver modelitzat la xarxa de distribució, segons les demandes futu
 - Cal plantejar tot un seguit d’artèries secundàries que formin anelles i permetin alimentar amb garanties les zones del nucli. 
 
 
-Pàgina 57 de 81
 
 <!-- pàgina 60 -->
 
 _XARXA ACTUAL I NECESSITATS FUTURES (DIAGNOSI I PROGNOSI D’ABASTAMENT)_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 ## **11.4 PROGNOSI XARXA FUTURA** 
@@ -2580,11 +2468,9 @@ Les noves necessitats del municipi ens obliguen a augmentar la capacitat total d
 
 El creixement urbanístic previst, així com les deficiències detectades a l’hora d’estudiar la xarxa contra incendis, aconsellen un augment de la capacitat de transport en tota la zona del nucli. 
 
-Pàgina 58 de 81
 
 <!-- pàgina 61 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 # **12 RESUM ACTUACIONS I PERIODIFICACIÓ** 
 
@@ -2615,11 +2501,9 @@ Connexió ETAP<br>Olivar Pous Font Martina<br>Nou Dipòsit<br>Principal<br>Conne
 
 En relació a l’altra font d’abastament, la procedent de l’ITAM La Tordera, la seva portada està prevista per l’any 2010 i al projecte s’inclou un nou dipòsit a la zona de _els Bruguers_ .. 
 
-Pàgina 59 de 81
 
 <!-- pàgina 62 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 Pel que fa a la xarxa de distribució, ja s’ha comentat amb anterioritat la poca capacitat de transport de la xarxa del Nucli Urbà, pel que a més de plantejar la renovació de la part més antiga de la xarxa, està prevista la incorporació de tot un seguit d’artèries principals i secundàries a l’entramat urbà. 
 
@@ -2640,11 +2524,9 @@ Respecte a la resta de xarxa dels altres nuclis, a excepció de _Can Pagà_ i _E
 
 Seguidament relacionem aquestes i altres actuacions, que seran valorades de forma estimada i es periodificaran en funció de la seva criticitat o del ritme de creixement previst. Cada actuació es documenta en una fitxa gràfica en els documents adjunts. 
 
-Pàgina 60 de 81
 
 <!-- pàgina 63 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 Les actuacions proposades han estat classificades segons dos criteris: 
 
@@ -2670,13 +2552,11 @@ La solució contemplada en aquest projecte planteja dos ramals diferenciats, un 
 
 - **A2.1 CONDICIONAMENT DELS DIPÒSITS SEGONS RD. 140/2003:** en els 3 dipòsits de _Can Bosc_ cal refer els accessos a l’interior de les cambres. S’han de construir uns brocals que sobresurtin un mínim de 15 cm de la coberta i la tapa ha de garantir l’estanquitat. A més, en tots aquests dipòsits cal instal·lar una tanca perimetral perquè les instal·lacions siguin inaccessibles al públic en general. Any previst: 2009. 
 
-Pàgina 61 de 81
 
 <!-- pàgina 64 -->
 
 _RESUM ACTUACIONS I PERIODIFICACIÓ_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 - **A2.2 PLA DE SUBSTITUCIÓ D’ESCOMESES DE PLOM:** tot i que no es tenen identificades, es coneix l’existència d’escomeses de plom a la xarxa d’abastament. Així doncs, aquesta actuació pretén crear un pla programat per a la substitució d’aquest tipus d’escomeses, considerant que al nucli el 15% de la xarxa és de fibrociment, s’ha valorat que amb major probabilitat aquest tipus d’escomeses estaran en aquestes conduccions, estimant que el seu número no serà superior a les 400. Cal fer notar que aquest tipus d’escomeses, a més de ser una font important d’avaries, el marc normatiu vigent marca l’any 2012 com la data límit per la total eliminació d’aquest material. Aquesta actuació s’ha de desenvolupar de forma coordinada amb l’actuació A4.2. Any previst: 2009. 
@@ -2701,11 +2581,9 @@ línies de vida o baranes a les cobertes dels dipòsits per millorar la segureta
 
 d’aquest dipòsit aconsella una intervenció integral a la instal·lació pel seu recondicionament. Any previst: 2009 
 
-Pàgina 62 de 81
 
 <!-- pàgina 65 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 **Fig. 37** Pla especial de renovació de la xarxa del Nucli Urbà. Fase I. Aquesta fase afecta a la renovació del sector esquerre de _Can Sala_ . Aquesta fase es realitzarà simultàniament a l’actuació A6.3 (Fase I), fent arribar l’artèria principal fins al Nucli del poble. 
@@ -2721,13 +2599,11 @@ Aquesta actuació de renovació de la xarxa s’ha dividit en tres fases per fac
 
 Any previst: 2009 (Fase 1), 2011 (Fase 2), 2013 (Fase 3). 
 
-Pàgina 63 de 81
 
 <!-- pàgina 66 -->
 
 _RESUM ACTUACIONS I PERIODIFICACIÓ_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 **Fig. 39** Pla especial de renovació de la xarxa del Nucli Urbà. Fase III. Aquesta fase afecta  la renovació de la meitat superior del Nucli del poble. Aquesta fase es realitzarà simultàniament a l’actuació A6.3 (Fase III). 
@@ -2751,13 +2627,11 @@ Per la seva envergadura, aquesta actuació pot dividir-se en tres fases i, així
 
 Any previst: 2009 (Fase 1), 2011 (Fase 2), 2013 (Fase 3). 
 
-Pàgina 64 de 81
 
 <!-- pàgina 67 -->
 
 _RESUM ACTUACIONS I PERIODIFICACIÓ_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 Tot i que totes les actuacions anteriors han de tenir en consideració el creixement urbanístic a l’hora de ser dimensionades, no s’ha detectat la necessitat de cap actuació que tingui com a únic desencadenant el creixement urbanístic (actuacions tipus “B”). 
@@ -2769,11 +2643,9 @@ Tot i que totes les actuacions anteriors han de tenir en consideració el creixe
 
 - **A7.1 PLA DE RECERCA DE FUITES:** dedicació anual d’un pressupost per la realització de tasques de recerca de fuites com a manteniment preventiu de la xarxa. Any previst: 2009. 
 
-Pàgina 65 de 81
 
 <!-- pàgina 68 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 ##### **<u>CODI DE COLORS DE LES ACTUACIONS</u>** 
 
@@ -2825,13 +2697,11 @@ Actuacions en alta per<br>mancances actuals<br>Actuacions en baixa per<br>mancan
 
 **Taula 41** Any d’execució de les actuacions. 
 
-Pàgina 66 de 81
 
 <!-- pàgina 69 -->
 
 _PROPOSTA DE FINANÇAMENT DE LES ACTUACIONS_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 # **13 PROPOSTA DE FINANÇAMENT DE LES ACTUACIONS** 
@@ -2850,13 +2720,11 @@ Pel finançament de les actuacions es consideren quatre vies (tres d’aportaci�
 
 En base a aquestes consideracions, es confeccionen dos quadres de finançament partint dels imports estimats de les actuacions: el primer considerant l’aportació de l’Agència Catalana de l’Aigua i el segon sense aquesta aportació. 
 
-Pàgina 67 de 81
 
 <!-- pàgina 70 -->
 
 _PROPOSTA DE FINANÇAMENT DE LES ACTUACIONS_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 |**Codifi-**||**Ó**|**CONSI-**||**FINA**|**NÇAMENT EXTE**|**RN**|_FINANÇAMENT_|
@@ -2903,11 +2771,9 @@ _Pla director del servei d’abastament del municipi de Santa Maria de Palautord
 
 **Taula 42** Quadre de finançament de les actuacions proposades considerant l’aportació de l’Agència Catalana de l’Aigua. 
 
-Pàgina 68 de 81
 
 <!-- pàgina 71 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 _PROPOSTA DE FINANÇAMENT DE LES ACTUACIONS_ 
 
@@ -2956,13 +2822,11 @@ _PROPOSTA DE FINANÇAMENT DE LES ACTUACIONS_
 
 (1) ATLL **Taula 43** Quadre de finançament de les actuacions proposades sense considerar aportacions de l’Agència Catalana de l’Aigua. 
 
-Pàgina 69 de 81
 
 <!-- pàgina 72 -->
 
 _PROPOSTA DE FINANÇAMENT DE LES ACTUACIONS_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 ## **13.2 QUOTES URBANÍSTIQUES** 
@@ -2987,13 +2851,11 @@ Aquestes repercussions varien si tenim en compte el nombre d’habitatges dispon
 
 **Taula 44** Propostes de repercussió de Quotes Urbanístiques. 
 
-Pàgina 70 de 81
 
 <!-- pàgina 73 -->
 
 _ESTUDI DE COSTOS DEL SERVEI I EL SEU FINANÇAMENT_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 # **14 ESTUDI DE COSTOS DEL SERVEI I EL SEU FINANÇAMENT** 
 
@@ -3043,11 +2905,9 @@ Els coeficients que s’han pres pel càlcul de la taula d’amortització de l�
 
 Per l’immobilitzat actual s’ha fet, a falta de dades més precises, a partir de l’inventari  i amb valoracions i edats estimades. 
 
-Pàgina 71 de 81
 
 <!-- pàgina 74 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 _ESTUDI DE COSTOS DEL SERVEI I EL SEU FINANÇAMENT_ 
 
@@ -3089,13 +2949,11 @@ _ESTUDI DE COSTOS DEL SERVEI I EL SEU FINANÇAMENT_
 ||||||||SUBTOTAL=|45.000 €|
 
 
-Pàgina 72 de 81
 
 <!-- pàgina 75 -->
 
 _ESTUDI DE COSTOS DEL SERVEI I EL SEU FINANÇAMENT_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 |**UBICACIÓ**|**C**|**ODI**|**ELEMENT**|**DESCRIPCIÓ**|**ANY**<br>**CONSTRU**<br>|**VALOR**<br>**INICIAL**|**COEF.**<br>**AMORTITZACIÓ**|**AMORTITZA**<br>**CIÓ ANUAL**|
@@ -3134,11 +2992,9 @@ _Pla director del servei d’abastament del municipi de Santa Maria de Palautord
 ||13|00|Xarxa distribució|15.448 ml segons inventari|Varis||2,9 %<br>SUBTOTAL=|9.000|
 
 
-Pàgina 73 de 81
 
 <!-- pàgina 76 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 _ESTUDI DE COSTOS DEL SERVEI I EL SEU FINANÇAMENT_ 
 
@@ -3170,11 +3026,9 @@ _ESTUDI DE COSTOS DEL SERVEI I EL SEU FINANÇAMENT_
 
 La segona taula d’amortitzacions correspon a la de l’immobilitzat que es deriva de les actuacions previstes en el Pla Director, i per tant l’amortització anual de cada actuació s’incorpora en el període que es preveu realitzar: 
 
-Pàgina 74 de 81
 
 <!-- pàgina 77 -->
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 |**Codifi-**<br>**ió**<br>**CODI**|**TIPUS ACTUACIÓ**|**CONSI-**<br>**DERAIÓ**|**IMPORT**|_Coefi-_<br>|||||||||||||||||||||||||
@@ -3217,13 +3071,11 @@ _Pla director del servei d’abastament del municipi de Santa Maria de Palautord
 
 (1) Del cost total del projecte (3.041.710,51 €), s’ha estimat que el cost del dipòsit de 4.000 m<sup>3</sup> , l’únic element que gestionarà directament l’Ajuntament, és d’aproximadament  495.000 €. La resta d’elements seran propietat d’ATLL. **Taula 47** Proposta d’amortització de l’immobilitzat que es deriva de les actuacions del Pla Director. 
 
-Pàgina 75 de 81
 
 <!-- pàgina 78 -->
 
 _ESTUDI DE COSTOS DEL SERVEI I EL SEU FINANÇAMENT_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 Cal comentar que, en la primera de les taules, es manté l’import al llarg dels anys, considerant que la incorporació de nous actius per la urbanització de nous sectors del municipi (xarxa de distribució) compensarà l’amortització definitiva dels actius actuals. 
@@ -3264,13 +3116,11 @@ Per això s’ha considerat una quota de finançament anual equivalent al 5,147 
 
 **Taula 49** Cost del servei considerant els finançaments de les inversions amb ajuda de l’Agència Catalana de l’Aigua. 
 
-Pàgina 76 de 81
 
 <!-- pàgina 79 -->
 
 _ESTUDI DE COSTOS DEL SERVEI I EL SEU FINANÇAMENT_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 |||||**CO**|**ST**|**DEL**|**SER**|**VEI**|**SENSE**|**C**|**ONTRIBUC**|**IÓ AL FI**|**NANÇAM**|**ENT DE LE**|**S ACTUAC**|**IONS DE**|**L’AGÈNCI**|**A CATALA**|**NA DE L’**|**AIGUA**|||||||
@@ -3313,13 +3163,11 @@ En aquest darrer escenari, s’ha estudiat quina repercussió té cada tipus de 
 
 **Taula 52** Distribució dels costos i amortitzacions a la tarifa mitjana. 
 
-Pàgina 77 de 81
 
 <!-- pàgina 80 -->
 
 _INDEX PLÀNOLS_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 Com s’observa en el següent gràfic, a la tarifa mitjana per autofinançar el servei la fracció més elevada correspon amb els costos d’explotació. En aquest costos d’explotació destaquen les partides de personal, on la projecció s’ha fet partint dels actuals costos de personal de les empreses gestores,  i la partida de compra d’aigua a tercers, que augmentarà de forma significativa amb la posada en servei de la connexió amb ATLL. A més, cal destacar l’elevat pes que tindran les despeses derivades de les inversions en baixa, especialment pel pla intensiu de renovació de la xarxa de _Nucli_ . 
 
@@ -3342,13 +3190,11 @@ L’evolució de costos desglossant les amortitzacions (dels actius nous i dels 
 
 **Fig. 42** Evolució dels costos del servei sense considerar el finançament de les noves inversions. S’inclou una projecció dels ingressos que s’obtindrien d’aplicar la tarifa 
 
-Pàgina 78 de 81
 
 <!-- pàgina 81 -->
 
 _INDEX PLÀNOLS_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 **Escenari 2: amb ajuda de l’Agència Catalana de l’Aigua considerant els finançaments de les inversions.** 
 
@@ -3373,13 +3219,11 @@ L’evolució de costos desglossant les amortitzacions (dels actius nous i dels 
 
 El gràfic següent mostra l’evolució del cost mitjà del servei per m<sup>3</sup> d’aigua registrada en els tres escenaris anteriorment esmentats. 
 
-Pàgina 79 de 81
 
 <!-- pàgina 82 -->
 
 _INDEX PLÀNOLS_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 
 <!-- Start of picture text -->
@@ -3387,7 +3231,6 @@ _Pla director del servei d’abastament del municipi de Santa Maria de Palautord
 
 **Fig. 45** Comparativa de l’evolució del cost mitjà de l’aigua en funció dels diferents escenaris de finançament. 
 
-Pàgina 80 de 81
 
 <!-- pàgina 83 -->
 
@@ -3400,7 +3243,6 @@ Pàgina 80 de 81
 
 _INDEX PLÀNOLS_ 
 
-_Pla director del servei d’abastament del municipi de Santa Maria de Palautordera_ 
 
 # **15 ÍNDEX DE PLÀNOLS** 
 
@@ -3449,7 +3291,6 @@ _Full 01 de 01_ Hipòtesis I – Plànol pressió i velocitats.
 
    - _Full 13 de 17_ **Actuació A5.3** Nova connexió Moixerigues. _Full 14 de 17_ **Actuació A6.1** Ampliació Sistema de Telecontrol. _Full 15 de 17_ **Actuació A6.2** Instal·lació de centre de control i escada. 
 
-Pàgina 81 de 81
 
 <!-- pàgina 85 -->
 

@@ -40,8 +40,6 @@ Diputació de Tarragona
 RR
 
 3
-AJUNTAMENT
-D'ARBOLÍ
 Baix Camp
 Tarragona
 
@@ -81,9 +79,7 @@ ha calculat els costos efectius dels serveis que es presten:
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT
 
-D'ARBOLÍ
 Baix Camp
 Tarragona
 Despeses Altres
@@ -138,9 +134,7 @@ lumínica 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT
 
-D'ARBOLÍ
 
 Baix Camp
 
@@ -199,8 +193,6 @@ emps lliure 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT
-D'ARBOLÍ
 
 Baix Camp
 Tarragona
@@ -264,8 +256,6 @@ s'han relacionat a la part expositiva d'aquest informe.
 
 R
 xi
-AJUNTAMENT
-D'ARBOLÍ
 
 Baix Camp
 Tarragona
@@ -289,8 +279,6 @@ Públiques els
 
 dé
 
-AJUNTAMENT
-D'ARBOLÍ
 
 Baix Camp
 Tarragona
@@ -330,9 +318,7 @@ ha calculat els costos efectius dels serveis que es presten:
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT
 
-D'ARBOLÍ
 Baix Camp
 Tarragona
 Altres
@@ -390,9 +376,7 @@ contra la 0,00 0,00 0,001 0,00 0,00 0,00 0,00 . 0,00
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT
 
-D'ARBOLÍ
 
 Baix Camp
 Tarragona
@@ -448,8 +432,6 @@ esportives 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT
-D'ARBOLÍ
 
 Baix Camp
 Tarragona
@@ -509,8 +491,6 @@ de cada servei.
 <!-- pàgina 11 -->
 
 R
-AJUNTAMENT
-D'ARBOLÍ
 Baix Camp
 
 Tarragona

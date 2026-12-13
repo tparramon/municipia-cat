@@ -138,7 +138,6 @@ ELEMENTS VULNERABLES
 
 <!-- pàgina 4 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 DOCUMENT 4. PROCEDIMENTS OPERATIUS PER RISC 45
 
@@ -209,7 +208,6 @@ ANNEX 3. GUIA RÀPIDA EXTRAIBLE D'ACTUACIÓ PELS GRUPS ACTUANTS
 
 <!-- pàgina 5 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 DOCUMENT 1. GENERALITATS Il ORGANITZACIÓ MUNICIPAL
 
@@ -272,7 +270,6 @@ d'emergències per allaus a Catalunya (ALLAUCAT).
 
 <!-- pàgina 6 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 e Acord GOV/128/2010, de 13 de juliol, pel qual s'aprova el Pla especial per a emergències
 aeronàutiques a Catalunya (AEROCAT).
@@ -314,7 +311,6 @@ Municipis veins:
 
 <!-- pàgina 7 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 NOM TELÈFON AJUNTAMENT vn  LICIA MUNICIPALS UBICACIÓ
 Amer Nord
@@ -363,7 +359,6 @@ Girona
 
 <!-- pàgina 8 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 PUNTS
 CARRETERA / QUILOMÈTRICS TÚNELS, VIADUCTES I
@@ -402,7 +397,6 @@ Serveis municipals
 
 <!-- pàgina 9 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 1.2.6. CLIMATOLOGIA
 
@@ -475,7 +469,6 @@ Pantà de Susqueda
 
 <!-- pàgina 10 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 1.3. ORGANITZACIÓ MUNICIPAL DE PROTECCIÓ CIVIL
 1.3.1. ESTRUCTURA, FUNCIONS Il RESPONSABILITATS
@@ -521,7 +514,6 @@ municipi que hi siguin convocats, i pel personal tècnic que es consideri necess
 
 <!-- pàgina 11 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 L'organigrama municipal en emergències segueix el seguent patró:
 
@@ -562,7 +554,6 @@ se amb el director del Pla Especial de la Generalitat.
 
 <!-- pàgina 12 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 Declarar la pre-alerta, l'activació i la desactivació del Pla de protecció civil municipal.
 Informar-ne al director del Pla Especial de la Generalitat per mitjà del CECAT.
@@ -645,7 +636,6 @@ Garantir la seguretat ciutadana a la zona de risc.
 
 <!-- pàgina 13 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 Controlar els accessos a la zona de risc.
 
@@ -723,7 +713,6 @@ responsable del Consell Assessor. Es el responsable de comunicar amb els diferen
 
 <!-- pàgina 14 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 d'emergència municipal i de controlar que tot es fa segons el previst, a més de suplir a l'alcalde
 en cas que fos necessari, amb una disponibilitat de 24 hores al dia.
@@ -787,7 +776,6 @@ CECAT
 
 <!-- pàgina 15 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 1.3.2. CENTRES DE COORDINACIÓ
 
@@ -873,7 +861,6 @@ ALTRES MITJANS DE COMUNICACIONS:
 
 <!-- pàgina 16 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 VVeb ajuntament: http://Avvvv.susqueda.cat/
 
@@ -931,7 +918,6 @@ VENCAT
 
 <!-- pàgina 17 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 1.4.2. MANTENIMENT DEL PLA
 
@@ -1004,7 +990,6 @@ Recerca de mitjans i recursos.
 
 <!-- pàgina 18 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 e Control d'aquífers.
 
@@ -1038,7 +1023,6 @@ privades en cas que es produeixin catàstrofes.
 
 <!-- pàgina 19 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 DOCUMENT 2. ANÀLISI DEL RISC
 
@@ -1148,7 +1132,6 @@ culturals, esdeveniments esportius
 
 <!-- pàgina 20 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 ( veure taula: Principals actes, fires i festes i musicals, festes populars,
 que es podrien veure afectats en cas manifestacions...
@@ -1229,7 +1212,6 @@ ANY PARATGE CAUSA HECTÀREES
 
 <!-- pàgina 21 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 ANY PARATGE CAUSA HECTÀREES
 1999 Can Ramionet - 0,09
@@ -1289,7 +1271,6 @@ secundaris i terciaris:
 
 <!-- pàgina 22 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 e Camins primaris: Són aquells camins que tenen una amplada mínima de 5 metres i
 que permeten el pas creuat de dos camions de tipus Bomba Rural Pesada (BRP).
@@ -1347,7 +1328,6 @@ Clascar i el de la Coma, ambdós dins el terme municipal d'Osor.
 
 <!-- pàgina 23 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 Punts d'aigua sense hidrant
 
@@ -1408,7 +1388,6 @@ fet que pot accentuar l'accessibilitat de part d'elles i els subministraments b�
 
 <!-- pàgina 24 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 Punts d'emmagatzematge i subministrament de fundents
 
@@ -1463,7 +1442,6 @@ fari la carretera d'accés al Coll
 
 <!-- pàgina 25 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 Priorització de neteja de vials i camins municipals (veure cartografia annexa Document n 7)
 
@@ -1518,7 +1496,6 @@ Martí Sacalm) , el camp de futbol del Coll o el pàrquing del restaurant del Co
 
 <!-- pàgina 26 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 2.2.3. VENTADES (VENCAT)
 
@@ -1594,7 +1571,6 @@ danys a vianants i a béns materials.
 
 <!-- pàgina 27 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 En el cas del municipi de Susqueda no s'han detectat zones especialment vulnerables, essent
 enumerables zones com els parcs infantils i zones d'esbarjo.
@@ -1628,7 +1604,6 @@ Frequència de calma aprox. 3096
 
 <!-- pàgina 28 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 2.2.4. EMERGÈNCIES SÍSMIQUES (SISMICAT)
 
@@ -1676,7 +1651,6 @@ veure afectat per sismes, tampoc hi ha constància per històric de zones o sect
 
 <!-- pàgina 29 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 2.3. RISCOS ESPECÍFICS
 
@@ -1701,7 +1675,6 @@ RISC 2:
 
 <!-- pàgina 31 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 DOCUMENT 3: VULNERABILITAT MUNICIPAL
 3.1. ÀREES O SECTORS D'AFECTACIÓ I ELEMENTS VULNERABLES PER A CADA RISC
@@ -1765,7 +1738,6 @@ o en mal estat de qualsevol dels veinats
 
 <!-- pàgina 32 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 3.2. ELEMENTS VULNERABLES
 
@@ -1788,7 +1760,6 @@ Altres elements
 
 <!-- pàgina 33 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 3.2.1. INCENDIS FORESTALS (INFOCAT)
 
@@ -1844,7 +1815,6 @@ CAL TEIXIDOR/CAN DAGA/CAN
 
 <!-- pàgina 34 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 29 1 EDIFICACIÓ LA CASANOVA St Martí 462.384 l 4.651.227
 30 l EDIFICACIÓ —J CA L'ARQUITECTE St Martí 462.733 l 4.651.088
@@ -1899,7 +1869,6 @@ PALETES/CAN NAN/EL CELRÓ/CAN
 
 <!-- pàgina 35 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 73 J EDIFICACIÓ CAN CARRERAS Coll 459.745 l 4.644.572
 CA LA MARU/CAN SALÓ/CAN SALÓ
@@ -1917,7 +1886,6 @@ CA LA MARU/CAN SALÓ/CAN SALÓ
 
 <!-- pàgina 36 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 3.2.2. NEVADES (NEUCAT)
 
@@ -1979,7 +1947,6 @@ EDIFICACIÓ —1l ARMADANS (A,Bi C) 459.101 Í 4.655.417
 
 <!-- pàgina 37 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 12 J EDIFICACIÓ
 
@@ -2049,7 +2016,6 @@ LES AULINES/SERRAT BOSC SES
 
 <!-- pàgina 38 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 50
 
@@ -2129,7 +2095,6 @@ Nuclis i/o edificacions que es poden veure majoritàriament afectats:
 
 <!-- pàgina 39 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 En el cas del municipi de Susqueda no s'han detectat zones especialment vulnerables, essent
 enumerables zones com els parcs infantils i zones d'esbarjo on hi pot haver concentració de
@@ -2179,7 +2144,6 @@ CAL TEIXIDOR/CAN DAGA/CAN
 
 <!-- pàgina 40 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 34 1 EDIFICACIÓ REFUGI MONTEGLO St Martí 462.727 l 4.650.895
 35 l EDIFICACIÓ — J CAN SANTI St Martí 462.646 J 4.650.814
@@ -2259,7 +2223,6 @@ CA LA MARU/CAN SALÓ/CAN SALÓ
 
 <!-- pàgina 41 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 77 l EDIFICACIÓ — J CAN VAÀZQUEZ/CAN FONT 460.061 Í 4.644.174
 78 l EDIFICACIÓ — J CAN BOLUDA Coll 460.115 J 4.644.037
@@ -2308,7 +2271,6 @@ d'àrees especialment vulnerables al municipi
 
 <!-- pàgina 42 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 Llistat global d'elements vulnerables per SISMES del conjunt del terme municipal
 
@@ -2358,7 +2320,6 @@ CAL TEIXIDOR/CAN DAGA/CAN
 
 <!-- pàgina 43 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 37 l EDIFICACIÓ — J GRANJA LA BRUGUERA St Martí 461.257 l 4.650.209
 38 1 EDIFICACIÓ LA BRUGUERA St Martí 461.406 / 4.650.108
@@ -2438,7 +2399,6 @@ CA LA MARU/CAN SALÓ/CAN SALÓ
 
 <!-- pàgina 44 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 81 J EDIFICACIÓ LA FONDA Coll 460.505 /J 4.645.101
 82 l EDIFICACIÓ EL CLOS Susqueda 459.632 l 4.650.565
@@ -2491,7 +2451,6 @@ Sacalm d'Octubre
 
 <!-- pàgina 45 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 DOCUMENT 4. PROCEDIMENTS OPERATIUS PER RISC
 4.1. PROCEDIMENT OPERATIU
@@ -2541,7 +2500,6 @@ Veure Annex 1, on es detallen criteris concrets per a cada risc.
 
 <!-- pàgina 46 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 4.1.2. TASQUES PREVENTIVES I OPERATIVES ASSOCIADES A CADASCUN DELS NIVELLS
 
@@ -2598,7 +2556,6 @@ preventius segons els procediments establerts.
 
 <!-- pàgina 47 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 PROCEDIMENTS D'ACTIVACIÓ. INTERFASE AMB PLANS SUPERIORS
 
@@ -2661,7 +2618,6 @@ director del Pla de protecció civil municipal ha de mantenir contacte permanent
 
 <!-- pàgina 48 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 director del Pla Especial de la Generalitat, amb el CCA i amb els responsables dels PAU
 corresponents.
@@ -2739,7 +2695,6 @@ arbres.
 
 <!-- pàgina 49 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 mu — Fer vigilància i neteja de la xarxa viària local i passos de vianants (arbres
 trencats, mobiliari urbà, runes, etc.).
@@ -2816,7 +2771,6 @@ http://cit.transit.gencat.cat/cit/AppJava/vievvs/incidents.xhtml
 
 <!-- pàgina 50 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 Connectar i tenir a mà l'emissora de la Xarxa Rescat.
 Fer seguiment de la situació nivometeorològica.
@@ -2882,7 +2836,6 @@ y Vigilància de les seguents zones d'especial risc:
 
 <!-- pàgina 51 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 ALERTA
 
@@ -2958,7 +2911,6 @@ y Avís als elements vulnerables i demanar si tenen necessitats especials.
 
 <!-- pàgina 52 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 EMERGÈNCIA 2 y Controlar el trànsit i l'accés a les zones afectades.
 
@@ -3020,7 +2972,6 @@ SISMICAT
 
 <!-- pàgina 53 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 4.1.4. PROCEDIMENTS DE RELACIÓ I D'INTERACCIÓ AMB ELS PLANS D'ÀMBIT
 SUPERIOR
@@ -3076,7 +3027,6 @@ característiques de l'emergència.
 
 <!-- pàgina 54 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 Relació de mitjans de transport: Vegeu al document 6 que acompanya aquest manual el Catàleg
 de Mitjans i Recursos. En cas de necessitar més mitjans, s'han de sol.licitar al Centre de
@@ -3124,7 +3074,6 @@ l'emergència.
 
 <!-- pàgina 55 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 4.2.4. CONTROL D'ACCESSOS
 
@@ -3150,7 +3099,6 @@ SISMICAT Sisme A definir
 
 <!-- pàgina 56 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 4.3. CENTRES D'ACOLLIDA. TIPOLOGIA
 
@@ -3188,7 +3136,6 @@ SISMICAT
 
 <!-- pàgina 57 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 DOCUMENT 5. FITXES D'ACTUACIÓ
 
@@ -3216,7 +3163,6 @@ FITXA 9: REPRESENTANT MUNICIPAL AL CECAT: PLA AUTONÒMIC
 
 <!-- pàgina 58 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 CENTRE RECEPTOR D'ALARMES (CRA)
 
@@ -3269,7 +3215,6 @@ e — Si s'escau, informació sobre avisos a elements vulnerables per a diferent
 
 <!-- pàgina 59 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 FITXA D'ACTUACIÓ .
 RESPONSABLE MUNICIPAL DE L'EMERGÈNCIA (ALCALDE /SSA)
@@ -3359,7 +3304,6 @@ Pla Especial de la Generalitat.
 
 <!-- pàgina 60 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 FITXA D'ACTUACIÓ .
 RESPONSABLE MUNICIPAL DE L'EMERGÈNCIA (ALCALDE /SSA)
@@ -3435,7 +3379,6 @@ Un exemplar del DUPROCIM
 
 <!-- pàgina 61 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 FITXA D'ACTUACIÓ .
 COORDINADOR MUNICIPAL DE L'EMERGÈNCIA
@@ -3505,7 +3448,6 @@ e — Criteris d'activació del Pla Especial de la Generalitat i del Pla de prot
 
 <!-- pàgina 62 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 FITXA D'ACTUACIÓ
 
@@ -3601,7 +3543,6 @@ aparcaments de vehicles, en cas de ser necessaris.
 
 <!-- pàgina 63 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 Ps
 
@@ -3692,7 +3633,6 @@ Integrar-se al grup d'ordre del pla AEROCAT i col-laborar pel que fa a:
 
 <!-- pàgina 64 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 - — Si s'escau, coordinar i executar l'evacuació o l'allunyament de la població. En cas d'evacuació, s'ha de
 determinar conjuntament amb l'alcalde i amb el cap de bombers, la zona a evacuar i s'ha de fer, d'acord
@@ -3734,7 +3674,6 @@ e — Directori telefònic (Document 6)
 
 <!-- pàgina 65 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 FITXA D'ACTUACIÓ )
 CAP DEL GRUP LOCAL LOGÍSTIC I D'ACOLLIDA
@@ -3807,7 +3746,6 @@ s'habilitin els aparcaments de vehicles, en cas de ser necessaris.
 
 <!-- pàgina 66 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 3 Alerta
 
@@ -3880,7 +3818,6 @@ e Directori telefònic ( document 6)
 
 <!-- pàgina 67 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 FITXA D'ACTUACIÓ
 6 CAP DEL GRUP LOCAL SANITARI
@@ -3920,7 +3857,6 @@ e
 
 <!-- pàgina 68 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 FITXA D'ACTUACIÓ ,
 7 CAP DEL GABINET D'INFORMACIÓ
@@ -3992,7 +3928,6 @@ e — Directori telefònic (document 6)
 
 <!-- pàgina 69 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 FITXA D'ACTUACIÓ .
 CAP DEL GRUP LOCAL D'INTERVENCIÓ
@@ -4087,7 +4022,6 @@ e Un exemplar del DUPROCIM
 
 <!-- pàgina 70 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 FITXA D'ACTUACIÓ
 REPRESENTANT MUNICIPAL AL CECAT
@@ -4127,7 +4061,6 @@ e — Directori telefònic (document 6)
 
 <!-- pàgina 71 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 DOCUMENT 6. DIRECTORI TELEFÒNIC I CATÀLEG DE MITJANS Il RECURSOS
 
@@ -4183,7 +4116,6 @@ Substitut Administrativa Dolors Bach
 
 <!-- pàgina 72 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 6.1.2. CENTRES DE COORDINACIÓ I SERVEIS D'EMERGÈNCIA
 
@@ -4242,7 +4174,6 @@ SISMICAT
 
 <!-- pàgina 73 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 6.1.4. MITJANS DE COMUNICACIÓ
 
@@ -4312,7 +4243,6 @@ Bescanó Est
 
 <!-- pàgina 74 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 6.2. CATÀLEG DE MITJANS I RECURSOS
 
@@ -4394,7 +4324,6 @@ Actualment no es disposa
 
 <!-- pàgina 75 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 EINES Il MATERIAL MUNICIPAL
 
@@ -4411,7 +4340,6 @@ prevenció com de senyalització i/o intervenció en cas de certes emergències.
 
 <!-- pàgina 76 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 6.2.3. XARXA D'HIDRANTS MUNICIPAL
 
@@ -4453,7 +4381,6 @@ Xarxa Viària Diputació de Girona
 
 <!-- pàgina 77 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 6.2.6. SERVEIS SANITARIS
 
@@ -4486,7 +4413,6 @@ Hospital Josep Trueta Avda. de França, s/n. Girona
 
 <!-- pàgina 78 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 6.2.7. ALTRES RECURSOS PRIVATS
 
@@ -4608,7 +4534,6 @@ Aigúes brutes Pallarès c. Sant Quirze, 10.
 
 <!-- pàgina 79 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 Lloret de Mar
 
@@ -4663,7 +4588,6 @@ TRANSPORT
 
 <!-- pàgina 80 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 Autocars TEISA Girona
 Autocars Giralt Amer
@@ -4732,7 +4656,6 @@ Llambilles
 
 <!-- pàgina 81 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 DOCUMENT 7. CARTOGRAFIA BÀSICA I ESPECÍFICA (PER A CADA RISC)
 
@@ -5363,7 +5286,6 @@ MAPA RISC SISMES (Pla SISMICAT)
 
 <!-- pàgina 87 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 ANNEXOS
 
@@ -5451,7 +5373,6 @@ EMERGÈNCIA 2
 
 <!-- pàgina 88 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 RISC
 
@@ -5538,7 +5459,6 @@ EMERGÈNCIA 2
 
 <!-- pàgina 89 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 duració superior a 48 hores, requeriment de mitjans
 externs a Catalunya, etc.)
@@ -5626,7 +5546,6 @@ EMERGÈNCIA 1
 
 <!-- pàgina 90 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 de les marees) que tinguin efectes importants però
 limitats sobre el territori. També quan aquests efectes
@@ -5702,7 +5621,6 @@ PREALERTA
 
 <!-- pàgina 91 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 -Previsió de nevades amb un SMP grau 2 per neu en
 comarques amb vulnerabilitat extrema.
@@ -5778,7 +5696,6 @@ comarques de densitat de població alta
 
 <!-- pàgina 92 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 - Previsió de ventades amb un SMP grau 3 a les
 comarques de densitat de població baixa
@@ -5840,7 +5757,6 @@ densitat de població alta o Zona A.
 
 <!-- pàgina 93 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 -Sisme d'intensitat VI-VII en comarques amb densitat de
 població mitjana o Zona B.
@@ -5894,7 +5810,6 @@ EMERGÈNCIA 2
 
 <!-- pàgina 94 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 Annex 2. Consells d'autoprotecció per a la població
 
@@ -5963,7 +5878,6 @@ e Escolteu la ràdio per informar-vos de la situació i de què cal fer.
 
 <!-- pàgina 95 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 AIGUATS Il INUNDACIONS
 Abans que arribi el període de pluges
@@ -6037,7 +5951,6 @@ Cal que abandoneu el vehicle i us dirigiu a zones altes quan:
 
 <!-- pàgina 96 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 Si us sorprenen precipitacions importants quan sou dins de casa:
 
@@ -6109,7 +6022,6 @@ cap altre esforç, en espera de socors.
 
 <!-- pàgina 97 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 En situació de risc imminent, informeu-vos
 
@@ -6177,7 +6089,6 @@ metàl-lica del vehicle.
 
 <!-- pàgina 98 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 Si, a més, comença a ploure fort, penseu que poden produir-se inundacions.
 
@@ -6245,7 +6156,6 @@ a la via pública.
 
 <!-- pàgina 99 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 Garantiu que disposeu dels medicaments necessaris en el cas de tractaments perllongats o
 malalties cròniques.
@@ -6319,7 +6229,6 @@ Si les rodes patinen, desaccelereu sense frenar.
 
 <!-- pàgina 100 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 e Freneu suaument i amb trepitjades lleus i successives del pedal.
 
@@ -6381,7 +6290,6 @@ e Eviteu les zones costaneres, ja que hi pot haver perill de grans onades (sisme
 
 <!-- pàgina 101 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 VENTADES
 A casa
@@ -6442,7 +6350,6 @@ d'allaus.
 
 <!-- pàgina 102 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 ONADA DE CALOR
 
@@ -6506,7 +6413,6 @@ e — No prengueu begudes alcohòliques.
 
 <!-- pàgina 103 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 Annex 3.
 
@@ -6561,7 +6467,6 @@ Substitut Administrativa Dolors Bach
 
 <!-- pàgina 104 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 GUIA RÀPIDA: ACTUACIÓ PEL CENTRE RECEPTOR D'ALARMES (CRA)
 
@@ -6669,7 +6574,6 @@ Pepi Mufioz Martos
 
 <!-- pàgina 105 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 GUIA RÀPIDA: ACTUACIÓ DE L'ALCALDE / RESPONSABLE MUNICIPAL DE L'EMERGÈNCIA
 
@@ -6724,7 +6628,6 @@ Representant municipal al Pla Autonòmic Pepi Mufioz Martos
 
 <!-- pàgina 106 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 GUIA RÀPIDA: FITXA D'ACTUACIÓ PEL COORDINADOR MUNICIPAL DE L'EMERGÈNCIA
 
@@ -6790,7 +6693,6 @@ Representant municipal al Pla Autonòmic Pepi Mufioz Martos
 
 <!-- pàgina 107 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 GUIA RÀPIDA: ACTUACIÓ DEL CAP DEL GRUP LOCAL D'ORDRE I AVISOS A LA POBLACIÓ
 
@@ -6834,7 +6736,6 @@ Representant municipal al Pla Autonòmic Pepi Mufioz Martos
 
 <!-- pàgina 108 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 GUIA RÀPIDA: ACTUACIÓ PER AL CAP DEL GRUP LOCAL DE LOGÍSTICA I ACOLLIDA
 
@@ -6883,7 +6784,6 @@ Representant municipal al Pla Autonòmic Pepi Mufioz Martos
 
 <!-- pàgina 109 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 LLISTAT GENT ACOLLIDA
 Emergència: Coordinador:
@@ -6916,7 +6816,6 @@ N
 
 <!-- pàgina 110 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 LLISTAT VOLUNTARIS OCASIONALS
 
@@ -6979,7 +6878,6 @@ le)
 
 <!-- pàgina 112 -->
 
-Document Únic de Protecció Civil Municipal de Susqueda
 
 GUIA RÀPIDA: ACTUACIÓ PER AL CAP DEL GABINET D'INFORMACIÓ
 

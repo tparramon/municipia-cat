@@ -61,7 +61,6 @@ www.rupia.cat
 
 <!-- pàgina 2 -->
 
-Plaça d’Avall, 1 17131 Rupià T. 972 769 274 ajuntament@rupia.cat 
 
 Vist l’expedient i tenint en compte que es tramita per raons de necessitat i urgència plenament justificades i que s’ajusta als preceptes legals vigents, els reunits, per unanimitat, adopten el següent. 
 
@@ -97,11 +96,9 @@ Aprovar provisionalment les modificacions pressupostàries que s´indiquen en la
 |**Total Finançament**<br>|**37.000,00€**|
 
 
-www.rupia.cat
 
 <!-- pàgina 3 -->
 
-Plaça d’Avall, 1 17131 Rupià T. 972 769 274 ajuntament@rupia.cat 
 
 
 # **4.-**<sup>**SISTEMA TRIBUTARI 2023**</sup> 
@@ -144,11 +141,9 @@ Es modifiquen les tarifes, quedant fixades en les següents :
 |**De més de 50 places ...................................................................................... 258,00**|
 
 
-www.rupia.cat
 
 <!-- pàgina 4 -->
 
-Plaça d’Avall, 1 17131 Rupià T. 972 769 274 ajuntament@rupia.cat 
 
 |C) -Camions:<br>|
 |---|
@@ -195,11 +190,9 @@ Article 6è. Quota tributària
 
 **Objecte del contracte i motivació de la necessitat :** L´Ajuntament està executant les obres del “Projecte d´Intervenció a l´edifici del Teatre de Rupià”, en el qual no es preveu 
 
-www.rupia.cat
 
 <!-- pàgina 5 -->
 
-Plaça d’Avall, 1 17131 Rupià T. 972 769 274 ajuntament@rupia.cat 
 
 el reforç estructural del sostre de la planta baixa de l´edifici, altre que una capa de compressió per la part superior del sostre. 
 
@@ -227,11 +220,9 @@ Empresa adjudicatària : Aglomerats Girona SA NIF: A17207168 Preu : 39.980,00 �
 
 **SEGON.-** Autoritzar i disposar aquesta despesa amb càrrec a l’aplicació pressupostària 22.01.333.62200 amb concepte “Obres Teatre” del Pressupost de Despeses de l’any 2022. 
 
-www.rupia.cat
 
 <!-- pàgina 6 -->
 
-Plaça d’Avall, 1 17131 Rupià T. 972 769 274 ajuntament@rupia.cat 
 
 # **6.-CONTRACTACIÓ DE LES OBRES D’INSTAL·LACIÓ DELS ELEMENTS DE PROTECCIÓ CONTRA INCENDIS DEL TEATRE DE RUPIÀ.** 
 
@@ -263,11 +254,9 @@ Empresa adjudicatària : Aglomerats Girona SA NIF: A17207168
 
 Preu : 20.289,76 € + 4.260,85 € IVA 
 
-www.rupia.cat
 
 <!-- pàgina 7 -->
 
-Plaça d’Avall, 1 17131 Rupià T. 972 769 274 ajuntament@rupia.cat 
 
 **SEGON.-** Autoritzar i disposar aquesta despesa amb càrrec a l’aplicació pressupostària 22.01.333.62200 amb concepte “Obres Teatre” del Pressupost de Despeses de l’any 2022 
 
@@ -285,4 +274,3 @@ Daniel Serrano Firmado digitalmente por Daniel Serrano Torró Torró - DNI - DNI
 
 Daniel Serrano Torró 
 
-www.rupia.cat

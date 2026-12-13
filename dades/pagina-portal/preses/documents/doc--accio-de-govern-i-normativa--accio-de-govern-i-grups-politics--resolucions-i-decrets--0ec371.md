@@ -54,7 +54,6 @@ P1714800H - C. Major, 2-17178 Les Preses - Tel. 972 69 32 32 - Fax. 972 69 34 34
 
 <!-- pàgina 2 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 3067-000001-2020 
 
@@ -96,7 +95,6 @@ En aquest context des de I'Ajuntament s'ha sol-licitat i rebut informació de to
 
 <!-- pàgina 3 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 3067-000001 -2020 
 
@@ -142,7 +140,6 @@ P1714800H - C. Major, 2-17178 Les Preses - Tel. 972 69 32 32- Fax. 972 69 34 34-
 
 ftEFeRENaA. l3067-000001-2020 
 
-DEC """""'""' 
 
 ORGNI • SECRETARIA GENERAL 1 NTERVENCIO 
 
@@ -174,7 +171,6 @@ P1714800H - C. Major, 2-17178 Les Preses- Tel. 972 69 32 32- Fax. 972 69 34 34 -
 
 <!-- pàgina 5 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 1038-000002-2020 
 
@@ -248,7 +244,6 @@ P1714800H - C. Major, 2 -17178 Les Preses - Tel. 972 69 32 32 - Fax. 972 69 34 3
 
 <!-- pàgina 7 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 1038-000002-2020 
 
@@ -288,7 +283,6 @@ P1 714800H - C. Major, 2 -17178 Les Preses - Tel. 972 69 32 32 - Fax. 972 69 34 
 
 ftEFeRENaA. l3067-000001-2020 
 
-DEC """""'""' 
 
 ORGNI • SECRETARIA GENERAL 1 NTERVENCIO ...... llJIIES 1.- TCAT P Pere Vila Frigola - DNI •·-·-·• (Alcalde), 1910312020 14:46 2.GENESYS. 2020DECR000018 19/0312020 
 
@@ -342,7 +336,6 @@ P1714800H- C. Major, 2- 17178Les Preses - Tel. _9n_ 69 32 32- Fax.. 972 69 34 34
 
 <!-- pàgina 9 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 3067-000001-2020 
 
@@ -382,7 +375,6 @@ En concret, respecte als treballadors públics de l'Ajuntament i d'Empris, S.L.
 
 <!-- pàgina 10 -->
 
-DEC """""'""' 
 
 ORGNI • SECRETARIA GENERAL 1 NTERVENCIO 
 
@@ -424,7 +416,6 @@ P1714800H - C. Major, 2- 17178Les Preses - Tel. _9n_ 69 32 32 - Fax. 972 69 34 3
 
 <!-- pàgina 11 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 3067-000001-2020 
 
@@ -460,7 +451,6 @@ P1714800H - C. Major, 2 - 17178 Les Preses- Tel. _9n_ 69 32 32- Fax.. 972 69 34 
 
 ftEFeRENaA. l3067-000001-2020 
 
-DEC """""'""' 
 
 ORGNI • SECRETARIA GENERAL 1 NTERVENCIO 
 
@@ -512,7 +502,6 @@ Segon.- Seguint les mesures indicades pel Departament de Salut de la Generalitat
 
 <!-- pàgina 13 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 3067-000001-2020 
 
@@ -560,7 +549,6 @@ P1714800H- C. Major, 2- 17178Les Preses - Tel. _9n_ 69 32 32- Fax.. 972 69 34 34
 
 <!-- pàgina 14 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 3067-000001-2020 
 
@@ -608,7 +596,6 @@ P1714800H- C. Major, 2- 17178Les Preses- Tel. _9n_ 69 32 32- Fax. 972 69 34 34- 
 
 <!-- pàgina 15 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 3067-000001-2020 
 
@@ -630,7 +617,6 @@ P1714800H- C. Major, 2- 17178Les Preses- Tel. _9n_ 69 32 32- Fax.. 972 69 34 34-
 
 <!-- pàgina 16 -->
 
-DEC """""'""' 
 
 ORGNI • SERVEIS ECONOMICS 1 TRESORERIA 
 
@@ -670,7 +656,6 @@ De conformitat amb alió disposat a l'article 191.3 del Text Refós de la Llei R
 
 <!-- pàgina 17 -->
 
-DEC """""'""' 
 
 ORGNI • SERVEIS ECONOMICS 1 TRESORERIA 
 
@@ -694,7 +679,6 @@ P1714800H- C. Major, 2- 17178 Les Preses- Tel. _9n_ 69 32 32- Fax.. 972 69 34 34
 
 <!-- pàgina 18 -->
 
-DEC """""'""' 
 
 ORGNI • **ftEFeRENaA.** SECRETARIA GENERAL 1 NTERVENCIO **l** 2749-000001-2020 ...... llJIIES 1.- TCAT P Pere Vila Frigola - DNI •·-·-·• (Alcalde), 0610312020 14:29 2.GENESYS. 2020DECR000015 0610312020 
 
@@ -758,7 +742,6 @@ P1714800H - c. Maj«, 2 -17178 Les Preses- Tel. 972 69 32 32 - Fax. _9n_ 69 34 3
 
 <!-- pàgina 19 -->
 
-DEC """""'""' 
 
 ORGNI • SECRETARIA GENERAL 1 NTERVENCIO 
 

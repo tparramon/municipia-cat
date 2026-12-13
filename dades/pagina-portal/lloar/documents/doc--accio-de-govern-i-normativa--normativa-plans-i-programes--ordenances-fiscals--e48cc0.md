@@ -74,7 +74,6 @@ SIGNAT ELECTRÒNICAMENT PER: JAUME MONTALBO ROIGÉ - DNI ** (SIG) el dia 19/12/2
 
 En tot cas, forma part de la base imposable el cost de tots els elements necessaris per al desenvolupament de l’activitat objecte de la instal·lació o construcció, sempre que figurin en el projecte d’obres i no tinguin singularitat o identitat pròpia respecte de la construcció o instal·lació realitzades. 
 
-SIGNAT ELECTRÒNICAMENT PER: JAUME MONTALBO ROIGÉ - DNI ** (SIG) el dia 19/12/2025 a les 11:19:01
 
 <!-- pàgina 3 -->
 
@@ -108,7 +107,6 @@ La quota de l’Impost és la resultant d’aplicar a la base imposable el tipus
 
 2. L’administració encarregada de la gestió o de la inspecció pot requerir a les 
 
-SIGNAT ELECTRÒNICAMENT PER: JAUME MONTALBO ROIGÉ - DNI ** (SIG) el dia 19/12/2025 a les 11:19:01
 
 <!-- pàgina 4 -->
 
@@ -142,7 +140,6 @@ En tot el relatiu a la qualificació de les infraccions tributàries i a la dete
 
 **Annex:** Conté els elements necessaris per la determinació de l’obligació tributària, així com la imposició dels elements d’ordenació potestativa acordats per l’Ajuntament. 
 
-SIGNAT ELECTRÒNICAMENT PER: JAUME MONTALBO ROIGÉ - DNI ** (SIG) el dia 19/12/2025 a les 11:19:01
 
 <!-- pàgina 5 -->
 
@@ -185,7 +182,6 @@ EDIFICACIÓ. Edificacions de nova planta i addicions i obres de reforma i rehabi
 |2.2.3.- reformesque no afectin elements estructurals. Rehabilitació de façanes|728,16 €|
 
 
-SIGNAT ELECTRÒNICAMENT PER: JAUME MONTALBO ROIGÉ - DNI ** (SIG) el dia 19/12/2025 a les 11:19:01
 
 <!-- pàgina 6 -->
 
@@ -239,7 +235,6 @@ SIGNAT ELECTRÒNICAMENT PER: JAUME MONTALBO ROIGÉ - DNI ** (SIG) el dia 19/12/2
 |façanes amb substitució defusteria o tancaments.(Aplicat ala|,|
 
 
-SIGNAT ELECTRÒNICAMENT PER: JAUME MONTALBO ROIGÉ - DNI ** (SIG) el dia 19/12/2025 a les 11:19:01
 
 <!-- pàgina 7 -->
 
@@ -289,7 +284,6 @@ SIGNAT ELECTRÒNICAMENT PER: JAUME MONTALBO ROIGÉ - DNI ** (SIG) el dia 19/12/2
 |<br>10.2.2.- reformes que afectinelements estructurals.|<br>475,73 €|
 
 
-SIGNAT ELECTRÒNICAMENT PER: JAUME MONTALBO ROIGÉ - DNI ** (SIG) el dia 19/12/2025 a les 11:19:01
 
 <!-- pàgina 8 -->
 
@@ -342,7 +336,6 @@ SIGNAT ELECTRÒNICAMENT PER: JAUME MONTALBO ROIGÉ - DNI ** (SIG) el dia 19/12/2
 |14.2.3.- reformes que no afectin elements estructurals. Rehabilitació   de<br>façanes amb substitució defusteria o tancaments.(Aplicat ala|145,62 €|
 
 
-SIGNAT ELECTRÒNICAMENT PER: JAUME MONTALBO ROIGÉ - DNI ** (SIG) el dia 19/12/2025 a les 11:19:01
 
 <!-- pàgina 9 -->
 
@@ -388,5 +381,4 @@ URBANITZACIÓ I OBRA CIVIL.
 |Jardineria i mobiliari urbà  15%|
 
 
-SIGNAT ELECTRÒNICAMENT PER: JAUME MONTALBO ROIGÉ - DNI ** (SIG) el dia 19/12/2025 a les 11:19:01
 

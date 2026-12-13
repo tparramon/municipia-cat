@@ -224,7 +224,6 @@ El
 4
 Ds d
 
-AJUNTAMENT DE SANTA MARIA DE PALAUTORDERA
 
 <!-- pàgina 3 -->
 
@@ -307,7 +306,6 @@ Secretaria 93 860 0/ O3 / secretari fleson i cat intervenció 83 880 10 73 / int
 
 Aquest document és una còpia simple del document electrònic original.
 
-AJUNTAMENT DE SANTA MARIA DE PALAUTORDERA
 
 <!-- pàgina 4 -->
 
@@ -369,7 +367,6 @@ El
 —
 Ed
 
-AJUNTAMENT DE SANTA MARIA DE PALAUTORDERA
 
 El Vallès Oriental Consell Comarcal Carrer Miguel Ricomà, 46
 08401 Granollers
@@ -594,4 +591,3 @@ Secretaria 83 860 07 03 / secretariaQQvallescrental.cat Intervenció 83 860 10 7
 
 Aquest document és una còpia simple del document electrònic original. -:
 
-AJUNTAMENT DE SANTA MARIA DE PALAUTORDERA

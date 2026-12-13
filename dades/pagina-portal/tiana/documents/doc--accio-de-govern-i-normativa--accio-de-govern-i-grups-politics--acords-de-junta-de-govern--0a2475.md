@@ -56,7 +56,6 @@ Diputació de Barcelona comunica l’adjudicació del contracte menor per a la r
 
 <!-- pàgina 2 -->
 
-JGL160519 
 
 itineraris de vianants a la zona prioritària de Tiana” (catàleg 2018 del Pla Xarxa de Governs Locals 2016-2019; codi 18/Y/260567). 
 
@@ -82,7 +81,6 @@ AMB comunica acord del Consell Metroplità de 30 d’abril aprovant bases del Pr
 
 <!-- pàgina 3 -->
 
-JGL160519 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _3380-22609 “Cicle Festiu”,_ una despesa de **1.041,01** euros a SANITARIOS MOVILES (TOI TOI),  pel lloguer de cabines sanitàries per  a la Festa Major. (Exp. 1003/19) 
 
@@ -104,7 +102,6 @@ JGL160519
 
 <!-- pàgina 4 -->
 
-JGL160519 
 
 - Aprovar, donant compliment a l’acord adoptat per la mesa general de negociació de 9 de novembre de 2018,  i de conformitat a l’article 18 de la Llei 6/2018 de Pressupostos Generals de l’Estat , un increment addicional del 0,3% de les retribucions del personal al servei d’aquest Ajuntament, calculat sobre la massa salarial corresponent i consistent en un increment lineal al complement específic. (Exp. 1043/19) 
 
@@ -150,7 +147,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 5 -->
 
-JGL160519 
 
 Caldrà aportar un aval o fiança de 600 euros, en concepte de gestió de residus als efectes que disposa el decret 89/2010 de 29 de juny. 
 
@@ -178,7 +174,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 6 -->
 
-JGL160519 
 
 1.- Aprovar la formalització d’un conveni amb ASPAMOTI regulador d’un ajut de 3.500 euros per atendre les seves activitats, segons text que consta a l’expedient. 
 
@@ -206,7 +201,6 @@ Exp. 1002/19
 
 <!-- pàgina 7 -->
 
-JGL160519 
 
 2.- Autoritzar la Sra. Alcaldessa Presidenta, Esther Pujol Martí, per signar quants documents siguin necessaris per a l’efectiu compliment de l’anterior acord i especialment per signar el conveni indicat. 
 

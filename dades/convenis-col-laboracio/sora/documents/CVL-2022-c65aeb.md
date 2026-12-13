@@ -99,7 +99,6 @@ JOAN CARLES RODRÍGUEZ Il CASADEVALL (02/05/2022 13:06)
 
 <!-- pàgina 2 -->
 
-Consell Comarcal GD d'Osona
 
 4. Aquest Pla té com a objectiu donar suport i assistència als municipis de la comarca,
 donant resposta a les tasques de planificació i prevenció, d'emergències i de retorn a la
@@ -146,17 +145,13 @@ Li Vetllar per a la bona implantació i execució del PAS-PC.
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informafèccosona.cat
 
 vnnr.ccosona. cat
 
 <!-- pàgina 3 -->
 
-Consell Comarcal GD d'Osona
 
 Li Assignar al personal necessari segons l'establert al PAS-PC pel correcte
 funcionament del mateix i dotar-lo de la infraestructura de treball necessària, posant a la
@@ -219,17 +214,12 @@ seguents serveis:
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informafèccosona.cat
 
-vnnr.ccosona. cat
 
 <!-- pàgina 4 -->
 
-Consell Comarcal GD d'Osona
 
 - La redacció, per part Consell Comarcal, dels Plans d'Autoprotecció d'Instal lacions
 i Activitats municipals recollits en l'Annex I del Decret 30/2015 d'acord amb els
@@ -279,17 +269,12 @@ SISÈ.- Modificacions
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informafèccosona.cat
 
-vnnr.ccosona. cat
 
 <!-- pàgina 5 -->
 
-Consell Comarcal GD d'Osona
 
 Les modificacions del present conveni tenen caràcter excepcional i requereixen sol licitud
 raonada i degudament motivada per part dels Presidents de qualsevol de les dues entitats
@@ -340,17 +325,12 @@ ONZÈ.- Tramesa del conveni i publicitat.
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informafèccosona.cat
 
-vnnr.ccosona. cat
 
 <!-- pàgina 6 -->
 
-Consell Comarcal GD d'Osona
 
 De conformitat amb allò establert a l'article 309.1 del Reglament d'Obres, Activitats i Serveis,
 el Consell Comarcal d'Osona donarà trasllat del present Conveni, així com dels acords
@@ -378,10 +358,6 @@ corresponent certificat electrònic.
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informafèccosona.cat
 
-vnnr.ccosona. cat

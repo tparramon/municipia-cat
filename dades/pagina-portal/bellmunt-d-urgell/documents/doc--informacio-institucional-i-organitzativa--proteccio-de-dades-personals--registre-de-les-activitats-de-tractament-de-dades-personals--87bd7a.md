@@ -59,7 +59,6 @@ Bellmunt d’Urgell, 4 d’abril de 2022
 
 L’alcaldessa 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 3 -->
 
@@ -102,13 +101,11 @@ D’acord amb la normativa de règim local, l’Ajuntament proporciona serveis p
 |dpd@bellmunt.ddl.net|
 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 4 -->
 
 ### **Ajuntament de Bellmunt d'Urgell** 
 
-C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl.net 
 
 ### **Relació de les activitats de tractament en qualitat de responsable:** 
 
@@ -142,13 +139,11 @@ C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl
 |Descripció|Control i gestió dels contactes i el correu electrònic, així com l'agenda|
 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 5 -->
 
 ### **Ajuntament de Bellmunt d'Urgell** 
 
-C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl.net 
 
 |Finalitats|Gestió comptable, fiscal i administrativa, Finalitats d’interès públic basades en la legislació vigent|
 |---|---|
@@ -181,13 +176,11 @@ C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl
 |Altres tipus de dades|Característiques<br>personals<br>(personalitat<br>o<br>comportament),<br>Característiques<br>personals,|
 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 6 -->
 
 ### **Ajuntament de Bellmunt d'Urgell** 
 
-C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl.net 
 
 ||Circumstàncies socials, Informació comercial, Infraccions administratives<br>**Categories de destinataris**|
 |---|---|
@@ -212,13 +205,11 @@ C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl
 |Descripció general de<br>les mesures tècniques<br>i organitzatives de<br>seguretat|Les mesures de seguretat tècniques i organitzatives implantades es dirigeixen a garantir,<br>particularment: el control d'accés físic als equipaments on es processen les dades, el control dels<br>suports que poden contenir les dades personals, el control de l'emmagatzematge de les dades, el<br>control dels usuaris autoritzats a accedir a les dades i del tipus d'accés que tenen, el control de la<br>transmissió de les dades i el seu transport i el control de la disponibilitat i integritat de les dades.<br>**4. LLAR D'INFANTS**|
 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 7 -->
 
 ### **Ajuntament de Bellmunt d'Urgell** 
 
-C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl.net 
 
 |**Tractament**||
 |---|---|
@@ -298,7 +289,6 @@ Email: ajuntament@bellmunt.ddl.net
 
 ### **Ajuntament de Bellmunt d'Urgell** 
 
-C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl.net 
 
 transmissió de les dades i el seu transport i el control de la disponibilitat i integritat de les dades. 
 
@@ -333,13 +323,11 @@ transmissió de les dades i el seu transport i el control de la disponibilitat i
 |**Categories de dades**||
 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 10 -->
 
 ### **Ajuntament de Bellmunt d'Urgell** 
 
-C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl.net 
 
 |Dades identificadores|DNI o NIF, Nom i cognoms, Adreça postal o electrònica, Telèfon|
 |---|---|
@@ -369,13 +357,11 @@ C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl
 |Descripció general de<br>les mesures tècniques<br>i organitzatives de<br>seguretat|Les mesures de seguretat tècniques i organitzatives implantades es dirigeixen a garantir,<br>particularment: el control d'accés físic als equipaments on es processen les dades, el control dels<br>suports que poden contenir les dades personals, el control de l'emmagatzematge de les dades, el<br>control dels usuaris autoritzats a accedir a les dades i del tipus d'accés que tenen, el control de la|
 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 11 -->
 
 ### **Ajuntament de Bellmunt d'Urgell** 
 
-C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl.net 
 
 transmissió de les dades i el seu transport i el control de la disponibilitat i integritat de les dades. 
 
@@ -407,13 +393,11 @@ transmissió de les dades i el seu transport i el control de la disponibilitat i
 |Categories<br>d’interessats|Altres col·lectius d’interessats:|
 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 12 -->
 
 ### **Ajuntament de Bellmunt d'Urgell** 
 
-C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl.net 
 
 |Criteris de conservació|Conservades durant NO MÉS TEMPS DEL NECESSARI per a assolir les finalitats|
 |---|---|
@@ -445,13 +429,11 @@ C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl
 |Transferències|No n'hi ha|
 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 13 -->
 
 ### **Ajuntament de Bellmunt d'Urgell** 
 
-C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl.net 
 
 |internacionals|
 |---|
@@ -490,13 +472,11 @@ C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl
 |Legitimació|Per interès legítim d'organismes públics a l'exercici de les seves funcions (article 6.1.f GDPR)|
 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 14 -->
 
 ### **Ajuntament de Bellmunt d'Urgell** 
 
-C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl.net 
 
 |Origen de les dades|El mateix interessat o el seu representant legal|
 |---|---|
@@ -529,13 +509,11 @@ C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl
 |Cessions|No n'hi ha|
 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 15 -->
 
 ### **Ajuntament de Bellmunt d'Urgell** 
 
-C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl.net 
 
 |Transferències<br>internacionals|No n'hi ha|
 |---|---|
@@ -572,7 +550,6 @@ Email: ajuntament@bellmunt.ddl.net
 
 ### **Ajuntament de Bellmunt d'Urgell** 
 
-C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl.net 
 
 |Legitimació|Consentiment EXPLÍCIT per a finalitats determinades (article 6.1.a GDPR)|
 |---|---|
@@ -595,5 +572,4 @@ C/ Major, 18 25336 Bellmunt d’Urgell Tel. 973 61 04 36 ajuntament@bellmunt.ddl
 
 ### L’alcaldessa, 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 

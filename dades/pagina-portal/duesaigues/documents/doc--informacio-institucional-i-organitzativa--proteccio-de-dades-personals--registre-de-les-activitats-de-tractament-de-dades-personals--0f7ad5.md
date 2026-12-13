@@ -34,11 +34,8 @@ Registre d’Activitats de Tractament
 
 <!-- pàgina 2 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -100,11 +97,8 @@ Registre d’Activitats de Tractament
 
 <!-- pàgina 4 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -112,7 +106,6 @@ Registre d’Activitats de Tractament
 
 **Responsable del tractament** 
 
-Ajuntament de Duesaigües 
 
 Pl. Catalunya, 2         43773 - Duesaigües A/e: <u>ajuntament@duesaigues.cat</u> 
 
@@ -124,11 +117,8 @@ Diputació de Tarragona (Protecció de Dades i Transparència) C/ Pere Martell, 
 
 <!-- pàgina 5 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -192,11 +182,8 @@ Administracions públiques  quan es pugui realitzar la  comunicació de dades co
 
 <!-- pàgina 6 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -230,11 +217,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 7 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -294,11 +278,8 @@ Dades tractades:
 
 <!-- pàgina 8 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -328,11 +309,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 9 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -394,11 +372,8 @@ Dades tractades:
 
 <!-- pàgina 10 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -426,11 +401,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 11 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -494,11 +466,8 @@ Dades tractades:
 
 <!-- pàgina 12 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -559,11 +528,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 13 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -625,11 +591,8 @@ Dades tractades:
 
 <!-- pàgina 14 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -658,11 +621,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 15 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -728,11 +688,8 @@ Dades tractades:
 
 <!-- pàgina 16 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -769,11 +726,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 17 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -821,11 +775,8 @@ Categoria:
 
 <!-- pàgina 18 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -869,11 +820,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 19 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -931,11 +879,8 @@ Categoria:
 
 <!-- pàgina 20 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -993,11 +938,8 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 <!-- pàgina 21 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1037,11 +979,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 22 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1095,11 +1034,8 @@ c) Domicili habitual.
 
 <!-- pàgina 23 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1141,11 +1077,8 @@ Institut Nacional d'Estadística, Forces i cossos de Seguretat, Òrgans de l'Est
 
 <!-- pàgina 24 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1169,11 +1102,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 25 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1237,11 +1167,8 @@ Dades tractades:
 
 <!-- pàgina 26 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1275,11 +1202,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 27 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1343,11 +1267,8 @@ Dades tractades:
 
 <!-- pàgina 28 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1387,11 +1308,8 @@ Termini: quinze anys per a tota la documentació aportada pel licitador que resu
 
 <!-- pàgina 29 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1411,11 +1329,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 30 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1469,11 +1384,8 @@ Dades tractades:
 
 <!-- pàgina 31 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1505,11 +1417,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 32 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1569,11 +1478,8 @@ Dades tractades:
 
 <!-- pàgina 33 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1603,11 +1509,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 34 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1669,11 +1572,8 @@ Dades tractades:
 
 <!-- pàgina 35 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1704,11 +1604,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 36 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1774,11 +1671,8 @@ Categoria:
 
 <!-- pàgina 37 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1821,11 +1715,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 38 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1879,11 +1770,8 @@ Dades tractades:
 
 <!-- pàgina 39 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1939,11 +1827,8 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 <!-- pàgina 40 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -1965,11 +1850,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 41 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -2033,11 +1915,8 @@ Dades tractades:
 
 <!-- pàgina 42 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -2078,11 +1957,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 43 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -2142,11 +2018,8 @@ Dades tractades:
 
 <!-- pàgina 44 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -2199,9 +2072,7 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 <!-- pàgina 45 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
 Ajuntament de Duesaigües Registre d’Activitats de Tractament 
 
@@ -2217,11 +2088,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 46 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -2273,11 +2141,8 @@ Gran escala categories especials de dades/condemnes i infraccions penals a gran 
 
 <!-- pàgina 47 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -2341,11 +2206,8 @@ Administració tributària; Tresoreria de la Seguretat Social, Bancs i caixes, M
 
 <!-- pàgina 48 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -2373,11 +2235,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 49 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -2445,11 +2304,8 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 <!-- pàgina 50 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -2483,11 +2339,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 51 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -2543,11 +2396,8 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 <!-- pàgina 52 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -2593,11 +2443,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 53 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -2645,11 +2492,8 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 <!-- pàgina 54 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -2693,11 +2537,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 55 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -2759,11 +2600,8 @@ Col·lectius vulnerables: NO
 
 <!-- pàgina 56 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -2796,11 +2634,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 57 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -2866,11 +2701,8 @@ Dades tractades:
 
 <!-- pàgina 58 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -2905,11 +2737,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 59 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -2969,11 +2798,8 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 <!-- pàgina 60 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -3009,11 +2835,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 61 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -3071,11 +2894,8 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 <!-- pàgina 62 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -3105,11 +2925,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 63 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -3171,11 +2988,8 @@ Col·lectius vulnerables: NO
 
 <!-- pàgina 64 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -3212,11 +3026,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 65 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -3280,11 +3091,8 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 <!-- pàgina 66 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -3318,11 +3126,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 67 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -3384,11 +3189,8 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 <!-- pàgina 68 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -3431,11 +3233,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 69 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -3497,11 +3296,8 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 <!-- pàgina 70 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -3542,11 +3338,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 71 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -3604,11 +3397,8 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 <!-- pàgina 72 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -3654,11 +3444,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 73 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -3720,11 +3507,8 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 <!-- pàgina 74 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -3768,11 +3552,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 75 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -3838,11 +3619,8 @@ Departament de Territori i Sostenibilitat.  Portal transparència d’acord amb 
 
 <!-- pàgina 76 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -3882,11 +3660,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 77 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -3956,11 +3731,8 @@ Dades tractades:
 
 <!-- pàgina 78 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4004,11 +3776,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 79 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4068,11 +3837,8 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 <!-- pàgina 80 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4124,11 +3890,8 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 <!-- pàgina 81 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4146,11 +3909,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 82 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4216,11 +3976,8 @@ Interessats
 
 <!-- pàgina 83 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4258,11 +4015,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 84 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4334,11 +4088,8 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 <!-- pàgina 85 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4385,9 +4136,7 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 <!-- pàgina 86 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
 Ajuntament de Duesaigües Registre d’Activitats de Tractament 
 
@@ -4401,11 +4150,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 87 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4473,11 +4219,8 @@ Categoria:
 
 <!-- pàgina 88 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4511,11 +4254,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 89 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4565,11 +4305,8 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 <!-- pàgina 90 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4619,11 +4356,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 91 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4675,11 +4409,8 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 <!-- pàgina 92 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4717,11 +4448,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 93 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4775,11 +4503,8 @@ Interessats en la compra o lloguer
 
 <!-- pàgina 94 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4805,11 +4530,8 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 95 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4871,11 +4593,8 @@ No es preveuen
 
 <!-- pàgina 96 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4895,11 +4614,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 97 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4943,11 +4659,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 98 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -4969,11 +4682,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 99 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -5017,11 +4727,8 @@ Quan hagin transcorregut 3 mesos a partir que es rep la denúncia, sense iniciar
 
 <!-- pàgina 100 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -5041,11 +4748,8 @@ Així mateix, hi ha establert un procés de verificació, avaluació i revisió 
 
 <!-- pàgina 101 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 
@@ -5093,11 +4797,8 @@ Les dades es conserven en la UE.
 
 <!-- pàgina 102 -->
 
-Versió: 04 
 
-Data: 24/01/2025 
 
-Ajuntament de Duesaigües 
 
 Registre d’Activitats de Tractament 
 

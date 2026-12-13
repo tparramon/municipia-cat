@@ -83,11 +83,8 @@ de 5 de març estableix que les ordenances fiscals contindran com a mínim la de
 
 <!-- pàgina 2 -->
 
-DE
 
-AJUNTAMENT
 
-LA BARONIA DE RIALB
 
 dels elements tributaris, el règim de declaració i d'ingrés, així com les dates d'aprovació i
 d'inici de la seva aplicació.
@@ -137,9 +134,6 @@ Quan sigui necessari el tràmit d'informació pública, l'interessat abonarà el
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 e Ordenança fiscal núm. 8, reguladora de la taxa que grava l'expedició de
 documents administratius.
@@ -194,9 +188,6 @@ de desembre, de Prevenció i Control Ambiental de les Activitats (LPCAA), la Lle
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 juliol, de regulació administrativa dels espectacles públics i les activitats recreatives (LEPAR), pel
 Reial Decret 112/2010, de 31 d'agost, que aprova el Reglament d'espectacles públics i activitats
@@ -267,9 +258,6 @@ jurídiques a que es refereixen els articles 38.1 i 39 de la Llei General Tribut
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 3.- Seran responsables subsidiaris els administradors de les societats i els síndics, interventors o
 liquidadors de fallides, concursos, societats i entitats en general, en els supòsits i amb l'abast que
@@ -328,9 +316,6 @@ C) Canvi no substancial 30
 
 0 D
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 2. Quan es produeixi l'acord denegatori de la llicència, es liquidarà el 10026 de la taxa que
 correspondria pagar si s'hagués liquidat.
@@ -391,9 +376,6 @@ d'aplicació.
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Article 10è.- Infraccions i sancions
 
@@ -452,9 +434,6 @@ e Diputació de Lleida: 20.000€
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Tercer: Sollicitar que per part de l'òrgan competent de cadascuna de les Administracions
 Consorciades es ratifiqui l'acord d'aportació de cada ens local al Consorci."
@@ -509,9 +488,6 @@ transitables. Il que s'està preparant un pla d'actuació d'arranjament de camin
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 solució seria asfaltar-los amb rec.
 

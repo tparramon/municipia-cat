@@ -52,7 +52,6 @@ JGL040320
 
 <!-- pàgina 2 -->
 
-JGL040320 
 
 <mark>Restar assabentats dels assumptes de tràmit següents:</mark> 
 
@@ -82,7 +81,6 @@ JGL040320
 
 <!-- pàgina 3 -->
 
-JGL040320 
 
 <mark>en obrir una rasa de 0,4 x 1m per a una obra de manteniment de gas al Cr. Santiago Rusiñol, 31, segons documentació presentada.</mark> 
 
@@ -115,7 +113,6 @@ JGL040320
 
 <!-- pàgina 4 -->
 
-JGL040320 
 
 **<mark>- Exp. 448/20.-</mark>** <mark>Autoritzar a XXXX, en representació de la Comunitat de Propietaris, per realitzar a la finca sita al Cr. Matas, XX, treballs consistents en la reparació de humitats a la coberta.</mark> 
 
@@ -145,7 +142,6 @@ JGL040320
 
 <!-- pàgina 5 -->
 
-JGL040320 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -173,7 +169,6 @@ JGL040320
 
 <!-- pàgina 6 -->
 
-JGL040320 
 
 # **<mark>Exp. 2019/19</mark>** 
 
@@ -200,7 +195,6 @@ JGL040320
 
 <!-- pàgina 7 -->
 
-JGL040320 
 
 # **<mark>7.- CONVENI COOPERACIÓ EDUCATIVA AMB LA FACULTAT DE GEOGRAFIA I HISTÒRIA DE LA UNIVERSITAT DE BARCELONA.</mark>** 
 

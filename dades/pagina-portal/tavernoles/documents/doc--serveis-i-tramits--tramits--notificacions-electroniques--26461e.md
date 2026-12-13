@@ -48,9 +48,7 @@ eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 3 -->
 
-eNotum-Web Ciutadà 
 
-pàg 1/21 
 
 
 # **1 Introducció** 
@@ -73,13 +71,10 @@ Exemple d’accés a través de la selecció del certificat que ofereix el naveg
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 4 -->
 
-eNotum-Web Ciutadà 
 
-pàg 2/21 
 
 
 #### **Fig. 2 Inici de sessió d'usuari a través del navegador** 
@@ -97,13 +92,10 @@ Des del llistat de notificacions es realitzen totes les accions de la web. Des d
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 5 -->
 
-eNotum-Web Ciutadà 
 
-pàg 3/21 
 
 
 **Fig. 4 Llistat de notificacions** 
@@ -121,13 +113,10 @@ Una vegada estem a la pantalla del llistat de notificacions, es pot realitzar un
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 6 -->
 
-eNotum-Web Ciutadà 
 
-pàg 4/21 
 
 
 **Fig. 6 Criteris de cerca** 
@@ -156,13 +145,10 @@ Per accedir al contingut d’una notificació, és necessari acceptar-la. Per ac
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 7 -->
 
-eNotum-Web Ciutadà 
 
-pàg 5/21 
 
 
 És important indicar que cal conèixer les conseqüències jurídiques que implica acceptar o rebutjar una notificació. 
@@ -178,7 +164,6 @@ En ambdós casos (acceptació o rebuig) es carregarà l’eina de signatura elec
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 8 -->
 
@@ -197,13 +182,10 @@ Els passos necessaris per a signar l’opció triada (acceptació o rebuig) són
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 9 -->
 
-eNotum-Web Ciutadà 
 
-pàg 7/21 
 
 
 - Seleccionar el certificat amb el que es vol signar 
@@ -226,13 +208,10 @@ Des d’aquí és possible descarregar-se els documents que es troben adjunts a 
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 10 -->
 
-eNotum-Web Ciutadà 
 
-pàg 8/21 
 
 
 Des d’aquesta pantalla, és possible descarregar un _Justificant electrònic de validesa_ (document en format PDF). Aquest enllaç romandrà inactiu fins que s’hagin generat les evidències. Aquest document mostra informació rellevant de tot el procés de notificació (veure apartat 7). 
@@ -252,13 +231,10 @@ RECORDEU QUE: El rebuig exprés de la notificació electrònica produeix els mat
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 11 -->
 
-eNotum-Web Ciutadà 
 
-pàg 9/21 
 
 
 En ambdós casos (acceptació o rebuig) es carregarà l’eina de signatura electrònica com es pot veure a la pantalla següent: 
@@ -273,13 +249,10 @@ Una vegada l’eina s’ha carregat, es passarà a signar el rebuig de la notifi
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 12 -->
 
-eNotum-Web Ciutadà 
 
-pàg 10/21 
 
 
 Els passos necessaris per signar l’opció triada (acceptació o rebuig) són: 
@@ -306,13 +279,10 @@ Des d’aquesta pantalla, només és possible descarregar un _Justificant electr
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 13 -->
 
-eNotum-Web Ciutadà 
 
-pàg 11/21 
 
 
 # **7 Justificant electrònic de validesa** 
@@ -326,13 +296,10 @@ Si la notificació ha estat rebutjada, només es podrà veure el títol de la no
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 14 -->
 
-eNotum-Web Ciutadà 
 
-pàg 12/21 
 
 
 # **8 Requisits tècnics per a l’accés de ciutadans i empreses** 
@@ -354,13 +321,10 @@ Obrir l’ **Internet Explorer** .
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 15 -->
 
-eNotum-Web Ciutadà 
 
-pàg 13/21 
 
 
 Anar al menú **Ayuda** , i seleccionar **Acerca de Internet Explorer** . 
@@ -373,13 +337,10 @@ Si el número de versió és inferior a 6.02, cal instal·lar una versió superi
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 16 -->
 
-eNotum-Web Ciutadà 
 
-pàg 14/21 
 
 
 ### **8.1.2 Mozilla Firefox** 
@@ -392,13 +353,10 @@ Anar al menú **Ajuda** , i seleccionar **Quant al Mozilla Firefox** .
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 17 -->
 
-eNotum-Web Ciutadà 
 
-pàg 15/21 
 
 
 A la finestra que apareix, es pot consultar la versió exacte: 
@@ -415,13 +373,10 @@ Sota el sistema operatiu de Windows, accedir al menú **Inicio** , i seleccionar
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 18 -->
 
-eNotum-Web Ciutadà 
 
-pàg 16/21 
 
 
 - A la finestra que apareix, fer doble clic a la icona que té el nom de **Java** . 
@@ -435,13 +390,10 @@ pàg 16/21
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 19 -->
 
-eNotum-Web Ciutadà 
 
-pàg 17/21 
 
 
 Si el número de versió és inferior a 6 Update 16, cal instal·lar una versió superior de Java. Es pot descarregar gratuïtament la darrera versió des de: http://www.java.com/es/download/ 
@@ -460,13 +412,10 @@ Anar al menú **Herramientas** , i seleccionar **Opciones de Internet** .
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 20 -->
 
-eNotum-Web Ciutadà 
 
-pàg 18/21 
 
 
 - A la finestra que apareix, fer clic a la pestanya **Contenido** 
@@ -477,13 +426,10 @@ A la finestra que apareix, fer clic al botó **Certificados**
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 
 <!-- pàgina 21 -->
 
-eNotum-Web Ciutadà 
 
-pàg 19/21 
 
 
 Amb aquesta darrera acció, s’obre la finestra on es poden visualitzar tots els certificats digitals instal·lats a l’ordinador, o disponibles a través d’altres dispositius externs (lector de targetes, dispositius USB, etc.). 
@@ -503,5 +449,4 @@ En alguns entorns corporatius, i per motius de seguretat, el tallafocs (o _firew
 
 15/12/09 
 
-eNotum Manual d'usuari Ciutada v3.2.doc
 

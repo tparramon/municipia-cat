@@ -78,10 +78,7 @@ del municipi i de la comarca de la Selva
 
 <!-- pàgina 2 -->
 
-Consell Comarcal
-de la Selva
 
-Ajuntament de Brunyola
 i Sant Martí Sapresa
 
 6. Que ambdues institucions acorden signar el present conveni d'acord amb les
@@ -125,17 +122,13 @@ Línies - Identificació —de —necessitats/oportunitats en l'àmbit municipal
 d'actuació supramunicipal susceptibles de conformar projectes amb accés a fons
 europeus
 " Anàlisi d'interaccions amb altres projectes i iniciatives fora de la comarca
-de la Selva
 Perlode 2022-2023
 
 d'actuació
 
 <!-- pàgina 3 -->
 
-Consell Comarcal
-de la Selva
 
-Ajuntament de Brunyola
 i Sant Martí Sapresa
 
 SUBPROGRAMA 2. CONCERTACIÓ TERRITORIAL I PLANIFICACIÓ DE PROJECTES ESTRATÈGICS
@@ -195,10 +188,7 @@ del Programa.
 
 <!-- pàgina 4 -->
 
-Consell Comarcal
-de la Selva
 
-Ajuntament de Brunyola
 
 i Sant Martí Sapresa
 
@@ -245,10 +235,7 @@ previst.
 
 <!-- pàgina 5 -->
 
-Consell Comarcal
-de la Selva
 
-Ajuntament de Brunyola
 
 i Sant Martí Sapresa
 
@@ -300,10 +287,7 @@ col-laboració entre les Administracions Públiques.
 
 <!-- pàgina 6 -->
 
-Consell Comarcal
-de la Selva
 
-Ajuntament de Brunyola
 
 i Sant Martí Sapresa
 

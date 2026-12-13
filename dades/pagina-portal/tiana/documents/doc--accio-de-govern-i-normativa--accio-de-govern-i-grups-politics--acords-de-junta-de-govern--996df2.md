@@ -54,7 +54,6 @@ Assisteix també la interventora accidental Sra. Àngels Ros Artea.
 
 <!-- pàgina 2 -->
 
-JGL060324 
 
 **<mark>16.- EXPEDIENT 599/2024. ADJUDICACIÓ DEL SERVEI DINAMITZACIÓ DE CLUB D’ESCRIPTURA</mark>** 
 
@@ -90,7 +89,6 @@ JGL060324
 
 <!-- pàgina 3 -->
 
-JGL060324 
 
 ## **<mark>Fonaments de dret</mark>** 
 
@@ -126,7 +124,6 @@ JGL060324
 
 <!-- pàgina 4 -->
 
-JGL060324 
 
 <mark>l’expedient.</mark> 
 
@@ -162,7 +159,6 @@ JGL060324
 
 <!-- pàgina 5 -->
 
-JGL060324 
 
 ## **<mark>Antecedents de fet</mark>** 
 
@@ -198,7 +194,6 @@ JGL060324
 
 <!-- pàgina 6 -->
 
-JGL060324 
 
 <mark>Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.</mark> 
 
@@ -238,7 +233,6 @@ JGL060324
 
 <!-- pàgina 7 -->
 
-JGL060324 
 
 <mark>albarans i factures : AD número AD-2024-1178</mark> 
 
@@ -278,7 +272,6 @@ JGL060324
 
 <!-- pàgina 8 -->
 
-JGL060324 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures : AD número AD-2024-1179</mark> 
 
@@ -316,7 +309,6 @@ JGL060324
 
 <!-- pàgina 9 -->
 
-JGL060324 
 
 <mark>38.134.265-N, amb càrrec a l’aplicació pressupostària de despesa 1790.22.601 Promoció de la mobilitat sostenible i segura de l’exercici vigent.</mark> 
 
@@ -354,7 +346,6 @@ JGL060324
 
 <!-- pàgina 10 -->
 
-JGL060324 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte menor per a la instal·lació de llums a les 25 carpes cedides per la Diputació per a la trobada de melmelada del dia 16 de març,  a favor de TARTERA ELECTRICITAT, S.A., per un import de 1.130,75 euros IVA inclòs, de conformitat amb l’oferta presentada per registre en data 19 de febrer amb registre núm. 2024-E-RC-802.</mark> 
 
@@ -390,7 +381,6 @@ JGL060324
 
 <!-- pàgina 11 -->
 
-JGL060324 
 
 <mark>la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -432,7 +422,6 @@ JGL060324
 
 <!-- pàgina 12 -->
 
-JGL060324 
 
 <mark>de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -466,7 +455,6 @@ JGL060324
 
 <!-- pàgina 13 -->
 
-JGL060324 
 
 <mark>- Retornar a l’empresa LLOP GESTIÓ ESPORTIVA SL, amb NIF B62538228 l’aval constituït en data 16 de maig de 2019, d’import 6.178 euros, amb motiu de la licitació del servei de la gestió de la piscina d’estiu i el seu manteniment.</mark> 
 
@@ -504,7 +492,6 @@ JGL060324
 
 <!-- pàgina 14 -->
 
-JGL060324 
 
 <mark>Atès que els ingressos que es reflecteixen en el compte coincideixen amb els fons transferits a aquest ajuntament.</mark> 
 
@@ -540,7 +527,6 @@ JGL060324
 
 <!-- pàgina 15 -->
 
-JGL060324 
 
 <mark>Per la present, de conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 de 20 de juny la Junta de Govern Local:</mark> 
 
@@ -576,7 +562,6 @@ JGL060324
 
 <!-- pàgina 16 -->
 
-JGL060324 
 
 <mark>Vist l’informe d’adjudicació de contractació menor obrant a l’expedient.</mark> 
 
@@ -614,7 +599,6 @@ JGL060324
 
 <!-- pàgina 17 -->
 
-JGL060324 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -648,7 +632,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 18 -->
 
-JGL060324 
 
 
 ## **<mark>19.- EXPEDIENT 500/2024. LIQUIDACIÓ CÀNON 2024 A BROFAR S.L.</mark>** 
@@ -681,7 +664,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 19 -->
 
-JGL060324 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -721,7 +703,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 20 -->
 
-JGL060324 
 
 <mark>núm. X del Passatge Moragas,  per valor de 900€.</mark> 
 
@@ -761,7 +742,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 21 -->
 
-JGL060324 
 
 paissatges SL , amb CIF B17245093 , amb càrrec a l’aplicació pressupostària de despesa 3370.63202 de l’exercici vigent. 
 
@@ -801,7 +781,6 @@ _Identificació planejament: PGM Classificació del sòl: Urbà Qualificació de
 
 <!-- pàgina 22 -->
 
-JGL060324 
 
 ## _2.- Planejament derivat aplicable:_ 
 
@@ -837,7 +816,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 23 -->
 
-JGL060324 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 

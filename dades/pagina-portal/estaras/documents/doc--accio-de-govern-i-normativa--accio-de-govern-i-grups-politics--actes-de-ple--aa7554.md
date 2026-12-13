@@ -139,7 +139,6 @@ ________ hectàrea econòmica x tarifa vigent_ = _______ €
 
 Quota = (Hectàrea econòmica del nucli o municipi) x (Tarifa vigent de la CGCRU per hectàrea econòmica) 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 4 -->
 
@@ -205,7 +204,6 @@ Llegit aquest document, les parts el ratifiquen i signen, per duplicat i a un so
 
 El president L’alcalde Francesc Lluch Majoral Jaume Trilla Torné 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 6 -->
 
@@ -223,7 +221,6 @@ Atenent tot l’exposat, l’alcalde proposa al ple l’adopció del següent ac
 
 S’aprova per unanimitat dels assistents 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 7 -->
 
@@ -248,7 +245,6 @@ Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 S’ aprova per unanimitat dels assistents. 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 8 -->
 
@@ -291,7 +287,6 @@ _Ateses les atribucions de representació de l’ajuntament que corresponen a l�
 
 ## **_HE RESOLT:_** 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 9 -->
 
@@ -317,7 +312,6 @@ _Els ens locals som l’administració més propera a la ciutadania, la primera 
 
 _Per aquest motiu, i en benefici dels veïns i veïnes dels pobles i ciutats de Catalunya, des del món local reclamem poder mobilitzar el superàvit disponible del 2019 sense limitacions, així com flexibilitzar les directrius de la regla de la despesa i l’estabilitat pressupostària; anul·lar totes les mesures que encara queden de la LRSAL que limiten l’autonomia local; garantir les aportacions previstes de les administracions supramunicipals per a l’any 2020 i poder-les ampliar per les noves necessitats que generarà la crisi; contractar persones sense les actuals limitacions, especialment per a donar resposta als nous usuaris de serveis socials que tenim ja avui; redefinir els programes destinats a actuacions municipals o els nous programes de finançament europeu del període 2021-2027._ 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 10 -->
 
@@ -351,7 +345,6 @@ _Vista la situació generada pel conegut popularment coronavirus Covid-19 (SATS-
 
 _Vist que el Consorci Localret, que agrupa municipis i entitats municipalistes de Catalunya, té atribuïdes com a funcions estatutàries, entre d'altres, l’impuls i/o participació en el desenvolupament d'aplicacions i serveis, pels ens locals consorciats._ 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 11 -->
 
@@ -393,7 +386,6 @@ _L’alcalde,_
 
 _RESOLC:_ 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 12 -->
 
@@ -415,7 +407,6 @@ _Estaràs, 3 de juny de 2020”_
 
 Es ratifiquen per unanimitat els decrets proposats. 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 13 -->
 
@@ -448,7 +439,6 @@ Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 |6|Adhesió contractació centralitzada telecomunicacions Localret|05/03/2020|
 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 14 -->
 
@@ -503,7 +493,6 @@ Tel / Fax  973 556 340
 
 No n’hi ha 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 16 -->
 
@@ -527,5 +516,4 @@ Yasmina Masana Firmado digitalmente por Caston - Yasmina Masana Caston - DNI DNI
 
 Jaume Trilla Torné 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 

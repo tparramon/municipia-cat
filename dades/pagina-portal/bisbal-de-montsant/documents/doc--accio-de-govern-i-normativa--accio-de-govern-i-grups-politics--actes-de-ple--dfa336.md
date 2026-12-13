@@ -84,8 +84,6 @@ Es dóna compte, en compliment de l'article 42 del Reglament d'organització, fu
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 3 -->
@@ -117,8 +115,6 @@ PRIMER:  Subscriure un nou conveni de col.laboració amb el Servei Territorial d
 ### **REUNITS** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 4 -->
@@ -142,8 +138,6 @@ Així mateix, l'article 2.2 de la Llei de creació del Servei Català de Trànsi
 **Tercer.-** L'article 7 del text refós de la Llei sobre trànsit, circulació de vehicles de motor i seguretat viària -LSV- aprovat pel Reial decret legislatiu 6/2015, de 30 d’octubre, en concordança amb els articles 25.2.g) de la Llei 7/1985, de 2 d'abril, reguladora de les bases del règim local, i 66.3.b) del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la llei municipal i de règim local de Catalunya, fixa les competències que els 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 5 -->
@@ -169,8 +163,6 @@ Aquest conveni té per objecte regular els termes de la col·laboració en matè
 - a.  la facultat de denúncia per part del cos de mossos d'esquadra de les infraccions contingudes al catàleg d'infraccions del Servei Català de Trànsit, d'acord amb la legislació vigent en aquesta matèria, que es cometin en vies urbanes. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 6 -->
@@ -196,8 +188,6 @@ D'acord amb allò que preveu l’article 12.1.e) del Decret 53/2015, de 14 d’a
 - c.  Resolució de l'expedient sancionador 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 7 -->
@@ -231,8 +221,6 @@ A més, el present conveni es podrà extingir:
 - a.  Per acord unànime de les parts signants. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 8 -->
@@ -260,8 +248,6 @@ El conseller d’Interior i president del Servei Català de Trànsit
 Per autorització de ... de ... de 20.. ...                                                                                 ... Director/a del Servei Català de Trànsit                      Alcalde/essa 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 9 -->
@@ -297,8 +283,6 @@ Per tot això l’Ajuntament de ...................................... acorda:
 2n.- L’Ajuntament de La Bisbal de Falset es compromet a: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 10 -->
@@ -338,8 +322,6 @@ Per majoria dels vots assistents
 5. Llei 40/2015 d’1 d’octubre, de règim jurídic del sector públic, 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 11 -->
@@ -385,8 +367,6 @@ UNIC-. Aprovar el text que s'adjunta de Política de Seguretat de l' Ajuntament 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 12 -->
@@ -420,8 +400,6 @@ L’Ajuntament de la Bisbal de Falset té la principal missió d’Impulsar la q
 ### 5.  MARC NORMATIU 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 13 -->
@@ -469,8 +447,6 @@ Per a l'execució de la present política s'ha tingut en compte la legislació q
 - Reial Decret 1553/2005, de 23 de desembre, pel qual es regula el document nacional d'identitat i els seus certificats de signatura electrònica. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 14 -->
@@ -508,8 +484,6 @@ Així mateix, sol·licitarà la revisió periòdica per part de tercers amb la f
 Tots els membres de l’Ajuntament de la Bisbal de Falset, dins l'àmbit de l'ENS, atendran a una sessió de conscienciació en matèria de seguretat com a mínim un cop a l'any. S'establirà un 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 15 -->
@@ -549,8 +523,6 @@ Aquesta estratègia de protecció ha de protegir el perímetre, en particular, s
 L’Ajuntament de la Bisbal de Falset, ha organitzat la seva seguretat comprometent a tots els membres de la corporació mitjançant la designació de diferents rols de seguretat amb 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 16 -->
@@ -586,8 +558,6 @@ L’Ajuntament de la Bisbal de Falset dóna compliment a la normativa de protecc
 Per aquest motiu es disposa d’ un registre d’activitats actualitzat, definint i analitzant els riscos que el tractament  de dades pot significar així com  realitzat els pertinents avaluacions d’ impacte sobre les dades personals i aplicant les mesures tècniques I organitzatives 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 17 -->
@@ -631,8 +601,6 @@ El Secretari del Comitè STIC serà el Secretari/a de l’Ajuntament i tindrà c
 - Elaborar l'acta de les reunions. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 18 -->
@@ -672,8 +640,6 @@ Seran tasques per dur a terme pel Responsable de Seguretat de Sistemes de la Inf
 - Gestionar les revisions externes o internes de el sistema. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 19 -->
@@ -723,8 +689,6 @@ Es defineix com a Responsable de Seguretat de Sistemes de la informació Municip
 La creació del Comitè de Seguretat de la Informació, el nomenament dels seus integrants i la designació dels responsables identificats en aquesta Política ha estat realitzada per l’Alcalde de l’ **Ajuntament de la Bisbal de Falset** , i comunicada a les parts afectades per aprovació del Ple. Els membres de Comitè, així com els rols de seguretat seran revisats cada quatre anys o en ocasió de vacant. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 20 -->
@@ -756,8 +720,6 @@ Correspon al **Comitè STIC** la revisió anual de la present Política proposan
 Tot el personal l’Ajuntament de la Bisbal de Falset, així com el que presti serveis a l'Organisme relacionats amb els sistemes d'informació, té l'obligació de conèixer i complir la present Política de Seguretat, les normatives i el procediments derivats de la mateixa. Es trobaran entre elles les relatives a la protecció de dades de caràcter personal, i el responsable de seguretat de disposar dels mecanismes necessaris perquè la informació arribi a tothom. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 21 -->
@@ -785,8 +747,6 @@ Transcorregut aquest temps la informació turística que contenen ha quedat desa
 Els codis QR enllacen amb el contingut sobre el municipi que figura al web de turisme comarcal www.turismepriorat.org. Un contingut que s’actualitza periòdicament, disponible en cinc idiomes (català, castellà, anglès, francès i alemany) i que es pot ampliar i, si convé corregir, pels tècnics de turisme del Consell Comarcal. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 22 -->
@@ -826,8 +786,6 @@ Per tot això l’Ajuntament de La Bisbal de Falset acorda:
 Per majoria dels vots assistents 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 23 -->
@@ -873,8 +831,6 @@ e) Annex de beneficis fiscals en tributs locals
 f) Annex amb informació relativa als convenis subscrits amb les comunitats autònomes en matèria de despesa social 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 24 -->
@@ -906,8 +862,6 @@ També estableix que el pressupost entrarà en vigor a l’exercici corresponent
 Finalment, disposa que si a l’iniciar-se l’exercici econòmic no hagués entrat en vigor el pressupost corresponent es considerarà prorrogat el de l’exercici anterior. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 25 -->
@@ -941,8 +895,6 @@ L’òrgan competent per l’aprovació del pressupost, així com l’aprovació
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 26 -->
@@ -976,8 +928,6 @@ La intervenció va elaborar el pla anual de control de financer per a l’exerci
 ### **FONAMENTS JURIDICS** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 27 -->
@@ -1005,8 +955,6 @@ El PACF inclourà totes aquelles actuacions que derivin d'una obligació i aquel
 - a.  L’auditoria de sistemes per verificar que els corresponents registres comptables de factures compleixen amb les condicions de funcionament que preveu la Llei 25/2013, de 27 de desembre, d'impuls de la factura electrònica i creació del registre comptable de factures en el Sector Públic (LFE) i la normativa de desenvolupament i, en particular, que no queden retingudes factures presentades al punt general d'entrada de factures electròniques, dirigides a òrgans o entitats de la respectiva entitat, en cap de les fases del procés, establerta en l’article 12.3 de la LRCF. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 28 -->
@@ -1042,8 +990,6 @@ Per la qual cosa, **es proposa a l’òrgan competent** :
 3.  La intervenció va elaborar el pla anual de control de financer per a l’exercici (any) d’ acord amb el que disposa el Reial Decret 424/2017, de 28 d’abril pel qual s’aprova el règim jurídic del control intern de les entitats del sector públic local. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 29 -->
@@ -1069,8 +1015,6 @@ El PACF inclourà totes aquelles actuacions que derivin d'una obligació i aquel
 4. L’article 29.3 del RCIL disposa que l’òrgan interventor de l'entitat local realitzarà anualment l'auditoria dels comptes anuals dels organismes autònoms locals, de les entitats públiques empresarials locals, de les fundacions del sector públic local obligades a auditar-se per la seva normativa específica i dels consorcis adscrits. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 
 <!-- pàgina 30 -->
@@ -1088,7 +1032,5 @@ Secretari Interventor Alcalde
 Helena Masegosa Marin Emilia Busquets Canal 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 25/03/2021 a les 10:10:08 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 25/03/2021 a les 10:19:26
 ```
 

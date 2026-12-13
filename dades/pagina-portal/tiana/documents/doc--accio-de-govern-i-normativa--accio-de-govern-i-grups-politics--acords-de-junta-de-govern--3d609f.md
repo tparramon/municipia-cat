@@ -44,7 +44,6 @@ JGL151021
 
 <!-- pàgina 2 -->
 
-JGL151021 
 
 # **<mark>---------------------</mark>** 
 
@@ -69,7 +68,6 @@ JGL151021
 
 <!-- pàgina 3 -->
 
-JGL151021 
 
 <mark>d'acord amb l'informe favorable d'intervenció. (Exp. 465/2021)</mark> 
 
@@ -111,7 +109,6 @@ JGL151021
 
 <!-- pàgina 5 -->
 
-JGL151021 
 
 <mark>d'acceptació signat per un gestor de residus autoritzat per a garantir el correcte destí dels residus separats per tipus. En aquest document constarà el codi de gestor, el domicili de l'obra i l'import rebut en concepte de dipòsit per a la posterior gestió.</mark> 
 
@@ -138,7 +135,6 @@ JGL151021
 
 <!-- pàgina 6 -->
 
-JGL151021 
 
 <mark>- Exp. 2594/21.- Autoritzar a XXX, per realitzar a la finca sita al Cr. Mare de Deu de la Mercè, XXX, treballs consistents en canviar banyera per plat de dutxa i wc.</mark> 
 
@@ -164,7 +160,6 @@ JGL151021
 
 <!-- pàgina 7 -->
 
-JGL151021 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -188,7 +183,6 @@ JGL151021
 
 <!-- pàgina 8 -->
 
-JGL151021 
 
 <mark>pinea)</mark> 
 
@@ -217,7 +211,6 @@ JGL151021
 
 <!-- pàgina 9 -->
 
-JGL151021 
 
 <mark>- 67,48 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost).</mark> 
 
@@ -241,7 +234,6 @@ JGL151021
 
 <!-- pàgina 10 -->
 
-JGL151021 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 4.675 euros, s’aprova la següent liquidació:</mark> 
 
@@ -269,7 +261,6 @@ JGL151021
 
 <!-- pàgina 11 -->
 
-JGL151021 
 
 <mark>l’informe emès per l’Enginyera Municipal, per realitzar treballs consistents en la obertura i reposició de 5m de rasa per estesa de nova línia elèctrica de Baixa Tensió subterrània i instal·lació de nova caixa BT per a nou subministrament al Cr. Dr. Mascaró, XXX, segons documentació presentada.</mark> 
 
@@ -296,7 +287,6 @@ JGL151021
 
 <!-- pàgina 12 -->
 
-JGL151021 
 
 **<mark>5.- LICITACIÓ SERVEI PÚBLIC D’ESCOLA MUNICIPAL DE MÚSICA I DANSA.</mark>** 
 
@@ -320,7 +310,6 @@ JGL151021
 
 <!-- pàgina 13 -->
 
-JGL151021 
 
 anteriors acords i especialment per a la signatura del corresponent contracte. 
 
@@ -340,7 +329,6 @@ L’article 308 i següents de la LCSP-2017 estableix la regulació jurídica de
 
 <!-- pàgina 14 -->
 
-JGL151021 
 
 La competència com a òrgan de contractació correspon a la Junta de Govern Local segons el decret núm. 165/2019, de 3 de juliol, de delegació de competències de l’Alcaldessa a la Junta de govern Local. 
 
@@ -370,7 +358,6 @@ Finalitzats els tràmits de licitació, el dia 30 de setembre de 2021 es va proc
 
 <!-- pàgina 15 -->
 
-JGL151021 
 
 de conformitat amb l’article 168 de la Llei 9/2017 de 8 de novembre, de Contractes del Sector Públic. 
 

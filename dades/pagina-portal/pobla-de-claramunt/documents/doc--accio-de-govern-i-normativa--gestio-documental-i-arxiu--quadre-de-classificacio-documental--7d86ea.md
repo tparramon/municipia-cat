@@ -67,9 +67,7 @@ Imprès en data 17/12/2018. Pàgina 1/70
 
 <!-- pàgina 2 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -116,13 +114,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||1055|Actes de Comissions, Juntes, Consells i Ponències (entrada genèrica)||
 
 
-Imprès en data 17/12/2018. Pàgina 2/70
 
 <!-- pàgina 3 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -171,13 +166,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |1089|(sense vigència) Actes de la Comissió de Proveïments|
 
 
-Imprès en data 17/12/2018. Pàgina 3/70
 
 <!-- pàgina 4 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -224,13 +216,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |1125|(sense vigència) Expedients de la Comissió d'Ajuda Familiar|
 
 
-Imprès en data 17/12/2018. Pàgina 4/70
 
 <!-- pàgina 5 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -275,13 +264,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |1159|(sense vigència) Expedients de la Junta Municipal d'Ensenyança Primària|
 
 
-Imprès en data 17/12/2018. Pàgina 5/70
 
 <!-- pàgina 6 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -329,13 +315,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||1186|Constitució de mancomunitats||
 
 
-Imprès en data 17/12/2018. Pàgina 6/70
 
 <!-- pàgina 7 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -385,13 +368,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |1218|Reglaments de la corporació local|
 
 
-Imprès en data 17/12/2018. Pàgina 7/70
 
 <!-- pàgina 8 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -441,9 +421,7 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 
 <!-- pàgina 9 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -491,13 +469,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |0026|[02.02]. Planifi|cació, control administratiu i transparència|
 
 
-Imprès en data 17/12/2018. Pàgina 9/70
 
 <!-- pàgina 10 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -544,13 +519,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||1300|Catàlegs de tipus documentals||
 
 
-Imprès en data 17/12/2018. Pàgina 10/70
 
 <!-- pàgina 11 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -598,13 +570,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||3113|Manteniment de les llistes de revocacions de certificats (LRC)||
 
 
-Imprès en data 17/12/2018. Pàgina 11/70
 
 <!-- pàgina 12 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -649,13 +618,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||1341|Renovacions del domini de freqüència radioelèctrica dels serveis<br>municipals / comarcals||
 
 
-Imprès en data 17/12/2018. Pàgina 12/70
 
 <!-- pàgina 13 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -702,13 +668,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 
 0044 
 
-Imprès en data 17/12/2018. Pàgina 13/70
 
 <!-- pàgina 14 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -758,13 +721,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||1389|Contractacions de concessió d'obra pública derivades d'acord marc||
 
 
-Imprès en data 17/12/2018. Pàgina 14/70
 
 <!-- pàgina 15 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -806,13 +766,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |1412|(sense vigència) Contractacions de consultoria i assistència tècnica<br>(entrada genèrica)|TAAD 240|
 
 
-Imprès en data 17/12/2018. Pàgina 15/70
 
 <!-- pàgina 16 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 0051 
 
@@ -852,13 +809,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |1423|(sense vigència) Contractacions de subministrament de material no<br>inventariable|TAAD 236|
 
 
-Imprès en data 17/12/2018. Pàgina 16/70
 
 <!-- pàgina 17 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -903,13 +857,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||1455|Plantilla del personal|
 
 
-Imprès en data 17/12/2018. Pàgina 17/70
 
 <!-- pàgina 18 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -960,9 +911,7 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 
 <!-- pàgina 19 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1010,13 +959,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||1516|Indemnitzacions per raons de serveis (dietes i desplaçaments)|TAAD 249|
 
 
-Imprès en data 17/12/2018. Pàgina 19/70
 
 <!-- pàgina 20 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1063,13 +1009,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||1545|Investigacions d'accidents laborals i denúncies||
 
 
-Imprès en data 17/12/2018. Pàgina 20/70
 
 <!-- pàgina 21 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1116,13 +1059,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |||1570|Adquisicions de béns a títol lucratiu (entrada genèrica)|TAAD 48|
 
 
-Imprès en data 17/12/2018. Pàgina 21/70
 
 <!-- pàgina 22 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1169,13 +1109,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |[04.05].<br>0073|Defens|a de béns i drets||
 
 
-Imprès en data 17/12/2018. Pàgina 22/70
 
 <!-- pàgina 23 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1221,13 +1158,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||1622|(sense vigència) Pressupost especial||
 
 
-Imprès en data 17/12/2018. Pàgina 23/70
 
 <!-- pàgina 24 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1275,13 +1209,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||3099|Reconeixement de drets||
 
 
-Imprès en data 17/12/2018. Pàgina 24/70
 
 <!-- pàgina 25 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1329,13 +1260,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||1690|(sense vigència) Llibres auxiliars d'ingressos||
 
 
-Imprès en data 17/12/2018. Pàgina 25/70
 
 <!-- pàgina 26 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1379,13 +1307,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |1716|(sense vigència) Llibres subauxiliars (entrada genèrica)||
 
 
-Imprès en data 17/12/2018. Pàgina 26/70
 
 <!-- pàgina 27 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1432,13 +1357,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |<br>0090|[05.01.|13]. Participació en tributs supramunicipals||
 
 
-Imprès en data 17/12/2018. Pàgina 27/70
 
 <!-- pàgina 28 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1479,13 +1401,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |1774|Padrons de l'impost municipal de circulació de vehicles (*) i de l'impost<br>sobre vehicles de tracció mecànica|TAAD 195|
 
 
-Imprès en data 17/12/2018. Pàgina 28/70
 
 <!-- pàgina 29 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1530,13 +1449,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||<br>(altes, baixes i canvis de dades dels contribuents)||
 
 
-Imprès en data 17/12/2018. Pàgina 29/70
 
 <!-- pàgina 30 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1575,13 +1491,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |1835|(sense vigència) Padrons de l'impost d'utilitats||
 
 
-Imprès en data 17/12/2018. Pàgina 30/70
 
 <!-- pàgina 31 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1626,13 +1539,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |1925|Modificacions del padró de la taxa de guarderia rural (altes, baixes i<br>canvis de dades dels contribuents)||
 
 
-Imprès en data 17/12/2018. Pàgina 31/70
 
 <!-- pàgina 32 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1667,13 +1577,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |1993|Padrons de la taxa d'entrada de vehicles a través de les voreres i la<br>reserva de la via pública per aparcaments o operacions de càrrega i<br>descàrrega|TAAD 272|
 
 
-Imprès en data 17/12/2018. Pàgina 32/70
 
 <!-- pàgina 33 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1708,13 +1615,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |2024|Reclamacions i recursos a la taxa de rails, pals, cables, bàscules,<br>aparells per a la venda automàtica i altres similars que se estableixin<br>sobre la via pública||
 
 
-Imprès en data 17/12/2018. Pàgina 33/70
 
 <!-- pàgina 34 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1752,13 +1656,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||<br>mercaderies, materials de construcció o runes||
 
 
-Imprès en data 17/12/2018. Pàgina 34/70
 
 <!-- pàgina 35 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1798,13 +1699,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |1989|Taxa del servei d'inspecció sanitària, anàlisi químics i bacteriològics|
 
 
-Imprès en data 17/12/2018. Pàgina 35/70
 
 <!-- pàgina 36 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1845,13 +1743,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2070|Exempcions i bonificacions a la taxa d'assistència i estància en<br>residències de gent gran, escoles bressol o albergs||
 
 
-Imprès en data 17/12/2018. Pàgina 36/70
 
 <!-- pàgina 37 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1887,13 +1782,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |2094|Exempcions i bonificacions a la taxa del servei de conservació de<br>cementiris<br>TAAD 212|
 
 
-Imprès en data 17/12/2018. Pàgina 37/70
 
 <!-- pàgina 38 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1928,13 +1820,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |2117|Exempcions i bonificacions a l'impost d'activitats econòmiques (IAE)|TAAD 190|
 
 
-Imprès en data 17/12/2018. Pàgina 38/70
 
 <!-- pàgina 39 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -1973,13 +1862,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |2145|Llista cobratòria de la taxa de consum elèctric||
 
 
-Imprès en data 17/12/2018. Pàgina 39/70
 
 <!-- pàgina 40 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -2016,13 +1902,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |2170|Llista cobratòria de la taxa d'extracció de sorra i altres materials de<br>construcció en terrenys públics|
 
 
-Imprès en data 17/12/2018. Pàgina 40/70
 
 <!-- pàgina 41 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -2061,13 +1944,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |2195|(sense vigència) Exempcions i bonificacions a l'impost de cèdules<br>personals||
 
 
-Imprès en data 17/12/2018. Pàgina 41/70
 
 <!-- pàgina 42 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -2108,13 +1988,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |2221|(sense vigència) Llista cobratòria de l'impost municipal sobre solars||
 
 
-Imprès en data 17/12/2018. Pàgina 42/70
 
 <!-- pàgina 43 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -2160,13 +2037,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2253|Pla d'ordenació urbanística municipal (POUM) (entrada genèrica)||
 
 
-Imprès en data 17/12/2018. Pàgina 43/70
 
 <!-- pàgina 44 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -2210,13 +2084,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2290|(sense vigència) Projectes d'urbanització executius o totals||
 
 
-Imprès en data 17/12/2018. Pàgina 44/70
 
 <!-- pàgina 45 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -2262,13 +2133,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2312|Certificats d'alineacions i rasants||
 
 
-Imprès en data 17/12/2018. Pàgina 45/70
 
 <!-- pàgina 46 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -2315,13 +2183,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2341|Ocupacions de la via pública per a realitzar puntualment actes,<br>concentracions o mudances|TAAD 293|
 
 
-Imprès en data 17/12/2018. Pàgina 46/70
 
 <!-- pàgina 47 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -2371,9 +2236,7 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 
 <!-- pàgina 48 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -2419,13 +2282,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |||2397|Construcció / manteniment del cementiri municipal|TAAD 65|
 
 
-Imprès en data 17/12/2018. Pàgina 48/70
 
 <!-- pàgina 49 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -2464,13 +2324,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |2420|Llicències per constitució o modificació d'un règim de propietat<br>horitzontal, simple o complexa||
 
 
-Imprès en data 17/12/2018. Pàgina 49/70
 
 <!-- pàgina 50 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -2514,13 +2371,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2448|Expedients sancionadors de disciplina urbanística ordinaris||
 
 
-Imprès en data 17/12/2018. Pàgina 50/70
 
 <!-- pàgina 51 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 2. Quadre de classificació + catàleg de procediments / sèries 
@@ -2565,14 +2419,11 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2474|Neteja de lleres de rius||
 
 
-Imprès en data 17/12/2018. Pàgina 51/70
 
 <!-- pàgina 52 -->
 
-Visualització AJUNTAMENTS 
 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
 
@@ -2621,9 +2472,7 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 
 <!-- pàgina 53 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -2669,13 +2518,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |0160|[07.05.|01]. Registre d'animals domèstics||
 
 
-Imprès en data 17/12/2018. Pàgina 53/70
 
 <!-- pàgina 54 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -2721,13 +2567,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |0168|[07.06.0|4]. Activitats amb incidència ambiental||
 
 
-Imprès en data 17/12/2018. Pàgina 54/70
 
 <!-- pàgina 55 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -2769,13 +2612,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2574|Llicències municipals d'obertura i ús de centres de culte||
 
 
-Imprès en data 17/12/2018. Pàgina 55/70
 
 <!-- pàgina 56 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -2819,13 +2659,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||1000|No li correspon cap entrada al catàleg (té nivells per sota)||
 
 
-Imprès en data 17/12/2018. Pàgina 56/70
 
 <!-- pàgina 57 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -2871,13 +2708,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2624|Gestió dels mercats municipals||
 
 
-Imprès en data 17/12/2018. Pàgina 57/70
 
 <!-- pàgina 58 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -2926,9 +2760,7 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 
 <!-- pàgina 59 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -2975,13 +2807,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2678|Declaracions de canvi de domicili del padró municipal d'habitants|TAAD 618|
 
 
-Imprès en data 17/12/2018. Pàgina 59/70
 
 <!-- pàgina 60 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -3028,13 +2857,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2704|Llistes d'altes i baixes d'electors||
 
 
-Imprès en data 17/12/2018. Pàgina 60/70
 
 <!-- pàgina 61 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -3081,13 +2907,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2735|(sense vigència) Pròrrogues de mossos de lleva||
 
 
-Imprès en data 17/12/2018. Pàgina 61/70
 
 <!-- pàgina 62 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -3134,13 +2957,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2760|Organització del cicle festiu popular||
 
 
-Imprès en data 17/12/2018. Pàgina 62/70
 
 <!-- pàgina 63 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -3189,9 +3009,7 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 
 <!-- pàgina 64 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -3239,13 +3057,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2818|(sense vigència) Preses de possessió i cessaments de mestres||
 
 
-Imprès en data 17/12/2018. Pàgina 64/70
 
 <!-- pàgina 65 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -3291,13 +3106,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2844|(sense vigència) Assistència farmacèutica||
 
 
-Imprès en data 17/12/2018. Pàgina 65/70
 
 <!-- pàgina 66 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -3345,13 +3157,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2871|Atenció a les víctimes de violència domèstica||
 
 
-Imprès en data 17/12/2018. Pàgina 66/70
 
 <!-- pàgina 67 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -3401,13 +3210,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 |2905|Gestió de promocions no pròpies||
 
 
-Imprès en data 17/12/2018. Pàgina 67/70
 
 <!-- pàgina 68 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -3454,13 +3260,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2932|Declaracions de zona catastròfica||
 
 
-Imprès en data 17/12/2018. Pàgina 68/70
 
 <!-- pàgina 69 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -3507,13 +3310,10 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2963|Relacions de la policia local amb altres cossos de seguretat||
 
 
-Imprès en data 17/12/2018. Pàgina 69/70
 
 <!-- pàgina 70 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura Direcció General del Patrimoni Cultural 
 
 
 # MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC) 
@@ -3551,5 +3351,4 @@ El codi de referència, en color verd, és únic pel quadre i el catàleg / El c
 ||2983|(sense vigència) Llibres d'ordres de la milícia||
 
 
-Imprès en data 17/12/2018. Pàgina 70/70
 

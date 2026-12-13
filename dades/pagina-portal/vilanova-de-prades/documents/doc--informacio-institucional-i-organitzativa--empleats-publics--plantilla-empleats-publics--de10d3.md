@@ -26,7 +26,6 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 <!-- pàgina 2 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -67,14 +66,12 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
 <!-- pàgina 4 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -99,7 +96,6 @@ Per Resolució de la Direcció General d’Administració Local de la Generalita
 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -148,7 +144,6 @@ La normativa principal a tenir en compte en matèria de relacions de llocs de tr
 6 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -199,7 +194,6 @@ L’elaboració de la relació de llocs de treball s’ha d’ajustar a criteris
 7 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -232,7 +226,6 @@ Per tant, les fases del procés d'elaboració i aprovació de la relació de llo
 8 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -275,7 +268,6 @@ S’han identificat dues línies de serveis externs: Serveis al Territori i Serv
 9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -295,7 +287,6 @@ Una vegada identificades les funcions bàsiques ja es poden establir les funcion
 10 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -325,7 +316,6 @@ Les actuacions que s’han realitzat han estat les següents:
 11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -354,7 +344,6 @@ I en remissió d’aquesta norma, <u>el Decret 123/1997, d’aplicació supletò
 12 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -389,7 +378,6 @@ Per dur a terme la valoració dels llocs de treball s’ha tingut en compte el q
 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -407,7 +395,6 @@ Com a resultat de la subfase de la Valoració obtenim les fitxes de valoració p
 14 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -437,7 +424,6 @@ En base als diferents estudis interns i projectes realitzats partim de 25 possib
 15 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -480,7 +466,6 @@ PROPOSTA ADEQUACIÓ DENOMINACIÓ
 16 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -517,7 +502,6 @@ Per tant la classificació del personal laboral es realitzarà d’acord amb el 
 17 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -560,7 +544,6 @@ I tots aquests conceptes s’han contemplat d’acord amb una jornada de treball
 18 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -578,7 +561,6 @@ El **<u>segon pas</u>** és corregir les desviacions detectades a través d’un
 19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -602,7 +584,6 @@ Aquestes taules retributives es concretarien en termes de retribucions totals an
 20 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -640,7 +621,6 @@ En relació amb les dades retributives corresponents a l’exercici 2023, la <u>
 21 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -669,7 +649,6 @@ Altrament, i com a complement, val a dir que la restricció establerta en la LPG
 22 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -704,7 +683,6 @@ Les retribucions del personal laboral es determinaran d’acord amb la <u>legisl
 23 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -737,7 +715,6 @@ L’experiència d’aquests darrers anys mostra una tendència a través de la 
 24 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -758,7 +735,6 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 25 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -800,7 +776,6 @@ La taula retributiva que la corporació ha escollit aplicar (de les tres proposa
 26 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -838,7 +813,6 @@ La STS de 27 d’abril de 2009 afirma que “la tècnica dels <u>complements per
 27 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -879,7 +853,6 @@ Finalitzades aquestes, es proposa que l’Ajuntament de Vilanova de Prades aprov
 28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -905,7 +878,6 @@ Que serà l’establerta per a la funció pública, amb compliment dels requisit
 29 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -942,7 +914,6 @@ Tingueu en compte que el personal sotmès al règim laboral es regeix pels prece
 30 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -981,7 +952,6 @@ Atès que la relació de llocs de treball ha de ser objecte de negociació col·
 31 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -1024,7 +994,6 @@ Cap de secció de la Unitat de Gestió de Serveis | Assistència en recursos hum
 32 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -1033,14 +1002,12 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 # **CONTINGUT DE LA PROPOSTA DE LA RELACIÓ DE LLOCS DE TREBALL** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
 <!-- pàgina 34 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -1049,14 +1016,12 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 ## **ANNEX  1 FITXES DESCRIPTIVES DELS LLOCS DE TREBALL** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
 <!-- pàgina 36 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -1155,7 +1120,6 @@ Edició: 16 d’oct. 2023, 14:37
 1 / 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -1248,7 +1212,6 @@ Edició: 16 d’oct. 2023, 14:37
 2 / 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -1312,7 +1275,6 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -1329,7 +1291,6 @@ Edició: 16 d’oct. 2023, 14:37
 4 / 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -1442,7 +1403,6 @@ Edició: 16 d’oct. 2023, 14:37
 5 / 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -1467,7 +1427,6 @@ Edició: 16 d’oct. 2023, 14:37
 6 / 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -1568,7 +1527,6 @@ Edició: 16 d’oct. 2023, 14:37
 7 / 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -1589,7 +1547,6 @@ Edició: 16 d’oct. 2023, 14:37
 8 / 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -1688,7 +1645,6 @@ Edició: 16 d’oct. 2023, 14:37
 9 / 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -1709,7 +1665,6 @@ Edició: 16 d’oct. 2023, 14:37
 10 / 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -1794,7 +1749,6 @@ Edició: 16 d’oct. 2023, 14:37
 11 / 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -1811,7 +1765,6 @@ Edició: 16 d’oct. 2023, 14:37
 12 / 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -1907,14 +1860,12 @@ Edició: 16 d’oct. 2023, 14:37
 13 / 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
 <!-- pàgina 50 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -1923,14 +1874,12 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 ## **ANNEX  2 MANUAL DE VALORACIÓ** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
 <!-- pàgina 52 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -1966,7 +1915,6 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -2019,7 +1967,6 @@ Defineix el nivell de gestió i decisió sobre el pressupost que tenen les activ
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -2067,7 +2014,6 @@ Defineix la formació teòrica i pràctica, suplementària a la formació bàsic
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -2116,7 +2062,6 @@ Aquest subfactor mesura la quantitat d'esforç físic requerit en el lloc de tre
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -2163,7 +2108,6 @@ Mesura el nivell d'exclusivitat laboral que s’adquireix amb l'Entitat local, c
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -2218,7 +2162,6 @@ Mesura l'existència de diferents tipus de jornades o torns que provoquen un niv
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -2227,14 +2170,12 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 **ANNEX  3 FITXES VALORATIVES DELS LLOCS DE TREBALL** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
 <!-- pàgina 60 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -2274,7 +2215,6 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -2315,7 +2255,6 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -2352,7 +2291,6 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -2389,7 +2327,6 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -2429,7 +2366,6 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -2469,7 +2405,6 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 6 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13
 ```
 
@@ -2478,14 +2413,12 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 ## **ANNEX  4 NIVELLS PROFESSIONALS** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
 <!-- pàgina 68 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -2505,14 +2438,12 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
 <!-- pàgina 70 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -2521,14 +2452,12 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 ## **ANNEX  5 PROPOSTA DE RELACIÓ DE LLOCS DE TREBALL** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
 <!-- pàgina 72 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -2552,7 +2481,6 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 
@@ -2566,7 +2494,6 @@ Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Francisco Javier Andujar Corcoles - DNI ** (TCAT) el dia 24/10/2023 a les 14:08:21 i Maria Isabel Toribio Cazorla - DNI ** (SIG) el dia 26/10/2023 a les 13:52:15
 ```
 

@@ -41,7 +41,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 4b5f2771-8319-42ac-8a6b-4d4c4dccb7
 
 **IDENTIFICACIÓ DE LA SESSIÓ:.....................................................................................3 1.0.- ADJUDICACIO CONTRACTE D'OBRES DE RECUPERACIÓ DE LA PLAÇA MAJOR DE CANTALLOPS ..........................................................................................................4** 
 
-Pàgina **2** de **7**
 
 <!-- pàgina 3 -->
 
@@ -68,7 +67,6 @@ Xavier Rebollo Pavon, Regidor
 
 Un cop la secretària ha comprovat l’existència del quòrum que cal perquè es pugui iniciar la sessió, es comencen a tractar els assumptes inclosos en l’ordre del dia. 
 
-Pàgina **3** de **7**
 
 <!-- pàgina 4 -->
 
@@ -97,7 +95,6 @@ Vista la fiscalització favorable emesa per la Intervenció d’aquest Ajuntamen
 
 Considerant que, mitjançant acord del Ple de data 01/04/2025, es va aprovar l’expedient de contractació per al contracte de referència, en els termes dels articles 116 i següents de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic -LCSP 2017-, convocant el corresponent procediment obert simplificat, d’acord amb les previsions de 
 
-Pàgina **4** de **7**
 
 <!-- pàgina 5 -->
 
@@ -124,7 +121,6 @@ Considerant que s’han observat les prescripcions contemplades en la normativa 
 
 Vist que, de conformitat amb allò previst a la Disposició Addicional Segona de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic -LCSP 2017-(EDL 2017/226876), és l’Alcaldia l’òrgan de contractació competent. 
 
-Pàgina **5** de **7**
 
 <!-- pàgina 6 -->
 
@@ -151,7 +147,6 @@ Considerant el que disposen els articles 159, 151 i 153 de la Llei 9/2017, de 8 
 
 **Aprovat per 6 vots a favor (Joan Juli Sabartes Olivet, Jose Campsolinas Juanola, Vanesa Valls Rey, David Molas Alberti, Nuria Mach Trilla, Jose Romea Bardera)** 
 
-Pàgina **6** de **7**
 
 <!-- pàgina 7 -->
 
@@ -160,4 +155,3 @@ DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2025000268
 
 L’alcalde aixeca la sessió, de la qual, com a secretària, estenc aquesta acta. Signat electrònicament, 
 
-Pàgina **7** de **7**

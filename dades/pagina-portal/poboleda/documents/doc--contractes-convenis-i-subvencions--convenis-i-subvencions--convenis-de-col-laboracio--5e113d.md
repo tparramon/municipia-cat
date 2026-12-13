@@ -180,7 +180,6 @@ la qual es recullen en aquest conveni, i es compromet a complir els requeriments
 tècnics i operatius descrits a la DPC i a la documentació d'operacions de
 CATCert.
 
-Pàg.3 de 24
 
 <!-- pàgina 4 -->
 
@@ -245,7 +244,6 @@ infracció no ha estat solucionada:
 a) Dins els trenta dies des de la recepció de la notificació efectuada per la
 part que no ha incomplert les seves obligacions.
 
-Pàg.5 de 24
 
 <!-- pàgina 5 -->
 
@@ -271,7 +269,6 @@ M. Àngels Barbarà i Fondevila Gerard Martí i Jarque
 Presidenta de l'Agència Catalana de Alcalde de Poboleda
 Certificació
 
-Pàg.6 de 24
 
 <!-- pàgina 6 -->
 
@@ -318,7 +315,6 @@ targeta
 
 Cost de revocació de certificat 5,80 €
 
-Pàg.7 de 24
 
 <!-- pàgina 7 -->
 
@@ -344,7 +340,6 @@ El servei de verificació de certificats mitjançant llistes de revocació de ce
 
 "Mt Tots els preus del document són amb l'IVA inclòs
 
-Pàg.8 de 24
 
 <!-- pàgina 8 -->
 
@@ -405,7 +400,6 @@ a) Autenticació en sistemes de control d'accés
 b) Signatura de correu electrònic segur
 c) Altres aplicacions de signatura digital
 
-Pàg.9 de 24
 
 <!-- pàgina 9 -->
 
@@ -464,7 +458,6 @@ o TLS, d'acord amb la RFC 2246 de l'I ETF, amb els usos segiúents:
 
 Els CDS s'identifiquen amb l'identificador d'objecte (OID):
 
-Pàg.10 de 24
 
 <!-- pàgina 10 -->
 
@@ -520,7 +513,6 @@ bligacions com a entitat de r istre
 Amb independència de la seva condició i responsabilitat com a subscriptor de certificats de
 classe 1, l'Ajuntament s'obliga a complir totes les funcions d'una entitat de registre, és a dir,
 
-Pàg.11 de 24
 
 <!-- pàgina 11 -->
 
@@ -584,7 +576,6 @@ documentació d'operacions de CATCert en la seva tasca com a entitat de registre
 
 4.7. Delegació de les funcions d'entitats de registre
 
-Pàg.12 de 24
 
 <!-- pàgina 12 -->
 
@@ -712,7 +703,6 @@ b) S'obliga a emetre el certificat, excepte quan entengui que hi concorren cause
 justificades per no fer-ho, causes que haurà de comunicar, motivadament, a
 l'Ajuntament.
 
-Pàg.14 de 24
 
 <!-- pàgina 14 -->
 
@@ -877,7 +867,6 @@ qualsevol pèrdua o dany que sigui resultat de qualsevol infracció mencionada.
 perquè sigui inclosa als certificats emesos d'acord amb aquest annex i la DPC, a la
 jurisdicció espanyola.
 
-Pàg.17 de 24
 
 <!-- pàgina 17 -->
 
@@ -939,7 +928,6 @@ resta de verificadors de certificats.
 - Cal verificar tècnicament la signatura de tots els certificats de la cadena abans de
 confiar en el certificat utilitzat pel signatari.
 
-Pàg.18 de 24
 
 <!-- pàgina 18 -->
 
@@ -1061,7 +1049,6 @@ verificació de la informació continguda en el certificat. Tampoc no es garante
 de la informació continguda en els certificats o compilada, publicada o distribuida per
 CATCert o en nom seu.
 
-Pàg.20 de 24
 
 <!-- pàgina 20 -->
 
@@ -1124,7 +1111,6 @@ Tampoc no es responsabilitza que el subscriptor o el posssidor de claus pretengu
 domini i els noms que figuren distingits al certificat per a cap propòsit il-legal, incloent-hi,
 sense limitació, la infracció amb dol d'un contracte, o l'obtenció de possibles avantatges
 
-Pàg.21 de 24
 
 <!-- pàgina 21 -->
 
@@ -1135,7 +1121,6 @@ CATCert no es responsabilitza de la legalitat de la informació que li hagi comu
 subscriptor o el posseidor de claus, per incloure-la als certificats emesos per CATCert, en
 cap jurisdicció en què aquesta es pugui utilitzar o visualitzar, excepte en l'espanyola.
 
-Pàg.22 de 24
 
 <!-- pàgina 22 -->
 
@@ -1196,5 +1181,4 @@ L'Ajuntament és responsable davant de CATCert pels danys provocats per l'incomp
 compliment defectuós, amb dol o negligència, de les seves obligacions com a entitat de
 registre virtual.
 
-Pàg.23 de 24
 

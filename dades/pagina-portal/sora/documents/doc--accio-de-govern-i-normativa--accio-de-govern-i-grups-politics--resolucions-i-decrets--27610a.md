@@ -72,7 +72,6 @@ IDENTIFICADORS Núm.: **2025/43**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/43_ACCEPTACIÓ PLO _05032025** 
 
 ESTAT 
 
@@ -121,19 +120,15 @@ _7.2. La tramitació electrònica es realitza a través del Portal de tràmits d
 
 _8.1. Els ajuts concedits en el marc del fons de prestació de Plans Locals d’Ocupació s’entenen acceptats tàcticament si en el termini d’un mes, comptat des de l’endemà de la notificació de la concessió, els ens locals destinataris no manifesten expressament la renúncia a l’ajut mitjançant el PMT._ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 
 
-NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 2
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/43_ACCEPTACIÓ PLO _05032025** 
 
 **SIGNAT** 05/03/2025 14:20 
 
@@ -178,19 +173,15 @@ _2. Els recursos econòmics s’entenen acceptats tàcitament si en el termini d
 
 3. Els recursos consistents en fons de prestació requereixen l’acceptació expressa per beneficiar-se dels pagament avançat previst. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 
 
-NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 3
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/43_ACCEPTACIÓ PLO _05032025** 
 
 ESTAT 
 

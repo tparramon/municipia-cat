@@ -94,7 +94,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts Socials”, una despesa de 29,65 euros al Sr. C. G. amb passaport XXX1121XX en concepte de Ajut Transport T-usual (AD220250010880). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 3470/2025. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
@@ -106,7 +105,6 @@ Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48012 del
 
 Sra. E. P. R. amb DNI XXX1465XX en concepte d’ajut de lloguer del mes d’agost (AD 2025-10219). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 3909/2025. DESPESA. CONFECCIÓ DE LES IL·LUSTRACIONS I LA MAQUETACIÓ DEL CALENDARI D'ADVENT I DEL CARTELL DE LA FIRA DE NADAL 2025** 
 
@@ -118,7 +116,6 @@ Tercer. Designar responsable del contracte a Mite Diez, administrativa.
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2025-10877. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 3894/2025. DESPESA. ADQUISICIÓ DE VESTUARI LABORAL PER A LA BRIGADA MUNICIPAL** 
 
@@ -134,7 +131,6 @@ Tercer. Designar responsable del contracte a Núria Darbra, arquitecta tècnica 
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2025-10881. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 3936/2025. DESPESA. ORGANITZACIÓ DE L'ACTE D'ENCESA DE L'ARBRE DE NADAL** 
 
@@ -146,7 +142,6 @@ Tercer. Designar responsable del contracte a Mariona Sagués Pontacq, tècnica d
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220250010878. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 3976/2025. DESPESA. REPARTIMENT REVISTA MUNICIPAL DE NOVEMBRE DE 2025 A JULIOL DE 2026** 
 
@@ -162,7 +157,6 @@ Tercer. Designar responsable del contracte a l’administrativa de contractació
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2025-10937 per a l’exercici 2025 i AD 2025-9-59 per a l’exercici 2026. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 3996/2025. DESPESA. TARIMA ENCESA ARBRE DE NADAL** 
 
@@ -174,7 +168,6 @@ Tercer. Designar responsable del contracte a Mariona Sagués, tècnica de cultur
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220250010970. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 3910/2025. DESPESA. DISSENY CARTELLERIA DE L’ENCESA DE L’ARBRE DE NADAL I CAVALCADA DE REIS** 
 
@@ -192,7 +185,6 @@ cultura.
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220250010967. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 3965/2025. DESPESA. RELACIÓ DE FACTURES** 
 
@@ -204,7 +196,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2025-97 comprensiva de 9 fulls per un import de 59.302,70 euros en els termes que consten a l’informe (Exp. 3965/2025). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 927/2025. APROVACIÓ GUAL PERMANENT AL CR. LLEIDA, 10** 
 
@@ -238,7 +229,6 @@ Ordenança Fiscal 23 Taxa de llicència urbanística: Tarifa mínima 19,90€.
 
 Ordenança fiscal 8: dipositar un aval de 600€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- EXPEDIENT 3391/2024. LLICÈNCIA URBANÍSTICA** 
 
@@ -282,7 +272,6 @@ De conformitat amb les ordenances fiscals vigents, es liquiden els següents imp
 
 - Taxa per ocupació de la via pública (Ordenança Fiscal 8): 1.602,00 € 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 8
 
@@ -310,7 +299,6 @@ IMPOSTOS, TAXES I FIANCES
 
 Pressupost de l’obra: 2.500€. Ordenança Fiscal 5 ICIO (4%): 100€. Ordenança Fiscal 23 Taxa de llicència urbanística (1%): 25€. Ordenança fiscal 8 : Caldrà dipositar un aval de 1.000€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 9
 
@@ -358,7 +346,6 @@ En tot moment s'haurà de garantir el pas de vianants en les voreres i accessos 
 
 Aval per a garantir la reposició del domini públic afectat: 4.000 €. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 3780/2024. LLICÈNCIA URBANÍSTICA** 
 
@@ -386,7 +373,6 @@ Ordenança Fiscal 5 ICIO:  86,64€.
 
 Ordenança Fiscal 23 Taxa de llicència urbanístic:  21,16€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **17.- EXPEDIENT 3925/2025. RENÚNCIA COMUNICACIÓ PRÈVIA D'OBRES** 
 
@@ -400,7 +386,6 @@ Segon. De conformitat amb l'informe emès pels Serveis Tècnics Municipals, s’
 
 Tercer. Es dona trasllat d'aquesta resolució a l'Interventor municipal per a les comprovacions oportunes i a l'Organisme de Gestió Tributària per a la gestió del retorn de l'import esmentat. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **18.- EXPEDIENT 3694/2025. LLICÈNCIA URBANÍSTICA** 
 
@@ -434,7 +419,6 @@ Ordenança Fiscal 5 ICIO (4%): 100€.
 
 Ordenança Fiscal 23 Taxa de llicència urbanística (1%): 25€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **19.- EXPEDIENT 3475/2022. RENÚNCIA LLICÈNCIA URBANÍSTICA** 
 
@@ -448,7 +432,6 @@ L'import de 3.101 euros corresponent a la liquidació tributària núm. 31895 de
 
 Tercer. Es dona trasllat d'aquesta resolució a l'Interventor municipal per a les comprovacions oportunes i a l'Organisme de Gestió Tributària per a la gestió i el retorn dels imports esmentats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **20.- EXPEDIENT 3835/2025. SOL·LICITUD DE TALA D’UN PLATANER** 
 
@@ -464,7 +447,6 @@ Autoritzar a Laduna Blava SLU, de conformitat amb l’informe emès per l’Engi
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació que s’adjuntarà. El dipòsit previ serà retingut com a garantia. El termini per efectuar la reposició es considera de 9 mesos. Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **21.- EXPEDIENT 3841/2025. APROVACIÓ GUAL PERMANENT AL PASSEIG DE LA VILESA, 77-79** 
 
@@ -488,7 +470,6 @@ Pressupost obra 2.800€
 
 Ordenança Fiscal 5 ICIO (4%): 112€. Ordenança Fiscal 23 Taxa de llicència urbanística (1%): 28€. Ordenança fiscal 8: caldrà dipositar un aval de 600€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **22.- EXPEDIENT 3769/2025. SOL·LICITUD DE TALA D'UNA MORERA** 
 
@@ -502,7 +483,6 @@ De conformitat amb l’establert a l’Ordenança Fiscal núm. 23, reguladora de
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació que s’adjuntarà. El dipòsit previ serà retingut com a garantia. El termini per efectuar la reposició es considera de 9 mesos. Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **23.- TEMES SOBREVINGUTS** 
 

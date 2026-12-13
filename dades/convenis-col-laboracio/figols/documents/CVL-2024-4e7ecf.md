@@ -157,11 +157,8 @@ Consell Comarcal del Berguedà per actuacions d'un valor total de 634.357,77 eur
 
 <!-- pàgina 3 -->
 
-DOCUMENT
 
-IDENTIFICADORS
 
-CONVENI (TD04-010): CONV Conveni camins 2024
 
 . Figols, 13062024
 
@@ -242,9 +239,7 @@ subvenció, l'import de la subvenció a pagar es minorarà proporcional.
 
 <!-- pàgina 4 -->
 
-DOCUMENT
 
-IDENTIFICADORS
 
 CONVENI (TD04-010): CONV Convenl camins 2024
 
@@ -341,7 +336,6 @@ Arranjament del camí de La Nou de
 
 DOCUMENT IDENTIFICADORS
 
-CONVENI (TD04-010): CONV Conveni camins 2024
 Figols, 13062024
 
 ALTRES DADES DIGNATURES ESTA

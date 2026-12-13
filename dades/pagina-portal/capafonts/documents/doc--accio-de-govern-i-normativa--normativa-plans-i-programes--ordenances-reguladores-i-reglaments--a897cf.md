@@ -76,8 +76,6 @@ ANNEX 4. NORMATIVA PER A LA PRÀCTICA DEL DESCENS DE BARRANCS CANYONS I ENGORJAT
 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 3 -->
@@ -101,8 +99,6 @@ Aquesta problemàtica afecta, amb diferent intensitat, el conjunt de les conques
 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 4 -->
@@ -132,8 +128,6 @@ menys cert que més enllà de l’estricta conservació dels trams inclosos en l
 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 5 -->
@@ -177,8 +171,6 @@ Ley 16/1985, de 25 de junio, del Patrimonio Histórico Español. Llei 9/1993, de
 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 6 -->
@@ -216,8 +208,6 @@ Ley 22/2011, de 28 de julio de residuos y suelos contaminados Decret 336/1988, d
 6 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 7 -->
@@ -249,8 +239,6 @@ Els usuaris dels espais es comportaran de forma respectuosa amb la vegetació, e
 7 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 8 -->
@@ -282,8 +270,6 @@ Està prohibit l’abandó d’animals domèstics, també, dins l’àmbit dels 
 8 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 9 -->
@@ -309,8 +295,6 @@ Resta prohibida, a la totalitat de l’àmbit de la Vall del Brugent, així com 
 9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 10 -->
@@ -346,8 +330,6 @@ No es pot circular a una velocitat superior als 30km/h.
 10 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 11 -->
@@ -379,8 +361,6 @@ Els residus hauran de ser dipositats en els contenidors corresponents, segons  c
 11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 12 -->
@@ -414,8 +394,6 @@ Per tot això, la pràctica del descens de barrancs, canyons i engorjats queda s
 12 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 13 -->
@@ -457,8 +435,6 @@ Tots els usuaris de la Vall del riu Brugent comparteixen el dret del seu gaudi i
 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 14 -->
@@ -498,8 +474,6 @@ o soterrar-los.  El material higiènic es recollirà i no es podrà soterrar.
 14 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 15 -->
@@ -537,8 +511,6 @@ L'increment de l'erosió i la pèrdua de qualitat dels sòls.
 15 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 16 -->
@@ -580,8 +552,6 @@ Tret que la legislació sectorial prevegi una altra cosa, les multes per infracc
 16 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 17 -->
@@ -611,8 +581,6 @@ Atès que una bona part de les prohibicions i infraccions contingudes en aquesta
 17 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 18 -->
@@ -642,8 +610,6 @@ La present Ordenança entrarà en vigor el següent dia hàbil al de la publicac
 18 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 19 -->
@@ -680,8 +646,6 @@ La principal amenaça actual per a la conservació del cranc de riu ibèric és 
 20 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 21 -->
@@ -693,8 +657,6 @@ fong, tot i que els pot provocar danys importants o fins i tot la mort en situac
 21 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 22 -->
@@ -714,8 +676,6 @@ Dins el terme del municipi de Capafonts tenim varis indrets emblemàtics al resp
 22 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 23 -->
@@ -757,8 +717,6 @@ Abans d’emprendre qualsevol activitat de caire esportiu i/o lúdic a la muntan
 23 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 24 -->
@@ -776,8 +734,6 @@ Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 24 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 25 -->
@@ -801,8 +757,6 @@ Es tracta també de fer viables els interessos dels propis esportistes federats 
 25 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 26 -->
@@ -838,8 +792,6 @@ Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 26 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 27 -->
@@ -887,8 +839,6 @@ Abans d’emprendre qualsevol activitat de caire esportiu a la muntanya, cal:
 27 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Carlota Vidal-Folch Torres - DNI ** (SIG) el dia 01/07/2022 a les 13:17:28
 ```
 
 <!-- pàgina 28 -->

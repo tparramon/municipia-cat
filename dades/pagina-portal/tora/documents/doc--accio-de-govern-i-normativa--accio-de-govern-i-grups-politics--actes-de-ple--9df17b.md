@@ -83,7 +83,6 @@ Tot seguit, el Sr. Alcalde passa a tractar els assumptes de l‟ordre del dia se
 
 2 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -111,7 +110,6 @@ El Sr. Alcalde diu  que això que es demana està fora de tota pràctica, això 
 
 3 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -119,7 +117,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 4 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -151,7 +148,6 @@ Vist que el document tècnic per executar l‟actuació ha tingut que ser inform
 
 5 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -189,7 +185,6 @@ L‟actuació respon a la necessitat de solucionar els problemes d‟abastament 
 
 6 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -221,7 +216,6 @@ La Sra. Mercè VALLS i QUEROL diu que necessita el consens dels altres membres d
 
 7 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -255,7 +249,6 @@ Atès tot l‟exposat, es proposa al Ple, l‟adopció dels següents **ACORDS:*
 
 8 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -304,7 +297,6 @@ _Els grups municipals de JUNTS X TORÀ I ENDAVANT TORÀ (PRIMÀRIES) sol·licite
 
 9 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -345,7 +337,6 @@ El  Sr. Felip DURAN i BLASI diu que la teulada de la capella del cementiri caldr
 
 10 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -374,7 +365,6 @@ _Moció  presentada pels  grups municipals  de  JUTNS  PER  TORÀ  I  ENDAVANT  
 
 11 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -407,7 +397,6 @@ El Sr. Alcalde diu que l‟import de 60.000 € que suposa fer la reforma als ve
 
 12 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -439,7 +428,6 @@ La resposta de les institucions de l'Estat fou la insistència en un procés de 
 
 13 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -461,7 +449,6 @@ Per  aquests  motius,  els  grups  municipals  d‟ESQUERRA  REPUBLICANA  DE  CA
 
 14 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -491,7 +478,6 @@ El Sr. Alcalde diu que es una moció que va arribar per diferents llocs , i si q
 
 15 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -511,7 +497,6 @@ Hem d‟aprofitar aquesta crisi per consolidar una transformació social de base
 
 16 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 17 -->
 
@@ -531,7 +516,6 @@ La pressió que hem viscut les dones durant aquest darrer any ha estat molt supe
 
 17 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 18 -->
 
@@ -565,7 +549,6 @@ Pagaments realitzats en el trimestre: **133.130,81 euros** Factures pendents de 
 
 18 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 19 -->
 
@@ -579,7 +562,6 @@ El període mig de pagament 4r trimestre 2020: **11,33 dies**
 
 19 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 20 -->
 
@@ -595,7 +577,6 @@ De conformitat amb el que estableix l‟article 42 del Reglament d'Organització
 
 19 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 21 -->
 
@@ -635,7 +616,6 @@ La  Sra.  Laia  CEREROLS  i  SALA,  regidora  del  grup  municipal  de  Junts  p
 
 20 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 22 -->
 
@@ -673,7 +653,6 @@ La Sra. Secretaria li diu que les meses de contractació estan formades per un 1
 
 21 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 23 -->
 
@@ -717,7 +696,6 @@ I una altra persona va a un metge privat i truca al CAP per demanar que li facin
 
 22 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 24 -->
 
@@ -761,7 +739,6 @@ La Sra. Montserrat MIRÓ FOIX, regidora del grup municipal d‟Endavant Torà- P
 
 23 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 25 -->
 
@@ -775,5 +752,4 @@ Acaben les intervencions del públic essent les 22:45h
 
 24 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

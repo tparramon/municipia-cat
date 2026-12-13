@@ -66,11 +66,9 @@ En desenvolupament d'aquesta previsió es confereix al director o directora del 
 Per tot l'exposat, ambdues parts convenen la subscripció d’aquest conveni de col·laboració, d'acord amb els següents: 
 
 
-Doc.original signat per: ROSENDO ROIG NADAL 04/05/2021, Juli Gendrau Farguell 04/05/2021 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la integritat d'aquest document a l'adreça web csv.gencat.cat Original electrònic / Còpia electrònica autèntica CODI SEGUR DE VERIFICACIÓ 
 
-`*0Q189L1URK49WHUP4Z1ZEIHLRGFA7SKT*` 0Q189L1URK49WHUP4Z1ZEIHLRGFA7SKT 
 
 Data creació còpia: 06/05/2021 07:47:34 Data caducitat còpia: 06/05/2024 00:00:00 Pàgina 2 de 5
 
@@ -105,7 +103,6 @@ D'acord amb allò que preveu l’article 12.1.e) del Decret 53/2015, de 14 d’a
 3 
 
 
-Doc.original signat per: ROSENDO ROIG NADAL 04/05/2021, Juli Gendrau Farguell 04/05/2021 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la integritat d'aquest document a l'adreça web csv.gencat.cat Data creació còpia: Original electrònic / Còpia electrònica autèntica 06/05/2021 07:47:34 CODI SEGUR DE VERIFICACIÓ Data caducitat còpia: 06/05/2024 00:00:00 `*0Q189L1URK49WHUP4Z1ZEIHLRGFA7SKT*` Pàgina 3 de 5 
 
@@ -151,11 +148,9 @@ A més, el present conveni es podrà extingir:
 a) Per acord unànime de les parts signants. 
 
 
-Doc.original signat per: ROSENDO ROIG NADAL 04/05/2021, Juli Gendrau Farguell 04/05/2021 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la integritat d'aquest document a l'adreça web csv.gencat.cat Data creació còpia: Original electrònic / Còpia electrònica autèntica 06/05/2021 07:47:34 CODI SEGUR DE VERIFICACIÓ Data caducitat còpia: 06/05/2024 00:00:00 `*0Q189L1URK49WHUP4Z1ZEIHLRGFA7SKT*` Pàgina 4 de 5 
 
-`*0Q189L1URK49WHUP4Z1ZEIHLRGFA7SKT*` 0Q189L1URK49WHUP4Z1ZEIHLRGFA7SKT
 
 <!-- pàgina 5 -->
 
@@ -187,9 +182,7 @@ El conseller d’Interior i president del Servei Català de Trànsit
 Per autorització de 22 de setembre de 2020 Juli Gendrau i Farguell                                              Rosendo Roig i Nadal Director del Servei Català de Trànsit Alcalde 
 
 
-Doc.original signat per: ROSENDO ROIG NADAL 04/05/2021, Juli Gendrau Farguell 04/05/2021 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la integritat d'aquest document a l'adreça web csv.gencat.cat Data creació còpia: Original electrònic / Còpia electrònica autèntica 06/05/2021 07:47:34 CODI SEGUR DE VERIFICACIÓ Data caducitat còpia: 06/05/2024 00:00:00 `*0Q189L1URK49WHUP4Z1ZEIHLRGFA7SKT*` Pàgina 5 de 5 
 
-`*0Q189L1URK49WHUP4Z1ZEIHLRGFA7SKT*` 0Q189L1URK49WHUP4Z1ZEIHLRGFA7SKT
 

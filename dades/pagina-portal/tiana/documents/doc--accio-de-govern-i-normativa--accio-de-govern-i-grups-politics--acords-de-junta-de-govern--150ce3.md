@@ -46,7 +46,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL291123 
 
 **<mark>15.- EXPEDIENT 2184/2023. DEVOLUCIÓ DE GARANTIA 16.- EXPEDIENT 1526/2022. DEVOLUCIÓ D'INGRESSOS 17.- EXPEDIENT 2364/2023. MEDI AMBIENT - SOL·LICITUD DE DEVOLUCIÓ DE GARANTIA PER TALA D'ARBRES</mark>** 
 
@@ -84,7 +83,6 @@ JGL291123
 
 <!-- pàgina 3 -->
 
-JGL291123 
 
 ## **<mark>Antecedents de fet</mark>** 
 
@@ -118,7 +116,6 @@ JGL291123
 
 <!-- pàgina 4 -->
 
-JGL291123 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures: 220230010414.</mark> 
 
@@ -154,7 +151,6 @@ JGL291123
 
 <!-- pàgina 5 -->
 
-JGL291123 
 
 **<mark>Segon.</mark>** <mark>Autoritzar i disposar una despesa per import de 6.453,87 euros (Preu: 6.453,87 euros + 21% d’IVA: 1.355,31 euros), a favor de MASSACHS OBRES I PAISATGES, S.L.U. amb CIF B17245093, amb càrrec a l’aplicació pressupostària despesa</mark> _<mark>1530-63100 MILLORA DE CAMINS MUNICIPALS</mark>_ <mark>de l’exercici vigent.</mark> 
 
@@ -194,7 +190,6 @@ JGL291123
 
 <!-- pàgina 6 -->
 
-JGL291123 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte menor per a la contractació de dos controladors d'accés a la Festa de Cap d'any 2023 , a favor de, PROTECTA CONTROL 2005 S.L per un import de 653,40 euros, de conformitat amb l’oferta presentada per registre en 2023-E-RC-4544 i en data 14/11/2023 .</mark> 
 
@@ -230,7 +225,6 @@ JGL291123
 
 <!-- pàgina 7 -->
 
-JGL291123 
 
 <mark>durada no sigui superior a quatre anys.</mark> 
 
@@ -272,7 +266,6 @@ JGL291123
 
 <!-- pàgina 8 -->
 
-JGL291123 
 
 <mark>aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 , de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -310,7 +303,6 @@ JGL291123
 
 <!-- pàgina 9 -->
 
-JGL291123 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -344,7 +336,6 @@ JGL291123
 
 <!-- pàgina 10 -->
 
-JGL291123 
 
 <mark>d'acord amb l'informe  favorable d'intervenció.</mark> 
 
@@ -380,7 +371,6 @@ JGL291123
 
 <!-- pàgina 11 -->
 
-JGL291123 
 
 <mark>respondre de les obres de reforma d’un habitatge unifamiliar aïllat al Camí Can Garra, per import de 1.122€ euros. (Exp. 1183/2019)</mark> 
 
@@ -414,7 +404,6 @@ JGL291123
 
 <!-- pàgina 12 -->
 
-JGL291123 
 
 <mark>l’import, sense tenir en compte la bonificació del 55% acordada per la Junta de Govern Local en sessió del dia 1 de juny de 2022.</mark> 
 
@@ -443,7 +432,6 @@ JGL291123
 
 <!-- pàgina 13 -->
 
-JGL291123 
 
 |COGNOMS I NOM|LLIBRES<br>TEXT/TABLET|QUOTA<br>MATERIAL|QUOTA<br>DIGITAL|TOTAL|%|AJUT<br>MUNICIPAL|
 |---|---|---|---|---|---|---|
@@ -490,7 +478,6 @@ _<mark>Qualificació del sòl: Clau 20a/10 ZONA D’EDIFICACIÓ AÏLLADA (subzon
 
 <!-- pàgina 14 -->
 
-JGL291123 
 
 _<mark>Normativa aplicable: NNUU PGM</mark>_ 
 
@@ -530,7 +517,6 @@ _<mark>PREVI A L’INICI DE LES OBRES CALDRÀ PRESENTAR DAVANT L'AJUNTAMENT, JUN
 
 <!-- pàgina 15 -->
 
-JGL291123 
 
 ## **<mark>20.- EXPEDIENT 2964/2023. LLICÈNCIA URBANÍSTICA</mark>** 
 
@@ -550,7 +536,6 @@ _<mark>- Ordenança de Paisatge Urbà ES COMPLEIX - ORDENANÇA METROPOLITANA DE 
 
 <!-- pàgina 16 -->
 
-JGL291123 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant les liquidacions adjuntes.</mark> 
 
@@ -624,7 +609,6 @@ JGL291123
 
 <!-- pàgina 18 -->
 
-JGL291123 
 
 <mark>que s’informa favorablement la formalització del contracte basat en l’acord marc amb la mercantil ETECNIC MOVILIDAD, S.R.L.</mark> 
 
@@ -652,7 +636,6 @@ JGL291123
 
 <!-- pàgina 19 -->
 
-JGL291123 
 
 ## **<mark>PASSATGE MORAGAS (LOCAL 1) DEL MUNICIPI DE TIANA</mark>** 
 
@@ -671,7 +654,6 @@ JGL291123
 
 <!-- pàgina 20 -->
 
-JGL291123 
 
 ## **<mark>ACORDA</mark>** 
 
@@ -705,7 +687,6 @@ JGL291123
 
 <!-- pàgina 21 -->
 
-JGL291123 
 
 
 <mark>2.- Autoritzar i disposar un primer pagament del 50% del total de la subvenció que es farà efectiu amb càrrec a l’aplicació pressupostària 3410 48920 “Subvencions Clubs Esportius”.</mark> 
@@ -738,7 +719,6 @@ JGL291123
 
 <!-- pàgina 22 -->
 
-JGL291123 
 
 <mark>Tiana de data 31 de gener de 2023.</mark> 
 
@@ -772,7 +752,6 @@ JGL291123
 
 <!-- pàgina 23 -->
 
-JGL291123 
 
 <mark>ACORDA:</mark> 
 

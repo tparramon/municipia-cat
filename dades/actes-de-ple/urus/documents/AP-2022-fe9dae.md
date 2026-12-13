@@ -85,7 +85,6 @@ Tercer.- Aprovar el pagament de les dues certificacions anteriors
 
 Aprovat per 5 vots a favor (Montserrat Medalla Vila, Isidre Ravetllat Lliuret, Jordi Ginesta Puig, Joan Pla Bago, Francisco Diaz Gines) 
 
-C/ Sant Climent , 3 – 17538 URÚS (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91ajuntament@urus.cat
 
 <!-- pàgina 3 -->
 
@@ -101,7 +100,6 @@ Atès que l’Ajuntament d’Urús es compromet a modificar el pressupost, per a
 
 Atès que l’article 22 de la Llei 38/2003, de 17 de novembre, General de Subvencions, preveu com a supòsit de concessió directa de subvencions el de les previstes nominativament en els pressupostos municipals, de conformitat amb el que estableixen els convenis i en la normativa reguladora de les mateixes: “S’entén per subvenció prevista nominativament en els pressupostos generals de l’Estat aquella en què almenys la seva dotació pressupostària i beneficiari apareguin determinats en els estats de despesa del pressupost. L’objecte d’aquests subvencions ha de quedar determinat expressament en el corresponent conveni de col·laboració o resolució de concessió que, en tot cas, haurà de ser congruent amb la classificació funcional i econòmica del corresponent crèdit pressupostari.” 
 
-C/ Sant Climent , 3 – 17538 URÚS (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91ajuntament@urus.cat
 
 <!-- pàgina 4 -->
 
@@ -125,7 +123,6 @@ A la vista de tots els antecedents, es proposa al ple l’adopció dels acords s
 
 **SEGON.-** Facultar a l’alcaldessa per a la signatura de tota la documentació necessària per a la formalització de dit conveni. 
 
-C/ Sant Climent , 3 – 17538 URÚS (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91ajuntament@urus.cat
 
 <!-- pàgina 5 -->
 
@@ -157,7 +154,6 @@ Les institucions signants, degudament representades han vist la necessitat d’e
 
 És voluntat de les parts encarregar al Consell Comarcal de la Cerdanya l’execució de les feines a realitzar que tinguin relació amb el manteniment de la xarxa de senders de 
 
-C/ Sant Climent , 3 – 17538 URÚS (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91ajuntament@urus.cat
 
 <!-- pàgina 6 -->
 
@@ -221,7 +217,6 @@ En atenció als antecedents de fet i fonaments de dret exposats, es proposa al p
 
 **SEGON.** Notificar l’adopció d’aquest acord al Consell Comarcal de la Cerdanya, a l’efecte corresponent i procedir a la signatura del Conveni. 
 
-C/ Sant Climent , 3 – 17538 URÚS (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91ajuntament@urus.cat
 
 <!-- pàgina 8 -->
 
@@ -243,7 +238,6 @@ Aprovat per 5 vots a favor (Montserrat Medalla Vila, Isidre Ravetllat Lliuret, J
 
 - III. És voluntat de les parts encarregar al Consell Comarcal de la Cerdanya la gestió del procediment de licitació conjunta del contracte en les seves fases de preparació, adjudicació i formalització en nom de la resta de poders adjudicadors que en formen part. 
 
-C/ Sant Climent , 3 – 17538 URÚS (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91ajuntament@urus.cat
 
 <!-- pàgina 9 -->
 
@@ -265,7 +259,6 @@ C/ Sant Climent , 3 – 17538 URÚS (Girona).- Tel 972 89 02 10 – Fax 972 89 0
 
 - XIII. D ’acord amb l ’article 11.3.b) de la Llei 40/2015, les encomanes de gesti ó que es formalitzin amb el corresponent conveni s ’hauran de publicar al Butlletí Oficial de la Província de Girona. L’article 110.3 de la Llei 26/2010, estableix que els convenis i protocols s ’han de publicar en el Diari Oficial de la Generalitat de Catalunya i al web del Registre de convenis de col·laboració i cooperació de la Generalitat, que és accessible des del Portal de la Transparència. 5. La competència per a l ’aprovació d ’aquest Conveni correspon al Ple, atès que de conformitat amb l ’article 47.2.h) de la Llei 7/1985, de 2 d ’abril, reguladora de les bases de règim local, els acord relatius a l ’acceptació d’encàrrecs de gesti ó realitzats per d ’altres administracions requereixen de majoria absoluta del número legal de membres de la corporació. De conformitat amb l ’article 22.4 de 
 
-C/ Sant Climent , 3 – 17538 URÚS (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91ajuntament@urus.cat
 
 <!-- pàgina 10 -->
 
@@ -289,7 +282,6 @@ la mateixa Llei 7/1985 no podran ser objecte de delegació ni a la Presidència 
 
 - XVIII. La Llei 11/1966, de reserves nacionals de caça estableix en el seu article 2 que “Las Reservas Nacionales de Caza son zonas geográficamente 
 
-C/ Sant Climent , 3 – 17538 URÚS (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91ajuntament@urus.cat
 
 <!-- pàgina 11 -->
 
@@ -307,7 +299,6 @@ En atenció als antecedents de fet i fonaments de dret exposats, es proposa al p
 
 **PRIMER.** Aprovar el Conveni d’encomana de gestió per l’adjudicació agregada dels permisos de caça de la Reserva Nacional de Caça Cerdanya Alt Urgell i de la Reserva Nacional de Caça del Cadí, com a dret patrimonials de naturalesa incorporal, entre els Ajuntaments de Bellver de Cerdanya, de Ger, de Guils de Cerdanya, de Lles de Cerdanya, de Meranges, de Das, de Montellà i Martinet, de Riu de Cerdanya, d’Urús, d’Alp, l’Entitat Municipal Descentralitzada d’Aransa, l’Entitat Municipal Descentralitzada 
 
-C/ Sant Climent , 3 – 17538 URÚS (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91ajuntament@urus.cat
 
 <!-- pàgina 12 -->
 
@@ -348,7 +339,6 @@ Tot seguit es dona compte dels decrets de l’Alcaldia dictats des de la darrera
 |2022DECR000140|X2022000205|11/11/2022|DECRET APROVACIÓ DESPESES|
 
 
-C/ Sant Climent , 3 – 17538 URÚS (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91ajuntament@urus.cat
 
 <!-- pàgina 13 -->
 
@@ -364,4 +354,3 @@ L’alcalde/essa aixeca la sessió, de la qual, com a secretari/ària, estenc aq
 
 Signat electrònicament, 
 
-C/ Sant Climent , 3 – 17538 URÚS (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91ajuntament@urus.cat

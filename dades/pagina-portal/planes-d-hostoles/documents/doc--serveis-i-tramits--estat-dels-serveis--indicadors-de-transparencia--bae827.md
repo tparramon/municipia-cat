@@ -75,7 +75,6 @@ https://infoparticipa.info/maps
 
 4/8/26, 11:37 
 
-Infoparticipa 
 
 |Número|Franges d'habitants<br>~~0-500~~<br>~~501-49~~<br>~~5k-9999~~<br>~~10k-199~~<br>~~20k-49~~<br>~~+50k~~<br>Indicador|<br>Punt.|
 |---|---|---|
@@ -104,7 +103,6 @@ Infoparticipa
 
 Dades del mapa ©2026 Google, Inst. Geogr. Nacional Informeu d'un error al mapa 
 
-https://infoparticipa.info/maps 
 
 2/7
 
@@ -112,7 +110,6 @@ https://infoparticipa.info/maps
 
 4/8/26, 11:37 
 
-Infoparticipa 
 
  
 
@@ -139,7 +136,6 @@ Infoparticipa
 
  
 
-https://infoparticipa.info/maps 
 
 3/7
 
@@ -147,7 +143,6 @@ https://infoparticipa.info/maps
 
 4/8/26, 11:37 
 
-Infoparticipa 
 
 Cataluña ✔ ✘ Total % ✔ 
 
@@ -177,25 +172,21 @@ básica sobre el alcalde
 |46 )<br>ps://infoparti|~~básica sobre las~~<br>personas<br>representantes que no<br>forman parte del<br>~~2. Informació per a la participació~~<br>S’ofereixen al web l’execució de les consultes i/o de participació sobre temes actuals d’interès<br>local?<br>cipa.info/maps|<br>-<br>4/7|
 
 
-https://infoparticipa.info/maps
 
 <!-- pàgina 5 -->
 
 4/8/26, 11:37 
 
-Infoparticipa 
 
 
 <!-- Start of picture text -->
 <br>Número Indicador Indicador Cataluña ✔ ✘ Total % ✔ Punt.<br>gobierno: biografía y/o<br>S’ofereixen al web informació sobre altres mecanismes o ens de participació: consells territo-<br>47 ) currículum? (No se <br>rials, consells de ciutat, consells sectorials?<br>contabilizará en los<br>casos en que no haya<br>-<br>48 ) S’ofereix al web la Carta de Serveis i els compromisos davant la ciutadania?<br>oposición) Ajuntaments 2024<br>Es proporcionen al web instruments per presentar queixes, suggeriments o felicitacions sobre el7.- ¿Se publican las ✔ : 1 Data de creació: 19/03/20251 0 1 100.00%<br>-<br>49 )<br>funcionament de la institució, així com un canal de bústia ètica?retribuciones y/o Data de tancament: 19/03/2025<br>indemnizaciones<br>mensuales o anuales<br>50 ) Es proporcionen al web els resultats de la gestió de les queixes o suggeriments presentades? <br>de los cargos electos Ens avaluada:<br>(gobierno yPlanes d´Hostoles, Les  <br>51 ) Es facilita el dret d’accés a la informació pública?oposición)? <br>Qualif i cació:<br>8.- ¿Se publican las ✔ : 1 1 0 1 100.00%<br>52 ) S'informa periòdicament de totes les peticions rebudes i les resolucions emeses referides a lesdeclaraciones de 46 / 52   <br>sol•licituds de dret d'accés?<br>actividades y bienes Percentatge:<br>de los cargos electos 88,46 %<br>(gobierno y<br>oposición)?   www.lesplanes.cat<br>Població: 1756 Homes: 880 Dones: 876<br>9.- ¿Se publica la ✔ : 1 1 0 1 100.00%<br>Ens liderada per: Hombre<br>agenda institucional<br>Sello Infoparticipa: Sí  <br>del Alcalde o<br>Partit: 2024-ESTIMEM LES PLANES (ELPH)<br>alcaldesa?<br>Co alició:<br>10.- ¿Se publican en la ✔ : 1 1 0 1 100.00%<br>web los datos de<br>contacto de los y las<br>miembros del gobierno<br>1.- Transparència de la Corporació<br>(correo electrónico y/o<br>redes sociales y/o<br>página web y/o<br>teléfono...)?<br>« Previous 1 2 3 4 5 6 Next »<br> Sobre Infoparticipa<br>2. Informació per a la participació<br>És un producte del grup de recerca ComSET del Departament de Pu-<br>blicitat, Relacions Públiques i Comunicació Audiovisual de la UAB en<br>col·laboració amb l’Associació Infoparticipa.<br><br>https://infoparticipa.info/maps 5/7<br><!-- End of picture text -->
 
-https://infoparticipa.info/maps
 
 <!-- pàgina 6 -->
 
 4/8/26, 11:37 
 
-Infoparticipa 
 
  
 
@@ -205,7 +196,6 @@ Infoparticipa
 <!-- Start of picture text -->
  Enllaços<br>  Avís Legal<br>  Política de Privadesa<br> Universitat Autònoma de Barcelona<br>Ajuntaments 2024<br> Facultat de Ciències de la Comunicació, Edifici I. Carrer de la Vinya<br>Data de creació: 19/03/2025<br>s/n<br>Data de tancament: 19/03/2025<br> 08193 Bellaterra (Barcelona)<br> Associació Infoparticipa<br>Ens avaluada:<br> Carrer Llull, 1<br>Planes d´Hostoles, Les  <br> 08005 Barcelona<br>Qualificació:<br>46 / 52  <br> Contacte<br>Percentatge:<br> +34 624 556 407<br>88,46 %<br> Marta.corcoy@uab.cat<br>  www.lesplanes.cat<br> ainfoparticipa@gmail.com<br>Població: 1756 Homes: 880 Dones: 876<br>Ens liderada per: Hombre<br>Ents promotors<br>Sello Infoparticipa: Sí  <br>Partit: 2024-ESTIMEM LES PLANES (ELPH)<br>Coalició:<br>1.- Transparència de la Corporació<br>Ent col·laborador<br>2. Informació per a la participació<br>© 2026 Infoparticipa · Tots els drets reservats<br><!-- End of picture text -->
 
-https://infoparticipa.info/maps 
 
 6/7
 
@@ -213,7 +203,6 @@ https://infoparticipa.info/maps
 
 4/8/26, 11:37 
 
-Infoparticipa 
 
  
 
@@ -223,7 +212,6 @@ Infoparticipa
 <!-- Start of picture text -->
 Ajuntaments 2024<br>Data de creació: 19/03/2025<br>Data de tancament: 19/03/2025<br>Ens avaluada:<br>Planes d´Hostoles, Les  <br>Qualificació:<br>46 / 52  <br>Percentatge:<br>88,46 %<br>  www.lesplanes.cat<br>Població: 1756 Homes: 880 Dones: 876<br>Ens liderada per: Hombre<br>Sello Infoparticipa: Sí  <br>Partit: 2024-ESTIMEM LES PLANES (ELPH)<br>Coalició:<br>1.- Transparència de la Corporació<br>2. Informació per a la participació<br><!-- End of picture text -->
 
-https://infoparticipa.info/maps 
 
 7/7
 

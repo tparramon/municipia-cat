@@ -135,7 +135,6 @@ Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 7
 Consell Comarcal
 
 sr
-del Ripollès La
 
 Cullera de 1450 mm
 Forquilla hidràulica
@@ -202,15 +201,10 @@ l'ús de la màquina minicarregdora d'acord amb el preu públic aprovat en cada 
 
 Per part de l'Ajuntament de Molló:
 
-Consell Comarcal del Ripollès - NIF: P6/00004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 70 26 54 : ccripolles Oripolles.cat
 
 <!-- pàgina 4 -->
 
-Consell Comarcal
 
-sr
-del Ripollès La
 
 - — L'Ajuntament que faci ús de la màquina minicarregadora haurà de retornar el vehicle
 amb el dipòsit ple.
@@ -265,15 +259,10 @@ Setè.- Modificació del conveni
 Qualsevol modificació del conveni haurà de ser aprovada per ambdues parts, per escrit, i els
 documents resultants s'afegiran com annexos a aquest conveni.
 
-Consell Comarcal del Ripollès - NIF: P6/00004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 70 26 54 : ccripolles Oripolles.cat
 
 <!-- pàgina 5 -->
 
-Consell Comarcal
 
-sr
-del Ripollès La
 
 Vuitè.- Causes de resolució
 Seran causes de resolució d'aquest conveni, les seguents:
@@ -326,15 +315,10 @@ Desè.- En un primer moment, les parts es comprometen a resoldre de forma amisto
 possibles controvèrsies que es puguin originar en la interpretació o aplicació d'aquest Conveni.
 En el supòsit de divergències en l'aplicació o interpretació del conveni que no puguin resoldre's
 
-Consell Comarcal del Ripollès - NIF: P6/00004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 70 26 54 : ccripolles Oripolles.cat
 
 <!-- pàgina 6 -->
 
-Consell Comarcal
 
-sr
-del Ripollès La
 
 de comú acord, serà l'ordre jurisdiccional contenciós administratiu el competent per a la seva
 resolució.
@@ -343,5 +327,3 @@ Pel Consell Comarcal del Ripollès Per l'Ajuntament de Molló
 Amadeu Rosell i Martí Josep Coma i Guitart
 President Alcalde
 
-Consell Comarcal del Ripollès - NIF: P6/00004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 70 26 54 : ccripolles Oripolles.cat

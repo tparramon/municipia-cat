@@ -39,7 +39,6 @@ _Ajuntament d'Alpens_ Serveis Generals **Secretari/ària - Interventor/a (i tres
 
 _Ajuntament d'Alpens_ Serveis Generals **Secretari/ària - Interventor/a (i tresoreria) SG01** 
 
-<mark>L-0</mark> 
 
 
 ## <mark>C</mark> **FUNCIONS GENÈRIQUES DEL LLOC** 
@@ -82,7 +81,6 @@ La funció d'assessorament legal preceptiu comprèn:
 
 _Ajuntament d'Alpens_ Serveis Generals **Secretari/ària - Interventor/a (i tresoreria)** 
 
-<mark>L-0</mark> 
 
 **SG01** 
 
@@ -125,7 +123,6 @@ La funció de comptabilitat, la qual comprèn:
 
 _Ajuntament d'Alpens_ Serveis Generals **Secretari/ària - Interventor/a (i tresoreria)** 
 
-<mark>L-0</mark> 
 
 **SG01** 
 
@@ -172,7 +169,6 @@ Elaborar i acreditar el període mig de pagament a proveïdors de l'Entitat loca
 
 _Ajuntament d'Alpens_ Serveis Generals **Secretari/ària - Interventor/a (i tresoreria)** 
 
-<mark>L-0</mark> 
 
 **SG01** 
 
@@ -197,7 +193,6 @@ I totes aquelles de caràcter similar que li siguin atribuïdes.
 
 _Ajuntament d'Alpens_ Serveis Generals **Secretari/ària - Interventor/a (i tresoreria) SG01** 
 
-<mark>L-0</mark> 
 
 
 ## <mark>E</mark> **PROVISIÓ DEL LLOC** 
@@ -229,7 +224,6 @@ _Ajuntament d'Alpens_ Serveis Generals **Secretari/ària - Interventor/a (i tres
 _Ajuntament d'Alpens_ Serveis Generals **Administratiu/va Serveis Generals SG02** 
 
 
-<mark>L-0</mark> 
 
 # **<mark>F</mark> ITXA** **<mark>D</mark> ESCRIPTIVA DEL** **<mark>L</mark> LOC DE** **<mark>T</mark> REBALL** 
 
@@ -247,7 +241,6 @@ _Ajuntament d'Alpens_ Serveis Generals **Administratiu/va Serveis Generals SG02*
 
 _Ajuntament d'Alpens_ Serveis Generals **Administratiu/va Serveis Generals SG02** 
 
-<mark>L-0</mark> 
 
 
 ## <mark>C</mark> **FUNCIONS GENÈRIQUES DEL LLOC** 
@@ -292,7 +285,6 @@ Preparar la documentació censal i electoral.
 
 _Ajuntament d'Alpens_ Serveis Generals **Administratiu/va Serveis Generals** 
 
-<mark>L-0</mark> 
 
 **SG02** 
 
@@ -325,7 +317,6 @@ I, en general, totes aquelles de caràcter similar que li siguin atribuïdes.
 
 _Ajuntament d'Alpens_ Serveis Generals **Administratiu/va Serveis Generals** 
 
-<mark>L-0</mark> 
 
 **SG02** 
 
@@ -359,7 +350,6 @@ _Ajuntament d'Alpens_ Serveis Generals **Administratiu/va Serveis Generals**
 _Ajuntament d'Alpens_ Serveis Generals **Administratiu/iva Serveis Generals SG03** 
 
 
-<mark>L-0</mark> 
 
 # **<mark>F</mark> ITXA** **<mark>D</mark> ESCRIPTIVA DEL** **<mark>L</mark> LOC DE** **<mark>T</mark> REBALL** 
 
@@ -377,7 +367,6 @@ _Ajuntament d'Alpens_ Serveis Generals **Administratiu/iva Serveis Generals SG03
 
 _Ajuntament d'Alpens_ Serveis Generals **Administratiu/iva Serveis Generals SG03** 
 
-<mark>L-0</mark> 
 
 
 ## <mark>C</mark> **FUNCIONS GENÈRIQUES DEL LLOC** 
@@ -418,7 +407,6 @@ I, en general, totes aquelles de caràcter similar que li siguin atribuïdes.
 
 _Ajuntament d'Alpens_ Serveis Generals **Administratiu/iva Serveis Generals SG03** 
 
-<mark>L-0</mark> 
 
 
 ## <mark>E</mark> **PROVISIÓ DEL LLOC** 
@@ -450,7 +438,6 @@ _Ajuntament d'Alpens_ Serveis Generals **Administratiu/iva Serveis Generals SG03
 _Ajuntament d'Alpens_ Serveis Generals **Administratiu/iva Serveis Generals SG04** 
 
 
-<mark>L-0</mark> 
 
 # **<mark>F</mark> ITXA** **<mark>D</mark> ESCRIPTIVA DEL** **<mark>L</mark> LOC DE** **<mark>T</mark> REBALL** 
 
@@ -466,7 +453,6 @@ _Ajuntament d'Alpens_ Serveis Generals **Administratiu/iva Serveis Generals SG04
 
 _Ajuntament d'Alpens_ Serveis Generals **Administratiu/iva Serveis Generals SG04** 
 
-<mark>L-0</mark> 
 
 
 ## <mark>C</mark> **FUNCIONS GENÈRIQUES DEL LLOC** 
@@ -511,7 +497,6 @@ Preparar la documentació censal i electoral.
 
 _Ajuntament d'Alpens_ Serveis Generals **Administratiu/iva Serveis Generals** 
 
-<mark>L-0</mark> 
 
 **SG04** 
 
@@ -544,7 +529,6 @@ I, en general, totes aquelles de caràcter similar que li siguin atribuïdes.
 
 _Ajuntament d'Alpens_ Serveis Generals **Administratiu/iva Serveis Generals SG04** 
 
-<mark>L-0</mark> 
 
 
 ## <mark>E</mark> **PROVISIÓ DEL LLOC** 
@@ -575,7 +559,6 @@ _Ajuntament d'Alpens_ Serveis Generals **Administratiu/iva Serveis Generals SG04
 
 _Ajuntament d'Alpens_ Serveis a les Persones **Dinamitzador/a gent gran SP01** 
 
-<mark>L-0</mark> 
 
 
 # **<mark>F</mark> ITXA** **<mark>D</mark> ESCRIPTIVA DEL** **<mark>L</mark> LOC DE** **<mark>T</mark> REBALL** 
@@ -592,7 +575,6 @@ _Ajuntament d'Alpens_ Serveis a les Persones **Dinamitzador/a gent gran SP01**
 
 _Ajuntament d'Alpens_ Serveis a les Persones **Dinamitzador/a gent gran** 
 
-<mark>L-0</mark> 
 
 **SP01** 
 
@@ -635,7 +617,6 @@ I, en general, totes aquelles de caràcter similar que li siguin atribuïdes.
 
 _Ajuntament d'Alpens_ Serveis a les Persones **Dinamitzador/a gent gran** 
 
-<mark>L-0</mark> 
 
 **SP01** 
 
@@ -677,7 +658,6 @@ Seguretat i salut laboral
 _Ajuntament d'Alpens_ Serveis Territorials **Operari/ària mateniment ST01** 
 
 
-<mark>L-0</mark> 
 
 # **<mark>F</mark> ITXA** **<mark>D</mark> ESCRIPTIVA DEL** **<mark>L</mark> LOC DE** **<mark>T</mark> REBALL** 
 
@@ -693,7 +673,6 @@ _Ajuntament d'Alpens_ Serveis Territorials **Operari/ària mateniment ST01**
 
 _Ajuntament d'Alpens_ Serveis Territorials **Operari/ària mateniment ST01** 
 
-<mark>L-0</mark> 
 
 
 ## <mark>C</mark> **FUNCIONS GENÈRIQUES DEL LLOC** 
@@ -729,7 +708,6 @@ I, en general, totes aquelles de caràcter similar que li siguin atribuïdes.
 _Ajuntament d'Alpens_ Serveis Territorials **Operari/ària mateniment ST01** 
 
 
-<mark>L-0</mark> 
 
 ## <mark>E</mark> **PROVISIÓ DEL LLOC** 
 

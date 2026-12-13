@@ -91,11 +91,8 @@ Pàgina 1 de 6
 
 <!-- pàgina 2 -->
 
-IN Generalitat
 
-XU de Catalunya
 
-hm d
 
 GENERALITAT DE CATALUNYA
 
@@ -162,20 +159,14 @@ vveb csv.gencat. cat fins al 07/02/2029
 
 Original electrònic / Còpia electrònica autèntica
 
-CODI SEGUR DE VERIFICACIÓ
 
-Data creació còpia:
 07/02/2026 18:14:15
 
-Pàgina 2 de 6
 
 <!-- pàgina 3 -->
 
-IN Generalitat
 
-XU de Catalunya
 
-hm d
 
 GENERALITAT DE CATALUNYA
 
@@ -238,20 +229,14 @@ vveb csv.gencat. cat fins al 07/02/2029
 
 Original electrònic / Còpia electrònica autèntica
 
-CODI SEGUR DE VERIFICACIÓ
 
-Data creació còpia:
 07/02/2026 18:14:15
 
-Pàgina 3 de 6
 
 <!-- pàgina 4 -->
 
-IN Generalitat
 
-XU de Catalunya
 
-hm d
 
 GENERALITAT DE CATALUNYA
 
@@ -318,20 +303,14 @@ vveb csv.gencat. cat fins al 07/02/2029
 
 Original electrònic / Còpia electrònica autèntica
 
-CODI SEGUR DE VERIFICACIÓ
 
-Data creació còpia:
 07/02/2026 18:14:15
 
-Pàgina 4 de 6
 
 <!-- pàgina 5 -->
 
-IN Generalitat
 
-XU de Catalunya
 
-hm d
 
 GENERALITAT DE CATALUNYA
 
@@ -398,12 +377,9 @@ vveb csv.gencat. cat fins al 07/02/2029
 
 Original electrònic / Còpia electrònica autèntica
 
-CODI SEGUR DE VERIFICACIÓ
 
-Data creació còpia:
 07/02/2026 18:14:15
 
-Pàgina 5 de 6
 
 <!-- pàgina 6 -->
 
@@ -414,7 +390,6 @@ GENERALITAT DE CATALUNYA
 
 vy
 
-hm d
 
 Generalitat de Catalunya
 Departament d'Interior
@@ -457,5 +432,3 @@ Tomàs Carrión Bemal Original electrònic / Còpia electrònica autèntica 07/0
 
 29/10/2025
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 6 de 6

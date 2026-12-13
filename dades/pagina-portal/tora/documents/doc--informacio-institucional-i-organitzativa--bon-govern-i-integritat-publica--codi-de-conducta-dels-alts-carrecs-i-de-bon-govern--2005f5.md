@@ -86,7 +86,6 @@ _Les persones subjectes a l’àmbit d’aplicació d’aquest codi han d’actu
 
 - **_Participació:_** _facilitar mecanismes de participació amb tots els sectors socials del municipi, i tenir en consideració les seves aportacions en l’adopció i la presa de decisions, així com en la introducció de mecanismes d’avaluació dels serveis i les polítiques públiques._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -116,7 +115,6 @@ _Existeix_ **_conflicte d’interessos_** _quan concorren interessos públics i 
 
 _Davant d’aquestes situacions, les persones subjectes a l’àmbit d’aplicació d’aquest codi han de seguir els principis següents:_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -138,7 +136,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 - **_Proporcionar tota la informació_** _derivada de les actuacions en l’exercici de les seves funcions i competències, mantenint únicament el secret o la reserva en els casos en què la_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -176,7 +173,6 @@ _El règim sancionador aplicable als alts càrrecs, en cas d’incompliment de l
 
 # **_8. Aprovació, vigència i revisió del codi_** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -188,5 +184,4 @@ Torà, 19 de juliol de 2017.
 
 La secretària interventora acctal. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

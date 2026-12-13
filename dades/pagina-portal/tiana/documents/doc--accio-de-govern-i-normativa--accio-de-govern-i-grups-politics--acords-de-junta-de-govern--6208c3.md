@@ -48,7 +48,6 @@ JGL150223
 
 <!-- pàgina 2 -->
 
-JGL150223 
 
 **<mark>8.-EXPEDIENT 357/2023. RELACIÓ DE FACTURES. 9.-EXPEDIENT 318/2023. AUTORITZACIÓ DE PAGAMENTS A JUSTIFICAR</mark>** 
 
@@ -78,7 +77,6 @@ JGL150223
 
 <!-- pàgina 3 -->
 
-JGL150223 
 
 <mark>Comprovat el quòrum exigible, i l’assistència del President i la secretària, l’Alcalde declara constituïda vàlidament la Junta de Govern Local i es procedeix a tractar els assumptes previstos a l’ordre del dia.</mark> 
 
@@ -106,7 +104,6 @@ JGL150223
 
 <!-- pàgina 4 -->
 
-JGL150223 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -138,7 +135,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents amb 
 
 <!-- pàgina 5 -->
 
-JGL150223 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -164,7 +160,6 @@ JGL150223
 
 <!-- pàgina 6 -->
 
-JGL150223 
 
 # **<mark>5.-EXPEDIENT 287/2023. PROPOSTA DE DESPESA DISSENY LLIBRET ESCOLAR</mark>** 
 
@@ -194,7 +189,6 @@ JGL150223
 
 <!-- pàgina 7 -->
 
-JGL150223 
 
 **<mark>Segon.</mark>** <mark>Autoritzar i disposar una despesa per import de 580,80 (Preu: 480,00 + 21% d’IVA: 100,80 euros), a favor de J. S. S. amb NIF xxx9990xx, amb càrrec a l’aplicació pressupostària de despesa</mark> _<mark>9240-22602 Comunicació Institucional</mark>_ <mark>de l’exercici vigent.</mark> 
 
@@ -228,7 +222,6 @@ JGL150223
 
 <!-- pàgina 8 -->
 
-JGL150223 
 
 <mark>administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -258,7 +251,6 @@ JGL150223
 
 <!-- pàgina 9 -->
 
-JGL150223 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -286,7 +278,6 @@ JGL150223
 
 <!-- pàgina 10 -->
 
-JGL150223 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -320,7 +311,6 @@ JGL150223
 
 <!-- pàgina 11 -->
 
-JGL150223 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -346,7 +336,6 @@ JGL150223
 
 <!-- pàgina 12 -->
 
-JGL150223 
 
 **<mark>11.- EXPEDIENT 193/2023. DESPESA REDACCIÓ DELS PLECS TÈCNICS D’OBRES DE RESTAURACIÓ I MILLORA A LA RIERA D'EN FONT.</mark>** 
 
@@ -376,7 +365,6 @@ JGL150223
 
 <!-- pàgina 13 -->
 
-JGL150223 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte menor per la contractació del servei de redacció dels plecs tècnics d’obres de restauració i millora a la Riera d'en Font, MCL002, a favor de SERPA Enginyeria i consultoria ambiental SL, per un import 968,0 € (800,0 € + 168,0 € d’IVA), de conformitat amb l’oferta presentada per registre en data 31/1/23 amb referència registre d’entrada 2023-E-RC-480.</mark> 
 
@@ -404,7 +392,6 @@ JGL150223
 
 <!-- pàgina 14 -->
 
-JGL150223 
 
 # **<mark>Fonaments de dret</mark>** 
 
@@ -431,7 +418,6 @@ JGL150223
 
 <!-- pàgina 15 -->
 
-JGL150223 
 
 <mark>següent als albarans i factures: 220230000079.</mark> 
 
@@ -461,7 +447,6 @@ JGL150223
 
 <!-- pàgina 16 -->
 
-JGL150223 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -493,7 +478,6 @@ JGL150223
 
 <!-- pàgina 17 -->
 
-JGL150223 
 
 # **<mark>Fonaments de dret</mark>** 
 
@@ -521,7 +505,6 @@ JGL150223
 
 <!-- pàgina 18 -->
 
-JGL150223 
 
 # **<mark>15.EXPEDIENT 309/2023. DESPESA ASSEGURANÇA RESPONSABILITAT.</mark>** 
 
@@ -553,7 +536,6 @@ JGL150223
 
 <!-- pàgina 19 -->
 
-JGL150223 
 
 <mark>euros + 163 euros d’impostos), de conformitat amb l’oferta presentada en data 2 de febrer de 2023.</mark> 
 
@@ -614,7 +596,6 @@ JGL150223
 
 <!-- pàgina 21 -->
 
-JGL150223 
 
 <mark>especials i RAEE'S Deixalleria, en base a les ofertes presentades. Vista la proposta presentada per Construcva S.L.U., en data 27 de gener de 2023, obrant a l’expedient.</mark> 
 
@@ -642,7 +623,6 @@ JGL150223
 
 <!-- pàgina 22 -->
 
-JGL150223 
 
 <mark>del pressupost vigent.</mark> 
 
@@ -674,7 +654,6 @@ JGL150223
 
 <!-- pàgina 23 -->
 
-JGL150223 
 
 <mark>administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -702,7 +681,6 @@ JGL150223
 
 <!-- pàgina 24 -->
 
-JGL150223 
 
 **<mark>20.EXPEDIENT 3468/2022: CT/SV-33/22. APROVACIÓ DE L´EXPEDIENT DE CONTRACTACIÓ DEL SERVEI DE SUPORT ADMINISTRATIU I DE GESTIÓ AL SISTEMA ESPORTIU MUNICIPAL.</mark>** 
 
@@ -725,7 +703,6 @@ JGL150223
 
 <!-- pàgina 25 -->
 
-JGL150223 
 
 <mark>Atès que, d’acord amb el disposat per l’article 159 de la LCSP, el present contracte es tramitarà pel procediment obert simplificat i d'acord amb la previsió de l'apartat sisè es seguirà la tramitació del procediment simplificat sumari.</mark> 
 
@@ -745,7 +722,6 @@ JGL150223
 
 <!-- pàgina 26 -->
 
-JGL150223 
 
 
 <mark>considerant que les despeses corresponent a les anualitats posteriors al 2023, estaran condicionades a l'existència de crèdit adequat i suficient per a finançar les obligacions derivades del contracte a l'exercici corresponent, de conformitat amb l'Ordre del Ministeri d’Hisenda 1357/2013, de 11 de juny i així s’ha fet constar al plec de clàusules administratives particulars.</mark> 
@@ -768,7 +744,6 @@ JGL150223
 
 <!-- pàgina 27 -->
 
-JGL150223 
 
 
 **<mark>Valor estimat del contracte</mark>** <mark>: 73.310,26 euros.</mark> 
@@ -805,7 +780,6 @@ JGL150223
 
 <!-- pàgina 29 -->
 
-JGL150223 
 
 
 <mark>considerant que la despesa corresponent a les anualitats posteriors al 2023, estaran condicionades a l'existència de crèdit adequat i suficient per a finançar les obligacions derivades del contracte a l'exercici corresponent, de conformitat amb l'Ordre del Ministeri d’Hisenda 1357/2013, de 11 de juny i així s’ha fet constar al plec de clàusules administratives particulars.</mark> 

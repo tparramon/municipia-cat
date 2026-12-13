@@ -167,9 +167,7 @@ Url de validació
 
 htips://simplifica diputaciolleida, es/validador/verificadorfirma.asp 2NodeAbsisini- 186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 3 -->
 
@@ -245,9 +243,7 @@ Codi Segur de Validació
 hitps://simplifica.diputaciolleida. es/validador/verificadorfirma.asp 2NodeAbsisini-186
 
 Uri de validació
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 4 -->
 

@@ -79,7 +79,6 @@ Tot seguit, efectuats els juraments/promeses, la Mesa d’edat es constitueix de
 
 La mesa queda integrada pel regidor de més edat, el Sr. Felip DURAN BLASI, que actuarà com a president i la de menor edat, la Sra. Laia CEREROLS SALA, que actuarà com a vocal. Com a secretària, hi actuarà la de la corporació, la Sra. Núria CASTELLÀ GOU. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -115,7 +114,6 @@ Seguidament la Sra. Secretària, els formula la pregunta de conformitat amb el R
 
 _"Jureu o prometeu, per la vostra consciència i honor, complir fidelment les obligacions del càrrec de Regidor de l'Ajuntament de Torà amb lleialtat al Rei, i guardar i  fer guardar  la constitució, com a norma fonamental de l’Estat,  i l’Estatut d’Autonomia de Catalunya?”_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -143,7 +141,6 @@ Seguidament el President de la mesa , el Sr. Felip Duran i Blasi, declara consti
 
 A continuació es procedeix a l’elecció de l’alcalde o alcaldessa en la forma en què assenyala l’art. 196 de la Llei orgànica del règim electoral general, mitjançant el sistema de votació secreta, és a dir, mitjançant la formulació de votació a través de paperetes que es dipositaran en la urna, sent escollit Alcalde o Alcaldessa el candidat que obtingui la majoria absoluta en la primera votació, si 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -181,7 +178,6 @@ A continuació, s’efectua la votació, per ordre alfabètic dels membres de la
 
 A continuació, el president de la mesa d’edat, a la vista dels resultats i de conformitat amb l’article 196.b de la LOREG, atès que el candidat el Sr. Magí COSCOLLOLA i ANDREU ha obtingut 6 vots, que representen la majoria absoluta dels vots dels regidores i regidores, és proclamat Alcalde electe del municipi de Torà, el regidor Sr. Magí COSCOLLOLA i ANDREU. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -213,7 +209,6 @@ Segueix els aplaudiments del públic assistent a l’acte.
 
 La secretària interventora de la corporació dóna compte de l’estat de tresoreria amb la presentació i explicació dels certificats dels extractes bancaris i de l’estat de conciliació de saldos, que estan a 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -227,5 +222,4 @@ Finalitzades totes les intervencions, aixeca la sessió, essent les 12:35h, de l
 
 Vist-i-plau La Secretària,                                                             L’Alcalde, Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

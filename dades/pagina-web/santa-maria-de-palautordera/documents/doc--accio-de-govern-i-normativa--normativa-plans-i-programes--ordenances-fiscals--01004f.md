@@ -92,7 +92,6 @@ En el cas de que es matriculin diferents membres familiars (tutors legals o germ
 
 L'obligació de pagament del preu públic regulat en aquesta ordenança neix des que es realitzi qualsevol dels serveis o activitats especificats a l’article 3. 
 
-O.F. 15 
 
 2
 
@@ -126,7 +125,6 @@ Degut a l’excepcionalitat actual causada per la pandèmia i l’obligatorietat
 
 La present Ordenança reguladora, aprovada provisionalment per la Junta de Govern celebrada el 19 de novembre de 2020, entrarà en vigor el dia següent al de publicació en el Butlletí Oficial de la Província de l’acord d’aprovació definitiva i regirà fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats continuaran vigents. 
 
-O.F. 15 
 
 3
 
@@ -136,7 +134,6 @@ El secretari, Vist i plau, L’alcalde Francesc Palau Sabater Jordi Xena i Ibà�
 
 SIGNAT ELECTRÒNICAMENT 
 
-O.F. 15 
 
 4
 

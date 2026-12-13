@@ -52,7 +52,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL080720 
 
 **12.- LICITACIÓ ADJUDICACIÓ DE L'ÚS I EXPLOTACIÓ DEL QUIOSC DEL PARC DE L'ANTIC CAMP DE FUTBOL 13.- CONVOCATÒRIA D’AJUTS EXTRAORDINARIS I URGENTS A ENTITATS CULTURALS.** 
 
@@ -82,7 +81,6 @@ Resolució de la Direcció General de l’Autonomia Personal i la Discapacitat, 
 
 <!-- pàgina 3 -->
 
-JGL080720 
 
 Resolució del Departament de Presidència de 26 de juny, de distribució definitiva del Fons de Cooperació Local 2020, un cop aprovat el pressupost de la Generalitat. 
 
@@ -109,7 +107,6 @@ Autoritzar una despesa de 3.409,78 euros a càrrec de l’aplicació pressupost�
 
 <!-- pàgina 4 -->
 
-JGL080720 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _2310-48011 “Ajuts Socials Habitatge”,_ una despesa de **420,00** euros per l'ajut de pagament deute habitatge. (Exp. 1500/20) 
 
@@ -133,7 +130,6 @@ JGL080720
 
 <!-- pàgina 5 -->
 
-JGL080720 
 
 - Aprovar, a petició de la Regidoria de Benestar Social, la liquidació corresponent a la prestació del servei de TELESASSITÈNCIA del primer trimestre 2020, concepte d'ingrés _311-02 "Taxa serveis treballadora familiar"_ , per un import _de MIL QUATRE-CENTS VUITANTA-TRES EUROS AMB TRENTA-QUANTRA CÈNTIMS (1.483,34 euros),_ d'acord amb l'informe favorable d'intervenció. (Exp. 1503/20) 
 
@@ -159,7 +155,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 6 -->
 
-JGL080720 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -191,7 +186,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 7 -->
 
-JGL080720 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -220,7 +214,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 8 -->
 
-JGL080720 
 
 - 28 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). 
 
@@ -250,7 +243,6 @@ Caldrà aportar per tal de garantir la reposició d’elements urbanístics malm
 
 <!-- pàgina 9 -->
 
-JGL080720 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 1.000 euros, s’aprova la següent liquidació: 
 
@@ -276,7 +268,6 @@ La Sra. Alcaldessa s’absté d’intervenir en aquest assumpte.
 
 <!-- pàgina 10 -->
 
-JGL080720 
 
 **- Exp. 1244/20.-** Autoritzar a XXX, per realitzar a la finca sita al Cr. Els Vessants, XXX, treballs consistents en la reforma interior de l'habitatge, segons relació. 
 
@@ -306,7 +297,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 11 -->
 
-JGL080720 
 
 **- Exp. 1258/20.-** Autoritzar a XXX, per realitzar a la finca sita a la Riera d'en Font, 62 XXX, treballs consistents en la instal·lació d'aire condicionat. 
 
@@ -340,7 +330,6 @@ _En els edificis, tant de nova planta com els ja existents, en què, mitjançant
 
 <!-- pàgina 12 -->
 
-JGL080720 
 
 # _Article 64_ 
 
@@ -368,7 +357,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 13 -->
 
-JGL080720 
 
 - **Exp. 1383/20.-** Autoritzar a XXX, per realitzar a la finca sita al Cr. Marqués de Monistrol, XXX, treballs consistents en realitzar desguas del pati i arrebossat del mur. 
 
@@ -399,7 +387,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 14 -->
 
-JGL080720 
 
 - 20 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
@@ -430,7 +417,6 @@ Condicions de la llicència:
 
 <!-- pàgina 15 -->
 
-JGL080720 
 
 - Previ a l'inici de les obres, sempre i quan es munti una bastida, caldrà presentar un assumeix de direcció visat. 
 
@@ -459,7 +445,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 16 -->
 
-JGL080720 
 
 L’autorització resta condicionada a la conformitat de la Comunitat de Propietaris en la forma legalment o estatutària establerta. 
 
@@ -493,7 +478,6 @@ _La petició de col·locació es realitzarà mitjançant sol·licitud escrita i 
 
 <!-- pàgina 17 -->
 
-JGL080720 
 
 _tècnics municipals, els quals informaran la petició, que serà resolta per l’Ajuntament._ 
 
@@ -524,7 +508,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 18 -->
 
-JGL080720 
 
 - **Exp. 1288/20.-** Autoritzar a XXX, per realitzar a la finca sita al Cr. Lleida, XXX, treballs consistents en la reparació de tanca. 
 
@@ -556,7 +539,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 19 -->
 
-JGL080720 
 
 **- Exp. 1489/20.-** Autoritzar a XXX, per realitzar a la finca sita al Cr. Santa Maria, XXX, treballs consistents en reformar el bany. 
 
@@ -586,7 +568,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 20 -->
 
-JGL080720 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -615,7 +596,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 21 -->
 
-JGL080720 
 
 Caldrà aportar una fiança de 150 euros, en concepte de gestió de residus als efectes que disposa el decret 89/2010 de 29 de juny. 
 
@@ -643,7 +623,6 @@ Exp. 1505/20
 
 <!-- pàgina 22 -->
 
-JGL080720 
 
 **6.- BASES I CONVOCATÒRIA DEL PROCÉS DE SELECCIÓ DE FUNCIONARI/FUNCIONÀRIA INTERÍ/INTERINA PER DESENVOLUPAR EL PROGRAMA TEMPORAL DE SUPORT I ASSISTÈNCIA TÈCNICA A L'ÀREA DE SERVEIS SOCIALS.** 
 
@@ -673,7 +652,6 @@ Atès que la Junta de Govern Local a la sessió celebrada el dia 5 de juny va ap
 
 <!-- pàgina 23 -->
 
-JGL080720 
 
 (COVID19) en l’àmbit d’activitats d’estiu (activitats esportives,  socials i de lleure). 
 
@@ -701,7 +679,6 @@ Als efectes de preparar la documentació que cal adjuntar a la sol·licitud de s
 
 <!-- pàgina 24 -->
 
-JGL080720 
 
 2.- Acordar la instal·lació de dos punts de recàrrega semiràpida per a vehicles elèctrics, un al Carrer Mediterrani i l’altre al Carrer Castellar, condicionant el seu subministrament i implantació a la disponibilitat de consignació pressupostària suficient i adequada, derivada de  l’obtenció de la subvenció i de les disponibilitats econòmiques i pressupostàries de l’ajuntament. 
 
@@ -729,7 +706,6 @@ Atès que la Junta de Govern Local a la sessió celebrada el dia 3 de juny de 20
 
 <!-- pàgina 25 -->
 
-JGL080720 
 
 _=”1.- Aprovar, de conformitat amb l’article 117 de la Llei 9/2017 de contractes del sector públic, l’expedient de contractació, per procediment obert simplificat, de les obres de tancament de finestres de l’escola Tiziana._ 
 
@@ -761,7 +737,6 @@ SERVICIOS EMPRESARIALES DEL MARESME S.L. 33,41 punts. SERRALLERIA MANSER S.L. 79
 
 <!-- pàgina 26 -->
 
-JGL080720 
 
 Atès que la Mesa de Contractació ha formulat proposta de classificació de les proposicions presentades, establint el següent ordre decreixent: 
 
@@ -793,7 +768,6 @@ Atès que publicada la corresponent convocatòria, s’han  presentat, un cop fi
 
 <!-- pàgina 27 -->
 
-JGL080720 
 
 - Miquel Ortilles Rosset. 
 
@@ -844,7 +818,6 @@ S’acorda:
 
 <!-- pàgina 28 -->
 
-JGL080720 
 
 - Noelia Quiles Cusiné: 27 punts + 49,84 punts = 76,84 punts. 
 
@@ -874,7 +847,6 @@ Per tot això, s’acorda:
 
 <!-- pàgina 29 -->
 
-JGL080720 
 
 3.- Publicar els criteris de concessió al Portal de la Transparència d’aquest Ajuntament, i disposar la convocatòria en la forma que s’indiqui a l’anunci a publicar a la pàgina web municipal. 
 

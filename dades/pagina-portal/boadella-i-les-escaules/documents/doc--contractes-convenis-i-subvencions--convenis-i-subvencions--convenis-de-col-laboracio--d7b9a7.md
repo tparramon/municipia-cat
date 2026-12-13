@@ -48,11 +48,9 @@ El segon, en representació de l'Ajuntament de Boadella i les Escaules, en virtu
 
 <!-- pàgina 2 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: a4f2e413-c0d2-46ae-a69a-af392ed3220d Origen: Administració Identificador document original: ES_L01081000_2021_11036277 Data d'impressió: 11/03/2021 09:47:26 Pàgina 2 de 5 
 
-REGISTRE D'ENTRADA E2021000116 
 
 SIGNATURES 1.- DAVID CHECA GARRIDO (AUT), 15/12/2020 10:45 2.- Juli Gendrau Farguell (AUT), 05/01/2021 14:34 
 
@@ -79,7 +77,6 @@ Per tot l'exposat, ambdues parts convenen la subscripció d’aquest conveni de 
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: a4f2e413-c0d2-46ae-a69a-af392ed3220d Origen: Administració Identificador document original: ES_L01081000_2021_11036277 Data d'impressió: 11/03/2021 09:47:26 Pàgina 3 de 5 
 
-REGISTRE D'ENTRADA E2021000116 
 
 AJUNTAMENT 
 
@@ -120,7 +117,6 @@ D'acord amb allò que preveu l’article 12.1.e) del Decret 53/2015, de 14 d’a
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: a4f2e413-c0d2-46ae-a69a-af392ed3220d Origen: Administració Identificador document original: ES_L01081000_2021_11036277 Data d'impressió: 11/03/2021 09:47:26 Pàgina 4 de 5 
 
-REGISTRE D'ENTRADA E2021000116 
 
 AJUNTAMENT 
 
@@ -161,11 +157,9 @@ a) Per acord unànime de les parts signants.
 
 <!-- pàgina 5 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: a4f2e413-c0d2-46ae-a69a-af392ed3220d Origen: Administració Identificador document original: ES_L01081000_2021_11036277 Data d'impressió: 11/03/2021 09:47:26 Pàgina 5 de 5 
 
-REGISTRE D'ENTRADA E2021000116 
 
 SIGNATURES 1.- DAVID CHECA GARRIDO (AUT), 15/12/2020 10:45 2.- Juli Gendrau Farguell (AUT), 05/01/2021 14:34 
 

@@ -45,7 +45,6 @@ Pàgina 1 de 26
 
 <!-- pàgina 2 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 2. Aprovació si escau, del pressupost, la plantilla orgànica i la relació dels llocs de treball per a l’exercici 2022. 
 
@@ -73,11 +72,9 @@ Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla
 
 ## **C.** **<u>Precs i preguntes.</u>** 
 
-Pàgina 2 de 26
 
 <!-- pàgina 3 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 # **A.** **<u>PART RESOLUTIVA</u>** 
 
@@ -103,11 +100,9 @@ La tramitació i aprovació del pressupost s’ha de fer de  conformitat amb els
 
 Per tot això, es **PROPOSA** l’aprovació de l’acord següent: 
 
-Pàgina 3 de 26
 
 <!-- pàgina 4 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 **PRIMER** .- Aprovar inicialment el pressupost general de l’Ajuntament per a l’exercici de 2022, el qual, resumit per capítols, és el següent: 
 
@@ -152,11 +147,9 @@ Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla
 
 Indicar que d’acord a la  Nota informativa sobre la suspensió de les regles fiscals per als exercicis de 2020 i 2021 i les conseqüències de la suspensió en els procediments previstos a l’Ordre ECF/138/2007, de 27 d’abril, sobre procediments en matèria de tutela financera dels ens locals, no hi ha obligació de complir amb la LOEPSF. 
 
-Pàgina 4 de 26
 
 <!-- pàgina 5 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 **SEGON.-** Aprovar la plantilla orgànica de personal i la relació/catàleg de llocs de treball que es Detallen al corresponents annexos. 
 
@@ -178,11 +171,9 @@ _- El Sr. Alcalde detalla el pressupost, posant especial èmfasi a la possible i
 
 Atès que l’Estatut d’Autonomia de Catalunya determina, en l’article 6, que la llengua pròpia de Catalunya és el català i que és també la llengua normalment emprada com a vehicular i d’aprenentatge en l’ensenyament. 
 
-Pàgina 5 de 26
 
 <!-- pàgina 6 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 Atès que, en el mateix sentit, la Llei 1/1998, del 7 de gener, de política lingüística, en l’article 20 defineix la llengua catalana com a llengua pròpia de Catalunya i de l’ensenyament en tots els nivells educatius. 
 
@@ -198,11 +189,9 @@ Atès que al llarg dels anys, la immersió lingüística ha fet possible l’apr
 
 Atès que els mestres i professionals del nostre sistema educatiu garanteixen i fan possible aquest model educatiu català, i són els qui han fet els esforços gràcies als quals l’escola ha mantingut tothora la seva funció de cohesió social i de convivència democràtica en un context de tensions vinculades a la crisi econòmica, reconeixem i 
 
-Pàgina 6 de 26
 
 <!-- pàgina 7 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 agraïm públicament la seva tasca i manifestem la nostra confiança en la seva professionalitat. 
 
@@ -220,11 +209,9 @@ Atès que les administracions locals són un element clau del sistema educatiu c
 
 **Tercer** . Rebutjar aquest nou atac al nervi del sistema educatiu, un atac a llengua  fet des del desconeixement absolut de la realitat educativa catalana, que  imposa 
 
-Pàgina 7 de 26
 
 <!-- pàgina 8 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 percentatges d’hores lectives de llengües quan l’escola catalana fa temps que parla d’innovació educativa i de competències transversals. Un discurs anacrònic, que només busca perpetuar la situació de minorització del català per evitar que en el futur sigui la llengua de trobada de les noves generacions de catalans i catalanes, persones d’orígens diversos, amb bagatges lingüístics distints i enriquidors, compromeses amb el present i el futur d’aquest país. 
 
@@ -244,11 +231,9 @@ _Sotmès l’assumpte a votació, el ple de l’ajuntament,_ **_APROVA_** _per u
 
 ## **4. APROVACIÓ, SI S’ESCAU, CONVENI DE COL·LABORACIÓ ENTRE EL CONSELL COMARCAL DE L’URGELL I L’AJUNTAMENT DE CIUTADILLA PER AL SERVEI DE** 
 
-Pàgina 8 de 26
 
 <!-- pàgina 9 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 ## **BORSA RURAL D’HABITATGE DE LA COMARCA DE L’URGELL I BORSA DE MEDIACIÓ PER AL LLOGUER SOCIAL DE LA COMARCA DE L’URGELL** 
 
@@ -270,11 +255,9 @@ Que el Consell Comarcal de l’Urgell amb conveni amb l’Agència de l’Habita
 
 **<mark>Primer.-</mark>** <mark>L’estatut d’autonomia de Catalunya atribueix a la Generalitat de Catalunya la competència exclusiva en matèria d’habitatge, i reconeix el dret a l’habitatge en els termes següents:</mark> _<mark>Les persones que no disposen dels recursos suficients tenen dret a accedir a un habitatge digne, per a la qual cosa els poders públics han d'establir per llei un sistema de mesures que garanteixi aquest dret, amb les condicions que determinen les lleis.</mark>_ 
 
-Pàgina 9 de 26
 
 <!-- pàgina 10 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 **<mark>Segon.-</mark>** <mark>Amb la finalitat de garantir aquest dret a l’habitatge es va promulgar la</mark> **<mark>llei 18/2007 de 28 de desembre reguladora del dret a l’habitatge</mark>** <mark>, que fa referència a les competències de les diferents administracions públiques en aquesta matèria, incorporant els principis que han de possibilitar l'exercici de les competències dels ens locals en el marc de llur autonomia i, alhora, la coordinació imprescindible de llur actuació amb els interessos supralocals.</mark> 
 
@@ -294,11 +277,9 @@ _<mark>4. Els ens locals la dimensió dels quals els dificulti l'exercici eficie
 
 _1. La Generalitat, en coordinació, si s'escau, amb les administracions locals, han d'impulsar polítiques de foment per potenciar la incorporació al mercat, preferentment de lloguer, dels habitatges buits o permanentment desocupats. Amb aquesta finalitat, han de vetllar per evitar situacions de desocupació permanent d'habitatges i han d'aprovar els programes d'inspecció corresponents._ 
 
-Pàgina 10 de 26
 
 <!-- pàgina 11 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 _2. S'han de donar garanties als propietaris dels habitatges buits o permanentment desocupats sobre el cobrament de les rendes i la reparació de desperfectes._ 
 
@@ -328,11 +309,9 @@ _b) Les determinacions d'un pla local d'habitatge supramunicipal han de respecta
 
 _c) La tramitació d'un pla local d'habitatge supramunicipal s'ha d'adequar al que estableix l'apartat 10. L'aprovació requereix l'acord unànime dels ajuntaments afectats._ 
 
-Pàgina 11 de 26
 
 <!-- pàgina 12 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 **Cinquè.-** **_El Decret legislatiu 4/2003, de 4 de novembre, pel qual s’aprova el Text refós de la Llei de la organització comarcal de Catalunya_** , atribueix a la comarca l’exercici de les competències que li atribueixin les llei del Parlament, a més de les que li deleguin o li encarreguin de gestionar l’Administració de la Generalitat, la diputació corresponent, els municipis, les mancomunitat i les comunitats de municipis, i les organitzacions associatives d’ens locals  regulades pel decret legislatiu 2/2003. En l’àmbit de les seves competències, la comarca pot fer obres i prestar serveis, d’acord amb els requisits que estableix la llei d’organització comarcal de Catalunya. Correspon a les comarques garantir, subsidiàriament, la prestació dels serveis municipals obligatoris en els municipis que per raó de llur població, no estan obligats a prestar-los. **Sisè.La Llei 40/2015, d’1 d’Octubre, de règim jurídic del sector públic** preveu l’encomana de la realització d’activitats de caràcter material o tècnic de la competència dels òrgans administratius  o de les entitats de dret públic a altres òrgans o entitats de dret públic de la mateixa o diferent administració, sempre que entre les seves competències hi figurin aquestes activitats, per raons d’eficàcia o quan no es disposi dels mitjans tècnics idonis per al seu desenvolupament. L’encomana de gestió no suposa la cessió de la titularitat de la competència ni dels elements substantius del seu exercici, essent responsabilitat de l’òrgan o entitat que fa l’encomana dictar els actes o resolucions de caràcter jurídic en relació l’activitat material objecte de l’encomana. 
 
@@ -350,11 +329,9 @@ El caràcter comarcal tant de la Borsa Rural d’Habitatge de la Comarca de l’
 
 La Borsa Rural d’Habitatge de la Comarca de l’Urgell també assumeix l’encàrrec de vetllar i promoure les noves formes de tinença d’habitatge i de relació contractual 
 
-Pàgina 12 de 26
 
 <!-- pàgina 13 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 (masoveria urbana, habitatge cooperatiu, cohabitatge,etc.) assessorant en l’execució als ens locals o persones que ho demanin. Mentre que la Borsa de Mediació per al Lloguer Social de l’Urgell promourà preferentment el lloguer com a forma de tinença d’habitatge. 
 
@@ -396,11 +373,9 @@ Per al cas que la borsa disposi de personal suficient durant la vigència del co
 
 - Servei d’informació des de la seva sol·licitud d’accés a la Borsa com a demandant d’habitatge. 
 
-Pàgina 13 de 26
 
 <!-- pàgina 14 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 -  Recerca d’un habitatge adequat a les seves necessitats i possibilitats de pagament. 
 
@@ -432,11 +407,9 @@ Per al cas que la borsa disposi de personal suficient durant la vigència del co
 
 5.- Participar en les accions de comunicació de l’Oficina d’Habitatge a través dels serveis de comunicació de l’Ajuntament. 
 
-Pàgina 14 de 26
 
 <!-- pàgina 15 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 6.- Fer constar la col·laboració del Consell Comarcal de l’Urgell en tota la documentació que es distribueixi relacionada amb l’activitat. 
 
@@ -470,11 +443,9 @@ En cas de discrepàncies que puguin sorgir en la interpretació o aplicació d�
 
 La Comissió estarà composada per les següents persones: 
 
-Pàgina 15 de 26
 
 <!-- pàgina 16 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 - L’alcalde  de l’Ajuntament de , o persona en qui delegui, que la presideix, forma d’ordre del dia i convoca i dirigeix les sessions. 
 
@@ -506,11 +477,9 @@ _Sotmès l’assumpte a votació, el ple de l’ajuntament,_ **_APROVA_** _per u
 
 «Vistos els següents antecedents: 
 
-Pàgina 16 de 26
 
 <!-- pàgina 17 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 |**Document**|**Data/Núm.**|
 |---|---|
@@ -542,11 +511,9 @@ El Ple a proposta dels informes anteriors  la els següents **ACORDS:**
 
 **SISÈ.** Notificar als interessats que hagin comparegut en el procediment, si s’escau. 
 
-Pàgina 17 de 26
 
 <!-- pàgina 18 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 _Sotmès l’assumpte a votació, el ple de l’ajuntament,_ **_APROVA_** _per unanimitat (5 vots) la proposta en tots els seus termes._ 
 
@@ -564,11 +531,9 @@ _Per tot això, el Sr. Alcalde proposa al ple l’adopció dels següents_ **_AC
 
 **_SEGON.-_** Notificar el present acord a l’empresa “Taller d’Arquitectura i Disseny SCCL.” 
 
-Pàgina 18 de 26
 
 <!-- pàgina 19 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 _Sotmès l’assumpte a votació, el ple de l’ajuntament,_ **_APROVA_** _per unanimitat de vots en contra (5 vots) la proposta en tots els seus termes._ 
 
@@ -586,11 +551,9 @@ _Per tot això, el Sr. Alcalde proposa al ple l’adopció dels següents, ACORD
 
 **PRIMER.-** Sol·licitar a l’estudi d’arquitectura redactor del projecte bàsic i executiu de rehabilitació de la sotacoberta de la "Casa Valls" per a ús d'allotjament rural “Garreta Arquitectes S.L.P”,  la redacció de les separates per poder fer efectiu la totalitat del projecte en diferents fases i diferents anualitats **.** 
 
-Pàgina 19 de 26
 
 <!-- pàgina 20 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 **_SEGON.-_** Notificar el present acord a l’empresa “Garreta Arquitectes SLP.” 
 
@@ -610,11 +573,9 @@ La contractació d’aquesta assegurança es valora a través de l’Associació
 
 - Articles 227 i ss. de la nova LCSP, en relació a la DA 5a de la LBRL respecte a la creació i règim de centrals de contractació i l’adhesió a aquestes i articles concordants del TRLCSP en relació a les adhesions formalitzades abans de l’entrada en vigor de la nova LCSP. 
 
-Pàgina 20 de 26
 
 <!-- pàgina 21 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 - Articles 219 a 222  de la nova LCSP en relació al règim dels Acords marc, i de l’adjudicació de contractes basats en aquests. 
 
@@ -634,11 +595,9 @@ Per tot l’exposat, el Sr. Alcalde, proposa al Ple l’adopció dels següents 
 
 **QUART.-** Facultar a l'alcalde per la signatura de la documentació necessària per a l’execució d’aquest acord. 
 
-Pàgina 21 de 26
 
 <!-- pàgina 22 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 **CINQUÈ.-** Notificar l’adopció d’aquest acord  a l’ACM a través d’EACAT, també al mediador Ferrer & Ojeda (c/. Tamarit 155-159- 08015 Barcelona), així com a la resta d’interessats que s’escaigui, i donant-li els efectes de publicitat que siguin preceptius. 
 
@@ -667,11 +626,9 @@ _Sotmès l’assumpte a votació, el ple de l’ajuntament,_ **_APROVA_** _per u
 |130|07/10/2021|Canvi de titularitat  taxes Maria Purificació|
 
 
-Pàgina 22 de 26
 
 <!-- pàgina 23 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 |131|07/10/2021|Aprovació relació factures 16-2021|
 |---|---|---|
@@ -704,11 +661,9 @@ Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla
 |158|30/11/2021|Aprovació comissions bancàries 02-2021|
 
 
-Pàgina 23 de 26
 
 <!-- pàgina 24 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 |159|02/12/2021|Modificació pressupostària 10-21|
 |---|---|---|
@@ -738,11 +693,9 @@ Sense Decrets per ratificar.
 
 ## **12. Assumptes d’urgència: APROVACIÓ SI ESCAU, DE LA MODIFICACIÓ DELS ESTATUTS DE L’ASSOCIACIÓ DE MICROPOBLES DE CATALUNYA (AMC).** 
 
-Pàgina 24 de 26
 
 <!-- pàgina 25 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 L’Associació de Micropobles de Catalunya (AMC) es defineix com a una entitat sense afany de lucre que aplega inicialment als municipis catalans amb una població igual o inferior als 500 habitants, i que lliurament s’hi vulguin adherir. 
 
@@ -770,11 +723,9 @@ _Sotmès l’assumpte a votació, el ple de l’ajuntament,_ **_APROVA_** _per u
 
 ## **C.PRECS I PREGUNTES.** 
 
-Pàgina 25 de 26
 
 <!-- pàgina 26 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 No se’n formulen. 
 
@@ -788,4 +739,3 @@ Firmado digitalmente Òscar Martínez por Òscar Martínez Agustí - DNI Agustí
 
 Mireia Olcina Puigdevall Òscar Martínez i Agustí 
 
-Pàgina 26 de 26

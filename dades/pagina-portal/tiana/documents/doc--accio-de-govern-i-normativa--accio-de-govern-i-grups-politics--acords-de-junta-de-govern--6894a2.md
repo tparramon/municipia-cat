@@ -58,7 +58,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL200324 
 
 
 <mark>Es dona compte de l’esborrany de l’acta de la darrera sessió, corresponent al dia 13 de març , el qual és aprovat per unanimitat.</mark> 
@@ -95,7 +94,6 @@ Vist l’informe d’adjudicació de contractació menor  obrant a l’expedient
 
 <!-- pàgina 3 -->
 
-JGL200324 
 
 Vist el document comptable provisional emès per intervenció. 
 
@@ -133,7 +131,6 @@ Aprovar la següent liquidació:
 
 <!-- pàgina 4 -->
 
-JGL200324 
 
 - Placa de gual: 13,53 euros. 
 
@@ -171,7 +168,6 @@ _REFORMA INTERIOR HABITATGE AMB AFECTACIÓ ESTRUCTURAL_
 
 <!-- pàgina 5 -->
 
-JGL200324 
 
 _PRESSUPOST: 702.141,34€_ 
 
@@ -217,7 +213,6 @@ _COMPLIMENT NORMATIVA URBANÍSTICA_
 
 <!-- pàgina 6 -->
 
-JGL200324 
 
 ## **ZONA 8as1** 
 
@@ -251,7 +246,6 @@ _LES OBRES NO PODRAN COMENÇAR FINS QUE NO ES PRESENTI LA SEGÜENT DOCUMENTACIÓ
 
 <!-- pàgina 7 -->
 
-JGL200324 
 
 _1- PRESENTAR UN PLÀNOL ON ES DOCUMENTI QUE ELS APARELLS DE CLIMA NO SERAN VISIBLES DES DE LA VIA PUBLICA NI AFECTARAN A LES FAÇANES._ 
 
@@ -289,7 +283,6 @@ ACORDA:
 
 <!-- pàgina 8 -->
 
-JGL200324 
 
 2.- Donar de baixa del padró de la taxa del cementiri municipal el nínxol número XX de fila 5ª. 
 
@@ -329,7 +322,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 9 -->
 
-JGL200324 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 , de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -361,7 +353,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL200324 
 
 <mark>III.- El valor estimat de les obres proposades  és  de 38.457,84 € i no supera el llindar  dels contractes menors d’obres establert en l’article 118 de la LCSP.</mark> 
 
@@ -423,7 +414,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 12 -->
 
-JGL200324 
 
 <mark>A.- Sala Albèniz: es posa a disposició els dies 26 i 29 d’abril i 1, 4, 5, 7 i 10 de maig. B.- Sala Sant Jordi de l’edifici del Casal, Avda. Albèniz núm. 10: es posa a disposició tota la campanya</mark> **<mark>excepte els dies 28-4 , 5-5 i 12-5</mark>** 
 

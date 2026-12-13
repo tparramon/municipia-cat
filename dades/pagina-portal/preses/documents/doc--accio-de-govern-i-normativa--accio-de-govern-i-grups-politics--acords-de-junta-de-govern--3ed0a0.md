@@ -52,7 +52,6 @@ Página **1** de **14**
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/18, de data 02/11/2017 19:30:00_ 
 
 7. Proposta d'aprovació d'una bonificació d'escombraries de jubilats per l'exercici 2018, de l'habitatge ubicat al Veïnat de Pocafarina, [...], a favor de la llogatera la Sra. DBP. 
 
@@ -86,11 +85,9 @@ R.E 1-2017-002264-2 de 17/10/2017 – Des de la Direcció General d’Administra
 
 R.E 1-2017-002239-2 de 26/10/2017 – Des del Consell Comarcal de la Garrotxa es comunica que s’ha aprovat l’estudi econòmic-financer de la gestió i tractament de les deixalles, que preveu un increment del 7,43% dels costos per a l’any 2018 respecte al 
 
-Página **2** de **14**
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/18, de data 02/11/2017 19:30:00_ 
 
 2017, i del servei de recollida de deixalles en proximitat, que preveu un increment del 1,14% dels costos per a l’any 2018 respecte al 2017. 
 
@@ -116,11 +113,9 @@ El programa d’Orígens 2017 s’ha donat a conèixer aquest matí a La Fogaina
 
 També aquest dijous 2 de novembre, a les 12 h, davant l’Ajuntament s’ha realitzat una concentració convocada per Crida per la Democràcia, en suport a tots els representants del Govern de Catalunya encausats i/o empresonats. 
 
-Página **3** de **14**
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/18, de data 02/11/2017 19:30:00_ 
 
 Finalment l’Alcalde deixa constància de les mostres complaença que li han fet arribar molts veïns i veïnes per raó de les obres de millora i condicionament realitzades al cementiri municipal. 
 
@@ -148,11 +143,9 @@ _Quart.-_ Expedir les corresponents ordres de pagament contra la Tresoreria muni
 
 Vist que, en data 24 d'octubre de 2017, (REN núm. 1-2017-002225-1), el Sr. FAL, amb NIF núm. 77907[...], va sol·licitar  la bonificació de l’Impost de vehicles de tracció mecànica (IVTM) del vehicle MONTESA ENDURO amb número de matrícula GI7[...], per tractar-se d’un vehicle històric amb 38 anys d’antiguitat, segons la data de primera matriculació del vehicle 15/05/1979. 
 
-Página **4** de **14**
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/18, de data 02/11/2017 19:30:00_ 
 
 Atès que l’article 1.1 del Reial Decret 1247/1995, de 14 de juliol, pel qual s’aprova el Reglament de vehicles històrics determina que: 
 
@@ -180,11 +173,9 @@ _Segon.-_ Comunicar aquest acord a la Intervenció municipal als efectes de la s
 
 _Tercer_ .- Notificar els presents acords al interessat. 
 
-Página **5** de **14**
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/18, de data 02/11/2017 19:30:00_ 
 
 **6. Proposta d'aprovació d'una bonificació del 50% de l'IVTM 2018, per vehicle històric una antiguitat mínima de 30 anys, del vehicle amb matrícula GI83[...], a favor del Sr. MCC.** 
 
@@ -210,11 +201,9 @@ Vist que la petició de l’interessat s’ajusta a les anteriors determinacions
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
-Página **6** de **14**
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/18, de data 02/11/2017 19:30:00_ 
 
 _Primer.-_ Acceptar la petició del Sr. MCC, amb NIF núm. 40527[...], on sol·licita la bonificació del 50% de l’Impost de vehicles de tracció mecànica (IVTM) del vehicle SUZUKI GSXR-1100 amb número de matrícula GI83[...], per tractar-se d’un vehicle històric amb 30 anys d’antiguitat, segons la data de primera matriculació del vehicle 30/12/1987. 
 
@@ -246,11 +235,9 @@ _Segon.-_ Comunicar aquest acord a la Intervenció municipal als efectes de la s
 
 _Tercer.-_ Notificar el present acord al interessat. 
 
-Página **7** de **14**
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/18, de data 02/11/2017 19:30:00_ 
 
 ### **8. Proposta d'adquisició d'un vehicle Nissan, model NV200.** 
 
@@ -282,11 +269,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 _Primer.-_ Sol·licitar una subvenció al Departament de Territori i Sostenibilitat de la Generalitat de Catalunya en el marc de la RESOLUCIÓ TES/2330/2017 pel 
 
-Página **8** de **14**
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/18, de data 02/11/2017 19:30:00_ 
 
 finançament l’ordenació dels usos públics de l’Àrea Recreativa de Xenacs, pel màxim import possible, assumint el compromís d’executar l’actuació en cas d’obtenir-la. 
 
@@ -306,11 +291,9 @@ Més recentment, el 16 de setembre de 2014, el Comitè executiu de l’ACM, acor
 
 L’adhesió al sistema d’adquisició centralitzada del CCDL no suposa la obligació d’efectuar cap, algunes o totes les contractacions o serveis a través de la Central de 
 
-Página **9** de **14**
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/18, de data 02/11/2017 19:30:00_ 
 
 Compres del CCDL, podent optar l’entitat destinatària per utilitzar aquest sistema o qualsevol altre establert en la legislació de contractació pública. 
 
@@ -340,11 +323,9 @@ Vist l’interès que aquesta obra pot tenir per als veins i veines del municipi
 
 Atès que l’Ajuntament de les Preses té interès en fer la màxima difusió de la cultura en 
 
-Página **10** de **14**
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/18, de data 02/11/2017 19:30:00_ 
 
 totes les seves vessants, i molt particularment en relació a les obres que tenen per objecte el municipi de les Preses. 
 
@@ -376,11 +357,9 @@ I d’una altra part:
 
 — El Sr. EPP, major d’edat, amb DNI núm. 40.283.[...], en qualitat d’autor del llibre 
 
-Página **11** de **14**
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/18, de data 02/11/2017 19:30:00_ 
 
 “Les Preses, la seva gent, els vells oficis i les noves professions al segle XX”, amb adreça, als efectes de notificacions al carrer del Portal [...], 17178 LES PRESES i amb correu electrònic, <u>[...]@gmail.com</u> als efectes de notificacions electròniques. 
 
@@ -404,11 +383,9 @@ Primer – L’Ajuntament de les Preses assumirà a la bestreta les despeses, de
 
 Segon -  L’Ajuntament de les Preses es compromet a cedir la infraestructura necessària i a col·laborar activament en l’organització i presentació del llibre “ _Les Preses, la seva gent, els vells oficis i les noves professions al segle XX”_ , la qual tindrà lloc el dia 16 de desembre de 2017 al Centre Cultural de les Preses, a menys que per motius degudament justificats es decideixi adelantar o posposar la data o canviar-ne el lloc de presentació. 
 
-Página **12** de **14**
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/18, de data 02/11/2017 19:30:00_ 
 
 Així mateix l’Ajuntament colaborarà en el muntatge d’exposicions de fotografies relacionades amb el llibre “ _Les Preses, la seva gent, els vells oficis i les noves professions al segle XX”_ 
 
@@ -440,11 +417,9 @@ Prèvia declaració d’urgència proposada per la Presidència i aprovada per u
 
 ### **13. Precs i preguntes.** 
 
-Página **13** de **14**
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/18, de data 02/11/2017 19:30:00_ 
 
 I no havent-hi cap altre assumpte a tractar, el Sr. alcalde aixeca la sessió, essent les 22:15 h de la nit, i per a constància del que s’hi ha tractat i dels acords presos, estenc aquesta acta que signa el Sr. alcalde i la certifico amb la meva signatura. 
 
@@ -454,5 +429,4 @@ En dono fe SECRETARIA INTERVENCIÓ Rafael Berga Vayreda
 
 Les Preses, data de la signatura electrònica. 
 
-Página **14** de **14**
 

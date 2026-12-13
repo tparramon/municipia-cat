@@ -39,7 +39,6 @@ En ús de les facultats concedides per l’article 206 de la Llei 7/1985, de 2 d
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE SORA 
 
 
 ## Article 4. Responsables 
@@ -72,7 +71,6 @@ La quantia de la taxa serà el resultat d’aplicar les següents tarifes
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE SORA 
 
 
 |9.     Procediment d’adequació de les activitats de l’Annex II de la LIIA o norma<br>que els modifiqui – altres informes tècnics|96|
@@ -100,7 +98,6 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE SORA 
 
 
 ## Article 9. Infraccions i sancions 

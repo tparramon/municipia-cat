@@ -92,7 +92,6 @@ _“_ <u>APROVACIÓ, SI S’ESCAU, DE LA RATIFICACIÓ DE LA RESOLUCIÓ D’ALCAL
 
 _Vista la resolució d’alcaldia núm. 243/2019 de data 12 de desembre de 2019 que consta del tenor literal següent:_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -134,7 +133,6 @@ Per tot això, aquesta Alcaldia proposa al Ple d’aquest Ajuntament, l’adopci
 
 **QUART.-** Facultar al Sr. Alcalde per signar els documents necessaris referents a aquest acord. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -166,7 +164,6 @@ _És per això, que el Ple del nostre Ajuntament pren els següents_ **_ACORDS:_
 
 **_PRIMER.-_** _Rebutjar la resolució de la Junta Electoral Central per la qual s’intenta executar la inhabilitació del M.H. President de la Generalitat Quim Torra i s’ordena la retirada de la seva_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -198,7 +195,6 @@ La Sra. Isabel TORRES CRESPO, portaveu del grup municipal d’Endavant Torà- Pr
 
 **Acord:** Donar compte al Ple de la següent relació de decrets/resolucions d’alcaldia: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -235,7 +231,6 @@ El Sr. Alcalde li respon que és l’empresa Ecostudi.
 
 La Sra. Mercè VALLS i QUEROL, pregunta pel decret 256/2019. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -263,7 +258,6 @@ El Sr. Alcalde informa que l’APACT ha entrat una sol·licitud recordant el com
 
 La Sra. Laia CEREROLS i SALA, regidora del grup municipal de Junts per Torà (JUNTS), diu que serà com un grup de treball. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -303,7 +297,6 @@ El Sr. Alcalde li diu que no hi va haver temps per poder fer la memòria tècnic
 
 - El Sr. Alcalde li diu que al tancar tard llavors no tens massa marge. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -355,7 +348,6 @@ Des de el públic es demana/pregunta/es diu:
 
 - Felicita que es reconegui que hi ha un problema de neteja, en el proper Ple demanarà saber qui s’encarregarà de controlar això. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -393,5 +385,4 @@ El Sr. Alcalde diu que la subvenció del PUOSC es resoldrà el mes de maig i aix
 
 Acaben les intervencions del públic essent les 23:10 h. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

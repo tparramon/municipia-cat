@@ -86,9 +86,7 @@ Ester Coma Bassas (14/02/2024 15:29)
 
 <!-- pàgina 2 -->
 
-CONSORCI PER A LA
 0) GESTIÓ DE RESIDUS
-URBANS D'OSONA
 
 Ajuntament
 d'Orís
@@ -147,9 +145,6 @@ Urbans d'Osona van signar un nou conveni de col-laboració en motiu de la constr
 
 <!-- pàgina 3 -->
 
-CONSORCI PER A LA
-0) GESTIÓ DE RESIDUS
-URBANS D'OSONA
 
 Ajuntament
 d'Orís
@@ -209,9 +204,6 @@ ubicats a la finca les Sales. L'esmentat consorci gestiona de forma directa o in
 
 <!-- pàgina 4 -->
 
-CONSORCI PER A LA
-0) GESTIÓ DE RESIDUS
-URBANS D'OSONA
 
 Ajuntament
 d'Orís
@@ -268,9 +260,6 @@ d'octubre, de règim jurídic del sector públic, la Llei 9/2017, de 8 de novemb
 
 <!-- pàgina 5 -->
 
-CONSORCI PER A LA
-0) GESTIÓ DE RESIDUS
-URBANS D'OSONA
 
 Ajuntament
 d'Orís
@@ -330,9 +319,6 @@ actuacions i finalitats portades a terme durant l'exercici natural.
 
 <!-- pàgina 6 -->
 
-CONSORCI PER A LA
-0) GESTIÓ DE RESIDUS
-URBANS D'OSONA
 
 Ajuntament
 d'Orís
@@ -393,8 +379,6 @@ seva extinció:
 
 LL
 
-CONSORCI PER A LA
-0) GESTIÓ DE RESIDUS
 
 URBANS D'OSONA qu er
 
@@ -451,9 +435,6 @@ DESÈ.- Jurisdicció competent
 
 <!-- pàgina 8 -->
 
-CONSORCI PER A LA
-0) GESTIÓ DE RESIDUS
-URBANS D'OSONA
 
 Ajuntament
 d'Orís

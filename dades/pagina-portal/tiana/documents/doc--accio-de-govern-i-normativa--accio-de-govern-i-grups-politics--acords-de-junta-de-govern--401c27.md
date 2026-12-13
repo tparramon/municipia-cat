@@ -50,7 +50,6 @@ JGL160322
 
 <!-- pàgina 2 -->
 
-JGL160322 
 
 **<mark>REURBANITZACIÓ DEL PASSEIG DE LA VILESA ENTRE ELS CARRERS DEL TELÈFON I PAU GIRALT</mark>** 
 
@@ -78,7 +77,6 @@ JGL160322
 
 <!-- pàgina 3 -->
 
-JGL160322 
 
 extraordinaris, quilometratges  i altres) per incloure a la nòmina del mes de març, que han estat autoritzades per un total de 1.001,86 euros. (Exp. 750/2022) 
 
@@ -96,7 +94,6 @@ extraordinaris, quilometratges  i altres) per incloure a la nòmina del mes de m
 
 <!-- pàgina 4 -->
 
-JGL160322 
 
 una aportació econòmica de 5000 euros, a càrrec de l'aplicació pressupostària 3120-48010 "Subvenció Creu Roja". (Exp. 2417/20) 
 
@@ -118,7 +115,6 @@ una aportació econòmica de 5000 euros, a càrrec de l'aplicació pressupostàr
 
 <!-- pàgina 5 -->
 
-JGL160322 
 
 - =“ _Fonaments de dret_ 
 
@@ -160,7 +156,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 6 -->
 
-JGL160322 
 
 - 128,80 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
@@ -222,7 +217,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 8 -->
 
-JGL160322 
 
 XXX, per realitzar treballs consistents en la instal·lació solar fotovoltaica per aprofitament elèctric al c/Tarragona, XXX, segons projecte presentat i de conformitat amb l’informe emès per l’Arquitecte Municipal que diu el següent: 
 
@@ -256,7 +250,6 @@ _PRESSUPOST OBRA     6.612,30€ FIANÇA GESTIO RESIDUS_
 
 <!-- pàgina 9 -->
 
-JGL160322 
 
 _REDUCCIÓ DEL ICIO :  L’OBRA SI REUNEIX  LES CONDICIONS ESTABLERTES EN L’ORDENANÇA_ 
 
@@ -319,7 +312,6 @@ _En compliment de la Provisió d’Alcaldia i conforme amb el que disposa en l�
 
 <!-- pàgina 11 -->
 
-JGL160322 
 
 **_TERCER._** _La reposició en vorera s’haurà de fer d’una amplada mínima de 2,5m en tota la vorera, amb el mateix material i acabat existent._ 
 
@@ -345,7 +337,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 12 -->
 
-JGL160322 
 
 De conformitat amb l’establert a l’Ordenança Fiscal núm. 23, reguladora de la Taxa per Llicències Urbanístiques, s’aprova la següent liquidació: 
 
@@ -371,7 +362,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 13 -->
 
-JGL160322 
 
 El dipòsit previ serà retingut com a garantia. El termini per efectuar la reposició es considera de 9 mesos. Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
@@ -395,7 +385,6 @@ Autoritzar a la Comunitat de Propietaris, de conformitat amb l’informe emès p
 
 <!-- pàgina 14 -->
 
-JGL160322 
 
 Aprovar la següent liquidació: 
 
@@ -443,7 +432,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 16 -->
 
-JGL160322 
 
 **Segon.** Aprovar els Plecs de clàusules administratives particulars que, juntament amb els plecs de prescripcions tècniques particulars i la memòria justificativa de la necessitat del contracte, hauran de regir el present contracte. 
 
@@ -484,7 +472,6 @@ en la que es proposava el rebuig de la justificació tècnica i econòmica prese
 
 <!-- pàgina 18 -->
 
-JGL160322 
 
 **Preu d’adjudicació** : 146.877,65 euros. 
 
@@ -530,7 +517,6 @@ Per això la Junta de Govern Local acorda:
 
 <!-- pàgina 20 -->
 
-JGL160322 
 
 contracte administratiu, en el termini de 15 dies hàbils des de la notificació d’aquesta adjudicació a totes les empreses que han participat en la licitació. 
 
@@ -558,7 +544,6 @@ Primer. Adjudicar el contracte menor de subministrament i instal·lació d’un 
 
 <!-- pàgina 21 -->
 
-JGL160322 
 
 favor de CONSTRUCCIONS ROQUE CARRANZA S.L.  amb NIF B60703824, per un import de 14.287,79 euros iva inclòs  de conformitat amb l’oferta presentada , a càrrec de l’aplicació pressupostària 2021-152263202 “Obres adequació Can Riera – continuació “, que s’incorporarà preceptivament al pressupost 2022 com a romanent provinent de la liquidació de l’exercici 2021. 
 
@@ -584,7 +569,6 @@ Primer. Adjudicar el contracte menor de serveis per a la realització del servei
 
 <!-- pàgina 22 -->
 
-JGL160322 
 
 locals de Cals Frares, a favor de ESTRATÈGIES SOCIALS PER AL TERRITORI I ELS ESPAIS LLIURES (ESTEL), amb NIF F67480889, per un import de 4.961 euros iva inclòs, a càrrec de l’aplicació pressupostària 9200-22706 “Honoraris Jurídics, tècnics i altres professionals”. 
 
@@ -710,7 +694,6 @@ Condicions derivades de la negociació i sense cost per a l’Ajuntament:
 
 <!-- pàgina 26 -->
 
-JGL160322 
 
 a) el rec dels arbres de nova plantació, 
 
@@ -740,7 +723,6 @@ Les disposicions de despesa estaran condicionades també a l’existència de cr
 
 <!-- pàgina 27 -->
 
-JGL160322 
 
 <mark>Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assistents.</mark> 
 
@@ -764,7 +746,6 @@ Tercer. Comunicar a l’interessar que haurà d’incloure la referència següe
 
 <!-- pàgina 28 -->
 
-JGL160322 
 
 <mark>Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assistents.</mark> 
 

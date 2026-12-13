@@ -49,7 +49,6 @@ JGL220120
 
 <!-- pàgina 2 -->
 
-JGL220120 
 
 # **<mark>3.- DESPESES, PAGAMENTS I EXACCIONS.</mark>** 
 
@@ -75,7 +74,6 @@ JGL220120
 
 <!-- pàgina 3 -->
 
-JGL220120 
 
 <mark>2019, concepte d'ingrés</mark> _<mark>311-02 "Taxa serveis treballadora familiar"</mark>_ <mark>, per un import de</mark> _<mark>dos mil dos cents seixanta-sis euros amb setanta cinc cèntims (2.266,75 euros),</mark>_ <mark>d'acord amb l'informe favorable d'intervenció. (Exp. 328/19)</mark> 
 
@@ -101,7 +99,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 4 -->
 
-JGL220120 
 
 en obrir una rasa de 0,4m x 1m, per a la reparació d'una fuga de gas al Cr. Pep Ventura, xx, segons documentació presentada. 
 
@@ -129,7 +126,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 5 -->
 
-JGL220120 
 
 - 10,53 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). 
 
@@ -157,7 +153,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 6 -->
 
-JGL220120 
 
 Abans de l’inici de les obres caldrà avisar als Tècnics Municipals per l’acta de replanteig. 
 

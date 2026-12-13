@@ -75,7 +75,6 @@ ajuntamentabaixpaliars.ddI.net
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 producció de garrins, amb marca PR È tal com regula l'article 49 del Decret Legislatiu
 1/2010, de 3 d'agost, pel qual s 'aprova el Text refós de la Llei d'urbanisme, modificat per la
@@ -220,7 +219,6 @@ ajuntamentEbaixpallars.ddl.net
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Al-legació no2,
 
@@ -288,7 +286,6 @@ ajuntamentQbaixpallars.ddl.net
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 Fonaments de Dret:
 Atès el que preveu l'article 53.1 b) del text refós de la Llei municipal i de règim

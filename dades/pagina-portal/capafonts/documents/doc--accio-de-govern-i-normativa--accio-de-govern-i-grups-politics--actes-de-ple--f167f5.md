@@ -69,7 +69,6 @@ En la tramitació del pressupost s’ha seguit els requisits exigits per la legi
 **Primer.** Aprovar inicialment el pressupost general per a l’exercici 2021 segons el següent resum per capítols: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 JOSEP ANTONI LOPEZ ALAÑA - DNI ** (SIG) el dia 25/02/2021 a les 15:25:17 i Judit Giró Corts - DNI ** (SIG) el dia 25/02/2021 a les 15:35:44
 ```
 
@@ -102,7 +101,6 @@ _ü La justificació dels canvis d’ordenances per augmentar la pressió fiscal
 _ü El replantejament de determinades mesures per ser poc factible o pel seu relatiu impacte econòmic, i concretament sobre el següent:_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 JOSEP ANTONI LOPEZ ALAÑA - DNI ** (SIG) el dia 25/02/2021 a les 15:25:17 i Judit Giró Corts - DNI ** (SIG) el dia 25/02/2021 a les 15:35:44
 ```
 
@@ -127,7 +125,6 @@ _Per tant, no procedeix estimar l’al.legació donada la manca de discriminaci�
 _En conclusió, la proposta que es realitza és la següent: Primer .- Desestimar l’al.legació relativa a la possible concurrència d’una discriminació impositiva en l’establiment de la bonificació per finques inscrites al Banc de Terres, pels motius indicats anteriorment. Respecte a la resta d’ arguments no tècnics de les al.legacions, en funció de la seva naturalesa i contingut, tal i com s’ ha indicat anteriorment, el sotasignant no considera que hagi d’emetre informe, i haurà de ser el Ple qui decideixi el que consideri oportú com a òrgan competent. Segon.- Aprovar definitivament la modificació de les Ordenances en els aspectes que no són objecte d’al._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 JOSEP ANTONI LOPEZ ALAÑA - DNI ** (SIG) el dia 25/02/2021 a les 15:25:17 i Judit Giró Corts - DNI ** (SIG) el dia 25/02/2021 a les 15:35:44
 ```
 
@@ -158,7 +155,6 @@ Si tenim una riquesa en aquest poble és l’entorn, aquest és l’actiu que bu
 Com bé heu dit, el banc de terres té un caire voluntari i d’entesa entre les parts, però la realitat és que la majoria de propietaris de Capafonts, de finques forestals o agrícoles, no fan gestió de les seves terres, majoritàriament perquè l’edat no els ho permet, però tampoc tenen una actitud proactiva ni de comunitat, deixant-les ermes i sense gestió. La intenció és animar-los a que les 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 JOSEP ANTONI LOPEZ ALAÑA - DNI ** (SIG) el dia 25/02/2021 a les 15:25:17 i Judit Giró Corts - DNI ** (SIG) el dia 25/02/2021 a les 15:35:44
 ```
 
@@ -189,7 +185,6 @@ Quart.- Notificar els esmentats acords a les persones que han presentat les al.l
 Sotmès els acords a votació el resultat és el següent: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 JOSEP ANTONI LOPEZ ALAÑA - DNI ** (SIG) el dia 25/02/2021 a les 15:25:17 i Judit Giró Corts - DNI ** (SIG) el dia 25/02/2021 a les 15:35:44
 ```
 
@@ -228,7 +223,6 @@ L'Ajuntament ha rebut la notificació de la Diputació de Tarragona per la qual 
 **Sisè.-** Efectes. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 JOSEP ANTONI LOPEZ ALAÑA - DNI ** (SIG) el dia 25/02/2021 a les 15:25:17 i Judit Giró Corts - DNI ** (SIG) el dia 25/02/2021 a les 15:35:44
 ```
 
@@ -255,7 +249,6 @@ En els mateixos termes, l’art. 47.2 de la Llei 7/1985, de 2 d’abril, regulad
 4. L’art. 51 de la Llei 40/2015, d’1 d’octubre, de Règim Jurídic del Sector Públic disposa que: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 JOSEP ANTONI LOPEZ ALAÑA - DNI ** (SIG) el dia 25/02/2021 a les 15:25:17 i Judit Giró Corts - DNI ** (SIG) el dia 25/02/2021 a les 15:35:44
 ```
 
@@ -296,7 +289,6 @@ No hi ha mocions a presentar
 D'acord amb el Reial Decret 424/2017, de 28 d’abril pel qual s’aprova el règim jurídic del control intern de les entitats del sector públic local (RCIL), s''informa per part de la Intervenció de la situació i evolució del compte 413 Creditors per despeses pendents d’aplicar a pressupost durant l’exercici pressupostari 2019, que té un saldo a 31 de desembre de 2019 de despeses pendents d’aplicar a pressupost de 3.072 euros, corresponent a primes de BASE . 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 JOSEP ANTONI LOPEZ ALAÑA - DNI ** (SIG) el dia 25/02/2021 a les 15:25:17 i Judit Giró Corts - DNI ** (SIG) el dia 25/02/2021 a les 15:35:44
 ```
 
@@ -321,7 +313,6 @@ Secretari Interventor Alcalde
 Josep Antoni López Alañá Judit Giró Corts 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 JOSEP ANTONI LOPEZ ALAÑA - DNI ** (SIG) el dia 25/02/2021 a les 15:25:17 i Judit Giró Corts - DNI ** (SIG) el dia 25/02/2021 a les 15:35:44
 ```
 

@@ -58,14 +58,12 @@ Les Planes d’Hostoles, a la data de la signatura electrònica.
 
 <!-- pàgina 2 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 Signat: MARC PUIG BOSCH Alcalde
 
 <!-- pàgina 3 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<u><mark>DECRET D’ALCALDIA</mark></u>** **<mark>50/2026 18 de maig de 2026</mark>** 
@@ -94,7 +92,6 @@ _(Document signat electrònicament)_
 
 <!-- pàgina 4 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 51/2026 de 20 de maig de 2026</mark>** 
@@ -121,7 +118,6 @@ En relació a l’acord de Junta de Govern Local de data 06/05/2026, mitjançant
 
 <!-- pàgina 5 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 52/2026 De 20 de maig de 2026</mark>** 
@@ -152,7 +148,6 @@ I. Competència.
 
 <!-- pàgina 6 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 Correspon a l’Ajuntament l’exercici de la potestat de protecció de la legalitat urbanística, de conformitat amb els articles 25.2.a) de la Llei 7/1985 i 199 i següents del Text Refós de la Llei d’Urbanisme de Catalunya (TRLUC). 
@@ -191,7 +186,6 @@ Les al·legacions presentades no poden ser estimades pels motius següents:
 
 <!-- pàgina 7 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **Tercer.** La manca de llicència urbanística habilitant determina la il·licitud de les actuacions. 
@@ -234,7 +228,6 @@ Marc Puig Bosch
 
 <!-- pàgina 8 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 # **<mark>DECRET D’ALCALDIA 53/2026 De 20 de maig de 2026</mark>** 
@@ -279,7 +272,6 @@ Atès que dins el termini conferit el licitador va presentar document justificat
 
 <!-- pàgina 9 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 - disposició de maquinària pròpia, 
@@ -320,7 +312,6 @@ Notificar la present resolució a les persones interessades, amb indicació dels
 
 <!-- pàgina 10 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 Les Planes d’Hostoles, a la data de la signatura electrònica. 
@@ -331,7 +322,6 @@ Marc Puig Bosch
 
 <!-- pàgina 11 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 54/2026 de 20 de maig de 2026</mark>** 
@@ -366,7 +356,6 @@ Atès el que disposen les bases de la subvenció a ajuntaments per promoció de 
 
 <!-- pàgina 12 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 # **HE RESOLT:** 
@@ -391,7 +380,6 @@ DOCUMENT ANONIMITZAT
 
 <!-- pàgina 13 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 55/2026 de 28 de maig de 2026</mark>** 
@@ -420,7 +408,6 @@ Atès que el mateix dia, l’arquitecte tècnic municipal va efectuar una visita
 
 <!-- pàgina 14 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 |**DECRET D’ALCALDIA**<br>**56/2026**|
@@ -450,7 +437,6 @@ Signat: MARC PUIG BOSCH Alcalde
 
 <!-- pàgina 15 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 |**DECRET D’ALCALDIA**<br>**57/2026**|
@@ -488,7 +474,6 @@ Vistes les competències atribuïdes a l’Alcaldia per la legislació de règim
 
 <!-- pàgina 16 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 de la riera de Cogolls”, per l’import de **SEIXANTA-QUATRE MIL CINC-CENTS EUROS (64.500,00 €)** , IVA exclòs, més l’IVA corresponent. 
@@ -505,7 +490,6 @@ Marc Puig Bosch Alcalde
 
 <!-- pàgina 17 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 58/2026 De 28 de maig de 2026</mark>** 

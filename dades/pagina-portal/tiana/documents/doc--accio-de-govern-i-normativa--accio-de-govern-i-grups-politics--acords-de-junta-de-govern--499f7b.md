@@ -56,7 +56,6 @@ El Secretari  procedeix a donar lectura de l’esborrany de l’acta de la sessi
 
 <!-- pàgina 2 -->
 
-JGL310119 
 
 # **2.- ASSUMPTES DE TRÀMIT.** 
 
@@ -84,7 +83,6 @@ Aprovar la relació comptable de factures F/2019/3 comprensiva de 5 fulls, per u
 
 <!-- pàgina 3 -->
 
-JGL310119 
 
 ATTENDRE- DINAPTICA,  pel contracte de manteniment del programa informàtic d'incidències  ATTEND. (Exp. 159/19) 
 
@@ -106,7 +104,6 @@ ATTENDRE- DINAPTICA,  pel contracte de manteniment del programa informàtic d'in
 
 <!-- pàgina 4 -->
 
-JGL310119 
 
 - Autoritzar a càrrec de l'aplicació pressupostària 2310-48011 "Ajuts Socials Habitatge", una despesa de 600,00 euros , en concepte d'ajut de lloguer habitatge gener a març 2019. 
 
@@ -132,7 +129,6 @@ Establir, de conformitat amb als articles 41 i següents del Reial Decret Legisl
 
 <!-- pàgina 5 -->
 
-JGL310119 
 
 Local, a la sessió del dia 2 de desembre de 2008, publicada al Butlletí Oficial de la Província núm. 298 de 12 de desembre de 2008, el preu públic que s’indica per a l’ activitat de la Regidoria de Cultura, d’acord amb l’informe que consta a l’expedient,  següent: 
 
@@ -164,7 +160,6 @@ Acceptar l’ajut del recurs tècnic “Actualització del Pla d’Accessibilita
 
 <!-- pàgina 6 -->
 
-JGL310119 
 
 Atès que la Junta de Govern Local a la sessió celebrada el dia 13 de setembre de 2018 va aprovar l’expedient de contractació del servei de manteniment de petits parcs i jardins del municipi, els plecs de condicions i la corresponent convocatòria. 
 
@@ -192,7 +187,6 @@ Atès que practicada la licitació es van presentar tres ofertes, i la mesa de c
 
 <!-- pàgina 7 -->
 
-JGL310119 
 
 6.- Publicar la present adjudicació en el perfil del contractant, i, en el seu moment, la formalització del contracte. 
 
@@ -218,7 +212,6 @@ Atès que practicada la licitació es van presentar dues ofertes, i la mesa de c
 
 <!-- pàgina 8 -->
 
-JGL310119 
 
 3.- Adjudicar el contracte de l’execució de les obres del projecte “Remodelació del Carrer Cruspinera” a l’empresa  FIRTEC SAU (NIF A60493582)    , per un import de 256.557,81 euros iva inclòs,  amb subjecció al Projecte, Plec de Condicions i oferta presentada, condicionat al compliment del requeriment contingut a l’apartat anterior . 
 
@@ -246,7 +239,6 @@ JGL310119
 
 <!-- pàgina 9 -->
 
-JGL310119 
 
 I no havent més assumptes a tractar , s’aixeca la sessió essent  dos quarts d’onze , i  s’estén la present acta que jo, el Secretari, certifico. 
 

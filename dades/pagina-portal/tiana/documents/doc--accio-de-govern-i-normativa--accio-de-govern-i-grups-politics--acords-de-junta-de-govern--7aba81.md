@@ -52,7 +52,6 @@ JGL030321
 
 <!-- pàgina 2 -->
 
-JGL030321 
 
 <mark>Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és aprovat per unanimitat.</mark> 
 
@@ -82,7 +81,6 @@ JGL030321
 
 <!-- pàgina 3 -->
 
-JGL030321 
 
 <mark>- Autoritzar a càrrec de l’aplicació pressupostària 2310-48011 “Ajuts Socials Habitatge”, una despesa de 106,73 euros per l'ajut de subministrament de llum. (Exp. 567/21)</mark> 
 
@@ -107,7 +105,6 @@ JGL030321
 
 <!-- pàgina 4 -->
 
-JGL030321 
 
 <mark>- Desestimar la reclamació de responsabilitat patrimonial presentada per la Sra. xxx, per danys soferts pel seu fill xxx al Parc de xxx el dia 3 de setembre de 2020, de conformitat amb l’informe emès per la companyia d’assegurances de l’Ajuntament.</mark> 
 
@@ -135,7 +132,6 @@ JGL030321
 
 <!-- pàgina 5 -->
 
-JGL030321 
 
 # **<mark>7.- CONTRACTE MENOR ADJUDICACIÓ SERVEIS REDACCIÓ PLA LOCAL DE COMUNICACIÓ.</mark>** 
 
@@ -162,7 +158,6 @@ JGL030321
 
 <!-- pàgina 6 -->
 
-JGL030321 
 
 <mark>Atès que per part de la Lletrada representant de la companyia d’assegurances de l’Ajuntament es demana si l’ajuntament accepta la responsabilitat patrimonial que se li atribueix, per la present s’acorda:</mark> 
 
@@ -186,7 +181,6 @@ JGL030321
 
 <!-- pàgina 7 -->
 
-JGL030321 
 
 <mark>2.- Obrir un període d’informació pública, en la forma reglamentària, i pel termini de trenta dies, mitjançant publicació dels corresponents edictes al BOP, DOGC, Diari El Punt Avui,  pàgina web i tauler d’anuncis, a l’objecte del seu examen i presentació de possibles alꞏlegacions, restant aprovat definitivament pel cas de no presentar-se’n.</mark> 
 

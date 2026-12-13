@@ -79,8 +79,6 @@ Eudald Picas Mitjavila (24/05/2019 13:14
 
 <!-- pàgina 2 -->
 
-Consell Comarcal
-a, del Ripollès
 
 normativa vigent en matèria de protecció de dades i li han sol-licitat la seva
 col-laboració per afrontar les obligacions que se'n deriven, pel fet de no disposar de
@@ -129,14 +127,11 @@ Catalunya, són de competència local.
 El Consell Comarcal del Ripollès té la intenció d'agregar la demanda dels serveis de
 protecció de dades, amb un interès comú d'estalvi econòmic i procedimental,
 
-Consell Comarcal del Ripollès : NIF: P6700004B
 Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54:
 ccripollesAripolles.cat
 
 <!-- pàgina 3 -->
 
-Consell Comarcal
-a, del Ripollès
 
 donades les descrites competències del Consell Comarcal del Ripollès en matèria
 d'assistència i cooperació municipal, la possibilitat que atorga el RGPD de
@@ -183,13 +178,9 @@ de dades.
 
 En virtut de tot això, les parts subscriuen aquest conveni amb subjecció als seguents
 
-Consell Comarcal del Ripollès : NIF: P6700004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54:
-ccripollesAripolles.cat
 
 <!-- pàgina 4 -->
 
-Consell Comarcal
 ad
 
 el Ripollès
@@ -255,13 +246,9 @@ Establiment i gestió dels registres d'activitats de tractament.
 
 Anàlisi de risc dels tractaments realitzats.
 
-Consell Comarcal del Ripollès : NIF: P6700004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54:
-ccripollesAripolles.cat
 
 <!-- pàgina 5 -->
 
-Consell Comarcal
 ad
 
 el Ripollès
@@ -325,14 +312,9 @@ persona i un contacte de referència.
 
 Formació a la plantilla, amb un mínim de 10 h durant l'any.
 
-Consell Comarcal del Ripollès : NIF: P6700004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54:
-ccripollesAripolles.cat
 
 <!-- pàgina 6 -->
 
-Consell Comarcal
-a, del Ripollès
 
 e Adaptació i compliment de la futura Llei Orgànica de Protecció de Dades o
 qualsevol altra norma que resulti d'aplicació en matèria de protecció de
@@ -388,14 +370,9 @@ de vigència del contracte.
 l'Ajuntament, per la dotzena part del preu anual pel qual s'adjudiqui el procediment
 de licitació conjunta.
 
-Consell Comarcal del Ripollès : NIF: P6700004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54:
-ccripollesAripolles.cat
 
 <!-- pàgina 7 -->
 
-Consell Comarcal
-a, del Ripollès
 
 Tercer. Obligacions de les parts
 3.1. Obligacions del Consell Comarcal
@@ -439,14 +416,9 @@ particulars i del plec de prescripcions tècniques, així com de les valoracions
 efectuades, les propostes d'adjudicació i la resta de decisions preses per la
 mesa de contractació.
 
-Consell Comarcal del Ripollès : NIF: P6700004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54:
-ccripollesAripolles.cat
 
 <!-- pàgina 8 -->
 
-Consell Comarcal
-a, del Ripollès
 
 - o Acceptar la realització unificada de la tramitació del procediment fins que
 s'adjudiqui i posteriorment es formalitzi el contracte.
@@ -498,14 +470,9 @@ l'expedient per a la contractació d'aquest servei. Aquesta contractació la rea
 de manera agregada amb la resta de municipis i consorcis que li hagin encarregat
 aquesta gestió, i triarà la modalitat contractual més favorable d'acord amb el seu
 
-Consell Comarcal del Ripollès : NIF: P6700004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54:
-ccripollesAripolles.cat
 
 <!-- pàgina 9 -->
 
-Consell Comarcal
-a, del Ripollès
 
 criteri i la legislació d'aplicació. Es fixa el termini màxim de 2 mesos des de la data
 que el Consell Comarcal aprovi aquest conveni, per iniciar el procediment de
@@ -558,14 +525,9 @@ l'execució, tals com sistemes de control de l'obligada formació al personal de
 corporacions, lliurament de models, enquestes periòdiques de satisfacció i reunions
 de seguiment.
 
-Consell Comarcal del Ripollès : NIF: P6700004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54:
-ccripollesAripolles.cat
 
 <!-- pàgina 10 -->
 
-Consell Comarcal
-a, del Ripollès
 
 L'Ajuntament també exercirà el control de l'execució del contracte al seu ens, a
 través de la persona que designi a l'efecte (Pacte Sisè). Aquesta persona comunicarà
@@ -616,14 +578,9 @@ A tal efecte, haurà de presentar una sol-licitud per escrit, aprovar i formalit
 aquest conveni i assumir totes les obligacions que se'n deriven a partir de la seva
 
 10
-Consell Comarcal del Ripollès : NIF: P6700004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54:
-ccripollesAripolles.cat
 
 <!-- pàgina 11 -->
 
-Consell Comarcal
-a, del Ripollès
 
 entrada en vigor que, en tot cas, serà sempre a data 1 del mes seguent a aquell mes
 en què s'hagi subscrit el conveni.
@@ -679,6 +636,3 @@ Marta Arxé i Llagostera Laura Legares i Cererols
 
 II
 
-Consell Comarcal del Ripollès : NIF: P6700004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54:
-ccripollesAripolles.cat

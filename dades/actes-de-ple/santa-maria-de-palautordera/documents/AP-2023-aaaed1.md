@@ -64,9 +64,7 @@ Núm.: JGL2023000028 Caràcter:  Sessió ordinària Data: 13 de juliol de 2023 H
 
 <!-- pàgina 2 -->
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 2 de 35 
 
@@ -113,9 +111,7 @@ El 28 de juny de 2016 el Consorci LOCALRET i la Diputació de Barcelona varen si
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 3 de 35 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 ÒRGAN 
 
@@ -158,7 +154,6 @@ De conformitat amb el procediment d'adhesió a contractes centralitzats previst 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 4 de 35 
 
-EXPEDIENT X2023001698 
 
 SIGNATURES 
 
@@ -187,9 +182,7 @@ La documentació i informació obtingudes, així com la informació d'accés a l
 
 <!-- pàgina 5 -->
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 5 de 35 
 
@@ -220,9 +213,7 @@ El 12 de novembre de 2020, la Presidència del CCDL va adoptar la Resolució nú
 
 <!-- pàgina 6 -->
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 6 de 35 
 
@@ -253,9 +244,7 @@ El 25 d’abril de 2022, la Comissió de Presidència de l’ACM va aprovar defi
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 7 de 35 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 ÒRGAN 
 
@@ -294,7 +283,6 @@ Disposició addicional 3a. de la Llei 9/2017 LSCP, en relació a la Disposició 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 8 de 35 
 
-EXPEDIENT X2023001698 
 
 SIGNATURES 
 
@@ -338,7 +326,6 @@ LOT 1. CUPS del Lot 1 Baixa tensió de menys de 15 kW adjudicat a ENDESA ENERGÍ
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT X2023001698 
 
 Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 9 de 35 
 
@@ -399,9 +386,7 @@ Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Adminis
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 10 de 35 
 
@@ -456,9 +441,7 @@ Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Adminis
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 11 de 35 
 
@@ -514,9 +497,7 @@ Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Adminis
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 12 de 35 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 ÒRGAN 
 
@@ -559,9 +540,7 @@ Les obres (P3) s’hauran d’executar en el termini de 4 mesos a comptar des de
 
 <!-- pàgina 13 -->
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 13 de 35 
 
@@ -602,7 +581,6 @@ En virtut de tot això, s’aprova per unanimitat:
 
 <!-- pàgina 14 -->
 
-EXPEDIENT X2023001698 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 14 de 35 
 
@@ -637,9 +615,7 @@ Amb la condició suspensiva que per a l’esmentada despesa existeixi consignaci
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 ÒRGAN 
 
@@ -688,9 +664,7 @@ Vista la necessitat de dur a terme la contractació d’ **activitats de teatres
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 ÒRGAN 
 
@@ -729,9 +703,7 @@ Per tot l’exposat, s’aprova per unanimitat:
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 ÒRGAN 
 
@@ -772,9 +744,7 @@ Vist l’informe proposta de contracte menor de l’Arquitecte municipal Coordin
 
 <!-- pàgina 18 -->
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 18 de 35 
 
@@ -813,9 +783,7 @@ Per tot l’exposat, s’aprova per unanimitat:
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 ÒRGAN 
 
@@ -852,9 +820,7 @@ Vist l’informe proposta de contracte menor de la tècnica de **Recursos Humans
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 20 de 35 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 ÒRGAN 
 
@@ -881,9 +847,7 @@ Atès que s’ha donat compliment a l’establert al Decret de l’Alcaldia núm
 
 <!-- pàgina 21 -->
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 21 de 35 
 
@@ -916,9 +880,7 @@ Per tot l’exposat, s’aprova per unanimitat:
 
 <!-- pàgina 22 -->
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 22 de 35 
 
@@ -969,9 +931,7 @@ X2022002300. En relació a la instància E2023007977 presentada en data 28/06/20
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 23 de 35 
 
@@ -1030,9 +990,7 @@ Vist l’informe emès el 12/07/2023 pel Tècnic de Cultura, s’aprova per unan
 
 <!-- pàgina 24 -->
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 24 de 35 
 
@@ -1095,9 +1053,7 @@ Es presenta junt la instància, memòria d’activitats en model de formulari qu
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 25 de 35 
 
@@ -1154,9 +1110,7 @@ _Compra dels aliments:_
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 26 de 35 
 
@@ -1217,7 +1171,6 @@ Tanmateix demana ocupació de via pública per a dur a terme les activitats i fe
 
 EXPEDIENT 
 
-URBANISME 
 
 X2023001698 
 
@@ -1272,9 +1225,7 @@ Vist l’informe del Tècnic de Cultura emès en data 12 de juliol, s’aprova p
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 28 de 35 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 ÒRGAN 
 
@@ -1330,9 +1281,7 @@ Vist tot l'anterior, informo **FAVORABLEMENT** l'atorgament de la llicència sol
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 ÒRGAN 
 
@@ -1383,9 +1332,7 @@ CONDICIONS GENERALS D'OBRES MAJORS (A complir durant el transcurs de les obres)
 
 <!-- pàgina 30 -->
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 30 de 35 
 
@@ -1420,9 +1367,7 @@ SIGNATURES
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 31 de 35 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 ÒRGAN 
 
@@ -1465,9 +1410,7 @@ Per tot l’exposat, s’aprova per unanimitat:
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 32 de 35 
 
@@ -1518,9 +1461,7 @@ Les finques resultants són les següents:
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 Codi Segur de Verificació: fd03a3e3-93bc-421e-bfad-513d6ffe0e73 Origen: Administració Identificador document: ES_L01081000_2023_2360995 Data d'impressió: 03/02/2026 10:04:17 Pàgina 33 de 35 
 
@@ -1569,9 +1510,7 @@ Atès que en data 13.07.2023, l’arquitecte municipal emet l’informe que es t
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 ÒRGAN 
 
@@ -1648,9 +1587,7 @@ Vist tot l'anterior s'informa FAVORABLEMENT l'aprovació del projecte presentat.
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT X2023001698 
 
-URBANISME 
 
 ÒRGAN 
 

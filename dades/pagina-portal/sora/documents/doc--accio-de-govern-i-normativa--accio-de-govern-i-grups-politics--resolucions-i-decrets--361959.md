@@ -62,7 +62,6 @@ NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -117,7 +116,6 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/89_09-05-2025.-Decret acceptació subv. verificació activitats_09052025** 
 

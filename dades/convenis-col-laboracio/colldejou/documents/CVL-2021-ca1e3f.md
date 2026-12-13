@@ -105,7 +105,6 @@ Les raons que justifiquen l’encàrrec de gestió són les següents:
 
 3 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 - DNI ** (SIG) el dia 15/04/2021 a les 09:51:23, Jordi Sierra Salsench - DNI ** (SIG) el dia 16/07/2021 a les 11:36:38, 
 
@@ -223,7 +222,6 @@ La categoria de persones interessades afectades és la dels veïns del municipi 
 
 5 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 - DNI ** (SIG) el dia 15/04/2021 a les 09:51:23, Jordi Sierra Salsench - DNI ** (SIG) el dia 16/07/2021 a les 11:36:38, 
 
@@ -257,7 +255,6 @@ El contractista, que també té la condició d'encarregat del tractament, està 
 
 6 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 - DNI ** (SIG) el dia 15/04/2021 a les 09:51:23, Jordi Sierra Salsench - DNI ** (SIG) el dia 16/07/2021 a les 11:36:38, 
 
@@ -299,7 +296,6 @@ Si se’n disposa, cal facilitar, com a mínim, la informació següent:
 
 7 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 - DNI ** (SIG) el dia 15/04/2021 a les 09:51:23, Jordi Sierra Salsench - DNI ** (SIG) el dia 16/07/2021 a les 11:36:38, 
 
@@ -343,7 +339,6 @@ La comunicació s’ha de fer en un llenguatge clar i senzill i, com a mínim, c
 
 8 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 - DNI ** (SIG) el dia 15/04/2021 a les 09:51:23, Jordi Sierra Salsench - DNI ** (SIG) el dia 16/07/2021 a les 11:36:38, Noemí Llauradó i Sans (R:P4300000I) el dia 20/07/2021 a les 12:53:02 i ** (AUT) el dia 03/08/2021 a les 10:50:05 
 
@@ -389,7 +384,6 @@ Això no obstant, si la Diputació de Tarragona establís un preu públic per la
 
 9 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 - DNI ** (SIG) el dia 15/04/2021 a les 09:51:23, Jordi Sierra Salsench - DNI ** (SIG) el dia 16/07/2021 a les 11:36:38, 
 

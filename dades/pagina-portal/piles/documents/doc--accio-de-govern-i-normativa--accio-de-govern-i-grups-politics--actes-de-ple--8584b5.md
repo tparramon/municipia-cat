@@ -60,12 +60,10 @@ Sense procedir a la seva lectura, ja que es va fer arribar còpia de la mateixa 
 
 <!-- pàgina 2 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016- 
 
 objecció. Sense cap comentari es procedeix a la seva votació i s’aprova per unanimitat. 
 
@@ -94,12 +92,10 @@ _Donar de baixa el conveni que l’Ajuntament de Les Piles té amb el Consorci L
 
 <!-- pàgina 3 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016- 
 
 _Les Piles a 21 de juny de 2106_ 
 
@@ -127,11 +123,9 @@ Els ajuntaments poden atorgar aquestes distincions per aplicació del que establ
 
 <!-- pàgina 4 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016- 
 
 
 Doncs be, igual que els ajuntaments poden atorgar aquestes distincions, de la mateixa manera les poden retirar. 
@@ -160,12 +154,10 @@ Els Òrgans de Govern de l’AJUNTAMENT DE LES PILES, en sessió ordinària de 2
 
 <!-- pàgina 5 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016- 
 
 **<u>Nom del fitxer</u>** <u>:</u> **PADRÓ VEHICLES DE TRACCIÓ MECÀNICA** . 
 
@@ -193,12 +185,10 @@ Núm. Exp.: 2016-
 
 <!-- pàgina 6 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016- 
 
 **<u>Tipus de Tractament</u>** <u>: Automatitzat</u> 
 
@@ -228,9 +218,7 @@ _nombre d’identificació fiscal; adreça postal o electrònica; telèfon; sign
 
 <!-- pàgina 7 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
-Núm. Exp.: 2016- 
 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
@@ -261,12 +249,10 @@ Núm. Exp.: 2016-
 
 <!-- pàgina 8 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016- 
 
 **<u>Transferències internacionals de dades</u>** <u>: No s’han contemplat transferències</u> internacionals de dades. 
 
@@ -296,12 +282,10 @@ Núm. Exp.: 2016-
 
 <!-- pàgina 9 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
 
-Núm. Exp.: 2016- 
 
 **<u>Cessions de dades previstes:</u>** No s’han contemplat cessions fora de les legalment establertes. 
 
@@ -331,12 +315,10 @@ Núm. Exp.: 2016-
 
 <!-- pàgina 10 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
 
-Núm. Exp.: 2016- 
 
 **<u>Suport utilitzat per a l'obtenció:</u>** Suport paper. 
 
@@ -366,12 +348,10 @@ Núm. Exp.: 2016-
 
 <!-- pàgina 11 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016- 
 
 **<u>Procedència de les dades:</u>** Del propi interessat o dels seus representants legals. Administracions Públiques 
 
@@ -401,12 +381,10 @@ Núm. Exp.: 2016-
 
 <!-- pàgina 12 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016- 
 
 **<u>Finalitat i usos previstos:</u>** Gestió de l’emissió dels rebuts corresponents a la conservació del cementiri. 
 
@@ -436,12 +414,10 @@ Núm. Exp.: 2016-
 
 <!-- pàgina 13 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016- 
 
 **Vuitè.** PADRÓ RECOLLIDA D’ESCOMBRARIES. 
 
@@ -469,9 +445,7 @@ _nombre d’identificació fiscal; adreça postal o electrònica; telèfon; sign
 
 <!-- pàgina 14 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
-Núm. Exp.: 2016- 
 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
@@ -504,12 +478,10 @@ _nombre d’identificació fiscal; adreça postal o electrònica; telèfon; sign
 
 <!-- pàgina 15 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
 
-Núm. Exp.: 2016- 
 
 **<u>Transferències internacionals de dades</u>** <u>: No s’han contemplat transferències</u> internacionals de dades. 
 
@@ -539,11 +511,9 @@ Núm. Exp.: 2016-
 
 <!-- pàgina 16 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016- 
 
 
 _naixement; edat; Nacionalitat_ ). Dades acadèmiques i professionals ( _formació i titulacions; historial acadèmic; experiència professional_ ). Dades d’ocupació laboral ( _categoria i/o grau; llocs de treball; historial laboral_ ). Dades econòmicofinanceres ( _dades bancàries_ ) 
@@ -576,12 +546,10 @@ _naixement; edat; Nacionalitat_ ). Dades acadèmiques i professionals ( _formaci
 
 <!-- pàgina 17 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
 
-Núm. Exp.: 2016- 
 
 **<u>Suport utilitzat per a l'obtenció:</u>** Suport paper. 
 
@@ -611,12 +579,10 @@ Núm. Exp.: 2016-
 
 <!-- pàgina 18 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
 
-Núm. Exp.: 2016- 
 
 **<u>Procedència de les dades:</u>** Dels propis interessats. Pares. Familiars. 
 
@@ -648,12 +614,10 @@ _nombre d’identificació fiscal; adreça postal o electrònica; telèfon_ ) _.
 
 <!-- pàgina 19 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016- 
 
 **<u>Finalitat i usos previstos:</u>** Gestió de les dades dels animals de companyia (gossos perillossos, etc.) del municipi. 
 
@@ -683,11 +647,9 @@ Núm. Exp.: 2016-
 
 <!-- pàgina 20 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016- 
 
 
 La proposta es aprovada per unanimitat. 
@@ -714,12 +676,10 @@ QUART. Suspendre potestativament pel termini de un any la tramitació de plans u
 
 <!-- pàgina 21 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016- 
 
 CINQUÈ. Fer constar que contra l’acord 4t, per tractar-se d’un acte administratiu de tràmit qualificat, es pot interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar des del dia següent de la seva notificació. 
 

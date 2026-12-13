@@ -89,8 +89,6 @@ Celestí Vilà Betriu (31/07/2023 12:48)
 
 <!-- pàgina 2 -->
 
-Consell Comarcal
-de l'Alt Urgell
 
 transferència per finançar la prestació d'aquest servei. Aquesta despesa es pot
 executar l'any 2022 i l'any 2023.
@@ -146,8 +144,6 @@ vvvv.alturgell.cat
 
 <!-- pàgina 3 -->
 
-Consell Comarcal
-de l'Alt Urgell
 
 demandes d'espais de cura en moments puntuals de l'any en el propi municipi (per
 exemple: oferir un servei de canguratge puntual o ludoteca per la Festa Major, o bé
@@ -197,13 +193,9 @@ IFE/4212/2022, de 30 de desembre, del Departament d'Igualtat i Feminismes de la
 Generalitat de Catalunya per a que l'Ajuntament de Cabó pugui destinar-los als
 serveis descrits en el punt 3 d'aquest mateix conveni.
 
-Passeig Joan Brudieu, 15 — 25700 La Seu d'Urgell — Tel. 978 8358 112 — Fax: 978 352 788 —
-vvvv.alturgell.cat
 
 <!-- pàgina 4 -->
 
-Consell Comarcal
-de l'Alt Urgell
 
 b) Iniciar el procediment per transferir l'import corresponent a l'Ajuntament de Cabó per
 
@@ -257,13 +249,9 @@ En el cas d'un control financer a posteriori per part del Departament d'Igualtat
 l'Ajuntament d'Organyà com a administració beneficiària haurà d'aportar els justificants i la
 documentació requerida, i serà qui assumiria una possible revocació o reintegrament de la
 
-Passeig Joan Brudieu, 15 — 25700 La Seu d'Urgell — Tel. 978 8358 112 — Fax: 978 352 788 —
-vvvv.alturgell.cat
 
 <!-- pàgina 5 -->
 
-Consell Comarcal
-de l'Alt Urgell
 
 subvenció en el cas que a criteri del departament, no s'hagin complert les bases i la
 convocatòria de la subvenció.
@@ -285,5 +273,3 @@ través d'addenda.
 l en prova de conformitat signen aquest document amb signatura electrònica, a la data de la
 darrera de les signatures.
 
-Passeig Joan Brudieu, 15 — 25700 La Seu d'Urgell — Tel. 978 8358 112 — Fax: 978 352 788 —
-vvvv.alturgell.cat

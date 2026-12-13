@@ -92,7 +92,6 @@ _Finca segregada de la registral 50: URBANA.- Porció de terreny urbà situat a 
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS Núm.: **2025/42** ,Núm. Anotació Sortida: **108** , Data Sortida: **07/03 /2025 9:42:00** 
 
 **DOCUMENT** DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/42_ATORGAMENT LLICÈNCIA SEGREGACIÓ LA PLAÇA_05032025** 
 
@@ -148,7 +147,6 @@ inclou la masia   i les seves edificacions complementàries. Termeneja: al<br>no
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS Núm.: **2025/42** ,Núm. Anotació Sortida: **108** , Data Sortida: **07/03 /2025 9:42:00** 
 
 **DOCUMENT** 
 
@@ -198,7 +196,6 @@ _20.2 Es poden dividir els terrenys compresos en una finca afectada parcialment 
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2025/42** ,Núm. Anotació Sortida: **108** , Data Sortida: **07/03 /2025 9:42:00** 
 
 **DOCUMENT** DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/42_ATORGAMENT LLICÈNCIA SEGREGACIÓ LA PLAÇA_05032025** 
 
@@ -244,7 +241,6 @@ _21.2 Si una finca comprèn terrenys que, en part, tenen la condició de solar i
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS Núm.: **2025/42** ,Núm. Anotació Sortida: **108** , Data Sortida: **07/03 /2025 9:42:00** 
 
 **DOCUMENT** DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/42_ATORGAMENT LLICÈNCIA SEGREGACIÓ LA PLAÇA_05032025** 
 
@@ -295,7 +291,6 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS Núm.: **2025/42** ,Núm. Anotació Sortida: **108** , Data Sortida: **07/03 /2025 9:42:00** 
 
 **DOCUMENT** DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/42_ATORGAMENT LLICÈNCIA SEGREGACIÓ LA PLAÇA_05032025** 
 

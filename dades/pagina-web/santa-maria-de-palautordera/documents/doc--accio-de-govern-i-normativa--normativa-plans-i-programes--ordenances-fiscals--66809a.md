@@ -95,7 +95,6 @@ _Els abonaments seran_ **_transferibles menys els de temporada completa i els so
 
 - Els monitors estan exclosos del pagament de l’entrada. 
 
-Ordenança Núm. 17 
 
 2
 
@@ -137,7 +136,6 @@ La present Ordenança, aprovada provisionalment per la Junta de Govern celebrada
 
 El Secretari, Vist i plau, L’Alcalde 
 
-Ordenança Núm. 17 
 
 3
 
@@ -145,7 +143,6 @@ Ordenança Núm. 17
 
 Francesc Palau Sabater Jordi Xena i Ibàñez 
 
-Ordenança Núm. 17 
 
 4
 

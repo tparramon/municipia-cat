@@ -115,7 +115,6 @@ No s’aplicaran bonificacions ni reduccions per a la determinació del deute.
 |C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413<br>ajuntament@elportdelaselva.cat – NIF P-1714900-F<br>3. Per còpia de documents inclosos en expedients d’antiguitat superior a 5||
 
 
-Plana 3 / 5
 
 <!-- pàgina 4 -->
 
@@ -163,5 +162,4 @@ Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodue
 
 C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F 
 
-Plana 5 / 5
 

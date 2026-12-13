@@ -30,7 +30,6 @@ Versió: 04
 
 <!-- pàgina 2 -->
 
-Ajuntament dels Garidells 
 
 Registre d’ Activitats de Tractament Data: 31/01/2025 
 
@@ -116,11 +115,8 @@ Telèfon: 977-29-66-99
 
 <!-- pàgina 5 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -174,11 +170,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 6 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -204,11 +197,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 7 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -260,11 +250,8 @@ Tribunal superior de justícia . Dades de contacte al portal de transparència
 
 <!-- pàgina 8 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -288,11 +275,9 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 9 -->
 
-Ajuntament dels Garidells 
 
 Data: 31/01/2025 Versió: 04 
 
-Registre d’ Activitats de Tractament 
 
 ### **<mark>3. Alcaldia</mark>** 
 
@@ -338,11 +323,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 10 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -364,11 +346,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 11 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -428,11 +407,8 @@ Registre de dades dels càrrecs electes, nomenaments, delegacions, renúncies, c
 
 <!-- pàgina 12 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -482,11 +458,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 13 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -542,7 +515,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Ajuntament dels Garidells Registre d’ Activitats de Tractament 
 
-Data: 31/01/2025 
 
 Versió: 04 
 
@@ -566,11 +538,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 15 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -628,11 +597,8 @@ Dades tractades:
 
 <!-- pàgina 16 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -662,11 +628,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 17 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -720,11 +683,8 @@ NIF / DNI / Passaport / NIE
 
 <!-- pàgina 18 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -756,11 +716,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 19 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -820,11 +777,8 @@ Dades tractades:
 
 <!-- pàgina 20 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -856,11 +810,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 21 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -912,11 +863,8 @@ f) Número de document nacional d'identitat o, tractant-se d'estrangers:
 
 <!-- pàgina 22 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -958,7 +906,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 23 -->
 
-Ajuntament dels Garidells 
 
 Registre d’ Activitats de Tractament Data: 31/01/2025 
 
@@ -1018,11 +965,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 24 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -1044,7 +988,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 25 -->
 
-Ajuntament dels Garidells 
 
 Registre d’ Activitats de Tractament Data: 31/01/2025 
 
@@ -1108,11 +1051,8 @@ Gestió de la contractació municipal
 
 <!-- pàgina 26 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -1144,11 +1084,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 27 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -1194,11 +1131,8 @@ Gestió del registre d'entrada i sortida de documents de l' Ajuntament, en els t
 
 <!-- pàgina 28 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -1226,11 +1160,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 29 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -1280,11 +1211,8 @@ Autoritat Catalana de Protecció de dades
 
 <!-- pàgina 30 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -1308,11 +1236,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 31 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -1362,11 +1287,8 @@ GAIP. APDCAT
 
 <!-- pàgina 32 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -1394,11 +1316,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 33 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -1454,11 +1373,8 @@ Processos participatius, expedients d’entitats i associacions del municipi, qu
 
 <!-- pàgina 34 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -1484,11 +1400,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 35 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -1544,11 +1457,8 @@ Dades tractades:
 
 <!-- pàgina 36 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -1582,11 +1492,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 37 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -1646,11 +1553,8 @@ Dades tractades:
 
 <!-- pàgina 38 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -1680,11 +1584,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 39 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -1748,7 +1649,6 @@ Dades tractades:
 
 <!-- pàgina 40 -->
 
-Ajuntament dels Garidells 
 
 Registre d’ Activitats de Tractament Data: 31/01/2025 
 
@@ -1782,11 +1682,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 41 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -1836,7 +1733,6 @@ Dades tractades:
 
 <!-- pàgina 42 -->
 
-Ajuntament dels Garidells 
 
 Registre d’ Activitats de Tractament Data: 31/01/2025 
 
@@ -1906,11 +1802,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 43 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -1936,11 +1829,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 44 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2002,11 +1892,8 @@ Dades tractades:
 
 <!-- pàgina 45 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2038,11 +1925,9 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 46 -->
 
-Ajuntament dels Garidells 
 
 Data: 31/01/2025 Versió: 04 
 
-Registre d’ Activitats de Tractament 
 
 ### **<mark>21. Gestió del pressupost, comptabilitat i tresoreria</mark>** 
 
@@ -2096,7 +1981,6 @@ Sindicatura de Comptes de la Generalitat de Catalunya, Tribunal de Comptes, Mini
 
 <!-- pàgina 47 -->
 
-Ajuntament dels Garidells 
 
 Registre d’ Activitats de Tractament Data: 31/01/2025 
 
@@ -2124,11 +2008,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 48 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2184,11 +2065,8 @@ Gestió del procediment de cobrament de tributs i ingressos de dret  públic de 
 
 <!-- pàgina 49 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2216,11 +2094,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 50 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2276,11 +2151,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 51 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2304,11 +2176,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 52 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2360,11 +2229,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 53 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2388,11 +2254,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 54 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2442,11 +2305,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 55 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2470,11 +2330,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 56 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2524,11 +2381,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 57 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2552,11 +2406,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 58 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2614,11 +2465,8 @@ Dades tractades:
 
 <!-- pàgina 59 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2642,11 +2490,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 60 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2700,11 +2545,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 61 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2726,11 +2568,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 62 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2788,11 +2627,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 63 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2816,11 +2652,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 64 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2876,11 +2709,8 @@ Departament de Territori i Sostenibilitat.  Portal transparència d’acord amb 
 
 <!-- pàgina 65 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2906,11 +2736,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 66 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2966,11 +2793,8 @@ Departament de Territori i Sostenibilitat.
 
 <!-- pàgina 67 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -2996,11 +2820,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 68 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3052,11 +2873,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 69 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3078,11 +2896,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 70 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3138,11 +2953,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 71 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3166,11 +2978,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 72 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3226,11 +3035,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 73 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3254,11 +3060,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 74 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3318,11 +3121,8 @@ Dades tractades:
 
 <!-- pàgina 75 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3352,11 +3152,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 76 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3412,11 +3209,8 @@ Interessats
 
 <!-- pàgina 77 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3446,11 +3240,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 78 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3508,11 +3299,8 @@ Dades tractades:
 
 <!-- pàgina 79 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3540,11 +3328,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 80 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3600,11 +3385,8 @@ Versió: 04
 
 <!-- pàgina 81 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3632,11 +3414,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 82 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3692,11 +3471,8 @@ Publicació de les dades
 
 <!-- pàgina 83 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3720,11 +3496,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 84 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3768,11 +3541,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 85 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3790,11 +3560,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 86 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3856,11 +3623,8 @@ No es preveuen
 
 <!-- pàgina 87 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3880,11 +3644,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 88 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -3932,7 +3693,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 89 -->
 
-Ajuntament dels Garidells 
 
 Registre d’ Activitats de Tractament Data: 31/01/2025 
 
@@ -3956,11 +3716,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 90 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -4004,11 +3761,8 @@ Després de la petició de supressió, les dades podran quedar bloquejades duran
 
 <!-- pàgina 91 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 
@@ -4054,11 +3808,8 @@ Les dades no es comuniquen a tercers excepte a l'autoritat administrativa o judi
 
 <!-- pàgina 92 -->
 
-Ajuntament dels Garidells 
 
-Data: 31/01/2025 
 
-Registre d’ Activitats de Tractament 
 
 Versió: 04 
 

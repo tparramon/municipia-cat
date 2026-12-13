@@ -50,9 +50,7 @@ c/ Major, 7 – 17731 TERRADES (Alt Empordà) Tel 972569048 <u>ajuntament@terrad
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5472902f-b0f2-410c-8ade-a11ed5676fff Origen: Ciutadà Identificador document original: ES_L01171962_2024_26646023 Data d'impressió: 11/06/2024 20:17:38 Pàgina 2 de 4 
 
-EXPEDIENT X2024000119 
 
-ÒRGAN EXPEDIENT AJUNTAMENT SIGNATURES 1.- Lluís Muñoz Lloret (TCAT) (Secretari - Interventor), 10/06/2024 23:20 
 
 
 # AJUNTAMENT DE TERRADES 
@@ -75,7 +73,6 @@ Per tot  això, el Ple de l’Ajuntament **ACORDA: Primer.-** Procedir a realitz
 
 ## **PRESIDENT** 
 
-c/ Major, 7 – 17731 TERRADES (Alt Empordà) Tel 972569048 <u>ajuntament@terrades.cat</u>
 
 <!-- pàgina 3 -->
 
@@ -94,15 +91,12 @@ PRESIDENT SUPLENT SEGON NÚM. ORDRE LLISTA: U0130 Nom: ROSA MARIA JACAS VERDAGUE
 
 **VOCAL SEGON** NÚM. ORDRE LLISTA: U0053 Nom: JOAN COLLADO PUENTEDURA Identificador: 41.....6K VOCAL 2n SUPLENT PRIMER NÚM. ORDRE LLISTA: U0194 Nom: MARIA TERESA PLANAS BUENAVENTURA Identificador: 40.....4V VOCAL 2n SUPLENT SEGON 
 
-c/ Major, 7 – 17731 TERRADES (Alt Empordà) Tel 972569048 <u>ajuntament@terrades.cat</u>
 
 <!-- pàgina 4 -->
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5472902f-b0f2-410c-8ade-a11ed5676fff Origen: Ciutadà Identificador document original: ES_L01171962_2024_26646023 Data d'impressió: 11/06/2024 20:17:38 Pàgina 4 de 4 
 
-EXPEDIENT X2024000119 
 
-ÒRGAN EXPEDIENT AJUNTAMENT SIGNATURES 1.- Lluís Muñoz Lloret (TCAT) (Secretari - Interventor), 10/06/2024 23:20 
 
 
 # AJUNTAMENT DE TERRADES 
@@ -127,4 +121,3 @@ El Secretari,
 
 Lluis Muñoz i Lloret 
 
-c/ Major, 7 – 17731 TERRADES (Alt Empordà) Tel 972569048 <u>ajuntament@terrades.cat</u>

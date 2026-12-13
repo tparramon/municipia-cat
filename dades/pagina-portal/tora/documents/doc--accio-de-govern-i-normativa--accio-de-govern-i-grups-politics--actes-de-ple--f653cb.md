@@ -95,7 +95,6 @@ S’aprova per unanimitat dels assistents.
 
 **Acord:** Donar compte del decret d’Alcaldia núm. 50/2016 que tot seguit es transcriu: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -122,7 +121,6 @@ Elaborada la liquidació del pressupost de l’exercici 2015 s’obté, a 31 de 
 
 # **Romanent de tresoreria:** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -210,7 +208,6 @@ L’article 21 de la LOEPSF,  estableix que les entitats locals que no hagin ass
 
 7. En el cas d'aprovar la liquidació del Pressupost de l'Entitat amb l'incompliment de l'objectiu d'estabilitat pressupostària, l'objectiu de deute o de la regla de despesa, s’haurà d'aprovar pel Ple de la Corporació un Pla Econòmic Financer de reequilibri per l'any en curs i el següent (art. 21 LOEPSF). Aquest pla s'obtindrà com a consolidació dels plans individuals de les entitats que s'inclouen en l'anàlisi. El pla econòmic financer, si s'escau, s'ha d'elevar al Ple en el termini màxim d'un mes des de què es posi de manifest el desequilibri, i en el cas de les entitats locals no incloses en l'àmbit subjectiu dels articles 111 i 135 TRLRHL, el pla no requerirà cap aprovació addicional, ha de ser comunicat a l'òrgan competent de la tutela de la Comunitat Autònoma. El Ple disposa de dos mesos des de la presentació del pla per a la seva aprovació. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -242,7 +239,6 @@ El Sr. Roman RAGA i LLEIDA, regidor del grup municipal de Independents per a la 
 
 **Abstencions: 2** ( la regidora la Sra. Mercè VALLS i QUEROL i el regidor el Sr. Rubén PASTOR i TOMÀS del grup municipal de Convergència i Unió (CiU)) 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -272,7 +268,6 @@ Per tant, es proposa al Ple ACORDAR:
 
 Per tant, el pressupost resumit per capítols, és el següent: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -305,7 +300,6 @@ _<mark>Càlcul a partir de les dades de la previsió de la despesa del nou press
 
 **TERCER.-** Aprovar la plantilla de personal que s’ha detallat. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -337,7 +331,6 @@ El Sr. Alcalde manifesta que tot i que això és una bona idea resulta una mica 
 
 El Sr. Roman RAGA i LLEIDA, regidor del grup municipal de Independents per a la Segarra - Junts per Torà (InSe), pregunta sobre les despeses de la residència i si els ingressos cobreixen el cost de la prestació del servei. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -373,7 +366,6 @@ To seguit, la Sra. Mercè VALLS i QUEROL efectua l’explicació del vot dient q
 
 El Sr. Josep M. ALSINA i SIMÓ diu que si hagués tingut de posar alguna objecció hauria estat aquesta, però que són conscients de la situació administrativa i financera de l’ajuntament això no ho tenen en compte, perquè s’ha d’entendre el dèficit de personal i també que les partides estan 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -417,7 +409,6 @@ Atès que el límit de despesa fou calculat de forma errònia a la Liquidació d
 
 Com a imports orientatius es podria prendre la diferència entre les obligacions reconegudes de 2012 i les de 2015 i que suposaria que dels 149 mil euros d’incompliment uns 60 mil 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -449,7 +440,6 @@ En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d�
 
 La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Convergència i Unió (CiU), diu que el rati d’endeutament del 2011 era del 125% i ara s’ha situat en el 78,39 %, s’alegra de veure 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -477,7 +467,6 @@ Atès que aquest Pla local marcarà el guiatge durant els propers 4 anys, en qu�
 
 Atès que és considera competència plenària l’adopció d’acords en aquesta matèria, d’acord amb el que preveuen els articles 22.2 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -518,7 +507,6 @@ S’adjunta la relació de decrets pendents de donar-ne compte al Ple:
 |54-b/2016|30/06/2016|Resolució borsa de treball plaça llar infants per al mes de juliol|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -552,7 +540,6 @@ La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Convergència i Un
 
 Entre el mes de setembre i octubre s’haurà de decidir que es voldrà fer amb la concessió de l’aigua, passada la festa major es convocarà la comissió de l’aigua per començar a decidir. Manifesta que portar el 100% de la gestió de l’aigua des de l’ajuntament no és massa viable, que hi ha una empresa interessada a agafar la gestió del servei, i el tema de la MAAS està encara molt verd. La qüestió seria renovar amb CASSA o CONGIAC però com que aquests porten municipis més grans no se sap si els interessaria. El Sr. Màrius CODINA i CLOSA, regidor no adscrit, pregunta si hi hauria dos persones del poble que ho poguessin portar. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -588,7 +575,6 @@ El Sr. Alcalde diu que fa menys de 10 dies que hi ha data estipulada d’inici d
 
 La Sra. Mercè VALLS i QUEROL, pregunta sobre les piscines. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 17 -->
 
@@ -614,7 +600,6 @@ El Sr. Alcalde li respon que el tècnic Esteve hi estava treballant.
 
 - **e)** Plaça de la Font 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 18 -->
 
@@ -636,5 +621,4 @@ La Secretària,                                                              L�
 
 Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

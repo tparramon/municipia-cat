@@ -155,7 +155,6 @@ DATOS DEL CONTRATISTA
 
 CIF: J60697000 - MATERIALS SOLER SCP - SPAIN (ESPANA)
 
-Fecha y Hora: 27/05/2014 09:55:17
 
 http://rpc.meh.es/regcon2/contratos/Justificante.aspx tipo CONTRATO — 02/03/2016
 
@@ -242,7 +241,6 @@ DATOS DEL CONTRATISTA
 
 CIF: J60697000 - MATERIALS SOLER SCP.- SPAIN (ESPANA)
 
-Fecha y Hora: 27/05/2014 10:12:45
 
 http://rpc.meh.es/regcon2/contratos/) ustificante.aspxtipo- CONTRATO 02/03/2016
 
@@ -424,7 +422,6 @@ DATOS DEL CONTRATISTA
 
 CIF: J60697000 - MATERIALS SOLER SCP - SPAIN (ESPANA)
 
-Fecha y Hora: 08/07/2014 12:29:16
 
 http //pemeh.es/re gcon2/contratos/3 ustificante.aspx2tipocCONTRATO 02/03/2016
 
@@ -485,7 +482,6 @@ DATOS DEL CONTRATISTA
 
 CIF: B63914295 - EXCAVACIONS 1 ENDERROCS COTAZERO SL - SPAIN (ESPANA)
 
-Fecha y Hora: 14/07/2014 13:38:53
 
 http://rpc.meh.es/regcon2/contratos/ ustificante.aspx"tipozcCONTRATO 02/03/2016
 
@@ -542,7 +538,6 @@ DATOS DEL CONTRATISTA
 
 CIF: A27178789 - INSTITUTO DE GESTIN SANITARIA SA - SPAIN (ESPANA)
 
-Fecha y Hora: 25/02/2014 14:53:18
 
 http://rpc,meh.es/regcon2/contratos/Justificante.aspx tipocCONTRATO 02/03/2016
 
@@ -621,7 +616,6 @@ DATOS DEL CONTRATISTA
 NIF: 35104293Z - FRANCESC CASTELLS OLLE - SPAIN (ESPANA)
 - SPAIN (ESPANA)
 
-Fecha y Hora: 10/12/2014 14:28:56
 
 http://tpe.meh.es/regeon2/contratos/Tustificante.aspxítipo-CONTRATO o 02/03/2016
 
@@ -691,7 +685,6 @@ DATOS DEL CONTRATISTA
 
 CIF: B62122791 - SEGALS CARRERA SLP - SPAIN (ESPANA)
 
-Fecha y Hora: 05/08/2014 17:43:15
 
 http://rpe.meh.es/regcon2/contratos/Tustificante.aspxítipo-CONTRATO
 
@@ -767,7 +760,6 @@ DATOS DEL CONTRATISTA
 
 CIF: G61784898 - FUNDACIO ACCIO BAIX MONTSENY x SPAIN (ESPANA)
 
-Fecha y Hora: 31/07/2014 17:18:22
 
 http://rpc.meh.es/regcon2/contratos/Justificante.aspx tipo CONTRATO 02/03/2016
 
@@ -844,7 +836,6 @@ DATOS DEL CONTRATISTA
 CIF: B63054225 - j RIERA MAGATZEM CONSTRUCCI SL - SPAIN (ESPANA)
 CIF: J60697000 - MATERIALS SOLER SCP - SPAIN (ESPANA)
 
-Fecha y Hora: 16/09/2014 13:03:24
 
 http://rpc.meh.es/regcon2/contratos/Justificante.aspxPtipocCONTRATO l 02/03/2016
 
@@ -931,7 +922,6 @@ DATOS DEL CONTRATISTA
 
 CIF: A60157468 - ILUMINACION DISANO SA - SPAIN (ESPANA)
 
-Fecha y Hora: 10/12/2014 14:02:57
 
 http://rpc.meh.es/regcon2/contratos/Justificante.aspxTtipocCONTRATO 02/03/2016
 
@@ -1018,7 +1008,6 @@ DATOS DEL CONTRATISTA
 
 CIF: A78974573 - OVERLEASE SA SOCIEDAD UNIPERSONAL - SPAIN (ESPANA)
 
-Fecha y Hora: 30/12/2014 11:08:35
 
 http://rpe.meh.es/regcon2/contratos/Justificante.aspx "tipo CONTRATO
 
@@ -1102,7 +1091,6 @@ DATOS DEL CONTRATISTA
 NIF: 35041341) - OLEGUER CLAUSELLS VERGES - SPAIN (ESPANA)
 - SPAIN (ESPANA)
 
-Fecha y Hora: 07/08/2014 10:10:28
 
 http://rpe.meh.es/regcon2/contratos/Justificante.aspx tipo CONTRATO 02/03/2016 :
 
@@ -1180,7 +1168,6 @@ DATOS DEL CONTRATISTA
 
 CIF: A58069352 - AUTOMBILS PRUNA SAU - SPAIN (ESPANA)
 
-Fecha y Hora: 06/11/2014 10:34:10
 
 http://rpe.meh.es/regcon2/ contratos/Justificante.aspx tipo CONTRATO
 
@@ -1265,7 +1252,6 @@ DATOS DEL CONTRATISTA
 NIF: 77616900L - JORDI SABE TORT - SPAIN (ESPANA)
 - SPAIN (ESPANA)
 
-Fecha y Hora: 17/11/2014 19:48:29
 
 http://ipe,meh.es/regcon2/contratos/Tustificante.aspxítipo-CONTRATO
 
@@ -1431,7 +1417,6 @@ DATOS DEL CONTRATISTA
 
 CIF: B60756574 - OBRES ORTUNO SL - SPAIN (ESPANA)
 
-Fecha y Hora: 14/10/2014 11:57:02
 
 http://rpe.meh.es/regcon2/contratos/J ustificante.aspx"tipo-CONTRATO
 
@@ -1511,7 +1496,6 @@ DATOS DEL CONTRATISTA
 
 CIF: 360697000 - MATERIALS SOLER SCP - SPAIN (ESPANA)
 
-Fecha y Hora: 16/09/2014 13:35:04
 
 http://rpc.meh.es/regcon2/contratos/J ustificante.aspx tipo CONTRATO
 

@@ -79,7 +79,6 @@ Codi Segur de Verificació (CSV): 6b70f02c041280c4202f   Adreça de validació: 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 3 de 114 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -213,7 +212,6 @@ Pla Local de Prevenció de Residus Municipals de Santa Maria de Palautordera 202
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 6 de 114 
 
-EXPEDIENT X2022000268 
 
 SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari - Aprovat inicialment per la Junta de Govern Local en sessió ordinària de data 29/9/2022.), 14/10/2022 13:31 2.- SERVEIS AOC. Aprovat definitivament al no presentar-se al·legacions a l'acord d'aprovació inicial adoptat per la Junta de Govern Local en sessió ordinària de data 29/9/2022. 
 
@@ -247,7 +245,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 7 de 114 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -279,7 +276,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 8 de 114 
 
-EXPEDIENT X2022000268 
 
 SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari - Aprovat inicialment per la Junta de Govern Local en sessió ordinària de data 29/9/2022.), 14/10/2022 13:31 2.- SERVEIS AOC. Aprovat definitivament al no presentar-se al·legacions a l'acord d'aprovació inicial adoptat per la Junta de Govern Local en sessió ordinària de data 29/9/2022. 
 
@@ -313,7 +309,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -347,7 +342,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 <!-- pàgina 10 -->
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -391,7 +385,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 11 de 114 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -425,7 +418,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -461,7 +453,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 13 de 114 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -495,7 +486,6 @@ Codi Segur de Verificació (CSV): 6b70f02c041280c4202f   Adreça de validació: 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 14 de 114 
 
@@ -547,7 +537,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -589,7 +578,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 DOCUMENT PROJECT 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -625,7 +613,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 17 de 114 
 
@@ -648,7 +635,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 18 de 114 
 
@@ -693,7 +679,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 19 de 114 
 
-EXPEDIENT X2022000268 
 
 SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari - Aprovat inicialment per la Junta de Govern Local en sessió ordinària de data 29/9/2022.), 14/10/2022 13:31 2.- SERVEIS AOC. Aprovat definitivament al no presentar-se al·legacions a l'acord d'aprovació inicial adoptat per la Junta de Govern Local en sessió ordinària de data 29/9/2022. 
 
@@ -742,7 +727,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 20 de 114 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -793,7 +777,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 21 de 114 
 
@@ -856,7 +839,6 @@ Codi Segur de Verificació (CSV): 6b70f02c041280c4202f   Adreça de validació: 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 23 de 114 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -899,7 +881,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 <!-- pàgina 24 -->
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -947,7 +928,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -989,7 +969,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 26 de 114 
 
-EXPEDIENT X2022000268 
 
 SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari - Aprovat inicialment per la Junta de Govern Local en sessió ordinària de data 29/9/2022.), 14/10/2022 13:31 2.- SERVEIS AOC. Aprovat definitivament al no presentar-se al·legacions a l'acord d'aprovació inicial adoptat per la Junta de Govern Local en sessió ordinària de data 29/9/2022. 
 
@@ -1025,7 +1004,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 27 de 114 
 
@@ -1057,7 +1035,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 DOCUMENT PROJECT 
 
-EXPEDIENT X2022000268 
 
 Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 28 de 114 
 
@@ -1085,7 +1062,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 DOCUMENT PROJECT 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1115,7 +1091,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 30 de 114 
 
@@ -1137,7 +1112,6 @@ Codi Segur de Verificació (CSV): 6b70f02c041280c4202f   Adreça de validació: 
 
 <!-- pàgina 31 -->
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1173,7 +1147,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 DOCUMENT PROJECT 
 
-EXPEDIENT X2022000268 
 
 Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 32 de 114 
 
@@ -1196,7 +1169,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 33 de 114 
 
@@ -1217,7 +1189,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 34 de 114 
 
@@ -1238,7 +1209,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1284,7 +1254,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 36 de 114 
 
@@ -1322,7 +1291,6 @@ Codi Segur de Verificació (CSV): 6b70f02c041280c4202f   Adreça de validació: 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 37 de 114 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1371,7 +1339,6 @@ Codi Segur de Verificació (CSV): 6b70f02c041280c4202f   Adreça de validació: 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 38 de 114 
 
-EXPEDIENT X2022000268 
 
 SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari - Aprovat inicialment per la Junta de Govern Local en sessió ordinària de data 29/9/2022.), 14/10/2022 13:31 2.- SERVEIS AOC. Aprovat definitivament al no presentar-se al·legacions a l'acord d'aprovació inicial adoptat per la Junta de Govern Local en sessió ordinària de data 29/9/2022. 
 
@@ -1433,7 +1400,6 @@ Codi Segur de Verificació (CSV): 6b70f02c041280c4202f   Adreça de validació: 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 39 de 114 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1480,7 +1446,6 @@ Codi Segur de Verificació (CSV): 6b70f02c041280c4202f   Adreça de validació: 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 40 de 114 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1548,7 +1513,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 42 de 114 
 
@@ -1588,7 +1552,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 43 de 114 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1636,7 +1599,6 @@ Codi Segur de Verificació (CSV): 6b70f02c041280c4202f   Adreça de validació: 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 44 de 114 
 
-EXPEDIENT X2022000268 
 
 SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari - Aprovat inicialment per la Junta de Govern Local en sessió ordinària de data 29/9/2022.), 14/10/2022 13:31 2.- SERVEIS AOC. Aprovat definitivament al no presentar-se al·legacions a l'acord d'aprovació inicial adoptat per la Junta de Govern Local en sessió ordinària de data 29/9/2022. 
 
@@ -1681,7 +1643,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 45 de 114 
 
@@ -1715,7 +1676,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 46 de 114 
 
@@ -1751,7 +1711,6 @@ Codi Segur de Verificació (CSV): 6b70f02c041280c4202f   Adreça de validació: 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 47 de 114 
 
-EXPEDIENT X2022000268 
 
 SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari - Aprovat inicialment per la Junta de Govern Local en sessió ordinària de data 29/9/2022.), 14/10/2022 13:31 2.- SERVEIS AOC. Aprovat definitivament al no presentar-se al·legacions a l'acord d'aprovació inicial adoptat per la Junta de Govern Local en sessió ordinària de data 29/9/2022. 
 
@@ -1780,7 +1739,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1814,7 +1772,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1875,7 +1832,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 50 de 114 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1915,7 +1871,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 DOCUMENT PROJECT 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1964,7 +1919,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 <!-- pàgina 52 -->
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1998,7 +1952,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 53 de 114 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -2044,7 +1997,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 54 de 114 
 
@@ -2070,7 +2022,6 @@ Inclusió de criteris ambientals a la compra de<br>TR.4 productes i contractaci�
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 55 de 114 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -2102,7 +2053,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 56 de 114 
 
@@ -2152,7 +2102,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 57 de 114 
 
@@ -2207,7 +2156,6 @@ Codi Segur de Verificació (CSV): 6b70f02c041280c4202f   Adreça de validació: 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 58 de 114 
 
-EXPEDIENT X2022000268 
 
 SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari - Aprovat inicialment per la Junta de Govern Local en sessió ordinària de data 29/9/2022.), 14/10/2022 13:31 2.- SERVEIS AOC. Aprovat definitivament al no presentar-se al·legacions a l'acord d'aprovació inicial adoptat per la Junta de Govern Local en sessió ordinària de data 29/9/2022. 
 
@@ -2239,7 +2187,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 59 de 114 
 
@@ -2262,7 +2209,6 @@ SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari - Aprovat inicialment pe
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 60 de 114 
 
@@ -2296,7 +2242,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 61 de 114 
 
@@ -2310,7 +2255,6 @@ Informe final. Aquesta revisió s'ha de realitzar quan acabi el període d'aplic
 
 <!-- pàgina 62 -->
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -2408,7 +2352,6 @@ Pla Local de Prevenció de Residus Municipals de Santa Maria de Palautordera 202
 
 <!-- pàgina 64 -->
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -2466,7 +2409,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 65 de 114 
 
@@ -2492,7 +2434,6 @@ Realització de sessions de formació per a la transmissió dels conceptes bàsi
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 66 de 114 
 
@@ -2530,7 +2471,6 @@ La implicació ciutadana és clau per aconseguir l’èxit de l’actuació. Per
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 67 de 114 
 
@@ -2596,7 +2536,6 @@ Codi Segur de Verificació (CSV): 6b70f02c041280c4202f   Adreça de validació: 
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -2648,7 +2587,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 69 de 114 
 
@@ -2678,7 +2616,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 70 de 114 
 
@@ -2731,7 +2668,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -2769,7 +2705,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 72 de 114 
 
@@ -2817,7 +2752,6 @@ Descripció de l’acció i tasques ( _U- Única; P- Periòdica; C- Contínua_ )
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 73 de 114 
 
@@ -2843,7 +2777,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 74 de 114 
 
@@ -2891,7 +2824,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -2937,7 +2869,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -2987,7 +2918,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 77 de 114 
 
@@ -3013,7 +2943,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -3043,7 +2972,6 @@ DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea58
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari - Aprovat inicialment per la Junta de Govern Local en sessió ordinària de data 29/9/2022.), 14/10/2022 13:31 2.- SERVEIS AOC. Aprovat definitivament al no presentar-se al·legacions a l'acord d'aprovació inicial adoptat per la Junta de Govern Local en sessió ordinària de data 29/9/2022. 
 
@@ -3057,7 +2985,6 @@ PC.1 Desmaterialització de la informació de l’Ajuntament i empreses proveïd
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 80 de 114 
 
@@ -3105,7 +3032,6 @@ PC.2 Mesures de limitació de la publicitat directa<br>Paper i cartró   Reducci
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 82 de 114 
 
@@ -3159,7 +3085,6 @@ Recursos humans i materials necessaris
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 83 de 114 
 
@@ -3185,7 +3110,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -3237,7 +3161,6 @@ Amb l’objectiu de conscienciar a la població de l’increment dels envasos de
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 85 de 114 
 
@@ -3263,7 +3186,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 86 de 114 
 
@@ -3297,7 +3219,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 87 de 114 
 
@@ -3337,7 +3258,6 @@ _*Inclou la visita inicial a tots els comerços del municipi (de manera conjunta
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 88 de 114 
 
@@ -3389,7 +3309,6 @@ Descripció de l’acció i tasques ( _U- Única; P- Periòdica; C- Contínua_ )
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 89 de 114 
 
@@ -3421,7 +3340,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 90 de 114 
 
@@ -3466,7 +3384,6 @@ Per tal de reduir l’ús de residus plàstics d’un sol ús, es proposen les s
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -3504,7 +3421,6 @@ Pla Local de Prevenció de Residus Municipals de Santa Maria de Palautordera 202
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 92 de 114 
 
@@ -3571,7 +3487,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 94 de 114 
 
@@ -3622,7 +3537,6 @@ Aquesta actuació pretén incrementar el nombre de begudes reutilitzables especi
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 95 de 114 
 
@@ -3657,7 +3571,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -3699,7 +3612,6 @@ Descripció de l’acció i tasques ( _U- Única; P- Periòdica; C- Contínua_ )
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -3743,7 +3655,6 @@ Pla Local de Prevenció de Residus Municipals de Santa Maria de Palautordera 202
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -3797,7 +3708,6 @@ Descripció de l’acció i tasques ( _U- Única; P- Periòdica; C- Contínua_ )
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -3825,7 +3735,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -3874,7 +3783,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -3902,7 +3810,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -3954,7 +3861,6 @@ Codi Segur de Verificació (CSV): 6b70f02c041280c4202f   Adreça de validació: 
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -3982,7 +3888,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 104 de 114 
 
@@ -4027,7 +3932,6 @@ Codi Segur de Verificació (CSV): 6b70f02c041280c4202f   Adreça de validació: 
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 105 de 114 
 
@@ -4053,7 +3957,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -4112,7 +4015,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 DOCUMENT PROJECT 
 
-EXPEDIENT X2022000268 
 
 Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 107 de 114 
 
@@ -4148,7 +4050,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 108 de 114 
 
@@ -4170,7 +4071,6 @@ TR.3. Donar continuïtat a la celebració de la Setmana Europea de la Prevenció
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -4234,7 +4134,6 @@ Codi Segur de Verificació (CSV): 6b70f02c041280c4202f   Adreça de validació: 
 
 <!-- pàgina 110 -->
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 110 de 114 
 
@@ -4263,7 +4162,6 @@ TR.4. Inclusió de criteris ambientals en la compra de productes i contractació
 
 ÒRGAN 
 
-EXPEDIENT X2022000268 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -4287,7 +4185,6 @@ Codi Segur de Verificació (CSV): 6b70f02c041280c4202f   Adreça de validació: 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 112 de 114 
 
@@ -4340,7 +4237,6 @@ Codi Segur de Verificació (CSV): 6b70f02c041280c4202f   Adreça de validació: 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000268 
 
 DOCUMENT PROJECT Codi Segur de Verificació: c9b5761a-0042-401e-925d-1769b55ea589 Origen: Administració Identificador document original: ES_L01081000_2022_1867780 Data d'impressió: 12/12/2022 13:20:35 Pàgina 114 de 114 
 

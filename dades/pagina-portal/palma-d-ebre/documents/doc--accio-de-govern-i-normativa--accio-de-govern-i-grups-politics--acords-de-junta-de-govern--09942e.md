@@ -81,8 +81,6 @@ TERCER.- Comunicar-ho a Intervenció i a Tresoreria, a l'efecte de registrar les
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 3 -->
@@ -122,8 +120,6 @@ S'ha aprovat per unanimitat dels assistents.
 - L'execució del contracte es realitzaran amb subjecció al informe de necessitats. Codi CPV: 77311000-3. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 4 -->
@@ -159,8 +155,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 S'ha aprovat per unanimitat dels assistents. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 5 -->
@@ -202,8 +196,6 @@ Justificada la necessitat de contractació de l'Associació Pa-Txaranga Cafè Co
 - S’annexa a la present resolució pressupost presentat en prova de conformitat. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 6 -->
@@ -239,8 +231,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 - L’art. 29.8 de la LCSP, regula la durada dels contractes menors. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 7 -->
@@ -278,8 +268,6 @@ SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Roja
 **Sisè** . Traslladar l'extracte de les dades bàsiques del present contracte al Registre Públic de Contractes de la Generalitat de Catalunya. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 8 -->
@@ -317,8 +305,6 @@ S'ha aprovat per unanimitat dels assistents.
 **En conseqüència, S'ACORDA:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 9 -->
@@ -356,8 +342,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 10 -->
@@ -397,8 +381,6 @@ S'ha aprovat per unanimitat dels assistents.
 - Termini de lliurament 2 mesos a comptar des de la data de notificació del present acord. El preu del contracte es fixa en 898,51 €, i 188,69 € d'IVA. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 11 -->
@@ -438,8 +420,6 @@ S'aprova per unanimitat dels membres assistents.
 ### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 12 -->
@@ -484,8 +464,6 @@ Primer.- Aprovar la liquidació de la comunicació prèvia d'obres menors:
 Carrer Sambequer, 4. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 13 -->
@@ -524,8 +502,6 @@ f) S’haurà d’acomplir la normativa de seguretat i salut establerta pel RD 1
 - Termini d’ingrés: De conformitat amb l’article 62 de la Llei 58/2003, de 17 de desembre, General tributària, (LGT), els terminis d’ingrés son els següents: Per les notificacions rebudes entre els dies 1 i 15 de cada mes, fins el dia 20 del mes posterior o, si aquest no fora hàbil, fins l’immediat hàbil següent. Per les rebudes entre els dies 16 i darrer de cada mes, fins el dia 5 del segon mes posterior o, si aquest no fora hàbil, fins l’immediat hàbil següent. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 14 -->
@@ -561,8 +537,6 @@ En data 2 de juny s’ha presentat comunicació d’obres menors del carrer Majo
 En data 27 de juny, l'arquitecta municipal ha emès informe i ha valorat l'import total de l'obra. Quedant de la següent manera: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 15 -->
@@ -607,8 +581,6 @@ Carrer Major, 13.
 a) Les obres de referència hauran d’executar-se d’acord amb el planejament urbanístic vigent al municipi de La Palma d’Ebre, resta de normes urbanístiques aplicables i amb observança estricta de les normes de seguretat establertes per les disposicions vigents. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 16 -->
@@ -647,8 +619,6 @@ Transcorregut el termini de pagament voluntari sense que s’hagi efectuat el pa
 - Recursos: De conformitat amb el que disposen els articles 14 i 77 del RD Legislatiu 2/2004, de 5 de març, que aprova el text refós de la Llei d’Hisendes Locals, contra els actes de gestió liquidadora i recaptatòria pot interposar recurs de reposició previ al contenciós administratiu davant la presidència de BASE_Gestió d’Ingressos, en el termini d’un mes a comptar des de la 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 17 -->
@@ -689,8 +659,6 @@ En data 27 de juny, l'arquitecta municipal ha emès informe i ha valorat l'impor
 ### **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 18 -->
@@ -734,11 +702,9 @@ c) No es permetrà el dipòsit de materials a la via pública i la instal·laci�
 d) La gestió de les runes haurà d’efectuar-se, de conformitat amb l’establert en Decret 89/2010, de 29 de juny pel qual s’aprova el Programa de gestió de residus de la construcció de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 19 -->
@@ -777,8 +743,6 @@ Transcorregut el termini de pagament voluntari sense que s’hagi efectuat el pa
 - Pagament: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 20 -->
@@ -819,8 +783,6 @@ Reglament sobre protecció de la legalitat urbanística, aprovat pel Decret 64/2
 Reglament d’obres, activitats i serveis de les entitats locals, aprovat pel Decret 179/1995 (ROAS). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 21 -->
@@ -862,8 +824,6 @@ e) Finalitzades les obres, el titular estarà obligat a,
 - Construir el paviment definitiu de la vorera. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 22 -->
@@ -900,8 +860,6 @@ La qual cosa US NOTIFICO per al vostre coneixement i efectes oportuns.
 ### **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 23 -->
@@ -939,8 +897,6 @@ També serà necessari comptar amb l'autorització de la rompuda forestal
    - a. Text refós de la Llei d'urbanisme, aprovat pel Decret legislatiu 1/2010, del 3 d'agost (TRLU) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 24 -->
@@ -998,8 +954,6 @@ La remissió ha d’entendre’s feta al Decret legislatiu 1/2010, del 3 d’ago
 - n.  La instal·lació d’infraestructures de serveis de subministrament d’energia, d’aigua, de sanejament, de telefonia o altres serveis similars, i la col·locació d’antenes o dispositius de telecomunicacions, excepte les infraestructures relatives a les xarxes públiques de comunicacions electròniques que, d’acord amb la legislació sobre telecomunicacions, estiguin subjectes al règim de declaració responsable que s’hi estableix. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 25 -->
@@ -1031,8 +985,6 @@ Primer. Els moviments de terra, l’explanació de terrenys, l’obertura, la pa
 6. D’acord amb l’art. 81.1 del Reglament d’obres, activitats i serveis dels ens locals aquesta sol·licitud de llicència d’obres s’ha atorgar o denegar de manera motivada en el termini de 2 mesos 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 26 -->
@@ -1064,8 +1016,6 @@ Caldrà presentar una memòria que exposi el següent:
 - També serà necessari comptar amb l'autorització de la rompuda forestal 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 27 -->
@@ -1100,8 +1050,6 @@ CINQUÈ. Notificar el present acord als interessats.
 - Termini d’ingrés: De conformitat amb l’article 62 de la Llei 58/2003, de 17 de desembre, General tributària, (LGT), els terminis d’ingrés son els següents: Per les notificacions rebudes entre els dies 1 i 15 de cada mes, fins el dia 20 del mes posterior o, si aquest no fora hàbil, fins l’immediat hàbil següent. Per les rebudes entre els dies 16 i darrer de cada mes, fins el dia 5 del segon mes posterior o, si aquest no fora hàbil, fins l’immediat hàbil següent. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 28 -->
@@ -1133,8 +1081,6 @@ S'aprova per unanimitat dels membres assistents.
 El pressupost municipal per a l’any 2025, junt amb la plantilla i la Relació de llocs de treball d’ aquest Ajuntament, ha estat aprovat i publicat al BOPT sense que el període d’exposició al públic s’hagi presentat reclamació, havent esdevingut definitiu. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 29 -->
@@ -1156,8 +1102,6 @@ Els articles anteriors cal posar-los en relació amb les limitacions i requisits
 L’oferta pública d’ocupació ha de comprendre totes les places vacants agrupades en dos annexos: annex I de funcionaris i annex II de personal laboral i amb el contingut a què fa referència l’apartat tercer de l’art. 56. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 30 -->
@@ -1183,8 +1127,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 **14.** PROPOSTA D'APROVACIÓ BASES PER LA CONVOCATÒRIA DE LA BORSA DE TREBALL PER MÀXIMA URGÈNCIA PER LA CONTRACTACIÓ DE PERSONAL LABORAL TEMPORAL - PEÓ DE BRIGADA 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 31 -->
@@ -1218,8 +1160,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 32 -->
@@ -1255,8 +1195,6 @@ Examinada la documentació que l'acompanya, vist l'informe de Secretaria, i de c
 - Persona que dugui a terme les funcions de secretaria intervenció, Vocal 1. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 33 -->
@@ -1272,15 +1210,11 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 Secretaria Interventora Alcaldessa Sara Alcoverro Rel Marina Rojals Del Àlamo 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 34 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 35 -->
@@ -1337,8 +1271,6 @@ Annex 1 del punt 2
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 36 -->
@@ -1372,8 +1304,6 @@ SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Roja
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 37 -->
@@ -1412,8 +1342,6 @@ IVA Exempt: Art 20-14º - LIVA 31/1992
 <!-- pàgina 38 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 39 -->
@@ -1438,8 +1366,6 @@ El personal contractat temporalment tindrà assignades les retribucions bàsique
 La present convocatòria es publicarà al Butlletí Oficial de la Província de Tarragona, a la Seu electrònica i Portal de Transparència de l’Ens. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 40 -->
@@ -1485,8 +1411,6 @@ Les funcions del lloc de treball seran les corresponents al grup indicat i són 
    - <mark>C</mark> ol·laborar en redactar els documents interns dels treballs diaris efectuats acreditant el temps destinat a la seva realització i el material utilitzat. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 41 -->
@@ -1518,8 +1442,6 @@ Les persones que participin en aquest procés selectiu formaran part de la borsa
 Si no es pot contactar amb la persona aspirant per cap dels mitjans esmentats en un termini màxim de 48 hores, aquesta veurà decaigut el seu dret en aquella crida, i es 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 42 -->
@@ -1539,8 +1461,6 @@ En el cas que la persona interessada al·legui alguna de les causes esmentades n
 - No superar el període de prova establert. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 43 -->
@@ -1570,8 +1490,6 @@ SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Roja
 Per ser admeses i prendre part en la convocatòria, les persones aspirants han de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 44 -->
@@ -1595,8 +1513,6 @@ Les persones estrangeres referides en els apartats anteriors, i les persones est
 - <mark>N</mark> o haver estat separat/da mitjançant expedient disciplinari del servei de qualsevol de les administracions públiques o dels òrgans constitucionals o estatutaris de les 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 45 -->
@@ -1618,8 +1534,6 @@ En cas que durant el termini per presentar la instància la persona aspirant no 
 En cas de titulacions obtingudes a l’estranger, han d’estar acompanyades del document d’homologació expedit pel Ministeri d’Educació, Formació Professional i 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 46 -->
@@ -1649,8 +1563,6 @@ Cal presentar una instància, segons model normalitzat de sol·licitud d’admis
 Serà suficient amb l’aportació de la documentació adjunta en còpia simple, però si la persona aspirant presenta amb la sol·licitud còpies electròniques autèntiques, no serà necessària l’aportació posterior de la documentació original. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 47 -->
@@ -1678,8 +1590,6 @@ En cas d’estar reservada la convocatòria al torn de reserva per a persones am
 Les persones amb discapacitat que necessitin algun tipus d’adaptació o adequació per a la realització de l’entrevista han de presentar el dictamen actualitzat emès per l'Equip de Valoració i Orientació Laboral (EVO) que indiqui les adequacions necessàries durant el procés de selecció en els termes de l’article 6 del Decret 66/1999, de 9 de març, sobre l’accés a la funció pública de les persones amb discapacitat i dels equips de valoració multiprofessional. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 48 -->
@@ -1703,8 +1613,6 @@ La sol·licitud i tota documentació adjunta ha de presentar-se dins el termini 
 El termini per presentar sol·licituds es de **3 dies hàbils** a partir de l’endemà de la publicació de la convocatòria en el BOPT. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 49 -->
@@ -1728,8 +1636,6 @@ Es publicaran el nom i cognoms de les persones aspirants admeses i excloses i el
 ## **<u>Base 7a. Comissió de valoració</u>** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 50 -->
@@ -1765,8 +1671,6 @@ La composició de la Comissió de valoració s’ha d’ajustar al principi d’
 La Comissió de valoració no pot constituir-se ni actuar sense l’assistència com a mínim de la meitat dels seus membres, bé siguin titulars, bé suplents, i sempre és necessària la presència de la presidència i de la secretaria. Les decisions s’han d’adoptar per majoria de vots dels membres presents i, en cas d’empat, ha de resoldre el vot de qui actuï com a president/a. Tots els membres actuen amb veu i vot, tret del/de la secretari/ària, l’actuació del qual/de la qual és de fedatari/a. No obstant això, tindrà veu i vot quan alhora sigui membre de la Comissió de valoració computant-se com un únic vot. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 51 -->
@@ -1790,8 +1694,6 @@ De cada sessió s’aixecarà Acta per la secretaria que especificarà les perso
 En tot cas, en qualsevol moment les persones membres de la Comissió poden requerir a les persones aspirants l’acreditació de la seva identitat mitjançant la presentació de qualsevol document oficial identificatiu. La Comissió adoptarà les mesures necessàries per tal que les persones aspirants amb discapacitat gaudeixin d’igualtat d’oportunitats per a la realització de l’entrevista que la resta de persones aspirants. La Comissió decidirà sobre les peticions d’adaptacions que s’efectuïn a la vista dels dictàmens eme- 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 52 -->
@@ -1817,8 +1719,6 @@ Es valoraran els mèrits aportats per les persones aspirants degudament justific
 La Comissió de valoració efectuarà una entrevista per valorar l’adequació del perfil professional (amb revisió en el seu cas del currículum vitae) de la persona aspirant en relació amb les característiques, competències professionals (indiqueu les competències professionals que valorareu. Si teniu un diccionari de competències aprovat heu d’indicar les competències que hi constin. Per exemple: integritat, relacions interpersonals, treball en equip, millora contínua) i funcions de la plaça i la formació específica de la mateixa, que és: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 53 -->
@@ -1848,8 +1748,6 @@ Documents justificatius: informe de la vida laboral de la persona sol·licitant 
 Documents justificatius: informe de la vida laboral de la persona sol·licitant estès per la Tresoreria General de la Seguretat Social, i a més a més la presentació de contractes de treball, fulls de nòmina, certificats o qualsevol altre mitjà que acrediti la naturalesa dels serveis prestats i a on han quedar clares les funcions i grup de classificació/categoria professional, així com, el període de prestació de serveis i la jornada. Si no consten aquestes dades, s’haurà de presentar qualsevol altre document que les acrediti. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 54 -->
@@ -1877,8 +1775,6 @@ Les persones interessades han d’aportar, a més de la corresponent certificaci
 No es tindran en compte els documents que no continguin informació suficient per valorar adequadament els mèrits. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 55 -->
@@ -1904,8 +1800,6 @@ La puntuació final de les persones aspirants que formaran part de la Borsa s’
 Les persones aspirants proposades han de presentar els documents originals o còpies autèntiques o compulsades acreditatives de compliment de les condicions de capacitat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 56 -->
@@ -1927,8 +1821,6 @@ Així mateix, la persona aspirant que no posseeixi la nacionalitat espanyola hau
 _“El senyor/La senyora (nom i cognoms), amb domicili a (població, carrer, número) i passaport núm. (número), declara sota jurament o promet, a efectes de ser_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 57 -->
@@ -1952,8 +1844,6 @@ L’alcaldia/presidència de la corporació, a petició pròpia o a proposta de 
 Mentre estigui constituïda, la Comissió de valoració està facultada per resoldre els dubtes que sorgeixin en l'aplicació d'aquestes bases i podrà adoptar els acords que corresponguin en tots els supòsits no previstos en elles, per tal de facilitar el desenvolupament normal del procés selectiu, els quals podran ser objecte de recurs d'alçada davant de l'alcaldia/presidència, en el termini màxim d'un mes a comptar des de l'endemà a la data de la seva publicació. Abans de la constitució de la Comissió de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 58 -->
@@ -1981,8 +1871,6 @@ En el cas que la persona aspirant no superi satisfactòriament el període de pr
 ## **Disposicions finals** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 59 -->
@@ -2016,8 +1904,6 @@ Si es vol impugnar la resolució d’aprovació d’aquestes bases, així com, l
 Contra els actes i resolucions de la Comissió de valoració, en tant que es tracta d’òrgans col·legiats dependents de l’alcaldia/presidència de la corporació els actes dels quals no exhaureixen la via administrativa, es pot interposar recurs d’alçada davant l'alcaldia/presidència en el termini i amb els efectes que estableixen els articles 121 i 122 de la Llei 39/2015, d’1 d’octubre. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 60 -->
@@ -2059,8 +1945,6 @@ Notificació en paper
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 61 -->
@@ -2093,8 +1977,6 @@ Any convocatòria: ...
 Que m’admeteu a la convocatòria dalt indicada i DECLARO que són certes les dades que s’hi consignen i que reuneixo totes i cadascuna de les condicions exigides en les corresponents bases específiques. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 62 -->
@@ -2120,8 +2002,6 @@ Dono el consentiment per tal que l’Ens consulti les meves dades
 No dono el consentiment per tal que l’Ens consulti les meves dades 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 63 -->
@@ -2166,11 +2046,9 @@ C/ Major 11, 43370 La Palma d’Ebre 977 81 90 64
 <u>ajuntament@palmadebre.cat</u> P4310100E 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 64 -->
@@ -2210,11 +2088,9 @@ C/ Major 11, 43370 La Palma d’Ebre 977 81 90 64
 <u>ajuntament@palmadebre.cat</u> P4310100E 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 65 -->
@@ -2252,11 +2128,9 @@ C/ Major 11, 43370 La Palma d’Ebre 977 81 90 64
 <u>ajuntament@palmadebre.cat</u> P4310100E 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 66 -->
@@ -2300,8 +2174,6 @@ C/ Major 11, 43370 La Palma d’Ebre 977 81 90 64
 P4310100E 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 67 -->
@@ -2345,8 +2217,6 @@ C/ Major 11, 43370 La Palma d’Ebre 977 81 90 64
 P4310100E 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 68 -->
@@ -2390,8 +2260,6 @@ C/ Major 11, 43370 La Palma d’Ebre 977 81 90 64
 <u>ajuntament@palmadebre.cat</u> P4310100E 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 69 -->
@@ -2433,11 +2301,9 @@ C/ Major 11, 43370 La Palma d’Ebre 977 81 90 64
 P4310100E 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 70 -->
@@ -2477,11 +2343,9 @@ Les proposicions per participar en la licitació es presentaran en TRES (3) sobr
 C/ Major 11, 43370 La Palma d’Ebre <u>ajuntament@palmadebre.cat</u> 977 81 90 64 P4310100E 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 71 -->
@@ -2539,8 +2403,6 @@ C/ Major 11, 43370 La Palma d’Ebre 977 81 90 64
 P4310100E 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 72 -->
@@ -2588,11 +2450,9 @@ El procediment d’adjudicació es realitzarà d’acord amb les normes que a co
 C/ Major 11, 43370 La Palma d’Ebre <u>ajuntament@palmadebre.cat</u> 977 81 90 64 P4310100E 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 73 -->
@@ -2630,8 +2490,6 @@ Compromís d'adscriure el 50% de la plantilla assignada a l'execució del contra
 C/ Major 11, 43370 La Palma d’Ebre <u>ajuntament@palmadebre.cat</u> 977 81 90 64 P4310100E 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 74 -->
@@ -2679,8 +2537,6 @@ C/ Major 11, 43370 La Palma d’Ebre 977 81 90 64
 <u>ajuntament@palmadebre.cat</u> P4310100E 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 75 -->
@@ -2710,8 +2566,6 @@ C/ Major 11, 43370 La Palma d’Ebre 977 81 90 64
 P4310100E 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 76 -->
@@ -2759,8 +2613,6 @@ C/ Major 11, 43370 La Palma d’Ebre 977 81 90 64
 P4310100E 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 77 -->
@@ -2794,18 +2646,14 @@ C/ Major 11, 43370 La Palma d’Ebre 977 81 90 64
 <u>ajuntament@palmadebre.cat</u> P4310100E 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 78 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 79 -->
@@ -2847,8 +2695,6 @@ Està ubicat a la planta baixa de Ca Mateu Escolà i consta d’un bar – resta
 1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 80 -->
@@ -2888,8 +2734,6 @@ Malgrat l'anterior, es permetrà l'entrada controlada d'usuaris del bar en els s
 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 81 -->
@@ -2928,8 +2772,6 @@ L'Ajuntament podrà realitzar inspeccions periòdiques aixecant les corresponent
 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 82 -->
@@ -2939,8 +2781,6 @@ actes que serviran per avaluar el compliment del contracte per part del concessi
 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 83 -->
@@ -2968,8 +2808,6 @@ S'estableixen les següents condicions especials d'execució del contracte, d'ac
 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 84 -->
@@ -3011,8 +2849,6 @@ En l’actualitat es disposa d’aquest mobiliari i parament per al bar – rest
 6 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 85 -->
@@ -3051,8 +2887,6 @@ A la finalització del contracte tots els equipaments i elements del mobiliari i
 7 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 
 <!-- pàgina 86 -->
@@ -3082,7 +2916,5 @@ Queda prohibida la venda de begudes alcohòliques i tabac a menors. Així mateix
 8 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 03/07/2025 a les 14:35:19 i Marina Rojals - DNI ** (TCAT) el dia 03/07/2025 a les 16:31:20
 ```
 

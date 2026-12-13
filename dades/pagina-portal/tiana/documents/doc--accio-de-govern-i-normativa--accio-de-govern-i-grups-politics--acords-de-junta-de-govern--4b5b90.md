@@ -95,7 +95,6 @@ Quart. Designar Antoni Tubau, tècnic de medi ambient, responsable del contracte
 
 Cinquè. Notificar aquest acord a l’empresa adjudicatària AYVENS SPAIN MOBILITY SOLUTIONS S.A.U., al CCDL i l’ACM (per EACAT), així com a la resta d’interessats que s’escaigui, i donant-li els efectes de publicitat que siguin preceptius. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 2109/2026. APROVACIÓ DE LES QUOTES ESCOLARITZACIÓ ESCOLA BRESSOL MUNICIPAL CURS 2026-2027** 
 
@@ -117,7 +116,6 @@ Tercer. Comunicar a la direcció de l'Escola Bressol Municipal la relació defin
 
 Quart. Notificar a l’escola que ha de notificar individualment a cada família la quota d'escolarització que li correspon per al curs 2026-2027 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 4
 
@@ -129,7 +127,6 @@ Primer. Aprovar el pagament dels ajuts d’activitats extraescolars curs 2025-20
 
 Segon. Aprovar la disposició, obligació i el pagament dels ajuts amb càrrec a l’aplicació pressupostària 3200-48000 “Beques Àrea d’Educació”. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **5.EXPEDIENT 2988/2026. CONVOCATÒRIA D'AJUTS ECONÒMICS INDIVIDUALS PER AL SERVEI D'ESCOLARITZACIÓ I MENJADOR DE L'ESCOLA BRESSOL MUNICIPAL CORRESPONENT CURS 2026-2027** 
 
@@ -147,7 +144,6 @@ Cinquè. Publicar la convocatòria a la Base de Dades Nacional de Subvencions, a
 
 <!-- pàgina 6 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 2215/2025. APROVACIÓ INICIAL DEL PROJECTE EXECUTIU DE RENATURALITZACIÓ I ADEQUACIÓ PAISATGÍSTICA DE LA PARCEL·LA SITUADA ENTRE EL C. MARE DE DÉU DE LA MERCÈ I L'AV. ONZE DE SETEMBRE** 
 
@@ -159,7 +155,6 @@ Tercer. Determinar que, en cas que durant el període d'informació pública no 
 
 Quart. Notificar el present acord als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **7.EXPEDIENT 1427/2026. CONTRACTACIONS. SUBMINISTRAMENT I INSTAL·LACIÓ DEL MOBILIARI DEL PATI DE BUTAQUES DE LA SALA ALBÉNIZ** 
 
@@ -177,7 +172,6 @@ Quart. Acordar l’obertura del procés de licitació, mitjançant procediment o
 
 Cinquè. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament de Tiana en la forma prevista a l'article 135 de la LCSP per a que en el termini de 15 dies a comptar des de l’endemà de la publicació es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 2739/2026. CONTRACTACIONS. ACORD MARC DE LLICÈNCIES DE MICROSOFT** 
 
@@ -191,7 +185,6 @@ Quart. El finançament de les obligacions econòmiques derivades del compliment 
 
 Cinquè.  Notificar aquest  acord, al Consorci Localret (a través de l’EACAT), així com a la resta d’empreses licitadores i convidar-les a participar a la licitació a través de la plataforma de contractació de l’Ajuntament de Tiana. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 2578/2026. DESPESA. OBRES DE MILLORA PER A LA COL·LOCACIÓ DE NOU MATERIAL SOBRE L’EXISTENT A LA COBERTA ANNEXA DEL PAVELLÓ** 
 
@@ -209,7 +202,6 @@ Tercer. Designar Núria Darbra, arquitecta tècnica municipal, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-5164. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 2985/2026. DESPESA. LLOGUER DE DOS PIANOS PER A L'ESTIU JAZZ** 
 
@@ -221,7 +213,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260005321. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 2982/2026. DESPESA. PARTICIPACIÓ DEL PROGRAMA DE PROMOCIÓ DE LA DANSA. TARDOR EN DANSA** 
 
@@ -239,7 +230,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260005320. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 3008/2026. DESPESA. RELACIÓ DE FACTURES** 
 
@@ -261,7 +251,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 import de  122.216,66 euros en els termes que consten a l’informe d’intervenció (Exp. 3008/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- EXPEDIENT 2362/2026. LLICÈNCIA DE PRIMERA OCUPACIÓ AL C. VESSANTS, XX** 
 
@@ -279,7 +268,6 @@ Segon. La llicència resta condicionada al compliment dels següents requisits:
 
 - Abonament de la taxa de llicència urbanística per import de 278,20€ (0,65 €/m2 x 428 m2). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **14.- EXPEDIENT 1225/2026. DEVOLUCIÓ DE GARANTIA DEL CONTRACTE D'OBRES DE REPARACIÓ DE LA COBERTA DEL PAVELLÓ** 
 
@@ -293,19 +281,16 @@ Es retira de l’ordre del dia.
 
 Aprovar, de conformitat amb els informes favorables de serveis tècnics i de tresoreria favorables que consten a l'expedient, la devolució sol·licitada per J. G. G. del C. Mediterrani, XX / C. Marqués de Monistrol, XX, de la fiança constituïda el 9 d'abril de 2026 per un import de 500€, en concepte de garantia per la reposició d’elements de la via pública malmesos en el decurs de l'obra (Exp. obres 680/26). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 734/2026. DEVOLUCIÓ DE GARANTIA PER OBRES AL TORRENT DE CAN RATOLA** 
 
 Aprovar, de conformitat amb els informes favorables emesos per Serveis Tècnics i de tresoreria que consten al expedient, la devolució sol·licitada per l'aval dipositat per AIGÜES DE BARCELONA, EMPRESA METROPOLITANA DE GESTIÓ DEL CICLE INTEGRAL DE L'AIGUA, S.A., per import de quatre mil euros (4.000,00 €), per garantir la correcta reposició de la via pública afectada per les obres corresponents a la instal·lació d'una infraestructura d'aigua potable al Torrent de Can Ratola, objecte de l'expedient de llicència urbanística núm. 849/2025. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **17.- EXPEDIENT 2101/2026. DEVOLUCIÓ DE GARANTIA PER TALA D'UN CEDRE AL C. SANT JAUME, XX** 
 
 Aprovar, de conformitat amb els informes favorables emesos per l'enginyer de Forests, de la tècnica de medi ambient i de tresoreria que consten al expedient, la devolució sol·licitada per la Sra. C. M. B. amb NIF XXX6586XX, de la fiança constituïda en el seu dia en concepte de garantia de reposició d'arbrat a la finca situada al C. Sant Jaume XX, per un import de 2.806,06€ (Exp. 693/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **18.- EXPEDIENT 2028/2026. DEVOLUCIÓ DE GARANTIA PER TALA D'UN PI A L'AV. ONZE DE SETEMBRE, XX** 
 
@@ -317,7 +302,6 @@ Aprovar, de conformitat amb els informes favorables emesos per l'enginyer de For
 
 devolució sol·licitada per el Sr. V. N. D. NIF XXX7696XX, de la fiança constituïda en el seu dia en concepte de garantia de reposició d'arbrat a la finca situada al Av. Onze de setembre, per un import de 1.108,13€, (Exp. 3/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **19.- EXPEDIENT 2774/2026. LLICÈNCIA INSTAL·LACIÓ DE BANDEROLES EN MOTIU DE LA DIADA DE CATALUNYA 2026** 
 
@@ -363,7 +347,6 @@ Vuitena. Caràcter institucional
 
 Aquesta autorització s'atorga en aplicació de l'excepció prevista a l'article 12 de l'Ordenança de Paisatge Urbà, que no exigeix llicència per a "banderes, banderoles o estendards i elements similars representatius dels diferents països, estats, organismes oficials, centres culturals, religiosos, esportius, polítics...". En cap cas les banderoles podran contenir missatges de caràcter publicitari comercial. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **TEMES SOBREVINGUTS** 
 
@@ -381,7 +364,6 @@ Segon. Autoritzar el Sr. alcalde president, Isaac Salvatierra Pujol, perquè sig
 
 <!-- pàgina 14 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 I no havent més assumptes a tractar, s’aixeca la sessió a les nou-i-vint-i-cinc minuts, i s’estén la present acta que jo, el secretari, certifico. 
 

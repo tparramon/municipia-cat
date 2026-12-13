@@ -63,7 +63,6 @@ En virtut de tot l’exposat, el Ple de la corporació per unanimitat **ACORDA**
 
 Atès que han estat detectats a la comptabilitat municipal l’existència de saldos de drets reconeguts pendents de cobrar corresponents a exercicis anteriors que figuren com a pendents de cobrament per error a l’haver-se comptabilitzat erròniament el saldo inicial del corresponent concepte, en concret, un saldo de 4.320,00 euros en concepte de resta d’un ajut de gestió forestal sostenible corresponent a l’exercici 2016 i un saldo de 500,00 euros en concepte d’ajut de joventut de l’exercici 2017, i atès la proposta de la tresoreria municipal 
 
-El Ple de la Corporació, per unanimitat **ACORDA** : 
 
 **<u>Primer.-</u>** Aprovar la modificació del saldo inicial de drets reconeguts de Pressupostos tancats dels exercicis 2016 i 2017, a causa de comissió d'errors, per import de 4.320,00 euros i 500,00 euros, als conceptes 75003 i 45503 respectivament. 
 
@@ -103,7 +102,6 @@ Atès que l’Ajuntament disposa de tres pressupostos per realitzar aquesta actu
 
 Examinada la documentació que l'acompanya, vist l'informe de Secretaria, i de conformitat i en aplicació del el text refós de la Llei de Contractes del Sector Público aprovat por Real Decret Legislatiu 3/2011 de 14 de novembre, Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, per la qual es traslladen a l'ordenament jurídic espanyol les Directives del Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE, de 26 de febrer de 2014, al Reial decret 817/2009, de 8 de maig, pel qual es desenvolupa parcialment la Llei 30/2007, de 30 d'octubre, de Contractes del Sector Públic, i al Reial decret 1098/2001, de 12 d'octubre, pel qual s'aprova el Reglament General de la Llei de Contractes de les Administracions Públiques. 
 
-El Ple de la Corporació, per unanimitat **ACORDA** :
 
 <!-- pàgina 4 -->
 

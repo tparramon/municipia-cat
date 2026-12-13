@@ -140,10 +140,8 @@ A la visita s'ha observat i valorar si existeix alguna possibilitat tècnica per
 
 <!-- pàgina 4 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 Una zona apte per a sala de calderes. 
 
@@ -187,10 +185,8 @@ Confirmar el valor unitari del Kw tèrmic. La proposta del quadre nº 1, s'ha re
 
 <!-- pàgina 5 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 D'acord amb l'article 16 dels estatuts de la mancomunitat " La Mancomunitat de municipis, es constitueix com a mitjà propi instrumental i servei tècnic dels municipis mancomunats, atès que aquests n'ostenten un control anàleg al que disposen sobre els seus propis serveis, podent conferir a la Mancomunitat encàrrecs de gestió (d’acord amb l’art. 4.1.n) i 24.6 del Reial Decret Legislatiu 3/2011, de 14 de novembre pel qual s’aprova el text refós de la llei de contractes del sector públic i l’encomana de gestió es durà a terme d’acord amb allò establert per l’art. 15 de la llei 30/1992, de 26 de novembre, de règim jurídic i procediment administratiu comú). s'hauria de confirmar l'encàrrec de gestió per tal de poder treure a concurs els equipaments del quadre Nº 1 i 2 , amb un màxim de 12 anys de concessió ( subjecte a possibles millores) 
 
@@ -229,10 +225,8 @@ Segon: Donar trasllat del esmentat acord als Serveis Territorials a Barcelona, d
 
 <!-- pàgina 6 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 Donat que actualment des del Departament d’Empresa i Ocupació de la Generalitat de Catalunya la tendència és la de convocatòria de polítiques actives a partir de dos procediments, el de concurrència competitiva, però cada vegada més establint sistemes de repartiment per municipis. 
 
@@ -256,10 +250,8 @@ Decret 26.- Convocatòria Comissió de comptes Decret 27.- Aprovació factures m
 
 <!-- pàgina 7 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 Decret 35.- Roser Comas, llicència municipal. Expedient 30/2013 Decret 36.- Convocatòria ple ordinari, 28 d’octubre de 2013 
 
@@ -295,9 +287,7 @@ Dolors González Dana
 
 <!-- pàgina 8 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 Saldes, 31 d’octubre de 2013

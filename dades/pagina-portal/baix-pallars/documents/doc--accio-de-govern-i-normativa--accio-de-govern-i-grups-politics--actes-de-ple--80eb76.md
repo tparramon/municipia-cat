@@ -66,7 +66,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 6.- Aprovació de la modificació del pressupost 04/2014.
 
@@ -132,7 +131,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 a ama aa ea ea er pea
 
-Ajuntament de Baix Pallars
 
 . Decret 103/2014, de data 16 d'octubre de 2014, pel qual es dóna d'alta i s'inscriu
 al Padró Municipal d'Habitants a la Sra. al nucli de :
@@ -194,7 +192,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 . Decret 1115/2014, de data 25 de novembre de 2014, pel qual es sol-icita al
 Consorci AOC la sol-licitud d'alta als Serveis de: e-Fact, Seu-e i e-Tauler.
@@ -256,7 +253,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ET
 
-Ajuntament de Baix Pallars
 
 crèdits que aquest Ajuntament té amb la Generalitat de Catalunya corresponents al
 Fons de Cooperació Local (FCL)-ajuntaments en data de 30 de setembre de 2014.
@@ -315,7 +311,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 ra e— i
 
@@ -378,7 +373,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 2.- L'Entitat Municipal Descentralitzada de Sellui és titular de l'Àrea Privada de Caça
 L-10.512 amb una superfície de 821,54 Ha,, en les quals hi ha incloses el CUP 167
@@ -440,7 +434,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 LL ee
 
-Ajuntament de Baix Pallars
 
 millores corresponent.
 Tercera.- Obligacions de l'Entitat Municipal.
@@ -497,7 +490,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 SISÈ.- APROVACIÓ DE LA MODIFICACIÓ DEL PRESSUPOST 04/2014.
 
@@ -554,7 +546,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-Ajuntament de Baix Pallars
 
 Primer.- Aprovar inicialment l'expedient de modificació de crèdits núm. 04/2014 del
 pressupost de l'exercici 2014, en la modalitat de transferències de crèdit, per
@@ -616,7 +607,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-Ajuntament de Baix Pallars
 
 nom i representació de la Sra. , per la qual
 es desestima el recurs contenciós — administratiu.

@@ -58,7 +58,6 @@ SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000004-2026 
 
 Codi Segur de Verificació: 32d5cc61-abc2-4142-8e80-cacb19c97542 Origen: Administració Identificador document: ES_L01081000_2026_27341860 Data d'impressió: 14/04/2026 14:10:01 Pàgina 2 de 16 
 
@@ -103,7 +102,6 @@ Segon: Aprovar la nova liquidació tributària relativa a l’expedient de llic�
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 32d5cc61-abc2-4142-8e80-cacb19c97542 Origen: Administració Identificador document: ES_L01081000_2026_27341860 Data d'impressió: 14/04/2026 14:10:01 Pàgina 3 de 16 
 
-EXPEDIENT 1046-000004-2026 
 
 
 Pressupost d’obres: 198.945’26 € Impost Construccions, obres (3% pressupost): 5.968’36 € Taxa per llicència urbanística (0,3% pressupost):      596’84 € Connexió clavegueram 75’00 € Fiança reposició paviment 720’00 € TOTAL: 7.360’20 € 
@@ -126,9 +124,7 @@ Vist l’informe jurídic sobre la tramitació del projecte i els informes dels 
 
 <!-- pàgina 4 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000004-2026 
 
 Codi Segur de Verificació: 32d5cc61-abc2-4142-8e80-cacb19c97542 Origen: Administració Identificador document: ES_L01081000_2026_27341860 Data d'impressió: 14/04/2026 14:10:01 Pàgina 4 de 16 
 
@@ -163,7 +159,6 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 32d5cc61-abc2-4142-8e80-cacb19c97542 Origen: Administració Identificador document: ES_L01081000_2026_27341860 Data d'impressió: 14/04/2026 14:10:01 Pàgina 5 de 16 
 
-EXPEDIENT 1046-000004-2026 
 
 
 Pressupost provisional d’obres: 675.822’26 € 
@@ -198,9 +193,7 @@ I. Construccions, obres (3% pressupost, mínim 20’00€): ................. 20
 
 <!-- pàgina 6 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000004-2026 
 
 Codi Segur de Verificació: 32d5cc61-abc2-4142-8e80-cacb19c97542 Origen: Administració Identificador document: ES_L01081000_2026_27341860 Data d'impressió: 14/04/2026 14:10:01 Pàgina 6 de 16 
 
@@ -229,9 +222,7 @@ També el material que ocupi la via pública, sorra, totxanes, etc., així com l
 
 <!-- pàgina 7 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000004-2026 
 
 Codi Segur de Verificació: 32d5cc61-abc2-4142-8e80-cacb19c97542 Origen: Administració Identificador document: ES_L01081000_2026_27341860 Data d'impressió: 14/04/2026 14:10:01 Pàgina 7 de 16 
 
@@ -268,9 +259,7 @@ Documentació a presentar:
 
 <!-- pàgina 8 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000004-2026 
 
 Codi Segur de Verificació: 32d5cc61-abc2-4142-8e80-cacb19c97542 Origen: Administració Identificador document: ES_L01081000_2026_27341860 Data d'impressió: 14/04/2026 14:10:01 Pàgina 8 de 16 
 
@@ -309,9 +298,7 @@ QUART.- Efectuar les oportunes anotacions al llibre de nínxols del cementiri mu
 
 <!-- pàgina 9 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000004-2026 
 
 Codi Segur de Verificació: 32d5cc61-abc2-4142-8e80-cacb19c97542 Origen: Administració Identificador document: ES_L01081000_2026_27341860 Data d'impressió: 14/04/2026 14:10:01 Pàgina 9 de 16 
 
@@ -352,9 +339,7 @@ Es sortejaran 3 entrades dobles per a cada un dels espectacles del Cicle de Teat
 
 <!-- pàgina 10 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000004-2026 
 
 Codi Segur de Verificació: 32d5cc61-abc2-4142-8e80-cacb19c97542 Origen: Administració Identificador document: ES_L01081000_2026_27341860 Data d'impressió: 14/04/2026 14:10:01 Pàgina 10 de 16 
 
@@ -393,9 +378,7 @@ El sorteig serà obert a tothom i es realitzarà el dimarts 17 de març a les 11
 
 <!-- pàgina 11 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000004-2026 
 
 ÒRGAN 
 
@@ -440,9 +423,7 @@ A Balenyà, a la data de la signatura electrònica
 
 <!-- pàgina 12 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000004-2026 
 
 ÒRGAN 
 
@@ -482,9 +463,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 ÒRGAN 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000004-2026 
 
 SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
@@ -526,7 +505,6 @@ Codi Segur de Verificació: 32d5cc61-abc2-4142-8e80-cacb19c97542 Origen: Adminis
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 32d5cc61-abc2-4142-8e80-cacb19c97542 Origen: Administració Identificador document: ES_L01081000_2026_27341860 Data d'impressió: 14/04/2026 14:10:01 Pàgina 14 de 16 
 
-EXPEDIENT 1046-000004-2026 
 
 ## 
 
@@ -563,7 +541,6 @@ EXPEDIENT 1046-000004-2026
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
-EXPEDIENT 1046-000004-2026 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 32d5cc61-abc2-4142-8e80-cacb19c97542 Origen: Administració Identificador document: ES_L01081000_2026_27341860 Data d'impressió: 14/04/2026 14:10:01 Pàgina 15 de 16 
 
@@ -607,7 +584,6 @@ DOCUMENT ACTA_JGL Codi Segur de Verificació: 32d5cc61-abc2-4142-8e80-cacb19c975
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 32d5cc61-abc2-4142-8e80-cacb19c97542 Origen: Administració Identificador document: ES_L01081000_2026_27341860 Data d'impressió: 14/04/2026 14:10:01 Pàgina 16 de 16 
 
-EXPEDIENT 1046-000004-2026 
 
 
 |2026/241|239,25|01|165|22100|SUBMINISTRAMENT ELECTRIC|ESTABANELL IMPULSA SA|A62422720|

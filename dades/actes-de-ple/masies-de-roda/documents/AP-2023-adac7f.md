@@ -100,7 +100,6 @@ La vocal de la Mesa demana a Pilar Cornellà Arbós: Jura (o promet) per la seva
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS Núm.: **2023/5** 
 
 **DOCUMENT** 
 
@@ -145,7 +144,6 @@ Atès que Jordi Vistós i Mas  que encapçala la llista de LES MASIES DE RODA IN
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS Núm.: **2023/5** 
 
 **DOCUMENT** 
 
@@ -192,7 +190,6 @@ I també hi serem com a equip de treball si ho desitgeu o necessiteu, ajudant ig
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2023/5** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/5_ACTA PLE CONSTITUCIO AJUNTAMENT 5_23 17_06_19062023** 
 
@@ -237,7 +234,6 @@ Tot i guanyar les eleccions del 2019 per tan poc marge, hem treballat per tots e
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS Núm.: **2023/5** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/5_ACTA PLE CONSTITUCIO AJUNTAMENT 5_23 17_06_19062023** 
 

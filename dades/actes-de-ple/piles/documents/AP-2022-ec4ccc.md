@@ -76,7 +76,6 @@ Sílvia Pomés Roset - DNI ** (SIG) el dia 05/12/2022 a les 09:31:29 i Llorenç 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 05/12/2022 a les 09:31:29 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 05/12/2022 a les 09:35:23
 ```
 
@@ -105,7 +104,6 @@ Sílvia Pomés Roset - DNI ** (SIG) el dia 05/12/2022 a les 09:31:29 i Llorenç 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 05/12/2022 a les 09:31:29 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 05/12/2022 a les 09:35:23
 ```
 
@@ -146,7 +144,6 @@ S’emet el present informe de conformitat amb l’establert a l’art. 172 del 
 L’art. 3 de l’Ordre HAP/2075/2014 estableix que el cost efectiu dels serveis prestats per les entitats locals és el resultat, per a cadascun d’aquests, de l’aplicació dels criteris que conté aquesta, i es determina per l’agregació de dos components: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 05/12/2022 a les 09:31:29 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 05/12/2022 a les 09:35:23
 ```
 
@@ -183,7 +180,6 @@ Per la qual cosa, **es proposa a l’òrgan competent** :
 Contra la present resolució, per tractar-se d’un acte administratiu de tràmit no qualificat, no procedeix la interposició de cap tipus de recurs 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 05/12/2022 a les 09:31:29 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 05/12/2022 a les 09:35:23
 ```
 
@@ -226,7 +222,6 @@ Consta en l’expedient l’informe d’Intervenció de projecte de pressupost d
 2.  Estat de previsió de moviments i situació del deute comprensiva del detall d’operacions de crèdit o d’endeutament pendents de reemborsament al principi de l’exercici, de les noves operacions previstes a realitzar al llarg de l’exercici i del volum d’endeutament al tancament de l’exercici econòmic, diferenciant operacions a curt termini, operacions a llarg termini, de recurrència al mercat de capitals i realitzades en divises o similars, així com de les amortitzacions que es preveuen realitzar durant el mateix exercici. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 05/12/2022 a les 09:31:29 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 05/12/2022 a les 09:35:23
 ```
 
@@ -263,7 +258,6 @@ que fa a les societats mercantils, fins i tot d'aquelles en el seu capital sigui
 3. L’article 168.4 del RD 2/2004, de 5 de març, pel qual s’aprova el TRLRHL  disposa que sobre la base dels pressupostos i estats de previsió de l’entitat local, organismes autònoms, el 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 05/12/2022 a les 09:31:29 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 05/12/2022 a les 09:35:23
 ```
 
@@ -298,7 +292,6 @@ Finalment, disposa que si a l’iniciar-se l’exercici econòmic no hagués ent
 La plantilla de personal és, la relació detallada per cossos, escales, subescales, classes i categories en què s'integren els funcionaris, el personal laboral i l'eventual, i que haurà de respondre als principis de racionalitat, economia i eficàcia en virtut d'article 90.1 de la Llei 7 /1985, de 2 d'abril, de les Bases del Règim Local. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 05/12/2022 a les 09:31:29 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 05/12/2022 a les 09:35:23
 ```
 
@@ -335,7 +328,6 @@ L’òrgan competent per l’aprovació del pressupost, així com l’aprovació
 **Quart** . Exposar el pressupost al públic mitjançant la inserció de l’anunci al _Butlletí Oficial de la Província_ i al tauler d’anuncis de la corporació durant el termini de quinze dies hàbils, durant e qual els interessats podran presentar-hi reclamacions. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 05/12/2022 a les 09:31:29 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 05/12/2022 a les 09:35:23
 ```
 
@@ -362,7 +354,6 @@ Secretari Interventor Alcalde President
 Sílvia Pomés Roset Llorenç Montalà Balcells 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 05/12/2022 a les 09:31:29 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 05/12/2022 a les 09:35:23
 ```
 
@@ -397,7 +388,6 @@ Annex 1 del punt 3
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 05/12/2022 a les 09:31:29 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 05/12/2022 a les 09:35:23
 ```
 
@@ -432,7 +422,6 @@ Sílvia Pomés Roset - DNI ** (SIG) el dia 05/12/2022 a les 09:31:29 i Llorenç 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 05/12/2022 a les 09:31:29 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 05/12/2022 a les 09:35:23
 ```
 
@@ -448,6 +437,5 @@ Sílvia Pomés Roset - DNI ** (SIG) el dia 05/12/2022 a les 09:31:29 i Llorenç 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 05/12/2022 a les 09:31:29 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 05/12/2022 a les 09:35:23
 ```

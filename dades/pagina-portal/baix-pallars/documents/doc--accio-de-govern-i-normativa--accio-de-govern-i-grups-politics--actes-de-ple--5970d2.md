@@ -63,7 +63,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 El
 
-Ajuntament de Baix Pallars
 
 Desenvolupament de la sessió:
 
@@ -119,7 +118,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 la violació del secret postal, les detencions de càrrecs públics, querelles i processos
 judicials contra el govern, la mesa del parlament i més de 700 alcaldes i alcaldesses, la
@@ -176,7 +174,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 persones per manifestar-se pacíficament, tenir idees diferents i donar veu al poble. Un
 fet que posa en greu risc els valors democràtics que crèiem que eren la base de la
@@ -231,7 +228,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 TERCER.- APROVACIÓ DEL PLEC DE CLÀUSULES 0 ADMINISTRATIVES
 PARTICULARS I LICITACIÓ PER PROCEDIMENT OBERT DE L'ACTUACIÓ
@@ -286,7 +282,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 decret Legislatiu 3/2011, de 14 de novembre.
 
@@ -338,7 +333,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 1. La capacitat d'obrar de l'empresari s'acreditarà:
 
@@ -391,7 +385,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 3.2. En els contractes d'obres, la solvència tècnica de l'empresari haurà de ser
 acreditada pels mitjans seguents:
@@ -446,7 +439,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 proposta en unió temporal amb uns altres si ho ha fet individualment o figurés en més
 d'una unió temporal. La infracció d'aquestes normes donarà lloc a la no admissió de
@@ -503,7 +495,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-Ajuntament de Baix Pallars
 
 SEGON. Que compleix amb tots els requisits previs exigits per l'apartat primer de
 l'article 146 del Text Refós de la Llei de Contractes del Sector Públic per ser adjudicatari
@@ -565,7 +556,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-Ajuntament de Baix Pallars
 
 de euros i euros corresponents a l'Impost sobre el
 Valor Afegit.
@@ -636,7 +626,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ses
 
-Ajuntament de Baix Pallars
 
 - Hores de ma d'obra qualificada a disposició de l'Ajuntament per neteja de camins.
 S'inclouen equips i fungibles.
@@ -703,7 +692,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 13 -->
 
-Ajuntament de Baix Pallars
 
 Clàusula onzena.- Obertura de proposicions.
 
@@ -760,7 +748,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 14 -->
 
-Ajuntament de Baix Pallars
 
 b) Mitjançant aval, prestat en la forma i condicions que estableixin les normes de
 desenvolupament d'aquesta Llei, per algun dels bancs, caixes d'estalvis, cooperatives de
@@ -819,7 +806,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 15 -->
 
-Ajuntament de Baix Pallars
 
 - En la notificació i en el perfil de contractant s'indicarà el termini en què ha de procedir-
 se a la seva formalització.
@@ -876,7 +862,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 16 -->
 
-Ajuntament de Baix Pallars
 
 — El contractista està obligat a dedicar o adscriure a l'execució del contracte els mitjans
 personals o materials suficients per a això (article 64.2 del Text Refós de la Llei de
@@ -934,7 +919,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ds
 
-Ajuntament de Baix Pallars
 
 d'aquesta, el facultatiu encarregat de la direcció de les obres i el contractista assistit, si
 ho estima oportú, del seu facultatiu.
@@ -993,7 +977,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ES
 
-Ajuntament de Baix Pallars
 
 formalització el servei de l'Administració encarregada de les obres procedirà, en
 presència del contractista, a efectuar la comprovació del replanteig fet en ocasió de
@@ -1050,7 +1033,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 19 -->
 
-Ajuntament de Baix Pallars
 
 — Quan el contractista, per causes imputables al mateix, hagués incomplit l'execució
 parcial de les prestacions definides en el contracte, l'Administració podrà optar,
@@ -1107,7 +1089,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 20 -->
 
-Ajuntament de Baix Pallars
 
 que es disposa en l'article 21.1 del Text Refós de la Llei de Contractes del Sector Públic,
 aprovat pel Reial decret Legislatiu 3/2011, de 14 de novembre.

@@ -58,9 +58,7 @@ Pag. 1
 
 <!-- pàgina 2 -->
 
-Total Pàgines: 7 
 
-Data: 21/10/2026 
 
 **Ajuntament d'Argençola** 
 
@@ -97,11 +95,9 @@ Data: 21/10/2026
 
 <!-- pàgina 3 -->
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
-Total Pàgines: 7 
 
 |DECRET A|LCALDIA ACCEPTACIÓ DE SUBVENCIÓ DINS EL PRO|GRAMA ESPECÍFIC DE RESILIÈNCIA LOCAL 2.0||||
 |---|---|---|---|---|---|
@@ -137,9 +133,7 @@ Total Pàgines: 7
 
 <!-- pàgina 4 -->
 
-Total Pàgines: 7 
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
@@ -177,9 +171,7 @@ Data: 21/10/2026
 
 <!-- pàgina 5 -->
 
-Total Pàgines: 7 
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
@@ -216,11 +208,9 @@ Data: 21/10/2026
 
 <!-- pàgina 6 -->
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
-Total Pàgines: 7 
 
 |DECRET D|'ALCALDIA DE CONVOCATÒRIA DEL PLE SESSIÓ OR|DINÀRIA DE DATA 5 D¿OCTUBRE DE 2022.||||
 |---|---|---|---|---|---|
@@ -255,11 +245,9 @@ Total Pàgines: 7
 
 <!-- pàgina 7 -->
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
-Total Pàgines: 7 
 
 |DECRET|ALCALDIA ACCEPTACIÓ DE L¿AJUT PER A L¿EXECU|CIÓ D¿ACTUACIONS VINCULADES A LA MOBILITAT SEGURA I SOSTENIBLE|, INTEL.LIGENT LA PACIF|ICACIÓ DEL TRÀNSIT I|LA REDUCCIÓ DE|
 |---|---|---|---|---|---|

@@ -58,9 +58,7 @@ http://www.gencat.cat/dogc
 
 2/18 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6752 - 18.11.2014 
 
 CVE-DOGC-A-14318016-2014 
 
@@ -98,19 +96,14 @@ La navegació comporta l’aplicació dels requeriments de neteja i desinfecció
 
 —1 Classificació dels embassaments de les conques internes de Catalunya als efectes de la navegació, segons els tipus de propulsió de les embarcacions 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/18 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6752 - 18.11.2014 
 
 CVE-DOGC-A-14318016-2014 
 
@@ -145,19 +138,14 @@ CVE-DOGC-A-14318016-2014
 |Fluvià|Aigües amunt de les<br>rescloses d’Esponellà|Can Vilar (Esponellà)|Resclosa d’Esponellà<br>(Esponellà)|A|P|P|
 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/18 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6752 - 18.11.2014 
 
 CVE-DOGC-A-14318016-2014 
 
@@ -183,19 +171,14 @@ CVE-DOGC-A-14318016-2014
 |Llobregat|Congost de la Puda (entre<br>Monistrol i Olesa de<br>Montserrat)|Colònia Gomis<br>(Monistrol de<br>Montserrat)|Resclosa del Cariat<br>(Esparreguera)|A|P|P|
 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/18 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6752 - 18.11.2014 
 
 #### CVE-DOGC-A-14318016-2014 
 
@@ -231,19 +214,14 @@ Aquesta autorització és independent de la presentació de la declaració respo
 
 2.5 Per a la pràctica de proves esportives o altres tipus d’esdeveniments amb embarcacions, l’entitat 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 6 -->
 
 6/18 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6752 - 18.11.2014 
 
 CVE-DOGC-A-14318016-2014 
 
@@ -273,19 +251,14 @@ organitzadora de l’esdeveniment ha de presentar la declaració responsable de 
 
 3.6 No es permet navegar a la zona de seguretat de la presa, tret que s’autoritzi específicament. En aquest cas només es permet la navegació per un canal d’accés convenientment senyalitzat i amb la finalitat d’avarar o treure les embarcacions. Tampoc no es permet navegar a les zones on aquest ús estigui restringit de conformitat amb la normativa específica en matèria de protecció dels espais naturals, a les zones exclusives 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 7 -->
 
 7/18 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6752 - 18.11.2014 
 
 CVE-DOGC-A-14318016-2014 
 
@@ -319,19 +292,14 @@ CVE-DOGC-A-14318016-2014
 
 Annex 3 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 8 -->
 
 8/18 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6752 - 18.11.2014 
 
 CVE-DOGC-A-14318016-2014 
 
@@ -373,19 +341,14 @@ msnm: metres sobre el nivell del mar.
 |Navegació a rem, vela o motor elèctric i a menys de 3 nusos|No|Sí|
 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 9 -->
 
 9/18 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6752 - 18.11.2014 
 
 CVE-DOGC-A-14318016-2014 
 
@@ -424,19 +387,14 @@ msnm: metres sobre el nivell del mar.
 
 Limitacions per a la navegació a S’admeten un màxim de 60 embarcacions. motor L’accés actual de les embarcacions que requereixin vehicle s’ha de fer pel costat del Club Nàutic Darnius. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 10 -->
 
 10/18 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6752 - 18.11.2014 
 
 CVE-DOGC-A-14318016-2014 
 
@@ -480,19 +438,14 @@ d) Embassament de Sau:
 ||Cota màxima d’inundació: 427 msnm; cota mínima: 350 msnm|
 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 11 -->
 
 11/18 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6752 - 18.11.2014 
 
 CVE-DOGC-A-14318016-2014 
 
@@ -525,19 +478,14 @@ e) Embassament de Susqueda:
 
 Funció principal Producció d’energia hidroelèctrica, abastament urbà i regulació del riu Ter 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 12 -->
 
 12/18 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6752 - 18.11.2014 
 
 CVE-DOGC-A-14318016-2014 
 
@@ -577,19 +525,14 @@ f) Embassament del Pasteral:
 
 msnm: metres sobre el nivell del mar. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 13 -->
 
 13/18 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6752 - 18.11.2014 
 
 CVE-DOGC-A-14318016-2014 
 
@@ -629,19 +572,14 @@ msnm: metres sobre el nivell del mar.
 |Esports nàutics/aquàtics sotmesos a règim d’autorització|No|No|
 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 14 -->
 
 14/18 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6752 - 18.11.2014 
 
 CVE-DOGC-A-14318016-2014 
 
@@ -676,19 +614,14 @@ S’admeten un màxim de 100 embarcacions.
 
 Actualment, l’accés de les embarcacions que requereixin vehicle s’ha de fer per la rampa existent a la presa, pel Club Berguedà Nàutic o pel Club Esportiu La Baells. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 15 -->
 
 15/18 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6752 - 18.11.2014 
 
 CVE-DOGC-A-14318016-2014 
 
@@ -728,19 +661,14 @@ msnm: metres sobre el nivell del mar.
 
 Funció principal Regulació del riu Cardener, abastament urbà, regadiu i producció d’energia hidroelèctrica 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 16 -->
 
 16/18 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6752 - 18.11.2014 
 
 CVE-DOGC-A-14318016-2014 
 
@@ -777,19 +705,14 @@ k) Embassament de Sant Martí de Tous:
 |Funció principal|Regadiu|
 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 17 -->
 
 17/18 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6752 - 18.11.2014 
 
 CVE-DOGC-A-14318016-2014 
 
@@ -833,19 +756,14 @@ msnm: metres sobre el nivell del mar.
 |---|
 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 18 -->
 
 18/18 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6752 - 18.11.2014 
 
 CVE-DOGC-A-14318016-2014 
 
@@ -861,9 +779,6 @@ CVE-DOGC-A-14318016-2014
 
 #### (14.318.016) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 

@@ -73,11 +73,9 @@ L’alcalde obre la sessió i proposa al Ple l’aprovació de l’acta de les s
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2021/7** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2021/7_ACTA PLE EXTRAORD NOVEMBRE 7_21 18_11_19112021** 
 
@@ -120,11 +118,9 @@ Finca Núm. Denominació Valor
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2021/7** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2021/7_ACTA PLE EXTRAORD NOVEMBRE 7_21 18_11_19112021** 
 
@@ -180,11 +176,9 @@ Primer. Adquirir a títol onerós per adjudicació directa mitjançant compraven
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2021/7_ACTA PLE EXTRAORD NOVEMBRE 7_21 18_11_19112021** 
 
-Núm.: **2021/7** 
 
 ALTRES DADES 
 
@@ -223,11 +217,9 @@ Vista la necessitat de tramitar una modificació de crèdit del pressupost munic
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2021/7** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2021/7_ACTA PLE EXTRAORD NOVEMBRE 7_21 18_11_19112021** 
 
@@ -286,11 +278,9 @@ El Ple adopta per unanimitat dels sis membres presents dels set que formen el no
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2021/7** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2021/7_ACTA PLE EXTRAORD NOVEMBRE 7_21 18_11_19112021** 
 
@@ -341,11 +331,9 @@ De conformitat amb els articles 25, 26 i 57 de la Llei 7/1985, de 2 d’abril, r
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2021/7** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2021/7_ACTA PLE EXTRAORD NOVEMBRE 7_21 18_11_19112021** 
 

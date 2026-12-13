@@ -88,7 +88,6 @@ c) De més de 801m². 650€
 
 # **Article 7. Acreditament** 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 3 -->
 
@@ -118,7 +117,6 @@ BOP DE TARRAGONA número 75 dilluns, 31/03/2003
 
 Aquesta Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació en sessió realitzada el 2 d’octubre de 2007, començarà a regir el dia 1 de gener de 2008, i continuarà vigent mentre no s’acordi la seva modificació o derogació. En cas de modificació parcial, els articles no modificats, regiran vigents. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 4 -->
 
@@ -158,7 +156,6 @@ BOP DE TARRAGONA Inserció 2019-11094 de data 16/12/2019
 
 Aquesta Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació en sessió realitzada 8 d’octubre de 2020, començarà a regir el dia 1 de gener de 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 5 -->
 
@@ -166,7 +163,6 @@ Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@els
 
 BOP DE TARRAGONA Inserció 2020-9580 de data 17/12/2020 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 6 -->
 
@@ -204,7 +200,6 @@ Locals comercials, garatges, magatzems o similars. 55€
 
 Epígraf Quart. Naus i instal·lacions en zones industrials 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat 
 
 SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 20/03/2024 a les 10:42:36
 
@@ -240,7 +235,6 @@ Els Garidells a la data de la signatura electrònica.
 
 L’Alcalde. Marc Bigordà Prió 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat 
 
 SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 20/03/2024 a les 10:42:36
 

@@ -53,7 +53,6 @@ Página **1** de **28**
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 7. Proposta d'aprovació d'una liquidació complementària deL 4rt trimestre d'IAE 2017, de l'empresa RESINAS OLOT SL. 
 
@@ -87,11 +86,9 @@ L’Alcalde comenta el despatx oficial, d’acord amb el llistat d’assentament
 
 1-2018-000418-2 – Des del Parc Natural de la Zona Volcànica de la Garrotxa es demana se’ls hi doni trasllat del projecte constructiu de “Cal Coix”, atesa la seva proximitat al Parc i malgrat que no hi estigui a dintre. 
 
-Página **2** de **28**
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 1-2018-000424-1– Des de l’Ajuntament de Sant Joan les Fonts es sol·licita autorització de pas pel municipi de les Preses, el proper dia 22 d’abril, dels participants a la XXII Trobada de Motos Antigues organitzada per aquell ajuntament. 
 
@@ -111,11 +108,9 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 1
 
 1/03/2018.- Reunió amb el Sr. [...] que va quedar primer en la borsa de treball creada per a la contractació de personal brigada. Manifesta el seu interés en ocupar la plaça de personal brigada per prejubiliació de [...]. 
 
-Página **3** de **28**
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 1-3-18.- Reunió amb els propietaris inclosos al “PAU 2 Les Tosques”. Hi eren presents tots excepte un. La gestió i desenvolupament del sector es farà pel sistema de compensació. Caldrà una modificació puntual prèvia de les NNSS de planejament del municipi per poder dur a terme el desenvolupament del sector en la forma que s’ha presentat. 
 
@@ -139,11 +134,9 @@ _Primer.-_ Autoritzar, disposar i reconèixer l’obligació de la despesa (fase
 
 _Segon.-_ Autoritzar, disposar i reconèixer l’obligació de la despesa (fase ADO) i aprovar el pagament efectuat (fase P) de la relació de despeses adjunta (full de pagaments) que suma la quantitat **51.900,63 euros** (cinquanta-un mil nou-cents euros amb seixanta-tres cèntims d’euro) a càrrec de les corresponents aplicacions pressupostàries de l’exercici 2018 (exp. núm. 8/2018 ). 
 
-Página **4** de **28**
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 _Tercer.-_ Expedir les corresponents ordres de pagament contra la Tresoreria municipal en favor de les persones interessades que es detallen a les relacions de referència, d’acord amb la previsió i disponibilitats de la Tresoreria. 
 
@@ -183,11 +176,9 @@ de NEDGIA CATALUNYA, S.A a les comarques de la demarcació de Girona.
 
 7. Direcció facultativa de les obres: [...]. 
 
-Página **5** de **28**
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 8. La duració de l’obra es preveu sigui de 15 dies. 
 
@@ -215,11 +206,9 @@ _Quart.-_ Comunicar a l’interessat que el termini per iniciar les obres serà 
 
 _Cinquè.-_ Advertir a l’interessat que si en el transcurs d’algun dels dos terminis sense haver començat les obres o bé sense haver-les acabat, comportarà la caducitat de la present llicència. Havent caducat la llicència, les obres no es podran iniciar ni prosseguir si no se’n demana i se n’obté una de nova. 
 
-Página **6** de **28**
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 _Sisè_ .- Advertir que les condicions generals per a la present comunicació d’obra són les següents: 
 
@@ -245,11 +234,9 @@ _Sisè_ .- Advertir que les condicions generals per a la present comunicació d�
 
 **11** - El davant de la casa o del solar on es realitzin les obres de nova construcció, o que afectin la façana o part anterior de la coberta, es tancaran sempre amb un **clos de protecció** , de fusta, maó o metàl·lic, que no impedeixi el trànsit públic. Les **bastides** hauran de reunir les condicions mínimes de seguretat previstes en la legislació vigent. 
 
-Página **7** de **28**
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 **12** - El contractista serà l’únic responsable que el personal que intervé a l’obra, es trobi emparat per les prestacions de la **seguretat social** així com també de les mesures de seguretat que s’ha de prendre en la seva execució. 
 
@@ -276,11 +263,9 @@ Vist que en data 17 d’octubre de 2017 (REN núm. 1-2017-002168-1), el Sr.[...]
 
 Vist que, en data 18 d’octubre de 2017, la Junta de govern local va aprovar la baixa del rebut 1720000040 amb un import de 30.521,92€, corresponent al padró d’IAE 2017 a nom de PLASTIQUES SOSKAI SLU i va aprovar les noves liquidacions: 
 
-Página **8** de **28**
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 Vist que en l’arxiu rebut en el mes de febrer de 2018 per l’Agència Tributària, hi ha una variació de xifra de negoci i variació del coeficient de ponderació, de l’empresa RESINAS OLOT SL, generant una liquidació del 4rt trimestre, que ascendeix a un import de 7.807,93€. 
 
@@ -308,11 +293,9 @@ Vista la memòria valorada “ _Accions de millora de l’eficiència energètic
 
 A la vista de tot això, la JGL, per unanimitat ACORDA: 
 
-Página **9** de **28**
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 _Primer_ .- Sol·licitar una subvenció a l’Àrea de Medi Ambient de la Diputació de Girona per a la Línia 1 d’implantació de comptabilitat i gestió energètica pel manteniment que ja es du a terme des del Consell Comarcal de la Garrotxa a través de la plica de compra agregada d’electricitat per un import de 675,00 euros anuals, equivalent a un 75% del cost subvencionable i per a la línia 3 per finançar memòria valorada “ _Accions de millora de l’eficiència energètica de l’enllumenat exterior del municipi de les Preses. Subvenció L3 del Pla a l’acció 2018_ ” pel màxim import possible, dins la convocatòria de subvencions als ajuntaments en el marc “Del Pla a l’Acció” pels anys 2018-2019. 
 
@@ -340,11 +323,9 @@ Vista la convocatòria de la Xarxa Audiovisual Local, SL (XAL) de coproduccions 
 
 Vist l’interès del consistori en coproduir amb la XAL els programes de l’emissora municipal Radio la Vall _“Les Preses, la suma d’un poble_ i _“Ursai”_ pel 2018. 
 
-Página **10** de **28**
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 Vista la proposta de conveni per a la coproducció dels programes _“Les Preses, la suma d’un poble_ i _“Ursai”_ pel 2018 del tenor següent: 
 
@@ -378,11 +359,9 @@ _Ambdues parts, es reconeixen mútua i recíprocament la capacitat suficient per
 
 _1. El present contracte té per objecte regular les condicions de producció, cessió i emissió d’una obra radiofònica anomenada “PERFILS” (en endavant, el PROGRAMA), amb les següents_ 
 
-Página **11** de **28**
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 _característiques i d’acord amb el projecte presentat per la RÀDIO que s’adjunta com a annex:_ 
 
@@ -414,11 +393,9 @@ _4. Així mateix, aniran a càrrec de LA RÀDIO les següents despeses:_
 
 _5. LA RÀDIO es compromet a que les persones que aporta i que conformen l’equip del PROGRAMA no realitzin per a qualsevol altre mitjà del mateix sector una producció radiofònica d’igual o anàloga naturalesa, ni amb el mateix títol, concurrent o en competència, amb la que és objecte del present contracte. Aquest compromís serà vigent mentre el PROGRAMA formi part de la programació de La Xarxa i durant els dotze mesos_ 
 
-Página **12** de **28**
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 _posteriors a la seva finalització. En cas que LA RÀDIO tingui interès en realitzar una producció radiofònica d’igual o anàloga naturalesa, amb el mateix títol o similar, haurà d’indemnitzar a la XAL amb un import equivalent al 75% del percebut per LA RÀDIO durant els darrers dotze mesos de relació amb la XAL._ 
 
@@ -448,11 +425,9 @@ _2. LA RÀDIO cedeix a la XAL i aquesta adquireix, en exclusiva i amb facultat d
 
 _3. LA RÀDIO declara i està en disposició d’acreditar que compta amb les autoritzacions i cessions de drets d’autor que corresponguin a tercers, de qualsevol obra preexistent i original (guió, argument, música o de qualsevol tipus) que d’alguna forma s’hagi incorporat al PROGRAMA. Igualment, LA RÀDIO s’obliga a sol·licitar i obtenir per escrit les_ 
 
-Página **13** de **28**
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 _autoritzacions i cessions de drets d’autor que corresponguin al personal que li presti els serveis relacionats amb l’objecte d’aquest contracte._ 
 
@@ -480,11 +455,9 @@ _1. L’ENTITAT percebrà, com a import d’aquest contracte, una quantitat tota
 
 _Els imports deguts seran satisfets mensualment i de forma proporcional. L’ENTITAT emetrà una factura mensual amb indicació de l’import i l’IVA a aplicar. Els imports s’abonaran prèvia presentació de factura a la XAL, a 30 dies de la data de recepció de la factura sempre i quan aquesta hagi estat presentada abans del dia 10 del mes següent al del servei objecte de contractació. S’estableix el dia 5 com a únic dia de pagament mensual. En la factura es desglossarà l’import corresponent a l’IVA._ 
 
-Página **14** de **28**
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 _2. L’import total del contracte suposa que L’ENTITAT assumirà totes les despeses, retribucions i costos de qualsevol tipus que origini la contractació dels mitjans humans, materials i tècnics necessaris per a la realització de la producció, incloent totes les retribucions de drets d’autor i d’imatge, propietat intel·lectual o industrial, de la pròpia RÀDIO o del autors/titulars dels drets, amb total responsabilitat de les seves obligacions de caràcter laboral, civil, mercantil i fiscal. L’ENTITAT en cap cas podrà, per tant, exigir el pagament de quantitats addicionals per la producció, cessió i lliurament del PROGRAMA en les condicions estipulades. Queda exclosa de forma expressa d’aquesta obligació, la remuneració derivada per la comunicació pública del PROGRAMA, que serà directament satisfeta per la XAL o, en el seu cas, per les televisions adherides, a les entitats de gestió de drets corresponents i, posteriorment, liquidada per aquestes als seus legítims creditors._ 
 
@@ -514,11 +487,9 @@ _2. Són causes de resolució unilateral del contracte, per part de la XAL, les 
 
    - _b) La manca de dotació pressupostària que no permeti fer efectiva la despesa derivada del contracte._ 
 
-Página **15** de **28**
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 _3. La resolució del contracte no tindrà efectes sobre els continguts radiofònics efectivament lliurats i els drets d’explotació cedits i la contraprestació econòmica a satisfer pels mateixos._ 
 
@@ -548,11 +519,9 @@ _Per a la resolució de les seves diferències i controvèrsies, les parts renun
 
 _I, en prova de conformitat, ambdues parts signen el present document en el lloc i la data de l’encapçalament._ ” 
 
-Página **16** de **28**
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -576,11 +545,9 @@ Vist que l’Ajuntament de les Preses té la voluntat d’adherir-se a la contra
 
 En virtut de l’article 28 del Decret Legislatiu 4/2003, de 4 de novembre, pel qual s’aprova el text refós de la Llei de l’organització comarcal de Catalunya, la comarca pot exercir diverses funcions d’assistència i cooperació als municipis. 
 
-Página **17** de **28**
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 D’acord amb el que disposa l’article en els articles Disposició addicional segona i l’article 205.2 del Reial Decret Legislatiu 3/2011, de 14 de novembre, pel qual s’aprova el text refós de la Llei de Contractes del Sector Públic. 
 
@@ -627,11 +594,9 @@ _Primer_ .- Aprovar l’encàrrec específic de compra al Consell Comarcal de la
 |<br>Llar d'infants|ES0031446430269001BM0F|
 
 
-Página **18** de **28**
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 |Parc Xingurri|ES0031448412594001QQ0F|
 |---|---|
@@ -666,11 +631,9 @@ Terminis **:**
 
 - - deutes entre 150,00 € i 3.000,00 €: 6 mesos 2 terminis - deutes entre 3.000,01 € i 6.000,00 €: 10 mesos 4 terminis 
 
-Página **19** de **28**
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 - deutes superiors a 6.000,00 €: 12 mesos 6 terminis 
 
@@ -706,11 +669,9 @@ Vist l’article 43.1 de l’ordenança fiscal general núm. 1 reguladora de la 
 
 “1. Com a regla general, el sol·licitant ha d'oferir una garantia de pagament en forma d'aval prestat per bancs, caixes d'estalvis, cooperatives de crèdit o societats de garantia recíproca autoritzats a operar en tot l'Estat, quan l’import del deute tributari per contribuent sigui superior a 3.000,00 € i el termini de pagament sigui superior a 8 mesos.” 
 
-Página **20** de **28**
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 Atès que un cop revisades les dades que consten a l’Ajuntament i la petició formulada pel senyor [...] es considera plenament justificada la seva sol·licitud i suficients els motius al·legats. 
 
@@ -737,11 +698,9 @@ Vist que el termini per a la sol·licitud de subvencions finalitza el proper 30 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
-Página **21** de **28**
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 _Primer.-_ Sol·licitar una subvenció a la Diputació de Girona en el marc de la convocatòria de subvencions per a la publicació d’interès local editades per ajuntaments,  per a la publicació del llibre de Mn. Joan Pagès titulat “ _IV Les Preses i el monestir de Sant Benet de Bages_ ” pel màxim import possible. 
 
@@ -771,11 +730,9 @@ _Les dues parts es reconeixen amb la capacitat legal per obligar-se mitjançant 
 
 _1.Olot Televisió SL és un mitjà de comunicació comarcal que dóna un servei informatiu centrat en l'àmbit de la Garrotxa i que resulta d'un interès general per a molts_ 
 
-Página **22** de **28**
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 _ciutadans de Les Preses i comarca.  Els serveis d'Olot Televisió destinats a oferir la informació del municipi i de l'Ajuntament supleixen i/o complementen els serveis que poden ser atribuïts a la competència local i indubtablement l'acció informativa d'Olot Televisió respon a un interès públic local i comarcal._ 
 
@@ -809,11 +766,9 @@ _La subvenció es destinarà, amb caràcter finalista, a atendre exclusivament l
 
 _L’Ajuntament de Les Preses comunicarà per escrit a la direcció d’Olot Televisió quan vulgui procedir a la producció dels espots o programes de televisió.  En aquest sentit, l'Ajuntament assumeix el compromís de fer els encàrrecs de les produccions.   En el cas que dins la vigència del conveni  no s'hagin realitzat tots els encàrrecs, i per tant,_ 
 
-Página **23** de **28**
 
 <!-- pàgina 24 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 _no s'hagin produint i prestat tots els serveis previstos a la clàusula segona d'aquest conveni,  la subvenció serà igualment reconeguda a favor d'Olot Televisió en la seva integritat._ 
 
@@ -833,11 +788,9 @@ _L'Ajuntament de Les Preses procedirà al reintegrament de la subvenció en els 
 
 _El procediment per exigir el reintegrament serà el previst en el capítol II, del títol II, de la Llei 38/2003, de 17 de novembre, general de subvencions. Les quantitats a reintegrar tindran la consideració d’ingressos de dret públic, i seran el resultat d’aplicació per al cobrament d’allò establert a la Llei 39/1988, de 28 de desembre,_ 
 
-Página **24** de **28**
 
 <!-- pàgina 25 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 _reguladora de les hisendes locals, la Llei 51/2002, de reforma de la Llei 39/1988, i les Bases d’execució del pressupost de l'Ajuntament de Les Preses de 2018. Respecte a la possibilitat de modificació o anul·lació de la subvenció, s’estarà al que disposa  el Reial Decret 887/2006, de 21 de juliol, i la normativa concordant._ 
 
@@ -867,11 +820,9 @@ _El conveni podrà ser prorrogat per anualitats mitjançant acord exprés dels �
 
 _L’execució i el desenvolupament d’aquest conveni estarà presidit pels principis de bona fe i de confiança recíproca. Les causes de resolució, a més de les previstes legalment i sense perjudici del dret de l'Ajuntament de Les Preses a la revocació total o parcial de l’aportació econòmica per l’incompliment, per part del beneficiari, de l’obligació de justificar el destí de la subvenció, o de qualsevol altre que preveu aquest conveni, o per incompliment de la finalitat per a la qual es concedeix la subvenció, seran les següents: a) l’esgotament del període de vigència convingut entre les parts; b) la resolució per mutu acord; c) l’incompliment manifest, material o legal, de les obligacions assumides en el conveni per cadascuna de les parts; d) les causes generals previstes a la legislació vigent._ 
 
-Página **25** de **28**
 
 <!-- pàgina 26 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 ## **_TRETZENA: RÈGIM JURÍDIC._** 
 
@@ -899,11 +850,9 @@ _Segon_ .- Autoritzar la despesa corresponent a la destinació de l’any 2018, 
 
 _Tercer_ .- Facultar el Sr. Alcalde, tan àmpliament com en dret sigui menester, per a la signatura del conveni i la resolució dels compromisos que se’n derivin i perquè, si cal, 
 
-Página **26** de **28**
 
 <!-- pàgina 27 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 d’acord amb la finalitat que es persegueix, rectifiqui els defectes o les omissions que eventualment s’hagin pogut advertir. 
 
@@ -935,11 +884,9 @@ El regidor Carles Roura manifesta que per recordar la votació del dia 1 d’oct
 
 L’Alcalde explica que els canvis de noms generen molts problemes als veïns que s’hi troben domiciliats, obligant a realitzar canvis en el DNI, l’agència tributària, la seguretat social, les empreses subministradores de serveis, les entitats bancàries, etc, etc, etc 
 
-Página **27** de **28**
 
 <!-- pàgina 28 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/5, de data 07/03/2018 19:00:00_ 
 
 Diu que des de fa temps ha estat pensant en la necessitat de realitzar un acte de reconeixement als veïns/nes que han vist "trepitjats els seus drets i llibertats individuals i col·lectius” i exposa que sens perjudici que s’estudiï més detingudament, ell volia proposar de donar un nom a una plaça o parc que a data d’avui no en tingui, com per exemple el parc del davant l’escola la Bòbila. 
 
@@ -951,5 +898,4 @@ Vist i plau En dono fe L’ALCALDE SECRETARIA INTERVENCIÓ Pere Vila Frigola Raf
 
 Les Preses, data de la signatura electrònica. 
 
-Página **28** de **28**
 

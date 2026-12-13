@@ -66,7 +66,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 Capítol 1. Disposicions generals
 
@@ -127,7 +126,6 @@ qualsevol ordre que s'hagin pogut derivar de les accions o omissions de què es
 tracti, reclamacions d'indemnitzacions per danys i perjudicis, accions de restitució
 del domini públic alterat, o qualsevol altra que sigui procedent.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentàabaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionada forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
@@ -135,7 +133,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y aposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 Article 6. Infraccions
 
@@ -193,7 +190,6 @@ des del dia seguent de la seva publicació íntegra del seu text definitiu al Bu
 Oficial de la Província de Lleida i romandrà en vigor fins la seva modificació o
 derogació expresses.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddl.net
 
 Las datos personales que nos ha proporcionado formar parte de nuestros ficheros utilizàndoles a efectos de gestión operativa.
@@ -201,7 +197,6 @@ Puede ejsrear Sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Contra el present Acord es podrà interposar pels interessats un recurs contenciós—
 administratiu, davant la Sala del Contenciós-Administratiu del Tribunal Superior de
@@ -211,7 +206,6 @@ al de la publicació d'aquest anunci, de conformitat amb l'article 46 de la Llei
 
 Gerri de la Sal, 21 d'agost de 2014.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentObaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.

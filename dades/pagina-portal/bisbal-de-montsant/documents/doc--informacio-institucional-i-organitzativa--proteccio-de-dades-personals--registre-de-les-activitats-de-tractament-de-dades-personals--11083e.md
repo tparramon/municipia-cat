@@ -118,9 +118,7 @@ Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal d
 
 <!-- pàgina 6 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -160,9 +158,7 @@ Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant
 |**31. PLANEJAMENT URBANÍSTIC I PROJECTES D’URBANITZACIÓ ..........................................................73**|
 
 
-Model Versió : 29 
 
-Página **2** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
@@ -185,9 +181,7 @@ Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal d
 |**44. VIDEOVIGILÀNCIA .............................................................................**|**.............................**|**..............................99**|
 
 
-Model Versió : 29 
 
-Página **3** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 
 
@@ -195,9 +189,7 @@ Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal d
 
 <!-- pàgina 8 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -221,17 +213,13 @@ C/ Pere Martell, núm. 2 43001 Tarragona A/e:    protecciodades.municipis@dipta.
 
 Telèfon: 977-29-66-99 
 
-Model Versió : 29 
 
-Página **4** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 9 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -289,7 +277,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Model Versió : 29 
 
 
 <!-- Start of picture text -->
@@ -299,9 +286,7 @@ Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal d
 
 <!-- pàgina 10 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -319,17 +304,13 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **6** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 11 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -393,9 +374,7 @@ Enllaç a la informació:
 
 <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio-documental/cnaatd/</u> 
 
-Model Versió : 29 
 
-Página **7** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
@@ -411,9 +390,7 @@ Registre d’Activitats de Tractament
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **8** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 
 
@@ -421,9 +398,7 @@ Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal d
 
 <!-- pàgina 13 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -479,15 +454,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Es conservaran durant el temps necessari per complir amb la finalitat per a la qual es van demanar i per determinar les possibles responsabilitats que es puguin derivar d'aquesta 
 
-Model Versió : 29 
 
-Página **9** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 14 -->
 
-Edició: 1 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 28/04/2025 
 
@@ -499,9 +471,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **10** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 
 
@@ -509,7 +479,6 @@ Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal d
 
 <!-- pàgina 15 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament Data: 28/04/2025 
 
@@ -585,9 +554,7 @@ Dades tractades:
 
 - Dades bancàries 
 
-Model Versió : 29 
 
-Página **11** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
@@ -639,17 +606,13 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **12** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 17 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -709,17 +672,13 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 29 
 
-Página **13** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 18 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -739,17 +698,13 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **14** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 19 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -811,17 +766,13 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 29 
 
-Página **15** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 20 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -849,17 +800,13 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **16** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 21 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -915,17 +862,13 @@ Dades tractades:
 
 Jutjats 
 
-Model Versió : 29 
 
-Página **17** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 22 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -959,17 +902,13 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **18** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 23 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -1031,15 +970,12 @@ Gestió del patrimoni de l'Ajuntament (béns patrimonials i de domini públic): 
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 29 
 
-Página **19** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 24 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament Data: 28/04/2025 
 
@@ -1113,17 +1049,13 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 - permanent. 
 
-Model Versió : 29 
 
-Página **20** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 25 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -1143,17 +1075,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **21** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 26 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -1211,17 +1139,13 @@ c) Domicili habitual, amb la referència cadastral
 
 Institut Nacional d'Estadística. 
 
-Model Versió : 29 
 
-Página **22** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 27 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -1257,17 +1181,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **23** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 28 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -1325,17 +1245,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 29 
 
-Página **24** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 29 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -1359,17 +1275,13 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **25** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 30 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -1435,15 +1347,12 @@ Dades tractades:
 
 #### **Categories de persones destinatàries** 
 
-Model Versió : 29 
 
-Página **26** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 31 -->
 
-Edició: 1 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 28/04/2025 
 
@@ -1477,17 +1386,13 @@ Termini: deu anys per a tota la documentació aportada pel licitador que resulti
 
 ● **Codi TAAD 638** Operacions de crèdit per a inversions. **Resolució:** Destrucció total en el termini de sis anys des de la data de remissió del Compte General de l’exercici de cancel·lació del crèdit a la Sindicatura de Comptes 
 
-Model Versió : 29 
 
-Página **27** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 32 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -1501,9 +1406,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **28** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 
 
@@ -1511,9 +1414,7 @@ Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal d
 
 <!-- pàgina 33 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -1567,9 +1468,7 @@ Quan es pugui realitzar la  comunicació de dades conforme a l’article 6 del R
 
 No es preveuen 
 
-Model Versió : 29 
 
-Página **29** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
@@ -1591,17 +1490,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **30** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 35 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -1661,17 +1556,13 @@ No es comunicaran les dades, tret que hi hagi una obligació legal.
 
 No es preveuen 
 
-Model Versió : 29 
 
-Página **31** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 36 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -1693,9 +1584,7 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **32** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
@@ -1761,7 +1650,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 29 
 
 
 <!-- Start of picture text -->
@@ -1771,9 +1659,7 @@ Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal d
 
 <!-- pàgina 38 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -1789,15 +1675,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **34** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 39 -->
 
-Edició: 1 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 28/04/2025 
 
@@ -1853,17 +1736,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
-Página **35** de **99** 
 
-Model Versió : 29 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 40 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -1899,17 +1778,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **36** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 41 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -1967,17 +1842,13 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 29 
 
-Página **37** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 42 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -2009,9 +1880,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **38** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
@@ -2081,17 +1950,13 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 29 
 
-Página **39** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 44 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -2147,17 +2012,13 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **40** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 45 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -2219,17 +2080,13 @@ Dades tractades:
 
 #### **Categories especials de dades** : No 
 
-Model Versió : 29 
 
-Página **41** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 46 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -2259,17 +2116,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **42** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 47 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -2331,9 +2184,7 @@ Gestió dels processos de selecció  i provisió del personal de l'Ajuntament Us
 
 -Circumstància aplicable: RGPD: 9.2.b) Tractament necessari per complir obligacions i per exercir els drets específics del responsable del tractament o l’interessat, en l’àmbit del dret laboral i de la seguretat i la protecció social 
 
-Model Versió : 29 
 
-Página **43** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
@@ -2379,15 +2230,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **44** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 49 -->
 
-Edició: 1 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 28/04/2025 
 
@@ -2443,9 +2291,7 @@ Dades tractades:
 
 - - Núm. S.S. / Mutualitat 
 
-Model Versió : 29 
 
-Página **45** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
@@ -2521,15 +2367,12 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 En la tramitació d’expedients  per assetjament, No es cedeixen dades a tercers. Accés restringit de les dades a les persones que gestionen la prevenció i tractament de 
 
-Página **46** de **99** 
 
-Model Versió : 29 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 51 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament Data: 28/04/2025 
 
@@ -2567,15 +2410,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Termini: 10 anys des de la data de jubilació o defunció del treballador o treballadora 
 
-Model Versió : 29 
 
-Página **47** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 52 -->
 
-Edició: 1 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 28/04/2025 
 
@@ -2611,15 +2451,12 @@ Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 
 
 **Codi TAAD 801: Expedients d’inspecció de treball** . Avaluació: Disposició: eliminació total. Termini: deu anys. 
 
-Model Versió : 29 
 
-Página **48** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 53 -->
 
-Edició: 1 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 28/04/2025 
 
@@ -2645,17 +2482,13 @@ Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 
 
 **Codi TAAD 1006: Negociació col·lectiva de les condicions de treball dels empleats públics.** Avaluació: Disposició: conservació permanent de les actes i eliminació total de la resta de documentació. Termini: quatre anys des de la signatura de l’acta 
 
-Página **49** de **99** 
 
-Model Versió : 29 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 54 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -2677,15 +2510,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **50** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 55 -->
 
-Edició: 1 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 28/04/2025 
 
@@ -2751,17 +2581,13 @@ Sindicatura de comptes; Base Nacional de Subvencions; Registre de Subvencions de
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 29 
 
-Página **51** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 56 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -2791,17 +2617,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **52** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 57 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -2853,15 +2675,12 @@ Tramitació, modificació i gestió del pressupost. Realitzar el registre d'oper
 
 Sindicatura de Comptes de la Generalitat de Catalunya, Tribunal de Comptes, Ministeri d’Hisenda, Entitats  bancàries. 
 
-Model Versió : 29 
 
-Página **53** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 58 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament Data: 28/04/2025 
 
@@ -2899,17 +2718,13 @@ Pel que fa als terminis de conservació s’aplicaran els que es corresponen a l
 
 **Codi TAAD 586: Resums comptables.** Resolució: Destrucció total un cop l’Ajuntament hagi aprovat el compte general. 
 
-Model Versió : 29 
 
-Página **54** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 59 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -2943,15 +2758,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **55** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 60 -->
 
-Edició: 1 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 28/04/2025 
 
@@ -3011,9 +2823,7 @@ Usos també amb fins històrics, estadístics i científics.
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 29 
 
-Página **56** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
@@ -3055,15 +2865,12 @@ Pel que fa als terminis de conservació s’aplicaran els que es corresponen a l
 
 **Codi TAAD 584: Fraccionament i/o ajornaments de deutes tributaris.** Avaluació: Disposició: eliminació total. Termini: 6 anys, comptats des de la data de remissió a la Sindicatura de Comptes o òrgans de control extern 
 
-Model Versió : 29 
 
-Página **57** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 62 -->
 
-Edició: 1 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 28/04/2025 
 
@@ -3095,17 +2902,13 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **58** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 63 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -3165,7 +2968,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 29 
 
 
 <!-- Start of picture text -->
@@ -3175,9 +2977,7 @@ Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal d
 
 <!-- pàgina 64 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -3195,17 +2995,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **60** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 65 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -3263,7 +3059,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 29 
 
 
 <!-- Start of picture text -->
@@ -3305,17 +3100,13 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **62** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 67 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -3373,17 +3164,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 29 
 
-Página **63** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 68 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -3405,15 +3192,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **64** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 69 -->
 
-Edició: 1 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 28/04/2025 
 
@@ -3469,17 +3253,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 29 
 
-Página **65** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 70 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -3495,17 +3275,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **66** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 71 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -3569,7 +3345,6 @@ Usos també amb fins històrics, estadístics i científics
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 29 
 
 
 <!-- Start of picture text -->
@@ -3599,17 +3374,13 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **68** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 73 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -3673,7 +3444,6 @@ No es preveuen
 
 Es conservaran durant el temps necessari per complir amb la finalitat per a la qual es van demanar i per determinar les possibles responsabilitats que es puguin derivar d'aquesta finalitat i del tractament de les dades. És aplicable el que disposa la normativa d'arxius i documentació 
 
-Model Versió : 29 
 
 
 <!-- Start of picture text -->
@@ -3683,7 +3453,6 @@ Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal d
 
 <!-- pàgina 74 -->
 
-Edició: 1 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 28/04/2025 
 
@@ -3693,9 +3462,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **70** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 
 
@@ -3703,9 +3470,7 @@ Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal d
 
 <!-- pàgina 75 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -3763,7 +3528,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 29 
 
 
 <!-- Start of picture text -->
@@ -3773,9 +3537,7 @@ Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal d
 
 <!-- pàgina 76 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -3809,15 +3571,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **72** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 77 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament Data: 28/04/2025 
 
@@ -3877,17 +3636,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 29 
 
-Página **73** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 78 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -3927,17 +3682,13 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **74** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 79 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -3995,17 +3746,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 29 
 
-Página **75** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 80 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -4025,15 +3772,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **76** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 81 -->
 
-Edició: 1 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 28/04/2025 
 
@@ -4085,17 +3829,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 29 
 
-Página **77** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 82 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -4127,15 +3867,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **78** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 83 -->
 
-Edició: 1 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 28/04/2025 
 
@@ -4193,17 +3930,13 @@ Departament de Territori i Sostenibilitat.
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
-Model Versió : 29 
 
-Página **79** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 84 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -4251,17 +3984,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **80** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 85 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -4323,17 +4052,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 29 
 
-Página **81** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 86 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -4375,15 +4100,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **82** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 87 -->
 
-Edició: 1 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 28/04/2025 
 
@@ -4447,15 +4169,12 @@ Registre d’activitats. Registre d’activitats sanitàries.  Consultes i gesti
 
 #### **Categories de persones destinatàries** 
 
-Model Versió : 29 
 
-Página **83** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 88 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament Data: 28/04/2025 
 
@@ -4509,17 +4228,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **84** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 89 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -4587,17 +4302,13 @@ Departament de Benestar Social i Família de la Generalitat de Catalunya, quan p
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
-Model Versió : 29 
 
-Página **85** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 90 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -4623,15 +4334,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **86** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 91 -->
 
-Edició: 1 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 28/04/2025 
 
@@ -4697,17 +4405,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 29 
 
-Página **87** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 92 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -4759,17 +4463,13 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **88** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 93 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -4829,9 +4529,7 @@ Usos també amb fins històrics, estadístics i científics
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
-Model Versió : 29 
 
-Página **89** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
@@ -4859,17 +4557,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **90** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 95 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -4929,17 +4623,13 @@ Publicació de les dades.
 
 En el supòsit de publicacions a xarxes socials es realitza cessió de les dades publicades als titulars de les esmentades xarxes. 
 
-Model Versió : 29 
 
-Página **91** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 96 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -4961,17 +4651,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **92** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 97 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -5017,17 +4703,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 #### **Transferències internacionals** No es preveuen 
 
-Model Versió : 29 
 
-Página **93** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 98 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Montsant 
 
@@ -5047,17 +4729,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **94** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 99 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -5107,15 +4785,12 @@ Després de la petició de supressió, les dades podran quedar bloquejades duran
 
 Quan hagin transcorregut 3 mesos a partir que es rep la denúncia, sense iniciar actuacions d’investigació (tret que la finalitat de la conservació sigui deixar en evidència el 
 
-Model Versió : 29 
 
-Página **95** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 100 -->
 
-Edició: 1 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 28/04/2025 
 
@@ -5129,9 +4804,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **96** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 
 
@@ -5139,9 +4812,7 @@ Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal d
 
 <!-- pàgina 101 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -5187,7 +4858,6 @@ Les dades no es comuniquen a tercers excepte a l'autoritat administrativa o judi
 
 Les dades es conserven en la UE. 
 
-Model Versió : 29 
 
 
 <!-- Start of picture text -->
@@ -5197,9 +4867,7 @@ Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal d
 
 <!-- pàgina 102 -->
 
-Edició: 1 
 
-Data: 28/04/2025 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Montsant 
 
@@ -5217,15 +4885,12 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'Avaluació d’Impacte en Protecció de Dades del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **98** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 
 <!-- pàgina 103 -->
 
-Edició: 1 
 
 Ajuntament de la Bisbal de Registre d’Activitats de Tractament Data: Montsant 28/04/2025 
 
@@ -5279,9 +4944,7 @@ Es conserven com a màxim un mes, excepte comunicació a Forces i Cossos de segu
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **99** de **99** 
 
 Transcripció del decret número 2026-0000089 de l'ens Ajuntament de la Bisbal de Montsant signat per: IRENE PERELLO MASIP *** (TCAT) en data: 31/08/2026 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 31/08/2026 a les 11:17:39`
 

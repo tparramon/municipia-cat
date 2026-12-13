@@ -58,11 +58,9 @@ Plaça Església, núm. 1 – 08278 Talamanca Telèfon: 938270036 Fax: 938270042
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS Núm.: **2021/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2021/2_06/2020 Extraordinari 27.11 .2020_29112020** 
 
 ESTAT 
 
@@ -95,17 +93,13 @@ Atès el que disposen els articles 303 i següents del Decret 179/1995, de 13 de
 
 **Tercer.-** NOTIFICAR els presents acords al Consell Comarcal del Bages.” 
 
-CODI DE L’EXPEDIENT: 10134  NOM DE L’EXPEDIENT: 2020_10134_PLE 06/2020 SESSIO EXTRAORDINARIA 27 NOVEMBRE 
 
-Plaça Església, núm. 1 – 08278 Talamanca Telèfon: 938270036 Fax: 938270042 talamanca@diba.cat www.talamanca.cat CIF P0827700F
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS Núm.: **2021/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2021/2_06/2020 Extraordinari 27.11 .2020_29112020** 
 
 ESTAT 
 
@@ -144,17 +138,13 @@ Es proposa al Ple l'adopció dels següents
 
 **<u>PRIMER.-</u>** APROVAR l’Addenda econòmica al Conveni de col·laboració entre el Consell Comarcal del Bages i l’Ajuntament de Talamanca per la prestació d’un 
 
-CODI DE L’EXPEDIENT: 10134  NOM DE L’EXPEDIENT: 2020_10134_PLE 06/2020 SESSIO EXTRAORDINARIA 27 NOVEMBRE 
 
-Plaça Església, núm. 1 – 08278 Talamanca Telèfon: 938270036 Fax: 938270042 talamanca@diba.cat www.talamanca.cat CIF P0827700F
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS Núm.: **2021/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2021/2_06/2020 Extraordinari 27.11 .2020_29112020** 
 
 ESTAT 
 
@@ -191,15 +181,12 @@ En la condició que intervenen, totes les parts es reconeixen mútuament la capa
 
 4.- Que d’acord amb el pacte cinquè del citat conveni, la vigència del conveni s’estableix amb efectes des del 10 de juliol de 2018 fins el 31 de desembre de 2018, essent CODI DE L’EXPEDIENT: 10134  NOM DE L’EXPEDIENT: 2020_10134_PLE 06/2020 SESSIO EXTRAORDINARIA 27 NOVEMBRE 
 
-Plaça Església, núm. 1 – 08278 Talamanca Telèfon: 938270036 Fax: 938270042 talamanca@diba.cat www.talamanca.cat CIF P0827700F
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2021/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2021/2_06/2020 Extraordinari 27.11 .2020_29112020** 
 
 ESTAT 
 
@@ -238,17 +225,13 @@ Sotmesa a votació, la proposta és aprovada per unanimitat.
 
 **3.- Aprovació del Compte de Gestió i Recaptació ORGT 2019 respecte als tributs de Talamanca.** 
 
-CODI DE L’EXPEDIENT: 10134  NOM DE L’EXPEDIENT: 2020_10134_PLE 06/2020 SESSIO EXTRAORDINARIA 27 NOVEMBRE 
 
-Plaça Església, núm. 1 – 08278 Talamanca Telèfon: 938270036 Fax: 938270042 talamanca@diba.cat www.talamanca.cat CIF P0827700F
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS Núm.: **2021/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2021/2_06/2020 Extraordinari 27.11 .2020_29112020** 
 
 ESTAT 
 
@@ -289,17 +272,13 @@ Es proposa al Ple l’adopció dels següents **A C O R D S:**
 
 **SEGON. –** NOTIFICAR els presents acords en deguda forma a l’Organisme de Gestió Tributària de la Diputació de Barcelona.” 
 
-CODI DE L’EXPEDIENT: 10134  NOM DE L’EXPEDIENT: 2020_10134_PLE 06/2020 SESSIO EXTRAORDINARIA 27 NOVEMBRE 
 
-Plaça Església, núm. 1 – 08278 Talamanca Telèfon: 938270036 Fax: 938270042 talamanca@diba.cat www.talamanca.cat CIF P0827700F
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS Núm.: **2021/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2021/2_06/2020 Extraordinari 27.11 .2020_29112020** 
 
 ESTAT 
 
@@ -332,17 +311,13 @@ Pels fets i fonaments exposats, proposo al Ple de la Corporació com a òrgan co
 
 **ACORD** 
 
-CODI DE L’EXPEDIENT: 10134  NOM DE L’EXPEDIENT: 2020_10134_PLE 06/2020 SESSIO EXTRAORDINARIA 27 NOVEMBRE 
 
-Plaça Església, núm. 1 – 08278 Talamanca Telèfon: 938270036 Fax: 938270042 talamanca@diba.cat www.talamanca.cat CIF P0827700F
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS Núm.: **2021/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2021/2_06/2020 Extraordinari 27.11 .2020_29112020** 
 
 ESTAT 
 
@@ -387,17 +362,13 @@ _Es proposa al Ple l'adopció dels següents_
 
 **_<u>PRIMER.-</u>_** _APROVAR la Memòria valorada d’arranjament de dues basses, un gual i un accés a carretera, redactada per l’arquitecte tècnic Alex Vidal Sieiro, amb un pressupost d’execució de 27.170,30 euros, IVA inclòs.”_ 
 
-CODI DE L’EXPEDIENT: 10134  NOM DE L’EXPEDIENT: 2020_10134_PLE 06/2020 SESSIO EXTRAORDINARIA 27 NOVEMBRE 
 
-Plaça Església, núm. 1 – 08278 Talamanca Telèfon: 938270036 Fax: 938270042 talamanca@diba.cat www.talamanca.cat CIF P0827700F
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS Núm.: **2021/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2021/2_06/2020 Extraordinari 27.11 .2020_29112020** 
 
 ESTAT 
 
@@ -432,17 +403,13 @@ Es proposa al Ple l’adopció dels següents acords que es transcriuen literalm
 
 Enguany, fa 60 anys que varen ser assassinades les germanes Mirabal, tres activistes polítiques i membres actives de la resistència. En honor a elles es va establir aquesta data com a Dia internacional per a l’eliminació de la violència envers les dones. Des de llavors, no han cessat els esforços de moviments socials, feministes i de tots els àmbits per a eradicar les violències masclistes. També és cert que ja fa uns anys que diverses iniciatives populars anuncien que el temps s’ha esgotat per als agressors masclistes, el #Metoo i el #YoSiTeCreo. El repte és enorme: es tracta de canviar la societat i destruir el poder patriarcal. 
 
-CODI DE L’EXPEDIENT: 10134  NOM DE L’EXPEDIENT: 2020_10134_PLE 06/2020 SESSIO EXTRAORDINARIA 27 NOVEMBRE 
 
-Plaça Església, núm. 1 – 08278 Talamanca Telèfon: 938270036 Fax: 938270042 talamanca@diba.cat www.talamanca.cat CIF P0827700F
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS Núm.: **2021/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2021/2_06/2020 Extraordinari 27.11 .2020_29112020** 
 
 ESTAT 
 
@@ -467,17 +434,13 @@ Els agressors adapten la violència obrint esquerdes noves per a seguir avançan
 
 Però, quan la violència s’adapta a les noves situacions, també ho fan les formes de resistir de les seves víctimes. Molts cops tendim a pensar, equivocadament, que les víctimes són éssers passius i resignats en la seva situació i desconeixem que, constantment, estan elaborant i readaptant les maneres en les quals es mantenen en 
 
-CODI DE L’EXPEDIENT: 10134  NOM DE L’EXPEDIENT: 2020_10134_PLE 06/2020 SESSIO EXTRAORDINARIA 27 NOVEMBRE 
 
-Plaça Església, núm. 1 – 08278 Talamanca Telèfon: 938270036 Fax: 938270042 talamanca@diba.cat www.talamanca.cat CIF P0827700F
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS Núm.: **2021/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2021/2_06/2020 Extraordinari 27.11 .2020_29112020** 
 
 ESTAT 
 
@@ -510,17 +473,13 @@ Vivint amb normalitat, els companys i companyes de feina, les amistats, les pers
 
 Ens dirigim a totes aquelles dones que han resistit a la violència i han buscat el moment idoni per a explicar-ho a terceres persones; també a les que no podien i el seu veïnat ha alertat sobre la situació que patien, a les que han pogut escapar. Ens dirigim, sobretot, a les que, en una època tan incerta com la present, encara romanen a les cases on hi ha el seu victimari. 
 
-CODI DE L’EXPEDIENT: 10134  NOM DE L’EXPEDIENT: 2020_10134_PLE 06/2020 SESSIO EXTRAORDINARIA 27 NOVEMBRE 
 
-Plaça Església, núm. 1 – 08278 Talamanca Telèfon: 938270036 Fax: 938270042 talamanca@diba.cat www.talamanca.cat CIF P0827700F
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS Núm.: **2021/2** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2021/2_06/2020 Extraordinari 27.11 .2020_29112020** 
 
 ESTAT 
 
@@ -559,6 +518,4 @@ L’Alcalde
 
 Davant meu, El Secretari en funcions 
 
-CODI DE L’EXPEDIENT: 10134  NOM DE L’EXPEDIENT: 2020_10134_PLE 06/2020 SESSIO EXTRAORDINARIA 27 NOVEMBRE 
 
-Plaça Església, núm. 1 – 08278 Talamanca Telèfon: 938270036 Fax: 938270042 talamanca@diba.cat www.talamanca.cat CIF P0827700F

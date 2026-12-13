@@ -93,10 +93,7 @@ Pàgina 1 de 5
 
 <!-- pàgina 2 -->
 
-MM Generalitat de Catalunya
-XIX Departament d'Educació
 
-DEP. D'EDUCACIÓ
 
 Per l'Ajuntament de La Torre de Claramunt l'lllustríssim senyor Jaume Riba Bayo,
 alcalde de La Torre de Claramunt, fent ús de les facultats que li són reconegudes a
@@ -155,19 +152,13 @@ Jaume Riba Bayo 17/05/2023,
 Document electrònic garantit amb Signatura electrònica. Podeu verificar la seva integritat al
 vveb Csv gencat cat fins al 01/02/2027
 
-Original electrònic / Còpia electrònica autèntica
 
-Data creació còpia:
 01/02/2024 11:49:24
 
-Pàgina 2 de 5
 
 <!-- pàgina 3 -->
 
-MM Generalitat de Catalunya
-XIX Departament d'Educació
 
-DEP. D'EDUCACIÓ
 
 Segona
 
@@ -243,19 +234,13 @@ Jaume Riba Bayo 17/05/2023,
 Document electrònic garantit amb Signatura electrònica. Podeu verificar la seva integritat al
 vveb Csv gencat cat fins al 01/02/2027
 
-Original electrònic / Còpia electrònica autèntica
 
-Data creació còpia:
 01/02/2024 11:49:24
 
-Pàgina 3 de 5
 
 <!-- pàgina 4 -->
 
-MM Generalitat de Catalunya
-XIX Departament d'Educació
 
-DEP. D'EDUCACIÓ
 
 6. El reconeixement de la formació rebuda pels joves, mitjançant el certificat
 acadèmic i professional establert per als programes de formació i inserció.
@@ -314,25 +299,19 @@ com a espai docent.
 4/5
 
 vveb Csv gencat cat fins al 01/02/2027
-Original electrònic / Còpia electrònica autèntica
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al
 
-Data creació còpia:
 01/02/2024 11:49:24
 
 ELISABET HIDALGO
 12/05/2023,
 Jaume Riba Bayo 17/05/2023,
 
-Pàgina 4 de 5
 
 <!-- pàgina 5 -->
 
-MM Generalitat de Catalunya
-XIX Departament d'Educació
 
-DEP. D'EDUCACIÓ
 
 b) Per al desenvolupament dels mòduls de formació professional del programa
 d'auxiliar de comercialització de productes i logística:
@@ -388,9 +367,6 @@ Jaume Riba Bayo 17/05/2023,
 Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al
 vveb Csv gencat cat fins al 01/02/2027
 
-Original electrònic / Còpia electrònica autèntica
 
-Data creació còpia:
 01/02/2024 11:49:24
 
-Pàgina 5 de 5

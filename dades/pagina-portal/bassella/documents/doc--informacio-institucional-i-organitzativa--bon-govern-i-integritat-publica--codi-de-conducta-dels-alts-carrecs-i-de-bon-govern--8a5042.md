@@ -22,7 +22,6 @@ Maig 2017
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE BASSELLA 
 
 ## **Índex** 
 
@@ -41,7 +40,6 @@ AJUNTAMENT DE BASSELLA
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE BASSELLA 
 
 ## 1. Introducció 
 
@@ -79,7 +77,6 @@ Les persones subjectes a l’àmbit d’aplicació d’aquest codi han d’actua
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE BASSELLA 
 
 - **Integritat i exemplaritat** com a criteris essencials en l’exercici del seu càrrec i en benefici exclusiu dels interessos públics. 
 
@@ -109,7 +106,6 @@ AJUNTAMENT DE BASSELLA
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE BASSELLA 
 
 - **Modernització i millora contínua:** impulsar la modernització i la millora de la gestió contínua de l’Administració local, de manera que s’orienti a satisfer les necessitats de la ciutadania i s’incrementi la qualitat dels serveis. 
 
@@ -139,7 +135,6 @@ Davant d’aquestes situacions, les persones subjectes a l’àmbit d’aplicaci
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE BASSELLA 
 
 - **No acceptar invitacions per a àpats ni per a esdeveniments** que no estiguin relacionats amb el seu paper institucional. En tot cas, es publicaran al portal de la transparència les assistències que realitzin en representació de l’entitat, amb especificació del dia i l’objecte de l’acte i l’entitat que lliura la invitació. 
 
@@ -163,7 +158,6 @@ AJUNTAMENT DE BASSELLA
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE BASSELLA 
 
 ## 6. Mecanisme de control intern 
 

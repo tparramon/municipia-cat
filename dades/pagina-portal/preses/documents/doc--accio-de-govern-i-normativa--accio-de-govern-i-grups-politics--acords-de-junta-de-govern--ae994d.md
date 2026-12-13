@@ -52,7 +52,6 @@ Página **1** de **21**
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 7. Proposta d'aprovació d'una sol·licitud de subvenció a la Diputació de Girona per finançar projectes i facilitar l'accés a les noves tecnologies, per l'any 2017. 
 
@@ -84,11 +83,9 @@ En concret, el Sr. alcalde ressalta els oficis següents:
 
 **RE núm. 1-2017-000541-1, de data 14 de març de 2017:** El Consorci de medi ambient i salut pública, demana a l’Ajuntament de les Preses que informi en relació a l’estat administratiu dels establiments que disposen d’un expedient de legalització iniciats, als efectes d’allò establert en la Llei 20/2009, de 4 de desembre, de prevenció i control ambiental de les activitats, en lo referent a la regularització de la classificació ambiental de les activitats del municipi i per la temporalitat en relació als controls a realitzar. 
 
-Página **2** de **21**
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 ### **3. Comunicacions d’Alcaldia.** 
 
@@ -114,11 +111,9 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_
 
 -  Reunió amb gerència empresa Collell per una possible ampliació de la fàbrica a la planta de Turón. 
 
-Página **3** de **21**
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 ### **4. Proposta d’aprovació d’expedients de despesa.** 
 
@@ -148,11 +143,9 @@ Vist que l’objecte social de l’activitat empresarial és la de desenvolupame
 
 Vist que l’Ajuntament de les Preses és titular dominical per justos títols de l’equipament municipal anomenat Centre d’Empreses situat al polígon industrial, al carrer del Centre d’Empreses, 1-7 (referència cadastral 5667501EG5656N0001HE). 
 
-Página **4** de **21**
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 Vist que aquest equipament municipal va ser creat a iniciativa de l’Ajuntament de les Preses com a instrument pel desenvolupament econòmic i social en l’àmbit local i comarcal, essent el seu objectiu principal fer compatibles: creixement econòmic, equilibri territorial, polítiques de respecte amb el medi ambient i polítiques socials que facin possible que cap de les persones amb més risc, caigui en l’exclusió social. 
 
@@ -184,11 +177,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 _Primer_ .- Sol·licitar una subvenció al departament de Sistemes i Tecnologies de la Informació  de la Diputació de Girona, per a la millora del material informàtic de les 
 
-Página **5** de **21**
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 dependències municipals, en el marc de la convocatòria referida, per un import de 1132.51 €. 
 
@@ -221,11 +212,9 @@ Vista la instància presentada en data 10 de març de 2017 (RE núm. 1-2017-0004
 
 Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
-Página **6** de **21**
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 “3. Com a norma general, i a petició de l’obligat/da tributari, abans de la finalització del període voluntari (per a deutes en període de cobrament voluntari) o en qualsevol moment abans de l’acord d’alienació dels béns embargats (per a deutes en via executiva), es podran atorgar els següents terminis: 
 
@@ -271,11 +260,9 @@ f) Lloc, data i signatura del peticionari.
 
 Vist l’article 43.1 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
-Página **7** de **21**
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 “1. Com a regla general, el sol·licitant ha d'oferir una garantia de pagament en forma d'aval prestat per bancs, caixes d'estalvis, cooperatives de crèdit o societats de garantia recíproca autoritzats a operar en tot l'Estat, quan l’import del deute tributari per contribuent sigui superior a 3.000,00 € i el termini de pagament sigui superior a 8 mesos.” 
 
@@ -310,11 +297,9 @@ Prèvia declaració d’urgència proposada per la Presidència i aprovada per u
 
 ### **9.1. Proposta d'aprovació del Pla de seguretat i salut corresponent a l'execució de l'obra del canvi de coberta, repintat de l'estructura metàl·lica i realització d'un tancament vertical, a la pista poliesportiva de les Preses.** 
 
-Página **8** de **21**
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 Vist que en data 2 de març de 2017 la Junta de govern local va resoldre en el sí de l’expedient de licitació de l’obra corresponent al canvi de coberta, repintat de l'estructura metàl·lica i realització d'un tancament vertical, a la pista poliesportiva de les Preses el següent: 
 
@@ -344,11 +329,9 @@ SEGON – Comunicar el present acord al contractista CONSTRUO CONSTRUCCIONS GENE
 
 ### **9.2. Proposta d'assabentat d'una obra consistent en substituir una banyera per un plat de dutxa.** 
 
-Página **9** de **21**
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 Mitjançant instància amb registre d’entrada núm. (RE núm. 477/2017), de data 9 de març de 2017 el Sr. P.S.G, comunica una obra consistent en canviar la banyera existent per un plat de dutxa, a realitzar a l’habitatge situat al c/Faig, 18, amb referència cadastral Urbana 5465210DG5656N0001 KD. 
 
@@ -374,11 +357,9 @@ _Segon.-_ Advertir a l’interessat que, un cop efectuada la comunicació, l’o
 
 _Tercer.-_ Fer avinent a l’interessat que, per tal de donar compliment al que regeix en matèria de Seguretat i Salut, caldrà que el propi industrial que realitzarà l’obra, efectuï l’avaluació de riscos i adopti les mesures que calgui. 
 
-Página **10** de **21**
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 _Quart_ .- Comunicar a l’interessat que el termini per iniciar les obres és d’un mes des de la seva presentació al Registre General de l’Ajuntament i s’hauran de concloure en el termini màxim de 6 mesos. En cas de superar aquest termini caldrà efectuar una nova comunicació. 
 
@@ -408,11 +389,9 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 **12** - El contractista serà l’únic responsable que el personal que intervé a l’obra, es trobi emparat per les prestacions de la **seguretat social** així com també de les mesures de seguretat que s’ha de prendre en la seva execució. 
 
-Página **11** de **21**
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 **13** - L’import dels drets que aquesta llicència pot comportar, l’interessat haurà d’ingressar-lo a la **dipositaria municipal** abans del dia 20 del mes següent al d’aquesta notificació, en conformitat en el que disposa el reglament general de recaptació, sense perjudici d’aplicació dels recàrrecs de pròrroga i apressament consegüents si no ho efectua en l’esmentat termini. 
 
@@ -436,11 +415,9 @@ Tercer – Amb data 23 de febrer de 2017 (R.E 1-2017-000389-2) es rep informe fa
 
 - A efectes de protegir l’estructura del col·lector, caldrà que la connexió es realitzi en un pou de registre existent, i en cap cas directament a la canonada del col·lector. 
 
-Página **12** de **21**
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 - Qualsevol incidència relacionada amb la correcta circulació de l’aigua residual o amb l’estructura del col·lector existent serà assumida pel sol·licitant. A més, es comunicarà immediatament a l’Ajuntament de les Preses i al Consorci de Medi Ambient i Salut Pública de la Garrotxa (SIGMA). 
 
@@ -464,11 +441,9 @@ _Tercer.-_ Fer avinent a l’interessat que, per tal de donar compliment al que 
 
 _Quart_ .- Comunicar a l’interessat que el termini per iniciar les obres és d’un mes des de la comunicació d’obra al Registre General de l’Ajuntament i s’hauran de concloure en 
 
-Página **13** de **21**
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 el termini màxim de 6 mesos. En cas de superar aquest termini caldrà efectuar una nova comunicació. 
 
@@ -490,11 +465,9 @@ _Setè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 6- El sentit d’obertura de les portes i finestres de la planta baixa, tret d’una disposició en contra, no podrà envair l’espai destinat a voreres o calçada de la via pública. 7- Els desguassos interiors de l’edifici tindran el sistema separatiu d’aigües residuals i plujanes. El sistema de residuals haurà de contenir el corresponent sifó inodor. 
 
-Página **14** de **21**
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 8- Es prohibeix practicar als soterranis qualsevol obra que afecti la via pública o terrenys de seu domini. 
 
@@ -518,11 +491,9 @@ Mitjançant instància amb registre d’entrada núm. (RE núm. 386/2017), de da
 
 _GARATGE – Tancament format per envà (15+48+15) de guix format per estructura metàl·lica d’acer galvanitzat i plaques prefabricades de guix laminat. Subministrament i col·locació de porta corredera de pas 80 cm (la porta és de DM per anar lacat. Treballs de pintura no inclosos)._ 
 
-Página **15** de **21**
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 _HABITACIÓ – Retirar la paret d’una habitació, desmuntar una porta, adaptar una porta corredera, refer l’enrajolat, procedir al tancament d’envà (15+45+15) de perfils metàl·lics i plaques prefabricades de guix laminat (la porta corredera serà de roure)._ 
 
@@ -550,11 +521,9 @@ _GARATGE – Tancament format per envà (15+48+15) de guix format per estructura
 
 _HABITACIÓ – Retirar la paret d’una habitació, desmuntar una porta, adaptar una porta corredera, refer l’enrajolat, procedir al tancament d’envà (15+45+15) de perfils metàl·lics i plaques prefabricades de guix laminat (la porta corredera serà de roure)._ 
 
-Página **16** de **21**
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 _Segon.-_ Advertir a l’interessat que, un cop efectuada la comunicació, l’obra es pot iniciar sota la seva única i exclusiva responsabilitat. 
 
@@ -580,11 +549,9 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 **7** - Els **desguassos** interiors de l’edifici tindran el **sistema separatiu** d’aigües residuals i plujanes. El sistema de residuals haurà de contenir el corresponent **sifó inodor** . 
 
-Página **17** de **21**
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 **8** - Es prohibeix practicar als **soterranis** qualsevol obra que afecti la via pública o terrenys de seu domini. 
 
@@ -612,11 +579,9 @@ Mitjançant instància amb registre d’entrada núm. (RE núm. 427/2017), de da
 
 Amb la sol·licitud acompanya declaració responsable del constructor “CONSTRUCCIONS PERE BARCONS, S.L.U”. 
 
-Página **18** de **21**
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 Consta informe favorable emès per l’arquitecte tècnic municipal amb data 09/03/2017 segons el qual el cost estimat de les obres és de 1.850,00 als efectes de la liquidació provisional. 
 
@@ -640,11 +605,9 @@ _Tercer.-_ Fer avinent a l’interessat que, per tal de donar compliment al que 
 
 _Quart_ .- Comunicar a l’interessat que el termini per iniciar les obres serà de 3 mesos a partir de la data de notificació d’aquesta, i que el termini per acabar les obres serà de 6 mesos a partir de l’inici de l’obra. 
 
-Página **19** de **21**
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 _Cinquè.-_ Advertir a l’interessat que si en el transcurs d’algun dels dos terminis sense haver començat les obres o bé sense haver-les acabat, comportarà la caducitat de la present llicència. Havent caducat la llicència, les obres no es podran iniciar ni prosseguir si no se’n demana i se n’obté una de nova. 
 
@@ -670,11 +633,9 @@ _Sisè.-_ Advertir que les condicions generals per a la present llicència d’o
 
 **10** - Quan per causes imperioses de l’obra emparada per la present llicència s’hagi d’ **ocupar la via pública** , amb materials, grues, bastides, contenidors, instal·lacions, etc.... així com interrompre la normal circulació pel carrer o vorera, s’haurà de sol·licitar el corresponent permís, quedant el contractista sotmès a la legislació vigent en la matèria i a les ordres que en aquest sentit li transmeti l’Agutzil Municipal. 
 
-Página **20** de **21**
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL 2017/5, de data 15/03/2017_ 
 
 **11** - El davant de la casa o del solar on es realitzin les obres de nova construcció, o que afectin la façana o part anterior de la coberta, es tancaran sempre amb un **clos de protecció** , de fusta, maó o metàl·lic, que no impedeixi el trànsit públic. Les **bastides** hauran de reunir les condicions mínimes de seguretat previstes en la legislació vigent. 
 
@@ -700,5 +661,4 @@ Vist i plau                                           En dono fe L’ALCALDE    
 
 Les Preses, data de la signatura electrònica. 
 
-Página **21** de **21**
 

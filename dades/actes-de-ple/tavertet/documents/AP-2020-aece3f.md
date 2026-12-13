@@ -86,9 +86,7 @@ C. Balmes, 1 — 08511 Tavertet (Barcelona) — Tel. 938.525.023 — e-mail: tav
 <!-- pàgina 2 -->
 
 A J UV N T A M E N T
-DE
 
-TAVERTET
 
 quals hom deliberà i acordà de la seguent manera:
 
@@ -135,15 +133,12 @@ públic de Tavertet 2021)
 Sistema e-gestió Implantació de mesures de gestió 4.241,90
 Ajuntament sostenible
 
-C. Balmes, 1 — 08511 Tavertet (Barcelona) — Tel. 938.525.023 — e-mail: tavertetOdiba.cat
 
 <!-- pàgina 3 -->
 
 A J U N T A M E N T
 
-DE
 
-TAVERTET
 Control d'animals de Animals de companyia (gossos i 1.000 €
 companyia a Tavertet gats)
 Tallers d'educació Promoció Salut 2.500 €
@@ -191,15 +186,12 @@ de visitants al Paratge natural del Morro de l'Abella, amb el consequents proble
 d'aparcament els vorals de la carretera, que suposa un perill per la seguretat en el
 trànsit.
 
-C. Balmes, 1 — 08511 Tavertet (Barcelona) — Tel. 938.525.023 — e-mail: tavertetOdiba.cat
 
 <!-- pàgina 4 -->
 
 A J U N T A M E N T
 
-DE
 
-TAVERTET
 
 S'han mantingut varies entrevistes amb la Sra. Maria Rosa Soler, propietària de la finca
 La Parareda i del paratge del Morro de l'Abella i la solució que proposa és cedir l'espai
@@ -244,15 +236,12 @@ desfavorable davant aquesta proposta.
 
 Els membres del Ple per unanimitat, acorden l'aprovació del Conveni de cessió
 
-C. Balmes, 1 — 08511 Tavertet (Barcelona) — Tel. 938.525.023 — e-mail: tavertetOdiba.cat
 
 <!-- pàgina 5 -->
 
 A J UV N T A M E N T
 
-DE
 
-TAVERTET
 
 4. Aprovació d'una ordenança fiscal reguladora de la taxa per la prestació del
 servei d'orientació i formació turística de l'àmbit de l'entorn del paratge "el Morro
@@ -307,14 +296,11 @@ Article 5. Bonificacions i exempcions.
 
 Disposició final
 
-C. Balmes, 1 — 08511 Tavertet (Barcelona) — Tel. 938.525.023 — e-mail: tavertetOdiba.cat
 
 <!-- pàgina 6 -->
 
 A J U N T A M E N T
-DE
 
-TAVERTET
 
 La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació en sessió celebrada el 30
 de juliol de 2020, entrarà en vigor al dia segúent al de publicació en el Butlletí Oficial de la Província de
@@ -374,7 +360,6 @@ No es permet enlairar Drons
 
 "A Tavertet, el dia 30 de juliol de 2020
 
-C. Balmes, 1 — 08511 Tavertet (Barcelona) — Tel. 938.525.023 — e-mail: tavertetOdiba.cat
 
 <!-- pàgina 7 -->
 
@@ -382,9 +367,7 @@ C. Balmes, 1 — 08511 Tavertet (Barcelona) — Tel. 938.525.023 — e-mail: tav
 Drama 3
 
 A J UV N T A M E N T
-DE
 
-TAVERTET
 
 REUNITS
 
@@ -436,16 +419,13 @@ Les funcions bàsiques del lloc de treball són:
 a) Funcions d'atenció al públic, control i vigilància, i cobrar l'entrada
 b) Funcions de servei d'informació i neteja de l'espai "Morro de l'Abella"
 
-C. Balmes, 1 — 08511 Tavertet (Barcelona) — Tel. 938.525.023 — e-mail: tavertetOdiba.cat
 
 <!-- pàgina 8 -->
 
 D
 
 A J UV N T A M E N T
-DE
 
-TAVERTET
 
 Segon.- Durada.- El contracte tindrà una durada d'un mes (és adir, del dia 1 al dia 31
 d'agost de 2020), comptat a partir del dia segiient de la seva data de formalització.

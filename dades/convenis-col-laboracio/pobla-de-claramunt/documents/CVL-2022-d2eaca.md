@@ -91,10 +91,7 @@ Le Riba Bayo 08/03/2022,
 
 <!-- pàgina 2 -->
 
-MM Generalitat de Catalunya
-XIX Departament d'Educació
 
-DEP. D'EDUCACIÓ
 
 Per l'Ajuntament de La Pobla de Claramunt l'll'lustríssim senyor Antoni Mabras
 Marimon, alcalde de La Pobla de Claramunt, fent ús de les facultats que li són
@@ -155,10 +152,7 @@ MERITXELL Pàgina 2 de 8
 
 <!-- pàgina 3 -->
 
-MM Generalitat de Catalunya
-XIX Departament d'Educació
 
-DEP. D'EDUCACIÓ
 
 D'acord a aquests plantejaments i finalitats, les parts acorden la formalització del
 present conveni, de conformitat amb les seguents
@@ -221,8 +215,6 @@ Le Riba Bayo 08/03/2022,
 
 <!-- pàgina 4 -->
 
-MM Generalitat de Catalunya
-XIX Departament d'Educació
 
 a) El Departament d'Educació
 
@@ -274,7 +266,6 @@ generals.
 6. El suport administratiu necessari per al desenvolupament dels programes de
 formació i inserció objecte d'aquest conveni.
 
-DEP. D'EDUCACIÓ
 
 A més, cadascuna de les administracions nomenarà una persona que realitzarà la
 coordinació i que serà la responsable del funcionament d'aquests programes.
@@ -295,14 +286,10 @@ Josep LLopart Gardela vveb csv.gencat. cat fins al 12/09/2025
 3 Lo. Lo. Lo. Lo Lo ge Data creació copia:
 XAV ER BOQUETE SAIZ Original electrònic / Còpia electrònica autèntica 12/09/2022 14:14:24
 
-MERITXELL Pàgina 4 de 8
 
 <!-- pàgina 5 -->
 
-MM Generalitat de Catalunya
-XIX Departament d'Educació
 
-DEP. D'EDUCACIÓ
 
 Quarta
 
@@ -363,14 +350,10 @@ Josep LLopart Gardela vveb csv.gencat. cat fins al 12/09/2025
 , LL Ro Ro La ou Data creació còpia:
 XAV ER BOQUETE SAIZ Original electrònic / Còpia electrònica autèntica 12/09/2022 14:14:24
 
-MERITXELL Pàgina 5 de 8
 
 <!-- pàgina 6 -->
 
-MM Generalitat de Catalunya
-XIX Departament d'Educació
 
-DEP. D'EDUCACIÓ
 
 Sisena
 Les parts es comprometen a:
@@ -434,14 +417,10 @@ Josep LLopart Gardela vveb csv.gencat. cat fins al 12/09/2025
 , LL Ro Ro La ou Data creació còpia:
 XAV ER BOQUETE SAIZ Original electrònic / Còpia electrònica autèntica 12/09/2022 14:14:24
 
-MERITXELL Pàgina 6 de 8
 
 <!-- pàgina 7 -->
 
-MM Generalitat de Catalunya
-XIX Departament d'Educació
 
-DEP. D'EDUCACIÓ
 
 professors que exerceixin de tutor/a del grup s'encarregarà de realitzar el seguiment i
 l'avaluació d'aquesta formació per al grup d'alumnes que li correspongui.
@@ -501,14 +480,10 @@ Josep LLopart Gardela vveb csv.gencat.cat fins al 12/09/2025
 3 Lo. Lo. Lo. Lo Lo ge Data creació copia:
 XAV ER BOQUETE SAIZ Original electrònic / Còpia electrònica autèntica 12/09/2022 14:14:24
 
-MERITXELL Pàgina 7 de 8
 
 <!-- pàgina 8 -->
 
-MM Generalitat de Catalunya
-XIX Departament d'Educació
 
-DEP. D'EDUCACIÓ
 
 Tretzena
 

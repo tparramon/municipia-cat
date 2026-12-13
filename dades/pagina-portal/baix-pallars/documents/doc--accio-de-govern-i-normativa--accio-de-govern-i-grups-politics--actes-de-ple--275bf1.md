@@ -56,7 +56,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 Desenvolupament de la sessió:
 
@@ -174,7 +173,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 en relació a l'article 90.3 del Decret legislatiu 2/2003, de 28 d'abril, pel quat s'aprova el Text
 refós de la Llei Municipal i de règim local de Catalunya.
@@ -239,7 +237,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 L'Objecte del present Conveni és la regulació de la forma i abast de l'encàrrec de gestió de
 l'Ajuntament a la Diputació, en relació a la gestió i l'assistència tècnica necessària per aj
@@ -318,7 +315,6 @@ Pusde ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 seguretat de nivell bàsic detallades a la clàusula vuitena, i supeditant l'abast i ampliació de la
 seva aplicació a la naturalesa de les dades que es puguin arribar a incloure al llarg del
@@ -403,7 +399,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 pàgina vveb de l'Ajuntament pels ciutadans o interessats, o per qualsevol acte que inicií el
 procediment administratiu.
@@ -469,7 +464,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 4. Introduir totes aquelles dades relacionades amb la funcionalitat i finalitats dels
 entorns electrònics posats a disposició.
@@ -534,7 +528,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 1. Tractar les dades facilitades per l'Ajuntament conforme a les instruccions d'aquest i
 sota els paràmetres previstos al present conveni, restant prohibit el seu tractament amb
@@ -611,7 +604,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-Ajuntament de Baix Pallars
 
 bàsic previstes al Real Decret 1720/2007 de 21 de desembre mitjançant el qual s'aprova el
 Reglament que desenvolupa la Llei Orgànica 15/1999 de 13 de desembre, de Protecció de
@@ -689,7 +681,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-Ajuntament de Baix Pallars
 
 5. Limitació dels intents d'accés reiterat al sistema mitjançant noms d'usuari i
 contrasenya, detectant aquells accessos no autoritzats.
@@ -752,7 +743,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 12 -->
 
-Ajuntament de Baix Pallars
 
 El Ple de la Corporació, per unanimitat dels membres presents, quatre dels set
 membres que integren la Corporació, acorda:

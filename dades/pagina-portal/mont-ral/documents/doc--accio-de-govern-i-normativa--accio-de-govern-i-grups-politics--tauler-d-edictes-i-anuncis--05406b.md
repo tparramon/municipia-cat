@@ -71,17 +71,14 @@ DESPATX MILÀ | Arquitectura I Urbanisme
 
 <!-- pàgina 3 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 ## I. MEMÒRIA 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 2
 
 <!-- pàgina 4 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 #### 1 Introducció 
 
@@ -111,13 +108,11 @@ Aquesta modificació puntual del Pla d’ordenació urbanística municipal té p
 
 La promoció d’aquesta modificació puntual de planejament, és el propi Ajuntament de Mont-ral, amb NIF P4309200F i amb domicili a <mark>Pl. Nova, s/n, 43364, Mont-ral (Tarragona)</mark> . 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 3
 
 <!-- pàgina 5 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 La seva tramitació queda regulada pel que disposen els articles 94 i concordants del decret legislatiu 1/2005 de 26 de juliol, pel qual s’aprova el Text refós de la llei d’urbanisme i pel Reglament que la desplega. 
 
@@ -153,13 +148,11 @@ L’àmbit de la modificació puntual és una part de la parcelꞏla 72 del pol�
 
 La parcelꞏla té un pendent molt suau i una superfície total de 38.358 m2, dels quals es preveu ocupar i expropiar 1.500 m2 per l’emplaçament de la depuradora. 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 4
 
 <!-- pàgina 6 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 
 Localització (en vermell) de l’àmbit de la modificació en relació al Terme Municipal de Mont-ral 
@@ -182,13 +175,11 @@ POUM de Mont-ral aprovat definitivament pel Conseller de Territori i Sostenibili
 
 - Decret 64/2014, de 13 de maig, pel qual s'aprova el **Reglament sobre protecció de la legalitat urbanística** . 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 5
 
 <!-- pàgina 7 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 #### 2 Anàlisi del Planejament Urbanístic Vigent 
 
@@ -203,13 +194,11 @@ L’àmbit objecte de la Modificació puntual es troba dins del Sòl No Urbanitz
 
 Mapa Urbanístic de Cataunya, localització (en vermell) de l’àmbit de la modificació 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 6
 
 <!-- pàgina 8 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 ###### _2.1.2 Quadre resum de classificació del sòl de la normativa del POUM (article 52)_ 
 
@@ -220,13 +209,11 @@ Aquest POUM fa una distinció al quadre de resum de la Classificació del Sòl d
 
 La superfície que apareix de Serveis Tècnics en sòl No Urbanitzable correspon al pas de la línia elèctrica d’Alta Tensió Vandellòs-Rubí que passa molt pròxima al conegut com a “Mas de Jordi”. Per Altra banda no hi has cap previsió d’una nova implantació futura. 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 7
 
 <!-- pàgina 9 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 ###### _2.1.3 Plànol 06-2 de Zonificació del Sòl No Urbanitzable del POUM_ 
 
@@ -239,13 +226,11 @@ També comprovem que el POUM defineix l’àmbit on s’hi vol implantar l’EDA
 
 La Normativa defineix aquests sòls, com aquells que per les seves característiques naturals, geològiques o ambientals tenen un especial valor agrícola i paisatgístic. I l'únic ús admès és l’agrícola, per tant una implantació d’una EDAR no és viable actualment. 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 8
 
 <!-- pàgina 10 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 ###### _2.1.4 Contingut de l’article 63 de la Normativa Urbanística del POUM de Mont-ral_ 
 
@@ -273,13 +258,11 @@ Amb tot l’exposat anteriorment, a continuació s’enumeren els articles de la
 
 - **Plànol 06-2:** corresponent a la Zonificació del Sòl No Urbanitzable tot grafiant la nova superfície de Serveis Tècnics per a la nova implantació de l’EDAR. 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 9
 
 <!-- pàgina 11 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 #### 3 Justificació legal del procediment i de la conveniència de la Modificació 
 
@@ -311,13 +294,11 @@ _“ Les modificacions pels plans urbanístics han de contenir les determinacion
 
 - _a) Justificar la conveniència de la modificació i de les noves determinacions que s’introdueixen. “_ 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 10
 
 <!-- pàgina 12 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 La conveniència de la present Modificació puntual del Pla d’ordenació urbanística municipal ve donada per possibilitar la construcció necessària i urgent de la depuradora municipal de Mont-ral, per part de la Diputació de Tarragona, en un indret no previst al POUM, per a solventar el problema de l’abocament de les aigües residuals urbanes de tot el poble, que encara s’aboquen a la llera del Barranquet de la Nevera. 
 
@@ -331,13 +312,11 @@ _1.El desenvolupament urbanístic sostenible es defineix com la utilització rac
 
 _2. El desenvolupament urbanístic sostenible, atès que el sòl és un recurs limitat, comporta també la configuració de models d’ocupació del sòl que evitin la dispersió en el territori, afavoreixin la cohesió social, considerin la rehabilitació i la renovació en sòl urbà, atenguin la preservació i la millora dels sistemes de vida tradicionals a les àrees rurals i consolidin un model de territori globalment eficient._ 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 11
 
 <!-- pàgina 13 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 #### 4 Proposta de Modificació Puntual 
 
@@ -373,13 +352,11 @@ A continuació es mostra el quadre resum de Classificació del sòl modificat:
 |SERVEIS TÈCNICS EN SÒL NO URBANITZABLE|(T)|1.621 m2|
 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 12
 
 <!-- pàgina 14 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 ##### _4.3_ _<u>Modificació de l’article 63 de la Normativa del POUM</u>_ 
 
@@ -415,21 +392,17 @@ També s'inclouen tots aquells elements necessaris pel correcte funcionament d'a
 
 En els casos en que les característiques, dimensió, ubicació i abast o influencia de les noves instalꞏlacions estableixin que es tracta d'un Sistema general de serveis tècnics, la seva implantació i desenvolupament s’haurà de tramitar mitjançant la figura d'un Pla Especial urbanístic. 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 13
 
 <!-- pàgina 15 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 14
 
 <!-- pàgina 16 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 #### 5 Normativa Urbanística 
 
@@ -467,13 +440,11 @@ Aquesta normativa modifica els següents apartats del POUM de Mont-ral:
 |SERVEIS TÈCNICS EN SÒL NO URBANITZABLE|(T)|1.621 m2|
 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 15
 
 <!-- pàgina 17 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 **Article 3 Nou Redactat de l’Article 63: Sistema d’infraestructures i serveis tècnics (T)** 
 
@@ -507,13 +478,11 @@ També s'inclouen tots aquells elements necessaris pel correcte funcionament d'a
 
 En els casos en que les característiques, dimensió, ubicació i abast o influencia de les noves instalꞏlacions estableixin que es tracta d'un Sistema general de serveis tècnics, la seva implantació i desenvolupament s’haurà de tramitar mitjançant la figura d'un Pla Especial urbanístic. 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 16
 
 <!-- pàgina 18 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 ###### **Article 4 Nou Plànol 06-2 de Zonificació del Sòl No Urbanitzable** 
 
@@ -523,13 +492,11 @@ A continuació es reprodueix reduit el nou plànol 06-2 corresponent a la zonifi
 <!-- Start of picture text -->
 Detall del Plànol 06-2 Modificat<br><!-- End of picture text -->
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 17
 
 <!-- pàgina 19 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 #### 6 Tramitació de la Modificació Puntual 
 
@@ -554,94 +521,78 @@ Firmado digitalmente por 39697503D JOAN ENRIC BLADE (R: J55559454) Nombre de rec
 
 JOAN BTA. CABRÉ BELTRI núm. de colꞏlegiat: 52865 DNI 39896632-G 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 18
 
 <!-- pàgina 20 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 ## II. ANNEX 1: Fitxa cadastral 
 
 
 Fitxa cadastral de la finca objecte de la Modificació Puntual 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 19
 
 <!-- pàgina 21 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 ## III. ANNEX 2: Esquemes de l’EDAR (Projecte de la Diputació de Tarragona) 
 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 20
 
 <!-- pàgina 22 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 
 Esquemes i plànols de la implantació de l’EDAR Segons Projecte de la Diputació de Tarragona 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 21
 
 <!-- pàgina 23 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 IV. ANNEX 3: Esquemes de la Xarxa de Col·lectors (Projecte de la Diputació de Tarragona) 
 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 22
 
 <!-- pàgina 24 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 
 Esquemes i plànols de la implantació de l’EDAR Segons Projecte de la Diputació de Tarragona 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 23
 
 <!-- pàgina 25 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 ## V. ANNEX 4: Document Ambiental 
 
 (Veure document Annexe) 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 24
 
 <!-- pàgina 26 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 ## VI. ANNEX 5: Estudi de geotècnic i riscos geològics 
 
 (Veure document Annexe) 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 25
 
 <!-- pàgina 27 -->
 
-MOD. PUNTUAL DEL POUM DE MONT-RALÍ PER CANVI DE QUALIFICACIÓ EN SÒL NO URBANITZABLE . | E3687 
 
 ## VII. PLÀNOLS 
 
@@ -658,7 +609,6 @@ Llistat de plànols.
 |S·01|ÀMBIT DE SUSPENSIÓ DE LLICÈNCIES|1/5.000|
 
 
-DESPATX MILÀ | Arquitectura I Urbanisme 
 
 26
 

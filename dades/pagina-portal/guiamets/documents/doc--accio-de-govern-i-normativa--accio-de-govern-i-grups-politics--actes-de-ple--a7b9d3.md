@@ -47,7 +47,6 @@ Josep Vaqué i Capdevila
 
 <!-- pàgina 2 -->
 
-ACTA DEL PLE ORDINARI DEL 11-04-2016 
 
 7. Aprovar si s’escau la cessió del tram supramunicipal del Fons de Cooperació Local de Catalunya al Consorci de la Serra de Llaberia 
 
@@ -95,7 +94,6 @@ Decrets de Presidència des del 01/01/2016
 
 <!-- pàgina 3 -->
 
-ACTA DEL PLE ORDINARI DEL 11-04-2016 
 
 **s’aprova per : Unanimitat de tots els regidors** 
 
@@ -119,7 +117,6 @@ L’aplicació d’aquest Decret es veu afectat amb la nova distribució del Sis
 
 <!-- pàgina 4 -->
 
-ACTA DEL PLE ORDINARI DEL 11-04-2016 
 
 D’acord a l’exposat, aquest nou model de distribució del Sistema d'Emergències Mèdiques no garanteix un servei adequat. En nom de la rapidesa en l’assistència per arribar a l’emergència –fet que no sempre es produeix -es perd la qualitat assistencial per seguir un protocol que ha allargat el procés d'atenció, amb els efectes que això pot tenir en un pacient afectat. 
 
@@ -145,7 +142,6 @@ CANDIDATURA D’UNITAT POPULAR- POBLE ACTIU Els Guiamets, 11 d’abril de 2016
 
 <!-- pàgina 5 -->
 
-ACTA DEL PLE ORDINARI DEL 11-04-2016 
 
 **4. Aprovar si s’escau la moció que presenta la candidatura d’unitat popular (CUP) per frenar i limitar la implantació de noves activitats extractives a les comarques de Terres de l’Ebre, el Camp i el Baix Penedès** 
 
@@ -169,7 +165,6 @@ Posant de relleu que existeixen diferents plans i programes de caràcter supramu
 
 <!-- pàgina 6 -->
 
-ACTA DEL PLE ORDINARI DEL 11-04-2016 
 
 I, fins i tot, de projectes de desenvolupament turístic a les nostres comarques, com és el cas del  Pla de Foment Turístic de les Muntanyes de la Costa Daurada, promogut pel Consell Comarcal del Baix Camp a través del seu Patronat de Turisme Comarcal, per tal de regir les bases a que han de marcar el desenvolupament del model turístic d'aquests municipis, i que recull entre els seus objectius prioritaris: «Potenciar i preservar els valors paisatgístics dels municipis d'interior de muntanya amb un caràcter marcadament rural» i «preservar els seus valors naturals, monumentals i culturals, que configuren els seu atractiu turístic» 
 
@@ -195,7 +190,6 @@ El regidor Manel Sales presenta el reglament en síntesi del que s’ha lliurat 
 
 <!-- pàgina 7 -->
 
-ACTA DEL PLE ORDINARI DEL 11-04-2016 
 
 # **<u>REGLAMENT DE PARTICIPACIÓ CIUTADANA DELS GUIAMETS</u>** 
 
@@ -233,7 +227,6 @@ Així mateix, aquest reglament ha de garantir els drets dels ciutadans i ciutada
 
 <!-- pàgina 8 -->
 
-ACTA DEL PLE ORDINARI DEL 11-04-2016 
 
    - d. Dos representants del poble, els quals han de presentar candidatura. En el cas que hi hagi més de dues candidatures seran escollits per sorteig. Aquests representants s’hauran de renovar obligatòriament cada 4 anys. 
 
@@ -281,7 +274,6 @@ ACTA DEL PLE ORDINARI DEL 11-04-2016
 
 <!-- pàgina 9 -->
 
-ACTA DEL PLE ORDINARI DEL 11-04-2016 
 
 - 13-El procés participatiu dels projectes a realitzar en el PUOSC s’ha de dur a terme durant els dos mesos anteriors a la convocatòria del PUOSC. 
 
@@ -365,7 +357,6 @@ ACTA DEL PLE ORDINARI DEL 11-04-2016
 
 <!-- pàgina 11 -->
 
-ACTA DEL PLE ORDINARI DEL 11-04-2016 
 
 - 42-Els continguts de les sessions d’audiència pública hauran de referir-se a qüestions d’especial rellevància, d’interès ciutadà i limitar-se a l’àmbit de les competències municipals. 
 
@@ -399,7 +390,6 @@ ACTA DEL PLE ORDINARI DEL 11-04-2016
 
 <!-- pàgina 12 -->
 
-ACTA DEL PLE ORDINARI DEL 11-04-2016 
 
 - 54- El Butlletí d’Informació Municipal ha d’oferir a tots els grups polítics del consistori un espai per a la seva opinió sobre temes relacionats amb el municipi. 
 
@@ -431,7 +421,6 @@ ACTA DEL PLE ORDINARI DEL 11-04-2016
 
 <!-- pàgina 13 -->
 
-ACTA DEL PLE ORDINARI DEL 11-04-2016 
 
 # **<u>La participació de les associacions</u>** 
 
@@ -471,7 +460,6 @@ ACTA DEL PLE ORDINARI DEL 11-04-2016
 
 <!-- pàgina 14 -->
 
-ACTA DEL PLE ORDINARI DEL 11-04-2016 
 
 - 74-Causaran baixa en el Registre Municipal d’Associacions aquelles associacions que: 
 
@@ -509,7 +497,6 @@ ACTA DEL PLE ORDINARI DEL 11-04-2016
 
 <!-- pàgina 15 -->
 
-ACTA DEL PLE ORDINARI DEL 11-04-2016 
 
 - a. Deure de participar en els òrgans de participació ciutadana del municipi que siguin del seu àmbit. 
 
@@ -534,7 +521,6 @@ L’alcalde demana al secretari que informi sobre el padró i aquest dona lectur
 
 <!-- pàgina 16 -->
 
-ACTA DEL PLE ORDINARI DEL 11-04-2016 
 
 7. Aprovar si s’escau la cessió del tram supramunicipal del Fons de Cooperació Local de Catalunya al Consorci de la Serra de Llaberia 
 
@@ -578,7 +564,6 @@ La relació es la següent:
 
 <!-- pàgina 17 -->
 
-ACTA DEL PLE ORDINARI DEL 11-04-2016 
 
 - <u>Subvencions destinades al finançament d'actuacions de prevenció local d'incendis forestals</u> 
 
@@ -612,7 +597,6 @@ Es comenta que l’Audiència Nacional ha fet un requeriment a l’Ajuntament i 
 
 <!-- pàgina 18 -->
 
-ACTA DEL PLE ORDINARI DEL 11-04-2016 
 
 10.-Precs i preguntes: No n’hi ha. 
 

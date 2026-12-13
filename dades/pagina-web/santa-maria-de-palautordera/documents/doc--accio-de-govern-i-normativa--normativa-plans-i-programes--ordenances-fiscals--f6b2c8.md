@@ -90,7 +90,6 @@ O.F. 12
 
 3. Respecte al prorrateig s’estarà al previst a l’Ordenança General. 
 
-O.F. 12 
 
 2
 
@@ -134,7 +133,6 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a la
 
 2. L'Organisme de Gestió Tributària establirà els circuits administratius més adients per aconseguir la col·laboració de les organitzacions representatives dels subjectes passius amb el fi de simplificar el compliment de les obligacions formals i materials derivades d’aquelles, o els procediments de liquidació o recaptació. 
 
-O.F. 12 
 
 3
 
@@ -154,7 +152,6 @@ Aquesta ordenança aprovada provisionalment pel Ple de la Corporació en sessió
 
 El secretari, Vist i Plau, L’alcalde, José Jiménez Muñoz Jordi Xena i Ibàñez 
 
-O.F. 12 
 
 4
 

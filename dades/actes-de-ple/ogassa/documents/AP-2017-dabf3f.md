@@ -100,9 +100,7 @@ Es sotmeten a ratificació del Ple els Decrets d’alcaldia següents:
 
 - 3.1.Decret d’alcaldia de data 5/07/17 de sol·licitud de subvenció per a inversions en camins públics locals per al període 2018-2020. 
 
-Av. de les Mines, 13 – Telèfon 972 72 03 80 – Fax 972 72 03 80 – 17861 OGASSA 
 
-NIF:  P-1711900 - I
 
 <!-- pàgina 3 -->
 
@@ -136,9 +134,7 @@ Per tot això,
 
 El decret es ratifica per tres vots a favor, que representen la unanimitat dels membres assistents al Ple. 
 
-Av. de les Mines, 13 – Telèfon 972 72 03 80 – Fax 972 72 03 80 – 17861 OGASSA 
 
-NIF:  P-1711900 - I
 
 <!-- pàgina 4 -->
 
@@ -180,9 +176,7 @@ Vista la minuta de Conveni entre el Consell Comarcal del Ripollès, el Consorci 
 
 _Ripoll,  _____ d ______ de 2017_ 
 
-Av. de les Mines, 13 – Telèfon 972 72 03 80 – Fax 972 72 03 80 – 17861 OGASSA 
 
-NIF:  P-1711900 - I
 
 <!-- pàgina 5 -->
 
@@ -227,9 +221,7 @@ _L’Il·lustríssim Senyor JOSEP TREMPS  BOSCH, alcalde de l’Ajuntament d’O
 |_Servei recollida-tractament rsm.novembre-2015_|_1.755,93 €_|
 
 
-Av. de les Mines, 13 – Telèfon 972 72 03 80 – Fax 972 72 03 80 – 17861 OGASSA 
 
-NIF:  P-1711900 - I
 
 <!-- pàgina 6 -->
 
@@ -272,9 +264,7 @@ NIF:  P-1711900 - I
 |_Fra.nòmines gener-març 2016_|_188,76 €_|
 
 
-Av. de les Mines, 13 – Telèfon 972 72 03 80 – Fax 972 72 03 80 – 17861 OGASSA 
 
-NIF:  P-1711900 - I
 
 <!-- pàgina 7 -->
 
@@ -317,9 +307,7 @@ _D’acord amb aquests antecedents, les parts es reconeixen mútuament capacitat
 
 **_Sisè.-_** _Es constitueix una comissió de seguiment d’aquest conveni, que estarà integrada per l’alcalde d’Ogassa, el president del Consell Comarcal del Ripollès i les persones que ocupin la intervenció i la secretaria d’ambdues corporacions._ 
 
-Av. de les Mines, 13 – Telèfon 972 72 03 80 – Fax 972 72 03 80 – 17861 OGASSA 
 
-NIF:  P-1711900 - I
 
 <!-- pàgina 8 -->
 
@@ -347,9 +335,7 @@ Es sotmet la proposta a votació i s’aprova per quatre vots a favor, que repre
 
 Aquest conveni preveu la incorporació al Consell comarcal de la finestreta única tributària, per facilitar a la ciutadania el compliment dels tràmits tributaris, de desplegar la cooperació en matèria de recaptació destinada a recaptar deutes un cop iniciat el 
 
-Av. de les Mines, 13 – Telèfon 972 72 03 80 – Fax 972 72 03 80 – 17861 OGASSA 
 
-NIF:  P-1711900 - I
 
 <!-- pàgina 9 -->
 
@@ -377,9 +363,7 @@ Es sotmet la proposta a votació i s’aprova per quatre vots a favor, que repre
 
 Vist que es mantenen les circumstàncies tant econòmiques com socials de la persona que ocupa l’habitatge d’ús social titularitat d’aquest ajuntament, que van motivar l’adopció de l’acord del Ple de data de 1 d’octubre de 2013 d’aprovació d’un conveni de cessió temporal d’un habitatge per a ús social de forma temporal; 
 
-Av. de les Mines, 13 – Telèfon 972 72 03 80 – Fax 972 72 03 80 – 17861 OGASSA 
 
-NIF:  P-1711900 - I
 
 <!-- pàgina 10 -->
 
@@ -411,9 +395,7 @@ Es sotmet la proposta a votació i s’aprova per quatre vots a favor, que repre
 
 8.3.El senyor alcalde comenta que s’hauria de  reobrir l’expedient de l’esllavissada de la Font Gran i sol·licitar una subvenció per poder-ho arranjar. 
 
-Av. de les Mines, 13 – Telèfon 972 72 03 80 – Fax 972 72 03 80 – 17861 OGASSA 
 
-NIF:  P-1711900 - I
 
 <!-- pàgina 11 -->
 
@@ -439,6 +421,4 @@ I com que no hi ha més punts per tractar, l’alcalde aixeca la sessió a les v
 
 La secretària, Vist i plau, Firmado digitalmente por CPISR-1 C Míriam CPISR-1 C Garea Gil Nombre de reconocimiento (DN): c=ES, El president, Míriam Garea Gil o=Ajuntament d'Ogassa, ou=Vegeu https://www.aoc.cat/CATCert/Regulacio, title=Secretària comissionada, sn=Garea Gil, givenName=Míriam, serialNumber=43632231N, cn=CPISR-1 C Míriam Garea Gil Fecha: 2017.09.04 11:36:35 +02'00' CPISR-1 C Josep Tremps i Bosch Firmado digitalmente por CPISR-1 C Josep Tremps i Bosch Nombre de reconocimiento (DN): c=ES, o=Ajuntament d'Ogassa, ou=Serveis Públics de Certificació CPISR-1 amb càrrec, ou=Vegeu https://www.catcert.cat/verCPISR-1CarrecAL (c)05, sn=Tremps i Bosch, givenName=Josep, title=Alcalde, serialNumber=40602898D, cn=CPISR-1 C Josep Tremps i Bosch Fecha: 2017.09.12 09:46:58 +02'00' Míriam Garea i Gil Josep Tremps i Bosch 
 
-Av. de les Mines, 13 – Telèfon 972 72 03 80 – Fax 972 72 03 80 – 17861 OGASSA 
 
-NIF:  P-1711900 - I

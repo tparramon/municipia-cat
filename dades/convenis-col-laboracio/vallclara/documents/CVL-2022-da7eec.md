@@ -71,7 +71,6 @@ _2. Tots els padrons municipals es gestionaran per mitjans informàtics. Les Com
 
 - DNI ** (SIG) el dia 20/04/2021 a les 17:37:09, ROSENDO ROIG NADAL - DNI ** (SIG) el dia 20/05/2021 a les 12:12:10, 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 26/01/2022 a les 18:09:33 i 
 
 - DNI ** (SIG) el dia 08/02/2022 a les 12:52:02
 
@@ -107,7 +106,6 @@ Les raons que justifiquen l’encàrrec de gestió són les següents:
 
 - DNI ** (SIG) el dia 20/04/2021 a les 17:37:09, ROSENDO ROIG NADAL - DNI ** (SIG) el dia 20/05/2021 a les 12:12:10, 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 26/01/2022 a les 18:09:33 i 
 
 - DNI ** (SIG) el dia 08/02/2022 a les 12:52:02
 
@@ -149,7 +147,6 @@ Amb motiu de l’encàrrec de la gestió informatitzada del Padró d’habitants
 
 - DNI ** (SIG) el dia 20/04/2021 a les 17:37:09, ROSENDO ROIG NADAL - DNI ** (SIG) el dia 20/05/2021 a les 12:12:10, 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 26/01/2022 a les 18:09:33 i 
 
 - DNI ** (SIG) el dia 08/02/2022 a les 12:52:02
 
@@ -223,7 +220,6 @@ La categoria de persones interessades afectades és la dels veïns del municipi 
 
 - DNI ** (SIG) el dia 20/04/2021 a les 17:37:09, ROSENDO ROIG NADAL - DNI ** (SIG) el dia 20/05/2021 a les 12:12:10, 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 26/01/2022 a les 18:09:33 i 
 
 - DNI ** (SIG) el dia 08/02/2022 a les 12:52:02
 
@@ -255,7 +251,6 @@ El contractista, que també té la condició d'encarregat del tractament, està 
 
 - DNI ** (SIG) el dia 20/04/2021 a les 17:37:09, ROSENDO ROIG NADAL - DNI ** (SIG) el dia 20/05/2021 a les 12:12:10, 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 26/01/2022 a les 18:09:33 i 
 
 - DNI ** (SIG) el dia 08/02/2022 a les 12:52:02
 
@@ -295,7 +290,6 @@ Si se’n disposa, cal facilitar, com a mínim, la informació següent:
 
 - DNI ** (SIG) el dia 20/04/2021 a les 17:37:09, ROSENDO ROIG NADAL - DNI ** (SIG) el dia 20/05/2021 a les 12:12:10, 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 26/01/2022 a les 18:09:33 i 
 
 - DNI ** (SIG) el dia 08/02/2022 a les 12:52:02
 
@@ -337,7 +331,6 @@ La comunicació s’ha de fer en un llenguatge clar i senzill i, com a mínim, c
 
 - DNI ** (SIG) el dia 20/04/2021 a les 17:37:09, ROSENDO ROIG NADAL - DNI ** (SIG) el dia 20/05/2021 a les 12:12:10, 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 26/01/2022 a les 18:09:33 i 
 
 - DNI ** (SIG) el dia 08/02/2022 a les 12:52:02
 
@@ -383,7 +376,6 @@ Això no obstant, si la Diputació de Tarragona establís un preu públic per la
 
 - DNI ** (SIG) el dia 20/04/2021 a les 17:37:09, ROSENDO ROIG NADAL - DNI ** (SIG) el dia 20/05/2021 a les 12:12:10, 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 26/01/2022 a les 18:09:33 i 
 
 - DNI ** (SIG) el dia 08/02/2022 a les 12:52:02
 
@@ -425,7 +417,6 @@ La naturalesa jurídica d’aquest Conveni és administrativa, i en el supòsit 
 
 - DNI ** (SIG) el dia 20/04/2021 a les 17:37:09, ROSENDO ROIG NADAL - DNI ** (SIG) el dia 20/05/2021 a les 12:12:10, 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 26/01/2022 a les 18:09:33 i 
 
 - DNI ** (SIG) el dia 08/02/2022 a les 12:52:02
 
@@ -439,6 +430,5 @@ Per la Diputació de Tarragona Per l’Ajuntament La presidenta, L’alcalde Noe
 
 - DNI ** (SIG) el dia 20/04/2021 a les 17:37:09, ROSENDO ROIG NADAL - DNI ** (SIG) el dia 20/05/2021 a les 12:12:10, 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 26/01/2022 a les 18:09:33 i 
 
 - DNI ** (SIG) el dia 08/02/2022 a les 12:52:02

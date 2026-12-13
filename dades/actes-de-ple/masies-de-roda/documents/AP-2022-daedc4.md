@@ -81,11 +81,9 @@ L’alcalde obre la sessió i proposa al Ple l’aprovació de l’acta de la se
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/7** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2022/7_ACTA PLE ORD JULIOL 6_22 14 _07_29072022** 
 
@@ -144,11 +142,9 @@ El Ple adopta per unanimitat dels cinc membres presents dels set que formen el n
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/7** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2022/7_ACTA PLE ORD JULIOL 6_22 14 _07_29072022** 
 
@@ -181,11 +177,9 @@ ESTAT
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/7** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2022/7_ACTA PLE ORD JULIOL 6_22 14 _07_29072022** 
 
@@ -212,11 +206,9 @@ Codi per a validació: **DNGL5-GO6U4-MOKMG Pàgina 4 de 8**
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/7** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2022/7_ACTA PLE ORD JULIOL 6_22 14 _07_29072022** 
 
@@ -243,11 +235,9 @@ D’aquesta relació de decrets se’n donarà compte al proper Ple ordinari per
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/7** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2022/7_ACTA PLE ORD JULIOL 6_22 14 _07_29072022** 
 
@@ -349,11 +339,9 @@ L’alcalde, Jordi Vistós Mas, manifesta que per activitats puntuals no cal seg
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/7** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2022/7_ACTA PLE ORD JULIOL 6_22 14 _07_29072022** 
 

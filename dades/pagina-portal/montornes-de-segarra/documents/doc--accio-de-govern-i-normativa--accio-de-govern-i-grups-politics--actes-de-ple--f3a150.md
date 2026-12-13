@@ -75,7 +75,6 @@ Per tot l’exposat,  l’Alcalde proposa al Ple l’aprovació dels següents a
 
 **Primer. APROVAR I ACCEPTAR CEDIR EN COMODAT** a la Generalitat de Catalunya, el fons documental esmentat, per tal que sigui destinat a l'Arxiu Comarcal de la Segarra 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 3 -->
 
@@ -106,7 +105,6 @@ Per tot l’exposat,  l’Alcalde proposa al Ple l’aprovació dels següents a
 
 # **ACORD** 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 4 -->
 
@@ -135,5 +133,4 @@ DIONÍS OÑA Firmado digitalmente MARTÍN - DNI por DIONÍS OÑA MARTÍN - DNI 4
 
 Dionís Oña Martín 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 

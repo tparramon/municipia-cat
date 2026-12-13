@@ -170,7 +170,6 @@ Data: 14/02/2025
 
 <!-- pàgina 8 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -190,7 +189,6 @@ Telèfon: 977-29-66-99
 
 <!-- pàgina 9 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -252,7 +250,6 @@ No es preveuen
 
 <!-- pàgina 10 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -282,7 +279,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 11 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -344,7 +340,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 12 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -398,7 +393,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 13 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -418,7 +412,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 14 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -534,7 +527,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 16 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -590,7 +582,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 17 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -610,7 +601,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 18 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -694,7 +684,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 20 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -786,7 +775,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 22 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -850,7 +838,6 @@ Dades tractades:
 
 <!-- pàgina 23 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -916,7 +903,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 <!-- pàgina 24 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -946,7 +932,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 25 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -998,7 +983,6 @@ f) Número de document nacional d'identitat o, tractant-se d'estrangers:
 
 <!-- pàgina 26 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -1064,7 +1048,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 28 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -1124,7 +1107,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 29 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -1150,7 +1132,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 30 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -1216,7 +1197,6 @@ Dades tractades:
 
 <!-- pàgina 31 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -1272,7 +1252,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 33 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -1344,7 +1323,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 35 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -1480,7 +1458,6 @@ No es preveuen
 
 <!-- pàgina 38 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -1514,7 +1491,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 39 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -1576,7 +1552,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 40 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -1612,7 +1587,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 41 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau 
 
@@ -1682,7 +1656,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 42 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -1738,7 +1711,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 43 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -1806,7 +1778,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 44 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -1832,7 +1803,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 45 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -1898,7 +1868,6 @@ Dades tractades:
 
 <!-- pàgina 46 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -1952,7 +1921,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 47 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -2074,7 +2042,6 @@ No es preveuen
 
 <!-- pàgina 49 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -2094,7 +2061,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 50 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -2158,7 +2124,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 51 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -2192,7 +2157,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 52 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -2274,7 +2238,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 54 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -2356,7 +2319,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 56 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -2414,7 +2376,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 57 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -2438,7 +2399,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 58 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -2500,7 +2460,6 @@ No es preveuen
 
 <!-- pàgina 59 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -2530,7 +2489,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 60 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -2582,7 +2540,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 61 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -2614,7 +2571,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 62 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -2668,7 +2624,6 @@ No es preveuen
 
 <!-- pàgina 63 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -2688,7 +2643,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 64 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -2746,7 +2700,6 @@ Gestió de Llicències per a tinença i conducció d'animals perillosos i sancio
 
 <!-- pàgina 65 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -2774,7 +2727,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 66 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -2855,7 +2807,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 68 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -2917,7 +2868,6 @@ No es preveuen
 
 <!-- pàgina 69 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau 
 
@@ -2957,7 +2907,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 70 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -3019,7 +2968,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 71 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -3115,7 +3063,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 73 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -3143,7 +3090,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 74 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -3197,7 +3143,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 75 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -3233,7 +3178,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 76 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -3293,7 +3237,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 77 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -3343,7 +3286,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 78 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -3407,7 +3349,6 @@ No es preveuen
 
 <!-- pàgina 79 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -3561,7 +3502,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 82 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -3725,7 +3665,6 @@ No es preveuen
 
 <!-- pàgina 85 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -3779,7 +3718,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 86 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -3845,7 +3783,6 @@ Data: 14/02/2025
 
 <!-- pàgina 87 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -3875,7 +3812,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 88 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -3937,7 +3873,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 89 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -3961,7 +3896,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 90 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -4019,7 +3953,6 @@ No es preveuen
 
 <!-- pàgina 91 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -4101,7 +4034,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 93 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -4187,7 +4119,6 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 <!-- pàgina 95 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -4249,7 +4180,6 @@ No es preveuen
 
 <!-- pàgina 96 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament Data: 14/02/2025 RAT 
 
@@ -4271,7 +4201,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 97 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -4333,7 +4262,6 @@ Així mateix, hi ha establert un procés de verificació, avaluació i revisió 
 
 <!-- pàgina 99 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 
@@ -4385,7 +4313,6 @@ Les dades es conserven en la UE.
 
 <!-- pàgina 100 -->
 
-Edició: 04 Versió:V.28 
 
 4Ajuntament de Renau Registre d’Activitats de  Tractament RAT 
 

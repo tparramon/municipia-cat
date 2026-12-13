@@ -50,7 +50,6 @@ Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és a
 
 <!-- pàgina 2 -->
 
-JGL180320 
 
 # **2.- ASSUMPTES DE TRÀMIT.** 
 
@@ -75,7 +74,6 @@ No n’hi ha.
 
 <!-- pàgina 3 -->
 
-JGL180320 
 
 Autoritzar una despesa de 3.429,- euros per realitzar un estudi de mobilitat a l’Avinguda Isaac Albéniz per part de Doymo S.A. (expdt. 637/20) 
 
@@ -102,7 +100,6 @@ De conformitat amb l’establert a l’Ordenança Fiscal núm. 23, reguladora de
 
 <!-- pàgina 4 -->
 
-JGL180320 
 
 -    19,90 euros  per l'import de la taxa per l'expedició de llicències (tarifa mínima). 
 
@@ -133,7 +130,6 @@ De conformitat amb l’establert a l’Ordenança Fiscal núm. 23, reguladora de
 
 <!-- pàgina 5 -->
 
-JGL180320 
 
 El dipòsit previ serà retingut com a garantia. El termini per efectuar la reposició es considera de 9 mesos. Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
@@ -163,7 +159,6 @@ El dipòsit previ serà retingut com a garantia. El termini per efectuar la
 
 <!-- pàgina 6 -->
 
-JGL180320 
 
 reposició es considera de 9 mesos. Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
@@ -192,7 +187,6 @@ El dipòsit previ serà retingut com a garantia. El termini per efectuar la repo
 
 <!-- pàgina 7 -->
 
-JGL180320 
 
 serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
@@ -221,7 +215,6 @@ El dipòsit previ serà retingut com a garantia. El termini per efectuar la repo
 
 <!-- pàgina 8 -->
 
-JGL180320 
 
 # **5.- GUAL** 
 
@@ -251,7 +244,6 @@ Donar conformitat a tots els termes de la concessió  així com a les condicions
 
 <!-- pàgina 9 -->
 
-JGL180320 
 
 Donar trasllat d’ aquesta acceptació a la Diputació a través del Portal de Tràmits (PMT). 
 
@@ -282,7 +274,6 @@ Donar trasllat d’ aquesta acceptació a la Diputació a través del Portal de 
 
 <!-- pàgina 10 -->
 
-JGL180320 
 
 Exp. 777/2020 
 
@@ -307,7 +298,6 @@ Atès que la necessitat d’adaptar, de presencials a telemàtiques, les session
 
 <!-- pàgina 11 -->
 
-JGL180320 
 
 Atès que cal adoptar les mesures pertinents per poder compatibilitzar les obligacions pròpies dels òrgans administratius municipals amb el compliment de les instruccions dictades per les autoritats sanitàries. 
 

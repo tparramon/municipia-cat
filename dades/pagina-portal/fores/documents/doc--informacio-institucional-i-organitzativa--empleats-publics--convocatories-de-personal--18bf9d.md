@@ -101,7 +101,6 @@ A més hauran de tenir habilitats i competències com:
 - Executar funcions complexes i de manera autònoma segons la seva especialitat dins del seu àmbit d'actuació (a escollir): 
 
 ```
-Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44
 ```
 
 § Realitzar els treballs vinculats al servei de subministrament d’aigua potable, control sanitari de `SIGNAT ELECTRÒNICAMENT PER:`
@@ -221,7 +220,6 @@ El secretaria del Tribunal s’encarregarà d’atendre les consultes i les inci
 El Tribunal no podrà proposar l’accés a la condició de funcionari de carrera d’un nombre `SIGNAT ELECTRÒNICAMENT PER:` superior d’aprovats al de places convocades. Tanmateix, les persones aspirants aprovades 
 
 ```
-Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44
 ```
 
 <!-- pàgina 6 -->
@@ -260,7 +258,6 @@ La Presidència del Tribunal, en qualsevol moment del procés selectiu, té la f
 
 ```
 SIGNAT ELECTRÒNICAMENT PER:
-Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44
 ```
 
 <!-- pàgina 7 -->
@@ -298,7 +295,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44
 ```
 
 <!-- pàgina 8 -->
@@ -371,7 +367,6 @@ Una vegada finalitzat el procés selectiu i aportats els documents a què fa ref
 
 ```
 SIGNAT ELECTRÒNICAMENT PER:
-Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44
 ```
 
 <!-- pàgina 10 -->
@@ -402,7 +397,6 @@ La convocatòria i les seves bases, les llistes definitives de persones admeses 
 
 ```
 SIGNAT ELECTRÒNICAMENT PER:
-Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44
 ```
 
 <!-- pàgina 11 -->
@@ -423,7 +417,6 @@ En el cas en què s’interposi el recurs de reposició potestatiu no es podrà 
 
 ```
 SIGNAT ELECTRÒNICAMENT PER:
-Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44
 ```
 
 <!-- pàgina 12 -->
@@ -466,7 +459,6 @@ F) Tenir carnet de aplicador de fitosanitaris.( 1 punt)
 
 ```
 SIGNAT ELECTRÒNICAMENT PER:
-Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44
 ```
 
 <!-- pàgina 13 -->
@@ -499,6 +491,5 @@ Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44
 
 ```
 SIGNAT ELECTRÒNICAMENT PER:
-Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44
 ```
 

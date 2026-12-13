@@ -58,11 +58,9 @@ Aquesta Alcaldia, en virtut de les atribucions que té conferides, a l’empara 
 
 <!-- pàgina 2 -->
 
-OFICINA ATENCIÓ CIUTADANA 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 630cc6d8-2b1c-4482-b0ea-92ed3ea521c6 Origen: Administració Identificador document original: ES_L01172039_2024_29126273 Data d'impressió: 12/12/2024 10:42:37 Pàgina 2 de 5 
 
-ÒRGAN 
 
 EXPEDIENT X2024000265 
 
@@ -115,11 +113,9 @@ La bonificació s’aplicarà sobre la quota tributària total, consistirà en u
 
 <!-- pàgina 3 -->
 
-OFICINA ATENCIÓ CIUTADANA 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 630cc6d8-2b1c-4482-b0ea-92ed3ea521c6 Origen: Administració Identificador document original: ES_L01172039_2024_29126273 Data d'impressió: 12/12/2024 10:42:37 Pàgina 3 de 5 
 
-ÒRGAN 
 
 EXPEDIENT X2024000265 
 
@@ -160,11 +156,9 @@ A aquest efecte, s’aplicarà la tarifa següent:
 
 <!-- pàgina 4 -->
 
-OFICINA ATENCIÓ CIUTADANA 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 630cc6d8-2b1c-4482-b0ea-92ed3ea521c6 Origen: Administració Identificador document original: ES_L01172039_2024_29126273 Data d'impressió: 12/12/2024 10:42:37 Pàgina 4 de 5 
 
-ÒRGAN 
 
 EXPEDIENT 
 
@@ -219,11 +213,9 @@ L’Alcaldia, proposa al Ple l’adopció del següent acord:
 
 EXPEDIENT X2024000265 
 
-OFICINA ATENCIÓ CIUTADANA 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 630cc6d8-2b1c-4482-b0ea-92ed3ea521c6 Origen: Administració Identificador document original: ES_L01172039_2024_29126273 Data d'impressió: 12/12/2024 10:42:37 Pàgina 5 de 5 
 
-ÒRGAN 
 
 SIGNATURES 
 

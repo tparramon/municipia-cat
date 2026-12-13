@@ -58,7 +58,6 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 |AplicacióPressupostària|Descripció|Euros|
@@ -99,7 +98,6 @@ Així com també, comunicar aquest Decret al Tinent d’Alcalde afectat, fent-li
 
 <!-- pàgina 3 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>DECRET NÚM. 60 de 15 de juny de 2015. Mitjançant el qual es resol convocar sessió</u> extraordinària de ple per al dia 17 de juny de 2015, a les 11 hores. 
@@ -134,7 +132,6 @@ Havent estat confeccionat el padró d’escombraries per a l’any 2015 amb un t
 
 <!-- pàgina 4 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Es sotmet a votació i s’aprova per UNANIMITAT de CINC VOTS A FAVOR dels regidors presents en la sessió que són els CINC que legalment formen la corporació. 

@@ -122,7 +122,6 @@ Pel que fa a la zona de sensibilitat acústica baixa, s'hi ha inclòs els poligo
 classificat com a industrial (C2), les carreteres que passen per l'interior del nucli i les vies urbanes
 amb una intensitat de trànsit important, així com la infraestructura ferroviària, (C3).
 
-MEMÒRIA DEL MAPA ACÚSTIC DE SANTA MARIA DE PALAUTORDERA
 
 <!-- pàgina 4 -->
 
@@ -182,7 +181,6 @@ Enginyer tècnic municipal
 me Puerta Martínez
 a
 
-MEMÒRIA DEL MAPA ACÚSTIC DE SANTA MARIA DE PALAUTORDERA
 
 <!-- pàgina 5 -->
 
@@ -200,7 +198,6 @@ contaminació acústica.
 
 4. Plànols en format pdf del Mapa de Capacitat acústica del municipi
 
-MEMÒRIA DEL MAPA ACÚSTIC DE SANTA MARIA DE PALAUTORDERA
 
 <!-- pàgina 6 -->
 
@@ -271,7 +268,6 @@ d'infraestructures de transport o altres equipaments públics
 
 habitatges existents en medi rural (A3), el valor límit d'immissió s'incrementa en 5 dB(A).
 
-MEMÒRIA DEL MAPA ACÚSTIC DE SANTA MARIA DE PALAUTORDERA
 
 <!-- pàgina 7 -->
 
@@ -337,7 +333,6 @@ Es representa amb una ratlla de color taronja clar (composició RGB: 255 166 0) 
 
 - —(A2) Centres docents, hospitals, geriàtrics, centres de dia, balnearis, biblioteques, auditoris o
 
-MEMÒRIA DEL MAPA ACÚSTIC DE SANTA MARIA DE PALAUTORDERA
 
 <!-- pàgina 8 -->
 
@@ -461,7 +456,6 @@ delimiten per l'administració titular de la infraestructura.
 La zona de soroll s'incorpora al mapa de capacitat acústica municipal a titol informatiu i, es
 representa amb una superfície de color (composició RGB: 247 232 224).
 
-MEMÒRIA DEL MAPA ACÚSTIC DE SANTA MARIA DE PALAUTORDERA
 
 <!-- pàgina 10 -->
 
@@ -489,7 +483,6 @@ durant dues setmanes consecutives o tres d'alternes, dins el termini d'un mes.
 
 El Mapa de capacitat acústica no contempla cap zona d'aquest tipus.
 
-MEMÒRIA DEL MAPA ACÚSTIC DE SANTA MARIA DE PALAUTORDERA
 
 10
 
@@ -543,7 +536,6 @@ Mapa de Capacitat Acústica . Zones de sensibilitat acústica i usos del sòl 20
 - Plànol 4.--— Nucli urbà de Santa Maria de Palautordera, Els Bruguers, Can Pagà i polígons
 industrials.
 
-MEMÒRIA DEL MAPA ACÚSTIC DE SANTA MARIA DE PALAUTORDERA
 
 12
 

@@ -44,7 +44,6 @@ II. Que el programa Pm05 té com a objectiu implantar desfibril·ladors automàt
 
 <!-- pàgina 2 -->
 
-Ajuntament de **Pedret i Marzà** 
 
 
 III. Que els desfibril·ladors externs automàtics són classificats com aparells sanitaris i, com a tals, obliguen el fabricant a complir estrictes normatives nacionals i internacionals que garanteixen la màxima seguretat tant per a l’usuari com per al pacient que participen en el seu ús. Aquestes normatives eximeixen tant a Dipsalut, com a propietària, com a tot ajuntament o persona usuària de qualsevol responsabilitat respecte un possible mal funcionament de l’aparell. 
@@ -75,7 +74,6 @@ En cas que l’Ajuntament no compleixi amb aquestes finalitats i/o condicions d�
 
 <!-- pàgina 3 -->
 
-Ajuntament de **Pedret i Marzà** 
 
 
 el qual tindrà dret a rebre, si escau, el valor dels danys i perjudicis causats i el del detriment experimentat pels béns. 
@@ -113,7 +111,6 @@ b.4. <mark>Substituir i/o reparar, tot assumint els costos, dels elements fungib
 
 <!-- pàgina 4 -->
 
-Ajuntament de **Pedret i Marzà** 
 
 
 b.8. Incloure els desfibril·ladors fixos en el sistema d’informació Aivianet per a realitzar-ne el control i la vigilància remota, i així garantir que cabines i desfibril·ladors estan operatius i en disposició de ser utilitzats. 
@@ -140,7 +137,6 @@ h) <mark>Assumir, si així es sol·licita, la defensa jurídica de les persones 
 
 <!-- pàgina 5 -->
 
-Ajuntament de **Pedret i Marzà** 
 
 
 c. Assumir totes les despeses que es generin per un possible del canvi d’ubicació sol·licitat per l’Ajuntament. 
@@ -169,7 +165,6 @@ n. Assumir les despeses derivades de la resolució de les incidències tècnique
 
 <!-- pàgina 6 -->
 
-Ajuntament de **Pedret i Marzà** 
 
 
 <mark>o. Fer constar, en tot acte de publicitat, informació o difusió en general de l’ Ajuntament relatius a l’objecte d’aquest conveni, la col·laboració de Dipsalut amb els anagrames corresponents, com a cedent dels béns.</mark> 
@@ -206,7 +201,6 @@ Un cop finalitzat aquest termini, Dipsalut es compromet a estudiar i proposar a 
 
 <!-- pàgina 7 -->
 
-Ajuntament de **Pedret i Marzà** 
 
 
 # **<mark>Vuitena. Mesures de seguretat, confidencialitat i protecció de dades</mark>** 
@@ -229,7 +223,6 @@ Es reunirà de forma ordinària una vegada a l'any i de forma extraordinària qu
 
 <!-- pàgina 8 -->
 
-Ajuntament de **Pedret i Marzà** 
 
 
 # **<mark>Desena. M</mark> odificacions del conveni** 
@@ -268,7 +261,6 @@ De conformitat amb l’article 47 de la Llei 40/2015, d’1 d’octubre, de règ
 
 <!-- pàgina 9 -->
 
-Ajuntament de **Pedret i Marzà** 
 
 
 de seguiment o mitjançant la mediació i l’arbitratge, un cop esgotada la via administrativa, seran resoltes per la jurisdicció contenciosa administrativa. 

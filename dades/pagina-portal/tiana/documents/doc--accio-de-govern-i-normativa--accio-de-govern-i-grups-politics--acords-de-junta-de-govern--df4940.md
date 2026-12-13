@@ -45,7 +45,6 @@ JGL110522
 
 <!-- pàgina 2 -->
 
-JGL110522 
 
 **<mark>6.- PROPOSTA DE DESPESA - RELACIÓ DE FACTURES</mark>** 
 
@@ -79,7 +78,6 @@ JGL110522
 
 <!-- pàgina 3 -->
 
-JGL110522 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regidora assistents.</mark> 
 
@@ -107,7 +105,6 @@ _Classificació del sòl:     Sòl urbà_
 
 <!-- pàgina 4 -->
 
-JGL110522 
 
 _Qualificació del sòl:    CLAU 8A VERD PRIVAT PROTEGIT_ 
 
@@ -147,7 +144,6 @@ _PRESSUPOST OBRA    77.590,00€."=_
 
 <!-- pàgina 5 -->
 
-JGL110522 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 77.590 euros, s’aprova la següent liquidació: 
 
@@ -185,7 +181,6 @@ _4. Segons la modificació del Decret 89/2010, article 11._
 
 <!-- pàgina 6 -->
 
-JGL110522 
 
 _“Caldrà Presentar davant l'ajuntament, juntament amb la sol·licitud de la llicència d'obres, un document d'acceptació que sigui signat per un gestor de residus autoritzat per a garantir el correcte destí dels residus separats per tipus. En aquest document constarà el codi de gestor, el domicili de l'obra i l'import rebut en concepte de dipòsit per a la posterior gestió._ 
 
@@ -213,7 +208,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 7 -->
 
-JGL110522 
 
 <mark>Atès que per acord de la Junta de Govern del dia 27 d’octubre de 2021 es va acordar la distribució dels imports a les entitats esportives, procedint-se al pagament d’una bestreta del 50% de l’import concedit.</mark> 
 
@@ -247,7 +241,6 @@ JGL110522
 
 <!-- pàgina 8 -->
 
-JGL110522 
 
 - Aprovar la relació comptable de factures **F/2022/31** comprensiva de **17** fulls, per un import de **250.073,67€** en els termes que consten a l’informe d’intervenció. (Exp. 1362/2022). 
 
@@ -275,7 +268,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 9 -->
 
-JGL110522 
 
 la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -301,7 +293,6 @@ Vista la proposta presentada per JEREZANA DE SERIGRAFIA PUBLICITÀRIA, S.L., obr
 
 <!-- pàgina 10 -->
 
-JGL110522 
 
 Vist l’informe d’adjudicació de contractació menor de data 20 d’abril de 2022, obrant a l’expedient. 
 
@@ -325,7 +316,6 @@ En conseqüència, la Junta de Govern Local acorda:
 
 <!-- pàgina 11 -->
 
-JGL110522 
 
 **Quart.** Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures: 220220004249. 
 
@@ -353,7 +343,6 @@ JGL110522
 
 <!-- pàgina 12 -->
 
-JGL110522 
 
 <mark>En conseqüència, la Junta de Govern Local acorda:</mark> 
 
@@ -380,7 +369,6 @@ JGL110522
 
 <!-- pàgina 13 -->
 
-JGL110522 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -406,7 +394,6 @@ JGL110522
 
 <!-- pàgina 14 -->
 
-JGL110522 
 
 # **<mark>11.- DESPESA CONFECCIÓ DE LONES PER AL TAST TIANA.</mark>** 
 
@@ -434,7 +421,6 @@ En conseqüència, la Junta de Govern Local acorda:
 
 <!-- pàgina 15 -->
 
-JGL110522 
 
 **Segon:** Autoritzar i disposar una despesa per import de 665,08 euros (Preu: 549,65 euros + 21% d’IVA: 115,43 euros), a favor de PANTERA ROSA PRODUZIONE, (Dídac Atzet Llagostera) amb càrrec a l’aplicació pressupostària de despesa 4391-222614 Promoció al comerç local de l’exercici 2022. 
 
@@ -466,7 +452,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 16 -->
 
-JGL110522 
 
 per decret d’alcaldia 155/2022 de 25 d’abril de 2022,  que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -494,7 +479,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 17 -->
 
-JGL110522 
 
 <mark>2022, obrant a l’expedient.</mark> 
 
@@ -520,7 +504,6 @@ JGL110522
 
 <!-- pàgina 18 -->
 
-JGL110522 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regidora assistents.</mark> 
 
@@ -550,7 +533,6 @@ JGL110522
 
 <!-- pàgina 19 -->
 
-JGL110522 
 
 <mark>+ 21% d’IVA: 90,46 euros, de conformitat amb l’oferta presentada per registre de data 5 d’abril de 2022.</mark> 
 
@@ -584,7 +566,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 20 -->
 
-JGL110522 
 
 per decret d’alcaldia 155/2022, de 25 d’abril,  que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -608,7 +589,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 21 -->
 
-JGL110522 
 
 <mark>Vista la proposta presentada per IKEA IBÉRICA SAU, obrant a l’expedient.</mark> 
 
@@ -632,7 +612,6 @@ JGL110522
 
 <!-- pàgina 22 -->
 
-JGL110522 
 
 <mark>I no havent més assumptes a tractar, s’aixeca la sessió essent dos quarts de deu del matí ,  i s’estén la present acta que jo, la Secretària , certifico.</mark>
 

@@ -66,7 +66,6 @@ Per acumulació Sr. Oriol Vila Arranz
 
 <!-- pàgina 2 -->
 
-Ajuntament de Mura 
 
 
 Format el pressupost general d’aquest Ajuntament corresponent a l’exercici econòmic 2021, així com les seves Bases d’Execució, i la Plantilla de personal, de conformitat amb l’establert en els articles 168 i 169 del Text refós de la Llei reguladora de les hisendes locals aprovat pel Reial decret legislatiu 2/2004, de 5 de març, i l’article 18 del Reial decret 500/1990, de 20 d’abril, pel qual es desenvolupa el capítol I, del Títol VI del Real Decret- Legislatiu  2/2004, de 5 de març, pel que s’aprova el Text refós de la Llei reguladora de les hisendes locals. 
@@ -105,7 +104,6 @@ Es proposa al Ple de la Corporació que prengui el següent, ACORD:
 
 <!-- pàgina 3 -->
 
-Ajuntament de Mura 
 
 
 **SEGON.** Aprovar inicialment la plantilla de personal, comprensiva de tots els llocs de treball reservats a funcionaris, personal laboral i personal eventual, amb les places que a continuació es relacionen. 
@@ -148,7 +146,6 @@ Un cop debatuda la proposta la mateixa s’aprova amb el següent resultat:
 
 <!-- pàgina 4 -->
 
-Ajuntament de Mura 
 
 
 ## **2.** **<u>APROVACIO MODEL BASES D’ADSCRIPCIÓ DEL SERVEI DE RECOLLIDA DE RESIDUS</u>** 
@@ -183,7 +180,6 @@ Es reconeixen mútua capacitat jurídica i d’obrar per a aquest atorgament i
 
 <!-- pàgina 5 -->
 
-Ajuntament de Mura 
 
 
 d’acord amb la prova pilot de Rajadell, Balsareny i Sant Fruitós de Bages implantats des de novembres de 2018. 
@@ -220,7 +216,6 @@ El servei regulat en aquestes bases inclourà diferents àmbits funcionals de se
 
 <!-- pàgina 6 -->
 
-Ajuntament de Mura 
 
 
 - Recollida de la fracció resta i la form amb contenidors així com mitjançant sistemes porta a porta per a les activitats comercials. 
@@ -255,7 +250,6 @@ El Consorci i cadascun dels ajuntaments acordaran l’abast i condicions en la p
 
 <!-- pàgina 7 -->
 
-Ajuntament de Mura 
 
 
 -Servei de recollida de resta i form: el Consorci i l’ajuntament acordaran les necessitats de contenització així com la freqüència de recollida per a cada fracció, incloent la recollida porta a porta als àmbit comercials. Pel que fa a l’obertura del contenidor de fracció resta, aquesta es limitarà a un dia a la setmana amb caràcter general, amb excepcions previstes per a usuaris amb necessitats especials (bolquers i similar). Pel que fa als contenidors de form, no es preveu limitar la seva obertura. 
@@ -278,7 +272,6 @@ El model de finançament de cada àmbit funcional del servei serà el previst al
 
 <!-- pàgina 8 -->
 
-Ajuntament de Mura 
 
 
 d’adscripcions d’àmbits territorials parcials, l’aplicació del finançament es farà a l’àmbit efectivament servit. 
@@ -317,7 +310,6 @@ Aquesta comissió estarà formada per 3 representants dels ajuntaments adscrits 
 
 <!-- pàgina 9 -->
 
-Ajuntament de Mura 
 
 
 -La designació es farà per votació de tots els ajuntament adscrits a algun dels serveis. 
@@ -356,7 +348,6 @@ El finançament del servei es farà considerants els diferents àmbits funcional
 
 <!-- pàgina 10 -->
 
-Ajuntament de Mura 
 
 
 ## **<u>Subvencions per a la implantació del servei</u>** 
@@ -391,7 +382,6 @@ Per al càlcul de les hores efectives de servei anuals de cada ajuntament es tin
 
 <!-- pàgina 11 -->
 
-Ajuntament de Mura 
 
 
 Anualment, o a l’inici del servei, es calcularan les hores efectives (he) de servei per a cada municipi, així com el total de despeses del servei previstes, valors dels quals s’obtindrà el cost per hora efectiva per a cada any (€/he). 
@@ -426,7 +416,6 @@ Pel que fa a les despeses de manteniment dels contenidors i del sistema de contr
 
 <!-- pàgina 12 -->
 
-Ajuntament de Mura 
 
 ~~finançaran~~ en proporció al número de contenidors (resta i form) de cada ajuntament respecte al total. 
 
@@ -468,7 +457,6 @@ _Determinació de les aportacions municipals:_
 
 <!-- pàgina 13 -->
 
-Ajuntament de Mura 
 
 
 L’ajuntament aportarà l’import de les despeses previstes i acordades en el marc de l’acta d’inici del servei prevista al pacte setè. 
@@ -511,7 +499,6 @@ Aquest servei es finançarà en funció dels habitants de cada municipis adscrit
 
 <!-- pàgina 14 -->
 
-Ajuntament de Mura 
 
 
 A l’Annex VI s’hi inclou la previsió de despeses corresponent a aquest àmbit de servei, d’acord amb els municipis que han mostrar interès en l’adscripció al mateix, amb la única finalitat d’explicitar el sistema de finançament descrit. 
@@ -556,7 +543,6 @@ A l’Annex VII d’aquestes bases hi ha la previsió de costos i aportacions d�
 
 <!-- pàgina 15 -->
 
-Ajuntament de Mura 
 
 Anualment el Consell plenari farà la previsió de cost total del servei per a cadascun dels 3 grups de municipis, si escau (adscrits a tots els serveis, Ajuntament de Manresa, i altres ajuntaments no adscrits a la recollida de resta i form), i calcularà les aportacions d’acord amb els mateixos criteris que per al servei de recollida de resta i form. 
 
@@ -598,7 +584,6 @@ L’import de la indemnització haurà de basar-se en danys i perjudicis derivat
 
 <!-- pàgina 16 -->
 
-Ajuntament de Mura 
 
 
 - Cost de les amortitzacions que restin pendents en el moment de l’extinció, relatives a les diverses inversions realitzades, bé directament pel Consorci, bé pels contractistes dels serveis, imputables al municipi en qüestió. 
@@ -623,7 +608,6 @@ Procediment per la indemnització:
 
 <!-- pàgina 17 -->
 
-Ajuntament de Mura 
 
 
 15 dies hàbils a l’altra part per establir  i reclamar la quantia de les indemnitzacions 
@@ -642,7 +626,6 @@ Les qüestions litigioses sorgides sobre la interpretació, la modificació, la 
 
 <!-- pàgina 18 -->
 
-Ajuntament de Mura 
 
 ## **ANNEX I** 
 
@@ -660,7 +643,6 @@ El càlcul de les hores efectives per a cada ajuntament es farà d’acord amb e
 
 <!-- pàgina 19 -->
 
-Ajuntament de Mura 
 
 **ANNEX II** 
 
@@ -715,7 +697,6 @@ Ajuntament de Mura
 
 <!-- pàgina 20 -->
 
-Ajuntament de Mura 
 
 
 ## **ANNEX III** 
@@ -745,7 +726,6 @@ Ajuntament de Mura
 
 <!-- pàgina 21 -->
 
-Ajuntament de Mura 
 
 
 ## **ANNEX IV** 
@@ -774,7 +754,6 @@ Ajuntament de Mura
 
 <!-- pàgina 22 -->
 
-Ajuntament de Mura 
 
 
 ## **ANNEX V** 
@@ -810,7 +789,6 @@ Ajuntament de Mura
 
 <!-- pàgina 23 -->
 
-Ajuntament de Mura 
 
 
 ## **ANNEX VI** 
@@ -847,7 +825,6 @@ Ajuntament de Mura
 
 <!-- pàgina 24 -->
 
-Ajuntament de Mura 
 
 
 ## **ANNEX VII** 
@@ -890,7 +867,6 @@ Es proposa al ple de la corporació l'adopció dels següents
 
 <!-- pàgina 25 -->
 
-Ajuntament de Mura 
 
 
 **PRIMER.-** Aprovar les bases d’adscripció del servei de recollida de residus amb control d’accés i identificació d’usuaris. 
@@ -930,7 +906,6 @@ D’una part, l’Il·lma. Sra. Estefania Torrente i Guerrero, com a Presidenta 
 
 <!-- pàgina 26 -->
 
-Ajuntament de Mura 
 
 
 aquest acte per la Sra. Maria Llum Bruno Garcia, secretària d’aquest Consell Comarcal. 
@@ -959,7 +934,6 @@ En la condició que intervenen, ambdues parts es reconeixen mútuament la capaci
 
 <!-- pàgina 27 -->
 
-Ajuntament de Mura 
 
 És per tot això que acorden subscriure aquest conveni de col·laboració, en el marc establert a la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic i la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques segons els següents: 
 
@@ -997,7 +971,6 @@ L’assistència tècnica comprèn les següents funcions generals en l’àmbit
 
 <!-- pàgina 28 -->
 
-Ajuntament de Mura 
 
 - Elaboració i execució de plans i programes. 
 
@@ -1031,7 +1004,6 @@ Pel que fa a la resta d’anys de vigència del conveni, incloent les possibles 
 
 <!-- pàgina 29 -->
 
-Ajuntament de Mura 
 
 L’aportació municipal es farà efectiva semestralment contra liquidació de la tresoreria comarcal, entenent que, en la primera anualitat es liquidarà la part proporcional des de l’inici de la prestació del servei. Les liquidacions seran anticipades, efectuant-se durant els mesos de febrer i juliol. 
 
@@ -1061,7 +1033,6 @@ Es constituirà una comissió de seguiment formada per dos membres del Consell C
 
 <!-- pàgina 30 -->
 
-Ajuntament de Mura 
 
 
 El conveni s’ha d’inscriure en el Registre de convenis de col·laboració i cooperació de la Generalitat, i s’ha de publicar al DOGC en un termini màxim de 15 dies hàbils des de la signatura. S’ha de donar publicitat de les aportacions efectuades d’acord amb el que preveu la llei 19/2014, de 29 de desembre, de transparència, accés a la informació pública i bon govern. 
@@ -1098,7 +1069,6 @@ Es proposa al ple de la corporació l'adopció dels següents
 
 <!-- pàgina 31 -->
 
-Ajuntament de Mura 
 
 
 **PRIMER.-** Aprovar l’adhesió al conveni marc per la prestació d’assistència tècnica en matèria d’arquitectura, que ofereix el Consell Comarcal del Bages. 
@@ -1138,7 +1108,6 @@ D’una part, l’Il·lma. Sra. Estefania Torrente i Guerrero, com a Presidenta 
 
 <!-- pàgina 32 -->
 
-Ajuntament de Mura 
 
 
 aquest acte per la Sra. Maria Llum Bruno Garcia, secretària d’aquest Consell Comarcal. 
@@ -1167,7 +1136,6 @@ En la condició que intervenen, ambdues parts es reconeixen mútuament la capaci
 
 <!-- pàgina 33 -->
 
-Ajuntament de Mura 
 
 
 15. Que l’Ajuntament de _______________ requereix d’assistència tècnica en matèria d’enginyeria i està interessat en que el Consell Comarcal li presti aquest servei. 
@@ -1206,7 +1174,6 @@ L’assistència tècnica comprèn les següents funcions generals en l’àmbit
 
 <!-- pàgina 34 -->
 
-Ajuntament de Mura 
 
 
 - Redacció i direcció de projectes d’obra. 
@@ -1243,7 +1210,6 @@ Excepcionalment, en cas que l’Ajuntament requereixi per un període acotat una
 
 <!-- pàgina 35 -->
 
-Ajuntament de Mura 
 
 
 El pagament d’aquestes hores s’efectuarà en el termini d’un mes, des de la recepció de la liquidació emesa per la tresoreria comarcal un cop finalitzat el període d’ampliació. 
@@ -1274,7 +1240,6 @@ El conveni s’ha d’inscriure en el Registre de convenis de col·laboració i 
 
 <!-- pàgina 36 -->
 
-Ajuntament de Mura 
 
 
 En cas que durant el període de vigència qualsevol de les parts vulgui renunciar als objectius d’aquest conveni podrà fer-ho mitjançant un escrit adreçat a l’altra part signatària, que, en el termini màxim de dos mesos, adoptarà l’acord pertinent per tal de deixar sense efecte el conveni. L’efectivitat de la renúncia es produirà al finalitzar l’any natural, el que suposarà l’assumpció dels costos fins al 31 de desembre de l’any en que es sol·licita la renúncia. 
@@ -1313,7 +1278,6 @@ Es proposa al ple de la corporació l'adopció dels següents
 
 <!-- pàgina 37 -->
 
-Ajuntament de Mura 
 
 
 Un cop debatuda la proposta la mateixa s’aprova amb el següent resultat: 
@@ -1349,7 +1313,6 @@ I de l’altra part, Il·lma. Sra. Montserrat Playà i Rodríguez, alcaldessa-pr
 
 <!-- pàgina 38 -->
 
-Ajuntament de Mura 
 
 
 competències que li atribueix la Llei Municipal i de règim local de Catalunya, assistida en aquest acte per la Sra. Sílvia Falguera Grau, secretaria d’aquest Ajuntament. 
@@ -1378,7 +1341,6 @@ En la condició que intervenen, totes les parts es reconeixen mútuament la capa
 
 <!-- pàgina 39 -->
 
-Ajuntament de Mura 
 
 les, havent de formalitzar aquest encàrrec mitjançant la signatura del conveni corresponent entre elles. 
 
@@ -1408,7 +1370,6 @@ La finalitat és establir una organització logística de suport, assistència i
 
 <!-- pàgina 40 -->
 
-Ajuntament de Mura 
 
 
 - b) La prevenció, entesa com el conjunt d'actuacions encaminades tant a la disminució dels riscs com a llur detecció immediata, mitjançant la vigilància. 
@@ -1449,7 +1410,6 @@ El Consell Comarcal del Bages és l’organisme responsable de prestar el servei
 
 <!-- pàgina 41 -->
 
-Ajuntament de Mura 
 
 
 - g) Manteniment de l’inventari de recursos comarcals a disposició en cas d’emergències. 
@@ -1496,7 +1456,6 @@ Els ajuntaments beneficiaris del servei en finançaran les seves despeses, que i
 
 <!-- pàgina 42 -->
 
-Ajuntament de Mura 
 
 
 |Infraestructura Consell Comarcal|4.000,00 €|
@@ -1534,7 +1493,6 @@ Mitjançant la present clàusula s'habilita al Consell Comarcal del Bages  (en e
 
 <!-- pàgina 43 -->
 
-Ajuntament de Mura 
 
 acord. El tractament consistirà en el «Registre», «Estructuració de dades», «Conservació de Dades», «Consulta de dades», «Utilització» i «Destrucció». 
 
@@ -1582,7 +1540,6 @@ Es constituirà una comissió de seguiment formada per dos membres del Consell C
 
 <!-- pàgina 44 -->
 
-Ajuntament de Mura 
 
 
 ## **Setè. Publicitat i Difusió** 
@@ -1617,7 +1574,6 @@ Aquest conveni té naturalesa administrativa. Les discrepàncies que puguin sorg
 
 <!-- pàgina 45 -->
 
-Ajuntament de Mura 
 
 ## **ANNEX 1. Finançament municipal del servei** 
 
@@ -1670,7 +1626,6 @@ _* Font: Institut Nacional d'Estadística. Padró municipal_
 
 <!-- pàgina 47 -->
 
-Ajuntament de Mura 
 
 
 ## **ANNEX 2. Obligacions de l'encarregat del tractament de dades personals i tot el seu personal** 
@@ -1717,7 +1672,6 @@ Destrucció
 
 <!-- pàgina 48 -->
 
-Ajuntament de Mura 
 
 
 - b) Informació sobre persones que formen part del Comitè d’Emergències Municipal i de grups d’actuació municipals en cas d’activació del pla de protecció civil municipal. 
@@ -1764,7 +1718,6 @@ c) Incorporar els tractaments que duu a terme en execució d’aquest encàrrec 
 
 <!-- pàgina 49 -->
 
-Ajuntament de Mura 
 
 1. El nom i cognoms, i dades de contacte de l'encarregat i del responsable del tractament, i del delegat de protecció de dades. 
 
@@ -1808,7 +1761,6 @@ i) En relació amb l’exercici dels drets següents:
 
 <!-- pàgina 50 -->
 
-Ajuntament de Mura 
 
 
 5. Portabilitat de dades 
@@ -1847,7 +1799,6 @@ La informació que es faciliti al responsable, com a mínim, el següent:
 
 <!-- pàgina 51 -->
 
-Ajuntament de Mura 
 
 
 a. Descripció de la naturalesa de la violació de la seguretat de les dades personals, incloses, quan sigui possible, les categories i el nombre aproximat d'interessats afectats i les categories i el nombre aproximat de registres de dades personals afectats. 
@@ -1883,7 +1834,6 @@ Un cop debatuda la proposta la mateixa s’aprova amb el següent resultat:
 
 <!-- pàgina 52 -->
 
-Ajuntament de Mura 
 
 
 ## **<u>6.- APROVACIÓ ADDENDA CONVENI SERVEIS SOCIALS 2020</u>** 
@@ -1910,7 +1860,6 @@ Es procedeix a l’examen i lectura del conveni de col·laboració que es transc
 
 <!-- pàgina 53 -->
 
-Ajuntament de Mura 
 
 2. Que en data 15 de juny de 2020 el Departament de Treball, Afers Socials i Famílies (ara endavant DTSF) resol flexibilitzar les condicions de prestació, execució i justificació dels serveis i programes inclosos en l’addenda de pròrroga 2020 del Contracte programa 2016-2019 per la col·laboració i cooperació en matèria de serveis socials i altres programes de benestar social. 
 
@@ -1930,7 +1879,6 @@ Ajuntament de Mura
 
 <!-- pàgina 54 -->
 
-Ajuntament de Mura 
 
 de la pandèmia en quatre àmbits: Mesura 1 – Serveis d’Atenció Domiciliària (SAD); Mesura 2 – Atenció a persones sense llar; Mesura 3 – Accions de voluntariat; Mesura 4 – Sistemes de resposta urgent per a dones que es troben en situació de violència masclista i per als seus fills i filles. 
 
@@ -1956,7 +1904,6 @@ I amb l’objecte d’estructurar i coordinar les actuacions, ambdues parts han 
 
 <!-- pàgina 55 -->
 
-Ajuntament de Mura 
 
 
 Oferir el suport per a l’exercici 2020 als ajuntaments de menys de 20.000 habitants de la comarca en relació a la pandèmia de la COVID-19 amb les mesures següents: 
@@ -1995,7 +1942,6 @@ En aquest annex es concreten les condicions que han de regir la col·laboració 
 
 <!-- pàgina 56 -->
 
-Ajuntament de Mura 
 
 
 ## **<u>MESURA 1: Servei d’Atenció Domiciliària (SAD)</u>** 
@@ -2028,7 +1974,6 @@ En el cas que l’ens local no hagi executat la despesa per cobrir l’aportaci�
 
 <!-- pàgina 57 -->
 
-Ajuntament de Mura 
 
 
 ▪ 
@@ -2057,7 +2002,6 @@ Persones fràgils no dependents que necessiten un cert grau de suport que fins a
 
 <!-- pàgina 58 -->
 
-Ajuntament de Mura 
 
 hores de SAD previstes respectin les instruccions emeses per les autoritats sanitàries pel que fa a mesures de protecció de les persones usuàries i professionals. - Cofinançar el percentatge no cobert pel finançament del Consell Comarcal, sens perjudici de l’aplicació dels criteris de copagament de la prestació ordinària del SAD. 
 
@@ -2089,7 +2033,6 @@ En relació amb les persones ateses en el SAD arran de la COVID-19:
 
 <!-- pàgina 59 -->
 
-Ajuntament de Mura 
 
 
 - Hores d’increment de servei per a persones que ja eren usuàries de SAD: nombre d’hores, desagregat per franges d’edat (0-15 anys,16-64 anys, 65 i més anys), per sexe i per col·lectius<sup>1</sup> . 
@@ -2122,7 +2065,6 @@ Habilitar equipaments i serveis específics d’emergència per atendre les  per
 
 <!-- pàgina 60 -->
 
-Ajuntament de Mura 
 
 ## **Ajuntament** 
 
@@ -2160,7 +2102,6 @@ Finançar l’Ajuntament en els termes següents:
 
 <!-- pàgina 61 -->
 
-Ajuntament de Mura 
 
 ## 3 **Termini d’execució** 
 
@@ -2194,7 +2135,6 @@ En relació amb professionals contractats per prestar aquests serveis ja siguin 
 
 <!-- pàgina 62 -->
 
-Ajuntament de Mura 
 
 
 - i. Nombre de professionals addicionals per atendre persones sense llar, diferenciat per tipus d’ocupació, categories professionals, dedicació, tipus de contracte i cost de la contractació. 
@@ -2229,7 +2169,6 @@ Específics: - Oferir un acolliment d’urgències a les dones en situació de v
 
 <!-- pàgina 63 -->
 
-Ajuntament de Mura 
 
 
 ## **2. Finançament** 
@@ -2268,7 +2207,6 @@ Flexibilització de les condicions de prestació, execució i justificació dels
 
 <!-- pàgina 64 -->
 
-Ajuntament de Mura 
 
 
 - En el cas de mentoria, acompanyaments, tutories, o d’altres tipus d’actuació que 
@@ -2305,7 +2243,6 @@ Les hores de SAD social previstes en el Conveni 2020, per les persones en situac
 
 <!-- pàgina 65 -->
 
-Ajuntament de Mura 
 
 
 El CCB abonarà als ajuntaments com a hores efectivament realitzades aquelles que se’n derivin de les següent situacions: 
@@ -2346,7 +2283,6 @@ El Consell Comarcal del Bages abonarà a l’Ajuntament com a hores efectivament
 
 <!-- pàgina 66 -->
 
-Ajuntament de Mura 
 
 - Serveis  prestats  a  porta  del  domicili  de  la  persona  usuària  per preservar  el distanciament físic  en cas  de confinament (entrega de roba, medicació,  compra 
 
@@ -2381,7 +2317,6 @@ Un cop debatuda la proposta la mateixa s’aprova amb el següent resultat:
 
 <!-- pàgina 67 -->
 
-Ajuntament de Mura 
 
 
 ## **7** **<u>APROVACIÓ CONVENI XAM (XARXA ARXIUS MUNICIPALS)</u>** 
@@ -2416,7 +2351,6 @@ _M A N I F E S T E N_
 
 <!-- pàgina 68 -->
 
-Ajuntament de Mura 
 
 
 - **III** _Que en data…………………l’Ajuntament …………………. va signar un conveni de col·laboració amb la Diputació de Barcelona, a l'objecte d’organitzar el fons documental municipal._ 
@@ -2447,7 +2381,6 @@ _L'objecte d’aquest conveni és establir la col·laboració amb l’Ajuntament
 
 <!-- pàgina 69 -->
 
-Ajuntament de Mura 
 
 
 _Aquesta Xarxa té per objectiu oferir la prestació de serveis directes i cercar fórmules operatives de cooperació supramunicipal en matèria de gestió documental i de conservació i difusió del patrimoni documental dels arxius municipals. També té per finalitat, potenciar l'intercanvi d'experiències i coneixements tècnics i, la formació i reciclatge del personal dels arxius municipals._ 
@@ -2484,7 +2417,6 @@ _L’Ajuntament ............................, es compromet a:_
 
 <!-- pàgina 70 -->
 
-Ajuntament de Mura 
 
 
 - _Ubicar, en la zona d’accés a l’equipament i de forma visible, un rètol que l’identifiqui com a arxiu adherit a la Xarxa d’Arxius Municipals, i que serà subministrat per la Diputació de Barcelona._ 
@@ -2515,7 +2447,6 @@ _1) Les dades facilitades, així com les recollides i tractades, únicament sera
 
 <!-- pàgina 71 -->
 
-Ajuntament de Mura 
 
 
 _2) La Diputació, com a encarregada del tractament, adoptarà les mesures tècniques i organitzatives necessàries per garantir un nivell de seguretat adequat al risc, dels sistemes i equips que intervinguin en el tractament de les dades de caràcter personal, per a:_ 
@@ -2552,7 +2483,6 @@ _Aquest conveni iniciarà la seva vigència a partir de la seva signatura i tind
 
 <!-- pàgina 72 -->
 
-Ajuntament de Mura 
 
 
 _mitjançant acord exprés de les seves parts signants. Aquesta pròrroga no podrà excedir de quatre anys com a màxim._ 
@@ -2611,7 +2541,6 @@ _El present conveni tindrà caràcter administratiu i obligarà a les entitats s
 
 <!-- pàgina 73 -->
 
-Ajuntament de Mura 
 
 
 - _La Llei 26/2010, de 3 d’agost, de règim jurídic i de procediment de les administracions públiques de Catalunya._ 
@@ -2651,7 +2580,6 @@ _I en prova de conformitat, les persones que l’atorguen signen electrònicamen
 
 <!-- pàgina 74 -->
 
-Ajuntament de Mura 
 
 
 _de servidors, etc.) al personal de la Diputació amb el perfil d’arxiver i els permisos necessaris per exercir les funcions que li corresponen en gestió documental i arxiu._ 

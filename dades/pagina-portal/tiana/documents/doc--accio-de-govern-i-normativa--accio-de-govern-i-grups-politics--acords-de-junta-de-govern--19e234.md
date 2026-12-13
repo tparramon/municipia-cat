@@ -50,7 +50,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL270324 
 
 **<mark>20.- EXPEDIENT 956/2024. DESPESA ESPECTACLE DIA MUNDIAL DEL CIRC. 21.- EXPEDIENT 964/2024. DESPESA ESPECTACLE ITINERANT PICCOLA ORQUESTRA.</mark>** 
 
@@ -88,7 +87,6 @@ JGL270324
 
 <!-- pàgina 3 -->
 
-JGL270324 
 
 <mark>serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -122,7 +120,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 4 -->
 
-JGL270324 
 
 <mark>import de 13.831,88€ en els termes que consten a l’informe d’intervenció. (Exp. 922/2024).</mark> 
 
@@ -157,7 +154,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 5 -->
 
-JGL270324 
 
 <mark>conformitat amb l’oferta presentada per registre en data 21 de març  de 2023 i amb número</mark> <u><mark>2024-E-RC-1278</mark></u> 
 
@@ -191,7 +187,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 6 -->
 
-JGL270324 
 
 <mark>-          Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon govern</mark> 
 
@@ -227,7 +222,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 7 -->
 
-JGL270324 
 
 ## **<mark>Fonaments de dret</mark>** 
 
@@ -263,7 +257,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 8 -->
 
-JGL270324 
 
 ## **<mark>Fonaments de dret</mark>** 
 
@@ -297,7 +290,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 9 -->
 
-JGL270324 
 
 <mark>Vista la proposta presentada per L. P. S. obrant a l’expedient.</mark> 
 
@@ -333,7 +325,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL270324 
 
 ## **<mark>Antecedents de fet</mark>** 
 
@@ -369,7 +360,6 @@ JGL270324
 
 <!-- pàgina 11 -->
 
-JGL270324 
 
 <mark>albarans i factures : AD número 220240002273.</mark> 
 
@@ -437,7 +427,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 13 -->
 
-JGL270324 
 
 ## **<mark>13.- EXPEDIENT 1546/2022. LLICÈNCIA URBANÍSTICA</mark>** 
 
@@ -475,7 +464,6 @@ _<mark>5. Cal tenir cura de no afectar al traçat de qualsevol altre servei bé 
 
 <!-- pàgina 14 -->
 
-JGL270324 
 
 <mark>de 597,58 euros, s’aprova la següent liquidació:</mark> 
 
@@ -647,7 +635,6 @@ _<mark>Així mateix, per garantir una major protecció dels talussos creats pel 
 
 <!-- pàgina 19 -->
 
-JGL270324 
 
 <mark>- 600 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). - 150 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost).</mark> 
 
@@ -683,7 +670,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 20 -->
 
-JGL270324 
 
 <mark>Vista la proposta presentada per RAMIRO VERGAZ CRIADO obrant a l’expedient.</mark> 
 
@@ -784,7 +770,6 @@ Vist l’informe d’Intervenció , on s’indica que l’IPC que cal aplicar en
 
 <!-- pàgina 23 -->
 
-JGL270324 
 
 - Donar trasllat d’aquest acord als departaments d’Educació i Intervenció i a l’empresa concessionària. 
 
@@ -824,7 +809,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 24 -->
 
-JGL270324 
 
 <mark>TELÈFONS DE PAPASSEIT",  a favor d’Associació Artística TrisKel, per un import de 1.029,71 euros IVA inclòs, de conformitat amb l’oferta presentada .</mark> 
 

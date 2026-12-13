@@ -84,8 +84,6 @@ TERCER.- Comunicar-ho a Intervenció i a Tresoreria, a l'efecte de registrar les
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 3 -->
@@ -125,8 +123,6 @@ S'aprova per unanimitat dels membres assistents.
 - L'execució del contracte es realitzaran amb subjecció al informe de necessitats. Codi CPV: 66510000-8 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 4 -->
@@ -164,8 +160,6 @@ S'aprova per unanimitat dels membres assistents.
 ##### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 5 -->
@@ -209,8 +203,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 - El contractista és responsable de la qualitat tècnica dels treballs que desenvolupi i de les prestacions i subministraments realitzats, així com de les conseqüències que es dedueixin per a l'Ajuntament o per tercers de les omissions, errors, mètodes inadequats o conclusions incorrectes en l'execució del contracte. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 6 -->
@@ -246,8 +238,6 @@ S'aprova per unanimitat dels membres assistents.
 ##### **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 7 -->
@@ -285,8 +275,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 **Quart.** Notificar aquesta resolució a l'adjudicatari i al responsable del contracte, i comunicar a les àrees promotora i d'Intervenció. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 8 -->
@@ -324,8 +312,6 @@ Llei 7/85, de 2 d'abril, reguladora de les Bases del Règim Local.
 Llei 39/2015, de 2 d'octubre, de procediment administratiu comú de les Administracions Públiques. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 9 -->
@@ -361,8 +347,6 @@ S'aprova per unanimitat dels membres assistents.
 - L’art. 29.8 de la LCSP, regula la durada dels contractes menors. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 10 -->
@@ -400,8 +384,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 **Sisè** . Traslladar l'extracte de les dades bàsiques del present contracte al Registre Públic de Contractes de la Generalitat de Catalunya. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 11 -->
@@ -441,8 +423,6 @@ S'aprova per unanimitat dels membres assistents.
 **Primer.-** Executar el contracte de del correfoc de la festa major pel dia 14 d'agost, amb Diables Mussols Sokarrats vist que no s'han vulnerat les regles de contractació fraccionant l'objecte d'aquest, de conformitat amb les següents condicions: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 12 -->
@@ -478,8 +458,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 **9.** ADJUDICACIÓ DEL CONTRACTE: ACTUACIONS DE LA FESTA MAJOR D'AGOST 2025 (EVENTS AREA) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 13 -->
@@ -521,8 +499,6 @@ S'aprova per unanimitat dels membres assistents.
 - A la finalització del contracte no es produirà la consolidació de les persones que han realitzat els treballs objecte del contracte com personal de l'Ajuntament. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 14 -->
@@ -556,8 +532,6 @@ S'aprova per unanimitat dels membres assistents.
 A la vista de la necessitat d’establir un preu públic per la càrrega de vehicles elèctrics en una estació municipal habilitada a tal efecte. Vist que, amb data 05/08/2025 es va incoar per l'Alcaldia el procediment per a l'establiment i ordenació de preus públics. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 15 -->
@@ -595,8 +569,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 **11.** APROVACIÓ DE LA MEMÒRIA D'ACTIVITATS, FESTA MAJOR AGOST 2025 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 16 -->
@@ -634,8 +606,6 @@ S'aprova per unanimitat dels membres assistents.
 En data 30 de juny s’ha presentat comunicació d’obres menors de la Plaça Catalunya. L'actuació consisteix en la reparació de la teulada per perill de despreniment d'algunes teules. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 17 -->
@@ -680,8 +650,6 @@ Plaça Catalunya, 1.
 ##### **Condicions generals:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 18 -->
@@ -720,8 +688,6 @@ f) S’haurà d’acomplir la normativa de seguretat i salut establerta pel RD 1
 Transcorregut el termini de pagament voluntari sense que s’hagi efectuat el pagament s’exigirà el deute pel procediment de constrenyiment, amb el recàrrec del 20 per cent, els interessos de demora i, en el seu cas, les cotes que s’originin. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 19 -->
@@ -760,8 +726,6 @@ En data 6 d'agost, l'arquitecta municipal ha emès informe i ha valorat l'import
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 20 -->
@@ -805,8 +769,6 @@ b) Les obres s’executaran amb estricta subjecció al projecte i documentació 
 c) No es permetrà el dipòsit de materials a la via pública i la instal·lació de qualsevol element relacionat amb l’execució de l’obra, sense disposar de l’oportuna llicència municipal. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 21 -->
@@ -843,8 +805,6 @@ Transcorregut el termini de pagament voluntari sense que s’hagi efectuat el pa
 - Advertències: El procediment iniciat només se suspendrà en els casos i condicions de l’article 14.2.i. del RD Legislatiu 2/2004, de 5 de març, que aprova el text refós de la Llei d’Hisendes Locals i 77 del Reglament General de Recaptació. Pot sol·licitar l’ajornament del pagament d’ acord amb l’article 44 del Reglament General de Recaptació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 22 -->
@@ -864,8 +824,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 Secretaria Interventora Alcaldessa Sara Alcoverro Rel Marina Rojals Del Àlamo 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 23 -->
@@ -903,11 +861,9 @@ Annex 1 del punt 2
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 24 -->
@@ -937,8 +893,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 25 -->
@@ -973,11 +927,9 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 26 -->
@@ -1002,8 +954,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 27 -->
@@ -1025,8 +975,6 @@ Redacció: **Enginyeria Municipal**
 Firmado digitalmente por Jose Antonio Aguilar Muñoz - DNI 39722205D (AUT) Fecha: 2025.05.07 13:25:10 +02'00' 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 28 -->
@@ -1034,8 +982,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 **1. AMIDAMENTS** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 29 -->
@@ -1056,7 +1002,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 Pàgina 1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 `SIGNAT ELECTRÒNICAMENT PER:` Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. `Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19`
@@ -1096,13 +1041,11 @@ Totalment muntat, instal·lat, provat i en funcionament
 Pàgina 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. 
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 31 -->
@@ -1144,13 +1087,11 @@ Pàgina
 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. 
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 32 -->
@@ -1176,13 +1117,11 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 Pàgina 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. 
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 33 -->
@@ -1224,13 +1163,11 @@ Partida d'abonament íntegre per les mesures de seguretat i salut en el treball
 Pàgina 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. 
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 34 -->
@@ -1238,11 +1175,9 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 **2. JUSTIFICACIÓ DE PREUS** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 35 -->
@@ -1310,13 +1245,11 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 Pàgina 1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20.
@@ -1379,13 +1312,11 @@ Puja el preu total de la partida a l´esmentada quantitat de VINT-I-DOS EUROS am
 Pàgina 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. 
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 37 -->
@@ -1445,13 +1376,11 @@ Puja el preu total de la partida a l´esmentada quantitat de TRES-CENTS SETANTA-
 Pàgina 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. 
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 38 -->
@@ -1502,7 +1431,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 Pàgina 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 `SIGNAT ELECTRÒNICAMENT PER:` Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. `Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19`
@@ -1534,7 +1462,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 Pàgina 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 `SIGNAT ELECTRÒNICAMENT PER:` Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. `Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19`
@@ -1564,13 +1491,11 @@ Puja el preu total de la partida a l´esmentada quantitat de QUATRE-CENTS NORANT
 Pàgina 6 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. 
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 41 -->
@@ -1578,11 +1503,9 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 **3. QUADRE DE PREUS I** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 42 -->
@@ -1601,7 +1524,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 Pàgina 1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 `SIGNAT ELECTRÒNICAMENT PER:` Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. `Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19`
@@ -1629,8 +1551,6 @@ VINT-I-DOS  EUROS amb SEIXANTA-VUIT CÈNTIMS
 Pàgina 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20.
@@ -1658,8 +1578,6 @@ Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 2
 Pàgina 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20.
@@ -1684,13 +1602,11 @@ Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 2
 Pàgina 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. 
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 46 -->
@@ -1713,13 +1629,11 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 Pàgina 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. 
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 47 -->
@@ -1741,8 +1655,6 @@ QUATRE-CENTS NORANTA-QUATRE  EUROS amb CINQUANTA-SET CÈNTIMS
 Pàgina 6 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20.
@@ -1752,11 +1664,9 @@ Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 2
 **4. QUADRE DE PREUS II** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 49 -->
@@ -1803,7 +1713,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 Pàgina 1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 `SIGNAT ELECTRÒNICAMENT PER:` Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. `Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19`
@@ -1886,7 +1795,6 @@ ves, racors, abraçaderes, peces especials, accessoris, passamurs i connexions.
 Pàgina 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 `SIGNAT ELECTRÒNICAMENT PER:` Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. `Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19`
@@ -1927,13 +1835,11 @@ SIGNAT ELECTRÒNICAMENT PER:
 Pàgina 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. 
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 52 -->
@@ -2002,7 +1908,6 @@ Subministrament i instal·lació de trandusctor Keller Nivell 1 bar (10 mt) PR-2
 Pàgina 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 `SIGNAT ELECTRÒNICAMENT PER:` Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. `Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19`
@@ -2053,13 +1958,11 @@ SIGNAT ELECTRÒNICAMENT PER:
 Pàgina 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. 
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 54 -->
@@ -2083,8 +1986,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 Pàgina 6 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20.
@@ -2094,8 +1995,6 @@ Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 2
 **5. PRESSUPOST** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 56 -->
@@ -2110,8 +2009,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 57 -->
@@ -2124,8 +2021,6 @@ Pàgina 2
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 58 -->
@@ -2146,8 +2041,6 @@ Pàgina 3
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 59 -->
@@ -2164,8 +2057,6 @@ Pàgina 4
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 60 -->
@@ -2183,8 +2074,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 61 -->
@@ -2207,8 +2096,6 @@ Pàgina 6
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 62 -->
@@ -2216,8 +2103,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals 
 ### **6. RESUM PRESSUPOST** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 63 -->
@@ -2249,15 +2134,11 @@ Pàgina 1
 Passeig de St. Antoni 100. Tarragona 43003.  Telf. 977 29 66 29, fax 977 29 66 20. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 64 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 65 -->
@@ -2278,8 +2159,6 @@ Un dels objectius de la Unió Europea ha estat la millora de la qualitat ambient
 La Carta Europea de Salvaguarda dels Drets a la Ciutat, aprovada a Saint Denis el 2000, estableix el dret dels ciutadans al medi ambient i l'obligació de les autoritats municipals d'adoptar polítiques de prevenció de la contaminació i de controlar el trànsit automobilístic, respectant el medi ambient i encoratjant l'ús de vehicles no contaminants (articles XVIII i XX). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 66 -->
@@ -2293,8 +2172,6 @@ La Declaració de l'Assemblea General de les Nacions Unides de 25 de setembre de
 Aquesta declaració estableix que totes les organitzacions públiques, privades i civils dels Estats signants de la declaració implementaran el pla d'acció que representa l'Agenda 2030. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 67 -->
@@ -2310,8 +2187,6 @@ II. De conformitat amb el que determinen l'article 41 i l’article 127 del Reia
 D’altra banda, l’article 24 de la Llei 8/1989, de 13 d’abril, de taxes i preus públics (LTPP), estableix que tenen la consideració de preus públics «les contraprestacions pecuniàries que se satisfacin per la prestació de serveis o la realització d’activitats efectuades en règim de dret públic quan siguin de sol·licitud voluntària per part dels administrats i el sector privat també presti aquests serveis o activitats». 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 68 -->
@@ -2327,8 +2202,6 @@ Cadascuna d’aquestes dues figures, provinents de l’ordenament jurídic europ
 D’acord amb la definició que estableix el Reial decret 184/2022 per a l’operador del punt de recàrrega, aquest es configura com la persona física o jurídica titular dels drets d’explotació de les estacions de recàrrega. A més a més, amb caràcter general, l’operador del punt de recàrrega ostenta la condició de consumidor d’energia elèctrica i, en conseqüència, s’erigeix en el titular del contracte de subministrament per a l’estació de recàrrega corresponent. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 69 -->
@@ -2340,8 +2213,6 @@ En aquest context, la present ordenança es desenvolupa per proporcionar la cobe
 IV. Aquesta ordenança s'ha elaborat tenint en compte els principis que conformen la bona regulació, a què es refereix l'article 129 de la Llei 39/2015, d'1 d'octubre, de procediment administratiu comú de les administracions públiques. En particular, es compleixen els principis de necessitat i eficàcia ja que es considera que la seva aprovació és l'instrument més adequat per aconseguir l'objectiu que es persegueix, la gestió i el cobrament dels preus públics per a la prestació de servei de recàrrega de vehicles elèctrics. El principi de proporcionalitat es considera complert ja que l'ordenança conté la regulació imprescindible per atendre les necessitats que s'han de cobrir i no comporta mesures restrictives de drets ni obligacions als destinataris que no siguin imprescindibles. El principi de seguretat jurídica es garanteix ja que la norma és coherent amb la resta de l'ordenament jurídic. En aplicació del principi d'eficiència, aquesta ordenança contribueix a millorar l'eficàcia i racionalitzar la mobilitat sostenible al municipi, permetent a l´Ajuntament actuar de forma eficaç com a CPO i cobrar per la prestació del servei de recàrrega en els punts de recàrrega de la seva titularitat. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 70 -->
@@ -2359,8 +2230,6 @@ A l’efecte de la present ordenança, sense perjudici i sempre d’acord amb el
 **2. Infraestructura de punts de recàrrega de vehicles elèctrics:** conjunt de dispositius físics i lògics destinats a la recàrrega de vehicles elèctrics que compleixin amb els requisits de seguretat i disponibilitat previstos en cada cas, amb capacitat per prestar el servei de recàrrega de manera completa i integral. Una infraestructura de recàrrega de vehicles elèctrics inclou les estacions de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 71 -->
@@ -2380,8 +2249,6 @@ Constitueix el fet imposable d’aquest preu públic la prestació del servei de
 #### **Article 3.- Subjectes passius** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 72 -->
@@ -2404,8 +2271,6 @@ El preu públic s’exigirà conforme les bases i tarifes que es determinen a l'
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 73 -->
@@ -2427,8 +2292,6 @@ a) Drets
 1. Els usuaris tindran dret a utilitzar els punts de càrrega que l’Ajuntament tingui implementats, amb compliment de les normes d’alta en el servei i el seu ús. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 74 -->
@@ -2450,8 +2313,6 @@ En tot allò relatiu a la qualificació de les infraccions tributàries, així c
 #### **Disposició transitòria primera** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 
 <!-- pàgina 75 -->
@@ -2469,7 +2330,5 @@ La present Ordenança entrarà en vigor al dia següent a la seva publicació al
 #### **Marina Rojals del Alamo** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 06/08/2025 a les 14:06:57 i Marina Rojals - DNI ** (TCAT) el dia 07/08/2025 a les 11:13:19
 ```
 

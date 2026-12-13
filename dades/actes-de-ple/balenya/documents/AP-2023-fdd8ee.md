@@ -58,7 +58,6 @@ La Teresa Moreno diu si no pot quedar en Acta que quedi ja incorporat aquest pun
 
 ÒRGAN 
 
-REFERÈNCIA 1032-000002-2023 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -107,7 +106,6 @@ En Josep Tió diu que el que va comentar en el Ple de data 9 de gener sobre la p
 
 <!-- pàgina 3 -->
 
-REFERÈNCIA 1032-000002-2023 
 
 DOCUMENT ACTA_PLE 
 
@@ -144,7 +142,6 @@ Vist que la naturalesa de la relació jurídica que vincularà la Comunitat ener
 
 <!-- pàgina 4 -->
 
-REFERÈNCIA 1032-000002-2023 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -181,7 +178,6 @@ Tercer: Notificar el present acord a la part interessada.
 
 <!-- pàgina 5 -->
 
-REFERÈNCIA 1032-000002-2023 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -226,7 +222,6 @@ L’article 27 d’aquesta mateixa llei fa referència expressa als consells de 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA 1032-000002-2023 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e154103e-1490-4651-8fb0-1a1d965ae98b Origen: Administració Identificador document original: ES_L01081000_2023_15595806 Data d'impressió: 13/04/2023 12:22:52 Pàgina 6 de 18 
 
@@ -273,7 +268,6 @@ El consell d’infants de Balenyà estarà compost pels següents membres:
 
 ÒRGAN 
 
-REFERÈNCIA 1032-000002-2023 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e154103e-1490-4651-8fb0-1a1d965ae98b Origen: Administració Identificador document original: ES_L01081000_2023_15595806 Data d'impressió: 13/04/2023 12:22:52 Pàgina 7 de 18 
 
@@ -332,7 +326,6 @@ Es per tot això, que el Ple acorda per unanimitat:
 
 ÒRGAN 
 
-REFERÈNCIA 1032-000002-2023 
 
 DOCUMENT ACTA_PLE 
 
@@ -369,7 +362,6 @@ Vist l’acord de Ple de la Mancomunitat Intermunicipal Voluntària La Plana i q
 
 <!-- pàgina 9 -->
 
-REFERÈNCIA 1032-000002-2023 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -408,7 +400,6 @@ Llei 17/2015, de 21 de juliol, d’igualtat efectiva entre dones i homes
 
 <!-- pàgina 10 -->
 
-REFERÈNCIA 1032-000002-2023 
 
 DOCUMENT ACTA_PLE 
 
@@ -457,7 +448,6 @@ En Carles Valls diu que està content de com va anar, es va omplir el recinte, l
 
 <!-- pàgina 11 -->
 
-REFERÈNCIA 1032-000002-2023 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -504,7 +494,6 @@ En Carles Valls li respon, creu que n’hi ha 4 d’operatius, però a l’exter
 
 ÒRGAN 
 
-REFERÈNCIA 1032-000002-2023 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e154103e-1490-4651-8fb0-1a1d965ae98b Origen: Administració Identificador document original: ES_L01081000_2023_15595806 Data d'impressió: 13/04/2023 12:22:52 Pàgina 12 de 18 
 
@@ -549,7 +538,6 @@ _“La realitat actual demostra que amb quatre anys només s'han fet tres reunio
 
 ÒRGAN 
 
-REFERÈNCIA 1032-000002-2023 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -588,7 +576,6 @@ _Val a dir que, en el tram comprès entre la cruïlla del carrer Pau Casals fins
 
 ÒRGAN 
 
-REFERÈNCIA 1032-000002-2023 
 
 DOCUMENT ACTA_PLE 
 
@@ -633,7 +620,6 @@ En David Soldevila diu que està a favor del que han fet els tècnics. Diu que l
 
 ÒRGAN 
 
-REFERÈNCIA 1032-000002-2023 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -682,7 +668,6 @@ En Josep Tió diu que el convida a revisar les execucions de les subvencions en 
 
 ÒRGAN 
 
-REFERÈNCIA 1032-000002-2023 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -709,7 +694,6 @@ L’Alexis Saez diu que si es va a poc a poc es pot veure bé. En Carles Valls d
 
 ÒRGAN 
 
-REFERÈNCIA 1032-000002-2023 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e154103e-1490-4651-8fb0-1a1d965ae98b Origen: Administració Identificador document original: ES_L01081000_2023_15595806 Data d'impressió: 13/04/2023 12:22:52 Pàgina 17 de 18 
 

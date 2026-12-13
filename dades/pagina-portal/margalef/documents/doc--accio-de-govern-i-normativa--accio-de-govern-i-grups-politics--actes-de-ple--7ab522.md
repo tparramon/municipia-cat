@@ -77,7 +77,6 @@ Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VIL
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -108,7 +107,6 @@ Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VIL
 Per part de la unitat gestora s'ha posat de manifest la necessitat d'iniciar els tràmits corresponents a l'aprovació del projecte de Renovació de la xarxa d'enllumenat públic de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -147,7 +145,6 @@ Per majoria
 ##### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -187,7 +184,6 @@ Primer trimestre:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -231,7 +227,6 @@ Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VIL
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -275,7 +270,6 @@ Primer trimestre:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -320,7 +314,6 @@ Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VIL
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -366,7 +359,6 @@ Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VIL
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -418,7 +410,6 @@ Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VIL
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -445,7 +436,6 @@ Per majoria
 4. Així mateix, el mateix article 19.Dos en l’apartat 2.b) va preveure que per a l’any 2023 s’ aplicaria, en el seu cas, un altre increment, en aquest cas vinculat a l’evolució del Producte 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -470,7 +460,6 @@ Pel personal funcionari: Si es vol impugnar aquest acte administratiu, procedeix
 Pel personal laboral: Si es vol impugnar la present resolució procedeix interposar una demanda davant el Jutjat Social competent en el termini de dos mesos, a comptar de l'endemà de la seva notificació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -505,7 +494,6 @@ La legislació i normativa aplicable es:
 El control permanent s’exercirà sobre l’entitat local i els organismes públics en què es realitza la funció interventora amb l’objectiu de comprovar, de forma contínua, que el funcionament de l’ activitat economico financera del sector públic local s’ajusta a l’ordenament jurídic i als principis generals de bona gestió financera, amb l’objectiu últim de millorar la gestió en el seu aspecte econòmic, financer, patrimonial, pressupostari, comptable, organitzatiu i procedimental. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -532,7 +520,6 @@ El PACF inclourà totes aquelles actuacions que derivin d'una obligació i aquel
 ##### **En conseqüència, S'ACORDA:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -563,7 +550,6 @@ La Tresoreria municipal ha informat que cal aprovar el pla de tresoreria per a l
 1. L’article 13.6 de la Llei Orgànica 2/2012, de 27 d’abril, d’Estabilitat pressupostària i sostenibilitat financera (LOEPSF) estableix que les administracions públiques han de tenir un pla de tresoreria que inclourà, almenys informació relativa a la previsió de pagament a proveïdors de manera que es garanteixi el compliment del termini que fixa la normativa de morositat. Afegeix que quan el període mig de pagament d'una administració pública, d'acord amb les dades publicades, superi el termini màxim que preveu la normativa sobre morositat, l'Administració ha d'incloure, en l'actualització del seu pla de tresoreria immediatament posterior a l'esmentada publicació, com part d'aquest pla el següent: a) L'import dels recursos que dedicarà mensualment al pagament a proveïdors per poder reduir el seu període mitjà de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -596,7 +582,6 @@ Per majoria
 L’article 187 del RD 2/2004, de 5 de març estableix que les ordres de pagament s’hauran d’ acomodar al pla de disposició de fons de la tresoreria que estableixi pel president de la Corporació que, en tot cas, haurà de recollir la prioritat de les despeses de personal i de les 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -639,7 +624,6 @@ Aprovar el pla de disposició de fons de l’ajuntament d’acord amb el següen
 9.- Proveïdors per obres, serveis i subministraments: En aquest punt s’ atendran com a caràcter general totes les obligacions per tercers davant l’ajuntament i que venen 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -674,7 +658,6 @@ L'apartat 4 de l'article 6 del mateix RD 424/2017, estableix que els òrgans int
 La Intervenció General de la Diputació de Tarragona ha desenvolupat el model conceptual i jurídic, i en base a aquest, s'ha desenvolupat un mòdul informàtic per a l'exercici de la funció interventora sobre la gestió econòmica financera i pressupostària de la Diputació de Tarragona, que es va aprovar per acords del Ple d'aquesta Corporació de 29/06/2018 i de 28/09/18 que van concretar les diferents actuacions sobre les quals s'ha d'aplicar la funció interventora. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -707,7 +690,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -716,7 +698,6 @@ Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VIL
 Secretari Interventor Alcalde Helena Masegosa Marin Alex Vilà Molina 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -741,14 +722,12 @@ Annex 1 del punt 8
 01/08/2024 intervenció 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
 <!-- pàgina 22 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 25/03/2024 a les 19:57:04
 ```
 
@@ -823,7 +802,6 @@ Transcripció del decret número 2024-0000030 de l'ens Ajuntament de Margalef si
 Transcripció del decret número 2024-0000030 de l'ens Ajuntament de Margalef signat per: ALEX VILÀ MOLINA - DNI *** (TCAT) en data: 04/03/2024 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -886,7 +864,6 @@ Helena Masegosa Marin - DNI ** (SIG) el dia 25/03/2024 a les 09:47:00 i ALEX VIL
 Transcripció del decret número 2024-0000030 de l'ens Ajuntament de Margalef signat per: ALEX VILÀ MOLINA - DNI *** (TCAT) en data: 04/03/2024 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```

@@ -54,7 +54,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL020920 
 
 Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és aprovat per unanimitat. 
 
@@ -80,7 +79,6 @@ Diputació de Barcelona comunica l’aprovació d’un ajut de 4.438,77 euros de
 
 <!-- pàgina 3 -->
 
-JGL020920 
 
 entre el 14 de març i el 31 de desembre de 2020. Justificació voluntària fins al 15 de novembre de 2020 i justificació final entre el 2 de gener i el 30 d’abril de 2021 (Exp. 1871/20) 
 
@@ -106,7 +104,6 @@ Durant l’any 2020 es rebran 178.414,29 euros: 154.700 euros corresponen al cur
 
 <!-- pàgina 4 -->
 
-JGL020920 
 
 Abans de l’1 d’octubre cal certificar que la Corporació va assumir les despeses del període 2012-2019 i que l’ingrés rebut s’imputa a l’exercici vigent i prioritàriament es destinarà a les mateixes finalitats. (Exp. 1917/20) 
 
@@ -133,7 +130,6 @@ Direcció General d’Igualtat de la Generalitat tramet informació sobre tràmi
 
 <!-- pàgina 5 -->
 
-JGL020920 
 
 - Autoritzar a càrrec de l’aplicació pressupostària 2310-48010 “Ajuts Socials”, una despesa de 212,23 euros per l'ajut de deute de menjador curs 2019-20. (Exp. 1707/20) 
 
@@ -161,7 +157,6 @@ JGL020920
 
 <!-- pàgina 6 -->
 
-JGL020920 
 
 AUDIOVISUAL S.L,  pel desplegament de la xarxa Wifi a l'Escola Bressol "El més petit de tots". (Exp. 1832/20) 
 
@@ -187,7 +182,6 @@ AUDIOVISUAL S.L,  pel desplegament de la xarxa Wifi a l'Escola Bressol "El més 
 
 <!-- pàgina 7 -->
 
-JGL020920 
 
 - Aprovar la liquidació tramesa per l’AMB per un import de 325,97 euros en concepte de compensació econòmica any 2019 derivada de l’aplicació del conveni d’ampliació dels beneficis del sistema metropolità de tarifació social a les persones de 62 a 64 anys de Tiana. (Exp. 1210/20) 
 
@@ -211,7 +205,6 @@ De conformitat amb l’establert a l’Ordenança Fiscal núm. 23, reguladora de
 
 <!-- pàgina 8 -->
 
-JGL020920 
 
 - 389,52 euros com a dipòsit previ (129,84 euros per tres, un total de tres arbres tallats, de diàmetre entre 20 i 30 cm a fi de garantir el plantat d'un nou arbre). 
 
@@ -239,7 +232,6 @@ En aquest tema s’absté d’intervenir la Sra. Gemma Rosés.
 
 <!-- pàgina 9 -->
 
-JGL020920 
 
 500 KMXXX, treballs consistents en la tala d'un arbre: un Eucalyptus Globulus. 
 
@@ -271,7 +263,6 @@ Caldrà que la sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 10 -->
 
-JGL020920 
 
 Atès que segon resulta de l’informe dels serveis tècnics municipals que consta a l’expedient resta motivada la necessitat del contracte i que no s’altera el seu objecte per evitar l’aplicació de les regles generals de contractació , s’acorda: 
 
@@ -297,7 +288,6 @@ Imputar la despesa a l’aplicació pressupostària  1710-20400 “Rènting vehi
 
 <!-- pàgina 11 -->
 
-JGL020920 
 
 2.- Donar trasllat d’aquest acord a l’empresa Arval Service Lease S.A. 
 
@@ -327,7 +317,6 @@ A proposta de l’Àrea d’Atenció a les Persones, s’acorda:
 
 <!-- pàgina 12 -->
 
-JGL020920 
 
 2.- Notificar aquesta acceptació a la Diputació de Barcelona, mitjançant el seu portal de tràmits. 
 
@@ -358,7 +347,6 @@ Atès que segon resulta de l’informe dels serveis tècnics municipals que cons
 
 <!-- pàgina 13 -->
 
-JGL020920 
 
 l’oferta presentada i l’informe  dels serveis tècnics que consta a l’expedient. 
 
@@ -386,7 +374,6 @@ Aprovar el Pla de Mandat 2019-2023, segons text que consta a l’expedient.
 
 <!-- pàgina 14 -->
 
-JGL020920 
 
 I no havent més assumptes a tractar, s’aixeca la sessió essent les dotze del migdia i s’estén la present acta que jo, el Secretari , certifico. 
 

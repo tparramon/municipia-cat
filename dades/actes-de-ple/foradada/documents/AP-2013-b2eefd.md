@@ -60,7 +60,6 @@ Página 1 de 5
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 vicepresidenta del Govern de la Generalitat de Catalunya; la senyora Alcaldessa, fa una breu explicació del protocol a seguir i del programa establert per aquest dia. 
@@ -89,11 +88,9 @@ A més, els ajuntaments som els responsables democràtics de la sobirania popula
 
 La delegació del govern està portant als tribunals acords de Ple respecte a la declaración dels municipis com a territori lliure i sobirà i la necessitat de posar la bandera espanyola a la façana dels nostres ajuntaments sent un atac a la dimensió dels Ajuntaments com a ens 
 
-Página 2 de 5
 
 <!-- pàgina 3 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 polítics, tractant-los com a uns mers ens administratius i negligint la seva vessant representativa. 
@@ -126,11 +123,9 @@ Tenint en compte, que en data 30 de juliol de 2009, es va sotmetre l’expedient
 
 Tenint en compte, que en data 21 d’octubre, va tenir entrada en el registre municipal de l’ajuntament un escrit dels serveis territorials de Lleida, en el que demanaven que es completes el termini d’informació pública fins al 31 de setembre, al coincidir la exposició pública amb el mes d’agost que es considera inhàbil 
 
-Página 3 de 5
 
 <!-- pàgina 4 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Tenint en compte que un cop finalitzat el termini d’exposició pública en data de 31 de setembre, sense que s’haguessin presentat al·legacions, es va remetre el corresponent certificat als serveis territorials de Lleida, 
@@ -168,7 +163,6 @@ Es dóna compte al ple de les factures següents:
 |144|22/04/13|ASSISTÈNCIA TÈCNICA (SAT)<br>GENER 2013|CONSELL COMARCAL<br>DE LA NOGUERA|207,48|
 
 
-Página 4 de 5
 
 <!-- pàgina 5 -->
 
@@ -202,4 +196,3 @@ Vist i plau, L’alcaldessa
 
 Maricel Segú Peralba 
 
-Página 5 de 5

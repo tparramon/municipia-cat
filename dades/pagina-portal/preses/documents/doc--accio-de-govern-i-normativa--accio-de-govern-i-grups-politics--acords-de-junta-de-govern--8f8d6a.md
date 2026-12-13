@@ -47,7 +47,6 @@ Comprovat que el quòrum dels assistents compleix allò que estableix l’articl
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 6. Proposta d'aprovació d'una llicència d'obra per l'obertura d'una rasa sobre la vorera i calçada de 2x0,3m2 al carrer Puigsacalm, 7 a favor de l'empresa GAS NATURAL DISTRIBUCION, SDG, SA. 
 
@@ -77,7 +76,6 @@ El Sr. alcalde demana als assistents si tenen alguna objecció a fer respecte l�
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 Ningú objecta res més, amb la qual cosa, la JGL, per unanimitat, ACORDA: 
 
@@ -101,7 +99,6 @@ La Sra. Secretària interventora comenta el despatx oficial, d’acord amb el ll
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 responsable de la recollida de deixalles, aquest  va sol·licitar a l’ajuntament un espai per emmagatzemar temporalment els nous contenidors al polígon industrial prop de la seva nau, per tal de fer el seu muntatge a dins i la posterior substitució dels vells dins el marc de la concessió. La campanya de substitució s’iniciarà a les Preses i Vall de Bas al voltant del mes de maig. (600 contenidors: rebuig, orgànic i groc de proximitat, anul·lant el groc gran actual). 
 
@@ -127,7 +124,6 @@ _Segon.-_ Autoritzar, disposar i reconèixer l’obligació de la despesa (fase 
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 _Tercer.-_ Expedir les corresponents ordres de pagament contra la Tresoreria municipal en favor de les persones interessades que es detallen a les relacions de referència, d’acord amb la previsió i disponibilitats de la Tresoreria. 
 
@@ -155,7 +151,6 @@ _Segon.-_ Advertir a l’interessat que, un cop efectuada la comunicació, l’o
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 _Tercer.-_ Fer avinent a l’interessat que, per tal de donar compliment al que regeix en matèria de Seguretat i Salut, caldrà que el propi industrial que realitzarà l’obra, efectuï l’avaluació de riscos i adopti les mesures que calgui. 
 
@@ -187,7 +182,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 emparat per les prestacions de la **seguretat social** així com també de les mesures de seguretat que s’ha de prendre en la seva execució. 
 
@@ -217,7 +211,6 @@ Atès que, d’acord amb l’article 21.1.q) de la Llei 7/1985, de 2 d’abril, 
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, la competència per l’atorgament de les llicències correspon a l’Alcaldia. No obstant això, aquesta competència va ser delegada a la Junta de govern local per l’Alcaldia en data 22 de juny de 2015. 
 
@@ -249,7 +242,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 contra, no podrà envair l’espai destinat a voreres o calçada de la via pública. **7** - Els **desguassos** interiors de l’edifici tindran el **sistema separatiu** d’aigües residuals i plujanes. El sistema de residuals haurà de contenir el corresponent **sifó inodor** . **8** - Es prohibeix practicar als **soterranis** qualsevol obra que afecti la via pública o terrenys de seu domini. 
 
@@ -279,7 +271,6 @@ Vist que, en data 1 de febrer de 2016, mitjançant transferència bancària, l�
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -314,7 +305,6 @@ Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la 
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 (per a deutes en període de cobrament voluntari) o en qualsevol moment abans de l’acord d’alienació dels béns embargats (per a deutes en via executiva), es podran atorgar els següents terminis: 
 
@@ -358,7 +348,6 @@ Vist l’article 43.1 de l’ordenança fiscal general núm. 1 reguladora de la 
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 tot l'Estat, quan l’import del deute tributari per contribuent sigui superior a 3.000,00 € i el termini de pagament sigui superior a 8 mesos.” 
 
@@ -399,7 +388,6 @@ _Segon.-_ Deixar sense efectes l’acord de fraccionament del deute de data 15 d
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 |**18**|**16/10/2017**|250,00 €|**250,00 €**|LLUM CODELLA|
 |---|---|---|---|---|
@@ -442,7 +430,6 @@ _Cinquè.-_ Notificar aquest acord a l’interessat.
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 Vist que, en data 17 de febrer de 2016, (REN núm. 1-2016-000325-1), la Sra. M.R.C.D. amb NIF núm. (…)074C, va sol·licitar la bonificació per habitatge de jubiltats, de l’Impost de la “Taxa per a la recollida, tractament i eliminació de residus”, de l’habitatge situat al CTRA D'OLOT, 29 de les Preses. 
 
@@ -482,7 +469,6 @@ _Primer_ .- Aprovar les liquidacions elaborades per l’Àrea de Recaptació d�
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 municipal). 
 
@@ -514,7 +500,6 @@ Vist el que consta l’acta d’aprovació del Pla de Seguretat i Salut per part
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 Atès el que disposa l’article 7 del Reial Decret 1627/1997 de 24 d'octubre, pel qual s'estableixen disposicions mínimes de seguretat i de salut en les obres de construcció, en virtut del qual: 
 
@@ -540,7 +525,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 Primer.- Aprovar el Pla de Seguretat i Salut de les obres incloses en el projecte d’obra ordinària per l”’Adequació i millora del carrer Puigsacalm, al terme municipal de les Preses (Fase 1)”, d’acord amb l’informe d’aprovació del coordinador de seguretat i salut de les obres. 
 
@@ -566,7 +550,6 @@ Ateses les determinacions del Reial Decret Legislatiu de la Llei 7/1985, de 2 d�
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -594,7 +577,6 @@ Vist que per motius d’urgència l’Alcaldia va aprovar els decrets que es rel
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 **_Decret d’Alcaldia núm. 5/2016_** _, de data 9 de febrer de 2016_ : D’aprovació de factures i pagaments. 
 
@@ -626,7 +608,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/3, de data 02/03/2016 19:00:00_ 
 
 _Primer_ .- Acceptar el nomenament en comissió circumstancial de la senyora Susanna Vilarnau Prujà, amb DNI (...)145T, com a funcionària d’Administració Local amb Habilitació de Caràcter Nacional, sots escala secretaria-intervenció,  amb les següents condicions: 
 

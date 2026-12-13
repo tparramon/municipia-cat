@@ -49,7 +49,6 @@ Al mateix temps, comunicar als aspirants que la seva identificació s’ha deter
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE BASSELLA 
 
 **A. ASPIRANTS ADMESOS** , amb indicació de l’acreditació o no del nivell de català requerit: 
 
@@ -85,7 +84,6 @@ Els/les aspirants podran promoure la recusació dels membres del Tribunal en qua
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE BASSELLA 
 
 **Tercer.-** Convocar als <u>membres de l’òrgan qualificador</u> i fixar el dia, l’hora i lloc que s’assenyala a continuació per a la seva constitució: 
 
@@ -124,7 +122,6 @@ Lloc: Edifici de l’Ajuntament de Bassella, situat a la Plaça de l’Ajuntamen
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE BASSELLA 
 
 **Novè.-** D’acord amb allò regulat a l’article 45.1 b) de la Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques, la publicació d’aquesta resolució, substitueix la notificació individual a les persones interessades. 
 

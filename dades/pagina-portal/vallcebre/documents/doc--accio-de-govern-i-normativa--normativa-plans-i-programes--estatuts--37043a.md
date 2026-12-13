@@ -65,7 +65,6 @@ El Consorci Localret està adscrit a l'Ajuntament de Barcelona.
 
 <!-- pàgina 2 -->
 
-Dimarts, 28 d'abril de 2015 
 
 
 ## Article 4. 
@@ -117,7 +116,6 @@ Article 7. Relacions de col·laboració del Consorci amb les entitats consorciad
 
 <!-- pàgina 3 -->
 
-Dimarts, 28 d'abril de 2015 
 
 
 Capítol III. Finalitats i funcions. 
@@ -169,7 +167,6 @@ g) Contractar i/o gestionar la prestació de serveis TIC en l'àmbit dels ens lo
 
 <!-- pàgina 4 -->
 
-Dimarts, 28 d'abril de 2015 
 
 
 h) Impulsar i/o participar directament en el desenvolupament d'aplicacions i serveis, pels ens locals consorciats. 
@@ -289,7 +286,6 @@ L'aprovació del pressupost, l'aprovació dels comptes i la creació d'ens instr
 
 <!-- pàgina 6 -->
 
-Dimarts, 28 d'abril de 2015 
 
 
 Article 14. De la Comissió delegada. 
@@ -367,7 +363,6 @@ f) La deliberació sobre altres qüestions de caràcter general que afecten a le
 
 <!-- pàgina 7 -->
 
-Dimarts, 28 d'abril de 2015 
 
 
 Article 15. Funcionament i règim de sessions del Plenari de l'Assemblea general. 
@@ -423,7 +418,6 @@ Mentre no s'integri l'AMB, l'esmentat 10% serà distribuït entre la representac
 
 <!-- pàgina 8 -->
 
-Dimarts, 28 d'abril de 2015 
 
 
 16.6. En cas d'empat en el si d'una demarcació, tindrà vot de qualitat el tram de població en el que la relació entre membres de dret i membres de fet sigui major en el moment d'efectuar-se la votació. 
@@ -477,7 +471,6 @@ El Consell d'Administració del Consorci estarà format per un mínim de 16 i fi
 
 <!-- pàgina 9 -->
 
-Dimarts, 28 d'abril de 2015 
 
 
 Que s'hagin integrat en el consorci. 
@@ -537,7 +530,6 @@ a) Representar el Consorci.
 
 <!-- pàgina 10 -->
 
-Dimarts, 28 d'abril de 2015 
 
 
 b) Convocar, presidir, suspendre i aixecar totes les sessions dels òrgans del Consorci i dirigir les deliberacions dirimint els empats amb el vot de qualitat. 
@@ -591,7 +583,6 @@ El Director General tindrà les següents funcions:
 
 <!-- pàgina 11 -->
 
-Dimarts, 28 d'abril de 2015 
 
 
 a) Dirigir i inspeccionar l'administració, el personal i els serveis del Consorci i fer executar els acords del Consell d'Administració. 

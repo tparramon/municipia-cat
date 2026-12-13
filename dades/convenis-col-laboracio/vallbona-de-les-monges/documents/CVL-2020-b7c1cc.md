@@ -186,7 +186,6 @@ Pàgina 3 de 13
 4 
 
 
-Ajuntament de Vallbona de les Monges 
 
 3. En qualsevol cas, totes aquelles activitats desenvolupades en aplicació del present conveni que afectin, directament o indirectament, funcions de vigilància epidemiològica, s’executaran sota la direcció i coordinació de la Secretaria de Salut Pública del Departament de Salut o unitat amb qui aquesta delegui 
 
@@ -211,7 +210,6 @@ Doc.original signat per: Document electrònic garantit amb signatura electrònic
 
 <!-- pàgina 5 -->
 
-Ajuntament de Vallbona de les Monges 
 
 
 4. Ambdues administracions es comprometen a subministrar-se mútuament i de forma immediata informació actualitzada per afrontar una resposta el més efectiva possible a la relació de deures prevista al punt 1. Als efectes del seguiment de contactes, aquesta informació pot incloure dades de caràcter personal, que han de ser objecte de tractament d’acord amb el que estableix la clàusula quarta. 
@@ -235,7 +233,6 @@ Doc.original signat per: Document electrònic garantit amb signatura electrònic
 
 <!-- pàgina 6 -->
 
-Ajuntament de Vallbona de les Monges 
 
 
 d) Ambdues administracions, al marge de l’anterior marc d’interactuació mútua, conserven les atribucions competencials que els són pròpies, que han de continuar desenvolupant amb normalitat, però subjectes a l’imperatiu de coordinació derivat del present Conveni. Això implica la mútua assumpció del deure de col·laboració per promoure una gestió de l’atenció assistencial en tots els àmbits sensible a l’actual situació i una gestió de les necessitats socials i individuals de la ciutadania ajustada a la realitat de la pandèmia. 
@@ -349,7 +346,6 @@ Pàgina 7 de 13
 8 
 
 
-Ajuntament de Vallbona de les Monges 
 
 Marc Ramentol i Sintas Secretari general Departament de Salut 
 

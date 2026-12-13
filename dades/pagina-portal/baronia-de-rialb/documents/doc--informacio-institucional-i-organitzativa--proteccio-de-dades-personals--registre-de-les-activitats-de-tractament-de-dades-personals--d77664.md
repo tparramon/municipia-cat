@@ -49,7 +49,6 @@ P. 1
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE LA BARONIA DE RIALB 
 
 
 |**Fitxer**|**Descripció**<br>|**Data aprovació/darrera**<br>**modificació**|
@@ -79,11 +78,9 @@ AJUNTAMENT DE LA BARONIA DE RIALB
 
 **AJUNTAMENT DE LA BARONIA DE RIALB** C/ Monestir, 1 - 25747 Baronia de Rialb (Lleida) 
 
-P. 2
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE LA BARONIA DE RIALB 
 
 
 ||**1. CONTACTES**|
@@ -123,11 +120,9 @@ AJUNTAMENT DE LA BARONIA DE RIALB
 
 **AJUNTAMENT DE LA BARONIA DE RIALB** C/ Monestir, 1 - 25747 Baronia de Rialb (Lleida) 
 
-P. 3
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE LA BARONIA DE RIALB 
 
 
 |Transferències<br>internacionals|No existeixen|
@@ -162,11 +157,9 @@ AJUNTAMENT DE LA BARONIA DE RIALB
 
 **AJUNTAMENT DE LA BARONIA DE RIALB** C/ Monestir, 1 - 25747 Baronia de Rialb (Lleida) 
 
-P. 4
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE LA BARONIA DE RIALB 
 
 
 |**Categories de dades**||
@@ -200,11 +193,9 @@ AJUNTAMENT DE LA BARONIA DE RIALB
 
 **AJUNTAMENT DE LA BARONIA DE RIALB** C/ Monestir, 1 - 25747 Baronia de Rialb (Lleida) 
 
-P. 5
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE LA BARONIA DE RIALB 
 
 
 |Descripció|**7. COMPTABILITAT**<br>Control i gestió comptable així com un registre de factures|
@@ -239,11 +230,9 @@ AJUNTAMENT DE LA BARONIA DE RIALB
 
 **AJUNTAMENT DE LA BARONIA DE RIALB** C/ Monestir, 1 - 25747 Baronia de Rialb (Lleida) 
 
-P. 6
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE LA BARONIA DE RIALB 
 
 
 |Cessions|No existeixen|
@@ -280,11 +269,9 @@ AJUNTAMENT DE LA BARONIA DE RIALB
 
 **AJUNTAMENT DE LA BARONIA DE RIALB** C/ Monestir, 1 - 25747 Baronia de Rialb (Lleida) 
 
-P. 7
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE LA BARONIA DE RIALB 
 
 
 |Sistema de tractament|Parcialment automatitzat|
@@ -318,11 +305,9 @@ AJUNTAMENT DE LA BARONIA DE RIALB
 
 **AJUNTAMENT DE LA BARONIA DE RIALB** C/ Monestir, 1 - 25747 Baronia de Rialb (Lleida) 
 
-P. 8
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DE LA BARONIA DE RIALB 
 
 
 |Descripció|**12. URBANISME**<br>Control i atorgament de permisos i llicències d’obres i altres activitats, amb incidència en urbanisme.|
@@ -358,11 +343,9 @@ AJUNTAMENT DE LA BARONIA DE RIALB
 
 **AJUNTAMENT DE LA BARONIA DE RIALB** C/ Monestir, 1 - 25747 Baronia de Rialb (Lleida) 
 
-P. 9
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DE LA BARONIA DE RIALB 
 
 
 |Transferències<br>internacionals|No existeixen|
@@ -398,11 +381,9 @@ AJUNTAMENT DE LA BARONIA DE RIALB
 
 **AJUNTAMENT DE LA BARONIA DE RIALB** C/ Monestir, 1 - 25747 Baronia de Rialb (Lleida) 
 
-P. 10
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DE LA BARONIA DE RIALB 
 
 
 |Dades identificadores|DNI o NIF, Nom i cognoms, Adreça postal o electrònica, Telèfon|
@@ -438,11 +419,9 @@ AJUNTAMENT DE LA BARONIA DE RIALB
 
 **AJUNTAMENT DE LA BARONIA DE RIALB** C/ Monestir, 1 - 25747 Baronia de Rialb (Lleida) 
 
-P. 11
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT DE LA BARONIA DE RIALB 
 
 
 |Finalitats|Altres finalitats: , Finalitats d’interès públic basades en la legislació vigent|
@@ -482,11 +461,9 @@ AJUNTAMENT DE LA BARONIA DE RIALB
 
 **AJUNTAMENT DE LA BARONIA DE RIALB** C/ Monestir, 1 - 25747 Baronia de Rialb (Lleida) 
 
-P. 12
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT DE LA BARONIA DE RIALB 
 
 
 |Descripció general de les<br>mesures tècniques i<br>organitzatives de<br>seguretat|Les mesures de seguretat tècniques i organitzatives implantades es dirigeixen a garantir, particularment: el<br>control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les<br>dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les<br>dades i del tipus d’accés que tenen, el control de la transmissió de les dades i el seu transport i el control de la<br>disponibilitat i integritat de les dades.|
@@ -522,11 +499,9 @@ AJUNTAMENT DE LA BARONIA DE RIALB
 
 **AJUNTAMENT DE LA BARONIA DE RIALB** C/ Monestir, 1 - 25747 Baronia de Rialb (Lleida) 
 
-P. 13
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT DE LA BARONIA DE RIALB 
 
 
 |Categories de dades<br>especials o penals|No existeixen|
@@ -541,5 +516,4 @@ AJUNTAMENT DE LA BARONIA DE RIALB
 
 **AJUNTAMENT DE LA BARONIA DE RIALB** C/ Monestir, 1 - 25747 Baronia de Rialb (Lleida) 
 
-P. 14
 

@@ -58,7 +58,6 @@ El Sr. Alcalde sotmet a la consideració del Ple la proposta d’acord següent:
 
 **ATÈS** que correspon al Ple municipal l’aprovació del compte abans del dia 1 d’octubre, sense que s’exigeixi un quòrum especial de votació (art. 47 de la Llei 7/1985, de 2 d’abril, reguladora de la Llei d’hisendes Locals), 
 
-Plaça de Brunyola, 5 – 17441 **Brunyola** Tel./Fax 972  423  214 www.brunyola.cat ajuntament@brunyola.cat
 
 <!-- pàgina 3 -->
 
@@ -86,7 +85,6 @@ ABSTENCIONS.- Sra. Anna Mascort, Sra. Conxita Camós i Sr. Sergi Bosch.
 
 La proposta s’aprova amb el vot favorable de la majoria absoluta legal, i quòrum legalment exigit. 
 
-Plaça de Brunyola, 5 – 17441 **Brunyola** Tel./Fax 972  423  214 www.brunyola.cat ajuntament@brunyola.cat
 
 <!-- pàgina 4 -->
 
@@ -108,4 +106,3 @@ L’ALCALDE-PRESIDENT,
 
 Francesc Johé Carreras 
 
-Plaça de Brunyola, 5 – 17441 **Brunyola** Tel./Fax 972  423  214 www.brunyola.cat ajuntament@brunyola.cat

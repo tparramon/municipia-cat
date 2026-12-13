@@ -110,7 +110,6 @@ Mateu Montserrat Miquel - DNI G) el dia 21/11/2025 a les 13:36:t
 
 <!-- pàgina 2 -->
 
-la seva autenticitat a
 
 p. Podeu verificar
 temissió 14/01/2026 a les 10:22:20
@@ -205,7 +204,6 @@ Mateu Montserrat Miquel - DNI G) el dia 21/11/2025 a les 13:36:(
 
 <!-- pàgina 3 -->
 
-la seva autenticitat a
 
 p. Podeu verificar
 temissió 14/01/2026 a les 10:22:20
@@ -292,13 +290,9 @@ tècniques recollides en el Catàleg d'assistències tècniques als ens locals d
 
 3113
 
-STGNAT ELECTRÒNICAMENT PER:
-LUIS MIGUEL MARIN (R: 13092009). Ri, dia 12/11/2925 a les 09:38:50,
-Mateu Montserrat Miquel - DNI G) el dia 21/11/2025 a les 13:36:(
 
 <!-- pàgina 4 -->
 
-la seva autenticitat a
 
 Podeu verificar
 i6 14/01/2026 a les 10:22:20
@@ -398,13 +392,9 @@ prestar les assistències tècniques objecte del conveni.
 
 4113
 
-STGNAT ELECTRÒNICAMENT PER:
-LUIS MIGUEL MARIN (R: 13092009). Ri, dia 12/11/2925 a les 09:38:50,
-Mateu Montserrat Miquel - DNI G) el dia 21/11/2025 a les 13:36:(
 
 <!-- pàgina 5 -->
 
-la seva autenticitat a
 
 p. Podeu verificar
 temissió 14/01/2026 a les 10:22:20
@@ -493,13 +483,9 @@ Comarcal.
 
 5113
 
-STGNAT ELECTRÒNICAMENT PER:
-LUIS MIGUEL MARIN (R: 13092009). Ri, dia 12/11/2925 a les 09:38:50,
-Mateu Montserrat Miquel - DNI G) el dia 21/11/2025 a les 13:36:(
 
 <!-- pàgina 6 -->
 
-la seva autenticitat a
 
 p. Podeu verificar
 temissió 14/01/2026 a les 10:22:20
@@ -589,13 +575,9 @@ circumstància que impossibiliti l'acompliment del seu objecte.
 
 6113
 
-STGNAT ELECTRÒNICAMENT PER:
-LUIS MIGUEL MARIN (R: 13092009). Ri, dia 12/11/2925 a les 09:38:50,
-Mateu Montserrat Miquel - DNI G) el dia 21/11/2025 a les 13:36:(
 
 <!-- pàgina 7 -->
 
-la seva autenticitat a
 
 p. Podeu verificar
 temissió 14/01/2026 a les 10:22:20
@@ -686,13 +668,9 @@ a la informació i les dades personal a les que puguin accedir per a la prestaci
 
 7113
 
-STGNAT ELECTRÒNICAMENT PER:
-LUIS MIGUEL MARIN (R: 13092009). Ri, dia 12/11/2925 a les 09:38:50,
-Mateu Montserrat Miquel - DNI G) el dia 21/11/2025 a les 13:36:(
 
 <!-- pàgina 8 -->
 
-la seva autenticitat a
 
 Podeu verificar
 i data d'emissió 14/01/2026 a les 10:22:20
@@ -868,11 +846,9 @@ normes de desenvolupament, i aquells en què es facin remissions a preceptes d'a
 
 STCNAT ELECTROÒNICAMENT PER:
 LUIS MIGUEL MARIN (R: 13092009). rel dia 12/31/2925 a les 09:38:50,
-Mateu Montserrat Miquel - DNI G) el dia 21/11/2025 a les 13:36:(
 
 <!-- pàgina 10 -->
 
-la seva autenticitat a
 
 Podeu verificar
 
@@ -924,6 +900,4 @@ Consell Comarcal de l'Alt Camp
 
 10/13
 
-STGNAT ELECTRÒNICAMENT PER:
-LUIS MIGUEL MARIN (R: 13092009). Ri, dia 12/11/2925 a les 09:38:50,
 Mateu Montserrat Miquel - DNI G) el dia 21/11/2025 a les 13:36:

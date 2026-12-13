@@ -71,7 +71,6 @@ XiRes a declarar en aquest epigraf
 Es Ajuntament de La Tallada d'Empordà
 
 La Tallada : Tor - Marenyà " Canet
-(Baix Empordà)
 
 B.2.2 CÀRRECS EN CAMBRES O COL-LEGIS PROFESSIONALS
 
@@ -114,7 +113,6 @@ LlRes a declarar en aquest epígraf
 
 ES Ajuntament de La Tallada d'Empordà
 La Tallada ' Tor - Marenyà : Canet
-(Baix Empordà)
 
 B.3.3 EXERCICI DE CÀRRECS AMB FUNCIONS DE DIRECCIÓ, REPRESENTACIÓ O
 ASSESSORAMENT DE SOCIETATS MERCANTILS I CIVILS, FUNDACIONS I CONSORCIS AMB
@@ -167,7 +165,6 @@ Ho certifico,
 
 ES Ajuntament de La Tallada d'Empordà
 La Tallada : Tor "- Marenyà - Canet
-(Baix Empordà)
 
 Informació sobre protecció de dades
 
@@ -350,7 +347,6 @@ Informació sobre protecció de dades
 
 El Ajuntament de La Tallada d'Empordà
 La Tallada : Tor : Marenyà : Canet
-(Baix Empordà)
 
 Responsable del tractament. L'Ajuntament de la Tallada d'Empordà és el Responsable del tractament
 de les dades obtingudes per mitjà d'aquestes declaracions. La informació quedarà custodiada a la

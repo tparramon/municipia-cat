@@ -50,7 +50,6 @@ Comprovat que el quòrum dels assistents compleix allò que estableix l’articl
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 7. Proposta d'aprovació d'una llicència d'obres en règim de comunicació per l'arranjament del paviment del pati situat a la Plaça Europa, 5, a nom de la Sra. MASB. 
 
@@ -94,7 +93,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 • 1-2016-002108/2016: Sol·licitud del Departament d’Ensenyament de la Generalitat de Catalunya per la designació del representant de l’Ajuntament de les Preses al Consell Escolar de l’Escola la Bòbila. 
 
@@ -124,7 +122,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 resta d’entitats però especialment amb una sola persona. Oferim principalment primer pis de l’estació. 
 
@@ -160,7 +157,6 @@ Vist que en data 9 de novembre de 2016, l’Alcaldia president de la corporació
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 FUSTERIA LLERAS llicència d’ocupació temporal per tal que el dia 11 de novembre de 2016, entre les 08:00 hores i les 16:00 hores un camió tràiler pogués accedir pel carrer Marboleny, passant pel carrer Major fins al carrer Hospital 6, així com tallar el referit carrer a l’objecte de descarregar material i fer ús de forma puntual de la vorada del davant del carrer Hospital nº6 i al mateix temps comunicar-ho al cap de la brigada municipal per tal que adoptés les mesures de regulació del trànsit i seguretat en les persones necessàries 
 
@@ -196,7 +192,6 @@ Vist que, la documentació que integra l'expedient s'infereix que l'actuació pr
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 requisits exigits per  les vigents Normes Subsidiàries de Planejament de les Preses, aprovades definitivament per la Comissió Territorial d’Urbanisme de Girona en data 4 de desembre de 2002 (i Text refós aprovat pel Ple municipal en data 29 d’abril de 2003 i aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004. 
 
@@ -226,7 +221,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 **2** - L’execució de les obres que empara la present llicència, amb tot allò no regulat expressament en aquestes condicions generals i a les particulars, s’haurà d’adaptar el que estableixen la llei i les ordenances Municipals. Aquesta llicència no eximeix el sol·licitant d’obtenir d’altres administracions, les llicències que legalment corresponguin. 
 
@@ -256,7 +250,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 recaptació, sense perjudici d’aplicació dels recàrrecs de pròrroga i apressament consegüents si no ho efectua en l’esmentat termini. 
 
@@ -288,7 +281,6 @@ Vist que, el pressupost conforme al cost estimat de les obres sol·licitades puj
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 Atès que, d’acord amb l’article 21.1.q) de la Llei 7/1985, de 2 d’abril, reguladora de les Bases de règim local i l’article 53.1.r) del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, la competència per l’atorgament de les llicències correspon a l’Alcaldia. No obstant això, aquesta competència va ser delegada a la Junta de govern local per l’Alcaldia en data 22 de juny de 2015. 
 
@@ -318,7 +310,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 adoptarà les disposicions que calguin per posar-hi remei, i podrà ordenar que se’n executin les indispensables per personal al servei de l’ajuntament, amb càrrec a l’interessat. 
 
@@ -356,7 +347,6 @@ _Setè.-_ Liquidar l’import de **90,00 euros** en concepte de: _“taxa per la
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 _núm.13”, “impost sobre construccions, instal·lacions i obres, d’acord amb la vigent Ordenança fiscal núm. 5”, “taxa per l’ocupació o aprofitament especial de la via pública, d’acord amb la vigent Ordenança fiscal núm. 19”._ 
 
@@ -394,7 +384,6 @@ Amb la sol·licitud acompanya:
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 Vist que els serveis tècnics del Consorci de Medi Ambient i Salut Pública (SIGMA), en data 10 d’octubre de 2016, va emetre informe favorable en relació a la concessió de l’autorització de recepció d’aigües residuals de l’empresa GENIAL PANEL SL, amb les següents limitacions: 
 
@@ -424,7 +413,6 @@ _Quart.-_ L’activitat ha d’estar inscrita al registre de productors de resid
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 _Cinquè. -_ El titular de l’establiment està obligat a garantir que l’activitat en tot moment compleixi les condicions de tranquil·litat, seguretat, salubritat i altres exigides per la normativa estatal, autonòmica, municipal i vigents. Així mateix, cal mantenir el compliment de la declaració responsable, del document tècnic i de les condicions que, si s’escau, figuren en l’acta de control. 
 
@@ -452,7 +440,6 @@ Aquesta Llei és d’aplicació a les entitats que integren l’Administració L
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 dia 1 de juliol de 2015. També cal fer referència a la Llei 19/2013, de 9 de desembre, de transparència, accés a la informació i bon govern. Aquesta Llei resulta també d’aplicació a les entitats que integren l’Administració local. 
 
@@ -482,7 +469,6 @@ D’acord amb l’article 7 de l’LOPD tenen la consideració de dades personal
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 creences, les que fan referència a l’origen racial, la salut i la vida sexual, i també les relatives a la comissió d’infraccions penals o administratives. 
 
@@ -520,7 +506,6 @@ _Tercer_ .- Publicar aquesta acord a la Base de Datos Nacional de Subvenciones.
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 _Quart_ .- Comunicar aquests acords a l’Associació Grup Mifas. 
 
@@ -559,7 +544,6 @@ Vist els rebuts pendents de pagament, amb recàrrec executiu, següents:
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 |1514000845|IBI|1.187,30 €|59,37 €|1.246,67 €|
 |---|---|---|---|---|
@@ -598,7 +582,6 @@ _Tercer.-_ Fer avinent al sol·licitant que, l’impagament dintre de termini d�
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 _Quart.-_ Notificar aquest acord a l’interessat. 
 
@@ -643,7 +626,6 @@ _Primer.-_ Acceptar, amb efectes per l’any 2017, la petició d’exempció per
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 _Segon.-_ Comunicar aquest acord a la Intervenció municipal als efectes de la seva comptabilització. 
 
@@ -658,7 +640,6 @@ Vist l’estat de comptes en concepte de cànon d’aigua, de taxa de drets de c
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
@@ -698,7 +679,6 @@ _Primer_ .- Aprovar la relació de liquidacions per l’exercici 2016, elaborada
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 **Total: 842,20 €** 
 
@@ -736,7 +716,6 @@ a) Nom i cognoms, raó social o denominació, número d'identificació fiscal i 
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 b) Deute tributari l'ajornament o fraccionament del qual es demana, indicant-ne l'import, el concepte, la data d'inici del termini d'ingrés voluntari o la referència comptable. 
 
@@ -776,7 +755,6 @@ _Primer.-_ Estimar la sol·licitud presentada per la senyora TBP, i alhora, apro
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 |1|05/12/2016|79,96 €|0,00 €|79,96 €|
 |---|---|---|---|---|
@@ -816,7 +794,6 @@ Vist l’article 42 de l’ordenança fiscal general núm. 1 reguladora de la ge
 
 <!-- pàgina 24 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 “1. Les sol·licituds d'ajornament o fraccionament, que cal presentar a l’Ajuntament o a XALOC, han de contenir, necessàriament, les dades següents: 
 
@@ -856,7 +833,6 @@ _Primer.-_ Estimar la sol·licitud presentada pel senyor PCP, i alhora, aprovar 
 
 <!-- pàgina 25 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 **1314000219-000,** en 7 quotes, d’acord amb l’article 41.3 de l’Ordenança fiscal general número 1, sobre les quotes d’IBI en relació a la finca amb referència cadastral número Urbana 5562111DG5656S0001MZ de l’habitatge situat a CR COSTA SANT SEBASTIA, 6, les quotes d’arbitris amb la ref. 161 i 165 corresponent als exercicis 2013/2015/2016 d’acord amb els imports i terminis següents: 
 
@@ -898,7 +874,6 @@ Vist que la documentació presentada per l’interessat és suficient i adequada
 
 <!-- pàgina 26 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 Vist l’informe favorable emès, en data 15 de novembre de 2016, per l’arquitecte tècnic, Sr. Ernest Oliveras Aumallé, col·legiat al Col·legi d’Aparelladors, Arquitectes Tècnics i Enginyers d’Edificació de Girona amb el núm. 207. 
 
@@ -928,7 +903,6 @@ _Cinquè.-_ Advertir a l’interessat que si en el transcurs d’algun dels dos 
 
 <!-- pàgina 27 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 _Sisè.-_ Advertir que les condicions generals per a la present comunicació d’obra són les següents: 
 
@@ -958,7 +932,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 28 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/16, de data 16/11/2016 19:15:00_ 
 
 **12** - El contractista serà l’únic responsable que el personal que intervé a l’obra, es trobi emparat per les prestacions de la **seguretat social** així com també de les mesures de seguretat que s’ha de prendre en la seva execució. 
 

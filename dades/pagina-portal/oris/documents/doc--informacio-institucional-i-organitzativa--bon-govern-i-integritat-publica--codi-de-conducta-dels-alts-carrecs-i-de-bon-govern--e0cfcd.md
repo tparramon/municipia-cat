@@ -77,10 +77,7 @@ Codi Validació: 7G2XRJNRY57QSAH2NY3G6DGEN / Verificació: https://oris.eadminis
 
 <!-- pàgina 2 -->
 
-LL
 
-Ajuntament
-d'Orís
 
 En el marc del conveni de la Xarxa de Governs Transparents de Catalunya (XGTC),
 integrada per la Generalitat de Catalunya, el Consorci Administració Oberta de
@@ -113,20 +110,13 @@ Orís.
 
 Vist el model de codi de conducta dels alts càrrecs de l'Administració local,
 
-Ajuntament d' Orís
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
-Codi Validació: 7G2XRJNRY57QSAH2NY3G6DGEN / Verificació: https://oris.eadministracio.cat/
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 2 de 11
 
 <!-- pàgina 3 -->
 
-LL
 
-Ajuntament
-d'Orís
 
 Resolució
 
@@ -165,20 +155,13 @@ No o AR Go N
 
 Règim sancionador ..........o.o.oooooooooeoeoeaana nana iaia Laia Lali 5
 
-Ajuntament d' Orís
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
-Codi Validació: 7G2XRJNRY57QSAH2NY3G6DGEN / Verificació: https://oris.eadministracio.cat/
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 3 de 11
 
 <!-- pàgina 4 -->
 
-LL
 
-Ajuntament
-d'Orís
 
 8. Aprovació, vigència i revisió del codi ................................2uuna lia 5
 
@@ -209,20 +192,14 @@ condició d'alts càrrecs:
 
 -Els membres de la corporació, en la seva condició de representants electes.
 
-Ajuntament d' Orís
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 Codi Validació: 7 G2XRJNRY57QSAH2NY3G6DGEN / Verificació: https://oris.eadministracio.cat/
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 4 de 11
 
 <!-- pàgina 5 -->
 
-LL
 
-Ajuntament
-d'Orís
 
 -Els titulars d'òrgans superiors i directius, segons la definició de la normativa en matèria
 de règim local.
@@ -252,20 +229,13 @@ actuació independent i no condicionada per conflicte d'interessos.
 
 -Responsabilitat i professionalitat en les seves actuacions.
 
-Ajuntament d' Orís
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
-Codi Validació: 7G2XRJNRY57QSAH2NY3G6DGEN / Verificació: https://oris.eadministracio.cat/
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 5 de 11
 
 <!-- pàgina 6 -->
 
-LL
 
-Ajuntament
-d'Orís
 
 Principis de bon govern
 
@@ -303,20 +273,14 @@ entre les administracions, i cercar i implantar fórmules d'integració d'inform
 contínua de l'Administració local, de manera que s'orienti a satisfer les necessitats de la
 ciutadania i s'incrementi la qualitat dels serveis.
 
-Ajuntament d' Orís
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 Codi Validació: 7 G2XRJNRY57QSAH2NY3G6DGEN / Verificació: https://oris.eadministracio.cat/
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 6 de 11
 
 <!-- pàgina 7 -->
 
-LL
 
-Ajuntament
-d'Orís
 
 - Desenvolupament d'una cultura ètica en l'organització de l'ens local, que incorpori el
 vessant ètic en el seu desplegament normatiu i competencial, així com en la prestació
@@ -348,20 +312,13 @@ codi han de seguir els principis seguents:
 Actuar amb independència i sense condicions per conflicte d'interessos públics i/o
 privats, amb objectivitat i imparcialitat, sense prejudicis ni favoritismes.
 
-Ajuntament d' Orís
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
-Codi Validació: 7G2XRJNRY57QSAH2NY3G6DGEN / Verificació: https://oris.eadministracio.cat/
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 7 de 11
 
 <!-- pàgina 8 -->
 
-LL
 
-Ajuntament
-d'Orís
 Abstenir-se de participar en els assumptes que tinguin un interès personal, directe o
 indirecte, i també d'utilitzar el seu càrrec i/o les prerrogatives institucionals per atorgar-se,
 a si mateixes i/o a terceres persones, qualsevol tipus de benefici, ni dur a terme cap tipus
@@ -396,20 +353,14 @@ personal, i garantir que els processos es desenvolupen d'acord amb els principis
 transparència, legalitat, publicitat, imparcialitat i objectivitat, incorporanthi criteris de
 sostenibilitat i igualtat de gènere.
 
-Ajuntament d' Orís
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 Codi Validació: 7 G2XRJNRY57QSAH2NY3G6DGEN / Verificació: https://oris.eadministracio.cat/
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 8 de 11
 
 <!-- pàgina 9 -->
 
-LL
 
-Ajuntament
-d'Orís
 
 Publicar, en el portal de la transparència, les entrevistes, reunions o similars que
 mantinguin amb persones físiques o jurídiques que siguin considerades grups d'interès, d'
@@ -446,20 +397,13 @@ Resoldre dubtes referents a la interpretació i aplicació del codi.
 
 Formular recomanacions i propostes de millora.
 
-Ajuntament d' Orís
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
-Codi Validació: 7G2XRJNRY57QSAH2NY3G6DGEN / Verificació: https://oris.eadministracio.cat/
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 9 de 11
 
 <!-- pàgina 10 -->
 
-LL
 
-Ajuntament
-d'Orís
 
 Rebre queixes en relació amb la conducta ètica dels alts càrrecs i donar-los el tràmit que
 correspongui en cas d'incompliment del codi.
@@ -487,20 +431,13 @@ Proposo al Ple l'adopció l'acord seguent:
 
 Únic.- Ratificar el Decret d'Alcaldia núm. 2022/137 de 29 de juliol de 2022,
 
-Ajuntament d' Orís
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
-Codi Validació: 7G2XRJNRY57QSAH2NY3G6DGEN / Verificació: https://oris.eadministracio.cat/
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 10 de 11
 
 <!-- pàgina 11 -->
 
-LL
 
-Ajuntament
-d'Orís
 
 tal com més amunt es transcriu.
 
@@ -515,11 +452,8 @@ de la seva notificació.
 
 DOCUMENT SIGNAT ELECTRÒNICAMENT
 
-Ajuntament d' Orís
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
-Codi Validació: 7G2XRJNRY57QSAH2NY3G6DGEN / Verificació: https://oris.eadministracio.cat/
 
 Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 11 de 11
 

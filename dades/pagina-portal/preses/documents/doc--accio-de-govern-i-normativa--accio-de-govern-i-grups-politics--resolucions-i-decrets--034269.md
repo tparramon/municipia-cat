@@ -58,7 +58,6 @@ Les Preses, a la data de la signatura electrònica.
 
 DOCUMENT DEC Codi Segur de Verificació: 3f70d15d-34b7-413a-8437 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_21056001 Data d'impressió: 02/03/2023 16:18:46 Pàgina 1 de 6 
 
-EXPEDIENT X2023000144 
 
 **Núm. de Decret i Data: 2023DECR000032 23/02/2023** 
 
@@ -177,7 +176,6 @@ AE
 
 DOCUMENT DEC Codi Segur de Verificació: 3f70d15d-34b7-413a-8437 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_21056001 Data d'impressió: 02/03/2023 16:18:46 Pàgina 3 de 6 
 
-EXPEDIENT X2023000144 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 23/02/2023 12 29 2.- Ajuntament de les Preses. 2023DECR000032 23/02/2023 
 
@@ -350,7 +348,6 @@ AJUNTAMENT DE LES PRESES
 
 DOCUMENT DEC Codi Segur de Verificació: 3f70d15d-34b7-413a-8437 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_21056001 Data d'impressió: 02/03/2023 16:18:46 Pàgina 6 de 6 
 
-EXPEDIENT X2023000144 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 23/02/2023 12 29 2.- Ajuntament de les Preses. 2023DECR000032 23/02/2023 
 
@@ -361,7 +358,6 @@ EXPEDIENT X2023000144
 
 DOCUMENT DEC Codi Segur de Verificació: 0c049f64-5734-4664-9425 Origen: Administració Identificador document original: ES_L01081000_2023_21061684 Data d'impressió: 02/03/2023 16:18 35 Pàgina 1 de 2 
 
-EXPEDIENT X2023000225 
 
 ÒRGAN SERVEIS SOCIALS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 23/02/2023 12 28 2.- Ajuntament de les Preses. 2023DECR000031 23/02/2023 
 
@@ -406,7 +402,6 @@ D’acord el que estableix l’article 182 del RDLeg 2/2004, de 5 de març, pel 
 
 DOCUMENT DEC 
 
-EXPEDIENT X2023000225 
 
 Codi Segur de Verificació: 0c049f64-5734-4664-9425 Origen: Administració Identificador document original: ES_L01081000_2023_21061684 Data d'impressió: 02/03/2023 16:18 35 Pàgina 2 de 2 
 
@@ -445,7 +440,6 @@ Les Preses, a la data de la signatura electrònica.
 
 DOCUMENT DEC Codi Segur de Verificació: e7b1aa96-f06b-48d1-8e8a <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_21017229 Data d'impressió: 02/03/2023 16:18:49 Pàgina 1 de 2 
 
-EXPEDIENT X2023000063 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 20/02/2023 14 08 2.- Ajuntament de les Preses. 2023DECR000030 20/02/2023 
 
@@ -564,7 +558,6 @@ http://vevavlespreses.cat — Seu electrònica: https:/Avmyy Seu-e. cat/vveblles
 
 DOCUMENT DEC 
 
-EXPEDIENT X2023000238 
 
 Codi Segur de Verificació: a4c9f68f-df25-463e-86f9 SIGNATURES Origen: Administració 1.- Pere Vila Frigola (TCAT) (Alcalde), 17/02/2023 14 04 Identificador document original: ES_L01081000_2023_21000423 2.- Ajuntament de les Preses. 2023DECR000029 17/02/2023 Data d'impressió: 02/03/2023 16:18 37 Pàgina 1 de 2 
 
@@ -621,7 +614,6 @@ de Bosc de Tosca.
 
 DOCUMENT DEC 
 
-EXPEDIENT X2023000238 
 
 Codi Segur de Verificació: a4c9f68f-df25-463e-86f9 Origen: Administració Identificador document original: ES_L01081000_2023_21000423 Data d'impressió: 02/03/2023 16:18 37 Pàgina 2 de 2 
 
@@ -683,7 +675,6 @@ Bases Generals (article. 6.2.h)
 
 DOCUMENT DEC 
 
-EXPEDIENT X2023000059 
 
 Codi Segur de Verificació: 60855d0e-8c9c-464c-85ed SIGNATURES Origen: Administració 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 35 Identificador document original: ES_L01081000_2023_20953758 2.- Ajuntament de les Preses. 2023DECR000028 15/02/2023 Data d'impressió: 02/03/2023 16:18 50 Pàgina 2 de 2 
 
@@ -694,7 +685,6 @@ Pere Vila Frigola Alcalde.
 
 <!-- pàgina 16 -->
 
-EXPEDIENT X2023000068 
 
 DOCUMENT ÒRGAN DEC RECURSOS HUMANS Codi Segur de Verificació: 2c56c5ec-fda8-4c90-8cf4 SIGNATURES Origen: Administració 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 35 Identificador document original: ES_L01081000_2023_20956298 2.- Ajuntament de les Preses. 2023DECR000027 15/02/2023 Data d'impressió: 02/03/2023 16:18 39 Pàgina 1 de 2 
 
@@ -723,7 +713,6 @@ D'acord amb aquests antecedents,
 
 DOCUMENT DEC 
 
-EXPEDIENT X2023000068 
 
 Codi Segur de Verificació: 2c56c5ec-fda8-4c90-8cf4 Origen: Administració Identificador document original: ES_L01081000_2023_20956298 Data d'impressió: 02/03/2023 16:18 39 Pàgina 2 de 2 
 
@@ -744,7 +733,6 @@ Pere Vila Frigola Alcalde.
 
 DOCUMENT DEC Codi Segur de Verificació: 0d1c726a-7bdd-43c2-b63b <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20956500 Data d'impressió: 02/03/2023 16:18 52 Pàgina 1 de 2 
 
-EXPEDIENT X2023000073 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 35 2.- Ajuntament de les Preses. 2023DECR000026 15/02/2023 
 
@@ -779,7 +767,6 @@ Cap
 
 DOCUMENT DEC Codi Segur de Verificació: 0d1c726a-7bdd-43c2-b63b <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20956500 Data d'impressió: 02/03/2023 16:18 52 Pàgina 2 de 2 
 
-EXPEDIENT X2023000073 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 35 2.- Ajuntament de les Preses. 2023DECR000026 15/02/2023 
 
@@ -794,7 +781,6 @@ Pere Vila Frigola Alcalde.
 
 DOCUMENT DEC 
 
-EXPEDIENT X2023000064 
 
 Codi Segur de Verificació: 74d7b4a9-2826-41e1-b3b6 SIGNATURES Origen: Administració 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 35 Identificador document original: ES_L01081000_2023_20956521 2.- Ajuntament de les Preses. 2023DECR000025 15/02/2023 Data d'impressió: 02/03/2023 16:18:41 Pàgina 1 de 2 
 
@@ -835,7 +821,6 @@ Cap
 
 DOCUMENT DEC 
 
-EXPEDIENT X2023000064 
 
 Codi Segur de Verificació: 74d7b4a9-2826-41e1-b3b6 SIGNATURES Origen: Administració 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 35 Identificador document original: ES_L01081000_2023_20956521 2.- Ajuntament de les Preses. 2023DECR000025 15/02/2023 Data d'impressió: 02/03/2023 16:18:41 Pàgina 2 de 2 
 
@@ -846,7 +831,6 @@ Pere Vila Frigola Alcalde.
 
 DOCUMENT DEC Codi Segur de Verificació: 5a7d782f-1794-46d1-a63e <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20956536 Data d'impressió: 02/03/2023 16:18 54 Pàgina 1 de 2 
 
-EXPEDIENT X2023000067 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 35 2.- Ajuntament de les Preses. 2023DECR000024 15/02/2023 
 
@@ -889,7 +873,6 @@ Cap
 
 DOCUMENT DEC Codi Segur de Verificació: 5a7d782f-1794-46d1-a63e <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20956536 Data d'impressió: 02/03/2023 16:18 54 Pàgina 2 de 2 
 
-EXPEDIENT X2023000067 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 35 2.- Ajuntament de les Preses. 2023DECR000024 15/02/2023 
 
@@ -900,7 +883,6 @@ Pere Vila Frigola Alcalde.
 
 <!-- pàgina 24 -->
 
-EXPEDIENT X2023000065 
 
 DOCUMENT ÒRGAN DEC RECURSOS HUMANS Codi Segur de Verificació: 726766a7-97a7-4c2e-aebf SIGNATURES Origen: Administració 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 35 Identificador document original: ES_L01081000_2023_20956885 2.- Ajuntament de les Preses. 2023DECR000023 15/02/2023 Data d'impressió: 02/03/2023 16:18:43 Pàgina 1 de 2 
 
@@ -939,7 +921,6 @@ Cap
 
 DOCUMENT DEC 
 
-EXPEDIENT X2023000065 
 
 Codi Segur de Verificació: 726766a7-97a7-4c2e-aebf SIGNATURES Origen: Administració 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 35 Identificador document original: ES_L01081000_2023_20956885 2.- Ajuntament de les Preses. 2023DECR000023 15/02/2023 Data d'impressió: 02/03/2023 16:18:43 Pàgina 2 de 2 
 
@@ -954,7 +935,6 @@ Pere Vila Frigola Alcalde.
 
 DOCUMENT DEC 
 
-EXPEDIENT X2023000066 
 
 Codi Segur de Verificació: d3240492-e779-4346-b555 SIGNATURES Origen: Administració 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 35 Identificador document original: ES_L01081000_2023_20956911 2.- Ajuntament de les Preses. 2023DECR000022 15/02/2023 Data d'impressió: 02/03/2023 16:18 56 Pàgina 1 de 2 
 
@@ -993,7 +973,6 @@ Cap
 
 DOCUMENT DEC 
 
-EXPEDIENT X2023000066 
 
 Codi Segur de Verificació: d3240492-e779-4346-b555 SIGNATURES Origen: Administració 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 35 Identificador document original: ES_L01081000_2023_20956911 2.- Ajuntament de les Preses. 2023DECR000022 15/02/2023 Data d'impressió: 02/03/2023 16:18 56 Pàgina 2 de 2 
 
@@ -1008,7 +987,6 @@ Pere Vila Frigola Alcalde.
 
 DOCUMENT DEC Codi Segur de Verificació: 312f8480-833e-4a22-848e <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20956940 Data d'impressió: 02/03/2023 16:18:44 Pàgina 1 de 2 
 
-EXPEDIENT X2023000061 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 35 2.- Ajuntament de les Preses. 2023DECR000021 15/02/2023 
 
@@ -1049,7 +1027,6 @@ Cap
 
 DOCUMENT DEC Codi Segur de Verificació: 312f8480-833e-4a22-848e <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20956940 Data d'impressió: 02/03/2023 16:18:44 Pàgina 2 de 2 
 
-EXPEDIENT X2023000061 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 35 2.- Ajuntament de les Preses. 2023DECR000021 15/02/2023 
 
@@ -1060,7 +1037,6 @@ Pere Vila Frigola Alcalde.
 
 DOCUMENT DEC Codi Segur de Verificació: 841d8143-beee-45e1-a88a Origen: Administració Identificador document original: ES_L01081000_2023_20957005 Data d'impressió: 02/03/2023 16:18 58 Pàgina 1 de 2 
 
-EXPEDIENT X2023000055 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 35 2.- Ajuntament de les Preses. 2023DECR000020 15/02/2023 
 
@@ -1099,7 +1075,6 @@ Olga Almor Arias xx.xx2.526-E Glòria Fuentes Guillament 4x.xxx.615-A Susana Sas
 
 DOCUMENT DEC 
 
-EXPEDIENT X2023000055 
 
 Codi Segur de Verificació: 841d8143-beee-45e1-a88a SIGNATURES Origen: Administració 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 35 Identificador document original: ES_L01081000_2023_20957005 2.- Ajuntament de les Preses. 2023DECR000020 15/02/2023 Data d'impressió: 02/03/2023 16:18 58 Pàgina 2 de 2 
 
@@ -1112,7 +1087,6 @@ Pere Vila Frigola Alcalde.
 
 DOCUMENT DEC Codi Segur de Verificació: a7d09f5e-6408-4c63-94fa <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20957034 Data d'impressió: 02/03/2023 16:18:46 Pàgina 1 de 2 
 
-EXPEDIENT X2023000056 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 35 2.- Ajuntament de les Preses. 2023DECR000019 15/02/2023 
 
@@ -1145,7 +1119,6 @@ D'acord amb aquests antecedents,
 
 DOCUMENT DEC Codi Segur de Verificació: a7d09f5e-6408-4c63-94fa <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20957034 Data d'impressió: 02/03/2023 16:18:46 Pàgina 2 de 2 
 
-EXPEDIENT X2023000056 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 35 2.- Ajuntament de les Preses. 2023DECR000019 15/02/2023 
 
@@ -1160,7 +1133,6 @@ Pere Vila Frigola Alcalde.
 
 DOCUMENT DEC Codi Segur de Verificació: 9f27b4a7-755f-4cec-8f35 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20957062 Data d'impressió: 02/03/2023 16:19 00 Pàgina 1 de 2 
 
-EXPEDIENT X2023000060 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 34 2.- Ajuntament de les Preses. 2023DECR000018 15/02/2023 
 
@@ -1195,7 +1167,6 @@ D'acord amb aquests antecedents,
 
 DOCUMENT DEC Codi Segur de Verificació: 9f27b4a7-755f-4cec-8f35 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20957062 Data d'impressió: 02/03/2023 16:19 00 Pàgina 2 de 2 
 
-EXPEDIENT X2023000060 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 34 2.- Ajuntament de les Preses. 2023DECR000018 15/02/2023 
 
@@ -1208,7 +1179,6 @@ Pere Vila Frigola Alcalde.
 
 <!-- pàgina 36 -->
 
-EXPEDIENT X2023000058 
 
 DOCUMENT ÒRGAN DEC RECURSOS HUMANS Codi Segur de Verificació: 5c78867c-8f0d-4b9c-bfaf SIGNATURES Origen: Administració 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 34 Identificador document original: ES_L01081000_2023_20957099 2.- Ajuntament de les Preses. 2023DECR000017 15/02/2023 Data d'impressió: 02/03/2023 16:18:48 Pàgina 1 de 2 
 
@@ -1247,7 +1217,6 @@ Cap
 
 DOCUMENT DEC 
 
-EXPEDIENT X2023000058 
 
 Codi Segur de Verificació: 5c78867c-8f0d-4b9c-bfaf Origen: Administració Identificador document original: ES_L01081000_2023_20957099 Data d'impressió: 02/03/2023 16:18:48 Pàgina 2 de 2 
 
@@ -1262,7 +1231,6 @@ Pere Vila Frigola Alcalde.
 
 DOCUMENT DEC Codi Segur de Verificació: c0bec208-a70e-43b3-af84 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20957297 Data d'impressió: 02/03/2023 16:19 02 Pàgina 1 de 2 
 
-EXPEDIENT X2023000062 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 34 2.- Ajuntament de les Preses. 2023DECR000016 15/02/2023 
 
@@ -1291,7 +1259,6 @@ D'acord amb aquests antecedents,
 
 DOCUMENT DEC Codi Segur de Verificació: c0bec208-a70e-43b3-af84 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20957297 Data d'impressió: 02/03/2023 16:19 02 Pàgina 2 de 2 
 
-EXPEDIENT X2023000062 
 
 - ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 34 2.- Ajuntament de les Preses. 2023DECR000016 15/02/2023 
 
@@ -1306,7 +1273,6 @@ EXPEDIENT X2023000062
 
 DOCUMENT DEC Codi Segur de Verificació: 4b83004b-5c39-4b48-ac68 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20960715 Data d'impressió: 02/03/2023 16:18 50 Pàgina 1 de 2 
 
-EXPEDIENT X2023000063 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 34 2.- Ajuntament de les Preses. 2023DECR000015 15/02/2023 
 
@@ -1337,7 +1303,6 @@ Lourdes Terradellas Redón xx.xx5.187-R Bases Generals (article. 6.2.h) Eva de l
 
 DOCUMENT DEC Codi Segur de Verificació: 4b83004b-5c39-4b48-ac68 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20960715 Data d'impressió: 02/03/2023 16:18 50 Pàgina 2 de 2 
 
-EXPEDIENT X2023000063 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 15/02/2023 12 34 2.- Ajuntament de les Preses. 2023DECR000015 15/02/2023 
 
@@ -1478,7 +1443,6 @@ AJUNTAMENT DE LES PRESES
 
 DOCUMENT DEC Codi Segur de Verificació: 3847852a-4acd-4508-b186 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20943841 Data d'impressió: 02/03/2023 16:18 52 Pàgina 1 de 2 
 
-EXPEDIENT X2023000057 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 14/02/2023 11:16 2.- Ajuntament de les Preses. 2023DECR000013 14/02/2023 
 
@@ -1517,7 +1481,6 @@ Cap
 
 DOCUMENT DEC Codi Segur de Verificació: 3847852a-4acd-4508-b186 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20943841 Data d'impressió: 02/03/2023 16:18 52 Pàgina 2 de 2 
 
-EXPEDIENT X2023000057 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 14/02/2023 11:16 2.- Ajuntament de les Preses. 2023DECR000013 14/02/2023 
 
@@ -1528,7 +1491,6 @@ EXPEDIENT X2023000057
 
 DOCUMENT DEC Codi Segur de Verificació: 658f663c-7af0-4282-aecf <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20944041 Data d'impressió: 02/03/2023 16:19 06 Pàgina 1 de 2 
 
-EXPEDIENT X2023000073 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 14/02/2023 11:16 2.- Ajuntament de les Preses. 2023DECR000012 14/02/2023 
 
@@ -1567,7 +1529,6 @@ D'acord amb aquests antecedents,
 
 DOCUMENT DEC Codi Segur de Verificació: 658f663c-7af0-4282-aecf <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20944041 Data d'impressió: 02/03/2023 16:19 06 Pàgina 2 de 2 
 
-EXPEDIENT X2023000073 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 14/02/2023 11:16 2.- Ajuntament de les Preses. 2023DECR000012 14/02/2023 
 
@@ -1578,7 +1539,6 @@ EXPEDIENT X2023000073
 
 DOCUMENT DEC Codi Segur de Verificació: 1593fa73-44a5-4b4d-b9fc <mark>-</mark> Origen: Ciutadà Identificador document original: ES_L01081000_2023_20884931 Data d'impressió: 02/03/2023 16:18 54 Pàgina 1 de 1 
 
-EXPEDIENT X2023000216 
 
 ÒRGAN JOVENTUT SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 09/02/2023 10 53 2.- Ajuntament de les Preses. 2023DECR000011 09/02/2023 
 
@@ -1613,7 +1573,6 @@ Pere Vila Frigola Alcalde
 
 DOCUMENT DEC Codi Segur de Verificació: f44628d8-a5f4-4499-88de <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20817282 Data d'impressió: 02/03/2023 16:19 08 Pàgina 1 de 1 
 
-EXPEDIENT X2023000135 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 03/02/2023 09 53 2.- Ajuntament de les Preses. 2023DECR000010 03/02/2023 
 
@@ -1725,7 +1684,6 @@ dE
 
 DOCUMENT DEC Codi Segur de Verificació: 56bedad4-59ae-4cef-ac1a <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20803084 Data d'impressió: 02/03/2023 16:19 09 Pàgina 2 de 2 
 
-EXPEDIENT X2022000673 
 
 ÒRGAN OFIC NA ATENCIÓ CIUTADANA SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 02/02/2023 12 38 2.- Ajuntament de les Preses. 2023DECR000009 02/02/2023 
 
@@ -1740,7 +1698,6 @@ Signat electrònicament,
 
 DOCUMENT DEC Codi Segur de Verificació: 5198c781-7adc-4198-ad40 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2023_20781837 Data d'impressió: 02/03/2023 16:18 57 Pàgina 1 de 1 
 
-EXPEDIENT X2023000141 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 02/02/2023 09 56 2.- Ajuntament de les Preses. 2023DECR000008 02/02/2023 
 

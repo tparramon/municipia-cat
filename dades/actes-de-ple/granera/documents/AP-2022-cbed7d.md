@@ -72,9 +72,7 @@ www.granera.cat
 
 ÒRGAN ALCALDIA 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 Codi Segur de Verificació: 26cf13c5-410f-4ed5-9c11-069125fe9453 Origen: Administració Identificador document original: ES_L01081000_2022_13337835 Data d'impressió: 21/02/2023 10:54:35 Pàgina 2 de 55 
 
@@ -119,11 +117,8 @@ Resultat:  Aprovat per unanimitat
 
 <!-- pàgina 3 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -168,11 +163,8 @@ www.granera.cat
 
 <!-- pàgina 4 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -215,9 +207,7 @@ Moià, a la data de signatura del present conveni
 
 ÒRGAN ALCALDIA 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 Codi Segur de Verificació: 26cf13c5-410f-4ed5-9c11-069125fe9453 Origen: Administració Identificador document original: ES_L01081000_2022_13337835 Data d'impressió: 21/02/2023 10:54:35 Pàgina 5 de 55 
 
@@ -250,13 +240,10 @@ www.granera.cat
 
 <!-- pàgina 6 -->
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 26cf13c5-410f-4ed5-9c11-069125fe9453 Origen: Administració Identificador document original: ES_L01081000_2022_13337835 Data d'impressió: 21/02/2023 10:54:35 Pàgina 6 de 55 
 
@@ -283,11 +270,8 @@ www.granera.cat
 
 <!-- pàgina 7 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -328,13 +312,10 @@ S’estableixen tres tipologies de fitxes:
 
 <!-- pàgina 8 -->
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 26cf13c5-410f-4ed5-9c11-069125fe9453 Origen: Administració Identificador document original: ES_L01081000_2022_13337835 Data d'impressió: 21/02/2023 10:54:35 Pàgina 8 de 55 
 
@@ -409,11 +390,8 @@ Fitxa 100 – Serveis i ajuts econòmics als Ajuntaments per garantir l’accés
 
 <!-- pàgina 9 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -450,11 +428,8 @@ G R A N E R A
 
 <!-- pàgina 10 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -495,13 +470,10 @@ L’Ajuntament es compromet a complir les obligacions següents:
 
 <!-- pàgina 11 -->
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 26cf13c5-410f-4ed5-9c11-069125fe9453 Origen: Administració Identificador document original: ES_L01081000_2022_13337835 Data d'impressió: 21/02/2023 10:54:35 Pàgina 11 de 55 
 
@@ -544,11 +516,8 @@ www.granera.cat
 
 <!-- pàgina 12 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -595,13 +564,10 @@ www.granera.cat
 
 <!-- pàgina 13 -->
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 26cf13c5-410f-4ed5-9c11-069125fe9453 Origen: Administració Identificador document original: ES_L01081000_2022_13337835 Data d'impressió: 21/02/2023 10:54:35 Pàgina 13 de 55 
 
@@ -636,11 +602,8 @@ www.granera.cat
 
 <!-- pàgina 14 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -671,11 +634,8 @@ També es farà seguiment de l’execució de les accions amb les Comissions tè
 
 <!-- pàgina 15 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -726,13 +686,10 @@ La vigència d’aquest conveni entrarà en vigor a partir de l’endemà de l�
 
 <!-- pàgina 16 -->
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 26cf13c5-410f-4ed5-9c11-069125fe9453 Origen: Administració Identificador document original: ES_L01081000_2022_13337835 Data d'impressió: 21/02/2023 10:54:35 Pàgina 16 de 55 
 
@@ -773,11 +730,8 @@ L’agenda 2030 és el nou full de ruta per avançar cap a desenvolupament soste
 
 <!-- pàgina 17 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -843,11 +797,8 @@ G R A N E R A
 
 <!-- pàgina 18 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -908,11 +859,8 @@ D E G R A N E R A
 
 <!-- pàgina 19 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -975,11 +923,8 @@ D E G R A N E R A
 
 <!-- pàgina 20 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -1032,11 +977,8 @@ www.granera.cat
 
 <!-- pàgina 21 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -1079,11 +1021,8 @@ www.granera.cat
 
 <!-- pàgina 22 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -1124,11 +1063,8 @@ La justificació econòmica del personal de serveis socials es farà mitjançant
 
 <!-- pàgina 23 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -1165,11 +1101,8 @@ La justificació tècnica haurà d’incloure els següents indicadors:
 
 <!-- pàgina 24 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -1206,11 +1139,8 @@ www.granera.cat
 
 <!-- pàgina 25 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -1247,11 +1177,8 @@ L’aportació de la Generalitat de Catalunya és del 66% del cost dels EBAS seg
 
 <!-- pàgina 26 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -1290,13 +1217,10 @@ www.granera.cat
 
 <!-- pàgina 27 -->
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 26cf13c5-410f-4ed5-9c11-069125fe9453 Origen: Administració Identificador document original: ES_L01081000_2022_13337835 Data d'impressió: 21/02/2023 10:54:35 Pàgina 27 de 55 
 
@@ -1325,13 +1249,10 @@ www.granera.cat
 
 <!-- pàgina 28 -->
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 26cf13c5-410f-4ed5-9c11-069125fe9453 Origen: Administració Identificador document original: ES_L01081000_2022_13337835 Data d'impressió: 21/02/2023 10:54:35 Pàgina 28 de 55 
 
@@ -1370,13 +1291,10 @@ www.granera.cat
 
 <!-- pàgina 29 -->
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 26cf13c5-410f-4ed5-9c11-069125fe9453 Origen: Administració Identificador document original: ES_L01081000_2022_13337835 Data d'impressió: 21/02/2023 10:54:35 Pàgina 29 de 55 
 
@@ -1417,11 +1335,8 @@ www.granera.cat
 
 <!-- pàgina 30 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -1462,11 +1377,8 @@ D’altra banda, el Decret 142/2010, de la Cartera de serveis socials, identific
 
 <!-- pàgina 31 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -1509,11 +1421,8 @@ www.granera.cat
 
 <!-- pàgina 32 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -1557,9 +1466,7 @@ www.granera.cat
 
 ÒRGAN ALCALDIA 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 Codi Segur de Verificació: 26cf13c5-410f-4ed5-9c11-069125fe9453 Origen: Administració Identificador document original: ES_L01081000_2022_13337835 Data d'impressió: 21/02/2023 10:54:35 Pàgina 33 de 55 
 
@@ -1592,13 +1499,10 @@ El càlcul del finançament es fa a partir dels supòsits següents:
 
 <!-- pàgina 34 -->
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 26cf13c5-410f-4ed5-9c11-069125fe9453 Origen: Administració Identificador document original: ES_L01081000_2022_13337835 Data d'impressió: 21/02/2023 10:54:35 Pàgina 34 de 55 
 
@@ -1639,11 +1543,8 @@ www.granera.cat
 
 <!-- pàgina 35 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -1685,11 +1586,8 @@ www.granera.cat
 
 <!-- pàgina 36 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -1722,11 +1620,8 @@ Cal assenyalar que un mateix usuari no pot ser objecte de finançament simultàn
 
 <!-- pàgina 37 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -1769,11 +1664,8 @@ L’ens local ha de certificar el nombre de persones participants i el nombre d�
 
 <!-- pàgina 38 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -1814,9 +1706,7 @@ A partir de l’any 2023 s’implementarà aquest nou servei complementari amb l
 
 ÒRGAN ALCALDIA 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 Codi Segur de Verificació: 26cf13c5-410f-4ed5-9c11-069125fe9453 Origen: Administració Identificador document original: ES_L01081000_2022_13337835 Data d'impressió: 21/02/2023 10:54:35 Pàgina 39 de 55 
 
@@ -1846,11 +1736,8 @@ La Llei 12/2007, d’11 d’octubre, de serveis socials, estableix, entre d’al
 
 <!-- pàgina 40 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -1895,11 +1782,8 @@ www.granera.cat
 
 <!-- pàgina 41 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -1948,11 +1832,8 @@ www.granera.cat
 
 <!-- pàgina 42 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -1995,11 +1876,8 @@ Segons la Llei, les administracions públiques han de preveure la formació nece
 
 <!-- pàgina 43 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -2052,9 +1930,7 @@ www.granera.cat
 
 ÒRGAN ALCALDIA 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 Codi Segur de Verificació: 26cf13c5-410f-4ed5-9c11-069125fe9453 Origen: Administració Identificador document original: ES_L01081000_2022_13337835 Data d'impressió: 21/02/2023 10:54:35 Pàgina 44 de 55 
 
@@ -2087,11 +1963,8 @@ Generalitat finança el 90% del cost per la contractació d'activitats amb un m�
 
 <!-- pàgina 45 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -2130,11 +2003,8 @@ www.granera.cat
 
 <!-- pàgina 46 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -2177,11 +2047,8 @@ www.granera.cat
 
 <!-- pàgina 47 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -2230,11 +2097,8 @@ www.granera.cat
 
 <!-- pàgina 48 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -2270,11 +2134,8 @@ L'any 2022 Gencat  financen el 75% del mòdul establert pel  tècnic. L'any 2023
 
 <!-- pàgina 49 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -2311,11 +2172,8 @@ www.granera.cat
 
 <!-- pàgina 50 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -2366,13 +2224,10 @@ Decret Legislatiu 2/2003, de 28 d’abril, que aprova el Text refós de la Llei 
 
 <!-- pàgina 51 -->
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 26cf13c5-410f-4ed5-9c11-069125fe9453 Origen: Administració Identificador document original: ES_L01081000_2022_13337835 Data d'impressió: 21/02/2023 10:54:35 Pàgina 51 de 55 
 
@@ -2425,11 +2280,8 @@ www.granera.cat
 
 <!-- pàgina 52 -->
 
-ÒRGAN 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
@@ -2474,9 +2326,7 @@ Import total en euros destinat els ajuts econòmics
 
 ÒRGAN ALCALDIA 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 Codi Segur de Verificació: 26cf13c5-410f-4ed5-9c11-069125fe9453 Origen: Administració Identificador document original: ES_L01081000_2022_13337835 Data d'impressió: 21/02/2023 10:54:35 Pàgina 53 de 55 
 
@@ -2499,9 +2349,7 @@ Número de reunions de coordinació i de seguiments realitzades entre els ajunta
 
 ÒRGAN ALCALDIA 
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 Codi Segur de Verificació: 26cf13c5-410f-4ed5-9c11-069125fe9453 Origen: Administració Identificador document original: ES_L01081000_2022_13337835 Data d'impressió: 21/02/2023 10:54:35 Pàgina 54 de 55 
 
@@ -2518,13 +2366,10 @@ Plaça de l’Església, s/n  –  08183 GRANERA  –  Tel . 93 866 81 52  –  
 
 <!-- pàgina 55 -->
 
-REFERÈNCIA 1032-000009-2022 
 
-DOCUMENT ACTA_PLE 
 
 ALCALDIA 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 26cf13c5-410f-4ed5-9c11-069125fe9453 Origen: Administració Identificador document original: ES_L01081000_2022_13337835 Data d'impressió: 21/02/2023 10:54:35 Pàgina 55 de 55 
 

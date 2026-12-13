@@ -87,7 +87,6 @@ Per la qual cosa, ES PROPOSA AL PLE:
 
 Li
 
-A AJUNTAMENT DE FORADADA
 
 pressupostària i sostenibilitat financera, el pla econòmic financer que aconsegueix l'estabilitat durant
 l'any en curs i el seguent, detall del qual figura a l'annex.
@@ -168,7 +167,6 @@ Regla de la despesa. En cas d'incompliment, cal indicar:
 
 hi
 
-A AJUNTAMENT DE FORADADA
 
 2. APROVAR LA SOL:LICITUD DE COMPENSACIÓ ECONÒMICA PER A CÀRRECS ELECTES
 LOCALS PER A L'ANUALITAT 2017.

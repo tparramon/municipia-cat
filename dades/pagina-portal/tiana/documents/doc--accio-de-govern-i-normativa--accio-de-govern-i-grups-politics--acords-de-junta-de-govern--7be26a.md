@@ -52,7 +52,6 @@ Restar assabentats dels assumptes de tràmit següent:
 
 <!-- pàgina 2 -->
 
-JGL150720 
 
 Proposta de resolució provisional de concessió de les subvencions del PUOSC 2020-2024 i obertura del tràmit per a al·legacions. (exp. 1605/19). 
 
@@ -80,7 +79,6 @@ Festa infantil al Parc Dr. Barraquer el dia 1 d’agost a la tarda (re2448).
 
 <!-- pàgina 3 -->
 
-JGL150720 
 
 PLASAN METAL S.L, per la col·locació de mampares de fixa a l'atenció al ciutadà a les dependències policials. (Exp. 1420/20) 
 
@@ -108,7 +106,6 @@ Condicions de la llicència:
 
 <!-- pàgina 4 -->
 
-JGL150720 
 
 - Previ a l'inici de les obres, caldrà presentar visat l'assumeix de direcció del muntatge de la bastida. 
 
@@ -140,7 +137,6 @@ Vist l’ informe de l’àrea d’educació  on es justifica la necessitat del 
 
 <!-- pàgina 5 -->
 
-JGL150720 
 
 Atès que no s’ altera el seu objecte als efectes de no sobrepassar els límits màxims de la contractació menor, s’ acorda. 
 
@@ -170,7 +166,6 @@ Atès que no s’ altera el seu objecte als efectes de no sobrepassar els límit
 
 <!-- pàgina 6 -->
 
-JGL150720 
 
 3.- Adjudicar l’ anterior contracte a MANUFACTURSA URBAN PROJECT GENERAL WORK S.L., (NIF B65924102)  per un import de 22.881,34 euros iva inclòs, segons oferta presentada. 
 

@@ -65,7 +65,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 Desenvolupament de la sessió:
 
@@ -124,7 +123,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 01/2018 /( 09/01/18 l Aprovació del Padró fiscal de la taxa pel servei de
 manteniment i conservació de les xarxes d'abastament
@@ -181,7 +179,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Segon.- Aprovar inicialment el Pressupost General d'aquest Ajuntament per l'exercici
 
@@ -233,7 +230,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 Secretaria Intervenció 1 0 24 l Parcial Ú
 
@@ -286,7 +282,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 HS
 
-Ajuntament de Baix Pallars
 
 4.1.- El Sr. Alcalde informa als membres presents del Ple de la Corporació de l'escrit
 presentat per l'Associació de Veins "Lo Pedrís", en data 19 de gener de 2018 (registre

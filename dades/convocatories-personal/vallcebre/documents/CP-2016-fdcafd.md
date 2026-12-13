@@ -63,7 +63,6 @@ El/La funcionari/a nomenat/da amb caràcter interí cessarà per qualsevol de le
 
 <!-- pàgina 2 -->
 
-Dimarts, 11 d'octubre de 2016 
 
 
 ## Desena. CONDICIONS GENERALS. 
@@ -149,7 +148,6 @@ c/ El tribunal valorarà l'assistència a seminaris, cursets i jornades en matè
 
 <!-- pàgina 4 -->
 
-Dimarts, 11 d'octubre de 2016 
 
 
 - Per cursos de durada de 20 a 39 hores: 0,20 punts. 
@@ -199,7 +197,6 @@ La documentació a valorar en la fase de concurs s'ha de presentar dins el termi
 
 <!-- pàgina 5 -->
 
-Dimarts, 11 d'octubre de 2016 
 
 
 ## Catorzena. CONSTITUCIÓ DEL TRIBUNAL. 
@@ -295,7 +292,6 @@ Segona. Règim de recursos contra les llistes definitives d'admesos i exclosos i
 
 <!-- pàgina 7 -->
 
-Dimarts, 11 d'octubre de 2016 
 
 
 Contenciós Administratiu de Barcelona, dins del termini de 2 mesos comptats a partir del dia següent a aquell en que tingui lloc la publicació d'aquest acte. 
@@ -343,7 +339,6 @@ _Continua en la pàgina següent_
 
 <!-- pàgina 8 -->
 
-Dimarts, 11 d'octubre de 2016 
 
 
 ## ANNEX I (MODEL D'INSTÀNCIA). 

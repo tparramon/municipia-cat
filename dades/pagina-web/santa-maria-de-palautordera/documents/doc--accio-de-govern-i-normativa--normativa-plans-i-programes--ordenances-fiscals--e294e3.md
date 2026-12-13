@@ -156,7 +156,6 @@ O.F. 13
 
 4. Quan no s’autoritzi l’aprofitament especial o per causes no imputables al subjecte passiu, no es pugui dur a terme el mateix , procedirà la devolució de l’import satisfet. 
 
-O.F. 13 
 
 4
 
@@ -194,7 +193,6 @@ No obstant, la no recepció del document de pagament esmentat no invalida l’ob
 
 1. Pel que respecta a les infraccions i sancions tributàries que, en relació a la taxa regulada en aquesta Ordenança, resultin procedents, s’aplicarà el que disposa la Llei General Tributària i l’Ordenança General. 
 
-O.F. 13 
 
 5
 
@@ -220,7 +218,6 @@ Aquesta Ordenança, aprovada provisionalment pel Ple en sessió celebrada en el 
 
 El secretari, Vist i Plau, L’alcalde, Jose Jiménez Muñoz Jordi Xena i Ibàñez 
 
-O.F. 13 
 
 6
 

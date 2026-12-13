@@ -48,7 +48,6 @@ Document electrònic garantit amb signatura electrònica. Podeu verificar la int
 
 <!-- pàgina 2 -->
 
-Provença, 260 08008 Barcelona Tel. 93 567 28 00 Fax 93 567 27 80 NIF Q 0801031 F 
 
 VI **.** Que les dues parts reconeixen a la Custòdia del Territori, emparada en la Llei 42/2007, de 13 de desembre, del Patrimoni Natural i la Biodiversitat, com una eina òptima per assegurar la col·laboració entre Administració, propietaris i usuaris dels terrenys vinculats als ecosistemes fluvials en la bona gestió i la protecció permanent dels valors naturals, contribuint a la consecució del bon estat ecològic de les masses d'aigua que exigeix la Directiva 2000/60/CE per la qual s’estableix un marc comunitari d’actuació a l’àmbit de la política d’aigües. 
 
@@ -69,17 +68,14 @@ Aquest conveni no suposa la cessió o atorgament de cap dret en exclusiva en el 
 El present conveni té com a àmbit geogràfic el domini públic hidraulic de la riera de Miralles al terme municipal de Santa Maria de Miralles i nuclis associats . Les parcel·les incloses són les que es detallen en aquesta taula: 
 
 
-Doc.original signat per: Samuel Reyes López 16/09/2021, Pere Argelich Pujadó 21/09/2021 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la integritat d'aquest document a l'adreça web csv.gencat.cat Original electrònic / Còpia electrònica autèntica CODI SEGUR DE VERIFICACIÓ 
 
-`*0KQ57I4BRYPUKMMJOWU3BN6SZO7MDF43*` 0KQ57I4BRYPUKMMJOWU3BN6SZO7MDF43 
 
 Data creació còpia: 21/09/2021 09:56:22 Data caducitat còpia: 21/09/2024 00:00:00 Pàgina 2 de 6
 
 <!-- pàgina 3 -->
 
-Provença, 260 08008 Barcelona Tel. 93 567 28 00 Fax 93 567 27 80 NIF Q 0801031 F 
 
 
 # **TERCERA.- Compromisos de les parts** 
@@ -107,17 +103,14 @@ El calendari anual de tasques serà estimatiu, i l'execució, total o parcial, d
 Els treballs vinculats a la Memòria presentada s’han d’executar salvant en tot cas el dret de propietat i és responsabilitat de l’Ajuntament de Santa Maria de Miralles obtenir els permisos dels propietaris del terrenys, si escau. Els treballs han de suposar cap obstacle per al corrent 
 
 
-Doc.original signat per: Samuel Reyes López 16/09/2021, Pere Argelich Pujadó 21/09/2021 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la integritat d'aquest document a l'adreça web csv.gencat.cat Original electrònic / Còpia electrònica autèntica CODI SEGUR DE VERIFICACIÓ 
 
-`*0KQ57I4BRYPUKMMJOWU3BN6SZO7MDF43*` 0KQ57I4BRYPUKMMJOWU3BN6SZO7MDF43 
 
 Data creació còpia: 21/09/2021 09:56:22 Data caducitat còpia: 21/09/2024 00:00:00 Pàgina 3 de 6
 
 <!-- pàgina 4 -->
 
-Provença, 260 08008 Barcelona Tel. 93 567 28 00 Fax 93 567 27 80 NIF Q 0801031 F 
 
 en règim d’avingudes ni poden ser causa de degradació o deteriorament de l’estat de la massa d’aigua, de l’ecosistema aquàtic, i en general, del domini públic hidràulic. 
 
@@ -144,17 +137,14 @@ Correspon a l’Ajuntament  l'execució de les actuacions indicades per a la mil
 El previst en els paràgrafs anteriors no impedirà que les parts assoleixin acords concrets per realitzar actuacions addicionals amb finançament conjunt; en aquest cas, es firmarà l'instrument jurídic adequat en el qual es preveurà el cost de l'actuació, el finançament aportat per cadascuna de les parts i, en el seu cas, per tercers. 
 
 
-Doc.original signat per: Samuel Reyes López 16/09/2021, Pere Argelich Pujadó 21/09/2021 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la integritat d'aquest document a l'adreça web csv.gencat.cat Original electrònic / Còpia electrònica autèntica CODI SEGUR DE VERIFICACIÓ 
 
-`*0KQ57I4BRYPUKMMJOWU3BN6SZO7MDF43*` 0KQ57I4BRYPUKMMJOWU3BN6SZO7MDF43 
 
 Data creació còpia: 21/09/2021 09:56:22 Data caducitat còpia: 21/09/2024 00:00:00 Pàgina 4 de 6
 
 <!-- pàgina 5 -->
 
-Provença, 260 08008 Barcelona Tel. 93 567 28 00 Fax 93 567 27 80 NIF Q 0801031 F 
 
 Així mateix per a les actuacions realitzades en el marc d'aquest conveni que una i  l’altra part considerin adequat executar, es podrà buscar el finançament necessari tant amb fons propis com per la participació d'altres institucions o entitats, sempre sota el consens i aprovació per ambdues parts. 
 
@@ -189,15 +179,12 @@ El present Conveni té naturalesa administrativa i en la seva interpretació i d
 El Conveni es publicarà en el DOGC, al web del Registre de convenis de col·laboració i cooperació de la Generalitat i al web de l’Agència Catalana de l’Aigua 
 
 
-Doc.original signat per: Samuel Reyes López 16/09/2021, Pere Argelich Pujadó 21/09/2021 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la integritat d'aquest document a l'adreça web csv.gencat.cat Data creació còpia: Original electrònic / Còpia electrònica autèntica 21/09/2021 09:56:22 CODI SEGUR DE VERIFICACIÓ Data caducitat còpia: 21/09/2024 00:00:00 `*0KQ57I4BRYPUKMMJOWU3BN6SZO7MDF43*` Pàgina 5 de 6 
 
-`*0KQ57I4BRYPUKMMJOWU3BN6SZO7MDF43*` 0KQ57I4BRYPUKMMJOWU3BN6SZO7MDF43
 
 <!-- pàgina 6 -->
 
-Provença, 260 08008 Barcelona Tel. 93 567 28 00 Fax 93 567 27 80 NIF Q 0801031 F 
 
 Sr. Pere Argelich Pujadó 
 
@@ -208,6 +195,5 @@ Sr. Samuel Reyes Lopez
 Director de l’Agència Catalana de l’Aigua 
 
 
-Doc.original signat per: Samuel Reyes López 16/09/2021, Pere Argelich Pujadó 21/09/2021 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la integritat d'aquest document a l'adreça web csv.gencat.cat Data creació còpia: Original electrònic / Còpia electrònica autèntica 21/09/2021 09:56:22 CODI SEGUR DE VERIFICACIÓ Data caducitat còpia: 21/09/2024 00:00:00 `*0KQ57I4BRYPUKMMJOWU3BN6SZO7MDF43*` Pàgina 6 de 6 0KQ57I4BRYPUKMMJOWU3BN6SZO7MDF43

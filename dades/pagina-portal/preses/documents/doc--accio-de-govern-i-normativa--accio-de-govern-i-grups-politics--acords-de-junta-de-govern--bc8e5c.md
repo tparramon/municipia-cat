@@ -56,7 +56,6 @@ Página **1** de **20**
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 9. Proposta d'aprovació d'una liquidació d'un trimestre d'escombraries, de l'habitatge ubicat al C. dels Teixos, [...], a nom de la Sra. JLC. 
 
@@ -84,11 +83,9 @@ L’Alcalde comenta el despatx oficial, d’acord amb el llistat d’assentament
 
 Assentament núm. 1-2017-001925-1 de 14 de setembre – Es rep, provinent de la Delegació del Govern a Catalunya, còpia de la resolució dictada pel Ple del Tribunal Constitucional amb data 7/09/2017, per la qual s’admet a tràmit la impugnació presentada per l’Advocat de l’Estat, en nom i representació del Gobierno de España, contra el Decret 140/2017, de 7 de setembre, de la Generalitat de Catalunya, de normes complementàries per a la celebració del referèndum d’autodeterminació. Amb l’admissió a tràmit queda suspès el Decret impugnat. Aquesta resolució conté un requeriment dirigit als alcaldes de tots el municipis de Catalunya advertint-los del seu deure d’impedir o paralitzar qualsevol iniciativa que suposi ignorar o eludir la suspensió acordada. En particular, que s’abstinguin d’iniciar, tramitar, informar o dictar, en l’àmbit de les seves respectives competències, qualsevol acord o actuació que permeti la preparació i/o la celebració del referèndum sobre l’autodeterminació de Catalunya regulat en el Decret objecte d’impugnació, apercebent-los de les eventuals responsabilitats, inclosa la penal, en les que poden incórrer pel supòsit de no atendre el requeriment. 
 
-Página **2** de **20**
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 Assentament núm. 1-2017-001928-1 de 14 de setembre -  Es rep, provinent del Ministeri de la Presidència i Administracions Públiques, carta dirigida al Secretariinterventor de la corporació indicant que la havent-se consumat la convocatòria d’un referèndum per al dia 1 d’octubre, la mateixa és contrària a la Constitució espanyola, a l’estatut d’autonomia de Catalunya i a reiterats pronunciaments del tribunal constitucional. Informa que la Generalitat ha requerit els ajuntaments perquè coadjuvin a la consecució d’un procés inconstitucional, mitjançant la posada a disposició de locals municipals com a centres de votació.  Demana respecte al marc constitucional i estatutari, així com a les resolucions del Tribunal Constitucional i no atendre la petició formulada per la Generalitat. 
 
@@ -108,11 +105,9 @@ Vist que per motius d’urgència l’Alcaldia va aprovar els decrets que es rel
 
 - **_Decret d'Alcaldia núm. 27/2017, de data 20 de juliol de 2017_** : Llicència d'activitat extraordinària per a la celebració d'una actuació musical al pati de Ca les Monges. 
 
-Página **3** de **20**
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 - **_Decret d'Alcaldia núm. 28/2017, de data 26 de juliol de 2017_** : Decret d'autorització d'ocupació de via pública al Pati de Ca les Monges 
 
@@ -142,11 +137,9 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 
 
 - **_Decret d'Alcaldia núm. 41/2017, de data 10 d’agost de 2017_** : Decret d’autorització d'ampliació de l'horari de tancament del bar restaurant de la 
 
-Página **4** de **20**
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 piscina municipal del 21 al 27 d'agost de 2017 coincidint amb la celebració del Festival ÉSDANSA. 
 
@@ -176,11 +169,9 @@ _Segon.-_ Donar compte dels present acord davant el Ple de la Corporació.
 
 Vista la relació de despeses (exp. núm. 28/2017) que es detallen a la relació comptable. 
 
-Página **5** de **20**
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 Vist que les factures han estat conformades pel personal i/o regidors/es, autoritzades pels regidors/es i conformades pel regidor d’Hisenda. 
 
@@ -208,11 +199,9 @@ Habitatge format per planta semi-soterrani i planta baixa. La planta semi-soterr
 
 Habitatge format per planta baixa i planta primera. La planta baixa està formada per cuina-menjador, sala d’estar, bany, traster i escales d’accés a la planta primera. La planta primera està formada per tres habitacions i un bany.També hi consta un garatge 
 
-Página **6** de **20**
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 adossat semi-soterrat a la façana nord-oest de l’habitatge. De superfície construïda 163,15 m2 i útil de 127,10 m2. 
 
@@ -236,11 +225,9 @@ Consta informe favorable emès pel secretari municipal amb data 15/09/2017 del q
 
 De la documentació que integra l'expedient s'infereix que l'actuació projectada és correcta i ajustada a dret per tal com s'adequa plenament a les prescripcions i requisits exigits per  les vigents Normes Subsidiàries de Planejament de les Preses, aprovades definitivament per la Comissió Territorial d’Urbanisme de Girona en data 4 de desembre de 2002 (i Text refós aprovat pel Ple municipal en data 29 d’abril de 2003 i 
 
-Página **7** de **20**
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004, al Pla Especial urbanístic del catàleg i masies rurals del municipi de les Preses i a les disposicions del Text Refós i el Reglament de la Llei d’urbanisme. 
 
@@ -281,11 +268,9 @@ Habitatge format per planta semi-soterrani i planta baixa. La planta semi-soterr
 
 #### **SUPERFÍCIE CONSTRUÏDA** 
 
-Página **8** de **20**
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 |**ENTITAT 1**|**Coeficient departicipació:**|**50,00**|**%**|||
 |---|---|---|---|---|---|
@@ -335,11 +320,9 @@ Habitatge format per planta baixa i planta primera. La planta baixa està formad
 |||**Total**|**120,13**|**m²**|
 
 
-Página **9** de **20**
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 ##### **Total ENTITAT 2** 
 
@@ -367,11 +350,9 @@ Amb data 12 de setembre de 2017 l’arquitecte tècnic municipal ha emès inform
 
 El secretari municipal ha emès informe favorable en data 07/08/2017. 
 
-Página **10** de **20**
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 De la documentació que integra l'expedient s'infereix que l'actuació projectada és correcta i ajustada a dret per tal com s'adequa plenament a les prescripcions i requisits exigits per les vigents Normes Subsidiàries de Planejament de les Preses, aprovades definitivament per la Comissió Territorial d’Urbanisme de Girona en data 4 de desembre de 2002 (i Text refós aprovat pel Ple municipal en data 29 d’abril de 2003 i aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004. 
 
@@ -395,11 +376,9 @@ Cinquè _.-_ Advertir a la interessada que si en el transcurs d’algun dels dos
 
 Sisè.- Les condicions particulars d’aquesta llicència d’obres són les següents: 
 
-Página **11** de **20**
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 ### **1ª) Caldrà dipositar un aval de 693,44 € en concepte de garantia per a la correcte gestió dels residus d’obra.** 
 
@@ -429,11 +408,9 @@ sempre que l’interessat ho sol·liciti abans de finir el termini que es troba 
 
 **10** - Quan per causes imperioses de l’obra emparada per la present llicència s’hagi d’ **ocupar la via pública** , amb materials, grues, bastides, contenidors, instal·lacions, etc.... així com interrompre la normal circulació pel carrer o vorera, s’haurà de sol·licitar el corresponent permís, quedant el contractista sotmès a la legislació 
 
-Página **12** de **20**
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 vigent en la matèria i a les ordres que en aquest sentit li transmeti l’Agutzil Municipal. 
 
@@ -465,11 +442,9 @@ Mitjançant instància amb registre d’entrada núm. 1-2017-001919-1 de data 12
 
 Com a antecedents a tenir en compte, els següents: 
 
-Página **13** de **20**
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 Amb data 31 d’agost de 2017 es signa entre l’Ajuntament de les Preses i la Sra. JCJ el contracte en virtut del qual es concedeix a aquesta última una concessió administrativa per a l’explotació del servei del centre de formació de cuina tradicional de la Garrotxa i del restaurant l’Òliba. 
 
@@ -493,11 +468,9 @@ Segon – Comunicar el present acord a la Sra. JCJ, NIF 46.673[...], i al BANC P
 
 Vist que l’Ajuntament de les Preses va signar en data 1 de febrer de 2016 un conveni amb l’Agència de l’Habitatge de Catalunya, que té per objecte impulsar les polítiques socials municipals per a col·lectius amb risc d’exclusió social i en virtut del qual l’Ajuntament, gestiona l’habitatge de titularitat pública, ubicat al carrer dels Teixos,[...] de les Preses (de 69,87 m2). 
 
-Página **14** de **20**
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 Vist que des del Consorci d’Acció Social de la Garrotxa s’ha emès informe relatiu a la Sra. JLC en el qual després de valorar la seva situació socio-familiar es valora positivament que la Sra. JLC i la seva filla menor d’edat pugin viure en un pis a soles i es proposa que es tingui en compte la possibilitat que puguin optar a un pis a les Preses en el menor temps possible. 
 
@@ -527,11 +500,9 @@ _Segon.-_ Comunicar a les interessades que la taxa anual de conservació del Cem
 
 Alhora podrà **<u>abonar l’import de 5,40 euros corresponent a l’expedició d’un nou títol funerari, el qual la interessada podrà passar a recollir per l’Àrea de Recaptació municipal de l’Ajuntament</u>** <u>. Podeu fer efectiu aquest import</u> presencialment davant de l’Ajuntament de les Preses. 
 
-Página **15** de **20**
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 _Tercer_ .- Aprovar la liquidació de la corresponent taxa de canvi de titularitat de la concessió sobre el nínxol número 101 i comunicar-ho a l’Àrea de Recaptació per a fer les modificacions oportunes al Padró fiscal d’Arbitris per l’any 2018. 
 
@@ -565,11 +536,9 @@ I d’una altra part:
 
 #### **CONVENEN** 
 
-Página **16** de **20**
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 **Primer.-** Que  es compromet a realitzar durant l’any 2017, tota una sèrie d’activitats relacionades amb el lleure al municipi de les Preses. 
 
@@ -608,11 +577,9 @@ _Quart.-_ Comunicar aquest acord al Grup d’Esplai el Sol.
 
 ### **12. Propostes urgents** 
 
-Página **17** de **20**
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 Prèvia declaració d’urgència proposada per la Presidència i aprovada per unanimitat dels assistents, i de conformitat amb els articles 103.3 del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, i l’article 82.3 del ROF, es tracten les propostes següents: 
 
@@ -670,11 +637,9 @@ Segon - La presentació de la sol·licitud no pressuposarà l'autorització de l
 
 ### **12.2. Proposta d'aprovació d'una liquidació d'un trimestre de recollida de residus industrials, un contenidor cada 15 dies, de l'empresa INGENERUM SL ubicada al carrer Marboleny, 2 de les Preses.** 
 
-Página **18** de **20**
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 Vista la instància presentada en data 5 de setembre de 2017, (REN núm. 1-2017001892-1), on INGÈNERUM SL, sol·licita la connexió del servei de recollida de deixalles municipals, de l’activitat ubicada CR MARBOLENY, 2. 
 
@@ -700,11 +665,9 @@ Mitjançant instància amb registre d’entrada núm. 1-2016-001286-1 de data 04
 
 L’arquitecte tècnic municipal ha informat amb data 14 de setembre de 2017 que les obres referides, consistents en l’ampliació de l’enllumenat en tres punts de llum tipus farola, juntament amb el seu corresponent cablejat i conexionat a la xarxa d’enllumenat 
 
-Página **19** de **20**
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/15, de data 20/09/2017 19:30:00_ 
 
 existent al camí de Can Central, es troben acabades, segons les especificacions del projecte i es troben en correcte estat de funcionament. 
 
@@ -736,5 +699,4 @@ Vist i plau En dono fe L’ALCALDE SECRETARIA INTERVENCIÓ Pere Vila Frigola Raf
 
 Les Preses, data de la signatura electrònica. 
 
-Página **20** de **20**
 

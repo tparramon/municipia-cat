@@ -54,7 +54,6 @@ Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@els
 
 2. Quan per la utilització privativa o l’aprofitament especial a què es refereix l’apartat anterior, el subjecte passiu hagi d’utilitzar xarxes alienes, la base imposable de la taxa estarà constituïda per la xifra d’ingressos bruts obtinguts anualment en el terme municipal, amb l’especialitat assenyalada a l’article 2, apartat 5, minorada en les quantitats que hagi d’abonar al propietari de la xarxa per l’ús d’aquesta. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 3 -->
 
@@ -88,7 +87,6 @@ d) Els treballs realitzats per l’empresa o entitat en relació a l’immobilit
 
 a) Les partides incobrables i els saldos de dubtós cobrament determinats de conformitat amb el que disposa la normativa reguladora de l’Impost de Societats. b) Les partides corresponents a imports facturats indegudament per error i que hagin estat objecte d’anul·lació o rectificació. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 4 -->
 
@@ -116,7 +114,6 @@ c) En aquells supòsits en els quals la utilització o l’aprofitament no reque
 
 1. Els subjectes passius de la taxa han de presentar abans del 30 d’abril de cada any la declaració corresponent a l’import dels ingressos bruts facturats en l’exercici anterior. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 5 -->
 
@@ -140,7 +137,6 @@ La quantia total dels ingressos declarats pels subministraments als que es refer
 
 # **Article 11. Gestió per delegació** 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 6 -->
 
@@ -164,7 +160,6 @@ Els preceptes de la present Ordenança fiscal que, per raons sistemàtiques repr
 
 Aquesta Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació en sessió realitzada el 4 d’octubre de 2004, començarà a regir el dia 1 de gener de 2005, i continuarà vigent mentre no s’acordi la seva modificació o derogació. En cas de modificació parcial, els articles no modificats, regiran vigents. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 7 -->
 
@@ -176,5 +171,4 @@ BOP DE TARRAGONA – Núm. 213 Dimarts, 14 - 9 - 2004 BOP DE TARRAGONA – Núm.
 
 Aquesta Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació en sessió realitzada 18 de gener de 2018, començarà a regir el dia 1 de gener de 2019, i continuarà vigent mentre no s’acordi la seva modificació o derogació. En cas de modificació parcial, els articles no modificats, regiran vigents. BOP DE TARRAGONA 81 Inserció 2018-3506 de data 26/04/2018 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 

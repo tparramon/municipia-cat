@@ -70,7 +70,6 @@ Oberta la sessió per la presidència, una vegada comprovada l’existència de 
 
 <!-- pàgina 2 -->
 
-Document anonimitzat 
 
 ************** **<u>11,- LLICÈNCIA D’OBRES 6/23 .</u> ************ **<u>12,- LLICÈNCIA D’OBRES 7/23 .</u> ************ **<u>13,- LLICÈNCIA D’0BRES 8/23 .</u> ************ **<u>14,- LLICÈNCIA D’OBRES 9/23 . 15- PROGRAMA.CAT 16- SUBVENCIONS A PER A PUBLICACIONS D'INTERÈS LOCAL EDITADES PER AJUNTAMENTS 17- SUBVENCIÓ FONS ECONÒMIC EXTRAORDINARI 2023. 18-SUBVENCIONS EN ESPÈCIES DESTINADES A LA TRANSFORMACIÓ DIGITAL I MODERNITZACIÓ DE LES ENTITATS LOCALS. 19.- FACTURES</u>** 
 
@@ -100,7 +99,6 @@ Vist que l’Ajuntament de les Planes d’Hostoles ha de realitzar diverses cont
 
 <!-- pàgina 3 -->
 
-Document anonimitzat 
 
 |**************|*****<br>*************<br>*****|700€|847€|ESPECTACLE<br>MÀGIA|
 |---|---|---|---|---|
@@ -127,7 +125,6 @@ A la vista de la documentació presentada, es proposa a la Junta de Govern Local
 
 <!-- pàgina 4 -->
 
-Document anonimitzat 
 
 **Primer.- Aprovar** les despeses relacionades i incorporar les factures que emetin les citades empreses. 
 
@@ -167,7 +164,6 @@ Vist la comunicació prèvia d’inici d’activitat d’habitatge d’ús turí
 
 <!-- pàgina 5 -->
 
-Document anonimitzat 
 
 Vist que l’ Arquitecte tècnic de l’ Ajuntament ha emès informe favorable en relació a la compatibilitat urbanística. 
 
@@ -201,7 +197,6 @@ D’ altra banda l’ advertim que la comunicació prèvia s’ accepta sens per
 
 <!-- pàgina 6 -->
 
-Document anonimitzat 
 
 Posat a debat, s’aprova per **unanimitat.** 
 
@@ -237,7 +232,6 @@ Vist l’informe favorable de l’arquitecte de data 15 de febrer de 2023 i d’
 
 <!-- pàgina 7 -->
 
-Document anonimitzat 
 
 # Terminis: 
 
@@ -279,7 +273,6 @@ Vist l’informe favorable de l’arquitecte de data 15 de febrer de 2023 i d’
 
 <!-- pàgina 8 -->
 
-Document anonimitzat 
 
 condicions fixades en l’informe elaborat pels serveis tècnics municipals, el qual literalment diu el següent: 
 
@@ -321,7 +314,6 @@ En data 8 d’abril de 2022 el Sr. ************** RE 916/22, sol·licita llicèn
 
 <!-- pàgina 9 -->
 
-Document anonimitzat 
 
 Vist l’informe favorable de l’arquitecte de data 15 de febrer de 2023 i d’acord amb la normativa d’aplicació i, en concret: 
 
@@ -360,7 +352,6 @@ Vist l’informe favorable de l’arquitecte de data 22 de febrer de 2023 i d’
 
 <!-- pàgina 10 -->
 
-Document anonimitzat 
 
 **«** Donat que les obres consisteixen en l’ampliació de la porta de la cuina de l’habitatge situat al carrer Rocacorba, nº 6 s’emet informe **FAVORABLE** respecta a la normativa urbanística sobre la sol·licitud, amb inclusió de les següents condicions: 
 
@@ -400,7 +391,6 @@ Liquidació:
 
 <!-- pàgina 11 -->
 
-Document anonimitzat 
 
 |**Total a liquidar**|**74,28**|
 |---|---|
@@ -441,7 +431,6 @@ Vist l’informe favorable de l’arquitecte de data 22 de febrer de 2023 i d’
 
 <!-- pàgina 12 -->
 
-Document anonimitzat 
 
 **Primer.-** Sens perjudici de tercers ni de propietat, s’atorga la llicència municipal d’obres que es relaciona a continuació, d’acord amb la sol·licitud i les directrius i condicions fixades en l’informe elaborat pels serveis tècnics municipals, el qual literalment diu el següent: 
 
@@ -479,7 +468,6 @@ L’import de la present liquidació s’haurà de satisfer en període voluntar
 
 <!-- pàgina 13 -->
 
-Document anonimitzat 
 
 b) Les notificacions del 16 a l’últim dia del mes, fins el dia 5 del segon mes següent. 
 
@@ -516,7 +504,6 @@ Termini d’acabament: **3 anys**
 
 <!-- pàgina 14 -->
 
-Document anonimitzat 
 
 **Tercer.-** La llicència s’atorga amb les condicions generals següents, que tot seguit s’aproven: 
 
@@ -556,7 +543,6 @@ El promotor i el contractista hauran d’estar al corrent de les seves obligacio
 
 <!-- pàgina 15 -->
 
-Document anonimitzat 
 
 El titular, el constructor i el director facultatiu són solidàriament responsables de les infraccions comeses en l’ús de la llicència. 
 
@@ -590,7 +576,6 @@ LIQUIDACIÓ:
 
 <!-- pàgina 16 -->
 
-Document anonimitzat 
 
 **INGRESSAR 813,47€** 
 
@@ -630,7 +615,6 @@ Vist l’informe favorable de l’arquitecte de data 22 de febrer de 2023 i d’
 
 <!-- pàgina 17 -->
 
-Document anonimitzat 
 
 « Donat que les obres no afecten l’estructura de l’edifici, ni parts importants a efectes urbanístics s’emet informe **FAVORABLE** sobre la sol·licitud, amb inclusió de les següents condicions: 
 
@@ -672,7 +656,6 @@ L’import de la present liquidació s’haurà de satisfer en període voluntar
 
 <!-- pàgina 18 -->
 
-Document anonimitzat 
 
 a) Les notificacions de l’1 al 15, fins el dia 20 del mes següent. 
 
@@ -710,7 +693,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 19 -->
 
-Document anonimitzat 
 
 |**16.-**|**PROPOSTA ACORD PETICIÓ SUBVENCIÓ.**|||
 |---|---|---|---|
@@ -740,7 +722,6 @@ Es proposa fer la petició d’aquest ajut per sufragar les despeses de l'edici�
 
 <!-- pàgina 20 -->
 
-Document anonimitzat 
 
 Atès el que disposa la Llei 38/2003 General de Subvencions i el Reial Decret 887/2006 pel qual s’aprova el Reglament de la Llei 38/2003, General de Subvencions, es proposa a la Junta de Govern Local. 
 
@@ -770,7 +751,6 @@ de novembre de l’any anterior al de la convocatòria i la data límit de justi
 
 <!-- pàgina 21 -->
 
-Document anonimitzat 
 
 L’import de les subvencions a distribuir entre els sol·licitants no pot superar l’import del crèdit assignat en cada convocatòria ni, si s’escau, en les ampliacions que s’acordin. Les condicions de les ampliacions seran les que es determinin específicament en la convocatòria. 
 
@@ -801,7 +781,6 @@ Pels ajuntaments de menys de 5.000 habitants es dotarà un percentatge dels lloc
 
 <!-- pàgina 22 -->
 
-Document anonimitzat 
 
 dret d’ús d’1 any de durada que permeti realitzar treball cooperatiu —correu al núvol, eines ofimàtiques, i espai d’emmagatzemament al núvol—, i els serveis que es detallen: 
 
@@ -839,7 +818,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 23 -->
 
-Document anonimitzat 
 
 |F/2023/164|09/02/2023|202301O024707|1.043,21|BASSOLS ENERGIA COMERCIAL<br>S.L|
 |---|---|---|---|---|
@@ -883,7 +861,6 @@ Document anonimitzat
 
 <!-- pàgina 24 -->
 
-Document anonimitzat 
 
 |F/2023/192|09/02/2023|202301O025216|242,83|BASSOLS ENERGIA COMERCIAL<br>S.L|
 |---|---|---|---|---|
@@ -931,7 +908,6 @@ Document anonimitzat
 
 <!-- pàgina 25 -->
 
-Document anonimitzat 
 
 |F/2023/229|23/02/2023|A800462|484,00|MUSICS<br>S.C.C.L.|DE<br>CA|TALU|NYA,|
 |---|---|---|---|---|---|---|---|

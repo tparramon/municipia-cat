@@ -37,7 +37,6 @@ Página **1** de **5**
 
 <!-- pàgina 2 -->
 
-Núm. exp: 43/2017 
 
 _resolució expressa municipal. Així mateix s’establia un cànon per a la cessió del referit ús privatiu de 360 €/mes (IVA no inclòs), al qual s’aplicaria una bonificació del 30% fins al dia 28/02/2014 i del 20% des d’aquesta data i fins al 31/12/2014._ 
 
@@ -55,11 +54,9 @@ _La llei 33/2003, de 3 de novembre, del Patrimoni de les Administracions Públiq
 
 _D’acord amb l’article 58 de la Llei 33/2003, les administracions públiques poden recuperar en via administrativa la possessió dels béns demanials (el centre d’empreses ho és) quan decaigui o desaparegui el títol, les condicions o les circumstàncies que legitimen la seva ocupació per tercers._ 
 
-Página **2** de **5**
 
 <!-- pàgina 3 -->
 
-Núm. exp: 43/2017 
 
 _D’acord amb l’article 59 de la Llei 33/2003 per a l’exercici de la potestat de desnonament serà necessària la prèvia declaració d’extinció o caducitat del títol que atorgava  el  dret  d’utilització  dels  béns  de  domini  públic.  Aquesta declaració,  exigeix  de  la  prèvia instrucció  del  procediment  administratiu corresponent,  amb  audiència  de  l’interessat.  La resolució  que  recaigui, serà  executiva,  sens  perjudici  dels  recursos  que  procedeixin  i  es notificarà al qui ocupi, al qual se’l requerirà perquè en un termini no superior a 8 dies desallotgi el bé. Si el posseïdor no fa cas del requeriment es procedirà en la forma prevista al capítol VII del Títol IV de la Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques. Es podrà demanar per al llançament l’auxili de les forces i cossos de seguretat, o imposar multes coercitives de fins a un 5% del valor dels béns ocupats, que es podrà reiterar cada 8 dies fins a l’efectiu desallotjament del bé. Les despeses que generi el desallotjament seran de càrrec de l’ocupant, poden fer-se efectiu el seu import per la via de constrenyment._ 
 
@@ -71,11 +68,9 @@ _Pel que respecte a la fixació dels danys i perjudicis ocasionats el sotaescrit
 
 _D’acord amb aquests antecedents formulo la següent,_ 
 
-Página **3** de **5**
 
 <!-- pàgina 4 -->
 
-Núm. exp: 43/2017 
 
 ## **_PROPOSTA DE RESOLUCIÓ_** 
 
@@ -99,15 +94,12 @@ A la vista de tot això, aquesta alcaldia, RESOL:
 
 **_CINQUÈ._** _Donar compte de la present resolució a la Junta de Govern Local i al Ple per a la seva ratificació, en la propera sessió que se celebri._ 
 
-Página **4** de **5**
 
 <!-- pàgina 5 -->
 
-Núm. exp: 43/2017 
 
 Així ho decreto i signo a les Preses, data de la signatura electrònica. 
 
 Vist i plau En dono fe L’ALCALDE SECRETARIA INTERVENCIÓ Pere Vila Frigola Rafael Berga Vayreda 
 
-Página **5** de **5**
 

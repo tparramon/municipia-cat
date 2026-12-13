@@ -59,11 +59,9 @@ _Que la societat disposa de llicència d'activitat annex III per exercir una act
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/27** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/27_ASSABENTAT ACTIVITAT RAMADERA INTENSIVA_20022025** 
 
@@ -112,11 +110,9 @@ _d) Règim de comunicació. Hi són sotmeses les activitats de l'annex III. El t
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/27** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/27_ASSABENTAT ACTIVITAT RAMADERA INTENSIVA_20022025** 
 

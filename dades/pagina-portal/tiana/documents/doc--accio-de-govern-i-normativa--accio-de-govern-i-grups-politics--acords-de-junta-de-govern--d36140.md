@@ -52,7 +52,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL221123 
 
 **<mark>RESTRICCIONS DE COVID19 16.EXPEDIENT 2323/2023. COMPENSACIÓ DE DEUTES ENTRE L'AJUNTAMENT I CASAL ANAIT S.L. 17.- EXPEDIENT 3119/2023. DESPESA - RELACIÓ DE FACTURES</mark>** 
 
@@ -90,7 +89,6 @@ JGL221123
 
 <!-- pàgina 3 -->
 
-JGL221123 
 
 # **<mark>5.- EXPEDIENT 2800/2023. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS</mark>** 
 
@@ -122,7 +120,6 @@ JGL221123
 
 <!-- pàgina 4 -->
 
-JGL221123 
 
 <mark>per import de 7.721 euros més l'IPC català corresponent (en aquest cas un 2,3% segons dades de l’IDESCAT per al període que correspon). El pagament de l’import de 7.898,60€ s’ha de fer de l’aplicació pressupostària 2410-46200 del pressupost municipal de 2022.</mark> 
 
@@ -156,7 +153,6 @@ JGL221123
 
 <!-- pàgina 5 -->
 
-JGL221123 
 
 <mark>Vista la proposta presentada per PERICAS DOS S.L. obrant a l’expedient.</mark> 
 
@@ -194,7 +190,6 @@ JGL221123
 
 <!-- pàgina 6 -->
 
-JGL221123 
 
 <mark>de l’aplicació pressupostària 9200 22002 “Material Informàtics de totes les Depen.” per import de 600,00 euros, per atendre despeses derivades per la compres de possibles imprevistos, d’acord amb l’informe favorable d’Intervenció.</mark> 
 
@@ -234,7 +229,6 @@ JGL221123
 
 <!-- pàgina 7 -->
 
-JGL221123 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -272,7 +266,6 @@ _<mark>PRESSUPOST: 23.200,00€</mark>_
 
 <!-- pàgina 8 -->
 
-JGL221123 
 
 _<mark>Identificació planejament: PGM</mark>_ 
 
@@ -320,7 +313,6 @@ _<mark>El titular de la llicència està obligat a comunicar als Serveis Tècnic
 
 <!-- pàgina 9 -->
 
-JGL221123 
 
 _<mark>PREVI A L’INICI DE LES OBRES CALDRÀ PRESENTAR DAVANT L'AJUNTAMENT, JUNTAMENT AMB LA SOL·LICITUD DE LA LLICÈNCIA D'OBRES, UN DOCUMENT D'ACCEPTACIÓ QUE SIGUI SIGNAT PER UN GESTOR DE RESIDUS AUTORITZAT PER A GARANTIR EL CORRECTE DESTÍ DELS RESIDUS SEPARATS PER TIPUS. EN AQUEST DOCUMENT CONSTARÀ EL CODI DE GESTOR, EL DOMICILI DE L'OBRA I L'IMPORT REBUT EN CONCEPTE DE DIPÒSIT PER A LA POSTERIOR GESTIÓ.</mark>_ 
 
@@ -350,7 +342,6 @@ _<mark>4.- PREVI AL INICI DE LES OBRES CALDRÀ PRESENTAR EL PROJECTE D’EXECUCI
 
 <!-- pàgina 10 -->
 
-JGL221123 
 
 <mark>9 de maig de 2021 enfocant de nou moltes de les restriccions al sector esmentat afectant els seus horaris d’obertura, les seves llicències de  terrassa i disminuint substancialment la seva capacitat de facturació.</mark> 
 
@@ -388,7 +379,6 @@ JGL221123
 
 <!-- pàgina 11 -->
 
-JGL221123 
 
 <mark>- Saldo a favor de la mercantil (factures emeses, pendents de pagament): 7.712,70 euros.</mark> 
 
@@ -422,7 +412,6 @@ JGL221123
 
 <!-- pàgina 12 -->
 
-JGL221123 
 
 # <mark>Antecedents de fet</mark> 
 
@@ -460,7 +449,6 @@ JGL221123
 
 <!-- pàgina 13 -->
 
-JGL221123 
 
 
 <mark>I no havent més assumptes a tractar, s’aixeca la sessió essent les nou i vint-i-set minuts del matí,  s’estén la present acta que jo, la secretària , certifico.</mark> 

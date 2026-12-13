@@ -52,7 +52,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL220121 
 
 # **1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ** 
 
@@ -82,7 +81,6 @@ Documentació tramesa pels serveis tècnics municipals als efectes de la seva re
 
 <!-- pàgina 3 -->
 
-JGL220121 
 
 Aprovar, d’acord amb els informes que consten a l’expedient, la relació d’incidències del personal ( nocturnitat, perllongació jornada, serveis extraordinaris, quilometratges  i altres) per incloure a la nòmina del mes de novembre, que han estat autoritzades per un total de 5.201,89 euros. (Exp. 6/21) 
 
@@ -104,7 +102,6 @@ Aprovar, d’acord amb els informes que consten a l’expedient, la relació d�
 
 <!-- pàgina 4 -->
 
-JGL220121 
 
 -Autoritzar a càrrec de l’aplicació pressupostària 9201-22700 “Manteniment software informàtic” una despesa de 3.813,92 euros a ATTENDRE, subscripció d'ús del Software attend Pro Council, en modalitat Hosted Services. (Exp. 78/21) 
 
@@ -125,7 +122,6 @@ Comunicació de l’AMB sol·licitant l’abonament, durant el primer trimestre 
 
 <!-- pàgina 5 -->
 
-JGL220121 
 
 adjudicat de les obres d’ampliació de l’institut , d’acord amb el conveni signat. (Exp. 815/20) 
 
@@ -155,7 +151,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 6 -->
 
-JGL220121 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -192,7 +187,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 7 -->
 
-JGL220121 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -223,7 +217,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 8 -->
 
-JGL220121 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -255,7 +248,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 9 -->
 
-JGL220121 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 2.913 euros, s’aprova la següent liquidació: 
 
@@ -284,7 +276,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 10 -->
 
-JGL220121 
 
 - **Exp. 2862/20.-** Autoritzar a xxx, per realitzar a la finca sita al Cr. Can Bruguera,xxx, treballs consistents en la reparació d'humitats al parking. 
 
@@ -316,7 +307,6 @@ Les bases han estat publicades al BOP del dia 15 de gener i el termini per prese
 
 <!-- pàgina 11 -->
 
-JGL220121 
 
 d’entre **15 i 25 anys** vinculats a una entitat /organització / empresa esportiva o de lleure de Tiana que compleixi amb els requisits establerts a l’article 3 de les presents bases.”, ha de dir:  “El públic final a qui va dirigit l’ajut és a joves empadronats a Tiana d’entre **16 i 29 anys** vinculats a una entitat /organització / empresa esportiva o de lleure de Tiana que compleixi amb els requisits establerts a l’article 3 de les presents bases.”, s’acorda: 
 
@@ -342,7 +332,6 @@ A proposta de l’Àrea d’Educació s’acorda:
 
 <!-- pàgina 12 -->
 
-JGL220121 
 
 # **Exp. 899/20** 
 
@@ -368,7 +357,6 @@ Concedir ajuts a comerços, autònoms i restauració del municipi, segons relaci
 
 <!-- pàgina 13 -->
 
-JGL220121 
 
 # **Exp. 176/21** 
 
@@ -392,7 +380,6 @@ A proposta de l'Àrea de Joventut , i d'acord amb el seu informe, s'acorda:
 
 <!-- pàgina 14 -->
 
-JGL220121 
 
 **10.- CONTRACTACIÓ SERVEIS REVISTA MUNICIPAL.** 
 

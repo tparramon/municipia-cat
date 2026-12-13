@@ -48,7 +48,6 @@ Punt previ: Proposta d'aprovació del nomenament en comissió circumstancial de 
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 6. Proposta d'aprovació d'una llicència d'obres en règim de comunicació per la reforma d'un lavabo a la carretera de Santa Coloma, 3, 1, a nom de la Sra. M.T.C.M.. 
 
@@ -82,7 +81,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 21. Proposta d'aprovació de la devolució de 3 trimestres de l'IVTM 2016, per la baixa definitiva del vehicle amb matrícula GI3064BF, a nom del Sr. D.M.M.. 
 
@@ -112,7 +110,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 34. Punts d’urgència. 
 
@@ -142,7 +139,6 @@ Segon.- La Sra. Glòria Gou Clavera meritarà la retribució que en dret corresp
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 Tercer.- Donar compte d’aquesta acceptació al Consell Comarcal de la Garrotxa. 
 
@@ -174,7 +170,6 @@ Tercer.- Donar compte d’aquesta acceptació al Consell Comarcal de la Garrotxa
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 - Cobrament subvencions pendents de GENCAT a través de DIPU, REBUTS 44.615,20€ , PENDENTS  295.000. 
 
@@ -216,7 +211,6 @@ Primer.- Autoritzar, disposar i reconèixer l’obligació de la despesa (fase A
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 37.749,91 euros (trenta-set mil set-cents quaranta-nou amb noranta-un cèntims) a càrrec de les corresponents aplicacions pressupostàries de l’exercici 2016 (exp. núm. 2016/10). 
 
@@ -244,7 +238,6 @@ Atès que, d’acord amb l’article 21.1.q) de la Llei 7/1985, de 2 d’abril, 
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 això, aquesta competència va ser delegada a la Junta de govern local per l’Alcaldia en data 22 de juny de 2015. 
 
@@ -276,7 +269,6 @@ _Setè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 **6** - El sentit d’obertura de les portes i finestres de la planta baixa, tret d’una disposició en contra, no podrà envair l’espai destinat a voreres o calçada de la via pública. 
 
@@ -310,7 +302,6 @@ Vist que la documentació presentada per la interessada és suficient i adequada
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 Vist l’informe favorable emès, en data 5 de juliol de 2016, per l’arquitecte tècnic, Sr. Ernest Oliveras Aumallé, col·legiat al Col·legi d’Aparelladors, Arquitectes Tècnics i Enginyers d’Edificació de Girona amb el núm. 207. 
 
@@ -338,7 +329,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 **1** - La llicència s’atorga fent **excepció del dret de propietat i sense perjudici de tercers** , i sens perjudici de les autoritzacions necessàries d’acord amb la legislació sectorial. 
 
@@ -366,7 +356,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 _Setè.-_ Liquidar l’import de **70,80 euros** en concepte de: _“taxa per la tramitació d’expedients de llicències urbanístiques, d’acord amb la vigent Ordenança fiscal núm.13”, “impost sobre construccions, instal·lacions i obres, d’acord amb la vigent Ordenança fiscal núm. 5”, “taxa per l’ocupació o aprofitament especial de la via pública, d’acord amb la vigent Ordenança fiscal núm. 19”._ 
 
@@ -392,7 +381,6 @@ _Primer.-_ Atorgar al Sr. J.D.F., llicència d'obres per fer l’aplacat de pedr
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 _Segon.-_ Advertir a l’interessat que, un cop efectuada la comunicació, l’obra es pot iniciar sota la seva única i exclusiva responsabilitat. 
 
@@ -428,7 +416,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 **protecció** , de fusta, maó o metàl·lic, que no impedeixi el trànsit públic. Les **bastides** hauran de reunir les condicions mínimes de seguretat previstes en la legislació vigent. 
 
@@ -460,7 +447,6 @@ Vist l’informe favorable, amb condicionants, emès per director del Parc Natur
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 proposa als plànols presentats. Caldrà acordar amb els serveis tècnics del Parc Natural Ia proposta final de superfície pavimentada, el material i el color que finalment s'utilitzi per al paviment. 
 
@@ -486,7 +472,6 @@ _Primer.-_ Donar-se per assabentat de la comunicació presentada en data  14 de 
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 - Amb l'objectiu de mantenir un tractament proper a Ia idea de Ia bassa tradicional, per al tractament cromàtic de l’'interior del vas, no s’admetrà el color blau. Alternativament es  podran utilitzar colors  verdosos, beixos o similars, sempre de tonalitat fosca. Caldrà acordar amb els serveis tècnics del Parc Natural el color que finalment s'utilitzi per al recobriment del vas. 
 
@@ -524,7 +509,6 @@ _Setè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 **2** - L’execució de les obres que empara la present llicència, amb tot allò no regulat expressament en aquestes condicions generals i a les particulars, s’haurà d’adaptar el que estableixen la llei i les ordenances Municipals. Aquesta llicència no eximeix el sol·licitant d’obtenir d’altres administracions, les llicències que legalment corresponguin. 
 
@@ -558,7 +542,6 @@ _Setè.-_ Liquidar l’import de **428,49 euros** en concepte de: _“taxa per l
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 _Ordenança fiscal núm. 5”, “taxa per l’ocupació o aprofitament especial de la via pública, d’acord amb la vigent Ordenança fiscal núm. 19”._ 
 
@@ -586,7 +569,6 @@ _Primer.-_ Donar-se per assabentat de la comunicació presentada en data  20 de 
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 _Segon.-_ Advertir a l’interessat que, un cop efectuada la comunicació, l’obra es pot iniciar sota la seva única i exclusiva responsabilitat. 
 
@@ -622,7 +604,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 **protecció** , de fusta, maó o metàl·lic, que no impedeixi el trànsit públic. Les **bastides** hauran de reunir les condicions mínimes de seguretat previstes en la legislació vigent. 
 
@@ -652,7 +633,6 @@ Vist que, la documentació que integra l'expedient s'infereix que l'actuació pr
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 Vist que, l’actuació es dóna en Sòl urbà amb la qualificació d’industrial. Que la titularitat del sòl on es porta l’actuació es de caràcter privat. 
 
@@ -686,7 +666,6 @@ _Segon -_ Advertir que les condicions generals per a la present llicència són 
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 interrompre la normal circulació pel carrer o vorera, s’haurà de sol·licitar el corresponent permís, quedant el contractista sotmès a la legislació vigent en la matèria i a les ordres que en aquest sentit li transmeti l’Agutzil Municipal. 
 
@@ -716,7 +695,6 @@ Atès que, d’acord amb l’article 21.1.q) de la Llei 7/1985, de 2 d’abril, 
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, la competència per l’atorgament de les llicències correspon a l’Alcaldia. No obstant això, aquesta competència va ser delegada a la Junta de govern local per l’Alcaldia en data 22 de juny de 2015. 
 
@@ -744,7 +722,6 @@ _Primer.-_ Autoritzar la renovació d’abocament de l’aigües residuals al si
 
 <!-- pàgina 24 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 _Segon.-_ Liquidar l’import total de **45,00 euros** , en concepte de la taxa per a l’abocament d’aigües residuals al clavegueram, d’acord amb l’article 7 de l’Ordenança fiscal núm. 11 reguladora de la “Taxa de clavegueram i connexió a la xarxa”. 
 
@@ -776,7 +753,6 @@ Vist que amb la instància acompanya cèdula d’habitabilitat de segona ocupaci
 
 <!-- pàgina 25 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 159/2012 de 20 de novembre d'establiments d'allotjament turístic i d'habitatges d'ús turístic. 
 
@@ -806,7 +782,6 @@ Primer.- Donar-se per assabentat de la comunicació prèvia d’inici d’activi
 
 <!-- pàgina 26 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 comercialització de l’habitatge ha de requerir, en el termini de 24 hores, el cessionari perquè abandoni l’habitatge. 
 
@@ -836,7 +811,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 27 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 **_Primer.-_ APROVAR** el Padró tributari de l’Impost sobre Activitats Econòmiques (IAE) corresponent a l’exercici 2016, quin import global ascendeix a **181.834,82 euros** , corresponent 149.532,53 euros a la quota municipal i 32.302,29 euros a la quota provincial. 
 
@@ -873,7 +847,6 @@ _Així mateix, estan exempts els vehicles matriculats a nom de minusvàlids per 
 
 <!-- pàgina 28 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 _Les exempcions previstes en els dos paràgrafs anteriors no resultaran aplicables als subjectes passius beneficiaris d'elles per més d'un vehicle simultàniament._ 
 
@@ -892,7 +865,6 @@ _Primer.-_ Acceptar, amb efectes per l’any 2017, la petició d’exempció per
 
 <!-- pàgina 29 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 _Segon.-_ Comunicar aquest acord a la Intervenció municipal als efectes de la seva comptabilització. 
 
@@ -934,7 +906,6 @@ f) Lloc, data i signatura del peticionari.
 
 <!-- pàgina 30 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 3. El termini màxim per resoldre les sol·licituds d'ajornament i fraccionament és de 6 mesos. Transcorregut aquest termini sense que hagin estat resoltes de manera expressa, aquelles s'entendran desestimades. 
 
@@ -967,7 +938,6 @@ _Primer.-_ Estimar la sol·licitud presentada pel senyor M.C.P., i alhora, aprov
 
 <!-- pàgina 31 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 _Segon.-_ Fer avinent al sol·licitant que, en la data de venciment dels imports de les quotes aprovades, haureu de fer efectiu aquest import presencialment davant de l’Ajuntament de les Preses, o en qualsevol dels comptes bancaris titularitat de l’Ajuntament següents: 
 
@@ -979,7 +949,6 @@ _Quart.-_ Notificar aquest acord a l’interessat.
 
 <!-- pàgina 32 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 ### **18. Proposta d'aprovació provisional de l'estat de comptes de SOREA, SA, corresponent al 1r trimestre de 2016, respecte al cànon d'aigua, de taxa de drets de connexió a la xarxa d'aigua i de taxa de sanejament.** 
 
@@ -1013,7 +982,6 @@ _Tercer_ .- Notificar el present aquest acord a l’empresa SOREA, SA als efecte
 
 <!-- pàgina 33 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 ### **19. Proposta d'aprovació d'una baixa del tribut i del rebut de l'IVTM 2016, del vehicle amb matricula 3435HHX a nom D'ENERGY TOOLS CONSULTING, SL, per canvi de municipi a trànsit amb data 27/05/15.** 
 
@@ -1057,7 +1025,6 @@ Vista la baixa definitiva de trànsit en data 24 de maig de 2016.
 
 <!-- pàgina 34 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 Vist que, des de l’Àrea de Recaptació d’aquest Ajuntament, s’ha presentat el darrer llistat de devolució d’ingressos indeguts: 
 
@@ -1098,7 +1065,6 @@ Vist que, des de l’Àrea de Recaptació d’aquest Ajuntament, s’ha presenta
 
 <!-- pàgina 35 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 Ateses les determinacions de l’article 14.1.a) del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les Hisendes Locals i de l’article 221 de la Llei estatal 58/2003, de 17 de desembre, General Tributària. 
 
@@ -1130,7 +1096,6 @@ Vista la petició de devolució de la fiança constituïda en el seu dia per res
 
 <!-- pàgina 36 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 Vist l’informe favorable a la devolució de la fiança de 16.920,52 euros, emès per l’Arquitecte tècnic municipal en data 30 de juny de 2016. 
 
@@ -1168,7 +1133,6 @@ _Tercer.-_ Notificar als interessats amb indicació dels recursos que poden inte
 
 <!-- pàgina 37 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 Vist que, en data 9 de juny de 2016, (REN núm. 1-2016-001113-1), PADEL GARROTXA INDOOR, SL, amb NIF núm. B55130710, va sol·licitar  la reducció de l’Impost de la “Taxa per a la recollida, tractament i eliminació de residus”. 
 
@@ -1203,7 +1167,6 @@ Vist el llistat elaborat pels Serveis de Recaptació Municipal relatius a ocupac
 
 <!-- pàgina 38 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 <u>EURO AUTOMATIC CASH, ENTIDAD DE PAGO, SL Ctra. de Santa Coloma, 22 1</u> 
 
@@ -1233,7 +1196,6 @@ _Primer.-_ Adjudicar el contracte menor per la direcció de l’obra inclosa en 
 
 <!-- pàgina 39 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 _Segon.-_ Aprovar la despesa objecte d’aquest contracte a càrrec de l’aplicació núm. 933.63253 del Pressupost de despeses de l’Ajuntament de les Preses per l’any 2016. 
 
@@ -1263,7 +1225,6 @@ Vist que l’Ajuntament de les Preses té la necessitat d’executar les obres i
 
 <!-- pàgina 40 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 Vist que l’empresa J.S.P., amb NIF núm. (...)980L, va presentar un pressupost per a l’execució de l’obra inclosa en la memòria valorada per la _“Construcció de vials per la gestió forestal sostenible, actuacions puntuals i construccions d'obra civil”,_ quin import ascendeix a 4.719,00 euros, corresponent 3.900,00 euros al pressupost net d’execució i 819,00 euros a l’IVA del 21%. 
 
@@ -1295,7 +1256,6 @@ Vist que la capacitat autoritzada de places per la Llar d’infants municipal é
 
 <!-- pàgina 41 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 Vist que el curs 2015-2016 el nombre de places ocupades ha estat 55 places. 
 
@@ -1327,7 +1287,6 @@ Vist que, en data 9 de juny de 2016, el Consell de Presidència del Consell Coma
 
 <!-- pàgina 42 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 #### **_Antecedents_** 
 
@@ -1363,7 +1322,6 @@ _3. Facultar el president per signar tota la documentació necessària per tal d
 
 <!-- pàgina 43 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 #### **_Comunicacions_** 
 
@@ -1395,7 +1353,6 @@ Considerant que l’Ajuntament vol autoritzar una utilització privativa per un 
 
 <!-- pàgina 44 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 Vist el que preveuen els articles 92 de la Llei 33/2003, de 3 de novembre, de patrimoni de les administracions públiques, en concordança amb els articles 218.4 del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la llei municipal i de règim local de Catalunya i el 57.3 del Decret 336/1988, de 10 d’octubre, pel qual s’aprova el Reglament de Patrimoni del Ens locals. 
 
@@ -1427,7 +1384,6 @@ Vistes les facultats concedides pels articles 133.2 i 142 de la Constitució Esp
 
 <!-- pàgina 45 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 reguladora de la _“taxa per al subministrament d’aigua de reg (no potable ) al Parc de Pedra Tosca de les Preses”_ , i un cop comprovats els consums individuals corresponent al primer semestre de l’exercici 2016 als comptadors d’aigua de reg (no potable) de les parcel·les ubicades al Parc de Pedra Tosca de les Preses. 
 
@@ -1471,7 +1427,6 @@ Vist que en el Pressupost de la Corporació de l’exercici 2016, al capítol IV
 
 <!-- pàgina 46 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 entitats. 
 
@@ -1515,7 +1470,6 @@ I d’una altra part:
 
 <!-- pàgina 47 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 **Tercer.-** En els materials de promoció impresos de totes les activitats o projectes inclosos en aquest conveni, s’hi haurà de fer aparèixer el logotip de l’Ajuntament de les Preses, en un lloc visible, o bé s’haurà de citar amb missatges audiovisuals. 
 
@@ -1553,7 +1507,6 @@ Vist que per motius d’urgència l’Alcaldia va aprovar els decrets que es rel
 
 <!-- pàgina 48 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 **_Decret d’Alcaldia núm. 18/2016_** _, de data 7 de juny de 2016_ : D'aprovació de cessió per a l'ocupació d'una part d'un espai públic (Parc de Xingurri), per a la realització d'un espectacle públic de caràcter extraordinari (2n BDT Festival), sol·licitada per l'Associació de Veïns de Bosc de Tosca i Sant Miquel del Corb 
 
@@ -1587,7 +1540,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 49 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 _Primer_ .- Requerir a l’empresa MOBLES BRUGADA, SL, que dugui a terme el canvi de titularitat de l’activitat, amb un termini de 10 dies. 
 
@@ -1617,7 +1569,6 @@ _Segon.-_ Aprovar la despesa objecte d’aquest contracte a càrrec de l’aplic
 
 <!-- pàgina 50 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 _<mark>Tercer.-</mark>_ <mark>Notificar els presents acords a l’empresa SACA FORESTAL, SC.</mark> 
 
@@ -1645,7 +1596,6 @@ Atesa la delegació d’atribucions de l’Alcaldia a la Junta de Govern Local a
 
 <!-- pàgina 51 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -1686,7 +1636,6 @@ _(*) segons el preu determinat a la factura de col·laboració o compra._
 
 <!-- pàgina 52 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 |**4) Inscripció per a Brigades d’estiu:**|20,00 €/pers.||
 |---|---|---|
@@ -1740,7 +1689,6 @@ Ateses les determinacions dels articles 49 i 70.2 de la Llei estatal 7/1985, de 
 
 <!-- pàgina 53 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/10, de data 13/07/2016 19:00:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 

@@ -52,7 +52,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL090920 
 
 # **1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ** 
 
@@ -78,7 +77,6 @@ AMB informa sobre disfunció detectada en la facturació del servei metropolità
 
 <!-- pàgina 3 -->
 
-JGL090920 
 
 futbol municipal , per motiu de la COVID19, per disputar la totalitat dels partits que tenia abonats per a la temporada 2019-2020. (Exp. 2330/19). 
 
@@ -102,7 +100,6 @@ Exp. 1550/20.- Acordar la pròrroga del contracte de rènting amb Alphabet Espa�
 
 <!-- pàgina 4 -->
 
-JGL090920 
 
 **- Exp. 1946/2020.-** Autoritzar a Nedgia Catalunya, S.A., de conformitat amb l’informe emès per l’Enginyera Municipal, per realitzar treballs consistents en obrir una rasa de 0,4 x 1m per a la instal·lació d’una escomesa de gas, al carrer Montalegre 14, segons documentació presentada. 
 
@@ -128,7 +125,6 @@ Abans de l’inici de les obres caldrà avisar als Tècnics Municipals per l’a
 
 <!-- pàgina 5 -->
 
-JGL090920 
 
 S’hauran de complir les condicions per obertura de rases en la via pública en paviments de formigó i asfalt. 
 
@@ -162,7 +158,6 @@ A proposta de l’àrea de serveis socials, s’acorda:
 
 <!-- pàgina 6 -->
 
-JGL090920 
 
 Servei d'atenció domiciliària 2020-2023, segons text que consta a l’expedient. 
 
@@ -192,7 +187,6 @@ Havent-se procedit a l’examen i valoració de les sol·licituds i elaboració 
 
 <!-- pàgina 7 -->
 
-JGL090920 
 
 - Aula Extensió Universitària: 2.4236,50 euros. 
 
@@ -226,7 +220,6 @@ Havent-se procedit a l’examen i valoració de les sol·licituds i elaboració 
 
 <!-- pàgina 8 -->
 
-JGL090920 
 
 - CV Tiana: 3.350  euros. 
 
@@ -262,7 +255,6 @@ Aprovar, a proposta de l’àrea d’esports, les mesures a aplicar amb motiu de
 
 <!-- pàgina 9 -->
 
-JGL090920 
 
 2.- Autoritzar la despesa corresponent per fer front a l’import de la taxa per la prestació del servei d’alertes meteorològiques i de seguiment atomosfèric prevista a l’ordenança núm. 2 Comarcal reguladora: 1.800 euros anuals amb prorrateig mensual en cas d’alta. 
 
@@ -290,7 +282,6 @@ Exp. 1978/20
 
 <!-- pàgina 10 -->
 
-JGL090920 
 
 
 I no havent més assumptes a tractar, s’aixeca la sessió essent les dos quarts de dotze del migdia  i s’estén la present acta que jo, el Secretari , certifico. 

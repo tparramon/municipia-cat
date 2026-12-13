@@ -33,7 +33,6 @@ Rosa M. Parés Yago
 
 <!-- pàgina 2 -->
 
-Ajuntament de Renau 
 
 # **PROJECTE D’INVERSIÓ** 
 
@@ -61,7 +60,6 @@ Rosa M. Parés Yago
 
 <!-- pàgina 3 -->
 
-Ajuntament de Renau 
 
 # **3.2.1. PLA I PROGRAMA D’INVERSIÓ I FINANÇAMENT PER UN TERMINI DE QUATRE ANYS** 
 
@@ -78,7 +76,6 @@ Inversions a realitzar durant l’exercici:
 
 <!-- pàgina 4 -->
 
-Ajuntament de Renau 
 
 # **B) PROGRAMA D’INVERSIONS I FINANÇAMENT A QUATRE ANYS** 
 

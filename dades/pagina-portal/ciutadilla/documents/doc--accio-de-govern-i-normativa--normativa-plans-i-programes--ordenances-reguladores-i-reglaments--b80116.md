@@ -27,15 +27,11 @@ Pàgina 1 de 109
 
 <!-- pàgina 2 -->
 
-Ajuntament de Ciutadilla 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 2 de 109
 
 <!-- pàgina 3 -->
 
-Ajuntament de Ciutadilla 
 
 ### **ÍNDEX** 
 
@@ -61,23 +57,17 @@ Ajuntament de Ciutadilla
 |Ordenança fiscal núm. 20 IMPOST SOBRE ACTIVITATS ECONÒMIQUES ............................ 100|
 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 3 de 109
 
 <!-- pàgina 4 -->
 
-Ajuntament de Ciutadilla 
 
 Ordenança fiscal núm 21 ORDENANÇA MUNICIPAL REGULADORA DEL PROCEDIMENT SOBRE VERIFICACIÓ D'HABITATGES BUITS...................................................................................................107 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 4 de 109
 
 <!-- pàgina 5 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança Fiscal núm. 1 IMPOST SOBRE BÉNS IMMOBLES</u>** 
 
@@ -111,13 +101,10 @@ Ajuntament de Ciutadilla
 
 En el cas dels béns immobles de característiques especials, quan la condició de contribuent recaigui en un o diversos concessionaris, cadascun d’ells ho serà per la seva quota, que es determinarà per la part del valor cadastral que correspongui a la superfície concedida i a la construcció directament vinculada a cada concessió. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 5 de 109
 
 <!-- pàgina 6 -->
 
-Ajuntament de Ciutadilla 
 
 Igualment pels béns immobles de característiques especials, quan el propietari tingui la condició legal de contribuent amb motiu de la superfície no afectada per les concessions, actuarà com a substitut del contribuent l’ens o organisme públic al qual es trobi afectat o adscrit l’immoble o aquell a quin càrrec es trobi la seva administració i gestió. 
 
@@ -145,13 +132,11 @@ Per poder acreditar aquest extrem s’haurà d’aportar el conveni autoritzat j
 
 Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat</u> 
 
-Pàgina 6 de 109 
 
 <u>http://www.ciutadilla.cat</u>
 
 <!-- pàgina 7 -->
 
-Ajuntament de Ciutadilla 
 
 encarregada de la gestió tributària mitjançant declaració expressa a aquest efecte, sense que el canvi de domicili produeixi efectes davant l’Administració fins que no presenti l’esmentada declaració. Tanmateix, l’Administració podrà rectificar el domicili tributari dels subjectes passius mitjançant l’oportuna comprovació. 
 
@@ -185,13 +170,11 @@ Es podran transmetre els deutes acreditats en la data d’extinció de la person
 
 Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat</u> 
 
-Pàgina 7 de 109 
 
 <u>http://www.ciutadilla.cat</u>
 
 <!-- pàgina 8 -->
 
-Ajuntament de Ciutadilla 
 
 7. També respondran solidàriament qui succeeixi per qualsevol concepte en la titularitat d’explotacions econòmiques, per les obligacions tributàries contretes per l’anterior titular i derivades del seu exercici. 
 
@@ -219,13 +202,10 @@ Ajuntament de Ciutadilla
 
 1. Estaran exempts els següents béns immobles: 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 8 de 109
 
 <!-- pàgina 9 -->
 
-Ajuntament de Ciutadilla 
 
 - a) Els que siguin propietat de l'Estat, comunitats autònomes o de les entitats locals que estiguin directament afectes a la seguretat ciutadana i als serveis educatius i penitenciaris, així com els de l'Estat afectes a la defensa nacional. 
 
@@ -253,13 +233,10 @@ Ajuntament de Ciutadilla
 
 No estaran exempts els béns immobles a què es refereix aquesta lletra b) quan estiguin afectes a explotacions econòmiques, excepte que els hi resulti d’aplicació alguns dels supòsits d’exempció previstos a la llei 49/2002, de 23 de desembre, reguladora del règim fiscal de les entitats sense finalitats lucratives i dels incentius fiscals al mecenatge, o quan la subjecció a l’impost a títol de contribuent recaigui sobre l’estat, comunitats autònomes o entitats locals, o sobre organismes autònoms de l’estat o entitats públiques d’anàleg caràcter de les comunitats autònomes i entitats locals. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 9 de 109
 
 <!-- pàgina 10 -->
 
-Ajuntament de Ciutadilla 
 
 - c) La superfície de les forests en què es realitzin repoblacions forestals o regeneració de masses arbrades subjectes a projectes d'ordenació o plans tècnics aprovats per l'Administració forestal. Aquesta exempció tindrà una duració de quinze anys, comptadors des del període impositiu següent a aquell en què se sol·liciti. 
 
@@ -291,13 +268,10 @@ Amb la sol·licitud caldrà adjuntar la següent documentació:
 
 - Acreditació que l’empresa es dedica a les activitats descrites, que es farà mitjançant la presentació dels estatuts de la societat. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 10 de 109
 
 <!-- pàgina 11 -->
 
-Ajuntament de Ciutadilla 
 
    - Certificat expedit per l’administrador relatiu a la no inclusió dins l’immobilitzat dels béns immobles objecte de les obres o còpia del darrer balanç de l’empresa presentat davant l’AEAT, amb detall dels béns inclosos a l’immobilitzat 
 
@@ -323,13 +297,10 @@ Per gaudir d’aquesta bonificació caldrà aportar juntament amb la sol·licitu
 
 ### **Article 7. La base imposable i la base liquidable** 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 11 de 109
 
 <!-- pàgina 12 -->
 
-Ajuntament de Ciutadilla 
 
 1. La base imposable de l'impost estarà constituïda pel valor cadastral dels béns immobles, que es determinarà, notificarà i serà susceptible d'impugnació conformement al que es disposa a les normes reguladores del Cadastre immobiliari. 
 
@@ -361,13 +332,10 @@ Ajuntament de Ciutadilla
 
 4. L'efectivitat de les inscripcions cadastrals que resultin dels procediments de valoració col·lectiva i de determinació del valor cadastral dels béns immobles de característiques especials coincidirà amb la data d’efectes cadastrals prevista al RD Legislatiu 1/2004, de 5 de març, pel que s’aprova el Text refós de la llei del cadastre immobiliari. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 12 de 109
 
 <!-- pàgina 13 -->
 
-Ajuntament de Ciutadilla 
 
 ### **Article 10. Règim de gestió** 
 
@@ -391,13 +359,10 @@ Es podrà suspendre el procediment de recaptació quan es demostri de manera suf
 
 1. L'impost es gestiona a partir de la informació continguda en el padró cadastral i en la resta de documents expressius de les seves variacions elaborats a l'efecte per la Direcció General del Cadastre. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 13 de 109
 
 <!-- pàgina 14 -->
 
-Ajuntament de Ciutadilla 
 
 2. La recaptació de les quotes líquides es realitzarà mitjançant el sistema de llista cobratòria anual, que, un cop aprovada, s'exposarà al públic durant el termini de trenta dies hàbils perquè els interessats puguin examinar-la i, en el seu cas, formular les reclamacions oportunes. L'exposició al públic s'anunciarà al Butlletí Oficial de la Província i produirà els efectes de notificació de la liquidació a cadascun dels subjectes passius. 
 
@@ -421,13 +386,10 @@ Ajuntament de Ciutadilla
 
 2. Totes les actuacions de gestió i recaptació que dugui a terme l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida s'ajustaran al que preveu la normativa vigent i a la seva Ordenança general de gestió, inspecció i recaptació, aplicable als processos de gestió dels ingressos locals, la titularitat dels quals correspon als municipis de la província de Lleida que delegaren les seves facultats en la Diputació. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 14 de 109
 
 <!-- pàgina 15 -->
 
-Ajuntament de Ciutadilla 
 
 ### **Disposició addicional** 
 
@@ -443,21 +405,15 @@ Així mateix, la quantia i l’abast del benefici fiscal serà, per a cada exerc
 
 Aquesta Ordenança fiscal, aprovada pel Ple en sessió celebrada en data 7 de novembre de 2019 començarà a regir el dia 1 de gener de 2020 **,** i continuarà vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats, restaran vigents. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 15 de 109
 
 <!-- pàgina 16 -->
 
-Ajuntament de Ciutadilla 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 16 de 109
 
 <!-- pàgina 17 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança Fiscal núm. 2 IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA</u>** 
 
@@ -487,13 +443,10 @@ Ajuntament de Ciutadilla
 
 Podran transmetre’s els deutes acreditats en la data de la mort del causant, encara que no estiguin liquidats, sense que es puguin transmetre les sancions. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 17 de 109
 
 <!-- pàgina 18 -->
 
-Ajuntament de Ciutadilla 
 
 2. Les obligacions tributàries pendents de les societats i entitats amb personalitat jurídica dissoltes i liquidades, es transmetran als socis, partícips o cotitulars, que quedaran obligats solidàriament fins als terminis següents: 
 
@@ -521,13 +474,10 @@ Es podran transmetre els deutes acreditats en la data d’extinció de la person
 
 9. L'interessat que pretengui adquirir la titularitat de l'activitat econòmica, prèvia conformitat del titular actual, podrà sol·licitar de l'Ajuntament un certificat dels deutes per aquest impost. El sol·licitant restarà exempt de responsabilitat pels deutes existents que no figurin en el certificat emès, sempre que el certificat s’hagi sol·licitat abans de la data d’adquisició de l’explotació econòmica. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 18 de 109
 
 <!-- pàgina 19 -->
 
-Ajuntament de Ciutadilla 
 
 10. La responsabilitat s'exigirà en tot cas en els termes i d'acord amb el procediment previst a la Llei general tributària. 
 
@@ -563,13 +513,10 @@ Les exempcions previstes en aquest apartat no s’aplicaran als subjectes passiu
 
 2. S’estableix una bonificació del 100% de la quota de l’impost als titulars dels vehicles següents: a) Els vehicles catalogats com a històrics, d’acord amb allò que disposa el Reial decret 1247/1995, de 14 de juliol, pel qual s’aprova el Reglament de vehicles històrics. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 19 de 109
 
 <!-- pàgina 20 -->
 
-Ajuntament de Ciutadilla 
 
 b) Els vehicles que tinguin una antiguitat mínima de 25 anys comptats a partir de la data de fabricació. Si no fos coneguda la data, s’ha de tenir en compte la de la seva primera matriculació o, si manca, la data en què el corresponent tipus o model es va deixar de fabricar. Per gaudir d’aquesta bonificació els interessats hauran d’instar la seva concessió indicant les característiques del vehicle, la seva matrícula i la causa del benefici. 
 
@@ -600,13 +547,10 @@ En funció de la classe de carburant o les característiques del motor i la seva
 |-De 12 fins a 15,99 cavalls fiscals|71,94|1.45|104,31 €|
 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 20 de 109
 
 <!-- pàgina 21 -->
 
-Ajuntament de Ciutadilla 
 
 |**POTÈNCIA I CLASSES DE VEHICLES**|**Tarifa**<br>**Llei €**|**Coef.**|**Tarifa**<br>**munic**|<br>**ipal**|
 |---|---|---|---|---|
@@ -644,13 +588,10 @@ Ajuntament de Ciutadilla
 
 - En tot cas el concepte genèric de “tractors” a què es refereix el quadre de tarifes del Real Decret Legislatiu 2/2004, comprèn tant els tractors de camions com els tractors d’obres i serveis. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 21 de 109
 
 <!-- pàgina 22 -->
 
-Ajuntament de Ciutadilla 
 
 - Les furgonetes, vehicles mixtes adaptats, Pick-up i auto-caravanes MMA ó 3.500 Kg. tributaran com a turismes d’acord amb la seva potència fiscal, llevat dels casos següents: 
 
@@ -678,13 +619,10 @@ Ajuntament de Ciutadilla
 
 4. En els casos de baixa definitiva o baixa temporal per sostracció o robatori del vehicle es prorratejarà la quota per trimestres naturals. Correspondrà al subjecte passiu pagar la part de quota corresponent als trimestres de l’any transcorreguts des de la meritació de l’impost fins al trimestre en què es produeix la baixa al Registre de trànsit, aquest inclòs. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 22 de 109
 
 <!-- pàgina 23 -->
 
-Ajuntament de Ciutadilla 
 
 5. Quan la baixa té lloc després de la meritació de l’impost i s’hagi pagat la quota, el subjecte passiu podrà sol·licitar la devolució de l’import que, per aplicació del prorrateig previst en el punt 4, li correspon percebre. 
 
@@ -704,13 +642,10 @@ Si el vehicle s’adquireix en el mateix exercici en què fou entregat a la comp
 
 4. En els supòsits de baixa, transferència i canvi de domicili que consti en el permís de circulació del vehicle, l’obligat tributari haurà d’acreditar d’estar al corrent de pagament de l’impost de l’exercici anterior al qual es pretengui aquesta alteració. A aquests efectes l’Ajuntament comunicarà a les dependències de la Prefectura provincial de tràfic telemàticament l’estat del rebut o liquidació de l’exercici anterior, així com les variacions que sobre el mateix es puguin anar produint. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 23 de 109
 
 <!-- pàgina 24 -->
 
-Ajuntament de Ciutadilla 
 
 ### **Article 9. Padrons** 
 
@@ -734,13 +669,10 @@ Així mateix, es podran incorporar també altres informacions sobre baixes i can
 
 4. L’autoliquidació de l'impost que cal practicar en el cas de noves adquisicions de vehicles es presentarà a l'oficina de l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida. En aquest Organisme es verificarà l'import de l'autoliquidació, que prèviament s’haurà ingressat en l’entitat col·laboradora. Si l'import ingressat fos incorrecte, l'Organisme practicarà la liquidació complementària que calgui. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 24 de 109
 
 <!-- pàgina 25 -->
 
-Ajuntament de Ciutadilla 
 
 ### **Disposició addicional** 
 
@@ -756,21 +688,15 @@ Així mateix, la quantia i l’abast del benefici fiscal serà, per a cada exerc
 
 Aquesta Ordenança fiscal, aprovada pel Ple en sessió celebrada el 7 de novembre del 2019, començarà a regir el dia 1 de gener de l’any 2020 i continuarà vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial els articles no modificats restaran vigents. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 25 de 109
 
 <!-- pàgina 26 -->
 
-Ajuntament de Ciutadilla 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 26 de 109
 
 <!-- pàgina 27 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança fiscal núm. 3 TAXA PER CLAVEGUERAM</u>** 
 
@@ -812,13 +738,10 @@ En ús de les facultats concedides pels articles 133.2 i 142 de la Constitució 
 
 **a)** Habitatges: 24 € anuals 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 27 de 109
 
 <!-- pàgina 28 -->
 
-Ajuntament de Ciutadilla 
 
 ### **Article 6. Exempcions i bonificacions** 
 
@@ -852,33 +775,24 @@ Les modificacions produïdes per la Llei de pressupostos generals de l'Estat o a
 
 **DILIGÈNCIA PER FER CONSTAR** que aquesta Ordenança ha estat modificada per acord del ple 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 28 de 109
 
 <!-- pàgina 29 -->
 
-Ajuntament de Ciutadilla 
 
 de data 15 de novembre de 2011. 
 
 **DILIGÈNCIA.-** Per fer constar que la present ordenança ha estat modificada per acord inicial del ple de la Corporació, en sessió celebrada el dia 8 de novembre de 2016. Publicada al BOP número 249 de data 30 de desembre 2016. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 29 de 109
 
 <!-- pàgina 30 -->
 
-Ajuntament de Ciutadilla 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 30 de 109
 
 <!-- pàgina 31 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança Fiscal número 4 TAXA PER SERVEIS DE CEMENTIRI MUNICIPAL</u>** 
 
@@ -916,13 +830,10 @@ La quota tributaria es determinarà per l'aplicació de les tarifes següents:
 
    - 15,00 € - nínxol tomba o creu per any. 15,00 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 31 de 109
 
 <!-- pàgina 32 -->
 
-Ajuntament de Ciutadilla 
 
    - € - panteó per any 
 
@@ -954,13 +865,10 @@ Nínxol planta 1a 660,00 euros Nínxol planta 2a 806,00 euros Nínxol planta 3a 
 
 3. Quan es conegui, d’ofici o per comunicació dels interessats, qualsevol variació de les dades que figuren a la matrícula, s’han d’efectuar les modificacions corresponents, que tindran efecte a partir del dia 1 de gener següent. Les baixes dins de l’exercici no donaran lloc a cap prorrateig. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 32 de 109
 
 <!-- pàgina 33 -->
 
-Ajuntament de Ciutadilla 
 
 ### **Article 9. Règim de declaració i ingrés** 
 
@@ -986,21 +894,15 @@ Les modificacions produïdes per la Llei de pressupostos generals de l'Estat o a
 
 **DILIGÈNCIA** .- Per fer constar que la present ordenança fiscal ha estat modificada per acord inicial del ple de la Corporació, en sessió celebrada el dia 09 de novembre de 2020. Així mateix, es fa constar que elevat l’acord definitiu de forma automàtica, el text íntegre de les modificacions ha estat publicat en el Butlletí Oficial de la Província de Lleida, núm. 251 de 30 de desembre de 2020. Finalment es fa constar que el text reproduït és el de l’Ordenança vigent, amb la incorporació de les diferents modificacions aprovades. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 33 de 109
 
 <!-- pàgina 34 -->
 
-Ajuntament de Ciutadilla 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 34 de 109
 
 <!-- pàgina 35 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança Fiscal núm. 5 TAXA PEL SUBMINISTRAMENT D’AIGUA</u>** 
 
@@ -1034,13 +936,10 @@ Gaudeixen d'exempció els bens immobles connectats a la xarxa municipal de distr
 
 _1.- La quantia de la taxa es determinarà aplicant les tarifes següents:_ 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 35 de 109
 
 <!-- pàgina 36 -->
 
-Ajuntament de Ciutadilla 
 
 Tarifa primera. Consum domèstic i industrial 
 
@@ -1086,13 +985,10 @@ A les tarifes anteriors cal afegir-hi, quan escaigui, l’IVA i el cànon de l�
 
 4.- En supòsits d’exigibilitat continuada de la taxa de subministrament d’aigua, s’ha d’aplicar l’article 102.3 de la Llei general tributaria. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 36 de 109
 
 <!-- pàgina 37 -->
 
-Ajuntament de Ciutadilla 
 
 5.- En cas de devolució del rebut per l’entitat bancària on es troba domiciliat el pagament per causes imputables a l’abonat, aniran a compte d’aquest la totalitat de les despeses que es produeixin amb motiu d’aquesta devolució, inclosa la liquidació dels interessos de demora corresponents. 
 
@@ -1110,21 +1006,15 @@ Aquesta Ordenança fiscal, aprovada pel Ple en sessió celebrada el 27 d’octub
 
 **DILIGÈNCIA.-** Per fer constar que la present ordenança fiscal ha estat modificada per acord inicial del ple de la Corporació, en sessió celebrada el dia 09 de novembre de 2020. Així mateix, es fa constar que elevat l’acord definitiu de forma automàtica, el text íntegre de les modificacions ha estat publicat en el Butlletí Oficial de la Província de Lleida, núm. 251 de 30 de desembre de 2020. Finalment es fa constar que el text reproduït és el de l’Ordenança vigent, amb la incorporació de les diferents modificacions aprovades. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 37 de 109
 
 <!-- pàgina 38 -->
 
-Ajuntament de Ciutadilla 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 38 de 109
 
 <!-- pàgina 39 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança fiscal núm. 6 TAXA PER LA PRESTACIÓ EL SERVEI DE GESTIÓ DE RESIDUS MUNICIPALS</u>** 
 
@@ -1154,13 +1044,11 @@ En concret, s'inclouen en aquesta categoria tots aquells residus definits com a 
 
 Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat</u> 
 
-Pàgina 39 de 109 
 
 <u>http://www.ciutadilla.cat</u>
 
 <!-- pàgina 40 -->
 
-Ajuntament de Ciutadilla 
 
 precari. 
 
@@ -1202,13 +1090,10 @@ La part bàsica de la quota per immoble es determinarà d’acord amb les tarife
 
 D)Immobles de persones no residents que gaudeixen de recollida porta a porta (PaP) i/o que disposen de contenidors tancats amb identificació d’usuari. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 40 de 109
 
 <!-- pàgina 41 -->
 
-Ajuntament de Ciutadilla 
 
 La part bàsica de la quota per immoble es determinarà d’acord amb les tarifes següents: 
 
@@ -1244,13 +1129,10 @@ La part variable de la quota es determinarà en funció del nombre de lliurament
 
 2. Una vegada s'hagi establert i funcioni el servei esmentat, les quotes es meritaran l’1 de gener de cada any i el període impositiu comprendrà l’any natural, excepte en els supòsits d’inici o cessament en la recepció del servei; en aquest cas el període impositiu s’ajustarà a aquesta circumstància. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 41 de 109
 
 <!-- pàgina 42 -->
 
-Ajuntament de Ciutadilla 
 
 <mark>3. Respecte al prorrateig de la part bàsica de la quota, s’aplicarà el previst en els apartats següents:</mark> 
 
@@ -1280,13 +1162,10 @@ L’exigibilitat de la part bàsica de la quota es produirà el mateix any de me
 
 3. A aquests efectes, tenen la consideració de residus comercials els generats per l’activitat pròpia del comerç, al detall i a l’engròs, dels serveis de restauració i bars, de les oficines i els mercats, així com de la resta del sector serveis. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 42 de 109
 
 <!-- pàgina 43 -->
 
-Ajuntament de Ciutadilla 
 
 ### **Article 10.- Subjectes passius** . 
 
@@ -1318,13 +1197,10 @@ Per a exercicis successius, aquesta acreditació s’haurà d’efectuar fins al
 
 1. La quota tributària estarà integrada per una part bàsica més una part variable que es determinarà en funció de la quantitat i tipus de residus generats, i ambdues s’exigiran per unitat de local comercial. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 43 de 109
 
 <!-- pàgina 44 -->
 
-Ajuntament de Ciutadilla 
 
 ### 1.1 Part bàsica de la quota. 
 
@@ -1362,13 +1238,10 @@ No se n’aprova cap.
 
 2. Quan la duració temporal del servei s’estengui a varis exercicis, la meritació de la taxa tindrà lloc 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 44 de 109
 
 <!-- pàgina 45 -->
 
-Ajuntament de Ciutadilla 
 
 l’1 de gener de cada any i el període impositiu comprendrà l’any natural, excepte en els supòsits d’inici o cessament en la prestació del servei; en aquest cas el període impositiu s’ajustarà a aquesta circumstància. 
 
@@ -1398,13 +1271,10 @@ Contra l’exposició pública dels padrons i de les liquidacions de cada una de
 
 2. L’exigibilitat de la part variable de la quota es produirà dins de l’any següent al de meritació, en el període que aprovi i anunciï l’Ajuntament, el qual no serà inferior a dos mesos. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 45 de 109
 
 <!-- pàgina 46 -->
 
-Ajuntament de Ciutadilla 
 
 ### **Article 17.- Infraccions i sancions.** 
 
@@ -1418,13 +1288,10 @@ Disposició final.
 
 La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació en sessió celebrada el      30/10/2025    i que ha quedat definitivament aprovada en data 11/11/2025, entrarà en vigor al dia següent al de publicació en el Butlletí Oficial de la Província i regirà fins la seva modificació o derogació expressa. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 46 de 109
 
 <!-- pàgina 47 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança fiscal núm. 7 ORDENANÇA GENERAL REGULADORA DELS PREUS PÚBLICS</u>** 
 
@@ -1472,13 +1339,10 @@ Estan obligats a pagar els preus públics els que es beneficiïn dels serveis o 
 
 En aquests casos s'han de consignar en els pressupostos de l'entitat les dotacions oportunes per a la cobertura de la diferència resultant si n'hi ha. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 47 de 109
 
 <!-- pàgina 48 -->
 
-Ajuntament de Ciutadilla 
 
 ### **Article 7.** 
 
@@ -1514,13 +1378,10 @@ El pagament de l'esmentat import és compatible amb l'exigibilitat de taxes o pr
 
 En els altres casos d'aprofitaments especials, el preu ha de ser igual o superior a la seva valoració. Salvat que en el corresponent estudi econòmic no es justifiqui una altra cosa, es partirà de l'aplicació del tipus d'interès legal en el valor de mercat del terreny de domini públic que s'ocupi. Aquest valor no ha de ser necessàriament el que figuri en l'inventari municipal i pot ser el valor cadastral de la 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 48 de 109
 
 <!-- pàgina 49 -->
 
-Ajuntament de Ciutadilla 
 
 zona, el que s'ha pagat per expropiacions en la mateixa zona el que es deriva de peritatges de tècnics municipals o d'agents de la propietat immobiliària, etc., a elecció de l'administració municipal. 
 
@@ -1550,13 +1411,10 @@ Aquesta ordenança començarà a regir a partir de la data de la seva publicaci�
 
 **DILIGÈNCIA.-** Per fer constar que la present ordenança fiscal ha estat modificada per acord inicial del ple del a Corporació, en sessió celebrada el 12 de setembre de 2018, aprovada definitivament el 02-11-18, publicada al BOP núm. 217 de 9 de novembre de 2018 començarà a regir el dia 1 de gener de 2019 i continuarà vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats, restaran vigents. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 49 de 109
 
 <!-- pàgina 50 -->
 
-Ajuntament de Ciutadilla 
 
 ### **ANNEX I** 
 
@@ -1593,13 +1451,10 @@ Per acte i dia:
 
 A aquest preus públics caldrà afegir el 21% d’IVA» 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 50 de 109
 
 <!-- pàgina 51 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança Fiscal núm. 8 IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES</u>** 
 
@@ -1623,13 +1478,10 @@ El substitut pot exigir del contribuent l’import de la quota tributària satis
 
 1. _La base imposable de l’impost està constituïda pel cost real i efectiu de la construcció,_ instal·lació o obra, s’entén per això, a aquests efectes, el cost d’execució material d’aquella. 2. No formen part de la base imposable l’impost sobre el valor afegit i altres impostos 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 51 de 109
 
 <!-- pàgina 52 -->
 
-Ajuntament de Ciutadilla 
 
 anàlegs propis de règims especials, les taxes, els preus públics i les altres prestacions patrimonials de caràcter públic local relacionades, si s’escau, amb la construcció, instal·lació o obra, ni tampoc els honoraris de professionals, el benefici empresarial del contractista ni qualsevol altre concepte que no integri, estrictament, el cost d’execució material. 
 
@@ -1655,13 +1507,10 @@ b) En els altres casos, la base imposable la determinaran els tècnics municipal
 
 1. S’estableix una bonificació del 95 per cent a favor de les construccions, instal·lacions o obres que siguin declarades d’especial interès o utilitat municipal per concórrer circumstàncies socials, culturals, històric artístiques o de foment de l’ocupació que justifiquin la declaració. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 52 de 109
 
 <!-- pàgina 53 -->
 
-Ajuntament de Ciutadilla 
 
 2. S’estableix una bonificació del 70 per cent a favor de les construccions, instal·lacions o obres que afavoreixin les condicions d’accés i habitabilitat dels discapacitats, promoció de l’accessibilitat i de supressió de barreres arquitectòniques, com ara la instal·lació d’ascensors en edificis existents d’habitatge plurifamiliar, amb més de 20 anys d’antiguitat, en els quals hi hagi constituïda la corresponent comunitat de propietaris o que corresponguin a un règim de lloguer o les obres d’adequació de voreres per a la senyalització d’un gual per a vehicles de minusvàlids. 
 
@@ -1673,21 +1522,15 @@ _La inspecció i recaptació de l’Impost es realitzarà d’acord amb el que p
 
 **Disposició final.** _Aquesta ordenança fiscal entrarà en vigor l’1.1.2021 i romandrà vigent fins a la seua modificació o derogació.”_ 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 53 de 109
 
 <!-- pàgina 54 -->
 
-Ajuntament de Ciutadilla 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 54 de 109
 
 <!-- pàgina 55 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança Fiscal núm. 9 TAXA PER L’EXPEDICIÓ DE LLICÈNCIES URBANÍSTIQUES, AMBIENTALS O COMUNICACIONS PRÈVIES</u>** 
 
@@ -1711,13 +1554,10 @@ d) Aquelles que siguin propietàries o posseïdores o, si s’escau, arrendatàr
 
 En relació amb les llicencies urbanístiques, en tot cas tindran la condició de substituts del contribuent els constructors i els contractistes de les obres. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 55 de 109
 
 <!-- pàgina 56 -->
 
-Ajuntament de Ciutadilla 
 
 ### **Article 4. Beneficis fiscals** 
 
@@ -1754,13 +1594,10 @@ La quota tributaria es determina per una quantitat fixa que s’assenyala segons
 |Canvi no substancial|40,00|
 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 56 de 109
 
 <!-- pàgina 57 -->
 
-Ajuntament de Ciutadilla 
 
 |Canvi titular||40,00|
 |---|---|---|
@@ -1782,13 +1619,10 @@ Ajuntament de Ciutadilla
 |Canvi<br>titular||170,00|
 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 57 de 109
 
 <!-- pàgina 58 -->
 
-Ajuntament de Ciutadilla 
 
 |Baixa|105,00|
 |---|---|
@@ -1823,13 +1657,10 @@ La taxa es merita quan es presenta la sol·licitud per iniciar l’actuació o l
 
 ### **Article 9. Infraccions i sancions tributàries** 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 58 de 109
 
 <!-- pàgina 59 -->
 
-Ajuntament de Ciutadilla 
 
 El règim d’infraccions i sancions tributàries que, en relació a la taxa regulada en aquesta Ordenança, resultin procedents, s’aplicarà allò previst en el Títol IV de la Llei 58/2003, de 17 de desembre, general tributària. 
 
@@ -1847,21 +1678,15 @@ Els preceptes d’aquesta Ordenança Fiscal que, per raons sistemàtiques reprod
 
 **DILIGÈNCIA.-** Per fer constar que la present ordenança fiscal ha estat modificada per acord inicial del ple de la Corporació, en sessió celebrada el dia 09 de novembre de 2020. Així mateix, es fa constar que elevat l’acord definitiu de forma automàtica, el text íntegre de les modificacions ha estat publicat en el Butlletí Oficial de la Província de Lleida, núm. 251 de 30 de desembre de 2020. Finalment es fa constar que el text reproduït és el de l’Ordenança vigent, amb la incorporació de les diferents modificacions aprovades.. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 59 de 109
 
 <!-- pàgina 60 -->
 
-Ajuntament de Ciutadilla 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 60 de 109
 
 <!-- pàgina 61 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança Fiscal núm. 11 TAXA PER LA CELEBRACIÓ DE FESTES MAJORS AL MUNICIPI DE CIUTADILLA</u>** 
 
@@ -1891,13 +1716,10 @@ La quantia del preu públic regulat en aquesta ordenança serà de **50,00** eur
 
 Aquesta Ordenança fiscal, aprovada pel Ple en sessió celebrada el 27 d’octubre de 2009 començarà a regir el dia 1 de gener de 2010 **,** i continuarà vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats, restaran vigents. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 61 de 109
 
 <!-- pàgina 62 -->
 
-Ajuntament de Ciutadilla 
 
 **DILIGÈNCIA.-** Per fer constar que la present ordenança fiscal ha estat modificada per acord inicial del ple del a Corporació, en sessió celebrada el 12 de setembre de 2018, aprovada definitivament el 02-11-18, publicada al BOP núm. 217 de 9 de novembre de 2018 i començarà a regir el dia 1 de gener de 2019 i continuarà vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats, restaran vigents. 
 
@@ -1905,13 +1727,10 @@ Ajuntament de Ciutadilla
 
 Les modificacions produïdes per la Llei de pressupostos generals de l'Estat o altra norma de rang legal que afectin a qualsevol element d'aquest impost seran d'aplicació automàtica dins l'àmbit d'aquesta Ordenança. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 62 de 109
 
 <!-- pàgina 63 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança Fiscal núm. 12 IMPOST SOBRE L’ INCREMENT DE VALOR DELS TERRENYS DE NATURALESA URBANA</u>** 
 
@@ -1937,13 +1756,10 @@ Ajuntament de Ciutadilla
 
    - c) Les transmissions de béns immobles entre cònjuges o a favor dels fills, a conseqüència del compliment de sentències en els casos de nul·litat, separació o divorci matrimonial, sigui quin sigui el règim econòmic matrimonial. . Així mateix, no es produirà la subjecció a l'impost en els supòsits de transmissions de béns immobles a títol lucratiu en benefici de les filles, fills, menors o persones amb discapacitat subjectes a pàtria potestat, tutela o amb mesures de suport per a l'exercici adequat de la seva capacitat jurídica, l'exercici de la qual es durà a terme per les dones mortes com a conseqüència de violència contra la dona, en els termes en què es defineixi per la llei o pels instruments internacionals ratificats per Espanya, quan aquestes transmissions lucratives portin causa de la defunció esmentada. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 63 de 109
 
 <!-- pàgina 64 -->
 
-Ajuntament de Ciutadilla 
 
 - d) No estarà subjecte a l’impost en les transmissions de terrenys de naturalesa urbana derivades d'operacions a les quals resulti aplicable el règim especial de fusions, escissions, aportacions de branques d’activitat o aportacions no dineràries especials, a excepció dels terrenys que s'aportin a l'empara del que preveu l'article 87 de la Llei 27/2014, de 27 de novembre, de l’impost de societats, quan no estiguin integrats en una branca d’activitat. 
 
@@ -1963,13 +1779,10 @@ Ajuntament de Ciutadilla
 
 - l) Les aportacions o transmissions de béns immobles fetes entre els citats fons d’actius bancaris (FAB) durant el període de temps de manteniment de l’exposició del Fons de Reestructuració Ordenada Bancària (FROB) als fons, previst en 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 64 de 109
 
 <!-- pàgina 65 -->
 
-Ajuntament de Ciutadilla 
 
 l’apartat 10 de la disposició addicional desena de la Llei 9/2012, de 14 de novembre, de reestructuració i resolució d’entitats de crèdit. 
 
@@ -1993,13 +1806,10 @@ En la posterior transmissió dels immobles a què es refereix aquesta lletra, pe
 
 2. En els supòsits a què es refereix la lletra b) de l’apartat anterior, tindrà la consideració de subjecte passiu substitut del contribuent la persona física o jurídica o l’entitat a què es refereix l’article 35.4 de la Llei general tributària que adquireixi el terreny o a favor 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 65 de 109
 
 <!-- pàgina 66 -->
 
-Ajuntament de Ciutadilla 
 
 de la qual es constitueixi o transmeti el dret real de què es tracti, quan el contribuent sigui una persona física no resident a Espanya. 
 
@@ -2031,13 +1841,10 @@ Per a poder gaudir d’aquest benefici fiscal caldrà reunir els següents requi
 
 Amb la sol·licitud caldrà aportar la següent documentació: 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 66 de 109
 
 <!-- pàgina 67 -->
 
-Ajuntament de Ciutadilla 
 
    - Acreditació del fet que el bé immoble es troba dins del perímetre delimitat com a conjunt historicoartístic, o que ha estat declarat individualment d’interès cultural. 
 
@@ -2061,13 +1868,10 @@ Respecte al concepte d’unitat familiar, s’estarà a allò que disposa la Lle
 
    - a) L’Estat, les comunitats autònomes i les entitats locals, a les quals pertanyi el municipi, així com els organismes autònoms de l’Estat i les entitats de dret públic d’anàleg caràcter de les comunitats autònomes i de les dites entitats locals. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 67 de 109
 
 <!-- pàgina 68 -->
 
-Ajuntament de Ciutadilla 
 
 - b) El municipi d’imposició i altres entitats locals integrades o a les que s’integri dit municipi, així com les seves respectives entitats de dret públic d’anàleg caràcter als Organismes Autònoms de l’Estat. 
 
@@ -2095,13 +1899,10 @@ No obstant això, en la transmissió de terrenys o en la constitució o transmis
 
 1. La base imposable d'aquest impost està constituïda per l'increment del valor dels terrenys de naturalesa urbana manifestat en el moment de la meritació i experimentat al llarg d'un període màxim de vint anys. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 68 de 109
 
 <!-- pàgina 69 -->
 
-Ajuntament de Ciutadilla 
 
 2. Per a determinar la base imposable de l'impost, es multiplicarà el valor del terreny en el moment de la meritació pel coeficient fixat a l'apartat 8 d'aquest article corresponent al període de generació de l'increment del valor. En cas que el període de generació sigui inferior a un any, es prorratejarà el coeficient anual tenint en compte el nombre de mesos complerts, sense tenir en compte les fraccions de mes. 
 
@@ -2123,13 +1924,10 @@ Quan el terreny, encara que sigui de naturalesa urbana en el moment de la merita
 
    - b) Ús i estatge 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 69 de 109
 
 <!-- pàgina 70 -->
 
-Ajuntament de Ciutadilla 
 
 El valor dels drets reals d'ús i estatge és el que resulta d'aplicar al 75% del valor del terreny sobre el qual s'han d’imposar, les regles corresponents a la valoració dels usdefruits temporals o vitalicis, segons els casos. 
 
@@ -2155,13 +1953,10 @@ En cas que no s'especifiqui el nombre de noves plantes, caldrà atenir-se, per t
 
 8. Per a determinar la base imposable, es multiplicarà el valor del terreny en el moment de la meritació pel coeficient que correspongui al període de generació de l'increment de valor establert en el quadre següent: 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 70 de 109
 
 <!-- pàgina 71 -->
 
-Ajuntament de Ciutadilla 
 
 |**Període**|**coeficient**|**Període**|**coeficient**|
 |---|---|---|---|
@@ -2188,13 +1983,10 @@ Si a conseqüència de l'actualització dels coeficients màxims establerts en l
 
 12. Per a determinar l'import de l'increment de valor no poden computar-se les despeses o tributs que gravin les esmentades transmissions. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 71 de 109
 
 <!-- pàgina 72 -->
 
-Ajuntament de Ciutadilla 
 
 13. Quan es tracti de la transmissió d'un immoble en el qual hi hagi sòl i construcció, es prendrà com a valor del sòl a aquests efectes, el que resulti d'aplicar la proporció que representi en la data de meritació de l'impost el valor cadastral del terreny respecte del valor cadastral total. Aquesta proporció s'aplicarà tant al valor de transmissió com, si s’escau, al valor d'adquisició. 
 
@@ -2227,13 +2019,10 @@ La quota serà el resultat d'aplicar a la base imposable el tipus de gravamen se
 
 2. El període de generació és el temps durant el qual s'ha fet palès l'increment de valor que grava l'impost. Per a la seva determinació, hom prendrà els anys complets transcorreguts entre la data de l'anterior adquisició del terreny de què es tracti o de la constitució o transmissió igualment anterior d'un dret real de gaudi limitatiu del domini sobre aquest i la data de realització del nou fet imposable, sense considerar les fraccions d'any. En el cas que el període de generació sigui inferior a un any, es prorratejarà el coeficient anual per mesos, sense tenir en compte les fraccions de mes. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 72 de 109
 
 <!-- pàgina 73 -->
 
-Ajuntament de Ciutadilla 
 
 3. Als efectes del que es disposa en l'apartat anterior es considerarà com a data de la transmissió: 
 
@@ -2257,13 +2046,10 @@ Els subjectes passius hauran de presentar declaració davant l’ajuntament o da
 
    - a) Els subjectes passius estaran obligats a presentar davant de l’ajuntament o a les oficines de l’OAGRTL la declaració de la transmissió efectuada, on s’han d’incloure tots els elements de la relació tributària imprescindibles per practicar la liquidació corresponent. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 73 de 109
 
 <!-- pàgina 74 -->
 
-Ajuntament de Ciutadilla 
 
    - b) Cal presentar una declaració per a cadascuna de les finques o drets transferits, fins i tot en el cas que s’hagi formalitzat la transmissió en un sol instrument, fent-hi constar expressament la referència cadastral. 
 
@@ -2287,13 +2073,10 @@ Ajuntament de Ciutadilla
 
 ### **Article 11. Liquidacions tributàries** 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 74 de 109
 
 <!-- pàgina 75 -->
 
-Ajuntament de Ciutadilla 
 
 5. L'Ajuntament o organisme gestor del tribut practicarà liquidacions tributàries a conseqüència d'aquells fets, actes i negocis que impliquin la generació del fet imposable. 
 
@@ -2319,13 +2102,10 @@ Ajuntament de Ciutadilla
 
    - c) L'import d'aquests recàrrecs es reduirà en el 25% sempre que es realitzi l'ingrés total de l'import restant del recàrrec i del total del deute de la liquidació practicada 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 75 de 109
 
 <!-- pàgina 76 -->
 
-Ajuntament de Ciutadilla 
 
 per l'administració derivada de la declaració extemporània, al temps de la seva presentació o en el termini de l'article 62.2 de la Llei general tributària. 
 
@@ -2349,13 +2129,10 @@ Els beneficis fiscals concedits a l’empara d’aquesta ordenança i que es pug
 
 Així mateix, la quantia i l’abast del benefici fiscal serà, per a cada exercici objecte de tributació, els que determini l’ordenança fiscal reguladora del present impost, vigent per a l’exercici de què es tracti. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 76 de 109
 
 <!-- pàgina 77 -->
 
-Ajuntament de Ciutadilla 
 
 ### **<u>Ordenança Fiscal núm. 13 TAXA PER EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS</u>** 
 
@@ -2387,13 +2164,10 @@ Són subjectes passius contribuents les persones físiques i jurídiques i les e
 
 2. Seran responsables subsidiaris els administradors de les societats i els síndics, els interventors o 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 77 de 109
 
 <!-- pàgina 78 -->
 
-Ajuntament de Ciutadilla 
 
 liquidadors de fallides, concursos, societats i entitats en general, en els supòsits i amb l'abast que assenyala l'article 40 de la Llei General Tributària. 
 
@@ -2433,13 +2207,10 @@ Les certificacions o documents que expedeixi l'administració municipal en virtu
 
 ### **Article 10. Infraccions i sancions** 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 78 de 109
 
 <!-- pàgina 79 -->
 
-Ajuntament de Ciutadilla 
 
 En tot allò relatiu a la qualificació d’infraccions tributàries i de les sancions que els corresponguin en cada cas, hom s’ajustarà al que disposa l’article 181 i següents de la Llei General Tributaria 
 
@@ -2461,21 +2232,15 @@ Les modificacions produïdes per la Llei de pressupostos generals de l'Estat o a
 
 Compulses 0,50€ Certificats l’emissió dels quals no tingui aprovada una taxa o preu específic: 1,00€ Llicència d’armes d’aire comprimit: 10,00 € 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 79 de 109
 
 <!-- pàgina 80 -->
 
-Ajuntament de Ciutadilla 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 80 de 109
 
 <!-- pàgina 81 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança fiscal núm. 14 TAXA PER L’OCUPACIÓ DE TERRENYS D’ÚS PÚBLIC AMB PARADES, BARRAQUES, CASETES DE VENDA, ESPECTACLES, ATRACCIONS SITUATS EN TERRENYS D’ÚS PÚBLIC.</u>** 
 
@@ -2509,13 +2274,10 @@ b) Els aprofitaments seran anuals, quan s’autoritzin per a tot l’any natural
 
 3. Les tarifes d’aquesta taxa són les següents: 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 81 de 109
 
 <!-- pàgina 82 -->
 
-Ajuntament de Ciutadilla 
 
 - Parades, barraques i casetes en Festes populars i fires destinades a la venda de productes o serveis no alimentaris, amb una amplada de fins a 6 metres lineals: 20 € / dia. Per cada metre lineal de més, s’incrementa la taxa en 5 €. 
 
@@ -2543,13 +2305,10 @@ Ajuntament de Ciutadilla
 
 7. Les autoritzacions tindran caràcter personal i no podran cedir-se o sot arrendar-se a tercers. L’ incompliment d’ aquest precepte provocarà l’ anul·lació de la llicència. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 82 de 109
 
 <!-- pàgina 83 -->
 
-Ajuntament de Ciutadilla 
 
 ### **Article 7. Meritació** 
 
@@ -2581,13 +2340,10 @@ Ajuntament de Ciutadilla
 
 sol·licitud d’ autorització per gaudir de l’ aprofitament especial cal presentar, degudament emplenat, l’ imprès d’ autoliquidació de la taxa. Alternativament, es poden presentar a l’ Ajuntament els elements de la declaració per tal que el funcionari municipal competent presti l’ assistència necessària per determinar el deute. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 83 de 109
 
 <!-- pàgina 84 -->
 
-Ajuntament de Ciutadilla 
 
 3. Per al cas d’aprofitaments ja autoritzats i prorrogats, el pagament de la taxa s’ ha de fer _en el primer trimestre de cada any._ 
 
@@ -2613,13 +2369,10 @@ Aquesta ordenança fiscal, aprovada pel Ple en sessió celebrada el 15 de novemb
 
 Publicada al BOP número 214 de data 7 de novembre de 2017. Començarà a regir el dia 1 de gener de 2018 i continuarà vigent mentre no se n’acordi la modificació i derogació. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 84 de 109
 
 <!-- pàgina 85 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança fiscal núm. 15 ORDENANÇA REGULADORA DEL PREU PÚBLIC PER A LA CELEBRACIÓ DE CASAMENTS CIVILS EN DEPENDÈNCIES MUNICIPALS AUTORITZADES.</u>** 
 
@@ -2657,13 +2410,11 @@ Es meritarà el preu públic per la prestació del servei de celebració de matr
 
 Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat</u> 
 
-Pàgina 85 de 109 
 
 <u>http://www.ciutadilla.cat</u>
 
 <!-- pàgina 86 -->
 
-Ajuntament de Ciutadilla 
 
 l’Alcalde o Regidor en qui delegui, en dependències municipals autoritzades. 
 
@@ -2683,13 +2434,10 @@ La present Ordenança fiscal, la redacció definitiva de la qual ha estat aprova
 
 Contra l’aprovació definitiva d’aquesta ordenança fiscal es podrà interposar recurs contenciós administratiu davant el Tribunal Superior de justícia de Catalunya, en el termini de dos mesos comptats des del dia següent al de la publicació d’aquesta anuncis en el BOP. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 86 de 109
 
 <!-- pàgina 87 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança fiscal núm. 16 PREU PÚBLIC PER LA PRESTACIÓ DE SERVEI DE BÀSCULA MUNICIPAL</u>** 
 
@@ -2721,13 +2469,10 @@ Estan obligats al pagament dels preus públics reguilats en aquesta Ordenança l
 
 - Servei de pes i mesurament. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 87 de 109
 
 <!-- pàgina 88 -->
 
-Ajuntament de Ciutadilla 
 
 
 <!-- Start of picture text -->
@@ -2739,13 +2484,10 @@ Cada pesada  1€<br><!-- End of picture text -->
 
 La present Ordenança, aprovada pel Ple en sessió celebrada el dia12 de novembre de 2013, començarà a regir a partir del dia següent al de la seva publicació en el BOP i es mantindrà vigent mentre no s’acordi la modificació o derogació. En cas e modificació parcial, els articles no modificats continuaran vigents. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 88 de 109
 
 <!-- pàgina 89 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança fiscal núm. 17 TAXA PER L’OCUPACIÓ DEL SUBSÒL, SÒL I VOL DE LA VIA PÚBLICA PER EMPRESES SUBMINISTRADORES DE SERVEIS</u>** 
 
@@ -2771,13 +2513,10 @@ De conformitat amb el que disposen els articles 4 i 106 de la Llei 7/1985, de 2 
 
 A aquests efectes, s’inclou entre les empreses explotadores d’aquests serveis, les empreses distribuïdores i comercialitzadores d’aquests. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 89 de 109
 
 <!-- pàgina 90 -->
 
-Ajuntament de Ciutadilla 
 
 2. Als efectes de la taxa aquí regulada, tenen la consideració de subjectes passius les empreses o entitats explotadores a les que fa referència l’apartat anterior, tant si són titular de les corresponents xarxes a través de les quals s’efectuen els subministraments com si, no sent titulars d’aquestes, ho són per dret d’ús, accés o interconnexió a les mateixes. 
 
@@ -2807,13 +2546,10 @@ A títol merament enunciatiu i no limitador, tenen la consideració d’ingresso
 
 4. No s’inclouran entre els ingressos bruts, a aquests efectes, els impostos indirectes que graven 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 90 de 109
 
 <!-- pàgina 91 -->
 
-Ajuntament de Ciutadilla 
 
 els serveis prestats ni les partides o quantitats cobrades per compte de tercers que no constitueixin un ingrés propi de l’entitat que és subjecte passiu de la taxa. 
 
@@ -2857,13 +2593,10 @@ La taxa s’acredita i neix l’obligació de contribuir en el moment en que s�
 
 - c) En aquells supòsits en els quals la utilització o l’aprofitament no requereixi llicència o autorització o, 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 91 de 109
 
 <!-- pàgina 92 -->
 
-Ajuntament de Ciutadilla 
 
 si s’escau, aquesta no hagués estat sol·licitada, i sense perjudici de les responsabilitats que pertoquin, des del moment en que s’ha iniciat la utilització o l’aprofitament. 
 
@@ -2899,13 +2632,10 @@ Els preceptes de la present Ordenança fiscal que, per raons sistemàtiques repr
 
 La present Ordenança fiscal, aprovada provisionalment pel Ple de la corporació en sessió celebrada el 12 de novembre de 2013 i regirà des del dia 1 de gener de 2014. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 92 de 109
 
 <!-- pàgina 93 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança fiscal núm. 18 TAXA PER LA PRESTACIÓ DEL SERVEI DE PISCINES</u>** 
 
@@ -2941,13 +2671,10 @@ l’entrada personal a les piscines:
 
 **_ENTRADA INDIVIDUAL_** _(dia sencer o mig dia indistintament) 4,00€_ 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 93 de 109
 
 <!-- pàgina 94 -->
 
-Ajuntament de Ciutadilla 
 
 ### **_<mark>ABONAMENTS DE TEMPORADA INDIVIDUAL:</mark>_** 
 
@@ -2976,13 +2703,10 @@ La present Ordenança fiscal, aprovada provisionalment pel Ple de la corporació
 
 **DILIGÈNCIA** .- Per fer constar que la present ordenança fiscal ha estat modificada per acord inicial del ple del a Corporació, en sessió celebrada el 12 de setembre de 2018, aprovada definitivament el 02-11-18, publicada al BOP núm. 217 de 9 de novembre de 2018 i començarà a regir el dia 1 de gener de 2019 i continuarà vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats, restaran vigents. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 94 de 109
 
 <!-- pàgina 95 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança fiscal núm. 19 PREU PÚBLIC PER LA PRESTACIÓ DE SERVEI DE CÀRREGA D’AIGUA DE L’HIDRANT MUNICIPAL</u>** 
 
@@ -3014,13 +2738,10 @@ Estan obligats al pagament dels preus públics regulats en aquesta Ordenança le
 
 SERVEI DE CÀRREGA D’AIGUA DE L’HIDRANT MUNICIPAL 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 95 de 109
 
 <!-- pàgina 96 -->
 
-Ajuntament de Ciutadilla 
 
  Servei de càrrega d’aigua de l’hidrant municipal. 
 
@@ -3036,13 +2757,10 @@ Aquesta Ordenança fiscal, aprovada pel Ple en sessió celebrada el 8 de novembr
 
 Les modificacions produïdes per la Llei de pressupostos generals de l'Estat o altra norma de rang legal que afectin a qualsevol element d'aquesta taxa seran d'aplicació automàtica dins l'àmbit d'aquesta Ordenança. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 96 de 109
 
 <!-- pàgina 97 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança fiscal núm. 20 IMPOST SOBRE ACTIVITATS ECONÒMIQUES</u>** 
 
@@ -3066,13 +2784,10 @@ Ajuntament de Ciutadilla
 
    - e- Quan no existeixi limitació de responsabilitat patrimonial, la quantia íntegra dels deutes pendents. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 97 de 109
 
 <!-- pàgina 98 -->
 
-Ajuntament de Ciutadilla 
 
 - f- Quan legalment s’hagi limitat la responsabilitat, el valor de la quota de liquidació que els correspongui. 
 
@@ -3108,13 +2823,10 @@ Es podran transmetre els deutes acreditats en la data d’extinció de la person
 
    - A) L'Estat, les comunitats autònomes i les entitats locals, així com els organismes autònoms de l’Estat i les entitats de dret públic de caràcter anàleg de les comunitats autònomes i de les entitats locals. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 98 de 109
 
 <!-- pàgina 99 -->
 
-Ajuntament de Ciutadilla 
 
 - B) Els subjectes passius que iniciïn l’exercici de la seva activitat en territori espanyol, durant els dos primers períodes impositius d’aquest impost en què es dugui a terme l’activitat. No es considerarà que s’ha produït l’inici de l’exercici d’una activitat en els següents supòsits: 
 
@@ -3154,13 +2866,10 @@ A efectes de l’aplicació de l’exempció prevista en aquesta lletra, es tind
 
 - 2a) L’import net de la xifra de negocis serà, en el cas dels subjectes passius de l’impost sobre 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 99 de 109
 
 <!-- pàgina 100 -->
 
-Ajuntament de Ciutadilla 
 
 societats o dels contribuents per l’impost sobre la renda de no residents, el del període impositiu respecte del qual hagués finalitzat el termini de presentació de declaracions per aquests tributs l’any anterior al de l’acreditament de l’impost sobre activitats econòmiques. En el cas de les societats civils i les entitats a què es refereix l’article 35.4 de la Llei general tributària, l’import net de la xifra de negocis serà el que correspongui al penúltim any anterior al de l’acreditament d’aquest impost. Si el dit període impositiu hagués tingut una durada inferior a l’any natural, l’import net de la xifra de negocis s’elevarà a l’any. 
 
@@ -3182,13 +2891,10 @@ Són societats dominades les que es trobin en relació amb la dominant en algun 
 
 - F) Les associacions i fundacions de disminuïts físics, psíquics i sensorials, sense finalitat de lucre, per les activitats de caràcter pedagògic, científic, assistencials i d'ocupació que per a l'ensenyament, educació, rehabilitació i tutela de disminuïts realitzin, encara que venguin els 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 100 de 109
 
 <!-- pàgina 101 -->
 
-Ajuntament de Ciutadilla 
 
 productes dels tallers dedicats a les esmentades finalitats, sempre que l’import d’aquesta venda, sense utilitat per a cap particular o tercera persona, es destini, exclusivament, a l’adquisició de matèries primeres o al sosteniment de l’establiment. 
 
@@ -3214,13 +2920,10 @@ productes dels tallers dedicats a les esmentades finalitats, sempre que l’impo
 
 6. La concessió de les bonificacions establertes en l’article 5 són de caràcter pregat, llevat de l’establerta per al règim fiscal de les cooperatives. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 101 de 109
 
 <!-- pàgina 102 -->
 
-Ajuntament de Ciutadilla 
 
 7. Les sol·licituds per al reconeixement dels beneficis fiscals regulats en els articles 4 i 5 d’aquesta Ordenança amb caràcter pregat s'han de presentar a l’Ajuntament o a l’organisme gestor del tribut, i hauran d'anar acompanyades de la documentació acreditativa. L'acord pel qual s'accedeixi a la petició fixarà l'exercici des del qual el benefici s'entén concedit. 
 
@@ -3250,13 +2953,10 @@ El coeficient 1,31 s’aplicarà en tot cas per a la determinació de la quota c
 
 Quan al moment de practicar la liquidació es desconegui l’import net del volum de negoci per causes 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 102 de 109
 
 <!-- pàgina 103 -->
 
-Ajuntament de Ciutadilla 
 
 imputables al subjecte passiu, es podrà efectuar una liquidació provisional amb aplicació del coeficient 1,31, a expenses de la regularització posterior que sigui procedent. 
 
@@ -3287,13 +2987,10 @@ CATEGORIA FISCAL DE LES VIES PÚBLIQUES
 
 També, i en el cas de baixa per cessament en l'exercici de l'activitat, les quotes seran prorratejades per trimestres naturals, exclòs aquell en el que es produeixi aquest cessament. Amb tal fi els subjectes passius podran sol·licitar la devolució de la part de la quota corresponent 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 103 de 109
 
 <!-- pàgina 104 -->
 
-Ajuntament de Ciutadilla 
 
 als trimestres naturals en els quals no s'hagués exercit l'activitat. 
 
@@ -3321,13 +3018,10 @@ Transcorregut el període voluntari de cobrament sense que s'hagi efectuat l'ing
 
 El tipus d'interès és el vigent al llarg del període en què s'acrediti, fixat conforme al que disposa l'article 26.6 de la Llei general tributària. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 104 de 109
 
 <!-- pàgina 105 -->
 
-Ajuntament de Ciutadilla 
 
 ### **Article 12. Comprovació i investigació** 
 
@@ -3355,13 +3049,10 @@ En el cas que la data de cessament declarada sigui anterior al termini indicat e
 
 - b. Igualment els subjectes passius inclosos a la matrícula de l’impost que tinguin el dret a gaudir d’una exempció, estaran obligats a presentar declaració de baixa a la matrícula. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 105 de 109
 
 <!-- pàgina 106 -->
 
-Ajuntament de Ciutadilla 
 
 ### 3. Declaracions de variacions 
 
@@ -3381,13 +3072,10 @@ Els beneficis fiscals concedits a l’empara d’aquesta ordenança i que es pug
 
 Aquesta Ordenança fiscal, aprovada pel Ple en sessió celebrada en data 09 de novembre de 2020, començarà a regir el dia 1 de gener de 2021 **,** i continuarà vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats, restaran vigents. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 106 de 109
 
 <!-- pàgina 107 -->
 
-Ajuntament de Ciutadilla 
 
 ## **<u>Ordenança fiscal num. 21 REGULADORA DEL PROCEDIMENT SOBRE VERIFICACIÓ D'HABITATGES BUITS. ORDENANÇA FISCAL 21.</u>** 
 
@@ -3409,13 +3097,10 @@ El Pla Supralocal d’Habitatge Solidari de l’Urgell (PSHSU 2022-2028) determi
 
 Atesa la gran quantitat de població amb necessitat d’habitatge i la manca de recursos públics suficients per fer-hi front, és necessari detectar i comprovar per part d’aquest Ajuntament els 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 107 de 109
 
 <!-- pàgina 108 -->
 
-Ajuntament de Ciutadilla 
 
 habitatges desocupats injustificadament, i a la necessitat de potenciar la seva incorporació al mercat immobiliari, preferentment de lloguer, elaborant programes d’inspecció com a eina per detectar l’existència d’habitatges desocupats, i que la Llei 18/2007, n’estableix l’obligació en tots els municipis definits com a àrees de demanda residencial forta i acreditada. 
 
@@ -3445,13 +3130,10 @@ habitatges desocupats injustificadament, i a la necessitat de potenciar la seva 
 
 - La present ordenança té per objecte regular la tramitació comuna a tots els expedients de verificació d'ús anòmal de l'habitatge en cas d'habitatge buit. En tot allò que no sigui objecte de la regulació específica d'aquesta ordenança, el procediment es regirà per la Llei 39/2015, d'1 d'octubre, del procediment administratiu comú de les administracions públiques, la Llei 40/2015, de 1 de octubre, de Règim Jurídic del Sector Públic de Catalunya, la Llei 18/2007, de 28 de desembre, del dret a l'habitatge, el Decret 75/2014, de 27 de maig, del Pla per al dret a l'habitatge i la normativa vigent de règim local. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 108 de 109
 
 <!-- pàgina 109 -->
 
-Ajuntament de Ciutadilla 
 
 ### **Article 2.- Finalitat.** 
 
@@ -3487,13 +3169,10 @@ Són causes justificades de desocupació permanent, entre d'altres:
 
 ### **Article 7.- Inscripció i manteniment del Registre Municipal d'Immobles Desocupats.** 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 109 de 109
 
 <!-- pàgina 110 -->
 
-Ajuntament de Ciutadilla 
 
 - 7.1. En el termini d'un mes des que entri en vigor el present Reglament, els contribuents de l'Impost sobre Béns Immobles, i en el seu cas els usufructuaris o titulars d'altres drets reals d'ús i gaudi sobre els immobles de caràcter residencial que es considerin desocupats amb caràcter permanent, de conformitat amb els articles anteriors, hauran de presentar una declaració a l'Ajuntament, en el model que aquest aprovi, als efectes de la inscripció de l'immoble en el Registre Municipal d'Immobles Desocupats. 
 
@@ -3533,13 +3212,11 @@ Els criteris que regiran el programa d'inspecció d'habitatges, a part dels que 
 
 Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat</u> 
 
-Pàgina 110 de 109 
 
 <u>http://www.ciutadilla.cat</u>
 
 <!-- pàgina 111 -->
 
-Ajuntament de Ciutadilla 
 
 ### **Article 10.- Sol•licitud Informació.** 
 
@@ -3573,13 +3250,10 @@ La resolució que incoarà l'expedient traslladarà l'informe emès per l'inspec
 
 El procediment s'instruirà amb la ratificació de l'informe d'inspecció i la pràctica de les proves que hagin estat proposades per l'interessat i admeses. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 111 de 109
 
 <!-- pàgina 112 -->
 
-Ajuntament de Ciutadilla 
 
 ### **Article 13.- Resolució** . 
 
@@ -3611,13 +3285,10 @@ En virtut de l'article 117 de la Llei 18/2007 la imposició de les sancions admi
 
 a) Si hi ha intencionalitat b) La naturalesa o transcendència dels perjudicis causats, tant a l'Administració com a als usuaris d'habitatges c) Els beneficis econòmics obtinguts com a conseqüència de la infracció f) La repercussió social dels fets g) La generalització de la infracció h) El grau de participació en la comissió o en la omissió. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 112 de 109
 
 <!-- pàgina 113 -->
 
-Ajuntament de Ciutadilla 
 
 En aquest sentit, la comprovació de l'existència de cadascú d'aquests criteris en l'expedient sancionador que es tramiti comportarà un increment del tipus mínim de la sanció en un 10 %. 
 
@@ -3639,7 +3310,5 @@ La present ordenança entrarà en vigor l'endemà de la data de publicació al B
 
 Com és preceptiu, la modificació de normes de rang superior tindrà els efectes pertinents sobre els preceptes d'aquesta ordenança, sense necessitat de reforma expressa. 
 
-Plaça Major 1 25341 – Ciutadilla Tel./Fax: 973303010 <u>ajuntament@ciutadilla.cat http://www.ciutadilla.cat</u> 
 
-Pàgina 113 de 109
 

@@ -138,9 +138,7 @@ Sobre la base d’aquests antecedents, aquesta alcaldia presidència proposa al 
 
 **<mark>Únic.-</mark>** <mark>Aprovar el compte general de la corporació de l'exercici 2020 i remetre’l a la Sindicatura de Comptes.”</mark> 
 
-CODI DE L’EXPEDIENT: 303  NOM DE L’EXPEDIENT: 2021_303_PLE 1 DE 13 DE GENER SESSIO ORDINARIA 
 
-Plaça Església, núm. 1 – 08278 Talamanca  Telèfon: 938270036  Fax: 938270042  talamanca@diba.cat  www.talamanca.cat  CIF P0827700F
 
 <!-- pàgina 3 -->
 
@@ -198,9 +196,7 @@ Es proposa al Ple l’aprovació dels acords que es transcriuen literalment a co
 
 <mark>Havent estat conformada aquesta certificació pel tècnic director d’obra, el Sr. Josep Maria Roca Marsinyach.</mark> 
 
-CODI DE L’EXPEDIENT: 303  NOM DE L’EXPEDIENT: 2021_303_PLE 1 DE 13 DE GENER SESSIO ORDINARIA 
 
-Plaça Església, núm. 1 – 08278 Talamanca  Telèfon: 938270036  Fax: 938270042  talamanca@diba.cat  www.talamanca.cat  CIF P0827700F
 
 <!-- pàgina 4 -->
 
@@ -260,9 +256,7 @@ Es proposa al Ple l’aprovació dels acords que es transcriuen literalment a co
 
 <mark>En data 31 de març de 2021 el Ple de l’Ajuntament de Talamanca va aprovar l’inici del procediment de contractació de les obres d’adequació del Casal de la Quintana, mitjançant un concurs i procediment obert simplificat i codi d’expedient 2021-62.</mark> 
 
-CODI DE L’EXPEDIENT: 303  NOM DE L’EXPEDIENT: 2021_303_PLE 1 DE 13 DE GENER SESSIO ORDINARIA 
 
-Plaça Església, núm. 1 – 08278 Talamanca  Telèfon: 938270036  Fax: 938270042  talamanca@diba.cat  www.talamanca.cat  CIF P0827700F
 
 <!-- pàgina 5 -->
 
@@ -313,9 +307,7 @@ ESTAT
 
 **<u>TERCER.-</u>** NOTIFICAR la present resolució en deguda forma a l’empresa contractada.” 
 
-CODI DE L’EXPEDIENT: 303  NOM DE L’EXPEDIENT: 2021_303_PLE 1 DE 13 DE GENER SESSIO ORDINARIA 
 
-Plaça Església, núm. 1 – 08278 Talamanca  Telèfon: 938270036  Fax: 938270042  talamanca@diba.cat  www.talamanca.cat  CIF P0827700F
 
 <!-- pàgina 6 -->
 
@@ -377,9 +369,7 @@ Es proposa al Ple l’adopció dels següents **ACORDS:**
 
 **<u>SEGON.-</u>** NOTIFICAR el present acord en deguda forma als interessats.” 
 
-CODI DE L’EXPEDIENT: 303  NOM DE L’EXPEDIENT: 2021_303_PLE 1 DE 13 DE GENER SESSIO ORDINARIA 
 
-Plaça Església, núm. 1 – 08278 Talamanca  Telèfon: 938270036  Fax: 938270042  talamanca@diba.cat  www.talamanca.cat  CIF P0827700F
 
 <!-- pàgina 7 -->
 
@@ -429,9 +419,7 @@ L’Ajuntament de Talamanca té previst cedir els terrenys destinats a la minide
 
 Atès que el Ple de l’Ajuntament de Talamanca, en la sessió extraordinària celebrada el dia 21 d’octubre de 2021, va aprovar inicialment la referida Modificació Puntual de les Normes Subsidiàries 
 
-CODI DE L’EXPEDIENT: 303  NOM DE L’EXPEDIENT: 2021_303_PLE 1 DE 13 DE GENER SESSIO ORDINARIA 
 
-Plaça Església, núm. 1 – 08278 Talamanca  Telèfon: 938270036  Fax: 938270042  talamanca@diba.cat  www.talamanca.cat  CIF P0827700F
 
 <!-- pàgina 8 -->
 
@@ -480,9 +468,7 @@ Per tot l’exposat, es proposa al Ple de la Corporació l’adopció dels segü
 
 **SEGON.-** Trametre el present acord juntament amb una còpia diligenciada de l'expedient administratiu complet de la proposta de modificació a la Comissió d'Urbanisme de la 
 
-CODI DE L’EXPEDIENT: 303  NOM DE L’EXPEDIENT: 2021_303_PLE 1 DE 13 DE GENER SESSIO ORDINARIA 
 
-Plaça Església, núm. 1 – 08278 Talamanca  Telèfon: 938270036  Fax: 938270042  talamanca@diba.cat  www.talamanca.cat  CIF P0827700F
 
 <!-- pàgina 9 -->
 
@@ -538,9 +524,7 @@ Es proposa al Ple l’aprovació dels acords que es transcriuen literalment a co
 
 **IV.-** En data 20 de desembre de 2017, la Junta de Govern Local, en sessió de caràcter ordinària de 20 de desembre de 2017, va aprovar l’Addenda que modificava el Pacte VUITÈ, 
 
-CODI DE L’EXPEDIENT: 303  NOM DE L’EXPEDIENT: 2021_303_PLE 1 DE 13 DE GENER SESSIO ORDINARIA 
 
-Plaça Església, núm. 1 – 08278 Talamanca  Telèfon: 938270036  Fax: 938270042  talamanca@diba.cat  www.talamanca.cat  CIF P0827700F
 
 <!-- pàgina 10 -->
 
@@ -591,9 +575,7 @@ _I d’altra part en_ **_JOSEP TARÍN CANALES_** _, Alcalde-President de l’Aju
 
 _Ambdues parts tenen la capacitat legal suficient per contractar i, en especial per a l’atorgament del present contracte i, en la representació que ostenten,_ 
 
-CODI DE L’EXPEDIENT: 303  NOM DE L’EXPEDIENT: 2021_303_PLE 1 DE 13 DE GENER SESSIO ORDINARIA 
 
-Plaça Església, núm. 1 – 08278 Talamanca  Telèfon: 938270036  Fax: 938270042  talamanca@diba.cat  www.talamanca.cat  CIF P0827700F
 
 <!-- pàgina 11 -->
 
@@ -644,9 +626,7 @@ _V.- Atès que l’Ajuntament de Talamanca està projectant la construcció d’
 
 _L’addenda núm. 2 quedarà incorporada com a part integrant del contracte d’arrendament de 20/05/09, a tots els efectes._ 
 
-CODI DE L’EXPEDIENT: 303  NOM DE L’EXPEDIENT: 2021_303_PLE 1 DE 13 DE GENER SESSIO ORDINARIA 
 
-Plaça Església, núm. 1 – 08278 Talamanca  Telèfon: 938270036  Fax: 938270042  talamanca@diba.cat  www.talamanca.cat  CIF P0827700F
 
 <!-- pàgina 12 -->
 
@@ -704,9 +684,7 @@ Es proposa al Ple l’aprovació dels acords que es transcriuen literalment a co
 
 1. Aquesta sentència és un nou intent d’agressió al model d’escola catalana i el seu enfocament pedagògic. Un model consolidat, garant de competències lingüístiques i avalat àmpliament per la societat catalana al llarg de dècades. Tant els estudis com les dades sobre els resultats de la immersió lingüística evidencien que és un model d’èxit, tant per als alumnes com per al si de la societat: contribueix a la cohesió social, a la igualtat d’oportunitats i a la normalització de l’ús del català. 
 
-CODI DE L’EXPEDIENT: 303  NOM DE L’EXPEDIENT: 2021_303_PLE 1 DE 13 DE GENER SESSIO ORDINARIA 
 
-Plaça Església, núm. 1 – 08278 Talamanca  Telèfon: 938270036  Fax: 938270042  talamanca@diba.cat  www.talamanca.cat  CIF P0827700F
 
 <!-- pàgina 13 -->
 
@@ -747,9 +725,7 @@ El document ha estat signat per :
 
 2. Ens comprometem a col·laborar, participar i promoure l’adhesió a les mobilitzacions i accions que s’organitzin per defensar el model d’escola catalana i denunciar la intromissió dels tribunals en  contra de l’ús de la llengua.  El català arrossega una llarga tradició de persecució i marginació per part de l’estat espanyol, que es manté en l’actualitat i es troba en una situació de discriminació per part de les administracions que compta amb el recolzament dels tribunals. 
 
-CODI DE L’EXPEDIENT: 303  NOM DE L’EXPEDIENT: 2021_303_PLE 1 DE 13 DE GENER SESSIO ORDINARIA 
 
-Plaça Església, núm. 1 – 08278 Talamanca  Telèfon: 938270036  Fax: 938270042  talamanca@diba.cat  www.talamanca.cat  CIF P0827700F
 
 <!-- pàgina 14 -->
 
@@ -809,6 +785,4 @@ Vist-i-plau L’Alcalde
 
 La Secretària acctal. 
 
-CODI DE L’EXPEDIENT: 303  NOM DE L’EXPEDIENT: 2021_303_PLE 1 DE 13 DE GENER SESSIO ORDINARIA 
 
-Plaça Església, núm. 1 – 08278 Talamanca  Telèfon: 938270036  Fax: 938270042  talamanca@diba.cat  www.talamanca.cat  CIF P0827700F

@@ -76,9 +76,7 @@ Expedient número 01/2021, referent a la modificació de crèdits del pressupost
 
 ÓRGANO 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000041 
 
 AJUNTAMENT 
 
@@ -136,9 +134,7 @@ En Josep Gibert Marti, Alcalde de l’Ajuntament de Garrigoles
 
 ÓRGANO AJUNTAMENT 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000041 
 
 Codi Segur de Verificació: 19140103-2b02-4cba-b04f-740bbc7ead33 Origen: Ciutadà Identificador documento original: ES_L01081000_2021_13535422 Data d'impressió: 05/08/2021 13:00:40 Pàgina 3 de 16 
 
@@ -183,9 +179,7 @@ Lloc: Ajuntament de Garrigoles Data: 29 d’abril de 2021 Hora d’inici: 10.00 
 
 ÓRGANO 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000041 
 
 AJUNTAMENT 
 
@@ -240,7 +234,6 @@ Fita 1: se situa l’indret conegut com Camps d’en Ferriol, a l’eix del torr
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 19140103-2b02-4cba-b04f-740bbc7ead33 Origen: Ciutadà Identificador documento original: ES_L01081000_2021_13535422 Data d'impressió: 05/08/2021 13:00:40 Pàgina 5 de 16 
 
-EXPEDIENTE X2021000041 
 
 SIGNATURES 1.- JOSEP GIBERT MARTI (AUT) (Alcalde), 05/08/2021 12:48 2.- JORDI TURON SERRA (AUT) (Secretari), 05/08/2021 12:49 
 
@@ -271,9 +264,7 @@ Fita 7: se situa a l’indret conegut com les Torrenteres, a seixanta metres a l
 
 ÓRGANO 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000041 
 
 AJUNTAMENT 
 
@@ -302,9 +293,7 @@ Finalment, s’estén la present acta amb la conformitat dels representants dels
 
 ÓRGANO AJUNTAMENT 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000041 
 
 Codi Segur de Verificació: 19140103-2b02-4cba-b04f-740bbc7ead33 Origen: Ciutadà Identificador documento original: ES_L01081000_2021_13535422 Data d'impressió: 05/08/2021 13:00:40 Pàgina 7 de 16 
 
@@ -351,7 +340,6 @@ Sr. Josep Perpinyà Sr. Lluís Furio Puig Sr. Lorenzo alabau Pagès Sra. Anna Ma
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 19140103-2b02-4cba-b04f-740bbc7ead33 Origen: Ciutadà Identificador documento original: ES_L01081000_2021_13535422 Data d'impressió: 05/08/2021 13:00:40 Pàgina 8 de 16 
 
-EXPEDIENTE X2021000041 
 
 SIGNATURES 1.- JOSEP GIBERT MARTI (AUT) (Alcalde), 05/08/2021 12:48 2.- JORDI TURON SERRA (AUT) (Secretari), 05/08/2021 12:49 
 
@@ -386,7 +374,6 @@ Fita 6: se situa al sud de la muntanya del Castellà, a l'eix d'un camí d'accé
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 19140103-2b02-4cba-b04f-740bbc7ead33 Origen: Ciutadà Identificador documento original: ES_L01081000_2021_13535422 Data d'impressió: 05/08/2021 13:00:40 Pàgina 9 de 16 
 
-EXPEDIENTE X2021000041 
 
 SIGNATURES 1.- JOSEP GIBERT MARTI (AUT) (Alcalde), 05/08/2021 12:48 2.- JORDI TURON SERRA (AUT) (Secretari), 05/08/2021 12:49 
 
@@ -419,9 +406,7 @@ Finalment, s’estén aquesta acta amb la conformitat dels representants dels do
 
 ÓRGANO AJUNTAMENT 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000041 
 
 Codi Segur de Verificació: 19140103-2b02-4cba-b04f-740bbc7ead33 Origen: Ciutadà Identificador documento original: ES_L01081000_2021_13535422 Data d'impressió: 05/08/2021 13:00:40 Pàgina 10 de 16 
 
@@ -466,9 +451,7 @@ De la qual cosa en donen fe els secretaris dels dos ajuntaments”.
 
 ÓRGANO AJUNTAMENT 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000041 
 
 Codi Segur de Verificació: 19140103-2b02-4cba-b04f-740bbc7ead33 Origen: Ciutadà Identificador documento original: ES_L01081000_2021_13535422 Data d'impressió: 05/08/2021 13:00:40 Pàgina 11 de 16 
 
@@ -515,9 +498,7 @@ En aquest càlcul s’inclou la ràtio d’operacions pagades, l’import dels p
 
 ÓRGANO 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000041 
 
 AJUNTAMENT 
 
@@ -563,9 +544,7 @@ _<mark>Sotmesa la proposta a votació, és aprovada per 5 vots a favor,</mark>_ 
 
 <!-- pàgina 13 -->
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000041 
 
 Codi Segur de Verificació: 19140103-2b02-4cba-b04f-740bbc7ead33 Origen: Ciutadà Identificador documento original: ES_L01081000_2021_13535422 Data d'impressió: 05/08/2021 13:00:40 Pàgina 13 de 16 
 
@@ -602,9 +581,7 @@ Aquesta esmena, d’acord amb l’article 33.4 del Decret 244/2007, de 6 de nove
 
 ÓRGANO 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000041 
 
 AJUNTAMENT 
 
@@ -647,9 +624,7 @@ SIGNATURES 1.- JOSEP GIBERT MARTI (AUT) (Alcalde), 05/08/2021 12:48 2.- JORDI TU
 
 ÓRGANO 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000041 
 
 AJUNTAMENT 
 
@@ -698,9 +673,7 @@ Per tant,
 
 ÓRGANO 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000041 
 
 AJUNTAMENT 
 

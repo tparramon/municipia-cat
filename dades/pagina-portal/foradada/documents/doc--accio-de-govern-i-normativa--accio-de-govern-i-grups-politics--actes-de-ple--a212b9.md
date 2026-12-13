@@ -171,7 +171,6 @@ Així com fixar les condicions particulars i generals, a què es subjecta l’es
 
 <!-- pàgina 4 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 |Retribucions:||
 |---|---|
@@ -209,7 +208,6 @@ Per tot això, **PROPOSO AL PLE:**
 
 <!-- pàgina 5 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 1. Ratificar l’acord adoptat en sessió de ple de 16 de gener de 2017, de clausura de la ràdio municipal, RADIO FORADADA FM, 107.6. 
@@ -246,7 +244,6 @@ La causa dels preus abusius de l’electricitat es deriven del sistema espanyol 
 
 <!-- pàgina 6 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 sistema hi ha tres actors: productors, distribuïdors i comercialitzadors, en mans de les grans corporacions esmentades, amb el suport secundari del transport a càrrec de Red Eléctrica Española. 
@@ -277,7 +274,6 @@ El passat 19 de gener es va presentar un text de conveni entre la Generalitat i 
 
 <!-- pàgina 7 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 conveni ha estat consensuat entre la Generalitat, les Diputacions, l’AMB, la FMC i l’AMC. És el torn ara de la Generalitat, que haurà de signar amb les companyies aquest compromís que assumeixin el 50% de les despeses generades per aquest tipus de pobresa, percentatge que segurament és insuficient. L'objectiu és evitar els talls de subministrament i un repartiment del cost entre totes les parts implicades. 
@@ -312,7 +308,6 @@ Per tot l’exposat, i tenint en compte que el Ple de la Diputació de Lleida ho
 
 <!-- pàgina 8 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Es sotmet a votació i s’aprova per unanimitat de QUATRE VOTS A FAVOR dels regidors presents en la sessió, que representen als CINC que legalment formen la corporació. 
@@ -351,7 +346,6 @@ S’informa al ple que el passat dia 28 de febrer de 2017 es va dictar el decret
 
 <!-- pàgina 9 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 |**1. Exercici en curs:**||
 |---|---|
@@ -393,7 +387,6 @@ _<u>AJUNTAMENT DE FORADADA</u>_
 
 <!-- pàgina 10 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 ## 1.5.3. Resultat pressupostari de l’exercici: 
@@ -525,7 +518,6 @@ En el quadre següent es detallen els càlculs realitzats a fi d'analitzar si la
 
 <!-- pàgina 13 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 ## 1.8. Anàlisi de l’objectiu de sostenibilitat 

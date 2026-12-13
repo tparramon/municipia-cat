@@ -64,7 +64,6 @@ Sotmès a votació, el resultat és el següent:
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles La Garrotxa 
 
 Procés de votació: 
 
@@ -168,7 +167,6 @@ Els grups polítics municipals es troben regulats a:
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles La Garrotxa 
 
 Per tot l'anterior, es proposa al Ple de la Corporació l’adopció del següent acord: 
 
@@ -212,7 +210,6 @@ Vist el que estableixen els articles 60 a 66 del citat Decret 179/1995, ROAS, re
 
 # **Ajuntament de les Planes d’Hostoles** 
 
-Vall d’Hostoles La Garrotxa 
 
 A la vista del que s’exposa i de la normativa que s’annexa, es proposa al Ple de la Corporació l’adopció del següent acord: 
 
@@ -312,7 +309,6 @@ Però hi ha un altre problema de fons molt greu. El nombre de serveis que es va 
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles La Garrotxa 
 
 deficiències tècniques d’uns vehicles reciclats, com el despreniment de peces del vehicle. 
 
@@ -370,7 +366,6 @@ Per tot això, es proposa al Ple de la Corporació l’adopció del següent aco
 
 # **Ajuntament de les Planes d’Hostoles** 
 
-Vall d’Hostoles La Garrotxa 
 
 S’aprova per **unanimitat** dels membres assistents a la sessió plenària, que representen, en conjunt, la majoria absoluta del nombre legal de membres de la Corporació. 
 

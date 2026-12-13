@@ -420,7 +420,6 @@ _Document IV.  Document de Síntesi_
 
 2 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 15 -->
 
@@ -444,7 +443,6 @@ _Document IV. Document de Síntesi_
 
 3 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 16 -->
 
@@ -470,7 +468,6 @@ _Document IV.  Document de Síntesi_
 
 4 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 17 -->
 
@@ -608,7 +605,6 @@ _Document IV. Document de Síntesi_
 
 7 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 20 -->
 
@@ -648,7 +644,6 @@ _Document IV.  Document de Síntesi_
 
 8 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 21 -->
 
@@ -701,7 +696,6 @@ _Document IV. Document de Síntesi_
 
 11 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 24 -->
 
@@ -712,7 +706,6 @@ _Document IV.  Document de Síntesi_
 
 12 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 25 -->
 
@@ -723,7 +716,6 @@ _Document IV. Document de Síntesi_
 
 13 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 26 -->
 
@@ -734,7 +726,6 @@ _Document IV.  Document de Síntesi_
 
 14 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 27 -->
 
@@ -745,7 +736,6 @@ _Document IV. Document de Síntesi_
 
 15 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 28 -->
 
@@ -756,7 +746,6 @@ _Document IV.  Document de Síntesi_
 
 16 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 29 -->
 
@@ -767,7 +756,6 @@ _Document IV. Document de Síntesi_
 
 17 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 30 -->
 
@@ -801,7 +789,6 @@ _Document IV.  Document de Síntesi_
 
 18 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 31 -->
 
@@ -992,7 +979,6 @@ _Document IV.  Document de Síntesi_
 
 22 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 35 -->
 
@@ -1071,7 +1057,6 @@ _Document IV.  Document de Síntesi_
 
 24 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 37 -->
 
@@ -1091,7 +1076,6 @@ _Document IV. Document de Síntesi_
 
 25 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 38 -->
 
@@ -1103,7 +1087,6 @@ _Document IV.  Document de Síntesi_
 
 26 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 39 -->
 
@@ -1129,7 +1112,6 @@ _Document IV. Document de Síntesi_
 
 27 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 40 -->
 
@@ -1145,7 +1127,6 @@ _Document IV.  Document de Síntesi_
 
 28 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 41 -->
 
@@ -1181,7 +1162,6 @@ _Document IV. Document de Síntesi_
 
 29 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 42 -->
 
@@ -1201,7 +1181,6 @@ _Document IV.  Document de Síntesi_
 
 30 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 43 -->
 
@@ -1217,7 +1196,6 @@ _Document IV. Document de Síntesi_
 
 31 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 44 -->
 
@@ -1259,7 +1237,6 @@ _Document IV.  Document de Síntesi_
 
 32 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 45 -->
 
@@ -1289,7 +1266,6 @@ _Document IV. Document de Síntesi_
 
 33 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 46 -->
 
@@ -1305,7 +1281,6 @@ _Document IV.  Document de Síntesi_
 
 34 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 47 -->
 
@@ -1349,7 +1324,6 @@ _Document IV. Document de Síntesi_
 
 35 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 48 -->
 
@@ -1371,7 +1345,6 @@ _Document IV.  Document de Síntesi_
 
 36 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 49 -->
 
@@ -1387,7 +1360,6 @@ _Document IV. Document de Síntesi_
 
 37 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 50 -->
 
@@ -1431,7 +1403,6 @@ _Document IV.  Document de Síntesi_
 
 38 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 51 -->
 
@@ -1449,7 +1420,6 @@ _Document IV. Document de Síntesi_
 
 39 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 52 -->
 
@@ -1491,7 +1461,6 @@ _Document IV.  Document de Síntesi_
 
 40 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 53 -->
 
@@ -1501,7 +1470,6 @@ _Document IV. Document de Síntesi_
 
 41 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 54 -->
 
@@ -1517,7 +1485,6 @@ _Document IV.  Document de Síntesi_
 
 42 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 55 -->
 
@@ -1551,7 +1518,6 @@ _Document IV. Document de Síntesi_
 
 43 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 56 -->
 
@@ -1567,7 +1533,6 @@ _Document IV.  Document de Síntesi_
 
 44 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 57 -->
 
@@ -1605,7 +1570,6 @@ _Document IV. Document de Síntesi_
 
 45 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 58 -->
 
@@ -1645,7 +1609,6 @@ _Document IV.  Document de Síntesi_
 
 46 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 59 -->
 
@@ -1655,7 +1618,6 @@ _Document IV. Document de Síntesi_
 
 47 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 60 -->
 
@@ -1671,7 +1633,6 @@ _Document IV.  Document de Síntesi_
 
 48 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 61 -->
 
@@ -1695,7 +1656,6 @@ _Document IV. Document de Síntesi_
 
 49 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 62 -->
 
@@ -1715,7 +1675,6 @@ _Document IV.  Document de Síntesi_
 
 50 
 
-_Auditoria Ambiental Municipal de Santa Maria de Palautordera. 2007. MINUARTIA, Estudis Ambientals._
 
 <!-- pàgina 63 -->
 

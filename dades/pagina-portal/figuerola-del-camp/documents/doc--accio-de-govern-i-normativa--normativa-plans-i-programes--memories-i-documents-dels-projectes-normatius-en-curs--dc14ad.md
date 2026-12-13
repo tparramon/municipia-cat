@@ -114,7 +114,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 
 <!-- pàgina 5 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -146,7 +145,6 @@ Joan Vila Canela - DNI ** (TCAT) el dia 20/05/2025 a les 12:21:18 i Josep Guille
 
 <!-- pàgina 6 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -197,7 +195,6 @@ Joan Vila Canela - DNI ** (TCAT) el dia 20/05/2025 a les 12:21:18 i Josep Guille
 
 <!-- pàgina 7 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -234,7 +231,6 @@ Joan Vila Canela - DNI ** (TCAT) el dia 20/05/2025 a les 12:21:18 i Josep Guille
 
 <!-- pàgina 8 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -279,7 +275,6 @@ Joan Vila Canela - DNI ** (TCAT) el dia 20/05/2025 a les 12:21:18 i Josep Guille
 
 <!-- pàgina 9 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -314,12 +309,10 @@ DISPOSICIÓ FINAL
 
 ```
 SIGNAT ELECTRÒNICAMENT PER:
-Joan Vila Canela - DNI ** (SIG) el dia 30/05/2025 a les 11:57:34
 ```
 
 <!-- pàgina 10 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -361,12 +354,10 @@ El servei es prestarà en règim de lliure concurrència, mitjançant la forma d
 
 ```
 SIGNAT ELECTRÒNICAMENT PER:
-Joan Vila Canela - DNI ** (SIG) el dia 30/05/2025 a les 11:57:34
 ```
 
 <!-- pàgina 11 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -430,12 +421,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Joan Vila Canela - DNI ** (SIG) el dia 30/05/2025 a les 11:57:34
 ```
 
 <!-- pàgina 12 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -488,12 +477,10 @@ Tindran la condició d'obligacions essencials i, per tant, el seu incompliment s
 
 ```
 SIGNAT ELECTRÒNICAMENT PER:
-Joan Vila Canela - DNI ** (SIG) el dia 30/05/2025 a les 11:57:34
 ```
 
 <!-- pàgina 13 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -529,12 +516,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Joan Vila Canela - DNI ** (SIG) el dia 30/05/2025 a les 11:57:34
 ```
 
 <!-- pàgina 14 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -574,12 +559,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Joan Vila Canela - DNI ** (SIG) el dia 30/05/2025 a les 11:57:34
 ```
 
 <!-- pàgina 15 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -611,12 +594,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Joan Vila Canela - DNI ** (SIG) el dia 30/05/2025 a les 11:57:34
 ```
 
 <!-- pàgina 16 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -650,12 +631,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Joan Vila Canela - DNI ** (SIG) el dia 30/05/2025 a les 11:57:34
 ```
 
 <!-- pàgina 17 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -695,12 +674,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Joan Vila Canela - DNI ** (SIG) el dia 30/05/2025 a les 11:57:34
 ```
 
 <!-- pàgina 18 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -751,12 +728,10 @@ Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP
 
 ```
 SIGNAT ELECTRÒNICAMENT PER:
-Joan Vila Canela - DNI ** (SIG) el dia 30/05/2025 a les 11:57:34
 ```
 
 <!-- pàgina 19 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -807,12 +782,10 @@ Qualsevol modificació haurà de ser consensuat amb l’Ajuntament, assumint l�
 
 ```
 SIGNAT ELECTRÒNICAMENT PER:
-Joan Vila Canela - DNI ** (SIG) el dia 30/05/2025 a les 11:57:34
 ```
 
 <!-- pàgina 20 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -853,12 +826,10 @@ L’Ajuntament té dret a inspeccionar els béns i instal·lacions objecte de la
 
 ```
 SIGNAT ELECTRÒNICAMENT PER:
-Joan Vila Canela - DNI ** (SIG) el dia 30/05/2025 a les 11:57:34
 ```
 
 <!-- pàgina 21 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -895,12 +866,10 @@ Per tant, l’adjudicatari cessarà en l’aprofitament dels béns que hagués e
 
 ```
 SIGNAT ELECTRÒNICAMENT PER:
-Joan Vila Canela - DNI ** (SIG) el dia 30/05/2025 a les 11:57:34
 ```
 
 <!-- pàgina 22 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -941,12 +910,10 @@ L'adjudicatari estarà obligat a comunicar a l'Ajuntament, per a la seva autorit
 
 ```
 SIGNAT ELECTRÒNICAMENT PER:
-Joan Vila Canela - DNI ** (SIG) el dia 30/05/2025 a les 11:57:34
 ```
 
 <!-- pàgina 23 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -995,12 +962,10 @@ e. El cobrament a l’usuari de tarifes superiors a les autoritzades per l’Adm
 
 ```
 SIGNAT ELECTRÒNICAMENT PER:
-Joan Vila Canela - DNI ** (SIG) el dia 30/05/2025 a les 11:57:34
 ```
 
 <!-- pàgina 24 -->
 
-Plaça Sant Jaume, 1 43811 FIGUEROLA DEL CAMP 
 
 **AJUNTAMENT DE FIGUEROLA DEL CAMP** 
 
@@ -1021,6 +986,5 @@ L'alcalde, Joan Vila Canela
 
 ```
 SIGNAT ELECTRÒNICAMENT PER:
-Joan Vila Canela - DNI ** (SIG) el dia 30/05/2025 a les 11:57:34
 ```
 

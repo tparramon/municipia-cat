@@ -132,7 +132,6 @@ Activitat a portar a terme
 Transferències
 finals
 
-Consell Comarcal del Ripollès - NIF: P6700004B
 
 Carrer del Progrés, 22 - 17500 Ripol
 
@@ -179,7 +178,6 @@ Vallfogona del polida matinal 598,41
 
 Ripollès
 
-Consell Comarcal del Ripollès - NIF: P6700004B
 Carrer del Progrés, 22 - 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 70 26 54 - ccripolles Oripolles.cat
 
 <!-- pàgina 4 -->
@@ -238,13 +236,10 @@ L'Ajuntament serà el titular dels serveis que es prestin.
 b) Costejar aquelles despeses no finançades pel Departament i necessàries per a l'execució
 de les actuacions incloses en el Programa dels serveis.
 
-Consell Comarcal del Ripollès - NIF: P6700004B
 Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 70 26 54 : ccripolles Aripolles.cat
 
 <!-- pàgina 5 -->
 
-Consell Comarcal
-del Ripollès
 
 t
 
@@ -293,15 +288,11 @@ h) Observari atendre totes les instruccions i directrius decretades pel CCR.
 a) Transferir a l'Ajuntament el 10026 de l'import cobrat en concepte de bestreta, en el
 període màxim de 15 dies hàbils des de la signatura del present Conveni.
 
-Consell Comarcal del Ripollès - NIF: P6700004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 70 26 54 : ccripolles Aripolles.cat
 
 <!-- pàgina 6 -->
 
 En
 
-Consell Comarcal
-del Ripollès
 
 b) Trametre al Departament d'Igualtat i Feminismes, la documentació justificativa de les
 actuacions tramesa per l'Ajuntament i detallada en la clàusula 2.1.e) dins dels terminis
@@ -352,15 +343,11 @@ Cinquè.- Vigència del conveni
 Aquest conveni serà vigent des del dia de la seva signatura fins a la total justificació de la
 transferència, inclosa qualsevol ampliació de termini que s'atorgui a aquest efecte.
 
-Consell Comarcal del Ripollès - NIF: P6700004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 70 26 54 : ccripolles Aripolles.cat
 
 <!-- pàgina 7 -->
 
 En
 
-Consell Comarcal
-del Ripollès
 
 No obstant això, el conveni produirà els seus efectes més enllà de la data prevista pel que fa a
 possibles requeriments, reclamacions i/o revocacions de l'entitat atorgant. En aquests supòsits
@@ -408,15 +395,11 @@ Setè.- Resolució i extinció del conveni
 - — El transcurs del seu període de vigència.
 - — L'acord unànime de les parts.
 
-Consell Comarcal del Ripollès - NIF: P6700004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 70 26 54 : ccripolles Aripolles.cat
 
 <!-- pàgina 8 -->
 
 En
 
-Consell Comarcal
-del Ripollès
 
 t
 
@@ -471,13 +454,9 @@ legislació comuna de règim local i sectorial corresponent, així com també pe
 generals de dret administratiu, els principis de bona administració i l'ordenament jurídic en
 general.
 
-Consell Comarcal del Ripollès - NIF: P6700004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 70 26 54 : ccripolles Aripolles.cat
 
 <!-- pàgina 9 -->
 
-Consell Comarcal
-del Ripollès
 
 Onzè.- Resolució de conflictes i ordre jurisdiccional
 
@@ -495,5 +474,3 @@ Pel Consell Comarcal del Ripollès Per l'Ajuntament de Les Llosses
 Amadeu Rosell i Martí Jaume Cuní Soler
 President Alcalde
 
-Consell Comarcal del Ripollès - NIF: P6700004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 70 26 54 : ccripolles Aripolles.cat

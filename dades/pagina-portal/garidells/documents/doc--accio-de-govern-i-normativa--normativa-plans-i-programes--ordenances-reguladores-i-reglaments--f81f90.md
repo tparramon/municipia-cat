@@ -56,7 +56,6 @@ b) En les transmissions de terrenys o en la constitució o transmissió de drets
 
 # **Article 4. Exempcions.** 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 3 -->
 
@@ -100,7 +99,6 @@ g) Les persones o entitats a favor de les quals s’ha reconegut l’exempció e
 
 # **Article 5. Determinació de la quota líquida.** 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 4 -->
 
@@ -136,7 +134,6 @@ La gestió, la liquidació, la recaptació i la revisió dels actes dictats en v
 
 1. Els subjectes passius estan obligats a presentar davant l’Ajuntament declaració tributària, a la que s’ha d’adjuntar la següent documentació: 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 5 -->
 
@@ -166,7 +163,6 @@ les potestats administratives.
 
 3. Contra l’esmentada notificació es pot interposar el recurs de reposició regulat a l’Article 14 del Text refós de la Llei d’hisendes locals, aprovat pel Reial decret legislatiu 2/2004, de 5 de març. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 6 -->
 
@@ -202,7 +198,6 @@ En tot allò que fa referència a la qualificació de les infraccions tributàri
 
 # **Article 2. Quadre de tipus impositius per determinar la quota tributària** 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 7 -->
 
@@ -228,5 +223,4 @@ Aquesta Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació en
 
 BOP DE TARRAGONA Inserció 2020-9580 de data 17/12/2020 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 

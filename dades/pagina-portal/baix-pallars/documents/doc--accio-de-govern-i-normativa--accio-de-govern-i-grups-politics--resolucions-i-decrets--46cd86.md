@@ -97,7 +97,6 @@ Origen: Origen administració Estat d'elaboració: Original
 
 (02/04/2019 l ALCALDIA
 
-Josep Maria Semino Laguia
 
 Signatura 1 de 1
 
@@ -196,19 +195,15 @@ Codi Segur de Validació
 
 7624C060139249299CC56C4386260019001
 
-Uri de validació
 
 'hitos://simplifica. diputaciolleida es/validador/verificadorfirma. aso2NodeAbsisini-186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 3 -->
 
 (02/04/2019 lALCALDIA
 
-Josep Maria Semino Laguia
 
 ignatura 1 de 1
 
@@ -280,15 +275,12 @@ Url de validació
 
 https //simplitica diputaciolleida. es4validador/verificadorfirma. asp7NodeAbsisini-186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 4 -->
 
 (02/04/2019 lALCALDIA
 
-Josep Maria Semino Laguia
 
 Signatura 1 de 1
 
@@ -350,13 +342,10 @@ Codi Segur de Validació
 
 7604C060139249299CC56C4386260019001
 
-Uri de validació
 
 https://simplifica. diputaciolleida.es/validador/verificadorfirma asp2NodeAbsisini-186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 5 -->
 

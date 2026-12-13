@@ -49,7 +49,6 @@ Signat electrònicament,
 
 DOCUMENT DEC Codi Segur de Verificació: f93bc182-fb6f-4895-b9b5 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_18055909 Data d'impressió: 01/08/2022 11:32:32 Pàgina 1 de 2 
 
-EXPEDIENT X2022000668 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 25/07/2022 12:41 2.- Ajuntament de les Preses. 2022DECR000055 25/07/2022 
 
@@ -102,7 +101,6 @@ Per això, i en ús de les atribucions que em són pròpies,
 
 DOCUMENT DEC Codi Segur de Verificació: f93bc182-fb6f-4895-b9b5 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_18055909 Data d'impressió: 01/08/2022 11:32:32 Pàgina 2 de 2 
 
-EXPEDIENT X2022000668 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 25/07/2022 12:41 2.- Ajuntament de les Preses. 2022DECR000055 25/07/2022 
 
@@ -119,7 +117,6 @@ Signat electrònicament,
 
 DOCUMENT DEC Codi Segur de Verificació: b95ba053-0a05-4675-9d9f <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_18041241 Data d'impressió: 01/08/2022 11:32:33 Pàgina 1 de 1 
 
-EXPEDIENT X2022000651 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 22/07/2022 14:14 2.- Ajuntament de les Preses. 2022DECR000054 22/07/2022 
 
@@ -168,7 +165,6 @@ Signat electrònicament,
 
 DOCUMENT DEC 
 
-EXPEDIENT X2022000545 
 
 Codi Segur de Verificació: 13bc8269-a635-4ade-8049 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_17865173 Data d'impressió: 01/08/2022 11:32:33 Pàgina 1 de 2 
 
@@ -191,7 +187,6 @@ Codi Segur de Verificació: 13bc8269-a635-4ade-8049 <mark>-</mark> Origen: Admin
 
 DOCUMENT DEC Codi Segur de Verificació: 13bc8269-a635-4ade-8049 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_17865173 Data d'impressió: 01/08/2022 11:32:33 Pàgina 2 de 2 
 
-EXPEDIENT X2022000545 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 12/07/2022 08:29 2.- Ajuntament de les Preses. 2022DECR000053 12/07/2022 
 
@@ -206,7 +201,6 @@ Les Preses, a la data de la signatura electrònica.
 
 DOCUMENT DEC Codi Segur de Verificació: 274c3a92-3449-44bd-8b19 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_17832387 Data d'impressió: 01/08/2022 11:32:34 Pàgina 1 de 2 
 
-EXPEDIENT X2022000632 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 08/07/2022 14:57 2.- Ajuntament de les Preses. 2022DECR000052 08/07/2022 
 
@@ -257,7 +251,6 @@ Unir-se a la reunió Zoom
 
 DOCUMENT DEC Codi Segur de Verificació: 274c3a92-3449-44bd-8b19 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_17832387 Data d'impressió: 01/08/2022 11:32:34 Pàgina 2 de 2 
 
-EXPEDIENT X2022000632 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 08/07/2022 14:57 2.- Ajuntament de les Preses. 2022DECR000052 08/07/2022 
 
@@ -300,7 +293,6 @@ Signat electrònicament,
 
 DOCUMENT DEC Codi Segur de Verificació: 5f208270-41a5-41b1-94d5 <mark>-</mark> Origen: Ciutadà Identificador document original: ES_L01081000_2022_17829812 Data d'impressió: 01/08/2022 11:32:35 Pàgina 1 de 1 
 
-EXPEDIENT X2022000631 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 08/07/2022 14:31 2.- Ajuntament de les Preses. 2022DECR000051 08/07/2022 
 
@@ -337,7 +329,6 @@ Alcalde
 
 DOCUMENT DEC Codi Segur de Verificació: 497f57cf-5c8c-4d52-93fc <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_17732560 Data d'impressió: 01/08/2022 11:32:36 Pàgina 1 de 4 
 
-EXPEDIENT X2021000750 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 01/07/2022 12:29 2.- Ajuntament de les Preses. 2022DECR000050 01/07/2022 
 
@@ -364,7 +355,6 @@ EXPEDIENT X2021000750
 
 DOCUMENT DEC Codi Segur de Verificació: 497f57cf-5c8c-4d52-93fc <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_17732560 Data d'impressió: 01/08/2022 11:32:36 Pàgina 2 de 4 
 
-EXPEDIENT X2021000750 
 
 
 associació empresarial territorial, ha pres la iniciativa per delimitar i constituir una àrea de promoció econòmica urbana (APEU) LES PRESES, compresa tota ella exclusivament dins del terme municipal d´aquest Ajuntament. Comunica així mateix que de conformitat amb l´article 6, de la citada Llei, s´ha redactat el preceptiu Projecte de delimitació que inclou els següents elements: 
@@ -411,7 +401,6 @@ D’acord amb els fets i fonaments de dret exposats, a proposta del regidor resp
 
 DOCUMENT DEC Codi Segur de Verificació: 497f57cf-5c8c-4d52-93fc <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_17732560 Data d'impressió: 01/08/2022 11:32:36 Pàgina 3 de 4 
 
-EXPEDIENT X2021000750 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 01/07/2022 12:29 2.- Ajuntament de les Preses. 2022DECR000050 01/07/2022 
 
@@ -442,7 +431,6 @@ Finalitzada la votació, en el termini de set dies, l’ajuntament ha de fer pú
 
 DOCUMENT DEC Codi Segur de Verificació: 497f57cf-5c8c-4d52-93fc <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2022_17732560 Data d'impressió: 01/08/2022 11:32:36 Pàgina 4 de 4 
 
-EXPEDIENT X2021000750 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 01/07/2022 12:29 2.- Ajuntament de les Preses. 2022DECR000050 01/07/2022 
 

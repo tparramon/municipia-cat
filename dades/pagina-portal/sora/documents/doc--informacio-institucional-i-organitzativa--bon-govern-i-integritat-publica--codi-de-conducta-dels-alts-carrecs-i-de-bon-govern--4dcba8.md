@@ -59,7 +59,6 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE SORA 
 
 
 |Article 5.4. Sobre la relació entre càrrecs electes i empleats públics .................. 12|
@@ -82,7 +81,6 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE SORA 
 
 
 ## 1. INTRODUCCIÓ 
@@ -111,7 +109,6 @@ L’Ajuntament de Sora desenvolupa la seva tasca en un entorn que s’ha transfo
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE SORA 
 
 
 que així es reforci i contribueixi a la millora de la qualitat democràtica de la comarca. 
@@ -132,7 +129,6 @@ Article 1.1. DEFINICIONS
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE SORA 
 
 
 ## 2. OBJECTE 
@@ -163,7 +159,6 @@ El present codi és aplicable als alts càrrecs dels ens locals. Als efectes del
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE SORA 
 
 
 Totes les persones subjectes a l’àmbit d’aplicació d’aquest Codi Ètic actuaran, en l’exercici de les seves funcions, d’acord amb els principis fixats en l’ordenament jurídic en vigor, a partir dels valors i principis democràtics, però també d’acord amb els principis següents: 
@@ -196,7 +191,6 @@ Actuar d’acord amb els principis d’eficàcia, economia i eficiència, vetlla
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE SORA 
 
 
 Article 4.7. Dedicació al servei públic i exemplaritat 
@@ -227,7 +221,6 @@ Sustentar la credibilitat en l’acompliment dels compromisos, en la qualitat de
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DE SORA 
 
 
 Article 4.13. Accessibilitat 
@@ -260,7 +253,6 @@ Article 5.1. Sobre el bon govern de l’Ajuntament
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DE SORA 
 
 
 - e.Facilitar el consens i l’acord entre totes les forces polítiques, fent-les partícips dels grans projectes comarcals mitjançant una manera respectuosa de fer política i respectant altres posicionaments. 
@@ -287,7 +279,6 @@ Article 5.2. Sobre la relació entre els grups comarcals
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DE SORA 
 
 
 - e.Garantir la pluralitat, en cas d’haver-hi, en els mitjans municipals d’informació i comunicació i facilitar espais de participació a tots els grups municipals. 
@@ -316,7 +307,6 @@ Article 5.3. Sobre la bona Administración de l’Ajuntament de Sora
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT DE SORA 
 
 
    - h. Respectar el conjunt de principis ètics i de conducta que recull l’Estatut bàsic de l’empleat públic (EBEP) i la resta de l’ordenament jurídic aplicable. 
@@ -345,7 +335,6 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT DE SORA 
 
 
 - c. Garantir l’existència d’un entorn de treball en harmonia i d’acord amb el correcte desenvolupament dels serveis públics, així com articular vies alternatives a la solució de les discrepàncies o conflictes que puguin sorgir. 
@@ -376,7 +365,6 @@ Article 5.5. Sobre els serveis públics i la participación ciutadana
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT DE SORA 
 
 
 Article 5.6. Sobre les retribucions econòmiques dels electes i les declaracions d’activitats i béns dels alts càrrecs. 
@@ -397,7 +385,6 @@ Article 5.6. Sobre les retribucions econòmiques dels electes i les declaracions
 
 <!-- pàgina 15 -->
 
-AJUNTAMENT DE SORA 
 
 
 Article 5.7. Sobre el règim d’incompatibilitats 
@@ -424,7 +411,6 @@ Les empreses licitadores, entitats prestadores de serveis públics i beneficiari
 
 <!-- pàgina 16 -->
 
-AJUNTAMENT DE SORA 
 
 
 - c. No difondre la informació de caràcter confidencial que coneguin en l’exercici de la seva activitat. 
@@ -453,7 +439,6 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 17 -->
 
-AJUNTAMENT DE SORA 
 
 
 - n. Tanmateix i, sense perjudici del que disposi la normativa general, l’Ajuntament de Sora inclourà entre les clàusules que regulin la relació entre ell i les entitats que no pertanyin al sector públic i que gestionin serveis de titularitat de l’Ajuntament de Sora l’acompliment de la Llei 19/2014 del 29 de desembre en les condicions que la pròpia llei marca. 
@@ -486,7 +471,6 @@ Les funcions són:
 
 <!-- pàgina 18 -->
 
-AJUNTAMENT DE SORA 
 
 
 -Emetre un informe anual de l’activitat referent al mecanisme de control intern, que es farà públic a través del portal de la transparència. 

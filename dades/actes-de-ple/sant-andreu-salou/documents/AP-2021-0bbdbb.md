@@ -69,7 +69,6 @@ L’Ajuntament vol subscriure Conveni de col·laboració entre el Consorci de le
 
 Vist l’ORDRE TES/61/2018, de 7 de juny, per la qual s’aproven les bases reguladores per a la concessió de subvencions a operacions de les entitats locals i determinats consorcis per a l’execució d’actuacions de vies ciclistes susceptibles de finançament procedent del Fons Europeu de Desenvolupament Regional (FEDER), publicat al DOGC núm. 7640, el 12 de juny de 2018. 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 3 -->
 
@@ -113,7 +112,6 @@ Vista la memòria justificativa, i els informes favorables de Secretaria i Inter
 
 Vist que, amb data 3 de maig de 2021, es va emetre per Intervenció informe sobre els aspectes econòmics que comporta la subscripció del conveni, així com l'acreditació en 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 5 -->
 
@@ -133,7 +131,6 @@ Considerant el que estableixen els articles 6, 55 i 57 de la llei 7/1985 Regulad
 
 Atès les competències que atorga l’article 22 de la Llei 7/1985 reguladora de les Bases de Règim Local, en concordança amb l’article 53 del Decret Legislatiu 2/2003, de 28 d’abril que aprova el Text refós de la llei municipal i règim local de Catalunya, superant el 10% dels recursos ordinaris els compromisos anuals derivats del conveni, i per la delegació de competència, per unanimitat dels presents que conforma majoria absoluta del nombre legal de membres, (4 vots a favor d’un total de 5 membres) es prenen els següents **ACORDS:** 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 6 -->
 
@@ -161,7 +158,6 @@ P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30
 |**% en relació al TOTAL DESPESA**|50 %|50%|-|
 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 7 -->
 
@@ -184,7 +180,6 @@ P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30
 **CONVENI DE COL·LABORACIÓ ENTRE EL CONSORCI DE LES VIES VERDES I ELS AJUNTAMENTS DE CAMPLLONG, DE CASSÀ DE LA SELVA, DE FORNELLS DE LA SELVA, DE LLAMBILLES I DE SANT ANDREU SALOU PEL COFINANÇAMENT I LES CONDICIONS D’EXECUCIÓ, DIRECCIÓ I LLIURAMENT DE LES OBRES DEL PROJECTE** **_VIA VERDA CASSÀ DE LA SELVA – CAMPLLONG – FORNELLS – LLAMBILLES_ RELACIONAT AMB LA CONVOCATÒRIA DE SUBVENCIONS PER FOMENTAR L’EXECUCIÓ D’ACTUACIONS DE VIES CICLISTES SUSCEPTIBLES DE FINANÇAMENT PROCEDENT DEL FONS EUROPEU DE DESENVOLUPAMENT REGIONAL (FEDER) (RESOLUCIÓ TES/1849/2018, de 24 de juliol** 
 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 8 -->
 
@@ -205,7 +200,6 @@ D’altra part, Robert Mundet Anglada, alcalde president de l’Ajuntament de Ca
 
 D’altra part, Sònia Gràcia Xuclà, alcaldessa presidenta de l’Ajuntament de Fornells de la Selva, d’acord amb les competències que li atribueix l’article 21.1. _b_ i _f_ de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, i l’article 53.1. _a_ del Decret legislatiu 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 9 -->
 
@@ -227,7 +221,6 @@ D’altra part, Francesc Xavier Casanovas Busquets, alcalde president de l’Aju
 
 3. Vist la RESOLUCIÓ TES/1849/2018, de 24 de juliol, de convocatòria de subvencions per fomentar l’execució d’actuacions de vies ciclistes de les entitats locals i determinats consorcis susceptibles de finançament procedent del Fons Europeu de 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 10 -->
 
@@ -254,7 +247,6 @@ OE 6.3.2. Línia 2. Vies ciclistes en àmbits d’interès natural o cultural de
 
 8. Vist que en el punt 3 de la convocatòria s’estableix que l’import subvencionable és del 50 % del total de la despesa subvencionable, d’acord amb la base 6 de l’Ordre TES/61/2018, de 7 de juny, modificada per l’Ordre TES/129/2018, de 24 de juliol, i que la resta anirà a càrrec dels ens locals o consorcis que executin el projecte. 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 11 -->
 
@@ -272,7 +264,6 @@ P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30
 
 14. La Diputació de Girona manifesta la voluntat de fer una aportació extraordinària, d’import 1.523.199,00 €, per cofinançar els projectes per a l’execució d’actuacions de vies ciclistes amb finançament procedent del Fons Europeu de Desenvolupament 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 12 -->
 
@@ -302,7 +293,6 @@ Que els ajuntaments de Campllong, de Cassà de la Selva, de Fornells de la Selva
 
 - a) d’abonar al CVV l’import del cofinançament detallat en els Annexos I i II d’aquest conveni, als efectes del que disposen els articles 31.2, 31.3, 116.5 i 323.5 de la Llei 9/2017, de 8 de novembre, de contractes del sector públic i l’article 8 del Reial 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 13 -->
 
@@ -325,7 +315,6 @@ Prèviament a l’aprovació de l’expedient de contractació, els ajuntaments 
 
 El detall de l’aportació econòmica és el que figura en els Annexos I i II d’aquest conveni. Aquests imports són provisionals i seran revisats al final de l’execució de l’obra d’acord amb la certificació final i liquidació del contracte. En el cas d’existir majors despeses per a la realització dels projectes indicats degudament tramitades conforme a la normativa de 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 14 -->
 
@@ -351,7 +340,6 @@ El CVV haurà de reflectir l’obra en el seu inventari de béns d’acord amb e
 
 Els ajuntaments de Campllong, de Cassà de la Selva, de Fornells de la Selva, de Llambilles i de Sant Andreu Salou posaran a disposició del CVV, lliure de càrregues i gravàmens, els 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 15 -->
 
@@ -403,7 +391,6 @@ El conveni es podrà prorrogar al cap de 4 anys de la seva signatura, per un per
 
 # **Novè. Règim de modificació de conveni** 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 17 -->
 
@@ -437,7 +424,6 @@ El present conveni de col·laboració interadministratiu de finançament s’ext
 
 Si una vegada justificades les despeses de les actuacions del projecte objecte d’aquest conveni, l’import de la subvenció del Fons Europeu de Desenvolupament Regional (FEDER) és objecte de minoració d’acord amb el punt 5.3 i 18.2 de l’ l’ORDRE TES/61/2018, de 7 de juny, els ajuntaments implicats en el projecte hauran de fer-se càrrec d’aquest import en funció del % de cofinançament que han aportat, excepte si aquest fet és responsabilitat imputable al CVV. 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 18 -->
 
@@ -461,7 +447,6 @@ En relació a aquest conveni aprovat per resolució de Presidència del CVV i pe
 
 I, en prova de conformitat, totes les parts signen el present conveni de col·laboració en el lloc i la data que s’assenyalen a les signatures d’aquest document. 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 19 -->
 
@@ -492,7 +477,6 @@ Llambilles, Per l’Ajuntament de Llambilles
 
 Josep M. Vidal i Vidal Carles Paiño i Bartomeu Alcalde Secretari 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 20 -->
 
@@ -513,7 +497,6 @@ Montserrat Pérez García Secretaria
 
 # **Annex I** 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 21 -->
 
@@ -551,7 +534,6 @@ Via verda Cassà de la Selva – Campllong – Fornells – Llambilles (codi PO0
 |**TOTAL**|**871.752,93 €**|**300.977,04 €**|**300.977,03 €**|**269.798,86 €**|
 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 22 -->
 
@@ -563,4 +545,3 @@ L’alcalde/essa aixeca la sessió, de la qual, com a secretari/ària, estenc aq
 
 Signat electrònicament, 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat

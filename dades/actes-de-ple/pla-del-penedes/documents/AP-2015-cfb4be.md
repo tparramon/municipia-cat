@@ -82,7 +82,6 @@ El. au Fontanals, 1 — Tel. U3 XYS SO DI — Fux 93 EO8 90 21 — 08733 EL PLA 
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 Es procedeix a l'examen i deliberació dels assumptes inclosos a l'Ordre del Dia, que a
 continuació es relacionen, adoptant-se els seguents acords:
@@ -138,7 +137,6 @@ Ci. Pau Fontanals, l— l'el. V3 SUS SU U3 lax 3 EGE 90 31 — 08733 El. PLA DEI
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 Portaveu del grup: Sr. Alfred Martínez Alonso
 
@@ -194,7 +192,6 @@ Pl. Pau Fontanals, 1. Val. Y3 898 80 03 — Fax 93 898 9031 — 08733 EL PLA DEL
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 Deliberació:
 
@@ -251,7 +248,6 @@ Pi. Pau Fontanals, 1 — Tel. 93 RUS Sl O1 Fax U3 XOX 9031. 08733 EL PLA DEL PEN
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 2.- La Junta de Govern Local ajustarà el seu funcionament al que estableixen els articles
 54 del Decret legislatiu 2/2003, de 28 d'abril, i 112 i 113 del Real Decret 2568/1986, de
@@ -309,7 +305,6 @@ El. Pau Fontanals, 1 Tel. 93 SOS EO 03 — Fax 93 898 90 31 — 8733 EL PLA DEL 
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 . o MANCOMUNITAT INTERMUNICIPAL PENEDÈS-GARRAF:
 a Titular: Santiago Soler Vives, alcalde,
@@ -375,7 +370,6 @@ Pl. Fau Fontanals. 1— Tel. 93 SSH El 03 — Fax 93 SSR 9 31 08733 FL. PLA DEL 
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 El Sr. Alcalde als hi demanen si el que voldrien és la titularitat, el Sr, Martínez diu que
 igual que hi ha la Vanessa i l'Alcalde, ells també hi volen ser tant a l'escola com a la llar
@@ -434,7 +428,6 @@ PL Pau Fontanals, I — Tel. 93 898 80 03 — Fax 93 898 9031 — 08733 EL PLA D
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 20n.- La seva composició serà: l'Alcalde, com a president nat de la Comissió, el
 regidor/a, del grup municipal CIU: un regidor/a del grup municipal de la CUP 1 un
@@ -498,7 +491,6 @@ Pl. Fau Fontanals. 1 — Tel. 93 898 SO Ú3 — Fax 93 ROR 931 — D8733 EL PLA 
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 tot quan no siguin jeràrquicament dependents, excepte en els casos que preveu l'article
 13.2
@@ -564,7 +556,6 @@ El. Peu Fontanals, 1— Tel. 93 SUR 80 03 — Fax 03 S9R OO 31 —D8733 El. PI.A
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 dar.- DELEGACIONS A LA JUNTA DE GOVERN LOCAL
 
@@ -641,7 +632,6 @@ Pl. Pau Fumanals, 1— lel, 93 BUS SO 03 — Fax 93 898 90 31 — 08733 EL FLA D
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 Deliberació:
 

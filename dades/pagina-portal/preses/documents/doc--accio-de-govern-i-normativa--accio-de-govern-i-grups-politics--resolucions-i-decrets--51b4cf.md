@@ -104,7 +104,6 @@ Ajuntament de
 
 Les Preses
 
-DOCUMENT ORGAN . REFERÈNCIA
 
 DEC CONTRACTACIÓ 1032-000003-2020
 
@@ -261,7 +260,6 @@ http://vevavlespreses.cat — Seu electrònica: https:/Auiyyy seu-e.cat/veeblles
 
 <!-- pàgina 4 -->
 
-DOCUMENT ORGAN . REFERÈNCIA
 
 DEC SERVEIS ECONÒMICS I TRESORERIA 1046-000022-2019
 Codi Segur c de Verificació: e23fad32-5C10-4249-a77a- SS TCAT P Vila Frigola - DNI ( ) 4 12002.
@@ -364,7 +362,6 @@ http://vevavlespreses. cat — Seu electrònica: https:/umvyy seu-e.cat/vieb/les
 
 <!-- pàgina 5 -->
 
-DOCUMENT ORGAN . REFERÈNCIA
 DEC SERVEIS ECONÒMICS I TRESORERIA 1627-000001-2020
 
 Origen: Ad dd ió: aTeenfdc-8b88-4812-a965 1.- TCAT P Pere Vila Frigola - DNI ""rtrrtet (Alcalde), 20/01/2020 12:00 2.-
@@ -475,7 +472,6 @@ http://vevavlespreses.cat — Seu electrònica: https:/Avivyy seu-e.cat/veeblles
 
 <!-- pàgina 7 -->
 
-DOCUMENT ORGAN . REFERÈNCIA
 
 DEC SECRETARIA GENERAL I NTERVENCIÓ 1046-000002-2020
 Origen: qu de Verii 1 1.- TCAT P Pere Vila Frigola - DNI "terrer" (Alcalde), 17/01/2020 13:46 2.-
@@ -568,7 +564,6 @@ AJUNTAMENT DE LES PRESES
 
 <!-- pàgina 8 -->
 
-DOCUMENT ORGAN . REFERÈNCIA
 DEC SECRETARIA GENERAL I NTERVENCIÓ 1046-000002-2020
 
 i ificació: ed322289-b80f-41ef-bBeg-rrrrreer SIGNATURES

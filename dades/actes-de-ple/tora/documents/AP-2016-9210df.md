@@ -89,7 +89,6 @@ Atès que des del 03/02/2005 fins 10/01/2007 es va desenvolupar la gestió en si
 
 Atès que en data 10/01/2007 es va signar una pròrroga fins 31/12/2016, i en el pacte primer del contracte van acordar una pròrroga de 10 anys sens perjudici de les pròrrogues successives que al venciment d’aquest termini es puguin acordar. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -111,7 +110,6 @@ També l'Informe 47/98, de 17 de març de 1999, manté aquest criteri quan pel q
 
 Al marge de tot el que s'ha exposat, cal tenir en compte l'Informe 7/2005, de 4 d'octubre de 2005 de la Junta Consultiva de Contractació Administrativa de la Generalitat de Catalunya, el qual afirma que, en aplicació de l'art.235, apartat a) del Decret 179/1995, de 13 de juny, pel qual s'aprova el Reglament d'obres, activitats i serveis dels ens locals, en cas d'extinció normal del contracte de gestió de serveis públics el contractista haurà de prestar el servei fins que un altre es faci càrrec de la seva gestió. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -141,7 +139,6 @@ El Sr. Alcalde inicia l’explicació del punt dient que aquest ja es va tractar
 
 # **Nombre de regidors presents durant la votació: 8 Vots a favor: 8** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -171,7 +168,6 @@ Aquesta dotació de quatre vehicles es va mantenir, com a mínim, fins el 22 de 
 
 Fins aquell dia, el Parc de Torà comptava amb una dotació consolidada de quatre vehicles: 1 BRL, 2 BRP i 1 UPC, identificats com L-554, L-212, L-243 i L-948 respectivament. D’aquests vehicles, el L-554 i el L-243 eren propietat de l’Ajuntament de Torà, i el L-212 i el L-948 eren propietat de la Generalitat de Catalunya. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -193,7 +189,6 @@ Escoltats els bombers voluntaris del Parc de Torà, atès tot el que s’ha expo
 
 **Primer** .-  Sol·licitar al Departament d’Interior de la Generalitat de Catalunya que procedeixi a la correcció de la pàgina 75 del _“Pla estratègic de la Direcció General de Prevenció, Extinció d’Incendis i Salvaments del Departament d’Interior per al període 2017-2022, per tal de que la dotació mínima de vehicles del Parc de bombers voluntaris de Torà sigui de 2 BRP i 1 VUPC._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -227,7 +222,6 @@ S’adjunta la relació de decrets pendents de donar-ne compte al Ple:
 |||<br>Torre de Vallferosa|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -265,7 +259,6 @@ El Sr. Alcalde informa que el proper 18 de novembre la Sra. Clotilde de Cal Palo
 
 El Sr. Alcalde informa de què va arribar des d’administració local un oferiment per si Torà volia fer un escut oficial del municipi, donat que el que s’està utilitzant actualment no ho és i pel que sembla ni es pot oficialitzar. I tenint en compte que aquest tema és del Ple s’informa per tal de saber el que es vol fer, “no fer res o iniciar l’expedient corresponent  per tal d’oficialitzar l’escut”. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -305,7 +298,6 @@ El Sr. Alcalde li respon que primer s’hauria de concretar des d’aquí una da
 
    - El Sr. Màrius CODINA i CLOSA, regidor no adscrit, manifesta al Ple si cal gastar 170,00 € en donar un permís d’obres perquè hi ha un veí dels horts que no para de fer obres. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -341,4 +333,3 @@ En compliment de l’article 111 del Decret Legislatiu 2/2003, estenc la present
 
 Vist-i-plau La Secretària,                                                              L’Alcalde, CPISR-1 C Firmado digitalmente CPISR-1 C MAGÍ Firmado digitalmente por CPISR-1 C Núria por CPISR-1 C MAGÍ Núria Castellà Gou COSCOLLOLA I COSCOLLOLA I ANDREU Castellà Gou Fecha: 2016.12.07 14:35:29 +01'00' ANDREU Fecha: 2016.12.07 14:36:03 +01'00' Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597

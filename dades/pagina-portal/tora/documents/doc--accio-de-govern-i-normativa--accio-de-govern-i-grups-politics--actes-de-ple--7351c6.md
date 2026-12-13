@@ -77,7 +77,6 @@ Tot seguit, el Sr. Alcalde manifesta que l’ordre del dia queda configurat de l
 
 2 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -117,7 +116,6 @@ La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Junts per Torà (J
 
 3 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -153,7 +151,6 @@ De conformitat als antecedents i la normativa esmentada es proposa al Ple de l�
 
 4 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -189,7 +186,6 @@ La Llei reguladora de les hisendes locals, aprovat per Reial Decret Legislatiu 2
 
 5 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -224,7 +220,6 @@ El Sr. Alcalde diu que es tracta d’una instal·lació d’energia solar fotovo
 
 6 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -260,7 +255,6 @@ L’article  169  i  ss  del  TRLRHL  estableix  la  normativa  a  seguir  en  r
 
 7 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -268,7 +262,6 @@ resoldre-les.
 
 8 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -298,7 +291,6 @@ La subvenció de l’ADF Llobregós es fa perquè des de la creació de l’ADF 
 
 9 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -336,7 +328,6 @@ En data 3 de setembre de 2021 la secretària interventora acctal va emetre infor
 
 10 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -368,7 +359,6 @@ Crèdit extraordinari: Altes en aplicacions de despesa
 
 11 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -411,7 +401,6 @@ En data 3 de setembre de 2021 la secretària interventora acctal va emetre infor
 
 12 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -446,7 +435,6 @@ Finançament: Romanent líquid de tresoreria per a despeses generals ( RLTDG)
 
 13 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -476,7 +464,6 @@ _Avui, cada llar i cada poble està vivint les conseqüències, en més o menys 
 
 14 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -484,7 +471,6 @@ _pandèmia i gestionant els interrogants que aquesta nova situació ens porta, a
 
 15 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -512,7 +498,6 @@ _Així és la Diada Nacional de Catalunya: L’11 de setembre de cada any pengem
 
 16 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 17 -->
 
@@ -520,7 +505,6 @@ _pertinença i de mirada envers les nostres arrels com a país._
 
 17 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 18 -->
 
@@ -552,7 +536,6 @@ De conformitat amb el que estableix l’article 42 del Reglament d'Organització
 
 18 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 19 -->
 
@@ -589,7 +572,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 16 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 20 -->
 
@@ -632,7 +614,6 @@ El Sr. Alcalde diu que son factures que son factures de subministraments i serve
 
 17 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 21 -->
 
@@ -677,7 +658,6 @@ _Elaborada la liquidació del pressupost de l’exercici 2020 s’obté, a 31 de
 
 18 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 22 -->
 
@@ -724,7 +704,6 @@ _El càlcul de la capacitat o necessitat de finançament en els ens sotmesos a p
 
 19 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 23 -->
 
@@ -769,7 +748,6 @@ _L'aprovació, en data 20 d'octubre de 2020, pel Congrés dels Diputats, de la s
 
 20 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 24 -->
 
@@ -810,7 +788,6 @@ _El pressupost general liquidat de l’exercici compleix amb la regla de la desp
 
 21 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 25 -->
 
@@ -859,7 +836,6 @@ _El volum de deute viu a 31/12/2020, en termes de percentatge sobre els ingresso
 
 22 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 26 -->
 
@@ -901,7 +877,6 @@ _El PMP del quart trimestre informat al MINHAP ha estat de 11,33 dies._
 
 23 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 27 -->
 
@@ -931,7 +906,6 @@ El Sr. Alcalde diu que és la liquidació del pressupost de l’exercici 2020, h
 
 24 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 28 -->
 
@@ -969,7 +943,6 @@ Cal tenir en compte que el Congrés de Ministres de 6 d’octubre de 2020 va aco
 
 25 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 29 -->
 
@@ -1004,7 +977,6 @@ La fase d’execució de la despesa d’aquesta actuació a 31/12/2019 era la se
 
 26 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 30 -->
 
@@ -1050,7 +1022,6 @@ c) Superàvit financer i romanent de tresoreria positiu en la liquidació de l�
 
 27 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 31 -->
 
@@ -1081,7 +1052,6 @@ D’altra banda, la suspensió de les regles fiscals, comporta la no aplicació 
 
 28 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 32 -->
 
@@ -1115,7 +1085,6 @@ Per tant, s’informa dels pagaments dins els terminis indicats, d’acord amb e
 
 29 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 33 -->
 
@@ -1136,13 +1105,11 @@ La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Junts  per Torà (
 
 30 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 34 -->
 
 31 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 35 -->
 
@@ -1172,7 +1139,6 @@ No n’hi ha.
 
 El Sr. Alcalde diu que la valoració ha sigut positiva, els actes que van estar organitzats i supervisats per l’ Ajuntament es van complir totes les mesures de COVID vigents en el moment. L’únic incident va ser amb un grup de joves en el concert de BREDDA perquè es treien la mascareta. Altra cosa son els actes que s’organitzaven per lliure, si en alguna cosa s’ha fallat es que no hi va haver temps  material de fer arribar el programa de festa major a les masies. En els darrers anys ha sigut l’alcalde qui feia la ruta per repartir-los però el temps se’ns va tirar a sobre i per manca de temps i el fet de tenir de traslladar molt material d’un lloc a un altre i no s’ha pogut fer. Potser es l’única cosa que ell sàpiga que s’ha fallat. 32 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 32
 
@@ -1230,7 +1196,6 @@ El Sr. Alcalde diu que si ha actuat, però no van anar al foc de Santa Coloma, n
 
 33 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 37 -->
 
@@ -1274,7 +1239,6 @@ El Sr. Alcalde respon que s’ha de garantir l’assistència de tots els/les re
 
 34 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 38 -->
 
@@ -1308,5 +1272,4 @@ Acaben les intervencions del públic essent les 23:45h.
 
 35 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

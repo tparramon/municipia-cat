@@ -70,9 +70,7 @@ https://www.gencat.cat/dogc
 
 2/5 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8267 - 10.11.2020 
 
 CVE-DOGC-A-20308032-2020 
 
@@ -106,19 +104,14 @@ normativa_cat.pdf
 
 (20.308.032) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/5 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8267 - 10.11.2020 
 
 CVE-DOGC-A-20308032-2020 
 
@@ -164,19 +157,14 @@ Art. 7.- Condicions del vessament a la xarxa de les aigües residuals Cada un de
 
 1 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/5 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8267 - 10.11.2020 
 
 CVE-DOGC-A-20308032-2020 
 
@@ -224,19 +212,14 @@ Art. 7 .-Regulació La regulació d’aquest sistema es farà d’acord amb el p
 
 2 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/5 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8267 - 10.11.2020 
 
 CVE-DOGC-A-20308032-2020 
 
@@ -246,9 +229,6 @@ Per tot el no regulat en aquestes ordenances, s’estarà al que disposen les No
 
 3 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 

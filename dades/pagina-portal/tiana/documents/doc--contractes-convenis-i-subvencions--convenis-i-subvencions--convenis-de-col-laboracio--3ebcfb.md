@@ -66,7 +66,6 @@ Aquest conveni te per objecte regular el régim d'obligacions derivat de la col-
 
 Aquest conveni té vigéncia de l'1 de gener al 31 de desembre de 2025. Pot ser prorrogable un any més amb el consentiment d'ambdues parts. 
 
-Ajuntament de Tiana Placa de la Vila, 1 08391 Tiana(Barcelona)Tel. 933955011 mail: tianaOtiana.cat web: http://www.tiana.cat
 
 <!-- pàgina 3 -->
 
@@ -95,7 +94,6 @@ QUART. Actuacions ¡ obligacions de AFA de L'ESCOLA BRESSOL MUNICIPAL “EL MÉS
 
 documentació que li sigui requerida en relació a la subvenció concedida. 7.- L' incompliment d'aquestes obligacions originará les responsabilitats que en cada cas corresponguin ¡podrá suposar la revocació, reducció o reintegrament de la subvenció concedida 
 
-Ajuntament de Tiana Placa de la Vila, 1 08391 Tiana(Barcelona)Tel. 933955011 mail: tianaOtiana.cat web: http://www.tiana.cat
 
 <!-- pàgina 4 -->
 
@@ -134,7 +132,6 @@ Per avinenga de les parts signatáries.
 
 Per qualsevol altra causa determinadaa la legislació vigent. 
 
-Ajuntament de Tiana Placa de la Vila, 1 08391 Tiana(Barcelona)Tel. 933955011 mail: tianaOtiana.cat web: http://www.tiana.cat
 
 <!-- pàgina 5 -->
 

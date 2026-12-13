@@ -174,11 +174,9 @@ Tercer. - Indicar que el text de l'Ordenança General de Gestió, Inspecció i R
 
 <!-- pàgina 2 -->
 
-BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
 21 / 11 / 2002 
 
-Núm. 279 / Pàg. 11 
 
 # Administració Local 
 
@@ -324,9 +322,7 @@ Quart. - Els acords definitius en matèria d'Ordenances fiscals per a l'exercici
 
 <!-- pàgina 3 -->
 
-BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
-Núm. 279 / Pàg. 12 
 
 21 / 11 / 2002 
 
@@ -472,11 +468,9 @@ Mitjançant remissió expressa al text/model aprovat per la Diputació de Barcel
 
 <!-- pàgina 4 -->
 
-BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
 21 / 11 / 2002 
 
-Núm. 279 / Pàg. 13 
 
 # Administració Local 
 

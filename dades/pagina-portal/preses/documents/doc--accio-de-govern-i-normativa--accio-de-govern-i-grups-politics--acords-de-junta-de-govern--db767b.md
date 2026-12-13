@@ -52,7 +52,6 @@ Página **1** de **12**
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/19, de data 15/11/2017 19:30:00_ 
 
 8. Precs i preguntes. 
 
@@ -84,11 +83,9 @@ R.E 1-2017-002341-1 de 14/11/2017 – Requeriment de documentació provinent del
 
 ### **4. Proposta d'aprovació d'expedients de despesa.** 
 
-Página **2** de **12**
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/19, de data 15/11/2017 19:30:00_ 
 
 Vista la relació de despeses (exp. núm. 28/2017) que es detallen a la relació comptable. 
 
@@ -115,11 +112,9 @@ Vista la instància presentada en data  9 de novembre de 2017 (RE núm. 1-201700
 Vist el rebut pendent següent: 
 
 
-Página **3** de **12**
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/19, de data 15/11/2017 19:30:00_ 
 
 Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
@@ -160,11 +155,9 @@ f) Lloc, data i signatura del peticionari.
 
 5. L'atorgament d'un fraccionament no pot comportar la devolució d'ingressos ja recaptats, i aquests tindran sempre la consideració de primer pagament a compte.” 
 
-Página **4** de **12**
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/19, de data 15/11/2017 19:30:00_ 
 
 Vist l’article 43.1 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
@@ -197,11 +190,9 @@ Vist que en el Pressupost de la Corporació de l’exercici 2017, al capítol IV
 
 Vista la sol·licitud de subvenció presentada pel Cercle de Cultura Tradicional i Popular 
 
-Página **5** de **12**
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/19, de data 15/11/2017 19:30:00_ 
 
 Marboleny, en data 31 d’octubre de 2017 (REN núm. 2265/2017). 
 
@@ -240,11 +231,9 @@ I d’una altra part:
 
 #### **“AMB LA COL·LABORACIÓ DE L’AJUNTAMENT DE LES PRESES”** 
 
-Página **6** de **12**
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/19, de data 15/11/2017 19:30:00_ 
 
 #### **CONDICIONS ECONÒMIQUES** 
 
@@ -276,11 +265,9 @@ Prèvia declaració d’urgència proposada per la Presidència i aprovada per u
 
 Vista la instància presentada en data  14 de novembre de 2017 (RE núm. 1-2017002343-1), per la Sra. EHE, amb NIF núm. 77912[...], en representació del Sr. JSF, on sol·licita el fraccionament sobre les quotes de recollida de residus municipals en relació a la finca amb referència cadastral número Urbana [...]019FJ de l’habitatge situat a [...], corresponent a l’exercici 2017. 
 
-Página **7** de **12**
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/19, de data 15/11/2017 19:30:00_ 
 
 ### Vist el rebut pendent de pagament: 
 
@@ -315,11 +302,9 @@ f) Lloc, data i signatura del peticionari.
 
 3. El termini màxim per resoldre les sol·licituds d'ajornament i fraccionament és de 6 mesos. Transcorregut aquest termini sense que hagin estat resoltes de manera expressa, aquelles s'entendran desestimades. 
 
-Página **8** de **12**
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/19, de data 15/11/2017 19:30:00_ 
 
 4. Quan la sol·licitud de fraccionament es presenti en període voluntari, si al final d'aquest termini està pendent de resolució, no es dictarà la providència de constrenyiment. Quan es presenti en període executiu, se suspendran cautelarment les actuacions de cobrament fins a la resolució de la sol·licitud. 
 
@@ -351,11 +336,9 @@ _Quart.-_ Notificar aquest acord a l’interessat.
 
 ### **8. Proposta d'aprovació d'un fraccionament de l'Impost sobre l'increment del valor dels terrenys de naturalesa urbana 2017, a favor de la Sra. JPC.** 
 
-Página **9** de **12**
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/19, de data 15/11/2017 19:30:00_ 
 
 Vista la instància presentada en data  14 de novembre de 2017 (RE núm. 1-2017002342-1), per la Sra. JPC, amb NIF núm. 40271[...], on sol·licita el fraccionament sobre les quotes d’IIVTNU en relació a la finca amb referència cadastral número Urbana [...]0001BW de l’habitatge situat a [...], corresponent a l’exercici 2017. 
 
@@ -396,11 +379,9 @@ f) Lloc, data i signatura del peticionari.
 
 2. El sol·licitant pot adjuntar a la seva petició els documents acreditatius o els justificants que consideri adequats per donar suport a la seva sol·licitud. 
 
-Página **10** de **12**
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/19, de data 15/11/2017 19:30:00_ 
 
 3. El termini màxim per resoldre les sol·licituds d'ajornament i fraccionament és de 6 mesos. Transcorregut aquest termini sense que hagin estat resoltes de manera expressa, aquelles s'entendran desestimades. 
 
@@ -433,11 +414,9 @@ _Tercer.-_ Traslladar el present acord a l’Àrea de Recaptació Municipal als 
 
 _Quart.-_ Notificar aquest acord a l’interessat. 
 
-Página **11** de **12**
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/19, de data 15/11/2017 19:30:00_ 
 
 ### **9. Precs i preguntes.** 
 
@@ -449,5 +428,4 @@ En dono fe SECRETARIA INTERVENCIÓ Rafael Berga Vayreda
 
 Les Preses, data de la signatura electrònica. 
 
-Página **12** de **12**
 

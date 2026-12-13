@@ -112,8 +112,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Jose Arjona Cruz - DNI ** (AUT) el dia 17/11/2023 a les 11:18:43, Xavier Ribas Espinar - DNI ** (TCAT) el dia 17/11/2023 a les 14:09:50
- i Antoni Garcia Jimenez - DNI ** (TCAT) el dia 19/11/2023 a les 21:22:43
 ```
 
 <!-- pàgina 3 -->
@@ -152,8 +150,6 @@ El tribunal observa falta de documentació, per part de dues de les persones asp
 
 ```
 SIGNAT ELECTRÒNICAMENT PER:
-Jose Arjona Cruz - DNI ** (AUT) el dia 17/11/2023 a les 11:18:43, Xavier Ribas Espinar - DNI ** (TCAT) el dia 17/11/2023 a les 14:09:50
- i Antoni Garcia Jimenez - DNI ** (TCAT) el dia 19/11/2023 a les 21:22:43
 ```
 
 <!-- pàgina 4 -->
@@ -181,7 +177,5 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Jose Arjona Cruz - DNI ** (AUT) el dia 17/11/2023 a les 11:18:43, Xavier Ribas Espinar - DNI ** (TCAT) el dia 17/11/2023 a les 14:09:50
- i Antoni Garcia Jimenez - DNI ** (TCAT) el dia 19/11/2023 a les 21:22:43
 ```
 

@@ -82,7 +82,6 @@ ESTAT
 
 **SIGNAT** 11/06/2025 09:58 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/122_CONVOCATÒRIA MESA DE CONTRACTACIÓ 11 DE JUNY 2025 _11062025** 
 
 ALTRES DADES 
 
@@ -131,7 +130,6 @@ El document ha estat signat per :
 
 - n) Llei 29/2010, de 3 d’agost, de l’ús dels mitjans electrònics al sector públic de Catalunya. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 
 
 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
@@ -143,7 +141,6 @@ IDENTIFICADORS Núm.: **2025/122**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/122_CONVOCATÒRIA MESA DE CONTRACTACIÓ 11 DE JUNY 2025 _11062025** 
 
 ESTAT 
 
@@ -200,7 +197,6 @@ IDENTIFICADORS
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/122_CONVOCATÒRIA MESA DE CONTRACTACIÓ 11 DE JUNY 2025 _11062025** 
 
 ESTAT 
 
@@ -255,7 +251,6 @@ Destinataris- Les dades se cediran les Administracions competents en matèria ur
 
 2 Si es vol impugnar la present resolució́, que posa fi a la via administrativa, procedeix interposar recurs contenciós-administratiu davant el Jutjat Contenciós-Administratiu de Barcelona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 
 
 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 4
 

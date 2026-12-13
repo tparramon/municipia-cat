@@ -90,7 +90,6 @@ m) Per la realització, l'establiment o ampliació de qualsevulla altres obres o
 
 ## **Article 5.** 
 
-O.F. 5 
 
 2
 
@@ -122,7 +121,6 @@ En cas d’insuficiència de dades o de situació dubtosa, es liquidaran les con
 
 1. En matèria de contribucions especials no es reconeixeran altres beneficis fiscals que els que estableixin disposicions amb rang de llei, o  tractats o convenis internacionals. 
 
-O.F. 5 
 
 3
 
@@ -180,7 +178,6 @@ c) En el cas de les obres a què es refereix l'article 4.l) d'aquesta ordenança
 
 2. En el cas que, per a la realització de les obres o l'establiment o ampliació dels serveis municipals, hom atorgués una subvenció o auxili econòmic per qui tingués la condició de subjecte passiu de les contribucions especials que s'exaccionaven per aquesta raó, l'import d'aquesta subvenció es destinarà, primerament, a compensar la quota de la persona o entitat corresponent. L'excés, si n'hi havia, s'aplicarà a reduir, a prorrata, la quota de la resta de subjectes passius. 
 
-O.F. 5 
 
 5
 
@@ -226,7 +223,6 @@ naixement de l'acreditament, estarà obligada a notificar a l'administració mun
 
 4. Una vegada adoptats els acords d’imposició i l'acord concret d'ordenació de contribucions especials, i després de determinar les quotes que s'han de satisfer, aquestes es notificaran individualment a cada subjecte passiu si ell i el seu domicili es coneixen i, en el seu defecte, per edictes. Els interessats podran formular recurs de reposició davant de l'Ajuntament, que podrà versar sobre la procedència de les contribucions especials, el percentatge del cost que hagin de satisfer les persones beneficiades especialment, o les quotes assignades. 
 
-O.F. 5 
 
 7
 
@@ -286,7 +282,6 @@ Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodue
 
 ## **Disposició final** 
 
-O.F. 5 
 
 9
 
@@ -296,7 +291,6 @@ La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació
 
 El secretari, Vist i Plau, L’alcalde, Jordi Villacrosa i Fàbregas Jaume Grau i Xena 
 
-O.F. 5 
 
 10
 

@@ -58,9 +58,7 @@ Pag. 1
 
 <!-- pàgina 2 -->
 
-Total Pàgines: 6 
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
@@ -98,9 +96,7 @@ Data: 21/10/2026
 
 <!-- pàgina 3 -->
 
-Total Pàgines: 6 
 
-Data: 21/10/2026 
 
 **Ajuntament d'Argençola** 
 
@@ -136,9 +132,7 @@ DECRET D¿ALCALDIA DECLARACIÓ DESERT EL PROCEDIMENT NEGOCIATSENSE PULBICITAT DE
 
 <!-- pàgina 4 -->
 
-Total Pàgines: 6 
 
-Data: 21/10/2026 
 
 **Ajuntament d'Argençola** 
 
@@ -175,9 +169,7 @@ Data: 21/10/2026
 
 <!-- pàgina 5 -->
 
-Total Pàgines: 6 
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
@@ -215,9 +207,7 @@ Data: 21/10/2026
 
 <!-- pàgina 6 -->
 
-Total Pàgines: 6 
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 

@@ -41,7 +41,6 @@ C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Em
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net 
 
 # **1 ANTECEDENTS** 
 
@@ -77,7 +76,6 @@ El nostre terme municipal té un total de 31 polígons d’actuació urbanístic
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net 
 
 En el seu article 5-2.b de la “Orden VIV/561/2010, de 1 de febrero, por la que se desarrolla el documento técnico de condiciones básicas de accesibilidad y no discriminación para el acceso y utilización de los espacios públicos urbanizados”, disposa que : 
 
@@ -115,7 +113,6 @@ Les voreres hauran de permetre la disposició del corresponent arbrat al llarg d
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net 
 
 # **6 NORMATIVA.** 
 
@@ -163,7 +160,6 @@ La resta de zones de protecció són:
 
 **Lluís Gratacós i Soler Arquitecte** 
 
-C/ St Joan Baptista, 35 A 17600 Figueres Tel.:  972.510.320 Fax.: 972.678.501 Email: llgratacos@coac.net 
 
 7. L’amplada i les característiques dels perfils dels vials continguts en sectors de planejament i polígons d’actuació urbanística que s’hagin de desenvolupar mitjançant un PMU, s’establirà d’acord amb la funció i la velocitat específica que correspongui dintre de la xarxa. Les seccions mínimes d’aquests vials seran: 
 

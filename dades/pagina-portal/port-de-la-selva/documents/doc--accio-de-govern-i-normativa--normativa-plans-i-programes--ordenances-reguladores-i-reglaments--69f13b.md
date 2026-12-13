@@ -87,7 +87,6 @@ El cost d’aquesta acreditació ha de ser assumit pel productor dels residus.
 
 L’incompliment d’aquesta obligació documental o la demora no justificada en la seva aportació a l’Ajuntament constitueix una infracció administrativa d’acord amb la 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 3 -->
 
@@ -153,7 +152,6 @@ Constituirà infracció tota actuació que vulneri les prescripcions contingudes
 
 Es consideraran infraccions de la present ordenança les previstes al Decret Legislatiu 1/2009, de 21 de juliol, pel qual s’aprova el Text refós de la Llei reguladora dels residus, i seran sancionades d’acord amb el règim sancionador previst al mateix text legal. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 5 -->
 
@@ -193,7 +191,6 @@ Si l’actuació realitzada per l’infractor suposa risc potencial per la salut
 
 En el cas de vulneració de les disposicions de la present ordenança i amb independència de la imposició de les multes procedents, l’Administració Municipal, amb la finalitat de restaurar els espais malmesos amb motiu de les infraccions comeses, podrà adoptar les mesures següents: 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 6 -->
 
@@ -219,5 +216,4 @@ En tot allò que no estigui previst en aquesta ordenança és d’aplicació, se
 
 Els titulars de les activitats i/o obres productores de terres o runes iniciades amb anterioritat a l’entrada en vigor d’aquesta ordenança, pendents encara de la seva gestió, tot i no haver constituït les fiances corresponents, estan obligats a realitzar-la de manera adequada i podran ser requerits per l’Ajuntament, en qualsevol moment i per tal que així ho acreditin. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 

@@ -66,7 +66,6 @@ La gestió tecnològica de la seu electrònica correspon a la Diputació de Tarr
 
 - Mapa de navegació de la seu electrònica amb l’estructura i diferents seccions de contingut. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 3 -->
 
@@ -118,7 +117,6 @@ Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@els
 
 - Processos selectius i de capacitació. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 4 -->
 
@@ -154,7 +152,6 @@ El funcionament de la seu electrònica i l’intercanvi d’informació es porta
 
 2. No requereixen aquesta aprovació els canvis que siguin necessaris per a la seva actualització d’acord amb l’avanç de la tècnica, les millores en la seguretat o el disseny. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 5 -->
 
@@ -172,5 +169,4 @@ Aprovat inicialment en sessió plenària realitzada el 14 d’octubre de 2013, i
 
 Publicada la seva aprovació definitiva en el BOPT nº 283 del 10.10.2013 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 

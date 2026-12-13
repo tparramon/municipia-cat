@@ -52,7 +52,6 @@ JGL271119
 
 <!-- pàgina 2 -->
 
-JGL271119 
 
 # **<mark>2.- ASSUMPTES DE TRÀMIT.</mark>** 
 
@@ -82,7 +81,6 @@ JGL271119
 
 <!-- pàgina 3 -->
 
-JGL271119 
 
 <mark>Àlex Robles Minguell, 1.350 euros; Mireia Salvador Pérez, 950 euros; Mateu Hernández Bosch, 1.000 euros; Marta Guàrdia Pujades, 1.650 euros; Isaac Salvatierra Pujol, 450 euros; Cristina Comas Spada, 450 euros; Núria Amado Roman, 350 euros; Susanna Capell Aguayo 350 euros; Ramon Coll Artés, --; Albert Sales Castell, 450 euros i Antonio Sanchez Rodriguez, 450 euros. (Exp. 2343/19)</mark> 
 
@@ -108,7 +106,6 @@ JGL271119
 
 <!-- pàgina 4 -->
 
-JGL271119 
 
 <mark>- Autoritzar a càrrec de l’aplicació pressupostària</mark> _<mark>1320-22104 “Vestuari Policia + equip",</mark>_ <mark>una despesa de</mark> **<mark>5.587,90</mark>** <mark>euros a MAC UNIFORMES S.L,   per la compra d'uniformitat d'hivern per a la Policia Local. (Exp. 2290/19)</mark> 
 
@@ -134,7 +131,6 @@ JGL271119
 
 <!-- pàgina 5 -->
 
-JGL271119 
 
 - <mark>22,38 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost).</mark> 
 
@@ -165,7 +161,6 @@ JGL271119
 
 <!-- pàgina 6 -->
 
-JGL271119 
 
 <mark>d'una escomesa de gas al Cr. Sant Josep, 18, segons documentació presentada.</mark> 
 
@@ -204,7 +199,6 @@ JGL271119
 
 <!-- pàgina 7 -->
 
-JGL271119 
 
 <mark>Caldrà aportar un aval o fiança de 356,29 euros, en concepte de gestió de residus als efectes que disposa el decret 89/2010 de 29 de juny.</mark> 
 
@@ -234,7 +228,6 @@ JGL271119
 
 <!-- pàgina 8 -->
 
-JGL271119 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -269,7 +262,6 @@ JGL271119
 
 <!-- pàgina 9 -->
 
-JGL271119 
 
 <mark>El titular de la llicència està obligat a comunicar als Serveis Tècnics Municipals l'inici de les obres i requerirà la presència dels mateixos per tal que doni el vistiplau al replanteig de cotes i nivells.</mark> 
 
@@ -300,7 +292,6 @@ JGL271119
 
 <!-- pàgina 10 -->
 
-JGL271119 
 
 <mark>en obrir una rasa de 0,4m d'ample x 1m de profunditat, per a la instal·lació d'una escomesa de gas natural al Cr. Nou de la Virreina, 20, segons documentació presentada.</mark> 
 
@@ -328,7 +319,6 @@ JGL271119
 
 <!-- pàgina 11 -->
 
-JGL271119 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 39.633,25 euros, s’aprova la següent liquidació:</mark> 
 
@@ -361,7 +351,6 @@ JGL271119
 
 <!-- pàgina 12 -->
 
-JGL271119 
 
 Atenent l’ofici rebut de la Direcció General de Centres Públics del Departament d’Ensenyament de la Generalitat de Catalunya sobre el sosteniment del funcionament de les escoles de música per al curs 20172018, (Ordre EDU/125/2019 que aprova les bases reguladores, i resolució EDU/2773/2019 que obre el procediment de convocatòria pública), s’acorda: 
 
@@ -387,7 +376,6 @@ Atenent l’ofici rebut de la Direcció General de Centres Públics del Departam
 
 <!-- pàgina 13 -->
 
-JGL271119 
 
 Atès que el Consell Metropolità de l’AMB ha aprovat l’inici de presentació i selecció de projectes municipals d’acord amb els criteris i procediments recollits al Document estratègic i pautes del procés de participació municipal per a la segona convocatòria del Programa de foment del patrimoni cultural i industrial de l’AMB, s’acorda: 
 
@@ -407,7 +395,6 @@ Vista la proposta de declaració de crèdits incobrables tramesa per l’oficina
 
 <!-- pàgina 14 -->
 
-JGL271119 
 
 # **9.- CONTRACTE MENOR PER AL LLOGUER DE CARROSSES PER A LA CAVALCADA DE REIS.** 
 
@@ -433,7 +420,6 @@ Exp. 2376/19
 
 <!-- pàgina 15 -->
 
-JGL271119 
 
 4.- Autoritzar la Sra. Alcaldessa Presidenta, Marta Martorell Camps, per signar quant documents siguin necessaris per a l’efectiu compliment dels anteriors acords. 
 

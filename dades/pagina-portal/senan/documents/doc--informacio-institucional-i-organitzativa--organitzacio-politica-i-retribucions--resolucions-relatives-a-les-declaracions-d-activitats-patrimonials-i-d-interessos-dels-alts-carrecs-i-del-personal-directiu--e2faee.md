@@ -98,8 +98,6 @@ At
 
 viva dipta.c
 
-ÀREA DE SECRETARIA
-Unitat de Secretaria general
 
 I. 2. Patrimoni mobiliari
 
@@ -146,8 +144,6 @@ Res a declarar en aquest epigraf
 
 <!-- pàgina 3 -->
 
-ÀREA DE SECRETARIA
-Unitat de Secretaria general
 
 I. 2.4. Objectes d'especial valor (artístics, etc.)
 
@@ -206,8 +202,6 @@ Pu. de Sant Antoni. 100 - 43003 Tarragona
 
 viyis dipta.cut
 
-ÀREA DE SECRETARIA
-Unitat de Secretaria general
 
 II - PARTICIPACIÓ EN SOCIETATS DE QUALSEVOL TIPUS
 
@@ -227,8 +221,6 @@ Res a declarar en aquest epígraf
 
 <!-- pàgina 5 -->
 
-ÀREA DE SECRETARIA
-Unitat de Secretaria general
 
 ll - DECLARACIÓ SOBRE LIQUIDACIONS TRIBUTÀRIES
 

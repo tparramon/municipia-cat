@@ -47,7 +47,6 @@ Les subvencions seran compatibles amb qualsevol altra subvenció concedida per a
 
 **Vigència:** XX/XX/XXXX **Última modificació:** XX/XX/XXXX 
 
-Pàgina **2** de **4** 
 
 
 # **5. RÈGIM D'ATORGAMENT** 
@@ -90,7 +89,6 @@ Les sol·licituds es formularan en el model que figura a la web corporativa adre
 
 **Vigència:** XX/XX/XXXX **Última modificació:** XX/XX/XXXX 
 
-Pàgina **3** de **4** 
 
 
 Aquest formulari de sol·licitud i la documentació que s'hi hagi d'adjuntar s'haurà de presentar en el Registre d'entrada de l'Ajuntament, o per qualsevol dels mitjans assenyalats en l'article 16.4 de la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques, mitjançant instància genèrica de l'apartat de tràmits i gestions de la pàgina web corporativa (https://susqueda.cat). Hauran d'acompanyar a la sol·licitud els documents incorporats a una única tramesa que figuren en el punt 7 d'aquesta convocatòria, excepte que els documents exigits ja estiguessin en poder de l'Administració actuant. L'administració actuant podrà consultar o recaptar aquests documents tret que la persona interessada s'hi oposés. No cabrà oposició quan l'aportació del document s'exigís en el marc de l'exercici de potestats sancionadores o d'inspecció. La presentació de la sol·licitud d'atorgament suposa l'acceptació de les normes que regeixen aquesta convocatòria i allò fixat per la normativa vigent. Tots els documents que requereixin la signatura d'una autoritat hauran d'incorporar una signatura electrònica generada a partir d'un certificat electrònic que identifiqui al signant, ja sigui com a persona o en exercici del seu càrrec. 

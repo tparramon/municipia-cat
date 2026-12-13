@@ -68,9 +68,7 @@ https://www.gencat.cat/dogc
 
 2/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8342 - 16.2.2021 
 
 CVE-DOGC-A-21041086-2021 
 
@@ -92,19 +90,14 @@ normativa_cat.pdf
 
 (21.041.086) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8342 - 16.2.2021 
 
 #### CVE-DOGC-A-21041086-2021 
 
@@ -153,19 +146,14 @@ Els nous edificis logístics i industrials hauran d’incorporar mesures d’est
 
 1 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8342 - 16.2.2021 
 
 CVE-DOGC-A-21041086-2021 
 
@@ -179,8 +167,5 @@ CVE-DOGC-A-21041086-2021
 
 2 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc

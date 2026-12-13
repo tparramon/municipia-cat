@@ -80,7 +80,6 @@ Pel que respecta a la qualificació d’infraccions tributàries i a les sancion
 
 En el cas que el concessionari no hagi fet efectives les quotes pel manteniment i conservació del cementiri de cinc anys l’Ajuntament requerirà personalment als concessionaris, si son coneguts, i en altre cas per edicte en el Butlletí Oficial de 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 3 -->
 
@@ -98,7 +97,6 @@ Aquesta modificació de l’ordenança fiscal, ha estat aprovada provisionalment
 
 BOP DE TARRAGONA – Núm. 292 Divendres, 19-12-2008 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 4 -->
 
@@ -136,7 +134,6 @@ Locals comercials, garatges, magatzems o similars. 55€
 
 Epígraf Quart. Naus i instal·lacions en zones industrials 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat 
 
 SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 20/03/2024 a les 10:42:36
 
@@ -172,7 +169,6 @@ Els Garidells a la data de la signatura electrònica.
 
 L’Alcalde. Marc Bigordà Prió 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat 
 
 SIGNAT ELECTRÒNICAMENT PER: Marc Bigordà Prió - DNI ** (TCAT) el dia 20/03/2024 a les 10:42:36
 

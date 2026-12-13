@@ -57,7 +57,6 @@ Página **1** de **10**
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/1, de data 10/01/2018 19:30:00_ 
 
 Ningú objecta res més, amb la qual cosa, la JGL, per unanimitat, ACORDA: 
 
@@ -87,11 +86,9 @@ Prèvia declaració d’urgència proposada per la Presidència i aprovada per u
 
 Vist que per motius d’urgència l’Alcaldia va aprovar els decrets que es relacionen tot seguit: 
 
-Página **2** de **10**
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/1, de data 10/01/2018 19:30:00_ 
 
 - **_Decret d'Alcaldia núm. 53/2017, de data 31 de desembre de 2017_** : Mitjançant aquest Decret s’autoritza, es disposa i es reconeix l’obligació de la despesa (fase ADO) i s’aprova el pagament a efectuar de la relació de despeses posteriors a la darrera JGL. 
 
@@ -123,11 +120,9 @@ _Segon.-_ Expedir les corresponents ordres de pagament contra la Tresoreria muni
 
 1.- En la sessió de la Comissió Executiva del Consorci Català, en endavant CCDL, que va celebrar-se el dia 21 d’abril de 2015, es va decidir adjudicar a l’empresa Motor Llansà, S.L, el lot 4, de l’acord marc de subministrament de maquinària tècnica i elements de transport amb destinació a les entitats locals de Catalunya, que aquesta entitat havia licitat prèviament d’acord amb el procediment previst al TRLCSP, i d’acord 
 
-Página **3** de **10**
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/1, de data 10/01/2018 19:30:00_ 
 
 amb els plecs de clàusules administratives particulars i de prescripcions tècniques publicats al “Perfil del Contractant” de l’entitat i aprovats per acord de la Comissió Executiva del CCDL de data 16 de desembre de 2014, d’acord amb el següent detall: 
 
@@ -145,11 +140,9 @@ _LOT 04. camió de menys de 3500 Kg amb caixa oberta Empresa: MOTOR LLANÇÀ, S.
 
 7.- La necessitat d’adquirir un vehicle per a la Brigada municipal amb la finalitat de poder prestar degudament els serveis encomanats ha estat reiteradament posada de manifest pels membres de la brigada i constatada pel regidor d’obres i mobilitat. En concret es demana que es compri un vehicle que reuneixi les característiques del model NISSAN NT 400 BÀSICO. 
 
-Página **4** de **10**
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/1, de data 10/01/2018 19:30:00_ 
 
 8. Existeix crèdit adequat i suficient en la partida pressupostària 920 63400. 
 
@@ -187,11 +180,9 @@ Vist que es sol·licita l’exempció, per tractor proveït de la cartilla d’i
 |AGT|NEW HOLLAND T60104 WD|E09[...]|
 
 
-Página **5** de **10**
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/1, de data 10/01/2018 19:30:00_ 
 
 Ateses les determinacions recollides en els articles 92 a 99 del Reial Decret Legislatiu 2/2004, pel qual s’aprova el text refós de la Llei reguladora de les Hisendes locals, l’article 31 de la Llei 58/2003, de 17 de desembre, general tributària, l’Ordenança fiscal núm. 1, reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de dret públic i l’Ordenança fiscal núm. 4, reguladora de l’Impost sobre vehicles de tracció mecànica. 
 
@@ -226,11 +217,9 @@ Atès que el proper dia 13 de maig de 2018 no hi ha prevista cap mena d´activit
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
-Página **6** de **10**
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/1, de data 10/01/2018 19:30:00_ 
 
 _Primer._ Tenir per comunicada i donar-se per assabentat de la la celebració, el dia 13 de maig de 2018, de la XXI edició de la MARXA CICLOTURISTA TERRA DE REMENCES, el recorregut de la qual passarà per la població de les Preses, previsiblement entre les 08:05 i les 08:10 hores, segons rutòmetre de la cursa facilitat per l’organització. 
 
@@ -262,11 +251,9 @@ _Cinquè._ Comunicar el present acord al Club Ciclista Bike Breaks.
 
 ## **4.8 Proposta d'aprovació d'una renovació de l'autorització per l'ocupació temporal de l'espai de domini públic per l'exercici 2018, d'ús comú especial per** 
 
-Página **7** de **10**
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/1, de data 10/01/2018 19:30:00_ 
 
 **camins de titularitat municipal adjacents a les parcel·les cadastrals 20, 29, 39 i 78 del polígon 1 del cadastre de rústica de les preses, situades totes dins el parc de pedra tosca, i catalogades dins l'inventari municipal com a béns de domini públic, atorgada inicialment en data 25 de febrer de 2010 per realitzar-hi una activitat de passejades amb ruc.** 
 
@@ -286,11 +273,9 @@ _Primer.-_ Atorgar la renovació de la llicència d’ocupació temporal de l’
 
 Vista la RESOLUCIÓ TES/2725/2017, de 2 de novembre, per la qual es fa pública la convocatòria de subvencions adreçades als ens locals per a la realització d'inversions per a l'execució d'actuacions d'abastament en alta, i la delegació del Consell d'Administració de l'Agència Catalana de l'Aigua en el seu director de les facultats per a l'aprovació de la corresponent convocatòria i per resoldre l'atorgament de les subvencions. 
 
-Página **8** de **10**
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/1, de data 10/01/2018 19:30:00_ 
 
 Vist que el municipi de les Preses té la necessitat de millorar i rehabilitar canonades en alta entre les captacions principals del servei i els diposits de distribució en algun sector i que aquestes actuacions són susceptibles d’esser subvencionades. 
 
@@ -324,11 +309,9 @@ Vist que l’Ajuntament de les Preses vol dur a terme actuacions en diferents à
 
 - Pt09. Programa de suport a la gestió del risc derivat de les sorreres infantils. 
 
-Página **9** de **10**
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/1, de data 10/01/2018 19:30:00_ 
 
 Vist que el termini per a la presentació de sol·licituds acaba el proper 24 de gener de 2018. 
 
@@ -348,5 +331,4 @@ Vist i plau En dono fe L’ALCALDE SECRETARIA INTERVENCIÓ Pere Vila Frigola Raf
 
 Les Preses, data de la signatura electrònica. 
 
-Página **10** de **10**
 

@@ -60,11 +60,9 @@ Administració Local
 
 <!-- pàgina 2 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 - Estar inscrit/a al registre Oficial de Professionals de l´Esport de Catalunya (ROPEC) segons les titulacions establertes a la Instrucció 1/2017, de 9 de febrer, del Consell Català de l´Esport de la Generalitat de Catalunya relacionades amb tasques de socorrisme en espais aquàtics naturals modificat per la Llei 5/2017, de 28 de març, de mesures fiscals, administratives i financeres que modifica l’apartat 1 de la Disposició Transitòria Sisena de la Llei 3/2008, de 23 d’abril, de l’exercici de les professions de l’esport. 
@@ -109,17 +107,14 @@ Per ser admeses i prendre part en el procés selectiu, les persones aspirants ha
 
 a) Tenir la nacionalitat espanyola, sense perjudici d’allò disposat en l’article 57 del Reial Decret Legislatiu 5/2015 de l’EBEP pel que fa a l’accés dels nacionals d’altres estats. 
 
-Administració Local 
 
 200
 
 <!-- pàgina 3 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 b) Posseir la capacitat funcional per al desenvolupament de les tasques i l’exercici de les funcions corresponents al cos i a l’especialitat a la qual s’opta. 
@@ -150,17 +145,14 @@ g) Acreditar la falta de delictes de naturalesa sexual, segons el que estableix 
 
 Cal presentar una sol·licitud per a la plaça a la que es desitja participar en el termini dels 20 dies hàbils següents a la data de publicació del corresponent anunci al DOGC. La sol·licitud d’admissió es farà segons 
 
-Administració Local 
 
 201
 
 <!-- pàgina 4 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 model normalitzat que resulta obligatori per a totes les persones aspirants (és preceptiu presentar la sol·licitud amb l’annex de declaració de mèrits), que es pot descarregar des de la pàgina web de l’Ajuntament de Peramola, i que s’adjunta com a Annex 1 a aquestes Bases, i tramitar-ho d’acord amb el que preveu la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques i la Llei 26/2010, de 3 d’agost, de règim jurídic i de procediment de les administracions públiques de Catalunya, segons el següent: 
@@ -193,17 +185,14 @@ La documentació que s’ha d’adjuntar amb la sol·licitud és:
 
 Les persones aspirants han de manifestar en la sol·licitud que compleixen tots i cadascun dels requisits exigits en aquestes Bases, referits sempre a la data d’expiració del termini assenyalat per a la presentació 
 
-Administració Local 
 
 202
 
 <!-- pàgina 5 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 de les sol·licituds, i sens perjudici de la posterior acreditació de tots els requisits mitjançant l’aportació dels originals. 
@@ -234,17 +223,14 @@ Un cop finalitzat el termini de presentació de sol·licituds, l’Ajuntament di
 
 Les possibles reclamacions s’han de resoldre en els 30 dies següents a la finalització del termini per a la seva presentació. Transcorregut aquest termini sense que s’hagi dictat resolució, les reclamacions s’entenen 
 
-Administració Local 
 
 203
 
 <!-- pàgina 6 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 desestimades. La llista de persones aspirants admeses i excloses es publicarà a la seu electrònica de l’Ajuntament de Peramola i al BOP de Lleida . 
@@ -283,17 +269,14 @@ La designació nominal dels membres del Tribunal qualificador, que ha d’inclou
 
 El Tribunal qualificador pot disposar la incorporació a la seva tasca en el procés selectiu d’assessors especialistes, per a aspectes concrets del procés selectiu que requereixin especialització tècnica. Les persones assessores no tenen vot. L’òrgan selectiu pot servir-se de personal col·laborador per a la logística 
 
-Administració Local 
 
 204
 
 <!-- pàgina 7 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 del procediment que es limitarà a fer tasques auxiliars en la preparació i realització del procés selectiu o en la comprovació de la documentació. Estarà subjecte al principi d’imparcialitat i sigil. El personal assessor i el col·laborador no tenen la consideració de membres del Tribunal qualificador. 
@@ -318,17 +301,14 @@ De cada sessió s’aixecarà acta per la secretaria que especificarà les perso
 
 Durant la realització de les proves de català i castellà, o en el seu cas, d’altres mèrits que requereixin de presencialitat, en qualsevol moment les persones membres del Tribunal qualificador poden requerir a les persones aspirants l’acreditació de la seva identitat mitjançant la presentació de qualsevol document oficial identificatiu. El Tribunal qualificador adoptarà les mesures necessàries per tal que les persones aspirants discapacitades gaudeixin d’igualtat d’oportunitats que la resta de persones aspirants. 
 
-Administració Local 
 
 205
 
 <!-- pàgina 8 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 ## <u>Base 7a. Desenvolupament del procés selectiu</u> 
@@ -365,17 +345,14 @@ Consisteix en una prova de coneixements de llengua castellana, de caràcter elim
 
 La qualificació de la prova serà APTE/A o NO APTE/A i caldrà obtenir la qualificació d’APTE/A per a participar en el procés selectiu. 
 
-Administració Local 
 
 206
 
 <!-- pàgina 9 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 Resten exemptes de la realització d’aquesta prova les persones aspirants que acreditin documentalment, fins el moment de la realització d’aquesta prova, estar en possessió dels coneixements de llengua castellana del nivell requerit i es consideraran com a aptes. 
@@ -414,17 +391,14 @@ Les jornades a temps parcial seran computades de forma proporcional.
 
 Per acreditar els treballs realitzat en l’empresa privada caldrà aportar com a documents justificatius informe de la vida laboral de la persona sol·licitant emès per la Tresoreria General de la Seguretat Social, i a més a més la presentació de contractes de treball, fulls de nòmina, certificats o qualsevol altre mitjà que acrediti la naturalesa dels serveis prestats i a on han de quedar clares les funcions i grup de classificació/categoria professional, així com, el període de prestació de serveis i la jornada. Si no consten aquestes dades, s’haurà de presentar qualsevol altre document que les acrediti. En el cas dels treballs realitzats com a professional autònom, només es tindran en compte aquells que tinguin relació directa amb les funcions del lloc de treball a proveir i la persona aspirant haurà de presentar l’informe de vida laboral, una declaració responsable dels treballs realitzats acompanyats de documentació acreditativa d’aquests. 
 
-Administració Local 
 
 207
 
 <!-- pàgina 10 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 a. Mèrits professionals: Serveis prestats (Puntuació màxima 35 punts): 
@@ -459,17 +433,14 @@ b. Mèrits acadèmics o altres mèrits (Puntuació màxima 15 punts):
 
 Altres mèrits, que seran valorats amb un màxim de 3 punts en total: 
 
-Administració Local 
 
 208
 
 <!-- pàgina 11 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 Certificat de nivell de coneixements de llengua catalana superior a l’exigit com a 2 punt requisit de participació per la convocatòria - Estar en possessió del carnet de conduir B 1 punt 
@@ -498,17 +469,14 @@ El Tribunal de selecció proposarà a la Presidència de la Corporació el nomen
 
 En cas d’empat, en el resultat final de la valoració dels mèrits, se seleccionarà l’aspirant que obtingui millor puntuació respecte dels dies de serveis prestats a l’administració convocant en el desenvolupament de les funcions corresponents al lloc de treball objecte de la convocatòria. En cas de persistir l’empat es tindrà en 
 
-Administració Local 
 
 209
 
 <!-- pàgina 12 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 compte el dies de serveis prestats a l’administració convocant, i de persistir l’empat es tindrà en compte el criteri l’aspirant de major edat. 
@@ -535,17 +503,14 @@ En aquest sentit, a més dels originals o còpies compulsades o autèntiques de 
 
 “El senyor/La senyora (nom i cognoms), amb domicili a (població, carrer, número) i DNI (número), declara responsablement, a efectes de ser nomenat/da com a personal laboral de l’Ajuntament de Peramola ...., que no ha estat separat/da del servei de cap de les administracions públiques i que no es troba inhabilitat/da per a l’exercici de les funcions públiques.” 
 
-Administració Local 
 
 210
 
 <!-- pàgina 13 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 Així mateix, la persona aspirant que no posseeixi la nacionalitat espanyola haurà de presentar declaració responsable de no estar sotmesa a sanció disciplinària o condemna penal que impossibiliti l’accés a la funció pública en el seu estat d’origen, segons el model que figura a continuació: 
@@ -572,17 +537,14 @@ Mentre estigui constituït, el Tribunal qualificador està facultat per resoldre
 
 A la vista de la proposta del tribunal i de la documentació presentada per l’aspirant, sempre que siguin conformes amb el que disposen aquestes bases, l’Alcaldia resoldrà motivadament el procés selectiu, contractant l’aspirant aprovat. 
 
-Administració Local 
 
 211
 
 <!-- pàgina 14 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 La resolució de contractació contindrà també l’adscripció al lloc de treball que podrà tenir caràcter definitiu, segons el nombre i les condicions de treball de les destinacions. 
@@ -617,17 +579,14 @@ La persona que no accepti la proposta de contracte mantindrà la seva posició a
 
 Tercer. Les persones que s’hagin de contractar hauran de presentar a l’Ajuntament, quan siguin convocades, els documents següents: 
 
-Administració Local 
 
 212
 
 <!-- pàgina 15 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 ● Documents originals de les condicions i mèrits aportats al presentar la sol·licitud de participació al procés selectiu. 
@@ -668,17 +627,14 @@ En tot allò no previst en aquestes bases s’ha d’aplicar la normativa següe
 
 - Reial decret 896/1991, de 7 de juny, que aprova les regles bàsiques i programes mínims a que ha 
 
-Administració Local 
 
 213
 
 <!-- pàgina 16 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 d’ajustar-se el procediment de selecció, excepció feta dels articles 8 i 9. 
@@ -727,17 +683,14 @@ Els camps amb un asterisc (*) són obligatoris
 
 NÚM CONVOCATÒRIA: TORN: LLIURE DENOMINACIÓ DE LA PLAÇA: 
 
-Administració Local 
 
 214
 
 <!-- pàgina 17 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 RÈGIM JURÍDIC: LABORAL 
@@ -777,17 +730,14 @@ La notificació electrònica es practicarà mitjançant compareixença a la Seu 
 
 DADES A EFECTES D’AVÍS DE LA NOTIFICACIÓ ELECTRÒNICA 
 
-Administració Local 
 
 215
 
 <!-- pàgina 18 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 Adreça electrònica: Telèfon mòbil: 
@@ -822,17 +772,14 @@ M’oposo a que l’Ens consulti les següents dades
 |Verificació de|L’Ajuntament de Peramola podrà verificar l’exactitud de les dades aportades per la|
 
 
-Administració Local 
 
 216
 
 <!-- pàgina 19 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 |dades|persona interessada en virtut de la potestat de verificació atribuïda per la disposició<br>addicional vuitena de la LOPDGDD.|
@@ -863,17 +810,14 @@ DECLARO que totes les dades consignades en aquest escrit són certes i acompanyo
 
 TEMPS DE SERVEIS PRESTATS SEGONS EL BAREM INDICAT EN LES BASES (MÀXIM 35 PUNTS) 
 
-Administració Local 
 
 217
 
 <!-- pàgina 20 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 |INTERVAL<br>|DE<br>TEMPS|ADMINISTRACI<br>|PUNTUACIÓ<br><br>|COMPROVACIÓ|
@@ -897,17 +841,14 @@ Dijous, 29 de desembre de 2022
 
 INDICACIÓ DEL MÈRIT SEGUINT PUNTUACIÓ COMPROVACIÓ L’ORDRE ESTABLERT A LES BASES SEGONS LES 
 
-Administració Local 
 
 218
 
 <!-- pàgina 21 -->
 
-Número 248 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 29 de desembre de 2022 
 
 
 |BASES|(a emplenar por l’Ens convocant)|
@@ -929,7 +870,6 @@ L’alcalde, accidental, Joan Puig Bellido
 
 Digitally signed by e- BOP Date: 2022.12.28 13:03:29 CET Reason: Location: es_ca 
 
-Administració Local 
 
 219
 

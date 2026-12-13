@@ -67,7 +67,6 @@ b) Establir la substitució integral o parcial de les infraestructures d'urbanit
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 
 <!-- pàgina 3 -->
 
@@ -96,7 +95,6 @@ Els plans de millora urbana han de concretar les reserves necessàries per als s
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 
 <!-- pàgina 4 -->
 
@@ -125,7 +123,6 @@ _[Tingui's en compte que d'acord amb allò que s'ha fixat en la Disposició Addi
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 
 <!-- pàgina 5 -->
 
@@ -150,7 +147,6 @@ b) Els plans de millora urbana a què fa referència l'article 70.4, del Text re
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 
 <!-- pàgina 6 -->
 
@@ -181,7 +177,6 @@ b) Ha de notificar-se individualment a les persones propietàries dels terrenys 
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 
 <!-- pàgina 7 -->
 
@@ -204,7 +199,6 @@ Presentat un projecte de Pla de Millora Urbana per iniciativa privada, han de ci
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 
 <!-- pàgina 8 -->
 
@@ -227,5 +221,4 @@ Presentat un projecte de Pla de Millora Urbana per iniciativa privada, haurà de
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 

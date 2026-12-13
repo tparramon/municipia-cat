@@ -60,7 +60,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL140224 
 
 **<mark>16.- EXPEDIENT 420/2024. PROPOSTA DE DESPESA - RELACIÓ DE FACTURES. 17.EXPEDIENT 2477/2022. PROPOSTA DE DESPESA APEL·LACIÓ SENTÈNCIA DICTADA EN EL RECURS 197/2022 18.- EXPEDIENT 325/2024.- DESPESA DINAMITZACIÓ DEL PROJECTE ESCOLTA JOVE</mark>** 
 
@@ -94,7 +93,6 @@ JGL140224
 
 <!-- pàgina 3 -->
 
-JGL140224 
 
 <mark>emès per Tresoreria favorables que consten a l’expedient, la devolució sol·licitada per la mercantil ARICO FOREST SL amb CIF B17.574.799 , de la fiança constituïda en el seu dia, per un import de 1.787,70€ en concepte d’aval per l’adjudicació del contracte d’obres de conservació de la Riera d'en Font lot 1 (nucli urbà) corresponent a l’expedient 1936/21 i efectuar-ne l’ingrés corresponent.</mark> 
 
@@ -131,7 +129,6 @@ JGL140224
 
 <!-- pàgina 4 -->
 
-JGL140224 
 
 <mark>ubicada al Carrer Neus Català XX detallat a continuació:</mark> 
 
@@ -171,7 +168,6 @@ JGL140224
 
 <!-- pàgina 5 -->
 
-JGL140224 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -207,7 +203,6 @@ JGL140224
 
 <!-- pàgina 6 -->
 
-JGL140224 
 
 <mark>l’activitat municipal anomenada</mark> _<mark>tardes actives</mark>_ <mark>al parc de Can Puigcarbó de Tiana.</mark> 
 
@@ -244,7 +239,6 @@ JGL140224
 
 <!-- pàgina 7 -->
 
-JGL140224 
 
 # **<mark>ACORDA:</mark>** 
 
@@ -282,7 +276,6 @@ JGL140224
 
 <!-- pàgina 8 -->
 
-JGL140224 
 
 <mark>la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -322,7 +315,6 @@ JGL140224
 
 <!-- pàgina 9 -->
 
-JGL140224 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 , de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -354,7 +346,6 @@ JGL140224
 
 <!-- pàgina 10 -->
 
-JGL140224 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -390,7 +381,6 @@ JGL140224
 
 <!-- pàgina 11 -->
 
-JGL140224 
 
 <mark>concessionària del servei de bar del casal, amb un saldo a favor de l’Ajuntament de 66.404,10 euros.</mark> 
 
@@ -422,7 +412,6 @@ _<mark>- Diferència entre la factura que se'ns cobra corresponent a l’electri
 
 <!-- pàgina 12 -->
 
-JGL140224 
 
 <mark>ACORDA</mark> 
 
@@ -462,7 +451,6 @@ JGL140224
 
 <!-- pàgina 13 -->
 
-JGL140224 
 
 <mark>de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -498,7 +486,6 @@ JGL140224
 
 <!-- pàgina 14 -->
 
-JGL140224 
 
 <mark>import de</mark> **<mark>20.837,18€</mark>** <mark>en els termes que consten a l’informe d’intervenció. (Exp. 420/2024).</mark> 
 
@@ -534,7 +521,6 @@ JGL140224
 
 <!-- pàgina 15 -->
 
-JGL140224 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia  229/2023 , de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 

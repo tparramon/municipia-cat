@@ -45,7 +45,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL200520 
 
 **1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ** 
 
@@ -75,7 +74,6 @@ Diputació de Barcelona comunica que en breu procediran al lliurament, per via t
 
 <!-- pàgina 3 -->
 
-JGL200520 
 
 Acord del Consell Metropolità de l’AMB de 6 de maig, aprovant inicialment les bases reguladores de la subvenció en espècie de cessió temporal de bicicletes a les empreses i empresaris o professionals de l’àmbit metropolità. (RE-1725) 
 
@@ -101,7 +99,6 @@ Acord del Consell Metropolità de l’AMB de 6 de maig, aprovant inicialment les
 
 <!-- pàgina 4 -->
 
-JGL200520 
 
 extraordinaris i altres) per incloure a la nòmina del mes de maig, que han estat autoritzades pe un total de  935,60 euros. (Exp. 1035/20) 
 
@@ -123,7 +120,6 @@ Exp. 898/20.-  De conformitat a les bases i convocatòria d'ajuts extraordinaris
 
 <!-- pàgina 5 -->
 
-JGL200520 
 
 3.- L’ajuntament es troba al corrent de les seves obligacions fiscals i amb la seguretat social. 
 
@@ -153,7 +149,6 @@ Atès que, a efectes pràctics l’ORGT informa que el reinici de les actuacions
 
 <!-- pàgina 6 -->
 
-JGL200520 
 
 # **7.- APROVACIÓ CONVENI PER A LA PREVENCIÓ D’INCENDIS FORESTALS.** 
 
@@ -181,7 +176,6 @@ Atès que a partir de la fase 1 de desconfinament es permet el retorn de les par
 
 <!-- pàgina 7 -->
 
-JGL200520 
 
 desconfinament a fi de poder garantir el compliment de les mesures de seguretat exigides per la normativa. 
 

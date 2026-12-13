@@ -78,11 +78,8 @@ Primer.- Aprovar provisionalment la modificació  de diverses ordenances municip
 
 <!-- pàgina 2 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000072 
 
 AJUNTAMENT 
 
@@ -133,13 +130,9 @@ _Sotmesa la proposta a votació, és aprovada per  unanimitat dels regidors assi
 
 <!-- pàgina 3 -->
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000072 
 
-AJUNTAMENT 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 300e330e-7c9b-4db0-a397-25c2d79b8851 Origen: Administració Identificador document original: ES_L01081000_2022_18260891 Data d'impressió: 30/08/2022 11:09:21 Pàgina 3 de 5 
 
@@ -193,13 +186,9 @@ Realitzada la tramitació legalment establerta i vist l'Informe-proposta de Secr
 
 <!-- pàgina 4 -->
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000072 
 
-AJUNTAMENT 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 300e330e-7c9b-4db0-a397-25c2d79b8851 Origen: Administració Identificador document original: ES_L01081000_2022_18260891 Data d'impressió: 30/08/2022 11:09:21 Pàgina 4 de 5 
 
@@ -255,13 +244,9 @@ _Sotmesa la proposta a votació, és aprovada per 3 vots a favor i l’abstenci�
 
 <!-- pàgina 5 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-AJUNTAMENT 
 
-EXPEDIENT X2022000072 
 
 Codi Segur de Verificació: 300e330e-7c9b-4db0-a397-25c2d79b8851 Origen: Administració Identificador document original: ES_L01081000_2022_18260891 Data d'impressió: 30/08/2022 11:09:21 Pàgina 5 de 5 
 

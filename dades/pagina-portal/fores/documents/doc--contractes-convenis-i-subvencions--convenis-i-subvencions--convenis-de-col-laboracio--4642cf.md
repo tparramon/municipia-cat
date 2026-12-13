@@ -69,12 +69,10 @@ L'Organisme Autònom de Desenvolupament de la Conca de Barberà es compromet a:
 - Realitzar serveis d’assistència tècnica, assessorament i col·laboració en els programes de promoció econòmica, foment de l’ocupació, desenvolupament local i foment de l’eficiència energètica que sol·liciti l’Ajuntament.  Les peticions 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
 Luis Martín Montull - DNI ** (SIG) el dia 18/05/2023 a les 10:21:04, Carme Pallàs Gallego - DNI ** (SIG) el dia 22/05/2023 a les 18:20:15
- i Julià Josep Plaza Briansó - DNI ** (AUT) el dia 24/05/2023 a les 20:49:06
 ```
 
 <!-- pàgina 3 -->
@@ -100,9 +98,7 @@ L’Ajuntament de Forès es compromet a:
 - Col·laborar pel impuls, el desenvolupament i la gestió de l’Organisme Autònom de Desenvolupament de la Conca de Barberà, com a centre de suport al municipi en matèria de promoció econòmica, suport a l'ocupació i desenvolupament local, tenint la representació en el seus òrgans de govern en funció del que determinen els estatuts vigents. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Luis Martín Montull - DNI ** (SIG) el dia 18/05/2023 a les 10:21:04, Carme Pallàs Gallego - DNI ** (SIG) el dia 22/05/2023 a les 18:20:15
- i Julià Josep Plaza Briansó - DNI ** (AUT) el dia 24/05/2023 a les 20:49:06
 ```
 
 <!-- pàgina 4 -->
@@ -130,9 +126,7 @@ Les parts s'obliguen respecte a la protecció de les dades de caràcter personal
 Del tractament de les dades de caràcter personal es donarà la corresponent informació als interessats, amb el contingut que contempla la legislació referenciada de protecció de dades de caràcter personal. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Luis Martín Montull - DNI ** (SIG) el dia 18/05/2023 a les 10:21:04, Carme Pallàs Gallego - DNI ** (SIG) el dia 22/05/2023 a les 18:20:15
- i Julià Josep Plaza Briansó - DNI ** (AUT) el dia 24/05/2023 a les 20:49:06
 ```
 
 <!-- pàgina 5 -->
@@ -166,9 +160,7 @@ El conveni s’extingirà per alguna de les causes següents:
 En el cas que l’extinció sigui per voluntat o incompliment de l’Ajuntament, aquest haurà de rescabalar el Consell Comarcal de les despeses que el Consell Comarcal de la Conca de Barberà ha assumit en virtut de la delegació objecte d’aquest conveni o bé assumir la part proporcional del personal adscrit al seu municipi. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Luis Martín Montull - DNI ** (SIG) el dia 18/05/2023 a les 10:21:04, Carme Pallàs Gallego - DNI ** (SIG) el dia 22/05/2023 a les 18:20:15
- i Julià Josep Plaza Briansó - DNI ** (AUT) el dia 24/05/2023 a les 20:49:06
 ```
 
 <!-- pàgina 6 -->
@@ -194,9 +186,7 @@ Pel secretari de l’Organisme Autònom de Desenvolupament la Conca de Barberà
 Per l’Ajuntament de Forès 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Luis Martín Montull - DNI ** (SIG) el dia 18/05/2023 a les 10:21:04, Carme Pallàs Gallego - DNI ** (SIG) el dia 22/05/2023 a les 18:20:15
- i Julià Josep Plaza Briansó - DNI ** (AUT) el dia 24/05/2023 a les 20:49:06
 ```
 
 <!-- pàgina 7 -->
@@ -238,8 +228,6 @@ Botiguers/sector comercial i coordinació amb l'Ajuntament.
 municipals de suport al comerç i hostaleria. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Luis Martín Montull - DNI ** (SIG) el dia 18/05/2023 a les 10:21:04, Carme Pallàs Gallego - DNI ** (SIG) el dia 22/05/2023 a les 18:20:15
- i Julià Josep Plaza Briansó - DNI ** (AUT) el dia 24/05/2023 a les 20:49:06
 ```
 

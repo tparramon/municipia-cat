@@ -113,9 +113,6 @@ PRECS Il PREGUNTES
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Desenvolupament de la sessió:
 4. PROPOSTA D'APROVACIÓ DE LES ACTES DE LES SESSIONS ANTERIORS
@@ -165,9 +162,6 @@ que literalment transcrit és com segueix:
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 "Vista la Convocatòria de l'Agència Catalana de l'Aigua, segons Resolució TES/1186/2016,
 de 3 de maig, per la qual es fa pública la convocatòria de subvencions adreçades als ens
@@ -223,9 +217,6 @@ suport del Consell Comarcal de la Noguera.
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Atès que amb l'objectiu d'optimitzar els recursos d'aquests municipis, i tenint en compte els
 estrets lligams existents entre els mateixos, tant a nivell territorial com poblacional, s'ha optat
@@ -282,9 +273,6 @@ Per tot l'exposat, RESOLC:
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Primer.- Aprovar el Pla Mancomunat de Joventut Mig Segre 2016-2019.
 
@@ -338,9 +326,6 @@ paràgraf anterior sempre que el termini esmentat no sigui inferior a dos mesos.
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 L'article 20.2 c) del Reglament General de Recaptació estableix que els deutes tributaris de
 notificació col-lectiva i periòdica hauran de pagar-se en un termini no inferior a dos mesos
@@ -398,9 +383,6 @@ Se sotmet a votació i és aprovat per unanimitat dels membres de la Corporació
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 CNN
 En
@@ -458,9 +440,6 @@ pels seguents documents comptables:
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 - Balanç de situació
 
@@ -515,9 +494,6 @@ contaminació són positives.
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 13. PROPOSTA DE RATIFIACIÓ DE L'APROVACIÓ INICIAL DE LA MODIFICACIÓ
 DELS ESTATUS DEL CONSORCI GRUP D'ACCIÓ LOCAL NOGUERA-SEGRIA
@@ -574,9 +550,6 @@ Baronia de Rialb", de l'enginyer agrònom Josep M2Pascual Voltes, de data juliol
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Segon.- Sotmetre aquests Projectes un període d'informació pública de trenta dies, segons
 estableix l'Art. 37.2 del Reglament d'Obres, Activitats i Serveis, aprovat pel Decret 1 79/1995,
@@ -633,9 +606,6 @@ TOTAL DESPESES 10.000,00€
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Baixes en Aplicacions de Despeses
 
@@ -691,9 +661,6 @@ lo (TOTALDESPESES OO 157.105,16—
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Altes en Concepte d'Ingressos
 

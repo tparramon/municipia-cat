@@ -80,9 +80,6 @@ APROVADES L'ANY 2004.
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Desenvolupament de la sessió:
 
@@ -137,9 +134,6 @@ l'Ajuntament, per import de 443.878,38€.
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 5. Exposar el pressupost al públic mitjançant la inserció de l'anunci al Butlletí Oficial de la
 Província i al tauler d'anuncis de la corporació durant el termini de quinze dies hàbils, durant
@@ -198,9 +192,6 @@ Segon.- Els acords definitius en matèria de modificació d'ordenances fiscals p
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Tercer. Exposar al públic en el tauler d'anuncis de l'Ajuntament els anteriors acords
 provisionals, durant el termini de trenta dies hàbils, comptats des del dia seguent al de la
@@ -265,9 +256,6 @@ Favorable amb condicions.
 fer
 Ed
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Lis
 si
@@ -328,9 +316,6 @@ Lleida.
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Tercer: Facultar l'alcalde en la signatura de tota la documentació que se'n pugui derivar.
 Se sotmet a votació, i és aprovat per unanimitat dels membres de la Corporació.
@@ -384,9 +369,6 @@ de Planejament aprovades l'any 1995 per la Comissió Territorial d'Urbanisme.
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Tenint en compte que va ser un dels municipis més afectat per la construcció de
 l'embassament de Rialb, l'any 1999, donant lloc a actuacions per part dels diferents

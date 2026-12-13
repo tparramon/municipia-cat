@@ -42,7 +42,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL240124 
 
 **<mark>18.- EXPEDIENT 177/2024. CONVENI AMB LA FUNDACIÓ MÓN CLÍNIC BARCELONA.</mark>** 
 
@@ -80,7 +79,6 @@ JGL240124
 
 <!-- pàgina 3 -->
 
-JGL240124 
 
 ## **<mark>5.- EXPEDIENT 157/2024. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS</mark>** 
 
@@ -118,7 +116,6 @@ JGL240124
 
 <!-- pàgina 4 -->
 
-JGL240124 
 
 ## <mark>Fonaments de dret</mark> 
 
@@ -158,7 +155,6 @@ JGL240124
 
 <!-- pàgina 5 -->
 
-JGL240124 
 
 <mark>61,44 euros d’IVA), a favor de Peres Sports S.L., amb CIF B61721643 , amb càrrec a l’aplicació pressupostària de despesa 1320 16200 “Formació Policia Local”  de l’exercici vigent, per a la realització per part del senyors J. G. C., R. M. A. i A P. A. un curs de dispositiu piexon. (AD 220240000045)</mark> 
 
@@ -198,7 +194,6 @@ JGL240124
 
 <!-- pàgina 6 -->
 
-JGL240124 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 14 de gener, obrant a l’expedient.</mark> 
 
@@ -264,7 +259,6 @@ _<mark>3. En tot moment s'haurà de garantir el pas de vianants en les voreres i
 
 <!-- pàgina 8 -->
 
-JGL240124 
 
 _<mark>immobles col·locant els taulers i elements de seguretat necessaris, degudament protegits per tal d’evitar que facin soroll.</mark>_ 
 
@@ -298,7 +292,6 @@ _<mark>="Jordi Marsol i Llorens, enginyer industrial, en referència amb l’exp
 
 <!-- pàgina 9 -->
 
-JGL240124 
 
 ## _<mark>INFORMA</mark>_ 
 
@@ -332,7 +325,6 @@ _<mark>8. Caldrà desmantellar tota la instal.lació que quedi fora de servei i 
 
 <!-- pàgina 10 -->
 
-JGL240124 
 
 <mark>de 1.442,36 euros, s’aprova la següent liquidació:</mark> 
 
@@ -368,7 +360,6 @@ _<mark>L’article 187.n) del Decret Legislatiu 1/2010, de 3 d’agost, pel qual
 
 <!-- pàgina 11 -->
 
-JGL240124 
 
 _<mark>urbanística les obres d’instal.lació d’infraestructures de serveis de subministrament d’energia, d’aigua, de sanejament, de telefonia o altres serveis similars, (...) entre altres.</mark>_ 
 
@@ -478,7 +469,6 @@ _<mark>Un cop realitzades les obres dels guals caldrà fer petició d’alta de 
 
 <!-- pàgina 14 -->
 
-JGL240124 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 , de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -510,7 +500,6 @@ JGL240124
 
 <!-- pàgina 15 -->
 
-JGL240124 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat.</mark> 
 
@@ -544,7 +533,6 @@ JGL240124
 
 <!-- pàgina 16 -->
 
-JGL240124 
 
 <mark>Atès que, d’acord amb el disposat per l’article 122 de la LCSP, procedeix l'aprovació dels plecs de clàusules administratives particulars que hauran de regir la contractació del servei, prèviament a l’autorització de la despesa o conjuntament amb ella.</mark> 
 
@@ -566,7 +554,6 @@ JGL240124
 
 <!-- pàgina 17 -->
 
-JGL240124 
 
 <mark>considerant que la despesa corresponent a les anualitats posteriors al 2024, estaran condicionades a l'existència de crèdit adequat i suficient per a finançar les obligacions derivades del contracte a l'exercici corresponent, de conformitat amb l'Ordre del Ministeri d’Hisenda 1357/2013, de 11 de juny i així s’ha fet constar al plec de clàusules administratives particulars.</mark> 
 

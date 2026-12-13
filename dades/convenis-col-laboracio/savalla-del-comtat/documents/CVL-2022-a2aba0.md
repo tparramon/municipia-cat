@@ -71,7 +71,6 @@ SIGNAT ELECTRÒNICAMENT PER: Noemí Llauradó i Sans - DNI
 
 el dia 12/01/2022 a les 14:47:24, Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 22/03/2022 a les 14:19:18, (SIG) el dia 29/03/2022 a les 21:07:35 <mark>i</mark> 
 
-(SIG) el dia 04/04/2022 a les 09:36:28
 
 <!-- pàgina 3 -->
 
@@ -105,7 +104,6 @@ Les raons que justifiquen l’encàrrec de gestió són les següents:
 
 SIGNAT ELECTRÒNICAMENT PER: el dia 12/01/2022 a les 14:47:24, Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 22/03/2022 a les 14:19:18, Noemí Llauradó i Sans - DNI (SIG) el dia 29/03/2022 a les 21:07:35 <mark>i</mark> 
 
-(SIG) el dia 04/04/2022 a les 09:36:28
 
 <!-- pàgina 4 -->
 
@@ -147,7 +145,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 el dia 12/01/2022 a les 14:47:24, Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 22/03/2022 a les 14:19:18, Noemí Llauradó i Sans - DNI (SIG) el dia 29/03/2022 a les 21:07:35 <mark>i</mark> 
 
-(SIG) el dia 04/04/2022 a les 09:36:28
 
 <!-- pàgina 5 -->
 
@@ -221,7 +218,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 el dia 12/01/2022 a les 14:47:24, Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 22/03/2022 a les 14:19:18, (SIG) el dia 29/03/2022 a les 21:07:35 <mark>i</mark> 
 
-(SIG) el dia 04/04/2022 a les 09:36:28 
 
 Noemí Llauradó i Sans - DNI
 
@@ -255,7 +251,6 @@ SIGNAT ELECTRÒNICAMENT PER: Noemí Llauradó i Sans - DNI
 
 el dia 12/01/2022 a les 14:47:24, Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 22/03/2022 a les 14:19:18, (SIG) el dia 29/03/2022 a les 21:07:35 <mark>i</mark> 
 
-(SIG) el dia 04/04/2022 a les 09:36:28
 
 <!-- pàgina 7 -->
 
@@ -293,7 +288,6 @@ Si se’n disposa, cal facilitar, com a mínim, la informació següent:
 
 SIGNAT ELECTRÒNICAMENT PER: el dia 12/01/2022 a les 14:47:24, Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 22/03/2022 a les 14:19:18, Noemí Llauradó i Sans - DNI (SIG) el dia 29/03/2022 a les 21:07:35 <mark>i</mark> 
 
-(SIG) el dia 04/04/2022 a les 09:36:28
 
 <!-- pàgina 8 -->
 
@@ -335,7 +329,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 el dia 12/01/2022 a les 14:47:24, Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 22/03/2022 a les 14:19:18, Noemí Llauradó i Sans - DNI (SIG) el dia 29/03/2022 a les 21:07:35 <mark>i</mark> 
 
-(SIG) el dia 04/04/2022 a les 09:36:28
 
 <!-- pàgina 9 -->
 
@@ -381,7 +374,6 @@ SIGNAT ELECTRÒNICAMENT PER: Noemí Llauradó i Sans - DNI
 
 el dia 12/01/2022 a les 14:47:24, Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 22/03/2022 a les 14:19:18, (SIG) el dia 29/03/2022 a les 21:07:35 <mark>i</mark> 
 
-(SIG) el dia 04/04/2022 a les 09:36:28
 
 <!-- pàgina 10 -->
 
@@ -423,7 +415,6 @@ SIGNAT ELECTRÒNICAMENT PER: Noemí Llauradó i Sans - DNI
 
 el dia 12/01/2022 a les 14:47:24, Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 22/03/2022 a les 14:19:18, (SIG) el dia 29/03/2022 a les 21:07:35 <mark>i</mark> 
 
-(SIG) el dia 04/04/2022 a les 09:36:28
 
 <!-- pàgina 11 -->
 
@@ -435,4 +426,3 @@ Per la Diputació de Tarragona Per l’Ajuntament La presidenta, L’alcalde Noe
 
 SIGNAT ELECTRÒNICAMENT PER: el dia 12/01/2022 a les 14:47:24, Maria Assumpció Canela Corbella - DNI ** (SIG) el dia 22/03/2022 a les 14:19:18, Noemí Llauradó i Sans - DNI (SIG) el dia 29/03/2022 a les 21:07:35 <mark>i</mark> 
 
-(SIG) el dia 04/04/2022 a les 09:36:28

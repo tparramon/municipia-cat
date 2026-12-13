@@ -53,7 +53,6 @@ Sra. Montserrat Bonet Rafart, Secretària
 <!-- pàgina 2 -->
 
 ```
-Acta Ple 13/06/2015
 ```
 
 
@@ -78,7 +77,6 @@ Constituïda la mesa d’edat i després de prendre les mesures precises d’aco
 <!-- pàgina 3 -->
 
 ```
-Acta Ple 13/06/2015
 ```
 
 
@@ -111,7 +109,6 @@ Al que respon: “Sí, per imperatiu legal”.
 <!-- pàgina 4 -->
 
 ```
-Acta Ple 13/06/2015
 ```
 
 
@@ -146,7 +143,6 @@ A continuació diu:
 <!-- pàgina 5 -->
 
 ```
-Acta Ple 13/06/2015
 ```
 
 
@@ -181,7 +177,6 @@ Seguidament, procedeix a proclamar-lo candidat a l’alcaldia de l’Ajuntament 
 <!-- pàgina 6 -->
 
 ```
-Acta Ple 13/06/2015
 ```
 
 
@@ -216,7 +211,6 @@ Un cop fet el jurament o promesa, el Sr. President de la Mesa fa lliurament de l
 <!-- pàgina 7 -->
 
 ```
-Acta Ple 13/06/2015
 ```
 
 

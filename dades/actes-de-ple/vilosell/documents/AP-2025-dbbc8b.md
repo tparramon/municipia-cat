@@ -110,7 +110,6 @@ A la vista, que ajuntament és titular del vedat de caça número L-10234. Consi
 
 **Ajuntament del Vilosell** 
 
-PLAÇADeL"Ajuntament3,VILOSELL(EL).25547(Lleida).Tel.973175221.Fax:973175090
 
 <!-- pàgina 3 -->
 
@@ -154,7 +153,6 @@ Segon.- La liquidació del pressupost aprovada no assoleix l’objectiu d’esta
 
 **Ajuntament del Vilosell** 
 
-PLAÇADeL"Ajuntament3,VILOSELL(EL).25547(Lleida).Tel.973175221.Fax:973175090
 
 <!-- pàgina 4 -->
 
@@ -190,7 +188,6 @@ Vilosell a la data de la signatura electrònica
 
 **Ajuntament del Vilosell** 
 
-PLAÇADeL"Ajuntament3,VILOSELL(EL).25547(Lleida).Tel.973175221.Fax:973175090
 
 <!-- pàgina 5 -->
 
@@ -199,4 +196,3 @@ PLAÇADeL"Ajuntament3,VILOSELL(EL).25547(Lleida).Tel.973175221.Fax:973175090
 
 **Ajuntament del Vilosell** 
 
-PLAÇADeL"Ajuntament3,VILOSELL(EL).25547(Lleida).Tel.973175221.Fax:973175090

@@ -33,11 +33,8 @@ SIGNATURES 1.- CPISR-1 C MARIA GRÀCIA SERRATS PARETAS (Alcaldessa), 17/04/2018 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 49065fe4-1252-41aa-bdda-1bf5c018023c Origen: Administració Identificador document original: 1621654 Data d'impressió: 19/04/2018 18:00:42 Pàgina 2 de 4 
 
-IDENTIFICADORS 9999-000020-2018 
 
-AJUNTAMENT 
 
-ÒRGAN 
 
 SIGNATURES 1.- CPISR-1 C MARIA GRÀCIA SERRATS PARETAS (Alcaldessa), 17/04/2018 17:43 
 
@@ -47,11 +44,8 @@ SIGNATURES 1.- CPISR-1 C MARIA GRÀCIA SERRATS PARETAS (Alcaldessa), 17/04/2018 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 49065fe4-1252-41aa-bdda-1bf5c018023c Origen: Administració Identificador document original: 1621654 Data d'impressió: 19/04/2018 18:00:42 Pàgina 3 de 4 
 
-IDENTIFICADORS 9999-000020-2018 
 
-AJUNTAMENT 
 
-ÒRGAN 
 
 SIGNATURES 1.- CPISR-1 C MARIA GRÀCIA SERRATS PARETAS (Alcaldessa), 17/04/2018 17:43 2.- CPISR-1 C JOANA MARIA LLOR SERRA (Secretària - Interventora), 18/04/2018 10:33
 
@@ -59,11 +53,8 @@ SIGNATURES 1.- CPISR-1 C MARIA GRÀCIA SERRATS PARETAS (Alcaldessa), 17/04/2018 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 49065fe4-1252-41aa-bdda-1bf5c018023c Origen: Administració Identificador document original: 1621654 Data d'impressió: 19/04/2018 18:00:42 Pàgina 4 de 4 
 
-IDENTIFICADORS 9999-000020-2018 
 
-AJUNTAMENT 
 
-ÒRGAN 
 
 SIGNATURES 1.- CPISR-1 C MARIA GRÀCIA SERRATS PARETAS (Alcaldessa), 17/04/2018 17:43 2.- CPISR-1 C JOANA MARIA LLOR SERRA (Secretària - Interventora), 18/04/2018 10:33
 

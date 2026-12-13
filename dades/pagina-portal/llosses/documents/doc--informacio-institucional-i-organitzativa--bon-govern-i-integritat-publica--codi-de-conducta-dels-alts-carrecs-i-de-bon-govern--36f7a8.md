@@ -61,7 +61,6 @@ El contingut del Codi ètic de l’Ajuntament de Les Llosses per tal que sigui c
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE LES LLOSSES Ctra. C-26 km. 181,6 17512 Les Llosses 
 
 
 # **1. Objecte i finalitat** 
@@ -140,7 +139,6 @@ Tota i cadascuna de les persones que integren l’Ajuntament de Les Llosses:
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE LES LLOSSES Ctra. C-26 km. 181,6 17512 Les Llosses 
 
 
 - b) Garantiran l’accés de la ciutadania a la informació sobre aquelles matèries o assumptes que els afectin i facilitaran l’exercici dels seus drets i el compliment de les seves obligacions. 

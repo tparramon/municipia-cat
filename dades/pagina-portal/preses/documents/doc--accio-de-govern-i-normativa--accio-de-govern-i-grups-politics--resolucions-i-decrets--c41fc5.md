@@ -69,7 +69,6 @@ ID de reunió: 960 4316 0947 Codi d’accés:
 
 DOCUMENT DEC Codi Segur de Verificació: 77598a38-e299-4765-b7e2 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_12267487 Data d'impressió: 22/10/2021 12:06:42 Pàgina 2 de 2 
 
-EXPEDIENT X2021000305 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 22/04/2021 14:51 2.- GENESYS. 2021DECR000022 22/04/2021 
 
@@ -145,7 +144,6 @@ Les Preses, a la data de la signatura electrònica. .
 
 DOCUMENT DEC Codi Segur de Verificació: f7c536e8-9db7-462b-92c2 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_12113754 Data d'impressió: 22/10/2021 12:06:45 Pàgina 1 de 2 
 
-EXPEDIENT X2021000271 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 09/04/2021 14:50 2.- GENESYS. 2021DECR000020 09/04/2021 
 
@@ -188,7 +186,6 @@ _ID de reunión: 997 8500 5038 Código de acceso:_
 
 DOCUMENT DEC Codi Segur de Verificació: f7c536e8-9db7-462b-92c2 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_12113754 Data d'impressió: 22/10/2021 12:06:45 Pàgina 2 de 2 
 
-EXPEDIENT X2021000271 
 
 
 14.- Baixa del rebut 2001001083 i alta d'una liquidació d'un trimestre de l'IVTM 2021, per la baixa definitiva amb data 15/02/2021 del vehicle amb matrícula 

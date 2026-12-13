@@ -34,7 +34,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **ÍNDEX** 
 
@@ -102,13 +101,11 @@ Registre d’Activitats de  Tractament
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>Parts intervinents</mark>** 
 
 #### **<u>Responsable del tractament</u>** 
 
-Ajuntament de Vallclara 
 
 C/ Placeta, 12 43439 Vallclara A/e: <u>ajuntament@vallclara.cat</u> 
 
@@ -128,7 +125,6 @@ Telèfon: 977-29-66-99
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 ### **<u><mark>1.</mark></u>** **<mark>Ple i Comissió Especial de Comptes</mark>** 
 
@@ -186,7 +182,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
@@ -214,7 +209,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 ### **<u><mark>2.</mark></u>** **<mark>Relacions amb la justícia municipal / jutge de pau</mark>** 
 
@@ -270,7 +264,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 **Transferències internacionals** No es preveuen 
 
@@ -358,7 +351,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 **<mark>4</mark>**<sup><mark>.</mark></sup><sup>**<mark>Càrrecs públics (Nomenaments, registre d’interessos</mark>**</sup> 
 
@@ -426,7 +418,6 @@ Registre d’Activitats de  Tractament
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 - Inversions, patrimoni 
 
@@ -470,7 +461,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 **<mark>5. Ordenances i reglaments</mark>** 
 
@@ -526,7 +516,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
@@ -550,7 +539,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>6. Convenis i Territori</mark>** 
 
@@ -610,7 +598,6 @@ Altres tipus de dades:
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **Categories de destinataris** 
 
@@ -640,7 +627,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>7. Representació i protocol</mark>** 
 
@@ -696,7 +682,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **Categories de destinataris** 
 
@@ -786,7 +771,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **Categories de destinataris** 
 
@@ -828,7 +812,6 @@ Registre d’Activitats de  Tractament
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 aplicació d'un mostreig cronològic, pel qual es conservaran els anys acabats en 0 i 5 fins a 1980. De l'any 1981 en endavant es conservaran els anys acabats en 1 i 6. 
 
@@ -852,7 +835,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>9. Padró d’habitants</mark>** 
 
@@ -902,7 +884,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 parteix en l'Acord sobre l'Espai Econòmic Europeu o d'Estats als quals, en virtut d'un conveni internacional s'estengui el règim jurídic previst per als ciutadans dels Estats esmentats. 
 
@@ -940,7 +921,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 Destrucció dels fulls padronals als cent anys de la seva creació, sempre que existeixi el corresponent registre del padró municipal d’habitants. Destrucció total de la resta de documentació d’elaboració i de tramitació als cinc anys. 
 
@@ -962,7 +942,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>10. Eleccions</mark>** 
 
@@ -1022,7 +1001,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **Transferències internacionals** No es preveuen 
 
@@ -1046,7 +1024,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>11. Contractes</mark>** 
 
@@ -1110,7 +1087,6 @@ Dades tractades:
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **Categories de destinataris** 
 
@@ -1202,7 +1178,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **Categories de destinataris** 
 
@@ -1298,7 +1273,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>14. Transparència</mark>** 
 
@@ -1354,7 +1328,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
@@ -1384,7 +1357,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 **<mark>15. Participació ciutadana</mark>** 
 
@@ -1440,7 +1412,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **Categories de destinataris** 
 
@@ -1470,7 +1441,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 **<mark>16. Registre de poders, procediments per la via administrativa i</mark>** **<u><mark>procediments judicials</mark></u>** 
 
@@ -1532,7 +1502,6 @@ Registre d’Activitats de  Tractament
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **Categories de destinataris** 
 
@@ -1576,7 +1545,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>17. Estructura, organització i planificació dels RH</mark>** 
 
@@ -1640,7 +1608,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
@@ -1668,7 +1635,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>18. Selecció i provisió RH</mark>** 
 
@@ -1730,7 +1696,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **Categories de destinataris** 
 
@@ -1766,7 +1731,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>19. Gestió RH</mark>** 
 
@@ -1824,7 +1788,6 @@ Registre d’Activitats de  Tractament
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 - Signatura manuscrita 
 
@@ -1886,7 +1849,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **Termini previst per suprimir les diferents categories de dades** 
 
@@ -1906,7 +1868,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>20. Subvencions</mark>** 
 
@@ -1968,7 +1929,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
@@ -2054,7 +2014,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 Sindicatura de Comptes de la Generalitat de Catalunya, altres administracions públiques . Entitats  bancàries. 
 
@@ -2080,7 +2039,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>22. Rendes i Tributs</mark>** 
 
@@ -2134,7 +2092,6 @@ Gestió del procediment de cobrament de tributs i ingressos de dret  públic de 
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **Categories de destinataris** 
 
@@ -2162,7 +2119,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>23. Control d’armes</mark>** 
 
@@ -2240,7 +2196,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>24. Mobilitat, senyalització i estacionament</mark>** 
 
@@ -2294,7 +2249,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
@@ -2320,7 +2274,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>25. Intervencions sobre el medi (queixes i consultes mediambientals)</mark>** 
 
@@ -2374,7 +2327,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **Transferències internacionals** No es preveuen 
 
@@ -2396,7 +2348,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>26. Registre d’animals</mark>** 
 
@@ -2528,7 +2479,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **Categories de destinataris** 
 
@@ -2552,7 +2502,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 **<mark>28. Gestió del servei de subministrament d’aigua</mark>** 
 
@@ -2628,7 +2577,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>29. Gestió residus</mark>** 
 
@@ -2686,7 +2634,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
@@ -2718,7 +2665,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>30. Planejament urbanístic i projectes d’urbanització</mark>** 
 
@@ -2772,7 +2718,6 @@ Dades tractades:
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **Categories de destinataris** 
 
@@ -2808,7 +2753,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>31. Gestió urbanística</mark>** 
 
@@ -2866,7 +2810,6 @@ Departament de Territori i Sostenibilitat.
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
@@ -2892,7 +2835,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>32. Ocupacions temporals via pública</mark>** 
 
@@ -2944,7 +2886,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
@@ -2978,7 +2919,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>33. Llicències / comunicacions urbanístiques</mark>** 
 
@@ -3034,7 +2974,6 @@ Departament de Territori i Sostenibilitat.  Portal transparència d’acord amb 
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
@@ -3070,7 +3009,6 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>34. Protecció legalitat urbanística</mark>** 
 
@@ -3128,7 +3066,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **Categories de destinataris** 
 
@@ -3166,7 +3103,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>35. Activitats</mark>** 
 
@@ -3230,7 +3166,6 @@ Registre d’Activitats de  Tractament
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### - Dades cadastrals 
 
@@ -3280,7 +3215,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>36. Serveis socials</mark>** 
 
@@ -3342,7 +3276,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **Categories de destinataris** 
 
@@ -3370,7 +3303,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>37. Cementiris</mark>** 
 
@@ -3430,7 +3362,6 @@ Dades tractades:
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
@@ -3468,7 +3399,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>38. Serveis culturals, esports, lleure i joventut</mark>** 
 
@@ -3528,7 +3458,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
@@ -3554,7 +3483,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 **<mark>39. Premsa i comunicació</mark>** 
 
@@ -3612,7 +3540,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
@@ -3638,7 +3565,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>40. Tecnologies d’informació</mark>** 
 
@@ -3788,7 +3714,6 @@ Registre d’Activitats de  Tractament
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **Transferències internacionals** 
 
@@ -3814,7 +3739,6 @@ Registre d’Activitats de  Tractament Data: 22/04/24
 
 Versió: 03 
 
-Ajuntament de Vallclara 
 
 #### **<mark>42. Canal intern alertes</mark>** 
 
@@ -3860,7 +3784,6 @@ Quan hagin transcorregut 3 mesos a partir que es rep la denúncia, sense iniciar
 
 Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
 
-Ajuntament de Vallclara 
 
 d’investigació (tret que la finalitat de la conservació sigui deixar en evidència el funcionament del sistema). En aquests supòsits, només podrà constar la comunicació de forma anonimitzada, i no es pot aplicar l’obligació de bloqueig de l’article 32 LOPDGDD 
 

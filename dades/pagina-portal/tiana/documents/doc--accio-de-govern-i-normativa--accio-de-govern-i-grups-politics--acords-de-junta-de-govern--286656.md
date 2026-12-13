@@ -108,7 +108,6 @@ La Junta de Govern Local
 
 2.- Donar trasllat del present acord a l’interessat. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 462/2024. LIQUIDACIÓ SAD NOVEMBRE I DESEMBRE 2024** 
 
@@ -120,7 +119,6 @@ Aprovar, a petició de la Regidoria de Drets Socials, la liquidació corresponen
 
 Aprovar, a petició de la Regidoria de Drets Socials, la liquidació corresponent a la prestació del servei de SAD del mes **de DESEMBRE de 2024** , concepte d'ingrés _311-02 "Taxa serveis treballadora familiar"_ , per un import de  NOU CENTS VUITANTA-DOS EUROS AMB SETANTA-QUATRE CÈNTIMS, (982,74 euros) d'acord amb l’informe tècnic que consta a l’expedient. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 3726/2024. LLICÈNCIA O AUTORITZACIÓ URBANÍSTICA** 
 
@@ -140,7 +138,6 @@ Si la vorera és major a 1,40m d’amplada, com és el cas, caldrà posar peces 
 
 Ordenança Fiscal 5 ICIO 112€ Ordenança Fiscal 23 Taxa de llicència urbanística 28€ Aval elements urbanístics públics malmesos 600€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **6.- EXPEDIENT 3962/2024. SOL·LICITUD DE LLICÈNCIA TALA D’ARBRE EN ZONA URBANA** 
 
@@ -164,7 +161,6 @@ Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tèc
 
 Valoració arbrat: 1.893,01€ Ordenança Fiscal 23 1% de la taxa: 19,90€ Ordenança Fiscal 23 valoració arbrat Norma Granada: 1.893,01€ (Garantia aval) 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 3324/2024. SUBVENCIÓ PACTE DE L'ÀREA METROPOLITANA.** 
 
@@ -188,7 +184,6 @@ AUTORITZAR a l’Àrea Metropolitana de Barcelona (AMB) per a la realització d�
 
 En aquest sentit, l’augment de l’assignació d’una actuació en execució, es detraurà de l’import assignat a la darrera actuació prioritzada, ajust que haurà de ser aprovat per l’AMB en un nou decret de vicepresidència executiva i notificat a l’Ajuntament. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.EXPEDIENT 3795/2024. ACCEPTACIÓ SUBVENCIÓ DIPUTACIÓ DE BARCELONA.** 
 
@@ -208,7 +203,6 @@ L’abast de l’acceptació és total.
 
 Segon. Trametre el document d’acceptació a la Diputació de Barcelona a través del seu Portal de Tràmits. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 225/2025. APROVACIÓ DE DESPESES - RELACIÓ DE FACTURES.** 
 
@@ -232,7 +226,6 @@ subministrament dels EQUIPAMENTS MUNICIPALS, en els termes que consten a l’inf
 
 - Aprovar la relació comptable de factures F-2024-107 comprensiva de 18 fulls per un import de 226.399,64 euros en els termes que consten a l’informe. (Exp. 225/2025). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **TEMES SOBREVINGUTS** 
 

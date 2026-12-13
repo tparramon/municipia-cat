@@ -109,7 +109,6 @@ S’informa de la liquidació del pressupost de l’exercici 2011, amb el següe
 |______________________________________________________<br>TOTAL DE CREDITORS PENDENTS DE PAGAMENT:|____________<br>402,18  €|
 
 
-Pàg. 2 de 16
 
 <!-- pàgina 3 -->
 
@@ -155,7 +154,6 @@ El romanent de tresoreria, segons l’estat financer que figura a continuació:
 
 De pressupostos d’ingressos. Exercici en curs........................  105.234,30  € 
 
-Pàg. 3 de 16
 
 <!-- pàgina 4 -->
 
@@ -187,7 +185,6 @@ Els percentatges que s’han aplicat són (criteri mínim suggerit per la Sindic
 |4t. anyi següents|100%|
 
 
-Pàg. 4 de 16
 
 <!-- pàgina 5 -->
 
@@ -225,7 +222,6 @@ En la tramitació dels pressupostos s’han seguit els requisits exigits  per la
 
 La tramitació i aprovació del pressupost s’ha de fer de conformitat amb els articles 162 a 171 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les hisendes locals; els articles 2 a 23 del RD 500/90, i els articles 3, 19 i 22 de la Llei 18/2001, de 12 de desembre, general d’estabilitat pressupostària. 
 
-Pàg. 5 de 16
 
 <!-- pàgina 6 -->
 
@@ -268,7 +264,6 @@ Ingressos :
 
 6. Aquest acord es considerarà definitiu si no es produeixen reclamacions en contra durant el termini d’exposició pública, i entrarà en vigor en l’exercici al qual es refereix, quan s’hagi complert el que disposen l’article 112.3 de la Llei 7/85, de 2 d’abril, reguladora de les bases de règim local, i l’article 169 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les hisendes locals. 
 
-Pàg. 6 de 16
 
 <!-- pàgina 7 -->
 
@@ -298,7 +293,6 @@ Es proposa al Ple l’adopció dels següents acords:
 
 1r- Aprovar inicialment la proposta de modificació puntual del Pla d’ordenació urbanística municipal consistent en la delimitació d’un nou polígon d’actuació en sòl urbà a la zona 
 
-Pàg. 7 de 16
 
 <!-- pàgina 8 -->
 
@@ -338,7 +332,6 @@ El tipus de gravamen serà del 2,5 per cent.
 
 **Segon.-** Aquest acord provisional i les modificacions del text de l’ordenança fiscal  núm.7.reguladora de l’Impost sobre construccions instal·lacions i obres (ICIO) s’han d’exposar al públic 
 
-Pàg. 8 de 16
 
 <!-- pàgina 9 -->
 
@@ -364,7 +357,6 @@ S’aprova la proposta per unanimitat dels membres del Ple de la Corporació.
 
 4. L’Agència Catalana de l’Aigua ja ha executat una part de les actuacions necessàries pel desenvolupament del Projecte. Concretament ha estat la redactora dels projectes constructius de l’estació potabilitzadora i de la xarxa de distribució, i ha construït l’estació potabilitzadora 
 
-Pàg. 9 de 16
 
 <!-- pàgina 10 -->
 
@@ -388,7 +380,6 @@ Pàg. 9 de 16
 
 2. Assumir el pagament del 46,4140% de l’import no cobert pels Fons de Cohesió (aquesta quantitat correspon al 30% de l’import estimat inicialment pel total de les inversions). El retorn del finançament d’aquestes inversions es realitzarà d’acord amb les condicions que figuren al _Convenio suscrito entre la Sociedad Estatal Aguas de la Cuenca del Ebro, S.A. y la Agència Catalana de l’Aigua para la ejecución del “Proyecto Constructivo de Abastecimiento en Alta con Captación en el Canal Segarra–Garrigues”_ , i inicialment amb el següent repartiment, sense perjudici dels repartiments que estableixi posteriorment el Consorci esmentat a l’acord: 
 
-Pàg. 10 de 16
 
 <!-- pàgina 11 -->
 
@@ -422,7 +413,6 @@ Especificat per cada municipi de la Conca de Barberà:
 
 4. Constituir un Consorci, al qual es podran adherir nous beneficiaris de les actuacions, destinat a gestionar aquestes infraestructures i a integrar-les amb la resta de xarxes d’abastament del territori. Un cop constituït el Consorci aquest regularà la participació dels seus membres en el suport de les despeses d’explotació i del retorn del finançament de les inversions i establirà les condicions, econòmiques i de tot tipus, per a la incorporació de nous Consorciats, i/o de nous consums beneficiaris d'aquestes infraestructures. 
 
-Pàg. 11 de 16
 
 <!-- pàgina 12 -->
 
@@ -446,7 +436,6 @@ El Consorci preveurà la possible integració, amb veu però sense vot, de l’A
 
 3. La secretària ha emès un informe relatiu al procediment d’aprovació i a l’adequació del contingut de les disposicions que es proposen a la normativa reguladora de la matèria, 
 
-Pàg. 12 de 16
 
 <!-- pàgina 13 -->
 
@@ -484,7 +473,6 @@ Tercer. Aquest acord d’aprovació inicial s’ha de fer públic mitjançant ed
 
 Quart. Quan no s’hagin presentat reclamacions, aquest acord d’aprovació inicial esdevindrà d’aprovació definitiva del Reglament. En aquest cas, l’acord inicial elevat a definitiu més el text 
 
-Pàg. 13 de 16
 
 <!-- pàgina 14 -->
 
@@ -520,7 +508,6 @@ S’aprova la proposta per unanimitat dels membres del Ple de la Corporació
 
 <u>12.- PROPOSTA D’ADHESIÓ AL PLA D’ASSISTÈNCIA FINANCERA LOCAL SEGONS CONVENI ENTRE LA GENERALITAT DE CATALUNYA I LES DIPUTACIONS PROVINCIALS.</u> 
 
-Pàg. 14 de 16
 
 <!-- pàgina 15 -->
 
@@ -556,7 +543,6 @@ Els beneficiaris aplicaran l’import assignat com a màxim a dos actuacions sen
 
 **—** PROGRAMA DE DESPESES CORRENTS: Per a facilitar el finançament i pagament de les actuacions de manteniment, reparació i conservació dels serveis i equipaments municipals, i així activar l’economia i afavorir el pagament als proveïdors. Subvencionades en la seva totalitat. 
 
-Pàg. 15 de 16
 
 <!-- pàgina 16 -->
 
@@ -586,4 +572,3 @@ Vist-i-plau                                                                     
 
 Santiago Trilla Guim                                                       M. Carme Valls Cabestany 
 
-Pàg. 16 de 16

@@ -62,11 +62,9 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **CERT_PLE_CERTIFICAT DE PLE I PLANTILLA PER TRANSPARÈNCIA_06112025** 
 
-SIGNATURES El document ha estat signat per : 
 
 ESTAT 
 
@@ -105,13 +103,11 @@ _2. Les corporacions locals han de formar la relació de tots els llocs de treba
 
 _Article 74. Ordenació dels llocs de treball. Les administracions públiques estructuraran la seva organització a través de relacions de llocs de treball o altres instruments organitzatius similars que comprenen, almenys, la denominació dels_ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 2
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **CERT_PLE_CERTIFICAT DE PLE I PLANTILLA PER TRANSPARÈNCIA_06112025** 
 
@@ -123,7 +119,6 @@ ALTRES DADES
 
 Codi per a validació: **568VT-S3Y4J-FCP23 Pàgina 3 de 5** 
 
-SIGNATURES El document ha estat signat per : 
 
 1.- Bonell Lopez, Arnau, Secretari/a-Interventor/a, de Ajuntament de Sora. Signat 06/11/2025 13:04 
 
@@ -156,17 +151,14 @@ Per tot allò exposat, en ús de les facultats conferides legalment, proposo al 
 
 **TERCER.- CONSIDERAR** definitivament aprovat el present acord amb caràcter automàtic si no es presenten reclamacions en el termini abans esmentat 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 3
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **CERT_PLE_CERTIFICAT DE PLE I PLANTILLA PER TRANSPARÈNCIA_06112025** 
 
-SIGNATURES El document ha estat signat per : 
 
 ESTAT 
 
@@ -189,13 +181,11 @@ I per tal que se’n prengui coneixement i tingui els efectes que en dimanen, es
 
 Sora, a la data i hora que resten enregistrades a la diligència de signatura electrònica del document. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 4
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **CERT_PLE_CERTIFICAT DE PLE I PLANTILLA PER TRANSPARÈNCIA_06112025** 
 
@@ -239,7 +229,6 @@ Sora, document signat electrònicament.
 
 Ho certifico i en dono fe, el Secretari-Interventor, Arnau Bonell i López 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 1
 

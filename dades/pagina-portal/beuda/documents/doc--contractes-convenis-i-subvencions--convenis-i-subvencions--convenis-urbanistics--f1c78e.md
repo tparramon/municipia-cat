@@ -77,7 +77,6 @@ Segons l’informe tècnic emès per l’arquitecte del Consell Comarcal de la G
 Per tal de poder donar resposta a l’objectiu plantejat de creació del nou equipament municipal, tenint en compte l’interès públic de l’actuació i la voluntat d’acollir-se a la 
 
 ```
-3b9ecee5-9522-4047-bb80-914b8c8a5c4d
 ```
 
 <!-- pàgina 3 -->
@@ -106,7 +105,6 @@ La Sra. Inmaculada Coll Romans, actuant en representació de la societat RETPLA,
 # **TERCER.-** 
 
 ```
-3b9ecee5-9522-4047-bb80-914b8c8a5c4d
 ```
 
 <!-- pàgina 4 -->
@@ -139,7 +137,6 @@ L’Ajuntament de Beuda es compromet que el ple municipal no aprovarà inicialme
 **VUITÈ.-** 
 
 ```
-3b9ecee5-9522-4047-bb80-914b8c8a5c4d
 ```
 
 <!-- pàgina 5 -->
@@ -168,6 +165,5 @@ I, perquè així consti, les parts signen electrònicament el present conveni.
 Firmado 77917398E digitalmente por 77917398E INMACULA INMACULADA DA COLL (R: COLL (R: B17382318) B17382318) Fecha: 2025.10.15 09:24:04 +02'00' 
 
 ```
-3b9ecee5-9522-4047-bb80-914b8c8a5c4d
 ```
 

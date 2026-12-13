@@ -170,7 +170,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades
 |**_8._**<br>**_ANNEXES ______________________________________________________________ 102_**|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **3**
 
@@ -178,7 +177,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 1. DOCUMENT 1. Generalitats i organització municipal 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **4**
 
@@ -208,7 +206,6 @@ A nivell autonòmic:
 
 - Acord GOV/126/2014, de 23 de setembre, pel qual s’aprova la revisió del Pla especial d’emergències per nevades a Catalunya (NEUCAT). 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **5**
 
@@ -249,7 +246,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 |**ULLDEMOLINS**|977 561 577|_No en disposa_|Oest|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **6**
 
@@ -284,7 +280,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 |**POBLACIÓ ESTACIONAL**<br>**(Turística)**||963 habitants||
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **7**
 
@@ -316,7 +311,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 <u>Camins terciaris: camins i pistes forestals que no permeten el pas creuat de camions tipus BRP i que tampoc no disposen de</u> sobre-amples cada 100–150 metres. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **8**
 
@@ -348,7 +342,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 |**d’Autobús**|977 861 854|de Prades - Vallclara - L’Espluga de Francolí - Montblanc|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **9**
 
@@ -392,7 +385,6 @@ _El municipi de Vilanova de Prades no disposa de subestacions elèctriques_
 |**L/M**<sup>**2**</sup>|30.4|24.4|60.0|80.3|45.7|34.4|18.8|13.1|45.6|48.5|76.2|18.5|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **10**
 
@@ -408,7 +400,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 *Dades extretes del Servei Meteorològic de Catalunya a l’estació de l’Espluga de Francolí pel període 2007-2016. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **11**
 
@@ -424,7 +415,6 @@ VALORS DOMINANTS<br>VENTS DOMINANTS*<br>MESOS CÀLIDS Juliol i agost<br>MESOS FR
 |**ESTACIÓ 1**|Espluga de Francolí|Data d’alta 23/02/1996<br>Altitud 446 m|https://www.meteo.cat/observacions/<br>xema/dades?codi=CW|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **12**
 
@@ -449,7 +439,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 ||Barranc de la<br>Coma|Recorre paral·lel a la Ctra TV-7004, pròxim al<br>nucli urbà de Vilanova de Prades fins a<br>desembocar al riu de Prades|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **13**
 
@@ -465,7 +454,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 ||Milans, al municipi de Vallclara|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **14**
 
@@ -493,7 +481,6 @@ La composició de la Comissió municipal de Protecció Civil serà diferent en c
 
 _No es constitueix degut a la capacitat tècnica i organitzativa del municipi._ 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **15**
 
@@ -581,7 +568,6 @@ El Consell Assessor es compon de:
 
 - El / La cap del Grup Local d’Avisos a la Població 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **17**
 
@@ -631,7 +617,6 @@ Les funcions d’avisos són:
 
 Les seves funcions són: 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **18**
 
@@ -661,7 +646,6 @@ Les seves funcions són:
 
 - Transmetre (o difondre) la informació generada dins el Comitè d’Emergències a la població en general i a les persones directament o indirectament afectades 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **19**
 
@@ -681,7 +665,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 |**Cap del Grup local**<br>**d’avisos a la població**|**Responsable**:<br>Regidora<br>de<br>Turisme,<br>Comunicació i Relacions Institucionals,<br>Promoció Econòmica i Patrimoni<br>**Substitut**: Administrativa|8|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **20**
 
@@ -718,7 +701,6 @@ Funcions
 
 - Establir contacte amb el coordinador municipal de l'emergència o l'alcalde. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **21**
 
@@ -752,7 +734,6 @@ Funcions:
 
 - Donar suport als mitjans d'emergències, de seguretat i als serveis especialitzats aliens que intervinguin en el municipi sota l'estructura del Pla activat. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **22**
 
@@ -783,7 +764,6 @@ Es duran a terme les següents reunions d’implantació de l’operativitat del
 |Periòdic anual: 4t<br>trimestre|Reunió de coordinació i exercici pràctic:<br>-<br>Repàs del manual d’actuació.<br>-<br>Supòsits<br>pràctics<br>d’emergència.|Tots els riscos|Comitè d’emergències|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **23**
 
@@ -820,7 +800,6 @@ Cada any s’han d’introduir les possibles actualitzacions que hagi sofert el 
 
 Cada quatre anys s’haurà de revisar el Pla, entenent com a revisió la modificació a fons del Pla per a adaptar-lo de nou a les necessitats del municipi, evitant que quedi obsolet i amb l’obligació d’ésser homologat de nou per part de la Comissió de Protecció Civil de Catalunya. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **24**
 
@@ -862,7 +841,6 @@ Els simulacres han de permetre verificar i comprovar:
 
 La realització de simulacres té per objecte l’activació total o parcial de les accions contingudes en el document 4 de procediments operatius per risc. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **25**
 
@@ -884,7 +862,6 @@ A continuació es mostra una taula resum amb les dades que s’enviaran al DGPC 
 
 ##### **VERIFICACIÓ I COMUNICACIÓ D’EXERCICI A ORGANISME OFICIAL COMPETENT: AVALUACIÓ** 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **26**
 
@@ -940,7 +917,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 - Proveïment de recursos a la població. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **27**
 
@@ -968,7 +944,6 @@ Al marge de les subvencions que dóna l’Estat, pot haver-hi ajudes de les comu
 
 Cal destacar que queden excloses les ajudes de les diferents administracions als danys produïts en béns assegurats, ja que existeix el Consorci de Compensació d’Assegurances, entitat autònoma de caràcter públic que actua com a reasseguradora de les companyies privades en cas que es produeixin catàstrofes. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **28**
 
@@ -977,7 +952,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 # 2. DOCUMENT 2. Anàlisi del risc 
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **29**
 
@@ -998,7 +972,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 |Tot el municipi|El perill variarà en funció de la durada dels episodis d’altes/baixes<br>temperatures (superiors a**33,7**graus o inferiors a**-6,2**graus), podent<br>afectar en major o menor grau l’activitat de la població i la salut dels<br>sectors de població més vulnerables (persones d’avançada edat o amb<br>malalties cròniques, població infantil, esportistes i treballadors que<br>realitzen la seva activitat en ambients calorosos).|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **30**
 
@@ -1022,7 +995,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 |**Risc**<br>**per**<br>**pandèmies**|Una emergència associada a pandèmies pot produir-se en un<br>sol episodi però normalment retorna en forma de diverses<br>onades, cadascuna amb característiques particulars pel què fa<br>a l’afectació i a la mortalitat però possiblement més severes<br>que la primera.<br>Davant d’una determinada malaltia, caldrà valorar en cada cas,<br>com a mínim, els paràmetres següents: taxa d’atac, taxa de<br>malaltia clínica dels afectats, taxa de letalitat, taxa de<br>mortalitat i percentatge de casos esperats a la setmana pic. En<br>base a això, caldrà definir en cada cas els grups de risc, la<br>població de més transmissibilitat i el grau de vulnerabilitat dels<br>llocs de pública concurrència i com aquest poden actuar com<br>escenaris que afavoreixen la propagació de l’agent causant.|**No obligat**per<br>no superar els<br>20.000 habitants<br>ni ser considerat<br>municipi turístic|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **31**
 
@@ -1060,7 +1032,6 @@ A continuació es mostren el nombre total i tipus de vegetació afectada pels in
 |2015|-|-|-|-|-|-|-|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **32**
 
@@ -1088,7 +1059,6 @@ Pel que respecta als sectors d’incendi, al municipi s’ha identificat un sol 
 |Sector 1:<br>Serra de la<br>Llena|IIFF01|Sector situat al nord del terme municipal, al vessant sud de<br>la Serra de la Llena. Limita al sud amb la carretera TV-7004.<br>La vegetació està dominada per boscos d’aciculifolis amb<br>alternança amb matollars i bosquines juntament amb<br>algunes zones amb conreus de fruiters de secà prop del<br>nucli urbà de Vilanova de Prades.|248,8 Ha.|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **33**
 
@@ -1097,7 +1067,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 <!-- Start of picture text -->
 Sector<br>Codi<br>perill  Característiques  Superfície<br>mapa<br>d’incendis<br><!-- End of picture text -->
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **34**
 
@@ -1106,7 +1075,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 <!-- Start of picture text -->
 Sector<br>Codi<br>perill  Característiques  Superfície<br>mapa<br>d’incendis<br>Sector situat al centre del terme municipal. Limita al nord<br>amb el Sector 1 (a la carretera TV-7004) i al sud amb el<br>Sector 3 (al Riu de Prades).<br>Sector 2:  IIFF02  La vegetació està dominada per boscos d’esclerofil·les  658,3 Ha.<br>Riu Prades  juntament amb aciculifolis però la densitat arbòria és<br>reduïda i s’hi troba també un gran domini del matollar,<br>herbassar o fins i tot sòl nu. També inclou algunes àrees<br>amb camps de conreu de fruiters de secà.<br><!-- End of picture text -->
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **35**
 
@@ -1115,7 +1083,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 <!-- Start of picture text -->
 Sector<br>perill  Codi mapa  Característiques  Superfície<br>d’incendis<br>Sector situat al sud del terme municipal. Limita al nord<br>amb el sector 2 al Riu de Prades. En aquest sector el<br>Sector 3:<br>pendent ascendeix progressivament de nord a sud.<br>Muntanyes  IIFF03  638,2 Ha.<br>de Prades  La vegetació està dominada per boscos d’escleròfil·les<br>amb alternança amb alguna petita zona de conreus de<br>fruiters de secà.<br><!-- End of picture text -->
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **36**
 
@@ -1124,7 +1091,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 <!-- Start of picture text -->
 Sector<br>perill  Codi mapa  Característiques  Superfície<br>d’incendis<br>Sector situat al nord-est del terme municipal. Els seus<br>límits estan marcats pel Riu de Prades al sud, pel<br>barranc del Mataró i la carretera TV-7005 a l’oest i la<br>Sector :<br>carretera TV-7004 al nord.<br>Bosc de la  IIFF04  619,2 Ha.<br>Vila  La vegetació dominant són els boscos d’escleròfil·les<br>amb alternança amb zones amb aciculifolis i camps de<br>fruiters de secà. És el sector amb més domini del bosc<br>del terme municipal.<br><!-- End of picture text -->
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **37**
 
@@ -1165,7 +1131,6 @@ El terme municipal de Vilanova de Prades no disposa de punts d’aigua dins del 
 |PAB-8|Bassa Plastificada (TM<br>de Prades)|250 m<sup>3</sup>|Sí|Sí|331.617|4.578.243|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **38**
 
@@ -1202,7 +1167,6 @@ Al municipi de Vilanova de Prades els punts d’emmagatzematge de fundents es tr
 
 L’ajuntament de Vilanova de Prades no disposa de punts de subministrament de fundents a la població dins del seu territori. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **39**
 
@@ -1248,7 +1212,6 @@ Es disposa de les següents zones de col·locació de cadenes:
 |C/ Camp de<br>Poblet|Zona d’aparcament pavimentada situada al<br>lateral de la carretera TV-7005, davant de la Zona<br>Poliesportiva Municipal i el Casal.|329.313,0|4.579.440,7|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **40**
 
@@ -1284,7 +1247,6 @@ Degut a l’absència de diferències altitudinals significatives, s’ha consid
 
 No es contemplem riscos específics al terme municipal de Vilanova de Prades. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **41**
 
@@ -1293,7 +1255,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 # 3. DOCUMENT 3.Vulnerabilitat 
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **42**
 
@@ -1338,7 +1299,6 @@ Actes en zona de perill:
 |ecor|nord pel Sector 1 i al sud pel Sector 3. Possibles afectacions a la|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **43**
 
@@ -1363,7 +1323,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 No es contemplem riscos específics al terme municipal de Vilanova de Prades. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **44**
 
@@ -1392,7 +1351,6 @@ D’altra banda, les característiques de tallades de cada nucli de població po
 |Àrea recreativa Font<br>Vella|_Confidencial_|-|Ajuntament de<br>Vilanova de Prades<br>977869056|Sector<br>2|329.139|4.579.199|EV-ZE -10|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **45**
 
@@ -1449,7 +1407,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades
 |Àrea recreativa de<br>Sant Antoni|_Confidencial_|Carrer Sant<br>Antoni, s/n|Ajuntament de<br>Vilanova de Prades<br>977869056<br>Web, ebando,<br>megafonia|Sector<br>4|329.412|4.579.543|EV-ZE -15|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **47**
 
@@ -1476,7 +1433,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 No es contemplem riscos específics al terme municipal de Vilanova de Prades. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **48**
 
@@ -1484,7 +1440,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 4. DOCUMENT 4. Procediments operatius per risc 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **49**
 
@@ -1526,7 +1481,6 @@ El Pla s'activa en fase d’emergència, en general davant de les situacions seg
 
 Al document 6 es detallen criteris concrets per riscos concrets. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **50**
 
@@ -1564,7 +1518,6 @@ Per a emergències on sigui possible una previsió, abans d’activar el Pla d�
 
 - Davant de la previsió del risc, el Centre Receptor d’Alarmes trametrà els corresponents avisos preventius segons els procediments establerts. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **51**
 
@@ -1606,7 +1559,6 @@ En general, en produir-se l’activació del Pla, s’ha de procedir a:
 
 - La constitució del CECOPAL. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **52**
 
@@ -1630,7 +1582,6 @@ En general, aquestes accions es concreten en cas d’alerta o emergència de la 
 
 A continuació, es fa un recull de les actuacions principals a realitzar en cada cas, en funció del tipus de risc: 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **53**
 
@@ -1645,7 +1596,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 |**EMERGÈNCIA 2**|•<br>Controlar el trànsit i l’accés a les zones afectades per l’emergència.<br>•<br>Obrir i habilitar els centres d’acollida i fer l’acolliment de la població<br>afectada, si escau.<br>•<br>Col·laborar en les evacuacions, si escau.<br>•<br>Habilitar punts d’informació a la població.<br>•<br>Registre i organització dels voluntaris ocasionals.<br>•<br>Comunicar canvis de fase d’activació del Pla bàsic d’emergències<br>municipal al CECAT i als integrants del Comitè d’emergències<br>municipal.|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **54**
 
@@ -1660,7 +1610,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 ||•<br>Comunicar canvis de fase d’activació del Pla d’actuació municipal al CECAT<br>i als integrants del Comitè d’emergències municipal.|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **55**
 
@@ -1673,7 +1622,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 |**EMERGÈNCIA**|•<br>Fer seguiment de la situació (fonts del punt anterior), vigilància dels<br>gruixos de neu i mantenir comunicació amb el CECAT.<br>•<br>Neteja, i distribució de fundents si escau, als següents punts i rutes:<br>`-` **Punts i Rutes de neteja**:<br>`-` Prioritat 1 (Alta-RNB):|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **56**
 
@@ -1693,7 +1641,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 |i als integrants del Comitè d’emergències municipal.|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **57**
 
@@ -1727,7 +1674,6 @@ Sistemes/mitjans d’avís a la població:
 |**RISC 2: INFOCAT**|Responsable<br>coordinador<br>l’emergència<br>(Alcalde)|i<br>de|Megafonia fixa<br>Web municipal<br>Ebando<br>Trucada telefònica. Si<br>no és possible, avís<br>per porta a porta.|Població i elements<br>vulnerables de les<br>zones més properes<br>als terrenys forestals.<br>En<br>cas<br>d’incendi<br>proper, el recorregut<br>es<br>realitzarà<br>pels<br>carrers pròxims a les<br>zones<br>afectades<br>(principalment<br>per<br>donar<br>l’ordre|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **58**
 
@@ -1756,7 +1702,6 @@ Aquesta coordinació es reflecteix, bàsicament, en els següents aspectes:
 |**Fi**|Alcalde o persona<br>que delegui|Comunicar desactivació Pla al<br>CECAT|Telèfon,<br>Correu electrònic o<br>Xarxa Rescat|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **59**
 
@@ -1785,7 +1730,6 @@ Llocs de possible evacuació: Les zones a evacuar es definiran d’acord amb la 
 
 > 2 Relació de mitjans de transport: vegeu al document 6 que acompanya aquest manual el Catàleg de Mitjans i Recursos municipals. En cas de necessitar més mitjans, s’han de sol·licitar al Centre de Coordinació Operativa de Catalunya (CECAT). 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **60**
 
@@ -1815,7 +1759,6 @@ Possibles zones d’allunyament:
 
 En determinades circumstàncies en què no es pugui dur a terme l’evacuació en condicions de seguretat de la població ubicada en zona de risc, el confinament als habitatges i edificis pot esdevenir la mesura de protecció més adient. Es tractaria de refugiar-se dins dels edificis, tancar totes les obertures i entrades de les edificacions (portes, persianes, porticons) i situar-se el més lluny possible de la part de l’edifici on impactaria l’efecte de l’emergència (allau), en les parts superiors (inundacions), en les parts 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **61**
 
@@ -1846,7 +1789,6 @@ S’estableix control d’accessos als punts següents:
 |INFOCAT|Incendi forestal en<br>massa forestal|En funció de la zona afectada i en funció de la situació real<br>en aquell moment, s’hauran de determinaran els controls<br>d’accés, i en el seu cas les rutes alternatives|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **62**
 
@@ -1865,7 +1807,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 |**CA-3**|Sala del<br>Local Social|Ajuntament de<br>Vilanova de Prades|C/ de Sant<br>Antoni, 52-44|120<br>persones|Apte pels riscos<br>INFOCAT i<br>NEUCAT|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **63**
 
@@ -1874,7 +1815,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 5. DOCUMENT 5. Fitxes d’actuació 
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **64**
 
@@ -1940,7 +1880,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 - Si s’escau, informació sobre avisos a elements vulnerables per a diferents supòsits. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **65**
 
@@ -1988,7 +1927,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 - Ha de donar l’ordre de fer prendre les mesures preventives necessàries en cas de materialitzar-se les emergències previstes. Per exemple: ha d’ordenar, si s’escau, inici del repartiment de fundents als punts conflictius en cas de nevades. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **66**
 
@@ -2030,7 +1968,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 - Ha de donar l’ordre de prendre les mesures preventives necessàries i/o d’intervenció en el sinistre. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **67**
 
@@ -2082,7 +2019,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 ##### **_<u>DOCUMENTACIÓ NECESSÀRIA</u>_** 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **68**
 
@@ -2100,7 +2036,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 - Criteris d’activació del Pla Especial de la Generalitat i del Pla de protecció civil municipal. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **69**
 
@@ -2160,7 +2095,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 - En cas que s’activi el Pla, al CECOPAL. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **70**
 
@@ -2180,7 +2114,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 - Criteris d’activació del Pla Especial de la Generalitat i del Pla de protecció civil municipal per incendi forestal. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **71**
 
@@ -2218,7 +2151,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 - Llistat telefònic 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **72**
 
@@ -2266,7 +2198,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 - Difondre en nom del Director la desactivació del Pla. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **73**
 
@@ -2296,7 +2227,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 - Llistat telefònic. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **74**
 
@@ -2352,7 +2282,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 - Estendre fundents en els punts crítics, si s’escau, d’acord amb el grup local logístic, tot considerant quines són les vies del municipi i els accessos que amb més urgència, el municipi hauria de mantenir lliures de neu (per exemple, accessos a hospitals o a altres centres sanitaris). 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **75**
 
@@ -2402,7 +2331,6 @@ En aquest procés s’ha de tenir en compte que el Pla NEUCAT ja dóna prioritat
 
 - Duprocim i plànols 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **76**
 
@@ -2452,7 +2380,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 - Ha d’establir, juntament amb el Grup Logístic del Pla Especial de la Generalitat, el reforç de comunicacions del centre d'acollida. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **77**
 
@@ -2500,7 +2427,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 ##### **<u>Emergència</u>** 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **78**
 
@@ -2552,7 +2478,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 - Duprocim i plànols municipals 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **79**
 
@@ -2604,7 +2529,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 - Ha d’establir el sistema d'atendre els veïns que s'adrecin a l'Ajuntament cercant informació, bé desplaçant-s'hi, bé per telèfon. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **80**
 
@@ -2660,7 +2584,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 - Duprocim i plànols del municipi. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **81**
 
@@ -2668,7 +2591,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 6. DOCUMENT 6. Directori telefònic i catàleg de mitjans i recursos 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **82**
 
@@ -2697,7 +2619,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 |**Cap del grup**<br>**local logístic i**<br>**d’acollida**|**Substitut**:_Confidencial_|Regidora de Turisme,<br>Comunicació i Relacions<br>Institucionals, Promoció<br>Econòmica i Patrimoni|_Confidencial_|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **83**
 
@@ -2735,7 +2656,6 @@ En cas d’activació del Pla Especial de la Generalitat, dirigeix els grups act
 ||**Substitut**:_Confidencial_|Membre ADF|_Confidencial_|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **84**
 
@@ -2768,7 +2688,6 @@ _No es disposa de grup local sanitari degut a la capacitat tècnica i organitzat
 
 _No es constitueix_ 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **85**
 
@@ -2795,7 +2714,6 @@ Veure la llista d'elements vulnerables al punt 3.2 Elements vulnerables.
 
 Alguns elements vulnerables es troben desenvolupats en les següents fitxes: 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **86**
 
@@ -2827,7 +2745,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 |**CA01**|Sala del Casal Social|C/ Sant Antoni,<br>42-44|977 869 021|Calefacció,<br>lavabos, dutxes i<br>cuina.|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **87**
 
@@ -2860,7 +2777,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 |**ULLDEMOLINS**|977 561 577|No en disposa|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **88**
 
@@ -2893,7 +2809,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 |PAB-8|Bassa Plastificada (TM de Prades)|331.617|4.578.243|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **89**
 
@@ -2935,7 +2850,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 |**de Prades**|Tel. 977 869 002|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **90**
 
@@ -2950,7 +2864,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 |**Incendis**<br>**forestals**|En base<br>•<br>•<br>•|als criteris següents:<br>Grau d’afectació a la població i actuacions sobre la mateixa<br>(informació, evacuació, d’urbanitzacions, barris perifèrics, barris<br>de nuclis urbans, etc.).<br>Extensió (nombre de municipis afectats, nombre d’hectàrees<br>afectades depenent del tipus de terreny, etc.) (per exemple<br>>500 ha).<br>Mitjans necessaris.|EMERGÈNCIA<br>1|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **91**
 
@@ -2962,7 +2875,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 |**Incendis**<br>**forestals**|•<br>Quan es produeixi un GIF o conjunt d’incendis simultanis els<br>efectes dels quals afectin una extensió important del territori.<br>Aquesta<br>circumstància<br>s'avalua<br>a<br>partir<br>dels<br>criteris<br>anteriorment esmentats (per exemple, que posi en perill greu<br>nuclis importants de població, duració superior a 48 hores,<br>requeriment de mitjans externs a Catalunya, etc.)|EMERGÈNCIA<br>2|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **92**
 
@@ -2975,7 +2887,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 |**Nevades**|Com a conseqüència de la neu, es comencin a produir afectacions<br>importants a la xarxa viària i/o ferroviària, algun dels serveis bàsics o<br>a la població en un àmbit territorial reduït o extens.<br>En aquelles situacions en què una o més comarques es trobin en<br>situació de risc extrem per nevades com a conseqüència de l’emissió<br>d’un avís de perill meteorològic SMP graus 5 i 6 per neu per part del|EMERGÈNCIA|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **93**
 
@@ -2986,7 +2897,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 ||Servei Meteorològic de Catalunya, la Direcció del Pla valorarà en cada<br>cas la necessitat d’activar el Pla NEUCAT en ALERTA o en<br>EMERGÈNCIA.<br>Les activacions en emergència es corresponen amb situacions en les<br>que en una zona, comarca o comarques:<br>•<br>-Es decideixi tallar el trànsit a un nombre considerable de vies per<br>facilitar les tasques de neteja.<br>•<br>-Es comenci a produir el bloqueig de vehicles i/o persones de<br>manera descontrolada.<br>•<br>-Es tingui constància que comencen a quedar aïllats nuclis de<br>població com a conseqüència dels talls a les vies de comunicació.<br>•<br>-S’interrompi el funcionament de diferents mitjans de transport<br>com RENFE, FGC, autobusos de línia, transport escolar, etc...<br>•<br>-Es produeixin talls de subministrament generalitzats i/o de llarga<br>durada d’algun dels serveis bàsics. Especial atenció amb els talls<br>de subministrament elèctric i amb possibles fallades en les<br>telecomunicacions.||
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **94**
 
@@ -2994,7 +2904,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 7. DOCUMENT 7. Cartografia bàsica i específica 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **95**
 
@@ -3040,7 +2949,6 @@ La cartografia específica s’ha de fer dels elements vulnerables separats per 
 
 En la cartografia es representen els recursos i les infraestructures de la llista adjunta, amb la simbologia i el color corresponents. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **96**
 
@@ -3057,7 +2965,6 @@ Cal incloure a cada mapa la cartografia següent:
 |**Mapa risc de**<br>**nevades**|CECOPAL<br>CRA<br>Centres d’acollida|Tot el municipi|Elements vulnerables<br>per al risc de nevades<br>(consultar punt 3.2).|CA-3|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **97**
 
@@ -3085,7 +2992,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 - Plànol RE05 Risc especial per nevades. Elements vulnerables, punts conflictius i rutes de neteja. Vista nucli urbà de Vilanova de Prades. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **98**
 
@@ -3113,7 +3019,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 ||Torre de telecomunicacions|
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **99**
 
@@ -3148,7 +3053,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 ||Secundari||
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **100**
 
@@ -3159,7 +3063,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 ||Terciari||
 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **101**
 
@@ -3232,7 +3135,6 @@ LLEGENDA<br>AJ1<br>ESP1<br>ESP5<br>FUN1<br>H1<br>H2<br>SAN3<br>URB2<br>ZE4<br>El
 
 **_ANNEX I:  Models de declaració d’activació i altres comunicats i disposicions_____ 104 ANNEX II:  Consells d’autoprotecció pel risc ________________________________ 108_** 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **102**
 
@@ -3272,7 +3174,6 @@ Les **mesures** previstes són:
 
 • • Alcalde/ssa de Vilanova de Prades, de/d’ de 202 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **103**
 
@@ -3288,7 +3189,6 @@ _(enviar-ho al_ **_CECAT_** _per correu electrònic)_ ..........................
 
 _(enviar-ho al_ **_CECAT_** _per correu electrònic)_ ..................................., alcalde/ssa de Vilanova de Prades, pels poders que tinc, ja que ha desaparegut tot el risc, **DECLARO** : _<u>DISSOLT</u>_ el **Comitè d'Emergències.** _<u>DESACTIVAT</u>_ el Pla de protecció civil municipal, a causa de/d’ ........................................, i la tornada a la normalitat. ................................... Alcalde/ssa de Vilanova de Prades, de/d’ de 202 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **104**
 
@@ -3320,7 +3220,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 - No sortiu de casa fins que us ho diguem nosaltres. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **105**
 
@@ -3354,7 +3253,6 @@ ATENCIÓ, ATENCIÓ: L’Ajuntament comunica a la població, ………………..
 
 - No sortiu de casa fins que us ho diguem nosaltres 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **106**
 
@@ -3398,7 +3296,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
 - Estigueu atents a les indicacions dels responsables municipals, dels bombers i de la policia. Mantingueu-vos informats amb la ràdio, la televisió, via web o via Twitter (@emergenciescat, @112 i @bomberscat. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **107**
 
@@ -3458,7 +3355,6 @@ _Si ets a camp obert:_
 
 - Si pots, mulla un mocador per tapar-te la cara i evita així els efectes nocius del fum. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **108**
 
@@ -3474,7 +3370,6 @@ _Si ets al cotxe:_
 
 - Si hi ets a temps, busca un lloc arrecerat i atura't. Si el front del foc travessa la carretera, no surtis del vehicle, tanca els vidres i encén els fars perquè et puguin trobar entre el fum. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **109**
 
@@ -3546,7 +3441,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
    - **Si heu de sortir al carrer o sou fora:** 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **110**
 
@@ -3610,7 +3504,6 @@ Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023
 
    - Si  baixeu un pendent, manteniu una distància superior a la normal. 
 
-Document Únic de Protecció Civil Municipal de Vilanova de Prades 19/4/2023 
 
 **111**
 

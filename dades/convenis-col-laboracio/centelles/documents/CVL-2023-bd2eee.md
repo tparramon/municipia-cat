@@ -83,9 +83,7 @@ Pàgina 1 de 8
 <!-- pàgina 2 -->
 
 MI Generalitat de Catalunya
-XIX Departament d'Educació
 
-DEP. D'EDUCACIÓ
 
 L'article 26.1 estableix que els centres han d'elaborar les seves propostes pedagògiques per a
 tot l'alumnat d'aquesta etapa atenent la seva diversitat. Així mateix, han d'arbitrar mètodes que
@@ -139,17 +137,12 @@ corresponen a l'àmbit pràctic del programa de diversificació curricular (PDC)
 2/8
 TDoc original signat per. Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al
 Annexa 18/07/2023, vveb csv.gencat.cat fins al 23/11/2027
-AT Meses PEDRALS EVA Original electrònic / Còpia electrònica autèntica 23/11/2023 12:42:39
-Llosep Paré Aregall 23/11/2023 CODI SEGUR DE VERIFICACIÓ
 
-Pàgina 2 de 8
 
 <!-- pàgina 3 -->
 
 MI Generalitat de Catalunya
-XIX Departament d'Educació
 
-DEP. D'EDUCACIÓ
 
 Aquest conveni no altera la titularitat de la competència en la matèria ni implica cessió de
 facultats.
@@ -210,14 +203,10 @@ Josep Paré Aregall 23/11/2023
 
 CODI SEGUR DE VERIFICACIÓ
 
-Pàgina 3 de 8
 
 <!-- pàgina 4 -->
 
-MM Generalitat de Catalunya
-XIX Departament d'Educació
 
-DEP. D'EDUCACIÓ
 
 La idoneitat dels espais i instal-lacions es determina de manera conclusiva posterior a un
 procés valoratiu entre el centre educatiu i la corporació local, i si escau, l'entitat externa. Per a
@@ -272,17 +261,11 @@ d'aprenentatge.
 TDoc original signat per- Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al
 Annexa 18/07/2023, vveb csv.gencat.cat fins al 23/11/2027
 Annexa 18/07/2023, Data creació còpia:
-AT Meses PEDRALS EVA Original electrònic / Còpia electrònica autèntica 23/11/2023 12:42:39
-Llosep Paré Aregall 23/11/2023 CODI SEGUR DE VERIFICACIÓ
 
-Pàgina 4 de 8
 
 <!-- pàgina 5 -->
 
-MM Generalitat de Catalunya
-XIX Departament d'Educació
 
-DEP. D'EDUCACIÓ
 
 Per part del Departament d'Educació, que es realitzaran mitjançant els centres educatius:
 
@@ -336,17 +319,11 @@ personal amb el Departament d'Educació.
 TDoc original signat per- Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al
 Annexa 18/07/2023, vveb csv.gencat.cat fins al 23/11/2027
 Annexa 18/07/2023, Data creació còpia:
-AT Meses PEDRALS EVA Original electrònic / Còpia electrònica autèntica 23/11/2023 12:42:39
-Llosep Paré Aregall 23/11/2023 CODI SEGUR DE VERIFICACIÓ
 
-Pàgina 5 de 8
 
 <!-- pàgina 6 -->
 
-MM Generalitat de Catalunya
-XIX Departament d'Educació
 
-DEP. D'EDUCACIÓ
 
 VUITENA.- Modificacions del conveni
 
@@ -400,17 +377,11 @@ d'aquest conveni i que no contradigui, s'oposi o sigui incompatible amb el Regla
 TDoc original signat per- Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al
 Annexa 18/07/2023, vveb csv.gencat.cat fins al 23/11/2027
 Annexa 18/07/2023, Data creació còpia:
-AT Meses PEDRALS EVA Original electrònic / Còpia electrònica autèntica 23/11/2023 12:42:39
-Llosep Paré Aregall 23/11/2023 CODI SEGUR DE VERIFICACIÓ
 
-Pàgina 6 de 8
 
 <!-- pàgina 7 -->
 
-MM Generalitat de Catalunya
-XIX Departament d'Educació
 
-DEP. D'EDUCACIÓ
 
 en el contracte d'encàrrec entre les parts per al tractament de dades personals, que es subscriu
 al marge d'aquest conveni.
@@ -472,14 +443,10 @@ Josep Paré Aregall 23/11/2023
 
 CODI SEGUR DE VERIFICACIÓ
 
-Pàgina 7 de 8
 
 <!-- pàgina 8 -->
 
-MM Generalitat de Catalunya
-XIX Departament d'Educació
 
-DEP. D'EDUCACIÓ
 
 sector públic i el Decret 52/2005, de 5 d'abril, de creació i regulació del Registre de convenis de
 col-laboració i cooperació.
@@ -502,7 +469,4 @@ en virtud de la Resolució EDU/505/2023, de 14 de febrer,
 8/8
 Doc original signat per: Document electrònic garantit amb Signatura electrònica. Podeu verificar la seva integritat al
 Annexa 18/07/2023, vveb csv.gencat.cat fins al 23/11/2027
-AT Meses PEDRALS EVA Original electrònic / Còpia electrònica autèntica 23/11/2023 12:42:39
-Llosep Paré Aregall 23/11/2023 CODI SEGUR DE VERIFICACIÓ
 
-Pàgina 8 de 8

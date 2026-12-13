@@ -75,7 +75,6 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -136,7 +135,6 @@ _En els contractes menors la tramitació de l’expedient exigeix l’informe de
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -189,7 +187,6 @@ _1. A tots els efectes que preveu aquesta Llei, el valor estimat dels contractes
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -252,7 +249,6 @@ _h. En cas de contractes d’obres, cal fer constar l’existència de pressupos
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -310,7 +306,6 @@ Fent ús de les atribucions que tinc atorgades com a Alcalde-President de la Cor
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 

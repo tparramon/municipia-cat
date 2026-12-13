@@ -92,13 +92,11 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48012 del pressupost vigent, “Ajuts- emergència social a l'habitatge”, una despesa de 1.362,28 euros a la Sra.  H. M. amb NIE XXX5098XX en concepte d’ajut lloguer habitatge de setembre a desembre 2026. (AD-26-10877). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 4014/2026. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts socials”, una despesa de 343,10 euros a la Sra. M. B. M., amb DNI XXX4637XX en concepte d’ajut extraescolars de setembre a desembre 2026. (AD-26-10870). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 4792/2026. APROVACIÓ DEL CALENDARI FISCAL 2027** 
 
@@ -113,13 +111,11 @@ Primer.- Proposar a l’Organisme de Gestió Tributària el calendari fiscal seg
 
 Segon. Donar trasllat d’aquest acord a l’Organisme de Gestió Tributària, als efectes de l’aplicació del calendari indicat. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 4785/2026. MANAMENT PER COMPRA DE MATERIAL INFORMÀTIC** 
 
 Autoritzar, a petició de l’Àrea d’Informàtica, l'expedició d'un pagament a justificar a càrrec de l'aplicació pressupostària 9200-22002 "Material Informàtic de totes les Dependències" per import de mil cinc-cents euros (1.500,00 euros) a favor del Tècnic Auxiliar d’Informàtica, per afrontar compres de material informàtic, d'acord amb l'informe favorable d'Intervenció. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **6.- EXPEDIENT: 4152/2026. CONTRACTACIÓ. EXCÉS D'AMIDAMENTS I ELS PREUS NOUS SORGITS DURANT L'EXECUCIÓ DEL CONTRACTE D'OBRES D'ESTRUCTURA COBERTA PARCIAL D'UN PATI D'ESPORTS A L'ESCOLA TIZIANA** 
 
@@ -135,7 +131,6 @@ Tercer. Comunicar aquest acord a l’adjudicatari.
 
 <!-- pàgina 5 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 3141/2026. DESPESA. REHABILITACIÓ DE LA ROTONDA DE LA ZONA POLIESPORTIVA I DEL PAVIMENT ASFÀLTIC DELS SEUS ACCESSOS** 
 
@@ -147,7 +142,6 @@ Tercer. Designar Núria Darbra, arquitecta tècnica municipal, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-11219. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 3140/2026. DESPESA. OBRES PER A LA REPARACIÓ DE LA VORERA DRETA DE L’AVINGUDA ISAAC ALBÉNIZ (ENTRE ELS CARRERS ANTONI CLAPÉS I SANT FRANCESC)** 
 
@@ -165,7 +159,6 @@ contracte.
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-11220. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 3321/2026. DESPESA. OBRA PER A LA RETIRADA DE SOLERA DE FORMIGÓ DEL PARC JOAN ARMENGOL** 
 
@@ -177,7 +170,6 @@ Tercer. Designar Antoni Tubau, tècnic de medi ambient, responsable del contract
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-11221. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **10.- EXPEDIENT 4703/2026. DESPESA. SERVEIS PER A LA REDACCIÓ DE PLECS DE PRESCRIPCIONS TÈCNIQUES PARTICULARS PER A LA LICITACIÓ DEL SERVEI DE MANTENIMENT INTEGRAL DE L’ENLLUMENAT PÚBLIC I XARXA SEMAFÒRICA MUNICIPAL** 
 
@@ -195,7 +187,6 @@ Tercer. Designar Jordi Marsol Llorens, enginyer municipal, responsable del contr
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti del present contracte: AD 2026-11176. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 4411/2026. DESPESA. SUBMINISTRAMENT DE 50 M2 DE TARIMA DE COMPOSITE, INSTAL·LACIÓ DELS SUBMINISTRES I TRANSPORT AL PARC DE JOAN ARMENGOL** 
 
@@ -207,7 +198,6 @@ Tercer. Designar Antoni Tubau, tècnic de medi ambient, responsable del contract
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-11222. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **12.- EXPEDIENT 4712/2026. DESPESA. RELACIÓ DE FACTURES** 
 
@@ -223,7 +213,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2026-100 comprensiva de 2 fulls per un import de 2.981,42 euros, que correspon a factures de ENDESA ENERGIA S.L., en els termes que consten a l’informe d’intervenció. (Exp. 4712/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **13.- EXPEDIENT 299/2026. ESTUDI DE L’ARBRAT A L’ESPAI PÚBLIC DE TIANA** 
 
@@ -245,7 +234,6 @@ amb les altres àrees municipals, l’actualització de l’inventari SIG i valo
 
 Sisè. Establir que l’aprovació no comporta despesa, i que les actuacions que en derivin es tramitaran amb la corresponent consignació pressupostària. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 3892/2026. LLICÈNCIA URBANÍSTICA AL C. SANT BRU, XX** 
 
@@ -291,7 +279,6 @@ Fiança per reposició d'elements urbanístics públics malmesos (art. 16 OME): 
 
 Nota: La taxa per ocupació de domini públic no procedeix en aquesta llicència atès que les obres es desenvolupen íntegrament a l'interior de la parcel·la. En cas que durant l'execució s'arribi a ocupar via pública o resultin malmesos elements urbanístics públics, se'n repercutirà el cost a la propietat amb càrrec a la fiança constituïda i, si escau, amb liquidació complementària segons les Ordenances Fiscals vigents. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **15.- EXPEDIENT 3721/2026. LLICÈNCIA URBANÍSTICA AL C. CARME DONADA, XX** 
 
@@ -341,7 +328,6 @@ Fiança de gestió de residus de la construcció (a dipositar davant del gestor 
 
 <!-- pàgina 12 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 4431/2026. LLICÈNCIA URBANÍSTICA AL C. RODERIC ROBERT, XX** 
 
@@ -405,7 +391,6 @@ Ocupació de domini públic: No procedeix la liquidació anticipada en aquesta l
 
 <!-- pàgina 14 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **17.- EXPEDIENT 4043/2026. LLICÈNCIA URBANÍSTICA A LA RIERA DE TIANA, XX** 
 
@@ -443,19 +428,16 @@ Taxa urbanística (1%): 36,35€.
 
 A efectes de reposició del domini públic afectat es considera imposar una fiança de 900€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **18.- EXPEDIENT 3810/2026. PRÒRROGA DE LA LLICÈNCIA URBANÍSTICA DEL C. ANTONI GAUDÍ, XX** 
 
 Concedir a Eina Corp, S.L. una pròrroga de sis mesos, a comptar del 16 d’octubre de 2026, per a l’execució de les obres emparades per la llicència de l’expedient 852/22, consistents en la construcció d’un habitatge unifamiliar al carrer Antoni Gaudí, XX, i fixar com a nou termini de venciment el 16 d’abril de 2027. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **19.- EXPEDIENT 4290/2026. PRÒRROGA DE LA LLICÈNCIA URBANÍSTICA DEL CAMÍ DEL BOSC, XX** 
 
 Concedir al Sr. E. D. C. la pròrroga del termini d’acabament de les obres del Camí del Bosc, XX, emparades per la llicència de l’expedient 653/2024, fixant com a nou venciment el 31 de desembre de 2027, i donar per presa de coneixement la comunicació del canvi de direcció facultativa a favor del Sr. S. S. M., amb l’advertiment que la pròrroga és improrrogable i que, un cop vençut el nou termini sense que les obres hagin finalitzat, la llicència caducarà automàticament. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **20.- EXPEDIENT 4244/2026. LLICÈNCIA DE PRIMERA OCUPACIÓ AL C. PINTOR ÀLVAR SUÑOL, XX I C. PINTOR ÀLVAR SUÑOL, XX** 
 
@@ -483,7 +465,6 @@ Segon.- La llicència resta condicionada al compliment dels següents requisits:
 
 Tercer.- Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **21.- EXPEDIENT 4592/2026. LLICÈNCIA DE GUAL AL CR. RONDA D'ERNEST LLUCH, XX** 
 
@@ -501,7 +482,6 @@ Concepte per placa de gual: 13,53€.
 
 Tercer. Es dona trasllat de la present resolució a l'Organisme de Gestió Tributària per als efectes oportuns, amb la finalitat de donar d'alta aquest gual en el corresponent padró d'impostos per als exercicis posteriors. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **22.- EXPEDIENT 975/2026. AMPLIACIÓ DEL TERMINI D’EXECUCIÓ DE LES OBRES DE MILLORA DE LA COBERTURA D’HIDRANTS AL NUCLI URBÀ DE TIANA** 
 
@@ -513,7 +493,6 @@ Tercer. Fer constar que la present ampliació no altera l’objecte de l’acord
 
 Quart. Notificar el present acord a SOCIEDAD GENERAL DE AGUAS DE BARCELONA, S.A.U. (AGBAR), amb indicació dels recursos procedents, i donar-ne trasllat als serveis tècnics municipals, als efectes oportuns. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **23.- EXPEDIENT 4813/2026. LLICÈNCIA D'OCUPACIÓ AMB UNA PARADA INFORMATIVA DE JUNTS PER CATALUNYA EL DIA 22 DE NOVEMBRE** 
 
@@ -525,7 +504,6 @@ Primer. Autoritzar al partit Junts per Catalunya per a la instal·lació d’una
 
 Segon. L’activitat autoritzada quedarà condicionada al compliment de la normativa municipal vigent en matèria d’ocupació de l’espai públic, convivència ciutadana, seguretat i neteja, i sense que es produeixin molèsties a tercers ni danys a l’espai públic. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **24.- EXPEDIENT 4812/2026. LLICÈNCIA D'OCUPACIÓ AMB UNA PARADA INFORMATIVA DE JUNTS PER CATALUNYA EL DIA 13 DE DESEMBRE** 
 
@@ -533,7 +511,6 @@ Primer. Autoritzar al partit Junts per Catalunya per a la instal·lació d’una
 
 Segon. L’activitat autoritzada quedarà condicionada al compliment de la normativa municipal vigent en matèria d’ocupació de l’espai públic, convivència ciutadana, seguretat i neteja, i sense que es produeixin molèsties a tercers ni danys a l’espai públic. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **25.- TEMES SOBREVINGUTS** 
 

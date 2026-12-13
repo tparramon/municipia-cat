@@ -58,7 +58,6 @@ En conseqüència, i per tal de donar compliment a la normativa vigent, les part
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -95,11 +94,9 @@ En virtut del que s’ha exposat i amb la finalitat de concretar una col·labora
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-CONVENI (TD04-010): **CONV_Aj_Copons_CVsgCTTI _xsgAj_16062021** 
 
 SIGNATURES 
 
@@ -148,11 +145,9 @@ Per part del CTTI:
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-CONVENI (TD04-010): **CONV_Aj_Copons_CVsgCTTI _xsgAj_16062021** 
 
 SIGNATURES 
 
@@ -191,11 +186,9 @@ El CTTI podrà realitzar, directament o indirecta, dins de la porció de terreny
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-CONVENI (TD04-010): **CONV_Aj_Copons_CVsgCTTI _xsgAj_16062021** 
 
 **APROVAT** 18/06/2021 10:25 
 
@@ -244,11 +237,9 @@ Així mateix, l’extinció del Conveni no exonera a les parts del compliment de
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-CONVENI (TD04-010): **CONV_Aj_Copons_CVsgCTTI _xsgAj_16062021** 
 
 SIGNATURES 
 
@@ -291,7 +282,6 @@ Per a qualsevol qüestió litigiosa que sorgeixi de la interpretació o execuci�
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CONVENI (TD04-010): **CONV_Aj_Copons_CVsgCTTI _xsgAj_16062021** 
 

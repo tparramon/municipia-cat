@@ -82,7 +82,6 @@ Aquesta ordenança aprovada provisionalment pel Ple de la Corporació en sessió
 
 El secretari, Vist i Plau, L’alcalde, Francesc Palau Sabater Jordi Xena i Ibàñez SIGNAT ELECTRÒNICAMENT 
 
-O.F. 24 
 
 2
 
@@ -122,7 +121,6 @@ Pel que fa al consum d’aigua dels horts, la tarifa autoritza un consum anual d
 
 (Mirar article 6è Bonificacions.) 
 
-O.F. 24 
 
 3
 
@@ -153,7 +151,6 @@ Maria de Palautordera que realitzin activitats obertes al públic i de pagament.
 
 - *** Entitats, legalment constituïdes i inscrites en el Registre municipal d’entitats de Santa Maria de Palautordera. 
 
-O.F. 24 
 
 4
 

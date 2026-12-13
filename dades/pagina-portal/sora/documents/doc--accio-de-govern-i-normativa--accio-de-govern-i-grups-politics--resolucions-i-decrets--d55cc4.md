@@ -70,11 +70,9 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS Núm.: **2025/79** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/79_DEC_ALC__CONVOCATÒRIA PLE 29 D'ABRIL 2025_25042025 _25042025** 
 
 **SIGNAT** 30/04/2025 13:20 
 
@@ -105,7 +103,6 @@ _Si el president no convoqués el ple extraordinari sol·licitat pel nombre de r
 
 _b) Les sessions plenàries s'han de convocar, com a mínim, amb dos dies hàbils d'antelació, llevat de les extraordinàries amb caràcter urgent, la convocatòria de les quals ha d'ésser ratificada_ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 2
 
@@ -115,7 +112,6 @@ IDENTIFICADORS
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/79_DEC_ALC__CONVOCATÒRIA PLE 29 D'ABRIL 2025_25042025 _25042025** 
 
 ESTAT 
 
@@ -164,7 +160,6 @@ Donar Compte al Ple del Decret 62/2025 Aprovació Convocatòria i **2** Bases Op
 
 **Proposta** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 3
 
@@ -176,7 +171,6 @@ IDENTIFICADORS
 
 Núm.: **2025/79** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/79_DEC_ALC__CONVOCATÒRIA PLE 29 D'ABRIL 2025_25042025 _25042025** 
 
 ESTAT 
 
@@ -213,17 +207,14 @@ SIGNATURES
 
 **TERCER.- NOTIFICAR** a tots els membres de la Corporació, procedint-se a la seva publicació al tauler d’Anuncis de l’Ajuntament per a general coneixement. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 4
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2025/79** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/79_DEC_ALC__CONVOCATÒRIA PLE 29 D'ABRIL 2025_25042025 _25042025** 
 
 **SIGNAT** 30/04/2025 13:20 
 
@@ -249,7 +240,6 @@ Ajuntament de Sora, divendres, 25 d’abril de 2025
 **Signat electrònicament per qui s’indica.** 
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 5
 

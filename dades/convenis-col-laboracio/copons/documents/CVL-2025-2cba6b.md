@@ -42,7 +42,6 @@ L'Ajuntament de Copons en data 31/10/2025, va acceptar el préstec i les condici
 
 <!-- pàgina 2 -->
 
-Ajuntament de Copons 
 
 Per tot això, formalitzen aquest conveni, que es regirà pels següents 
 
@@ -62,7 +61,6 @@ Per tot això, formalitzen aquest conveni, que es regirà pels següents
 
 <!-- pàgina 3 -->
 
-Ajuntament de Copons 
 
 
 6. **Garanties** - L’Ajuntament, en garantia de la devolució del capital prestat i dels interessos vençuts, afectarà recursos suficients, d’entre qualsevol dels ingressos que legalment té establerts, durant el període de durada del préstec. La Diputació de Barcelona quedarà facultada per requerir dels organismes pagadors o recaptadors la totalitat de les quantitats vençudes i no satisfetes. La Diputació podrà rescabalar-se dels deutes en primer lloc a través de la seva compensació per les subvencions o altres lliuraments dels quals sigui beneficiari l’Ajuntament. 

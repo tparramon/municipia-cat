@@ -72,7 +72,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar, a petició de la Àrea de Serveis Socials, l'expedició d'un pagament a justificar a càrrec de l'aplicació pressupostària 2310-48010 "Ajuts Socials" per import de tres-cents euros (300,00 euros) a favor de l’educadora social, Sra. Susanna Alonso Martínez, per afrontar les despeses imprevistes i urgents vinculades a l'atenció d'usuaris, d'acord amb l'informe favorable d'intervenció. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 597/2026. DESPESA BAMBOLINES MARÇ. ESPECTACLE LUMIÈRE DE TXEMA MUÑOZ** 
 
@@ -88,7 +87,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220260000279. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.EXPEDIENT 2822/2025. DESPESA. INSTAL·LACIÓ DE LA NOVA SENYALÈTICA DEL PAVELLÓ MUNICIPAL I DEL CAMP DE FUTBOL** 
 
@@ -100,7 +98,6 @@ Tercer. Designar Agnès Colomer, tècnica d’esports, responsable del contracte
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-655. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 659/2026. DESPESA OBRES DE REPARACIÓ PAVIMENT ASFÀLTIC AL CARRER D'EN GOSCH** 
 
@@ -116,7 +113,6 @@ Tercer. Designar Núria Darbra, arquitecta tècnica municipal, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-553. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 706/2026. DESPESA. CONCERT DE LA BANDA LA LUDWIG BAND PER LA FESTA MAJOR** 
 
@@ -128,7 +124,6 @@ Tercer. Designar Mariona Sagués, tècnica de cultura, responsable del contracte
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-656. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 756/2026. DESPESA. CONCERT DE LA COBLA MARICEL DINS DELS ACTES DEL DIA DE LA DONA** 
 
@@ -144,7 +139,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD: 2026-718. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 812/2026. DESPESA. RELACIÓ DE FACTURES** 
 
@@ -168,7 +162,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2026-21 comprensiva de 7 fulls per un import de  47.341,64 euros en els termes que consten a l’informe d’intervenció (Exp. 812/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 4375/2025. CONCESSIÓ SOBRE EL DOMINI PÚBLIC CAN MATAS** 
 
@@ -176,7 +169,6 @@ Primer. Iniciar el procediment per a l’aprovació de la concessió administrat
 
 Segon. Exposar al públic l’expedient per un termini de 30 dies, perquè les persones interessades puguin formular reclamacions i al·legacions, com a tràmit previ a l’elaboració de la proposta de resolució. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 753/2026. LLICÈNCIA URBANÍSTICA AL CR. MARE DE DÉU DE LA MERCÈ, XX** 
 
@@ -210,7 +202,6 @@ Ordenança Fiscal 5 ICIO (4%): 100€.
 
 Ordenança Fiscal 23 Taxa llicència urbanística (1%): 25€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 514/2026. LLICÈNCIA URBANÍSTICA A L'AVINGUDA EDUARD FONTSERÈ, XX** 
 
@@ -234,7 +225,6 @@ IMPOSTOS, TAXES I FIANCES
 
 Pressupost obra: 1.713,00€. Ordenança Fiscal 5 ICIO (4%): 68,52€. Ordenança Fiscal 23 Taxa de llicència urbanística (1%): 17,13€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 680/2026. LLICÈNCIA URBANÍSTICA AL C. MEDITERRANI** 
 
@@ -256,7 +246,6 @@ Pressupost obra: 2.164,87€. Ordenança Fiscal 5 ICIO (4%): 86,59€. Ordenanç
 
 Cal demanar un aval de reposició d’elements malmesos de 500€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 8
 
@@ -284,7 +273,6 @@ Segon.- La llicència resta condicionada al compliment dels següents requisits:
 
 Tercer.- Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **14.- EXPEDIENT 343/2026. LLICÈNCIA TALA D’UN PI AL PASSEIG DE LA VILESA, XX** 
 
@@ -304,7 +292,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 El termini per efectuar la reposició es considera de 9 mesos. Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **15.- EXPEDIENT 614/2026. LLICÈNCIA D'OCUPACIÓ VIA PÚBLICA PARADA ALIANÇA CATALANA** 
 
@@ -324,7 +311,6 @@ Primer. Estimar la sol·licitud de 5 de febrer de 2026 formulada per la senyora 
 
 Segon. Autoritzar la instal·lació d’una parada informativa sense ànim de lucre, a la senyora M. A. i M., en representació del partit polític Aliança Catalana, el proper 14 de març, de les 10.30 a les 13.30 hores, una parada informativa sense ànim de lucre a la Plaça dels Peixos. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **TEMES SOBREVINGUTS** 
 
@@ -338,7 +324,6 @@ Segon. Aprovar els Plecs de clàusules administratives particulars que, juntamen
 
 Tercer. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament de Tiana en la forma prevista a l'article 135 de la LCSP per a que en el termini de 30 dies naturals es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 I no havent més assumptes a tractar, s’aixeca la sessió a les nou-i-quinze minuts, i s’estén la present acta que jo, el secretari, certifico. 
 

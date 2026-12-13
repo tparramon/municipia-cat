@@ -68,9 +68,7 @@ Per tot l’exposat, l’Alcaldessa proposa al ple de la corporació l’adopci�
 
 ÓRGANO AJUNTAMENT 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000052 
 
 Codi Segur de Verificació: 2c032168-3caa-4f50-9099-061e62a3e93d Origen: Administració Identificador documento original: ES_L01081000_2021_13263561 Data d'impressió: 12/07/2021 16:50:47 Pàgina 2 de 8 
 
@@ -118,7 +116,6 @@ Els informes de control permanent planificables obligatoris emesos durant l’ex
 
 <!-- pàgina 3 -->
 
-DOCUMENT ACTA_PLE 
 
 Codi Segur de Verificació: 2c032168-3caa-4f50-9099-061e62a3e93d Origen: Administració Identificador documento original: ES_L01081000_2021_13263561 Data d'impressió: 12/07/2021 16:50:47 Pàgina 3 de 8 
 
@@ -157,11 +154,8 @@ Per tot això, l’Alcalde/President proposa al ple de la corporació l’adopci
 
 <!-- pàgina 4 -->
 
-ÓRGANO 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000052 
 
 Codi Segur de Verificació: 2c032168-3caa-4f50-9099-061e62a3e93d Origen: Administració Identificador documento original: ES_L01081000_2021_13263561 Data d'impressió: 12/07/2021 16:50:47 Pàgina 4 de 8 
 
@@ -186,13 +180,10 @@ Finalment, s’exerceix el control financer de subvencions sobre entitats col·l
 
 <!-- pàgina 5 -->
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000052 
 
 AJUNTAMENT 
 
-ÓRGANO 
 
 Codi Segur de Verificació: 2c032168-3caa-4f50-9099-061e62a3e93d Origen: Administració Identificador documento original: ES_L01081000_2021_13263561 Data d'impressió: 12/07/2021 16:50:47 Pàgina 5 de 8 
 
@@ -239,11 +230,8 @@ En haver-se substituït la fiscalització prèvia de drets i ingressos pel contr
 
 <!-- pàgina 6 -->
 
-ÓRGANO 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000052 
 
 Codi Segur de Verificació: 2c032168-3caa-4f50-9099-061e62a3e93d Origen: Administració Identificador documento original: ES_L01081000_2021_13263561 Data d'impressió: 12/07/2021 16:50:47 Pàgina 6 de 8 
 
@@ -289,11 +277,8 @@ Els informes de control permanent planificables obligatoris emesos durant l’ex
 
 <!-- pàgina 7 -->
 
-ÓRGANO 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000052 
 
 AJUNTAMENT 
 
@@ -350,11 +335,8 @@ _Els regidors es donen per assabentats., elevant-se la proposta en acord plenari
 
 <!-- pàgina 8 -->
 
-ÓRGANO 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000052 
 
 AJUNTAMENT 
 

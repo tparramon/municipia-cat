@@ -82,9 +82,7 @@ CONSIDERACIONS JURÍDIQUES
 
 <!-- pàgina 2 -->
 
-Consell Comarcal
 
-Berguedà
 
 1. L'epígraf a) de l'article 25 del Text refós de la Llei de l'organització comarcal de
 Catalunya, aprovat pel Decret legislatiu 4/2003, de 4 de novembre, preveu que
@@ -141,9 +139,7 @@ o Gestors d'expedients.
 
 <!-- pàgina 3 -->
 
-Consell Comarcal
 
-Berguedà
 
 o Eines del Consorci AOC.
 o Eines de la Diputació de Barcelona.
@@ -199,9 +195,7 @@ La vigència d'aquest conveni és de l'1 de gener fins el 31 de desembre de 2022
 
 <!-- pàgina 4 -->
 
-Consell Comarcal
 
-Berguedà
 
 Sisè. Extinció
 

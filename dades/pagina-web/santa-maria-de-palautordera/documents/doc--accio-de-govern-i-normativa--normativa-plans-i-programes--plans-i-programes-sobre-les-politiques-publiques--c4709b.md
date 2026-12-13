@@ -64,7 +64,6 @@ Pàg. 2
 
 <!-- pàgina 4 -->
 
-Pàg. 3 
 
 |**3.3**|**.1.**<br>**Mapa de factors .................................................................................................70**|
 |---|---|
@@ -92,13 +91,11 @@ Pàg. 3
 
 <!-- pàgina 5 -->
 
-Pàg. 4 
 
 ## **1. Presentació**
 
 <!-- pàgina 6 -->
 
-Pàg. 5 
 
 ##### **1.1. Punt de partença** 
 
@@ -124,7 +121,6 @@ El gran mèrit del PAC de SMdP és que ha estat elaborat de forma col.lectiva i 
 
 <!-- pàgina 7 -->
 
-Pàg. 6 
 
 ##### **1.2. Metodologia** 
 
@@ -148,7 +144,6 @@ D’acord amb el temps establert d’elaboració es va treballar amb la següent
 
 <!-- pàgina 8 -->
 
-Pàg. 7 
 
 
 <!-- Start of picture text -->
@@ -156,13 +151,11 @@ Santa Maria de Palautordera<br>PAC Cronograma<br>Equip coordinació Equip de gov
 
 <!-- pàgina 9 -->
 
-Pàg. 8
 
 2. Anàlisi del sistema cultural
 
 <!-- pàgina 10 -->
 
-Pàg. 9 
 
 ##### **2.1. La comunitat territorial** 
 
@@ -200,7 +193,6 @@ Actualment (2013) té una població de **9.195 habitants** repartits en els **16
 
 <!-- pàgina 11 -->
 
-Pàg. 10 
 
 ###### **TAULA 1: Evolució de la població de Santa Maria de Palautordera 2000‐2013** 
 
@@ -226,7 +218,6 @@ _Font: Elaboració del CERC a partir de dades de l'IDESCAT (Institut d'Estadíst
 
 <!-- pàgina 12 -->
 
-Pàg. 11 
 
 ###### **TAULA 2: Evolució comparativa de la població (1996‐2012)** 
 
@@ -242,7 +233,6 @@ _Font: Elaboració del CERC a partir de dades de l'Institut d'Estadística de Ca
 
 <!-- pàgina 13 -->
 
-Pàg. 12 
 
 ###### **2.1.2. Perfil sociodemogràfic** 
 
@@ -320,7 +310,6 @@ _Font: Elaboració del CERC a partir de dades de l'Institut d'Estadística de Ca
 
 <!-- pàgina 16 -->
 
-Pàg. 15 
 
 ###### **GRÀFIC 2. Població segons lloc de naixement. Comparativa any 2013.** 
 
@@ -336,7 +325,6 @@ La Taula 4 ens ajuda a comprendre que l’evolució de la **població immigrant 
 
 <!-- pàgina 17 -->
 
-Pàg. 16 
 
 **TAULA 4. Evolució comparativa de la població immigrant 2001‐2013 (població nascuda a l'estranger). Valors absoluts.** 
 
@@ -364,7 +352,6 @@ Més de la meitat de la població activa treballa en el sector serveis i, de la 
 
 <!-- pàgina 18 -->
 
-Pàg. 17 
 
 **Taula 5. Evolució del nombre d’ocupats per grans sectors d’activitat econòmica** 
 
@@ -392,7 +379,6 @@ Com veiem al gràfic 4, la taxa d’aturats no ha deixat d’incrementar des del
 
 <!-- pàgina 19 -->
 
-Pàg. 18 
 
 **GRÀFIC 4. Evolució de l’atur respecte el total de població activa (2005‐2013).** 
 
@@ -411,7 +397,6 @@ _Font: SIEM (Servei d’Informació Estadística del Vallès Oriental), cedit pe
 
 <!-- pàgina 20 -->
 
-Pàg. 19 
 
 Al gràfic 6 podem veure que els aturats amb **estudis secundaris** són els més afectats per la falta d’ocupació. 
 
@@ -435,7 +420,6 @@ _Font: L’Observatori‐Centre d’Estudis del  Vallès Oriental, Cens de pobla
 
 <!-- pàgina 21 -->
 
-Pàg. 20 
 
 **TAULA 8: Població de 16 anys i més segons nivell d’instrucció (graus).** 
 
@@ -448,7 +432,6 @@ El Cens 2011 inclou dades provinents d’enquesta. Els resultats han estat conve
 
 <!-- pàgina 22 -->
 
-Pàg. 21 
 
 ###### **2.1.3. Consciència comunitària, identitat i cohesió social.** 
 
@@ -474,7 +457,6 @@ Pàg. 21
 
 <!-- pàgina 23 -->
 
-Pàg. 22 
 
 ###### **b. Indicadors de referència.** 
 
@@ -493,7 +475,6 @@ _Font: Institut d'Estadística de Catalunya (IDESCAT), a partir del cens de l’
 
 <!-- pàgina 24 -->
 
-Pàg. 23 
 
 ###### **c. Informació qualitativa.** 
 
@@ -519,7 +500,6 @@ Informació qualitativa de diversos barris obinguda en l’entrevista amb la Del
 
 <!-- pàgina 25 -->
 
-Pàg. 24 
 
 el barri està dividit en dues zones separades per la c‐35: Moixerigues i el Pont Romà en un costat i el Pont Trencat a l’altre. 
 
@@ -551,7 +531,6 @@ el barri està dividit en dues zones separades per la c‐35: Moixerigues i el P
 
 <!-- pàgina 26 -->
 
-Pàg. 25 
 
 - EQUIPAMENTS: recentment s’ha urbanitzat i s’ha fet una drecera pel Reguissol, de manera que els equipaments del mateix municipi són els que li queden més a prop. 
 
@@ -579,7 +558,6 @@ Pàg. 25
 
 <!-- pàgina 27 -->
 
-Pàg. 26 
 
 - ACTIVITATS CULTURALS: Hi ha un mercat setmanal tots els diumenges, organitzen la Festa del barri i activitats relacionades amb els cicles festius (Nadal, Carnestoltes, St Joan, Castanyada). 
 
@@ -609,7 +587,6 @@ Pàg. 26
 
 <!-- pàgina 28 -->
 
-Pàg. 27 
 
 gent de Sant Celoni que, per proximitat al poble, van decidir fer‐se allà un habitatge més gran. A la zona de Ca l’Abril tot són famílies joves, algunes vingudes d’altres municipis. 
 
@@ -625,7 +602,6 @@ gent de Sant Celoni que, per proximitat al poble, van decidir fer‐se allà un 
 
 <!-- pàgina 29 -->
 
-Pàg. 28 
 
 ###### **d. Mapa dels nuclis poblacionals** 
 
@@ -636,7 +612,6 @@ Font: Pla Director d’Equipaments de Santa Maria de Palautordera 2011-2020
 
 <!-- pàgina 30 -->
 
-Pàg. 29 
 
 ###### **2.1.4. Valor social de la cultura.** 
 
@@ -678,7 +653,6 @@ b. Indicadors de referència
 
 TAULA 10: Programació cultural de l'Ajuntament
 
-Pàg. 30
 
 CALENDARI j ACTIVITATS PARTICIPACIÓ PÚBLICS
 GENER Cavalcada de Reis. Alta, tant de voluntarisi Je Públic
@@ -737,7 +711,6 @@ gran
 
 <!-- pàgina 32 -->
 
-Pàg. 31
 
 AGOST e Cicle de Música Catalana: organitzat. — Bona assistència a tots e Públic
 per una entitat, intenta promoure la els espectacles: unes familiar,
@@ -795,7 +768,6 @@ cartells a Sant Celoni i Sant Esteve, etc.
 
 <!-- pàgina 33 -->
 
-Pàg. 32 
 
 ##### **2.2. La dinàmica cultural** 
 
@@ -831,7 +803,6 @@ Pàg. 32
 
 <!-- pàgina 34 -->
 
-Pàg. 33 
 
 - Determinades entitats desenvolupen activitats i iniciatives sobre historia local mancades de membres amb titulació que atorguin als estudis realitzats un major rigor científic. 
 
@@ -851,7 +822,6 @@ Pàg. 33
 
 <!-- pàgina 35 -->
 
-Pàg. 34 
 
 ###### **b. Indicadors de referència** 
 
@@ -892,7 +862,6 @@ Incorporem un quadre‐resum que va ser elaborat en el Pla d’usos de Can Rahul
 
 <!-- pàgina 36 -->
 
-Pàg. 35 
 
 iii) Adults iv) Gent Gran 
 
@@ -900,7 +869,6 @@ v) Intergeneracional
 
 <!-- pàgina 37 -->
 
-Pàg. 36 
 
 ###### **Taula 12: Mapa d'entitats culturals del municipi** 
 
@@ -932,7 +900,6 @@ Font: Centre Cultural Can Rahull. Pla d’usos. Elaboració pròpia a partir de 
 
 <!-- pàgina 38 -->
 
-Pàg. 37 
 
 La classificació de les dades del quadre d’acord amb les dues variables ens permeten fer els següents **gràfics‐resum** : 
 
@@ -950,7 +917,6 @@ Tot seguit, presentem un llistat actualitzat amb totes les entitats culturals de
 
 <!-- pàgina 39 -->
 
-Pàg. 38 
 
 ###### **TAULA 12: Quadre resum entitats culturals SMdP 2014.** 
 
@@ -964,7 +930,6 @@ Pàg. 38
 
 <!-- pàgina 40 -->
 
-Pàg. 39 
 
 #### **ARTS ESCÈNIQUES** 
 
@@ -976,7 +941,6 @@ Pàg. 39
 
 <!-- pàgina 41 -->
 
-Pàg. 40 
 
 #### **ARTS VISUALS I PLÀSTIQUES** 
 
@@ -987,7 +951,6 @@ Pàg. 40
 
 <!-- pàgina 42 -->
 
-Pàg. 41 
 
 #### **PENSAMENT** 
 
@@ -998,7 +961,6 @@ Pàg. 41
 
 <!-- pàgina 43 -->
 
-Pàg. 42 
 
 ||||**ALTRES C**|**ULTURES**||||
 |---|---|---|---|---|---|---|---|
@@ -1012,7 +974,6 @@ _Font: Informació de l’Àrea de Cultura de l’Ajuntament de SMdP 2014_
 
 <!-- pàgina 44 -->
 
-Pàg. 43 
 
 ###### **2.2.1.2. Entitats no culturals promotores de pràctiques culturals** 
 
@@ -1040,7 +1001,6 @@ Pàg. 43
 
 <!-- pàgina 45 -->
 
-Pàg. 44 
 
 ###### **TAULA 13: Quadre resum entitats no culturals que promouen accions culturals a SMdP 2014.** 
 
@@ -1052,7 +1012,6 @@ Pàg. 44
 
 <!-- pàgina 46 -->
 
-Pàg. 45 
 
 |**AEIG Bernat**<br>**Perpunter**|Nens inscrits<br>60 Adults12|Joves del poble<br>i pobles del<br>voltant (pels<br>vols dels 25<br>anys o menys)|Oferir un<br>Agrupament<br>d'escoltes amb<br>educació en valors|Scoutball per Festa Major,<br>sorteigs,Sant Jordi, Sopar d'estiu|Activitats<br>internes,<br>cada<br>dissabte.<br>Obertes al<br>públic entre<br>3‐5 l'any|nens entre 6 i 12<br>anys|Quotes inscrits,<br>subvenció<br>municipal,<br>Subvenció<br>Generalitat,<br>Col∙laboració<br>econòmica<br>Ajuntament|
 |---|---|---|---|---|---|---|---|
@@ -1062,7 +1021,6 @@ Pàg. 45
 
 <!-- pàgina 47 -->
 
-Pàg. 46 
 
 |**L'Esplai de la**<br>**Gent Gran**|Junta de 8<br>persones +<br>socis|Gent gran de<br>Palau|Gestionar i<br>generar activitats<br>de dinamització de<br>L'Esplai de la Gent<br>Gran|Cursos i tallers / excursions /<br>Trobada Puntaires/ concerts /<br>espectacles/ Festes/ Concurs de<br>flors /|Activitats<br>internes<br>moltes:<br>cursos i<br>tallers,<br>excursions,<br>etc<br>Activitats<br>rellevants:<br>10 ‐12 a<br>l'any|Socis i Gent Gran<br>de Palau|Quotes socis,<br>subvenció<br>cultura,<br>col∙laboració<br>econòmica de<br>l'Ajuntament|
 |---|---|---|---|---|---|---|---|
@@ -1070,7 +1028,6 @@ Pàg. 46
 
 <!-- pàgina 48 -->
 
-Pàg. 47 
 
 |**Arran Baix**<br>**Montseny**|15‐20 aprox.|Joves<br>d'esquerres de<br>Palau i rodalies<br>agrupats sota<br>el lema:<br>Independentis<br>me, socialisme<br>i femenisme|Difondre la seva<br>ideologia, de<br>vegades<br>mitjançant actes<br>culturals|Activitats festives i reivindicatives.|2‐3 any|Joves del Baix<br>Montseny|Participació a<br>Barrakes,<br>Recaptació de la<br>barra del BATEC.|
 |---|---|---|---|---|---|---|---|
@@ -1082,7 +1039,6 @@ _Font: Informació de l’Àrea de Cultura de l’Ajuntament de SMdP 2014_
 
 <!-- pàgina 49 -->
 
-Pàg. 48 
 
 ###### **2.2.1.3. Col∙lectius, grups i promotors sense personalitat jurídica** 
 
@@ -1106,7 +1062,6 @@ Pàg. 48
 
 <!-- pàgina 50 -->
 
-Pàg. 49 
 
 ###### **TAULA 14: Quadre resum col∙lectius promotors culturals SMdP 2014** 
 
@@ -1123,7 +1078,6 @@ _Font: Informació de l’Àrea de Cultura de l’Ajuntament de SMdP 2014_
 
 <!-- pàgina 51 -->
 
-Pàg. 50 
 
 ###### **2.2.2. Les pràctiques culturals** 
 
@@ -1173,7 +1127,6 @@ Pàg. 50
 
 <!-- pàgina 52 -->
 
-Pàg. 51 
 
 ###### **2.2.3. Les infraestructures culturals** 
 
@@ -1201,7 +1154,6 @@ Pàg. 51
 
 <!-- pàgina 53 -->
 
-Pàg. 52 
 
 ###### **b. Indicadors de referència** 
 
@@ -1248,7 +1200,6 @@ _** En altres activitats, s’inclouen activitats com concursos (3), premis (1),
 
 <!-- pàgina 54 -->
 
-Pàg. 53 
 
 ###### **GRÀFIC 10: Comparativa de la població del municipi i de la població amb carnet de biblioteca per franjes d’edat.** 
 
@@ -1285,7 +1236,6 @@ _Font: Gerència de Serveis de Biblioteques de la  Diputació de Barcelona._
 
 <!-- pàgina 55 -->
 
-Pàg. 54 
 
 ###### **TAULA 18. Evolució d’algunes dades de la biblioteca 2009‐2013** 
 
@@ -1316,7 +1266,6 @@ Destaca especialment l’increment notable de visites (en cinc anys ha ha hagut 
 
 <!-- pàgina 56 -->
 
-Pàg. 55 
 
 ###### **c. Consideracions** 
 
@@ -1328,7 +1277,6 @@ Per altra banda, afirma que la manca de personal els impedeix d’ampliar les ac
 
 <!-- pàgina 57 -->
 
-Pàg. 56 
 
 ###### **2.2.3.2. Can Rahull** 
 
@@ -1377,7 +1325,6 @@ _Font: Informació de l’Àrea de Cultura de l’Ajuntament de SMdP 2014_
 
 <!-- pàgina 58 -->
 
-Pàg. 57 
 
 ###### **2.2.3.3. Infraestructures complementàries** 
 
@@ -1419,7 +1366,6 @@ Pàg. 57
 
 <!-- pàgina 59 -->
 
-Pàg. 58 
 
 - Compta amb un escenari de 43,85m2, camerinos, sala 1 de 12,5m2, sala 2 de 38,50m2, sala 3 de 54,45m2, lavabos, cuina, magatzem i diversos accessos. Un total de 295,25m2 a la planta baixa. A més, compta amb una primera planta on hi ha una oficina de 28m2. En total la Masia té 323,25m2 d’interior. 
 
@@ -1451,7 +1397,6 @@ Pàg. 58
 
 <!-- pàgina 60 -->
 
-Pàg. 59 
 
 nombre fins un total de 7 sortides d’emergència. Retirada de teles i cortinatges i canvi d’enllumenat de sala. Construcció de lavabos i magatzem a la planta baixa. Decoració de l’espai amb l’objectiu de donar‐li més caliu i un major caràcter d’espai cultural. 
 
@@ -1473,7 +1418,6 @@ nombre fins un total de 7 sortides d’emergència. Retirada de teles i cortinat
 
 <!-- pàgina 61 -->
 
-Pàg. 60 
 
 ##### **2.3. L’acció del govern local** 
 
@@ -1497,7 +1441,6 @@ Pàg. 60
 
 <!-- pàgina 62 -->
 
-Pàg. 61 
 
 - Necessitat de millorar els mecanismes de gestió de la Cultura: indicadors, memòries, comunicació cultural,… 
 
@@ -1525,7 +1468,6 @@ Pàg. 61
 
 <!-- pàgina 63 -->
 
-Pàg. 62 
 
 ###### **2.3.2.2. Indicadors de referència** 
 
@@ -1572,7 +1514,6 @@ _Nota: A partir de l’any 2010, els capítol 451 de despeses culturals passen a
 
 <!-- pàgina 64 -->
 
-Pàg. 63 
 
 ###### **Taula 17: Pressupostos municipals de cultura. Comparativa (2009‐2012).** 
 
@@ -1651,13 +1592,11 @@ Font: Elaboració del CERC a partir de les dades del SIEM (Àrea de Promoció Ec
 
 <!-- pàgina 65 -->
 
-Pàg. 64 
 
 ## **3. Diagnosi**
 
 <!-- pàgina 66 -->
 
-Pàg. 65 
 
 En l’anàlisi del sistema cultural del municipi s’apunten **factors** favorables i desfavorables derivats dels indicadors quantitatius o de percepcions qualitatives que incideixen d’una manera o altra en el sistema cultural local. 
 
@@ -1673,7 +1612,6 @@ A partir de l’anàlisi proposem una síntesi diagnòstica estructurada a parti
 
 <!-- pàgina 67 -->
 
-Pàg. 66 
 
 ##### **3.1. La comunitat territorial** 
 
@@ -1681,7 +1619,6 @@ Pàg. 66
 
 <!-- pàgina 68 -->
 
-Pàg. 67 
 
 ###### **3.1.2. Consideracions** 
 
@@ -1697,7 +1634,6 @@ No hi ha conflicte social ni factors rellevants en l’àmbit laboral respecte a
 
 <!-- pàgina 69 -->
 
-Pàg. 68 
 
 ##### **3.2. Les infraestructures** 
 
@@ -1712,7 +1648,6 @@ En el moment actual **no hi ha dèficit d’infraestructures culturals** a Santa
 
 <!-- pàgina 70 -->
 
-Pàg. 69 
 
 A banda de les infraestructures bàsiques també es disposa d’infraestructures complementàries que faciliten la gènesi d’algunes iniciatives en nuclis dispersos. 
 
@@ -1726,7 +1661,6 @@ En el moment actual hi ha les infraestructures bàsiques però hi ha un dèficit
 
 <!-- pàgina 71 -->
 
-Pàg. 70 
 
 ##### **3.3. Els agents** 
 
@@ -1734,7 +1668,6 @@ Pàg. 70
 
 <!-- pàgina 72 -->
 
-Pàg. 71 
 
 ###### **3.3.2. Consideracions** 
 
@@ -1746,7 +1679,6 @@ Les polítiques de foment de l’acció cultural desenvolupades pels diferents g
 
 <!-- pàgina 73 -->
 
-Pàg. 72 
 
 ##### **3.4. L’acció cultural de l’Ajuntament** 
 
@@ -1759,7 +1691,6 @@ Pàg. 72
 
 <!-- pàgina 74 -->
 
-Pàg. 73 
 
 dedicats a la cultura per sota dels estàndards<sup>4</sup> fins fa poc temps perquè els darrers anys la majoria de municipis els han retallat i a Santa Maria s’han mantingut estables. 
 
@@ -1775,13 +1706,11 @@ La política cultural ha tingut dues línies d’acció:
 
 <!-- pàgina 75 -->
 
-Pàg. 74 
 
 ## **4. Pla d’acció**
 
 <!-- pàgina 76 -->
 
-Pàg. 75 
 
 ##### **4.1. Consideracions prèvies** 
 
@@ -1797,7 +1726,6 @@ Les línies estratègiques i mesures que es proposen més endavant es basen en l
 
 <!-- pàgina 77 -->
 
-Pàg. 76 
 
 ##### **4.2. Línies estratègiques** 
 
@@ -1805,7 +1733,6 @@ La síntesi diagnòstica ens ha permès identificar els **reptes i prioritats** 
 
 <!-- pàgina 78 -->
 
-Pàg. 77 
 
 **1. Desenvolupament de la comunitat territorial.** 
 
@@ -1829,7 +1756,6 @@ Pàg. 77
 
 <!-- pàgina 79 -->
 
-Pàg. 78 
 
 ##### **4.3. Proposta d’accions i mesures** 
 
@@ -1853,7 +1779,6 @@ Tenen, això sí, la validesa que han estat **proposades des de la pròpia reali
 
 <!-- pàgina 80 -->
 
-Pàg. 79 
 
 - 1) Promoure que es desenvolupi una “ **wikipèdia** ” de Santa Maria de Palautordera que faciliti el coneixement del capital humà i cultural de la realitat actual del municipi i que contingui una perspectiva històrica. Aquest treball es podria fer conjuntament amb la comunitat educativa ja que pot esdevenir enriquidor per als estudiants. 
 
@@ -1867,7 +1792,6 @@ Pàg. 79
 
 <!-- pàgina 81 -->
 
-Pàg. 80 
 
 - **b. Promoure pràctiques culturals transversals que afavoreixin les relacions entre generacions, grups socials i barris, reforçant els vincles de cooperació amb els altres municipis de l’entorn, especialment amb els del corredor de la Tordera.** 
 
@@ -1887,7 +1811,6 @@ Pàg. 80
 
 <!-- pàgina 82 -->
 
-Pàg. 81 
 
 ###### **4.3.2. Foment de les iniciatives culturals dels agents locals** 
 
@@ -1911,7 +1834,6 @@ Pàg. 81
 
 <!-- pàgina 83 -->
 
-Pàg. 82 
 
    - 20) Recuperar les **festes de Cap d’any i St Joan** . 
 
@@ -1935,7 +1857,6 @@ Pàg. 82
 
 <!-- pàgina 84 -->
 
-Pàg. 83 
 
 ###### **4.3.3. Creació i desenvolupament de públics** 
 
@@ -1955,7 +1876,6 @@ Pàg. 83
 
 <!-- pàgina 85 -->
 
-Pàg. 84 
 
 - 32) Promoure que els **mitjans de comunicació d’àmbit local** incloguin continguts per donar a conèixer els agents culturals del municipi i les iniciatives que promouen. 
 
@@ -1979,7 +1899,6 @@ Pàg. 84
 
 <!-- pàgina 86 -->
 
-Pàg. 85 
 
    - 38) Optimitzar l'ús dels **espais de magatzem** de recursos culturals existents al municipi, com els armaris de Can Rahull i la Nau de Cultura. 
 
@@ -1993,7 +1912,6 @@ Pàg. 85
 
 <!-- pàgina 87 -->
 
-Pàg. 86 
 
 ###### **4.3.5. Centralitat de la política cultural** 
 
@@ -2015,7 +1933,6 @@ Pàg. 86
 
 <!-- pàgina 88 -->
 
-Pàg. 87 
 
 - **c. Establir un percentatge mínim del pressupost municipal destinat a l’acció cultural.** 
 
@@ -2027,7 +1944,6 @@ Pàg. 87
 
 <!-- pàgina 89 -->
 
-Pàg. 88 
 
 ##### **4.4. Proposta de 10 mesures a implementar en una primera fase** 
 
@@ -2049,7 +1965,6 @@ Considerem que caldria posar en marxa, tan aviat com fos possible, les següents
 
 <!-- pàgina 90 -->
 
-Pàg. 89 
 
 - v. **Realitzar un mapa d’infraestructures culturals del corredor de la Tordera** i, també, establir els mecanismes que permetin un treball en xarxa d’aquestes infraestructures culturals a partir de la **singularitat i especialització funcional** de cadascuna per tal que, en el seu conjunt, puguin ubicar adequadament totes les iniciatives promogudes pels agents culturals. 
 
@@ -2067,13 +1982,11 @@ Pàg. 89
 
 <!-- pàgina 91 -->
 
-Pàg. 90 
 
 ## **5. Annexos**
 
 <!-- pàgina 92 -->
 
-Pàg. 91 
 
 ##### **5.1. Crèdits** 
 
@@ -2109,7 +2022,6 @@ CERC: Xavier Coca, coordinació i gestió.
 
 <!-- pàgina 93 -->
 
-Pàg. 92 
 
 Han participat també en el procés d’elaboració els membres dels grups de treball i grup de contrast que s’indiquen a continuació. 
 
@@ -2163,7 +2075,6 @@ Objecte de debat: Redefinir el model de suport a les pràctiques dels agents cul
 
 <!-- pàgina 94 -->
 
-Pàg. 93 
 
 - David Delgado , 1, 2 3 Teatre (grup contrast) 
 
@@ -2227,7 +2138,6 @@ Objecte de debat: Potenciar el sentiment de comunitat territorial i el valor soc
 
 <!-- pàgina 95 -->
 
-Pàg. 94 
 
 - Pilar Simoni, interessada 
 
@@ -2263,7 +2173,6 @@ Objecte de debat: Potenciar el sentiment de comunitat territorial i el valor soc
 
 <!-- pàgina 96 -->
 
-Pàg. 95 
 
 ##### **5.3. Grup d’elaboració i coordinació** 
 
@@ -2287,7 +2196,6 @@ El CERC va fer una **primera aportació d’indicadors** i Paula Vallejo la va c
 
 <!-- pàgina 97 -->
 
-Pàg. 96 
 
 ##### **5.4. Grup de contrast** 
 
@@ -2299,19 +2207,16 @@ A continuació reproduïm els diagrames de síntesi de les aportacions fetes pel
 
 <!-- pàgina 98 -->
 
-Pàg. 97 
 
 ###### **Sessió de treball del Grup de Contrast 1: 17/06/2014 (19:00 h)**
 
 <!-- pàgina 99 -->
 
-Pàg. 98 
 
 ###### **Sessió de treball del Grup de Contrast 2: 19/06/2014 (19:00 h)**
 
 <!-- pàgina 100 -->
 
-Pàg. 99 
 
 ##### **5.5. Grups de treball** 
 
@@ -2345,7 +2250,6 @@ Pàg. 99
 
 <!-- pàgina 101 -->
 
-Pàg. 100 
 
    - Creació d’un **centre cívic** /ateneu/casal... un punt de trobada físic obert a tothom que pugui donar lloc a relacions, activitats, etc. 
 
@@ -2380,7 +2284,6 @@ Pàg. 100
 
 <!-- pàgina 102 -->
 
-Pàg. 101 
 
 ###### **PROPOSTES** 
 
@@ -2418,7 +2321,6 @@ Pàg. 101
 
 <!-- pàgina 103 -->
 
-Pàg. 102 
 
 - Fer una reunió de valoració a final de temporada dels actes programats. 
 
@@ -2460,7 +2362,6 @@ Pàg. 102
 
 <!-- pàgina 104 -->
 
-Pàg. 103 
 
 - **b. Incrementar el valor social de la cultura.** 
 
@@ -2488,7 +2389,6 @@ Pàg. 103
 
 <!-- pàgina 105 -->
 
-Pàg. 104 
 
 ##### **5.6. Reunió amb el sector de l’ensenyament** 
 
@@ -2522,7 +2422,6 @@ Valoracions del rendiment escolar dels alumnes de SMdP tenint en compte les esta
 
 <!-- pàgina 106 -->
 
-Pàg. 105 
 
 |superior||||
 |---|---|---|---|
@@ -2555,7 +2454,6 @@ _Font: Elaboració del CERC a partir de dades de l'IDESCAT (Institut d'Estadíst
 
 <!-- pàgina 107 -->
 
-Pàg. 106 
 
 **TAULA 2: Percentatge de població de 16 anys i més titulada en estudis postobligatoris. Municipis Vallès Oriental.** 
 
@@ -2566,7 +2464,6 @@ _Nivell d’instrucció de la població._
 
 <!-- pàgina 108 -->
 
-Pàg. 107 
 
 **TAULA 3: Població de 16 anys i més segons nivell d’instrucció (graus). SMdP. Any 2011.** 
 
@@ -2594,7 +2491,6 @@ Les assistents aporten la següent informació qualitativa pel que fa als nivell
 
 <!-- pàgina 109 -->
 
-Pàg. 108 
 
 - A l’Escola del Pont Trencat hi ha un perfil molt homogeni d’alumnes: castellanoparlants, amb un nivell generalment baix (excepte matemàtiques). 
 
@@ -2624,7 +2520,6 @@ Les assistents concorden amb potenciar el treball comú entre els municipis del 
 
 <!-- pàgina 110 -->
 
-Pàg. 109 
 
 transport). A més a més molts cursos aconsegueixen fer viatges culturals (Londres, París, Florència...). A banda, també celebren les festes tradicionals amb tots els alumnes de l’escola, per tal que es relacionin entre ells en un ambient més informal; s’organitzen xerrades obertes a tothom; i s’edita la revista ‘Treure Punta’, elaborada pels alumnes, que es reparteix per St Jordi a la Plaça de la Vila. 
 
@@ -2644,7 +2539,6 @@ transport). A més a més molts cursos aconsegueixen fer viatges culturals (Lond
 
 <!-- pàgina 111 -->
 
-Pàg. 110 
 
 #### **Guia d'entitats del Departament de Justícia de la Generalitat de Catalunya.**<sup>6</sup> 
 
@@ -2696,7 +2590,6 @@ SANT ESTEVE DE PALAUTORDERA
 
 <!-- pàgina 112 -->
 
-Pàg. 111 
 
 ASSOCIACIÓ MODELISTA FERROVIÀRIA BAIX MONTSENY 
 

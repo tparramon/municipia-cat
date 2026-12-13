@@ -57,7 +57,6 @@ pág. 1
 |**VALORACIÓ**|420,70€|||||
 
 
-pág. 2
 
 <!-- pàgina 3 -->
 
@@ -88,7 +87,6 @@ Antigament havia estat un mont comunal, que va ser desafectat l’any 1972 per c
 
 **<mark>VALORACIÓ</mark>** <mark>9.026,18€</mark> 
 
-pág. 3
 
 <!-- pàgina 4 -->
 
@@ -118,7 +116,6 @@ S’ha d’entendre com a comunal per acord de ple de 10/05/1980 transcrita l’
 |---|---|
 
 
-pág. 4
 
 <!-- pàgina 5 -->
 
@@ -142,7 +139,6 @@ pág. 4
 |**VALORACIÓ**|41.950,64|€|
 
 
-pág. 5
 
 <!-- pàgina 6 -->
 
@@ -172,7 +168,6 @@ pág. 5
 |---|
 
 
-pág. 6
 
 <!-- pàgina 7 -->
 
@@ -199,7 +194,6 @@ pág. 6
 |**VALORACIÓ**|23.018,76€|
 
 
-pág. 7
 
 <!-- pàgina 8 -->
 
@@ -226,7 +220,6 @@ pág. 7
 |**VALORACIÓ**||
 
 
-pág. 8
 
 <!-- pàgina 9 -->
 
@@ -242,7 +235,6 @@ pág. 8
 |Comentaris||Antiga fitxa nº 50||
 
 
-pág. 9
 
 <!-- pàgina 10 -->
 
@@ -258,7 +250,6 @@ pág. 9
 |Comentaris||Antiga fitxa nº 51|||
 
 
-pág. 10
 
 <!-- pàgina 11 -->
 
@@ -275,7 +266,6 @@ pág. 10
 |**Nota**||Al ser una cessió a precari en<br>l’Ajuntamentpot sol·licitar la|qualsevol<br>reversió|moment|
 
 
-pág. 11
 
 <!-- pàgina 12 -->
 
@@ -292,7 +282,6 @@ pág. 11
 |**Nota**||Al ser una cessió a precari en qualsevol<br>l’Ajuntamentpot sol·licitar la reversió|moment|
 
 
-pág. 12
 
 <!-- pàgina 13 -->
 
@@ -315,7 +304,6 @@ pág. 12
 |**VALORACIÓ**|1.202,02€|||||
 
 
-pág. 13
 
 <!-- pàgina 14 -->
 
@@ -339,7 +327,6 @@ pág. 13
 |**VALORACIÓ**|1.202,02€|||||
 
 
-pág. 14
 
 <!-- pàgina 15 -->
 
@@ -362,7 +349,6 @@ pág. 14
 |Ple de 3/12/19<br>Ple 8/06/1997<br>**VALORACIÓ**|83 s’acordà<br>s’acordà co<br>90,15€|comprar la ca<br>mprar terrenys|sa i terres anomenat<br>i casa anomenats el|s els Forats<br>s Forats a Re|mei Ballarà Plana|
 
 
-pág. 15
 
 <!-- pàgina 16 -->
 
@@ -388,7 +374,6 @@ pág. 15
 |**VALORACIÓ**|901,51€|
 
 
-pág. 16
 
 <!-- pàgina 17 -->
 
@@ -411,7 +396,6 @@ pág. 16
 |**VALORACIÓ**|9.015,18|€||||
 
 
-pág. 17
 
 <!-- pàgina 18 -->
 
@@ -433,7 +417,6 @@ pág. 17
 |**VALORACIÓ**|32,24 €||||
 
 
-pág. 18
 
 <!-- pàgina 19 -->
 
@@ -455,7 +438,6 @@ pág. 18
 |**VALORACIÓ**|345.304,|20€||||
 
 
-pág. 19
 
 <!-- pàgina 20 -->
 
@@ -492,7 +474,6 @@ Nord i Est amb terrenys de casa Tetus de Mercè Fornell, Sud i Oest amb carreter
 
 Descripció: El recinte de l’Ajuntament està format per diferents locals 
 
-pág. 20
 
 <!-- pàgina 21 -->
 
@@ -508,7 +489,6 @@ pág. 20
 |2ª planta|10,89 m2|Dispensari<br>mèdic|Antiga Fitxa nº18||
 
 
-pág. 21
 
 <!-- pàgina 22 -->
 
@@ -537,7 +517,6 @@ pág. 21
 |**VALORA**|**CIÓ**<br>3.882,61€||
 
 
-pág. 22
 
 <!-- pàgina 23 -->
 
@@ -569,7 +548,6 @@ pág. 22
 |**VALORACIÓ**<br>1|2.801,06||
 
 
-pág. 23
 
 <!-- pàgina 24 -->
 
@@ -603,7 +581,6 @@ pág. 23
 |**VALORACIÓ**<br>8|7.570,13€||
 
 
-pág. 24
 
 <!-- pàgina 25 -->
 
@@ -617,7 +594,6 @@ pág. 24
 |1º<br>planta|12.24|Local<br>Club<br>esquí<br>la<br>coma|Cedit a precari al<br>Club<br>esquí<br>la<br>Coma||
 
 
-pág. 25
 
 <!-- pàgina 26 -->
 
@@ -628,7 +604,6 @@ pág. 25
 |planta||joventud|2009|
 
 
-pág. 26
 
 <!-- pàgina 27 -->
 
@@ -655,7 +630,6 @@ pág. 26
 |**VALORACIÓ**|12.000,00€|
 
 
-pág. 27
 
 <!-- pàgina 28 -->
 
@@ -682,7 +656,6 @@ Està compost de dos blocs de 20 nínxols cadascun. Total 4 nínxols
 <!-- Start of picture text -->
 VALORACIÓ   266.217,60€<br><!-- End of picture text -->
 
-pág. 28
 
 <!-- pàgina 29 -->
 
@@ -706,7 +679,6 @@ pág. 28
 <!-- Start of picture text -->
 Està compost de  152 nínxols i 7 tombes<br>VALORACIÓ 415.965,00€<br><!-- End of picture text -->
 
-pág. 29
 
 <!-- pàgina 30 -->
 
@@ -739,7 +711,6 @@ pág. 29
 ||1|Honor   7A negre stand.|139,39|10/10/2018||
 
 
-pág. 30
 
 <!-- pàgina 31 -->
 
@@ -756,7 +727,6 @@ pág. 30
 ||1|Ordinador TAY E7300 4GB 500 VB i<br>monitor ACER x193HQB 18.5”|546,55|27/11/08|
 
 
-pág. 31
 
 <!-- pàgina 32 -->
 
@@ -769,7 +739,6 @@ pág. 31
 ||1|Caldera de biomassa , fancoils i<br>radiadors model LP 30Kw pellet<br>automàtica|30.000,00|22/11/2013|
 
 
-pág. 32
 
 <!-- pàgina 33 -->
 
@@ -783,7 +752,6 @@ pág. 32
 ||2|SAI TACTIL Ellipsa pro -650-<br>220 V Ac-1||261,94|23/04/2014|
 
 
-pág. 33
 
 <!-- pàgina 34 -->
 
@@ -801,7 +769,6 @@ pág. 33
 |**Escombradora**|10.277,60|18/05/2010||
 
 
-pág. 34
 
 <!-- pàgina 35 -->
 
@@ -843,7 +810,6 @@ pág. 34
 |||Aluminitizat/Melam.Blanca|||
 
 
-pág. 35
 
 <!-- pàgina 36 -->
 
@@ -873,7 +839,6 @@ pág. 35
 ||1|Revister mural 800x150x1048|378,10|09/09/05|
 
 
-pág. 36
 
 <!-- pàgina 37 -->
 
@@ -898,7 +863,6 @@ pág. 36
 ||105|Estanteries de ferro|300|08/10/08|
 
 
-pág. 37
 
 <!-- pàgina 38 -->
 
@@ -940,7 +904,6 @@ pág. 37
 ||1|Netejador fons piscina automàtic vòrtex<br>Rv5500 Pro 96898990|1222,31|13/07/2018|
 
 
-pág. 38
 
 <!-- pàgina 39 -->
 
@@ -955,14 +918,12 @@ pág. 38
 ||1|futbolin|||
 
 
-pág. 39
 
 <!-- pàgina 40 -->
 
 <!-- Start of picture text -->
 NOM Mobiliari esportiu Nº       3301 04-2<br>ICAL 2380<br>CATEGORIA Servei públic – mobles ÚS Servei públic<br>Codi Quant. Nom situació Valoració comentaris<br>1 Kit cronometre racetime 3932,00€ 13/03/08<br>Balla protectora curses  Estació  29.851,68€ 25/01/08<br>esquí  esquí<br>1 Arc inflable Estació  1125,20€ 04/01/10<br>esquí<br><!-- End of picture text -->
 
-pág. 40
 
 <!-- pàgina 41 -->
 
@@ -977,35 +938,30 @@ pág. 40
 ||1|Espai lúdic i de salut|Font<br>Esquerrana|11.841,06<br>Subvencionat<br>Diputació<br>Lleida|2013|
 
 
-pág. 41
 
 <!-- pàgina 42 -->
 
 <!-- Start of picture text -->
 NOM Papereres Nº 3301 07-1<br>ICAL 2380<br>CATEGORIA Servei públic- mobles ÚS Mobiliari urbà<br>Descripció Paperera model Salou<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 3 1<br>Valoració 100€/ unitat<br>Descripció Paperera model taronja metàl·lica<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 4<br>Valoració 10€ /unitat<br>Descripció Paperera model Cardener<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 3<br>Valoració 125€ /unitat<br><!-- End of picture text -->
 
-pág. 42
 
 <!-- pàgina 43 -->
 
 <!-- Start of picture text -->
 NOM Enllumenat públic Nº 3301 07-2<br>ICAL 2380<br>CATEGORIA Servei públic - mobles ÚS Mobiliari urbà<br>Descripció Pantalla fluorescent model CAOPSA<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 20 4<br>Any col·locació 2004 2004<br>Valoració 900€/unitat<br>Descripció Model Salvi Ochocentista  - Vapor de soci Alta Pressió 150W<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 34<br>Any Col·locació 2007<br>Valoració 900€ /unitat<br>Descripció Model ochocentista- baix consum<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 52<br>Valoració 500€/unitat<br><!-- End of picture text -->
 
-pág. 43
 
 <!-- pàgina 44 -->
 
 <!-- Start of picture text -->
 Descripció Vapor de mercuri 125 W<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 7<br>Valoració 100€/ unitat<br>Descripció LED 30W<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 70<br>Valoració 600€/ unitat<br>Descripció Vapor de  mercuri de 125W<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 10<br><!-- End of picture text -->
 
-pág. 44
 
 <!-- pàgina 45 -->
 
 <!-- Start of picture text -->
 Valoració 300€/ unitat<br>Descripció Vapor de mercuri 125 W<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 171<br>Valoració 200€/ unitat<br>Descripció<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 130<br>Valoració 200€/unitat<br>Descripció Vapor de mercuri 125 W<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 10<br>Valoració 200€/unitat<br><!-- End of picture text -->
 
-pág. 45
 
 <!-- pàgina 46 -->
 
@@ -1020,7 +976,6 @@ Descripció Ledway road 400Kº Potencia lluminica 37W<br>Situació La Coma La Pe
 |**Valoració**|927,45€/unitat|||
 
 
-pág. 46
 
 <!-- pàgina 47 -->
 
@@ -1037,49 +992,42 @@ pág. 46
 |**Valoració**|927,45€/unitat|||
 
 
-pág. 47
 
 <!-- pàgina 48 -->
 
 <!-- Start of picture text -->
 NOM Jardineres Nº 3301 07-3<br>ICAL 2380<br>CATEGORIA Servei públic-mobles ÚS Mobiliari urbà<br>Descripció Artesana  tipus picnic<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 1 6<br>Valoració 100€ /unitat<br>Descripció Carro artesanal<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 10<br>Valoració 200€/ unitat<br>Descripció Artesana<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 2<br>Valoració 20€ / unitat<br><!-- End of picture text -->
 
-pág. 48
 
 <!-- pàgina 49 -->
 
 <!-- Start of picture text -->
 Descripció Artesana per barana<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 5<br>Valoració 50€/ unitat<br>Descripció Artesana amb peu<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 5<br>Valoració  50€ / unitat<br><!-- End of picture text -->
 
-pág. 49
 
 <!-- pàgina 50 -->
 
 <!-- Start of picture text -->
 NOM bancs Nº 3301 07-4<br>ICAL 2380<br>CATEGORIA Servei públic mobles ÚS Mobiliari urbà<br>Model Artesa<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 7 5<br>Valoració 100€ /unitat<br>Model Mora<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 3 4<br>Valoració 212€/ unitat<br>Model Barcino (Benito)<br>Material: peus de fundació dúctil, i fusta tropical de 40 x35<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 9<br>Valoració 300€<br><!-- End of picture text -->
 
-pág. 50
 
 <!-- pàgina 51 -->
 
 <!-- Start of picture text -->
 Model Rollizos<br>Material: fusta tractada<br>Situació La Coma La Pedra Port del Comte<br>Quantitat 1<br>Valoració 350€<br><!-- End of picture text -->
 
-pág. 51
 
 <!-- pàgina 52 -->
 
 <!-- Start of picture text -->
 NOM barbacoes Nº 3301 07-5<br>ICAL 2380<br>CATEGORIA Servei públic- mobles ÚS Mobiliari urbà<br>Model Artesana<br>Situació Fonts del Cardener<br>Quantitat 16<br>Valoració 300€/ unitat<br><!-- End of picture text -->
 
-pág. 52
 
 <!-- pàgina 53 -->
 
 <!-- Start of picture text -->
 NOM Taules pícnic Nº 3301 07-6<br>ICAL 2380<br>CATEGORIA Servei públic-mobles ÚS Mobiliari urbà<br>Model Artesa<br>Situació Fonts del cardener  Font Puda<br>Quantitat 20 1<br>Valoració 250€/ unitat 350€/ unitat3<br><!-- End of picture text -->
 
-pág. 53
 
 <!-- pàgina 54 -->
 
@@ -1101,7 +1049,6 @@ pág. 53
 |**Total**|**9**||**43.549,53€**|
 
 
-pág. 54
 
 <!-- pàgina 55 -->
 
@@ -1113,7 +1060,6 @@ pág. 54
 ||1|Caseta turisme|Estació<br>Esquí port<br>del comte|19.050|09/12/2008|
 
 
-pág. 55
 
 <!-- pàgina 56 -->
 
@@ -1128,7 +1074,6 @@ pág. 55
 ||1|Desfibril·lador Lifepak 100|Dispensari<br>port del<br>comte|2.298€|09/04/2012|
 
 
-pág. 56
 
 <!-- pàgina 57 -->
 
@@ -1145,7 +1090,6 @@ pág. 56
 |Capde la Riba|De distribució|500 m3|1077|198|9|10.000€|
 
 
-pág. 57
 
 <!-- pàgina 58 -->
 
@@ -1162,7 +1106,6 @@ pág. 57
 |**Valoració**|14.106,22 €|||
 
 
-pág. 58
 
 <!-- pàgina 59 -->
 
@@ -1185,14 +1128,12 @@ pág. 58
 |Distribució|PVC|63 mm|500 m|
 
 
-pág. 59
 
 <!-- pàgina 60 -->
 
 <!-- Start of picture text -->
 Xarxa abastament aigua la Pedra<br>Descripció Funciona per gravetat de càrrega<br>Xarxa abastament aigua Port del Comte<br>Descripció Funciona per gravetat<br>Hi ha un contracte (25/07/2000) de concessió de servi públic a Guimaru, SL<br>per un període de 30 anys<br>Valoració  74.453,47€<br><!-- End of picture text -->
 
-pág. 60
 
 <!-- pàgina 61 -->
 
@@ -1207,7 +1148,6 @@ pág. 60
 |**Valoració**|27.452 x 74,48 x 0,6 x 0,3=368.032|,49€|
 
 
-pág. 61
 
 <!-- pàgina 62 -->
 
@@ -1235,14 +1175,12 @@ pág. 61
 |**VALORACIÓ**<br>40.040,00 €|||||
 
 
-pág. 62
 
 <!-- pàgina 63 -->
 
 <!-- Start of picture text -->
 NOM Font Puda Nº  1201 03-2<br>ICAL 2120<br>CATEGORIA Ús públic ÚS Parcs i jardins<br>Llibre Tom  Foli  Finca Inscripció<br>Dades registrals<br>Referencia Cadastral<br>Data adquisició<br>Títol adquisició<br>Drets  reals<br>Drets personals<br>DADES DESCRIPTIVES<br>Superfície<br>Límits<br>Comentaris Zona de pícnic, equipada amb taules, bancs<br>VALORACIÓ<br><!-- End of picture text -->
 
-pág. 63
 
 <!-- pàgina 64 -->
 
@@ -1265,14 +1203,12 @@ pág. 63
 |**VALORACIÓ**|33.168,60€||||
 
 
-pág. 64
 
 <!-- pàgina 65 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 65
 
 <!-- pàgina 66 -->
 
@@ -1296,14 +1232,12 @@ pág. 65
 |**VALORACIÓ**|15.109,20€||||
 
 
-pág. 66
 
 <!-- pàgina 67 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 67
 
 <!-- pàgina 68 -->
 
@@ -1326,14 +1260,12 @@ pág. 67
 |**VALORACIÓ**|30.022,5|0€||||
 
 
-pág. 68
 
 <!-- pàgina 69 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 69
 
 <!-- pàgina 70 -->
 
@@ -1356,14 +1288,12 @@ pág. 69
 |**VALORACIÓ**|13.296,4|0€||||
 
 
-pág. 70
 
 <!-- pàgina 71 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 71
 
 <!-- pàgina 72 -->
 
@@ -1389,14 +1319,12 @@ pág. 71
 |**VALORACIÓ**|64.972,25€|
 
 
-pág. 72
 
 <!-- pàgina 73 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 73
 
 <!-- pàgina 74 -->
 
@@ -1419,14 +1347,12 @@ pág. 73
 |**VALORACIÓ**|40.190.59€||
 
 
-pág. 74
 
 <!-- pàgina 75 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 75
 
 <!-- pàgina 76 -->
 
@@ -1455,14 +1381,12 @@ pág. 75
 
 **<mark>VALORACIÓ</mark>** <mark>14.155,53€</mark> 
 
-pág. 76
 
 <!-- pàgina 77 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 77
 
 <!-- pàgina 78 -->
 
@@ -1488,14 +1412,12 @@ pág. 77
 |**VALORACIÓ**|3.963,17€|
 
 
-pág. 78
 
 <!-- pàgina 79 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 79
 
 <!-- pàgina 80 -->
 
@@ -1521,14 +1443,12 @@ pág. 79
 |**VALORACIÓ**|67.335,51€|
 
 
-pág. 80
 
 <!-- pàgina 81 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 81
 
 <!-- pàgina 82 -->
 
@@ -1554,14 +1474,12 @@ pág. 81
 |**VALORACIÓ**|22.873,56€|
 
 
-pág. 82
 
 <!-- pàgina 83 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 83
 
 <!-- pàgina 84 -->
 
@@ -1588,14 +1506,12 @@ pág. 83
 
 # **<mark>VALORACIÓ</mark>** <mark>€</mark> 
 
-pág. 84
 
 <!-- pàgina 85 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 85
 
 <!-- pàgina 86 -->
 
@@ -1622,14 +1538,12 @@ pág. 85
 
 # **<mark>VALORACIÓ</mark>** <mark>€</mark> 
 
-pág. 86
 
 <!-- pàgina 87 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 87
 
 <!-- pàgina 88 -->
 
@@ -1652,7 +1566,6 @@ pág. 87
 |**VALORACIÓ**|€|||||
 
 
-pág. 88
 
 <!-- pàgina 89 -->
 
@@ -1660,7 +1573,6 @@ pág. 88
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
 
-pág. 89
 
 <!-- pàgina 90 -->
 
@@ -1686,14 +1598,12 @@ pág. 89
 |**VALORACIÓ**|268.499,47€|
 
 
-pág. 90
 
 <!-- pàgina 91 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 91
 
 <!-- pàgina 92 -->
 
@@ -1731,7 +1641,6 @@ pág. 91
 |1201 02-C24||Finca 10(UA-LC6)|43.166,40€|
 
 
-pág. 92
 
 <!-- pàgina 93 -->
 
@@ -1748,14 +1657,12 @@ pág. 92
 <!-- Start of picture text -->
 DADES DESCRIPTIVES<br>Nucli La Coma<br>Paviment pedra i formigó<br>Tipus peatonal<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>Punts de llum<br>VALORACIÓ 67,5 x 93,10 x 0,6 x 0,3 =1.131,16€<br><!-- End of picture text -->
 
-pág. 93
 
 <!-- pàgina 94 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 94
 
 <!-- pàgina 95 -->
 
@@ -1780,14 +1687,12 @@ pág. 94
 |**VALORACIÓ**<br>78 x 139,65 x 1|x 0,6= 6.535,62€||
 
 
-pág. 95
 
 <!-- pàgina 96 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 96
 
 <!-- pàgina 97 -->
 
@@ -1810,21 +1715,18 @@ pág. 96
 |**VALORACIÓ**|86 x 139,65 x 1|x 0,6= 7.205,94€|
 
 
-pág. 97
 
 <!-- pàgina 98 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 98
 
 <!-- pàgina 99 -->
 
 <!-- Start of picture text -->
 NOM Plaça del Toll Nº 1201 02- C7<br>ICAL 2120<br>CATEGORIA Ús públic – Vials ÚS Plaça<br>Mesures aproximades Coordenades UTM<br>Superfície (m2) 127 383489.23 – 4670277.16<br>DADES DESCRIPTIVES<br>Nucli La Coma<br>Paviment Formigó i grava<br>Tipus transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>Punts de llum 2 Baix consum<br>VALORACIÓ 127 x 139,65 x 0,6 x 0,3= 3.192,40 €<br><!-- End of picture text -->
 
-pág. 99
 
 <!-- pàgina 100 -->
 
@@ -1857,14 +1759,12 @@ pàg. 100
 <!-- Start of picture text -->
 DADES DESCRIPTIVES<br>Nucli La Coma<br>Paviment Asfalt<br>Tipus Transitable<br>Comentaris Antiga fitxa nº 49<br>Hi ha una fitxa annexa<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs 1 artesa<br>Papereres<br>Jardineres 1 Carro<br>Artesanal<br>2 Vapor de<br>Punts de llum  mercuri<br>125W<br>VALORACIÓ 479 x 139,65 x 0,8 x 0,3=16.054,16€<br><!-- End of picture text -->
 
-pág. 101
 
 <!-- pàgina 102 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 102
 
 <!-- pàgina 103 -->
 
@@ -1893,7 +1793,6 @@ Nota: Adquirida per a aparcament, davant les Escoles  d’EGB i la porció de te
 
 **<mark>VALORACIÓ</mark>** <mark>60,10€</mark> 
 
-pág. 103
 
 <!-- pàgina 104 -->
 
@@ -1919,14 +1818,12 @@ pág. 103
 |**VALORACIÓ**<br>546 x 93,10 x 0,|6 x 0,3= 9|.149,86€|
 
 
-pág. 104
 
 <!-- pàgina 105 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 105
 
 <!-- pàgina 106 -->
 
@@ -1941,14 +1838,12 @@ pág. 105
 <!-- Start of picture text -->
 DADES DESCRIPTIVES<br>Nucli La Coma<br>Paviment Llambordins<br>granitics<br>Tipus Transitable<br>Comentaris Antiga fitxa<br>nº 45<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs 4 Barcino<br>1 Salou<br>Papereres<br>Jardineres 2 Carro<br>artesanal<br>8 Baix<br>Punts de llum  consum<br>VALORACIÓ 418 x 139,65 x 1 x 0,6= 35.024,22€<br><!-- End of picture text -->
 
-pág. 106
 
 <!-- pàgina 107 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 107
 
 <!-- pàgina 108 -->
 
@@ -1976,14 +1871,12 @@ pág. 107
 |Punts de llum<br>**VALORACIÓ**|12<br>384 x 139,65 x|Baix consum<br>1 x 0,6 = 32.175,|36 €|
 
 
-pág. 108
 
 <!-- pàgina 109 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 109
 
 <!-- pàgina 110 -->
 
@@ -2007,14 +1900,12 @@ pág. 109
 |Punts de llum<br>2<br>**VALORACIÓ**<br>658 x 46,55 x 0,|Vapor de<br>mercuri<br>125W<br>6 x 0,3 = 5.513,38€||
 
 
-pág. 110
 
 <!-- pàgina 111 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 111
 
 <!-- pàgina 112 -->
 
@@ -2039,14 +1930,12 @@ pág. 111
 |Punts de llum<br>6<br>Baix consum<br>**VALORACIÓ**<br>111 x 139,65 x 1 x 0,6=10.850,8|0€|
 
 
-pág. 112
 
 <!-- pàgina 113 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 113
 
 <!-- pàgina 114 -->
 
@@ -2079,7 +1968,6 @@ pág. 113
 
 **<mark>VALORACIÓ</mark>** <mark>2585 x 139,65 x 1 x 0,6 = 216.597.15€</mark> 
 
-pág. 114
 
 <!-- pàgina 115 -->
 
@@ -2116,7 +2004,6 @@ Nota: Va ser adquirida per l’accés de la carretera al Poble de la Coma (part 
 
 **<mark>VALORACIÓ</mark>** <mark>75,12€</mark> 
 
-pág. 116
 
 <!-- pàgina 117 -->
 
@@ -2142,7 +2029,6 @@ pág. 116
 
 **<mark>VALORACIÓ</mark>** <mark>816,63€</mark> 
 
-pág. 117
 
 <!-- pàgina 118 -->
 
@@ -2173,14 +2059,12 @@ pág. 117
 |---|---|
 
 
-pág. 118
 
 <!-- pàgina 119 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 119
 
 <!-- pàgina 120 -->
 
@@ -2204,14 +2088,12 @@ pág. 119
 |Punts de llum<br>**VALORACIÓ**|8<br>234,5 x  139,6|Baix consum<br>5 x 1 x 0,6 = 19.648,75€|||
 
 
-pág. 120
 
 <!-- pàgina 121 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 121
 
 <!-- pàgina 122 -->
 
@@ -2236,14 +2118,12 @@ pág. 121
 |**VALORACIÓ**<br>279 x 139,65|x 1 x 0,6 = 23.377,|41 €||
 
 
-pág. 122
 
 <!-- pàgina 123 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 123
 
 <!-- pàgina 124 -->
 
@@ -2272,7 +2152,6 @@ pág. 123
 |Punts de llum<br>**VALORACIÓ**|2<br>43,5  x 139,65 x|Baix consum<br>1 x 0,6 =3.644,8|6€|
 
 
-pág. 124
 
 <!-- pàgina 125 -->
 
@@ -2308,7 +2187,6 @@ pàg. 125
 |**VALORACIÓ**|75 x 139,65|x 0,8 x 0,6 = 5.027,4 €|
 
 
-pág. 126
 
 <!-- pàgina 127 -->
 
@@ -2326,7 +2204,6 @@ pàg. 127
 <!-- Start of picture text -->
 NOM Passatge del Torrent Nº 1201 02- C21<br>ICAL 2120<br>CATEGORIA Ús públic – Vials ÚS Carrer<br>Mesures Aproximades Coordenades UTM<br>Superfície (m2) 1.074,5 Inici Fi<br>Llargària  307 383608.18 – 4670330.70 383470.63 – 4670512.13<br>Amplària 3,5<br>DADES DESCRIPTIVES<br>Nucli La Coma<br>Paviment grava<br>Tipus transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>Punts de llum 2 Vapor de<br>mercuri<br>125W<br>VALORACIÓ 1074,5 x 46 x 0,6 x 0,3 = 8.896,86€<br><!-- End of picture text -->
 
-pág. 128
 
 <!-- pàgina 129 -->
 
@@ -2361,14 +2238,12 @@ pàg. 129
 |Punts de llum<br>**VALORACIÓ**|51<br>11.319 x 139,|LED 30W<br>65 x 0,8 x 0,3 = 379.367,60 €|
 
 
-pág. 130
 
 <!-- pàgina 131 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 131
 
 <!-- pàgina 132 -->
 
@@ -2392,7 +2267,6 @@ pág. 131
 |**VALORACIÓ**|60,10€||||
 
 
-pág. 132
 
 <!-- pàgina 133 -->
 
@@ -2418,14 +2292,12 @@ pág. 132
 |**VALORACIÓ**|402 x 46 x 0,6|x 0,3= 3.328,56€||
 
 
-pág. 133
 
 <!-- pàgina 134 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 134
 
 <!-- pàgina 135 -->
 
@@ -2450,14 +2322,12 @@ pág. 134
 |**VALORACIÓ**|657 x 46 x 0,6 x|0,3=5.43|9,96€||
 
 
-pág. 135
 
 <!-- pàgina 136 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 136
 
 <!-- pàgina 137 -->
 
@@ -2483,7 +2353,6 @@ Nota: L’ajuntament havia de construir un dipòsit d’aigua en terrenys pròxi
 
 # **<mark>VALORACIÓ</mark>** 
 
-pág. 137
 
 <!-- pàgina 138 -->
 
@@ -2500,14 +2369,12 @@ pág. 137
 <!-- Start of picture text -->
 DADES DESCRIPTIVES<br>Nucli La Coma<br>Paviment Formigó<br>Tipus transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  Tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>Punts de llum<br>VALORACIÓ 501 x 93,10 x 0,6 x 0,3= 8.395,75€<br><!-- End of picture text -->
 
-pág. 138
 
 <!-- pàgina 139 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 139
 
 <!-- pàgina 140 -->
 
@@ -2532,7 +2399,6 @@ pág. 139
 |**VALORAC**|**IÓ**<br>697,5 x 46 x 0,6 x 0,3|= 5.775,3€|
 
 
-pág. 140
 
 <!-- pàgina 141 -->
 
@@ -2568,28 +2434,24 @@ pàg. 141
 |**VALORACIÓ**<br>875 x 46 x 0,6 x|0,6 = 14.490€||
 
 
-pág. 142
 
 <!-- pàgina 143 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 143
 
 <!-- pàgina 144 -->
 
 <!-- Start of picture text -->
 NOM  Camí del Pujol  Nº  1201 04- C6<br>ICAL  2120<br>CATEGORIA  Ús públic – Vials  ÚS  camí<br>Mesures Aproximades  Coordenades UTM<br>Superfície (m2)  352,5  Inici  Fi<br>Llargària   141  383641.50 – 4670232.45  383752.22 -4670190.25<br>Amplària  2,5-3<br>DADES DESCRIPTIVES<br>Nucli  La Coma<br>Paviment  50% Formigó- 50% grava<br>Tipus  transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat   tipus  imatge<br>Bancs<br>Papereres<br>Jardineres<br>Punts de llum  2  Vapor de<br>mercuri 125W<br>VALORACIÓ  352,5 x 139,65 x 0,6 x 0,3= 8.860,79€<br><!-- End of picture text -->
 
-pág. 144
 
 <!-- pàgina 145 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 145
 
 <!-- pàgina 146 -->
 
@@ -2625,14 +2487,12 @@ pág. 145
 |**VALORACIÓ**|43.166,40€|||
 
 
-pág. 146
 
 <!-- pàgina 147 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 147
 
 <!-- pàgina 148 -->
 
@@ -2648,7 +2508,6 @@ pág. 147
 |1201 02-C22||Carrer Tremoledes|36.599,47€|
 
 
-pág. 148
 
 <!-- pàgina 149 -->
 
@@ -2673,14 +2532,12 @@ pág. 148
 |Punts de llum<br>**VALORACIÓ**|2<br>1224 x 139,65 x|Vapor<br>mercuri<br>125W<br>0,6 x 0,3 =|30.7|67,68€||
 
 
-pág. 149
 
 <!-- pàgina 150 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 150
 
 <!-- pàgina 151 -->
 
@@ -2697,14 +2554,12 @@ pág. 150
 <!-- Start of picture text -->
 DADES DESCRIPTIVES<br>Nucli La Coma- Urbanització la<br>Part<br>Paviment Formigó<br>Tipus transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>3 Vapor de<br>Punts de llum  mercuri de<br>125W<br>VALORACIÓ 644 x 139,65 x 0,6 x 0,3 =16.188,22€<br><!-- End of picture text -->
 
-pág. 151
 
 <!-- pàgina 152 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 152
 
 <!-- pàgina 153 -->
 
@@ -2721,7 +2576,6 @@ pág. 152
 <!-- Start of picture text -->
 DADES DESCRIPTIVES<br>Nucli La Coma – Urbanització la<br>Part<br>Paviment 50% asfalt- 50% grava<br>Tipus transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>1 Vapor de mercuri<br>Punts de llum  125W<br>VALORACIÓ 322 x 139,65 x 0,6 x 0,3= 8.094,11<br>322 x 46,55 x 0,6 x 0,3= 2.698,03<br>10.792,14€<br><!-- End of picture text -->
 
-pág. 153
 
 <!-- pàgina 154 -->
 
@@ -2758,14 +2612,12 @@ pàg. 154
 |**VALORACIÓ**|1699,5 x 139,65|x 0,6 x 0,3= 42.|720,33€||
 
 
-pág. 155
 
 <!-- pàgina 156 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 156
 
 <!-- pàgina 157 -->
 
@@ -2790,7 +2642,6 @@ pág. 156
 |Punts de llum<br>**VALORACIÓ**|4<br>409,5 x 139,65|Baix consum<br>x 0,8 x 0,8= 36.5|99,47€|
 
 
-pág. 157
 
 <!-- pàgina 158 -->
 
@@ -2831,7 +2682,6 @@ pàg. 158
 |1201 02-PC39||Carrer Sant Guerau|19.816,33€|
 
 
-pág. 159
 
 <!-- pàgina 160 -->
 
@@ -2863,14 +2713,12 @@ pág. 159
 |**VALORACIÓ**|1.155 x 139,65 x|0,6 x 0,3  = 29.|033,23€|
 
 
-pág. 160
 
 <!-- pàgina 161 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 161
 
 <!-- pàgina 162 -->
 
@@ -2896,7 +2744,6 @@ pág. 161
 |**VALORACIÓ**|2.500 x 139,65|x 0,8 x 0,3 =83.7|90€||
 
 
-pág. 162
 
 <!-- pàgina 163 -->
 
@@ -2932,14 +2779,12 @@ pàg. 163
 |**VALORACIÓ**|4.518 x 139,65|x 0,6 x 0,3 = 113|.568,96€||
 
 
-pág. 164
 
 <!-- pàgina 165 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 165
 
 <!-- pàgina 166 -->
 
@@ -2965,7 +2810,6 @@ pág. 165
 |**VALORACIÓ**|3.855 x 139,6|5 x 0,6 x 0,3 = 96.903,13€||
 
 
-pág. 166
 
 <!-- pàgina 167 -->
 
@@ -2985,14 +2829,12 @@ pàg. 167
 <!-- Start of picture text -->
 NOM Josep Esquius Nº 1201 02- PC30<br>ICAL 2120<br>CATEGORIA Ús públic – Vials ÚS carrer<br>Mesures Aproximades Coordenades UTM<br>Superfície (m2) 2.305 Inici Fi<br>Llargària  461 381805.88 – 4669448.19 382011.63 -4669057.44<br>Amplària 5<br>DADES DESCRIPTIVES<br>Nucli Port del Comte ( sector I)<br>Paviment grava<br>Tipus transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>9 Vapor<br>Punts de llum  mercuri<br>125W<br>VALORACIÓ 2.305 x 46,55 x 0,6 x 0,3 = 19.313,59€<br><!-- End of picture text -->
 
-pág. 168
 
 <!-- pàgina 169 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 169
 
 <!-- pàgina 170 -->
 
@@ -3016,14 +2858,12 @@ pág. 169
 |**VALORACIÓ**|12.838  x 139,6|5 x 0,6 x 0,3= 322.708,80€||
 
 
-pág. 170
 
 <!-- pàgina 171 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 171
 
 <!-- pàgina 172 -->
 
@@ -3044,14 +2884,12 @@ pág. 171
 <!-- Start of picture text -->
 MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>Punts de llum 8 Vapor<br>mercuri<br>125W<br>VALORACIÓ 1.365 x 46,55 x 0,6 x 0,5 = 11.437,33€<br><!-- End of picture text -->
 
-pág. 172
 
 <!-- pàgina 173 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 173
 
 <!-- pàgina 174 -->
 
@@ -3076,14 +2914,12 @@ pág. 173
 |**VALORACIÓ**|1.640 x 46,55|x 0,6 x 0,3= 13.741,56€|
 
 
-pág. 174
 
 <!-- pàgina 175 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 175
 
 <!-- pàgina 176 -->
 
@@ -3111,28 +2947,24 @@ pág. 175
 |**VALORACIÓ**|21.936 x 139,6|5 x 0,8 x 0,6 = 1.470.413,39€|
 
 
-pág. 176
 
 <!-- pàgina 177 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 177
 
 <!-- pàgina 178 -->
 
 <!-- Start of picture text -->
 NOM Prat Llong Nº 1201 02- PC37<br>ICAL 2120<br>CATEGORIA Ús públic – Vials ÚS carrer<br>Mesures Aproximades Coordenades UTM<br>Superfície (m2) 5.751 Inici Fi<br>Llargària  639 381516.82 – 467002.34 381905.13 – 4669515.44<br>Amplària 9<br>DADES DESCRIPTIVES<br>Nucli Port del Comte (sector I )<br>Paviment asfalt<br>Tipus transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>20 Vapor<br>Punts de llum  mercuri<br>125W<br>VALORACIÓ 5.751 x 139,65 x 0,6 x 0,3 = 144.562,88€<br><!-- End of picture text -->
 
-pág. 178
 
 <!-- pàgina 179 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 179
 
 <!-- pàgina 180 -->
 
@@ -3157,14 +2989,12 @@ pág. 179
 |**VALORACIÓ**<br>2.365 x 46,55 x|0,6 x 0,3 = 19.816,33€||
 
 
-pág. 180
 
 <!-- pàgina 181 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 181
 
 <!-- pàgina 182 -->
 
@@ -3184,7 +3014,6 @@ pág. 181
 |1201 02-PC31||Carrer l’Avet|88.291,87€|
 
 
-pág. 182
 
 <!-- pàgina 183 -->
 
@@ -3212,14 +3041,12 @@ pág. 182
 |**VALORACIÓ**|4.135 x 139,65|x 0,6 x 0,3 = 103|.941,49€|
 
 
-pág. 183
 
 <!-- pàgina 184 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 184
 
 <!-- pàgina 185 -->
 
@@ -3244,14 +3071,12 @@ pág. 184
 |**VALORACIÓ**<br>460 x 139,65 x|0,6 x 0,3= 11.563|,02€|
 
 
-pág. 185
 
 <!-- pàgina 186 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 186
 
 <!-- pàgina 187 -->
 
@@ -3275,14 +3100,12 @@ pág. 186
 |Punts de llum<br>**VALORACIÓ**|11<br>1.695 x 139,65|Vapor me<br>125W<br>x 0,6 x 0,3|rcuri<br>= 42.6|07,21€||
 
 
-pág. 187
 
 <!-- pàgina 188 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 188
 
 <!-- pàgina 189 -->
 
@@ -3306,14 +3129,12 @@ pág. 188
 |Punts de llum<br>**VALORACIÓ**|8<br>2.376 x 139,6|Vapor de<br>mercuri 125W<br>5 x 0,6 x 0,3 = 59.7|25,51€||
 
 
-pág. 189
 
 <!-- pàgina 190 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 190
 
 <!-- pàgina 191 -->
 
@@ -3338,28 +3159,24 @@ pág. 190
 |**VALORACIÓ**|1.295 x 139,65|x 0,6 x 0,3=|32.552,41€||
 
 
-pág. 191
 
 <!-- pàgina 192 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 192
 
 <!-- pàgina 193 -->
 
 <!-- Start of picture text -->
 NOM Esquirol Nº 1201 02- PC26<br>ICAL 2120<br>CATEGORIA Ús públic – Vials ÚS carrer<br>Mesures Aproximades Coordenades UTM<br>Superfície (m2) 1.672 Inici Fi<br>Llargària  209 381953.99  - 4669601.92 381874.88 – 466758.82<br>Amplària 8<br>DADES DESCRIPTIVES<br>Nucli Port del Comte (sector II)<br>Paviment asfalt<br>Tipus transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>6 Vapor<br>Punts de llum  mercuri<br>125W<br>VALORACIÓ 1.672 x 46,55 x 0,6 x 0,3 = 14.009,68€<br><!-- End of picture text -->
 
-pág. 193
 
 <!-- pàgina 194 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 194
 
 <!-- pàgina 195 -->
 
@@ -3376,14 +3193,12 @@ pág. 194
 <!-- Start of picture text -->
 DADES DESCRIPTIVES<br>Nucli Port del Comte (sector II )<br>Paviment asfalt<br>Tipus transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>Punts de llum 10 Vapor mercuri<br>125W<br>VALORACIÓ 3.096 x 46,55 x 0,6 x 0,3 = 25.941,38 €<br><!-- End of picture text -->
 
-pág. 195
 
 <!-- pàgina 196 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 196
 
 <!-- pàgina 197 -->
 
@@ -3400,14 +3215,12 @@ pág. 196
 <!-- Start of picture text -->
 DADES DESCRIPTIVES<br>Nucli Port del Comte ( Sector II)<br>Paviment asfalt<br>Tipus transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>Punts de llum 16 Vapor<br>mercuri<br>125W<br>VALORACIÓ 3.934 x 139,65 x 0,6 x 0,3=98.888,95 €<br><!-- End of picture text -->
 
-pág. 197
 
 <!-- pàgina 198 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 198
 
 <!-- pàgina 199 -->
 
@@ -3439,14 +3252,12 @@ pág. 198
 |**VALORACIÓ**|2.712 x 135,65 x|0,8 x 0,3= 88.2|91,87€|
 
 
-pág. 199
 
 <!-- pàgina 200 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 200
 
 <!-- pàgina 201 -->
 
@@ -3475,7 +3286,6 @@ pág. 200
 |1201 02-PC40||Carrer Roc d’en Carbassa|17.394,80€|
 
 
-pág. 201
 
 <!-- pàgina 202 -->
 
@@ -3500,56 +3310,48 @@ pág. 201
 |Punts de llum<br>**VALORACIÓ**|7<br>4.312 x 139,65|LED 31 W<br>x 0,8  x 0,6 =|289.041,98€|
 
 
-pág. 202
 
 <!-- pàgina 203 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 203
 
 <!-- pàgina 204 -->
 
 <!-- Start of picture text -->
 NOM Cap d’Urdet Nº 1201 02- PC6<br>ICAL 2120<br>CATEGORIA Ús públic – Vials ÚS carrer<br>Mesures Aproximades Coordenades UTM<br>Superfície (m2) 1.410 Inici Fi<br>Llargària  235 381475.32 – 4670683.72 381626.57 – 4670854.72<br>Amplària 6<br>DADES DESCRIPTIVES<br>Nucli Port del comte (sector III)<br>Paviment grava<br>Tipus Transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>7 Vapor<br>Punts de llum  mercuri<br>125W<br>VALORACIÓ 1.410 x 46,55x 0,6 x 0,3 =  11.814,39 €<br><!-- End of picture text -->
 
-pág. 204
 
 <!-- pàgina 205 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 205
 
 <!-- pàgina 206 -->
 
 <!-- Start of picture text -->
 NOM Cap de roc Nº 1201 02- PC7<br>ICAL 2120<br>CATEGORIA Ús públic – Vials ÚS carrer<br>Mesures Aproximades Coordenades UTM<br>Superfície (m2) 2.863 Inici Fi<br>Llargària  409 381503.22 – 4670417.00 381141.67 – 4670576.67<br>Amplària 7<br>DADES DESCRIPTIVES<br>Nucli Port del Comte (sector III)<br>Paviment grava<br>Tipus transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>8 Vapor mercuri<br>Punts de llum<br>VALORACIÓ 2.836 x 46,55 x 0,6 x 0,3= 23.762,84€<br><!-- End of picture text -->
 
-pág. 206
 
 <!-- pàgina 207 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 207
 
 <!-- pàgina 208 -->
 
 <!-- Start of picture text -->
 NOM curt Nº 1201 02- P8<br>ICAL 2120<br>CATEGORIA Ús públic – Vials ÚS carrer<br>Mesures Aproximades Coordenades UTM<br>Superfície (m2) 520 Inici Fi<br>Llargària  104 381568.32 – 4670725.22 381638.32 – 4670799.72<br>Amplària 5<br>DADES DESCRIPTIVES<br>Nucli Port del Comte (sector III)<br>Paviment grava<br>Tipus Transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>4 Vapor<br>Punts de llum  mercuri<br>VALORACIÓ 520 x 46,55 x 0,6 x 0,3= 4.357,08€<br><!-- End of picture text -->
 
-pág. 208
 
 <!-- pàgina 209 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 209
 
 <!-- pàgina 210 -->
 
@@ -3573,14 +3375,12 @@ pág. 209
 |Punts de llum<br>**VALORACIÓ**|5<br>600 x 46,55 x|Vapor mercuri<br>125W<br>0,6 x 0,3= 5.027,4€||
 
 
-pág. 210
 
 <!-- pàgina 211 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 211
 
 <!-- pàgina 212 -->
 
@@ -3600,28 +3400,24 @@ pág. 211
 <!-- Start of picture text -->
 MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>6 Vapor<br>Punts de llum  mercuri<br>125W<br>VALORACIÓ 1.498 x 46,55 x 0,6 x 0,3= 12.551,74€<br><!-- End of picture text -->
 
-pág. 212
 
 <!-- pàgina 213 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 213
 
 <!-- pàgina 214 -->
 
 <!-- Start of picture text -->
 NOM Del Drac Nº 1201 02- PC15<br>ICAL 2120<br>CATEGORIA Ús públic – Vials ÚS carrer<br>Mesures Aproximades Coordenades UTM<br>Superfície (m2) 721,5 Inici Fi<br>Llargària  111 381553.82 – 4670441.47 381378.82 – 4670519.47<br>Amplària 6,5<br>DADES DESCRIPTIVES<br>Nucli Port del Comte (sector III)<br>Paviment grava<br>Tipus transitable<br>Comentaris Per urbanitzar<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>Vapor<br>Punts de llum  6  mercuri<br>125W<br>VALORACIÓ 721,5 x 46,55 x 0,6 x 0,4= 6.045,44€<br><!-- End of picture text -->
 
-pág. 214
 
 <!-- pàgina 215 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 215
 
 <!-- pàgina 216 -->
 
@@ -3647,14 +3443,12 @@ pág. 215
 |**VALORACIÓ**|1.253 x 46,55 x|0,6 x 0,3= 10.498,88€|
 
 
-pág. 216
 
 <!-- pàgina 217 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 217
 
 <!-- pàgina 218 -->
 
@@ -3671,14 +3465,12 @@ pág. 217
 <!-- Start of picture text -->
 DADES DESCRIPTIVES<br>Nucli Port del Comte (sector III)<br>Paviment grava<br>Tipus transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>Punts de llum 11 Vapor<br>mercuri<br>125W<br>VALORACIÓ 1.602 x 46,55 x 0,6 x 0,3 = 13.423,15 €<br><!-- End of picture text -->
 
-pág. 218
 
 <!-- pàgina 219 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 219
 
 <!-- pàgina 220 -->
 
@@ -3703,14 +3495,12 @@ pág. 219
 |Punts de llum<br>5<br>Vapor de<br>mercuri<br>125W<br>**VALORACIÓ**<br>1.074 x 46,55 x 0,6 x 0,3= 8.999,04€||
 
 
-pág. 220
 
 <!-- pàgina 221 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 221
 
 <!-- pàgina 222 -->
 
@@ -3735,42 +3525,36 @@ pág. 221
 <!-- Start of picture text -->
 MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>17  Vapor de<br>Punts de llum  mercuri  125<br>VALORACIÓ 2.340 x 46,55 x 0,6 x 0,3 =19.606,86€<br><!-- End of picture text -->
 
-pág. 222
 
 <!-- pàgina 223 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 223
 
 <!-- pàgina 224 -->
 
 <!-- Start of picture text -->
 NOM El Boixegà Nº 1201 02- PC23<br>ICAL 2120<br>CATEGORIA Ús públic – Vials ÚS carrer<br>Mesures Aproximades Coordenades UTM<br>Superfície (m2) 2.992 Inici Fi<br>Llargària  374 381614.04 - 4670478.50 381304.25 - 4670623.50<br>Amplària 8<br>DADES DESCRIPTIVES<br>Nucli Port del Comte (sector III)<br>Paviment grava<br>Tipus transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>14 Vapor<br>Punts de llum  mercuri<br>125W<br>VALORACIÓ 2.992 x 46,55 x 0,6 x 0,3 = 25.069,96€<br><!-- End of picture text -->
 
-pág. 224
 
 <!-- pàgina 225 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 225
 
 <!-- pàgina 226 -->
 
 <!-- Start of picture text -->
 NOM El gat Mesquer Nº 1201 02- PC24<br>ICAL 2120<br>CATEGORIA Ús públic – Vials ÚS carrer<br>Mesures Aproximades Coordenades UTM<br>Superfície (m2) 1.848 Inici Fi<br>Llargària  308 381634.39 – 4670682.32 381369.00 – 47670698.25<br>Amplària 6<br>DADES DESCRIPTIVES<br>Nucli Port del Comte (sector III)<br>Paviment grava<br>Tipus transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>14 Vapor<br>Punts de llum  mercuri<br>125W<br>VALORACIÓ 1.848 x 46,55 x 0,6 x 0,3 = 15.484,39€<br><!-- End of picture text -->
 
-pág. 226
 
 <!-- pàgina 227 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 227
 
 <!-- pàgina 228 -->
 
@@ -3794,14 +3578,12 @@ pág. 227
 |Papereres<br>Jardineres<br>Punts de llum<br>**VALORACIÓ**|8<br>1.443 x 46,55 x|Vapor<br>mercuri<br>125W<br>0,6 x 0,3 =|12.0|90,89€|
 
 
-pág. 228
 
 <!-- pàgina 229 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 229
 
 <!-- pàgina 230 -->
 
@@ -3825,28 +3607,24 @@ pág. 229
 |Punts de llum<br>**VALORACIÓ**|7<br>1.650 x 46,5|Vapor mercuri<br>125W<br>5 x 0,6 x 0,3 =13.825,35€||
 
 
-pág. 230
 
 <!-- pàgina 231 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 231
 
 <!-- pàgina 232 -->
 
 <!-- Start of picture text -->
 NOM Coma d’Adell Nº 1201 02- PC32<br>ICAL 2120<br>CATEGORIA Ús públic – Vials ÚS Carrer<br>Mesures Aproximades Coordenades UTM<br>Superfície (m2) 2.223 Inici Fi<br>Llargària  342 381443.32 – 4670792.43 381721.32 – 4670944.18<br>Amplària 6,5<br>DADES DESCRIPTIVES<br>Nucli Port del Comte (sector III)<br>Paviment grava<br>Tipus transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>3 Vapor<br>Punts de llum  mercuri<br>VALORACIÓ 2.223 x 46,55 x 0,6 x 0,3= 18.626,51€<br><!-- End of picture text -->
 
-pág. 232
 
 <!-- pàgina 233 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 233
 
 <!-- pàgina 234 -->
 
@@ -3871,28 +3649,24 @@ pág. 233
 |**VALORACIÓ**|2.333,5 x 46,55|x 0,6 x 0,3|= 19.552,39€|
 
 
-pág. 234
 
 <!-- pàgina 235 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 235
 
 <!-- pàgina 236 -->
 
 <!-- Start of picture text -->
 NOM Roc d’en Carbassa Nº 1201 02- PC40<br>ICAL 2120<br>CATEGORIA Ús públic – Vials ÚS carrer<br>Mesures aproximades Coordenades UTM<br>Superfície (m2) 2.076 Inici Fi<br>Llargària  346 381614.04 – 4670478.50 381304.04 - 4670623.50<br>Amplària 6<br>DADES DESCRIPTIVES<br>Nucli Port del Comte (sector III)<br>Paviment grava<br>Tipus transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>13 Vapor<br>Punts de llum  mercuri<br>125W<br>VALORACIÓ 2.076 x 46,55 x 0,6 x 0,3 = 17.394,80€<br><!-- End of picture text -->
 
-pág. 236
 
 <!-- pàgina 237 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 237
 
 <!-- pàgina 238 -->
 
@@ -3905,7 +3679,6 @@ pág. 237
 |1201 02-PC4||Carrer Cabanella||89.537,99€|
 
 
-pág. 238
 
 <!-- pàgina 239 -->
 
@@ -3930,7 +3703,6 @@ pág. 238
 |**VALORACIÓ**|1.501,5 x 139,6|5 x 0,6 x 0,6 = 75.486,41€||
 
 
-pág. 239
 
 <!-- pàgina 240 -->
 
@@ -3948,7 +3720,6 @@ pàg. 240
 <!-- Start of picture text -->
 NOM Cabanella Nº 1201 02- PC4<br>ICAL 2120<br>CATEGORIA Ús públic – Vials ÚS carrer<br>Mesures Aproximades Coordenades UTM<br>Superfície (m2) 1781 Inici Fi<br>Llargària  274 381073.86 – 4671461.40 381194.24 – 4671234.98<br>Amplària 6,5<br>DADES DESCRIPTIVES<br>Nucli Port del Comte (IV)<br>Paviment asfalt<br>Tipus transitable<br>Comentaris<br>MOBILIARI URBÀ<br>Quantitat  tipus imatge<br>Bancs<br>Papereres<br>Jardineres<br>11 VSAP 150W<br>Punts de llum<br>VALORACIÓ 1.781 x 139,65 x 0,6  x 0,6 =89.537,99€<br><!-- End of picture text -->
 
-pág. 241
 
 <!-- pàgina 242 -->
 
@@ -3971,7 +3742,6 @@ pàg. 242
 |1201 02-P1||Carrer Mosoll||5530,14€|
 
 
-pág. 243
 
 <!-- pàgina 244 -->
 
@@ -3995,14 +3765,12 @@ pág. 243
 |Punts de llum<br>**VALORACIÓ**|4<br>330 x 46,55 x|Pantalla<br>fluorescent<br>2x58<br>0,6 x 0,6 = 5.530,14€||
 
 
-pág. 244
 
 <!-- pàgina 245 -->
 
 <!-- Start of picture text -->
 PLÀNOL UBICACIÓ<br><!-- End of picture text -->
 
-pág. 245
 
 <!-- pàgina 246 -->
 
@@ -4024,7 +3792,6 @@ pág. 245
 |1201 04-C15||Camí de Planes|113.862,42€|
 
 
-pág. 246
 
 <!-- pàgina 247 -->
 
@@ -4048,7 +3815,6 @@ pág. 246
 |**Valoració**|12.569,02 x|93,10 x 0|,6 x 0,3 = 210.631,63€||
 
 
-pág. 247
 
 <!-- pàgina 248 -->
 
@@ -4072,7 +3838,6 @@ pág. 247
 |**Valoració**|3035,85 x46 x 0,6 x 0,3= 25.136,83€|||
 
 
-pág. 248
 
 <!-- pàgina 249 -->
 
@@ -4104,7 +3869,6 @@ pág. 248
 |**Valoració**<br>35.880 x 46 x 0,6 x 0,6 =594.172,80€||
 
 
-pág. 249
 
 <!-- pàgina 250 -->
 
@@ -4132,7 +3896,6 @@ pág. 249
 |**Valoració**|22.200 x 46 x|0,6 x 0,3=183.816€|||
 
 
-pág. 250
 
 <!-- pàgina 251 -->
 
@@ -4156,7 +3919,6 @@ pág. 250
 |**Valoració**|6.432 x 46 x|0,6 x 0,3=53.256,96€|||
 
 
-pág. 251
 
 <!-- pàgina 252 -->
 
@@ -4181,7 +3943,6 @@ pág. 251
 |**Valoració**|8.421 x 46 x 0|,6 x 0,3=69.725,88€||||
 
 
-pág. 252
 
 <!-- pàgina 253 -->
 
@@ -4205,7 +3966,6 @@ pág. 252
 |**Valoració**|8.333,5 x 93,|10 x 0,6 x 0,6= 279.30|5,58€||
 
 
-pág. 253
 
 <!-- pàgina 254 -->
 
@@ -4230,7 +3990,6 @@ pág. 253
 |**Valoració**|5.376 x 46 x 0|,6 x 0,3= 44.513,28€||
 
 
-pág. 254
 
 <!-- pàgina 255 -->
 
@@ -4252,7 +4011,6 @@ pág. 254
 |**Valoració**|16.611 x 46 x|0,6 x 0,3= 137.539,08€||||
 
 
-pág. 255
 
 <!-- pàgina 256 -->
 
@@ -4276,7 +4034,6 @@ pág. 255
 |**Valoració**|3.438,75 x 46|x 0,6 x 0,3= 28.472,85€|||
 
 
-pág. 256
 
 <!-- pàgina 257 -->
 
@@ -4301,5 +4058,4 @@ pág. 256
 |**Valoració**|6875,75x 46 x 0,6 x 0,6= 113.862,42€|||
 
 
-pág. 257
 

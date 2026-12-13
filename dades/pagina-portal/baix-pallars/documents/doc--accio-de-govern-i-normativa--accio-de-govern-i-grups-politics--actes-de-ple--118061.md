@@ -69,7 +69,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ss
 
-Ajuntament de Baix Pallars
 
 Consell Comarcal del Pallars Sobirà per la gestió del servei de viabilitat hivernal
 de les carreteres de titularitat municipal.
@@ -132,7 +131,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 de data 22 de novembre de 2017, ordenant la seva inscripció al Llibre d'Actes creat a
 
@@ -210,7 +208,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 HS
 
-Ajuntament de Baix Pallars
 
 pel dia 22 de novembre de 2017.
 
@@ -270,7 +267,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 ACTUEN
 
@@ -322,7 +318,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 Primer. Objecte
 
@@ -377,7 +372,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 Proposta:
 
@@ -455,7 +449,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 serveis o programes inclosos en el contracte programa i els posarà a disposició del
 personal del Consell comarcal, fent-se càrrec de les despeses pròpies del
@@ -510,7 +503,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 Sisè. Legislació i jurisdicció aplicable
 
@@ -565,7 +557,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-Ajuntament de Baix Pallars
 
 Vist el Conveni de col-laboració entre l'Ajuntament de Baix Pallars i el Consell Comarcal
 del Pallars Sobirà per la gestió del servei de viabilitat hivernal de les carreteres de
@@ -623,7 +614,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-Ajuntament de Baix Pallars
 
 Primera.- L'Ajuntament s'adhereix al pla de viabilitat hivernal formulat pel Consell Comarcal
 del Pallars Sobirà 2017-2018, segons el document tècnic que el defineix, aprovat per la
@@ -687,7 +677,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 His
 
-Ajuntament de Baix Pallars
 
 Atès el que preveuen els articles 8.1.f) i 14 de la Llei 19/2014, del 29 de desembre, de
 transparència, accés a la informació pública i bon govern, caldrà fer pública al Portal de
@@ -744,7 +733,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 13 -->
 
-Ajuntament de Baix Pallars
 
 Vist que en data 25 d'octubre de 2017, mitjançant acord del Ple de l'Ajuntament es va
 aprovar l'expedient de contractació juntament amb els Plecs de Clàusules
@@ -801,7 +789,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 14 -->
 
-Ajuntament de Baix Pallars
 
 Tercer.- Notificar, en els termes previstos a l'article 151.4 del Text Refós de la llei de
 Contractes del Sector Públic, l'adjudicació als licitadors que no han resultat adjudicataris
@@ -860,7 +847,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 15 -->
 
-Ajuntament de Baix Pallars
 
 Vist que el pressupost de l'actuació és de 35.484,82 euros, posat en relació amb els
 ingressos ordinaris del pressupost municipal del 2017, aprovat definitivament, determina
@@ -917,7 +903,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 16 -->
 
-Ajuntament de Baix Pallars
 
 Segon.- Aprovar la despesa corresponent a l'adjudicació de l'execució de l'actuació amb
 càrrec a l'aplicació pressupostaria 2017.161.623.01 del vigent Pressupost municipal.
@@ -977,7 +962,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 17 -->
 
-Ajuntament de Baix Pallars
 
 f) L'objecte d'arrendament és l'edifici de fusta del Xiringuito i l'edifici de
 l'antic escorxador on si troben els lavabos i el magatzem.
@@ -1032,7 +1016,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 18 -->
 
-Ajuntament de Baix Pallars
 
 1. Poden presentar ofertes, per si mateixes o per mitjà de representants, les persones
 naturals i jurídiques, espanyoles o estrangeres, que tinguin plena capacitat per això.
@@ -1088,7 +1071,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 19 -->
 
-Ajuntament de Baix Pallars
 
 2. Les ofertes es podran presentar per correu en qualsevol dels llocs establerts a l'article
 16.4 de la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les
@@ -1144,7 +1126,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ss
 
-Ajuntament de Baix Pallars
 
 1. L'adjudicació recaurà en el licitador que, en el seu conjunt, faci la millor oferta, tenint
 en compte els criteris que s'estableixen en aquest Plec, sense atendre exclusivament al
@@ -1212,7 +1193,6 @@ Pg
 
 His
 
-Ajuntament de Baix Pallars
 
 DOTZENA.- Requeriment de documentació.
 
@@ -1270,7 +1250,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 sis
 
-Ajuntament de Baix Pallars
 
 - L'arrendatari estarà obligat a utilitzar l'immoble per destinar-ho a bar i sol:licitar i
 obtenir les llicències i autoritzacions que corresponguin per a l'exercici de l'activitat.
@@ -1334,7 +1313,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 HS
 
-Ajuntament de Baix Pallars
 
 1. Aquest contracte té caràcter privat, la seva preparació i adjudicació es regeix per allò
 que s'estableix en aquest Plec i, per tot allò que no preveu, serà d'aplicació la Llei
@@ -1388,7 +1366,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 24 -->
 
-Ajuntament de Baix Pallars
 
 Ll Que estic exempt/a del pagament de l'Impost d'Activitats Econòmiques per a
 l'exercici ........
@@ -1444,7 +1421,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 Es
 
-Ajuntament de Baix Pallars
 
 Ll Que l'empresa a la qual represento està exempta del pagament de l'Impost
 d'Activitats Econòmiques per a l'exercici ...............
@@ -1502,7 +1478,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ES)
 
-Ajuntament de Baix Pallars
 
 Contractant anunci de licitació, perquè durant els termini de quinze dies naturals els
 interessats puguin presentar les ofertes que estimin pertinents.
@@ -1559,7 +1534,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 27 -->
 
-Ajuntament de Baix Pallars
 
 aas Sans Crèdits J Suplement (Crèdits
 Aplicació Descripció inicials / decrèdit /— finals
@@ -1608,7 +1582,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 28 -->
 
-Ajuntament de Baix Pallars
 
 El Ple de la Corporació, per unanimitat dels membres presents, cinc dels set membres
 que integren la Corporació, acorda:

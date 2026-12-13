@@ -50,9 +50,7 @@ Per unanimitat , s’acorda:
 
 ÒRGAN 
 
-DOCUMENT ACORD_JGL 
 
-EXPEDIENT X2022003011 
 
 CULTURA 
 
@@ -91,9 +89,7 @@ _1. Son membres de la comissió barraques amb veu i vot i a tots els efectes un 
 
 <!-- pàgina 3 -->
 
-DOCUMENT ACORD_JGL 
 
-EXPEDIENT X2022003011 
 
 CULTURA 
 
@@ -132,7 +128,6 @@ _4.- En el cas que les entitats juvenils no ocupin totes les seves places per a 
 
 DOCUMENT ACORD_JGL Codi Segur de Verificació: a109c2af-3f9d-4f1f-8eb2-55d3aa2749ae Origen: Administració Identificador document original: ES_L01081000_2022_2142051 Data d'impressió: 12/01/2023 16:55:45 Pàgina 4 de 10 
 
-EXPEDIENT X2022003011 
 
 CULTURA 
 
@@ -169,9 +164,7 @@ _7.- Un cop constituïda la comissió amb les entitats que ho han sol·licitat, 
 
 ÒRGAN CULTURA 
 
-DOCUMENT ACORD_JGL 
 
-EXPEDIENT X2022003011 
 
 Codi Segur de Verificació: a109c2af-3f9d-4f1f-8eb2-55d3aa2749ae Origen: Administració Identificador document original: ES_L01081000_2022_2142051 Data d'impressió: 12/01/2023 16:55:45 Pàgina 5 de 10 
 
@@ -212,9 +205,7 @@ SIGNATURES 1.- Gloria Berbel Santamaria (SIG) (Secretària acctal.), 29/12/2022 
 
 ÒRGAN 
 
-DOCUMENT ACORD_JGL 
 
-EXPEDIENT X2022003011 
 
 CULTURA 
 
@@ -259,9 +250,7 @@ _Les característiques i la infraestructura general de les barraques és la seg�
 
 <!-- pàgina 7 -->
 
-DOCUMENT ACORD_JGL 
 
-EXPEDIENT X2022003011 
 
 CULTURA 
 
@@ -308,7 +297,6 @@ _Per fer una festa més sostenible i vetllar pel medi ambient s’estableixen el
 
 DOCUMENT ACORD_JGL Codi Segur de Verificació: a109c2af-3f9d-4f1f-8eb2-55d3aa2749ae Origen: Administració Identificador document original: ES_L01081000_2022_2142051 Data d'impressió: 12/01/2023 16:55:45 Pàgina 8 de 10 
 
-EXPEDIENT X2022003011 
 
 CULTURA 
 
@@ -341,7 +329,6 @@ _Aportats per  l’Ajuntament_
 
 <!-- pàgina 9 -->
 
-DOCUMENT ACORD_JGL 
 
 EXPEDIENT 
 
@@ -398,7 +385,6 @@ _finalitzats els concerts serà la comissió barraques qui haurà de vetllar per
 
 <!-- pàgina 10 -->
 
-DOCUMENT ACORD_JGL 
 
 EXPEDIENT 
 

@@ -60,8 +60,6 @@ ML Departament de Salut
 
 IS CatSalut
 
-Servei Català
-de la Salut
 
 Segona.- L'Ajuntament ha de complir les disposicions que es dictin en matèria
 d'autorització, registre, catalogació, acreditació i elaboració d'informació i
@@ -115,10 +113,7 @@ i Departament de Salut
 
 <!-- pàgina 3 -->
 
-IS CatSalut
 
-Servei Català
-de la Salut
 
 Desena.- El present conveni serà vigent a partir de l'1 de gener fins al 31 de
 desembre de 2014 i serà prorrogable anualment, amb una durada màxima de 10
@@ -171,10 +166,7 @@ HU) Departament de Salut
 
 <!-- pàgina 4 -->
 
-IS CatSalut
 
-Servei Català
-de la Salut
 
 No obstant, si en els termes previstos en el conveni, la Generalitat de Catalunya
 comunica a l'Ajuntament la seva discrepància amb la documentació tramesa, aquest

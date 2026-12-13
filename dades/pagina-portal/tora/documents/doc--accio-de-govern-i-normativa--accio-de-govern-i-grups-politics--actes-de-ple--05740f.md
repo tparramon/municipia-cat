@@ -74,7 +74,6 @@ Tot seguit, el Sr. Alcalde passa a tractar l’assumpte de l’ordre del dia seg
 
 # **<u>ASSUMPTES TRACTATS I ACORDS ADOPTATS</u>** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -116,7 +115,6 @@ El Sr. Francesc Xavier NIÑEROLA i XUCLÀ, regidor del grup municipal d’Esquer
 
 **Acord:** Aprovar la proposta d’acord que tot seguit es transcriu, 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -144,7 +142,6 @@ _4. Als efectes de garantir el caràcter públic de les sessions s'haurà de pre
 
 _Atès que el Govern de l’Estat, mitjançant el Reial decret llei 11/2020, de 31 de març, pel qual s’adopten mesures urgents complementàries en l’àmbit social i econòmic per fer front al COVID-19 , va aprovar una modificació de la Llei 7/1985, reguladora de les bases de règim local (LBRL), per facilitar a les entitats locals la possibilitat de convocar i celebrar sessions dels seus òrgans col·legiats i adoptar acords a distància per mitjans electrònics, tot afegint un nou apartat 3 a l’article 46, que disposa:_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -166,7 +163,6 @@ _Per tot això, aquesta Alcaldia en ús de les atribucions que té conferides pe
 
 _PRIMER.- APROVAR el desenvolupament de forma telemàtica de les sessions dels òrgans col·legiats de la Corporació,_ _<mark>amb caràcter excepcional i durant la vigència de l’estat d’alarma, d</mark> e conformitat amb l’apartat 3 de l’article 46 de la Llei 7/1985, reguladora de les bases de règim local i la Disposició addicional tercera del Decret Llei 7/2020 de 17 de març de mesures urgents en_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -200,7 +196,6 @@ _La secretaria de la corporació prendrà nota dels assistents en cada moment de
 
 _En el cas que algun regidor/a es desconnecti per dificultats tècniques en les comunicacions, es posarà en pausa la videoconferència, i es reprendrà la sessió en el moment que la secretaria acrediti la visualització de tots els/les assistents._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -230,7 +225,6 @@ _En concret, les sessions plenàries seran retransmeses en directe pel canal You
 
 _Els i les membres del Ple o de l’òrgan col·legiat corresponent hauran de tenir garantit el funcionament òptim del programari d’accés amb anterioritat al desenvolupament de la sessió amb els equips portàtils i telefònics que des de la corporació es posin a la seva disposició. En relació a aquest extrem, des de l’Ajuntament es faran les proves prèvies necessàries per garantir la funcionalitat correcta de la sessió, quedant al marge els possibles problemes tècnics per factors_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -264,7 +258,6 @@ El Sr. Alcalde diu que això fa referència al funcionament dels òrgans col·le
 
 _1.- ANTECEDENTS_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -294,7 +287,6 @@ _-L'article 3.1.g) del Text refós de la legislació en matèria d'aigües de Ca
 
 _- L'article 4.h) i l’apartat j) del Text refós de la legislació en matèria d'aigües de Catalunya, aprovat pel Decret legislatiu 3/2003, de 4 de novembre, disposa que correspon a la Generalitat_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -324,7 +316,6 @@ _Atès tot l’exposat, es proposa al Ple, l’adopció dels següents_ **_ACORD
 
 **Intervencions :** En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d’abril, pel què s’aprova el text refós de la Llei Municipal i de Règim Local de Catalunya (TRLMRLC), es fa constar que el resum de les intervencions i opinions emeses és el següent: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -358,7 +349,6 @@ _La Legislació aplicable a l'assumpte és la següent:_
 
    - _Els articles 9 i ss, 47 i següents de la Llei 40/2015, d'1 d'octubre, de Règim Jurídic del_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -392,7 +382,6 @@ El Sr. Alcalde li diu que no està al govern del Consell Comarcal, diu que va ac
 
 La Sra. M. Angeles LOUZAN i VÁZQUEZ, regidora del grup municipal d’Esquerra Republicana de Catalunya – Acord Municipal (ERC-AM), diu que a ella li ha quedat clar des del primer moment que els serveis van amb “pack” són coses que es renoven perquè s’han de fer servir. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -432,7 +421,6 @@ _— Els articles 9 i ss, 47 i següents de la Llei 40/2015, d'1 d'octubre, de R
 
 _Per tot l’exposat, es proposa al Ple l’adopció dels següents_ **_ACORDS:_** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -470,7 +458,6 @@ _Atesa la doctrina jurisprudencial existent en aquest sentit, de la que destaca 
 
 _“Surgido el vínculo jurídico por el encargo, la inobservancia de aquellos por la administración no puede acarrear la ineficacia del mismo pues a ello se oponen, como obstáculos insalvables, los principios generales que se derivan de los artículos 1.288 y 1.302 del Código Civil, el de buena fe en el cumplimiento de las obligaciones, así como la teoría del enriquecimiento injusto”_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -505,7 +492,6 @@ _Per tot l’exposat, aquesta Alcaldia proposa al ple, l’adopció dels següen
 
 El Sr. Alcalde diu que és una factura que en el programa de comptabilitat no va quedar ben registrada, i el prestador del servei la va reclamar fa poc, i al haver-la de pagar el 2020 s’ha de fer 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -537,7 +523,6 @@ _Pel que fa a la contribució a les arques públiques, aquest informe apunta que
 
 _L’estudi de la Representació Territorial de la Federació Catalana de Caça a Barcelona Valoració dels costos econòmics que genera la caça del porc senglar en la modalitat de batuda (2015), quantifica que els 60.612 porcs senglars capturats a Catalunya la temporada de caça 2016/17 ha_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 17 -->
 
@@ -557,7 +542,6 @@ _Malgrat tot, el factor determinant de la caça és el caràcter social d’una 
 
 _Allunyada dels prejudicis i la visió elitista (absolutament inexistent en la seva pràctica a Catalunya), l’activitat cinegètica genera un moviment associatiu el principal representant del qual és la Federació Catalana de Caça, organisme que compta amb 40.000 caçadors/es associats/des a més de 960 societats o clubs de caça ubicats a la totalitat dels municipis catalans i que ostenten la titularitat de les àrees privades de caça, per cessió contractual dels propietaris de les finques públiques i/o privades del seu municipi en les que, a més de practicar la caça, porten a terme entre d’altres les tasques de gestió i conservació mencionades._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 18 -->
 
@@ -583,7 +567,6 @@ El Sr. Alcalde diu que el propietari de l’àrea de caça de Claret ens ha fet 
 
 La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Junts per Torà (JUNTS), diu que s’ha mirat la moció i que hi ha coses que podrien estar al 100% d’acord, afegeix que la caça porta un incentiu en llocs petits, no obstant, el tema del porc senglar s’hauria de regular. Explica que fa temps que un president de coto de caça a la Carretera C-1412 va tenir molts problemes, ells 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 19 -->
 
@@ -619,7 +602,6 @@ De conformitat amb el que estableix l’article 42 del Reglament d'Organització
 |36/2020|17/03/2020|Aprovació relació de factures núm. 5/2020  per omissió de<br>fiscalització|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 20 -->
 
@@ -653,7 +635,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |62/2020|29/04/2020|Aprovació de les liquidacions ingrés directe de la taxa per la|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 21 -->
 
@@ -690,7 +671,6 @@ La Sra. Secretària diu que són despeses efectuades sense la cobertura contract
 
 La Sra. Mercè VALLS i QUEROL, es refereix al decret núm. 75/2020 sobre la construcció d’un femer, dient que la construcció d’un femer en aquest poble ja va portar molta problemàtica. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 22 -->
 
@@ -716,7 +696,6 @@ Seguidament s’informa del període mig de pagament de l’Ajuntament de Torà 
 
 El període mig de pagament 1r TRIM. 2020 **:  15,20 dies** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 23 -->
 
@@ -738,7 +717,6 @@ El Sr. Alcalde diu que ara estem obligats a pagar en un termini de 30 dies un co
 
 Algunes d’aquestes subvencions van directament a cobrir despeses que ja teníem subvencionades però amb aquesta nova forma d’assignació de subvencions hi haurà més dotació econòmica assignada, gairebé el doble, i això permetrà alliberar alguna partida del pressupost que ens ajudarà a poder fer despeses en altres coses. En el Pla de camins, per exemple, hem passat de 5.000,00 € a 22.500,00 € la tramitació és molt senzilla ja que no hem hagut de fer una petició prèvia. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 24 -->
 
@@ -768,7 +746,6 @@ _I tenint en compte també que el proper dimarts està prevista una reunió d’
 
 - La Sra. Laia CEREROLS i SALA, regidora del grup municipal de Junts per Torà ( JUNTS), pregunta si durant aquest temps de pandèmia s’ha preguntat o s’han interessat per la resta de veïns del municipi. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 25 -->
 
@@ -784,7 +761,6 @@ La Sra. M. Angeles LOUZAN i VÁZQUEZ, regidora del grup municipal d’Esquerra R
 
 La Sra. Laia CEREROLS i SALA, diu que el tema de les piscines no es pot comparar amb l’escola perquè ha seguit funcionant correctament, simplement creuen que el tancament de les piscines era una falta de govern. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 26 -->
 
@@ -806,7 +782,6 @@ Respecte el consultori mèdic no s’ha obert cap consultori mèdic municipal, d
 
 El Sr. Alcalde diu que respecte els cotxes abandonats , aquesta setmana s’ha retirat un cotxe al c/ La Clota perquè es van unes obres , allà també s’ha de fer la claveguera que està adjudicada però l’empresa no ve. Per retirar els cotxes de la via pública s’ha de fer un procediment i si no el féssim li hauríem de pagar els danys si aparegués el propietari i aquest reclamés alguna cosa, algun ajuntament ja s’hi ha trobat. Pel que fa a la resta, el cementiri demà es tornarà a tallar l’herba, per tercera vegada, la setmana vinent si no plou es continuarà tallant la gespa del parc, ja s’anirà fent però amb la pluja que ha fet és normal que hi hagi  herba, aquest any ja s’ha segat 3 vegades 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 27 -->
 
@@ -826,5 +801,4 @@ Dono fe del seu contingut.                                         Vist-i-plau L
 
 Essent les 00:20 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

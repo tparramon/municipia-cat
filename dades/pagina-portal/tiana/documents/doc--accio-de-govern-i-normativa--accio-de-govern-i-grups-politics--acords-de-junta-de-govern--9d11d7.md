@@ -32,7 +32,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL100424 
 
 **<mark>16.- EXPEDIENT 453/2024. MEDI AMBIENT - SOL·LICITUD DE LLICÈNCIA TALA D’ARBRE. 17.- EXPEDIENT 1546/2022. URBANISME - LLICÈNCIA D'OBRA MAJOR</mark>** 
 
@@ -68,7 +67,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 3 -->
 
-JGL100424 
 
 <mark>material i sortides.</mark> 
 
@@ -146,7 +144,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 5 -->
 
-JGL100424 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -184,7 +181,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 6 -->
 
-JGL100424 
 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
@@ -221,7 +217,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 7 -->
 
-JGL100424 
 
 <mark>instal·lació d'intrusió de l'Escola Anglada a les prescripcions de la normativa actual en matèria de intrusió.</mark> 
 
@@ -255,7 +250,6 @@ JGL100424
 
 <!-- pàgina 8 -->
 
-JGL100424 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -348,7 +342,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 11 -->
 
-JGL100424 
 
 <mark>càrrec de la partida pressupostària 1522.22700.</mark> 
 
@@ -382,7 +375,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 12 -->
 
-JGL100424 
 
 <mark>adequat i suficient per a finançar les obligacions derivades del contracte a l'exercici corresponent, de conformitat amb l'Ordre del Ministeri d’Hisenda 1357/2013, d’11 de juny.</mark> 
 
@@ -450,7 +442,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 14 -->
 
-JGL100424 
 
 <mark>I no havent més assumptes a tractar, s’aixeca la sessió essent un quart de deu del matí i s’estén la present acta que jo, la secretària , certifico.</mark> 
 

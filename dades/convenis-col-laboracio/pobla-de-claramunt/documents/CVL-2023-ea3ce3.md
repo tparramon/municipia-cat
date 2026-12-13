@@ -48,7 +48,6 @@ Pàgina 1
 
 En aquest sentit aquesta nova línia de la selecció del personal s’insereix en aquesta reflexió i aquest pla de treball d’assistència per als governs locals. 
 
-Pàgina 2
 
 <!-- pàgina 3 -->
 
@@ -58,7 +57,6 @@ Pàgina 2
 
 5. La gestió de recursos humans sempre ha estat un element complex dintre de l’Administració pública i ho continuarà sent en els propers anys, però estem davant d’un gran repte: fer front a un gran nombre de processos de selecció de personal i a l’hora assegurar un bon relleu generacional. Davant d’aquest escenari, cal que les administracions, en aquest cas els governs locals, planifiquin i preparin les seves 
 
-Pàgina 3
 
 <!-- pàgina 4 -->
 
@@ -72,7 +70,6 @@ organitzacions perquè no minvin de cap manera els serveis que presten. Aquest f
 
    - b) Disseny i elaboració de bases reguladores de processos selectius. En aquesta línia d’assistència s'ofereix suport a l'elaboració de bases reguladores de la convocatòria dels diversos processos selectius per a la cobertura de places de 
 
-Pàgina 4
 
 <!-- pàgina 5 -->
 
@@ -88,7 +85,6 @@ plantilla així com de provisió de llocs de treball. Inclou també assessoramen
 
 12. Per facilitar la regulació de les convocatòries dels dits processos selectius, la Gerència d’Assistència al Govern Local ha elaborat una “Guia de criteris comuns i 
 
-Pàgina 5
 
 <!-- pàgina 6 -->
 
@@ -102,7 +98,6 @@ models tipus de bases reguladores dels processos selectius d’estabilització d
 
 16. Un cop adoptat l’esmentat acord, els tràmits a seguir per ambdues parts seran, succintament, els següents: 
 
-Pàgina 6
 
 <!-- pàgina 7 -->
 
@@ -130,7 +125,6 @@ Pàgina 6
 
 7. Reglament d’obres, activitats i serveis dels ens locals (ROAS), aprovat pel Decret 179/1995, de 13 de juny (art. 309). 
 
-Pàgina 7
 
 <!-- pàgina 8 -->
 
@@ -152,7 +146,6 @@ b) La Diputació de Barcelona disposa d’una unitat organitzativa especialitzad
 
 c) Garantir la realització dels processos de selecció del personal derivats de les ofertes públiques d’estabilització en l’àmbit de la demarcació de Barcelona en els terminis establerts en l’esmentada Llei 20/2021, de 28 de desembre. 
 
-Pàgina 8
 
 <!-- pàgina 9 -->
 
@@ -170,7 +163,6 @@ d) La manca de mitjans tècnics idonis de molts ajuntaments de municipis de fins
 
 a) Trametre al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya el conveni signat, en compliment de l’obligació legal d’ambdues entitats locals. 
 
-Pàgina 9
 
 <!-- pàgina 10 -->
 
@@ -196,7 +188,6 @@ k) Qualsevol altra de naturalesa anàloga a les anteriors.
 
 2. D’acord amb les competències atribuïdes als òrgans de govern municipals per la normativa vigent, correspon a l’Ajuntament que fa l’encomanda l’adopció de les següents resolucions i actuacions, prèvia elaboració o assessorament de la Diputació de Barcelona: 
 
-Pàgina 10
 
 <!-- pàgina 11 -->
 
@@ -220,7 +211,6 @@ j) Aprovar el nomenament i o autorització de la contractació de la/les persona
 
 k) Publicar al BOPB el nomenament com a funcionari/ària de carrera, així com, en el seu cas, la contractació del personal laboral fix. 
 
-Pàgina 11
 
 <!-- pàgina 12 -->
 
@@ -242,7 +232,6 @@ l) En general, l’adopció de totes aquelles resolucions o actes jurídics que 
 
    - Vocalia segona, titular i suplent: funcionaris/àries o personal laboral fix de les Administracions Públiques a proposta de l’Escola d’Administració Pública de Catalunya. 
 
-Pàgina 12
 
 <!-- pàgina 13 -->
 
@@ -270,7 +259,6 @@ f) Adopció de les mesures de conscienciació del personal de la Diputació de B
 
 g) Garantir a l’Ajuntament que la Diputació de Barcelona, com a encarregada del 
 
-Pàgina 13
 
 <!-- pàgina 14 -->
 
@@ -290,7 +278,6 @@ c. La Diputació de Barcelona, com a ET, d’acord amb els articles 28 RGPD i 33
 
 e. La Diputació no transferirà ni cedirà les dades personals rebudes sinó per compte i a sol·licitud de l’Ajuntament o per exigència legal. 
 
-Pàgina 14
 
 <!-- pàgina 15 -->
 
@@ -316,7 +303,6 @@ h) L’ET garantirà la formació necessària en matèria de protecció de dades
 
 i) L’ET assistirà eventualment l’RT en la resposta a l'exercici dels drets següents: 
 
-Pàgina 15
 
 <!-- pàgina 16 -->
 
@@ -342,7 +328,6 @@ c. Descripció de les possibles conseqüències de la violació de la seguretat 
 
 d. Descripció de les mesures adoptades o proposades per posar remei a la violació de la seguretat de les dades personals, incloses, si escau, les mesures adoptades per mitigar els possibles efectes negatius. 
 
-Pàgina 16
 
 <!-- pàgina 17 -->
 
@@ -366,7 +351,6 @@ b) L’Ajuntament es compromet a seguir els protocols d’actuació que s’esta
 
 c) Facilitar el dret d’informació en el moment de recollir les dades. 
 
-Pàgina 17
 
 <!-- pàgina 18 -->
 
@@ -390,7 +374,6 @@ Referència específica a la identificació de les persones aspirants admeses i 
 
 Aquesta identificació s’efectuarà, de conformitat amb el dictamen de l’Autoritat Catalana de Protecció de Dades CNS 5/2019 i l’orientació adoptada de forma conjunta per l’Agencia Española de Protección de Datos, l’Agencia Vasca de Protección de Datos, el Consejo de Transparència y Protección de Datos de Andalucia i APDCAT en data 4 de març de 2019, mitjançant el nom i cognoms de la persona afectada afegint quatre xifres numèriques aleatòries del número del document nacional d’identitat, el número d’identitat d’estranger, el passaport o un document equivalent. Per a la determinació 
 
-Pàgina 18
 
 <!-- pàgina 19 -->
 
@@ -412,7 +395,6 @@ Els caràcters alfabètics i aquells numèrics no seleccionats per a la publicac
 
 La vigència d’aquest conveni d’encomanda finalitza amb la resolució dels processos de selecció objecte d’encomanda, mitjançant el decret de nomenament o aprovació de la contractació de les persones seleccionades o, si és el cas, la declaració de què el procés selectiu ha quedat desert. 
 
-Pàgina 19
 
 <!-- pàgina 20 -->
 
@@ -428,7 +410,6 @@ La denúncia del conveni produirà efectes en el termini que s’acordi, que no 
 
 Amb l’extinció del conveni, la Diputació de Barcelona procedirà a retornar a l’Ajuntament la totalitat de les dades i documents a la major celeritat possible i procedirà a l’eliminació física dels registres, no obstant podrà conservar una còpia amb les dades degudament bloquejades. A partir d’aquest moment la Diputació quedarà desvinculada del tractament de les dades que pugui fer l’ens local o un tercer encarregat del tractament. 
 
-Pàgina 20
 
 <!-- pàgina 21 -->
 
@@ -478,7 +459,6 @@ Pàgina 20
 
    - Nombre de places: **1** 
 
-Pàgina 21
 
 <!-- pàgina 22 -->
 
@@ -532,7 +512,6 @@ Pàgina 21
 
    - Nombre de places: **1** 
 
-Pàgina 22
 
 <!-- pàgina 23 -->
 
@@ -586,7 +565,6 @@ Pàgina 22
 
    - Nombre de places: **1** 
 
-Pàgina 23
 
 <!-- pàgina 24 -->
 
@@ -630,7 +608,6 @@ Pàgina 23
 
    - Nombre de places: **1** 
 
-Pàgina 24
 
 <!-- pàgina 25 -->
 

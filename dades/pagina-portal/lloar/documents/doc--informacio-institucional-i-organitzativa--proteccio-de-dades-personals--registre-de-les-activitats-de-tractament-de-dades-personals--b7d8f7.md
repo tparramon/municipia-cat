@@ -81,9 +81,7 @@ Ajuntament de Lloar Registre d’Activitats de Tractament Data:15-09-2022 Versi�
 
 <!-- pàgina 3 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
 Registre d’Activitats de Tractament Data:15-09-2022 
 
@@ -91,7 +89,6 @@ Registre d’Activitats de Tractament Data:15-09-2022
 
 #### **<u>Responsable del tractament</u>** 
 
-Ajuntament de Lloar 
 
 Plaça de l'Església, 1 43737 - Lloar A/e:  aj.lloar@altanet.org 
 
@@ -107,11 +104,8 @@ Telèfon: 977-29-66-99
 
 <!-- pàgina 4 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -177,11 +171,8 @@ No es preveuen
 
 <!-- pàgina 5 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -205,11 +196,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 6 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -267,11 +255,8 @@ Enllaç a la informació: http://taad.cultura.gencat.cat/
 
 <!-- pàgina 7 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -283,11 +268,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 8 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -341,11 +323,8 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 <!-- pàgina 9 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -359,11 +338,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 10 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -433,11 +409,8 @@ Registre de dades dels càrrecs electes, nomenaments, delegacions, renúncies, c
 
 <!-- pàgina 11 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -483,11 +456,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 12 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -545,11 +515,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 13 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -571,11 +538,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 14 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -631,11 +595,8 @@ Dades tractades:
 
 <!-- pàgina 15 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -665,11 +626,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 16 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -725,11 +683,8 @@ Jutjats
 
 <!-- pàgina 17 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -763,11 +718,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 18 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -829,11 +781,8 @@ Dades tractades:
 
 <!-- pàgina 19 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -907,11 +856,8 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 <!-- pàgina 20 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -939,11 +885,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 21 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -995,11 +938,8 @@ f) Número de document nacional d'identitat o, tractant-se d'estrangers:
 
 <!-- pàgina 22 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1041,11 +981,8 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 <!-- pàgina 23 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1061,11 +998,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 24 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1123,11 +1057,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 25 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1153,11 +1084,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 26 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1221,11 +1149,8 @@ Dades tractades:
 
 <!-- pàgina 27 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1259,11 +1184,8 @@ Termini: deu anys per a tota la documentació aportada pel licitador que resulti
 
 <!-- pàgina 28 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1279,11 +1201,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 29 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1335,11 +1254,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l’article 6 del R
 
 <!-- pàgina 30 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1359,11 +1275,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 31 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1421,11 +1334,8 @@ No es preveuen
 
 <!-- pàgina 32 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1441,9 +1351,7 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 33 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
 Registre d’Activitats de Tractament Data:15-09-2022 
 
@@ -1501,11 +1409,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 34 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1539,11 +1444,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 35 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1605,11 +1507,8 @@ No es preveuen
 
 <!-- pàgina 36 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1639,11 +1538,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 37 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1709,11 +1605,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 38 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1763,11 +1656,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 39 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1827,11 +1717,8 @@ Dades tractades:
 
 <!-- pàgina 40 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1863,9 +1750,7 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 41 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
 Registre d’Activitats de Tractament Data:15-09-2022 
 
@@ -1929,11 +1814,8 @@ Dades tractades:
 
 <!-- pàgina 42 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -1975,9 +1857,7 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 43 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
 Registre d’Activitats de Tractament Data:15-09-2022 
 
@@ -2035,11 +1915,8 @@ Contractació, nomenaments, gestió de nòmines i complements retributius, indem
 
 <!-- pàgina 44 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2103,11 +1980,8 @@ No es preveuen
 
 <!-- pàgina 45 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2125,11 +1999,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 46 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2191,11 +2062,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 47 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2225,11 +2093,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 48 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2285,11 +2150,8 @@ Sindicatura de Comptes de la Generalitat de Catalunya, Tribunal de Comptes, Mini
 
 <!-- pàgina 49 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2315,11 +2177,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 50 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2373,11 +2232,8 @@ Gestió del procediment de cobrament de tributs i ingressos de dret  públic de 
 
 <!-- pàgina 51 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2405,11 +2261,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 52 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2463,11 +2316,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 53 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2491,11 +2341,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 54 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2549,11 +2396,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 55 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2585,11 +2429,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 56 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2643,11 +2484,8 @@ No es preveuen
 
 <!-- pàgina 57 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2671,11 +2509,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 58 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2727,11 +2562,8 @@ No es preveuen
 
 <!-- pàgina 59 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2751,11 +2583,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 60 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2813,11 +2642,8 @@ Gestió de Llicències per a tinença i conducció d'animals perillosos i sancio
 
 <!-- pàgina 61 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2841,11 +2667,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 62 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2905,11 +2728,8 @@ No es preveuen
 
 <!-- pàgina 63 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2925,11 +2745,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 64 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -2987,11 +2804,8 @@ No es preveuen
 
 <!-- pàgina 65 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3023,11 +2837,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 66 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3083,11 +2894,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 67 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3121,11 +2929,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 68 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3181,11 +2986,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 69 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3211,11 +3013,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 70 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3263,11 +3062,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 71 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3305,11 +3101,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 72 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3365,11 +3158,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 73 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3405,11 +3195,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 74 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3469,11 +3256,8 @@ No es preveuen
 
 <!-- pàgina 75 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3509,11 +3293,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 76 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3577,11 +3358,8 @@ Registre d’activitats. Registre d’activitats sanitàries.  Consultes i gesti
 
 <!-- pàgina 77 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3625,11 +3403,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 78 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3695,11 +3470,8 @@ Enllaç a la informació: http://taad.cultura.gencat.cat/
 
 <!-- pàgina 79 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3709,11 +3481,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 80 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3783,11 +3552,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 81 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3807,11 +3573,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 82 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3875,11 +3638,8 @@ No es preveuen
 
 <!-- pàgina 83 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3923,11 +3683,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 84 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -3987,11 +3744,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 85 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -4015,11 +3769,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 86 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 
@@ -4075,11 +3826,8 @@ Els titulars de les xarxes socials són responsables dels usos i finalitats que 
 
 <!-- pàgina 87 -->
 
-Versió: 01 
 
-Ajuntament de Lloar 
 
-Data:15-09-2022 
 
 Registre d’Activitats de Tractament 
 

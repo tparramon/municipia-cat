@@ -122,7 +122,6 @@ L’import de la placa de gual haurà de fer-se efectiu per tal de cobrir part d
 
 1. Quan l’ aprofitament especial hagi de durar menys d’un any, el període impositiu coincidirà amb aquell determinat en la llicència municipal. 
 
-O.F. 14 
 
 3
 
@@ -162,7 +161,6 @@ No obstant, la no recepció del document de pagament esmentat no invalida l’ob
 
 2. Els períodes de cobrament s’anunciaran mitjançant publicació en el Butlletí Oficial de la Província. 
 
-O.F. 14 
 
 4
 

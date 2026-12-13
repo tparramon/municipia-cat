@@ -54,7 +54,6 @@ Vist el qual,
 
 <!-- pàgina 2 -->
 
-DOCUMENT ANONIMITZAT 
 
 **Ajuntament de** 
 
@@ -114,7 +113,6 @@ titular del **50 % del ple**
 
 <!-- pàgina 3 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -162,7 +160,6 @@ de Les Planes d’Hostoles.
 
 <!-- pàgina 4 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -206,7 +203,6 @@ La Garrotxa
 
 <!-- pàgina 5 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -226,7 +222,6 @@ comunicar amb l’antelació necessària qualsevol causa justificada que impliqu
 
 <!-- pàgina 6 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -264,7 +259,6 @@ Que el **coordinador de seguretat i salut durant l’execució de l’obra** ha 
 
 <!-- pàgina 7 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -282,7 +276,6 @@ La Garrotxa
 
 <!-- pàgina 8 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -318,7 +311,6 @@ Document signat a la data de la signatura electrònica.
 
 <!-- pàgina 9 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -358,7 +350,6 @@ Vista la necessitat d’aquest ajuntament de dur a terme el manteniment de les f
 
 <!-- pàgina 10 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -382,7 +373,6 @@ La Garrotxa
 
 <!-- pàgina 11 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -422,7 +412,6 @@ En ús de les atribucions que legalment em són conferides,
 
 <!-- pàgina 12 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -456,7 +445,6 @@ Les Planes d’Hostoles, a la data de la signatura electrònica
 
 <!-- pàgina 13 -->
 
-DOCUMENT ANONIMITZAT
 
 Ajuntament de
 
@@ -506,7 +494,6 @@ C/ Rvd. Ramon Costa,1 17172 Les Planes d'Hostoles Tel. 972 44 80 06 Fax 972 44 8
 
 <!-- pàgina 14 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -558,7 +545,6 @@ A la vista de la normativa que es cita i de les dades aportades,
 
 <!-- pàgina 15 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -596,7 +582,6 @@ En el cas que es liquidi el pressupost de l’exercici anterior en una **situaci
 
 <!-- pàgina 16 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -616,7 +601,6 @@ Les Planes d’Hostoles, a la data de la signatura electrònica.
 
 <!-- pàgina 17 -->
 
-DOCUMENT ANONIMITZAT
 
 pi
 
@@ -680,7 +664,6 @@ C/ Rvd, Ramon Costa,1 17172 Les Planes d'Hostoles Tel. 972 44 80 06 Fax 972 44 8
 
 <!-- pàgina 18 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -716,7 +699,6 @@ Les Planes d’Hostoles, a la data de la signatura electrònica
 
 <!-- pàgina 19 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -756,7 +738,6 @@ Consten a l’expedient informe tècnic acreditatiu de l’estat d’execució d
 
 <!-- pàgina 20 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -792,7 +773,6 @@ Les Planes d’Hostoles, a la data de la signatura electrònic
 
 <!-- pàgina 21 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -826,7 +806,6 @@ Signat: MARC PUIG BOSCH Alcalde
 
 <!-- pàgina 22 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -890,7 +869,6 @@ L’article 187 TRLUC estableix que estan subjectes a llicència:
 
 <!-- pàgina 23 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 
@@ -960,7 +938,6 @@ Aquests fets poden constituir infracció urbanística i exigeixen l’activació
 
 <!-- pàgina 24 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de les Planes d’Hostoles** 
 
@@ -980,7 +957,6 @@ Signat: MARC PUIG BOSCH Alcalde
 
 <!-- pàgina 25 -->
 
-DOCUMENT ANONIMITZAT 
 
 ## **Ajuntament de** 
 

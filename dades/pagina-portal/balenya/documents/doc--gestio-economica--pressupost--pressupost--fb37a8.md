@@ -99,7 +99,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 3 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
@@ -159,7 +158,6 @@ SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18
 Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 4 -->
@@ -175,10 +173,8 @@ DOCUMENT ÒRGAN EXPEDIENT DOC_AMPLIA SECRETARIA 1619-000001-2024 Codi Segur de V
 |Base 77–Terminis........................................................................................................ 123|
 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 5 -->
@@ -187,7 +183,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 5 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
@@ -214,17 +209,14 @@ L’aprovació, gestió, fiscalització i liquidació del Pressupost s’haurà 
 
 - Ordre EHA/3565/2008, per la que s’aprova l’estructura dels Pressupostos dels Ens Locals, modificada per l’Ordre HAP/419/2014, de 14 de març. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 6 -->
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 6 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA 1619-000001-2024 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
@@ -249,17 +241,14 @@ EXPEDIENT 1619-000001-2024
 
 - Ordre HAP/2075/2014, de 6 de novembre, per la que s'estableixen els criteris de càlcul del cost efectiu dels serveis prestats per les entitats locals. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 7 -->
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 7 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -286,17 +275,14 @@ Les Bases d’execució tindran la mateixa vigència que el pressupost. Si aques
 
 Aquestes Bases s'aplicaran amb caràcter general a l'execució del Pressupost de l'Ajuntament. Cas de crear-se algun Organisme Autònom durant la seva vigència, el seu pressupost també seguirà aquestes Bases, ajustant-se a les característiques específiques de la seva organització estatutària. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 8 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 8 de 124 
 
@@ -321,10 +307,8 @@ La planificació, coordinació i impuls de la gestió pressupostària correspond
 
 Correspon als Caps dels Serveis la superior responsabilitat com a Caps administratius en totes les actuacions de l’Ajuntament d'ajustar totes les seves actuacions al procediment administratiu regulat en la legislació vigent i a  les normes de la Secretaria i la Intervenció municipal. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 9 -->
@@ -333,7 +317,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 9 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
@@ -352,15 +335,12 @@ Correspondrà al servei d’Intervenció les funcions de control intern respecte
 
 Correspon al  servei de comptabilitat portar i desenvolupar la comptabilitat financera de l’Ajuntament i el seguiment de l’execució del Pressupost municipal d’acord amb les normes generals i les contingudes en aquestes Bases d’execució. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 10 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 10 de 124 
 
@@ -381,10 +361,8 @@ El registre comptable definitiu es realitzarà a partir de la informació que co
 
 Els procediments administratius de gestió per a la seva aprovació es regulen en els títols següents. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 11 -->
@@ -393,7 +371,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 11 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
@@ -416,17 +393,14 @@ En les diverses actuacions que ha de dur l’Ajuntament i els seus ens depenents
 
 - Principi de sostenibilitat financera: Les actuacions de l’Ajuntament i de les entitats detallades en el punt primer estaran subjectes al principi de sostenibilitat el qual 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 12 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 12 de 124 
 
@@ -453,17 +427,14 @@ Als efectes previstos a la Llei Orgànica 2/2012, de 27 d’abril, d’Estabilit
 
 Aquestes entitats facilitaran a l’Ajuntament la informació necessària als efectes de poder calcular la capacitat/necessitat de finançament i l’endeutament global de l’Ajuntament, així com de donar compliment a la resta d’obligacions de subministrament d’informació previstes a l'esmentada Llei 2/2012 i a l’Ordre HAP/2105/2012 que la desenvolupa. A més també hauran de donar compliment a allò previst a l’article 193.5 del TRLRHL. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 13 -->
 
 ÒRGAN EXPEDIENT SECRETARIA 1619-000001-2024 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 13 de 124 
 
@@ -488,15 +459,12 @@ Els crèdits de l'estat de despeses es presenten classificats de la següent man
 
 - Per classificació econòmica: Es classifiquen per capítols, articles, conceptes i subconceptes, que es detallen a l'annex III de l'Ordre EHA/3565/2008. Aquests últims podran desenvolupar-se en partides. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 14 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT ÒRGAN EXPEDIENT DOC_AMPLIA SECRETARIA 1619-000001-2024 Codi Segur de Verificació: SIGNATURES c7d1dd03-fec6-4547-9285-f2f244c347b2 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 14 de 124 
 
@@ -525,15 +493,12 @@ S’estableix com a nivell de vinculació jurídica per a tot el Pressupost de d
 
 La classificació per programes es desenvoluparà fins el nivell de programes o subprogrames, de manera que, en cap cas, diferents responsables de centres o serveis municipals comparteixin una mateixa vinculació jurídica. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 15 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 15 de 124 
 
@@ -558,15 +523,12 @@ Correspon a la Intervenció la creació de la partida.
 
 En el primer document comptable o suport documental corresponent que es tramiti amb càrrec a aquestes noves partides haurà de fer constar aquesta circumstància mitjançant diligència que indiqui: “primera operació imputada a l’aplicació pressupostària ….”. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 16 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT ÒRGAN EXPEDIENT DOC_AMPLIA SECRETARIA 1619-000001-2024 Codi Segur de Verificació: SIGNATURES c7d1dd03-fec6-4547-9285-f2f244c347b2 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 16 de 124 
 
@@ -592,17 +554,14 @@ Tot expedient que hagi de tenir efectes pressupostaris incorporarà un informe s
 
 4.  Proposta 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 17 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 17 de 124 
 
@@ -631,15 +590,12 @@ Quan s'hagi d'efectuar una despesa que excedeixi del nivell de vinculació jurí
 
 2.  Limitacions 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 18 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 18 de 124 
 
@@ -674,10 +630,8 @@ Les modalitats de modificació pressupostària que es poden realitzar són, de c
 
 5.  Informe de la Intervenció 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 19 -->
@@ -686,7 +640,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 19 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -709,17 +662,14 @@ Quan s'hagi de realitzar alguna despesa que no pugui retardar-se fins l'exercici
 
 # 2.  Aprovació 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 20 -->
 
 ÒRGAN EXPEDIENT SECRETARIA 1619-000001-2024 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 20 de 124 
 
@@ -740,17 +690,14 @@ D'acord amb l'establert en l'apartat 4 de l'art. 177 del TRLRHL, per finançar e
 
 - Amb nous o majors ingressos recaptats sobre els totals previstos en l'exercici corrent, sempre que es respecti el requerit pel punt 5è de l’article 12 de la L.O. 2/2012 d’Estabilitat Pressupostària i Sostenibilitat Financera. En aquests cas, s'haurà de justificar que la resta dels ingressos venen realitzant-se amb normalitat, pel que es preveu que es compleixin les previsions pressupostàries. Per als nous ingressos, no serà precís per a la seva tramitació que es trobin efectivament recaptats, donat que no comptaven amb previsió al Pressupost. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 21 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 21 de 124 
 
@@ -773,10 +720,8 @@ Els acords de l’Ajuntament que tinguin per objecte l'habilitació o suplement 
 
 5.  Per despeses pendent d’aplicar 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 22 -->
@@ -785,7 +730,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 22 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -812,10 +756,8 @@ Aprovat l’expedient d’ampliació de crèdit per l’òrgan competent, la mod
 
 # 1.  Definició 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 23 -->
@@ -824,7 +766,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 23 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
@@ -849,10 +790,8 @@ Les transferències de crèdits aprovades segons la base 13.2  seran executives 
 
 5.  Limitacions 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 24 -->
@@ -861,7 +800,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 24 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -884,10 +822,8 @@ L’aprovació de la generació de crèdits per ingressos correspondrà al Regid
 
 # **Base 15 – Incorporació de Romanents** 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 25 -->
@@ -896,7 +832,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 25 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 
 # 1.  Definició 
@@ -915,17 +850,14 @@ Amb caràcter general, la liquidació del Pressupost precedirà a la incorporaci
 
 a) Quan es tracti de crèdits de despeses finançats amb ingressos específics afectats. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 26 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 26 de 124 
 
@@ -954,15 +886,12 @@ La competència per aprovar baixes per anul·lació de crèdit correspon al Ple.
 
 Els centres gestors que vulguin promoure una modificació pressupostària a ser aprovada pel Ple hauran d’elaborar una proposta signada pel corresponent regidor.  La proposta  farà constar la necessitat de la mesura i haurà de precisar el tipus de modificació a realitzar, les partides pressupostàries afectades i el mitjà o recurs que ha de finançar l’augment que es proposa, acreditant-se: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 27 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 27 de 124 
 
@@ -993,17 +922,14 @@ Ordenada la incoació de l’expedient, la Intervenció tramitarà les operacion
 
 - La inexistència a l’estat de despeses del pressupost de crèdit destinat a la finalitat específica, en el cas del crèdit extraordinari, o la insuficiència del saldo de crèdit no compromès a la vinculació jurídica corresponent, en el cas de suplement de crèdit. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 28 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 28 de 124 
 
@@ -1024,17 +950,14 @@ Aquestes modificacions pressupostàries seran executives des del moment de l’a
 
 4.  Comptabilització 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 29 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 29 de 124 
 
@@ -1057,17 +980,14 @@ Els centres gestors que vulguin promoure una modificació pressupostària a ser 
 
 La proposta anterior, es traslladarà al Regidor d’Hisenda per a que, en el seu cas, ordeni la incoació del preceptiu expedient. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 30 -->
 
 ÒRGAN EXPEDIENT SECRETARIA 1619-000001-2024 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 30 de 124 
 
@@ -1094,15 +1014,12 @@ Liquidat el Pressupost, s'elaborarà un estat comprensiu dels romanents de crèd
 
 La Intervenció rebrà les propostes d’incorporació emeses pels diferents centres gestors i, un cop validades o rectificades, elaborarà una proposta raonada d’incorporació de romanents que comprengui: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 31 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 31 de 124 
 
@@ -1129,17 +1046,14 @@ Un cop aprovada la proposta d'incorporació de romanents, es procedirà a la sev
 
 L’aprovació de la modificació és executiva des del moment en què s’hagi adoptat l’acord corresponent. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 32 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 32 de 124 
 
@@ -1172,17 +1086,14 @@ La gestió del Pressupost de despeses es realitzarà en les fases següents
 
 - Autorització de la despesa 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 33 -->
 
 ÒRGAN 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -1213,15 +1124,12 @@ La resta d'operacions s'iniciaran i seran tramitades i fiscalitzades a la Interv
 
 De conformitat amb el que disposa la base 4, la competència per a l’aprovació de l’autorització, disposició i reconeixement de l’obligació de la despesa de l’Ajuntament ve regulada pels articles 21.1 i 22.2 de la LRBRL i pels acords de delegació i/o desconcentració vigents, sense perjudici de la seva revocació, la refosa dels quals figura annexada a les presents Bases. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 34 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 34 de 124 
 
@@ -1252,15 +1160,12 @@ b) Les derivades de compromisos de despeses degudament adquirits en exercicis an
 
 c) Les procedents d'exercicis anteriors com a conseqüència de la realització d'una despesa no aprovada amb anterioritat. En aquest cas el reconeixement és 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 35 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 35 de 124 
 
@@ -1281,17 +1186,14 @@ Iniciat l’exercici pressupostari, per part de la Intervenció es registraran a
 
 Aquelles operacions que la seva comptabilització no sigui possible per estar pendent d’habilitació de consignació pressupostària, es seguirà conforme l’indicat en el punt 5. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 36 -->
 
 ÒRGAN EXPEDIENT SECRETARIA 1619-000001-2024 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 36 de 124 
 
@@ -1312,10 +1214,8 @@ Una vegada conformada la relació serà sotmesa a l’aprovació per part de l�
 
 Quan sigui necessari,  aquells compromisos es tramitaran conjuntament amb la incorporació de romanents de crèdit, per tal que els crèdits procedents de la modificació donin cobertura pressupostària als mateixos. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 37 -->
@@ -1324,7 +1224,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 37 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 
 Per al compromisos que no disposin de consignació pressupostària es promourà una modificació de crèdit del pressupost que faci possible que puguin ser ateses les obligacions que en derivin. 
@@ -1353,15 +1252,12 @@ A efectes il•lustratius, s’inclouen dins d’aquest procediment les despeses
 
 - Complements retributius. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 38 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT ÒRGAN EXPEDIENT DOC_AMPLIA SECRETARIA 1619-000001-2024 Codi Segur de Verificació: SIGNATURES c7d1dd03-fec6-4547-9285-f2f244c347b2 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 38 de 124 
 
@@ -1388,10 +1284,8 @@ La declaració de no disponibilitat de crèdits, així com la seva reposició a 
 
 1.  Registre de no disponibilitat de crèdits inicials 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 39 -->
@@ -1400,7 +1294,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 39 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -1421,10 +1314,8 @@ Correspondrà a  l’òrgan que tingui atribuïda la competència i que es detal
 
 1.  Concepte 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 40 -->
@@ -1433,7 +1324,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 40 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -1456,17 +1346,14 @@ Correspon a la Intervenció l’emissió de la certificació sobre l’existènc
 
 L’autorització de la despesa, regulada en els articles 54 i 55 del R.D. 500/1990, és l’acte mitjançant el qual s’acorda la realització d’una despesa determinada per una quantia certa o aproximada, reservant per a aquesta finalitat la totalitat o part d’un 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 41 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 41 de 124 
 
@@ -1493,15 +1380,12 @@ La disposició o compromís de la despesa, regulada en els articles 56 i 57 del 
 
 L’aprovació de la disposició de la despesa correspondrà a l’òrgan que tingui atribuïda la competència i que es detalla en la refosa annexa. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 42 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 42 de 124 
 
@@ -1530,10 +1414,8 @@ En cas de que s’hagi de tramitar el document comptable invers al Reconeixement
 
 **Base 31 – Reconeixement extrajudicial de crèdit** 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 43 -->
@@ -1542,7 +1424,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 43 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -1568,12 +1449,10 @@ S’incorporarà a l’expedient d’aprovació un informe del responsable del c
 D’acord amb el que preveu l’article 67 del RD 500/1990, un mateix acte administratiu pot abastar més d’una fase d’execució del pressupost. L’acte administratiu que Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 44 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 44 de 124 
 
@@ -1610,15 +1489,12 @@ Formen part d'aquest grup les despeses que es detallen a continuació:
 
 - Contractes menors en el cas en què es prevegi tramitar més d'una factura. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 45 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 45 de 124 
 
@@ -1653,15 +1529,12 @@ DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c3
 
 **Base 33 – Ordenació de pagaments** 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 46 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 46 de 124 
 
@@ -1689,7 +1562,6 @@ Si la naturalesa o urgència del pagament ho requereix, l'ordenació del mateix 
 En les transferències, corrents o de capital, que l'Ajuntament hagi de satisfer, s’ordenarà el pagament quan s’acompleixin les condicions ordinàries establertes a la Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 47 -->
@@ -1698,7 +1570,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 47 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -1726,14 +1597,12 @@ c. Arrendament d’immobles.
 d. Càrrega financera dels deutes de l’Ajuntament i dels seus Organismes Autònoms. Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 48 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 48 de 124 
 
@@ -1759,7 +1628,6 @@ Per delegació del Ple, els diferents òrgans competents per autoritzar la despe
 L'aprovació de la plantilla i de la relació de llocs de treball suposa l'aprovació de la despesa que prové de les retribucions bàsiques i complementàries, tramitant per l'import corresponent als llocs de treball efectivament ocupats a començament de l'exercici, el document AD. Per això, durant el mes de gener, amb anterioritat a la tramitació de la primera nòmina de l'exercici, el departament de recursos humans remetrà a la Intervenció un informe amb la proposta de les operacions anteriors Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 49 -->
@@ -1768,7 +1636,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 49 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -1793,10 +1660,8 @@ Les modificacions de plantilla i de la relació de llocs de treball que es dugui
 
 3.  Procediment pressupostari per a la cobertura d’un lloc de treball 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 50 -->
@@ -1805,7 +1670,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 50 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -1830,15 +1694,12 @@ d. Que el procediment seguit s'ajusta als requisits exigits per la normativa que
 
 e. En contractes laborals, adequació d'aquests al que disposa la normativa vigent. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 51 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 51 de 124 
 
@@ -1867,17 +1728,14 @@ Les quotes de Seguretat Social queden justificades mitjançant les liquidacions 
 
 6.  Autorització de les bestretes 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 52 -->
 
 ÒRGAN EXPEDIENT SECRETARIA 1619-000001-2024 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 52 de 124 
 
@@ -1894,15 +1752,12 @@ En la tramitació dels expedients de contractació s’han de respectar, entre d
 
 Així mateix, els serveis gestors han de vetllar perquè els procediments de contractació s’orientin a la consecució dels principis d’economia, eficàcia i eficiència en l’aplicació dels recursos públics. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 53 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 53 de 124 
 
@@ -1934,12 +1789,10 @@ En els contractes menors d’import inferior o igual als 5.000,00 €, IVA incl�
 En aquells contractes en que no sigui possible tramitar l’operació ADO abans del 31 de desembre en no disposar de la factura, sempre que sigui possible es podrà tramitar Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 54 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 54 de 124 
 
@@ -1960,15 +1813,12 @@ La utilització del contracte menor amb la finalitat d’encobrir una relació l
 
 L’expedient de la despesa, juntament amb la proposta requerida en el punt anterior pel contracte menor, es remetrà al servei d’Intervenció per a obtenir la proposta d’operació comptable A, D o AD, per a ser tramès posteriorment al servei de contractació. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 55 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 55 de 124 
 
@@ -1987,15 +1837,12 @@ Pels contractes que derivin d’un procediment negociat, llevat dels complementa
 
 Pels contractes que derivin de contractes menors o aquells que es prevegi tramitar més d’una factura, l’expedient de la despesa, juntament amb la proposta requerida en el punt 1 d’aquesta base, es remetrà a la Intervenció juntament amb l’ordre de comanda. Als efectes comptables, l'ordre es considerarà una proposta d'AD. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 56 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 56 de 124 
 
@@ -2028,15 +1875,12 @@ b) Domicili.
 
 - c) NIF/CIF del contractista. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 57 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 57 de 124 
 
@@ -2075,15 +1919,12 @@ Les factures expedides pels contractistes es presentaran al registre de factures
 
 Estaran obligats a facturar electrònicament tots els proveïdors que hagin lliurat béns o prestat serveis a aquest Ajuntament des del 15 de gener de 2015 i en concret, tal i com disposa l'article 4 de la Llei 25/2013, de 27 de desembre, d'impuls de la factura electrònica i creació del registre comptable de factures en el Sector Públic: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 58 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 58 de 124 
 
@@ -2110,15 +1951,12 @@ Les factures electròniques destinades a l’Ajuntament s’hauran d’ajustar a
 
 Aquelles factures i documents originals que es rebin en format paper seran objecte de digitalització certificada en el moment del seu registre, i  es gestionaran per mitjans telemàtics les quals hauran de reunir els requisits d’autenticitat i d’integritat del document i dels tràmits. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 59 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT ÒRGAN EXPEDIENT DOC_AMPLIA SECRETARIA 1619-000001-2024 Codi Segur de Verificació: SIGNATURES c7d1dd03-fec6-4547-9285-f2f244c347b2 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 59 de 124 
 
@@ -2145,10 +1983,8 @@ Si una factura no és conforme, el centre gestor la remetrà a la Intervenció p
 
 Respecte a les certificacions d'obra, caldrà adjuntar-hi  les corresponents factures i es farà constar la conformitat per part dels serveis tècnics i gestors  en ambdós documents. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 60 -->
@@ -2157,7 +1993,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 60 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
@@ -2180,10 +2015,8 @@ Aquest contractes no podran tenir una durada superior a un any, ni ser objecte d
 
 3. La tramitació de l’expedient solament exigirà l’aprovació de la despesa i la incorporació al mateix de la factura corresponent, que reuneixin els requisits reglamentàriament establerts i en el contracte menor d’obres, a més, el pressupost de les obres, sense perjudici de l’existència de Projecte quan normes específiques així ho requereixin. Haurà d’ igualment sol·licitar-ne l’informe de supervisió  que es refereix l’article 235 de Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, quan el treball afecte a l’estabilitat, seguretat o estanqueïtat e l’obra. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 61 -->
@@ -2192,7 +2025,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 61 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -2221,17 +2053,14 @@ Aprovació de la despesa i Reconeixement de l’obligació
 
 (Tots els imports **exclouen** I'IVA) 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 62 -->
 
 DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -2260,10 +2089,8 @@ SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18
 |Més del 10%|Proposta de|Procediment||Regidor d'Àrea|RC|
 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 63 -->
@@ -2272,7 +2099,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 63 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -2292,17 +2118,14 @@ Recursos   Despesa  Obert segons<br>Llei 9/2017 8<br>Aprovació del  nov Ctes. S
 ||la Factura||facturació|||
 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 64 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 64 de 124 
 
@@ -2329,15 +2152,12 @@ SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18
 ||adjudicació del<br>contracte||Acomplimet criteris<br>LCSP|Plenari Municipal|D|
 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 65 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 65 de 124 
 
@@ -2357,10 +2177,8 @@ Atès que no existeix cap entitat que conforme els seus estatuts tingui atribuï
 
 1. Formalització 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 66 -->
@@ -2369,7 +2187,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 66 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -2396,10 +2213,8 @@ S’exclouen d’aquest àmbit, entre d'altres, les subvencions i transferèncie
 
 a) les referides a necessitats peremptòries de caràcter social i humanitari. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 67 -->
@@ -2408,7 +2223,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 67 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 
 b) Les subvencions, transferències o aportacions a Entitats públiques empresarials, Societats municipals, Consorcis, Mancomunitats, Fundacions i a altres organismes de dret públic. 
@@ -2433,15 +2247,12 @@ Les subvencions nominatives que podran atorgar les diferents àrees  i serveis g
 |341<br>48935|SUBVENCIO ENTITATS ESPORTIVES|7.000,00|
 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 68 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT ÒRGAN EXPEDIENT DOC_AMPLIA SECRETARIA 1619-000001-2024 Codi Segur de Verificació: SIGNATURES c7d1dd03-fec6-4547-9285-f2f244c347b2 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 68 de 124 
 
@@ -2468,15 +2279,12 @@ NO PROCEDEIX
 
 L’expedient administratiu que promogui la concessió de subvencions mitjançant el procediment de concurrència competitiva s’iniciarà mitjançant diligència del Regidor delegat de l’àrea o servei que impulsi la convocatòria i es tramitarà pel centre o servei gestor. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 69 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 69 de 124 
 
@@ -2505,17 +2313,14 @@ L’expedient complet i la proposta d’operació comptable, A, es sotmetrà a l
 
 Les sol•licituds per a optar a una subvenció o ajut atorgada mitjançant el procediment de concurrència competitiva, es presentaran al registre general d’acord amb els requisits de temps i informació que s’hagi fixat a la convocatòria. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 70 -->
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 70 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA 1619-000001-2024 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
@@ -2534,17 +2339,14 @@ Amb la petició del centre o servei gestor, un cop fiscalitzada i aprovada, s’
 
 L’expedient de la despesa i la proposta d’operació comptable D, es sotmetrà a la fiscalització que correspongui, d’acord amb l’abast indicat en les bases 66 i 67,  previ a l’aprovació per part de  l’òrgan de govern que correspongui. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 71 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 71 de 124 
 
@@ -2573,15 +2375,12 @@ A l’expedient s’inclourà un informe tècnic del  centre o servei gestor res
 
 L’expedient de la despesa i la proposta d’operació comptable AD, es sotmetrà a la fiscalització que correspongui, d’acord amb l’abast indicat en les bases 66 i 67, previ a l’aprovació per part de  l’òrgan de govern competent. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 72 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 72 de 124 
 
@@ -2608,15 +2407,12 @@ En els casos que el beneficiari hagi percebut una bestreta, el centre o servei g
 
 15. Justificació de les subvencions 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 73 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 73 de 124 
 
@@ -2641,15 +2437,12 @@ Quan es pugui procedir al pagament avançat de la subvenció, el gestor tramitar
 
 - Que les Bases, convocatòria o, si escau el conveni, prevegin expressament aquesta possibilitat. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 74 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 74 de 124 
 
@@ -2676,10 +2469,8 @@ L’Impost sobre el Valor Afegit dels justificants queda exclòs de la subvenci�
 
 18. Document justificatiu de les subvencions d’ajuts individuals o urgència social 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 75 -->
@@ -2688,7 +2479,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 75 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
@@ -2713,10 +2503,8 @@ El contingut de la informació a subministrar serà el que s’estableix a l’a
 
 L’òrgan encarregat del subministrament de la informació a la base de dades nacional de subvencions, és la Intervenció o l’òrgan que designi la Corporació. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 76 -->
@@ -2725,7 +2513,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 76 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
@@ -2748,10 +2535,8 @@ El pagament mitjançant despeses a justificar se satisfaran per mitjà d’una h
 
 Les Habilitacions portaran un control comptable que permeti coneixer la situació de cada lliurament a justificar rebut. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 77 -->
@@ -2760,7 +2545,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 77 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -2792,12 +2576,10 @@ L’ordre de pagament a justificar la sol•licitarà el responsable d’un cent
 - Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 78 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 78 de 124 
 
@@ -2826,15 +2608,12 @@ La tramitació administrativa i d’enregistrament dels pagaments a justificar i
 
 Tant aviat com s’hagi  disposat els fons rebuts i, en qualsevol cas, en el termini màxim de tres mesos, els perceptors hauran de lliurar a la Intervenció els documents justificatius del pagament, i hauran de reintegrar les quantitats que no s'hagin disposat. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 79 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 79 de 124 
 
@@ -2865,15 +2644,12 @@ NO PROCEDEIX
 
 NO PROCEDEIX 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 80 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT ÒRGAN EXPEDIENT DOC_AMPLIA SECRETARIA 1619-000001-2024 Codi Segur de Verificació: SIGNATURES c7d1dd03-fec6-4547-9285-f2f244c347b2 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 80 de 124 
 
@@ -2887,12 +2663,10 @@ DOCUMENT ÒRGAN EXPEDIENT DOC_AMPLIA SECRETARIA 1619-000001-2024 Codi Segur de V
 10.  Despesa de manteniment de la bestreta NO PROCEDEIX 11.  Justificació dels pagaments amb càrrec a la bestreta NO PROCEDEIX Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 81 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT ÒRGAN EXPEDIENT DOC_AMPLIA SECRETARIA 1619-000001-2024 Codi Segur de Verificació: SIGNATURES c7d1dd03-fec6-4547-9285-f2f244c347b2 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 81 de 124 
 
@@ -2917,15 +2691,12 @@ b. Per a cada regidor una quantitat de 6 euros mensuals.
 
 - Cada Grup polític haurà de portar una comptabilitat específica de la seva dotació, que posarà a disposició del Ple de la Corporació sempre que aquest ho demani. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 82 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 82 de 124 
 
@@ -2964,15 +2735,12 @@ Dels imports rebuts en concepte d’assistències es procedirà a retenir, en co
 
 - L’execució del Pressupost d’ingressos  s’haurà d’ajustar al que preceptuen les normes legals, aquestes Bases d’execució, les Ordenances Fiscals i altra regulació interna. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 83 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 83 de 124 
 
@@ -2997,15 +2765,12 @@ Les operacions de l’execució del Pressupost d’ingressos es gestionaran en e
 
 Correspondrà al servei de gestió tributària la tramitació dels ingressos de naturalesa tributària, preus públics, contribucions especials, multes, i altres ingressos de l’Ajuntament els quals gestioni. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 84 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 84 de 124 
 
@@ -3034,10 +2799,8 @@ S’engloben en aquest apartat aquells ingressos els quals el reconeixement o li
 
 2.  Tramitació 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 85 -->
@@ -3046,7 +2809,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 85 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -3071,15 +2833,12 @@ L’operació és remetrà al servei comptable.
 
 Quan per manca d’informació l’operació no pogués ser imputada al pressupost, la Tresoreria ho registrarà en comptes d’operacions pendents d’aplicació, donant-ne trasllat al servei de comptabilitat el qual recavarà la informació necessaris per al registre definitiu de l’operació. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 86 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 86 de 124 
 
@@ -3104,17 +2863,14 @@ En la devolució d’ingressos duplicats  i en el pagament de deutes anul•lats
 
 - En els supòsits de pagaments de deutes anul•lats amb anterioritat a l’aplicació del pagament realitzat, o en els pagaments a compte de deutes no existents, la devolució material de l’ingrés indegut també la realitzarà la tresoreria municipal seguint el procediment descrit a l’apartat anterior. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 87 -->
 
 ÒRGAN 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -3139,15 +2895,12 @@ Per a la devolució d'avals i d'altres garanties aportades per suspendre l'execu
 
 4.  Reemborsament de costos de garanties 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 88 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 88 de 124 
 
@@ -3174,15 +2927,12 @@ Com a tret diferencial, caldrà incorporar-hi un informe sobre el finançament d
 
 L’ Ajuntament podrà concertar les operacions d’endeutament a llarg termini previstes anualment en el seu pressupost, d’acord amb les principis establerts per la Llei Orgànica 2/2012, de 27 d’abril, d’Estabilitat Pressupostària i Sostenibilitat Financera. Igualment, caldrà que compleixi amb el principi de prudència financera. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 89 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 89 de 124 
 
@@ -3197,17 +2947,14 @@ Per la seva aprovació, d’acord amb l’article 52 del TRLRHL, cal un informe 
 
 **Base 53 – Operacions no pressupostàries** 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 90 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 90 de 124 
 
@@ -3234,17 +2981,14 @@ Els ingressos en concepte de fiances o dipòsits constituïts a la tresoreria de
 
 # 1.  Concepte 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 91 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 91 de 124 
 
@@ -3265,17 +3009,14 @@ La regulació de les despeses amb finançament afectat ve establerta en el capí
 
 La Intervenció realitzarà un seguiment d’aquestes despeses i dels projectes de despesa amb la col•laboració dels serveis gestors de la despesa. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 92 -->
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 92 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -3296,17 +3037,14 @@ En tot cas, es podran efectuar els canvis de finançament que siguin necessaris 
 
 En el cas que s’obtingui un ingrés afectat no previst respecte un projecte de despesa ja executat i finançat d’un exercici anterior, es procedirà a aplicar a comptablement el corresponent finançament al projecte de despesa que se’n deriva. Amb tot,  per a l’exercici en que s’obté aquest ingrés, serà possible la generació de crèdit amb aquest recurs pressupostari amb un destí adequat en funció dels recursos alliberats en el projecte original. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 93 -->
 
 ÒRGAN EXPEDIENT SECRETARIA 1619-000001-2024 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 93 de 124 
 
@@ -3331,17 +3069,14 @@ Les ordres de transferència i, en general, tota la documentació bancària per 
 
 La Tresoreria elaborarà la proposta de Pla de disposició de fons,  l’aprovació del qual correspon a l’Alcalde o Regidor en qui delegui. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 94 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 94 de 124 
 
@@ -3368,15 +3103,12 @@ El Tresorer realitzarà la disposició de fons de les operacions de préstec d'a
 
 L'Ajuntament podrà concertar operacions de cobertura i gestió del risc del tipus d'interès. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 95 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT ÒRGAN EXPEDIENT DOC_AMPLIA SECRETARIA 1619-000001-2024 Codi Segur de Verificació: SIGNATURES c7d1dd03-fec6-4547-9285-f2f244c347b2 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 95 de 124 
 
@@ -3403,17 +3135,14 @@ La comptabilitat de l’Ajuntament es desenvoluparà de conformitat amb els prin
 
 2.   Criteris d’aplicació comptable dels deterioraments per insolvències 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 96 -->
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 96 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -3438,10 +3167,8 @@ No obstant, si es considera que algun saldo individual, de qualsevol capítol, �
 
 Les provisions constitueixen aquelles obligacions futures, de tipus legal, contractual o implícites, en les que hi ha una probabilitat estimada igual o superior al 50% que 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 97 -->
@@ -3450,7 +3177,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 97 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -3467,10 +3193,8 @@ Així mateix, s’avaluaran els possibles actius o passius contingents, quan s�
 
 L’amortització dels béns de l’immobilitzat s’estimarà en funció de la depreciació sistemàtica al llarg de la seva vida útil. El mètode de càlcul que adoptarà l'Ajuntament serà el de l’amortització lineal. Es revisarà anualment l’estimació de vida útil de les diferents categories de béns, segons els criteris determinats per la Intervenció. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 98 -->
@@ -3479,7 +3203,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 98 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -3498,15 +3221,12 @@ Es tracta de despeses i ingressos comptabilitzats en l’exercici que es tanca p
 
 Corresponen a despeses efectivament realitzades o béns i serveis efectivament rebuts pels que no s’ha procedit a la corresponent aplicació en el pressupost. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 99 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 99 de 124 
 
@@ -3533,15 +3253,12 @@ A la fi de l’exercici, des de la Intervenció  es calcularan les desviacions d
 
 La Intervenció efectuarà els càlculs dels romanents de crèdit així com l’estimació dels crèdits a incorporar a l’exercici següent,  i de les desviacions de finançament per tal de formular la liquidació pressupostària. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 100 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 100 de 124 
 
@@ -3566,17 +3283,14 @@ En atenció a l’article 6 de la L.O. 2/2012 d’Estabilitat Pressupostària i 
 
 D’acord amb l’article 21 de la L.O. 2/2012 d’Estabilitat Pressupostària i Sostenibilitat Financera, cas d’incomplir l’objectiu d’estabilitat pressupostària, de deute públic o de la regla de la despesa, s’haurà de formular un Pla econòmic financer que permeti en un any el compliment dels objectius, d’acord amb el que disposa aquest article i tramitat de conformitat amb l’article 23 de la mateixa Llei. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 101 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 101 de 124 
 
@@ -3599,15 +3313,12 @@ Els òrgans o unitats administratives que tinguin atribuïda la funció de compt
 
 Anualment, la Intervenció elaborarà un informe en el que s’avaluarà el compliment de la normativa en matèria de morositat. Aquest informe s’elevarà al Ple. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 102 -->
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -3636,17 +3347,14 @@ Quan el PMP publicat superi el termini màxim previst a la normativa de morosita
 
 La Intervenció realitzarà el seguiment del compliment del PMP. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 103 -->
 
 ÒRGAN 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -3669,10 +3377,8 @@ D’acord amb la Regla 48.1c) de la Instrucció de Comptabilitat per a l’Admin
 
 **Base 61 – Control intern** 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 104 -->
@@ -3681,7 +3387,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 104 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 
 # 1.  Objecte i àmbit d’aplicació 
@@ -3700,17 +3405,14 @@ El control financer té per objecte comprovar el funcionament en l'aspecte econ�
 
 El Control d’eficàcia tindrà per objecte la comprovació periòdica del grau de compliment dels objectius, així com l’anàlisi del cost de funcionament i del rendiment dels respectius serveis o inversions. El control d’eficàcia es durà a terme simultàniament amb el control financer. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 105 -->
 
 ÒRGAN EXPEDIENT SECRETARIA 1619-000001-2024 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 105 de 124 
 
@@ -3737,17 +3439,14 @@ b) La intervenció formal de l’ordenació del pagament.
 
 d) La intervenció i comprovació material de les inversions i de l’aplicació de les subvencions. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 106 -->
 
 ÒRGAN EXPEDIENT SECRETARIA 1619-000001-2024 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 106 de 124 
 
@@ -3774,10 +3473,8 @@ NO PROCEDENT
 
 1.  Independència i autonomia de l’òrgan de control intern 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 107 -->
@@ -3786,7 +3483,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 107 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
@@ -3809,10 +3505,8 @@ D’acord amb l’article 219.1 del TRLRHL no estaran sotmesos a intervenció pr
 
 2.  Substitució de la fiscalització dels ingressos per la presa de raó 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 108 -->
@@ -3821,7 +3515,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 108 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
@@ -3844,15 +3537,12 @@ b ) Els expedients que puguin suposar la realització de despeses, els quals han
 
 c) Els expedients que ho requereixin per precepte legal. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 109 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 109 de 124 
 
@@ -3879,17 +3569,14 @@ e) En els casos requerits en aquestes Bases, l’existència de l’informe del 
 
 2.  Despesa de personal 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 110 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 110 de 124 
 
@@ -3920,15 +3607,12 @@ a) Quan correspongui a actuacions d’acord amb el regulat als articles 12 i seg
 
 - •En la fase de reconeixement d’obligacions, que hi consti la certificació d’obra autoritzada pel facultatiu director i amb la conformitat de la persona responsable i en tot cas, en la primera certificació, que s’ha constituït i es manté la garantia. Quan la 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 111 -->
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -3957,10 +3641,8 @@ a) En les indemnitzacions als contractistes i particulars, que existeix informe 
 
 b) En les despeses per transferències corrents i de capital: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 112 -->
@@ -3969,7 +3651,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 112 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -3992,15 +3673,12 @@ b3) En la fase de reconeixement d’obligacions, que hi consti informe del tècn
 
 b4) En el pagament avançat de la subvenció, caldrà que l’informe del tècnic de l’Àrea gestora de la subvenció posi de manifest que es pot procedir al seu pagament segons 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 113 -->
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -4033,10 +3711,8 @@ Una vegada intervingut l’expedient s’elevarà a l’òrgan competent per a l
 
 Si l’expedient estigués mancat d’un o diversos documents essencials que impossibilitin l’exercici de la fiscalització prèvia amb l’abast determinat per a cada cas en aquestes 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 114 -->
@@ -4045,7 +3721,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 114 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -4068,17 +3743,14 @@ L’objecció suspendrà la tramitació de l’expedient, fins que sigui resolt,
 
 Quan l’òrgan al que es dirigeixin les objeccions ho accepti, haurà de solucionar les deficiències observades i remetre de nou les actuacions a la Intervenció. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 115 -->
 
 ÒRGAN 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -4105,10 +3777,8 @@ L’òrgan interventor podrà formular, de conformitat amb el que estableix l’
 
 # 1.  Efectes 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 116 -->
@@ -4117,7 +3787,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 116 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SIGNATURES 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 
 
@@ -4136,10 +3805,8 @@ La convalidació correspondrà a l'òrgan titular de la competència, Alcalde o 
 
 Podrà declarar-se exempt de convalidació únicament aquells casos en que l'expedient es trobi en un moment del procediment que permeti resoldre les omissions abans d'adoptar els acords, o sigui, abans de que tingui eficàcia front terceres persones. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 117 -->
@@ -4148,7 +3815,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 117 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -4179,17 +3845,14 @@ a) Descripció detallada de la despesa, amb inclusió de totes les dades necess�
 
 b) Exposició dels incompliments normatius que, a judici de l'interventor, es van produir en el moment en que es va adoptar l'acte amb omissió de la preceptiva fiscalització o intervenció prèvia, enunciant expressament els preceptes infringits. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 118 -->
 
 ÒRGAN SECRETARIA SIGNATURES 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 118 de 124 
 
@@ -4214,15 +3877,12 @@ NO PROCEDEIX
 
 2.  Tramitació de l’expedient i altre informació 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 119 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 119 de 124 
 
@@ -4253,10 +3913,8 @@ c) Ens locals, entitats, fundacions, mancomunitats, consorcis participats i part
 
 2.  Personal fiscalitzador 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 120 -->
@@ -4265,7 +3923,6 @@ c7d1dd03-fec6-4547-9285-f2f244c347b2
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 120 de 124 
 
-EXPEDIENT 1619-000001-2024 
 
 SECRETARIA 
 
@@ -4288,15 +3945,12 @@ Per a la realització d'aquestes funcions de control, i si els mitjans personals
 
 NO PROCEDEIX 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 121 -->
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT ÒRGAN EXPEDIENT DOC_AMPLIA SECRETARIA 1619-000001-2024 Codi Segur de Verificació: SIGNATURES c7d1dd03-fec6-4547-9285-f2f244c347b2 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 121 de 124 
 
@@ -4321,17 +3975,14 @@ Aquestes Bases entraran  en vigor, juntament amb el Pressupost, una vegada s’h
 
 Si a l’1 de gener no ha entrat en vigor el pressupost corresponent a aquell exercici, es considerarà automàticament prorrogat el pressupost de l’exercici anterior d’acord amb allò estipulat en l’article 21 del RD. 500/1990. A aquest respecte, durant el mes de desembre els serveis gestors comunicaran a Intervenció  aquells serveis o programes, inclosos en el Pressupost inicial de l’any anterior, que hagin de concloure en aquell exercici o estiguin afectats a finançament amb ingressos específics o afectats que, exclusivament, s’haguessin de percebre en l’exercici anterior. La Intervenció prepararà 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 122 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 122 de 124 
 
@@ -4360,17 +4011,14 @@ Així mateix, s’haurà d’aprovar el límit màxim de despesa no financera, c
 
 S’haurà d’elaborar un marc pressupostari a mitjà termini, que abastarà un període mínim de tres anys, amb el contingut requerit per l’article 29 de la L.O. 2/2012 d’Estabilitat Pressupostària i Sostenibilitat Financera, que garanteixi que la 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 123 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: c7d1dd03-fec6-4547-9285-f2f244c347b2 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 123 de 124 
 
@@ -4397,24 +4045,19 @@ Abans del 15 de setembre de l’exercici en curs, s’haurà de preparar i remet
 
 Abans del 15 d’octubre s’haurà de remetre al Ple el projecte de Pressupost general per al seu debat i, en el seu cas, aprovació. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 
 <!-- pàgina 124 -->
 
 ÒRGAN SECRETARIA 
 
-EXPEDIENT 1619-000001-2024 
 
 DOCUMENT ÒRGAN EXPEDIENT DOC_AMPLIA SECRETARIA 1619-000001-2024 Codi Segur de Verificació: SIGNATURES c7d1dd03-fec6-4547-9285-f2f244c347b2 1.- MIRIAM MENENDEZ GALCERAN (TCAT) (SECRETARIA), 18/12/2024 14:18 Origen: Administració Identificador document: ES_L01081000_2024_22571595 Data d'impressió: 06/05/2026 12:05:31 Pàgina 124 de 124 
 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
-c7d1dd03-fec6-4547-9285-f2f244c347b2
 ```
 

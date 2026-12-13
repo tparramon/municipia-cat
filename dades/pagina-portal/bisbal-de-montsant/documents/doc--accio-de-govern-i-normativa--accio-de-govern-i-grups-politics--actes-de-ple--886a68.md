@@ -91,7 +91,6 @@ Es dóna compte, en compliment de l'article 42 del Reglament d'organització, fu
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 28/06/2022 a les 13:51:49 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 28/06/2022 a les 13:53:26
 ```
 
@@ -127,7 +126,6 @@ En data  06/05/2022 el Departament de treball de la Generalitat de Catalunya ha 
 6 de gener (divendres), 7 d’abril (divendres), 10 d’abril (dilluns), 1 de maig (dilluns), 24 de juny (dissabte), 15 d’agost (dimarts), 11 de setembre (dilluns), 12 d’octubre (dijous), 1 de novembre (dimecres), 6 de desembre (dimecres), 8 de desembre (divendres), 25 de desembre (dilluns), 26 de desembre (dimarts); al territori d’Aran, la festa del dia 26 de desembre queda substituïda per la de 17 de juny. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 28/06/2022 a les 13:51:49 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 28/06/2022 a les 13:53:26
 ```
 
@@ -162,7 +160,6 @@ Per la seva banda, el Decret 177/1980, que malgrat porta per títol “establint
 A resultes d’això, en data 28/04/2022 el Departament de Treball, Afers Socials i Famílies va treure l’ordre per la qual s'estableix el calendari oficial de festes laborals a Catalunya, en la qual es diu que “A més de les festes esmentades, mitjançant una ordre d'aquest Departament, s'han de fixar dues festes locals, retribuïdes i no recuperables, a proposta dels ajuntaments”. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -198,7 +195,6 @@ Segon.-  Notificar aquesta resolució mitjançant tramesa a l’Eacat, al Depart
 Contra la present resolució, per tractar-se d’un acte administratiu de tràmit no qualificat, no procedeix la interposició de cap tipus de recurs 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 28/06/2022 a les 13:51:49 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 28/06/2022 a les 13:53:26
 ```
 
@@ -207,7 +203,6 @@ HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 28/06/2022 a les 13:51:49 i EMILIA B
 Secretari Interventor Alcalde Helena Masegosa Marin Emilia Busquets Canal 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 28/06/2022 a les 13:51:49 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 28/06/2022 a les 13:53:26
 ```
 

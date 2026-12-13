@@ -75,7 +75,6 @@ Per tot això, vistos els annexos i la documentació complementària que conté 
 
 **PRIMER.-** Aprovar inicialment el pressupost de l’Ajuntament de Sant Andreu Salou per a l’exercici 2025, juntament amb els seus annexos i la documentació complementària que acompanyen aquesta proposta, d’import equilibrat en els seus estats d’ingressos i despeses en la quantitat de 240.000,00€ (dos-cents quaranta mil euros). 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 3 -->
 
@@ -85,7 +84,6 @@ P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30
 Es detalla en l’annex d’aquesta proposta i el desglossament del qual per capítols és el següent pel que fa al Pressupost d’ingressos: 
 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 4 -->
 
@@ -102,7 +100,6 @@ Es detalla en l’annex d’aquesta proposta i el desglossament del qual per cap
 
 **CINQUÈ.-** Sotmetre l'expedient a informació pública per un termini de quinze dies hàbils, mitjançant un edicte que es publicarà en el Butlletí Oficial de la Província de Girona i en el tauler d’anuncis electrònic, de conformitat amb el que disposa l'article 169.1 del RDLEG 2/2004. 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 5 -->
 
@@ -125,7 +122,6 @@ P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30
 
 # **2.1. Resum per capítols** 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 6 -->
 
@@ -134,7 +130,6 @@ P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30
 
 # **2.2. Per programes** 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 7 -->
 
@@ -156,7 +151,6 @@ P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30
 |**161.705,00**|**100,00%**|**0,00**|**0,00%**||**0,00**|**0,00%**|**0,00**|**0,00%**|||||
 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 8 -->
 
@@ -180,7 +174,6 @@ D’acord amb els antecedents i fonaments de dret indicats, el Ple de la Corpora
 
 # **Aprovat per 4 vots a favor (Francesc Xavier Casanovas Busquets, David Miquel Carabús, Marta Gruart Soler, Abel Buadas Artau) dels 5 membres amb dret a vot.** 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 9 -->
 
@@ -204,7 +197,6 @@ D’acord amb els articles 29, 31, 32 i 40 del RD 424/2017, el control permanent
 
 En compliment del requerit per l’article 31 de RD 424/2017, la Intervenció general en data 22 de novembre de 2024 va elaborar el Pla anual de control financer de l’exercici 2025, que recull les actuacions de control permanent planificables i de cadascuna de les auditories, així com de control financer de subvencions a realitzar, si s’escau, durant l’esmentat exercici, sense perjudici de les modificacions que sigui procedent realitzar al llarg del mateix. Aquest Pla anual de control financer s’ha de remetre al ple a efectes informatius. 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 10 -->
 
@@ -228,7 +220,6 @@ Pel que fa les actuacions de control financer de les subvencions i ajudes conced
 
 <mark>L’execució dels treballs de control financer inclosos en el present Pla, es realitzaran per l’òrgan interventor, de forma continua o amb posterioritat, d’acord amb el que preveuen el RD 424/2017 i les normes tècniques de control financer i auditoria pública dictades per la IGAE.</mark> 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 11 -->
 
@@ -254,7 +245,6 @@ D’acord amb l’article 29.2 del RD 424/2017, el control permanent s'exercirà
 
 - d) ACPO4/2025 Valoració de l’adequació del Pla d’acció per a solventar les deficiències assenyalades i en el seu cas, els resultats obtinguts; també informarà sobre la situació 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 12 -->
 
@@ -284,7 +274,6 @@ Del present Pla, així com de les seves possibles modificacions, se’n donarà 
 
 Aquest Pla serà publicat en el Portal de transparència de l’entitat, en virtut del que estableix l’article 6 de la Llei 19/2013, de 9 de desembre, de transparència, accés a la informació pública i bon govern. 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 13 -->
 
@@ -337,7 +326,6 @@ Amb la finalitat de donar compliment al requerit pels articles 213 i 220.4 del R
 |**Annex**|B|
 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 15 -->
 
@@ -378,7 +366,6 @@ A l’Annex 1 d’aquest informe s’inclou un detall dels resultats dels trebal
 
 No hi ha recomanacions. 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 16 -->
 
@@ -401,7 +388,6 @@ L’objectiu de l’actuació de control és obtenir evidència d’auditoria su
 
 En ser el resultat de l’informe favorable sense incidències significatives i disposant d’evidència d’auditoria, aquest informe esdevé directament definitiu. 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 17 -->
 
@@ -434,7 +420,6 @@ a) S’ha elaborat trimestralment l’informe de morositat regulat a l’article
 
 b) Tots els informes trimestrals de morositat inclouen el nombre i quantia d’obligacions pendents en les que s’està incomplint el termini de pagament, d’acord amb els articles 4.3 de la L 15/2010 i 5.1.e) del RD 128/2018 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 18 -->
 
@@ -462,7 +447,6 @@ b) El detall per trimestres del PMP és el següent:
 
 c) S’ha tramès tota la informació relativa als PMP’s trimestrals del 2023 de l’EL al MINHAP abans de l’últim dia del mes següent a la finalització de cada trimestre de l’any d’acord amb el que estableix el RD 635/2014 modificat pel RD 1040/2017, i la mateixa  s’ha publicat al web de l’Entitat d’acord amb el que estableix l’article 6.2 del RD 635/2014. 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 19 -->
 
@@ -499,7 +483,6 @@ No s’han constatat deficiències que requereixin l’adopció de mesures corre
 
 **5. Responsabilitat de l'òrgan de direcció de l'entitat en relació amb el compliment de la legalitat** 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 20 -->
 
@@ -515,7 +498,6 @@ L’objectiu de l’actuació de control és obtenir evidència d’auditoria su
 
 En ser el resultat de l’informe favorable sense incidències significatives i disposant d’evidència d’auditoria, aquest informe esdevé directament definitiu. 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 21 -->
 
@@ -551,7 +533,6 @@ El detall del moviment del compte “(413) Creditors per operacions pendents d�
 
 Saldo a 1/1/2023: 482,09€ Altes (saldo Haver): 0,00€ Baixes (saldo Deure): 0,00€ Saldo a 31/12/2023: 482,09€ Saldo a data d'emissió de l'informe: 482,09€ 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 22 -->
 
@@ -563,7 +544,6 @@ S’ha analitzat l’antiguitat i característiques de les obligacions pendents 
 
 S’ha revisat que la memòria del Compte general no concreta la informació indicada a l’apartat 18.7 de l’Ordre HAP/1782/2013, degut a una incidència detectada en el programa de comptabilitat Sicalwin, pendent de resoldre informàticament, en no mostrar a la memòria del compte general l’import corresponent als assentaments directes fets al compta 4130 manualment. 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 23 -->
 
@@ -598,7 +578,6 @@ No s’han constatat deficiències que requereixin l’adopció de mesures corre
 
 L’Alcalde/President de l’Entitat, és el responsable de dissenyar, implantar i mantenir el control intern en l’entitat, així com validar el seu compliment, amb la finalitat de proporcionar una seguretat raonable sobre la consecució dels objectius de l'entitat 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 24 -->
 
@@ -615,7 +594,6 @@ L’objectiu de l’actuació de control és obtenir evidència d’auditoria su
 
 En ser el resultat de l’informe favorable sense incidències significatives i disposant d’evidència d’auditoria, aquest informe esdevé directament definitiu. 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 25 -->
 
@@ -649,7 +627,6 @@ En compliment de l’article 12.3 de la Llei 25/2013, de 27 de desembre, d’imp
 
 L’objectiu principal del present informe se centra en verificar que el registre comptable de factures d'aquest Ajuntament compleix amb les condicions de funcionament previstes en 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 26 -->
 
@@ -679,7 +656,6 @@ El treball d’estudi i comprovació recollit en aquest informe s’ha realitzat
 
 S’ha procedit a verificar el compliment de l’article 4 de la Llei 25/2013 i l’aplicació dels criteris desenvolupats en la circular 1/2015, de 19 de gener, de la IGAE, sobre obligatorietat de la factura electrònica a partir del 15 de gener de 2015, comprovant-se els següents punts: 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 27 -->
 
@@ -717,7 +693,6 @@ D’aquesta forma, s’ha procedit a constatar que:
 
 -  Les factures identificades s’emmagatzemen correctament. 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 28 -->
 
@@ -759,7 +734,6 @@ S’ha procedit a verificar també que els sistemes d’informació comptable en
 
       - Que es valida que si el "total import brut abans d’impostos” és positiu, el "total impostos retinguts”, si té contingut, sigui més gran o igual que zero. 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 29 -->
 
@@ -789,7 +763,6 @@ Per a la comprovació dels esmentats punts s’han realitzat les següents actua
 
  En cas que sigui refusada pel tècnic responsable o per la Intervenció de Fons, es retorna al proveïdor conforme a l’apartat 7 de l’art. 26 de les Bases d’Execució. Es poden consultar les dades i taules generats pel programa ARCF per realitzar la mesura d’aquestes proves en l’Annex de dades Estadístiques que s’adjunta a continuació d’aquest informe. En concret per a aquest punt s’aporten les següents taules: 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 30 -->
 
@@ -825,7 +798,6 @@ El resultat de les comprovacions resultà **favorable.**
 
 Pel que fa a l’anàlisi i verificació del compliment de l’article 12 de l’Ordre HAP/492/2014 on es regulen els requisits de disponibilitat, confidencialitat, integritat i seguretat del registre comptable de factures, es constata: 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 31 -->
 
@@ -853,7 +825,6 @@ Els sistemes d’informació i els serveis d’Aytos Soluciones informáticas S.
 
 - <mark>Solucions mòbils.</mark> 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 32 -->
 
@@ -881,7 +852,6 @@ A  SANT ANDREU SALOU  a 29 de novembre de 2024
 
 Firmat: LA INTERVENCIÓ 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 33 -->
 
@@ -891,7 +861,6 @@ AJUNTAMENT DE SANT ANDREU SALOU
 
 # **AJUNTAMENT DE SANT ANDREU SALOU EXERCICI 2023** 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 34 -->
 
@@ -907,7 +876,6 @@ AJUNTAMENT DE SANT ANDREU SALOU
 
 **4.** **<u>V. 4 PROVES RELACIONADES AMB LA TRAMITACIÓ DE LES FACTURES</u>** 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 35 -->
 
@@ -943,7 +911,6 @@ P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30
 |F|2023|89|A39000013|BANCO<br>SANTANDER, SA|04/08/2023|144,47|18/09/2023|6603204R|L01171576|L01171576|L01171576|
 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 36 -->
 
@@ -987,7 +954,6 @@ En aquesta entitat solament s’ha definit un òrgan gestor per a les factures a
 |Denominación no encontrada|Denominación no encontrada|11,54|
 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 37 -->
 
@@ -1021,7 +987,6 @@ No consten factures retingudes en PGEF-e.
 |F/2023/55|U67273987|GIROCOPI,<br>SL<br>SISTEMES<br>D<br>ORGANITZACIO,<br>SA<br>UTE|AOC:152232489 01605QJ90A - HP<br>Color LaserJet Managed MFP E786dn<br>N.Albarà: 2023/G/1561  HP Color<br>LaserJet Managed MFP E|<br>3231|L01171576|L01171576|L01171576|
 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 38 -->
 
@@ -1059,7 +1024,6 @@ P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30
 |**Percentatge de factures comprovades amb errors d’accés**|0%|
 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 39 -->
 
@@ -1096,7 +1060,6 @@ P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30
 |FACTURA REBUTJADA PER IMPORT INCORRECTE.|1|1,08|
 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 40 -->
 
@@ -1135,7 +1098,6 @@ No s’han pogut verificar les dades d’aquest taula, de caràcter merament inf
 |-Anulada|1||1,09%|
 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 41 -->
 
@@ -1151,5 +1113,4 @@ L’alcalde aixeca la sessió, de la qual, com a secretària, estenc aquesta act
 
 Signat electrònicament, 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 

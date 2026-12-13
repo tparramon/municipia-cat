@@ -90,7 +90,6 @@ ajuntament(Acubells.net
 
 <!-- pàgina 2 -->
 
-Ajuntament de Cubells
 
 funcionalitat que ara no tenen, completant les infraestructures urbanístiques
 mínimes del nucli urbà.
@@ -147,12 +146,10 @@ resol iniciar l'expedient per a la modificació de l'ordenança número 5, regul
 la taxa per a la tramitació de llicències urbanístiques, d'acord amb el que disposa la
 Llei reguladora de les hisendes locals RDL 2/2004 de 5 de març.
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament(Acubells.net
 
 <!-- pàgina 3 -->
 
-Ajuntament de Cubells
 
 DECRET D'ALCALDIA NÚM. 57 de 19 d'octubre de 2011 mitjançant el qual es
 resol concedir la llicència urbanística sollicitada pel Sr. Xavier Alòs Lesmes, en
@@ -210,12 +207,10 @@ mateix material que el baixant, i pot ser de coure, xapa lacada o ferro colat pi
 (segons article 57 de les NSP-MSP). A més a més, cal assenyalar adequadament
 la posició de la grua a la via pública.
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntamentAcubells.net
 
 <!-- pàgina 4 -->
 
-Ajuntament de Cubells
 
 DECRET D'ALCALDIA NÚM. 65 de 8 de novembre de 2011 mitjançant el qual es
 resol concedir la llicència urbanística sotlicitada pel Sr. Pere Mariné per a prepicar
@@ -270,12 +265,10 @@ ha de ser la teula àrab o similar, es prohibeix la llosa i la rajola ceràmica,
 teula de formigó, però s'ha d'utilitzar el model de teula que més s'assembli a la
 teula àrab.
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntamentOcubells.net
 
 <!-- pàgina 5 -->
 
-Ajuntament de Cubells
 
 DECRET D'ALCALDIA NÚM. 70 de 7 de desembre de 2011 mitjançant el qual es
 resol Elaborar el pressupost de l'ens local per a l'anualitat 2012.
@@ -308,12 +301,10 @@ un total de despeses per valor de 1.296./786,04€ i un total de ingressos de 1.
 
 El pressupost es presenta anivellat i complint els principis d'estabilitat pressupostària.
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament Acubells.net
 
 <!-- pàgina 6 -->
 
-Ajuntament de Cubells
 
 DESPESES
 AREA
@@ -404,13 +395,11 @@ IFOTAL PRESSUPOST DESPESES
 
 1.256:786,04 € Í
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 
 ajuntament Acubelis.net
 
 <!-- pàgina 7 -->
 
-Ajuntament de Cubells
 
 INGRESSOS
 learirou) ARTICLE Ú covcePrel suscoNcgerel DENOMINACIÓ IMPORT TOTAL CAPÍTOL
@@ -489,13 +478,11 @@ ITOTAL PRESSUPOST INGRESSOS
 
 1.296.786,04 € J
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 
 ajuntamentòcubells.net
 
 <!-- pàgina 8 -->
 
-Ajuntament de Cubells
 Es sotmet a votació i s'aprova per quatre vots a favor i fres vots en contra.
 
 El Sr. Soldevila, voldria saber qui a confeccionat el pressupost presentat perquè
@@ -551,12 +538,10 @@ europeus ja que es compta en demanar la subvenció Viure al Poble quan surti la 
 convocatòria l'any vinent. El què està clar és que tota l'obra no es farà si no hi ha el
 finançament necessari.
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntamentAcubells.net
 
 <!-- pàgina 9 -->
 
-Ajuntament de Cubells
 
 Quant a despeses pressupostades, la partida de despesa en personal laboral
 passa a ser la de major quantia en despesa, la plantilla actual és de quatre places
@@ -615,12 +600,10 @@ establerta aquesta relació, l'ajuntament faria via subvenció l'aportació econ
 que cregui oportuna i raonable a aquest colectiu, renunciant a participar en
 beneficis, dèficits i possibles responsabilitats. És la nostra proposta.
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntamentAcubells.net
 
 <!-- pàgina 10 -->
 
-Ajuntament de Cubells
 
 Toti ser conscients de les dificultats que comporta tirar les coses endavant, sabem
 que tots els nostres arguments són exposats per intentar canviar alguns
@@ -686,12 +669,10 @@ Non BAG Na
 Tenint en compte que el dia 8 de novembre de 2011 es van certificar les ofertes que
 consten en l'expedient i el mateix dia es va constituir la Mesa de contractació, i es va
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament(ècubeils.net
 
 <!-- pàgina 11 -->
 
-Ajuntament de Cubells
 
 acordar de sotmetre la valoració de les ofertes al criteri del tècnic competent, redactor del
 projecte d'obres: Joan Vidal.
@@ -746,7 +727,6 @@ econòmica no ho permet.
 
 Es sotmeten a la consideració del ple les seguents factures:
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament Ècubells.net
 
 <!-- pàgina 12 -->
@@ -808,7 +788,6 @@ ajuntament Ècubells.net
 19/10/2011
 19/10/2011
 
-Ajuntament de Cubells
 
 MATERIAL ISIDRE
 
@@ -1038,7 +1017,6 @@ VVURTA
 BUFETE GONZALO ADVOCATS
 Endesa Energia XXI SL
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament Qcubells.net
 
 <!-- pàgina 13 -->
@@ -1102,7 +1080,6 @@ ajuntament Qcubells.net
 18/11/2011
 18/11/2011
 
-Ajuntament de Cubells
 
 LLUM CTRA. SEU, S/N
 
@@ -1329,12 +1306,10 @@ MOVISTAR
 
 BUFETE GONZALO ADVOCATS
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament(dcubells.net
 
 <!-- pàgina 14 -->
 
-Ajuntament de Cubells
 
 25/11/2011. PLA ESPECIAL DEL CATÀLEG DE MASIES I
 CONSELL COMARCAL DE LA
@@ -1407,12 +1382,10 @@ Com sigui que aquest concepte no té res a veure amb la suplència de despeses
 (desplaçament, dietes, etc.), sinó que més aviat es refereix a una retribució per
 treballs realitzats, doncs s'estan retribuint les hores de dedicació a raó de 15€/hora,
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament(Ècubells.net
 
 <!-- pàgina 15 -->
 
-Ajuntament de Cubells
 
 ni tampoc es refereix a prima per assistència a plens, nosaltres considerem que
 aquests pagaments són retribucions encobertes, i totalment contràries al que les
@@ -1470,12 +1443,10 @@ l'ocasionaria més despesa. És per això que desistim a plantejar-lo.
 Per a acabar la seva exposició, el Sr. Soldevila exposa que el grup d'ERC no demana cap
 pronunciament de l'alcalde sinó que només presenten al ple la seva valoració respecte als
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament(Òcubells.net
 
 <!-- pàgina 16 -->
 
-Ajuntament de Cubells
 informes de Secretaria perquè com a regidors assumeixen la seva part de responsabilitat
 en tan en quan tenen l'obligació de denunciar i posar en consideració de tots, aquests fets.
 L'altra part de responsabilitat correspon als qui han permés totes aquestes coses.
@@ -1493,5 +1464,4 @@ L'alcalde
 
 Josep Regué Montserrat
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament(dcubells.net

@@ -70,7 +70,6 @@ Oberta la sessió per la presidència, una vegada comprovada l’existència de 
 
 <!-- pàgina 2 -->
 
-Document anonimitzat 
 
 **<u>11. LLICÈNCIA D’OBRES 4/23 . ********** 12. LLICÈNCIA D’OBRES 5/23 . ********** 13.FACTURES</u>** 
 
@@ -103,7 +102,6 @@ Vist que l’Ajuntament de les Planes d’Hostoles ha de realitzar diverses cont
 
 <!-- pàgina 3 -->
 
-Document anonimitzat 
 
 |ASSOCIACIÓ<br>MUSICAL BALL|**************|1.050||CERCAVILA<br>I<br>AUDICIÓ<br>DE|
 |---|---|---|---|---|
@@ -131,7 +129,6 @@ A la vista de la documentació presentada, es proposa a la Junta de Govern Local
 
 <!-- pàgina 4 -->
 
-Document anonimitzat 
 
 **Segon.-** Notificar el present acord. 
 
@@ -166,7 +163,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 5 -->
 
-Document anonimitzat 
 
 |**5.-**|**PROPOSTA ACORD PETICIÓ SUBVENCIÓ**|
 |---|---|
@@ -200,7 +196,6 @@ Es proposa fer la petició per al programa A: Suport als municipis per a **per a
 
 <!-- pàgina 6 -->
 
-Document anonimitzat 
 
 Atès el que disposa la Llei 38/2003 General de Subvencions i el Reial Decret 887/2006 pel qual s’aprova el Reglament de la Llei 38/2003, General de Subvencions, es proposa a la Junta de Govern Local. 
 
@@ -235,7 +230,6 @@ A la vista del que s’exposa, es proposa a la Junta de Govern Local l’adopci�
 
 <!-- pàgina 7 -->
 
-Document anonimitzat 
 
 **Primer.** - **DEMANAR** la subvenció per sufragar les despeses de l’organització de la Fira de jocs i productes de la terra i iniciar-ne en conseqüència els tràmits necessaris per part de l’àrea corresponent. 
 
@@ -262,7 +256,6 @@ D’acord amb les bases específiques reguladores aprovades pel Ple de la Diputa
 
 <!-- pàgina 8 -->
 
-Document anonimitzat 
 
 **Segon.-** Tramitar la documentació d’acord amb les bases citades. 
 
@@ -296,7 +289,6 @@ Vist la sol·licitud de llicència d’obres per una actuació sotmesa a allò q
 
 <!-- pàgina 9 -->
 
-Document anonimitzat 
 
 |Tècnics:|Arquitecte :*********************|
 |---|---|
@@ -344,7 +336,6 @@ La llicència es pot extingir per caducitat, si les obres no s’inicien o no s�
 
 <!-- pàgina 10 -->
 
-Document anonimitzat 
 
 Igualment el titular podrà formular renúncia expressa abans de l’inici de les obres. 
 
@@ -392,7 +383,6 @@ LIQUIDACIÓ:
 
 <!-- pàgina 11 -->
 
-Document anonimitzat 
 
 |**l’escola Sant Cristòfol**||
 |---|---|
@@ -439,7 +429,6 @@ Vist l’informe favorable de l’arquitecte de data 8 de febrer de 2023 i d’a
 
 <!-- pàgina 12 -->
 
-Document anonimitzat 
 
 “Donat que l’article 9 bis del text refós de la Llei d’urbanisme preveu la instal·lació de plaques solars sobre les cobertes sense la modificació dels instruments de planejament, i que l’article 187 preveu que no és un acte de llicència prèvia s’emet informe **FAVORABLE** sobre la sol·licitud, amb inclusió de les següents condicions: 
 
@@ -486,7 +475,6 @@ L’import de la present liquidació s’haurà de satisfer en període voluntar
 
 <!-- pàgina 13 -->
 
-Document anonimitzat 
 
 b) Les notificacions del 16 a l’últim dia del mes, fins el dia 5 del segon mes següent. 
 
@@ -530,7 +518,6 @@ Vist l’informe favorable de l’arquitecte de data 8 de febrer de 2023 i d’a
 
 <!-- pàgina 14 -->
 
-Document anonimitzat 
 
 Terminis: 
 
@@ -581,7 +568,6 @@ Vist l’informe favorable de l’arquitecte de data 8 de febrer de 2023 i d’a
 
 <!-- pàgina 15 -->
 
-Document anonimitzat 
 
 - El termini màxim per a iniciar les obres és de 6 mesos, i d’un any per a finalitzar-les. “ 
 
@@ -627,7 +613,6 @@ L’ ingrés s’ha d’efectuar en el número de compte corrent de l’entitat 
 
 <!-- pàgina 16 -->
 
-Document anonimitzat 
 
 ## Posat a debat, s’aprova per **unanimitat.** 
 
@@ -678,7 +663,6 @@ Document anonimitzat
 
 <!-- pàgina 17 -->
 
-Document anonimitzat 
 
 |F/2023/150|06/02/2023|A 20230031|605,00|ITRAM COMUNICACIÓ|
 |---|---|---|---|---|

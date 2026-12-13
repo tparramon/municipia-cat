@@ -94,7 +94,6 @@ ajuntamentècubells.net
 
 <!-- pàgina 2 -->
 
-Ajuntament de Cubells
 
 uns 50. El Sr. Regué respon que es va basar en la festa que es va fer a Barcelona per a
 "persones que han dedicat més de 32 anys a la corporació local".
@@ -152,7 +151,6 @@ ajuntament Qcubells.net
 
 <!-- pàgina 3 -->
 
-Ajuntament de Cubells
 
 3. RÈGIM DE DEDICACIÓ DELS MEMBRES POLÍTICS D'AQUESTA
 CORPORACIÓ AIXÍ COM DE LA RETRIBUCIÓ QUE COMPORTA, Si ÉS EL CAS
@@ -216,7 +214,6 @@ ajuntamentAcubells.net
 
 <!-- pàgina 4 -->
 
-Ajuntament de Cubells
 
 ara ningú les ha cobrat tot i estar aprovades en el ple d'organització de la legislatura
 passada.
@@ -276,7 +273,6 @@ ajuntament ècubells.nei
 
 <!-- pàgina 5 -->
 
-Ajuntament de Cubells
 
 5. CREACIÓ i COMPOSICIÓ DE LA COMISSIÓ ESPECIAL DE COMPTES
 
@@ -333,7 +329,6 @@ ajuntamentòcubells.net
 
 <!-- pàgina 6 -->
 
-Ajuntament de Cubells
 
 El senyor alcalde per la seva banda respon que ell només ha vist la gestió de l'últim any
 liquidat i considera que el senyor Camps no ho ha fet tan malament com manifesta el senyor
@@ -392,7 +387,6 @@ ajuntamentècubells.net
 
 L de )
 
-Ajuntament de Cubells
 
 Per al senyor Soldevila això només són paraules perquè sobre paper no hi ha cap
 compromís. El senyor alcalde demana que s'esperin a veure els fets.

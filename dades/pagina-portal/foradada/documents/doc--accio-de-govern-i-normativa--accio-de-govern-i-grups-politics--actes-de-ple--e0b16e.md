@@ -70,7 +70,6 @@ Bàsiques
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 |Complementàries|732,23€|
 |---|---|
@@ -197,7 +196,6 @@ El finançament es pot realitzar a càrrec del romanent líquid de tresoreria, a
 
 <!-- pàgina 5 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Per tant, 
@@ -244,7 +242,6 @@ per a les quals la consignació és insuficient o inexistent en el pressupost or
 
 <!-- pàgina 6 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 2/ Crèdits extraordinaris: 
@@ -283,7 +280,6 @@ _<u>AJUNTAMENT DE FORADADA</u>_
 
 <!-- pàgina 7 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 **Total finançament :** 
 
@@ -324,7 +320,6 @@ L’aplicació barroera de l’article 155 de la Constitució espanyola, una mes
 
 <!-- pàgina 8 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 seus responsables polítics, ha aplicat mesures d’intervenció extraordinàries per controlar les finances de la Generalitat i per dissoldre i liquidar organismes administratius, acomiadar personal  i facilitar l’espoli del  nostre  patrimoni cultural,  entre  d’altres. També a l’empara d’aquest article s’han convocat les eleccions al Parlament de Catalunya del passat 21 de desembre. 
@@ -359,7 +354,6 @@ Es sotmet a votació i s’aprova amb el vot favorable de CINC membres    presen
 
 <!-- pàgina 9 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 ### **6. APROVAR EL SUPORT A L’ADF SANT MAMET PER A OPTAR A LA CREU DE SANT JORDI.** 

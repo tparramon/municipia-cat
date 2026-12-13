@@ -44,7 +44,6 @@ JGL060422
 
 <!-- pàgina 2 -->
 
-JGL060422 
 
 **<mark>COMPRA D´UN VEHICLE HÍBRID (BENZINA-ELÈCTRIC) PER A LA POLICIA LOCAL DE TIANA</mark>** 
 
@@ -80,7 +79,6 @@ JGL060422
 
 <!-- pàgina 3 -->
 
-JGL060422 
 
 **<mark>DESINFECCIÓ DE LA VIA PÚBLICA</mark>** 
 
@@ -112,7 +110,6 @@ JGL060422
 
 <!-- pàgina 4 -->
 
-JGL060422 
 
 del 2021 _,_ una despesa de 306,70 euros **,** (IVA inclòs) SERVEIS VIALS DEL VALLÈS SL, amb CIF B62175575 pel subministrament de senyals . (Exp. 973/22) 
 
@@ -134,7 +131,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors assist
 
 <!-- pàgina 5 -->
 
-JGL060422 
 
 <mark>l’informe emès per l’Arquitecte Municipal que diu el següent:</mark> 
 
@@ -172,7 +168,6 @@ JGL060422
 
 <!-- pàgina 6 -->
 
-JGL060422 
 
 <mark>FIANÇA GESTIO RESIDUS</mark> 
 
@@ -224,7 +219,6 @@ En conseqüència, es proposa a la Junta de Govern Local que adopti el següent
 
 <!-- pàgina 8 -->
 
-JGL060422 
 
 **Primer.** Adjudicar el contracte menor per a l'adjudicació del servei de suport tècnic de la taula de llums i so de la Sala Albéniz a la mercantil SITEC AUDIOVISUAL, SL per un import de 6.999,85 euros (IVA inclòs). 
 
@@ -246,7 +240,6 @@ La Coordinadora de Serveis Socials ha emès informe favorable respecte l’accep
 
 <!-- pàgina 9 -->
 
-JGL060422 
 
 1.- Acceptar la subvenció concedida per la Diputació de Barcelona, dins del fons de prestació “Finançament de programes de lluita contra la vulnerabilitat social i d’accions de millora dels serveis socials”, d’import 27.460,23 euros, codi 22/Y/318013. 
 
@@ -268,7 +261,6 @@ La Coordinadora de Serveis Socials ha emès informe favorable respecte l’accep
 
 <!-- pàgina 10 -->
 
-JGL060422 
 
 Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors assistents. 
 
@@ -291,7 +283,6 @@ En data 23 de març de 2022 es va emetre informe de valoració de les ofertes, p
 
 <!-- pàgina 11 -->
 
-JGL060422 
 
 En l'informe esmentat es fèia proposta d'adjudicació a favor de la mercantil CONTROL MOTOR SERVEIS AUTOMOBILÍSTICS, SL, segons la següent classificació de les ofertes: 
 
@@ -337,7 +328,6 @@ Increment del termini de garantia: Increment de dos anys sobre el termini de tre
 
 <!-- pàgina 13 -->
 
-JGL060422 
 
 **Sisè** . Publicar aquest acord al Perfil del contractant de l'Ajuntament de Tiana. 
 
@@ -359,7 +349,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors assist
 
 <!-- pàgina 14 -->
 
-JGL060422 
 
 manteniment d’espais verds i altra documentació relativa a les obres d’inversió. 
 
@@ -387,7 +376,6 @@ Vist l'informe tècnic que consta a l'expedient, s'acorda:
 
 <!-- pàgina 15 -->
 
-JGL060422 
 
 Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors assistents. 
 
@@ -421,7 +409,6 @@ Vist l’informe favorable d’intervenció, s’acorda:
 
 <!-- pàgina 16 -->
 
-JGL060422 
 
 <mark>- Aprovar, en els termes que han estat tramesos, el Compte de Gestió de Recaptació de Multes de Circulació de l’any 2021.</mark> 
 
@@ -489,7 +476,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 18 -->
 
-JGL060422 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -511,7 +497,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors assist
 
 <!-- pàgina 19 -->
 
-JGL060422 
 
 **Exp. 896/22.-** Autoritzar a xxx, de conformitat amb l’informe emès per l’Enginyera Tècnica Agrícola, per realitzar a la finca sita al c/Montalegre xxx, per treballs consistents en la tala de tres arbres, 3 xiprers (Cupressus Sempervirens). 
 
@@ -535,7 +520,6 @@ _=“ Fonaments de dret_
 
 <!-- pàgina 20 -->
 
-JGL060422 
 
 _Identificació planejament: PGM_ 
 
@@ -577,7 +561,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les
 
 <!-- pàgina 21 -->
 
-JGL060422 
 
 obres és de 7.532,20 euros, s’aprova la següent liquidació: - 15,06 euros per l'impost de construccions, instal·lacions i obres (95% bonificació). 
 
@@ -644,7 +627,6 @@ _En conclusió a tot l'exposat, informo favorablement respecte de la concessió 
 
 <!-- pàgina 23 -->
 
-JGL060422 
 
 Abans de l’inici de les obres caldrà avisar als Tècnics Municipals per l’acta de replanteig. 
 
@@ -670,7 +652,6 @@ _Identificació planejament: PGM_
 
 <!-- pàgina 24 -->
 
-JGL060422 
 
 _Classificació del sòl: SÒL URBÀ_ 
 
@@ -710,7 +691,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 25 -->
 
-JGL060422 
 
 - 10,27 euros per l'impost de construccions, instal·lacions i obres (95% bonificació). 
 
@@ -744,7 +724,6 @@ _Ordenança de Paisatge Urbà ES COMPLEIX_
 
 <!-- pàgina 26 -->
 
-JGL060422 
 
 _ES PROPOSA CP4 INSTAL·LACIÓ SOLAR FOTOVOLTAICA (<10KW) PER APROFITAMENT ELÈCTRIC_ 
 
@@ -778,7 +757,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors assist
 
 <!-- pàgina 27 -->
 
-JGL060422 
 
 **- Exp. 976/22.-** S’acorda restar assabentats de la comunicació prèvia d’obres realitzada per l’empresa Ingenia Solar Energy., en representació de xxx., per realitzar treballs consistents en la instal·lació solar fotovoltaica per aprofitament elèctric al Cr. Eduard Fontseré xxx, segons projecte presentat i de conformitat amb l’informe emès per l’Arquitecte Municipal que diu el següent: 
 
@@ -820,7 +798,6 @@ PRESSUPOST OBRA 48.138,44€
 
 <!-- pàgina 28 -->
 
-JGL060422 
 
 FIANÇA GESTIO RESIDUS 
 
@@ -850,7 +827,6 @@ En data 17 de març de 2022 a les 13:45, es va celebrar reunió de la mesa de co
 
 <!-- pàgina 29 -->
 
-JGL060422 
 
 Així mateix, es va requerir a la mercantil Constru- Eco Park, SL per tal que en el termini de deu dies hàbils, presentés la documentació acreditativa d'haver constituït la garantia definitiva per import de 5.904,07 euros. 
 
@@ -899,7 +875,6 @@ A proposta de la Regidoria de Cultura s'acorda:
 
 <!-- pàgina 31 -->
 
-JGL060422 
 
 <mark>1.- Aprovar el conveni de col·laboració amb l’Agrupació Amics de la Sardana  per a la realització del Festival de Cobles i Compositors 2022, segons text que consta a l’expedient  on s’inclou una aportació econòmica de 8.000 euros a imputar a l’aplicació pressupostària 3340.48902 “Conveni amics de la sardana”, on consta com a subvenció nominativa.</mark> 
 
@@ -923,7 +898,6 @@ Sotmesa la proposta a votació, és aprovada per tres vots a favor (Sra. Martore
 
 <!-- pàgina 32 -->
 
-JGL060422 
 
 <mark>l’abonament a la seva nòmina d'abril de</mark> **<mark>991,24 euros</mark>** <mark>a imputar a la partida</mark> 9200.15100 (gratificacions personal serveis generals). 
 
@@ -981,7 +955,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors assist
 
 <!-- pàgina 34 -->
 
-JGL060422 
 
 Vist l’informe d’inici d’expedient de data 29 de març de 2022 per servei manteniment alarmes edificis Municipals 
 
@@ -1009,7 +982,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 35 -->
 
-JGL060422 
 
 **Tercer.** Notificar a l’interessat amb el peu de recurs que correspongui. 
 
@@ -1041,7 +1013,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 36 -->
 
-JGL060422 
 
 la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -1067,7 +1038,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors assist
 
 <!-- pàgina 37 -->
 
-JGL060422 
 
 26.3.- Autoritzar i disposar, a càrrec de l'aplicació pressupostària 912022601 "Atencions Institucionals", del pressupost 2022, prorrogat de l'exercici 2021, una despesa de 2.165,90 euros, iva inclòs, a Dídac Atzet Llagostera, amb CIF XXX70.83XX, pel subministrament i organització de l'activitat "Ous de Pasqua". (Exp. 1058/22). 
 
@@ -1087,7 +1057,6 @@ A proposta de l’Àrea de Serveis Socials s’acorda:
 
 <!-- pàgina 38 -->
 
-JGL060422 
 
 2.- Autoritzar la Sra. Alcaldessa Presidenta, Marta Martorell Camps, per signar quants documents siguin necessaris per a l’efectiu compliment de l’anterior acord i per a la signatura del conveni indicat. 
 
@@ -1126,7 +1095,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 40 -->
 
-JGL060422 
 
 justificativa de la necessitat del contracte, hauran de regir el present contracte. 
 
@@ -1147,7 +1115,6 @@ Vist l'informe de necessitats emès pel tècnic de medi ambient en data 31 de ma
 
 <!-- pàgina 41 -->
 
-JGL060422 
 
 les ofertes, la classificació del contractista, el termini d'execució dels treballs i els següents aspectes econòmics: 
 
@@ -1173,7 +1140,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 42 -->
 
-JGL060422 
 
 per decret d’alcaldia 165/2019, de 3 de juliol, es proposa a la Junta de Govern Local que adopti la següent resolució: 
 
@@ -1201,7 +1167,6 @@ per decret d’alcaldia 165/2019, de 3 de juliol, es proposa a la Junta de Gover
 
 <!-- pàgina 43 -->
 
-JGL060422 
 
 <mark>De conformitat amb els informes que consten a l’expedient, s’acorda:</mark> 
 
@@ -1245,7 +1210,6 @@ Per tal que un conveni quedi exclòs de la LCSP no és suficient amb que el seu 
 
 <!-- pàgina 45 -->
 
-JGL060422 
 
 - b) El conveni ha d’establir o desenvolupar una cooperació entre les entitats  participants amb la finalitat de garantir  que els servei públics que els competent  es prestin  de manera que  s’assoleixin els objectius que tenen en comú. 
 
@@ -1271,7 +1235,6 @@ Vist l'informe proposta de la Regidoria d'Educació, s'acorda:
 
 <!-- pàgina 46 -->
 
-JGL060422 
 
 - Autoritzar a l'Associació Esportiva Art i Esport Badalona, amb NIF G67502534, representada pel Sr. Josep Porras Soliva, la utilització de l'equipament escolar de l'Escola Tiziana, per a la realitzacio d'un casal de Setmana Santa, els dies 11, 12, 13 i 14 d'abril, promogut per l'AMPA Tiziana. 
 

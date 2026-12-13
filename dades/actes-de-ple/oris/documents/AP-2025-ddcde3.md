@@ -109,7 +109,6 @@ dret a favor dels potencials beneficiaris, que no podran exigir cap indemnitzaci
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 3 -->
 
@@ -146,7 +145,6 @@ APROVAR LA 1A I ÚLTIMA CERTIFICACIÓ DE LES OBRES DEL PROJECTE CONSTRUCTIU DE T
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 4 -->
 
@@ -177,7 +175,6 @@ Fets
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 5 -->
 
@@ -213,7 +210,6 @@ Vist que totes les parts han donat el vistiplau a la 1a certificació.
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 6 -->
 
@@ -254,7 +250,6 @@ administracions públiques de Catalunya.
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 7 -->
 
@@ -298,7 +293,6 @@ La modificació proposada preveu uns crèdits extraordinaris per a les actuacion
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 8 -->
 
@@ -337,7 +331,6 @@ Per tot el que s’ha exposat, es proposa al ple l’adopció dels següents ACO
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 9 -->
 
@@ -372,7 +365,6 @@ Vist que s’ha procedit a publicar l’aprovació inicial de la modificació de
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 10 -->
 
@@ -409,7 +401,6 @@ Segon.- SUBSTITUIR l’article 20 dels estatuts del Consorci de la Vall del Ges,
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 11 -->
 
@@ -446,7 +437,6 @@ Proposo al Ple l’adopció l’acord següent:
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 12 -->
 
@@ -477,7 +467,6 @@ De l’informe redactat pel biòleg i enginyer tècnic agrícola Jordi Baucells 
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 13 -->
 
@@ -506,7 +495,6 @@ En data 2 de maig de 2025 l’Oficina Territorial Ambiental emet el document d�
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 14 -->
 
@@ -537,7 +525,6 @@ Administracions públiques afectades:
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 15 -->
 
@@ -576,7 +563,6 @@ Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 16 -->
 
@@ -613,7 +599,6 @@ Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 17 -->
 
@@ -656,7 +641,6 @@ Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 18 -->
 
@@ -697,7 +681,6 @@ Així mateix, es comprovà que la solvència econòmica i professional presentad
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 19 -->
 
@@ -754,7 +737,6 @@ Es dóna compte dels Decrets de l’alcalde següents:
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 20 -->
 
@@ -798,7 +780,6 @@ Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 **Ajuntament d' Orís** 
 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 21 -->
 
@@ -837,7 +818,6 @@ Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 22 -->
 
@@ -868,7 +848,6 @@ Presentat, per la interventora l’estat d’execució del pressupost, el resum 
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 23 -->
 
@@ -905,7 +884,6 @@ S’entén per número de dies de pagament, els dies transcorreguts des de la da
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 24 -->
 
@@ -949,7 +927,6 @@ Els càlculs que configuren el Període Mig de Pagament de l’Ajuntament d’Or
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 25 -->
 
@@ -968,4 +945,3 @@ Aquesta tresoreria adjunta al present informe, les dades sobre el PMP 2025 1r tr
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070

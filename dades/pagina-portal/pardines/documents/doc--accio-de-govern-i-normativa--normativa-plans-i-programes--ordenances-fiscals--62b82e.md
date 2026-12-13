@@ -107,7 +107,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 4. Es poden fer actuacions automatitzades per a constatar la concurrència dels requisits que estableix l’ordenament jurídic, declarar les conseqüències previstes, adoptar les 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 3 -->
 
@@ -151,7 +150,6 @@ resolucions i comunicar o certificar les dades, els actes, les resolucions o els
 
 5. Els contribuents no tindran dret a obtenir còpia d’aquells documents que, figurant a l’expedient, afectin a interessos de tercers o a la intimitat d’altres persones. La resolució 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 4 -->
 
@@ -195,7 +193,6 @@ Les sol·licituds dels contribuents relatives a la identificació dels responsab
 
 1. Sempre que no s'expressi una altra cosa, quan els terminis s'assenyalin per dies, s'entén que són hàbils, i s'exclouen del còmput els diumenges i els declarats festius. Quan els terminis es fixin per dies naturals, es farà constar a les notificacions. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 5 -->
 
@@ -243,7 +240,6 @@ Les persones jurídiques, o col·lectius de persones físiques que, amb motiu de
 
 2. S’ assenyalen en concret els següents terminis, d’interès particular: 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 6 -->
 
@@ -289,7 +285,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 1. Quan es tracti d’ingressos la gestió dels quals ha estat delegada en el Consorci Servei de Recaptació Cerdanya-Ripollès, correspondrà a aquesta entitat la publicació del calendari fiscal en el BOP i també en la seva seu electrònica. La consulta telemàtica dels períodes de cobrança dels tributs municipals serà possible al llarg de tot l’exercici, mitjançant accés a la seu electrònica i/o altres mitjans disponibles del Consorci Servei de recaptació Cerdanya-Ripollès. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 7 -->
 
@@ -341,7 +336,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 3. La manca de presentació de declaracions de forma completa i correcta, necessàries perquè l’Ajuntament pugui practicar la liquidació d’aquells tributs que no s’exigeixen pel procediment d’autoliquidació, constitueix infracció tributària, excepte que l’interessat regularitzi la seva situació sense requeriment de l’Administració. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 8 -->
 
@@ -383,7 +377,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 5. L’acord de concessió o denegació dels beneficis fiscals de caràcter pregat s’adoptarà en el termini de sis mesos comptats des de la data d’aquella sol·licitud. Si no es dicta resolució en aquest termini, la sol·licitud formulada s’entendrà desestimada. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 9 -->
 
@@ -435,7 +428,6 @@ En el procediment s’haurà de concedir audiència a aquells a favor dels quals
 
 2. Es rectificaran en qualsevol moment, d'ofici o a instància de l'interessat, els errors materials, de fet i els aritmètics, sempre que no hagin transcorregut quatre anys des que es va dictar l'acte objecte de rectificació. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 10 -->
 
@@ -483,7 +475,6 @@ En aquest cas, l’import de la garantia només haurà de cobrir el deute suspè
 
 3. Fins que la liquidació del deute tributari executat sigui ferma en via administrativa i judicial, no es podrà procedir a l’alienació dels béns i drets embargats en el curs del procediment de constrenyiment, llevat que es tractés de supòsits de força major, béns peribles, béns en els que existeixi un risc de pèrdua imminent de valor o quan el contribuent sol·liciti de forma expressa la seva alienació. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 11 -->
 
@@ -531,7 +522,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 3. El pagament efectiu haurà de produir-se en el termini de tres mesos des de la data de la proposta de pagament, que coincidirà amb la data de la resolució que acordi la devolució. Respecte als tipus d’interès, s’aplicarà el vigent al llarg del període segons el que preveu l’Article 26.6 de la Llei general tributària. Consegüentment, si s’hagués modificat caldrà periodificar i aplicar a cada any o fracció el tipus d’interès de demora fixat per a l’exercici per la Llei de pressupostos de l’Estat. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 12 -->
 
@@ -585,7 +575,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 1. La gestió recaptatòria dels crèdits tributaris i qualssevol altres de dret públic que hagi estat delegada en el Consorci Servei de Recaptació Cerdanya-Ripollès la portaran a terme els serveis centrals i perifèrics, i correspondrà als òrgans i al personal que hi és adscrit l'exercici de competències i funcions segons el que es preveu en el seu Reglament orgànic i funcional. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 13 -->
 
@@ -647,7 +636,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 # **Article 34. Successors en els deutes tributaris** 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 14 -->
 
@@ -707,7 +695,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 # **Article 37. Compensació** 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 15 -->
 
@@ -753,7 +740,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
    - Embarg de diner efectiu o en comptes obertes en entitats de crèdit. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 16 -->
 
@@ -809,7 +795,6 @@ Sens perjudici de la possible rehabilitació de l’expedient cas que es modifiq
 
    - i) Comprovar el valor dels drets, rendes, productes, béns, patrimonis, empreses i d’altres elements quan sigui necessari per a determinar les obligacions tributàries. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 17 -->
 
@@ -869,7 +854,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 1. El procediment d’inspecció s’iniciarà: 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 18 -->
 
@@ -901,7 +885,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 3. Les actes d’inspecció seran de conformitat, disconformitat o amb acord. Si l’obligat tributari o el seu representant no compareixen el dia assenyalat o es neguen a rebre-les o a subscriure , s’han d’estendre actes de  disconformitat. La incompareixença suposarà una dilació no imputable a l’Administració pel temps que transcorri des de la data assenyalada 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 19 -->
 
@@ -941,7 +924,6 @@ Qualsevol subjecte infractor tindrà la consideració de deutor principal.
 
 3. S’entendrà que hi ha ocultació de dades a l’Administració tributària local quan no es presentin declaracions, s’hi incloguin fets o operacions inexistents o amb imports falsos o s’hi ometin totalment o parcialment operacions, ingressos, rendes, productes, béns o qualsevol altra dada que incideixi en la determinació del deute tributari, sempre que la incidència del deute tributari derivat de l’ocultació en relació amb la base de la sanció sigui superior al 10%. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 20 -->
 
@@ -991,7 +973,6 @@ Els criteris de graduació s’han d’aplicar simultàniament.
 
       - Aquesta reducció s’exigirà sense més tràmit que la notificació a l’interessat si interposa recurs contenciós administratiu contra la regularització o la sanció contingudes en un acta amb acord, si no ingressa en període voluntari, o en els 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 21 -->
 
@@ -1043,7 +1024,6 @@ Aquest termini de prescripció s’interromprà per qualsevol acció de l’Admi
 
 # **Article 51. Infracció tributària per obtenir indegudament devolucions** 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 22 -->
 
@@ -1099,7 +1079,6 @@ S’entén produïda aquesta circumstància quan el subjecte infractor, degudame
 
    - a) No facilitar l’examen de documents, informes, antecedents, llibres, registres, fitxers, factures, justificants i assentaments de comptabilitat principal o auxiliar, 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 23 -->
 
@@ -1143,7 +1122,6 @@ programes i arxius informàtics, sistemes operatius i de control i qualsevol alt
 
 6. L’expedient s’iniciarà a proposta del funcionari que hagi dut a terme les actuacions de gestió, inspecció o recaptació, respectivament, amb autorització, de l’inspector en cap o 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 24 -->
 
@@ -1185,7 +1163,6 @@ de l’òrgan competent per a dictar els actes administratius que posen fi als p
 
 Els beneficis fiscals concedits a l’empara de les ordenances fiscals d’aquest municipi i que es puguin estendre a exercicis successius al del seu reconeixement, mantindran la seva vigència per a aquests exercicis futurs sempre i quan es prevegi la seva concessió a l’ordenança fiscal corresponent a l’any en qüestió i, en tot cas, es requerirà que el subjecte passiu reuneixi els requisits que per al seu gaudiment s’estableixi a dita ordenança que li resulti d’aplicació l’exercici objecte de tributació. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 25 -->
 
@@ -1199,7 +1176,6 @@ Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodue
 
 Primera. S'autoritza l’Alcalde per a dictar totes les instruccions que siguin necessàries per al desenvolupament i l'aplicació de la present ordenança 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 26 -->
 
@@ -1261,7 +1237,6 @@ Aquells que, sense estar compresos en els apartats anteriors, compleixen les con
 
 2. Prèvia sol·licitud del subjecte passiu, també estaran exempts els següents béns: 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 27 -->
 
@@ -1283,7 +1258,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 3. L’Administració emetrà els rebuts i les liquidacions tributàries a nom del titular del dret constitutiu del fet imposable. Si, com a conseqüència de la informació facilitada per la Direcció General del Cadastre, es conegués més d'un titular, es faran constar un màxim de dos, sense que aquesta circumstància impliqui la divisió de la quota. No obstant, quan un bé immoble o dret sobre aquest pertanyi a dos o més titulars es podrà sol·licitar la divisió de la quota tributària, sent indispensable aportar les dades personals i els domicilis de la resta dels obligats al pagament, així com els documents públics acreditatius de la proporció en què cadascú participa en el domini o dret sobre l’immoble. No es podrà dividir la quota en aquells supòsits que, com a conseqüència de dita divisió resultin quotes líquides d’import inferior als mínims establerts als apartats 1.a) i 1.b) de l’article 5. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 28 -->
 
@@ -1327,7 +1301,6 @@ Una vegada acceptada per l’Administració la sol·licitud de divisió, les dad
 
    - c) Per la consideració de família nombrosa es comptabilitzaran únicament els membres d’unitat familiar empadronats el municipi i en el mateix immoble. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 29 -->
 
@@ -1377,7 +1350,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
    - d) L’adquisició de la propietat per qualsevol títol, així com la seva consolidació. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 30 -->
 
@@ -1431,7 +1403,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 5. No serà necessària la notificació individual de les liquidacions tributàries en els supòsits que, portant-se a terme un procediment de valoració col·lectiva, s’hagin practicat prèviament les notificacions del valor cadastral i base liquidable. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 31 -->
 
@@ -1475,7 +1446,6 @@ Els preceptes d’aquesta Ordenança fiscal que, per raons sistemàtiques reprod
 
 # **Disposició transitòria. Beneficis fiscals preexistents o concedits a l’empara de la present ordenança** 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 32 -->
 
@@ -1489,7 +1459,6 @@ Així mateix, la quantia i l’abast del benefici fiscal seran, per a cada exerc
 
 Aquesta Ordenança, aprovada pel ple en sessió celebrada el dia 6 de novembre de 2018 entrarà en vigor el dia 1 de gener de 2019 i continuarà vigent mentre no s’acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats continuaran vigents. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 33 -->
 
@@ -1545,7 +1514,6 @@ No constitueix fet imposable d'aquest impost l'exercici de les activitats següe
 
    - c) Els següents subjectes passius: 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 34 -->
 
@@ -1583,7 +1551,6 @@ Són subjectes passius d'aquest impost les persones físiques o jurídiques i le
 
 2. Les obligacions tributàries pendents de les societats i entitats amb personalitat jurídica dissoltes i liquidades es transmetran als socis, copartíceps o cotitulars, que quedaran obligats solidàriament fins els límits següents: 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 35 -->
 
@@ -1639,7 +1606,6 @@ Quan al moment de practicar la liquidació es desconegui l’import net del volu
 
 # **Article 9. Coeficients de situació** 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 36 -->
 
@@ -1677,7 +1643,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 3. Igualment, en el cas de baixa per cessament en l'exercici de l'activitat, les quotes es prorratejaran per trimestres naturals, excloent-ne aquell en què s'hagi produït el cessament esmentat. Amb aquesta finalitat, els subjectes passius podran demanar la devolució de la part de la quota corresponent als trimestres naturals en els quals no s'hagi exercit l'activitat. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 37 -->
 
@@ -1717,7 +1682,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 Les modificacions produïdes per la Llei de pressupostos generals de l'Estat o qualsevol altra norma de rang legal que afectin qualsevol element del present impost seran d'aplicació automàtica dins l'àmbit d’aquesta Ordenança. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 38 -->
 
@@ -1725,7 +1689,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 Aquesta Ordenança, aprovada pel ple en sessió celebrada el dia 6 de novembre de 2018 entrarà en vigor el dia 1 de gener de 2019 i continuarà vigent mentre no s’acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats continuaran vigents. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 39 -->
 
@@ -1775,7 +1738,6 @@ El tipus de gravamen d’aquest impost a aplicar a cada llicència és de **3,50
 
    - b) Una bonificació del 50% a favor de les construccions, instal·lacions o obres a les quals  s’incorporin sistemes per a l’aprofitament tèrmic o elèctric de l’energia solar o bé altres energies renovables. L’aplicació d’aquesta  bonificació està condicionada al fet que les instal·lacions per a producció de calor incloguin 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 40 -->
 
@@ -1815,7 +1777,6 @@ Quan es concedeixi la llicència preceptiva es practicarà una autoliquidació a
 
 3. En el cas que, per les obres majors no es disposi pressupost visat pel Col·legi Oficial corresponent, i que, per les obres menors no es disposi de la memòria valorada o projecte, la base imposable serà determinada pels mòduls següents: 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 41 -->
 
@@ -1875,7 +1836,6 @@ La quantitat que s’ha de dipositar la fixen els serveis tècnics municipals, i
 
 La fiança s’ha de presentar prèviament a l’obtenció de l’autorització municipal. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 42 -->
 
@@ -1913,7 +1873,6 @@ Les modificacions produïdes per la Llei de pressupostos generals de l'Estat o q
 
 Aquesta Ordenança, aprovada pel ple en sessió celebrada el dia 6 de novembre de 2018 entrarà en vigor el dia 1 de gener de 2019 i continuarà vigent mentre no s’acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats continuaran vigents. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 43 -->
 
@@ -1959,7 +1918,6 @@ b) Negoci jurídic "inter vivos", sia de caràcter onerós o gratuït.
 
 <mark>12. Les aportacions o transmissions de béns immobles realitzades per la Societat de Gestió d'Actius Procedents de la Reestructuració Bancària (SAREB), o per les entitats constituïdes per aquesta per a complir amb el seu objecte social, als fons d'actius bancaris (FAB), a que es refereix la disposició addicional desena de la Llei 9/2012, de 14 de novembre, de reestructuració i resolució d'entitats de crèdit. 13. Les aportacions o transmissions de béns mobles realitzades entre els citats fons d'actius bancaris (FAB) durant el període de temps de manteniment de l'exposició del Fons de Reestructuració Ordenada Bancària</mark> 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 44 -->
 
@@ -1999,7 +1957,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 <mark>Respecte al concepte d'unitat familiar, s'estarà a allò que es disposa a la Llei 35/2006, de 28 de novembre, de l'Impost sobre la renda de les persones físiques i de modificació parcial de les lleis dels Impostos sobre</mark> 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 45 -->
 
@@ -2039,7 +1996,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 <mark>No obstant això, quan el valor sigui conseqüència d’una Ponència de valors que no reflecteixi modificacions de planejament aprovades amb anterioritat, es podrà liquidar provisionalment aquest impost d’acord amb el mateix. En aquests casos, en la liquidació definitiva s’aplicarà el valor dels terrenys obtingut conforme als procediments de valoració col·lectiva que s’instrueixin, referit al moment de la meritació. Quan aquesta data no coincideixi amb la data d’efectivitat dels nous valors cadastrals, aquests es corregiran aplicant els</mark> 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 46 -->
 
@@ -2069,7 +2025,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 <mark>7. La base imposable es calcularà aplicant sobre el valor del terreny en el moment de la meritació, determinat d’acord amb allò establert en l’apartat A) anterior, el coeficient que correspongui segons el període de generació de l’increment de valor: Període de generació Coeficient Inferior a 1 any (màxim 0,14) 1 any (0,13) 2 anys (0,15) 3 anys (0,16) 4 anys (0,17) 5 anys (0,17) 6 anys (0,16) 7 anys (0,12) 8 anys (0,10) 9 anys (0,09) 10 anys (0,08)</mark> 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 47 -->
 
@@ -2097,7 +2052,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 <mark>1. S’estableix liquidació com a forma de gestió general del tribut, que suposa l’obligació del subjecte passiu de declarar les dades i determinar el deute tributari, les quals han de ser comunicades a l’Ajuntament en els terminis establerts a l’apartat 7 d’aquest article,</mark> **<mark>excepte en el supòsit a què es refereix el paràgraf</mark>** 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 48 -->
 
@@ -2149,7 +2103,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 <mark>3. Els obligats tributaris podran instar de l'Administració municipal declaració de conformitat amb l'autoliquidació practicada o la seva rectificació i devolució, si escau, de l'ingrés indegut abans que s'hagi</mark> 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 49 -->
 
@@ -2183,7 +2136,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 <mark>4. Totes les actuacions de gestió, inspecció i recaptació que dugui a terme l'Organisme de Gestió Tributària s'ajustaran al que preveu la normativa vigent i la seva Ordenança general de gestió, inspecció i recaptació, aplicable als processos de gestió dels ingressos locals, la titularitat dels quals correspon als municipis de la província de Girona que han delegat les seves facultats en la Diputació. 5. No obstant l'anterior, en els casos en què la gestió hagi estat delegada en la Diputació de Girona l'Ajuntament es reserva la facultat de realitzar per si mateix i sense necessitat d'avocar de forma expressa la competència, les facultats d'aprovar determinades actuacions singulars de recaptació, concedir beneficis</mark> 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 50 -->
 
@@ -2201,7 +2153,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 Jordi Hubach Claramunt. Alcalde 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 51 -->
 
@@ -2249,7 +2200,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 2. Per poder gaudir dels beneficis fiscals a què es refereixen les lletres e) i g) de  l’apartat 1 d’aquest article, els interessats hauran d’instar-ne la concessió indicant les característiques dels vehicles, la matrícula i la causa del benefici. Un cop declarada l’exempció per l’Ajuntament, s’expedirà un document que acrediti la seva concessió. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 52 -->
 
@@ -2305,7 +2255,6 @@ Són subjectes passius d’aquest impost les persones físiques o jurídiques i 
 
 La potència fiscal expressada en cavalls fiscals és l’establerta d’acord amb el que disposa l’annex V del Reglament general de vehicles RD 2822/1998, de 23 de desembre. Llevat de determinació legal en contra, per a la determinació de les diverses classes de vehicles s’estarà al que es disposa en el Reglament general de vehicles. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 53 -->
 
@@ -2353,7 +2302,6 @@ Pels casos en què la categoria del vehicle segons el Reglament General de Vehic
 
 1. La gestió, la liquidació, la inspecció, la recaptació i la revisió dels actes dictats en via de gestió tributària, corresponen a l’Ajuntament del domicili que consti en el permís de circulació del vehicle. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 54 -->
 
@@ -2393,7 +2341,6 @@ Les modificacions produïdes per Llei de Pressupostos Generals de l’Estat o al
 
 Aquesta Ordenança, aprovada pel ple en sessió celebrada el dia 6 de novembre de 2018 entrarà en vigor el dia 1 de gener de 2019 i continuarà vigent mentre no s’acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats continuaran vigents. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 55 -->
 
@@ -2448,7 +2395,6 @@ A l'empara d’allò que disposen els articles 57 i 20.4s) del text refós de la
 
 3. Per tal que l’eventual concessió del benefici fiscal pugui tenir efecte en l’exercici en curs, la persona interessada haurà de formular la sol·licitud abans esmentada des del dia en què es merita el tribut i com a màxim fins abans que conclogui el període d’un mes a comptar 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 56 -->
 
@@ -2498,7 +2444,6 @@ Per a exercicis successius, l'acreditació s'haurà d'efectuar abans de l'1 de f
 
 En cas que no es dugui a terme l'esmentada acreditació en el termini indicat, l'Ajuntament considerarà que el titular de l’activitat generadora d'aquests residus comercials i domèstics 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 57 -->
 
@@ -2548,7 +2493,6 @@ generats per les indústries s'acull al sistema de recollida, transport i tracta
 
 # **Article 15. Infraccions i sancions** 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 58 -->
 
@@ -2564,7 +2508,6 @@ Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodue
 
 Aquesta Ordenança, aprovada pel ple en sessió celebrada el dia 6 de novembre de 2018 entrarà en vigor el dia 1 de gener de 2018 i continuarà vigent mentre no s’acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats continuaran vigents. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 59 -->
 
@@ -2624,7 +2567,6 @@ A aquest efecte, s’aplicarà la tarifa següent:
 |- Per depuració,cada m³|0,50|
 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 60 -->
 
@@ -2666,7 +2608,6 @@ Si la gestió, la inspecció i la recaptació del tribut han estat delegades tot
 
 Aquesta Ordenança, aprovada pel ple en sessió celebrada el dia 6 de novembre de 2018 entrarà en vigor el dia 1 de gener de 2019 i continuarà vigent mentre no s’acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats continuaran vigents. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 61 -->
 
@@ -2728,7 +2669,6 @@ Constitueix el fet imposable de la taxa la prestació del servei de distribució
 
 # **Article 8.  Règim de declaració i d’ingrés** 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 62 -->
 
@@ -2768,7 +2708,6 @@ Els preceptes d’aquesta Ordenança fiscal que, per raons sistemàtiques reprod
 
 Aquesta Ordenança, aprovada pel ple en sessió celebrada el dia 6 de novembre de 2018 entrarà en vigor el dia 1 de gener de 2019 i continuarà vigent mentre no s’acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats continuaran vigents. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 63 -->
 
@@ -2827,7 +2766,6 @@ Constitueix el fet imposable de la taxa la prestació de serveis públics en el 
 
 2. En situacions d’escassa capacitat econòmica, les tarifes contingudes en el punt anterior es reduiran en un 20%. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 64 -->
 
@@ -2871,7 +2809,6 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a la
 
 4. No obstant l’anterior, en els casos en que la gestió hagi estat delegada en el Consorci, l’Ajuntament es reserva la facultat de realitzar per si mateix i sense necessitat d’avocar de forma expressa la competència, les facultats d’aprovar determinades actuacions singulars de recaptació, concedir beneficis fiscals, realitzar liquidacions per determinar els deutes tributaris o aprovar l’anul·lació, total o parcial, de les liquidacions respecte de la taxa aquí regulada, quan circumstàncies organitzatives, tècniques o de distribució competencial dels serveis municipals ho facin convenient. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 65 -->
 
@@ -2881,7 +2818,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 Aquesta Ordenança, aprovada pel ple en sessió celebrada el dia 6 de novembre de 2018 entrarà en vigor el dia 1 de gener de 2019 i continuarà vigent mentre no s’acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats continuaran vigents. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 66 -->
 
@@ -2937,7 +2873,6 @@ Constitueix el fet imposable de la taxa la utilització privativa o l’aprofita
 |Tot tipus de rètols|3,30€ / ml / any|
 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 67 -->
 
@@ -2985,7 +2920,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 4. Quan els elements tributaris declarats en l’autoliquidació no coincideixin amb els que realment han determinat la magnitud de la utilització privativa o l’aprofitament especial del domini públic local, caldrà presentar una declaració complementària en el termini d’un mes comptat des de la data en què es coneix la variació. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 68 -->
 
@@ -3015,7 +2949,6 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a la
 
 Aquesta Ordenança, aprovada pel ple en sessió celebrada el dia 6 de novembre de 2018 entrarà en vigor el dia 1 de gener de 2019 i continuarà vigent mentre no s’acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats continuaran vigents. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 69 -->
 
@@ -3057,7 +2990,6 @@ El fet imposable de la taxa el constitueix l'activitat municipal, tècnica i adm
 
 2. Del cost que s’assenyala en la lletra a) del número anterior se n’exclou el que correspon a la maquinaria i a les instal·lacions industrials i mecàniques. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 70 -->
 
@@ -3110,7 +3042,6 @@ Per a la següents intervencions municipals s’estableixen les següents tarife
 
 1. Les persones interessades en l'obtenció d'una llicència d'obres o en realitzar una comunicació prèvia en matèria urbanística presentaran, prèviament, la instància corresponent en el Registre General i adjuntaran un certificat expedit per tècnic competent, 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 71 -->
 
@@ -3144,7 +3075,6 @@ Els preceptes d’aquesta Ordenança fiscal que, per raons sistemàtiques reprod
 
 Aquesta Ordenança, aprovada pel ple en sessió celebrada el dia 6 de novembre de 2018 entrarà en vigor el dia 1 de gener de 2019 i continuarà vigent mentre no s’acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats continuaran vigents. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 72 -->
 
@@ -3190,7 +3120,6 @@ La quantia de la taxa serà la resultant d'aplicar les següents tarifes:
 |3.1. Tramitació de procediment de llicència ambiental municipal d’activitats exercides en<br>locals tancats o recintes amb una superfície de fins a 500 m2, o de llur modificació<br>substancial.|600,00|
 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 73 -->
 
@@ -3235,13 +3164,11 @@ Els preceptes d’aquesta Ordenança fiscal que, per raons sistemàtiques reprod
 
 # **Disposició final** 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 74 -->
 
 Aquesta Ordenança, aprovada pel ple en sessió celebrada el dia 6 de novembre de 2018 entrarà en vigor el dia 1 de gener de 2019 i continuarà vigent mentre no s’acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats continuaran vigents. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 75 -->
 
@@ -3293,7 +3220,6 @@ No s’aplicaran bonificacions ni reduccions per a la determinació del deute.
 |**Epígraf 4. Documents de sanitat i consum.**||
 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 76 -->
 
@@ -3338,7 +3264,6 @@ Els preceptes d’aquesta Ordenança fiscal que, per raons sistemàtiques reprod
 
 Aquesta Ordenança, aprovada pel ple en sessió celebrada el dia 6 de novembre de 2018 entrarà en vigor el dia 1 de gener de 2019 i continuarà vigent mentre no s’acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats continuaran vigents. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 77 -->
 
@@ -3394,7 +3319,6 @@ A l’empara del que preveuen els articles 15, 58 i 34.3 de del text refós de l
 
    - m) Per la realització, l'establiment o ampliació de qualsevulla altres obres o serveis municipals, quan de les mateixes derivi un benefici o augment de valor dels béns dels subjectes passius. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 78 -->
 
@@ -3440,7 +3364,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 3. El cost total pressupostat de les obres o serveis tindrà caràcter de simple previsió. Si el cost real resulta major o menor que el previst, hom prendrà aquell a efectes del càlcul de les quotes corresponents. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 79 -->
 
@@ -3470,7 +3393,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 5. Quan el trobament de dues façanes estigui formada per un xamfrà o s'uneixin en una corba, es consideraran als efectes de la mesura de la longitud de la façana la meitat de la longitud del xamfrà o la meitat del desenvolupament de la corba, que se sumaran a les longituds de les façanes immediates. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 80 -->
 
@@ -3504,7 +3426,6 @@ Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.ca
 
 6. En la hipòtesi que l'acord concret d'ordenació no l'aprovés una d'aquestes entitats, la unitat d'actuació quedarà sense efecte, i cada una d'elles adoptarà, per separat, les decisions que s'escaiguin. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 81 -->
 
@@ -3542,7 +3463,6 @@ Els preceptes d’aquesta Ordenança fiscal que, per raons sistemàtiques reprod
 
 Aquesta Ordenança, aprovada pel ple en sessió celebrada el dia 6 de novembre de 2018 entrarà en vigor el dia 1 de gener de 2019 i continuarà vigent mentre no s’acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats continuaran vigents. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 82 -->
 
@@ -3583,7 +3503,6 @@ Sense perjudici del previst en el paràgraf anterior, serà precís dipositar l�
 
 Aquesta Ordenança, aprovada pel ple en sessió celebrada el dia 6 de novembre de 2018 entrarà en vigor el dia 1 de gener de 2019 i continuarà vigent mentre no s’acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats continuaran vigents. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 83 -->
 
@@ -3623,7 +3542,6 @@ a) Quan no existeixi limitació de responsabilitat patrimonial, la quantia ínte
 
 b) Quan legalment s’hagi limitat la responsabilitat, el valor de la quota de liquidació que els correspongui. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 84 -->
 
@@ -3669,7 +3587,6 @@ c) Lloguers, cànons, o drets d’interconnexió percebuts d’altres empreses s
 
 4. No s’inclouran entre els ingressos bruts, a aquests efectes, els impostos indirectes que graven els serveis prestats ni les partides o quantitats cobrades per compte de tercers que no 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 85 -->
 
@@ -3711,7 +3628,6 @@ b) Quan el gaudiment de l’aprofitament especial a què es refereix l’article
 
 3. Les empreses que utilitzin xarxes alienes hauran d’acreditar la quantitat satisfeta als titulars de les xarxes per tal de justificar la minoració d’ingressos a què es refereix l’article 5.2 de la present Ordenança. Aquesta acreditació s’acompanyarà de la identificació de l’empresa o entitat propietària de la xarxa utilitzada així com el seu import, mitjançant el resum anual (model TA-10), durant el mes d’abril de l’exercici següent. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 86 -->
 
@@ -3743,7 +3659,6 @@ Els preceptes d’aquesta Ordenança fiscal que, per raons sistemàtiques reprod
 
 La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació en sessió celebrada el ... i que ha quedat definitivament aprovada en data...., regirà des del dia 1 de gener de 20xx i es mantindrà vigent fins la seva modificació o derogació expressa.” 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 87 -->
 
@@ -3759,7 +3674,6 @@ TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL, A<br>FAVOR D'EMPRESES E
 <!-- Start of picture text -->
 El pagament d'aquest deute s'ha de fer efectiu mitjançant la presentació d'aquest document a qualsevol oficina de les següents entitats<br>bancàries, fins l’últim dia del mes següent a l’immediat hàbil posterior a cada trimestre natural.  Transcorregut aquest termini sense<br>efectuar l’ingrés s’iniciarà la recaptació en període executiu de conformitat amb l’article 161 de la Llei 57/2003, de 17 de<br>desembre, General Tributària.<br>El pago de esta deuda se debe realizar en efectivo mediante presentación de este documento en cualquier oficina de las siguientes<br>entidades bancarias, hasta el último día del mes siguiente al inmediato hábil posterior a cada trimestre natural.  Transcurrido este plazo<br>sin efectuar el ingreso se iniciará la recaudación en período ejecutivo de conformidad con el artículo 161 de la Ley 57/2003,<br>de 17 de diciembre, General Tributaria.<br>La Caixa<br>Núm. de validació  / Núm. de validación  DATA DE PRESENTACIÓ<br>NIF de validació   / NIF de validación  Fecha de presentación<br>CPR: 9052378 EXEMPLAR PER L'ENTITAT BANCARIA / EJEMPLAR PARA LA ENTIDAD BANCARIA<br>NIF:    Entitat emissora / Entidad emisora:  Mod.:  Justificant / Justificante:  Import / Importe:<br>SUBJECTE PASSIU:   CIF. Ent. emissora / CIF. Ent. emisora:<br>SUJETO PASIVO:<br>DOMICILI FISCAL:<br>DOMICILIO FISCAL:<br>POBLACIÓ:<br>POBLACIÓN: 905231700080430200089265<br><!-- End of picture text -->
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 88 -->
 
@@ -3782,21 +3696,18 @@ Tipus de subministrament<br>Nombre de percepcions relacionades en la declaració
 <!-- Start of picture text -->
 Cognoms i nom de la persona amb qui relacionar-se<br>Telèfon<br>Espai reservat per a l’ajuntament / Ens<br>Data:  delegat<br>Firma del declarant o representant:<br>Firmat:<br>Càrrec:<br><!-- End of picture text -->
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 89 -->
 
 <!-- Start of picture text -->
 Taxa per aprofitament especial del domini públic local, a favor d’empreses<br>explotadores de serveis d’interès general<br>Model TA-10  Relació de perceptors<br>NIF declarant  Exercici  Municipi  Full núm.<br>NIF perceptor  Denominació social<br>Import total percepcions (“drets d'interconnexió”)<br>NIF perceptor  Denominació social<br>Import total percepcions (“drets d'interconnexió”)<br>NIF perceptor  Denominació social<br>Import total percepcions (“drets d'interconnexió”)<br>NIF perceptor NIF perceptor Denominació social Denominació social<br>Import total percepcions (“drets d’interconnexió”)<br>Import total percepcions (“drets d'interconnexió”)<br><!-- End of picture text -->
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 90 -->
 
 <!-- Start of picture text -->
 Taxa per aprofitament especial del domini públic local, a favor d’empreses<br>explotadores de serveis d’interès general<br>Model TA-10  Relació de perceptors<br>NIF declarant  Exercici  Municipi  Full núm.<br>NIF perceptor  Denominació social<br>Import total percepcions (“drets d'interconnexió”)<br>NIF perceptor  Denominació social<br>Import total percepcions (“drets d'interconnexió”)<br>NIF perceptor  Denominació social<br>Import total percepcions (“drets d'interconnexió”)<br>NIF perceptor NIF perceptor Denominació social Denominació social<br>Import total percepcions (“drets d'interconnexió”) Import total percepcions (“drets d’interconnexió”)<br><!-- End of picture text -->
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 91 -->
 
@@ -3842,7 +3753,6 @@ Tarifa 4. Exercici de l’activitat de ramaderia extensiva al municipi per part 
 
 1. La taxa s’acreditarà quan s’adjudica l’aprofitament, independentment de que efectivament es pugi el bestiar a la muntanya. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 92 -->
 
@@ -3870,7 +3780,6 @@ Pardines,
 
 Gener de 2022 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 93 -->
 
@@ -3922,7 +3831,6 @@ Les instal·lacions fotovoltaiques d’autoconsum amb energia solar fotovoltaica
 
 1. Les obres s’han d’iniciar en un termini màxim de 4 mesos a comptar des de la data de la presentació de la comunicació prèvia davant de l’Ajuntament o de la data de la notificació a l’interessat de l’atorgament de la llicència urbanística, segons el règim d’intervenció a que li sigui d’aplicació. 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 94 -->
 
@@ -3968,7 +3876,6 @@ Article 10. Impostos sobre construccions, instal·lacions i obres
 
 1. Sens perjudici de les mesures establertes a l’Ordenança Fiscal núm. 6 reguladora de l’impost sobre les construccions, instal·lacions o obres en les que s’incorporin sistemes per l’aprofitament elèctric de l’energia solar disposen d’una bonificació de fins el 90% sobre la 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 95 -->
 
@@ -4020,7 +3927,6 @@ Queden derogades totes les disposicions municipals que s’oposin, contradiguin 
 
 _Per acord del Ple de 7-02-2022 es va aprovar l’ordenança fiscal núm. 24: per a la promoció de les instal·lacions d’autoconsum amb energia fotovoltaica en el municipi de Pardines_ 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 96 -->
 
@@ -4030,7 +3936,6 @@ _Pardines_
 
 Signat electrònicament 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 97 -->
 
@@ -4060,7 +3965,6 @@ Pressupost detallat de la instal·lació (base imposable de l’Impost sobre con
 
 Justificants de pagament de l’ICIO i de la taxa de serveis urbanístics 
 
-Pl. Pedró, 7 – 17534 PARDINES – Tel. 972 727 390 – ajuntament@pardines.cat – CIF P1713300J
 
 <!-- pàgina 98 -->
 

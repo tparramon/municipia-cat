@@ -88,7 +88,6 @@ En aquesta mateixa voluntat s’emmarquen també, entre altres, els codis ètics
 
 <mark>El darrer paràgraf del preàmbul s’ha d’incorporar sempre que s’opti per ampliar l’àmbit material (vegeu la nota explicativa de l’article 6).</mark> 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 4 -->
 
@@ -126,7 +125,6 @@ L’organització, l’ús i el funcionament del canal intern d’informació de
 
 A l’efecte d’aquest reglament, i d’acord amb l’article 5 de la Directiva (UE) 2019/1937, de 23 d’octubre de 2019, s’entén per: 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 5 -->
 
@@ -162,7 +160,6 @@ S’ha de garantir la protecció dels informants i la seva indemnitat, i s’han
 
 <mark></mark> **<mark>Nota explicativa</mark>** <mark>: l’àmbit subjectiu que estableix l’art. 3 de la Llei 2/2023 es “limita” a persones que obtinguin informació sobre</mark> 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 6 -->
 
@@ -188,7 +185,6 @@ Les comunicacions relatives a qüestions que no es trobin incloses en l’àmbit
 
 ## **<u>Capítol III. Sistema intern d’informació</u>** 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 7 -->
 
@@ -220,7 +216,6 @@ S’ha de notificar a l’autoritat independent de protecció de l’informant a
 
 Correspon al responsable del sistema la gestió de les comunicacions relatives als fets o conductes susceptibles de constituir una infracció en els termes que descriuen aquest reglament i la normativa aplicable. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 8 -->
 
@@ -290,7 +285,6 @@ El sistema intern d’informació de l’Ajuntament garanteix la confidencialita
 
 S’articularan els mitjans tècnics perquè els informants puguin presentar les comunicacions de manera anònima. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 10 -->
 
@@ -324,7 +318,6 @@ Les comunicacions han de descriure els fets i les circumstàncies amb prou detal
 
 Les comunicacions no comporten en cap cas la formulació d’un recurs administratiu, ni l’exercici d’accions o reclamacions a les quals tinguin dret les persones que les formulen, i, per tant, no tenen un efecte suspensiu respecte dels terminis legals establerts a aquest efecte. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 11 -->
 
@@ -360,7 +353,6 @@ Feta aquesta anàlisi, es resol:
 
    - Quan els fets comunicats siguin notòriament falsos, estiguin mancats de fonament de manera manifesta, o exposin arguments fonamentats únicament en opinions. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 12 -->
 
@@ -391,7 +383,6 @@ L’Ajuntament ha d’establir un procediment intern de derivació de les comuni
 <mark></mark> **<mark>Nota explicativa</mark>** <mark>: en la regulació de l’admissió de les comunicacions proposada no es concreta el termini per resoldre sobre l’admissió o inadmissió de la comunicació, i per posar-ho en coneixement de l’informant. Aquest termini no està definit en la Llei 2/2023 amb caràcter general, i es regula només per al canal extern de l’Autoritat Independent de Protecció de l’Informant (art. 18). Correspon a cada ens local, si ho considera oportú, definir aquest termini.</mark> 
 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 13 -->
 
@@ -423,7 +414,6 @@ En casos d’especial complexitat que requereixin una ampliació del termini, es
 
 La persona afectada té dret a ser informada de les accions i omissions que se li atribueixin i a ser escoltada en qualsevol moment. Aquesta comunicació té lloc en el temps i forma que es consideri adequat per garantir el bon fi de la investigació. També se l’informa del tractament de les seves dades personals. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 14 -->
 
@@ -451,7 +441,6 @@ El responsable del sistema ha de proporcionar una resposta a la comunicació en 
 
 El tractament de les dades de caràcter personal en el marc del sistema intern d’informació es regeix per les disposicions del Reglament (UE) 2016/679 del 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 15 -->
 
@@ -489,7 +478,6 @@ Les mesures de suport i protecció dels informants habilitades per l’Ajuntamen
 
 ## **<u>Disposició transitòria</u>** 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 16 -->
 
@@ -503,7 +491,6 @@ Urús, a la data de la signatura electrònica.
 
 L’alcaldessa, Maria Sans Pi Gibert. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat 
 
 
 Signat per: Diputació de Girona 

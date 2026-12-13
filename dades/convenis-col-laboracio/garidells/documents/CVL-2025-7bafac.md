@@ -74,7 +74,6 @@ Pàgina 2 de 22
 C/ Mossèn Martí, 3 • 43800 Valls • Tel. 977 60 85 60 • Fax. 977 61 30 71 • consell@altcamp.cat • www.altcamp.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Marc Bigordà Prió - DNI ** (SIG) el dia 14/01/2025 a les 12:16:59, Cristina Antolín Villanueva - DNI ** (SIG) el dia 14/01/2025 a les 12:43:02,
 Mateu Montserrat Miquel - DNI ** (TCAT) el dia 14/01/2025 a les 15:36:05 i Íngrid Torrellas Torné - DNI ** (SIG) el dia 15/01/2025 a les 08:29:00
 ```
@@ -120,7 +119,6 @@ Pàgina 3 de 22
 C/ Mossèn Martí, 3 • 43800 Valls • Tel. 977 60 85 60 • Fax. 977 61 30 71 • consell@altcamp.cat • www.altcamp.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Marc Bigordà Prió - DNI ** (SIG) el dia 14/01/2025 a les 12:16:59, Cristina Antolín Villanueva - DNI ** (SIG) el dia 14/01/2025 a les 12:43:02,
 Mateu Montserrat Miquel - DNI ** (TCAT) el dia 14/01/2025 a les 15:36:05 i Íngrid Torrellas Torné - DNI ** (SIG) el dia 15/01/2025 a les 08:29:00
 ```
@@ -155,7 +153,6 @@ Pàgina 4 de 22
 C/ Mossèn Martí, 3 • 43800 Valls • Tel. 977 60 85 60 • Fax. 977 61 30 71 • consell@altcamp.cat • www.altcamp.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Marc Bigordà Prió - DNI ** (SIG) el dia 14/01/2025 a les 12:16:59, Cristina Antolín Villanueva - DNI ** (SIG) el dia 14/01/2025 a les 12:43:02,
 Mateu Montserrat Miquel - DNI ** (TCAT) el dia 14/01/2025 a les 15:36:05 i Íngrid Torrellas Torné - DNI ** (SIG) el dia 15/01/2025 a les 08:29:00
 ```
@@ -187,7 +184,6 @@ Pàgina 5 de 22
 C/ Mossèn Martí, 3 • 43800 Valls • Tel. 977 60 85 60 • Fax. 977 61 30 71 • consell@altcamp.cat • www.altcamp.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Marc Bigordà Prió - DNI ** (SIG) el dia 14/01/2025 a les 12:16:59, Cristina Antolín Villanueva - DNI ** (SIG) el dia 14/01/2025 a les 12:43:02,
 Mateu Montserrat Miquel - DNI ** (TCAT) el dia 14/01/2025 a les 15:36:05 i Íngrid Torrellas Torné - DNI ** (SIG) el dia 15/01/2025 a les 08:29:00
 ```
@@ -213,7 +209,6 @@ Pàgina 6 de 22
 C/ Mossèn Martí, 3 • 43800 Valls • Tel. 977 60 85 60 • Fax. 977 61 30 71 • consell@altcamp.cat • www.altcamp.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Marc Bigordà Prió - DNI ** (SIG) el dia 14/01/2025 a les 12:16:59, Cristina Antolín Villanueva - DNI ** (SIG) el dia 14/01/2025 a les 12:43:02,
 Mateu Montserrat Miquel - DNI ** (TCAT) el dia 14/01/2025 a les 15:36:05 i Íngrid Torrellas Torné - DNI ** (SIG) el dia 15/01/2025 a les 08:29:00
 ```
@@ -259,7 +254,6 @@ Pàgina 7 de 22
 C/ Mossèn Martí, 3 • 43800 Valls • Tel. 977 60 85 60 • Fax. 977 61 30 71 • consell@altcamp.cat • www.altcamp.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Marc Bigordà Prió - DNI ** (SIG) el dia 14/01/2025 a les 12:16:59, Cristina Antolín Villanueva - DNI ** (SIG) el dia 14/01/2025 a les 12:43:02,
 Mateu Montserrat Miquel - DNI ** (TCAT) el dia 14/01/2025 a les 15:36:05 i Íngrid Torrellas Torné - DNI ** (SIG) el dia 15/01/2025 a les 08:29:00
 ```
@@ -327,7 +321,6 @@ Pàgina 8 de 22
 C/ Mossèn Martí, 3 • 43800 Valls • Tel. 977 60 85 60 • Fax. 977 61 30 71 • consell@altcamp.cat • www.altcamp.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Marc Bigordà Prió - DNI ** (SIG) el dia 14/01/2025 a les 12:16:59, Cristina Antolín Villanueva - DNI ** (SIG) el dia 14/01/2025 a les 12:43:02,
 Mateu Montserrat Miquel - DNI ** (TCAT) el dia 14/01/2025 a les 15:36:05 i Íngrid Torrellas Torné - DNI ** (SIG) el dia 15/01/2025 a les 08:29:00
 ```
@@ -367,7 +360,6 @@ Pàgina 9 de 22
 C/ Mossèn Martí, 3 • 43800 Valls • Tel. 977 60 85 60 • Fax. 977 61 30 71 • consell@altcamp.cat • www.altcamp.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Marc Bigordà Prió - DNI ** (SIG) el dia 14/01/2025 a les 12:16:59, Cristina Antolín Villanueva - DNI ** (SIG) el dia 14/01/2025 a les 12:43:02,
 Mateu Montserrat Miquel - DNI ** (TCAT) el dia 14/01/2025 a les 15:36:05 i Íngrid Torrellas Torné - DNI ** (SIG) el dia 15/01/2025 a les 08:29:00
 ```
@@ -421,7 +413,6 @@ Pàgina 10 de 22
 C/ Mossèn Martí, 3 • 43800 Valls • Tel. 977 60 85 60 • Fax. 977 61 30 71 • consell@altcamp.cat • www.altcamp.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Marc Bigordà Prió - DNI ** (SIG) el dia 14/01/2025 a les 12:16:59, Cristina Antolín Villanueva - DNI ** (SIG) el dia 14/01/2025 a les 12:43:02,
 Mateu Montserrat Miquel - DNI ** (TCAT) el dia 14/01/2025 a les 15:36:05 i Íngrid Torrellas Torné - DNI ** (SIG) el dia 15/01/2025 a les 08:29:00
 ```
@@ -475,7 +466,6 @@ Pàgina 11 de 22
 C/ Mossèn Martí, 3 • 43800 Valls • Tel. 977 60 85 60 • Fax. 977 61 30 71 • consell@altcamp.cat • www.altcamp.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Marc Bigordà Prió - DNI ** (SIG) el dia 14/01/2025 a les 12:16:59, Cristina Antolín Villanueva - DNI ** (SIG) el dia 14/01/2025 a les 12:43:02,
 Mateu Montserrat Miquel - DNI ** (TCAT) el dia 14/01/2025 a les 15:36:05 i Íngrid Torrellas Torné - DNI ** (SIG) el dia 15/01/2025 a les 08:29:00
 ```
@@ -519,7 +509,6 @@ Pàgina 12 de 22
 C/ Mossèn Martí, 3 • 43800 Valls • Tel. 977 60 85 60 • Fax. 977 61 30 71 • consell@altcamp.cat • www.altcamp.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Marc Bigordà Prió - DNI ** (SIG) el dia 14/01/2025 a les 12:16:59, Cristina Antolín Villanueva - DNI ** (SIG) el dia 14/01/2025 a les 12:43:02,
 Mateu Montserrat Miquel - DNI ** (TCAT) el dia 14/01/2025 a les 15:36:05 i Íngrid Torrellas Torné - DNI ** (SIG) el dia 15/01/2025 a les 08:29:00
 ```
@@ -563,7 +552,6 @@ Pàgina 13 de 22
 C/ Mossèn Martí, 3 • 43800 Valls • Tel. 977 60 85 60 • Fax. 977 61 30 71 • consell@altcamp.cat • www.altcamp.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Marc Bigordà Prió - DNI ** (SIG) el dia 14/01/2025 a les 12:16:59, Cristina Antolín Villanueva - DNI ** (SIG) el dia 14/01/2025 a les 12:43:02,
 Mateu Montserrat Miquel - DNI ** (TCAT) el dia 14/01/2025 a les 15:36:05 i Íngrid Torrellas Torné - DNI ** (SIG) el dia 15/01/2025 a les 08:29:00
 ```
@@ -609,7 +597,6 @@ Pàgina 14 de 22
 C/ Mossèn Martí, 3 • 43800 Valls • Tel. 977 60 85 60 • Fax. 977 61 30 71 • consell@altcamp.cat • www.altcamp.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Marc Bigordà Prió - DNI ** (SIG) el dia 14/01/2025 a les 12:16:59, Cristina Antolín Villanueva - DNI ** (SIG) el dia 14/01/2025 a les 12:43:02,
 Mateu Montserrat Miquel - DNI ** (TCAT) el dia 14/01/2025 a les 15:36:05 i Íngrid Torrellas Torné - DNI ** (SIG) el dia 15/01/2025 a les 08:29:00
 ```
@@ -639,7 +626,6 @@ Pàgina 15 de 22
 C/ Mossèn Martí, 3 • 43800 Valls • Tel. 977 60 85 60 • Fax. 977 61 30 71 • consell@altcamp.cat • www.altcamp.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Marc Bigordà Prió - DNI ** (SIG) el dia 14/01/2025 a les 12:16:59, Cristina Antolín Villanueva - DNI ** (SIG) el dia 14/01/2025 a les 12:43:02,
 Mateu Montserrat Miquel - DNI ** (TCAT) el dia 14/01/2025 a les 15:36:05 i Íngrid Torrellas Torné - DNI ** (SIG) el dia 15/01/2025 a les 08:29:00
 ```
@@ -681,7 +667,6 @@ Pàgina 16 de 22
 C/ Mossèn Martí, 3 • 43800 Valls • Tel. 977 60 85 60 • Fax. 977 61 30 71 • consell@altcamp.cat • www.altcamp.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Marc Bigordà Prió - DNI ** (SIG) el dia 14/01/2025 a les 12:16:59, Cristina Antolín Villanueva - DNI ** (SIG) el dia 14/01/2025 a les 12:43:02,
 Mateu Montserrat Miquel - DNI ** (TCAT) el dia 14/01/2025 a les 15:36:05 i Íngrid Torrellas Torné - DNI ** (SIG) el dia 15/01/2025 a les 08:29:00
 ```
@@ -721,7 +706,6 @@ Pàgina 17 de 22
 C/ Mossèn Martí, 3 • 43800 Valls • Tel. 977 60 85 60 • Fax. 977 61 30 71 • consell@altcamp.cat • www.altcamp.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Marc Bigordà Prió - DNI ** (SIG) el dia 14/01/2025 a les 12:16:59, Cristina Antolín Villanueva - DNI ** (SIG) el dia 14/01/2025 a les 12:43:02,
 Mateu Montserrat Miquel - DNI ** (TCAT) el dia 14/01/2025 a les 15:36:05 i Íngrid Torrellas Torné - DNI ** (SIG) el dia 15/01/2025 a les 08:29:00
 ```
@@ -757,7 +741,6 @@ Pàgina 18 de 22
 C/ Mossèn Martí, 3 • 43800 Valls • Tel. 977 60 85 60 • Fax. 977 61 30 71 • consell@altcamp.cat • www.altcamp.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Marc Bigordà Prió - DNI ** (SIG) el dia 14/01/2025 a les 12:16:59, Cristina Antolín Villanueva - DNI ** (SIG) el dia 14/01/2025 a les 12:43:02,
 Mateu Montserrat Miquel - DNI ** (TCAT) el dia 14/01/2025 a les 15:36:05 i Íngrid Torrellas Torné - DNI ** (SIG) el dia 15/01/2025 a les 08:29:00
 ```

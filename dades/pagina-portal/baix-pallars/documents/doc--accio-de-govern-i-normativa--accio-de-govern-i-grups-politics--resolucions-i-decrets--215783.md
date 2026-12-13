@@ -79,7 +79,6 @@ A l'apartat 2 d'aquest mateix article es defineixen els components dels romanent
 
 - b) Els saldos d'autoritzacions, és a dir la diferència entre les despeses autoritzades i les despeses compromeses. 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada. 
 
@@ -112,7 +111,6 @@ a) El romanent líquid de tresoreria.
 
 b) Nous o majors ingressos recaptats sobre els totals previstos en el pressupost 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada. 
 

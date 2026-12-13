@@ -74,7 +74,6 @@ Sora, a la data i hora que queden enregistrades a la diligència de signatura el
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS Núm.: **2025/12** 
 
 **DOCUMENT** 
 
@@ -92,19 +91,15 @@ SIGNATURES
 
 El document ha estat signat per : 
 
-1.- Isern Casaramona, Josep Maria, Alcalde/essa, de Ajuntament de Sora. Signat 27/01/2025 19:22 
-
-2.- Bonell Lopez, Arnau, Secretari/a-Interventor/a, de Ajuntament de Sora. Signat 28/01/2025 08:10 
 
 
-Ajuntament de Sora 
+
 
 
 2
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS Núm.: **2025/12** 
 
 **DOCUMENT** 
 
@@ -122,19 +117,15 @@ SIGNATURES
 
 El document ha estat signat per : 
 
-1.- Isern Casaramona, Josep Maria, Alcalde/essa, de Ajuntament de Sora. Signat 27/01/2025 19:22 
-
-2.- Bonell Lopez, Arnau, Secretari/a-Interventor/a, de Ajuntament de Sora. Signat 28/01/2025 08:10 
 
 
-Ajuntament de Sora 
+
 
 
 3
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS Núm.: **2025/12** 
 
 **DOCUMENT** 
 
@@ -152,19 +143,15 @@ SIGNATURES
 
 El document ha estat signat per : 
 
-1.- Isern Casaramona, Josep Maria, Alcalde/essa, de Ajuntament de Sora. Signat 27/01/2025 19:22 
-
-2.- Bonell Lopez, Arnau, Secretari/a-Interventor/a, de Ajuntament de Sora. Signat 28/01/2025 08:10 
 
 
-Ajuntament de Sora 
+
 
 
 4
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2025/12** 
 
 **DOCUMENT** 
 
@@ -182,12 +169,9 @@ SIGNATURES
 
 El document ha estat signat per : 
 
-1.- Isern Casaramona, Josep Maria, Alcalde/essa, de Ajuntament de Sora. Signat 27/01/2025 19:22 
-
-2.- Bonell Lopez, Arnau, Secretari/a-Interventor/a, de Ajuntament de Sora. Signat 28/01/2025 08:10 
 
 
-Ajuntament de Sora 
+
 
 
 5

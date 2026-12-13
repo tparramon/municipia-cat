@@ -54,7 +54,6 @@ JGL131119
 
 <!-- pàgina 2 -->
 
-JGL131119 
 
 # **<mark>2.- ASSUMPTES DE TRÀMIT.</mark>** 
 
@@ -80,7 +79,6 @@ JGL131119
 
 <!-- pàgina 3 -->
 
-JGL131119 
 
 <mark>- Autoritzar a càrrec de l’aplicació pressupostària</mark> _<mark>2310-48011 “Ajuts Socials Habitatge”,</mark>_ <mark>una despesa de</mark> **<mark>136,52</mark>** <mark>euros per l'ajut de subministraments. (Exp. 2128/19)</mark> 
 
@@ -106,7 +104,6 @@ JGL131119
 
 <!-- pàgina 4 -->
 
-JGL131119 
 
 residus, per respondre dels treballs d'instal·lació solar fotovoltaica per aprofitament elèctric, al Cr. València, 5 C (Exp. 1786/19). 
 
@@ -130,7 +127,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 5 -->
 
-JGL131119 
 
 **Exp. 1678/2019.-** Autoritzar a AIA Marí Immobles SL, com a representants de la Comunitat de Propietaris, de conformitat amb l’informe emès per l’Enginyer Tècnic Agrícola, per realitzar a la finca sita al Cr. Mare de Déu de la Mercè, 3, treballs consistents en la tala d'un arbre (Pinus pinea). 
 
@@ -156,7 +152,6 @@ S’hauran de complir les condicions per obertura de rases en la via pública en
 
 <!-- pàgina 6 -->
 
-JGL131119 
 
 **- Exp. 2162/19.-** Autoritzar a Nedgia Catalunya, S.A., de conformitat amb l’informe emès per l’Enginyer Municipal, per realitzar treballs consistents en obrir una rasa de 0,4 x 1m per obra de manteniment al Camí dels Francesos (Inst TP), segons documentació presentada. 
 
@@ -184,7 +179,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 7 -->
 
-JGL131119 
 
 **- Exp. 2147/19.-** Atès que la Junta de Govern Local en data 17 d'abril de 2019 va concedir llicència (Exp. 422/19) a M.B.P. i X.B.P., per realitzar obres consistents en la construcció de 2 habitatges unifamiliars adossats, segons projecte presentat. 
 
@@ -212,7 +206,6 @@ Vist l’Article 86 del Reglament d’Obres, Activitats i Serveis dels Ens Local
 
 <!-- pàgina 8 -->
 
-JGL131119 
 
 
 |**Càrrec**|**Valor**|**Concepte**|**Exerci**|**ci**<br>**Objecte**<br>**tributari**|**Import**|
@@ -241,7 +234,6 @@ JGL131119
 
 <!-- pàgina 9 -->
 
-JGL131119 
 
 <mark>Atès que la Junta de Govern Local a la sessió celebrada el dia 13 de setembre de 2019 va restar assabentada de què Fomento de Construcciones y Contratas S.A. (FCC S.A) havia iniciat el procés de segregació de la branca d’activitat dels serveis medi ambientals.</mark> 
 
@@ -263,7 +255,6 @@ JGL131119
 
 <!-- pàgina 10 -->
 
-JGL131119 
 
 <mark>Atès que el Ple de l’Ajuntament a la sessió celebrada el dia 5 de novembre de 2019 va restar assabentat de la proposta d’inclusió d’aquesta actuació en el PUOSC 2020-2024 , s’acorda:</mark> 
 
@@ -289,7 +280,6 @@ _3.- Convocar la corresponent licitació. “=_
 
 <!-- pàgina 11 -->
 
-JGL131119 
 
 II.- Es van publicar els corresponents edictes al Perfil del Contractant del web de l’Ajuntament i Tauler d’Anuncis. 
 
@@ -331,7 +321,6 @@ V.- En data 5 de novembre la Mesa de Contractació va procedir , en acte públic
 
 <!-- pàgina 12 -->
 
-JGL131119 
 
 - PROJECTES, INSTAL·LACIONS I MANTENIMENTS ENERGÈTICS S.L. (B65648578): 14,5 punts. 
 
@@ -377,7 +366,6 @@ VI.- El resultat de l’obertura dels sobres B pel que fa a l’oferta econòmic
 
 <!-- pàgina 13 -->
 
-JGL131119 
 
 - CONSTRUCCIONES COTS I CLARET S.L.(B08136905): 188.191,31 euros. 
 
@@ -419,7 +407,6 @@ VII.- En aplicació de la regla de valoració establerta al Plec, la puntuació 
 
 <!-- pàgina 14 -->
 
-JGL131119 
 
 VIII.- La puntuació, pel que fa a la proposta de millores sense cost va ser la següent: 
 
@@ -467,7 +454,6 @@ VIII.- La puntuació, pel que fa a la proposta de millores sense cost va ser la 
 
 <!-- pàgina 15 -->
 
-JGL131119 
 
 - CLIMAFELS JPA 2020 S.LO. (B65672180): 73,63 punts. 
 
@@ -513,7 +499,6 @@ JGL131119
 
 <!-- pàgina 16 -->
 
-JGL131119 
 
 3.- FERSITEC PROYECTOS Y TECNOLOGÍAS S.L.L. (B73927022): 94,95 punts. 
 
@@ -551,7 +536,6 @@ Per tot això, s’acorda:
 
 <!-- pàgina 17 -->
 
-JGL131119 
 
 6.- CONSTRUCCIONES COTS I CLARET S.L.(B08136905): 91,60 punts. 
 
@@ -587,7 +571,6 @@ JGL131119
 
 <!-- pàgina 18 -->
 
-JGL131119 
 
 **<mark>12.- FORMALITZACIÓ DE LA CESSIÓ D’ÚS DEL MAGATZEM DEL CARRER ESCALFAPÉ A FCC MEDIO AMBIENTE SA</mark>** 
 

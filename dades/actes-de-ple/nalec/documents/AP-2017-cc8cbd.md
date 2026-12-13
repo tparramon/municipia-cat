@@ -83,9 +83,7 @@ Se sotmet a votació les propostes, resultant declarada la urgència dels afers 
 
 **Per unanimitat és aprovada l’acta del dia 11 de juliol de 2017, còpia de la qual ha estat enviada a tots els membres juntament amb la convocatòria.** 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 2 de 22
 
 <!-- pàgina 3 -->
 
@@ -122,9 +120,7 @@ Pàgina 2 de 22
 
 # **3. APROVACIÓ, SI ESCAU, DEL COMPTE GENERAL DE LA CORPORACIÓ** 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 3 de 22
 
 <!-- pàgina 4 -->
 
@@ -156,9 +152,7 @@ Per tot això, es **PROPOSA** l’aprovació de l’acord següent:
 
 **TERCER.** Retre els esmentats comptes de la corporació, esdevinguts com a resultat de 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 4 de 22
 
 <!-- pàgina 5 -->
 
@@ -190,9 +184,7 @@ El finançament es pot realitzar a càrrec del romanent líquid de tresoreria, a
 
 Per tot això, es **PROPOSA** l’aprovació de l’acord següent: 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 5 de 22
 
 <!-- pàgina 6 -->
 
@@ -225,9 +217,7 @@ Finançament:
 
 En virtut de la Provisió d'Alcaldia de data 26 de setembre de 2017, l'estudi tècnic- 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 6 de 22
 
 <!-- pàgina 7 -->
 
@@ -265,9 +255,7 @@ Tarifa segona. Drets de concessió i conservació.
 
 # **Sotmès l’assumpte a votació, el ple de l’ajuntament, APROVA per unanimitat (3 vots) la proposta en tots els seus termes.** 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 7 de 22
 
 <!-- pàgina 8 -->
 
@@ -302,9 +290,7 @@ Abonaments de temporada:
 
 **TERCER.** Considerar, en el cas que no es presentessin reclamacions a l'expedient, en el termini anteriorment indicat, que l'Acord és definitiu, sobre la base de l'article 17.3 del Text Refós de la Llei Reguladora de les Hisendes Locals, aprovat pel Reial decret Legislatiu 2/2004, de 5 de març. 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 8 de 22
 
 <!-- pàgina 9 -->
 
@@ -330,9 +316,7 @@ Es fixa una quantia única de 55,00 euros per subjecte passiu. L’ajuntament es
 
 **Sotmès l’assumpte a votació, el ple de l’ajuntament, APROVA per unanimitat (3** 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 9 de 22
 
 <!-- pàgina 10 -->
 
@@ -352,9 +336,7 @@ El conveni és el que s’exposa a continuació:
 
 D’una part,  el Sr. Joan Reñé I Huguet president de la Diputació de Lleida de per nomenament de data 11 de juliol de 2015, en endavant DIPUTACIÓ, amb domicili al carrer Carme, 26, de Lleida i amb NIF núm. P-2500000-A, en nom i representació de la mateixa, de conformitat amb l’article 34 de la Llei 7/85, de 2 d’abril, reguladora de les 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 10 de 22
 
 <!-- pàgina 11 -->
 
@@ -380,9 +362,7 @@ Per Resolució GAH/1214/2017, de 26 de maig, per la qual es seleccionen les oper
 
 **Tercer.** Per atendre el finançament de l’actuació PONENT ACTIU a càrrec de l’Ajuntament, cal prendre en consideració que el cost general del projecte inclou les despeses territorialitzables (inversions realitzades a cada municipi + IVA) més les despeses no territorialitzables (personal, comunicació, difusió , desenvolupament del sector turístic i despeses indirectes) 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 11 de 22
 
 <!-- pàgina 12 -->
 
@@ -412,9 +392,7 @@ El pressupost de les actuacions a realitzar en el terme municipal de Nalec és d
 
 L’Ajuntament és compromet a aportar al finançament de l’operació “PONENT ACTIU” la quantitat de 2.994,46 € que correspon al 25% del pressupost de les actuacions a realitzar en el  terme municipal. 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 12 de 22
 
 <!-- pàgina 13 -->
 
@@ -450,9 +428,7 @@ Una vegada transcorregut aquest període de temps, la DIPUTACIÓ cedirà a l’A
 
 Mentrestant, l’ajuntament serà el responsable del seu manteniment. 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 13 de 22
 
 <!-- pàgina 14 -->
 
@@ -490,9 +466,7 @@ Per tot això, es **PROPOSA** l’aprovació de l’acord següent:
 
 **Sotmès l’assumpte a votació, el ple de l’ajuntament, APROVA per unanimitat (3 vots) la proposta en tots els seus termes.** 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 14 de 22
 
 <!-- pàgina 15 -->
 
@@ -516,9 +490,7 @@ Per tot això, es **PROPOSA** l’aprovació de l’acord següent:
 
 **QUART.** Adoptar com escut d'aquest Municipi el que es descriu en la Memòria històrica justificativa aprovada, després de l'aprovació de l'expedient per part de la Comunitat Autònoma. 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 15 de 22
 
 <!-- pàgina 16 -->
 
@@ -536,9 +508,7 @@ Vist que el Departament de Treball, Afers Socials i Famílies i el Consell comar
 
 Vist que per tal de fer extensius aquests criteris i condicions de col·laboració als ajuntaments que formen part de l’àmbit territorial d’actuació d’aquest consell comarcal, d’acord amb l’art. 87.2 de l’Estatut d’Autonomia de Catalunya, i amb l’art. 150 del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text refós de la Llei municipal i de règim local de Catalunya, les parts formalitzen el present conveni de col·laboració que permet incidir positivament en la gestió i el finançament dels serveis socials. 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 16 de 22
 
 <!-- pàgina 17 -->
 
@@ -564,9 +534,7 @@ L’objecte d’aquest conveni és definir la cooperació interadministrativa en
 
 ## **Segon. Compromisos de les parts** 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 17 de 22
 
 <!-- pàgina 18 -->
 
@@ -598,9 +566,7 @@ Altrament,  l’Ajuntament pot sol·licitar un informe sobre un expedient d’un
 
 - L’Ajuntament de Nalec, per tal de garantir el funcionament descentralitzat dels equips bàsics al municipi, es compromet a habilitar els espais necessaris per a l’adequada prestació dels serveis o programes inclosos en el contracte programa, a posar-los a disposició del personal del Consell Comarcal, fent-se càrrec de les despeses pròpies del manteniment d’aquests. Aquest espai ha de reunir les condicions adequades de seguretat ateses les característiques dels serveis que s’hi han de prestar i a les incidències que poden generar. 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 18 de 22
 
 <!-- pàgina 19 -->
 
@@ -632,9 +598,7 @@ Són causes de resolució d’aquest conveni:
 
 - La finalització del termini de vigència. 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 19 de 22
 
 <!-- pàgina 20 -->
 
@@ -668,9 +632,7 @@ Per tot això, es **PROPOSA** l’aprovació de l’acord següent:
 
 **11. APROVACIÓ, SI ESCAU, DE LA MODIFICACIÓ DE L’ORDENANÇA NÚMERO 7 DE LA TAXA PER LA RECOLLIDA D’ESCOMBRARIES.** 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 20 de 22
 
 <!-- pàgina 21 -->
 
@@ -698,9 +660,7 @@ No se’n formulen.
 
 No se’n formulen. 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 21 de 22
 
 <!-- pàgina 22 -->
 
@@ -714,6 +674,4 @@ Vist i plau L’alcaldessa,
 
 CPISR-1 C Firmado digitalmente por CPISR-1 C LAURA LAURA PIERA PIERA CUADRAS Fecha: 2017.10.18 CUADRAS 09:08:01 +02'00' Laura Piera Cuadras 
 
-Pl. Església 1, 25341 Nalec – Tel 973303129 - ajuntament@nalec.cat 
 
-Pàgina 22 de 22

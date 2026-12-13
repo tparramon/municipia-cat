@@ -43,7 +43,6 @@ II. Que el programa Pm05 té com a objectiu implantar desfibril·ladors automàt
 
 <!-- pàgina 2 -->
 
-Ajuntament de **Regencós** 
 
 
 primer nivell com és rebre l’atenció medico-sanitària immediata en cas de patir una aturada cardíaca. 
@@ -74,7 +73,6 @@ I per tot l’exposat i amb aquesta finalitat han convingut en formalitzar el pr
 
 <!-- pàgina 3 -->
 
-Ajuntament de **Regencós** 
 
 
 En cas que l’Ajuntament no compleixi amb aquestes finalitats i/o condicions d’ús sobre els béns cedits, aquests revertiran automàticament de ple dret al patrimoni de Dipsalut, el qual tindrà dret a rebre, si escau, el valor dels danys i perjudicis causats i el del detriment experimentat pels béns. 
@@ -110,7 +108,6 @@ b.4. <mark>Substituir i/o reparar, tot assumint els costos, dels elements fungib
 
 <!-- pàgina 4 -->
 
-Ajuntament de **Regencós** 
 
 <mark>b.7. Efectuar el canvi dels elèctrodes i les bateries un mes abans de la seva data de caducitat.</mark> 
 
@@ -136,7 +133,6 @@ h) <mark>Assumir, si així es sol·licita, la defensa jurídica de les persones 
 
 <!-- pàgina 5 -->
 
-Ajuntament de **Regencós** 
 
 <mark>b. Mantenir els desfibril·ladors mòbils en els vehicles dels serveis d’emergència de primera actuació (cotxes de la policia local, cotxes de protecció civil, etc.).</mark> 
 
@@ -166,7 +162,6 @@ n. Assumir les despeses derivades de la resolució de les incidències tècnique
 
 <!-- pàgina 6 -->
 
-Ajuntament de **Regencós** 
 
 
 <mark>o. Fer constar, en tot acte de publicitat, informació o difusió en general de l’ Ajuntament relatius a l’objecte d’aquest conveni, la col·laboració de Dipsalut amb els anagrames corresponents, com a cedent dels béns.</mark> 
@@ -204,7 +199,6 @@ Un cop finalitzat aquest termini, Dipsalut es compromet a estudiar i proposar a 
 
 <!-- pàgina 7 -->
 
-Ajuntament de **Regencós** 
 
 
 <mark>Cada part tractarà les dades personals dels representants o interlocutors de l’altra part com a Responsable del Tractament en el sentit de l’article 4.7 del</mark> _<mark>Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d’abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d’aquestes dades</mark>_ <mark>(Reglament general de protecció de dades o RGPD).</mark> 
@@ -225,7 +219,6 @@ Es reunirà de forma ordinària una vegada a l'any i de forma extraordinària qu
 
 <!-- pàgina 8 -->
 
-Ajuntament de **Regencós** 
 
 
 # **<mark>Desena. M</mark> odificacions del conveni** 
@@ -264,7 +257,6 @@ De conformitat amb l’article 47 de la Llei 40/2015, d’1 d’octubre, de règ
 
 <!-- pàgina 9 -->
 
-Ajuntament de **Regencós** 
 
 
 de seguiment o mitjançant la mediació i l’arbitratge, un cop esgotada la via administrativa, seran resoltes per la jurisdicció contenciosa administrativa. 

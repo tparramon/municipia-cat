@@ -46,7 +46,6 @@ Comprovat que el quòrum dels assistents compleix allò que estableix l’articl
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/6, de data 18/04/2016 19:00:00_ 
 
 6. Proposta d'aprovació d'una exempció i devolució de l'IVTM 2016, per tractor proveït de la cartilla d'inspecció agrícola, del vehicle amb matrícula E9254BDS, a nom de MAQUINARIA AGRÍCOLA CUROS, SL. 
 
@@ -82,7 +81,6 @@ La Sra. Secretària interventora comenta el despatx oficial, d’acord amb el ll
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/6, de data 18/04/2016 19:00:00_ 
 
 ### **3. Comunicacions d’Alcaldia.** 
 
@@ -112,7 +110,6 @@ _Segon.-_ Autoritzar, disposar i reconèixer l’obligació de la despesa (fase 
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/6, de data 18/04/2016 19:00:00_ 
 
 _Tercer.-_ Expedir les corresponents ordres de pagament contra la Tresoreria municipal en favor de les persones interessades que es detallen a les relacions de referència, d’acord amb la previsió i disponibilitats de la Tresoreria. 
 
@@ -146,7 +143,6 @@ Vista la sol·licitud presentada per:
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/6, de data 18/04/2016 19:00:00_ 
 
 |**RE**|**DATA**|**INTERESSAT**|
 |---|---|---|
@@ -189,7 +185,6 @@ _Segon.-_ Aprovar la devolució d’ingressos indeguts, IVTM 2016 per tractor pr
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/6, de data 18/04/2016 19:00:00_ 
 
 _Tercer.-_ Comunicar aquest acord a la Intervenció municipal als efectes de la seva comptabilització. 
 
@@ -228,7 +223,6 @@ _Primer.-_ Acceptar amb efectes per l’any 2016 la petició de bonificació per
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/6, de data 18/04/2016 19:00:00_ 
 
 _Segon.-_ Aprovar la devolució d’ingressos indeguts, IVTM 2016 i procedir a la devolució de 68,00 euros a favor d’ARICO FOREST SL. 
 
@@ -271,7 +265,6 @@ Vistes les liquidacions elaborades per l’Àrea de Recaptació d’aquest Ajunt
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/6, de data 18/04/2016 19:00:00_ 
 
 |**N. AUT/LIQ**|**SUBJECTE PASSIU**|**IMP. TOTAL**|
 |---|---|---|
@@ -308,7 +301,6 @@ Vist que, en data 14 d’abril de 2016, i una vegada realitzada la corresponent 
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/6, de data 18/04/2016 19:00:00_ 
 
 <mark>Atès el que disposen els articles 187 del Decret Legislatiu 1/2010 de 3 d’agost i l’article 97  DECRET 179/1995, de 13 de juny, pel qual s’aprova el Reglament d’obres, activitats i serveis dels ens locals.</mark> 
 
@@ -340,7 +332,6 @@ Vist que en data 14/04/2016, i una vegada realitzada la corresponent visita de c
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/6, de data 18/04/2016 19:00:00_ 
 
 ocupació i, per tant, aquesta s’entén plenament eficaç i realitzada d’acord amb els requisits legalment establerts. 
 
@@ -377,7 +368,6 @@ Vist que, des de l’Àrea de Recaptació d’aquest Ajuntament, s’ha presenta
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/6, de data 18/04/2016 19:00:00_ 
 
 |amb matrícula 0251BDB.|||
 |---|---|---|
@@ -412,7 +402,6 @@ _Segon.-_ Comunicar aquests acords a l’empresa M. DEL TURA FEIXAS SA i al Cons
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/6, de data 18/04/2016 19:00:00_ 
 
 ### **12.3 Proposta de ratificació dels Decres d'Alcaldia 8/2016 a l'11/2016** 
 
@@ -444,7 +433,6 @@ _Segon_ .- Comunicar als interessats que la taxa anual de conservació del Cemen
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/6, de data 18/04/2016 19:00:00_ 
 
 Alhora podrà **<u>abonar l’import de 5,40 euros corresponent a l’expedició del present títol funerari, el qual podrà passar a recollir per l’Àrea de Recaptació municipal de l’Ajuntament</u>** <u>. Podeu fer efectiu aquest import presencialment davant de</u> l’Ajuntament de les Preses, o en qualsevol dels comptes bancaris titularitat de l’Ajuntament següents: 
 
@@ -480,7 +468,6 @@ La missió de la Fundació Bancaria "la Caixa" es contribuir al progrés de les 
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/6, de data 18/04/2016 19:00:00_ 
 
 innovadores, avaluables en quant als seus resultats i susceptibles de ser  transferides a altres entitats. 
 
@@ -526,7 +513,6 @@ Resoldre les qüestions que sorgeixin pel que fa als aspectes relatius a la difu
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/6, de data 18/04/2016 19:00:00_ 
 
 En general, totes aquelles funcions  que es desprenen d’aquest conveni i/o que les parts estimin convenients. 
 
@@ -564,7 +550,6 @@ L'entrada  en vigor de disposicions  legals o reglamentaries que  n'impedeixin e
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/6, de data 18/04/2016 19:00:00_ 
 
 En cas que es produís la resolució anticipada d'aquest conveni, no es lliuraran les quantitats convingudes a partir de la data de la resolució. En el supòsit de resolució anticipada per causes imputables a l'Entitat, aquesta haurà de retornar les quantitats lliurades que no s'hagin destinat a les finalitats del conveni. 
 
@@ -600,7 +585,6 @@ I, de l’altra, el Sr./la Sra. .........................., _(director/a, gerent
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/6, de data 18/04/2016 19:00:00_ 
 
 Les parts es reconeixen mútuament la capacitat necessària per obligar les entitats respectives. 
 
@@ -644,7 +628,6 @@ De conformitat amb el que estableix l'article 8 b) de la Llei 19/2013, de 9 de d
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/6, de data 18/04/2016 19:00:00_ 
 
 pública i bon govern (DOGC núm. 6780 de 31.12.2014), l’ Ajuntament de les Preses, en relació amb aquest conveni, farà pública la informació relativa a les parts signants, l’objecte, la vigència, les obligacions que assumeixen les parts, incloent-hi les econòmiques, i qualsevol modificació que es realitzi. 
 

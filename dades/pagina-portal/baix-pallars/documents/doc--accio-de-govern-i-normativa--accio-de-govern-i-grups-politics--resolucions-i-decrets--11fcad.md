@@ -96,7 +96,6 @@ atura 1 de 1
 ign
 David Saro Arroyo
 
-Ajuntament de Baix Pallars
 
 Fonaments de Dret:
 
@@ -171,7 +170,6 @@ Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 corresponents. Aquests informes, conjuntament amb les altres actuacions prèvies que
 s'hagin practicat, s'han d'incorporar al procediment quan s'acordi o es resolgui la seva
@@ -236,11 +234,9 @@ Per descarregar una còpia d'aquest document pot consultar la segiient url:
 Codi Segur de Validació C3940456324f430385fdfa3506985291001
 
 Uri de validació https://simplifica. diputaciolleida. es/validador/verificadorfirna. asp2NodeAbsisini-186
-Metadades Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 complir-la a la persona que sigui propietària en el moment d'executar-la, que ha de
 disposar del període d'execució voluntària corresponent.
@@ -302,13 +298,11 @@ Per descarregar una còpia d'aquest document pot consultar la seguent url:
 Codi Segur de Validació Cc3940456324f430385fdf23506985291001
 
 Uri de validació hitps://simplifica. diputaciolleida. es/validador/verificadorfirma asp2NodeAbsisini-186
-Metadades Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 5 -->
 
 el
 
-Ajuntament de Baix Pallars
 
 DECRETO:
 
@@ -373,5 +367,4 @@ Per descarregar una còpia d'aquest document pot consultar la seguent uri:
 Codi Segur de Validació C3940456324f430385fdf23506985291001
 
 Url de validació https://simplifica. diputaciolleida. es/validador/verificadorfirma. aso7NodeAbsisini- 186
-Metadades Origen: Origen administració Estat d'elaboració: Original
 

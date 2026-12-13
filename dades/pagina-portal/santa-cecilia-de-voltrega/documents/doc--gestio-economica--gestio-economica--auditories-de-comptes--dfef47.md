@@ -70,7 +70,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025
 
 <!-- pàgina 6 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 |7.<br>TRÀMIT D’AL·LEGACIONS .......................................................................................... 68|
 |---|
@@ -83,7 +82,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025
 
 <!-- pàgina 7 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 ## **ABREVIACIONS** 
 
@@ -93,7 +91,6 @@ DGAL Direcció General d’Administració Local FHN Funcionaris d’Administraci
 
 <!-- pàgina 9 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 ## **1. INTRODUCCIÓ** 
 
@@ -119,7 +116,6 @@ Per contextualitzar la realitat demogràfica de cada demarcació, en el mapa seg
 
 <!-- pàgina 10 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 **Mapa 1. Distribució per províncies i municipis dels ens objecte de l’informe** 
 
@@ -140,7 +136,6 @@ La Sindicatura de Comptes, en virtut del que disposa la seva llei de creació, d
 
 <!-- pàgina 11 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 Als punts següents s’inclouen les conclusions més significatives que s’han posat de manifest amb motiu del treball de seguretat limitada realitzat. 
 
@@ -168,7 +163,6 @@ Pel que fa a l’import del pressupost, cal tenir en compte que els percentatges
 
 <!-- pàgina 12 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 d’aquests capítols en relació amb el pressupost inicial era igual o superior al 50%. Tot i aquesta apreciació, la normativa no fa cap diferència sobre la font de finançament, i el límit està fixat en 200.000 € (vegeu l’apartat 4.2.1). 
 
@@ -194,7 +188,6 @@ En 11 d’aquests municipis eximits les funcions les realitzava personal que no 
 
 <!-- pàgina 13 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 Pel que fa als municipis no eximits, un ajuntament l’any 2006 va comissionar amb caràcter circumstancial el titular de la Secretaria Intervenció d’un consell comarcal perquè realitzés les funcions del lloc de Secretaria Intervenció. L’any 2022 continuava fent les funcions la mateixa persona amb el mateix nomenament de comissió circumstancial i, per tant, no es complien els requisits de cobertura d’excepcionalitat ni temporalitat que preveu la normativa (vegeu l’apartat 4.2.4). 
 
@@ -220,7 +213,6 @@ Dels 245 llocs de Secretaria Intervenció que el 31 de desembre del 2022 estaven
 
 <!-- pàgina 14 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 ## **3. RECOMANACIONS** 
 
@@ -250,7 +242,6 @@ A continuació s’inclouen les recomanacions sobre alguns aspectes que s’han 
 
 <!-- pàgina 15 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 7. En cas d’incomplir els requisits de municipi eximit caldria demanar la revocació de la declaració de municipi eximit a la DGAL i iniciar els tràmits per cobrir el lloc vacant. 
 
@@ -278,7 +269,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025
 
 <!-- pàgina 16 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 pliar-ne el contingut pel que fa a totes les situacions de cobertura, per disposar de la forma de cobertura de totes les entitats locals de Catalunya. 
 
@@ -306,7 +296,6 @@ Als municipis amb població inferior a 5.001 habitants –estrat en què es trob
 
 <!-- pàgina 17 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 Les funcions i la forma de cobertura dels llocs de Secretaria Intervenció, reservats a FHN, estan regulades tant en la normativa estatal com en l’autonòmica. La principal normativa aplicable en relació amb la matèria objecte d’aquest treball és la següent: 
 
@@ -336,7 +325,6 @@ D’acord amb l’objectiu del treball exposat a l’apartat 1.1, la metodologia
 
 <!-- pàgina 18 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 El treball s’ha fonamentat en la resposta al qüestionari que van enviar 477 ajuntaments, atès que 5 dels 482 municipis catalans objecte de l’informe no el van respondre. Aquests 5 municipis són els següents: 
 
@@ -370,7 +358,6 @@ Les formes de cobertura que preveu la normativa dels llocs de treball reservats 
 
 <!-- pàgina 19 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 
 <!-- Start of picture text -->
@@ -396,7 +383,6 @@ El ministeri competent disposa d’un registre de FHN, integrat amb les comunita
 
 <!-- pàgina 20 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 ### **Lloc vacant** 
 
@@ -420,7 +406,6 @@ Quan es dona aquesta situació, la DGAL pot efectuar nomenaments no definitius p
 
 <!-- pàgina 21 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 - En els casos que la persona que hagi de ser nomenada per ocupar el lloc no pertanyi a l’escala de FHN: 
 
@@ -446,7 +431,6 @@ Atès tot el que s’ha exposat en relació amb les característiques de les dif
 
 <!-- pàgina 22 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 situació i la forma de cobertura del lloc de treball de Secretaria Intervenció en municipis de menys de 1.000 habitants s’ha estructurat conforme a l’esquema següent: 
 
@@ -474,7 +458,6 @@ Al quadre següent es resumeix la situació a 31 de desembre del 2022 del lloc d
 
 <!-- pàgina 23 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 **Quadre 2. Situació del lloc de Secretaria Intervenció a 31 de desembre del 2022** 
 
@@ -513,7 +496,6 @@ De la informació que presenta el quadre anterior cal destacar-ne el següent:
 
 <!-- pàgina 24 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 ## **4.2.1. Municipis eximits** 
 
@@ -551,7 +533,6 @@ Tal com es pot observar al quadre anterior, en la cobertura de 88 casos dels 110
 
 <!-- pàgina 25 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 **Quadre 4. Ens supramunicipal que prestava l’assistència als municipis eximits** 
 
@@ -593,7 +574,6 @@ Pel que fa a la forma de cobertura, cal posar de manifest que, d’acord amb l�
 
 <!-- pàgina 26 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 ### **Compliment dels requisits d’exempció** 
 
@@ -629,7 +609,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 27 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 - Cal destacar que els percentatges que representaven els capítols 4 i 7 dels ingressos –Transferències corrents i de capital, respectivament– sobre el total del pressupost inicial eren molt elevats i tenien un gran pes sobre aquest. En 87 dels 110 municipis el pes relatiu d’aquests capítols en relació amb el pressupost inicial era igual o superior al 50%. 
 
@@ -663,7 +642,6 @@ Al quadre següent es relacionen les agrupacions de municipis, el pressupost i l
 
 <!-- pàgina 28 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 **Quadre 7. Agrupacions de Secretaria Intervenció eximides a 31 de desembre del 2022** 
 
@@ -695,7 +673,6 @@ El 31 de desembre del 2022 hi havia constituïdes 95 agrupacions, que integraven
 
 <!-- pàgina 29 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 **Quadre 8. Nombre de municipis de menys de 1.000 habitants inclosos en les agrupacions** 
 
@@ -738,7 +715,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 30 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 La demarcació de Lleida era la que menys agrupacions tenia i, en canvi, és on, en proporció, hi havia més agrupacions no operatives, 43%. Cal destacar la demarcació de Tarragona, que era la demarcació amb més agrupacions i, en canvi, el percentatge de les no operatives era residual, 3%. 
 
@@ -777,7 +753,6 @@ Font: Elaboració pròpia. Notes:
 
 <!-- pàgina 31 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 Els 164 municipis integrats en 79 agrupacions operatives havien de tenir en la seva plantilla, o en la relació de llocs de treball, el lloc de Secretaria Intervenció de l’agrupació, amb la corresponent dotació pressupostària per la part que li correspongués a cada municipi, en funció de la dedicació que s’hagués establert als estatuts de l’agrupació. 
 
@@ -811,7 +786,6 @@ Al quadre següent es resumeix la situació a 31 de desembre del 2022 i la forma
 
 <!-- pàgina 32 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 **Quadre 11. Situació i forma de cobertura del lloc de Secretaria Intervenció dels municipis no eximits d’agrupacions no operatives** 
 
@@ -845,7 +819,6 @@ En aquests casos, els municipis integrants de l’agrupació que es dissol, o el
 
 <!-- pàgina 33 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 ### b) Estatuts 
 
@@ -880,7 +853,6 @@ Font: Informació facilitada pels ajuntaments.
 
 <!-- pàgina 34 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 ## **4.2.3. Municipis no agrupats** 
 
@@ -923,7 +895,6 @@ Pel que fa a la situació d’aquests 178 llocs de treball, només en 21 casos �
 
 <!-- pàgina 35 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 ## **4.2.4. Resum de la situació i cobertura dels llocs de Secretaria Intervenció a 31 de desembre del 2022** 
 
@@ -968,7 +939,6 @@ De la informació presentada al quadre anterior en relació amb els 392 llocs de
 
 <!-- pàgina 36 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 En el cas dels llocs no vacants, 30 dels 37 estaven ocupats pel titular, i als 7 municipis en què el titular estava en comissió de serveis les funcions del lloc de Secretaria Intervenció es van cobrir a través de les altres formes de cobertura previstes en la normativa. 
 
@@ -990,7 +960,6 @@ Si es té en compte per a les 4 demarcacions en quins municipis hi havia un FHN 
 
 <!-- pàgina 37 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 nomenament de caràcter no definitiu, 210 llocs els van ocupar persones que no pertanyien a l’escala de FHN, i en 105 casos les funcions del lloc les va exercir un ens supramunicipal. 
 
@@ -1020,7 +989,6 @@ Font: Reial decret 128/2018, del 16 de març, pel qual es regula el règim jurí
 
 <!-- pàgina 38 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 Les formes de cobertura no definitiva amb FHN tenen caràcter preferencial respecte a les altres formes de cobertura per part de personal que no pertany a l’escala de FHN, que tenen caràcter residual. Per aquest motiu, en tots els casos cal que s’hagi acreditat a l’expedient la justificació de la forma de cobertura seleccionada i, en el cas particular dels nomenaments accidentals i d’interins, s’ha d’haver acreditat la impossibilitat de cobrir el lloc de treball de Secretaria Intervenció amb FHN amb nomenament de caràcter no definitiu. 
 
@@ -1060,7 +1028,6 @@ Dels 245 llocs que estaven vacants a 31 de desembre del 2022, a partir de la inf
 
 <!-- pàgina 39 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 **Gràfic 3. Motivació de la forma de cobertura escollida** 
 
@@ -1086,7 +1053,6 @@ L’assignació de les funcions del lloc de Secretaria Intervenció a personal q
 
 <!-- pàgina 40 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 ### b) Fórmula incorrecta de cobertura 
 
@@ -1112,7 +1078,6 @@ Dels 199 llocs de Secretaria Intervenció ocupats amb nomenaments accidentals o 
 
 <!-- pàgina 41 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 Els motius pels quals la DGAL no va fer l’acreditació pertinent van ser bàsicament perquè la persona assignada per exercir les funcions del lloc de Secretaria Intervenció no complia algun dels requisits establerts per la normativa, com són, entre d’altres, ser funcionari de carrera del mateix municipi en el cas dels nomenaments accidentals, disposar de la titulació exigida en el cas dels nomenaments d’interins, o bé per superar el nombre de municipis acumulats. 
 
@@ -1134,7 +1099,6 @@ A l’annex 6.5 hi ha la relació dels 97 municipis que corresponen als 83 llocs
 
 <!-- pàgina 42 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 ### e) Relació de llocs de treball 
 
@@ -1162,7 +1126,6 @@ En concret, de la mostra revisada dels 34 municipis s’ha observat que en 15 ca
 
 <!-- pàgina 43 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 per conèixer qui estava ocupant el lloc de treball, i tampoc va requerir als 28 municipis dels quals no tenia constància que haguessin intentat cobrir el lloc vacant –amb un nomenament provisional, comissió de serveis o en acumulació– que ho fessin. 
 
@@ -1182,7 +1145,6 @@ Dels 477 municipis objecte de fiscalització, un total de 173 municipis van sol�
 
 <!-- pàgina 44 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 **Quadre 17. Suport i assistència puntual dels ens supramunicipals durant l’exercici 2022** 
 
@@ -1216,7 +1178,6 @@ En total, de les 4 convocatòries, dels 245 llocs de Secretaria Intervenció vac
 
 <!-- pàgina 45 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 D’altra banda, s’han produït diversos acords per part de diferents agents intervinents en la gestió dels FHN que es relacionen de manera cronològica a continuació: 
 
@@ -1240,7 +1201,6 @@ Els objectius, l’abast i la metodologia d’aquest treball de fiscalització d
 
 <!-- pàgina 46 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 Aquest grau de seguretat limitada no garanteix que una fiscalització realitzada de conformitat amb els principis fonamentals de fiscalització dels òrgans de control extern i les normes internacionals d’auditoria adaptades al sector públic detecti sempre una incorrecció material quan existeix. Les incorreccions poden ser degudes a frau o a error i es consideren materials si, individualment o de manera agregada, es pot preveure raonablement que influeixen en les decisions econòmiques que prenen els usuaris basant-se en els estats financers. 
 
@@ -1329,7 +1289,6 @@ Font: Elaboració pròpia. Notes:
 
 <!-- pàgina 48 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 **Quadre 19. Situació i cobertura del lloc de Secretaria Intervenció per municipis** 
 
@@ -1380,7 +1339,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025
 
 <!-- pàgina 49 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 |Municipi|Població|Situació del lloc|Cobertura a 31/12/2022|Forma part d’una<br>agrupació operativa|
 |---|---|---|---|---|
@@ -1430,7 +1388,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025
 
 <!-- pàgina 50 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 |Municipi|Població|Situació del lloc|Cobertura a 31/12/2022|Forma part d’una<br>agrupació operativa|
 |---|---|---|---|---|
@@ -1480,7 +1437,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025
 
 <!-- pàgina 51 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 |Municipi|Població|Situació del lloc|Cobertura a 31/12/2022|Forma part d’una<br>agrupació operativa|
 |---|---|---|---|---|
@@ -1530,7 +1486,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025
 
 <!-- pàgina 52 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 |Municipi|Població|Situació del lloc|Cobertura a 31/12/2022|Forma part d’una<br>agrupació operativa|
 |---|---|---|---|---|
@@ -1580,7 +1535,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025
 
 <!-- pàgina 53 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 |Municipi|Població|Situació del lloc|Cobertura a 31/12/2022|Forma part d’una<br>agrupació operativa|
 |---|---|---|---|---|
@@ -1630,7 +1584,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025
 
 <!-- pàgina 54 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 |Municipi|Població|Situació del lloc|Cobertura a 31/12/2022|Forma part d’una<br>agrupació operativa|
 |---|---|---|---|---|
@@ -1680,7 +1633,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025
 
 <!-- pàgina 55 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 |Municipi|Població|Situació del lloc|Cobertura a 31/12/2022|Forma part d’una<br>agrupació operativa|
 |---|---|---|---|---|
@@ -1730,7 +1682,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025
 
 <!-- pàgina 56 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 |Municipi|Població|Situació del lloc|Cobertura a 31/12/2022|Forma part d’una<br>agrupació operativa|
 |---|---|---|---|---|
@@ -1780,7 +1731,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025
 
 <!-- pàgina 57 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 |Municipi|Població|Situació del lloc|Cobertura a 31/12/2022|Forma part d’una<br>agrupació operativa|
 |---|---|---|---|---|
@@ -1832,7 +1782,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025
 
 <!-- pàgina 58 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 |Municipi|Població|Situació del lloc|Cobertura a 31/12/2022|Forma part d’una<br>agrupació operativa|
 |---|---|---|---|---|
@@ -1884,7 +1833,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025
 
 <!-- pàgina 59 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 |Municipi|Població|Situació del lloc|Cobertura a 31/12/2022|Forma part d’una<br>agrupació operativa|
 |---|---|---|---|---|
@@ -1938,7 +1886,6 @@ Font: Elaboració pròpia. Notes:
 
 <!-- pàgina 60 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 ## **6.2. COMPLIMENT DELS REQUISITS PER SER DECLARAT MUNICIPI EXIMIT** 
 
@@ -1990,7 +1937,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025
 
 <!-- pàgina 61 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 |Nom|Població|Previsions inicials|Previsió d’ingressos<br>dels capítols 4 i 7|
 |---|---|---|---|
@@ -2041,7 +1987,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025
 
 <!-- pàgina 62 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 |Nom|Població|Previsions inicials|Previsió d’ingressos<br>dels capítols 4 i 7|
 |---|---|---|---|
@@ -2090,7 +2035,6 @@ Font: Compte general de l’exercici 2022 presentat a la Sindicatura.
 
 <!-- pàgina 63 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 ## **6.3. AGRUPACIONS DE MUNICIPIS NO OPERATIVES** 
 
@@ -2130,7 +2074,6 @@ Font: Elaboració pròpia. Notes:
 
 <!-- pàgina 64 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 ## **6.4. NOMENAMENTS SENSE L’ACREDITACIÓ DE LA DGAL** 
 
@@ -2184,7 +2127,6 @@ Font: Elaboració pròpia. Notes:
 
 <!-- pàgina 65 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 ## **6.5. NOMENAMENTS AMB CARÀCTER ACCIDENTAL I INTERINATGES** 
 
@@ -2234,7 +2176,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025
 
 <!-- pàgina 66 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 |Número|Nom|Forma de cobertura|Data del nomenament|
 |---|---|---|---|
@@ -2281,7 +2222,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025
 
 <!-- pàgina 67 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 |Número|Nom|Forma de cobertura|Data del nomenament|
 |---|---|---|---|
@@ -2318,7 +2258,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 68 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 |Número|Municipi|Població|Cobertura a<br>31.12.2022|Municipi que no forma<br>part de l’abast|
 |---|---|---|---|---|
@@ -2353,7 +2292,6 @@ D’acord amb la normativa vigent, per complir amb el tràmit d’al·legacions,
 
 <!-- pàgina 69 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 ## **7.1. AL·LEGACIONS REBUDES** 
 
@@ -2381,7 +2319,6 @@ Sant Boi de Lluçanès, a la data de la signatura electrònica
 
 <!-- pàgina 70 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 L’escrit d’al·legacions presentat per l’Ajuntament de Sora a la Sindicatura de Comptes, amb registre d’entrada E/004076, del 16 d’octubre del 2025, signat electrònicament per I’Il·lm. Sr. Josep Maria Isern Casaramona, alcalde president, i certificat pel secretari interventor, Arnau Bonell i López, es reprodueix a continuació. 
 
@@ -2410,7 +2347,6 @@ QUART. Totes les altres dades i informacions que consten al projecte d’informe
 
 <!-- pàgina 71 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 Per tot l’exposat, 
 
@@ -2443,7 +2379,6 @@ Que, en efecte, el lloc de Secretaria-Intervenció es troba actualment cobert mi
 
 <!-- pàgina 72 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 #### MANIFESTA: 
 
@@ -2476,7 +2411,6 @@ L’Alcalde d’Ullastret DOCUMENT SIGNAT ELECTRÒNICAMENT
 
 <!-- pàgina 73 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 L’escrit d’al·legacions presentat per l’Ajuntament de Sant Martí d’Albars a la Sindicatura de Comptes, amb registre d’entrada E/004225, del 21 d’octubre del 2025, signat electrònicament pel secretari-interventor accidental, el Sr. Jean-Pierre Bauries Casanovas, es reprodueix a continuació. 
 
@@ -2502,7 +2436,6 @@ L’escrit d’al·legacions presentat per l’Ajuntament d’Orís a la Sindica
 
 <!-- pàgina 74 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 
 #### AL·LEGACIÓ 
@@ -2551,7 +2484,6 @@ Document signat electrònicament
 
 <!-- pàgina 75 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 L’escrit d’al·legacions presentat per l’Ajuntament de Jafre a la Sindicatura de Comptes, amb registre d’entrada E/004319, del 24 d’octubre del 2025, signat electrònicament per l’alcaldessa, I’Il·lma. Sra. Èlia Bantí i Albau, es reprodueix a continuació. 
 
@@ -2592,7 +2524,6 @@ Tanmateix, la situació real del municipi no permet afrontar, amb els recursos h
 
 <!-- pàgina 76 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 Malgrat aquestes dificultats, el municipi manté el compromís de garantir el correcte exercici de les funcions de Secretaria i Intervenció, mitjançant els mecanismes de suport supramunicipal actuals i l’assistència tècnica que puguin oferir altres administracions públiques (consell comarcal, diputació o altres). 
 
@@ -2623,7 +2554,6 @@ Que vist el contingut de l’informe i coneixent la situació real de les places
 
 <!-- pàgina 77 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 #### AL·LEGACIONS: 
 
@@ -2649,7 +2579,6 @@ Exposat l’anterior s’al·lega i es considera que aquesta circumstància, at�
 
 <!-- pàgina 78 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 una valoració insuficient i injusta per unes funcions diferents a les efectivament realitzades. <u>Un funcionari A1 sense nomenament accidental i fins i tot que mai hagi exercit les funcions de secretaria intervenció; obté la mateixa puntuació que un A1 amb nomenament accidental, exercici de les funcions, i presa de possessió del càrrec.</u> 
 
@@ -2675,7 +2604,6 @@ Borredà, 24 d’octubre de 2025
 
 <!-- pàgina 79 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 L’escrit d’al·legacions presentat per l’Ajuntament de Vespella de Gaià a la Sindicatura de Comptes, amb registre d’entrada E/004349, del 27 d’octubre del 2025, signat electrònicament per l’alcalde, I’Il·lm. Sr. Daniel Cid Ricote, es reprodueix a continuació. 
 
@@ -2704,7 +2632,6 @@ L’alcalde Daniel Cid Ricote
 
 <!-- pàgina 80 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 L’escrit d’al·legacions presentat per l’Ajuntament de Vilagrassa a la Sindicatura de Comptes, amb registre d’entrada E/004350, del 27 d’octubre del 2025, signat electrònicament per l’alcalde, I’Il·lm. Sr. Josep Maria Mor i Noses, es reprodueix a continuació. 
 
@@ -2737,7 +2664,6 @@ Les comarques de Lleida, Tarragona i Val d’Aran, patim aquesta mancança i no 
 
 <!-- pàgina 81 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 mera oportunitat, el que comporta un desgavell continuat, una mala gestió i la falta de seguretat jurídica ja que quan canvien de destí tot queda aturat. 
 
@@ -2767,7 +2693,6 @@ L’Alcalde president,
 
 <!-- pàgina 82 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 L’escrit d’al·legacions presentat per l’Ajuntament de Ciutadilla a la Sindicatura de Comptes, amb registre d’entrada E/004351, del 27 d’octubre del 2025, signat electrònicament per l’alcalde, I’Il·lm. Sr. Òscar Martínez Agustí, es reprodueix a continuació. 
 
@@ -2790,7 +2715,6 @@ Ara bé, tal i com s’adjunta, de la documentació obrant a l’expedient i de 
 
 <!-- pàgina 83 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 
 ## **7.2. TRACTAMENT DE LES AL·LEGACIONS** 
@@ -2803,7 +2727,6 @@ La resta del text del projecte d’informe no s’ha alterat perquè s’entén 
 
 <!-- pàgina 84 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 18/2025 
 
 ## **APROVACIÓ DE L’INFORME** 
 

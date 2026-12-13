@@ -99,7 +99,6 @@ PRIMER. Aprovar inicialment el “PROJECTE EXECUTIU DE LES INSTAL·LACIONS FOTOV
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 3 -->
 
@@ -146,7 +145,6 @@ Garantia provisional: No Garantia definitiva: Sí (5%) Garantia complementària:
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 4 -->
 
@@ -187,7 +185,6 @@ SETÈ. Comunicar al Registre de Contractes del Sector Públic les dades bàsique
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 5 -->
 
@@ -232,7 +229,6 @@ Fet imposable ; (0,22%; mínim 30,00 €)...............................30,00€
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 <!-- pàgina 6 -->
 
@@ -241,4 +237,3 @@ Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070
 
 **Ajuntament d' Orís** 
 
-Avinguda del Castell, 1, Oris. 08573 (Barcelona). Tel. 938590247. Fax: 938504070

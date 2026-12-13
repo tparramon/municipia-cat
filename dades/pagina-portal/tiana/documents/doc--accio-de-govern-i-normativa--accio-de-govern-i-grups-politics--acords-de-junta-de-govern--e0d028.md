@@ -50,7 +50,6 @@ JGL020322
 
 <!-- pàgina 2 -->
 
-JGL020322 
 
 **<mark>10.- CONTRACTE MENOR  EN MATÈRIA DE PROTECCIÓ DE DADES. 11.- TANCAMENT ECONÒMIC PFI-PTT CURS 20-21</mark>** 
 
@@ -78,7 +77,6 @@ JGL020322
 
 <!-- pàgina 3 -->
 
-JGL020322 
 
 <mark>12.378,76€ en els termes que consten a l’informe d’intervenció. (Exp. 525/2022).</mark> 
 
@@ -96,7 +94,6 @@ JGL020322
 
 <!-- pàgina 4 -->
 
-JGL020322 
 
 Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assistents. 
 
@@ -129,7 +126,6 @@ _Paràmetres aplicables: NN.UU. Pla General Metropolità_
 
 <!-- pàgina 5 -->
 
-JGL020322 
 
 ### _2.- Planejament derivat  aplicable:_ 
 
@@ -191,7 +187,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 7 -->
 
-JGL020322 
 
 _<mark>=“ Fonaments de dret</mark>_ 
 
@@ -229,7 +224,6 @@ _<mark>PER TAL DE OBTENIR LA BONIFICACIÓ DE L'IBI CALDRÀ PRESENTAR AL</mark>_
 
 <!-- pàgina 8 -->
 
-JGL020322 
 
 _<mark>FINALITZAR LES OBRES, LA SOL·LICITUD AMB ELS CERTIFICATS CORRESPONENTS DE POSTA EN MARXA DE LA INSTAL·LACIÓ.”=</mark>_ 
 
@@ -255,7 +249,6 @@ _<mark>FINALITZAR LES OBRES, LA SOL·LICITUD AMB ELS CERTIFICATS CORRESPONENTS D
 
 <!-- pàgina 9 -->
 
-JGL020322 
 
 <mark>Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assistents.</mark> 
 
@@ -290,7 +283,6 @@ JGL020322
 
 <!-- pàgina 10 -->
 
-JGL020322 
 
 <mark>assistents.</mark> 
 
@@ -314,7 +306,6 @@ Per tot l'exposat la Junta de Govern Local adopta el següent
 
 <!-- pàgina 11 -->
 
-JGL020322 
 
 **Primer** . Aprovar la pròrroga del de gestió i manteniment de la piscina municipal d'estiu per un termini de 1 any, de conformitat amb el disposat a la clàusula 4 del Plec de condicions administratives particulars. 
 
@@ -342,7 +333,6 @@ De conformitat amb els informes tècnics que consten a l'expedient, s'acorda:
 
 <!-- pàgina 12 -->
 
-JGL020322 
 
 - Aprovar la liquidació de les despeses de llum i aigua del quiosc-bar del Parc de l'Antic Camp de Futbol, dels períodes següents: 
 
@@ -406,7 +396,6 @@ Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assis
 
 <!-- pàgina 14 -->
 
-JGL020322 
 
 <mark>euros a l'Ajuntament d'Alella, a càrrec de l'aplicació pressupostària 3260-48000 "Promoció social - conveni" .</mark> 
 
@@ -431,7 +420,6 @@ Vista la Llei 9/2017, de 8 de novembre, de contractes del sector públic, per la
 
 <!-- pàgina 15 -->
 
-JGL020322 
 
 quarta, automàticament modificades per les modificacions legislatives posteriors; i demés disposicions concordants i de legal aplicació. 
 
@@ -460,7 +448,6 @@ Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assis
 
 <!-- pàgina 16 -->
 
-JGL020322 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 

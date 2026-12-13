@@ -72,7 +72,6 @@ a) Subministraments o serveis d’interès general, propis de l’activitat de l
 
 b) Serveis prestats als consumidors necessaris per a la recepció del subministrament o servei d’interès general propi de l’objecte de l’empresa, incloent-hi els enllaços a la xarxa, 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -106,7 +105,6 @@ La quantia de la taxa es determina aplicant l’1,5 per 100 a la base imposable 
 
 # **Article 7è.- Període impositiu i meritació de la taxa.** 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -136,7 +134,6 @@ Si la base imposable declarada per un trimestre és negativa, aquest import s’
 
 2. L’Organisme de Gestió Tributària establirà els circuits administratius més adients per aconseguir la col·laboració de les organitzacions representatives dels subjectes passius a fi de simplificar el compliment de les obligacions formals i materials derivades d’aquelles, o els procediments de liquidació o recaptació. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -162,5 +159,4 @@ La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació
 
 Vist i plau. La secretària-interventora, L’alcaldessa, Miriam Menéndez Galceran Anna Magem i Marsó 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

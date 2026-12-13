@@ -266,7 +266,6 @@ aclariments, informacions ji — assessorament
 
 <!-- pàgina 3 -->
 
-Ajuntament de
 Santa Maria de Palautordera
 
 necessaris per adequar la seva contractació a les
@@ -384,7 +383,6 @@ de llicència ambiental o règim de. llicència
 
 <!-- pàgina 4 -->
 
-Ajuntament de
 Santa Maria de Palautordera
 
 municipal d'activitats classificades o règim de
@@ -623,7 +621,6 @@ responsabilitats pendents de l'abonat a la resolució
 
 <!-- pàgina 6 -->
 
-Ajuntament de
 Santa Maria de Palautordera
 
 del seu contracte, sense que pugui exigir l'abonat,
@@ -745,7 +742,6 @@ la seva pròpia iniciativa.
 
 <!-- pàgina 7 -->
 
-Ajuntament de
 Santa Maria de Palautordera
 
 Article 24è. Regularitat del subministrament,
@@ -1436,7 +1432,6 @@ presentades, farà les comprovacions que
 
 <!-- pàgina 13 -->
 
-Ajuntament de
 : Santa Maria de Palautordera
 
 consideri pertinents i formalitzarà, si escau,
@@ -1566,7 +1561,6 @@ qualsevol de les causes, establertes a l'article 49
 
 <!-- pàgina 14 -->
 
-Ajuntament de
 
 d'aquest Reglament, per les quals es va procedir a
 l'esmentada suspensió, el prestador del servei
@@ -1782,7 +1776,6 @@ comptadors, o defraudar o eludir el mesurament
 
 <!-- pàgina 16 -->
 
-Ajuntament de
 
 de consums d'aigua, mitjançant la connexió
 directa i clandestina a la xarxa pública o a les
@@ -2024,7 +2017,6 @@ l'audiència prèvia dels interessats si això no és
 
 <!-- pàgina 18 -->
 
-Ajuntament de
 Santa Maria de Palautordera
 
 susceptible de frustrar la finalitat de les dites
@@ -2144,7 +2136,6 @@ L'incompliment d'aquests objectius tindran la
 
 <!-- pàgina 19 -->
 
-Ajuntament de
 Santa Maria de Palautordera
 
 consideració de consum excessius.
@@ -2271,7 +2262,6 @@ límit fixat.
 
 <!-- pàgina 20 -->
 
-Ajuntament de
 Santa Maria de Palautordera
 
 Tindran la consideració d'infraccions greus, les
@@ -2398,7 +2388,6 @@ denunciats pel part del personal d'inspecció
 
 <!-- pàgina 21 -->
 
-Ajuntament de
 Santa Maria de Palautordera
 
 municipal .
@@ -2512,7 +2501,6 @@ períodes de lectura i facturació.
 
 <!-- pàgina 22 -->
 
-Ajuntament de
 i Santa Maria de Palautordera
 
 DISPOSICIONS ADDICIONALS
@@ -2755,7 +2743,6 @@ anterior s'adoptaran amb l'audiència prèvia dels
 
 <!-- pàgina 24 -->
 
-Ajuntament de
 I Santa Maria de Palautordera
 
 afectats, si ho permet la situació, i donaran lloc, si
@@ -2868,7 +2855,6 @@ aquests efectes, el gestor del servei presentarà a
 
 <!-- pàgina 25 -->
 
-Ajuntament de
 1 Santa Maria de Palautordera
 
 l'Ajuntament un pla de substitucions anuals que,
@@ -3003,7 +2989,6 @@ condicions que preveu el mateix Reglament.
 
 <!-- pàgina 26 -->
 
-Ajuntament de
 l Santa Maria de Palautordera
 
 13. En tot el que no preveu aquest contracte, seran

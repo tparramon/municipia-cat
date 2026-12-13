@@ -52,7 +52,6 @@ Comprovat que el quòrum dels assistents compleix allò que estableix l’articl
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 8. Precs i preguntes. 
 
@@ -98,7 +97,6 @@ _<u>21-12-16.-</u>_ conversa amb JR de Energy-Tools per estudiar tema focus amb 
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 Ens posarà en contacte amb el tècnic de Igni-ligth RLL i li passarem mides i plànols de les torres de suport lluminàries, per fer un estudi de si es canvien els de sodi de 2000 w per 2 de 300 w leds, els pals ho suporten i la instal·lació també. 
 
@@ -132,7 +130,6 @@ Vist que, en data 12 d’agost de 2016, mitjançant instància amb registre d’
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 Vist que, en data 1 de juliol de 2016, la Junta de Govern Local havia aprovat el Padró d’arbitris, en el qual hi contava el rebut núm. 1606000017, per un import de 5.559,84€ a nom de l’AGENCIA DE TURISME MEDI AMBIENTAL SLU. 
 
@@ -160,7 +157,6 @@ _Primer_ .- Estimar la petició formulada per la mercantil AGENCIA DE TURISME ME
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 _Segon.-_ Aprovar una nova liquidació corresponent a la _“Taxa per a la recollida, tractament i eliminació de residus”,_ de l’activitat ubicada a VE DE LA BOADA, 7, per un import de 2.286,90 €. 
 
@@ -202,7 +198,6 @@ I d’una altra part:
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 #### **CONVENEN** 
 
@@ -247,7 +242,6 @@ Per l’Ajuntament Per l’associació ALCALDE PRESIDENT”
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 Vist que per motius d’urgència l’Alcaldia va aprovar els decrets que es relacionen tot seguit: 
 
@@ -281,7 +275,6 @@ L’actuació es dóna en Sòl urbà amb la qualificació de clau 5. La titulari
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 El cost estimat de les obres, segons es de veure del pressupost aportat per l’interessat és de 560,00 € als efectes de la liquidació provisional. 
 
@@ -313,7 +306,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 **5** - La comissió de govern podrà autoritzar, en casos justificats una o més **prorrogues** , sempre que l’interessat ho sol·liciti abans de finir el termini que es troba en curs i s’acreditin les taxes corresponents. De no existir pròrroga la llicència estarà caducada en acabar el termini de vigència, assenyalat a l’esmentada llicència. 
 
@@ -349,7 +341,6 @@ Mitjançant instància amb registre d’entrada núm. (RE núm. 2352/2016), de d
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 consistent en la distribució interior d'una part de la nau existent al c. de la tècnica,11 de les Preses, amb referència cadastral Urbana 5967904DG5656N 0001 SD. 
 
@@ -377,7 +368,6 @@ _Segon.-_ Advertir a l’interessat que, un cop efectuada la comunicació, l’o
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 _Tercer.-_ Fer avinent a l’interessat que, per tal de donar compliment al que regeix en matèria de Seguretat i Salut, caldrà que el propi industrial que realitzarà l’obra, efectuï l’avaluació de riscos i adopti les mesures que calgui. 
 
@@ -413,7 +403,6 @@ plujanes. El sistema de residuals haurà de contenir el corresponent **sifó ino
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 **12** - El contractista serà l’únic responsable que el personal que intervé a l’obra, es trobi emparat per les prestacions de la **seguretat social** així com també de les mesures de seguretat que s’ha de prendre en la seva execució. 
 
@@ -443,7 +432,6 @@ L’actuació es dóna en Sòl urbà amb la qualificació de industrial. La titu
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 El cost estimat de les obres, segons es de veure del pressupost aportat per l’interessat és de 19.254,31 € als efectes de la liquidació provisional. 
 
@@ -475,7 +463,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 corresponents a les façanes. No es permetrà que les obres restin sense acabar, almenys en la seva part exterior. Si així esdevingués, l’autoritat Municipal adoptarà les disposicions que calguin per posar-hi remei, i podrà ordenar que se’n executin les indispensables per personal al servei de l’ajuntament, amb càrrec a l’interessat. 
 
@@ -511,7 +498,6 @@ _Setè.-_ Liquidar l’import de **612,10 euros** en concepte de: _“taxa per l
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 Vista la instància presentada en data 10 de novembre de 2016, (REN núm. 1-2016002122-1), on AGENCIA DE TURISME MEDI AMBIENTAL SLU, sol·licita la desconnexió del servei de recollida de deixalles municipals, de l’activitat ubicada VE DE LA BOADA, 7. 
 
@@ -543,7 +529,6 @@ Vist que en data 7 de desembre de 2016 (RS núm. 2-2016-001200-2), es fa tramesa
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 Vist que en data 15 de desembre de 2016 (REN núm. 1-2016-002372-2), el Consorci de medi ambient i salut pública de la Garrotxa (SIGMA), informa que accepta la desconnexió de l’empresa, de la recollida de deixalles municipals. 
 
@@ -581,7 +566,6 @@ _Segon.-_ Modificar la tarifa a aplicar en el exercici 2017, de la tarifa **6k**
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 Vist que en el Pressupost de la Corporació de l’exercici 2016, al capítol IV de despeses, hi consta una aplicació pressupostària nominativa per a l’atorgament de subvencions a entitats. 
 
@@ -622,7 +606,6 @@ I d’una altra part:
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 **Tercer.-** En els materials de promoció impresos de totes les activitats o projectes inclosos en aquest conveni, s’hi haurà de fer aparèixer el logotip de l’Ajuntament de les Preses, en un lloc visible, o bé s’haurà de citar amb missatges audiovisuals. 
 
@@ -662,7 +645,6 @@ Vista l’existència de crèdit suficient, adequat i contret a l’aplicació p
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 Ateses les determinacions dels articles 21, 22, 25 i 72 de la Llei estatal 7/1985, de 2 d’abril, reguladora de les bases del règim local; dels articles 22.2.a), 28 i 30 de la Llei estatal 38/2003, de 17 de novembre, general de subvencions; dels articles 55 i 65 del Reial Decret 887/2006, de 21 de juliol, pel qual s’aprova el Reglament de la Llei estatal 38/2003, de 17 de novembre, general de subvencions i de l’article 152.2 a) del Reglament d’obres, activitats i serveis dels ens locals de Catalunya, aprovat pel Decret 179/1995 de 13 juny, relatives a la concessió directa de subvencions i a les Bases d’execució del Pressupost municipal. 
 
@@ -705,7 +687,6 @@ I d’una altra part:
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/18, de data 21/12/2016 19:33:00_ 
 
 **Cinquè.-** La subvenció es farà efectiva mitjançant transferència bancària un cop s’hagi justificat la despesa corresponent **.** 
 

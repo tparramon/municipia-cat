@@ -59,7 +59,6 @@ III.- Des de la constitució del CONSORCI LOCALRET s'ha produït una estreta col
 
 <!-- pàgina 2 -->
 
-Dilluns, 22 de setembre de 2014 
 
 
 en la signatura de dos convenis interadministratius de cooperació entre la DIPUTACIÓ DE BARCELONA i el CONSORCI LOCALRET. El primer de data 23 de juliol de 1998 que fomentava l'impuls per a la construcció de noves xarxes de telecomunicacions, i el segon de data 23 de desembre de 2014, que ja regulava la relació preferent entre ambdues entitats. 
@@ -107,7 +106,6 @@ QUARTA.- La quota per a l'any 2014 que ha d'aportar la Diputació de Barcelona a
 
 <!-- pàgina 3 -->
 
-Dilluns, 22 de setembre de 2014 
 
 
 CINQUENA.- La Diputació de Barcelona reconeix a LOCALRET com l'entitat municipalista especialitzada en l'àmbit de les Tecnologies de la Informació i de la Comunicació, i desenvoluparà a través d'aquest Consorci, projectes estratègics d'interès per als ens locals catalans. 
@@ -159,7 +157,6 @@ Setè.- NOTIFICAR la present resolució al Consorci LOCALRET, per al seu coneixe
 
 <!-- pàgina 4 -->
 
-Dilluns, 22 de setembre de 2014 
 
 
 II. L'expedient de referència es va sotmetre al tràmit d'informació pública durant el període comprés entre l'1 d'agost de 2014 i el 5 de setembre de 2014, ambdós inclosos, mitjançant la inserció dels corresponents anuncis en el tauler d'anuncis de la Corporació i en els mitjans següents: 

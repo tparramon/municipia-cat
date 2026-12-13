@@ -46,7 +46,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL230920 
 
 # **1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ** 
 
@@ -74,7 +73,6 @@ UGT comunica haver practicat el preavís per a eleccions a òrgans de representa
 
 <!-- pàgina 3 -->
 
-JGL230920 
 
 inclòs per a treballs de tancament de la secretaria de l’escola a càrrec de Serralleria Manser (B43577857). (Exp. 2038/20) 
 
@@ -100,7 +98,6 @@ El dipòsit previ serà retingut com a garantia. El termini per efectuar la repo
 
 <!-- pàgina 4 -->
 
-JGL230920 
 
 # **5.- CONVENI REGULADOR DE LA REPARACIÓ DE LA COBERTA DE L’EDIFICI DE LA PLAÇA SALVADOR ESPRIU.** 
 
@@ -129,7 +126,6 @@ JGL230920
 
 <!-- pàgina 5 -->
 
-JGL230920 
 
 Autoritzar, de conformitat amb l’informe de serveis socials, a XXXX l’ocupació de via pública amb reserva d’estacionament nominatiu (vehicle matrícula XXXX) davant el número XXX del Carrer Dr. Mascaró,  atès que el seu fill presenta una discapacitat del 90% , essent la seva mobilitat pràcticament nul·la i requereix ser transportat per terceres persones. 
 
@@ -153,7 +149,6 @@ Atès que segon resulta de l’informe dels serveis tècnics municipals que cons
 
 <!-- pàgina 6 -->
 
-JGL230920 
 
 1.- Aprovar, a l’emparament de l’establert a l’article 118 de la Llei 9/2017 de Contractes del Sector Públic,  el contracte menor de serveis  de redacció i direcció del projecte de reforma dels vestidors i reducció del vas de la piscina descoberta,  d’acord amb l’oferta presentada i l’informe  dels serveis tècnics que consta a l’expedient. 
 

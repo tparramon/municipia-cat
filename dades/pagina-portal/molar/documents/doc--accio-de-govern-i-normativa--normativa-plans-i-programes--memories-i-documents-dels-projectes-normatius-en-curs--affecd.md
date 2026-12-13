@@ -56,7 +56,6 @@ AJUNTAMENT DEL MOLAR                                                            
 
 **AJUNTAMENT EL MOLAR** 
 
-MARQUES DE TAMARIT, 1 43736 EL MOLAR TEL.977825127 - Fax.977825200 
 
 # _Article 3.- Subjectes passius._ 
 
@@ -94,7 +93,6 @@ P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altane
 
 **AJUNTAMENT EL MOLAR** 
 
-MARQUES DE TAMARIT, 1 43736 EL MOLAR TEL.977825127 - Fax.977825200 
 
 2. Una vegada s'hagi establert i funcioni el servei esmentat, les quotes es meritaran l’1 de gener de cada any i el període impositiu comprendrà l’any natural, excepte en els supòsits d’inici o cessament en la recepció del servei; en aquest cas el període impositiu s’ajustarà a aquesta circumstància. 
 
@@ -130,7 +128,6 @@ P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altane
 
 **AJUNTAMENT EL MOLAR** 
 
-MARQUES DE TAMARIT, 1 43736 EL MOLAR TEL.977825127 - Fax.977825200 
 
 1. Són subjectes passius contribuents de la taxa, el fet imposable de la qual es defineix a l’article 8 d’aquesta Ordenança, les persones físiques o jurídiques i les entitats a què es refereix l'article 35.4 de la Llei general tributària que: 
 
@@ -204,7 +201,6 @@ P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altane
 
 **AJUNTAMENT EL MOLAR** 
 
-MARQUES DE TAMARIT, 1 43736 EL MOLAR TEL.977825127 - Fax.977825200 
 
 3. L’exigibilitat de les quotes es produirà anualment, en el període que aprovi i anunciï l’Ajuntament, el qual no serà inferior a dos mesos. 
 
@@ -236,7 +232,6 @@ P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altane
 
 **AJUNTAMENT EL MOLAR** 
 
-MARQUES DE TAMARIT, 1 43736 EL MOLAR TEL.977825127 - Fax.977825200 
 
 En el moment d’entrada en vigor de la present ordenança, queda derogada ordenança fiscal número 1 reguladora de la taxa pel la recollida d'escombraries publicada al BOPT núm. 297, de 27 de de desembre de 1989, 
 

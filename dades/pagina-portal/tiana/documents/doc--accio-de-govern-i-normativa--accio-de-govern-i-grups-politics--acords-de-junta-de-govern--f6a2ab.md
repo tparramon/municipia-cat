@@ -44,7 +44,6 @@ JGL220323
 
 <!-- pàgina 2 -->
 
-JGL220323 
 
 **<mark>LÉON A LA TERRA DELS HOMES. 8.EXPEDIENT 776/2023. CONTRACTACIÓ SERVEI ASSESSORAMENT JURÍDIC. 9.- EXPEDIENT 606/2023. DESPESA SERVEIS D‘EDICIÓ D'UN DOCUMENTAL PER A LA RECUPERACIÓ DE LA MEMÒRIA ORAL DE TIANA</mark>** 
 
@@ -74,7 +73,6 @@ JGL220323
 
 <!-- pàgina 3 -->
 
-JGL220323 
 
 **<mark>23.- EXPEDIENT 836/2023. AUTORITZACIÓ PINTURA MURAL. 24.- Expedient 2059/2022. CONTRACTACIÓ DEL SERVEI DE SUPORT JURÍDIC EN MATÈRIA DE PERSONAL PER A L'AJUNTAMENT DE TIANA, QUE INCLOU L’ASSESSORAMENT I LA GESTIÓ ADMINISTRATIVA LABORAL, AIXÍ COM LA DEFENSA JURÍDICA EN MATÈRIA DE PERSONAL</mark>** 
 
@@ -104,7 +102,6 @@ JGL220323
 
 <!-- pàgina 4 -->
 
-JGL220323 
 
 <mark>d’Entrada  la societat  SUNNYSIDE INVERSIONES SL presenta reclamació de responsabilitat patrimonial formulada sobre danys ocasionada  per danys presumptament ocasionats en xocar amb la tapa d’un senyal , seguint instruccions de l’agent de policia local municipal.</mark> 
 
@@ -130,7 +127,6 @@ JGL220323
 
 <!-- pàgina 5 -->
 
-JGL220323 
 
 <mark>de 330 euros.</mark> 
 
@@ -162,7 +158,6 @@ JGL220323
 
 <!-- pàgina 6 -->
 
-JGL220323 
 
 # **<mark>Fonaments de dret</mark>** 
 
@@ -192,7 +187,6 @@ JGL220323
 
 <!-- pàgina 7 -->
 
-JGL220323 
 
 **<mark>COL·LOCACIÓ DE TANQUES A L’ESPAI DELS HORTS DE L’ESCOLA TIZIANA</mark>** 
 
@@ -224,7 +218,6 @@ JGL220323
 
 <!-- pàgina 8 -->
 
-JGL220323 
 
 # **<mark>ACORDA:</mark>** 
 
@@ -254,7 +247,6 @@ JGL220323
 
 <!-- pàgina 9 -->
 
-JGL220323 
 
 # **<mark>Fonaments de dret</mark>** 
 
@@ -282,7 +274,6 @@ JGL220323
 
 <!-- pàgina 10 -->
 
-JGL220323 
 
 # **<mark>9.- EXPEDIENT 606/2023. DESPESA SERVEIS D‘EDICIÓ D'UN DOCUMENTAL PER A LA RECUPERACIÓ DE LA MEMÒRIA ORAL DE TIANA</mark>** 
 
@@ -314,7 +305,6 @@ JGL220323
 
 <!-- pàgina 11 -->
 
-JGL220323 
 
 <mark>d’edició d'un documental per a la recuperació de la memòria oral de Tiana, a favor de SABEM.COM, SCP, per un import de 1.541,32 euros + 21% d’IVA: 1.865,00 euros, de conformitat amb l’oferta presentada per registre de data 28 de febrer de 2023.</mark> 
 
@@ -342,7 +332,6 @@ JGL220323
 
 <!-- pàgina 12 -->
 
-JGL220323 
 
 <mark>-  Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon govern</mark> 
 
@@ -374,7 +363,6 @@ JGL220323
 
 <!-- pàgina 13 -->
 
-JGL220323 
 
 <mark>Aquest conveni suposa el compromís de 2.000,00 euros de la partida pressupostària 3340 48903  del pressupost vigent, a les activitats pactades amb l’entitat en relació amb la difusió i promoció de la cultura popular a Tiana.</mark> 
 
@@ -406,7 +394,6 @@ JGL220323
 
 <!-- pàgina 14 -->
 
-JGL220323 
 
 # **<mark>12. EXPEDIENT 782/2023. CONVENI AMB ASSOCIACIÓ FESTA DELS RACONS ANY 2023.</mark>** 
 
@@ -436,7 +423,6 @@ JGL220323
 
 <!-- pàgina 15 -->
 
-JGL220323 
 
 <mark>social.</mark> 
 
@@ -468,7 +454,6 @@ JGL220323
 
 <!-- pàgina 16 -->
 
-JGL220323 
 
 <mark>-               Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon govern</mark> 
 
@@ -498,7 +483,6 @@ JGL220323
 
 <!-- pàgina 17 -->
 
-JGL220323 
 
 # **<mark>L’ACIST PER LA GESTIÓ DE LA SEVA DINAMITZACIÓ.</mark>** 
 
@@ -526,7 +510,6 @@ JGL220323
 
 <!-- pàgina 18 -->
 
-JGL220323 
 
 <mark>Govern Local acorda:</mark> 
 
@@ -556,7 +539,6 @@ JGL220323
 
 <!-- pàgina 19 -->
 
-JGL220323 
 
 <mark>Atès que els convenis tenen una durada d’un any natural, un exercici econòmic.</mark> 
 
@@ -592,7 +574,6 @@ JGL220323
 
 <!-- pàgina 20 -->
 
-JGL220323 
 
 <mark>2.- Autoritzar i disposar les despeses que s’indiquen, a càrrec de les aplicacions pressupostàries que així mateix s’especifiquen, del pressupost de 2023, realitzant el pagament una vegada signats els convenis:</mark> 
 
@@ -624,7 +605,6 @@ JGL220323
 
 <!-- pàgina 21 -->
 
-JGL220323 
 
 # **<mark>17.- EXPEDIENT 807/2023. SOL·LICITUD A L'AMB SUBVENCIÓ PAMUS 2023.</mark>** 
 
@@ -658,7 +638,6 @@ JGL220323
 
 <!-- pàgina 22 -->
 
-JGL220323 
 
 # **<mark>18.- EXPEDIENT 1132/2021. SEGON PAGAMENT SUBVENCIONS A ENTITATS CULTURALS I SOCIALS 2021.</mark>** 
 
@@ -690,7 +669,6 @@ JGL220323
 
 <!-- pàgina 23 -->
 
-JGL220323 
 
 <mark>del 3 al 6 d’abril,  en horari de 7:45 a 17h, a l’espai de l’Escola Tiziana.</mark> 
 
@@ -722,7 +700,6 @@ JGL220323
 
 <!-- pàgina 24 -->
 
-JGL220323 
 
 **<mark>TÈCNIC I JURÍDIC PER TAL D’IMPLEMENTAR UNA INSTAL·LACIÓ D’AUTOCONSUM COL·LECTIU.</mark>** 
 
@@ -752,7 +729,6 @@ JGL220323
 
 <!-- pàgina 25 -->
 
-JGL220323 
 
 <mark>assessorament tècnic i jurídic per tal d’implementar una instal·lació d’autoconsum col·lectiu , a favor de KM0 ENERGY S.L., per un import 16.335€ IVA inclòs, de conformitat amb l’oferta presentada per registre en data 15 de març de 2023 amb registre 2023-E-RE-707.</mark> 
 
@@ -783,7 +759,6 @@ JGL220323
 
 <!-- pàgina 26 -->
 
-JGL220323 
 
 # **<mark>Fonaments de dret</mark>** 
 
@@ -811,7 +786,6 @@ JGL220323
 
 <!-- pàgina 27 -->
 
-JGL220323 
 
 # **<mark>23.- EXPEDIENT 836/2023. AUTORITZACIÓ PINTURA MURAL.</mark>** 
 
@@ -840,7 +814,6 @@ JGL220323
 
 <!-- pàgina 28 -->
 
-JGL220323 
 
 
 **<mark>Valor estimat del contracte</mark>** <mark>: 74.574,72 euros.</mark> 
@@ -861,7 +834,6 @@ JGL220323
 
 <!-- pàgina 29 -->
 
-JGL220323 
 
 <mark>per decret d’alcaldia 155/2022 de 25 d'abril, la Junta de Govern Local</mark> 
 
@@ -882,7 +854,6 @@ JGL220323
 
 <!-- pàgina 30 -->
 
-JGL220323 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 

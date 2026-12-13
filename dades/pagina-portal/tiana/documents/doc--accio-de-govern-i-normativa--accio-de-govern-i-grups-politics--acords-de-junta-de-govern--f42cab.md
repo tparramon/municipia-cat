@@ -60,7 +60,6 @@ Assisteix també la interventora accidental Sra. Àngels Ros Artea.
 
 <!-- pàgina 2 -->
 
-JGL150524 
 
 **<mark>12.- EXPEDIENT 1586/2024.- DESPESES - RELACIÓ DE FACTURES. 13.- EXPEDIENT 1302/2024. CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS A ENTITATS A ACTIVITATS CULTURALS I SOCIALS PER A L’ANY 2024. 14.- EXPEDIENT 781/2024. URBANISME - COMUNICACIÓ DE PRIMERA OCUPACIÓ 15.- EXPEDIENT 822/2024. URBANISME - COMUNICACIÓ DE PRIMERA OCUPACIÓ. 16.- EXPEDIENT 730/2024. URBANISME - COMUNICACIÓ DE PRIMERA OCUPACIÓ. 17.- EXPEDIENT 570/2024. URBANISME - COMUNICACIÓ DE PRIMERA OCUPACIÓ. 18.- EXPEDIENT 681/2024. URBANISME - COMUNICACIÓ DE PRIMERA OCUPACIÓ. 19.- EXPEDIENT 736/2024. URBANISME - COMUNICACIÓ DE PRIMERA OCUPACIÓ. 20.- EXPEDIENT 653/2024. URBANISME - LLICÈNCIA URBANÍSTICA 21.- EXPEDIENT 655/2024. LLICÈNCIA URBANÍSTICA 22.- EXPEDIENT 729/2024. LLICÈNCIA URBANÍSTICA 23.- EXPEDIENT 3202/2023. LLICÈNCIA URBANÍSTICA 24.- EXPEDIENT 616/2024. JUSTIFICACIÓ DE DESPESA. 25.- EXPEDIENT 1404/2024. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS 26.- EXPEDIENT 1405/2024. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS 27.- EXPEDIENT 1292/2024. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS 28.- EXPEDIENT 721/2024. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS</mark>** 
 
@@ -76,7 +75,6 @@ JGL150524
 
 <!-- pàgina 3 -->
 
-JGL150524 
 
 <mark>declara constituïda vàlidament la junta de govern local i es procedeix a tractar els assumptes previstos a l’ordre del dia.</mark> 
 
@@ -149,7 +147,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 5 -->
 
-JGL150524 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 3 de maig, obrant a l’expedient.</mark> 
 
@@ -185,7 +182,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 6 -->
 
-JGL150524 
 
 <mark>Vist l’informe d’inici d’expedient per a l’adquisició de cinta de senyalització</mark> 
 
@@ -223,7 +219,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 7 -->
 
-JGL150524 
 
 ## **<mark>HORITZONTAL.</mark>** 
 
@@ -261,7 +256,6 @@ JGL150524
 
 <!-- pàgina 8 -->
 
-JGL150524 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -299,7 +293,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 9 -->
 
-JGL150524 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures : AD número 220240003617</mark> 
 
@@ -338,7 +331,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL150524 
 
 <mark>euros + 21% d’IVA: 152,96 euros), a favor de Dextron SA , amb CIF A08685273 , amb càrrec a l’aplicació pressupostària de despesa  1330-22199  “Altres subministraments (senyals i equips)” de l’exercici vigent.</mark> 
 
@@ -378,7 +370,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 11 -->
 
-JGL150524 
 
 **<mark>Segon.</mark>** <mark>Autoritzar i disposar una despesa per import de 441,47 euros (Preu: 364,85 euros + 21% d’IVA: 76,62 euros), a favor de Dextron SA , amb CIF A08685273 , amb càrrec a l’aplicació pressupostària de despesa 1330-22199 “Altres subministraments (senyals i equips)” de l’exercici vigent.</mark> 
 
@@ -416,7 +407,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 12 -->
 
-JGL150524 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte menor per a la compra de Piexon, càrregues i fundes, a favor de USIS GUIRAO SL, per un import de 1.086,58 euros IVA inclòs, de conformitat amb l’oferta presentada .</mark> 
 
@@ -452,7 +442,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 13 -->
 
-JGL150524 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -488,7 +477,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 14 -->
 
-JGL150524 
 
 <mark>2.- Procedir a la publicació de la convocatòria al Butlletí Oficial de la Província de Barcelona, de conformitat amb l’article 7è de les esmentades bases.</mark> 
 
@@ -526,7 +514,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 15 -->
 
-JGL150524 
 
 <mark>l’acte de primera ocupació practicada per S. E. S. , respecte a l'obra de construcció d'habitatge unifamiliar aïllat, al Carrer Avda. Joan Garí, XX, a l’emparament de la llicència núm. 1661/21, concedida per acord de la Junta de Govern Local de data 27 de juliol de 2022.</mark> 
 
@@ -564,7 +551,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 16 -->
 
-JGL150524 
 
 <mark>l’acte de primera ocupació practicada per A. A R. , respecte a l'obra de l'ampliació o reforma interior habitatge amb afectació estructural, al Carrer Avda. Onze de setembre, XX, a l’emparament de la llicència núm. 1636/22, concedida per acord de la Junta de Govern Local de data 16 de novembre de 2022.</mark> 
 
@@ -610,7 +596,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 17 -->
 
-JGL150524 
 
 ## **<mark>19.- EXPEDIENT 736/2024. URBANISME - COMUNICACIÓ DE PRIMERA OCUPACIÓ.</mark>** 
 
@@ -636,7 +621,6 @@ Sotmesa la proposta a votació, aquesta és aprovada , amb esmena pel que fa afe
 
 <!-- pàgina 18 -->
 
-JGL150524 
 
 _<mark>Catàleg del Patrimoni Arquitectònic i Ambiental de Tiana.( PEPCPAA) La finca NO pertany a un dels conjunts urbans identificats en el PEPCPAA tot i que no si estableix cap limitació.</mark>_ 
 
@@ -682,7 +666,6 @@ _<mark>PREVI A L’INICI DE LES OBRES CALDRÀ PRESENTAR DAVANT L'AJUNTAMENT, JUN
 
 <!-- pàgina 19 -->
 
-JGL150524 
 
 <mark>Advertiment: En tant estigui vigent l’acord GOV1/2020 de 8 de gener pel qual s’aprova el Pla especial d'actuació en situació d'alerta i eventual sequera, malgrat s’autoritza la construcció de la piscina, aquesta NO ES PODRÀ OMPLIR.</mark> 
 
@@ -702,7 +685,6 @@ _<mark>En aplicació del Decret de Sequera es comunica que les piscines no es po
 
 <!-- pàgina 20 -->
 
-JGL150524 
 
 _<mark>1.PROJECTE EXECUTIU VISAT. 2.Assumeix DE DIRECCIÓ D’ARQUITECTE VISAT 3.Assumeix DE DIRECCIÓ D’APARELLADOR VISAT 4.Estudi de seguretat i salut</mark>_ 
 
@@ -728,7 +710,6 @@ _<mark>Promotor: J. V. G. Tècnics del projecte GAAB ARQUITECTES S.L.P.U. Ubicac
 
 <!-- pàgina 21 -->
 
-JGL150524 
 
 _<mark>Fonaments de dret 1.- Normativa planejament aplicable: Identificació planejament: PGM Classificació del sòl: Sòl urbà Qualificació del sòl: CLAU 20A/10 ZONA edificació aïllada Paràmetres aplicables: NN.UU. Pla General Metropolità</mark>_ 
 
@@ -768,7 +749,6 @@ _<mark>PREVI A L’INICI DE LES OBRES CALDRÀ PRESENTAR DAVANT L'AJUNTAMENT, JUN
 
 <!-- pàgina 22 -->
 
-JGL150524 
 
 <mark>- 1.284,64 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost).</mark> 
 
@@ -804,7 +784,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 23 -->
 
-JGL150524 
 
 <mark>pressupost vigent, "Ajuts Socials Habitatge", una despesa de 400,00 euros en concepte d’ajut social per arranjament de bany ( canvi banyera a dutxa).</mark> 
 
@@ -840,7 +819,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 24 -->
 
-JGL150524 
 
 <mark>3.     Les empreses adjudicatàries de l’acord marc i el Consorci Localret han formalitzat el contracte en data 11 d’abril de 2024.</mark> 
 
@@ -884,7 +862,6 @@ JGL150524
 
 <!-- pàgina 25 -->
 
-JGL150524 
 
 <mark>3.    INFORMÁTICA I COMUNICACIONS TARRAGONA SA</mark> 
 
@@ -952,7 +929,6 @@ La Junta de Govern Local a la sessió celebrada el dia 24 d’abril de 2024 va a
 
 <!-- pàgina 27 -->
 
-JGL150524 
 
 Des de la Regidoria d’Educació , i arran de les darreres reunions amb les AFA’S es proposa unes petites modificacions al conveni. 
 
@@ -1016,7 +992,6 @@ Vist el marc legal pel qual es regeix les subvencions que es concreta a la Llei 
 
 <!-- pàgina 29 -->
 
-JGL150524 
 
 
 Que l’Ajuntament de Tiana disposa d’una partida econòmica en concepte d’organització de casals d’estiu. 
@@ -1191,7 +1166,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 34 -->
 
-JGL150524 
 
 <mark>d’Administració Local, la Junta de Govern Local</mark> 
 

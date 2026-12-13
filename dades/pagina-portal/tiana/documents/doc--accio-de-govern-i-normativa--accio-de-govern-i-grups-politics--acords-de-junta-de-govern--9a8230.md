@@ -52,7 +52,6 @@ JGL240221
 
 <!-- pàgina 2 -->
 
-JGL240221 
 
 <mark>Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és aprovat per unanimitat.</mark> 
 
@@ -79,7 +78,6 @@ JGL240221
 
 <!-- pàgina 3 -->
 
-JGL240221 
 
 <mark>l’any 2021 el 15% de l’import adjudicat, s’acorda procedir al pagament de 314.561,33 euros a l’Àrea Metropolitana de Barcelona.</mark> 
 
@@ -105,7 +103,6 @@ JGL240221
 
 <!-- pàgina 4 -->
 
-JGL240221 
 
 <mark>Exp. 417/2021-Autoritzar a càrrec de l’aplicació pressupostària 231048010 “Ajuts Socials”, una despesa total de 320,00 euros per recàrrega de 5 targetes moneder.</mark> 
 
@@ -136,7 +133,6 @@ JGL240221
 
 <!-- pàgina 5 -->
 
-JGL240221 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -165,7 +161,6 @@ JGL240221
 
 <!-- pàgina 6 -->
 
-JGL240221 
 
 - <mark>Homogeneïtzar les balconeres de la façana principal.</mark> 
 
@@ -202,7 +197,6 @@ JGL240221
 
 <!-- pàgina 7 -->
 
-JGL240221 
 
 - <mark>8,15 euros per l'impost de construccions, instalꞏlacions i obres (4% del pressupost).</mark> 
 
@@ -233,7 +227,6 @@ JGL240221
 
 <!-- pàgina 8 -->
 
-JGL240221 
 
 - <mark>30 euros per l'impost de construccions, instalꞏlacions i obres (4% del pressupost).</mark> 
 
@@ -262,7 +255,6 @@ JGL240221
 
 <!-- pàgina 9 -->
 
-JGL240221 
 
 
 **<mark>Exp. 2201/19.-</mark>** <mark>Autoritzar a xxxx, en representació de la xxxx per realitzar a la finca sita a La Conreria, treballs consistents en la substitució de tancaments exteriors, segons documentació presentada.</mark> 
@@ -293,7 +285,6 @@ JGL240221
 
 <!-- pàgina 10 -->
 
-JGL240221 
 
 <mark>comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -321,7 +312,6 @@ JGL240221
 
 <!-- pàgina 11 -->
 
-JGL240221 
 
 - <mark>361,20 euros per l'impost de construccions, instalꞏlacions i obres (4% del pressupost).</mark> 
 
@@ -351,7 +341,6 @@ JGL240221
 
 <!-- pàgina 12 -->
 
-JGL240221 
 
 **<mark>- Exp. 489/21.-</mark>** <mark>Autoritzar a xxx, en representació de xxxx, per realitzar a la finca sita a l’Av. Onze de setembre, xxx treballs consistents en la construcció d'una piscina, segons projecte presentat.</mark> 
 
@@ -384,7 +373,6 @@ JGL240221
 
 <!-- pàgina 13 -->
 
-JGL240221 
 
 
 <mark>Caldrà que el solꞏlicitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
@@ -414,7 +402,6 @@ JGL240221
 
 <!-- pàgina 14 -->
 
-JGL240221 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 190 euros, s’aprova la següent liquidació:</mark> 
 
@@ -443,7 +430,6 @@ JGL240221
 
 <!-- pàgina 15 -->
 
-JGL240221 
 
 - **<mark>Exp. 520/21.-</mark>** <mark>Autoritzar a xxx, per realitzar a la finca sita al Cr. Mallorca, xxx, treballs consistents en l'enderroc de caseta de jardí.</mark> 
 
@@ -471,7 +457,6 @@ JGL240221
 
 <!-- pàgina 16 -->
 
-JGL240221 
 
 <mark>La primera ocupació resta condicionada al compliment dels següents requisits:</mark> 
 
@@ -499,7 +484,6 @@ JGL240221
 
 <!-- pàgina 17 -->
 
-JGL240221 
 
 - <mark>Abonament de la taxa per primera ocupació.</mark> 
 
@@ -529,7 +513,6 @@ JGL240221
 
 <!-- pàgina 18 -->
 
-JGL240221 
 
 <mark>i següents del Decret 64/2014 pel qual s’aprova el Reglament sobre protecció de la legalitat urbanística, de l’acte de primera ocupació practicada per l'empresa xxx., respecte a la construcció de dos edificis plurifamiliars per a 14 habitatges a l'Av. Creu de Terme, xxx, a l’emparament de la llicència núm. 470/18, concedida per acord de la Junta de Govern Local de data 12 d'abril de 2018.</mark> 
 
@@ -559,7 +542,6 @@ JGL240221
 
 <!-- pàgina 19 -->
 
-JGL240221 
 
 # **<mark>8.RECTIFICACIÓ ERRADA MATERIAL ADJUDICACIÓ CONTRACTE MENOR REDACCIÓ PROJECTE CAN RIERA.</mark>** 
 
@@ -587,7 +569,6 @@ _<mark>2.- Adjudicar el referit contracte a AS SOLDEVILA ARQUITECTES SCP  amb  C
 
 <!-- pàgina 20 -->
 
-JGL240221 
 
 <mark>Per Decret de l’Alcaldia 138/20 d’11 de març de 2020, es va disposar el tancament fins a nou avís, d’equipaments municipals entre els quals consta la Llar de Persones Grans arran de la pandèmia del coronavirus.</mark> 
 
@@ -623,7 +604,6 @@ JGL240221
 
 <!-- pàgina 21 -->
 
-JGL240221 
 
 <mark>1.- Aprovar  la  següent liquidació del cànon, a abonar per la concessionària BROFAR S.L., corresponent a l’exercici de 2021: 27.061,37 euros.</mark> 
 

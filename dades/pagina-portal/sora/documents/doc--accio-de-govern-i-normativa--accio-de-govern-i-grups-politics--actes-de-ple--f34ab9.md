@@ -28,7 +28,6 @@ ESTAT **SIGNAT** 02/01/2025 13:28
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS Núm.: **2025/1** 
 
 **DOCUMENT** 
 
@@ -81,11 +80,9 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS Núm.: **2025/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2025/1_ORDNARI 20 DESEMBRE _02012025** 
 
 ESTAT 
 
@@ -152,17 +149,14 @@ Es dona coneixement al Ple dels següents temes:
 
 ## 2. DESPATX OFICIAL 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 3
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS Núm.: **2025/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2025/1_ORDNARI 20 DESEMBRE _02012025** 
 
 **SIGNAT** 02/01/2025 13:28 
 
@@ -211,17 +205,14 @@ Els municipis han d'elaborar dos tipus de plans de protecció civil municipal:
 
 -Un pla d'actuació municipal per cada risc concret (anomenats riscos especials).  Cada pla d'especial d'emergències de la Generalitat estableixen quins municipis tenen l'obligatorietat de disposar del pla d'actuació municipal. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 4
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2025/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2025/1_ORDNARI 20 DESEMBRE _02012025** 
 
 **SIGNAT** 02/01/2025 13:28 
 
@@ -272,7 +263,6 @@ Per allò exposat, el Ple de la corporació,
 
 **PRIMER) APROVAR** definitivament el document únic de protecció civil DUPROCIM redactat pel tècnic de Medi ambient del Consell Comarcal d’Osona Albert Trabal Campdelacreu en data 17 de setembre de 2024. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 5
 
@@ -284,7 +274,6 @@ IDENTIFICADORS
 
 Núm.: **2025/1** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2025/1_ORDNARI 20 DESEMBRE _02012025** 
 
 **SIGNAT** 02/01/2025 13:28 
 
@@ -329,17 +318,14 @@ Decret 64/95, de 7 de març, pel qual s’estableixen mesures de prevenció d’
 
 Llei 5/2003, de 22 d’abril, de mesures de prevenció dels incendis forestals en les urbanitzacions sense continuïtat amb la trama urbana. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 6
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS Núm.: **2025/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2025/1_ORDNARI 20 DESEMBRE _02012025** 
 
 **SIGNAT** 02/01/2025 13:28 
 
@@ -386,17 +372,14 @@ Per allò exposat, el Ple de la Corporació,
 
 **Acord de Ple Ordinari de 20 de desembre de 2024, pel qual s’aprova inicialment el Pressupost Municipal per l’exercici 2025.** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 7
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS Núm.: **2025/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2025/1_ORDNARI 20 DESEMBRE _02012025** 
 
 **SIGNAT** 
 
@@ -430,17 +413,14 @@ D’acord amb el previst en els articles 168 i següents del TRLHL, i en especia
 
 L'article 22.2 e) de la Llei 7/1985, reguladora de les bases del règim local i l'article 52.2.f) del Decret Legislatiu 2/2003, de 28 d’abril, pel que s’aprova el Text Refós 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 8
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS Núm.: **2025/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2025/1_ORDNARI 20 DESEMBRE _02012025** 
 
 **SIGNAT** 02/01/2025 13:28 
 
@@ -501,7 +481,6 @@ Per allò exposat, el Ple de la Corporació
 
 **TERCER) CONSIDERAR** definitivament aprovat el Pressupost de 2025, si en el termini d’informació pública no es presenta cap al·legació i/o suggeriment. Així mateix, estarà a la disposició dels interessats a la seu electrònica d'aquest Ajuntament. En cas d’haver reclamacions el Ple disposarà per resoldre-les el termini d’1 mes. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 9
 
@@ -511,7 +490,6 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 Núm.: **2025/1** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2025/1_ORDNARI 20 DESEMBRE _02012025** 
 
 **SIGNAT** 02/01/2025 13:28 
 
@@ -558,7 +536,6 @@ Ho certifico i en dono fe, el Secretari-Interventor, Arnau Bonell i López Visti
 
 Sora, a la data i hora que resten enregistrades a la diligència de signatura electrònica del document. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 10
 

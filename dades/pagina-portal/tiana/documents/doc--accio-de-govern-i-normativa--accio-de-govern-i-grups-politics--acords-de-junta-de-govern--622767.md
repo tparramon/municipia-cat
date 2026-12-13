@@ -46,7 +46,6 @@ JGL230222
 
 <!-- pàgina 2 -->
 
-JGL230222 
 
 # **<mark>TEMES SOBREVINGUTS</mark>** 
 
@@ -82,7 +81,6 @@ JGL230222
 
 <!-- pàgina 3 -->
 
-JGL230222 
 
 <mark>comptables de la nòmina de febrer de 2022, per un import de 158.492,24 euros (Exp. 349/22).</mark> 
 
@@ -100,7 +98,6 @@ JGL230222
 
 <!-- pàgina 4 -->
 
-JGL230222 
 
 - Autoritzar i disposar a càrrec de l’aplicació pressupostària _1532-21000 “Reparacions i Manteniment Vies Públiques",_ del pressupost prorrogat del 2021 _,_ una despesa de **2.165,90 euros,** (IVA inclòs) a INFRAESTRUCTURES COSER S.L., amb CIF B66781535 per la reparació del paviment al Parc Antic Camp de Futbol. (Exp. 503/2022). 
 
@@ -128,7 +125,6 @@ _<mark>ES PROPOSA CP4 INSTAL·LACIÓ SOLAR FOTOVOLTAICA (<10KW) PER APROFITAMENT
 
 <!-- pàgina 5 -->
 
-JGL230222 
 
 _<mark>4.- Informe</mark>_ 
 
@@ -160,7 +156,6 @@ _<mark>PER TAL DE OBTENIR LA BONIFICACIÓ DEL IBI CALDRA PRESENTAR AL FINALITZAR
 
 <!-- pàgina 6 -->
 
-JGL230222 
 
 _<mark>=“ Fonaments de dret</mark>_ 
 
@@ -200,7 +195,6 @@ _<mark>REDUCCIÓ DEL ICIO :  L’OBRA SI REUNEIX  LES CONDICIONS ESTABLERTES EN 
 
 <!-- pàgina 7 -->
 
-JGL230222 
 
 _<mark>PER TAL DE OBTENIR LA REDUCCIÓ DEL IBI CALDRA PRESENTAR AL FINALITZAR LES OBRES, LA SOL·LICITUD AMB ELS CERTIFICATS CORRESPONENTS DE POSTA EN MARXA DE LA INSTAL·LACIÓ.”=</mark>_ 
 
@@ -229,7 +223,6 @@ _<mark>PER TAL DE OBTENIR LA REDUCCIÓ DEL IBI CALDRA PRESENTAR AL FINALITZAR LE
 
 <!-- pàgina 8 -->
 
-JGL230222 
 
 <mark>Aprovar, de conformitat amb l’informe emès per l’Arquitecte Municipal, la devolució sol·licitada per Obra Benéfico Social Nen Deu, de la fiança constituïda en el seu dia, d'import 500 euros, per respondre les obres del Cr. Edith Llaurador, 20 (Exp. 1635/19).</mark> 
 
@@ -250,7 +243,6 @@ Vist els plecs de clàusules administratives particulars i el Plec de prescripci
 
 <!-- pàgina 9 -->
 
-JGL230222 
 
 Vist l'informe jurídic emès per la Secretària General de la corporació, obrant a l'expedient. 
 
@@ -270,7 +262,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 10 -->
 
-JGL230222 
 
 **Tercer.** Aprovar una autorització de despesa per import de 39.990,50 euros (Preu: 33.050,00 + IVA 21%: 6.940,50) amb càrrec a l'aplicació pressupostària de despesa 1320- 624.01.00 del vigent pressupost municipal. 
 
@@ -294,7 +285,6 @@ Primer. Adjudicar el contracte menor de serveis per a la realització d’un
 
 <!-- pàgina 11 -->
 
-JGL230222 
 
 concert el dia 12 de març dins els actes del Dia de la Dona,  a favor de ASSOCIACIÓ CULTURAL SIBEMOLL  amb NIF G17697749, per un import de 4.150  euros (exempt d’iva)   de conformitat amb l’oferta presentada . 
 
@@ -318,7 +308,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 12 -->
 
-JGL230222 
 
 la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -348,7 +337,6 @@ Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assis
 
 <!-- pàgina 13 -->
 
-JGL230222 
 
 D'acord amb els informes tècnics que consten a l'expedient, s'acorda: 
 
@@ -376,7 +364,6 @@ Acordar l'abonament de 386,78 euros, import corresponent a la resta de la subven
 
 <!-- pàgina 14 -->
 
-JGL230222 
 
 Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assistents. 
 
@@ -402,7 +389,6 @@ Durant el termini de presentació d'ofertes es van presentar les següents ofert
 
 <!-- pàgina 15 -->
 
-JGL230222 
 
 
 En data 14 de febrer de 2022 es va emetre informe de valoració de les ofertes, publicat al perfil del contractant a les 09:30 hores i que es pot consultar al següent enllaç: 
@@ -424,7 +410,6 @@ Vist el Decret 165/2019, de 3 de juliol de 2019, que atribueix a la Junta de Gov
 
 <!-- pàgina 16 -->
 
-JGL230222 
 
 contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -454,7 +439,6 @@ Per tot l'exposat es proposa a la Junta de Govern l'adopció del següent acord:
 
 <!-- pàgina 17 -->
 
-JGL230222 
 
 12 
 
@@ -484,7 +468,6 @@ De conformitat amb els informes que consten a l’expedient,  i altres de
 
 <!-- pàgina 18 -->
 
-JGL230222 
 
 procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 165/2019, de 3 de juliol de 2019 que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys, s’acorda: 
 
@@ -506,7 +489,6 @@ De conformitat amb els informes que consten a l’expedient,  i altres de proced
 
 <!-- pàgina 19 -->
 
-JGL230222 
 
 decret d’alcaldia 165/2019, de 3 de juliol de 2019 que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys, s’acorda: 
 
@@ -528,7 +510,6 @@ De conformitat amb els informes que consten a l’expedient,  i altres de proced
 
 <!-- pàgina 20 -->
 
-JGL230222 
 
 decret d’alcaldia 165/2019, de 3 de juliol de 2019 que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys, s’acorda: 
 
@@ -550,7 +531,6 @@ De conformitat amb els informes que consten a l’expedient,  i altres de proced
 
 <!-- pàgina 21 -->
 
-JGL230222 
 
 decret d’alcaldia 165/2019, de 3 de juliol de 2019 que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys, s’acorda: 
 
@@ -572,7 +552,6 @@ Vist que el ball de Carnestoltes i concurs de disfresses nocturn és una festa a
 
 <!-- pàgina 22 -->
 
-JGL230222 
 
 Vist que l’Ajuntament en les darreres edicions ha cedit la Sala Albéniz per a poder realitzar la celebració a l’Associació Juvenil Descorxats Tiana, assumint el cost del caixet i necessitats tècniques de la festa, i autoritzar-ne la celebració fins a les 04.00 h en la seva última edició l’any 2020. 
 
@@ -594,7 +573,6 @@ Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assis
 
 <!-- pàgina 23 -->
 
-JGL230222 
 
 # **<mark>20.- PROPOSTA DE DESPESA BOSSES DIA 8 DE MARÇ</mark>** 
 

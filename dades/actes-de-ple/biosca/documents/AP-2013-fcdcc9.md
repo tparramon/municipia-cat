@@ -84,7 +84,6 @@ Correu electrònic: Ajuntament Abiosca.ddi.net
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE BIOSCA
 
 D'una banda, l'Ajuntament de BIOSCA amb domicili a C/ Caminou, 5 de Biosca amb
 NIF:P2506700J, representat pel seu alcalde, el senyor CORNELI CAUBET I CAMATS:
@@ -143,8 +142,6 @@ DE DATA 14 D'OCTUBRE DE 2008 DE LA SOL.LICITUD DE L'ADHESIÓ DE
 'AJUNTAMENT DE BIOSCA A LA MANCOMUNITAT D'ABASTAMENT D'AIGUES
 DEL SOLSONES
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: AjuntamentAbiosca.ddi.net
 
 <!-- pàgina 3 -->
@@ -153,7 +150,6 @@ Es aj
 
 4
 
-AJUNTAMENT DE BIOSCA
 
 Vist que fa més de setze anys que la Mancomunitat d'Abastament d'Aigues del
 Solsonès presta el servei d'aigua en alta a l'Ajuntament de Biosca,
@@ -209,15 +205,12 @@ repartint-se paperetes amb els noms dels candidats.
 
 El Resultat de la votació és el seguent:
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: Ajuntament Abiosca.ddi.net
 
 <!-- pàgina 4 -->
 
 I
 
-AJUNTAMENT DE BIOSCA
 
 1. Jutge de Pau titular: Joan Viles París
 2. Jutge de Pau Substitut: Joan Majoral Cuadros
@@ -272,13 +265,10 @@ N una parcel.la que hi limita.
 
 /
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: Ajuntament Abiosca.ddi.net
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE BIOSCA
 
 20n.- Que el senyor Joan Majoral Cuadros, és resident i propietari d'un dels habitatges
 que limiten amb l'esmentada parcel.la propietat de l'Ajuntament. La referència de
@@ -333,13 +323,10 @@ Primer.- L'objecte del contracte és la cessió d'us temporal i gratuita de la p
 parcel.la 97 amb els límits detallats en la part expositiva, al senyor Joan Majoral
 Cuadros, propietari de l'habitatge que limita amb l'esmentada parcel.la per la seva
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: AjuntamenteAbiosca.ddl.net
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE BIOSCA
 
 façana posterior, ubicat al carrer Camí Nou, núm 8 de Biosca i referència cadastral
 83837404CG6333N0001UU.
@@ -394,15 +381,12 @@ Alcalde Propietari de l'habitatge C/Camí nou, núm. 8
 
 i com a cedent Actuant com a cessionari
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: Ajuntament Abiosca.ddi.net
 
 <!-- pàgina 7 -->
 
 sr
 
-AJUNTAMENT DE BIOSCA
 
 El Ple de la Corporació aprova per unanimitat dels membres presents aquest acord.
 
@@ -458,13 +442,10 @@ reconeixent la complexitat de la seva fonamental tasca.
 Es tracta d'una sèrie de mesures ja sigui en el sentit de modificació de les normes, en
 es cas del Codi Penal, com a Llei Orgànica. O bé, en el sentit de la interpretació i
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: Ajuntament Abiosca.ddl.net
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE BIOSCA
 
 aplicació de la normativa vigent, per part dels jutges i magistrats penals en la
 instrucció, resolució i execució del casos i del Ministeri Fiscal, en la seva comesa de
@@ -530,13 +511,10 @@ antecedents policials com els penals, fins i tot els cancel-lats o els que ho ha
 de ser, i especialment els processos oberts en aquell moment contra ell. En definitiva,
 N una major exigència en la decisió deixar lliure un delinquent reincident dins el marge
 ra discrecionalitat que disposa el jutge.
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: Ajuntament Abiosca.ddl.net
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DE BIOSCA
 
 b) Aplicació, en els casos de furts o robatoris a les explotacions agrícoles i ramaderes,
 de l'agreujant consistent en l'execució de l'acció aprofitant les circumstàncies de lloc —
@@ -594,13 +572,10 @@ se apropar a tota empresa de compra de metalls."
 
 Il Ple aprova aquest acord per unanimitat dels membres assistents.
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: AjuntamentAbiosca.ddi.net
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DE BIOSCA
 
 7.- Donar compte de decrets d'alcaldia
 
@@ -656,15 +631,12 @@ Carretera 451)
 Segon.- Advertir al titular de l'activitat s'haurà d'ajustar a la documentació tècnica
 resentada i a la normativa vigent.
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: Ajuntament Abiosca.ddl.net
 
 <!-- pàgina 11 -->
 
 y Ve
 
-AJUNTAMENT DE BIOSCA
 
 Tercer.- Condicionar la present autorització al compliment del que disposa l'informe del
 tècnic comarcal.
@@ -716,13 +688,10 @@ Tercer.- Donar-ne compte al proper Ple que es dugui a terme
 Així ho mana i ho signa l'Alcalde, a 12 d'abril de 2013
 Corneli Caubet i Camats
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: Ajuntament Abiosca.ddi.net
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT DE BIOSCA
 
 DECRET D'ALCALDIA NÚM. 07/2013
 
@@ -776,13 +745,10 @@ condicions actuals fins el proper 30 de juny de 2013, o fins el moment que es fa
 efectiva la contractació amb la nova adjudicatària, Endesa Energia SAU, si aquesta
 fectivitat es produís en data anterior.
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: AjuntamentAbiosca.ddi.net
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT DE BIOSCA
 
 6.- S'ha acreditat per part dels serveis jurídics de Secretaria i d'Intervenció d'aquest
 Ajuntament sobre la viabilitat jurídica i econòmica d'utilitzar la contractació derivada de
@@ -845,8 +811,6 @@ IN 2013, pel període que va des de l'1 d'abril de 2013 al 31 de març de 2014.
 
 ,
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: Ajuntament Abiosca.ddi.net
 
 i
@@ -855,7 +819,6 @@ i
 
 ss
 
-AJUNTAMENT DE BIOSCA
 
 Segon.- Determinar que les condicions d'execució del contracte seran les establertes
 en el Plec de clàusules administratives particulars de l'Acord marc, les condicions
@@ -907,8 +870,6 @@ Setè.- Facultar al alcalde de l'Ajuntament de Biosca per la signatura amb l'emp
 Endesa Energia SAU de l'Annex que configura el document contractual específic del
 contracte derivat de l'Acord marc abans esmentat, i a realitzar totes quantes
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: Ajuntament Abiosca.ddi.net
 
 actuacions siguin necessàries pel desplegament i execució del present acord.
@@ -918,7 +879,6 @@ N Yo d'interlocució amb el Consorci Català pel Desenvolupament Local i l'empre
 
 <!-- pàgina 15 -->
 
-AJUNTAMENT DE BIOSCA
 
 Endesa Energia SAU per la realització de gestions i resolució d'incidències en
 l'execució del contracte al senyor Corneli Caubet Camats, alcalde, i al senyor Josep M.
@@ -977,8 +937,6 @@ construcció de la nova nau.
 Principals afeccions al terme municipal: o EXPLOTACIÓ Ò0DE —830.000 —POLLS
 D'ENGREIX
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: Ajuntament Abiosca.ddi.net
 
 <!-- pàgina 16 -->
@@ -987,7 +945,6 @@ Ll
 
 V
 
-AJUNTAMENT DE BIOSCA
 
 3. ANÀLISI:
 
@@ -1042,13 +999,10 @@ Entre altres activitats, i previ avaluació de l'impacte ambiental, i d'acord am
 prescripcions del desenvolupament del sòl no urbanitzable del capítol 3 d'aquest
 OUPM, són admissibles:
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: Ajuntament Abiosca.ddl.net
 
 <!-- pàgina 17 -->
 
-AJUNTAMENT DE BIOSCA
 
 - Les construccions pròpies d'una activitat agrícola, ramadera o, en
 general rústica.
@@ -1108,13 +1062,10 @@ Tercer.- Donar-ne compte al proper Ple que es dugui a terme
 
 a ho mana i ho signa l'Alcalde, a Biosca, 26 d'abril de 2013
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: AjuntamentAbiosca.ddi.net
 
 <!-- pàgina 18 -->
 
-AJUNTAMENT DE BIOSCA
 
 Corneli Caubet i Camats
 Alcalde
@@ -1175,13 +1126,10 @@ disposicions reguladores de l'edificació.
 HM SI
 a NO
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: Ajuntament Abiosca.ddi.net
 
 <!-- pàgina 19 -->
 
-AJUNTAMENT DE BIOSCA
 
 e —El pressupost de contracte de les obres es fixa en 6.760,00 €
 
@@ -1238,15 +1186,12 @@ MINERAS: REALIZACIÓN DE SONDEOS DESTRUCTIVOS EN BIOSCA ( Lleida ) ",
 amb la condició que —s'aporti i es compleixi l AUTORITZACIÓ MINERA DE
 ESTAURACIÓ dels terrenys afectats per l'actuació.
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: Ajuntament Abiosca.ddl.net
 
 <!-- pàgina 20 -->
 
 I
 
-AJUNTAMENT DE BIOSCA
 
 Segon.- Notificar aquesta Resolució a l'interessat i requerir-li el pagament de la
 corresponent taxa i impost.
@@ -1303,13 +1248,10 @@ volen executar les possibles explotacions d'extracció mineral.
 
 IN una sol-licitud o instància i un plànol de la finca amb la delimitació de les zones on es
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: Ajuntament Ebiosca.ddi.net
 
 <!-- pàgina 21 -->
 
-AJUNTAMENT DE BIOSCA
 
 Principals — afeccions al terme —municipalEXPLORACIÓ, INVESTIGACIÓ i
 EXPLOTACIÓ DE JACIMENT MINERAL DE GUIX
@@ -1361,13 +1303,10 @@ motiven la protecció especial "
 Segons l'article 275 del POUPM " Definició — SÒL NO URBANITZABLE DE
 PROTECCIÓ PREVENTIVA — Clau 21 "
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: AjuntamentAbiosca.ddi.net
 
 <!-- pàgina 22 -->
 
-AJUNTAMENT DE BIOSCA
 
 " S'inclouen en aquest tipus els sòls classificats com a no urbanitzables en el POUPM
 que no hagin estat considerats de protecció especial o de protecció territorial. El Pla
@@ -1426,13 +1365,10 @@ article.
 2. Amb relació a les actuacions en sòl no urbanitzable que es poden
 autoritzar a l'empara dels apartats 4 i 6 de l'article 47 del Text Refós
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: AjuntamentAbiosca.ddl.net
 
 <!-- pàgina 23 -->
 
-AJUNTAMENT DE BIOSCA
 
 de la Llei d' Urbanisme ( Decret Legislatiu 1/2005 ), s'entendrà que
 el sòl de protecció especial està sotmès a un règim especial de
@@ -1490,7 +1426,6 @@ NN d'implantació de l'activitat i les instal-lacions, o bé l'aprovació del
 
 Vam Nou, 5 — 25752 BIOSCA
 
-Tel i Fax 973 47 32 41
 Correu electrònic: AjuntamentAbiosca.ddl.net
 
 <!-- pàgina 24 -->
@@ -1501,7 +1436,6 @@ I
 
 IV
 
-AJUNTAMENT DE BIOSCA
 
 corresponent projecte d'acord amb el procediment previst en l'article 48
 de la Llei d' Urbanisme i en l'article 57 del Reglament. L' opció entre un
@@ -1556,13 +1490,10 @@ Comarcal de la Segarra
 
 L' arquitecte,
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: Ajuntament Abiosca.ddil.net
 
 <!-- pàgina 25 -->
 
-AJUNTAMENT DE BIOSCA
 
 LURDES VERDÉS i PIJUAN
 Cervera, 22 de Maig de 2013"
@@ -1616,16 +1547,13 @@ part de l'empresa APINDRET, SL, per tal de realitzar un projecte de reforma i
 Ú rehabilitació interior (adequació i millora segons art. 56 del Decret 305/2006-Reglament
 N LL.U) d'habitatge familiar a la masia La Ribereta de la finca Povia de Biosca.
 
-Cami Nou, 5 — 25752 BIOSCA
 
-Tel i Fax 973 47 32 41
 Correu electrònic: Ajuntament Abiosca.ddi.net
 
 <!-- pàgina 26 -->
 
 NN
 
-AJUNTAMENT DE BIOSCA
 
 Vist l'informe de l'arquitecta, Lurdes Verdés Pijuan, de l'Àrea Tècnica i Territorial del
 Consell Comarcal de la Segarra al servei de l'Ajuntament de Biosca, pel qual ha
@@ -1679,13 +1607,10 @@ Atès que en data 18 de juny de 2010, l'Ajuntament de Biosca va signar un conven
 amb la Mancomunitat d'Abastament d'Aigua del Solsonès per la gestió del
 ubministrament d'aigua al municipi de Biosca.
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: Ajuntament Abiosca.ddil.net
 
 <!-- pàgina 27 -->
 
-AJUNTAMENT DE BIOSCA
 
 Es sol.licitarà que es faci efectiva la instal.lació del comptador a la masia "La Ribereta"
 de Biosca, per tal de rebre el servei de subministrament d'aigua de la Mancomunitat
@@ -1704,6 +1629,4 @@ L'alcalde
 
 Corneli Caubet Camats Qi xv
 
-Cami Nou, 5 — 25752 BIOSCA
-Tel i Fax 973 47 32 41
 Correu electrònic: AjuntamentAbiosca.ddl.net

@@ -61,7 +61,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y aposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 Desenvolupament de la sessió:
 
@@ -120,7 +119,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 Segon.- Adherir-se al Punt general d'entrada de factures electròniques de
 l'Administració General de l'Estat d'acord amb el que preveu la Llei 25/2013, de 27
@@ -178,7 +176,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 - La Sra. Marta Font Capdevila, amb DNI núm. 41.085.748-C, Presidenta de
 l'Associació del Grup Cultural "Lo Vent de Port", en nom i representació de la
@@ -235,7 +232,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 Segona.- El cost de les actuacions ascendeix a la quantitat de 1,565,00 € que serà
 finançat de la seguent manera:
@@ -297,7 +293,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 Estat d'Ingressos
 
@@ -352,7 +347,6 @@ Puede ejercer sus derechos de acceso, rectificació, cancelación y oposición, 
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 aprovat si durant el citat termini no s'haguessin presentat reclamacions, en cas
 contrari, el Ple disposarà d'un termini d'un mes per a resoldre-les.

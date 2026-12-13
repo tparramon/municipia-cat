@@ -50,7 +50,6 @@ Comprovat que el quòrum dels assistents compleix allò que estableix l’articl
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 7. Proposta d'aprovació d'una llicència d'obres en règim de comunicació per fer una tanca de fusta al jardí de l'habitatge situat al c. Volcà Racó, 24, a nom de la Sra. LCP. 
 
@@ -96,7 +95,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 • 1-2016-001995/2016: Proposta d’aprovació dels estudis econòmics-financer del servei de recollida i custòdia d’animals de companyia a la comarca de la Garrotxa, per a l’any 2017 i les aportacions municipals, tramesa pel Consell Comarcal de la Garrotxa. 
 
@@ -126,7 +124,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 girona, l’alcalde, Sr. Lluís Corominas i el regidor Sr. Estanis Vayreda de l’ajuntament d’Olot. Posterior dinar a la Deu amb empresaris de la Garrotxa. 
 
@@ -162,7 +159,6 @@ Mitjançant instància amb registre d’entrada número 1-2016-001674-1 el Sr. P
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 Amb la instància acompanya, per duplicat exemplar, un projecte bàsic redactat per l’arquitecte GERARD SACREST SALA (VISAT 2016401728), el qual inclou una acta de manifestacions del mateix arquitecte GERARD SACRETS SALA indicant que a tots els efectes el projecte presentat a l’Ajuntament titulat PROJECTE DE 3 CASES ENTRE MITGERES al carrer Murrià nº 41, es refereix a la construcció d’un edifici únic en el qual es distribueixen tres habitatges en forma de cases adossades que constituiran tres entitats objecte de propietat horitzontal. 
 
@@ -194,7 +190,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 _Primer.-_ Atorgar a CONSTRUCCIONS PERE BARCONS, S.L.U, llicència d’obres per a la construcció d’un edifici plurifamiliar, distribuït en tres habitatges adossats, subjectes al règim de propietat horitzontal. 
 
@@ -234,7 +229,6 @@ _Setè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 **6** - El sentit d’obertura de les portes i finestres de la planta baixa, tret d’una disposició en contra, no podrà envair l’espai destinat a voreres o calçada de la via pública. 
 
@@ -268,7 +262,6 @@ Amb la sol·licitud acompanya projecte constructiu redactat per PLANAS ENGINYERS
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 Consta informe favorable emès en data 18 d'octubre de 2016, per l’arquitecte tècnic, Sr. Ernest Oliveras Aumallé, col·legiat al Col·legi d’Aparelladors, Arquitectes Tècnics i Enginyers d’Edificació de Girona amb el núm. 207, segons el qual caldrà dipositar un aval de 3.076,81 € per a garantir la correcta gestió dels residus. Així mereix l’arquitecte tècnic municipal posa de manifest que NO s’informen les condicions de seguretat en matèria d’incendis en tractar-se d’una nau sense ús. 
 
@@ -296,7 +289,6 @@ Quart..- Comunicar a l’interessat que el termini per iniciar les obres serà d
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 _Cinquè.-_ Advertir a l’interessat que si en el transcurs d’algun dels dos terminis sense haver començat les obres o bé sense haver-les acabat, comportarà la caducitat de la present llicència. Havent caducat la llicència, les obres no es podran iniciar ni prosseguir si no se’n demana i se n’obté una de nova. 
 
@@ -340,7 +332,6 @@ _Setè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 **protecció** , de fusta, maó o metàl·lic, que no impedeixi el trànsit públic. Les **bastides** hauran de reunir les condicions mínimes de seguretat previstes en la legislació vigent. 
 
@@ -370,7 +361,6 @@ Vist que, la documentació que integra l'expedient s'infereix que l'actuació pr
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 Vist que, l’actuació es dóna en Sòl urbà amb la qualificació de Zona suburbana. Que la titularitat del sòl on es porta l’actuació es de caràcter privada. 
 
@@ -404,7 +394,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 **3** - El **termini de vigència** de la llicència es comptarà a partir de la notificació a l’interessat de l’acord de concessió adoptat per la junta de govern, llevat que el propi interessat sol·licités per escrit el contrari i es resolgués favorablement aquesta petició. 
 
@@ -442,7 +431,6 @@ _Setè.-_ Liquidar l’import de **24,80 euros** en concepte de: _“taxa per la
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 Vista la instància presentada, en data  24 d'octubre de 2016 (RE núm. 2009/2016), pel Sr. JCT, on comunicava l’obra menor consistent en pintar de color gris, similar a la casa veïna, la façana de la casa situada al carrer Puigsacalm, 7. 
 
@@ -474,7 +462,6 @@ Quart..- Comunicar a l’interessat que el termini per iniciar les obres serà d
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 _Cinquè.-_ Advertir a l’interessat que si en el transcurs d’algun dels dos terminis sense haver començat les obres o bé sense haver-les acabat, comportarà la caducitat de la present llicència. Havent caducat la llicència, les obres no es podran iniciar ni prosseguir si no se’n demana i se n’obté una de nova. 
 
@@ -516,7 +503,6 @@ les següents:
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 **15** - Una vegada acabada l’obra l’interessat en el termini legal, haurà d’efectuar la corresponent **declaració d’alta** o variació de les condicions físiques de la finca, a efectes de la seva tributació en al **contribució** per riquesa urbana. 
 
@@ -552,7 +538,6 @@ _Segon_ .- Enregistrar aquesta activitat al Registre Municipal d’Activitats de
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 _Tercer -_ El titular de l’establiment està obligat a garantir que l’activitat en tot moment compleixi les condicions de tranquil·litat, seguretat, salubritat i altres exigides per la normativa estatal, autonòmica, municipal i vigents. Així mateix, cal mantenir el compliment de la declaració responsable, del document tècnic i de les condicions que, si s’escau, figuren en l’acta de control. 
 
@@ -584,7 +569,6 @@ Vist que, des de l’Àrea de Recaptació d’aquest Ajuntament, s’ha proposat
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 |GIRODOS SL|ARBITRIS|1206000492|200,00€|
 |---|---|---|---|
@@ -623,7 +607,6 @@ TERCER – L’evolució de la producció de residus generats pel càmping duran
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 |**Any**<br>2016|**Adreça**<br>VEÏNAT DE LA BOADA, 7|**Gener**<br>378 kg|**Febrer**<br>290 kg|**Març**<br>518kg|**Abril**<br>189kg|**Maig**<br>332kg|**Juny**<br>357kg|**Juliol**<br>849kg|**Agost**<br>2.332kg|**Setembre**<br>519kg|
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -676,7 +659,6 @@ Segon.- Aprovar la reducció de la taxa de recollida per l’exercici 2016, fixa
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 _Tercer.-_ Donar de baixa el rebut núm. 1606000017 per un import de 5.559,84€. 
 
@@ -716,7 +698,6 @@ I d’una altra part:
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 #### **CONVENEN** 
 
@@ -763,7 +744,6 @@ Per l’Ajuntament Per l’associació ALCALDE PRESIDENT”
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 ### **13. Proposta d'aprovació d'una sol·licitud de subvenció per allotjar els serveis de hosting de la pàgina web municipal, domini i correus electrònics i el servei de creació de pàgines web de la Diputació de Girona.** 
 
@@ -795,7 +775,6 @@ SEGON – El Centre d’empreses de les Preses, va ser creat a iniciativa de l�
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 D’acord amb això exposat la possibilitat de poder llogar el referit despatx nº1, juntament amb el despatx nº7 és viable, atès que en aquests moments no hi ha demanda del referit espai. 
 
@@ -829,7 +808,6 @@ Vista la delegació específica de competències de l’Alcaldia a la Junta de g
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 ### A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -861,7 +839,6 @@ _Primer.-_ Aprovar l’expedient de contractació, mitjançant procediment obert
 
 <!-- pàgina 24 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/15, de data 02/11/2016 19:15:00_ 
 
 _Segon.-_ Aprovar inicialment el “Plec de condicions econòmiques i administratives que regiran la referida concessió administrativa. 
 

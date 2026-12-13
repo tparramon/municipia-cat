@@ -42,7 +42,6 @@ En el Pressupost de l'Ajuntament i el dels organismes autònoms que en depenen, 
 
 <!-- pàgina 2 -->
 
-Ajuntament de Renau 
 
 que, com a màxim, poden reconèixer i els drets que es preveuen liquidar durant l’exercici. 
 
@@ -77,7 +76,6 @@ d) Els crèdits reconeguts pel Ple derivats d'un reconeixement extrajudicial de 
 
 <!-- pàgina 3 -->
 
-Ajuntament de Renau 
 
 d’acord amb la valoració de les necessitats previsibles, en el nivell de vinculació jurídica previst en la base següent. 
 
@@ -105,7 +103,6 @@ b) Respecte de la classificació econòmica, el capítol.
 
 <!-- pàgina 4 -->
 
-Ajuntament de Renau 
 
 3. Quan la dotació de crèdits extraordinaris sigui per al finançament d’obligacions reconegudes per a despeses realitzades en exercicis anteriors, comportarà el reconeixement de l’obligació i s’hi hauran d’acreditar les circumstàncies que han portat a la realització de les despeses corresponents. 
 
@@ -157,7 +154,6 @@ general excepcional s'executaran immediatament, sens perjudici de les reclamacio
 
 <!-- pàgina 6 -->
 
-Ajuntament de Renau 
 
 1. En compliment del que s'estableix en els articles 178 del TRLRHL, aprovat pel RDL 2/2004, de 5 de març, i 39 del RD 500/1990, de 20 d'abril es consideren aplicacions pressupostàries ampliables aquelles que es detallen en la disposició addicional primera d'aquestes bases. 
 
@@ -181,7 +177,6 @@ e) Reemborsament de préstecs concedits.
 
 <!-- pàgina 7 -->
 
-Ajuntament de Renau 
 
 Si aquest volum de crèdit és suficient, no s’ha de tramitar l'expedient de generació de crèdits. 
 
@@ -211,7 +206,6 @@ a) Per a transferències de crèdits, augments i baixes del capítol 1r. que afe
 
 <!-- pàgina 8 -->
 
-Ajuntament de Renau 
 
 Per a expedients de transferències dins de la mateixa àrea de despesa, encara que siguin entre capítols diferents. 
 
@@ -239,7 +233,6 @@ b) Nous o majors ingressos recaptats sobre els totals previstos en el pressupost
 
 <!-- pàgina 9 -->
 
-Ajuntament de Renau 
 
 En cas d'incorporació del romanent de crèdit per a despeses amb finançament afectat, es tindrà en compte allò disposa l'apartat 3 de l'article 48 del RD 500/1990. Si els recursos són suficients la Intervenció General Municipal completarà l’expedient i el trametrà a l’Alcaldia o òrgan en que hagi delegat la seva aprovació. 
 
@@ -291,7 +284,6 @@ Abans de la tramitació de qualsevol expedient que suposi una despesa, el respon
 
 <!-- pàgina 11 -->
 
-Ajuntament de Renau 
 
 Una vegada expedit el certificat d’existència de crèdit per la Intervenció, s’incorporarà a l’expedient, fent constar a la proposta d’acord, el número de reserva de crèdit (RC) i l'aplicació pressupostària que ha de suportar la despesa. 
 
@@ -349,7 +341,6 @@ III. La gestió econòmica conforme al pressupost aprovat, d’acord amb el que 
 
 <!-- pàgina 13 -->
 
-Ajuntament de Renau 
 
 IV. L'aprovació de les valoracions derivades dels expedients d'expropiació forçosa. 
 
@@ -375,7 +366,6 @@ Segons el que disposa la Llei 3/2004, de mesures contra la morositat en les oper
 
 <!-- pàgina 14 -->
 
-Ajuntament de Renau 
 
 En els casos en què existeixi la consignació en el pressupost corrent per a la realització de la totalitat de la despesa i el seu termini d’execució no sigui superior a un any, però que per causa del moment de l’adjudicació o disposició de la despesa s’hagi d’acabar d’executar en l’exercici següent, la competència d’autorització i disposició s’ha de considerar delegada a favor de l’òrgan competent en el cas d’haver-se executat tota la despesa durant l’exercici. 
 
@@ -429,7 +419,6 @@ En els casos de substitució transitòria del titular o de persones que ocupin u
 
 <!-- pàgina 16 -->
 
-Ajuntament de Renau 
 
 # **2.3. Règim econòmic dels òrgans de govern** 
 
@@ -453,7 +442,6 @@ La contractació administrativa es regeixen pels plecs de clàusules administrat
 
 <!-- pàgina 17 -->
 
-Ajuntament de Renau 
 
 En defecte d'aquestes, es regiran per les clàusules administratives generals que tingui aprovades l'Estat. 
 
@@ -483,7 +471,6 @@ També es pot atorgar subvencions mitjançant convocatòries, per a les quals s�
 
 <!-- pàgina 18 -->
 
-Ajuntament de Renau 
 
 Igualment, es poden atorgar subvencions mitjançant la signatura de convenis o contractes amb entitats públiques i privades, així com a particulars, o bé mitjançant un acte administratiu dictat per l'òrgan competent per raó de la quantia, segons l'apartat 2 c) de l'article 125. 
 
@@ -505,7 +492,6 @@ Als justificants de pagament se’ls estamparà un segell que digui "aquesta fac
 
 <!-- pàgina 19 -->
 
-Ajuntament de Renau 
 
 Les subvencions singulars que estiguin previstes en el pressupost es lliuraran directament en virtut d’una resolució de la presidència de la corporació, la qual disposarà el pagament total o parcial de l'import consignat. Els beneficiaris de les subvencions nominatives estan obligats a presentar un certificat de la comptabilització de l’ingrés de la subvenció atorgada, o bé a presentar dins el primer semestre de  l'any una còpia anual dels seus comptes dins del primer semestre de l'any,  d'acord amb el sistema de comptabilitat, públic o privat, que tinguin obligació de portar. 
 
@@ -531,7 +517,6 @@ L'actuació que es pretén dur a terme, especificant el seu cost i motivant la p
 
 <!-- pàgina 20 -->
 
-Ajuntament de Renau 
 
 La subvenció en tot cas ha de ser d'una quantitat concreta. Si sobrepassa el 50% del cost de l'activitat, s’ha de justificar el motiu de l'increment. 
 
@@ -561,7 +546,6 @@ El pagament o la despesa que hagi decretat l'Alcaldia s’ha de justificar amb l
 
 <!-- pàgina 21 -->
 
-Ajuntament de Renau 
 
 és suficient la constància de l'acord que ha reconegut l’obligació que es contrau. 
 
@@ -589,7 +573,6 @@ Excepcionalment podran realitzar-se pagaments únicament amb l'ordre de pagament
 
 <!-- pàgina 22 -->
 
-Ajuntament de Renau 
 
 4. Els deutes reconeguts per l'Ajuntament i consignats en el pressupost, així com les anualitats de préstecs concertats reglamentàriament i les despeses bancàries per comissions i interessos. 
 
@@ -639,7 +622,6 @@ L'Entitat haurà de portar la comptabilitat separada d'aquests lliuraments en un
 
 <!-- pàgina 24 -->
 
-Ajuntament de Renau 
 
 cronològic, el nom del perceptor, l'establiment o servei, destinació i objecte, import, data de l'acord, data d'expedició, data de justificació, saldo a favor o en contra de l'Ajuntament i número del lliurament anterior i el següent. 
 
@@ -687,7 +669,6 @@ L’única justificació admesa és el “rebut” o document mercantil equipara
 
 <!-- pàgina 26 -->
 
-Ajuntament de Renau 
 
 Per a la cancel·lació de la bestreta de caixa fixa el perceptor haurà de reintegrar els fons i presentar la corresponent justificació. 
 
@@ -713,7 +694,6 @@ La determinació de l'import dels ingressos i la seva recaptació ha de ser fisc
 
 <!-- pàgina 27 -->
 
-Ajuntament de Renau 
 
 L'anul·lació de drets, taxes i preus públics, així com la declaració d'insolvència obligats a pagar-los, són competència de l'alcalde a proposta del servei corresponent i amb l’informe de la Intervenció. 
 
@@ -741,7 +721,6 @@ La devolució de fiances i dipòsits s’ha de realitzar abans de l’elaboraci�
 
 <!-- pàgina 28 -->
 
-Ajuntament de Renau 
 
 # **CONTROL I FISCALITZACIÓ** 
 
@@ -763,7 +742,6 @@ Quan es presentin reclamacions i l’òrgan afectat no estigui d’acord podrà 
 
 <!-- pàgina 29 -->
 
-Ajuntament de Renau 
 
 discrepància haurà de ser motivada i fent referència als preceptes legals en els quals es fonamenti el seu criteri. 
 
@@ -795,7 +773,6 @@ Les subvencions es contrauen quan s’aprova la seva justificació, excepte aque
 
 <!-- pàgina 30 -->
 
-Ajuntament de Renau 
 
 # **Base 54. Liquidació del pressupost i rendició de comptes** 
 
@@ -821,7 +798,6 @@ S’habilita a la Corporació, mitjançant el departament d’Intervenció, a la
 
 <!-- pàgina 31 -->
 
-Ajuntament de Renau 
 
 El Ple / L’Alcalde, previ informe de la intervenció, aprovarà abans de l’1 d’octubre de cada any, les línies fonamentals del Pressupost per a l’exercici següent, que aniran en consonància amb la programació establerta en el marc pressupostari a mig termini,  de conformitat al contingut que s’estableix a l’art. 15.1 de l’Ordre HAP/2105/2012, d’1 d’octubre, de subministrament d’informació. 
 
@@ -843,7 +819,6 @@ La Llei 15/2010, de 5 de juliol, de modificació de la Llei 3/2004, de 29 de des
 
 <!-- pàgina 32 -->
 
-Ajuntament de Renau 
 
 i Hisenda i al Departament Economia i Coneixement de la Generalitat de Catalunya, un informe sobre el compliment dels terminis previstos per al pagament de les obligacions de cada entitat local. 
 
@@ -877,7 +852,6 @@ En el pressupost de l'Ajuntament de Renau.
 
 <!-- pàgina 33 -->
 
-Ajuntament de Renau 
 
 En tot allò no previst en aquestes bases, es tindrà en compte el que es disposa en les lleis i reglaments vigents i, en concret, en la Llei general pressupostària, en tot allò que no estigui previst al RDL 2/2004, de 5 de març, TRLRHL. Tots els dubtes que es promoguin els ha de resoldre la Presidència, amb els informes previs de la Secretaria i la Intervenció. 
 

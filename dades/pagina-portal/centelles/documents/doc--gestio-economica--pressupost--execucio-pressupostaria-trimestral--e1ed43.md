@@ -47,9 +47,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Econo
 
 <!-- pàgina 2 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 1 of 5 
 
 
 ## **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018** 
@@ -76,9 +74,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Desgl
 
 <!-- pàgina 3 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 2 of 5 
 
 |220.05 Impuesto sobre determinados medios de transporte<br>22006 Imuesto sobre roductos intermedios||||||
 |---|---|---|---|---|---|
@@ -147,9 +143,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Desgl
 
 <!-- pàgina 4 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 3 of 5 
 
 |345 Servicio de transporte público urbano<br>349Otros precios públicos.||||||
 |---|---|---|---|---|---|
@@ -218,9 +212,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Desgl
 
 <!-- pàgina 5 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 4 of 5 
 
 |450.60<sup>Otras transferencias corrientes en cumplimiento de</sup><br>convenios suscritos con la Comunidad Autónoma.|**104.250,00**|**21.539,25**|**0,00**|**0,00**|**906,71**|
 |---|---|---|---|---|---|
@@ -288,9 +280,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Desgl
 
 <!-- pàgina 6 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 5 of 5 
 
 |559 Otras concesiones y aprovechamientos|**7.700,00**|**7.700,00**|**83,70**|**83,70**|**4.100,00**|
 |---|---|---|---|---|---|
@@ -316,9 +306,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Desgl
 
 <!-- pàgina 7 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 1 of 3 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018** 
@@ -345,9 +333,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Desgl
 
 <!-- pàgina 8 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 2 of 3 
 
 
 <!-- Start of picture text -->
@@ -359,9 +345,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Desgl
 
 <!-- pàgina 9 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 3 of 3 
 
 |||**0,00**|**1.384.447,07**|**0,00**|**0,00**|**0,00**|
 |---|---|---|---|---|---|---|
@@ -404,9 +388,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Desgl
 
 <!-- pàgina 10 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 1 of 5 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018** 
@@ -431,9 +413,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Desgl
 
 <!-- pàgina 11 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 2 of 5 
 
 |124.04 Sueldos del Grupo C2<br>124.05 Sueldos del Grupo E||||||
 |---|---|---|---|---|---|
@@ -503,9 +483,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Desgl
 
 <!-- pàgina 12 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 3 of 5 
 
 |220.01 Prensa, revistas, libros y otras publicaciones<br>22002 Material informático no inventariable||||||
 |---|---|---|---|---|---|
@@ -573,9 +551,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Desgl
 
 <!-- pàgina 13 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 4 of 5 
 
 
 <!-- Start of picture text -->
@@ -587,9 +563,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Desgl
 
 <!-- pàgina 14 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 5 of 5 
 
 |||**158.050,00**|**192.302,00**|**45.082,95**|**45.082,95**|**14.736,00**|
 |---|---|---|---|---|---|---|
@@ -630,9 +604,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Desgl
 
 <!-- pàgina 15 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 1 of 3 
 
 
 ## **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018** 
@@ -659,9 +631,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Desgl
 
 <!-- pàgina 16 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 2 of 3 
 
 
 <!-- Start of picture text -->
@@ -673,9 +643,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Desgl
 
 <!-- pàgina 17 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 3 of 3 
 
 ||831 Préstamos a largo plazo. Desarrollo por sectores.|||||
 |---|---|---|---|---|---|
@@ -739,9 +707,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Desgl
 
 <!-- pàgina 18 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 1 of 1 
 
 
 ## **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018** 
@@ -788,9 +754,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Reman
 
 <!-- pàgina 19 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 1 of 2 
 
 
 ### **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018** 
@@ -851,9 +815,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Anexo
 
 <!-- pàgina 20 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 2 of 2 
 
 (1) En el concepto "Fondos líquidos al inicio del periodo" se reflejará: 
 
@@ -880,9 +842,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Anexo
 
 <!-- pàgina 21 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 1 of 2 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018** 
@@ -959,9 +919,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Anexo
 
 <!-- pàgina 22 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 2 of 2 
 
 
 https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/AnexoF_1... 
@@ -970,9 +928,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Anexo
 
 <!-- pàgina 23 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 1 of 2 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018** 
@@ -1034,9 +990,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Anexo
 
 <!-- pàgina 24 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 2 of 2 
 
 |**Endeudamiento a efectos de la aplicación del régimen de**<br>**autorización recogido en el artículo 53 TRLRHL y DF 31ª LPGE 2013**|||||
 |---|---|---|---|---|
@@ -1067,9 +1021,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Anexo
 
 <!-- pàgina 25 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 1 of 2 
 
 
 # **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018** 
@@ -1141,9 +1093,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/F1_1_
 
 <!-- pàgina 26 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 2 of 2 
 
 |Con la Administracion General del Estado|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -1167,9 +1117,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/F1_1_
 
 <!-- pàgina 27 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018 
 
-Page 1 of 1 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2018** 

@@ -85,7 +85,6 @@ Examinada la documentació que l'acompanya, vist l'informe de Secretaria, així 
 
 De conformitat amb l’establert en la Disposició Addicional Segona de la Llei 9/2017 de 8 de novembre, de Contractes del Sector Públic, per la qual es traslladen a 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 3 -->
 
@@ -123,7 +122,6 @@ Atès que el descompassament en la recaptació dels ingressos i en el pagament d
 
 Vist l’informe previ i preceptiu emès per la secretària i intervenció d’aquest Ajuntament en relació amb l’operació de tresoreria a formalitzar amb l’Entitat BANCO BILBAO VIZCAYA ARGENTARIA (BBVA) mitjançant pòlissa de crèdit de límit SEIXANTA SET MIL CINC CENTS EUROS (75.500,00 €) 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 4 -->
 
@@ -165,7 +163,6 @@ Es dóna compte del següent informe de secretaria intervenció de data 29 de ge
 
 **_INFORME DE LA INTERVENCIÓ SOBRE EL PERÍODE MIG DE PAGAMENT A PROVEÏDORS (PMP)_** 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 5 -->
 
@@ -201,7 +198,6 @@ Es dóna compte del següent informe de secretaria intervenció de data 29 de ge
 
 ## **_INFORME DE LA INTERVENCIÓ SOBRE MOROSITAT_** 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 6 -->
 
@@ -245,7 +241,6 @@ Així com s’acorda per unanimitat ratificar els següents Decrets d’Alcaldia
 
 - Decret d’Alcaldia número 20/2020, de data 4 de març de 2020 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 7 -->
 
@@ -265,4 +260,3 @@ Signat digitalment SONIA VALERO per SONIA VALERO DENCAS - DNI DENCAS - DNI 37331
 
 Sònia Valero Dencàs 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net

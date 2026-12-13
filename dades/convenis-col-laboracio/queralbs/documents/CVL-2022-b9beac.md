@@ -73,7 +73,6 @@ El pagament s'efectuarà, com a màxim, durant els 2 mesos següents a les corre
 
 Consell Comarcal del Ripollès · NIF: P6700004B 
 
-Carrer del Progrés, 22 · 17500 Ripoll · ripolles.cat · 972 70 32 11 · FAX 972 70 26 54 · ccripolles@ripolles.cat
 
 <!-- pàgina 3 -->
 
@@ -105,9 +104,7 @@ Més enllà de la resolució del conveni per incompliment de les obligacions d�
 
 # **Sisè.- Naturalesa jurídica del conveni i règim aplicable** 
 
-Consell Comarcal del Ripollès · NIF: P6700004B 
 
-Carrer del Progrés, 22 · 17500 Ripoll · ripolles.cat · 972 70 32 11 · FAX 972 70 26 54 · ccripolles@ripolles.cat
 
 <!-- pàgina 4 -->
 
@@ -119,6 +116,4 @@ I com a prova de conformitat, les parts signen aquest conveni electrònicament.
 
 Pel Consell Comarcal del Ripollès Davant meu, Joaquim Colomer i Cullell President Secretària Per l’Ajuntament de Queralbs Davant meu, M. Immaculada Constans Ruiz Alcaldessa Secretari/ària 
 
-Consell Comarcal del Ripollès · NIF: P6700004B 
 
-Carrer del Progrés, 22 · 17500 Ripoll · ripolles.cat · 972 70 32 11 · FAX 972 70 26 54 · ccripolles@ripolles.cat

@@ -45,7 +45,6 @@ JGL240321
 
 <!-- pàgina 2 -->
 
-JGL240321 
 
 # **<mark>1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ</mark>** 
 
@@ -73,7 +72,6 @@ JGL240321
 
 <!-- pàgina 3 -->
 
-JGL240321 
 
 <mark>Autoritzar a càrrec de l’aplicació pressupostària</mark> _<mark>2310-48010 “Ajuts Socials”,</mark>_ <mark>una despesa de</mark> **<mark>247,00 euros</mark>** <mark>per l'ajut de valoració teràpia psicològica. (Exp. 890/21)</mark> 
 
@@ -97,7 +95,6 @@ JGL240321
 
 <!-- pàgina 4 -->
 
-JGL240321 
 
 **<mark>- Exp. 785/21.-</mark>** <mark>Autoritzar a xxx en representació de la Comunitat de Propietaris, per realitzar a la finca sita al Camí Dalt d'Alella, xxx, treballs consistents en la reparació de l'arqueta del clavegueram.</mark> 
 
@@ -127,7 +124,6 @@ JGL240321
 
 <!-- pàgina 5 -->
 
-JGL240321 
 
 <mark>finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -158,7 +154,6 @@ JGL240321
 
 <!-- pàgina 6 -->
 
-JGL240321 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -188,7 +183,6 @@ JGL240321
 
 <!-- pàgina 7 -->
 
-JGL240321 
 
 <mark>haurà d’estar ubicat a tocar de límit oest, i discórrer en paral·lel a ell. Caldrà restituir la zona verda a la seva situació actual. Caldrà aportar per tal de garantir la reposició d’elements urbanístics malmesos en el decurs de l’obra una fiança o aval per un import de 1.000 euros.</mark> 
 
@@ -217,7 +211,6 @@ JGL240321
 
 <!-- pàgina 8 -->
 
-JGL240321 
 
 **<mark>- Exp. 756/21.-</mark>** <mark>Autoritzar a xxx, per realitzar a la finca sita al Cr. Verge del Carme, xxx, treballs consistents en la reparació d'element de façana.</mark> 
 
@@ -243,7 +236,6 @@ JGL240321
 
 <!-- pàgina 9 -->
 
-JGL240321 
 
 # **<mark>5.- RECEPCIÓ PLANS DE MANTENIMENT ESCOLA TIZIANA I ESCOLA MÚSICA I DANSA.</mark>** 
 
@@ -267,7 +259,6 @@ _Una d’aquestes dues zones es tracta d’un triangle en l’extrem sud de la z
 
 <!-- pàgina 10 -->
 
-JGL240321 
 
 _La segona zona de compensació aportada des de el domini públic per a geometritzar bé el carrer es situa en el costat Nord-oest de la parcel.la original en forma de L invertida amb un costat ortogonal i l’altre en diferents curvatures que defineix la urbanització del carrer._ 
 
@@ -294,7 +285,6 @@ _Porció de terreny dins d’una finca que es situa a Tiana, solar amb perímetr
 
 <!-- pàgina 11 -->
 
-JGL240321 
 
 _del carrer Lleida amb una longitud de 21,15 metres. La parcel·la està limitada per 4 costats._ 
 
@@ -308,7 +298,6 @@ _22 440172.04 4592129.35 23 440172.60 4592129.62_
 
 <!-- pàgina 12 -->
 
-JGL240321 
 
 _24 440173.33 4592129.90 25 440174.09 4592130.11 26 440174.94 4592130.26 27 440175.70 4592130.31 28 440176.67 4592130.27 29 440177.51 4592130.14 30 440178.24 4592129.96 31 440178.88 4592129.73_ 
 
@@ -334,7 +323,6 @@ _8 440183.91 4592087.33_
 
 <!-- pàgina 13 -->
 
-JGL240321 
 
 _9 440203.14 4592091.44 10 440199.95 4592112.12 11 440199.37 4592115.83 12 440199.09 4592117.10 13 440198.67 4592118.32 14 440198.03 4592119.66 15 440197.50 4592120.54 16 440196.68 4592121.61 17 440195.99 4592122.35 18 440195.16 4592123.10 19 440194.41 4592123.66 20 440193.76 4592124.08 21 440193.11 4592124.45 22 440192.43 4592124.77 23 440191.83 4592125.02_ 
 
@@ -346,7 +334,6 @@ _La relació dels punts UTM de la PARCEL·LA C_
 
 <!-- pàgina 14 -->
 
-JGL240321 
 
 _1 440203.14 4592091.44 2 440183.91 4592087.33 3 440183.87 4592087.10 4 440181.92 4592084.27 5 440177.43 4592077.63 6 440182.08 4592074.19 7 440190.67 4592067.73 8 440194.77 4592064.64 9 440199.13 4592061.40 10 440202.01 4592059.21 11 440205.48 4592056.62 12 440207.49 4592055.10 13 440208.84 4592054.16 14 440208.67 4592055.72 15 440203.14 4592091.44_ 
 
@@ -362,7 +349,6 @@ Exp. 907/21
 
 <!-- pàgina 15 -->
 
-JGL240321 
 
 examen i presentació de possibles al·legacions, restant aprovat definitivament pel cas de no presentar-se’n. 
 
@@ -390,7 +376,6 @@ Atès que la Junta de Govern Local a la sessió celebrada el dia 5 de febrer pas
 
 <!-- pàgina 16 -->
 
-JGL240321 
 
 màxim de 15.000 euros més iva, dels treballs de suport al projecte de foment de la transparència i bon govern subvencionat per l’AMB, convidant a professionals o empreses per a què presentin les seves ofertes, sense perjudici d’aquelles invitacions que es puguin cursar  directament a professionals o empreses del sector dels que es tingui coneixement que puguin prestar aquests serveis. 
 
@@ -418,7 +403,6 @@ Adjudicar a Impento , CIF B63979405 els treballs de suport al projecte de foment
 
 <!-- pàgina 17 -->
 
-JGL240321 
 
 En data 15 de març de 2021 el senyor xxxx, treballador laboral fix de l’Ajuntament de Tiana, sol·licita ajut social mensual per la discapacitat que pateix el seu fill xxx i presenta resolució de la Generalitat que acredita un grau de discapacitat del 43%. 
 

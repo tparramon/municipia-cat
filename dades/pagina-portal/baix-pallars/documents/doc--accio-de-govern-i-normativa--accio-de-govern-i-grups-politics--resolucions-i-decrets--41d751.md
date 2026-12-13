@@ -94,9 +94,7 @@ Origen: Origen administració Estat d'elaboració: Original
 
 18/06/2020 lALCALDIA
 
-Anna Sentinella Amengual
 
-Signatura 1 de 1
 
 Aiuntament de Baix Pallars
 
@@ -128,7 +126,6 @@ Així ho mano i signo.
 Gerri de la Sal, 18 de juny de 2020.
 
 L'Alcaldessa
-Anna Sentinella Amengual
 
 Document signat electrònicament
 
@@ -146,21 +143,16 @@ Codi Segur de Validació
 
 09996cd6feb2416286123f32f017378d001
 
-Uri de validació
 
 htips://simplifica.diputaciolleida.es/validador/verificadorfirma, asp 2NodeAbsisini-186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 3 -->
 
 18/06/2020 l ALCALDIA
 
-Anna Sentinella Amengual
 
-Signatura 1 de 1
 
 Aiuntament de Baix Pallars
 
@@ -220,13 +212,10 @@ Codi Segur de Validació
 
 09996cd6feb2416286123f32f017378d001
 
-Uri de validació
 
 https://simplifica.diputaciolleida.es/validador/venificadorfirma. asp 2NodeAbsisini- 186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 4 -->
 
@@ -298,9 +287,7 @@ Url de validació
 
 httos://simplifica.diputaciolleida es/validador/verificadorfirma.asp 2NodeAbsisini- 166
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 5 -->
 
@@ -308,9 +295,7 @@ Aiuntament de Baix Pallars
 
 118/06/2020 lALCALDIA
 
-Anna Sentinella Amengual
 
-Signatura 1 de 1
 
 així mateix, perquè es respectin les garanties que estableix la normativa vigent
 sobre protecció de dades.
@@ -371,21 +356,16 @@ Codi Segur de Validació
 
 09996cd6feb2416286123f32fe17378d001
 
-Uri de validació
 
 httos://simplifica.diputaciolleida.es/validador/verificadorfirma.asp 2NodeAbsisinic186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 6 -->
 
 48/06/2020 lALCALDIA
 
-Anna Sentinella Amengual
 
-Signatura 1 de 1
 
 Aiuntament de Baix Pallars
 
@@ -446,21 +426,16 @@ Codi Segur de Validació
 
 09996cd6feD2416286123f32fe17378d001
 
-Uri de validació
 
 httos://simplifica.dioutaciolleida.es/validador/verificadorfirma. asp 2NodeAbsisini-186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 7 -->
 
 18/06/2020 lALCALDIA
 
-Anna Sentinella Amengual
 
-Signatura 1 de 1
 
 Aiuntament de Baix Pallars
 
@@ -513,11 +488,8 @@ Codi Segur de Validació
 
 09996cd6feb2416286123f32f017378d001
 
-Uri de validació
 
 https://simplifica.diputaciolleida.es/validador/venficadorfirma, asp 2NodeAbsisini-186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 

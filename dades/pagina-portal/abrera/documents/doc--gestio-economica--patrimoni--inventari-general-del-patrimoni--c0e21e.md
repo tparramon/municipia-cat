@@ -52,7 +52,6 @@ Data obtenció 03/07/2025 Pàg. 1
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 Data obtenció 03/07/2025 12:41 Pàg. 2 
 
@@ -85,9 +84,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 2
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 3 
 
 **LLIBRE** 
 
@@ -120,9 +117,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 3
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 4 
 
 **LLIBRE** 
 
@@ -150,9 +145,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 4
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 5 
 
 **LLIBRE** 
 
@@ -184,9 +177,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 5
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 6 
 
 **LLIBRE** 
 
@@ -216,9 +207,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 6
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 7 
 
 **LLIBRE** 
 
@@ -249,9 +238,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 7
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 8 
 
 **LLIBRE** 
 
@@ -276,9 +263,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 8
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 9 
 
 **LLIBRE** 
 
@@ -311,9 +296,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 9
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 10 
 
 **LLIBRE** 
 
@@ -344,9 +327,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 10
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 11 
 
 **LLIBRE** 
 
@@ -377,9 +358,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 11
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 12 
 
 **LLIBRE** 
 
@@ -412,9 +391,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 12
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 13 
 
 **LLIBRE** 
 
@@ -444,7 +421,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 13
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 Data obtenció 03/07/2025 Pàg. 14 
 
@@ -478,9 +454,7 @@ Data obtenció 03/07/2025 Pàg. 14
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 15 
 
 **LLIBRE** 
 
@@ -510,9 +484,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 15
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 16 
 
 **LLIBRE** 
 
@@ -541,9 +513,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 16
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 17 
 
 **LLIBRE** 
 
@@ -573,9 +543,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 17
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 18 
 
 **LLIBRE** 
 
@@ -605,9 +573,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 18
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 19 
 
 **LLIBRE** 
 
@@ -635,9 +601,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 19
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 20 
 
 **LLIBRE** 
 
@@ -666,9 +630,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 20
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 21 
 
 **LLIBRE** 
 
@@ -697,7 +659,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 21
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -730,9 +691,7 @@ Pàg. 22
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 23 
 
 **LLIBRE** 
 
@@ -762,9 +721,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 23
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 24 
 
 **LLIBRE** 
 
@@ -794,9 +751,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 24
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 25 
 
 **LLIBRE** 
 
@@ -828,7 +783,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 25
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -862,7 +816,6 @@ Pàg. 26
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -897,9 +850,7 @@ Pàg. 27
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 28 
 
 **LLIBRE** 
 
@@ -930,7 +881,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 28
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -965,9 +915,7 @@ Pàg. 29
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 30 
 
 **LLIBRE A LLIBRE A : BÉNS, DRETS I OBLIGACIONS DE L'ENS LOCAL** 
 
@@ -995,9 +943,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 30
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 31 
 
 **LLIBRE** 
 
@@ -1057,9 +1003,7 @@ Pàg. 32
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 33 
 
 ## **LLIBRE A LLIBRE A : BÉNS, DRETS I OBLIGACIONS DE L'ENS LOCAL** 
 
@@ -1089,7 +1033,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 33
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -1122,9 +1065,7 @@ Pàg. 34
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 35 
 
 **LLIBRE A LLIBRE A : BÉNS, DRETS I OBLIGACIONS DE L'ENS LOCAL** 
 
@@ -1153,9 +1094,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 35
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 36 
 
 **LLIBRE** 
 
@@ -1186,9 +1125,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 36
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 37 
 
 **LLIBRE** 
 
@@ -1215,9 +1152,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 37
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 38 
 
 **LLIBRE** 
 
@@ -1247,9 +1182,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 38
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 39 
 
 **LLIBRE** 
 
@@ -1281,9 +1214,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 39
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 40 
 
 **LLIBRE** 
 
@@ -1315,7 +1246,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 40
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -1349,9 +1279,7 @@ Pàg. 41
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 42 
 
 **LLIBRE** 
 
@@ -1381,9 +1309,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 42
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 43 
 
 **LLIBRE A LLIBRE A : BÉNS, DRETS I OBLIGACIONS DE L'ENS LOCAL** 
 
@@ -1411,7 +1337,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 43
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 Pàg. 
 
@@ -1448,7 +1373,6 @@ Pàg.
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -1483,7 +1407,6 @@ Pàg. 45
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -1519,9 +1442,7 @@ Pàg. 46
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 47 
 
 **LLIBRE** 
 
@@ -1551,7 +1472,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 47
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -1586,9 +1506,7 @@ Pàg. 48
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 49 
 
 **LLIBRE** 
 
@@ -1618,9 +1536,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 49
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 50 
 
 **LLIBRE** 
 
@@ -1649,9 +1565,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 50
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 51 
 
 **LLIBRE** 
 
@@ -1682,9 +1596,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 51
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 52 
 
 **LLIBRE A LLIBRE A : BÉNS, DRETS I OBLIGACIONS DE L'ENS LOCAL** 
 
@@ -1712,7 +1624,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 52
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -1746,7 +1657,6 @@ Pàg. 53
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -1778,9 +1688,7 @@ Pàg. 54
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 55 
 
 **LLIBRE** 
 
@@ -1809,9 +1717,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 55
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 56 
 
 **LLIBRE** 
 
@@ -1841,9 +1747,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 56
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 57 
 
 **LLIBRE** 
 
@@ -1873,7 +1777,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 57
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -1908,9 +1811,7 @@ Pàg. 58
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 59 
 
 **LLIBRE A LLIBRE A : BÉNS, DRETS I OBLIGACIONS DE L'ENS LOCAL** 
 
@@ -1941,9 +1842,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 59
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 60 
 
 **LLIBRE A LLIBRE A : BÉNS, DRETS I OBLIGACIONS DE L'ENS LOCAL** 
 
@@ -1972,9 +1871,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 60
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 61 
 
 **LLIBRE** 
 
@@ -2040,9 +1937,7 @@ Pàg. 62
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 63 
 
 **LLIBRE** 
 
@@ -2075,7 +1970,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 63
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 Pàg. 
 
@@ -2110,7 +2004,6 @@ Pàg.
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 Pàg. 
 
@@ -2149,9 +2042,7 @@ Pàg.
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 66 
 
 **LLIBRE** 
 
@@ -2184,9 +2075,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 66
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 67 
 
 **LLIBRE** 
 
@@ -2219,9 +2108,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 67
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 68 
 
 **LLIBRE** 
 
@@ -2253,9 +2140,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 68
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 69 
 
 ## **LLIBRE A LLIBRE A : BÉNS, DRETS I OBLIGACIONS DE L'ENS LOCAL** 
 
@@ -2285,9 +2170,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 69
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 70 
 
 **LLIBRE** 
 
@@ -2319,7 +2202,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 70
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -2356,7 +2238,6 @@ Pàg. 71
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 03/07/2025 12:41 Pàg. 72 
 
 ## **LLIBRE A LLIBRE A : BÉNS, DRETS I OBLIGACIONS DE L'ENS LOCAL** 
 
@@ -2378,9 +2259,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 72
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 73 
 
 **LLIBRE** 
 
@@ -2412,9 +2291,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 73
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 74 
 
 **LLIBRE A LLIBRE A : BÉNS, DRETS I OBLIGACIONS DE L'ENS LOCAL** 
 
@@ -2440,9 +2317,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 74
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 75 
 
 **LLIBRE** 
 
@@ -2473,9 +2348,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 75
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 76 
 
 **LLIBRE** 
 
@@ -2507,9 +2380,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 76
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 77 
 
 **LLIBRE** 
 
@@ -2538,9 +2409,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 77
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 78 
 
 **LLIBRE** 
 
@@ -2568,7 +2437,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 78
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -2600,7 +2468,6 @@ Pàg. 79
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -2632,9 +2499,7 @@ Pàg. 80
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 81 
 
 **LLIBRE** 
 
@@ -2662,9 +2527,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 81
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 82 
 
 **LLIBRE** 
 
@@ -2692,9 +2555,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 82
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 83 
 
 **LLIBRE** 
 
@@ -2722,7 +2583,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 83
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -2754,9 +2614,7 @@ Pàg. 84
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 85 
 
 **LLIBRE** 
 
@@ -2784,7 +2642,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 85
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -2815,9 +2672,7 @@ Pàg. 86
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 87 
 
 **LLIBRE** 
 
@@ -2847,9 +2702,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 87
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 88 
 
 **LLIBRE** 
 
@@ -2879,9 +2732,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 88
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 89 
 
 **LLIBRE** 
 
@@ -2913,9 +2764,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 89
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 90 
 
 **LLIBRE** 
 
@@ -2946,9 +2795,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 90
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 91 
 
 **LLIBRE** 
 
@@ -2981,9 +2828,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 91
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 92 
 
 **LLIBRE** 
 
@@ -3013,9 +2858,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 92
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 93 
 
 **LLIBRE** 
 
@@ -3047,9 +2890,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 93
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 94 
 
 **LLIBRE** 
 
@@ -3079,9 +2920,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 94
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 95 
 
 **LLIBRE** 
 
@@ -3113,9 +2952,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 95
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 96 
 
 **LLIBRE** 
 
@@ -3146,9 +2983,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 96
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 97 
 
 **LLIBRE** 
 
@@ -3177,9 +3012,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 97
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 98 
 
 **LLIBRE** 
 
@@ -3206,9 +3039,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 98
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 99 
 
 **LLIBRE** 
 
@@ -3235,9 +3066,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 99
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 100 
 
 **LLIBRE** 
 
@@ -3264,9 +3093,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 100
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 101 
 
 **LLIBRE** 
 
@@ -3297,9 +3124,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 101
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 102 
 
 **LLIBRE** 
 
@@ -3331,9 +3156,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 102
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 103 
 
 **LLIBRE** 
 
@@ -3365,9 +3188,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 103
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 104 
 
 **LLIBRE** 
 
@@ -3399,9 +3220,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 104
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 105 
 
 **LLIBRE** 
 
@@ -3433,9 +3252,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 105
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 106 
 
 **LLIBRE** 
 
@@ -3467,9 +3284,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 106
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 107 
 
 **LLIBRE** 
 
@@ -3500,9 +3315,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 107
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 108 
 
 **LLIBRE** 
 
@@ -3533,9 +3346,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 108
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 109 
 
 **LLIBRE** 
 
@@ -3566,9 +3377,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 109
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 110 
 
 **LLIBRE** 
 
@@ -3600,9 +3409,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 110
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 111 
 
 **LLIBRE** 
 
@@ -3635,9 +3442,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 111
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 112 
 
 **LLIBRE** 
 
@@ -3668,7 +3473,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 112
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -3701,9 +3505,7 @@ Pàg. 113
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 114 
 
 **LLIBRE** 
 
@@ -3733,9 +3535,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 114
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 115 
 
 **LLIBRE** 
 
@@ -3765,9 +3565,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 115
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 116 
 
 **LLIBRE** 
 
@@ -3799,7 +3597,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 116
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -3834,9 +3631,7 @@ Pàg. 117
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 118 
 
 **LLIBRE** 
 
@@ -3865,7 +3660,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 118
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -3897,9 +3691,7 @@ Pàg. 119
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 120 
 
 **LLIBRE** 
 
@@ -3931,9 +3723,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 120
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 121 
 
 **LLIBRE** 
 
@@ -3964,9 +3754,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 121
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 122 
 
 **LLIBRE** 
 
@@ -3995,9 +3783,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 122
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 123 
 
 **LLIBRE** 
 
@@ -4027,9 +3813,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 123
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 124 
 
 **LLIBRE** 
 
@@ -4062,9 +3846,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 124
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 125 
 
 **LLIBRE** 
 
@@ -4094,7 +3876,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 125
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -4128,9 +3909,7 @@ Pàg. 126
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 127 
 
 **LLIBRE** 
 
@@ -4160,9 +3939,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 127
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 128 
 
 **LLIBRE** 
 
@@ -4191,7 +3968,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 128
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -4223,9 +3999,7 @@ Pàg. 129
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 130 
 
 **LLIBRE** 
 
@@ -4253,9 +4027,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 130
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 131 
 
 **LLIBRE** 
 
@@ -4286,9 +4058,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 131
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 132 
 
 **LLIBRE** 
 
@@ -4319,9 +4089,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 132
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 133 
 
 **LLIBRE** 
 
@@ -4352,9 +4120,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 133
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 134 
 
 **LLIBRE** 
 
@@ -4385,9 +4151,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 134
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 135 
 
 **LLIBRE** 
 
@@ -4420,9 +4184,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 135
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 136 
 
 **LLIBRE** 
 
@@ -4454,9 +4216,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 136
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 137 
 
 **LLIBRE** 
 
@@ -4489,9 +4249,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 137
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 138 
 
 **LLIBRE** 
 
@@ -4522,9 +4280,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 138
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 139 
 
 **LLIBRE** 
 
@@ -4557,9 +4313,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 139
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 140 
 
 **LLIBRE** 
 
@@ -4589,9 +4343,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 140
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 141 
 
 **LLIBRE** 
 
@@ -4623,9 +4375,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 141
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 142 
 
 **LLIBRE** 
 
@@ -4656,9 +4406,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 142
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 143 
 
 **LLIBRE** 
 
@@ -4691,9 +4439,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 143
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 144 
 
 **LLIBRE** 
 
@@ -4724,9 +4470,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 144
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 145 
 
 **LLIBRE** 
 
@@ -4759,9 +4503,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 145
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 146 
 
 **LLIBRE** 
 
@@ -4792,9 +4534,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 146
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 147 
 
 **LLIBRE** 
 
@@ -4826,9 +4566,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 147
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 148 
 
 **LLIBRE** 
 
@@ -4858,9 +4596,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 148
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 149 
 
 **LLIBRE** 
 
@@ -4890,9 +4626,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 149
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 150 
 
 **LLIBRE** 
 
@@ -4922,9 +4656,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 150
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 151 
 
 **LLIBRE** 
 
@@ -4957,9 +4689,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 151
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 152 
 
 **LLIBRE** 
 
@@ -4991,9 +4721,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 152
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 153 
 
 **LLIBRE** 
 
@@ -5025,9 +4753,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 153
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 154 
 
 **LLIBRE** 
 
@@ -5058,9 +4784,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 154
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 155 
 
 **LLIBRE** 
 
@@ -5090,9 +4814,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 155
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 156 
 
 **LLIBRE** 
 
@@ -5122,9 +4844,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 156
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 157 
 
 **LLIBRE** 
 
@@ -5154,9 +4874,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 157
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 158 
 
 **LLIBRE** 
 
@@ -5186,9 +4904,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 158
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 159 
 
 **LLIBRE** 
 
@@ -5216,9 +4932,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 159
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 160 
 
 **LLIBRE** 
 
@@ -5251,9 +4965,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 160
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 161 
 
 **LLIBRE** 
 
@@ -5282,9 +4994,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 161
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 162 
 
 **LLIBRE** 
 
@@ -5314,9 +5024,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 162
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 163 
 
 **LLIBRE** 
 
@@ -5346,9 +5054,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 163
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 164 
 
 **LLIBRE** 
 
@@ -5379,9 +5085,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 164
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 165 
 
 **LLIBRE** 
 
@@ -5411,9 +5115,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 165
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 166 
 
 **LLIBRE** 
 
@@ -5442,9 +5144,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 166
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 167 
 
 **LLIBRE** 
 
@@ -5474,9 +5174,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 167
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 168 
 
 **LLIBRE** 
 
@@ -5506,9 +5204,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 168
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 169 
 
 **LLIBRE** 
 
@@ -5538,9 +5234,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 169
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 170 
 
 **LLIBRE** 
 
@@ -5570,9 +5264,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 170
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 171 
 
 **LLIBRE** 
 
@@ -5601,7 +5293,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 171
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -5632,7 +5323,6 @@ Pàg. 172
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -5663,7 +5353,6 @@ Pàg. 173
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -5694,7 +5383,6 @@ Pàg. 174
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -5725,9 +5413,7 @@ Pàg. 175
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 176 
 
 **LLIBRE** 
 
@@ -5754,7 +5440,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 176
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -5785,7 +5470,6 @@ Pàg. 177
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -5816,7 +5500,6 @@ Pàg. 178
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -5848,9 +5531,7 @@ Pàg. 179
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 180 
 
 **LLIBRE** 
 
@@ -5878,9 +5559,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 180
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 181 
 
 **LLIBRE** 
 
@@ -5908,9 +5587,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 181
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 182 
 
 **LLIBRE** 
 
@@ -5938,7 +5615,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 182
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -5969,9 +5645,7 @@ Pàg. 183
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 184 
 
 **LLIBRE** 
 
@@ -6001,9 +5675,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 184
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 185 
 
 **LLIBRE** 
 
@@ -6033,9 +5705,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 185
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 186 
 
 **LLIBRE** 
 
@@ -6065,9 +5735,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 186
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 187 
 
 **LLIBRE** 
 
@@ -6098,9 +5766,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 187
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 188 
 
 **LLIBRE** 
 
@@ -6130,9 +5796,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 188
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 189 
 
 **LLIBRE** 
 
@@ -6165,9 +5829,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 189
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 190 
 
 **LLIBRE** 
 
@@ -6197,9 +5859,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 190
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 191 
 
 **LLIBRE** 
 
@@ -6229,9 +5889,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 191
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 192 
 
 **LLIBRE** 
 
@@ -6261,9 +5919,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 192
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 193 
 
 **LLIBRE** 
 
@@ -6293,9 +5949,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 193
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 194 
 
 **LLIBRE** 
 
@@ -6325,9 +5979,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 194
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 195 
 
 **LLIBRE** 
 
@@ -6357,9 +6009,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 195
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 196 
 
 **LLIBRE** 
 
@@ -6389,9 +6039,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 196
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 197 
 
 **LLIBRE** 
 
@@ -6421,9 +6069,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 197
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 198 
 
 **LLIBRE** 
 
@@ -6453,9 +6099,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 198
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 199 
 
 **LLIBRE** 
 
@@ -6485,7 +6129,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 199
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -6519,9 +6162,7 @@ Pàg. 200
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 201 
 
 **LLIBRE** 
 
@@ -6552,7 +6193,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 201
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -6586,7 +6226,6 @@ Pàg. 202
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -6620,9 +6259,7 @@ Pàg. 203
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 204 
 
 **LLIBRE** 
 
@@ -6652,7 +6289,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 204
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -6687,9 +6323,7 @@ Pàg. 205
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 206 
 
 **LLIBRE** 
 
@@ -6719,7 +6353,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 206
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -6753,9 +6386,7 @@ Pàg. 207
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 208 
 
 **LLIBRE** 
 
@@ -6785,7 +6416,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 208
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -6819,7 +6449,6 @@ Pàg. 209
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -6851,7 +6480,6 @@ Pàg. 210
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -6883,9 +6511,7 @@ Pàg. 211
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 212 
 
 **LLIBRE** 
 
@@ -6915,7 +6541,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 212
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -6951,9 +6576,7 @@ Pàg. 213
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 214 
 
 **LLIBRE** 
 
@@ -6982,7 +6605,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 214
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -7017,7 +6639,6 @@ Pàg. 215
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -7051,7 +6672,6 @@ Pàg. 216
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -7084,9 +6704,7 @@ Pàg. 217
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 218 
 
 **LLIBRE** 
 
@@ -7116,7 +6734,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 218
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -7148,7 +6765,6 @@ Pàg. 219
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -7181,7 +6797,6 @@ Pàg. 220
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -7212,7 +6827,6 @@ Pàg. 221
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -7245,7 +6859,6 @@ Pàg. 222
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -7278,9 +6891,7 @@ Pàg. 223
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 224 
 
 **LLIBRE** 
 
@@ -7309,7 +6920,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 224
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -7343,7 +6953,6 @@ Pàg. 225
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -7375,7 +6984,6 @@ Pàg. 226
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -7408,7 +7016,6 @@ Pàg. 227
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -7442,7 +7049,6 @@ Pàg. 228
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -7478,7 +7084,6 @@ Pàg. 229
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -7510,7 +7115,6 @@ Pàg. 230
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -7547,7 +7151,6 @@ Pàg. 231
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -7581,7 +7184,6 @@ Pàg. 232
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -7616,9 +7218,7 @@ Pàg. 233
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 234 
 
 **LLIBRE** 
 
@@ -7646,7 +7246,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 234
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -7680,9 +7279,7 @@ Pàg. 235
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 236 
 
 **LLIBRE** 
 
@@ -7714,9 +7311,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 236
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 237 
 
 ## **LLIBRE A LLIBRE A : BÉNS, DRETS I OBLIGACIONS DE L'ENS LOCAL** 
 
@@ -7746,9 +7341,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 237
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 238 
 
 **LLIBRE** 
 
@@ -7781,9 +7374,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 238
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 239 
 
 **LLIBRE** 
 
@@ -7817,9 +7408,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 239
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 240 
 
 **LLIBRE** 
 
@@ -7850,9 +7439,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 240
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 241 
 
 **LLIBRE** 
 
@@ -7888,9 +7475,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 241
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 242 
 
 **LLIBRE** 
 
@@ -7922,9 +7507,7 @@ Data obtenció 03/07/2025 12:41 Pàg. 242
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 243 
 
 **LLIBRE** 
 
@@ -7955,7 +7538,6 @@ Data obtenció 03/07/2025 12:41 Pàg. 243
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 
 
@@ -7985,7 +7567,6 @@ Pàg. 244
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -8023,7 +7604,6 @@ Pàg. 245
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -8060,7 +7640,6 @@ Pàg. 246
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 03/07/2025 12:41 
 
@@ -8089,9 +7668,7 @@ Pàg. 247
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
-Data obtenció 03/07/2025 12:41 Pàg. 248 
 
 **LLIBRE A LLIBRE A : BÉNS, DRETS I OBLIGACIONS DE L'ENS LOCAL** 
 

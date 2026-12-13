@@ -99,7 +99,6 @@ Les obres seran inspeccionades per l'Àrea dels Serveis Tècnics del Consell Com
 
 El Consell podrà realitzar les actuacions d’inspecció i control necessàries per garantir el compliment del que estableixen les Bases que regulen el programa d’arranjament de camins de la Diputació. Els Serveis Tècnics portaran a terme la verificació de les actuacions realitzades. 
 
-Dr. Ferran, 8 · 43202 Reus Tel. 977 327 155 · Fax 977 321 773 ccbaixcamp@baixcamp.cat www.baixcamp.cat
 
 <!-- pàgina 4 -->
 
@@ -127,7 +126,6 @@ De conformitat amb allò que disposa la Llei orgànica 3/2018, de protecció de 
 
 S’adjunta com annex la regulació específica del règim de protecció de dades de caràcter personal. 
 
-Dr. Ferran, 8 · 43202 Reus Tel. 977 327 155 · Fax 977 321 773 ccbaixcamp@baixcamp.cat www.baixcamp.cat
 
 <!-- pàgina 5 -->
 
@@ -140,4 +138,3 @@ I, perquè així consti, les parts s’afirmen i ratifiquen en tot el que ha que
 |del Baix Camp|de Colldejou|
 
 
-Dr. Ferran, 8 · 43202 Reus Tel. 977 327 155 · Fax 977 321 773 ccbaixcamp@baixcamp.cat www.baixcamp.cat

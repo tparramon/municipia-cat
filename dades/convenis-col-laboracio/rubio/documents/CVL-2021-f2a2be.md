@@ -70,7 +70,6 @@ Pàgina 1
 
 <!-- pàgina 2 -->
 
-Barcelona
 
 i) Diputació
 
@@ -119,16 +118,13 @@ població fins a 1.000 habitants, passant a formar part de la Xarxa d'Arxius Mun
 
 Segon. Objectius de la Xarxa d'Arxius Municipals
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 2
 
 <!-- pàgina 3 -->
 
 ls
 
 Diputació
-Barcelona
 
 Àrea de Cultura
 Oficina de Patrimoni Cultural Ajuntament de Rubió
@@ -181,13 +177,10 @@ canvi en la designació que es pogués produir al llarg de la seva durada.
 - Collaborar amb la Xarxa d'Arxius Municipals, i en la mesura de les seves
 possibilitats, en aquelles activitats que aquesta ho sol-liciti.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 3
 
 <!-- pàgina 4 -->
 
-Barcelona
 
 i) Diputació
 
@@ -243,16 +236,12 @@ Els servidors on es tractaran les dades personals i els serveis associats es tro
 les instal-lacions de la Diputació de Barcelona. No obstant, en el cas que s'hagin
 d'externalitzar aquests serveis es realitzaran dintre del territori de la UE.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 4
 
 <!-- pàgina 5 -->
 
 ls
 
-Diputació
-Barcelona
 
 Àrea de Cultura
 Oficina de Patrimoni Cultural Ajuntament de Rubió
@@ -309,16 +298,12 @@ f) En cas necessari, en virtut de les característiques de cada actuació sol-li
 Delegat de Protecció de Dades de la Diputació juntament amb la persona DPD
 de l'ens sol:licitant adaptaran les presents clàusules al cas concret.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 5
 
 <!-- pàgina 6 -->
 
 ls
 
-Diputació
-Barcelona
 
 Àrea de Cultura
 Oficina de Patrimoni Cultural Ajuntament de Rubió
@@ -366,14 +351,10 @@ serà coneixedora la jurisdicció contenciosa-administrativa.
 
 Onzè. Supòsits d'extinció del conveni
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 6
 
 <!-- pàgina 7 -->
 
-Diputació
-Barcelona
 
 ls
 
@@ -423,14 +404,10 @@ La resta de normativa que sigui materialment aplicable a l'objecte del conveni.
 l en prova de conformitat, les persones que l'atorguen signen electrònicament aquest
 document.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 7
 
 <!-- pàgina 8 -->
 
-Diputació
-Barcelona
 
 Àrea de Cultura
 Oficina de Patrimoni Cultural
@@ -443,7 +420,6 @@ Ajuntament de Rubió
 
 Compromisos de la Diputació de
 
-Barcelona
 
 e Consultoria i assistència en línia.
 
@@ -508,16 +484,12 @@ electrònica (gestors documentals,
 
 programari, espais de servidors, etc.)
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 8
 
 <!-- pàgina 9 -->
 
 ls
 
-Diputació
-Barcelona
 
 Àrea de Cultura
 Oficina de Patrimoni Cultural Ajuntament de Rubió
@@ -529,14 +501,10 @@ que li corresponen en gestió
 
 documental i arxiu.
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 9
 
 <!-- pàgina 10 -->
 
-Diputació
-Barcelona
 
 Metadades del document
 
@@ -562,6 +530,4 @@ Vanessa Amigo Gonzàlez (TCAT) Secretària delegada Signa 02/04/2021 15:59
 
 Validació Electrònica del document
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 10

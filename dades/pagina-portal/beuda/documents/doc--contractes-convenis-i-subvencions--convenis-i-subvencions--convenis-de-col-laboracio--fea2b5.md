@@ -39,7 +39,6 @@ D’acord amb la Llei 33/2011, de 4 d’octubre, General de Salud Pública, la L
 
 <!-- pàgina 2 -->
 
-Ajuntament de **Beuda** 
 
 
 - III. Per mitjà de la prestació de serveis, l’Organisme exerceix les seves funcions en diferents àmbits, entre els quals es troba el de la promoció de la salut i les polítiques de justícia social (estils i condicions de vida, benestar de les persones, reducció de les desigualtats i impuls de la justícia social), per tal de portar a terme els seus objectius, entre els que destaquen promoure i protegir la salut, col·laborant amb diferents administracions. 
@@ -60,7 +59,6 @@ En consonància amb la Llei 15/1990, l’article 52 de la Llei 18/2009, del 22 d
 
 <!-- pàgina 3 -->
 
-Ajuntament de **Beuda** 
 
 
 - V. Per a una millor i més eficaç gestió de la prestació de les seves competències en aquests àmbits, l’Ajuntament participa del programa Pm05 – “Girona, territori cardioprotegit” del Catàleg de serveis de Dipsalut, i per aquest motiu va signar en data 5 d’agost de 2021 un Conveni regulador de la cessió gratuïta d’ús dels desfibril·ladors propietat de Dipsalut. 
@@ -85,7 +83,6 @@ En qualsevol cas, i de conformitat amb el que preveu l’article 75.4 del RPEL, 
 
 <!-- pàgina 4 -->
 
-Ajuntament de **Beuda** 
 
 
 béns cedits, sens perjudici del compliment de les obligacions contingudes en aquest Conveni. 
@@ -124,7 +121,6 @@ Dipsalut durà a terme el manteniment del desfibril·lador cedit durant la vigè
 
 <!-- pàgina 5 -->
 
-Ajuntament de **Beuda** 
 
 
 El desfibril·lador extern automàtic cedit en ús està classificat com aparell sanitari i, com a tal, obliguen el fabricant a complir estrictes normatives nacionals i internacionals que garanteixen la màxima seguretat per a les persones que intervenen en el seu ús. Aquestes normatives eximeixen tant l’Ajuntament com Dipsalut de qualsevol responsabilitat respecte d’un possible mal funcionament de l’aparell. 
@@ -161,7 +157,6 @@ Si durant aquestes inspeccions es detecten desperfectes que no estan compresos d
 
 <!-- pàgina 6 -->
 
-Ajuntament de **Beuda** 
 
 
 - d) Reposar amb la cessió de nous desfibril·ladors, en la mesura que sigui possible, aquells aparells que hagin estat sostrets o restat inutilitzats com a conseqüència d’actes vandàlics, mitjançant la formalització d’una Addenda a aquest Conveni. 
@@ -190,7 +185,6 @@ Per a la consecució de les finalitats i els objectius d’aquest Conveni, l’A
 
 <!-- pàgina 7 -->
 
-Ajuntament de **Beuda** 
 
 
 - d) Autoritzar i assumir el cost, a requeriment de Dipsalut, dels canvis d’ubicació dels desfibril·ladors fixos, atenent criteris degudament justificats com ara vandalisme o modificacions estructurals de l’equipament on es troba instal·lat i sempre que no perjudiqui el mapa d’instal·lacions ja existents i es garanteixi el compliment dels requeriments tècnics d’instal·lació. 
@@ -217,7 +211,6 @@ Ajuntament de **Beuda**
 
 <!-- pàgina 8 -->
 
-Ajuntament de **Beuda** 
 
 
 - n) Assumir les despeses derivades de la resolució de les incidències tècniques sempre que no estiguin cobertes per la garantia dels aparells. 
@@ -246,7 +239,6 @@ La vigència d’aquest Conveni s’estableix en quatre anys, a comptar des de l
 
 <!-- pàgina 9 -->
 
-Ajuntament de **Beuda** 
 
 
 En qualsevol moment abans de la finalització del termini previst en el paràgraf anterior, les parts poden acordar unànimement la pròrroga per un període de fins a quatre anys addicionals, o bé la seva extinció. 
@@ -271,7 +263,6 @@ L’Ajuntament podrà sol·licitar accés a les imatges de la càmera dels desfi
 
 <!-- pàgina 10 -->
 
-Ajuntament de **Beuda** 
 
 
 Com s’estableix en el pacte cinquè, Dipsalut serà també el responsable del tractament de les dades de salut que, si escau, s’obtinguin en el supòsit d’utilització d’un desfibril·lador, i observarà les mesures de seguretat corresponents per a la seva màxima protecció, incloent la cessió de les dades prèviament anonimitzades per al seu ús en estudis de recerca mèdica. 
@@ -302,7 +293,6 @@ Als efectes de seguiment de l’execució i, en general, de gestió de la cessi�
 
 <!-- pàgina 11 -->
 
-Ajuntament de **Beuda** 
 
 
 En qualsevol cas, atesa la naturalesa jurídica de les parts, les comunicacions entre ambdues es portaran a terme pels mitjans que preveu la Llei 39/2015, d’1 d’octubre, del Procediment administratiu comú de les Administracions Públiques. 
@@ -335,7 +325,6 @@ Aquest conveni s’extingeix per la finalització del seu termini de vigència o
 
 <!-- pàgina 12 -->
 
-Ajuntament de **Beuda** 
 
 
 - e) L’incompliment de les clàusules del Conveni -especialment pel que fa a les obligacions i compromisos-, en els termes establerts en l’apartat <u>Incompliment</u> d’aquest mateix pacte. 
@@ -362,7 +351,6 @@ Les qüestions litigioses sorgides sobre la interpretació, execució, modificac
 
 <!-- pàgina 13 -->
 
-Ajuntament de **Beuda** 
 
 
 # **Onzè. Publicitat del Conveni.** 

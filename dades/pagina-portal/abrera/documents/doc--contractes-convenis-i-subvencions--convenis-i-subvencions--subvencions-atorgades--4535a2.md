@@ -151,17 +151,13 @@ CERTIFICADO
 Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 2 de 4
 
 Codi Validació: 3VVHPG3454L4SCAD4AHDVV2ZXJ4
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
 in
 
-El
 i
 
 <!-- pàgina 3 -->
 
-EA Ajuntament
-(UL) d'Abrera
 
 3. TERMINI I FORMA DE JUSTIFICACIÓ: El termini per a la justificació de la subvenció
 serà fins el 29.02.2024, i aquesta haurà de consistir en l'aportació de factures, minutes i
@@ -224,7 +220,6 @@ CERTIFICADO
 Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 3 de 4
 
 Codi Validació: 3VVHPG3454L4SCAD4AHDVV2ZXJ4
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
 dual
 
@@ -232,8 +227,6 @@ ram
 
 <!-- pàgina 4 -->
 
-EA Ajuntament
-(UL) d'Abrera
 
 f) L'entitat beneficiària d'una subvenció està obligada a sotmetre's a les actuacions de
 comprovació i de control financer que realitzi la Intervenció General de l'ajuntament, i a
@@ -294,7 +287,6 @@ n
 x
 N
 AN
-El
 al
 I
 -l
@@ -312,7 +304,6 @@ ie)
 0)
 à
 I
-El
 n
 :ó
 5)
@@ -321,8 +312,6 @@ I
 EC)
 S
 bel
-El
 8)
 
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 

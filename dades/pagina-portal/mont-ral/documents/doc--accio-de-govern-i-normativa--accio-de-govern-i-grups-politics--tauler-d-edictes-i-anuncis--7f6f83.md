@@ -70,7 +70,6 @@ Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no 
 
 <!-- pàgina 5 -->
 
-Setembre 2018 
 
 Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
@@ -119,9 +118,7 @@ Conseqüentment, les principals disposicions del marc normatiu urbanístic i de 
 
 <!-- pàgina 6 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 ### **1.2. ELS OBJECTIUS DE LA PLANIFICACIÓ** 
 
@@ -166,7 +163,6 @@ Del contingut de l’Estratègia Catalana per la conservació i l’ús sostenib
 
 <!-- pàgina 7 -->
 
-Setembre 2018 
 
 Document Ambiental Estratègic 
 
@@ -223,9 +219,7 @@ En matèria d’aigua, és la Directiva 2000/60/CE del Parlament Europeu i del C
 
 <!-- pàgina 8 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 - Promoure un ús sostenible de l’aigua basat en la protecció, a llarg termini, dels recursos hídrics disponibles. 
 
@@ -286,9 +280,7 @@ No es té constància de cap document amb implicacions legals ni cap estratègia
 
 <!-- pàgina 9 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 quals el planejament territorial i urbanístic podria tenir capacitat d’incidència, en positiu o en negatiu, i són els següents: 
 
@@ -341,9 +333,7 @@ Pel que fa a Catalunya, a finals de l’any 2012 va ser redactada l’Estratègi
 
 <!-- pàgina 10 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 ##### **Catalana** 
 
@@ -400,9 +390,7 @@ Els **principis, objectius i criteris** que s’exposen a continuació es foname
 
 <!-- pàgina 11 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 #####  **Model territorial, ocupació del sòl i riscos ambientals** 
 
@@ -457,9 +445,7 @@ Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per can
 
 <!-- pàgina 12 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 - **1.4. L’ABAST I CONTINGUT DE LA MODIFICACIÓ PROPOSADA I DE LES SEVES ALTERNATIVES RAONABLES, TÈCNICAMENT I AMBIENTAL VIABLES** 
 
@@ -490,9 +476,7 @@ Aquesta opció suposa una interacció directa amb efectes sobre la població ate
 
 <!-- pàgina 13 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 
 **Figura 1** . Ubicació Opció A. **Font** . Document Ambiental – Projecte de Xarxa de Col·lectors per la nova EDAR de Mont-ral. 
@@ -515,9 +499,7 @@ Ubicació de l’alternativa<br>B<br><!-- End of picture text -->
 
 <!-- pàgina 14 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 - **Alternativa C.** Ubicació en la part sud de la parcel·la 72 del polígon 7 del terme municipal de Mont-ral, zona inclosa en el PEIN Muntanyes de Prades. 
 
@@ -538,9 +520,7 @@ Aquesta proposta preveu la construcció d’un col·lector i la definició tècn
 
 <!-- pàgina 15 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 #### **1.4.3. Avaluació ambiental de les alternatives** 
 
@@ -560,9 +540,7 @@ Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per can
 
 <!-- pàgina 16 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 |**Aspecte Ambiental**|**Descripció**|||
 |---|---|---|---|
@@ -589,9 +567,7 @@ Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per can
 
 <!-- pàgina 17 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 |**Asecte Ambiental**|**Descripció**|||
 |---|---|---|---|
@@ -609,9 +585,7 @@ Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per can
 
 <!-- pàgina 18 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 #### **1.4.4. Justificació de l’alternativa escollida** 
 
@@ -636,9 +610,7 @@ Amb el desenvolupament de la Modificació Puntual del Pla d’Ordenació Urbaní
 
 <!-- pàgina 19 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 Bàsicament la proposta de Modificació consisteix en un canvi de claus i superfícies. El canvi de qualificació de part de la parcel·la 72 del polígon 7 de Mont-ral classificada de Sòl No Urbanitzable, passant de la clau “Zona del Pla d’Espais d’Interès Natural” (clau P.E.I.N.), a la clau “Serveis Tècnics”, que ja és una clau prevista en la Normativa del POUM de Mont-ral, encara que d’una manera indefinida. 
 
@@ -680,9 +652,7 @@ _Aquestes infraestructures, per la seva naturalesa i ús poden ser:_
 
 <!-- pàgina 20 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 _- Centrals generadores i estacions transformadores d'energia elèctrica o de gas, parcs eòlics, les instal·lacions vinculades a l'estalvi energètic._ 
 
@@ -712,9 +682,7 @@ A més a més, també s’ha de modificar el plànol corresponent a la Zonificac
 
 <!-- pàgina 21 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 **3. CARACTERITZACIÓ DE LA SITUACIÓ DEL MEDI AMBIENT ABANS DEL DESENVOLUPAMENT DE LA MODIFICACIÓ EN L’ÀMBIT TERRITORIAL AFECTAT** 
 
@@ -734,9 +702,7 @@ Aquesta parcel·la es troba en el vessant del marge esquerre del barranc que que
 
 <!-- pàgina 22 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 
 <!-- Start of picture text -->
@@ -773,9 +739,7 @@ La totalitat de la superfície del municipi **no se situa en cap zona vulnerable
 
 <!-- pàgina 23 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 zones vulnerables en relació amb la contaminació de nitrats procedents de fonts agràries i  el Decret 476/2004, de 28 de desembre, pel qual es designen noves zones vulnerables en relació amb la contaminació de nitrats procedents de fonts agràries. 
 
@@ -799,9 +763,7 @@ La composició vegetal que domina en l’àmbit d’actuació -tant pel que fa a
 
 <!-- pàgina 24 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 Durant el treball de camp no es va detectar cap espècie protegida per la legislació vigent, recollida i centralitzada en el Decret 172/2008, de 26 d'agost, de creació del Catàleg de flora amenaçada de Catalunya. 
 
@@ -835,9 +797,7 @@ En quant als aspectes a considerar per part del document “Instrument de gesti�
 
 <!-- pàgina 25 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 - Manteniment d'un mínim de 5 a 10 arbres/ha de més de 40 cm de diàmetre normal i de més de 12 m d’alçada i, a poder ser, fins a 20 arbres/ha a evolució natural -sense tallar(9540). 
 
@@ -870,9 +830,7 @@ Per altra banda, l’àmbit d’actuació també s’inclou a la delimitació de
 
 <!-- pàgina 26 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 També es poden trobar les següents espècies: 
 
@@ -903,9 +861,7 @@ Tot i l’absència de punts d’aigua naturals importants a l’àmbit d’estu
 
 <!-- pàgina 27 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 ##### **Invertebrats** : 
 
@@ -921,7 +877,6 @@ D’aquestes, de l’apart dels invertebrats abans esmentats, només els quiròp
 
 <!-- pàgina 28 -->
 
-Setembre 2018 
 
 Document Ambiental Estratègic 
 
@@ -949,7 +904,6 @@ En quant a la visibilitat i possible impacte paisatgístic associat a les obres 
 
 <!-- pàgina 29 -->
 
-Setembre 2018 
 
 Document Ambiental Estratègic 
 
@@ -982,9 +936,7 @@ Tot l’àmbit d’estudi se situa en una **Zona E1 de Protecció Màxima** , ja
 
 <!-- pàgina 30 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 #### **<mark>CONTAMINACIÓ ATMOSFÈRICA</mark>** 
 
@@ -1021,9 +973,7 @@ Una vegada es desenvolupi el planejament caldrà que en la normativa del project
 
 <!-- pàgina 31 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 Ara bé, el medi general de Mont-ral és poc sorollós, ja que al seu voltant bàsicament és natural i rural i no hi ha vies de comunicació importants a les seves proximitats. 
 
@@ -1061,9 +1011,7 @@ El Canvi Climàtic és un concepte que s’utilitza per parlar de les modificaci
 
 <!-- pàgina 32 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 circulació dels corrents oceànics. D’aquesta manera un canvi climàtic per causes antropogèniques esdevindria un canvi sense precedents. 
 
@@ -1104,9 +1052,7 @@ L’acció humana, d’aquesta manera, està comportant un increment en la pres�
 
 <!-- pàgina 33 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 característiques del règim de pluges, variacions en el comportament del nivell del mar -a més de variacions en els corrents oceàniques, la temperatura, la salinització, etc.-, variacions en resposta a la difusió de malalties de tropicals, entre d’altres. 
 
@@ -1139,9 +1085,7 @@ Aquesta situació i/o realitat ha comportat des de fa uns anys una major conscie
 
 <!-- pàgina 34 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 informar a la població i promoure la seva participació davant el fenomen del canvi climàtic i fomentar les xarxes. 
 
@@ -1202,7 +1146,6 @@ Així doncs, de manera genèrica, per grans àmbits d’afectació, els principa
 
 <!-- pàgina 35 -->
 
-Setembre 2018 
 
 Document Ambiental Estratègic 
 
@@ -1239,9 +1182,7 @@ A continuació es realitza una caracterització dels següents escenaris, en la 
 
 <!-- pàgina 36 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 **Taula 3.** Representació gràfica dels possibles escenaris mundials davant el Canvi Climàtic 
 
@@ -1282,9 +1223,7 @@ L’escenari RCP8.5 preveu que d’ara fins el 2100 el forçament radiatiu sigui
 
 <!-- pàgina 37 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 
 **Figura 9.** Emissions relatives als diferents escenaris 2000-2100, definits per l’IPCC, 2014. **Font** . 5é Informe d’Avaluació de l’IPCC, 2014.  (Les emissions inclouen CO2, CH4, N2O i gasos fluorats). 
@@ -1306,9 +1245,7 @@ Aquestes projeccions només tenen en compte dos dels escenaris que contempla el 
 
 <!-- pàgina 38 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 **Els principals resultats de les previsions per aquests dos escenaris en el cas del territori català en quant a afectacions esperables a la climatologia són:** 
 
@@ -1341,7 +1278,6 @@ Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per can
 
 <!-- pàgina 39 -->
 
-Setembre 2018 
 
 Document Ambiental Estratègic 
 
@@ -1376,9 +1312,7 @@ Segons tots els elements anteriorment citats, es podrien considerar els següent
 
 <!-- pàgina 40 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 ### **4. ELS EFECTES AMBIENTALS PREVISIBLES** 
 
@@ -1418,9 +1352,7 @@ A continuació es presenta una matriu on es resumeixen els vectors ambientals qu
 
 <!-- pàgina 41 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 |**Contaminació de les**<br>**aigües superficials**|**x**|**x**|**x**|**x**|
 |---|---|---|---|---|
@@ -1473,9 +1405,7 @@ La caracterització dels efectes i la seva avaluació o magnitud es descriuen se
 
 <!-- pàgina 42 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 **EFECTE SIMPLE (D):** aquell que es manifesta sobre un sol component ambiental, o que la seva forma d'acció és individualitzada, sense conseqüències a la inducció de nous efectes, ni en la de la seva acumulació, ni en la de la seva sinèrgia. 
 
@@ -1522,9 +1452,7 @@ En funció d'aquesta caracterització anterior es qualifiquen, abans de consider
 
 <!-- pàgina 43 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 **EFECTE COMPATIBLE (C):** efecte de poca entitat; en el cas d'impactes compatibles adversos, hi haurà una recuperació immediata de les condicions originals després d'acabar l'actuació, de forma que no es fa necessària l’aplicació de pràctiques protectores o correctores<sup>6</sup> . 
 
@@ -1573,9 +1501,7 @@ NOTABLE (A) NEGATIU (B1) DIRECTE (C) ACUMULATIU (D1) A CURT TERMINI (E) D’EFEC
 
 <!-- pàgina 44 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 PRÒXIM A L’ORIGEN (L) QUALIFICACIÓ: **SEVER** 
 
@@ -1622,9 +1548,7 @@ Els efectes sobre el l’atmosfera identificats durant la fase d’explotació s
 
 <!-- pàgina 45 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 Atenent a les característiques anteriors es defineix **l’efecte sobre l’atmosfera** en la fase d’explotació, de la següent manera: 
 
@@ -1649,7 +1573,6 @@ NOTABLE (A) NEGATIU (B1) DIRECTE (C) SINÈRGIC (D2) A CURT TERMINI (E) D’EFECT
 
 <!-- pàgina 46 -->
 
-Setembre 2018 
 
 Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable D’EFECTE D’APARICIÓ IRREGULAR (I1) D’EFECTE DISCONTINU (J1) EXTENSIU (K1) ALLUNYAT DE L’ORIGEN (L1) QUALIFICACIÓ: **MODERAT** 
 
@@ -1682,9 +1605,7 @@ MÍNIM (A1) NEGATIU (B1) DIRECTE (C) SINÈRGIC (D2) A CURT TERMINI (E) D’EFECT
 
 <!-- pàgina 47 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 PRÒXIM A L’ORIGEN (L) QUALIFICACIÓ: **COMPATIBLE** 
 
@@ -1711,9 +1632,7 @@ NOTABLE (A) NEGATIU (B1) DIRECTE (C) ACUMULATIU (D1) A CURT TERMINI (E) D’EFEC
 
 <!-- pàgina 48 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 - **Efectes sobre el paisatge en fase d’explotació** 
 
@@ -1734,9 +1653,7 @@ NOTABLE (A) NEGATIU (B1) DIRECTE (C) SIMPLE (D) A CURT TERMINI (E) D’EFECTE PE
 
 <!-- pàgina 49 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 Tot seguit es presenta una taula resum amb l’avaluació i qualificació de cada un dels efectes detallats anteriorment: 
 
@@ -1778,9 +1695,7 @@ A l’apartat 1.1. d’aquest Document Ambiental Estratègic s’ha motivat, en 
 
 <!-- pàgina 50 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 En el mateix apartat es detalla, que en l’Annex II “Projectes sotmesos a l’avaluació ambiental simplificada regulada en el títol II, capítol II, secció 2a de la llei 21/2013 d’avaluació ambiental” diu: 
 
@@ -1821,9 +1736,7 @@ La parcel·la on es preveu dur a terme la construcció de l’EDAR no és visibl
 
 <!-- pàgina 51 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 **_6.2._** _Uns paisatges rurals amb la presència de poblacions -La Febró, Capafonts, Mont-ral, l’Albiol i La Riba- reconegudes pel seu valor històric i patrimonial, ben planificades i gestionades, fomentant la rehabilitació davant la substitució d’edificacions i mantenint-ne els principals trets característics. Aquest territori segueix un model de poblament caracteritzat per petits nuclis rurals poc transformats en temps recents, amb molt poca població, nombrosos masos de muntanya, molins fariners i de paper i alguns pobles abandonats. Per altra banda, la presència d’elements distorsionadors del paisatge, com les activitats extractives situades a l’extrem oriental de la unitat i el campament militar de Castillejos, trenquen l’harmonia visual del conjunt d’aquest territori. És necessari emprendre accions de revalorització d’aquests espais._ 
 
@@ -1852,9 +1765,7 @@ Com ja s’ha descrit en apartats anteriors d’aquest document ambiental estrat
 
 <!-- pàgina 52 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 **8.2. FASE D’OBRA** 
 
@@ -1909,9 +1820,7 @@ En fase d’obra s’hauran de tenir en consideració diversos elements importan
 
 <!-- pàgina 53 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 **Condicions ambientals a aplicar en la fase d’execució de les obres** 
 
@@ -1964,7 +1873,6 @@ Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per can
 
 <!-- pàgina 54 -->
 
-Setembre 2018 
 
 Document Ambiental Estratègic 
 
@@ -1993,9 +1901,7 @@ Des de l’òptica de **l’anàlisi ambiental,** del desenvolupament que compor
 
 <!-- pàgina 55 -->
 
-Setembre 2018 
 
-Document Ambiental Estratègic Modificació Puntual del POUM de Mont-ral per canvi de qualificació en sòl no urbanitzable 
 
 I perquè així consti, signa aquest Document Ambiental Estratègic, a 3 de setembre de 2018. 
 

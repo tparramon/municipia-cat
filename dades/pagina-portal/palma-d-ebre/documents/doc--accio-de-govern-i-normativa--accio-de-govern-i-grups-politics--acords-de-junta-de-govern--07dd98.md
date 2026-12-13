@@ -87,7 +87,6 @@ Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18
 - El contractista és responsable de la qualitat tècnica dels treballs que desenvolupi i de les prestacions i serveis realitzats, així com de les conseqüències que es dedueixin per a l'Ajuntament o per tercers de les omissions, errors, mètodes inadequats o conclusions incorrectes en l'execució del contracte. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -124,7 +123,6 @@ S'aprova per unanimitat dels 3 regidors/es assistents.
 ### **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -165,7 +163,6 @@ Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18
 **Quart.** Notificar aquesta resolució a l'adjudicatari i al responsable del contracte, i comunicar a les àrees promotora i d'Intervenció. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -198,7 +195,6 @@ Article 87.2 de l’Estatut d’Autonomia de Catalunya, i article 150 del Decret
 Primer.- Aprovar el conveni de col·laboració entre el Consell Comarcal de la Ribera d’Ebre i l’ Ajuntament de La Palma d’Ebre en matèria de polítiques locals de joventut i el seu desplegament als municipis de la Ribera d'Ebre d'acord amb el Contracte Programa 20222025, anualitat 2025. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -239,7 +235,6 @@ S'aprova per unanimitat dels 3 regidors/es assistents.
 - L'art. 346 de la LCSP requereix la comunicació de les dades bàsiques del contracte al Registre de Contractes del Sector Públic. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -278,7 +273,6 @@ Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -319,7 +313,6 @@ S'aprova per unanimitat dels 3 regidors/es assistents.
 - El termini es fixa en 1 mes a comptar des de la data de notificació del present acord. El preu del contracte es fixa en 320,90 €, i 67,39 € d'IVA. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -356,7 +349,6 @@ S'aprova per unanimitat dels 3 regidors/es assistents.
 ### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -397,7 +389,6 @@ Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18
 - El contractista és responsable de la qualitat tècnica dels treballs que desenvolupi i de les prestacions i serveis realitzats, així com de les conseqüències que es dedueixin per a l'Ajuntament o per tercers de les omissions, errors, mètodes inadequats o conclusions incorrectes en l'execució del contracte. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -432,7 +423,6 @@ S'aprova per unanimitat dels 3 regidors/es assistents.
 3. S'ha incorporat a l'expedient el certificat d'existència de crèdit emesa per la intervenció. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -473,7 +463,6 @@ Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18
 **Tercer.** Nomenar responsable del contracte a Marina Rojals del Alamo. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -510,7 +499,6 @@ S'aprova per unanimitat dels 3 regidors/es assistents.
 - L’art. 29.8 de la LCSP, regula la durada dels contractes menors. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -549,7 +537,6 @@ Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18
 **Sisè** . Traslladar l'extracte de les dades bàsiques del present contracte al Registre Públic de Contractes de la Generalitat de Catalunya. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -588,7 +575,6 @@ S'aprova per unanimitat dels 3 regidors/es assistents.
 **Primer.-** Executar el contracte de neteja dels vidres de diferents edificis municipals, amb Neteges Tresor (Abderrahmane Khaloufi Ouahjoujou), atesa la necessitat de fer una neteja 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -627,7 +613,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -668,7 +653,6 @@ Lloc de lliurament La Palma d'Ebre
 Termini de lliurament 1 mes a comptar des de la data de notificació del present acord. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -709,7 +693,6 @@ S'aprova per unanimitat dels 3 regidors/es assistents.
 ### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -746,7 +729,6 @@ TERCER.- Comunicar-ho a Intervenció i a Tresoreria, a l'efecte de registrar les
 ### **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -761,7 +743,6 @@ Finalment, per part de la Sra. Alcaldessa- Presidenta, s’aixeca la sessió ess
 Secretari Interventor Alcaldessa Presidenta Jose Miguel Jimenez-Castillejo Arriazu Marina Rojals Del Àlamo 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -798,7 +779,6 @@ III. El Departament de Drets Socials  i el Consell Comarcal de la Ribera d’Ebr
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -834,7 +814,6 @@ e) Arrelament dels joves a l’entorn rural
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -870,7 +849,6 @@ f) Facilitar la informació que li sigui requerida per part del Consell Comarcal
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -906,7 +884,6 @@ Les parts signants d’aquest conveni es comprometen a fer constar expressament 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -954,7 +931,6 @@ En prova de conformitat, i perquè consti, les parts signen aquest conveni en la
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -966,7 +942,6 @@ El secretari del Consell Comarcal de la Ribera d'Ebre
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -1009,7 +984,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -1050,7 +1024,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -1089,7 +1062,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -1126,7 +1098,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -1164,7 +1135,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 
@@ -1188,7 +1158,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 24/11/2025 a les 18:57:45 i Marina Rojals - DNI ** (TCAT) el dia 25/11/2025 a les 14:25:33
 ```
 

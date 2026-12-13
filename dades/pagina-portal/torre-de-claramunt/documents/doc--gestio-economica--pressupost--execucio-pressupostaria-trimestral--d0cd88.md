@@ -138,7 +138,6 @@ https: //serviciostelematicosext.haclenda.gob.es/sgcief/trimestrales2019/aspx/An
 
 <!-- pàgina 5 -->
 
-1/3/2021 Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
 Resto de Entidades dependlentes 0,00 0,00 0,00 0,00)
 Entidades no dependientes 0,00 0,00 0,00 0,00
@@ -365,7 +364,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales20 189/aspx/F
 
 <!-- pàgina 9 -->
 
-1/3/2021 Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2018
 
 dependientes
 
@@ -491,7 +489,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales20 19/aspx/F1
 
 <!-- pàgina 11 -->
 
-1/3/2021 Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
 incluyen anticipos
 reintegrables)

@@ -73,7 +73,6 @@ Prèviament es comprova que el quòrum d’assistents compleix allò que estable
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 14.1. Moció del Consell Comarcal del Ripollès contra la Resolució ECO/985/2014, de 2 de maig, per la qual s’aproven les bases reguladores i s’obre la convocatòria per a estudiants universitaris de les comarques de l’Alt Pirineu, Aran i Solsonès 
 
@@ -115,7 +114,6 @@ Es proposa al Ple l’adopció de l’acord següent:
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 comptes mitjançant un únic procediment telemàtic, que permetrà considerar presentats els comptes en ambdues institucions a tots els efectes. 
 
@@ -149,7 +147,6 @@ Es per tot això que es dóna compte al Ple d’aquesta corporació de l’infor
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 Objetivo en 2014 de Capacidad/Necesidad Financiación de la Corporación contemplado en el Plan Económico Financiero aprobado: 34.825,00 La corporación local no cumple con el objetivo de estabilidad presupuestaria 
 
@@ -252,7 +249,6 @@ turístics.
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 - 32 
 
@@ -300,7 +296,6 @@ Atès que cal aportar, abans del 31 de juliol, una bestreta per import de 3.000,
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 En ús de les facultats que m’estan atorgades per l’article 21.1.f) i ñ) de la Llei reguladora de les Bases de Règim Local, i per les Bases d’execució del pressupost d’aquest Ajuntament, aprovades per plenari, juntament amb el pressupost d’enguany. 
 
@@ -340,7 +335,6 @@ Atès que el Consell Comarcal del Ripollès ha implementat aquest sistema de rec
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 Atès que el Consell Comarcal del Ripollès disposa de quatre compactadors: un d’envasos, un de paper i cartró i dos de fracció, i que en cedeix a l’Ajuntament de Molló l’ús tot i que en manté la propietat 
 
@@ -380,7 +374,6 @@ Atès que l’Ajuntament de Molló té com a objectiu fomentar i promoure activi
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 Ateses les competències delegades pel Ple d’aquest Ajuntament a l’alcaldia, així com l’informe de secretaria, 
 
@@ -428,7 +421,6 @@ Es proposa al Ple l’adopció dels acords següents:
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 1. Aprovar provisionalment la proposta de modificació puntual núm. 3 del Pla d’Ordenació Urbanística Municipal de Molló, en els termes que consten a la documentació de l’expedient amb les modificacions següents; 
 
@@ -474,7 +466,6 @@ Es proposa al Ple l’adopció de l’acord següent:
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 càrrec a la partida 2014.1.151.610  “Altres Inversions”, que ascendeix a 130.000€ i a la partida 2014.1.1.6  de l’estat de despeses del Pressupost Municipal d’aquest Ajuntament per a l’exercici 2014. 
 
@@ -540,7 +531,6 @@ Es proposa al Ple l’adopció de l’acord següent:
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 Sostenibilitat, a la delegació territorial del govern de la Generalitat a la Catalunya Central i a Girona. 
 
@@ -564,7 +554,6 @@ Lamentablement, en aquests anys, tal com reconeixen els informes del Consell Soc
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 Per tot això, i després de l'aprovació de la nova PAC per part dels estaments europeus i pendents de l'aprovació de l'Acord marc, es proposa al Ple l'adopció dels acords següents: 
 

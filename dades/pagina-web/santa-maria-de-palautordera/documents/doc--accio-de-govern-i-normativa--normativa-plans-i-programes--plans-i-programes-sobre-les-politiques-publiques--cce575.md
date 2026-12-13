@@ -39,25 +39,19 @@ Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Adminis
 
 <!-- pàgina 3 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 3 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 2.- Ajuntament de Santa Maria de Palautordera. Aprovat definitivament al no presentar-se al·legacions a l'acord d'aprovació inicial.
 
 <!-- pàgina 4 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 4 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 2.- Ajuntament de Santa Maria de Palautordera. Aprovat definitivament al no presentar-se al·legacions a l'acord d'aprovació inicial.
 
@@ -65,7 +59,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 5 de 190 
 
@@ -75,13 +68,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 6 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 6 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -89,13 +79,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 7 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 7 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -103,13 +90,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 8 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 8 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -157,7 +141,6 @@ Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Adminis
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 13 de 190 
 
@@ -167,13 +150,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 14 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 14 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -181,13 +161,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 15 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 15 de 190 
 
@@ -197,13 +174,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 16 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 16 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -211,13 +185,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 17 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 17 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -225,13 +196,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 18 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 18 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -241,7 +209,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 19 de 190 
 
@@ -285,7 +252,6 @@ Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Adminis
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
@@ -295,13 +261,10 @@ Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Adminis
 
 <!-- pàgina 25 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 25 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -311,7 +274,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 26 de 190 
 
@@ -321,13 +283,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 27 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 27 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -335,13 +294,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 28 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 28 de 190 
 
@@ -351,13 +307,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 29 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 29 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 
 
@@ -367,13 +320,10 @@ SIGNATURES
 
 <!-- pàgina 30 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 30 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -381,13 +331,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 31 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 31 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -395,13 +342,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 32 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 32 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -409,13 +353,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 33 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 33 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -423,13 +364,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 34 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 34 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -437,13 +375,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 35 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 35 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -451,13 +386,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 36 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 36 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -465,15 +397,12 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 37 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 37 de 190 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -483,7 +412,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
@@ -495,13 +423,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 39 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 39 de 190 
 
@@ -513,7 +438,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
@@ -527,7 +451,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 41 de 190 
 
@@ -537,13 +460,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 42 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 42 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -551,13 +471,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 43 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 43 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -565,13 +482,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 44 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 44 de 190 
 
@@ -583,7 +497,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 45 de 190 
 
@@ -593,13 +506,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 46 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 46 de 190 
 
@@ -611,7 +521,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 47 de 190 
 
@@ -623,7 +532,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 48 de 190 
 
@@ -633,13 +541,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 49 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 49 de 190 
 
@@ -649,13 +554,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 50 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 50 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -663,13 +565,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 51 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 51 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -677,13 +576,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 52 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 52 de 190 
 
@@ -695,7 +591,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 53 de 190 
 
@@ -705,13 +600,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 54 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -723,7 +615,6 @@ Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Adminis
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 55 de 190 
 
@@ -733,13 +624,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 56 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 56 de 190 
 
@@ -749,13 +637,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 57 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 57 de 190 
 
@@ -775,7 +660,6 @@ DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac256
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
@@ -789,7 +673,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
@@ -801,13 +684,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 61 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 61 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -817,7 +697,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 62 de 190 
 
@@ -827,13 +706,10 @@ DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac256
 
 <!-- pàgina 63 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 63 de 190 
 
@@ -843,13 +719,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 64 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 64 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -859,7 +732,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 65 de 190 
 
@@ -871,7 +743,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 66 de 190 
 
@@ -881,13 +752,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 67 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 67 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -905,7 +773,6 @@ DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac256
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 69 de 190 
 
@@ -913,13 +780,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 70 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 70 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -927,13 +791,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 71 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 71 de 190 
 
@@ -943,13 +804,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 72 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 72 de 190 
 
@@ -959,13 +817,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 73 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 73 de 190 
 
@@ -1001,7 +856,6 @@ Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Adminis
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
@@ -1016,7 +870,6 @@ Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Adminis
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
@@ -1026,13 +879,10 @@ Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Adminis
 
 <!-- pàgina 79 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 79 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1040,13 +890,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 80 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 80 de 190 
 
@@ -1056,13 +903,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 81 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 81 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1070,13 +914,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 82 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 82 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1084,13 +925,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 83 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 83 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1098,13 +936,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 84 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 84 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1112,13 +947,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 85 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 85 de 190 
 
@@ -1128,13 +960,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 86 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 86 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1142,9 +971,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 87 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 87 de 190 
 
@@ -1156,7 +983,6 @@ SERVEIS DE SUPORT A SECRETARIA X2018000063 SIGNATURES 1.- TCAT P Jordi Villacros
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 88 de 190 
 
@@ -1164,13 +990,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 89 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 89 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1178,13 +1001,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 90 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 90 de 190 
 
@@ -1194,15 +1014,12 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 91 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 91 de 190 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1212,7 +1029,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 92 de 190 
 
@@ -1222,13 +1038,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 93 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 93 de 190 
 
@@ -1240,7 +1053,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 94 de 190 
 
@@ -1250,7 +1062,6 @@ DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac256
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
@@ -1262,7 +1073,6 @@ Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Adminis
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
@@ -1274,7 +1084,6 @@ Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Adminis
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
@@ -1284,13 +1093,10 @@ Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Adminis
 
 <!-- pàgina 98 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 98 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1298,13 +1104,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 99 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 99 de 190 
 
@@ -1312,13 +1115,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 100 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 100 de 190 
 
@@ -1328,13 +1128,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 101 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 101 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1342,13 +1139,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 102 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 102 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1356,13 +1150,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 103 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 103 de 190 
 
@@ -1374,7 +1165,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
@@ -1384,13 +1174,10 @@ Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Adminis
 
 <!-- pàgina 105 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 105 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1398,13 +1185,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 106 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 106 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1412,13 +1196,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 107 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 107 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1436,7 +1217,6 @@ Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Adminis
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
@@ -1446,13 +1226,10 @@ Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Adminis
 
 <!-- pàgina 110 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 110 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1460,13 +1237,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 111 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 111 de 190 
 
@@ -1474,13 +1248,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 112 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 112 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1488,13 +1259,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 113 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 113 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1502,13 +1270,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 114 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 114 de 190 
 
@@ -1520,13 +1285,10 @@ SIGNATURES
 
 <!-- pàgina 115 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 115 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1534,13 +1296,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 116 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 116 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1548,13 +1307,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 117 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 117 de 190 
 
@@ -1564,13 +1320,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 118 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 118 de 190 
 
@@ -1580,13 +1333,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 119 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 119 de 190 
 
@@ -1596,13 +1346,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 120 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 120 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1610,13 +1357,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 121 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 121 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1624,13 +1368,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 122 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 122 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1638,13 +1379,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 123 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 123 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1652,13 +1390,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 124 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 124 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1666,13 +1401,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 125 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 125 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1680,13 +1412,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 126 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 126 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1694,13 +1423,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 127 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 127 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1710,7 +1436,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 128 de 190 
 
@@ -1720,13 +1445,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 129 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 129 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1734,13 +1456,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 130 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 130 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1750,7 +1469,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
@@ -1762,13 +1480,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 132 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 132 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1776,13 +1491,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 133 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 133 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1808,7 +1520,6 @@ DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac256
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 136 de 190 
 
@@ -1826,7 +1537,6 @@ DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac256
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
@@ -1838,7 +1548,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
@@ -1850,13 +1559,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 140 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 140 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1864,13 +1570,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 141 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 141 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1878,13 +1581,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 142 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 142 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1892,13 +1592,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 143 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 143 de 190 
 
@@ -1910,7 +1607,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 144 de 190 
 
@@ -1920,15 +1616,12 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 145 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 145 de 190 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1938,7 +1631,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
@@ -1952,7 +1644,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 147 de 190 
 
@@ -1966,7 +1657,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 148 de 190 
 
-REFERÈNCIA X2018000063 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -1976,7 +1666,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 149 de 190 
 
@@ -1986,15 +1675,12 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 150 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 150 de 190 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -2002,13 +1688,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 151 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 151 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -2016,13 +1699,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 152 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 152 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -2030,13 +1710,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 153 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 153 de 190 
 
@@ -2046,13 +1723,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 154 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 154 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -2060,13 +1734,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 155 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 155 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -2082,13 +1753,10 @@ DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac256
 
 <!-- pàgina 157 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 157 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -2098,7 +1766,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 158 de 190 
 
@@ -2118,7 +1785,6 @@ DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac256
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 160 de 190 
 
@@ -2128,13 +1794,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 161 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 161 de 190 
 
@@ -2146,7 +1809,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
@@ -2158,15 +1820,12 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 163 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 163 de 190 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -2174,13 +1833,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 164 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 164 de 190 
 
@@ -2192,7 +1848,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 165 de 190 
 
@@ -2204,7 +1859,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 166 de 190 
 
@@ -2216,7 +1870,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 167 de 190 
 
@@ -2228,7 +1881,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 168 de 190 
 
@@ -2246,13 +1898,10 @@ DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac256
 
 <!-- pàgina 170 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 170 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -2260,13 +1909,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 171 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 171 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -2276,7 +1922,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
@@ -2288,13 +1933,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 173 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 173 de 190 
 
@@ -2304,13 +1946,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 174 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 174 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -2320,7 +1959,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 175 de 190 
 
@@ -2330,13 +1968,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 176 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 176 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -2344,13 +1979,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 177 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 177 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -2360,7 +1992,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 178 de 190 
 
@@ -2372,7 +2003,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 179 de 190 
 
@@ -2382,13 +2012,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 180 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 180 de 190 
 
@@ -2396,13 +2023,10 @@ Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Adminis
 
 <!-- pàgina 181 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 181 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -2410,13 +2034,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 182 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 182 de 190 
 
@@ -2428,13 +2049,10 @@ SIGNATURES
 
 <!-- pàgina 183 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 183 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -2442,13 +2060,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 184 -->
 
-ÒRGAN 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 184 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -2456,13 +2071,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 185 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 185 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -2470,13 +2082,10 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 186 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 186 de 190 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -2484,15 +2093,12 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 <!-- pàgina 187 -->
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT 
 
-SERVEIS DE SUPORT A SECRETARIA 
 
 Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 187 de 190 
 
-ÒRGAN 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10:26:33 - Càrrec: Secretari - Aprovat inicialment pel Ple de l'ajuntament en sessió de data 29/11/18. 
 
@@ -2502,7 +2108,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 188 de 190 
 
@@ -2514,7 +2119,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 189 de 190 
 
@@ -2526,7 +2130,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V - 17/12/2018 10
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-REFERÈNCIA X2018000063 
 
 DOCUMENT PROJECT Codi Segur de Verificació: 2986406a-b1ff-44a3-9dcc-9b6954ac2566 Origen: Administració Identificador document original: ES_L01081000_2018_1057890 Data d'impressió: 27/02/2019 08:21:05 Pàgina 190 de 190 
 

@@ -115,8 +115,6 @@ de l'economia espanyola (1,394) i, si s'escau, afegirem els increments normatius
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE
-MONT-RAL
 
 Alt Camp
 C.P. 43364
@@ -213,8 +211,6 @@ permetran dur a terme la realització de les obres i serveis.
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE
-MONT-RAL
 Alt Camp
 C.P, 43364
 

@@ -55,7 +55,6 @@ Que per Decret de Presidència de l’Organisme Autònom de Desenvolupament de l
 Que per Resolució de Presidència de l’Associació d’Iniciatives Rurals de Catalunya (ARCA), en data 05 de  maig de 2023, s’ha aprovat el present conveni de col·laboració en relació a la governança de l’espai test agrari. 
 
 ```
-Els signants del document s'indiquen a l'última pàgina
 ```
 
 <!-- pàgina 3 -->
@@ -73,7 +72,6 @@ Els signants del document s'indiquen a l'última pàgina
 Amb aquesta finalitat, les parts acorden la formalització del present conveni, de conformitat amb les següents: 
 
 ```
-Els signants del document s'indiquen a l'última pàgina
 ```
 
 <!-- pàgina 4 -->
@@ -113,7 +111,6 @@ Els signants del document s'indiquen a l'última pàgina
 - Lideratge formal de la governança compartida amb Concactiva. 
 
 ```
-Els signants del document s'indiquen a l'última pàgina
 ```
 
 <!-- pàgina 5 -->
@@ -155,7 +152,6 @@ Els signants del document s'indiquen a l'última pàgina
 - Servei de reempresa. 
 
 ```
-Els signants del document s'indiquen a l'última pàgina
 ```
 
 <!-- pàgina 6 -->
@@ -191,7 +187,6 @@ Els signants del document s'indiquen a l'última pàgina
 - Donar suport i assessorament a la posada en marxa i funcionament de l’espai test agrari. 
 
 ```
-Els signants del document s'indiquen a l'última pàgina
 ```
 
 <!-- pàgina 7 -->
@@ -212,7 +207,6 @@ L’Organisme Autònom de Desenvolupament de la Conca de Barberà (l’OAD), ass
 En qualsevol moment abans de la finalització del termini previst en l’apartat anterior, els signants del present conveni podran acordar unànimement la seva pròrroga per un període de fins a quatre anys addicionals o la seva extinció. 
 
 ```
-Els signants del document s'indiquen a l'última pàgina
 ```
 
 <!-- pàgina 8 -->
@@ -244,7 +238,6 @@ Si una de les entitats participants decideix donar-se de baixa del projecte ho h
 D'altra banda, perquè s’expulsi una de les entitats participants del present conveni, sota petició d'un o diversos membres, serà necessari l'acord d'almenys del 75% membres de la comissió de seguiment, per considerar que no està complint amb el seu rol i 
 
 ```
-Els signants del document s'indiquen a l'última pàgina
 ```
 
 <!-- pàgina 9 -->
@@ -284,7 +277,6 @@ Les funcions de la comissió de seguiment de l’espai test agrari són les seg�
 - Promoure una agricultura respectuosa amb el medi ambient, les persones i els productes resultants, com per exemple les tècniques usades en agricultura ecològica. 
 
 ```
-Els signants del document s'indiquen a l'última pàgina
 ```
 
 <!-- pàgina 10 -->
@@ -308,7 +300,6 @@ L’Organisme Autònom de Desenvolupament de la Conca de Barberà (l’OAD), per
 En compliment del que disposa el Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d'abril de 2016 (RGPD) s’informa que les dades personals recollides en aquest conveni seran tractades per les parts signants, i que les persones afectades podran exercir, en tot cas i davant d'aquests organismes, els drets d'accés, rectificació, supressió, portabilitat, oposició, limitació, a retirar el consentiment atorgat si escau, i a no 
 
 ```
-Els signants del document s'indiquen a l'última pàgina
 ```
 
 <!-- pàgina 11 -->
@@ -332,7 +323,6 @@ I en prova de conformitat amb el contingut d’aquest conveni, es signa el prese
 
 
 ```
-Els signants del document s'indiquen a l'última pàgina
 ```
 
 <!-- pàgina 12 -->
@@ -345,13 +335,11 @@ Els signants del document s'indiquen a l'última pàgina
 
 
 ```
-Els signants del document s'indiquen a l'última pàgina
 ```
 
 <!-- pàgina 13 -->
 
 ```
-Els signants del document s'indiquen a l'última pàgina
 ```
 
 <!-- pàgina 14 -->
@@ -360,37 +348,31 @@ Els signants del document s'indiquen a l'última pàgina
 
 
 ```
-Els signants del document s'indiquen a l'última pàgina
 ```
 
 <!-- pàgina 15 -->
 
 ```
-Els signants del document s'indiquen a l'última pàgina
 ```
 
 <!-- pàgina 16 -->
 
 ```
-Els signants del document s'indiquen a l'última pàgina
 ```
 
 <!-- pàgina 17 -->
 
 ```
-Els signants del document s'indiquen a l'última pàgina
 ```
 
 <!-- pàgina 18 -->
 
 ```
-Els signants del document s'indiquen a l'última pàgina
 ```
 
 <!-- pàgina 19 -->
 
 ```
-Els signants del document s'indiquen a l'última pàgina
 ```
 
 <!-- pàgina 20 -->

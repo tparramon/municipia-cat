@@ -60,7 +60,6 @@ Atès que l’Ajuntament de Vilaür en veu en la necessitat de reorganitzar els 
 
 (Alt Empordà) 
 
-Plaça Major, 5. C.P. 17483. Tel i fax: 972.794.575 
 
 Registre Civil, amb caràcter urgent, per tal de donar resposta a les demandes ciutadanes de serveis administratius. 
 
@@ -100,7 +99,6 @@ Legislació aplicable
 
 **AJUNTAMENT DE VILAÜR** (Alt Empordà) 
 
-Plaça Major, 5. C.P. 17483. Tel i fax: 972.794.575 
 
 1.- L’article 36.b de la Llei 7/85, de 2 d’abril, reguladora de les bases del règim local estableix com una de les competències de les diputacions l’assistència i la cooperació jurídica, econòmica i tècnica als municipis, especialment als de menor capacitat econòmica i de gestió. En tot cas, garantirà en els municipis de menys de  1.000 habitants la prestació dels serveis de secretaria i intervenció. 
 
@@ -140,7 +138,6 @@ L’Arquitecte  adscrit als Serveis Tècnics Municipals, Sr. Sallo, ha emès inf
 
 **AJUNTAMENT DE VILAÜR** (Alt Empordà) 
 
-Plaça Major, 5. C.P. 17483. Tel i fax: 972.794.575 
 
 Text refós de la llei municipal i de règim local de Catalunya. Articles 235 i concordants. 
 
@@ -182,7 +179,6 @@ Es proposa l’adopció del següent acord:
 
 (Alt Empordà) 
 
-Plaça Major, 5. C.P. 17483. Tel i fax: 972.794.575 
 
 Fixar en mensual la periodicitat de celebració de sessions ordinàries de l’Ajuntament en Ple. Es celebrarà sessió ordinària de l’Ajuntament en Ple el primer dilluns del mes.   L’hora de la seva celebració, amb caràcter habitual, serà a les 19.30 hores. 
 
@@ -212,7 +208,6 @@ Segon: Els efectes del nomenament són amb caràcter immediat, per tal de poder 
 
 **AJUNTAMENT DE VILAÜR** (Alt Empordà) 
 
-Plaça Major, 5. C.P. 17483. Tel i fax: 972.794.575 
 
 Tercer:  Notificar aquesta resolució al Departament de Justícia i a l’anterior Secretària. 
 

@@ -48,7 +48,6 @@ _SUSQUEDA   Junyl 2026_
 
 _Memòria Valorada de reparacio de danys Promotor:  Ajuntament de SUSQUEDA Joan Marquès i Palomeras: Arquitecte tècnic, Economista._ 
 
-_SUSQUEDA   Junyl 2026_ 
 
 3 / 13
 
@@ -82,7 +81,6 @@ Les fortes pluges ocorregudes aquella època varen malmetre considerablement a d
 
 _Memòria Valorada de reparacio de danys Promotor:  Ajuntament de SUSQUEDA Joan Marquès i Palomeras: Arquitecte tècnic, Economista._ 
 
-_SUSQUEDA   Junyl 2026_ 
 
 4 / 13
 
@@ -99,7 +97,6 @@ En general la intervenció al camí passa per treure el material caigut sobre el
 
 _Memòria Valorada de reparacio de danys Promotor:  Ajuntament de SUSQUEDA Joan Marquès i Palomeras: Arquitecte tècnic, Economista._ 
 
-_SUSQUEDA   Junyl 2026_ 
 
 5 / 13
 
@@ -120,7 +117,6 @@ _Susqueda, juny de 2026. Joan Marquès i Palomeras Josep Call s i Figuer s_
 
 _Memòria Valorada de reparacio de danys Promotor:  Ajuntament de SUSQUEDA Joan Marquès i Palomeras: Arquitecte tècnic, Economista._ 
 
-_SUSQUEDA   Junyl 2026_ 
 
 6 / 13
 
@@ -134,7 +130,6 @@ _SUSQUEDA   Junyl 2026_
 
 _Memòria Valorada de reparacio de danys Promotor:  Ajuntament de SUSQUEDA Joan Marquès i Palomeras: Arquitecte tècnic, Economista._ 
 
-_SUSQUEDA   Junyl 2026_ 
 
 7 / 13
 
@@ -178,7 +173,6 @@ _SUSQUEDA   Junyl 2026_
 
 _Memòria Valorada de reparacio de danys Promotor:  Ajuntament de SUSQUEDA Joan Marquès i Palomeras: Arquitecte tècnic, Economista._ 
 
-_SUSQUEDA   Junyl 2026_ 
 
 8 / 13
 
@@ -194,7 +188,6 @@ _Camí de Ca la Gallussa al mirador_
 
 _Memòria Valorada de reparacio de danys Promotor:  Ajuntament de SUSQUEDA Joan Marquès i Palomeras: Arquitecte tècnic, Economista._ 
 
-_SUSQUEDA   Junyl 2026_ 
 
 9 / 13
 
@@ -208,7 +201,6 @@ _Camí de Coll de Nafre a ca la Gallussa_
 
 _Memòria Valorada de reparacio de danys Promotor:  Ajuntament de SUSQUEDA Joan Marquès i Palomeras: Arquitecte tècnic, Economista._ 
 
-_SUSQUEDA   Junyl 2026_ 
 
 10 / 13
 
@@ -222,7 +214,6 @@ _Camí de la placeta a Sant Martí Sacalm_
 
 _Memòria Valorada de reparacio de danys Promotor:  Ajuntament de SUSQUEDA Joan Marquès i Palomeras: Arquitecte tècnic, Economista._ 
 
-_SUSQUEDA   Junyl 2026_ 
 
 11 / 13
 
@@ -233,7 +224,6 @@ _Del santuari del Coll a Sant Benet_
 
 _Memòria Valorada de reparacio de danys Promotor:  Ajuntament de SUSQUEDA Joan Marquès i Palomeras: Arquitecte tècnic, Economista._ 
 
-_SUSQUEDA   Junyl 2026_ 
 
 12 / 13
 
@@ -243,7 +233,6 @@ _SUSQUEDA   Junyl 2026_
 
 _Memòria Valorada de reparacio de danys Promotor:  Ajuntament de SUSQUEDA Joan Marquès i Palomeras: Arquitecte tècnic, Economista._ 
 
-_SUSQUEDA   Junyl 2026_ 
 
 13 / 13
 

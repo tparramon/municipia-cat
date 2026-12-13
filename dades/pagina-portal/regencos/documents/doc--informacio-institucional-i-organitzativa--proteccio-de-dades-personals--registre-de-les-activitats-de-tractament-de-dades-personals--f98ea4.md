@@ -63,7 +63,6 @@ Les categories de dades personals indicades a cada una de les activitats de trac
 
 <!-- pàgina 2 -->
 
-REFERÈNCIA 1330-000002-2018 
 
 DOCUMENT CERT_PLE 
 
@@ -118,11 +117,8 @@ Tractaments en qualitat de responsable
 
 <!-- pàgina 3 -->
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT CERT_PLE 
 
-SECRETARIA 
 
 ÒRGAN 
 
@@ -163,11 +159,8 @@ SIGNATURES 1.- ALBERT MIRAVET MASIP (AUT) (Secretari - Interventor), 28/12/2018 
 
 <!-- pàgina 4 -->
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT CERT_PLE 
 
-SECRETARIA 
 
 ÒRGAN 
 
@@ -195,11 +188,8 @@ SIGNATURES 1.- ALBERT MIRAVET MASIP (AUT) (Secretari - Interventor), 28/12/2018 
 
 <!-- pàgina 5 -->
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT CERT_PLE 
 
-SECRETARIA 
 
 ÒRGAN 
 
@@ -237,9 +227,7 @@ SIGNATURES 1.- ALBERT MIRAVET MASIP (AUT) (Secretari - Interventor), 28/12/2018 
 
 ÒRGAN SECRETARIA 
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT CERT_PLE 
 
 Codi Segur de Verificació: 82d40377-f3f9-4241-ab52-e958e2e117a1 Origen: Administració Identificador document original: ES_L01081000_2018_3913932 Data d'impressió: 10/06/2022 12:39:50 Pàgina 6 de 9 
 
@@ -267,11 +255,8 @@ contractual.
 
 <!-- pàgina 7 -->
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT CERT_PLE 
 
-SECRETARIA 
 
 ÒRGAN 
 
@@ -311,11 +296,8 @@ SIGNATURES 1.- ALBERT MIRAVET MASIP (AUT) (Secretari - Interventor), 28/12/2018 
 
 <!-- pàgina 8 -->
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT CERT_PLE 
 
-SECRETARIA 
 
 ÒRGAN 
 
@@ -344,9 +326,7 @@ SIGNATURES 1.- ALBERT MIRAVET MASIP (AUT) (Secretari - Interventor), 28/12/2018 
 
 ÒRGAN SECRETARIA 
 
-REFERÈNCIA 1330-000002-2018 
 
-DOCUMENT CERT_PLE 
 
 Codi Segur de Verificació: 82d40377-f3f9-4241-ab52-e958e2e117a1 Origen: Administració Identificador document original: ES_L01081000_2018_3913932 Data d'impressió: 10/06/2022 12:39:50 Pàgina 9 de 9 
 

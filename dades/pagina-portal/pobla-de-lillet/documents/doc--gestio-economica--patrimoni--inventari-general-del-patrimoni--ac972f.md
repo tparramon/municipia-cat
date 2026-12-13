@@ -52,7 +52,6 @@ Data obtenció 19/10/2026 18:21 Pàg. 1
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 2 
 
 **LLIBRE** 
 
@@ -85,7 +84,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 2
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 3 
 
 **LLIBRE** 
 
@@ -120,7 +118,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 3
 
 Data obtenció 
 
-Data obtenció 19/10/2026 18:22 Pàg. 4 
 
 **LLIBRE** 
 
@@ -151,7 +148,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 4
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 5 
 
 **LLIBRE** 
 
@@ -183,7 +179,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 5
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 6 
 
 **LLIBRE** 
 
@@ -215,7 +210,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 6
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 7 
 
 **LLIBRE** 
 
@@ -247,7 +241,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 7
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 8 
 
 **LLIBRE** 
 
@@ -316,7 +309,6 @@ Pàg. 9
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 10 
 
 **LLIBRE** 
 
@@ -350,7 +342,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 10
 
 # **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 11 
 
 |**A**<br>**LLIBRE**||**LIBRO A: BIENES, DERE**|**CHOS Y OBLIGACIONES DEL**|**ENTE LOCAL**|||||||
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -365,7 +356,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 11
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 12 
 
 **LLIBRE** 
 
@@ -497,7 +487,6 @@ Pàg. 15
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 16 
 
 |**LLIBRE**|**A**<br>|**LIBRO A: BIENES, DE**|**RECHOS Y OB**|**LIGACIONES DEL E**|**NTE LOCAL**|||||||
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -523,7 +512,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 16
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 17 
 
 **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -553,7 +541,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 17
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 18 
 
 **LLIBRE** 
 
@@ -585,7 +572,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 18
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 19 
 
 **LLIBRE** 
 
@@ -617,7 +603,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 19
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 20 
 
 **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -646,7 +631,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 20
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 21 
 
 **LLIBRE** 
 
@@ -676,7 +660,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 21
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 22 
 
 **LLIBRE** 
 
@@ -707,7 +690,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 22
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 23 
 
 **LLIBRE** 
 
@@ -737,7 +719,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 23
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 24 
 
 **LLIBRE** 
 
@@ -768,7 +749,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 24
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 25 
 
 **LLIBRE** 
 
@@ -801,7 +781,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 25
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 26 
 
 **LLIBRE** 
 
@@ -836,7 +815,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 26
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 27 
 
 **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -863,7 +841,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 27
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 28 
 
 **LLIBRE** 
 
@@ -898,7 +875,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 28
 
 Data obtenció 
 
-Data obtenció 19/10/2026 18:22 Pàg. 29 
 
 **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -929,7 +905,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 29
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 30 
 
 |**LLIBRE**|**A**<br>|**LIBRO A: BIENES, DER**|**ECHOS Y OB**|**LIGACIONES DEL E**|**NTE LOCAL**|||||||
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -946,7 +921,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 30
 
 # **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 31 
 
 |**A**<br>**LLIBRE**||**LIBRO A: BIENES, DER**|**ECHOS Y OB**|**LIGACIONES DEL E**|**NTE LOCAL**|||||||
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1154,7 +1128,6 @@ Pàg.
 
 Data obtenció 
 
-Data obtenció 19/10/2026 18:22 Pàg. 37 
 
 **LLIBRE** 
 
@@ -1230,7 +1203,6 @@ Pàg.
 
 Data obtenció 
 
-Data obtenció 19/10/2026 18:22 Pàg. 39 
 
 **LLIBRE** 
 
@@ -1303,7 +1275,6 @@ Pàg.
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 41 
 
 **LLIBRE** 
 
@@ -1452,7 +1423,6 @@ Pàg.
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 45 
 
 **LLIBRE** 
 
@@ -1525,7 +1495,6 @@ Pàg.
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 47 
 
 **LLIBRE** 
 
@@ -1594,7 +1563,6 @@ Pàg.
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 49 
 
 **LLIBRE** 
 
@@ -1700,7 +1668,6 @@ Pàg. 51
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 52 
 
 **LLIBRE** 
 
@@ -1880,7 +1847,6 @@ Pàg.
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 57 
 
 **LLIBRE** 
 
@@ -1955,7 +1921,6 @@ Pàg.
 
 Data obtenció 
 
-Data obtenció 19/10/2026 18:22 Pàg. 59 
 
 ## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -1989,7 +1954,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 59
 
 Data obtenció 
 
-Data obtenció 19/10/2026 18:22 Pàg. 60 
 
 ## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -2021,7 +1985,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 60
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 61 
 
 ## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -2053,7 +2016,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 61
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 62 
 
 Pàg. 
 
@@ -2086,7 +2048,6 @@ Pàg.
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 63 
 
 ## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -2118,7 +2079,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 63
 
 # **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 64 
 
 |**LLIBRE**|**A**||**LIBRO A: BIENES, DERECHOS Y OB**|**LIGACIONES DEL**|**ENTE LOCAL**|||||||
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -2136,7 +2096,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 64
 
 # **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 65 
 
 |**A**<br>**LLIBRE**||**LIBRO A: BIENES, D**|**ERECHOS Y OBLIGACIONES DEL**|**ENTE LOCAL**|||||||
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -2155,7 +2114,6 @@ Data obtenció 19/10/2026 18:22 Pàg. 65
 
 **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
 
-Data obtenció 19/10/2026 18:22 Pàg. 66 
 
 **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 

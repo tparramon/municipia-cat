@@ -57,7 +57,6 @@ Pàgina 1 de 13
 
 <!-- pàgina 2 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 8. Informes d’alcaldia. 
 
@@ -100,11 +99,9 @@ Per unanimitat és aprovada l’acta del ple de ordinari de data 28 de setembre 
 |141|29/10/2020|Aprovaciónòmines Octubre|
 
 
-Pàgina 2 de 13
 
 <!-- pàgina 3 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 |142|02/11/2020|Aprovació relació factures 20-20|
 |---|---|---|
@@ -149,11 +146,9 @@ Aquest punt té caràcter informatiu. En conseqüència, no està subjecte a vot
 
 ## **ANTECEDENTS** 
 
-Pàgina 3 de 13
 
 <!-- pàgina 4 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 Mitjançant decret d’alcaldia núm. 155/2020 de data 24 de novembre de 2020  es va acordar elaborar el pressupost de l’ens local per l’any 2021 de conformitat amb la normativa vigent per aquest any 2021. 
 
@@ -192,11 +187,9 @@ Per tot això, es **PROPOSA** l’aprovació de l’acord següent:
 |---|---|
 
 
-Pàgina 4 de 13
 
 <!-- pàgina 5 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 |**DESPESES**|||
 |---|---|---|
@@ -232,11 +225,9 @@ Indicar que d’acord a la  Nota informativa sobre la suspensió de les regles f
 
 **QUART.** - Aprovar la plantilla d’inversions que es detalla al corresponent annex. 
 
-Pàgina 5 de 13
 
 <!-- pàgina 6 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 **CINQUÈ** .- Exposar el pressupost al públic mitjançant la inserció de l’anunci al Butlletí Oficial de la Província i al tauler d’anuncis de la corporació durant el termini de quinze dies hàbils, durant el qual els interessats podran presentar reclamacions. 
 
@@ -254,11 +245,9 @@ En la clàusula quarta del conveni es preveu que: La vigència d’aquest conven
 
 Per decisió del Departament de Treball, Afers Socials i Famílies, el contracte programa 20162019 es va prorrogar una anualitat, mentre no se signés el nou contracte programa quadriennal, i, aquest, finalitzarà la seva vigència el proper dia 31 de desembre de 2020. 
 
-Pàgina 6 de 13
 
 <!-- pàgina 7 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 Vista la voluntat de les parts signants del conveni de donar continuïtat als serveis que s’estan prestant als ciutadans del municipi de Ciutadilla durant l’anualitat 2020, en la forma i la duració prevista al contracte programa proposat per la Generalitat de Catalunya. 
 
@@ -284,11 +273,9 @@ Aquest punt es retira de l’ordre del dia.
 
 **7. APROVACIÓ SI ESCAU, DE L’ADHESIÓ A L’ASSOCIACIÓ DE MICROPOBLES DE CATALUNYA.** 
 
-Pàgina 7 de 13
 
 <!-- pàgina 8 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 L’Associació de Micropobles de Catalunya (AMC) es defineix com a una entitat sense afany de lucre que aplega inicialment als municipis catalans amb una població igual o inferior als 500 habitants, i que lliurament s’hi vulguin adherir. 
 
@@ -322,11 +309,9 @@ El Sr. Alcalde informe sobre les obres que s’han dut a terme al portal del gel
 
 El Reial Decret 2568/1986, de 28 de novembre, pel que s’aprova el Reglament d’Organització, Funcionament i Règim Jurídic de les Entitats Locals, en el seu article 91.4 estableix que “en les sessions ordinàries, conclòs l'examen dels assumptes inclosos en l'ordre del dia i abans de passar al torn de precs i preguntes, el President 
 
-Pàgina 8 de 13
 
 <!-- pàgina 9 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 preguntarà si algun grup polític desitja sotmetre a la consideració del Ple per raons d'urgència, algun assumpte no comprès en l'Ordre del dia que acompanyava a la convocatòria i que no tingui cabuda en el punt de precs i preguntes”. 
 
@@ -348,11 +333,9 @@ Considerant convenient la delegació d'aquestes funcions a la Diputació de Llei
 
 1) Les facultats de recaptació, en període  executiu, tant de deutes per rebut o per liquidació d'ingrés directe i, si de cas, autoliquidacions, corresponents als Tributs i/o 
 
-Pàgina 9 de 13
 
 <!-- pàgina 10 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 Preus Públics que s'esmenten en l’apartat primer del present acord, que comprèn quantes actuacions conté la gestió recaptatòria d'acord a la legislació aplicable i, si de cas, les següents: 
 
@@ -404,11 +387,9 @@ Atès que l’ens local solament delega la recaptació en període executiu, res
 
 1) L'Ajuntament delegant s'obliga a utilitzar com a únic òrgan de recaptació en executiva, a partir d'aquesta data, la Diputació de Lleida pels conceptes a recaptar objecte d'aquest acord de delegació. 
 
-Pàgina 10 de 13
 
 <!-- pàgina 11 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 2) Per a l'exercici de les facultats delegades, la Diputació de Lleida s’atendrà  a l'Ordenament Local i a la legislació aplicable conforme a l'establert en la Llei reguladora de les Hisendes Locals, així com a la normativa que en matèria de gestió i recaptació tributàries pugui dictar la Diputació  Provincial en ús de la seva potestat reglamentària  prevista en l'article 106.2 de la Llei de Bases de Règim Local. 
 
@@ -439,11 +420,9 @@ Les quantitats a què donin lloc aquestes compensacions econòmiques seran retin
 
 En els mesos d’abril, juliol i octubre es realitzarà una entrega a compte corresponent al 85% de la recaptació en procediment executiu del trimestre anterior. 
 
-Pàgina 11 de 13
 
 <!-- pàgina 12 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 6) La Diputació de Lleida durant el mes de març de cada exercici facilitarà a l’Ajuntament el compte de recaptació, integrat per la següent documentació: 
 
@@ -475,11 +454,9 @@ g) Fotocòpia íntegra de l’expedient en deutes derivats de contribucions espe
 
 Una vegada acceptada per la Diputació de Lleida, la present delegació entrarà en vigor a partir del dia següent a la publicació de l’acord d’acceptació de la delegació al Butlletí Oficial corresponent, restant tàcitament prorrogada, per períodes de cinc anys, en cas que cap de les parts manifesti expressament la seva voluntat en contra, comunicant-ho 
 
-Pàgina 12 de 13
 
 <!-- pàgina 13 -->
 
-Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
 
 a l' altre amb una antelació no inferior als sis mesos de la seva finalització o a la de qualsevol dels períodes de pròrroga. 
 
@@ -497,4 +474,3 @@ I no havent-hi  mes assumptes a tractar, el senyor alcalde dóna per acabada la 
 
 Vist i plau La Secretària, L’Alcalde-President, Ingrid Firmado Magrí Bosch - DNI digitalmente por Ingrid Magrí Bosch - DNI 47698471J Òscar Martínez Firmado digitalmente por Òscar Martínez 47698471J (SIG) Fecha: 2021.02.15 Agustí - DNI Agustí - DNI 78084759N (SIG) (SIG) 12:52:28 +01'00' 78084759N (SIG) Fecha: 2021.03.08 12:57:01 +01'00' Ingrid Magrí Bosch Òscar Martínez i Agustí 
 
-Pàgina 13 de 13

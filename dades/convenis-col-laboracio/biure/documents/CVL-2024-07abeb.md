@@ -73,9 +73,7 @@ C. Nou, 48 - 17600 FIGUERES - T. 912 50 30 88 - consellmaltemporda.cat vvvvyv,al
 
 <!-- pàgina 2 -->
 
-É
 
-b
 
 4
 44
@@ -129,13 +127,10 @@ bombers.
 policia, es realitzin fora de l'horari de la recollida normal, és a dir: de dilluns a
 divendres de 18h a 01h, dissabtes a partir de les 13h i festius.
 
-C. Nou, 48 - 17600 FIGUERES - T. 912 50 30 88 - consellmaltemporda.cat vvvvyv,altemporda.org
 
 <!-- pàgina 3 -->
 
-É
 
-b
 
 4
 44
@@ -182,13 +177,10 @@ El servei es realitzarà a petició de l'ajuntament o l'agent de l'autoritat del
 adherit o bé de qualsevol particular Situat dins el terme municipal del municipi que
 signa el conveni. En aquest darrer cas, caldrà que el personal que realitzi la
 
-C. Nou, 48 - 17600 FIGUERES - T. 912 50 30 88 - consellmaltemporda.cat vvvvyv,altemporda.org
 
 <!-- pàgina 4 -->
 
-É
 
-b
 
 4
 44
@@ -237,13 +229,10 @@ Els vehicles destinats al servei de recollida d'animals han de ser adients per a
 poder desenvolupar la tasca amb les majors garanties possibles, aixi com poder
 garantir les millors condicions durant el transport dels animals recollits.
 
-C. Nou, 48 - 17600 FIGUERES - T. 912 50 30 88 - consellmaltemporda.cat vvvvyv,altemporda.org
 
 <!-- pàgina 5 -->
 
-É
 
-b
 
 4
 44
@@ -290,7 +279,6 @@ conviuen en un espai públic on satisfan les seves necessitats de temtorialitat,
 reproducció 1 alimentació. Aquestes colònies poden causar problemes de salut
 pública i afectar la fauna silvestre.
 
-C. Nou, 48 - 17600 FIGUERES - T. 912 50 30 88 - consellmaltemporda.cat vvvvyv,altemporda.org
 
 <!-- pàgina 6 -->
 
@@ -338,13 +326,10 @@ capturats, traslladats al centre d'acollida 1 posats en adopció.
 L'entitat farà un seguiment continuat anual per a aconseguir una gestió
 adient de la colònia.
 
-C. Nou, 48 - 17600 FIGUERES - T. 912 50 30 88 - consellmaltemporda.cat vvvvyv,altemporda.org
 
 <!-- pàgina 7 -->
 
-É
 
-b
 
 4
 44
@@ -392,11 +377,9 @@ específica emesa per l'ajuntament o l'ens en qui delegui la competència.
 
 L'interessat en la llicència pot:
 
-C. Nou, 48 - 17600 FIGUERES - T. 912 50 30 88 - consellmaltemporda.cat vvvvyv,altemporda.org
 
 <!-- pàgina 8 -->
 
-É
 
 FI
 F. Bi CONSELL COMARCAL
@@ -411,4 +394,3 @@ medi ambient) per a tramitar la llicència.
 En ambdós casos l'interessat haurà d'adjuntar a la sol-licitud el certificat de
 registre de l'animal a l'ANICOM corresponent al municipi que Signa aquest conveni.
 
-C. Nou, 48 - 17600 FIGUERES - T. 912 50 30 88 - consellmaltemporda.cat vvvvyv,altemporda.org

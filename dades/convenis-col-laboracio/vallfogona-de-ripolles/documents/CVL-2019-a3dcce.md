@@ -75,7 +75,6 @@ Eudald Ficas Mitjavila (10/04/2014 10:283
 <!-- pàgina 2 -->
 
 xv Consell Comarcal
-ni ii del Ripollès
 
 V. Que per tal de fer extensius aquests criteris i condicions de col-laboració als ajuntaments que formen part
 de l'àmbit territorial d'actuació del Consell Comarcal del Ripollès, i d'acord amb l'article 87.2 de l'Estatut
@@ -125,7 +124,6 @@ Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 7
 <!-- pàgina 3 -->
 
 Consell Comarcal
-ni ii del Ripollès
 
 Cinquè. Publicitat
 
@@ -164,13 +162,10 @@ Novè. Litigis
 Per a la solució de qualsevol questió litigiosa derivada del present acord de naturalesa administrativa, les
 parts se sotmeten a la jurisdicció contenciosa-administrativa.
 
-Consell Comarcal del Ripollès : NIF: P67/00004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 70 26 54 : ccripollesQripolles.cat
 
 <!-- pàgina 4 -->
 
 Consell Comarcal
-ni ii del Ripollès
 
 l com a prova de conformitat, les parts signen per duplicat exemplar i a un sol efecte en el lloc i la data que
 s'esmenten a l'encapçalament.
@@ -181,5 +176,3 @@ Eudald Picas i Mitjavila M. Carme Freixa i Bosch
 Assistit per la secretària accidental del CCR Assistit pel secretària municipal
 Marta Arxé i Llagostera Míriam Garea i Gil
 
-Consell Comarcal del Ripollès : NIF: P67/00004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 70 26 54 : ccripollesQripolles.cat

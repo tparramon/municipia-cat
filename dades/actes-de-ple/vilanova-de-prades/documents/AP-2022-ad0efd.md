@@ -85,7 +85,6 @@ Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Artur
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -120,7 +119,6 @@ El director facultatiu de l’obra ha considerat necessària una modificació de
 - La inclusió de preus nous, fixats contradictòriament, que suposen un increment del preu global del contracte i afecten unitats d’obra que en el seu conjunt excedeix el 3 % del pressupost primitiu. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -161,7 +159,6 @@ Pel que fa a la contractació, l’article 242 LCSP preveu un règim similar:
 L’òrgan de contractació és el Ple. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -196,7 +193,6 @@ No obstant, el segon paràgraf de l'esmentat article preveu que es podran fixar 
 En aquest cas, en les que es volen potenciar els valors gastronòmics, culturals i paisatgístics de la zona, hi ha un evident interès públic que justifica que l'ingrés sigui menor a la despesa. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -243,7 +239,6 @@ S’ha iniciat l’expedient d’aprovació del pressupost adjuntant-se la segü
 1.  Previsions d’ingressos i despeses 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -294,7 +289,6 @@ d) Annex de les inversions a realitzar en l'exercici.
 e) Annex de beneficis fiscals en tributs locals 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -329,7 +323,6 @@ També estableix que el pressupost entrarà en vigor a l’exercici corresponent
 Finalment, disposa que si a l’iniciar-se l’exercici econòmic no hagués entrat en vigor el pressupost corresponent es considerarà prorrogat el de l’exercici anterior. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -362,7 +355,6 @@ L’Annex de personal forma part del Pressupost de la Corporació local en compl
 #### **En conseqüència, S'ACORDA:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -405,7 +397,6 @@ Enllumenat públic
 Cementiri 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -452,7 +443,6 @@ S’emet el present informe de conformitat amb l’establert a l’art. 172 del 
 - Resolució de 23 de juny de 2015 de la Secretaria General de Coordinació Autonómica i Local, per la que s’especifiquen els elements inclosos en els annexos de l’Ordre HAP /2075/2014. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -487,7 +477,6 @@ S’annexa al present informe l’estudi de costos desglossats de conformitat a 
 - a.  Als serveis de prestació obligatòria esmentats en els articles 26.1 i 36 de la Llei 7/1985, de 2 d’abril. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -528,7 +517,6 @@ Annex 1 Serveis de prestació obligatòria per als municipis
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -558,7 +546,6 @@ Annex 2 Serveis corresponents a competències pròpies dels municipis
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -588,7 +575,6 @@ S'en dona compte
 #### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -626,7 +612,6 @@ Afegeix que aquest informe inlourà un anàlisi dels temps mitjos d'inscripció 
 #### **En conseqüència, S'ACORDA:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -664,7 +649,6 @@ Llei orgànica 2/2012 de 27 d’abril i RD 635/2014.
 #### **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -699,7 +683,6 @@ El PACF inclourà totes aquelles actuacions que derivin d'una obligació i aquel
 3. L’article 32.1.d del RCIL determina que amb caràcter obligatori es realitzaran les actuacions de control permanent previstes en les normes pressupostàries i reguladores de la gestió 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -732,7 +715,6 @@ Es deixa sobre la taula, ja que està incorporat a l'expedient d'aprovació del 
 Relació de llocs de treball 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -750,7 +732,6 @@ Columna ID/NF: Codi identificació del lloc de treball Columna GP: Grups/subgrup
 Columna NC (Nivell de català): C1 (Nivell suficiència)-B2 (Nivell intermedi)-A2 (Nivell Bàsic) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -792,7 +773,6 @@ Que vençuts els terminis asssenyalats s'iniciarà el període executiu per a la
 I, perquè així consti amb l'advertència dels termes que resultin de l'aprovació de l'acta corresponent, signo aquest certificat. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -825,7 +805,6 @@ Les administracions públiques poden subscriure convenis amb subjectes de dret p
 El contingut dels convenis interadministratius, està regulat als articles 49 LRJSP i 110 de la llei 26/2010. D’acord amb aquests, els convenis han de contenir els següents aspectes: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -876,7 +855,6 @@ En l’àmbit de la via pública i els serveis urbans:
 - Assessorament i emissió d’informes tècnics relatius a la gestió, millora i/o l’ampliació de les xarxes de serveis municipals de sanejament, abastament d’aigua potable, enllumenat públic, entre d’altres. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -913,7 +891,6 @@ TERCER.- El conveni s’haurà de publicar en el Butlletí Oficial de la Provín
 QUART: Autoritzar a l’Alcaldia o Regidor en qui delegui, a la signatura de tots els documents necessaris per a l’execució d’aquest acord. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -946,7 +923,6 @@ El règim jurídic dels convenis interadministratius està regulat als articles 
 Per tenir la naturalesa de convenis, han de comportar la formalització de compromisos concrets y exigibles. En altre cas, tenen la condició de protocols. En aquest cas, el conveni preveu obligacions per a totes les parts signants, descrites bàsicament a la clàusula segona i tercera del conveni. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -995,7 +971,6 @@ El Consell Comarcal s’obliga a realitzar el servei d’assistència informàti
 - Manteniment de la seu electrònica i portal de transparència. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1032,7 +1007,6 @@ QUART: Autoritzar a l’Alcaldia o Regidor en qui delegui, a la signatura de tot
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1047,7 +1021,6 @@ I no havent-hi més assumptes a tractar s'aixeca la sessió a un quart i cinc mi
 Secretari Interventor Alcalde Joan Anton Font Monclús Artur Miró Palau 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 23/12/2022 a les 20:54:15 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1092,7 +1065,6 @@ Afegeix que aquest informe inclourà un anàlisi dels temps mitjos d’inscripci
 1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1137,7 +1109,6 @@ ANNEX 1_Informe d’auditoria de factures
 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1176,7 +1147,6 @@ En primer lloc s’analitzen el tipus de factures que es reben al registre de fa
 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1221,7 +1191,6 @@ La Base 42 de les Bases d’execució del pressupost estableix que s’exclouen 
 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1271,7 +1240,6 @@ Verificar que totes les factures electròniques del llistat de l’eFACT es trob
 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1322,7 +1290,6 @@ Les factures seleccionades són següents:
 6 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1374,7 +1341,6 @@ Ajuntament de Vilanova de Prades
 7 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1421,7 +1387,6 @@ A partir de les consultes realitzades s’obté la següent informació:
 8 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1473,7 +1438,6 @@ Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i 
 9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1517,7 +1481,6 @@ Les conclusions obtingudes són les següents:
 10 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1549,7 +1512,6 @@ A partir de la **mostra seleccionada** s’ha accedit al registre comptable de f
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 230202/12/2022 a les 20:543232:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:075 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1588,7 +1550,6 @@ A partir del llistat **de totes les factures** del registre comptable de facture
 12 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1629,7 +1590,6 @@ De la mostra analitza el cost total de cada línia és igual a la suma del cost 
 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1674,7 +1634,6 @@ De la mostra analitzada el codi de moneda en què s’ha emès la factura és v�
 14 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1719,7 +1678,6 @@ Comprovar que el "total factura" sigui igual al "total import brut abans d'impos
 15 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1762,7 +1720,6 @@ Per al creuament de dades s’han consultat les dates que consten en el servei �
 16 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1801,7 +1758,6 @@ _2. Elaboraran un informe trimestral amb la relació de les factures pel que fa 
 17 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1842,7 +1798,6 @@ Mitjançant l'examen de documentació existent o mitjançant entrevistes al pers
 18 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```
 
@@ -1865,6 +1820,5 @@ Es verifica que:
 19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Joan Anton Font Monclús - DNI ** (SIG) el dia 2302/12/2022 a les 20:5432:165 i Arturo Miró Palau - DNI ** (SIG) el dia 23/12/2022 a les 20:58:07
 ```

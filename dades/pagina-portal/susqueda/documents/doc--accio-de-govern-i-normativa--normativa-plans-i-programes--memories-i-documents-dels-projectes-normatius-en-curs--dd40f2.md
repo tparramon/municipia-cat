@@ -59,7 +59,6 @@ Amb caràcter general regiran les normes de circulació i prohibicions següents
 
 **Vigència:** 21/10/2021 **Última modificació:** 
 
-Pàgina **2** de **6** 
 
 
    - 4) Pels vials forestals d’accés a zones on es realitzin aprofitaments forestals, degudament senyalitzats, excepte per a l’execució d’accions relacionades amb aquestes activitats. 
@@ -110,7 +109,6 @@ Als efectes del present Reglament, l’Ajuntament de Susqueda autoritzarà els v
 
 **Vigència:** 21/10/2021 **Última modificació:** 
 
-Pàgina **3** de **6** 
 
 
 - f) També es podran fer autoritzacions als establiments turístics de conformitat amb l’article 6. 
@@ -147,7 +145,6 @@ El mal ús de l'autorització i l'aplicació mòbil suposarà la imposició d'un
 
 **Vigència:** 21/10/2021 **Última modificació:** 
 
-Pàgina **4** de **6** 
 
 
 # **Article 9.- INSTAL·LACIÓ DE CADENATS** 
@@ -240,7 +237,6 @@ a.9) Circular per les vies esmentades a l'apartat h) en l'època i en zones d'al
 **Vigència:** 21/10/2021 **Última modificació:** 
 
 
-Pàgina **6** de **6** 
 
 # **Article 12.- REGIM SANCIONADOR** 
 

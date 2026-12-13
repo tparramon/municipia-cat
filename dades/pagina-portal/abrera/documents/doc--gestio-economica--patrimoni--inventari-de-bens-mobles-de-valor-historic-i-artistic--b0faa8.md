@@ -51,7 +51,6 @@ Data obtenció 03/07/2025 Pàg. 1
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 Data obtenció 03/07/2025 Pàg. 2 
 
@@ -85,7 +84,6 @@ Data obtenció 03/07/2025 Pàg. 2
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 
 
 Data obtenció 03/07/2025 12:43 Pàg. 3 
 
@@ -119,7 +117,6 @@ Data obtenció 03/07/2025 12:43 Pàg. 3
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 03/07/2025 12:43 Pàg. 4 
 
 ## **LLIBRE** 
 
@@ -139,7 +136,6 @@ Data obtenció 03/07/2025 12:43 Pàg. 4
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 03/07/2025 12:43 Pàg. 5 
 
 **LLIBRE** 
 

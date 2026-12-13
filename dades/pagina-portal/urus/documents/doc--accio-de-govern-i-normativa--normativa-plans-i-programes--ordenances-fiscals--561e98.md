@@ -47,9 +47,7 @@ d’ **URÚS**
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 #### **Article 1.- Fonament i naturalesa.** 
 
@@ -85,9 +83,7 @@ En ús de les facultats concedides pels articles 133.2 i 142 de la Constitució 
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 2. Seran responsables subsidiaris els administradors de les societats i els síndics, interventors o liquidadors de fallides, concursos, societats i entitats en general, amb els supòsits i amb l’abast que assenyala l’articlet 40 de la Llei General Tributària. 
 
@@ -119,9 +115,7 @@ b) Des que tingui lloc l'efectiva escomesa de la xarxa de clavegueram municipal.
 
 ### A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 #### **Article 8.- Declaració, liquidació i ingrés.** 
 

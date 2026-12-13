@@ -38,7 +38,6 @@ _Ajuntament Alfara de Carles_
 
 <!-- pàgina 2 -->
 
-_Ajuntament Alfara de Carles_ 
 
 
 |**CONVENI NÚM.**|**3**||
@@ -60,7 +59,6 @@ _Ajuntament Alfara de Carles_
 
 <!-- pàgina 3 -->
 
-_Ajuntament Alfara de Carles_ 
 
 
 |**CONVENI NÚM.**|**5**|||
@@ -87,7 +85,6 @@ _Ajuntament Alfara de Carles_
 
 <!-- pàgina 4 -->
 
-_Ajuntament Alfara de Carles_ 
 
 
 |**CONVENI NÚM.**|**7**||
@@ -113,7 +110,6 @@ _Ajuntament Alfara de Carles_
 
 <!-- pàgina 5 -->
 
-_Ajuntament Alfara de Carles_ 
 
 
 |**CONVENI NÚM.**|**9**||

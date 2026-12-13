@@ -51,7 +51,6 @@ Marc Puig Bosch
 
 <!-- pàgina 2 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 71/2026 De 09 de juliol de 2026</mark>** 
@@ -84,7 +83,6 @@ Vist el qual,
 
 <!-- pàgina 3 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 Àrea d’Hisenda Intervenció 
@@ -125,7 +123,6 @@ I vist l’informe favorable de la Intervenció de Fons.
 
 <!-- pàgina 4 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **SEGON.- QUE** per part de la dependència d’Intervenció de Fons es procedeixi a la pràctica dels assentaments necessaris per a l’execució del present decret”. 
@@ -134,7 +131,6 @@ Les Planes d’Hostoles, en data de la signatura electrònica.
 
 <!-- pàgina 5 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 ## **<mark>DECRET D’ALCALDIA 73/2026 de 15 de juliol de 2026</mark>** 
@@ -171,7 +167,6 @@ Atès el que disposa la Llei 38/2003 General de Subvencions, el Reial Decret 887
 
 <!-- pàgina 6 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 74/2026 De 15 de juliol de 2026</mark>** 
@@ -205,7 +200,6 @@ Vist l’expedient  i la documentació que inclou, es proposa al Ple de la Corpo
 
 <!-- pàgina 7 -->
 
-DOCUMENT ANONIMITZAT 
 
 **Tercer.-** Aprovar l’expedient de crèdit extraordinari que cal finançar mitjançant la nova subvenció de Diputació de Girona. 
 
@@ -215,7 +209,6 @@ Les Planes d’Hostoles, document datat i signat electrònicament
 
 <!-- pàgina 8 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 75/2026 De 15 de juliol de 2026</mark>** 
@@ -244,7 +237,6 @@ Quart.- L'edifici està constituït en règim de propietat horitzontal i, durant
 
 <!-- pàgina 9 -->
 
-DOCUMENT ANONIMITZAT 
 
 **Primer.** Donar-se per assabentat de l'Acta d'Inspecció emesa pel Servei de Disciplina Urbanística del Consell Comarcal de la Garrotxa. 
 
@@ -270,7 +262,6 @@ tot això sota la direcció tècnica que, si escau, sigui legalment exigible.
 
 <!-- pàgina 10 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 76/2026 De 15 de juliol de 2026</mark>** 
@@ -311,11 +302,9 @@ la següent
 
 <!-- pàgina 11 -->
 
-DOCUMENT ANONIMITZAT
 
 <!-- pàgina 12 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 77/2026 de 17 de juliol de 2026</mark>** 
@@ -336,7 +325,6 @@ Vist la entrada amb número de [DADES PROTEGIDES] mitjançant la qual l’empres
 
 <!-- pàgina 13 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 78/2026 de 21 de juliol de 2026</mark>** 
@@ -371,7 +359,6 @@ Dins del marc del règim de la gestió i liquidació de les taxes, l’article 2
 
 <!-- pàgina 14 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 Seguint aquest règim general regulador, l’article 12 de la Llei 5/2002, de 4 d’abril, reguladora dels butlletins oficials de la província, en regular els convenis de col·laboració estableix que les ordenances reguladores de les taxes per la inserció d’anuncis en el _Butlletí Oficial de la Província_ (BOP) podran preveure la possibilitat de subscriure convenis de col·laboració entre administracions, mitjançant els quals s’acordin sistemes específics per realitzar la liquidació i el pagament global de les taxes per la publicació de textos i que, amb la mateixa finalitat, es podran subscriure convenis per al pagament de les taxes corresponents a la publicació d’anuncis particulars, en els termes que fixin les corresponents ordenances. 
@@ -394,7 +381,6 @@ L’Ajuntament de les Planes d’Hostoles haurà de fer efectiu a favor de la Di
 
 <!-- pàgina 15 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 L’Ajuntament de les Planes d’Hostoles, cada vegada que tramiti un anunci de pagament, haurà d’adjuntar-hi, obligatòriament, el document d'autoliquidació de la taxa que es troba al web <u>https://ddgi.cat/bop</u> . 
@@ -431,7 +417,6 @@ En el cas que l’import de la liquidació sigui superior a l’import del pagam
 
 <!-- pàgina 16 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 En el cas que l’import de la liquidació sigui inferior a l’import del pagament a compte, la diferència s’aplicarà al pagament a compte de l’exercici següent (durant la vigència del conveni). 
@@ -471,7 +456,6 @@ I en prova de conformitat amb el contingut d’aquest conveni, les parts el sign
 
 <!-- pàgina 17 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 79/2026 de 23 de juliol de 2026</mark>** 
@@ -498,7 +482,6 @@ Davant de les necessitats de l’Ajuntament de les Planes d’Hostoles, es plant
 
 <!-- pàgina 18 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 en el Projecte: **“Redistribució interior per la construcció de serveis higiènics per a professorat i aules d'infantil** ”, redactat pels tècnics del Consell Comarcal de la Garrotxa. 
@@ -527,7 +510,6 @@ en el Projecte: **“Redistribució interior per la construcció de serveis higi
 
 <!-- pàgina 19 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 |**DECRET D’ALCALDIA**<br>**80/2026**|
@@ -563,7 +545,6 @@ Per tot això,
 
 <!-- pàgina 20 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **Segon.** Presentar aquestes al·legacions davant el Departament de Territori, Habitatge i Transició Ecològica dins del termini establert en el tràmit d'informació pública del PLATER. 
@@ -596,7 +577,6 @@ Aquest Ajuntament ha comprovat que les zones prioritàries afecten:
 
 <!-- pàgina 21 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 cases rurals de Les Planes d’Hostoles publicat el 22/02/2010 i modificacions posteriors, tot consultable al Registre de planejament urbanístic de Catalunya. 
@@ -619,7 +599,6 @@ Atesa la complicada tipologia i caracterització gràfica de les afectacions des
 
 <!-- pàgina 22 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 demana afegir tenir en consideració especial l’adaptació a cada cas de les distàncies a les edificacions residencials per a minimitzar l’impacte visual sobre aquestes i amb un valor mínim de 15 m, com a les parcel·les, però ampliable en cas d’impacte visual elevat pels residents. 
@@ -650,7 +629,6 @@ En aquest cas, els motius correspondrien als casos a b, c i d segons el cas i co
 
 <!-- pàgina 23 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 |6|3102|4.23|no apta|~~patrimonial i d'activitat de caràcter local~~<br>Zona al·legada per impacte paisatgístic,<br>patrimonial i d'activitat de caràcter local|
@@ -675,7 +653,6 @@ Alhora, a continuació es llisten els documents d’ordenació urbanística cons
 
 <!-- pàgina 24 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 |urbanística<br>municipal|||
@@ -694,7 +671,6 @@ DOCUMENT ANONIMITZAT
 
 <!-- pàgina 25 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 |general||municipals de Catalunya 2020|
@@ -714,7 +690,6 @@ Cal citar especialment i a tenir en compte pels dos conceptes de l’al·legaci�
 
 <!-- pàgina 26 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 # **SOL·LICITUD** 
@@ -733,7 +708,6 @@ Alclade
 
 <!-- pàgina 27 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 81/2026 De 29 de juliol de 2026</mark>** 
@@ -766,7 +740,6 @@ Signat: MARC PUIG BOSCH Alcalde
 
 <!-- pàgina 28 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 82/2026 De 29 de juliol de 2026</mark>** 
@@ -793,7 +766,6 @@ Signat: MARC PUIG BOSCH Alcalde
 
 <!-- pàgina 29 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 83/2026 De 31 de juliol de 2026</mark>** 
@@ -824,7 +796,6 @@ DOCUMENT ANONIMITZAT
 
 <!-- pàgina 30 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 # **_Resolc_** 

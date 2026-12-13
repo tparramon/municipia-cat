@@ -41,11 +41,8 @@ JOAN MARQUES PALOMERAS ARQUITECTE TECNIC Il ECONOMISTA
 
 <!-- pàgina 2 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 
 MUNICIPI DE SUSQUEDA
 
@@ -89,9 +86,7 @@ les infraestructures viàries locals i de la xarxa de camins rurals.
 
 <!-- pàgina 3 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 2- ORDRE DE REDACCIÓ DEL PROJECTE
 
@@ -136,9 +131,7 @@ pluvial més agressiva.
 
 <!-- pàgina 4 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 En el camí de la Coma (o de Sant Martí a Rupit), l'actuació que es projecte consisteix en
 la pavimentació dels trams més afectats (a la zona de més pendent) amb un ferm de
@@ -187,9 +180,7 @@ SUMA 39.899,03
 
 <!-- pàgina 5 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 21,0006 I. V.A........eeeeauueeaeaannnnaaanmnanaannnnnae 8.378,80 8.378,80
 TOTAL PRESSUPOST CONTRACTA 48.277,83
@@ -233,9 +224,7 @@ Annex número 4: Programa de control de qualitat
 
 <!-- pàgina 6 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 Document número 2 : PLEC DE CONDICIONS TÈCNIQUES
 Document número 3 : ESTUDI BÀSIC DE SEGURETAT I SALUT
@@ -268,17 +257,13 @@ Josep Callís i Figueres Joan Marquès Palomeras
 
 <!-- pàgina 7 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 ANNEX NÚMERO 1: JUSTIFICACIÓ DE L'ESTRUCTURA DEL FERM
 
 <!-- pàgina 8 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 JUSTIFICACIÓ DE L'ESTRUCTURA DEL FERM
 
@@ -316,9 +301,7 @@ cicle de càrrega Eya 2 60 MPa.
 
 <!-- pàgina 9 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 Secció estructural del paviment
 
@@ -335,9 +318,7 @@ amb juntes de retracció cada 5,00 m lineals.
 
 <!-- pàgina 10 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 ANNEX NÚMERO 2: GESTIÓ DELS RESIDUS PRODUITS DURANT LES OBRES
 
@@ -817,9 +798,7 @@ consireren residu i per tant NO s'han d'incloure en el càlcul del dipòsit.
 
 <!-- pàgina 17 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 ANNEX NÚMERO 3: PROGRAMA D'OBRA
 
@@ -863,9 +842,7 @@ lidnú V IN 1VOVS LLUVIN LNVS 3Q O VINOJ V1 30 IINVO V1— S1VUNtY SNIINVO 14€
 
 <!-- pàgina 19 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 ANNEX NÚMERO 4: PROGRAMA DE CONTROL DE QUALITAT
 
@@ -873,9 +850,7 @@ ANNEX NÚMERO 4: PROGRAMA DE CONTROL DE QUALITAT
 
 <!-- pàgina 20 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA - AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 PROGRAMA DE CONTROL DE QUALITAT
 
 CONTROL DE QUALITAT DELS MATERIALS
@@ -895,9 +870,7 @@ QUADRE RESUM CONTROL DE QUALITAT .........a2...a22242a229a22u0a22220a22nanauunaa
 
 <!-- pàgina 21 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA - AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 PROGRAMA DE CONTROL DE QUALITAT
 
 INTRODUCCIÓ
@@ -962,9 +935,7 @@ homogeneltza sistemàtica però no objectius. Per a poder valorar el sistema de 
 
 <!-- pàgina 22 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA - AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 PROGRAMA DE CONTROL DE QUALITAT
 
 posseeix una empresa resulta imprescindible analitzar els objectius que s'ha plantejat, i no
@@ -1037,9 +1008,7 @@ execució.
 
 <!-- pàgina 23 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA - AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 PROGRAMA DE CONTROL DE QUALITAT
 
 Per a la major part dels materials que intervenen a l'obra es considera suficient qualsevol de les
@@ -1112,9 +1081,7 @@ Qualitat.
 
 <!-- pàgina 24 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA - AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 PROGRAMA DE CONTROL DE QUALITAT
 
 c. Pla de control de l'obra acabada.
@@ -1134,9 +1101,7 @@ Obres.
 
 <!-- pàgina 25 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA - AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 PROGRAMA DE CONTROL DE QUALITAT
 
 PROGRAMA DE CONTROL
@@ -1210,11 +1175,9 @@ anteriorment descrita ni fos possible separar-los per al seu aprofitament, no se
 
 <!-- pàgina 26 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 
 AJUNTAMENT DE SUSQUEDA - AGOST 2026
 
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 PROGRAMA DE CONTROL DE QUALITAT
 
 producte acabat" mitjançant assaigs pròctor, havent de recórrer a l'us intensiu de l'assaig de placa de càrrega amb el
@@ -1291,9 +1254,7 @@ BANDA DE VORA Placa de càrrega 1 c/300 m o fracció No es determina
 
 <!-- pàgina 27 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA - AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 PROGRAMA DE CONTROL DE QUALITAT
 
 PAVIMENTS D'AGOMERAT ASFÀLTIC
@@ -1373,9 +1334,7 @@ S'haurà d'aprovar una nova fórmula de treball en el cas que varii la procedèn
 
 <!-- pàgina 28 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA - AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 PROGRAMA DE CONTROL DE QUALITAT
 
 Es repetiran els assaigs d'identificació dels materials components (veure àmbits corresponents) en el cas
@@ -1450,9 +1409,7 @@ El resultat mig dels assaig de resistència al lliscament i textura superficial 
 
 <!-- pàgina 29 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA - AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 PROGRAMA DE CONTROL DE QUALITAT
 
 previst al Plec. Es podrà admetre únicament 1 punt de la mostra amb resultats inferiors a dit valor en més
@@ -1521,9 +1478,7 @@ inclourà:
 
 <!-- pàgina 30 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA - AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 PROGRAMA DE CONTROL DE QUALITAT
 
 e Proporció de cada fracció d'àrid en l'alimentació en fred i, en el seu cas, desprès de la
@@ -1609,9 +1564,7 @@ l'interval de 105 a 120 minuts, no serà superior als seguents valors (um/min):
 
 <!-- pàgina 31 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA - AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 PROGRAMA DE CONTROL DE QUALITAT
 
 CATEGORIA DE JZOMA TÈRMICA ESTIVAL
@@ -1688,9 +1641,7 @@ e Cada 1200 t de mescla compactada, o amb frequència diària si s'utilitza meny
 
 <!-- pàgina 32 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA - AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 PROGRAMA DE CONTROL DE QUALITAT
 
 — — Extracció de 8 testimonis de la capa compactada, i determinació del gruix, densitat i 26 de buits
@@ -1777,9 +1728,7 @@ El tren de compactació ha de ser aprovat per la DF, d'acord amb la capa, gruix 
 
 <!-- pàgina 33 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA - AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 PROGRAMA DE CONTROL DE QUALITAT
 
 La compactació ha de començar a la temperatura més alta possible que pugui soportar la càrrega de la
@@ -1864,10 +1813,8 @@ aquests valors es defineix a continuació:
 
 <!-- pàgina 34 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA - AGOST 2026
 
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 PROGRAMA DE CONTROL DE QUALITAT
 
 Propietat Nombre màxim de punts Tolerància addicional en el
@@ -1895,10 +1842,8 @@ PG 3 amb les corresponents ordres circulars
 
 <!-- pàgina 35 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA - AGOST 2026
 
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 PROGRAMA DE CONTROL DE QUALITAT
 
 QUADRE RESUM CONTROL DE QUALITAT
@@ -1955,9 +1900,7 @@ Cada 1200 T o facció
 
 <!-- pàgina 36 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 DOCUMENT NÚMERO 2:
 
@@ -1967,9 +1910,7 @@ PLEC DE CONDICIONS TÈCNIQUES
 
 <!-- pàgina 37 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 PLEC DE CONDICIONS FACULTATIVES ESPECIALS
 
@@ -2059,9 +2000,7 @@ peatones y vehículos. Principios de construcción, ensayos de tipo, marcado, co
 
 <!-- pàgina 38 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 e Ordre 2/07/1976, "PG-3/88, Pliego de Prescripciones Técnicas Generales para obras de
 carreteras"
@@ -2173,9 +2112,7 @@ abastecimiento de agua
 
 <!-- pàgina 39 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 (BOE núm. 236 i 237 de 2/10/1974 i 3/10/1974 respectivament)
 
@@ -2271,9 +2208,7 @@ ITC BT-10 Previsión de cargas para suministros en baja tensión
 
 <!-- pàgina 40 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 ITC BT-11 Redes de distribución de energia eléctrica. Acometidas
 Centres de Transformació
@@ -2351,9 +2286,7 @@ Aquesta senyalització haurà de mantenir se en perfecte estat de conservació m
 
 <!-- pàgina 41 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 Durantles diverses etapes de la construcció, les obres es mantindran en tot momenten perfectes condicions de drenatge,
 i es conservaran les cunetes i altres desguassos necessaris.
@@ -2407,9 +2340,7 @@ qual es tornarà a examinar l'obra a fi de procedir a la seva Recepció Definiti
 
 <!-- pàgina 42 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 PLEC DE CONDICIONS TÈCNIQUES
 
@@ -2500,9 +2431,7 @@ CRITERIS DE PRESA DE MOSTRES:
 
 <!-- pàgina 43 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 Els controls s'han de realitzar segons les instruccions de la DF i la norma EHE, realitzant-se la presa de mostres segons la UNE 83951.
 INTERPRETACIÓ DE RESULTATS Il ACTUACIONS EN CAS D'INCOMPLIMENT:
@@ -2613,9 +2542,7 @@ I
 
 <!-- pàgina 44 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 der a a a a Li
 La fracció retinguda pel tamís 0.063 mm, segons UNE-EN 933-2, ha de ser inferior a 2/3 a la fracció retinguda pel tamís 0,250 mm, segons UNE-EN 933-2.
@@ -2718,9 +2645,7 @@ En el cas de tot-u fabricat en central que no tinguin marcatge CE, es realitzara
 
 <!-- pàgina 45 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 - Coeficient de "Los Angeles", segons UNE-EN 1097-2.
 - Contingut ponderal en sofre total, segons UNE-EN 1 744-1.
@@ -2806,9 +2731,7 @@ La grandària màxima D d'un granulat gruixut (grava) utilitzat per la confecci�
 
 <!-- pàgina 46 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 - Peces d'execució molt curosa i elements en els que l'efecte de la paret de l'encofrat sigui reduit (sostres encofrats a una sola cara), amb TMA 2 0,33 del gruix
 mínim
@@ -2918,9 +2841,7 @@ Si s'utilitza granulats reciclats s'ha de comprovar que l'inflament (assaig CBR 
 
 <!-- pàgina 47 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 2.- CONDICIONS DE SUBMINISTRAMENT l EMMAGATZEMATGE
 
@@ -3027,9 +2948,7 @@ fabricació. En cas necessari, la DF ha de poder realitzar els assaigs seguents 
 
 <!-- pàgina 48 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 - Absorció d'aigua (UNE-EN 1097-6).
 - Resistència al desgast Los Angeles (UNE-EN 1097-2).
@@ -3115,9 +3034,7 @@ elevada, han de ser adequats per a la fabricació de formigó reciclat estructur
 
 <!-- pàgina 49 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 En els valors de les especificacions no citades, es mantenen els establerts en l'article 28 de l'EHE.
 SORRA DE MARBRE BLANC:
@@ -3232,9 +3149,7 @@ El material ha de procedir d'una planta autoritzada legalment per al tractament 
 
 <!-- pàgina 50 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 El material no ha de ser susceptible de cap mena de meteorització o d'alteració física o química sota les condicions més desfavorables que presumiblement es
 puguin donar al lloc d'utilització.
@@ -3342,9 +3257,7 @@ laboratori de control dels contemplats en l'article 78.2.2.1 de l'EHE, que verif
 
 <!-- pàgina 51 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 l'EHE.
 
@@ -3481,9 +3394,7 @@ Addicions del clinter pòrtiand (R):
 
 <!-- pàgina 52 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 - Fum de sílice: D
 
@@ -3650,9 +3561,7 @@ i volants i I/B-V l
 
 <!-- pàgina 53 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 i Ciment amb escòries de i IN/A i
 
@@ -3769,9 +3678,7 @@ A l'albarà hi han de figurar les dades seguents:
 
 <!-- pàgina 54 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 - contrasenya del Certificat de Conformitat amb els Requisits Reglamentaris
 
@@ -3890,9 +3797,7 @@ La denominació de les emulsions bituminoses s'expressarà d'acord amb l'UNE-EN 
 
 <!-- pàgina 55 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 - TER: reg termoadherent
 - GUR: reg de curat
@@ -4010,9 +3915,7 @@ Iper contingut d'aigua i I IClasse 6 iClasse 6 iClasse 61
 
 <!-- pàgina 56 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 IContingut fluid. 11431 lo 90 /lez20 les20 —/ le220 I
 Idestil-lació l l iClasse 2 lClasse 2 lClasse 2 1
@@ -4161,9 +4064,7 @@ UNE-EN 13808:2013/1M:2014 Betunes y ligantes bituminosos. Especificaciones de la
 
 <!-- pàgina 57 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 5.- CONDICIONS DE CONTROL DE RECEPCIÓ
 
@@ -4256,9 +4157,7 @@ Control en el moment d'utilització:
 
 <!-- pàgina 58 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 - Els controls es realitzaran sobre una de les mostres, l'altra es conservarà durant un mínim de 15 dies per a realitzar assaigs de contrast, en cas que sigui
 necessari.
@@ -4391,9 +4290,7 @@ Densitats dels formigons:
 
 <!-- pàgina 59 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 - 2.300 hg/m3 si foh e-50 N/mm2
 - 2.400 hg/m3 si fol x 50 N/mm2
@@ -4513,9 +4410,7 @@ fórmula inclourà:
 
 <!-- pàgina 60 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 - La identificació de cada fracció d'àrid i la seva proporció ponderal en sec
 
@@ -4623,9 +4518,7 @@ En cas de disposar d'un distintiu oficialment reconegut, es podran augmentar els
 
 <!-- pàgina 61 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 que s'ha efectuat el reconeixement, conforme a l'article 81 de l'EHE-08.
 Control 100x100 (EHE-08): Serà d'aplicació a qualsevol estructura, sempre que es faci abans del subministrament del formigó. La conformitat de la resistència es
@@ -4720,9 +4613,7 @@ Control indirecte: S'acceptarà el formigó subministrat quan es compleixi a la 
 
 <!-- pàgina 62 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 - Es manté la vigència del distintiu de qualitat del formigó durant la totalitat del subministrament
 
@@ -4836,9 +4727,7 @@ Criteri d'amidament: quantitat necessària subministrada a l'obra
 
 <!-- pàgina 63 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 CLAUS I TATXES:
 
@@ -4933,9 +4822,7 @@ No hi ha normativa de compliment obligatori.
 
 <!-- pàgina 64 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 BO- MATERIALS BÀSICS
 BOD- MATERIALS PER A ENCOFRATS I APUNTALAMENTS
@@ -5035,9 +4922,7 @@ B0- MATERIALS BÀSICS
 
 <!-- pàgina 65 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 BOD- MATERIALS PER A ENCOFRATS Il APUNTALAMENTS
 BODZ- —Ò MATERIALS AUXILIARS PER A ENCOFRATS I APUNTALAMENTS
@@ -5142,9 +5027,7 @@ Combinació d'un lligant hidrocarbonat, granulats (inclòs els pols mineral) amb
 
 <!-- pàgina 66 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 del granulat quedin recobertes per una pel-lícula homogènia de lligant, prèviament escalfats (excepte, eventualment, el pols mineral d'aportació), la qual posada en
 obra es realitza a una temperatura molt superior a la d'ambient.
@@ -5275,9 +5158,7 @@ del material en alguna de les categories especificades a la taula 21 de l'UNE-EN
 
 <!-- pàgina 67 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 alguna de les categories especificades a les taules 22 i 23 de l'UNE-EN 13108-1.
 - Resistència a la deformació permanent. Assaig de compressió triaxial (UNE-EN 13108-20): Els valors declarats pel fabricant han de complir els valors
@@ -5374,9 +5255,7 @@ aquest plec.
 
 <!-- pàgina 68 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 - La DF pot disposar de les comprovacions o assaigs addicionals que consideri oportuns, en aquest cas s'han de realitzar segons l'especificat en l'apartat 542.9 del
 PG 3.
@@ -5467,9 +5346,7 @@ Tots aquests valors s'han de comprovar d'acord amb l'UNE 135331.
 
 <!-- pàgina 69 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 Subministrament: Embalades individualment o agrupades en embalatge rígid de fusta o metàl-lic. A l'exterior ha de figurar el símbol de les plaques i el nombre
 d'unitats.
@@ -5587,9 +5464,7 @@ Tipus d'acer: AP 11 (UNE 36093)
 
 <!-- pàgina 70 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 L'acer estarà protegit contra la corrosió mitjançant galvanitzat en calent segons UNE-EN ISO 1461.
 
@@ -5699,9 +5574,7 @@ No s'admet cap addició que no sigui cendres volants o fum de sílice.
 
 <!-- pàgina 71 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 Els components del formigó, la seva dosificació, el procés de fabricació i el transport han d'estar d'acord amb les prescripcions de l'EHE-08.
 Assentament en el con d'Abrams (UNE 83313):
@@ -5807,9 +5680,7 @@ Si hi ha neu a les plataformes de treball, s'ha de treure. En cas de glaçades, 
 
 <!-- pàgina 72 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 2.- CONDICIONS DEL PROCÉS D'EXECUCIÓ
 
@@ -5933,9 +5804,7 @@ m2 de paviment realment enderrocat, segons les especificacions de la DT.
 
 <!-- pàgina 73 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 " Orden de 6 de febrero de 1976 por la que se aprueba el Pliego de Prescripciones Técnicas Generales para Obras de Carreteras y Puentes (PG-3).
 
@@ -6023,9 +5892,7 @@ Excavació per esplanació, rebaix, buidat de soterrani o caixa de paviment:
 
 <!-- pàgina 74 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 - Preparació de la zona de treball
 
@@ -6133,9 +6000,7 @@ Plec de condicions
 
 <!-- pàgina 75 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 Conjunt d'operacions necessàries per a conseguir l'acabat geomètric de l'element.
 S'han considerat els elements seguents:
@@ -6254,9 +6119,7 @@ RASA:
 
 <!-- pàgina 76 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 Toleràncies d'execució:
 
@@ -6395,9 +6258,7 @@ expansives amb un inflament lliure e— 599.
 
 <!-- pàgina 77 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 El valor del mòdul d'elasticitat (segon cicle) obtingut a la placa de càrrega ha de complir les limitacions establertes al plec de condicions.
 
@@ -6490,9 +6351,7 @@ L'execució de la unitat d'obra inclou les operacions seguents:
 
 <!-- pàgina 78 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 - Tapat dels junts entre peces
 - Col-locació dels dispositius de subjecció i travament
@@ -6606,9 +6465,7 @@ No han de tenir deformacions, cantells trencats ni fissures.
 
 <!-- pàgina 79 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 El desmuntatge dels motlles s'ha de fer tenint cura de no fer malbé els cantells dels nervis formigonats.
 
@@ -6728,9 +6585,7 @@ Plec de condicions
 
 <!-- pàgina 80 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 1.- DEFINICIÓ I CONDICIONS DE LES PARTIDES D'OBRA EXECUTADES
 
@@ -6838,9 +6693,7 @@ No són d'abonament els sobreamples laterals ni els necessaris per a compensar l
 
 <!-- pàgina 81 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 4.- NORMATIVA DE COMPLIMENT OBLIGATORI
 
@@ -6927,9 +6780,7 @@ P9G3-DVVA.
 
 <!-- pàgina 82 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 Plec de condicions
 1.- DEFINICIÓ I CONDICIONS DE LES PARTIDES D'OBRA EXECUTADES
@@ -7049,9 +6900,7 @@ Paviments per a carreteres amb formigó HF:
 
 <!-- pàgina 83 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 - Col-locació d'elements de guiat de les màquines i condicionament dels camins de rodament
 - Col-locació del formigó
@@ -7174,9 +7023,7 @@ En el cas que la calçada tingui dos o més carrils en el mateix sentit de circu
 
 <!-- pàgina 84 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 Els junts longitudinals i transversals de posada en obra del formigó fresc s'han d'executar seguint les indicacions de l'apartat 550.5.9 del PG 3 vigent.
 
@@ -7313,9 +7160,7 @@ P9- FERMS Il PAVIMENTS
 
 <!-- pàgina 85 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 P9H - PAVIMENTS DE MESCLA BITUMINOSA
 
@@ -7443,9 +7288,7 @@ els seus canvis de sentit s'han de fer amb suavitat. S'ha de cuidar que els elem
 
 <!-- pàgina 86 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 En el cas en que hi hagi junts, s'ha de procurar que els junts transversals de capes sobreposades quedin a un mínim de 5 m un de l'altra, i que els longitudinals
 quedin desplaçades a un mínim de 15 cm un de l'altra.
@@ -7536,9 +7379,7 @@ P9L1-- REG AMB LLIGANT HIDROCARBONAT
 
 <!-- pàgina 87 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 0.- ELEMENTS QUE CONTEMPLA EL PLEC
 
@@ -7693,9 +7534,7 @@ uniforme i amb la dotació aprovada per la DF .
 
 <!-- pàgina 88 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 3.- UNITAT I CRITERI D'AMIDAMENT
 
@@ -7795,9 +7634,7 @@ S'ha de situar en un pla vertical, perpendicular a l'eix de la calçada.
 
 <!-- pàgina 89 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 Toleràncies d'execució:
 
@@ -7904,9 +7741,7 @@ Col-locat soldat:
 
 <!-- pàgina 90 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 - Soldat a la placa base
 
@@ -8049,9 +7884,7 @@ Correcció de les irregularitats observades a càrrec del contractista.
 
 <!-- pàgina 91 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 PD- INSTAL-LACIONS D'EVACUACIÓ, CANALITZACIÓ I VENTILACIÓ ESTÀTICA
 PD5 - DRENATGES
@@ -8168,9 +8001,7 @@ Correcció per part del contractista de les irregularitats observades.
 
 <!-- pàgina 92 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA- AGOST 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 PY - AJUDES DEL RAM DE PALETA
 PYO - AJUDES DEL RAM DE PALETA
@@ -8242,9 +8073,7 @@ Josep Callís i Figueres Joan Marquès Palomeras
 
 <!-- pàgina 93 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 DOCUMENT NÚMERO 3:
 
@@ -8254,9 +8083,7 @@ ESTUDI BÀSIC DE SEGURETAT I SALUT
 
 <!-- pàgina 94 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 ESTUDI BÀSIC DE SEGURETAT I SALUT DE LES OBRES D'ARRANJAMENT
 DE CAMINS RURALS — L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A
@@ -8308,9 +8135,7 @@ malmeses.
 
 <!-- pàgina 95 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 Durant l'execució de les obres caldrà permetre el pas als veins de la zona, i instal-lar la
 senyalització provisional reglamentària segons al norma 8.3 IC: Senyalització d'obres, de
@@ -8330,9 +8155,7 @@ adjunts al projecte constructiu.
 
 <!-- pàgina 96 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 2.- RISCOS ESPECÍFICS
 
@@ -8412,9 +8235,7 @@ càrrega i descàrrega.
 
 <!-- pàgina 97 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 3.- MESURES I NORMES DE SEGURETAT APLICABLES
 
@@ -8484,9 +8305,7 @@ com el seu correcte estat de manteniment.
 
 <!-- pàgina 98 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 adequades.
 
@@ -8554,9 +8373,7 @@ treballs de doll de sorra, etc.
 
 <!-- pàgina 99 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 DISPOSICIONS LEGALS D'APLICACIÓ
 
@@ -8636,9 +8453,7 @@ d'obligat compliment.
 
 <!-- pàgina 100 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 Altres disposicions oficials relatives a la Seguretat, Higiene i Medicina del Treball que
 poden afectar als treballs que es realitzin a l'obra.
@@ -8658,9 +8473,7 @@ Josep Callís i Figueres Joan Marquès Palomeras
 
 <!-- pàgina 101 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 DOCUMENT NÚMERO 4:
 
@@ -8670,9 +8483,7 @@ PRESSUPOST
 
 <!-- pàgina 102 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 4.1.1: ESTAT D'AMIDAMENTS
 
@@ -8841,9 +8652,7 @@ Pàgina
 
 <!-- pàgina 105 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 4.1.2: QUADRE DE PREUS NÚMERO 1
 
@@ -8991,9 +8800,7 @@ Pàgina
 
 <!-- pàgina 108 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 4.1.3: QUADRE DE PREUS NÚMERO 2
 
@@ -9205,9 +9012,7 @@ Pàgina
 
 <!-- pàgina 111 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 4.1.4: PREUS DESCOMPOSATS
 
@@ -9336,9 +9141,7 @@ Pàgina
 
 <!-- pàgina 114 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 4.1.5: PRESSUPOST
 
@@ -9489,17 +9292,13 @@ Pàgina. — 2
 
 <!-- pàgina 117 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 4.1.6: RESUM DEL PRESSUPOST
 
 <!-- pàgina 118 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 PRESSUPOST D'EXECUCIÓ PER CONTRACTE Pàg. 1
 
@@ -9530,9 +9329,7 @@ Josep Callís i Figueres Joan Marquès Palomeras
 
 <!-- pàgina 119 -->
 
-PROJECTE D'ARRANJAMENT DE CAMINS RURALS
 AJUNTAMENT DE SUSQUEDA — AGOST DE 2026
-L4 CAMÍ DE LA COMA O DE SANT MARTÍ SACALM A RUPIT
 
 DOCUMENT NÚMERO 6:
 

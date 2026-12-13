@@ -46,7 +46,6 @@ Assisteix també la interventora accidental Sra. Àngels Ros Artea.
 
 <!-- pàgina 2 -->
 
-JGL240724 
 
 **<mark>14.- EXPEDIENT 2251/2024. CONVOCATÒRIA AJUTS ECONÒMICS LLIBRES DE TEXT I MATERIAL FUNGIBLE SECUNDÀRIA, CURS 2024-2025. 15.- EXPEDIENT 2282/2024. CONVOCATÒRIA AJUTS ECONÒMICS COST MATERIAL ESCOLAR I SORTIDES PRIMÀRIA CURS 2024-2025.</mark>** 
 
@@ -84,7 +83,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 3 -->
 
-JGL240724 
 
 <mark>obrant a l’expedient.</mark> 
 
@@ -120,7 +118,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 4 -->
 
-JGL240724 
 
 <mark>Vist l’informe d’inici d’expedient de data 16 de juliol per a la projecció de tres sessions de pel·lícules durant el mes d’agost de 2024</mark> 
 
@@ -154,7 +151,6 @@ JGL240724
 
 <!-- pàgina 5 -->
 
-JGL240724 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -188,7 +184,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 6 -->
 
-JGL240724 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 17 d’octubre de 2023.</mark> 
 
@@ -220,7 +215,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 7 -->
 
-JGL240724 
 
 <mark>Vist l’informe d’adjudicació de data 17 de juliol de 2024, obrant a l’expedient. Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -256,7 +250,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 8 -->
 
-JGL240724 
 
 <mark>import de 3.760,78 euros en els termes que consten a l’informe d’intervenció. (Exp. 2418/2024).</mark> 
 
@@ -294,7 +287,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 9 -->
 
-JGL240724 
 
 <mark>Major i Cap d’any 2024,  a favor de ARCS Associació recerca i cultura socioeducativa per un import de 2.461,94 euros, de conformitat amb l’oferta presentada per registre en data 13 de juliol de 2024 amb registre número 2024-E-</mark> RE-2440 
 
@@ -328,7 +320,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL240724 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -364,7 +355,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 11 -->
 
-JGL240724 
 
 <mark>Segon. Aprovar la següent disposició de despesa per import de 19.166,40 euros (Preu: 15.840,00 + IVA 21%: 3.326,40 euros) a càrrec de l’aplicació pressupostària de despesa 1532-21501 Manteniment mobiliari vies públiques, parcs i jardins</mark> 
 
@@ -394,7 +384,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 12 -->
 
-JGL240724 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -457,7 +446,6 @@ Segon,. autoritzar la despesa per un import màxim de 3.275 € a càrrec de l�
 
 <!-- pàgina 14 -->
 
-JGL240724 
 
 Tercer.- Publicar aquesta convocatòria a l’e-tauler de la seu electrònica de l’Ajuntament. 
 
@@ -522,7 +510,6 @@ Segon,. autoritzar la despesa per un import màxim de 3.500 € a càrrec de l�
 
 <!-- pàgina 16 -->
 
-JGL240724 
 
 Tercer.- Publicar aquesta convocatòria a l’e-tauler de la seu electrònica de l’Ajuntament. 
 
@@ -546,7 +533,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 17 -->
 
-JGL240724 
 
 <mark>Cada volum funciona de manera independent. Tots dos es componen de planta soterrani destinada a aparcament i vehicles, planta baixa, planta primera i planta àtic. Cadascun d'ells conté 14 habitatges.</mark> 
 
@@ -578,7 +564,6 @@ JGL240724
 
 <!-- pàgina 18 -->
 
-JGL240724 
 
 <mark>HE 5 X Assume direcció arquitecte NO Assume direcció aparellador NO Petició de I.I.A.A. ---Estudi bàsic de seguretat SI Normativa de telecomunicacions SI Murs amb aplacat de pedra arenísca escairada 60x40x3 -- Arbres a plantar (1ut. per cada 25m2 lliures d’edificació --Gestió de residus SI 5.- INFORME S’informa favorablement l’expedient 6.- CONDICIONS DE LA LLICÈNCIA Previ A L’INICI DE LES OBRES CALDRÀ PRESENTAR.: 1.Projecte executiu visat pel col·legi professional i que incorpori les següents concrecions:</mark> 
 
@@ -604,7 +589,6 @@ JGL240724
 
 <!-- pàgina 19 -->
 
-JGL240724 
 
 <mark>Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.</mark> 
 

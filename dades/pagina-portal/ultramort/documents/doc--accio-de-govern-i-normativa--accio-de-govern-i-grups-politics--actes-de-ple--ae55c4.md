@@ -46,7 +46,6 @@ Per tot això, l’Alcalde/President proposa al ple de la corporació l’adopci
 
 <!-- pàgina 2 -->
 
-EXPEDIENT X2025000074 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 2 de 28 
 
@@ -128,7 +127,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af55
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 4 de 28 
 
-EXPEDIENT X2025000074 
 
 
 ## 1.3.2. Romanents de crèdit 
@@ -138,7 +136,6 @@ EXPEDIENT X2025000074
 
 <!-- pàgina 5 -->
 
-EXPEDIENT X2025000074 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 5 de 28 
 
@@ -153,7 +150,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af55
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 6 de 28 
 
-EXPEDIENT X2025000074 
 
 ÒRGAN EXPEDIENT CULTURA, FESTES, SERVEIS CULTURALS X2025000074 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 07/05/2025 08:41 
 
@@ -162,7 +158,6 @@ EXPEDIENT X2025000074
 
 <!-- pàgina 7 -->
 
-EXPEDIENT X2025000074 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 7 de 28 
 
@@ -189,7 +184,6 @@ En compliment de l’article 27.2 del RCIL, en un punt addicional de l’informe
 
 <!-- pàgina 8 -->
 
-EXPEDIENT X2025000074 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 8 de 28 
 
@@ -228,7 +222,6 @@ S’han emès 0 informes d’intervenció dels comptes justificatius de les best
 
 <!-- pàgina 9 -->
 
-EXPEDIENT X2025000074 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 9 de 28 
 
@@ -267,7 +260,6 @@ En haver-se substituït la fiscalització prèvia de drets i ingressos pel contr
 
 <!-- pàgina 10 -->
 
-EXPEDIENT X2025000074 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 10 de 28 
 
@@ -316,7 +308,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af55
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2025000074 
 
 Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 11 de 28 
 
@@ -345,7 +336,6 @@ Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Adminis
 
 <!-- pàgina 12 -->
 
-EXPEDIENT X2025000074 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 12 de 28 
 
@@ -398,7 +388,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af55
 
 ÒRGAN EXPEDIENT CULTURA, FESTES, SERVEIS CULTURALS X2025000074 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 07/05/2025 08:41 
 
-EXPEDIENT X2025000074 
 
 
 <mark>159.6 de la Llei quan s'hagi constituït la Mesa, en el que no procedirà l'aplicació d'aquest extrem. Art. 13.2.c)</mark> RD 424/2017 ACM2018 3.1.1.B.1) Art. 140.1, 159.4 i 75.2 LCSP 
@@ -437,7 +426,6 @@ EXPEDIENT X2025000074
 
 <!-- pàgina 14 -->
 
-EXPEDIENT X2025000074 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 14 de 28 
 
@@ -478,7 +466,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af55
 
 <!-- pàgina 15 -->
 
-EXPEDIENT X2025000074 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 15 de 28 
 
@@ -519,7 +506,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af55
 
 <!-- pàgina 16 -->
 
-EXPEDIENT X2025000074 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 16 de 28 
 
@@ -555,7 +541,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af55
 
 <!-- pàgina 17 -->
 
-EXPEDIENT X2025000074 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 17 de 28 
 
@@ -596,7 +581,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af55
 
 <!-- pàgina 18 -->
 
-EXPEDIENT X2025000074 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 18 de 28 
 
@@ -623,7 +607,6 @@ Per tot això el ple de la corporació l’adopció del següent **ACORD** :
 
 <!-- pàgina 19 -->
 
-EXPEDIENT X2025000074 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 19 de 28 
 
@@ -715,7 +698,6 @@ D’acord amb el previst en el PACF s’han emès 3 informes de control permanen
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2025000074 
 
 Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 21 de 28 
 
@@ -756,7 +738,6 @@ Tal i com estableix l’article 16.2 del Reial decret 1463/2007, de 2 de novembr
 
 <!-- pàgina 22 -->
 
-EXPEDIENT X2025000074 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 22 de 28 
 
@@ -791,7 +772,6 @@ L’apartat 1. _d_ de l’article 32 del RD 424/2017 estableix que estaran subje
 
 <!-- pàgina 23 -->
 
-EXPEDIENT X2025000074 
 
 DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE CULTURA, FESTES, SERVEIS CULTURALS X2025000074 Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f SIGNATURES Origen: Administració 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 07/05/2025 08:41 Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 23 de 28 
 
@@ -828,7 +808,6 @@ Atès que l’Ajuntament d’Ultramort té interès en promoure la igualtat efec
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2025000074 
 
 ÒRGAN 
 
@@ -895,7 +874,6 @@ Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Adminis
 
 ÒRGAN EXPEDIENT CULTURA, FESTES, SERVEIS CULTURALS X2025000074 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 07/05/2025 08:41 
 
-EXPEDIENT X2025000074 
 
 
 -  Implementació de mecanismes per garantir la igualtat d’oportunitats en la contractació, promoció i retribució. 
@@ -932,7 +910,6 @@ D’acord amb els antecedents i fonaments de dret indicats, el Ple de la Corpora
 
 <!-- pàgina 26 -->
 
-EXPEDIENT X2025000074 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 26 de 28 
 
@@ -969,7 +946,6 @@ Per tot això, el Ple l’adopció dels següents **ACORDS:**
 
 <!-- pàgina 27 -->
 
-EXPEDIENT X2025000074 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f Origen: Administració Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 27 de 28 
 
@@ -1009,7 +985,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af55
 
 <!-- pàgina 28 -->
 
-EXPEDIENT X2025000074 
 
 DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE CULTURA, FESTES, SERVEIS CULTURALS X2025000074 Codi Segur de Verificació: b459b278-2a5f-4d29-8198-1dc1f3af551f SIGNATURES Origen: Administració 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 07/05/2025 08:41 Identificador document original: ES_L01172039_2025_31054390 Data d'impressió: 13/05/2025 11:29:36 Pàgina 28 de 28 
 

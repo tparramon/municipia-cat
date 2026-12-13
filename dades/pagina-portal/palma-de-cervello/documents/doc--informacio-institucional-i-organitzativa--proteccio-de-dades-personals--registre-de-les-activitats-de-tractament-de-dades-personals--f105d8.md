@@ -82,7 +82,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Base jurídica**|Compliment d’una obligació legal, d’acord amb l’article 6.1.c)<br>RGPD, que es desprèn de l’article 16 de la Llei 7/1985, de 2|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 3 -->
 
@@ -98,7 +97,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Descripció**<br>**general**<br>**de**<br>**les**<br>**mesures**<br>**tècniques**<br>**i**<br>**organitzatives de seguretat**|Les activitats de tractament que duu a terme l’Ajuntament es<br>desenvolupen<br>tant<br>de<br>forma<br>automatitzada<br>com<br>no<br>automatitzada.<br>Les<br>mesures<br>de<br>seguretat<br>tècniques<br>i<br>organitzatives implantades s’adrecen a garantir, de forma<br>particular: el control d’accés físic als equipaments on es<br>processen les dades, el control dels suports que poden contenir<br>les dades personals, el control de l’emmagatzemament de les|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 4 -->
 
@@ -114,7 +112,6 @@ dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d�
 |**Categories de dades personals**|Dades identificatives:<br>-<br>Nom i cognoms<br>-<br>DNI/NIE/Passaport/Targeta de resident<br>-<br>Número de la Seguretat Social o mutualitat<br>-<br>Adreça postal<br>-<br>Adreça electrònica<br>-<br>Telèfon fix<br>-<br>Telèfon mòbil|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 5 -->
 
@@ -125,7 +122,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Dades de categories especials**|- Afiliació sindical (a efectes de descomptar la quota sindical de<br>la nòmina)<br>- Salut (grau de discapacitat, informes d’aptitud psicològica,<br>test psicotècnics, baixa mèdica, accidents laborals, entre<br>d’altres)|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 6 -->
 
@@ -136,7 +132,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Termini previst de conservació**|En relació a la confecció de la nòmina dels empleats de<br>l’Ajuntament a efectes d’abonament de les contraprestacions<br>econòmiques pel seu treball, d’acord amb l’article 24 del Reial<br>Decret Legislatiu 8/2015, de 30 d’octubre, pel que s’aprova el<br>text refós de la Llei general de la seguretat social i amb l’article<br>4 del Reial Decret 5/2000, de 4 d’agost, pel que s’aprova el text<br>refós de la Llei sobre infraccions i sancions a l’ordre social, el<br>termini de conservació serà de 4 anys<br>En relació a la gestió dels processos de selecció de personal,<br>entrevistes i avaluacions de candidats, organització i informació<br>sobre els resultats de la convocatòria, el termini de conservació<br>serà fins la revocació del consentiment de la persona<br>interessada, o bé, d’acord amb l’establert en l’article 72 de<br>LOPDGDD i d’acord amb el Dictamen 2/2017, del Grup de<br>Treball de l’article 29; “la informació dels candidats no es<br>conservarà més temps del necessari per complir amb les<br>finalitats del tractament de dades personals, en concret, tan<br>aviat com sigui conegut que no es farà una oferta de treball al<br>candidat”.<br>En relació al seguiment del compliment de la jornada laboral,<br>s’eliminarà un cop hagi transcorregut el període d’obligacions<br>legals d’acord amb l’establert a l’article 4 del Reial Decret<br>Legislatiu 5/2000, de 4 d’agost, pel qual s’aprova el text refós<br>de la Llei sobre infraccions i sancions en l’ordre social, que<br>s’estableix en 4 anys.<br>En relació a l’obligació de donar compliment a l’obligació de<br>registre de la jornada laboral, s’eliminarà d’acord amb l’establert<br>a l’article 10 del Reial Decret Llei 8/2019, de 8 de març, de<br>mesures urgents de protecció social i de lluita contra la<br>precarietat laboral en la jornada de treball.<br>En relació a la formació dels empleats, fins que es produeixi la<br>revocació del consentiment de l’interessat, o bé, s’eliminarà un|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 7 -->
 
@@ -146,7 +141,6 @@ En relació al desenvolupament de les accions de vigilància de la salut dels tr
 
 En relació a la gestió dels permisos i llicències legalment previstos, a la gestió de l’atorgament de bestretes als treballadors, la gestió dels ajuts i prestacions socials als treballadors, la gestió de les sol·licitud d’incompatibilitats professionals i l’expedició de certificats caldrà atendre al previst en el conveni col·lectiu o, en el seu cas, en la Taula d’accés i avaluació documental corresponent. <u>Les dades seran conservades durant el termini necessari per</u> 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 8 -->
 
@@ -165,7 +159,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 ||- Gestió d’eliminació documental|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 9 -->
 
@@ -179,7 +172,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Descripció**<br>**general**<br>**de**<br>**les**<br>**mesures**<br>**tècniques**<br>**i**<br>**organitzatives de seguretat**|Les activitats de tractament que duu a terme l’Ajuntament es<br>desenvolupen<br>tant<br>de<br>forma<br>automatitzada<br>com<br>no<br>automatitzada.<br>Les<br>mesures<br>de<br>seguretat<br>tècniques<br>i<br>organitzatives implantades s’adrecen a garantir, de forma<br>particular: el control d’accés físic als equipaments on es|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 10 -->
 
@@ -197,7 +189,6 @@ processen les dades, el control dels suports que poden contenir les dades person
 |**Dades de categories especials**|No es tracten|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 11 -->
 
@@ -216,7 +207,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Base jurídica**|- Compliment d’una obligació legal, d’acord amb l’article 6.1.c)<br>RGPD|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 12 -->
 
@@ -231,7 +221,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Termini previst de conservació**|Les dades seran conservades durant el termini necessari per<br>complir amb la finalitat per la qual van ser recollides i d’acord<br>amb els terminis previstos a les taules d’avaluació documental,<br>aprovades per la Comissió Nacional d’Accés, Avaluació i Tria|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 13 -->
 
@@ -249,7 +238,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Finalitats del tractament**|Registre de cens d’animals de companyia:<br>-<br>Registre d’animals domèstics i dels seus propietaris. Altes,<br>baixes i modificacions.<br>-<br>Control d’animals de companyia<br>-<br>Seguiment d’infraccions relacionades.<br>-<br>Consultes referents al cens d’animals domèstics<br>Registre d’animals perillosos:<br>-<br>Registre dels animals considerats potencialment perillosos<br>-<br>Control de les incidències i renovació de les llicències<br>-<br>Actualització<br>del<br>registre<br>d’animals<br>potencialment<br>perillosos<br>Registre d’entitats:<br>-<br>Gestió del Registre d’Entitats Municipals<br>-<br>Gestionar, formar i informar a les entitats que tenen la seu<br>social al municipi<br>-<br>Realització d'inscripció de les entitats al Registre Municipal<br>d'entitats<br>-<br>Comunicacions d'informació rellevant per a les entitats a<br>les persones de contacte<br>Registre d’entrada i sortida<br>-<br>Gestió, control i garantia de la constància de l’entrada i<br>sortida de documents que tinguin com a destinatari o<br>expedeixi l’ens local.<br>-<br>Gestionar<br>la<br>relació<br>ciutadana<br>amb<br>la<br>tramitació<br>administrativa.<br>-<br>Atorgament o revocació del consentiment per a rebre<br>notificacions electròniques, així com la representació.<br>-<br>Fer constar els assentaments al Registre General.|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 14 -->
 
@@ -263,7 +251,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Termini previst de conservació**|Les dades seran conservades durant el termini necessari per|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 15 -->
 
@@ -282,7 +269,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Categories d’interessats**|- Persones sol·licitants<br>- Persones usuàries<br>- Representants legals|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 16 -->
 
@@ -295,7 +281,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Descripció**<br>**general**<br>**de**<br>**les**<br>**mesures**<br>**tècniques**<br>**i**<br>**organitzatives de seguretat**|Les activitats de tractament que duu a terme l’Ajuntament es<br>desenvolupen<br>tant<br>de<br>forma<br>automatitzada<br>com<br>no<br>automatitzada.<br>Les<br>mesures<br>de<br>seguretat<br>tècniques<br>i<br>organitzatives implantades s’adrecen a garantir, de forma<br>particular: el control d’accés físic als equipaments on es<br>processen les dades, el control dels suports que poden contenir<br>les dades personals, el control de l’emmagatzemament de les<br>dades, el control dels usuaris autoritzats a accedir a les dades i<br>del tipus d’accés que hi fan, el control de la transmissió de les<br>dades i el seu transport i el control de la disponibilitat i integritat<br>de les dades.|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 17 -->
 
@@ -310,7 +295,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Categories de dades personals**|Dades identificatives:<br>-<br>Nom i cognoms<br>-<br>DNI/NIE/Passaport/Targeta de resident<br>-<br>Signatura manuscrita<br>-<br>Signatura electrònica<br>-<br>Telèfon fix<br>-<br>Telèfon mòbil<br>-<br>Targeta sanitària<br>-<br>Imatge<br>-<br>Veu<br>Dades de característiques personals:<br>-<br>Sexe<br>-<br>Dades familiars<br>-<br>Data de naixement<br>-<br>Lloc de naixement<br>-<br>Edat<br>-<br>Nacionalitat<br>-<br>Llengua materna<br>Dades de circumstàncies socials:<br>-<br>Situació familiar<br>Dades acadèmiques o professionals:<br>-<br>Formació i titulacions<br>-<br>Historial acadèmic<br>Dades economicofinanceres i d’assegurances:<br>-<br>Dades bancàries|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 18 -->
 
@@ -333,7 +317,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Categories de dades personals**|Dades identificatives:<br>-<br>Nom i cognoms<br>-<br>DNI/NIE/Passaport/Targeta de resident<br>-<br>Adreça postal|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 19 -->
 
@@ -354,7 +337,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Base jurídica**|- Consentiment de la persona afectada, d’acord amb l’article|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 20 -->
 
@@ -370,7 +352,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Descripció**<br>**general**<br>**de**<br>**les**<br>**mesures**<br>**tècniques**<br>**i**<br>**organitzatives de seguretat**|Les activitats de tractament que duu a terme l’Ajuntament es<br>desenvolupen<br>tant<br>de<br>forma<br>automatitzada<br>com<br>no<br>automatitzada.<br>Les<br>mesures<br>de<br>seguretat<br>tècniques<br>i<br>organitzatives implantades s’adrecen a garantir, de forma<br>particular: el control d’accés físic als equipaments on es<br>processen les dades, el control dels suports que poden contenir<br>les dades personals, el control de l’emmagatzemament de les|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 21 -->
 
@@ -386,7 +367,6 @@ dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d�
 |**Categories de dades personals**|Dades identificatives:<br>-<br>Nom i cognoms<br>-<br>DNI/NIE/Passaport/Targeta de resident<br>-<br>Número de la Seguretat Social o mutualitat<br>-<br>Adreça postal<br>-<br>Adreça electrònica<br>-<br>Telèfon fix<br>-<br>Telèfon mòbil<br>-<br>Signatura manuscrita<br>-<br>Signatura electrònica<br>-<br>Empremta dactilar<br>-<br>Imatge<br>-<br>Nom d’usuari<br>-<br>Identificador personal<br>-<br>Número de registre personal<br>-<br>Targeta sanitària<br>Dades de característiques personals:<br>-<br>Sexe<br>-<br>Estat civil<br>-<br>Dades familiars<br>-<br>Data de naixement<br>-<br>Lloc de naixement<br>-<br>Edat<br>-<br>Nacionalitat<br>-<br>Característiques físiques<br>-<br>Informe d’aptitud psicològica|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 22 -->
 
@@ -409,7 +389,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Finalitats del tractament**|Manteniment de l’agenda institucional, les cites amb càrrecs|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 23 -->
 
@@ -426,7 +405,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 
 ## **<u>AT 13: ACTIVITATS DE TRACTAMENT DE L’ÀMBIT DE LA GESTIÓ DELS SISTEMES</u>** 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 24 -->
 
@@ -441,7 +419,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Categories de dades personals**|Dades identificatives:<br>-<br>Nom i cognoms<br>-<br>Adreça postal<br>-<br>Adreça electrònica<br>-<br>Telèfon fix<br>-<br>Telèfon mòbil<br>-<br>Imatge<br>-<br>Veu<br>-<br>Nom d’usuari<br>-<br>Número de registre personal<br>-<br>Signatura manuscrita<br>-<br>Signatura electrònica<br>-<br>Matrícula<br>-<br>IP<br>Dades de característiques personals:<br>-<br>Sexe<br>-<br>Estat civil<br>-<br>Data de naixement<br>-<br>Lloc de naixement<br>-<br>Edat<br>-<br>Nacionalitat<br>-<br>Llengua materna<br>Dades d’ocupació professional:<br>-<br>Lloc de treball<br>-<br>Cos i escala<br>-<br>Categoria i grau|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 25 -->
 
@@ -454,7 +431,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Descripció**<br>**general**<br>**de**<br>**les**<br>**mesures**<br>**tècniques**<br>**i**<br>**organitzatives de seguretat**|Les activitats de tractament que duu a terme l’Ajuntament es<br>desenvolupen<br>tant<br>de<br>forma<br>automatitzada<br>com<br>no<br>automatitzada.<br>Les<br>mesures<br>de<br>seguretat<br>tècniques<br>i<br>organitzatives implantades s’adrecen a garantir, de forma<br>particular: el control d’accés físic als equipaments on es<br>processen les dades, el control dels suports que poden contenir<br>les dades personals, el control de l’emmagatzemament de les<br>dades, el control dels usuaris autoritzats a accedir a les dades i<br>del tipus d’accés que hi fan, el control de la transmissió de les<br>dades i el seu transport i el control de la disponibilitat i integritat<br>de les dades.|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 26 -->
 
@@ -468,7 +444,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Categories de dades personals**|Dades identificatives:<br>-<br>Nom i cognoms<br>-<br>DNI/NIE/Passaport/Targeta de resident<br>-<br>Número de la seguretat social<br>-<br>Adreça postal<br>-<br>Adreça electrònica<br>-<br>Telèfon fix<br>-<br>Telèfon mòbil<br>Dades de característiques personals:<br>-<br>Informe d’aptitud psicològica<br>-<br>Sexe<br>-<br>Estat civil<br>-<br>Data de naixement<br>-<br>Lloc de naixement|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 27 -->
 
@@ -484,7 +459,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 
 ## **AT 15: ACTIVITATS DE TRACTAMENT DE L’ÀMBIT DE SEGURETAT CIUTADANA** 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 28 -->
 
@@ -495,7 +469,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Finalitats del tractament**|- Gestió de la seguretat pública<br>- Gestió del Registre d’armes i gestió dels permisos d’armes de<br>competència municipal<br>- Actuacions de la grua municipal<br>- Gestió i control dels vehicles abandonats<br>- Gestió del dipòsit de vehicles i gestió del cobrament de taxes<br>associades<br>- Gestió i control dels objectes perduts<br>- Recollida d’animals abandonats<br>- Custòdia de detinguts<br>- Actuacions de mediació<br>- Actuacions amb fins policials<br>- Assegurar la protecció i seguretat de les persones i béns del<br>municipi.<br>- Prevenció de situacions de risc i el manteniment de l'ordre<br>públic (mitjançant la tramitació de denúncies, atestats,<br>informes tècnics, tramitació de citacions judicials, tramitació<br>de permisos d'armes, el funcionament de les juntes de<br>seguretat i relacions amb altres cossos de seguretat) i el<br>control de la via pública (control i informació d'activitats a la<br>via pública, autoritzacions d'ocupacions de la via pública,<br>tramitació d'expedients de vehicles abandonats o mal<br>estacionats, gestió d'objectes perduts, ordenació del trànsit,<br>gestió de les zones d'aparcament, control d'animals<br>domèstics abandonats, etc.)<br>- Garantir la seguretat de les persones, béns i instal·lacions<br>- Registre del control de visites a les seus i instal·lacions<br>municipals<br>- Gestió de les intervencions de la policia local<br>- Creació d’expedients de les intervencions de la policia local,<br>amb la recollida de les dades de fets, persones i entitats<br>implicades<br>- Col·laboració de la policia municipal amb organismes judicials<br>i altres cossos de seguretat pública<br>- Enregistrament de trucades i comunicacions amb els<br>ciutadans<br>- Gestió i manteniment dels càrrecs i grups operatius en cas<br>d’activació de qualsevol emergència i/o simulacre, mitjançant<br>la creació de llistes dels grups operatius<br>- Enviament de missatges i alertes relacionades amb la<br>seguretat pública en el municipi<br>- Autoritzacions per a les zones de càrrega i descàrrega<br>- Gestió de les activitats de manteniment i gestió de la mobilitat|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 29 -->
 
@@ -507,7 +480,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Categories de destinataris de**<br>**comunicacions**|- Jutjats i tribunals<br>- Altres Administracions Públiques<br>- Forces i Cossos de Seguretat|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 30 -->
 
@@ -525,7 +497,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Dades identificatives**|-Nom i cognoms<br>-DNI/NIF/NIE/Passaport/Targeta de resident<br>-Número de la Seguretat Social o Mutualitat<br>-Adreça postal<br>-Adreça electrònica<br>-Telèfon fix<br>-Telèfon mòbil<br>-Signatura manuscrita<br>-Signatura electrònica<br>-Empremta dactilar<br>-Imatge<br>-Veu<br>-Nom d’usuari<br>-Identificador personal<br>-Número de registre personal|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 31 -->
 
@@ -537,7 +508,6 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Dades**<br>**d’ocupació**<br>**professional**|-Lloc de treball<br>-Cos i escala<br>-Categoria i grau<br>-Dades no econòmiques de nòmina<br>-Historial laboral<br>-Dades de seguiment de l’activitat laboral<br>-Faltes i sancions<br>-Situació de desocupació<br>-(...)|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 
 <!-- pàgina 32 -->
 
@@ -547,5 +517,4 @@ C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02
 |**Dades de categories**<br>**especials**|-Origen ètnic o racial<br>-Opinions polítiques<br>-Conviccions religioses o filosòfiques<br>-Afiliació sindical<br>-Dades genètiques<br>-Dades biomètriques<br>-Dades relatives a la salut<br>-Dades relatives a la vida sexual o les orientacions<br>sexuals<br>-Dades relatives a l condemnes i infraccions penals o<br>mesures connexes|
 
 
-C/ Sant Cristòfol,  s/n. 08756 – La Palma de Cervelló Tel.  93 – 672.02.02 Fax  93 – 672.01.25
 

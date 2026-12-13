@@ -79,7 +79,6 @@ _Base imposable:                                                                
 
 **_Segon-_** _NOTIFICAR la resolució al  promotor de la  llicència urbanística._ 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -123,7 +122,6 @@ _Sobremunt, 30 de juliol de 2010_
 
 _Amb data d’avui l’alcaldessa presidenta de l’Ajuntament de Sobremunt fent ús de les facultats legals ha dictat el següent Decret:_ 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -153,7 +151,6 @@ _Sobremunt, 30 de juliol  de  2010 (hi figuren les signatures de l’alcaldessa 
 
 _Se ha recibido un escrito de la Sección Primera de la Sala Contencioso Administrativa del Tribunal Superior de Justicia de Cataluña por el cual se comunica la interposición de recurso de casación, contra la Sentencia núm. 518/2010, de 20 de mayo de 2010, dictada por la Sección 1ª de la Sala de lo Contencioso-Administrativo, del Tribunal Superior de Justicia de Cataluña, en el recurso contencioso 319/2009, interpuesto por Telefónica Móviles España S.A., contra la Ordenanza fiscal reguladora de la tasa por aprovechamiento especial del_ 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -189,7 +186,6 @@ _La Intervenció municipal ha emès informe del compte general en data  30 d’a
 
 _FONAMENTS JURÍDICS_ 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -227,7 +223,6 @@ _D’aquest Decret se’n donarà compte en la propera sessió de Ple municipal 
 
 _Sobremunt,  13 de setembre de  2010 (hi figuren les signatures de l’alcaldessa i el secretari)_ 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -271,7 +266,6 @@ _Sobremunt,  13 de setembre de  2010 (hi figuren les signatures de l’alcaldess
 
 **<u>Ordenança Fiscal núm. 28</u>** 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -312,7 +306,6 @@ _Sobremunt,  13 de setembre de  2010 (hi figuren les signatures de l’alcaldess
 
 - **34 La quantia de la taxa es determinarà aplicant les tarifes següents:** 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 9 -->
 
@@ -353,7 +346,6 @@ _Sobremunt,  13 de setembre de  2010 (hi figuren les signatures de l’alcaldess
 
 **1) Es publicarà la relació d’Ordenances que es deroguen i s’aproven per primer cop.** 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 10 -->
 
@@ -383,7 +375,6 @@ _Atès que, el Lluçanès, com a entitat administrativa té arrels històriques 
 
 _Atès que en altres divisions territorials de tipus cultural el Lluçanès fou i és reconegut, com és el cas de l’arxiprestat d’Olost (1854) que comprenia la major part del Lluçanès (incloent també Sora), aquesta divisió eclesiàstica fou important des d’un punt de vista cultural especialment durant els segles XIX i XX._ 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 11 -->
 
@@ -409,7 +400,6 @@ _Atès als resultats de l’estudi de viabilitat comarcal del Lluçanès encarre
 
 _TENINT COM A REFERÈNCIA ELS FONAMENTS DE DRET SEGÜENTS_ 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 12 -->
 
@@ -471,7 +461,6 @@ L’expedient es podrà consultar a les oficines municipals en el termini de 15 
 
 Les reclamacions i/o al·legacions, en cas que n’hi hagin, s’hauran de presentar dins el termini esmentat davant l’Ajuntament per qualsevol dels mitjans establerts en la Llei 30/1992, de 26 de novembre, de règim jurídic de les administracions públiques i del procediment administratiu comú. 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 14 -->
 
@@ -503,7 +492,6 @@ Les reclamacions i/o al·legacions, en cas que n’hi hagin, s’hauran de prese
 
 **11.** Proposta d’acord al Ple per la l’aprovació de la relació de factures (annex 2) informades favorablement per l’interventor per import total de 34.492,54 €. 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 15 -->
 
@@ -598,7 +586,6 @@ _Per tant,_
 
 - **_Estat de modificació de crèdit: en tancar l’exercici hi ha unes modificacions en els crèdits pressupostaris per un import total de 17.345,00 €._** 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 17 -->
 
@@ -636,7 +623,6 @@ _Atès que per això és necessari portar a terme una neteja del padró fiscal d
 |_33952706Z_|_MARTIN CASALS AMBLAS_|_B-4537-MU_|_VOLKSWAGEN JETTA 1.6 5v_|
 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 18 -->
 
@@ -672,7 +658,6 @@ _5. Atès que l’activitat que es proposa està inclosa en l’annex III, d’a
 
 _1. Atorgar a la senyora Mercè Vilamitjana  Vilageliu  la llicència ambiental per exercir l’activitat allotjament rural en modalitat de masoveria a Cal Moliner , classificada en l’apartat annex III  d’activitats sotmeses a règim de comunicació en el grup 12.56 Establiments de turisme rural en tots els grups i modalitats._ 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat
 
 <!-- pàgina 19 -->
 
@@ -704,4 +689,3 @@ El secretari
 
 Joaquima Casas Parés Josep Muntal Julià 
 
-<u>Cal Tic.- 08589 Sobremunt (Barcelona)</u> Telèfon: 938527071 – Fax: 938527071  E-mail: sobremunt@diba.cat

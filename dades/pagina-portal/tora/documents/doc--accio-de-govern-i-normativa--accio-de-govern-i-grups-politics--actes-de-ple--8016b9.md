@@ -88,7 +88,6 @@ S’aprova per unanimitat dels presents.
 
 “El document més antic que es disposa d’aquest dolmen és la Memòria dels treballs d’excavació que es van fer l’any 1916 i porta per títol _“EXCAVACIONES EN EL DOLMEN DE LLANERA”,_ feta per l’arqueòleg _“JUAN SERRA VILARÓ”_ i editada a Madrid per la _“Junta Superior de Excavaciones y Antigüedades”._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -110,7 +109,6 @@ Per altra banda, en el número 11 de la revista _“PYRENAE”_ , editat l’any
 
 També el llibre _“INVENTARI DEL PATRIMONI ARQUEOLÒGIC, ARQUITECTÒNIC I ARTÍSTIC DE LA SEGARRA – VOLUM II – TORÀ”_ , editat l’any 2000 per la Fundació Jordi Cases i Llebot, del qual en són autors els historiadors Jordi Oliva i Llorens, Maria Garganté i Llanes i Josep Ros i Mateu, i l’investigador autodidacta Jaume Coberó i Coberó, recull en les pàgines 82,83 i 84 la fitxa del Dolmen de Llanera. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -142,7 +140,6 @@ En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d�
 
 El Sr. Alcalde inicia l’explicació del punt dient que va tenir una reunió a Lleida amb l’arqueòleg i es van brindar a fer l’expedient atesa la importància del Dolmen, simplement volen que l’Ajuntament s’involucrin per aquest motiu enlloc d’aprovar-ho per Junta de Govern Local tal com em van indicar 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -172,7 +169,6 @@ S’aprova per unanimitat dels presents.
 
 **Acord:** Sotmetre aquest punt de l’ordre del dia en la propera sessió plenària. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -210,7 +206,6 @@ _Per tot el que resta manifestat, ambdós parts convenen els següents_
 
 ## **_PRIMER.- OBJECTE DEL CONVENI_** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -248,7 +243,6 @@ _L’aportació que fa l’ajuntament es podrà reduir si el Consell Comarcal ob
 
 _El  conveni s’extingirà :_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -284,7 +278,6 @@ FONAMENTS DE DRET:
 
 La Legislació aplicable a l'assumpte és la següent: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -322,7 +315,6 @@ En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d�
 
 El Sr. Alcalde explica el conveni dels serveis comarcals dient que la valoració que ha presentat el Consell Comarcal de la Segarra és en base als últims tres exercicis. I Un cop acabat l’any 2017 es farà un promig 2015-2016-2017 i es calcularà l’aportació de cara al 2018. El Consell demana 9.000 € aproximadament per un conjunt de serveis i s’han d’agafar tots o cap, alguns no són necessaris però d’altres sí, mirant l’històric només el servei d’arquitectura, un servei, necessari es passa de 10.700 € l’any 2014 a 9.120 € l’any 2015 i 5.630 € aproximadament l’any 2016. Aquest 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -364,7 +356,6 @@ El Sr. Alcalde li respon que es una compensació d’alguna factura pendent.
 
 El Sr. Alcalde informa al Ple que s’ha rebut resposta de la petició que es va fer i aquesta ha estat negativa perquè consideren que el parc de bombers ja està ben dotat i ja es mirarà de fer alguna cosa. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -400,7 +391,6 @@ El Sr. Alcalde li respon que es pot queixar com a regidora però no per fer mass
 
 La Sra. Mercè VALLS i QUEROL respon que aquest pou està en un terreny particular però la qualitat de l’aigua no era bona, es van fer 2 perforacions per veure si serviria en un futur però no va ser així. L’Ajuntament no va posar cap diner perquè aquests diners van venir de l’ACA. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -426,5 +416,4 @@ Núria CASTELLÀ i GOU
 
 Magí COSCOLLOLA i ANDREU 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

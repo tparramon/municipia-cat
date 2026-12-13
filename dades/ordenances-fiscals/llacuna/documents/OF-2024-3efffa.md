@@ -46,7 +46,6 @@ Plaça Major, 1   -   08779 LA LLACUNA   -   Tel. 93 897 60 63   -   Fax. 93 897
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 Ordenança fiscal núm. 18 Reguladora per la prestació del servei d’escola bressol 
 
@@ -70,7 +69,6 @@ Plaça Major, 1   -   08779 LA LLACUNA   -   Tel. 93 897 60 63   -   Fax. 93 897
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 _1.- S’ha millorat la redacció de l’article 6.2 paràgraf 3 per fer referència a disposicions legals en comptes de a determinacions legals._ 
 
@@ -100,7 +98,6 @@ llacuna@diba.cat – www.ajuntamentlallacuna.cat
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 _d’altres amb necessitats especials, i s’acrediti que els ingressos de la unitat familiar de la persona beneficiària del programa no superen l’import del salari mínim interprofessional._ 
 
@@ -134,7 +131,6 @@ Plaça Major, 1   -   08779 LA LLACUNA   -   Tel. 93 897 60 63   -   Fax. 93 897
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 |_Tarifa 1 . Pagament Inicial_|_EUR_|
 |---|---|

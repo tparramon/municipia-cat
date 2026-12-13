@@ -80,7 +80,6 @@ Regles particulars d’aplicació
 
 - b) Si, com a conseqüència de la col.locació de veles, marquesines, separadors, barbacoes i altres elements auxiliars, es delimita una superfície més gran que la que ocupen les taules i les cadires, es prendrà la superior com a base de càlcul. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -116,7 +115,6 @@ C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: ba
 
 3. Totes les actuacions de gestió i recaptació que dugui a terme l'Organisme de Gestió Tributària s'ajustaran al que preveu la normativa vigent i a la seva Ordenança General de Gestió, Inspecció i Recaptació, aplicable als processos de gestió dels ingressos locals, la titularitat dels quals correspon als Municipis de la província de Barcelona que delegaren les seves facultats en la Diputació. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -126,5 +124,4 @@ La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació
 
 vist i plau l’alcaldessa, La secretària interventora, Anna Magem i Marsó, Miriam Menéndez Galceran 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

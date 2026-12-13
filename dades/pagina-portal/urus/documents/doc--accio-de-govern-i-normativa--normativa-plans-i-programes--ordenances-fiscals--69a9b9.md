@@ -49,9 +49,7 @@ d’ **URÚS**
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 ### **Article 1.- Fonament i naturalesa** 
 
@@ -83,9 +81,7 @@ a) Quan s’ha comès una infracció tributària simple, de l’import de la san
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 c) En supòsits de cessament de les activitats de la societat, de l’import de les obligacions tributàries pendents en la data de cessament. 
 
@@ -119,7 +115,6 @@ Si els danys fossin irreparables, l’Ajuntament serà indemnitzat en quantia ig
 
 ### d’ **URÚS** 
 
-(GIRONA) 
 
 No es podrà condonar ni total, ni parcialment, les indemnitzacions ni el reintegrament als què es refereix aquest article. 
 
@@ -149,9 +144,7 @@ El període impositiu és el temps durant el qual s’ha efectuat el gaudiment d
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 l’ajuntament amb una antelació mínima de quinze dies al termini d’acabament, als efectes de que se’ls concedeixi la corresponent pròrroga de llicència o autorització d’ocupació. 
 

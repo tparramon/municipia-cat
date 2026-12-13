@@ -54,7 +54,6 @@ JGL241121
 
 <!-- pàgina 2 -->
 
-JGL241121 
 
 **14.- CONTRACTE MENOR SERVEIS REPARACIÓ ESCOMESA ELÈCTRICA CAMP DE FUTBOL** 
 
@@ -84,7 +83,6 @@ JGL241121
 
 <!-- pàgina 3 -->
 
-JGL241121 
 
 <mark>“Rehabilitació i Millora Equipaments Esportius", una despesa de 657,27 euros, (IVA inclòs) a TARTERA S.A amb CIF A08436248, per un canviador de bolquers al wc adaptat del bar del camp de fútbol municipal així com l´adaptació dels punts de llum mitjançant leds.(Exp.3114/21).</mark> 
 
@@ -106,7 +104,6 @@ JGL241121
 
 <!-- pàgina 4 -->
 
-JGL241121 
 
 <mark>Caldrà presentar un assumeix visat de direcció de les obres.</mark> 
 
@@ -134,7 +131,6 @@ JGL241121
 
 <!-- pàgina 5 -->
 
-JGL241121 
 
 **<mark>- Exp. 3006/21</mark>** <mark>.- Autoritzar a xxx, per realitzar a la finca sita al Cr. Girona, xxx, treballs consistents en l'ampliació de l'entrada del gual.</mark> 
 
@@ -162,7 +158,6 @@ JGL241121
 
 <!-- pàgina 6 -->
 
-JGL241121 
 
 <mark>La autorització resta condicionada a la conformitat de la comunitat de propietaris en la forma legalment o estatutària establerta.</mark> 
 
@@ -190,7 +185,6 @@ JGL241121
 
 <!-- pàgina 7 -->
 
-JGL241121 
 
 <mark>(1% del pressupost).</mark> 
 
@@ -218,7 +212,6 @@ JGL241121
 
 <!-- pàgina 8 -->
 
-JGL241121 
 
 <mark>dipòsit per a la posterior gestió.</mark> 
 
@@ -248,7 +241,6 @@ D'acord amb els informes tècnics que consten a l'expedient, s'acorda:
 
 <!-- pàgina 9 -->
 
-JGL241121 
 
 <mark>2021-2022, entre elles les corresponents a llibres, material, sortides, menjador i activitats extraescolars de primària de l’Escola Tiziana, Lola Anglada i alumnes de Tiana a escoles de Montgat, obrint-se la corresponent convocatòria.</mark> 
 
@@ -282,7 +274,6 @@ Atès que segon resulta de l’informe dels serveis tècnics municipals que cons
 
 <!-- pàgina 10 -->
 
-JGL241121 
 
 de Contractes del Sector Públic,  el contracte menor per a la creació d’un web per donar visibilitat i promoció als artistes i emprenedors tianencs, com a resultat del procés de pressupostos participatius , d’acord amb l’oferta presentada i l’informe  dels serveis tècnics que consta a l’expedient. 
 
@@ -304,7 +295,6 @@ Atès que segon resulta de l’informe dels serveis tècnics municipals que cons
 
 <!-- pàgina 11 -->
 
-JGL241121 
 
 A l’Ajuntament de Tiana li resulta d’interès de disposar d’un acompanyament, seguiment i avaluació de la seva activitat participativa i comunitària durant els anys 2021, 2022 i 2023, en el marc dels acords possibles entre una administració i una universitat pública per a una finalitat comuna. 
 
@@ -326,7 +316,6 @@ Tercer.- De conformitat amb la Disposició Addicional Novena de la Llei 19/2014 
 
 <!-- pàgina 12 -->
 
-JGL241121 
 
 # **9.- LICITACIÓ OBRES DE RESTAURACIÓ SOSTENIBLE DELS LOCALS ASSOCIATIUS A CALS FRARES .** 
 
@@ -383,7 +372,6 @@ Cas de no complir el requeriment en el termini assenyalat, s’entendrà que l�
 
 <!-- pàgina 14 -->
 
-JGL241121 
 
 l’import del 3% del pressupost base de licitació, iva exclòs, en concepte de penalitat. 
 
@@ -415,7 +403,6 @@ Aprovar la següent liquidació:
 
 <!-- pàgina 15 -->
 
-JGL241121 
 
 # **Exp. 3039/21** 
 
@@ -449,7 +436,6 @@ PARCEL·LA 1
 
 <!-- pàgina 16 -->
 
-JGL241121 
 
 Dades generals: -Superfície ...470,00m2 
 
@@ -489,7 +475,6 @@ Amplada mínima...14,00m (art. 342)
 
 <!-- pàgina 17 -->
 
-JGL241121 
 
 Edificabilitat màx...1m2/m2= 402,00m2 Ocupació màx....40%= 160,80m2 
 
@@ -515,7 +500,6 @@ La Planta Baja, con una superficie total construida de noventa y siete metros y 
 
 <!-- pàgina 18 -->
 
-JGL241121 
 
 LINDA: Al Frente, entrando (tomando como referencia el total y frontal del edificio desde la calle Verge de la Mercé) con espacio común de su uso exclusive que le separa de la calle de su situación, par donde tiene entrada; al Fondo, con espacio común de su uso exclusivo; a la izquierda, Norte, con finca de la que se segrega; a la Derecha, Sur, con espacio común de su uso exclusivo. 
 
@@ -539,7 +523,6 @@ Atès que segon resulta de l’informe dels serveis tècnics municipals que cons
 
 <!-- pàgina 19 -->
 
-JGL241121 
 
 1.- Aprovar, a l’emparament de l’establert a l’article 118 de la Llei 9/2017 de Contractes del Sector Públic,  el contracte menor per a la reparació d’escomesa elèctrica al camp de futbol, d’acord amb l’oferta presentada i l’informe  dels serveis tècnics que consta a l’expedient. 
 
@@ -557,7 +540,6 @@ Atès que per part de Brofar Concesiones y Servicios S.L. s’ha interposat recu
 
 <!-- pàgina 20 -->
 
-JGL241121 
 
 # **16.- LICITACIÓ SERVEI DOCENT PER AL PROJECTE DE DIVERSIFICACIÓ CURRICULAR A L’INSTITUT TIANA.** 
 
@@ -585,7 +567,6 @@ segons les valoracions següents:
 
 <!-- pàgina 21 -->
 
-JGL241121 
 
 ### =” VALORACIÓ ECONÒMICA DE NOU GRADO 
 
@@ -630,7 +611,6 @@ Un cop resolt els dos criteris les puntuacions finals son les següents.
 
 <!-- pàgina 22 -->
 
-JGL241121 
 
 Cas de no complir el requeriment en el termini assenyalat, s’entendrà que l’empresa licitadora retira la seva oferta, havent de procedir a exigir l’import del 3% del pressupost base de licitació, iva exclòs, en concepte de penalitat. 
 
@@ -654,7 +634,6 @@ Per això s’acorda:
 
 <!-- pàgina 23 -->
 
-JGL241121 
 
 Atesa la necessitat urgent i inajornable de la creació d'una borsa de personal per a la cobertura de necessitats del servei corresponents a la categoria de Tècnic/a de medi Ambient, pel procediment de selecció mitjançant el sistema de concurs. 
 
@@ -672,7 +651,6 @@ En virtut de tot això, s’acorda:
 
 <!-- pàgina 24 -->
 
-JGL241121 
 
 <u>Segon.- Aprovar les bases per les quals es regirà la referida convocatòria.</u> 
 

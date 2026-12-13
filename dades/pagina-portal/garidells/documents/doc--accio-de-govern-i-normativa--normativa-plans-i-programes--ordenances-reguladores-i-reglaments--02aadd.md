@@ -82,7 +82,6 @@ La neteja i ordre del lloc ocupat és responsabilitat del beneficiari autoritzat
 
 2. Les llicències atorgades s’entendran caducades després de la data expressament assenyalada en les mateixes. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 3 -->
 
@@ -116,7 +115,6 @@ Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@els
 
 2. Les quantitats exigibles d’acord amb les tarifes es liquidaran per aprofitament sol·licitat o realitzat i seran irreductibles segons els períodes assenyalats, i en tot cas per semestres. 3. En tot tipus d’aprofitament i ocupacions l’obligació del pagament neix en el moment de sol·licitar la corresponent llicència. Per aquests efectes, juntament amb la sol·licitud d’autorització per gaudir de l’aprofitament especial, es presentaran les dades per liquidació o es complimentarà l’imprès d’autoliquidació. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 4 -->
 
@@ -130,9 +128,7 @@ Les infraccions i sancions en matèria tributària es regiran d’acord al que p
 
 Aquesta ordenança fiscal, aprovada provisionalment pel Ple de la Corporació en sessió realitzada el 4 d’octubre de 2005, i començarà a regir el dia 1r. de gener de 2006, i continuarà vigent mentre no se n’acordi la modificació o derogació. En cas de modificació parcial els articles no modificats restaran vigents. BOP DE TARRAGONA – Núm. 294 Dissabte, 24-12-2005 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 5 -->
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 

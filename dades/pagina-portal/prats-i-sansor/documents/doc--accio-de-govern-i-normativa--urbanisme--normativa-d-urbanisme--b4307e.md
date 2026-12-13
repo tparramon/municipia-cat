@@ -69,7 +69,6 @@ b) Establir la substitució integral o parcial de les infraestructures d'urbanit
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 
 <!-- pàgina 3 -->
 
@@ -96,7 +95,6 @@ Els plans de millora urbana han de concretar les reserves necessàries per als s
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 
 <!-- pàgina 4 -->
 
@@ -127,7 +125,6 @@ Tingui's en compte que d'acord amb allò que s'ha fixat en la Disposició Addici
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 
 <!-- pàgina 5 -->
 
@@ -150,7 +147,6 @@ a) Els plans de millora urbana que afecten el seu terme municipal i que són pro
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 
 <!-- pàgina 6 -->
 
@@ -179,7 +175,6 @@ a) Han de citar-se personalment al tràmit d'informació pública a les persones
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 
 <!-- pàgina 7 -->
 
@@ -204,7 +199,6 @@ En el cas de què algun dels informes sectorials sigui discrepant, si són vincu
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 
 <!-- pàgina 8 -->
 
@@ -227,7 +221,6 @@ Segons disposa l'article 85.1 del Text Refós de la Llei d'Urbanisme de Cataluny
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 
 <!-- pàgina 9 -->
 
@@ -250,5 +243,4 @@ Prats i Sansor, a la data de la signatura
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 

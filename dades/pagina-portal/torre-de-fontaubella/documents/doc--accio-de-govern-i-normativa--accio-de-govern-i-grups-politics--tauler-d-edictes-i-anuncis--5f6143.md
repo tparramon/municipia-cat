@@ -136,7 +136,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 _A l’efecte d’elaborar l’expedient, que per part de secretaria intervenció es confeccionen els documents necessaris per a formar el pressupost general de la Corporació així com emetre els informes corresponents_ 
 
@@ -174,7 +173,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 funcionament dels serveis i, en conseqüència l’efectiva anivellació del pressupost 
 
@@ -194,7 +192,6 @@ L’article 21 de la LOEPSF disposa que en cas d'incompliment de l'objectiu d'es
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 6. L’article 23 de la LOEPSF disposa que els plans econòmic-financers elaborats per les corporacions locals hauran d'estar aprovats pel Ple de la Corporació. Aquests plans han de ser aprovats en el termini màxim de dos mesos des de la presentació i la seva posada en marxa no podrà excedir de tres mesos des de la constatació de l'incompliment. 
 
@@ -212,7 +209,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 ## CONCLUSIONS 
 
@@ -244,7 +240,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 de l’exercici n (indicar any anterior al de l’aprovació del pressupost) amb aquell que es desprèn del pressupost del n+1 (any del pressupost que s’aprova). 
 
@@ -264,7 +259,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 ## 3. COMPLIMENT DE L’OBJECTIU DEL DEUTE PÚBLIC: 
 
@@ -280,7 +274,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 ## ANNEX 1 _ESTABILITAT PRESSUPOSTARIA 
 
@@ -341,7 +334,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 ## 3. Càlcul de la capacitat o necessitats de finançament 
 
@@ -382,7 +374,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |(+)Préstecs|-|-|
 |---|---|---|
@@ -410,7 +401,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 15 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 ## ANNEX 3 _ COMPLIMENT DE L’OBJECTIU DEL DEUTE PÚBLIC 
 
@@ -430,7 +420,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 17 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Expedient: 4315150006-2023-0000190, Aprovació del pressupost municipal per a l'exercici 2024 Document: Informe de Secretaria-Intervenció. Informe preceptiu, d’acord amb l'ordenat per l'Alcaldia en l’informe de necessitats que figura en l’expedient electrònic, i en compliment d'allò que s'ha fixat en l'article 3.3 a) del Reial decret 128/2018, de 16 de març, pel qual es regula el Règim Jurídic dels funcionaris d'Administració Local amb habilitació de caràcter nacional, emeto el següent informe en l’expedient de referència. 
 
@@ -458,7 +447,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 18 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 _A l’efecte d’elaborar l’expedient, que per part de secretaria intervenció es confeccionen els documents necessaris per a formar el pressupost general de la Corporació així com emetre els informes corresponents_ 
 
@@ -498,7 +486,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 19 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 ## Fonaments jurídics 
 
@@ -532,7 +519,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 20 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 3. L’article 168.4 del TRLRHL  disposa que sobre la base dels pressupostos i estats de previsió de l’entitat local, organismes autònoms, el president de l'entitat formarà el pressupost general i el remetrà, informat per la Intervenció i amb els annexos i documentació complementària detallats en l'apartat 1 de l'article 166 i en el present article, al Ple de la corporació abans del dia 15 d'octubre per la seva aprovació, esmena o devolució. 
 
@@ -558,7 +544,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 21 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 7. L’article 171 del TRLRHL estableix que contra l’aprovació definitiva del pressupost es podrà interposar directament recurs contenciós administratiu. 
 
@@ -582,7 +567,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 22 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 d’abril, de bases de règim local, requerint-se l’acord majoria simple d’acord amb l’art. 47 de l’esmentada Llei. 
 
@@ -616,7 +600,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 23 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |CAPÍTOL 1: DESPESES DE PERSONAL|183.133,76|
 |---|---|
@@ -637,7 +620,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 25 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Expedient: 4315150006-2023-0000190, Aprovació del pressupost municipal per a l'exercici 2024 Document: 02.2 Annex 2 Bases execució Responsable: Alcalde Identificació del responsable: Albert Sabaté Rull 
 
@@ -685,7 +667,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 26 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |Base 25. Bestretes de caixa fixa. ................................................................................................ 23|
 |---|
@@ -731,7 +712,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 27 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 ### **TÍTOL I. PRINCIPIS GENERALS, ÀMBIT D’APLICACIÓ, CRÈDITS I MODIFICACIONS DE CRÈDIT.** 
 
@@ -753,7 +733,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 28 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 1.- Les presents bases per a l’execució del pressupost general municipal corresponen a aquest Ajuntament de La Torre de Fontaubella a per a l’exercici 2024 i tindran la mateixa vigència temporal que aquest. 
 
@@ -781,7 +760,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 29 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 s’estableix la vinculació a nivell de concepte: 
 
@@ -821,7 +799,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 30 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 pressupostària. 
 
@@ -849,7 +826,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 31 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |Transferències de crèdits que suposin<br>modificacions entre diferents àrees de<br>despesa, a excepció dels augments i<br>baixes del capítol 1 que afectin<br>despeses de personal|Transferències de crèdits, augments i<br>baixes del capítol 1 que afectin<br>despeses de personal, fins i tot quan<br>siguin d’àrea de despesa diferent.|
 |---|---|
@@ -875,7 +851,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 32 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |Aplicaciópressupostària|Concepte afectat|
 |---|---|
@@ -903,7 +878,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 33 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 ### **TÍTOL II. DE LES DESPESES** 
 
@@ -923,7 +897,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 34 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 ### **Base 13. Reserva de crèdit** 
 
@@ -949,7 +922,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 35 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 a) La nòmina pel que fa a les retribucions bàsiques i complementàries. b) Les remuneracions pels conceptes de productivitat i gratificacions per serveis especials o hores extres precisaran que estigui acreditat que procedeix abonar les quantitats corresponents al concepte de productivitat i que han estat prestats els serveis especials o les hores extres. c) Les quotes de seguretat social queden justificades mitjançant les liquidacions corresponents. 
 
@@ -981,7 +953,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 36 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 certificat d'aprovació per l'òrgan competent, còpia del conveni degudament subscrit per les parts intervinents o certificat emès per la secretaria de la corporació en el qual s'acrediti que s'ha signat el conveni en qüestió. 
 
@@ -1003,7 +974,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 37 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 6. La intervenció de la comprovació material de la inversió es realitzarà, en tot cas, amb concurrència de l’interventor o del seu delegat a l'acte de recepció de l’obra, servei o adquisició de què es tracte. 
 
@@ -1025,7 +995,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 38 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Excepcionalment, s’autoritza el pagament en compte bancari de tributs, despeses financeres i amortitzacions de préstecs. 
 
@@ -1053,7 +1022,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 39 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 ## **<u>Autorització i disposició de despesa simultànies</u>** 
 
@@ -1087,7 +1055,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 40 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 ### **Base 20. Tramitació de factures** 
 
@@ -1109,7 +1076,6 @@ L'abast de la signatura i, si escau, el contingut de l'informe o certificat, ser
 
 <!-- pàgina 41 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 a) Que la prestació ha estat realitzada, total o parcialment en el cas de certificacions d’obra, pel contractista. 
 
@@ -1137,7 +1103,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 42 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 12. L’Activitat de Fiscalització de Despeses elaborarà un informe trimestral amb la relació de les factures respecte de les quals hagin transcorregut més de tres mesos des que foren anotades i no s’hagi efectuat el reconeixement de l’obligació. 
 
@@ -1157,7 +1122,6 @@ a) Es consideren despeses indegudament compromeses aquelles que són adquirides 
 
 <!-- pàgina 43 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Despeses compromeses sense la corresponent licitació d'un contracte quan aquest fos preceptiu. 
 
@@ -1189,7 +1153,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 44 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - La justificació de la necessitat de promoure la despesa efectuada i la seva idoneïtat per a la finalitat perseguida. 
 
@@ -1219,7 +1182,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 45 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 d’intervenció en què es faci constar que s'està tramitant l'expedient de modificació de crèdits, que la modificació proposada és viable i que en el mateix s'acredita l'existència de recursos per finançar aquesta modificació. b) La proposta d'acord haurà d'expressar que l'aprovació de l'expedient queda condicionada a l'existència del crèdit suficient i adequat. 
 
@@ -1239,7 +1201,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 46 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 #### **CAPÍTOL II: PROCEDIMENTS ESPECIALS.** 
 
@@ -1263,7 +1224,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 47 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 8. Abans del termini de tres mesos des del lliurament efectiu dels fons al perceptor, s’hauran d’haver justificat tots els comptes i reintegrar al a tresoreria municipal l’import no justificat o sobrant. 
 
@@ -1285,7 +1245,6 @@ a) L’import de la bestreta.
 
 <!-- pàgina 48 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 b) Les despeses que es poden atendre c) Les persones habilitades per al moviment de fons que seran personal funcionari, laboral fix, o el Regidor Competent. 
 
@@ -1303,7 +1262,6 @@ b) Les despeses que es poden atendre c) Les persones habilitades per al moviment
 
 <!-- pàgina 49 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 1. L’aprovació de la plantilla i de la relació de llocs de treball per part del Ple suposa l’autorització i disposició de la despesa derivada de les retribucions bàsiques i complementàries, i serveix de suport pel document comptable AD. 
 
@@ -1329,7 +1287,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 50 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 ### **Base 28. Préstecs reintegrables** 
 
@@ -1353,7 +1310,6 @@ a) Les indemnitzacions per raó del servei seran les establertes en la normativa
 
 <!-- pàgina 51 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 3. Un cop conformades pels responsables, es passaran a la Intervenció abans del dia 10 de cada mes, als efectes de fiscalització. 
 
@@ -1377,7 +1333,6 @@ Es pagaran assistències per la participació en tribunals d’oposicions i conc
 
 <!-- pàgina 52 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Les assistències meritaran per sessió, amb independència de si aquesta s’estén a més d’un dia, i en tot cas es meritarà una única assistència en el supòsit que es faci més d’una sessió en el mateix dia. 
 
@@ -1405,7 +1360,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 53 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
    - acreditativa que les obres, serveis, subministraments o prestacions de qualsevol naturalesa facturades, s'han executat íntegrament conforme a l'estipulat i a plena satisfacció, i que l'import facturat és el correcte. 
 
@@ -1433,7 +1387,6 @@ La validació de poders, qualsevol que sigui l’efecte, i, en particular, pel q
 
 <!-- pàgina 54 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 compra o transferència de valors o d’altres instruments financers. 
 
@@ -1457,7 +1410,6 @@ a) Informe de necessitat que inclou la justificació de la necessitat de formali
 
 <!-- pàgina 55 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 mantingui obertes comptes operatius de Tresoreria i/o restringits de recaptació. Aquesta sol·licitud es podrà realitzar per qualsevol medi telemàtic. 
 
@@ -1487,7 +1439,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 56 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 l’Ajuntament, així com trobar-se al corrent en el compliment de les seves obligacions tributàries i davant de la Seguretat Social, mitjançant certificat. e) Els beneficiaris de subvencions econòmiques hauran de justificar abans de finalitzar l’any en què es concedeixin l’efectiva aplicació dels fons a la finalitat objecte de foment, mitjançant la presentació de la següent documentació: 
 
@@ -1509,7 +1460,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 57 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Amb les entitats o associacions que figuren en el Pressupost com a beneficiàries de les subvencions o ajudes es signarà el corresponent conveni. El conveni haurà de contenir els següents punts: 
 
@@ -1543,7 +1493,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 58 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Fiscalitzada de conformitat la justificació, serà aprovarà per l’òrgan competent per a la despesa. 
 
@@ -1575,7 +1524,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 59 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 7. Els expedients de concessió, reintegrament, anul·lació i revocació de subvencions es tramitaran per qui tingui atribuïda la gestió de la despesa. 
 
@@ -1599,7 +1547,6 @@ L’autorització o realització de despeses de caràcter plurianual es subordin
 
 <!-- pàgina 60 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 #### **CAPÍTOL I: PROCEDIMENT GENERAL D’EXECUCIÓ DELS INGRESSOS** 
 
@@ -1629,7 +1576,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 61 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 compensacions, tant si la liquidació es troba en període voluntari de pagament o en període executiu, una vegada emès l’informe de la Intervenció Municipal, seran aprovades per l’òrgan competent i posteriorment, es notificarà, als serveis de BASE gestió d'ingressos per al seu cobrament. 
 
@@ -1657,7 +1603,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 62 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 prelació dels pagaments d’acord amb allò establert a la normativa vigent. 
 
@@ -1681,7 +1626,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 63 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 ### **Base 45. Fiances i dipòsits** 
 
@@ -1711,7 +1655,6 @@ Per a l’efectiva devolució de fiances i dipòsits s’ha d’acreditar el com
 
 <!-- pàgina 64 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 hauran d’aplicar-se al pressupost que es liquida. 
 
@@ -1746,7 +1689,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 65 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 ### **TÍTOL VI. CONTROL I FISCALITZACIÓ** 
 
@@ -1774,7 +1716,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 66 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 lineal d’amortització constant. 
 
@@ -1812,7 +1753,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 67 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 pressupost, així com per a la resolució dels dubtes que puguin sorgir en la seva aplicació, cal ajustar-se al que resolgui el Ple de la corporació, amb informe previ de la Intervenció de Fons. 
 
@@ -1822,7 +1762,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 69 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Expedient: 4315150006-2023-0000190, Aprovació del pressupost municipal per a l'exercici 2024 Document: 02.4 Annex 4 Inversions 2024 Responsable: Alcalde Identificació del responsable: Albert Sabaté Rull 
 
@@ -1853,7 +1792,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 70 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |639.00|ALTRES INVERSIONS NOVES ASSOCIADES AL FUNCIONAMENT OPERATIU<br>DELS SERVEIS|6.565,67|
 |---|---|---|
@@ -1887,7 +1825,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 71 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |765.00|DE COMARQUES|5,00|
 |---|---|---|

@@ -62,7 +62,6 @@ El codi de referència, en color verd, és el vàlid / El codi jeràrquic només
 
 <!-- pàgina 2 -->
 
-Visualització <mark>AJUNTAMENTS</mark> 
 
 
 ## Generalitat de Catalunya Departament de Cultura **_Direcció General del Patrimoni Cultural_** 
@@ -110,9 +109,7 @@ El codi de referència, en color verd, és el vàlid / El codi jeràrquic només
 
 <!-- pàgina 3 -->
 
-Visualització <mark>AJUNTAMENTS</mark> 
 
-Generalitat de Catalunya Departament de Cultura **_Direcció General del Patrimoni Cultural_** 
 
 
 # **MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC)** 
@@ -158,9 +155,7 @@ El codi de referència, en color verd, és el vàlid / El codi jeràrquic només
 
 <!-- pàgina 4 -->
 
-Visualització <mark>AJUNTAMENTS</mark> 
 
-Generalitat de Catalunya Departament de Cultura **_Direcció General del Patrimoni Cultural_** 
 
 
 # **MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC)** 
@@ -206,9 +201,7 @@ El codi de referència, en color verd, és el vàlid / El codi jeràrquic només
 
 <!-- pàgina 5 -->
 
-Visualització <mark>AJUNTAMENTS</mark> 
 
-Generalitat de Catalunya Departament de Cultura **_Direcció General del Patrimoni Cultural_** 
 
 
 # **MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC)** 
@@ -254,7 +247,6 @@ El codi de referència, en color verd, és el vàlid / El codi jeràrquic només
 
 <!-- pàgina 6 -->
 
-Visualització <mark>AJUNTAMENTS</mark> 
 
 
 ## Generalitat de Catalunya Departament de Cultura **_Direcció General del Patrimoni Cultural_** 
@@ -302,9 +294,7 @@ El codi de referència, en color verd, és el vàlid / El codi jeràrquic només
 
 <!-- pàgina 7 -->
 
-Visualització <mark>AJUNTAMENTS</mark> 
 
-Generalitat de Catalunya Departament de Cultura **_Direcció General del Patrimoni Cultural_** 
 
 
 # **MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC)** 
@@ -350,9 +340,7 @@ El codi de referència, en color verd, és el vàlid / El codi jeràrquic només
 
 <!-- pàgina 8 -->
 
-Visualització <mark>AJUNTAMENTS</mark> 
 
-Generalitat de Catalunya Departament de Cultura **_Direcció General del Patrimoni Cultural_** 
 
 
 # **MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC)** 
@@ -397,9 +385,7 @@ El codi de referència, en color verd, és el vàlid / El codi jeràrquic només
 
 <!-- pàgina 9 -->
 
-Visualització <mark>AJUNTAMENTS</mark> 
 
-Generalitat de Catalunya Departament de Cultura **_Direcció General del Patrimoni Cultural_** 
 
 
 # **MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC)** 

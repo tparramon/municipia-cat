@@ -36,7 +36,6 @@ JGL030523
 
 <!-- pàgina 2 -->
 
-JGL030523 
 
 **<mark>7.- EXPEDIENT 1139/2023. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS 8.EXPEDIENT 1000/2023.LIQUIDACIÓ SERVEI DE TELEASSISTÈNCIA .</mark>** 
 
@@ -64,7 +63,6 @@ JGL030523
 
 <!-- pàgina 3 -->
 
-JGL030523 
 
 **<mark>ESPECTACLE FIRA 5 DE MAIG 24.- EXPEDIENT 1241/2023. DESPESA CONTRACTACIÓ DE 30 JOCS GEGANTS DE FUSTA PER LA FESTA MAJOR PETITA. 25.- EXPEDIENT 1228/2023. DESPESA LLIBRET BIBLIOTECA. 26.- EXPEDIENT 1229/2023. DESPESA MATERIAL PER A LA CANTATA 2023 27.- EXPEDIENT 1188/2023. RELACIÓ DE DESPESES. 28.- EXPEDIENT 1170/2023. CONTRACTACIÓ ASSESSORAMENT JURÍDIC REDACCIÓ AL·LEGACIONS PDU METROPOLITÀ REDACTAT PER L'AMB</mark>** 
 
@@ -93,7 +91,6 @@ JGL030523
 
 <!-- pàgina 4 -->
 
-JGL030523 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 24 d’abril de 2023, obrant a l’expedient.</mark> 
 
@@ -121,7 +118,6 @@ JGL030523
 
 <!-- pàgina 5 -->
 
-JGL030523 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures: 220230002659</mark> 
 
@@ -154,7 +150,6 @@ JGL030523
 
 <!-- pàgina 6 -->
 
-JGL030523 
 
 <mark>pressupost vigent, "Ajuts Socials", una despesa de 79 euros per ajut d'ulleres.</mark> 
 
@@ -182,7 +177,6 @@ JGL030523
 
 <!-- pàgina 7 -->
 
-JGL030523 
 
 <mark>Vista la proposta presentada per GRUP VIADA MATARÓ S.L, obrant a l’expedient.</mark> 
 
@@ -210,7 +204,6 @@ JGL030523
 
 <!-- pàgina 8 -->
 
-JGL030523 
 
 <mark>vigent.</mark> 
 
@@ -244,7 +237,6 @@ JGL030523
 
 <!-- pàgina 9 -->
 
-JGL030523 
 
 <mark>10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -276,7 +268,6 @@ JGL030523
 
 <!-- pàgina 10 -->
 
-JGL030523 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -304,7 +295,6 @@ JGL030523
 
 <!-- pàgina 11 -->
 
-JGL030523 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -326,7 +316,6 @@ JGL030523
 
 <!-- pàgina 12 -->
 
-JGL030523 
 
 <mark>Per la present, de conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022 de 25 d'abril la Junta de Govern Local:</mark> 
 
@@ -348,7 +337,6 @@ JGL030523
 
 <!-- pàgina 13 -->
 
-JGL030523 
 
 <mark>Sector Públic.</mark> 
 
@@ -380,7 +368,6 @@ JGL030523
 
 <!-- pàgina 14 -->
 
-JGL030523 
 
 <mark>l'adjudicatari del servei, Sr. M. O. R.</mark> 
 
@@ -406,7 +393,6 @@ JGL030523
 
 <!-- pàgina 15 -->
 
-JGL030523 
 
 <mark>La Junta de Govern Local</mark> 
 
@@ -433,7 +419,6 @@ JGL030523
 
 <!-- pàgina 16 -->
 
-JGL030523 
 
 <mark>1.- Acceptar la  renuncia  presentada per la Sra. M. C. S. , amb DNI XXX3233XX, respecte l'arrendament del local comercial núm. 1 del Passatge Moragas.</mark> 
 
@@ -465,7 +450,6 @@ JGL030523
 
 <!-- pàgina 17 -->
 
-JGL030523 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -491,7 +475,6 @@ JGL030523
 
 <!-- pàgina 18 -->
 
-JGL030523 
 
 **<mark>21.- EXPEDIENT 28/2021. LIQUIDACIÓ DELS DISTINTIUS D’APARCAMENT A L’AJUNTAMENT DE MONTGAT, DE L’ANY 2021.</mark>** 
 
@@ -521,7 +504,6 @@ JGL030523
 
 <!-- pàgina 19 -->
 
-JGL030523 
 
 # **<mark>Fonaments de dret</mark>** 
 
@@ -551,7 +533,6 @@ JGL030523
 
 <!-- pàgina 20 -->
 
-JGL030523 
 
 # **<mark>JOCS GEGANTS DE FUSTA PER LA FESTA MAJOR PETITA.</mark>** 
 
@@ -581,7 +562,6 @@ JGL030523
 
 <!-- pàgina 21 -->
 
-JGL030523 
 
 <mark>l’oferta presentada per registre en data 2023-E-RE-1211 de 19 d’abril de 2023.</mark> 
 
@@ -617,7 +597,6 @@ JGL030523
 
 <!-- pàgina 22 -->
 
-JGL030523 
 
 <mark>general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -645,7 +624,6 @@ JGL030523
 
 <!-- pàgina 23 -->
 
-JGL030523 
 
 <mark>Vista la proposta presentada per REPROMABE obrant a l’expedient.</mark> 
 
@@ -675,7 +653,6 @@ JGL030523
 
 <!-- pàgina 24 -->
 
-JGL030523 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures: 220230002667.</mark> 
 
@@ -737,7 +714,6 @@ JGL030523
 
 <!-- pàgina 26 -->
 
-JGL030523 
 
 <mark>per unanimitat.</mark> 
 
@@ -759,7 +735,6 @@ JGL030523
 
 <!-- pàgina 27 -->
 
-JGL030523 
 
 <mark>públic; Reglament general de la Llei de contractes de les administracions públiques aprovat pel Reial decret 1098/2001, de 12 d’octubre, en tot allò no modificat ni derogat per les disposicions esmentades anteriorment</mark> 
 
@@ -793,7 +768,6 @@ hd
 
 Ps
 
-JGL030523
 
 certifico.
 

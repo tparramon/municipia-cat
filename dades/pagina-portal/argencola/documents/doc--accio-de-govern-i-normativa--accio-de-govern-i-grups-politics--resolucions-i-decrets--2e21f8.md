@@ -58,9 +58,7 @@ Pag. 1
 
 <!-- pàgina 2 -->
 
-Total Pàgines: 7 
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
@@ -97,9 +95,7 @@ Data: 21/10/2026
 
 <!-- pàgina 3 -->
 
-Total Pàgines: 7 
 
-Data: 21/10/2026 
 
 **Ajuntament d'Argençola** 
 
@@ -137,9 +133,7 @@ Data: 21/10/2026
 
 <!-- pàgina 4 -->
 
-Total Pàgines: 7 
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
@@ -177,9 +171,7 @@ Data: 21/10/2026
 
 <!-- pàgina 5 -->
 
-Total Pàgines: 7 
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
@@ -217,9 +209,7 @@ Data: 21/10/2026
 
 <!-- pàgina 6 -->
 
-Total Pàgines: 7 
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
@@ -257,9 +247,7 @@ Data: 21/10/2026
 
 <!-- pàgina 7 -->
 
-Total Pàgines: 7 
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 

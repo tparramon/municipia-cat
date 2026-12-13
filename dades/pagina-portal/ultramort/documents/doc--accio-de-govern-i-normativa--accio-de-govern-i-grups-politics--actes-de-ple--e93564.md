@@ -68,11 +68,8 @@ Sotmeses les propostes d’urgència a votació, s’aproven per unanimitat.
 
 <!-- pàgina 2 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000183 
 
 AJUNTAMENT 
 
@@ -127,13 +124,10 @@ Davant la impossibilitat de demorar fins l’exercici següent la realització d
 
 <!-- pàgina 3 -->
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000183 
 
 AJUNTAMENT 
 
-ÒRGAN 
 
 Codi Segur de Verificació: 4a0c0e79-1f57-4055-a150-717383f4de34 Origen: Administració Identificador document original: ES_L01172039_2023_24355453 Data d'impressió: 12/12/2023 11:07:16 Pàgina 3 de 10 
 
@@ -184,11 +178,8 @@ L’Alcaldia informa al Ple que seguint amb la subscripció del conveni aprovat 
 
 <!-- pàgina 4 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000183 
 
 AJUNTAMENT 
 
@@ -229,11 +220,8 @@ Ambdues parts es reconeixen mútuament la capacitat legal per formalitzar aquest
 
 <!-- pàgina 5 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000183 
 
 AJUNTAMENT 
 
@@ -298,11 +286,8 @@ Aquest mecanisme té com a funció:
 
 <!-- pàgina 6 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000183 
 
 AJUNTAMENT 
 
@@ -361,11 +346,8 @@ Si, un cop transcorregut el termini indicat en el requeriment, l’incompliment 
 
 <!-- pàgina 7 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000183 
 
 AJUNTAMENT 
 
@@ -406,11 +388,8 @@ L’Alcaldia informa al Ple que seguint amb la subscripció del conveni aprovat 
 
 <!-- pàgina 8 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000183 
 
 AJUNTAMENT 
 
@@ -467,11 +446,8 @@ Les dues parts convenen el conveni específic de col·laboració a l’empara de
 
 <!-- pàgina 9 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000183 
 
 AJUNTAMENT 
 
@@ -530,11 +506,8 @@ I, com a prova de conformitat amb el contingut d’aquest conveni, el signen a l
 
 <!-- pàgina 10 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000183 
 
 AJUNTAMENT 
 

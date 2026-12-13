@@ -60,7 +60,6 @@ Ambdues Parts intervenen en virtut dels seus respectius càrrecs i en l’exerci
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 8dca1a2a-231d-4011-9e92-f8f1b591787e Origen: Administració Identificador document original: ES_L01081000_2021_11432282 Data d'impressió: 10/03/2021 11:31:31 Pàgina 2 de 20 
 
-REGISTRE D'ENTRADA E2021000207 
 
 SIGNATURES 1.- TCAT P Sònia Martínez Juli, 08/03/2021 15:45 2.- CPISR-1 C Ramon Bonaterra Moltó, 10/03/2021 11:27 
 
@@ -89,7 +88,6 @@ Que, per tot el manifestat anteriorment, el CCAE i l’Ajuntament manifesten int
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 8dca1a2a-231d-4011-9e92-f8f1b591787e Origen: Administració Identificador document original: ES_L01081000_2021_11432282 Data d'impressió: 10/03/2021 11:31:31 Pàgina 3 de 20 
 
-REGISTRE D'ENTRADA E2021000207 
 
 AJUNTAMENT 
 
@@ -167,7 +165,6 @@ c) <mark>Servei de tramitacions administratives relacionades amb l’emissió de
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 8dca1a2a-231d-4011-9e92-f8f1b591787e Origen: Administració Identificador document original: ES_L01081000_2021_11432282 Data d'impressió: 10/03/2021 11:31:31 Pàgina 5 de 20 
 
-REGISTRE D'ENTRADA E2021000207 
 
 ÒRGAN AJUNTAMENT SIGNATURES 1.- TCAT P Sònia Martínez Juli, 08/03/2021 15:45 2.- CPISR-1 C Ramon Bonaterra Moltó, 10/03/2021 11:27 
 
@@ -212,7 +209,6 @@ _Drets i obligacions de l’Ajuntament:_
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 8dca1a2a-231d-4011-9e92-f8f1b591787e Origen: Administració Identificador document original: ES_L01081000_2021_11432282 Data d'impressió: 10/03/2021 11:31:31 Pàgina 6 de 20 
 
-REGISTRE D'ENTRADA E2021000207 
 
 SIGNATURES 1.- TCAT P Sònia Martínez Juli, 08/03/2021 15:45 2.- CPISR-1 C Ramon Bonaterra Moltó, 10/03/2021 11:27 
 
@@ -253,7 +249,6 @@ SIGNATURES 1.- TCAT P Sònia Martínez Juli, 08/03/2021 15:45 2.- CPISR-1 C Ramo
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 8dca1a2a-231d-4011-9e92-f8f1b591787e Origen: Administració Identificador document original: ES_L01081000_2021_11432282 Data d'impressió: 10/03/2021 11:31:31 Pàgina 7 de 20 
 
-REGISTRE D'ENTRADA E2021000207 
 
 AJUNTAMENT 
 
@@ -346,7 +341,6 @@ E2021000207
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 8dca1a2a-231d-4011-9e92-f8f1b591787e Origen: Administració Identificador document original: ES_L01081000_2021_11432282 Data d'impressió: 10/03/2021 11:31:31 Pàgina 9 de 20 
 
-REGISTRE D'ENTRADA E2021000207 
 
 SIGNATURES 1.- TCAT P Sònia Martínez Juli, 08/03/2021 15:45 2.- CPISR-1 C Ramon Bonaterra Moltó, 10/03/2021 11:27 
 
@@ -389,7 +383,6 @@ SIGNATURES 1.- TCAT P Sònia Martínez Juli, 08/03/2021 15:45 2.- CPISR-1 C Ramo
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 8dca1a2a-231d-4011-9e92-f8f1b591787e Origen: Administració Identificador document original: ES_L01081000_2021_11432282 Data d'impressió: 10/03/2021 11:31:31 Pàgina 10 de 20 
 
-REGISTRE D'ENTRADA E2021000207 
 
 AJUNTAMENT 
 
@@ -463,7 +456,6 @@ SIGNATURES 1.- TCAT P Sònia Martínez Juli, 08/03/2021 15:45 2.- CPISR-1 C Ramo
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 8dca1a2a-231d-4011-9e92-f8f1b591787e Origen: Administració Identificador document original: ES_L01081000_2021_11432282 Data d'impressió: 10/03/2021 11:31:31 Pàgina 12 de 20 
 
-REGISTRE D'ENTRADA E2021000207 
 
 ÒRGAN AJUNTAMENT SIGNATURES 1.- TCAT P Sònia Martínez Juli, 08/03/2021 15:45 2.- CPISR-1 C Ramon Bonaterra Moltó, 10/03/2021 11:27 
 
@@ -496,7 +488,6 @@ REGISTRE D'ENTRADA E2021000207
 
 <!-- pàgina 13 -->
 
-REGISTRE D'ENTRADA E2021000207 
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 8dca1a2a-231d-4011-9e92-f8f1b591787e Origen: Administració Identificador document original: ES_L01081000_2021_11432282 Data d'impressió: 10/03/2021 11:31:31 Pàgina 13 de 20 
 
@@ -539,7 +530,6 @@ TCAT P Sònia Signat digitalment per TCAT P Martínez Juli - DNI Sònia Martíne
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 8dca1a2a-231d-4011-9e92-f8f1b591787e Origen: Administració Identificador document original: ES_L01081000_2021_11432282 Data d'impressió: 10/03/2021 11:31:31 Pàgina 14 de 20 
 
-REGISTRE D'ENTRADA E2021000207 
 
 ÒRGAN AJUNTAMENT SIGNATURES 1.- TCAT P Sònia Martínez Juli, 08/03/2021 15:45 2.- CPISR-1 C Ramon Bonaterra Moltó, 10/03/2021 11:27 
 

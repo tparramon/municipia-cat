@@ -89,7 +89,6 @@ SEGON.- De la present resolució se’n donarà compte al Ple a la primera sessi
 
 17131 Rupià 
 
-<u>ajuntament@rupia.cat</u>
 
 <!-- pàgina 3 -->
 
@@ -127,7 +126,6 @@ MANCOMUNITAT D´AIGUA DELS MUNICIPIS DE FOIXÀ, PARLAVÀ, RUPIÀ I ULTRAMORT : S
 
 Plaça d’Avall, 1                                                                                                        Tel. 972.769.274 17131 Rupià 
 
-<u>ajuntament@rupia.cat</u>
 
 <!-- pàgina 4 -->
 
@@ -145,4 +143,3 @@ El President Signat digitalment Daniel Serrano per Daniel Serrano Torró - DNI T
 
 17131 Rupià 
 
-<u>ajuntament@rupia.cat</u>

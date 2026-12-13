@@ -71,11 +71,9 @@ Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electro
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 **SIGNAT** 
 
@@ -120,17 +118,13 @@ L’esborrany de l’acta de la sessió número 17/2023 de caràcter ordinària 
 
 Atès que la Llei 2/2023 de 20 de febrer, reguladora de la protecció a les persones que informen sobre infraccions normatives i lluita contra la corrupció, va incorporar al dret espanyol la Directiva (UE) 2019/1937 del Parlament Europeu i del Consell, de 23 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 **SIGNAT** 
 
@@ -167,17 +161,13 @@ Es proposa al Ple de la corporació l’adopció dels següents:
 
 ## **ACORDS** 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 **SIGNAT** 01/03/2024 14:49 
 
@@ -218,17 +208,13 @@ ESTAT
 
 Atès que aquesta Comissió Especial de Comptes, en sessió celebrada el dia 30 de novembre de 2023, ja va dictaminar favorablement els referits comptes municipals, després d’analitzar la documentació establerta en l’article 209 del text refós de la Llei reguladora de les Hisendes Locals, aprovat per RDL 2/2004, 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 **SIGNAT** 01/03/2024 14:49 
 
@@ -261,17 +247,13 @@ _1.- El Pressupost municipal de l’exercici 2022... no respecte l’art. 19.Dos
 
 _2.- El pagament de la nomina del secretari interventor, Sr. Jordi Argerich Codina..., va ocupar la plaça en data 25/5/2021 i va renunciar a finals de febrer de 2022. Al cap de poc temps d’ocupar la plaça es va auto-assignar un trienni sense que hagi constància de cap acord municipal de reconeixement d’aquest_ 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -310,17 +292,13 @@ CONSIDERANT que l’escrit de reclamació a l’aprovació del Compte General de
 
 CONSIDERANT que la primera al·legació (lletra a) no es admissible, per quan la seva interessada argumentació no se sosté ja què l’expedient facilitat pels serveis administratius de l’Ajuntament estava ordenat; i, que si el recurrent 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -353,9 +331,7 @@ Per altra banda, en relació “ _Malgrat això, l’Alcaldia en va ordenar el r
 
 CONSIDERANT que la segona al·legació (lletra b-3) no es admissible per quan la simple argumentació interessada de part: “ _Dubtes sobre la correcta tramitació de tres expedients de modificació de crèdits al pressupost municipal de 2022_ ” per si mateixa no té cap base legal per entrar en el fons de la qüestió. 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 8 -->
 
@@ -365,7 +341,6 @@ IDENTIFICADORS
 
 Núm.: **2024/1** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -398,17 +373,13 @@ Per tot això, la Comissió Especial de Comptes, proposa al Ple de la Corporaci�
 
 ## **La proposta va ser aprovada per unanimitat** . 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -443,17 +414,13 @@ Aquesta situació s’ha vist agreujada en l’escenari actual de sequera. En aq
 
 Per les raons exposades, l’Ajuntament ha sol·licitat la connexió a la xarxa d’abastament d’aigua en alta del sistema Ter-Llobregat. 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -484,9 +451,7 @@ L’ens ATL, amb la signatura del conveni, adquireix els següents compromisos:
 
 ATL aprovarà el Projecte constructiu de connexió dels Prats de Rei a la xarxa Ter – Llobregat, prèvia tramitació administrativa corresponent, durant la qual es donarà audiència als afectats i se sol·licitaran els informes urbanístics als Ajuntaments afectats. Es fa constar expressament que aquestes obres donaran compliment al Pla d’Inversions i Renovacions d’ATL i a la planificació hidrològica i que tenen la naturalesa d’obres d’abast i interès supramunicipal en la mesura que quedaran integrades a la xarxa de subministrament en alta Ter-Llobregat. i es destinaran al servei públic que presta ATL. 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 11 -->
 
@@ -496,7 +461,6 @@ IDENTIFICADORS
 
 Núm.: **2024/1** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -535,9 +499,7 @@ Per tot l’exposat, es proposa a l’Ajuntament Ple l’adopció dels següents
 
 **Primer:** Aprovar el conveni amb l’ens d’abastament d’aigua Ter Llobregat per a l’execució de les obres de connexió a la xarxa Ter-Llobregat, amb els següents compromisos per part d’aquest Ajuntament: 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 12 -->
 
@@ -547,7 +509,6 @@ IDENTIFICADORS
 
 Núm.: **2024/1** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -584,17 +545,13 @@ Una vegada recepcionades per part d’ATL les obres de connexió, l’Ajuntament
 
 **Quart.-** Notificar aquest acord a l’ens Ter Llobregat. 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -629,9 +586,7 @@ Aquesta situació de debilitat financera es va veure intensificada per l'inici d
 
 En aquests difícils anys, la suspensió de les regles fiscals ha donat als ajuntaments una bomba d'oxigen per continuar col·laborant amb l'estat i les 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 14 -->
 
@@ -641,7 +596,6 @@ IDENTIFICADORS
 
 Núm.: **2024/1** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -680,17 +634,13 @@ La incertesa actual sobre la continuació d'aquesta mesura per a l'any 2024 gene
 
 **La proposta va ser aprovada per unanimitat** . 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -721,17 +671,13 @@ Atès que l’article 31 de la Llei 12/2007, d’11 d’octubre, de serves socia
 
 Atès que el Consell Comarcal de l’Anoia és un ens que té com a principal objectiu la prestació de serveis als ajuntaments de la comarca de l’Anoia, 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -770,17 +716,13 @@ Per tal de consolidar la implantació del primer cicle d’educació infantil en
 
 La implantació dels ensenyaments de primer cicle d’educació infantil en les escoles rurals s’ha de dur a terme d’acord amb el procediment i els requisits que es determinen 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 **SIGNAT** 
 
@@ -819,9 +761,7 @@ Per tot l’exposat, es proposa a l’Ajuntament Ple l’adopció dels següents
 
 Vist que el Departament d’Acció Climàtica, Alimentació i Agenda Rural, mitjançant l’ordre ACC/235/2023, de 27 d’octubre ha aprovat les bases reguladores de les subvencions per a actuacions de millora ambiental del medi 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 18 -->
 
@@ -831,7 +771,6 @@ IDENTIFICADORS
 
 Núm.: **2024/1** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -870,17 +809,13 @@ Per tot això, acordo, es proposa a l’Ajuntament Ple l’adopció dels següen
 
 **Primer:** Aprovar la presentació d’aquesta sol·licitud, i la realització de les actuacions projectades per un import total de 109.978,30 € IVA Inclòs. 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -919,9 +854,7 @@ Atès que l’estat d’Ingressos conté les estimacions de tots els recursos ec
 
 Atès que les bases d’execució del Pressupost contenen les adaptacions necessàries a les disposicions generals en matèria pressupostària a que ja s’ha fet esment, així com a l’organització i circumstàncies del propi Ajuntament de manera que es possibiliti una millor gestió, establint les prevencions oportunes per a la millor realització de les despeses i recaptació dels recursos econòmics. 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 20 -->
 
@@ -931,7 +864,6 @@ IDENTIFICADORS
 
 Núm.: **2024/1** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 **SIGNAT** 
 
@@ -988,9 +920,7 @@ En conseqüència, des de l’àrea d’Hisenda es proposa al ple de la Corporac
 |CAPÍTOL 9. PASSIUS FINANCERS|12.500,00|
 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 21 -->
 
@@ -1000,7 +930,6 @@ IDENTIFICADORS
 
 Núm.: **2024/1** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -1054,17 +983,13 @@ El document ha estat signat per :
 |**Denominació**|**Grup**|**Plaça**<br>**ocupada**|**Vacant**|**Total**|
 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 22 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 SIGNATURES 
 
@@ -1111,17 +1036,13 @@ Els Prats de Rei, a la data de la signatura electrònica.
 
 **La proposta va ser aprovada per unanimitat** . 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 23 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -1162,17 +1083,13 @@ Donat que s’ha incomplert els requisits de publicitat que indica l’art. 169.
 
 Per tot l’exposat, es conclou que s’ha incomplert amb els principis d’anualitat i de publicitat, en conseqüència, queda sense efecte la Modificació de Crèdit 1/2023, mitjançant Transferència de Crèdit i la Modificació de Crèdit 2/2023, mitjançant Generació de Crèdit. 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 24 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 **SIGNAT** 
 
@@ -1226,9 +1143,7 @@ En compliment d’allò que disposa l’article 42 del RD 2568/1986, de 28 de no
 |CA L'HUGUET|FRA. 1390 PODA ANUAL PSST.|6.515,85 €|
 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 25 -->
 
@@ -1238,7 +1153,6 @@ IDENTIFICADORS
 
 Núm.: **2024/1** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 **SIGNAT** 
 
@@ -1287,17 +1201,13 @@ ESTAT
 |ENERGIA XXI SLU|FRA. SPR301N0260409 RAVALET||
 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 26 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -1344,17 +1254,13 @@ El document ha estat signat per :
 |JUDIT SOLANS CALDERÓ|TRIBUNAL VOCAL PROCÉS ADMIN. C1 DEL|39,78 €|
 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 27 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 **SIGNAT** 
 
@@ -1408,17 +1314,13 @@ ESTAT
 |ROSAMARIA SABATÉ|DESPESESQUILOMETRATGE AGOST 2023||
 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 28 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -1476,17 +1378,13 @@ El document ha estat signat per :
 |SA|FRA. 23013133 PRODUCTES PISCINA|615,94|
 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 29 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 **SIGNAT** 
 
@@ -1549,9 +1447,7 @@ ESTAT
 |SOLUTIONS SA|PER AIGUA POTABLE|1.090,45 €|
 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 30 -->
 
@@ -1561,7 +1457,6 @@ IDENTIFICADORS
 
 Núm.: **2024/1** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 **SIGNAT** 
 
@@ -1616,9 +1511,7 @@ ESTAT
 |ENERGIA XXI SLU<br>ENERGIA XXI SLU|PUBLIC-POLIGON NOVEMBRE'23<br>FRA. SPR301N0281826 CAMI<br>MORISCO ZONA-S/N E.P<br>NOVEMBRE 2023|144,28 €<br>181,76 €|
 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 31 -->
 
@@ -1628,7 +1521,6 @@ IDENTIFICADORS
 
 Núm.: **2024/1** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 **SIGNAT** 
 
@@ -1681,17 +1573,13 @@ ESTAT
 |ISIDRE VILASECA|FRA. 000119 CONTROL AIGUA<br>|3.254,75 €|
 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 32 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -1742,17 +1630,13 @@ El document ha estat signat per :
 |REBOST CATALÀ|FRA. F2023A3110 LOTS DE NADAL||
 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 33 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -1803,9 +1687,7 @@ El document ha estat signat per :
 
 **22.- DEC_ALC_2023/242** _APROVACIO PERSONACIO JUTJAT CONTENCIOS ADMINISTRATIU _29122023 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 34 -->
 
@@ -1815,7 +1697,6 @@ IDENTIFICADORS
 
 Núm.: **2024/1** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -1876,7 +1757,6 @@ El document ha estat signat per :
 |MANCOMUNITAT<br>APINAS|APORTACIÓ ANY 2022|1.000,00 €|
 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
 Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: 
 
@@ -1884,11 +1764,9 @@ Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electro
 
 <!-- pàgina 35 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 ESTAT 
 
@@ -1936,17 +1814,13 @@ Exhaurit el debat dels assumptes que consten a l’ordre del dia, l’Alcaldessa
 
 Els Prats de Rei, a data de signatura electrònica 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 36 -->
 
-IDENTIFICADORS Núm.: **2024/1** 
 
 **DOCUMENT** 
 
-ACTA PLE (TD10-010): **ACTA_PLE_2024/1__PLE ORDINARI 1/2024 DEL 30 .01.2024_22022024** 
 
 **SIGNAT** 
 
@@ -1971,6 +1845,4 @@ L’Alcaldessa, Carla Casas Valls
 
 Vist-i-plau, Pilar Guitart Isanta 
 
-CODI DE L’EXPEDIENT: 31  NOM DE L’EXPEDIENT: 2024_31_SESSIO DE PLE ORDINARI 01/2024 DEL 30/01/2024 
 
-Plaça Major, 1   08281 Els Prats de Rei *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>

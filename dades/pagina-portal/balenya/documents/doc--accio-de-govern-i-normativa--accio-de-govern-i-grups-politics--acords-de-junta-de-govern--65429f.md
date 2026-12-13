@@ -60,7 +60,6 @@ SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada
 
 <!-- pàgina 2 -->
 
-EXPEDIENT 1046-000016-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 2 de 26 
 
@@ -103,9 +102,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 3 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 3 de 26 
 
@@ -144,9 +141,7 @@ _b) Les obres de reparació que exigeixin la salubritat pública, la seguretat d
 
 <!-- pàgina 4 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 4 de 26 
 
@@ -181,9 +176,7 @@ Quan, amb la llicència d’obres, s’autoritzi l’obertura de rasa a la via p
 
 <!-- pàgina 5 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 5 de 26 
 
@@ -218,9 +211,7 @@ D’acord amb l’art. 9.7 de l’Ordenança fiscal núm. 5 reguladora de l’Im
 
 <!-- pàgina 6 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 6 de 26 
 
@@ -261,9 +252,7 @@ c) Quan s'han ingressat quantitats corresponents a deutes o sancions tributàrie
 
 <!-- pàgina 7 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 7 de 26 
 
@@ -302,9 +291,7 @@ Vist l’informe favorable de Secretaria Intervenció sobre l’existència de l
 
 <!-- pàgina 8 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 8 de 26 
 
@@ -341,9 +328,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 9 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 9 de 26 
 
@@ -384,9 +369,7 @@ Balenyà, a la data de la signatura electrònica
 
 <!-- pàgina 10 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 ÒRGAN 
 
@@ -407,9 +390,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 11 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 11 de 26 
 
@@ -480,9 +461,7 @@ Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Adminis
 
 <!-- pàgina 12 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 12 de 26 
 
@@ -517,9 +496,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 13 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 13 de 26 
 
@@ -562,9 +539,7 @@ Vist l’informe favorable de secretaria intervenció que es transcriu literalme
 
 <!-- pàgina 14 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 14 de 26 
 
@@ -593,9 +568,7 @@ _A la comprovació formal, l'òrgan concedent haurà de comprovar la justificaci
 
 <!-- pàgina 15 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 ÒRGAN 
 
@@ -628,9 +601,7 @@ _Per tot allò exposat anteriorment I normativa vigent reguladora, es CONCLOU :_
 
 <!-- pàgina 16 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 16 de 26 
 
@@ -665,9 +636,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 17 de 26 
 
@@ -685,9 +654,7 @@ Balenyà, a la data de la signatura electrònica
 
 <!-- pàgina 18 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 18 de 26 
 
@@ -720,9 +687,7 @@ Vist l’informe de l’arquitecte municipal, que diu el següent:
 
 <!-- pàgina 19 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 19 de 26 
 
@@ -769,9 +734,7 @@ Materials: pedra de marge o pedra calcària de mida mitjana-gran, col·locada ma
 
 <!-- pàgina 20 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 20 de 26 
 
@@ -808,9 +771,7 @@ _Oriente, parte con el torrente de l'Illa y parte con la vía férrea de Barcelo
 
 <!-- pàgina 21 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 ÒRGAN 
 
@@ -849,9 +810,7 @@ _“Que INSTAL.LACIONS I SERVEIS XAVI HERNANDEZ S.L. es la propietat de la finca
 
 <!-- pàgina 22 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 22 de 26 
 
@@ -884,9 +843,7 @@ _Segons descripció de la escriptura la finca no contempla cap camí de titulari
 
 <!-- pàgina 23 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 23 de 26 
 
@@ -917,9 +874,7 @@ Quan les obres que s’autoritzin es trobin properes a fils telefònics o instal
 
 <!-- pàgina 24 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 24 de 26 
 
@@ -954,9 +909,7 @@ El serveis tècnics municipals podran examinar si les obres o les instal·lacion
 
 <!-- pàgina 25 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 25 de 26 
 
@@ -995,9 +948,7 @@ Atès nou informe d’intervenció que dona conformitat a la comptabilització d
 
 <!-- pàgina 26 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000016-2025 
 
 Codi Segur de Verificació: 8d63d768-7379-40af-90ae-b4f8e1674f22 Origen: Administració Identificador documento: ES_L01081000_2025_25138237 Data d'impressió: 22/12/2025 10:56:06 Pàgina 26 de 26 
 

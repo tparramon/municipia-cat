@@ -55,7 +55,6 @@ d) Se incorporan los conceptos de «cuatriciclo ligero», «cuatriciclo pesado»
 
 DOCUMENT NORMES Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 2 de 31 
 
-EXPEDIENT X2021000500 
 
 SIGNATURES 1.- SERVEIS AOC. Text aprovat per la comissió d'estudi en data 28/4/2021. 
 
@@ -82,11 +81,9 @@ La prioritat dels vianants en l’espai públic ha d’estar per sobre de la res
 
 <!-- pàgina 3 -->
 
-ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
 DOCUMENT NORMES Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 3 de 31 
 
-EXPEDIENT X2021000500 
 
 SIGNATURES 1.- SERVEIS AOC. Text aprovat per la comissió d'estudi en data 28/4/2021. 2.- Francesc Palau Sabater (TCAT) (Secretari - Aprovada inicialment en sessió plenària de data 29/7/2021.), 30/08/2021 11:50 3.- SERVEIS AOC, 26/10/2021 11:53 4.- SERVEIS AOC, 26/11/2021 17:03 5.- SERVEIS AOC. Aquesta ordenança s'ha aprovat definitivament al no presentar-se al.legacions a l'acord d'aprovació inicial pres en sessió plenària de data 29/7/2021, i s'ha publicat en el BOPB de data 25/10/2021. 
 
@@ -125,11 +122,9 @@ Aquests vehicles queden exempts d’autorització administrativa per a conduir i
 
 <!-- pàgina 4 -->
 
-ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2021000500 
 
 Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 4 de 31 
 
@@ -177,11 +172,9 @@ Classificació dels VMP
 
 <!-- pàgina 5 -->
 
-ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2021000500 
 
 Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 5 de 31 
 
@@ -236,11 +229,9 @@ Part de la via, elevada o delimitada d’una altra manera, reservada a la circul
 
 <!-- pàgina 6 -->
 
-ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
 DOCUMENT NORMES Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 6 de 31 
 
-EXPEDIENT X2021000500 
 
 SIGNATURES 
 
@@ -297,7 +288,6 @@ b) Hauran de respectar sempre la prioritat dels vianants.
 
 ÒRGAN 
 
-EXPEDIENT X2021000500 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -356,9 +346,7 @@ especialment destinades.
 
 <!-- pàgina 8 -->
 
-ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2021000500 
 
 DOCUMENT NORMES Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 8 de 31 
 
@@ -411,9 +399,7 @@ d’habilitat mínim que garanteixi la seva seguretat i la de la resta d’usuar
 
 <!-- pàgina 9 -->
 
-ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2021000500 
 
 DOCUMENT NORMES Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 9 de 31 
 
@@ -468,9 +454,7 @@ SIGNATURES 1.- SERVEIS AOC. Text aprovat per la comissió d'estudi en data 28/4/
 
 <!-- pàgina 10 -->
 
-ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2021000500 
 
 DOCUMENT NORMES Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 10 de 31 
 
@@ -515,7 +499,6 @@ Les persones amb mobilitat reduïda que utilitzen vehicles per a desplaçar-se, 
 
 ÒRGAN 
 
-EXPEDIENT X2021000500 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -582,11 +565,9 @@ a) Menors de 12 anys, sempre acompanyats de persones adultes.
 
 <!-- pàgina 12 -->
 
-ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
 DOCUMENT NORMES Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 12 de 31 
 
-EXPEDIENT X2021000500 
 
 SIGNATURES 
 
@@ -663,7 +644,6 @@ SERVEIS DE SUPORT A SECRETARIA
 
 DOCUMENT NORMES Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 13 de 31 
 
-EXPEDIENT X2021000500 
 
 SIGNATURES 
 
@@ -787,9 +767,7 @@ sempre la preferència dels vianants.
 
 <!-- pàgina 15 -->
 
-ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2021000500 
 
 DOCUMENT NORMES Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 15 de 31 
 
@@ -860,9 +838,7 @@ a) Hauran de respectar sempre la preferència dels vianants, que poden utilitzar
 
 <!-- pàgina 16 -->
 
-ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2021000500 
 
 DOCUMENT NORMES Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 16 de 31 
 
@@ -931,9 +907,7 @@ a) Majors de 16 anys.
 
 <!-- pàgina 17 -->
 
-ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2021000500 
 
 DOCUMENT NORMES Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 17 de 31 
 
@@ -996,7 +970,6 @@ Els vehicles de mobilitat personal (VMP), podran circular a les vies ciclables, 
 
 ÒRGAN 
 
-EXPEDIENT X2021000500 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1053,7 +1026,6 @@ a) Majors de 15 anys.
 
 <!-- pàgina 19 -->
 
-EXPEDIENT X2021000500 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1118,7 +1090,6 @@ Els vehicles VMP tipus A i B, no poden circular per la calçada dels carrers 50.
 
 ÒRGAN 
 
-EXPEDIENT X2021000500 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1181,9 +1152,7 @@ Per a la resta d’usuaris, utilitzar el casc és sempre recomanable.
 
 <!-- pàgina 21 -->
 
-ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2021000500 
 
 DOCUMENT NORMES Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 21 de 31 
 
@@ -1232,11 +1201,9 @@ La retirada de bicicletes, i vehicles de mobilitat personal (VMP) es donarà en 
 
 <!-- pàgina 22 -->
 
-ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
 DOCUMENT NORMES Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 22 de 31 
 
-EXPEDIENT X2021000500 
 
 SIGNATURES 
 
@@ -1289,9 +1256,7 @@ Son infraccions greus:
 
 <!-- pàgina 23 -->
 
-ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2021000500 
 
 DOCUMENT NORMES Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 23 de 31 
 
@@ -1362,7 +1327,6 @@ SERVEIS DE SUPORT A SECRETARIA
 
 DOCUMENT NORMES Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 24 de 31 
 
-EXPEDIENT X2021000500 
 
 SIGNATURES 
 
@@ -1405,9 +1369,7 @@ L'entrada en vigor de normes que en un futur deroguin, modifiquin o complementin
 
 <!-- pàgina 25 -->
 
-ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2021000500 
 
 DOCUMENT NORMES Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 25 de 31 
 
@@ -1428,7 +1390,6 @@ El seu període de vigència es mantindrà fins que n'esdevingui la seva modific
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2021000500 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1464,7 +1425,6 @@ DOCUMENT NORMES
 
 SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2021000500 
 
 Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 27 de 31 
 
@@ -1505,7 +1465,6 @@ SIGNATURES
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2021000500 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1544,11 +1503,9 @@ SIGNATURES 1.- SERVEIS AOC. Text aprovat per la comissió d'estudi en data 28/4/
 
 <!-- pàgina 29 -->
 
-ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2021000500 
 
 Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 29 de 31 
 
@@ -1577,11 +1534,9 @@ SIGNATURES
 
 <!-- pàgina 30 -->
 
-ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2021000500 
 
 Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 30 de 31 
 
@@ -1620,11 +1575,9 @@ SIGNATURES
 
 <!-- pàgina 31 -->
 
-ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2021000500 
 
 Codi Segur de Verificació: 4da2c859-085f-4b82-bac6-43000818f2e1 Origen: Administració Identificador document original: ES_L01081000_2021_1647954 Data d'impressió: 26/11/2021 17:06:00 Pàgina 31 de 31 
 

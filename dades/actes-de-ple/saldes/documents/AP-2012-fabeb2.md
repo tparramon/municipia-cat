@@ -52,10 +52,8 @@ Vista la intenció de diversos municipis de la comarca del Berguedà de realitza
 
 <!-- pàgina 2 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 mancomunada les obres, serveis o activitats en les forest d’utilitat pública de la seva propietat per tal d’aprofitar els productes de les actuacions de millora sobre l’arbrat, gestionant de forma sostenible la biomassa i generant energia a través de fonts d’energia renovable. 
 
@@ -85,10 +83,8 @@ Segon.- Comunicar-ho al Departament d’Agricultura, Ramaderia, Pesca, alimentac
 
 <!-- pàgina 3 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 # **<u>3.- APROVACIÓ SI S’ESCAU, DEL CONVENI ESPECÍFIC A FORMALITZAR AMB ELS AJUNTAMENTS DE BAGÀ, BORREDÀ, CERCS, GUARDIOLA DE BERGUEDÀ, LA POBLA DE LILLET, SALDES, SANT JULIÀ DE CERDANYOLA, VALLCEBRE I VILADA EN EL</u> “PROJECTE DE SERVEIS ESPORTIUS EN PETITS MUNICIPIS DE L’ALT** **<u>BERGUEDÀ 2012-2015”</u>** 
 
@@ -118,10 +114,8 @@ _De l’altra, l’AJUNTAMENT DE SANT JULIÀ DE CERDANYOLA, representat per l’
 
 <!-- pàgina 4 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 _Solé i Solano, i assistit del Sr. Luis López García, Secretari de l’Ajuntament._ 
 
@@ -163,10 +157,8 @@ _Per tant el règim jurídic d’aquest ajut serà l’esmentat Protocol General
 
 <!-- pàgina 5 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 _subvencionadora de la Diputació de Barcelona i de les entitats que en depenen, i la Llei General de Subvencions._ 
 
@@ -202,10 +194,8 @@ _En virtut del present Conveni, les parts assumeixen els compromisos següents:_
 
 <!-- pàgina 6 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 ## **_A).- La Diputació de Barcelona (Gerència de Serveis d’Esports):_** 
 
@@ -244,10 +234,8 @@ _Cas que el/la tècnica/a s’incorpori amb posterioritat a la data prevista, l�
 
 <!-- pàgina 7 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 ||||||**Aportac**|**ió anual**||
 |---|---|---|---|---|---|---|---|
@@ -337,10 +325,8 @@ _La vigència del present conveni comprendrà des de l’1 de març de 2012 fins
 
 <!-- pàgina 9 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 _Les modificacions del conveni requeriran la seva prèvia aprovació per les parts signatàries._ 
 
@@ -380,10 +366,8 @@ Primer.- Aprovar la proposta del conveni específic a formalitzar amb els ajunta
 
 <!-- pàgina 10 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 Segon.- Notificar-ho a la Diputació de Barcelona, Àrea d’Esports. 
 

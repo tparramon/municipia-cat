@@ -19,7 +19,6 @@ font:
 
 Prat San, Toni (23/05/2025 11:14 CEST)
 (23/05/2025 12:47 CEST)
-(23/05/2025 19:59 CEST)
 Bruch Franch, Jordi (28/05/2025 14:29 CEST)
 
 Document signat digitalment per:
@@ -77,9 +76,6 @@ s'exerceix contra les dones.
 
 <!-- pàgina 2 -->
 
-Prat San, Toni (23/05/2025 11:14 CEST)
-(23/05/2025 12:47 CEST)
-(23/05/2025 19:59 CEST)
 Bruch Franch, Jordi (28/05/2025 14:29 CEST)
 
 Document signat digitalment per:
@@ -134,9 +130,6 @@ elements substantius del seu exercici, i és responsabilitat de qui encarrega di
 
 <!-- pàgina 3 -->
 
-Prat San, Toni (23/05/2025 11:14 CEST)
-(23/05/2025 12:47 CEST)
-(23/05/2025 19:59 CEST)
 Bruch Franch, Jordi (28/05/2025 14:29 CEST)
 
 Document signat digitalment per:
@@ -199,9 +192,6 @@ compromisos econòmics establerts.
 
 <!-- pàgina 4 -->
 
-Prat San, Toni (23/05/2025 11:14 CEST)
-(23/05/2025 12:47 CEST)
-(23/05/2025 19:59 CEST)
 Bruch Franch, Jordi (28/05/2025 14:29 CEST)
 
 Document signat digitalment per:
@@ -259,9 +249,6 @@ de Dades de les parts en seran les interlocutores.
 
 <!-- pàgina 5 -->
 
-Prat San, Toni (23/05/2025 11:14 CEST)
-(23/05/2025 12:47 CEST)
-(23/05/2025 19:59 CEST)
 Bruch Franch, Jordi (28/05/2025 14:29 CEST)
 
 Document signat digitalment per:
@@ -323,12 +310,9 @@ contenciós administrativa.
 
 <!-- pàgina 6 -->
 
-Prat San, Toni (23/05/2025 11:14 CEST)
 
 Document signat digitalment per:
 
-(23/05/2025 12:47 CEST)
-(23/05/2025 19:59 CEST)
 
 Bruch Franch, Jordi (28/05/2025 14:29 CEST)
 

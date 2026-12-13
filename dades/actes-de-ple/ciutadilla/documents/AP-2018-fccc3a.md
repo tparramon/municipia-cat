@@ -61,7 +61,6 @@ Pàgina 1 de 7
 <!-- pàgina 2 -->
 
 ```
-Acta Ple 18 de juliol de 2018
 ```
 
 
@@ -94,12 +93,10 @@ Per unanimitat són aprovades les actes del ple ordinari del 28 de març de 2018
 |45|27/03/2018|Adhesió contracte subministrament elèctricACM|
 
 
-Pàgina 2 de 7
 
 <!-- pàgina 3 -->
 
 ```
-Acta Ple 18 de juliol de 2018
 ```
 
 
@@ -144,12 +141,10 @@ Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla
 |81|31/05/2018|Aprovació relació de factures 11-18|
 
 
-Pàgina 3 de 7
 
 <!-- pàgina 4 -->
 
 ```
-Acta Ple 18 de juliol de 2018
 ```
 
 
@@ -184,12 +179,10 @@ Amb data 6 de juliol de 2018 s’emet la memòria d’alcaldia referent a l’ex
 
 <u>Altes en Aplicacions de Despeses</u> 
 
-Pàgina 4 de 7
 
 <!-- pàgina 5 -->
 
 ```
-Acta Ple 18 de juliol de 2018
 ```
 
 
@@ -219,12 +212,10 @@ Per tot això, es **PROPOSA** l’aprovació de l’acord següent:
 
 Sotmès l’assumpte a votació, el ple de l’ajuntament, **APROVA** per unanimitat (5 vots) la proposta en tots els seus termes. 
 
-Pàgina 5 de 7
 
 <!-- pàgina 6 -->
 
 ```
-Acta Ple 18 de juliol de 2018
 ```
 
 
@@ -256,12 +247,10 @@ L’Alcalde de la corporació, Óscar Martínez Agustí, en representació de l�
 
 Amb data Maig 2018, ha tingut entrada en aquesta corporació el Document Únic de Protecció Civil Municipal (DUPROCIM), redactat per AURUM Consultoria Ambiental, S.L.U. amb referència 159/0117. 
 
-Pàgina 6 de 7
 
 <!-- pàgina 7 -->
 
 ```
-Acta Ple 18 de juliol de 2018
 ```
 
 
@@ -289,4 +278,3 @@ No havent-hi més assumptes per tractar, el senyor alcalde dona per acabada la s
 
 Vist i plau La secretària, L’Alcalde-President, CPISR-1 C Firmado digitalmente por CPISR-1 C Núria CPISR-1 C Òscar Firmado digitalmente por CPISR-1 C Òscar Martínez i Agustí Núria Pérez Pérez Simó Fecha: 2018.07.19 20:25:43 Simó Fecha: 2018.07.20 09:54:39 +02'00' Martínez i Agustí +02'00' Núria Pérez Simó Òscar Martínez i Agustí 
 
-Pàgina 7 de 7

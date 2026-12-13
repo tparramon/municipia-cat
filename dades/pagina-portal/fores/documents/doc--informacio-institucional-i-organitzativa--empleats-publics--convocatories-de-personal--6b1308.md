@@ -115,8 +115,6 @@ Antonio Garcia Jimenez - DNI ** (TCAT) el dia 10/07/2024 a les 13:19:57
 · Comunicar els desperfectes i les possibles incidències que es puguin produir i proposar la seva reparació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antonio Garcia Jimenez - DNI ** (TCAT) el dia 10/07/2024 a les 13:19:57
 ```
 
 <!-- pàgina 3 -->
@@ -154,8 +152,6 @@ g) No trobar-se inclòs en cap de les causes d’incapacitat legalment establert
 h) Disposar de carnet de conduir B2. (obligatori) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antonio Garcia Jimenez - DNI ** (TCAT) el dia 10/07/2024 a les 13:19:57
 ```
 
 <!-- pàgina 4 -->
@@ -181,8 +177,6 @@ En aquesta mateixa resolució també s’han d’anunciar el dia, l’hora i el 
 No procedirà la devolució dels drets d’examen en els supòsits d’exclusió de les proves selectives per causa imputable a l’interessat. Per tant, i entre d’altres, no procedirà la devolució en el supòsit d’exclusió per no complir els requisits o no aportar els documents exigits en la convocatòria. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antonio Garcia Jimenez - DNI ** (TCAT) el dia 10/07/2024 a les 13:19:57
 ```
 
 <!-- pàgina 5 -->
@@ -220,8 +214,6 @@ El Tribunal resoldrà totes les qüestions o incidències que es suscitin durant
 El Tribunal ha d’estar integrat, a més, pels membres suplents respectius que s’han de designar conjuntament amb els titulars. La designació dels membres es farà publica al BOP. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antonio Garcia Jimenez - DNI ** (TCAT) el dia 10/07/2024 a les 13:19:57
 ```
 
 <!-- pàgina 6 -->
@@ -253,8 +245,6 @@ Una vegada iniciades les proves selectives, no és obligatòria la publicació d
 Es podrà determinar la realització d'una o més proves o exercicis en una sola sessió o en sessions diferents, i la seva execució en l'ordre que consideri més adient. En aquest cas, la correcció de la prova o de l'exercici posterior quedarà condicionada a la superació de tots els anteriors quan aquests siguin eliminatoris. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antonio Garcia Jimenez - DNI ** (TCAT) el dia 10/07/2024 a les 13:19:57
 ```
 
 <!-- pàgina 7 -->
@@ -288,8 +278,6 @@ El barem de mèrits i puntuacions es troben relacionats en l’Annex I que s’a
 La puntuació màxima assolible en aquesta fase és de 10 punts. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antonio Garcia Jimenez - DNI ** (TCAT) el dia 10/07/2024 a les 13:19:57
 ```
 
 <!-- pàgina 8 -->
@@ -323,8 +311,6 @@ Aquesta prova és de caràcter obligatori i no eliminatori.
 Aquesta prova és de caràcter obligatori i eliminatori i es qualifica com APTE/A o NO APTE/A. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antonio Garcia Jimenez - DNI ** (TCAT) el dia 10/07/2024 a les 13:19:57
 ```
 
 <!-- pàgina 9 -->
@@ -356,8 +342,6 @@ Els qui dintre del termini abans indicat, excepte en els casos de força major, 
 Una vegada finalitzat el procés selectiu i aportats els documents a què fa referència la base anterior, l’Alcalde acordarà la contractació a la persona aspirant proposada pel Tribunal, en el termini d'un mes. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antonio Garcia Jimenez - DNI ** (TCAT) el dia 10/07/2024 a les 13:19:57
 ```
 
 <!-- pàgina 10 -->
@@ -387,8 +371,6 @@ L'ordre dels aspirants en la borsa de treball serà el resultant de la puntuaci�
 La convocatòria i les seves bases, les llistes definitives de persones admeses i excloses els acords de contractació i les resolucions per les quals es declara no superat el període de pràctiques poden ser impugnats pels/per les interessats/des, mitjançant la interposició de recurs contenciós administratiu davant de la jurisdicció contenciosa administrativa, en el termini de dos mesos a comptar de l'endemà de la seva notificació o publicació, sens perjudici del recurs potestatiu de reposició que es pot interposar en el termini d'un mes des de la data de notificació o publicació de l'acte o resolució davant la presidència de la corporació o de l'autoritat en qui hagi delegat. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antonio Garcia Jimenez - DNI ** (TCAT) el dia 10/07/2024 a les 13:19:57
 ```
 
 <!-- pàgina 11 -->
@@ -412,8 +394,6 @@ Forès, a la data de la signatura electrònica
 El secretari interventor Antoni Garcia i Jiménez 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antonio Garcia Jimenez - DNI ** (TCAT) el dia 10/07/2024 a les 13:19:57
 ```
 
 <!-- pàgina 12 -->
@@ -452,8 +432,6 @@ C) Cursos de Formació i Perfeccionament directament relacionats amb la matèria
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antonio Garcia Jimenez - DNI ** (TCAT) el dia 10/07/2024 a les 13:19:57
 ```
 
 <!-- pàgina 13 -->
@@ -467,8 +445,6 @@ E) Tenir formació en manipulador d’aigua de consum humà: 1,5 punts (mínim 1
 F) Tenir carnet de aplicador de fitosanitaris.( 1 punt) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antonio Garcia Jimenez - DNI ** (TCAT) el dia 10/07/2024 a les 13:19:57
 ```
 
 <!-- pàgina 14 -->
@@ -500,7 +476,5 @@ Antonio Garcia Jimenez - DNI ** (TCAT) el dia 10/07/2024 a les 13:19:57
 11. Control sanitari d’aigua potable: barems, paràmetres i actuacions correctives i/o de millora. 12. Coneixement general de les instal·lacions de llauneria en habitatge. Coneixement sobre el treball de construcció i reparació. Material, eines i maquinària. Execució d’obra. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antonio Garcia Jimenez - DNI ** (TCAT) el dia 10/07/2024 a les 13:19:57
 ```
 

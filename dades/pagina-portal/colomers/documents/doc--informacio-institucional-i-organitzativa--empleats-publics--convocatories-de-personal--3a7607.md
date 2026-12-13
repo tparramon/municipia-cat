@@ -56,11 +56,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 2 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT BASES_OPOS Codi Segur de Verificació: c24cbe3c-15dc-43ce-9c33-1ec54c4222d0 Origen: Ciutadà Identificador document original: ES_L01081000_2022_20103935 Data d'impressió: 21/12/2022 10:10:57 Pàgina 2 de 14 
 
-EXPEDIENT X2022000086 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 15/12/2022 20:49 
 
@@ -93,11 +91,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 3 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT BASES_OPOS Codi Segur de Verificació: c24cbe3c-15dc-43ce-9c33-1ec54c4222d0 Origen: Ciutadà Identificador document original: ES_L01081000_2022_20103935 Data d'impressió: 21/12/2022 10:10:57 Pàgina 3 de 14 
 
-EXPEDIENT X2022000086 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 15/12/2022 20:49 
 
@@ -126,11 +122,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 4 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT BASES_OPOS Codi Segur de Verificació: c24cbe3c-15dc-43ce-9c33-1ec54c4222d0 Origen: Ciutadà Identificador document original: ES_L01081000_2022_20103935 Data d'impressió: 21/12/2022 10:10:57 Pàgina 4 de 14 
 
-EXPEDIENT X2022000086 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 15/12/2022 20:49 
 
@@ -163,11 +157,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 5 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT BASES_OPOS Codi Segur de Verificació: c24cbe3c-15dc-43ce-9c33-1ec54c4222d0 Origen: Ciutadà Identificador document original: ES_L01081000_2022_20103935 Data d'impressió: 21/12/2022 10:10:57 Pàgina 5 de 14 
 
-EXPEDIENT X2022000086 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 15/12/2022 20:49 
 
@@ -200,11 +192,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 6 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT BASES_OPOS Codi Segur de Verificació: c24cbe3c-15dc-43ce-9c33-1ec54c4222d0 Origen: Ciutadà Identificador document original: ES_L01081000_2022_20103935 Data d'impressió: 21/12/2022 10:10:57 Pàgina 6 de 14 
 
-EXPEDIENT X2022000086 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 15/12/2022 20:49 
 
@@ -241,11 +231,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 7 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT BASES_OPOS Codi Segur de Verificació: c24cbe3c-15dc-43ce-9c33-1ec54c4222d0 Origen: Ciutadà Identificador document original: ES_L01081000_2022_20103935 Data d'impressió: 21/12/2022 10:10:57 Pàgina 7 de 14 
 
-EXPEDIENT X2022000086 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 15/12/2022 20:49 
 
@@ -280,7 +268,6 @@ Plaça de la Vila, 1                                                            
 
 DOCUMENT BASES_OPOS Codi Segur de Verificació: c24cbe3c-15dc-43ce-9c33-1ec54c4222d0 Origen: Ciutadà Identificador document original: ES_L01081000_2022_20103935 Data d'impressió: 21/12/2022 10:10:57 Pàgina 8 de 14 
 
-EXPEDIENT X2022000086 
 
 AJUNTAMENT 
 
@@ -321,11 +308,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 9 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT BASES_OPOS Codi Segur de Verificació: c24cbe3c-15dc-43ce-9c33-1ec54c4222d0 Origen: Ciutadà Identificador document original: ES_L01081000_2022_20103935 Data d'impressió: 21/12/2022 10:10:57 Pàgina 9 de 14 
 
-EXPEDIENT X2022000086 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 15/12/2022 20:49 
 
@@ -362,7 +347,6 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 10 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT BASES_OPOS Codi Segur de Verificació: c24cbe3c-15dc-43ce-9c33-1ec54c4222d0 Origen: Ciutadà Identificador document original: ES_L01081000_2022_20103935 Data d'impressió: 21/12/2022 10:10:57 Pàgina 10 de 14 
 
@@ -415,7 +399,6 @@ Plaça de la Vila, 1                                                            
 
 DOCUMENT BASES_OPOS Codi Segur de Verificació: c24cbe3c-15dc-43ce-9c33-1ec54c4222d0 Origen: Ciutadà Identificador document original: ES_L01081000_2022_20103935 Data d'impressió: 21/12/2022 10:10:57 Pàgina 11 de 14 
 
-EXPEDIENT X2022000086 
 
 AJUNTAMENT 
 
@@ -456,7 +439,6 @@ Plaça de la Vila, 1                                                            
 
 DOCUMENT BASES_OPOS Codi Segur de Verificació: c24cbe3c-15dc-43ce-9c33-1ec54c4222d0 Origen: Ciutadà Identificador document original: ES_L01081000_2022_20103935 Data d'impressió: 21/12/2022 10:10:57 Pàgina 12 de 14 
 
-EXPEDIENT X2022000086 
 
 AJUNTAMENT 
 
@@ -491,11 +473,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 13 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT BASES_OPOS Codi Segur de Verificació: c24cbe3c-15dc-43ce-9c33-1ec54c4222d0 Origen: Ciutadà Identificador document original: ES_L01081000_2022_20103935 Data d'impressió: 21/12/2022 10:10:57 Pàgina 13 de 14 
 
-EXPEDIENT X2022000086 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 15/12/2022 20:49 
 
@@ -528,11 +508,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 14 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT BASES_OPOS Codi Segur de Verificació: c24cbe3c-15dc-43ce-9c33-1ec54c4222d0 Origen: Ciutadà Identificador document original: ES_L01081000_2022_20103935 Data d'impressió: 21/12/2022 10:10:57 Pàgina 14 de 14 
 
-EXPEDIENT X2022000086 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 15/12/2022 20:49 
 

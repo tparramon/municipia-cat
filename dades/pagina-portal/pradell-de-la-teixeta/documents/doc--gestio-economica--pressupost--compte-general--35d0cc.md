@@ -76,8 +76,6 @@ Juntament amb la documentació complementària següent:
 ## **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 3 -->
@@ -85,14 +83,10 @@ BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 Contra la present resolució, per tractar-se d'un acte administratiu de tràmit, no procedeix la interposició de cap tipus de recurs. No obstant això, les persones interessades hi poden formular al·legacions que han de ser resoltes en l'acte d'aquest procediment que resolgui definitivament en la via administrativa. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 
 <!-- pàgina 4 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-BIEL LLOP GUIU ** (TCAT) el dia 20/08/2026 a les 13:31:54
 ```
 

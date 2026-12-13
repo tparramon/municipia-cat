@@ -68,13 +68,11 @@ La quantia de la taxa serà la resultant d´aplicar les següents tarifes:
 |**11**. Modificació de les activitats  recreatives musicals, de restauració i<br>espectacles que es duen a terme en establiments dedicats a espectacles i<br>activitats recreatives musicals i de restauració que no estan sotmesos a<br>requeriments addicionals als exigits per a l’atorgament de la llicència,|150,00 €|
 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
 autorització o per a la presentació de la comunicació prèvia. (art 128.1 <u>Reglament).</u> **12** . Organització d’actuacions en directe en establiments  recollits a l’annex I 150,00 € <u>del Reglament.</u> **13** . Tramitació del procediment de comprovació de les activitats mòbils de 150,00 € <u>caràcter temporal.</u> **14.** Tramitació del procediment de comprovació de la comunicació per 433,08 € l’obertura d’establiments de l’annex II de la Llei 16/2015, de 21 de juliol, de simplificació de l’activitat administrativa i de la disposició addicional setena <u>de la mateixa llei.</u> **15** . Tramitació del procediment de declaració responsable per l’obertura 433,08 € d’establiments de l’annex I de la Llei 16/2015, de 21 de juliol, de simplificació <u>de l’activitat administrativa</u> **<u>16</u>** <u>. Tramitació del procediment de revisió de llicència ambiental municipal. 673,85€</u> **17** . Tramitació del procediment de control inicial de les activitats sotmeses 558,03 € a llicència ambiental municipal quan el control el duen a terme tècnics <u>municipals.</u> **18.** Tramitació del procediment de control inicial d’establiments no 558,03€ <u>permanents desmuntables.</u> **19** . Tramitació del procediment de control periòdic de les activitats 558,03€ sotmeses a llicència  per la normativa d’espectacles públics i activitats <u>recreatives, quan el control el duen a terme tècnics municipals.</u> **20** . Tramitació del procediment de control periòdic de les activitats 558,03 € sotmeses a llicència ambiental municipal quan el control el duen a terme <u>tècnics municipals.</u> **21.** Tramitació del procediment de control periòdic de les activitats 433,08 € sotmeses al règim de comunicació prèvia per la normativa d’espectacles públics i activitats recreatives quan el control el duen a terme tècnics <u>municipals (art. 136 del Reglament)</u> **22** . Tramitació del procediment de comprovació de la comunicació de 558,03 € canvis no substancials amb incidència ambiental de les activitats i <u>instal·lacions subjectes a llicència ambiental.</u> **23** . Tramitació del procediment de comprovació de modificacions 433,08 € <u>d’activitats sotmeses al règim de comunicació ambiental.</u> **24** .  Tramitació del procediment de comprovació del canvi de titularitat de 150,00 € <u>les activitats subjectes a declaració responsable.</u> **25** . Tramitació del procediment de llicència d’establiments no permanents 673,85 € <u>desmuntables.</u> **26** . Tramitació del procediment de llicència per als espectacles públics i 673,85 € les activitats recreatives de caràcter extraordinari (art. 42 de la Llei <u>11/2009  de 6 de juliol ).</u> **27.** Tramitació del procediment de llicència d’establiments o activitats 673,85 € específiques regulades per la normativa sectorial distinta de l’esmentada <u>en els apartats anteriors</u> **28** . Tramitació del procediment de comprovació de comunicació de 512,94 € l’obertura o posada en funcionament establiments o activitats regulades <u>per normativa sectorial distinta de l’esmentada en els apartats anteriors.</u> **29.** Tramitació del procediment de la comunicació de la clausura 150,00 € <u>d’activitats amb incidència ambiental.</u> **30.** Per cada procediment d’inspecció que es realitzi a fi de verificar el 150,00 € <u>compliment de la normativa de soroll.</u> 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -102,7 +100,6 @@ Els preceptes d 'aquesta Ordenança fiscal que, per raons sistemàtiques reprodu
 
 Aquesta ordenança fiscal, aprovada provisionalment pel Ple de l’Ajuntament duta a terme el dia 4 de juny de 1999, segons anunci publicat al B.O.P. del mateix dia i modificada pel Ple en les sessions celebrades els dies 30 d’octubre de 2000, 8 de novembre de 2001, 28 d’octubre de 2003, 8 de novembre de 2004, 3 de novembre de 2005, 30 d’octubre de 2006, 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -112,5 +109,4 @@ Vist i plau, L’alcaldessa, Anna Magem i Marsó,
 
 la secretària interventora, Miriam Menéndez Galceran, 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

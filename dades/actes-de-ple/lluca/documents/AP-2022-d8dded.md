@@ -86,11 +86,9 @@ CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 AB
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -133,15 +131,12 @@ Atès que l’Ajuntament de Lluçà a rebut l’informe anomenat **Planificació
 
 Segons l’article 69 del TREBEP la planificació dels recursos humans ha de contribuir a optimitzar l'eficàcia en la prestació dels serveis i en l'eficiència en la utilització dels recursos econòmics mitjançant la dimensió adequada dels seus efectius. Entre altres mesures, implica estabilitzar i consolidar les places estructurals existents en la plantilla municipal. Dites mesures s’han d’anar adoptant amb la finalitat de reduir l'alta taxa de temporalitat. 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -177,15 +172,12 @@ Atès el que disposa l’article 21.1.f) de la Llei 7/1985, de 2 d'abril, regula
 
 A tal efecte, es proposa al ple l’adopció del següent 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -234,15 +226,12 @@ Sotmesa la proposta d’acord a votació el ple va adoptà **per unanimitat de t
 
 La Llei 12/2007, d’11 d’octubre, de Serveis Socials contempla la teleassistència com a un servei social bàsic de competència municipal. Així mateix, figura com a una  prestació garantida a la Cartera de Serveis Socials 2010-2011 del Departament de Treball, Afers Socials i Famílies de la Generalitat de Catalunya, i per tant exigible com a dret subjectiu. 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -277,15 +266,12 @@ En aquest sentit, el Servei Local de Teleassistència ha de desenvolupar amb un 
 
 - Proporcionar un contacte permanent de la persona amb l’exterior i un accés als recursos de la comunitat, a través d’un terminal connectat permanentment a un Centre d’atenció. 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -328,15 +314,12 @@ Per tot l’exposat, es proposa al Ple de l’Ajuntament, l’adopció dels seg�
 
 **ACORDS:** 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -377,15 +360,12 @@ Atès que la tècnica directora de l’obra ha donat conformitat a l’esmentada
 
 1.- La Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, per la qual es traslladen a l'ordenament jurídic espanyol les Directives del Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE, de 26 de febrer de 2014, estableix la necessitat d’aprovar les certificacions de les obres en l’art. 240, d’acord també amb el que es disposa a l’art. 198 del mateix text legal. 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -430,7 +410,6 @@ Sotmesa la proposta d’acord a votació el ple va adoptà **per unanimitat** am
 
 # **<u>5. APROVACIÓ INICIAL PLÀNOL DE DELIMITACIÓ DE LES URBANITZACIONS, ELS NUCLIS DE POBLACIÓ, LES EDIFICACIONS I LES INSTAL·LACIONS SITUATS</u>** 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 9 -->
 
@@ -445,7 +424,6 @@ Codi per a validació: CJQ1 X-P Y HDO-A5RVN
 Data d'emissió: 12 de Desembre de 2022 a les 12:06:05
 Pàgina 9 de 24
 
-IDENTIFICADORS
 La
 
 Núm.: 2022/2
@@ -711,11 +689,9 @@ pot comprovar la validesa de la signatura electrònica dels documents signats en
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -760,15 +736,12 @@ Sotmesa la proposta d’acord a votació el ple va adoptà **per unanimitat de t
 
 # **Antecedents/Fets** 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -807,15 +780,12 @@ L’article 8 de la Llei 40/2015, d’1 d’octubre, contempla la possibilitat d
 
 L’article 51 del Decret Legislatiu 1/2009, de 21 de juliol, pel qual s’aprova el text refós de la Llei reguladora dels Residus, disposa que correspon a la comarca la gestió dels residus municipals, en els supòsit de dispensa municipal del servei, de delegació dels 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -868,15 +838,12 @@ Es proposa al Ple l’adopció dels següents:
 
 **QUART.-** Aprovar l’annex al conveni corresponent al Pla de gestió del servei a 4 d’abril de 2022, tramès pel Consell Comarcal d’Osona en data 23 de març de 2022 i que consta a l’expedient. 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -921,15 +888,12 @@ De l’altra, la Sra. Glòria Colom Puigbò, Alcaldessa de l’Ajuntament de Llu
 
 **Tercer** . El Decret Legislatiu 1/2009, de 21 de juliol, pel qual s’aprova el text refós de la Llei reguladora dels residus, al seu art. 51, disposa que correspon a la comarca la gestió 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -970,15 +934,12 @@ I que el consell comarcal ha de participar en l’elaboració i la gestió del p
 
 **Primera** . **Objecte** 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -1029,15 +990,12 @@ En la prestació dels serveis objecte de la delegació el Consell Comarcal i l�
 
 # **Tercera. Compromisos econòmics** 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -1082,15 +1040,12 @@ El Consell Comarcal retornarà a l’Ajuntament el 96% dels retorns d’Ecovidri
 
 L’Ajuntament delega al Consell Comarcal sol·licitar i tramitar, en el seu nom, el retorn dels cànons aprovats per l’Agència de Residus de Catalunya per fomentar la recollida selectiva de residus municipals. 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -1137,15 +1092,12 @@ personal o de concurrència de causes de força major
 
 També seran causes que justifiquen la resolució d’aquest conveni: a) El mutu acord entre les parts 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -1190,15 +1142,12 @@ La quota de separació es determinarà per l’import mensual que correspon al m
 
 Ambdues parts es comprometen a donar compliment a tot allò que estableixen la Llei orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets digitals i el Reial decret 1720/2007, de 21 de desembre, que aprova el Reglament de desplegament de la Llei orgànica 15/1999, de protecció de dades de caràcter personal, en relació amb les dades personals a les quals tinguin accés durant la vigència del present conveni. 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -1243,15 +1192,12 @@ Amb l’entrada en vigor d’aquest conveni queden sense efecte els anteriors co
 
 I perquè així consti, les persones a dalt esmentades signen el present conveni.” 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 20 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -1298,15 +1244,12 @@ A manca de representants de personal s’ha negociat informalment amb el persona
 
 **SEGON.-** Autoritzar i fer efectiu el pagament dels increments retributius respectivament aprovats des del dia 1 de gener en la que es pugui aplicar la modificació pressupostària que dona cobertura a aquetes acords. 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 21 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -1353,15 +1296,12 @@ De conformitat amb el que es disposa a l’article 191.3 del Text Refós de la L
 
 **TERCER.** Disposar la remissió telemàtica d’aquesta Liquidació als òrgans competents, tant de la Delegació d’ Hisenda  com de la Generalitat de Catalunya.” 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 22 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -1408,15 +1348,12 @@ Per tant,
 
 **PROPOSO** al Ple l’adopció de l’acord següent: 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 23 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -1453,15 +1390,12 @@ Vista la presentació per part de Miquel Selles Oliva **,** del “ **PROJECTE P
 
 Vist que el procediment d’aprovació dels projectes d’obres locals requereix, segons l’article 37 del Decret 179/1995, de 13 de juny, pel qual s'aprova el Reglament d'obres, activitats i serveis dels ens locals (ROAS), la seva aprovació inicial, la submissió a informació pública per un període mínim de trenta dies i l’aprovació definitiva, sense que es pugui aplicar en el present cas el procediment abreujat, propi de les obres de reparacions menors i de conservació i manteniment a què fan referència els articles 34, 35.2 i 37.6 del ROAS. 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022
 
 <!-- pàgina 24 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2022/2** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE EXTRAODINARI 4 ABRIL 2022_02112022** 
 
@@ -1506,4 +1440,3 @@ L’Alcaldessa,
 
 Document signat electrònicament, 
 
-CODI DE L’EXPEDIENT: 156  NOM DE L’EXPEDIENT: 2022_156_PLE EXTRAODINARI 4 ABRIL 2022

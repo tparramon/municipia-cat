@@ -55,7 +55,6 @@ Seguidament, el senyor alcalde passa desenvolupar els punts del següent
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE TALAVERA 
 
 L’alcalde sotmet a ratificació l’ordre del  dia de la sessió 
 
@@ -95,7 +94,6 @@ El Sr. Alcalde sotmet a aprovació l’Acta número 9/2019, relativa a la sessi�
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE TALAVERA 
 
 **Grup JUNTS:  4 vots a favor Grup INSE: 1 vot a favor** 
 
@@ -129,7 +127,6 @@ AJUNTAMENT DE TALAVERA
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE TALAVERA 
 
 **perquè en nom i  representació de l’Ajuntament, dugui a terme la seva negociació, signatura i, si s’escau, elevar-lo a escriptura pública** 
 

@@ -48,7 +48,6 @@ Les característiques de la plaça objecte d’estabilització d’aquesta convo
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 - Jornada: 100%. 
 
@@ -90,7 +89,6 @@ La convocatòria es publicarà a la seu electrònica i al portal de transparènc
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 Peramola. 
 
@@ -178,7 +176,6 @@ Totes les persones aspirants podran ser excloses motivadament en qualsevol momen
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 La sol·licitud i tota documentació adjunta ha de presentar-se dins el termini de presentació d’instàncies indicat en la Base 4a. 
 
@@ -206,7 +203,6 @@ El Tribunal qualificador del procés selectiu serà col·legiat i la seva compos
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 als principis d’imparcialitat i professionalitat dels seus membres, i es tendirà, així mateix, a la paritat entre home i dona. 
 
@@ -236,7 +232,6 @@ D’acord amb el principi d’unitat d’acte en l’actuació dels òrgans col�
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 Els membres del Tribunal qualificador es poden abstenir i les persones aspirants poden recusarlos si concorre algun dels motius de l’article 23 de la Llei 40/2015, d’1 d’octubre de règim jurídic del sector públic, en el termini de 10 dies comptats a partir de l’endemà de la publicació a la seu electrònica de l’Ajuntament de Peramola de la resolució per la qual es nomenen els membres del Tribunal qualificador. 
 
@@ -260,7 +255,6 @@ Durant la realització de la fase prèvia - les proves de català/castellà – 
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 en l’acta emesa pel Tribunal qualificador. 
 
@@ -294,7 +288,6 @@ Resten exemptes de la realització d’aquesta prova les persones aspirants que 
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 # **<u>b) Procés selectiu: Concurs</u>** 
 
@@ -367,7 +360,6 @@ Per acreditar els treballs realitzat en l’empresa privada caldrà aportar com 
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 ~~ACTIC Bàsic 0,50~~ <u>punts</u> ~~ACTIC mig 1 punt~~ 
 
@@ -397,7 +389,6 @@ En cas d’empat, en el resultat final de la valoració dels mèrits, se selecci
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 En cap cas, el tribunal podrà proposar el nomenament d’un nombre d’aspirants seleccionats superior al de les places convocades. 
 
@@ -423,7 +414,6 @@ _“El senyor/La senyora (nom i cognoms), amb domicili a (població, carrer, nú
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 declaració responsable de no estar sotmesa a sanció disciplinària o condemna penal que impossibiliti l’accés a la funció pública en el seu estat d’origen, segons el model que figura a continuació: 
 
@@ -447,7 +437,6 @@ Mentre estigui constituït, el Tribunal qualificador està facultat per resoldre
 
 <!-- pàgina 15 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 # **<u>Base 10a. Proposta de contractació</u>** 
 
@@ -481,7 +470,6 @@ En el cas de no poder-hi contactar, el candidat o candidata mantindrà la seva p
 
 <!-- pàgina 16 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 Segon. Si la persona aspirant proposada no acceptés la proposta de contracte podrà ser contractada la persona que ocupi el lloc immediatament següent de la llista, i així successivament. 
 
@@ -513,7 +501,6 @@ En tot allò no previst en aquestes bases s’ha d’aplicar la normativa següe
 
 <!-- pàgina 17 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 - Llei 20/2021, de 28 de desembre, de mesures urgents per a la reducció de la temporalitat en l’ocupació pública. 
 
@@ -602,7 +589,6 @@ Que m’admeteu a la convocatòria de la plaça dalt indicada i DECLARO que són
 
 <!-- pàgina 19 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 
 # **DOCUMENTACIÓ/DADES A PRESENTAR:** 
@@ -639,7 +625,6 @@ Altres requisits exigits a les Bases per a la plaça _(_ si n’hi ha _) .......
 
 <!-- pàgina 20 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 
 EXPOSA: Que per a participar en el procés selectiu de la plaça dalt identificada, es formula en Annex a la instància relació de mèrits, i es procedeix a l’auto-baremació dels mateixos i a acompanyar de forma correlativa a com s’indica la documentació acreditativa dels mèrits al·legats en els termes establerts a les Bases reguladores del procés de selecció. 
@@ -676,7 +661,6 @@ DECLARO que totes les dades consignades en aquest escrit són certes i acompanyo
 
 <!-- pàgina 21 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 # **AUTO-BAREMACIÓ DELS MÈRITS DALT INDICATS: (només 3 decimals en el total de la puntuació)** 
 

@@ -148,7 +148,6 @@ seguit:
 
 premi.— ,
 administració
-oberta
 
 <!-- pàgina 3 -->
 
@@ -216,9 +215,6 @@ presents en la sessió que representen als cinc que formen legalment la corporac
 El passat 24 de maig de 2015 van tenir lloc les eleccions locals. El nou Ajuntament es va
 constituir en sessió pública el dia 13 de juny.
 
-premi
-administració
-oberta
 
 <!-- pàgina 4 -->
 
@@ -278,9 +274,6 @@ presents en la sessió que representen als cinc que formen legalment la corporac
 
 La Sra. Alcaldessa, esposa el seguent: pel que fa als alcaldes pedanis, queden designats:
 
-premi
-administració
-oberta
 
 <!-- pàgina 5 -->
 
@@ -335,7 +328,5 @@ L'alcaldessa
 
 Maricel Segú Peralba
 
-premi
-administració
 oberta OI
 

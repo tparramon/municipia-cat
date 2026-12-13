@@ -130,7 +130,6 @@ El document ha estat signat per :
 
 - -Llei Orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets digitals. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 
 
 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 2
 
@@ -193,7 +192,6 @@ S’informa als interessats que l’Ajuntament tractarà i guardarà les dades a
 
 **Responsable del Tractament-** Ajuntament de Sora **Finalitat Principal-** Tramitació, gestió d'expedients administratius i actuacions administratives derivades d'aquests. **Legitimació-** Compliment d'una missió realitzada en interès públic o en l'exercici de poders públics atorgats a aquest Ajuntament: Legislació invocada a fonaments de dret de la resolució. **Destinataris** - Les dades se cediran les Administracions competents en matèria urbanística i de gestió tributària. No hi ha previsió de transferències a tercers països. **Drets-** Teniu dret a accedir, rectificar i suprimir les dades, així com qualssevol altres drets que els corresponguin **Informació Addicional** -Podeu consultar la informació addicional detallada sobre protecció de dades en la web municipal. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 
 
 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 3
 

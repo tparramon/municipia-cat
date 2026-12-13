@@ -38,7 +38,6 @@ Elaborat amb la col·laboració i el suport tècnic de Servei Comarcal de Jovent
 
 <!-- pàgina 3 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 # **Índex** 
 
@@ -84,7 +83,6 @@ Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029
 
 <!-- pàgina 4 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 |3.5.2. Anàlisi de les polítiques de joventut (APJ) .................................................. 64|
 |---|
@@ -102,7 +100,6 @@ Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029
 
 <!-- pàgina 5 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 # **1. Presentació** 
 
@@ -118,7 +115,6 @@ El Pla Local de Joventut del Pont de Vilomara i Rocafort és, doncs, un comprom�
 
 <!-- pàgina 6 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 # **2. Context** 
 
@@ -137,7 +133,6 @@ La població de 85 anys o més a la comarca del Bages és de 6.910 persones, rep
 
 <!-- pàgina 7 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 la mitjana de Catalunya (3,18%), indicant que la població del Bages és lleugerament més envellida que la resta de Catalunya. 
 
@@ -152,7 +147,6 @@ La figura de la piràmide prospectiva ens indica que la població menor dels 45 
 
 <!-- pàgina 8 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 
 _Gràfic 2. Programa Hermes en base a dades del padró d’habitants de l’INE_ 
@@ -161,7 +155,6 @@ _Gràfic 2. Programa Hermes en base a dades del padró d’habitants de l’INE_
 
 <!-- pàgina 9 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **2.2. El terme municipal** 
 
@@ -178,7 +171,6 @@ El Pont de Vilomara està situat a la part baixa del terme municipal, a una alç
 
 <!-- pàgina 10 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **2.3. Context social i econòmic** 
 
@@ -200,7 +192,6 @@ De fet, la piràmide de població amb les dades de 2024 ens mostra que la poblac
 
 <!-- pàgina 11 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 
 <!-- Start of picture text -->
@@ -222,7 +213,6 @@ _Gràfic 5. Elaboració pròpia, a partir de dades del Idescat_
 
 <!-- pàgina 12 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 El percentatge de població del municipi nascuda a Catalunya s’ha mantingut estable; 74% al 2021 i 74.90% al 2024. En canvi, pel que fa a la població nascuda a la resta d’Espanya, hi ha hagut una lleugera devallada de 1.83 punts. Aquesta, es contraresta amb l’increment de 1.43 punts de població nascuda a l’estranger. 
 
@@ -244,7 +234,6 @@ _Gràfic 7. Elaboració pròpia, a partir de dades del Idescat_
 
 <!-- pàgina 13 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 A nivell econòmic, les dades extretes d’Idescat mostren que la crisi de 2008 va tenir una gran repercusió al municipi. Així mateix, la pandèmia de la COVID-19 va fer incrementar, tot i que no tant com la crisi anterior, el nombre de persones en situació d’atur. Actualment es manté en una certa estabilitat després d’haver assolit el punt més baix al 2022. La xifra d’atur registrar al 2024 és de 215 persones en edad laboral, el que significa un 10% de la població activa. 
 
@@ -258,7 +247,6 @@ _Gràfic 8. Elaboració pròpia, a partir de dades del Idescat_
 
 <!-- pàgina 14 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **2.4. Context polític** 
 
@@ -282,7 +270,6 @@ Les darreres eleccions municipals van estar marcades per una baixa participació
 
 <!-- pàgina 15 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 
 <!-- Start of picture text -->
@@ -296,7 +283,6 @@ Amb una perspectiva històrica, esdevé necessari mencionar que el PSC ostenta l
 
 <!-- pàgina 16 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 - **2.5. Regidoria de joventut** 
 
@@ -308,7 +294,6 @@ Tot i això, són molts els professionals que estan connectats a aquest servei, 
 
 <!-- pàgina 17 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **2.6. Marc teòric i normatiu** 
 
@@ -330,7 +315,6 @@ El Pla Nacional de Joventut de Catalunya 2030 concreta sis principis transversal
 
 <!-- pàgina 18 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 conduït a un augment de la interdependència entre països. En aquest context global les persones joves són un col·lectiu central en les dinàmiques de resistència i transformació. Per això, les polítiques de joventut han de ser permeables a aquesta realitat i han de desplegar-se de manera coordinada amb altres agents internacionals. En aquest sentit, cal tenir en compte els objectius de desenvolupament sostenible (ODS), l’estratègia de la UE per la Joventut 2019-2027, el Consell d’Europa (Estratègia de Joventut 2030) i xarxes europees com ERYICA, EYCA i EURODESK. En aquest marc es planteja apostar per projectes internacionals i impulsar la mobilitat internacional. 
 
@@ -362,7 +346,6 @@ Repte 2. Benestar i qualitat de vida
 
 <!-- pàgina 19 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### 4.2. Equitat i no discriminació 
 
@@ -394,7 +377,6 @@ D’altra banda, segons l’article 6 de la Llei 33/2010, de l'1 d'octubre, de p
 
 <!-- pàgina 20 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 catalanes amb competència en aquesta matèria la coordinació, la cooperació i la planificació de les polítiques de joventut, tant pel que fa al disseny com a l'execució. El treball en el desenvolupament de les polítiques de joventut ha d'incorporar les diverses òptiques de treball sectorial i les diverses dinàmiques associatives i comunitàries pròpies de les persones joves, tenint en compte l'articulació en els diversos nivells territorials. Els departaments, les institucions, les entitats i els agents que correspongui han de treballar coordinadament en cada intervenció sobre les polítiques de joventut. 
 
@@ -406,7 +388,6 @@ catalanes amb competència en aquesta matèria la coordinació, la cooperació i
 
 <!-- pàgina 21 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 # **3. Diagnosi** 
 
@@ -438,7 +419,6 @@ Per emmarcar aquestes necessitats, es pren com a referencia els reptes establert
 
 <!-- pàgina 22 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 En relació a l’anàlisi de les polítiques de joventut, la diagnosi planteja analitzar els diferents serveis i accions de joventut que es faciliten des del municipi. 
 
@@ -448,7 +428,6 @@ Per tal de recollir les dades pertinents i fiables, la diagnosi gira entorn a di
 
 <!-- pàgina 23 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **3.2. Metodologia** 
 
@@ -468,7 +447,6 @@ Finalment, es presenten les conclusions de la diagnosi tenint en compte l’Anà
 
 <!-- pàgina 24 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **3.3. Objectius** 
 
@@ -484,7 +462,6 @@ Tenint en compte els aspectes prioritzats, per la diagnosi del Pla Local de Jove
 
 <!-- pàgina 25 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **3.4. Anàlisi** 
 
@@ -510,7 +487,6 @@ Pel que fa a l’origen d’aquest grup d’edat, s’observa que l’increment 
 
 <!-- pàgina 26 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ## Evolució del nombre de joves entre 10 i 29 anys, segons nacionalitat 
 
@@ -532,7 +508,6 @@ _Gràfic 13. Elaboració pròpia, a partir de dades del Idescat_
 
 <!-- pàgina 27 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **<u>3.4.1.2. Percepció del municipi</u>** 
 
@@ -552,7 +527,6 @@ Al ser preguntats sobre si el municipi ha millorat o empitjorat durant el darrer
 
 <!-- pàgina 28 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 
 <!-- Start of picture text -->
@@ -576,7 +550,6 @@ _Gràfic 16. Elaboració pròpia, a partir de dades del projecte Dibaròmetre de
 
 <!-- pàgina 29 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 Per als joves d’entre 25 i 34 anys, la principal problemàtica, molt per sobre de les altres, és la manca d’equipaments i serveis. En un moment vital en el que possiblement es té més facilitat de mobilitat, per ús de vehicle privat, el problema esdevé la manca de serveis. 
 
@@ -596,7 +569,6 @@ Entre un 25% i un 30% dels les persones joves enquestades consideren que la situ
 
 <!-- pàgina 30 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 
 <!-- Start of picture text -->
@@ -608,7 +580,6 @@ _Gràfic 18. Elaboració pròpia, a partir de dades del projecte Dibaròmetre de
 
 <!-- pàgina 31 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **<u>3.4.1.3. Atur juvenil</u>** 
 
@@ -640,7 +611,6 @@ _Gràfic 19. Elaboració pròpia, a partir de dades del projecte Hermes_
 
 <!-- pàgina 32 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **<u>3.4.1.4. Habitatge</u>** 
 
@@ -666,7 +636,6 @@ _Gràfic 21. Elaboració pròpia, a partir de dades del Servei d’estudis i Doc
 
 <!-- pàgina 33 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **<u>3.4.1.5. Participació</u>** 
 
@@ -684,7 +653,6 @@ _Gràfic 22. Elaboració pròpia, a partir de dades del projecte Dibaròmetre de
 
 <!-- pàgina 34 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### 3.4.2. Enquesta jove 
 
@@ -710,7 +678,6 @@ _Gràfic 24. Elaboració pròpia_
 
 <!-- pàgina 35 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 A més a més es recull l’idioma de parla habitual. El 58.93 parlen català i castellà per igual. Un 20% només en castellà i un 12.50% només en català. 
 
@@ -724,7 +691,6 @@ _Gràfic 25. Elaboració pròpia_
 
 <!-- pàgina 36 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **<u>3.4.2.1. Educació</u>** 
 
@@ -746,7 +712,6 @@ _Gràfic 26. Elaboració pròpia_
 
 <!-- pàgina 37 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 Al preguntar sobre el nivell d’estudis que es plantegen assolir s’observa que, tot i l’increment del valor dels cicle formatius, quasi la meitat de les persones enquestades aspiren a assolir estudis universitaris. 
 
@@ -760,7 +725,6 @@ _Gràfic 27. Elaboració pròpia_
 
 <!-- pàgina 38 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **<u>3.4.2.2. Ocupació juvenil</u>** 
 
@@ -782,7 +746,6 @@ Aquest fet es tradueix en una xifra abundant de joves que tenen la necessitat de
 
 <!-- pàgina 39 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 
 <!-- Start of picture text -->
@@ -806,7 +769,6 @@ Les majoria de persones que únicament treballen ho fan en jornades de més de 3
 
 <!-- pàgina 40 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 Per a les persones que estudien i treballen, es destacable com quasi un 30% ho fan a més de 31 hores, fet que dificulta, òbviament, l’estudi. Un 20.83% ho fan amb jornada parcial de més de 20 hores i un 25% tenen feines temporals i flexibles. 
 
@@ -826,7 +788,6 @@ Tenint en compte que són les dones les que més estudien i treballen de manera 
 
 <!-- pàgina 41 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 
 <!-- Start of picture text -->
@@ -852,7 +813,6 @@ _Gràfic 33. Elaboració pròpia_
 
 <!-- pàgina 42 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### <u>SOC i Garantia Juvenil</u> 
 
@@ -866,7 +826,6 @@ Pel que fa a la Garantia Juvenil, la situació és similar, només es suficientm
 
 <!-- pàgina 43 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **<u>3.4.2.3. Lleure i participació</u>** 
 
@@ -892,7 +851,6 @@ _Gràfic 34. Elaboració pròpia_
 
 <!-- pàgina 44 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### <u>Participació</u> 
 
@@ -920,7 +878,6 @@ _Gràfic 36. Elaboració pròpia_
 
 <!-- pàgina 45 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 - A continuació, es detallen les associacions o entitats en les quals en formen part: 
 
@@ -958,7 +915,6 @@ _Gràfic 38. Elaboració pròpia_
 
 <!-- pàgina 46 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **<u>3.4.2.4. Salut</u>** 
 
@@ -986,7 +942,6 @@ En les enquestes realitzades, els i les joves manifesten la necessitat de més i
 
 <!-- pàgina 47 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 Els nois, amb un interès similar, voldrien tenir més informació en sexualitat i afectivitat, alimentació i trastorns alimentaris, prevenció de violències, mediació i gestió de conflictes, alcohol, drogues i altres addiccions, relacions tòxiques i dependències emocional i _bullying_ . 
 
@@ -1006,7 +961,6 @@ Al ser preguntats sobre si coneixen algun servei que els pugui informar sobre aq
 
 <!-- pàgina 48 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 De fet, és destacable que són els més joves els que coneixen serveis on informar-se. Pel grup d’edat de 14-16, un 41.38% diu conèixer on informar-se. En canvi, pel grup d’edat de 25-30, només ho afirmen el 18,52%. 
 
@@ -1020,7 +974,6 @@ _Gràfic 42. Elaboració pròpia_
 
 <!-- pàgina 49 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **<u>3.4.2.5. Polítiques de joventut</u>** 
 
@@ -1050,7 +1003,6 @@ _Gràfic 44. Elaboració pròpia_
 
 <!-- pàgina 50 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 Seguint amb l’anàlisi d’aquest fet, s’observa que l’ús del Punt Jove no està segregat per gènere. Al contrari, els percentatge d’ús i coneixement de l’equipament és similar entre dones i homes. 
 
@@ -1074,7 +1026,6 @@ _Gràfic 46. Elaboració pròpia_
 
 <!-- pàgina 51 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 Si s’analitza aquest desconeixement per franges d’edat, s’observa que és generalitzat. Els majors de 20 anys tenen una mica més de coneixement però no és significatiu. 
 
@@ -1100,7 +1051,6 @@ _Gràfic 48. Elaboració pròpia_
 
 <!-- pàgina 52 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### <u>La proximitat de la regidoria</u> 
 
@@ -1124,7 +1074,6 @@ Tot i l’elevat nombre de persones que manifesten no saber-ho, la quantitat de 
 
 <!-- pàgina 53 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 
 <!-- Start of picture text -->
@@ -1146,7 +1095,6 @@ _Gràfic 51. Elaboració pròpia_
 
 <!-- pàgina 54 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 - 3.4.3. Grup de discussió 
 
@@ -1164,7 +1112,6 @@ S’han recollit els postulats de les persones participants sense intercedir en 
 
 <!-- pàgina 55 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **<u>3.4.3.2. L’anàlisi del grup de discussió</u>** 
 
@@ -1192,7 +1139,6 @@ Els majors de 18 manifesten la manca d’espais per treballar en pro de la seva 
 
 <!-- pàgina 56 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 Donen una càrrega important d’aquest malestar a les xarxes i als mitjans de comunicació com a transmissors d’estereotips que no s’ajusten a la realitat en tots els sentits, inclús en les relacions sentimentals. 
 
@@ -1218,7 +1164,6 @@ Hi ha una resposta homogènia respecte al racisme i el masclisme, com a dos punt
 
 <!-- pàgina 57 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 No entren a debatre específicament del col·lectiu LGTBIQ+ però, els més joves esmenten que a classe hi ha persones que han fet la transició i ho han normalitzat i respectat. 
 
@@ -1240,7 +1185,6 @@ A més a més, manifesten que és el primer cop que es reuneixen per parlar de t
 
 <!-- pàgina 58 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 3.4.3. Mapa de recursos per a joves al Pont de Vilomara i Rocafort 
 
@@ -1280,7 +1224,6 @@ Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029
 
 <!-- pàgina 59 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 - Serveis municipals 
 
@@ -1300,7 +1243,6 @@ Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029
 
 <!-- pàgina 60 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **3.5. Conclusions de la diagnosi** 
 
@@ -1318,7 +1260,6 @@ Pel que fa a l’ **ocupació juvenil** , l’atur registrat es troba actualment
 
 <!-- pàgina 61 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 a l’atur no implica tenir una feina de qualitat que permeti fer front a les despeses del dia a dia. 
 
@@ -1334,7 +1275,6 @@ Molt lligat amb la feina de qualitat trobem l’ **habitatge** . El jovent del m
 
 <!-- pàgina 62 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 En vistes a encarar aquest repte, **la perspectiva i les opinions** que tenen les i els joves del Pont de Vilomara i Rocafort esdevé clau. En aquest, cal treballar per mantenir les bones valoracions dels joves menors de 24 anys i, sobretot, focalitzar la mirada en aquells majors de 25 que són més crítics amb el municipi. 
 
@@ -1352,7 +1292,6 @@ Pel que fa al **lleure i l’oci** , és essencial fer que el Punt Jove segueixi
 
 <!-- pàgina 63 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 especial rellevància per a aquelles que pertanyen a unitats de convivència amb una situació econòmica i social desafavorida. Cal seguir treballant l’oci des d’una mirada que promogui la igualtat social, ètnica i de gènere. En aquest sentit, el pes més important en el temps lliure de les persones joves son les relacions amb el grup d’iguals. Des del Punt Jove s’ha de continuar la feina per tal de potenciar que aquestes relacions siguin sanes i de qualitat. 
 
@@ -1366,7 +1305,6 @@ Destaca per sobre de tot la necessitat manifesta de treballar l’autoestima i e
 
 <!-- pàgina 64 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 3.5.2. Anàlisi de les polítiques de joventut (APJ) 
 
@@ -1382,7 +1320,6 @@ En aquest sentit, és necessari portar a terme accions que permetin apropar el P
 
 <!-- pàgina 65 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 # **4. Disseny** 
 
@@ -1400,7 +1337,6 @@ Es per això que la missió de les accions del Pla Local de Joventut és:
 
 <!-- pàgina 66 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **4.2. Línies de treball i objectius** 
 
@@ -1430,7 +1366,6 @@ _Objectiu 3:_ Facilitar informació a joves en matèria d’habitatge.
 
 <!-- pàgina 67 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **Línia 2: Benestar i qualitat de vida** 
 
@@ -1450,7 +1385,6 @@ _Objectiu 7_ : Concretar propostes per tal d’apropar el Punt Jove al jovent, f
 
 <!-- pàgina 68 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **4.3. Objectius específics i accions** 
 
@@ -1467,7 +1401,6 @@ Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029
 
 <!-- pàgina 69 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **Objectiu general 2:** 
 
@@ -1485,7 +1418,6 @@ Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029
 
 <!-- pàgina 70 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **Línia 2. Benestar i qualitat de vida** 
 
@@ -1504,7 +1436,6 @@ Donar resposta a les necessitats manifestes dels joves en matèria de salut auto
 
 <!-- pàgina 71 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 |Concretar un pla d’acció conjunt entre centre educatiu i serveis de joventut|- Delimitació d’un pla d’acció per treballar la salut mental i el|
 |---|---|
@@ -1516,7 +1447,6 @@ Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029
 
 <!-- pàgina 72 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 |**Línia 3. Participació i protagonisme jove**||
 |---|---|
@@ -1532,7 +1462,6 @@ Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029
 
 <!-- pàgina 73 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 |**Línia 4. Equitat i inclusió**||
 |---|---|
@@ -1551,7 +1480,6 @@ Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029
 
 <!-- pàgina 74 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 |- Programació de sessions informatives en matèria d’educació,|
 |---|
@@ -1563,7 +1491,6 @@ Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029
 
 <!-- pàgina 75 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **4.4. Governança de les accions** 
 
@@ -1593,7 +1520,6 @@ En aquest apartat es presenten els agents vinculats a les diferents accions prog
 
 <!-- pàgina 76 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ||S’externalitzaran les accions que ho requereixin en<br>funció de la necessitat.|
 |---|---|
@@ -1620,7 +1546,6 @@ Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029
 
 <!-- pàgina 77 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 |Programació de tallers sobre violència<br>sexual,<br>violència<br>de<br>gènere,<br>feminismes i noves masculinitats.|Dinamitzadores juvenils i tècnic de joventut<br>compartit. Es tindran en compte els recursos de<br>l’Oficina Jove del Bages, com l’espai Èmfasi.<br>S’externalitzaran els tallers que ho requereixin en<br>funció de la necessitat.|
 |---|---|
@@ -1634,7 +1559,6 @@ Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029
 
 <!-- pàgina 78 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **4.5. Temporització del Pla Local de Joventut** 
 
@@ -1666,7 +1590,6 @@ La graella següent indica el moment d’inici de les accions i l’extensió fi
 
 <!-- pàgina 79 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ||**1r**<br>**sem.**|**2n**<br>**sem.**|**1r**<br>**sem.**|**2n**<br>**sem.**|**1r**<br>**sem.**|**2n**<br>**sem.**|**1r**<br>**sem.**|**2n**<br>**sem.**|
 |---|---|---|---|---|---|---|---|---|
@@ -1687,7 +1610,6 @@ Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029
 
 <!-- pàgina 80 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ||**1r**<br>**sem.**<br>**2026**|**2n**<br>**sem.**<br>**2026**|**1r**<br>**sem.**<br>**2027**|**2n**<br>**sem.**<br>**2027**|**1r**<br>**sem.**<br>**2028**|**2n**<br>**sem.**<br>**2028**|**1r**<br>**sem.**<br>**2029**|**2n**<br>**sem.**<br>**2029**|
 |---|---|---|---|---|---|---|---|---|
@@ -1713,7 +1635,6 @@ Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029
 
 <!-- pàgina 81 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **4.6. Recursos del Pla Local de Joventut** 
 
@@ -1727,7 +1648,6 @@ A nivell econòmic, per fer efectiu el Pla Local de Joventut, es compta amb un p
 
 <!-- pàgina 82 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 ### **4.7. Model d’avaluació** 
 
@@ -1755,7 +1675,6 @@ Per tal que el procés d’avaluació tingui sentit, és important que totes les
 
 <!-- pàgina 83 -->
 
-Ajuntament de El Pont de Vilomara i Rocafort – Pla Local de Joventut 2026-2029 
 
 coneixen el servei, en són partícips i poden emetre un judici de valor sobre aquest. 
 

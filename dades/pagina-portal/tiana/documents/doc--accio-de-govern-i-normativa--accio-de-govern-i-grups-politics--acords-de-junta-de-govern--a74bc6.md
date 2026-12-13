@@ -50,7 +50,6 @@ Assisteix també la interventora accidental Sra. Àngels Ros Artea.
 
 <!-- pàgina 2 -->
 
-JGL170724 
 
 **<mark>13.EXPEDIENT 2003/2024. MODIFICACIÓ TERMINI PRESENTACIÓ SOL·LICITUDS CONVOCATÒRIA DE LA LÍNIA D’AJUTS PER A L’ASSISTÈNCIA ESCOLAR I PER AL SERVEI DE MENJADOR ESCOLA BRESSOL. 14.- EXPEDIENT 2272/2024. APROVACIÓ INICIAL PROJECTE D'OBRES PER A LA INSTAL·LACIÓ D'UNA PÈRGOLA FOTOVOLTÀICA AL CAMP DE FUTBOL. 15.- EXPEDIENT 2179/2024. DESPESA ACTUACIÓ FESTA MAJOR. 16.- EXPEDIENT 2190/2024. DESPESA INSTAL·LACIÓ ELÈCTRICA ACTES FESTA MAJOR.</mark>** 
 
@@ -84,7 +83,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 3 -->
 
-JGL170724 
 
 <mark>pressupost vigent, "Ajuts Socials", una despesa de 451,18 euros a la Sra. H. M.  amb NIE xxx5098xx, en concepte d’ajut per Casal d’Estiu 2024.</mark> 
 
@@ -118,7 +116,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 4 -->
 
-JGL170724 
 
 ## **<mark>8.- EXPEDIENT 2316/2024. SUBVENCIÓ GRUPS MUNICIPALS PRIMER SEMESTRE 2024.</mark>** 
 
@@ -154,7 +151,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 5 -->
 
-JGL170724 
 
 ## **<mark>11.- EXPEDIENT 1847/2024. APROVACIÓ DEL CONVENI DE COL·LABORACIÓ AMB L’AGRUPACIÓ AMICS DE LA SARDANA.</mark>** 
 
@@ -194,7 +190,6 @@ JGL170724
 
 <!-- pàgina 6 -->
 
-JGL170724 
 
 **<mark>=” CONVENI DE COL·LABORACIÓ AMB L’ENTITAT AGRUPACIÓ AMICS DE LA SARDANA DE TIANA PER A L’ORGANITZACIÓ DEL FESTIVAL D’ESTIU DE COBLES I COMPOSITORS DE L’ANY 2024</mark>** 
 
@@ -228,7 +223,6 @@ JGL170724
 
 <!-- pàgina 7 -->
 
-JGL170724 
 
 ## **<mark>Acorden</mark>** 
 
@@ -274,7 +268,6 @@ JGL170724
 
 <!-- pàgina 8 -->
 
-JGL170724 
 
 <mark>buscar patrocinadors per assumir les despeses que sobrepassin dels 8.000,00 € (IVA inclòs).</mark> 
 
@@ -368,7 +361,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL170724 
 
 <mark>ACORDA:</mark> 
 
@@ -408,7 +400,6 @@ JGL170724
 
 <!-- pàgina 11 -->
 
-JGL170724 
 
 <mark>IV. Que l'entitat disposa de l'organització i dels recursos materials i humans necessaris per organitzar una sèrie d'actes la fi dels quals, és la promoció i difusió de la cultura que l'Ajuntament potència.</mark> 
 
@@ -436,7 +427,6 @@ JGL170724
 
 <!-- pàgina 12 -->
 
-JGL170724 
 
 <mark>corresponent.</mark> 
 
@@ -482,7 +472,6 @@ JGL170724
 
 <!-- pàgina 13 -->
 
-JGL170724 
 
 <mark>aquesta fos incorrecta, s'aplicarà el que hi ha previst per a aquests casos a la normativa de concessió de subvencions de l'Ajuntament de Tiana.</mark> 
 
@@ -514,7 +503,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 14 -->
 
-JGL170724 
 
 ## **<mark>LA INSTAL·LACIÓ D'UNA PÈRGOLA FOTOVOLTÀICA AL CAMP DE FUTBOL.</mark>** 
 
@@ -550,7 +538,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 15 -->
 
-JGL170724 
 
 
 ## **<mark>15.- EXPEDIENT 2179/2024. DESPESA ACTUACIÓ FESTA MAJOR.</mark>** 
@@ -587,7 +574,6 @@ JGL170724
 
 <!-- pàgina 16 -->
 
-JGL170724 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -621,7 +607,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 17 -->
 
-JGL170724 
 
 <mark>Tercer. Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -695,7 +680,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 19 -->
 
-JGL170724 
 
 ## <mark>ACORDA:</mark> 
 
@@ -733,7 +717,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 20 -->
 
-JGL170724 
 
 <mark>Es sotmet a votació la urgència dels temes següents, la qual és aprovada per unanimitat.</mark> 
 
@@ -769,7 +752,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 21 -->
 
-JGL170724 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 17 d’octubre de 2023.</mark> 
 

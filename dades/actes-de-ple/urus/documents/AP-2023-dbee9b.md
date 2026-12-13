@@ -66,9 +66,7 @@ C/ Sant Climent , 3 – 17538 URÚS (Girona).- Tel 972 89 02 10 – Fax 972 89 0
 
 ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000208 
 
 Codi Segur de Verificació: 8ebc20f3-86ab-4520-b6a8-277faf87f657 Origen: Administració Identificador document original: ES_L01172060_2023_24447760 Data d'impressió: 13/12/2023 11:11:55 Pàgina 2 de 5 
 
@@ -103,15 +101,11 @@ Aprovat per 5 vots a favor (Isidre Ravetllat Lliuret, Jordi Ginesta Puig, Maria 
 
 **PRIMER.** Amb data 25 de setembre, el Servei de tresoreria va presentar la seva proposta en la qual argumentava la necessitat de tramitar el procediment per a la modificació de l'Ordenança fiscal reguladora de la taxa de recollida d’escombraries 
 
-C/ Sant Climent , 3 – 17538 URÚS (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91ajuntament@urus.cat
 
 <!-- pàgina 3 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000208 
 
 Codi Segur de Verificació: 8ebc20f3-86ab-4520-b6a8-277faf87f657 Origen: Administració Identificador document original: ES_L01172060_2023_24447760 Data d'impressió: 13/12/2023 11:11:55 Pàgina 3 de 5 
 
@@ -144,15 +138,11 @@ Així mateix, estarà a la disposició dels   interessats a la seu electrònica 
 
 **QUART.** Facultar a l'Alcaldia per subscriure els documents relacionats amb aquest assumpte. 
 
-C/ Sant Climent , 3 – 17538 URÚS (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91ajuntament@urus.cat
 
 <!-- pàgina 4 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000208 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -196,15 +186,11 @@ Vist i conegut el contingut dels informes de la Interventora municipal, es propo
 ||**TOTAL INGRESSOS**|**825.000,00    -   €**|
 
 
-C/ Sant Climent , 3 – 17538 URÚS (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91ajuntament@urus.cat
 
 <!-- pàgina 5 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000208 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -243,4 +229,3 @@ Aprovat per 5 vots a favor (Isidre Ravetllat Lliuret, Jordi Ginesta Puig, Maria 
 
 L’alcalde/essa aixeca la sessió, de la qual, com a secretari/ària, estenc aquesta acta. 
 
-C/ Sant Climent , 3 – 17538 URÚS (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91ajuntament@urus.cat

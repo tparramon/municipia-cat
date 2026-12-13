@@ -69,10 +69,7 @@ gestionat per empreses seleccionades en procediments oberts de contractació.
 
 <!-- pàgina 2 -->
 
-Diputació Ajuntament dels Prats de Rei
-Barcelona dd
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 A les comarques i municipis de la resta de la província que tenen una programació
@@ -119,10 +116,7 @@ Els principals objectius del programa Anem al teatre són:
 
 <!-- pàgina 3 -->
 
-Diputació Ajuntament dels Prats de Rei
-Barcelona dd
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 — Familiaritzar l'alumnat amb les arts escèniques donant a conèixer la diversitat de
@@ -171,10 +165,7 @@ específiques complementàries. Fins l'actualitat s'han ofert sessions de:
 
 <!-- pàgina 4 -->
 
-Diputació Ajuntament dels Prats de Rei
-Barcelona dd
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 — Teatre i literatura, amb l'objectiu d'estimular la lectura i les obres que formen
@@ -226,10 +217,7 @@ programa.
 
 <!-- pàgina 5 -->
 
-Diputació Ajuntament dels Prats de Rei
-Barcelona dd
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 e Controlar i gestionar el pressupost.
@@ -281,10 +269,7 @@ escènics de titularitat pública que:
 
 <!-- pàgina 6 -->
 
-Diputació Ajuntament dels Prats de Rei
-Barcelona dd
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 — Disposin de pati de butaques, amb un aforament mínim de 220 localitats.
@@ -333,10 +318,7 @@ centres docents dels municipis que tenen el transport contractat per la Diputaci
 
 <!-- pàgina 7 -->
 
-Diputació Ajuntament dels Prats de Rei
-Barcelona dd
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 (2) Per evitar desigualtats en funció de la ubicació geogràfica del centre docent
@@ -382,10 +364,7 @@ e Entrades dels alumnes.
 
 <!-- pàgina 8 -->
 
-Diputació Ajuntament dels Prats de Rei
-Barcelona dd
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 e Aportacions de l'administració local.
@@ -436,10 +415,7 @@ de les inscripcions i el cost previsible del programa al seu municipi.
 
 <!-- pàgina 9 -->
 
-Diputació Ajuntament dels Prats de Rei
-Barcelona dd
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 A partir del mes de juny, una vegada finalitzat el programa, la Diputació aprovarà i
@@ -489,10 +465,7 @@ pagament en concepte de lloguer de l'espai escènic.
 
 <!-- pàgina 10 -->
 
-Diputació Ajuntament dels Prats de Rei
-Barcelona dd
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 Onzè.- Compromisos de la Diputació de Barcelona
@@ -544,10 +517,7 @@ programa amb les xifres i els gràfics corresponents.
 
 <!-- pàgina 11 -->
 
-Diputació Ajuntament dels Prats de Rei
-Barcelona dd
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 Dotzè.- Vigència i règim de prorroga
@@ -593,10 +563,7 @@ règim regulador.
 
 <!-- pàgina 12 -->
 
-Diputació Ajuntament dels Prats de Rei
-Barcelona dd
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 Quinzè.- Incompliments de compromisos
@@ -645,10 +612,7 @@ Barcelona, que sigui vigent en cada moment.
 
 <!-- pàgina 13 -->
 
-Diputació Ajuntament dels Prats de Rei
-Barcelona dd
 
-Àrea de Cultura
 Oficina de Difusió Artística
 
 Divuitè.- Jurisdicció Competent

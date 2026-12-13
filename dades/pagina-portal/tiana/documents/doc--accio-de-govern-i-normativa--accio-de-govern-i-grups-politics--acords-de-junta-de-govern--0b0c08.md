@@ -76,7 +76,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48012 del pressupost vigent, “Emergència social a l’habitatge”, una despesa de 780,00 euros al Sra. S. G. R. amb DNI XXX1612XX en concepte ajut lloguer setembre a novembre (AD-26-8949). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 1159/2026. SERVEI SAD DEL MES D'AGOST** 
 
@@ -88,7 +87,6 @@ Aprovar, a petició de la Regidoria de Drets Socials, la liquidació corresponen
 
 "Taxa prestació de serveis d’ajut a la llar", per un import de   MIL DOS CENTS TRENTA-TRES EUROS AMB CINQUANTA-QUATRE CÈNTIMS, (1.233,54 euros) d'acord amb l’informe tècnic que consta a l’expedient. (RD-26-2552) 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 3162/2026. AJUTS D’ESCOLARITZACIÓ I MENJADOR DE L’ESCOLA BRESSOL MUNICIPAL PER AL CURS 2026-2027** 
 
@@ -104,7 +102,6 @@ Cinquè. Notificar a les famílies sol·licitants el resultat de la resolució, 
 
 Sisè. Donar trasllat del present acord als serveis municipals d’Intervenció i Tresoreria als efectes pressupostaris i comptables corresponents. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.EXPEDIENT 3847/2026. CONVOCATÒRIA SUBVENCIONS ENTITATS** 
 
@@ -124,7 +121,6 @@ Quart. Establir el període per a la presentació de sol·licituds de subvencion
 
 Cinquè. Autoritzar el Sr. Alcalde President Isaac Salvatierra Pujol, per signar quants documents siguin necessaris per a l’efectiu compliment dels anteriors acords. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 3513/2026. CONVENI ENTRE L’AJUNTAMENT I L’ENTITAT FUNDACIÓ GRESOL PEL PROJECTE GRESOL** 
 
@@ -144,7 +140,6 @@ conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés
 
 Cinquè. Notificar la present resolució a l’interessat als efectes oportuns. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 2996/2025. JUSTIFICACIÓ CONVENI DE COL·LABORACIÓ EN EL MARC DEL PROGRAMA DE PREVENCIÓ ESCOLAR I FAMILIAR JOC DE CLAUS** 
 
@@ -154,7 +149,6 @@ Segon.- Autoritzar i aprovar, a petició de la regidoria de benestar social, el 
 
 Tercer. Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 1899/2025. JUSTIFICACIÓ CONVENI AMB L’AGRUPAMENT ESCOLTA I GUIA ROGER DE FLOR DE L'ANY 2025** 
 
@@ -162,7 +156,6 @@ Primer. Donar per justificada la subvenció nominativa corresponent a l’exerci
 
 Segon. Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 5
 
@@ -174,7 +167,6 @@ Primer. Donar per justificada la subvenció nominativa corresponent a l’exerci
 
 Segon. Notificar aquest acord a l’Associació APROPA’T i donar trasllat del mateix als serveis municipals corresponents als efectes oportuns. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 3125/2026. SUBVENCIONS GRUPS MUNICIPALS** 
 
@@ -190,7 +182,6 @@ PARTIT POPULAR: 1 MEMBRE + 1 GRUP:  150,00 euros + 150,00 euros TOTAL **300,00 E
 
 Es fa constar que de conformitat amb l’acordat pel Ple de l’Ajuntament en data 9 de juliol de 2019, l’ús d’aquestes dotacions econòmiques, el règim de retiment de comptes i la periodicitat en què aquestes s’han de presentar al Ple, serà objecte d’una normativa reguladora. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 3673/2026. DESPESA. SERVEI D’ESTUDI ASSISTIT - AULA ASSISTIDA DE REFORÇ ESCOLAR** 
 
@@ -206,7 +197,6 @@ Tercer. Designar Carme Lloret Alemany, tècnica d’educació, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026_9061. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 3319/2026. DESPESA. SERVEI D’INFORMACIÓ I ATENCIÓ ALS VISITANTS DEL PARC DE LA SERRALADA DE MARINA** 
 
@@ -218,7 +208,6 @@ Tercer. Designar Antoni Tubau, tècnic de medi ambient, responsable del contract
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026_8948. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 7
 
@@ -228,7 +217,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2026-89 comprensiva de 12 fulls per un import de  250.590,77 euros en els termes que consten a l’informe d’intervenció (Exp. 3881/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 1008/2026. LLICÈNCIA URBANÍSTICA A CAN VILA, XX** 
 
@@ -254,7 +242,6 @@ Ordenança Fiscal 23 Taxa de llicència urbanística: 238,20€.
 
 Fiances art.16 OME Aval elements urbanístics públics malmesos: 357,30€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **15.- EXPEDIENT 3247/2026. LLICÈNCIA GUAL COMUNITARI A L'AV. CREU DE** 
 
@@ -276,7 +263,6 @@ Concepte per placa de gual: 13,53€.
 
 Tercer. Es dona trasllat de la present resolució a l'Organisme de Gestió Tributària per als efectes oportuns, amb la finalitat de donar d'alta aquest gual en el corresponent padró d'impostos per als exercicis posteriors. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 4004/2026. AUTORITZACIÓ PER ENREGISTRAR UNS VÍDEOS AL MERCAT DEL DIMARTS I A LA VIA PÚBLICA EL DIA 6 D'OCTUBRE** 
 
@@ -300,7 +286,6 @@ Autoritzar a Altiplà Films S.L. per realitzar gravacions audiovisuals previstes
 
 7.Les gravacions de persones identificables hauran de respectar la normativa vigent en matèria de protecció de dades personals i drets d'imatge, essent responsabilitat exclusiva dels promotors obtenir les autoritzacions que legalment siguin exigibles. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **17.- EXPEDIENT 3897/2026. LLICÈNCIA D'OCUPACIÓ CARPA INFORMATIVA D'ALIANÇA CATALANA A LA PL. DE LA VILA** 
 
@@ -310,7 +295,6 @@ Segon. L’activitat autoritzada quedarà condicionada al compliment de la norma
 
 Tercer. Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **18.- EXPEDIENT 3839/2026. AUTORITZACIÓ D’UN SOPAR VEÏNAL I UNA CANTADA D’HAVANERES AL C. CALS FRARES, XX** 
 
@@ -356,7 +340,6 @@ Segon.- Donar trasllat de la resolució que s’adopti als interessats i a la Po
 
 de Tiana, als efectes de coordinació i seguiment de les condicions establertes. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **19- TEMES SOBREVINGUTS** 
 

@@ -54,7 +54,6 @@ JGL280220
 
 <!-- pàgina 2 -->
 
-JGL280220 
 
 <mark>Escrit de les Hermanas Franciscanas sobre la situació del mur de la finca.</mark> 
 
@@ -82,7 +81,6 @@ JGL280220
 
 <!-- pàgina 3 -->
 
-JGL280220 
 
 <mark>2020,  una despesa d’import 3.085,50 euros iva inclòs, per serveis d’actuacions en matèria de protecció de dades any 2020, segons documentació  que consta a l’expedient i 2.032,80 euros iva inclòs pel servei de delegat de protecció de dades 2020, a l’empresa Global Legal Data S.L.  (Exp. 499/2020)</mark> 
 
@@ -104,7 +102,6 @@ JGL280220
 
 <!-- pàgina 4 -->
 
-JGL280220 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _2310-48011 “Ajuts Socials Habitatge”,_ una despesa de **244,43** euros per l'ajut de subministraments. (Exp. 422/20) 
 
@@ -130,7 +127,6 @@ Exp. 1002/19. - Aprovar , de conformitat amb l’informe tècnic que consta a l�
 
 <!-- pàgina 5 -->
 
-JGL280220 
 
 
 **<mark>- Exp. 267/20.-</mark>** <mark>Autoritzar a XXX, per realitzar a la finca sita al Av. President Lluís Companys, X, treballs consistents en reformar el bany.</mark> 
@@ -162,7 +158,6 @@ JGL280220
 
 <!-- pàgina 6 -->
 
-JGL280220 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -192,7 +187,6 @@ JGL280220
 
 <!-- pàgina 7 -->
 
-JGL280220 
 
 - <mark>40 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost).</mark> 
 
@@ -223,7 +217,6 @@ JGL280220
 
 <!-- pàgina 8 -->
 
-JGL280220 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 10.318 euros, s’aprova la següent liquidació:</mark> 
 
@@ -252,7 +245,6 @@ JGL280220
 
 <!-- pàgina 9 -->
 
-JGL280220 
 
 <mark>- Incentivar i actuar per un ús eficient de l’aigua, que permeti reduir les emissions de gasos d’efecte hivernacle en els consums associats a la distribució – promovent-los dels recursos alternatius – i les emissions dels sistemes de tractament i depuració.</mark> 
 
@@ -284,7 +276,6 @@ JGL280220
 
 <!-- pàgina 10 -->
 
-JGL280220 
 
 <mark>1.- Aprovar, a l’emparament de l’establert a l’article 118 de la Llei 9/2017 de Contractes del Sector Públic, el contracte menor per a l’arranjament dels lavabos annexos del Casal de Tiana, segons memòria elaborada.</mark> 
 

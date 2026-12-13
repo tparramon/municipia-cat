@@ -79,8 +79,6 @@ TERCER.- Comunicar-ho a Intervenció i a Tresoreria, a l'efecte de registrar les
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 3 -->
@@ -120,8 +118,6 @@ S'aprova per unanimitat dels membres assistents.
 L'execució del contracte es realitzaran amb subjecció al informe de necessitats. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 4 -->
@@ -159,8 +155,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 S'aprova per unanimitat dels membres assistents. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 5 -->
@@ -202,8 +196,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals 
 - El contractista és responsable de la qualitat tècnica dels treballs que desenvolupi i de les prestacions i serveis realitzats, així com de les conseqüències que es dedueixin per a l'Ajuntament o per tercers de les omissions, errors, mètodes inadequats o conclusions incorrectes en l'execució del contracte. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 6 -->
@@ -237,8 +229,6 @@ S'aprova per unanimitat dels membres assistents.
 3. S'ha incorporat a l'expedient el certificat d'existència de crèdit emesa per la intervenció. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 7 -->
@@ -278,8 +268,6 @@ l'espai singular de l'esglèsia romànica, vist que no s'han vulnerat les regles
 **Tercer.** Nomenar responsable del contracte a Marina Rojals del Alamo. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 8 -->
@@ -315,8 +303,6 @@ S'aprova per unanimitat dels membres assistents.
 - L’art. 29.8 de la LCSP, regula la durada dels contractes menors. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 9 -->
@@ -356,8 +342,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals 
 **Sisè** . Traslladar l'extracte de les dades bàsiques del present contracte al Registre Públic de Contractes de la Generalitat de Catalunya. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 10 -->
@@ -393,8 +377,6 @@ S'aprova per unanimitat dels membres assistents.
 ### **En conseqüència, S'ACORDA:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 11 -->
@@ -430,8 +412,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 12 -->
@@ -473,8 +453,6 @@ S'aprova per unanimitat dels membres assistents.
 - El pagament es realitzarà un cop presentada la factura al registre electrònic de factures de conformitat amb l'art. 198 de la LCSP. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 13 -->
@@ -510,8 +488,6 @@ S'aprova per unanimitat dels membres assistents.
 ### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 14 -->
@@ -555,8 +531,6 @@ Vist l’informe de secretaria, i de conformitat amb allò que s'ha fixat en l'a
 **PRIMER.** Aprovar la convocatòria per a la concessió de subvencions per procediment de concurrència competitiva per a l’atorgament d’ajuts individuals per a l’adquisició de llibres i material escolar, amb el text que figura en l'Annex de la present proposta de Resolució. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 15 -->
@@ -583,15 +557,11 @@ Secretaria interventora Alcaldessa
 Sara Alcoverro Rel Marina Rojals Del Àlamo 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 16 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 17 -->
@@ -627,8 +597,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 18 -->
@@ -665,8 +633,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 19 -->
@@ -702,8 +668,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 20 -->
@@ -740,8 +704,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 21 -->
@@ -778,8 +740,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 22 -->
@@ -817,8 +777,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 23 -->
@@ -847,8 +805,6 @@ La fixació i la utilització d'aquesta quantia addicional estarà sotmesa a les
 ## **3. Objecte, Condicions i Finalitat de la Concessió de la Subvenció** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 24 -->
@@ -890,8 +846,6 @@ L'òrgan competent per resoldre serà la Junta de Govern.
 Les sol·licituds es formularan en el model que figura com a Annex d'aquesta convocatòria. Es dirigiran a l'Alcaldessa de l'Ajuntament, i es presentaran en el Registre d'entrada de l'Ajuntament o per qualsevol dels mitjans assenyalats en l'article 16.4 de la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques, en el termini de 15 dies des de la publicació de l'extracte de la convocatòria en _el Butlletí Oficial de la Província._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 25 -->
@@ -929,8 +883,6 @@ L'acte de resolució de la subvenció esgota la via administrativa.
 D'acord amb el que disposen els articles 123 i 124 de la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques, contra aquesta resolució podrà interposar-se recurs potestatiu de reposició davant l'Alcalde d'aquest Ajuntament, en el terme d'un mes a comptar des de l'endemà de la recepció de la notificació, o bé directament recurs contenciós administratiu davant el Jutjat del Contenciós-Administratiu de Tarragona, en el termini de dos 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 26 -->
@@ -948,8 +900,6 @@ Els criteris per a l'assignació de les subvencions seran els següents: ajuts a
 Les notificacions es practicaran en el lloc i pel mitjà que el sol·licitant faci constar a aquest efecte en la sol·licitud, tenint en compte allò que s'ha fixat a aquests efectes en l'article 41 de la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 27 -->
@@ -977,8 +927,6 @@ L'Administració Pública **verificarà** la identitat dels interessats en el pr
 Els interessats podran identificar-se electrònicament davant les Administracions Públiques a través dels sistemes establerts conforme a l'article 9.2 de la Llei 39/2015. Per formular sol·licituds, presentar declaracions responsables o comunicacions, interposar recursos, desistir d'accions i renunciar a drets en nom d'una altra persona, **haurà d'acreditar-se la representació,** de conformitat amb l'indicat en l'article 5 de la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 28 -->
@@ -1004,8 +952,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals 
 Per tot això, SOL·LICITO que, de conformitat amb el que es disposa en els article 22.1 i 23 a 27 de la Llei 38/2003, de 17 de novembre, General de Subvencions, em sigui concedit l'import de _________________________ per al finançament dels llibres i/o material escolar, amb base en la documentació aportada. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 29 -->
@@ -1030,8 +976,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 
 <!-- pàgina 30 -->
@@ -1053,7 +997,5 @@ Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 08/10/2025 a les 14:38:14 i Marina Rojals - DNI ** (TCAT) el dia 08/10/2025 a les 14:48:37
 ```
 

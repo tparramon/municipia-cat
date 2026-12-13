@@ -55,7 +55,6 @@ Codi Segur de Verificació (CSV): d265e8eb681a2ed95375   Adreça de validació: 
 
 **Ajuntament de Sant Sadurní d’Osormort** 
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 - **VI** Que l'Ajuntament de  Sant Sadurní d’Osormort, està interessat a garantir el normal desenvolupament del Servei d’Arxiu Municipal dotant-lo dels recursos i serveis necessaris per a l’acompliment de les seves funcions. 
@@ -86,9 +85,7 @@ Podran adherir-se a aquesta Xarxa d’Arxius Municipals els ajuntaments i les en
 
 L’adhesió a la Xarxa d’Arxius Municipals dona dret a participar i gaudir dels serveis i accions segons els acords específics i en funció del calendari establert per l’Oficina de Patrimoni Cultural. I en concret a aparèixer en tots els materials de difusió i promoció genèrics que es puguin publicar (fulletons, publicitat, web, xarxes socials...) 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-Codi Segur de Verificació (CSV): d265e8eb681a2ed95375   Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 2**
 
@@ -97,7 +94,6 @@ Codi Segur de Verificació (CSV): d265e8eb681a2ed95375   Adreça de validació: 
 **Ajuntament de Sant Sadurní d’Osormort** 
 
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 ## **<u>Quart</u> Obligacions de la Diputació de Barcelona** 
@@ -132,9 +128,7 @@ L’Ajuntament de Sant Sadurní d’Osormort, es compromet a:
 
 La Diputació de Barcelona i els ens adherits a la Xarxa d’Arxius Municipals han de complir els requeriments previstos a la normativa vigent sobre protecció de dades personals i, en particular l‘establert en el Reglament 2016/679 del Parlament Europeu i del Consell, de 27 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-Codi Segur de Verificació (CSV): d265e8eb681a2ed95375   Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 3**
 
@@ -143,7 +137,6 @@ Codi Segur de Verificació (CSV): d265e8eb681a2ed95375   Adreça de validació: 
 **Ajuntament de Sant Sadurní d’Osormort** 
 
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 d’abril de 2016 (en endavant RGPD) i la Llei orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garanties dels drets digitals, tant quan ostentin la condició de responsables del tractament com d’encarregats del tractament de les dades personals a tractar en el decurs de les actuacions que es desenvolupin des de i en el marc de la Xarxa d’Arxius Municipals. 
@@ -176,7 +169,6 @@ El tractament de les dades personals s’ha de dur a terme d’acord amb les pre
 
    - a) Es comprometen, de forma expressa i per escrit, a respectar la confidencialitat i a complir les mesures de seguretat corresponents, de les quals cal informar-los convenientment. 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
 <mark>Codi Segur de Verificació (CSV): d265e8eb681a2ed95375   Adreça de validació: https://seuelectronica.diba.cat</mark> 
 
@@ -186,7 +178,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 **Ajuntament de Sant Sadurní d’Osormort** 
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 - b) Mantenen el deure de secret respecte de les dades de caràcter personal a les quals hagin tingut accés en virtut del corresponent encàrrec, fins i tot després que en finalitzi l’objecte. 
@@ -215,9 +206,7 @@ Es crearà una Comissió de Seguiment del present conveni, de caràcter paritari
 
 - Fer i el seguiment i l’avaluació de les actuacions derivades del conveni i dictar les especificacions necessàries per al seu correcte desenvolupament. 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-Codi Segur de Verificació (CSV): d265e8eb681a2ed95375   Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 5**
 
@@ -226,7 +215,6 @@ Codi Segur de Verificació (CSV): d265e8eb681a2ed95375   Adreça de validació: 
 **Ajuntament de Sant Sadurní d’Osormort** 
 
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 ## **<u>Novè</u> Modificació del conveni** 
@@ -273,9 +261,7 @@ El present conveni tindrà caràcter administratiu i obligarà a les entitats si
 
 I en prova de conformitat, les persones que l’atorguen signen electrònicament aquest document. 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-Codi Segur de Verificació (CSV): d265e8eb681a2ed95375   Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 6**
 
@@ -383,7 +369,6 @@ Pàgina 7
 **Ajuntament de Sant Sadurní d’Osormort** 
 
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 gestió documental i arxiu. 
@@ -419,8 +404,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 <!-- Start of picture text -->
 Codi (CSV) Adreça de validació QR<br>d265e8eb681a2ed95375 https://seuelectronica.diba.cat<br><!-- End of picture text -->
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-Codi Segur de Verificació (CSV): d265e8eb681a2ed95375   Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 9**

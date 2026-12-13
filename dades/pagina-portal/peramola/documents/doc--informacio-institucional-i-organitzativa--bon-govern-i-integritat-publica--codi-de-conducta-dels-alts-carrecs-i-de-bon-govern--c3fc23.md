@@ -36,7 +36,6 @@ Atès que el codi de conducta elaborat per la Xarxa de Governs Transparents de C
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 Atès que es considera la creació d’una comissió de seguiment com la fórmula més adequada per vetllar pel compliment del Codi de conducta dels alts càrrecs de l’Ajuntament de Peramola. 
 
@@ -71,7 +70,6 @@ El present codi és aplicable als **alts càrrecs dels ens locals** . Als efecte
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 - Els membres de la corporació, en la seva condició de representants electes. 
 
@@ -103,7 +101,6 @@ Les persones subjectes a l’àmbit d’aplicació d’aquest codi han d’actua
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 - **Participació:** facilitar mecanismes de participació amb tots els sectors socials del municipi, i tenir en consideració les seves aportacions en l’adopció i la presa de decisions, així com en la introducció de mecanismes d’avaluació dels serveis i les polítiques públiques. 
 
@@ -130,7 +127,6 @@ AJUNTAMENT DE PERAMOLA
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 **Compromisos en relació amb els conflictes d’interessos i grups d’interès** 
 
@@ -152,7 +148,6 @@ Davant d’aquestes situacions, les persones subjectes a l’àmbit d’aplicaci
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 selecció de personal, i garantir que els processos es desenvolupen d’acord amb els principis de transparència, legalitat, publicitat, imparcialitat i objectivitat, incorporanthi criteris de sostenibilitat i igualtat de gènere. 
 
@@ -183,7 +178,6 @@ Les **funcions** d’aquest mecanisme de control intern són:
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 
 - Vetllar per **l’actualització** del codi i efectuar propostes de modificació del seu contingut. 

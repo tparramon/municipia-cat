@@ -48,7 +48,6 @@ JGL180919
 
 <!-- pàgina 2 -->
 
-JGL180919 
 
 <mark>Renovació dels representants dels municipis inclosos en l’àmbit del Consell Territorial de la Propietat Immobiliària de Barcelona, Àrea Metropolitana.</mark> 
 
@@ -76,7 +75,6 @@ JGL180919
 
 <!-- pàgina 3 -->
 
-JGL180919 
 
 - <mark>S’hauran de complir les condicions per obertura de rases en la via pública en paviments de formigó i asfalt.</mark> 
 
@@ -107,7 +105,6 @@ Acordar, de conformitat amb l'informe de la tècnica de promoció econòmica que
 
 <!-- pàgina 4 -->
 
-JGL180919 
 
 1.- Aprovar les bases i la convocatòria d’ajuts de transport adaptat per a persones amb discapacitat, any 2019,  segons text que consta a l’expedient. 
 

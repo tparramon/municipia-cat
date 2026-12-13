@@ -87,10 +87,7 @@ Ignacio Finestres Baronet (17/02/2021 12:07), (17/02/2021 12:09) - $: s Z- - Pim
 
 <!-- pàgina 2 -->
 
-IMPULSA ENERGIA
 
-Millora de l'eficiència i gestió
-en Comarcal de l'enllumenat i edificis públics a
 
 de l'Alt Urgell l'Alt Urgell.
 
@@ -162,10 +159,7 @@ tems Die po brs Que a —o quen qe Dir Dm Que ee ES Om Em dm Qi Ba dre
 
 <!-- pàgina 3 -->
 
-IMPULSA ENERGIA
 
-Millora de l'eficiència i gestió
-en Comarcal de l'enllumenat i edificis públics a
 
 de l'Alt Urgell l'Alt Urgell.
 
@@ -233,10 +227,7 @@ precs Des g— Bus Qi -s geni pen Bi Eu de Pre é— $: - 5: - Z- — Pimes pus 
 
 <!-- pàgina 4 -->
 
-IMPULSA ENERGIA
 
-Millora de l'eficiència i gestió
-en Comarcal de l'enllumenat i edificis públics a
 
 de l'Alt Urgell l'Alt Urgell.
 
@@ -316,9 +307,7 @@ id
 Consell Comarcal Dur
 de l'Alt Urgell l'Alt Urgell.
 
-IMPULSA ENERGIA
 
-Millora de l'eficiència i gestió
 de l'enllumenat i edificis públics a
 
 Assumir totes les obligacions legals davant dels contractistes.
@@ -384,10 +373,7 @@ bxs Des g— 5: — bar pe qo rem pre Bi EI rr di ha Pre $ rel Qi pr i ds la de 
 
 <!-- pàgina 6 -->
 
-IMPULSA ENERGIA
-Millora de l'eficiència i gestió
 
-en Comarcal de l'enllumenat i edificis públics a
 
 de l'Alt Urgell l'Alt Urgell.
 
@@ -465,10 +451,7 @@ dres Des g— 5: den hu pa gp pre Su Eu de Pre é— $: si 5: -, Z- ss Pimes pm 
 
 <!-- pàgina 7 -->
 
-IMPULSA ENERGIA
 
-Millora de l'eficiència i gestió
-en Comarcal de l'enllumenat i edificis públics a
 
 de l'Alt Urgell l'Alt Urgell.
 
@@ -538,10 +521,7 @@ qu
 
 <!-- pàgina 8 -->
 
-IMPULSA ENERGIA
-Millora de l'eficiència i gestió
 
-en Comarcal de l'enllumenat i edificis públics a
 
 de l'Alt Urgell l'Alt Urgell.
 

@@ -67,9 +67,7 @@ http://www.gencat.cat/dogc
 
 2/14 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6642 - 12.6.2014 
 
 CVE-DOGC-A-14149065-2014 
 
@@ -111,19 +109,14 @@ Com a administració pública, i d'acord amb el que estableix l'article 8 del De
 
 b) La tributària, referida exclusivament a l'establiment de preus públics, taxes i contribucions especials, i la 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/14 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6642 - 12.6.2014 
 
 CVE-DOGC-A-14149065-2014 
 
@@ -175,19 +168,14 @@ h) Representar i coordinar la participació dels ens locals catalans en el Conso
 
 i) Establir relacions de col·laboració amb altres entitats públiques no consorciades per a la realització d’actuacions d’interès públic, d’acord amb allò disposat en l’article 7. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/14 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6642 - 12.6.2014 
 
 CVE-DOGC-A-14149065-2014 
 
@@ -237,19 +225,14 @@ TÍTOL II - Òrgans de govern
 
 - El Consell d’Administració. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/14 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6642 - 12.6.2014 
 
 CVE-DOGC-A-14149065-2014 
 
@@ -295,19 +278,14 @@ A aquest únics efectes existiran quatre àmbits (tres de territorials i un de n
 
 De l'Assemblea general en règim de Plenari. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 6 -->
 
 6/14 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6642 - 12.6.2014 
 
 CVE-DOGC-A-14149065-2014 
 
@@ -377,19 +355,14 @@ b) Tretze (13) electes locals corresponents a l’àmbit territorial de la demar
 
 c) Dotze (12) electes locals corresponents a l’àmbit territorial de la demarcació Barcelona- Besòs, segons la següent representació: 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 7 -->
 
 7/14 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6642 - 12.6.2014 
 
 CVE-DOGC-A-14149065-2014 
 
@@ -457,19 +430,14 @@ b) Quan ho decideixi la majoria del Consell d’Administració.
 
 15.4. La convocatòria extraordinària es farà, almenys, amb 7 dies d'antelació i per escrit. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 8 -->
 
 8/14 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6642 - 12.6.2014 
 
 CVE-DOGC-A-14149065-2014 
 
@@ -523,19 +491,14 @@ Mentre no s’integri l’AMB, l’esmentat 10% serà distribuït entre la repre
 
 Funcionament i règim de sessions de la Comissió delegada 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 9 -->
 
 9/14 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6642 - 12.6.2014 
 
 CVE-DOGC-A-14149065-2014 
 
@@ -589,19 +552,14 @@ El Consell d’Administració del Consorci estarà format per un mínim de 16 i 
 
 18.2 El vot en el si del Consell d’Administració serà delegable i, en cas d'empat, correspondrà al President 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 10 -->
 
 10/14 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6642 - 12.6.2014 
 
 CVE-DOGC-A-14149065-2014 
 
@@ -663,19 +621,14 @@ g) Aprovar la liquidació del pressupost.
 
 h) Aprovar les contractacions i concessions fins el límit fixat per la normativa aplicable en matèria de 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 11 -->
 
 11/14 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6642 - 12.6.2014 
 
 CVE-DOGC-A-14149065-2014 
 
@@ -727,19 +680,14 @@ e) Assistir a les sessions del òrgans del Consorci amb veu però sense vot.
 
 f) Altres funcions que l'Assemblea general o el Consell d’Administració li deleguin. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 12 -->
 
 12/14 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6642 - 12.6.2014 
 
 CVE-DOGC-A-14149065-2014 
 
@@ -787,19 +735,14 @@ e) Qualssevol altres que puguin correspondre al Consorci d'acord amb les lleis.
 
 Les bases d'execució del pressupost regularan la gestió pressupostària pel que fa, entre d'altres, a les 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 13 -->
 
 13/14 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6642 - 12.6.2014 
 
 CVE-DOGC-A-14149065-2014 
 
@@ -847,19 +790,14 @@ a) Acord unànime de tots els membres que l’integren.
 
 b) Acord majoritari quan sigui inviable la continuació amb els membres restants. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 14 -->
 
 14/14 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6642 - 12.6.2014 
 
 CVE-DOGC-A-14149065-2014 
 
@@ -871,9 +809,6 @@ d) Per transformació del Consorci en una altra entitat per acord de la majoria 
 
 (14.149.065) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 

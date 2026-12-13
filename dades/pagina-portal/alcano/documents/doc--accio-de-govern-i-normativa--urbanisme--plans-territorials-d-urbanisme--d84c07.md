@@ -178,7 +178,6 @@ El Pla té per finalitat ordenar el territori per tal de garantir el benestar de
 
 <!-- pàgina 5 -->
 
-Normes 2 
 
 1. Afavorir la diversitat del territori, mantenint la referència de la seva matriu biofísica. 
 
@@ -222,7 +221,6 @@ Pel que fa al sistema d’espais oberts, el Pla diferencia segons les seves cara
 
 <!-- pàgina 6 -->
 
-Normes 3 
 
 4. El Pla incorporarà les determinacions dels plans sectorials que s’aprovin que tinguin transcendència per a l’ordenació de l’espai territorial i, en el seu cas, s’introduiran els ajustaments necessaris a les seves determinacions mitjançant un tràmit d’adaptació. 
 
@@ -260,7 +258,6 @@ El Pla pot determinar àmbits amb les següents finalitats:
 
 <!-- pàgina 7 -->
 
-Normes 4 
 
    - Referència per a la previsió d’habitatges i llocs de treball 
 
@@ -302,7 +299,6 @@ Constitueixen la documentació integrant del Pla els següents documents:
 
 <!-- pàgina 8 -->
 
-Normes 5 
 
 ||H. Espais oberts, estratègies d’assentaments<br>i actuacions d’infraestructures. Segrià ............................................................. 1/50.000|
 |---|---|
@@ -334,7 +330,6 @@ Les determinacions del Pla i concretament aquestes normes d’ordenació territo
 
 <!-- pàgina 9 -->
 
-Normes 6 
 
 #### **Article 1.10. Obligatorietat** 
 
@@ -380,7 +375,6 @@ Pel que fa al seguiment dels efectes sobre el medi ambient que en l’aplicació
 
 <!-- pàgina 10 -->
 
-Normes 7 
 
 4. A la vista del grau de desajustament o de les divergències que puguin produir-se entre l’evolució del territori i els objectius del Pla, el Departament de Política Territorial i Obres Públiques o les entitats locals, en els termes establerts en Decret 142/2005 pel qual es regula el procediment d’elaboració, tramitació i aprovació dels plans territorials parcials, podran proposar les modificacions necessàries a les determinacions del Pla per tal que aquest mantingui la seva eficàcia reguladora del desenvolupament territorial i les adaptacions necessàries del Pla perquè mantingui la suficient coordinació amb les figures de planejament sectorial. En aquest procés, es consultaran, especialment, les administracions locals i els departaments de la Generalitat de Catalunya que, per raó de les seves competències, s’hagin de pronunciar sobre els diferents aspectes objecte d’actualització. 
 
@@ -414,7 +408,6 @@ En tot cas, aquest informe no exclou el que, d’acord amb l’apartat 6 d’aqu
 
 <!-- pàgina 11 -->
 
-Normes 8 
 
 #### **Article 1.14. Actuacions d’interès territorial no previstes pel Pla** 
 
@@ -444,7 +437,6 @@ Normes 8
 
 <!-- pàgina 12 -->
 
-Normes 9 
 
 8. La previsió i definició en els plans directors urbanístics, que s’elaborin en desenvolupament del Pla territorial, d’actuacions que compleixin les condicions assenyalades en l’apartat 6 i es justifiqui el seu elevat interès territorial en el pla director, implica el reconeixement de l’interès territorial d’aquestes actuacions que serà efectiu amb l’aprovació definitiva del pla director. 
 
@@ -464,7 +456,6 @@ Amb l’objecte d’adequar les determinacions del Pla a les revisions o modific
 
 <!-- pàgina 13 -->
 
-Normes 10 
 
 ### **Títol II.  Sistema d’espais oberts** 
 
@@ -508,7 +499,6 @@ Normes 10
 
 <!-- pàgina 14 -->
 
-Normes 11 
 
 #### **Article 2.3. Tipus de sòl** 
 
@@ -540,7 +530,6 @@ S’inclouen en aquesta classe aquells espais en què concorren valors que justi
 
 <!-- pàgina 15 -->
 
-Normes 12 
 
 #### **Article 2.6. Sòl de protecció especial: regulació** 
 
@@ -562,7 +551,6 @@ Normes 12
 
 <!-- pàgina 16 -->
 
-Normes 13 
 
 7. L’anàlisi i valoració de la  inserció de les edificacions o infraestructures en l’entorn  territorial haurà de demostrar que  les construccions i els usos que es proposen no afecten de forma substancial els valors de l’àrea de sòl de protecció especial on s’ubicarien. L’estudi haurà de considerar les següents variables, amb especial atenció a les relacionades amb els valors per protegir: 
 
@@ -604,7 +592,6 @@ Normes 13
 
 <!-- pàgina 17 -->
 
-Normes 14 
 
 #### **Article 2.7. Sòl de protecció territorial: definició** 
 
@@ -636,7 +623,6 @@ En funció dels motius pels quals el sòl ha d’ésser preservat o se n’ha de
 
 <!-- pàgina 18 -->
 
-Normes 15 
 
 5. El sòl de protecció territorial d’interès paisatgístic no admet actuacions que comportin urbanització i es regularà pel que estableixin les Directrius de paisatge i, si escau, els plans directors urbanístics, amb el benentès que prevaldrà sempre la regulació més restrictiva. 
 
@@ -668,7 +654,6 @@ També el Pla preveu la possibilitat que, més enllà de les estratègies establ
 
 <!-- pàgina 19 -->
 
-Normes 16 
 
 utilització de models més precisos de predicció, l’administració hidràulica deixés de classificar-les com a inundables. 
 
@@ -752,7 +737,6 @@ utilització de models més precisos de predicció, l’administració hidràuli
 
 <!-- pàgina 21 -->
 
-Normes 18 
 
 3. Els municipis hauran de vetllar que les edificacions o usos existents implantats il·legalment, pels quals hagi prescrit l’acció de reposició, minimitzin els seus impactes. No s’admetran ampliacions d’aquestes edificacions ni intensificació o substitució de les activitats. 
 
@@ -780,7 +764,6 @@ Sense perjudici dels requeriments específics que calgui admetre en operacions d
 
 <!-- pàgina 22 -->
 
-Normes 19 
 
 5. A més d’aplicar els criteris per a la regulació d’usos en zones inundables que estableix el Decret 305/2006, pel qual s’aprova el Reglament de la Llei d’urbanisme, i les conclusions de l’informe preceptiu de l’Agència Catalana de l’Aigua en els espais fluvials, es tindran en compte els criteris d’intervenció en espais fluvials i les recomanacions tècniques per al disseny d’infraestructures que interfereixen amb l’espai fluvial de l’Agència Catalana de l’Aigua, com també les seves indicacions pel que fa a la recuperació del bosc de ribera i al manteniment de lleres. 
 
@@ -812,7 +795,6 @@ A més de les propostes que fa respecte del sistema d’assentaments, per a cont
 
 <!-- pàgina 23 -->
 
-Normes 20 
 
 #### **Article 2.20. Mesures adreçades a la preservació de valors específics singulars objecte de protecció especial** 
 
@@ -852,7 +834,6 @@ Com a instruments de planificació i de gestió que poden complementar positivam
 
 <!-- pàgina 24 -->
 
-Normes 21 
 
    - Un pla d’ordenació ambiental de les instal·lacions de radiocomunicació. 
 
@@ -878,7 +859,6 @@ En els casos dubtosos per trobar-se en relació similar amb peces de sòl de dis
 
 <!-- pàgina 25 -->
 
-Normes 22 
 
 ### **Títol III.  Sistema d’assentaments** 
 
@@ -924,7 +904,6 @@ La determinació espacial i normativa del sistema d’assentaments té les segü
 
 <!-- pàgina 26 -->
 
-Normes 23 
 
 continuïtat i, d’altra banda, amb la denominació d’àrees especialitzades, les que són resultat d’implantacions aïllades per al desenvolupament d’usos específics: residencials, industrials, terciaris, equipaments... 
 
@@ -960,7 +939,6 @@ continuïtat i, d’altra banda, amb la denominació d’àrees especialitzades,
 
 <!-- pàgina 27 -->
 
-Normes 24 
 
 2. Per als nuclis i àrees urbanes, el Pla estableix diferents estratègies en funció de les seves entitat, característiques, accessibilitat i disponibilitat en el seu entorn de sòl físicament apte per a un creixement per extensió. 
 
@@ -998,7 +976,6 @@ El Pla assigna l’estratègia de creixement potenciat a àrees urbanes amb bone
 
 <!-- pàgina 28 -->
 
-Normes 25 
 
 aquells màxims que no s’han de sobrepassar per criteris de coherència espacial dels assentaments atès que l’estratègia de creixement potenciat ha d’ésser interpretada d’acord amb les dimensions del nucli o àrea urbana a què s’aplica. 
 
@@ -1040,7 +1017,6 @@ El factor f tindrà el valor 1 per a superfícies de càlcul iguals o superiors 
 
 <!-- pàgina 29 -->
 
-Normes 26 
 
 5. La superfície d’extensió urbana que determinarà el Pla d’ordenació urbanística municipal comprèn els sectors de sòl urbanitzable i el sòl urbà no consolidat que estigui en disposició d’ésser desenvolupat per no contenir edificacions i usos de difícil desplaçament. 
 
@@ -1072,7 +1048,6 @@ Els motius de justificació de majors extensions seran vàlides també en les mo
 
 <!-- pàgina 30 -->
 
-Normes 27 
 
 #### **Article 3.8. Canvis d’ús i reforma** 
 
@@ -1102,7 +1077,6 @@ L’objectiu d’aquesta estratègia és fomentar la mixticitat d’usos de les 
 
 <!-- pàgina 31 -->
 
-Normes 28 
 
 3. Els objectius i línies d’acció de l’estratègia de  millora i compleció aquí assenyalats s’han de considerar adequats també per a qualsevol nucli de petita grandària encara que s’hi hagin establert estratègies que possibiliten una major extensió de l’àrea urbana. 
 
@@ -1134,7 +1108,6 @@ Normes 28
 
 <!-- pàgina 32 -->
 
-Normes 29 
 
 #### **Article 3.13. Estratègies per a les àrees especialitzades** 
 
@@ -1164,7 +1137,6 @@ En els casos que s’assenyalen en aquest article, les àrees especialitzades po
 
 <!-- pàgina 33 -->
 
-Normes 30 
 
 - a) Quan una nova àrea d’activitat econòmica de gestió plurimunicipal prevista i no localitzada pel Pla se situa en continuïtat amb una àrea especialitzada assenyalada pel Pla. 
 
@@ -1198,7 +1170,6 @@ D’altra banda, les propostes d’extensió urbana que determini el planejament
 
 <!-- pàgina 34 -->
 
-Normes 31 
 
 d’estalvi de sòl no seran argument acceptable per a la ruptura estrident de les pautes formals de les àrees i nuclis urbans existents. 
 
@@ -1226,7 +1197,6 @@ La concreció espacial del sòl urbanitzable per a l’extensió de les àrees u
 
 <!-- pàgina 35 -->
 
-Normes 32 
 
 2. El Pla recomana que el planejament urbanístic augmenti la proporció mínima  establerta per la normativa vigent en matèria d’habitatge de protecció oficial quan es donin les circumstàncies següents: 
 
@@ -1258,7 +1228,6 @@ Les zones humides o els espais d'interès geològic que puguin quedar inclosos e
 
 <!-- pàgina 36 -->
 
-Normes 33 
 
 2. En absència de determinacions específiques per àmbits territorials respecte els llindars de diverses variables ambientals que no haurien de sobrepassar-se per a assegurar el desenvolupament sostenible del territori, els desenvolupaments urbanístics que les estratègies proposades pel Pla fan possibles garantiran la seva idoneïtat ambiental mitjançant els processos d’avaluació ambiental establerts per la legislació urbanística. 
 
@@ -1268,7 +1237,6 @@ En tot cas, el desenvolupament urbanístic de les àrees d’extensió està con
 
 <!-- pàgina 37 -->
 
-Normes 34 
 
 ### **Títol IV.  Sistema d’infraestructures de mobilitat** 
 
@@ -1314,7 +1282,6 @@ Mitjançant el sistema d’infraestructures de mobilitat, que comprèn la xarxa 
 
 <!-- pàgina 38 -->
 
-Normes 35 
 
 - Nou traçat indicatiu 
 
@@ -1354,7 +1321,6 @@ Quan es portin a terme les modificacions del Pla a què fa referència l’apart
 
 <!-- pàgina 39 -->
 
-Normes 36 
 
 3. Vies estructurants primàries són les que tenen un paper estructurant de primer ordre en l’àmbit del Pla. Aquestes vies, si es justifica en els plans sectorials i els projectes de traçat, poden tenir secció d’autovia 2+2 o més, si és necessari, però podran tenir seccions inferiors en altres casos. En tot cas, aquestes vies es preveu que siguin majoritàriament segregades. 
 
@@ -1384,7 +1350,6 @@ Les actuacions d’execució d’infraestructura viària i ferroviària i de les
 
 <!-- pàgina 40 -->
 
-Normes 37 
 
 #### **Article 4.6. Condicions generals per a la implantació de noves infraestructures i per a l’ampliació de les existents** 
 
@@ -1430,7 +1395,6 @@ En aquelles carreteres, com les vies integrades, en les quals la situació prèv
 
 <!-- pàgina 41 -->
 
-Normes 38 
 
 #### **Article 4.8 Infraestructures de telecomunicacions** 
 
@@ -1470,7 +1434,6 @@ Com a instruments de planificació i de gestió que poden complementar positivam
 
 <!-- pàgina 42 -->
 
-Normes 39 
 
 ### **Títol V.  Instruments de gestió supramunicipal** 
 
@@ -1504,7 +1467,6 @@ Normes 39
 
 <!-- pàgina 43 -->
 
-Normes 40 
 
 #### **Article 5.3. Implantació d’àrees d’activitat econòmica** 
 
@@ -1528,7 +1490,6 @@ Normes 40
 
 <!-- pàgina 44 -->
 
-Normes 41 
 
 ### **Títol VI.  Paisatge** 
 
@@ -1564,7 +1525,6 @@ El Pla, pel fet que estableix regulacions que afecten els sistemes bàsics del t
 
 <!-- pàgina 45 -->
 
-Normes 42 
 
 #### **Article 6.3. Condicions generals per a les edificacions aïllades** 
 
@@ -1604,7 +1564,6 @@ Excepcionalment podrà optar-se per l’estratègia de monumentalització que po
 
 <!-- pàgina 46 -->
 
-Normes 43 
 
 #### **Article 6.4. Estudis d’impacte i integració paisatgística** 
 
@@ -1630,7 +1589,6 @@ Normes 43
 
 <!-- pàgina 47 -->
 
-Normes 44 
 
    - Recull d’imatges de l’edificació des d’un conjunt de punts representatius de la seva percepció en el territori que permetin avaluar l’impacte visual, derivat del seus emplaçament i volumetria, en el paisatge. 
 
@@ -1658,7 +1616,6 @@ Normes 44
 
 <!-- pàgina 48 -->
 
-Normes 45 
 
 ### **Disposicions transitòries** 
 
@@ -1700,7 +1657,6 @@ Serà obligatori el tractament com a façana de tots els paraments exteriors de 
 
 <!-- pàgina 49 -->
 
-Normes 46 
 
 #### **Segona: Tanques** 
 
@@ -1744,7 +1700,6 @@ L’administració competent exigirà el compliment d’aquestes condicions per 
 
 <!-- pàgina 50 -->
 
-Normes 47 
 
    - g) Tanques de finques, parcel·les o àmbits d’activitats de més de 1.000 metres de longitud. 
 

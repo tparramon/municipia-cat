@@ -58,9 +58,7 @@ Pag. 1
 
 <!-- pàgina 2 -->
 
-Total Pàgines: 9 
 
-Data: 21/10/2026 
 
 **Ajuntament d'Argençola** 
 
@@ -96,9 +94,7 @@ Data: 21/10/2026
 
 <!-- pàgina 3 -->
 
-Total Pàgines: 9 
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
@@ -136,11 +132,9 @@ Data: 21/10/2026
 
 <!-- pàgina 4 -->
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
-Total Pàgines: 9 
 
 |DECRET|DE LA REGIDORIA D¿URBANISME DE LA SEGREGACI|O REF. CADASTRAL 1695002CG7019N0001WY PROPIETAT DE LA SRA. M|ARIA ALBERTA CLOSA QU|ERALT.||
 |---|---|---|---|---|---|
@@ -175,9 +169,7 @@ Total Pàgines: 9
 
 <!-- pàgina 5 -->
 
-Total Pàgines: 9 
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
@@ -214,9 +206,7 @@ Data: 21/10/2026
 
 <!-- pàgina 6 -->
 
-Total Pàgines: 9 
 
-Data: 21/10/2026 
 
 **Ajuntament d'Argençola** 
 
@@ -253,9 +243,7 @@ Data: 21/10/2026
 
 <!-- pàgina 7 -->
 
-Total Pàgines: 9 
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
@@ -290,9 +278,7 @@ Data: 21/10/2026
 
 <!-- pàgina 8 -->
 
-Total Pàgines: 9 
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
@@ -326,9 +312,7 @@ Data: 21/10/2026
 
 <!-- pàgina 9 -->
 
-Total Pàgines: 9 
 
-Data: 21/10/2026 
 
 **Ajuntament d'Argençola** 
 

@@ -70,7 +70,6 @@ Ll RAMON BORRÀS RAMON: 12/11/2013 12:58 1/5
 
 Ò Consell Comarcal
 CD de la Conca de Barberà
-Serveis Informàtics
 
 PACTES
 
@@ -140,7 +139,6 @@ informàtica davant de les possibles amenaces externes.
 Consell Comarcal
 es de la Conca de Barberà
 
-Serveis Informàtics
 
 Les còpies de seguretat es guardaran en:
 
@@ -192,7 +190,6 @@ Comarcal de la Conca de Barberà.
 <!-- pàgina 4 -->
 
 de la Conca de Barberà
-Serveis Informàtics
 
 4 A, Consell Comarcal
 IO
@@ -249,7 +246,6 @@ de la pròrroga.
 
 O Consell Comarcal
 CC de la Conca de Barberà
-Serveis Informàtics
 
 Cinquè.- Causes de resolució
 

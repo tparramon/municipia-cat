@@ -70,15 +70,12 @@ En aquest sentit, el mateix DECRET 77/2020, de 4 d'agost, pel qual es regula la 
 Finalment, però no menys important, la implementació d'aquesta forma d'organització del treball contribueix clarament als objectius en matèria de canvi climàtic i qualitat de l'aire, en tant que facilita un model de mobilitat sostenible amb una clara reducció del nombre de desplaçaments, dels costos afegits i del consum energètic, i evita l'emissió de gasos amb efecte d'hivernacle i d'altres contaminats com les partícules i, alhora que redueix el nivell de soroll dels nostres pobles i ciutats. La prevenció dels riscos 
 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 3 -->
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 d'accidents laborals, així com una millor accessibilitat per a les persones amb mobilitat reduïda, són també beneficis derivats d'aquesta mobilitat més sostenible. Així mateix, el teletreball contribueix a impulsar decididament l'Administració electrònica, innovadora i digital. 
 
@@ -95,15 +92,12 @@ No obstant això, el Reial decret llei 29/2020, de 29 de setembre, deixa un gran
 L’Ajuntament d’Urús, juntament amb les representacions sindicals, entenen necessari impulsar la metodologia del teletreball com una forma d'organització del temps de treball dels empleats públics que permet avançar en l'orientació del treball als resultats i oferir, alhora, més flexibilitat en l'organització del temps de treball sense que això comporti reduir la qualitat del servei públic, sinó incrementar, sense costos afegits, l'eficàcia i l'eficiència en la prestació dels serveis. 
 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 4 -->
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 ## **1. Objecte, definició de teletreball i àmbit temporal d’aplicació** 
 
@@ -124,15 +118,12 @@ La jornada diària de treball no pot fraccionar-se per la seva realització mitj
 Aquest Reglament és d’aplicació al personal laboral i funcionari que presta serveis a l’Ajuntament d’Urús. 
 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 5 -->
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 La prestació del servei mitjançant teletreball haurà de ser expressament autoritzada i serà compatible amb la modalitat presencial. En tot cas, tindrà caràcter voluntari i reversible. 
 
@@ -157,15 +148,12 @@ No són susceptibles de ser exercits mitjançant la modalitat de teletreball els
 b) Disposar de l'equip informàtic, els sistemes de comunicació i la connectivitat a internet suficients i segurs, amb les característiques que defineixi el servei de Noves Tecnologies. 
 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 6 -->
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 c) Disposar de l'autorització necessària. 
 
@@ -190,15 +178,12 @@ e) Haver realitzat la formació obligatòria en referència al teletreball: mat�
 5.1. La jornada setmanal es distribuirà de manera que fins a un màxim de  dos jornades senceres per setmana es prestin en la modalitat de teletreball. Cada jornada de teletreball equivaldrà a set hores o el que correspongui en el supòsit de jornades reduïdes. En cas de realitzar dos dies en modalitat de teletreball, no podrà acumular-se al voltant d’un festiu. 
 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 7 -->
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 Per motius relacionats amb la salut de l’empleat o empleada, així com per a la seva prevenció, degudament acreditats, es podrà sol·licitar realitzar fins a tres jornades senceres setmanals de prestació de serveis en aquesta modalitat. 
 
@@ -221,7 +206,6 @@ La resta d’hores fins arribar a la jornada diària establerta es podrà realit
 6.2 Amb l’informe favorable o desfavorable del cap del servei tramitarà una resolució motivada d'autorització o denegació de la sol·licitud de teletreball. 
 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 8 -->
 
@@ -249,15 +233,12 @@ b) Els indicadors objectius per mesurar el compliment dels objectius fixats, aix
 
 c) Concreció dels dies de la setmana que es teletreballarà. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 9 -->
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 d) Fixació de les franges horàries de disponibilitat obligatòria per a la interconnexió i coordinació dins l'horari de permanència obligatòria. La resta de la jornada en règim de teletreball admet una flexibilitat total, respectant les pauses i els descansos entre jornades. 
 
@@ -288,15 +269,12 @@ Abans d’emetre un informe d’avaluació desfavorable s’ha de donar audiènc
 9.1. El personal que presta serveis en la modalitat de treball a distancia té dret a la desconnexió digital i a què se li garanteixi, fora de les franges de disponibilitat obligatòries, el respecte al seu temps de descans, permisos i vacances així com la seva intimitat personal i familiar. 
 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 10 -->
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 9.2. Amb caràcter general i per tal de garantir el dret a la desconnexió digital s’han de seguir les següents pautes de treball: 
 
@@ -323,15 +301,12 @@ El personal que presta serveis en la modalitat de treball a distancia té els dr
 11.4 Dins d’aquesta informació s’inclourà les dades necessàries per tal que cada treballador i treballadora realitzi l’autoavaluació del seu lloc de treball en referència als riscos laborals. 
 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 11 -->
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 ## **13. Comissió de seguiment i avaluació** 
 
@@ -363,7 +338,6 @@ Entre les seves funcions hi ha:
 
 - Llistat de les persones autoritzades a fer teletreball i la freqüència del mateix. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 12 -->
 
@@ -396,7 +370,6 @@ Exemples d'objectius: donar resposta als correus sobre el tema XXX dins d’un p
 ## Dies de teletreball 
 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 13 -->
 
@@ -429,15 +402,12 @@ Aquest Reglament entra en vigor un cop publicat completament el text en el _Butl
 Contra el present Acord, es podrà interposar recurs contenciós-administratiu, davant la Sala contenciosa administrativa del Tribunal Superior de Justícia de Catalunya en el 
 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 14 -->
 
 A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 termini de dos mesos a comptar des de l'endemà a la publicació del present anuncio, de conformitat amb l'article 46 de la Llei 29/1998, de 13 de juliol, de la Jurisdicció Contenciós-Administrativa. 
 
@@ -446,7 +416,6 @@ Urús,21 de juliol de 2023.
 L’alcaldessa, Maria Sans Pi Gibert. 
 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat 
 
 Signat per: Diputació de Girona 
 

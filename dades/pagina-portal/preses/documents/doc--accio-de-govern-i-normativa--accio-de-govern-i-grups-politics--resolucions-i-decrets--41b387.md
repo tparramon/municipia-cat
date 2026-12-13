@@ -49,7 +49,6 @@ Les Preses, a la data de la signatura electrònica.
 
 DOCUMENT DEC Codi Segur de Verificació: ea6eae4b-666e-4bdf-a390 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_12635047 Data d'impressió: 22/10/2021 12:07:01 Pàgina 1 de 2 
 
-EXPEDIENT X2021000363 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 21/05/2021 14:36 2.- GENESYS. 2021DECR000027 21/05/2021 
 
@@ -121,7 +120,6 @@ Signat electrònicament,
 
 DOCUMENT DEC Codi Segur de Verificació: d57274da-c02b-476a-bfa1 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_12555238 Data d'impressió: 22/10/2021 12:07:02 Pàgina 1 de 1 
 
-EXPEDIENT X2021000347 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 14/05/2021 14:46 2.- GENESYS. 2021DECR000026 14/05/2021 
 
@@ -150,7 +148,6 @@ D’acord amb això exposat aquesta alcaldia resol:
 
 DOCUMENT DEC Codi Segur de Verificació: c3bad793-dacc-4e2e-98d5 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_12552582 Data d'impressió: 22/10/2021 12:07:03 Pàgina 1 de 1 
 
-EXPEDIENT X2021000345 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 14/05/2021 13:40 2.- GENESYS. 2021DECR000025 14/05/2021 
 
@@ -193,7 +190,6 @@ ID de reunió: 969 5118 4159 Codi d’accés:
 
 DOCUMENT DEC Codi Segur de Verificació: 7b73abcd-5635-42d6-bcf3 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_12466950 Data d'impressió: 22/10/2021 12:07:04 Pàgina 1 de 1 
 
-EXPEDIENT X2021000253 
 
 ÒRGAN CONTRACTACIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 10/05/2021 11:32 2.- GENESYS. 2021DECR000024 10/05/2021 
 
@@ -226,7 +222,6 @@ Les Preses, a la data de la signatura electrònica.
 
 DOCUMENT DEC Codi Segur de Verificació: b938888c-8cc7-4b60-a651 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_12452433 Data d'impressió: 22/10/2021 12:07:05 Pàgina 1 de 2 
 
-EXPEDIENT X2021000338 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 07/05/2021 11:18 2.- GENESYS. 2021DECR000023 07/05/2021 
 
@@ -281,7 +276,6 @@ ID de reunió: 967 1842 3175 Codi d’accés:
 
 DOCUMENT DEC Codi Segur de Verificació: b938888c-8cc7-4b60-a651 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_12452433 Data d'impressió: 22/10/2021 12:07:05 Pàgina 2 de 2 
 
-EXPEDIENT X2021000338 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 07/05/2021 11:18 2.- GENESYS. 2021DECR000023 07/05/2021 
 

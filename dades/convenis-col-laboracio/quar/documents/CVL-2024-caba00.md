@@ -113,7 +113,6 @@ Verificació: https://bergueda.eadministracio.cat/
 Verificació: https://laquar.eadministracio.cat/
 
 Codi Validació:
-Codi Validació:
 
 <!-- pàgina 2 -->
 
@@ -172,13 +171,11 @@ Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgi
 
 Verificació: https://bergueda.eadministracio.cat/
 
-Codi Validació:
 
 Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 2 de 5
 
 Verificació: https://laquar.eadministracio.cat/
 
-Codi Validació:
 
 <!-- pàgina 3 -->
 
@@ -233,7 +230,6 @@ $ Tercer. Actuacions objecte d'acord
 Les característiques de la contractació del servei de Guarderia Rural privada
 per l'espai Natural Protegit de la Riera de Merlès 2024 són:
 
-Codi Validació:
 
 I Pàgina 3 de 5
 
@@ -253,7 +249,6 @@ t signat
 
 Verificació: hitps://aquar.eacministració.cauv
 
-Codi Validació:
 Do
 
 <!-- pàgina 4 -->
@@ -309,7 +304,6 @@ l, en prova de conformitat, les parts signen aquest conveni a continuació.
 
 SIGNATURES:
 
-Codi Validació:
 
 I Pàgina 4 de 5
 
@@ -329,7 +323,6 @@ t signat
 
 Verificació: hitps://aquar.eacministració.cauv
 
-Codi Validació:
 Do
 
 <!-- pàgina 5 -->

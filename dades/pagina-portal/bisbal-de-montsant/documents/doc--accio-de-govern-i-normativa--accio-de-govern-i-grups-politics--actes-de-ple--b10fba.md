@@ -65,7 +65,6 @@ Que ambdós corporacions locals tenen la voluntat d’arranjar el Camí dels Esp
 II.- Que es tracta d’un conveni interadministratiu, emmarcant-se en la definició que estableix l'art. 47.2 a) de la Llei 40/2015, d'1 d'octubre, de Règim Jurídic del Sector Públic (d'ara endavant, LRJSP). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 29/02/2024 a les 13:32:34 i Helena Masegosa Marin - DNI ** (TCAT) el dia 29/02/2024 a les 13:33:11
 ```
 
@@ -90,7 +89,6 @@ Arranjament del Camí dels Esparavers en un termini no superior de 6 mesos des d
 L’arranjament consisteix en l’engravat del camí dels Esparavers. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 29/02/2024 a les 13:32:34 i Helena Masegosa Marin - DNI ** (TCAT) el dia 29/02/2024 a les 13:33:11
 ```
 
@@ -133,7 +131,6 @@ Per part de l’Ajuntament de La Bisbal de Falset, es nomena a Alcaldia o person
 Les persones designades formen part d'una Comissió Mixta de Seguiment i control constituïda ad hoc en virtut del present acord. Quan resulti necessari tenir en consideració 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 29/02/2024 a les 13:32:34 i Helena Masegosa Marin - DNI ** (TCAT) el dia 29/02/2024 a les 13:33:11
 ```
 
@@ -156,7 +153,6 @@ SETENA.- DIFUSIÓ I PUBLICITAT.
 D’acord amb l’article 14 de la Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon govern, en quant es formalitzi aquest conveni s'actualitzarà la relació de convenis vigents publicats al portal de la transparència, amb indicació de la data, les parts que els signen, l’objecte, els drets i les obligacions de qualsevol mena que generin i el període de vigència. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 29/02/2024 a les 13:32:34 i Helena Masegosa Marin - DNI ** (TCAT) el dia 29/02/2024 a les 13:33:11
 ```
 
@@ -187,7 +183,6 @@ En aquest cas, qualsevol de les parts podrà notificar a la part incomplidora un
 Aquest requeriment serà comunicat al responsable de l'altra part de la Comissió Mixta de Seguiment. Si transcorregut el termini indicat en el requeriment persistís l'incompliment, la part que el va dirigir notificarà a les parts signants la concurrència de la causa de resolució i s'entendrà resolt el conveni. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 29/02/2024 a les 13:32:34 i Helena Masegosa Marin - DNI ** (TCAT) el dia 29/02/2024 a les 13:33:11
 ```
 
@@ -210,7 +205,6 @@ Les parts es comprometen a intentar resoldre de bona fe, en el si de la Comissi�
 I en prova de conformitat, les parts signen el present Conveni. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 29/02/2024 a les 13:32:34 i Helena Masegosa Marin - DNI ** (TCAT) el dia 29/02/2024 a les 13:33:11
 ```
 
@@ -249,7 +243,6 @@ Per tot això, i d’acord amb els antecedents i els fonaments de dret assenyala
 - 1.Acordar l’adhesió de l' Ajuntament de La Bisbal de Falset al CONVENI INTERADMINISTRATIU ENTRE L’AJUNTAMENT DE LA BISBAL DE FALSET I L’AJUNTAMENT DE FLIX PER L’ARRANJAMENT DEL CAMI DELS ESPARAVENS. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 29/02/2024 a les 13:32:34 i Helena Masegosa Marin - DNI ** (TCAT) el dia 29/02/2024 a les 13:33:11
 ```
 
@@ -292,7 +285,6 @@ Consta en l’expedient l’Informe de l’Àrea de serveis interns, unitat de R
 2-. Plantilla de personal 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 29/02/2024 a les 13:32:34 i Helena Masegosa Marin - DNI ** (TCAT) el dia 29/02/2024 a les 13:33:11
 ```
 
@@ -323,7 +315,6 @@ g) Un informe econòmic-financer, en el qual s'exposin les bases utilitzades per
 2. L’article 168.2 i 3 del RD 2/2004, de 5 de març, pel qual s’aprova el TRLRHL enuncia que 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 29/02/2024 a les 13:32:34 i Helena Masegosa Marin - DNI ** (TCAT) el dia 29/02/2024 a les 13:33:11
 ```
 
@@ -354,7 +345,6 @@ el pressupost de cadascun dels organismes autònoms integrants del general, prop
 Afegeix que l’aprovació definitiva es farà abans del 31 de desembre de l’exercici anterior al qual hagin d’aprovar-se. Que el pressupost definitivament aprovat es publicarà al butlletí oficial de la província resumit per capítols i simultàniament se’n trametrà còpia a l’administració de l’estat i la comunitat autònoma. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 29/02/2024 a les 13:32:34 i Helena Masegosa Marin - DNI ** (TCAT) el dia 29/02/2024 a les 13:33:11
 ```
 
@@ -377,7 +367,6 @@ L’art. 25 del Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglame
 L’òrgan competent per l’aprovació del pressupost, així com l’aprovació de la Plantilla és el Ple de la Corporació de conformitat amb l’art. 22..1.e) i i) de la Llei 7/85, de 2 d’abril, de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 29/02/2024 a les 13:32:34 i Helena Masegosa Marin - DNI ** (TCAT) el dia 29/02/2024 a les 13:33:11
 ```
 
@@ -402,7 +391,6 @@ Contra l’acord definitiu d’aprovació de la plantilla es podrà interposar r
 No hi han més temes a tractar i es tanca la sessió èssent les 12: 45 minuts del dia 23/01/2024. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 29/02/2024 a les 13:32:34 i Helena Masegosa Marin - DNI ** (TCAT) el dia 29/02/2024 a les 13:33:11
 ```
 

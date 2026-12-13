@@ -50,7 +50,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL181120 
 
 Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és aprovat per unanimitat. 
 
@@ -79,7 +78,6 @@ Consell Metropolità de l’AMB aprova definitivament el Pla Metropolità de Mob
 
 <!-- pàgina 3 -->
 
-JGL181120 
 
 - Aprovar la justificació de despeses presentada per **_l'Àrea de Medi Ambient_** , en relació al manament a justificar expedit al seu favor, per import de **_350,00 euros_** , per atendre despeses derivades **_de la Plantada Popular_** , d'acord amb l’informe favorable de la Regidoria i d’Intervenció. (Exp. 655/20) 
 
@@ -100,7 +98,6 @@ JGL181120
 
 <!-- pàgina 4 -->
 
-JGL181120 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _3230-22606 “Promoció Educativa”,_ una despesa de **2.982,65 euros** (IVA inclòs) a REPROMABE, SL,  per la realització de 5 llapis 20N Dia Internacional dels Drets dels Infants. (Exp. 2659/20) 
 
@@ -126,7 +123,6 @@ JGL181120
 
 <!-- pàgina 5 -->
 
-JGL181120 
 
 inclòs, a SAFIS SPORTS SL  pel servei de control de les proves físiques per a la selecció de places de la policia local.  (Exp. 2713/20) 
 
@@ -155,7 +151,6 @@ Atès que segon resulta de la informació que consta a l’expedient resta motiv
 
 <!-- pàgina 6 -->
 
-JGL181120 
 
 2.- Adjudicar el referit contracte  a,  EINSMER BUSINESS DESIGNER S.L. , (propietària del sistema M-7 Citizen Security) i per tant és l’única empresa que pot realitzar el subministrament i servei objecte del contracte, amb NIF. B61808127,   per un import total de 18.029  euros iva inclòs, a càrrec de l’aplicació pressupostària 1320-62600 “APP Seguretat” amb una consignació actual de 13.000 euros i que serà objecte de suplement mitjançant transferència del fons de contingència, en la part necessària. 
 
@@ -179,7 +174,6 @@ Atès que la documentació presentada s’ajusta a l’establert al Reial Decret
 
 <!-- pàgina 7 -->
 
-JGL181120 
 
 # **Exp. 2134/20** 
 
@@ -209,7 +203,6 @@ En compliment del règim regulador del programa, s’acorda:
 
 <!-- pàgina 8 -->
 
-JGL181120 
 
 concertació “Xarxa de Governs Locals 2020-2023”: 13.614,32 euros (any 2021) i 7.330,78 euros (any 2022); codi 20/X/295477. 
 

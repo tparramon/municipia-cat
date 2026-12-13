@@ -52,7 +52,6 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE SORA 
 
 
 ## **ORDRE DEL DIA** 
@@ -87,11 +86,9 @@ AJUNTAMENT DE SORA
 
 3 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE SORA 
 
 
 **12.** RATIFICACIÓ DEL DECRET D’ALCALDIA 52/2025 DE LA RECTIFICACIÓ D’ERROR DE L’ARTICLE 5 I 11 DE L’ORDENANÇA NÚM. 8 DE GESTIÓ DE RESIDUS MUNICIPALS 
@@ -122,11 +119,9 @@ AJUNTAMENT DE SORA
 
 4 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE SORA 
 
 
 - **A. APROVACIÓ DE L’ACTA/ACTES DE LA SESSIÓ/ONS ANTERIOR/S** 
@@ -165,11 +160,9 @@ Es dona coneixement al Ple dels següents temes:
 
 5 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE SORA 
 
 
 de la part resolutiva, per la qual cosa s'ha de garantir de forma efectiva en el seu funcionament, preguntes i mocions. 
@@ -196,11 +189,9 @@ Per tot allò exposat, en ús de les facultats conferides legalment, constato qu
 
 6 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE SORA 
 
 
 ## **<u>MARC LEGAL APLICABLE</u>** 
@@ -241,11 +232,9 @@ _Així mateix, s'hi ha de fer constar el percentatge que representen: les despes
 
 7 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE SORA 
 
 
 _3. La informació sobre l'execució del pressupost d'ingressos corrent ha de posar de manifest per a cada aplicació pressupostària, almenys l'import corresponent a:_ 
@@ -272,11 +261,9 @@ Per tot allò exposat, en ús de les facultats conferides legalment, constato qu
 
 8 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DE SORA 
 
 
 ## **DONAR COMPTE DE L’ESTAT D’EXECUCIÓ DEL PRESSUPOST MUNICIPAL 2025, TANT D’INGRESSOS COM DE DESPESES:** 
@@ -307,11 +294,9 @@ Es podrà consultar la informació corresponent a la Relació de Factures a les 
 
 9 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DE SORA 
 
 
 costat de la carretera i que a posteriori es fes la tramitació a la Comissió Territorial d’Urbanisme de la Catalunya Central d’una modificació puntual que elimini aquest paràmetre i permeti ampliacions dins dels paràmetres màxims establerts que permetin una millora de les condicions actuals dels habitatges. 
@@ -336,11 +321,9 @@ costat de la carretera i que a posteriori es fes la tramitació a la Comissió T
 
 10 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DE SORA 
 
 
 **SISÈ.-** En data 24 de febrer de 2025 la Secretaria-Intervenció General Municipal ha emès informe preceptiu de contractació a través de contractes menors en virtut de l’article 118 de la Llei 9/2017, de 8 de novembre, de contractes del sector públic, per la qual es transposen a l’ordenament jurídic espanyol les directives del Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE, de 26 de febrer de 2014. 
@@ -375,11 +358,9 @@ AJUNTAMENT DE SORA
 
 11 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT DE SORA 
 
 
 Europeu i del Consell 2014/23/UE i 2014/24/UE, de 26 de febrer de 2014: 
@@ -404,11 +385,9 @@ _1. Als efectes d’aquesta Llei, per pressupost base de licitació s’entén e
 
 12 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT DE SORA 
 
 
 _contractació, inclòs l’impost sobre el valor afegit, llevat de disposició en contra._ 
@@ -448,11 +427,9 @@ Per tot allò exposat, en ús de les facultats conferides legalment, constato qu
 
 13 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT DE SORA 
 
 
 menor de serveis de redacció de la modificació puntual de les normes subsidiàries de Sora pel que fa a la regulació urbanística del Nucli de Cussons, per import de 5.406,00€, IVA inclòs, amb càrrec a la partida 920 22706, Serveis Tècnics. 
@@ -481,11 +458,9 @@ menor de serveis de redacció de la modificació puntual de les normes subsidià
 
 14 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 15 -->
 
-AJUNTAMENT DE SORA 
 
 
 - Decret legislatiu 1/2010, de 3 d’agost. Text refós de la Llei d’urbanisme. 
@@ -516,11 +491,9 @@ El procediment de l’article 118 de la LCSP és un procediment de contractació
 
 15 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 16 -->
 
-AJUNTAMENT DE SORA 
 
 
 d’utilitzar-se únicament per donar solució a les necessitats no previsibles, no repetitives i dins dels ombralls de l’article 118 LCSP. 
@@ -547,11 +520,9 @@ _a) En el cas dels contractes d’obres, subministraments i serveis, l’òrgan 
 
 16 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 17 -->
 
-AJUNTAMENT DE SORA 
 
 
 ## **CONDICIONS CONTRACTUALS** 
@@ -590,11 +561,9 @@ Per tot allò exposat, en ús de les facultats conferides legalment, proposo al 
 
 17 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 18 -->
 
-AJUNTAMENT DE SORA 
 
 
 ## **8. DONAR COMPTE AL PLE DEL DECRET D’ALCALDIA 32/2025 D’APROVACIÓ DELS PLECS REGULADORS, I EXPEDIENT DE LICITACIÓ 001/2025 DE SERVEIS INFORMÀTICS** 
@@ -631,7 +600,6 @@ NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 19 -->
 
-AJUNTAMENT DE SORA 
 
 
 les Bases de Règim Local, modificada per la Llei 11/99, de 21 d’abril, atribueix a l’alcalde les competències en la matèria plantejada. 
@@ -660,11 +628,9 @@ Aquestes competències es veuen reafirmades a la Disposició Addicional 2a de la
 
 19 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 20 -->
 
-AJUNTAMENT DE SORA 
 
 
 _1. Corresponen als alcaldes i als presidents de les entitats locals les competències com a òrgan de contractació respecte dels contractes d’obres, de subministrament, de serveis, els contractes de concessió d’obres, els contractes de concessió de serveis i els contractes administratius especials, quan el seu valor estimat no superi el 10 per cent dels recursos ordinaris del pressupost ni, en tot cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys, incloses les eventuals pròrrogues, sempre que l’import acumulat de totes les seves anualitats no superi ni el percentatge indicat, referit als recursos ordinaris del pressupost del primer exercici, ni la quantia assenyalada._ 
@@ -691,11 +657,9 @@ _a) La memòria justificativa del contracte, l'informe d'insuficiència de mitja
 
 20 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 21 -->
 
-AJUNTAMENT DE SORA 
 
 
 _procediment utilitzat per a la seva adjudicació quan s'utilitzi un procediment diferent de l'obert o del restringit, el plec de clàusules administratives particulars i el de prescripcions tècniques que hagin de regir el contracte o els documents equivalents, si escau, i el document d'aprovació de l'expedient._ 
@@ -714,11 +678,9 @@ No obstant això, el disposat en el paràgraf anterior, els òrgans de contracta
 
 21 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 22 -->
 
-AJUNTAMENT DE SORA 
 
 
 electrònics en el procediment de presentació d'ofertes en els següents casos: 
@@ -737,11 +699,9 @@ No obstant l'anterior, l'òrgan de contractació podrà no dividir en lots l'obj
 
 22 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 23 -->
 
-AJUNTAMENT DE SORA 
 
 
 vàlids, a l'efecte de justificar la no divisió en lots de l'objecte del contracte, els següents: 
@@ -760,11 +720,9 @@ Els criteris qualitatius hauran d'anar acompanyats d'un criteri relacionat amb e
 
 23 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 24 -->
 
-AJUNTAMENT DE SORA 
 
 
 els costos, podent ser el preu o un criteri basat en la rendibilitat, com el cost del cicle de vida. 
@@ -787,11 +745,9 @@ _e) Les ofertes presentades i la documentació relativa a la seva valoració han
 
 24 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 25 -->
 
-AJUNTAMENT DE SORA 
 
 
 _f) No es requereix la constitució d’una garantia definitiva._ 
@@ -818,11 +774,9 @@ Per tant, el termini més àgil serà de **10 DIES HÀBILS A PARTIR DE L’ENDEM
 
 25 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 26 -->
 
-AJUNTAMENT DE SORA 
 
 
 **PRIMER.- APROVAR** l’expedient de contractació de serveis informàtics 2025-2026 mitjançant tramitació d’urgència, procediment obert simplificat abreujat amb determinació de l'oferta econòmicament més avantatjosa, el pressupost base de licitació del qual és de **2.371,60€ IVA inclòs** . (dos mil tres-cents setanta-un euros amb seixanta) 
@@ -849,11 +803,9 @@ AJUNTAMENT DE SORA
 
 26 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 27 -->
 
-AJUNTAMENT DE SORA 
 
 
 d’endeutament, capacitat d’endeutament i capacitat de concertar operacions de crèdit a llarg termini., 
@@ -867,11 +819,9 @@ d’endeutament, capacitat d’endeutament i capacitat de concertar operacions d
 
 27 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 28 -->
 
-AJUNTAMENT DE SORA 
 
 
 **SETÈ.-** Vist que després de la comprovació de que existeixen suficients recursos financers i de l’elaboració d’un estat comprensiu de les operacions de la liquidació del pressupost, que poden incorporar-se al pressupost immediat següent i que ascendeix a la quantitat total de 555.602,25€, cal especificar que el seu finançament queda distribuït de la següent manera: 
@@ -890,11 +840,9 @@ AJUNTAMENT DE SORA
 
 28 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 29 -->
 
-AJUNTAMENT DE SORA 
 
 
 # **FONAMENTS DE DRET** 
@@ -911,11 +859,9 @@ Fent ús de les atribucions que tinc atorgades com a Alcalde-President de la Cor
 
 29 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 30 -->
 
-AJUNTAMENT DE SORA 
 
 
 **PRIMER.- APROVAR** la liquidació del Pressupost General corresponent a l’exercici 2024 d’acord amb els estat que s’adjunten a l’expedient, reproduïts amb anterioritat els més importants, constant de: 
@@ -972,11 +918,9 @@ Per tot allò exposat, en ús de les facultats conferides legalment, constato qu
 
 30 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 31 -->
 
-AJUNTAMENT DE SORA 
 
 
 Els documents comprensius de la Liquidació estaran disponibles a les dependències de l’Ajuntament de Sora, a l’Expedient electrònic corresponent o al Portal de Transparència dins l’apartat “Gestió Econòmica” 
@@ -1007,11 +951,9 @@ Els documents comprensius de la Liquidació estaran disponibles a les dependènc
 
 31 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 32 -->
 
-AJUNTAMENT DE SORA 
 
 
 - Els articles 42 i 175 del Reglament d'organització, funcionament i règim jurídic de les entitats locals, aprovat pel Reial decret 2568/1986, de 28 de novembre. 
@@ -1042,11 +984,9 @@ pressupostària, en la seva Aplicació a les Entitats Locals, per la qual cosa s
 
 32 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 33 -->
 
-AJUNTAMENT DE SORA 
 
 
 “Malgrat el que disposa l'article 175 d'aquesta llei, es podran incorporar als corresponents crèdits dels pressupostos de despeses de l'exercici immediatament següent, sempre que hi hagi suficients recursos financers per a això (…) b) Els crèdits que emparin els compromisos de despesa a què fa referència l'apartat 2.b) de l'article 176 d'aquesta llei". 
@@ -1081,7 +1021,6 @@ Per tot allò exposat, en ús de les facultats conferides legalment, proposo al 
 
 33 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 34 -->
 
@@ -1115,11 +1054,9 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 34 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 35 -->
 
-AJUNTAMENT DE SORA 
 
 
 # **FONAMENTS DE DRET** 
@@ -1148,11 +1085,9 @@ _c) Les autoritats administratives independents, el Banc d’Espanya i les entit
 
 35 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 36 -->
 
-AJUNTAMENT DE SORA 
 
 
 _d) Les universitats públiques._ 
@@ -1181,11 +1116,9 @@ Annexada i consultable al Portal de Transparència de l’Ajuntament de Sora a l
 
 36 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 37 -->
 
-AJUNTAMENT DE SORA 
 
 
 ## **C. TEMES ORDINARIS** 
@@ -1214,11 +1147,9 @@ AJUNTAMENT DE SORA
 
 37 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 38 -->
 
-AJUNTAMENT DE SORA 
 
 
 - Art. 105 de la Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú de las Administracions Públiques. 
@@ -1255,11 +1186,9 @@ La modificació proposada respon als principis de: claredat, simplicitat, agilit
 
 38 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 39 -->
 
-AJUNTAMENT DE SORA 
 
 
 - **II.** Així doncs, fent ús dels instruments de la normativa de l’article 109 de revocació d’actes i rectificació d’errors, al seu punt núm. 2 de la Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú́ de las Administracions Públiques, estableix la possibilitat de rectificar els errors materials, de fet o aritmètics existents als actes administratius: 
@@ -1296,11 +1225,9 @@ Ara diu:
 
 39 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 40 -->
 
-AJUNTAMENT DE SORA 
 
 
 ~~facturaran sense distinció ni condició a la totalitat dels locals comercials i industrials en concepte de tarifa mínima del servei): 141,57 €/any.~~ 
@@ -1333,7 +1260,6 @@ Ara diu:
 
 40 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 41 -->
 
@@ -1363,11 +1289,9 @@ Per tot allò exposat, en ús de les facultats conferides legalment, proposo al 
 
 41 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 42 -->
 
-AJUNTAMENT DE SORA 
 
 
 **PRIMER.-** Vist que en data 29 d’octubre de 2024, en sessió plenària extraordinària es va aprovar provisionalment la revisió anual de les Ordenances Fiscals en relació a l’expedient 139/2024. 
@@ -1398,11 +1322,9 @@ Per tant, no és una obligació de la norma establir la gestió per autoliquidac
 
 42 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 43 -->
 
-AJUNTAMENT DE SORA 
 
 
 que genera que haguem de dictaminar Decret de Requeriment, essent dos possibles escenaris: 
@@ -1443,11 +1365,9 @@ La modificació proposada respon als principis de: claredat, simplicitat, agilit
 
 43 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 44 -->
 
-AJUNTAMENT DE SORA 
 
 
 Públiques, estableix la possibilitat de rectificar els errors materials, de fet o aritmètics existents als actes administratius: 
@@ -1470,11 +1390,9 @@ Fent ús de les atribucions que tinc atorgades com a Alcalde-President de la Cor
 
 44 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 45 -->
 
-AJUNTAMENT DE SORA 
 
 
 ~~<mark>4. L’import referit al precedent apartat 3, que tindrà caràcter d’ingrés a compte, s’haurà de fer efectiu des del moment en què es sol·liciti la llicència preceptiva o es presenti la declaració responsable o la comunicació prèvia, conjuntament amb el dipòsit de la taxa per l’activitat administrativa duta a terme. El termini per a fer l’ingrés del pagament provisional a compte de l’ICIO conclou, en tot cas, deu dies després de la notificació de la concessió de la llicència o de la presentació de la declaració responsable o de la comunicació prèvia.</mark>~~ 
@@ -1493,11 +1411,9 @@ AJUNTAMENT DE SORA
 
 45 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 46 -->
 
-AJUNTAMENT DE SORA 
 
 
 ~~<mark>9. Si de la liquidació practicada resultés un import a ingressar, el subjecte passiu haurà d’abonar-lo en els terminis establerts a l’article 62 de la Llei general tributària. Transcorregut el període voluntari de cobrament sense que s’hagi efectuat l’ingrés del deute s’iniciarà el període executiu, que determinarà l’exigència dels interessos de demora i dels recàrrecs en els termes previstos als articles 26 i 28 de la Llei general tributària.</mark>~~ 
@@ -1516,11 +1432,9 @@ Això no obstant, quan la construcció, instal·lació o obra de què es tracti 
 
 46 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 47 -->
 
-AJUNTAMENT DE SORA 
 
 
 3. Quan, sense haver sol·licitat, concedit o denegat la llicència preceptiva o sense haver presentat la declaració responsable o la comunicació prèvia, s’iniciï la construcció, instal·lació o obra, l’Ajuntament practicarà d’ofici una liquidació provisional a compte, la base de la qual es determinarà d’acord amb el que es preveu a l’apartat 2 anterior. A aquests efectes, per pròpia iniciativa o a requeriment de l’Ajuntament, l’interessat haurà de presentar un pressupost, visat prèviament pel Col·legi Oficial corresponent quan això constitueixi un requisit preceptiu. 
@@ -1541,11 +1455,9 @@ Cas que de la liquidació resultés un import a retornar, s’ordenarà la devol
 
 47 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 48 -->
 
-AJUNTAMENT DE SORA 
 
 
 determinarà l’exigència dels interessos de demora i dels recàrrecs en els termes previstos als articles 26 i 28 de la Llei general tributària. 
@@ -1574,11 +1486,9 @@ Per tot allò exposat, en ús de les facultats conferides legalment, proposo al 
 
 48 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 49 -->
 
-AJUNTAMENT DE SORA 
 
 
 # **ANTECEDENTS** 
@@ -1613,11 +1523,9 @@ AJUNTAMENT DE SORA
 
 49 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 50 -->
 
-AJUNTAMENT DE SORA 
 
 
 - **V.** L'article 3 del Reial decret legislatiu 2/2004, de 5 de març, pel que s'aprova el Text refós de la Llei reguladora de les hisendes locals, estableix que els ingressos de dret privat dels ens locals estan integrats pels rendiments o productes de qualsevol naturalesa derivats del seu patrimoni i per les adquisicions a títol d'herència, llegat o donació. A aquests efectes, aquesta norma diu que es considera patrimoni de les entitats locals el constituït pels béns de la seva propietat, així com pels drets reals o personals de que siguin titulars, susceptibles de valoració econòmica, sempre que no es trobin afectes a l'ús o servei públic. 
@@ -1638,11 +1546,9 @@ AJUNTAMENT DE SORA
 
 50 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 51 -->
 
-AJUNTAMENT DE SORA 
 
 
 d. Els dels organismes autònoms administratius i els ens amb personalitat pròpia dependents de l'ens local. 
@@ -1665,11 +1571,9 @@ Per tot allò exposat, en ús de les facultats conferides legalment, proposo al 
 
 51 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 52 -->
 
-AJUNTAMENT DE SORA 
 
 
 ## **ACORDS:** 
@@ -1702,11 +1606,9 @@ AJUNTAMENT DE SORA
 
 52 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 53 -->
 
-AJUNTAMENT DE SORA 
 
 
 **PRIMER.-** Vist que l’Ajuntament de Sora no ha redactat cap Pla Anual Normatiu, instrument que serveix per establir les intencions envers les iniciatives reglamentàries que han de ser aprovades durant l’any següent, incloent per tant, les disposicions que l’ens local té previst aprovar i/o modificar. 
@@ -1733,11 +1635,9 @@ AJUNTAMENT DE SORA
 
 53 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 54 -->
 
-AJUNTAMENT DE SORA 
 
 
 - **III.** La Llei 19/2014, de 29 de desembre, de transparència, accés a la informació públic i bon govern també recull l’obligació de fer pública la informació relativa a les decisions i les actuacions amb una rellevància jurídica especial; els procediments administratius relacionats amb l’exercici de les seves competències i en l’article 10 preveu les obligacions de publicitat activa i transparència en les decisions i actuacions de rellevància jurídica. 
@@ -1762,11 +1662,9 @@ Per tot allò exposat, en ús de les facultats conferides legalment, proposo al 
 
 54 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 55 -->
 
-AJUNTAMENT DE SORA 
 
 
 **Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimitat dels assistents amb el següent resultat: 4 vots a favor dels Grups Polítics Junts per Sora- Compromís Municipal. No s'han produït abstencions. No hi ha vots en contra** 
@@ -1801,7 +1699,6 @@ AJUNTAMENT DE SORA
 
 55 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 56 -->
 
@@ -1827,11 +1724,9 @@ _L’aprovació de les Ordenances Locals s’ha d’ajustar al procediment segü
 
 56 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 57 -->
 
-AJUNTAMENT DE SORA 
 
 
 - _a. Aprovació inicial pel Ple_ 
@@ -1860,11 +1755,9 @@ Durant el període d’exposició pública de les Ordenances, els qui tinguin un
 
 57 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 58 -->
 
-AJUNTAMENT DE SORA 
 
 
 **Acord de Ple Ordinari de 18 de març de 2025 pel qual s’aprova la Provisionalment l’Ordenança Fiscal Núm. 14 Reguladora de la Taxa per la tramitació de Llicències, Comunicacions i Serveis Urbanístics.** 
@@ -1903,11 +1796,9 @@ AJUNTAMENT DE SORA
 
 58 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 59 -->
 
-AJUNTAMENT DE SORA 
 
 
 Finalitzat el període d'exposició pública, les corporacions locals han d'adoptar els acords definitius que escaiguin, i han de resoldre les reclamacions que s'hagin presentat i aprovar la redacció definitiva de l'ordenança, la seva derogació o les modificacions a què es refereixi l'acord provisional. En el cas que no s'hagin presentat reclamacions, l'acord es considera definitivament adoptat, fins aleshores provisional, sense que calgui un acord plenari. 
@@ -1936,11 +1827,9 @@ Per tot allò exposat, en ús de les facultats conferides legalment, proposo al 
 
 59 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 60 -->
 
-AJUNTAMENT DE SORA 
 
 
 **<mark>Tema:</mark>** <mark>LICITACIÓ PÚBLICA 002/2025 PER CONTRACTE D’OBRES OBERT SIMPLIFICAT PER PAVIMENTAR DIVERSOS CAMINS DEL MUNICIPI DE SORA</mark> 
@@ -1977,11 +1866,9 @@ AJUNTAMENT DE SORA
 
 60 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 61 -->
 
-AJUNTAMENT DE SORA 
 
 
 - c) Decret Llei 3/2016, de 31 de maig, de mesures urgents en matèria de contractació pública. 
@@ -2014,11 +1901,9 @@ AJUNTAMENT DE SORA
 
 61 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 62 -->
 
-AJUNTAMENT DE SORA 
 
 
 - q) Llei Orgànica 3/2018, de 5 de desembre, de Protecció de Dades Personals i garantia dels drets digitals. 
@@ -2051,11 +1936,9 @@ Per tot allò exposat, en ús de les facultats conferides legalment, proposo al 
 
 62 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 63 -->
 
-AJUNTAMENT DE SORA 
 
 
 **SEGON.- PUBLICAR** l’Anunci de Licitació al Perfil del Contractant de Sora i al Tauler d’Anuncis de l’Ajuntament de Sora un cop acabat el termini d’exposició pública de l’Aprovació del Projecte. 
@@ -2088,11 +1971,9 @@ S’han presentat tres propostes d’urgència:
 
 63 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 64 -->
 
-AJUNTAMENT DE SORA 
 
 
 - Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques. 
@@ -2117,11 +1998,9 @@ Per tot allò exposat, en ús de les facultats conferides legalment, proposo al 
 
 64 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 65 -->
 
-AJUNTAMENT DE SORA 
 
 
 **PRIMER.APROVAR** inicialment el projecte d’obres ordinàries “Pavimentació de diversos Camins Municipals de Sora”, redactat pel Consell Comarcal amb un pressupost de 75.279,30 Euros de Valor Estimat i 91.087,95 Euros de Pressupost base de Licitació, IVA inclòs, sent el termini projectat d’execució de les obres de un mes. 
@@ -2146,11 +2025,9 @@ AJUNTAMENT DE SORA
 
 65 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 66 -->
 
-AJUNTAMENT DE SORA 
 
 
 **Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimitat dels assistents amb el següent resultat: 4 vots a favor dels Grups Polítics Junts per Sora- Compromís Municipal. No s'han produït abstencions. No hi ha vots en contra** 
@@ -2179,11 +2056,9 @@ Actuació 2. Digitalització dels comptadors d’abonats: instal·lació de comp
 
 66 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 67 -->
 
-AJUNTAMENT DE SORA 
 
 
 - **XIV.** Al Pressupost municipal de l’exercici 2025 aprovat pel Ple, en sessió ordinària de 20 de desembre de 2024, mitjançant Decret d’Alcaldia 23/2025 pel qual s’aprova la Modificació de Crèdit 01/2025, a la partida pressupostària 161 61909 Millora de la Xarxa d’abastament d’aigua potable, hi ha consignació pressupostària suficient. 
@@ -2202,11 +2077,9 @@ Per tot allò exposat, en ús de les facultats conferides legalment, proposo al 
 
 67 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 68 -->
 
-AJUNTAMENT DE SORA 
 
 
 **TERCER.- DONAR** compliment a l’article 83.2 Llei 39/2015, d'1 d'octubre de Procediment Administratiu Comú de las Administracions Públiques, i als efectes de garantir l’accés per mitjans telemàtics, també podrà consultar-se, accedint a dit projecte mitjançant vincle que es publicarà als referits anuncis. 
@@ -2237,11 +2110,9 @@ AJUNTAMENT DE SORA
 
 68 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 69 -->
 
-AJUNTAMENT DE SORA 
 
 
 - L’article 17 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text Refós de la Llei Reguladora de les Hisendes Locals. 
@@ -2266,11 +2137,9 @@ AJUNTAMENT DE SORA
 
 69 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 70 -->
 
-AJUNTAMENT DE SORA 
 
 
 competència per aprovar les ordenances. Així doncs a l’article 52.2.d del Decret Legislatiu 2/2003 estableix que és competència del ple: 
@@ -2301,11 +2170,9 @@ Per tot allò exposat, en ús de les facultats conferides legalment, proposo al 
 
 70 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 71 -->
 
-AJUNTAMENT DE SORA 
 
 
 ## **ACORDS:** 
@@ -2336,16 +2203,13 @@ Ho certifico i en dono fe, el Secretari-Interventor, Arnau Bonell i López Visti
 
 71 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 72 -->
 
-AJUNTAMENT DE SORA 
 
 
 Sora, a la data i hora que resten enregistrades a la diligència de signatura electrònica del document. 
 
 72 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 

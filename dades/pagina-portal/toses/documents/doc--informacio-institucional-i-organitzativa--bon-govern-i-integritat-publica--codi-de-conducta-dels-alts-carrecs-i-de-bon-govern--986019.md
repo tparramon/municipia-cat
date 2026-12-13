@@ -28,27 +28,20 @@ SIGNATURES
 
 <!-- pàgina 2 -->
 
-REFERÈNCIA 9999-000041-2018 
 
 DOCUMENT DOC_COMP Codi Segur de Verificació: 8b6d94e8-2546-413a-8209-b0974c9facec Origen: Administració Identificador document original: ES_L01081000_2018_1627379 Data d'impressió: 03/05/2018 18:13:10 Pàgina 2 de 5 
 
-AJUNTAMENT 
 
-ÒRGAN 
 
 SIGNATURES 1.- CPISR-1 C JOAN BERNADAS ROSELL (Alcalde), 18/04/2018 18:43 2.- CPISR-1 C LAURA LEGARES (Secretària - Interventora. Dono fe que el present Codi va ser aprovat per acord adoptat en el Ple celebrat el dia 27 de març de 2018.), 18/04/2018 18:45
 
 <!-- pàgina 3 -->
 
-REFERÈNCIA 9999-000041-2018 
 
 DOCUMENT DOC_COMP Codi Segur de Verificació: 8b6d94e8-2546-413a-8209-b0974c9facec Origen: Administració Identificador document original: ES_L01081000_2018_1627379 Data d'impressió: 03/05/2018 18:13:10 Pàgina 3 de 5 
 
-AJUNTAMENT 
 
-ÒRGAN 
 
-SIGNATURES 
 
 - 1.- CPISR-1 C JOAN BERNADAS ROSELL (Alcalde), 18/04/2018 18:43 2.- CPISR-1 C LAURA LEGARES (Secretària - Interventora. Dono fe que el present Codi va ser aprovat per acord adoptat en el Ple celebrat el dia 27 de març de 2018.), 18/04/2018 18:45
 
@@ -56,23 +49,18 @@ SIGNATURES
 
 ÒRGAN AJUNTAMENT 
 
-REFERÈNCIA 9999-000041-2018 
 
 DOCUMENT DOC_COMP Codi Segur de Verificació: 8b6d94e8-2546-413a-8209-b0974c9facec Origen: Administració Identificador document original: ES_L01081000_2018_1627379 Data d'impressió: 03/05/2018 18:13:10 Pàgina 4 de 5 
 
-SIGNATURES 
 
 1.- CPISR-1 C JOAN BERNADAS ROSELL (Alcalde), 18/04/2018 18:43 2.- CPISR-1 C LAURA LEGARES (Secretària - Interventora. Dono fe que el present Codi va ser aprovat per acord adoptat en el Ple celebrat el dia 27 de març de 2018.), 18/04/2018 18:45
 
 <!-- pàgina 5 -->
 
-REFERÈNCIA 9999-000041-2018 
 
 DOCUMENT DOC_COMP Codi Segur de Verificació: 8b6d94e8-2546-413a-8209-b0974c9facec Origen: Administració Identificador document original: ES_L01081000_2018_1627379 Data d'impressió: 03/05/2018 18:13:10 Pàgina 5 de 5 
 
-AJUNTAMENT 
 
-ÒRGAN 
 
 - SIGNATURES 1.- CPISR-1 C JOAN BERNADAS ROSELL (Alcalde), 18/04/2018 18:43 2.- CPISR-1 C LAURA LEGARES (Secretària - Interventora. Dono fe que el present Codi va ser aprovat per acord adoptat en el Ple celebrat el dia 27 de març de 2018.), 18/04/2018 18:45
 

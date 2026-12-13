@@ -82,7 +82,6 @@ XRes a declarar en aquest epígraf
 
 <!-- pàgina 2 -->
 
-ES Ajuntament de La Talla
 La Tallada ' Tor : Marenyà
 
 B.2.2 CÀRRECS EN CAMBRES O COL: LEGIS PROFESSIONALS
@@ -121,7 +120,6 @@ XRes a declarar en aquest epígraf
 
 <!-- pàgina 3 -->
 
-ES Ajuntament de La Talla
 La Tallada - Tor " Marenyà
 
 B.3.3 EXERCICI DE CÀRRECS AMB FUNCIONS DE DIRECCIÓ, REPRESENTACIÓ O
@@ -170,7 +168,6 @@ Ho certifico,
 
 <!-- pàgina 4 -->
 
-ES Ajuntament de La Talla
 As. La Tallada : Tor - Marenyà
 
 l El/la secretari/a
@@ -210,7 +207,6 @@ bases de règim local i de la Llei 19/2014, de transparència, accés a la infor
 
 <!-- pàgina 5 -->
 
-ES Ajuntament de La Talla
 La Tallada : Tor ' Marenyà
 
 Annex 2.1
@@ -254,7 +250,6 @@ Pis j Palafruge 100 no
 
 <!-- pàgina 6 -->
 
-ES Ajuntament de La Talla
 La Tallada : Tor - Marenyà
 
 LIRes a declarar en aquest epígraf
@@ -300,7 +295,6 @@ intel-lectual o industrial, etc.)
 
 <!-- pàgina 7 -->
 
-ES Ajuntament de La Talla
 La Tallada : Tor " Marenyà
 
 Res a declarar en aquest epígraf

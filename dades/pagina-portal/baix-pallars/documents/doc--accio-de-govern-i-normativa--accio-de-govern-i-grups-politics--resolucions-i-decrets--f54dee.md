@@ -77,7 +77,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 Vist l'informe del Sr. Joan Grifio Colom, Enginyer Tècnic Agrícola, col-egiat núm.
 3.694, de data 28 d'agost de 2015, pel qual s'estableix que:
@@ -147,7 +146,6 @@ Puede ejercer Sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 ordenances urbanístiques municipals, subjectes a sanció de conformitat amb el que
 estableixen aquesta Llei i el reglament que la desplegui, han de donar lloc a les actuacions
@@ -218,7 +216,6 @@ Pueda ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 3. En el cas de projectes que comportin l'establiment o l'ampliació d'activitats ramaderes,
 s'han de sotmetre a informació pública per un termini de vint dies i a l'informe del
@@ -291,7 +288,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 En tot cas, s'ha d'advertir de les mesures de restauració de la realitat física alterada i l'ordre
 jurídic vulnerat que es podrien adoptar en el cas que l'acte no sigui legalitzable o no es
@@ -357,7 +353,6 @@ Puede ejercer sus derechos de acceso, rectificació, cancetación y oposición, 
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 - Tramitar l'aprovació del projecte a la Comissió Territorial d'Urbanisme de l'Alt
 Pirineu, d'acord amb l'article 49.3 del Decret Legislatiu 1/2010, de 3 d'agost, pel

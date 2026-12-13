@@ -75,14 +75,11 @@ L’aportació de l’ACA quedarà reduïda per l’aplicació del coeficient de
 
 L’import que resulti de la liquidació final dels treballs serà com a màxim de 10.000,00 € (IVA exclòs), pressupostàriament enregistrat al certificat de crèdit emès per l'adjunt a Gerència per a la coordinació econòmic financera de l'ACA. 
 
-Pàgina 2 de 6 
 
 
-Doc.original signat per: Marta Camp Viñallonga 22/11/2021, Samuel Reyes López 10/12/2021 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la integritat d'aquest document a l'adreça web csv.gencat.cat Data creació còpia: Original electrònic / Còpia electrònica autèntica 13/12/2021 09:14:54 CODI SEGUR DE VERIFICACIÓ Data caducitat còpia: 13/12/2024 00:00:00 `*0RQRA3YMT43TP4D6I44Q06SV38I1AIU8*` Pàgina 2 de 6 
 
-`*0RQRA3YMT43TP4D6I44Q06SV38I1AIU8*` 0RQRA3YMT43TP4D6I44Q06SV38I1AIU8
 
 <!-- pàgina 3 -->
 
@@ -110,10 +107,8 @@ En el supòsit que l’informe d’avaluació de l'estudi no sigui favorable, s�
 
 L'Ajuntament, a efectes del seu finançament, acreditarà la inversió efectuada mitjançant la presentació de la justificació tècnica i el corresponent certificat d’intervenció, que també haurà d’incloure els imports relatius a les despeses indirectes associades als recursos emprats per al compliment de l’objecte del conveni. La presentació de la documentació haurà de ser al llarg de les anualitats previstes i sempre amb anterioritat a la finalització d’aquestes. 
 
-Pàgina 3 de 6 
 
 
-Doc.original signat per: Marta Camp Viñallonga 22/11/2021, Samuel Reyes López 10/12/2021 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la integritat d'aquest document a l'adreça web csv.gencat.cat Data creació còpia: Original electrònic / Còpia electrònica autèntica 13/12/2021 09:14:54 CODI SEGUR DE VERIFICACIÓ Data caducitat còpia: 13/12/2024 00:00:00 `*0RQRA3YMT43TP4D6I44Q06SV38I1AIU8*` Pàgina 3 de 6 0RQRA3YMT43TP4D6I44Q06SV38I1AIU8
 
@@ -145,14 +140,11 @@ _http://identitatcorporativa.gencat.cat/web/.content/Documentacio/descarregues/d
 
 _http://identitatcorporativa.gencat.cat/ca/aplicacions/senyalitzacio-dobres-publiques/_ 
 
-Pàgina 4 de 6 
 
 
-Doc.original signat per: Marta Camp Viñallonga 22/11/2021, Samuel Reyes López 10/12/2021 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la integritat d'aquest document a l'adreça web csv.gencat.cat Data creació còpia: Original electrònic / Còpia electrònica autèntica 13/12/2021 09:14:54 CODI SEGUR DE VERIFICACIÓ Data caducitat còpia: 13/12/2024 00:00:00 `*0RQRA3YMT43TP4D6I44Q06SV38I1AIU8*` Pàgina 4 de 6 
 
-`*0RQRA3YMT43TP4D6I44Q06SV38I1AIU8*` 0RQRA3YMT43TP4D6I44Q06SV38I1AIU8
 
 <!-- pàgina 5 -->
 
@@ -182,14 +174,11 @@ En cas que l’Ajuntament justifiqui de forma raonada la necessitat de modificar
 
 Els convenis s’extingeixen pel compliment de les actuacions que en constitueixen l’objecte o pel transcurs del termini de vigència del conveni sense que se n’hagi acordat la pròrroga. 
 
-Pàgina 5 de 6 
 
 
-Doc.original signat per: Marta Camp Viñallonga 22/11/2021, Samuel Reyes López 10/12/2021 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la integritat d'aquest document a l'adreça web csv.gencat.cat Original electrònic / Còpia electrònica autèntica CODI SEGUR DE VERIFICACIÓ 
 
-`*0RQRA3YMT43TP4D6I44Q06SV38I1AIU8*` 0RQRA3YMT43TP4D6I44Q06SV38I1AIU8 
 
 Data creació còpia: 13/12/2021 09:14:54 Data caducitat còpia: 13/12/2024 00:00:00 Pàgina 5 de 6
 
@@ -215,11 +204,8 @@ El present Conveni té naturalesa administrativa, sotmetent-se les parts als òr
 
 Els compareixents troben conforme el present Conveni i el signen electrònicament. 
 
-Pàgina 6 de 6 
 
 
-Doc.original signat per: Marta Camp Viñallonga 22/11/2021, Samuel Reyes López 10/12/2021 
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la integritat d'aquest document a l'adreça web csv.gencat.cat Data creació còpia: Original electrònic / Còpia electrònica autèntica 13/12/2021 09:14:54 CODI SEGUR DE VERIFICACIÓ Data caducitat còpia: 13/12/2024 00:00:00 `*0RQRA3YMT43TP4D6I44Q06SV38I1AIU8*` Pàgina 6 de 6 
 
-`*0RQRA3YMT43TP4D6I44Q06SV38I1AIU8*` 0RQRA3YMT43TP4D6I44Q06SV38I1AIU8

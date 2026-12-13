@@ -112,7 +112,6 @@ ni regçlamació al respecte.
 
 ist que aquest Ajuntament veu la necessitat de contractar l'obra esmentada.
 
-Plaça Major, 1 25216-IVORRA - Tel 973.52.40.36 - Fax 973.52.43.99-
 E-Mail: ajuntamentQivorra.ddi.net ,
 
 <!-- pàgina 3 -->
@@ -160,7 +159,6 @@ TERCER.- Aprovar la despesa corresponent a l'adjudicació de l'obra amb càrrec 
 QUART.- Un vegada realitzada l'obra, caldrà incorporar la factura i tramitar el
 gament.
 
-Plaça Major, 1 25216-IVORRA - Tel 973.52.40.36 - Fax 973.52.43.99-
 E-Mail: ajuntamentQlivorra.ddi.net ,
 
 <!-- pàgina 4 -->
@@ -209,7 +207,6 @@ s'hi puguin presentar les al-legacions que els interessats considerin oportunes.
 
 icarà el text íntegre al Butlletí Oficial de la Província.
 
-Plaça Major, 1 25216-IVORRA - Tel 973.52.40.36 - Fax 973.52.43.99-
 E-Mail: ajuntamentQlivorra.ddi.net ,
 
 <!-- pàgina 5 -->
@@ -258,7 +255,6 @@ L'acord s'aprova per unanimitat.
 tès Péstablert en l'article 17.1 del RD 2/2004 de 5 de març pel qual s'aprova el
 Tèxt refós de la Llei Reguladora d'Hisendes Locals
 
-Plaça Major, 1 25216-IVORRA - Tel 973.52.40.36 - Fax 973.52.43.99-
 E-Mail: ajuntamentQivorra.ddi.net ,
 
 <!-- pàgina 6 -->
@@ -310,7 +306,6 @@ Ni proposa al Ple l'adopció del segient ACORD:
 er.- Modificar l'ordenança fiscal reguladora de la taxa per la prestació del
 ei de piscines municipals per a l'exercici 2018 i segúents:
 
-Plaça Major, 1 25216-IVORRA - Tel 973.52.40.36 - Fax 973.52.43.99-
 E-Mail: ajuntamentQivorra.ddi.net ,
 
 <!-- pàgina 7 -->

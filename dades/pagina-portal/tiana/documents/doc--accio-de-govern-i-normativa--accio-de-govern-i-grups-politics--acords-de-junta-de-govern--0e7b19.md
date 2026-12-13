@@ -51,7 +51,6 @@ JGL010921
 
 <!-- pàgina 2 -->
 
-JGL010921 
 
 # **<mark>1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ</mark>** 
 
@@ -73,7 +72,6 @@ JGL010921
 
 <!-- pàgina 3 -->
 
-JGL010921 
 
 <mark>- Autoritzar i disposar a càrrec de l’aplicació pressupostària 3380-22609 “Cicle Festiu/Festivals Artístics", una despesa de 3.630,00 euros, (IVA inclòs) a PRODUCCIONS ARTÍSTIQUES VICTORI S.L. amb CIF B60746591, pel concert del "Senyor Oca" per la Festa Major 2021. (Exp.2306/21)</mark> 
 
@@ -93,7 +91,6 @@ JGL010921
 
 <!-- pàgina 4 -->
 
-JGL010921 
 
 <mark>- Autoritzar, a petició de la Regidoria de Cultura, l'expedició d'un manament a justificar a càrrec de l'aplicació pressupostària 3380-22609 "Cicle Festiu / Festivals Artístics"  per import de mil dos-cents euros (1.200 euros) a favor de la Sra. Mariona Sagués, Tècnica de Cultura, per atendre despeses derivades de l'organització de la Festa Major de S. Cebrià, d'acord amb l'informe favorable d'Intervenció. (Exp. 2362/21)</mark> 
 
@@ -113,7 +110,6 @@ JGL010921
 
 <!-- pàgina 5 -->
 
-JGL010921 
 
 <mark>- Autoritzar i disposar a càrrec de l’aplicació pressupostària 3410-22609 “Promoció Esportiva", una despesa de 409,05 euros, (IVA inclòs) a CREU ROJA amb CIF Q2866001G, pel servei preventiu d'ambulància amb motiu de la  III AQUATRAIL solidària del 05/09/21.  (Exp.1713/21)</mark> 
 
@@ -135,7 +131,6 @@ S’hauran de complir les condicions per obertura de rases en la via pública en
 
 <!-- pàgina 6 -->
 
-JGL010921 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 1.368 euros, s’aprova la següent liquidació: 
 
@@ -163,7 +158,6 @@ Autoritzar a l'empresa Massperllar, S.L., de conformitat amb l’informe emès p
 
 <!-- pàgina 7 -->
 
-JGL010921 
 
 indicades en l’esmentat informe que s’adjuntarà a la notificació del present acord. 
 
@@ -187,7 +181,6 @@ Des de l'Àrea de Cultura de la Diputació de Barcelona ( Gerència de Serveis d
 
 <!-- pàgina 8 -->
 
-JGL010921 
 
 # **7.- PREU PÚBLIC MOCADOR FESTA MAJOR.** 
 
@@ -211,7 +204,6 @@ Atès que segon resulta de l’informe dels serveis tècnics municipals que cons
 
 <!-- pàgina 9 -->
 
-JGL010921 
 
 euros iva inclòs, a càrrec de l’aplicació pressupostària 3380-22609 “Cicle Festiu”. 
 

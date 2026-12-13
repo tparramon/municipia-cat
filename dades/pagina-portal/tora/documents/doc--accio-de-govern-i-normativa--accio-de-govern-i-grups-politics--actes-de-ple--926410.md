@@ -90,7 +90,6 @@ De conformitat amb el que estableix l’article 42 del Reglament d'Organització
 |20/2019|01/02/2019|Resolució Borsa de treball Llar d'infants municipal"El Jardí"per al|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -123,7 +122,6 @@ El Sr. Roman RAGA i LLEIDA, regidor del grup municipal de Independents per a la 
 
 El Sr. Alcalde li respon que degut a què la tècnica del Consell Comarcal de la Segarra no es va poder localitzar es va trucar un tècnic extern degut a la urgència dels fets, i va ser aquest qui va venir a fer la inspecció i és qui ha fet els informes. Seguidament explica al Ple els fets ocorreguts. El Sr. Roman RAGA i LLEIDA, pregunta pel decret núm. 28/2019. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -153,7 +151,6 @@ _Enguany, també estem convocades a una_ **_vaga feminista_** _, organitzada per
 
 _Volem una societat igualitària, justa, rica, equilibrada, integradora i lliure de violències masclistes. És per això que des dels nostres pobles i ciutats donem suport a la_ **_vaga laboral_** _, per denunciar la bretxa salarial i la precarització laboral que pateixen les dones i reivindicar els seus drets econòmics i la dignificació dels treballs. Donem suport a la_ **_vaga de cures_** _per posar en valor i donar visibilitat al treball domèstic no remunerat i reivindicar la coresponsabilitat real en les tasques de cura i el dret al temps personal. Donem suport a la_ **_vaga de consum_** _per reclamar a_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -183,7 +180,6 @@ N **ombre de regidors presents: 9**
 
 **Acord:** Retirar de l’ordre del dia la següent proposta. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -211,7 +207,6 @@ _<u>Quart.-</u> Davant d’aquest augment de robatoris en domicilis, fer arribar
 
 _<u>Cinquè.-</u> Reclamar al Govern de l’estat espanyol els més de 800 milions d’euros que es deuen a la Generalitat per tal que puguin ser revertits en una millora dels recursos materials i humans de la Policia de la Generalitat – Mossos d’Esquadra._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -249,7 +244,6 @@ Ateses les intervencions, el Sr. Alcalde decideix retirar-la de l’ordre del di
 
 El Sr. Alcalde informa al Ple que en data 20 de febrer de 2019 el Jutjat Contenciós Administratiu núm. 1 de Lleida va dictar sentència núm. 80/2019 mitjançant la qual desestima el recurs contenciós administratiu interposat per Proimtorà, sl, aquesta sentència no és ferma i es pot recórrer en el termini de 15 dies. Els diu que si volen els hi enviarà. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -275,7 +269,6 @@ El Sr. Alcalde diu que es preveu que ho farà Movistar, i el pla subvencionat es
 
 El Sr. Alcalde informa al Ple que durant el mes d’abril, entre els dies 12-16, es rodarà en el nostre municipi una sèrie que es diu “Moros a la Costa” va de pirates del segle XIV-XV-XVI, tenen un historiador que els assessora i els va aconsellar de rodar els exteriors de la pel·lícula a l’interior de Catalunya  perquè hi ha els escenaris idonis. Els indrets del nostre municipi on rodaran seran al Museu del Pa, Cal Gegó, la Torre de Vallferosa, el Monestir de Cellers, 2 masies, vinyes. Necessitaran figurants ja en faran difusió, i l’equip s’allotjarà en una casa de turisme rural del municipi, no representa cap cost per l’Ajuntament. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -309,7 +302,6 @@ El Sr. Alcalde, li diu al Sr. Màrius CODINA i CLOSA que si coneix un cas espec�
 
 El Sr. Alcalde li respon que aquesta persona va sol·licitar una excedència voluntària per un període de 6 mesos, i aquesta tipologia d’excedències no dona dret a reserva de plaça, i ara s’ha d’esperar a concursar quan surti la convocatòria i s’hi pot presentar. La Sra. Mercè VALLS i QUEROL, pregunta si això té alguna relació amb la renúncia del càrrec de jutge de Pau. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -343,7 +335,6 @@ El Sr. Alcalde li respon que el propietari va llogar el local a uns xinesos com 
 
 - La Sra. Mercè VALLS i QUEROL, diu si s’està al cas amb el tema del socorrisme, ja que el consell esportiu de la Segarra enguany ja no ho farà. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -371,5 +362,4 @@ Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU
 
 Essent les 23:17 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

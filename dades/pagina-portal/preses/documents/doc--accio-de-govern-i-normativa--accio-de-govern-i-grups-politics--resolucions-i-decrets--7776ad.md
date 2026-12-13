@@ -57,7 +57,6 @@ PRIMER. Aprovar la liquidació del pressupost general de l’exercici 2020 de l�
 
 DOCUMENT DEC Codi Segur de Verificació: b4182aa5-ddb9-4cf6-87ef <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_11306758 Data d'impressió: 22/10/2021 12:05:56 Pàgina 2 de 8 
 
-EXPEDIENT X2021000065 
 
 SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 26/02/2021 11:27 2.- Rafael Berga Vayreda (TCAT) (Secretari - Interventor), 26/02/2021 13:04 3.- GENESYS. 2021DECR000011 26/02/2021 
 
@@ -109,7 +108,6 @@ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 26/02/2021 11:27 2.- Rafael B
 
 DOCUMENT DEC Codi Segur de Verificació: b4182aa5-ddb9-4cf6-87ef <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_11306758 Data d'impressió: 22/10/2021 12:05:56 Pàgina 3 de 8 
 
-EXPEDIENT X2021000065 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -166,7 +164,6 @@ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 26/02/2021 11:27 2.- Rafael B
 
 DOCUMENT DEC 
 
-EXPEDIENT X2021000065 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -219,7 +216,6 @@ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 26/02/2021 11:27
 
 DOCUMENT DEC Codi Segur de Verificació: b4182aa5-ddb9-4cf6-87ef <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_11306758 Data d'impressió: 22/10/2021 12:05:56 Pàgina 5 de 8 
 
-EXPEDIENT X2021000065 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2021000065 SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 26/02/2021 11:27 2.- Rafael Berga Vayreda (TCAT) (Secretari - Interventor), 26/02/2021 13:04 3.- GENESYS. 2021DECR000011 26/02/2021 
 
@@ -249,7 +245,6 @@ EXPEDIENT X2021000065
 
 DOCUMENT DEC Codi Segur de Verificació: b4182aa5-ddb9-4cf6-87ef <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_11306758 Data d'impressió: 22/10/2021 12:05:56 Pàgina 6 de 8 
 
-EXPEDIENT X2021000065 
 
 SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 26/02/2021 11:27 2.- Rafael Berga Vayreda (TCAT) (Secretari - Interventor), 26/02/2021 13:04 3.- GENESYS. 2021DECR000011 26/02/2021 
 
@@ -283,7 +278,6 @@ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 26/02/2021 11:27 2.- Rafael B
 
 DOCUMENT DEC Codi Segur de Verificació: b4182aa5-ddb9-4cf6-87ef <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_11306758 Data d'impressió: 22/10/2021 12:05:56 Pàgina 7 de 8 
 
-EXPEDIENT X2021000065 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2021000065 SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 26/02/2021 11:27 2.- Rafael Berga Vayreda (TCAT) (Secretari - Interventor), 26/02/2021 13:04 3.- GENESYS. 2021DECR000011 26/02/2021 
 
@@ -333,7 +327,6 @@ Total drets pendents de cobrament (deutors): 14.735,67 euros Total obligacions p
 
 DOCUMENT DEC Codi Segur de Verificació: b4182aa5-ddb9-4cf6-87ef <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_11306758 Data d'impressió: 22/10/2021 12:05:56 Pàgina 8 de 8 
 
-EXPEDIENT X2021000065 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -363,7 +356,6 @@ Les Preses, a la data de la signatura electrònica.
 
 DOCUMENT DEC Codi Segur de Verificació: 59cc9343-2ef0-4f7f-bcc9 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_11227921 Data d'impressió: 22/10/2021 12:05:57 Pàgina 1 de 2 
 
-EXPEDIENT X2021000137 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/02/2021 14:40 2.- GENESYS. 2021DECR000010 19/02/2021 
 
@@ -408,7 +400,6 @@ Primer.- CONVOCAR  Sessió Ordinària de Junta de Govern de l’Ajuntament, el p
 
 DOCUMENT DEC Codi Segur de Verificació: 59cc9343-2ef0-4f7f-bcc9 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_11227921 Data d'impressió: 22/10/2021 12:05:57 Pàgina 2 de 2 
 
-EXPEDIENT X2021000137 
 
 
 <!-- Start of picture text -->
@@ -422,7 +413,6 @@ Signat electrònicament,
 
 DOCUMENT DEC Codi Segur de Verificació: 16ee638e-9d36-4903-b327 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_11062928 Data d'impressió: 22/10/2021 12:05:59 Pàgina 1 de 1 
 
-EXPEDIENT X2021000094 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 05/02/2021 11:18 2.- GENESYS. 2021DECR000009 05/02/2021 
 
@@ -471,7 +461,6 @@ Signat electrònicament,
 
 DOCUMENT DEC Codi Segur de Verificació: 845c0aed-ee54-40d5-8a52 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_11010691 Data d'impressió: 22/10/2021 12:06:00 Pàgina 1 de 2 
 
-EXPEDIENT X2021000059 
 
 ÒRGAN OFICINA ATENCIÓ CIUTADANA SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 03/02/2021 14:19 2.- GENESYS. 2021DECR000008 03/02/2021 
 
@@ -508,7 +497,6 @@ i , el qual s’havia de celebrar el dia 4 de febrer de 2021, a les 18:15 hores.
 
 DOCUMENT DEC Codi Segur de Verificació: 845c0aed-ee54-40d5-8a52 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_11010691 Data d'impressió: 22/10/2021 12:06:00 Pàgina 2 de 2 
 
-EXPEDIENT X2021000059 
 
 ÒRGAN OFICINA ATENCIÓ CIUTADANA SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 03/02/2021 14:19 2.- GENESYS. 2021DECR000008 03/02/2021 
 

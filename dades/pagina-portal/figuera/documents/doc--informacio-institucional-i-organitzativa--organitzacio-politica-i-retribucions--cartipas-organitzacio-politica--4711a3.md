@@ -83,7 +83,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 07/07/2023 a les 07:58:10 i Josep Maria Porqueres Giral - DNI ** (SIG) el dia 07/07/2023 a les 08:05:14
 ```
 
@@ -118,7 +117,6 @@ La normativa aplicable és:
 D’acord amb els articles 38 i 78 ROF, en relació amb l’article 46.2.a LBRL, la periodicitat de les sessions ordinàries del ple serà fixada per acord del propi ple adoptat en sessió extraordinària que haurà de convocar l’alcalde/essa dins dels 30 dies següents al de la sessió constitutiva de la corporació i no podrà excedir els límits següents: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 07/07/2023 a les 07:58:10 i Josep Maria Porqueres Giral - DNI ** (SIG) el dia 07/07/2023 a les 08:05:14
 ```
 
@@ -155,7 +153,6 @@ En data 28/5/2023 es van celebrar les eleccions locals, en virtut del que establ
 En relació amb això, la sessió constitutiva de l’Ajuntament va tenir lloc el dia 17/6/2023. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 07/07/2023 a les 07:58:10 i Josep Maria Porqueres Giral - DNI ** (SIG) el dia 07/07/2023 a les 08:05:14
 ```
 
@@ -194,7 +191,6 @@ A les delegacions els hi resultarà d’aplicació el règim general regulat a l
 En aquest sentit, l’article 114.1 del ROF disposa: “ _La delegación de atribuciones requerirá, para ser eficaz, su aceptación por parte del Delegado. La delegación se entenderá aceptada_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 07/07/2023 a les 07:58:10 i Josep Maria Porqueres Giral - DNI ** (SIG) el dia 07/07/2023 a les 08:05:14
 ```
 
@@ -222,7 +218,6 @@ D’acord amb l’art. 9 LTAIPBG, a l’organització institucional i l’estruc
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 07/07/2023 a les 07:58:10 i Josep Maria Porqueres Giral - DNI ** (SIG) el dia 07/07/2023 a les 08:05:14
 ```
 
@@ -256,7 +251,6 @@ En relació amb això, la sessió constitutiva de l’Ajuntament va tenir lloc e
 En virtut del principi d’autoorganització i amb la finalitat de fer més eficaç la gestió dels assumptes municipals, la normativa de règim local permet que el ple delegui determinades atribucions en la junta de govern local i en l’alcaldia. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 07/07/2023 a les 07:58:10 i Josep Maria Porqueres Giral - DNI ** (SIG) el dia 07/07/2023 a les 08:05:14
 ```
 
@@ -295,7 +289,6 @@ Les comissions informatives celebraran sessions ordinàries amb la periodicitat 
 D’acord amb l’article 60.5 TRLMRLC les comissions són integrades pels membres que designin els diferents grups polítics que formen part de la corporació, d'acord amb els mateixos criteris de l'article 58.3, el qual disposa que la comissió és integrada per membres de tots els grups 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 07/07/2023 a les 07:58:10 i Josep Maria Porqueres Giral - DNI ** (SIG) el dia 07/07/2023 a les 08:05:14
 ```
 
@@ -334,7 +327,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 **5.** DACIÓ DE COMPTE DE NOMENAMENT DELS TINENTS D’ALCALDIA 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 07/07/2023 a les 07:58:10 i Josep Maria Porqueres Giral - DNI ** (SIG) el dia 07/07/2023 a les 08:05:14
 ```
 
@@ -367,7 +359,6 @@ D’acord amb l’article 23 LRBRL “els Tinents d'Alcalde substitueixen, per l
 Per la seva banda, el 46 del ROF diu que “els Tinents d'Alcalde seran lliurement nomenats i cessats per l'Alcalde d'entre els membres de la Comissió de Govern i, on aquesta no existeixi, d'entre els Regidors”, així com que “els nomenaments i els cessaments es faran mitjançant resolució de l'Alcalde de la qual es donarà compte al Ple en la primera sessió que celebri, 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 07/07/2023 a les 07:58:10 i Josep Maria Porqueres Giral - DNI ** (SIG) el dia 07/07/2023 a les 08:05:14
 ```
 
@@ -398,7 +389,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 ## **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 07/07/2023 a les 07:58:10 i Josep Maria Porqueres Giral - DNI ** (SIG) el dia 07/07/2023 a les 08:05:14
 ```
 
@@ -427,7 +417,6 @@ L’art. 20.1.c) de la LRBRL diu que “Als municipis de més de 5.000 habitants
 Finalment, l’art. 38 del ROF diu que “dins dels trenta dies següents al de la sessió constitutiva, l'Alcalde convocarà la sessió o sessions extraordinàries del Ple de la Corporació que siguin precises, a fi de resoldre sobre els següents punts (entre d’altres): d) Coneixement de les resolucions de l'Alcalde en matèria de nomenaments de Tinents d'Alcalde, membres de la Comissió de Govern, si ha d'existir, i Presidents de les Comissions informatives, així com de les delegacions que l'Alcaldia estimi oportú conferir”, en els mateixos termes de l’art. 125 del ROF, que diu que “en l'acord de creació de les comissions informatives se n’ha de determinar la composició concreta, tenint en compte les regles següents: a) L’alcalde o el president de la 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 07/07/2023 a les 07:58:10 i Josep Maria Porqueres Giral - DNI ** (SIG) el dia 07/07/2023 a les 08:05:14
 ```
 
@@ -462,7 +451,6 @@ En virtut del principi d’autoorganització i amb la finalitat de fer més efic
 S’ha rebut informe proposta en el qual es proposa, per a una gestió més eficaç dels assumptes municipals, la delegació de determinades funcions en els regidors/es de la corporació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 07/07/2023 a les 07:58:10 i Josep Maria Porqueres Giral - DNI ** (SIG) el dia 07/07/2023 a les 08:05:14
 ```
 
@@ -497,7 +485,6 @@ D’acord amb l’article 43.5 ROF, les delegacions especials poden ser de tres 
 - c.  Relatives a un districte o barri. Podran incloure totes les facultats delegables de l'Alcalde en relació amb certes matèries, però circumscrites a l'àmbit territorial de la delegació. En 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 07/07/2023 a les 07:58:10 i Josep Maria Porqueres Giral - DNI ** (SIG) el dia 07/07/2023 a les 08:05:14
 ```
 
@@ -526,7 +513,6 @@ D’acord amb l’art. 9 LTAIPBG, a l’organització institucional i l’estruc
 - Regidor, Sr. Gheorghe Daniel Salvar: Regidoria de Desenvolupament Econòmic, Regidoria d’Ensenyament, Regidoria de Formació, Regidoria d’igualtat i Regidoria de Promoció. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 07/07/2023 a les 07:58:10 i Josep Maria Porqueres Giral - DNI ** (SIG) el dia 07/07/2023 a les 08:05:14
 ```
 
@@ -551,7 +537,6 @@ Secretari Interventor Alcalde President
 Adolf Pellejà Llebaria Josep M. Porqueres Giral 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 07/07/2023 a les 07:58:10 i Josep Maria Porqueres Giral - DNI ** (SIG) el dia 07/07/2023 a les 08:05:14
 ```
 

@@ -54,7 +54,6 @@ JGL210721
 
 <!-- pàgina 2 -->
 
-JGL210721 
 
 <mark>Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és aprovat per unanimitat.</mark> 
 
@@ -75,7 +74,6 @@ Autoritzar i disposar, a càrrec de l’aplicació pressupostària 1700-22606 �
 
 <!-- pàgina 3 -->
 
-JGL210721 
 
 - Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 “Ajuts Socials”, una despesa de 374,99 euros per l'ajut intervenció educativa a la llar. (Exp. 1226/21) 
 
@@ -97,7 +95,6 @@ JGL210721
 
 <!-- pàgina 4 -->
 
-JGL210721 
 
 - Autoritzar i disposar una despesa de 1.874,75 euros iva inclòs a HPC Ibérica SA, a càrrec de l'aplicació pressupostària 1532-61901 "Millores reurbanització vials i espais públics" per al subministrament i muntatge jocs infantils al parc de la Bóbila. (Exp. 2085/21) 
 
@@ -127,7 +124,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 5 -->
 
-JGL210721 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -157,7 +153,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 6 -->
 
-JGL210721 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -187,7 +182,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 7 -->
 
-JGL210721 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -215,7 +209,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 8 -->
 
-JGL210721 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -241,7 +234,6 @@ S’hauran de complir les condicions per obertura de rases en la via pública en
 
 <!-- pàgina 9 -->
 
-JGL210721 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 3.714 euros, s’aprova la següent liquidació: 
 
@@ -271,7 +263,6 @@ Caldrà Presentar davant l'Ajuntament, juntament amb la sol·licitud de la llic�
 
 <!-- pàgina 10 -->
 
-JGL210721 
 
 Aquest document no autoritza la ocupació de la via pública amb contenidors, sacs de runa o bastides. 
 
@@ -299,7 +290,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 11 -->
 
-JGL210721 
 
 - 49,64 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
@@ -325,7 +315,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 12 -->
 
-JGL210721 
 
 **- Exp. 1586/21.** - Autoritzar a l'empresa Solartradex, en representació de xxx, per realitzar a la finca sita al Cr. La Pau, xxx, treballs consistents en la instal·lació solar fotovoltaica per aprofitament elèctric, segons projecte presentat. 
 
@@ -353,7 +342,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 13 -->
 
-JGL210721 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -377,7 +365,6 @@ Condicions de la llicència:
 
 <!-- pàgina 14 -->
 
-JGL210721 
 
 - Caldrà presentar projecte executiu visat. 
 
@@ -407,7 +394,6 @@ Vist l’informe emès pels Serveis Tècnics Municipals, s’acorda restar assab
 
 <!-- pàgina 15 -->
 
-JGL210721 
 
 La primera ocupació resta condicionada al compliment dels següents requisits: 
 
@@ -435,7 +421,6 @@ La primera ocupació resta condicionada al compliment dels següents requisits:
 
 <!-- pàgina 16 -->
 
-JGL210721 
 
 -  Abonament de la taxa per  primera ocupació. 
 
@@ -463,7 +448,6 @@ De conformitat amb l'informe tècnic que consta a l'expedient, s'acorda:
 
 <!-- pàgina 17 -->
 
-JGL210721 
 
 # **7.- APROVACIÓ LIQUIDACIÓ DESPESES LLUM I AIGUA QUIOSC BAR PARC DE L'ANTIC CAMP DE FUTBOL** 
 
@@ -491,7 +475,6 @@ Atès que segon resulta de l’informe tècnic  que consta a l’expedient resta
 
 <!-- pàgina 18 -->
 
-JGL210721 
 
 D'acord amb els informes tècnics que consten a l'expedient, s'acorda: 
 
@@ -515,7 +498,6 @@ A proposta de l’àrea de serveis socials i de conformitat amb l’informe tèc
 
 <!-- pàgina 19 -->
 
-JGL210721 
 
 - S'autoritza, per raons humanitàries una utilització temporal a precari del bé immoble, condicionada al manteniment de les circumstàncies socials i econòmiques que motiven la resolució, i en tot cas revocable per raon d'interès públic, sense dret a indemnització. 
 

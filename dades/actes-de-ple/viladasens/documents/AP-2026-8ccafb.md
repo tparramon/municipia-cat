@@ -97,7 +97,6 @@ Es dona compte de l’informe trimestral del període mig de pagament a proveïd
 El resum numèric és el següent: 
 
 ```
-CVE: 20260-06227-10520-70191
 ```
 
 <!-- pàgina 3 -->
@@ -141,7 +140,6 @@ Els resums numèrics són els següents:
 
 
 ```
-CVE: 20260-06227-10520-70191
 ```
 
 <!-- pàgina 4 -->
@@ -181,7 +179,6 @@ Els resums numèrics són els següents:
 
 
 ```
-CVE: 20260-06227-10520-70191
 ```
 
 <!-- pàgina 5 -->
@@ -224,7 +221,6 @@ CVE: 20260-06227-10520-70191
 Ratificar la resolució de l’alcaldia número 45 de data 01/04/2026 referent a l’aprovació del pla pressupostari dels exercicis 2027-2029 
 
 ```
-CVE: 20260-06227-10520-70191
 ```
 
 <!-- pàgina 6 -->
@@ -271,7 +267,6 @@ Per unanimitat s’aprova l’acord següent:
 
 
 ```
-CVE: 20260-06227-10520-70191
 ```
 
 <!-- pàgina 7 -->
@@ -306,5 +301,4 @@ I no havent-hi més assumptes a tractar s’aixeca la sessió essent un quart de
 Certifico L’alcalde El secretari interventor accidental Francesc Xavier Sánchez i Sánchez Joan M. Figueras i Xargay 
 
 ```
-CVE: 20260-06227-10520-70191
 ```

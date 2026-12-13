@@ -70,7 +70,6 @@ _Les persones subjectes a l’àmbit d’aplicació d’aquest codi han d’actu
 
 - **_Qualitat:_** _assegurar la qualitat dels serveis que són competència de l’ens locals per garantir el compliment dels seus compromisos, tant pel que fa al procés com al resultat._ 
 
-C/. Dalt, s/n.     Telèfon 977 83 92 95.    e-mail: aj.gratallops@altanet.org.    43737 GRATALLOPS
 
 <!-- pàgina 3 -->
 
@@ -94,7 +93,6 @@ C/. Dalt, s/n.     Telèfon 977 83 92 95.    e-mail: aj.gratallops@altanet.org. 
 
 ## **_Compromisos en relació amb els conflictes d’interessos i grups d’interès_** 
 
-C/. Dalt, s/n.     Telèfon 977 83 92 95.    e-mail: aj.gratallops@altanet.org.    43737 GRATALLOPS
 
 <!-- pàgina 4 -->
 
@@ -114,7 +112,6 @@ _Davant d’aquestes situacions, les persones subjectes a l’àmbit d’aplicac
 
 - _Fer ús de_ **_criteris objectius en la presa de decisions,_** _especialment en l’execució pressupostària, la concessió d’ajuts i subvencions, la contractació pública i la selecció de personal, i garantir que els processos es desenvolupen d’acord amb els principis de_ 
 
-C/. Dalt, s/n.     Telèfon 977 83 92 95.    e-mail: aj.gratallops@altanet.org.    43737 GRATALLOPS
 
 <!-- pàgina 5 -->
 
@@ -140,5 +137,4 @@ _El règim sancionador aplicable als alts càrrecs, en cas d’incompliment de l
 
 _Aquest codi s’ha aprovat pel Ple de l’Ajuntament de Gratallops en data 14 de setembre de 2017 i es mantindrà vigent mentre no se n’aprovi expressament la seva modificació o derogació._ 
 
-C/. Dalt, s/n.     Telèfon 977 83 92 95.    e-mail: aj.gratallops@altanet.org.    43737 GRATALLOPS
 

@@ -97,7 +97,6 @@ Pàgina 1
 
 <!-- pàgina 2 -->
 
-Àrea de Cultura
 
 Diputació i
 Barcelona GG Ajuntament de Tavertet
@@ -157,16 +156,11 @@ VI.
 Les dues institucions sotasignants estan interessades a treballar conjuntament
 per tal d'inventariar aquest patrimoni cultural i facilitar la seva gestió,
 
-Document signat electrònicament. Firmes vàlides. Es còpia autèntica de l'original electrònic.
 
-Pàgina 2
 
 <!-- pàgina 3 -->
 
-Àrea de Cultura
 
-Diputació i
-Barcelona GG Ajuntament de Tavertet
 
 Oficina de Patrimoni Cultural
 
@@ -223,16 +217,11 @@ Tavertet. Així mateix, aquest conveni contemplarà, si l'ajuntament ho sol:lici
 tasques de manteniment, revisió i actualització un cop finalitzat i lliurat el mapa a
 l'Ajuntament.
 
-Document signat electrònicament. Firmes vàlides. Es còpia autèntica de l'original electrònic.
 
-Pàgina 3
 
 <!-- pàgina 4 -->
 
-Diputació i
-Barcelona GG Ajuntament de Tavertet
 
-Àrea de Cultura
 Oficina de Patrimoni Cultural
 
 1.3. En l'actuació esmentada conflueixen harmònicament l'interès específic de l'ens
@@ -277,16 +266,11 @@ a. Per part de la Diputació:
 
 1) La prestació del seguent suport:
 
-Document signat electrònicament. Firmes vàlides. Es còpia autèntica de l'original electrònic.
 
-Pàgina 4
 
 <!-- pàgina 5 -->
 
-Diputació i
-Barcelona GG Ajuntament de Tavertet
 
-Àrea de Cultura
 Oficina de Patrimoni Cultural
 
 Classe de Redacció de plans, projecte i informes
@@ -332,16 +316,11 @@ difondre la versió pública del Mapa a través de la seva vveb.
 compromet a complir els requeriments normatius previstos al RGPD i la LOPDGDD, de
 conformitat amb les instruccions previstes al pacte setè d'aquest conveni.
 
-Document signat electrònicament. Firmes vàlides. Es còpia autèntica de l'original electrònic.
 
-Pàgina 5
 
 <!-- pàgina 6 -->
 
-Diputació i
-Barcelona GG Ajuntament de Tavertet
 
-Àrea de Cultura
 Oficina de Patrimoni Cultural
 
 b. Per part de l'ens adherit
@@ -387,16 +366,11 @@ La Diputació de Barcelona garantirà la gestió i el desenvolupament del projec
 assegurant la coordinació entre les diferents parts implicades: Ajuntament i personal
 contractat.
 
-Document signat electrònicament. Firmes vàlides. Es còpia autèntica de l'original electrònic.
 
-Pàgina 6
 
 <!-- pàgina 7 -->
 
-Diputació i
-Barcelona GG Ajuntament de Tavertet
 
-Àrea de Cultura
 Oficina de Patrimoni Cultural
 
 A tal efecte s'assignarà una persona de l'Oficina de Patrimoni Cultural de la Diputació
@@ -447,16 +421,11 @@ de registre de l'ajuntament.
 e La Diputació de Barcelona no utilitzarà les dades de caràcter personal per a
 cap altre finalitat que no sigui per la qual van ser recollides, ni les comunicarà o
 
-Document signat electrònicament. Firmes vàlides. Es còpia autèntica de l'original electrònic.
 
-Pàgina 7
 
 <!-- pàgina 8 -->
 
-Diputació i
-Barcelona GG Ajuntament de Tavertet
 
-Àrea de Cultura
 Oficina de Patrimoni Cultural
 
 cedirà a cap entitat, empresa o persona diferent de la persona interessada
@@ -508,16 +477,11 @@ Novè.- Vigència del conveni
 Aquest conveni entra en vigor des del dia de la seva signatura i tindrà una vigència
 màxima de dos anys.
 
-Document signat electrònicament. Firmes vàlides. Es còpia autèntica de l'original electrònic.
 
-Pàgina 8
 
 <!-- pàgina 9 -->
 
-Diputació i
-Barcelona GG Ajuntament de Tavertet
 
-Àrea de Cultura
 Oficina de Patrimoni Cultural
 
 En qualsevol moment abans de la finalització del període de vigència previst, les parts
@@ -567,16 +531,11 @@ de vigència.
 competents de les parts i, un cop aprovades, s'han d'adjuntar com a addenda del
 conveni, formant part integrant del mateix.
 
-Document signat electrònicament. Firmes vàlides. Es còpia autèntica de l'original electrònic.
 
-Pàgina 9
 
 <!-- pàgina 10 -->
 
-Diputació i
-Barcelona GG Ajuntament de Tavertet
 
-Àrea de Cultura
 Oficina de Patrimoni Cultural
 
 Tretzè.- Incompliment
@@ -633,11 +592,9 @@ sostenibilitat de l'administració local.
 
 Document signat electrònicament. Firmes vàlides. Es còpia alfèntica de l'original electrònic.
 
-Pàgina 10
 
 <!-- pàgina 11 -->
 
-Àrea de Cultura
 Oficina de Patrimoni Cultural
 
 e El Decret Legislatiu 2/2003, de 28 d'abril, que aprova el Text refós de la Llei
@@ -713,17 +670,12 @@ resoldre en darrera instància els conflictes i incidències que puguin suscitar
 
 Document signat electrònicament. Firmes vàlides. Es còpia altèntica de l'original electrònic.
 
-Diputació i
-Barcelona GG Ajuntament de Tavertet
 
-Pàgina 11
 
 <!-- pàgina 12 -->
 
 Diputació Es
-Barcelona GG Ajuntament de Tavertet
 
-Àrea de Cultura
 Oficina de Patrimoni Cultural
 
 Dissetè.- Relacions amb terceres administracions públiques
@@ -744,7 +696,6 @@ conveni.
 
 Document signat electrònicament. Firmes vàlides. Es còpia alfèntica de l'original electrònic.
 
-Pàgina 12
 
 <!-- pàgina 13 -->
 
@@ -771,4 +722,3 @@ Validació Electrònica del document
 
 Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-Pàgina 13

@@ -88,13 +88,11 @@ Primer. Autoritzar al Banc de sang i teixits per estacionar l’autobús el dia 
 
 <!-- pàgina 3 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.EXPEDIENT 722/2026. JUSTIFICACIÓ MANAMENT DESPESES INFORMÀTICA** 
 
 - Aprovar la justificació de la despesa presentada per l’Àrea d’Informàtica, en relació al manament a justificar expedit al seu favor, per import de 1.500,00 euros, per atendre despeses diverses de l’àrea, d'acord amb l’informe favorable de la regidoria i d’intervenció. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 2463/2026. CONTRACTACIONS. LLOGUER I INSTAL·LACIÓ DE L'ENLLUMENAT NADALENC I DEL TAST TIANA PER A LES ANUALITATS 20262028** 
 
@@ -108,7 +106,6 @@ Quart. Designar Núria Darbra, arquitecta tècnica municipal, responsable del co
 
 Cinquè. Notificar aquest acord al candidat que ha participat en el procediment. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 3
 
@@ -124,7 +121,6 @@ Tercer. Aprovar una despesa per import de 59.535,15 euros (IVA inclòs) per a un
 
 Quart. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament en la forma prevista a l'article 154.2 de la LCSP. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **6.EXPEDIENT 1427/2026. CONTRACTACIONS. SUBMINISTRAMENT I INSTAL·LACIÓ DEL MOBILIARI DEL PATI DE BUTAQUES DE LA SALA ALBÉNIZ** 
 
@@ -142,7 +138,6 @@ Quart. Designar com a responsable del present contracte a la tècnica de cultura
 
 Cinquè. Notificar aquest acord als candidats que han participat en el procediment. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 3544/2026. CONTRACTACIONS. EXECUCIÓ DEL PROJECTE PAISATGÍSTIC I D’IL·LUMINACIÓ DE LA PARCEL·LA DEL CARRER MARE DE DÉU DE LA MERCÈ** 
 
@@ -152,7 +147,6 @@ Segon. Aprovar els Plecs de clàusules administratives particulars que, juntamen
 
 Tercer. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament en la forma prevista a l'article 135 de la LCSP per a que en el termini de vint-i-sis-dies hàbils es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 4371/2026. CONTRACTACIONS. ADHESIÓ I APROVACIÓ DE L'ACORD MARC DE SENYALITZACIÓ VERTICAL A TRAVÉS DE L'ACM** 
 
@@ -170,7 +164,6 @@ Quart.- Designar a José Carlos Pesquera, Cap de la Policia Local, responsable d
 
 Cinquè.- Notificar l’adopció d’aquest acord a l’empresa adjudicatària API MOVILIDAD, SA, i a l’ACM (a través d’EACAT) així com a la resta d’interessats que s’escaigui, i donant-li els efectes de publicitat que siguin preceptius. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 4367/2026. DESPESA. ESPECTACLE DE BAMBOLINES DEL MES DE DESEMBRE** 
 
@@ -186,7 +179,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260010343. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 4404/2026. DESPESA. ESPECTACLE DE LA CASTANYADA TERRORÍFICA** 
 
@@ -198,7 +190,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260010346. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 4415/2026. DESPESA. ACTUACIÓ DE SEDAJAZZ COM A CLAUSURA DEL BUM FEST** 
 
@@ -214,7 +205,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260010344. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 4454/2026. DESPESA. PRODUCCIÓ TÈCNICA, COORDINACIÓ, DIRECCIÓ ARTÍSTICA I COMUNICACIÓ DEL FESTIVAL BUM FEST** 
 
@@ -226,7 +216,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260010689. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- EXPEDIENT 3976/2026. DESPESA. EQUIPAMENT DE SO I MATERIAL TÈCNIC PER A LA REALITZACIÓ D’ACTIVITATS CULTURALS** 
 
@@ -242,7 +231,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260009062. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 4296/2026. DESPESA. SERVEIS D'ANONIMITZACIÓ DE DOCUMENTS PER A LA PROTECCIÓ DE DADES PERSONALS** 
 
@@ -254,7 +242,6 @@ Tercer. Designar Hèctor Bojados, tècnic auxiliar d’informàtica, responsable
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-10345. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **15.- EXPEDIENT 4299/2026. DESPESA. PRODUCCIÓ DE CONTINGUTS AUDIOVISUALS I SUPORT PER A LA COMUNICACIÓ INSTITUCIONAL** 
 
@@ -270,7 +257,6 @@ Tercer. Designar l’alcalde responsable del contracte.
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-9623. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 4379/2026. DESPESA. OBRES DE MILLORA I ARRANJAMENT DE LA GATERA MUNICIPAL** 
 
@@ -282,7 +268,6 @@ Tercer. Designar Antoni Tubau, tècnic de medi ambient, responsable del contract
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-10356. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **17.- EXPEDIENT 4436/2026. DESPESA. MUNTATGE TÈCNIC DEL CONCERT DEL CICLE D’ACORDS DEL MES D’OCTUBRE** 
 
@@ -298,13 +283,11 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260010688. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **18.- EXPEDIENT 4381/2026. DESPESA. RELACIÓ DE FACTURES** 
 
 - Aprovar la relació comptable de factures F-2026-95 comprensiva de 6 fulls per un import de  88.142,72 euros en els termes que consten a l’informe d’intervenció (Exp. 4381/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **19.- EXPEDIENT 3277/2025. PRÒRROGA DE LA LLICÈNCIA URBANÍSTICA AL PS. DE LA VILESA, XX** 
 
@@ -314,7 +297,6 @@ Segon. Mantenir íntegrament les condicions tècniques i administratives estable
 
 Tercer. Advertir la persona titular que, si transcorre el termini prorrogat sense que s’hagin iniciat les obres, serà procedent declarar la caducitat de la llicència urbanística, d’acord amb la normativa aplicable. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **20.- EXPEDIENT 3119/2026. LLICÈNCIA DE PRIMERA OCUPACIÓ A LA RIERA DE TIANA, XX** 
 
@@ -336,7 +318,6 @@ Primer.- Aprovar la llicència de primera ocupació d'un habitatge unifamiliar a
 
 Segon.- Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **21.- EXPEDIENT 3806/2026. LLICÈNCIA DE GUAL AL CR. MARQUÉS DE MONISTROL, XX** 
 
@@ -354,7 +335,6 @@ Concepte per placa de gual: 13,53€.
 
 Tercer. Es dona trasllat de la present resolució a l'Organisme de Gestió Tributària per als efectes oportuns, amb la finalitat de donar d'alta aquest gual en el corresponent padró d'impostos per als exercicis posteriors. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **22- TEMES SOBREVINGUTS** 
 

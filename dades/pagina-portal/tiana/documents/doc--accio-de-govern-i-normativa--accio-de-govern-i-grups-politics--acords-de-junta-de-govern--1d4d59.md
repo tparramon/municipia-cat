@@ -40,7 +40,6 @@ JGL140623
 
 <!-- pàgina 2 -->
 
-JGL140623 
 
 # **<mark>6.- EXPEDIENT 1676/2023. PROPOSTA DE DESPESA - RELACIÓ FACTURES</mark>** 
 
@@ -72,7 +71,6 @@ JGL140623
 
 <!-- pàgina 3 -->
 
-JGL140623 
 
 <mark>metres quadrats de solars de titularitat privada i situats dins de tramat urbà d’un total de 35 parcel·les</mark> 
 
@@ -102,7 +100,6 @@ JGL140623
 
 <!-- pàgina 4 -->
 
-JGL140623 
 
 <mark>(Preu: 4.495,75euros + 21% d’IVA: 944,11 euros), a favor de GESTION FORESTAL PREVENTIVA S.L (FORESCAT), amb CIF B-66.714.460 , amb càrrec a l’aplicació pressupostària de despesa 1723.22700 Neteja de solars,  del pressupost vigent.</mark> 
 
@@ -136,7 +133,6 @@ JGL140623
 
 <!-- pàgina 5 -->
 
-JGL140623 
 
 <mark>la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -166,7 +162,6 @@ JGL140623
 
 <!-- pàgina 6 -->
 
-JGL140623 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 8/6/23, obrant a l’expedient.</mark> 
 
@@ -194,7 +189,6 @@ JGL140623
 
 <!-- pàgina 7 -->
 
-JGL140623 
 
 **<mark>Quart</mark>** <mark>. Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures: 220230004485</mark> 
 
@@ -221,7 +215,6 @@ JGL140623
 
 <!-- pàgina 8 -->
 
-JGL140623 
 
 # **<mark>6.- EXPEDIENT 1676/2023. PROPOSTA DE DESPESA - RELACIÓ FACTURES</mark>** 
 
@@ -247,7 +240,6 @@ JGL140623
 
 <!-- pàgina 9 -->
 
-JGL140623 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -279,7 +271,6 @@ hd
 
 Ps
 
-JGL140623
 
 certifico.
 

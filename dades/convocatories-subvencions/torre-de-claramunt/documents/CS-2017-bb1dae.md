@@ -70,7 +70,6 @@ L'import total a subvencionar és el previst a les partides que es detallen del 
 
 <!-- pàgina 2 -->
 
-Dimarts, 7 de febrer de 2017 
 
 
 - Cultura: 4.900,00.- EUR. - Sanitat: 1.300,00.- EUR. - Extinció i prevenció incendis: 4.300,00.- EUR. 
@@ -120,7 +119,6 @@ i) Declaració jurada d'estar al corrent de pagament d'obligacions fiscals i amb
 
 <!-- pàgina 3 -->
 
-Dimarts, 7 de febrer de 2017 
 
 
 Sisena.- Terminis. 
@@ -170,7 +168,6 @@ c) Declaració jurada del beneficiari acreditativa que les factures que es prese
 
 <!-- pàgina 4 -->
 
-Dimarts, 7 de febrer de 2017 
 
 
 d) Factures originals o fotocòpies compulsades per l'import subvencionat. 

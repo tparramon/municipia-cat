@@ -65,7 +65,6 @@ Marca i model Data/any adquisició
 
 ES Ajuntament de La Tallada d'Empordà
 La Tallada ' Tor ' Marenyà " Canet
-(Baix Empordà)
 
 DRes a declarar en aquest epígraf
 
@@ -110,7 +109,6 @@ D.1) EN RELACIÓ AMB L'IMPOST SOBRE LA RENDA DE LES PERSONES FÍSIQUES, declaro:
 ss Ajuntament de La Tallada d'Empordà
 
 La Tallada : Tor - Marenyà " Canet
-(Baix Empordà)
 
 XI Haver procedit a la liquidació per l'impost sobre la renda de les persones fisiques corresponent
 
@@ -165,7 +163,6 @@ Informació sobre protecció de dades
 
 El Ajuntament de La Tallada d'Empordà
 La Tallada : Tor "- Marenyà : Canet
-(Baix Empordà)
 
 Responsable del tractament. L'Ajuntament de la Tallada d'Empordà és el Responsable del tractament
 de les dades obtingudes per mitjà d'aquestes declaracions. La informació quedarà custodiada a la
@@ -203,7 +200,6 @@ bases de règim local i de la Llei 19/2014, de transparència, accés a la infor
 Es Ajuntament de La Tallada d'Empordà
 
 La Tallada : Tor -: Marenyà " Canet
-(Baix Empordà)
 
 Annex 1.1
 Membres electes
@@ -257,7 +253,6 @@ LA Res a declarar en aquest epigraf
 
 El Ajuntament de La Tallada d'Empordà
 La Tallada ' Tor : Marenyà ' Canet
-(Baix Empordà)
 
 B.2.2 CÀRRECS EN CAMBRES O COL-LEGIS PROFESSIONALS
 
@@ -323,7 +318,6 @@ um Res a declarar en aquest epígraf
 Ely Ajuntament de La Tallada d'Empordà
 
 La Tallada : Tor ' Marenyà - Canet
-(Baix Empordà)
 
 B.3.3 EXERCICI DE CÀRRECS AMB FUNCIONS DE DIRECCIÓ, REPRESENTACIÓ O
 ASSESSORAMENT DE SOCIETATS MERCANTILS Il CIVILS, FUNDACIONS Il CONSORCIS AMB
@@ -376,7 +370,6 @@ Informació sobre protecció de dades
 
 Ey Ajuntament de La Tallada d'Empordà
 La Tallada - Tor - Marenyà " Canet
-(Baix Empordà)
 
 Responsable del tractament. L'Ajuntament de ta Tallada d'Empordà és el Responsable del tractament de
 les dades obtingudes per mitjà d'aquestes declaracions. La informació quedarà custodiada a la

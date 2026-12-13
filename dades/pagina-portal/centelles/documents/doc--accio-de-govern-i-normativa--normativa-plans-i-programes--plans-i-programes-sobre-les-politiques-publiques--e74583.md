@@ -32,7 +32,6 @@ AJUNTAMENT DE CENTELLES
 
 <!-- pàgina 4 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **INDEX** 
 
@@ -74,7 +73,6 @@ AJUNTAMENT DE CENTELLES
 
 <!-- pàgina 5 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 |7.4.1 Obertura de tapes de pous .................................................................... 43|
 |---|
@@ -113,7 +111,6 @@ AJUNTAMENT DE CENTELLES
 
 <!-- pàgina 6 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **ANNEXES ANNEX 1: Fitxes dels pous ANNEX 2: Estudi Hidrològic de rieres ANNEX 3: Informe d’inspecció amb càmera de trams de clavegueram ANNEX 4: Justificació de preus** 
 
@@ -121,7 +118,6 @@ AJUNTAMENT DE CENTELLES
 
 <!-- pàgina 7 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **1 OBJECTE D’ESTUDI** 
 
@@ -139,7 +135,6 @@ Amb tot, l’objectiu del present treball és elaborar un inventari de la xarxa 
 
 <!-- pàgina 8 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **2 ANTECEDENTS** 
 
@@ -199,7 +194,6 @@ lació<br>1985 Evolució de la població al segle XX<br>2162<br>8000<br>2283<br>
 
 <!-- pàgina 10 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 La estructura de població segons l’últim cens disponible (2001) indica els següents trets característics: 
 
@@ -223,7 +217,6 @@ Pel que respecta a la tipologia edificatòria municipal i a l’ús dels habitat
 
 <!-- pàgina 11 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **4 METODOLOGIA DE TREBALL** 
 
@@ -277,7 +270,6 @@ FASE V: VAL **O** RACIÓ E **C** ONÒMI **C** A DE LES ACTUACI **O** NS I PRI **
 
 <!-- pàgina 13 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **5 INVENTARI INFRAESTRUCTURAL** 
 
@@ -294,7 +286,6 @@ Per l’inventari, l’equip de camp ha estat dotat d’un receptor GPS, una est
 
 <!-- pàgina 14 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 dades en format compatible amb el sistema SITMUN, càmera fotogràfica digital i eines per a l’obertura de tapes i reixes. 
 
@@ -325,7 +316,6 @@ Les dades i característiques recollides de cadascun dels elements es detallen a
 
 <!-- pàgina 15 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 5: Exemple de fitxes de pous realitzades (veure annex).** 
@@ -336,7 +326,6 @@ Tots els elements de l’inventari figuren al plànol P2 “Xarxa existent”
 
 <!-- pàgina 16 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **6 MODELITZACIÓ DE LA XARXA** 
 
@@ -360,7 +349,6 @@ El cabal resultant s’introdueix a la xarxa directament en el pou més proper a
 
 <!-- pàgina 17 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 L’evolució de població en els darrers 10 anys es mostra a continuació i s’hi observa un increment constant de població, tot i que en els darrers anys s’observa un lleuger esmorteïment. Actualment, es troben empadronats a Centelles7.360 persones: 
 
@@ -396,7 +384,6 @@ La determinació de la demanda d’aigües residuals amb dilució 1:5 s’ha det
 
 <!-- pàgina 18 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **6.3 Demanda d’aigua de pluja** 
 
@@ -418,7 +405,6 @@ Per obtenir el hietograma de disseny, s’ha seguit el mètode dels blocs altern
 
 <!-- pàgina 19 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 <!-- Start of picture text -->
@@ -440,7 +426,6 @@ IDF estimada per a Centelles (T10)<br>200,00<br>180,00<br>160,00<br>140,00<br>12
 
 <!-- pàgina 20 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 <!-- Start of picture text -->
@@ -484,7 +469,6 @@ De cadascuna de les conques i subconques urbanes s’ha calculat l’àrea i el 
 
 <!-- pàgina 21 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 |Àreesno edificades enterrenysimpermeables|0,20|0,45|
 |---|---|---|
@@ -504,7 +488,6 @@ La funció de captació implementada respon a la formulació de Martínez y Góm
 
 <!-- pàgina 22 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 <!-- Start of picture text -->
@@ -530,7 +513,6 @@ Els diferents torrents es poden observar a la figura següent:
 
 <!-- pàgina 23 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 14: Conques hidrològiques de les diferents rieres que afecten l’àrea d’estudi** 
@@ -545,7 +527,6 @@ Determinat el cabal circulant per al període de retorn T10 i T500, es procedeix
 
 <!-- pàgina 24 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **6.5 Modelització infraestructural del clavegueram** 
 
@@ -572,7 +553,6 @@ Les característiques dels pous inventariats són les següents:
 
 <!-- pàgina 25 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - Un 54% dels pous tenen secció circular i un 43% quadrada. També n’existeixen de rectangulars i octogonals. 
 
@@ -630,7 +610,6 @@ El model realitzat per a simular l’escenari 1 (Temps Sec i Dilució 1:5) es co
 
 <!-- pàgina 26 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 autònoms, el funcionament dels quals no interfereix en la xarxa. Tampoc s’han representat aquells elements que ja no es troben en funcionament. 
 
@@ -643,7 +622,6 @@ Figura 16: Xarxa modelitzada amb SWMM per a temps sec i cabal amb dilució 1/5.
 
 <!-- pàgina 27 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 Figura 17: Xarxa modelitzada amb SWMM per a període de retorn T2 i T10. 
@@ -672,7 +650,6 @@ La xarxa es conforma per un total de 782 trams de canonada, amb les següents ca
 
 <!-- pàgina 28 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - Un 22% de la xarxa (en longitud) és de PVC, un 24% de PEAD, un 50% de formigó, un 2% de fibrociment i un 2% d’obra de fàbrica. 
 
@@ -702,7 +679,6 @@ En canvi, el model realitzat per simular l’escenari 2 (pluja T2 i T10) es comp
 
 <!-- pàgina 29 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### _6.5.5 Funcionament global de la xarxa_ 
 
@@ -742,7 +718,6 @@ El model de propagació emprat per a la resolució de la simulació es basa en e
 
 <!-- pàgina 30 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Acceptant les hipòtesis, es desenvolupen les equacions de Saint-Venant: 
 
@@ -769,7 +744,6 @@ En primer lloc, troben un sobreeixidor al carrer Joan Maragall – Travessera de
 
 <!-- pàgina 31 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Uns metres més endavant però dintre del mateix sector, es disposa d’un sobreeixidor en pou (ep100) prèviament a la connexió a la xarxa en alta. En el node es separen les aigües residuals i pluvials de la Zona Industrial situada al carrer de Puiguriguer. 
 
@@ -789,7 +763,6 @@ El sobreeixidor existent a la zona del pas inferior a la via de l’Avinguda Ild
 
 <!-- pàgina 32 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 21: Sobreeixidor (ep003) en pou situat a l’entrada del dipòsit d’emmagatzematge previ al bombament** 
@@ -805,7 +778,6 @@ A l’urbanitzar el polígon residencial i industrial de l’Incasol, es va impl
 
 <!-- pàgina 33 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 23: Sistema de separació d’aigües unitàries (ep101 i ep010) situat al carrer Camí de la Llavina** 
@@ -824,7 +796,6 @@ Un dels divisors més importants de la xarxa és el que es situa en un passatge 
 
 <!-- pàgina 34 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Al final del mateix carrer, Josep Falgueras, s’hi ubica un dels altres divisors principals de la xarxa, on conflueixen les canonades de l’Avinguda Cerdà. En aquest node, s’hi ubica un sobreeixidor de derivació lateral (ep008),que estrangula la secció de 80cm a 40cm abocant al torrent de la Cira l’excedent d’aigua: 
 
@@ -842,7 +813,6 @@ Per acabar, existeix al nucli antic del municipi un esquema de funcionament molt
 
 <!-- pàgina 35 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 clavegueram del nucli antic. Paral·lelament a la riera circula una canonada en alta, on van a parar totes aquestes subxarxes, no obstant al ser de funcionament unitari convindria que cadascuna disposés d’un sobreeixidor just abans de realitzar la connexió a la canonada d’alta. La categorització d’aquests sobreeixidors no ha estat possible donat que la majoria haurien de situar-se just abans d’arribar al col·lector canalitzat. En tot cas, al tractar-se d’una hipòtesis, únicament s’ha considerat els sobreeixidors que han pogut detectar-se. Un d’ells a la intersecció entre el lateral de la Carretera de Sant Feliu de Codines i l’Av. de les Escoles (ep102) i l’altre al afluir el torrent de Riumunde sobre el torrent de la Cira (ep002): 
 
@@ -860,7 +830,6 @@ clavegueram del nucli antic. Paral·lelament a la riera circula una canonada en 
 
 <!-- pàgina 36 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 30: Detalls del dipòsit d’emmagatzematge i la bomba d’impulsió del polígon La Gavarra.** 
@@ -869,7 +838,6 @@ clavegueram del nucli antic. Paral·lelament a la riera circula una canonada en 
 
 <!-- pàgina 37 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **7 DIAGNOSI DE FUNCIONAMENT** 
 
@@ -892,7 +860,6 @@ La inspecció visual dels carrers del Raval de Sant Antoni (plànol I.2.10) no h
 
 <!-- pàgina 38 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 _D.A.2. Fuita d’aigües residuals del col·lector de la xarxa en alta._ 
 
@@ -937,7 +904,6 @@ _D.B.1._ _<u>Col·lectors de la xarxa unitària sense registres en diferents car
 
 <!-- pàgina 39 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - xiii. Carrer de Puigsagordi 
 
@@ -1035,7 +1001,6 @@ _D.B.1._ _<u>Col·lectors de la xarxa unitària sense registres en diferents car
 
 <!-- pàgina 40 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - lix. Carrer de Sant Miquel de Sants 
 
@@ -1115,7 +1080,6 @@ _D.B.2._ _<u>Col·lectors de la xarxa pluvial sense registres en diferents carre
 
 <!-- pàgina 41 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - c. Avinguda de les Escoles 
 
@@ -1179,7 +1143,6 @@ _D.B.5._ _<u>Xarxa separativa en col·lectors en paral·lel</u>_ Una metodologia
 
 <!-- pàgina 42 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 33: Pous p292, p185 i p005, on s’observa la circulació de trams en paral·lel amb mur separador.** 
@@ -1198,7 +1161,6 @@ L’existència de diferents torrents que creuen el municipi des de les Cingles 
 
 <!-- pàgina 43 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 2. Torrent de la Cira: circula canalitzat entre la carretera de Sant Feliu i el carrer Josep Anselm Clavé. 
 
@@ -1226,7 +1188,6 @@ La modelització de la inundació als pous de la xarxa d’aigües residuals mos
 
 <!-- pàgina 44 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 34: Estat d’inundació dels pous i estat de càrrega de les canonades en temps sec** 
@@ -1243,7 +1204,6 @@ La velocitat de l’aigua que circula per les canonades en temps sec tendeix a f
 
 <!-- pàgina 45 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 35: Velocitat de circulació de l’aigua per les canonades en temps sec** 
@@ -1264,7 +1224,6 @@ La simulació per aquest escenari no mostra variacions respecte de l’escenari 
 
 <!-- pàgina 46 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### _7.3.2 Capacitat de les canonades_ 
 
@@ -1294,7 +1253,6 @@ El tram anterior al pou, el t354, a l’inici de l’episodi de pluja ja està a
 
 <!-- pàgina 47 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 d’aquest tram es considera raonable, el problema radica en la manca de capacitat de la secció hidràulica, que és de 400mm de diàmetre. 
 
@@ -1314,7 +1272,6 @@ El tram de xarxa on s’emplacen els pous a l’inici està al 25% de capacitat.
 
 <!-- pàgina 48 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Si analitzem el tram on s’emplaça aquest pou podrem observar que el conformen col·lectors del mateix diàmetre però amb pendents molt dispars que, en la majoria de casos, no s’ajusten a la rasant del carrer. Aigües avall del pou p089, el col·lector t412 té una pendent superior a la del terreny, mentre que el t415 s’adequa força a la rasant existent en superfície. Contràriament, el col·lector t414 redueix considerablement el pendent, sent inferior al de la vialiat. Aigües amunt el tram t413 té, novament, un pendent superior a la rasant viària. Aquest engranatge de pendents acaba incidint sobre el flux de les aigües i, malgrat que inicialment tots els col·lectors es troben al 25% de la seva capacitat, durant l’episodi de pluja les aigües s’acaben acumulant en el tram de menys pendent, que arriba al 100% de la seva capacitat. En conse qüència, el pou emplaçat immediatament aigües amunt acaba desbordant. Quan això es produeix la resta de col·lectors estan al 50% de la capacitat, fet que indica que el problema radica en la disminució de pendent que experimenta el tram t414. Aquest fet, en conjunció amb les característiques de la resta de trams, on degut al pendent la velocitat del flux no és gens menyspreable, acaba col·lapsant la capacitat hidràulica del col·lector. 
 
@@ -1329,7 +1286,6 @@ El pou p099 s’insereix en un tram de xarxa que segueix la rasant en superfíci
 
 <!-- pàgina 49 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 produeix una acumulació de les aigües al llarg de tot l’episodi de pluja que acaba colmatant la capacitat del tram t590 quan el col·lector d’aigües amunt es troba al 50% de la seva capacitat, aproximadament. En conseqüència, el pou p099 acaba desbordant. La problemàtica d’aquest punt radica en la capacitat hidràulica del tram t590, donat que aquest arriba al 100% de la seva capacitat molt abans que el tram d’aigües amunt hagi aportat suficient cabal per poder-lo col·lapsar. 
 
@@ -1344,7 +1300,6 @@ Els trams de xarxa aigües avall del pou p208 arriben pràcticament al 100% de l
 
 <!-- pàgina 50 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 40: Perfil longitudinal p208** 
@@ -1357,7 +1312,6 @@ Inicialment, el tram aigües avall del pou p217, el t327, es troba al 25% de cap
 
 <!-- pàgina 51 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 41: Perfil longitudinal p217** 
@@ -1370,7 +1324,6 @@ Aigües avall del pou p219, just en el node d’entroncament anomenat com e949, 
 
 <!-- pàgina 52 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 42: Perfil longitudinal p219 i p223** 
@@ -1383,7 +1336,6 @@ La problemàtica associada a aquest pou es deu a un error en el disseny dels col
 
 <!-- pàgina 53 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 43: Perfil longitudinal p231** 
@@ -1396,7 +1348,6 @@ La inundació i desbordament del pou p265 es deu a la manca de capacitat del tra
 
 <!-- pàgina 54 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 44: Perfil longitudinal p265** 
@@ -1409,7 +1360,6 @@ El pou p401 està inundat des de l’inici degut a que el tram anterior al pou, 
 
 <!-- pàgina 55 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 45: Perfil longitudinal p401** 
@@ -1420,7 +1370,6 @@ El pou p401 està inundat des de l’inici degut a que el tram anterior al pou, 
 
 <!-- pàgina 56 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 46: Perfil longitudinal p429** 
@@ -1433,7 +1382,6 @@ El pou p474 acaba desbordant en el punt que el col·lector aigües avall, el t39
 
 <!-- pàgina 57 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 47: Perfil longitudinal p474** 
@@ -1446,7 +1394,6 @@ Per manca de capacitat dels col·lectors aigües avall del pous p485 i p487, el 
 
 <!-- pàgina 58 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 48: Perfil longitudinal p485 i p487** 
@@ -1459,7 +1406,6 @@ El pou p495 s’emplaça en una zona on la rasant superficial del carrer té un 
 
 <!-- pàgina 59 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 49: Perfil longitudinal p495** 
@@ -1472,7 +1418,6 @@ A nivell de definició geomètrica, el tram de xarxa on s’emplaça el pou p503
 
 <!-- pàgina 60 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 50: Perfil longitudinal p503** 
@@ -1485,7 +1430,6 @@ El pou p547 s’emplaça en una zona de canvi de rasant; els trams anteriors i p
 
 <!-- pàgina 61 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 51: Perfil longitudinal p547** 
@@ -1498,7 +1442,6 @@ Per altra banda, la problemàtica del pou p570, tot i estar associada a una prob
 
 <!-- pàgina 62 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 52: Perfil longitudinal entre p572 i p566** 
@@ -1509,7 +1452,6 @@ Per altra banda, la problemàtica del pou p570, tot i estar associada a una prob
 
 <!-- pàgina 63 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 53: Perfil longitudinal entre p581 i p574** 
@@ -1520,7 +1462,6 @@ Per altra banda, la problemàtica del pou p570, tot i estar associada a una prob
 
 <!-- pàgina 64 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 54: Perfil longitudinal entre p511 i p540** 
@@ -1547,7 +1488,6 @@ Dels resultats extrets del model de simulació per un episodi de pluja T2 junt a
 
 <!-- pàgina 65 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 55: Estat de càrrega dels col·lectors de la xarxa amb pluja T2** 
@@ -1562,7 +1502,6 @@ L’entrada d’aigua de pluja a la xarxa fa que la velocitat de circulació aug
 
 <!-- pàgina 66 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - Les canonades on es donin velocitats superiors als 3 m/s haurien de ser substituïdes amb tubs de materials que resisteixin bé l’abrasió. 
 
@@ -1579,7 +1518,6 @@ Si observem el flux o cabal d’aigua màxima que porta cadascun dels trams al l
 
 <!-- pàgina 67 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 d’aigua transportada. S’hi pot observar també els diferents abocaments per tal de conèixer-ne l’ordre de magnitud: 
 
@@ -1594,7 +1532,6 @@ La modelització de la xarxa per un període de retorn T2 permet quantificar l�
 
 <!-- pàgina 68 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 denota la importància dels sobreeixidors situats al final de l’Av. Ildefons Cerdà i al passatge perpendicular a Josep Pujol: 
 
@@ -1659,7 +1596,6 @@ Paral·lelament, es quantifica també l’aigua que s’aboca directament a les 
 
 <!-- pàgina 69 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 **7.5 Diagnosi de la modelització. Escenari 2.2: Pluja amb període de retorn T10** La sol·licitació hidràulica prevista en aquest escenari afegeix a la dotació residual punta un hietograma sintètic calculat a partir de les dades disponibles i per a un període de retorn T10. La sol·licitació hidràulica és força important i algunes parts de la xarxa podrien veure’s afectades per manca de capacitat hidràulica. El desbordament de pous i nodes concrets, així com la manca d’elements de captació d’escorrentia superficial pot induir la circulació d’aigua en superfície, fenomen que cal estudiar en deteniment. 
 
@@ -1681,7 +1617,6 @@ El desbordament d’aquest pou es produeix per una manca de capacitat del col·l
 
 <!-- pàgina 70 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 58: Perfil longitudinal entre p167 i p013** 
@@ -1694,7 +1629,6 @@ Els pous p009, p015, p018, p021 i p024 estan emplaçat en un tram de xarxa amb u
 
 <!-- pàgina 71 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 59: Perfil longitudinal entre p171 i p024** 
@@ -1707,7 +1641,6 @@ El tram aigües avall del pou p051, el t060, malgrat tenir un diàmetre elevat (
 
 <!-- pàgina 72 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 60: Perfil longitudinal entre p049 i p052** 
@@ -1720,7 +1653,6 @@ Els trams on s’emplacen els pous p076, p077 i p079 (t347, t348, t349, t350 i t
 
 <!-- pàgina 73 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 61: Perfil longitudinal entre p081 i p076** 
@@ -1737,7 +1669,6 @@ Figura 62: Perfil longitudinal p082<br><!-- End of picture text -->
 
 <!-- pàgina 74 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - Pou p088 i p090 
 
@@ -1754,7 +1685,6 @@ La problemàtica associada al desbordament del pou p110 és la combinació de do
 
 <!-- pàgina 75 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 64: Perfil longitudinal p071 i p107** 
@@ -1770,7 +1700,6 @@ El problema del pou p120 és que el tram emplaçat aigües avall del mateix, el 
 
 <!-- pàgina 76 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **`-`** Pou p148 
 
@@ -1787,7 +1716,6 @@ El tram emplaçat aigües avall del pou p174, el t303, és un dels punts de desg
 
 <!-- pàgina 77 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 67: Perfil longitudinal entre els pous  p173 i p175** 
@@ -1800,7 +1728,6 @@ El pou p193 és un punt de confluència de diferents trams de la xarxa de claveg
 
 <!-- pàgina 78 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 68: Perfil longitudinal entre els pousp384 i p217** 
@@ -1813,7 +1740,6 @@ La problemàtica del pou p222 està relacionada amb els problemes de capacitat d
 
 <!-- pàgina 79 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 69: Perfil longitudinal entre els pous p294 i p223** 
@@ -1829,7 +1755,6 @@ La problemàtica d’aquest pou radica en que el tram emplaçat aigües avall de
 
 <!-- pàgina 80 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **`-`** Pou p282 
 
@@ -1846,7 +1771,6 @@ Els pous p291 i p293 s’emplacen en un tram de xarxa amb un pendent elevat i am
 
 <!-- pàgina 81 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 72: Perfil longitudinal entre els pous p189 i p285** 
@@ -1859,7 +1783,6 @@ Els pous p305 i p309 s’emplacen en un tram de xarxa amb un pendent força elev
 
 <!-- pàgina 82 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 73: Perfil longitudinal entre els pous p309 i p308** 
@@ -1875,7 +1798,6 @@ El pou p348 és el punt de confluència de dos col·lectors de la xarxa de clave
 
 <!-- pàgina 83 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - Pou p412 
 
@@ -1892,7 +1814,6 @@ Els trams situats aigües avall dels pous p419 i p420, el t196 i el t197, inicia
 
 <!-- pàgina 84 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 76: Perfil longitudinal entre els pous p419 i p422** 
@@ -1908,7 +1829,6 @@ La problemàtica associada a aquests pous es deu a una manca de capacitat dels c
 
 <!-- pàgina 85 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 **`-`** Pou p497 i p506 
 
@@ -1927,7 +1847,6 @@ El pou p511 és un punt de la xarxa on hi conflueixen tres col·lectors, de mane
 
 <!-- pàgina 86 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 79: Perfil longitudinal entre els pous p239 i p511** 
@@ -1940,7 +1859,6 @@ El pou p523 està emplaçat en un tram de xarxa amb un pendent força elevat i u
 
 <!-- pàgina 87 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 80: Perfil longitudinal entre els pous p583 i p523** 
@@ -1956,7 +1874,6 @@ Aigües amunt del pou, el tram t804 té un pendent força elevat i una secció l
 
 <!-- pàgina 88 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - Pou p561 
 
@@ -1973,7 +1890,6 @@ La problemàtica d’aquest pou està associada a la problemàtica del pou p570.
 
 <!-- pàgina 89 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 83: Perfil longitudinal pou p569** 
@@ -2000,7 +1916,6 @@ Dels resultats extrets del model de simulació per un episodi de pluja T10 junt 
 
 <!-- pàgina 90 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 84: Estat de càrrega dels col·lectors de la xarxa amb pluja T10** 
@@ -2015,7 +1930,6 @@ L’entrada d’aigua de pluja a la xarxa fa que la velocitat de circulació aug
 
 <!-- pàgina 91 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - Les canonades on es donin velocitats superiors als 3 m/s haurien de ser substituïdes amb tubs de materials que resisteixin bé l’abrasió. 
 
@@ -2032,7 +1946,6 @@ Si observem el flux o cabal d’aigua màxima que porta cadascun dels trams al l
 
 <!-- pàgina 92 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 d’aigua transportada. S’hi pot observar també els diferents abocaments per tal de conèixer-ne l’ordre de magnitud: 
 
@@ -2047,7 +1960,6 @@ En la modelització amb període de retorn T10 comencen a aparèixer determinats
 
 <!-- pàgina 93 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 En tots dos caso però, seria necessari incrementar la capacitat de la xarxa de captació per reduir la quantitat d’aigua que escola. Minimitzant d’aquesta forma el risc causat als vianants. 
 
@@ -2107,7 +2019,6 @@ Els trams on es detecta perillositat en mig de la trama urbana i que poden causa
 
 <!-- pàgina 94 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 87: Carrers amb manca d’elements de captació superficial amb episodi de pluja T10** 
@@ -2135,7 +2046,6 @@ La modelització de la xarxa per un període de retorn T10 permet quantificar l�
 
 <!-- pàgina 95 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 |D147|Col·lectorsituat al finaldelcamíde SantPau.|9,99|
 |---|---|---|
@@ -2199,7 +2109,6 @@ En resum, els cabals obtinguts per als diferents torrents han estat (en m3/s):
 
 <!-- pàgina 96 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Modelitzant la xarxa de clavegueram per una pluja de retorn de T10, i fent un anàlisi de sensibilitat amb el cabal de les rieres (incrementant gradualment el cabal assignat per veure la capacitat de desguàs), s’obté les següents consideracions: 
 
@@ -2211,7 +2120,6 @@ Modelitzant la xarxa de clavegueram per una pluja de retorn de T10, i fent un an
 
 <!-- pàgina 97 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **8 PROPOSTES D’ACTUACIÓ** 
 
@@ -2269,7 +2177,6 @@ D’aquests documents esmentats podríem recomanar que continguessin indicacions
 
 <!-- pàgina 98 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - Caldrà establir llistats de substàncies i materials tòxics i perillosos. 
 
@@ -2292,7 +2199,6 @@ L’obra civil consistiria en una càmera de formigó armat de 3.00x3.00m i una 
 
 <!-- pàgina 99 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 **Figura 88: Emplaçament de l’abocament del Barri de sant Antoni** 
 
@@ -2313,7 +2219,6 @@ Aproximadament l’actuació es preveu que pugui afectar a uns 15 m de longitud.
 
 <!-- pàgina 100 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Al llarg del torrent de la Cira s’han trobat dos tapes de pous obertes, degut a que en algun moment, segurament en època de pluja els col·lectors que passen pel torrent de la Cira han entrat en càrrega i han forçat l’obertura d’aquestes tapes, actuant com a sobreeixidors abocant aigües al torrent. 
 
@@ -2371,7 +2276,6 @@ Els trams de col·lectors detectats en aquesta situació són:
 
 <!-- pàgina 101 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - Lateral de la carretera de Centelles a Sant Feliu de Codines (tram Collsuspina i el Passatge de les Escoles) 
 
@@ -2467,7 +2371,6 @@ Els trams de col·lectors detectats en aquesta situació són:
 
 <!-- pàgina 102 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - Carrer dels Curtidors (tram Centelles – Cerdà) 
 
@@ -2549,7 +2452,6 @@ Els trams de col·lectors detectats en aquesta situació són:
 
 <!-- pàgina 103 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - Carrer del Centre 
 
@@ -2615,7 +2517,6 @@ _P.7._ _<u>Tram de col·lector a la Ronda coromines en mal estat entre els pous 
 
 <!-- pàgina 104 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 El tram de col·lector t634 de la Ronda Coromines entre els pous p524 i p526 està en mal estat. Presenta trencaments a la paret del col·lector, generant residus i runes que impedeixen el flux adequat de l’aigua 
 
@@ -2651,7 +2552,6 @@ El diàmetre. s’hauria d’incrementar a DN 300 PEAD, es tracta de 59 m de lon
 
 <!-- pàgina 105 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - _P.12._ _<u>Tram de col·lector al carrer Aiguafreda en molt estat entre els pous p479 i p478</u>_ 
 
@@ -2679,7 +2579,6 @@ El tram de col·lector de pluvials al carrer Buenos Aires entre els pous p091 i 
 
 <!-- pàgina 106 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### _P.15._ _<u>Substitució de col·lector existent de residuals al carrer Can Minguet i carrer de Buenos Aires entre els pous p092 i p087</u>_ 
 
@@ -2705,7 +2604,6 @@ Seria necessari la reconstrucció d’uns 460 m de col·lector, substituint els 
 
 <!-- pàgina 107 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 El pou p217 desborda pel període de retorn T2, degut a que el tram  t327 te una capacitat hidràulica inferior a la necessària. Es tracta d’un problema de capacitat hidràulica de la secció del col·lector t327. 
 
@@ -2733,7 +2631,6 @@ Seria necessari la reconstrucció del tram t786, d’uns 9 m de col·lector, sub
 
 <!-- pàgina 108 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - _P.22._ _<u>Substitució de col·lector existent unitari al carrer Torres i Bages entre el carrer Fortià Solà i l’Av. De les escoles, entre el pou p402 i el sobreeixidor ep002</u>_ 
 
@@ -2761,7 +2658,6 @@ El pou p495 desborda pel període de retorn T2, degut a la manca de capacitat hi
 
 <!-- pàgina 109 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Per evitar el desbordament s’haurien de substituir els trams de col·lector entre el pou p504 i el pou p489, posant un col·lector de diàmetre 400 mm en PEAD La longitud total d’aquests trams és de 138 m. S’haurà d’intervenir en els pous p504 p497, p495 i p489. 
 
@@ -2791,7 +2687,6 @@ Per millorar la capacitat hidràulica de tot el tram s’hauria de substituir el
 
 <!-- pàgina 110 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 pous p566, p568, p569, p570 i p571, aquest últim s’utilitzaria per fer la connexió amb rels col·lectors aigües avall. 
 
@@ -2829,7 +2724,6 @@ D’aquesta forma, per tal que la xarxa funcioni adequadament davant les pluges 
 
 <!-- pàgina 111 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 _P.32._ _<u>Substitució de col·lector existent d’aigües pluvials a l’Av. Molí de Llavina entre els pous  p008  i p007</u>_ 
 
@@ -2861,7 +2755,6 @@ Els pous p076, p077 i p079, situats al Camí de la Llavina, desborden per la plu
 
 <!-- pàgina 112 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 p076 és inferior (500 mm) al dels col·lectors aigües amunt (1.000 mm). Aquest fet suposa una disminució de la capacitat hidràulica que genera el desbordament del pou. 
 
@@ -2889,7 +2782,6 @@ Per tant s’haurien de substituir els trams de col·lector existents (t107, t10
 
 <!-- pàgina 113 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### _P.39._ _<u>Substitució de col·lector existent de d’aigües unitàries  a la Travessia de Catalunya entre el pou p148 i el node de connexió en alta n004</u>_ 
 
@@ -2919,7 +2811,6 @@ Per tant s’hauria de substituir el tram de col·lector existent (t301) per un 
 
 <!-- pàgina 114 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - _P.43._ _<u>Substitució de col·lector existent de d’aigües unitàries  al carrer Ildefons Cerdà entre el pou p250 i el pou sobreeixidor p251 i del col·lector d’aigües residuals entre el pou p251 i el punt de connexió en alta e020</u>_ 
 
@@ -2947,7 +2838,6 @@ Per tant s’haurien de substituir els trams de col·lector existents (t274, t27
 
 <!-- pàgina 115 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### _P.46._ _<u>Substitució de col·lector existent de d’aigües unitàries  a l’Av. Pere Bornils, carrer de Moià, carrer de Puisagardi, entre el pou p306 i el pou p155</u>_ 
 
@@ -2975,7 +2865,6 @@ Els pous p419 i p420 desborden amb la pluja de període de retorn T10, degut a l
 
 <!-- pàgina 116 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Per tant s’haurien de substituir els trams de col·lector existents (t197, t196 i t728) per un nou col·lector de diàmetre 700 mm i de PEAD. Es tracta d’un tram d’uns 230 m amb la intervenció en els pous p420 i p419, i la construcció d’un pou nou a l’entroncament e006, la construcció d’un pou de registre nou al mig del tram t728, i a la connexió amb el torrent de la Cira(e115). 
 
@@ -3001,7 +2890,6 @@ Per tant s’hauria de substituir el tram de col·lector existent t701 per un no
 
 <!-- pàgina 117 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - _P.53._ _<u>Substitució de col·lector existent de d’aigües pluvials  a l’Av. De les escoles, entre el pou p544 i el punt d’abocament n171</u>_ 
 
@@ -3019,7 +2907,6 @@ Per tant s’haurien de substituir els trams de col·lector existents (t490, t49
 
 <!-- pàgina 118 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 **Figura 90: Plànol de propostes d’actuació localitzades de la xarxa** 
 
@@ -3027,7 +2914,6 @@ Per tant s’haurien de substituir els trams de col·lector existents (t490, t49
 
 <!-- pàgina 119 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **9 VALIDACIÓ DE LES ACTUACIONS PROPOSADES** 
 
@@ -3042,7 +2928,6 @@ Per tant s’haurien de substituir els trams de col·lector existents (t490, t49
 
 <!-- pàgina 120 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 **Figura 92: Estat d’inundació i càrrega de la xarxa proposada amb pluja T10.** 
@@ -3061,7 +2946,6 @@ Les conclusions que se n’extreu són les següents:
 
 <!-- pàgina 121 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **10 PREVISIÓ DE FUTURS DESENVOLUPAMENTS URBANÍSTICS** 
 
@@ -3076,7 +2960,6 @@ Amb aquests sectors, el present pla director avalua els requeriments de la xarxa
 
 <!-- pàgina 122 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 |**CODI**|**Habitatges**|**Tipus**|**M2 Totals**|**Edificabilitat**<br>**Bruta**|**M2 Sostre**|**M2**<br>**Equipaments**|
 |---|---|---|---|---|---|---|
@@ -3096,7 +2979,6 @@ Les característiques intrínseques de la topografia local i en relació als cur
 
 <!-- pàgina 123 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Per tant, per evitar disfuncions en la situació futura, convindria que els promotors dels nous sectors s’asseguressin d’evitar la circulació d’aigües pluvials per la xarxa de clavegueram, havent de procedir a conduir-les cap als cursos fluvials més propers. D’aquesta forma, els col·lectors existents podran donar sortida a l’increment de cabal de les aigües residuals sense problema. 
 
@@ -3106,7 +2988,6 @@ En aquest sentit, un altre aspecte a tenir present és que per motius estructura
 
 <!-- pàgina 124 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **11 VALORACIONS ECONÒMIQUES** 
 
@@ -3140,7 +3021,6 @@ Les tapes d’aquest sobreeixidors s’haurien de reposar, col·locant un mecani
 
 <!-- pàgina 125 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Per altre costat s’hauria de tractar el problema que fa que les canonades entrin  en càrrega, augmentant el diàmetre del tub o construint els sobreeixidors necessaris per evitar que entri en càrrega. 
 
@@ -3204,7 +3084,6 @@ Els trams de col·lectors detectats en aquesta situació són:
 
 <!-- pàgina 126 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - Passatge de Collsuspina 
 
@@ -3304,7 +3183,6 @@ Els trams de col·lectors detectats en aquesta situació són:
 
 <!-- pàgina 127 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - Carrer de les Violetes 
 
@@ -3392,7 +3270,6 @@ _V.5._ _<u>Arranjament de pous en mal estat</u>_
 
 <!-- pàgina 128 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Existeixen 2 pous que es troben en mal estat de conservació i que s’haurien d’arranjar. Aquests pous són: 
 
@@ -3456,7 +3333,6 @@ Amb la inspecció amb càmera s’han trobat en mal estat els col·lectors segü
 
 <!-- pàgina 129 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **El cost ascendeix a 24.792,85€** 
 
@@ -3492,7 +3368,6 @@ Per millorar la situació del tram s’ha de modificar el diàmetre existent de 
 
 <!-- pàgina 130 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Això implica la reconstrucció de 55 m de col·lector nou de 400 mm de diàmetre en PEAD entre els pous p481 i p097, la modificació en els pous p841 i p097, y la construcció de pous nos per substituir els pous p098 i p099 
 
@@ -3528,7 +3403,6 @@ Per millorar la situació del tram s’ha de substituir el diàmetre de 800mm de
 
 <!-- pàgina 131 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Per millorar la situació del tram s’ha de substituir el diàmetre de 150 mm de PVC per un diàmetre 400mm en PEAD (9 m). S’haurà d’intervenir en el pou p266 i construir de nou el pou p265 a una fondària superior per reduir el pendent actual del 9%. 
 
@@ -3562,7 +3436,6 @@ Per millorar la situació del tram s’haurien de substituir els trams de col·l
 
 <!-- pàgina 132 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### _V.21. Substitució de col·lector existent d’aigües residuals al carrer Can_ _<u>Minguet, entre el pou p489  i el pou p092</u>_ 
 
@@ -3598,7 +3471,6 @@ Per millorar la situació del tram serà necessari intervenir en el pou p574, re
 
 <!-- pàgina 133 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - Substituir els 30 primers metres d’ovoide existent a partir del p573 per un col·lector de diàmetre 400 mm i PEAD amb un pendent del 3% 
 
@@ -3640,7 +3512,6 @@ Això suposa canviar els pou existents p021, p018, p015, p012 i p009 per pous de
 
 <!-- pàgina 134 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Per millorar la situació del tram s’haurà d’augmentar la pendent entre els pous p051 i p048, per fer-ho s’ha de substituir el pou entremig, el p050, rebaixant la seva llosa i mantenir un pendent uniforme entre els pous p051 i p048. 
 
@@ -3676,7 +3547,6 @@ Per millorar la situació del tram s’haurien de substituir els trams de col·l
 
 <!-- pàgina 135 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### _V.34. Substitució de col·lector existent d’aigües unitàries  a la Travessia de_ _<u>Catalunya entre el pou p148 i el node de connexió en alta n004</u>_ 
 
@@ -3714,7 +3584,6 @@ Per millorar la situació del tram s’hauria:
 
 <!-- pàgina 136 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **El cost ascendeix a 17.802,64€** 
 
@@ -3748,7 +3617,6 @@ Per millorar la situació del tram s’hauria de substituir el tram de col·lect
 
 <!-- pàgina 137 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Per millorar la situació del tram s’hauria de substituir el tram de col·lector existent (t722) per un nou col·lector de diàmetre 400 mm i de PEAD. Es tracta d’un tram d’uns 33 m amb la intervenció en els pous p412 i p411 
 
@@ -3788,7 +3656,6 @@ Per millorar la situació del tram s’hauria de substituir el tram de col·lect
 
 <!-- pàgina 138 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Per millorar la situació del tram s’hauria de substituir el tram de col·lector existent t805 per un nou col·lector de diàmetre 500 mm i de PEAD. Es tracta d’un tram d’uns 40 m amb la intervenció en el pou p544. 
 
@@ -3816,7 +3683,6 @@ A continuació es mostra una taula resum dels costos de les diferents actuacions
 
 <!-- pàgina 139 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ||**VALORACIÓ ECONÒMICA. TAULA REU**|**M D'ACTUACIO**|**NS(PEM)**||
 |---|---|---|---|---|
@@ -3870,7 +3736,6 @@ A continuació es mostra una taula resum dels costos de les diferents actuacions
 
 <!-- pàgina 140 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 |P36|Subs. col∙lector camí de Llavina p082‐abocame|8.372,84|
 |---|---|---|
@@ -3913,7 +3778,6 @@ A continuació es mostra una taula resum dels costos de les diferents actuacions
 
 <!-- pàgina 141 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **ANNEX 3** 
 
@@ -3933,7 +3797,6 @@ A continuació es mostra una taula resum dels costos de les diferents actuacions
 
 <!-- pàgina 142 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **INFORME D’INSPECCIÓ AMB CÀMERA DE TRAMS DE CLAVEGUERAM DE CENTELLES** 
 
@@ -3991,7 +3854,6 @@ L’equip d’inspecció amb càmera de televisió s’ha realitzat amb una eemp
 
 <!-- pàgina 143 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **4. Conclusions principals de la inspecció** 
 
@@ -4027,7 +3889,6 @@ S’hauria de canviar aquest tram per un col·lector de 400 mm de diàmetre en P
 
 <!-- pàgina 144 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 _P.5._ _<u>Tram de col·lector al carrer del Serrat presenta canvi de material i diàmetre entre l’entroncament n158 i el pou p441</u>_ 
 

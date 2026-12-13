@@ -84,7 +84,6 @@ C/ Rvd. Ramon Costa,1 17172 Les Planes d'Hostoles Tel. 972 44 80 06 Fax 972 44 8
 
 <!-- pàgina 2 -->
 
-Ajuntament de
 
 les Planes d'Hostoles
 Vall d'Hostoles
@@ -113,9 +112,7 @@ C/ Rvd. Ramon Costa,1. 17172 Les Planes d'Hostoles Tel. 972 44 80 06 Fax 972 44 
 
 X
 
-Ajuntament de
 
-les Planes d'Hostoles
 
 Vall d'Hostoles
 
@@ -220,9 +217,7 @@ CIF-P1714200A vvvvvvlesplanes.cat ajuntamentQlesplanes
 <!-- pàgina 4 -->
 
 II
-Ajuntament de
 
-les Planes d'Hostoles
 Vall d'Hostoles
 
 La Garrotxa

@@ -48,7 +48,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 h) Exercir la direcció superior de tot el personal, acordar-ne el nomenament i les sancions, inclosa la separació del servei dels funcionaris de la corporació i l’acomiadament del personal laboral, i donar-ne compte al ple, en aquests dos últims casos, en la primera sessió que faci. Aquesta atribució s’entén sense perjudici del que disposen els articles 99. 1 i 3 d’aquesta Llei. 
 
@@ -80,7 +79,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **EL PLE (Article 22 Llei 7/1985, de 2 d’abril, reguladora de les bases del règim local)** 
 
@@ -118,7 +116,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 ñ) L’aprovació dels projectes d’obres i serveis quan sigui competent per contractar-los o concedir-los, i quan encara no estiguin previstos als pressupostos. 
 
@@ -146,7 +143,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **DELEGACIONS EFECTUADES** 
 

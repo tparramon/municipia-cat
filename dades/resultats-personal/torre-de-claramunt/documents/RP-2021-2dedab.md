@@ -68,9 +68,7 @@ https://www.gencat.cat/dogc
 
 2/6 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8433 - 14.6.2021 
 
 CVE-DOGC-A-21158044-2021 
 
@@ -124,19 +122,14 @@ g) Acreditar el coneixement de les dues llengües oficials a Catalunya. En el ca
 
 de la llengua castellana o equivalent. En cas que no es pugui acreditar documentalment per part d'alguna persona aspirant, l'òrgan de selecció acordarà la celebració d'una prova específica de caràcter obligatori i eliminatori. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/6 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8433 - 14.6.2021 
 
 CVE-DOGC-A-21158044-2021 
 
@@ -180,19 +173,14 @@ Finalitzat el termini de presentació de sol·licituds l'Alcaldia, en el termini
 
 Sempre que sigui possible es regirà pel que disposa l'art. 60 de Reial Decret Legislatiu 5/2015, de 30 d'octubre, pel qual s'aprova el Text refós de la Llei de l'Estatut Bàsic de l'Empleat Públic, pel que fa a la constitució del 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/6 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8433 - 14.6.2021 
 
 CVE-DOGC-A-21158044-2021 
 
@@ -238,19 +226,14 @@ b) Per titulació superior relacionada amb les tasques pròpies del lloc a cobri
 
 - Per cicles formatius de grau superior relacionats amb el lloc de treball o superior: 0.75 punts 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/6 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8433 - 14.6.2021 
 
 CVE-DOGC-A-21158044-2021 
 
@@ -302,19 +285,14 @@ Finalitzada la qualificació dels aspirants i un cop establerta la puntuació fi
 
 - 4.2 Desenvolupament amb els companys 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 6 -->
 
 6/6 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8433 - 14.6.2021 
 
 CVE-DOGC-A-21158044-2021 
 
@@ -338,8 +316,5 @@ Secretari
 
 (21.158.044) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc

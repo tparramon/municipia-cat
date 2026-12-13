@@ -104,7 +104,6 @@ f. La superfície dels monts poblats amb espècies de creixement lent reglament�
 
 g. Els terrenys ocupats per les línies de ferrocarril i els edificis enclavats en els mateixos, que estiguin dedicats a estacions, magatzems o a qualsevol altre servei indispensable per a l’explotació d’aquelles línies. No estan exempts, els establiments d’hostaleria, espectacles, comerços i d’esbarjo, les cases destinades a habitatge de treballadors, les oficines de direcció i les instal·lacions fabrils. 
 
-Ordenances fiscals 2024 |  Pàgina 2 de 63
 
 <!-- pàgina 3 -->
 
@@ -159,7 +158,6 @@ La base imposable d’aquest impost es correspon amb el valor cadastral dels bé
 
 1. El període impositiu és l’any natural. 
 
-Ordenances fiscals 2024 |  Pàgina 3 de 63
 
 <!-- pàgina 4 -->
 
@@ -202,7 +200,6 @@ Les liquidacions de venciment singular han de ser satisfetes en els períodes fi
 
 4. La interposició del recurs de reposició davant l’Ajuntament no suspèn l’acció administrativa per al cobrament, excepte que en el termini previst per a interposar el recurs, l’interessat 
 
-Ordenances fiscals 2024 |  Pàgina 4 de 63
 
 <!-- pàgina 5 -->
 
@@ -229,7 +226,6 @@ Si la gestió i recaptació del tribut han estat delegades, les normes previstes
 
 Aquesta Ordenança fiscal entrarà en vigor amb la publicació integra del seu text en el Butlletí Oficial de la Província i, si s’escau, les seves modificacions seran aplicables a partir del dia 1 de gener de l’exercici següent. El seu període de vigència es mantindrà fins que s’esdevingui la seva modificació o la seva derogació expressa. 
 
-Ordenances fiscals 2024 |  Pàgina 5 de 63
 
 <!-- pàgina 6 -->
 
@@ -280,7 +276,6 @@ f. Els autobusos urbans adscrits al servei de transport públic en règim de con
 
 g. Els tractors, els remolcs, els semiremolcs i la maquinària previstos de la cartilla d’inspecció agrícola. 
 
-Ordenances fiscals 2024 |  Pàgina 6 de 63
 
 <!-- pàgina 7 -->
 
@@ -342,7 +337,6 @@ Són subjectes passius d’aquest impost les persones físiques o jurídiques i 
 |**CAMIONS**||
 
 
-Ordenances fiscals 2024 |  Pàgina 7 de 63
 
 <!-- pàgina 8 -->
 
@@ -395,7 +389,6 @@ e) Les màquines autopropulsades que puguin circular per les vies públiques sen
 
 La gestió, la liquidació, la inspecció, la recaptació i la revisió dels actes dictats en via de gestió tributària, correspon a l’Ajuntament del domicili que consti en el permís de circulació del vehicle. 
 
-Ordenances fiscals 2024 |  Pàgina 8 de 63
 
 <!-- pàgina 9 -->
 
@@ -438,7 +431,6 @@ b. Baixa definitiva o temporal del vehicle: El període impositiu de l’exercic
 
 En cas de baixa temporal per lliurament a una casa de compravenda, per a la seva posterior transmissió, la baixa tindrà efecte a partir de l’exercici següent i per tant no procedirà el prorrateig trimestral. 
 
-Ordenances fiscals 2024 |  Pàgina 9 de 63
 
 <!-- pàgina 10 -->
 
@@ -457,7 +449,6 @@ Si la gestió i recaptació del tribut han estat delegades, les normes previstes
 
 Aquesta Ordenança fiscal entrarà en vigor amb la publicació integra del seu text en el Butlletí Oficial de la Província i les seves modificacions seran aplicables a partir del dia 1 de gener de l’exercici següent. El seu període de vigència es mantindrà fins que s’esdevingui la seva modificació o la seva derogació expressa. 
 
-Ordenances fiscals 2024 |  Pàgina 10 de 63
 
 <!-- pàgina 11 -->
 
@@ -519,7 +510,6 @@ Als materials d’autoliquidació es procedirà com segueix:
 |4.Paret de tanca de solars i finques d’1,80 metres d’alçada:<br>a)Massissa (alçada 1,80 m)|126,60|
 
 
-Ordenances fiscals 2024 |  Pàgina 11 de 63
 
 <!-- pàgina 12 -->
 
@@ -576,7 +566,6 @@ Quan es concedeixi la llicència preceptiva es practicarà una autoliquidació a
 
 ## **Article 9. Comprovació** 
 
-Ordenances fiscals 2024 |  Pàgina 12 de 63
 
 <!-- pàgina 13 -->
 
@@ -609,7 +598,6 @@ Si la gestió i recaptació del tribut han estat delegades, les normes previstes
 
 Aquesta Ordenança fiscal entrarà en vigor amb la publicació integra del seu text en el Butlletí Oficial de la Província i les seves modificacions seran aplicables a partir del dia 1 de gener de l’exercici següent. El seu període de vigència es mantindrà fins que s’esdevingui la seva modificació o la seva derogació expressa. 
 
-Ordenances fiscals 2024 |  Pàgina 13 de 63
 
 <!-- pàgina 14 -->
 
@@ -662,7 +650,6 @@ No estan subjectes a aquest Impost: 1. Les aportacions de béns i drets realitza
 
 13. Les aportacions o transmissions de béns mobles realitzades entre els citats fons d'actius bancaris (FAB) durant el període de temps de manteniment de l'exposició del Fons de Reestructuració Ordenada Bancària (FROB) als Fons, previst en l'apartat 10 de la disposició addicional desena de la Llei 9/2012, de 14 de novembre, de reestructuració i resolució d'entitats de crèdit. 
 
-Ordenances fiscals 2024 |  Pàgina 14 de 63
 
 <!-- pàgina 15 -->
 
@@ -709,7 +696,6 @@ Respecte al concepte d'unitat familiar, s'estarà a allò que es disposa a la Ll
 
 4. També estan exempts d’aquest impost els corresponents increments de valor quan l’obligació de satisfer-lo recaigui sobre les persones o entitats següents: 
 
-Ordenances fiscals 2024 |  Pàgina 15 de 63
 
 <!-- pàgina 16 -->
 
@@ -750,7 +736,6 @@ No obstant això, quan el valor sigui conseqüència d’una Ponència de valors
 
 Quan el terreny, encara que sigui de naturalesa urbana en el moment de la meritació de l’impost o estigui integrat en un bé immoble de característiques especials, no tingui fixat valor cadastral en aquell moment, o, si en tingués, no concordi amb el de la finca realment transmesa, a conseqüència d’aquelles alteracions que per les seves característiques no es reflecteixin en el Cadastre o en el padró de l’Impost sobre Béns 
 
-Ordenances fiscals 2024 |  Pàgina 16 de 63
 
 <!-- pàgina 17 -->
 
@@ -795,7 +780,6 @@ Aquesta reducció no serà d’aplicació als supòsits en els quals els valors 
 
 Període de generació Coeficient Inferior a 1 any (màxim 0,14) 1 any (màxim 0,13) 2 anys (màxim 0,15) 3 anys (màxim 0,14) 4 anys (màxim 0,16) 5 anys (màxim 0,17) 6 anys (màxim 0,16) 7 anys (màxim 0,12) 8 anys (màxim 0,16) 9 anys (màxim 0,15) 10 anys (màxim 0,08) 11 anys (màxim 0,08) 12 anys (màxim 0,08) 13 anys (màxim 0,08) 14 anys (màxim 0,09) 15 anys (màxim 0,09) 16 anys (màxim 0,10) 17 anys ( màxim 0,13) 18 anys ( màxim 0,26) 19 anys ( màxim 0,23) 
 
-Ordenances fiscals 2024 |  Pàgina 17 de 63
 
 <!-- pàgina 18 -->
 
@@ -846,7 +830,6 @@ e) En el supòsits de no subjecció, tret que per llei es disposi una altra cosa
 
 3. Tant l’autoliquidació com, si escau, la declaració, s’han de formalitzar segons el model que l’Ajuntament ha determinat, on s’hi contindran els elements de la relació tributària imprescindibles per practicar o comprovar la liquidació corresponent. 
 
-Ordenances fiscals 2024 |  Pàgina 18 de 63
 
 <!-- pàgina 19 -->
 
@@ -901,7 +884,6 @@ b) Presentació telemàtica d'autoliquidacions, declaracions, comunicacions i al
 
 1. Si l’ingrés o la presentació de la declaració o de l'autoliquidació  s’efectuen un cop transcorregut el termini previst a l'article 11.7 d'aquesta Ordenança, sense requeriment previ de l'Ajuntament, s'aplicaran els recàrrecs següents: 
 
-Ordenances fiscals 2024 |  Pàgina 19 de 63
 
 <!-- pàgina 20 -->
 
@@ -944,7 +926,6 @@ Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodue
 
 **Disposició final** 
 
-Ordenances fiscals 2024 |  Pàgina 20 de 63
 
 <!-- pàgina 21 -->
 
@@ -953,7 +934,6 @@ Ordenances fiscals 2024 |  Pàgina 20 de 63
 
 Aquesta Ordenança aprovada pel Ple en sessió celebrada el 7-02-2022 començarà a regir quan s’aprovi definitivament i continuarà vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats restaran vigents. 
 
-Ordenances fiscals 2024 |  Pàgina 21 de 63
 
 <!-- pàgina 22 -->
 
@@ -1004,7 +984,6 @@ La bonificació s’aplicarà d’acord amb les condicions previstes a l’artic
 
 ## **Article 6. Quota tributària i període impositiu** 
 
-Ordenances fiscals 2024 |  Pàgina 22 de 63
 
 <!-- pàgina 23 -->
 
@@ -1045,7 +1024,6 @@ Si la gestió i recaptació del tribut han estat delegades, les normes previstes
 
 ## **Disposició final.** 
 
-Ordenances fiscals 2024 |  Pàgina 23 de 63
 
 <!-- pàgina 24 -->
 
@@ -1054,7 +1032,6 @@ Ordenances fiscals 2024 |  Pàgina 23 de 63
 
 Aquesta Ordenança fiscal entrarà en vigor amb la publicació integra del seu text en el Butlletí Oficial de la Província i les seves modificacions seran aplicables a partir del dia 1 de gener de l’exercici següent. El seu període de vigència es mantindrà fins que s’esdevingui la seva modificació o la seva derogació expressa. 
 
-Ordenances fiscals 2024 |  Pàgina 24 de 63
 
 <!-- pàgina 25 -->
 
@@ -1119,7 +1096,6 @@ i) Per la construcció d’estacions depuradores d’aigües residuals i col·le
 
 j) Pel desmunt, terraplenament i construcció de murs de contenció. 
 
-Ordenances fiscals 2024 |  Pàgina 25 de 63
 
 <!-- pàgina 26 -->
 
@@ -1172,7 +1148,6 @@ En cas d’insuficiència de dades o de situació dubtosa, es liquidaran les con
 
 a) El cost real dels treballs pericials, de redacció de projecte i de direcció d’obres, plans i programes tècnics. 
 
-Ordenances fiscals 2024 |  Pàgina 26 de 63
 
 <!-- pàgina 27 -->
 
@@ -1211,7 +1186,6 @@ b) Si es tracta de l’establiment i millora del servei d’extinció d’incend
 
 c) En el cas de les obres a què es refereix l’article 4.l) d’aquesta ordenança general, l’import total de la contribució especial es distribuirà entre les companyies o empreses que les hagin d’utilitzar en raó a l’espai reservat a cada una o en proporció a la seva secció total, encara que no les usin immediatament. 
 
-Ordenances fiscals 2024 |  Pàgina 27 de 63
 
 <!-- pàgina 28 -->
 
@@ -1242,7 +1216,6 @@ Ordenances fiscals 2024 |  Pàgina 27 de 63
 
 14. Si els pagaments realitzats com a bestreta els haguessin efectuat persones que no tenen la condició de subjectes passius en la data de l’acreditament del tribut o bé excedissin de la quota individual definitiva que els correspongui, l’Ajuntament practicarà d’ofici la devolució corresponent, llevat que l’interessat manifesti la seva conformitat amb l’imputació a la quota de contribucions especials de l’import ingressat com a bestreta. En tot cas, serà objecte de devolució l’import ingressat com a bestreta que excedeixi de la quota definitiva. 
 
-Ordenances fiscals 2024 |  Pàgina 28 de 63
 
 <!-- pàgina 29 -->
 
@@ -1293,7 +1266,6 @@ La gestió, la liquidació, la inspecció i la recaptació de les contribucions 
 
 ## **Article 17.** 
 
-Ordenances fiscals 2024 |  Pàgina 29 de 63
 
 <!-- pàgina 30 -->
 
@@ -1318,7 +1290,6 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a le
 
 Aquesta Ordenança fiscal entrarà en vigor amb la publicació integra del seu text en el Butlletí Oficial de la Província i les seves modificacions seran aplicables a partir del dia 1 de gener de l’exercici següent. El seu període de vigència es mantindrà fins que s’esdevingui la seva modificació o la seva derogació expressa. 
 
-Ordenances fiscals 2024 |  Pàgina 30 de 63
 
 <!-- pàgina 31 -->
 
@@ -1377,7 +1348,6 @@ La tarifa a que es refereix l’article anterior, s’estructura en els epígraf
 
 <u>10€</u> 
 
-Ordenances fiscals 2024 |  Pàgina 31 de 63
 
 <!-- pàgina 32 -->
 
@@ -1431,7 +1401,6 @@ En tot allò relatiu a la qualificació d’infraccions tributàries i de les sa
 
 Aquesta Ordenança fiscal entrarà en vigor amb la publicació integra del seu text en el Butlletí Oficial de la Província i les seves modificacions seran aplicables a partir del dia 1 de gener de l’exercici següent. El seu període de vigència es mantindrà fins que s’esdevingui la seva modificació o la seva derogació expressa. 
 
-Ordenances fiscals 2024 |  Pàgina 32 de 63
 
 <!-- pàgina 33 -->
 
@@ -1512,7 +1481,6 @@ Regiran les següents tarifes:
 
 - f. Pla parcial amb projecte d’urbanització: 900 € 
 
-Ordenances fiscals 2024 |  Pàgina 33 de 63
 
 <!-- pàgina 34 -->
 
@@ -1563,7 +1531,6 @@ Les infraccions a aquesta Ordenança tant pel que respecta a llur qualificació 
 
 Aquesta Ordenança fiscal entrarà en vigor amb la publicació integra del seu text en el Butlletí Oficial de la Província i les seves modificacions seran aplicables a partir del dia 1 de gener de l’exercici següent. El seu període de vigència es mantindrà fins que s’esdevingui la seva modificació o la seva derogació expressa. 
 
-Ordenances fiscals 2024 |  Pàgina 34 de 63
 
 <!-- pàgina 35 -->
 
@@ -1610,7 +1577,6 @@ Quan una persona física o jurídica sigui titular de diversos locals separats, 
 
 A aquests efectes, es consideren locals separats: 
 
-Ordenances fiscals 2024 |  Pàgina 35 de 63
 
 <!-- pàgina 36 -->
 
@@ -1671,7 +1637,6 @@ La visita tècnica de comprovació de l’activitat comportarà l’aplicació d
 
 Els canvis d’activitat en un mateix local tributaran com si es tractés d’una primera obertura. 22. La introducció de noves activitats a un mateix local tributaran el 50% de la corresponent a la primera obertura (actualitzada). La quota es calcularà en el moment de sol·licitar-ho. 
 
-Ordenances fiscals 2024 |  Pàgina 36 de 63
 
 <!-- pàgina 37 -->
 
@@ -1722,7 +1687,6 @@ Les persones interessades en l’obtenció de la llicència d’obertura present
 
 Es consideraran caducades les llicències si després de concedides transcorren més de 3 mesos sense haver-se produït l’obertura del local, o si, després d’obert, es tanqués de nou per un període superior a sis mesos consecutius. 
 
-Ordenances fiscals 2024 |  Pàgina 37 de 63
 
 <!-- pàgina 38 -->
 
@@ -1745,7 +1709,6 @@ En tot allò relatiu a la qualificació d’infraccions tributàries i a les san
 
 Aquesta Ordenança fiscal entrarà en vigor amb la publicació integra del seu text en el Butlletí Oficial de la Província i serà aplicable a partir del dia 1 de gener de 2013. El seu període de vigència es mantindrà fins que s’esdevingui la seva modificació o la seva derogació expressa. 
 
-Ordenances fiscals 2024 |  Pàgina 38 de 63
 
 <!-- pàgina 39 -->
 
@@ -1799,7 +1762,6 @@ En ús de les facultats concedides pels articles 133.2 i 142 de la Constitució 
 
 1. La taxa s’acredita i neix l’obligació de contribuir des del moment en què s’iniciï la realització del servei, que hom entendrà iniciat, atesa la seva naturalesa de recepció obligatòria, quan el 
 
-Ordenances fiscals 2024 |  Pàgina 39 de 63
 
 <!-- pàgina 40 -->
 
@@ -1830,7 +1792,6 @@ En tot allò relatiu a la qualificació d’infraccions tributàries i de les sa
 
 Aquesta Ordenança fiscal entrarà en vigor amb la publicació integra del seu text en el Butlletí Oficial de la Província i les seves modificacions seran aplicables a partir del dia 1 de gener de l’exercici següent. El seu període de vigència es mantindrà fins que s’esdevingui la seva modificació o la seva derogació expressa. 
 
-Ordenances fiscals 2024 |  Pàgina 40 de 63
 
 <!-- pàgina 41 -->
 
@@ -1895,7 +1856,6 @@ La taxa s’acredita i neix l’obligació de contribuir quan s’iniciï la rea
 
 1. Els subjectes passius sol·licitaran la prestació dels serveis de què es tracti. La sol·licitud de permís per a la construcció de mausoleus i panteons s’acompanyarà del projecte i la memòria corresponents, autoritzats per un facultatiu competent. 
 
-Ordenances fiscals 2024 |  Pàgina 41 de 63
 
 <!-- pàgina 42 -->
 
@@ -1912,7 +1872,6 @@ En tot allò relatiu a la qualificació d’infraccions tributàries i de les sa
 
 Aquesta Ordenança fiscal entrarà en vigor amb la publicació integra del seu text en el Butlletí Oficial de la Província i les seves modificacions seran aplicables a partir del dia 1 de gener de l’exercici següent. El seu període de vigència es mantindrà fins que s’esdevingui la seva modificació o la seva derogació expressa. 
 
-Ordenances fiscals 2024 |  Pàgina 42 de 63
 
 <!-- pàgina 43 -->
 
@@ -1978,7 +1937,6 @@ No s’aplicaran exempcions, bonificacions ni reduccions per a la determinació 
 
 A aquests imports s’afegirà l’IVA vigent corresponent. 
 
-Ordenances fiscals 2024 |  Pàgina 43 de 63
 
 <!-- pàgina 44 -->
 
@@ -2029,7 +1987,6 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a la
 
 ## **Article 11. Delegació.** 
 
-Ordenances fiscals 2024 |  Pàgina 44 de 63
 
 <!-- pàgina 45 -->
 
@@ -2046,7 +2003,6 @@ Els preceptes d’aquesta Ordenança fiscal que, per raons sistemàtiques reprod
 
 Aquesta Ordenança fiscal entrarà en vigor amb la publicació integra del seu text en el Butlletí Oficial de la Província i les seves modificacions seran aplicables a partir del dia 1 de gener de l’exercici següent. El seu període de vigència es mantindrà fins que s’esdevingui la seva modificació o la seva derogació expressa. 
 
-Ordenances fiscals 2024 |  Pàgina 45 de 63
 
 <!-- pàgina 46 -->
 
@@ -2105,7 +2061,6 @@ b) Des que té lloc la presa efectiva a la xarxa de clavegueres municipal. L’a
 
 2. Els serveis d’evacuació d’excretes, d’aigües pluvials, negres o residuals i de llur depuració, són de caràcter obligatori per a totes les finques del municipi que tinguin façana als carrers, places o vies públiques on hi hagi clavegueram, sempre que la distància entre la xarxa i la 
 
-Ordenances fiscals 2024 |  Pàgina 46 de 63
 
 <!-- pàgina 47 -->
 
@@ -2126,7 +2081,6 @@ Una vegada concedida la llicència de presa a la xarxa, la inclusió en el cens 
 
 Aquesta Ordenança fiscal entrarà en vigor amb la publicació integra del seu text en el Butlletí Oficial de la Província i les seves modificacions seran aplicables a partir del dia 1 de gener de l’exercici següent. El seu període de vigència es mantindrà fins que s’esdevingui la seva modificació o la seva derogació expressa. 
 
-Ordenances fiscals 2024 |  Pàgina 47 de 63
 
 <!-- pàgina 48 -->
 
@@ -2181,7 +2135,6 @@ Quan per causes que no són imputables al pagament obligat de la taxa, el dret a
 
 Per al pagament de la taxa, l’Ajuntament pot establir períodes de venciment, mitjançant el reglament del mateix servei o per acords de caràcter general. 
 
-Ordenances fiscals 2024 |  Pàgina 48 de 63
 
 <!-- pàgina 49 -->
 
@@ -2226,7 +2179,6 @@ Les taxes establertes pels diferents conceptes i/o activitats i les tarifes corr
 
 ## **Article 15. Meritament** 
 
-Ordenances fiscals 2024 |  Pàgina 49 de 63
 
 <!-- pàgina 50 -->
 
@@ -2275,7 +2227,6 @@ Estaran exempts de pagament de la taxa els que ocupin la via pública en el que 
 
 ## **Disposició final** 
 
-Ordenances fiscals 2024 |  Pàgina 50 de 63
 
 <!-- pàgina 51 -->
 
@@ -2284,7 +2235,6 @@ Ordenances fiscals 2024 |  Pàgina 50 de 63
 
 Aquesta Ordenança fiscal entrarà en vigor amb la publicació integra del seu text en el Butlletí Oficial de la Província i serà aplicable a partir del dia 1 de gener de 2013. El seu període de vigència es mantindrà fins que s’esdevingui la seva modificació o la seva derogació expresses. 
 
-Ordenances fiscals 2024 |  Pàgina 51 de 63
 
 <!-- pàgina 52 -->
 
@@ -2341,7 +2291,6 @@ c) La capacitat en les naus industrials, per cada 50 m2 es computarà 2 places d
 
 **<u>Euros</u>** 
 
-Ordenances fiscals 2024 |  Pàgina 52 de 63
 
 <!-- pàgina 53 -->
 
@@ -2398,7 +2347,6 @@ L’alcalde o regidor delegat del servei podrà subscriure un conveni, quan per 
 
 **<u>EUROS</u>** 
 
-Ordenances fiscals 2024 |  Pàgina 53 de 63
 
 <!-- pàgina 54 -->
 
@@ -2410,7 +2358,6 @@ Ordenances fiscals 2024 |  Pàgina 53 de 63
 |*Bonificacions: En cas que els dos contraents siguin empadronats a<br>Ogassa, amb una antiguitat mínima de sis mesos, s’aplicarà una<br>bonificació de la taxa del 100%. En cas que un dels contraents sigui<br>empadronat a Ogassa, amb una antiguitat mínima de sis mesos,<br>s’aplicarà una bonificació de la taxa del 50%<br>**G). TAXA PEL MANTENIMENT DEL REPETIDOR DE TELEVISIÓ**<br>Preu per habitatge<br>21,61 €/any||
 
 
-Ordenances fiscals 2024 |  Pàgina 54 de 63
 
 <!-- pàgina 55 -->
 
@@ -2459,7 +2406,6 @@ Els funcionaris municipals encarregats del cobrament a les oficines corresponent
 
 Aquesta Ordenança fiscal començarà a regir l’endemà de la publicació del seu text íntegre al BOP de Girona i serà d’aplicació a partir del dia 1 de gener de 2013, i continuarà vigent mentre no s’acordi la seva modificació o derogació. 
 
-Ordenances fiscals 2024 |  Pàgina 55 de 63
 
 <!-- pàgina 56 -->
 
@@ -2525,7 +2471,6 @@ No es concedirà cap exempció ni bonificació en el pagament de la taxa
 
 ## **Article 7. Acreditament** 
 
-Ordenances fiscals 2024 |  Pàgina 56 de 63
 
 <!-- pàgina 57 -->
 
@@ -2550,7 +2495,6 @@ En tot allò relatiu a la qualificació d’infraccions tributàries i a les san
 
 Aquesta Ordenança fiscal començarà a regir l’endemà de la publicació del seu text íntegre al BOP de Girona i serà d’aplicació a partir del dia 1 de gener de 2013, i continuarà vigent mentre no s’acordi la seva modificació o derogació. 
 
-Ordenances fiscals 2024 |  Pàgina 57 de 63
 
 <!-- pàgina 58 -->
 
@@ -2611,7 +2555,6 @@ El període de vacunació antiràbica obligatòria finalitzarà cada any el dia 
 
 ## **Article 11. Infraccions i sancions** 
 
-Ordenances fiscals 2024 |  Pàgina 58 de 63
 
 <!-- pàgina 59 -->
 
@@ -2626,7 +2569,6 @@ b)Així mateix, l’alcaldia podrà sancionar amb una multa als propietaris de g
 
 Aquesta Ordenança fiscal començarà a regir l’endemà de la publicació del seu text íntegre al BOP de Girona i serà d’aplicació a partir del dia 1 de gener de 2013, i continuarà vigent mentre no s’acordi la seva modificació o derogació. 
 
-Ordenances fiscals 2024 |  Pàgina 59 de 63
 
 <!-- pàgina 60 -->
 
@@ -2681,7 +2623,6 @@ Si hom no ho hagués establert explícitament, en cas que es tracti de prestaci�
 
 1. Quan es tracti de l’ús privatiu de béns de domini públic (entenent com a ús privatiu el que està constituït per l’ocupació directa o immediata d’una porció de domini públic, de manera que se’n limiti o se n’exclogui la utilització per part dels altres interessats) de caràcter continuat o d’un ús que comporti la transformació o la modificació del domini públic, el preu públic ha d’ésser objecte de concessió. Les concessions s’adjudiquen partint del preu de tarifa, 
 
-Ordenances fiscals 2024 |  Pàgina 60 de 63
 
 <!-- pàgina 61 -->
 
@@ -2726,7 +2667,6 @@ Llevat que expressament s’indiqui el contrari, les tarifes de les taxes no com
 
 Els preus públics establerts pels diferents conceptes i/o activitats i les tarifes corresponents, figuren a l’Annex unit a aquesta Ordenança. 
 
-Ordenances fiscals 2024 |  Pàgina 61 de 63
 
 <!-- pàgina 62 -->
 
@@ -2781,7 +2721,6 @@ f) Ensenyament en els nivells d’educació pre-escolar i educació general bàs
 
 Aquesta Ordenança fiscal començarà a regir l’endemà de la publicació del seu text íntegre al BOP de Girona i serà d’aplicació a partir del dia 1 de gener de 2013, i continuarà vigent mentre no s’acordi la seva modificació o derogació. 
 
-Ordenances fiscals 2024 |  Pàgina 62 de 63
 
 <!-- pàgina 63 -->
 
@@ -2831,5 +2770,4 @@ Albert Solà Serra. Alcalde
 
 Ogassa, desembre de 2023 
 
-Ordenances fiscals 2024 |  Pàgina 63 de 63
 

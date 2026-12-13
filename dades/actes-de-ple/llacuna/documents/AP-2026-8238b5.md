@@ -52,7 +52,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 # **ANTECEDENTS DE FET** 
 
@@ -78,7 +77,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 Catalunya, atribueixen la competència per l’aprovació del Pressupost General de la Corporació al Ple. 
 
@@ -112,7 +110,6 @@ Base 30  -Procediment negociat
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 - Subministraments: 15.000,00 € IVA apart 
 
@@ -156,7 +153,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 d’IRPF que hagin de practicar-se no s’han de tenir en compte a l’hora de determinar el cost i tramitar la despesa. 
 
@@ -196,7 +192,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 d’autoritzar-se la proposta, aquesta urgència s’haurà de justificar degudament. 
 
@@ -236,7 +231,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 No es podran efectuar contractes menors de consultoria i assistència amb persones AJUNTAMENT DE LA LLACUNA físiques de manera reiterada, que puguin donar lloc a una relació laboral encoberta. 
 
@@ -290,7 +284,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 preveu el la LCSP 9/2017. 
 
@@ -346,7 +339,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 b) Oferta de contracte menor i declaració responsable del contractista sobre la seva solvència tècnica i econòmica, així com de la seva capacitació de contractar amb el sector públic. c) Número d’operació de retenció de crèdit (RC) i Aprovació de la depesa (“AD”) 
 
@@ -370,7 +362,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 contractes que es tractin de despeses reiteratives. 
 
@@ -400,7 +391,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 **Primer.-** Aprovar inicialment el Pressupost general per a l’exercici de 2026 de l’Ajuntament de La Llacuna   que, resumit per capítols, és el següent: 
 
@@ -449,7 +439,6 @@ www.ajuntamentlallacuna.cat
 **<mark>1.369.977,04 €</mark>** 
 
 
-AJUNTAMENT DE LA LLACUNA 
 
 **Segon.-** Aprovar la plantilla de personal que es detalla al Pressupost. 
 
@@ -483,7 +472,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 El Sr. Sebastià Jódar pregunta si, quan es necessita maquinària, també hi intervé l'empresa. 
 
@@ -521,7 +509,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 El Sr. Alcalde posa la proposta a votació i s’aprova amb 4 vots a favor del grup de Compromís amb la Llacuna i 2 vots en contra del grup Acció per La Llacuna. 
 
@@ -547,7 +534,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 15 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 d’agost, de règim jurídic i de procediment de les administracions públiques de Catalunya, s’estableix que la realització d’activitats de caràcter material, tècnic o de serveis de la competència dels òrgans, els organismes o les entitats públiques, pot ser encarregada a altres òrgans, organismes o entitats públiques de la mateixa administració o d’una altra de diferent per raons d’eficàcia o quan no es tinguin els mitjans tècnics per a dur-la a terme i, també, que l’encàrrec s’ha de formalitzar tenint en compte una sèrie de determinacions que s’hi estableixen, elements aquests que es donen en l’objecte i els objectius del present conveni. 
 
@@ -573,7 +559,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 16 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 l’Ajuntament de la Llacuna per a la promoció comarcal mitjançant la figura d’un tècnic/a compartit/da, el text del qual s’adjunta com annex. **Tercer.-** Facultar l’Alcalde perquè, en nom i representació de l’Ajuntament de la Llacuna, subscrigui el conveni de referència i quants documents siguin necessaris per a la seva efectivitat. 
 
@@ -597,7 +582,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 17 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 # **MANIFESTEN** 
 
@@ -629,7 +613,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 18 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 El present encàrrec té per objecte regular els termes de l'encàrrec de gestió entre el Consell Comarcal de l'Anoia i l’Ajuntament de La Llacuna per a la prestació de les següents activitats materials/tècniques: 
 
@@ -673,7 +656,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 19 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 - Complir i fer complir els terminis i les actuacions a desenvolupar en el marc de l’anualitat per la que se sol·licita el suport del tècnic/a compartit/da. 
 
@@ -705,7 +687,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 20 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 bimensuals d’acord amb el cost del conveni. El pagament serà a 30 dies de la data de presentació de la liquidació. 
 
@@ -749,7 +730,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 21 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 Si l’Ajuntament decideix prescindir dels serveis de tècnic compartit abans de la finalització de la data acordada, sense que incorri una de les causes d’extinció recollides en l’acord vuitè, haurà de fer el pagament de tot el servei contractat si la finalització és dins del segon trimestre de l’any o només de la meitat, si la finalització és dins del primer semestre. 
 
@@ -767,7 +747,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 22 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 Són també d'aplicació la Llei 7/1985, de 2 d'abril, reguladora de les Bases del Règim Local; el Decret legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text refós de la Llei municipal i de règim local de Catalunya; el Decret Legislatiu 4/2003, de 4 de novembre, pel qual s'aprova el Text Refós de la Llei d'organització comarcal de Catalunya; la Llei 39/2015, d'1 d'octubre, del procediment administratiu comú de les administracions públiques; art. 303 i s. Decret 179/1995, de 13 de juny, pel qual s'aprova el Reglament d'obres, activitats i serveis dels ens locals; i qualsevol altra que sigui d'aplicació. 
 
@@ -795,7 +774,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 23 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 centena d’euro. 
 
@@ -823,7 +801,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 24 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 descriptives d’actuacions i inversions, així com un mapa de l’àmbit territorial del municipi. L’esmentat programa conté, de forma prioritzada, el concepte de l’actuació amb el codi de localització, l’amidament, el cost unitari i el cost total d’inversió. 
 
@@ -849,7 +826,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 25 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 però que va quedar aturat, comprometent-se a donar una resposta més concreta en el proper Ple. 
 
@@ -881,7 +857,6 @@ Vist el que disposa:
 
 <!-- pàgina 26 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 públiques de Catalunya. 
 
@@ -917,7 +892,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 27 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 li confereix l'article 12 dels mateixos Estatuts. 
 
@@ -941,7 +915,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 28 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 L'objecte del conveni és establir un marc de col·laboració entre el CPNL i l’Ajuntament de La Llacuna per promoure actuacions específiques per fomentar la llengua catalana a Catalunya mitjançant la realització d’un curs de català per a adults, que incrementi el coneixement i l'ús de la llengua entre la població en general, en el marc de la convocatòria de subvencions per a la realització de cursos de català per a adults per al període 2025-2026. 
 
@@ -963,7 +936,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 29 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 2025-2026. 
 
@@ -995,7 +967,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 30 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 - b) Avaluar el funcionament de la formació. 
 
@@ -1037,7 +1008,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 31 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 Del tractament de les dades personals, l’Ajuntament de La Llacuna en donarà prèviament la informació corresponent als interessats, amb el contingut que estableix la legislació referenciada de protecció de dades personals. 
 
@@ -1065,7 +1035,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 32 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 # **ANTECEDENTS** 
 
@@ -1099,7 +1068,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 33 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 **Quart.** Facultar l’Alcalde perquè signi l’addenda i tots aquells documents necessaris per a la seva execució. 
 
@@ -1125,7 +1093,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 34 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 II.- En data 19/02/2011, amb ocasió de la modificació del sistema de càlcul de costos es procedí a la renovació del conveni de recollida de residus fracció selectiva entre el CCA i aquesta corporació local. 
 
@@ -1147,7 +1114,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 35 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 IX.- En data 28/11/2023, mitjançant acord de Ple del Consell Comarcal, s’aprova la segona i última pròrroga possible al contracte, per una anualitat més, des de 01/04/2024 a 31/03/2025. A 05/12/2023 es notifica l’acord als interessats. 
 
@@ -1169,7 +1135,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 36 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 contracte de recollida de residus Porta a Porta que el CCA té pendent de licitar, atès que la licitació aprovada durant 2025 ha resultat deserta i es preveu tornar-lo a licitar de nou. En aquest sentit, l’Ajuntament de la Llacuna es troba en fases d’aprovar la modificació d’aquest conveni, a fi i efecte que el CCA pugui licitar de nou el contracte. Segons les previsions del Consell, la licitació d’aquest nou contracte de recollida Porta a Porta es preveu que sigui aprovada durant el mes de febrer. Així doncs, i atès que aquest nou servei no estarà en funcionament fins a mitjans de 2026, és evident la necessitat d’ampliar la continuïtat en la prestació del servei al municipi de la Llacuna més enllà del 31/03/2026, fins a l’adjudicació del nou contracte i inici del nou servei. 
 
@@ -1191,7 +1156,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 37 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 Comarcal de l'Anoia i que la proposta presentada comportava un cost significativament superior al que actualment assumeix l'Ajuntament. Afegeix que les ordenances ja estan aprovades i que una adhesió en aquest moment obligaria a assumir la diferència econòmica i, posteriorment, a incrementar notablement la taxa de residus per adaptarse a la normativa vigent. 
 
@@ -1231,7 +1195,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 38 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 |DEC_ALC_2026/28_NOMINA GENER_28012026|
 |---|
@@ -1281,7 +1244,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 39 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 |DEC_ALC_2026/67_APROVACIO US LOCAL DE DALT PISCINA|
 |---|
@@ -1329,7 +1291,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 40 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 |DEC_ALC_2026/106_APROVACIO US LOCAL CASAL GENT GRAN|
 |---|
@@ -1376,7 +1337,6 @@ Plaça Major, 1  08779 LA LLACUNA  Tel. 93 897 60 63  C.I.F. – P 0810300  E-Ma
 
 <!-- pàgina 41 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 |DEC_ALC_2026/141_APROVACIO US GIMNAS<br>DEC_ALC_2026/142_APROVACIO MATERIAL MUNICIPAL PER TORNEIG DE|
 |---|
@@ -1418,7 +1378,6 @@ EXPEDIENT: 2026_321_PLE ORDINARI NUMERO 2 DE DATA 29 D'ABRIL DE 2026 Plaça Majo
 
 <!-- pàgina 42 -->
 
-AJUNTAMENT DE LA LLACUNA 
 
 L'Alcalde agraeix les seves paraules. 
 

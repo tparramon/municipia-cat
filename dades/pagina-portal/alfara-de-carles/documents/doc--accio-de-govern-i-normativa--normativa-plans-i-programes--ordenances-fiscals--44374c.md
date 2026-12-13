@@ -50,7 +50,6 @@ En quart lloc, cal fer esment a la normativa aprovada pel Parlament de Catalunya
 
 D’aquesta forma, l’Ordenança estableix el règim jurídic bàsic de l’administració electrònica en l’Administració municipal i, sobre aquesta base, les disposicions contingudes en el règim transitori s’encarreguen de fixar els mecanismes per una implantació progressiva però eficient de l’administració electrònica. En aquest procés d’incorporació, es posaran en marxa els components i els mòduls comuns de l’administració electrònica, com són el registre, la seu electrònica, la notificació, l’arxiu, etcètera. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 3 -->
 
@@ -92,7 +91,6 @@ Article 12. Requisits d’identificació en l’accés dels ciutadans i les ciut
 
 Article 13. Requisits d’identificació i d’acreditació de la voluntat dels ciutadans i les ciutadanes en la presentació d’escrits 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 4 -->
 
@@ -118,7 +116,6 @@ Article 34. Factura electrònica
 
 **DISPOSICIONS TRANSITÒRIES DISPOSICIONS ADDICIONALS DISPOSICIONS FINALS** 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 5 -->
 
@@ -152,7 +149,6 @@ a. Els òrgans i unitats administratives de les diferents àrees i delegacions i
 
 1.Aquesta Ordenança s’aplicarà a les actuacions en què participi l’Administració municipal que es duguin a terme per mitjans electrònics, i concretament a les següents: 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 6 -->
 
@@ -192,7 +188,6 @@ h. Neutralitat tecnològica.
 
 - i. Interoperabilitat. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 7 -->
 
@@ -258,7 +253,6 @@ c. Dret a no haver de presentar documents que es trobin en poder de l’Administ
 
 d. Dret de gaudir de continguts electrònics de qualitat, accessibles, transparents i comprensibles. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 9 -->
 
@@ -292,7 +286,6 @@ d. Deure de custodiar aquells elements identificatius personals i intransferible
 
 e. Deure de respectar el dret a la privacitat, confidencialitat i seguretat i la resta dels drets en matèria de protecció de dades. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 10 -->
 
@@ -326,7 +319,6 @@ d. Principi de neutralitat tecnològica
 
 L’Administració municipal garantirà la realització de les actuacions regulades en aquesta Ordenança, amb independència dels instruments tecnològics utilitzats, de manera que siguin la mateixa evolució tecnològica i l’adopció de les tecnologies dins de la societat les que determinin la utilització dels mitjans tecnològics que, a cada moment, siguin més convenients. L’Administració municipal promourà l’ús del programari de codi obert en l’Administració electrònica. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 11 -->
 
@@ -360,7 +352,6 @@ L’Administració municipal durà a terme les accions necessàries per establir
 
 d. Principi d’intermodalitat de mitjans 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 12 -->
 
@@ -384,7 +375,6 @@ b. Principis d’accés i disponibilitat limitada
 
 L’Administració municipal haurà de facilitar l’accés de les restants administracions públiques a les dades de què disposi dels interessats i que estiguin en suport electrònic, tot especificant-ne les condicions, els protocols i els criteris funcionals o tècnics necessaris per accedir a les dades esmentades amb les màximes garanties de seguretat i integritat i limitant estrictament a les que les administracions públiques requereixin, en l’exercici de les seves funcions. L’accés a les dades esmentades estarà condicionat al fet que l’interessat hagi donat el seu consentiment o que una norma amb rang legal així ho prevegi. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 13 -->
 
@@ -420,7 +410,6 @@ e. Expedients sotmesos a informació pública.
 
 f. Altra informació d’interès general i/o legalment establerta. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 14 -->
 
@@ -446,7 +435,6 @@ Per tal de garantir que el dret de consulta és exercit pels ciutadans i les ciu
 
 - L’exigència formal de signatura, de l’escrit presentat pel ciutadà o la ciutadana, a la normativa de procediment administratiu general. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 15 -->
 
@@ -482,7 +470,6 @@ c. Les dades de localització, com ara l’adreça postal, el telèfon i el corr
 
 d. Altra informació d’interès general i/o legalment establerta. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 16 -->
 
@@ -520,7 +507,6 @@ i. Els impresos i formularis dels tràmits i procediments municipals.
 
 **1.** Els serveis a la seu electrònica estaran operatius 24 hores al dia, tots els dies de l’any. Quan per raons tècniques es prevegi que la seu electrònica, o alguns dels seus serveis, pot no estar operativa, s’haurà d’anunciar als usuaris i les usuàries amb la màxima antelació que sigui possible, tot indicant-hi els mitjans alternatius que estiguin disponibles. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 17 -->
 
@@ -544,7 +530,6 @@ Els ciutadans i ciutadanes podran escollir les aplicacions o sistemes per relaci
 
 Així mateix, respecte a la llengua de signes, la seu electrònica de l’Ajuntament compleix el disposat en la Llei 27/2007, de 23 d'octubre, per la qual es reconeixen les llengües de signes espanyoles i es regulen els mitjans de suport a la comunicació oral de les persones sordes, amb discapacitat auditiva i sordcegues. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 18 -->
 
@@ -574,7 +559,6 @@ Quan per raons tècniques es prevegi que el tauler d’edictes electrònic pot n
 
 1.L’Administració municipal garanteix en relació als tràmits i procediments la tramitació dels quals es faci per mitjans electrònics, l’exercici del dret a relacionar-s’hi per mitjans electrònics i la resta de drets previstos en l’article 5 d’aquesta Ordenança. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 19 -->
 
@@ -604,7 +588,6 @@ d. Intercanvi electrònic de dades en entorns tancats de comunicació.
 
 1. En les condicions establertes en aquesta Ordenança, els procediments administratius només es podran iniciar a instància de part a través de mitjans electrònics, mitjançant la presentació de sol·licitud al Registre electrònic regulat en aquesta Ordenança. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 20 -->
 
@@ -630,7 +613,6 @@ b. Mitjançant els certificats de signatura electrònica que incloguin la relaci
 
 c. Mitjançant la declaració de l’apoderament per part del representant i la posterior comprovació de la representació als registres de l’Administració municipal o d’altres administracions o entitats amb què l’Administració municipal hagi signat un conveni de col·laboració. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 21 -->
 
@@ -656,7 +638,6 @@ Quan el procediment ho permeti i es consideri convenient, l’Administració mun
 
 3. La comprovació de la informació continguda en aquestes declaracions es podrà efectuar als registres de l’Administració municipal o als d’altres administracions o entitats amb les quals l’Administració municipal tingui signat un conveni de col·laboració. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 22 -->
 
@@ -681,7 +662,6 @@ Tant en el cas de certificats electrònics i documents electrònics com en el de
 
 1. La compulsa electrònica de documents electrònics i en suport paper es farà a través d’un procediment de digitalització segur, que inclogui, en els termes de l’article 19 d’aquesta Ordenança, la signatura electrònica del personal al servei de l’Administració municipal que hagi realitzat la compulsa i que garanteixi l’autenticitat i la integritat de la còpia. Els documents compulsats electrònicament tindran la consideració de còpies autèntiques, als efectes del que preveu l’article 46 de la Llei 30/1992, de 26 de novembre, de règim jurídic de les administracions públiques i del procediment administratiu comú. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 23 -->
 
@@ -711,7 +691,6 @@ c) Poden tenir la consideració de documents originals o de còpia i han d'indic
 
 **4.** La remissió d’expedients es podrà substituir a tots els efectes per la posada a disposició de l’expedient electrònic, i la persona interessada té dret a obtenir-ne una còpia de conformitat amb les previsions d’aquesta Ordenança. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 24 -->
 
@@ -738,7 +717,6 @@ C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.
 
 5. La notificació s’entendrà practicada a tots els efectes legals en el moment que es produeixi l’accés al seu contingut a l’adreça electrònica. El sistema de notificació acredita la data i hora de posada a disposició de la notificació a l’adreça electrònica de la persona interessada i la data i hora d’accés al contingut de l’acte notificat per part del ciutadà o ciutadana, així com qualsevol causa tècnica que impossibiliti alguna de les circumstàncies anteriors. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 25 -->
 
@@ -766,7 +744,6 @@ En aquest cas, caldrà fer servir qualsevol altre mitjà admès per l’article 
 
 1.Es crea el Registre electrònic de l’Administració municipal, configurat tècnicament com un accés telemàtic al Registre General de l’Administració municipal. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 26 -->
 
@@ -790,7 +767,6 @@ La no emissió del rebut o, si s’escau, la recepció d’un missatge d’indic
 
 Els formats dels documents que s’admetran en el Registre Electrònic seran publicats a la seu electrònica corresponent, vetllant per la neutralitat tecnològica. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 27 -->
 
@@ -814,7 +790,6 @@ En el supòsit de documents emesos originàriament en paper, dels quals s'hagin 
 
 La preservació i l’accés als documents emmagatzemats en mitjans electrònics es regirà per les previsions d’aquesta Ordenança relatives a l’accés a la informació i pels principis i normes aplicables a la protecció de la confidencialitat i privacitat de dades. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 28 -->
 
@@ -846,7 +821,6 @@ Els tràmits i procediments accessibles en cada moment per via electrònica s’
 
 Els tràmits i procediments accessibles actualment per via electrònica, ja sigui a través del web municipal corresponent o a través d’altres canals telemàtics, s’hauran d’incloure al Catàleg previst a l’article 33 des del moment d’entrada en vigor d’aquesta Ordenança . 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 29 -->
 
@@ -880,7 +854,6 @@ Aquesta Ordenança no s’aplicarà als procediments iniciats amb anterioritat a
 
 1.L'arxiu electrònic de l’Administració municipal corresponent entrarà en funcionament quan s'aprovi la disposició que en reguli l’organització, i l’Administració municipal corresponent hagi posat en marxa els sistemes i les tecnologies corresponents. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 30 -->
 
@@ -908,7 +881,6 @@ Els mecanismes de representació previstos en aquesta Ordenança restaran public
 
 Els drets reconeguts als ciutadans i les ciutadanes en aquesta Ordenança seran plenament exigibles en el moment en què ho siguin els drets reconeguts a l'article 6 de la Llei 11/2007, de 22 de juny, d’accés electrònic dels ciutadans i les ciutadanes als serveis públics, en relació amb la totalitat dels tràmits i procediments de què sigui competent l'Administració municipal. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 31 -->
 
@@ -932,7 +904,6 @@ L’Ajuntament d’Alfara de Carles es compromet a adaptar la normativa municipa
 
 Aquesta Ordenança entrarà en vigor l’endemà de la seva publicació. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 32 -->
 
@@ -951,5 +922,4 @@ El registre auxiliar telemàtic associat a la Extranet de les Administracions Ca
 
 Les previsions del paràgraf anterior seran d’aplicació mentre no es puguin efectuar aquests assentaments directament en el registre general electrònic creat en l’article 29 d’aquesta ordenança. Quan això sigui possible aquest registre tindrà funcions de garantia de la disponibilitat de la prestació 24x7 dels serveis previstos, en cas de problemes tècnics que puguin afectar al registre general 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 

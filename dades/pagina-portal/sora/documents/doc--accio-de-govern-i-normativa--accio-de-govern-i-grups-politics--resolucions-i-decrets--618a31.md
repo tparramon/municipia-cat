@@ -83,7 +83,6 @@ IDENTIFICADORS
 
 Núm.: **2025/120** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -124,11 +123,9 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 **SIGNAT** 10/06/2025 20:29 
 
@@ -174,7 +171,6 @@ IDENTIFICADORS Núm.: **2025/120**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 SIGNATURES 
 
@@ -196,11 +192,9 @@ El document ha estat signat per :
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -258,7 +252,6 @@ D’acord amb la normativa de règim local, l’Ajuntament presta serveis públi
 |Arnau Bonell i López|C/Església Núm. 1,<br>Sora,08588|938 52 91 93|bonellla@sora.cat|
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 2
 
@@ -268,7 +261,6 @@ IDENTIFICADORS Núm.: **2025/120**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -342,7 +334,6 @@ AJUNTAMENT DE SORA
 
 - 6.11. AT EN L’ÀMBIT DE LA GESTIÓ DELS SISTEMES D’INFORMACIÓ I DE LA SEGURETAT 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 3
 
@@ -352,7 +343,6 @@ IDENTIFICADORS Núm.: **2025/120**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -407,11 +397,9 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -444,17 +432,14 @@ El document ha estat signat per :
 |**Base jurídica**|- Consentiment<br>de<br>l’interessat,<br>amb l’article 6.1.a) RGPD<br>- Execució d’un contracte en el<br>l’interessat<br>n’és<br>part, d’acord<br>l’article 6.1.b) RGPD<br>- Compliment d’una obligació legal,<br>amb l’article 6.1.c) RGPD|d’acord<br>qual<br>amb<br>d’acord|
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 5
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -527,17 +512,14 @@ AJUNTAMENT DE SORA
 
 - - Targeta sanitària - Geolocalització 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 6
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -573,11 +555,9 @@ El document ha estat signat per :
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT **SIGNAT** 10/06/2025 20:29 
 
@@ -600,17 +580,14 @@ AJUNTAMENT DE SORA
 
 baixa mèdica, accidents laborals, entre d’altres) - Dades relatives a la vida sexual o a l’orientació sexual (certificat del Delictes de Naturalesa Sexuals) - Dades biomètriques (empremta dactilar) - Entitats bancàries - Altres Administracions Públiques (Administració Tributària, Institut Nacional de la Seguretat Social, Servei Públic d’Ocupació Estatal, Departament d’Empresa i Ocupació, Consorci d’Inspecció de Treball i Seguretat Social de Catalunya, Consorci Administració Oberta de Catalunya) **Categories de destinataris de** - Jutjats i tribunals **comunicacions** - Altres participants en processos judicials - Mútues d’accidents de treball i malalties professionals col·laboradores amb la Seguretat Social - Representants sindicals - Usuaris del lloc web municipal, en relació a la publicitat activa de la Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública. - Tercers encarregats del tractament **Transferències internacionals** No es realitzen En relació a la confecció de la nòmina dels empleats de l’Ajuntament a efectes d’abonament de les contraprestacions econòmiques pel seu treball, d’acord amb l’article 24 del Reial Decret Legislatiu 8/2015, de 30 d’octubre, pel que s’aprova el text refós de la Llei general de la seguretat social i amb l’article 4 del Reial Decret 5/2000, de 4 d’agost, pel que s’aprova el text refós de la Llei sobre infraccions i sancions a l’ordre social, el termini de conservació serà de 4 anys **Termini previst de conservació** En relació a la gestió dels processos de selecció de personal, entrevistes i avaluacions de candidats, organització i informació sobre els resultats de la convocatòria, el termini de conservació serà fins la revocació del consentiment de la persona interessada, o bé, d’acord amb l’establert en l’article 72 de LOPDGDD i d’acord amb el Dictamen 2/2017, del Grup de Treball de l’article 29; “la informació dels candidats no es conservarà més <u>temps del necessari per complir amb les</u> 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 8
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT **SIGNAT** 10/06/2025 20:29 
 
@@ -644,17 +621,14 @@ En relació al desenvolupament de les accions de vigilància de la salut dels tr
 
 En relació a les baixes mèdiques s’eliminarà  un cop hagi transcorregut el període d’obligacions legals d’acord amb l’establert en el Reial Decret 625/2014, de 18 de juliol, pel qual es regulen determinats aspectes de la gestió i control <u>dels processos per incapacitat temporal en</u> 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 9
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT **SIGNAT** 10/06/2025 20:29 
 
@@ -688,17 +662,14 @@ En relació a la gestió dels permisos i llicències legalment previstos, a la g
 
 Les dades seran conservades durant el termini necessari per complir amb la finalitat per la qual van ser recollides i d’acord amb els terminis previstos a les taules d’avaluació  documental, aprovades <u>per la Comissió Nacional d’Accés,</u> 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 10
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT **SIGNAT** 10/06/2025 20:29 
 
@@ -735,7 +706,6 @@ Avaluació i Tria Documental o en la normativa de procediment administratiu i d�
 |**Finalitats del tractament**|- Actes d’òrgans col·legiats i decrets<br>- Gravacions de les sessions del ple<br>- Procediments administratius<br>- Expedients d’obres<br>- Expedients d’activitats<br>- Tràmits d’urbanisme<br>- Expedients de mobilitat urbana<br>- Procediments judicials<br>- Expedients de responsabilitat patrimonial<br>- Gestió d’exercicis de drets|
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 11
 
@@ -745,7 +715,6 @@ IDENTIFICADORS Núm.: **2025/120**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -781,11 +750,9 @@ El document ha estat signat per :
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -812,17 +779,14 @@ En relació a la constància de l’entrada i sortida de documents, identificaci
 
 **6.4. AT EN L’ÀMBIT DE LA GESTIÓ ECONÒMICA I CONTRACTACIÓ** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 13
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -861,11 +825,9 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -894,11 +856,9 @@ sindicatura de comptes) - Usuaris del lloc web municipal, en relació a la publi
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -938,11 +898,9 @@ control de la disponibilitat i integritat de les dades.
 
 <!-- pàgina 20 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -982,7 +940,6 @@ El document ha estat signat per :
 |---|---|
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 17
 
@@ -992,7 +949,6 @@ IDENTIFICADORS Núm.: **2025/120**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -1019,17 +975,14 @@ El document ha estat signat per :
 |**Finalitats del tractament**|Registre de cens d’animals de companyia:<br>-<br>Registre d’animals domèstics i dels seus<br>propietaris. Altes,<br>baixes i modificacions.<br>-<br>Control d’animals de companyia<br>-<br>Seguiment d’infraccions relacionades.<br>-<br>Consultes referents al cens d’animals<br>domèstics<br>Registre d’animals perillosos:<br>-<br>Registre<br>dels<br>animals<br>considerats<br>potencialment perillosos<br>-<br>Control de les incidències i renovació de<br>les llicències<br>-<br>Actualització<br>del<br>registre d’animals<br>potencialment perillosos.<br>Registre d’entitats:<br>-<br>Gestió del Registre d’Entitats Municipals<br>-<br>Gestionar, formar i informar a les<br>entitats que tenen la seu social al<br>municipi<br>-<br>Realització d'inscripció de les entitats<br>al Registre Municipal d'entitats<br>-<br>Comunicacions<br>d'informació<br>rellevant per a les entitats a les<br>persones de contacte<br>Registre d’entrada i sortida<br>-<br>Gestió, control i garantia de la<br>constància de l’entrada i sortida de<br>documents<br>que<br>tinguin<br>com<br>a<br>destinatari o expedeixi l’ens local.<br>-<br>Gestionar la relació ciutadana amb la<br>tramitació administrativa.<br>-<br>Atorgament<br>o<br>revocació<br>del<br>consentiment<br>per<br>a<br>rebre<br>notificacions electròniques, així com<br>la representació.<br>-<br>Fer constar els assentaments al Registre<br>General.<br>-<br>Registre d'entrades i sortides de<br>documentació<br>i<br>correspondència<br>generada i rebuda en l'exercici de les<br>competències municipals.<br>-<br>Identificació de les persones remitents o|
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 18
 
 <!-- pàgina 22 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -1082,7 +1035,6 @@ El document ha estat signat per :
 |-<br>-|Dades relatives a antecedents penals<br>Infraccions administratives|
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 19
 
@@ -1092,7 +1044,6 @@ IDENTIFICADORS Núm.: **2025/120**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -1125,7 +1076,6 @@ El document ha estat signat per :
 |**Base jurídica**|Consentiment de la persona interessada,<br>d’acord amb l’article 6.1.a) RGPD<br>- Execució d’una relació contractual en què<br>la persona interessa és part, d’acord<br>amb l’article 6.1.b) RGPD<br>- Compliment d’una obligació legal, d’acord<br>amb l’article 6.1.c) RGPD<br>- Compliment d’una missió d’interès públic<br>o en exercici de poders públics, d’acord<br>amb l’article 6.1.e) RGPD|
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 20
 
@@ -1135,7 +1085,6 @@ IDENTIFICADORS Núm.: **2025/120**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -1195,7 +1144,6 @@ IDENTIFICADORS Núm.: **2025/120**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -1233,17 +1181,14 @@ El document ha estat signat per :
 |**Finalitats del tractament**|- Control d’accessos<br>- Registre  d’imatges  per  seguretat  de<br>les  persones, instal·lacions, control de<br>trànsitibénsmunicipals|
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 22
 
 <!-- pàgina 26 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT **SIGNAT** 10/06/2025 20:29 
 
@@ -1280,11 +1225,9 @@ El document ha estat signat per :
 
 <!-- pàgina 27 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT **SIGNAT** 10/06/2025 20:29 
 
@@ -1328,7 +1271,6 @@ IDENTIFICADORS Núm.: **2025/120**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -1357,7 +1299,6 @@ El document ha estat signat per :
 |**Termini previst de conservació**|Les dades seran conservades durant el termini<br>necessari per complir amb la finalitat per la<br>qual van ser recollides i d’acord amb els<br>terminis previstos a les taules d’avaluació<br>documental,<br>aprovades<br>per<br>la<br>Comissió<br>Nacional d’Accés, Avaluació i Tria Documental<br>o<br>en<br>la<br>normativa<br>de<br>procediment<br>administratiu i d’arxiu històric.|
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 25
 
@@ -1367,7 +1308,6 @@ IDENTIFICADORS Núm.: **2025/120**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -1403,17 +1343,14 @@ Les activitats de tractament que duu a terme l’Ajuntament es desenvolupen tant
 |**Categories de dades personals**|Dades identificatives:<br>-<br>Nom i cognoms<br>-<br>DNI/NIE/Passaport/Targeta de resident<br>-<br>Adreça postal<br>-<br>Adreça electrònica<br>-<br>Telèfon fix<br>-<br>Telèfon mòbil|
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 26
 
 <!-- pàgina 30 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -1463,17 +1400,14 @@ Dades de característiques personals:
 
 **Dades de categories especials** No es tracten - Usuaris del lloc web municipal, en relació a la publicitat activa de la Llei 19/2014, **Categories de destinataris de** del 29 de desembre, de transparència, **comunicacions** accés a la informació pública. - Tercers encarregats del tractament **Transferències internacionals** No es realitzen Les dades seran conservades durant el termini necessari per complir amb la finalitat per la qual van ser recollides i d’acord amb els terminis previstos a les taules d’avaluació **Termini previst de conservació** documental, aprovades per la Comissió Nacional d’Accés, Avaluació i Tria Documental o en la normativa de procediment administratiu i d’arxiu històric. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 27
 
 <!-- pàgina 31 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -1508,7 +1442,6 @@ Les activitats de tractament que duu a terme l’Ajuntament es desenvolupen tant
 |**Categories d’interessats**|- Persones sol·licitants<br>- Membres electes<br>- Empleats municipals<br>- Ciutadans<br>- Usuaris de serveis municipals<br>- Representants legals|
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 28
 
@@ -1518,7 +1451,6 @@ IDENTIFICADORS Núm.: **2025/120**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT 
 
@@ -1592,17 +1524,14 @@ El document ha estat signat per :
 |-|<br>Avals,hipoteques|
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 29
 
 <!-- pàgina 33 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/120_DECRET APROVACIÓ RAT 2025_10062025** 
 
 ESTAT **SIGNAT** 10/06/2025 20:29 
 
@@ -1632,7 +1561,6 @@ AJUNTAMENT DE SORA
 |**Descripció general de les mesures tècniques**<br>**i organitzatives de seguretat**|Les activitats de tractament que duu a terme<br>l’Ajuntament es desenvolupen tant de forma<br>automatitzada com no automatitzada. Les<br>mesures<br>de<br>seguretat<br>tècniques<br>i<br>organitzatives<br>implantades<br>s’adrecen<br>a<br>garantir, de forma particular: el control<br>d’accés físic als equipaments on es processen<br>les dades, el control dels suports que poden<br>contenir les dades personals, el control de<br>l’emmagatzemament de les dades, el control<br>dels usuaris autoritzats a accedir a les dades i<br>del tipus d’accés que hi fan, el control de la<br>transmissió de les dades i el seu transport i el<br>control de la disponibilitat i integritat de les<br>dades.|
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 30
 

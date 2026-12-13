@@ -46,7 +46,6 @@ Comprovat que el quòrum dels assistents compleix allò que estableix l’articl
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 6. Proposta d'aprovació d'un contracte menor per a l'adequació a la normativa vigent de l'elevador ENIER HMN20 ubicat al Centre d'Empreses de les Preses. 
 
@@ -84,7 +83,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 2
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 - REN. 1109 – 080616 – DIPUTACIO GIRONA – aprova convocatòria subvencions despeses funcionament llars d’infants – 875€ /alumne , termini de 1/7 a 30/6-16 
 
@@ -120,7 +118,6 @@ Vista relació la relació de despeses (exp. núm. 2016/09) que es detallen a la
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 Vist que les factures han estat conformades pel personal i/o regidors/es, autoritzades pels regidors/es i conformades pel regidor d’Hisenda. 
 
@@ -158,7 +155,6 @@ _Segon.-_ Aprovar la relació de les liquidacions següents, elaborada per l’�
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 Recaptació d’aquest Ajuntament: 
 
@@ -196,7 +192,6 @@ Vist que l’Ajuntament de les Preses té la necessitat d’executar les obres d
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 Vist que l’empresa JOSEP VILANOVA S.A., amb NIF núm. A17444092, va presentar un pressupost per a la pavimentació amb asfaltat de l'aparcament de vehicles de l'Av. Constitució (tram central), quin import ascendeix a 19.113,83 euros, corresponent 15.796,55 euros al pressupost net d’execució i 3.317,27 euros a l’IVA del 21%. 
 
@@ -224,7 +219,6 @@ Ateses les determinacions del Reial decret legislatiu 3/2011, de 14 de novembre,
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -254,7 +248,6 @@ _<mark>Tercer.-</mark>_ <mark>Notificar els presents acords a l’empresa JOSEP 
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 ### **10. Proposta d'aprovació d'un contracte menor per la formació d'una barbacoa al Centre Cultural a nom de Construccions Sala - Les Preses, SL.** 
 
@@ -282,7 +275,6 @@ Posteriorment pels SSTT municipals s’ha constatat la conveniència de col·loc
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 ELECTRICITAT JOMI, S.L, un nou pressupost d’actuació. D’acord amb aquest nou pressupost d’execució, el cost de l’obra ascendeix a 21.494,44 euros, corresponent 17.764,00 euros al pressupost net d’execució i 3.730,44 euros a l’IVA del 21%.preu de l’obra . 
 
@@ -310,7 +302,6 @@ Ateses les determinacions del Reial decret legislatiu 3/2011, de 14 de novembre,
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -340,7 +331,6 @@ Vist que la Junta de Govern Local, en la sessió de 18 de maig de 2016, va adopt
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 _“Examen i classificació de les propostes per a la licitació del servei de jardineria municipal de les Preses, per a l’any 2016._ 
 
@@ -374,7 +364,6 @@ _30 punts – Poda d’arbres, amb les freqüències indicades durant el períod
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 _3 punts – Poda d’arbres, amb les freqüències indicades durant el període de vigència del contracte, als marges, camins, recs i torrents._ 
 
@@ -398,7 +387,6 @@ Vist que la legislació aplicable és la següent:
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 mesures urgents per a la reforma del mercat de treball (deroga DA 5a (contracts. ETTs) a partir 19 set 2010). 
 
@@ -454,7 +442,6 @@ mesures urgents per a la reforma del mercat de treball (deroga DA 5a (contracts.
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 - Informe 45/10, de 28 de setembre de 2010: “Acord de la Junta Consultiva de 
 
@@ -510,7 +497,6 @@ _Primer.-_ Adjudicar definitavament el contracte del servei de jardineria per a 
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 base de licitació a cinquanta-nou mil tres-cents trenta-dos amb seixanta-sis euros (59.332,66 €) i 7.891,24 euros a l’IVA, conjuntament amb les millores ofertades: 
 
@@ -546,7 +532,6 @@ Antecedents:
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 En virtut d’aquell conveni l’Ajuntament de les Preses, va atorgar a  DELSYS HLDG GROUP, SL una llicència d’ocupació temporal per a l’ús privatiu dels següents espais, d’acord amb les condicions establertes en l’indicat conveni 
 
@@ -582,7 +567,6 @@ _L’AJUNTAMENT DE LES PRESES, amb domicili a les Preses, al carrer Major, 2 (CP
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 _El Sr. D.M.S., amb NIF núm. (...)134-M, en representació de l’empresa DELSYS HLDG GROUP, SL, amb NIF núm. B55099154, amb domicili per a notificacions al carrer Teixeda, 8 dels Hostalets d’en Bas (CP 17177)._ 
 
@@ -622,7 +606,6 @@ _D’acord amb aquests antecedents les parts acorden modificar el conveni subscr
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 _PRIMER – A partir del dia d’avui la llicència d’ocupació temporal per a l’ús privatiu d’espais temporals constituïda en favor de DELSYS HLDG GROUP, SL es circumscriurà exclusivament als següents espais:_ 
 
@@ -662,7 +645,6 @@ _“Podran ser considerats vehicles històrics a l'efecte d'aquest Reglament:_
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 _En tot cas, perquè un vehicle pugui, per la seva antiguitat, ser qualificat com històric, les seves peces constitutives haurien d'haver estat fabricades en el període de producció normal del tipus o variant que es tracti i dels seus recanvis, amb excepció dels elements fungibles substituïts per reproduccions o equivalències efectuades amb posterioritat al període de producció normal, que hauran de trobar-se inequívocament identificades. Si hagués hagut modificacions en l'estructura o components, la consideració de vehicle històric es determinarà en el moment de la catalogació”._ 
 
@@ -690,7 +672,6 @@ Vista la instància presentada en data  9 de juny de 2016 (RE núm. 1-2016-00116
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 d’IBI 2015 i 2016, en relació a la finca amb referència cadastral número Urbana 5564706DG5656S0001HZ de l’habitatge situat a AV DE LA CONSTITUCIO, 12, les quotes d’arbitris 2015 amb la ref. 1146 i les quotes d’IVTM 2015 i 2016 en relació al vehicle amb matrícula GI1571BN. 
 
@@ -732,7 +713,6 @@ f) Lloc, data i signatura del peticionari.
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 5. L'atorgament d'un fraccionament no pot comportar la devolució d'ingressos ja recaptats, i aquests tindran sempre la consideració de primer pagament a compte.” 
 
@@ -764,7 +744,6 @@ _Primer.-_ Estimar la sol·licitud presentada pel senyor LL.M.P., i alhora, apro
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 _Segon.-_ Fer avinent al sol·licitant que, d’acord amb les dades bancàries que consten al Departament de Recaptació (IBAN: ES84 2100*******8393), se li carregarà en la data de venciment l’import de les quotes aprovades. 
 
@@ -794,7 +773,6 @@ _Primer.-_ Atorgar la llicència urbanística presentada en data  17 de maig de 
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 d'una estació base de telefonia mòbil d'Orange, ubicada al Cr Avellana, 2, 17178 de les Preses, d’acord amb les determinacions establertes en l’informe favorable emès, en data 14 de juny de 2016, per l’arquitecte tècnic, Sr. Ernest Oliveras Aumallé. 
 
@@ -834,7 +812,6 @@ les següents:
 
 <!-- pàgina 24 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 **9** - El titular de la llicència haurà de construir al seu càrrec la **vorera** , segons el model, rasant i amplada que figura a la corresponent ordenança reguladora de la zona. En cas de construir-se un **gual** per a l’entrada i sortida de vehicles, s’haurà de sol·licitar l’oportuna llicència. 
 
@@ -864,7 +841,6 @@ Vist que, la documentació que integra l'expedient s'infereix que l'actuació pr
 
 <!-- pàgina 25 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 aprovades definitivament per la Comissió Territorial d’Urbanisme de Girona en data 4 de desembre de 2002 (i Text refós aprovat pel Ple municipal en data 29 d’abril de 2003 i aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004. 
 
@@ -894,7 +870,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 26 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 **3** - El **termini de vigència** de la llicència es comptarà a partir de la notificació a l’interessat de l’acord de concessió adoptat per la junta de govern, llevat que el propi interessat sol·licités per escrit el contrari i es resolgués favorablement aquesta petició. 
 
@@ -922,7 +897,6 @@ _Setè.-_ Liquidar l’import de **49,16 euros** en concepte de: _“taxa per la
 
 <!-- pàgina 27 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 ### **15.5. Proposta d'aprovació d'una comunicació d'obra per la col·locació de rajola a les parets de bany i desmuntatge de la banyera a la plaça Catalunya, 4, 2, 2, a nom de la Sra. J.G.S..** 
 
@@ -950,7 +924,6 @@ _Tercer.-_ Fer avinent a l’interessat que, per tal de donar compliment al que 
 
 <!-- pàgina 28 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 Quart..- Comunicar a l’interessat que el termini per iniciar les obres serà de 6 mesos a partir de la data de notificació d’aquesta, i que el termini per acabar les obres serà de 6 mesos a partir de l’inici de l’obra. 
 
@@ -982,7 +955,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 29 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 **13** - L’import dels drets que aquesta llicència pot comportar, l’interessat haurà d’ingressar-lo a la **dipositaria municipal** abans del dia 20 del mes següent al d’aquesta notificació, en conformitat en el que disposa el reglament general de recaptació, sense perjudici d’aplicació dels recàrrecs de pròrroga i apressament consegüents si no ho efectua en l’esmentat termini. 
 
@@ -1010,7 +982,6 @@ Atès que, d’acord amb l’article 21.1.q) de la Llei 7/1985, de 2 d’abril, 
 
 <!-- pàgina 30 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 aquesta competència va ser delegada a la Junta de govern local per l’Alcaldia en data 22 de juny de 2015. 
 
@@ -1046,7 +1017,6 @@ _Sisè_ .- Advertir que els requisits particulars d’aquest comunicació són e
 
 <!-- pàgina 31 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 **6** - El sentit d’obertura de les portes i finestres de la planta baixa, tret d’una disposició en contra, no podrà envair l’espai destinat a voreres o calçada de la via pública. 
 
@@ -1076,7 +1046,6 @@ En data 31 de març de 2016 (REN núm. 1-2016-000577-1) el Sr. J.M.R.C., en repr
 
 <!-- pàgina 32 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 Amb la sol·licitud acompanya: 
 
@@ -1108,7 +1077,6 @@ _Cinquè -_ Liquidar l’import de **104,41euros** en concepte de _“taxa per l
 
 <!-- pàgina 33 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 <mark>Vist que en data 10/02/2011 es va concedir al Sr. J.M.S., la llicència d'obres corresponent a la “Construcció d’un habitatge unifamiliar aïllat” (Llic. 48/2010) i posteriorment la llicència d’obres corresponent a “Obres d’acabat de l’habitatge” (Llic. 228 - 01 11 006 36/2015) a l’adreça Carrer Volcà Racó, 12.</mark> 
 
@@ -1138,7 +1106,6 @@ _Quart_ .- Fer constar que, contra l’aprovació de la taxa del punt segon de l
 
 <!-- pàgina 34 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 ### **15.9. Proposta d'aprovació d'una llicència de primera ocupació de l'edifici de 2 habitatges situat al carrer Faig, 6, sol·licitada per l'empresa Eurovall, CB.** 
 
@@ -1170,7 +1137,6 @@ _Quart_ .- Fer constar que, contra l’aprovació de la taxa del punt segon de l
 
 <!-- pàgina 35 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/9, de data 15/06/2016 20:30:00_ 
 
 interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar des del dia següent de la seva notificació _._ 
 

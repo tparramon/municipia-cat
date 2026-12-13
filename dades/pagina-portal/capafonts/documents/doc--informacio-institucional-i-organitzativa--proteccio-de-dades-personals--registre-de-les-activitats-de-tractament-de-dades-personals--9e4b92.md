@@ -76,7 +76,6 @@ Ajuntament de Capafonts Registre d’Activitats de Tractament V. UPDT:13 Edició
 
 > <sup>Página</sup><sup>**2**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 3 -->
 
@@ -93,15 +92,11 @@ Model Versió : 13
 
 > <sup>Página</sup><sup>**3**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 4 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -115,15 +110,11 @@ Telèfon: 977-29-66-99
 
 > <sup>Página</sup><sup>**4**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 5 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -181,15 +172,11 @@ No es preveuen
 
 > <sup>Página</sup><sup>**5**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 6 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -215,15 +202,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**6**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 7 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -279,7 +262,6 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 > <sup>Página</sup><sup>**7**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 8 -->
 
@@ -291,15 +273,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**8**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 9 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -357,13 +335,11 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 > <sup>Página</sup><sup>**9**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 10 -->
 
 V. UPDT:13 Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -373,15 +349,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**10**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 11 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -457,15 +429,11 @@ Registre de dades dels càrrecs electes, nomenaments, delegacions, renúncies, c
 
 > <sup>Página</sup><sup>**11**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 12 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -501,15 +469,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**12**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 13 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -567,15 +531,11 @@ No es preveuen
 
 > <sup>Página</sup><sup>**13**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 14 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -591,15 +551,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**14**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 15 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -659,15 +615,11 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 > <sup>Página</sup><sup>**15**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 16 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -691,15 +643,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**16**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 17 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -753,15 +701,11 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 > <sup>Página</sup><sup>**17**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 18 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -787,7 +731,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**18**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 19 -->
 
@@ -853,15 +796,11 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 > <sup>Página</sup><sup>**19**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 20 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -935,13 +874,11 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 > <sup>Página</sup><sup>**20**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 21 -->
 
 V. UPDT:13 Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -955,15 +892,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**21**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 22 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -1015,15 +948,11 @@ g) Certificat o títol escolar o acadèmic que es posseeixi.
 
 > <sup>Página</sup><sup>**22**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 23 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -1065,7 +994,6 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 > <sup>Página</sup><sup>**23**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 24 -->
 
@@ -1079,7 +1007,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**24**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 25 -->
 
@@ -1141,15 +1068,11 @@ No es preveuen
 
 > <sup>Página</sup><sup>**25**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 26 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -1171,15 +1094,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**26**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 27 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -1243,15 +1162,11 @@ Sindicatura de comptes. Portal transparència d’acord amb el que preveu la Lle
 
 > <sup>Página</sup><sup>**27**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 28 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -1285,13 +1200,11 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 > <sup>Página</sup><sup>**28**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 29 -->
 
 V. UPDT:13 Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -1301,15 +1214,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**29**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 30 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -1359,7 +1268,6 @@ No es preveuen
 
 > <sup>Página</sup><sup>**30**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 31 -->
 
@@ -1379,15 +1287,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**31**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 32 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -1443,11 +1347,9 @@ No es preveuen
 
 > <sup>Página</sup><sup>**32**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 33 -->
 
-Edició: 1 
 
 Ajuntament de Capafonts Registre d’Activitats de Tractament V. UPDT:13 
 
@@ -1465,15 +1367,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**33**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 34 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -1529,15 +1427,11 @@ No es preveuen
 
 > <sup>Página</sup><sup>**34**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 35 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -1553,15 +1447,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**35**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 36 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -1619,11 +1509,9 @@ No es preveuen
 
 > <sup>Página</sup><sup>**36**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 37 -->
 
-Edició: 1 
 
 Ajuntament de Capafonts Registre d’Activitats de Tractament V. UPDT:13 
 
@@ -1649,15 +1537,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**37**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 38 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -1713,15 +1597,11 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 > <sup>Página</sup><sup>**38**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 39 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -1753,15 +1633,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**39**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 40 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -1825,15 +1701,11 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 > <sup>Página</sup><sup>**40**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 41 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -1881,15 +1753,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**41**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 42 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -1953,15 +1821,11 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 > <sup>Página</sup><sup>**42**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 43 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -1985,15 +1849,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**43**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 44 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -2055,15 +1915,11 @@ Dades tractades:
 
 > <sup>Página</sup><sup>**44**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 45 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -2099,15 +1955,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**45**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 46 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -2171,11 +2023,9 @@ Dades tractades:
 
 > <sup>Página</sup><sup>**46**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 47 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament V. UPDT:13 
 
@@ -2235,7 +2085,6 @@ No es preveuen
 
 > <sup>Página</sup><sup>**47**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 48 -->
 
@@ -2255,7 +2104,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**48**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 49 -->
 
@@ -2321,15 +2169,11 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 > <sup>Página</sup><sup>**49**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 50 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -2355,15 +2199,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**50**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 51 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -2419,15 +2259,11 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 > <sup>Página</sup><sup>**51**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 52 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -2449,15 +2285,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**52**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 53 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -2515,15 +2347,11 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 > <sup>Página</sup><sup>**53**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 54 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -2543,15 +2371,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**54**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 55 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -2611,7 +2435,6 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 > <sup>Página</sup><sup>**55**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 56 -->
 
@@ -2631,15 +2454,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**56**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 57 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -2699,7 +2518,6 @@ No es preveuen
 
 > <sup>Página</sup><sup>**57**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 58 -->
 
@@ -2727,15 +2545,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**58**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 59 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -2789,15 +2603,11 @@ No es preveuen
 
 > <sup>Página</sup><sup>**59**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 60 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -2821,13 +2631,10 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**60**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 61 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
 Ajuntament de Capafonts Registre d’Activitats de Tractament 
 
@@ -2879,11 +2686,9 @@ No es preveuen
 
 > <sup>Página</sup><sup>**61**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 62 -->
 
-Edició: 1 
 
 Ajuntament de Capafonts Registre d’Activitats de Tractament V. UPDT:13 
 
@@ -2899,7 +2704,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**62**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 63 -->
 
@@ -2967,11 +2771,9 @@ No es preveuen
 
 > <sup>Página</sup><sup>**63**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 64 -->
 
-Edició: 1 
 
 Ajuntament de Capafonts Registre d’Activitats de Tractament V. UPDT:13 
 
@@ -2987,15 +2789,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**64**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 65 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -3057,7 +2855,6 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 > <sup>Página</sup><sup>**65**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 66 -->
 
@@ -3071,15 +2868,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**66**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 67 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -3135,15 +2928,11 @@ No es preveuen
 
 > <sup>Página</sup><sup>**67**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 68 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -3175,15 +2964,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**68**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 69 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -3239,15 +3024,11 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 > <sup>Página</sup><sup>**69**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 70 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -3283,15 +3064,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**70**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 71 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -3349,15 +3126,11 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 > <sup>Página</sup><sup>**71**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 72 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -3379,15 +3152,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**72**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 73 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -3441,11 +3210,9 @@ No es preveuen
 
 > <sup>Página</sup><sup>**73**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 74 -->
 
-Edició: 1 
 
 Ajuntament de Capafonts Registre d’Activitats de Tractament V. UPDT:13 
 
@@ -3471,15 +3238,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**74**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 75 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -3537,15 +3300,11 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 > <sup>Página</sup><sup>**75**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 76 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -3583,15 +3342,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**76**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 77 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -3649,15 +3404,11 @@ No es preveuen
 
 > <sup>Página</sup><sup>**77**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 78 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -3695,15 +3446,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**78**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 79 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -3771,15 +3518,11 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 > <sup>Página</sup><sup>**79**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 80 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -3819,15 +3562,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**80**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 81 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -3897,7 +3636,6 @@ No es preveuen
 
 > <sup>Página</sup><sup>**81**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 82 -->
 
@@ -3923,13 +3661,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**82**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 83 -->
 
 V. UPDT:13 Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -3993,15 +3729,11 @@ No es preveuen
 
 > <sup>Página</sup><sup>**83**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 84 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -4051,13 +3783,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**84**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 85 -->
 
 V. UPDT:13 Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -4121,15 +3851,11 @@ Circumstància aplicable: RGPD 9.2.g) tractament necessari per raons d’interè
 
 > <sup>Página</sup><sup>**85**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 86 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -4153,15 +3879,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**86**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 87 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -4221,15 +3943,11 @@ No es preveuen
 
 > <sup>Página</sup><sup>**87**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 88 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -4245,15 +3963,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**88**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 89 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -4305,15 +4019,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 > <sup>Página</sup><sup>**89**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 90 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -4357,15 +4067,11 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 > <sup>Página</sup><sup>**90**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 
 <!-- pàgina 91 -->
 
-Edició: 1 
 
-V. UPDT:13 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Capafonts 
 
@@ -4401,5 +4107,4 @@ Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'
 
 > <sup>Página</sup><sup>**91**de</sup><sup>**91**</sup> 
 
-Model Versió : 13
 

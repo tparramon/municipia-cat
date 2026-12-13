@@ -44,7 +44,6 @@ JGL250123
 
 <!-- pàgina 2 -->
 
-JGL250123 
 
 **<mark>SUBMINISTRAMENT I SERVEIS PER A LA INSTAL·LACIÓ D’UN GESTOR DE CUES D’ESPERA A LA NOVA OFICINA D’ATENCIÓ AL CIUTADÀ</mark>** 
 
@@ -75,7 +74,6 @@ JGL250123
 
 <!-- pàgina 3 -->
 
-JGL250123 
 
 <mark>reeducació menor de gener a juliol de 2023. (EXP. 90/2023)</mark> 
 
@@ -103,7 +101,6 @@ JGL250123
 
 <!-- pàgina 4 -->
 
-JGL250123 
 
 <mark>Vista la proposta presentada per ADO, per un import 1970€ (2383,70€ amb IVA), de conformitat amb l’oferta presentada en data 13 de desembre de 2022, obrant a l’expedient.</mark> 
 
@@ -129,7 +126,6 @@ JGL250123
 
 <!-- pàgina 5 -->
 
-JGL250123 
 
 
 **<mark>Segon.</mark>** <mark>Autoritzar i disposar una despesa per import de 2.383,70 euros (Preu: 1.970 euros+21% d’IVA 413,70 euros), a favor d'ADO, CERRAMIENTOS METÁLICOS S.A , amb CIF A58044652, amb càrrec a l’aplicació pressupostària de despesa 1710-21200 "Manteniment Horts Municipals." amb càrrec a l’aplicació pressupostària de despesa del pressupost vigent.</mark> 
@@ -151,7 +147,6 @@ JGL250123
 
 <!-- pàgina 6 -->
 
-JGL250123 
 
 
 Vista l'acta de la mesa de contractació sobre la reunió celebrada en data 13 de gener de 2022, i que es pot consultar al següent enllaç 
@@ -171,7 +166,6 @@ Vista l'acta de la mesa de contractació sobre la reunió celebrada en data 13 d
 
 <!-- pàgina 7 -->
 
-JGL250123 
 
 <mark>Segon. Adjudicar el contracte mixt de subministrament i serveis per a la instal·lació d’un gestor de cues d’espera a la nova oficina d’atenció a la ciutadania i el seu manteniment. a la mercantil APLICACIONS MULTIMÈDIA, SL., en les següents condicions:</mark> 
 
@@ -197,7 +191,6 @@ JGL250123
 
 <!-- pàgina 8 -->
 
-JGL250123 
 
 <mark>Quart. Requerir a l'empresa adjudicatària per a que, en el termini de 15 dies hàbils a comptar des del següent a la notificació de l’adjudicació d’aquest acord, procedeixin a la formalització del contracte administratiu, de conformitat amb el disposat a l’article 153.3 de la Llei de Contractes del Sector Públic.</mark> 
 
@@ -224,7 +217,6 @@ JGL250123
 
 <!-- pàgina 9 -->
 
-JGL250123 
 
 <mark>es troba inscrita al Registro Oficial de Licitadores y empresas clasificadas del Estado i que s'acredita que es troba al corrent del compliment de les obligacions tributàries, de la Seguretat Social i de no tenir deutes amb l'Ajuntament de Tiana, així com que figuren inscrites a l'epígraf corresponent de l'IAE.</mark> 
 
@@ -249,7 +241,6 @@ JGL250123
 
 <!-- pàgina 10 -->
 
-JGL250123 
 
 <mark>Sector Públic.</mark> 
 
@@ -283,7 +274,6 @@ JGL250123
 
 <!-- pàgina 11 -->
 
-JGL250123 
 
 <mark>la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 

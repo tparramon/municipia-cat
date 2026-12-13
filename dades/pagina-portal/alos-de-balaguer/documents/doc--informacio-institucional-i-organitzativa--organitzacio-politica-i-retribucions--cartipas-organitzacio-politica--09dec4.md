@@ -85,10 +85,7 @@ particular pel que fa a la designació dels Tinents d'Alcalde.
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT
 
-256737 D'ALÒS DE BALAGUER
-(Lleida)
 X
 
 Atès que en conformitat amb el que disposa l'article 23.3, de la Llei 7/1985, de 2 d'abril,
@@ -143,10 +140,7 @@ cas, seran donats d'alta al règim corresponent de la Seguretat Social.
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT
 
-25737 D'ALÒS DE BALAGUER
-(Lleida)
 R
 
 2. Fixar un import de 813,13€ en concepte remuneració mensual.
@@ -198,10 +192,7 @@ de Comptes.
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT
 
-25737 D'ALÒS DE BALAGUER
-(Lleida)
 X
 
 2. FONAMENTS DE DRET
@@ -254,10 +245,7 @@ regidors presents en la sessió que representen als cinc que formen legalment la
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT
 
-25737 D'ALÒS DE BALAGUER
-(Lleida)
 X
 
 7. DESIGNACIÓ: DE REPRESENTANTS EN ÒRGANS COL:LEGIATS ii DE LES

@@ -77,7 +77,6 @@ com a conseqüència de violència contra la dona, en els termes que defineixi l
 
 13. Les aportacions o transmissions de béns immobles realitzades per la Societat de Gestió d'Actius Procedents de la Reestructuració Bancària (SAREB), o per les entitats constituïdes per 
 
-O.F. 4 
 
 2
 
@@ -103,7 +102,6 @@ Si la transmissió es refereix a una entitat individualitzada resultant d'una de
 
 Per a determinar la inexistència d'increment de valor no podran computar-se les despeses o tributs que gravin les esmentades transmissions. 
 
-O.F. 4 
 
 3
 
@@ -137,7 +135,6 @@ En la posterior transmissió dels immobles a què es refereix aquest apartat, pe
 
 1. Estan exempts d’aquest impost els increments de valor que es manifestin com a conseqüència de la constitució i la transmissió de qualsevol dret de servatge. 
 
-O.F. 4 
 
 4
 
@@ -165,7 +162,6 @@ Per gaudir d'aquesta exempció les entitats esmentades hauran de comunicar a l'A
 
 No obstant això, en la transmissió de terrenys o en la constitució o transmissió de drets reals de gaudiment limitatius del domini a títol lucratiu, la comunicació es podrà efectuar en el termini previst a l'apartat 7 de l'article 11è d'aquesta Ordenança, en el supòsit que la finalització d'aquest termini excedeixi de l'any natural previst al paràgraf anterior. 
 
-O.F. 4 
 
 5
 
@@ -195,7 +191,6 @@ A aquests efectes es considera habitatge habitual la residència on figuri empad
 
 L’habitatge, un traster i fins a dues places d’aparcament es poden considerar conjuntament com a l’habitatge habitual, sempre i quan es trobin situats al mateix edifici o complex urbanístic. 
 
-O.F. 4 
 
 6
 
@@ -255,7 +250,6 @@ Els drets reals no inclosos en apartats anteriors s'imputaran pel capital, preu 
 
 6. En la constitució o transmissió del dret a elevar una o més plantes sobre un edifici o un terreny o del dret a construir sota el sòl, sense que això pressuposi l'existència d'un dret real de superfície, el quadre de percentatges anuals, previst a l’article 8 d’aquesta Ordenança, s’aplicarà sobre la part del valor cadastral que representi, respecte a aquest valor, el mòdul de 
 
-O.F. 4 
 
 8
 
@@ -294,7 +288,6 @@ Si com a conseqüència de l'actualització dels coeficients màxims establerts 
 
 12. Si l'adquisició o la transmissió hagués estat a títol lucratiu, per tal d'obtenir l'import de l'increment entre els valors des esmentats terrenys en les dates de transmissió i adquisició, 
 
-O.F. 4 
 
 9
 
@@ -337,7 +330,6 @@ En cas que el període de generació sigui inferior a un any, es prendrà el nom
 
 a) En els actes o els contractes entre vius, la de l'atorgament del document públic i, quan es tracti de documents privats, la de la seva presentació davant l'Ajuntament. 
 
-O.F. 4 
 
 10
 
@@ -365,7 +357,6 @@ d) En les expropiacions forçoses, la data de l'acta de pagament i ocupació.
 
 3. Cal presentar una autoliquidació o declaració per a cadascuna de les finques o drets transferits, fins i tot en el cas que s’hagi formalitzat la transmissió en un sol instrument, fent-hi constar expressament la referència cadastral. 
 
-O.F. 4 
 
 11
 
@@ -397,7 +388,6 @@ b) En els supòsits contemplats en la lletra b) de l’article 3.1, l'adquirent 
 
 9. Els notaris per tal de donar compliment a l'obligació de comunicar a l'Ajuntament una relació comprensiva de tots els documents que han autoritzat i en els que s'hi continguin els fets, els actes o els negocis jurídics que posin de relleu la realització del fet imposable d'aquest impost, remetran mensualment i per via telemàtica a la plataforma del Consell General del Notariat un índex informatitzat, el qual, una vegada processat i verificat, es posarà a disposició de l'Ajuntament per tal que pugui obtenir-lo mitjançant comunicacions telemàtiques entre tots dos servidors. El mateix procediment es farà servir per comunicar a l'Ajuntament la relació dels documents privats comprensius dels mateixos fets, actes o negocis jurídics, que els hagin estat 
 
-O.F. 4 
 
 12
 
@@ -429,7 +419,6 @@ Els notaris advertiran expressament als compareixents en els documents que autor
 
 4. Totes les actuacions de gestió i recaptació que dugui a terme l'Organisme de Gestió Tributària s'ajustaran al que preveu la normativa vigent i la seva Ordenança general de gestió, liquidació, inspecció i recaptació dels ingressos de dret públic, la gestió dels quals ha estat delegada en la Diputació de Barcelona o es realitza mitjançant col·laboració interadministrativa. 
 
-O.F. 4 
 
 13
 
@@ -449,7 +438,6 @@ El secretari, Vist i Plau, L’alcalde,
 
 Jose Jiménez Muñoz Jordi Xena i Ibàñez 
 
-O.F. 4 
 
 14
 

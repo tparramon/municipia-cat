@@ -48,7 +48,6 @@ JGL271021
 
 <!-- pàgina 2 -->
 
-JGL271021 
 
 # **<mark>1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ</mark>** 
 
@@ -71,7 +70,6 @@ JGL271021
 
 <!-- pàgina 3 -->
 
-JGL271021 
 
 <mark>inclòs) a DÍDAC ATZET LLAGOSTERA amb NIF 47270839C, per la decoració de la façana de l'Ajuntament per la Castanyada/tardor.(Exp.2865/21).</mark> 
 
@@ -92,7 +90,6 @@ JGL271021
 
 <!-- pàgina 4 -->
 
-JGL271021 
 
 <mark>minusvàlids C/ la Pau/ Av. Ciutadella.(Exp.2794/21).</mark> 
 
@@ -114,7 +111,6 @@ JGL271021
 
 <!-- pàgina 5 -->
 
-JGL271021 
 
 <mark>S.L., per realitzar a la finca sita al Cr. Neus Català, xxx, obres consistents en la construcció d'un edifici plurifamiliar de 22 habitatges amb piscina, segons projecte presentat.</mark> 
 
@@ -144,7 +140,6 @@ JGL271021
 
 <!-- pàgina 6 -->
 
-JGL271021 
 
 <mark>mínim de 150€</mark> 
 
@@ -171,7 +166,6 @@ JGL271021
 
 <!-- pàgina 7 -->
 
-JGL271021 
 
 <mark>Previ a l'inici de les obres, sempre i quan s'hagi de muntar una bastida, caldrà presentar un assumeix visat pel muntatge de la mateixa.</mark> 
 
@@ -198,7 +192,6 @@ JGL271021
 
 <!-- pàgina 8 -->
 
-JGL271021 
 
 # **<mark>4.- CONTRACTE MENOR SUBSTITUCIÓ CANALS COBERTA ESCOLA TIZIANA.</mark>** 
 
@@ -222,7 +215,6 @@ JGL271021
 
 <!-- pàgina 9 -->
 
-JGL271021 
 
 <mark>2.- Adjudicar el referit contracte  a , CASTELLSERÀ MÀGIC S.L., amb NIF B25849704,  per un import total de 7.2650  euros iva inclòs,  a càrrec de l’aplicació pressupostària  3340-22609 “Programació estable (Dansa Música, Teatre i Cinema).</mark> 
 
@@ -256,7 +248,6 @@ Mitjans materials que s’adscriuen al servei
 
 <!-- pàgina 10 -->
 
-JGL271021 
 
 - Equip desbrossada 
 
@@ -322,7 +313,6 @@ Acredita la reutilització del 0,5% del total d’entrades.
 
 <!-- pàgina 11 -->
 
-JGL271021 
 
 ### 4. Proposta del calendari de neteja i manteniment 
 
@@ -362,7 +352,6 @@ Com a proposta d’inversions l’empresa presenta el següent detall
 
 <!-- pàgina 12 -->
 
-JGL271021 
 
 Recollida d’aigües  pluvials i connexió al clavegueram    Connectar la instal·lació a la xarxa de clavegueram i recollir les aigües pluvials amb un dipòsit 3.909,31 € Manteniment contenidors                                                      3.952.80 € Rentagots    Compra d’un nou rentagots                                   850 € Vaixella Reutilitzable Compra de nova vaixella reutilitzable 1.500 € TOTAL                                                                                 23445, 57 € 
 
@@ -468,7 +457,6 @@ Pel que fa al gestió del personal fa una proposta continuista de la gestió act
 
 <!-- pàgina 15 -->
 
-JGL271021 
 
 #### **<u>FCC</u>** 
 
@@ -563,7 +551,6 @@ La mesa no identifica cap oferta en presumpció d’anormalitat.
 
 <!-- pàgina 17 -->
 
-JGL271021 
 
 La puntuació total de les ofertes presentades és: 
 
@@ -592,7 +579,6 @@ FCC: 43,2 (sobre B) + 50,9387 (sobre C) = 94,1387 punts Engrunes: 29,2 (sobre B)
 
 <!-- pàgina 18 -->
 
-JGL271021 
 
 l’article 44 de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic. 
 
@@ -619,7 +605,6 @@ l’article 44 de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Pú
 
 <!-- pàgina 19 -->
 
-JGL271021 
 
 <mark>l’anterior acord i especialment per signar el conveni indicat.</mark> 
 

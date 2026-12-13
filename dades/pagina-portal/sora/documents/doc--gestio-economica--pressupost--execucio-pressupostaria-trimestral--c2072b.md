@@ -52,7 +52,6 @@ PRESSUPOST DE DESPESES 2026
 
 <!-- pàgina 2 -->
 
-_Data obtenció 14/04/2026 10:37:36A_ 
 
 **Ajuntament de Sora** 
 
@@ -90,7 +89,6 @@ _Pàg._
 
 <!-- pàgina 3 -->
 
-_Data obtenció 14/04/2026 10:37:36A_ 
 
 **Ajuntament de Sora** 
 
@@ -126,7 +124,6 @@ _Pàg._
 
 <!-- pàgina 4 -->
 
-_Data obtenció 14/04/2026 10:37:36A_ 
 
 **Ajuntament de Sora** 
 

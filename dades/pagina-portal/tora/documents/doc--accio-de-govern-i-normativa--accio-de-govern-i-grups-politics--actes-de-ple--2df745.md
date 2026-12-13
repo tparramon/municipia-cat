@@ -83,7 +83,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 - En el punt 4 (donar compte de la relació de decrets) en la intervenció del Sr. Roman Raga i Lleida on hi diu que “respecte el decret 33/2016 és la imposició d’una ordre per sanejament” hi ha de dir “ Respecte el decret 32/2016 és la imposició d’una ordre per sanejament”. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -117,7 +116,6 @@ Torà i Queralbs guarden un antic i especial vincle de tradicions com és  la de
 
 Constatades les afinitats entre Queralbs i Torà, amb el convenciment mutu de l'enriquiment que pot generar la cooperació entre tots dos municipis i l’objectiu de mantenir i fer més ferma l’estreta relació entre ambdós municipis. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -153,7 +151,6 @@ El Sr. Roman RAGA i LLEIDA, diu que té més ressò tenir un agermanament amb un
 
 # **<u>3.- APROVACIÓ, SI S’ESCAU, LA DEVOLUCIÓ DE LA FIANÇA CORRESPONENT A L’OBRA</u> “URBANITZACIÓ DEL VIAL LATERAL SITUAT AL MARGE SUD DE LA CTRA DE CALAF I** **<u>DEL TRAM URBÀ DEL C/DELS HORTS”.</u>** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -187,7 +184,6 @@ Es proposa al Ple:
 
 # **Intervencions i opinions:** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -221,7 +217,6 @@ Es proposa al Ple:
 
 **PRIMER** . Aprovar la liquidació del contracte d’obres “Construcció d’un dipòsit de reserva i regulació al nucli de Sant Serni” per un import ja abonat de 161.010,37 € . 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -255,7 +250,6 @@ Atès que en data 28/04/2016  el Director Facultatiu de l’obra va emetre infor
 
 Examinada la documentació que l’acompanya, i de conformitat amb la Disposició Addicional Segona del Text refós de la Llei de Contractes del Sector Públic, aprovat pel Reial decret Legislatiu 3/2011, de 14 de novembre, 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -291,7 +285,6 @@ ANTECEDENTS:
 
 FONAMENTS DE DRET: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -325,7 +318,6 @@ En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d�
 
 El Sr. Alcalde explica que l’ajuntament va seguir tots els passos que li va dir el departament de 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -363,7 +355,6 @@ En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d�
 
 El Sr. Alcalde diu que un dels interessats ha interposat un recurs de reposició a l’acord de Ple, entre d’altres adduint caducitat en el procediment. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -405,7 +396,6 @@ La Sra. Mercè VALLS i QUEROL, diu que està d’acord amb el Sr. Roman RAGA i L
 
 # **<u>8.APROVACIÓ, SI S’ESCAU, LA MOCIÓ REFERENT AL PROCEDIMENT DE REGULARITZACIÓ CADASTRAL DE LA RÚSTICA.</u>** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -429,7 +419,6 @@ Atès que la realitat de les construccions rurals a la demarcació de Lleida, é
 
 Analitzada l’experiència de municipis que ja han estat objecte d’aquest procediment de regularització cadastral i d’assignació de valor, s’ha detectat valoracions excessives de les construccions agrícoles, ramaderes i forestals, basades en una ponència de valors instrumental generada automàticament per cada municipi. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -457,7 +446,6 @@ El Sr. Alcalde diu que cadastre està aplicant valors d’urbana en coses que es
 
 # **Nombre de membres presents durant la votació: 9** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -479,7 +467,6 @@ En aquest sentit, el Govern de Catalunya després de reunir-se amb la Taula d’
 
 Davant d’aquesta situació de vulnerabilitat i desemparament de bona part de la població catalana, l’única resposta política per part del govern central ha estat la d’interposar recursos d’inconstitucionalitat que paralitzen les normatives i suposen el que ha estat una constant en la legislatura, la judicialització de conflictes polítics. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -503,7 +490,6 @@ Per tot això abans esmentat, l’Ajuntament en Ple, proposa l’adopció dels s
 
 **Segon.-** Denunciar l’actitud política miop i la manca de sensibilitat social del Govern espanyol que malgrat els requeriments comunitaris no ha formulat cap normativa en matèria de protecció dels consumidors i de les persones que es troben en situació de desemparament. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -541,7 +527,6 @@ En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d�
 
 La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Convergència i Unió (CiU), pregunta sobre el decret núm. 40/2016. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 17 -->
 
@@ -573,7 +558,6 @@ La Sra Mercè VALLS i QUEROL, diu que la reflexió que en fa ella és que ara es
 
 El Sr. Màrius CODINA i CLOSA, diu que hi ha gent del Consell Comarcal del Solsonès que no l’interessa l’annexió de Torà. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 18 -->
 
@@ -599,7 +583,6 @@ b) Canalització de gas al poble El Sr. Alcalde diu que aquest tema ja es va par
 
 La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Convergència i Unió (CiU), diu que agrairia que es respectés la convocatòria dels Plens, i pregunta si l’Ajuntament s’ha acollit a les subvencions de l’IEI cultural  i a la del consultori mèdic, pregunta si es vol fer un projecte a Cal Gegó, diu que la carretera d’Ardèvol està en un estat desastrós i qualsevol dia hi haurà un accident; que hi ha dos punts en la tanca del Torrent de Cellers que estan molt malament; hi ha un enfondrament al C/la Creu, pregunta si es controlen les llicències d’obres perquè no té la certesa de què es demanin totes. Seguidament es dirigeix al Sr. Roman RAGA i LLEIDA dient-li que si vol algun dia li explicarà tots els periples sobre el canvi de comarca, també diu que es va perdre un 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 19 -->
 
@@ -623,7 +606,6 @@ La Sra Mercè VALLS i QUEROL, esmenta alguns llocs on creu que es fa obres sense
 
 El Sr. Jordi DURAN i BAGÁN, regidor del grup municipal d’Esquerra Republicana de Catalunya – Acord Municipal (ERC-AM), li respon al Sr. Roman RAGA i LLEIDA la pregunta formulada, informant-lo de les regidories que té, així com el seu horari de treball. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 20 -->
 
@@ -655,5 +637,4 @@ Vist-i-plau La secretària,                                                     
 
 Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

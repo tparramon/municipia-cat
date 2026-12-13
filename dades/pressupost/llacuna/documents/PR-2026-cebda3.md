@@ -70,9 +70,7 @@ https://www.gencat.cat/dogc
 
 2/6 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 9761 - 30.9.2026 
 
 CVE-DOGC-A-26265077-2026 
 
@@ -128,19 +126,14 @@ a) Contractes d'obres – 40.000,00 euros, IVA exclòs
 
 b) Contractes de subministrament – 15.000,00 euros, IVA exclòs 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/6 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 9761 - 30.9.2026 
 
 CVE-DOGC-A-26265077-2026 
 
@@ -200,19 +193,14 @@ Una còpia de la comanda haurà de fer-se arribar al proveïdor, per tal que l'a
 
 #### 6.- TRAMITACIO DE FACTURES I CONFORMITAT: 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/6 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 9761 - 30.9.2026 
 
 CVE-DOGC-A-26265077-2026 
 
@@ -278,19 +266,14 @@ El contracte haurà d'abastar la totalitat del seu objecte i els seus elements, 
 
 En contractacions de despeses del capítol II per import igual o inferior a 1500 euros i despeses del capítol VI d'inversions l'expedient contractual estarà format únicament per la corresponent factura que haurà de contenir 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/6 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 9761 - 30.9.2026 
 
 CVE-DOGC-A-26265077-2026 
 
@@ -352,19 +335,14 @@ L'empresari o professional a qui se li adjudiqui un contracte menor haurà de te
 
 En els contractes menors, l'expedient de contractació només exigirà l'informe de necessitat,(providència 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 6 -->
 
 6/6 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 9761 - 30.9.2026 
 
 CVE-DOGC-A-26265077-2026 
 
@@ -388,8 +366,5 @@ Alcalde
 
 (26.265.077) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc

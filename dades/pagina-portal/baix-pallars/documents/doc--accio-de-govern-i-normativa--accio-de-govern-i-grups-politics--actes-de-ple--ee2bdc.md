@@ -70,7 +70,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 pobresa energètica, és essencial per a la cohesió social del nostre país. El món local
 juga un paper clau en la resposta a les persones que es troben en situació
@@ -118,7 +117,6 @@ internes i sol-licitants d'asil que actualment hi ha al món, que es veuen aboca
 
 12
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddli.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
@@ -126,7 +124,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 marxar de casa seva per motius religiosos, polítics, ètnics, o d'orientació sexual,
 entre d'altres. Amb la commemoració d'aquest dia, les Nacions Unides volien que
@@ -174,7 +171,6 @@ majoria, ciutadans sirians, però també afganesos, eritreus, sudanesos i iraqui
 
 13
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -182,7 +178,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Els vam veure travessar el sud-est d'Europa durant mesos passant per Turquia,
 Grècia, Macedònia, Sèrbia, Hongria, Àustria, Alemanya... Una situació que havia
@@ -230,7 +225,6 @@ les operacions de control i seguretat en lloc de les de salvament a les aigues
 
 14
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
@@ -238,7 +232,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 frontereres. Si volem acabar amb el tràfic d'éssers humans i amb les morts a la
 Mediterrània, cal voluntat política garantint vies segures i legals: visats
@@ -291,7 +284,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 J
 
-Ajuntament de Baix Pallars
 
 Quart.- Exigir que es faci marxa enrere en l'acord entre els Estats i governs de la
 UE i Turquia que permet retornar a territori turc als refugiats arribats a Grècia i que
@@ -335,7 +327,6 @@ municipalistes a través del Fons Català de Cooperació al Desenvolupament, ent
 especialitzada en aquest àmbit que té delegada aquesta funció per part de la
 Federació de Municipis de Catalunya i a l'Associació Catalana de Municipis.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentAbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
@@ -345,7 +336,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ds
 
-Ajuntament de Baix Pallars
 
 Tretzè.- Fer arribar aquest acord al Fons Català de Cooperació al Desenvolupament,
 a la Federació de Municipis de Catalunya, a l'Associació Catalana de Municipis, a la
@@ -392,7 +382,6 @@ Vist l'informe núm. 652016 dels serveis tècnics municipals, de data 20 de juli
 2016, pel qual es requereix la presentació d'un Projecte de Legalització "complert"
 refós i a nivell de projecte executiu visat.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentObaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -402,7 +391,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 Es
 
-Ajuntament de Baix Pallars
 
 Vist el "Projecte executiu refós de regularització, legalització de superfícies i
 ampliació d'una explotació porcina de producció de garrins amb MO 325EB fins a
@@ -468,7 +456,6 @@ Compliment de les consideracions de l'informe de Paisatge.
 
 (S'acompanyarà un escrit indicant on es troben els dos darrers punts per una correcta i ràpida identificació).
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
@@ -478,7 +465,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ds
 
-Ajuntament de Baix Pallars
 
 — — Certificat de final d'obra del projecte de legalització visat doncs es troba dintre dels supòsits d'obligat visat (R.D
 1000/2010 de 5 d'agost). El final d'obra cal lliurar-lo una vegada es completi la obra amb els requeriments de
@@ -543,7 +529,6 @@ resulta confosa, l'annex es clar.
 
 19
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
@@ -553,7 +538,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 dis
 
-Ajuntament de Baix Pallars
 
 cil. — Es realitza una justificació de compliment dels diversos informes del
 DAAM i de Paisatge (annex 12).
@@ -605,7 +589,6 @@ la seguent documentació:
 
 20
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa

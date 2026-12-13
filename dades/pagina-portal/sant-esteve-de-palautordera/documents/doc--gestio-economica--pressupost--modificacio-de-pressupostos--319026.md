@@ -92,7 +92,6 @@ SISÈ . Finalment i, en compliment del que es disposa en l'article 180 del Text 
 - No incrementen crèdits que com a conseqüència d'altres transferències hagin estat 
 
 
-Ajuntament de Sant Esteve de Palautordera C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 3 -->
 
@@ -125,7 +124,6 @@ Tal com es desprèn d'aquest informe així com de la documentació que obra en e
 - El principi de Desafectació, doncs els ingressos es destinen a finançar la totalitat de les despeses, sense que, en general, es vinculin determinats despeses a determinats ingressos, excepte en el cas d'ingressos específics afectats finalitats determinades. 
 
 
-Ajuntament de Sant Esteve de Palautordera C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 4 -->
 

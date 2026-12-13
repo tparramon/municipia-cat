@@ -92,8 +92,6 @@ Les tasques a desenvolupar en aquesta plaça de conserge, comprendrà les tasque
 • No incórrer en causa legal d’incapacitat segons la normativa vigent. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antoni Garcia Jiménez - DNI ** (TCAT) el dia 09/06/2020 a les 14:07:01
 ```
 
 <!-- pàgina 3 -->
@@ -129,8 +127,6 @@ Aquests models estaran disponibles a la pàgina Seu electrònica de l’Ajuntame
 - Certificat <mark>de Delictes de Naturalesa Sexual.</mark> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antoni Garcia Jiménez - DNI ** (TCAT) el dia 09/06/2020 a les 14:07:01
 ```
 
 <!-- pàgina 4 -->
@@ -156,8 +152,6 @@ b) Cursos de formació: fotocòpia de la certificació, amb especificació de l�
 6.1.- Un cop finalitzat el termini de presentació de sol·licituds, l’alcalde o l’autoritat en qui hagi delegat, dictarà resolució en el termini màxim de 10 dies, declarant aprovada la llista d’aspirants admesos i exclosos. En l’esmentada resolució, que serà publicada a la pàgina web municipal, www.passanantibelltall.cat- Seu electrònica , convocatòries de personal-, haurà d’indicar: - Els aspirants admesos i els exclosos. - Els motius d’exclusió. - Composició de l’òrgan de selecció. - Convocar els membres del tribunal per a la valoració dels mèrits al·legats pels aspirants. - Si s’escau, determinar data, hora i lloc per a la realització de la prova de llengua catalana. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antoni Garcia Jiménez - DNI ** (TCAT) el dia 09/06/2020 a les 14:07:01
 ```
 
 <!-- pàgina 5 -->
@@ -183,8 +177,6 @@ També formarà part del tribunal, amb dret a veu i sense vot un/a assessor/a en
 7.2.- L’abstenció i recusació dels membres de l’òrgan de selecció es regirà per allò previst als articles 23 i 24 de la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic. L’autoritat convocant resoldrà les qüestions d’abstenció i recusació que es plantegin en el termini màxim de deu dies des de la seva recepció al registre de l’entitat, un cop escoltades les parts implicades. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antoni Garcia Jiménez - DNI ** (TCAT) el dia 09/06/2020 a les 14:07:01
 ```
 
 <!-- pàgina 6 -->
@@ -206,8 +198,6 @@ Restaran exempts de realitzar aquesta prova els aspirants que hagin presentat ju
 Exercici addicional: Coneixement de la llengua castellana. Consistirà en un exercici de caràcter obligatori i eliminatori per a les persones que no tinguin la nacionalitat espanyola i no puguin acreditar documentalment els coneixements de llengua castellana. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antoni Garcia Jiménez - DNI ** (TCAT) el dia 09/06/2020 a les 14:07:01
 ```
 
 <!-- pàgina 7 -->
@@ -262,8 +252,6 @@ Cal presentar còpia dels contractes i la relació de vida laboral.
 **Total puntuació màxima ..... 2 punts** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antoni Garcia Jiménez - DNI ** (TCAT) el dia 09/06/2020 a les 14:07:01
 ```
 
 <!-- pàgina 8 -->
@@ -289,8 +277,6 @@ Antoni Garcia Jiménez - DNI ** (TCAT) el dia 09/06/2020 a les 14:07:01
 10.2.- Els aspirants proposats que no presentin la documentació anteriorment descrita, llevat de casos de força major que seran degudament comprovats per l’autoritat convocant i, o bé, 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antoni Garcia Jiménez - DNI ** (TCAT) el dia 09/06/2020 a les 14:07:01
 ```
 
 <!-- pàgina 9 -->
@@ -316,8 +302,6 @@ que no compleixin les condicions i requisits exigits no podran ser proposats per
 11.7 La persona interessada haurà de manifestar en el termini màxim d’un dia laborable la seva acceptació o renúncia. La manca de manifestació s’entendrà com a rebuig de l’oferta. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antoni Garcia Jiménez - DNI ** (TCAT) el dia 09/06/2020 a les 14:07:01
 ```
 
 <!-- pàgina 10 -->
@@ -349,8 +333,6 @@ La causa de no disponibilitat s’haurà de justificar documentalment en el term
 12.2. Aquestes bases, les llistes definitives d’admesos i exclosos, les resolucions definitives d’exclusió del procés selectiu, les contractacions, així com les resolucions per les quals es declara no superat el període de prova, podran ser impugnats per les persones interessades mitjançant la interposició de recurs contenciós administratiu davant del Jutjat del Contenciós Administratiu de Tarragona en el termini de dos mesos a partir de la data de la publicació, sens perjudici de la interposició prèvia de recurs potestatiu de reposició davant la presidència de l’entitat o autoritat en qui hagi delegat en el termini d’un mes a comptar de l’endemà de la seva publicació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antoni Garcia Jiménez - DNI ** (TCAT) el dia 09/06/2020 a les 14:07:01
 ```
 
 <!-- pàgina 11 -->
@@ -366,8 +348,6 @@ L’assistència dels membres del tribunal es retribuirà d’acord amb el que d
 Els actes de l’òrgan de selecció vinculen directament a l’administració convocant, encara que aquesta podrà procedir a la seva revisió de conformitat amb allò que es preveu als articles 106 i 111 de la llei 39/2015, supòsit en el què caldrà practicar de nou les proves o els tràmits afectats per les irregularitats 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antoni Garcia Jiménez - DNI ** (TCAT) el dia 09/06/2020 a les 14:07:01
 ```
 
 <!-- pàgina 12 -->
@@ -413,8 +393,6 @@ Prendre part en les proves selectives indicades i assumeixo el compromís de jur
 - Que reuneixo totes les condicions que s'exigeixen a les bases de la convocatòria, 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antoni Garcia Jiménez - DNI ** (TCAT) el dia 09/06/2020 a les 14:07:01
 ```
 
 <!-- pàgina 13 -->
@@ -440,8 +418,6 @@ Si la sol·licitud es presenta per mitjans electrònics aquesta documentació s�
 # **<u>l·lm. Sr. Alcalde de l'Ajuntament de Passanant i Belltall</u>** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antoni Garcia Jiménez - DNI ** (TCAT) el dia 09/06/2020 a les 14:07:01
 ```
 
 <!-- pàgina 14 -->
@@ -474,7 +450,5 @@ Localitat, data
 Signatura 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Antoni Garcia Jiménez - DNI ** (TCAT) el dia 09/06/2020 a les 14:07:01
 ```
 

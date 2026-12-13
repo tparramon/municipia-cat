@@ -57,7 +57,6 @@ obligatorietat sovint no es veu corresposta degut a la manca de recursos
 
 <!-- pàgina 2 -->
 
-Consell Comarcal del Pallars Jussà Ajuntament de Llimiana
 
 econòmics i tècnics municipals, que impedeixen dur a terme les diferents
 tasques en l'àmbit de la protecció civil.
@@ -95,7 +94,6 @@ protecció civil per part dels Ajuntaments de la comarca.
 
 <!-- pàgina 3 -->
 
-Consell Comarcal del Pallars Jussà Ajuntament de Llimiana
 
 VII. Que el Ple del Consell Comarcal ha aprovat el Pla d'Assistència i Suport
 als municipis en matèria de protecció civil de la comarca del Pallars Jussà
@@ -136,7 +134,6 @@ protecció civil - tant en la planificació i prevenció, com en l'emergència i
 
 <!-- pàgina 4 -->
 
-Consell Comarcal del Pallars Jussà Ajuntament de Llimiana
 
 la rehabilitació - per a la consecució de les finalitats bàsiques que estableix
 l'article 3 de la Llei de Protecció Civil de Catalunya.
@@ -186,7 +183,6 @@ funcionament del mateix i dotar-lo de la infraestructura de treball
 
 <!-- pàgina 5 -->
 
-Consell Comarcal del Pallars Jussà Ajuntament de Llimiana
 
 necessària, posant a la seva disposició les instal-lacions del Consell
 Comarcal i els mitjans i recursos disponibles.
@@ -233,7 +229,6 @@ l'Ajuntament beneficiari, qui s'haurà de fer càrrec de les despeses
 
 <!-- pàgina 6 -->
 
-Consell Comarcal del Pallars Jussà Ajuntament de Llimiana
 
 TERCER.- Compliment de l'article 50.3 de la Llei 4/97, de 20 de maig, de
 Protecció Civil de Catalunya
@@ -273,7 +268,6 @@ gener de 2018.
 
 <!-- pàgina 7 -->
 
-Consell Comarcal del Pallars Jussà Ajuntament de Llimiana
 
 Aquest conveni es prorrogarà any rere any si cap de les parts expressa el
 contrari, fins un màxim de 4 anys addicionals.
@@ -318,7 +312,6 @@ d'aplicació
 
 <!-- pàgina 8 -->
 
-Consell Comarcal del Pallars Jussà Ajuntament de Llimiana
 
 NOVÈ.- Jurisdicció competent
 
@@ -335,7 +328,6 @@ El President del Consell Comarcal L'Alcalde
 
 <!-- pàgina 9 -->
 
-Consell Comarcal del Pallars Jussà Ajuntament de Llimiana
 
 Annex 1
 

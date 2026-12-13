@@ -48,7 +48,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL200923 
 
 **<mark>9.- EXPEDIENT 2345/2023. CONTRACTACIÓ SERVEI DE SUPORT A L'ÀREA D'INTERVENCIÓ. 10.EXPEDIENT 2354/2023. CONTRACTACIÓ SERVEIS D'ENGINYERIA.</mark>** 
 
@@ -78,7 +77,6 @@ JGL200923
 
 <!-- pàgina 3 -->
 
-JGL200923 
 
 <mark>l’adquisició d’etiquetes  RFID per a CD/DVD</mark> 
 
@@ -108,7 +106,6 @@ JGL200923
 
 <!-- pàgina 4 -->
 
-JGL200923 
 
 <mark>Tercer. Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -140,7 +137,6 @@ JGL200923
 
 <!-- pàgina 5 -->
 
-JGL200923 
 
 # **<mark>DE SUBVENCIONS A ENTITATS ESPORTIVES PER A L’ANY 2023</mark>** 
 
@@ -171,7 +167,6 @@ JGL200923
 
 <!-- pàgina 6 -->
 
-JGL200923 
 
 <mark>El Ple de l’Ajuntament a la sessió celebrada el dia 18 de juliol de 2023 va aprovar les bases per a la concessió d’ajuts per a activitats extraescolars , les quals han restat exposades al públic per termini reglamentari, mitjançant edicte publicat al BOP del dia 2 d’agost i e- tauler de l’ajuntament.</mark> 
 
@@ -212,7 +207,6 @@ JGL200923
 
 <!-- pàgina 7 -->
 
-JGL200923 
 
 <mark>Termini de presentació de sol·licituds: del 21/09/2023 al 4/10/2023</mark> 
 
@@ -254,7 +248,6 @@ JGL200923
 
 <!-- pàgina 8 -->
 
-JGL200923 
 
 |Família amb algun membre discapacitat amb + un 33%|0,5|
 |---|---|
@@ -293,7 +286,6 @@ JGL200923
 
 <!-- pàgina 9 -->
 
-JGL200923 
 
 |Família de 4 membres - 2,1|Per sota de|Per sota de 19.522,00|de 21.474,00 €|de 23.426,00€ a|Per sobre de|
 |---|---|---|---|---|---|
@@ -338,7 +330,6 @@ JGL200923
 
 <!-- pàgina 10 -->
 
-JGL200923 
 
 
 # <mark>Barem econòmic:  (quadre d’imports)</mark> 
@@ -384,7 +375,6 @@ JGL200923
 
 <!-- pàgina 11 -->
 
-JGL200923 
 
 <mark>El Ple de l’Ajuntament a la sessió celebrada el dia 18 de juliol de 2023 va aprovar les bases per a la concessió d’ajuts d’escolarització i menjador de l’Escola Bressol Municipal, les quals han restat exposades al públic per termini reglamentari, mitjançant edicte publicat al BOP del dia 2 d’agost i e-tauler de l’ajuntament.</mark> 
 
@@ -426,7 +416,6 @@ JGL200923
 
 <!-- pàgina 12 -->
 
-JGL200923 
 
 <mark>Termini de presentació de sol·licituds: del 21/09/2023 al 4/10/2023</mark> 
 
@@ -474,7 +463,6 @@ JGL200923
 
 <!-- pàgina 13 -->
 
-JGL200923 
 
 <mark>Tercer. Aprovar i autoritzar la despesa per un import màxim de 15.800 € de l’aplicació pressupostària 3200-48000 “Beques Àrea d’Educació.</mark> 
 
@@ -511,7 +499,6 @@ JGL200923
 
 <!-- pàgina 14 -->
 
-JGL200923 
 
 <mark>Barem social:</mark> 
 
@@ -594,7 +581,6 @@ JGL200923
 
 <!-- pàgina 16 -->
 
-JGL200923 
 
 <mark>Vist l’informe d’inici d’expedient per a l’adjudicació dels serveis de suport a l’àrea d’intervenció.</mark> 
 
@@ -624,7 +610,6 @@ JGL200923
 
 <!-- pàgina 17 -->
 
-JGL200923 
 
 <mark>LOCAL EMPRESARIAL S.L. , amb CIF B17507732 amb càrrec a l’aplicació pressupostària de despesa  9200-22706 “Honoraris jurídics, tècnics i altres professionals”, de l’exercici vigent.</mark> 
 
@@ -656,7 +641,6 @@ JGL200923
 
 <!-- pàgina 18 -->
 
-JGL200923 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -685,7 +669,6 @@ JGL200923
 
 <!-- pàgina 19 -->
 
-JGL200923 
 
 <mark>el qual s'aprovava l'expedient i s'ordenava la seva publicació al perfil del contractant.</mark> 
 
@@ -714,7 +697,6 @@ JGL200923
 
 <!-- pàgina 20 -->
 
-JGL200923 
 
 <mark>Vist l'acord de la Junta de Govern de data 05 de juliol de 2023 mitjançant el qual s'aprovava l'expedient i s'ordenava la seva publicació al perfil del contractant.</mark> 
 
@@ -746,7 +728,6 @@ JGL200923
 
 <!-- pàgina 21 -->
 
-JGL200923 
 
 <mark>l'efecte i iniciar una nova licitació per tal d'obtenir el servei.</mark> 
 
@@ -779,7 +760,6 @@ JGL200923
 
 <!-- pàgina 22 -->
 
-JGL200923 
 
 <mark>assistents.</mark> 
 

@@ -81,8 +81,6 @@ D’acord amb els termes previstos a la normativa de règim jurídic de les admi
 1) Fotocòpia del DNI del/de la representant legal 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat - DNI ** (TCAT) el dia 16/09/2025 a les 19:23:11
 ```
 
 <!-- pàgina 3 -->
@@ -120,8 +118,6 @@ El procediment de concessió de les subvencions regulades a les presents Bases R
 Les subvencions s’atorgaran a aquelles entitats sol·licitants que obtinguin millor valoració un cop aplicats els criteris objectius determinats en la convocatòria i a la present base. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat - DNI ** (TCAT) el dia 16/09/2025 a les 19:23:11
 ```
 
 <!-- pàgina 4 -->
@@ -145,8 +141,6 @@ Per a la valoració de les sol·licituds presentades, únicament es tindran en c
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat - DNI ** (TCAT) el dia 16/09/2025 a les 19:23:11
 ```
 
 <!-- pàgina 5 -->
@@ -165,8 +159,6 @@ Maria Carme Amenós Fabregat - DNI ** (TCAT) el dia 16/09/2025 a les 19:23:11
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat - DNI ** (TCAT) el dia 16/09/2025 a les 19:23:11
 ```
 
 <!-- pàgina 6 -->
@@ -207,8 +199,6 @@ L’Ajuntament es reserva la facultat de no esgotar la partida pressupostària s
 L’import a concedir a cadascun dels projectes/activitats subvencionades es determinarà de forma proporcional entre les entitats sol·licitants, en relació als punts obtinguts en la valoració. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat - DNI ** (TCAT) el dia 16/09/2025 a les 19:23:11
 ```
 
 <!-- pàgina 7 -->
@@ -246,8 +236,6 @@ La Mesa de Valoració examinarà i valorarà les sol·licituds i el secretari fo
 L’Alcaldia serà l’Òrgan competent per a l’aprovació de la valoració dels expedients resolució i justificació dels atorgaments. L’òrgan competent per a la concessió podrà, discrecionalment, deixar desert el concurs o no esgotar el crèdit total previst. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat - DNI ** (TCAT) el dia 16/09/2025 a les 19:23:11
 ```
 
 <!-- pàgina 8 -->
@@ -273,8 +261,6 @@ Són obligacions dels/les beneficiaris/àries d’aquestes subvencions, a més d
 2. Els/les beneficiaris/àries hauran d’estar al corrent de les seves obligacions tributàries, amb la Seguretat Social i la Hisenda Local. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat - DNI ** (TCAT) el dia 16/09/2025 a les 19:23:11
 ```
 
 <!-- pàgina 9 -->
@@ -300,8 +286,6 @@ Maria Carme Amenós Fabregat - DNI ** (TCAT) el dia 16/09/2025 a les 19:23:11
 11. En virtut de l’article 15.2 de la Llei 19/2014, de 29 de desembre, de transparència, accés a la informació pública i bon govern, els beneficiaris de subvencions d’import superior a 10.000 euros, si són persones jurídiques, hauran de comunicar a l’Ajuntament la informació relativa a les retribucions de llurs òrgans de direcció o administració, a l’efecte de fer-les públiques. L’incompliment d’aquestes obligacions originarà les 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat - DNI ** (TCAT) el dia 16/09/2025 a les 19:23:11
 ```
 
 <!-- pàgina 10 -->
@@ -341,8 +325,6 @@ Pel que fa als conceptes que podran ser objecte de subvenció, amb caràcter gen
 - Despeses derivades de la realització d’auditories, serveis de gestoria i assessoria en matèria de gestió de recursos econòmics. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat - DNI ** (TCAT) el dia 16/09/2025 a les 19:23:11
 ```
 
 <!-- pàgina 11 -->
@@ -380,8 +362,6 @@ Podran subcontractar-se total o parcialment el desenvolupament d’aspectes conc
 El pagament de la subvenció concedida s’efectuarà contra expedient de justificació, i una vegada dictada la resolució. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat - DNI ** (TCAT) el dia 16/09/2025 a les 19:23:11
 ```
 
 <!-- pàgina 12 -->
@@ -421,8 +401,6 @@ En cas que la subvenció s’atorgui amb un pressupost estimat, s’han d’iden
 2) S’haurà d’indicar i justificar el cost real total de l’activitat subvencionada. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat - DNI ** (TCAT) el dia 16/09/2025 a les 19:23:11
 ```
 
 <!-- pàgina 13 -->
@@ -452,8 +430,6 @@ La documentació justificativa a presentar per l’entitat, un cop efectuat requ
 Els tres pressupostos que, en aplicació de l’article 31.3 de la Llei General de Subvencions, haurà d’haver sol·licitat el beneficiari, si s’escau. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat - DNI ** (TCAT) el dia 16/09/2025 a les 19:23:11
 ```
 
 <!-- pàgina 14 -->
@@ -483,8 +459,6 @@ b) Quan el/la beneficiari/ària hagi obtingut per a la mateixa actuació altres 
 c) Quan el/la beneficiari/ària no hagi justificat adequadament la totalitat de l’import exigit a les presents bases. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat - DNI ** (TCAT) el dia 16/09/2025 a les 19:23:11
 ```
 
 <!-- pàgina 15 -->
@@ -516,8 +490,6 @@ Les entitats beneficiàries hauran de fer constar la col·laboració de l’Ajun
 1.- Respondran solidàriament els membres de les entitats i persones que gaudeixin de la condició de persones beneficiàries. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat - DNI ** (TCAT) el dia 16/09/2025 a les 19:23:11
 ```
 
 <!-- pàgina 16 -->
@@ -545,7 +517,5 @@ Passanant, a la data de la signatura electrònica
 Maria Carme Amenós i Fabregat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Maria Carme Amenós Fabregat - DNI ** (TCAT) el dia 16/09/2025 a les 19:23:11
 ```
 

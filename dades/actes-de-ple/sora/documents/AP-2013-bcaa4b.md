@@ -83,7 +83,6 @@ Atès que el Ple de la Diputació de Barcelona del dia 31 de maig de 2012 va apr
 
 Atès que l’Ajuntament de Sora ha formulat petició de suport econòmic amb la finalitat de millora de la qualitat sanitària de l’aigua de consum humà. 
 
-AJUNTAMENT DE SORA – c/ Major, s/n – 08588 – SORA      Tfn: 93 852 91 93   email: sora@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -121,7 +120,6 @@ Vist que el Diputat delegat d’Infraestructures, Urbanisme i Habitatge comunica
 |Import estimat projecte||20.778,12€|
 
 
-AJUNTAMENT DE SORA – c/ Major, s/n – 08588 – SORA      Tfn: 93 852 91 93   email: sora@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -157,7 +155,6 @@ El Ple de l’Ajuntament, per unanimitat dels cinc membres de dret i de fet de l
 |1.210.00Manteniment/reparacions aigua, enllumenat|21.000,00|15.850,00|36.850,00|
 
 
-AJUNTAMENT DE SORA – c/ Major, s/n – 08588 – SORA      Tfn: 93 852 91 93   email: sora@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -190,7 +187,6 @@ La publicació dels textos actualitzats de les ordenances fiscals municipals res
 
 Així mateix, la Disposició addicional quarta, apartat 3, de la Llei General Tributària, i l’article 12  del text refós de la Llei reguladora de les Hisendes Locals possibiliten que les Entitats locals adaptin l’aplicació de la normativa tributària general al règim d’organització i funcionament propi de cada Entitat, previsió aquesta que justifica la proposta d’aprovar i mantenir actualitzada, amb les modificacions que s’escaiguin, 
 
-AJUNTAMENT DE SORA – c/ Major, s/n – 08588 – SORA      Tfn: 93 852 91 93   email: sora@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -234,7 +230,6 @@ Amb les especificacions que tot seguit s'indiquen per a cada una d'elles:
 
 ## <u>Ordenança Fiscal núm. 8 Reguladora de la Taxa per recollida, tractament i eliminació d’escombraries i altres residus urbans</u> 
 
-AJUNTAMENT DE SORA – c/ Major, s/n – 08588 – SORA      Tfn: 93 852 91 93   email: sora@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -276,7 +271,6 @@ AJUNTAMENT DE SORA – c/ Major, s/n – 08588 – SORA      Tfn: 93 852 91 93  
 
 De conformitat amb allò que preveuen els articles 49.b) de la Llei 7/1985, de 2 d’abril, reguladora de les Bases del Règim Local; 17.1 del text refós de la Llei reguladora de les Hisendes Locals aprovat pel Reial Decret Legislatiu 2/2004, de 5 de març, i 178 del Decret Legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text refós de la Llei Municipal i de Règim Local de Catalunya, els acords provisionals i les ordenances fiscals aprovades estaran exposats al públic a la Secretaria de l’Ajuntament durant 30 dies comptadors des de l'endemà de la publicació d’aquest anunci al “Butlletí Oficial de la Província”, perquè els interessats puguin examinar l’expedient i presentar-hi les 
 
-AJUNTAMENT DE SORA – c/ Major, s/n – 08588 – SORA      Tfn: 93 852 91 93   email: sora@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -316,4 +310,3 @@ Eudald Parcerisas i Camprubí Alcalde
 
 Valenti Costa i Casademunt Secretari-interventor Htat.. 
 
-AJUNTAMENT DE SORA – c/ Major, s/n – 08588 – SORA      Tfn: 93 852 91 93   email: sora@diba.cat

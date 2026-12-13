@@ -53,9 +53,7 @@ No estan subjectes a aquest Impost:
 
 <!-- pàgina 2 -->
 
-C/Església, núm.1 – **<u>08588 – SORA</u>** – Núm. RELC: 0827260009 NIF:P0827200G- Tel. 93 852 91 93 e-mail: sora@diba.cat 
 
-AJUNTAMENT DE SORA 
 
 
 3. L'adjudicació de la totalitat d'un bé immoble en favor d'un dels copropietaris efectuada com a conseqüència de la dissolució d'una comunitat de béns constituïda sobre un immoble de naturalesa indivisible. 
@@ -78,9 +76,7 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 3 -->
 
-C/Església, núm.1 – **<u>08588 – SORA</u>** – Núm. RELC: 0827260009 NIF:P0827200G- Tel. 93 852 91 93 e-mail: sora@diba.cat 
 
-AJUNTAMENT DE SORA 
 
 
 12.  Les aportacions o transmissions de béns immobles realitzades per la Societat de Gestió d'Actius Procedents de la Reestructuració Bancària (SAREB), o per les entitats constituïdes per aquesta per a complir amb el seu objecte social, als fons d'actius bancaris (FAB), a què es refereix la disposició addicional desena de la Llei 9/2012, de 14 de novembre, de reestructuració i resolució d'entitats de crèdit. 
@@ -105,7 +101,6 @@ Per a determinar la inexistència d'increment de valor no podran computar-se les
 
 # AJUNTAMENT DE SORA 
 
-C/Església, núm.1 – **<u>08588 – SORA</u>** – Núm. RELC: 0827260009 NIF:P0827200G- Tel. 93 852 91 93 e-mail: sora@diba.cat 
 
 Si l'adquisició o la transmissió hagués estat a títol lucratiu, per a comparar la inexistència d'increment de valor, es prendrà el més alt dels següents valors: el declarat en l'Impost sobre successions i donacions o el comprovat, en el seu cas, per l'Administració tributària. 
 
@@ -139,9 +134,7 @@ Així mateix, estan exempts d'aquest impost els increments de valor que es manif
 
 <!-- pàgina 5 -->
 
-C/Església, núm.1 – **<u>08588 – SORA</u>** – Núm. RELC: 0827260009 NIF:P0827200G- Tel. 93 852 91 93 e-mail: sora@diba.cat 
 
-AJUNTAMENT DE SORA 
 
 
 No serà d'aplicació aquesta exempció quan el deutor o garant transmetent o qualsevol altre membre de la seva unitat familiar disposi, en el moment de poder evitar la transmissió de l'habitatge, d'altres béns o drets en quantia suficient per a satisfer la totalitat del deute hipotecari. Es presumirà el compliment d'aquest requisit. No obstant, si amb posterioritat es comprova el contrari, es procedirà a practicar la liquidació tributària corresponent. 
@@ -172,9 +165,7 @@ f) Les persones o entitats a favor de les quals s'hagi reconegut l’exempció e
 
 <!-- pàgina 6 -->
 
-C/Església, núm.1 – **<u>08588 – SORA</u>** – Núm. RELC: 0827260009 NIF:P0827200G- Tel. 93 852 91 93 e-mail: sora@diba.cat 
 
-AJUNTAMENT DE SORA 
 
 
 ## **Article 6è.- Beneficis fiscals de concessió potestativa o quantia variable** 
@@ -201,9 +192,7 @@ La declaració d'especial interès o utilitat municipal correspondrà al Ple de 
 
 <!-- pàgina 7 -->
 
-C/Església, núm.1 – **<u>08588 – SORA</u>** – Núm. RELC: 0827260009 NIF:P0827200G- Tel. 93 852 91 93 e-mail: sora@diba.cat 
 
-AJUNTAMENT DE SORA 
 
 
 No obstant, quan el valor sigui conseqüència d’una Ponència de valors que no reflecteixi modificacions de planejament aprovades amb anterioritat, es podrà liquidar provisionalment aquest impost d’acord amb el mateix. En aquests casos, en la liquidació definitiva s’aplicarà el valor dels terrenys obtingut conforme als procediments de valoració col·lectiva que s’instruïssin, referit al moment del meritament. Quan aquesta data no coincideixi amb la data d’efectivitat dels nous valors cadastrals, aquests es corregiran aplicant els coeficients d’actualització que corresponguin, establerts a l’efecte en les lleis de pressupostos generals de l’Estat. 
@@ -234,9 +223,7 @@ El dret real de superfície s'ha de fixar d'acord amb les regles de l'usdefruit 
 
 <!-- pàgina 8 -->
 
-C/Església, núm.1 – **<u>08588 – SORA</u>** – Núm. RELC: 0827260009 NIF:P0827200G- Tel. 93 852 91 93 e-mail: sora@diba.cat 
 
-AJUNTAMENT DE SORA 
 
 
 ## E) Altres drets reals 
@@ -272,9 +259,7 @@ Si com a conseqüència de l'actualització dels coeficients màxims establerts 
 
 <!-- pàgina 9 -->
 
-C/Església, núm.1 – **<u>08588 – SORA</u>** – Núm. RELC: 0827260009 NIF:P0827200G- Tel. 93 852 91 93 e-mail: sora@diba.cat 
 
-AJUNTAMENT DE SORA 
 
 
 9. Quan, a instància del subjecte passiu, conforme al procediment establert a l'article 104.5 del TRLRHL, es constati que l'import de l'increment de valor és inferior a l'import de la base imposable determinada de conformitat amb el que es preveu en aquesta ordenança, es prendrà com a base imposable l'import del dit increment de valor. 
@@ -312,9 +297,7 @@ La quota serà el resultat d'aplicar a la base imposable el tipus de gravamen se
 
 <!-- pàgina 10 -->
 
-C/Església, núm.1 – **<u>08588 – SORA</u>** – Núm. RELC: 0827260009 NIF:P0827200G- Tel. 93 852 91 93 e-mail: sora@diba.cat 
 
-AJUNTAMENT DE SORA 
 
 
 2. El període de generació és el temps durant el qual s'ha fet palès l'increment de valor que grava l'impost. Per a la seva determinació es prendran els anys complets transcorreguts entre la data de l'anterior adquisició del terreny de què es tracti o de la constitució o transmissió igualment anterior d'un dret real de gaudi limitatiu del domini sobre aquest i la data de realització del nou fet imposable, sense considerar les fraccions d'any. 
@@ -345,9 +328,7 @@ En cas que el període de generació sigui inferior a un any, es prendrà el nom
 
 <!-- pàgina 11 -->
 
-C/Església, núm.1 – **<u>08588 – SORA</u>** – Núm. RELC: 0827260009 NIF:P0827200G- Tel. 93 852 91 93 e-mail: sora@diba.cat 
 
-AJUNTAMENT DE SORA 
 
 
 2. Tant l’autoliquidació com, si escau, la declaració, s’han de formalitzar segons el model que l’Ajuntament ha determinat, on s’hi contindran els elements de la relació tributària imprescindibles per comprovar o practicar la liquidació corresponent. 
@@ -380,9 +361,7 @@ No es concedirà la pròrroga quan la sol·licitud es presenti després d’have
 
 <!-- pàgina 12 -->
 
-C/Església, núm.1 – **<u>08588 – SORA</u>** – Núm. RELC: 0827260009 NIF:P0827200G- Tel. 93 852 91 93 e-mail: sora@diba.cat 
 
-AJUNTAMENT DE SORA 
 
 
 9. Els notaris per tal de donar compliment a l'obligació de comunicar a l'Ajuntament una relació comprensiva de tots els documents que han autoritzat i en els que s'hi continguin els fets, els actes o els negocis jurídics que posin de relleu la realització del fet imposable d'aquest impost, remetran mensualment i per via telemàtica a la plataforma del Consell General del Notariat un índex informatitzat, el qual, una vegada processat i verificat, es posarà a disposició de l'Ajuntament per tal que pugui obtenir-lo mitjançant comunicacions telemàtiques entre tots dos servidors. El mateix procediment es farà servir per comunicar a l'Ajuntament la relació dels documents privats comprensius dels mateixos fets, actes o negocis jurídics, que els hagin estat presentats per a coneixement i legitimació de firmes. El que es preveu en aquest apartat s'entén sense perjudici del deure general de col·laboració establert en la Llei general tributària. 
@@ -411,9 +390,7 @@ Els notaris advertiran expressament als compareixents en els documents que autor
 
 <!-- pàgina 13 -->
 
-C/Església, núm.1 – **<u>08588 – SORA</u>** – Núm. RELC: 0827260009 NIF:P0827200G- Tel. 93 852 91 93 e-mail: sora@diba.cat 
 
-AJUNTAMENT DE SORA 
 
 
 4. Totes les actuacions de gestió i recaptació que dugui a terme l'Organisme de Gestió Tributària s'ajustaran al que preveu la normativa vigent i la seva Ordenança general de gestió, liquidació, inspecció i recaptació dels ingressos de dret públic, la gestió dels quals ha estat delegada en la Diputació de Barcelona o es realitza mitjançant col·laboració interadministrativa. 

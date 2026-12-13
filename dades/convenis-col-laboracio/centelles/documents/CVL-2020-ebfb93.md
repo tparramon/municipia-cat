@@ -165,10 +165,7 @@ nivells d'acció:
 
 <!-- pàgina 3 -->
 
-DOCUMENT
-CONV
 
-ÒRGAN REFERÈNCIA
 SERVEIS SOCIALS 7007-000010-2019
 
 SIGNATURES
@@ -236,10 +233,7 @@ durant la vigència d'aquest conveni.
 
 <!-- pàgina 4 -->
 
-DOCUMENT
-CONV
 
-ÒRGAN REFERÈNCIA
 SERVEIS SOCIALS 7007-000010-2019
 
 SIGNATURES
@@ -305,10 +299,7 @@ l'Administració de la Generalitat sol:liciti col-laboració.
 
 <!-- pàgina 5 -->
 
-DOCUMENT
-CONV
 
-ÒRGAN REFERÈNCIA
 SERVEIS SOCIALS 7007-000010-2019
 
 SIGNATURES
@@ -372,10 +363,7 @@ concreten a cada una de les fitxes.
 
 <!-- pàgina 6 -->
 
-DOCUMENT
-CONV
 
-ÒRGAN REFERÈNCIA
 SERVEIS SOCIALS 7007-000010-2019
 
 SIGNATURES
@@ -443,10 +431,7 @@ m) Gestionar la tramitació de les prestacions econòmiques.
 
 <!-- pàgina 7 -->
 
-DOCUMENT
-CONV
 
-ÒRGAN REFERÈNCIA
 SERVEIS SOCIALS 7007-000010-2019
 
 SIGNATURES
@@ -517,10 +502,7 @@ despeses de personal, incorporat a la fitxa 1.
 
 <!-- pàgina 8 -->
 
-DOCUMENT
-CONV
 
-ÒRGAN REFERÈNCIA
 SERVEIS SOCIALS 7007-000010-2019
 
 SIGNATURES

@@ -56,12 +56,10 @@ S’excusa el regidor Llorenç Montalà Balcells.
 
 <!-- pàgina 2 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
 
-Núm. Exp.: 2016-170 
 
 ## 1.APROVACIÓ ACTA ORDINÀRIA 21/06/2016 
 
@@ -106,12 +104,10 @@ Atès que s’ha publicat l’Ordre de festes laborals per a l’any 2017, la Co
 
 <!-- pàgina 3 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
 
-Núm. Exp.: 2016-170 
 
 #### **FONAMENTS JURÍDICS** 
 
@@ -157,11 +153,9 @@ Son destinataris dels ajuts, els escolars de les famílies que assisteixen a cen
 
 <!-- pàgina 4 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016-170 
 
 
 3.3 Es concedirà una ajuda de 80 euros per alumne d’ educació secundaria a batxillerat. 3.4 Es concedirà una ajuda de 100 euros per estudis universitaris o cicles formatius de grau superior. 
@@ -208,11 +202,9 @@ La proposta s’aprova per unanimitat.
 
 <!-- pàgina 5 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016-170 
 
 
 PILES PEL PLA COMARCAL D’INVERSIONS EN MILLORA DE CAMINS, ANY 2016. 
@@ -255,11 +247,9 @@ La finalitat és oferir a l’ajuntament de LES PILES una subvenció per a inver
 
 <!-- pàgina 6 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016-170 
 
 
 L’ajuntament de LES PILES, mitjançant aquest conveni, declara de manera expressa i responsable que no és deutor per cap concepte amb el Consell Comarcal de la Conca de Barberà i que està al corrent del compliment de les seves obligacions tributàries amb l’Agència Estatal d’Administració Tributària (AEAT) i amb la Tresoreria General de la Seguretat Social (TGSS), i que per tant compleix amb els requisits generals que estableix la Llei general de subvencions i les Bases generals de subvencions de la Diputació de Tarragona, per a ser beneficiari d'una subvenció pública. 
@@ -294,11 +284,9 @@ La justificació de la despesa efectuada s’haurà de presentar al registre del
 
 <!-- pàgina 7 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016-170 
 
 
 ### **Setena. Pagament** 
@@ -333,12 +321,10 @@ El President del Consell Comarcal L’Alcalde de l’Ajuntament de
 
 <!-- pàgina 8 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016-170 
 
 de la Conca de Barberà LES PILES 
 
@@ -370,11 +356,9 @@ SEGON. Obrir un període d'informació pública per un termini de trenta dies mi
 
 <!-- pàgina 9 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016-170 
 
 
 gran tiratge a Catalunya i en un altre d’àmbit local, als efectes de presentació de possibles al·legacions. També se’n farà la publicitat per mitjans telemàtics. 
@@ -405,12 +389,10 @@ Es proposa aprovar inicialment una modificació puntual de les normes subsidiàr
 
 <!-- pàgina 10 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
 
-Núm. Exp.: 2016-170 
 
 ACORD DEL PLE 
 
@@ -438,12 +420,10 @@ Contra la resta d’acords, per tractar-se d’actes administratius de tràmit n
 
 <!-- pàgina 11 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
 
-Núm. Exp.: 2016-170 
 
 Les Piles, 30 de setembre  de 2016 
 
@@ -490,11 +470,9 @@ En el cas d’agrupació en un únic document de cobrament de totes les quotes, 
 
 <!-- pàgina 12 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016-170 
 
 
 3. En relació amb l’anterior apartat és d’aplicació el que s’estableix a l’apartat 4 de l’article 2 d’aquesta Ordenança. 
@@ -533,12 +511,10 @@ Amb la sol·licitud cal adjuntar la següent documentació:
 
 <!-- pàgina 13 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
 
-Núm. Exp.: 2016-170 
 
 Anualment caldrà aportar un certificat expedit per la direcció facultativa de les obres sobre l’estat d’execució de les mateixes i sobre les obres d’urbanització i construcció efectivament realitzades, quan es pretengui renovar la bonificació passat el primer exercici. 
 
@@ -571,11 +547,9 @@ Es consideren titulars de les famílies nombroses tant els titulars com els coti
 
 <!-- pàgina 14 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016-170 
 
 
 No procedirà la bonificació quan la instal·lació dels sistemes per a l’aprofitament tèrmic o elèctric de l’energia provinent del sol siguin obligatòries d’acord amb la normativa específica en la matèria. 
@@ -623,11 +597,9 @@ _d) contemplen_ el compliment de l’anivellament pressupostari _e) contemplen_ 
 
 <!-- pàgina 15 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016-170 
 
 
 2. Les modificacions més significatives en relació a la previsió de la liquidació de l’exercici 2016 són les següents: 

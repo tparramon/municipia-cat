@@ -33,9 +33,7 @@ Ajuntament Susqueda
 
 Fundació Carles Pi i Sunyer d'estudis autonòmics i locals Edició: novembre 2022 Amb la col·laboració de: 
 
-<mark>4</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 5 -->
 
@@ -69,9 +67,7 @@ Ajuntament Susqueda
 |Municipis que han participat.................................................|................<br>39|
 
 
-<mark>5</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 7 -->
 
@@ -93,9 +89,7 @@ Direcció General de Bon Govern, Innovació i Qualitat Democràtiques. Departame
 
 Barcelona, novembre de 2022 
 
-<mark>7</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 9 -->
 
@@ -132,9 +126,7 @@ En aquesta edició del Panel es va realitzar un qüestionari ampli pels municipi
 
 8. L'anàlisi estadística de les enquestes i la recodificació de les preguntes obertes ha estat realitzada des de la Fundació Carles Pi i Sunyer. Totes les recodificacions poden consultar-se a la pàgina web de la Fundació: www.pisunyer.org. 
 
-<mark>9</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 10 -->
 
@@ -144,9 +136,7 @@ Ajuntament Susqueda
 
 La informació referida a cada municipi que inclou valoracions qualitatives és confidencial i només està a disposició dels responsables de l'Ajuntament. Per aquest motiu, us preguem que no feu difusió d'aquest material més enllà dels objectius pels quals està concebut, és a dir, com a eina de treball al servei del món local català. 
 
-<mark>10</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 11 -->
 
@@ -190,9 +180,7 @@ En aquest apartat s'han seleccionat un conjunt d'indicadors rellevants sobre act
 |Equipaments municipals gestionats per entitats|44,6|32,9||
 
 
-<mark>11</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 12 -->
 
@@ -206,9 +194,7 @@ Ajuntament Susqueda
 |Treballadors/es participació ciutadana|47,1|7,0||
 
 
-<mark>12</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 13 -->
 
@@ -216,9 +202,7 @@ Ajuntament Susqueda
 
 En aquesta secció es desenvolupen les actuacions impulsades pels ajuntaments en temes de participació ciutadana l'any 2021 i fins al mes de juliol de 2022. 
 
-<mark>13</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 15 -->
 
@@ -264,9 +248,7 @@ Primer objectiu de treball en matèria de participació ciutadana. Percentatge d
 |No està regulada|47,0|85,7||
 
 
-<mark>15</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 16 -->
 
@@ -313,9 +295,7 @@ Ajuntament Susqueda
 |Altres|13,9|12,5||
 
 
-<mark>16</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 17 -->
 
@@ -360,9 +340,7 @@ Ajuntament Susqueda
 |5 (afectació molt alta)|18,3|21,7||
 
 
-<mark>17</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 18 -->
 
@@ -418,9 +396,7 @@ Nombre d'òrgans de participació ciutadana vigents. Percentatge d'ajuntaments d
 |Altres|3,8|0,0||
 
 
-<mark>18</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 19 -->
 
@@ -462,9 +438,7 @@ Ajuntament Susqueda
 |Mitjana per municipi|2,4|0,5|
 
 
-<mark>19</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 20 -->
 
@@ -514,9 +488,7 @@ Any de realització dels processos de participació ciutadana. Nombre de process
 |Mitjana de processos participatius vinculats a ordenances|0,5|0,1|
 
 
-<mark>20</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 21 -->
 
@@ -552,9 +524,7 @@ Ajuntament Susqueda
 |Altres|10,4|1,4||
 
 
-<mark>21</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 22 -->
 
@@ -601,9 +571,7 @@ Ciutadans i entitats que han participat en els processos
 |Processos participatius vinculats a ordenances|34,0|26,3|
 
 
-<mark>22</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 23 -->
 
@@ -644,9 +612,7 @@ Actors que han gestionat els diferents tipus de processos participatius. Percent
 |Altres ens|1,2|0,0||
 
 
-<mark>23</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 24 -->
 
@@ -690,9 +656,7 @@ Existència d'intervencions de ciutadans i/o entitats als plens de l'Ajuntament 
 |No|95,7|95,8||
 
 
-<mark>24</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 25 -->
 
@@ -736,9 +700,7 @@ Ajuntament Susqueda
 |No|40,9|57,1||
 
 
-<mark>25</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 26 -->
 
@@ -760,9 +722,7 @@ Utilització d'algun mecanisme digital-telemàtic per promoure les consultes ciu
 |No|37,0|66,7||
 
 
-<mark>26</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 27 -->
 
@@ -810,9 +770,7 @@ Ajuntament Susqueda
 |Mancomunitat [n=6]|0,0|83,3|16,7|
 
 
-<mark>27</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 28 -->
 
@@ -855,9 +813,7 @@ Ajuntament Susqueda
 |Cap conveni vigent|76,7|82,0||
 
 
-<mark>28</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 29 -->
 
@@ -898,9 +854,7 @@ Ajuntament Susqueda
 |No|57,2|88,4||
 
 
-<mark>29</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 30 -->
 
@@ -940,9 +894,7 @@ Ajuntament Susqueda
 |Altres|6,4|7,1||
 
 
-<mark>30</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 31 -->
 
@@ -965,9 +917,7 @@ Ajuntament Susqueda
 
 * Hi ha equipaments que presten serveis en diferents àmbits 
 
-<mark>31</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 32 -->
 
@@ -1009,9 +959,7 @@ Existència d'un organisme tècnic o administratiu (servei o unitat) especialitz
 |Creat fa més de dos mandats|49,0|40,0||
 
 
-<mark>32</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 33 -->
 
@@ -1060,9 +1008,7 @@ Existència de treballadors/es (tècnics o similars) dedicats a l'àmbit de part
 |Altres tipus de contractes|91,3|6,9|1,5|0,3|
 
 
-<mark>33</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 34 -->
 
@@ -1115,9 +1061,7 @@ Dedicació dels treballadors/es (tècnics o similars). Percentatge de treballado
 |Post-universitari|39,8|||
 
 
-<mark>34</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 35 -->
 
@@ -1143,9 +1087,7 @@ Ajuntament Susqueda
 |No|52,4|82,6||
 
 
-<mark>35</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 36 -->
 
@@ -1178,17 +1120,13 @@ Ajuntament Susqueda
 
 *Aquestes percepcions han estat preguntades tan sols a municipis majors de 10.000 habitants. 
 
-<mark>36</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 37 -->
 
 II. ANNEX. MUNICIPIS PARTICIPANTS 
 
-<mark>37</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 39 -->
 
@@ -1208,9 +1146,7 @@ De 1.001 a 2.500 habitants
 
 Vallbona de les Monges Anglesola Vilallonga de Ter Arbeca Vilamòs Avià Vilanova de l'Aguda Avinyó Vilanova de Prades Bagà Vilanova de Sau Bellcaire d'Urgell Viver i Serrateix Bellvei Benavent de Segrià De 501 a 1.000 habitants Bordils Botarell Àger Cabrera d'Anoia L'Albiol Calders Albons Casserres Belianes Castellnou de Bages Bellcaire d'Empordà Castellví de la Marca Bonastre Castellví de Rosanes Borrassà La Cellera de Ter Campins Corbins Canet d'Adri L'Esquirol Capmany Figaró-Montmany Castellcir Fontcoberta Castellfollit de la Roca Golmés Castelló de Farfanya La Granada Castellolí Horta de Sant Joan Castellserà Ivars d'Urgell Cornudella de Montsant Llorenç del Penedès Jorba Mediona Les Cabanyes Miralcamp Les Masies de Roda Montesquiu Montgai Oliana Muntanyola Olost La Nou de Gaià El Palau d'Anglesola Olius Peralada Olvan La Pobla de Claramunt Òrrius La Pobla de Lillet Os de Balaguer Les Preses Rajadell Ribes de Freser Rellinars Sant Cugat Sesgarrigues Sant Bartomeu del Grau Sant Guim de Freixenet Sant Jaume de Llierca Sant Llorenç d'Hortons Sant Joan de Mollet Sant Martí de Tous 
 
-<mark>39</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 40 -->
 
@@ -1232,9 +1168,7 @@ De 10.001 a 20.000 habitants
 
 Abrera Argentona Badia del Vallès Balaguer Berga Caldes de Montbui Calella Calonge Canet de Mar Canovelles Cardedeu Cassà de la Selva Castell-Platja d'Aro Castellbisbal Castelló d'Empúries Corbera de Llobregat Cubelles Cunit L'Escala La Garriga La Llagosta La Ràpita La Roca del Vallès La Seu d'Urgell Lliçà d'Amunt Llinars del Vallès Malgrat de Mar Mollerussa Mont-roig del Camp Montgat Montornès del Vallès Palamós Palau-solità i Plegamans 
 
-<mark>40</mark> 
 
-Ajuntament Susqueda
 
 <!-- pàgina 41 -->
 
@@ -1252,7 +1186,5 @@ Amposta Banyoles Barberà del Vallès Blanes Calafell Cambrils Castellar del Val
 
 Badalona Girona L'Hospitalet de Llobregat Lleida Mataró Reus Sabadell Santa Coloma de Gramenet Tarragona Terrassa 
 
-<mark>41</mark> 
 
-Ajuntament Susqueda
 

@@ -88,7 +88,6 @@ Url de validació hitps://simplitica, diputaciolleida, caVABSIS/absDatos/186/ASP
 
 CONSELL GOMARGAL
 DEL PALLARS SOBIRÀ
-AJUNTAMENT DE BAIX PALLARS
 
 realització de tasques de millora i manteniment dels espais i
 infraestructures comarcals que suposen millorar l'atractiu turístic de
@@ -159,7 +158,6 @@ Urt de validació https://simplifica.diputaciolleida. caVABSIS/absDatos/1 86/ASP
 CONSELL COMARCAL
 DEL PALLARS SOBIRÀ
 
-AJUNTAMENT DE BAIX PALLARS
 
 d'interès general als municipis i a tota la geografia del territori.
 Aquesta subvenció es va publicar a l'ordre TSF/296/2016, de 2 de
@@ -220,7 +218,6 @@ Url de validació hitps://simplifica. diputaciolleida. caVABSIS/absDatos/186/ASP
 
 CONSELL COMARCAL
 DEL PALLARS SOBIRÀ S
-AJUNTAMENT DE BAIX PALLARS
 
 3.- Facilita al Consell Comarcal tots els informes de seguiment de les
 activitats realitzades per poder-ho incloure a l'expedient.
@@ -290,7 +287,6 @@ Urt de validació hltps://simplifica. diputaciolleida. caVABSIS/absDatos/186/A S
 
 CONSELL COMARÇAL,
 DEL PALLARS SOBIRA í
-AJUNTAMENT DE BAIX PALLARS
 
 CINQUENA.- Incompliment de pactes
 
@@ -357,7 +353,6 @@ Uri de validació https:/fsimplifica. diputaciolleida. caVABSIS/absDatos/186/ASP
 
 CONSELL COMARCAL
 DEL PALLARS SOBIRÀ
-AJUNTAMENT DE BAIX PALLARS
 
 VUITENA.- Protecció de dades.
 

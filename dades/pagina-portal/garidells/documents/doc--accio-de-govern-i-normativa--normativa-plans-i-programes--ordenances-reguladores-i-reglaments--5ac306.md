@@ -68,7 +68,6 @@ No obstant, l’Administració podrà rectificar el domicili tributari dels subj
 
 3. En el cas de societats o entitats dissoltes i liquidades, llurs obligacions tributàries pendents es transmetran als socis o partícips en el capital, que 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 3 -->
 
@@ -98,7 +97,6 @@ a) Quan s’ha comès una infracció tributària simple, de l’import de la san
 
 # **Article 7. Quota** 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 4 -->
 
@@ -118,7 +116,6 @@ Sense xifra neta de negoci o activitat iniciada al 2002: coeficient del 1,31
 
 3. Tractant-se d’espectacles, quan les quotes estiguin establertes per actuacions aïllades, l’acreditament es produeix per la realització de cadascuna d’elles, i caldrà presentar les corresponents declaracions. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 5 -->
 
@@ -142,7 +139,6 @@ f) Quan es tracti de quotes municipals i el subjecte passiu disposi, exclusivame
 
 4. La matrícula es posarà a disposició del públic en aquest Ajuntament des de l’1 al 15 d’abril. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 6 -->
 
@@ -162,7 +158,6 @@ Quan es tributi per quota municipal i es disposi de locals en els quals no s’e
 
 La gestió, liquidació, inspecció i recaptació i la revisió dels actes dictats en via de gestió tributària, es realitzarà per aquest Ajuntament o entitat que tingui delegada la gestió censal, tributària i la inspecció del Tribut i comprendrà la formació dels censos de l’impost, la qualificació de les activitats econòmiques, l’assenyalament 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 7 -->
 
@@ -184,7 +179,6 @@ Els subjectes passius presentaran la corresponent declaració, en el termini del
 
 1. Estan exempts d’aquest impost: 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 8 -->
 
@@ -210,7 +204,6 @@ h) La Creu Roja Espanyola. i) Els subjectes passius als quals els és d’aplica
 
 4. Les fundacions i associacions que compleixin els requisits establert en el capítol I del títol II de la Llei 49/2002, de 23 de desembre, de Règim fiscal de les 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 9 -->
 
@@ -232,5 +225,4 @@ Aquesta ordenança fiscal, aprovada provisionalment pel Ple de la Corporació en
 
 Aquesta ordenança fiscal, aprovada pel Ple en sessió celebrada el 5 d’octubre de 2015 comença a regir el dia 1r. de gener de 2016, i continua vigent mentre no se n’acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats, resten vigents BOP 288 del 14/12/2015 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 

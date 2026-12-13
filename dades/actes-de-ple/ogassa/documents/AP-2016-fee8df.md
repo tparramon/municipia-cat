@@ -83,7 +83,6 @@ N.I.F. P17.11900 - 1
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Riporès)
 
 en terreny forestal, modificada per la Llei 2/2014, del 27 de gener, de mesures fiscals,
@@ -135,14 +134,12 @@ LLICENCIES D'OBRES
 Es dóna compte al Ple dels Decrets de l'alcaldia d'atorgament de llicències d'obres
 seguents:
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassaQdddgi.cat
 
 N.L.F. P17.11900 - I
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Riporès)
 
 I. Decret de 26 de setembre de 2016, per les obres descrites en el projecte bàsic i
@@ -190,14 +187,12 @@ I IMPOSTOS DIRECTES 67.000,00
 4 TRANSFERÈNCIES CORRENTS 114.900,00
 5 INGRESSOS PATRIMONIALS 74.700,00
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassaEdddgi.cat
 
 N.I.F. P17.11900 - 1
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT
 17861 D'OGASSA (piporès)
 
 B. OPERACIONS DE CAPITAL
@@ -236,13 +231,11 @@ B. OPERACIONS DE CAPITAL
 7 TRANSFERÈNCIES DE CAPITAL 0,00
 8 VARIACIÓ D'ACTIUS FINANCERS 0,00
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassaldddgi.cat
 N.LF. P17.11900 -1
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT
 17861 D'OGASSA (pipotès)
 
 9 VARIACIÓ DE PASSIUS FINANCERS 0,00
@@ -288,14 +281,12 @@ I ITOTAL INGRESSOS ........c.......:. —/383.000,00)
 
 DESPESES
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassaEdddgi.cat
 
 N.I.F. P17.11900 - I
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT
 17861 D'OGASSA (pipotès)
 
 . CAPÍTO : DENOMINACIÓ . EUROS
@@ -324,7 +315,6 @@ FUNCIONARI
 b) PLANTILLA PERSONAL LABORAL NOMBRE j NOMBRE j GRUP
 PLACES (VACANTS
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 
 E.mail: ogassaQdddgi.cat
 N.LF. P17.11900-1
@@ -333,7 +323,6 @@ N.LF. P17.11900-1
 
 y
 
-AJUNTAMENT
 17861 D'OGASSA (qipotès)
 
 - IV. PERSONAL D'OFICIS
@@ -375,13 +364,11 @@ EXERCICI 2017
 Els membres de la Corporació decideixen no fer cap modificació de les Ordenances
 Fiscals per a l'exercici 2017.
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassadddgi.cat
 N.LF. P17.11900 -I
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Riporès)
 
 7. PROPOSTA D'APROVACIÓ DE FORMALITZACIÓ DEL CONTRACTE DE
@@ -432,13 +419,11 @@ unanimitat dels membres de la Corporació.
 8. DONAR COMPTE DEL CALENDARI ANUAL DE PLENS ORDINARIS PER
 A L'ANY 2017
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassaldddgi.cat
 N.LF. P17.11900 - I
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Ripotès)
 
 Es dóna compte al Ple del calendari de plens ordinaris per a l'any 2017, d'acord amb
@@ -489,13 +474,11 @@ administratives, financeres i del sector públic.
 Segon.- Comunicar l'adopció d'aquests acords a la Diputació de Girona i al Consell
 Comarcal del Ripollès, als efectes corresponents.
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassaQdddgi.cat
 N.LF. P17.11900 - I
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Ripolès)
 
 Tercer.- Facultar, tan àmpliament com en dret sigui menester a l'alcalde per a la
@@ -541,7 +524,6 @@ i a més, Endesa en demana 8.000 € a l'avançada.
 11.6.El senyor alcalde informa que s'ha fet anar a un geotècnic a Ca l'Armengol a fi de
 mirar-se el problema. Sembla ser que a causa del riu, el terreny s'erosiona i això
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassaQdddgi.cat
 N.LF. P17.11900 - I
 
@@ -549,7 +531,6 @@ N.LF. P17.11900 - I
 
 vs
 
-AJUNTAMENT
 17861 D'OGASSA (pipolès)
 
 provoca esllavissades. Antigament, era una terrallera i s'anava reemplenant. Hi ha
@@ -572,6 +553,5 @@ La di dis
 
 Miriata Garea i Gil
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassaEdddgi.cat
 N.LF. P17.11900 -I

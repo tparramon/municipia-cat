@@ -90,7 +90,6 @@ En data 30 de setembre de 2024, l’enginyer municipal emet informe que es repro
 |**_Titular:_**|_M.C.V. (***8463**)_|
 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -128,7 +127,6 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 **Primer.** Autoritzar la transmissió de l’activitat de taller de reparació de vehicles, situat al carrer Puigmal, número 14 de Balenyà, a favor del Sr. S.C.D., amb DNI número ***9268**, per a exercir l’activitat. Fer esment que el nou titular se subroga amb els drets i 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -160,7 +158,6 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 **Primer** .- Aprovar el contracte menor relatiu al servei de Projecte de Reforç escolar pel curs 24-25 amb càrrec a les aplicacions pressupostàries 323 2269916 PROJECTE EDUCATIU DE POBLE (PEP)  i 323 2269917 DESPESES INSTITUT ESCOLA dels anys 2024 i 2025, per un import total de 9.894,16 euros. IVA inclòs. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -198,7 +195,6 @@ Verificada la documentació aportada,
 
 INFORMO 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -226,7 +222,6 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 ## S’ACORDA PER UNANIMITAT: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -258,7 +253,6 @@ El sorteig és obert a totes les persones de més de 16 anys que comprin als com
 
 ## **<u>3.- Termini</u>** 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -286,7 +280,6 @@ Segon: Publicar les esmentades bases a la web de l’ajuntament i al taulell d�
 
 **<u>REQUERIMENT DE DOCUMENTACIÓ  PEL CONTRACTE DE SUBMINISTRAMENT D’UN CAMIÓ ELÈCTRIC DESTINAT A LA BRIGADA MUNICIPAL DE L’AJUNTMENT DE BALENYÀ, DINS DEL PLA DE RECUPERACIÓ, TRANSFORMACIÓ I RESILIÈNCIA, FINANÇAT PELS FONS NEXT GENERATION EU</u>** 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 9 -->
 
@@ -320,7 +313,6 @@ En relació a la documentació presentada en data 3 d’octubre de 2024, com a r
 
 - c) Certificat de classificació corresponent o, si s’escau, documentació acreditativa del compliment dels requisits específics de solvència econòmica. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 10 -->
 
@@ -356,7 +348,6 @@ En data 7 d’octubre de 2024, l’enginyer municipal va emetre informe que es r
 
 **“** **_Assumpte:_** _Obertura d’establiments, canvi de titularitat perruqueria home_ 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 11 -->
 
@@ -386,7 +377,6 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 **Primer.** Autoritzar la transmissió de l’activitat de perruqueria d’home, situada al carrer Major, número 3 baixos, porta 4 de Balenyà, a favor del Sr. M.A.K., amb DNI número ***4966**, per a exercir l’activitat. Fer esment que el nou titular se subroga amb els drets i deures derivats de l’autorització, i les responsabilitats i les obligacions de l’antic titular seran assumits pel nou titular. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 12 -->
 
@@ -412,7 +402,6 @@ Vist que l’informe de l’Arquitecte, de data 10 de setembre de 2024, confirma
 
 Vist l’informe jurídic de la Secretaria Municipal que consta a l’expedient, aquest, entre d’altres manifesta el sentit de la jurisprudència del Tribunal Suprem, on s’estableix que una llicència d'obra vàlida i ajustada a dret en el moment de la seva concessió genera drets consolidats si el titular de la llicència ha actuat conforme als requisits legals, iniciant i avançant les obres dins del termini legal establert; i que considera que si una condició 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 13 -->
 
@@ -440,7 +429,6 @@ Un cop efectuada la declaració d’urgència a què es refereix l’article 83 
 
 Vist que en data 3 d’octubre de 2024 la Mesa de contractació reunida a la seu de l’Ajuntament de Balenyà va procedir a l’obertura del sobre de la documentació administrativa de la licitació per a la contractació mitjançant procediment obert de les obres previstes del projecte bàsic i executiu per a la posada en servei del dipòsit d’aigua de les monges, al municipi de Balenyà, presentant-se les següents empreses: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 14 -->
 
@@ -460,7 +448,6 @@ Vist que analitzades les ofertes i segons la clàusula 17 dels Plecs de clàusul
 
 Vist que la Mesa de contractació tal i com preveu la Llei de contractes fa la classificació de les empreses presentades per elevar-ho posteriorment a la Junta de Govern, quedant de la següent manera: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 15 -->
 
@@ -482,7 +469,6 @@ Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –
 |3 CORPI OBRES I PROMOCIONS, S.L.||48,|80||**2**||
 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 16 -->
 

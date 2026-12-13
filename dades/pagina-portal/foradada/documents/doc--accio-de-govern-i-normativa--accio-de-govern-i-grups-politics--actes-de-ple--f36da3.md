@@ -58,7 +58,6 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>DECRET NÚM. 82 de 12 de setembre de 2016. Mitjançant el qual es resol aprovar la relació</u> de factures 327 a 335 de 2016. 
@@ -87,7 +86,6 @@ Es proposa que un cop s’hagi finalitzat l’expedient de reversió <u>es pugui
 
 <!-- pàgina 3 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 # **3. APROVAR LA COMPRA VENDA DE 0,80 HECTÀREES DE LA PARCEL·LA 1 DEL POLÍGON 7 DE FORADADA A ANGELXAVIRAMADERS, SL.** 
@@ -118,7 +116,6 @@ Es sotmet a votació i s’aprova per unanimitat per CINC vots a favor dels regi
 
 <!-- pàgina 4 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 # **4. APROVAR EL DUPROCIM, DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL.** 
@@ -159,7 +156,6 @@ Tenint en compte que en el número 102 del Butlletí Oficial de la Província de
 
 <!-- pàgina 5 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 seves actuacions per a millorar la gestió de l’aigua d’ús públic, 

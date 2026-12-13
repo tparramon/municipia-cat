@@ -71,7 +71,6 @@ Ajuntament de La Febró Registre d’Activitats de Tractament 15-01-2023 Edició
 |Model Versió : 13<br>Pái**2**d**90**<br>**35. PROTECCIÓ LEGALITAT URBANÍSTICA...................................................................................................77**|
 
 
-Página **2** de **90**
 
 <!-- pàgina 3 -->
 
@@ -85,13 +84,10 @@ Página **2** de **90**
 |**41. TECNOLOGIES D’INFORMACIÓ ................................................................**|**.......................**|**...........................89**|
 
 
-Model Versió : 13 
 
-Página **3** de **90**
 
 <!-- pàgina 4 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -105,13 +101,10 @@ Ajuntament de La Febró
 
 Telèfon: 977-29-66-99 
 
-Model Versió : 13 
 
-Página **4** de **90**
 
 <!-- pàgina 5 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -171,13 +164,10 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Model Versió : 13 
 
-Página **5** de **90**
 
 <!-- pàgina 6 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -203,13 +193,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **6** de **90**
 
 <!-- pàgina 7 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -267,9 +254,7 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Enllaç a la informació: https://taad.cultura.gencat.cat/ 
 
-Model Versió : 13 
 
-Página **7** de **90**
 
 <!-- pàgina 8 -->
 
@@ -279,13 +264,10 @@ Ajuntament de La Febró Registre d’Activitats de Tractament 15-01-2023 Edició
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **8** de **90**
 
 <!-- pàgina 9 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -341,9 +323,7 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Enllaç a la informació: https://taad.cultura.gencat.cat/ 
 
-Model Versió : 13 
 
-Página **9** de **90**
 
 <!-- pàgina 10 -->
 
@@ -355,13 +335,10 @@ Ajuntament de La Febró
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **10** de **90**
 
 <!-- pàgina 11 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -433,13 +410,10 @@ Dades tractades:
 
 - Assegurances 
 
-Model Versió : 13 
 
-Página **11** de **90**
 
 <!-- pàgina 12 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -481,9 +455,7 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **12** de **90**
 
 <!-- pàgina 13 -->
 
@@ -537,9 +509,7 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 13 
 
-Página **13** de **90**
 
 <!-- pàgina 14 -->
 
@@ -561,13 +531,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **14** de **90**
 
 <!-- pàgina 15 -->
 
-Edició: 1 
 
 Ajuntament de La Febró Registre d’Activitats de Tractament 15-01-2023 
 
@@ -619,13 +586,10 @@ Dades tractades:
 
 #### **Categories especials de dades** : No 
 
-Model Versió : 13 
 
-Página **15** de **90**
 
 <!-- pàgina 16 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -655,13 +619,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **16** de **90**
 
 <!-- pàgina 17 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -715,13 +676,10 @@ Jutjats
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 13 
 
-Página **17** de **90**
 
 <!-- pàgina 18 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -747,9 +705,7 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **18** de **90**
 
 <!-- pàgina 19 -->
 
@@ -807,13 +763,10 @@ Dades tractades:
 
 #### **Categories especials de dades** : No 
 
-Model Versió : 13 
 
-Página **19** de **90**
 
 <!-- pàgina 20 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -867,7 +820,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 - anys des del tancament de l'expedient. Un cop exhaurit aquest termini, aplicació d'un Model Versió : 13 
 
-Página **20** de **90**
 
 <!-- pàgina 21 -->
 
@@ -897,13 +849,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **21** de **90**
 
 <!-- pàgina 22 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -955,13 +904,10 @@ f) Número de document nacional d'identitat o, tractant-se d'estrangers:
 
 – Número d'identificació d'estranger que consti en document, en vigor, expedit per les autoritats espanyoles o, en defecte d'això, per no ser titulars d'aquests, el número del passaport en vigor expedit per les autoritats del país de procedència, tractant-se de ciutadans nacionals d'Estats no compresos en l'incís anterior d'aquest paràgraf, tret que, 
 
-Model Versió : 13 
 
-Página **22** de **90**
 
 <!-- pàgina 23 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -1003,9 +949,7 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 ● **Codi TAAD 618** Modificacions del padró municipal d’habitants. **Resolució** :  destrucció als cent anys de la seva creació dels fulls d’empadronament, de les autoritzacions d’empadronament i de les de representació a tercers. Destrucció total de la documentació aportada pel ciutadà un cop validat l’empadronament pel personal funcionari públic 
 
-Model Versió : 13 
 
-Página **23** de **90**
 
 <!-- pàgina 24 -->
 
@@ -1025,9 +969,7 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **24** de **90**
 
 <!-- pàgina 25 -->
 
@@ -1085,13 +1027,10 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 13 
 
-Página **25** de **90**
 
 <!-- pàgina 26 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -1113,9 +1052,7 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **26** de **90**
 
 <!-- pàgina 27 -->
 
@@ -1175,13 +1112,10 @@ Dades tractades:
 
 #### **Categories especials de dades** : No 
 
-Model Versió : 13 
 
-Página **27** de **90**
 
 <!-- pàgina 28 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -1215,9 +1149,7 @@ Termini: deu anys per a tota la documentació aportada pel licitador que resulti
 
 ● **Codi TAAD 240** Expedients de contractació de serveis: **Avaluació:** conservació permanent del contracte i de l’estudi o projecte que en resulti, si n’hi ha; el plec de clàusules i les prescripcions tècniques i destrucció total de la resta de documentació en el termini de deu anys per a tota la documentació aportada pel licitador que resulti adjudicatari; i també per a la documentació aportada per la resta de licitadors, llevat de l’acreditativa de llur aptitud per contractar i de la resta de requisits previs, que se'ls ha de retornar un cop adjudicat el contracte i que pot ser destruïda quan hagi transcorregut un any des de l’adjudicació i no hagi estat recollida. 
 
-Model Versió : 13 
 
-Página **28** de **90**
 
 <!-- pàgina 29 -->
 
@@ -1233,9 +1165,7 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **29** de **90**
 
 <!-- pàgina 30 -->
 
@@ -1285,9 +1215,7 @@ Quan es pugui realitzar la  comunicació de dades conforme a l’article 6 del R
 
 No es preveuen 
 
-Model Versió : 13 
 
-Página **30** de **90**
 
 <!-- pàgina 31 -->
 
@@ -1305,13 +1233,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **31** de **90**
 
 <!-- pàgina 32 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -1367,13 +1292,10 @@ No es comunicaran les dades, tret que hi hagi una obligació legal.
 
 No es preveuen 
 
-Model Versió : 13 
 
-Página **32** de **90**
 
 <!-- pàgina 33 -->
 
-Edició: 1 
 
 Ajuntament de La Febró Registre d’Activitats de Tractament 15-01-2023 
 
@@ -1389,13 +1311,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **33** de **90**
 
 <!-- pàgina 34 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -1449,13 +1368,10 @@ Autoritat Catalana de Protecció de dades.
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 13 
 
-Página **34** de **90**
 
 <!-- pàgina 35 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -1475,9 +1391,7 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzema de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **35** de **90**
 
 <!-- pàgina 36 -->
 
@@ -1531,13 +1445,10 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
-Model Versió : 13 
 
-Página **36** de **90**
 
 <!-- pàgina 37 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -1569,13 +1480,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **37** de **90**
 
 <!-- pàgina 38 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -1633,13 +1541,10 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 13 
 
-Página **38** de **90**
 
 <!-- pàgina 39 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -1669,13 +1574,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **39** de **90**
 
 <!-- pàgina 40 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -1741,13 +1643,10 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 13 
 
-Página **40** de **90**
 
 <!-- pàgina 41 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -1795,13 +1694,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **41** de **90**
 
 <!-- pàgina 42 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -1861,13 +1757,10 @@ Dades tractades:
 
 #### **Categories especials de dades** : No 
 
-Model Versió : 13 
 
-Página **42** de **90**
 
 <!-- pàgina 43 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -1897,13 +1790,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **43** de **90**
 
 <!-- pàgina 44 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -1965,13 +1855,10 @@ Dades tractades:
 
 -Circumstància aplicable: RGPD: 9.2.b) Tractament necessari per complir obligacions i per exercir els drets específics del responsable del tractament o l’interessat, en l’àmbit del dret laboral i de la seguretat i la protecció social 
 
-Model Versió : 13 
 
-Página **44** de **90**
 
 <!-- pàgina 45 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -2011,13 +1898,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **45** de **90**
 
 <!-- pàgina 46 -->
 
-Edició: 1 
 
 Ajuntament de La Febró Registre d’Activitats de Tractament 15-01-2023 
 
@@ -2075,13 +1959,10 @@ Dades tractades:
 
 - Dades familiars 
 
-Model Versió : 13 
 
-Página **46** de **90**
 
 <!-- pàgina 47 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -2141,13 +2022,10 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Model Versió : 13 
 
-Página **47** de **90**
 
 <!-- pàgina 48 -->
 
-Edició: 1 
 
 Ajuntament de La Febró Registre d’Activitats de Tractament 15-01-2023 
 
@@ -2163,13 +2041,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **48** de **90**
 
 <!-- pàgina 49 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -2235,13 +2110,10 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 13 
 
-Página **49** de **90**
 
 <!-- pàgina 50 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -2267,13 +2139,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **50** de **90**
 
 <!-- pàgina 51 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -2331,13 +2200,10 @@ Sindicatura de Comptes de la Generalitat de Catalunya, Tribunal de Comptes, Mini
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
-Model Versió : 13 
 
-Página **51** de **90**
 
 <!-- pàgina 52 -->
 
-Edició: 1 
 
 Ajuntament de La Febró Registre d’Activitats de Tractament 15-01-2023 
 
@@ -2357,9 +2223,7 @@ Enllaç a la informació: <u>https://taad.cultura.gencat.cat/</u>
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **52** de **90**
 
 <!-- pàgina 53 -->
 
@@ -2415,13 +2279,10 @@ Gestió del procediment de cobrament de tributs i ingressos de dret  públic de 
 
 Direcció General Cadastre. 
 
-Model Versió : 13 
 
-Página **53** de **90**
 
 <!-- pàgina 54 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -2443,9 +2304,7 @@ Enllaç a la informació: <u>https://taad.cultura.gencat.cat/</u>
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **54** de **90**
 
 <!-- pàgina 55 -->
 
@@ -2503,13 +2362,10 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 13 
 
-Página **55** de **90**
 
 <!-- pàgina 56 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -2527,13 +2383,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **56** de **90**
 
 <!-- pàgina 57 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -2591,9 +2444,7 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Model Versió : 13 
 
-Página **57** de **90**
 
 <!-- pàgina 58 -->
 
@@ -2621,13 +2472,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **58** de **90**
 
 <!-- pàgina 59 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -2675,13 +2523,10 @@ Departament d'Agricultura, Ramaderia, Pesca, Alimentació i Medi Natural de la G
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 13 
 
-Página **59** de **90**
 
 <!-- pàgina 60 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -2709,9 +2554,7 @@ Enllaç a la informació: <u>https://taad.cultura.gencat.cat/</u>
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **60** de **90**
 
 <!-- pàgina 61 -->
 
@@ -2763,13 +2606,10 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 13 
 
-Página **61** de **90**
 
 <!-- pàgina 62 -->
 
-Edició: 1 
 
 Ajuntament de La Febró Registre d’Activitats de Tractament 15-01-2023 
 
@@ -2785,9 +2625,7 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **62** de **90**
 
 <!-- pàgina 63 -->
 
@@ -2845,13 +2683,10 @@ Gestió de Llicències per a tinença i conducció d'animals perillosos i sancio
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 13 
 
-Página **63** de **90**
 
 <!-- pàgina 64 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -2871,13 +2706,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **64** de **90**
 
 <!-- pàgina 65 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -2933,13 +2765,10 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 13 
 
-Página **65** de **90**
 
 <!-- pàgina 66 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -2955,13 +2784,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **66** de **90**
 
 <!-- pàgina 67 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -3015,13 +2841,10 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 13 
 
-Página **67** de **90**
 
 <!-- pàgina 68 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -3063,13 +2886,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **68** de **90**
 
 <!-- pàgina 69 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -3127,13 +2947,10 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 13 
 
-Página **69** de **90**
 
 <!-- pàgina 70 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -3163,13 +2980,10 @@ Enllaç a la informació: <u>https://taad.cultura.gencat.cat/</u>
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **70** de **90**
 
 <!-- pàgina 71 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -3227,13 +3041,10 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 13 
 
-Página **71** de **90**
 
 <!-- pàgina 72 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -3255,13 +3066,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **72** de **90**
 
 <!-- pàgina 73 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -3311,13 +3119,10 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 13 
 
-Página **73** de **90**
 
 <!-- pàgina 74 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -3351,13 +3156,10 @@ Enllaç a la informació: <u>https://taad.cultura.gencat.cat/</u>
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **74** de **90**
 
 <!-- pàgina 75 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -3413,13 +3215,10 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
-Model Versió : 13 
 
-Página **75** de **90**
 
 <!-- pàgina 76 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -3465,13 +3264,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **76** de **90**
 
 <!-- pàgina 77 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -3529,13 +3325,10 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 13 
 
-Página **77** de **90**
 
 <!-- pàgina 78 -->
 
-Edició: 1 
 
 Ajuntament de La Febró Registre d’Activitats de Tractament 15-01-2023 
 
@@ -3571,13 +3364,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **78** de **90**
 
 <!-- pàgina 79 -->
 
-Edició: 1 
 
 Ajuntament de La Febró Registre d’Activitats de Tractament 15-01-2023 
 
@@ -3643,9 +3433,7 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
-Model Versió : 13 
 
-Página **79** de **90**
 
 <!-- pàgina 80 -->
 
@@ -3691,13 +3479,10 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **80** de **90**
 
 <!-- pàgina 81 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -3765,13 +3550,10 @@ Departament de Benestar Social i Família de la Generalitat de Catalunya, quan p
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
-Model Versió : 13 
 
-Página **81** de **90**
 
 <!-- pàgina 82 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -3791,13 +3573,10 @@ Enllaç a la informació:  https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **82** de **90**
 
 <!-- pàgina 83 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -3853,13 +3632,10 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
-Model Versió : 13 
 
-Página **83** de **90**
 
 <!-- pàgina 84 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -3909,13 +3685,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **84** de **90**
 
 <!-- pàgina 85 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -3975,13 +3748,10 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
-Model Versió : 13 
 
-Página **85** de **90**
 
 <!-- pàgina 86 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -4001,13 +3771,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **86** de **90**
 
 <!-- pàgina 87 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -4059,9 +3826,7 @@ De les dades publicades a les xarxes socials (Facebook, Instagram, Twitter) l’
 
 #### **Categories especials de dades** : NO 
 
-Model Versió : 13 
 
-Página **87** de **90**
 
 <!-- pàgina 88 -->
 
@@ -4091,13 +3856,10 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **88** de **90**
 
 <!-- pàgina 89 -->
 
-Edició: 1 
 
 15-01-2023 
 
@@ -4143,13 +3905,10 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 #### **Transferències internacionals** No es preveuen 
 
-Model Versió : 13 
 
-Página **89** de **90**
 
 <!-- pàgina 90 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 15-01-2023 
 
@@ -4189,7 +3948,5 @@ Enllaç a la informació: https://taad.cultura.gencat.cat/
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Model Versió : 13 
 
-Página **90** de **90**
 

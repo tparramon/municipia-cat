@@ -56,7 +56,6 @@ Article 1. Dret a la participació.
 
 <!-- pàgina 2 -->
 
-Dilluns, 2 de gener de 2017 
 
 
 Totes les persones tenen dret a intervenir en la gestió dels assumptes públics locals directament o mitjançant associacions ciutadanes utilitzant els òrgans i canals de participació establerts en les lleis i en aquest reglament. 
@@ -98,7 +97,6 @@ a) El dret a proposar l'aprovació de projectes o reglaments en els àmbits comp
 
 <!-- pàgina 3 -->
 
-Dilluns, 2 de gener de 2017 
 
 
 2. Per formular la iniciativa ciutadana sobre propostes d'aprovació de projectes o reglaments serà d'aplicació la Llei 10/2014, del 26 de setembre, de consultes populars no referendàries i d'altres formes de participació ciutadana, i es tramitarà d'acord amb allò establert pel Reglament orgànic municipal. En cap cas podran ser objecte d'aquesta iniciativa normes reguladores de tributs o preus públics. L'Ajuntament facilitarà un model per a la seva presentació on s'haurà d'indicar, amb la major claredat, la proposta que es fa tot argumentant, si és possible, els motius que l'a. 
@@ -136,7 +134,6 @@ Dites intervencions es faran un cop conclòs l'acte i no es deixarà constància
 
 <!-- pàgina 4 -->
 
-Dilluns, 2 de gener de 2017 
 
 
 ## Article 8. Dret a la consulta no refrendària i a la iniciativa ciutadana. 
@@ -284,7 +281,6 @@ b) Un nombre d'associacions o grups no inferior al 35 % dels inscrits al fitxer 
 
 <!-- pàgina 7 -->
 
-Dilluns, 2 de gener de 2017 
 
 
 5. L'àmbit de la convocatòria i, conseqüentment, de la iniciativa per convocar-la, podrà referir-se a un nucli o conjunt de nuclis del municipi. En aquest cas, la capacitat per fer la convocatòria s'haurà de considerar respecte de l'àmbit territorial concret. 
@@ -378,7 +374,6 @@ b) Fins a 3 persones en representació de les organitzacions socials, sindicals,
 
 <!-- pàgina 9 -->
 
-Dilluns, 2 de gener de 2017 
 
 
 c) Fins a 10 persones d'especial rellevància ciutadana proposades pel vot favorable de la majoria dels membres del Consell en la 1a sessió que es celebri. 
@@ -476,7 +471,6 @@ Queda derogada qualsevol disposició reglamentària municipal que contradigui l'
 
 <!-- pàgina 11 -->
 
-Dilluns, 2 de gener de 2017 
 
 
 Aquest Reglament entrarà en vigor un cop publicat completament el seu text i hagi transcorregut el termini previst en l'article 65.2 de la Llei 7/1985. 

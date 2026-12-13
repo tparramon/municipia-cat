@@ -81,7 +81,6 @@ President: senyor Joan Bertran Bonet (alcalde-President)
 - Decret 139/2007, de 26 juny, regulador de la denominació, símbols i registres dels 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 3 -->
 
@@ -133,7 +132,6 @@ Ens Locals de Catalunya i la legislació concordant.
 ### **B) Normativa reguladora** 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 4 -->
 
@@ -179,7 +177,6 @@ Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajunta
 - Llei 18/2000, de 29 de desembre, per la qual es regula la publicitat institucional. 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 5 -->
 
@@ -223,7 +220,6 @@ Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajunta
 3. Imatge i disseny 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 6 -->
 
@@ -271,7 +267,6 @@ Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajunta
 - Certificació de documentació acreditativa (documentació de més de 30 anys). 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 7 -->
 
@@ -321,7 +316,6 @@ Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajunta
 Art. 84.2.i) Estatut Autonomia (els governs locals de Catalunya tenen en tot cas competències pròpies sobre les matèries següents, en els termes que determinin les lleis: i) la regulació de l'establiment d'autoritzacions econòmiques i promocions de tot 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 8 -->
 
@@ -365,7 +359,6 @@ Servei Públic d'Ocupació de Catalunya.
 - Emprenedoria i promoció empresarial: assessorament per a la creació i consolidació d'empreses. 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 9 -->
 
@@ -415,7 +408,6 @@ c) Comerç ambulants:
 ### **4) TURISME** 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 10 -->
 
@@ -461,7 +453,6 @@ b) Informació, difusió i atenció turística:
 ### **5) NOVES TECNOLOGIES** 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 11 -->
 
@@ -516,7 +507,6 @@ Ajuntament d’ Isòvol
 9. Gestionar les autoritzacions de rodatges i fotografies, tant en l’interior d’equipaments  municipals, com en l’espai públic. 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 12 -->
 
@@ -564,7 +554,6 @@ Ajuntament d’ Isòvol
 - Decret 267/2016, de 5 de juliol, de les activitats d'educació en el lleure. 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 13 -->
 
@@ -610,7 +599,6 @@ Per a la gestió dels seus interessos, el municipi també pot exercir activitats
 ### **<u>4. ÀREA DE MEI AMBIENT I TRANSFORMACIÓ URBANA</u>** 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 14 -->
 
@@ -648,7 +636,6 @@ Ajuntament d’ Isòvol
 -Gestió urbanística i execució urbanística: Redacció, informe i seguiment dels expedients. Representació tècnica de l’Ajuntament. Informació dels instruments de gestió. 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 15 -->
 
@@ -696,7 +683,6 @@ Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajunta
 - Projectes d’urbanització. 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 16 -->
 
@@ -742,7 +728,6 @@ Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajunta
 - Protecció de la salubritat pública, art. 25.2.j LBRL. 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 17 -->
 
@@ -794,7 +779,6 @@ Protecció de la salut:
 ### **A) Competència i norma de la qual deriva** 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 18 -->
 
@@ -846,7 +830,6 @@ Ajuntament d’ Isòvol
 2. Medi Natural: 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 19 -->
 
@@ -898,7 +881,6 @@ Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajunta
 ### **Aigua** 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 20 -->
 
@@ -957,7 +939,6 @@ Ajuntament d’ Isòvol
 - Decret 142/2010, d’11 d’octubre, pel que s’aprova la Cartera de Serveis Socials 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 21 -->
 
@@ -1003,7 +984,6 @@ Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajunta
 ### **C) Matèries** 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 22 -->
 
@@ -1049,7 +1029,6 @@ Ajuntament d’ Isòvol
 - Fomentació del grau de compromís de la població amb la salut. 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 23 -->
 
@@ -1100,7 +1079,6 @@ Article 92 bis de la Llei 7/1985, de 2 d’abril, de Bases de Règim Local.
 3. Manteniment de les bases de dades d’equipaments del municipi. 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 24 -->
 
@@ -1154,7 +1132,6 @@ d’escoles, coordinació amb els diferents serveis municipals: Policies, brigad
 - Gestió de partides electorals, sol·licitud de subvencions i gestió dels pagaments al personal col·laborador. 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 25 -->
 
@@ -1198,7 +1175,6 @@ Funcions : Tresoreria i gestió financera.
 - Llei 3/2004, de 29 de desembre, per la qual s’estableixen mesures de lluita contra la morositat en les operacions comercials. 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 26 -->
 
@@ -1236,7 +1212,6 @@ Contingut :
 - Decret 179/1995, de 13 de juny, pel qual s'aprova el Reglament d'Obres, Activitats i Serveis dels ens locals de Catalunya. 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 27 -->
 
@@ -1274,7 +1249,6 @@ Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajunta
 - Disposició addicional segona de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, per la qual es transposen a l'ordenament jurídic espanyol les Directives del Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE, de 26 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 28 -->
 
@@ -1326,7 +1300,6 @@ de febrer de 2014.
 - Gestió de projectes tecnològics. 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 29 -->
 
@@ -1366,7 +1339,6 @@ Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajunta
 - Gestió dels certificats digitals proveïts per l'Administració Oberta de Catalunya i utilitzats per l'Ajuntament. Inclou l'emissió, renovació, revocació i gestió general del cicle de vida dels certificats digitals, tant de l’Ajuntament com dels diferents organismes autònoms, així com el seguiment en les auditories realitzades per les entitats de certificació. 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 30 -->
 
@@ -1417,7 +1389,6 @@ Ajuntament d’ Isòvol
 3. Notificar aquesta resolució als regidors designats, que es considerarà acceptada tàcitament, excepte manifestació expressa. 
 
 
-Pl. Major d’All, 2 - 17539 – ALL (Isòvol) Tel.  972 89 40 51 A/e: <u>ajuntament@isovol.cat</u>
 
 <!-- pàgina 31 -->
 

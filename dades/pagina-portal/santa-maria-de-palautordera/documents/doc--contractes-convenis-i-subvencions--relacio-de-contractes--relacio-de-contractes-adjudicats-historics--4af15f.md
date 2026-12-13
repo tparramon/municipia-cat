@@ -94,7 +94,6 @@ hitp://rpe.meh.es/regcon2/contratos/Justificante.aspxftipo-CONTRATO
 
 <!-- pàgina 2 -->
 
-Justificante
 
 El ÉS MINISTERIO
 ul è DE ECONOMIA Y
@@ -157,7 +156,6 @@ DATOS DEL CONTRATISTA
 NIF: 77616900L - JORDI SABE TORT - SPAIN (ESPANA)
 - SPAIN (ESPANA)
 
-Fecha y Hora: 24/03/2011 14:03:32
 
 http://rpe.meh.es/regcon2/contratos/Justificante.aspx tipo CONTRATO
 
@@ -226,13 +224,11 @@ DATOS DEL CONTRATISTA
 CIF: U65521445 - UTE TAU INGENIERA Y CONSTRUCCIONES ESPECIALES SA, CONSTRUCCIONES DEUMAL SA,
 UNION TEMPORA DE EMPRESAS - SPAIN (ESPANA) i
 
-Fecha y Hora: 21/03/2011 14:16:13
 
 http://rpc.meh.es/regcon2/contratos/Justificante.aspxPtipocCONTRATO 02/03/2016
 
 <!-- pàgina 4 -->
 
-Justificante
 
 Cd MINISTERIO
 las DE ECONOMIA Y
@@ -309,7 +305,6 @@ DATOS DEL CONTRATISTA
 
 : CIF: A08244220 - SVYL CREACIONES GRAFICAS Y. PUBLICITARIAS SA - SPAIN (ESPANA)
 
-Fecha y Hora: 24/03/2011 13:56:39
 
 http://rpe.meh.es/regcon2/contratos/Justificante.aspx'tipo-CONTRATO
 
@@ -317,7 +312,6 @@ http://rpe.meh.es/regcon2/contratos/Justificante.aspx'tipo-CONTRATO
 
 <!-- pàgina 5 -->
 
-Justificante
 
 sl MINISTERIÓ
 DE ECONOMIA Y
@@ -396,7 +390,6 @@ DATOS DEL CONTRATISTA . '
 
 CIF: A60465622 - RENDAR IBERICA, SA - SPAIN (ESPANA)
 
-Fecha y Hora: 18/03/2011 11:48:01
 
 http://rpe.meh.es/regeon2/eontratos/Justificante.aspxotipo-CONTRATO
 
@@ -404,7 +397,6 @@ http://rpe.meh.es/regeon2/eontratos/Justificante.aspxotipo-CONTRATO
 
 <!-- pàgina 6 -->
 
-Justificante
 
 EH MINISTERIO
 5 y DE ECONÒMIA Y
@@ -460,7 +452,6 @@ DATOS DEL CONTRATISTA
 
 CIF: B63365332 - EL PUNT DEL MONTSENY SL - SPAIN (ESPANA)
 
-Fecha y Hora: 11/04/2011 11:53:45
 
 http://rpe.meh.es/tegcon2/contratos/Justificante.aspxtipo-CONTRATO
 
@@ -522,7 +513,6 @@ DATOS DEL CONTRATISTA
 
 CIF: G61784898 - FUNDACIO ACCIO BAIX MONTSENY - SPAIN (ESPANA)
 
-Fecha y Hora: 07/06/2011 14:27:53
 
 http lÍtpemeh.es/regeon2/contratos/Justificante,aspxtipo-CONTRATO 02/03/2016
 
@@ -585,13 +575,11 @@ DATOS DEL CONTRATISTA
 
 CIF: G65334930 - FUNDACI PAIDEIA - SPAIN (ESPANA)
 
-Fecha y Hora: 18/07/2011 08:25:04
 
 http://rpe.meh.es/regcon2/contratos/T ustificante.aspx"tipo-CONTRATO 02/03/2016
 
 <!-- pàgina 9 -->
 
-Justificante
 
 REGISTRO PÚBLICO DE CONTRATOS
 
@@ -658,7 +646,6 @@ DATOS DEL CONTRATISTA .
 
 CIF: J65245854 - MARAGDA SCP - SPAIN (ESPANA)
 
-Fecha y Hora: 18/07/2011 08:33:28
 
 http://rpe.meh.es/regcon2/contratos/Justificante.aspx tipo CONTRATO
 
@@ -668,7 +655,6 @@ mm -
 
 <!-- pàgina 10 -->
 
-Justificante
 
 fl MINISTERIO
 DE ECONOMIA Y

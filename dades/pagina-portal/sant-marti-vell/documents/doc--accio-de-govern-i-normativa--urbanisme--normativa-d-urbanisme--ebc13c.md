@@ -100,7 +100,6 @@ Memòria
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 001e53c4-027e-4328-9c52-1a0a61dab0f6 Origen: Administració Identificador document original: ES_L01171735_2023_24119586 Data d'impressió: 14/11/2023 14:22:12 Pàgina 3 de 10 
 
-EXPEDIENT X2023000373 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- ADOLF CABAÑAS EGAÑA (TCAT), 25/09/2023 13:19 2.- Cristina Reig Franch (TCAT), 14/11/2023 12:39 
 
@@ -180,7 +179,6 @@ D’acord amb l’art 118.4 del RLU, les modificacions dels plans urbanístics h
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 001e53c4-027e-4328-9c52-1a0a61dab0f6 Origen: Administració Identificador document original: ES_L01171735_2023_24119586 Data d'impressió: 14/11/2023 14:22:12 Pàgina 5 de 10 
 
-EXPEDIENT X2023000373 
 
 SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- ADOLF CABAÑAS EGAÑA (TCAT), 25/09/2023 13:19 2.- Cristina Reig Franch (TCAT), 14/11/2023 12:39 
 
@@ -222,7 +220,6 @@ La tramitació del document es realitzarà d’acord amb el que preveuen els art
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 001e53c4-027e-4328-9c52-1a0a61dab0f6 Origen: Administració Identificador document original: ES_L01171735_2023_24119586 Data d'impressió: 14/11/2023 14:22:12 Pàgina 6 de 10 
 
-EXPEDIENT X2023000373 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- ADOLF CABAÑAS EGAÑA (TCAT), 25/09/2023 13:19 2.- Cristina Reig Franch (TCAT), 14/11/2023 12:39 
 
@@ -255,7 +252,6 @@ Plànol actual normatiu 0.3a Qualificació urbanística.
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 001e53c4-027e-4328-9c52-1a0a61dab0f6 Origen: Administració Identificador document original: ES_L01171735_2023_24119586 Data d'impressió: 14/11/2023 14:22:12 Pàgina 7 de 10 
 
-EXPEDIENT X2023000373 
 
 POUM DE SANT MARTÍ VELL Modificació puntual núm. 4 
 
@@ -287,7 +283,6 @@ Zona d’esbarjo infantil
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 001e53c4-027e-4328-9c52-1a0a61dab0f6 Origen: Administració Identificador document original: ES_L01171735_2023_24119586 Data d'impressió: 14/11/2023 14:22:12 Pàgina 8 de 10 
 
-EXPEDIENT X2023000373 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- ADOLF CABAÑAS EGAÑA (TCAT), 25/09/2023 13:19 2.- Cristina Reig Franch (TCAT), 14/11/2023 12:39 
 
@@ -333,7 +328,6 @@ També es treu fora del nucli medieval l’aparcament, millorant la convivència
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 001e53c4-027e-4328-9c52-1a0a61dab0f6 Origen: Administració Identificador document original: ES_L01171735_2023_24119586 Data d'impressió: 14/11/2023 14:22:12 Pàgina 9 de 10 
 
-EXPEDIENT X2023000373 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- ADOLF CABAÑAS EGAÑA (TCAT), 25/09/2023 13:19 2.- Cristina Reig Franch (TCAT), 14/11/2023 12:39 
 
@@ -359,7 +353,6 @@ Nou equipament **E 4  Àrea d’equipaments nucli antic.**
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: 001e53c4-027e-4328-9c52-1a0a61dab0f6 Origen: Administració Identificador document original: ES_L01171735_2023_24119586 Data d'impressió: 14/11/2023 14:22:12 Pàgina 10 de 10 
 
-EXPEDIENT X2023000373 
 
 POUM DE SANT MARTÍ VELL Modificació puntual núm. 4 
 

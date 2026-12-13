@@ -81,7 +81,6 @@ Tot seguit, el Sr. Alcalde passa a tractar els assumptes de l’ordre del dia se
 
 2 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -124,7 +123,6 @@ _COMPLEMENT DESTÍ ( 12 mensualitats) Nivell Import Import_
 
 3 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -169,7 +167,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 4 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -195,7 +192,6 @@ _3. Les corporacions locals reflectiran anualment en els seus pressupostos la qu
 
 5 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -221,7 +217,6 @@ El Sr. Alcalde diu que ja es va fer un increment del 2% i posteriorment va sorti
 
 6 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -255,7 +250,6 @@ D’acord amb els antecedents i fonaments de dret indicats, es proposa al ple de
 
 7 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -271,7 +265,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |P.H.E.|1.321,96€|231001-13100|469,82€|DESEMBRE 2022<br>I<br>REGULARITZACIÓ|231001-16000|Cuidadora<br>Gerocultora|~~8~~<br>Residència|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -287,7 +280,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 9 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -334,7 +326,6 @@ _“2on) Realitzar les gestions pertinents davant la Mancomunitat d’aigües de
 
 11 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -356,7 +347,6 @@ La següent sessió se celebra el **7 de març de 1985** i el senyor alcalde exp
 
 12 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -386,7 +376,6 @@ Per acord de ple de la Mancomunitat de **25 de setembre de 1989** es va aprovar 
 
 13 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -406,7 +395,6 @@ En base a l’informe de l’ACA i el Projecte de la nova captació a la Ribera 
 
 14 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -434,7 +422,6 @@ No obstant, el ple de l’Ajuntament va decidir demanar a la MAAS un cabal màxi
 
 15 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -462,7 +449,6 @@ Després de més de tres anys de tràmits, motivats pel canvi de normativa urban
 
 16 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 17 -->
 
@@ -492,7 +478,6 @@ Mitjançant la Sentència 79/2010, de 28 de gener de 2010, el TSJC va resoldre e
 
 17 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 18 -->
 
@@ -522,7 +507,6 @@ Quan es fa la comprovació de la línia de terme sobre el terreny entre els muni
 
 18 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 19 -->
 
@@ -552,7 +536,6 @@ El TSJC, mitjançant la Sentència 917/2017 de 14 de desembre de 2017, va senten
 
 19 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 20 -->
 
@@ -582,7 +565,6 @@ L’Ajuntament de Torà també va sortir del Programa d’Actuació Comarcal (PA
 
 20 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 21 -->
 
@@ -610,7 +592,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 21 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 22 -->
 
@@ -626,7 +607,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 22 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 23 -->
 
@@ -642,7 +622,6 @@ Els fonaments de dret en què es basa la sol·licitud d’admissió del municipi
 
 23 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 24 -->
 
@@ -670,7 +649,6 @@ La Sra. Laia CEREROLS i SALA, regidora del grup municipal de Junts per Torà (JU
 
 24 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 25 -->
 
@@ -706,5 +684,4 @@ Essent les 22:00 h  es donen per finalitzades les intervencions dels regidors.
 
 25 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

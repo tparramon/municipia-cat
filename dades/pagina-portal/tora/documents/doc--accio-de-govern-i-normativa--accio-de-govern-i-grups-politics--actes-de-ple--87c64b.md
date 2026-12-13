@@ -82,7 +82,6 @@ _L’article 168.1 del RD 2/2004, de 5 de març, pel qual s’aprova el Text ref
 
 _L’article 168.4 del RD 2/2004, de 5 de març, pel qual s’aprova el TRLRHL  disposa que sobre la base dels pressupostos i estats de previsió de l’entitat local, organismes autònoms, el president de_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -121,7 +120,6 @@ _Atès tot l’exposat, es proposa al Ple l’adopció dels següents_ **_ACORDS
 |_Capítol 1_|_693.752,00_|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -158,7 +156,6 @@ _En la liquidació del pressupost 2018 es determinarà el compliment o no de la 
 
 En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d’abril, pel què s’aprova el text refós de la Llei Municipal i de Règim Local de Catalunya (TRLMRLC), es fa constar que el resum de les intervencions i opinions emeses és el següent: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -202,7 +199,6 @@ _Vist que l’informe de la secretària interventora pel qual s’estableix la s
 
 - _6.La recaptació no ha superat les previsions inicials d’ingressos no finalistes del pressupost._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -237,7 +233,6 @@ _De conformitat amb la DA 16 apartat 6è del RDL 2/2004, de 5 de març, pel qual
 
 _Aquest ajuntament pretén realitzar les següents inversions que estan incloses en el RDL 1/2018, de 23 de març , pel qual es prorroga pel 2018 el destí del superàvit de les corporacions locals per a inversions financerament sostenibles i es modifica l’àmbit objectiu de els mateixes._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -277,7 +272,6 @@ El Sr. Màrius CODINA i CLOSA, regidor no adscrit, pregunta sobre el camí de ca
 
 # **Nombre de regidors presents durant la votació: 9** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -315,7 +309,6 @@ _2.  Segons la normativa d’hisendes locals i el RD 500/90, quan s'hagi de real
 
 _El finançament es pot realitzar a càrrec del romanent líquid de tresoreria, amb nous o majors ingressos recaptats sobre els totals previstos en el pressupost corrent i mitjançant anul·lacions o baixes de crèdits de despeses d'altres partides no compromeses del pressupost vigent, les dotacions de les quals s'estimin reduïbles sense pertorbació del respectiu servei. Excepcionalment, per aplicació de l’article 175.5 TRLRHL, també mitjançant operacions de crèdit amb els requisits que s’estableixen al precepte de referència._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -353,7 +346,6 @@ En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d�
 
 # **<u>4.- APROVACIÓ INICIAL, SI S’ESCAU, DE LA MODIFICACIÓ DE CRÈDIT NÚM. 2/2018 MITJANÇANT CRÈDIT EXTRAORDINARI (APLICACIÓ DEL SUPERÀVIT PRESSUPOSTARI).</u>** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -389,7 +381,6 @@ _Per tant, PROPOSO al Ple l’adopció de l’acord següents_ **_ACORDS:_**
 
 **_SEGON.-_** _El detall de la modificació es:_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -424,5 +415,4 @@ Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU
 
 Essent les 22:40 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

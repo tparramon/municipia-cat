@@ -190,9 +190,7 @@ La roba personal de l’usuari que es vagi deteriorant haurà de ser proveïda p
 
 <!-- pàgina 3 -->
 
-BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE BARCELONA¢ 
 
-¢Núm. 218 / Pàg. 35 
 
 11 / 9 / 1999 
 
@@ -332,9 +330,7 @@ ORGANIGRAMA#
 
 <!-- pàgina 4 -->
 
-BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE BARCELONA¢ 
 
-¢Núm. 218 / Pàg. 36 
 
 11 / 9 / 1999 
 

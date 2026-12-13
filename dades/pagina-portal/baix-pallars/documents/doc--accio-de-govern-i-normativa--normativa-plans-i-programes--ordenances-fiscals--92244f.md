@@ -95,7 +95,6 @@ d) Expropiació forçosa.
 
 2 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada.
 
@@ -134,7 +133,6 @@ Estan exempts d’aquest Impost els increments de valor que es manifestin a cons
 
 3 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada.
 
@@ -169,7 +167,6 @@ S’estableix una bonificació del 95% de la quota íntegra de l’Impost, en le
 
 4 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada.
 
@@ -198,7 +195,6 @@ A efectes de la determinació de la base imposable, s’haurà de tenir en compt
 
 5 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada.
 
@@ -220,7 +216,6 @@ Especialment, seran d’aplicació les següents normes:
 
 6 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada.
 
@@ -244,7 +239,6 @@ e) Els Drets Reals no inclosos en apartats anteriors s’imputaran pel capital, 
 
 7 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada.
 
@@ -278,7 +272,6 @@ Per determinar el percentatge, s’aplicaran les regles següents:
 
 8 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada.
 
@@ -317,7 +310,6 @@ e) En les expropiacions forçoses, la data de l’Acta d’ocupació i pagament.
 
 9 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada.
 
@@ -342,7 +334,6 @@ En els actes o contractes en els que hi hagi alguna condició, la seva qualifica
 
 10 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada.
 
@@ -374,7 +365,6 @@ Les exempcions o bonificacions que se sol·licitin s’hauran de justificar igua
 
 11 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada.
 
@@ -402,7 +392,6 @@ En els casos d’incompliment de les obligacions establertes a aquesta Ordenanç
 
 12 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada.
 
@@ -416,7 +405,6 @@ Aquesta Ordenança Fiscal, aprovada pel Ple d’aquest Ajuntament en la sessió 
 
 13 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada.
 
@@ -464,7 +452,6 @@ Signat: ___________________<br><!-- End of picture text -->
 
 14 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada.
 

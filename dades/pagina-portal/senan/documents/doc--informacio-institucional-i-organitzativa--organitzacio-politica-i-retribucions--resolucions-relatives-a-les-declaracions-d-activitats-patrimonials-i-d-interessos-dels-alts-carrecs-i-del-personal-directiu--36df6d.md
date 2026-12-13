@@ -82,8 +82,6 @@ legislació vigent. (Articles. 6, 177 i 1/8 LOREG.)
 
 <!-- pàgina 2 -->
 
-ÀREA DE SECRETARIA
-Unitat de Secretaria General
 
 ll. CÀRRECS l ACTIVITATS QUE PODEN PROPORCIONAR INGRESSOS
 ECONÒMICS
@@ -158,12 +156,9 @@ Càrrec
 
 Forma de retribució
 
-Res a declarar en aquest epígraf
 
 <!-- pàgina 3 -->
 
-ÀREA DE SECRETARIA
-Unitat de Secretaria General
 
 I1.2.3. Percepció de pensions de drets passius o de la Seguretat Social:
 
@@ -177,7 +172,6 @@ Concepte
 
 Diputació Tarragona
 
-Res a declarar en aquest epígraf
 
 (DI
 
@@ -198,7 +192,6 @@ Denominació lloc o professió
 
 Forma de retribució
 
-Res a declarar en aquest epígraf
 
 lI.3. Activitats privades
 
@@ -221,14 +214,11 @@ Descripció activitat
 
 Forma de retribució
 
-Res a declarar en aquest epígraf
 
 Pa. de Sanc Antoni, 100 -
 
 <!-- pàgina 4 -->
 
-ÀREA DE SECRETARIA
-Unitat de Secretaria General
 
 I1.3.2. Activitats per compte d'altri:
 
@@ -242,7 +232,6 @@ Forma de retribució
 
 Diputació Tarragona
 
-Res a declarar en aquest epígraf
 
 (Dl
 
@@ -266,7 +255,6 @@ Activitat
 Càrrec desenvolupat
 Forma de retribució
 
-Res a declarar en aquest epígraf
 
 - 1.3.4. Càrrecs i/o participació superior al 10 Yo del capital, en societats de
 hi qualsevol tipus, per part del declarant, cònjuge o persona vinculada amb
@@ -291,12 +279,9 @@ Càrrec/Percentatge participació
 
 Pe. de Sant Àntoni, i 00 -
 
-Res a declarar en aquest epígraf
 
 <!-- pàgina 5 -->
 
-ÀREA DE SECRETARIA
-Unitat de Secretaria General
 
 i1.3.5. Altres activitats:
 
@@ -308,7 +293,6 @@ Descripció activitat
 
 Tipus de rendiment
 
-Res a declarar en aquest epígraf
 
 Tarragona, 20 de juliol de 2021
 

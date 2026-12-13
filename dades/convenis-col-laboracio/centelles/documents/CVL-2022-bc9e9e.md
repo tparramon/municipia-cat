@@ -111,7 +111,6 @@ JOAN CARLES RODRIGUEZ Il CASADEVALL (02/05/2022 13:08)
 
 <!-- pàgina 2 -->
 
-Consell Comarcal GD d'Osona
 
 Decret Legislatiu 4/2003, de 4 de novembre, pel qual s'aprova Text refós de la Llei de l'Organització
 comarcal de Catalunya i la Llei 26/2010, de 83 d'agost, de règim jurídic i de procediment de les
@@ -170,17 +169,13 @@ cassos d'emergència, es prioritzarà en funció de l'emergència i dels serveis
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informafèccosona.cat
 
 vnnr.ccosona. cat
 
 <!-- pàgina 3 -->
 
-Consell Comarcal GD d'Osona
 
 b. Correspon a l'Ajuntament de Centelles
 
@@ -237,17 +232,12 @@ Aquesta participació es calcula a raó del nombre de riscos municipals de carà
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informafèccosona.cat
 
-vnnr.ccosona. cat
 
 <!-- pàgina 4 -->
 
-Consell Comarcal GD d'Osona
 
 municipi, per un import fixat per la redacció i manteniment del duprocim, pel nombre d'habitants
 censats al municipi i la quantitat corresponent a les despeses indirectes, corresponent-li un import
@@ -303,17 +293,12 @@ Catalunya, per la normativa en matèria de Protecció civil i la resta de normat
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informafèccosona.cat
 
-vnnr.ccosona. cat
 
 <!-- pàgina 5 -->
 
-Consell Comarcal GD d'Osona
 
 materialment aplicable a l'objecte del Conveni i, subsidiàriament, per les normes generals
 administratives que resultin d'aplicació.
@@ -351,10 +336,6 @@ certificat electrònic.
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informafèccosona.cat
 
-vnnr.ccosona. cat

@@ -48,7 +48,6 @@ JGL210922
 
 <!-- pàgina 2 -->
 
-JGL210922 
 
 **<mark>10.- EXP. 2452/2022. PROPOSTA DE DESPESA - HORA DEL CONTE DE NADAL. DE NADAL. 11.- EXP. 2451/2022. PROPOSTA DE DESPESA - HORA DEL CONTE DE MÀGIA.</mark>** 
 
@@ -72,7 +71,6 @@ JGL210922
 
 <!-- pàgina 3 -->
 
-JGL210922 
 
 # **<mark>1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ.</mark>** 
 
@@ -96,7 +94,6 @@ JGL210922
 
 <!-- pàgina 4 -->
 
-JGL210922 
 
 # **<mark>4.- EXP. 2449/2022. CONTRACTACIÓ TREBALLS REPARACIÓ COBERTA EDIFICI POLICIA LOCAL.</mark>** 
 
@@ -128,7 +125,6 @@ JGL210922
 
 <!-- pàgina 5 -->
 
-JGL210922 
 
 <mark>l’oferta presentada per registre en data 2022-E-RC-3731 12/9/22.</mark> 
 
@@ -163,7 +159,6 @@ JGL210922
 
 <!-- pàgina 6 -->
 
-JGL210922 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -191,7 +186,6 @@ JGL210922
 
 <!-- pàgina 7 -->
 
-JGL210922 
 
 <mark>del conte</mark> 
 
@@ -221,7 +215,6 @@ JGL210922
 
 <!-- pàgina 8 -->
 
-JGL210922 
 
 **<mark>Tercer.</mark>** <mark>Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -253,7 +246,6 @@ JGL210922
 
 <!-- pàgina 9 -->
 
-JGL210922 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -287,7 +279,6 @@ JGL210922
 
 <!-- pàgina 10 -->
 
-JGL210922 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 30 d'agost de 2022.</mark> 
 
@@ -314,7 +305,6 @@ JGL210922
 
 <!-- pàgina 11 -->
 
-JGL210922 
 
 # **<mark>9.- EXP. 2454/2022. PROPOSTA DE DESPESA- HORA DEL CONTE DE NADAL.</mark>** 
 
@@ -346,7 +336,6 @@ JGL210922
 
 <!-- pàgina 12 -->
 
-JGL210922 
 
 **<mark>Segon.</mark>** <mark>Autoritzar i disposar una despesa per import de 165 euros (Preu: 150 euros + 10% d’IVA: 165,00 euros), a favor de EC, amb CIF xxx9316xx, amb càrrec a l’aplicació pressupostària de despesa 3321-22609 de l’exercici 2022.</mark> 
 
@@ -381,7 +370,6 @@ JGL210922
 
 <!-- pàgina 13 -->
 
-JGL210922 
 
 <mark>d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -410,7 +398,6 @@ JGL210922
 
 <!-- pàgina 14 -->
 
-JGL210922 
 
 <mark>Vist l’informe d’inici d’expedient de data 9 de setembre de 2022 per Hora del conte de màgia</mark> 
 
@@ -440,7 +427,6 @@ JGL210922
 
 <!-- pàgina 15 -->
 
-JGL210922 
 
 <mark>de l’exercici 2022.</mark> 
 
@@ -474,7 +460,6 @@ JGL210922
 
 <!-- pàgina 16 -->
 
-JGL210922 
 
 <mark>de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -502,7 +487,6 @@ JGL210922
 
 <!-- pàgina 17 -->
 
-JGL210922 
 
 # **<mark>14.- EXP. 2397/2022. AJUTS TRANSPORT ADAPTAT PER A PERSONES AMB DISCAPACITAT I PERSONES AMB DEPENDÈNCIA.</mark>** 
 
@@ -535,7 +519,6 @@ _<mark>S'informa favorablement les obres de connexió de la xarxa de residuals d
 
 <!-- pàgina 18 -->
 
-JGL210922 
 
 _<mark>reposició de l'asfalt és amb asfalt en calen igual a l'existent i cal reposar una pastilla rectangular de 2,5 m d'amplada per tota l'ampla per tota l'amplada del carrer.="</mark>_ 
 
@@ -577,7 +560,6 @@ _<mark>Que es durà a terme en el següent emplaçament: Referència Cadastral L
 
 <!-- pàgina 19 -->
 
-JGL210922 
 
 _<mark>I d’acord amb el següent projecte tècnic: Autor: Noelia Martí Tizon Col·legi oficial: Enginyers graduats i enginyers tècnics Industrials de Girona. NºCol :17910 Data visat: 01/08/2022 Visat: 22003119</mark>_ 
 
@@ -608,7 +590,6 @@ _<mark>En conclusió a tot l'exposat, informo favorablement respecte de la conce
 
 <!-- pàgina 20 -->
 
-JGL210922 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -634,7 +615,6 @@ _<mark>PRIMER. Que les obres es pretenen realitzar sobre un terreny la qualifica
 
 <!-- pàgina 21 -->
 
-JGL210922 
 
 _<mark>urbanística del qual conforme al planejament aplicable és de VIAL.</mark>_ 
 
@@ -667,7 +647,6 @@ _<mark>Posats en contacte amb l’arquitecte de les obres ens comenta que la sev
 
 <!-- pàgina 22 -->
 
-JGL210922 
 
 _<mark>pluvials va a un dipòsit dins del jardí per reaprofitar-la i que el sobreixidor aboca al seu jardí per superfície.</mark>_ 
 
@@ -697,7 +676,6 @@ Atenent l’ofici rebut de la Direcció General de Centres Públics del Departam
 
 <!-- pàgina 23 -->
 
-JGL210922 
 
 signar quants documents siguin necessaris per a l’efectiu compliment de l’anterior acord. 
 
@@ -723,7 +701,6 @@ Vist l'informe de necessitats emès per la directora de la Biblioteca Can Barata
 
 <!-- pàgina 24 -->
 
-JGL210922 
 
 criteris de valoració de les ofertes, la classificació del contractista, el termini d'execució dels treballs i els següents aspectes econòmics: 
 
@@ -743,7 +720,6 @@ Atès que, d’acord amb el disposat per l’article 122 de la LCSP, procedeix l
 
 <!-- pàgina 25 -->
 
-JGL210922 
 
 regir la contractació del servei, prèviament a l’autorització de la despesa o conjuntament amb ella. 
 
@@ -765,7 +741,6 @@ Lot 1. Club de lectura en llengua anglesa:
 
 <!-- pàgina 26 -->
 
-JGL210922 
 
 
 Lot 2. Club de lectura en llengua francesa: 
@@ -787,7 +762,6 @@ condicionades les despeses posteriors a 2022 a l'existència de crèdit adequat 
 
 <!-- pàgina 27 -->
 
-JGL210922 
 
 # **<mark>PER A L'EXPLOTACIÓ DEL BAR DEL CAMP DE FUTBOL DE TIANA</mark>** 
 
@@ -809,7 +783,6 @@ Vist l'article 9.1 de la Llei 26/2010, de 3 d'agost, de règim jurídic i de pro
 
 <!-- pàgina 28 -->
 
-JGL210922 
 
 l'avocació de les competències delegades per part de l'alcaldia en cas que circumstàncies d'índole tècnica, econòmica, social, jurídica o territorial ho facin convenient. 
 
@@ -837,7 +810,6 @@ Vist l'informe de necessitats emès per les tècniques d'educació i de particip
 
 <!-- pàgina 29 -->
 
-JGL210922 
 
 # **Pressupost total del contracte** : 29.455,01 euros. 
 
@@ -861,7 +833,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 30 -->
 
-JGL210922 
 
 **Segon.** Aprovar els Plecs de clàusules administratives particulars que, juntament amb els plecs de prescripcions tècniques particulars i la memòria justificativa de la necessitat del contracte, hauran de regir el present contracte. 
 

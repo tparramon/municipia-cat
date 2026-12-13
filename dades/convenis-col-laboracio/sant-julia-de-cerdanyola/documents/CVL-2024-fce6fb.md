@@ -68,8 +68,6 @@ Maria Carme Casals Rosell (19/02/2024 21:29)
 
 —
 
-Consell Comarcal El Berguedà
-Berguedà terra de futurs
 
 Decret 219/1988, d'1 d'agost, de delegació de competències de la Generalitat de
 Catalunya a les comarques en matèria d'ensenyament, vulguin assolir la competència
@@ -123,8 +121,6 @@ C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvivv.bergueda.cat
 
 —
 
-Consell Comarcal El Berguedà
-Berguedà terra de futurs
 
 Sant Julià de Cerdanyola i que estableixi les atribucions i responsabilitats de cadascuna
 d'ambdues parts per tal de facilitar la prestació del servei esmentat, de conformitat amb
@@ -166,14 +162,11 @@ transparència i no discriminació.
 
 EMAS
 
-C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvivv.bergueda.cat
 
 <!-- pàgina 4 -->
 
 —
 
-Consell Comarcal El Berguedà
-Berguedà terra de futurs
 
 En el supòsit que l'Ajuntament presti directament el servei escolar de menjador, el
 personal contractat dependrà, a tots els efectes, de l'esmentat Ajuntament, que
@@ -224,8 +217,6 @@ C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvvvv.bergueda.cat
 
 —
 
-Consell Comarcal El Berguedà
-Berguedà terra de futurs
 
 l'adjudicació, una còpia legitimada de la pòlissa d'assegurança de Responsabilitat Civil
 subscrita i del rebut corresponent. Anualment haurà de lliurar al Consell Comarcal del
@@ -272,12 +263,9 @@ especial referència als costos de personal, en cas de contractació directa.
 
 EMAS
 
-C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvivv.bergueda.cat
 
 <!-- pàgina 6 -->
 
-Consell Comarcal El Berguedà
-Berguedà terra de futurs
 
 - —Instal-lacions, mobiliari i elements destinats al servei de menjador escolar i espais
 d'esbarjo complementaris.
@@ -330,14 +318,11 @@ D) Facilitar les seguents dades i documentació en les dates indicades:
 
 EMAS
 
-C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvivv.bergueda.cat
 
 <!-- pàgina 7 -->
 
 —
 
-Consell Comarcal El Berguedà
-Berguedà terra de futurs
 
 1. Supervisió i control de la documentació administrativa que permet assegurar
 que el servei es presta amb garanties suficients:
@@ -379,14 +364,11 @@ del control de Sanitat (un cop l'any).
 menjador escolar ha d'elaborar un informe sobre el funcionament del servei, que
 ha de ser tramès al Consell Comarcal del Berguedà. Entre les dades a especificar
 
-C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvivv.bergueda.cat
 
 <!-- pàgina 8 -->
 
 —
 
-Consell Comarcal El Berguedà
-Berguedà terra de futurs
 
 cal contemplar, la mitjana d'usuaris reals, el nombre de torns i espais utilitzats,
 el número de monitors i si escau, de personal de cuina, detallar la forma de
@@ -436,14 +418,11 @@ es determina el preu màxim de la prestació del servei escolar de menjador dels
 educatius de titularitat del Departament d'Educació per al curs 2023-2024 i el preu de
 l'ajut individual de menjador escolar per a l'alumnat escolaritzat fora del seu municipi
 
-C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvivv.bergueda.cat
 
 <!-- pàgina 9 -->
 
 —
 
-Consell Comarcal El Berguedà
-Berguedà terra de futurs
 
 de residència en centres educatius privats concertats i municipals, d'acord amb la
 planificació feta al mapa escolar per al curs escolar 2023-2024. Aquesta resolució també
@@ -491,12 +470,9 @@ exemplar, en el lloc i data que s'indiquen a l'encapçalament.
 
 EMAS
 
-C/ Barcelona, 49 3r 08600 Berga : 938213553 - vvivv.bergueda.cat
 
 <!-- pàgina 10 -->
 
-Consell Comarcal El Berguedà
-Berguedà terra de futurs
 Sr. Ramon Caballé Planas Sra. Maria Carme Casals Rosell
 President del Consell Comarcal Alcaldessa de l'Ajuntament de Sant
 del Berguedà Julià de Cerdanyola

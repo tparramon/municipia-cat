@@ -42,7 +42,6 @@ JGL190723
 
 <!-- pàgina 2 -->
 
-JGL190723 
 
 **<mark>DE FUTBOL ELS DIES DE FESTA MAJOR 7.-EXPEDIENT 221/2023. DESPESA CONTRACTACIÓ PUNT LILA FESTA MAJOR.</mark>** 
 
@@ -64,7 +63,6 @@ JGL190723
 
 <!-- pàgina 3 -->
 
-JGL190723 
 
 <mark>de Govern Local i es procedeix a tractar els assumptes previstos a l’ordre del dia.</mark> 
 
@@ -95,7 +93,6 @@ JGL190723
 
 <!-- pàgina 4 -->
 
-JGL190723 
 
 <mark>7,33 €/metre lineal x 2 metres = 14,66 euros</mark> 
 
@@ -127,7 +124,6 @@ JGL190723
 
 <!-- pàgina 5 -->
 
-JGL190723 
 
 <mark>administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -155,7 +151,6 @@ JGL190723
 
 <!-- pàgina 6 -->
 
-JGL190723 
 
 <mark>Antecedents de fet</mark> 
 
@@ -185,7 +180,6 @@ JGL190723
 
 <!-- pàgina 7 -->
 
-JGL190723 
 
 <mark>MAESTRAT CARPAS ESPECTACULOS Y EVENTOS SL, per un import de 10.865,80 euros IVA inclòs, de conformitat amb l’oferta presentada per registre en data 30 de juny de 2023 amb registre 2023-E-RC-2943.</mark> 
 
@@ -219,7 +213,6 @@ JGL190723
 
 <!-- pàgina 8 -->
 
-JGL190723 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 , de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -248,7 +241,6 @@ JGL190723
 
 <!-- pàgina 9 -->
 
-JGL190723 
 
 <mark>l’adjudicació de la realització de la maquetació del programa de festa major i la creació de la imatge.</mark> 
 
@@ -278,7 +270,6 @@ JGL190723
 
 <!-- pàgina 10 -->
 
-JGL190723 
 
 <mark>amb CIF XXX0248XX, amb càrrec a l’aplicació pressupostària de despesa CICLE FESTIU / FESTIVALS ARTÍSTICS – 3380 22609 -  de l’exercici vigent.</mark> 
 
@@ -312,7 +303,6 @@ JGL190723
 
 <!-- pàgina 11 -->
 
-JGL190723 
 
 <mark>Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -340,7 +330,6 @@ JGL190723
 
 <!-- pàgina 12 -->
 
-JGL190723 
 
 <mark>naturalesa, doncs no revesteix complexitat</mark> _<mark>tècnica constructiva, per no ser necessàries obres arquitectòniques bàsiques, pertanyent al grup OBRES DE REPARACIÓ MENOR pel que no és necessari un assumeix de direcció</mark>_ <mark>d’obres.”</mark> 
 
@@ -368,7 +357,6 @@ JGL190723
 
 <!-- pàgina 13 -->
 
-JGL190723 
 
 **<mark>TERCER.</mark>** <mark>L’article 8  del ROAS estableix la  defineix les obres locals i en l’article 9è les classifica :</mark> 
 
@@ -402,7 +390,6 @@ _<mark>10.2 Les obres d’urbanització es regeixen pel que disposa la legislaci
 
 <!-- pàgina 14 -->
 
-JGL190723 
 
 <mark>L’article 13  de la llei 9/2017, de 8 de novembre, de contractes del sector públic defineix els contractes d’obres i en el punt 13.1.a) es refereix a “l’execució d’una obra, aïllada o conjuntament amb la redacció del projecte, o la realització d’algun dels treballs enumerats en l’Annex I.</mark> 
 
@@ -432,7 +419,6 @@ _<mark>c) Obres de conservació i manteniment.</mark>_
 
 <!-- pàgina 15 -->
 
-JGL190723 
 
 <mark>12.5 Quan tenen per objecte fer front al deteriorament que es produeix pel mer transcurs del temps o per l’ús natural del bé, les obres necessàries tenen la consideració d’obres de conservació i manteniment</mark> 
 
@@ -464,7 +450,6 @@ _<mark>b) Una proposta de la classificació que, segons el registre de contracti
 
 <!-- pàgina 16 -->
 
-JGL190723 
 
 _<mark>hagi de tenir l’empresari, quan per causa de la quantia es requereixi.</mark>_ 
 
@@ -492,7 +477,6 @@ _<mark>26.1 La memòria ha de considerar els factors sòcio-econòmics, tècnics
 
 <!-- pàgina 17 -->
 
-JGL190723 
 
 _<mark>26.2 A la memòria s’han d’acompanyar com a annexos els documents a què es refereix l’article anterior, quan legalment s’hagin de formalitzar</mark>_ <mark>.</mark> 
 
@@ -518,7 +502,6 @@ _<mark>27.3 El pressupost de l’obra, quan aquesta la porti a terme la mateixa 
 
 <!-- pàgina 18 -->
 
-JGL190723 
 
 _<mark>Article 28</mark>_ 
 
@@ -548,7 +531,6 @@ _<mark>Les despeses indirectes, llevat d’aquelles que en el pressupost siguin 
 
 <!-- pàgina 19 -->
 
-JGL190723 
 
 _<mark>importància del pressupost i el possible termini d’execució.</mark>_ 
 
@@ -574,7 +556,6 @@ _<mark>30.2 Els plànols han de ser suficientment descriptius perquè se’n pug
 
 <!-- pàgina 20 -->
 
-JGL190723 
 
 _<mark>3 Els projectes han d’incloure, quan siguin necessaris, els plànols d’informació, generals, constructius i de replanteig, i de detall, sens perjudici d’altres d’exigibles segons el tipus de l’obra.</mark>_ 
 
@@ -600,7 +581,6 @@ _<mark>Examen previ del projecte</mark>_
 
 <!-- pàgina 21 -->
 
-JGL190723 
 
 _<mark>36.1 Quan els projectes d’obres no hagin estat elaborats pels serveis tècnics del mateix ens local o d’una altra administració, aquells els han d’examinar i emetre un informe sobre el compliment de la normativa i les prescripcions que regulin la matèria.</mark>_ 
 
@@ -630,7 +610,6 @@ _<mark>37.2 La informació pública del projecte és de trenta dies com a mínim
 
 <!-- pàgina 22 -->
 
-JGL190723 
 
 <mark>administració, perquè així ho exigeixi la legislació sectorial, s’han de complir els tràmits que aquesta legislació imposi. La no emissió dels informes dins dels terminis concedits donarà lloc al seguiment de les actuacions, sempre que no siguin determinants per a l’aprovació del projecte.</mark> 
 
@@ -684,7 +663,6 @@ _<mark>38.1 L’aprovació dels projectes d’obres ordinàries correspon als di
 
 <!-- pàgina 24 -->
 
-JGL190723 
 
 <mark>administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -712,7 +690,6 @@ JGL190723
 
 <!-- pàgina 25 -->
 
-JGL190723 
 
 **<mark>II.-</mark>** <mark>En data 9 de desembre de 2021 es va signar el contracte i en ell es fa constar que l’empresa ha dipositat un aval per import de 1.547,30€.</mark> 
 
@@ -744,7 +721,6 @@ _<mark>2. Un cop aprovada la liquidació del contracte i transcorregut el termin
 
 <!-- pàgina 26 -->
 
-JGL190723 
 
 _<mark>garantia, si no resulten responsabilitats, s’ha de tornar la garantia constituïda o s’ha de cancel·lar l’aval o assegurança de caució.</mark>_ 
 
@@ -772,7 +748,6 @@ _<mark>L’execució del contracte d’obres comença amb l’acta de comprovaci
 
 <!-- pàgina 27 -->
 
-JGL190723 
 
 _<mark>contractista, la comprovació del replantejament fet prèviament a la licitació, estendre acta del resultat, que ha de ser signada per les dues parts interessades, i remetre’n un exemplar a l’òrgan que va subscriure el contracte</mark>_ 
 
@@ -802,7 +777,6 @@ _<mark>2. Si es demora injustificadament la comprovació del replantejament, i d
 
 <!-- pàgina 28 -->
 
-JGL190723 
 
 _<mark>3. En el supòsit de desistiment abans de la iniciació de les obres, o de suspensió de la iniciació per part de l’Administració per un termini superior a quatre mesos,</mark>_ _<u><mark>el contractista té dret a percebre per tots els conceptes una indemnització del 3 per cent del preu d’adjudicació, IVA exclòs.</mark></u>_ 
 
@@ -828,7 +802,6 @@ _<mark>2. Un cop aprovada la liquidació del contracte i transcorregut el termin
 
 <!-- pàgina 29 -->
 
-JGL190723 
 
 <mark>comprovació del replantejament”. Consta acreditat a l’expedient  que aquesta demora s’ha produït  sense culpa  del contractista.</mark> 
 
@@ -905,7 +878,6 @@ _<mark>13) En tot moment s'haurà de garantir el pas de vianants en les voreres 
 
 <!-- pàgina 32 -->
 
-JGL190723 
 
 # **<mark>14.- EXPEDIENT 1413/2023. LLICÈNCIA URBANÍSTICA</mark>** 
 
@@ -937,7 +909,6 @@ _<mark>Un cop realitzades les obres dels guals caldrà que avisi perquè tant Se
 
 <!-- pàgina 33 -->
 
-JGL190723 
 
 <mark>mitjançant les liquidacions adjuntes.</mark> 
 
@@ -970,7 +941,6 @@ _<mark>Pressupost estimat de cada gual és de 2.500€, essent el cost total de 
 
 <!-- pàgina 34 -->
 
-JGL190723 
 
 <mark>- 25 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost).</mark> 
 
@@ -1046,7 +1016,6 @@ _<mark>L’eficàcia d’aquesta llicència ve condicionada a la tinença de les
 
 <!-- pàgina 37 -->
 
-JGL190723 
 
 # **<mark>17.- EXPEDIENT 2003/2023. DESPESA ADQUISICIÓ PAPERERES.</mark>** 
 
@@ -1076,7 +1045,6 @@ JGL190723
 
 <!-- pàgina 38 -->
 
-JGL190723 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte menor pel subministrament de 20 unitats de papereres circulars model Barcelona de 60 litres de capacitat i color gris ral 7011, per un import de 1.447,16 € IVA inclòs, de conformitat amb l’oferta presentada per registre en data 11 de juliol de 2023 amb registre 2023-ERC-3081</mark> 
 
@@ -1108,7 +1076,6 @@ JGL190723
 
 <!-- pàgina 39 -->
 
-JGL190723 
 
 <mark>l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -1190,7 +1157,6 @@ _<mark>7.Cal tenir cura de no afectar al traçat de qualsevol altre servei bé s
 
 <!-- pàgina 42 -->
 
-JGL190723 
 
 # **<mark>20.- EXPEDIENT 1923/2023. LLICÈNCIA DE SERVEIS</mark>** 
 
@@ -1246,7 +1212,6 @@ _<mark>6.Cal tenir cura de no afectar al traçat de qualsevol altre servei bé s
 
 <!-- pàgina 44 -->
 
-JGL190723 
 
 <mark>del corresponent procediment administratiu a tal efecte de conformitat amb els plecs de clàusules administratives particular i prescripcions tècniques aprovats per Resolució de Presidència núm. 19/2021 de data 23 de març de 2021 i publicat al perfil del contactant de l’entitat, va acordar, en la sessió ordinària de la Comissió executiva de data 14 de juliol de 2021, adjudicar l’Acord marc del servei de manteniment d’aparells elevadors i subministrament d’elements substitutius amb destinació a les entitats locals de Catalunya (Exp. 2020.02) a les empreses seleccionades d’acord amb el detall per lots que seguidament es relaciona:</mark> 
 
@@ -1272,7 +1237,6 @@ JGL190723
 
 <!-- pàgina 45 -->
 
-JGL190723 
 
 
 <mark>Per la present, de conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023, de 20 de juny, la Junta de Govern Local</mark> 
@@ -1299,7 +1263,6 @@ JGL190723
 
 <!-- pàgina 46 -->
 
-JGL190723 
 
 <mark>(Preu: 3.140,00 + IVA 21%: 659,40) a favor de Kone Elevadores, SA amb CIF A-28.791.069, d'acord amb el següent desglossament:</mark> 
 
@@ -1320,7 +1283,6 @@ JGL190723
 
 <!-- pàgina 47 -->
 
-JGL190723 
 
 <mark>Que l'Ajuntament de Tiana té previst realitzar el programa publicitari de la Festa Major de Sant Cebrià 2023.</mark> 
 
@@ -1350,7 +1312,6 @@ JGL190723
 
 <!-- pàgina 48 -->
 
-JGL190723 
 
 # **<mark>23.- EXPEDIENT 1286/2023. LLICÈNCIES URBANÍSTIQUES</mark>** 
 
@@ -1386,7 +1347,6 @@ _<mark>- Document d’acceptació que sigui signat per un gestor de residus auto
 
 <!-- pàgina 49 -->
 
-JGL190723 
 
 _<mark>per tipus. En aquest document hi ha de constar el codi de a la posterior gestió. Per a obres que produeixin un volum de residus totals de fins a 1 m3, aquests residus es podran dipositar directament a la deixalleria municipal.</mark>_ 
 

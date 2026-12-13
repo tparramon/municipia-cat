@@ -51,11 +51,9 @@ Codi per a validació: **EFE52-PWCZI-YI2V1 Pàgina 1 de 20**
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
 SIGNATURES El document ha estat signat per : 
 
@@ -85,11 +83,9 @@ Codi per a validació: **EFE52-PWCZI-YI2V1 Pàgina 2 de 20**
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
 SIGNATURES El document ha estat signat per : 
 
@@ -117,11 +113,9 @@ Codi per a validació: **EFE52-PWCZI-YI2V1 Pàgina 3 de 20**
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
 SIGNATURES El document ha estat signat per : 1.- Bonell Lopez, Arnau, Secretari/a-Interventor/a, de Ajuntament de Sora. Signat 07/02/2025 12:26 
 
@@ -148,11 +142,9 @@ Codi per a validació: **EFE52-PWCZI-YI2V1 Pàgina 4 de 20**
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
 SIGNATURES El document ha estat signat per : 
 
@@ -181,11 +173,9 @@ Codi per a validació: **EFE52-PWCZI-YI2V1 Pàgina 5 de 20**
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
 SIGNATURES 
 
@@ -215,11 +205,9 @@ Codi per a validació: **EFE52-PWCZI-YI2V1 Pàgina 6 de 20**
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
 SIGNATURES El document ha estat signat per : 
 
@@ -247,11 +235,9 @@ ESTAT
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
 SIGNATURES El document ha estat signat per : 
 
@@ -279,11 +265,9 @@ ESTAT
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
 SIGNATURES 
 
@@ -314,11 +298,9 @@ Codi per a validació: **EFE52-PWCZI-YI2V1 Pàgina 9 de 20**
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
 SIGNATURES El document ha estat signat per : 
 
@@ -347,11 +329,9 @@ Codi per a validació: **EFE52-PWCZI-YI2V1 Pàgina 10 de 20**
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
 SIGNATURES El document ha estat signat per : 
 
@@ -378,11 +358,9 @@ Codi per a validació: **EFE52-PWCZI-YI2V1 Pàgina 11 de 20**
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
 SIGNATURES 
 
@@ -412,11 +390,9 @@ Codi per a validació: **EFE52-PWCZI-YI2V1 Pàgina 12 de 20**
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
 SIGNATURES 
 
@@ -446,7 +422,6 @@ Codi per a validació: **EFE52-PWCZI-YI2V1 Pàgina 13 de 20**
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
@@ -476,7 +451,6 @@ Codi per a validació: **EFE52-PWCZI-YI2V1 Pàgina 14 de 20**
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
@@ -507,11 +481,9 @@ Codi per a validació: **EFE52-PWCZI-YI2V1 Pàgina 15 de 20**
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
 SIGNATURES 
 
@@ -543,11 +515,9 @@ Codi per a validació: **EFE52-PWCZI-YI2V1 Pàgina 16 de 20**
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
 SIGNATURES El document ha estat signat per : 
 
@@ -576,11 +546,9 @@ Codi per a validació: **EFE52-PWCZI-YI2V1 Pàgina 17 de 20**
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
 SIGNATURES 
 
@@ -609,11 +577,9 @@ Codi per a validació: **EFE52-PWCZI-YI2V1 Pàgina 18 de 20**
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
 SIGNATURES El document ha estat signat per : 
 
@@ -641,11 +607,9 @@ Codi per a validació: **EFE52-PWCZI-YI2V1 Pàgina 19 de 20**
 
 <!-- pàgina 20 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-LLISTATS (TD99-203): **LLISTATS_Estat de liquidació del pressupost de despeses per grup de programa i concepte - ex. 2024_07022025** 
 
 SIGNATURES 
 

@@ -101,7 +101,6 @@ El 6 de novembre de 2025 (RE 2025-E-RC-989), el Consell Comarcal del Berguedà h
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 3 -->
 
@@ -155,7 +154,6 @@ disposicions legals vigents en matèria de règim local (TRRL).
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 4 -->
 
@@ -193,7 +191,6 @@ L’Ajuntament assumirà les despeses de les activitats i actes que s’organitz
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 5 -->
 
@@ -227,7 +224,6 @@ Vista la proposta de resolució PR/2025/188 de 13 / de novembre / 2025.
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 6 -->
 
@@ -265,7 +261,6 @@ _En ús de les seves atribucions es reconeixen plena capacitat jurídica per a a
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 7 -->
 
@@ -299,7 +294,6 @@ _b)    Assumir les despeses de la contractació del servei que inclou costos de 
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 8 -->
 
@@ -355,7 +349,6 @@ _f)     Difusió del servei i de les activitats relacionades amb el servei:_
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 9 -->
 
@@ -395,7 +388,6 @@ _La persona dinamitzadora estarà contractada a jornada completa i estarà compa
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 10 -->
 
@@ -431,7 +423,6 @@ _L’Ajuntament podrà rescindir el conveni en cas que no hi hagi la necessitat 
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 11 -->
 
@@ -463,7 +454,6 @@ El 30 d’octubre de 2025, el Consell Comarcal del Berguedà ha tramès la minut
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 12 -->
 
@@ -509,7 +499,6 @@ La normativa aplicable és la següent:
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 13 -->
 
@@ -551,7 +540,6 @@ La celebració d'un conveni de col·laboració no suposarà, en cap cas, alterac
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 14 -->
 
@@ -583,7 +571,6 @@ Vista la proposta de resolució PR/2025/196 de 24 / de novembre / 2025.
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 15 -->
 
@@ -605,7 +592,6 @@ Quan es modifiquen les ordenances fiscals, els acords de modificació hauran de 
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 16 -->
 
@@ -633,7 +619,6 @@ Vista la proposta de resolució PR/2025/197 de 24 / de novembre / 2025.
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 17 -->
 
@@ -667,7 +652,6 @@ Donar compte del càlcul de pagament mig a proveïdors (PMP) establert en el RD 
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 18 -->
 
@@ -687,7 +671,6 @@ Es dona compte al Ple de la Corporació de la següent relació de decrets:
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 19 -->
 
@@ -718,7 +701,6 @@ Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 9382360
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 20 -->
 
@@ -747,7 +729,6 @@ Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 9382360
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 21 -->
 
@@ -780,7 +761,6 @@ Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 9382360
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 22 -->
 
@@ -810,7 +790,6 @@ Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 9382360
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 23 -->
 
@@ -844,7 +823,6 @@ Per part del regidor Santi Soler Calvo, del grup municipal Junts per la Pobla es
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 24 -->
 
@@ -879,7 +857,6 @@ Es dona compte al Ple de la Corporació de la següent relació de Resolucions d
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 25 -->
 
@@ -910,7 +887,6 @@ Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 9382360
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 26 -->
 
@@ -949,7 +925,6 @@ Es dona compte al Ple de la Corporació de les següents actes de la JGL:
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 27 -->
 
@@ -977,7 +952,6 @@ Per part del regidor Soler, del grup municipal Junts per la Pobla de Lillet  - C
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 28 -->
 
@@ -1019,4 +993,3 @@ Sense més intervencions per part dels regidors presents al Ple, l’Alcalde-Pre
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403

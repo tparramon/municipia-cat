@@ -73,7 +73,6 @@ Prèviament es comprova que el quòrum d’assistents compleix allò que estable
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972 740 387 i 649 563 321 www.mollo.cat 
 
 ## **Desenvolupament de la sessió** 
 
@@ -122,7 +121,6 @@ Es dóna compte de la correspondència més destacada des de l'últim ple:
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972 740 387 i 649 563 321 www.mollo.cat 
 
 |**12**|01/07|De suspensió i requeriment de documentació de la tramitació de la llicència|
 |---|---|---|
@@ -174,7 +172,6 @@ Es dóna compte de les relacions de factures de la 15 a la 22 de 2016 aprovades 
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972 740 387 i 649 563 321 www.mollo.cat 
 
 Vist Decret d’Alcaldia de 8-07-2016 d’adhesió al Pla extraordinari d’Assistència comptable de la Diputació de Girona següent: 
 
@@ -264,7 +261,6 @@ Es proposa al Ple l’adopció de l’acord següent:
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972 740 387 i 649 563 321 www.mollo.cat 
 
 Vist el Pla Local de Joventut de Molló 2016/2019, que és una eina necessària per al desenvolupament de les polítiques de joventut del municipi, elaborat per la Sra. Patricia Rodríguez, Tècnica de Joventut Vall del Ter, dins el marc de les directrius establertes per la Direcció General de Joventut. 
 
@@ -316,7 +312,6 @@ Es proposa al Ple l’adopció de l’acord següent:
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972 740 387 i 649 563 321 www.mollo.cat 
 
 2. Trametre certificació d’aquest acord i un exemplar del Pla a la Direcció General de Joventut del Departament de Treball, Afers Socials i Famílies de la Generalitat de Catalunya. 
 
@@ -360,7 +355,6 @@ Es proposa al Ple l’adopció de l’acord següent:
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972 740 387 i 649 563 321 www.mollo.cat 
 
 Administracions Públiques, HAP/1781/2013, a la Sindicatura de Comptes de Catalunya, mitjançant la plataforma d’EACAT, d’acord amb el que estableix la Resolució d'11 de març de 2016, de publicació en el Diari Oficial de la Generalitat de Catalunya de l'Acord del Ple de la Sindicatura de Comptes de Catalunya relatiu a la forma en què les corporacions locals de Catalunya han de trametre a la Sindicatura de Comptes el Compte general. 
 
@@ -394,7 +388,6 @@ D’altra banda, segons l’article 18 de la LO 2/2012, les Administracions Púb
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972 740 387 i 649 563 321 www.mollo.cat 
 
 Es per això que es dóna compte al ple d’aquesta corporació de les dades trameses corresponents a l’execució del <u>segon trimestre del pressupost de 2016, el contingut</u> del qual és el  següent: 
 
@@ -441,7 +434,6 @@ A la vista de que durant l'any 2017 finalitza el conveni entre els Registradors 
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972 740 387 i 649 563 321 www.mollo.cat 
 
 ja sigui a través d'un model similar o bé a través de la implantació a Ripoll d'una oficina de l'Agència Tributària Catalana. 
 
@@ -481,7 +473,6 @@ Es proposa al Ple l’adopció de l’acord següent:
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972 740 387 i 649 563 321 www.mollo.cat 
 
 Atès que per acord de Ple d’aquesta corporació de 4 de setembre de 2015, es va reconèixer la compatibilitat per al desenvolupament d’activitats públiques com alcalde president d’aquesta corporació Il·lm. Sr. Josep Coma i Guitart com a professor d’universitat; 
 
@@ -511,7 +502,6 @@ part expositiva d’aquest acord, següents:
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972 740 387 i 649 563 321 www.mollo.cat 
 
 - Com a professor universitari associat de la Universitat de Barcelona, en règim de dedicació parcial i durada determinada, amb una jornada de treball del 10,66% 
 

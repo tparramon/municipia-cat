@@ -26,7 +26,6 @@ ajuntament AOvallbonadelesmonges.cat
 
 <!-- pàgina 2 -->
 
-Ajuntament de Vallbona de les Monges
 
 Aquest mapa de capacitat acústica s'ha realitzat amb l'assistència tècnica
 del Servei per a la Prevenció de la Contaminació Acústica i Lluminosa del
@@ -34,13 +33,11 @@ del Servei per a la Prevenció de la Contaminació Acústica i Lluminosa del
 Departament de Territori i Sostenibilitat i Debeacústica com a empresa
 col-laboradora del Departament.
 
-C/ Prat de la Riba 3 — 25268 Vallbona de les Monges
 Telèfon 973 33 02 60 - Fax 973 33 07 28
 ajuntamenteEvallbonadelesmonges.cat
 
 <!-- pàgina 3 -->
 
-Ajuntament de Vallbona de les Monges
 
 MEMÒRIA TÈCNICA DEL MAPA DE CAPACITAT ACÚSTICA DEL MUNICIPI
 DE VALLBONA DE LES MONGES
@@ -82,13 +79,11 @@ que les zones de sensibilitat acústica, definides en els mapes de
 capacitat acústica, hagin de tenir en compte els objectius de qualitat
 acústica i els diferents usos del sòl.
 
-C/ Prat de la Riba 3 — 25268 Vallbona de les Monges
 Telèfon 973 33 02 60 - Fax 973 33 07 28
 ajuntament Evallbonadelesmonges.cat
 
 <!-- pàgina 4 -->
 
-Ajuntament de Vallbona de les Monges
 
 El Decret 176/2009, de 10 de novembre, pel qual s'aprova el Reglament
 de la Llei 16/2002, de 28 de juny, de protecció contra la contaminació
@@ -136,13 +131,11 @@ la població i els carrers que concentren un nivell de trànsit important:
 També s'identifiquen les zones considerades acústicament sensibles:
 escoles, hospitals, balnearis, llars d'avis, espais d'interès natural.
 
-C/ Prat de la Riba 3 — 25268 Vallbona de les Monges
 Telèfon 973 33 02 60 - Fax 973 33 07 28
 ajuntament evallbonadelesmonges.cat
 
 <!-- pàgina 5 -->
 
-Ajuntament de Vallbona de les Monges
 
 4. CONCRECIÓ DEL MAPA DE CAPACITAT ACÚSTICA MUNICIPAL
 
@@ -190,13 +183,11 @@ nit i per a una zona urbanitzada existent.
 S'adjuntarà en annex l'informe sobre la delimitació de les zones de soroll
 del titular de les infraestructures.
 
-C/ Prat de la Riba 3 — 25268 Vallbona de les Monges
 Telèfon 973 33 02 60 - Fax 973 33 07 28
 ajuntament Evallbonadelesmonges.cat
 
 <!-- pàgina 6 -->
 
-Ajuntament de Vallbona de les Monges
 
 Per a qualsevol actuació urbanística dins la zona de soroll, cal un estudi
 de la delimitació detallada d'aquesta zona a fi de definir la distància i els
@@ -224,13 +215,11 @@ Els objectius de qualitat acústica es poden sobrepassar ocasionalment i
 temporalment, quan sigui necessari, en situacions d' emergència, sense
 necessitat d'autorització.
 
-C/ Prat de la Riba 3 — 25268 Vallbona de les Monges
 Telèfon 973 833 Q2 60 - Fax 973 33 07 28
 ajuntamentEvallbonadelesmonges.cat
 
 <!-- pàgina 7 -->
 
-Ajuntament de Vallbona de les Monges
 
 5. APROVACIÓ l INFORMACIÓ PÚBLICA DEL MAPA DE CAPACITAT
 ACÚSTICA
@@ -244,13 +233,11 @@ S'aprova definitivament en data 09.07.2015.
 El mapa de capacitat acústica municipal és públic i consultable per a la
 població.
 
-C/ Prat de la Riba 3 — 25268 Vallbona de les Monges
 Telèfon 973 33 O2 60 - Fax 973 33 07 28
 ajuntament Evallbonadelesmonges.cat
 
 <!-- pàgina 8 -->
 
-Ajuntament de Vallbona de les Monges
 
 6. REVISIÓ DEL MAPA DE CAPACITAT ACÚSTICA MUNICIPAL
 
@@ -269,13 +256,11 @@ El tècnic Municipal
 
 Vallbona de les Monges, 10 de juliol de 2015
 
-C/ Prat de la Riba 3 — 25268 Vallbona de les Monges
 Telèfon 973 33 02 60 - Fax 973 33 07 28
 ajuntament Evallbonadelesmonges.cat
 
 <!-- pàgina 9 -->
 
-Ajuntament de Vallbona de les Monges
 
 ANNEXOS:
 1. Annex A del Reglament de la Llei 16/2002, de 28 de juny, de protecció
@@ -291,13 +276,11 @@ infraestructura.
 
 5. Plànol en format pdf del Mapa de Capacitat acústica del municipi
 
-C/ Prat de la Riba 3 — 25268 Vallbona de les Monges
 Telèfon 973 33 02 60 - Fax 973 33 07 28
 ajuntamentEvallbonadelesmonges.cat
 
 <!-- pàgina 10 -->
 
-Ajuntament de Vallbona de les Monges
 
 1. Annexos del Reglament de la Llei 16/2002, de 28 de juny, de protecció
 contra la contaminació acústica
@@ -347,14 +330,12 @@ ZONA DE SENSIBILITAT ACÚSTICA ALTA (A) :
 
 ZONA DE SENSIBILITAT ACÚSTICA MODERADA (BJ
 
-C/ Prat de la Riba 3 — 25268 Vallbona de les Monges
 Telèfon 973 33 Q2 60 - Fax 973 33 07 28
 
 ajuntament Evallbonadelesmonges.cat
 
 <!-- pàgina 11 -->
 
-Ajuntament de Vallbona de les Monges
 
 (B1) Cosxistència de sol d'ús residencial amb activitats i/o
 
@@ -410,7 +391,6 @@ El pas d'una zona a una altra ha de ser progressiu, és a dir, d'una zona de
 sensibilitat acústica baixa s'ha de passar per una zona de sensibilitat acústica
 moderada per arribar a una zona de sensibilitat acústica alta.
 
-C/ Prat de la Riba 3 — 25268 Vallbona de les Monges
 Telèfon 973 33 02 60 - Fax 973 33 07 28
 ajuntamentEvallbonadelesmonges.cat
 
@@ -462,13 +442,11 @@ Es representa amb una ratlla de color taronja clar (composició RGB: 255
 (A2) Centres docents, hospitals, geriàtrics, centres de dia, balnearis,
 biblioteques, auditoris o altres usos similars que demanin una especial
 
-C/ Prat de la Riba 3 — 25268 Vallbona de les Monges
 Telèfon 973 33 02 60 - Fax 973 33 07 28
 ajuntamentOvallbonadelesmonges.cat
 
 <!-- pàgina 13 -->
 
-Ajuntament de Vallbona de les Monges
 
 protecció acústica.
 
@@ -517,13 +495,11 @@ el símbol (B1).
 -  (B2) Àrees amb predomini de sol d'ús terciari.
 Inclouen els espais destinats amb preferència a activitats comercials i
 
-C/ Prat de la Riba 3 — 25268 Vallbona de les Monges
 Telèfon 973 33 02 60 - Fax 973 33 07 28
 ajuntamentevallbonadelesmonges.cat
 
 <!-- pàgina 14 -->
 
-Ajuntament de Vallbona de les Monges
 
 d'oficines, espais destinats a restauració, allotjament i altres, parcs
 tecnològics amb exclusió d'activitats productives en gran quantitat, incloent-
@@ -579,7 +555,6 @@ el símbol (C2).
 
 a — ESE ES ai ES Em SS
 
-C/ Prat de la Riba 3 — 25268 Vallbona de les Monges
 Telèfon 973 33 02 60 - Fax 973 33 07 28
 ajuntament Evallbonadelesmonges.cat
 
@@ -587,7 +562,6 @@ ajuntament Evallbonadelesmonges.cat
 
 <!-- pàgina 15 -->
 
-Ajuntament de Vallbona de les Monges
 
 - (C3) Àrees del territori afectades per sistemes generals d'infraestructures de
 transport o altres equipaments públics que els reclamin.
@@ -632,13 +606,11 @@ La declaració d'una ZEPQA correspon a l'ajuntament, per a les àrees incloses
 en sòl urbà i urbanitzable i, al Departament competent en matèria de
 contaminació acústica, per a les àrees incloses en sòl no urbanitzable.
 
-C/ Prat de la Riba 3 — 25268 Vallbona de les Monges
 Telèfon 973 33 02 60 - Fax 973 33 07 28
 ajuntament Evallbonadelesmonges.çat
 
 <!-- pàgina 16 -->
 
-Ajuntament de Vallbona de les Monges
 
 Tota declaració ha de ser recollida en el mapa de capacitat acústica en el
 termini de 6 mesos.
@@ -659,13 +631,11 @@ acústica corresponents als espais interiors.
 La declaració s'ha de recollir en el mapa de capacitat acústica en el termini de
 sis mesos.
 
-C/ Prat de la Riba 3 — 25268 Vallbona de les Monges
 Telèfon 973 33 02 60 - Fax 973 33 07 28
 ajuntament Ovallbonadelesmonges.cat
 
 <!-- pàgina 17 -->
 
-Ajuntament de Vallbona de les Monges
 
 3. Llegenda del Mapa de Capacitat Acústica, incorporant els usos del sòl:
 
@@ -708,18 +678,15 @@ habitatges existents en el medi rural (A3), el valor límit d'immissió s'increm
 -Nova zona urbanitzada /urbanitzable: es considera desenvolupada després de l'entrada en vigor del Decret
 176/2009 (10 de novembre de 2009).
 
-C/ Prat de la Riba 3 — 25268 Vallbona de les Monges
 Telèfon 973 33 02 60 - Fax 973 33 07 28
 ajuntamentEvallbonadelesmonges.cat
 
 <!-- pàgina 18 -->
 
-Ajuntament de Vallbona de les Monges
 
 4. Informe sobre la delimitació de la zona de soroll del titular de la
 infraestructura.
 
-C/ Prat de la Riba 3 — 25268 Vallbona de les Monges
 Telèfon 973 33 02 60 - Fax 973 33 07 28
 ajuntament Evallbonadelesmonges.cat
 
@@ -743,7 +710,6 @@ MONGES
 Registre: 2015 / 283
 ss h l : Lo. Registre General d'Entrada
 
-Ajuntament de Vallbona de les Monges
 C/Prat de la Riba, 3 I
 25268 Valibona de les Monges
 

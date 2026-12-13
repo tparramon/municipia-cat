@@ -107,7 +107,6 @@ EL  text refós de la Llei reguladora de les Hisendes Locals,  aprovat pel Reial
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT Local Municipal DE SANT JULIÀ 08694 DE CERDANYOLA Tel. 938227667 (BERGUEDÀ) st.juliac@diba.cat NIF:P0831100C 
 
 Quan es modifiquen les Ordenances fiscals, els acords de modificació hauran de contenir la nova redacció dels preceptes afectats. 
 
@@ -174,7 +173,6 @@ f) Els vehicles la tara dels quals no sigui superior a 350 kg. i que per constru
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT Local Municipal DE SANT JULIÀ 08694 DE CERDANYOLA Tel. 938227667 (BERGUEDÀ) st.juliac@diba.cat NIF:P0831100C 
 
 
 g) Els vehicles matriculats a nom de persones amb discapacitat per al seu ús exclusiu, als quals s’aplicarà l’exempció mentre es mantinguin les dites circumstàncies, tant els vehicles conduïts per persones amb discapacitat com els destinats al seu transport. Es considera persona amb discapacitat qui tingui aquesta condició legal en grau igual o superior al 33 per 100. A aquests efectes, tindran també la consideració de persones amb discapacitat en grau igual o superior al 33 per 100 els pensionistes de la Seguretat Social que tinguin reconeguda una pensió d’incapacitat permanent en el grau de total, absoluta o gran invalidesa, i els pensionistes de classes passives que tinguin reconeguda una pensió de jubilació o de retir per incapacitat permanent per al servei o inutilitat. Aquesta previsió no serà d’aplicació a les persones pensionistes d’invalidesa que als 65 anys optin per una pensió de jubilació ordinària, a les persones que acreditin una incapacitat parcial ni a les persones que han deixat de tenir la condició d’incapacitat o classes passives. 
@@ -197,7 +195,6 @@ i) Els tractors, remolcs i semiremolcs i maquinària proveïts de la Cartilla d�
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT Local Municipal DE SANT JULIÀ 08694 DE CERDANYOLA Tel. 938227667 (BERGUEDÀ) st.juliac@diba.cat NIF:P0831100C 
 
 pugui consultar i verificar telemàticament les dades declarades i consti el consentiment de l’interessat perquè es realitzi l’esmentada consulta. 
 
@@ -304,7 +301,6 @@ En tot cas, amb caràcter previ a la matriculació del vehicle, l’oficina gest
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT Local Municipal DE SANT JULIÀ 08694 DE CERDANYOLA Tel. 938227667 (BERGUEDÀ) st.juliac@diba.cat NIF:P0831100C 
 
 1. En el cas de vehicles ja matriculats o declarats aptes per a la circulació, el pagament de les quotes anuals de l’impost es realitzarà en el període de cobrament que es fixarà cada any i que es farà públic mitjançant els corresponents edictes al Butlletí Oficial de la Província i per altres mitjans previstos per la legislació o que es cregui més adients. En cap cas el període de pagament voluntari serà inferior a dos mesos. 
 
@@ -328,7 +324,6 @@ En cas de no aportar dins el termini assenyalat la documentació indicada, l'ORG
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT Local Municipal DE SANT JULIÀ 08694 DE CERDANYOLA Tel. 938227667 (BERGUEDÀ) st.juliac@diba.cat NIF:P0831100C 
 
 
 a) En el cas que el deute satisfet fos inferior a l’import correcte, l’ORGT practicarà una liquidació complementària. 
@@ -361,7 +356,6 @@ Aquesta ordenança fiscal, aprovada pel Ple en sessió celebrada el dia 23 d’o
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT Local Municipal DE SANT JULIÀ 08694 DE CERDANYOLA Tel. 938227667 (BERGUEDÀ) st.juliac@diba.cat NIF:P0831100C 
 
 _Disposició addicional primera.- Beneficis fiscals concedits a l’empara de la present ordenança._ 
 
@@ -423,7 +417,6 @@ _Article 4.- Responsables i successors._
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT Local Municipal DE SANT JULIÀ 08694 DE CERDANYOLA Tel. 938227667 (BERGUEDÀ) st.juliac@diba.cat NIF:P0831100C 
 
 # 2.1. Habitatges: 
 
@@ -530,7 +523,6 @@ _Article 11.- Quota tributària._
 
 <!-- pàgina 16 -->
 
-AJUNTAMENT Local Municipal DE SANT JULIÀ 08694 DE CERDANYOLA Tel. 938227667 (BERGUEDÀ) st.juliac@diba.cat NIF:P0831100C 
 
 |Ep.4.b|Peixateries, carnisseries i semblants<br>|270,00 €|
 |---|---|---|
@@ -566,7 +558,6 @@ _Article 13.- Règim de declaració i ingrés._
 
 <!-- pàgina 17 -->
 
-AJUNTAMENT Local Municipal DE SANT JULIÀ 08694 DE CERDANYOLA Tel. 938227667 (BERGUEDÀ) st.juliac@diba.cat NIF:P0831100C 
 
 l’autoliquidació de la quota corresponent al primer període impositiu, en el moment de formular la sol·licitud del servei. 
 
@@ -594,7 +585,6 @@ Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodue
 
 <!-- pàgina 18 -->
 
-AJUNTAMENT Local Municipal DE SANT JULIÀ 08694 DE CERDANYOLA Tel. 938227667 (BERGUEDÀ) st.juliac@diba.cat NIF:P0831100C 
 
 es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
 
@@ -638,7 +628,6 @@ El Ple de l’Ajuntament, per unanimitat,  ACORDA
 
 <!-- pàgina 19 -->
 
-AJUNTAMENT Local Municipal DE SANT JULIÀ 08694 DE CERDANYOLA Tel. 938227667 (BERGUEDÀ) st.juliac@diba.cat NIF:P0831100C 
 
 2n.- APROVAR definitivament la documentació complementària integrada pels justificants dels estats i comptes anuals i pels annexos següents: 
 

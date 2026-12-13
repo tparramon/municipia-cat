@@ -69,11 +69,9 @@ Administració Local
 
 <!-- pàgina 2 -->
 
-Número 90 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 10 de maig de 2023 
 
 
 El personal contractat temporalment tindrà assignades les retribucions bàsiques i complementàries segons el grup de classificació. 
@@ -120,17 +118,14 @@ Les funcions del lloc de treball seran les corresponents al grup de classificaci
 
 - Vetllar per la seguretat i salut en el seu lloc de treball d’acord normativa vigent en matèria de prevenció 
 
-Administració Local 
 
 55
 
 <!-- pàgina 3 -->
 
-Número 90 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 10 de maig de 2023 
 
 
 de riscos laborals. 
@@ -165,17 +160,14 @@ Si no es pot contactar amb la persona aspirant per cap dels mitjans esmentats en
 
 - Quan una persona treballadora temporal finalitzi el seu contracte s’incorporarà de nou a la borsa en la mateixa posició que tenia sempre i quan la valoració de l’Ens hagi estat favorable i supeditada, en tot cas, al 
 
-Administració Local 
 
 56
 
 <!-- pàgina 4 -->
 
-Número 90 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 10 de maig de 2023 
 
 
 compliment de la normativa corresponent de durada màxima de les relacions laborals temporals. A aquest efecte l’Ens emetrà, si escau, un informe sobre la idoneïtat de la prestació dels serveis i el manteniment de la persona a la borsa un cop finalitzada la contractació corresponent. Els informes negatius que s’emetin sobre la prestació del servei de les persones treballadores es trametran a la persona treballadora a fi i efecte d’al·legacions. Posteriorment l’Ens resoldrà sobre l’exclusió o no de la persona a la borsa. 
@@ -216,17 +208,14 @@ En el cas que la persona interessada al·legui alguna de les causes esmentades n
 
 Base 3a. Requisits de les persones aspirants 
 
-Administració Local 
 
 57
 
 <!-- pàgina 5 -->
 
-Número 90 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 10 de maig de 2023 
 
 
 3.1 Per ser admeses i prendre part en la convocatòria, les persones aspirants han de reunir, a la data d’acabament del termini de presentació de sol·licituds, els següents requisits generals: 
@@ -247,17 +236,14 @@ Les persones candidates que no acreditin documentalment els coneixements de llen
 
 També estan exemptes de fer la prova de català les persones candidates que, en algun procés de selecció per a l’accés a la condició de personal funcionari públic o personal laboral, en qualsevol administració o entitat del sector públic institucional, hagin superat una prova o un exercici de coneixements de llengua catalana del mateix nivell o superior. 
 
-Administració Local 
 
 58
 
 <!-- pàgina 6 -->
 
-Número 90 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 10 de maig de 2023 
 
 
 El requisit dels coneixements de català es pot complir i s’ha d’acreditar, com a màxim, fins al moment d’inici de la prova dalt esmentada. 
@@ -296,17 +282,14 @@ Presentació al Registre General de l’Ens:
 
 - Electrònicament: al registre electrònic de l’Ens. Caldrà fer-ho amb certificat digital o signatura 
 
-Administració Local 
 
 59
 
 <!-- pàgina 7 -->
 
-Número 90 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 10 de maig de 2023 
 
 
 electrònica i completar el tràmit electrònic corresponent. 
@@ -337,17 +320,14 @@ No es valoraran els mèrits obtinguts amb posterioritat a la data de finalitzaci
 
 Les persones amb discapacitat podran demanar en la sol·licitud de participació l’adaptació del lloc o llocs de treball sol·licitats sempre que aquesta no impliqui una modificació exorbitant en el context de l’organitzaci oóó 
 
-Administració Local 
 
 60
 
 <!-- pàgina 8 -->
 
-Número 90 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 10 de maig de 2023 
 
 
 sigui incompatible amb el contingut del lloc i el servei públic que s’ha de prestar en els termes de l’article 7 del Decret 66/1999. A tal fi hauran d’aportar el corresponent dictamen dels equips multi professional o òrgans tècnics competents en relaci amb la procedència de l’esmentada adaptaci i de la compatibilitatóó óó amb el desenvolupament de les funcions i tasques del lloc concret. 
@@ -376,17 +356,14 @@ La identificació de les persones aspirants admeses i excloses, les admeses en c
 
 Base 7a. Comissió de valoració 
 
-Administració Local 
 
 61
 
 <!-- pàgina 9 -->
 
-Número 90 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 10 de maig de 2023 
 
 
 La Comissió de valoració serà col·legiada i la seva composició s’haurà d’ajustar als principis d’imparcialitat i professionalitat dels seus membres, i es tendirà, així mateix, a la paritat entre home i dona. 
@@ -421,17 +398,14 @@ La participació en la Comissió de valoració pot donar lloc a la indemnitzaci�
 
 Els membres de la Comissió de valoració es poden abstenir i les persones aspirants poden recusar-los si concorre algun dels motius de l’article 23 de la Llei 40/2015, d’1 d’octubre de règim jurídic del sector públic, 
 
-Administració Local 
 
 62
 
 <!-- pàgina 10 -->
 
-Número 90 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 10 de maig de 2023 
 
 
 en el termini de 10 dies comptats a partir de l’endemà de la publicació a la seu electrònica de l’Ens de la resolució per la qual es nomenen els membres de la Comissió de valoració. 
@@ -468,17 +442,14 @@ L’experiència s’acredita mitjançant la presentació de la documentació se
 
  Informe de vida laboral del sol·licitant estès per la Tresoreria General de la Seguretat Social i actualitzat. 
 
-Administració Local 
 
 63
 
 <!-- pàgina 11 -->
 
-Número 90 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 10 de maig de 2023 
 
 
  Presentació de fotocòpia compulsada del/s contracte/s de treball, fulls de nòmina, certificats o qualsevol altre mitjà que acrediti la naturalesa dels serveis prestats. 
@@ -529,17 +500,14 @@ B.3) Altres mèrits a determinar per l’Ajuntament convocant en funció de les 
 
  Per curs de formació de maneig i manteniment de maquinària petita tipus motoserres i/o desbrossadores, entre d’altres, impartit en el marc de l’Acord de Formació per a l’ocupació o dels Plans per 
 
-Administració Local 
 
 64
 
 <!-- pàgina 12 -->
 
-Número 90 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 10 de maig de 2023 
 
 
 a la Formació Contínua del Personal de les administracions públiques (AFEDAP) o organismes oficials similars que es puguin acreditar: 1 punt 
@@ -578,17 +546,14 @@ Si fruit de la revisió es detecta un error material, aquest haurà de ser esmen
 
 Base 9a. Llista per puntuació total obtinguda i presentació de documents 
 
-Administració Local 
 
 65
 
 <!-- pàgina 13 -->
 
-Número 90 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 10 de maig de 2023 
 
 
 Un cop finalitzada la valoració del concurs de mèrits s’ha de fer pública la puntuació, per ordre de puntuació total obtinguda. 
@@ -617,17 +582,14 @@ Els qui tinguin la condició de personal d’aquest Ens resten exemptes de justi
 
 Base 10a. Incidències 
 
-Administració Local 
 
 66
 
 <!-- pàgina 14 -->
 
-Número 90 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 10 de maig de 2023 
 
 
 L’alcaldia de la corporació, a petició pròpia o a proposta de la presidència de la Comissió de valoració, pot demanar, als efectes procedents, en qualsevol moment l’acreditació dels requisits i mèrits quan cregui que hi ha inexactituds o falsedats en les quals hagin pogut incórrer les persones aspirants. 
@@ -666,17 +628,14 @@ Primera. En tot allò no previst en aquestes bases s’ha d’aplicar la normati
 
 - vigents en matèria de règim local. 
 
-Administració Local 
 
 67
 
 <!-- pàgina 15 -->
 
-Número 90 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 10 de maig de 2023 
 
 
 - Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques. 
@@ -716,17 +675,14 @@ Sol·licitud d’admissió a la convocatòria per a la constitució d’una bors
 |(1):<br>Sí<br>No|efectes de<br>notificacions:|Municipi:<br>Província:|Codi Postal:|
 
 
-Administració Local 
 
 68
 
 <!-- pàgina 16 -->
 
-Número 90 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 10 de maig de 2023 
 
 
 ## <mark>DOCUMENTACIÓ NECESSÀRIA</mark> 
@@ -769,17 +725,14 @@ Declaració de mèrits per a la participació a la convocatòria per a la consti
 
 Exposa: Que per a participar en el procés selectiu de la plaça dalt identificada, es formula en Annex a la instància relació de mèrits i a acompanyar de forma correlativa a com s’indica la documentació acreditativa dels mèrits al·legats en els termes establerts a les Bases reguladores del procés de selecció. 
 
-Administració Local 
 
 69
 
 <!-- pàgina 17 -->
 
-Número 90 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 10 de maig de 2023 
 
 
 Declaro que totes les dades consignades en aquest escrit són certes i acompanyo documentació acreditativa dels mèrits al·legats. 
@@ -830,17 +783,14 @@ Mèrits al·legats:
 
 B.1) Per la possessió de titulacions acadèmiques o professionals oficials de nivell igual o superior diferents de la requerida per a l’accés al cos, escala o categoria corresponent. 
 
-Administració Local 
 
 70
 
 <!-- pàgina 18 -->
 
-Número 90 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 10 de maig de 2023 
 
 
 |PUNTUACIÓ|
@@ -881,17 +831,14 @@ Barem dels mèrits dalt indicats (a emplenar per l’Ens convocant).
 |PROFESSIONALS|ACADÈMICS O ALTRES MÈRITS|ENTREVISTA (OPCIONAL)|(SUMATORI TOTAL)|
 
 
-Administració Local 
 
 71
 
 <!-- pàgina 19 -->
 
-Número 90 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimecres, 10 de maig de 2023 
 
 
 Els successius anuncis d’aquesta convocatòria, quan procedeixin de conformitat amb les bases, es publicaran a la seu electrònica de l’Ajuntament ( https://www.seu-e.cat/ca/web/laguinguetadaneu ) i en el Tauler d’Anuncis per a major difusió. 
@@ -902,7 +849,6 @@ La Guingueta d’Àneu, 4 de maig de 2023 L’alcalde, Jordi Pallé Cases
 
 Digitally signed by e- BOP Date: 2023.05.09 12:53:25 CEST Reason: Location: es_ca 
 
-Administració Local 
 
 72
 

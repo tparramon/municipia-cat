@@ -185,9 +185,7 @@ L’Ajuntament estableix com a equilibri d’oferta comercial variada, que afavo
 
 <!-- pàgina 6 -->
 
-ÒRGAN 
 
-EXPEDIENT X2022000511 
 
 DOCUMENT NORMES Codi Segur de Verificació: 774c810d-43f8-4c77-b80d-657d68ecd752 Origen: Administració Identificador document original: ES_L01081000_2022_2075940 Data d'impressió: 13/10/2022 14:09:44 Pàgina 6 de 36 
 
@@ -268,11 +266,9 @@ Els articles de venda autoritzats en els mercats de venda sedentària s’agrupa
 
 <!-- pàgina 7 -->
 
-ÒRGAN 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2022000511 
 
 Codi Segur de Verificació: 774c810d-43f8-4c77-b80d-657d68ecd752 Origen: Administració Identificador document original: ES_L01081000_2022_2075940 Data d'impressió: 13/10/2022 14:09:44 Pàgina 7 de 36 
 
@@ -343,11 +339,9 @@ Per raons de seguretat, entre cada parada hi ha d'haver una separació mínima d
 
 <!-- pàgina 8 -->
 
-ÒRGAN 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2022000511 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -404,7 +398,6 @@ Per l'exercici de l'activitat de venda no sedentària les persones físiques o j
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-EXPEDIENT X2022000511 
 
 DOCUMENT NORMES Codi Segur de Verificació: 774c810d-43f8-4c77-b80d-657d68ecd752 Origen: Administració Identificador document original: ES_L01081000_2022_2075940 Data d'impressió: 13/10/2022 14:09:44 Pàgina 9 de 36 
 
@@ -441,11 +434,9 @@ L'interessat/ada haurà de presentar una declaració responsable en la que es ma
 
 <!-- pàgina 10 -->
 
-ÒRGAN 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2022000511 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -498,9 +489,7 @@ La prorroga haurà d'atorgar-se de forma expressa, sense que pugui entendre's at
 
 <!-- pàgina 11 -->
 
-ÒRGAN 
 
-EXPEDIENT X2022000511 
 
 SERVEIS DE SUPORT A SECRETARIA X2022000511 SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari - Aprovada definitivament al no presentar-se al·legacions a l’acord d’aprovació inicial pres en sessió plenària de data 30/6/2022.), 13/10/2022 13:50 
 
@@ -543,11 +532,9 @@ L’autorització municipal s’extingirà, sense dret a indemnització ni a com
 
 <!-- pàgina 12 -->
 
-ÒRGAN 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2022000511 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -639,11 +626,9 @@ En cas de cooperativistes nomes s’atorgarà l’autorització, a nom del coope
 
 <!-- pàgina 14 -->
 
-ÒRGAN 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2022000511 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -800,11 +785,9 @@ Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 c/e: ajuntament@s
 
 <!-- pàgina 17 -->
 
-ÒRGAN 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2022000511 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -845,11 +828,9 @@ Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 c/e: ajuntament@s
 
 <!-- pàgina 18 -->
 
-ÒRGAN 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2022000511 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -937,11 +918,9 @@ Per a participar en la convocatòria els interessats, haurà de presentar una de
 
 <!-- pàgina 20 -->
 
-ÒRGAN 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2022000511 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -990,11 +969,9 @@ Per a l’exercici de la venda no-sedentària, els comerciants que volen optar a
 
 <!-- pàgina 21 -->
 
-ÒRGAN 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2022000511 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1059,11 +1036,9 @@ Els titulars de les llicències tenen els següents drets i deures:
 
 <!-- pàgina 22 -->
 
-ÒRGAN 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2022000511 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1110,11 +1085,9 @@ També són d’aplicació les prescripcions d’aquesta ordenança als esdeveni
 
 <!-- pàgina 23 -->
 
-ÒRGAN 
 
 DOCUMENT NORMES Codi Segur de Verificació: 774c810d-43f8-4c77-b80d-657d68ecd752 Origen: Administració Identificador document original: ES_L01081000_2022_2075940 Data d'impressió: 13/10/2022 14:09:44 Pàgina 23 de 36 
 
-EXPEDIENT X2022000511 
 
 SERVEIS DE SUPORT A SECRETARIA X2022000511 SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari - Aprovada definitivament al no presentar-se al·legacions a l’acord d’aprovació inicial pres en sessió plenària de data 30/6/2022.), 13/10/2022 13:50 
 
@@ -1151,11 +1124,9 @@ En cap cas s’autoritza la venda de roses a persones particulars individuals ni
 
 <!-- pàgina 24 -->
 
-ÒRGAN 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2022000511 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1237,11 +1208,9 @@ Documents de caràcter general:
 
 <!-- pàgina 26 -->
 
-ÒRGAN 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2022000511 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1288,11 +1257,9 @@ L'activitat de venda no sedentària s’haurà d'exercir amb ple respecte als dr
 
 <!-- pàgina 27 -->
 
-ÒRGAN 
 
 DOCUMENT NORMES Codi Segur de Verificació: 774c810d-43f8-4c77-b80d-657d68ecd752 Origen: Administració Identificador document original: ES_L01081000_2022_2075940 Data d'impressió: 13/10/2022 14:09:44 Pàgina 27 de 36 
 
-EXPEDIENT X2022000511 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1360,9 +1327,7 @@ Les mesures cautelars necessàries, que es puguin adoptar, incloses la immobilit
 
 <!-- pàgina 29 -->
 
-ÒRGAN 
 
-EXPEDIENT X2022000511 
 
 SERVEIS DE SUPORT A SECRETARIA X2022000511 SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari - Aprovada definitivament al no presentar-se al·legacions a l’acord d’aprovació inicial pres en sessió plenària de data 30/6/2022.), 13/10/2022 13:50 
 
@@ -1417,9 +1382,7 @@ A efectes del còmput del termini de prescripció, aquest es considerarà inicia
 
 <!-- pàgina 30 -->
 
-ÒRGAN 
 
-EXPEDIENT X2022000511 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -1484,11 +1447,9 @@ Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 c/e: ajuntament@s
 
 <!-- pàgina 31 -->
 
-ÒRGAN 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2022000511 
 
 Codi Segur de Verificació: 774c810d-43f8-4c77-b80d-657d68ecd752 Origen: Administració Identificador document original: ES_L01081000_2022_2075940 Data d'impressió: 13/10/2022 14:09:44 Pàgina 31 de 36 
 
@@ -1545,11 +1506,9 @@ L’aplicació de la sanció es gradua tenint en compte les circumstancies segü
 
 <!-- pàgina 32 -->
 
-ÒRGAN 
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2022000511 
 
 Codi Segur de Verificació: 774c810d-43f8-4c77-b80d-657d68ecd752 Origen: Administració Identificador document original: ES_L01081000_2022_2075940 Data d'impressió: 13/10/2022 14:09:44 Pàgina 32 de 36 
 
@@ -1645,11 +1604,9 @@ Segona. Els preceptes d'aquesta Ordenança que, per raons sistemàtiques reprodu
 
 <!-- pàgina 34 -->
 
-ÒRGAN 
 
 DOCUMENT NORMES Codi Segur de Verificació: 774c810d-43f8-4c77-b80d-657d68ecd752 Origen: Administració Identificador document original: ES_L01081000_2022_2075940 Data d'impressió: 13/10/2022 14:09:44 Pàgina 34 de 36 
 
-EXPEDIENT X2022000511 
 
 SERVEIS DE SUPORT A SECRETARIA X2022000511 SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari - Aprovada definitivament al no presentar-se al·legacions a l’acord d’aprovació inicial pres en sessió plenària de data 30/6/2022.), 13/10/2022 13:50 
 

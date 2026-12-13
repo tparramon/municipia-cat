@@ -503,9 +503,7 @@ Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda
 |VAE|visites d'avaluació energètiques|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 4 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -531,9 +529,7 @@ DOC. 2. Document de síntesi del PAESC (en català i en anglès) DOC. 3. _SECAP 
 
 DOC. 5 Pla de comunicació i participació del PAESC 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 4 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -569,9 +565,7 @@ Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda
 |Figura 1. S|ituació del municipi. ........................................................................................................ 16|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 4 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -595,9 +589,7 @@ En el marc de la pobresa energètica, s’hi ha inclòs 1 acció que vetlla per 
 
 Finalment, en el marc de l’adaptació al canvi climàtic, s’han definit 19 accions amb una inversió prevista de 229.956 € que han de permetre augmentar la resiliència del municipi <u>enfront els impactes de l’emergència climàtica.</u> 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 7 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -627,9 +619,7 @@ Simultàniament, la comunitat internacional i la Unió Europea treballen per tal
 
 En l’àmbit català, fins a finals de març 2011 Catalunya tenia, d'una banda el Pla de l’energia de Catalunya 2006-2015 i, de l'altra, el Pla marc de mitigació del canvi climàtic 2008-2012. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 8 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -661,9 +651,7 @@ Així doncs, es constata el canvi climàtic i el fet que la causa dominant de l�
 
 1 IPCC (Informe del Grupo de trabajo I del IPCC). Cambio climático. Bases físicas. Resumen para responsables de políticas (2013). 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 9 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -701,9 +689,7 @@ El dia 27 de setembre de 2013, el Ple de la Diputació de Tarragona va adherir-s
 
    - Oferir eines per a la redacció dels PAESC i definir l’abast i la metodologia per al seu seguiment i avaluació, monitoratge i verificació; 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 10 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -733,9 +719,7 @@ Cal esmentar que la Diputació de Tarragona **fa temps que dóna suport als muni
 
 - L’elaboració de les agendes 21 locals (A21), que es va desplegar especialment entre els anys 2000 i 2010, amb l'objectiu de fer una diagnosi socioeconòmica i ambiental dels municipis i definir el seu Pla d'acció local cap a la sostenibilitat (PALS). En aquest sentit, 43 municipis de la demarcació van elaborar les seves A21 i són múltiples les mesures que els municipis han anat aplicant als seus àmbits territorials. Per tant, és molt probable que diverses accions ja plantejades al Pla d'acció de l'Agenda 21 siguin 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 11 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -767,9 +751,7 @@ Concretament, les ciutats i pobles que s'adhereixen al Pacte assumeixen els seg�
 
 - 2) Redactar un **Pla d'acció per a l'Energia sostenible i el Clima (PAESC)** del municipi, que és l’instrument clau del Pacte; aprovar-lo per l’ajuntament del municipi 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 12 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -799,9 +781,7 @@ Els resultats directes que obtenen els signants del Pacte són:
 
 - Visibilitat pública, amb la celebració d’actes i esdeveniments de sensibilització i difusió en matèria d’energia i del Pacte d’alcaldes i d’intercanvi d’experiències entre autoritats locals d’arreu d’Europa. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 13 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -846,9 +826,7 @@ Les **dades de partida** relatives al consum energètic i les emissions de GEH (
 
 > 3  Els informes de les VAE es recullen a l'annex II d'aquest document. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 14 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -882,9 +860,7 @@ Font: elaboració pròpia.
 
 Pel que fa a **l'anàlisi de les dades** , per a l'àmbit PAESC s'analitza la informació segons les dades de què es disposa. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 15 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -917,9 +893,7 @@ Pel que fa a la corba de població segons l’edat, un 28% de la població es co
 
 4 Font: IDESCAT any 2017 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 16 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -961,9 +935,7 @@ Pel que fa al turisme, destacar que hi ha 453 places de càmping al municipi, me
 
 Finalment, pel que fa a l’atur el percentatge és del 4,3%, una mica inferior a la mitjana provincial del 4,72%. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 17 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -996,9 +968,7 @@ Gràfic 1: Diagrama ombrotèrmic del municipi de Poboleda
 
 Font: elaboració pròpia a partir de l’Anuari de dades meteorològiques 2018 (Servei Meteorològic de Catalunya) 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 18 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1016,9 +986,7 @@ L’IPCC exposa que una de les zones més vulnerables al canvi climàtic de la T
 
 A trets generals, l’escenari projectat en l’evolució dels diferents paràmetres climàtics per l’any 2040 presenten uns valors en que la temperatura mitjana augmentarà en una mitjana de 0,7 ºC al 2040 i la precipitació mitjana anual disminuirà en un 6,5%. Altres valors com la humitat relativa mitjana podrien augmentar lleument (0,7%) i la velocitat mitjana del vent semblaria que té tendència a disminuir (2,2%). 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 19 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1045,9 +1013,7 @@ Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda 01 | PAESC - mi
 
 - DOC. 5 Pla de comunicació i participació del PAESC 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 22 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1094,9 +1060,7 @@ Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda 01 | PAESC - mi
 |Annex 2.|Informe de le|s visites d’avaluació energèticai aigua(VAE)|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 23 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1132,9 +1096,7 @@ Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda 01 | PAESC - mi
 |Taula 23. Possibles vies de finançament de les accions de mitigació .............................................72|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 24 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1167,9 +1129,7 @@ Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda 01 | PAESC - mi
 |Figura 2. Model de fitxa de les accions per a la mitigació. ...............................................................65|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 25 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1201,9 +1161,7 @@ En tot cas, cal esmentar que en un municipi es diferencien tres àmbits d'emissi
 
 - 3) l’àmbit “Ajuntament” 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 26 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1238,9 +1196,7 @@ Font: elaboració pròpia a partir d’adaptació de la metodologia de Diputaci�
 
 > 1  Metodologia per a la redacció de PAES de la demarcació de Tarragona (Diputació de Tarragona, 2014). 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 27 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1286,9 +1242,7 @@ La reducció total es deu principalment a que les fonts energètiques dels GLP i
 
 > 2 Tal i com s’explica més detalladament a la _Metodologia per a la redacció dels plans d'acció d'energia sostenible i el clima (PAESC) de la demarcació de Tarragona_ , el fet d'incloure el tractament de residus en el còmput d'emissions comporta un gran pes en l'emissió de metà (CH4). El metà té un potencial d'escalfament 21 vegades superior al CO2 i l'òxid nitrós (N2O), de 310 vegades superior al CO2. Per aquest motiu, ens referim a CO2equivalents (CO2eq) enlloc d'emissions de CO2. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 28 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1334,9 +1288,7 @@ Taula 1. Àmbit PAESC. Evolució del consum energètic per fonts energètiques (
 
 Font: Elaboració pròpia a partir de les dades facilitades per la Diputació de Tarragona. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 29 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1357,9 +1309,7 @@ El sector que més energia va consumir l’any 2005 va ser el de transports amb 
 
 Durant el període d’estudi 2005-2018 el consum energètic associat als tres sectors d’estudi ha disminuït. El sector domèstic ha experimentat la reducció més significativa, del 16%, seguit del sector transports, on la reducció ha estat del 14%. Pel sector terciari la disminució ha estat menys significativa (del 8%) que als sectors domèstic i de transport. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 30 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1390,9 +1340,7 @@ Taula 2. Àmbit PAESC. Evolució del consum energètic per sectors (MWh). 2005-2
 
 Font: elaboració pròpia a partir de les dades facilitades per la Diputació de Tarragona. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 31 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1417,9 +1365,7 @@ En el període 2005-2018 les fonts energètiques dels combustibles líquids i el
 
 Dins del sector, l’increment més destacat ha estat el de l’electricitat, que ha passat de representar el 63% del consum l’any 2005 al 81% l’any 2018, consolidant-se com la font energètica més significativa. Els combustibles líquids i els GLP, per contrapartida, a cada any tenen una participació menor en el sector serveis. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 32 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1457,9 +1403,7 @@ Taula 3. Àmbit PAESC. Consum energètic per sector i fonts energètiques (MWh).
 
 Font: elaboració pròpia a partir de les dades facilitades per la Diputació de Tarragona. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 33 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1474,9 +1418,7 @@ Gràfic 3. Àmbit PAESC. Consum energètic per sector i fonts energètiques (MWh
 
 Font: elaboració pròpia a partir de les dades facilitades per la Diputació de Tarragona. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 34 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1512,9 +1454,7 @@ Com es pot observar en les gràfiques a continuació, la segona font energètica
 
 La reducció de les emissions de GEH (del 14%) durant els anys 2005 i 2018 s’explica a partir del les emissions associades als residus, els GLP i els combustibles líquids, que han presentat variacions negatives del 68%, 26% i del 17%, respectivament. Les emissions degudes al consum elèctric han estat les úniques que han augmentat, i ho han fet en un 19%. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 35 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1552,9 +1492,7 @@ Taula 4. Àmbit PAESC. Evolució de les emissions de GEH per fonts energètiques
 
 Font: elaboració pròpia a partir de les dades facilitades per la Diputació de Tarragona. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 36 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1569,9 +1507,7 @@ Gràfic 4. Àmbit PAESC. Distribució i evolució de les emissions de GEH per fo
 
 Font: elaboració pròpia a partir de les dades facilitades per la Diputació de Tarragona. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 37 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1615,9 +1551,7 @@ Taula 5. Àmbit PAESC. Evolució de les emissions de GEH per sectors (tCO2eq). 2
 
 Font: elaboració pròpia a partir de les dades facilitades per la Diputació de Tarragona. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 38 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1632,9 +1566,7 @@ Pla d’Acció per l’Energia Sostenible de Poboleda
 
 Font: elaboració pròpia a partir de les dades facilitades per la Diputació de Tarragona. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 39 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1670,9 +1602,7 @@ La font energètica que representa més emissions en el sector és el gasoil A, 
 
 Les emissions de GEH associades als residus presenten una tendència descendent durant els anys 2005, 2010 i 2018 i s’han reduït en un 68%. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 40 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1703,9 +1633,7 @@ Gràfic 6. Àmbit PAESC. Emissions de GEH per sector i font energètica (tCO2eq)
 
 Font: elaboració pròpia a partir de les dades facilitades per la Diputació de Tarragona. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 41 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1740,9 +1668,7 @@ Taula 7. Generació de residus (t) i percentatge de recollida selectiva.
 
 > 3  Les emissions derivades de la recollida i transport dels residus s'assimilen al sector transport. D’altra banda, les emissions derivades del consum energètic de les plantes de tractament s’assimilen al sector serveis. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 42 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1782,9 +1708,7 @@ Taula 8. Emissions de GEH (tCO2eq) derivades del tractament de les diverses frac
 |TOTAL (tCO2eq/hab.)|0,34|0,36|0,33|0,33|0,34|0,20|0,10|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 43 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1814,9 +1738,7 @@ Gràfic 7. Àmbit PAESC. Evolució de les emissions de GEH derivades del tractam
 
 Font: elaboració pròpia a partir de les dades facilitades per la Diputació de Tarragona. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 44 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1856,9 +1778,7 @@ En el període 2005-2018 hi ha hagut un augment del consum energètic del 31%, d
 
 Pel que fa a les emissions, aquestes segueixen la mateixa tendència que el consum energètic, i han augmentat un 37%. Cada font energètica ha incrementat o reduït les emissions en la mateixa proporció que els consums energètics. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 45 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1899,9 +1819,7 @@ El municipi de Poboleda no presenta adquisició d'electricitat ecològica<sup>4<
 
 - 4  La liberalització del mercat energètic ofereix als ens locals la possibilitat d'escollir lliurement el seu subministrador d'energia. D'acord amb la Directiva 2001/77/EC l'electricitat produïda a partir de fonts d'energia renovable o electricitat ecològica pot definir-se com aquella electricitat produïda ens instal·lacions que utilitzen únicament fonts d'energia renovable, així com la proporció d'electricitat produïda a partir de fonts d'energia renovable de plantes híbrides que també fan servir fonts d'energia convencionals, incloent l'electricitat renovable emprada per a la càrrega de sistemes d'emmagatzematge i excloent l'electricitat produïda com a resultat dels sistemes d'emmagatzematge. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 46 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1916,9 +1834,7 @@ Gràfic 8. Àmbit Ajuntament. Distribució i evolució del consum energètic per
 
 Font: elaboració pròpia a partir de les dades facilitades per l’Ajuntament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 47 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1933,9 +1849,7 @@ Gràfic 9. Àmbit Ajuntament. Distribució i evolució de GEH per fonts energèt
 
 Font: elaboració pròpia a partir de les dades facilitades per l’Ajuntament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 48 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1971,9 +1885,7 @@ Taula 10. Àmbit Ajuntament. Consum d’energia i emissions de GEH per servei mu
 
 Font: elaboració pròpia a partir de les dades facilitades per l’Ajuntament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 49 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -1988,9 +1900,7 @@ Gràfic 10. Àmbit Ajuntament. Distribució i evolució del consum energètic se
 
 Font: elaboració pròpia a partir de les dades facilitades per l’Ajuntament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 50 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2005,9 +1915,7 @@ Gràfic 11. Àmbit Ajuntament. Distribució i evolució de GEH segons tipus de s
 
 Font: elaboració pròpia a partir de les dades facilitades per l’Ajuntament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 51 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2047,9 +1955,7 @@ Classificant els equipaments segons la seva tipologia d’us, l’equipament que
 
 En el període 2005-2018 el consum energètic dels equipaments municipals de Poboleda s’ha incrementat un 9%, així com les emissions de GEH, que també han augmentat (en un 15%). Els equipaments d’administració i educació han reduït el seu consum, mentre que el sociocultural i de bombament han augmentat tant el consum com les emissions. Els equipaments catalogats com “altres” han reduït de forma molt significativa tant els consums com les emissions de GEH,  en un 48% i un 36% respectivament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 52 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2078,9 +1984,7 @@ Taula 12. Àmbit Ajuntament. Consum d'energia i emissions de GEH per tipologia d
 
 Font: elaboració pròpia a partir de les dades facilitades per l’Ajuntament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 53 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2103,9 +2007,7 @@ Cal comentar que en la major part dels casos la superfície construïda i els us
 
 Per poder valorar aquests indicadors s’han comparat amb els resultats de l’eina de la Diputació de Barcelona anomenada “Comparadors de consums energètics d’equipaments municipals (V.2.1.)”, on apareixen les dades i els ratis de fins a 1931 equipaments municipals de diversos sectors. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 54 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2156,9 +2058,7 @@ Taula 14. Àmbit Ajuntament. Consum d’energia i emissions de GEH de l'enllumen
 
 Font: elaboració pròpia a partir de les dades facilitades per l’Ajuntament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 55 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2204,9 +2104,7 @@ Taula 15. Àmbit Ajuntament. Consum d’energia i emissions de GEH de la flota m
 
 Font: elaboració pròpia a partir de les dades facilitades per l’Ajuntament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 56 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2221,9 +2119,7 @@ Gràfic 13. Àmbit Ajuntament. Distribució del consum energètic per tipologia 
 
 Font: elaboració pròpia a partir de les dades facilitades per l’Ajuntament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 57 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2255,9 +2151,7 @@ D'altra banda, no es disposa de les dades de producció per cogeneració de les 
 
 > 5  Règim Ordinari (RO): Són les instal·lacions de producció d’energia elèctrica següents: cicles combinats, tèrmiques, mixtes (fuels/gas), tèrmiques de carbó i hidroelèctriques. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 58 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2293,9 +2187,7 @@ Taula 16. Diagnosi. Consum d'energia final (MWh) a l’àmbit PAESC. Any 2005
 
 ###### **Edificis, equipaments / instal·lacions i indústries** 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 59 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2324,9 +2216,7 @@ Pla d’Acció per l’Energia Sostenible de Poboleda
 |**TOTAL MWh 2010**|**945**|**0**|**0**|**718**|**202**|**3119**|**948**|**0**<br>**0**|**0**|**0**<br>**22**|**0**|**0**|**0**|**5954**|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 60 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2358,9 +2248,7 @@ Taula 18. Diagnosi. Emissions de tCO2eq. Àmbit PAESC. Any 2005
 ||||||||||**TOTAL tC**|**O2eqde**|**l’àmbit P**|**AESC **|**per a l’a**|**ny 2005**<br>**1.975**|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 61 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2393,9 +2281,7 @@ Taula 19. Diagnosi. Emissions de tCO2eq. Àmbit PAESC. Any 2010
 |||||||||**TOTAL t**|**CO2eqde**|**l’àmbit P**|**AESC p**|**er a l’a**|**ny 2010**|**1.821**|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 62 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2455,9 +2341,7 @@ Aquestes línies estratègiques s'aplicaran de forma transversal al diversos sec
 
 Poboleda té 5 objectius estratègics i el seu compliment suposarà un estalvi d’emissions de GEH del 68% respecte l’any 2005. Aquests objectius són: 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 63 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2479,9 +2363,7 @@ Pla d’Acció per l’Energia Sostenible de Poboleda
 
 El conjunt dels cinc àmbits d’actuació permetrà l’estalvi de 1.072 tCO2eq per l’any 2030. També es comptabilitzen les 272 tCO2eq reduïdes pel període 2005-2018, per la evolució del consum i emissions del municipi. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 64 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2519,9 +2401,7 @@ Figura 2. Model de fitxa de les accions per a la mitigació.
 |**Cost d’inversió (€)**|**Cost total de l’acció (€)**|**Origen de l’acció**|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 65 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2550,9 +2430,7 @@ Font: elaboració pròpia a partir de les accions PAESC.
 
 A continuació es presenten diverses taules resum del Pla d’Acció per a la mitigació del canvi climàtic. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 66 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2579,9 +2457,7 @@ Taula 20. Resum de les accions de mitigació per àrees d’intervenció.
 
 Font: elaboració pròpia a partir de les accions PAESC. 
 
-SAM – MST | exp. 8004330008-2018-0012055 
 
-pàg. 67 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2614,9 +2490,7 @@ Taula 21. Taula tècnica de les accions de mitigació, segons les àrees d’int
 |A21|Millora de l’eficiència de l’enllumenat públic|2019|2024|50,41|104,81|-|0,00|117.938,07|117.938,07|
 
 
-SAM – MST | exp. 8004330008-2018-0012055 
 
-pàg. 68 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2646,9 +2520,7 @@ Pla d’Acció per l’Energia Sostenible de Poboleda
 |A75|Campanya de foment del consum de productes de<br>proximitat, d'agricultura ecològica i economia circular|2022|2024|-|-|-|450,00|0,00|900,00|
 
 
-SAM – MST | exp. 8004330008-2018-0012055 
 
-pàg. 69 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2683,9 +2555,7 @@ A continuació es mostra el calendari d’implementació de les accions de mitig
 |Instal·lació depunts de recàrregaper vehicles elèctrics|||||||||||
 
 
-SAM – MST | exp. 8004330008-2018-0012055 
 
-pàg. 70 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2707,9 +2577,7 @@ Pla d’Acció per l’Energia Sostenible de Poboleda
 
 Font: elaboració pròpia. 
 
-SAM – MST | exp. 8004330008-2018-0012055 
 
-pàg. 71 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2733,9 +2601,7 @@ Taula 23. Possibles vies de finançament de les accions de mitigació
 |Actuacions incloses en<br>l'Informe de la visita<br>d'avaluació energètica<br>(VAE)<br>del<br>consultori<br>mèdic|x|||x|||||x|||||||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 72 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2755,9 +2621,7 @@ Pla d’Acció per l’Energia Sostenible de Poboleda
 |Millora de l’eficiència de<br>l’enllumenatpúblic|x||||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 73 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2777,9 +2641,7 @@ Pla d’Acció per l’Energia Sostenible de Poboleda
 |Fomentar la creació de<br>comunitats<br>energètiques locals a<br>través<br>d'accions<br>de<br>divulgació<br>i<br>comunicació ambiental.||x|x|x||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 74 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2794,9 +2656,7 @@ Pla d’Acció per l’Energia Sostenible de Poboleda
 |Campanya de foment<br>del<br>consum<br>de<br>productes de proximitat,<br>d'agricultura ecològica i<br>economia circular||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 75 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2806,7 +2666,6 @@ Pla d’Acció per l’Energia Sostenible de Poboleda
 
 01 | PAESC 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2839,7 +2698,6 @@ Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda
 
 DOC. 5 Pla de comunicació i participació del PAESC 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 79 
 
@@ -2884,7 +2742,6 @@ Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda
 |Annex 2.|Informe de les visites d’avaluació energètica i aigua (VAE)|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 80 
 
@@ -2923,7 +2780,6 @@ Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda
 |Figura 5.Model de fitxa de les accions per a l’adaptació.................................................................96|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 81 
 
@@ -2937,7 +2793,6 @@ Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda
 
 82 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -2971,7 +2826,6 @@ L’Ajuntament disposa de brigada pròpia i de tècnics de l’ajuntament a temp
 
 El municipi de Poboleda disposa de web pròpia municipal i sistemes d’avis a la població, però no hi ha butlletí municipal o mitjans de comunicació locals. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 83 
 
@@ -3027,7 +2881,6 @@ Taula 2. Serveis de salut: tipologia i nombre de centres.
 
 Font: ICS i altres 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 84 
 
@@ -3070,7 +2923,6 @@ Porrera disposa d’una estació depuradora d’aigües residuals (EDAR) en func
 
 85 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -3092,7 +2944,6 @@ La **vulnerabilitat (V)** d’un municipi enfront als impactes del canvi climàt
 
 - La **Capacitat d’adaptació (C)** , entesa com la capacitat de fer front als canvis i afectacions dels impactes del canvi climàtic, ja sigui en base a accions implantades en altres plans (POUM, PAES; DUPROCIM, etc.), als recursos disponibles de l’Ajuntament, i al funcionament general de l’Ajuntament i el municipi. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 86 
 
@@ -3164,7 +3015,6 @@ Figura 2. Avaluació simplificada dels riscos i les vulnerabilitats del municipi
 
 Font: ASVICC 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 88 
 
@@ -3194,7 +3044,6 @@ A demés, degut a l’alt consum d’aigua del sector agrícola, principalment r
 
 Aquests motius han fet considerar aplicar una vulnerabilitat **alta** davant el risc de sequeres al municipi. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 89 
 
@@ -3218,7 +3067,6 @@ Segons les dades disponibles i la percepció de la consultoria davant la vulnera
 
 - **Tempestes i pluges torrencials** : el canvi climàtic provocarà un escurçament dels períodes de retorn de les avingudes que causin inundacions, incrementant els aiguats de força intensitat. Es preveu que hi hagi un increment de les precipitacions extremes durant els hiverns d’entre un 5 i un 15% en el període 2071-2100, respecte a les dades del període 1971-2000. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 90 
 
@@ -3263,7 +3111,6 @@ Figura 3. Avaluació simplificada dels riscos i les vulnerabilitats modificada d
 
 Font: ASVICC 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 91 
 
@@ -3301,7 +3148,6 @@ Font: Elaboració pròpia.
 
 ***[les opcions que ofereix la COMO són: curt termini (de 0-5 anys), mig termini (5-15 anys) o llarg termini (més de 15 anys)]. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 92 
 
@@ -3330,7 +3176,6 @@ El municipi presenta un grau de vulnerabilitat considerable a les onades de calo
 
 També es podria veure afectada per aquest increment de temperatures **l’agricultura** del municipi, provocant cavis en els cultius. Aquest fet és rellevant, donat que l’activitat agrícola al municipi és el motor econòmic del municipi (principalment a través de la vinya). Des de fa uns anys enrere, molts viticultors consideren necessari aplicar sistemes de reg a les vinyes per superar els episodis de sequera. Aquesta qüestió, que permetria assegurar la viabilitat d’aquestes explotacions, topa amb l’impediment de la falta d’aigua 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 93 
 
@@ -3368,7 +3213,6 @@ La següent taula mostra quins seran els impactes principals als diferents secto
 
 94 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -3405,7 +3249,6 @@ Font: Elaboració pròpia i Guia metodològica per a la redacció dels PAESC de 
 
 - ****[les opcions que ofereix la COMO són: curt termini (de 0-5 anys), mig termini (5-15 anys) o llarg termini (més de 15 anys)]. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 95 
 
@@ -3452,7 +3295,6 @@ Figura 5. Model de fitxa de les accions per a l’adaptació.
 
 NOTA: els camps de la fitxa es descriuen a la _Metodologia per a la redacció de PAESC de la demarcació de Tarragona_ (Diputació de Tarragona, 2018). 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 96 
 
@@ -3472,7 +3314,6 @@ El Pla d'Acció per a l’adaptació de Poboleda consta de 19 accions, i el sect
 
 A continuació es presenten diverses taules resum del Pla d’Acció per a l’adaptació al canvi climàtic. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 97 
 
@@ -3507,7 +3348,6 @@ Taula 6. Classificació les accions d’adaptació (I) per sector (I)
 |---|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -3529,7 +3369,6 @@ Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda
 
 Font: elaboració pròpia a partir de les accions PAESC. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 99 
 
@@ -3558,7 +3397,6 @@ Taula 7. Classificació de les accions (II) segons origen de l’acció
 
 Font: elaboració pròpia a partir de les accions PAESC. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 100 
 
@@ -3614,7 +3452,6 @@ Font: elaboració pròpia a partir de les accions PAESC.
 
 * Com que cada actuació pot servir per més d'un impacte d'aquesta taula no es pot obtenir el cost total del pla. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 101 
 
@@ -3652,7 +3489,6 @@ Taula 9. Cronograma de les accions d’adaptació.
 |Control de plagues que afecten la salut (mosquit tigre,|||||||||||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 102 
 
@@ -3675,7 +3511,6 @@ Font: elaboració pròpia.
 
 103 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -3706,7 +3541,6 @@ Taula 10. Possibles vies de finançament de les accions d’adaptació.
 
 104 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -3732,7 +3566,6 @@ Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda
 
 Font: elaboració pròpia. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 105 
 
@@ -3783,7 +3616,6 @@ Taula 12. Cost de no actuar: simulació del cost dels principals impactes del mu
 
 Font: elaboració pròpia. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 106 
 
@@ -3845,9 +3677,7 @@ Inversió considerada: s’ha considerat una inversió inicial de 1.250€ en co
 |**Inici**<br>2022|**Final**<br>2030|**Responsable a l’Ajuntament**|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 111 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -3866,9 +3696,7 @@ Annex 1 | fitxes de les accions
 |**Prioritat d’execució**<br>1||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 112 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -3909,9 +3737,7 @@ Aquesta figura interna serà l’encarregada d’impulsar les accions pràctique
 
 Estalvi considerat per l’acció: amb aquesta acció es considera un estalvi d’un 3% per cada <u>font d’energia consumida.</u> 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 113 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -3936,9 +3762,7 @@ Annex 1 | fitxes de les accions
 |• Nombre de persones ded<br>energètica municipal.<br>• Consum d’energia dels e<br>municipals (kWh/any).<br>**Prioritat d’execució**<br>1|icades a la gestió<br>quipaments i instal·lacions|1,18|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 114 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -3985,9 +3809,7 @@ Per més detall es pot consultar l’informe de les visita d’avaluació energ�
 |**Prioritat d’execució**<br>1|||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 115 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4037,9 +3859,7 @@ Per més detall es pot consultar l’informe de les visita d’avaluació energ�
 |**Prioritat d’execució**<br>1|||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 116 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4083,9 +3903,7 @@ Per més detall es pot consultar l’informe de les visita d’avaluació energ�
 |**Prioritat d’execució**<br>1|||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 117 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4131,9 +3949,7 @@ Per més detall es pot consultar l’informe de les visita d’avaluació energ�
 
 1 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 118 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4175,9 +3991,7 @@ Per més detall es pot consultar l’informe de les visita d’avaluació energ�
 |• Consum d'energia dels e<br>municipals (kWh/any).<br>**Prioritat d’execució**<br>1|quipaments i instal·lacions|0,0|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 119 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4215,9 +4029,7 @@ Estalvi considerat per l’acció: aquesta acció no comporta una reducció del 
 |En curs|Fotovoltaica||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 120 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4238,9 +4050,7 @@ Annex 1 | fitxes de les accions
 
 1 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 121 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4288,9 +4098,7 @@ Estalvi considerat per l’acció: s’ha considerat un estalvi energètic del 1
 
 Inversió considerada: l'ajuntament té el cost de difondre la informació i fer la campanya, <u>tot i que pot aprofitar campanyes d'organismes com la Diputació de Tarragona i/o l'ICAEN.</u> 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 122 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4316,9 +4124,7 @@ S’estima un cost de 7.000 €/campanya incloent els següents costos: material
 |**Prioritat d’execució**<br>1|||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 123 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4368,9 +4174,7 @@ Estalvi: s’ha considerat una reducció del consum energètic tèrmic del 8%, i
 |• Nombre de consultes an|uals realitzades||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 124 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4386,9 +4190,7 @@ Annex 1 | fitxes de les accions
 |3||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 125 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4431,9 +4233,7 @@ Per tal que l’Ajuntament pugui portar a terme un control del funcionament del 
 
 **Inversió considerada: es considera un preu de 100 € per consulta, amb una inversió total de 5.880,60 € anuals per a assessorar al 5% dels habitants i serveis del municipi. El cost d’aquesta acció es podrà finançar mitjançant subvencions del Consell Comarcal del Priorat.** 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 126 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4456,9 +4256,7 @@ Annex 1 | fitxes de les accions
 |• Nombre d'accions dereh<br>produïdes.<br>• Consum energètic del se<br>•Cost mig de l'acció de re<br>**Prioritat d’execució**<br>1|abilitació anuals<br>ctor domèstic (MWh/any).<br>habilitació|0,0|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 127 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4505,9 +4303,7 @@ Inversió considerada: es considera el pressupost de renovació de l’enllumena
 |**Indicadors de seguiment**||**Termini d’amortització (anys)**|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 128 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4524,9 +4320,7 @@ Annex 1 | fitxes de les accions
 |**Prioritat d’execució**<br>1||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 129 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4571,9 +4365,7 @@ Inversió considerada: al tractar-se d’una substitució per fi de vida d’un 
 |**Indicadors de seguiment**||**Termini d’amortització (anys)**|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 130 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4585,9 +4377,7 @@ Annex 1 | fitxes de les accions
 
 • Nombre de vehicles de la flota municipal renovats 3,66 per uns altres més eficients. • Consum d'energia del transport públic i municipal <u>(kWh/any).</u> **Prioritat d’execució** 3 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 131 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4644,9 +4434,7 @@ Inversió: S’estima un cost aproximat del pla en funció de la dimensió del m
 |**Inici**<br>2022|**Final**<br>2024|**Responsable a l’Ajuntament**|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 132 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4665,9 +4453,7 @@ Annex 1 | fitxes de les accions
 |**Prioritat d’execució**<br>1|||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 133 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4707,9 +4493,7 @@ Donat que el municipi ja en fa compra d’energia elèctrica renovable, s’assu
 |40.000|49.000|Ajuntament|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 134 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4728,9 +4512,7 @@ Annex 1 | fitxes de les accions
 |2||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 135 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4771,9 +4553,7 @@ Inversió considerada: es considera que la inversió per l’ajuntament serà l�
 |**Cost anual (€/any)**|10.163,00|Ajuntament|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 136 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4790,9 +4570,7 @@ Annex 1 | fitxes de les accions
 |• Nombre de vehicles amb reducció del'IVTM<br>•Consum d'energia del sector transport(MWh/any).<br>**Prioritat d’execució**<br>1|0,0|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 137 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4840,9 +4618,7 @@ Inversió considerada: per la instal·lació de les plaques s’ha considerat un
 |**Estat d’implementació**|**Font d’energia renovable**|||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 138 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4863,9 +4639,7 @@ Annex 1 | fitxes de les accions
 |2|||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 139 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4911,9 +4685,7 @@ Inversió considerada: s’ha considerat la instal·lació de dues calderes de p
 |**Cost d’inversió (€)**|**Cost total de l’acció (€)**|**Origen de l’acció**|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 140 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4931,9 +4703,7 @@ Annex 1 | fitxes de les accions
 |2||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 141 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -4989,9 +4759,7 @@ Inversió considerada: la instal·lació solar tèrmica va suposar un cost de 9.
 |**Cost d’inversió (€)**|**Cost total de l’acció (€)**|**Origen de l’acció**|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 142 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5010,9 +4778,7 @@ Annex 1 | fitxes de les accions
 |2||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 143 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5065,9 +4831,7 @@ Aquesta acció s’haurà de coordinar amb la acció del servei de gestor energ�
 
 No s’han fet estimacions de producció d’energia ni inversió associada, ja que el pas previ serà avaluar l’interès de la població del municipi en aquest tipus de mesures i el potencial <u>de la seva implantació.</u> 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 144 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5091,9 +4855,7 @@ Annex 1 | fitxes de les accions
 |**Prioritat d’execució**<br>3|||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 145 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5130,9 +4892,7 @@ En el cas d’edificacions o cobertes industrials amb una superfície en planta 
 
 - L’impost sobre els Bens Immobles (IBI) segons la certificació energètica dels edificis. Així es proposa aplicar un 50% de bonificació als locals o edificis amb <u>etiqueta energètica classe A i d’un 25% a les de classe B. La aplicació de la</u> 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 146 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5163,9 +4923,7 @@ En aquest sentit s’establiran protocols adequats per simplificar i agilitar l�
 |• Nombre de llicències d'o<br>d’eficiència energètica ato<br>• Nombre d'habitants amb<br>ICIO.<br>•Consum d'energia del se<br>**Prioritat d’execució**<br>1|bra per millores<br>rgades<br>reducció de l'IBI o del<br>ctor domèstic (MWh/any).|0,0|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 147 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5208,9 +4966,7 @@ La Directiva Europea del 30 de maig del 2018 estableix uns objectius de reutilit
 
 Estalvi considerat: amb la realització de campanyes per incrementar el percentatge de la recollida selectiva es considera un estalvi de 9,20 tones de CO2 l’any 2030, considerant <u>que s’assoliran els objectius marcats legislativament.</u> 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 148 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5236,9 +4992,7 @@ Inversió considerada: no s’ha considerat cap inversió específica per campan
 |**Prioritat d’execució**<br>2|||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 149 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5283,9 +5037,7 @@ Inversió: es considera realitzar un taller de conscienciació de forma periòdi
 |**Cost d’inversió (€)**|**Cost total de l’acció (€)**|**Origen de l’acció**|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 150 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5303,9 +5055,7 @@ Annex 1 | fitxes de les accions
 |1||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 151 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5349,9 +5099,7 @@ El Pla simple de gestió forestal (PSGF) és l’instrument d'ordenació foresta
 
 Aquests documents poden ser redactats, revisats i signats pel propietari i, en el cas de què el redacti un enginyer també caldrà que el signi. Per  les forests privades al municipi, es proposa realitzar des de l’ajuntament un inventari i seguiment de les finques privades que disposin d’IOF i identificar aquelles forests privades que encara no en disposin. En aquestes darreres finques, s’han de promoure els IOF a través de xerrades amb els <u>propietaris forestals, cartes,  etc. per informar sobre els objectius dels IOF, com es poden</u> 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 154 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5389,9 +5137,7 @@ Inversió considerada: s’ha considerat una inversió de 450€ anuals en conce
 |**Agents implicats**|**Propietaris forestals**||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 155 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5416,9 +5162,7 @@ Annex 1 | fitxes de les accions
 
 Amb l’objectiu de crear una associació de propietaris forestals al municipi, des de l’Ajuntament es pot oferir informació als propietaris forestals identificats amb l’acció anterior amb l’objectiu d’informar sobre els beneficis de las associacions de propietaris forestals, el seu funcionament, tràmits per la seva creació, informació sobre possibles convenis de col·laboració publico privades entre l’ajuntament i la associació, etc. També es pot oferir un espai per facilitar les trobades dels propietaris forestals i proposar mesures d’actuació conjuntes. **Un cop creada la associació de propietaris forestals es pot seguir la línia d’accions per realitzar l’inventari dels boscos de titularitat privada. La realització d’aquest inventari comptarà amb el suport del servei d’assistència tècnica de la Diputació de Tarragona. Inversió considerada: S’ha considerat una inversió de 3.000€ per la realització de l’inventari, així com un cost de 450€ per la realització d’una xerrada informativa que** **<u>fomenti la creació d’una associació de propietaris.</u>** **<u><mark>Relació amb d’altres plans Cobeneficis</mark></u> Cost Inversió (€): 3.450 Periòdic (€/any): 0 Nivell de cost:** **<u>Cost baix</u> Total en el període d’actuació (€): 3.450** 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 156 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5433,9 +5177,7 @@ Annex 1 | fitxes de les accions
 |**Àrea o departament**<br>**responsable a l’Ajuntament**|**Agricultura i sector forestal**|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 157 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5447,9 +5189,7 @@ Annex 1 | fitxes de les accions
 
 Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda (Priorat) Accions d’adaptació **Núm. acció:** Control i prevenció de plagues Control and prevention of pests 3 **<mark>Tipus d’acció: Acció de mitigació? no Acció clau? no</mark>** **<u>Ajuntament (directe)</u> Sector: Agricultura i sector Risc o vulnerabilitat afectats: Calor extrema** **<u>forestal</u>** **<mark>Impacte/s evitat/s: Estat de l’acció:</mark> Vulnerabilitat de les espècies forestals a malalties i plagues No realitzada Vulnerabilitat dels cultius a malalties i plagues Canvis en les espècies urbanes (p. Ex. Adaptació de les** **<u>cotorres)</u>** **<u><mark>Descripció</mark></u>** El canvi climàtic pot tenir repercussions importants sobre els ecosistemes i alterar part dels beneficis que aporten i, fins i tot, afavorir la presència d’algunes plagues. En aquest sentit, cal analitzar quina és la millor manera de fer-hi front per evitar que els efectes del canvi climàtic esdevinguin una amenaça per als cultius, boscos, o una pèrdua de biodiversitat i de funcionalitat ecològica. Les plagues més freqüents i que caldrà vigilar d’una forma més específica són les de la processionària, bernat o fongs. També caldrà estudiar quins tipus de plagues poden aparèixer al municipi durant els pròxims anys i les afectacions específiques sobre la vinya, on les principals plagues a tenir en compte són el corc del raïm, àcars, caparretes, fil·loxera, cucs grisos o mosquit verd. **Des del Departament d’Acció Climàtica, Alimentació i Agenda Rural de la Generalitat de Catalunya i de la Diputació de Tarragona es realitzen xerrades informatives per informar de les actuacions i tractaments necessaris per fer front a les plagues.** Amb aquesta acció es reduirà la vulnerabilitat als impactes del canvi climàtic, com és el possible increment de plagues en determinats sectors i períodes de l'any. **Inversió considerada: les xerrades s’organitzen a través del Departament d’Acció Climàtica, Alimentació i Agenda Rural o la Diputació de Tarragona i no suposen cap cost per l’Ajuntament. Es considera un cost d’inversió de 3.000€ per estudiar les possibles afectacions d’aquestes plagues als camps de vinya del municipi.** **<u><mark>Relació amb d’altres plans Cobeneficis</mark></u> Cost Inversió (€): 3.000 Periòdic (€/any): 0 Nivell de cost:** **<u>Cost baix</u> Total en el període d’actuació (€): 3.000** **<u><mark>Període d’actuació 2022– 2030</mark></u> Àrea o departament Agricultura i sector forestal** **<u>responsable a l’Ajuntament</u>** 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 158 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5495,9 +5235,7 @@ Inversió: es podrà sol·licitar suport a la Diputació de Tarragona per foment
 |**Agents implicats**|**Diputació de Tarragona**||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 159 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5518,9 +5256,7 @@ Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda (Priorat) Accio
 |**Agents implicats**|||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 160 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5534,9 +5270,7 @@ Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda (Priorat) Accio
 
 **L’acció es troba enfocada a realitzar un manteniment dels itineraris més destacats del municipi, entre els quals destaca l’itinerari que transcorre amb el riu Siurana.** Amb totes aquestes accions es promou l'adaptació al canvi climàtic ja que per una banda es facilita l’actuació dels efectius en cas d’incendi i s'ajuda a evitar-ne la propagació en cas de produir-se. Inversió: s’ha considerat un cost anual de manteniment dels itineraris de 2.000€ anuals, <u>que podran ser subvencionats a través del Consell Comarcal del Priorat.</u> **<u><mark>Relació amb d’altres plans Cobeneficis</mark></u>** **<mark>Cost Inversió (€): 0 Periòdic (€/any): 2.000 Nivell de cost:</mark>** **<u>cost baix</u> Total en el període d’actuació (€): 4.000** **<u><mark>Període d’actuació 2022– 2024</mark></u> Àrea o departament Agricultura i sector forestal** **<u>responsable a l’Ajuntament</u> Agents implicats Consell Comarcal del Priorat** 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 161 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5577,9 +5311,7 @@ Aquest pla de contingència ha de recollir quins són els recursos hídrics prop
 
 - **Realització d’un nou pou de captació amb rasa drenant de 10 metres de** **<u>fondària.</u>** 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 162 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5622,9 +5354,7 @@ Juntament amb les propostes de l’estudi per la captació de reforç, el pla mu
 |**Agents implicats**|**ACA, Diputació de Tarragona, Co**|**munitats de regants**|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 163 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5652,9 +5382,7 @@ Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda (Priorat) Accio
 |**Agents impli**|**cats**||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 164 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5695,9 +5423,7 @@ Estalvi en els costos derivats del consum d'aigua potable
 ||**Total en el període d’act**|**uació (€): 100.000**||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 165 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5713,9 +5439,7 @@ Annex 1 | fitxes de les accions
 |**Agents implicats**|**ACA**|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 166 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5745,9 +5469,7 @@ Annex 1 | fitxes de les accions
 |**Agents implicats**||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 167 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5771,9 +5493,7 @@ Conservació de la biodiversitat i millora de la qualitat de l'aire
 |**Agents implicats**|||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 168 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5812,9 +5532,7 @@ Inversió: s’ha considerat una inversió de 8.000€ per realitzar un estudi q
 |**Agents implic**|**ats**|||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 169 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5845,9 +5563,7 @@ Juntament amb l’actual redacció del Pla tècnic de gestió i millora forestal
 
 Inversió: s’ha considerat un cost anual de 5.000€ per la execució de les accions del pla. El 90% de les actuacions podran ser subvencionades per la Diputació de Tarragona o la Generalitat de Catalunya. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 170 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5871,9 +5587,7 @@ Annex 1 | fitxes de les accions
 |**Agents implicats**|**Diputació de Tarragona**||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 171 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5896,9 +5610,7 @@ Annex 1 | fitxes de les accions
 |**Àrea o departament**<br>**responsable a l’Ajuntament**<br>**Protecció civil i emergències**|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 172 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5935,9 +5647,7 @@ En aquest sentit, aquests sistemes d'alerta i comunicació poden incloure campan
 |**Àrea o depa**<br>**responsable**|**rtament**<br>**a l’Ajuntament**<br>**Protecció civil i emergències**||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 173 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5963,9 +5673,7 @@ Annex 1 | fitxes de les accions
 
 - Així mateix, l’Ajuntament ha de fer el manteniment i la neteja periòdica dels embornals dels carrers, dels espais públics, de les zones amb aigua estancada, etc. per evitar l’aparició i la proliferació de plagues. Inversió considerada: s’ha considerat un cost associat a la realització d’una campanya <u>informativa a la població, valorada en 1.500€.</u> **<u><mark>Relació amb d’altres plans</mark></u>** 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 174 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -5986,9 +5694,7 @@ Annex 1 | fitxes de les accions
 |**Agents implicats**||||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 175 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6023,9 +5729,7 @@ La calor excessiva i sostinguda comporta un augment de la mortalitat i la morbid
 |**Agents implicats**|||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 176 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6073,9 +5777,7 @@ Inversió: s’ha considerat una inversió anual de 2.000 per la realització d�
 ||**Total en el període d’a**|**ctuació (€):6.000**||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 177 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6091,9 +5793,7 @@ Annex 1 | fitxes de les accions
 |**Agents implicats**||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 178 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6123,9 +5823,7 @@ Entre les condicions específiques a incloure a les contractacions públiques s'
 
 Totes les unitats promotores dels contractes públics motivaran, en l’informe de necessitat que justifiqui la tramitació del contracte públic, les mesures de sostenibilitat que pretenen incorporar, amb proporcionalitat al tipus de contracte, objecte, valor estimat, número de persones que intervenen en l’execució del contracte, persones usuàries o destinatàries de la prestació, sector d’activitat econòmica, convenis laborals d’aplicació, regulacions legals sectorials, etc. En el plec de clàusules administratives particulars o plec de condicions, es concretarà l’articulació de les mateixes com a criteri de solvència, criteri d’adjudicació, condició d’execució, prescripció tècnica o qualsevol altra que d’acord amb la normativa <u>legal es consideri adequada.</u> 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 179 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6151,9 +5849,7 @@ En el títol del contracte es farà referència que s’inclouen mesures de cont
 |**Agents implicats**|||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 180 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6225,9 +5921,7 @@ Annex 2 | informe VAE – equipament núm. 1 – Ajuntament
 |17. Dades de les lectures de monitoritzacióde l’Ajuntament......................................... 202|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 182 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6270,9 +5964,7 @@ Annex 2 | informe VAE – equipament núm. 1 – Ajuntament
 |Figura 5. Aixetes i cisternes ........................................................................................... 193|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 183 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6305,9 +5997,7 @@ Superfície construïda (m<sup>2</sup> ): 418 Superfície de coberta (m<sup>2</s
 
 Font: Cadastre 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 184 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6344,9 +6034,7 @@ L’Ajuntament consta de la sala d’atenció i d’oficina, el despatx de l’a
 
 L’ús permanent de l’equipament el fan 2 usuaris, l’alcalde i la secretària. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 185 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6392,9 +6080,7 @@ Font: dades facilitades per l'Ajuntament.
 
 Font: dades facilitades per l'Ajuntament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 186 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6444,9 +6130,7 @@ Taula <u>6. Indicadors energètics vinculats al GLP.</u>
 
 Font: Dades facilitades per l'Ajuntament 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 187 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6466,9 +6150,7 @@ Gràfic 2. Evolució anual dels consums energètics totals
 
 Font: Dades facilitades per l'Ajuntament 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 188 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6487,9 +6169,7 @@ Durant el període monitoritzat, la potència màxima demandada va ser de 5,32 k
 
 D’altra banda, la potència mínima demandada es dona durant el cap de setmana (dies 06 i 07), amb uns valors d’1,53 i 1,56 respectivament. Es destaca negativament com, tot i no haver activitat a l’edifici degut al cap de setmana, la potència no és propera a 0 kW. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 189 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6518,9 +6198,7 @@ L’edifici és antic però s’han anat realitzant petites reformes com, per ex
 
 La calefacció prové de la caldera de gas propà i és controlada per l’escola que s’ubica a la planta baixa. Ara bé, només hi ha radiadors a l’oficina d’atenció a la ciutadania i al despatx de l’alcalde. Les altres sales d’ús tenen splits. En total hi ha 3 splits amb 3 equips autònoms respectius. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 190 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6544,9 +6222,7 @@ Figura 3. Aïllaments xarxa ACS
 
 Existeix un comptador propi per l’Ajuntament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 191 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6599,9 +6275,7 @@ L’edifici de l’Ajuntament no compta amb instal·lacions d’energies renovab
 
 Les aixetes són manuals, sense airejadors i els WC no disposen de cisternes de doble descàrrega. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 192 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6638,9 +6312,7 @@ Inexistència de tecnologia LED.
 
 Les canonades de la caldera tenen aïllaments en mal estat. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 193 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6685,9 +6357,7 @@ A continuació s’adjunta taula resum on s’exposen les característiques dels
 |Vida útil(hores)|50.000|50.000|50.000|50.000|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 194 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6729,9 +6399,7 @@ El RD 1826/2009, de 27 de novembre, modifica el Reglament d’Instal·lacions T�
 
 Es proposa adequar les temperatures de consigna al que marca la normativa. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 195 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6759,9 +6427,7 @@ La monitorització dels consums energètics de l’equipament ha mostrat que, du
 
 Suposant que es realitzés el correcte tancament de les instal·lacions, el consum nocturn de l’equipament passaria a ser nul. Durant el període de monitorització, durant les nits es va registrar, en promig, un consum de 12,48 kWh. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 196 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6793,9 +6459,7 @@ Taula <u>8. Taula resum de les accions proposades en relació a la mitigació</u
 
 Font: elaboració pròpia. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 197 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6818,9 +6482,7 @@ Taula <u>9. Taula resum de les accions proposades en relació a l’adaptació a
 
 Font: elaboració pròpia. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 198 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6852,9 +6514,7 @@ A continuació es llista l'inventari realitzat durant la VAE, que recull les car
 |1r|Oficina<br>d’atenció|Multifunció|<br>Ricoh|1|500|500|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 199 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6867,9 +6527,7 @@ Annex 2 | informe VAE – equipament núm. 1 – Ajuntament
 #### **14. Recull fotogràfic** 
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 200 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6921,9 +6579,7 @@ No es disposa de plànols de la instal·lació
 |**2017**|5/27/2017|2.393|<br>362,26|2.0A|ES0031405634397002LR0F|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 201 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -6979,9 +6635,7 @@ Font: factures facilitades per l’Ajuntament.
 |2021-02-01|23:00|1.14|3.18|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 202 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7035,9 +6689,7 @@ Annex 2 | informe VAE – equipament núm. 1 – Ajuntament
 |2021-02-03|15:00|1.15|3.00|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 203 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7091,9 +6743,7 @@ Annex 2 | informe VAE – equipament núm. 1 – Ajuntament
 |2021-02-05|7:00|1.05|4.94|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 204 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7147,9 +6797,7 @@ Annex 2 | informe VAE – equipament núm. 1 – Ajuntament
 |2021-02-06|23:00|0.65|1.53|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 205 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7203,9 +6851,7 @@ Annex 2 | informe VAE – equipament núm. 1 – Ajuntament
 |2021-02-08|15:00|2.17|5.32|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 206 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7227,9 +6873,7 @@ Annex 2 | informe VAE – equipament núm. 1 – Ajuntament
 |2021-02-08|23:00|0.86|5.32|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 207 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7281,9 +6925,7 @@ Annex 2 | informe VAE – equipament núm. 2 – Consultori mèdic
 |16.2. GLP ........................................................................................................................223|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 208 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7323,9 +6965,7 @@ Annex 2 | informe VAE – equipament núm. 2 – Consultori mèdic
 |Gràfic 2. Evolució anual dels consums energètics totals per font energètica ................. 214|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 209 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7366,9 +7006,7 @@ L’edifici on s’ubica el consultori és un edifici entre mitgeres de PB + 2 r
 
 Les imatges següents mostren la façana principal de l’edifici i l’emplaçament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 210 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7399,9 +7037,7 @@ El consultori consta de la sala d’espera, la sala d’infermeria, la sala del 
 
 L’ús permanent de l’equipament el fan 2 usuaris, la metgessa i la infermera. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 211 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7449,9 +7085,7 @@ Font: dades facilitades per l'Ajuntament.
 
 Font: dades facilitades per l'Ajuntament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 212 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7503,9 +7137,7 @@ Font: Dades facilitades per l'Ajuntament
 
 Font: Dades facilitades per l'Ajuntament 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 213 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7533,9 +7165,7 @@ No es realitza monitorització d’aquest equipament.
 
 No es disposa d’informació respecte al consum d’aigua d’aquest equipament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 214 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7570,9 +7200,7 @@ La majoria de lluminàries del consultori són LED, tal i com es mostra a contin
 
 A la sala d’infermeria s’utilitzen 2 fluorescents de potència 1x36W. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 215 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7602,9 +7230,7 @@ L’equipament no disposa d’instal·lacions d’energies renovables.
 
 El lavabo consta d’aixeta manual amb sistema d’estalvi tipus airejador. La cisterna del lavabo és de doble descàrrega. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 216 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7646,9 +7272,7 @@ El consum energètic d’electricitat s’ha incrementat en els darrers anys
 
 - 2) Difícilment es pot implementar la utilització d’aigües no potables més enllà de la recuperació de l’aigua de les aixetes per a la descàrrega del WC o urinaris. Tot i això es recomana estudiar viabilitat d’instal·lar equips descentralitzats de recuperació d’aigua per WC. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 217 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7695,9 +7319,7 @@ Tenint en compte aquest criteri, per a la realització de la proposta s’han co
 
 - 2 fluorescents d’1x36w a la sala d’infermeria 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 218 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7735,9 +7357,7 @@ Es considera que, degut a un control manual que va en funció dels usuaris, l’
 
 La mesura s’ha calculat tenint en compte únicament els espais condicionats. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 219 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7767,9 +7387,7 @@ Taula <u>8. Taula resum de les accions proposades en relació a la mitigació</u
 
 Font: elaboració pròpia. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 220 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7806,9 +7424,7 @@ A continuació es llista l'inventari realitzat durant la VAE, que recull les car
 #### **14. Recull fotogràfic** 
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 221 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7843,9 +7459,7 @@ Taula 10. Dades <u>de les factures</u> d’electricitat de Poboleda
 |**2010**|17/3/2010|140|30,09|2,0A|ES0031405634156002MH0F|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 222 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7902,9 +7516,7 @@ Taula 11. Dades <u>de les factures de GLP de Poboleda</u>
 |**2005**|23/4/2005|6.750|569,15|-|-|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 223 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -7952,9 +7564,7 @@ Annex 2 | informe VAE – equipament núm. 2 – Consultori mèdic
 
 Font: factures facilitades per l’Ajuntament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 224 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8007,9 +7617,7 @@ Annex 2 | informe VAE – equipament núm. 3 – Escola CEIP Garbí
 |17. Dades de les lectures de monitorització de l’escola CEIP Garbí.............................. 246|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 225 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8050,9 +7658,7 @@ Annex 2 | informe VAE – equipament núm. 3 – Escola CEIP Garbí
 |Figura 6. Finestres ......................................................................................................... 235|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 226 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8095,9 +7701,7 @@ Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda Annex 2 | infor
 
 Figura 1. Façana principal de l’edifici i emplaçament 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 227 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8142,9 +7746,7 @@ Taula 1. Fonts energètiques per a la climatització i il·luminació de l’equ
 
 Segons els usuaris el confort és adequat atès que fa relativament poc temps es canviaren les finestres i els marcs de les sales que s’utilitzen durant tot el temps en què l’equipament està en funcionament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 228 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8197,9 +7799,7 @@ Font: dades facilitades per l'Ajuntament.
 
 Font: Dades facilitades per l'Ajuntament 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 229 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8234,9 +7834,7 @@ Gràfic 1. Evolució mensual i anual dels consums energètics totals
 
 Font: Dades facilitades per l'Ajuntament 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 230 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8260,9 +7858,7 @@ Font: Elaboració pròpia a partir de dades facilitades per l'Ajuntament.
 
 La potència màxima demandada en el període monitoritzat va ser de 4,31 kW. És superior a la potència contractada (3,3 kW). S’observa, també, com durant el període monitoritzat, la potència màxima supera la potència contractada tots els dies exceptuant el cap de setmana. Això demostra que la potència contractada no està ben ajustada a la demanda de l’equipament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 231 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8293,9 +7889,7 @@ L’edifici és antic però s’han anat realitzant petites reformes com, per ex
 
 La calefacció prové de la caldera de gas propà i és controlada per un termòstat que s’ubica a la planta baixa. Totes les sales tenen radiadors. També, disposa d’un equip autònom de climatització a una de les aules. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 232 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8331,9 +7925,7 @@ La instal·lació elèctrica és monofàsica i hi ha dos comptadors al mateix ed
 
    - 2 lluminàries 2x13W (P-1: WC) 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 233 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8379,9 +7971,7 @@ Figura 5. Llumeneres Led Biblioteca
 
 - 3 microones (dos a la P-1 (cuina) i l’altre a la P1 (biblioteca)) 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 234 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8420,9 +8010,7 @@ Els WC de l’escola consten d’aixetes d’aigua manual amb sistema d’estalv
 
 Difícilment es pot implementar la utilització d’aigües no potables més enllà de la recuperació de l’aigua de les aixetes per a la descàrrega del WC o urinaris. Tot i això es recomana estudiar viabilitat d’instal·lar equips descentralitzats de recuperació d’aigua per WC. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 235 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8460,9 +8048,7 @@ Les canonades de la caldera tenen aïllaments en mal estat.
 
 - 3) Difícilment es pot implementar la utilització d’aigües no potables més enllà de la recuperació de l’aigua de les aixetes per a la descàrrega del WC o urinaris. Tot i això es recomana estudiar viabilitat d’instal·lar equips descentralitzats de recuperació d’aigua per WC. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 236 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8509,9 +8095,7 @@ Es proposa la substitució dels tubs fluorescents i downlights convencionals amb
 
 Tenint en compte aquest criteri, per a la realització de la proposta s’han considerat els següents fluorescents, els quals han estat comentats anteriorment: 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 237 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8555,9 +8139,7 @@ La temperatura de l’aire en els recintes refrigerats no ha de ser inferior a 2
 
 Les condicions de temperatura anteriors estan referides al manteniment d’una humitat relativa compresa entre el 30 i el 70%. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 238 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8573,9 +8155,7 @@ Es proposa adequar les temperatures de consigna al que marca la normativa.
 
 Es considera que, degut a un control manual que va en funció dels usuaris, l’aplicació de les temperatures de consigna marcades per la normativa comportarà, de forma mitjana, un estalvi associat a la reducció d’1ºC en la calefacció i l’augment d’1ºC en la refrigeració. La mesura s’ha calculat tenint en compte únicament els espais condicionats. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 239 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8607,9 +8187,7 @@ Taula 7. Taula resum de les <u>accions proposades en relació a la mitigació</u
 
 Font: elaboració pròpia. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 240 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8631,9 +8209,7 @@ Taula <u>8. Taula resum de les accions proposades en relació a l’adaptació a
 
 Font: elaboració pròpia. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 241 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8680,9 +8256,7 @@ A continuació es llista l'inventari realitzat durant la VAE, que recull les car
 |||Microones||1|-|-|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 242 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8696,7 +8270,6 @@ Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda Annex 2 | infor
 <!-- Start of picture text -->
 SAM – MST | exp. 8004330008-2018-0012563<br><!-- End of picture text -->
 
-pàg. 243 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8751,9 +8324,7 @@ Taula 10. Dades <u>de les factures d’electricitat de l’escola de Poboleda</u
 |**2018**|15/11/2018|1.008|173,28|2.0A|ES0031405634395002RW0F|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 244 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8813,9 +8384,7 @@ Font: factures facilitades per l’Ajuntament.
 
 Font: factures facilitades per l’Ajuntament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 245 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8872,9 +8441,7 @@ Annex 2 | informe VAE – equipament núm. 3 – Escola CEIP Garbí
 |2021-02-02|16:00|2,6|4,31|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 246 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8931,9 +8498,7 @@ Annex 2 | informe VAE – equipament núm. 3 – Escola CEIP Garbí
 |2021-02-04|11:00|2,6|4,2|
 
 
-pàg. 247 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -8990,9 +8555,7 @@ Annex 2 | informe VAE – equipament núm. 3 – Escola CEIP Garbí
 |2021-02-06|6:00|0,4|0,44|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 248 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9049,9 +8612,7 @@ Annex 2 | informe VAE – equipament núm. 3 – Escola CEIP Garbí
 |2021-02-08|1:00|0,4|4,25|
 
 
-pàg. 249 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9087,9 +8648,7 @@ Annex 2 | informe VAE – equipament núm. 3 – Escola CEIP Garbí
 |2021-02-08|23:00|0,4|4,25|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 250 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9143,9 +8702,7 @@ Annex 2 | informe VAE – equipament núm. 4 – Local Social la Closa
 |16.2. GLP ........................................................................................................................272|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 251 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9186,9 +8743,7 @@ Annex 2 | informe VAE – equipament núm. 4 – Local Social la Closa
 |Figura 8. Finestres ......................................................................................................... 262|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 252 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9225,9 +8780,7 @@ Superfície construïda (m<sup>2</sup> ) 735 Superfície de coberta (m<sup>2</su
 
 Font: Cadastre 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 253 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9264,9 +8817,7 @@ L’edifici consta de planta baixa, planta primera i un pati. El pati funciona c
 
 L’ús permanent de l’equipament el fan 2 treballadors. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 254 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9312,9 +8863,7 @@ Font: dades facilitades per l'Ajuntament.
 
 Font: dades facilitades per l'Ajuntament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 255 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9366,9 +8915,7 @@ Font: Dades facilitades per l'Ajuntament
 
 Font: Dades facilitades per l'Ajuntament 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 256 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9392,9 +8939,7 @@ Font: Dades facilitades per l'Ajuntament
 
 No s’ha realitzat monitorització d’aquest equipament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 257 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9422,9 +8967,7 @@ Figura 2. Caldera de calefacció i termòstat
 
 Figura 3. Equips autònoms climatització 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 258 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9466,9 +9009,7 @@ Els principals equips de consum són:
 
 - 2 focus LED DE 50 W al bar 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 259 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9525,9 +9066,7 @@ Figura 6. Exemples de llumeneres
 
 - 1 caldera ACS de butà 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 260 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9552,9 +9091,7 @@ La coberta és d’una sola pendent i amb teules.
 
 Pel que fa als tancaments, s’han fet reformes per canviar les portes, finestres i marcs del bar. Cal destacar que les finestres no disposen de persianes exteriors. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 261 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9599,9 +9136,7 @@ El confort tèrmic dels usuaris és adequat
 
 La majoria d’enllumenat és LED 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 262 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9625,9 +9160,7 @@ L’equipament no disposa d’instal·lacions d’energia renovable.
 
 L’ACS funciona mitjançant una caldera de butà. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 263 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9667,9 +9200,7 @@ Les condicions de temperatura anteriors estan referides al manteniment d’una h
 
 Es proposa adequar les temperatures de consigna al que marca la normativa. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 264 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9697,9 +9228,7 @@ Es proposa la instal·lació d’una fotovoltaica de 9 kWpic (30 plaques)  sense
 
 La producció instantània serà autoconsumida i per tant seran kWh que no es compraran a companyia. Això si, l’energia que no es consumeixi s’injectarà a xarxa sense retribució econòmica. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 265 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9732,9 +9261,7 @@ Font: elaboració pròpia.
 
 Font: elaboració pròpia. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 266 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9760,9 +9287,7 @@ Font: elaboració pròpia.
 
 A continuació es llista l'inventari realitzat durant la VAE, que recull les característiques dels aparells consumidors d'energia, diferenciant entre els d'il·luminació i climatització: 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 267 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9812,9 +9337,7 @@ Annex 2 | informe VAE – equipament núm. 4 – Local Social la Closa
 |||Caldera ACS||1|-|-|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 268 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9830,7 +9353,6 @@ Annex 2 | informe VAE – equipament núm. 4 – Local Social la Closa
 <!-- Start of picture text -->
 SAM – MST | exp. 8004330008-2018-0012563<br><!-- End of picture text -->
 
-pàg. 269 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9841,9 +9363,7 @@ Pla d’Acció per l’Energia Sostenible i el Clima de Poboleda
 Annex 2 | informe VAE – equipament núm. 4 – Local Social la Closa 
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 270 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9891,9 +9411,7 @@ Taula 11. Dades <u>de les factures</u> d’electricitat de Poboleda
 |**2017**|21/2/2017|4.756|1.073,73|2.1A|ES0031405634420001FT0F|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 271 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9950,9 +9468,7 @@ Taula 12. Dades <u>de les factures de GLP de Poboleda</u>
 |**2010**|23/6/2010|592|56,91|-|-|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 272 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -9992,9 +9508,7 @@ Annex 2 | informe VAE – equipament núm. 4 – Local Social la Closa
 
 Font: factures facilitades per l’Ajuntament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 273 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -10047,9 +9561,7 @@ Annex 2 | informe VAE – equipament núm. 5 – Poliesportiu
 |16. Dades de les factures del Poliesportiu ..................................................................... 287|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 274 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -10078,9 +9590,7 @@ Annex 2 | informe VAE – equipament núm. 5 – Poliesportiu
 |Figura 4. Instal·lació solar tèrmica ................................................................................. 280|
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 275 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -10113,9 +9623,7 @@ Superfície construïda (m<sup>2</sup> ) 179 Superfície de coberta (m<sup>2</su
 
 Font: Cadastre 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 276 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -10148,9 +9656,7 @@ L’edifici és una sola planta baixa. La part exterior es divideix en dues zone
 
 L’ús permanent de l’equipament no el fa ningú. La brigada municipal duu a terme les operacions de manteniment. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 277 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -10199,9 +9705,7 @@ No s’ha realitzat monitorització.
 
 No es disposa d’informació respecte al consum d’aigua d’aquest equipament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 278 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -10238,9 +9742,7 @@ Pràcticament totes les lluminàries del poliesportiu són fluorescents, tal i c
 
 - 12 focus halogenurs metàl·lics de 1000 w de potència. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 279 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -10276,9 +9778,7 @@ Figura 4. Instal·lació solar tèrmica
 
 Els WC dels vestuaris són d’aixeta automàtica amb airejador i els vàters funcionen amb fluxòmetre. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 280 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -10328,9 +9828,7 @@ Els fluorescents convencionals es poden substituir directament per fluorescents 
 
 Hi ha un aspecte negatiu a tenir en compte: les prestacions lumíniques que ofereix el fluorescent tipus LED són inferiors a les d'un fluorescent convencional sense reflector. Això genera que en el moment d'aplicar el canvi de tecnologia (fluorescència convencional per tipus LED) s’hagi de tenir en compte si aquest canvi és compatible o no amb cada zona afectada. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 281 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -10381,9 +9879,7 @@ Per al càlcul de l’estalvi s’ha tingut en compte, per una banda el menor co
 
 Els fluorescents compactes es poden substituir directament per làmpades LED (LightEmitting Diode), els quals ofereixen un estalvi energètic significatiu. Alhora, l’increment de vida de la tecnologia LED enfront la convencional és també un aspecte important a tenir en compte per l’estalvi energètic i econòmic que representa. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 282 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -10403,9 +9899,7 @@ L’equivalència dels fluorescents és de 2x13 W amb LED és de 2x10 W.
 
 Per al càlcul de l’estalvi s’ha tingut en compte, per una banda el menor consum associat a la reducció de la potència instal·lada amb la substitució per LED, i per l’altra l’estalvi associat a la reposició de les làmpades degut a que els LED tenen un vida útil superior a la dels fluorescents compactes convencionals. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 283 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -10435,9 +9929,7 @@ Taula <u>5. Taula resum de les accions proposades en relació a la mitigació</u
 
 Font: elaboració pròpia. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 284 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -10451,9 +9943,7 @@ Annex 2 | informe VAE – equipament núm. 5 – Poliesportiu
 
 No es proposa cap acció en relació a l’adaptació al canvi climàtic, donat que l’equipament ja disposa de sistemes passius del manteniment del confort i d’accessoris per l’estalvi d’aigua. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 285 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -10483,9 +9973,7 @@ A continuació es llista l'inventari realitzat durant la VAE, que recull les car
 |||Màquines<br>expenedora<br>begudes||1|||
 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 286 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 
@@ -10506,9 +9994,7 @@ No es disposa de plànols de l’equipament.
 
 No es disposa de factures de l’equipament. 
 
-SAM – MST | exp. 8004330008-2018-0012563 
 
-pàg. 287 
 
 Transcripció de l'acta número 2023-0000001 de l'òrgan de l'ens Ajuntament de Poboleda signada per: Sandra Anglès Lorca - DNI *** (SIG), *** JOSEP MARIA DIAZ (R: P4311400H) en data: 25/01/2023, 25/01/2023 `SIGNAT ELECTRÒNICAMENT PER:ACTIO el dia 18/04/2023 a les 12:24:34`
 

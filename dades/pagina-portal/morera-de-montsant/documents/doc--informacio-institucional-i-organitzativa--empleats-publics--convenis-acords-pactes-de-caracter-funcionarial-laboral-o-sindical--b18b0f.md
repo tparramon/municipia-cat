@@ -70,8 +70,6 @@ Sandra Anglès Lorca - ** (SIG) el dia 09/12/2025 a les 10:07:48
 Aquest article també determina que els Pactes es duran a terme sobre matèries que corresponguin estrictament a l’àmbit competencial de l’òrgan administratiu que el subscrigui i, s’aplicaran directament al personal de l’àmbit corresponent. Que els Acords es duran a terme sobre matèries competencials dels òrgans de govern de les Administracions Públiques. Per a la seva validesa i eficàcia serà necessària la seva aprovació expressa i formal per part d’aquests òrgans. Quant aquests Acords hagin estat ratificats i afectin a temes que puguin ser decidits de manera definitiva pels òrgans de govern, el contingut d’ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sandra Anglès Lorca - ** (SIG) el dia 09/12/2025 a les 10:07:48
 ```
 
 <!-- pàgina 3 -->
@@ -103,8 +101,6 @@ Tenint en compte que la competència per aprovar l’adhesió a l’Acord comú 
 **Cinquè** . Publicar aquest acord per a coneixement general en el tauler municipal d’edictes i en el portal de transparència, per al coneixement general. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sandra Anglès Lorca - ** (SIG) el dia 09/12/2025 a les 10:07:48
 ```
 
 <!-- pàgina 4 -->
@@ -116,7 +112,5 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sandra Anglès Lorca - ** (SIG) el dia 09/12/2025 a les 10:07:48
 ```
 

@@ -52,7 +52,6 @@ Página **1** de **26**
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 6. Proposta d'aprovació de la desconnexió de la recollida de residus municipals, de l'empresa LLEÓ PLÀSTICS SL, per l'exercici 2017. 
 
@@ -88,13 +87,11 @@ L’Alcalde comenta el despatx oficial, d’acord amb el llistat d’assentament
 
 - 2.3 - El responsable del Futbol Base del CF de les Preses, comunica que els dies 2, 3 i 4 de juny se celebrarà el IX TORNEIG DEL CF LES PRESES, en totes les categories del Futbol Base. 
 
-Página **2** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 ### **3. Comunicacions d’Alcaldia.** 
 
@@ -124,7 +121,6 @@ De conformitat amb l'establert en la Disposició Addicional Segona del Text Ref�
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 de novembre, en relació a l’article 138.3 del referit cos legal, es proposa a la Junta de Govern Local l’adopció del següent acord: 
 
@@ -152,13 +148,11 @@ De conformitat amb l'establert en la Disposició Addicional Segona del Text Ref�
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
-Página **4** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 **PRIMER.** Dur a terme les obres relatives a la supressió de barreres arquitectòniques al centre cultural del municipi de les Preses, mitjançant el procediment del contracte menor, amb el contractista REINE, S.A, per un import de 8.337 euros i 833,7 euros d'IVA, en total 9.170,7 euros. 
 
@@ -188,13 +182,11 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 **QUART.-** Notificar els presents acords a l’interessat i al Consorci de medi ambient i salut pública de la Garrotxa (SIGMA). 
 
-Página **5** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 **7. Proposa d'aprovació d'una sol·licitud de subvenció a la Diputació de Girona en el marc del "Programa per la realització d'activitats de promoció de la salut (Pm07)" per l'any 2017.** 
 
@@ -225,7 +217,6 @@ Vistes les liquidacions elaborades per l’Àrea de Recaptació d’aquest Ajunt
 |1716000018|CBC||300,36 €|
 
 
-Página **6** de **26** 
 
 |**Aquest document ha estat s**<br>**autèntica la podeu comprov**|**ignat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia**<br>**ar a:**|
 |---|---|
@@ -235,7 +226,6 @@ Página **6** de **26**
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 |1716000020|JBC|300,36 €|
 |---|---|---|
@@ -272,13 +262,11 @@ _Ajuntament de les Preses – Ràdio La Vall, amb P-1714800H i domicili al carre
 
 _Les dues parts es reconeixen amb la capacitat legal per obligar-se mitjançant la subscripció del present conveni._ 
 
-Página **7** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 #### **_II. ANTECEDENTS I MOTIVACIÓ:_** 
 
@@ -316,7 +304,6 @@ _Les subvencions i els convenis s’hauran de justificar segons els termes de la
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 _Caldrà acreditar, en tots els casos, la condició de representant legal de l’entitat per a qualsevol dels tràmits dels procediments._ 
 
@@ -354,13 +341,11 @@ _El període de vigència d’aquest conveni s’estén des de la data de la sev
 
 _L’execució i el desenvolupament d’aquest conveni estarà presidit pels principis de bona fe i de confiança recíproca. Les causes de resolució, a més de les previstes legalment i sense perjudici del dret del Consell Comarcal de la Garrotxa a la revocació total o parcial de l’aportació econòmica per l’incompliment, per part del beneficiari, de l’obligació de justificar el destí de la subvenció, o de qualsevol altre que preveu aquest conveni, o per incompliment de la finalitat per a la qual es concedeix la subvenció, seran les següents: a) l’esgotament del període de vigència convingut entre les parts; b) la resolució per mutu acord; c) l’incompliment_ 
 
-Página **9** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 _manifest, material o legal, de les obligacions assumides en el conveni per cadascuna de les parts; d) les causes generals previstes a la legislació vigent._ 
 
@@ -390,13 +375,11 @@ Prèvia declaració d’urgència proposada per la Presidència i aprovada per u
 
 ### **10.1. Proposta d'assabentat d'una obra consistent en una reparació no estructural d'una terrassa** 
 
-Página **10** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 Mitjançant instància amb registre d’entrada 1-2017-000803-1 la Sra. M.B.V comunica la realització d’una obra consistent en la reparació de la terrassa del habitatge situat al c/Costa de Sant Sebastià 5 de les Preses. 
 
@@ -422,13 +405,11 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 **SEGON** .- Sol·licitar als serveis tècnics municipals que portin a terme les tasques d’inspecció i comprovació procedents, per verificar que es realitzen de conformitat al contingut de la comunicació prèvia en matèria urbanística presentada, i en tot cas d’acord amb la legalitat i el planejament urbanístic aplicable, tot això de conformitat amb allò que estableix l’article 74.1 del reglament sobre la protecció de la legalitat urbanística aprovat per decret 64/2014 de 13 de Maig. 
 
-Página **11** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 **TERCER.-** Advertir a la interessada que, un cop efectuada la comunicació, l’obra es pot iniciar sota la seva única i exclusiva responsabilitat. 
 
@@ -454,13 +435,11 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 1
 
 **7** - Els **desguassos** interiors de l’edifici tindran el **sistema separatiu** d’aigües residuals i plujanes. El sistema de residuals haurà de contenir el corresponent **sifó inodor** . 
 
-Página **12** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 **8** - Es prohibeix practicar als **soterranis** qualsevol obra que afecti la via pública o terrenys de seu domini. 
 
@@ -488,13 +467,11 @@ Mitjançant instància amb registre d’entrada núm. 1-2017-000853-1, de data 2
 
 Amb la sol·licitud acompanya projecte bàsic i d’execució redactat per l’arquitecte GERARD SACREST SALA, VISAT 2017400934. 
 
-Página **13** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 La relació d’obres a realitzar és la següent: enderroc sector de paret cuina-sala amb col·locació de perfils metàl·lics; enderroc envà actual cuina menjador; enderroc cuina actual; formació de cuina nova; acabats de paviment; acabats d’enguixats; instal·lació d’aigua nova a la cuina; instal·lació elèctrica nova cuina i sala-menjador; pintats. 
 
@@ -520,13 +497,11 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 **QUART.-** Comunicar a l’interessat que el termini per iniciar les obres serà d’un mes a partir de la notificació de la present llicència, i el termini per acabar-les d’un any a partir de l’inici de l’obra. 
 
-Página **14** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 **CINQUÈ.-** Advertir a l’interessat que si en el transcurs d’algun dels dos terminis sense haver començat les obres o bé sense haver-les acabat, comportarà la caducitat de la present llicència. Havent caducat la llicència, les obres no es podran iniciar ni prosseguir si no se’n demana i se n’obté una de nova. 
 
@@ -552,7 +527,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present llicència d’o
 
 **10** - Quan per causes imperioses de l’obra emparada per la present llicència s’hagi d’ **ocupar la via pública** , amb materials, grues, bastides, contenidors, instal·lacions, etc.... així com interrompre la normal circulació pel carrer o vorera, s’haurà de sol·licitar el corresponent permís, quedant el contractista sotmès a la legislació vigent en la matèria i a les ordres que en aquest sentit li transmeti l’Agutzil Municipal. 
 
-Página **15** de **26** 
 
 |**Aquest document ha estat s**<br>**autèntica la podeu comprov**|**ignat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia**<br>**ar a:**|
 |---|---|
@@ -562,7 +536,6 @@ Página **15** de **26**
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 **11** - El davant de la casa o del solar on es realitzin les obres de nova construcció, o que afectin la façana o part anterior de la coberta, es tancaran sempre amb un **clos de protecció** , de fusta, maó o metàl·lic, que no impedeixi el trànsit públic. Les **bastides** hauran de reunir les condicions mínimes de seguretat previstes en la legislació vigent. 
 
@@ -596,7 +569,6 @@ Vist que, la documentació que integra l'expedient s'infereix que l'actuació pr
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 i aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004. 
 
@@ -622,13 +594,11 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 **SETÈ** _.-_ Advertir que les condicions generals per a la present comunicació d’obra són les següents: 
 
-Página **17** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 **1** - La llicència s’atorga fent **excepció del dret de propietat i sense perjudici de tercers** , i sens perjudici de les autoritzacions necessàries d’acord amb la legislació sectorial. 
 
@@ -660,7 +630,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 1
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 **13** - L’import dels drets que aquesta llicència pot comportar, l’interessat haurà d’ingressar-lo a la **dipositaria municipal** abans del dia 20 del mes següent al d’aquesta notificació, en conformitat en el que disposa el reglament general de recaptació, sense perjudici d’aplicació dels recàrrecs de pròrroga i apressament consegüents si no ho efectua en l’esmentat termini. 
 
@@ -686,13 +655,11 @@ La sol·licitud formulada s’emmarca dintre del dret de petició reconegut per 
 
 Mitjançant aquest dret, qualsevol persona natural o jurídica, prescindint de la seva nacionalitat, ja sigui individualment o col·lectivament, pot adreçar-se a qualsevol institució pública, administració o autoritat, per tal de fer peticions sobre qualsevol 
 
-Página **19** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 assumpte o matèria que puguin afectar exclusivament el peticionari o siguin d’interès col·lectiu o general. 
 
@@ -724,13 +691,11 @@ Consta informe favorable emès pel secretari municipal en data 03/05/2017.
 
 De la documentació que integra l'expedient s'infereix que l'actuació projectada és correcta i ajustada a dret  per tal com s'adequa plenament a les prescripcions i requisits exigits per  les vigents Normes Subsidiàries de Planejament de les Preses, 
 
-Página **20** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 aprovades definitivament per la Comissió Territorial d’Urbanisme de Girona en data 4 de desembre de 2002 (i Text refós aprovat pel Ple municipal en data 29 d’abril de 2003 i aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004. 
 
@@ -758,13 +723,11 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 **2** - L’execució de les obres que empara la present llicència, amb tot allò no regulat expressament en aquestes condicions generals i a les particulars, s’haurà d’adaptar el que estableixen la llei i les ordenances Municipals. Aquesta llicència no eximeix el 
 
-Página **21** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 sol·licitant d’obtenir d’altres administracions, les llicències que legalment corresponguin. 
 
@@ -790,13 +753,11 @@ sol·licitant d’obtenir d’altres administracions, les llicències que legalm
 
 **13** - L’import dels drets que aquesta llicència pot comportar, l’interessat haurà d’ingressar-lo a la **dipositaria municipal** abans del dia 20 del mes següent al d’aquesta notificació, en conformitat en el que disposa el reglament general de recaptació, sense perjudici d’aplicació dels recàrrecs de pròrroga i apressament consegüents si no ho efectua en l’esmentat termini. 
 
-Página **22** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 **14** - En lloc visible de l’obra, haurà de figurar el **cartell** que es lliura amb la corresponent llicència. La infracció d’aquesta condició donarà lloc als perjudicis legals que causi. 
 
@@ -822,13 +783,11 @@ De la documentació que integra l'expedient s'infereix que l'actuació projectad
 
 L’actuació es dóna en Sòl urbà amb la qualificació d’industrial. La titularitat del sòl on es porta l’actuació és de caràcter privatiu. 
 
-Página **23** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 
 <!-- pàgina 24 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 El cost estimat de les obres, segons es de veure del pressupost aportat per l’interessat és de 16.195,50 € als efectes de la liquidació provisional. 
 
@@ -856,7 +815,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 **4** - Les obres hauran de concloure’s abans que s’esgoti el **termini de vigència** de la llicència que s’assenyalarà en concedir-se. Aquestes obres comprenen els interiors i a més les corresponents a les façanes. No es permetrà que les obres restin sense acabar, almenys en la seva part exterior. Si així esdevingués, l’autoritat Municipal adoptarà les disposicions que calguin per posar-hi remei, i podrà ordenar que se’n executin les indispensables per personal al servei de l’ajuntament, amb càrrec a l’interessat. 
 
-Página **24** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 
@@ -894,13 +852,11 @@ Página **24** de **26**
 
 S’acorda, prèvia la modificació pressupostària que correspongui, adquirir camisetes per a grallers i timbalers; adquirir una bomba de calor a instal·lar a la 3ª planta de l’Ajuntament on hi ha ubicada Ràdio la Vall i els tècnics municipals; adquirir els aparells i electrodomèstics necessaris per deixar en condicions operatives els equipaments municipals coneguts popularment com a restaurant l’Òliba i Bar la Plaça; i demanar el preu que suposaria corregir amb vistes a una futura publicació, un text de Mossèn Joan Pagès. 
 
-Página **25** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 
 <!-- pàgina 26 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/8, de data 03/05/2017 19:00:00_ 
 
 ### **11. Precs i preguntes.** 
 
@@ -912,7 +868,6 @@ En dono fe SECRETARIA INTERVENCIÓ Rafael Berga Vayreda
 
 Les Preses, data de la signatura electrònica. 
 
-Página **26** de **26** 
 
 **Aquest document ha estat signat electrònicament per les persones indicades amb l'exercici dels càrrecs que s'hi indiquen. La validesa d'aquesta còpia autèntica la podeu comprovar a: Codi Segur de Validació c86d2c1005a84630975fece0bd37c033001 Url de validació** _http://www.ddgi.cat/municipis/verificar/lespreses_ **Metadades Classificador:ACTA_JGL  -**
 

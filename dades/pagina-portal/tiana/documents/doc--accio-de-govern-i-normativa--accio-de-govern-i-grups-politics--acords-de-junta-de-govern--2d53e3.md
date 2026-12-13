@@ -48,7 +48,6 @@ La Sra. Capell s’incorpora a la sessió a les 9,30 hores.
 
 <!-- pàgina 2 -->
 
-JGL180522 
 
 **<mark>8.- CALENDARI OBERTURA PISCINA D'ESTIU, TEMPORADA 2022.</mark>** 
 
@@ -85,7 +84,6 @@ Atès que finalitza el termini per a la seva acceptació, i que per Decret 155/2
 
 <!-- pàgina 3 -->
 
-JGL180522 
 
 1.- Avocar la competència atorgada a favor de la Junta de Govern Local per a l’acceptació de subvencions. 
 
@@ -111,7 +109,6 @@ JGL180522
 
 <!-- pàgina 4 -->
 
-JGL180522 
 
 despesa de **350,17** euros per l'ajut de subministrament de gas i aigua. (Exp.1317/2022). 
 
@@ -139,7 +136,6 @@ despesa de **350,17** euros per l'ajut de subministrament de gas i aigua. (Exp.1
 
 <!-- pàgina 5 -->
 
-JGL180522 
 
 <mark>3.-El projecte</mark> 
 
@@ -173,7 +169,6 @@ JGL180522
 
 <!-- pàgina 6 -->
 
-JGL180522 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regidora assistents.</mark> 
 
@@ -207,7 +202,6 @@ JGL180522
 
 <!-- pàgina 7 -->
 
-JGL180522 
 
 <mark>Aquest document no autoritza la ocupació de la via pública amb contenidors, sacs de runa o bastides.</mark> 
 
@@ -235,7 +229,6 @@ JGL180522
 
 <!-- pàgina 8 -->
 
-JGL180522 
 
 <mark>Paràmetres aplicables:  NN.UU. Pla General Metropolità</mark> 
 
@@ -273,7 +266,6 @@ JGL180522
 
 <!-- pàgina 9 -->
 
-JGL180522 
 
 - <mark>10,21 euros per l'impost de construccions, instal·lacions i obres (95% bonificació).</mark> 
 
@@ -304,7 +296,6 @@ JGL180522
 
 <!-- pàgina 10 -->
 
-JGL180522 
 
 <mark>4.- Informe</mark> 
 
@@ -340,7 +331,6 @@ JGL180522
 
 <!-- pàgina 11 -->
 
-JGL180522 
 
 <mark>Energy Services S.L., per realitzar treballs consistents en la instal·lació solar fotovoltaica per aprofitament elèctric al Cr. Mossen Cinto Verdaguer XX, segons projecte presentat i de conformitat amb l’informe emès per l’Arquitecte Municipal que diu el següent:</mark> 
 
@@ -376,7 +366,6 @@ JGL180522
 
 <!-- pàgina 12 -->
 
-JGL180522 
 
 <mark>REDUCCIÓ DEL ICIO :  L’OBRA SI REUNEIX  LES CONDICIONS ESTABLERTES EN L’ORDENANÇA</mark> 
 
@@ -404,7 +393,6 @@ JGL180522
 
 <!-- pàgina 13 -->
 
-JGL180522 
 
 <mark>La finca NO pertany a un dels conjunts urbans identificats en el PEPCPAA tot i que no si estableix cap limitació.</mark> 
 
@@ -440,7 +428,6 @@ JGL180522
 
 <!-- pàgina 14 -->
 
-JGL180522 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -507,7 +494,6 @@ JGL180522
 
 <!-- pàgina 16 -->
 
-JGL180522 
 
 <mark>1.- Normativa planejament aplicable: Identificació planejament: PGM Classificació del sòl: SÒL URBÀ Qualificació del sòl: CLAU 20B ZONA EDIFICACIÓ AÏLLADA Paràmetres aplicables:  NN.UU. Pla General Metropolità</mark> 
 
@@ -543,7 +529,6 @@ JGL180522
 
 <!-- pàgina 17 -->
 
-JGL180522 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 5.700,00€, s’aprova la següent liquidació:</mark> 
 
@@ -573,7 +558,6 @@ JGL180522
 
 <!-- pàgina 18 -->
 
-JGL180522 
 
 <mark>ES PROPOSA CP4 INSTAL·LACIÓ SOLAR FOTOVOLTAICA (<10KW) PER APROFITAMENT ELÈCTRIC</mark> 
 
@@ -607,7 +591,6 @@ JGL180522
 
 <!-- pàgina 19 -->
 
-JGL180522 
 
 **<mark>- Exp. 2954/21.-</mark>** <mark>Vists els informes tècnic i jurídic de l’Arquitecte Municipal i la Secretària, s’acorda autoritzar a XXX, en representació de XXX, per realitzar a la finca sita al Cr. Matas, XXX, obres consistents reforma interior habitatge amb modificació distribució amb afectació estructural, segons projecte presentat i de conformitat amb l'informe emès per l'Arquitecte municipal que diu el següent:</mark> 
 
@@ -639,7 +622,6 @@ JGL180522
 
 <!-- pàgina 20 -->
 
-JGL180522 
 
 <mark>1.-PREVI A L'INICI DE LES OBRE, SEMPRE I QUAN ES MONTI UNA BASTIDA, CALDRÀ PRESENTAR VISAT L'ASSUMEIX DE DIRECCIÓ DEL MUNTATGE DE LA BASTIDA.</mark> 
 
@@ -666,7 +648,6 @@ JGL180522
 
 <!-- pàgina 21 -->
 
-JGL180522 
 
 <mark>Qualificació del sòl: CLAU 20B ZONA EDIFICACIÓ AÏLLADA Paràmetres aplicables:  NN.UU. Pla General Metropolità</mark> 
 
@@ -706,7 +687,6 @@ JGL180522
 
 <!-- pàgina 22 -->
 
-JGL180522 
 
 - <mark>33,51 euros per l'impost de construccions, instal·lacions i obres (95% bonificació).</mark> 
 
@@ -736,7 +716,6 @@ JGL180522
 
 <!-- pàgina 23 -->
 
-JGL180522 
 
 <mark>4.- Informe</mark> 
 
@@ -768,7 +747,6 @@ JGL180522
 
 <!-- pàgina 24 -->
 
-JGL180522 
 
 **<mark>- Exp.1160/22.-</mark>** <mark>S’acorda restar assabentats de la comunicació prèvia d’obres realitzada per XXX, en representació XXX, per realitzar treballs consistents en la instal·lació solar fotovoltaica per aprofitament elèctric al Cr. Antoni Gaudí 35, segons projecte presentat i de conformitat amb l’informe emès per l’Arquitecte Municipal que diu el següent:</mark> 
 
@@ -804,7 +782,6 @@ JGL180522
 
 <!-- pàgina 25 -->
 
-JGL180522 
 
 <mark>FIANÇA GESTIO RESIDUS</mark> 
 
@@ -834,7 +811,6 @@ JGL180522
 
 <!-- pàgina 26 -->
 
-JGL180522 
 
 <mark>Catàleg del Patrimoni Arquitectònic i Ambiental de Tiana.( PEPCPAA).</mark> 
 
@@ -874,7 +850,6 @@ JGL180522
 
 <!-- pàgina 27 -->
 
-JGL180522 
 
 <mark>(1% del pressupost).</mark> 
 
@@ -941,7 +916,6 @@ JGL180522
 
 <!-- pàgina 29 -->
 
-JGL180522 
 
 <mark>mitjançant les liquidacions adjuntes.</mark> 
 
@@ -970,7 +944,6 @@ JGL180522
 
 <!-- pàgina 30 -->
 
-JGL180522 
 
 <mark>reserva d'espai de 6 metres lineals davant del gual al Cr. Mar, XXX, amb subjecció a les condicions indicades en l’esmentat informe que s’adjuntarà a la notificació del present acord.</mark> 
 
@@ -1005,7 +978,6 @@ JGL180522
 
 <!-- pàgina 31 -->
 
-JGL180522 
 
 <mark>de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril de 2022,  que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -1060,7 +1032,6 @@ JGL180522
 
 <!-- pàgina 33 -->
 
-JGL180522 
 
 <mark>de 1.500,00 euros més 315,00 euros corresponents al 21% d’I.V.A de conformitat amb l’oferta presentada per registre número 1042 en data 2 de maig de 2022.</mark> 
 
@@ -1087,7 +1058,6 @@ JGL180522
 
 <!-- pàgina 34 -->
 
-JGL180522 
 
 <mark>- Aprovar el protocol que consta a l'informe tècnic següent:</mark> 
 
@@ -1218,7 +1188,6 @@ JGL180522
 
 <!-- pàgina 37 -->
 
-JGL180522 
 
 <mark>l´Ajuntament de Tiana de data 4 de maig de 2021.</mark> 
 
@@ -1242,7 +1211,6 @@ JGL180522
 
 <!-- pàgina 38 -->
 
-JGL180522 
 
 # **<mark>10.- DESBROSSAT FRANJA MAS-RAM.</mark>** 
 
@@ -1266,7 +1234,6 @@ JGL180522
 
 <!-- pàgina 39 -->
 
-JGL180522 
 
 **<mark>Segon:</mark>** <mark>Autoritzar i disposar una despesa per import de 877,25 euros (Preu: 725 euros + 21% d’IVA: 152,25 euros), a favor de NICO TREBALLS FORESTALS SL, amb CIF B-17.911.025, amb càrrec a l’aplicació pressupostària de despesa 1700.21.606 medi natural despeses generals de funcionament de l’exercici 2022.</mark> 
 
@@ -1294,7 +1261,6 @@ Fonaments de dret
 
 <!-- pàgina 40 -->
 
-JGL180522 
 
 Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 4 de maig de 2021. 
 
@@ -1314,7 +1280,6 @@ Tercer. Notificar a l’interessat amb el peu de recurs que correspongui.
 
 <!-- pàgina 41 -->
 
-JGL180522 
 
 Quart. Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures: AD- 220220004585. 
 
@@ -1344,7 +1309,6 @@ Quart. Comunicar a l’interessar que haurà d’incloure la referència següen
 
 <!-- pàgina 42 -->
 
-JGL180522 
 
 <mark>no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -1386,7 +1350,6 @@ Vist allò que es disposa a l’article 21.1.g) de la Llei 7/85, de 2 d’abril,
 
 <!-- pàgina 44 -->
 
-JGL180522 
 
 llei municipal i de règim local de Catalunya, aprovat pel DL 2/2003, de 28 d’abril, quant a la competència en l’aprovació de l’Oferta Pública d’Ocupació, en relació amb el decret d’Alcaldia núm. 155/2022 de data 25 d’abril de 2022, que de conformitat amb l’article 23.2 de la LLRBRL delega expressament aquesta competència en la Junta de Govern Local. 
 
@@ -1468,7 +1431,6 @@ _(Places ocupades ininterrompudament amb personal interí com a mínim en els tr
 
 <!-- pàgina 47 -->
 
-JGL180522 
 
 <u>CINQUÈ.</u> Remetre una còpia de la resolució a la Direcció General d’Administració Local del Departament de Governació de la Generalitat de Catalunya. 
 

@@ -71,7 +71,6 @@ L’objectiu del programa d’equipament de biblioteca i allotjament dotacional 
 
 **Consta** a l’informe de valoració dels immobles objecte d’adquisició emès pels tècnics locals incorporat a l’expedient, els citat immoble es valora en: Referència cadastral: 0889503CF1708N0001PW i 25212A003002060000JG Partida segons cadastre Plaça de les Escoles Superfície de la finca: 1878.79 m2 Propietari/s: Hereus de  José Nebot Balcells i Antònia Ribalta Vidal VALORACIÓ: 65.386,52 € 
 
-Pl. Escoles, 10 – Telèfon  973 124004 Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.ddl.net
 
 <!-- pàgina 3 -->
 
@@ -89,7 +88,6 @@ En virtut de l’exposat, proposo al ple:
 
 Finca amb Referència cadastral 0889503CF1708N0001PW i 25212A003002060000JG euros. 
 
-Pl. Escoles, 10 – Telèfon  973 124004 Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.ddl.net
 
 <!-- pàgina 4 -->
 
@@ -105,4 +103,3 @@ La Secretària-interventora, Vist i plau Firmado L’Alcalde,
 
 Firmado MARIA CARME digitalmente por Firmado digitalmente PIÑOL ABELLA - MARIA CARME PIÑOL OLEGARI por OLEGARI ABELLA - DNI ALBERICH VIDAL ALBERICH VIDAL - DNI DNI 78087549L 78087549L (SIG) - DNI 78076015P 78076015P (AUT) (SIG) Fecha: 2023.08.31 11:22:52 +02'00' (AUT) Fecha: 2023.08.31 11:23:15 +02'00' MªCarme Piñol Abella Olegari Alberich Vidal 
 
-Pl. Escoles, 10 – Telèfon  973 124004 Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.ddl.net

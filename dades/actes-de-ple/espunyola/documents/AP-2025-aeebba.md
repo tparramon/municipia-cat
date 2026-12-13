@@ -79,7 +79,6 @@ A la vista dels següents antecedents:
 |Certificat de Secretaria conforme no s’han<br>presentat Al·legacions.|24/11/2025||
 
 
-Carretera de Solsona s/n – 08614 L’ESPUNYOLA – Tel. 93 823 10 55 – espunyola@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -115,7 +114,6 @@ En relació amb l'expedient relatiu a la transferència de crèdits entre aplica
 
 — Els articles 181 del Text Refós de la Llei Reguladora de les Hisendes Locals, aprovat per Reial decret Legislatiu 2/2004, de 5 de març. 
 
-Carretera de Solsona s/n – 08614 L’ESPUNYOLA – Tel. 93 823 10 55 – espunyola@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -158,7 +156,6 @@ Per tot això, per unanimitat del Ple s’adopten els següents:
 
 ## **Baixes en Aplicacions de Despeses** 
 
-Carretera de Solsona s/n – 08614 L’ESPUNYOLA – Tel. 93 823 10 55 – espunyola@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -192,7 +189,6 @@ Carretera de Solsona s/n – 08614 L’ESPUNYOLA – Tel. 93 823 10 55 – espun
 |||**TOTAL**|28.000,00|
 
 
-Carretera de Solsona s/n – 08614 L’ESPUNYOLA – Tel. 93 823 10 55 – espunyola@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -224,7 +220,6 @@ Considerant l’única petició presentada per ocupar el càrrec, dels quals es 
 
 3. Si una persona sol·licitant és elegida, per majoria absoluta, pel ple de l’Ajuntament se’n proposarà el seu nomenament a la sala de Govern del Tribunal Superior de Justícia de Catalunya 
 
-Carretera de Solsona s/n – 08614 L’ESPUNYOLA – Tel. 93 823 10 55 – espunyola@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -256,7 +251,6 @@ Per tot l’exposat anteriorment, per unanimitat el Ple:
 
 ## **S'ACORDA** : 
 
-Carretera de Solsona s/n – 08614 L’ESPUNYOLA – Tel. 93 823 10 55 – espunyola@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -283,7 +277,6 @@ Per unanimitat del plenari s’acorda:
 
 **SEGON.** Procedir a l’obertura del procediment d’adjudicació de l’esmentat contracte. 
 
-Carretera de Solsona s/n – 08614 L’ESPUNYOLA – Tel. 93 823 10 55 – espunyola@diba.cat
 
 <!-- pàgina 9 -->
 
@@ -314,7 +307,6 @@ Es dona compte que, des de la darrera sessió plenària, s’han adoptat els seg
 |Decret<br>090/2025|XARXA D’AIGUA EN ALTA ENTRE ELS DIPÒSITS DEL PLA, DE LA<br>CASANOVA I DE LA GUARDIOLA’ el sol·licitarà, l’executarà i finançarà<br>l’AjuntamentdeMontclar.|
 
 
-Carretera de Solsona s/n – 08614 L’ESPUNYOLA – Tel. 93 823 10 55 – espunyola@diba.cat
 
 <!-- pàgina 10 -->
 
@@ -353,7 +345,6 @@ L’alcalde,
 
 La secretaria, 
 
-Carretera de Solsona s/n – 08614 L’ESPUNYOLA – Tel. 93 823 10 55 – espunyola@diba.cat
 
 <!-- pàgina 11 -->
 
@@ -365,4 +356,3 @@ Albert Altarriba i Romagosa
 
 Elisabet Fustagueras Ruiz 
 
-Carretera de Solsona s/n – 08614 L’ESPUNYOLA – Tel. 93 823 10 55 – espunyola@diba.cat

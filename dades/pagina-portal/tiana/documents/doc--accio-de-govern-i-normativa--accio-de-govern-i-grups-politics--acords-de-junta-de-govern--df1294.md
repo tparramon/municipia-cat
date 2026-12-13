@@ -50,7 +50,6 @@ Obert l’acte per la Presidència, es procedeix a tractar els temes inclosos  a
 
 <!-- pàgina 2 -->
 
-JGL100719 
 
 **12.- CONTRACTE MENOR TREBALLS DE PREVENCIÓ DE LA LEGIONEL·LOSI.** 
 
@@ -72,7 +71,6 @@ Per tant es procedeix a la constitució formal de la Junta de Govern Local, de l
 
 <!-- pàgina 3 -->
 
-JGL100719 
 
 el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia dels sis milions d’euros , inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys, sempre que l’import acumulat de totes les anualitats no superi ni el percentatge indicat, referit als recursos ordinaris del pressupost del primer exercici ni la quantia assenyalada. 
 
@@ -94,7 +92,6 @@ el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qua
 
 <!-- pàgina 4 -->
 
-JGL100719 
 
 Així mateix es fa constar que per delegació del Ple de l’Ajuntament, segons acord adoptat el dia d’ahir, la Junta de Govern també té les competències següents: 
 
@@ -124,7 +121,6 @@ Restar assabentats dels assumptes de tràmit següents:
 
 <!-- pàgina 5 -->
 
-JGL100719 
 
 - Consell Comarcal del Maresme sol·licita el nomenament d’interlocutors polítics i tècnics en relació a la gestió del fet migratori. 
 
@@ -150,7 +146,6 @@ JGL100719
 
 <!-- pàgina 6 -->
 
-JGL100719 
 
 - Autoritzar a càrrec de l’aplicació pressupostària 2310-48011 “Ajuts Socials Habitatge”, una despesa de 307,75 euros per l'Ajut de Subministraments de Llum. (Exp. 1351/19) 
 
@@ -176,7 +171,6 @@ De conformitat amb l’establert a l’Ordenança Fiscal núm. 23, reguladora de
 
 <!-- pàgina 7 -->
 
-JGL100719 
 
 retingut com a garantia fins que s’hagi plantat la nova unitat, el que s’haurà de realitzar en el termini de 9 mesos. Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
@@ -202,7 +196,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 8 -->
 
-JGL100719 
 
 **- Exp. 1328/19.-** Autoritzar a HCF  per realitzar treballs consistents en la substitució de fusteria. 
 
@@ -226,7 +219,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 9 -->
 
-JGL100719 
 
 **- Exp. 1304/19.-** Autoritzar a RFG treballs consistents en la instal·lació solar fotovoltaica per aprofitament elèctric, segons projecte presentat. 
 
@@ -252,7 +244,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 10 -->
 
-JGL100719 
 
 Caldrà aportar un aval o fiança de 600 euros, en concepte de gestió de residus als efectes del que disposa el decret 89/2010 de 29 de juny. 
 
@@ -280,7 +271,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 11 -->
 
-JGL100719 
 
 **- Exp. 1461/19.-** Autoritzar a SPB per realitzar treballs consistents en l'arranjament de la façana del Cr. Sant Cebrià. 
 
@@ -308,7 +298,6 @@ Vist l’informe emès pels Serveis Tècnics Municipals, s’acorda restar assab
 
 <!-- pàgina 12 -->
 
-JGL100719 
 
 La primera ocupació resta condicionada al compliment dels següents requisits: 
 
@@ -334,7 +323,6 @@ Donar de baixa, de conformitat amb l’informe emès per l’ Arquitecta Tècnic
 
 <!-- pàgina 13 -->
 
-JGL100719 
 
 - Any 2019, desembre: 1.300 euros a càrrec de l’aplicació pressupostària 9200-22200. 
 
@@ -364,7 +352,6 @@ JGL100719
 
 <!-- pàgina 14 -->
 
-JGL100719 
 
 Vista la sol·licitud de llicència per a la tinença i conducció d’animals potencialment perillosos presentada per el Sr. JMS  respecte d’un gos de raça Stafforsshire Bull Terrier (número d’identificació XXXXX). 
 
@@ -390,7 +377,6 @@ XXX7472XX : 28,40 punts. XXX5083XX: 25,33 punts. XXX8199XX: 24,28 punts.
 
 <!-- pàgina 15 -->
 
-JGL100719 
 
 XXX1981XX: 22,75 punts. XXX9434XX: 22,12 punts. XXX7406XX : 20,20 punts. 
 
@@ -418,7 +404,6 @@ Exp. 1214/19
 
 <!-- pàgina 16 -->
 
-JGL100719 
 
 Atès que resta motivada la necessitat del contracte,  que no s’altera el seu objecte per evitar l’aplicació de les regles generals de contractació i que el contractista no ha subscrits més contractes menors que superin la xifra establerta legalment,  s’acorda: 
 

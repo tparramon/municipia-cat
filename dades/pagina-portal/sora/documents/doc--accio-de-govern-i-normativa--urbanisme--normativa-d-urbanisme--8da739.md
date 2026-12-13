@@ -76,9 +76,7 @@ https://www.gencat.cat/dogc
 
 2/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 CVE-DOGC-A-22208078-2022 
 
@@ -114,19 +112,14 @@ En el cas de formular requeriment, aquest s'entendrà rebutjat si, dins el mes s
 
 #### _Consulta i informació de l'expedient_ 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 CVE-DOGC-A-22208078-2022 
 
@@ -154,19 +147,14 @@ NNUU_cat.pdf
 
 (22.208.078) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 CVE-DOGC-A-22208078-2022 
 
@@ -204,19 +192,14 @@ L’àmbit d’aquest Pla especial comprèn tot el sòl no urbanitzable del term
 
 1 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 #### CVE-DOGC-A-22208078-2022 
 
@@ -256,19 +239,14 @@ Els objectius concrets són:
 
 2 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 6 -->
 
 6/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 #### CVE-DOGC-A-22208078-2022 
 
@@ -314,19 +292,14 @@ Aquest Pla especial està integrat pels documents següents:
 
 3 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 7 -->
 
 7/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 CVE-DOGC-A-22208078-2022 
 
@@ -366,19 +339,14 @@ En el cas que no es resolgués la contradicció o la imprecisió per cap de les 
 
 4 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 8 -->
 
 8/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 #### CVE-DOGC-A-22208078-2022 
 
@@ -410,19 +378,14 @@ Núm. 8722 - 2.8.2022
 
 5 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 9 -->
 
 9/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 #### CVE-DOGC-A-22208078-2022 
 
@@ -446,19 +409,14 @@ Núm. 8722 - 2.8.2022
 
 6 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 10 -->
 
 10/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 CVE-DOGC-A-22208078-2022 
 
@@ -506,19 +464,14 @@ El seu estat de conservació o la manca de residents en el moment d’elaboraci�
 
 7 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 11 -->
 
 11/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 CVE-DOGC-A-22208078-2022 
 
@@ -552,19 +505,14 @@ Els establiments de turisme rural són els establiments que presten servei d’a
 
 8 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 12 -->
 
 12/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 #### CVE-DOGC-A-22208078-2022 
 
@@ -602,19 +550,14 @@ Es comprenen en aquest ús els equipaments i les activitats d’interès públic
 
 9 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 13 -->
 
 13/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 CVE-DOGC-A-22208078-2022 
 
@@ -644,19 +587,14 @@ CVE-DOGC-A-22208078-2022
 
 10 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 14 -->
 
 14/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 CVE-DOGC-A-22208078-2022 
 
@@ -688,19 +626,14 @@ CVE-DOGC-A-22208078-2022
 
 11 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 15 -->
 
 15/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 CVE-DOGC-A-22208078-2022 
 
@@ -736,19 +669,14 @@ CVE-DOGC-A-22208078-2022
 
 12 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 16 -->
 
 16/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 #### CVE-DOGC-A-22208078-2022 
 
@@ -782,19 +710,14 @@ Núm. 8722 - 2.8.2022
 
 13 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 17 -->
 
 17/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 #### CVE-DOGC-A-22208078-2022 
 
@@ -820,19 +743,14 @@ En el cas d’intervencions en elements catalogats que, per la seva dimensió o 
 
 14 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 18 -->
 
 18/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 CVE-DOGC-A-22208078-2022 
 
@@ -866,19 +784,14 @@ En aquest article es recullen els diferents tipus d’intervenció de caràcter 
 
 15 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 19 -->
 
 19/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 CVE-DOGC-A-22208078-2022 
 
@@ -912,19 +825,14 @@ CVE-DOGC-A-22208078-2022
 
 16 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 20 -->
 
 20/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 CVE-DOGC-A-22208078-2022 
 
@@ -952,19 +860,14 @@ CVE-DOGC-A-22208078-2022
 
 17 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 21 -->
 
 21/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 CVE-DOGC-A-22208078-2022 
 
@@ -992,19 +895,14 @@ En aquells casos en què les edificacions incloses al Catàleg ja continguin, en
 
 18 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 22 -->
 
 22/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 #### CVE-DOGC-A-22208078-2022 
 
@@ -1041,19 +939,14 @@ Núm. 8722 - 2.8.2022
 
 19 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 23 -->
 
 23/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 #### CVE-DOGC-A-22208078-2022 
 
@@ -1085,19 +978,14 @@ Núm. 8722 - 2.8.2022
 
 20 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 24 -->
 
 24/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 CVE-DOGC-A-22208078-2022 
 
@@ -1131,19 +1019,14 @@ Cal ordenar l’espai lliure de l’element catalogat i de les seves funcions, r
 
 21 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 25 -->
 
 25/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 #### CVE-DOGC-A-22208078-2022 
 
@@ -1175,19 +1058,14 @@ Les intervencions en els elements catalogats hauran d’evitar l’afectació a 
 
 22 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 26 -->
 
 26/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 #### CVE-DOGC-A-22208078-2022 
 
@@ -1219,19 +1097,14 @@ Núm. 8722 - 2.8.2022
 
 23 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 27 -->
 
 27/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 CVE-DOGC-A-22208078-2022 
 
@@ -1257,19 +1130,14 @@ CVE-DOGC-A-22208078-2022
 
 24 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 28 -->
 
 28/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 CVE-DOGC-A-22208078-2022 
 
@@ -1307,19 +1175,14 @@ CVE-DOGC-A-22208078-2022
 
 25 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 29 -->
 
 29/29 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8722 - 2.8.2022 
 
 CVE-DOGC-A-22208078-2022 
 
@@ -1365,9 +1228,6 @@ CVE-DOGC-A-22208078-2022
 
 26 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 

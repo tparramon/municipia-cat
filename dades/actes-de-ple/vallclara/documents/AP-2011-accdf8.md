@@ -80,10 +80,7 @@ qual hi ha consignació pressupostària al pressupost municipal per a 2011.
 <!-- pàgina 2 -->
 
 Les
-AJUNTAMENT
 
-DE
-VALLCLARA
 
 CONCA DE BARBERÀ
 La Secretaria Intervenció municipal ha emès, en data 28 de gener de 2011, un
@@ -133,10 +130,7 @@ vigent, per un import de 3.985€ Iva inclòs."
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT
-DE
 
-VALLCLARA
 
 CONCA DE BARBERÀ
 
@@ -183,9 +177,6 @@ d'ERC.
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT
-DE
-VALLCLARA
 
 CONCA DE BARBERA
 4. Proposta d'aprovar inicialment el Pressupost municipal per a 2011, la plantilla
@@ -241,9 +232,7 @@ Ds l Despeses financeres 5.500,00
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT
 
-VALLCLARA
 CONCA 1 BARBERA
 OPERACIONS DE CAPITAL
 6. Inversions reals 559.610,00
@@ -296,8 +285,6 @@ durant el qual els interessats podran presentar-hi reclamacions.
 
 8
 
-AJUNTAMENT
-VALLCLARA
 
 CONCA DE BARBERÀ
 5. L'aprovació inicial del pressupost general es considerarà definitiva si no es
@@ -350,9 +337,6 @@ l'òrgan de contractació, tal com resulta de la DA segona de la Llei 30/2007, d
 
 (EX
 
-AJUNTAMENT
-DE
-VALLCLARA
 
 CONCA DE BARBERÀ
 d'octubre, de contractes del sector públic, atès què, malgrat que l'alienació és prevista
@@ -405,9 +389,6 @@ d'interès ciutadà: i en adquisició de béns mobles. Cost total de l'actuació
 3
 TA.
 
-AJUNTAMENT
-DE
-VALLCLARA
 
 CONCA DE BARBERÀ
 Subvenció sol/licitada: 8.792,00€. Mobles per col-locar nous equips informàtics als
@@ -454,9 +435,6 @@ paleta per collar bastiments. Pressupost: 4.980, /7 €.
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT
-DE
-VALLCLARA
 
 CONCA DE BARBERÀ
 Tanmateix es dona compte dels Decrets corresponent a: Admetre a tràmit la
@@ -511,9 +489,6 @@ Referència cadastral: 1428711CF3812G00011I.
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT
-DE
-VALLCLARA
 
 CONCA DE BARBERÀ
 La coberta actual està en molt mal estat i mal apuntada sobre elements estructurals
@@ -566,9 +541,6 @@ ser qualificats com a contractes de subministrament o serveis.
 
 8
 
-AJUNTAMENT
-DE
-VALLCLARA
 
 CONCA DE BARBERA
 
@@ -615,9 +587,6 @@ clàusules administratives particulars dels contractes.
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT
-DE
-VALLCLARA
 
 CONCA DE BARBERÀ
 4.1 El preu ofertat, està justificat Segons l'informe del tècnic municipal que consta en

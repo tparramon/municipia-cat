@@ -73,7 +73,6 @@ A més cal tenir present que, d’acord amb la normativa vigent, el servei s’h
 
 **4.** El Ple del Consell Comarcal del Baix Camp va aprovar, en la sessió de 17 de desembre de 2020, renovar els convenis amb els Ajuntaments de la comarca per actualitzar aquesta col·laboració. 
 
-Dr. Ferran, 8 · 43202 Reus Tel. 977 327 155 · Fax 977 321 773 ccbaixcamp@baixcamp.cat www.baixcamp.cat
 
 <!-- pàgina 3 -->
 
@@ -105,7 +104,6 @@ El Consell Comarcal prestarà els serveis encarregats i autoritzats mitjançant 
 
 La prestació dels serveis funeraris es durà a terme, mitjançant concert, a través de la societat SERVEIS FUNERARIS REUS I BAIX CAMP, participada íntegrament per l’Ajuntament de Reus, que compte amb l’experiència, mitjans i recursos suficients per prestar aquesta activitat amb solvència tècnica i professional. 
 
-Dr. Ferran, 8 · 43202 Reus Tel. 977 327 155 · Fax 977 321 773 ccbaixcamp@baixcamp.cat www.baixcamp.cat
 
 <!-- pàgina 4 -->
 
@@ -145,7 +143,6 @@ Organització de cerimònies segons els usos i costums socials i religiosos Llog
 
 **4.1.** La societat SERVEIS FUNERARIS REUS I BAIX CAMP ofereix als veïns dels municipis de la comarca adherits la prestació de qualsevol activitat o servei que es consideri propi de la tècnica i/o activitat funerària i dels hàbits socials en matèria de serveis funeraris de cada moment i població, com tots aquells actes, diligències i operacions de prestació directa o per agència, propis o complementaris, de l'activitat funerària. 
 
-Dr. Ferran, 8 · 43202 Reus Tel. 977 327 155 · Fax 977 321 773 ccbaixcamp@baixcamp.cat www.baixcamp.cat
 
 <!-- pàgina 5 -->
 
@@ -175,7 +172,6 @@ No podrà denegar el servei per a les persones difuntes, el domicili de les qual
 
 La societat haurà de facilitar a famílies i usuaris, abans de contractar el servei, informació detallada de les prestacions que es poden contractar, amb la indicació de les seves característiques i dels preus aplicables. 
 
-Dr. Ferran, 8 · 43202 Reus Tel. 977 327 155 · Fax 977 321 773 ccbaixcamp@baixcamp.cat www.baixcamp.cat
 
 <!-- pàgina 6 -->
 
@@ -215,7 +211,6 @@ Correspon a la societat prestadora dels serveis establir les tarifes, que haurà
 
 Amb la signatura d’aquest conveni l’Ajuntament assumeix les següents obligacions: 
 
-Dr. Ferran, 8 · 43202 Reus Tel. 977 327 155 · Fax 977 321 773 ccbaixcamp@baixcamp.cat www.baixcamp.cat
 
 <!-- pàgina 7 -->
 
@@ -243,7 +238,6 @@ Prestar els serveis funeraris a través de l’ens gestor, en els termes assenya
 
 L’ens gestor estarà obligat a incloure en la pòlissa d'assegurança de responsabilitat civil, les cobertures que siguin preceptives per a la prestació d’aquesta activitat en el conjunt del municipi, quedant incloses la totalitat de les responsabilitats que derivin dels accidents, danys o perjudicis que puguin ocasionar a tercers, produïts per omissió o acció dels treballs realitzats en la prestació dels serveis, activitats i funcions objecte d’aquest conveni. 
 
-Dr. Ferran, 8 · 43202 Reus Tel. 977 327 155 · Fax 977 321 773 ccbaixcamp@baixcamp.cat www.baixcamp.cat
 
 <!-- pàgina 8 -->
 
@@ -279,7 +273,6 @@ Seguiment de les incidències dels serveis, activitats i funcions objecte d’aq
 
 Avaluació de la idoneïtat d’introduir modificacions i ampliacions als serveis funeraris encarregats, per raó d’interès públic, sempre que siguin per necessitats noves o causes imprevistes i prèvia justificació a l’expedient. 
 
-Dr. Ferran, 8 · 43202 Reus Tel. 977 327 155 · Fax 977 321 773 ccbaixcamp@baixcamp.cat www.baixcamp.cat
 
 <!-- pàgina 9 -->
 
@@ -307,4 +300,3 @@ I, perquè així consti, les parts s’afirmen i ratifiquen en tot el que ha que
 |Secretari del Consell Comarcal<br>del Baix Camp|Secretària de l’Ajuntament<br>de Colldejou|
 
 
-Dr. Ferran, 8 · 43202 Reus Tel. 977 327 155 · Fax 977 321 773 ccbaixcamp@baixcamp.cat www.baixcamp.cat

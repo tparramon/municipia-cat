@@ -74,7 +74,6 @@ PRIMER. Aprovar la liquidació del pressupost general de l’exercici 2023, de c
 ## 1.1.2. Detall per capítols 
 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 3 -->
 
@@ -108,7 +107,6 @@ C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 |**Total(a+b)**|**121.751,69**|
 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 4 -->
 
@@ -146,7 +144,6 @@ C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 ## 1.3.3. Romanent de tresoreria 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 5 -->
 
@@ -174,7 +171,6 @@ C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 |a)Ingressos corrents totals||760.827,94|
 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 6 -->
 
@@ -197,7 +193,6 @@ Ajustos als ingressos corrents  Drets reconeguts<br>nets<br>Article 35<br>Concep
 
 **QUART** . Trametre l'expedient als òrgans competents de l'Estat i de la Generalitat de Catalunya.” 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 7 -->
 
@@ -227,7 +222,6 @@ La liquidació del pressupost de 2023 es va aprovar el passat 15 de febrer de 20
 
 L’apartat 1. _d_ de l’article 32 del RD 424/2017 estableix que estaran subjectes a control permanent les actuacions previstes a les normes pressupostàries i reguladores de la gestió econòmica del sector públic local atribuïdes a l’òrgan interventor. 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 8 -->
 
@@ -263,7 +257,6 @@ La proposta anteriorment indicada s’informa de CONFORMITAT , no obstant, aques
 ||**CAPACITAT/N**|**ECESSITAT DE FINA**|**NÇAMENT DE LA COR**|**PORACIÓ LOCAL**|**-273.152,72**|
 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 9 -->
 
@@ -288,7 +281,6 @@ Finalment, en virtut de l’article 5.2. _b_ del RCIL i de l’article 28 de la 
 
 D’acord amb els esmentats articles 218.1 del TRLRHL i 15.6 del RCIL, d’aquest informe se n’haurà de donar compte al Ple en la mateixa sessió que es doni compte de la liquidació del pressupost. 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 10 -->
 
@@ -320,7 +312,6 @@ S’han emès 0 informes d’intervenció dels comptes justificatius dels pagame
 
 S’han emès 0 informes d’intervenció dels comptes justificatius dels pagaments a justificar, dels quals 0 són desfavorables. 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 11 -->
 
@@ -348,7 +339,6 @@ _A estos efectos, una vez publicados por el INE los datos de avance del PIB de 2
 
 <mark>Vist que en data 8 de febrer de 2024 s’ha publicat al BOE la</mark> _<mark>Resolución de 7 de febrero de 2024, de la Secretaría de Estado de Presupuestos y Gastos, por la que se</mark>_ 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 12 -->
 
@@ -378,7 +368,6 @@ Es proposa al ple de la corporació l’adopció dels següents **ACORDS:**
 
 **Primer.** Aprovar inicialment l’expedient de modificació de crèdits núm. 2/2024 en la modalitat de suplement de crèdit, finançat amb càrrec al romanent líquid de 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 13 -->
 
@@ -418,7 +407,6 @@ tresoreria resultant de la liquidació de l’exercici anterior i, d’acord amb
 
 **Segon.** Exposar aquest expedient al públic mitjançant anunci en el Butlletí Oficial de la Província de Girona per un termini de quinze dies hàbils, durant els quals els interessats el podran examinar i presentar reclamacions davant del Ple. L’expedient es considerarà definitivament aprovat si durant el termini esmentat no s’han presentat reclamacions; en cas contrari, el Ple disposarà d’un termini d’un mes per resoldre-les. 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 14 -->
 
@@ -428,4 +416,3 @@ L’alcalde aixeca la sessió, de la qual, com a secretària, estenc aquesta act
 
 Signat electrònicament, 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat

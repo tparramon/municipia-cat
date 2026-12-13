@@ -45,7 +45,6 @@ Marc Puig Bosch
 
 <!-- pàgina 2 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 ## **<mark>DECRET D’ALCALDIA 85/2026 De 7 d’agost de 2026</mark>** 
@@ -74,7 +73,6 @@ La finalitat d'aquesta regulació és exclusivament protegir un espai natural es
 
 <!-- pàgina 3 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 Per tant, la regulació de l'accés i el cobrament no constitueixen mesures arbitràries ni discrecionals, sinó que deriven directament de la normativa municipal vigent aprovada per aquest Ajuntament en exercici de les seves competències. 
@@ -103,7 +101,6 @@ En aquest sentit, els ingressos obtinguts es destinen al finançament de les act
 
 <!-- pàgina 4 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 Aquests serveis suposen una despesa econòmica molt significativa per a l'Ajuntament, despesa que difícilment podria assumir-se exclusivament amb recursos ordinaris municipals tenint en compte l'elevat nombre de visitants que rep aquest espai durant la temporada estival. 
@@ -132,7 +129,6 @@ Aquest personal actua, per tant, en l'exercici de funcions vinculades a la corre
 
 <!-- pàgina 5 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 Pel que fa a la presa d'imatges a què es refereix l'interessat, quan aquesta es produeix té exclusivament la finalitat de documentar possibles incompliments de la normativa municipal i facilitar, si escau, la tramitació dels corresponents expedients administratius. 
@@ -163,7 +159,6 @@ en els termes exposats
 
 <!-- pàgina 6 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **Segon.** Informar que la regulació de l'accés al Gorg del Molí dels Murris, així com l'aportació econòmica exigida als seus usuaris, es troben expressament regulades per l'Ordenança de convivència i civisme de les Planes d'Hostoles, essent d'obligat compliment per a totes les persones que accedeixen a aquest espai natural, independentment del punt d'accés utilitzat. 
@@ -180,7 +175,6 @@ Les Planes d'Hostoles, a la data de la signatura electrònica.
 
 <!-- pàgina 7 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 <!-- Start of picture text -->
@@ -215,7 +209,6 @@ A la vista de la documentació presentada i d’acord amb el costum local,
 
 <!-- pàgina 8 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **Tercer.-** Notificar el present acord a les persones interessades. **<mark>L'alcalde</mark>** 
@@ -224,7 +217,6 @@ DOCUMENT ANONIMITZAT
 
 <!-- pàgina 9 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 87/2026 De 25 d’agost de 2026</mark>** 
@@ -253,7 +245,6 @@ ANTECEDENTS
 
 <!-- pàgina 10 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **Tercer.** L'article 28 del mateix Acord regula la reducció de jornada amb reducció proporcional de les retribucions per raó de guarda legal. 
@@ -282,7 +273,6 @@ Marc Puig i Bosch
 
 <!-- pàgina 11 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 ||**DECRET D’ALCALDIA**<br>**88/2026**<br>**De 28 d’agost de 2026**<br>||
@@ -318,7 +308,6 @@ Pel que fa a l’actuació d’accessibilitat al camp de futbol, es considera co
 
 <!-- pàgina 12 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 Aquesta situació comporta la necessitat de mantenir una política de contenció i racionalització de la despesa, així com de prioritzar aquelles actuacions que, d’acord amb les necessitats actuals del municipi, es considerin més urgents i necessàries. 
@@ -352,7 +341,6 @@ En ús de les atribucions que em confereix la legislació vigent,
 
 <!-- pàgina 13 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 especialment, en la situació econòmica i financera de l’Ajuntament, que es troba subjecte a un Pla d’ajust, un Pla de sanejament i un Pla economicofinancer (PEF). Aquesta situació obliga l’Ajuntament a aplicar criteris de prudència, contenció i racionalització de la despesa, així com a prioritzar les actuacions que es considerin més urgents i necessàries, garantint alhora l’adequada prestació dels serveis públics municipals **.** 
@@ -367,7 +355,6 @@ especialment, en la situació econòmica i financera de l’Ajuntament, que es t
 
 <!-- pàgina 14 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **<mark>DECRET D’ALCALDIA 89/2026 De 28 d’agost de 2026</mark>** 
@@ -396,7 +383,6 @@ ANTECEDENTS DE FET
 
 <!-- pàgina 15 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **Tercer.** L’article 21.1.h) de la Llei 7/1985, de 2 d’abril, reguladora de les bases del règim local, atribueix a l’Alcaldia la direcció superior del personal de l’Ajuntament. 
@@ -425,7 +411,6 @@ Aquesta organització interna haurà de respectar, en tot cas, la jornada i les 
 
 <!-- pàgina 16 -->
 
-DOCUMENT ANONIMITZAT 
 
 
 **QUART.** La reducció de jornada i la concreció horària autoritzades tindran vigència durant el curs escolar 2026-2027, sens perjudici de les modificacions o causes d’extinció que legalment corresponguin. 

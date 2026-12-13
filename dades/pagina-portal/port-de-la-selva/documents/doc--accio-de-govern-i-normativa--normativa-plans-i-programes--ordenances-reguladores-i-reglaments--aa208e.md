@@ -89,7 +89,6 @@ Els llocs de venda dels mercats es podran destinar a la venda dels productes seg
 
 12. Minerals, bijuteria, complements de vestir 13. Altres productes no alimentaris 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 3 -->
 
@@ -126,7 +125,6 @@ Les sol·licituds d’autorització es presentaran dins del termini acordat per 
 
 L’autorització de venda tindrà les següents dades: 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 4 -->
 
@@ -166,7 +164,6 @@ La llista d’espera tindrà caràcter públic i podrà ésser consultada per to
 
 ### Article 13.- Cobertura de vacants. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 5 -->
 
@@ -203,7 +200,6 @@ No obstant si es tindrà en compte aquest fet, a l’hora de concedir-li nova ll
 
 Article 16.- Requisits per a l’exercici de la venda. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 6 -->
 
@@ -239,7 +235,6 @@ Per obtenir llicència de parada i mantenir-la en vigor s’hauran de reunir els
 
 - n) A més del titular també hauran d’aportar (fotografies, DNI), els altres membres de la unitat familiar o personal assalariat, que l’hagi d’auxiliar o eventualment substituir, en aquest cas, el titular aportarà la fotocòpia del llibre de família o del contracte que acrediti aquests vincles. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 7 -->
 
@@ -277,7 +272,6 @@ A partir de les nou del matí, els llocs de venda que no hagin estat coberts pel
 
 Article 21.- Devolució de les fitxes. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 8 -->
 
@@ -309,7 +303,6 @@ En aquests casos, l’exercici de l’activitat correspondrà obligatòriament: 
 
 ### Article 25.- Instal·lació. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 9 -->
 
@@ -344,7 +337,6 @@ Es prohibeix als venedors produir tota classe de sorolls i emetre qualsevol tipu
 
 S’exceptuen els venedors de discs i cassetes, als que es permet la reproducció sonora dels productes que tinguin a la venda, sempre que el volum, a criteri del vigilant municipal encarregat, no sigui molest o excessiu. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 10 -->
 
@@ -384,7 +376,6 @@ El no exercici de l’activitat comercial autoritzada durant quatre mercats cons
 
 ### <u>CAPÍTOL IX - NETEJA I HIGIENE.</u> 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 11 -->
 
@@ -420,7 +411,6 @@ A part de les establertes amb caràcter general, el Decret Legislatiu 1/93, de 9
 
    - b. Els traspassos i cessions no autoritzats o qualsevol altre tipus de cessió o de transferència de l’explotació de la parada amb infracció de l’establert en el present Reglament. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 12 -->
 
@@ -476,7 +466,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 
    - c. L’incompliment o la vulneració de qualsevol d’aquest Reglament quan no siguin considerades faltes greus o molt greus d’acord amb els apartats precedents. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 13 -->
 
@@ -516,7 +505,6 @@ Correspondrà als assentadors municipals:
 
 1. El control i el registre dels titulars d’autoritzacions i del personal venedor. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 14 -->
 
@@ -556,7 +544,6 @@ Les situacions personals existents fins a la data d’aprovació inicial d’aqu
 
 ### <u>DISPOSICIÓ FINAL</u> 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 15 -->
 
@@ -571,5 +558,4 @@ C) Aquest Reglament serà d'aplicació supletòria a qualsevol altre mercat ambu
 
 D) L’entrada en vigor d’aquest Reglament deixarà sense efecte l'anterior normativa municipal reguladora del mercat. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 

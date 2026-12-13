@@ -51,7 +51,6 @@ Exercici comptable: 2017
 
 <!-- pàgina 2 -->
 
-Pàgina: 2 Data: 29/03/2017 
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
@@ -92,7 +91,6 @@ Pàgina: 2 Data: 29/03/2017
 
 <!-- pàgina 3 -->
 
-Pàgina: 3 Data: 29/03/2017 
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 

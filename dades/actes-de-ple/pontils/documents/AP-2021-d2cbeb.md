@@ -72,8 +72,6 @@ Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Jane
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 3 -->
@@ -96,8 +94,6 @@ Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Jane
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 4 -->
@@ -123,8 +119,6 @@ S'aprova per unanimitat
 **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 5 -->
@@ -154,8 +148,6 @@ PRIMER. Aprovar el conveni de col·laboració entre el Departament d’Interior 
 SEGON. Facultar a la Sra Alcaldessa de l'Ajuntament de Pontils per signar aquest conveni i realitzar totes les tasques que es requereixin en relació a aquest conveni. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 6 -->
@@ -197,8 +189,6 @@ F9                                            366534,8                         4
 Segon. Comunicar aquest acord a les parts interessades. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 7 -->
@@ -230,8 +220,6 @@ _de la Constitución), no coincidente con la situación existente en el siglo pa
 _El precepto registral 206 se presenta poco conciliable con la igualdad proclamada en el artículo 14 de la Constitución,_ _<u>ya que puede representar un privilegio para la Iglesia Católica, en cuanto</u>_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 8 -->
@@ -249,8 +237,6 @@ Immediatament després d'aquesta sentència, la Llei 13/2015 va modificar, entre
 _L’article 206 s’ocupa de la immatriculació de les finques de les administracions públiques i les entitats de dret públic. És destacable la desaparició de la possibilitat que la legislació de 19441946 va atorgar a l’Església catòlica d’utilitzar el procediment especial que regulava aquell article. L’autorització perquè l’Església catòlica utilitzés aquell procediment s’ha de situar en un context socioeconòmic molt diferent de l’actual, influenciat encara pels efectes de les lleis desamortitzadores –a les quals el Reglament hipotecari dedica encara quatre articles– i la posterior recuperació per part de l’Església catòlica d’una part dels béns, en molts casos sense una titulació autèntica. Però la desaparició progressiva de les circumstàncies històriques a què va respondre la seva inclusió, així com el transcurs d’un temps suficient des de la reforma del Reglament hipotecari de 1998 que ja va permetre la inscripció dels temples destinats al culte catòlic, proscrita fins llavors, unida a la facilitat i normalitat actual, en una societat desenvolupada, amb una consciència exacta del valor dels immobles i de la seva inscripció en el Registre de la Propietat, que possibilita l’obtenció d’una titulació adequada per a la_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 9 -->
@@ -282,8 +268,6 @@ _El projecte ha estat informat per part del serveis tècnics municipals de confo
 Llei 9/2017, de 8 de novembre de contractes del Sector Públic. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 10 -->
@@ -321,8 +305,6 @@ S'aprova per unanimitat
 ##### **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 11 -->
@@ -352,8 +334,6 @@ S'aprova per unanimitat
 ##### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 12 -->
@@ -385,8 +365,6 @@ L’article 37 Reial decret 424/2017, de 28 d'abril, pel qual es regula el Règi
 Aquest informe resum serà tramès al Ple, mitjançant el President i a la Intervenció General de l’ Administració de l’estat durant el primer quatrimestre de l’any i contindrà els resultats més significatius derivats de les actuacions del control financer i la funció interventora realitzades durant l’exercici anterior. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 13 -->
@@ -422,8 +400,6 @@ S'aprova per unanimitat
 2. El pressupost modificat està anivellat, és a dir, els ingressos corrents un cop deduïdes les previsions d’ingressos de contribucions especials i quotes urbanístiques són superiors o iguals a les despeses corrents i a la despesa del capítol 9 una vegada deduïda la despesa finançada amb romanent de tresoreria per a despeses generals, d’ acord amb el quadre 2 de l’Annex. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 14 -->
@@ -457,8 +433,6 @@ La despesa computable serà la no financera,  exclosos els interessos del deute,
 En el quadre 3 de l’Annex 2 es pot observar el detall dels càlculs a fi de comprovar si es compleix amb l'objectiu de la regla de la despesa. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 15 -->
@@ -488,8 +462,6 @@ No obstant això, i d’acord amb la suspensió dels objectius d’estabilitat p
 3. L’article 177.4 del TRLRHL i l’article 36 del RD 500/1990, de 20 d’abril, estableixen que a l’ expedient s’hi especificarà la corresponent aplicació pressupostària així com el finançament 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 16 -->
@@ -515,8 +487,6 @@ corresponent, el qual podrà ser amb càrrec al romanent líquid de tresoreria, 
 12. L’article 21.1 del RD 1463/2007, de 2 novembre, pel qual s’aprova el Reglament de la Llei 18/2001, de 12 de desembre, d’Estabilitat pressupostària, no serà necessària l’elaboració d’un 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 17 -->
@@ -546,8 +516,6 @@ pla econòmic financer quan les modificacions de crèdit estiguin finançades am
 Contra la present resolució, per tractar-se d’un acte administratiu de tràmit no qualificat, no procedeix la interposició de cap tipus de recurs 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 18 -->
@@ -557,8 +525,6 @@ Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Jane
 Secretari Interventor Alcalde President Sílvia Pomés Roset Sara Janer Ferrando 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 19 -->
@@ -589,8 +555,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 20 -->
@@ -614,8 +578,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 21 -->
@@ -639,8 +601,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 22 -->
@@ -676,8 +636,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 23 -->
@@ -703,8 +661,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 24 -->
@@ -740,8 +696,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 6 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 25 -->
@@ -773,8 +727,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 7 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 26 -->
@@ -814,8 +766,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 8 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 27 -->
@@ -841,8 +791,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 28 -->
@@ -882,8 +830,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 10 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 29 -->
@@ -900,8 +846,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 30 -->
@@ -939,8 +883,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 12 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 31 -->
@@ -986,8 +928,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 32 -->
@@ -1036,8 +976,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 14 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 33 -->
@@ -1090,8 +1028,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 15 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 34 -->
@@ -1145,8 +1081,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 16 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 35 -->
@@ -1201,8 +1135,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 17 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 36 -->
@@ -1242,8 +1174,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 18 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 37 -->
@@ -1281,8 +1211,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 38 -->
@@ -1294,8 +1222,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 20 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 39 -->
@@ -1353,8 +1279,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 21 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 40 -->
@@ -1396,8 +1320,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 22 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 41 -->
@@ -1425,18 +1347,14 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 23 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 42 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 43 -->
@@ -1500,18 +1418,14 @@ Annex 1 del punt 9
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 44 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 45 -->
@@ -1587,8 +1501,6 @@ El finançament de la despesa serà el següent:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 46 -->
@@ -1610,8 +1522,6 @@ El finançament de la despesa serà el següent:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 47 -->
@@ -1694,8 +1604,6 @@ Annex 3 del punt 9
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 48 -->
@@ -1716,8 +1624,6 @@ Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Jane
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 49 -->
@@ -1762,8 +1668,6 @@ Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Jane
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```
 
 <!-- pàgina 50 -->
@@ -1780,6 +1684,4 @@ Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Jane
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sílvia Pomés Roset - DNI ** (SIG) el dia 07/06/2021 a les 12:07:36 i Sara Janer Ferrando - DNI ** (SIG) el dia 07/06/2021 a les 12:44:22
 ```

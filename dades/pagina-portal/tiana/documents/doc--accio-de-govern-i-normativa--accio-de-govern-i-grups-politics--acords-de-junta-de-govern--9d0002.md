@@ -54,7 +54,6 @@ JGL291221
 
 <!-- pàgina 2 -->
 
-JGL291221 
 
 # **EMMAGATZEMATGE SALA ALBENIZ.** 
 
@@ -79,7 +78,6 @@ JGL291221
 
 <!-- pàgina 3 -->
 
-JGL291221 
 
 
 <mark>- Autoritzar i disposar a càrrec de l’aplicació pressupostària 3380-22609 “Cicle Festiu/ Festivals Artístics", una despesa de 1.285,62 euros, (IVA inclòs) a KLOUSNER S.L amb CIF B64145550, pel servei d'atenció al públic al Parc de Nadal.(Exp.3383/21).</mark> 
@@ -96,7 +94,6 @@ JGL291221
 
 <!-- pàgina 4 -->
 
-JGL291221 
 
 # **<mark>3.- LLICÈNCIES D’OBRES</mark>** 
 
@@ -125,7 +122,6 @@ JGL291221
 
 <!-- pàgina 5 -->
 
-JGL291221 
 
 <mark>bonificació).</mark> 
 
@@ -153,7 +149,6 @@ JGL291221
 
 <!-- pàgina 6 -->
 
-JGL291221 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 6.367,21 euros, s’aprova la següent liquidació:</mark> 
 
@@ -181,7 +176,6 @@ JGL291221
 
 <!-- pàgina 7 -->
 
-JGL291221 
 
 <mark>- Segons la modificació del Decret 89/2010, article 11.</mark> 
 
@@ -210,7 +204,6 @@ JGL291221
 
 <!-- pàgina 8 -->
 
-JGL291221 
 
 
 <mark>1.- Aprovar, a l’emparament de l’establert a l’article 118 de la Llei 9/2017 de Contractes del Sector Públic,  el contracte menor per al subministrament de dos MUPIS New Evolutions a dues cares per a ús compartit entre l'ACIST i l'Ajuntament, inclosos al Pla de Dinamització d’acord amb l’oferta presentada i l’informe   que consta a l’expedient.</mark> 
@@ -234,7 +227,6 @@ JGL291221
 
 <!-- pàgina 9 -->
 
-JGL291221 
 
 <mark>Exp. 3385/21</mark> 
 
@@ -260,7 +252,6 @@ JGL291221
 
 <!-- pàgina 10 -->
 
-JGL291221 
 
 <mark>professionals".</mark> 
 
@@ -286,7 +277,6 @@ JGL291221
 
 <!-- pàgina 11 -->
 
-JGL291221 
 
 <mark>Autoritzar a xxx en representació de xxx., de conformitat amb l’informe emès per la Policia Local i els Serveis Tècnics Municipals, la baixa d’un gual permanent a l'Av. Isaac Albéniz, xxx, amb subjecció a les condicions indicades en l’esmentat informe que s’adjuntarà a la notificació del present acord.</mark> 
 
@@ -315,7 +305,6 @@ JGL291221
 
 <!-- pàgina 12 -->
 
-JGL291221 
 
 # **<mark>11.- PARCEL·LACIÓ AVDA. CREU DE TERME</mark>** 
 
@@ -367,7 +356,6 @@ JGL291221
 
 <!-- pàgina 14 -->
 
-JGL291221 
 
 <mark>con cincuenta y cinco decímetros cuadrados (68,55m²). Edificada sobre una porción de terreno de superficie novecientos treinta y nueve metros cuadrados (939m²) de los cuales la edificación ocupa una superficie de doscientos treinta y tres</mark> 
 
@@ -425,7 +413,6 @@ Atès que per acord de la Junta de Govern Local de data 19 de maig de 2021 es va
 
 <!-- pàgina 16 -->
 
-JGL291221 
 
 establert a l’article 126. 2 del Text refós de les disposicions legals vigents en matèria de règim local, aprovat per RD Legislatiu 781/1986, de 18 d’abril. 
 
@@ -441,7 +428,6 @@ En virtut de tot això, s’acorda:
 
 <!-- pàgina 17 -->
 
-JGL291221 
 
 Tiana per a l’any 2021, que conté les places vacants susceptibles de ser cobertes següents: 
 
@@ -491,7 +477,6 @@ II.- TAXA ADDICIONAL DE CONSOLIDACIÓ I ESTABILITZACIÓ (Places ocupades ininter
 
 <!-- pàgina 19 -->
 
-JGL291221 
 
 
 <!-- Start of picture text -->
@@ -521,7 +506,6 @@ JGL291221
 
 <!-- pàgina 20 -->
 
-JGL291221 
 
 <mark>1.- Aprovar, a l’emparament de l’establert a l’article 118 de la Llei 9/2017 de Contractes del Sector Públic,  el contracte menor per al subministrament d’un contenidor d’emmagatzematge a instal·lar a la Sala Albeniz, per ser utilitzat per les entitats de teatre amateur, usuàries de la Sala, d’acord amb l’oferta presentada i l’informe   que consta a l’expedient.</mark> 
 

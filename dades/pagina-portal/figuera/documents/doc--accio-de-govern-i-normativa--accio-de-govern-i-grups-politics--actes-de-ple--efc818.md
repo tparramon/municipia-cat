@@ -86,8 +86,6 @@ De conformitat amb el que disposa l'article 15 de la LPAP, l'article 206 del TRL
 Segons disposa l’article 9.2 de la LCSP els contractes de donació queden exclosos de l’ aplicació de la referida Llei i tenen la consideració de contractes privats, de conformitat amb el que estableix l’article 26.2 LCSP; la seva preparació i adjudicació, en defecte de normes 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/01/2026 a les 13:33:06
 ```
 
 <!-- pàgina 3 -->
@@ -121,8 +119,6 @@ Per tant, per renunciar a una donació l’òrgan competent és el Ple, requerin
 De conformitat amb l'article del 222.2 del TRLMRLC, l'acceptació d'aquesta donació és un acte que s'ha de considerar per l'actualització de l'Inventari de Béns i Drets, el qual s'ha de rectificar anualment i comprovar-se amb la renovació de la corporació mitjançant acord de Ple, segons l'article 102 i següents del RPEL. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/01/2026 a les 13:33:06
 ```
 
 <!-- pàgina 4 -->
@@ -144,7 +140,5 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/01/2026 a les 13:33:06
 ```
 

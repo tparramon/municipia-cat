@@ -83,9 +83,6 @@ PRECS I PREGUNTES
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Desenvolupament de la sessió:
 1. PROPOSTA D'APROVACIÓ DE LES ACTES DE LES SESSIONS ANTERIORS
@@ -130,9 +127,6 @@ Administracions Públiques.
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 6. PROPOSTA D'APROVACIÓ INICIAL DE L'EXPEDIENT DEL PRESSUPOST DE
 L'EXERCICI 2016, DE LA PLANTILLA DE PERSONAL, Il DE LES BASES
@@ -190,9 +184,6 @@ corporacions locals, 3a edició. IGAE (12/03/2013).
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Reglament núm.549/2013, del Parlament Europeu i del Consell, de 21 de maig (DOCE.26-
 06-2013), que aprova el SEC 2010.
@@ -246,9 +237,6 @@ Se sotmet a votació i és aprovat per majoria absoluta, amb 3 vots a favor i un
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 7. PROPOSTA D'APROVACIÓ DEL CONVENI DE SUBSCRIPCIÓ ANUAL AL PUNT
 AVUI

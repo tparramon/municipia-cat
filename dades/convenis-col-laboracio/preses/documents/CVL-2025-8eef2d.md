@@ -79,8 +79,6 @@ Pàgina 1 de 6
 
 <!-- pàgina 2 -->
 
-IN Generalitat
-ULL de Catalunya
 
 hr
 
@@ -135,7 +133,6 @@ Generalitat —s Mossos d'Esquadra, consistent en la instal-lació i utilitzaci�
 sistema de videovigilància policial amb la finalitat de garantir la seguretat pública
 en aquest municipi.
 
-CODI SEGUR DE VERIFICACIÓ
 
 IDoc original signat per- Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al
 
@@ -144,12 +141,9 @@ Abert Danés Casalprim vveb csv.gencat. cat fins al 24/01/2029
 9/05/2025, Lo. La a Ll Ros Data creació còpia:
 Tones Camión Bemal Original electrònic / Còpia electrònica autèntica 24/01/2026 11:29:27
 
-Pàgina 2 de 6
 
 <!-- pàgina 3 -->
 
-IN Generalitat
-ULL de Catalunya
 
 a —p
 Generalitat de Catalunya ts
@@ -203,13 +197,9 @@ Abert Danés Casalprim vveb csv.gencat. cat fins al 24/01/2029
 9105/2025, .. o. Lo. Lo. LE Data creació còpia:
 Tones Camión Bemal Original electrònic / Còpia electrònica autèntica 24/01/2026 1 19897
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 3 de 6
 
 <!-- pàgina 4 -->
 
-IN Generalitat
-ULL de Catalunya
 
 a —p
 Generalitat de Catalunya ts
@@ -265,16 +255,12 @@ GENERALITAT DE CATALUNYA
 IDoc original signat per- Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al
 Abert Danés Casalprim vveb csv.gencat. cat fins al 24/01/2029
 9105/2025, .. o. Lo. Lo. LE Data creació còpia:
-Tones Camión Bemal Original electrònic / Còpia electrònica autèntica 24/01/2026 1 19897
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 4 de 6
 
 <!-- pàgina 5 -->
 
 MI Generalitat
 
-ULL de Catalunya
 
 hr
 
@@ -333,15 +319,10 @@ més, amb l'acord previ per escrit de les parts.
 IDoc original signat per- Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al
 Abert Danés Casalprim vveb csv.gencat. cat fins al 24/01/2029
 9105/2025, .. o. Lo. Lo. LE Data creació còpia:
-Tones Camión Bemal Original electrònic / Còpia electrònica autèntica 24/01/2026 1 19897
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 5 de 6
 
 <!-- pàgina 6 -->
 
-IN Generalitat
-ULL de Catalunya
 
 GENERALITAT DE CATALUNYA
 
@@ -397,7 +378,4 @@ Tomàs Carrión Bernal Albert Danés i Casalprim
 Doc original signat per Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al
 Abert Danés Casalprim vveb csv.gencat. cat fins al 24/01/2029
 9/05/2025, o. Lo. o. o. ou Data creació còpia:
-Tones Camión Bemal Original electrònic / Còpia electrònica autèntica 24/01/2026 1 19897
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 6 de 6

@@ -80,11 +80,8 @@ Sotmesa l’acta del dia  24 de setembre de 2020 a votació, s’aprova per 5 vo
 
 <!-- pàgina 2 -->
 
-ÒRGAN 
 
-REFERÈNCIA 9999-000130-2020 
 
-DOCUMENT ACTA_PLE 
 
 AJUNTAMENT 
 
@@ -149,11 +146,8 @@ L’alcaldessa explica el tema de l’aportació a l’escola de Verges, que ja 
 
 <!-- pàgina 3 -->
 
-ÒRGAN 
 
-REFERÈNCIA 9999-000130-2020 
 
-DOCUMENT ACTA_PLE 
 
 AJUNTAMENT 
 
@@ -216,11 +210,8 @@ En l’exercici de les atribucions que em confereixen les bases d’execució de
 
 <!-- pàgina 4 -->
 
-ÒRGAN 
 
-REFERÈNCIA 9999-000130-2020 
 
-DOCUMENT ACTA_PLE 
 
 AJUNTAMENT 
 
@@ -263,11 +254,8 @@ No obstant això, el Ple, amb superior criteri acordarà allò que cregui més c
 
 <!-- pàgina 5 -->
 
-ÒRGAN 
 
-REFERÈNCIA 9999-000130-2020 
 
-DOCUMENT ACTA_PLE 
 
 AJUNTAMENT 
 

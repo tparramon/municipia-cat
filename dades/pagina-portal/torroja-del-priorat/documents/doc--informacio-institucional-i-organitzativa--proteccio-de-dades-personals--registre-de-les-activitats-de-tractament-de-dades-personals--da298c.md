@@ -30,7 +30,6 @@ Registre d’Activitats de Tractament
 
 <!-- pàgina 2 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 
 
@@ -102,7 +101,6 @@ Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 19/02/2025 
 
-Edició: 3 <u>Versió: 28</u> 
 
 #### **<mark>Parts intervinents</mark>** 
 
@@ -116,7 +114,6 @@ Telèfon: 977-29-66-99
 
 <!-- pàgina 5 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -182,7 +179,6 @@ No es preveuen
 
 <!-- pàgina 6 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 19/02/2025 
 
@@ -210,7 +206,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 7 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -284,7 +279,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 9 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -360,7 +354,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 11 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 
 
@@ -420,7 +413,6 @@ No es preveuen
 
 <!-- pàgina 12 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 19/02/2025 
 
@@ -448,7 +440,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 13 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -530,7 +521,6 @@ Registre de dades dels càrrecs electes, nomenaments, delegacions, renúncies, c
 
 <!-- pàgina 14 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -570,7 +560,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 15 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -634,7 +623,6 @@ No es preveuen
 
 <!-- pàgina 16 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 19/02/2025 
 
@@ -652,7 +640,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 17 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -718,7 +705,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 18 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -748,7 +734,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 19 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -810,7 +795,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 20 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 19/02/2025 
 
@@ -838,7 +822,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 21 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 19/02/2025 
 
@@ -970,7 +953,6 @@ eCodi TAAD 098 Adquisició de béns per prescripció: Resolució: conservació p
 
 <!-- pàgina 23 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -988,7 +970,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 24 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -1046,7 +1027,6 @@ g) Certificat o títol escolar o acadèmic que es posseeixi.
 
 <!-- pàgina 25 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -1102,7 +1082,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 27 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -1178,7 +1157,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 29 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 
 
@@ -1262,7 +1240,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 31 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -1330,7 +1307,6 @@ Sindicatura de comptes. Portal transparència d’acord amb el que preveu la Lle
 
 <!-- pàgina 32 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -1378,7 +1354,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 34 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -1454,7 +1429,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 36 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -1534,7 +1508,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 38 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -1610,7 +1583,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 40 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 
 
@@ -1672,7 +1644,6 @@ No es preveuen
 
 <!-- pàgina 41 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 19/02/2025 
 
@@ -1700,7 +1671,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 42 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -1764,7 +1734,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 43 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -1796,7 +1765,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 44 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -1929,7 +1897,6 @@ control de la disponibilitat i integritat de les dades.
 
 <!-- pàgina 46 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -1999,7 +1966,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 47 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -2029,7 +1995,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 48 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -2097,7 +2062,6 @@ Dades tractades:
 
 <!-- pàgina 49 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -2135,7 +2099,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 50 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 
 
@@ -2203,7 +2166,6 @@ Dades tractades:
 
 <!-- pàgina 51 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -2267,7 +2229,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 <!-- pàgina 52 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -2289,7 +2250,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 53 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 19/02/2025 
 
@@ -2355,7 +2315,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 54 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -2387,7 +2346,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 55 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -2449,7 +2407,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 56 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -2475,7 +2432,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 57 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 
 
@@ -2537,7 +2493,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 58 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -2563,7 +2518,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 59 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -2645,7 +2599,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 61 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -2735,7 +2688,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 63 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -2815,7 +2767,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 65 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -2889,7 +2840,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 67 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 19/02/2025 
 
@@ -2955,7 +2905,6 @@ No es preveuen
 
 <!-- pàgina 68 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 19/02/2025 
 
@@ -2973,7 +2922,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 69 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -3041,7 +2989,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 <!-- pàgina 70 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 19/02/2025 
 
@@ -3053,7 +3000,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 71 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 
 
@@ -3115,7 +3061,6 @@ No es preveuen
 
 <!-- pàgina 72 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 19/02/2025 
 
@@ -3145,7 +3090,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 73 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -3207,7 +3151,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 74 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -3249,7 +3192,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 75 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -3335,7 +3277,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 77 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -3436,7 +3377,6 @@ control de la disponibilitat i integritat de les dades.
 
 <!-- pàgina 79 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -3498,7 +3438,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 80 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -3542,7 +3481,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 81 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -3606,7 +3544,6 @@ No es preveuen
 
 <!-- pàgina 82 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 
 
@@ -3652,7 +3589,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 83 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -3726,7 +3662,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 84 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -3768,7 +3703,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 85 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -3836,7 +3770,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 <!-- pàgina 86 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 19/02/2025 
 
@@ -3848,7 +3781,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 87 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -3948,7 +3880,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 89 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 19/02/2025 
 
@@ -4012,7 +3943,6 @@ No es preveuen
 
 <!-- pàgina 90 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat Registre d’Activitats de Tractament 
 
@@ -4066,7 +3996,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 91 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -4132,7 +4061,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 92 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -4160,7 +4088,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 93 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -4238,7 +4165,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 95 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -4324,7 +4250,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 97 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -4388,7 +4313,6 @@ No es comunicaran les dades, tret que hi hagi una obligació legal.
 
 <!-- pàgina 98 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -4418,7 +4342,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 99 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 
@@ -4486,7 +4409,6 @@ Així mateix, hi ha establert un procés de verificació, avaluació i revisió 
 
 <!-- pàgina 101 -->
 
-Edició: 3 <u>Versió: 28</u> 
 
 Ajuntament de Torroja del Priorat 
 

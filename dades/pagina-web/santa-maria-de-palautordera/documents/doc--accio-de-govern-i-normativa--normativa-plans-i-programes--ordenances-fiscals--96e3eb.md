@@ -124,7 +124,6 @@ Les aportacions dels residus paper, cartró, vidre, envasos i roba, donat que ja
 
 3 
 
-O.F.  10
 
 <!-- pàgina 4 -->
 
@@ -152,7 +151,6 @@ b) En els casos de cessament en la prestació del servei, la quota es prorrateja
 
 4 
 
-O.F.  10
 
 <!-- pàgina 5 -->
 
@@ -186,7 +184,6 @@ b) Recollida, transport i tractament i de residus domèstics generats per les in
 
 5 
 
-O.F.  10
 
 <!-- pàgina 6 -->
 
@@ -220,7 +217,6 @@ Abans de l’1 de març, també caldrà presentar un certificat del gestor de re
 
 6 
 
-O.F.  10
 
 <!-- pàgina 7 -->
 
@@ -262,7 +258,6 @@ O.F.  10
 
 7 
 
-O.F.  10
 
 <!-- pàgina 8 -->
 
@@ -301,7 +296,6 @@ Per tal de gaudir d’aquesta reducció de tarifa, els interessats l’hauran de
 
 8 
 
-O.F.  10
 
 <!-- pàgina 9 -->
 
@@ -333,7 +327,6 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a le
 
 9 
 
-O.F.  10
 
 <!-- pàgina 10 -->
 
@@ -355,5 +348,4 @@ El secretari, Vist i Plau, L’alcalde, Jose Jiménez Muñoz Jordi Xena i Ibàñ
 
 10 
 
-O.F.  10
 

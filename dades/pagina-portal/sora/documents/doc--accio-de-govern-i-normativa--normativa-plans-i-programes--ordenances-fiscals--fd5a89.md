@@ -71,7 +71,6 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE SORA 
 
 
 municipal tot adjuntant el nou pressupost o el reformat i, si s'escau, plànols i memòries de la modificació o ampliació. 
@@ -96,7 +95,6 @@ municipal tot adjuntant el nou pressupost o el reformat i, si s'escau, plànols 
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE SORA 
 
 
 **6.** Totes les liquidacions que es practiquin es notificaran també al subjecte passiu que substitueix el contribuent per al seu ingrés directe en les arques municipals utilitzant els mitjans de pagament i els terminis que assenyala el Reglament General de Recaptació. 
@@ -128,7 +126,6 @@ Elements necessaris per la determinació de l’obligació tributària de la Tax
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE SORA 
 
 
 |establiments, i també les operacions<br>que tinguin per objecte constituir més<br>elements susceptibles d'aprofitament<br>independent dels que s'hagin fet<br>constar en una declaració d'obra nova<br>precedent|serà inferior a la que resulti de<br>l’aplicació<br>dels<br>mòduls<br>i<br>coeficients de la instrucció de<br>comprovació de valors de béns<br>immobles de l’Agencia Tributària<br>de<br>Catalunya<br>publicades<br>anualment.||||
@@ -144,7 +141,6 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE SORA 
 
 
 |Per tràmit d'autorització,||||
@@ -183,7 +179,6 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE SORA 
 
 
 |**INFORMES I CERTIFICATS**||
@@ -216,7 +211,6 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE SORA 
 
 
 **2.** En cas que el sol·licitant hagi formulat desistiment abans de la concessió de la llicència, les quotes que s'hauran de liquidar seran el 50 per cent de les que s'assenyalen en el número anterior, sempre que l'activitat municipal s'hagués iniciat efectivament. 

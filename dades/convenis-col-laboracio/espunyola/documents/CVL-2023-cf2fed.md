@@ -80,10 +80,7 @@ Pàgina 1 de 23
 
 <!-- pàgina 2 -->
 
-MI Generalitat
-XL de Catalunya
 
-GENERALITAT DE CATALUNYA
 
 h Generalitat de Catalunya
 4 Departament d'Interior Ajuntament de L'Espunyola
@@ -138,15 +135,10 @@ z Doc original signat per Document electrònic garantit amb signatura electròni
 lu) (ua) Albert Altarriba Romagosa vveb csv.gencat.cat fins al 14/03/2026
 nn pel J09/03/2023, o. o. o. o. o. Data creació còpia:
 de Tamara gar cia De la Calle Original electrònic / Còpia electrònica autèntica 14/03/2023 09:02:01
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 2 de 23
 
 <!-- pàgina 3 -->
 
-MI Generalitat
-XL de Catalunya
 
-GENERALITAT DE CATALUNYA
 
 I i Generalitat de Catalunya
 4 Departament d'Interior Ajuntament de L'Espunyola
@@ -204,14 +196,10 @@ ci Ll a a La Ros Data creació còpia:
 de TT ha ul Tamara garcia De la Calle Original electrònic / Còpia electrònica autèntica 14/03/2023 0900-01
 I CODI SEGUR DE VERIFICACIÓ
 -
-Pàgina 3 de 23
 
 <!-- pàgina 4 -->
 
-MI Generalitat
-XL de Catalunya
 
-GENERALITAT DE CATALUNYA
 
 I) Generalitat de Catalunya
 4 Departament d'Interior Ajuntament de L'Espunyola
@@ -267,16 +255,11 @@ ju) Deep i a aberta Atamba Romagosa vveb csv.gencat. cat fins al 14/03/2026
 : ei LL o. - o. an Data creació còpia:
 de TT) Tamara garcia De la Calle Original electrònic / Còpia electrònica autèntica 14/03/2023 0900-01
 
-CODI SEGUR DE VERIFICACIÓ
 
-Pàgina 4 de 23
 
 <!-- pàgina 5 -->
 
-MI Generalitat
-XL de Catalunya
 
-GENERALITAT DE CATALUNYA
 
 h Generalitat de Catalunya
 4 Departament d'Interior Ajuntament de L'Espunyola
@@ -341,15 +324,10 @@ Albert Altarriba Romagosa vveb csv.gencat. cat fins al 14/03/2026
 ene De la Calle iii ei Ri Ri ue Data creació còpia:
 4003/2025 Original electrònic / Còpia electrònica autèntica 14/03/2023 09:02:01
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 5 de 23
 
 <!-- pàgina 6 -->
 
-MI Generalitat
-XL de Catalunya
 
-GENERALITAT DE CATALUNYA
 
 h Generalitat de Catalunya
 4 Departament d'Interior Ajuntament de L'Espunyola
@@ -400,7 +378,6 @@ dos terminals cedits per aquest conveni, i a contractar-ne el manteniment, amb
 les mateixes condicions d'homologació i compatibilitat tecnològica amb la xarxa
 exigides a les contractacions de terminals i accessoris del Departament
 
-CODI SEGUR DE VERIFICACIÓ
 
 d'Interior.
 
@@ -417,14 +394,11 @@ ju) i qui C1) Albert Atamba Romagosa vreb csv.gencat.cat fins al 14/03/2026
 de IT un Tamara gar cia De la Calle Original electrònic / Còpia electrònica autèntica 14/03/2023 0900-01
 -
 
-Pàgina 6 de 23
 
 <!-- pàgina 7 -->
 
-MI Generalitat
 H de Catalunya
 
-GENERALITAT DE CATALUNYA
 
 IN Generalitat de Catalunya
 h Departament d'Interior Ajuntament de L'Espunyola
@@ -480,16 +454,11 @@ lu) (u) Albert Altarriba Romagosa vveb csv.gencat cat fins al 14/03/2026
 Ll 09/03/2023, LA rAnia:
 — a ol ol . o. . Data creació còpia:
 J Namaragarcia De la Calle Original electrònic / Còpia electrònica autèntica 14/03/2023 09:02:01
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 7 de 23
 LE
 
 <!-- pàgina 8 -->
 
-MI Generalitat
-XL de Catalunya
 
-GENERALITAT DE CATALUNYA
 
 h Generalitat de Catalunya
 4 Departament d'Interior Ajuntament de L'Espunyola
@@ -548,16 +517,11 @@ ju) ns a Albert Atamba Romagosa vreb csv.gencat.cat fins al 14/03/2026
 ' - LL a o. o. os Data creació còpia:
 de TT) Tamara gar cia De la Calle Original electrònic / Còpia electrònica autèntica 14/03/2023 0900-01
 
-CODI SEGUR DE VERIFICACIÓ
 
-Pàgina 8 de 23
 
 <!-- pàgina 9 -->
 
-MI Generalitat
-XL de Catalunya
 
-GENERALITAT DE CATALUNYA
 
 IR Generalitat de Catalunya
 h Departament d'Interior Ajuntament de L'Espunyola
@@ -589,5 +553,3 @@ Document electrònic garantit amb Signatura electrònica. Podeu verificar la sev
 vveb cCsv gencat cat fins al 14/03/2026
 Original electrònic / Còpia electrònica autèntica (4103/9023 09:02:01
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 9 de 23

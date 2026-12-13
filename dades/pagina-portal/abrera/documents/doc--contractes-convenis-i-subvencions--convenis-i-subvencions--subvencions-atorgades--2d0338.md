@@ -131,10 +131,7 @@ Número: 2023-0817 Data: 19/04/2023
 
 CERTIFICADO
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 2 de 6
 
-Codi Validació: 9DX3XZCQFDJJSFFVVVVRSSC93JR
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
 P.
 
@@ -184,12 +181,8 @@ Número: 2023-0817 Data: 19/04/2023
 
 CERTIFICADO
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 3 de 6
 
-Codi Validació: 9DX3XZCQFDJJSFFVVVVRSSC93JR
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
-P.
 
 <!-- pàgina 4 -->
 
@@ -244,12 +237,8 @@ Número: 2023-0817 Data: 19/04/2023
 
 CERTIFICADO
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 4 de 6
 
-Codi Validació: 9DX3XZCQFDJJSFFVVVVRSSC93JR
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
-P.
 
 <!-- pàgina 5 -->
 
@@ -307,12 +296,8 @@ Número: 2023-0817 Data: 19/04/2023
 
 CERTIFICADO
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 5 de 6
 
-Codi Validació: 9DX3XZCQFDJJSFFVVVVRSSC93JR
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
-P.
 
 <!-- pàgina 6 -->
 
@@ -351,10 +336,6 @@ Número: 2023-0817 Data: 19/04/2023
 
 CERTIFICADO
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 6 de 6
 
-Codi Validació: 9DX3XZCQFDJJSFFVVVVRSSC93JR
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
-P.
 

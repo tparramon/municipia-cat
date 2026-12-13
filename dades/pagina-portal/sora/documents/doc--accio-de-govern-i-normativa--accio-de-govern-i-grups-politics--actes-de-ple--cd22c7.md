@@ -71,7 +71,6 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA_ACTA PLE EXTRAORDINARI 27 NOVEMBRE_19122025_19122025** 
 
@@ -128,13 +127,11 @@ AJUNTAMENT DE SORA
 
 13. Aprovació inicial de la Memòria de Modificació Puntual de les normes de Planejament urbanístic envers la Clau 5 del Polígon del Serradet per iniciativa privada. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 3
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA_ACTA PLE EXTRAORDINARI 27 NOVEMBRE_19122025_19122025** 
 
@@ -157,13 +154,11 @@ AJUNTAMENT DE SORA
 
 - **F. TORN OBERT DE PARAULES, PRECS I PREGUNTES** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 4
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA_ACTA PLE EXTRAORDINARI 27 NOVEMBRE_19122025_19122025** 
 
@@ -214,13 +209,11 @@ AJUNTAMENT DE SORA
 
 ### **MARC LEGAL APLICABLE** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 5
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA_ACTA PLE EXTRAORDINARI 27 NOVEMBRE_19122025_19122025** 
 
@@ -273,13 +266,11 @@ El document ha estat signat per :
 
 - p) El Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 6
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA_ACTA PLE EXTRAORDINARI 27 NOVEMBRE_19122025_19122025** 
 
@@ -322,13 +313,11 @@ El document ha estat signat per :
 
 **SEGON.- PUBLICAR** l’Anunci de Licitació al Perfil del Contractant de l’Ajuntament de Sora i al Tauler d’Anuncis de l’Ajuntament de Sora. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 7
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA_ACTA PLE EXTRAORDINARI 27 NOVEMBRE_19122025_19122025** 
 
@@ -383,13 +372,11 @@ S’ha donat compte dels assumptes d’actualitat d’Alcaldia.
 
 **S’ha donat compte al Ple.** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 8
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA_ACTA PLE EXTRAORDINARI 27 NOVEMBRE_19122025_19122025** 
 
@@ -446,13 +433,11 @@ Codi per a validació: **AYCFM-57L6V-ZKED5 Pàgina 9 de 14**
 
 **S’ha donat compte al Ple.** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 9
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA_ACTA PLE EXTRAORDINARI 27 NOVEMBRE_19122025_19122025** 
 
@@ -507,13 +492,11 @@ El document ha estat signat per :
 
 ### **FONAMENTS DE DRET** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 10
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA_ACTA PLE EXTRAORDINARI 27 NOVEMBRE_19122025_19122025** 
 
@@ -552,13 +535,11 @@ Per tot allò exposat, en ús de les facultats conferides legalment, proposo al 
 
 **TERCER.- PRENDRE CONEIXEMENT** que el conveni estableix una vigència de quatre 4 anys, prorrogable de mutu acord fins a quatre 4 anys addicionals, en els 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 11
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA_ACTA PLE EXTRAORDINARI 27 NOVEMBRE_19122025_19122025** 
 
@@ -605,13 +586,11 @@ termes previstos al propi conveni i a la normativa aplicable.
 
 **SEGON.- SOTMETRE** l’expedient al procediment establert a l’article 49 de la Llei 7/1985, de 2 d’abril, reguladora de les bases del règim local, i a l’article 178 del 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 12
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA_ACTA PLE EXTRAORDINARI 27 NOVEMBRE_19122025_19122025** 
 
@@ -658,13 +637,11 @@ Durant aquest termini, l’expedient i el text íntegre de l’ordenança es pod
 
 **SEGON.- APROVAR** inicialment la Modificació puntual de les NNSS en els termes del document tècnic presentat pel promotor i de conformitat amb els informes incorporats a l’expedient. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 13
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA_ACTA PLE EXTRAORDINARI 27 NOVEMBRE_19122025_19122025** 
 
@@ -709,7 +686,6 @@ Ho certifico i en dono fe, el Secretari-Interventor, Arnau Bonell i López Visti
 
 Sora, a la data i hora que resten enregistrades a la diligència de signatura electrònica del document. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@sora.cat 
 
 14
 

@@ -44,10 +44,8 @@ Inicialment aquest servei va ser delegat pels ajuntaments de la comarca al Conso
 
 <!-- pàgina 2 -->
 
-Consell Comarcal del Pallars Jussà 
 
 
-Ajuntament de Senterada 
 
 El Consell Comarcal i els ajuntaments de la comarca van signar el dia 16 de febrer de 2017 el primer conveni de col·laboració per la prestació del servei, amb un termini de 4 anys. 
 
@@ -74,7 +72,6 @@ D’altra banda, l’article 11 de la Llei 40/2015, d’1 d’octubre, de règim
 # Consell Comarcal del Pallars Jussà 
 
 
-Ajuntament de Senterada 
 
 encarregada a altres òrgans, organismes o entitats públiques de la mateixa administració o d’una altra de diferent, per raons d’eficàcia o quan no es tinguin els mitjans tècnics idonis per dur-la a terme. Així mateix preveuen que si l’òrgan organisme o entitat pública que rep l’encàrrec no pertany a la mateixa administració que el fa, l’encàrrec s’ha de formalitzar mitjançant un conveni, entre les dues administracions. 
 
@@ -106,10 +103,8 @@ L’objecte del conveni és formalitzar l’encàrrec de gestió per part de l�
 
 <!-- pàgina 4 -->
 
-Consell Comarcal del Pallars Jussà 
 
 
-Ajuntament de Senterada 
 
 - tractament de les restes vegetals, procedents de la poda,  a la planta de compostatge 
 
@@ -157,10 +152,8 @@ Les dues parts compleixen les obligacions establertes per la legislació vigent 
 
 <!-- pàgina 5 -->
 
-Consell Comarcal del Pallars Jussà 
 
 
-Ajuntament de Senterada 
 
 ## **QUART.- Termini** 
 

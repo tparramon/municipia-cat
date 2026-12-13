@@ -27,9 +27,7 @@ SIGNATURES 1.- Carles Banús Puigivila - DNI (SIG), 16/05/2019 13:20 2.- CPISR-1
 
 <!-- pàgina 2 -->
 
-ÒRGAN MEDI AMBIENT 
 
-REFERÈNCIA 2240-000013-2017 
 
 DOCUMENT CONV Codi Segur de Verificació: d0c13dc2-9361-4bee-a192-a6f23ab4ddb4 Origen: Administració Identificador document original: ES_L01081000_2019_4477077 Data d'impressió: 19/09/2019 13:25:59 Pàgina 2 de 5 
 
@@ -37,9 +35,7 @@ SIGNATURES 1.- Carles Banús Puigivila - DNI (SIG), 16/05/2019 13:20 2.- CPISR-1
 
 <!-- pàgina 3 -->
 
-ÒRGAN MEDI AMBIENT 
 
-REFERÈNCIA 2240-000013-2017 
 
 DOCUMENT CONV Codi Segur de Verificació: d0c13dc2-9361-4bee-a192-a6f23ab4ddb4 Origen: Administració Identificador document original: ES_L01081000_2019_4477077 Data d'impressió: 19/09/2019 13:25:59 Pàgina 3 de 5 
 
@@ -47,9 +43,7 @@ SIGNATURES 1.- Carles Banús Puigivila - DNI (SIG), 16/05/2019 13:20 2.- CPISR-1
 
 <!-- pàgina 4 -->
 
-ÒRGAN MEDI AMBIENT 
 
-REFERÈNCIA 2240-000013-2017 
 
 DOCUMENT CONV Codi Segur de Verificació: d0c13dc2-9361-4bee-a192-a6f23ab4ddb4 Origen: Administració Identificador document original: ES_L01081000_2019_4477077 Data d'impressió: 19/09/2019 13:25:59 Pàgina 4 de 5 
 
@@ -57,9 +51,7 @@ SIGNATURES 1.- Carles Banús Puigivila - DNI (SIG), 16/05/2019 13:20 2.- CPISR-1
 
 <!-- pàgina 5 -->
 
-ÒRGAN MEDI AMBIENT 
 
-REFERÈNCIA 2240-000013-2017 
 
 DOCUMENT CONV Codi Segur de Verificació: d0c13dc2-9361-4bee-a192-a6f23ab4ddb4 Origen: Administració Identificador document original: ES_L01081000_2019_4477077 Data d'impressió: 19/09/2019 13:25:59 Pàgina 5 de 5 
 

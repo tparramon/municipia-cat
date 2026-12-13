@@ -67,7 +67,6 @@ Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <mark>Segon.- Publicar el present acord al BOP de Girona i al taulell d’edictes municipal per un període de 20 dies hàbils per si es volen fer al·legacions, i sol·licitar informe a la Diputació de Girona i al Consell Comarcal del Baix Empordà.</mark> 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <!-- pàgina 3 -->
 
@@ -99,7 +98,6 @@ _<mark>L'Ajuntament de Garrigoles té la voluntat d'avançar cap a l'establiment
 
 _<mark>Per tot l’exposat, HE RESOLT:</mark>_ 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <!-- pàgina 4 -->
 
@@ -133,7 +131,6 @@ Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 **<mark>CINQUÈ.-</mark>** <mark>Aquest acord es considerarà definitiu si no es produeixen reclamacions durant el termini d’exposició pública, i entrarà en vigor en l’exercici al qual es refereix, quan s’hagi complert el que disposen l’article 112.3 de la Llei 7/85, de 2 d’abril, reguladora de les bases de règim local, i l’article 169 del Text Refós de la llei Reguladora de les Hisendes Locals (Real Decret Legislatiu 2/2004, de 5 de març).</mark> 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <!-- pàgina 5 -->
 
@@ -173,7 +170,6 @@ Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <mark>Analitzats els serveis, les necessitats d’aquest ens i els recursos disponibles.</mark> 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <!-- pàgina 6 -->
 
@@ -201,7 +197,6 @@ _<mark>La finca descrita com a carreró de 12 m2 al nucli de Garrigoles, colinda
 
 _<mark>Primer.- El Sr. Lluís Álvarez Serra, cedeix de forma gratuïta la titularitat dels 12 metres quadrats del carreró grafiat d’acord amb el plànol adjunt. Segon.- La cessió dels esmentats m2 queda sotmesa a la seva destinació com a carrer públic afecte al domini públic viari. Tercer.- Que a partir d’avui es pot procedir a l’ocupació dels béns i drets afectats. Quart.- La legislació aplicable és el Decret 336/1988, pel que s’aprova el reglament de patrimoni ens locals</mark>_ 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <!-- pàgina 7 -->
 
@@ -231,7 +226,6 @@ _<mark>Segon.- Notificar el contingut de l’esmentat conveni al Cadastre als ef
 
 <mark>Així doncs, atès que el municipi no disposa de suficient capacitat econòmica i de gestió per mantenir les dades del padró de forma automatitzada i davant la manca dels mitjans tècnics idonis per a la gestió automatitzada del padró d’habitants.</mark> 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <!-- pàgina 8 -->
 
@@ -272,5 +266,4 @@ _<mark>Tercer.- Comunicar la present resolució al Departament de Justícia de l
 ||(SIG)|11:03:24 +02'00'|()|12:27:21 +02'00'|
 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 

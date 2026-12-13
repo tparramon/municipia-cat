@@ -63,7 +63,6 @@ Joan Anton Font Monclús - DNI ** (TCAT) el dia 13/12/2020 a les 13:29:02
 
 <!-- pàgina 2 -->
 
-Ajuntament de Vilanova de Prades 
 
 2. L’article 168.1 del RD 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les Hisendes locals (TRLRHL) estableix que el pressupost de l'entitat local el forma el seu president i a ell si ha d'unir la següent documentació: 
 
@@ -92,13 +91,10 @@ Afegeix que l’aprovació definitiva es farà abans del 31 de desembre de l’e
 Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Joan Anton Font Monclús - DNI ** (TCAT) el dia 13/12/2020 a les 13:29:02
 ```
 
 <!-- pàgina 3 -->
 
-Ajuntament de Vilanova de Prades 
 
 6. Pel que fa a l’objectiu d’estabilitat pressupostària, deute públic i regla de la despesa, es fonamenta en la normativa reguladora del principi d'estabilitat pressupostària al sector públic local, de càlcul de la regla de despesa i de les obligacions de subministrament d'informació. 
 
@@ -131,13 +127,10 @@ El pressupost general s’aprova sense dèficit inicial, és a dir, amb els ingr
 Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Joan Anton Font Monclús - DNI ** (TCAT) el dia 13/12/2020 a les 13:29:02
 ```
 
 <!-- pàgina 4 -->
 
-Ajuntament de Vilanova de Prades 
 
 iguals o superiors a les despeses. 
 
@@ -160,7 +153,5 @@ Joan Anton Font Monclús
 Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Joan Anton Font Monclús - DNI ** (TCAT) el dia 13/12/2020 a les 13:29:02
 ```
 

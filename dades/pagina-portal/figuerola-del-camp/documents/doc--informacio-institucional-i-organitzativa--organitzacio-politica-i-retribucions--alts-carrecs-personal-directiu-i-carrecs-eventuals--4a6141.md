@@ -94,8 +94,6 @@ Pel que fa al règim retributiu, aquest haurà de respectar allò que disposa l�
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-IGNASI TOUS GIMENEZ - DNI ** (SIG) el dia 11/07/2023 a les 20:20:48 i Joan Vila Canela - DNI ** (SIG) el dia 11/07/2023 a les 20:33:19
 ```
 
 <!-- pàgina 3 -->
@@ -130,8 +128,6 @@ En aquest sentit, el Reial decret 462/2002, així com també les Ordres EHA/3770
 En aplicació de l’ article 75.5 LRBRL s'haurà de donar publicitat de l'acord plenari al Butlletí Oficial de la Província i a la seu electrònica municipal. Així mateix, d’acord amb l’ art. 11 LTC, relatiu a la Transparència en la gestió econòmica, comptable, pressupostària i patrimonial, l’Administració ha de fer pública, entre d’altres _b) Les retribucions, indemnitzacions i dietes, les activitats i els béns dels membres del Govern, dels alts càrrecs de l’Administració pública i del personal directiu dels ens públics, les societats, les_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-IGNASI TOUS GIMENEZ - DNI ** (SIG) el dia 11/07/2023 a les 20:20:48 i Joan Vila Canela - DNI ** (SIG) el dia 11/07/2023 a les 20:33:19
 ```
 
 <!-- pàgina 4 -->
@@ -172,8 +168,6 @@ Aquestes despeses hauran d’ésser motivades i justificades documentalment (fac
 **Cinquè.-** Que es publiqui el present acord al Butlletí Oficial de la Província i a la seu electrònica municipal. Que es faci, així mateix, la corresponent publicitat al portal de transparència d’acord amb l’art. 9.1.a) de la LTAIPBG. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-IGNASI TOUS GIMENEZ - DNI ** (SIG) el dia 11/07/2023 a les 20:20:48 i Joan Vila Canela - DNI ** (SIG) el dia 11/07/2023 a les 20:33:19
 ```
 
 <!-- pàgina 5 -->
@@ -189,7 +183,5 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 Secretari Interventor Alcalde Ignasi Tous Giménez Joan Vila Canela 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-IGNASI TOUS GIMENEZ - DNI ** (SIG) el dia 11/07/2023 a les 20:20:48 i Joan Vila Canela - DNI ** (SIG) el dia 11/07/2023 a les 20:33:19
 ```
 

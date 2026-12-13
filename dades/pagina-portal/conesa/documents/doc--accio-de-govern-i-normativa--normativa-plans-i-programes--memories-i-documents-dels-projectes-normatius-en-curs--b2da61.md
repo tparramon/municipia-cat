@@ -70,8 +70,6 @@ La ciutadania, organitzacions i associacions que així ho considerin, poden fer 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Rosa Maria Berenguer Luaces - DNI ** (TCAT) el dia 02/12/2025 a les 11:50:38
 ```
 
 <!-- pàgina 3 -->
@@ -87,8 +85,6 @@ Rosa Maria Berenguer Luaces - DNI ** (TCAT) el dia 02/12/2025 a les 11:50:38
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Rosa Maria Berenguer Luaces - DNI ** (TCAT) el dia 02/12/2025 a les 11:50:38
 ```
 
 <!-- pàgina 4 -->
@@ -101,8 +97,6 @@ Rosa Maria Berenguer Luaces - DNI ** (TCAT) el dia 02/12/2025 a les 11:50:38
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Rosa Maria Berenguer Luaces - DNI ** (TCAT) el dia 02/12/2025 a les 11:50:38
 ```
 
 <!-- pàgina 5 -->
@@ -117,8 +111,6 @@ Rosa Maria Berenguer Luaces - DNI ** (TCAT) el dia 02/12/2025 a les 11:50:38
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Rosa Maria Berenguer Luaces - DNI ** (TCAT) el dia 02/12/2025 a les 11:50:38
 ```
 
 <!-- pàgina 6 -->
@@ -133,7 +125,5 @@ Rosa Maria Berenguer Luaces - DNI ** (TCAT) el dia 02/12/2025 a les 11:50:38
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Rosa Maria Berenguer Luaces - DNI ** (TCAT) el dia 02/12/2025 a les 11:50:38
 ```
 

@@ -115,7 +115,6 @@ A la vista de la normativa que es cita i de les dades aportades,
 
 # **Ajuntament de les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -155,7 +154,6 @@ Una altra observació afegir, es procedeix a una correcció d’un error comptab
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 

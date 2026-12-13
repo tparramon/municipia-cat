@@ -75,7 +75,6 @@ NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS Núm.: **2025/45** 
 
 **DOCUMENT** 
 
@@ -136,7 +135,6 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS Núm.: **2025/45** 
 
 **DOCUMENT** 
 
@@ -183,13 +181,11 @@ _d) La construcció o la instal·lació de murs i tanques._
 
 _e) La col·locació de cartells i tanques de propaganda visibles des de la via pública._ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 3
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS Núm.: **2025/45** 
 
 **DOCUMENT** 
 
@@ -230,13 +226,11 @@ _2. Quan es concedeixi la llicència o es presenti la declaració responsable o 
 
 _Això no obstant, quan la construcció, instal·lació o obra de què es tracti siguin d’una modalitat que no s’hagi contemplat a la tipologia que es recull a l’annex_ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 4
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2025/45** 
 
 **DOCUMENT** 
 
@@ -275,13 +269,11 @@ _A aquests efectes, la data de finalització de les construccions, instal·lacio
 
 _6. En base a la declaració a què es refereix l’apartat anterior o d’ofici, si escau, l’Ajuntament practicarà la liquidació corresponent._ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 5
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS Núm.: **2025/45** 
 
 **DOCUMENT** 
 
@@ -324,13 +316,11 @@ Fent ús de les atribucions que tinc atorgades com a Alcalde-President de la Cor
 
 1 Protecció de Dades Personals S’informa als interessats que l’Ajuntament tractarà i guardarà les dades aportades en la instància i en la documentació que l’acompanya per a la tramitació i gestió d'expedients administratius: Responsable del Tractament-Ajuntament de Sora Finalitat Principal-Tramitació, gestió d'expedients administratius i actuacions administratives derivades d'aquests. Legitimació-Compliment d'una missió realitzada en interès públic o en l'exercici de poders públics atorgats a aquest Ajuntament: Legislació invocada a fonaments de dret de la resolució. Destinataris- Les dades se cediran les Administracions competents en matèria urbanística i de gestió tributària. No hi ha previsió de transferències a tercers països. Drets-Teniu dret a accedir, rectificar i suprimir les dades, així com qualssevol altres drets que els corresponguin Informació Addicional-Podeu consultar la informació addicional detallada sobre protecció de dades en la web municipal. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 6
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS Núm.: **2025/45** 
 
 **DOCUMENT** 
 
@@ -380,13 +370,11 @@ Dins dels terminis fixats a l’article 62 de la Llei 58/2003, de 17 de desembre
 
 **SETÈ.- PENJAR** el Decret amb la confidencialitat de dades al Portal de l’Ajuntament a efectes de Transparència. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 7
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS Núm.: **2025/45** 
 
 **DOCUMENT** 
 
@@ -421,7 +409,6 @@ Ho certifico i en dono fe, el Secretari-Interventor, Arnau Bonell i López
 
 Sora, a la data i hora que resten enregistrades a la diligència de signatura electrònica del document. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 8
 

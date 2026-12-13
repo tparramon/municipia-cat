@@ -103,13 +103,10 @@ En conseqüència la presidenta autoritza la seva transcripció al llibre corres
 
 ## **2.0.- INFORMES REGIDORIES** 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000017-2025 
 
 Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Administració Identificador documento: ES_L01081000_2025_25282079 Data d'impressió: 22/12/2025 10:56:44 Pàgina 3 de 21 
 
@@ -152,11 +149,9 @@ Per tot això exposat, potestats atorgades i normativa vigent reguladora, la Jun
 
 **PRIMER** . Aprovar l’obligació de la devolució d’ingressos indeguts a nom de M.K. amb NIE ***0062**  per import de 89,45 euros pel retorn de la taxa de casal d’estiu número d’operació 120250001326. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
-EXPEDIENT 1046-000017-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Administració Identificador documento: ES_L01081000_2025_25282079 Data d'impressió: 22/12/2025 10:56:44 Pàgina 4 de 21 
 
@@ -185,13 +180,10 @@ Per tot això exposat, potestats atorgades i normativa vigent reguladora, la Jun
 
 **PRIMER** . Aprovar la despesa, fases ADO, per cada regidor, per les assistències a JUNTES/PLENS JUNY (30/06), JULIOL I AGOST a l’aplicació orgànica 01 per programes 912 i econòmica 23300 atès detall següent: 1.225,00 euros 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000017-2025 
 
 Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Administració Identificador documento: ES_L01081000_2025_25282079 Data d'impressió: 22/12/2025 10:56:44 Pàgina 5 de 21 
 
@@ -235,13 +227,10 @@ Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Adminis
 
 **SEGON** . La tècnica de cultura informa de l’aplicació pressupostària d’imputació 06 323 2269924. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 6 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000017-2025 
 
 Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Administració Identificador documento: ES_L01081000_2025_25282079 Data d'impressió: 22/12/2025 10:56:44 Pàgina 6 de 21 
 
@@ -269,13 +258,10 @@ Atès lo exposat anteriorment, normativa reguladora i potestats atorgades, la Ju
 
 <mark>Tal com s'ha assenyalat, l'art. 142 de la CE estableix que les entitats locals es nodriran fonamentalment dels seus tributs propis i de la participació en els tributs de l'Estat i les CA, tot i que, a part d'aquests ingressos, gaudiran dels altres recursos enumerats a l'art. 2.1 del TRLRHL.</mark> 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 7 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000017-2025 
 
 ÒRGAN 
 
@@ -318,11 +304,9 @@ Atès fets invocats, normativa vigent reguladora i potestats atorgades, la Junta
 
 **PRIMER** . L’aprovació de la següent liquidació : 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 8 -->
 
-EXPEDIENT 1046-000017-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Administració Identificador documento: ES_L01081000_2025_25282079 Data d'impressió: 22/12/2025 10:56:44 Pàgina 8 de 21 
 
@@ -372,13 +356,10 @@ El concepte i quantia del deute que consten en aquest document han estat aprovat
 
 Transferència bancària identificant l'ingrés amb el número de la liquidació al 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 9 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000017-2025 
 
 Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Administració Identificador documento: ES_L01081000_2025_25282079 Data d'impressió: 22/12/2025 10:56:44 Pàgina 9 de 21 
 
@@ -411,13 +392,10 @@ Atès que la tècnica d’educació ha emès un informe favorable amb data 29 d�
 
 Atès que la secretària-interventora ha emès informe jurídic favorable amb data 29 d’agost de 2025 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 10 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000017-2025 
 
 Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Administració Identificador documento: ES_L01081000_2025_25282079 Data d'impressió: 22/12/2025 10:56:44 Pàgina 10 de 21 
 
@@ -448,13 +426,10 @@ Atès que la tècnica d’educació ha emès un informe favorable amb data 29 d�
 
 Atès que la secretària-interventora ha emès informe jurídic favorable amb data 29 d’agost de 2025 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 11 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000017-2025 
 
 Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Administració Identificador documento: ES_L01081000_2025_25282079 Data d'impressió: 22/12/2025 10:56:44 Pàgina 11 de 21 
 
@@ -485,13 +460,10 @@ Atès que el punt _1.6 Vigència del contracte i lloc de prestació del servei_ 
 
 Atès que el punt _1.7 Pròrroga_ dels plecs esmentats estableix que el contracte serà prorrogable anualment de forma expressa, sense que la vigència total del contracte incloses les pròrrogues pugui excedir de quatre anys. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 12 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000017-2025 
 
 Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Administració Identificador documento: ES_L01081000_2025_25282079 Data d'impressió: 22/12/2025 10:56:44 Pàgina 12 de 21 
 
@@ -524,13 +496,10 @@ TERCER.- Notificar aquest acord a la senyora C.V.B.
 
 QUART.- Efectuar les oportunes anotacions al llibre de nínxols del cementiri municipal. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 13 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000017-2025 
 
 Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Administració Identificador documento: ES_L01081000_2025_25282079 Data d'impressió: 22/12/2025 10:56:44 Pàgina 13 de 21 
 
@@ -563,13 +532,10 @@ Vist l’informe favorable emès per Serveis socials de l’Ajuntament de Baleny
 
 Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’Alcaldia i el Ple d’aquest Ajuntament, la Junta de Govern Local acorda per unanimitat: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 14 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000017-2025 
 
 Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Administració Identificador documento: ES_L01081000_2025_25282079 Data d'impressió: 22/12/2025 10:56:44 Pàgina 14 de 21 
 
@@ -604,13 +570,10 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 **14.0.- PRECS I PREGUNTES 15.0.- FORA DE L'ORDRE DEL DIA 16.0.- APROVACIÓ FACTURES RELACIÓ NÚM 15 APROVACIÓ FACTURES NÚM. 15 (DEL 16 DE JULIOL AL 29 D’AGOST)** 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 15 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000017-2025 
 
 ÒRGAN 
 
@@ -682,13 +645,11 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 |2025 04 920 21211|338,80QUIBAC SL|FACT 184 VER.PR - VERIFICACION PARARRAYOS -/VER.PR - VERIFICACION PARARRAYOS -|
 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 16 -->
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
-EXPEDIENT 1046-000017-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Administració Identificador documento: ES_L01081000_2025_25282079 Data d'impressió: 22/12/2025 10:56:44 Pàgina 16 de 21 
 
@@ -747,15 +708,12 @@ DOCUMENT ACTA_JGL Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb6257
 |2025 07 231 2260912<br>|164,56 MARC TRIAS SANTASUSANA<br>240.245,68|FACT 42 400  invitacions Festa dels avis 2025  cartolina, bn, fendit|
 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 17 -->
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000017-2025 
 
 Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Administració Identificador documento: ES_L01081000_2025_25282079 Data d'impressió: 22/12/2025 10:56:44 Pàgina 17 de 21 
 
@@ -765,7 +723,6 @@ Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Adminis
 <!-- Start of picture text -->
 Aplicació Import Nom terc. Text lliure<br>2025 01 920 22400 817,68 SEGUROS CATALANA OCCIDENTE SA FACT 2871 TOTAL PRIMA DE LA FACTURA     APSN000202500002871 / TOTAL I.P.S. DE LA FACTURA    APSN000202500002871 / TO<br>2025 01 920 22103 431,49 GASOIL CENTELLES SL FACT 25A001113 GAS-OIL A<br>2025 01 920 22103 86,24 ENDESA ENERGIA SA UNIPERSONAL FACT Terme Fix Gas ( SOL LOCAL 1;08550;HOSTALET DE BALENYA (ELS);BARCELONA;ES ) / Terme Energia Gas ( SOL LOCAL<br>2025 01 920 22103 284,74 ENDESA ENERGIA SA UNIPERSONAL FACT Terme Fix Gas ( CANIGO LOCAL 1;08550;HOSTALET DE BALENYA (ELS);BARCELONA;ES ) / Terme Energia Gas ( CANIGO<br>2025 17 920 359 33,88 COMERCIA GLOBAL PAYMENTS FACT 4124 Manteniment del TPV - 346634736 - PISCINA HOSTALETS BALENYÀ / Sense o baixa facturació - 346557119 - AJUNT<br>2025 01 920 22103 230,09 ENDESA ENERGIA SA UNIPERSONAL FACT Terme Fix Gas ( PZ JOSEP ESPONA LOCAL;08550;HOSTALET DE BALENYA (ELS);BARCELONA;ES ) / Terme Energia Gas (<br>2025 08 920 21217 745,67 BAMASA ASCENSORS SL FACT 2261 Manteniment Aparell  Elevadors mesos  Juliol, Agost Septembre  de 2025 / Carrer Canigó, s/n RAE: 1-08-0107<br>2025 09 920 22603 227,25 DIARI OFICIAL DE LA GENERALITAT FACT 8651 Publicació anunci taxa normal 25.203.076 - Aprovació definitiva del Projecte executiu d'adequació i renatu<br>2025 01 920 22000 85,11 RIERA DIGIT SL FACT A1773 COST PER PÀGINA NEGRE: 919 A 0.0104¿ / COST PER PÀGINA COLOR: 589 A 0.1032¿<br>2025 01 920 22000 36,08 SOCIEDAD ESTATAL CORREOS Y TELEGRAFOS SA FACT 832 Carta(N) 0  - 20 gr N D1(GRANS CIUTATS) G-0 ( 01 EXENTO ) / Carta(N) 0 - 50 gr D1(GRANS CIUTATS) G-0 ( 01<br>2025 01 920 22200 62,32 VODAFONE ESPAÑA SAU FACT -2979 Total sevicio<br>2025 01 165 22100 138,76 ESTABANELL IMPULSA SA AOC:203856979 Descompte per domiciliació en terme d¿energia (DESCUENTO DOMICILIACION ACM 1,5% s/85,2) / Impost elèctric<br>2025 01 165 22100 9,11 ESTABANELL IMPULSA SA AOC:203856982 Impost elèctric (5,89 x 1 x 5,112696%) / Terme potència (P1 - 2,425 kW x 0,07378233 ¿/(kW·día) x 30 días)<br>2025 01 165 22100 139,85 ESTABANELL IMPULSA SA AOC:203856983 Terme potència (P6 - 15,1 kW x 0,00371615 ¿/(kW·día) x 31 días) / Terme potència (P1 - 10 kW x 0,05385889<br>2025 01 165 22100 1.304,43 ESTABANELL IMPULSA SA AOC:203856987 Terme potència (P6 - 15,1 kW x 0,00371615 ¿/(kW·día) x 31 días) / Lloguer (1 unid. x 7,99 ¿/unid.) / Energ<br>2025 01 165 22100 9,99 ESTABANELL IMPULSA SA AOC:203856988 Energia activa (P2 - 7 kWh x 0,147797 ¿/kWh) / Energia activa (P3 - 15 kWh x 0,1117 ¿/kWh) / Lloguer (1 un<br>2025 01 165 22100 80,73 ESTABANELL IMPULSA SA AOC:203856989 Descompte per domiciliació en terme d¿energia (DESCUENTO DOMICILIACION ACM 1,5% s/46,18) / Financiación Bo<br>2025 01 165 22100 250,93 ESTABANELL IMPULSA SA AOC:203856991 Lloguer (1 unid. x 7,99 ¿/unid.) / Energia activa (P3 - 0 kWh x 0,145388 ¿/kWh) / Terme potència (P6 - 21<br>2025 01 165 22100 301,54 ESTABANELL IMPULSA SA AOC:203856999 Descompte per domiciliació en terme d¿energia (DESCUENTO DOMICILIACION ACM 1,5% s/179,5) / Energia activa<br>2025 01 165 22100 207,36 ESTABANELL IMPULSA SA AOC:203857000 Terme potència (P1 - 13,943 kW x 0,07378233 ¿/(kW·día) x 31 días) / Terme potència (P2 - 13,943 kW x 0,001<br>2025 01 165 22100 76,45 ESTABANELL IMPULSA SA AOC:203857001 Terme potència (P1 - 4,5 kW x 0,07378233 ¿/(kW·día) x 31 días) / Descompte per domiciliació en terme d¿ene<br>2025 01 165 22100 26,57 ESTABANELL IMPULSA SA AOC:203857002 Energia activa (P2 - 0 kWh x 0,174231 ¿/kWh) / Energia activa (P3 - 0 kWh x 0,145388 ¿/kWh) / Terme potènc<br>2025 01 165 22100 65,46 ESTABANELL IMPULSA SA AOC:203857003 Energia activa (P2 - 64 kWh x 0,147797 ¿/kWh) / Energia activa (P3 - 292 kWh x 0,1117 ¿/kWh) / Lloguer (1<br>2025 01 165 22100 61,58 ESTABANELL IMPULSA SA AOC:203857004 Energia activa (P1 - 24 kWh x 0,220662 ¿/kWh) / Energia activa (P3 - 225 kWh x 0,1117 ¿/kWh) / Financiació<br>2025 01 165 22100 159,84 ESTABANELL IMPULSA SA AOC:203857005 Energia activa (P2 - 164 kWh x 0,147797 ¿/kWh) / Descompte per domiciliació en terme d¿energia (DESCUENTO<br>2025 01 165 22100 113,87 ESTABANELL IMPULSA SA AOC:203857006 Financiación Bono Social 0,0127424¿/día (Financiación Bono Social: 0,012742¿) / Terme potència (P1 - 7,967<br>2025 01 165 22100 151,82 ESTABANELL IMPULSA SA AOC:203857007 Terme potència (P1 - 7 kW x 0,07378233 ¿/(kW·día) x 31 días) / Energia activa (P3 - 638 kWh x 0,1117 ¿/kWh<br>2025 01 165 22100 58,07 ESTABANELL IMPULSA SA AOC:203857008 Terme potència (P1 - 5,976 kW x 0,07378233 ¿/(kW·día) x 31 días) / Energia activa (P1 - 40 kWh x 0,220662<br>2025 01 165 22100 154,57 ESTABANELL IMPULSA SA AOC:203857009 Impost elèctric (120,2 x 1 x 5,112696%) / Energia activa (P1 - 180 kWh x 0,220662 ¿/kWh) / Terme potència<br>2025 01 165 22100 45,92 ESTABANELL IMPULSA SA AOC:203857010 Terme potència (P2 - 2 kW x 0,0019112 ¿/(kW·día) x 31 días) / Energia activa (P3 - 198 kWh x 0,1117 ¿/kWh)<br>2025 01 165 22100 56,83 ESTABANELL IMPULSA SA AOC:203857011 Terme potència (P2 - 3,5 kW x 0,0019112 ¿/(kW·día) x 31 días) / Financiación Bono Social 0,0127424¿/día (F<br>2025 01 165 22100 14,27 ESTABANELL IMPULSA SA AOC:203857012 Terme potència (P1 - 1,195 kW x 0,07378233 ¿/(kW·día) x 31 días) / Energia activa (P1 - 3 kWh x 0,220662 ¿<br>2025 01 165 22100 38,20 ESTABANELL IMPULSA SA AOC:203857013 Financiación Bono Social 0,0127424¿/día (Financiación Bono Social: 0,012742¿) / Descompte per domiciliació<br>2025 01 165 22100 17,93 ESTABANELL IMPULSA SA AOC:203857014 Terme potència (P1 - 1,992 kW x 0,07378233 ¿/(kW·día) x 31 días) / Descompte per domiciliació en terme d¿e<br>2025 01 165 22100 198,45 ESTABANELL IMPULSA SA AOC:203857015 Impost elèctric (154,71 x 1 x 5,112696%) / Energia activa (P3 - 847 kWh x 0,1117 ¿/kWh) / Descompte per do<br>2025 01 165 22100 129,76 ESTABANELL IMPULSA SA AOC:203857016 Terme potència (P1 - 5 kW x 0,07378233 ¿/(kW·día) x 31 días) / Financiación Bono Social 0,0127424¿/día (Fi<br>2025 01 165 22100 25,45 ESTABANELL IMPULSA SA AOC:203857017 Terme potència (P2 - 5,976 kW x 0,0019112 ¿/(kW·día) x 31 días) / Terme potència (P1 - 5,976 kW x 0,073782<br>2025 01 165 22100 109,03 ESTABANELL IMPULSA SA AOC:203857018 Terme potència (P1 - 2,988 kW x 0,07378233 ¿/(kW·día) x 31 días) / Energia activa (P3 - 261 kWh x 0,1117 ¿<br>2025 01 165 22100 117,20 ESTABANELL IMPULSA SA AOC:203857019 Terme potència (P2 - 4,1 kW x 0,0019112 ¿/(kW·día) x 31 días) / Energia activa (P1 - 9 kWh x 0,220662 ¿/kW<br>2025 01 165 22100 71,29 ESTABANELL IMPULSA SA AOC:203857028 Energia activa (P2 - 70 kWh x 0,147797 ¿/kWh) / Descompte per domiciliació en terme d¿energia (DESCUENTO D<br>2025 01 165 22100 175,03 ESTABANELL IMPULSA SA AOC:203857029 Impost elèctric (136,29 x 1 x 5,112696%) / Energia activa (P1 - 59 kWh x 0,220662 ¿/kWh) / Energia activa<br>2025 01 165 22100 53,07 ESTABANELL IMPULSA SA AOC:203857030 Financiación Bono Social 0,0127424¿/día (Financiación Bono Social: 0,012742¿) / Descompte per domiciliació<br>2025 01 165 22100 206,03 ESTABANELL IMPULSA SA AOC:203857031 Terme potència (P2 - 9 kW x 0,0019112 ¿/(kW·día) x 31 días) / Energia activa (P1 - 324 kWh x 0,220662 ¿/kW<br>2025 01 165 22100 235,05 ESTABANELL IMPULSA SA AOC:203857032 Energia activa (P6 - 482 kWh x 0,113324 ¿/kWh) / Energia activa (P1 - 244 kWh x 0,20188 ¿/kWh) / Terme pot<br>2025 01 165 22100 46,90 ESTABANELL IMPULSA SA AOC:203857033 Financiación Bono Social 0,0127424¿/día (Financiación Bono Social: 0,012742¿) / Impost elèctric (35,55 x 1<br>2025 01 165 22100 95,26 ESTABANELL IMPULSA SA AOC:203857034 Energia activa (P1 - 224 kWh x 0,152276 ¿/kWh) / Terme potència (P1 - 10,392 kW x 0,08912513 ¿/(kW·día) x<br>2025 01 920 22103 521,18 ESTACIO DE SERVEIS BALENYA SL FACT -2316 GASOIL (CAMIONS) / BLISTER 12V 55W H7 PHILIPS / GASOIL A / GASOIL A / ASPIRADOR / KARCHER / GASOLINA 95 /<br>2025 01 920 22103 172,97 ESTACIO DE SERVEIS BALENYA SL FACT -2330 GASOIL A / GASOIL A / GASOLINA 95 / GASOLINA 95<br>2025 09 920 22603 227,25 DIARI OFICIAL DE LA GENERALITAT FACT -8902 Publicació anunci taxa normal 25.209.044 - Aprovació de les bases específiques reguladores del procés de s<br><!-- End of picture text -->
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 18 -->
 
@@ -773,7 +730,6 @@ Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Administració Identificador documento: ES_L01081000_2025_25282079 Data d'impressió: 22/12/2025 10:56:44 Pàgina 18 de 21 
 
-EXPEDIENT 1046-000017-2025 
 
 
 <!-- Start of picture text -->
@@ -789,13 +745,10 @@ EXPEDIENT 1046-000017-2025
 
 Un cop efectuada la declaració d’urgència a què es refereix l’article 83 del Reglament d’Organització, funcionament i règim jurídic dels ens locals, amb el quòrum d’unanimitat del nombre legal de membres d’aquest òrgan, la Junta de Govern local passa a examinar l’assumpte indicat. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 19 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000017-2025 
 
 Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Administració Identificador documento: ES_L01081000_2025_25282079 Data d'impressió: 22/12/2025 10:56:44 Pàgina 19 de 21 
 
@@ -816,7 +769,6 @@ Vist que analitzades les ofertes i segons la clàusula 17 dels Plecs de clàusul
 
 Vist que la Mesa de contractació tal i com preveu la Llei de contractes fa la classificació de les empreses presentades per elevar-ho posteriorment a la Junta de Govern, quedant de la següent manera: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 20 -->
 
@@ -824,7 +776,6 @@ Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Administració Identificador documento: ES_L01081000_2025_25282079 Data d'impressió: 22/12/2025 10:56:44 Pàgina 20 de 21 
 
-EXPEDIENT 1046-000017-2025 
 
 |**2** TRANSMONTAJE.SYF, S.L.|1 PARCS I JARDINS CATALUNYA S.L.|**TOTAL PUNTUACIO**|2 TRANSMONTAJE.SYF, S.L.|1 PARCS I JARDINS CATALUNYA S.L.|**Ampliació del termini de garantia (20 punts)**|**2** TRANSMONTAJE.SYF, S.L.|1 PARCS I JARDINS CATALUNYA S.L.|**Oferta econòmica: 60 punts**|**Obertura del sobre B “Proposició corresponent als criteris avaluables de forma automàtica”:**|
 |---|---|---|---|---|---|---|---|---|---|
@@ -837,9 +788,7 @@ EXPEDIENT 1046-000017-2025
 
 <!-- pàgina 21 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000017-2025 
 
 Codi Segur de Verificació: 98fae31c-5f9a-41df-9b8d-0146eb625740 Origen: Administració Identificador documento: ES_L01081000_2025_25282079 Data d'impressió: 22/12/2025 10:56:44 Pàgina 21 de 21 
 
@@ -858,5 +807,4 @@ Quart: Publicar el present acord al Perfil del Contractant
 
 **L’ ALCALDE LA SECRETÀRIA** 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

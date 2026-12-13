@@ -107,7 +107,6 @@ _Sotmesa la proposta  a votació, s’aprova per 4 Vots a favor dels regidors as
 
 <!-- pàgina 3 -->
 
-EXPEDIENT X2025000022 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: d02e3f14-acba-4ea5-be12-5f8f790abf02 Origen: Administració Identificador document original: ES_L01172039_2025_31067577 Data d'impressió: 13/05/2025 11:28:41 Pàgina 3 de 6 
 
@@ -154,7 +153,6 @@ El projecte va ser aprovat inicialment El Ple de l’Ajuntament, en sessió ordi
 
 <!-- pàgina 4 -->
 
-EXPEDIENT X2025000022 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: d02e3f14-acba-4ea5-be12-5f8f790abf02 Origen: Administració Identificador document original: ES_L01172039_2025_31067577 Data d'impressió: 13/05/2025 11:28:41 Pàgina 4 de 6 
 
@@ -205,7 +203,6 @@ El SR. Miquel Pallés Blanco, Alcalde-President, proposa al Ple l’adopció del
 
 <!-- pàgina 5 -->
 
-EXPEDIENT X2025000022 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: d02e3f14-acba-4ea5-be12-5f8f790abf02 Origen: Administració Identificador document original: ES_L01172039_2025_31067577 Data d'impressió: 13/05/2025 11:28:41 Pàgina 5 de 6 
 

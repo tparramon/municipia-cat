@@ -86,7 +86,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Aprovar, a petició de la regidoria de drets socials, la liquidació corresponent a la prestació del servei de SAD del mes d’ABRIL de 2026, concepte d'ingrés 31102 "Taxa prestació de serveis d’ajut a la llar", per un import de   MIL SIS CENTS DEU EUROS AMB TRENTA-NOU CÈNTIMS, (1.610,39 euros)  d'acord amb l’informe tècnic que consta a l’expedient. (RD-1-26-470). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 4182/2025. CONTRACTACIONS. SERVEI DE GESTIÓ DE LA DEIXALLERIA MUNICIPAL.** 
 
@@ -98,7 +97,6 @@ Tercer. Aprovar una autorització de despesa per import de 529.567,58 euros (IVA
 
 Quart. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament en la forma prevista a l'article 154.2 de la LCSP per a que en el termini de 35 dies naturals, comptats a partir de la data de remissió de l’anunci al DOUE, es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **4.- EXPEDIENT 2203/2026. CONVENI DE COL·LABORACIÓ PER PROMOURE LA COL·LABORACIÓ ENTRE ADMINISTRACIONS PÚBLIQUES I LES EMPRESES FABRICANTS I RECUPERADORES DE PAPER I CARTRÓ PER FOMENTAR LA RECOLLIDA SELECTIVA** 
 
@@ -114,7 +112,6 @@ Segon. Autoritzar a la tècnica de medi ambient a tramitar l’adhesió, un cop 
 
 Tercer. Notificar la present resolució als signataris del conveni i als municipis metropolitans. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 2139/2026. CONVENI DE COL·LABORACIÓ AMB L’ASSOCIACIÓ POBLES QUE CUIDEN** 
 
@@ -146,13 +143,11 @@ Tercer. Notificar la present resolució a la interessada als efectes oportuns.
 
 Quart. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **6.- EXPEDIENT 2334/2026. APROVACIÓ DEL PADRÓ DE NETEJA DE SOLARS 2026** 
 
 Aprovar el padró de neteja de solars 2026, que inicia amb el solar del carrer AIGÜES a nom de B. E., E. i finalitza amb el solar SANT JORDI a nom de G. D. L. R., JUAN i M. V. RODRIGUEZ G., concepte d'ingrés 34903 "Preu públic neteja de solars" de 38 solars i amb un import total de 5.955,36 €, segons el que es registra en el document annex a aquest expedient. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **7.- EXPEDIENT 2007/2026. DESPESA. SUBMINISTRAMENT I INSTAL·LACIÓ D’ECO-CÀMERES EN 4 PUNTS** 
 
@@ -170,7 +165,6 @@ Tercer. Designar Antoni Tubau, tècnic de medi ambient, responsable del contract
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-3711. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 2228/2026. DESPESA. DISSENY I IMPLANTACIÓ DE LA LÍNIA GRÀFICA DEL TAST TIANA** 
 
@@ -182,7 +176,6 @@ Tercer. Designar Mite Diez i Alicia Aguilera, administratives, responsables del 
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-4062. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 1972/2026. DESPESA. SUBMINISTRAMENT DE GASOIL PER AL PAVELLÓ POLIESPORTIU MUNICIPAL** 
 
@@ -198,7 +191,6 @@ Tercer. Designar Agnès Colomer Alsina, Tècnica d’Esports, responsable del co
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-3417. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 1780/2026. DESPESA. COMPRA D'UNIFORMITAT PER ALS AGENTS POLICIA LOCAL** 
 
@@ -210,7 +202,6 @@ Tercer. Designar Jose Carlos Pesquera Marín, cap de la policia local, responsab
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte AD 2026-4192. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 1736/2026. DESPESA. SERVEIS DE PUNTS LILA 2026** 
 
@@ -228,7 +219,6 @@ Tercer. Designar Sara Torruella Martínez, dinamitzadora de joventut i lleure, r
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-4126. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **12.EXPEDIENT 2270/2026. DESPESA. LLOGUER, MUNTATGE I DESMUNTATGE DE LA TARIMA DEL CICLE DE CONCERTS DEL JARDÍ LOLA ANGLADA** 
 
@@ -240,7 +230,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260004125. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **13.- EXPEDIENT 1948/2026. DESPESA. SERVEIS PREVENTIUS FM PETITA, TAST I FM SANT CEBRIÀ 2026** 
 
@@ -256,7 +245,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260003360. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 2258/2026. DESPESA. RELACIÓ DE FACTURES** 
 
@@ -264,7 +252,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2026-47 comprensiva de 4 fulls per un import de  48.505,24 euros en els termes que consten a l’informe d’intervenció (Exp. 2258/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **15.- EXPEDIENT 4311/2025. LLICÈNCIA URBANÍSTICA AL CR. CARME DONADA, 6** 
 
@@ -288,7 +275,6 @@ Primer. Denegar la concessió de la reserva d’aparcament per a persones amb di
 
 Segon. Notificar la present resolució a la persona interessada, d’acord amb el que estableix l’article 40 de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **17.- EXPEDIENT 2352/2026. LLICÈNCIA D'OCUPACIÓ CARPA INFORMATIVA D'ALIANÇA CATALANA** 
 
@@ -306,7 +292,6 @@ Segon. Informar que les sol·licituds per la utilització del domini públic s�
 
 Tercer. Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **18.- EXPEDIENT 2044/2026. RECTIFICACIÓ ERROR MATERIAL** 
 
@@ -322,7 +307,6 @@ Ha de dir:
 
 Segon. Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **TEMES SOBREVINGUTS** 
 
@@ -349,7 +333,6 @@ Els pagaments es realitzaran en la modalitat mensual, resultant un import de 941
 
 Quart.- Notificar l’adopció d’aquest acord a l’empresa adjudicatària Cronorent SL, a l’ACM (preferentment a través d’EACAT), així com a la resta d’interessats que s’escaigui, i donant-li els efectes de publicitat que siguin preceptius. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 I no havent més assumptes a tractar, s’aixeca la sessió a les nou-i-vint minuts, i s’estén la present acta que jo, el secretari, certifico. 
 

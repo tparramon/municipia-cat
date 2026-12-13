@@ -80,7 +80,6 @@ Font de finançament: Majors ingressos efectivament recaptats sobre les previsio
 
 56 
 
-BOP de Girona núm. 195 - 7 d’octubre de 2004 
 
 |Orgàn|ica<br>Funcio|nal<br>Econòmica|Sub|p<br>Descripció|tr<br>Crèdits|ansferències<br>partides|crèdits<br>definitius|
 |---|---|---|---|---|---|---|---|
@@ -140,7 +139,6 @@ BOP de Girona núm. 195 - 7 d’octubre de 2004
 
 <!-- pàgina 3 -->
 
-BOP de Girona núm. 195 - 7 d’octubre de 2004 
 
 57 
 
@@ -210,7 +208,6 @@ Amb les modificacions aprovades, el pressupost a tancament d’exercici, present
 
 58 
 
-BOP de Girona núm. 195 - 7 d’octubre de 2004 
 
 |Cap.|DESPESES / Descripció||Crèdit inicial|Crèdits extraord.|Suplem. crèdit|
 |---|---|---|---|---|---|

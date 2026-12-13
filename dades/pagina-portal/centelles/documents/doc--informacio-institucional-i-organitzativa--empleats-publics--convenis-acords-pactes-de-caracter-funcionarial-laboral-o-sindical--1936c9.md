@@ -67,9 +67,7 @@ https://www.gencat.cat/dogc
 
 2/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -109,19 +107,14 @@ La Comissió paritària local de seguiment
 
 2. En el cas que les parts de la Comissió paritària local de seguiment no es posin d'acord sobre qualsevol qüestió que afecti a la interpretació o aplicació d'aquest Acord, formularan una consulta a la Comissió paritària general de Seguiment, que resoldrà sobre l'objecte de la consulta en el termini màxim d'un mes. La decisió de la Comissió paritària general de seguiment serà vinculant per a les parts un cop els hi sigui comunicada. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -163,19 +156,14 @@ Les entitats definides a l'article 1 d'aquest Acord se sotmeten, amb caràcter p
 
 L'organització del treball 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -209,19 +197,14 @@ Anualment, la Comissió paritària general de seguiment de l'Acord concretarà, 
 
 Les hores de la borsa seran recuperables dins del període de tres mesos des de la seva realització i fins al 31 de desembre de l'any en que es gaudeixin. Després d'aquesta data les hores no gaudides es perdran i no es podran acumularan a les de l'any següent. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -271,19 +254,14 @@ Les modalitats de dedicació no ordinàries
 
 1. Les dedicacions no ordinàries poden ser alguna de les següents o una combinació: 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 6 -->
 
 6/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -323,19 +301,14 @@ Les hores realitzades fora de la jornada
 
 2. Es reduiran al mínim imprescindible les hores que s'hagin de realitzar fora de la jornada habitual, excepte 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 7 -->
 
 7/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -383,19 +356,14 @@ El descans diari i interdiari
 
 3. Qualsevol que sigui el règim d'organització del treball, entre el finiment d'una jornada i el començament de 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 8 -->
 
 8/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -439,19 +407,14 @@ Aquests dies es podran gaudir des del dia següent al de compliment dels corresp
 
 6. La planificació de les vacances es durà a terme per les entitats definides a l'article 1 d'aquest Acord, un cop escoltada la representació dels empleats públics, amb una antelació mínima de 3 mesos abans del període previst per al seu gaudiment general. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 9 -->
 
 9/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -495,19 +458,14 @@ Els permisos retribuïts
 
 1. Els empleats públics tindran els permisos retribuïts següents: 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 10 -->
 
 10/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -543,19 +501,14 @@ Aquest permís podrà gaudir-se a jornada completa o a temps parcial, quan les n
 
 En els casos de part prematur i en aquells en què, per qualsevol altra causa, el nounat hagi de romandre hospitalitzat a continuació del part, aquest permís s'ampliarà en tants dies com el nounat es trobi hospitalitzat, 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 11 -->
 
 11/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -593,19 +546,14 @@ Aquest permís podrà distribuir-se pel progenitor que vagi a gaudir del mateix 
 
 En el cas que tots dos progenitors treballin i transcorregudes les sis primeres setmanes, el període de gaudi 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 12 -->
 
 12/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -637,19 +585,14 @@ Aquestes mesures seran adoptades i mantingudes en el temps en tant que resultin 
 
 2. En els casos dels permisos previstos en els apartats a), c), i d) el temps transcorregut durant el gaudi d'aquests permisos es computarà com de servei efectiu amb caràcter general, garantint-se la plenitud de drets 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 13 -->
 
 13/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -689,19 +632,14 @@ Les reduccions de jornada
 
 4. No es pot concedir la reducció de jornada a dues persones pel mateix fet causant, llevat que l'exerceixin d'una manera alternativa i sense que el termini global superi l'establert com a màxim. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 14 -->
 
 14/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -745,19 +683,14 @@ La reducció de la jornada per cura de fill menor afectat per càncer o una altr
 
 La reducció de jornada per discapacitat legalment reconeguda 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 15 -->
 
 15/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -799,19 +732,14 @@ Les excedències
 
 7. En el cas d'excedència voluntària per raó de violència de gènere, l'Administració ha de notificar a la persona afectada, amb un mes d'antelació, que fineix l'excedència i que disposa d'un mes, a comptar des del finiment de l'excedència, per a demanar-ne l'ampliació o per a reincorporar-se. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 16 -->
 
 16/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -855,19 +783,14 @@ L'excedència voluntària per violència de gènere
 
 2. Durant els sis primers mesos, tindran dret a la reserva del lloc de treball que ocupessin; aquest període és computable als efectes d'antiguitat, carrera i drets del règim de Seguretat Social aplicable. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 17 -->
 
 17/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -909,19 +832,14 @@ El règim retributiu
 
 2. Mentre no es desenvolupi la legislació bàsica recollida al Capítol III –dels drets retributius- del Títol III de la Llei 7/2007 de 12, d'abril, de l'Estatut bàsic de l'empleat públic, l'estructura i el règim de les retribucions seran els establerts per la normativa aplicable a la funció pública local i, en particular, els que resulten del Reial decret 861/1986, de retribucions dels funcionaris de l'Administració local i del Decret 214/1990, pel qual s'aprova el Reglament de personal al servei de les entitats locals. En el cas que, durant la vigència d'aquest Acord, es modifiqui el sistema de retribucions, es duran a terme les adaptacions necessàries al nou marc normatiu vigent. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 18 -->
 
 18/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -958,19 +876,14 @@ Aquests intervals comprenen tota l'escala possible entre el nivell inicial o de 
 
 b) Complement específic: està destinat a retribuir les condicions particulars d'algun lloc de treball atenent l'especial dificultat tècnica, el grau de dedicació, la responsabilitat, la incompatibilitat o les condicions en què es desenvolupa el treball (perillositat i/o penositat). Aquest complement ve determinat per la valoració de llocs de treball que acompanya la relació de llocs de treball i ha de figurar a la relació de llocs de treball en el moment de la creació del lloc de treball. Aquest complement és de caire funcional i la seva percepció dependrà exclusivament de l'exercici de l'activitat professional en funció del lloc de treball assignat i que es produeixin efectivament les condicions de treball peculiars que comporten l'assignació del subfactor corresponent 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 19 -->
 
 19/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -1008,19 +921,14 @@ Les retribucions en situació de malaltia
 
 4. L'ens local adherit dissenyarà un pla de control de l'absentisme, que publicarà al portal de transparència. També publicarà en aquest mitjà, cada sis mesos, les dades relatives a l'absentisme, classificats per causa. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 20 -->
 
 20/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -1060,19 +968,14 @@ La selecció i l'accés
 
 2. Amb caràcter general, l'accés es farà pel sistema de concurs oposició, excepte per als grups Agrupació professional, que serà concurs. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 21 -->
 
 21/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -1126,19 +1029,14 @@ f) El nivell de classificació
 
 La plantilla serà la que resulti adequada, en cada moment, per al bon funcionament dels serveis públics que 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 22 -->
 
 22/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -1185,19 +1083,14 @@ El període de prova o de pràctiques
 |Agrupacions professionals|1 mes|
 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 23 -->
 
 23/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -1241,19 +1134,14 @@ La formació
 
 Article 54 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 24 -->
 
 24/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -1291,19 +1179,14 @@ La carrera professional i la promoció professional
 
 2. La carrera professional és el conjunt ordenat d'oportunitats d'ascens i expectatives de progrés professional conforme als principis d'igualtat, mèrit i capacitat. Amb aquest objecte, les entitats definides a l'article 1 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 25 -->
 
 25/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -1345,19 +1228,14 @@ L'impuls a la promoció professional
 
 6. L'adscripció a les vacants existents dels empleats públics, que accedeixin pel sistema de promoció interna a una altra escala, s'efectuarà conforme a les preferències que aquells manifestin, segons l'ordre amb el qual figurin en la classificació definitiva del procés selectiu i sempre que reuneixin els requisits establerts per a la seva cobertura segons l'instrument d'ordenació de recursos humans de què disposin les entitats definides a l'article 1 d'aquest Acord. En tot cas, per a l'elecció de destinacions, tindran preferència sobre aquells aspirants que provinguin del torn lliure en la respectiva convocatòria. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 26 -->
 
 26/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -1411,19 +1289,14 @@ a) L'incompliment del deure de respecte a la Constitució i a l'Estatut d'autono
 
 b) Tota actuació que suposi discriminació per raó d'origen racial o ètnic, religió o conviccions, discapacitat, edat o orientació sexual, llengua, opinió, lloc de naixement o veïnatge, sexe o qualsevol altra condició o 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 27 -->
 
 27/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -1485,19 +1358,14 @@ g) L'incompliment del deure de reserva professional, pel que fa als assumptes qu
 
 h) La intervenció en un procediment administratiu havent-hi motius d'abstenció establerts per via legal 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 28 -->
 
 28/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -1555,19 +1423,14 @@ b) Acomiadament disciplinari del personal laboral, que només podrà sancionar l
 
 c) Suspensió ferma de funcions, o d'ocupació i sou en el cas del personal laboral, amb una durada màxima de 6 anys 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 29 -->
 
 29/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -1615,19 +1478,14 @@ El procediment disciplinari i les mesures provisionals
 
 9. Quan la suspensió no sigui declarada ferma, el temps de durada es computarà com de servei actiu, i s'acordarà la immediata reincorporació de l'empleat públic al seu lloc de treball, amb reconeixement de tots els drets econòmics i d'altres que siguin procedents des de la data de suspensió. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 30 -->
 
 30/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -1677,19 +1535,14 @@ El Pla d'igualtat
 
 Article 68 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 31 -->
 
 31/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -1739,19 +1592,14 @@ Els delegats sindicals
 
 1. Els centres de treball de les entitats definides a l'article 1 d'aquest Acord, que ocupin més de 250 empleats 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 32 -->
 
 32/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -1794,19 +1642,14 @@ c) A la utilització d'un local adequat en el qual puguin desenvolupar les seves
 
 d) Les seccions sindicals gestionaran una borsa d'hores amb el crèdit horari de tots els seus membres (Comitè d'empresa, Junta de personal, Delegats sindicals i Delegats de personal). Els membres de les seccions sindicals podran fer ús d'aquesta borsa d'hores sempre que la suma total de les hores realitzades en un mes no superi 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 33 -->
 
 33/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -1852,19 +1695,14 @@ El dret de reunió
 |De 31 a 100|20|
 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 34 -->
 
 34/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -1911,19 +1749,14 @@ La prevenció de riscos laborals
 
 a) Potenciar l'assoliment d'una cultura preventiva en totes les seves estructures administratives i/o 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 35 -->
 
 35/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -1973,19 +1806,14 @@ Les obligacions específiques en matèria de prevenció de riscos laborals
 
 - Tots els centres de treball municipals o amb personal municipal hauran de disposar de l'avaluació inicial de riscos laborals en el moment de procedir a la seva obertura o funcionament. Un cop efectuades les avaluacions 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 36 -->
 
 36/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -2017,19 +1845,14 @@ La coordinació de les activitats preventives
 
 2. Les entitats definides a l'article 1 d'aquest Acord informaran i donaran les instruccions adequades a les empreses que desenvolupin la seva activitat en els seus centres de treball en relació amb els riscos existents i 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 37 -->
 
 37/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -2077,19 +1900,14 @@ b) Tenir accés, amb les limitacions previstes a l'apartat 4 de l'article 22 de 
 
 c) Quan la informació estigui subjecta a les limitacions indicades, només pot ser subministrada de manera que 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 38 -->
 
 38/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -2131,19 +1949,14 @@ Les parts signatàries d'aquest Acord comú convenen que, mentre no existeixi un
 
 Les parts signatàries d'aquest Acord convenen que, en el termini màxim de sis mesos des de la seva entrada en vigor, elaboraran un model tipus de Pla d'igualtat que posaran a disposició de les entitats definides a l'article 1 d'aquest Acord, que s'hi hagin adherit i que així ho sol·licitin. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 39 -->
 
 39/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -2169,19 +1982,14 @@ ANNEX 1_parentiu.pdf
 
 (21.364.041) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 40 -->
 
 40/40 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8579 - 7.1.2022 
 
 CVE-DOGC-A-21364041-2022 
 
@@ -2193,9 +2001,6 @@ Quadre relatiu als graus de parentesc i afinitat
 <!-- Start of picture text -->
 Col·laterals  Afins Consanguinis Col·laterals<br>afins consanguinis<br>Besavis 3r<br>Avis 2n<br>Cosins 4t<br>Sogres 1r Pares 1r<br>Oncles 3r<br>Fills del Cònjuge  Cònjuge 1r Persona<br>1r<br>Interessada<br>Germans 2n<br>Cunyat 2n<br>Nora/gendre 1r Fills 1r Nebots 3r<br>Néts 2n<br>Renéts 3r<br>1r grau<br>2n grau<br>3r grau<br>4t grau<br><!-- End of picture text -->
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 

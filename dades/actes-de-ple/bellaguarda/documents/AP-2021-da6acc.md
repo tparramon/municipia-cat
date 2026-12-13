@@ -92,7 +92,6 @@ Pel providència d’alcaldia de data 1 de juliol de 2021 s’inicia l’expedie
 
 _FONAMENTS DE DRET_ 
 
-Pl. Escoles, 10 – Telèfon  973 124004 Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.ddl.net
 
 <!-- pàgina 3 -->
 
@@ -118,7 +117,6 @@ Primer.- Aprovar l’expedient de modificació de crèdit 02/2021 de crèdit ext
 
 Segon.- Exposar al públic aquest expedient, durant el termini reglamentari de quinze dies hàbils, mitjançant un edicte al tauler d’anuncis i al Butlletí _Oficial de la Província_ . Si no es presenten reclamacions, l’acord serà ferm. En cas contrari, el 
 
-Pl. Escoles, 10 – Telèfon  973 124004 Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.ddl.net
 
 <!-- pàgina 4 -->
 
@@ -159,7 +157,6 @@ Pel providència d’alcaldia de data 1 de juliol de 2021 s’inicia l’expedie
 
 _FONAMENTS DE DRET_ 
 
-Pl. Escoles, 10 – Telèfon  973 124004 Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.ddl.net
 
 <!-- pàgina 5 -->
 
@@ -187,7 +184,6 @@ Primer.- Aprovar l’expedient de modificació de crèdit 03/2021 de crèdit ext
 
 Segon.- Exposar al públic aquest expedient, durant el termini reglamentari de quinze dies hàbils, mitjançant un edicte al tauler d’anuncis i al Butlletí _Oficial de la Província_ . Si no es presenten reclamacions, l’acord serà ferm. En cas contrari, el Ple disposarà del termini d’un mes, comptat des de la finalització del període d’exposició pública, per resoldre-les. 
 
-Pl. Escoles, 10 – Telèfon  973 124004 Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.ddl.net
 
 <!-- pàgina 6 -->
 
@@ -223,7 +219,6 @@ RESOLC:
 
 Primer.- Aprovar el projecte per realitzar l’actuació “Finalització de la planta primera del consultori mèdic”, amb un pressupost d’execució per contracta de 68.593,243 euros (IVA inclòs). 
 
-Pl. Escoles, 10 – Telèfon  973 124004 Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.ddl.net
 
 <!-- pàgina 7 -->
 
@@ -257,7 +252,6 @@ Per tot això,
 
 Primer.- Aprovar el projecte per realitzar l’actuació “Ampliació bar poliesportiu de Bellaguarda”, amb un pressupost d’execució per contracta de  54.167,30 euros (IVA inclòs). 
 
-Pl. Escoles, 10 – Telèfon  973 124004 Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.ddl.net
 
 <!-- pàgina 8 -->
 
@@ -279,4 +273,3 @@ La Secretària-interventora, Vist i plau L’Alcalde, MARIA CARME Firmado digita
 
 MªCarme Piñol Abella Olegari Alberich Vidal 
 
-Pl. Escoles, 10 – Telèfon  973 124004 Fax 973 124140 – 25177  Bellaguarda (Lleida) e-mail :  ajuntament@bellaguarda.ddl.net

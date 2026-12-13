@@ -47,7 +47,6 @@ Josep Vaqué i Capdevila
 
 <!-- pàgina 2 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 30/05/2016 
 
 4. Aprovar si s’escau la moció que presenta la Candidatura d’Unitat Popular (CUPPA) per retirar el títol d’alcalde honorari i perpetu al Sr Francisco Franco, atorgat per aquest Ajuntament en data 31/03/1964. 
 
@@ -67,7 +66,6 @@ A fi de donar compliment amb allò que s'indica en els articles 25 i 26.4 de la 
 
 <!-- pàgina 3 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 30/05/2016 
 
 ## **<u>TITULARS:</u>** 
 
@@ -94,7 +92,6 @@ Comunicar aquest Decret a la Junta Electoral de Zona, mitjançant certificat acr
 
 <!-- pàgina 4 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 30/05/2016 
 
 ## **2.- Aprovació si s’escau del text definitiu de la proposta de modificació puntual núm. 2/2016 del POUM dels Guiamets.** 
 
@@ -126,7 +123,6 @@ PROMOTOR
 
 <!-- pàgina 5 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 30/05/2016 
 
 **PAU JANSÀ I OLIVÉ** ARQUITECTE **ÍNDEX:** ÍNDEX ANTECEDENTS PLANEJAMENT VIGENT OBJECTE I JUSTIFICACIÓ DE LA MODIFICACIÓ PROMOTOR I REDACTOR DE LA MODIFICACIÓ PUNTUAL ESTRUCTURA DE LA PROPIETAT ÀMBIT DE LA MODIFICACIÓ PROPOSTA DE MODIFICACIÓ ESTUDI ECONÒMIC REQUERIMENTS DEL TEXT REFÓS DE LA LLEI D’URBANISME Agenda i avaluació econòmica i financera, art. 59.1.e LUC Informe mediambiental, art. 59.1.f LUC Informe de la mobilitat, 59.3.c LUC Memòria social, art. 59.1.h LUC Informe de sostenibilitat econòmica PLÀNOLS 
 
@@ -150,7 +146,6 @@ la situació de greuge que representa que els propietaris de les finques que hi 
 
 <!-- pàgina 6 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 30/05/2016 
 
 accés pel carrer Onze de Setembre no participin en les despeses de les obres d’urbanització del mateix. 
 
@@ -176,7 +171,6 @@ D’acord amb les dades cadastrals de que disposa l’Ajuntament dels Guiamets l
 
 <!-- pàgina 7 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 30/05/2016 
 
 1126915CF1512E0001BB En investigació Onze de Setembre, 12 1126912CF1512E0001HB Luisa Perpiñà Giné Onze de Setembre, 14 1126911CF1512E0001UB Luisa Perpiñà Giné Onze de Setembre, 11 1125417CF1512E0001DB Joaquim Martínez Castellví Onze de Setembre, 13 1125419CF1512E0001IB Julián Folch Vernet Onze de Setembre, 15 1125420CF1512E0001DB Maria Lourdes Castellví Giné **ÀMBIT DE LA MODIFICACIÓ** L’àmbit d’actuació de la present modificació se situa en l’extrem oest del nucli urbà del poble dels Guiamets, a la vora sud de la carretera TV-3031, i al nord de la piscina municipal. L’àmbit afectat per aquesta Modificació puntual del POUM està classificat pel planejament vigent com a Sòl Urbà, d’acord amb aquest planejament. En concret s’afecten sòls qualificats com a Adossades front mínim 8m (Clau 5a1), i Habitatge aparellat en parcel.la 220 m2 o Habitatge aïllat en parcel.la 280 m2 (Clau 6a1). **PROPOSTA DE MODIFICACIÓ. NORMATIVA.** Aquesta Modificació puntual afecta tant la normativa urbanística com els plànols d’ordenació del POUM vigent. En la documentació gràfica els canvis que comporta aquest document es recullen exclusivament en el plànol normatiu d’Ordenació, O.1 Ordenació del sòl urbà (Full 1 de 1). Pel que fa a la normativa urbanística s’afecta, únicament, l’article 104 corresponent a Definició i característiques del Polígons d’Actuació Urbanística, a la que afegirem l’article 104bis, que quedarà com segueix: **_Article 104bis Definició i característiques del Polígon d'Actuació Urbanística número 3, PAU-3._ PAU 03. POLÍGON D'ACTUACIÓ URBANÍSTICA N. 3 a.- Definició, àmbit i superfície** 
 
@@ -192,7 +186,6 @@ L'objectiu de la delimitació d'aquest àmbit, és la de ajudar a completar la u
 
 <!-- pàgina 8 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 30/05/2016 
 
 del carrer Onze de Setembre, en quan a suportar la part proporcional dels costos de la obra urbanitzadora del PAU-1. 
 
@@ -204,7 +197,6 @@ del carrer Onze de Setembre, en quan a suportar la part proporcional dels costos
 
 <!-- pàgina 9 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 30/05/2016 
 
 5a1 Sub-zona unifamiliar adossada parcel·la petita 1.026,04 48,22 6a1 Sub-zona parcel·la petita edificació aïllada o aparellada 1.101,73 51,78 Totals 2.127,77 100% **j.- Documentació gràfica** Plànol ordenació. **ESTUDI ECONÒMIC Quantificació dels costos d’urbanització.** 
 
@@ -218,7 +210,6 @@ La modificació proposada no suposa canvis en l’agenda i avaluació econòmica
 
 <!-- pàgina 10 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 30/05/2016 
 
 ### **1.2 Informe mediambiental (art. 59.1.f LUC)** 
 
@@ -260,7 +251,6 @@ Els Guiamets, maig de 2016 L’arquitecte, Pau Jansà i Olivé
 
 <!-- pàgina 11 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 30/05/2016 
 
 La Mònica comenta que el seu grup s’abstindrà ja que consideren que amb la modificació puntual s’ha desvirtuat la proposta inicial, ja que amb el POUM es suportaven els costos de la urbanització sobre la parcel·la matriu i creuen que cal no repercutir sobre els veïns del carrer. També comenta que s’hauria hagut de fer alguna reunió informativa als veïns. 
 
@@ -292,7 +282,6 @@ D'una banda l’Il·lm. Sr. MIQUEL PERELLÓ SEGURA, com a Alcalde de l'Ajuntamen
 
 <!-- pàgina 12 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 30/05/2016 
 
 D'altra banda, l’Il·lm. Sr. ÒSCAR SERRANO I DAURA, com a president del Consorci de la Serra de Llaberia, assistit en aquest acte pel JARKOV REVERTÉ en qualitat de secretari accidental de l'esmentat Consorci. 
 
@@ -330,7 +319,6 @@ Les finalitats del Consorci són :
 
 <!-- pàgina 13 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 30/05/2016 
 
 **Tercer.** La Generalitat de Catalunya a través del Decret 328/1992, de 14 de desembre, crea el Pla d'Espais d’Interès Natural (PEIN). En la primera delimitació, l'EIN de la Serra de Llaberia s'estenia pels 6 municipis que integren el Consorci de la Serra de Llaberia (creat al 2004). Posteriorment, amb l'acord de govern GOV/112/2006 es va crear la figura de la Xarxa Natura 2000. Això va comportar que l'EIN de la Serra de Llaberia s'ampliés i es va definir l'actual delimitació, amb un total de 12 municipis. Amb aquesta nova delimitació una part del municipi dels Guiamets va entrar a formar part de l'EIN i Xarxa Natura 2000 de la Serra de Llaberia i Muntanyes de Tivissa i Vandellós. 
 
@@ -354,7 +342,6 @@ El Consorci de la Serra de Llaberia es compromet a oferir els següents serveis:
 
 <!-- pàgina 14 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 30/05/2016 
 
 - Realitzar assessorament en la gestió del territori i l'obtenció de recursos i col·laboracions per a dur a terme actuacions a l'espai natural. En el cas d'aconseguir un ajut o subvenció el Consorci cobrarà una taxa per la redacció de projectes i la direcció de l'obra que podrà finançar-se amb la partida de despeses generals de la pròpia actuació subvencionada. 
 
@@ -382,7 +369,6 @@ Col·laborar amb el Consorci de la Serra de Llaberia pera la gestió dels espais
 
 <!-- pàgina 15 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 30/05/2016 
 
 Fer constar la col·laboració del Consorci de la Serra de Llaberia en la publicitat de les actuacions que s'hagin fet fruit del present acord. 
 
@@ -408,7 +394,6 @@ Resoldre incidències no previstes al Conveni.
 
 <!-- pàgina 16 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 30/05/2016 
 
 ## **Sisè. Aportació per part de l'Ajuntament al Consorci de la Serra de Llaberia** 
 
@@ -436,7 +421,6 @@ I perquè així consti, en prova de conformitat, ambdues parts signen aquest doc
 
 <!-- pàgina 17 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 30/05/2016 
 
 ## <u>ACORDS</u> 
 
@@ -470,7 +454,6 @@ Candidatura d’Unitat Popular- Poble Actiu, Els Guiamets maig de 2016.
 
 <!-- pàgina 18 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 30/05/2016 
 
 Sense cap mes assumpte a tractar, s’aixeca la Sessió, essent l’hora que s’assenyala en l’encapçalament, la qual cosa com a Secretari, en dono fe. 
 

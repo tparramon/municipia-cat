@@ -45,11 +45,9 @@ Data creació: Març 2022
 
 <!-- pàgina 2 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: f4eff4d8-281e-4355-a9c6-38a61a1c8241 Origen: Administració Identificador document original: ES_L01081000_2022_16272384 Data d'impressió: 21/03/2022 21:33:35 Pàgina 2 de 15 
 
-EXPEDIENT X2022000072 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -91,7 +89,6 @@ ALT EMPORDÀ - 17723, BIURE – Carrer Nou, 3 – Tel. 972 52 92 91 – ajuntame
 
 DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2022000072 
 
 AJUNTAMENT 
 
@@ -138,11 +135,9 @@ Registre d’entrada i sortides de documents
 
 <!-- pàgina 4 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: f4eff4d8-281e-4355-a9c6-38a61a1c8241 Origen: Administració Identificador document original: ES_L01081000_2022_16272384 Data d'impressió: 21/03/2022 21:33:35 Pàgina 4 de 15 
 
-EXPEDIENT X2022000072 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -175,11 +170,9 @@ ALT EMPORDÀ - 17723, BIURE – Carrer Nou, 3 – Tel. 972 52 92 91 – ajuntame
 
 <!-- pàgina 5 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2022000072 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -217,7 +210,6 @@ ALT EMPORDÀ - 17723, BIURE – Carrer Nou, 3 – Tel. 972 52 92 91 – ajuntame
 
 DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2022000072 
 
 AJUNTAMENT 
 
@@ -264,11 +256,9 @@ ALT EMPORDÀ - 17723, BIURE – Carrer Nou, 3 – Tel. 972 52 92 91 – ajuntame
 
 <!-- pàgina 7 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: f4eff4d8-281e-4355-a9c6-38a61a1c8241 Origen: Administració Identificador document original: ES_L01081000_2022_16272384 Data d'impressió: 21/03/2022 21:33:35 Pàgina 7 de 15 
 
-EXPEDIENT X2022000072 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -306,7 +296,6 @@ ALT EMPORDÀ - 17723, BIURE – Carrer Nou, 3 – Tel. 972 52 92 91 – ajuntame
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: f4eff4d8-281e-4355-a9c6-38a61a1c8241 Origen: Administració Identificador document original: ES_L01081000_2022_16272384 Data d'impressió: 21/03/2022 21:33:35 Pàgina 8 de 15 
 
-EXPEDIENT X2022000072 
 
 AJUNTAMENT 
 
@@ -346,11 +335,9 @@ ALT EMPORDÀ - 17723, BIURE – Carrer Nou, 3 – Tel. 972 52 92 91 – ajuntame
 
 <!-- pàgina 9 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: f4eff4d8-281e-4355-a9c6-38a61a1c8241 Origen: Administració Identificador document original: ES_L01081000_2022_16272384 Data d'impressió: 21/03/2022 21:33:35 Pàgina 9 de 15 
 
-EXPEDIENT X2022000072 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -386,11 +373,9 @@ ALT EMPORDÀ - 17723, BIURE – Carrer Nou, 3 – Tel. 972 52 92 91 – ajuntame
 
 <!-- pàgina 10 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: f4eff4d8-281e-4355-a9c6-38a61a1c8241 Origen: Administració Identificador document original: ES_L01081000_2022_16272384 Data d'impressió: 21/03/2022 21:33:35 Pàgina 10 de 15 
 
-EXPEDIENT X2022000072 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -440,7 +425,6 @@ ALT EMPORDÀ - 17723, BIURE – Carrer Nou, 3 – Tel. 972 52 92 91 – ajuntame
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: f4eff4d8-281e-4355-a9c6-38a61a1c8241 Origen: Administració Identificador document original: ES_L01081000_2022_16272384 Data d'impressió: 21/03/2022 21:33:35 Pàgina 11 de 15 
 
-EXPEDIENT X2022000072 
 
 AJUNTAMENT 
 
@@ -483,11 +467,9 @@ ALT EMPORDÀ - 17723, BIURE – Carrer Nou, 3 – Tel. 972 52 92 91 – ajuntame
 
 <!-- pàgina 12 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: f4eff4d8-281e-4355-a9c6-38a61a1c8241 Origen: Administració Identificador document original: ES_L01081000_2022_16272384 Data d'impressió: 21/03/2022 21:33:35 Pàgina 12 de 15 
 
-EXPEDIENT X2022000072 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -526,7 +508,6 @@ ALT EMPORDÀ - 17723, BIURE – Carrer Nou, 3 – Tel. 972 52 92 91 – ajuntame
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: f4eff4d8-281e-4355-a9c6-38a61a1c8241 Origen: Administració Identificador document original: ES_L01081000_2022_16272384 Data d'impressió: 21/03/2022 21:33:35 Pàgina 13 de 15 
 
-EXPEDIENT X2022000072 
 
 AJUNTAMENT 
 
@@ -570,11 +551,9 @@ ALT EMPORDÀ - 17723, BIURE – Carrer Nou, 3 – Tel. 972 52 92 91 – ajuntame
 
 <!-- pàgina 14 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT DOC_AMPLIA 
 
-EXPEDIENT X2022000072 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -614,11 +593,9 @@ ALT EMPORDÀ - 17723, BIURE – Carrer Nou, 3 – Tel. 972 52 92 91 – ajuntame
 
 <!-- pàgina 15 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT DOC_AMPLIA Codi Segur de Verificació: f4eff4d8-281e-4355-a9c6-38a61a1c8241 Origen: Administració Identificador document original: ES_L01081000_2022_16272384 Data d'impressió: 21/03/2022 21:33:35 Pàgina 15 de 15 
 
-EXPEDIENT X2022000072 
 
 SIGNATURES Cap signatura aplicada 
 

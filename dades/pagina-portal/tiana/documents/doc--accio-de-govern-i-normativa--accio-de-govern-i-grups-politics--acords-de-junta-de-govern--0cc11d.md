@@ -48,7 +48,6 @@ Assisteix també la interventora accidental Sra. Àngels Ros Artea.
 
 <!-- pàgina 2 -->
 
-JGL220524 
 
 **<mark>ESPAI PETANCA DIA 14 DE JUNY. 15.- EXPEDIENT 1645/2024. SOL·LICITUD AFA ESCOLA BRESSOL EL MÉS PETIT DE TOTS, UTILITZACIÓ ESPAIS. 16.- EXPEDIENT 1393/2024. URBANISME - COMUNICACIÓ DE PRIMERA OCUPACIÓ</mark>** 
 
@@ -84,7 +83,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 3 -->
 
-JGL220524 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -124,7 +122,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 4 -->
 
-JGL220524 
 
 <mark>persones a Port Aventura, a favor de, KLOUSNER SL per un import 1.424,82 euros, de conformitat amb l’oferta presentada per registre en 2024-E-RC-1959  i en data 9/5/2024 .</mark> 
 
@@ -160,7 +157,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 5 -->
 
-JGL220524 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -200,7 +196,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 6 -->
 
-JGL220524 
 
 <mark>de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -239,7 +234,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 7 -->
 
-JGL220524 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -273,7 +267,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 8 -->
 
-JGL220524 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -307,7 +300,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 9 -->
 
-JGL220524 
 
 <mark>pk3+170, així com la liquidació núm. 202403674 corresponent a l’aportació municipal d’aquestes obres.</mark> 
 
@@ -343,7 +335,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL220524 
 
 # **<mark>ESPAI PETANCA DIA 14 DE JUNY.</mark>** 
 
@@ -381,7 +372,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 11 -->
 
-JGL220524 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -423,7 +413,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 12 -->
 
-JGL220524 
 
 <mark>següent:</mark> 
 
@@ -447,7 +436,6 @@ _<mark>Una vegada executada l'obra es recorda que serà d'apliació el SUA1 Segu
 
 <!-- pàgina 13 -->
 
-JGL220524 
 
 _<mark>davant risc de caigudes. PRESSUPOST OBRA 15.150,00€ Fiança residus ,00€ Ocupació via pública €”=</mark>_ 
 
@@ -471,7 +459,6 @@ _<mark>="1.- Antecedents Promotor: M. R. G. Tècnics del projecte: M. S. R. Ubic
 
 <!-- pàgina 14 -->
 
-JGL220524 
 
 _<mark>-ORDENANÇA METROPOLITANA DE REHABILITACIÓ ES COMPLEIX -Ordenança de construcció sostenible ES COMPLEIX</mark>_ 
 
@@ -519,7 +506,6 @@ _<mark>Fiança residus ,00€ Ocupació via pública €”=</mark>_
 
 <!-- pàgina 15 -->
 
-JGL220524 
 
 <mark>s’autoritza la construcció de la piscina, aquesta NO ES PODRÀ OMPLIR.</mark> 
 
@@ -553,7 +539,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 16 -->
 
-JGL220524 
 
 <mark>públic amb la instal·lació d’una terrassa formada per 12 taules col·locades seguint la línies de façana, a partir del dia 21 de juny del 2024 fins el 15 de setembre del 2024, d’acord amb el croquis presentat i sotmesa a les següents condicions funcionals:</mark> 
 
@@ -589,7 +574,6 @@ JGL220524
 
 <!-- pàgina 17 -->
 
-JGL220524 
 
 <mark>l'enllumenament per a la protecció del medi nocturn.</mark> 
 
@@ -629,7 +613,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 18 -->
 
-JGL220524 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023, de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 

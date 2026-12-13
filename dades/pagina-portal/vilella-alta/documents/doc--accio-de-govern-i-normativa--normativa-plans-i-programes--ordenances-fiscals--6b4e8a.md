@@ -87,9 +87,7 @@ La quota de l’Impost és la resultant d’aplicar a la base imposable el tipus
 
    - a) El pressupost de la instal·lació, construcció o obra presentat pels interessats, sempre que aquest hagi estat visat pel Col·legi Oficial corresponent. 
 
-Plaça de les Eres, 1. 43375 La Vilella Alta (Priorat - Tarragona) Tel. 977 83 93 75 - aj.vilellaalta@altanet.org 
 
-SIGNAT ELECTRÒNICAMENT PER: Jordi Argiles Serres - DNI ** (TCAT) el dia 19/12/2025 a les 11:02:36
 
 <!-- pàgina 3 -->
 
@@ -118,9 +116,7 @@ Cas que de la liquidació resultés un import a retornar, s’ordenarà la devol
 
 4. La liquidació a que es refereix l’apartat 6 no impedirà en cap cas les actuacions de verificació de dades, de comprovació limitada o d’inspecció que siguin procedents. 
 
-Plaça de les Eres, 1. 43375 La Vilella Alta (Priorat - Tarragona) Tel. 977 83 93 75 - aj.vilellaalta@altanet.org 
 
-SIGNAT ELECTRÒNICAMENT PER: Jordi Argiles Serres - DNI ** (TCAT) el dia 19/12/2025 a les 11:02:36
 
 <!-- pàgina 4 -->
 
@@ -153,9 +149,7 @@ La Vilella Alta a data de la signatura electrònica
 L’alcalde Jordi Argiles Serres 
 
 
-Plaça de les Eres, 1. 43375 La Vilella Alta (Priorat - Tarragona) Tel. 977 83 93 75 - aj.vilellaalta@altanet.org 
 
-SIGNAT ELECTRÒNICAMENT PER: Jordi Argiles Serres - DNI ** (TCAT) el dia 19/12/2025 a les 11:02:36
 
 <!-- pàgina 5 -->
 
@@ -203,7 +197,6 @@ Plaça de les Eres, 1. 43375 La Vilella Alta (Priorat - Tarragona)
 
 Tel. 977 83 93 75 - aj.vilellaalta@altanet.org 
 
-SIGNAT ELECTRÒNICAMENT PER: Jordi Argiles Serres - DNI ** (TCAT) el dia 19/12/2025 a les 11:02:36
 
 <!-- pàgina 6 -->
 
@@ -241,9 +234,7 @@ SIGNAT ELECTRÒNICAMENT PER: Jordi Argiles Serres - DNI ** (TCAT) el dia 19/12/2
 |7.1|Balnearis. Biblioteques. Hotels de 4 estrelles. Centres d investigació i<br>laboratoris universitàries. Centres penitenciaris. Estacions, Aeroports i<br>terminals de transports. Facultats i escoles universitàries. Edifici aïllat (4<br>façanes)|<br> <br> <br>1.452,36 €/m2|
 
 
-Plaça de les Eres, 1. 43375 La Vilella Alta (Priorat - Tarragona) Tel. 977 83 93 75 - aj.vilellaalta@altanet.org 
 
-SIGNAT ELECTRÒNICAMENT PER: Jordi Argiles Serres - DNI ** (TCAT) el dia 19/12/2025 a les 11:02:36
 
 <!-- pàgina 7 -->
 
@@ -265,9 +256,7 @@ SIGNAT ELECTRÒNICAMENT PER: Jordi Argiles Serres - DNI ** (TCAT) el dia 19/12/2
 |12.1|Botigues i comerços amb activitat. Estables de cria intensiva i escorxadors<br>Sales d’ usos múltiples. Edifici aïllat(4 façanes)|.<br>893,76 €/m2|
 
 
-Plaça de les Eres, 1. 43375 La Vilella Alta (Priorat - Tarragona) Tel. 977 83 93 75 - aj.vilellaalta@altanet.org 
 
-SIGNAT ELECTRÒNICAMENT PER: Jordi Argiles Serres - DNI ** (TCAT) el dia 19/12/2025 a les 11:02:36
 
 <!-- pàgina 8 -->
 
@@ -311,9 +300,7 @@ Sobre les quantitats anteriors s’apliquen els següents coeficients de rectifi
 |Rehabilitació de façanes amb substitució de fusteria o tancaments (aplicada a la<br>superfície de la façana)|<br>0,50|
 
 
-Plaça de les Eres, 1. 43375 La Vilella Alta (Priorat - Tarragona) Tel. 977 83 93 75 - aj.vilellaalta@altanet.org 
 
-SIGNAT ELECTRÒNICAMENT PER: Jordi Argiles Serres - DNI ** (TCAT) el dia 19/12/2025 a les 11:02:36
 
 <!-- pàgina 9 -->
 
@@ -338,7 +325,5 @@ Els imports de les fiances que s han de constituir es detalla, amb caràcter gen
 Per l’arranjament de Façanes es bonificarà el 95 % del tribut 
 
 
-Plaça de les Eres, 1. 43375 La Vilella Alta (Priorat - Tarragona) Tel. 977 83 93 75 - aj.vilellaalta@altanet.org 
 
-SIGNAT ELECTRÒNICAMENT PER: Jordi Argiles Serres - DNI ** (TCAT) el dia 19/12/2025 a les 11:02:36
 

@@ -62,7 +62,6 @@ SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000023-2025 
 
 Codi Segur de Verificació: 462c77f2-d4b5-4d41-b509-799d14a7cb0a Origen: Administració Identificador documento: ES_L01081000_2025_26315873 Data d'impressió: 22/12/2025 11:05:23 Pàgina 2 de 10 
 
@@ -103,9 +102,7 @@ Vist el que estableix la Llei 38/2003, de 17 de novembre, General de subvencions
 
 <!-- pàgina 3 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000023-2025 
 
 Codi Segur de Verificació: 462c77f2-d4b5-4d41-b509-799d14a7cb0a Origen: Administració Identificador documento: ES_L01081000_2025_26315873 Data d'impressió: 22/12/2025 11:05:23 Pàgina 3 de 10 
 
@@ -152,9 +149,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 4 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000023-2025 
 
 Codi Segur de Verificació: 462c77f2-d4b5-4d41-b509-799d14a7cb0a Origen: Administració Identificador documento: ES_L01081000_2025_26315873 Data d'impressió: 22/12/2025 11:05:23 Pàgina 4 de 10 
 
@@ -195,9 +190,7 @@ MLV amb DNI **65956** amb una nota d’accés a la universitat de 7,694.
 
 <!-- pàgina 5 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000023-2025 
 
 Codi Segur de Verificació: 462c77f2-d4b5-4d41-b509-799d14a7cb0a Origen: Administració Identificador documento: ES_L01081000_2025_26315873 Data d'impressió: 22/12/2025 11:05:23 Pàgina 5 de 10 
 
@@ -232,9 +225,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 6 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000023-2025 
 
 Codi Segur de Verificació: 462c77f2-d4b5-4d41-b509-799d14a7cb0a Origen: Administració Identificador documento: ES_L01081000_2025_26315873 Data d'impressió: 22/12/2025 11:05:23 Pàgina 6 de 10 
 
@@ -269,9 +260,7 @@ Vista la documentació presentada pel Sr. J.S.T., amb DNI número ***6934**, rel
 
 <!-- pàgina 7 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000023-2025 
 
 Codi Segur de Verificació: 462c77f2-d4b5-4d41-b509-799d14a7cb0a Origen: Administració Identificador documento: ES_L01081000_2025_26315873 Data d'impressió: 22/12/2025 11:05:23 Pàgina 7 de 10 
 
@@ -312,9 +301,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 8 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000023-2025 
 
 Codi Segur de Verificació: 462c77f2-d4b5-4d41-b509-799d14a7cb0a Origen: Administració Identificador documento: ES_L01081000_2025_26315873 Data d'impressió: 22/12/2025 11:05:23 Pàgina 8 de 10 
 
@@ -347,7 +334,6 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 9 -->
 
-EXPEDIENT 1046-000023-2025 
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 462c77f2-d4b5-4d41-b509-799d14a7cb0a Origen: Administració Identificador documento: ES_L01081000_2025_26315873 Data d'impressió: 22/12/2025 11:05:23 Pàgina 9 de 10 
 
@@ -374,9 +360,7 @@ Número de registre Número de document Import factura O P E Descripció aplicac
 
 <!-- pàgina 10 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000023-2025 
 
 Codi Segur de Verificació: 462c77f2-d4b5-4d41-b509-799d14a7cb0a Origen: Administració Identificador documento: ES_L01081000_2025_26315873 Data d'impressió: 22/12/2025 11:05:23 Pàgina 10 de 10 
 

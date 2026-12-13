@@ -32,11 +32,8 @@ Página **1** de **100**
 
 <!-- pàgina 2 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -77,9 +74,7 @@ Registre d’Activitats de Tractament
 |**32. GESTIÓ URBANÍSTICA ..................................................................................................................................75**|
 
 
-Model Versió : 31 
 
-Página **2** de **100**
 
 <!-- pàgina 3 -->
 
@@ -99,17 +94,12 @@ Página **2** de **100**
 |**44. TAULETES AMB SIGNATURA BIOMÈTRICA.................................**|**..................................**|**..........................99**|
 
 
-Model Versió : 31 
 
-Página **3** de **100**
 
 <!-- pàgina 4 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -125,17 +115,12 @@ Protecció de Dades i Transparència Àrea de Concertació i Assistència Munici
 
 Telèfon: 977-29-66-99 
 
-Model Versió : 31 
 
-Página **4** de **100**
 
 <!-- pàgina 5 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -193,17 +178,12 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Model Versió : 31 
 
-Página **5** de **100**
 
 <!-- pàgina 6 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -221,17 +201,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **6** de **100**
 
 <!-- pàgina 7 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -291,17 +266,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 <u>Cercador de Taules d’Avaluació i Accés Documental</u> 
 
-Model Versió : 31 
 
-Página **7** de **100**
 
 <!-- pàgina 8 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -309,17 +279,12 @@ Registre d’Activitats de Tractament
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **8** de **100**
 
 <!-- pàgina 9 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -375,17 +340,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Es conservaran durant el temps necessari per complir amb la finalitat per a la qual es van demanar i per determinar les possibles responsabilitats que es puguin derivar d'aquesta 
 
-Model Versió : 31 
 
-Página **9** de **100**
 
 <!-- pàgina 10 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -399,17 +359,12 @@ finalitat i del tractament de les dades. És aplicable el que disposa la normati
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **10** de **100**
 
 <!-- pàgina 11 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -483,17 +438,12 @@ Dades tractades:
 
 - Dades bancàries 
 
-Model Versió : 31 
 
-Página **11** de **100**
 
 <!-- pàgina 12 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -537,17 +487,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **12** de **100**
 
 <!-- pàgina 13 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -605,17 +550,12 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 31 
 
-Página **13** de **100**
 
 <!-- pàgina 14 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -635,17 +575,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **14** de **100**
 
 <!-- pàgina 15 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -705,17 +640,12 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 31 
 
-Página **15** de **100**
 
 <!-- pàgina 16 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -741,17 +671,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **16** de **100**
 
 <!-- pàgina 17 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -807,17 +732,12 @@ Dades tractades:
 
 Jutjats 
 
-Model Versió : 31 
 
-Página **17** de **100**
 
 <!-- pàgina 18 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -845,17 +765,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **18** de **100**
 
 <!-- pàgina 19 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -917,17 +832,12 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 31 
 
-Página **19** de **100**
 
 <!-- pàgina 20 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -995,17 +905,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 - permanent. 
 
-Model Versió : 31 
 
-Página **20** de **100**
 
 <!-- pàgina 21 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1023,17 +928,12 @@ Registre d’Activitats de Tractament
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **21** de **100**
 
 <!-- pàgina 22 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1091,17 +991,12 @@ k) Signatura
 
 ### **Categories de persones destinatàries** 
 
-Model Versió : 31 
 
-Página **22** de **100**
 
 <!-- pàgina 23 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1139,17 +1034,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **23** de **100**
 
 <!-- pàgina 24 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1207,17 +1097,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 31 
 
-Página **24** de **100**
 
 <!-- pàgina 25 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1237,17 +1122,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **25** de **100**
 
 <!-- pàgina 26 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1315,17 +1195,12 @@ Dades tractades:
 
 ### **Categories de persones destinatàries** 
 
-Model Versió : 31 
 
-Página **26** de **100**
 
 <!-- pàgina 27 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1357,17 +1232,12 @@ Termini: deu anys per a tota la documentació aportada pel licitador que resulti
 
 ● **Codi TAAD 638** Operacions de crèdit per a inversions. **Resolució:** Destrucció total en el termini de sis anys des de la data de remissió del Compte General de l’exercici de cancel·lació del crèdit a la Sindicatura de Comptes 
 
-Model Versió : 31 
 
-Página **27** de **100**
 
 <!-- pàgina 28 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1391,17 +1261,12 @@ Termini: quinze anys des de l'extinció de l'explotació de la concessió de les
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **28** de **100**
 
 <!-- pàgina 29 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1453,17 +1318,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l’article 6 del R
 
 No es preveuen 
 
-Model Versió : 31 
 
-Página **29** de **100**
 
 <!-- pàgina 30 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1481,17 +1341,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **30** de **100**
 
 <!-- pàgina 31 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1547,17 +1402,12 @@ Dades tractades:
 
 No es comunicaran les dades, tret que hi hagi una obligació legal. 
 
-Model Versió : 31 
 
-Página **31** de **100**
 
 <!-- pàgina 32 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1579,17 +1429,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **32** de **100**
 
 <!-- pàgina 33 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1647,17 +1492,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 31 
 
-Página **33** de **100**
 
 <!-- pàgina 34 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1673,17 +1513,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **34** de **100**
 
 <!-- pàgina 35 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1739,17 +1574,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
-Model Versió : 31 
 
-Página **35** de **100**
 
 <!-- pàgina 36 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1779,17 +1609,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **36** de **100**
 
 <!-- pàgina 37 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1847,17 +1672,12 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 31 
 
-Página **37** de **100**
 
 <!-- pàgina 38 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1887,17 +1707,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **38** de **100**
 
 <!-- pàgina 39 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -1961,17 +1776,12 @@ Circumstància aplicable: RGPD 9.2.f) Tractament necessari per a la formulació,
 
 - Als Jutjats que correspongui 
 
-Model Versió : 31 
 
-Página **39** de **100**
 
 <!-- pàgina 40 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2021,17 +1831,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **40** de **100**
 
 <!-- pàgina 41 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2091,17 +1896,12 @@ Dades tractades:
 
 **Categories especials de dades** : No 
 
-Model Versió : 31 
 
-Página **41** de **100**
 
 <!-- pàgina 42 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2131,17 +1931,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **42** de **100**
 
 <!-- pàgina 43 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2203,17 +1998,12 @@ Dades tractades:
 
 -Circumstància aplicable: RGPD: 9.2.b) Tractament necessari per complir obligacions i per exercir els drets específics del responsable del tractament o l’interessat, en l’àmbit del dret laboral i de la seguretat i la protecció social 
 
-Model Versió : 31 
 
-Página **43** de **100**
 
 <!-- pàgina 44 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2249,17 +2039,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **44** de **100**
 
 <!-- pàgina 45 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2317,17 +2102,12 @@ Dades tractades:
 
 - Telèfon 
 
-Model Versió : 31 
 
-Página **45** de **100**
 
 <!-- pàgina 46 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2395,17 +2175,12 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 En la tramitació d’expedients  per assetjament, No es cedeixen dades a tercers. Accés restringit de les dades a les persones que gestionen la prevenció i tractament de 
 
-Model Versió : 31 
 
-Página **46** de **100**
 
 <!-- pàgina 47 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2441,17 +2216,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Termini: 10 anys des de la data de jubilació o defunció del treballador o treballadora 
 
-Model Versió : 31 
 
-Página **47** de **100**
 
 <!-- pàgina 48 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2485,17 +2255,12 @@ Registre d’Activitats de Tractament
 
 **Codi TAAD 801: Expedients d’inspecció de treball** . Avaluació: Disposició: eliminació total. Termini: deu anys. 
 
-Model Versió : 31 
 
-Página **48** de **100**
 
 <!-- pàgina 49 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2521,17 +2286,12 @@ Registre d’Activitats de Tractament
 
 **Codi TAAD 1006: Negociació col·lectiva de les condicions de treball dels empleats públics.** Avaluació: Disposició: conservació permanent de les actes i eliminació total de la resta de documentació. Termini: quatre anys des de la signatura de l’acta 
 
-Model Versió : 31 
 
-Página **49** de **100**
 
 <!-- pàgina 50 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2553,17 +2313,12 @@ Registre d’Activitats de Tractament
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **50** de **100**
 
 <!-- pàgina 51 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2631,17 +2386,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 31 
 
-Página **51** de **100**
 
 <!-- pàgina 52 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2673,17 +2423,12 @@ Pel que fa als terminis de conservació s’aplicaran els que es corresponen a l
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **52** de **100**
 
 <!-- pàgina 53 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2735,17 +2480,12 @@ Tramitació, modificació i gestió del pressupost. Realitzar el registre d'oper
 
 Sindicatura de Comptes de la Generalitat de Catalunya, Tribunal de Comptes, Ministeri d’Hisenda, Entitats  bancàries. 
 
-Model Versió : 31 
 
-Página **53** de **100**
 
 <!-- pàgina 54 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2781,17 +2521,12 @@ Pel que fa als terminis de conservació s’aplicaran els que es corresponen a l
 
 **Codi TAAD 587: Càrrecs domiciliats a entitats bancàries.** Resolució: Destrucció total en el termini d’un any 
 
-Model Versió : 31 
 
-Página **54** de **100**
 
 <!-- pàgina 55 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2823,17 +2558,12 @@ Registre d’Activitats de Tractament
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **55** de **100**
 
 <!-- pàgina 56 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2893,17 +2623,12 @@ Direcció General Cadastre.
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 31 
 
-Página **56** de **100**
 
 <!-- pàgina 57 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2935,17 +2660,12 @@ Pel que fa als terminis de conservació s’aplicaran els que es corresponen a l
 
 **Codi TAAD 600: Expedients de liquidació de l’impost sobre l’increment del valor dels terrenys urbans.** Avaluació: Disposició: eliminació total. Termini: sis anys, comptats des de la remissió dels comptes anuals a la Sindicatura de Comptes o òrgans de control extern. 
 
-Model Versió : 31 
 
-Página **57** de **100**
 
 <!-- pàgina 58 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -2975,17 +2695,12 @@ Registre d’Activitats de Tractament
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **58** de **100**
 
 <!-- pàgina 59 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3045,17 +2760,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 31 
 
-Página **59** de **100**
 
 <!-- pàgina 60 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3073,17 +2783,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **60** de **100**
 
 <!-- pàgina 61 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3143,17 +2848,12 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Model Versió : 31 
 
-Página **61** de **100**
 
 <!-- pàgina 62 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3175,17 +2875,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **62** de **100**
 
 <!-- pàgina 63 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3241,17 +2936,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 31 
 
-Página **63** de **100**
 
 <!-- pàgina 64 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3275,17 +2965,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **64** de **100**
 
 <!-- pàgina 65 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3341,17 +3026,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 31 
 
-Página **65** de **100**
 
 <!-- pàgina 66 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3369,17 +3049,13 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **66** de **100**
 
 <!-- pàgina 67 -->
 
 Registre d’Activitats de Tractament Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 ### **<mark>28. GOSSOS PERILLOSOS</mark>** 
 
@@ -3441,17 +3117,12 @@ Usos també amb fins històrics, estadístics i científics
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 31 
 
-Página **67** de **100**
 
 <!-- pàgina 68 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3471,17 +3142,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **68** de **100**
 
 <!-- pàgina 69 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3543,17 +3209,12 @@ No es preveuen
 
 Es conservaran durant el temps necessari per complir amb la finalitat per a la qual es van demanar i per determinar les possibles responsabilitats que es puguin derivar d'aquesta finalitat i del tractament de les dades. És aplicable el que disposa la normativa d'arxius i documentació 
 
-Model Versió : 31 
 
-Página **69** de **100**
 
 <!-- pàgina 70 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3565,17 +3226,12 @@ Registre d’Activitats de Tractament
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **70** de **100**
 
 <!-- pàgina 71 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3635,17 +3291,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 31 
 
-Página **71** de **100**
 
 <!-- pàgina 72 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3675,17 +3326,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **72** de **100**
 
 <!-- pàgina 73 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3743,17 +3389,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 31 
 
-Página **73** de **100**
 
 <!-- pàgina 74 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3789,17 +3430,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **74** de **100**
 
 <!-- pàgina 75 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3859,17 +3495,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 31 
 
-Página **75** de **100**
 
 <!-- pàgina 76 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3891,17 +3522,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **76** de **100**
 
 <!-- pàgina 77 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3953,17 +3579,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 31 
 
-Página **77** de **100**
 
 <!-- pàgina 78 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -3993,17 +3614,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **78** de **100**
 
 <!-- pàgina 79 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -4059,17 +3675,12 @@ Departament de Territori i Sostenibilitat.
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
-Model Versió : 31 
 
-Página **79** de **100**
 
 <!-- pàgina 80 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -4117,17 +3728,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **80** de **100**
 
 <!-- pàgina 81 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -4189,17 +3795,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 31 
 
-Página **81** de **100**
 
 <!-- pàgina 82 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -4235,17 +3836,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **82** de **100**
 
 <!-- pàgina 83 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -4309,17 +3905,12 @@ Registre d’activitats. Registre d’activitats sanitàries.  Consultes i gesti
 
 ### **Categories de persones destinatàries** 
 
-Model Versió : 31 
 
-Página **83** de **100**
 
 <!-- pàgina 84 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -4359,17 +3950,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **84** de **100**
 
 <!-- pàgina 85 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -4431,17 +4017,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 ### **Enllaç a la informació:** 
 
-Model Versió : 31 
 
-Página **85** de **100**
 
 <!-- pàgina 86 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -4451,17 +4032,12 @@ Registre d’Activitats de Tractament
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **86** de **100**
 
 <!-- pàgina 87 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -4529,17 +4105,12 @@ Departament de Benestar Social i Família de la Generalitat de Catalunya, quan p
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
-Model Versió : 31 
 
-Página **87** de **100**
 
 <!-- pàgina 88 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -4563,17 +4134,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **88** de **100**
 
 <!-- pàgina 89 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -4639,17 +4205,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 31 
 
-Página **89** de **100**
 
 <!-- pàgina 90 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -4693,17 +4254,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **90** de **100**
 
 <!-- pàgina 91 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -4763,17 +4319,12 @@ Usos també amb fins històrics, estadístics i científics
 
 ### **Categories de persones destinatàries** 
 
-Model Versió : 31 
 
-Página **91** de **100**
 
 <!-- pàgina 92 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -4801,17 +4352,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **92** de **100**
 
 <!-- pàgina 93 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -4867,17 +4413,12 @@ Usos també amb fins històrics, estadístics i científics
 
 En el supòsit de publicacions a xarxes socials es realitza cessió de les dades publicades als titulars de les esmentades xarxes. 
 
-Model Versió : 31 
 
-Página **93** de **100**
 
 <!-- pàgina 94 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -4899,17 +4440,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **94** de **100**
 
 <!-- pàgina 95 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -4955,17 +4491,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 ### **Transferències internacionals** No es preveuen 
 
-Model Versió : 31 
 
-Página **95** de **100**
 
 <!-- pàgina 96 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -4985,17 +4516,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **96** de **100**
 
 <!-- pàgina 97 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -5037,17 +4563,12 @@ Després de la petició de supressió, les dades podran quedar bloquejades duran
 
 Quan hagin transcorregut 3 mesos a partir que es rep la denúncia, sense iniciar actuacions d’investigació (tret que la finalitat de la conservació sigui deixar en evidència el 
 
-Model Versió : 31 
 
-Página **97** de **100**
 
 <!-- pàgina 98 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -5063,17 +4584,12 @@ En cap cas es podran conservar per un temps superior a 10 anys.
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **98** de **100**
 
 <!-- pàgina 99 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -5119,17 +4635,12 @@ Les dades no es comuniquen a tercers excepte a l'autoritat administrativa o judi
 
 Les dades es conserven en la UE. 
 
-Model Versió : 31 
 
-Página **99** de **100**
 
 <!-- pàgina 100 -->
 
-Data: 26/03/2026 
 
-Edició: 1 
 
-Ajuntament de Cabacés 
 
 Registre d’Activitats de Tractament 
 
@@ -5147,7 +4658,5 @@ L’Ajuntament conservarà les dades aplicant el termini definit a les taules  d
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'Avaluació d’Impacte en Protecció de Dades del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 31 
 
-Página **100** de **100**
 

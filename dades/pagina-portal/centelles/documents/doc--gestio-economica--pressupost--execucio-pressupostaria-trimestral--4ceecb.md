@@ -43,9 +43,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Econo
 
 <!-- pàgina 2 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 1 of 5</mark> 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018** 
@@ -68,23 +66,17 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Econo
 
 <!-- pàgina 3 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 2 of 5</mark> 
 
 
 <!-- Start of picture text -->
 220.05 Impuesto sobre determinados medios de transporte<br>220.06 Impuesto sobre productos intermedios<br>220.07 Impuesto sobre la energía<br>220.08 Impuesto sobre ventas minoristas de hidrocarburos<br>220.09 Exacción sobre la gasolina<br>26 Recargos sobre impuestos indirectos del Estado y de la<br>Comunidad Autónoma.<br>260 Sobre impuestos del Estado<br>261 Sobre impuestos de la Comunidad Autónoma<br>27 Recargos sobre impuestos indirectos de otros entes locales.<br>270 Sobre impuestos de otros entes locales<br>28 Impuestos indirectos extinguidos<br>29 Otros impuestos indirectos<br>290 Impuesto sobre construcciones, instalaciones y obras<br>291 Impuesto sobre gastos suntuarios (Cotos de caza y pesca)<br>292 Arbitrio sobre importaciones y entregas de mercancías en<br>Canarias (AIEM)<br>293 Impuesto general indirecto canario (IGIC)<br>294 Impuesto sobre la producción, los servicios y la importación<br>(IPSI) de Ceuta y Melilla<br>295 Impuesto sobre primas de seguros<br>296 Impuesto sobre transmisiones patrimoniales y actos jurídicos<br>documentados<br>299 Otros Impuestos indirectos<br>3 TASAS Y OTROS INGRESOS 1.268.000,00 1.268.000,00 643.816,73 643.816,73 479,20<br>30 Tasas por la prestación de servicios públicos básicos.<br>300 Servicio de abastecimiento de agua<br>301 Servicio de alcantarillado<br>302 Servicio de recogida de basuras<br>303 Servicio de tratamiento de residuos<br>304 Canon de saneamiento<br>309 Otras tasas por prestación de servicios básicos.<br>31 Tasas por la prestación de servicios públicos de carácter  1.248.000,00 1.248.000,00 632.963,88 632.963,88 0,00<br>social y preferente.<br>310 Servicios hospitalarios<br>311 Servicios asistenciales 1.248.000,00 1.248.000,00 632.963,88 632.963,88 0,00<br>312 Servicios educativos<br>313 Servicios deportivos<br>319 Otras tasas por prestación de servicios de carácter preferente.<br>32 Tasas por la realización de actividades de competencia local<br>320 Licencias de caza y pesca<br>321 Licencias urbanísticas<br>322 Cedulas de habitabilidad y licencias de primera ocupación<br>323 Tasas por otros servicios urbanísticos<br>324 Tasas sobre el juego<br>325 Tasa por expedición de documentos.<br>326 Tasa por retirada de vehículos.<br>329 Otras tasas por la realización de actividades de competencia<br>local<br>33 Tasas por la utilización privativa o el aprovechamiento<br>especial del dominio público local<br>330 Tasa de estacionamiento de vehículos<br>331 Tasa por entrada de vehículos<br>332 Tasa por utilización privativa o aprovechamiento especial por<br>empresas explotadoras de servicios de suministros.<br>333 Tasa por utilización privativa o aprovechamiento especial por<br>empresas explotadoras de servicios de telecomunicaciones.<br>334 Tasa por apertura de calas y zanjas<br>335 Tasa por ocupación de la vía pública con terrazas<br>336 Tasa por ocupación de la vía pública con suspensión temporal<br>del tráfico rodado.<br>337 Tasas por aprovechamiento del vuelo<br>338 Compensación de Telefónica de España S.A.<br>339 Otras tasas por utilización privativa del dominio público<br>34 Precios públicos<br>340 Servicios hospitalarios<br>341 Servicios asistenciales<br>342 Servicios educativos<br>343 Servicios deportivos<br>344 Entradas a museos, exposiciones, espectáculos.<br><!-- End of picture text -->
 
-<mark>https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/DesgloseI...</mark> 
 
-<mark>29/10/2018</mark>
 
 <!-- pàgina 4 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 3 of 5</mark> 
 
 |345 Servicio de transporte público urbano<br>349Otros precios públicos||||||
 |---|---|---|---|---|---|
@@ -143,29 +135,21 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Econo
 |convenos suscros con a omuna unoma en<br>materia de Empleo y Desarrollo local.||||||
 
 
-<mark>https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/DesgloseI...</mark> 
 
-<mark>29/10/2018</mark>
 
 <!-- pàgina 5 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 4 of 5</mark> 
 
 
 <!-- Start of picture text -->
 450.60  Otras transferencias corrientes en cumplimiento de  convenios suscritos con la Comunidad Autónoma. 275.000,00 275.000,00 139.821,52 139.821,52 28.423,06<br>450.80  Otras subvenciones corrientes de la Administración<br>General de la Comunidad Autónoma.<br>451 De Organismos Autónomos y agencias de las Comunidades<br>Autónomas.<br>452 De fundaciones de las Comunidades Autónomas<br>De sociedades mercantiles, entidades públicas empresariales y<br>453 otros organismos públicos dependientes de las Comunidades<br>Autónomas.<br>46 De Entidades Locales<br>461 De Diputaciones, Consejos o Cabildos<br>462 De Ayuntamientos<br>463 De Mancomunidades<br>464 De Áreas Metropolitanas<br>465 De Comarcas<br>466 De Entidades que agrupen Municipios<br>467 De Consorcios<br>468 De Entidades locales Menores<br>47 De Empresas privadas<br>48 De familias e instituciones sin fines de lucro<br>49 Del exterior<br>490 Del Fondo Social Europeo<br>491 Del Fondo de Desarrollo Regional<br>492 Del Fondo de Cohesión<br>493 Del Fondo Europeo Agrícola de Garantía (FEAGA)<br>494 Del Fondo Europeo Agrícola de Desarrollo Rural (FEADER)<br>495 Del FEOGA-Orientación<br>496 Del Fondo Europeo de la Pesca (FEP)<br>497 Otras transferencias de la Unión Europea.<br>499 Otras tansferencias del exterior, excluyendo la Unión Europea.<br>5 INGRESOS PATRIMONIALES 15.000,00 15.000,00 4.892,40 4.892,40 0,00<br>50 Intereses de títulos y valores<br>500 Del Estado<br>501 De Organismos Autónomos y agencias.<br>504 De sociedades mercantiles estatales, entidades públicas<br>empresariales y otros organismos públicos<br>505 De Comunidades Autónomas<br>506 De Entidades locales<br>507 De empresas privadas<br>51 Intereses de anticipos y préstamos concedidos<br>511 A Organismos Autónomos y agencias.<br>514 A sociedades mercantiles, entidades públicasempresariales y<br>otros organismos públicos<br>518 A familias e instituciones sin ánimo de lucro<br>52 Intereses de depósitos 5.000,00 5.000,00 0,00 0,00 0,00<br>53 Dividendos y participación beneficios<br>531 De Organismos Autónomos y agencias.<br>534 De Sociedades mercantiles, entidades públicas<br>empresariales y otros organismos públicos.<br>534.00  De sociedades y entidades dependientes de las<br>entidades locales<br>534.10  De sociedades y entidades no dependientes de las<br>entidades locales<br>537 De empresas privadas<br>54 Rentas de bienes inmuebles 10.000,00 10.000,00 4.892,40 4.892,40 0,00<br>541 Arrendamientos de fincas urbanas 10.000,00 10.000,00 4.892,40 4.892,40 0,00<br>542 Arrendamientos de fincas rústicas<br>544 Censos<br>549 Otras rentas de bienes inmuebles<br>55 Productos de concesiones y aprovechamientos especiales<br>550 De concesiones administrativas con contraprestación periódica<br>551 De concesiones administrativas con contraprestación no<br>periódica<br>552 Derecho de superficie con contraprestación periódica<br>553 Derecho de superficie con contraprestación no periódica<br>554 Aprovechamientos agrícolas y forestales<br>554.00 Producto de explotaciones forestales<br>554.10 Fondo de mejora de montes<br>555 Aprovechamientos especiales con contraprestación<br><!-- End of picture text -->
 
-<mark>https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/DesgloseI...</mark> 
 
-<mark>29/10/2018</mark>
 
 <!-- pàgina 6 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 5 of 5</mark> 
 
 |559 Otras concesiones y aprovechamientos||||||
 |---|---|---|---|---|---|
@@ -185,15 +169,11 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Econo
 **No olvide pulsar "Enviar" antes de abandonar el formulario** 
 
 
-<mark>https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/DesgloseI...</mark> 
 
-<mark>29/10/2018</mark>
 
 <!-- pàgina 7 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 1 of 3</mark> 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018** 
@@ -210,29 +190,21 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Econo
 <!-- Start of picture text -->
 (Unidad: Euros)<br>No olvide pulsar "Enviar" antes de abandonar el formulario<br>Los totales coinciden con la Económica.<br>Desglose de los ingresos de operaciones de capital y  Ejercicios<br>financieras Ejercicio Corriente cerrados<br>Estimación<br>Previsiones  Derechos<br>Previsiones<br>iniciales Reconocidos  Recaudación Recaudación<br>definitivas<br>Presupuesto  al final de  Netos Líquida (2) Líquida (2)<br>2018 (2)<br>ejercicio (1)<br>6 ENAJENACIÓN DE INVERSIONES REALES 0,00 0,00 0,00 0,00 0,00<br>60 De terrenos<br>600 Venta de solares<br>601 Venta de fincas rústicas<br>602 Parcelas sobrantes de la vía pública<br>603 Patrimonio público del suelo<br>609 Otros terrenos.<br>61 De las demás inversiones reales<br>611 De inversiones de carácter inmaterial<br>612 De objetos valiosos<br>619 De otras inversiones reales<br>68 Reintegros por operaciones de capital<br>680 De ejercicios cerrados<br>7 TRANSFERENCIAS DE CAPITAL 0,00 0,00 0,00 0,00 0,00<br>70 De la Administración General de la Entidad Local.<br>71 De Organismos Autónomos de la Entidad Local<br>72 De la Administración del Estado<br>720 De la Administración General del Estado.<br>721 De Organismos Autónomos y agencias estatales.<br>721.00 Del Servicio Público de Empleo Estatal<br>721.90 De otros Organismos Autónomos y agencias.<br>722 De fundaciones estatales.<br>723 De sociedades mercantiles estatales, entidades públicas<br>empresariales y otros organismos públicos.<br>723.00 De Loterías y Apuestas del Estado<br>723.90  De otras sociedades mercantiles estatales, entidades<br>públicas empresariales y otros organismos públicos<br>73 De la Seguridad Social.<br>74 De entes públicos y sociedades mercantiles de la Entidad<br>local.<br>740 De entes públicos.<br>741 De sociedades mercantiles<br>75 De Comunidades Autónomas<br>750 De la Administración General de las Comunidades<br>Autónomas<br>750.00  Subvenciones afectas a la amortización de préstamos y<br>operaciones financieras.<br>Transferencias de capital en cumplimiento de<br>750.02 convenios suscritos con la Comunidad Autónoma en<br>materia de Servicios Sociales y Políticas de Igualdad.<br>Transferencias de capital en cumplimiento de<br>750.30 convenios suscritos con la Comunidad Autónoma en<br>materia de Educación.<br><!-- End of picture text -->
 
-<mark>https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/DesgloseI...</mark> 
 
-<mark>29/10/2018</mark>
 
 <!-- pàgina 8 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 2 of 3</mark> 
 
 
 <!-- Start of picture text -->
 750.50 Transferencias de capital en cumplimiento de<br>convenios suscritos con la Comunidad Autónoma en<br>materia de Empleo y Desarrollo local.<br>750.60  Otras transferencias de capital en cumplimiento de<br>convenios suscritos con la Comunidad Autónoma.<br>750.80  Otras transferencias de capital de la Administración<br>General de la Comunidad Autónoma.<br>751 De Organismos Autónomos y agencias de las Comunidades<br>Autónomas.<br>752 De fundaciones de las Comunidades Autónomas<br>De sociedades mercantiles, entidades públicas empresariales y<br>753 otros organismos públicos dependientes de las Comunidades<br>Autónomas.<br>76 De Entidades Locales<br>761 De Diputaciones, Consejos o Cabildos<br>762 De Ayuntamientos<br>763 De Mancomunidades<br>764 De Áreas Metropolitanas<br>765 De Comarcas<br>766 De otras Entidades que agrupen Municipios<br>767 De Consorcios<br>768 De Entidades locales Menores<br>77 De empresas privadas<br>78 De familias e instituciones sin fines de lucro<br>79 Del exterior<br>790 Del Fondo Social Europeo<br>791 Del Fondo de Desarrollo Regional<br>792 Del Fondo de Cohesión<br>793 Del Fondo Europeo Agrícola de Garantía (FEAGA)<br>794 Del Fondo Europeo Agrícola de Desarrollo Rural (FEADER)<br>795 Del FEOGA-Orientación<br>796 Del Fondo Europeo de la Pesca (FEP)<br>797 Otras transferencias de la Unión Europea<br>799 Otras transferencias del exterior, excluyendo la Unión Europea<br>8 ACTIVOS FINANCIEROS 0,00 5.296,22 0,00 0,00 0,00<br>80 Enajenación de deuda del sector público<br>800 Enajenación de deuda del sector público a corto plazo<br>800.00 Del Estado<br>800.10 De Comunidades Autónomas<br>800.20 De Entidades locales<br>801 Enajenación de deuda del sector público a largo plazo<br>801.00 Del Estado<br>801.10 De Comunidades Autónomas<br>801.20 De Entidades locales<br>81 Enajenación de obligaciones y bonos fuera del sector público<br>810 Enajenación de obligaciones y bonos fuera del sector público a<br>corto plazo<br>811 Enajenación de obligaciones y bonos fuera del sector público a<br>largo plazo<br>82 Reintegro de préstamos y anticipos concedidos al sector<br>público<br>820 Reintegro de préstamos y anticipos concedidos al sector<br>público a corto plazo<br>820.00 Del Estado<br>820.10 De Comunidades Autónomas<br>820.20 De Entidades locales<br>821 Reintegro de préstamos y anticipos concedidos al sector<br>público a largo plazo<br>821.00 Del Estado<br>821.10 De Comunidades Autónomas<br>821.20 De Entidades locales<br>83 Reintegros de préstamos de fuera del sector público<br>830 Reintegros de préstamos de fuera del sector público a corto<br>plazo.<br>831 Reintegros de préstamos de fuera del sector público a largo<br>plazo.<br>84 Devolución de depósitos y fianzas constituidos<br>840 Devolución de depósitos<br>841 Devolución de fianzas<br>85 Enajenación de acciones y participaciones del sector público.<br>86 Enajenación de acciones y participaciones fuera del sector<br>público.<br>87 Remanente de tesorería<br><!-- End of picture text -->
 
-<mark>https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/DesgloseI...</mark> 
 
-<mark>29/10/2018</mark>
 
 <!-- pàgina 9 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 3 of 3</mark> 
 
 |||**0,00**|**5.296,22**|**0,00**|**0,00**|**0,00**|
 |---|---|---|---|---|---|---|
@@ -269,15 +241,11 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Econo
 **No olvide pulsar "Enviar" antes de abandonar el formulario** 
 
 
-<mark>https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/DesgloseI...</mark> 
 
-<mark>29/10/2018</mark>
 
 <!-- pàgina 10 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 1 of 5</mark> 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018** 
@@ -296,15 +264,11 @@ v.2.0.8-10.34.251.173
 <!-- Start of picture text -->
 (Unidad: Euros)<br>No olvide pulsar "Enviar" antes de abandonar el formulario<br>Los totales coinciden con la Económica.<br>Ejercicios<br>Desglose de los gastos corrientes Ejercicio Corriente cerrados<br>Estimación<br>Créditos  Créditos Obligaciones<br>iniciales definitivos al  Reconocidas  Pagos Pagos<br>Presupuesto  final de Netos Líquidos (2) Líquidos (2)<br>2018 (2)<br>ejercicio (1)<br>1 GASTOS DE PERSONAL 1.084.300,00 1.084.300,00 591.727,59 591.727,59 0,00<br>10 Órganos de gobierno y personal directivo<br>100 Retribuciones básicas y otras remuneraciones de los<br>miembros de los órganos de gobierno<br>100.00 Retribuciones básicas<br>100.01 Otras remuneraciones<br>101 Retribuciones básicas y otras remuneraciones del<br>personal directivo<br>101.00 Retribuciones básicas<br>101.01 Otras remuneraciones<br>107 Contribuciones a planes y fondos de pensiones<br>107.00 De los miembros de los órganos de gobierno<br>107.01 Del personal directivo<br>11 Personal eventual<br>110 Retribuciones básicas y otras remuneraciones de<br>personal eventual<br>110.00 Retribuciones básicas<br>110.01 Retribuciones complementarias<br>110.02 Otras remuneraciones<br>117 Contribuciones a planes y fondos de pensiones<br>12 Personal Funcionario<br>120 Retribuciones básicas<br>120.00 Sueldos del Grupo A1<br>120.01 Sueldos del Grupo A2<br>120.02 Sueldos del Grupo B<br>120.03 Sueldos del Grupo C1<br>120.04 Sueldos del Grupo C2<br>120.05 Sueldos del Grupo E<br>120.06 Trienios<br>120.09 Otras retribuciones básicas<br>121 Retribuciones complementarias<br>121.00 Complemento de destino<br>121.01 Complemento específico<br>121.03 Otros complementos<br>122 Retribuciones en especie<br>124 Retribuciones de funcionarios en prácticas<br>124.00 Sueldos del Grupo A1<br>124.01 Sueldos del Grupo A2<br>124.02 Sueldos del Grupo B<br>124.03 Sueldos del Grupo C1<br><!-- End of picture text -->
 
-<mark>https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/DesgloseI...</mark> 
 
-<mark>29/10/2018</mark>
 
 <!-- pàgina 11 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 2 of 5</mark> 
 
 |124.04 Sueldos del Grupo C2<br>12405 Sueldos del Grupo E||||||
 |---|---|---|---|---|---|
@@ -365,15 +329,11 @@ v.2.0.8-10.34.251.173
 |**220 Material de oficina**<br>220.00 Ordinario no inventariable|**6.000,00**<br>**6.000,00**|**6.000,00**<br>**6.000,00**|**2.876,42**<br>**2.876,42**|**2.876,42**<br>**2.876,42**|**786,86**<br>**786,86**|
 
 
-<mark>https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/DesgloseI...</mark> 
 
-<mark>29/10/2018</mark>
 
 <!-- pàgina 12 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 3 of 5</mark> 
 
 |220.01 Prensa, revistas, libros y otras publicaciones<br>22002 Material informático no inventariable||||||
 |---|---|---|---|---|---|
@@ -435,29 +395,21 @@ v.2.0.8-10.34.251.173
 |**3**<br>**GASTOS FINANCIEROS**<br>**30 De Deuda Pública en euros**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
 
 
-<mark>https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/DesgloseI...</mark> 
 
-<mark>29/10/2018</mark>
 
 <!-- pàgina 13 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 4 of 5</mark> 
 
 
 <!-- Start of picture text -->
 300 Intereses<br>301 Gastos de emisión, modificación y cancelación<br>309 Otros gastos financieros de Deuda Pública<br>31 De préstamos y otras operaciones financieras en euros<br>310 Intereses<br>311 Gastos de formalización, modificación y cancelación<br>319 Otros gastos financieros de préstamos y otras operaciones<br>financieras en euros<br>32 De Deuda Pública en moneda distinta del euro<br>320 Intereses<br>321 Gastos de emisión, modificación y cancelación<br>322 Diferencias de cambio<br>329 Otros gastos financieros de Deuda Pública en moneda distinta<br>del euro<br>33 De préstamos y otras operaciones financieras en moneda<br>distinta del euro<br>330 Intereses<br>331 Gastos de formalización, modificación y cancelación<br>332 Diferencias de cambio<br>339 Otros gastos financieros de préstamos y otras operaciones<br>financieras en moneda distinta del euro<br>34 De depósitos, fianzas y otros<br>340 Intereses de depósitos<br>341 Intereses de fianzas<br>35 Intereses de demora y otros gastos financieros<br>352 Intereses de demora<br>353 Operaciones de intercambio financiero<br>357 Ejecución de avales<br>358 Intereses por operaciones de arrendamiento financiero<br>(leasing)<br>359 Otros gastos financieros<br>4 TRANSFERENCIAS CORRIENTES 0,00 0,00 0,00 0,00 0,00<br>40 A la Administración General de la Entidad Local<br>41 A Organismos Autónomos de la Entidad Local<br>42 A la Administración del Estado<br>420 A la Administración General del Estado<br>421 A Organismos Autónomos y agencias del Estado<br>421.00 Al Servicio Público de Empleo Estatal<br>421.10 A otros organismos autónomos<br>422 A Fundaciones estatales<br>423 A sociedades mercantiles estatales, entidades públicas<br>empresariales y otros organismos públicos<br>423.00 Subvenciones para fomento del empleo<br>423.10  Subvenciones para bonificación de intereses y primas<br>de seguros<br>423.20  Subvenciones para reducir el precio a pagar por los<br>consumidores<br>Otras subvenciones a sociedades mercantiles estatales,<br>423.90 entidades públicas empresariales y otros organismos<br>públicos<br>43 A la Seguridad Social<br>44 A entes públicos y sociedades mercantiles de la Entidad<br>Local<br>440 Subvenciones para fomento del empleo<br>441 Subvenciones para bonificación de intereses y primas de<br>seguros<br>442 Subvenciones para reducir el precio a pagar por los<br>consumidores<br>449 Otras subvenciones a entes públicos y sociedades mercantiles<br>de la Entidad Local<br>45 A Comunidades Autónomas<br>450 A la Administración General de las Comunidades Autónomas<br>451 A Organismos Autónomos y agencias de las Comunidades<br>Autónomas<br>452 A fundaciones de las Comunidades Autónomas<br>A sociedades mercantiles, entidades públicas<br>453 empresariales y otros organismos públicos<br>dependientes de las Comunidades Autónomas<br>453.00 Subvenciones para fomento del empleo<br>453.10  Subvenciones para bonificación de intereses y primas<br>de seguros<br>453.20  Subvenciones para reducir el precio a pagar por los<br>consumidores<br>Otras subvenciones a sociedades mercantiles,<br>453.90 entidades públicas empresariales y otros organismos<br>públicos dependientes de las Comunidades Autónomas<br>46 A Entidades Locales<br><!-- End of picture text -->
 
-<mark>https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/DesgloseI...</mark> 
 
-<mark>29/10/2018</mark>
 
 <!-- pàgina 14 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 5 of 5</mark> 
 
 
 ||461 A Diputaciones, Consejos o Cabildos insulares||||||
@@ -492,15 +444,11 @@ v.2.0.8-10.34.251.173
 **No olvide pulsar "Enviar" antes de abandonar el formulario** 
 
 
-<mark>https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/DesgloseI...</mark> 
 
-<mark>29/10/2018</mark>
 
 <!-- pàgina 15 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 1 of 3</mark> 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018** 
@@ -519,29 +467,21 @@ v.2.0.8-10.34.251.173
 <!-- Start of picture text -->
 (Unidad: Euros)<br>No olvide pulsar "Enviar" antes de abandonar el formulario<br>Los totales coinciden con la Económica.<br>Desglose de los gastos de operaciones de capital y  Ejercicios<br>financieras Ejercicio Corriente cerrados<br>Estimación<br>Créditos  Créditos Obligaciones<br>iniciales definitivos al  Reconocidas  Pagos Pagos<br>Presupuesto  final de Netos Líquidos (2) Líquidos (2)<br>2018 (2)<br>ejercicio (1)<br>6 INVERSIONES REALES 7.000,00 7.000,00 0,00 0,00 6.000,00<br>60 Inversión nueva en infraestructuras y bienes destinados al<br>uso general<br>600 Inversiones en terrenos<br>609 Otras inversiones nuevas en infraestructuras y bienes<br>destinados al uso general<br>61 Inversiones de reposición de infraestructuras y bienes<br>destinados al uso general<br>610 Inversiones en terrenos<br>619 Otras inversiones de reposición en infraestructuras y bienes<br>destinados al uso general<br>62 Inversión nueva asociada al funcionamiento operativo de los  servicios 7.000,00 7.000,00 0,00 0,00 6.000,00<br>621 Terrenos y bienes naturales<br>622 Edificios y otras construcciones<br>623 Maquinaria, instalaciones técnicas y utillaje<br>624 Elementos de transporte<br>625 Mobiliario 7.000,00 7.000,00 0,00 0,00 6.000,00<br>626 Equipos para procesos de información<br>627 Proyectos complejos<br>629 Otras inversiones nuevas asociadas al funcionamiento<br>operativo de los servicios<br>63 Inversión de reposición asociada al funcionamiento<br>operativo de los servicios<br>631 Terrenos y bienes naturales<br>632 Edificios y otras construcciones<br>633 Maquinaria, instalaciones técnicas y utillaje<br>634 Elementos de transporte<br>635 Mobiliario<br>636 Equipos para procesos de información<br>637 Proyectos complejos<br>639 Otras inversiones de reposición asociadas al funcionamiento<br>operativo de los servicios<br>64 Gastos en inversiones de carácter inmaterial<br>640 Gastos en inversiones de carácter inmaterial<br>641 Gastos en aplicaciones informáticas<br>648 Cuotas netas de intereses por operaciones de arrendamiento<br>financiero (leasing)<br>65 Inversiones gestionadas para otros entes públicos<br>650 Gastos en inversiones gestionadas para otros entes públicos<br>68 Gastos en inversiones de bienes patrimoniales<br>681 Terrenos y bienes naturales<br>682 Edificios y otras construcciones<br>689 Otros gastos en inversiones de bienes patrimoniales<br><!-- End of picture text -->
 
-<mark>https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/DesgloseI...</mark> 
 
-<mark>29/10/2018</mark>
 
 <!-- pàgina 16 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 2 of 3</mark> 
 
 
 <!-- Start of picture text -->
 69 Inversiones en bienes comunales<br>690 Terrenos y bienes naturales<br>692 Inversión en infraestructuras<br>7 TRANSFERENCIAS DE CAPITAL 0,00 0,00 0,00 0,00 0,00<br>70 A la Administración General de la Entidad Local<br>71 A Organismos Autónomos de la Entidad Local<br>72 A la Administración del Estado<br>720 A la Administración General del Estado<br>721 A Organismos Autónomos y agencias<br>721.00 Al Servicio Público de Empleo Estatal<br>721.09 A otros organismos autónomos<br>722 A fundaciones estatales<br>723 A sociedades mercantiles estatales, entidades públicas<br>empresariales y otros organismos públicos<br>73 A la Seguridad Social<br>74 A entes públicos y sociedades mercantiles de la Entidad local<br>75 A Comunidades Autónomas<br>750 A la Administración General de las Comunidades Autónomas<br>751 A Organismos Autónomos y agencias de las Comunidades<br>Autónomas<br>752 A fundaciones de las Comunidades Autónomas<br>A sociedades mercantiles, entidades públicas empresariales y<br>753 otros organismos públicos dependientes de las Comunidades<br>Autónomas<br>76 A Entidades Locales<br>761 A Diputaciones, Consejos o Cabildos<br>762 A Ayuntamientos<br>763 A Mancomunidades<br>764 A Áreas Metropolitanas<br>765 A Comarcas<br>766 A Entidades que agrupen Municipios<br>767 A Consorcios<br>768 A Entidades Locales Menores<br>77 A empresas privadas<br>78 A familias e instituciones sin fines de lucro<br>79 Al exterior<br>8 ACTIVOS FINANCIEROS 0,00 0,00 0,00 0,00 0,00<br>80 Adquisición de deuda del sector público<br>800 Adquisición de deuda del sector público a corto plazo<br>800.00 Al Estado<br>800.10 A Comunidades Autónomas<br>800.20 A Entidades locales<br>800.90 A otros subsectores<br>801 Adquisición de deuda del sector público a largo plazo<br>801.00 Al Estado<br>801.10 A Comunidades Autónomas<br>801.20 A Entidades locales<br>801.90 A otros subsectores<br>81 Adquisición de Obligaciones y Bonos fuera del sector público<br>810 Adquisición de obligaciones y bonos fuera del sector público a<br>corto plazo. Desarrollo por sectores.<br>811 Adquisición de obligaciones y bonos fuera del sector público a<br>largo plazo. Desarrollo por sectores.<br>82 Concesión préstamos al sector público<br>820 Préstamos a corto plazo<br>820.00 Al Estado<br>820.10 A Comunidades Autónomas<br>820.20 A Entidades locales<br>820.90 A otros subsectores<br>821 Préstamos a largo plazo<br>821.00 Al Estado<br>821.10 A Comunidades Autónomas<br>821.20 A Entidades locales<br>821.90 A otros subsectores<br>83 Concesión de préstamos fuera del sector público<br>830 Préstamos a corto plazo. Desarrollo por sectores.<br><!-- End of picture text -->
 
-<mark>https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/DesgloseI...</mark> 
 
-<mark>29/10/2018</mark>
 
 <!-- pàgina 17 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 3 of 3</mark> 
 
 |831 Préstamos a largo plazo. Desarrollo por sectores.||||||
 |---|---|---|---|---|---|
@@ -599,15 +539,11 @@ v.2.0.8-10.34.251.173
 **No olvide pulsar "Enviar" antes de abandonar el formulario** 
 
 
-<mark>https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/DesgloseI...</mark> 
 
-<mark>29/10/2018</mark>
 
 <!-- pàgina 18 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 1 of 1</mark> 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018** 
@@ -656,9 +592,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Reman
 
 <!-- pàgina 19 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 1 of 2</mark> 
 
 
 ### **Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018** 
@@ -715,9 +649,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Anexo
 
 <!-- pàgina 20 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 2 of 2</mark> 
 
 ###### **OBSERVACIONES** 
 
@@ -746,9 +678,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Anexo
 
 <!-- pàgina 21 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 1 of 2</mark> 
 
 
 # **Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018** 
@@ -830,9 +760,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Anexo
 
 <!-- pàgina 22 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 2 of 2</mark> 
 
 
 https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/AnexoF_1... 
@@ -841,9 +769,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Anexo
 
 <!-- pàgina 23 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 1 of 1</mark> 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018** 
@@ -904,9 +830,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcief/trimestrales2018/aspx/Anexo
 
 <!-- pàgina 24 -->
 
-<mark>Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018</mark> 
 
-<mark>Page 1 of 1</mark> 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2018** 

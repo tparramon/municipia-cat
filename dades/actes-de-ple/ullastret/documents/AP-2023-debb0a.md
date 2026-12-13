@@ -61,7 +61,6 @@ Vista la proposta de conveni amb Caritas que té per objecte dur a terme un acom
 
 # **AJUNTAMENT D’ULLASTRET** 
 
-C/ Rectoria, 5 17114 – ULLASTRET Tel. 972 75 77 67 E-mail: ajuntament@ullastret.cat NIF  P-1721800I 
 
 gran amb mancances socials i/o econòmiques i implicar la societat en el compromís i participació social en aquesta necessitat. 
 
@@ -97,7 +96,6 @@ Examinada la documentació que l'acompanya, vist l'informe de Secretaria, i de c
 
 # **AJUNTAMENT D’ULLASTRET** 
 
-C/ Rectoria, 5 17114 – ULLASTRET Tel. 972 75 77 67 E-mail: ajuntament@ullastret.cat NIF  P-1721800I 
 
 de Règim Local de Catalunya aprovat per Decret Legislatiu 2/2003, de 28 d'abril, es proposa al ple de la corporació l’aprovació dels següents acords: 
 
@@ -133,7 +131,6 @@ Es passa a la votació quedant aprovat l’acord amb els quatre vots a favor de 
 
 # **AJUNTAMENT D’ULLASTRET** 
 
-C/ Rectoria, 5 17114 – ULLASTRET Tel. 972 75 77 67 E-mail: ajuntament@ullastret.cat NIF  P-1721800I 
 
 
 4
@@ -142,7 +139,6 @@ C/ Rectoria, 5 17114 – ULLASTRET Tel. 972 75 77 67 E-mail: ajuntament@ullastre
 
 # **AJUNTAMENT D’ULLASTRET** 
 
-C/ Rectoria, 5 17114 – ULLASTRET Tel. 972 75 77 67 E-mail: ajuntament@ullastret.cat NIF  P-1721800I 
 
 ## **INFORME DE SECRETARIA-INTERVENCIÓ de 15 de febrer de 2023** 
 
@@ -193,7 +189,6 @@ El present informe es formula en el marc del procediment de tancament i liquidac
 
 # **AJUNTAMENT D’ULLASTRET** 
 
-C/ Rectoria, 5 17114 – ULLASTRET Tel. 972 75 77 67 E-mail: ajuntament@ullastret.cat NIF  P-1721800I 
 
 |**I. Romanent de tresoreria total(1 + 2 – 3 + 4)**|**329.647,94**|**239.309,41**|
 |---|---|---|
@@ -218,7 +213,6 @@ Ingressos no financers Liquidació 2022<br>Capítol 1 121.101,12<br>Capítol 2 3
 
 # **AJUNTAMENT D’ULLASTRET** 
 
-C/ Rectoria, 5 17114 – ULLASTRET Tel. 972 75 77 67 E-mail: ajuntament@ullastret.cat NIF  P-1721800I 
 
 **Quart.** El rati legal del deute viu  en data 31 de desembre es situa al 0,00% per tant es compleix amb l’objectiu de sostenibilitat financera recollit en l’article 53 del RDL 2/2004 i en la llei orgànica 2/2012 d’estabilitat pressupostària i sostenibilitat financera, d’acord amb el següent detall: 
 
@@ -261,7 +255,6 @@ C/ Rectoria, 5 17114 – ULLASTRET Tel. 972 75 77 67 E-mail: ajuntament@ullastre
 
 # **AJUNTAMENT D’ULLASTRET** 
 
-C/ Rectoria, 5 17114 – ULLASTRET Tel. 972 75 77 67 E-mail: ajuntament@ullastret.cat NIF  P-1721800I 
 
 |+ Reserva de capacitat per exercicis futurs||0,00|
 |---|---|---|
@@ -295,7 +288,6 @@ Els decrets figuren a l’expedient de la sessió plenària, dels quals procedim
 **AJUNTAMENT D’ULLASTRET** 
 
 
-C/ Rectoria, 5 17114 – ULLASTRET Tel. 972 75 77 67 E-mail: ajuntament@ullastret.cat NIF  P-1721800I 
 
 ## **5è.- Proposta d’aprovació, si s’escau, de designació de Representant de l’Administració en les properes eleccions del mes de maig de 2023.** 
 

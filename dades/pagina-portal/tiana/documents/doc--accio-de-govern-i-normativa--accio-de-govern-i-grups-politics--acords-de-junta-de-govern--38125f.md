@@ -48,7 +48,6 @@ JGL270722
 
 <!-- pàgina 2 -->
 
-JGL270722 
 
 **9.- PROPOSTA DE DESPESA- CONTRACTACIÓ CONCERT FESTA MAJOR.** 
 
@@ -88,7 +87,6 @@ JGL270722
 
 <!-- pàgina 3 -->
 
-JGL270722 
 
 **<mark>32.- CONTRACTACIÓ CONSTRUCCIÓ CAPGROS. 33.- CONTRACTACIÓ OBRA RENOVACIÓ EMLLUMENAT CAMP DE FUTBOL, AMB TECNOLOGIA LED</mark>** 
 
@@ -116,7 +114,6 @@ JGL270722
 
 <!-- pàgina 4 -->
 
-JGL270722 
 
 Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents. 
 
@@ -152,7 +149,6 @@ _“Caldrà Presentar davant l'ajuntament, juntament amb la sol·licitud de la l
 
 <!-- pàgina 5 -->
 
-JGL270722 
 
 _L'import del dipòsit es fixa, per a tots els residus de la construcció i la demolició, en 11 €/tona de residus previstos en l'estudi de gestió, amb un mínim de 150€_ 
 
@@ -232,7 +228,6 @@ _-Abans de començar les obres avusar a les empreses del serveis afectats per ta
 
 <!-- pàgina 7 -->
 
-JGL270722 
 
 _-Realitzar cales de prova per tal de conèixer amb precisió la existència o situació de canalitzacions o serveis d'altres companyies. Aquestes cales es realitzaran:_ 
 
@@ -306,7 +301,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 9 -->
 
-JGL270722 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant les liquidacions adjuntes. 
 
@@ -344,7 +338,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 10 -->
 
-JGL270722 
 
 - 2.798,00 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
@@ -376,7 +369,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 11 -->
 
-JGL270722 
 
 # **<mark>5.ACCEPTACIÓ SUBVENCIÓ AMB PER AL DESENVOLUPAMENT D’ACTIVITATS EN L’ÀMBIT DE LA TRANSPARÈNCIA 2022-2023.</mark>** 
 
@@ -402,7 +394,6 @@ El punt 7.8 de la convocatòria preveu com a requisit imprescindible que els ben
 
 <!-- pàgina 12 -->
 
-JGL270722 
 
 Llei 40/2015, de 1 de octubre, de Règim Jurídic del Sector Públic. 
 
@@ -432,7 +423,6 @@ Antecedents
 
 <!-- pàgina 13 -->
 
-JGL270722 
 
 Per acord de la Junta de Govern Local del dia 22 de juliol de 2020 es va adjudicar  a favor del Sr. MOR, la concessió de l’explotació del quiosc-bar ubicat al parc de l’antic camp de futbol, per un període de dos anys, prorrogable anualment fins a un màxim de quatre, i amb un cànon inicial de 13.000 euros anuals, sense incloure impostos o taxes que puguin gravar l’activitat, amb subjecció al Plec de Clàusules Administratives, Plec de Prescripcions Tècniques i oferta presentada. 
 
@@ -464,7 +454,6 @@ Antecedents de fet
 
 <!-- pàgina 14 -->
 
-JGL270722 
 
 Vist l’informe d’inici d’expedient de data 15 de juliol de 2022 per l’adquisició d’etiquetes RFID. 
 
@@ -494,7 +483,6 @@ Tercer. Notificar a l’interessat amb el peu de recurs que correspongui. Quart.
 
 <!-- pàgina 15 -->
 
-JGL270722 
 
 Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents. 
 
@@ -534,7 +522,6 @@ De conformitat amb els preceptes citats anteriorment i altres de procedent i gen
 
 <!-- pàgina 16 -->
 
-JGL270722 
 
 d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -564,7 +551,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 17 -->
 
-JGL270722 
 
 <mark>pati interior de l’Ajuntament.</mark> 
 
@@ -594,7 +580,6 @@ JGL270722
 
 <!-- pàgina 18 -->
 
-JGL270722 
 
 <mark>997,19€ + 21% d’IVA: 209,40€ ), a favor d’AMBITEC, SERVICIOS AMBIENTALES S.A.U , amb CIF A65208084 amb càrrec a l’aplicació pressupostària de despesa 1710-21001 “Treballs de jardineria, reparacions, eines etc.” de l’exercici 2022, prorrogat del 2021.</mark> 
 
@@ -630,7 +615,6 @@ JGL270722
 
 <!-- pàgina 19 -->
 
-JGL270722 
 
 <mark>d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -658,7 +642,6 @@ JGL270722
 
 <!-- pàgina 20 -->
 
-JGL270722 
 
 Vist l’informe d’inici d’expedient de data 11 de juliol de 2022   per la contractació de l’Orquestra Mitjanit. 
 
@@ -690,7 +673,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 21 -->
 
-JGL270722 
 
 **Quart.** Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures: AD 2022-8399 . 
 
@@ -722,7 +704,6 @@ En conseqüència, la Junta de Govern Local acorda:
 
 <!-- pàgina 22 -->
 
-JGL270722 
 
 **Segon.** Autoritzar i disposar una despesa per import de 5.138,34 euros (Preu: 4.246,56euros + 21% d’IVA: 891,78 euros), a favor de AG i JM, amb CIF xxx71.83xx, amb càrrec a l’aplicació pressupostària 1711-22706 de despesa "Contractació serveis gestió d’arbrat", de l’exercici 2022, prorrogat del 2021. 
 
@@ -758,7 +739,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 23 -->
 
-JGL270722 
 
 <mark>administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -788,7 +768,6 @@ Vista la proposta presentada per Servicios Microinformàtica, S.A., obrant a l�
 
 <!-- pàgina 24 -->
 
-JGL270722 
 
 Vist l’informe d’adjudicació de contractació menor de data 20/07/2022, obrant a l’expedient. 
 
@@ -820,7 +799,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 25 -->
 
-JGL270722 
 
 # **16.- DESPESA INICIATIVA COMUNITÀRIA** 
 
@@ -854,7 +832,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 26 -->
 
-JGL270722 
 
 CUIDEN, per un import de 1.000,00 euros + 21% d’IVA: 210,00 euros, de conformitat amb l’oferta presentada per registre el 20 de juliol de 2022. 
 
@@ -887,7 +864,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 27 -->
 
-JGL270722 
 
 Aprovar, de conformitat amb els informes tècnics favorables que consten a l'expedient, la devolució sol·licitada per l'empresa FUNDACIÓ PERE TARRÉS, amb NIF 46.343.142M, de la garantia dipositada en el seu dia per respondre de les obligacions derivades del contracte de dinamització i gestió del Casal de Joves 2010 (Exp. 234/2010), per import de 2.000 euros, amb referència comptable 320100001338. 
 
@@ -920,7 +896,6 @@ De conformitat amb els preceptes citats anteriorment i altres de procedent i gen
 
 <!-- pàgina 28 -->
 
-JGL270722 
 
 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -954,7 +929,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 29 -->
 
-JGL270722 
 
 # <mark>Fonaments de dret</mark> 
 
@@ -982,7 +956,6 @@ JGL270722
 
 <!-- pàgina 30 -->
 
-JGL270722 
 
 # **<mark>21.-  SUBMINISTRAMENT DE CABINES SANITÀRIES DE FESTA MAJOR.</mark>** 
 
@@ -1016,7 +989,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 31 -->
 
-JGL270722 
 
 S.A., per un import 1.151,80 euros € més iva, de conformitat amb l’oferta presentada per registre núm.   2022-E-RE-1725  en data 12 de juliol de 2022. 
 
@@ -1053,7 +1025,6 @@ Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.
 
 <!-- pàgina 32 -->
 
-JGL270722 
 
 De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -1085,7 +1056,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 33 -->
 
-JGL270722 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 19/07/2022, obrant a l’expedient.</mark> 
 
@@ -1115,7 +1085,6 @@ JGL270722
 
 <!-- pàgina 34 -->
 
-JGL270722 
 
 <mark>als albarans i factures: 220220008487</mark> 
 
@@ -1151,7 +1120,6 @@ ACORDA:
 
 <!-- pàgina 35 -->
 
-JGL270722 
 
 Primer. Adjudicar el contracte menor per subministrament de vuit New Jersey de dos cares de formigó amb transport i descàrrega a Tiana, a favor de GLS Prefabricados, per un import 874,24 euros més iva, de conformitat amb l’oferta presentada per registre núm. 3174 en data 19 de juliol de 2022. 
 
@@ -1185,7 +1153,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 36 -->
 
-JGL270722 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -1212,7 +1179,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 37 -->
 
-JGL270722 
 
 # **<mark>Antecedents de fet</mark>** 
 
@@ -1244,7 +1210,6 @@ JGL270722
 
 <!-- pàgina 38 -->
 
-JGL270722 
 
 <mark>8.568,82€+ 21% d’IVA: 1.799,45€ ), a favor de MASSACHS S.L, amb CIF: B17245093 amb càrrec a l’aplicació pressupostària de despesa 150061900 “Inversions en patrimoni i espai públic” de l’exercici 2022, prorrogat del 2021.</mark> 
 
@@ -1280,7 +1245,6 @@ JGL270722
 
 <!-- pàgina 39 -->
 
-JGL270722 
 
 <mark>d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -1311,7 +1275,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 40 -->
 
-JGL270722 
 
 <mark>per a la utilització de les instal·lacions esportives de l'Escola Tiziana, en horari no lectiu,   per al curs 2022-2023.</mark> 
 
@@ -1345,7 +1308,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 41 -->
 
-JGL270722 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 4 de maig de 2021.</mark> 
 
@@ -1373,7 +1335,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 42 -->
 
-JGL270722 
 
 # **<mark>PERSONAL.</mark>** 
 
@@ -1405,7 +1366,6 @@ JGL270722
 
 <!-- pàgina 43 -->
 
-JGL270722 
 
 <mark>jurídica en matèria de personal  a favor de  l’empresa ARC, DESPATX D’ADVOCATS I CONSULTORS, SLP, per un import de 1650,00 € mensuals més iva, per un període màxim de nou mesos, de conformitat amb l’oferta presentada per registre núm.3.143 en data 18 de juliol de 2022.</mark> 
 
@@ -1469,7 +1429,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 45 -->
 
-JGL270722 
 
 Vist l’informe d’inici d’expedient de data 22 de juliol de 2022   per la construcció del capgros de xxx. 
 
@@ -1501,7 +1460,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 46 -->
 
-JGL270722 
 
 **Quart.** Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures: AD 2022-8585 . 
 
@@ -1531,7 +1489,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 47 -->
 
-JGL270722 
 
 <mark>durada no sigui superior a quatre anys.</mark> 
 
@@ -1561,7 +1518,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 48 -->
 
-JGL270722 
 
 # **Exp. 2154/2022** 
 
@@ -1583,7 +1539,6 @@ S’acorda:
 
 <!-- pàgina 49 -->
 
-JGL270722 
 
 tramitar la sol·licitud de subvenció i quants documents siguin necessaris per al seu efectiu compliment. 
 

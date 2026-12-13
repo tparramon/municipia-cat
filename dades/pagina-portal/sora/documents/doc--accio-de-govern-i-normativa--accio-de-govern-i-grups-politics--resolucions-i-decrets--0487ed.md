@@ -96,17 +96,14 @@ _3. Que les Normes regulen, entre altres, el tipus d’obres permeses en aquesta
 
 - Llei 8/2007, de 28 de maig, del Sòl. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 2
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/50** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/50_ATORGAMENT LLICÈNCIA SALA_11032025** 
 
@@ -153,17 +150,14 @@ _1. Si la sol·licitud d'iniciació no reuneix els requisits que assenyala l'art
 
 _2. Sempre que no es tracti de procediments selectius o de concurrència competitiva, aquest termini podrà ser ampliat prudencialment, fins a cinc dies, a_ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 3
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/50** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/50_ATORGAMENT LLICÈNCIA SALA_11032025** 
 
@@ -210,11 +204,9 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/50** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/50_ATORGAMENT LLICÈNCIA SALA_11032025** 
 
@@ -259,7 +251,6 @@ NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -310,7 +301,6 @@ S’informa als interessats que l’Ajuntament tractarà i guardarà les dades a
 
 **Drets-** Teniu dret a accedir, rectificar i suprimir les dades, així com qualssevol altres drets que els corresponguin **Informació Addicional** -Podeu consultar la informació addicional detallada sobre protecció de dades en la web municipal. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 6
 

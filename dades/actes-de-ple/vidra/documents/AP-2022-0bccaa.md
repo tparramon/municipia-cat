@@ -52,9 +52,7 @@ Atès, l’informe d’Intervenció corresponent a les dades identificatives del
 
 <!-- pàgina 2 -->
 
-DOCUMENT ACTA 
 
-EXPEDIENT X2022000019 
 
 Codi Segur de Verificació: 4b46522a-2625-40d1-bfa1-e6e28a95ebe8 Origen: Administració Identificador document original: ES_L01081000_2022_19601536 Data d'impressió: 22/11/2022 18:48:27 Pàgina 2 de 5 
 
@@ -100,9 +98,7 @@ Segon .- De conformitat amb el disposat en l’article 179.4,  en relació amb e
 
 <!-- pàgina 3 -->
 
-DOCUMENT ACTA 
 
-EXPEDIENT X2022000019 
 
 Codi Segur de Verificació: 4b46522a-2625-40d1-bfa1-e6e28a95ebe8 Origen: Administració Identificador document original: ES_L01081000_2022_19601536 Data d'impressió: 22/11/2022 18:48:27 Pàgina 3 de 5 
 
@@ -146,7 +142,6 @@ S’apliquen les següents tarifes:
 
 DOCUMENT ACTA Codi Segur de Verificació: 4b46522a-2625-40d1-bfa1-e6e28a95ebe8 Origen: Administració Identificador document original: ES_L01081000_2022_19601536 Data d'impressió: 22/11/2022 18:48:27 Pàgina 4 de 5 
 
-EXPEDIENT X2022000019 
 
 ÒRGAN AJUNTAMENT SIGNATURES 1.- Pedro Gibert Capellades (SIG) (Secretari), 11/11/2022 13:47 2.- JOSEP ANGLADA DORCA (SIG) (Alcalde), 16/11/2022 17:51 
 
@@ -203,7 +198,6 @@ Tercer.- Exposar al públic en el BOP de Girona, pàgina web i Tauló d’Edicte
 
 DOCUMENT ACTA Codi Segur de Verificació: 4b46522a-2625-40d1-bfa1-e6e28a95ebe8 Origen: Administració Identificador document original: ES_L01081000_2022_19601536 Data d'impressió: 22/11/2022 18:48:27 Pàgina 5 de 5 
 
-EXPEDIENT X2022000019 
 
 ÒRGAN AJUNTAMENT SIGNATURES 1.- Pedro Gibert Capellades (SIG) (Secretari), 11/11/2022 13:47 2.- JOSEP ANGLADA DORCA (SIG) (Alcalde), 16/11/2022 17:51 
 

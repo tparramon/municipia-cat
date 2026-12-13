@@ -89,7 +89,6 @@ C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: ba
 
 2. La taxa per recepció del subministrament d’aigua es determinarà aplicant sobre els consums les quanties que en la tarifa primera es contenen. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -119,7 +118,6 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a la
 
 # **Article 11. Gestió per delegació** 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -139,5 +137,4 @@ La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació
 
 Vist i plau, L'alcaldessa, El secretari interventor, Anna Magem i Marsó, Jordi Tena i Galindo, 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

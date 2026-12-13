@@ -46,7 +46,6 @@ JGL040522
 
 <!-- pàgina 2 -->
 
-JGL040522 
 
 <mark>Comprovat el quòrum exigible, presencialment i telemàticament,  i l’assistència del President i la secretària, l’Alcalde declara constituïda vàlidament la Junta de Govern Local i es procedeix a tractar els assumptes previstos a l’ordre del dia.</mark> 
 
@@ -74,7 +73,6 @@ _Qualificació del sòl: CLAU 26 LLIURE PERMANENT_
 
 <!-- pàgina 3 -->
 
-JGL040522 
 
 _Paràmetres aplicables:  NN.UU. Pla General Metropolità_ 
 
@@ -114,7 +112,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 4 -->
 
-JGL040522 
 
 - 157,72 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
@@ -184,7 +181,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 6 -->
 
-JGL040522 
 
 - =“ _Fonaments de dret_ 
 
@@ -226,7 +222,6 @@ _PRESSUPOST OBRA     3.876,77 € FIANÇA GESTIO RESIDUS_
 
 <!-- pàgina 7 -->
 
-JGL040522 
 
 _REDUCCIÓ DEL ICIO :  L’OBRA SI REUNEIX  LES CONDICIONS ESTABLERTES EN L’ORDENANÇA_ 
 
@@ -294,7 +289,6 @@ _PER TAL DE OBTENIR LA BONIFICACIÓ DEL IBI CALDRA PRESENTAR AL FINALITZAR LES O
 
 <!-- pàgina 9 -->
 
-JGL040522 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 7.195 euros, s’aprova la següent liquidació: 
 
@@ -332,7 +326,6 @@ _Ordenança de Paisatge Urbà ES COMPLEIX_
 
 <!-- pàgina 10 -->
 
-JGL040522 
 
 _ES PROPOSA CP4 INSTAL·LACIÓ SOLAR FOTOVOLTAICA (<10KW) PER APROFITAMENT ELÈCTRIC_ 
 
@@ -368,7 +361,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 11 -->
 
-JGL040522 
 
 **- Exp. 2261/21.-** Vistos els informes tècnic i jurídic de l’Arquitecte Municipal i la Secretària, s’acorda autoritzar a xxx en representació de xxx, per realitzar a la finca sita al Cr. Lluís Mª Xirinachs, xxx, obres consistents en la construcció d'una piscina, segons projecte presentat i de conformitat amb l'informe emès per l'Arquitecte municipal que diu el següent: 
 
@@ -414,7 +406,6 @@ _PRESSUPOST OBRA    16.315,00€._ "=
 
 <!-- pàgina 12 -->
 
-JGL040522 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 16.315 euros, s’aprova la següent liquidació: 
 
@@ -440,7 +431,6 @@ La primera ocupació resta condicionada al compliment dels següents requisits:
 
 <!-- pàgina 13 -->
 
-JGL040522 
 
 . Liquidació complementària: 
 
@@ -468,7 +458,6 @@ La primera ocupació resta condicionada al compliment dels següents requisits:
 
 <!-- pàgina 14 -->
 
-JGL040522 
 
 - 1.617,73 euros per l'impost de construccions, instal·lacions i obres (50% de bonificació segons Ordenança fiscal núm. 5 art. 4.4.2). 
 
@@ -496,7 +485,6 @@ La primera ocupació resta condicionada al compliment dels següents requisits:
 
 <!-- pàgina 15 -->
 
-JGL040522 
 
 - 790,33 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
@@ -526,7 +514,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 16 -->
 
-JGL040522 
 
 El Sr. Mari demana que, respecte les branques de finques particulars que envaeixen les voreres, s’insti a la propietat que es tallin. 
 

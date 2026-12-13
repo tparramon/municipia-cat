@@ -110,7 +110,6 @@ Concedir el préstec del material que es sol·licita a la part expositiva.
 
 Atès que la Societat Can Galan, Construcciones Inmobiliarias S.L., adjudicatària de les obres CONSTRUCCIÓ DE LA PASSERA 1 (FASE 1) DEL PROJECTE DE CONSTRUCCIÓ DE DOS 
 
-Pàgina 2 de 4 
 
 Av. Catalunya, 16 – 08787 La Pobla de Claramunt – Tel. 93 808 60 75 – Fax: 93 808 61 12 – CIF: P0816400F <u>claramunt@diba.cat</u> – www.lapobladeclaramunt.cat
 
@@ -153,7 +152,6 @@ Vist que és necessària la seva acceptació per part d’aquesta corporació,
 
 La Junta de Govern, per unanimitat **ACORDA** : 
 
-Pàgina 3 de 4 
 
 Av. Catalunya, 16 – 08787 La Pobla de Claramunt – Tel. 93 808 60 75 – Fax: 93 808 61 12 – CIF: P0816400F <u>claramunt@diba.cat</u> – www.lapobladeclaramunt.cat
 
@@ -193,6 +191,5 @@ S’aixeca la sessió a les 22:00 del vespre, de tot el qual lliuro aquesta acta
 
 Vist-i-plau L’Alcalde El Secretari interventor 
 
-Pàgina 4 de 4 
 
 Av. Catalunya, 16 – 08787 La Pobla de Claramunt – Tel. 93 808 60 75 – Fax: 93 808 61 12 – CIF: P0816400F <u>claramunt@diba.cat</u> – www.lapobladeclaramunt.cat

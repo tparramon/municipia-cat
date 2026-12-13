@@ -79,10 +79,7 @@ anàlogues dels ajuntaments.
 
 <!-- pàgina 3 -->
 
-CONSELL COMARCAL DE LA GARROTXA
 
-Ajuntament de
-les Planes d'Hostoles
 
 e L'Ajuntament habilitarà un espai de vestuari amb els serveis necessaris per a la higiene personal
 del treballador/a.
@@ -139,10 +136,7 @@ programa de forma directa o per encàrrec a un mitjà propi personificat.
 
 <!-- pàgina 4 -->
 
-CONSELL COMARCAL DE LA GARROTXA
 
-Ajuntament de
-les Planes d'Hostoles
 
 - Implantar la Prevenció de Riscos Laborals relativa al desenvolupament del programa.
 
@@ -195,10 +189,7 @@ que l'han motivat.
 
 <!-- pàgina 5 -->
 
-CONSELL COMARCAL DE LA GARROTXA
 
-Ajuntament de
-les Planes d'Hostoles
 
 SETÈ.- Modificacions
 

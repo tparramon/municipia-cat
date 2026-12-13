@@ -129,7 +129,6 @@ Foto 2. Façana E (volums C i D)
 
 <!-- pàgina 8 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -147,7 +146,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 9 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -188,7 +186,6 @@ Elem. especials a preservar Vol. no inclosos Els volums annexos separats i/o seg
 
 <!-- pàgina 10 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -218,7 +215,6 @@ Foto 10. Detall volum C
 
 <!-- pàgina 11 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **c02** 
 
@@ -260,7 +256,6 @@ Foto 1. Façana S conjunt
 
 <!-- pàgina 12 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -293,7 +288,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 13 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -334,7 +328,6 @@ Elem. especials a Es requereix la conservació de llindes, brancals i ampits de 
 
 <!-- pàgina 14 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -364,7 +357,6 @@ Foto històrica (1983)
 
 <!-- pàgina 15 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **ROCAFIGUERA** 
 
@@ -390,7 +382,6 @@ Foto 1. Façanes E i S (volums B i D)
 
 <!-- pàgina 16 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -427,7 +418,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 17 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -463,7 +453,6 @@ PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU D
 
 <!-- pàgina 18 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -493,7 +482,6 @@ Foto històrica (1983)
 
 <!-- pàgina 19 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **c04** 
 
@@ -527,7 +515,6 @@ Foto 2. Façana SO (volums A i B)
 
 <!-- pàgina 20 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -559,7 +546,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 21 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -598,7 +584,6 @@ Elem. especials a Es requereix la conservació de llindes, brancals i ampits de 
 
 <!-- pàgina 22 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -627,7 +612,6 @@ Foto històrica (1989)
 
 **c05** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **VILADEVALL** 
 
@@ -664,7 +648,6 @@ Foto 2. Façana O (volum A)
 
 <!-- pàgina 24 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -690,7 +673,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 25 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -718,7 +700,6 @@ Volum Tipus d'edif. Vol. catalogats Vol. no inclosos catàleg Vol. a enderrocar 
 
 <!-- pàgina 26 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -748,7 +729,6 @@ Foto històrica (1989)
 
 <!-- pàgina 27 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **c06** 
 
@@ -782,7 +762,6 @@ Foto 2. Façana S (volums A i B)
 
 <!-- pàgina 28 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -804,7 +783,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 29 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -832,7 +810,6 @@ Prohibits No es permetran els usos en general que comportin una degradació del 
 
 <!-- pàgina 30 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -864,7 +841,6 @@ Foto històrica (1983)
 
 **c07** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **LA POSA** 
 
@@ -888,7 +864,6 @@ Foto 2. Façana S (volum A)
 
 <!-- pàgina 32 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **DESCRIPCIÓ DEL BÉ** 
 
@@ -908,7 +883,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 33 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -942,7 +916,6 @@ Prohibits No es permetran els usos en general que comportin una degradació del 
 
 <!-- pàgina 34 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -974,7 +947,6 @@ Foto històrica (1989)
 
 **SANT JOAN c08** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 Plànol de localització Ortofoto **<mark>LOCALITZACIÓ</mark>** Indret / Adreça DS SANT JOAN Codi INE 82726 <mark>Coordenades UTM x = 432156</mark> ; <mark>y = 4663430</mark> Ref. cadastral finca 08272A001000230000BU Polígon 1 Parcel·la <mark>23</mark> Sup. finca <mark>189.476</mark> Ref. cadastral edif. <mark>001303900DG36C0001XK</mark> 
@@ -1001,7 +973,6 @@ Foto 2. Façana O des de camí (volums A, B i C)
 
 <!-- pàgina 36 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -1034,7 +1005,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 37 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -1073,7 +1043,6 @@ PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU D
 
 <!-- pàgina 38 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -1102,7 +1071,6 @@ Foto històrica (1983)
 
 **ERMITA SANT JOAN DEL NOGUER c09** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 Plànol de localització Ortofoto **<mark>LOCALITZACIÓ</mark>** Indret / Adreça DS SANT JOAN Codi INE 82726 <mark>Coordenades UTM x = 432127</mark> ; <mark>y = 4663363</mark> Ref. cadastral finca 08272A001000230000BU Polígon 1 Parcel·la <mark>23</mark> Sup. finca <mark>189.476</mark> Ref. cadastral edif. <mark>08272A001000230001ZI</mark> 
@@ -1132,7 +1100,6 @@ Foto 2. Façana NE
 
 <!-- pàgina 40 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -1154,7 +1121,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 41 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -1185,7 +1151,6 @@ Volum Tipus d'edif. Vol. catalogats Vol. no inclosos catàleg Vol. a enderrocar 
 
 **c10** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **TUBAU** 
 
@@ -1218,7 +1183,6 @@ Foto 2. Façana E (volums A i D)
 
 <!-- pàgina 43 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -1246,7 +1210,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 44 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -1285,7 +1248,6 @@ PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU D
 
 <!-- pàgina 45 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -1315,7 +1277,6 @@ Foto 10. Annex agrari (volum E i F)
 
 <!-- pàgina 46 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **c11** 
 
@@ -1359,7 +1320,6 @@ Foto 2. Façana O (volum A)
 
 <!-- pàgina 47 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -1379,7 +1339,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 48 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -1415,7 +1374,6 @@ Elem. especials a Es requereix la conservació de llindes, brancals i ampits de 
 
 <!-- pàgina 49 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -1439,7 +1397,6 @@ Foto 8. Volum C
 
 <!-- pàgina 50 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **ELS EMPRIUS c12** 
 
@@ -1475,7 +1432,6 @@ Foto 1. Façana S
 
 <!-- pàgina 51 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -1495,7 +1451,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 52 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -1527,7 +1482,6 @@ Elem. especials a preservar Vol. no inclosos No es cataloga el volum B, amb ús 
 
 ALTRES IMATGES 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 Foto 2. Façana O 
@@ -1546,7 +1500,6 @@ Foto 6. Cobert aparcament
 
 <!-- pàgina 54 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 <!-- Start of picture text -->
@@ -1573,7 +1526,6 @@ Foto 1. Façana S (volums A i E)
 
 <!-- pàgina 55 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -1602,7 +1554,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 56 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -1628,7 +1579,6 @@ Volum Tipus d'edif. Vol. catalogats Vol. no inclosos catàleg Vol. a enderrocar 
 
 <!-- pàgina 57 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -1658,7 +1608,6 @@ Foto 9. Façana O el Caset  (volum D)
 
 <!-- pàgina 58 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **c15** 
 
@@ -1688,7 +1637,6 @@ Foto 2. Façana O (volum A)
 
 <!-- pàgina 59 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -1708,7 +1656,6 @@ Bibliografia Prat, A. y Vilaseca, D. (2018). "Masos Rònecs". Associació d'Estu
 
 <!-- pàgina 60 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -1743,7 +1690,6 @@ Elem. especials a preservar Vol. no inclosos catàleg
 
 ALTRES IMATGES 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 Foto 3. Façana N (volum A) 
@@ -1765,7 +1711,6 @@ Detall interior volum A
 
 <!-- pàgina 62 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **c16** 
 
@@ -1801,7 +1746,6 @@ Foto 1. Façana S (volums A, B i C)
 
 <!-- pàgina 63 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -1831,7 +1775,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 64 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -1869,7 +1812,6 @@ PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU D
 
 ALTRES IMATGES 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 Foto 2. Façanes S i E (volum A) 
@@ -1899,7 +1841,6 @@ Foto 9. Cavallerissa (volums F i G)
 
 **c17** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **ANGELATS** 
 
@@ -1935,7 +1876,6 @@ Foto 1. Façana S (volum A)
 
 <!-- pàgina 67 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -1957,7 +1897,6 @@ Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Estudis Torellon
 
 <!-- pàgina 68 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -1990,7 +1929,6 @@ PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU D
 
 ALTRES IMATGES 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 Foto 2. Façana E (volums A i D) 
@@ -2011,7 +1949,6 @@ Foto històrica (1989)
 
 **c18** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **LA VINYOLA** 
 
@@ -2043,7 +1980,6 @@ Foto 1. Façana S (volums A, B i E)
 
 <!-- pàgina 71 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -2063,7 +1999,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 72 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -2101,7 +2036,6 @@ PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU D
 
 ALTRES IMATGES 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 Foto 2. Façanes S i O (volums A i B) 
@@ -2128,7 +2062,6 @@ Foto històrica (1989)
 
 **c19** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **TERRADELLES DE DALT** 
 
@@ -2154,7 +2087,6 @@ Foto 1. Façanes N i E (volum A)
 
 <!-- pàgina 75 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -2182,7 +2114,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 76 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -2220,7 +2151,6 @@ PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU D
 
 ALTRES IMATGES 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 Foto 2. Façanes N i O (volums A i B) 
@@ -2250,7 +2180,6 @@ Foto 9. Annexos des de pati int. (volums D i E)
 
 **c20** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **COROMINES** 
 
@@ -2283,7 +2212,6 @@ Foto 1. Façana E mag. annex (volum C)
 
 <!-- pàgina 79 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -2314,7 +2242,6 @@ Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Estudis Torellon
 
 <!-- pàgina 80 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -2344,7 +2271,6 @@ Elem. especials a Es requereix la conservació de llindes, brancals i ampits de 
 
 <!-- pàgina 81 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -2376,7 +2302,6 @@ Foto històrica (1989)
 
 **LA TALAIA c21** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 Plànol de localització 
@@ -2407,7 +2332,6 @@ Foto 2. Façanes E i S (volum A)
 
 <!-- pàgina 83 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -2427,7 +2351,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 84 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -2462,7 +2385,6 @@ Vol. no inclosos catàleg
 
 <!-- pàgina 85 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -2492,7 +2414,6 @@ Foto 10. Façana N (volum C)
 
 <!-- pàgina 86 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **TERRADELLES DE BAIX c22** Plànol de localització Ortofoto **<mark>LOCALITZACIÓ</mark>** Indret / Adreça DE TERRADELLES B. Codi INE 82726 <mark>Coordenades UTM x = 429349</mark> ; <mark>y = 4662495</mark> Ref. cadastral finca 08272A002000130000BT Polígon 2 Parcel·la <mark>13</mark> Sup. finca <mark>78.797</mark> Ref. cadastral edif. <mark>08272A002000130001ZY</mark> 
 
@@ -2516,7 +2437,6 @@ Foto 1. Façana N (volum A)
 
 <!-- pàgina 87 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -2536,7 +2456,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 88 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -2563,7 +2482,6 @@ Elem. especials a Al volum A, les espieres encara existents i l'arc ceràmic cor
 
 <!-- pàgina 89 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -2593,7 +2511,6 @@ Foto 9. Façanes O i N  antiga cabanya (volum C)
 
 <!-- pàgina 90 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **EL FRANCÀS c23** 
 
@@ -2630,7 +2547,6 @@ Foto 1. Façana S
 
 <!-- pàgina 91 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -2657,7 +2573,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 92 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -2696,7 +2611,6 @@ Limitació usos Prohibits No es permetran els usos en general que comportin una 
 
 <!-- pàgina 93 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -2722,7 +2636,6 @@ Foto 7.Façana S magatzem annex
 
 **CAL FUSTER (CAN BIGUES) c24** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 <!-- Start of picture text -->
@@ -2753,7 +2666,6 @@ Foto 2. Vista des del SE
 
 <!-- pàgina 95 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -2773,7 +2685,6 @@ Bibliografia Prat, A. y Vilaseca, D. (2018). "Masos Rònecs". Associació d'Estu
 
 <!-- pàgina 96 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -2807,7 +2718,6 @@ Elem. especials a preservar Vol. no inclosos catàleg
 
 <!-- pàgina 97 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -2821,7 +2731,6 @@ Foto 4. Vista des del NE
 
 **CAL TRAGINER c25** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 <!-- Start of picture text -->
@@ -2855,7 +2764,6 @@ Foto 2. Façana S (volums A iB)
 
 <!-- pàgina 99 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -2875,7 +2783,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 100 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -2905,7 +2812,6 @@ Limitació usos Prohibits No es permetran els usos en general que comportin una 
 
 <!-- pàgina 101 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -2925,7 +2831,6 @@ Foto històrica (1989)
 
 **CAN RIERA c26** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 <!-- Start of picture text -->
@@ -2956,7 +2861,6 @@ Foto 2. Façanes O i S (volums A, B i C)
 
 <!-- pàgina 103 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -2986,7 +2890,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 104 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -3018,7 +2921,6 @@ Limitació usos Prohibits No es permetran els usos en general que comportin una 
 
 <!-- pàgina 105 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -3037,7 +2939,6 @@ Foto històrica (1989)<br><!-- End of picture text -->
 
 <!-- pàgina 106 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **c27** 
 
@@ -3067,7 +2968,6 @@ Foto 2. Façana O mag. annex (volums E i F)
 
 <!-- pàgina 107 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -3095,7 +2995,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 108 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -3123,7 +3022,6 @@ Elem. especials a Es requereix la conservació de les llindes, brancals i ampits
 
 <!-- pàgina 109 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -3153,7 +3051,6 @@ Foto històrica (1983)
 
 <!-- pàgina 110 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **c28** 
 
@@ -3187,7 +3084,6 @@ Foto 1. Façana S (volums A, B i F)
 
 <!-- pàgina 111 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -3207,7 +3103,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 112 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -3236,7 +3131,6 @@ Volum Tipus d'edif. Vol. catalogats Vol. no inclosos catàleg Vol. a enderrocar 
 
 <!-- pàgina 113 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -3266,7 +3160,6 @@ Foto 9. Volum F
 
 <!-- pàgina 114 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 <!-- Start of picture text -->
@@ -3296,7 +3189,6 @@ Foto 1. Façana SE
 
 <!-- pàgina 115 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -3324,7 +3216,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 116 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -3354,7 +3245,6 @@ Limitació usos Prohibits No es permetran els usos en general que comportin una 
 
 <!-- pàgina 117 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -3384,7 +3274,6 @@ Foto històrica (1983)
 
 <!-- pàgina 118 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **LA SALA c30** 
 
@@ -3415,7 +3304,6 @@ Fotografia de conjunt
 
 <!-- pàgina 119 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -3455,7 +3343,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 120 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -3496,7 +3383,6 @@ Elem. especials a Al volum A, el portal dovellat de la façana principal. Es req
 
 <!-- pàgina 121 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -3526,7 +3412,6 @@ Foto 9. Façanes E i N mag. annexos (volum G)
 
 <!-- pàgina 122 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **c31** 
 
@@ -3563,7 +3448,6 @@ Foto 2. Façanes S i E (volum A)
 
 <!-- pàgina 123 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -3592,7 +3476,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 124 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -3621,7 +3504,6 @@ Volum Tipus d'edif. Vol. catalogats Vol. no inclosos catàleg Vol. a enderrocar 
 
 <!-- pàgina 125 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -3647,7 +3529,6 @@ Foto 8. Façana E i N (volum D)
 
 **EL ROCAL c32** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 |Plànol de localització||Ortofoto||
@@ -3684,7 +3565,6 @@ Foto 1. Façana SO i NO (volum A)
 
 <!-- pàgina 127 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -3712,7 +3592,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 128 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -3742,7 +3621,6 @@ Volum Tipus d'edif. Vol. catalogats Vol. no inclosos catàleg Vol. a enderrocar 
 
 <!-- pàgina 129 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -3774,7 +3652,6 @@ Foto 9. Façana SE (volum D)
 
 **CAL MET c33** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 Plànol de localització Ortofoto **<mark>LOCALITZACIÓ</mark>** Indret / Adreça DS CAN MET Codi INE 82726 <mark>Coordenades UTM x = 433474</mark> ; <mark>y = 4661757</mark> Ref. cadastral finca 08272A003000300000BR Polígon 3 Parcel·la <mark>30</mark> Sup. finca <mark>3.261</mark> Ref. cadastral edif. <mark>000906500DG36A0001OM</mark> 000906400DG36A0001MM 
@@ -3797,7 +3674,6 @@ Foto 2. Façana S casa original (volums A i C)
 
 <!-- pàgina 131 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -3831,7 +3707,6 @@ Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Estudis Torellon
 
 <!-- pàgina 132 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -3855,7 +3730,6 @@ Ordenació Cal garantir l’ordenació i condicions de l’espai d’accés a le
 
 <!-- pàgina 133 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -3885,7 +3759,6 @@ Foto històrica (1989)
 
 <!-- pàgina 134 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **c34** 
 
@@ -3926,7 +3799,6 @@ Foto 1. Façana S (volums A i B)
 
 <!-- pàgina 135 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -3946,7 +3818,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 136 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -3981,7 +3852,6 @@ Elem. especials a Es requereix la conservació de llindes, brancals i ampits de 
 
 ALTRES IMATGES 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 Foto 2. Façanes S i E (volum A) 
@@ -4005,7 +3875,6 @@ Foto 7. Façanes O i S (volum B)
 
 **c35** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **LES CASES** 
 
@@ -4034,7 +3903,6 @@ Foto 1. Façana O (volums A i B)
 
 <!-- pàgina 139 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -4066,7 +3934,6 @@ Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Estudis Torellon
 
 <!-- pàgina 140 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -4099,7 +3966,6 @@ PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU D
 
 <!-- pàgina 141 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -4129,7 +3995,6 @@ Foto històrica (1983)
 
 <!-- pàgina 142 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **GINESTET c36** 
 
@@ -4153,7 +4018,6 @@ Foto 1. Façana S
 
 <!-- pàgina 143 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -4181,7 +4045,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 144 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -4222,7 +4085,6 @@ Elem. especials a preservar Vol. no inclosos No es cataloguen els volums C, D, E
 
 <!-- pàgina 145 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -4252,7 +4114,6 @@ Foto 9. Volum E i coberts
 
 <!-- pàgina 146 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **c37** 
 
@@ -4281,7 +4142,6 @@ Foto 1. Façana O
 
 <!-- pàgina 147 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -4297,7 +4157,6 @@ Volums principal Regular Altres volums Accessibilitat Pista forestal parcialment
 
 <!-- pàgina 148 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -4327,7 +4186,6 @@ Elem. especials a preservar Vol. no inclosos No es cataloguen el volum B, i naus
 
 <!-- pàgina 149 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -4341,7 +4199,6 @@ Foto 3. Façanes E i S (volum B)
 
 **c38** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **EL COLL** 
 
@@ -4374,7 +4231,6 @@ Foto 1. Façanes O i S (volums A i E)
 
 <!-- pàgina 151 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -4402,7 +4258,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 152 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -4430,7 +4285,6 @@ Volum Tipus d'edif. Vol. catalogats Vol. no inclosos catàleg Vol. a enderrocar 
 
 <!-- pàgina 153 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -4462,7 +4316,6 @@ Foto històrica (1989)
 
 **c39** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **LES CASULLES** 
 
@@ -4493,7 +4346,6 @@ Foto 2. Façana S (volum A)
 
 <!-- pàgina 155 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -4521,7 +4373,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 156 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -4551,7 +4402,6 @@ Elem. especials a Es requereix la conservació de llindes, brancals i ampits de 
 
 <!-- pàgina 157 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ###### ALTRES IMATGES 
 
@@ -4574,7 +4424,6 @@ Foto 7. Annexos (volum E)
 
 **c40** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **EL PUIG** 
 
@@ -4606,7 +4455,6 @@ Foto 2. Façana N (volums A, B, C, F, G i H)
 
 <!-- pàgina 159 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -4641,7 +4489,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 160 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -4688,7 +4535,6 @@ Elem. especials a Arc de mig punt de la porta d'accés (volum A). Es requereix l
 
 <!-- pàgina 161 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -4715,7 +4561,6 @@ Foto històrica
 
 <!-- pàgina 162 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **CAN BARRAL c41** 
 
@@ -4754,7 +4599,6 @@ Foto 1. Façana N (volums A i B)
 
 <!-- pàgina 163 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -4772,7 +4616,6 @@ Aigua Disposa de xarxa d'aigua potable Energia Xarxa de subministrament d'energi
 
 <!-- pàgina 164 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -4798,7 +4641,6 @@ Elem. especials a Es requereix la conservació de llindes de fusta existents al 
 
 <!-- pàgina 165 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -4813,7 +4655,6 @@ Foto 4. Façana S (volum A)
 
 <!-- pàgina 166 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **EL CASAL c42** 
 
@@ -4844,7 +4685,6 @@ Foto 1. Façana S
 
 <!-- pàgina 167 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -4873,7 +4713,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 168 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -4900,7 +4739,6 @@ Elem. especials a Els arcs de mig punt i les corresponents impostes, situats a l
 
 <!-- pàgina 169 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -4915,7 +4753,6 @@ Foto històrica (1989)
 
 <!-- pàgina 170 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **c43** 
 
@@ -4954,7 +4791,6 @@ Foto 1. Façana S (volums A i B)
 
 <!-- pàgina 171 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -4974,7 +4810,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 172 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -5004,7 +4839,6 @@ Limitació usos Prohibits No es permetran els usos en general que comportin una 
 
 <!-- pàgina 173 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ###### ALTRES IMATGES 
 
@@ -5022,7 +4856,6 @@ Foto 5. Façanes O (volums B i C)
 
 <!-- pàgina 174 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 <!-- Start of picture text -->
@@ -5057,7 +4890,6 @@ Foto 1. Façana S (volums A i D)
 
 <!-- pàgina 175 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -5079,7 +4911,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 176 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -5109,7 +4940,6 @@ Volum Tipus d'edif. Vol. catalogats Vol. no inclosos catàleg Vol. a enderrocar 
 
 <!-- pàgina 177 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -5136,7 +4966,6 @@ Foto 8. Façana S (volum E)
 
 <!-- pàgina 178 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **c45** 
 
@@ -5162,7 +4991,6 @@ Foto 1. Façana E (volum A)
 
 <!-- pàgina 179 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -5199,7 +5027,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 180 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -5238,7 +5065,6 @@ PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU D
 
 ALTRES IMATGES 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 Foto 2. Façanes E i N  (volum A) 
@@ -5268,7 +5094,6 @@ Foto històrica (1982) volum H enderrocat
 
 **LA BAUMA c46** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 Plànol de localització Ortofoto **<mark>LOCALITZACIÓ</mark>** Indret / Adreça DS LA BAUMA Codi INE 82726 <mark>Coordenades UTM x = 429893</mark> ; <mark>y = 4661051</mark> Ref. cadastral finca 08272A002001240000BS Polígon 2 Parcel·la <mark>124</mark> Sup. finca <mark>5.914</mark> Ref. cadastral edif. <mark>001509800DG26B0001PT</mark> 
@@ -5285,7 +5110,6 @@ Foto 1. Façana S
 
 <!-- pàgina 183 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -5303,7 +5127,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 184 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -5338,7 +5161,6 @@ PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU D
 
 <!-- pàgina 185 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -5370,7 +5192,6 @@ Foto 9. Foto de 2006 volums C i D
 
 **c47** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **CAN BARCONS** 
 
@@ -5406,7 +5227,6 @@ Foto 2. Façana N (volums A i B)
 
 <!-- pàgina 187 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -5437,7 +5257,6 @@ Conjunt edificatori, de base rectangular, orientada al nord, a tocar de la carre
 
 <!-- pàgina 188 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -5467,7 +5286,6 @@ Vol. no inclosos catàleg
 
 <!-- pàgina 189 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ###### ALTRES IMATGES 
 
@@ -5484,7 +5302,6 @@ Foto 5. Façana S del conjunt
 
 **c48** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **CASA NOVA DEL SERRADET** 
 
@@ -5517,7 +5334,6 @@ Foto 2. Façanes N i O (volums A i B)
 
 <!-- pàgina 191 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -5533,7 +5349,6 @@ Volums principal Bo Altres volums Regular Accessibilitat Al costat de la mateixa
 
 <!-- pàgina 192 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -5545,7 +5360,6 @@ Volum Tipus d'edif. Vol. catalogats Vol. no inclosos catàleg Vol. a enderrocar 
 
 <!-- pàgina 193 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -5568,7 +5382,6 @@ Foto 7. Volum C (volum C)
 
 **c49** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **CASA GRAN DEL SERRADET** 
 
@@ -5609,7 +5422,6 @@ Foto 2. Façana SO (volum A)
 
 <!-- pàgina 195 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -5625,7 +5437,6 @@ Volums principal Regular Altres volums Deficient Accessibilitat Al costat de la 
 
 <!-- pàgina 196 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -5650,7 +5461,6 @@ Volum Tipus d'edif. Vol. catalogats Vol. no inclosos catàleg Vol. a enderrocar 
 
 <!-- pàgina 197 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -5682,7 +5492,6 @@ Foto 10. Volum E
 
 **c50** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **L'ESPADALER DEL MIG** 
 
@@ -5720,7 +5529,6 @@ Foto 1. Façana O (volum B)
 
 <!-- pàgina 199 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -5747,7 +5555,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 200 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -5772,7 +5579,6 @@ Elem. especials a En el volum A, els arcs carpanell i les corresponents impostes
 
 <!-- pàgina 201 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -5795,7 +5601,6 @@ Foto 6. Façana S des de pati d'accés
 
 **c51** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **L'ESPADALER DE DALT** 
 
@@ -5827,7 +5632,6 @@ Foto 1. Façana S del conjunt
 
 <!-- pàgina 203 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -5857,7 +5661,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 204 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -5884,7 +5687,6 @@ Volum Tipus d'edif. Vol. catalogats Vol. no inclosos catàleg Vol. a enderrocar 
 
 ALTRES IMATGES 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 Foto 2. Façana O (volums F i G) 
@@ -5908,7 +5710,6 @@ Foto històrica (1989)
 
 **c52** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **SANT PERE EN PUIG** 
 
@@ -5940,7 +5741,6 @@ Foto 1. Façana S (volum A)
 
 <!-- pàgina 207 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -5966,7 +5766,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 208 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -5996,7 +5795,6 @@ Elem. especials a Es requereix la conservació de llindes, brancals i ampits de 
 
 <!-- pàgina 209 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -6017,7 +5815,6 @@ Foto històrica (1989)
 
 <!-- pàgina 210 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **c53** 
 
@@ -6051,7 +5848,6 @@ Foto 2. Façanes E i S
 
 <!-- pàgina 211 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -6071,7 +5867,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 212 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -6108,7 +5903,6 @@ Elem. especials a La llinda gravada de la porta d'accés. preservar Vol. no incl
 
 <!-- pàgina 213 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -6128,7 +5922,6 @@ Detall d'una imposta interior
 
 **c54** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **EL BUSOMS** 
 
@@ -6155,7 +5948,6 @@ Foto 2. Façana E
 
 <!-- pàgina 215 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -6175,7 +5967,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 216 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -6205,7 +5996,6 @@ Volum Tipus d'edif. Vol. catalogats Vol. no inclosos catàleg Vol. a enderrocar 
 
 ALTRES IMATGES 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 Foto 3. Façana O 
@@ -6227,7 +6017,6 @@ Foto històrica (1989)
 
 **c55** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **LA MATA** 
 
@@ -6259,7 +6048,6 @@ Foto 1. Façanes N i E (volum A)
 
 <!-- pàgina 219 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -6279,7 +6067,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 220 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -6305,7 +6092,6 @@ Elem. especials a La volta sota l'escala d'accés al volum A. Es requereix la co
 
 <!-- pàgina 221 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -6331,7 +6117,6 @@ Foto històrica (1989)
 
 **COLL DE CAMPS c56** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 <!-- Start of picture text -->
@@ -6368,7 +6153,6 @@ Foto 1. Façana O (volum A)
 
 <!-- pàgina 223 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -6395,7 +6179,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 224 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -6423,7 +6206,6 @@ Volum Tipus d'edif. Vol. catalogats Vol. no inclosos catàleg Vol. a enderrocar 
 
 <!-- pàgina 225 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -6444,7 +6226,6 @@ Foto 6. Façanes N (volums A, B, C i D)
 
 <!-- pàgina 226 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **SANT PERE EN PLA** 
 
@@ -6477,7 +6258,6 @@ Foto 1. Façana S (volums A i D)
 
 <!-- pàgina 227 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -6509,7 +6289,6 @@ Volums principal Bo Altres volums Deficient Accessibilitat Pista forestal asfalt
 
 <!-- pàgina 228 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -6557,13 +6336,11 @@ Accés i aparcament La regulació de l’accés i l’estacionament ve determina
 
 <!-- pàgina 229 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 <mark>comportarà la creació d'una zona d'aparcament integrada paisatgísticament amb l’entorn.</mark> Altres condicions Caldrà preveure les actuacions necessàries de prevenció davant del risc geològic. La regulació de construccions de piscines ve determinada en l’article 22 de la normativa del Pla especial. En cas de construcció d’una piscina, aquesta no es podrà executar en l’espai conformat pels volums E, F, G, H i J. De manera prèvia a la realització d’una actuació o canvi d’ús a una edificació situada en un àmbit amb un pendent del 20% o superior, serà necessari realitzar un estudi de detall del perill de despreniments i esllavissades. Serveis Cal mantenir la integració i ordre de les xarxes de serveis a l’edificació. Qualsevol intervenció ha de garantir els serveis per l’ús a desenvolupar. Es recomana l’ús d’energies alternatives i renovables.
 
 <!-- pàgina 230 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ###### ALTRES IMATGES 
 
@@ -6595,7 +6372,6 @@ Foto 9. Façana E volum M
 
 **c58** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **EL MASNOU** 
 
@@ -6629,7 +6405,6 @@ Foto 2. Façanes S i O
 
 <!-- pàgina 232 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -6647,7 +6422,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 233 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -6670,7 +6444,6 @@ HABITATGE TURISME RURAL EDUCACIO EN EL LLEURE RESTAURACIÓ HOTELER EQUIPAMENT  I
 
 <!-- pàgina 234 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ###### ALTRES IMATGES 
 
@@ -6690,7 +6463,6 @@ Foto 6. Façanes S i O volum B
 
 **c59** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **SOLALLONG** 
 
@@ -6720,7 +6492,6 @@ Foto 1. Façana O (volums A, C i D)
 
 <!-- pàgina 236 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -6747,7 +6518,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 237 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -6774,7 +6544,6 @@ Volum Tipus d'edif. Vol. catalogats Vol. no inclosos catàleg Vol. a enderrocar 
 
 ALTRES IMATGES 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 Foto 2. Façanes S conjunt 
@@ -6802,7 +6571,6 @@ Foto 9. Façana S volums D i E
 
 <!-- pàgina 239 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **CAN BERNADÍ c60** 
 
@@ -6835,7 +6603,6 @@ Foto 2. Façanes O i S (volums A, B i C)
 
 <!-- pàgina 240 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -6857,7 +6624,6 @@ Bibliografia Prat, A. y Vilaseca, D. (2018). "Masos Rònecs". Associació d'Estu
 
 <!-- pàgina 241 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -6886,7 +6652,6 @@ Limitació usos Prohibits No es permetran els usos en general que comportin una 
 
 <!-- pàgina 242 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -6912,7 +6677,6 @@ Foto històrica (1989)
 
 **c61** 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **CAN SANGLAS** 
 
@@ -6949,7 +6713,6 @@ Foto 1. Façanes O i N (volums A i B)
 
 <!-- pàgina 244 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -6971,7 +6734,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 245 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -6998,7 +6760,6 @@ Volum Tipus d'edif. Vol. catalogats Vol. no inclosos catàleg Vol. a enderrocar 
 
 <!-- pàgina 246 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -7019,7 +6780,6 @@ Foto 6.  Façanes S i O (volum B)
 
 <!-- pàgina 247 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 <!-- Start of picture text -->
@@ -7057,7 +6817,6 @@ Foto 1. Façana S
 
 <!-- pàgina 248 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -7084,7 +6843,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 249 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -7112,7 +6870,6 @@ Elem. especials a Al volum A, el contrafort de cantonada del les façanes sud i 
 
 <!-- pàgina 250 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 
@@ -7139,7 +6896,6 @@ Foto històrica (1989)
 
 <!-- pàgina 251 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ### **CAN MATEU c63** 
 
@@ -7167,7 +6923,6 @@ Foto 1. Façanes N i E (volum C)
 
 <!-- pàgina 252 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -7198,7 +6953,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 253 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -7239,7 +6993,6 @@ Elem. especials a Es requereix la conservació de llindes, brancals i ampits de 
 
 ALTRES IMATGES 
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 
 Foto 2. Façanes E i S conjunt 
@@ -7264,7 +7017,6 @@ Foto històrica (1989)
 
 <!-- pàgina 255 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 **c64** 
 
@@ -7306,7 +7058,6 @@ Foto 1. Façanes O i S (volums A, B i C)
 
 <!-- pàgina 256 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ##### **<mark>DESCRIPCIÓ DEL BÉ</mark>** 
 
@@ -7334,7 +7085,6 @@ Bibliografia Navarro Coma, F. “Toponímia viva de Sora”. Associació d’Est
 
 <!-- pàgina 257 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 #### **<mark>DETERMINACIONS NORMATIVES</mark>** 
 
@@ -7359,7 +7109,6 @@ Volum Tipus d'edif. Vol. catalogats Vol. no inclosos catàleg Vol. a enderrocar 
 
 <!-- pàgina 258 -->
 
-PLA ESPECIAL DE CATÀLEG DE MASIES, CASES RURALS I ALTRES CONSTRUCCIONS EN SNU DE SORA 
 
 ALTRES IMATGES 
 

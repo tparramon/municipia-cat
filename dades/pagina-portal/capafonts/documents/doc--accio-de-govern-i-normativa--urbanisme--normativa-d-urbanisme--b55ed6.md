@@ -42,9 +42,6 @@ ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN
 <!-- pàgina 2 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 3 -->
@@ -82,22 +79,15 @@ _MP 2 DEL POUM DE CAPAFONTS_
 1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 4 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 5 -->
 
-_MP 2 DEL POUM DE CAPAFONTS_ 
 
 ### **<mark>1 ANTECEDENTS</mark>** 
 
@@ -120,14 +110,10 @@ El promotor de la present Modificació Puntual del POUM de Capafonts, és l’Aj
 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 6 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 ### **<mark>3 REDACTOR DE LA MODIFICACIÓ PUNTUAL</mark>** 
 
@@ -166,14 +152,10 @@ Els sòls afectats per aquesta modificació puntual d’acord amb el POUM de Cap
 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 7 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 De fet, la present afecta només els sòls delimitats per la Protecció paisatgística del nucli urbà, PP-NU clau 24c. D’acord amb la normativa del POUM la regulació d’aquesta és la següent: 
 
@@ -191,14 +173,10 @@ A Capafonts regeix el Pla territorial parcial del Camp de Tarragona (PTPCT), apr
 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 8 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 
 Imatge: Plànol de proposta dels Espais oberts, estratègies d'assentaments i actuacions d'infraestructures del PTPCT. 
@@ -214,14 +192,10 @@ _1. El sòl de protecció especial ha de mantenir la condició d’espai no urba
 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 9 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 _En els sòls de protecció especial determinats pel Pla s’ha d’aplicar el règim que estableix aquest article._ 
 
@@ -246,14 +220,10 @@ _a) Vegetació i hàbitats de l’entorn_
 6 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 10 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 _b) Fauna de l’entorn c) Valor edafològic d) Funcions de connector biològic_ 
 
@@ -302,14 +272,10 @@ Alguns dels sòls delimitats per la PP-NU clau 24c (una petita porció que es tr
 7 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 11 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 
 <!-- Start of picture text -->
@@ -332,14 +298,10 @@ Per una banda, els objectius de qualitat paisatgística (OQP) per a la unitat de
 8 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 12 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 “OQP3. _Un paisatge urbà dels nuclis de Prades, Vilanova de Prades, Rojals, Rojalets i Farena ben planificat i que creixi de manera ordenada afavorint la compacitat del nucli, fomentant l’adopció de tipologies i d’elements identitaris propis de l’arquitectura de muntanya mediterrània, i respectant les principals visuals de qualitat i la seva façana paisatgística, centrada en el campanar..”_ 
 
@@ -357,14 +319,10 @@ Per l’altra, els objectius de Qualitat Paisatgística (OQP) específics per a 
 9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 13 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 _muntanya, molins fariners i de paper i alguns pobles deshabitats. Per altra banda, la presència d’elements distorsionadors del paisatge, com les activitats extractives situades a l’extrem oriental de la unitat i el campament militar de Castillejos, trenquen l’harmonia visual del conjunt d’aquest territori. És necessari emprendre accions que permetin recuperar els valors d’aquests espais.”_ 
 
@@ -378,14 +336,10 @@ Així, el Catàleg de paisatge del Camp de Tarragona afecta tangencialment a la 
 10 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 14 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 ### **<mark>5 ÀMBIT DE LA MODIFICACIÓ</mark>** 
 
@@ -397,14 +351,10 @@ Imatge: Àmbit afectat per la modificació puntual (espai en vermell), sobre Pl�
 11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 15 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 ### **<mark>6 OBJECTE I JUSTIFICACIÓ DE LA MODIFICACIÓ</mark>** 
 
@@ -429,14 +379,10 @@ La justificació de l’interès de la present modificació es basa en els segü
 12 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 16 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 ### **<mark>7 PROPOSTA DE MODIFICACIÓ</mark>** 
 
@@ -461,14 +407,10 @@ Tampoc es produeix cap modificació dels sistemes urbanístics d’espais lliure
 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 17 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 En conseqüència amb l’exposat, el document **no es preveu cap increment de les cessions ni reserves complementàries de terrenys regulades als articles 96, 97, 98, 99 i 100** del Text refós de la Llei d’urbanisme. 
 
@@ -499,14 +441,10 @@ En cap cas es disminueixen els ingressos a les arques municipals. En conclusió,
 14 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 18 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 #### **AVALUACIÓ ECONÒMICA DE LA RENDIBILITAT DE L’OPERACIÓ** 
 
@@ -543,14 +481,10 @@ _Primer. Els plans directors urbanístics i les normes de planejament urbanísti
 15 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 19 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 _Segon. Els plans parcials urbanístics i els plans especials urbanístics en sòl no urbanitzable no inclosos en l’apartat tercer de la lletra a en el cas que desenvolupin planejament urbanístic general no avaluat ambientalment o planejament urbanístic general avaluat ambientalment si aquest ho determina._ 
 
@@ -577,14 +511,10 @@ Així doncs, **caldrà tramitar el present document a l’Oficina Territorial d'
 16 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 20 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 #### **8.4 MEMÒRIA SOCIAL I DE GÈNERE (art. 59.1.h TRLUC)** 
 
@@ -613,14 +543,10 @@ El principal factor d’impacte de gènere d’una actuació urbanística és la
 17 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 21 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 delinqüència o per accident, i entès com un risc que es pot percebre amb diferent mesura en funció de l’edat, del grup social i del gènere. 
 
@@ -651,14 +577,10 @@ De forma semblant a l’impacte de gènere, els col·lectius amb major risc per 
 18 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 22 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 Aquesta modificació pot permetre a persones de col·lectius vulnerables, com el de joves a l’atur, persones grans o altres, tenir la possibilitat de trobar feina si s’obren nous negocis o muntar un negoci, en definitiva permetre una activitat econòmica a nivell dels particulars. 
 
@@ -681,14 +603,10 @@ El planejament que es modifica que és el POUM de Capafonts publicat al DOGC nú
 19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 23 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 ### **<mark>9 PROGRAMA DE PARTICIPACIÓ CIUTADANA</mark>** 
 
@@ -725,14 +643,10 @@ En el Pla d’ordenació urbanística municipal (POUM) de Capafonts, vigent des 
 20 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 24 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 #### **INICIATIVA, PROMOCIÓ I REDACCIÓ** 
 
@@ -765,14 +679,10 @@ La justificació de l’interès de la present modificació es basa en els segü
 21 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 25 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 #### **DESCRIPCIÓ DE LA PROPOSTA** 
 
@@ -797,14 +707,10 @@ Tot això d’acord amb el que estableix l’apartat 4 de l’article 102 del Re
 22 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 
 <!-- pàgina 26 -->
 
-_MP 4 DEL POUM DE CAPAFONTS_ 
 
 
 Imatge: Delimitació de l’àmbit subjecte a suspensió de llicències (en vermell) i de tramitació de procediments, sobre Plànol d’ordenació del sòl no urbanitzable del POUM. 
@@ -818,8 +724,5 @@ Alba Azabal Martín
 23 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALEIX CAMA TORRELL - DNI ** el dia 10/03/2024 a les 10:04:13, ALBA AZABAL MARTIN  - DNI ** el dia 10/03/2024 a les 14:06:47
- i PAU JANSA OLIVE / num:17321-5 el dia 11/03/2024 a les 09:03:05
 ```
 

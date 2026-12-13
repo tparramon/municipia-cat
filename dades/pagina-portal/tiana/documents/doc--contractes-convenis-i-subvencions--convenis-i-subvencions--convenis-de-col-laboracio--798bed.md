@@ -57,7 +57,6 @@ Les parts es reconeixen la capacitat legal necessària per obligar-se i
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CONVENI: **901184_24_conveni mutacio Cami dels Frares Tiana_signat 4_9_24** 
 
@@ -107,7 +106,6 @@ La parcel·la D-21 està pendent de ser lotitzada en les subparcel·les resultan
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CONVENI: **901184_24_conveni mutacio Cami dels Frares Tiana_signat 4_9_24** 
 
@@ -144,7 +142,6 @@ En concret, d’acord amb l’article 34.5 del TRLU, ell sistema urbanístic d'e
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CONVENI: **901184_24_conveni mutacio Cami dels Frares Tiana_signat 4_9_24** 
 
@@ -184,7 +181,6 @@ La part de la parcel·la on s’ubicarà la construcció és la identificada com
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CONVENI: **901184_24_conveni mutacio Cami dels Frares Tiana_signat 4_9_24** 
 
@@ -221,7 +217,6 @@ L’AMB a través de l’entitat que es designi promourà la construcció dels a
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CONVENI: **901184_24_conveni mutacio Cami dels Frares Tiana_signat 4_9_24** 
 
@@ -263,7 +258,6 @@ En desenvolupament d’aquest conveni s'hauran de dur a terme, entre d<sup>'</su
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -312,7 +306,6 @@ Si els béns cedits en el present conveni no es destinen als usos previstos en u
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CONVENI: **901184_24_conveni mutacio Cami dels Frares Tiana_signat 4_9_24** 
 
@@ -356,7 +349,6 @@ Per l'Ajuntament:
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -397,7 +389,6 @@ Per tal que així consti, i com a prova de conformitat, les parts signen aquest 
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CONVENI: **901184_24_conveni mutacio Cami dels Frares Tiana_signat 4_9_24** 
 

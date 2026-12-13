@@ -81,7 +81,6 @@ Cal que el Ple procedeixi a nomenar els representants de la Corporació en òrga
 ###### **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -118,7 +117,6 @@ La normativa aplicable es:
 - d. Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon govern (LTAIPBG) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -151,7 +149,6 @@ S'aprova per unanimitat de tots els assistents.
 ###### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -188,7 +185,6 @@ L’acord de delegació del ple en l’alcaldia s’adoptarà per majoria simple
 D’acord amb l’apartat 3 de l’esmentat article 51 del ROF l’acord de delegació contindrà l’àmbit dels assumptes a que aquesta faci referència i les facultats concretes que es deleguin, així com les condicions específiques de l’exercici de les mateixes en la mesura en que es concretin o apartin del règim general previst al ROF. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -218,7 +214,6 @@ D’acord amb l’art. 9 LTAIPBG, a l’organització institucional i l’estruc
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -248,7 +243,6 @@ S'aprova per unanimitat de tots els assistents.
 ###### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -289,7 +283,6 @@ Les comissions informatives poden ser permanents i especials. Les permanents es 
 D’acord amb l’article 38 ROF, en sessió extraordinària que haurà de convocar l’alcalde/essa dins dels 30 dies següents al de la sessió constitutiva de la corporació, el ple haurà de resoldre, entre d’altres, sobre la creació i composició de les comissions informatives. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -325,7 +318,6 @@ L’alcalde és el president nat de totes les comissions, sens perjudici de la p
 ###### **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -368,7 +360,6 @@ La normativa aplicable és:
 - g. Reial decret 462/2002, de 24 de maig, sobre indemnitzacions per raó del servei 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -405,7 +396,6 @@ Pel que respecta al nombre de membres que podran gaudir de dedicació parcial, l
 L’establiment de qualsevol règim de dedicació i la quantia de les retribucions a percebre requerirà, en tot cas, de l’existència de la corresponent consignació pressupostària (cap. I de la classificació econòmica del pressupost de despeses de l'Ordre EHA/3565/2008, de 3 de desembre, per la qual s'aprova l'estructura dels pressupostos de les entitats locals, llevat de les dietes, que és cap. II). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -444,7 +434,6 @@ En qualsevol cas, per tal de determinar la retribució dels electes, s'han de va
 Segons l'art. 75.3 de la LRBRL, els membres de la Corporació que no tinguin atribuïda dedicació exclusiva ni dedicació parcial percebran assistències per la concurrència efectiva a les sessions dels òrgans col·legiats de la Corporació de la que formen part, en la quantia assenyalada pel Ple. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -474,7 +463,6 @@ Aquesta retribució es percebrà en dotze pagues corresponents a les mensualitat
 ###### **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -507,7 +495,6 @@ Consta en l'expedient l'Informe del secretari de l'ens de conformitat amb l'art.
 - El Ple de la Corporació és l’òrgan competent per aprovar-la, en els termes del que disposen els arts. 22 de la LBRL. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -542,7 +529,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 ###### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -575,7 +561,6 @@ Per la seva banda, el 46 del ROF diu que “els Tinents d'Alcalde seran lliureme
 Aquest mateix article diu que “En els municipis amb Comissió de Govern el nombre de Tinents d'Alcalde no podrà excedir del nombre de membres d'aquella. En aquells altres en què no existeixi tal Comissió, el nombre de Tinents d'Alcalde no podrà excedir del terç del nombre legal de membres de la Corporació. A l'efecte del còmput no es tindran en compte els decimals que resultin de dividir per tres el nombre total de Regidors”. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -608,7 +593,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 En data 28/5/2023 es van celebrar les eleccions locals, en virtut del que establia el Reial decret 207/2023, de 3 d'abril, pel qual es convoquen eleccions locals i a les Assemblees de Ceuta i Melilla per al 28 de maig de 2023 i el Decret 65/2023, de 28 de març, pel qual es convoquen les eleccions a la presidència de les entitats municipals descentralitzades de Catalunya de 2023. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -637,7 +621,6 @@ Finalment, l’art. 38 del ROF diu que “dins dels trenta dies següents al de 
 ###### **En conseqüència, S'ACORDA:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -674,7 +657,6 @@ S’ha rebut informe proposta en el qual es proposa, per a una gestió més efic
 La normativa aplicable és: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -707,7 +689,6 @@ D’acord amb l’article 43.5 ROF, les delegacions especials poden ser de tres 
 La delegació d’atribucions sortirà efecte l’endemà de la data del Decret de delegació, excepte que s’estableixi el contrari, sens perjudici de la seva preceptiva publicació en el butlletí oficial de la província, d’acord amb l’article 44.2 ROF en relació amb l’article 9.3 LRJSP. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -740,7 +721,6 @@ Donar compte del següent acord d'Alcaldia:
 **Segon.-** Notificar aquesta la Resolució a les persones interessades. L’eficàcia d’aquesta Resolució resta condicionada a l’acceptació per l’òrgan delegat. Si en el termini de tres dies hàbils comptats des de la notificació de l’acord, l’òrgan delegat no fa cap manifestació expressa davant de l’òrgan delegant, la delegació s’entén acceptada. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -767,7 +747,6 @@ S'aprova per unanimitat de tots els assistents.
 ENDESA ENERGIA, SAU: Lots 1, 2 i 3. NEXUS ENERGIA, SA: Lots 1, 2 i 3. GAS NATURAL COMERCIALIZADORA, SA: Lots 1,2 i 3. IBERDROLA CLIENTES, SAU: Lots 1, 2 i 3. ENDESA ENERGÍA RENOVABLE, SL: Lots 4, 5, 6 i 7. ELECTRA CALDENSE ENERGIA, SA”: Lots 4, 5, 6 i 7. IBERDROLA SERVICIOS ENERGÈTICOS, SA: Lots 4, 5, 6 i 7. HIDOELÉCTRICA DEL VALIRA, SA: Lot 6. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -790,7 +769,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere P
 **9.** En data 23 de juliol de 2021, en la sessió de Ple ordinari 7-2021, l’Ajuntament del Molar va aprovar l’adhesió al contracte 2019.03-D1 de l'Acord marc de subministrament d'energia elèctrica amb destinació a les entitats locals de Catalunya (Exp. 2019.03) per un període de dotze mesos prorrogable per tres períodes més de dotze mesos cadascun. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -823,7 +801,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere P
 **Segon.** Aprovar la contractació del subministrament d’energia elèctrica dels punts de subministrament (CUPS) de titularitat de l’Ajuntament del Molar, ordenats per lot, que s’ inclouen al contracte: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -873,7 +850,6 @@ Els preus del terme de potència, d’acord amb el que estableixen els plecs, s�
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -894,7 +870,6 @@ No havent-hi més assumptes a tractar, s’aixeca la sessió.
 Secretari Interventor Alcalde President Adolf Pellejà Llebaria Pere Pellejà Llop 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -957,7 +932,6 @@ AJUNTAMENT DEL MOLAR                                                            
 P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -998,7 +972,6 @@ Entre la normativa aplicable a aquest Pla antifrau cal destacar la següent:
 AJUNTAMENT DEL MOLAR                                                                                                       Pàgina **2** de **29** P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1037,7 +1010,6 @@ AJUNTAMENT DEL MOLAR                                                            
 P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1082,7 +1054,6 @@ AJUNTAMENT DEL MOLAR                                                            
 P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1125,7 +1096,6 @@ La Directiva (UE) 2017/1371, sobre la lluita contra el frau que afecta els inter
 AJUNTAMENT DEL MOLAR                                                                                                       Pàgina **5** de **29** P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1156,7 +1126,6 @@ D’acord amb l'Ordre HPF71030, 2021, en relació al llistat d'autoavaluació en
 AJUNTAMENT DEL MOLAR                                                                                                       Pàgina **6** de **29** P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1195,7 +1164,6 @@ Test conflicte d'interès, prevenció del frau i la corrupció
 AJUNTAMENT DEL MOLAR                                                                                                       Pàgina **7** de **29** P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1237,7 +1205,6 @@ Per garantir l'adequada aplicació d'aquest Pla es crea el següent òrgan, enca
 AJUNTAMENT DEL MOLAR                                                                                                       Pàgina **8** de **29** P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1306,7 +1273,6 @@ Entre les mesures establertes per l'Entitat local per prevenir l'existència de 
 AJUNTAMENT DEL MOLAR                                                                                                       Pàgina **9** de **29** P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1347,7 +1313,6 @@ AJUNTAMENT DEL MOLAR                                                            
 P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1386,7 +1351,6 @@ AJUNTAMENT DEL MOLAR                                                            
 P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1437,7 +1401,6 @@ AJUNTAMENT DEL MOLAR                                                            
 P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1484,7 +1447,6 @@ Es realitzarà   un control periòdic per verificar el compliment de les regles 
 AJUNTAMENT DEL MOLAR                                                                                                       Pàgina **13** de **29** P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1523,7 +1485,6 @@ Les mesures que cal adoptar en matèria d'informació i comunicació seran les s
 AJUNTAMENT DEL MOLAR                                                                                                       Pàgina **14** de **29** P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -1551,7 +1512,6 @@ AJUNTAMENT DEL MOLAR                                                            
 P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1600,7 +1560,6 @@ En totes les activitats caldrà tenir en compte les següents referències:
 AJUNTAMENT DEL MOLAR                                                                                                       Pàgina **16** de **29** P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1641,7 +1600,6 @@ AJUNTAMENT DEL MOLAR                                                            
 P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1681,7 +1639,6 @@ AJUNTAMENT DEL MOLAR                                                            
 P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1750,7 +1707,6 @@ AJUNTAMENT DEL MOLAR                                                            
 P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1835,7 +1791,6 @@ AJUNTAMENT DEL MOLAR                                                            
 P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1860,7 +1815,6 @@ AJUNTAMENT DEL MOLAR                                                            
 P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1901,7 +1855,6 @@ d) Haver intervingut com a pèrit o com a testimoni en el procediment de què es
 AJUNTAMENT DEL MOLAR                                                                                                       Pàgina **22** de **29** P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1924,7 +1877,6 @@ AJUNTAMENT DEL MOLAR                                                            
 P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1953,7 +1905,6 @@ En definitiva, l'Ajuntament del Molar ha adoptat una política de tolerància ze
 AJUNTAMENT DEL MOLAR                                                                                                       Pàgina **24** de **29** P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -1998,7 +1949,6 @@ AJUNTAMENT DEL MOLAR                                                            
 P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -2043,7 +1993,6 @@ AJUNTAMENT DEL MOLAR                                                            
 P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -2090,7 +2039,6 @@ Amb independència d'allò que s'ha fixat en l'Estatut Bàsic de l'Empleat Públ
 AJUNTAMENT DEL MOLAR                                                                                                       Pàgina **27** de **29** P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -2137,7 +2085,6 @@ AJUNTAMENT DEL MOLAR                                                            
 P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -2178,14 +2125,12 @@ AJUNTAMENT DEL MOLAR                                                            
 P4308600H – Marquès de Tamarit, 1 – El Molar 43736  http://www.molar.altanet.org/ - aj.molar@altanet.org – Tel. 977825127 – Fax 977825200 – INE  430859 – DIR3 L01430859 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
 <!-- pàgina 56 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -2209,14 +2154,12 @@ Annex 1 del punt 10
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
 <!-- pàgina 58 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 
@@ -2272,7 +2215,6 @@ Només en cas d’optar pel pagament domiciliat caldrà incloure el número de c
 El Molar, a data de la signatura electrònica 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 06/07/2023 a les 08:25:19 i Pere Pellejà Llop - DNI ** (TCAT) el dia 06/07/2023 a les 08:29:11
 ```
 

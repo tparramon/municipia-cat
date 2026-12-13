@@ -66,7 +66,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 4.- Aprovació de la sol-licitud d'ajut a la Diputació de Lleida dins del Pla d'arrendaments i
 subministraments 2017 19.
@@ -121,7 +120,6 @@ Corporació, s'acorda:
 Aprovar la redacció de l'Acta del Ple 04/2017, de data 3 d'agost de 2017, ordenant la
 seva inscripció al Llibre d'Actes creat a l'efecte.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -129,7 +127,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 En aquest punt el Sr. Alcalde proposa modificar l'ordre del dia de la convocatòria i passa
 al punt novè d'aprovació de mocions, amb l'aprovació de la resta de membres de la
@@ -175,7 +172,6 @@ Finalment, deixem clar que els municipis catalans i els seus càrrecs electes se
 al compromís de la gent i a allò que decideixin les institucions catalanes, Govern català i
 Parlament de Catalunya.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentibaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -183,7 +179,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Ens volien agenollats i ens han trobat drets, ens volien atemorits i ens han trobat
 valents, ens volien dividits i ens ha trobat units.
@@ -230,7 +225,6 @@ religió.
 Per tot això, el Ple de la Corporació, per unanimitat dels membres presents, sis dels set
 membres que integren la Corporació, acorda:
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentGibaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -238,7 +232,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 Primer.- Expressar el rebuig contundent als atemptats terroristes perpetrats a les
 ciutats de Barcelona i de Cambrils i reivindicats posteriorment per Estat Islàmic.
@@ -294,7 +287,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 Es presenta als membres de la Corporació la relació de Decrets d'Alcaldia dictats des de
 la darrera sessió plenària, la qual ha estat lliurada juntament amb la convocatòria
@@ -362,7 +354,6 @@ Montcortés i construcció de mur d'escullera a la carretera de
 
 6
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 
 ajuntamentdbaixpallars.ddi.net
 
@@ -373,7 +364,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ss
 
-Ajuntament de Baix Pallars
 
 Montcortés — La Pobleta de Bellvei".
 
@@ -432,7 +422,6 @@ i Useu per tal de garantir la millor qualitat de l'aigua de boca i d'implantar e
 recirculació dels sistema de Gerri de la Sal i de Peramea per optimitzar i allargar la vida
 útil dels equips.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 
 ajuntamentabaixpallars.ddl.net
 
@@ -441,7 +430,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 Vista la memòria titulada "Subministrament i instal-lació d'equips de cloració al Baix
 Pallars", redacta pels serveis tècnics municipals, en data setembre de 2017, amb un
@@ -495,7 +483,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 Vist que la Diputació de Lleida ha aprovat el Pla extraordinari de reforç municipal.
 
@@ -541,7 +528,6 @@ Trienni 2017 — 2019", redactada pels serveis tècnics municipals, en data sete
 2017, amb l'objecte d'acollir-se a la convocatòria del Pla d'arrendaments i
 subministraments de la Diputació de Lleida per les anualitats 2017 — 2019, avaluant els
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentdbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -549,7 +535,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-Ajuntament de Baix Pallars
 
 costos del subministrament elèctric de l'enllumenat públic dels nuclis del municipi de
 Baix Pallars amb un pressupost total de 62.210,73 euros (IVA inclòs).
@@ -597,7 +582,6 @@ quedarà aprovada definitivament de forma automàtica.
 
 10
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentdbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -605,7 +589,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-Ajuntament de Baix Pallars
 
 SETÈ.- APROVACIÓ INICIAL DE LA MODIFICACIÓ DE L'ORDENANÇA FISCAL
 REGULADORA DE L'IMPOST SOBRE BÉNS IMMOBLES.
@@ -667,7 +650,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ss
 
-Ajuntament de Baix Pallars
 
 2) Pel que fa a l'adaptació de l'ordenança a la nova normativa reguladora de les
 hisendes locals i general tributaris es farà remissió expressa al text/model aprovat per la
@@ -713,7 +695,6 @@ camins i carrers
 TOTAL ALTES 2.500,00
 12
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -721,7 +702,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 13 -->
 
-Ajuntament de Baix Pallars
 
 Pressupost de despeses: Crèdits extraordinaris i suplements de crèdit.
 
@@ -782,7 +762,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 14 -->
 
-Ajuntament de Baix Pallars
 
 Primer.- Aprovar inicialment l'expedient de modificació de crèdits núm. 03/2017 del
 pressupost de l'exercici 2017, en la modalitat de crèdits extraordinaris i suplements de
@@ -834,7 +813,6 @@ Millora d'infraestructures de serveis i de comunicació 70.082,82 € 3.688,8/ �
 TOTAL romanent de tresoreria 29.123,34 €
 14
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntament abaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -844,7 +822,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 HS
 
-Ajuntament de Baix Pallars
 
 Vist que es considera necessari amortitzar totalment el préstec concertat l'any 2012
 amb el fons de finançament de pagaments a proveidors, amb un saldo pendent
@@ -908,7 +885,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ES
 
-Ajuntament de Baix Pallars
 
 El Ple de la Corporació, per unanimitat dels membres presents, sis dels set membres
 que integren la Corporació, acorda:
@@ -958,7 +934,6 @@ Corporació, sent les vint-i-tres hores, a Gerri de la Sal, 5 d'octubre de 2017.
 
 16
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentGbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -968,7 +943,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 Es
 
-Ajuntament de Baix Pallars
 
 La Secretària
 

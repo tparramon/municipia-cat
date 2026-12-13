@@ -54,7 +54,6 @@ Correspon a l’Alcaldia/òrgan competent, la potestat d’adoptar les mesures e
 
 ## **Article 3. Obligacions de les entitats subministradores** 
 
-Pl. de l’Ajuntament, núm. 1 -  08698 LA NOU DE BERGUEDÀ · Tel. 93 825 90 00 · nou@diba.cat · www.lanoudebergueda.cat
 
 <!-- pàgina 3 -->
 
@@ -90,7 +89,6 @@ c) Reduir percentualment el consum d’aigua d’usuaris no domèstics. Els cons
 
 d) Reduir la pressió a la xarxa d’abastament d’aigua en situacions temporals, sigui establint franges horàries, com de manera continuada, sigui en tota la xarxa com en sectors de la mateixa. 
 
-Pl. de l’Ajuntament, núm. 1 -  08698 LA NOU DE BERGUEDÀ · Tel. 93 825 90 00 · nou@diba.cat · www.lanoudebergueda.cat
 
 <!-- pàgina 4 -->
 
@@ -128,7 +126,6 @@ b) Adoptar les mesures necessàries i adequades, determinant dotacions limitants
 
 a) Son infraccions lleus, les accions u omissions que vulnerin les mesures descrites en l’article anterior, quan s’hagi acordat la limitació o la prohibició en l’ús d’aigua potable següents: 
 
-Pl. de l’Ajuntament, núm. 1 -  08698 LA NOU DE BERGUEDÀ · Tel. 93 825 90 00 · nou@diba.cat · www.lanoudebergueda.cat
 
 <!-- pàgina 5 -->
 
@@ -180,7 +177,6 @@ b) Son infraccions greus, les accions u omissions que vulnerin les mesures i lim
 
 - ix. <mark>Destinar aigua apta per al consum humà per a altres usos quan s'activi l'escenari d’emergència.</mark> 
 
-Pl. de l’Ajuntament, núm. 1 -  08698 LA NOU DE BERGUEDÀ · Tel. 93 825 90 00 · nou@diba.cat · www.lanoudebergueda.cat
 
 <!-- pàgina 6 -->
 
@@ -226,7 +222,6 @@ c) L'alteració causada i el grau d'afectació que aquesta infracció hagi tingu
 
 d) L'existència d'intencionalitat, així com el grau de participació en els fets de l'infractor i les seves circumstàncies particulars, la situació de greuge respecte d’altres usuaris i el benefici obtingut. 
 
-Pl. de l’Ajuntament, núm. 1 -  08698 LA NOU DE BERGUEDÀ · Tel. 93 825 90 00 · nou@diba.cat · www.lanoudebergueda.cat
 
 <!-- pàgina 7 -->
 
@@ -262,7 +257,6 @@ a) Quan es detectin actuacions qualificades com a infraccions greus, es podrà a
 
 b) Quan es detectin actuacions qualificades com a infraccions greus, per tal de garantir l’efectiu compliment de les dotacions establertes, es podrà accedir a l’escomesa i ordenar, a costa de l'usuari, la 
 
-Pl. de l’Ajuntament, núm. 1 -  08698 LA NOU DE BERGUEDÀ · Tel. 93 825 90 00 · nou@diba.cat · www.lanoudebergueda.cat
 
 <!-- pàgina 8 -->
 
@@ -280,7 +274,6 @@ En tot cas, les mesures provisionals podran ser aixecades o modificades durant l
 
 Aquesta Ordenança entrarà en vigor una vegada hagi estat aprovada definitivament pel Ple de l’Ajuntament i publicat el text íntegre al Butlletí Oficial de la Província.” 
 
-Pl. de l’Ajuntament, núm. 1 -  08698 LA NOU DE BERGUEDÀ · Tel. 93 825 90 00 · nou@diba.cat · www.lanoudebergueda.cat
 
 <!-- pàgina 9 -->
 
@@ -332,5 +325,4 @@ Per tal de donar compliment a les mesures previstes en aquesta ordenança, a req
 
 21. Aplicar les mesures establertes per a l’Emergència, incloent-hi la suspensió temporal en la prestació del servei del servei d’abastament. 
 
-Pl. de l’Ajuntament, núm. 1 -  08698 LA NOU DE BERGUEDÀ · Tel. 93 825 90 00 · nou@diba.cat · www.lanoudebergueda.cat
 

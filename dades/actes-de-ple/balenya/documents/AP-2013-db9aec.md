@@ -53,7 +53,6 @@ Assumptes tractats:
 
 <!-- pàgina 2 -->
 
-Ple 10 / 26.11.13 
 
 # **<u>APROVACIÓ DE LES ACTES DE LES SESSIONS ANTERIORS</u>** 
 
@@ -85,7 +84,6 @@ Primer: Aprovar els marcs pressupostaris a tres anys vista que s’incorporen co
 
 <!-- pàgina 3 -->
 
-Ple 10 / 26.11.13 
 
 Segon: Comunicar els marcs pressupostaris aprovats al Ministeri d’Hisenda i Administracions Públics pels mitjans establerts a tal efecte. 
 
@@ -111,7 +109,6 @@ Per decret 105/11, de 16 de juny, l’Alcaldia va delegar a la Junta de Govern L
 
 <!-- pàgina 4 -->
 
-Ple 10 / 26.11.13 
 
 Els articles 12 i 14 de la Llei 30/1992, de 26 de novembre, de Règim Jurídic de les Administracions Públiques i del Procediment Administratiu Comú, regulen l’avocació de competències delegades. 
 
@@ -137,7 +134,6 @@ La Sra. Alcaldessa comenta que es retira de la Junta de Govern Local la competè
 
 <!-- pàgina 5 -->
 
-Ple 10 / 26.11.13 
 
 El Sr. Girvent opina que com a màxim es guanyarien quinze dies, que és el període entre cada Junta de Govern Local. 
 
@@ -169,7 +165,6 @@ Segon.- Realitzar el tràmit d’homologació del Pla d’Autoprotecció a trav�
 
 <!-- pàgina 6 -->
 
-Ple 10 / 26.11.13 
 
 # **<u>APROVACIÓ DE CONVENI ENTRE EL CONSELL COMARCAL D’OSONA I L’AJUNTAMENT DE BALENYÀ PER A LA REDACCIÓ DEL PROJECTE DE CONNEXIÓ DEL CLAVEGUERAM DE LA ZONA DEL POLÍGON INDUSTRIAL DE VALL-LLOSERA AL COL·LECTOR DE LA RIERA DE VALL-LLOSERA</u>** 
 
@@ -195,7 +190,6 @@ Atès que l’Associació de Voluntaris de Protecció Civil de Balenyà és una 
 
 <!-- pàgina 7 -->
 
-Ple 10 / 26.11.13 
 
 Atès que l’entitat consta inscrita en el Registre d’Associacions de la Generalitat de Catalunya des del 8 de maig de 2002, amb el número 26233 de la secció primera de la demarcació de Barcelona. 
 
@@ -217,7 +211,6 @@ Quart.- Notificar aquest acord al President de l’Associació de Voluntaris de 
 
 <!-- pàgina 8 -->
 
-Ple 10 / 26.11.13 
 
 d’Associacions de Voluntariat de Protecció Civil de Catalunya, juntament amb la resta de documents que són necessaris per poder efectuar aquesta inscripció. 
 
@@ -239,7 +232,6 @@ En data 17 d’octubre de 2013 Bon Preu S.A.U. ha presentat el text de la Modifi
 
 <!-- pàgina 9 -->
 
-Ple 10 / 26.11.13 
 
 Primer: Aprovar provisionalment la modificació puntual de les normes subsidiàries de planejament de Balenyà en l’Àmbit Privat dels antics sectors del Pla Parcial –Sector F Bon Preu I i Sector G Bon Preu II-, que inclou informe de sostenibilitat ambiental. 
 
@@ -268,7 +260,6 @@ CONSIDERANT que, segons l’informe d’intervenció, l’expedient acompleix el
 
 <!-- pàgina 10 -->
 
-Ple 10 / 26.11.13 
 
 **<u>Segon.-</u>** EXPOSAR-HO, de conformitat amb l’article 177 del text refós de la llei reguladora de les hisendes locals, al públic durant el termini de 15 dies mitjançant edicte al BOP i al tauler d’anuncis de l’ Ajuntament per tal que es puguin presentar al·legacions. 
 
@@ -300,7 +291,6 @@ El Sr. Criach afegeix que la gent s’hi pot fer mal i que es poden rebentar les
 
 <!-- pàgina 11 -->
 
-Ple 10 / 26.11.13 
 
 Miró. Diu també que el problema hi és present als carrers Josep Pla, Doctor Fleming i Alfons Amic. 
 

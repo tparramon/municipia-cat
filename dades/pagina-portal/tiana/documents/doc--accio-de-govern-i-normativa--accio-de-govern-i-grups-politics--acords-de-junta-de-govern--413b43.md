@@ -84,13 +84,11 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 “Ajuts Socials” del pressupost vigent, una despesa de 136,00 euros a la Sra. M. Y. F. U., amb NIE XXX3811XX en concepte ajuts material i sortides escolars: AD 2026-1519. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 996/2026. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48012 “Ajuts emergència social a l’habitatge” del pressupost vigent, una despesa de 223,62 euros a la Sra. L. C. R., amb DNI XXX1268XX en concepte ajut subministraments: AD 2026-1520. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 986/2026. HORARI DE LES CONSERGES DE PRIMÀRIA DURANT HORARI LECTIU I FRANJA D’ACTIVITATS EXTRAESCOLARS** 
 
@@ -110,7 +108,6 @@ l’Associació La Festa dels Racons, a càrrec de l’aplicació pressupostàri
 
 Tercer. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 1575/2025. JUSTIFICACIÓ CONVENI FESTA DELS RACONS 2025** 
 
@@ -118,7 +115,6 @@ Primer.- Aprovar la documentació presentada per l'Associació Festa dels Racons
 
 Segon.- Notificar aquest acord a l’entitat beneficiària, als efectes oportuns. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 1070/2025. JUSTIFICACIÓ SUBVENCIÓ DE L'ASSOCIACIÓ DE GENT GRAN, JUBILATS I PENSIONISTES DE TIANA (ESPLAI TIANA)** 
 
@@ -126,7 +122,6 @@ Primer.– Donar la conformitat a la memòria d’activitats i a la justificaci�
 
 Segon.– Autoritzar i aprovar, a petició de la Regidoria de Benestar Social, el pagament de l’import de 2.350,00 euros a favor de l’entitat Associació de Gent Gran, Jubilats i Pensionistes de Tiana (ESPLAI TIANA), en concepte de liquidació del conveni de col·laboració  amb l’Ajuntament, corresponent a l’any 2025, amb càrrec a la partida pressupostària 2310-48000 “Conveni Esplai Gent Gran” del pressupost municipal de 2025. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 - **8.EXPEDIENT 2004/2025. RECAPTACIÓ SOLIDÀRIA "MULLA’T PER** 
 
@@ -142,7 +137,6 @@ Segon. Autoritzar els serveis econòmics municipals a realitzar l’ingrés de l
 
 Tercer. Donar trasllat del present acord als serveis d’intervenció i tresoreria als efectes oportuns. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 1479/2026. RESERVA PISTA POLIESPORTIVA DE L'ESCOLA TIZIANA PER LES JORNADES ESPORTIVES** 
 
@@ -152,7 +146,6 @@ Tercer. Designar l’AFA de l’escola Tiziana responsable de l’obertura i tan
 
 Quart. Comunicar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.EXPEDIENT 1389/2026. DESPESA. SERVEI GESTIÓ ESPORTIVA MUNICIPAL** 
 
@@ -168,7 +161,6 @@ Tercer. Designar la regidora d’esports responsable del contracte.
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-1521. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 838/2026. DESPESA. MANTENIMENT PREVENTIU DE LA GESPA ARTIFICIAL DEL CAMP DE FUTBOL MUNICIPAL** 
 
@@ -180,7 +172,6 @@ Tercer. Designar Agnès Colomer Alsina, tècnica d’esports, responsable del co
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-1168. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 955/2026. DESPESA. COMPRA DE MATERIAL D'OFICINA: SOBRES, CARPETES I BOLÍGRAFS NOU ESCUT CORPORATIU** 
 
@@ -198,7 +189,6 @@ Tercer. Designar Mercè Tarjuelo Hernández, responsable del contracte.
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-1284. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- EXPEDIENT 1222/2026. DESPESA. APLICACIONS GRÀFIQUES DEL DIA MUNDIAL DEL CIRC 2026** 
 
@@ -210,7 +200,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260001507. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 1361/2026. DESPESA. TALLER DE CIRC EN MOTIU DEL DIA MUNDIAL DEL CIRC** 
 
@@ -226,7 +215,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260001605. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **15.EXPEDIENT 1143/2026. DESPESA. LLIBRES AMB EL TÍTOL “CAPGROSSOS DE TIANA”** 
 
@@ -238,7 +226,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-1356. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 1224/2026. DESPESA. DISSENY I IMPRESSIÓ DE LA REVISTA DE SANT JORDI 2026 DE L’ESCOLA LOLA ANGLADA** 
 
@@ -256,7 +243,6 @@ Tercer. Designar Carme Lloret, tècnica d’educació, responsable del contracte
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-1505. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **17.- EXPEDIENT 1375/2026. DESPESA. ORGANITZACIÓ DEL VIATGE I ESTANÇA A MADRID DELS GUANYADORS DEL FÒRUM DE TREBALLS DE RECERCA 2026** 
 
@@ -268,7 +254,6 @@ Tercer. Designar Carme Lloret, tècnica d’educació, responsable del contracte
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-1606. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **18.- EXPEDIENT 1426/2026. DESPESA. ACTIVITAT “PROJECTE REACCIONA” A L’INSTITUT TIANA** 
 
@@ -286,7 +271,6 @@ Tercer. Designar Carme Lloret, tècnica d’educació, responsable del contracte
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-1608. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **19.- EXPEDIENT 1294/2026. DESPESA. TALLER DE IOGA A L'ESPAI DIOPTRIA** 
 
@@ -298,7 +282,6 @@ Tercer. Designar Sara Torruella Martínez, dinamitzadora de joventut i lleure, r
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220260001510. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **20.- EXPEDIENT 6/2026. DESPESA. SUBMINISTRAMENT I COL·LOCACIÓ D’ADHESIUS VINÍLICS A TOTS ELS CONTENIDORS DEL MUNICIPI I MATERIALS PER IDENTIFICACIÓ VISUAL A LES PAPERERES I CARTELLERIA** 
 
@@ -316,7 +299,6 @@ Tercer. Designar Antoni Tubau, tècnic de medi ambient, responsable del contract
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-1753. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **21.- EXPEDIENT 1126/2026. DESPESA. SUBMINISTRAMENT DE 600 UNITATS DE CUBELLS DE 20 LITRES DE COLOR GRIS** 
 
@@ -328,7 +310,6 @@ Tercer. Designar Antoni Tubau, tècnic de medi ambient, responsable del contract
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-1754. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **22.- EXPEDIENT 1125/2026. DESPESA. SERVEI MANTENIMENT DE LA PLATAFORMA ELEVADORA PER A PERSONES AMB DIVERSITAT FUNCIONAL** 
 
@@ -344,7 +325,6 @@ Tercer. Designar Núria Darbra, arquitecta tècnica municipal, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-1504. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **23.- EXPEDIENT 602/2026. DESPESA. REDACCIÓ DE L’AVANTPROJECTE PER A LA REFORMA DE LA URBANITZACIÓ DEL CARRER LES FLORS** 
 
@@ -356,7 +336,6 @@ Tercer. Designar l’arquitecte municipal responsable del contracte.
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-1355. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **24.- EXPEDIENT 1411/2026. DESPESA. REPARACIÓ DEL PARQUET DEL PAVELLÓ POLIESPORTIU MUNICIPAL** 
 
@@ -372,19 +351,16 @@ Tercer. Designar Agnès Colomer Alsina, tècnica d’esports, responsable del co
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-1607. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **25.- EXPEDIENT 1359/2026. DESPESA. RELACIÓ DE FACTURES** 
 
 Aprovar la relació comptable de factures F-2026-28 comprensiva de 5 fulls per un import de  35.684,93 euros en els termes que consten a l’informe d’intervenció (Exp. 1359/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **26.- EXPEDIENT 1494/2026. DESPESA. RELACIÓ DE FACTURES** 
 
 Aprovar la relació comptable de factures F-2026-31 comprensiva de 6 fulls per un import de  153.025,72 euros en els termes que consten a l’informe d’intervenció (Exp. 1494/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **27.- EXPEDIENT 2346/2025. AUTORITZACIÓ CURS CAPORAL/A DE L’INSTITUT DE SEGURETAT PÚBLICA DE CATALUNYA** 
 
@@ -408,7 +384,6 @@ Primer.- Autoritzar la inscripció de la senyora Carla Albarracin Piña, funcion
 
 Segon.- Autoritzar i disposar el pagament de 1.543,35 euros a l’Institut de Seguretat Pública de Catalunya en concepte d’assistència de la senyora Carla Albarracin Piña al curs de caporal/a. Aquest cost s’imputarà a la partida pressupostària 1320-16000 (formació policia local). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **28.- EXPEDIENT 2808/2025. LLICÈNCIA URBANÍSTICA A L'AV. CREU DE TERME, XX** 
 
@@ -448,7 +423,6 @@ Ordenança Fiscal 5 ICIO:  19.779,04€. Ordenança Fiscal 23 Taxa de llicència
 
 Fiances art.16 OME Aval elements urbanístics públics malmesos:  7.413,14€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **29.- EXPEDIENT 719/2026. LLICÈNCIA URBANÍSTICA PASSATGE ROSELLA, XX** 
 
@@ -476,7 +450,6 @@ IMPOSTOS, TAXES I FIANCES
 
 Pressupost obra: 10.187,50€. Ordenança Fiscal 5 ICIO: 407,50€. Ordenança Fiscal 23 Taxa de llicència urbanística: 101,88€.  Fiances art.16 OME Aval elements urbanístics públics malmesos: 152,81€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **30.- EXPEDIENT 1175/2026. LLICÈNCIA URBANÍSTICA PER FER UN GUAL AL CARRER SANTIAGO RUSIÑOL, XX** 
 
@@ -502,7 +475,6 @@ IMPOSTOS, TAXES I FIANCES
 
 Pressupost obra: 2.300€. Ordenança Fiscal 5 ICIO (4%): 92€. Ordenança Fiscal 23 Taxa de llicència urbanística (1%): 23€. Caldrà dipositar un aval de 600€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **31.- EXPEDIENT 1173/2026. LLICÈNCIA URBANÍSTICA PER FER UN GUAL AL CARRER MATAS, XX** 
 
@@ -532,13 +504,11 @@ Ordenança Fiscal 5 ICIO (4%): 25,20€.
 
 Ordenança Fiscal 23Taxa de llicència urbanística (1%): 19,90€ (taxa mínima). Caldrà dipositar un aval de 600€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **32.- EXPEDIENT 207/2026. RENÚNCIA OBRES AL PS. DE LA VILESA, XX** 
 
 Restar assabentats de la renúncia efectuada pel Sr. E. M. L. Q., de la comunicació prèvia presentada el 15 de gener de 2026 (Exp. 207/26), per a les obres de la finca sita al Ps. de la Vilesa, XX, procedint a la devolució de l’import abonat per duplicat de 41,10 euros, de la liquidació tributaria 35413, de conformitat amb l'informe emès pels serveis tècnics municipals. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **33.- EXPEDIENT 656/2025. CONTRACTACIÓ. ADJUDICACIÓ DE LES OBRES DE MILLORA I ADEQUACIÓ DE L’ESPAI PORXAT AAVV VIRREINA** 
 
@@ -556,7 +526,6 @@ Quart. Designar com a responsable del present contracte a l’arquitecte municip
 
 Cinquè. Notificar aquest acord a totes les empreses que han participat en el procediment. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **34.- TEMES SOBREVINGUTS** 
 

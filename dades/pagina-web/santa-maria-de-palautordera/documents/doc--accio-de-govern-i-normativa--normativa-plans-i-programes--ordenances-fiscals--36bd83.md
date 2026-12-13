@@ -90,7 +90,6 @@ O.F. 9
 |**dins el recinte**|**65,05 **|
 
 
-O.F. 9 
 
 2
 
@@ -132,7 +131,6 @@ Malgrat el previst a l’apartat anterior, si una vegada verificada la autoliqui
 
 Pel que respecta a les infraccions i sancions tributàries que, en relació a la taxa regulada en aquesta Ordenança, resultin procedents, s’aplicarà el que disposa la Llei General Tributària i l’Ordenança General. 
 
-O.F. 9 
 
 3
 
@@ -148,7 +146,6 @@ Aquesta ordenança aprovada provisionalment pel Ple de la Corporació en sessió
 
 El secretari, Vist i Plau, L’alcalde, Jordi Villacrosa i Fàbregas Jordi Xena i Ibàñez 
 
-O.F. 9 
 
 4
 

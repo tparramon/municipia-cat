@@ -134,9 +134,7 @@ Le jour de la Saint Michel (le 29 septembre), on dansait une version du «ball C
 
 10. Església de Sant Miquel 
 
-11. La transhumància 
 
-12. Les fargues 
 
 13. Joan Isern i Batlló 
 
@@ -210,13 +208,10 @@ Vallter 2000<br>Pl. del<br>Replegador<br>10<br>9 11<br>8<br>Pl. Major<br>7<br>12
 
 10. Església de Sant Miquel 
 
-11. La transhumància 
 
-12. Les fargues 
 
 13. Joan Isern i Batlló 
 
-14. Els traginers
 
 <!-- pàgina 5 -->
 
@@ -276,13 +271,10 @@ Vallter 2000<br>Pl. del<br>Replegador<br>10<br>9 11<br>8<br>Pl. Major<br>7<br>12
 
 10. Església de Sant Miquel 
 
-11. La transhumància 
 
-12. Les fargues 
 
 13. Joan Isern i Batlló 
 
-14. Els traginers
 
 <!-- pàgina 6 -->
 
@@ -336,9 +328,7 @@ Vallter 2000<br>Pl. del<br>Replegador<br>10<br>9 11<br>8<br>Pl. Major<br>7<br>12
 
 10. Església de Sant Miquel 
 
-11. La transhumància 
 
-12. Les fargues 
 
 13. Joan Isern i Batlló 14. Els traginers
 
@@ -405,13 +395,10 @@ Vallter 2000<br>Pl. del<br>Replegador<br>10<br>9 11<br>8<br>Pl. Major<br>7<br>12
 
 10. Església de Sant Miquel 
 
-11. La transhumància 
 
-12. Les fargues 
 
 13. Joan Isern i Batlló 
 
-14. Els traginers
 
 <!-- pàgina 8 -->
 
@@ -471,13 +458,10 @@ Vallter 2000<br>Pl. del<br>Replegador<br>10<br>9 11<br>8<br>Pl. Major<br>7<br>5<
 
 10. Església de Sant Miquel 
 
-11. La transhumància 
 
-12. Les fargues 
 
 13. Joan Isern i Batlló 
 
-14. Els traginers
 
 <!-- pàgina 9 -->
 
@@ -528,13 +512,10 @@ Vallter 2000<br>Pl. del<br>Replegador<br>10<br>9 11<br>8<br>Pl. Major<br>7<br>12
 
 10. Església de Sant Miquel 
 
-11. La transhumància 
 
-12. Les fargues 
 
 13. Joan Isern i Batlló 
 
-14. Els traginers
 
 <!-- pàgina 10 -->
 
@@ -591,9 +572,7 @@ Vallter 2000<br>Pl. del<br>Replegador<br>10<br>9 11<br>8<br>Pl. Major<br>7<br>12
 
 **10. Església de Sant Miquel** 
 
-11. La transhumància 
 
-12. Les fargues 
 
 13. Joan Isern i Batlló 14. Els traginers
 
@@ -651,7 +630,6 @@ Ajuntament de<br>Setcases<br><!-- End of picture text -->
 
 **11. La transhumància** 
 
-12. Les fargues 
 
 13. Joan Isern i Batlló 
 
@@ -660,7 +638,6 @@ Ajuntament de<br>Setcases<br><!-- End of picture text -->
 Camprodon<br><!-- End of picture text -->
 
 
-14. Els traginers
 
 <!-- pàgina 12 -->
 
@@ -711,14 +688,12 @@ Desde la Edad Media, la posibilidad de extraer metales en las inmediaciones del 
 <!-- Start of picture text -->
 Ajuntament de<br>Setcases<br><!-- End of picture text -->
 
-11. La transhumància 
 
 **12. Les fargues** 
 
 13. Joan Isern i Batlló 
 
 
-14. Els traginers
 
 <!-- pàgina 13 -->
 
@@ -762,13 +737,10 @@ Al principio alternó el trabajo Il combina le travail agricole, en agrícola, e
 
 10. Església de Sant Miquel 
 
-11. La transhumància 
 
-12. Les fargues 
 
 **13. Joan Isern i Batlló** 
 
-14. Els traginers 
 
 **JOAN ISERN I BATLLÓ [1821-1866]** 
 
@@ -837,9 +809,7 @@ Vallter 2000<br>Pl. del<br>Replegador<br>10<br>9 11<br>8<br>Pl. Major<br>7<br>12
 
 10. Església de Sant Miquel 
 
-11. La transhumància 
 
-12. Les fargues 
 
 13. Joan Isern i Batlló 
 

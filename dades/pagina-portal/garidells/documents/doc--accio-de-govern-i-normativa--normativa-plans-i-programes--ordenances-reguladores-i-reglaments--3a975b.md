@@ -74,7 +74,6 @@ La quota de l’Impost és la resultant d’aplicar a la base imposable el tipus
 
 5. L’ingrés del deute tributari resultant de la liquidació a la que es fa referència en l’apartat 1 d’aquest article s’haurà de fer en els terminis establerts a l’article 62.2 de la Llei 58/2003, de 17 de desembre, General Tributària per al pagament en període voluntari. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@elsgaridells.cat</u>
 
 <!-- pàgina 3 -->
 
@@ -100,7 +99,6 @@ b) Prèvia sol·licitud del subjecte passiu i l’adopció del corresponent acor
 
 6.3 Segons estableix l’art. 104 LGT, en els procediments de sol·licitud de beneficis fiscals el termini màxim per resoldre i notificar s’estableix en 6 mesos, i la manca de resolució expressa dins d’aquest termini tindrà efectes desestimatoris. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@elsgaridells.cat</u>
 
 <!-- pàgina 4 -->
 
@@ -124,7 +122,6 @@ mateixa, tant en relació amb la possible exigència de l'esmena de les deficiè
 
 7.3 L’impagament d’aquestes fiances constituirà un incompliment de les condicions de la llicència i podrà motivar la tramitació de l’expedient de revocació de la mateixa i de 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@elsgaridells.cat</u>
 
 <!-- pàgina 5 -->
 
@@ -150,7 +147,6 @@ En tot el relatiu a la qualificació de les infraccions tributàries i a la dete
 
 Aquesta ordenança fiscal, aprovada pel Ple en sessió celebrada en data 11 de novembre de 2021, entra en vigor al dia següent de la seva publicació, i continuarà vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats, restaran vigents. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@elsgaridells.cat</u>
 
 <!-- pàgina 6 -->
 
@@ -189,7 +185,6 @@ EDIFICACIÓ. Edificacions de nova planta i addicions i obres de reforma i rehabi
 |3.2.1.- rehabilitació integral d’ edifici conservant exclusivament<br>les façanes.|1.223,33 €|
 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@elsgaridells.cat</u>
 
 <!-- pàgina 7 -->
 
@@ -221,7 +216,6 @@ Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@
 |<br>6.-**Aparhotel i residències. Cementiris . Centres de culte. Clubs**<br>**socials amb serveis. Edificis administratius. Edificis de**<br>**serveis públics. Hotels de 3***||
 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@elsgaridells.cat</u>
 
 <!-- pàgina 8 -->
 
@@ -250,7 +244,6 @@ Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@
 |8.1.3.-edifici entre mitgeres (1 / 2 façanes)<br>8.2.-OBRES DE REFORMA I REHABILITACIÓ|873,81 €|
 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@elsgaridells.cat</u>
 
 <!-- pàgina 9 -->
 
@@ -282,7 +275,6 @@ Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@
 |11.-**Edificis d’ aparcaments. Locals i magatzems comercials**<br>**sense ús. Pistes poliesportives cobertes. Plantes altes**<br>**edifici industrial.**||
 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@elsgaridells.cat</u>
 
 <!-- pàgina 10 -->
 
@@ -316,7 +308,6 @@ Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@
 |<br>13.2.2.-reformes que afectin elements estructurals.|237,87 €|
 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@elsgaridells.cat</u>
 
 <!-- pàgina 11 -->
 
@@ -356,7 +347,6 @@ URBANITZACIÓ I OBRA CIVIL.
 |Telecomunicacions|15%|
 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@elsgaridells.cat</u>
 
 <!-- pàgina 12 -->
 
@@ -392,7 +382,6 @@ EDIFICACIÓ. Edificacions de nova planta i addicions i obres de reforma i rehabi
 |3.2.2.-reformes que afectin elements estructurals.|901,40 €|
 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@elsgaridells.cat</u>
 
 <!-- pàgina 13 -->
 
@@ -422,7 +411,6 @@ Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@
 |6.-**Aparhotel i residències. Cementiris . Centres de culte. Clubs**<br>**socials amb serveis. Edificis administratius. Edificis de**<br>**serveis públics. Hotels de 3***<br>6.1.-OBRA NOVA||
 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@elsgaridells.cat</u>
 
 <!-- pàgina 14 -->
 
@@ -451,7 +439,6 @@ Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@
 |8.1.3.-edifici entre mitgeres (1 / 2 façanes)<br>8.2.-OBRES DE REFORMA I REHABILITACIÓ|827,82 €|
 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@elsgaridells.cat</u>
 
 <!-- pàgina 15 -->
 
@@ -483,7 +470,6 @@ Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@
 |11.-**Edificis d’ aparcaments. Locals i magatzems comercials**<br>**sense ús. Pistes poliesportives cobertes. Plantes altes**<br>**edifici industrial.**||
 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@elsgaridells.cat</u>
 
 <!-- pàgina 16 -->
 
@@ -516,7 +502,6 @@ Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@
 |<br>13.2.2.-reformes que afectin elements estructurals.|225,35 €|
 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@elsgaridells.cat</u>
 
 <!-- pàgina 17 -->
 
@@ -556,13 +541,11 @@ Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@
 
 Moviment de terres          15% Xarxa de clavegueram     35% Xarxa d’ aigua                  15% Xarxa d’ electricitat           20% 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@elsgaridells.cat</u>
 
 <!-- pàgina 18 -->
 
 - Telecomunicacions          15% (*)  Urbanització complementària: Pavimentació                    50% Voreres                             25% Enllumenat                        10% Jardineria i mobiliari urbà  15% 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 <u>ajuntament@elsgaridells.cat</u>
 
 <!-- pàgina 19 -->
 

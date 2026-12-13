@@ -126,7 +126,6 @@ Les persones subjectes a l’àmbit d’aplicació d’aquest codi han d’actua
 
 • Formular, a l’inici del mandat i/o del nomenament, la **declaració de béns i drets patrimonials** i de les activit **a** ts que es desenvolupen en el moment del **n** omenament. Aquesta declaració s’ha d’actualitz **a** r en qualsevol moment del mandat s **e** mpre que variïn les circumstàncies o els fets, així com a la finalització o cessament del mandat. Aquest compromís s’entén sens p **e** rjudici del compliment de les obligacions **e** stablertes en matèria d’incompatibilitats. **Compromisos en relació amb els conflictes d’interessos i grups d’interès** 
 
-Pàg. 3/5
 
 <!-- pàgina 4 -->
 
@@ -194,5 +193,4 @@ Aquest codi s’ha aprovat p **e** r l’òrgan competent i es mantindrà vigent
 
 1. En cas que s’acordi crear-ne. 
 
-Pàg. 5/5
 

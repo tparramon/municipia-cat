@@ -65,7 +65,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 6.- Informes d'Alcaldia.
 7.- Precs i preguntes.
@@ -111,7 +110,6 @@ afectin el municipi.
 El Ple de la Corporació, per unanimitat dels membres presents, set dels set
 membres que integren la Corporació, s'acorda:
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
@@ -121,7 +119,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 Ei
 
-Ajuntament de Baix Pallars
 
 Aprovar la redacció de l'Acta del Ple 03/2016, de data 31 de maig de 2016,
 ordenant la seva inscripció al Llibre d'Actes creat a l'efecte.
@@ -173,8 +170,6 @@ d'un/a guia pel Museu de la Sal.
 64/2016 05/07/16 Aprovació de la llista d'admesos i exclosos i data d'entrevista
 per a la contractació d'un/a guia pel Museu de la Sal.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
@@ -183,7 +178,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ss
 
-Ajuntament de Baix Pallars
 
 65/2016 07/07/16 Imposició de multa coercitiva per incompliment de l'enderroc
 a les obres de Bresca.
@@ -234,7 +228,6 @@ Primer.- Proposar les dues festes locals pel municipi de Baix Pallars per a l'an
 
 . Peramea: 10 de juliol de 2017 (Sant Cristòfol)
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -242,7 +235,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 . Montcortes: 29 de setembre de 2017 (Sant Miquel)
 
@@ -299,8 +291,6 @@ III. Subvencions rebudes pendents d'imputació a resultats -7.232,61 €
 B) Passiu no corrent 357.251,88 €
 I. Deutors a llarg termini 357.251,88 €
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
@@ -309,7 +299,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 sr
 
-Ajuntament de Baix Pallars
 
 C) Passiu corrent 440.700,98 €
 I. Deutors a curt termini 264.060,20 €
@@ -359,8 +348,6 @@ Obligacions reconegudes netes 520.239,68 €
 Romanent de crèdit 249.965,48 €
 Romanents no compromesos incorporables 249.965,48 €
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
@@ -369,7 +356,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ss
 
-Ajuntament de Baix Pallars
 
 - Romanent de tresoreria a 31/12/2015.
 
@@ -417,15 +403,12 @@ Vist que la Comissió de Govern del Consorci de Gerri de la Sal, en data 26 de m
 de 2015, va acordar inicialment la dissolució del Consorci de Gerri de la Sal per
 7
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 mutu acord de les parts consorciades, amb efectes del dia 31 de març de 2015, i
 s'aprova la liquidació.
@@ -470,15 +453,12 @@ Guillem Malgrat per utilitzar l'edifici conegut amb el nom de "forn de casa Pui"
 Baén per a deixar les bombones de butà del poble de Baén en un edifici tancat amb
 clau.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 Vist que l'Ajuntament de Baix Pallars abona anualment a la Sra. Maria Guillem
 Malgrat la quantitat de cent cinquanta euros (150,00 euros).
@@ -519,8 +499,6 @@ o
 
 Semino Laguia
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada

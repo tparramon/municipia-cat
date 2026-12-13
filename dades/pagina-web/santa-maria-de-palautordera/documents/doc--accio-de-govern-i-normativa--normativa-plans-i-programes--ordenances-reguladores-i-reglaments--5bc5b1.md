@@ -88,7 +88,6 @@ Els diferents serveis s’aniran incorporant i oferint a mesura que s’avanci a
 
 ÒRGAN 
 
-EXPEDIENT X2021002374 
 
 PROMOCIÓ ECONÒMICA 
 
@@ -155,7 +154,6 @@ A continuació es detallen alguns dels serveis citats anteriorment.
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2021002374 
 
 Codi Segur de Verificació: f5726186-092c-4a88-ba0b-372cee6684f8 Origen: Administració Identificador document original: ES_L01081000_2022_1874978 Data d'impressió: 13/09/2022 13:26:04 Pàgina 4 de 12 
 
@@ -192,7 +190,6 @@ L’aforament màxim a la zona de recepció de visitants serà de 25 persones, e
 
 ÒRGAN PROMOCIÓ ECONÒMICA 
 
-EXPEDIENT X2021002374 
 
 DOCUMENT NORMES Codi Segur de Verificació: f5726186-092c-4a88-ba0b-372cee6684f8 Origen: Administració Identificador document original: ES_L01081000_2022_1874978 Data d'impressió: 13/09/2022 13:26:04 Pàgina 5 de 12 
 
@@ -291,7 +288,6 @@ DOCUMENT NORMES Codi Segur de Verificació: f5726186-092c-4a88-ba0b-372cee6684f8
 
 DOCUMENT NORMES Codi Segur de Verificació: f5726186-092c-4a88-ba0b-372cee6684f8 Origen: Administració Identificador document original: ES_L01081000_2022_1874978 Data d'impressió: 13/09/2022 13:26:04 Pàgina 8 de 12 
 
-EXPEDIENT X2021002374 
 
 - ÒRGAN PROMOCIÓ ECONÒMICA SIGNATURES 1.- Xavier Muntasell Ruiz (SIG), 11/02/2022 12:04 2.- Albert Ferrer Massagué (TCAT), 11/02/2022 14:05 
 
@@ -336,7 +332,6 @@ L’accés indegut a les instal·lacions, el mal ús dels serveis, el comportame
 
 DOCUMENT NORMES 
 
-EXPEDIENT X2021002374 
 
 PROMOCIÓ ECONÒMICA 
 
@@ -424,7 +419,6 @@ Les entitats que utilitzin les instal·lacions seran responsables de qualsevol d
 
 ÒRGAN PROMOCIÓ ECONÒMICA 
 
-EXPEDIENT X2021002374 
 
 DOCUMENT NORMES Codi Segur de Verificació: f5726186-092c-4a88-ba0b-372cee6684f8 Origen: Administració Identificador document original: ES_L01081000_2022_1874978 Data d'impressió: 13/09/2022 13:26:04 Pàgina 11 de 12 
 
@@ -445,7 +439,6 @@ Santa Maria de Palautordera, en la data de la signatura electrònica.
 
 ÒRGAN PROMOCIÓ ECONÒMICA 
 
-EXPEDIENT X2021002374 
 
 DOCUMENT NORMES Codi Segur de Verificació: f5726186-092c-4a88-ba0b-372cee6684f8 Origen: Administració Identificador document original: ES_L01081000_2022_1874978 Data d'impressió: 13/09/2022 13:26:04 Pàgina 12 de 12 
 

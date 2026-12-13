@@ -48,7 +48,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL131223 
 
 # **<mark>TEMES SOBREVINGUTS</mark>** 
 
@@ -86,7 +85,6 @@ JGL131223
 
 <!-- pàgina 3 -->
 
-JGL131223 
 
 # **<mark>4.- EXPEDIENT 3172/2023. PROPOSTA DE DESPESA ADQUISICIÓ "PILONES".</mark>** 
 
@@ -124,7 +122,6 @@ JGL131223
 
 <!-- pàgina 4 -->
 
-JGL131223 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -164,7 +161,6 @@ JGL131223
 
 <!-- pàgina 5 -->
 
-JGL131223 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -200,7 +196,6 @@ JGL131223
 
 <!-- pàgina 6 -->
 
-JGL131223 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -236,7 +231,6 @@ JGL131223
 
 <!-- pàgina 7 -->
 
-JGL131223 
 
 **<mark>9.- EXPEDIENT 2624/2023. SOL·LICITUD D’AJUTS PER A LA REALITZACIÓ D’ACTIVITATS EXTRAESCOLARS, ESPORTIVES, LLEURE I ARTÍSTIQUES AL CURS 2023-2024.</mark>** 
 
@@ -280,7 +274,6 @@ JGL131223
 
 <!-- pàgina 8 -->
 
-JGL131223 
 
 |26|G.A.C|47,22%|
 |---|---|---|
@@ -328,7 +321,6 @@ JGL131223
 
 <!-- pàgina 9 -->
 
-JGL131223 
 
 65 T.M.E 47,22% 66 V.C.A 9,44% 67 V.C.E 37,78% 
 
@@ -364,7 +356,6 @@ JGL131223
 
 <!-- pàgina 10 -->
 
-JGL131223 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -398,7 +389,6 @@ JGL131223
 
 <!-- pàgina 11 -->
 
-JGL131223 
 
 <mark>- Pis d’una habitació:   H. M. amb NIE: XXX5098XX</mark> 
 
@@ -434,7 +424,6 @@ JGL131223
 
 <!-- pàgina 12 -->
 
-JGL131223 
 
 <mark>Tercer. Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -470,7 +459,6 @@ JGL131223
 
 <!-- pàgina 13 -->
 
-JGL131223 
 
 <mark>Primer. Adjudicar el contracte menor per el servei de consergeria a la Llar de Persones Grans de Tiana dels del 18 al 29 de desembre de 2023, a favor de Klousner, S.L., per un import de 672,00 euros + 141,12 euros, corresponent al 21% d’IVA., de conformitat amb l’oferta presentada per registre en data 11 de desembre de 2023 i amb número 2023-E-RC-4918</mark> 
 
@@ -506,7 +494,6 @@ JGL131223
 
 <!-- pàgina 14 -->
 
-JGL131223 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 

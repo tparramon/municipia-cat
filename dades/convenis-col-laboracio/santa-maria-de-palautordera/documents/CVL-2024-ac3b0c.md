@@ -58,7 +58,6 @@ L’objecte d’aquest conveni és regular la col·laboració econòmica de l’
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Ciutadà Identificador document original: ES_L01081000_2024_2821974 Data d'impressió: 18/12/2024 17 36:07 Pàgina 2 de 5 
 
-REGISTRE D'ENTRADA E2024013870 
 
 ÒRGAN SECRETARIA SIGNATURES 1.- Jordi Xena Ibañez (TCAT) (alcalde), 17/12/2024 10 38 2.-  ALFONSO FELIX NAVARRO (R: G62716535), 17/12/2024 11:19 3.(TCAT) (secretari), 18/12/2024 17:33 
 
@@ -103,7 +102,6 @@ En la confecció de la memòria econòmica s’hauran de tenir en compte els seg
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Ciutadà Identificador document original: ES_L01081000_2024_2821974 Data d'impressió: 18/12/2024 17 36:07 Pàgina 3 de 5 
 
-REGISTRE D'ENTRADA E2024013870 
 
 ÒRGAN SECRETARIA SIGNATURES 1.- Jordi Xena Ibañez (TCAT) (alcalde), 17/12/2024 10 38 2.-  ALFONSO FELIX NAVARRO (R: G62716535), 17/12/2024 11:19 3.(TCAT) (secretari), 18/12/2024 17:33 
 
@@ -148,7 +146,6 @@ Igualment caldrà donar compliment a les previsions del títol II de la Llei 19/
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Ciutadà Identificador document original: ES_L01081000_2024_2821974 Data d'impressió: 18/12/2024 17 36:07 Pàgina 4 de 5 
 
-REGISTRE D'ENTRADA E2024013870 
 
 ÒRGAN SECRETARIA SIGNATURES 1.- Jordi Xena Ibañez (TCAT) (alcalde), 17/12/2024 10 38 2.-  ALFONSO FELIX NAVARRO (R: G62716535), 17/12/2024 11:19 3.(TCAT) (secretari), 18/12/2024 17:33 
 

@@ -91,7 +91,6 @@ Atès que l’adopció dels acords esmentats és competència del Ple municipal,
 
 # <u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 Tractat l’assumpte per unanimitat dels assistents que integra el vot favorable de la majoria absoluta del nombre legal de membres de la corporació s’adopten els següents; 
 
@@ -117,10 +116,8 @@ Vuitè. Facultar l'alcaldessa perquè subscrigui tots els documents que siguin n
 
 <!-- pàgina 4 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 S’eleva al Ple per l’alcaldia el contracte programa 2012-2015 per la cooperació i la col·laboració entre el Consell Comarcal del Berguedà i l’Ajuntament de Saldes en matèria de serveis socials i altres programes relatius al benestar social i polítiques d’igualtat. 
 
@@ -162,10 +159,8 @@ TERCER.- Notificar el present acord al Consell Comarcal del Berguedà
 
 <!-- pàgina 5 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 ## **<u>4.- APROVACIÓ SI S’ESCAU, DEL CONVENI ENTRE L’AJUNTAMENT DE SALDES I EL CONSORCI DE FORMACIÓ I D’INICIATIVES CERCS-BERGUEDÀ PER LA IMPLANTACIÓ DEL PROJECTE</u> “XEC-SERVEI BERGUEDÀ”, PERÍODE 1 DE** **<u>GENER DE 2013 A 31 DE DESEMBRE DE 2013.</u>** 
 
@@ -193,10 +188,8 @@ Tractat l’assumpte, per unanimitat dels assistents s’adopta el següent
 
 <!-- pàgina 6 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 ## **<u>ACORD</u>** 
 
@@ -216,10 +209,8 @@ Tanmateix s’informa al Ple per part de la Sra. Alcaldessa que per part del res
 
 <!-- pàgina 7 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 Tractat el assumpte, es sotmet a votació, essent adoptat per unanimitat el següent 
 
@@ -251,7 +242,6 @@ _Al segle XIV es crea la Diputació del General o Generalitat, que va adquirint 
 
 # <u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 _comportà que Felip V abolís amb el Decret de Nova Planta el dret públic català i les institucions d’autogovern._ 
 
@@ -271,7 +261,6 @@ _Amb data 27 de setembre de 2012, mitjançant la resolució 742/IX, el Parlament
 
 # <u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 _Per tal de portar a terme aquest procés, el Parlament de Catalunya, reunit en la primera sessió de la X legislatura, i en representació de la voluntat de la ciutadania de Catalunya expressada democràticament a les darreres eleccions, formula la següent:_ 
 
@@ -299,9 +288,7 @@ _– Participació. El Parlament de Catalunya i el Govern de la Generalitat han 
 
 <!-- pàgina 10 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 _El Parlament de Catalunya encoratja al conjunt de ciutadans i ciutadanes a ser actius i protagonistes d’aquest procés democràtic de l’exercici del dret a decidir del poble de Catalunya.”_ 
 
@@ -335,9 +322,7 @@ Es dona compte, per la Sra Alcaldessa, de la sol·licitud presentada per Veïns 
 
 <!-- pàgina 11 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 Baena, per que el Ple de la Corporació adopti una moció per l’adhesió del municipi de Saldes a la Associació de Municipis per la Independència. 
 
@@ -363,10 +348,8 @@ PRIMER.- Adherir l’Ajuntament de Saldes a la Associació de Municipis per la I
 
 <!-- pàgina 12 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 SEGON.- Nomenar al Regidor de l’ajuntament de Saldes SR. ISMAEL CALVO CLEMENTE com a representant de l’ajuntament en el si de la Associació de Municipis per la Independència. 
 
@@ -428,10 +411,8 @@ La Sra. Alcaldessa informa al ple sobre els següents assumptes:
 
 <!-- pàgina 14 -->
 
-<u>Ajuntament de Saldes. CIF P-0818900-C</u> 
 
 
-Pl .Pedraforca, s/n. Tel . 93 825 80 05. Fax 93 825 80 69  saldes@diba.cat 08697 Saldes (Berguedà) www.saldes.cat. 
 
 ## **<u>13.-PRECS, PREGUNTES I INTERPEL·LACIONS.</u>** 
 

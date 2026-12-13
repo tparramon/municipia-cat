@@ -41,7 +41,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **4.- CONTRIBUCIONS ESPECIALS** 
 
@@ -73,7 +72,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Als efectes d'aquest impost, tenen la consideració de béns immobles rústics, de béns immobles urbans i de béns immobles de característiques especials els que defineixen d’aquesta manera les normes reguladores del Cadastre immobiliari. 
 
@@ -109,7 +107,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
    - La superfície de les forests poblades amb espècies de creixement lent determinades per reglament, el principal aprofitament de les quals sigui la fusta o el suro, sempre que la densitat de l'arbrat sigui la pròpia o normal de l'espècie de què es tracti. 
 
@@ -135,7 +132,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Aquesta exempció no inclou qualssevol classes de béns urbans ubicats dins del perímetre delimitatiu de les zones arqueològiques i els llocs i conjunts històrics, que hi estiguin globalment integrats, sinó, exclusivament, els que compleixin les condicions següents: 
 
@@ -163,7 +159,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - Acreditar l’exercici de l’anterior comunicació mitjançant la corresponent declaració censal. 
 
@@ -195,7 +190,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 L’existència d’un percentatge superior del dret constitutiu del fet imposable entre diferents cotitulars, determinarà que la condició de subjecte passiu s’atorgui a aquest titular. 
 
@@ -217,7 +211,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 No es podrà dividir la quota en aquells supòsits que, com a conseqüència de dita divisió resultin quotes líquides d’import inferior als mínims establerts a l’article 4.1 d’aquesta Ordenança fiscal. 
 
@@ -247,7 +240,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 afectes al pagament de la totalitat de la quota tributària, en règim de responsabilitat subsidiària, en els termes previstos a la Llei general tributària, sense que sigui precisa la declaració de fallit de l’adquirent o els adquirents entremitjos per a que es pugui, declarada la del deutor originari transmissor dels béns afectes al pagament del deute tributari, derivar l’acció contra aquests béns després de la notificació reglamentària, a l’adquirent i titular actual dels mateixos, de l’acte administratiu de derivació. A aquests efectes, els notaris hauran de demanar informació i advertiran als compareixents sobre els deutes pendents per l’impost sobre els béns immobles associats a l’immoble que es transmet. 
 
@@ -267,7 +259,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 En el supòsit que l’actualització de valors cadastrals per aplicació dels coeficients establerts en les lleis de Pressupostos Generals de l’Estat determini un decrement de la base imposable dels immobles, el component individual de la reducció serà, cada any, la diferència positiva entre el valor cadastral resultant d’aquesta actualització i el seu valor base. Aquesta diferència es dividirà pel darrer coeficient reductor aplicat. 
 
@@ -297,7 +288,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 termes que estableix la Llei 20/1990, de 19 de desembre, sobre règim fiscal de les cooperatives. 
 
@@ -325,7 +315,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .Acreditació de la titularitat d'algun dels drets gravats amb l'impost. 
 
@@ -357,7 +346,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Es consideren titulars de les famílies nombroses tant els titulars com els cotitulars de les mateixes, segons informació facilitada pel Departament de Benestar i Família en relació amb el període impositiu d’exacció de l’impost. 
 
@@ -381,7 +369,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .El període impositiu coincideix amb l'any natural i l’impost es merita el primer dia del període impositiu. 
 
@@ -403,7 +390,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 15 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 refós de la Llei reguladora de les hisendes locals aprovat pel Reial decret legislatiu 2/2004, de 5 de març. 
 
@@ -429,7 +415,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 16 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 .S’aplica un recàrrec del 50 per cent de la quota líquida del impost als immobles d’ús residencial que es trobin desocupats amb caràcter permanent. 
 
@@ -461,7 +446,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 17 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 j) que l'habitatge hagi estat adquirit per herència i no hagi transcorregut el termini de 3 anys a comptar des de la data de defunció. En els supòsits que per absència de testament fos necessari tramitar una declaració d'hereus, el termini serà de 4 anys. 
 
@@ -487,7 +471,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 18 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 **Primera.-** Les modificacions produïdes per la Llei de Pressupostos Generals de l'Estat o qualsevol altra norma de rang legal que afectin a qualsevol element d’aquest impost, seran d’aplicació automàtica, entenent-se modificat el text d’aquesta Ordenança per la nova disposició. 
 
@@ -522,7 +505,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 19 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 2. La quota líquida s’obté minorant la quota íntegra amb l'import de les bonificacions que són d’aplicació. 
 
@@ -550,7 +532,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 20 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .Tenen la consideració d'activitats artístiques les classificades en la secció 3a de les tarifes. 
 
@@ -584,7 +565,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 21 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .L'exercici de qualsevol activitat econòmica especificada en les tarifes aprovades pels Reials decrets legislatius 1175/1990, de 28 de setembre, i 1259/1991, de 2 d'agost, i el de qualsevol altra activitat de caràcter empresarial, professional o artístic no especificada, obliga a presentar la corresponent declaració d'alta i a contribuir per aquest impost, llevat que el text refós de la Llei d’hisendes locals (TRLHL), aprovat pel Reial decret legislatiu 2/2004, de 5 de març, o la Instrucció aprovada per l'esmentat Reial decret legislatiu 1175/1990 disposi el contrari. 
 
@@ -618,7 +598,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 22 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 permanent, sempre que tinguin un import net de la xifra neta de negocis inferior a 1.000.000 d’euros. 
 
@@ -644,7 +623,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 23 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .En relació amb els subjectes passius de l’impost que resultin exempts del mateix, la presentació de les declaracions censals d’alta, modificació o baixa substitueix a la presentació de les declaracions  específiques de l’impost. 
 
@@ -670,7 +648,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 24 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 El coeficient previst pel citat article 86 pels casos “sense xifra neta de negoci”, s’aplicarà quan l’Administració encarregada de la gestió tributària no disposi de la xifra neta de negocis, sense que això impedeixi practicar la corresponent regularització quan aquesta sigui coneguda. 
 
@@ -696,7 +673,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 25 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
    - .L'impost es gestiona a partir de la seva Matrícula. Aquesta Matrícula es forma per part de l'Administració tributària de l'Estat, o per l’entitat que ha assumit per delegació la gestió censal del tribut, i esta constituïda pels censos comprensius de tots els subjectes passius que exerceixen activitats econòmiques i no estan exempts de l’impost, agrupats en funció del tipus de quota, nacional, provincial o municipal, per la qual tributen i classificats per seccions, divisions, agrupacions, grups i epígrafs. La matrícula de cada exercici es tanca a 31 de desembre de l'any anterior i incorpora les altes, variacions i baixes produïdes durant l’esmentat any, per la qual cosa s'inclouen les declaracions de variació i baixes presentades fins al 31 de gener i que es refereixen a fets anteriors a 1 de gener. 
 
@@ -722,7 +698,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 26 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 6. Els subjectes passius que no estiguin exempts de l’Impost estan obligats a presentar la declaració d'alta en la matrícula de l'impost abans del transcurs d’un mes des de l'inici de l'activitat. 
 
@@ -742,7 +717,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 27 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 9. Les declaracions d'alta, variació o baixa es presenten davant BASE-Gestió d’Ingressos, Organisme autònom de la Diputació de Tarragona, entitat que té delegada la gestió censal del tribut, en la forma i models en què determini. 
 
@@ -794,7 +768,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 29 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 **Primera.-** Aquesta Ordenança reguladora de l’impost sobre activitats econòmiques es completa amb l’annex que se l’hi incorpora: 
 
@@ -830,7 +803,6 @@ Aquesta ordenança fiscal, aprovada pel Ple en sessió celebrada a 26 d'octubre 
 
 <!-- pàgina 30 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 l’activitat, acompanyada de la documentació acreditativa del compliment dels requisits exigits. 
 
@@ -856,7 +828,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 31 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 3.  No estan subjectes a aquest impost: 
 
@@ -894,7 +865,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 32 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .Per poder gaudir de les exempcions a què es refereixen les lletres e) i  g) de l’apartat 1 d’aquest article, els interessats han d’instar la seva concessió indicant la causa del benefici i aportant el Permís de Circulació, la Targeta d'Inspecció Tècnica i la resta de medis de prova que acrediten el dret al gaudiment de les mateixes. En relació a l'exempció prevista en el segon paràgraf de la lletra e) de l'apartat 1 d'aquest article, l'interessat ha d'aportar el certificat de la minusvalidesa emès per l'òrgan competent i justificar la destinació del vehicle, per la qual cosa serà necessària una declaració signada pel titular en la que es declari si el vehicle serà conduït per ell o destinat al seu transport. 
 
@@ -916,7 +886,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 33 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 (La tarifa no pot suposar el doble de la quota indicada en el quadre de tarifes del Text Refós de la Llei d’Hisendes Locals, aprovat pel Reial decret legislatiu 2/2004, de 5 de març.) 
 
@@ -953,7 +922,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 34 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |De més de 2.999 kg. de càrrega útil|83,30|
 |---|---|
@@ -988,7 +956,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 35 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .Els vehicles elèctrics que tinguin la consideració de lleuger es consideraran com a ciclomotors, mentre que les motocicletes elèctriques tenen la consideració, a l’efecte d’aquest impost, de motocicletes fins a 125 cc. La resta de vehicles elèctrics tributaran en funció de la tarifa que els pugui correspondre dintre de cada classe de vehicle. 
 
@@ -1012,7 +979,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 36 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 **Article 7.** _Període impositiu i meritació de l'impost_ 
 
@@ -1038,7 +1004,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 37 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 presentar, davant l'Ajuntament o Administració encarregada de la gestió, en el termini de trenta dies que es compten des de la data de l'adquisició o reforma, una declaració-liquidació, que conté els elements de la relació tributària imprescindibles per a la liquidació del tribut. S'acompanya la documentació acreditativa de la seva compra o modificació, la Targeta d'inspecció tècnica i el Document nacional d'identitat o el Número d'identificació fiscal del subjecte passiu. 
 
@@ -1062,7 +1027,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 38 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 transferències i canvis de domicili, així com de les modificacions de les característiques tècniques que puguin produir-se en els vehicles. 
 
@@ -1086,7 +1050,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 39 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 modificació o derogació. En cas de modificació parcial, els articles no modificats, resten vigents. 
 
@@ -1120,7 +1083,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 40 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .Els subjectes passius estan obligats a declarar un domicili fiscal. Quan un subjecte passiu canvia el seu domicili, està obligat a comunicar-ho a l’Ajuntament, mitjançant declaració expressa a aquest efecte, i el canvi de domicili no produeix efectes davant aquest fins a partir del moment de la presentació de l’esmentada declaració. No obstant l’Ajuntament pot rectificar el domicili fiscal dels subjectes passius mitjançant l’oportuna comprovació . 
 
@@ -1144,7 +1106,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 41 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
    - .En el moment de presentació de la sol·licitud de llicència de construcció, instal·lació o obra el subjecte passiu ha de presentar el projecte i el pressupost d’execució estimat, visat pel Col·legi oficial corresponent en aquells casos en què sigui preceptiu. 
 
@@ -1172,7 +1133,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 42 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 subjecte passiu o emetre la liquidació provisional en els casos en que el subjecte passiu no autoliquidi l’impost. 
 
@@ -1204,7 +1164,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 43 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 DISPOSICIÓ ADDICIONAL. 
 
@@ -1237,7 +1196,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 44 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |2.1.1.- edifici aïllat (4 façanes) i soterranis a partir del 3r en tot<br>tipus d’edifici.|1.747,62 €|
 |---|---|
@@ -1270,7 +1228,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 45 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |4.1.3.-edifici entre mitgeres (1 / 2 façanes)<br>|1.262,17 €|
 |---|---|
@@ -1301,7 +1258,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 46 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |6.2.2.-reformes que afectin elements estructurals.|747,59 €|
 |---|---|
@@ -1331,7 +1287,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 47 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |exclusivament les façanes.||
 |---|---|
@@ -1364,7 +1319,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 48 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |10.2.4.- reformes de poca entitat que no afectin elements<br>estructurals ni instal·lacions. Rehabilitació de façanes<br>sense substitució de tancaments. (Aplicat a la superfície<br>de façana).|203,88 €|
 |---|---|
@@ -1394,7 +1348,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 49 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |de façana).<br>||
 |---|---|
@@ -1458,7 +1411,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 51 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **ORDENANÇA FISCAL NUMERO 4L REGULADORA DE L'IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES (Liquidació provisional: gestió modalitat declaració-liquidació)** 
 
@@ -1488,7 +1440,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 52 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 mitjançant declaració expressa a aquest efecte, i el canvi de domicili no produeix efectes davant l’Ajuntament fins a partir del moment de la presentació de l’esmentada declaració. No obstant l’Ajuntament pot rectificar el domicili fiscal dels subjectes passius mitjançant l’oportuna comprovació. 
 
@@ -1550,7 +1501,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 54 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 foment de l’ocupació que justifiquin aquesta declaració. Aquesta declaració l’haurà d’acordar el Ple de la Corporació, prèvia sol·licitud del subjecte passiu, i amb el vot favorable de la majoria simple dels seus membres. 
 
@@ -1570,7 +1520,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 55 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 g) Es podrà deduir de la quota íntegra de l’impost, l’import de la taxa per l’atorgament de la llicència urbanística corresponent a la construcció, instal·lació u obra que hagi meritat el mateix, en els casos següents: 
 
@@ -1598,7 +1547,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 56 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 També s’ha de concretar a l’ordenança si totes o algunes d’aquestes bonificacions són o no aplicables simultàniament. 
 
@@ -1634,7 +1582,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 57 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |3.1.3.-edifici entre mitgeres (1 / 2 façanes)<br>|1.359,26 €|
 |---|---|
@@ -1667,7 +1614,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 58 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |les façanes.||
 |---|---|
@@ -1695,7 +1641,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 59 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |les façanes.||
 |---|---|
@@ -1726,7 +1671,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 60 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |9.2.3.- reformes que no afectin elements estructurals.<br>Rehabilitació   de façanes amb substitució de fusteria o<br>tancaments. (Aplicat a la superfície de façana).|388,36 €|
 |---|---|
@@ -1757,7 +1701,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 61 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |sense substitució de tancaments. (Aplicat a la superfície<br>de façana).||
 |---|---|
@@ -1789,7 +1732,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 62 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |14.1.1.- edifici aïllat (4 façanes) i soterranis a partir del 3r en<br>tota mena d’edifici.|349,52 €|
 |---|---|
@@ -1826,7 +1768,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 63 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 ||Telecomunicacions          15%|
 |---|---|
@@ -1856,7 +1797,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 64 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **Article 3.** _Actes no subjectes._ 
 
@@ -1878,7 +1818,6 @@ No estan subjectes a l’impost:
 
 <!-- pàgina 65 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 adjudicades a un propietari excedeix del que proporcionalment correspon als terrenys que ha aportat, l'excés d'adjudicació sí que estarà subjecte a l’Impost. 
 
@@ -1898,7 +1837,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 66 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - ~~.L~~ es aportacions o transmissions de béns immobles realitzades per la Societat de Gestió d'Actius Procedents de la Reestructuració Bancària, o per les entitats constituïdes per aquesta per a complir amb el seu objecte social, als fons d'actius bancaris (FAB), a què es refereix la disposició addicional desena de la Llei 9/2012, de 14 de novembre, de reestructuració i resolució d'entitats de crèdit. 
 
@@ -1918,7 +1856,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 67 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 En la posterior transmissió dels immobles als quals es refereix aquest apartat, per al còmput del nombre d’anys al llarg dels quals s’ha posat de manifest l’increment de valor dels terrenys, no s’ha de tenir en compte el període anterior a la seva adquisició. El que disposa aquest paràgraf no ha de ser aplicat en els supòsits d’aportacions o transmissions de béns immobles que resulten no subjectes en virtut del que es disposa en els altres apartats d’aquest article. 
 
@@ -1940,7 +1877,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 68 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 A aquest efecte, es considera habitatge habitual el que està definit com a tal a l’article 41 bis de Reial Decret 439/2007, de 30 de març, pel qual s’aprova el Reglament de l’impost sobre la renda de las persones físiques. 
 
@@ -1966,7 +1902,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 69 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .Les persones o entitats al favor de les quals s'ha reconegut l'exempció en tractats o convenis internacionals. 
 
@@ -1992,7 +1927,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 70 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **Article 7.** _Base imposable._ 
 
@@ -2016,7 +1950,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 71 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .En la constitució i la transmissió de drets reals de gaudi limitatius del domini, per determinar l'import de l'increment de valor cal prendre la part del valor del terreny proporcional als valors dels drets esmentats, calculat mitjançant l'aplicació de les normes fixades a l'efecte en l'impost sobre transmissions patrimonials i actes jurídics documentats i, en particular, dels preceptes següents: 
 
@@ -2036,7 +1969,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 72 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .En la constitució o transmissió del dret a elevar una o més plantes sobre un edifici o un terreny o del dret a construir sota el sòl, sense que això pressuposi l'existència d'un dret real de superfície, el valor de referència és la part del valor cadastral que resulta del mòdul de proporcionalitat fixat en l'escriptura de transmissió o, si no n'hi ha, el que resulta d'establir la proporció corresponent entre la superfície o volum de les plantes per construir en el sòl o el subsòl i la totalitat de superfície o volum edificats un cop construïdes aquestes plantes. 
 
@@ -2060,7 +1992,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 73 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |Inferior a 1 anys|(màxim 0,14)|
 |---|---|
@@ -2092,7 +2023,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 74 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 7. Quan, a instància del subjecte passiu, es constata que, seguint les regles de valoració establertes apartat p de l’article 3 d’aquest ordenança, l’import de l’increment de valor és inferior a l’import de la base imposable determinada d’acord amb el previst al paràgraf anterior, es pren com a base imposable l’import de l’increment de valor, obtingut per la diferència entre el preu  de transmissió i el d’adquisició del terrenys. 
 
@@ -2122,7 +2052,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 75 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .Quan es transmet la propietat del terreny, sia a títol onerós sia lucratiu, entre vius o per causa de mort, en la data de la transmissió. 
 
@@ -2140,7 +2069,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 76 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .En els actes o els contractes entre vius, la de l'atorgament del document públic i, quan es tracta de documents privats, la de la  presentació davant l'Ajuntament. 
 
@@ -2166,7 +2094,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 77 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 1. Si la presentació de l’autoliquidació s’efectua un cop transcorregut el termini previst a l'article següent, sense requeriment previ de l'Ajuntament, s’han d’aplicar els recàrrecs següents: 
 
@@ -2192,7 +2119,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 78 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 domicilis, així com les mateixes dades dels altres intervinents en el fet, acte o negoci jurídic determinant de la meritació de l'impost. 
 
@@ -2224,7 +2150,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 79 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 6. A manca de presentació en termini de l’autoliquidació, l’Administració tributària pot iniciar el procediment de liquidació de l’impost mitjançant la informació aportada per les comunicacions efectuades pels notaris o pels obligats a declarar. Aquesta forma d’inici del procediment no exclou les sancions que poden correspondre a l’obligat tributari per incompliment del deure de declarar. 
 
@@ -2248,7 +2173,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 80 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **ORDENANÇA FISCAL núm. 5D IMPOST SOBRE L'INCREMENT DE VALOR DELS TERRENYS DE NATURALESA URBANA (MODALITAT DECLARACIÓ)** 
 
@@ -2276,7 +2200,6 @@ No estan subjectes a l’impost:
 
 <!-- pàgina 81 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 independència que estiguin o no inclosos d'aquesta manera al Cadastre o al padró de l’impost. 
 
@@ -2296,7 +2219,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 82 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - ~~.L~~ es transmissions de terrenys de naturalesa urbana derivades d'operacions a les quals resulta aplicable el règim especial de fusions, escissions, aportacions de branques d’activitat o aportacions no dineràries especials, a excepció dels terrenys que s'aporten a l'empara del que preveu l'article 87 i la disposició addicional segona de la Llei 27/2014, de 27 de novembre, de l'impost sobre societats, quan no estan integrats en una branca d'activitat. 
 
@@ -2314,7 +2236,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 83 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - ~~.L~~ es aportacions o transmissions de béns immobles realitzades entre els esmentats fons d'actius bancaris durant el període de temps de manteniment de l'exposició del Fons de Reestructuració Ordenada Bancària (FROB) als Fons, previst en l'apartat 10 de la disposició addicional desena de la Llei 9/2012, de 14 de novembre, de reestructuració i resolució d'entitats de crèdit. 
 
@@ -2334,7 +2255,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 84 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **Article 4.** _Exempcions._ 
 
@@ -2358,7 +2278,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 85 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 patrimoni. A aquest efecte, s'equipara el matrimoni amb la parella de fet legalment inscrita. 
 
@@ -2386,7 +2305,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 86 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 1. És subjecte passiu de l’impost a títol de contribuent: 
 
@@ -2412,7 +2330,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 87 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 2. Quan el terreny ha estat adquirit pel transmitent per quotes o porcions en dates diferents, es consideren tantes bases imposables com dates d'adquisició, establint-se cada base de la següent forma: 
 
@@ -2434,7 +2351,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 88 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
    - .El valor de l’usdefruit temporal es considera proporcional al valor dels béns, a raó del 2 per 100 per cada període d’un any, sense que mai pugui excedir el 70 per cent. 
 
@@ -2454,7 +2370,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 89 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 En cas que no s'especifiqui el nombre de noves plantes, cal atenir-se, per tal d'establirne la proporcionalitat, al volum màxim edificable segons el planejament vigent. 
 
@@ -2524,7 +2439,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 91 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 1. L'impost es merita: 
 
@@ -2544,7 +2458,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 92 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 sense tenir en compte les fraccions de mes. A aquests efectes es considera com a data de la transmissió: 
 
@@ -2570,7 +2483,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 93 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 d’acord amb l’article 18 de la Llei 27/2014, de 27 de novembre, de l’impost de societats. En aquests casos es consideren les transmissions com actes de comprovació prioritària a efectes del tribut. 
 
@@ -2596,7 +2508,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 94 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 2. La declaració ha de contenir tots els elements de la relació tributària que siguin imprescindibles per a practicar la liquidació procedent i, en tot cas, els següents: 
 
@@ -2626,7 +2537,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 95 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .En els supòsits contemplats en la lletra a) de l'article 5.1 d'aquesta Ordenança, sempre que s'hagin produït per negoci jurídic _inter vivos_ , el donant o la persona que constitueix o que transmet el dret real de què es tracti. 
 
@@ -2652,7 +2562,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 96 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixen aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s’entén que són automàticament modificats i/o substituïts, en el moment en què es produeix la modificació dels preceptes legals i reglamentaris de què porten causa. 
 
@@ -2684,7 +2593,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 97 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - Juntament amb el subjecte passiu, respondran solidàriament de les obligacions tributàries les persones físiques o jurídiques a què es refereixen els articles 38.1 i 39 de la Llei general tributària. 
 
@@ -2716,7 +2624,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 98 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - La inspecció i recaptació de la taxa es realitzarà d’acord amb allò previst a la Llei General Tributària i a les altres Lleis de l’Estat reguladores de la matèria. L’elaboració de la matèria correspondrà al gestor del Servei Municipal, així com dels llistats als efectes d’identificació dels corresponents subjectes passius, així com la recaptació en període voluntari. 
 
@@ -2746,7 +2653,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 99 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 **ANNEX: Elements necessaris per la determinació de l’obligació tributària de la Taxa, així com la imposició dels elements d’ordenació potestativa acordats per l’ajuntament. tarifació.** 
 
@@ -2774,7 +2680,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 100 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |**Contractació**||
 |---|---|
@@ -2810,7 +2715,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 101 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 2. Seran responsables subsidiaris els administradors de les societats i els síndics, els interventors o liquidadors de fallides, concursos, societats i entitats en general, en els supòsits i amb l'abast que assenyala l'article 40 de la Llei general tributària. 
 
@@ -2844,7 +2748,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 102 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Aquesta ordenança fiscal, aprovada pel Ple en sessió celebrada a 26 d'octubre de 2023 i comença a regir el dia 1 de gener de 2024, i continua vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats, resten vigents. 
 
@@ -2878,7 +2781,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 103 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Són subjectes passius de la taxa, en concepte de contribuents, les persones físiques i jurídiques, així com les entitats a què es refereix l’art. 33 de la Llei General Tributària, que gaudeixin del servei. 
 
@@ -2920,7 +2822,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 104 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Aquesta ordenança fiscal, aprovada pel Ple en sessió celebrada a 26 d'octubre de 2023 i comença a regir el dia 1 de gener de 2024, i continua vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats, resten vigents. 
 
@@ -2952,7 +2853,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 105 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **Article 4. Responsables** 
 
@@ -2990,7 +2890,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 106 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 En tot allò relatiu a la qualificació d'infraccions tributàries i de les sancions que els corresponguin en cada cas, s'ajustarà al que disposen els articles 77 i següents de la Llei General Tributària. 
 
@@ -3120,7 +3019,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 109 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 El preu de les segones i posteriors vendes d’un nínxols és del 50% del cost assenyalat. En aquest cas les despeses corresponents a la neteja del nínxol i trasllat de les restes a la ossera aniran a càrrec del nou titular. 
 
@@ -3156,7 +3054,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 110 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **Article 4.** **_Beneficis fiscals._** 
 
@@ -3196,7 +3093,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 111 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **Article 2. Fet imposable** 
 
@@ -3240,7 +3136,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 112 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **DISPOSICIÓ FINAL** 
 
@@ -3278,7 +3173,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 113 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Són subjectes passius contribuents les persones físiques i jurídiques i les entitats a què es refereix l'article 33 de la Llei General Tributària que sol·licitin, generin o en l'interès de les quals redundi la tramitació de l'expedient de que es tracti. 
 
@@ -3312,7 +3206,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 114 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Còpies de documents, plànols, i altres. Tamany A4 0,05 euros Tamany A3 0,10 euros Enviament de Fax (Per Pag.) 0,30 euros 
 
@@ -3344,7 +3237,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 115 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 empreses o entitats que utilitzen el domini públic per prestar els serveis de subministrament. 
 
@@ -3370,7 +3262,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 116 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .Respondran solidària o subsidiàriament de les obligacions tributàries del subjecte passiu, les persones físiques o jurídiques a què es refereixen els articles 41 a 43 de la Llei general tributària. 
 
@@ -3394,7 +3285,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 117 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .Lloguers, cànons o drets d'interconnexió percebuts d'altres empreses subministradores de serveis que utilitzen la xarxa de l'empresa o entitat que té la condició de subjecte passiu. 
 
@@ -3428,7 +3318,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 118 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .La taxa regulada en aquesta Ordenança és compatible amb l'Impost sobre construccións, Instal·lacions i Obres i amb altres taxes establertes, o que pugui establir l'Ajuntament, per la prestació de serveis o realització d'activitats de competència local. 
 
@@ -3462,7 +3351,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 119 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 de qualsevol subministrament o serveis d’interès general, comporta l’obligació de fer constar aquesta circumstància a l’administració municipal. 
 
@@ -3490,7 +3378,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 120 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .En la gestió, inspecció i recaptació dels ingressos que han estat delegats total o parcialment en l'Excma. Diputació de Tarragona per al seu exercici a través de BASE, les normes contingudes en els articles anteriors seran d'aplicació a les actuacions que ha de realitzar l'Administració delegada. 
 
@@ -3518,7 +3405,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 121 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats, resten vigents. 
 
@@ -3544,7 +3430,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 122 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 municipal, els subjectes passius percebin les seves contraprestacions econòmiques en altres termes municipals. 
 
@@ -3570,7 +3455,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 123 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .Quan per la utilització privativa o l'aprofitament especial a què es refereix l'apartat anterior, el subjecte passiu hagi d'utilitzar xarxes alienes, la base imposable de la taxa estarà constituïda per la xifra d'ingressos bruts aconseguits en el terme municipal, amb l'especialitat assenyalada a l'article 2, apartat 5, minorada en les quantitats que hagi d'abonar al propietari de la xarxa per l'ús d'aquesta. 
 
@@ -3598,7 +3482,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 124 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - .Les indemnitzacions exigides per danys i perjudicis, llevat que siguin compensació o contraprestació per quantitats no cobrades que hagin d'incloure's com ingressos bruts definits en l'apartat 3. 
 
@@ -3632,7 +3515,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 125 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **Article 8. Meritació de la taxa** 
 
@@ -3688,7 +3570,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 127 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 procediments de gestió dels ingressos locals, la titularitat dels quals correspon als municipis de la província de Tarragona i que han delegat les seves facultats en la Diputació. 
 
@@ -3716,7 +3597,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 128 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 lucrativa, que s’ha de regir per aquesta ordenança fiscal, les normes de la qual s’atenen a allò previst en l’article 58 de la Llei 39/88. 
 
@@ -3734,7 +3614,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 129 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **Article 2. Fet imposable.** 
 
@@ -3768,7 +3647,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 130 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Malgrat el que disposa l’apartat anterior, en matèria d’exempcions, bonificacions i reduccions, s’estarà el que figura a la tarifa annexa d’aquesta Ordenança i al que s’estableixi pel ple municipal, en el cas de concessió. Així mateix, les entitats locals, de caràcter associatiu i no lucratives, se’ls hi reconeix l’exempció fiscal. 
 
@@ -3800,7 +3678,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 131 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Els subjectes passius que instin la tramitació d’expedients objecte d’aquesta ordenança junt a l’escrit de sol·licitud estan obligats a presentar a l’Ajuntament declaració-liquidació de la taxa, comprensiva del primer venciment, emplenant el model d’imprès oficial establert a l’efecte, i que ha de contenir els elements tributaris imprescindibles per a la liquidació provisional procedent. 
 
@@ -3832,7 +3709,6 @@ Pel que fa a les responsabilitats que es derivin de la destrucció o el deterior
 
 <!-- pàgina 132 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 n’exclogui la utilització per part dels altres interessats) de caràcter continuat (no provisional) o d’un ús que comporti la transformació o la modificació del domini públic, la taxa ha de ser objecte de concessió. 
 
@@ -3862,7 +3738,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 133 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |**Apartat B.- Utilització amb parades, barraques,**<br>**casetes de venda, espectacles, atraccions o esbarjo**<br>**situats en terrenys d’ús públic, així com indústries de**<br>**carrer i ambulants i rodatge cinematogràfic.**|**Tarifa**|**Mòdul**|
 |---|---|---|
@@ -3891,7 +3766,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 134 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 |||establerta|
 |---|---|---|
@@ -3922,7 +3796,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 135 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **TÍTOL I. OBJECTE** 
 
@@ -3958,7 +3831,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 136 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 S’entén per gual a la via pública, l’espai delimitat de la vorera o del vial destinat en exclusiva al pas de vianants, sobre el que es concedeix l’ús privatiu a precari a una persona per tal de fer possible l’entrada i sortida de vehicles a recintes. 
 
@@ -3992,7 +3864,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 137 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 1.6. L’espai d’ús que es concedirà sobre la vorera o via de vianants tindrà una amplària igual a la de la porta d’accés al recinte més 1,20 metres. En aquells casos en que l’interès públic ho aconselli, es podrà augmentar aquesta amplària. 
 
@@ -4020,7 +3891,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 138 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 5. Retornar la vorera i vorada al seu estat original un cop s’hagi anul·lat o extingit la llicència de gual. 
 
@@ -4054,7 +3924,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 139 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 3. Es concediran amb caràcter indefinit les llicències per estacionament reservat de persones minusvàlides quan siguin per accedir al domicili. 
 
@@ -4086,7 +3955,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 140 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 1. Recepcionar la senyalització vertical i horitzontal que l’Ajuntament estableixi i instal·li com obligatòria. 
 
@@ -4124,7 +3992,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 141 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 3. Els estacionaments reservats es concediran a precari amb caràcter temporal o indefinit. 
 
@@ -4160,7 +4027,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 142 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **Article 20. Prohibicions** 
 
@@ -4198,7 +4064,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 143 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 a) Copia de la resolució administrativa que reconegui la condició i el grau de minusvalia i distintiu expedit per l’òrgan competent.( targeta d’aparcament individual per a persones amb disminució). 
 
@@ -4234,7 +4099,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 144 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 **Article 24.** Revisió i revocació de les llicències Les llicències per a reserva d’aparcament són revisables i revocables i seran vigents en tant es mantinguin els requisits requerits per l’atorgament de les llicències. 
 
@@ -4266,7 +4130,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 145 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 local. Una vegada s’hagi autoritzat l’ocupació, s’entendrà prorrogada mentre l’interessat no presenti la declaració de baixa Les llicències municipals s’entendran automàticament caducades i sense cap efecte si l’aprofitament ha quedat suspès per l’Ajuntament per manca de pagament d’una anualitat. A tal efecte, s’actuarà d’ofici i es procedirà a la retirada de la placa de gual o a la restauració de la vorada, liquidant posteriorment els costos ocasionats al titular del servei. 
 
@@ -4298,7 +4161,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 146 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 obstaculitzant el seu ús. En el cas dels vehicles, d’acord amb el RDLeg 339/90 de 2 de març no serà requisit l’audiència prèvia. 
 
@@ -4334,7 +4196,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: <u>w
 
 <!-- pàgina 147 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **2.11 ORDENANÇA MUNICIPAL TIPUS PER A LA GESTIÓ DELS RESIDUS DE LA CONSTRUCCIÓ** 
 
@@ -4372,7 +4233,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 148 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 4.2. També es determinaran els costos originats per la gestió i/o transport de les terres i runes d'obres d'enderrocament, obres de nova construcció i obres menors, que el sol·licitant haurà de satisfer d'acord amb el sistema de pagament determinat a l'article 5 d'aquesta ordenança. 
 
@@ -4400,7 +4260,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 149 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **Article 6e. Determinació dels costos i garanties** 
 
@@ -4430,7 +4289,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 150 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **Article 8e. Exclusions** 
 
@@ -4464,7 +4322,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 151 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Les infraccions es qualifiquen en: lleus, greus i molt greus. La seva qualificació es farà tenint en compte els criteris continguts a la Llei 6/1993 de 15 de juliol reguladora de residus, arts. 80 i 81, a mes dels següents: 
 
@@ -4498,7 +4355,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 152 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 a) Suspendre provisionalment els treballs d'abocament que contradiguin les disposicions d'aquest reglament o siguin indegudament realitzades. 
 
@@ -4528,7 +4384,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 153 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - L'establiment, fixació, gestió i cobrament dels preus públics es regirà per aquesta Ordenança, pel que es regula en el Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el text refós de la Llei Reguladora de les Hisendes Locals, i supletòriament, per la Llei 8/1989, de 13 d'abril, de Taxes i Preus Públics, segons la nova redacció donada per la Llei 25/1998, de 13 de juliol, de modificació del Règim Legal de les Taxes Estatals i Locals i de Reordenació de les Prestacions Patrimonials de Caràcter Públic, i el Reglament General de Recaptació. 
 
@@ -4606,7 +4461,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 155 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - Els justificants del pagament són, segons els casos: Rebut o factura. 
 
@@ -4684,7 +4538,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 157 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
    - .A l’efecte del que disposa l'article precedent, tindran la consideració d'obres i serveis municipals els següents: 
 
@@ -4732,7 +4585,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 158 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 - j) Per la realització d'obres de dessecament i sanejament i de defensa de terrenys contra crescudes i inundacions i la regulació i desviació de cursos d'aigua. 
 
@@ -4764,7 +4616,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 159 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 el títol corresponent, en la data en què s'acabin les obres o en la data en què s'iniciï la prestació del servei. 
 
@@ -4822,7 +4673,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 161 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 # **Article 10. Quota tributària** 
 
@@ -4846,7 +4696,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 162 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 aquests casos, per la del solar de la finca, independentment de les circumstàncies de l'edificació, dels patis oberts, de les zones de jardí o espais lliures. 
 
@@ -4868,7 +4717,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 163 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 es compensaran, com a lliurament a compte, els pagaments que s’hagin fet com a bestreta. Aquesta determinació definitiva la realitzaran els òrgans competents del municipi, tot ajustant-se a les normes de l'acord concret d'ordenació del tribut per a l'obra o servei de què es tracti. 
 
@@ -4896,7 +4744,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 164 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 recaptació de les contribucions especials, sense perjudici del  que es disposa en la lletra a) anterior. 
 
@@ -4924,7 +4771,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 165 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 ajornaments, i en tot cas allò que regula a l’article 65 de la Llei 58/2003, de 17 de desembre, general tributària. 
 
@@ -4950,7 +4796,6 @@ C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.
 
 <!-- pàgina 166 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA (Priorat) 
 
 Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes o facin remissió a la legislació vigent i altres normes de desenvolupament, s'entendrà que són automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris als quals es remeten. 
 

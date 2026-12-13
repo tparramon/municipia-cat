@@ -43,11 +43,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 2 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 2 de 23 
 
-EXPEDIENT X2021000051 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 02/06/2021 12:18 
 
@@ -74,11 +72,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 3 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 3 de 23 
 
-EXPEDIENT X2021000051 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 02/06/2021 12:18 
 
@@ -107,7 +103,6 @@ Plaça de la Vila, 1                                                            
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 4 de 23 
 
-EXPEDIENT X2021000051 
 
 AJUNTAMENT 
 
@@ -142,11 +137,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 5 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 5 de 23 
 
-EXPEDIENT X2021000051 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 02/06/2021 12:18 
 
@@ -177,11 +170,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 6 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 6 de 23 
 
-EXPEDIENT X2021000051 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 02/06/2021 12:18 
 
@@ -214,7 +205,6 @@ Plaça de la Vila, 1                                                            
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 7 de 23 
 
-EXPEDIENT X2021000051 
 
 AJUNTAMENT 
 
@@ -263,11 +253,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 8 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 8 de 23 
 
-EXPEDIENT X2021000051 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 02/06/2021 12:18 
 
@@ -296,11 +284,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 9 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 9 de 23 
 
-EXPEDIENT X2021000051 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 02/06/2021 12:18 
 
@@ -323,7 +309,6 @@ Plaça de la Vila, 1                                                            
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 10 de 23 
 
-EXPEDIENT X2021000051 
 
 AJUNTAMENT 
 
@@ -366,7 +351,6 @@ Plaça de la Vila, 1                                                            
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 11 de 23 
 
-EXPEDIENT X2021000051 
 
 AJUNTAMENT 
 
@@ -401,11 +385,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 12 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 12 de 23 
 
-EXPEDIENT X2021000051 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 02/06/2021 12:18 
 
@@ -430,11 +412,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 13 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 13 de 23 
 
-EXPEDIENT X2021000051 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 02/06/2021 12:18 
 
@@ -463,7 +443,6 @@ Plaça de la Vila, 1                                                            
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 14 de 23 
 
-EXPEDIENT X2021000051 
 
 AJUNTAMENT 
 
@@ -500,11 +479,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 15 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 15 de 23 
 
-EXPEDIENT X2021000051 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 02/06/2021 12:18 
 
@@ -539,11 +516,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 16 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 16 de 23 
 
-EXPEDIENT X2021000051 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 02/06/2021 12:18 
 
@@ -574,7 +549,6 @@ Plaça de la Vila, 1                                                            
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 17 de 23 
 
-EXPEDIENT X2021000051 
 
 AJUNTAMENT 
 
@@ -611,11 +585,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 18 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 18 de 23 
 
-EXPEDIENT X2021000051 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 02/06/2021 12:18 
 
@@ -646,11 +618,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 19 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 19 de 23 
 
-EXPEDIENT X2021000051 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 02/06/2021 12:18 
 
@@ -685,11 +655,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 20 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 20 de 23 
 
-EXPEDIENT X2021000051 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 02/06/2021 12:18 
 
@@ -718,11 +686,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 21 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 21 de 23 
 
-EXPEDIENT X2021000051 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 02/06/2021 12:18 
 
@@ -753,11 +719,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 22 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 22 de 23 
 
-EXPEDIENT X2021000051 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 02/06/2021 12:18 
 
@@ -786,11 +750,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 23 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT PLEC_CLAUS Codi Segur de Verificació: 9cb42072-7f71-43e0-8752-136fc893dc6b Origen: Ciutadà Identificador document original: ES_L01081000_2021_12767490 Data d'impressió: 02/06/2021 12:19:38 Pàgina 23 de 23 
 
-EXPEDIENT X2021000051 
 
 SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 02/06/2021 12:18 
 

@@ -80,7 +80,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Eco
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020** 
@@ -382,7 +381,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020** 
@@ -562,7 +560,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020** 
@@ -837,7 +834,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020** 
@@ -1035,7 +1031,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020 
 
 
 https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/DesgloseIG.aspx?T=G&C=69 
@@ -1046,7 +1041,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020** 
@@ -1099,7 +1093,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Rem
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020 
 
 
 https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/RemanenteActual.aspx 
@@ -1110,9 +1103,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Rem
 
 11/8/2020
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020
 
 Entidad Local:
 
@@ -1211,7 +1202,6 @@ N
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020 
 
 (1) En el concepto "Fondos líquidos al inicio del periodo" se reflejará: 
 
@@ -1238,7 +1228,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 11/8/2020 Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020
 
 Entidad Local:
 
@@ -1307,7 +1296,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020 
 
 
 https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/AnexoF_1_1_A3DotacionPlantillasRetribuciones.aspx 
@@ -1318,9 +1306,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 11/8/2020
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020
 
 Entidad Local:
 
@@ -1391,7 +1377,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020 
 
 |Entidades no dependientes|0,00|0,00|0,00|0,00|
 |---|---|---|---|---|
@@ -1425,9 +1410,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 11/8/2020
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020
 
 Entidad Local:
 
@@ -1513,7 +1496,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/F1 
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020 
 
 |Resto de Entidades dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -1549,7 +1531,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/F1_
 
 11/8/2020 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020 
 
 
 # **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020** 
@@ -1613,7 +1594,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 11/8/2020 Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2020
 
 Entidad Local:
 

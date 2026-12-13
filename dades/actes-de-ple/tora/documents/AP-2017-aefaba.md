@@ -89,7 +89,6 @@ S’aprova per unanimitat dels assistents.
 
 # **<u>2.- APROVACIÓ, SI S’ESCAU, DEL CONVENI PER L’ADHESIÓ DE L’AJUNTAMENT DE TORÀ A L’AGRUPACIÓ DE MUNICIPIS DEL BAIX SOLSONÈS.</u>** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -127,7 +126,6 @@ _De l’altra, el senyor Magí Coscollola Andreu, alcalde de L’AJUNTAMENT DE T
 
 _De l’altra, el senyor Joan Ulle Castella, alcalde de L’AJUNTAMENT DE SANT MATEU DE BAGES, actuant en el seu nom i representació ,i amb NIF P-______________ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -173,7 +171,6 @@ El Sr. Alcalde diu que l’Agrupació de municipis no existeix legalment i que n
 
 La Sra. Mercè VALLS i QUEROL, segueix dient que és més una denominació geogràfica. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -207,7 +204,6 @@ S’aprova per unanimitat dels assistents.
 
 1.2.- Atès que el contractista ha elaborat una memòria tècnica valorada corresponent a la descripció i valoració de les obres mínimes necessàries per la connexió en alta de la xarxa municipal de Torà amb la xarxa de la Mancomunitat d’Abastament d’aigua del Solsonès, com a 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -241,7 +237,6 @@ Atès tot l’exposat, es proposa al Ple, l’adopció dels següents ACORDS:
 
 **SEGON.** Sotmetre l’expedient al tràmit d’informació pública per un termini de trenta dies, mitjançant la publicació d’anuncis en el BOP, a l’e-tauler i al tauler d’anuncis de l’Ajuntament, a fi de què qualsevol interessat pugui presentar al·legacions o reclamacions que consideri escaients. En el cas de què no es presentin al·legacions durant aquest termini, l’acord d’aprovació inicial s’elevarà a definitiu. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -269,7 +264,6 @@ S’aprova per unanimitat dels assistents.
 
 **Acord:** Aprovar la proposta d’acord que tot seguit es transcriu, 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -302,7 +296,6 @@ _En virtut d’això, RESOLC_ **_:_**
 
 **_PRIMER._** _Aprovar la sol·licitud de compensació econòmica pel càrrec, el Sr. Magí Coscollola i Andreu, Alcalde de la Corporació, amb un règim de dedicació del 75%._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -338,7 +331,6 @@ Atesa la reforma del llibre segon del Codi Civil de Catalunya, relatiu a la pers
 
 L’apartat segon de disposició addicional segona, estableix que a l’efecte d’acreditar l’existència d’una parella estable es pot aportar l’escriptura pública a la qual fa referència l’art. 234-1 o una 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -360,7 +352,6 @@ Es fa constar que la signatura d'aquesta proposta substitueix l'informe de secre
 
 **QUART.-** El Registre Municipal d’unions estables de parelles continuarà causant efectes per a les parelles que constin inscrites, pel que fa a l’expedició de certificats d’assentaments que hi constin 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -390,7 +381,6 @@ _Campanya que ha de servir, alhora, per posar en valor el_ **_Programa Leader_**
 
 _Sense un medi rural viu, no hi ha desenvolupament sostenible. Els territoris rurals de Catalunya necessiten dinàmiques actives de diversificació que complementin i completin la tasca agrària que_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -410,7 +400,6 @@ _Per tot això, tenim la intenció de_ **_vetllar i reivindicar la integralitat 
 
 - **_CINQUÈ_** _. Demanem un calendari per a l’establiment de la fibra òptica als nostres territoris, que arribi a totes les poblacions, com a element de vertebració dels  mateixos i d’oportunitat bàsica per el seu desenvolupament. Alhora que exigim la resolució d’una_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -438,7 +427,6 @@ _Sr. Carles Luz i Muñoz_
 
 _President de l’Associació d’Iniciatives Rurals de Catalunya C/ Pujada del seminari, s/n 25280_ ‐ _Solsona administracio@arca_ ‐ _<u>dr.cat</u>_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -466,7 +454,6 @@ _Minvar encara més la dotació al programa, tal i com es diu explícitament en 
 
 _Venim d’uns decennis de canvis profunds i estructurals en les economies dels pobles del medi rural, amb una pèrdua de pes constant del sector primari, acompanyat d’una terciarització important en alguns d’ells. Elements que han fet molt més vulnerable i dificultós l’arrelament de les_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -486,7 +473,6 @@ _Volem reivindicar la feina de les emprenedores i emprenedors rurals, microempre
 
 _Molts d’ells continuant l’activitat familiar, altres reemprenent l’activitat agroforestal i activitats tradicionals que revaloritzen els recursos propis i ajuden al manteniment de les persones i el mateix paisatge, actualitzant sistemes ancestrals de maneig territorial i de producció: petits obradors agroalimentaris, gestors forestals i artesans de la fusta, entre molts d’altres.  Activitats que conviuen i es diversifiquen aprofitant els canvis de tendència tecnològiques i socials, generant noves oportunitats d’activitat, tant en el sector primari i sector terciari de qualitat, com en la mateixa indústria i serveis tecnològics (turisme rural, activitats del lleure, nous productes de la_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -512,7 +498,6 @@ _El plantejament excessivament sectorial de la gestió espais protegits versus e
 
 _De la clàssica reivindicació sobre “més infraestructures de comunicació” hem passat a la necessitat i millora de reconnexió transversal, trencant l’estructura radial caduca de les comunicacions, que hauria de permetre la vertebració i redistribució dels centres estratègics. D’altra banda, són bàsics la recuperació i manteniment dels camins rurals, la millora i organització del servei ferroviari existent i cal repensar profundament el model de transport públic dels nostres_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 17 -->
 
@@ -532,7 +517,6 @@ _En els darrers anys s’ha estès com a praxi del nostre govern autonòmic i de
 
 _De tots els fons que s’han mobilitzat, destaquen els que s’han obligat a vincular_ ‐ _se estrictament a una estratègia supramunicipal territorial (comarcal o supracomarcal) elaborada pels propis territoris, i que ajuden a la concertació real d’actors operant com a “_ **_contractes_** ‐ **_programa_** _” de dinamització socioeconòmica local, d’obligada concertació en el plantejament i execució en els nostres territoris rurals, com han sigut el Programa Treball a les 7 comarques del SOC, les polítiques de joventut o serveis socials alguns exemples reeixits. Però l’únic realment plurianual de plantejament i d’obligada concertació público_ ‐ _privada ha sigut el Programa Leader. Programes, els anteriors, que forcen l’entesa entre ens i actors del territori, que plantegen un marc estratègic de desenvolupament territorial i doten els ens responsables de l’aplicació de fons suficients com per poder treballar el Desenvolupament Local Participatiu. Evitant el desavantatge estratègic dels territoris rurals, més magres en musculatura organitzativa tècnica enfocada al Desenvolupament econòmic, davant les convocatòries de pública concurrència generades per diferents departaments de la Generalitat. I que ha comportat històricament una competència, sovint insana,_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 18 -->
 
@@ -562,7 +546,6 @@ _La Llei 24/2013, de 26 de desembre, diu que la seva finalitat bàsica és estab
 
 _També estableix que “el principi de sostenibilitat econòmica i financera del sistema elèctric serà un principi rector de les actuacions de les Administracions Públiques i demés subjectes compresos en l’àmbit d’aplicació d’aquesta Llei”._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 19 -->
 
@@ -584,7 +567,6 @@ _En aquest sistema, hora a hora , les comercialitzadores presenten les seves com
 
 _Tant la Comissió Nacional del Mercat de la Competència  com les organitzacions de consumidors critiquen aquest sistema. Les empreses que exploten centrals nuclears i hidroelèctriques obtenen_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 20 -->
 
@@ -608,7 +590,6 @@ _No podem obviar que les causes de la pobresa energètica també van més enllà
 
 _El passat 19 de gener es va presentar un text de conveni entre la Generalitat i les companyies amb l’objectiu de concertar mesures de suport a unitats familiars en situació de pobresa energètica. Aquest conveni ha esta consensuat entre la Generalitat, les Diputacions, l’AMB, la FMC i l’AMC. És el torn ara de la Generalitat, que haurà de signar amb les companyies aquest compromís que assumeixin el 50 % de les depeses generades per aquest tipus de pobresa, percentatge que segurament és insuficient. L’objectiu és evitar els talls de subministraments i un repartiment del cost entre totes les parts implicades._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 21 -->
 
@@ -634,7 +615,6 @@ _3. Exigir a les companyies elèctriques a què realitzin un pla d’inversions 
 
 _4. Demanar a la Generalitat de Catalunya que continuï aplicant un control i seguiment del que s’exigeix a les companyies en els dos punts anteriors._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 22 -->
 
@@ -674,7 +654,6 @@ S’adjunta la relació de decrets pendents de donar-ne compte al Ple:
 |39/2017|26/04/2017|Delegació al regidor Sr. Joan Closa Viladrich per a la celebració<br>matrimoni civil|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 23 -->
 
@@ -713,7 +692,6 @@ El Sr. Alcalde informa al Ple que el dia 8 de maig de 2017 es reunirà el Tribun
 
 El Sr. Alcalde informa al Ple que es va fer una sol·licitud a la Diputació de Lleida per les obres efectuades, i donaran uns 50.000,00 € en conjunt, que inclou tant el tram de Pinós com el de Torà, i inclourà la despesa que ja efectuada. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 24 -->
 
@@ -755,7 +733,6 @@ El Sr. Roman RAGA i LLEIDA, pregunta a l’equip de govern actual si s’han pla
 
 - Que la Generalitat no ha dit res més, afegeix que va demanar al Sr. Burgueño que mirés en el nomenclàtor de 1860 (que és el més precís i el que es fa servir) si sortia Grumau, Cal Melcior/les Codinetes, l’Hostal del vent i la Petxa, el resultat ha sigut que d’aquestes 4, 3 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 25 -->
 
@@ -795,4 +772,3 @@ Núria CASTELLÀ i GOU
 
 Magí COSCOLLOLA i ANDREU 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597

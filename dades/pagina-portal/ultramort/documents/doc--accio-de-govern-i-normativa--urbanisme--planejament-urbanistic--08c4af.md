@@ -66,9 +66,7 @@ https://www.gencat.cat/dogc
 
 2/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8882 - 24.3.2023 
 
 CVE-DOGC-A-23076076-2023 
 
@@ -94,19 +92,14 @@ normativa_cat.pdf
 
 (23.076.076) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8882 - 24.3.2023 
 
 #### CVE-DOGC-A-23076076-2023 
 
@@ -158,19 +151,14 @@ La superfície màxima ocupada pels albergs fixos no podrà ultrapassar el perce
 
 1 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8882 - 24.3.2023 
 
 CVE-DOGC-A-23076076-2023 
 
@@ -208,9 +196,6 @@ d) Les modificacions de les xarxes o instalꞏlacions de serveis que no suposin 
 
 2 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 

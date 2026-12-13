@@ -68,7 +68,6 @@ Si no es pot contactar amb la persona aspirant per cap dels mitjans esmentats en
 
 En aquest sentit la persona interessada pot sol·licitar a l’Ajuntament la suspensió de la seva situació dins la llista en el moment en què se li faci l’oferta del lloc de treball per alguna de les causes següents degudament justificades: la incapacitat temporal; el part, adopció o acolliment, tant preadoptiu com permanent o simple, paternitat i naixement de fills/es prematurs/es o que per qualsevol altra causa hagin de romandre hospitalitzats/des a continuació del part, sempre que concorrin els requisits que donen dret a gaudir del permís corresponent; defunció de familiars fins a segon grau de consanguinitat o afinitat, amb una limitació temporal de fins a quatre dies; compliment d’un deure inexcusable de caràcter públic, pel temps que sigui indispensable per donar 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 3 -->
 
@@ -112,7 +111,6 @@ En el cas que la persona interessada al·legui alguna de les causes esmentades n
 
 Per ser admeses i prendre part en la convocatòria, les persones aspirants han de reunir, a la data d’acabament del termini de presentació de sol·licituds, els següents requisits: 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 4 -->
 
@@ -140,7 +138,6 @@ Les persones estrangeres referides en els apartats anteriors, i les persones est
 
 - <mark>N</mark> o haver estat separat/da mitjançant expedient disciplinari del servei de qualsevol de les administracions públiques o dels òrgans constitucionals o estatutaris de les comunitats autònomes, ni estar inhabilitat/da absolutament o especialment per a l’ocupació de càrrecs públics per resolució judicial o per a exercir funcions similars a les que es desenvolupaven. En el cas de ser persona nacional d’un altre estat, no trobar-se inhabilitada o en situació equivalent ni haver estat sotmesa a sanció 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 5 -->
 
@@ -168,7 +165,6 @@ Aquests coneixements de llengua catalana també es podran acreditar quan les per
 
    - <mark>D</mark> iploma de nivell intermedi o superior d’espanyol que estableix el Reial decret 1137/2002, de 31 d’octubre, o equivalent, o certificació acadèmica que acrediti haver superat totes les proves adreçades a la seva obtenció. 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 6 -->
 
@@ -200,7 +196,6 @@ En tots els  casos, la documentació que s’ha d’adjuntar amb la sol·licitud
 
 - <mark>C</mark> òpia simple del DNI o NIE en vigor. 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 7 -->
 
@@ -236,7 +231,6 @@ A tal fi hauran d’aportar el corresponent dictamen dels equips multiprofession
 
 La presentació de la sol·licitud implicarà la declaració responsable que la documentació presentada es correspon exactament amb la documentació original. L’Ens podrà requerir en qualsevol moment a la persona interessada que aporti la documentació original acreditativa. 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 8 -->
 
@@ -272,7 +266,6 @@ En l’esmentada resolució s’han d’indicar els llocs en què es troben expo
 
 Es publicaran el nom i cognoms de les persones aspirants admeses i excloses i els dígits del DNI que ocupin les posicions quarta, cinquena, sisena i setena. Si fos un NIE es publicaran els dígits que en el format ocupin les posicions quarta, cinquena, sisena i setena, evitant el primer caràcter alfabètic. Els caràcters alfabètics, i aquells numèrics no seleccionats per a la seva publicació es substituiran per un asterisc per cada posició (*). Aquesta publicació substitueix la notificació individual a les persones interessades, d’acord amb l’art. 45 de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques. 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 9 -->
 
@@ -308,7 +301,6 @@ La composició de la Comissió de valoració s’ha d’ajustar al principi d’
 
 La Comissió de valoració no pot constituir-se ni actuar sense l’assistència com a mínim de la meitat dels seus membres, bé siguin titulars, bé suplents, i sempre és necessària la presència de la presidència i de la secretaria. Les decisions s’han d’adoptar per majoria de vots dels membres presents i, en cas d’empat, ha de resoldre el vot de qui actuï com a president/a. Tots els membres actuen amb veu i vot, tret del/de la secretari/ària, l’actuació del qual/de la qual és de fedatari/a. No obstant això, tindrà veu 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 10 -->
 
@@ -340,7 +332,6 @@ El sistema de selecció serà per concurs de valoració de mèrits.
 
 Durant la realització de l’entrevista, les persones aspirants no podran fer ús de telèfons mòbils ni altres mitjans de comunicació amb tercers ni amb l’exterior, ni podran sortir del recinte on es duguin a terme. L’incompliment d’aquestes normes o bé les actituds de 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 11 -->
 
@@ -372,7 +363,6 @@ Serveis prestats en el sector privat desenvolupant tasques d’agent cívic en i
 
 El treball desenvolupat s’ha d’acreditar mitjançant certificat de serveis, en el cas dels apartats 1 i 2 anteriors, i contractes i vida laboral, conjuntament pels de l’apartat 3 anterior. La manca d’acreditació documental suficient privarà a la persona aspirant del dret a la valoració del mèrit al·legat. 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 12 -->
 
@@ -406,7 +396,6 @@ En el cas que no consti la durada del curs, es considerarà de 9 hores.
 
 NIVELL C1 CATALÀ 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 13 -->
 
@@ -434,7 +423,6 @@ En aquest sentit, a més dels originals o còpies compulsades o autèntiques de 
 
 1r. Les persones aspirants que no tinguin la nacionalitat espanyola han d’acreditar la concurrència dels requisits establerts en l’article 57 del Reial decret legislatiu 5/2015, de 30 d’octubre, pel que s’aprova el text refós de la Llei de l’Estatut bàsic de l’empleat públic mitjançant l’aportació de documentació suficient expedida per les autoritats competents. 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 14 -->
 
@@ -460,7 +448,6 @@ _“El senyor/La senyora (nom i cognoms), amb domicili a (població, carrer, nú
 
 Les persones aspirants que dintre del termini indicat no presentin la documentació, o si de la documentació presentada es dedueix que no és correcta, seran excloses de la Borsa de treball, sens perjudici de la responsabilitat en què hagin pogut incórrer en el 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 15 -->
 
@@ -494,7 +481,6 @@ Les persones contractades hauran de superar un període de prova d’un mes.
 
 El període de prova es realitzarà sota la supervisió del/de la cap de la unitat administrativa o superior jeràrquic on sigui destinat el personal laboral en els termes establerts en la normativa. 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 16 -->
 
@@ -538,7 +524,6 @@ Primera **.** En tot allò no previst en aquestes bases s’ha d’aplicar la no
 
 Si es vol impugnar la resolució d’aprovació d’aquestes bases, així com, la resta de resolucions de l’alcaldia/presidència, procedeix interposar una demanda davant el Jutjat Social competent en el termini de dos mesos, a comptar de l’endemà de la data de la seva publicació. 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 17 -->
 
@@ -550,7 +535,6 @@ Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 
 
 **(Baix Camp)** Contra els actes i resolucions de la Comissió de valoració, en tant que es tracta d’òrgans col·legiats dependents de l’alcaldia/presidència de la corporació els actes dels quals no exhaureixen la via administrativa, es pot interposar recurs d’alçada davant l'alcaldia/presidència en el termini i amb els efectes que estableixen els articles 121 i 122 de la Llei 39/2015, d’1 d’octubre. 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 18 -->
 
@@ -594,7 +578,6 @@ DADES A EFECTES DE NOTIFICACIONS EN PAPER*:
 |PROVÍNCIA:|MUNICIPI:|CODI POSTAL:|
 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 19 -->
 
@@ -629,7 +612,6 @@ Any convocatòria: ...
 
 Que m’admeteu a la convocatòria dalt indicada i DECLARO que són certes les dades que s’hi consignen i que reuneixo totes i cadascuna de les condicions exigides en les corresponents bases específiques. 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 20 -->
 
@@ -670,7 +652,6 @@ No dono el consentiment per tal que l’Ens consulti les meves dades
 |**Finalitat**|Les dades seran tractades amb la finalitat de gestionar els processos<br>deselecció i provisió del personal de l’Ens|
 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 21 -->
 
@@ -681,7 +662,6 @@ Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 
 |**Informació**<br>**addicional**|Si voleu consultar la informació complerta sobre protecció de dades<br>podeu accedir-hi des delcatàleg de serveis|
 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 22 -->
 
@@ -692,7 +672,6 @@ Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 
 |**Quina és la**<br>**legitimació**<br>**per al**<br>**tractament**<br>**de les**<br>**vostres**<br>**dades?**|Contracte o mesures precontractuals<br>Obligació legal<br>*RGPD: 6.1.c) Tractament necessari per complir una obligació legal<br>*RGPD: 6.1.b) Tractament necessari per l’execució d’un contracte<br>*Reial decret legislatiu 5/2015, de 30 d'octubre, pel qual s'aprova la llei<br>de l'Estatut Bàsic de l'Empleat Públic<br>*Reial decret legislatiu 2/2015, de 23 d'octubre, pel qual s'aprova el<br>text refós de la llei de l’Estatut dels Treballadors<br>La manca d’aportació de les referides dades tindrà els efectes de no<br>poder gestionar la vostra sol·licitud.<br>Aquest Ajuntament podrà verificar l’exactitud de les dades declarades<br>per la persona interessada en virtut de la potestat de verificació<br>atribuïda per la DA vuitena de la LOPDGDD.|
 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 23 -->
 
@@ -709,7 +688,6 @@ Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 
 |**Quins són**<br>**els vostres**<br>**drets?**<br>|Qualsevol persona té dret a obtenir confirmació sobre si l’Ajuntament<br>de ... està tractant dades personals que li concerneixen, o no.<br>Les persones interessades tenen dret a accedir a les seves dades<br>personals, així com, a sol·licitar la rectificació de les dades inexactes<br>o, si escau, sol·licitar-ne la supressió si correspon, entre altres motius,<br>quan les dades ja no siguin necessàries per a les finalitats per a les<br>quals es van recollir.<br>En determinades circumstàncies previstes a l’art. 18 RGPD, els<br>interessats poden sol·licitar la limitació del tractament de les seves<br>dades. En aquest cas, únicament es conservaran per exercir o<br>defensar reclamacions.<br>D’acord amb l’article 28 de la llei 39/2015 i l’article 21 del RGPD, la<br>persona interessada pot oposar-se, en qualsevol moment, a que<br>l’Ajuntament tracti les seves dades o a que consulti o reculli els<br>documents que ja es trobin en poder de l’Ajuntament o hagin sigut<br>elaborats per qualsevol administració pública. Els motius pels quals es<br>pot oposar són els  relacionats amb la seva situació particular quan el<br>tractament es realitzi per l'acompliment d'una missió realitzada en<br>interèspúblic o en l'exercici depoderspúblicsper l’Ajuntament.|
 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 24 -->
 
@@ -720,7 +698,6 @@ Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 
 |**Termini de**<br>**conservació**<br>**de les dades**|Pel que fa als terminis de conservació s’aplicaran  els que es<br>corresponen a les taules  d’avaluació documental  del Departament de<br>Cultura de la Generalitat de Catalunya, entre d’altres:<br>**Codi TAAD 016**Expedients de convocatòries de selecció de personal:<br>per a l’Administració de la Generalitat de Catalunya, conservació<br>permanent de les actes i els acords del tribunal qualificador, llistats<br>provisionals i definitius d’admesos i model de proves. Destrucció total<br>de les instàncies i les proves un cop sigui ferma la resolució de la<br>convocatòria i el nomenament del personal. Per a l’Administració local,<br>conservació permanent de l’acta definitiva del tribunal qualificador i<br>destrucció total de la resta de documentació un cop sigui ferma la<br>resolució de la convocatòria i el nomenament del personal sempre que<br>consti en els corresponents llibres de decrets o de la Junta de Govern<br>Local.<br>**Codi TAAD 082**Expedients de selecció directa de personal al servei<br>de l’Administració pública: Conservació permanent de tot el conjunt de<br>documents del procés de selecció del personal contractat.<br>**Codi TAAD 083**Expedient de provisió de llocs de treball: conservació<br>permanent. <br>**Codi TAAD 084**Expedient de selecció de personal per a programes<br>ocupacionals: conservació permanent i destrucció de les proves i<br>instàncies presentades en el procés de selecció.<br>**Codi TAAD 137**Sol·licituds de treball: destrucció total en el termini de<br>dos anys.|
 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 25 -->
 
@@ -740,5 +717,4 @@ Laura López Llopis
 
 Secretària interventora 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 

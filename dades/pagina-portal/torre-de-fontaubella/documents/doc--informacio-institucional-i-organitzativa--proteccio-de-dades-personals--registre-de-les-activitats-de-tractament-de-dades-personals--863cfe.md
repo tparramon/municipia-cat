@@ -114,9 +114,7 @@ Registre d’Activitats de Tractament
 |**31. PLANEJAMENT URBANÍSTIC I PROJECTES D’URBANITZACIÓ ..........................................................73**|
 
 
-Model Versió : 29 
 
-Página **2** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -138,9 +136,7 @@ Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de
 |**43. TAULETES AMB SIGNATURA BIOMÈTRICA...............................................................**|**..............................97**|
 
 
-Model Versió : 29 
 
-Página **3** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en 
 
@@ -148,7 +144,6 @@ data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 
 
 <!-- pàgina 6 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
 Ajuntament de la Torre de Registre d’Activitats de Tractament Fontaubella 
 
@@ -162,9 +157,7 @@ Ajuntament de la Torre de Fontaubella Adreça: Carrer Major, 1    C.P.: 43774 A/
 
 Protecció de Dades i Transparència Àrea de Concertació i Assistència Municipal Diputació de Tarragona C/ Pere Martell, núm. 2 43001 Tarragona A/e:    protecciodades.municipis@dipta.cat Telèfon: 977-29-66-99 
 
-Model Versió : 29 
 
-Página **4** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -174,7 +167,6 @@ Edició: 1 Versió: 29
 
 Data: 03/04/2025 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -232,7 +224,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Model Versió : 29 
 
 
 <!-- Start of picture text -->
@@ -242,9 +233,7 @@ Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de
 
 <!-- pàgina 8 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -262,17 +251,13 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **6** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 9 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -336,17 +321,13 @@ Enllaç a la informació:
 
 <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio-documental/cnaatd/</u> 
 
-Model Versió : 29 
 
-Página **7** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 10 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -354,15 +335,12 @@ Registre d’Activitats de Tractament
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **8** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 11 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
 Ajuntament de la Torre de Registre d’Activitats de Tractament Fontaubella 
 
@@ -418,9 +396,7 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Es conservaran durant el temps necessari per complir amb la finalitat per a la qual es van demanar i per determinar les possibles responsabilitats que es puguin derivar d'aquesta 
 
-Model Versió : 29 
 
-Página **9** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -436,9 +412,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **10** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -448,7 +422,6 @@ Edició: 1 Versió: 29
 
 Registre d’Activitats de Tractament Data: 03/04/2025 
 
-Ajuntament de la Torre de Fontaubella 
 
 #### **<mark>4. CÀRRECS PÚBLICS (NOMENAMENTS, REGISTRE D’INTERESSOS,...)</mark>** 
 
@@ -520,17 +493,13 @@ Dades tractades:
 
 - Dades bancàries 
 
-Model Versió : 29 
 
-Página **11** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 14 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -574,17 +543,13 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **12** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 15 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -642,9 +607,7 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 29 
 
-Página **13** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -670,17 +633,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **14** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 17 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -740,7 +699,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. Registre de convenis. 
 
-Model Versió : 29 
 
 
 <!-- Start of picture text -->
@@ -754,7 +712,6 @@ Edició: 1 Versió: 29
 
 Data: 03/04/2025 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -776,9 +733,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **16** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -842,17 +797,13 @@ Dades tractades:
 
 Jutjats 
 
-Model Versió : 29 
 
-Página **17** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 20 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -884,17 +835,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **18** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 21 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -956,17 +903,13 @@ Gestió del patrimoni de l'Ajuntament (béns patrimonials i de domini públic): 
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 29 
 
-Página **19** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 22 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -1040,9 +983,7 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 - permanent. 
 
-Model Versió : 29 
 
-Página **20** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -1052,7 +993,6 @@ Edició: 1 Versió: 29
 
 Data: 03/04/2025 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -1070,15 +1010,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **21** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 24 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
 Ajuntament de la Torre de Registre d’Activitats de Tractament Fontaubella 
 
@@ -1136,17 +1073,13 @@ i) Quantes altres dades puguin ser necessaris per a l'elaboració del Cens Elect
 
 Institut Nacional d'Estadística. 
 
-Model Versió : 29 
 
-Página **22** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 25 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -1180,15 +1113,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **23** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 26 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
 Ajuntament de la Torre de Registre d’Activitats de Tractament Fontaubella 
 
@@ -1246,7 +1176,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 29 
 
 
 <!-- Start of picture text -->
@@ -1256,9 +1185,7 @@ Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de
 
 <!-- pàgina 27 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -1280,17 +1207,13 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **25** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 28 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -1356,9 +1279,7 @@ Dades tractades:
 
 #### **Categories de persones destinatàries** 
 
-Model Versió : 29 
 
-Página **26** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -1368,7 +1289,6 @@ Edició: 1 Versió: 29
 
 Registre d’Activitats de Tractament Data: 03/04/2025 
 
-Ajuntament de la Torre de Fontaubella 
 
 Sindicatura de comptes. Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. Registre de contractes. Perfil del contractant. Plataforma de contractació. 
 
@@ -1400,17 +1320,13 @@ Termini: deu anys per a tota la documentació aportada pel licitador que resulti
 
 ● **Codi TAAD 638** Operacions de crèdit per a inversions. **Resolució:** Destrucció total en el termini de sis anys des de la data de remissió del Compte General de l’exercici de cancel·lació del crèdit a la Sindicatura de Comptes 
 
-Model Versió : 29 
 
-Página **27** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 30 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -1422,17 +1338,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **28** de **98** 
 
 data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 31 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -1486,15 +1398,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l’article 6 del R
 
 No es preveuen 
 
-Model Versió : 29 
 
-Página **29** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 32 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
 Ajuntament de la Torre de Registre d’Activitats de Tractament Fontaubella 
 
@@ -1510,15 +1419,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **30** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 33 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
 Ajuntament de la Torre de Registre d’Activitats de Tractament Fontaubella 
 
@@ -1574,9 +1480,7 @@ Dades tractades:
 
 No es comunicaran les dades, tret que hi hagi una obligació legal. 
 
-Model Versió : 29 
 
-Página **31** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -1606,17 +1510,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **32** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 35 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -1680,9 +1580,7 @@ Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de
 
 <!-- pàgina 36 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -1696,9 +1594,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **34** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -1758,9 +1654,7 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
-Model Versió : 29 
 
-Página **35** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -1770,7 +1664,6 @@ Edició: 1 Versió: 29
 
 Data: 03/04/2025 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -1804,9 +1697,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **36** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -1872,9 +1763,7 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 29 
 
-Página **37** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -1884,7 +1773,6 @@ Edició: 1 Versió: 29
 
 Data: 03/04/2025 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -1916,9 +1804,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **38** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -1990,17 +1876,13 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 29 
 
-Página **39** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 42 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -2054,9 +1936,7 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **40** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -2066,7 +1946,6 @@ Edició: 1 Versió: 29
 
 Data: 03/04/2025 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -2126,17 +2005,13 @@ Dades tractades:
 
 #### **Categories especials de dades** : No 
 
-Model Versió : 29 
 
-Página **41** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 44 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -2164,9 +2039,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **42** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -2236,17 +2109,13 @@ Gestió dels processos de selecció  i provisió del personal de l'Ajuntament Us
 
 -Circumstància aplicable: RGPD: 9.2.b) Tractament necessari per complir obligacions i per exercir els drets específics del responsable del tractament o l’interessat, en l’àmbit del dret laboral i de la seguretat i la protecció social 
 
-Model Versió : 29 
 
-Página **43** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 46 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -2284,9 +2153,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **44** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -2346,15 +2213,12 @@ Dades tractades:
 
 - Telèfon 
 
-Model Versió : 29 
 
-Página **45** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 48 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
 Ajuntament de la Torre de Registre d’Activitats de Tractament Fontaubella 
 
@@ -2422,17 +2286,13 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 En la tramitació d’expedients  per assetjament, No es cedeixen dades a tercers. Accés restringit de les dades a les persones que gestionen la prevenció i tractament de 
 
-Model Versió : 29 
 
-Página **46** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 49 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -2468,9 +2328,7 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Termini: 10 anys des de la data de jubilació o defunció del treballador o treballadora 
 
-Model Versió : 29 
 
-Página **47** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -2514,17 +2372,13 @@ Ajuntament de la Torre de Registre d’Activitats de Tractament Fontaubella
 
 **Codi TAAD 801: Expedients d’inspecció de treball** . Avaluació: Disposició: eliminació total. Termini: deu anys. 
 
-Página **48** de **98** 
 
-Model Versió : 29 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 51 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -2550,9 +2404,7 @@ Registre d’Activitats de Tractament
 
 **Codi TAAD 1006: Negociació col·lectiva de les condicions de treball dels empleats públics.** Avaluació: Disposició: conservació permanent de les actes i eliminació total de la resta de documentació. Termini: quatre anys des de la signatura de l’acta 
 
-Model Versió : 29 
 
-Página **49** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -2562,7 +2414,6 @@ Edició: 1 Versió: 29
 
 Data: 03/04/2025 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -2582,15 +2433,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **50** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 53 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
 Ajuntament de la Torre de Registre d’Activitats de Tractament Fontaubella 
 
@@ -2656,17 +2504,13 @@ Sindicatura de comptes; Base Nacional de Subvencions; Registre de Subvencions de
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 29 
 
-Página **51** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 54 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -2696,9 +2540,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **52** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -2708,7 +2550,6 @@ Edició: 1 Versió: 29
 
 Data: 03/04/2025 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -2760,9 +2601,7 @@ Tramitació, modificació i gestió del pressupost. Realitzar el registre d'oper
 
 Sindicatura de Comptes de la Generalitat de Catalunya, Tribunal de Comptes, Ministeri d’Hisenda, Entitats  bancàries. 
 
-Model Versió : 29 
 
-Página **53** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -2770,7 +2609,6 @@ Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de
 
 Registre d’Activitats de Tractament Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
@@ -2804,9 +2642,7 @@ Pel que fa als terminis de conservació s’aplicaran els que es corresponen a l
 
 **Codi TAAD 586: Resums comptables.** Resolució: Destrucció total un cop l’Ajuntament hagi aprovat el compte general. 
 
-Model Versió : 29 
 
-Página **54** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -2816,7 +2652,6 @@ Edició: 1 Versió: 29
 
 Data: 03/04/2025 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -2848,9 +2683,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **55** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -2918,17 +2751,13 @@ Usos també amb fins històrics, estadístics i científics.
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 29 
 
-Página **56** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 59 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -2964,9 +2793,7 @@ Pel que fa als terminis de conservació s’aplicaran els que es corresponen a l
 
 **Codi TAAD 584: Fraccionament i/o ajornaments de deutes tributaris.** Avaluació: Disposició: eliminació total. Termini: 6 anys, comptats des de la data de remissió a la Sindicatura de Comptes o òrgans de control extern 
 
-Model Versió : 29 
 
-Página **57** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -2974,7 +2801,6 @@ Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de
 
 Registre d’Activitats de Tractament Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 **Codi TAAD 600: Expedients de liquidació de l’impost sobre l’increment del valor dels terrenys urbans.** Avaluació: Disposició: eliminació total. Termini: sis anys, comptats des de la remissió dels comptes anuals a la Sindicatura de Comptes o òrgans de control extern. 
 
@@ -3004,9 +2830,7 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Página **58** de **98** 
 
-Model Versió : 29 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -3074,17 +2898,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 29 
 
-Página **59** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 62 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -3100,9 +2920,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **60** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -3112,7 +2930,6 @@ Edició: 1 Versió: 29
 
 Data: 03/04/2025 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -3172,17 +2989,13 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Model Versió : 29 
 
-Página **61** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 64 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -3206,9 +3019,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **62** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -3218,7 +3029,6 @@ Edició: 1 Versió: 29
 
 Data: 03/04/2025 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -3274,17 +3084,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 29 
 
-Página **63** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 66 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -3304,9 +3110,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **64** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -3314,7 +3118,6 @@ Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de
 
 Registre d’Activitats de Tractament Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 #### **<mark>27. REGISTRE D’ANIMALS</mark>** 
 
@@ -3368,17 +3171,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 29 
 
-Página **65** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 68 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -3394,15 +3193,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **66** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 69 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
 Ajuntament de la Torre de Registre d’Activitats de Tractament Fontaubella 
 
@@ -3466,7 +3262,6 @@ Usos també amb fins històrics, estadístics i científics
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 29 
 
 
 <!-- Start of picture text -->
@@ -3476,7 +3271,6 @@ Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de
 
 <!-- pàgina 70 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
 Ajuntament de la Torre de Registre d’Activitats de Tractament Fontaubella 
 
@@ -3494,17 +3288,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **68** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 71 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -3566,9 +3356,7 @@ No es preveuen
 
 Es conservaran durant el temps necessari per complir amb la finalitat per a la qual es van demanar i per determinar les possibles responsabilitats que es puguin derivar d'aquesta finalitat i del tractament de les dades. És aplicable el que disposa la normativa d'arxius i documentació 
 
-Model Versió : 29 
 
-Página **69** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -3582,15 +3370,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **70** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 73 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
 Ajuntament de la Torre de Registre d’Activitats de Tractament Fontaubella 
 
@@ -3648,7 +3433,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 29 
 
 
 <!-- Start of picture text -->
@@ -3658,9 +3442,7 @@ Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de
 
 <!-- pàgina 74 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -3694,17 +3476,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **72** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 75 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -3762,15 +3540,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 29 
 
-Página **73** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 76 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
 Ajuntament de la Torre de Registre d’Activitats de Tractament Fontaubella 
 
@@ -3810,17 +3585,13 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **74** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 77 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -3878,17 +3649,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 29 
 
-Página **75** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 78 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -3908,9 +3675,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **76** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -3970,9 +3735,7 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 29 
 
-Página **77** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -3982,7 +3745,6 @@ Edició: 1 Versió: 29
 
 Data: 03/04/2025 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -4012,15 +3774,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **78** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 81 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
 Ajuntament de la Torre de Registre d’Activitats de Tractament Fontaubella 
 
@@ -4078,17 +3837,13 @@ Departament de Territori i Sostenibilitat.
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
-Model Versió : 29 
 
-Página **79** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 82 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -4134,17 +3889,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **80** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 83 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -4206,17 +3957,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 29 
 
-Página **81** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 84 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -4256,15 +4003,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **82** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 85 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
 Ajuntament de la Torre de Registre d’Activitats de Tractament Fontaubella 
 
@@ -4330,17 +4074,13 @@ Usos també amb fins històrics, estadístics i científics
 
 #### **Categories de persones destinatàries** 
 
-Model Versió : 29 
 
-Página **83** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 86 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -4392,15 +4132,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **84** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 87 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
 Ajuntament de la Torre de Registre d’Activitats de Tractament Fontaubella 
 
@@ -4468,17 +4205,13 @@ Departament de Benestar Social i Família de la Generalitat de Catalunya, quan p
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
-Model Versió : 29 
 
-Página **85** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 88 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -4502,9 +4235,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **86** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -4574,17 +4305,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 29 
 
-Página **87** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 90 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -4636,9 +4363,7 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **88** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -4708,17 +4433,13 @@ Salut
 
 Circumstància aplicable: RGPD 9.2.g) tractament necessari per raons d’interès públic 
 
-Model Versió : 29 
 
-Página **89** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 92 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -4744,9 +4465,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **90** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -4812,17 +4531,13 @@ Publicació de les dades.
 
 En el supòsit de publicacions a xarxes socials es realitza cessió de les dades publicades als titulars de les esmentades xarxes. 
 
-Model Versió : 29 
 
-Página **91** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 94 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -4844,9 +4559,7 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **92** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -4902,17 +4615,13 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 #### **Transferències internacionals** No es preveuen 
 
-Model Versió : 29 
 
-Página **93** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 96 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -4930,15 +4639,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **94** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
 <!-- pàgina 97 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
 Ajuntament de la Torre de Registre d’Activitats de Tractament Fontaubella 
 
@@ -4994,9 +4700,7 @@ Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de
 
 <!-- pàgina 98 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -5010,9 +4714,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **96** de **98** 
 
 data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 
@@ -5066,7 +4768,6 @@ Les dades no es comuniquen a tercers excepte a l'autoritat administrativa o judi
 
 Les dades es conserven en la UE. 
 
-Model Versió : 29 
 
 
 <!-- Start of picture text -->
@@ -5076,9 +4777,7 @@ Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de
 
 <!-- pàgina 100 -->
 
-Data: Edició: 1 03/04/2025 Versió: 29 
 
-Ajuntament de la Torre de Fontaubella 
 
 Registre d’Activitats de Tractament 
 
@@ -5096,9 +4795,7 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'Avaluació d’Impacte en Protecció de Dades del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 29 
 
-Página **98** de **98** 
 
 Transcripció del decret número 2025-0000054 de l'ens Ajuntament de la Torre de Fontaubella signat per: ALBERT SABATÉ RULL - DNI *** (TCAT) en data: 19/05/2025 `SIGNAT ELECTRÒNICAMENT PER: e-TAULER el dia 19/05/2025 a les 12:02:52`
 

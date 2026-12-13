@@ -266,7 +266,6 @@ _L’article 22 de la LGEP estableix que les entitats locals que no hagin assoli
 
 El Ple de l’Ajuntament se’n dona per assabentat i conforme. 
 
-C/ Prat de la Riba 3 – 25268 Vallbona de les Monges Telèfon 973 33 02 60 <u>ajuntament@vallbonadelesmonges.cat</u>
 
 <!-- pàgina 6 -->
 
@@ -334,7 +333,6 @@ La liquidació de l'entitat local en termes consolidats, és la següent:
 
 ## **2.4.2. Càlcul de la capacitat o necessitat de finançament derivada de la liquidació del pressupost.** 
 
-C/ Prat de la Riba 3 – 25268 Vallbona de les Monges Telèfon 973 33 02 60 <u>ajuntament@vallbonadelesmonges.cat</u>
 
 <!-- pàgina 7 -->
 
@@ -376,7 +374,6 @@ A fi de determinar si l'entitat local, en termes consolidats, compleix amb la Re
 
 ## **Conclusió** 
 
-C/ Prat de la Riba 3 – 25268 Vallbona de les Monges Telèfon 973 33 02 60 <u>ajuntament@vallbonadelesmonges.cat</u>
 
 <!-- pàgina 8 -->
 
@@ -419,7 +416,6 @@ La liquidació del Pressupost de l’Ajuntament per l’exercici 2024 compleix a
 |+ canvis normatius que suposen increments permanents de<br>larecaptació (3)|0,00||
 
 
-C/ Prat de la Riba 3 – 25268 Vallbona de les Monges Telèfon 973 33 02 60 <u>ajuntament@vallbonadelesmonges.cat</u>
 
 <!-- pàgina 9 -->
 
@@ -465,7 +461,6 @@ El PMP anual és de 10,05 dies.
 
 4. L’article 23 de la LOEPSF disposa que els plans econòmic-financers elaborats per les corporacions locals hauran d'estar aprovats pel Ple de la Corporació. Aquests plans han de ser 
 
-C/ Prat de la Riba 3 – 25268 Vallbona de les Monges Telèfon 973 33 02 60 <u>ajuntament@vallbonadelesmonges.cat</u>
 
 <!-- pàgina 10 -->
 
@@ -507,7 +502,6 @@ EXERCICI DEL 2024
 
 _D’acord amb els articles 218.1 del Reial decret legislatiu 2/2004, de 5 de març, amb el que s’aprova el text refós de la Llei reguladora de les hisendes locals (TRLRHL) i 15.6 del Reial decret 424/2017, de 28 d’abril,_ _<u>pel que s’aprova el règim jurídic del control intern a les entitats del sector públic local</u>_ 
 
-C/ Prat de la Riba 3 – 25268 Vallbona de les Monges Telèfon 973 33 02 60 <u>ajuntament@vallbonadelesmonges.cat</u>
 
 <!-- pàgina 11 -->
 
@@ -605,7 +599,6 @@ _En l’exercici de la indicada funció interventora prèvia de tot acte, docume
 
 _Com entitat en règim de control financer simplificat, no és obligatori efectuar l’auditoria de comptes, d’acord amb el RD 424/2017._ 
 
-C/ Prat de la Riba 3 – 25268 Vallbona de les Monges Telèfon 973 33 02 60 <u>ajuntament@vallbonadelesmonges.cat</u>
 
 <!-- pàgina 13 -->
 
@@ -701,7 +694,6 @@ _detall:_
 |**_DESPESES TOTALS_**|**_732.715_**|**_729.015_**|**_728.154_**|
 
 
-C/ Prat de la Riba 3 – 25268 Vallbona de les Monges Telèfon 973 33 02 60 <u>ajuntament@vallbonadelesmonges.cat</u>
 
 <!-- pàgina 15 -->
 
@@ -786,7 +778,6 @@ Queden exclosos de la delegació acordada els serveis de recollida dels residus 
 
 SEGON.- La delegació de la competència té caràcter indefinit des de la seva acceptació per part del Consell comarcal de l’Urgell. 
 
-C/ Prat de la Riba 3 – 25268 Vallbona de les Monges Telèfon 973 33 02 60 <u>ajuntament@vallbonadelesmonges.cat</u>
 
 <!-- pàgina 17 -->
 
@@ -818,7 +809,6 @@ _Per la seva banda, l’article 51 del Decret legislatiu 1/2009 de 21 de juliol 
 
 _El  Decret legislatiu 4/2003, de 4 de novembre que aprova el text refós de la llei comarcal de Catalunya, disposa en el seu article 25 que correspon a la comarca l’exercici de les competències que li deleguin o li encarreguin de gestionar l’Administració de la Generalitat, la diputació corresponent, els municipis, les mancomunitats.... Aquestes delegacions o encàrrecs han d’anar acompanyats  de la transferència dels recursos necessaris per a exercir-los._ 
 
-C/ Prat de la Riba 3 – 25268 Vallbona de les Monges Telèfon 973 33 02 60 <u>ajuntament@vallbonadelesmonges.cat</u>
 
 <!-- pàgina 18 -->
 
@@ -860,7 +850,6 @@ _- La neteja i el manteniment dels diferents tipus d’elements de recollida ins
 
 _La direcció, supervisió i coordinació de tots els serveis relacionats amb anterioritat, així com la tramitació administrativa, subvencional i comptable que la prestació d’aquests serveis generin._ 
 
-C/ Prat de la Riba 3 – 25268 Vallbona de les Monges Telèfon 973 33 02 60 <u>ajuntament@vallbonadelesmonges.cat</u>
 
 <!-- pàgina 19 -->
 
@@ -910,7 +899,6 @@ _- Si la notificació de la liquidació s’efectua entre els dies 1 i 15 de cad
 
 _- Si la notificació de la liquidació s’efectua entre els dies 16 i últim de cada mes, des de la data de recepció de la liquidació fins al dia 5 del segon mes posterior o, si aquest no és hàbil, fins a l’immediat hàbil següent._ 
 
-C/ Prat de la Riba 3 – 25268 Vallbona de les Monges Telèfon 973 33 02 60 <u>ajuntament@vallbonadelesmonges.cat</u>
 
 <!-- pàgina 20 -->
 
@@ -954,7 +942,6 @@ _SETÈ.Modificacions del conveni_
 
 _Les modificacions del conveni requereixen la seva aprovació pels òrgans competents de les dues entitats signants i, un cop aprovades, s’adjuntaran com annex del conveni i formaran part integrant del mateix._ 
 
-C/ Prat de la Riba 3 – 25268 Vallbona de les Monges Telèfon 973 33 02 60 <u>ajuntament@vallbonadelesmonges.cat</u>
 
 <!-- pàgina 21 -->
 
@@ -990,7 +977,6 @@ _Les dades personals es conservaran durant el temps necessari per complir amb la
 
 _No es preveuen transferències internacionals de dades fora de l'Espai Econòmic Europeu (EEE)._ 
 
-C/ Prat de la Riba 3 – 25268 Vallbona de les Monges Telèfon 973 33 02 60 <u>ajuntament@vallbonadelesmonges.cat</u>
 
 <!-- pàgina 22 -->
 
@@ -1028,7 +1014,6 @@ Primer.- Sol·licitar la inclusió de les actuacions següents a la convocatòri
 |||471,067,52€|430.716,16 €|
 
 
-C/ Prat de la Riba 3 – 25268 Vallbona de les Monges Telèfon 973 33 02 60 <u>ajuntament@vallbonadelesmonges.cat</u>
 
 <!-- pàgina 23 -->
 
@@ -1060,7 +1045,6 @@ Aquest desequilibri territorial s'agreuja amb la problemàtica de la gestió de 
 
 4. És un sistema malbaratador de recursos i matèries primeres, amb poca capacitat per generar llocs de treball. La recollida selectiva, vinculada a una forta indústria del reciclatge i 
 
-C/ Prat de la Riba 3 – 25268 Vallbona de les Monges Telèfon 973 33 02 60 <u>ajuntament@vallbonadelesmonges.cat</u>
 
 <!-- pàgina 24 -->
 
@@ -1092,7 +1076,6 @@ Per tot això i perquè la incineració de residus contravé el nostre model de 
 
 Sotmès l’assumpte a votació, el Ple de l’Ajuntament per majoria absoluta, per **UNANIMITAT** dels membres presents, aprova la proposta en tots els seus termes 
 
-C/ Prat de la Riba 3 – 25268 Vallbona de les Monges Telèfon 973 33 02 60 <u>ajuntament@vallbonadelesmonges.cat</u>
 
 <!-- pàgina 25 -->
 
@@ -1112,4 +1095,3 @@ I essent les catorze hores i quaranta minuts i no havent-hi més assumptes per t
 
 L’Alcalde La Secretària Eduard Montseny Masip Sílvia Solanas Cabestany EDUARD Signat digitalment Silvia Solanas Signat MONTSENY per EDUARD MONTSENY MASIP Cabestany - digitalment per Silvia Solanas MASIP - DNI - DNI 40853169V DNI Cabestany - DNI 40853169V (SIG) Data: 2025.04.02 43713013H 43713013H (SIG) Data: 2025.04.02 (SIG) 08:36:14 +02'00' (SIG) 08:34:26 +02'00' 
 
-C/ Prat de la Riba 3 – 25268 Vallbona de les Monges Telèfon 973 33 02 60 <u>ajuntament@vallbonadelesmonges.cat</u>

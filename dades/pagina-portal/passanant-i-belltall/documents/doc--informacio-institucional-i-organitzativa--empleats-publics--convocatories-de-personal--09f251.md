@@ -87,8 +87,6 @@ _Del resultat total del procediment aquesta és la puntuació total obtinguda pe
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 15/07/2020 a les 23:32:21
 ```
 
 <!-- pàgina 3 -->
@@ -131,8 +129,6 @@ TERCER.-. Notificar la present resolució als aspirants, de manera individualitz
 QUART.- Requerir a l’aspirant número 1 d’ordre, que en el **termini de dos dies** , ha de presentar, a les oficines municipals de l’ajuntament, amb cita prèvia al telèfon 644020878, la documentació original que va presentar en la sol·licitud del procediment per la valoració dels mèrits. Cas de no presentar-la en el termini o, que aquesta no correspongués a la aportada en la sol·licitud, quedarà exclòs de la borsa i, es procedirà a requerir el mateix a l’aspirant següent en el número d’ordre. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 15/07/2020 a les 23:32:21
 ```
 
 <!-- pàgina 4 -->
@@ -156,7 +152,5 @@ L'alcalde
 Magí Ninot i Aloy 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 15/07/2020 a les 23:32:21
 ```
 

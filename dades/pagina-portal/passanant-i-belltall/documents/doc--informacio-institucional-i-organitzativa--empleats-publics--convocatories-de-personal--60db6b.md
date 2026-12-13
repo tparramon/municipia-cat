@@ -86,8 +86,6 @@ En la prova teòrica-pràctica a la que es refereix la base 7ena. Desenvolupamen
 - Ha aportat la documentació requerida. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ADOLF BARCELÓ PENAS - DNI ** el dia 27/10/2023 a les 15:41:27
 ```
 
 <!-- pàgina 3 -->
@@ -142,8 +140,6 @@ El mateix dia s’ha d’anunciar la data, l’hora i el lloc de realització de
 6è. Notificar aquesta resolució als membres del Tribunal i procedir a la seva publicació en la seu electrònica de la Corporació, la qual cosa substitueix la notificació personal als interessats tal i com es desprèn de l’article 58.4 de la Llei 26/2010, de 3 d’agost, de règim jurídic i de procediment de les 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ADOLF BARCELÓ PENAS - DNI ** el dia 27/10/2023 a les 15:41:27
 ```
 
 <!-- pàgina 4 -->
@@ -163,7 +159,5 @@ Passanant, a la data de la signatura
 El secretari Adolf Barceló Penas 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ADOLF BARCELÓ PENAS - DNI ** el dia 27/10/2023 a les 15:41:27
 ```
 

@@ -92,8 +92,6 @@ Lurdes Bretón Díaz - DNI ** (SIG) el dia 04/02/2022 a les 08:59:32
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Lurdes Bretón Díaz - DNI ** (SIG) el dia 04/02/2022 a les 08:59:32
 ```
 
 <!-- pàgina 3 -->
@@ -135,8 +133,6 @@ Lurdes Bretón Díaz - DNI ** (SIG) el dia 04/02/2022 a les 08:59:32
 Primer trimestre 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Lurdes Bretón Díaz - DNI ** (SIG) el dia 04/02/2022 a les 08:59:32
 ```
 
 <!-- pàgina 4 -->
@@ -175,8 +171,6 @@ Lurdes Bretón Díaz - DNI ** (SIG) el dia 04/02/2022 a les 08:59:32
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Lurdes Bretón Díaz - DNI ** (SIG) el dia 04/02/2022 a les 08:59:32
 ```
 
 <!-- pàgina 5 -->
@@ -221,8 +215,6 @@ Tercer trimestre:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Lurdes Bretón Díaz - DNI ** (SIG) el dia 04/02/2022 a les 08:59:32
 ```
 
 <!-- pàgina 6 -->
@@ -239,7 +231,5 @@ Del qual es donar compte al Ple als efectes establerts en la Llei 25/2013, de 27
 Contra la present resolució, per tractar-se d’un acte administratiu de tràmit no qualificat, no procedeix la interposició de cap tipus de recurs 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Lurdes Bretón Díaz - DNI ** (SIG) el dia 04/02/2022 a les 08:59:32
 ```
 

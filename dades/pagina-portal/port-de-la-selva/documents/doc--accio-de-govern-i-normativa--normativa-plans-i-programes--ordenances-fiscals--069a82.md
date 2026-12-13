@@ -72,7 +72,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 
    - a) En les transmissions de terrenys o en la constitució o transmissió de drets reals de gaudiment limitatius del domini a títol lucratiu, la persona física o jurídica, o l’entitat a que es refereix l’article 35.4 de la Llei general tributària, que adquireixi el terreny o a favor de la qual es constitueixi o transmeti el dret real que es tracti. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 3 -->
 
@@ -104,7 +103,6 @@ Podran transmetre’s els deutes acreditats en la data d’extinció de la perso
 
 5. Les sancions que procedeixin per les infraccions comeses per les societats i entitats a les quals es refereixen els apartats 2, 3, 4 del present article s’exigiran als successors d’aquelles. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 4 -->
 
@@ -141,7 +139,6 @@ b) Les entitats definides a la Llei 49/2002, de 23 de desembre, de règim fiscal
 
 Per gaudir d'aquesta exempció les entitats esmentades hauran de comunicar a l'Ajuntament la seva opció pel règim fiscal previst al Títol II de la Llei 49/2002, mitjançant la corresponent declaració fiscal, abans de la finalització de l'any natural en què s'hagi produït el fet imposable d'aquest impost. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 5 -->
 
@@ -169,7 +166,6 @@ Per tal que els béns urbans ubicats dins del perímetre delimitatiu dels conjun
 
 A aquests efectes es considera habitatge habitual la residència on figuri empadronat el causant, **sempre i quan l’empadronament sigui ininterromput pel termini de sis mesos amb anterioritat a la defunció del causant** . No obstant, s'entendrà 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 6 -->
 
@@ -195,7 +191,6 @@ No obstant, quan el valor sigui conseqüència d’una Ponència de valors que n
 
 Quan el terreny, encara que sigui de naturalesa urbana en el moment del meritament de l’impost o integrat en un bé immoble de característiques especials, no tingui fixat valor cadastral en aquell moment, o, si en tingués, no concordi amb el de la finca realment transmesa, a conseqüència d’aquelles alteracions que per les seves característiques no es reflecteixin en el Cadastre o en el padró de l’Impost sobre béns immobles, conforme a les quals s’hagi d’assignar el valor cadastral, 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 7 -->
 
@@ -228,7 +223,6 @@ Els drets reals no inclosos en apartats anteriors s'imputaran pel capital, preu 
 
 5. En la constitució o transmissió del dret a elevar una o més plantes sobre un edifici o un terreny o del dret a construir sota el sòl, sense que això pressuposi l'existència d'un dret real de superfície, el quadre de percentatges anuals, previst a l’article 8 d’aquesta Ordenança, s’aplicarà sobre la part del valor cadastral que representi, respecte a aquest valor, el mòdul de proporcionalitat fixat en l'escriptura de transmissió o, si no n'hi ha, el que resulti d'establir la proporció corresponent entre la superfície o volum de les plantes per construir en el sòl o el subsòl i la totalitat de superfície o volum edificats un cop construïdes aquestes plantes. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 8 -->
 
@@ -261,7 +255,6 @@ El valor cadastral reduït no podrà en cap cas ser inferior al valor cadastral 
 
 ## **Article 9è. Període de generació i acreditament** 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 9 -->
 
@@ -292,7 +285,6 @@ AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ
 
 3. En els actes o els contractes en els quals hi hagi alguna condició, la seva qualificació es farà d'acord amb les prescripcions contingudes en el Codi civil. Si fos suspensiva, l'impost no es liquidarà fins que aquesta no es compleixi. Si la condició 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 10 -->
 
@@ -322,7 +314,6 @@ fos resolutòria, l'impost s'exigirà, a reserva, quan la condició es compleixi
 
 8.  Independentment del que es disposa en l'apartat primer d'aquest article, també estan obligats a comunicar a l'Ajuntament la realització del fet imposable en els mateixos terminis que els subjectes passius: 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 11 -->
 
@@ -352,7 +343,6 @@ b) Presentació telemàtica d'autoliquidacions, declaracions, comunicacions i al
 
 2. Si l'Administració no considera conforme l'autoliquidació, practicarà liquidació rectificant els elements o dades aplicades incorrectament i els errors aritmètics, calcularà els interessos de demora i imposarà, si escau, les sancions que siguin procedents. També practicarà, de la mateixa manera, liquidació pels fets imposables continguts al document no declarats pel subjecte passiu. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 12 -->
 
@@ -376,7 +366,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 
 4. La sanció mínima és del 50 per 100 de les quantitats que hagueren deixat d’ingressar-se. No obstant això, l’esmentada sanció es reduirà en un 30 per 100 quan el subjecte infractor manifesti la seva conformitat amb la proposta de regularització que se li formuli **.** 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 13 -->
 
@@ -402,5 +391,4 @@ Qualsevol notificació que s'hagi intentat en el darrer domicili declarat pel co
 
 Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts,  en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 

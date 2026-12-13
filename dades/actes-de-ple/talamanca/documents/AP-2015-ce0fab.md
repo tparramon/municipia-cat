@@ -51,7 +51,6 @@ Plaça Església, núm. 1 – 08278 Talamanca     Telèfon: 938270036     Fax: 9
 
 <!-- pàgina 2 -->
 
-Pàg.2 
 
 llei, relatives a les causes i procediment per a l’exercici del dret de separació d’un consorci, els efectes d’aquest dret de separació i la liquidació del consorci. 
 
@@ -69,11 +68,9 @@ En conseqüència, per continuar amb la tramitació de l’expedient de modifica
 
 La proposta se sotmet a votació i és aprovada per unanimitat dels 3 membres assistents. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Telèfon: 938270036     Fax: 938270042     talamanca@diba.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 3 -->
 
-Pàg.3 
 
 # **5-. APROVACIÓ DE NOUS PREUS DE CONCEPTES NO TARIFARIS I DE LES INSTAL·LACIONS DELS SERVEIS MUNICIPALS D’AIGUA DE TALAMANCA PER A L’ANY 2015** 
 
@@ -109,11 +106,9 @@ La proposta se sotmet a votació i és aprovada per unanimitat.
 
 # **6.- DICTAMEN RELATIU A L’APROVACIÓ DE L’AUTORITZACIÓ DE LA COMPATIBILITAT DE LA SRA. LÍDIA PORTÍ I PURTÍ PER AL DESENVOLUPAMENT D’UN SEGON LLOC DE TREBALL AL SECTOR PÚBLIC** 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Telèfon: 938270036     Fax: 938270042     talamanca@diba.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 4 -->
 
-Pàg.4 
 
 La Secretària dóna lectura a la següent proposta que és aprovada per unanimitat: 
 
@@ -135,11 +130,9 @@ Es proposa al Ple l’aprovació de l’acord que es transcriu literalment a con
 
 “Atès que el dia 22 de juliol de 2013 va ser aprovat per unanimitat en el Ple del Consell Comarcal del Bages el “ **Protocol per a la prevenció i la intervenció en l’absentisme escolar a la comarca del Bages”** , elaborat  per una comissió de treball formada per serveis socials bàsics de l’ABSS de la comarca i de l’ABSS de l’Ajuntament de Manresa, Inspecció educativa, Equip d’atenció psicopedagògica i l’Àrea d’Ensenyament del Consell Comarcal, i que va comptar amb la revisió i consens tècnic de tots els agents de la xarxa implicats en la intervenció en matèria d’absentisme escolar (centres educatius, Fiscalia 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Telèfon: 938270036     Fax: 938270042     talamanca@diba.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 5 -->
 
-Pàg.5 
 
 de l’àrea de Manresa-Igualada, SEAIA Bages-Berguedà, ABP-Mossos Esquadra, representants polítics de les regidories de serveis socials i d’ensenyament de Manresa i comarca). 
 
@@ -169,11 +162,9 @@ La Secretària dóna lectura a la següent proposta:
 
 Havent-se verificat que els ingressos que es reflecteixen en el Compte coincideixen amb els fons transferits a l’Ens 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Telèfon: 938270036     Fax: 938270042     talamanca@diba.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 6 -->
 
-Pàg.6 
 
 Vista la relació nominativa de deutors que configura l’estat demostratiu dels drets a cobrar, com estableix l’article 209.2 del text refós de la llei reguladora de les hisendes locals, aprovat per Reial Decret legislatiu 2/2004, de 5 de març, i que importa les quanties següents: 
 
@@ -203,11 +194,9 @@ El Sr. Jordi Graner pregunta si el tema d’Internet a la biblioteca tindrà sol
 
 Després es farà una instal·lació o antena repetidora per cobrir la part est del poble a la Mussarra i si funciona ja tindrem wifi a la biblioteca. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Telèfon: 938270036     Fax: 938270042     talamanca@diba.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 7 -->
 
-Pàg.7 
 
 La següent pregunta que fa el Sr. Jordi Graner és en relació a la reclamació del mur d’escullera i l’Alcalde explica que de moment està tot igual perquè estem esperant resposta de la Diputació de Barcelona per obtenir ple assessorament. 
 
@@ -217,4 +206,3 @@ I no havent més assumptes a tractar, l’Alcalde aixeca la sessió, essent les 
 
 Vist-i-Plau L'ALCALDE, LA SECRETÀRIA ACCTAL., 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Telèfon: 938270036     Fax: 938270042     talamanca@diba.cat     www.talamanca.cat     CIF P0827700F

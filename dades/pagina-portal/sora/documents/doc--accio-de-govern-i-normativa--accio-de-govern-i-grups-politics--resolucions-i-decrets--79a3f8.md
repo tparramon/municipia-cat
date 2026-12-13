@@ -182,11 +182,9 @@ _a) Nombre i característiques de les places._
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/62** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/62_APROVACIÓ CONVOCATÒRIA I BASES O.BRIGADA _02042025** 
 
@@ -268,7 +266,6 @@ Les presents bases tenen per objectiu convocar un procés selectiu per a la crea
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -321,11 +318,9 @@ ESTAT
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/62** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/62_APROVACIÓ CONVOCATÒRIA I BASES O.BRIGADA _02042025** 
 
@@ -386,7 +381,6 @@ Per ser admesos i admeses i, en el seu cas, prendre part de la convocatòria del
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -437,11 +431,9 @@ Amb la formalització i presentació de la sol·licitud les persones aspirants d
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/62** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/62_APROVACIÓ CONVOCATÒRIA I BASES O.BRIGADA _02042025** 
 
@@ -498,11 +490,9 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/62** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/62_APROVACIÓ CONVOCATÒRIA I BASES O.BRIGADA _02042025** 
 
@@ -557,11 +547,9 @@ Un cop finalitzat el termini de presentació d’instàncies, el Secretari de l�
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/62** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/62_APROVACIÓ CONVOCATÒRIA I BASES O.BRIGADA _02042025** 
 
@@ -612,11 +600,9 @@ Només pels/per les aspirants que no tinguin la nacionalitat espanyola i no parl
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/62** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/62_APROVACIÓ CONVOCATÒRIA I BASES O.BRIGADA _02042025** 
 
@@ -665,11 +651,9 @@ o Experiència i coneixements en tasques pròpies del lloc, ja sigui en una Admi
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/62** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/62_APROVACIÓ CONVOCATÒRIA I BASES O.BRIGADA _02042025** 
 
@@ -722,11 +706,9 @@ Tots els mèrits al·legats i no justificats amb la documentació acreditativa n
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/62** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/62_APROVACIÓ CONVOCATÒRIA I BASES O.BRIGADA _02042025** 
 
@@ -775,11 +757,9 @@ o Exercici de càrrec públic representatiu que impossibiliti l’assistència a
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/62** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/62_APROVACIÓ CONVOCATÒRIA I BASES O.BRIGADA _02042025** 
 
@@ -834,11 +814,9 @@ En tot allò que no estigui previst en aquestes bases regirà allò que determin
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/62** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/62_APROVACIÓ CONVOCATÒRIA I BASES O.BRIGADA _02042025** 
 

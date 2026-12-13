@@ -93,7 +93,6 @@ ajuntament Acubells.net
 
 <!-- pàgina 2 -->
 
-Ajuntament de Cubells
 
 S'explica que per questions de protecció de dades s'ha optat per no fer pública aquesta llista i que
 a més a més, pel que fa a deutors més antics, fora complicat trobar-ne els noms.
@@ -144,12 +143,10 @@ de disposar efectivament dels mitjans que s'hagués compromès a dedicar o adscr
 l'execució del contracte conforme a l'article 53.2 de la Llei de Contractes del Sector Públic, i
 d'haver constituit la garantia definitiva que sigui procedent.
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament Qcubells.net
 
 <!-- pàgina 3 -->
 
-Ajuntament de Cubells
 
 DECRET D'ALCALDIA NÚM. 18 de 13 de maig de 2011 mitjançant el qual es resol
 adjudicar la concertació de l'operació de tresoreria per valor de 30.000 € a "ia Caixa", Caixa
@@ -204,12 +201,10 @@ licència urbanística sol-licitada pel Sr. Jaume Solé Jou, en representació d
 Lladó, per a enrajolar la terrassa, pintar la façana i canviar les finestres de l'immoble situat
 al número 13 del carrer Muralla de Cubells, amb les seguents condicions: el color de la
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament Ecubells.net
 
 <!-- pàgina 4 -->
 
-Ajuntament de Cubells
 
 façana ha de ser de tons terres o grisencs, d'intensitat mitja i textura mate, està prohibit l'ús
 de colors de tons rogencs, intensitats clares i fosques i textures satinades i brillants. La
@@ -262,12 +257,10 @@ DECRET D'ALCALDIA NÚM. 29 de 15 de juny de 2011 mitjançant el qual es resol
 nomenar primer tinent d'alcalde d'aquest ajuntament la Sra. Clàudia Bellostas Solé, i
 nomenar segon tinent d'alcalde d'aquest ajuntament el Sr. Sebastià Boixadera Brescó.
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament Qcubells.net
 
 <!-- pàgina 5 -->
 
-Ajuntament de Cubells
 
 DECRET D'ALCALDIA NÚM. 30 de 29 de juny de 2011 mitjançant el qual es resol
 autoritzar la tinença d'una carabina d'aire comprimit de la marca GAMO, calibre 4,5 mm i
@@ -321,12 +314,10 @@ demanar al Consorci Administració Oberta de Catalunya una pròrroga de fins al 
 novembre de 2011 per a justificar la implantació dels serveis eNotum i poder-ne cobrar la
 subvenció atorgada.
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament cubells net
 
 <!-- pàgina 6 -->
 
-Ajuntament de Cubells
 
 DECRET D'ALCALDIA NÚM. 38 de 16 d'agost de 2011 mitjançant el qual es resol concedir
 la llicència urbanística sol-licitada pel Sr. Carles Pagès Coll per a treure runa i posar una
@@ -381,12 +372,10 @@ Immobiliàries Torreigualada, SL, per a la installació d'una nova línia subter
 tensió (25 Rv) al nou centre de Transformació prefabricat per a donar subministrament
 elèctric a l'edifici situat al número 5 de la carretera de Camarasa de Cubells.
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament Qcubells.net
 
 <!-- pàgina 7 -->
 
-Ajuntament de Cubells
 
 DECRET D'ALCALDIA NÚM. 45 de 26 d'agost de 2011 mitjançant el qual es resol incoar
 expedient per a l'adopció de protecció de la legalitat, i prendre les mesures de restauració
@@ -435,12 +424,10 @@ La Comissió Especial de Comptes proposa al Ple l'adopció dels seguents acords:
 
 ES PROPOSA
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament Qcubells.net
 
 <!-- pàgina 8 -->
 
-Ajuntament de Cubells
 
 Primer. Aprovar definitivament els comptes anuals corresponents a l'exercici 2010, integrats pels
 seguents documents comptables:
@@ -485,12 +472,10 @@ Previsions definitives 484.826,58€
 Drets reconeguts nets 535.452,18€
 Drets anullats 0,00€
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntamentècubells.net
 
 <!-- pàgina 9 -->
 
-Ajuntament de Cubells
 
 Recaptació neta 382.249,/3€
 Drets Pendents de cobrament 153.202,45€
@@ -530,12 +515,10 @@ econòmic 2010 a la Sindicatura de Comptes, d'acord amb el que determinen els ar
 
 mencionats en la part expositiva.
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament Acubells.net
 
 <!-- pàgina 10 -->
 
-Ajuntament de Cubells
 
 Es sotmet a votació i el Sr. Soldevila exposa que els diners del vedat influeixen en els saldos
 pressupostaris i de romanent, a més a més, no està depurada la quantitat del deute prescrit.
@@ -595,7 +578,6 @@ ajuntameniècubells.net
 
 <!-- pàgina 11 -->
 
-Ajuntament de Cubells
 
 ios d'una funcionalitat que ara no tenen, completant les infraestructures urbanístiques mínimes del
 nucli urbà.
@@ -647,12 +629,10 @@ que es procurarà que la licitació surti el més ajustada possible per tal d'ev
 contribucions especials, es negociarà amb les empreses. El Sr. Soldevila respon que tard o d'hora
 caldrà aplicar contribucions especials en fer obres.
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament(ècubells.net
 
 <!-- pàgina 12 -->
 
-Ajuntament de Cubells
 
 6. APROVAR L'ADAPTACIÓI DEL PRESSUPOST DE LICITACIÓ DE L'OBRA DE
 PAVIMENTACIÓ DE CARRERS A CUBELLS, AL NOU TIPUS D'IVA.
@@ -697,12 +677,10 @@ Tenint en compte que l'Ajuntament de Cubells té inclosa en l'anualitat 2012 del
 Serveis de Catalunya, l'obra Urbanització dels carrers de la Torre de Fluvià, amb un pressupost de
 303.094,43€ dels quals 120.000,00€ són subvencionats a través del PUOSC,
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament(Ocubells.net
 
 <!-- pàgina 13 -->
 
-Ajuntament de Cubells
 
 Tenint en compte que el proper dia 30 de setembre de 2011 finalitza el termini d'al-legacions per a
 l'anualitat 2012 del PUOSC,
@@ -752,12 +730,10 @@ projecte, el Sr. Soriano, que modifiqui aquest projecte ja que és desorbitat. D
 presenta aquest projecte per a no perdre la subvenció. A més a més, caldrà veure si es poden
 demanar altres subvencions per a fer front a l'obra.
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntamentAcubells.net
 
 <!-- pàgina 14 -->
 
-Ajuntament de Cubells
 
 Per un altre costat, es proposa que per a l'obra dels carrers de la Torre de Fluvià es faci una
 reunió amb els veins per tal d'exposar-los que paguin entre tots la diferència per a poder executar
@@ -812,12 +788,10 @@ Considerant que es va encarregar a la secretària interventora d'aquest Ajuntame
 informe jurídic sobre el procediment a seguir, així com, la comprovació de l'estudi econòmic
 presentat per l'empresa gestora del servei ,
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament(Acubells.net
 
 <!-- pàgina 15 -->
 
-Ajuntament de Cubells
 
 Tenint en compte que el Text refós de la Llei d'hisendes locals aprovat per RDL 2/2004, de 5 de
 març estableix en els seus articles 15 a 19 el procediment per a l'aprovació i modificació de les
@@ -874,12 +848,10 @@ Comptador diàmetre 15 13,95 — €/mes
 ' 7 50 39,06. — €/mes
 , " 65 55,80. — €/mes
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntameniAcubells.net
 
 <!-- pàgina 16 -->
 
-Ajuntament de Cubells
 
 " : 80 111,60. — €/mes
 " " 100 139,50 — €/mes
@@ -918,12 +890,10 @@ Domèstics tipus A i B o 13 mm. 243,57 43,84 12,02 299,43
 Domèstics tipus C i D o 15 mm. 282,00 50,/6.—/ 12,02 344, /8
 Domèstics tipus E i F o 20 mm. 356,98 64,26 12,02 433,26
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntamentQcubells.net
 
 <!-- pàgina 17 -->
 
-Ajuntament de Cubells
 
 3.- ÚS INCENDI
 
@@ -988,12 +958,10 @@ EXISTENTS
 A pressupost en funció del treball més, en el cas d'ampliació dels tipus de
 subministrament, a diferència del nou tipus sollicitat en relació al tipus
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntamentíAcubells.net
 
 <!-- pàgina 18 -->
 
-Ajuntament de Cubells
 existent.
 
 8.- INSTAL.LACIÓ DE XARXA DE
@@ -1055,12 +1023,10 @@ atrevit i faci penjar del balcó l'estelada anant més enllà de les nostres rei
 sempre que no tinguem la plena sobirania nacional establerta. També podríem contractar
 l'exposició dels 100 anys de l'estelada.
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament(Acubells.net
 
 <!-- pàgina 19 -->
 
-Ajuntament de Cubells
 
 El senyor alcalde considera que el què si que cal és fer més festa, com per exemple el què fan a
 Artesa de Segre: una arrossada popular... i el tema de l'estelada es pot partar.
@@ -1113,12 +1079,10 @@ em va efectuar el senyor alcalde en el ple del mes de juliol, volent saber si di
 comeses per l'ajuntament jo hi tenia responsabilitats i si les tenia que les expliqués a la meva
 companya de grup he de dir que l'informe posa de manifest que no he comès cap irregularitat i no
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament(ècubells.net
 
 <!-- pàgina 20 -->
 
-Ajuntament de Cubells
 
 tinc cap deute amb l'ajuntament. Tot i que "sembla segons la secretària" es posa en dubte el deute
 d'un rebut de l'impost d'un vehicle.
@@ -1170,7 +1134,6 @@ L'alcalde
 
 Josep Regué Montserrat
 
-CARRETERA NOVA, S/N- TEL. 973459005- FAX 973459135- 25737 CUBELLS (LA NOGUERA).
 ajuntament ècubells.net
 
 <!-- pàgina 21 -->

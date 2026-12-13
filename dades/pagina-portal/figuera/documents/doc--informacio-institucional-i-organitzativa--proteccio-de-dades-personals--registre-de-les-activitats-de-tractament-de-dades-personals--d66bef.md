@@ -69,7 +69,6 @@ Página **1** de **96**
 |**34. OCUPACIONS TEMPORALS VIA PÚBLICA ................................................................................................75**|
 
 
-Página **2** de **96**
 
 <!-- pàgina 3 -->
 
@@ -87,7 +86,6 @@ Página **2** de **96**
 |**44. TAULETES AMB SIGNATURA BIOMÈTRICA............................**|**.............................**|**....................................95**|
 
 
-Página **3** de **96**
 
 <!-- pàgina 4 -->
 
@@ -101,7 +99,6 @@ Ajuntament de la Figuera Registre d’Activitats de Tractament Data: Edició: 03
 
 Diputació de Tarragona - Unitat Protecció de Dades i Transparència C/ Pere Martell, núm. 2 43001 Tarragona A/e:    proteciodades.municipis@dipta.cat Telèfon: 977-29-66-99 
 
-Página **4** de **96**
 
 <!-- pàgina 5 -->
 
@@ -159,7 +156,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Página **5** de **96**
 
 <!-- pàgina 6 -->
 
@@ -185,7 +181,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **6** de **96**
 
 <!-- pàgina 7 -->
 
@@ -247,7 +242,6 @@ Enllaç a la informació:
 
 <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio-documental/cnaatd/</u> 
 
-Página **7** de **96**
 
 <!-- pàgina 8 -->
 
@@ -260,7 +254,6 @@ Página **7** de **96**
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **8** de **96**
 
 <!-- pàgina 9 -->
 
@@ -320,7 +313,6 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Enllaç a la informació: 
 
-Página **9** de **96**
 
 <!-- pàgina 10 -->
 
@@ -335,7 +327,6 @@ Página **9** de **96**
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **10** de **96**
 
 <!-- pàgina 11 -->
 
@@ -415,7 +406,6 @@ Registre de dades dels càrrecs electes, nomenaments, delegacions, renúncies, c
 
 - Hipoteques 
 
-Página **11** de **96**
 
 <!-- pàgina 12 -->
 
@@ -453,7 +443,6 @@ Enllaç a la informació:
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **12** de **96**
 
 <!-- pàgina 13 -->
 
@@ -515,7 +504,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Página **13** de **96**
 
 <!-- pàgina 14 -->
 
@@ -534,7 +522,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **14** de **96**
 
 <!-- pàgina 15 -->
 
@@ -596,7 +583,6 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Página **15** de **96**
 
 <!-- pàgina 16 -->
 
@@ -620,7 +606,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **16** de **96**
 
 <!-- pàgina 17 -->
 
@@ -680,7 +665,6 @@ Jutjats
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Página **17** de **96**
 
 <!-- pàgina 18 -->
 
@@ -708,7 +692,6 @@ Enllaç a la informació:
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **18** de **96**
 
 <!-- pàgina 19 -->
 
@@ -772,7 +755,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
-Página **19** de **96**
 
 <!-- pàgina 20 -->
 
@@ -852,7 +834,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **21** de **96**
 
 <!-- pàgina 22 -->
 
@@ -906,7 +887,6 @@ f) Número de document nacional d'identitat o, tractant-se d'estrangers:
 
 g) Certificat o títol escolar o acadèmic que es posseeixi. 
 
-Página **22** de **96**
 
 <!-- pàgina 23 -->
 
@@ -946,7 +926,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio-documental/cnaatd/</u> 
 
-Página **23** de **96**
 
 <!-- pàgina 24 -->
 
@@ -959,7 +938,6 @@ Página **23** de **96**
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **24** de **96**
 
 <!-- pàgina 25 -->
 
@@ -1015,7 +993,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 - **Codi TAAD 631** Registre municipal de parelles de fet. **Resolució** :  conservació permanent. 
 
-Página **25** de **96**
 
 <!-- pàgina 26 -->
 
@@ -1032,7 +1009,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **26** de **96**
 
 <!-- pàgina 27 -->
 
@@ -1096,7 +1072,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 - **Codi TAAD 628** Expedients de revisió i reclamacions al cens electoral. 
 
-Página **27** de **96**
 
 <!-- pàgina 28 -->
 
@@ -1112,7 +1087,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **28** de **96**
 
 <!-- pàgina 29 -->
 
@@ -1176,7 +1150,6 @@ Dades tractades:
 
 Sindicatura de comptes. Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. Registre de contractes. Perfil del contractant. Plataforma de contractació. 
 
-Página **29** de **96**
 
 <!-- pàgina 30 -->
 
@@ -1212,7 +1185,6 @@ Enllaç a la informació:
 
 <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio-documental/cnaatd/</u> 
 
-Página **30** de **96**
 
 <!-- pàgina 31 -->
 
@@ -1225,7 +1197,6 @@ Página **30** de **96**
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **31** de **96**
 
 <!-- pàgina 32 -->
 
@@ -1277,7 +1248,6 @@ No es preveuen
 
 #### **Termini previst per suprimir les diferents categories de dades** 
 
-Página **32** de **96**
 
 <!-- pàgina 33 -->
 
@@ -1296,7 +1266,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **33** de **96**
 
 <!-- pàgina 34 -->
 
@@ -1360,7 +1329,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Página **34** de **96**
 
 <!-- pàgina 35 -->
 
@@ -1376,7 +1344,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzema de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **35** de **96**
 
 <!-- pàgina 36 -->
 
@@ -1434,7 +1401,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Página **36** de **96**
 
 <!-- pàgina 37 -->
 
@@ -1464,7 +1430,6 @@ Enllaç a la informació:
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **37** de **96**
 
 <!-- pàgina 38 -->
 
@@ -1526,7 +1491,6 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Página **38** de **96**
 
 <!-- pàgina 39 -->
 
@@ -1560,7 +1524,6 @@ Enllaç a la informació:
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **39** de **96**
 
 <!-- pàgina 40 -->
 
@@ -1630,7 +1593,6 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Página **40** de **96**
 
 <!-- pàgina 41 -->
 
@@ -1763,7 +1725,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon Govern. 
 
-Página **42** de **96**
 
 <!-- pàgina 43 -->
 
@@ -1787,7 +1748,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **43** de **96**
 
 <!-- pàgina 44 -->
 
@@ -1855,7 +1815,6 @@ Dades tractades:
 
 -Circumstància aplicable: RGPD: 9.2.b) Tractament necessari per complir obligacions i per exercir els drets específics del responsable del tractament o l’interessat, en l’àmbit del dret laboral i de la seguretat i la protecció social 
 
-Página **44** de **96**
 
 <!-- pàgina 45 -->
 
@@ -1891,7 +1850,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **45** de **96**
 
 <!-- pàgina 46 -->
 
@@ -1959,7 +1917,6 @@ Dades tractades:
 
 - Lloc de naixement 
 
-Página **46** de **96**
 
 <!-- pàgina 47 -->
 
@@ -2022,7 +1979,6 @@ No es preveuen
 
 Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a les taules d’avaluació documental  del Departament de Cultura de la Generalitat de Catalunya, entre d’altres amb els codis TAAD: 008, 010, 011, 012, 013, 014,  018, 019, 021, 080, 085, 086, 
 
-Página **47** de **96**
 
 <!-- pàgina 48 -->
 
@@ -2041,7 +1997,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **48** de **96**
 
 <!-- pàgina 49 -->
 
@@ -2107,7 +2062,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Página **49** de **96**
 
 <!-- pàgina 50 -->
 
@@ -2133,7 +2087,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **50** de **96**
 
 <!-- pàgina 51 -->
 
@@ -2191,7 +2144,6 @@ Sindicatura de Comptes de la Generalitat de Catalunya, Tribunal de Comptes, Mini
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
-Página **51** de **96**
 
 <!-- pàgina 52 -->
 
@@ -2216,7 +2168,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **52** de **96**
 
 <!-- pàgina 53 -->
 
@@ -2274,7 +2225,6 @@ Direcció General Cadastre.
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Página **53** de **96**
 
 <!-- pàgina 54 -->
 
@@ -2294,7 +2244,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **54** de **96**
 
 <!-- pàgina 55 -->
 
@@ -2354,7 +2303,6 @@ No es preveuen
 
 Es conservaran durant el temps necessari per complir amb la finalitat per a la qual es van demanar i per determinar les possibles responsabilitats que es puguin derivar d'aquesta 
 
-Página **55** de **96**
 
 <!-- pàgina 56 -->
 
@@ -2370,7 +2318,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **56** de **96**
 
 <!-- pàgina 57 -->
 
@@ -2436,7 +2383,6 @@ No es preveuen
 
 #### **Termini previst per suprimir les diferents categories de dades** 
 
-Página **57** de **96**
 
 <!-- pàgina 58 -->
 
@@ -2459,7 +2405,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **58** de **96**
 
 <!-- pàgina 59 -->
 
@@ -2525,7 +2470,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Página **59** de **96**
 
 <!-- pàgina 60 -->
 
@@ -2549,7 +2493,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **60** de **96**
 
 <!-- pàgina 61 -->
 
@@ -2611,7 +2554,6 @@ No es preveuen
 
 #### **Termini previst per suprimir les diferents categories de dades** 
 
-Página **61** de **96**
 
 <!-- pàgina 62 -->
 
@@ -2632,7 +2574,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **62** de **96**
 
 <!-- pàgina 63 -->
 
@@ -2686,7 +2627,6 @@ No es preveuen
 
 #### **Termini previst per suprimir les diferents categories de dades** 
 
-Página **63** de **96**
 
 <!-- pàgina 64 -->
 
@@ -2705,7 +2645,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **64** de **96**
 
 <!-- pàgina 65 -->
 
@@ -2769,7 +2708,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Página **65** de **96**
 
 <!-- pàgina 66 -->
 
@@ -2788,7 +2726,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **66** de **96**
 
 <!-- pàgina 67 -->
 
@@ -2856,7 +2793,6 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio-documental/cnaatd/</u> 
 
-Página **67** de **96**
 
 <!-- pàgina 68 -->
 
@@ -2869,7 +2805,6 @@ Página **67** de **96**
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **68** de **96**
 
 <!-- pàgina 69 -->
 
@@ -2925,7 +2860,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Página **69** de **96**
 
 <!-- pàgina 70 -->
 
@@ -2955,7 +2889,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **70** de **96**
 
 <!-- pàgina 71 -->
 
@@ -3015,7 +2948,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Página **71** de **96**
 
 <!-- pàgina 72 -->
 
@@ -3049,7 +2981,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **72** de **96**
 
 <!-- pàgina 73 -->
 
@@ -3107,7 +3038,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Página **73** de **96**
 
 <!-- pàgina 74 -->
 
@@ -3132,7 +3062,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **74** de **96**
 
 <!-- pàgina 75 -->
 
@@ -3188,7 +3117,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Página **75** de **96**
 
 <!-- pàgina 76 -->
 
@@ -3293,7 +3221,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
-Página **77** de **96**
 
 <!-- pàgina 78 -->
 
@@ -3329,7 +3256,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **78** de **96**
 
 <!-- pàgina 79 -->
 
@@ -3393,7 +3319,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Página **79** de **96**
 
 <!-- pàgina 80 -->
 
@@ -3427,7 +3352,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **80** de **96**
 
 <!-- pàgina 81 -->
 
@@ -3495,7 +3419,6 @@ Registre d’activitats. Registre d’activitats sanitàries.  Consultes i gesti
 
 #### **Categories de destinataris** 
 
-Página **81** de **96**
 
 <!-- pàgina 82 -->
 
@@ -3533,7 +3456,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **82** de **96**
 
 <!-- pàgina 83 -->
 
@@ -3607,7 +3529,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Página **83** de **96**
 
 <!-- pàgina 84 -->
 
@@ -3629,7 +3550,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **84** de **96**
 
 <!-- pàgina 85 -->
 
@@ -3695,7 +3615,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Página **85** de **96**
 
 <!-- pàgina 86 -->
 
@@ -3739,7 +3658,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **86** de **96**
 
 <!-- pàgina 87 -->
 
@@ -3805,7 +3723,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Página **87** de **96**
 
 <!-- pàgina 88 -->
 
@@ -3823,7 +3740,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **88** de **96**
 
 <!-- pàgina 89 -->
 
@@ -3891,7 +3807,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Página **89** de **96**
 
 <!-- pàgina 90 -->
 
@@ -3907,7 +3822,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **90** de **96**
 
 <!-- pàgina 91 -->
 
@@ -3951,7 +3865,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 #### **Transferències internacionals** No es preveuen 
 
-Página **91** de **96**
 
 <!-- pàgina 92 -->
 
@@ -3987,7 +3900,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Página **92** de **96**
 
 <!-- pàgina 93 -->
 
@@ -4039,7 +3951,6 @@ Després de la petició de supressió, les dades podran quedar bloquejades duran
 
 Quan hagin transcorregut 3 mesos a partir que es rep la denúncia, sense iniciar actuacions d’investigació (tret que la finalitat de la conservació sigui deixar en evidència el 
 
-Página **93** de **96**
 
 <!-- pàgina 94 -->
 
@@ -4058,7 +3969,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Página **94** de **96**
 
 <!-- pàgina 95 -->
 
@@ -4100,7 +4010,6 @@ Circumstància aplicable: RGPD 9.2.f): “ _el tractament és necessari per a la
 
 Les dades no es comuniquen a tercers excepte a l'autoritat administrativa o judicial que els sol·liciti i en els casos en què s’hagi de complir amb una obligació legal. 
 
-Página **95** de **96**
 
 <!-- pàgina 96 -->
 
@@ -4125,5 +4034,4 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'Avaluació d’Impacte en Protecció de Dades del tractament realitzat per l’Ajuntament. 
 
-Página **96** de **96**
 

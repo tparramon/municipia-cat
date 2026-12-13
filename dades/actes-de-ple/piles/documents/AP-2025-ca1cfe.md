@@ -74,7 +74,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -102,7 +101,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -131,7 +129,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -169,7 +166,6 @@ Atès que per donar resposta a les necessitats detectades, en el Pla Local de Jo
 2. Orientació professional i educativa: Guiar i acompanyar el jovent en la definició del seu projecte de vida, afavorint una transició positiva de l'escola al món laboral a través de la formació, la informació i els serveis i recursos disponibles. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -206,7 +202,6 @@ Que l’ADF de Les Piles s’ha constituït seguint les prescripcions de la Llei
 Que l'Ajuntament de Les Piles te competència en matèria de prevenció i extinció d’ incendis , conservació de camins i vies rurals , protecció del medi ambient i foment de les estructures 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -247,7 +242,6 @@ S'aprova per unanimitat
 ###### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -284,7 +278,6 @@ S'aprova per unanimitat
 ###### **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -309,7 +302,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 7. D’altra banda, l’art.15.3 de l’Ordre HAP/2105/2012, d’1 d’octubre, per la qual es desenvolupen les obligacions de subministrament d’informació previstes a la Llei Orgànica 2 /2012, de 27 d’abril, d’estabilitat pressupostària i sostenibilitat financera, estableix que, abans del 31 de març de l’any següent a l’exercici en què es refereixen les liquidacions s’hauran de remetre els pressupostos liquidats  i els comptes anuals formulats  pels subjectes i entitats sotmesos al Pla General de Comptabilitat d’Empreses o a les seves adaptacions sectorials, amb els seus annexos i estats complementaris; les obligacions davant tercers, vençudes, líquides, exigibles no imputades a pressupost; la situació a 31 de desembre de l’exercici 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -340,7 +332,6 @@ anterior del deute viu, inclosos els quadres d’amortització; la informació q
 1. Donar compte del decret d'aprovació de la Liquidació de Pressupost 2024. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -375,7 +366,6 @@ El PACF inclourà totes aquelles actuacions que derivin d'una obligació i aquel
 3. L’article 32.1.d del RCIL determina que amb caràcter obligatori es realitzaran les actuacions de control permanent previstes en les normes pressupostàries i reguladores de la gestió econòmica del sector públic local atribuïdes a l'òrgan interventor que s’indiquen a continuació. Aquestes actuacions consisteixen en: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -406,7 +396,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 S'aprova per unanimitat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -441,7 +430,6 @@ b) El compromís d'adoptar les mesures quantificades de reducció de despeses, i
 3. L’article 16 de l’Ordre HAP/2105/2012, d’1 d’octubre per la qual es desenvolupen les obligacions de subministrament d’informació previstes a la LOEPSF estableix, entre d’altres, que abans de l’últim dia del mes següent a la finalització de cada trimestre de l’any, s’hauran de trametre les actualitzacions del pla de tresoreria i detall de les operacions de deute viu. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -474,7 +462,6 @@ S'aprova per unanimitat
 1. El pressupost modificat no presenta dèficit, és a dir, els ingressos són iguals o superiors a les despeses, d’acord amb el quadre 1 de l’Annex. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -501,7 +488,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 3.1. A fi de determinar, si en termes consolidats, l’ajuntament compleix amb la regla de la despesa, caldrà comparar l'import màxim establert a partir de la liquidació de l’exercici 2024 amb aquell que es desprèn del pressupost modificat vigent. La despesa computable serà la no financera, exclosos els interessos del deute, la part de la despesa finançada amb fons finalistes procedents d’ Administracions Públiques i +/- els ajustos SEC corresponents, a la qual aplicarem la taxa de referència de creixement del PIB a mig termini de l’economia espanyola i, si s’escau, afegirem els increments normatius amb caràcter permanent (i anàlogament les disminucions de recaptació avalades per canvis normatius) i les obligacions reconegudes netes finançades amb el superàvit de la liquidació de l’exercici anterior. En el quadre 3 de l’Annex 2 es pot observar el detall dels càlculs a fi de comprovar si es compleix amb l'objectiu de la regla de la despesa. L’import corresponent a la despesa finançada amb fons finalistes provinents d’administracions públiques no s’hi ha computat la subvenció dels interessos dels préstecs, atès que aquest import ja s’ha deduït en la casella “suma cap. 1 a 7 de despeses sense interessos”. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -526,7 +512,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 4. L’article 177.5 del TRLRHL i l’article 36.2 del RD 500/1990, de 20 d’abril, disposen que excepcionalment es consideraran recursos efectivament disponibles per finançar nous o majors ingressos, d’operacions corrents, que expressament siguin declarats necessaris i urgents els procedents d’operacions de crèdit sempre que el seu import total no superior el 5% dels recursos corrents del pressupost, que la seva càrrega financera, tenint en compte la de les operacions projectades, no superior el 25% dels recursos corrents del pressupost i que l’ operació quedi cancel·lada abans de la renovació de la corporació que l’hagi concertat. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -555,7 +540,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 15. L’article 169 del TRLRHL disposa que   l’expedient s’ha de publicar al BOP i al tauler d'anuncis durant quinze dies perquè els interessats el puguin examinar i puguin formular-hi reclamacions. L’expedient es considerarà definitivament aprovat  si en el termini d’exposició al públic no es presenten reclamacions; en cas contrari, el Ple disposarà d’un mes per resoldreles. Quan la modificació estigui aprovada definitivament caldrà publicar el pressupost modificat resumit per capítols, al BOP i al tauler d'anuncis. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -582,7 +566,6 @@ Secretari Interventor Alcalde President
 Sílvia Pomés Roset Llorenç Montalà Balcells 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -596,7 +579,6 @@ LES PILES
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -615,7 +597,6 @@ l'Oficina Jove de la Conca de Barberà
 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -653,7 +634,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -677,7 +657,6 @@ Es vol destacar que el PLJ manté l’essència que caracteritza el nostre poble
 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -690,7 +669,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -714,7 +692,6 @@ Les Piles es troba a la banda nord-est de la comarca. És travessat per la carre
 6 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -738,7 +715,6 @@ Pel municipi passen altres **camins de més llarg recorregut** que es poden fer 
 7 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -762,7 +738,6 @@ A principis de segle XIX, la població va començar a disminuir, arribant a 476 
 8 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -780,7 +755,6 @@ Aquests últims anys, la població ha experimentat una lleugera recuperació, pa
 9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -810,7 +784,6 @@ Les persones més grans de 45 anys amb 0 aturats són el grup d'edat més afecta
 10 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -835,7 +808,6 @@ Fundat per Pau Estrem i Nuri Aguilar, l’any 2013, el projecte posa èmfasi en 
 11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -849,7 +821,6 @@ Aquest esdeveniment té lloc durant el mes d'agost i inclou espectacles, suport 
 12 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -863,7 +834,6 @@ Els Dimarts a la Fresca són una sèrie d'esdeveniments que es realitzen durant 
 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -942,7 +912,6 @@ Desembre
 14 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -965,7 +934,6 @@ Detalla unes *orientacions a tenir en compte per a les polítiques locals i coma
 15 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -996,7 +964,6 @@ El PLJ 2021-2024 de Les Piles, s'ha executat mitjançant els projectes de dinami
 16 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1023,7 +990,6 @@ Si ens centrem en l’acció més municipal, l’àmbit de **<u>l’arrelament</
 17 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1035,7 +1001,6 @@ Així doncs, s'han realitzat accions encaminades a generar un sentiment de perti
 18 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1054,7 +1019,6 @@ Tarda de màgia
 19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1072,7 +1036,6 @@ També es van dur a terme accions dirigides a promoure una vida saludable de la 
 20 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1097,7 +1060,6 @@ Les Piles league
 21 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1120,7 +1082,6 @@ Conseqüentment, els joves que cursen estudis superiors es queden a viure fora, 
 22 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1133,7 +1094,6 @@ Per tant, cal **fer front als reptes que afecten directament als joves, sense ob
 23 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1168,7 +1128,6 @@ El Pla Local de Joventut de **Les Piles 2025-2028** s'elabora en un context marc
 24 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1181,7 +1140,6 @@ Arrelament com a missió del PLJ: Tal com s’esmenta a la introducció del pres
 25 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1212,7 +1170,6 @@ Els objectius operatius són aquells que s'estableixen per a fer possible l'asso
 26 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1247,7 +1204,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 27 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1292,7 +1248,6 @@ A continuació es detalla una proposta d'intencions relacionades amb les necessi
 28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1313,7 +1268,6 @@ La governança i la coordinació són fonamentals per al desenvolupament efectiu
 29 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1330,7 +1284,6 @@ Aquesta estructura assegura una governança i coordinació eficients, promovent 
 30 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1353,7 +1306,6 @@ Les polítiques de joventut que prioritza l’arrelament de les persones joves, 
 31 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1390,7 +1342,6 @@ El personal administratiu de l’Ajuntament de Les Piles és aquell que té com 
 32 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1429,7 +1380,6 @@ Molts serveis i equipaments municipals estan dissenyats per ser polivalents i ac
 33 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1457,7 +1407,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1484,7 +1433,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 35 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1522,7 +1470,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 36 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1543,7 +1490,6 @@ La tècnica de Joventut municipal s’encarregarà de vetllar perquè es faci l�
 37 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1582,7 +1528,6 @@ Si durant l'any es produeixen canvis significatius en les condicions inicials, e
 38 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1595,14 +1540,12 @@ Aquest procés assegura que el Pla Local de Joventut es mantingui rellevant i al
 39 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
 <!-- pàgina 58 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1634,7 +1577,6 @@ Ambdues parts es reconeixen capacitat suficient per formalitzar el present conve
 3.L’ADF ha rebut una bestreta de 27.000€ per part de la Generalitat de Catalunya Departament d’Agricultura, Ramaderia, Pesca i Alimentació Direcció General de Boscos i Gestió del Medi 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1661,7 +1603,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 I, en prova de conformitat amb les manifestacions i pactes anteriors, les parts indicades signen el present conveni per duplicat i a un sol efecte, en lloc i data indicats a l’encapçalament. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1675,7 +1616,6 @@ Annex 1 del punt 5
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1685,7 +1625,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1695,7 +1634,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1705,7 +1643,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1717,7 +1654,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1727,7 +1663,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1737,7 +1672,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1747,7 +1681,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1759,7 +1692,6 @@ Primer trimestre:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -1772,7 +1704,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1782,7 +1713,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -1792,7 +1722,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -2274,7 +2203,6 @@ Transcripció del decret número 2025-0000027 de l'ens Ajuntament de les Piles s
 Transcripció del decret número 2025-0000027 de l'ens Ajuntament de les Piles signat per: Llorenç Montalà Balcells - DNI *** (TCAT) en data: 19/02/2025 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Secretaria el dia 19/02/2025 a les 13:28:2ílvia Pomés Roset - DNI ** (TCAT)el dia 6/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:522
 ```
 
@@ -2283,7 +2211,6 @@ Secretaria el dia 19/02/2025 a les 13:28:2ílvia Pomés Roset - DNI ** (TCAT)el 
 Transcripció del decret número 2025-0000027 de l'ens Ajuntament de les Piles signat per: Llorenç Montalà Balcells - DNI *** (TCAT) en data: 19/02/2025 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Secretaria el dia 19/02/2025 a les 13:28:2ílvia Pomés Roset - DNI ** (TCAT)el dia 6/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:522
 ```
 
@@ -2340,14 +2267,12 @@ Secretaria el dia 19/02/2025 a les 13:28:2ílvia Pomés Roset - DNI ** (TCAT)el 
 Transcripció del decret número 2025-0000027 de l'ens Ajuntament de les Piles signat per: Llorenç Montalà Balcells - DNI *** (TCAT) en data: 19/02/2025 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Secretaria el dia 19/02/2025 a les 13:28:2ílvia Pomés Roset - DNI ** (TCAT)el dia 6/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:522
 ```
 
 <!-- pàgina 98 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -2371,14 +2296,12 @@ Annex 1 del punt 7 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Te
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
 <!-- pàgina 100 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -2498,7 +2421,6 @@ Secretaria el dia 28/02/2025 a les 10:29:10ílvia Pomés Roset - DNI ** (TCAT)el
 <!-- pàgina 106 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -2544,14 +2466,12 @@ Annex 1 del punt 9
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
 <!-- pàgina 108 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -2617,14 +2537,12 @@ El finançament de la despesa serà el següent:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
 <!-- pàgina 110 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -2711,7 +2629,6 @@ Annex 3 del punt 9
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -2733,7 +2650,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -2778,7 +2694,6 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```
 
@@ -2794,6 +2709,5 @@ Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (TCAT) el dia 26/03/2025 a les 10:30:06 i Llorenç Montalà Balcells - DNI ** (TCAT) el dia 26/03/2025 a les 10:57:52
 ```

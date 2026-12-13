@@ -40,7 +40,6 @@ JGL091122
 
 <!-- pàgina 2 -->
 
-JGL091122 
 
 # **<mark>AUTORITZACIÓ URBANÍSTICA</mark>** 
 
@@ -74,7 +73,6 @@ JGL091122
 
 <!-- pàgina 3 -->
 
-JGL091122 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -104,7 +102,6 @@ JGL091122
 
 <!-- pàgina 4 -->
 
-JGL091122 
 
 <mark>la Taxa per Llicències Urbanístiques, s’aprova la següent liquidació:</mark> 
 
@@ -140,7 +137,6 @@ _<mark>Pressupost 450,00€. "=</mark>_
 
 <!-- pàgina 5 -->
 
-JGL091122 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 450 euros, s’aprova la següent liquidació:</mark> 
 
@@ -178,7 +174,6 @@ _<mark>3.- El projecte</mark>_
 
 <!-- pàgina 6 -->
 
-JGL091122 
 
 _<mark>ES PROPOSA REFORMA DE L’HABITATGE I L’ENDERROC D’UNA PARD MESTRE I L’ESTINTOLAMENT CONSEQÜENT.</mark>_ 
 
@@ -232,7 +227,6 @@ _<mark>En conclusió a tot l'exposat, informo favorablement respecte de la conce
 
 <!-- pàgina 8 -->
 
-JGL091122 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 1.789,95 euros, s’aprova la següent liquidació:</mark> 
 
@@ -264,7 +258,6 @@ _<mark>- La llargada del gual serà, com a màxim, igual que la de la porta d’
 
 <!-- pàgina 9 -->
 
-JGL091122 
 
 <mark>obres és de 2.200 euros, s’aprova la següent liquidació:</mark> 
 
@@ -336,7 +329,6 @@ _<mark>7) Un cop acabada l’obra s’entregarà la vorera i la calçada en perf
 
 <!-- pàgina 11 -->
 
-JGL091122 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -378,7 +370,6 @@ _<mark>5) Un cop acabada l’obra s’entregarà la vorera i la calçada en perf
 
 <!-- pàgina 12 -->
 
-JGL091122 
 
 - <mark>15.220,60 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost).</mark> 
 
@@ -450,7 +441,6 @@ _<mark>Pressupost 6.748€. "=</mark>_
 
 <!-- pàgina 14 -->
 
-JGL091122 
 
 # **<mark>12.- EXPEDIENT 2947/2022. DESPESA LLUMS DE NADAL.</mark>** 
 
@@ -480,7 +470,6 @@ JGL091122
 
 <!-- pàgina 15 -->
 
-JGL091122 
 
 <mark>l’oferta presentada per registre en data 2022-E-RC-4667 2/11/22</mark> 
 
@@ -508,7 +497,6 @@ JGL091122
 
 <!-- pàgina 16 -->
 
-JGL091122 
 
 <mark>durada no sigui superior a quatre anys.</mark> 
 
@@ -542,7 +530,6 @@ JGL091122
 
 <!-- pàgina 17 -->
 
-JGL091122 
 
 # **<mark>Fonaments de dret</mark>** 
 
@@ -570,7 +557,6 @@ JGL091122
 
 <!-- pàgina 18 -->
 
-JGL091122 
 
 # **<mark>TEMES SOBREVINGUTS</mark>** 
 
@@ -602,7 +588,6 @@ JGL091122
 
 <!-- pàgina 19 -->
 
-JGL091122 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -638,7 +623,6 @@ JGL091122
 
 <!-- pàgina 20 -->
 
-JGL091122 
 
 <mark>l´Ajuntament de Tiana de data 30 d'agost de 2022.</mark> 
 

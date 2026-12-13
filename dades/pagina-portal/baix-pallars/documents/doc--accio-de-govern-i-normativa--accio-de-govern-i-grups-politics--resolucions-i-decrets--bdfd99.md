@@ -148,8 +148,6 @@ ajuntamentdibaixpallars. ddi.net
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
-Signatura 1 de 1
-David Saro Arroyo
 
 Per descarregar una còpia d'aquest document pot consultar la segient url:
 Codi Segur de Validació 0376963a5ace46ff959bC65003111bbb001
@@ -161,8 +159,6 @@ Metadades Origen: Origen administració Estat d'elaboració: Original
 
 (12/08/2020 ÍTINENT D'ALCALDIA
 
-Signatura 1 de 1
-David Saro Arroyo
 
 HS
 
@@ -228,20 +224,15 @@ Codi Segur de Validació
 
 0376963a5aC246ff9590C65b03111bbb001
 
-Uri de validació
 
 htips://simplifica.diputaciolleida.es/validador/verificadorfirma. aso 2NodeAbsisini-186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 4 -->
 
 12/08/2020 Í TINENT D'ALCALDIA
 
-Signatura 1 de 1
-David Saro Arroyo
 
 ss
 
@@ -281,7 +272,6 @@ Així ho mano i signo.
 Gerri de la Sal, 11 d'agost de 2020,
 
 El 1er Tinent d'Alcalde
-David Saro Arroyo
 
 Document signat electrònicament
 
@@ -297,11 +287,8 @@ Codi Segur de Validació
 
 0376963a5ac0461f9590C655031115b0b001
 
-Uri de validació
 
 httos://simplifica,diputaciolleida.es/validador/verificadorfirma. asp2NodeAbsisini-186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 

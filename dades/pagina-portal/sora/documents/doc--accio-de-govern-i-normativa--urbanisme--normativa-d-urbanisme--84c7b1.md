@@ -64,9 +64,7 @@ https://www.gencat.cat/dogc
 
 2/10 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8325 - 25.1.2021 
 
 CVE-DOGC-A-21013062-2021 
 
@@ -92,19 +90,14 @@ NNUU_cat.pdf
 
 (21.013.062) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/10 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8325 - 25.1.2021 
 
 CVE-DOGC-A-21013062-2021 
 
@@ -128,19 +121,14 @@ Atès que el municipi de Sora es troba en zona vulnerable per contaminació de n
 
 1 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/10 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8325 - 25.1.2021 
 
 #### CVE-DOGC-A-21013062-2021 
 
@@ -168,19 +156,14 @@ Com a mesura compensatòria a aquestes ampliacions s’enderrocaran edificacions
 
 2 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/10 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8325 - 25.1.2021 
 
 CVE-DOGC-A-21013062-2021 
 
@@ -212,19 +195,14 @@ El projecte se subjectarà al procediment de l’article 49 de la Llei d’urban
 
 3 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 6 -->
 
 6/10 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8325 - 25.1.2021 
 
 CVE-DOGC-A-21013062-2021 
 
@@ -258,19 +236,14 @@ Els talussos generats per l’aparició de nous volums seran degudament revegeta
 
 4 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 7 -->
 
 7/10 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8325 - 25.1.2021 
 
 CVE-DOGC-A-21013062-2021 
 
@@ -304,19 +277,14 @@ El possible manteniment de maquinària d’obra es realitzarà en espais adequat
 
 5 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 8 -->
 
 8/10 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8325 - 25.1.2021 
 
 CVE-DOGC-A-21013062-2021 
 
@@ -344,19 +312,14 @@ Pel que fa a l’ús ramader, únicament s’admetran les actuacions següents p
 
 6 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 9 -->
 
 9/10 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8325 - 25.1.2021 
 
 CVE-DOGC-A-21013062-2021 
 
@@ -382,19 +345,14 @@ Article 114. Obres
 
 7 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 10 -->
 
 10/10 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8325 - 25.1.2021 
 
 CVE-DOGC-A-21013062-2021 
 
@@ -414,9 +372,6 @@ Les determinacions d’aquest document entraran en vigor a partir de la publicac
 
 8 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 

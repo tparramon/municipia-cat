@@ -57,7 +57,6 @@ _1. Si la sol·licitud d'iniciació no reuneix els requisits que assenyala l'art
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -153,7 +152,6 @@ Fent ús de les atribucions que tinc atorgades per l’art. 53.1.r del Decret Le
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 

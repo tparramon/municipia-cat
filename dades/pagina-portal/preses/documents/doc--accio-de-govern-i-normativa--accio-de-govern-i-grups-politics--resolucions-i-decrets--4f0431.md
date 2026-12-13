@@ -42,7 +42,6 @@ CPISR-1 C CPISR-1 C PERE VILA Rafael Berga FRIGOLA
 
 <!-- pàgina 2 -->
 
-Núm. exp: 31 - 01 11 006 9/2017 
 
 _3. Justificació, des del punt de vista del planejament territorial, que les actuacions a dur a terme no afectaran de forma clara els valors que motiven la protecció especial._ 
 
@@ -88,7 +87,6 @@ Cinquè - El Ple de l’Ajuntament, en sessió ordinària de 25 de maig de 2017,
 
 <!-- pàgina 3 -->
 
-Núm. exp: 31 - 01 11 006 9/2017 
 
 sotmetre l’expedient a informació pública pel termini d’un mes, mitjançant edicte al BOP de Girona i a la seu electrònica de l’Ajuntament i simultàniament sol·licitar els informes sectorials corresponents, de conformitat amb el què disposa l’article 53 del Decret 64/2014 pel qual s’aprova el Reglament sobre protecció de la legalitat urbanística. 
 
@@ -110,7 +108,6 @@ Per tot l’anterior, conclou, cal considerar que la viabilitat ambiental del pr
 
 <!-- pàgina 4 -->
 
-Núm. exp: 31 - 01 11 006 9/2017 
 
 Sisè – Finalitzat el període d’informació pública amb data 11/07/2017 l’arquitecte tècnic municipal informa que la proposta millora la correcció de l’impacte visual i tal com diuen els informes de l’ OTAA i del propi Parc Natural de la Zona Volcànica de la Garrotxa, es redueix l’impacte visual i per tant cal entendre que no es produeixen efectes que empitjorin els valors de protecció del propi Parc Natural, motiu pel qual informa favorablement la proposta i interessa es presenti davant la Comissió Territorial d’Urbanisme de Girona. 
 

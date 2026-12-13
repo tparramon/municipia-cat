@@ -78,7 +78,6 @@ Els substituts podran exigir del contribuent l’import de la quota tributària 
 
 2. La derivació de responsabilitat requerirà que, prèvia audiència de l’interessat, es dicti acte administratiu, en els termes previstos a la Llei general tributària. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -106,7 +105,6 @@ El termini de resolució dels expedients corresponents serà de sis mesos des de
 
 - **c)** S’aplicarà una bonificació del 95% en la quota de l’impost, quan el cost de la instal.lació de la xarxa de captació, transformació i distribució representi el 90% del cost del projecte. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -140,7 +138,6 @@ El tipus de gravamen serà del 3 per 100. S’estableix una quota mínima per co
 
 2. El sol·licitant d’una llicència o la persona que presenti una declaració responsable o una comunicació prèvia per a realitzar les construccions, instal·lacions o obres que constitueixen el fet imposable de l’impost haurà de presentar en el moment de la sol·licitud 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -162,7 +159,6 @@ Els efectes de les autoliquidacions complementàries seran els mateixos que els 
 
 6. Quan, sense haver-se sol·licitat, concedit o denegat la llicència preceptiva ni presentada la declaració responsable o la comunicació prèvia, s’iniciï la construcció, instal·lació o obra, l’Ajuntament practicarà una liquidació provisional a compte, la base de la qual es determinarà d’acord amb el que es preveu a l’apartat 3 anterior. A aquests efectes, per pròpia iniciativa o a requeriment de l’Ajuntament, l’interessat haurà de presentar un pressupost, visat prèviament pel Col·legi Oficial corresponent quan això constitueixi un requisit preceptiu. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -190,7 +186,6 @@ Cas que de la liquidació resultés un import a retornar, s’ordenarà la devol
 
 1. Si la gestió, la inspecció i la recaptació del tribut han estat delegades total o parcialment en la Diputació de Barcelona, les normes contingudes als articles anteriors seran aplicables a les actuacions que ha de fer l’Administració delegada. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -212,7 +207,6 @@ Aquesta ordenança fiscal aprovada pel Ple en sessió celebrada a Balenyà el di
 
 Vist i plau, L’alcalde La secretària interventora Carles Valls Arnó Miriam Menéndez Galceran 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -252,7 +246,6 @@ Els coeficients correctors que es faran servir són el següents:
 
 ## **1.1.** **<u>En edificacions de nova planta i addicions</u>** 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 9 -->
 
@@ -290,7 +283,6 @@ NOTA: Aquests coeficients no cal que siguin multiplicadors dels de nova planta
 
 ## **2.1.** **<u>Edificació</u>** 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 10 -->
 
@@ -316,7 +308,6 @@ C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: ba
 |-Paviments amb drenatge.|0,10|
 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 11 -->
 
@@ -359,5 +350,4 @@ El pressupost de referència dels enderrocs s’obtindrà de la fórmula següen
 |-Altures de més de 10 metres.|0,15|
 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

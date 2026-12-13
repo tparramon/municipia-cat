@@ -56,9 +56,7 @@ El pressupost de despeses corrents (cap. 1 a 5) és de 563.953,99 €.
 
 <!-- pàgina 2 -->
 
-y
 
-Ajuntament de Susqueda
 
 El pressupost general per a 2023 es presenta anivellat. La suma dels capítols 1 a 5
 d'ingressos és superior a la suma dels capítols 1 a 5 de despeses en 9.235,48 € els
@@ -110,9 +108,7 @@ Locals, aprovat pel Reial decret Legislatiu 2/2004, de 5 de març .
 
 <!-- pàgina 3 -->
 
-y
 
-Ajuntament de Susqueda
 
 e La Disposició Final 313 de la Llei 17/2012, de 27 de desembre, de
 pressupostos generals de l'Estat per a l'any 2013.
@@ -155,9 +151,7 @@ Sistema Europeu de Comptes Nacionals i regionals (SEC- 10).
 
 <!-- pàgina 4 -->
 
-y
 
-Ajuntament de Susqueda
 
 INGRESSOS PRESSUPOST 2023
 CAPÍTOL I IMPOSTOS DIRECTES 379.390,92
@@ -188,9 +182,7 @@ CAPÍTOL IX PASSIUS FINANCERS
 
 <!-- pàgina 5 -->
 
-y
 
-Ajuntament de Susqueda
 
 . PROPOSTA
 COMPLIMENT ESTABILITAT PRESSUPOSTÀRIA: PRESSUPOST
@@ -245,9 +237,7 @@ TOTAL AJUSTOS SEC
 
 <!-- pàgina 6 -->
 
-y
 
-Ajuntament de Susqueda
 
 CAPÍTOL I CAPÍTOL II CAPÍTOL III
 Previsió 2022 0,91 0,00 6,76
@@ -286,9 +276,7 @@ TOTAL AJUSTOS INEXECUCIÓ
 
 <!-- pàgina 7 -->
 
-y
 
-Ajuntament de Susqueda
 
 Càlcul del compliment de la Regla de la despesa
 
@@ -335,9 +323,7 @@ on es va aprovar mantenir suspeses les regles fiscals durant el 2023.
 
 <!-- pàgina 8 -->
 
-y
 
-Ajuntament de Susqueda
 
 PREVISIÓ PRESSUPOST
 2022 2023
@@ -379,9 +365,7 @@ TOTALS 222.877,25 63.441,78
 
 <!-- pàgina 9 -->
 
-y
 
-Ajuntament de Susqueda
 
 PREVISIÓ / PRESSUPOST
 
@@ -431,9 +415,7 @@ per la qual es desenvolupen les obligacions de subministrament
 
 <!-- pàgina 10 -->
 
-y
 
-Ajuntament de Susqueda
 d'informació previstes en la Llei Orgànica 2/2012, de 27 d'abril,
 d'Estabilitat pressupostària i sostenibilitat financera mitjançant l'Ordre
 

@@ -53,7 +53,6 @@ Montserrat Bonet Rafart
 <!-- pàgina 2 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -84,7 +83,6 @@ Per la vàlida constitució del Ple és necessària l’assistència d’un ter�
 <!-- pàgina 3 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -121,7 +119,6 @@ Desenvolupament de la sessió i acords:
 <!-- pàgina 4 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -150,7 +147,6 @@ de 2014.
 <!-- pàgina 5 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -181,7 +177,6 @@ de 2014.
 <!-- pàgina 6 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -212,7 +207,6 @@ Ajuntament  de Ciutadilla Plaça major, 1 25341 Ciutadilla
 <!-- pàgina 7 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -247,7 +241,6 @@ Atès que el procediment de modificació de les Ordenances fiscals s’ha d’aj
 <!-- pàgina 8 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -276,7 +269,6 @@ Durant el citat termini els interessats podran examinar l’expedient i presenta
 <!-- pàgina 9 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -311,7 +303,6 @@ Es proposa al Ple i aquest aprovar per 4 vots a favor i, per tant per unanimitat
 <!-- pàgina 10 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -340,7 +331,6 @@ Aquest Ajuntament necessita realitzar l’exercici de les competències previste
 <!-- pàgina 11 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -365,7 +355,6 @@ L'encàrrec no suposa una cessió de la titularitat de les competències municip
 <!-- pàgina 12 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -400,7 +389,6 @@ b. Garantir l'accessibilitat de l'Ajuntament per a la gestió material de les co
 <!-- pàgina 13 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -435,7 +423,6 @@ c. Mantenir els nivells d'operativitat adequats per al correcte accés tan de l'
 <!-- pàgina 14 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -478,7 +465,6 @@ d. Garantir l'accessibilitat de tots els ciutadans del municipi a les eines elec
 <!-- pàgina 15 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -511,7 +497,6 @@ Per tot l’esmentat es proposa al Ple municipal i aquest aprova per 4 vots a fa
 <!-- pàgina 16 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -538,7 +523,6 @@ Atès que així mateix, tenint en compte el que estableix l’esmentada Llei de 
 <!-- pàgina 17 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -557,7 +541,6 @@ Atès que l’Ajuntament i ASPCAT, volen crear un nou marc de cooperació intera
 <!-- pàgina 18 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -582,7 +565,6 @@ Es proposa al Ple Municipal de l’Ajuntament de Ciutadilla, i aquest aprova per
 <!-- pàgina 19 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -611,7 +593,6 @@ L’e-FACT es basa en un model que simplifica les relacions administració-prove
 <!-- pàgina 20 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -644,7 +625,6 @@ Convençut que tota comunitat ciutadana, mitjançant la veu del seus òrgans rep
 <!-- pàgina 21 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -669,7 +649,6 @@ L’Alcalde informa dels següents assumptes:
 <!-- pàgina 22 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 
@@ -692,7 +671,6 @@ La Sra. Ramon, així mateix, comenta que des de l’AMPA es vol demanar a l’Aj
 <!-- pàgina 23 -->
 
 ```
-Acta Ple 28/10/2014
 ```
 
 

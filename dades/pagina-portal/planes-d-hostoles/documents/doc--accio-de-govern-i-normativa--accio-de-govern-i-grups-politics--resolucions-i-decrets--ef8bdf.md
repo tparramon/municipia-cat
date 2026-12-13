@@ -68,7 +68,6 @@ C/ Rvd. Ramon Costa,1 17172 Les Planes d'Hostoles Tel. 972 44 80 06 Fax 972 44 8
 
 Vall d’Hostoles 
 
-La Garrotxa 
 
 desembre, reguladora de les Hisendes Locals, en matèria de Pressupostos, es tindran en compte els conceptes següents: 
 
@@ -113,9 +112,7 @@ A la vista de la normativa que es cita i de les dades aportades,
 
 # **Ajuntament de les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
-La Garrotxa 
 
 Pel que fa al **Resultat Líquid de Tresoreria (Romanent de tresoreria):** 
 
@@ -157,9 +154,7 @@ L’any 2023 aquest ajuntament es va acollir el mecanisme de finançament per al
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
-La Garrotxa 
 
 **Tercer.-** Posar la documentació aprovada a disposició dels serveis econòmics per a que juntament amb els comptes de l’entitat, aquesta Presidència pugui rendir els comptes que posteriorment es sotmetran a la Comissió Especial de Comptes per a que es procedeixi a elaborar el preceptiu informe sobre el compte general de la Corporació corresponent a l’exercici de 2023. 
 

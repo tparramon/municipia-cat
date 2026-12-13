@@ -37,11 +37,9 @@ Pla de Prevenció de Drogues i Usos Problemàtics de Pantalles de la Mancomunita
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ALTRES DADES 
 
@@ -79,11 +77,9 @@ Ester Puig Belmonte - Servei de Joventut i El Rusc, de prevenció de conductes d
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -133,11 +129,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 3 de 153**
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -174,7 +168,6 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 4 de 153**
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -214,11 +207,9 @@ _President de la Mancomunitat la Plana_
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -244,11 +235,9 @@ El present Pla s’inscriu en una trajectòria de treball consolidada en l’àm
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -276,7 +265,6 @@ El Pla inclou tant el consum de drogues legals i il·legals com les addicions co
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -296,11 +284,9 @@ Aquest Pla es configura, finalment, com una eina estratègica per consolidar i a
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -334,11 +320,9 @@ Les primeres intervencions i formes de prevenció van adoptar un «model biològ
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -362,11 +346,9 @@ Finalment, cal fer una diferenciació conceptual entre el fenomen de les drogues
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -385,7 +367,6 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 11 de 153**
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -455,11 +436,9 @@ ALTRES DADES Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 13 de 153**
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -493,7 +472,6 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 14 de 153**
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -519,11 +497,9 @@ l’oferta i la promoció de substàncies que poden generar dependència, així 
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -555,11 +531,9 @@ El Pla Local de Prevenció d’Addiccions i Usos Problemàtics de Pantalles de l
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -592,11 +566,9 @@ Figura 2. Objectius de Desenvolupament Sostenible (ODS). Font: Objetivos de desa
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -628,7 +600,6 @@ Pel que fa al nivell màxim de formació assolit per la població d’Aiguafreda
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -660,7 +631,6 @@ Pel que fa a les nacionalitats d’origen de la població d’El Brull, al munic
 
 <!-- pàgina 20 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -694,11 +664,9 @@ Pel que fa al nivell màxim de formació assolit per la població de Muntanyola.
 
 <!-- pàgina 21 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -738,11 +706,9 @@ Pel que fa a les nacionalitats d’origen de la població, van residir l’any 2
 
 <!-- pàgina 22 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -770,7 +736,6 @@ Pel que fa a les nacionalitats d’origen de la població de Sta. Eulàlia de Ri
 
 <!-- pàgina 23 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -808,7 +773,6 @@ Pel que fa al nivell màxim de formació assolit per la població de Tona. L’a
 
 <!-- pàgina 24 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -852,7 +816,6 @@ IDENTIFICADORS
 
 Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -893,11 +856,9 @@ La renda familiar disponible presenta diferències significatives entre municipi
 
 <!-- pàgina 26 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -933,11 +894,9 @@ Tots ells se situen clarament per sobre de la mitjana comarcal. **Només Baleny�
 
 <!-- pàgina 27 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -962,11 +921,9 @@ L’anàlisi del nivell educatiu mostra que una part important dels municipis de
 
 <!-- pàgina 28 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -1006,11 +963,9 @@ El servei El Rusc desenvolupa accions formatives dirigides a diferents col·lect
 
 <!-- pàgina 29 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -1054,11 +1009,9 @@ Aquest eix inclou els recursos d’atenció directa del servei, orientats a la d
 
 <!-- pàgina 30 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -1106,11 +1059,9 @@ En aquest apartat exposem altres plans de diferents àrees de governs en els qua
 
 <!-- pàgina 31 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -1158,7 +1109,6 @@ IDENTIFICADORS
 
 Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -1186,11 +1136,9 @@ Si tenim en compte el curs acadèmic que les persones enquestades van indicar, l
 
 <!-- pàgina 33 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -1224,11 +1172,9 @@ La Comissió Tècnica s’ha constituït com un espai de treball i participació
 
 <!-- pàgina 34 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -1257,11 +1203,9 @@ _Taula 2. Serveis participants en les entrevistes a agents clau._
 
 <!-- pàgina 35 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -1325,7 +1269,6 @@ IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de p
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 **NO REQUEREIX SIGNATURES** 
 
@@ -1375,7 +1318,6 @@ IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de p
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ALTRES DADES 
 
@@ -1421,7 +1363,6 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 37 de 153**
 
 <!-- pàgina 38 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -1473,7 +1414,6 @@ IDENTIFICADORS
 
 Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -1499,7 +1439,6 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 39 de 153**
 
 <!-- pàgina 40 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -1519,11 +1458,9 @@ mirada realista, contextualitzada i alineada amb les necessitats del territori. 
 
 <!-- pàgina 41 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -1537,7 +1474,6 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 41 de 153**
 
 <!-- pàgina 42 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -1601,11 +1537,9 @@ Les tasques del grup motor són:
 
 <!-- pàgina 43 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -1654,11 +1588,9 @@ La Comissió Tècnica és l’òrgan de debat i participació de les problemàti
 
 <!-- pàgina 44 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -1699,7 +1631,6 @@ Aquesta traçabilitat és el resultat d'un procés de treball rigorós i continu
 
 <!-- pàgina 45 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
@@ -1707,7 +1638,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ALTRES DADES 
 
@@ -1722,7 +1652,6 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 45 de 153**
 
 <!-- pàgina 46 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
@@ -1730,7 +1659,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ALTRES DADES 
 
@@ -1750,13 +1678,11 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 46 de 153**
 
 <!-- pàgina 47 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
 **NO REQUEREIX SIGNATURES** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ALTRES DADES 
 
@@ -1774,13 +1700,11 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 47 de 153**
 
 <!-- pàgina 48 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
 **NO REQUEREIX SIGNATURES** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ALTRES DADES 
 
@@ -1798,11 +1722,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 48 de 153**
 
 <!-- pàgina 49 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ESTAT 
 
@@ -1821,11 +1743,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 49 de 153**
 
 <!-- pàgina 50 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ESTAT 
 
@@ -1843,11 +1763,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 50 de 153**
 
 <!-- pàgina 51 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ESTAT 
 
@@ -1867,11 +1785,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 51 de 153**
 
 <!-- pàgina 52 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -1903,11 +1819,9 @@ ESTAT **NO REQUEREIX SIGNATURES**
 
 <!-- pàgina 54 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ESTAT 
 
@@ -1927,11 +1841,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 54 de 153**
 
 <!-- pàgina 55 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -1949,11 +1861,9 @@ ESTAT
 
 <!-- pàgina 56 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ESTAT 
 
@@ -1976,11 +1886,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 56 de 153**
 
 <!-- pàgina 57 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 **NO REQUEREIX SIGNATURES** 
 
@@ -1997,11 +1905,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 57 de 153**
 
 <!-- pàgina 58 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ESTAT 
 
@@ -2018,11 +1924,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 58 de 153**
 
 <!-- pàgina 59 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ALTRES DADES 
 
@@ -2039,11 +1943,9 @@ ESTAT
 
 <!-- pàgina 60 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ESTAT 
 
@@ -2061,11 +1963,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 60 de 153**
 
 <!-- pàgina 61 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2083,7 +1983,6 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 61 de 153**
 
 <!-- pàgina 62 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -2103,11 +2002,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 62 de 153**
 
 <!-- pàgina 63 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 **NO REQUEREIX SIGNATURES** 
 
@@ -2126,11 +2023,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 63 de 153**
 
 <!-- pàgina 64 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 **NO REQUEREIX SIGNATURES** 
 
@@ -2148,11 +2043,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 64 de 153**
 
 <!-- pàgina 65 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2171,11 +2064,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 65 de 153**
 
 <!-- pàgina 66 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2215,7 +2106,6 @@ Aquest format homogeni facilita la lectura comparada de les accions entre àmbit
 
 <!-- pàgina 67 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
@@ -2225,7 +2115,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ALTRES DADES 
 
@@ -2252,11 +2141,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 67 de 153**
 
 <!-- pàgina 68 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2288,11 +2175,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 68 de 153**
 
 <!-- pàgina 69 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2322,11 +2207,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 69 de 153**
 
 <!-- pàgina 70 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2357,11 +2240,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 70 de 153**
 
 <!-- pàgina 71 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2398,7 +2279,6 @@ IDENTIFICADORS
 
 Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2429,11 +2309,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 72 de 153**
 
 <!-- pàgina 73 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2462,11 +2340,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 73 de 153**
 
 <!-- pàgina 74 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2497,11 +2373,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 74 de 153**
 
 <!-- pàgina 75 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2532,7 +2406,6 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 75 de 153**
 
 <!-- pàgina 76 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -2554,11 +2427,9 @@ ESTAT
 
 <!-- pàgina 77 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2589,11 +2460,9 @@ ESTAT
 
 <!-- pàgina 78 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2626,11 +2495,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 78 de 153**
 
 <!-- pàgina 79 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2661,11 +2528,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 79 de 153**
 
 <!-- pàgina 80 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2696,11 +2561,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 80 de 153**
 
 <!-- pàgina 81 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ESTAT 
 
@@ -2740,7 +2603,6 @@ IDENTIFICADORS
 
 Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2768,11 +2630,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 82 de 153**
 
 <!-- pàgina 83 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2802,11 +2662,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 83 de 153**
 
 <!-- pàgina 84 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2836,11 +2694,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 84 de 153**
 
 <!-- pàgina 85 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2870,11 +2726,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 85 de 153**
 
 <!-- pàgina 86 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2905,11 +2759,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 86 de 153**
 
 <!-- pàgina 87 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -2938,7 +2790,6 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 87 de 153**
 
 <!-- pàgina 88 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
@@ -2948,7 +2799,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ALTRES DADES 
 
@@ -2975,11 +2825,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 88 de 153**
 
 <!-- pàgina 89 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3010,11 +2858,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 89 de 153**
 
 <!-- pàgina 90 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3045,11 +2891,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 90 de 153**
 
 <!-- pàgina 91 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3079,11 +2923,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 91 de 153**
 
 <!-- pàgina 92 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3113,11 +2955,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 92 de 153**
 
 <!-- pàgina 93 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3146,11 +2986,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 93 de 153**
 
 <!-- pàgina 94 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3181,11 +3019,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 94 de 153**
 
 <!-- pàgina 95 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3216,11 +3052,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 95 de 153**
 
 <!-- pàgina 96 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3250,11 +3084,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 96 de 153**
 
 <!-- pàgina 97 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3285,11 +3117,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 97 de 153**
 
 <!-- pàgina 98 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3320,11 +3150,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 98 de 153**
 
 <!-- pàgina 99 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3353,11 +3181,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 99 de 153**
 
 <!-- pàgina 100 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ESTAT 
 
@@ -3388,11 +3214,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 100 de 153**
 
 <!-- pàgina 101 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3422,11 +3246,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 101 de 153**
 
 <!-- pàgina 102 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3457,11 +3279,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 102 de 153**
 
 <!-- pàgina 103 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3491,11 +3311,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 103 de 153**
 
 <!-- pàgina 104 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3525,11 +3343,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 104 de 153**
 
 <!-- pàgina 105 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3558,11 +3374,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 105 de 153**
 
 <!-- pàgina 106 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3593,11 +3407,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 106 de 153**
 
 <!-- pàgina 107 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3627,11 +3439,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 107 de 153**
 
 <!-- pàgina 108 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3662,11 +3472,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 108 de 153**
 
 <!-- pàgina 109 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3695,7 +3503,6 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 109 de 153**
 
 <!-- pàgina 110 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
@@ -3703,7 +3510,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ALTRES DADES 
 
@@ -3731,7 +3537,6 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 110 de 153**
 
 <!-- pàgina 111 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
@@ -3741,7 +3546,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ALTRES DADES 
 
@@ -3768,11 +3572,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 111 de 153**
 
 <!-- pàgina 112 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3803,7 +3605,6 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 112 de 153**
 
 <!-- pàgina 113 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
@@ -3813,7 +3614,6 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ALTRES DADES 
 
@@ -3841,11 +3641,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 113 de 153**
 
 <!-- pàgina 114 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3875,11 +3673,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 114 de 153**
 
 <!-- pàgina 115 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3912,11 +3708,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 115 de 153**
 
 <!-- pàgina 116 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3947,11 +3741,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 116 de 153**
 
 <!-- pàgina 117 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -3980,11 +3772,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 117 de 153**
 
 <!-- pàgina 118 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -4013,11 +3803,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 118 de 153**
 
 <!-- pàgina 119 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -4047,7 +3835,6 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 119 de 153**
 
 <!-- pàgina 120 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -4085,11 +3872,9 @@ Tal com es detalla a _“Guia Pràctica d’Avaluació dels Plans Locals de Prev
 
 <!-- pàgina 121 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -4133,11 +3918,9 @@ Les tècniques del Rusc seran les responsables de recollir, registrar i actualit
 
 <!-- pàgina 122 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -4175,7 +3958,6 @@ Existeixen diferents dissenys per poder dur a terme una avaluació de resultats,
 
 <!-- pàgina 123 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -4211,11 +3993,9 @@ Els indicadors s'han dissenyat per mesurar, segons la naturalesa de cada acció,
 
 <!-- pàgina 124 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ALTRES DADES 
 
@@ -4236,11 +4016,9 @@ La informació derivada d'aquest procés d'avaluació servirà per mesurar el gr
 
 <!-- pàgina 125 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -4352,11 +4130,9 @@ mentales y Otros Trastornos Adictivos EDADES y ESTUDES. Madrid: Ministerio de Sa
 
 <!-- pàgina 127 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -4386,11 +4162,9 @@ World Health Organization. (2022). World mental health report: Transforming ment
 
 <!-- pàgina 128 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -4452,11 +4226,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 128 de 153**
 
 <!-- pàgina 129 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -4486,11 +4258,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 129 de 153**
 
 <!-- pàgina 130 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -4538,7 +4308,6 @@ IDENTIFICADORS
 
 Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -4578,11 +4347,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 131 de 153**
 
 <!-- pàgina 132 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -4626,11 +4393,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 132 de 153**
 
 <!-- pàgina 133 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -4678,7 +4443,6 @@ IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de p
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ALTRES DADES Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 134 de 153** 
 
@@ -4714,11 +4478,9 @@ ALTRES DADES Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 134 de 153**
 
 <!-- pàgina 135 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -4762,11 +4524,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 135 de 153**
 
 <!-- pàgina 136 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -4802,7 +4562,6 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 136 de 153**
 
 <!-- pàgina 137 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -4836,11 +4595,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 137 de 153**
 
 <!-- pàgina 138 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -4872,11 +4629,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 138 de 153**
 
 <!-- pàgina 139 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -4914,11 +4669,9 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 139 de 153**
 
 <!-- pàgina 140 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -4942,7 +4695,6 @@ Codi per a validació: **GTPST-T4MGM-5ICXS Pàgina 140 de 153**
 
 <!-- pàgina 141 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -5022,11 +4774,9 @@ Selecciona **només una** de les següents:
 
 <!-- pàgina 142 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 ESTAT 
 
@@ -5110,7 +4860,6 @@ Cigarretes electròniques (vapers)
 
 <!-- pàgina 143 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -5196,11 +4945,9 @@ a una sola “calada”, sinó a fumar almenys unes quantes “calades” seguid
 
 <!-- pàgina 144 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -5284,11 +5031,9 @@ Selecciona **només una** de les següents:
 
 <!-- pàgina 145 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -5374,11 +5119,9 @@ Selecciona **només una** de les següents:
 
 <!-- pàgina 146 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -5784,11 +5527,9 @@ verificació pot comprovar la validesa de la signatura electrònica dels documen
 
 <!-- pàgina 148 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -5850,7 +5591,6 @@ Selecciona **totes** les que corresponguin:
 
 <!-- pàgina 149 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -5936,7 +5676,6 @@ Selecciona **només una** de les següents:
 
 <!-- pàgina 150 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
@@ -6002,11 +5741,9 @@ Selecciona només una de les següents:
 
 <!-- pàgina 151 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -6074,11 +5811,9 @@ Selecciona només una de les següents:
 
 <!-- pàgina 152 -->
 
-IDENTIFICADORS Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
 **DOCUMENT** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 
@@ -6152,7 +5887,6 @@ IDENTIFICADORS
 
 Nº Entrada: **1011** , Data: **15/10/2026 13:03:00** , Data de presentació: **15/10/2026 13:03:00** 
 
-ADJUNT (TD99): **ADJUNT_ANNEX_TGEN0001_TGEN0001_17994048_Pla_de _Prevenci__M._La_Plana_v2.pdf_15102026** 
 
 SIGNATURES 
 

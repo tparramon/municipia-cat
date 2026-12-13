@@ -87,7 +87,6 @@ _3. Art. 16.2 RD 1463/2007 Art. 15.3.e) OHAP/2105/2012 Art. 4.1.b).6 RD 128/2018
 
 ## **_INFORMO_** 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 3 -->
 
@@ -121,7 +120,6 @@ _DOCUMENT SIGNAT ELECTRÒNICAMENT_
 
 **_1. Ajust per recaptació d'ingressos capítol 1-3_** 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 4 -->
 
@@ -163,7 +161,6 @@ C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 |||_20.007,01_|_695.227,31_|**_2,88%_**|
 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 5 -->
 
@@ -201,7 +198,6 @@ Vist el Compte de Recaptació per conceptes, exercicis i número de càrrec, tan
 |Interessos de demora||612,86|||
 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 6 -->
 
@@ -233,7 +229,6 @@ El Consell Comarcal té actualment a la plantilla una plaça en règim funcionar
 
 3. El Ple del Consell Comarcal, en la seva sessió de data 16 de març de 2021 va aprovar inicialment la modificació de l’ordenança fiscal número 6, reguladora de la taxa per la prestació dels serveis d’assistència tècnica municipal als ajuntaments i altres ens públics de la comarca del   Ripollès.   Aquesta   modificació   ha   esdevingut definitiva,   en   no   haver-se   presentat reclamacions durant el període d’exposició pública. El text refós de l’ordenança aprovada ha estat publicat al Butlletí oficial de la província de Girona núm. 91 de data 13 de maig de 2021. 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 7 -->
 
@@ -261,7 +256,6 @@ De conformitat amb l’article 48.8 de la Llei 40/2015, els convenis es perfecci
 
 II. L’article 110.3 de la Llei 26/2010, de Règim jurídic i de procediment de les administracions públiques de Catalunya determina que els convenis s’han de publicar 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 8 -->
 
@@ -293,7 +287,6 @@ _El senyor_ **_JOAQUIM COLOMER CULLELL_** _, president del Consell Comarcal del 
 
 **_4._** _En data 2 d’agost de 2021, es va signar el Conveni entre l’Ajuntament de Molló i el Consell Comarcal del Ripollès per a la prestació del servei d’assistència tècnica d’enginyer municipal per part del Consell Comarcal._ 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 9 -->
 
@@ -323,7 +316,6 @@ _I perquè així consti, i en prova de conformitat amb aquesta Addenda de modifi
 
 **Cinquè.** Facultar l’Alcalde per subscriure l’Addenda al Conveni i tots aquells documents que es derivin d’aquest acord. 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 10 -->
 
@@ -347,7 +339,6 @@ _El pagament de l’import total s’efectuarà durant el primer trimestre de l�
 
 _Per adoptar el contingut que es proposa a c ontinuació:_ 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 11 -->
 
@@ -367,7 +358,6 @@ III. L’article 25.1. c) del Decret legislatiu 4/2003, de 4 de novembre, pel qu
 
 IV. El Consell d’Alcaldes del Consell Comarcal del Ripollès, en sessió celebrada en data 18 de desembre de 2007, va acordar dictaminar favorablement sobre el Conveni de delegació de competències entre els ajuntaments de la comarca i el Consell Comarcal del Ripollès per a la prestació del servei de recollida de gossos abandonats 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 12 -->
 
@@ -395,7 +385,6 @@ _El pagament de l’import total s’efectuarà durant el quart trimestre de l�
 
 **Tercer.** Encomanar la publicació d’aquesta modificació del Conveni en el BOP de Girona i al web del Registre de convenis de col·laboració i cooperació de la Generalitat al Consell Comarcal del Ripollès. 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 13 -->
 
@@ -423,7 +412,6 @@ Comprovat que el candidat indicat reuneix totes i cadascuna de les condicions ex
 
 Atès que el procediment per al nomenament dels jutges de pau titulars i suplents està previst en els articles 99 a 103 de la Llei Orgànica 6/1985, d’1 de juliol, del Poder Judicial, i en el Reglament 3/1995, de 7 de juny, i que correspon al Plenari 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 14 -->
 
@@ -451,7 +439,6 @@ I, d’altra banda,  cal assenyalar  que aquest risc d’exclusió financera va 
 
 La garantia de l’accés als serveis financers no es pot deixar en mans de les pròpies entitats financeres. El fet de no incorporar el factor humà de l’atenció als clients a la gestió de la seva activitat i prioritzar l’eficiència financera ha portat a l’actual situac ió de falta d’empara de persones i territoris. 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 15 -->
 
@@ -477,7 +464,6 @@ Els municipis també hem de ser part activa d’aquest moviment en defensa dels 
 
 **Cinquè.-** Donar suport a la iniciativa del Govern de la Generalitat  que ha presentat una Proposició de Llei per a garantir el servei de caixer automàtic en els municipis en risc d’exclusió financera. Aquesta garantia s’haurà de fer, tal i com es descriu en el text  de  la proposta, a càrrec de les pròpies entitats financeres de manera voluntària 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat
 
 <!-- pàgina 16 -->
 
@@ -501,4 +487,3 @@ L’alcalde aixeca la sessió, de la qual, com a secretària, estenc aquesta act
 
 Signat electrònicament, 
 
-C/ Sant Sebastià, 2 – 17868 MOLLÓ – T. 972.74.03.87– www.mollo.cat

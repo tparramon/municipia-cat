@@ -60,7 +60,6 @@ La sessió està presidida per l’Alcalde President, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL120924 
 
 **<mark>D’ESCENARI I SUPORT DELS CONCERTS DE FESTA MAJOR. 14.EXPEDIENT 2849/2024. CONTRACTACIÓ MENOR PER AL SUBMINISTRAMENT DE MOTXILLES AMB ESTAMPACIÓ PER A L'ENRUCADA 2024</mark>** 
 
@@ -94,7 +93,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 3 -->
 
-JGL120924 
 
 <mark>FETS</mark> 
 
@@ -154,7 +152,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 5 -->
 
-JGL120924 
 
 <mark>xarxes d’abastament d’aigua aprovat per la Diputació.</mark> 
 
@@ -196,7 +193,6 @@ De conformitat amb els preceptes citats anteriorment i altres de procedent i gen
 
 <!-- pàgina 6 -->
 
-JGL120924 
 
 la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -236,7 +232,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 7 -->
 
-JGL120924 
 
 <mark>import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -272,7 +267,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 8 -->
 
-JGL120924 
 
 **<mark>Primer</mark>** <mark>. Prorrogar el contracte del servei de gestió de l’Escola Municipal de Música i Dansa a la mercantil</mark> **<mark>FORMACIÓ ARTÍSTICA DE TIANA, SL</mark>** <mark>amb NIF B 64908932 per a una anualitat més.</mark> 
 
@@ -310,7 +304,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 9 -->
 
-JGL120924 
 
 <mark>serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -350,7 +343,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL120924 
 
 <mark>Tiana de data 17 d’octubre de 2023.</mark> 
 
@@ -388,7 +380,6 @@ Vist el document comptable provisional emès per intervenció.
 
 <!-- pàgina 11 -->
 
-JGL120924 
 
 ## **Fonaments de dret** 
 
@@ -424,7 +415,6 @@ Vist l’informe d’adjudicació de contractació menor de data 6/9/2024, obran
 
 <!-- pàgina 12 -->
 
-JGL120924 
 
 Vist el document comptable provisional emès per intervenció. 
 
@@ -464,7 +454,6 @@ Vist el document comptable provisional emès per intervenció.
 
 <!-- pàgina 13 -->
 
-JGL120924 
 
 ## **Fonaments de dret** 
 

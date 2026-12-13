@@ -78,8 +78,6 @@ Ajuntament de Caseres Registre d’Activitats de  Tractament Data: 23/01/2025 Ve
 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 3 -->
@@ -102,17 +100,13 @@ Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11
 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 4 -->
 
 Ajuntament de Caseres Registre d’Activitats de  Tractament 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 ### **<mark>Parts intervinents</mark>** 
 
@@ -129,17 +123,12 @@ Telèfon: 977-29-66-99
 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 5 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -198,17 +187,12 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 6 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -235,17 +219,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 6 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 7 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -302,8 +281,6 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 7 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 8 -->
@@ -321,17 +298,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 8 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 9 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -394,17 +366,13 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 10 -->
 
 Ajuntament de Caseres Registre d’Activitats de  Tractament 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 **Descripció general de les mesures tècniques i organitzatives de seguretat** 
 
@@ -413,17 +381,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 10 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 11 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -492,17 +455,12 @@ Registre de dades dels càrrecs electes, nomenaments, delegacions, renúncies, c
 11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 12 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -545,17 +503,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 12 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 13 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -612,17 +565,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 14 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -645,17 +593,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 14 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 15 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -710,17 +653,12 @@ Dades tractades:
 15 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 16 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -749,17 +687,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 16 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 17 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -814,17 +747,12 @@ Jutjats
 17 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 18 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -851,17 +779,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 18 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 19 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -922,17 +845,12 @@ Gestió del patrimoni de l'Ajuntament (béns patrimonials i de domini públic): 
 19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 20 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1005,17 +923,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 20 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 21 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1044,17 +957,13 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 21 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 22 -->
 
 Ajuntament de Caseres Registre d’Activitats de  Tractament 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 ### **<mark>9. Padró d’habitants</mark>** 
 
@@ -1105,17 +1014,12 @@ f) Número de document nacional d'identitat o, tractant-se d'estrangers:
 22 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 23 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1160,17 +1064,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 23 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 24 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1187,17 +1086,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 24 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 25 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1248,8 +1142,6 @@ No es preveuen
 25 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 26 -->
@@ -1273,17 +1165,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 26 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 27 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1340,17 +1227,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 27 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 28 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1377,17 +1259,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 29 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1448,17 +1325,12 @@ Dades tractades:
 29 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 30 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1495,17 +1367,12 @@ Termini: deu anys per a tota la documentació aportada pel licitador que resulti
 30 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 31 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1520,17 +1387,13 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 31 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 32 -->
 
 Ajuntament de Caseres Registre d’Activitats de  Tractament 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 ### **<mark>13. Registre general de documents</mark>** 
 
@@ -1583,8 +1446,6 @@ No es preveuen
 32 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 33 -->
@@ -1604,17 +1465,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 33 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 34 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1675,17 +1531,12 @@ No es preveuen
 34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 35 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1700,17 +1551,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 35 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 36 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1767,8 +1613,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 36 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 37 -->
@@ -1780,17 +1624,12 @@ el control de la transmissió de les dades i del seu transport i el control de l
 37 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 38 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1847,17 +1686,12 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 38 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 39 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1892,17 +1726,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 39 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 40 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1961,17 +1790,12 @@ Dades tractades:
 40 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 41 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2006,17 +1830,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 41 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 42 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2079,15 +1898,11 @@ Atorgament de poders, registre d’apoderaments, tramitar les reclamacions de re
 42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 43 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
 Registre d’Activitats de  Tractament Data: 23/01/2025 
 
@@ -2138,17 +1953,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 43 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 44 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2209,17 +2019,12 @@ Dades tractades:
 44 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 45 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2252,17 +2057,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 45 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 46 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2331,17 +2131,12 @@ Dades tractades:
 46 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 47 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2378,17 +2173,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 47 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 48 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2441,8 +2231,6 @@ Contractació, nomenaments, gestió de nòmines i complements retributius, indem
 48 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 49 -->
@@ -2514,17 +2302,12 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 49 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 50 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2547,17 +2330,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 50 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 51 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2622,17 +2400,12 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 51 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 52 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2659,17 +2432,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 52 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 53 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2728,13 +2496,10 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 53 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 54 -->
 
-Ajuntament de Caseres 
 
 Registre d’Activitats de  Tractament Data: 23/01/2025 Versió: V3 
 
@@ -2757,17 +2522,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 54 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 55 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2824,17 +2584,12 @@ Gestió del procediment de cobrament de tributs i ingressos de dret  públic de 
 55 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 56 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2859,17 +2614,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 56 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 57 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2924,17 +2674,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 57 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 58 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2957,17 +2702,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 58 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 59 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3026,8 +2766,6 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 59 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 60 -->
@@ -3057,17 +2795,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 60 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 61 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3124,17 +2857,12 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 61 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 62 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3167,17 +2895,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 62 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 63 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3228,17 +2951,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 63 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 64 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3265,17 +2983,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 64 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 65 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3328,17 +3041,13 @@ No es preveuen
 65 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 66 -->
 
 Ajuntament de Caseres Registre d’Activitats de  Tractament 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 #### **Termini previst per suprimir les diferents categories de dades** 
 
@@ -3355,17 +3064,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 66 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 67 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3422,17 +3126,12 @@ Gestió de Llicències per a tinença i conducció d'animals perillosos i sancio
 67 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 68 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3457,15 +3156,11 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 68 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 69 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
 Registre d’Activitats de  Tractament Data: 23/01/2025 
 
@@ -3526,8 +3221,6 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 69 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 70 -->
@@ -3543,17 +3236,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 70 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 71 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3612,17 +3300,12 @@ No es preveuen
 71 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 72 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3655,17 +3338,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 72 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 73 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3720,15 +3398,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 73 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 74 -->
 
 Ajuntament de Caseres Registre d’Activitats de  Tractament Data: 23/01/2025 
 
-Versió: V3 
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
@@ -3765,17 +3440,13 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 74 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 75 -->
 
 Ajuntament de Caseres Registre d’Activitats de  Tractament 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 ### **<mark>34. Gestió urbanística</mark>** 
 
@@ -3828,15 +3499,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 75 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 76 -->
 
 Ajuntament de Caseres Registre d’Activitats de  Tractament Data: 23/01/2025 
 
-Versió: V3 
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
@@ -3859,17 +3527,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 76 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 77 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3918,17 +3581,12 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 77 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 78 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3965,17 +3623,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 78 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 79 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4034,15 +3687,11 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 79 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 80 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
 Registre d’Activitats de  Tractament Data: 23/01/2025 
 
@@ -4085,17 +3734,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 80 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 81 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4154,15 +3798,12 @@ No es preveuen
 81 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 82 -->
 
 Ajuntament de Caseres Registre d’Activitats de  Tractament Data: 23/01/2025 
 
-Versió: V3 
 
 #### **Termini previst per suprimir les diferents categories de dades** 
 
@@ -4203,17 +3844,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 82 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 83 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4280,15 +3916,11 @@ Registre d’activitats. Registre d’activitats sanitàries.  Consultes i gesti
 83 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 84 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
 Registre d’Activitats de  Tractament Data: 23/01/2025 
 
@@ -4333,17 +3965,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 84 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 85 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4410,8 +4037,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 85 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 86 -->
@@ -4425,17 +4050,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 86 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 87 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4498,17 +4118,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 87 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 88 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4559,17 +4174,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 88 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 89 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4630,17 +4240,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 89 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 90 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4697,17 +4302,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 90 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 91 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4768,17 +4368,12 @@ Legitimació: TRGPD:9.2.g) tractament necessari per raons d’interès públic
 91 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 92 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4805,17 +4400,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 92 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 93 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4872,17 +4462,12 @@ Publicació de les dades
 93 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 94 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4905,17 +4490,13 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 94 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 95 -->
 
 Ajuntament de Caseres Registre d’Activitats de  Tractament 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 ### **<mark>44. Arxiu i gestió documental</mark>** 
 
@@ -4972,8 +4553,6 @@ No es preveuen
 95 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 96 -->
@@ -4997,17 +4576,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 96 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 97 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -5054,15 +4628,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 97 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 98 -->
 
 Ajuntament de Caseres Registre d’Activitats de  Tractament Data: 23/01/2025 
 
-Versió: V3 
 
 #### **Termini previst per suprimir les diferents categories de dades** 
 
@@ -5081,17 +4652,12 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 98 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 99 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -5136,8 +4702,6 @@ Quan hagin transcorregut 3 mesos a partir que es rep la denúncia, sense iniciar
 99 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 100 -->
@@ -5157,17 +4721,12 @@ Així mateix, hi ha establert un procés de verificació, avaluació i revisió 
 100 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 101 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -5216,17 +4775,12 @@ Les dades es conserven en la UE.
 101 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 
 <!-- pàgina 102 -->
 
-Ajuntament de Caseres 
 
-Versió: V3 
 
-Data: 23/01/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -5245,7 +4799,5 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'A
 102 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jimenez-Castillejo Arriazu - DNI ** (SIG) el dia 11/02/2025 a les 11:48:31
 ```
 

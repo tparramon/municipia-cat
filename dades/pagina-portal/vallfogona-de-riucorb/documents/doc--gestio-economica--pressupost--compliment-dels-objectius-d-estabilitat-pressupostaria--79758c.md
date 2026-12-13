@@ -58,9 +58,7 @@ Carrer de la Font, 4 – Tel/Fax 977 88 00 00 – 43427 VALLFOGONA DE RIUCORB ( 
 5 
 
 
-AJUNTAMENT DE 
 
-VALLFOGONA DE RIUCORB 
 
 - Reglament núm.549/2013, del Parlament Europeu i del Consell, de 21 de maig (DOCE.2606-2013), que aprova el SEC 2010. 
 
@@ -116,9 +114,7 @@ e mail: ajuntament@vallfogonaderiucorb.cat
 6 
 
 
-AJUNTAMENT DE 
 
-VALLFOGONA DE RIUCORB 
 
 |||Execuciód'avals|0,00|
 |---|---|---|---|
@@ -170,9 +166,7 @@ Carrer de la Font, 4 – Tel/Fax 977 88 00 00 – 43427 VALLFOGONA DE RIUCORB ( 
 7 
 
 
-AJUNTAMENT DE 
 
-VALLFOGONA DE RIUCORB 
 
 |(-)Venda de terrenys i altresinversionsreals||0,00|0,00|
 |---|---|---|---|
@@ -220,9 +214,7 @@ Carrer de la Font, 4 – Tel/Fax 977 88 00 00 – 43427 VALLFOGONA DE RIUCORB ( 
 8 
 
 
-AJUNTAMENT DE 
 
-VALLFOGONA DE RIUCORB 
 
 # **3. Compliment de l’objectiu del deute públic:** 
 

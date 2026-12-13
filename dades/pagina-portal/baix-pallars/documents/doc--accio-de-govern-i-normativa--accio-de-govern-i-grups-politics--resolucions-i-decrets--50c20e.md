@@ -74,7 +74,6 @@ ajuntamentGibaixpallars.ddl.net
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 Tercer.- Tal com estableix l'article 21.1.n) de la Llei 7/1985, de 2 d'abril, Regula-
 dora de les Bases del Règim Local, l'òrgan competent per iniciar i resoldre el proce-
@@ -125,12 +124,10 @@ gim de recusació d'aquests.
 
 — Òrgan competent per a la resolució de l'expedient i norma que li atribueixi tal
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddi.net
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 competència, indicant la possibilitat de què el presumpte responsable pugui reco-
 nèixer voluntàriament la seva responsabilitat, amb els efectes previstos en l'article
@@ -180,12 +177,10 @@ Els fets constatats per funcionaris als quals es reconeix la condició d'Autorit
 es formalitzin en document públic, observant els requisits legals pertinents, tindran
 valor probatori, sense perjudici de les proves que en defensa dels respectius drets
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddl.net
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 o
 interessos puguin assenyalar o aportar els propis administrats.
@@ -237,7 +232,6 @@ ajuntamentGbaixpallars.ddi.net
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 infracció o les infraccions comeses i la sanció o les sancions que s'imposen, o bé la
 declaració de no existència d'infracció o responsabilitat.
@@ -299,12 +293,10 @@ Reglament sobre protecció de la legalitat urbanística.
 A petició de l'Ajuntament al present informe es valoren els fets constituents
 d'infracció per tal que l'Ajuntament pugui obrir expedient sancionador.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddi.net
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 Els responsables de l'execució de les obres són els que la llei del sòl 38/1999 de
 5 de novembre determina com els agents d'obra, en aquest cas el promotor o propietari
@@ -357,12 +349,10 @@ La valoració de la multa per aquesta infracció es valora d'acord al Decret
 64/2014 de 13 de maig, per aquesta valoració cal trobar els coeficients de la fórmula de
 l'article 137, MS RxXVSXGxC
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddl.net
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 R, apliquem el valor 10 perquè resulta de valor més exacte aplicar el coeficient
 sobre la superfície de sòl, art. 138.
@@ -413,12 +403,10 @@ Quart.- Nomenar com a Instructora del procediment sancionador a la Sra. Carme
 Fité Mentuy, funcionària interina del SAT del Consell Comarcal del Pallars Sobirà,
 sent Secretària d'aquest la de l'Ajuntament. Així mateix s'està a allò establert sobre
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddl.net
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 abstenció i recusació als article 23 i 24 de la Llei 40/2015, d'1 d'octubre, de Règim
 Jurídic del Sector Públic.
@@ -458,6 +446,5 @@ Josep M. Semino i Laguia
 
 Document signat electrònicament.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentdbaixpallars.ddl.net
 

@@ -52,7 +52,6 @@ Página **1** de **44**
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 8. Proposta d'aprovació d'una bonificació del 50% per vehicle històric, del vehicle amb matrícula [...], a favor del Sr. [...]. 
 
@@ -86,11 +85,9 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 
 
 23. Precs i preguntes. 
 
-Página **2** de **44**
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 Ho mana i signa l’alcalde, a les Preses, el 1 de juny de 2018 
 
@@ -124,11 +121,9 @@ E20180010094 de 31/05/2018 – Sol·licitud per poder fer ús de les instal·lac
 
 <mark>2.- El Parc Natural de la Zona Volcànica de la Garrotxa va inaugurar, al límit entre Olot i les Preses, un nou itinerari terapèutic, en honor a Salvador Grau i Tort, un referent en</mark> 
 
-Página **3** de **44**
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 <mark>la conservació de la natura de Catalunya, que va formar part del Departament de Medi Ambient des dels seus inicis.</mark> 
 
@@ -156,11 +151,9 @@ Motivat per la preocupació veïnal en relació a l’estat d’abandonament de 
 
 Els nous concessionaris del Bar de la Piscina (mateixos que el Quinze Ous), han revisat la maquinària instal.lada i proposen la millora d’algunes màquines en mal estat i mobiliari no homologat per a la restauració. S’acorda que del pressupost i proposta de maquinària presentada per l’empresa “Dos Serveis”, l’Ajuntament assumeixi el cost d’una (1) taula, un mòdul de 2 focs, un rentavaixellesr, 1 aigüera inoxidable, que en 
 
-Página **4** de **44**
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 total suposaria un cost de 3.369’-€ (+ IVA), que es finançarà amb càrrec al cànon de cobrament previst. 
 
@@ -190,11 +183,9 @@ _Primer.-_ Autoritzar, disposar i reconèixer l’obligació de la despesa (fase
 
 _Segon.-_ Autoritzar, disposar i reconèixer l’obligació de la despesa (fase ADO) i aprovar el pagament efectuat (fase P) de la relació de despeses adjunta (full de pagaments) que suma la quantitat **55.528,13 euros** (cinquanta-cinc mil cinc-cents vinti-vuit euros amb tretze cèntims d’euro) a càrrec de les corresponents aplicacions pressupostàries de l’exercici 2018 (exp. núm. 8/2018 ). 
 
-Página **5** de **44**
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 _Tercer.-_ Expedir les corresponents ordres de pagament contra la Tresoreria municipal en favor de les persones interessades que es detallen a les relacions de referència, d’acord amb la previsió i disponibilitats de la Tresoreria. 
 
@@ -228,11 +219,9 @@ _Tercer_ .- Notificar el present acord a l’interessat.
 
 Vist que es sol·licita la devolució de 2 trimestres, corresponents a l’IVTM 2018, per la baixa definitiva del vehicle següent: 
 
-Página **6** de **44**
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 ## [...] 
 
@@ -265,11 +254,9 @@ Vista la liquidació pendent següent:
 
 Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que 
 
-Página **7** de **44**
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
@@ -305,11 +292,9 @@ e) Garantia que s'ofereix.
 
 5. L'atorgament d'un fraccionament no pot comportar la devolució d'ingressos ja recaptats, i aquests tindran sempre la consideració de primer pagament a compte.” 
 
-Página **8** de **44**
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 Vist l’article 43.1 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
@@ -334,11 +319,9 @@ Vist que, en data 22 de maig de 2018, (REN núm. E2018010030), l’A.G. Assessor
 
 Atès que l’article 1.1 del Reial Decret 1247/1995, de 14 de juliol, pel qual s’aprova el Reglament de vehicles històrics determina que: 
 
-Página **9** de **44**
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 _“Podran ser considerats vehicles històrics a l'efecte d'aquest Reglament:_ 
 
@@ -364,11 +347,9 @@ _Segon.-_ Comunicar aquest acord a la Intervenció municipal als efectes de la s
 
 _Tercer_ .- Notificar els presents acords al interessat. 
 
-Página **10** de **44**
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 **9. Proposta de baixa del rebut 1801001572 i nova liquidació de 2 trimestres de l'IVTM 18 del vehicle [...], per baixa definitiva en data 16/04/2018, a favor de la Sra.** **<mark>[...].</mark>** 
 
@@ -394,11 +375,9 @@ _Tercer.-_ Comunicar el present acord als Serveis de Recaptació i Intervenció 
 
 _Quart.-_ Notificar els presents acords a l’interessat. 
 
-Página **11** de **44**
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 ## **10. Proposta de baixa dels rebuts 1406001912, 1506000311 i 1606000322, a nom del Sr. [...] (difunt), a XALOC i declaració d'extinció de la concessió del dret funerari sobre el nínxol núm 174 del cementiri municipal de les Preses.** 
 
@@ -421,11 +400,9 @@ _Primer.-_ Aprovar la relació de baixes dels rebuts **1406001912, 1506000311 i 
 
 _Segon.-_ Aprovar la declaració d'extinció de la concessió del dret funerari sobre el nínxol núm. 174 del cementiri municipal de les Preses. 
 
-Página **12** de **44**
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 _Tercer.-_ Comunicar el present acord als Serveis de Recaptació i Intervenció per la seva comptabilització o efectes oportuns. 
 
@@ -457,11 +434,9 @@ _Quart.-_ Notificar els presents acords a l’interessat.
 
 **12. Proposta d'aprovació d'una baixa de la liquidació d'IBI 2018 a nom de CONSTRUCCIONS PERE BARCONS SLU i alta de nova liquidació a nom del Sr. [...], per canvi de titularitat al cadastre amb efectes des de la data 18/09/2017,de l'habitatge ubicat al [...] de les Preses.** 
 
-Página **13** de **44**
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 Vista la instància presentada en data 10 de maig de 2018, (REN núm. 1-2018-0010872), on el Sr. <mark>[...]</mark> (en representació de CONSTRUCCIONS PERE BARCONS SLU), sol·licita la baixa de la liquidació d’IBI, corresponent a l’exercici 2018, de l’habitatge situat al <mark>[...],</mark> atès que es constata que, en la Direcció General del Cadastre de Girona a data 18/09/2017 es va fer efectiu el canvi de titularitat de l’habitatge a favor del Sr. [...] i <mark>[...]</mark> . 
 
@@ -492,11 +467,9 @@ La finca registral 1.337 és correspon amb les finques cadastrals següents: <ma
 
 Amb la instància acompanya una memòria de divisió redactada per l’enginyer tècnic topògraf <mark>[...]</mark> l’abril de 2018. 
 
-Página **14** de **44**
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 Així mateix acompanya minuta proforma del document públic que reflecteix la divisió de terrenys sol·licitada. 
 
@@ -524,11 +497,9 @@ _Segon_ .- Aprovar, sobre la finca de referència, la realització de la parcel�
 
 URBANA.- Porció de terreny de mil cinc-cents  setanta-vuit metres quadrats en terme de Les Preses, amb front al carrer <mark>[...]</mark> . Sobre part de  la  qual hi ha construït un edifici industrial compost  de  les següents plantes: planta  baixa,  superfícies:  planta semisoterrani, de tres-cents un  metres  amb  seixanta decímetres quadrats; planta baixa, de mil onze  metres amb seixanta decímetres quadrats; planta  primera,  de siscents dinou metres amb quinze decímetres quadrats; planta segona, de tres-cents vuitanta metres amb  cinquanta decímetres quadrats i planta tercera, de  dos-cents 
 
-Página **15** de **44**
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 setanta-un metres amb deu  decímetres  quadrats. La planta baixa està destinada a fabricació i  cambres i les restants plantes a  assecadors  de  llonganissa. Limita: <mark>[...]</mark> . 
 
@@ -558,11 +529,9 @@ Consta informe favorable emès pel secretari municipal.
 
 De la documentació que integra l'expedient s'infereix que l'actuació projectada és correcta i ajustada a dret  per tal com s'adequa plenament a les prescripcions i requisits exigits per  les vigents Normes Subsidiàries de Planejament de les Preses, aprovades definitivament per la Comissió Territorial d’Urbanisme de Girona en data 4 de desembre de 2002 (i Text refós aprovat pel Ple municipal en data 29 d’abril de 2003 
 
-Página **16** de **44**
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 i aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004. 
 
@@ -590,11 +559,9 @@ _Sisè_ .- Advertir que les condicions generals per a la present comunicació d�
 
 **2** - L’execució de les obres que empara la present llicència, amb tot allò no regulat expressament en aquestes condicions generals i a les particulars, s’haurà d’adaptar el que estableixen la llei i les ordenances Municipals. Aquesta llicència no eximeix el 
 
-Página **17** de **44**
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 sol·licitant d’obtenir d’altres administracions, les llicències que legalment corresponguin. 
 
@@ -620,11 +587,9 @@ sol·licitant d’obtenir d’altres administracions, les llicències que legalm
 
 **13** - L’import dels drets que aquesta llicència pot comportar, l’interessat haurà d’ingressar-lo a la **dipositaria municipal** abans del dia 20 del mes següent al d’aquesta notificació, en conformitat en el que disposa el reglament general de recaptació, sense perjudici d’aplicació dels recàrrecs de pròrroga i apressament consegüents si no ho efectua en l’esmentat termini. 
 
-Página **18** de **44**
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 **14** - En lloc visible de l’obra, haurà de figurar el **cartell** que es lliura amb la corresponent llicència. La infracció d’aquesta condició donarà lloc als perjudicis legals que causi. 
 
@@ -652,11 +617,9 @@ Vist l’informe de l’arquitecte tècnic municipal segons el qual el cost esti
 
 Atès que, d’acord amb l’article 21.1.q) de la Llei 7/1985, de 2 d’abril, reguladora de les Bases de règim local i l’article 53.1.r) del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, la competència per l’atorgament de les llicències correspon a l’Alcaldia. No obstant això, 
 
-Página **19** de **44**
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 aquesta competència va ser delegada a la Junta de govern local per l’Alcaldia en data 22 de juny de 2015. 
 
@@ -682,11 +645,9 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 **4** - Les obres hauran de concloure’s abans que s’esgoti el **termini de vigència** de la llicència que s’assenyalarà en concedir-se. Aquestes obres comprenen els interiors i a més les corresponents a les façanes. No es permetrà que les obres restin sense acabar, almenys en la seva part exterior. Si així esdevingués, l’autoritat Municipal adoptarà les disposicions que calguin per posar-hi remei, i podrà ordenar que se’n executin les indispensables per personal al servei de l’ajuntament, amb càrrec a l’interessat. 
 
-Página **20** de **44**
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 **5** - La comissió de govern podrà autoritzar, en casos justificats una o més **prorrogues** , sempre que l’interessat ho sol·liciti abans de finir el termini que es troba en curs i s’acreditin les taxes corresponents. De no existir pròrroga la llicència estarà caducada en acabar el termini de vigència, assenyalat a l’esmentada llicència. 
 
@@ -714,11 +675,9 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 
 
 _Setè.-_ Liquidar l’import de **177,24 euros** en concepte de: “taxa per la tramitació d’expedients de llicències urbanístiques, d’acord amb la vigent Ordenança fiscal núm.13”, “impost sobre construccions, instal·lacions i obres, d’acord amb la vigent Ordenança fiscal núm. 5”, “taxa per l’ocupació o aprofitament especial de la via pública, d’acord amb la vigent Ordenança fiscal núm. 19”. 
 
-Página **21** de **44**
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 ## **16. Proposta d'aprovació d'una ocupació de via pública al carrer Sant Sebastià, 8, sol·licitada per l'empresa Construccions Pere Barcons, SLU** 
 
@@ -757,11 +716,9 @@ _Tercer.-_ Notificar als interessats amb indicació dels recursos que poden inte
 
 En data 5 d'abril de 2018 (REN núm. 1-2018-000761-1) la Sra. <mark>[...]</mark> en nom propi, va sol·licitar es tingués per formulada i es donés conformitat a la Comunicació Ambiental a  l’Ajuntament de les Preses per l’obertura d’un centre de teràpies naturals, situat al [...] de les Preses. 
 
-Página **22** de **44**
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 Els serveis tècnics del Consell Comarcal de la Garrotxa en data 26 d’abril de 2018 (REN núm. 1-2018-001077-2 de data 10 de maig de 2018) han avaluat i considerat que les activitats professionals que es desenvolupen a l’habitatge particular resten exemptes de presentar la declaració responsable segons l’articulat de la LLEI 16/2015. 
 
@@ -787,11 +744,9 @@ Vist l’escrit presentat per la Sra. <mark>[...]</mark> , en data 29 de maig de
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
-Página **23** de **44**
 
 <!-- pàgina 24 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 _Primer.-_ Atorgar, a la Sra. <mark>[...]</mark> amb NIF núm. <mark>[...] u</mark> n dret funerari en règim de concessió per un període màxim de 50 anys, del nínxol número 96 del cementiri municipal de les Preses. 
 
@@ -821,11 +776,9 @@ _D’una part, l’alcalde, l’Il·lm. Sr. Pere Vila Frigola amb NIF. Núm._ <m
 
 _i d’altra  part  el Sr. Roberto G. Alonso amb NIF núm_ <mark>[...]</mark> _<mark>,</mark> president de l'Associació de companyies professionals de Dansa de Catalunya  actuant en nom de l'Associació domiciliada a Barcelona cr. Gutenberg 6, 2n 1a, 08035 amb NIF G64196918._ 
 
-Página **24** de **44**
 
 <!-- pàgina 25 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 _Totes elles, en l'exercici de les funcions que els hi estan legalment atribuïdes, reconeixent, mútuament i recíprocament la capacitat legal necessària per a l’atorgament d’aquest document._ 
 
@@ -853,11 +806,9 @@ _TERCER.- Vist el projecte preparat per les parelles de Ball 2018 i per tal d'es
 
 **_Tercer_** _.- Aniran a càrrec de l'Associació de companyies professionals de Dansa de Catalunya (ACPDC) dins el projecte Parelles de Ball 2018 pel que fa a les activitats programades a les Preses:_ 
 
-Página **25** de **44**
 
 <!-- pàgina 26 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 _1.-Els catxets de les companyies professionals previstes_ 
 
@@ -905,11 +856,9 @@ _I, en prova de conformitat i acceptació, les parts subscriuen aquest conveni d
 
 **_Roberto G. Alonso_** 
 
-Página **26** de **44**
 
 <!-- pàgina 27 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 ## **_Alcalde_** 
 
@@ -939,11 +888,9 @@ En relació amb l'expedient relatiu a la contractació per procediment obert de 
 
 ANTECEDENTS DE FET 
 
-Página **27** de **44**
 
 <!-- pàgina 28 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 PRIMER. La Junta de govern local, en la sessió ordinària de data 25 d'abril de 2018, va adoptar, entre d’altres, els següents acords: 
 
@@ -965,11 +912,9 @@ TERCER – En data 21 de maig de maig de 2018 en acte públic la Mesa de Contrac
 
 _PRIMER – Adjudicar provisionalment el CONTRACTE ADMINISTRATIU ESPECIAL PER A LA PRESTACIÓ DEL SERVEI D’INFORMACIÓ TURÍSTICA I LA GESTIÓ DE L’EDIFICI DE DE L’AVINGUDA DE L’ESTACIÓ, 23 DE LES PRESES, a L’ESCOLA D’ESQUÍ i MUNTANYA NORD-SUD, S.C, amb NIF J55282297, en tant que és l’única empresa licitadora i atès que la seva oferta s’ajusta al plec de clàusules administratives particulars que regeixein la licitació._ 
 
-Página **28** de **44**
 
 <!-- pàgina 29 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 _SEGON – Requerir L’ESCOLA D’ESQUÍ i MUNTANYA NORD-SUD, S.C, amb NIF J55282297, per tal que acompanyi la documentació relacionada a les clàusules 12ª del plec de clàusules administratives particulars que regeixen la referida licitació._ 
 
@@ -997,11 +942,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 1ª). És l’única oferta que s’ha presentat i la mateixa s’ajusta al plec de condicions que han regit la licitació, donant resposta a les necessitats que van donar lloc a la incoació de l’expedient de contractació. En síntesi l’adjudicatari es comproment a destinar una persona que amb respecte als horaris establerts al plec de condicions, inclús més 
 
-Página **29** de **44**
 
 <!-- pàgina 30 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 amplis, donarà servei a l’oficina de turisme. La resta de l’edifici el destinarà a activitats esportives per a ciclistes i  excursionistes incloent rutes a peu pel Volcà Racó, Xenacs, Parc de Pedra Tosca, Zona Volcànica, Puigsacalm..). Pel què respecte a la infraestructura es valora molt positivament el fet que el licitador sigui una empresa amb experiència al món dels esports de muntanya i el turisme, especialment la bicicleta, més tenint en compte que l’edifici de l’estació es troba al pas del bicicarril. Així mateix es valora positivament la infraestructura que ofereix per potenciar les Preses com a centre d’activitats de muntanya. 
 
@@ -1027,11 +970,9 @@ la Junta de govern local, en la sessió ordinària de data 25 d'abril de 2018, v
 
 _“En relació amb l'expedient relatiu a la contractació per procediment obert de la concessió del servei de bar i restaurant de la piscina municipal, s’emet el següent informe-proposta de resolució, de conformitat amb l'establert en l'article 175 del Reglament d'Organització, Funcionament i Règim Jurídic de les Entitats Locals, aprovat pel Reial decret 2568/1986, de 28 de novembre, amb base als següents,_ 
 
-Página **30** de **44**
 
 <!-- pàgina 31 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 _Les necessitats que es pretenen cobrir amb aquesta concessió són la prestació del servei de bar i restaurant amb terrassa de la piscina municipal, atès que la darrera concessió d’aquest servei ha expirat._ 
 
@@ -1059,11 +1000,9 @@ _SEGON. Aprovar els Plecs de Clàusules Administratives Particulars que regiran 
 
 _TERCER. Publicar l'anunci de licitació en el perfil de contractant amb el contingut contemplat en l'annex III de la Llei 9/2017 de 8 de novembre, de Contractes del Sector Públic._ 
 
-Página **31** de **44**
 
 <!-- pàgina 32 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 _QUART. Publicar en el perfil de contractant tota la documentació integrant de l'expedient de contractació, en particular el plec de clàusules administratives particulars i els annexos que corresponguin._ 
 
@@ -1093,11 +1032,9 @@ TERCER – En data 24 de maig de maig de 2018 en acte públic la Mesa de Contrac
 
 QUART – El requeriment de la documentació relacionada a la clàusula 19ª del plec de clàusules administratives particulars que regeixen la licitació va ser correctament evaquat per l’empresa TOSCA, S.C, 
 
-Página **32** de **44**
 
 <!-- pàgina 33 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 La Legislació aplicable a l'assumpte és la següent: 
 
@@ -1125,11 +1062,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 - Es posa en valor la importància del treball en equip i la voluntat de contractar, en la mesura del possible, personal de l’entorn i la previsió de tenir dos cambrers que combinaran les horaris per donar cobertura els 7 dies de la setmana. 
 
-Página **33** de **44**
 
 <!-- pàgina 34 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 - S’adjunta carta de preus, perfil del personal a contractar i calendari d’obertura, que proposa avançar-la una setmana (16 de juny respecte el 23 de juny que s’indica en els plecs) per a l’adaptació al funcionament. 
 
@@ -1161,11 +1096,9 @@ _Vist que el proppassat dia 29 de maig de 2018 es va procedir a la signatura del
 
 _Vist que es preveu que l’acta de replateig d’aquesta obra tingui lloc com a molt tard el proper 25 de juny de 2018._ 
 
-Página **34** de **44**
 
 <!-- pàgina 35 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 _Vist que amb motiu de la referida obra es realitzaran moviments de terres a tocar del camp de futbol de les Preses._ 
 
@@ -1195,11 +1128,9 @@ _És el que informo, malgrat tot la corporació acordarà allò que consideri m�
 
 Vista la memòria i el pressupost de l’obra redactada en data 29 de maig de 2018 per l’Enginyer Tècnic Agrícola <mark>[...]</mark> segons la qual el pressupost d’execució per contracte de l’obra corresponent a la fase 1 del projecte _Projecte Executiu per a la pavimentació amb gespa artificial i adequació de l’entorn del camp municipal de futbol de les Preses”_ ascendeix a 37.337,21’-€. 
 
-Página **35** de **44**
 
 <!-- pàgina 36 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 Vist l’informe emès per la Intervenció municipal de data 6 de juny, el qual acredita l’existència de consignació suficient per autoritzar la despesa amb càrrec a les aplicacions pressupostàries 1532/63159 i 933/62000. 
 
@@ -1229,11 +1160,9 @@ Consta informe  emès pel secretari municipal en data  06/06/2018.
 
 De la documentació que integra l'expedient s'infereix que l'actuació projectada és correcta i ajustada a dret  per tal com s'adequa plenament a les prescripcions i requisits exigits per  les vigents Normes Subsidiàries de Planejament de les Preses, aprovades definitivament per la Comissió Territorial d’Urbanisme de Girona en data 4 de desembre de 2002 (i Text refós aprovat pel Ple municipal en data 29 d’abril de 2003 
 
-Página **36** de **44**
 
 <!-- pàgina 37 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 i aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004. 
 
@@ -1263,11 +1192,9 @@ _Sisè_ .- Advertir que les condicions generals per a la present comunicació d�
 
 **3** - El **termini de vigència** de la llicència es comptarà a partir de la notificació a l’interessat de l’acord de concessió adoptat per la junta de govern, llevat que el 
 
-Página **37** de **44**
 
 <!-- pàgina 38 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 propi interessat sol·licités per escrit el contrari i es resolgués favorablement aquesta petició. 
 
@@ -1295,11 +1222,9 @@ propi interessat sol·licités per escrit el contrari i es resolgués favorablem
 
 **15** - Una vegada acabada l’obra l’interessat en el termini legal, haurà d’efectuar la corresponent **declaració d’alta** o variació de les condicions físiques de la finca, a efectes de la seva tributació en al **contribució** per riquesa urbana. 
 
-Página **38** de **44**
 
 <!-- pàgina 39 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 **16** - La present llicència només autoritza l’execució de les obres que s’hi esmenten, sense que en cap cas dispensi de tramitar amb les formalitats del cas la llicència corresponent als **usos** els quals es destinés l’immoble construït. 
 
@@ -1329,11 +1254,9 @@ _Primer_ .- Aprovar els referits llistats de devolució d’ingressos indeguts, 
 
 _Segon_ .- Comunicar el present acord als Serveis de Recaptació i Intervenció per la seva comptabilització o efectes oportuns. 
 
-Página **39** de **44**
 
 <!-- pàgina 40 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 _Tercer_ .- Notificar el present acord a l’interessat. 
 
@@ -1367,11 +1290,9 @@ I d’una altra part:
 
 **Primer.-** Que  es compromet a realitzar durant l’any 2018, tota una sèrie d’activitats 
 
-Página **40** de **44**
 
 <!-- pàgina 41 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 relacionades amb l’organització d’activitats culturals al municipi de les Preses. 
 
@@ -1408,11 +1329,9 @@ _Segon.-_ Facultar al Sr. alcalde per a la signatura del present conveni.
 
 _Tercer.-_ Publicar la present concessió a la Base de dades nacional de subvencions (BDNS). 
 
-Página **41** de **44**
 
 <!-- pàgina 42 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 _Quart.-_ Comunicar aquest acord a la Comissió de festes de les Preses. 
 
@@ -1442,11 +1361,9 @@ Vist l’informe emès per secretaria intervenció, així com les bases selectiv
 
 Atesa la delegació d’atribucions de l’Alcaldia a la Junta de Govern Local acordada per Decret d’Alcaldia número 29/2015, de 22 de juny, del qual es va donar compte al Ple en la sessió extraordinària celebrada en data 1 de juliol de 2015, i de la qual resulta la delegació, entre d’altres, de la competència per a l’aprovació de l’oferta d’ocupació d’acord amb el pressupost i la plantilla aprovats pel Ple, així com l’aprovació de les bases de les proves per a la selecció de personal i per als concursos de provisió de llocs de treball. 
 
-Página **42** de **44**
 
 <!-- pàgina 43 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -1488,11 +1405,9 @@ _Primer.-_ Adjudicar a ARICO FOREST, SLU, el contracte menor per l’adquisició
 
 _Segon.-_ Autoritzar i disposar aquesta despesa amb càrrec als codis d’aplicació pressupostaria 337/62000/2018 i 33/171/2018. 
 
-Página **43** de **44**
 
 <!-- pàgina 44 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/10, de data 06/06/2018 19:30:00_ 
 
 _Tercer.-_ Notificar aquests acord a _Arico Forest, SLU_ i a la resta de licitadors interessats. 
 
@@ -1510,5 +1425,4 @@ Vist i plau En dono fe L’ALCALDE SECRETARIA INTERVENCIÓ Pere Vila Frigola Raf
 
 Les Preses, data de la signatura electrònica. 
 
-Página **44** de **44**
 

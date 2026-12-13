@@ -100,9 +100,6 @@ Pàgina 1 de 15
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 DESENVOLUPAMENT DE LA SESSIÓ
 
@@ -162,16 +159,11 @@ s'assenyalen en l'Ordre EMO/185/2012, que per l'any 2013 són les seguents:
 
 Per tot l'exposat, i seguint el criteri que tradicionalment s'ha aplicat al municipi,
 
-Sessió Ordinària — 25.9.2012
-Pàgina 2 de 15
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT
 
-DE
 
-VILANOVA DE L'AGUDA
 PROPOSO AL PLE:
 
 Primer.- Aprovar en caràcter definitiu les festes locals corresponent al nostre municipi:
@@ -234,13 +226,9 @@ Informes:
 
 - Informe de Cultura (12.05.2009)
 
-Sessió Ordinària — 25.9.2012
-Pàgina 3 de 15
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT
-DE
 Ó VILANOVA DE L'AGUDA
 Aprovació Inicial:
 
@@ -294,13 +282,9 @@ ratificació de l'acord d'aprovació inicial del projecte, de data 19 d'agost de
 
 La documentació acreditativa d'aquestes actuacions es va remetre a la CTULL en data
 
-Sessió Ordinària — 25.9.2012
-Pàgina 4 de 15
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT
-DE
 , VILANOVA DE L'AGUDA
 
 23 de febrer de 2012 a fi de completar l'expedient.
@@ -357,14 +341,9 @@ perfil de les naus de referència.
 
 Per tot l'exposa't, revisats els documents que obren en l'expedient, i a fi de continuar
 
-Sessió Ordinària — 25.9.2012
-Pàgina 5 de 15
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 els tràmits per l'aprovació del projecte de referència,
 PROPOSO AL PLE:
@@ -417,14 +396,9 @@ quanties que correspongui percebre durant el mes de desembre com a consequència
 del la supressió la paga extraordinària i de la paga addicional del complement
 específic 0 pagues addicionals equivalents del mes de desembre de 2012.
 
-Sessió Ordinària — 25.9.2012
-Pàgina 6 de 15
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 Atès que l'epígraf 4t de l'esmentat article estableix que les quantitats derivades de la
 supressió de la paga extraordinària i de les pagues addicionals de complement
@@ -477,14 +451,9 @@ Llei 39/1988, de 28 de desembre, reguladora de les Hisendes Locals, i en complim
 del que determina l'article 2 del Reial Decret Llei 20/2012, de 13 de juliol, de mesures
 per garantir l'estabilitat pressupostaria i el foment de la competitivitat,
 
-Sessió Ordinària — 25.9.2012
-Pàgina 7 de 15
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 PROPOSO AL PLE:
 
@@ -537,13 +506,9 @@ PROPOSO AL PLE:
 
 Primer.- Aprovar el conveni de col-laboració entre l'Ajuntament de Vilanova de l'Aguda
 
-Sessió Ordinària — 25.9.2012
-Pàgina 8 de 15
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT
-DE
 , VILANOVA DE L'AGUDA
 i el Consorci d'Administració Oberta de Catalunya, per a la utilització dels serveis de
 seu i tauler electrònics, el qual té per objecte la regulació de les condicions en que
@@ -597,14 +562,9 @@ e Actuar davant de les companyies asseguradores per tal de que la valoració del
 danys i la indemnització consequent sigui d'acord amb la pèrdua de valor comercial
 de les produccions agràries assegurades.
 
-Sessió Ordinària — 25.9.2012
-Pàgina 9 de 15
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 e Que s'habiliti una partida extraordinària per facilitar crèdits amb bonificacions
 d'interessos per ajuda a la reposició de l'activitat productiva afectada negativament
@@ -655,14 +615,9 @@ urbanística al senyor Albert Marquilles Santamaria en representació de Marquil
 SCP, per la construcció d'una bassa de purins i reducció de la capacitat de bestiar
 d'una explotació ramadera ubicada al polígon 7, parcel-la 48 del T.M. de Vilanova de
 
-Sessió Ordinària — 25.9.2012
-Pàgina 10 de 15
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 l'Aguda.
 
@@ -716,14 +671,10 @@ pressupost de despeses de l'any 2012, les factures domiciliades del mes de julio
 Decret 51/2012 de 16 d'agost de 2012, mitjançant el qual s'aprova portar a terme les
 obres relatives a ampliació del cementiri de Vilanova de l'Aguda, mitjançant el
 
-Sessió Ordinària — 25.9.2012
-Pàgina 11 de 15
 
 <!-- pàgina 12 -->
 
 3 AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 procediment de contracte menor, amb el contractista Joan Antoni Parra López, per un
 import de 5.600,00 euros, 2.016,00 euros d'IVA.
@@ -780,13 +731,9 @@ incompleixen els terminis de l'article 200.4 de la Llei 30/2007, de 30 d'octubre
 Contractes del sector públic és de 16.634, 14 euros, els quals correspon a la quantitat
 de 9 factures. (S'adjunta a aquest informe la relació detallada de les factures, imports
 
-Sessió Ordinària — 25.9.2012
-Pàgina 12 de 15
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT
-DE
 : VILANOVA DE L'AGUDA
 
 individuals i el temps transcorregut des de la data de registre a 30/09/2010)."
@@ -840,16 +787,11 @@ individuals i el temps transcorregut des de la data de registre a 31/12/2011 )
 9 de juliol, de modificació de la Llei 3/2004, de 29 de desembre, per la qual
 s'estableixen mesures de lluita contra la morositat de les operacions comercial, en
 
-Sessió Ordinària — 25.9.2012
-Pàgina 13 de 15
 
 <!-- pàgina 14 -->
 
 sy
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 data 31 de març de 2012 l'import de les obligacions pendents de pagament que
 incompleixen els terminis de l'article 200.4 de la Llei 30/2007, de 30 d'octubre de
@@ -919,16 +861,11 @@ municipal a Guardiola 40.016,29
 
 Tenint en compte que aquesta actuació té un 9594 de subvenció PUOSC, així com que
 
-Sessió Ordinària — 25.9.2012
-Pàgina 14 de 15
 
 <!-- pàgina 15 -->
 
 LE
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 en la present sessió s'ha aprovat la certificació primera i única i s'ha acordat trametre-
 la al PUOSC, per que procedeixin a la fiscalització i al pagament. Per tant s'acorda
@@ -976,5 +913,3 @@ La Secretària
 
 Isabel Bobet Viladot Montserrat Fornells Solé ——
 
-Sessió Ordinària — 25.9.2012
-Pàgina 15 de 15

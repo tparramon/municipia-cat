@@ -50,7 +50,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL080524 
 
 **<mark>17.- EXPEDIENT 1389/2024. PROPOSTA DE DESPESA SERVEIS PREVENTIUS TAST I FM PETITA 2024</mark>** 
 
@@ -84,7 +83,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 3 -->
 
-JGL080524 
 
 <mark>Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48011 del pressupost vigent, "Ajuts Socials Habitatge", una despesa de 209,89 euros en concepte d’ajut deute subministrament Sermavi.</mark> 
 
@@ -116,7 +114,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 4 -->
 
-JGL080524 
 
 
 ## <mark>ACORDA:</mark> 
@@ -157,7 +154,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 5 -->
 
-JGL080524 
 
 ## <mark>Venda de refrescs</mark> 
 
@@ -197,7 +193,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 6 -->
 
-JGL080524 
 
 <mark>euros, de conformitat amb l’oferta presentada per registre num. 2024-E-RC-1695 en data de 19 d’abril de 2024.</mark> 
 
@@ -233,7 +228,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 7 -->
 
-JGL080524 
 
 ## **<mark>ACORDA:</mark>** 
 
@@ -271,7 +265,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 8 -->
 
-JGL080524 
 
 <mark>serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -311,7 +304,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 9 -->
 
-JGL080524 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 , de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -347,7 +339,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL080524 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 17 d’octubre de 2023.</mark> 
 
@@ -383,7 +374,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 11 -->
 
-JGL080524 
 
 <mark>calibració de sonòmetre.</mark> 
 
@@ -421,7 +411,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 12 -->
 
-JGL080524 
 
 ## **<mark>Antecedents de fet</mark>** 
 
@@ -459,7 +448,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 13 -->
 
-JGL080524 
 
 ## **<mark>17.- EXPEDIENT 1389/2024. PROPOSTA DE DESPESA SERVEIS PREVENTIUS TAST I FM PETITA 2024</mark>** 
 
@@ -497,7 +485,6 @@ JGL080524
 
 <!-- pàgina 14 -->
 
-JGL080524 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -533,7 +520,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 15 -->
 
-JGL080524 
 
 **<mark>Tercer.</mark>** <mark>Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -569,7 +555,6 @@ _<mark>2.- Planejament derivat aplicable:</mark>_
 
 <!-- pàgina 16 -->
 
-JGL080524 
 
 _<mark>no si estableix cap limitació. - Ordenança de Paisatge Urbà ES COMPLEIX 3.- El projecte</mark>_ 
 
@@ -603,7 +588,6 @@ _<mark>="Fonaments de dret 1.- Normativa planejament aplicable: Identificació p
 
 <!-- pàgina 17 -->
 
-JGL080524 
 
 - _<mark>La finca NO figura en la relació de bens protegits pel Pla Especial de Protecció i Catàleg del Patrimoni Arquitectònic i Ambiental de Tiana.( PEPCPAA).</mark>_ 
 
@@ -643,7 +627,6 @@ _<mark>="1.- Antecedents Promotor: I. M. F. Tècnics del projecte: P. A.</mark>_
 
 <!-- pàgina 18 -->
 
-JGL080524 
 
 _<mark>Ubicació de les obres: avda. Lluis Companys, X Descripció de les obres: CONSTRUCCIÓ PISCINA 16,50m2. Pressupost 29.649,74€</mark>_ 
 
@@ -693,7 +676,6 @@ _<mark>3. Previ al inici de les obres caldrà presentar el projecte d'execució 
 
 <!-- pàgina 19 -->
 
-JGL080524 
 
 <mark>- 1.185,98 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost).</mark> 
 
@@ -727,7 +709,6 @@ _<mark>Cal indicar que aquesta modificació no suposa en cap cas la variació de
 
 <!-- pàgina 20 -->
 
-JGL080524 
 
 _<mark>edificabilitat. INFORME S’informa FAVORABLEMENT LA MODIFICACIÓ DE L’EXPEDIENT CONDICIONS DE LA LLICÈNCIA</mark>_ 
 
@@ -795,7 +776,6 @@ _<mark>3. Previ al inici de les obres caldrà presentar el projecte d'execució 
 
 <!-- pàgina 22 -->
 
-JGL080524 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -832,7 +812,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 23 -->
 
-JGL080524 
 
 ## **<mark>26.- EXPEDIENT 851/2024.- ADJUDICACIÓ AUTORITZACIÓ ÚS PRIVATIU I EXPLOTACIÓ DEL BAR DEL PAVELLÓ I PISCINA MUNICIPAL.</mark>** 
 
@@ -864,7 +843,6 @@ JGL080524
 
 <!-- pàgina 24 -->
 
-JGL080524 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -898,7 +876,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 25 -->
 
-JGL080524 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 

@@ -81,7 +81,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 Fonaments de Dret:
 
@@ -155,7 +154,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 107.1 Els òrgans competents per incoar procediments de protecció de la legalitat urbanística
 vulnerada són:
@@ -227,7 +225,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Primer.- Incoar l'expedient per a l'adopció de mesures de restauració de la realitat
 física alterada per la realització de treballs amb maquinaria pesada, consistents en
@@ -292,7 +289,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 Així ho mano i signo.
 Gerri de la Sal, 10 de febrer de 2015,

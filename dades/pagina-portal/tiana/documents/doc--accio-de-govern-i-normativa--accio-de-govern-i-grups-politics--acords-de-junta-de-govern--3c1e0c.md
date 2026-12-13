@@ -44,7 +44,6 @@ JGL221221
 
 <!-- pàgina 2 -->
 
-JGL221221 
 
 <mark>procedeix a tractar els assumptes previstos a l’ordre del dia.</mark> 
 
@@ -68,7 +67,6 @@ JGL221221
 
 <!-- pàgina 3 -->
 
-JGL221221 
 
 <mark>TIN PELAEZ MONTERO amb NIF 38858132T, per la realització de tallers de Circ.(Exp.3341/21).</mark> 
 
@@ -89,7 +87,6 @@ JGL221221
 
 <!-- pàgina 4 -->
 
-JGL221221 
 
 <mark>SERVICIOS AMBIENTALES S.A.U. (SORIGUÉ), amb NIF A6520884, pels treballs d'enjardinament dels espais exteriors de l'edifici de l'Escola Bressol Municipal. (Exp. 3357/21)</mark> 
 
@@ -115,7 +112,6 @@ JGL221221
 
 <!-- pàgina 5 -->
 
-JGL221221 
 
 <mark>finca sita a l'Av. Joan Garí, xxx, treballs consistents en la reforma de la cuina amb afectació estructural, segons documentació presentada.</mark> 
 
@@ -143,7 +139,6 @@ JGL221221
 
 <!-- pàgina 6 -->
 
-JGL221221 
 
 **<mark>- Exp. 3373/21.-</mark>** <mark>Autoritzar a Edistribución Redes Digitales, S.L.U., de conformitat amb l’informe emès per l’Enginyera Municipal, per realitzar treballs consistents en la obertura i reposició de 18m de rasa per estesa de nova línia elèctrica de baixa tensió subterrània per a nou subministrament al Cr. Vistalegre, 16, segons documentació presentada.</mark> 
 
@@ -171,7 +166,6 @@ JGL221221
 
 <!-- pàgina 7 -->
 
-JGL221221 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 500 euros, s’aprova la següent liquidació:</mark> 
 
@@ -200,7 +194,6 @@ JGL221221
 
 <!-- pàgina 8 -->
 
-JGL221221 
 
 <mark>del Consell Comarcal, s'acorda:</mark> 
 
@@ -226,7 +219,6 @@ JGL221221
 
 <!-- pàgina 9 -->
 
-JGL221221 
 
 # **<mark>7.- CONTRACTE MENOR OBRES SORTIDES EMERGÈNCIA PAVELLÓ.</mark>** 
 
@@ -259,7 +251,6 @@ i By de Tiana
 
 Ú :
 a, E
-JGL221221
 certifico.
 
 Ajuntament de Tiana - Plaça de la Vila. 1 - 08391 Tiana (Barcelona) - CIF: P-0828200-F

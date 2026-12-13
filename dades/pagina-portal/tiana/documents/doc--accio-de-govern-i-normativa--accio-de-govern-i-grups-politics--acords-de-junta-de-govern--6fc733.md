@@ -44,7 +44,6 @@ ________________<br><!-- End of picture text -->
 
 <!-- pàgina 2 -->
 
-JGL050620 
 
 # **1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ** 
 
@@ -72,7 +71,6 @@ Atès que es valora positivament conveniar amb entitats que disposin de certa ex
 
 <!-- pàgina 3 -->
 
-JGL050620 
 
 seguretat establertes per a la situació de la COVID19 així com el protocol de lleure emès per la Generalitat, i acreditar la capacitació dels professionals, ràtios d’usuaris, assegurances, servei constant de neteja, protocols de seguretat i higiene. 
 
@@ -94,7 +92,6 @@ Aquestes subvencions es generen amb la voluntat d’evitar que les famílies mé
 
 <!-- pàgina 4 -->
 
-JGL050620 
 
 El programa pretén garantir l’accés a activitats d’estiu d’àmbits esportiu, artístic i de lleure sempre que es donin per una organització, entitat o empresa que col·labori amb l’Ajuntament de Tiana a ser assequible a qualsevol família, així com estar adherida al programa per a l’estiu 2020. 
 
@@ -122,7 +119,6 @@ Atès que l’apartat quart està dedicat a les condicions de reobertura al púb
 
 <!-- pàgina 5 -->
 
-JGL050620 
 
 _=” a. Les terrasses a l'aire lliure i que es troben en la via pública podran reobrir al 50% de les taules permeses i per a les que tenien llicència municipal d'ocupació. En tot cas s'haurà de respectar la deguda distància física de dos metres com a mínim entre taules. b. L'ajuntament podrà autoritzar una ampliació de l'espai públic municipal ocupat, prèvia sol·licitud de l'interessat i d'acord a l'informe tècnic emès a l'efecte. En aquest sentit es podran incrementar el número de taules, respectant, en tot cas, la proporció del 50% entre taules i superfície disponible i portant a terme un increment proporcional de l'espai públic en el mateix tram de la via en el que s'ubiqui la terrassa. c. L'ocupació màxima serà de 10 persones per taula o agrupació de taules permetent que es respecti la distància mínima de seguretat interpersonal de 2m. d. S'han de portar a terme les mesures d'higiene de l'art. 16 de l'Ordre SND/399/2020, de 9 de maig, per a la flexibilització de determinades restriccions d'àmbit nacional, establertes després de la declaració de l’Estat d’Alarma en aplicació de la fase 1 del Pla per a la transició cap a una nova normalitat.”=_ 
 
@@ -138,7 +134,6 @@ Atès que l’activitat complementària de terrassa es configura com a ocupació
 
 <!-- pàgina 6 -->
 
-JGL050620 
 
 obtenir la preceptiva llicència (article 82) i es regulen les ocupacions de la via pública en general (article 91) i les destinades a terrasses (article 101). 
 
@@ -160,7 +155,6 @@ Amb aquests antecedents i atenent que aquesta activitat complementària constitu
 
 <!-- pàgina 7 -->
 
-JGL050620 
 
 - De diumenge a dijous, tancament a les 22 hores durant la temporada d’hivern (d’1 de novembre a 31 de març) i a les 24 hores durant la temporada d’estiu (1 d’abril a 31 d’octubre). 
 
@@ -188,7 +182,6 @@ Aquests horaris tenen caràcter excepcional atesa la situació singular, i podra
 
 <!-- pàgina 8 -->
 
-JGL050620 
 
 I no havent més assumptes a tractar, s’aixeca la sessió essent  dos quarts de dues del migdia i s’estén la present acta que jo, el Secretari , certifico. 
 

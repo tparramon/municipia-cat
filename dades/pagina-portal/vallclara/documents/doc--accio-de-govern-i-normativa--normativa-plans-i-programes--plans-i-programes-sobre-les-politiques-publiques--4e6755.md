@@ -90,12 +90,10 @@ Pàgina i de ii
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 3 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |5.2|IDENTIFICACIÓ DELS ÀMBITS DE PLANIFICACIÓ...................................................................................... 75|
 |---|---|
@@ -118,12 +116,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 4 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ## **1. INTRODUCCIÓ I OBJECTIUS** 
 
@@ -147,12 +143,10 @@ Pàgina 1
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 5 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 Catalunya no n'ha quedat enrere. Tant el Govern de la Generalitat de Catalunya com les corporacions locals han anat assumint els compromisos que la Unió Europea ha acordat en matèria climàtica. Una assumpció que és en la base de la justificació de les successives convocatòries de subvencions als ens locals. Efectivament, des de l'any 2008, han estat sis les convocatòries de subvencions perquè els municipis facin efectives polítiques i accions de mitigació i adaptació al canvi climàtic. Fins ara, centenars de corporacions locals han estat beneficiades amb un import total de subvenció de 5,1 milions d'euros. Aquesta línia de subvencions ha contribuït decisivament a reduir les emissions de gasos amb efecte d'hivernacle dels nostres pobles i ciutats i, progressivament, a establir polítiques efectives d'adaptació als impactes. I cal continuar treballant en aquesta direcció. 
 
@@ -182,12 +176,10 @@ Pàgina 2
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 6 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 - Fomentar l'educació, la recerca, el desenvolupament i la transferència de tecnologia, i difondre el coneixement en matèria d'adaptació i mitigació del canvi climàtic. 
 
@@ -202,12 +194,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 7 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ## **2. CARACTERÍSTIQUES DEL MUNICIPI** 
 
@@ -232,12 +222,10 @@ Pàgina 4
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 8 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Mapa 2** . Distribució de les infraestructures i classificació del sòl del municipi. 
 
@@ -258,12 +246,10 @@ Pàgina 5
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 9 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Taula 1.** Climograma del municipi. 
 
@@ -289,12 +275,10 @@ Pàgina 6
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 10 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 Els vents dominants es registren en direcció O. La interacció dels vents amb les temperatures elevades i la baixa precipitació, pot accentuar la sequedat i les oscil·lacions tèrmiques, amb afectes en la vegetació i les condicions mediambientals. 
 
@@ -320,12 +304,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 11 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Mapa 4** . Distribució de l’altitud en el municipi. 
 
@@ -356,12 +338,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 12 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Mapa 5** . Distribució dels pendents en el municipi. 
 
@@ -403,12 +383,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 13 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |Sud|89|7|
 |---|---|---|
@@ -433,12 +411,10 @@ Pàgina 10
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 14 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Mapa 6** . Distribució de les orientacions en el municipi. 
 
@@ -459,12 +435,10 @@ Pàgina 11
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 15 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Mapa 7** . Distribució dels cursos fluvials en el municipi. 
 
@@ -482,12 +456,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 16 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Mapa 8** . Distribució de les zones potencialment inundables. 
 
@@ -505,12 +477,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 17 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Mapa 9** . Distribució de la naturalesa dels aqüífers en el municipi. 
 
@@ -538,12 +508,10 @@ Pàgina 14
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 18 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Mapa 10** . Distribució de la vulnerabilitat dels aqüífers en el municipi. 
 
@@ -566,12 +534,10 @@ Pàgina 15
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 19 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 (µg/m<sup>3</sup> ). La Unió Europea estableix els límits anuals d’aquests components en l’aire en 40 µg/m3 per a zones urbanes. 
 
@@ -605,12 +571,10 @@ Pàgina 16
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 20 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |Fruiters de secà|187,2|13,9|
 |---|---|---|
@@ -645,12 +609,10 @@ Pàgina 17
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 21 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 Els boscos registren una superfície de 510,7 hectàrees (38%) i es concentren majoritàriament en l’extrem sud del municipi. 
 
@@ -693,12 +655,10 @@ Pàgina 18
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 22 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 La distribució de la vegetació en el territori es localitza principalment en el sector sudest del municipi. 
 
@@ -718,12 +678,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 23 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Mapa 14** . Superfície municipal inclosa en espais naturals protegits. 
 
@@ -742,12 +700,10 @@ Pàgina 20
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 24 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Mapa 15** . Risc d’incendi forestal en el municipi. 
 
@@ -779,12 +735,10 @@ Pàgina 21
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 25 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |Rèptils|4|0,9|
 |---|---|---|
@@ -810,12 +764,10 @@ Pàgina 22
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 26 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Taula 9** . Classificació de les espècies exòtiques en el municipi. 
 
@@ -862,12 +814,10 @@ Pàgina 23
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 27 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 La categoria _en perill d'extinció_ inclou espècies que es troben en un risc imminent d'extinció en la seva àrea de distribució natural. Aquestes espècies representen el 5,9% del total d'espècies protegides. 
 
@@ -892,12 +842,10 @@ Pàgina 24
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 28 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 Les contades de Vallclara han acollit des del paleolític grups d’humans, de manera que cada civilització ha intervingut en el paisatge i ha deixat la seva empremta i llegat. Alguns estudis realitzats semblen indicar que el paisatge primitiu estava format per boscos de carrasca, roure i pins, però també hi havia la presència de bosquines d’arboç i llentiscle. Ja en el neolític alguns grups d’humans van començar a modelar el paisatge obrint espais per disposar de terres per a cultivar i a explotar els recursos naturals. Posteriorment els romans instauraren viles al llarg del riu Corb i també s’introduïren cultius bàsics, que han perdurant en el temps en les terres baixes de les serres. 
 
@@ -918,12 +866,10 @@ Pàgina 25
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 29 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ### **2.3 MEDI SOCIOECONÒMIC** 
 
@@ -961,12 +907,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 30 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Gràfic 1** _._ Evolució històrica de la població en el terme municipal. 
 
@@ -990,12 +934,10 @@ Pàgina 27
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 31 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Gràfic 2** . Distribució de la població per sexe i grups d’edat. 
 
@@ -1027,12 +969,10 @@ Pàgina 28
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 32 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Gràfic 4** . Saldo de naixements i defuncions i Saldo de migracions internes i externes en el municipi. 
 
@@ -1068,12 +1008,10 @@ Pàgina 29
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 33 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Gràfic 5** . Afiliacions a la Seguretat Social per sectors en el municipi en el primer trimestre de 2024. 
 
@@ -1097,12 +1035,10 @@ Pàgina 30
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 34 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Mapa 19** . Distribució de la tipologia de cultius en el municipi. 
 
@@ -1124,12 +1060,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 35 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Gràfic 6.** Distribució per sexe de les persones ocupades, aturades i pensionistes en el municipi. 
 
@@ -1161,12 +1095,10 @@ Pàgina 32
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 36 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 En quant als serveis sanitaris, disposa d’un consultori mèdic per a l’atenció de les primeres necessitats de salut de la població. En paral·lel, la farmàcia del poble, a les proximitats del consultori, ofereix servei farmacèutic als habitants del municipi. 
 
@@ -1191,12 +1123,10 @@ Pàgina 33
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 37 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 voltant s’estén una zona classificada com a sòl urbanitzable delimitat, que projecta el futur creixement de l’entramat urbà. 
 
@@ -1215,12 +1145,10 @@ Pàgina 34
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 38 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Gràfic 7.** Tipologia d’habitatges en el municipi. 
 
@@ -1248,12 +1176,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 39 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 En sòl urbà hi ha 0,6 hectàrees d'espais lliures i zones verdes, els quals proporcionen àrees de descans i esbarjo per als seus habitants. Aquests espais, que representen una extensió del 2% de l’espai urbà, són importants per a preservar el medi ambient i afavorir el benestar dels ciutadans, oferint l'oportunitat de gaudir de la natura i realitzar activitats recreatives. 
 
@@ -1275,12 +1201,10 @@ Pàgina 36
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 40 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Gràfic 8** . Evolució del volum d’aigua consumit en el municipi (m<sup>3</sup> /any). 
 
@@ -1311,12 +1235,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 41 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 A mesura que avança el temps, és essencial tenir en compte els efectes del canvi climàtic en la gestió de l'aigua. Amb l'increment de la temperatura mitjana i la reducció de les precipitacions anuals en el territori, es preveu que els reptes relacionats amb la gestió i l'abastament d'aigua augmentin. El monitoratge dels aqüífers locals, la seva gestió adequada i la moderació en els consums seran cada vegada més importants per fer front als períodes de sequera més freqüents. 
 
@@ -1348,12 +1270,10 @@ Pàgina 38
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 42 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 En la lluita contra el canvi climàtic, les iniciatives d'eficiència energètica i l'adopció de tecnologies sostenibles són essencials. La diversitat del consum d'energia en el municipi proporciona una base per a estratègies específiques en cada sector, amb l'objectiu de progressar cap a una comunitat més sostenible i amb una petjada ambiental més reduïda. 
 
@@ -1372,12 +1292,10 @@ Pàgina 39
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 43 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Taula 13** . Registre del consum i emissions energètiques anuals dels edificis en el municipi. 
 
@@ -1415,12 +1333,10 @@ Pàgina 40
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 44 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 recents (CTE 2006, CTE 2013, CTE 2019), accentuant la necessitat de modernitzar els edificis existents per reduir-ne l'impacte ambiental. 
 
@@ -1462,12 +1378,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 45 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Gràfic 11** . Generació de residus per càpita a diferents escales. 
 
@@ -1495,12 +1409,10 @@ Pàgina 42
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 46 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Gràfic 13.** Distribució de les fraccions en la recollida selectiva municipal (2022). 
 
@@ -1530,12 +1442,10 @@ Pàgina 43
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 47 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Gràfic 14.** Parc de vehicles en el municipi. 
 
@@ -1560,12 +1470,10 @@ Pàgina 44
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 48 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 Els desplaçaments interurbans responen a qüestions de mobilitat obligatòria, encapçalada per qüestions laborals i acadèmiques. En concret, pel que fa a desplaçaments per raó d’estudi, el 100% dels estudiants surten del municipi per acomplir amb la seva jornada acadèmica (Idescat, 2023). 
 
@@ -1594,12 +1502,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 49 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ||•<br>Desigualtats de gènere en el<br>mercat<br>laboral:<br>major<br>nombre<br>d’ocupats ipensionistes homes.||
 |---|---|---|
@@ -1621,12 +1527,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 50 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ## **3. ORGANITZACIÓ DE L’AJUNTAMENT I CAPACITAT D’ACTUACIÓ** 
 
@@ -1664,12 +1568,10 @@ Pàgina 47
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 51 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Taula 16** . Vigència dels plans d’emergència d’elaboració obligada o recomanada en el municipi. 
 
@@ -1712,12 +1614,10 @@ Pàgina 48
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 52 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 Aquests centres sanitaris proporcionen una àmplia gamma de serveis de salut primaris, incloent-hi assistència mèdica general, atenció a les urgències bàsiques i seguiment de malalties cròniques. També ofereixen una varietat d'altres serveis, com ara serveis de salut mental, serveis de planificació familiar, serveis de nutrició, serveis de treball social i serveis d'atenció mèdica a les minories. Aquests centres són una font important de serveis de salut per a les comunitats que serveixen. 
 
@@ -1748,12 +1648,10 @@ Pàgina 49
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 53 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ### **3.5 SÍNTESI: CAPACITAT D’ADAPTACIÓ** 
 
@@ -1774,12 +1672,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 54 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ## **4. RISCOS I VULNERABILITATS** 
 
@@ -1805,12 +1701,10 @@ Pàgina 51
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 55 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 D’aquesta manera, l’evolució dels nivells pluviomètrics es caracteritza per una major oscil·lació. Els anys amb registres superior als 45 mm i inferiors als 35 mm són cada vegada més habituals, revelant canvis imprevisibles en la distribució de les precipitacions. Una variabilitat en la quantitat de pluja any rere any que pot tenir implicacions importants en la gestió dels recursos hídrics i en els sectors que depenen de la disponibilitat d'aigua. 
 
@@ -1834,12 +1728,10 @@ Pàgina 52
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 56 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 En consonància amb les alteracions que està experimentant el municipi, el darrer informe de l’IPCC (Grup Intergovernamental sobre el Canvi Climàtic) ha posat de manifest la gran vulnerabilitat dels territoris de la mediterrània en el canvi climàtic. 
 
@@ -1871,12 +1763,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 57 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 A Catalunya, el _Primer informe sobre la generació d’escenaris climàtics regionalitzats per a Catalunya durant el segle XXI_ ha elaborat previsions específiques per a diverses zones, incloent-hi el Pirineu, l’interior i el litoral i prelitoral. Aquestes previsions són essencials per a la planificació de mesures d’adaptació i mitigació del canvi climàtic en cadascuna de les regions catalanes, així com a Vallclara, pertanyent a la zona interior de Catalunya. 
 
@@ -1905,12 +1795,10 @@ Pàgina 54
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 58 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ### **4.2 IDENTIFICACIÓ DELS RISCOS PROVOCATS PEL CANVI CLIMÀTIC** 
 
@@ -1962,12 +1850,10 @@ Pàgina 55
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 59 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 **Taula 20** . Factors per avaluar els riscos climàtics segons cadascuna de les variables. 
 
@@ -2004,12 +1890,10 @@ Pàgina 56
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 60 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |||C.2|Risc de disminució de la productivitat silvícola|
 |---|---|---|---|
@@ -2050,12 +1934,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 61 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 prèviament exposada, que es basa en l’estudi detallat de les variables de perill, exposició i vulnerabilitat. A la vegada, es consideraran cadascun dels factors que contribueixen a la configuració d’aquestes variables, presentades a la _Taula 21. Factors per avaluar els riscos climàtics segons cadascuna de les variables_ . 
 
@@ -2068,12 +1950,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 62 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ###### **Taula 22** . Avaluació dels riscos climàtics en el municipi. 
 
@@ -2092,12 +1972,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 63 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |Risc<br>de<br>desincronització<br>entre els cicles<br>biològics<br>d’espècies<br>interdependents|||•<br>Afectació<br>a<br>la<br>superfície<br>forestal (79,3%) i agrícoles<br>(20,1%),<br>comptabilitzades<br>també com a zones verdes<br>urbanes.<br>•<br>En<br>el<br>municipi<br>hi<br>ha<br>registrades<br>436<br>espècies<br>faunístiques<br>autòctones,<br>distribuïdes<br>en<br>9<br>grups.<br>Aquesta diversitat reflecteix la<br>coexistència  i la interacció<br>entre grups d’animals i cap els<br>hàbitats<br>i<br>recursos<br>on<br>conviuen.|•<br>Els insectes (68,6% del total<br>d’espècies), els ocells (24,1%) i<br>els<br>rèptils<br>(0,9%)<br>són<br>especialment vulnerables a la<br>desincronització<br>dels<br>seus<br>cicles biològics, ja que molts<br>insectes<br>són<br>pol·linitzadors<br>importants i molts ocells i rèptils<br>es nodreixen d’insectes.|•<br>Revertir la desincronització<br>entre els cicles biològics és<br>una tasca complexa i de<br>major escala. En aquest<br>cas, les principals mesures<br>municipals han de vetllar<br>per revertir l’escalfament<br>global.|
 |---|---|---|---|---|---|
@@ -2114,12 +1992,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 64 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Àmbit i risc**<br>**potencial**|**Perills climàtics**|**Impactes**|**Exposició**|**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
@@ -2133,12 +2009,10 @@ Pàgina 61
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 65 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Àmbit i risc**||||**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
@@ -2158,12 +2032,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 66 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Àmbit i risc**<br>**potencial**|**Perills climàtics**|**Impactes**|**Exposició**|**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
@@ -2177,12 +2049,10 @@ Pàgina 63
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 67 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Àmbit i risc**<br>**otencial**|**Perills climàtics**|**Impactes**|**Exposició**|**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
@@ -2201,12 +2071,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 68 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Àmbit i risc**<br>**otencial**|**Perills climàtics**|**Impactes**|**Exposició**|**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
@@ -2221,12 +2089,10 @@ Pàgina 65
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 69 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Àmbit i risc**<br>|**Perills climàtics**|**Impactes**|**Exposició**|**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
@@ -2243,12 +2109,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 70 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Àmbit i risc**<br>**otencial**|**Perills climàtics**|**Impactes**|**Exposició**|**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
@@ -2266,12 +2130,10 @@ Pàgina 67
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 71 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Àmbit i risc**|**Perills climàtics**|**Impactes**|**Exposició**|**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
@@ -2288,12 +2150,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 72 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Àmbit i risc**<br>**potencial**|**Perills climàtics**|**Impactes**|**Exposició**|**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
@@ -2312,12 +2172,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 73 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Àmbit i risc**||||**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
@@ -2338,12 +2196,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 74 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 L'anàlisi dels riscos derivats del canvi climàtic en el municipi revela una perspectiva essencial per a la planificació i la presa de decisions. La taula següent identifica els riscos resultants de les variables de perillositat climàtica, exposició i vulnerabilitat, classificant-los segons la seva potencialitat de risc: alta, mitjana o baixa. 
 
@@ -2375,12 +2231,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 75 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |Assegurances<br>i sector financer|F.1|Risc d’augmentar el cost<br>de la cobertura i de les<br>primes de perillositat de<br>les assegurances|Alta|Alta|Alta|**Alt**|
 |---|---|---|---|---|---|---|
@@ -2409,12 +2263,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 76 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ### **4.3 AVALUACIÓ DE LA VULNERABILITAT** 
 
@@ -2465,12 +2317,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 77 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ## **5. DIAGNOSI I IDENTIFICACIÓ D’ACCIONS** 
 
@@ -2496,12 +2346,10 @@ Pàgina 74
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 78 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ### **5.2 IDENTIFICACIÓ DELS ÀMBITS DE PLANIFICACIÓ** 
 
@@ -2533,12 +2381,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 79 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ### **5.3 ACCIONS D’ALTRES PLANS** 
 
@@ -2580,12 +2426,10 @@ Pàgina 76
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 80 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |PAES|Programa o protocol de manteniment dels<br>equipaments i infraestructures municipals|G.1 i H.1|Prevista<br>2018-2020|
 |---|---|---|---|
@@ -2627,12 +2471,10 @@ Pàgina 77
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 81 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |4.|Liderar la gestió per modernitzar la tecnologia tradicional<br>de reg i impulsar el reg de suport eficient per als cultius|E.1, E.2, E.3,<br>F.1 i H.2|Medi Ambient i<br>Agricultura|
 |---|---|---|---|
@@ -2670,12 +2512,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 82 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ## **6. PLA D’ACCIÓ** 
 
@@ -2707,12 +2547,10 @@ Pàgina 79
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 83 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ### **6.1 FITXES DE LES ACCIONS** 
 
@@ -2736,12 +2574,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 84 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Nº acció:**2|**Ampliar i combinar les solucions per a l’obtenció d’aigua**|
 |---|---|
@@ -2782,12 +2618,10 @@ Pàgina 81
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 85 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Nº acció:**3|**Aplicar**|**tarifes de subministram**|**ent amb criteris ambientals**|
 |---|---|---|---|
@@ -2808,12 +2642,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 86 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Nº acció:**4|**Liderar la gestió per modernitzar la tecnologia tradicional de reg i impulsar el reg**<br>**de suport eficient per als cultius**|
 |---|---|
@@ -2834,12 +2666,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 87 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Nº acció:**5|**Millorar l'aïllament tèrmic i l’eficiència energètica dels equipaments i edificis**<br>**municipals**|
 |---|---|
@@ -2879,12 +2709,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 88 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Nº acció:**6|**Instal·l**|**ar plaques solars fotovoltaiques a les cobertes dels edificis municipals**|
 |---|---|---|
@@ -2907,12 +2735,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 89 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Nº acció:**7|**Instal·l**|**ar calderes de biomassa forestal en els edificis municipals**|
 |---|---|---|
@@ -2934,12 +2760,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 90 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Nº acció:**8|**Instal·l**|**ar mecanismes d’esta**|**lvi d’aigua en els edificis i equipaments municipals**|
 |---|---|---|---|
@@ -2958,12 +2782,10 @@ Pàgina 87
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 91 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Nº acció:**9|**Liderar la gestió per millorar l'ecoeficiència, la protecció solar i l’augment del**<br>**confort tèrmic als habitatges.**|
 |---|---|
@@ -2985,12 +2807,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 92 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Nº acció:**10|**Elaborar programes per prevenir les situacions de pobresa energètica en els**<br>**grups socials més desfavorables**|
 |---|---|
@@ -3012,12 +2832,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 93 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Nº acció:**11|**Implantar el sistema porta a porta en la recollida de residus**|
 |---|---|
@@ -3039,12 +2857,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 94 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Nº acció:**12|**Liderar la gestió per implantar energies renovables per a l’autoconsum**|
 |---|---|
@@ -3066,12 +2882,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 95 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Nº acció:**13|**Elaborar criteris específics per al disseny de l’espai urbà**|
 |---|---|
@@ -3091,12 +2905,10 @@ Pàgina 92
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 96 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Nº acció:**14|**Aplicar**<br>**enfront**|**una gestió forestal que prioritzi la defensa i protecció dels boscos**<br>**el canvi climàtic**|
 |---|---|---|
@@ -3114,12 +2926,10 @@ Pàgina 93
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 97 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Nº acció:**15|**Redactar plans d'emergència i protocols d’actuació específics davant fenòmens**<br>**meteorològics extrems**|
 |---|---|
@@ -3141,12 +2951,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 98 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Nº acció:**17|**Ampliar el coneixement i la c**<br>**en els agents involucrats i la**|**onsciència en la relació entre canvi climàtic i salut**<br>**població**|
 |---|---|---|
@@ -3168,12 +2976,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 99 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Nº acció:**18|**Transferir coneixement sobre**<br>**primari**|**tecnologia i mesures de gestió a usuaris del sector**|
 |---|---|---|
@@ -3195,12 +3001,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 100 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 |**Nº acció:**19|**Atendre**<br>**que pro**|**el cicle de vida de les infraestructures de transport i fomentar mesures**<br>**moguin la mobilitat sostenible**|
 |---|---|---|
@@ -3223,12 +3027,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 101 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ### **6.2 EL COST DE NO ACTUAR** 
 
@@ -3256,12 +3058,10 @@ Pàgina 98
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 102 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 Pel que fa a la qualitat de l'aigua, les repercussions són també significatives. L'afectació de la qualitat pot posar en perill la salut pública i augmentar les despeses en tractament d'aigua per a la població. 
 
@@ -3290,12 +3090,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 103 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ##### **Energia** 
 
@@ -3327,12 +3125,10 @@ Pàgina 100
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 104 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 en sobresurt les onades de calor i altes temperatures, cada vegada més freqüents. D’altres fenòmens també són les pluges torrencials. 
 
@@ -3360,12 +3156,10 @@ Pàgina 101
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 105 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 Més enllà de l’impacte estructural, aquests fenòmens resulten en greus repercussions socials i econòmiques. I és que els danys provocats per fenòmens climàtics extrems, juntament a la necessitat d'adaptar els edificis al canvi climàtic, poden augmentar significativament els costos de l'habitatge. Això pot dificultar l'accés a l'habitatge per a la població, en especial per a les persones amb menys recursos. A la vegada que les àrees o edificacions més afectades per aquests mateixos riscos poden veure reduït el valor dels seus immobles, afectant negativament en les economies familiars. 
 
@@ -3381,12 +3175,10 @@ Pàgina 102
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 106 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ### **6.3 CRONOGRAMA DEL PLA** 
 
@@ -3430,12 +3222,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 107 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ### **6.4 FONTS DE FINANÇAMENT** 
 
@@ -3474,12 +3264,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 108 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ##### • **Finançament europeu** 
 
@@ -3506,12 +3294,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 109 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 ## **7. BIBLIOGRAFIA** 
 
@@ -3543,12 +3329,10 @@ Pàgina 106
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 110 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 <u>https://mediambient.gencat.cat/ca/05_ambits_dactuacio/patrimoni_natural/infraestructu ra-verda/serveis-ecosistemics/cartografia/index.html</u> 
 
@@ -3581,12 +3365,10 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 111 -->
 
-Pla municipal de lluita contra el canvi climàtic de Vallclara 
 
 Generalitat de Catalunya. Institut Cartogràfic i Geològic de Catalunya. (2023). _Vulnerabilitat intrínseca a la contaminació dels aqüífers_ . <u>https://www.icgc.cat/Administracio-i-empresa/Eines/VisualitzadorsGeoindex/Geoindex-Vulnerabilitat-intrinseca-a-la-contaminacio-dels-aqueifers</u> 
 
@@ -3619,7 +3401,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 112 -->
@@ -3630,7 +3411,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 ```
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 
 <!-- pàgina 113 -->
@@ -3638,6 +3418,5 @@ Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentamen
 ```
 SIGNAT ELECTRÒNICAMENT PER:
 ** POL CHUMILLAS  (C:B64642325) el dia 24/09/2024 a les 10:09:32
-Registrat d'entrada el dia 24/09/2024 a les 10:17:43 amb el número d'assentament 4315890004-1-2024-000529-2
 ```
 

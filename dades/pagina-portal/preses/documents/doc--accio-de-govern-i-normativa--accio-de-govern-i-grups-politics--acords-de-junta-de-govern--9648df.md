@@ -53,7 +53,6 @@ Página **1** de **57**
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 8. Proposta d'aprovació d'un fraccionament del segon trimestre 2017, de la taxa d'aigua de reg, a favor de la Sra. [...]. 
 
@@ -91,11 +90,9 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 1
 
 25. Precs i preguntes. 
 
-Página **2** de **57**
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 ## **DESENVOLUPAMENT DE LA SESSIÓ:** 
 
@@ -125,11 +122,9 @@ En destaca els següents registres:
 
 ### **3. Comunicacions d’Alcaldia** 
 
-Página **3** de **57**
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 L’Alcalde informa que juntament amb els Alcaldes d’Olot i de la Vall d’en Bas i membres del Departament de Territori i Mobilitat se segueix treballant en el projecte de la variant. 
 
@@ -143,11 +138,9 @@ Vista la instància presentada, en data en data 14 de desembre de 2017 (RE núm.
 
 Vist l’informe favorable per a la renovació d’una autorització per a la connexió a la xarxa general de sanejament emès, en data 5 de febrer de 2018, pel Consorci de Medi ambient i salut pública – SIGMA - (RE núm. 1-2018-000438-2, de data 2 de març de 2018), pel qual es proposa la renovació de l’autorització referenciada per un termini de 
 
-Página **4** de **57**
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 **<u>5 anys</u>** per abocar les aigües residuals al sistema de sanejament públic d’Olot, a partir de la data de la present resolució, amb les limitacions següents: 
 
@@ -172,11 +165,9 @@ Vist els rebuts pendents següents.
 
 Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
-Página **5** de **57**
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 “3. Com a norma general, i a petició de l’obligat/da tributari, abans de la finalització del període voluntari (per a deutes en període de cobrament voluntari) o en qualsevol moment abans de l’acord d’alienació dels béns embargats (per a deutes en via executiva), es podran atorgar els següents terminis: 
 
@@ -212,11 +203,9 @@ f) Lloc, data i signatura del peticionari.
 
 Vist l’article 43.1 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
-Página **6** de **57**
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 “1. Com a regla general, el sol·licitant ha d'oferir una garantia de pagament en forma d'aval prestat per bancs, caixes d'estalvis, cooperatives de crèdit o societats de garantia recíproca autoritzats a operar en tot l'Estat, quan l’import del deute tributari per contribuent sigui superior a 3.000,00 € i el termini de pagament sigui superior a 8 mesos.” 
 
@@ -244,7 +233,6 @@ Vistes les liquidacions pendents següents:
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
@@ -280,11 +268,9 @@ f) Lloc, data i signatura del peticionari.
 
 5. L'atorgament d'un fraccionament no pot comportar la devolució d'ingressos ja recaptats, i aquests tindran sempre la consideració de primer pagament a compte.” 
 
-Página **8** de **57**
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 Vist l’article 43.1 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
@@ -309,11 +295,9 @@ Vista la instància presentada en data  9 de març de 2018 (RE núm. 497), pel S
 
 Vistes les liquidacions pendents següents: 
 
-Página **9** de **57**
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 
 Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
@@ -351,11 +335,9 @@ f) Lloc, data i signatura del peticionari.
 
 3. El termini màxim per resoldre les sol·licituds d'ajornament i fraccionament és de 6 mesos. Transcorregut aquest termini sense que hagin estat resoltes de manera expressa, aquelles s'entendran desestimades. 
 
-Página **10** de **57**
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 4. Quan la sol·licitud de fraccionament es presenti en període voluntari, si al final d'aquest termini està pendent de resolució, no es dictarà la providència de constrenyiment. Quan es presenti en període executiu, se suspendran cautelarment les actuacions de cobrament fins a la resolució de la sol·licitud. 
 
@@ -378,11 +360,9 @@ _Tercer.-_ Traslladar el present acord a l’Àrea de Recaptació Municipal als 
 
 _Quart.-_ Notificar aquest acord a l’interessat. 
 
-Página **11** de **57**
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 ### **8. Proposta d'aprovació d'un fraccionament del segon trimestre 2017, de la taxa d'aigua de reg, a favor de la Sra. [...].** 
 
@@ -421,11 +401,9 @@ e) Garantia que s'ofereix.
 
 f) Lloc, data i signatura del peticionari. 
 
-Página **12** de **57**
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 2. El sol·licitant pot adjuntar a la seva petició els documents acreditatius o els justificants que consideri adequats per donar suport a la seva sol·licitud. 
 
@@ -450,11 +428,9 @@ _Segon.-_ Fer avinent al sol·licitant que, d’acord amb les dades bancàries q
 
 _Tercer.-_ Traslladar el present acord a l’Àrea de Recaptació Municipal als efectes de la seva comptabilització. 
 
-Página **13** de **57**
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 _Quart.-_ Notificar aquest acord a l’interessat. 
 
@@ -486,11 +462,9 @@ Vist l’article 42 de l’ordenança fiscal general núm. 1 reguladora de la ge
 
 a) Nom i cognoms, raó social o denominació, número d'identificació fiscal i domicili del sol·licitant. b) Deute tributari l'ajornament o fraccionament del qual es demana, indicant-ne l'import, el concepte, la data d'inici del termini d'ingrés voluntari o la referència comptable. 
 
-Página **14** de **57**
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 Quan es tracti de deutes que s'hagin de satisfer mitjançant autoliquidació s'adjuntarà el model oficial de l'autoliquidació degudament formalitzat. 
 
@@ -521,11 +495,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 _Primer.-_ Estimar la sol·licitud presentada pel senyor [...], i alhora, aprovar el fraccionament de les liquidacions complementàries pendents en dues quotes, d’acord amb l’article 41.3 de l’Ordenança fiscal general número 1, sobre les quotes d’IBI en relació a les finques amb referències cadastral números  [...] dels l’habitatges situats al [...] de les Preses, d’acord amb els imports i terminis següents: 
 
 
-Página **15** de **57**
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 _Segon.-_ Fer avinent al sol·licitant que, d’acord amb les dades bancàries que consten al Departament de Recaptació, se li carregarà en la data de venciment l’import de les quotes aprovades. 
 
@@ -560,11 +532,9 @@ Vist l’article 42 de l’ordenança fiscal general núm. 1 reguladora de la ge
 
 a) Nom i cognoms, raó social o denominació, número d'identificació fiscal i domicili del sol·licitant. 
 
-Página **16** de **57**
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 b) Deute tributari l'ajornament o fraccionament del qual es demana, indicant-ne l'import, el concepte, la data d'inici del termini d'ingrés voluntari o la referència comptable. 
 
@@ -597,11 +567,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 _Primer.-_ Estimar la sol·licitud presentada per la senyora [...], i alhora, aprovar el fraccionament de les liquidacions complementàries pendents en 8 quotes, d’acord amb l’article 41.3 de l’Ordenança fiscal general número 1, sobre les quotes d’IBI en relació a la finca amb referència cadastral número Urbana [...] de l’habitatge situat a [...], d’acord amb els imports i terminis següents: 
 
 
-Página **17** de **57**
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 _Segon.-_ Fer avinent al sol·licitant que, d’acord amb les dades bancàries que consten al Departament de Recaptació, se li carregarà en la data de venciment l’import de les quotes aprovades. 
 
@@ -637,11 +605,9 @@ Vist l’article 42 de l’ordenança fiscal general núm. 1 reguladora de la ge
 
 a) Nom i cognoms, raó social o denominació, número d'identificació fiscal i domicili del sol·licitant. 
 
-Página **18** de **57**
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 b) Deute tributari l'ajornament o fraccionament del qual es demana, indicant-ne l'import, el concepte, la data d'inici del termini d'ingrés voluntari o la referència comptable. 
 
@@ -674,11 +640,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 _Primer.-_ Estimar la sol·licitud presentada pel senyora [...], i alhora, aprovar el fraccionament de les liquidacions complementàries d’IBI pendents en 8 quotes, d’acord amb l’article 41.3 de l’Ordenança fiscal general número 1, sobre les quotes d’IBI en relació a la finca amb referència cadastral número Urbana [...] de l’habitatge situat a [...] - 17178 LES PRESES, d’acord amb els imports i terminis següents: 
 
 
-Página **19** de **57**
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 _Segon.-_ Fer avinent al sol·licitant que, d’acord amb les dades bancàries que consten al Departament de Recaptació, se li carregarà en la data de venciment l’import de les quotes aprovades. 
 
@@ -713,11 +677,9 @@ Vist l’article 42 de l’ordenança fiscal general núm. 1 reguladora de la ge
 
 a) Nom i cognoms, raó social o denominació, número d'identificació fiscal i domicili del sol·licitant. 
 
-Página **20** de **57**
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 b) Deute tributari l'ajornament o fraccionament del qual es demana, indicant-ne l'import, el concepte, la data d'inici del termini d'ingrés voluntari o la referència comptable. 
 
@@ -750,11 +712,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 _Primer.-_ Estimar la sol·licitud presentada per la senyora [...], i alhora, aprovar el fraccionament de les liquidacions complementàries d’IBI en 9 quotes, d’acord amb l’article 41.3 de l’Ordenança fiscal general número 1, sobre les quotes d’IBI en relació a la finca amb referència cadastral número Urbana [...] de l’habitatge situat a [...] - 17178 LES PRESES, d’acord amb els imports i terminis següents: 
 
 
-Página **21** de **57**
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 _Segon.-_ Fer avinent al sol·licitant que, d’acord amb les dades bancàries que consten al Departament de Recaptació, se li carregarà en la data de venciment l’import de les quotes aprovades. 
 
@@ -786,11 +746,9 @@ Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la 
 
 Vist l’article 42 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
-Página **22** de **57**
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 “1. Les sol·licituds d'ajornament o fraccionament, que cal presentar a l’Ajuntament o a XALOC, han de contenir, necessàriament, les dades següents: 
 
@@ -825,11 +783,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 _Primer.-_ Estimar la sol·licitud presentada pel senyor [...], i alhora, aprovar el fraccionament de les liquidacions complementàries d’IBI en 8 quotes, d’acord amb l’article 41.3 de l’Ordenança fiscal general número 1, sobre les quotes d’IBI en relació a la finca amb referència cadastral número Urbana [...] de l’habitatge situat a CR [...] - 17178 LES PRESES, d’acord amb els imports i terminis següents: 
 
 
-Página **23** de **57**
 
 <!-- pàgina 24 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 _Segon.-_ Fer avinent al sol·licitant que, d’acord amb les dades bancàries que consten al Departament de Recaptació, se li carregarà en la data de venciment l’import de les quotes aprovades. 
 
@@ -857,11 +813,9 @@ Terminis:
 |- deutes superiors a 6.000,00 €:|12 mesos|6 terminis|
 
 
-Página **24** de **57**
 
 <!-- pàgina 25 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 - Quan les condicions de capacitat econòmica del sol·licitant ho impedeixin i estiguin degudament justificades, es podran concedir períodes d’ajornament i/o fraccionament diferents dels enumerats anteriorment . ” 
 
@@ -899,11 +853,9 @@ Atès que un cop revisades les dades que consten a l’Ajuntament i la petició 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
-Página **25** de **57**
 
 <!-- pàgina 26 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 _Primer.-_ Estimar la sol·licitud presentada pel senyora [...], i alhora, aprovar el fraccionament de les liquidacions complementàries d’IBI en 8 quotes, d’acord amb l’article 41.3 de l’Ordenança fiscal general número 1, sobre les quotes d’IBI en relació a la finca amb referència cadastral número Urbana [...] de l’habitatge situat a la [...]  - 17178 LES PRESES, d’acord amb els imports i terminis següents: 
 
@@ -928,11 +880,9 @@ Terminis **:**
 
 Ajornament Fraccionament - deutes entre 150,00 € i 3.000,00 €: 6 mesos 2 terminis 
 
-Página **26** de **57**
 
 <!-- pàgina 27 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 - deutes entre 3.000,01 € i 6.000,00 €: 10 mesos 4 terminis 
 
@@ -976,11 +926,9 @@ Vist l’article 43.1 de l’ordenança fiscal general núm. 1 reguladora de la 
 
 Atès que un cop revisades les dades que consten a l’Ajuntament i la petició formulada pel senyor [...] es considera plenament justificada la seva sol·licitud i suficients els motius al·legats. 
 
-Página **27** de **57**
 
 <!-- pàgina 28 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -1004,11 +952,9 @@ Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la 
 
 “3. Com a norma general, i a petició de l’obligat/da tributari, abans de la finalització del període voluntari (per a deutes en període de cobrament voluntari) o en qualsevol moment abans de l’acord d’alienació dels béns embargats (per a deutes en via executiva), es podran atorgar els següents terminis: 
 
-Página **28** de **57**
 
 <!-- pàgina 29 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 Terminis **:** 
 
@@ -1046,11 +992,9 @@ Vist l’article 43.1 de l’ordenança fiscal general núm. 1 reguladora de la 
 
 “1. Com a regla general, el sol·licitant ha d'oferir una garantia de pagament en forma d'aval prestat per bancs, caixes d'estalvis, cooperatives de crèdit o societats de garantia recíproca autoritzats a operar en tot l'Estat, quan l’import del deute tributari per contribuent sigui superior a 3.000,00 € i el termini de pagament sigui superior a 8 mesos.” 
 
-Página **29** de **57**
 
 <!-- pàgina 30 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 Atès que un cop revisades les dades que consten a l’Ajuntament i la petició formulada pel senyor [...] es considera plenament justificada la seva sol·licitud i suficients els motius al·legats. 
 
@@ -1072,11 +1016,9 @@ Vista la instància presentada en data  10 de març de 2018 (RE núm. 536/2018),
 Vistes les liquidacions pendents següents: 
 
 
-Página **30** de **57**
 
 <!-- pàgina 31 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
@@ -1112,11 +1054,9 @@ f) Lloc, data i signatura del peticionari.
 
 5. L'atorgament d'un fraccionament no pot comportar la devolució d'ingressos ja recaptats, i aquests tindran sempre la consideració de primer pagament a compte.” 
 
-Página **31** de **57**
 
 <!-- pàgina 32 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 Vist l’article 43.1 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
@@ -1139,11 +1079,9 @@ _Quart.-_ Notificar aquest acord a l’interessat.
 
 Vista la instància presentada en data 13 de març de 2018 (RE núm. 561/2018), per la Sra. [...], amb NIF núm. [...], on sol·licita el fraccionament sobre les quotes d’IBI en relació a la finca amb referència cadastral número Rústica [...] de l’habitatge situat a [...] – 17178 LES PRESES. 
 
-Página **32** de **57**
 
 <!-- pàgina 33 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 Vistes les liquidacions pendents següents: 
 
@@ -1183,11 +1121,9 @@ f) Lloc, data i signatura del peticionari.
 
 3. El termini màxim per resoldre les sol·licituds d'ajornament i fraccionament és de 6 mesos. Transcorregut aquest termini sense que hagin estat resoltes de manera expressa, aquelles s'entendran desestimades. 
 
-Página **33** de **57**
 
 <!-- pàgina 34 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 4. Quan la sol·licitud de fraccionament es presenti en període voluntari, si al final d'aquest termini està pendent de resolució, no es dictarà la providència de constrenyiment. Quan es presenti en període executiu, se suspendran cautelarment les actuacions de cobrament fins a la resolució de la sol·licitud. 
 
@@ -1210,11 +1146,9 @@ _Tercer.-_ Traslladar el present acord a l’Àrea de Recaptació Municipal als 
 
 _Quart.-_ Notificar aquest acord a l’interessat. 
 
-Página **34** de **57**
 
 <!-- pàgina 35 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 ### **19. Proposta d'aprovació d'un fraccionament de les liquidacions complementàries d'IBI 2014-2015-2016 i 2017, a nom de la Sra. [...].** 
 
@@ -1254,11 +1188,9 @@ e) Garantia que s'ofereix.
 
 f) Lloc, data i signatura del peticionari. 
 
-Página **35** de **57**
 
 <!-- pàgina 36 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 2. El sol·licitant pot adjuntar a la seva petició els documents acreditatius o els justificants que consideri adequats per donar suport a la seva sol·licitud. 
 
@@ -1279,11 +1211,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 _Primer.-_ Estimar la sol·licitud presentada per la senyora [...], i alhora, aprovar el fraccionament de les liquidacions complementàries d’IBI en 9 quotes, d’acord amb l’article 41.3 de l’Ordenança fiscal general número 1, sobre les quotes d’IBI en relació a la finca amb referència cadastral número Urbana [...] de l’habitatge situat a [...] - 17178 LES PRESES, d’acord amb els imports i terminis següents: 
 
 
-Página **36** de **57**
 
 <!-- pàgina 37 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 _Segon.-_ Fer avinent al sol·licitant que, d’acord amb les dades bancàries que consten al Departament de Recaptació, se li carregarà en la data de venciment l’import de les quotes aprovades. 
 
@@ -1318,11 +1248,9 @@ Vist l’article 42 de l’ordenança fiscal general núm. 1 reguladora de la ge
 
 a) Nom i cognoms, raó social o denominació, número d'identificació fiscal i domicili del sol·licitant. 
 
-Página **37** de **57**
 
 <!-- pàgina 38 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 b) Deute tributari l'ajornament o fraccionament del qual es demana, indicant-ne l'import, el concepte, la data d'inici del termini d'ingrés voluntari o la referència comptable. 
 
@@ -1354,11 +1282,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 _Primer.-_ Estimar la sol·licitud presentada per la senyora [...], i alhora, aprovar el fraccionament de les liquidacions complementàries d’IBI en 4 quotes, d’acord amb l’article 41.3 de l’Ordenança fiscal general número 1, sobre les quotes d’IBI en relació a la finca amb referència cadastral número Urbana [...] de l’habitatge situat a [...], d’acord amb els imports i terminis següents: 
 
-Página **38** de **57**
 
 <!-- pàgina 39 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 _Segon.-_ Fer avinent al sol·licitant que, d’acord amb les dades bancàries que consten al Departament de Recaptació, se li carregarà en la data de venciment l’import de les quotes 
 
@@ -1390,11 +1316,9 @@ Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la 
 
 Vist l’article 42 de l’ordenança fiscal general núm. 1 reguladora de la gestió, la inspecció i la recaptació dels ingressos municipals de Dret públic (OOFF núm. 1), que regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
-Página **39** de **57**
 
 <!-- pàgina 40 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 “1. Les sol·licituds d'ajornament o fraccionament, que cal presentar a l’Ajuntament o a XALOC, han de contenir, necessàriament, les dades següents: 
 
@@ -1430,11 +1354,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 _Primer.-_ Estimar la sol·licitud presentada pel senyor [...], en representació [...], S.C,i alhora, aprovar el fraccionament de les liquidacions complementàries d’IBI, en 4 quotes, d’acord amb l’article 41.3 de l’Ordenança fiscal general número 1, sobre les quotes d’IBI en relació a la finca amb referència cadastral número Urbana [...] del local comercial situat al [...] d’acord amb els imports i terminis següents: 
 
-Página **40** de **57**
 
 <!-- pàgina 41 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 _Segon.-_ Fer avinent al sol·licitant que, d’acord amb les dades bancàries que consten al Departament de Recaptació, se li carregarà en la data de venciment l’import de les quotes aprovades. 
 
@@ -1464,11 +1386,9 @@ _Quart.-_ Notificar el present acord al senyor/a [...].
 
 **23. Proposta d'aprovació d'un fraccionament de les liquidacions complementàries d'iBI 2014-2015-2016 i 2017, a favor de [...].** 
 
-Página **41** de **57**
 
 <!-- pàgina 42 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 Vista la instància presentada en data  15 de març de 2018 (RE núm. 1-2018-0006271), pel Sr. [...], amb NIF núm. [...], on sol·licita el fraccionament sobre les quotes d’IBI en relació a la finca amb referència cadastral número Urbana [...] de l’habitatge situat a [...] de LES PRESES, corresponents als exercicis 2014-2015-2016 i 2017. 
 
@@ -1505,11 +1425,9 @@ f) Lloc, data i signatura del peticionari.
 
 2. El sol·licitant pot adjuntar a la seva petició els documents acreditatius o els justificants que consideri adequats per donar suport a la seva sol·licitud. 
 
-Página **42** de **57**
 
 <!-- pàgina 43 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 3. El termini màxim per resoldre les sol·licituds d'ajornament i fraccionament és de 6 mesos. Transcorregut aquest termini sense que hagin estat resoltes de manera expressa, aquelles s'entendran desestimades. 
 
@@ -1536,11 +1454,9 @@ _Quart.-_ Notificar aquest acord a l’interessat.
 
 ### **24. Propostes urgents** 
 
-Página **43** de **57**
 
 <!-- pàgina 44 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 Prèvia declaració d’urgència proposada per la Presidència i aprovada per unanimitat dels assistents, i de conformitat amb els articles 103.3 del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, i l’article 82.3 del ROF, es tracten les propostes següents: 
 
@@ -1570,11 +1486,9 @@ Mitjançant instància amb registre d’entrada núm. (RE núm. 612/2018), de da
 
 Ampliació de paviment de terrassa amb 2 peces de gres ceràmic exterior i rebaix de terreny amb  mitjans mecànics i formació de paviment. 
 
-Página **44** de **57**
 
 <!-- pàgina 45 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 Amb la instància acompanya pressupost, amb descripció de les obres a executar, emès per CONSTRUCCIONS DÍAZ MONT RAS, S.L. 
 
@@ -1604,11 +1518,9 @@ _Cinquè.-_ Advertir a la interessada que si en el transcurs d’algun dels dos 
 
 _Sisè_ .- Advertir que les condicions generals per a la present comunicació d’obra són les següents: 
 
-Página **45** de **57**
 
 <!-- pàgina 46 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 **1** - La llicència s’atorga fent **excepció del dret de propietat i sense perjudici de tercers** , i sens perjudici de les autoritzacions necessàries d’acord amb la legislació sectorial. 
 
@@ -1638,11 +1550,9 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 1
 
 **16** - La present llicència només autoritza l’execució de les obres que s’hi esmenten, sense que en cap cas dispensi de tramitar amb les formalitats del cas la llicència corresponent als **usos** els quals es destinés l’immoble construït. 
 
-Página **46** de **57**
 
 <!-- pàgina 47 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 _Setè.-_ Liquidar l’import de **80,72 euros** en concepte de: “taxa per la tramitació d’expedients de llicències urbanístiques, d’acord amb la vigent Ordenança fiscal núm.13”, “impost sobre construccions, instal·lacions i obres, d’acord amb la vigent Ordenança fiscal núm. 5”. 
 
@@ -1680,11 +1590,9 @@ Quan es tracti de deutes que s'hagin de satisfer mitjançant autoliquidació s'a
 
 c) Ajornament o fraccionament que se sol·licita. 
 
-Página **47** de **57**
 
 <!-- pàgina 48 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 d) Motiu de la petició. 
 
@@ -1711,11 +1619,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 _Primer.-_ Estimar la sol·licitud presentada per la senyora [...], i alhora, aprovar el fraccionament de les liquidacions complementàries de l’IBI urbana i rústica, en 9 quotes, d’acord amb l’article 41.3 de l’Ordenança fiscal general número 1, sobre les quotes d’IBI en relació a la finca amb referència cadastral número Urbana [...] de l’habitatge situat a [...] de les PRESES, d’acord amb els imports i terminis següents: 
 
 
-Página **48** de **57**
 
 <!-- pàgina 49 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 _Segon.-_ Fer avinent al sol·licitant que, d’acord amb les dades bancàries que consten al Departament de Recaptació, se li carregarà en la data de venciment l’import de les quotes aprovades. 
 
@@ -1751,11 +1657,9 @@ Vist l’article 42 de l’ordenança fiscal general núm. 1 reguladora de la ge
 
 a) Nom i cognoms, raó social o denominació, número d'identificació fiscal i domicili del sol·licitant. 
 
-Página **49** de **57**
 
 <!-- pàgina 50 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 b) Deute tributari l'ajornament o fraccionament del qual es demana, indicant-ne l'import, el concepte, la data d'inici del termini d'ingrés voluntari o la referència comptable. 
 
@@ -1787,11 +1691,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 _Primer.-_ Estimar la sol·licitud presentada pel senyor [...], i alhora, aprovar el fraccionament de les liquidacions complementàries en 8 quotes, d’acord amb l’article 41.3 de l’Ordenança fiscal general número 1, sobre les quotes d’IBI en relació a la finca amb referència cadastral número Urbana [...] de l’habitatge situat a[...], d’acord amb els imports i terminis següents: 
 
-Página **50** de **57**
 
 <!-- pàgina 51 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 _Segon.-_ Fer avinent al sol·licitant que, d’acord amb les dades bancàries que consten al Departament de Recaptació, se li carregarà en la data de venciment l’import de les quotes aprovades. 
 
@@ -1812,11 +1714,9 @@ Ateses les determinacions del Reial Decret Legislatiu 2/2004, pel qual s’aprov
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
-Página **51** de **57**
 
 <!-- pàgina 52 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 _Primer.-_ Aprovar la baixa de la liquidació complementària núm. 1814000638, per un import de 931,99€, corresponent a l'exercici 2014, de l’habitatge situat al [...]. 
 
@@ -1844,11 +1744,9 @@ _Segon_ .- Encomanar i facultar al Sr. Alcalde per realitzar totes les gestions 
 
 ### **24.7. Proposta d'aprovació de l'atorgament d'una subvenció a la ONG garrotxina HEALTH US NEPAL pel finançament del projecte d'ajut humanitari a la regió de Humla, Nepal.** 
 
-Página **52** de **57**
 
 <!-- pàgina 53 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 Vist que en el Pressupost de la Corporació de l’exercici 2018, al capítol IV de despeses, hi consta una aplicació pressupostària nominativa per a l’atorgament de subvencions en matèria de benefici social. 
 
@@ -1873,11 +1771,9 @@ Vista la sol·licitud presentada en data 2 de març de 2018 (REN núm. 1-2018-00
 
 Vist que amb la instància acompanya cèdula d’habitabilitat de segona ocupació núm. CHG00073418001, amb un període de validesa de 15 anys, des de 19/02/2018 fins a 19/02/2033, corresponent a l’habitatge indicat així com model normalitzat de comunicació prèvia d’inici d’activitats d’ús turístic amb les dades fixades a l’article 68.1 
 
-Página **53** de **57**
 
 <!-- pàgina 54 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 del Decret 159/2012 de 20 de novembre d'establiments d'allotjament turístic i d'habitatges d'ús turístic. 
 
@@ -1905,11 +1801,9 @@ _Primer.-_ Donar-se per assabentat de la comunicació prèvia d’inici d’acti
 
 - 5) La persona titular de la propietat o, si escau, la persona intermediària, ha de registrar les persones usuàries allotjades i remetre a la Direcció General de la Policia, per mitjans telemàtics, la informació relativa a l’estada de les persones que s’hi allotgen, d’acord amb la normativa de seguretat ciutadana aplicable a tots els establiments que faciliten, mitjançant preu, allotjament a les persones. 
 
-Página **54** de **57**
 
 <!-- pàgina 55 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 - 6) En el cas que la persona usuària d’un habitatge d’ús turístic atempti contra les regles bàsiques de la convivència o incompleixi ordenances municipals dictades a l’efecte, la persona titular de la propietat o la persona intermediària responsable de la comercialització de l’habitatge ha de requerir, en el termini de 24 hores, el cessionari perquè abandoni l’habitatge. 
 
@@ -1939,11 +1833,9 @@ Vist que en el habitatge situat a la [...] de les Preses, només hi consta empad
 
 Atès que l’article 8.e) de l’Ordenança núm. 14, reguladora de la _“Taxa per a la recollida, tractament i eliminació de residus”,_ segons el qual: 
 
-Página **55** de **57**
 
 <!-- pàgina 56 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 #### **_“Article 8 - Bonificacions_** 
 
@@ -1979,11 +1871,9 @@ _Primer.-_ Acceptar la petició del Sr. [...], amb NIF núm. [...], on sol·lici
 
 _Segon.-_ Comunicar aquest acord a la Intervenció municipal als efectes de la seva comptabilització. 
 
-Página **56** de **57**
 
 <!-- pàgina 57 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/6, de data 21/03/2018 19:30:00_ 
 
 _Tercer.-_ Notificar el present acord al interessat. 
 
@@ -1995,5 +1885,4 @@ Vist i plau En dono fe L’ALCALDE SECRETARIA INTERVENCIÓ Pere Vila Frigola Raf
 
 Les Preses, data de la signatura electrònica. 
 
-Página **57** de **57**
 

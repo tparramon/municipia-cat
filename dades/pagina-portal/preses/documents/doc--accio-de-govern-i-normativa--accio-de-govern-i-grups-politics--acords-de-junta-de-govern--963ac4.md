@@ -48,7 +48,6 @@ Comprovat que el quòrum dels assistents compleix allò que estableix l’articl
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 **7. Proposta d'aprovació d'una comunicació d'obres per canviar el portal d'entrada, posar lloses de pedra i enrajolar el garatge, al carrer Sant Sebastià, 49 a nom del Sr. J.M.M.J..** 
 
@@ -84,7 +83,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 1-2016-001442-1 25/07/2016 Veïns contra construcció dues rotondes PROPOSTA DE MOCIÓ AL PLE DE L'AJUNTAMENT 27/07/16 EN RELACIÓ PROPOSTA CONSTRUCCIO DUES ROTONDES. 
 
@@ -116,7 +114,6 @@ Compromís que una vegada recollides signatures i junt amb escrit i instancia, e
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 Vista relació la relació de despeses (exp. núm. 2016/10) que es detallen a la relació comptable. 
 
@@ -146,7 +143,6 @@ Vist que de la documentació que integra l'expedient s'infereix que l'actuació 
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 i aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004. 
 
@@ -176,7 +172,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 **3** - El **termini de vigència** de la llicència es comptarà a partir de la notificació a l’interessat de l’acord de concessió adoptat per la junta de govern, llevat que el propi interessat sol·licités per escrit el contrari i es resolgués favorablement aquesta petició. 
 
@@ -204,7 +199,6 @@ _Setè.-_ Liquidar l’import de **33,61 euros** en concepte de: _“taxa per la
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 ### **6. Proposta d'aprovació d'una comunicació d'obra per canviar un baixant i una canal de la coberta de l'edifici de Far Jamones Serrano, SAU, a la carretera d'Olot, 24.** 
 
@@ -230,7 +224,6 @@ _Segon.-_ Advertir a l’interessat que, un cop efectuada la comunicació, l’o
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 _Tercer.-_ Fer avinent a l’interessat que, per tal de donar compliment al que regeix en matèria de Seguretat i Salut, caldrà que el propi industrial que realitzarà l’obra, efectuï l’avaluació de riscos i adopti les mesures que calgui. 
 
@@ -264,7 +257,6 @@ _Sisè_ .- Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 **12** - El contractista serà l’únic responsable que el personal que intervé a l’obra, es trobi emparat per les prestacions de la **seguretat social** així com també de les mesures de seguretat que s’ha de prendre en la seva execució. 
 
@@ -292,7 +284,6 @@ Vist que, el pressupost conforme al cost estimat de les obres sol·licitades puj
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 Atès que, d’acord amb l’article 21.1.q) de la Llei 7/1985, de 2 d’abril, reguladora de les Bases de règim local i l’article 53.1.r) del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, la competència per l’atorgament de les llicències correspon a l’Alcaldia. No obstant això, aquesta competència va ser delegada a la Junta de govern local per l’Alcaldia en data 22 de juny de 2015. 
 
@@ -322,7 +313,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 les taxes corresponents. De no existir pròrroga la llicència estarà caducada en acabar el termini de vigència, assenyalat a l’esmentada llicència. 
 
@@ -356,7 +346,6 @@ Vist que la documentació presentada per l’interessat és suficient i adequada
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 Vist l’informe favorable emès, en data 21/07/2016, per l’arquitecte tècnic, Sr. Ernest Oliveras Aumallé, col·legiat al Col·legi d’Aparelladors, Arquitectes Tècnics i Enginyers d’Edificació de Girona amb el núm. 207. 
 
@@ -382,7 +371,6 @@ _Cinquè.-_ Advertir a l’interessat que si en el transcurs d’algun dels dos 
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 _Sisè.-_ Advertir que les condicions generals per a la present comunicació d’obra són les següents, en tot allò que resulti aplicable per raó de l’obra a executar: 
 
@@ -412,7 +400,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 **16** - La present llicència només autoritza l’execució de les obres que s’hi esmenten, sense que en cap cas dispensi de tramitar amb les formalitats del cas la llicència corresponent als **usos** els quals es destinés l’immoble construït. 
 
@@ -440,7 +427,6 @@ _<mark>Tercer.-</mark>_ <mark>Notificar els presents acords a l’empresa XILEMA
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 Vist que en el Pressupost de la Corporació de l’exercici 2016, al capítol IV de despeses, hi consta una aplicació pressupostària nominativa per a l’atorgament de subvencions a entitats. 
 
@@ -478,7 +464,6 @@ I d’una altra part:
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 **Tercer.-** En els materials de promoció impresos de totes les activitats o projectes inclosos en aquest conveni, s’hi haurà de fer aparèixer el logotip de l’Ajuntament de les Preses, en un lloc visible, o bé s’haurà de citar amb missatges audiovisuals. 
 
@@ -514,7 +499,6 @@ Vista l’existència de crèdit suficient, adequat i contret a l’aplicació p
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 Ateses les determinacions dels articles 21, 22, 25 i 72 de la Llei estatal 7/1985, de 2 d’abril, reguladora de les bases del règim local; dels articles 22.2.a), 28 i 30 de la Llei estatal 38/2003, de 17 de novembre, general de subvencions; dels articles 55 i 65 del Reial Decret 887/2006, de 21 de juliol, pel qual s’aprova el Reglament de la Llei estatal 38/2003, de 17 de novembre, general de subvencions i de l’article 152.2 a) del Reglament d’obres, activitats i serveis dels ens locals de Catalunya, aprovat pel Decret 179/1995 de 13 juny, relatives a la concessió directa de subvencions i a les Bases d’execució del Pressupost municipal. 
 
@@ -560,7 +544,6 @@ I d’una altra part:
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 **Tercer.-** En els materials de promoció impresos de totes les activitats o projectes inclosos en aquest conveni, s’hi haurà de fer aparèixer el logotip de l’Ajuntament de les Preses, en un lloc visible, o bé s’haurà de citar amb missatges audiovisuals. 
 
@@ -596,7 +579,6 @@ Vist que per motius d’urgència l’Alcaldia va aprovar els decrets que es rel
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 **Decret d’Alcaldia núm. 22/2016** , de data 15 de juliol de 2016: Decret d'alcaldia per l'adhesió al Conveni subscrit entre la Generalitat de Catalunya i la Diputació de Girona amb què s’estableix el Pla extraordinari d'assistència financera local 2016. Les Preses, 21 de juliol de 2016. 
 
@@ -630,7 +612,6 @@ Vist l’article 42 de l’ordenança fiscal general núm. 1 reguladora de la ge
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 “1. Les sol·licituds d'ajornament o fraccionament, que cal presentar a l’Ajuntament o a XALOC, han de contenir, necessàriament, les dades següents: 
 
@@ -666,7 +647,6 @@ _Primer.-_ Estimar la sol·licitud presentada pel senyor S.Y., i alhora, aprovar
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 matrícula GI3084BL, C6389BRV i 9095CSY corresponents als exercicis 2015 i 2016 d’acord amb els imports i terminis següents: 
 
@@ -706,7 +686,6 @@ Vist l’article 41.3 de l’ordenança fiscal general núm. 1 reguladora de la 
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 - quan les condicions de capacitat econòmica del sol·licitant ho impedeixin i estiguin degudament justificades, es concedirà ajornament o fraccionament dels deutes l’import dels quals sigui inferior a 150,00 €, o per períodes més llargs que els enumerats anteriorment.” 
 
@@ -744,7 +723,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/11, de data 27/07/2016 19:00:00_ 
 
 _Primer.-_ Estimar la sol·licitud presentada pel senyor S.Y., i alhora, aprovar el fraccionament dels rebuts **número 1514001077-001, 1514001077-002, 1514001078000, 1614001077-000, 1614001078-00,** en 2 quotes, d’acord amb l’article 41.3 de l’Ordenança fiscal general número 1, sobre les quotes d’IBI en relació a la finca amb referència cadastral número Urbana 001200500DG56H 0005 EY de l’habitatge situat a PL DE L'ARTIGA BONICA, 1 1er 1a, i la finca amb referència cadastral número Urbana 001200400DG56H0012ZP del garatge situat a PL DE L'ARTIGA BONICA,4 plaça núm. 12, corresponents als exercicis 2015 i 1er termini 2016, d’acord amb els imports i terminis següents: 
 

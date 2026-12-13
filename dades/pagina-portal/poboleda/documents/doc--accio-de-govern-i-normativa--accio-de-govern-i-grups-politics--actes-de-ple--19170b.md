@@ -100,7 +100,6 @@ Es proposa la incorporació dels llocs de treball per nivell orgànics dins de l
 
 b) Adequar els Llocs de Treball al Règim Corresponent d’acord amb les característiques d’aquests: 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax. 977 827 036 – 43376 Poboleda (Priorat) aj.poboleda@poboleda.cat  www.poboleda.cat
 
 <!-- pàgina 4 -->
 
@@ -130,7 +129,6 @@ Es proposa, per tant, l’amortització del llocs de treball, de personal labora
 
 d) Llocs de Treball de Grup Professional Superior: 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax. 977 827 036 – 43376 Poboleda (Priorat) aj.poboleda@poboleda.cat  www.poboleda.cat
 
 <!-- pàgina 5 -->
 
@@ -147,7 +145,6 @@ En tot cas als càlculs realitzats al present informe, es dota pressupostàriame
 
 Els canvis que contempla la relació de llocs de treball (en el cas que l’Ajuntament els aprovi) també s’haurien de preveure a la Plantilla de personal. 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax. 977 827 036 – 43376 Poboleda (Priorat) aj.poboleda@poboleda.cat  www.poboleda.cat
 
 <!-- pàgina 6 -->
 
@@ -233,7 +230,6 @@ Aquesta es concretaria en termes de retribucions totals anuals i en la que es pr
 |**_5_**|**_Auxiliar administratiu degestió/ Aux._**|**_C2_**|**_15_**|**_8.379_**|**_4.584 _**|**_4.437_**|**_17.400_**|**_4.976 _**|**_17.938_**|**_5.514_**|**_18.476_**|
 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax. 977 827 036 – 43376 Poboleda (Priorat) aj.poboleda@poboleda.cat  www.poboleda.cat
 
 <!-- pàgina 8 -->
 
@@ -268,7 +264,6 @@ _La materialització de les modificacions de l’estructura retributiva es podri
 
 _Finalment, com ja s’ha exposat anteriorment, en cas d’aplicar la proposta retributiva proposada, i que suposi:_ 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax. 977 827 036 – 43376 Poboleda (Priorat) aj.poboleda@poboleda.cat  www.poboleda.cat
 
 <!-- pàgina 9 -->
 
@@ -329,7 +324,6 @@ Per la qual cosa, es proposa al Ple Municipal l’adopció dels següents  ACORD
 
 2n. Aprovar inicialment la relació de llocs de treball de l’Ajuntament de Poboleda, com a expressió ordenada del conjunt de llocs de treball que pertanyen a aquesta corporació que inclou tant a funcionaris com al personal eventual i laboral, així com el manual de funcions, que conté la descripció de cada lloc de treball. 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax. 977 827 036 – 43376 Poboleda (Priorat) aj.poboleda@poboleda.cat  www.poboleda.cat
 
 <!-- pàgina 11 -->
 
@@ -358,7 +352,6 @@ C/ Nou, 94 – Tel. 977 827 097 – Fax. 977 827 036 – 43376 Poboleda (Priorat
 
 **Columna Observacions:** (1) La valoració econòmica d'alguns llocs de treball està pendent d'aplicació conforme a les limitacions esttipulades a la Llei de pressupostos de l'estat i en aplicació de la normativa de sostenibilitat econòmica. La retribució bruta anual corresponent al lloc de treball és l'anterior a la de l'inici del procés de formalització de la relació de llocs de treball. (2) A extingir quan s'ocupi definitivament el lloc 01.01.03 o el 01.01.01. (3) A extingir quan s'ocupi definitivament el lloc 01.01.01 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax. 977 827 036 – 43376 Poboleda (Priorat) aj.poboleda@poboleda.cat  www.poboleda.cat
 
 <!-- pàgina 12 -->
 
@@ -459,7 +452,6 @@ La proposta de plantilla, amb les modificacions incorporades, seria la següent:
 |Administratiu|1|C/C1|Administració<br>general|Administrativa||1||
 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax. 977 827 036 – 43376 Poboleda (Priorat) aj.poboleda@poboleda.cat  www.poboleda.cat
 
 <!-- pàgina 15 -->
 
@@ -487,7 +479,6 @@ De la mateixa manera es proposa codificar les places existents a la plantilla de
 
 e.1. Codificació de les places amb les noms de les persones ocupants. 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax. 977 827 036 – 43376 Poboleda (Priorat) aj.poboleda@poboleda.cat  www.poboleda.cat
 
 <!-- pàgina 16 -->
 
@@ -520,7 +511,6 @@ Es proposa la creació d’aquesta plaça ja que les funcions realitzades (per l
 
 - Normativa vigent (arts. 92 i 92 bis de la Llei 7/1985, de 2 d’abril, reguladora de les bases del règim local (en endavant LBRL), art. 9.2 del Reial Decret Legislatiu 5/2015, de 30 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut Bàsic de l'Empleat Públic, art. 30 del Decret legislatiu 1/1997, de 31 d’octubre, que aprova la refosa en un text únic dels preceptes de determinats 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax. 977 827 036 – 43376 Poboleda (Priorat) aj.poboleda@poboleda.cat  www.poboleda.cat
 
 <!-- pàgina 17 -->
 
@@ -555,7 +545,6 @@ La proposta de plantilla, amb les modificacions incorporades, seria la següent:
 |Administratiu|1|C/C1|Administració<br>general|Administrativa||1||
 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax. 977 827 036 – 43376 Poboleda (Priorat) aj.poboleda@poboleda.cat  www.poboleda.cat
 
 <!-- pàgina 18 -->
 
@@ -595,7 +584,6 @@ Una vegada esdevingui definitiu, s’ha de publicar la modificació de la planti
 
 4t. Contra l’acord d’aprovació de la modificació de la plantilla de personal, un cop esdevingui definitiu, es podrà interposar recurs contenciós administratiu davant la Sala contenciosa 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax. 977 827 036 – 43376 Poboleda (Priorat) aj.poboleda@poboleda.cat  www.poboleda.cat
 
 <!-- pàgina 19 -->
 
@@ -657,7 +645,6 @@ Atès que el Departament d’Ensenyament de la Generalitat de Catalunya ha <mark
 
 <mark>SEGON.- Condicionar aquesta inclusió a l’assoliment per part de l’Ajuntament de Poboleda, dels condicionants econòmics, tècnics, de recursos humans i logístics necessaris per tal d’implantar correctament el servei, al moment necessari, atesa fonamentalment la seva malmesa situació econòmica actual.</mark> 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax. 977 827 036 – 43376 Poboleda (Priorat) aj.poboleda@poboleda.cat  www.poboleda.cat
 
 <!-- pàgina 21 -->
 

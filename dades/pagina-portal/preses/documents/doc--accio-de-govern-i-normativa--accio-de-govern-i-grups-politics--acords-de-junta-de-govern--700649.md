@@ -48,7 +48,6 @@ Comprovat que el quòrum dels assistents compleix allò que estableix l’articl
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 6. Proposta d'aprovació d'una sol·licitud de subvenció dels programes de Dipsalut inclosos en el Catàleg de Serveis per al 2017. 
 
@@ -90,7 +89,6 @@ L’Alcaldia comenta el despatx oficial, d’acord amb el llistat d’assentamen
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 prèviament als membres de la Junta de govern local, per al seu coneixement i als efectes legals oportuns. 
 
@@ -140,7 +138,6 @@ prèviament als membres de la Junta de govern local, per al seu coneixement i al
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 corrent constant, li passarem aquesta inversió a Sigma i negociarà que Guifinet consideri aquesta inversió com entrega a compte de les 10 linies per part de les Preses. 
 
@@ -180,7 +177,6 @@ Amb la sol·licitud acompanya projecte industrial redactar per l’enginyer tèc
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 Consta informe favorable emès per l’arquitecte tècnic municipal en data 10/01/2017 amb les següents condicions: “ **<u>Atès que l’execució de l’obra implica ocupació de la via pública, l’execució de l’obra una vegada iniciada serà de 15 dies”</u>** <u>.</u> 
 
@@ -212,7 +208,6 @@ _Cinquè.-_ Advertir a l’interessat que si en el transcurs d’algun dels dos 
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 de la present llicència. Havent caducat la llicència, les obres no es podran iniciar ni prosseguir si no se’n demana i se n’obté una de nova. 
 
@@ -248,7 +243,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present llicència d’o
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 **bastides** hauran de reunir les condicions mínimes de seguretat previstes en la legislació vigent. 
 
@@ -294,7 +288,6 @@ No es modifica el volum edificat exterior.
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 - Planta primera: Vestíbul, passadís, menjador estar, cuina, safareig, tres dormitoris i dos banys. 
 
@@ -324,7 +317,6 @@ Considera d’aplicació l’article 50.1 de la llei d’Urbanisme i el 48.3.b) 
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 El pressupost de les obres sol·licitades puja a la quantitat de 52.213,46 € als efectes de la liquidació provisional. 
 
@@ -352,7 +344,6 @@ _Primer.-_ Atorgar a la Sra. B.P.M llicència d’obres de conservació, manteni
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 _1.Les finestres que resten a la façana est un cop eliminada l’escala exterior hauran de conservar les mateixes proporcions que la resta d’obertures, especialment l’obertura situada al nivell de la primera planta que presenta una proporció horitzontal excessiva._ 
 
@@ -388,7 +379,6 @@ _Cinquè.-_ Advertir a l’interessat que si en el transcurs d’algun dels dos 
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 de la present llicència. Havent caducat la llicència, les obres no es podran iniciar ni prosseguir si no se’n demana i se n’obté una de nova. 
 
@@ -424,7 +414,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present llicència d’o
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 **bastides** hauran de reunir les condicions mínimes de seguretat previstes en la legislació vigent. 
 
@@ -462,7 +451,6 @@ Vist que l’Ajuntament de les Preses vol dur a terme actuacions en diferents à
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 - Pt04. Programa d’avaluació i control de la qualitat de l’aigua a l’aixeta del 
 
@@ -502,7 +490,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 _Primer_ .- Adjudicar el contracte menor de serveis d’assessorament tècnic i urbanístic municipal, per l’any 2017, al Sr. EOA, amb NIF núm. [...]627-P, i amb domicili al carrer Berga i boada, 17, 1r del municipi d’Olot (CP 17800), per un import estimat de 13.800,00 euros anuals (IVA no inclòs), tot aprovant la corresponent despesa municipal. 
 
@@ -536,7 +523,6 @@ Vist l’article 42 de l’ordenança fiscal general núm. 1 reguladora de la ge
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 regula la petició dels fraccionaments i ajornaments del deute amb l’Ajuntament de les Preses, el qual diu textualment que: 
 
@@ -576,7 +562,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 _Primer.-_ Estimar la sol·licitud presentada per l’AGENCIA DE TURISME MEDI AMBIENTAL SLU, i alhora, aprovar el fraccionament de l’ID **número 1606001228** en 3 quotes, d’acord amb l’article 41.3 de l’Ordenança fiscal general número 1, d’arbitris 2016 de la finca amb referència cadastral número 17148A005000620000GA de situat a VE DE LA BOADA,7 d’acord amb els imports i terminis següents: 
 
@@ -612,7 +597,6 @@ Oficina de La Caixa (Les Preses): ES47 2100.8184.00.2300022161 Oficina del Banc 
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 _Tercer.-_ Aprovar la liquidació de la corresponent taxa de canvi de titularitat del nínxol número 266 i comunicar-ho a l’Àrea de Recaptació per a fer les modificacions oportunes al Padró fiscal d’Arbitris per l’any 2017. 
 
@@ -651,7 +635,6 @@ Vista la sol·licitud presentada per:
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 Vist que es sol·licita l’exempció per tenir un grau de discapacitat declarat igual o superior al 33% de l’Impost de vehicles de tracció mecànica (IVTM) dels turismes següents: 
 
@@ -691,7 +674,6 @@ _Tercer.-_ Notificar els presents acords al interessat.
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 **catalogades dins l'inventari municipal com a béns de domini públic, atorgada inicialment en data 25 de febrer de 2010 per realitzar-hi una activitat de passejades amb ruc.** 
 
@@ -717,7 +699,6 @@ _Quart_ .- Fer constar que les parcel·les cadastrals a través de les quals es 
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 _Cinquè_ .- Fer avinent a l’interessat que és el responsable en tot moment del bon desenvolupament de l’activitat i de tot tipus de responsabilitats que puguin derivar-se’n davant de tercers. Alhora, tindrà cura del manteniment adequat de les condicions d’higiene i netedat dels espais utilitzats i de les mesures de seguretat pertinents. 
 
@@ -755,7 +736,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 **_Quart.-_** Expedir les corresponents ordres de pagament contra la Tresoreria municipal en favor de les persones interessades que es detallen a les relacions de referència, d’acord amb la previsió i disponibilitats de la Tresoreria. 
 
@@ -895,7 +875,6 @@ _9. L’import total del contracte inclourà expressament, a més de la remunera
 
 <!-- pàgina 25 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 _Intel·lectual, industrial i imatge, correspongui als respectius autors i/o titulars per la seva cessió a la XAL._ 
 
@@ -965,7 +944,6 @@ _1. D’acord amb la Llei Orgànica 15/1999, de 13 de desembre, de Protecció Da
 
 <!-- pàgina 27 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 _2. La XAL garanteix a LA PRODUCTORA l’exercici dels drets d’accés, rectificació, cancel·lació i oposició a les dades facilitades, en els termes recollits en la llei de protecció dades, per a la qual cosa podrà  dirigir-se, per escrit, a la XAL al següent domicili: Travessera de les Corts, núm. 131-159, Pavelló Cambó, Recinte de la Maternitat, 08028 Barcelona, o bé mitjançant l’adreça de correu electrònic: serveisjuridics@laxarxa.com._ 
 
@@ -1003,7 +981,6 @@ Vist que per motius d’urgència l’Alcaldia va aprovar els decrets que es rel
 
 <!-- pàgina 28 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 - **_Decret d'Alcaldia núm. 38/2016, de data 19 de desembre de 2016_ :** D’aprovació d’una transferència de crèdit. 
 
@@ -1039,7 +1016,6 @@ Tots els membres de la JGL acorden que la determinació concreta de l’espai on
 
 <!-- pàgina 29 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/01, de data 18/01/2017_ 
 
 8.- Es comenten les mocions que seran objecte d’aprovació en la propera sessió plenària del proper dia 25 de gener de 2017, que són: 
 

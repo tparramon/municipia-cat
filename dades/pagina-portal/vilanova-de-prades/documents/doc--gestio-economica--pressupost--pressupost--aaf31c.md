@@ -61,7 +61,6 @@ CPISR-1 C Joan Anton Font Monclús el dia 13/12/2019 a les 20:21:41
 
 <!-- pàgina 2 -->
 
-Ajuntament de Vilanova de Prades 
 
 2. L’article 168.1 del RD 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les Hisendes locals (TRLRHL) estableix que el pressupost de l'entitat local el forma el seu president i a ell si ha d'unir la següent documentació: 
 
@@ -92,13 +91,10 @@ Afegeix que l’aprovació definitiva es farà abans del 31 de desembre de l’e
 Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 13/12/2019 a les 20:21:41
 ```
 
 <!-- pàgina 3 -->
 
-Ajuntament de Vilanova de Prades 
 
 pressupostària al sector públic local, de càlcul de la regla de despesa i de les obligacions de subministrament d'informació. 
 
@@ -133,13 +129,10 @@ El pressupost general s’aprova sense dèficit inicial, és a dir, amb els ingr
 Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 13/12/2019 a les 20:21:41
 ```
 
 <!-- pàgina 4 -->
 
-Ajuntament de Vilanova de Prades 
 
 El pressupost general s’aprova anivellat, és a dir, que els ingressos corrents un cop deduïdes les previsions d’ingressos de contribucions especials i quotes urbanístiques són superiors o iguals a les despeses corrents i a la despesa del capítol 9 
 
@@ -183,13 +176,10 @@ El càlcul del superàvit o dèficit financer s'obté de la diferència entre el
 Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 13/12/2019 a les 20:21:41
 ```
 
 <!-- pàgina 5 -->
 
-Ajuntament de Vilanova de Prades 
 
 # **3.2.2. Càlcul dels ajustos SEC** 
 
@@ -245,13 +235,10 @@ Major, 3 | 43439 Vilanova de Prades 977 869 056
 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 13/12/2019 a les 20:21:41
 ```
 
 <!-- pàgina 6 -->
 
-Ajuntament de Vilanova de Prades 
 
 A fi de determinar, si en termes consolidats, l’ajuntament compleix amb la regla de la despesa, caldrà comparar l'import màxim establert a partir de la previsió de la liquidació del 2018 amb aquell que es desprèn del pressupost del 2019. 
 
@@ -292,13 +279,10 @@ Major, 3 | 43439 Vilanova de Prades
 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 13/12/2019 a les 20:21:41
 ```
 
 <!-- pàgina 7 -->
 
-Ajuntament de Vilanova de Prades 
 
 |(-) Pagaments per transferències (i altres operacions internes)<br>a altres entitats que integren la Corporació Local (3)|||
 |---|---|---|
@@ -334,7 +318,5 @@ Joan Anton Font Monclús
 Major, 3 | 43439 Vilanova de Prades 977 869 056 ajuntament@vilanovadeprades.cat www.vilanovadeprades.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 13/12/2019 a les 20:21:41
 ```
 

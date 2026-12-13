@@ -56,7 +56,6 @@ Les actes de les dues sessions anteriors: la de l’ordinària de 9 d’abril de
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>DECRET NÚM. 32 de 7 d’abril de 2015. Mitjançant el qual es resol concedir al Sr. M. C. S.</u> permís per estacionar quatre vehicles antics a la placeta situada sota la plaça del Castell de Montsonís, els dies 8 al 12 d’abril de 2015, d’acord amb els horaris i dies sol·licitats: d _imecres 8:  tarda – nit;_ d _ijous 9:  No; divendres: nit; dissabte: nit; diumenge: sortida pel matí._ 
@@ -79,7 +78,6 @@ _<u>AJUNTAMENT DE FORADADA</u>_
 
 <!-- pàgina 3 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Lleida del Departament d’Agricultura, ramaderia, Pesca, Alimentació i Medi Natural de la Generalitat de Catalunya. Núm. Exp. RAM2014 214 de data 18/12/14. Les condicions que s’indiquin a l’informe d’activitat en règim de comunicació de la tècnica ambiental del Consell Comarcal de la Noguera. 
@@ -106,7 +104,6 @@ La senyora alcaldessa respon que com que ho organitza l’associació de veïns 
 
 <!-- pàgina 4 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 3. La senyora alcaldessa informa que la barana del travesser del carrer Major estarà posada la setmana vinent perquè avui se li ha recordat al proveïdor encarregat de dur-la ja que fins a dia d’avui encara  no l’havia portat. 
@@ -135,7 +132,6 @@ Els estats i comptes anuals de l’exercici pressupostari 2014 s’han sotmès a
 
 <!-- pàgina 5 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 # **FONAMENTS DE DRET** 
@@ -180,7 +176,6 @@ Tenint en compte que l’Ajuntament de Foradada considera d’interès públic e
 
 <!-- pàgina 6 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 # _Social de Rubió_ , 
@@ -219,7 +214,6 @@ L’article 2 del DECRET 69/2008, d’1 d’abril, de regulació d’un sistema 
 
 <!-- pàgina 7 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Bases de Règim Local, ja esmentada, disposa que els ajuntaments que vulguin acollir-se a aquelles compensacions, han d’acordar l’abonament de les retribucions per l’exercici dels seus càrrecs conforme amb la dedicació acordada i disposar-ne l’alta en el règim general de la seguretat social, de les persones electes que percebin retribució, assumint el pagament de les quotes empresarials que corresponguin. Tot allò en el marc de la Llei 53/1984, de 26 de desembre, i 21/1987 de 21 de novembre, sobre incompatibilitats. 

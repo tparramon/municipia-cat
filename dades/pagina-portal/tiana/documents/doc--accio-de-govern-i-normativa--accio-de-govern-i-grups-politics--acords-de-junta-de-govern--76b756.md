@@ -54,7 +54,6 @@ JGL051022
 
 <!-- pàgina 2 -->
 
-JGL051022 
 
 **10.EXPEDIENT 820/2022. RESCISSIÓ CONVENI AMB ASOCIACIÓN DE FORMACIÓN EN PERFECCIONAMIENTO Y PROCEDIMENTOS.** 
 
@@ -86,7 +85,6 @@ JGL051022
 
 <!-- pàgina 3 -->
 
-JGL051022 
 
 <mark>Acordar el pagament del curs d'Educació viària I que ha de dur a terme el senyor JDA a l'Institut de Seguretat Pública de Catalunya en el període comprès entre el 17 i el 28 d'octubre de 2022 i que ha estat autoritzat segons la documentació que consta en l'expedient. El cost de la inscripció és de 360,00 euros (Exp. 2575/2022).</mark> 
 
@@ -154,7 +152,6 @@ De conformitat amb els informes tècnics que consten a l'expedient, s'acorda:
 
 <!-- pàgina 5 -->
 
-JGL051022 
 
 - Aprovar la liquidació de les despeses de llum i aigua del quiosc-bar del Parc de l'Antic Camp de Futbol del període abril-juny de 2022 per import de 901,48€. 
 
@@ -180,7 +177,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 6 -->
 
-JGL051022 
 
 Durant l’any 2022, el municipi de Tiana ha portat a terme el procés de pressupostos participatius en el qual s’han posat a debat públic 100.000 d'euros del pressupost municipal per executar projectes de millora per al municipi, proposats i votats per la ciutadania. Aquesta segona edició dels Pressupostos Participatius ha finalitzat amb l’elecció de 3 propostes, que s’executaran en els següents anys. 
 
@@ -214,7 +210,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 7 -->
 
-JGL051022 
 
 # **10.EXPEDIENT 820/2022. RESCISSIÓ CONVENI AMB ASOCIACIÓN DE FORMACIÓN EN PERFECCIONAMIENTO Y PROCEDIMENTOS.** 
 
@@ -236,7 +231,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 8 -->
 
-JGL051022 
 
 # **11.- EXPEDIENT 1578/2017. DEVOLUCIÓ FIANÇA LOCAL PG. MORAGAS** 
 
@@ -294,7 +288,6 @@ _=”APROVAR, d’acord a l’informe tècnic de la Comissió Directora del Prog
 
 <!-- pàgina 10 -->
 
-JGL051022 
 
 _Ajuntament de Tiana_ 
 
@@ -322,7 +315,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents, amb
 
 <!-- pàgina 11 -->
 
-JGL051022 
 
 # **Antecedents de fet** 
 
@@ -354,7 +346,6 @@ Els serveis es prestaran durant 9 hores setmanals, presencialment  a l’Ajuntam
 
 <!-- pàgina 12 -->
 
-JGL051022 
 
 **Segon:** Autoritzar i disposar una despesa per import de de 435,60 euros setmanals (40euros/hora/9hores 360 euros més 75,60 euros d’iva)  a favor del Sr. JMLl, amb NIF 38810853D amb càrrec a l’aplicació pressupostària de despesa 9200-227.06 “Honoraris jurídics, tècnics i altres professionals) de l’exercici 2022. 
 
@@ -380,7 +371,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents, amb
 
 <!-- pàgina 13 -->
 
-JGL051022 
 
 **16.- EXPEDIENT 2150/2022. OBRES D’ADEQUACIÓ D’ESPAI PER ÀREA D’ESBARJO DE GOSSOS A LA RIERA DE TIANA, 191.** 
 
@@ -412,7 +402,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 14 -->
 
-JGL051022 
 
 **Segon:** Autoritzar i disposar una despesa per import de 14.996,77€ euros (Preu: 12.394,03€ euros + 21% d’IVA: 2.602,74 euros), a favor de Infraestructures Coser SL , amb CIF B66787535 , amb càrrec a l’aplicació pressupostària de despesa 1532 61901 Pressupost inversions millores i reurbanització espais públics de l’exercici 2022. 
 

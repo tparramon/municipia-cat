@@ -164,7 +164,6 @@ D’acord amb l’article 90 i següents de la Llei 30/1992 de 26 de novembre, d
 
 <!-- pàgina 5 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>PRIMER.</u> Desestimar la petició aprovada en sessió de ple ordinari de l’Ajuntament de Foradada de 18 de desembre de 2015, de desfer l’agrupació de secretaries creada l’any  1979 entre els municipis de Cubells i Foradada per a mantenir en comú la plaça de Secretaria Intervenció, donada la impossibilitat de fer front a les exigències legals del moment. 
@@ -197,7 +196,6 @@ Atès el desig d’una gran majoria del poble català d’assolir l’estat prop
 
 <!-- pàgina 6 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Atesa la consolidació que després de 19 anys està assolint la iniciativa cívica del Correllengua gràcies al suport d’ajuntaments, consells comarcals, associacions i societat civil en general, 
@@ -234,7 +232,6 @@ Per tot això, **PROPOSO AL PLE:**
 
 <!-- pàgina 7 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Primer.- Aprovar la creació dels fitxers que a continuació es detallen, d’acord amb les especificacions descrites a l'annex primer d’aquest acord: 
@@ -283,7 +280,6 @@ Considerant que un d’aquests objectius és la reintroducció d’espècies des
 
 <!-- pàgina 8 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Donar suport a l’Ajuntament d’Alòs de Balaguer en el procés de reintroducció de la cabra hispànica. 

@@ -78,7 +78,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Eco
 
 20/1/22 13:09 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021** 
@@ -377,7 +376,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Des
 
 20/1/22 13:10 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021** 
@@ -440,7 +438,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Des
 
 20/1/22 13:10 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021 
 
 |750.30 Transferencias de capital en cumplimiento de<br>convenios suscritos con la Comunidad Autónoma en<br>materia de Educación.|||||
 |---|---|---|---|---|
@@ -557,7 +554,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Des
 
 20/1/22 13:10 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021** 
@@ -586,7 +582,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Des
 
 20/1/22 13:10 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021 
 
 |124.02 Sueldos del Grupo B<br>12403Sueldos del Grupo C1||||||
 |---|---|---|---|---|---|
@@ -787,7 +782,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Des
 
 20/1/22 13:10 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021 
 
 ||**453**<br>**A sociedades mercantiles, entidades públicas**<br>**empresariales y otros organismos públicos**<br>**dependientes de las Comunidades Autónomas**||||||
 |---|---|---|---|---|---|---|
@@ -836,7 +830,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Des
 
 20/1/22 13:11 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021** 
@@ -1035,7 +1028,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Des
 
 20/1/22 13:11 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021 
 
 
 https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/DesgloseIG.aspx?T=G&C=69 
@@ -1046,7 +1038,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Des
 
 20/1/22 13:11 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021 
 
 
 ## **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021** 
@@ -1103,7 +1094,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Rem
 
 20/1/22 13:11 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021 
 
 https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/RemanenteActual.aspx 
 
@@ -1113,9 +1103,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Rem
 
 20/1/22 13:11
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021
 
 Entidad Local: /09-08-067-AA-000) (Centelles
 
@@ -1219,7 +1207,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Ane
 
 20/1/22 13:11 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021 
 
 (1) En el concepto "Fondos líquidos al inicio del periodo" se reflejará el importe existente al comienzo del ejercicio 2021 (a 01-01-2021). 
 
@@ -1246,7 +1233,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Ane
 
 20/1/22 13:12 Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021
 
 Entidad Local:
 
@@ -1315,7 +1301,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Ane
 
 20/1/22 13:12 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021 
 
 
 https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoF_1_1_A3DotacionPlantillasRetribuciones.aspx 
@@ -1326,9 +1311,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Ane
 
 20/1/22 13:12
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021
 
 Entidad Local:
 
@@ -1433,9 +1416,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Ane
 
 20/1/22 13:12
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021
 
 Entidad Local:
 
@@ -1554,7 +1535,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/F1_
 
 20/1/22 13:13 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021 
 
 
 # **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021** 
@@ -1618,7 +1598,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Ane
 
 20/1/22 13:13 
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021** 
@@ -1655,7 +1634,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Ane
 
 20/1/22 13:13 Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021
 
 Entidad Local:
 
@@ -1712,7 +1690,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Ane
 
 20/1/22 13:14 Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021
 
 Entidad Local:
 
@@ -1769,7 +1746,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Ane
 
 20/1/22 13:15 Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021
 
 Entidad Local: /09-08-067-AA-000/ (Centelles
 

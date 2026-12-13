@@ -57,9 +57,7 @@ Pag. 1
 
 <!-- pàgina 2 -->
 
-Total Pàgines: 7 
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
@@ -97,9 +95,7 @@ Data: 21/10/2026
 
 <!-- pàgina 3 -->
 
-Total Pàgines: 7 
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
@@ -137,11 +133,9 @@ Data: 21/10/2026
 
 <!-- pàgina 4 -->
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
-Total Pàgines: 7 
 
 |DECRET D|¿ALCALDIA D¿ADJUDICACIÓ D¿UN CONTRACTE ME|NOR DEL PROJECTETÈCNIC D¿ARRANJAMENT DE CINC CAMINS MUNIC|IPALS - ARGENÇOLA|||
 |---|---|---|---|---|---|
@@ -175,9 +169,7 @@ Total Pàgines: 7
 
 <!-- pàgina 5 -->
 
-Total Pàgines: 7 
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
@@ -217,9 +209,7 @@ Pag. 5
 
 <!-- pàgina 6 -->
 
-Total Pàgines: 7 
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
@@ -254,11 +244,9 @@ Data: 21/10/2026
 
 <!-- pàgina 7 -->
 
-Data: 21/10/2026 
 
 # **Ajuntament d'Argençola** 
 
-Total Pàgines: 7 
 
 |DECRET|D'ALCALDIA DE CONVOCATÒRIA DEL PLE SESSIÓ EX|TRAORDINÀRIADE DATA 19 DE NOVEMBRE DE 2025||||
 |---|---|---|---|---|---|

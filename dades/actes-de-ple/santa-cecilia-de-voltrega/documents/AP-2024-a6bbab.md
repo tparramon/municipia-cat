@@ -56,7 +56,6 @@ Un cop el secretari ha comprovat l’existència del quòrum que cal perquè es 
 
 <!-- pàgina 2 -->
 
-REFERÈNCIA 1032-000001-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 4d329c78-637a-4b86-ace4-b435b68231d7 Origen: Administració Identificador document original: ES_L01081000_2024_19123537 Data d'impressió: 11/04/2024 12:39:40 Pàgina 2 de 5 
 
@@ -90,7 +89,6 @@ Tercer.- Notificar aquest acord al Departament d’Acció Climàtica, Alimentaci
 
 ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000001-2024 SIGNATURES 1.- JEAN-PIERRE BAURIER CASANOVAS (Secretari accidental), 30/01/2024 20:42 2.- Joan Senmartí Escarrà (TCAT) (Alcalde), 30/01/2024 21:01 
 
-REFERÈNCIA 1032-000001-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 4d329c78-637a-4b86-ace4-b435b68231d7 Origen: Administració Identificador document original: ES_L01081000_2024_19123537 Data d'impressió: 11/04/2024 12:39:40 Pàgina 3 de 5 
 
@@ -119,7 +117,6 @@ Primer.- Sol·licitar, segons el que s’estableix en el procediment d'adhesió 
 
 <!-- pàgina 4 -->
 
-REFERÈNCIA 1032-000001-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 4d329c78-637a-4b86-ace4-b435b68231d7 Origen: Administració Identificador document original: ES_L01081000_2024_19123537 Data d'impressió: 11/04/2024 12:39:40 Pàgina 4 de 5 
 
@@ -165,7 +162,6 @@ De conformitat amb el que estableix l'article 42 del Reglament d'organització, 
 
 <!-- pàgina 5 -->
 
-REFERÈNCIA 1032-000001-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 4d329c78-637a-4b86-ace4-b435b68231d7 Origen: Administració Identificador document original: ES_L01081000_2024_19123537 Data d'impressió: 11/04/2024 12:39:40 Pàgina 5 de 5 
 

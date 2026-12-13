@@ -98,31 +98,26 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48011 del pressupost vigent, "Ajuts Socials Habitatge", una despesa de 254,33 euros a la Sra. MP. S. G. amb DNI XXX1764XX en concepte d’ajut per deute de subministraments. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 367/2025. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48010 del pressupost vigent, "Ajuts Socials", una despesa de 130,00 euros al Sr. J. D.  amb NIE XXX5872XX en concepte d’ajut escolarització. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 265/2025. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48011 del pressupost vigent, "Ajuts Socials Habitatge", una despesa de 392,05 euros al Sr. JO. R. P.  amb DNI XXX5332XX en concepte d’ajut per deute de subministraments bàsics. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 355/2025. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48011 del pressupost vigent, "Ajuts Socials Habitatge", una despesa de 600,00 euros a la Sra. H. M. amb NIE XXX5098XX en concepte d’ajut lloguer de febrer a abril 2025. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 112/2025. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48010 del pressupost vigent, "Ajuts Socials", una despesa de 432,25 euros a la Sra. Maria M. N. R. amb DNI XXX9767XX en concepte d’ajut econòmic per diagnòstic neuropsicològic per fill menor. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 3
 
@@ -132,7 +127,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48011 del pressupost vigent, "Ajuts Socials Habitatge", una despesa de 2.259,38 euros al Sr. J. G. C. amb DNI XXX0618XX en concepte d’ajut del 40% del cost del servei de buidatge i neteja habitatge. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 269/2025. COMPTE DE GESTIÓ DE RECAPTACIÓ DE MULTES DE CIRCULACIÓ DE L’ANY 2024.** 
 
@@ -148,7 +142,6 @@ Vist l’informe favorable d’intervenció/tresoreria, s’acorda:
 
 2.- Donar trasllat d’aquest acord a l’Organisme de Gestió Tributària de la Diputació de Barcelona, als efectes oportuns. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 270/2025. COMPTE DE GESTIÓ DE RECAPTACIÓ DE TRIBUTS DE L’ANY 2024.** 
 
@@ -168,25 +161,21 @@ Vist l’informe favorable d’intervenció/tresoreria, s’acorda:
 
 2.- Donar trasllat d’aquest acord a l’Organisme de Gestió Tributària de la Diputació de Barcelona, als efectes oportuns. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 3315/2024. DEVOLUCIÓ DE GARANTIA** 
 
 Aprovar, de conformitat amb els informes favorables de l'Arquitecte Municipal i de Tresoreria que consten a l'expedient, la devolució sol·licitada per P. S. S. , de la fiança constituïda en el seu dia per un import de 758€ en concepte de gestió de residus Decret 89/10. Exp. 2596/20 al registre d’aval amb número d’operació: 320210000956. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 2/2025. SOL·LICITUD DE DEVOLUCIÓ DE GARANTIA PER TALA D'ARBRES** 
 
 Aprovar, de conformitat amb l'informe emès per l'Enginyer de Forests, Tècnica de Medi Ambient i de l’informe emès per Tresoreria favorables que consten al expedient, la devolució sol·licitada per B. B. C. ,( DNI; XXX1622XX), amb de la fiança constituïda en el seu dia, per un import de 194,76€, en concepte de garantia de reposició d'arbrat (Exp. 2627/2023). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- EXPEDIENT 3823/2024. DEVOLUCIÓ DE GARANTIA** 
 
 Aprovar, de conformitat amb l'informe emès per l'Enginyer industrial i de l’informe emès per Tresoreria favorables que consten al expedient, la devolució sol·licitada per Edistribución Redes Digitales S.L.U. ,( CIF; B82846817), amb de la fiança constituïda en el seu dia, per un import de 6.000€, en concepte de aval global constituït amb data 03/05/2007. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 85/2025. DEVOLUCIÓ DE GARANTIA.** 
 
@@ -198,13 +187,11 @@ Aprovar, de conformitat amb l'informe emès per l'Enginyer de Forests, Tècnica 
 
 fiança constituïda en el seu dia, per un import de 6.059,14€, en concepte de garantia de reposició d'arbrat (Exp. 3100/2024). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **15.- EXPEDIENT 1/2025. DEVOLUCIÓ DE GARANTIA.** 
 
 Aprovar, de conformitat amb l'informe emès per l'Enginyer de Forests, Tècnica de Medi Ambient i de l’informe emès per Tresoreria favorables que consten al expedient, la devolució sol·licitada per M. C. C. ,( DNI; XXX3329XX), amb de la fiança constituïda en el seu dia, per un import de 1.628,79€, en concepte de garantia de reposició d'arbrat (Exp. 2543/2024). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 3406/2024. LLICÈNCIA URBANÍSTICA.** 
 
@@ -226,7 +213,6 @@ ACORDA:
 
 Rectificar l’error detectat a la part dispositiva de l’acord de la Junta de Govern Local del 20 de novembre de 2024, i allà on diu « finca situada a Riera de Tiana núm. XX » ha de dir « finca situada a Riera de Tiana núm. XX. ». 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 6
 
@@ -242,7 +228,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 **Quart.** Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: 220250000062. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **18.- EXPEDIENT 371/2025. DESPESA REDACCIÓ DE LA MEMÒRIA I DOCUMENTACIÓ TÈCNICA PER CONCÓRRER A LA SUBVENCIÓ DE DEIXALLERIES DE L’AGÈNCIA DE RESIDUS DE CATALUNYA.** 
 
@@ -254,7 +239,6 @@ Tercer. Designar responsable del contracte a Olga Llobet, Tècnica de Medi Ambie
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: 220250000058. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **19.- EXPEDIENT 214/202. DESPESA ESPECTACLE DE BAMBOLINES AMB MOTIU DEL DIA MUNDIAL DEL CIRC.** 
 
@@ -292,7 +276,6 @@ Quart. Notificar a l’interessat amb el peu de recurs que correspongui.
 
 Cinquè. Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures : AD número 220250000064. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 8
 
@@ -308,7 +291,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 **Quart** . Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD220250000052. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **21.- EXPEDIENT 236/2025. DESPESA BAMBOLINES.** 
 
@@ -346,7 +328,6 @@ Quart. Notificar a l’interessat amb el peu de recurs que correspongui.
 
 Cinquè. Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures : AD número 220250000063. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **22.- EXPEDIENT 4073/2024. DESPESA ADQUISICIÓ MOBILIARI OFICINA.** 
 
@@ -358,7 +339,6 @@ Tercer. Designar responsable del contracte a Lorena Soriano Sanchis , arquitecta
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: 220250000084. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **23.- EXPEDIENT 3054/2022. CONTRACTACIÓ. PRÒRROGA DEL CONTRACTE DEL SERVEI D'ASSESSORAMENT TÈCNIC D'ARBRAT VIARI** 
 
@@ -382,7 +362,6 @@ Primer. Prorrogar el contracte del servei d’assessorament tècnic d’arbrat v
 
 Segon. Notificar aquest acord a l’empresa interessada 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **24.- EXPEDIENT 218/2025. DESPESA CONTRACTACIÓ AUTOCAR ESQUIADES.** 
 
@@ -394,7 +373,6 @@ Tercer. Designar responsable del contracte a Sara Torruella , Dinamitzadora de j
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: 220250000076. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 11
 
@@ -404,7 +382,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2024-115 comprensiva de 7 fulls per un import de 12.482,18 euros en els termes que consten a l’informe d’intervenció. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **26.- EXPEDIENT 599/2025. APROVACIÓ DE DESPESES.** 
 
@@ -414,7 +391,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2025-8 comprensiva de 13 fulls per un import de 231.364,12 euros en els termes que consten a l’informe d’intervenció. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **TEMES SOBREVINGUTS** 
 
@@ -464,7 +440,6 @@ Tercer. Procedir al tràmit de publicació de la licitació al Perfil del contra
 
 <!-- pàgina 14 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 I no havent més assumptes a tractar, s’aixeca la sessió a un quart de deu del matí, i s’estén la present acta que jo, el secretari, certifico. 
 

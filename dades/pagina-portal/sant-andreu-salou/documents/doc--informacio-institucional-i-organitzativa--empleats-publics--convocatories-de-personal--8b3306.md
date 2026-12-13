@@ -73,7 +73,6 @@ Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 3
 |E2020000735|Caterina Massaguer Bayó|***0142**|No acredita la titulació exigida<br>(base tercera)|SI|
 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 3 -->
 
@@ -111,7 +110,6 @@ Sra. Maria Salut Coll Ribas
 
 - Arnau Alba Sánchez 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 4 -->
 
@@ -130,5 +128,4 @@ AJUNTAMENT DE SANT ANDREU SALOU
 
 Document signat electrònicament 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 

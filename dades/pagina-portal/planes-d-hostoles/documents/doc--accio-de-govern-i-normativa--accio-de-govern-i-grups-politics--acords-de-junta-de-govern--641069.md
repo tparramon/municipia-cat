@@ -71,7 +71,6 @@ Oberta la sessió per la presidència, una vegada comprovada l’existència de 
 
 <!-- pàgina 2 -->
 
-Document anonimitzat 
 
 <u>15. MODIFICACIONS TITULARITAT DE NÍNXOLS.</u> ************** 
 
@@ -105,7 +104,6 @@ Atès que, de conformitat amb la Llei de Contractes (LCSP), la Llei 9/2017, de 8
 
 <!-- pàgina 3 -->
 
-Document anonimitzat 
 
 Atès que l'òrgan de contractació manifesta haver comprovat el compliment d'aquesta regla. 
 
@@ -145,7 +143,6 @@ Vist l’informe favorable de l’arquitecte de data 20 de setembre de 2023 i d�
 
 <!-- pàgina 4 -->
 
-Document anonimitzat 
 
 - El possible materials d’enderroc i els residus de la construcció s’hauran de transportar a abocador autoritzat. 
 
@@ -194,7 +191,6 @@ Vist l’informe favorable de l’arquitecte de data 21 de setembre de 2023 i d�
 
 <!-- pàgina 5 -->
 
-Document anonimitzat 
 
 “Donat que l’article 9 bis del text refós de la Llei d’urbanisme preveu la instal·lació de plaques solars sobre les cobertes sense la modificació dels instruments de planejament, i que l’article 187 preveu que no és un acte de llicència prèvia s’emet informe **FAVORABLE** sobre la sol·licitud, amb inclusió de les següents condicions: 
 
@@ -241,7 +237,6 @@ L’import de la present liquidació s’haurà de satisfer en període voluntar
 
 <!-- pàgina 6 -->
 
-Document anonimitzat 
 
 a) Les notificacions de l’1 al 15, fins el dia 20 del mes següent. b) Les notificacions del 16 a l’últim dia del mes, fins el dia 5 del segon mes següent. 
 
@@ -285,7 +280,6 @@ Vist l’informe favorable emès pel Secretari de l’Ajuntament de data 27 de s
 
 <!-- pàgina 7 -->
 
-Document anonimitzat 
 
 **Segon.-** Terminis i liquidació: 
 
@@ -336,7 +330,6 @@ Vist l’informe favorable l’arquitecte municipal de 27 de setembre de 2023, e
 
 <!-- pàgina 8 -->
 
-Document anonimitzat 
 
 **Segon. -** Termini d’execució de les obres: Termini d’iniciació: **1 any** Termini d’acabament: **3 anys** 
 
@@ -382,7 +375,6 @@ Acabades les obres, es comunicarà a l’Ajuntament adjuntant, si s’escau, cer
 
 <!-- pàgina 9 -->
 
-Document anonimitzat 
 
 Està totalment prohibit dipositar o tirar les runes a la via pública o contenidors que no siguin els especialment habilitats per fer-ho. 
 
@@ -427,7 +419,6 @@ Un cop passat aquest període sense haver satisfet l’ import es procedirà al 
 
 <!-- pàgina 10 -->
 
-Document anonimitzat 
 
 L’ ingrés s’ha d’efectuar en el número de compte corrent de l’entitat “La Caixa”: ES58 21000235-87-0200092192. 
 
@@ -471,7 +462,6 @@ L’import de la present liquidació s’haurà de satisfer en període voluntar
 
 <!-- pàgina 11 -->
 
-Document anonimitzat 
 
 Un cop passat aquest període sense haver satisfet l’ import es procedirà al seu cobrament per via de constrenyiment. 
 
@@ -514,7 +504,6 @@ Les entitats hauran de justificar el 100% d’aquestes subvencions en el termini
 
 <!-- pàgina 12 -->
 
-Document anonimitzat 
 
 trobar a la pàgina web de l’ajuntament de les Planes d’Hostoles (www.lesplanes.cat), havent d’annexar a la mateixa còpia de les corresponents factures. 
 
@@ -551,7 +540,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 13 -->
 
-Document anonimitzat 
 
 Vist que en data 25 de setembre de 2023, per mitjà del registre d’entrada número 2302, el Departament d’Empresa i Treball de la Generalitat de Catalunya dona trasllat de la comunicació de baixa d’un d’habitatge d’ús turístic de l’edificació situada al Carrer Major, 7, 2 -2,  (Referència Cadastral:1963305DG6516S0018IE) d’aquest municipi, titularitat de la Sra. Carla Reberte Orri. 
 
@@ -591,7 +579,6 @@ ADAMO és un proveïdor de serveis de telecomunicacions amb infraestructura de F
 
 <!-- pàgina 14 -->
 
-Document anonimitzat 
 
 A la vista del que s’exposa, es proposa a la Junta de Govern Local l’adopció del següent acord: 
 
@@ -628,7 +615,6 @@ A la vista de la documentació presentada, es proposa a la Junta de Govern Local
 
 <!-- pàgina 15 -->
 
-Document anonimitzat 
 
 **Primer.- Estimar** l'esmentada petició i efectuar el canvi sol·licitat. 
 
@@ -671,7 +657,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 16 -->
 
-Document anonimitzat 
 
 **17.- PATRIMONI. CONCESSIONS. DRETS FUNERARIS.** 
 
@@ -710,7 +695,6 @@ Es posa a la consideració dels membres de la Junta de Govern Local la relació 
 
 <!-- pàgina 17 -->
 
-Document anonimitzat 
 
 ||pagès|||
 |---|---|---|---|
@@ -756,7 +740,6 @@ La Junta de Govern Local es dona per **assabentada** .
 
 <!-- pàgina 18 -->
 
-Document anonimitzat 
 
 ||||CLAVAGUERA_PIROTECNICA SANT<br>ROC||
 |---|---|---|---|---|
@@ -806,7 +789,6 @@ Document anonimitzat
 
 <!-- pàgina 19 -->
 
-Document anonimitzat 
 
 |2023/1206|03/10/2023|C566|GRUP PLANA, S.C. -<br>CONSTRUCCIONS VENTURA|265,90|
 |---|---|---|---|---|

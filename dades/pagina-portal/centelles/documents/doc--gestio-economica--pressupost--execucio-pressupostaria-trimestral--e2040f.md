@@ -47,9 +47,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Eco
 
 <!-- pàgina 2 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 5 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -74,9 +72,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 <!-- pàgina 3 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 2 of 5 
 
 |220.05 Impuesto sobre determinados medios de transporte<br>22006 Imuesto sobre roductos intermedios||||||
 |---|---|---|---|---|---|
@@ -145,9 +141,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 <!-- pàgina 4 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 3 of 5 
 
 |345 Servicio de transporte público urbano<br>349Otros precios públicos.||||||
 |---|---|---|---|---|---|
@@ -215,9 +209,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 <!-- pàgina 5 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 4 of 5 
 
 |450.60<sup>Otras transferencias corrientes en cumplimiento de</sup><br>convenios suscritos con la Comunidad Autónoma.||||||
 |---|---|---|---|---|---|
@@ -285,9 +277,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 <!-- pàgina 6 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 5 of 5 
 
 |559 Otras concesiones y aprovechamientos|**19.000,00**|**19.000,00**|**0,00**|**0,00**|**0,00**|
 |---|---|---|---|---|---|
@@ -313,9 +303,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 <!-- pàgina 7 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 3 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -342,9 +330,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 <!-- pàgina 8 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 2 of 3 
 
 |750.50 Transferencias de capital en cumplimiento de<br>convenios suscritos con la Comunidad Autónoma en<br>|**0,00**|**42.297,42**|**0,00**|**0,00**|**133.657,73**|
 |---|---|---|---|---|---|
@@ -412,9 +398,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 <!-- pàgina 9 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 3 of 3 
 
 |||**0,00**|**1.298.961,23**|**0,00**|**0,00**|**0,00**|
 |---|---|---|---|---|---|---|
@@ -457,9 +441,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 <!-- pàgina 10 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 5 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -486,9 +468,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 <!-- pàgina 11 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 2 of 5 
 
 |124.04 Sueldos del Grupo C2<br>124.05 Sueldos del Grupo E||||||
 |---|---|---|---|---|---|
@@ -557,9 +537,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 <!-- pàgina 12 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 3 of 5 
 
 |220.01 Prensa, revistas, libros y otras publicaciones<br>22002 Material informático no inventariable||||||
 |---|---|---|---|---|---|
@@ -627,9 +605,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 <!-- pàgina 13 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 4 of 5 
 
 
 <!-- Start of picture text -->
@@ -641,9 +617,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 <!-- pàgina 14 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 5 of 5 
 
 |||**130.650,00**|**149.489,69**|**64.761,26**|**64.761,26**|**12.688,30**|
 |---|---|---|---|---|---|---|
@@ -684,9 +658,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 <!-- pàgina 15 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 3 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -713,9 +685,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 <!-- pàgina 16 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 2 of 3 
 
 
 <!-- Start of picture text -->
@@ -727,9 +697,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 <!-- pàgina 17 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 3 of 3 
 
 ||831 Préstamos a largo plazo. Desarrollo por sectores.||||||
 |---|---|---|---|---|---|---|
@@ -793,9 +761,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 <!-- pàgina 18 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 1 
 
 
 ## **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -848,9 +814,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Rem
 
 <!-- pàgina 19 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 2 
 
 
 #### **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -916,9 +880,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 <!-- pàgina 20 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 2 of 2 
 
 ◾ En la columna de "Previsión Trimestre en curso - Prevision Recaud./Pagos en el trimestre" el importe del Fondo liquido existente al COMIENZO DEL TRIMESTRE EN CURSO. 
 
@@ -941,9 +903,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 <!-- pàgina 21 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 2 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -1019,9 +979,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 <!-- pàgina 22 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 2 of 2 
 
 
 https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/AnexoF... 
@@ -1030,9 +988,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 <!-- pàgina 23 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 2 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -1094,9 +1050,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 <!-- pàgina 24 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 2 of 2 
 
 ||0,00|0,00|0,00|0,00|
 |---|---|---|---|---|
@@ -1128,9 +1082,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 <!-- pàgina 25 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 2 
 
 
 # **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -1190,9 +1142,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/F1_
 
 <!-- pàgina 26 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 2 of 2 
 
 |**Vencimientos a efectos de la**<br>**aplicación del régimen de**<br>**autorización recogido en el artículo**<br>**53 TRLRHL y DF 31ª LPGE 2013**|||||||||||
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -1223,9 +1173,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/F1_
 
 <!-- pàgina 27 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 1 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -1285,9 +1233,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 <!-- pàgina 28 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 1 
 
 
 # **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -1322,9 +1268,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 <!-- pàgina 29 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 1 
 
 
 # **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 

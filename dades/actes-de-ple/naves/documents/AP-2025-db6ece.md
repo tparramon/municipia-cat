@@ -131,7 +131,6 @@ _"7.- ESPAIS NATURALS. Amb caràcter general, es prohibeix l’accés motoritzat
 
 **Ajuntament de Navès** 
 
-CARRETERA C-26 S/N, NAVÈS. 25286 (Lleida). Tel. 973482553. Fax: 973482553
 
 <!-- pàgina 3 -->
 
@@ -162,7 +161,6 @@ _"5.- ESPAIS NATURALS. Queda expressament prohibit estacionar vehicles de forma 
 
 **Ajuntament de Navès** 
 
-CARRETERA C-26 S/N, NAVÈS. 25286 (Lleida). Tel. 973482553. Fax: 973482553
 
 <!-- pàgina 4 -->
 
@@ -215,7 +213,6 @@ En virtut de tot l'exposat, el Ple de la corporació per unanimitat acorda:
 
 **Ajuntament de Navès** 
 
-CARRETERA C-26 S/N, NAVÈS. 25286 (Lleida). Tel. 973482553. Fax: 973482553
 
 <!-- pàgina 5 -->
 
@@ -259,7 +256,6 @@ _“Fita 33: se situa al marge nord-est del camp de conreu de la partida anomena
 
 **Ajuntament de Navès** 
 
-CARRETERA C-26 S/N, NAVÈS. 25286 (Lleida). Tel. 973482553. Fax: 973482553
 
 <!-- pàgina 6 -->
 
@@ -307,7 +303,6 @@ h) Concedir o denegar ajornaments i fraccionaments de pagament en voluntària i 
 
 **Ajuntament de Navès** 
 
-CARRETERA C-26 S/N, NAVÈS. 25286 (Lleida). Tel. 973482553. Fax: 973482553
 
 <!-- pàgina 7 -->
 
@@ -367,7 +362,6 @@ Per l’exercici de les funcions encomanades en el present acord, pel que fa a l
 
 **Ajuntament de Navès** 
 
-CARRETERA C-26 S/N, NAVÈS. 25286 (Lleida). Tel. 973482553. Fax: 973482553
 
 <!-- pàgina 8 -->
 
@@ -419,7 +413,6 @@ d) Certificat dels tràmits de la imposició i ordenació dels tributs d'acord a
 
 **Ajuntament de Navès** 
 
-CARRETERA C-26 S/N, NAVÈS. 25286 (Lleida). Tel. 973482553. Fax: 973482553
 
 <!-- pàgina 9 -->
 
@@ -465,7 +458,6 @@ Per altra banda l’ens delegant està obligat a:
 
 **Ajuntament de Navès** 
 
-CARRETERA C-26 S/N, NAVÈS. 25286 (Lleida). Tel. 973482553. Fax: 973482553
 
 <!-- pàgina 10 -->
 
@@ -510,7 +502,6 @@ El Ple de la corporació, per unanimitat, **ACORDA:**
 
 **Ajuntament de Navès** 
 
-CARRETERA C-26 S/N, NAVÈS. 25286 (Lleida). Tel. 973482553. Fax: 973482553
 
 <!-- pàgina 11 -->
 
@@ -558,7 +549,6 @@ Es dona compte del contingut de les resolucions adoptades per l’Alcaldia Presi
 
 **Ajuntament de Navès** 
 
-CARRETERA C-26 S/N, NAVÈS. 25286 (Lleida). Tel. 973482553. Fax: 973482553
 
 <!-- pàgina 12 -->
 
@@ -584,4 +574,3 @@ no n’hi han
 
 **Ajuntament de Navès** 
 
-CARRETERA C-26 S/N, NAVÈS. 25286 (Lleida). Tel. 973482553. Fax: 973482553

@@ -47,10 +47,8 @@ Ajuntament de Tona   *   C. Font, 10   *   08551   *   Tona   *   BARCELONA   * 
 
 <!-- pàgina 2 -->
 
-Dependència **Secretaria** 
 
 
-Ajuntament de Tona 
 
 Codi de Verificació Electrònica (COVE) ²6Y1F560U4C5L1Q4N0IXD@» ²6Y1F560U4C5L1Q4N0IXD@» **6Y1F 560U 4C5L 1Q4N 0IXD** Codi de Document Codi d' Expedient **SEC11I01GM SEC/2017/163** 
 
@@ -76,14 +74,11 @@ Vist el contingut del Codi de Conducta dels Alts Càrrecs i Bon Govern de l'Ajun
 
 Per tot això  la Comissió Informativa del Ple proposa al Ple acordar els punts 
 
-Ajuntament de Tona   *   C. Font, 10   *   08551   *   Tona   *   BARCELONA   *   Tel: 938870201   *   Fax: 938870498   *  www.tona.cat
 
 <!-- pàgina 3 -->
 
-Dependència **Secretaria** 
 
 
-Ajuntament de Tona 
 
 Codi de Verificació Electrònica (COVE) ²6Y1F560U4C5L1Q4N0IXD@» ²6Y1F560U4C5L1Q4N0IXD@» **6Y1F 560U 4C5L 1Q4N 0IXD** Codi de Document Codi d' Expedient **SEC11I01GM SEC/2017/163** 
 
@@ -113,14 +108,11 @@ Respon el senyor Salom que és cert que hi ha hagut molta feina i que se’n seg
 
 La proposta s’aprova per unanimitat dels regidors presents, amb  12  vots a favor. 
 
-Ajuntament de Tona   *   C. Font, 10   *   08551   *   Tona   *   BARCELONA   *   Tel: 938870201   *   Fax: 938870498   *  www.tona.cat
 
 <!-- pàgina 4 -->
 
-Dependència **Secretaria** 
 
 
-Ajuntament de Tona 
 
 Codi de Verificació Electrònica (COVE) ²6Y1F560U4C5L1Q4N0IXD@» ²6Y1F560U4C5L1Q4N0IXD@» **6Y1F 560U 4C5L 1Q4N 0IXD** Codi de Document Codi d' Expedient **SEC11I01GM SEC/2017/163** 
 
@@ -156,13 +148,10 @@ Totes les cartes de serveis de l'Ajuntament seran aprovades pel Ple municipal ca
 
 -Canvis normatius que afectin els serveis prestats i/o la configuració de les 
 
-Ajuntament de Tona   *   C. Font, 10   *   08551   *   Tona   *   BARCELONA   *   Tel: 938870201   *   Fax: 938870498   *  www.tona.cat
 
 <!-- pàgina 5 -->
 
-Ajuntament de Tona 
 
-Dependència **Secretaria** 
 
 Codi de Verificació Electrònica (COVE) ²6Y1F560U4C5L1Q4N0IXD@» ²6Y1F560U4C5L1Q4N0IXD@» **6Y1F 560U 4C5L 1Q4N 0IXD** Codi de Document Codi d' Expedient **SEC11I01GM SEC/2017/163** 
 
@@ -190,14 +179,11 @@ Per tot això  la Comissió Informativa del Ple municipal proposa al Ple acordar
 
 La senyora Sisó reitera la felicitació per la tasca feta per tot el que representa quant a informació dels serveis, d’objectius i de possibilitat d’interacció per 
 
-Ajuntament de Tona   *   C. Font, 10   *   08551   *   Tona   *   BARCELONA   *   Tel: 938870201   *   Fax: 938870498   *  www.tona.cat
 
 <!-- pàgina 6 -->
 
-Dependència **Secretaria** 
 
 
-Ajuntament de Tona 
 
 Codi de Verificació Electrònica (COVE) ²6Y1F560U4C5L1Q4N0IXD@» ²6Y1F560U4C5L1Q4N0IXD@» **6Y1F 560U 4C5L 1Q4N 0IXD** Codi de Document Codi d' Expedient **SEC11I01GM SEC/2017/163** 
 
@@ -221,5 +207,4 @@ La proposta s’aprova per unanimitat dels regidors presents, amb  12  vots a fa
 
 **Antoni Fajardo Graupera Secretari** 
 
-Ajuntament de Tona   *   C. Font, 10   *   08551   *   Tona   *   BARCELONA   *   Tel: 938870201   *   Fax: 938870498   *  www.tona.cat
 

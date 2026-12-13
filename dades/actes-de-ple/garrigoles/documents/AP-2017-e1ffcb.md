@@ -81,7 +81,6 @@ Primer-Aprovar inicialment, d’acord amb les corresponents Ordenances fiscals, 
 
 Segon-Exposar al públic els esmentats padrons i llistes cobratòries, pel termini de 20 dies a partir de la publicació del present edicte al BOP, als efectes de notificació col·lectiva i d’examen i presentació de reclamacions. 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <!-- pàgina 3 -->
 
@@ -113,7 +112,6 @@ Vistes les diferents convocatòries formulades per l’Excma. Diputació de Giro
 
 Atès que es considera oportú i necessari,  concórrer a la convocatòria,  es proposa al Ple de l'Ajuntament el següent acord: 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <!-- pàgina 4 -->
 
@@ -153,7 +151,6 @@ No n'hi ha
 
 **10. Precs i preguntes.** No n'hi ha 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <!-- pàgina 5 -->
 
@@ -163,4 +160,3 @@ L’Alcalde,
 
 La secretària, 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES

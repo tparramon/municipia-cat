@@ -58,8 +58,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jiménez-Castillejo Arriazu - DNI ** (SIG) el dia 07/12/2020 a les 18:05:31
 ```
 
 <!-- pàgina 3 -->
@@ -75,8 +73,6 @@ _____________________________________________________________________ Pl. d’Es
 43787 – CASERES (Terra Alta) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jiménez-Castillejo Arriazu - DNI ** (SIG) el dia 07/12/2020 a les 18:05:31
 ```
 
 <!-- pàgina 4 -->
@@ -101,8 +97,6 @@ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887   
 43787 – CASERES (Terra Alta) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jiménez-Castillejo Arriazu - DNI ** (SIG) el dia 07/12/2020 a les 18:05:31
 ```
 
 <!-- pàgina 5 -->
@@ -138,8 +132,6 @@ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887   
 43787 – CASERES (Terra Alta) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jiménez-Castillejo Arriazu - DNI ** (SIG) el dia 07/12/2020 a les 18:05:31
 ```
 
 <!-- pàgina 6 -->
@@ -175,8 +167,6 @@ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887   
 43787 – CASERES (Terra Alta) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jiménez-Castillejo Arriazu - DNI ** (SIG) el dia 07/12/2020 a les 18:05:31
 ```
 
 <!-- pàgina 7 -->
@@ -208,8 +198,6 @@ _____________________________________________________________________ Pl. d’Es
 43787 – CASERES (Terra Alta) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jiménez-Castillejo Arriazu - DNI ** (SIG) el dia 07/12/2020 a les 18:05:31
 ```
 
 <!-- pàgina 8 -->
@@ -237,8 +225,6 @@ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887   
 43787 – CASERES (Terra Alta) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jiménez-Castillejo Arriazu - DNI ** (SIG) el dia 07/12/2020 a les 18:05:31
 ```
 
 <!-- pàgina 9 -->
@@ -274,8 +260,6 @@ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887   
 43787 – CASERES (Terra Alta) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jiménez-Castillejo Arriazu - DNI ** (SIG) el dia 07/12/2020 a les 18:05:31
 ```
 
 <!-- pàgina 10 -->
@@ -311,7 +295,5 @@ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887   
 43787 – CASERES (Terra Alta) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Jose Miguel Jiménez-Castillejo Arriazu - DNI ** (SIG) el dia 07/12/2020 a les 18:05:31
 ```
 

@@ -88,7 +88,6 @@ S’aprova per unanimitat dels assistents.
 
 **_Nombre de regidors presents durant la votació: 9 Vots a favor: 9_** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -126,7 +125,6 @@ _5. Normes de conducta dels alts càrrecs_
 
 _6. Mecanisme de control intern_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -164,7 +162,6 @@ _El present codi és aplicable als_ **_alts càrrecs dels ens locals_** _. Als e
 
 _Les persones subjectes a l’àmbit d’aplicació d’aquest codi han d’actuar, en l’exercici de les seves funcions, d’acord amb els principis ètics següents:_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -194,7 +191,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 - **_Col·laboració i coordinació interadministrativa_** _: establir mecanismes de coordinació entre les administracions, i cercar i implantar fórmules d’integració d’informació i serveis._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -224,7 +220,6 @@ _Davant d’aquestes situacions, les persones subjectes a l’àmbit d’aplicac
 
 - **_No acceptar invitacions per a àpats ni per a esdeveniments_** _que no estiguin relacionats amb el seu paper institucional. En tot cas, es publicaran al portal de la transparència les_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -250,7 +245,6 @@ _assistències que realitzin en representació de l’entitat, amb especificaci�
 
 _La corporació ha d’aprovar un_ **_mecanisme de control intern_** _que vetlli pel compliment del codi._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -288,7 +282,6 @@ Es proposa al ple de la corporació l’adopció dels següents, **ACORDS:**
 
 **QUART.** Fer públic aquest Acord, el Codi de conducta en el Portal de la transparència de l’Ajuntament i comunicar-ne l’aprovació a la Xarxa de Governs Transparents de Catalunya. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -322,7 +315,6 @@ El Sr. Josep M. ALSINA i SIMÓ, diu que s’ha de ser rigorós però no més enl
 
 El Sr. Alcalde diu que fins ara hi havia certa discrecionalitat. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -356,7 +348,6 @@ Atès que l’Ajuntament de Torà va aprovar l’ordenança municipal sobre goss
 
 Atès que aquest consistori ha rebut una petició verbal per part de la ciutadania d’efectuar una modificació en l’art. 8 de l’ordenança municipal que regula la caducitat de la llicència, que actualment establert una durada de les llicències de 3 anys, a fi i efecte d’adaptar-la a la normativa estatal recollida en l’art. 3.3 del Reial Decret 287/2002. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -392,7 +383,6 @@ El text de l’article de l’Ordenança que es modifica és:
 
 Article 8. Caducitat de la llicència 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -416,7 +406,6 @@ El Sr. Roman RAGA i LLEIDA, regidor del grup municipal de Independents per a la 
 
 La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Convergència i Unió (CiU), diu que no hi ha gaires llicències i producte d’un atac es va regular , van posar 3 anys per les circumstàncies del gos, propietari i per tenir d’aquesta forma un control més directe. Afegeix si per una llicència o persona afectada val la pena passar la renovació dels 3 a 5 anys, també diu que es va aprovar aquesta ordenança per regular aspectes com portar el gos lligat, els excrements... El Sr. Roman RAGA i LLEIDA, diu que per part de l’Ajuntament s’hauria de requerir a tots fer un registre mínim, un cens mínim, ara canviar de 3 a 5 anys és de cara a la galeria. Afegeix que si no s’ha d’aplicar l’ordenança es derogui. També afegeix a la seva intervenció que fa un temps va denunciar el cas d’un gos deslligat i que ja ha constatat que ara ja va degudament lligat. El Sr. Màrius CODINA i CLOSA, regidor no adscrit, diu que s’ha de controlar també el tema sanitari, sobretot el fet de què alguns gossos es banyin a la font. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -450,7 +439,6 @@ S’aprova per majoria absoluta.
 
 Vista la sol·licitud presentada  pel Sr. Josep Coberó Dolies, en representació del Club de Tennis Torà, per la bonificació de l’impost sobre construccions i obres de la llicència urbanística (exp. 9/2017) atorgada per Junta de Govern Local de data 28/04/2017 per la Construcció de la segona pista de pàdel en la zona esportiva i que consta d’un pressupost de 20.699,99 €, i una liquidació de l’impost sobre construccions i obres de la llicència urbanística (exp. 9/2017) per import de 620,99 €. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -488,7 +476,6 @@ S’aprova per unanimitat dels assistents.
 
 _“1. ANTECEDENTS_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -524,7 +511,6 @@ El Ple de la corporació es dóna per assabentat de la següent informació:
 
 La Llei 15/2010, de 5 de juliol, de modificació de la Llei 3/2004, de 29 de desembre, pel qual s’estableixen mesures de lluita contra la morositat en les operacions comercials (LLCM), estableix al seu article quart l’obligatorietat de les Corporacions locals d’elaborar i remetre al Ministeri d’Economia i Hisenda un informe trimestral sobre el compliment dels terminis previstos per al pagament de les obligacions de cada Entitat Local. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -554,7 +540,6 @@ S’adjunta la relació de decrets pendents de donar-ne compte al Ple:
 |44/2017|04/05/2017|Aprovació|sol·licitud|subvenció|Ajuts|per|a|la|restauració|de|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 17 -->
 
@@ -592,7 +577,6 @@ El Sr. Alcalde li respon que això no s’ho ha de mirar d’aquesta forma, diu 
 
    - El Sr. Josep M. ALSINA i SIMÓ, portaveu del grup municipal de Independents per a la Segarra - Junts per Torà (InSe), insisteix amb la recuperació de la Font de l’Anglès perquè considera que enriquiria el poble per la influència de turisme a part d’incrementar el benestar de la gent que viu a l’entorn de la font, accentua que no ho diu com  una crítica. El Sr. Roman RAGA i LLEIDA, regidor del grup municipal de Independents per a la Segarra 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 18 -->
 
@@ -634,7 +618,6 @@ Sobre aquest  punt el Sr. Josep M. ALSINA i SIMÓ, afegeix que hi ha coses que n
 
 - Que encara no se sap res de la sentència del TSJ. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 19 -->
 
@@ -676,11 +659,9 @@ No n’hi ha.
 
 En compliment de l’article 111 del Decret Legislatiu 2/2003, estenc la present acta. Dono fe del seu contingut. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 20 -->
 
 Vist-i-plau La Secretària,                                                              L’Alcalde, Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

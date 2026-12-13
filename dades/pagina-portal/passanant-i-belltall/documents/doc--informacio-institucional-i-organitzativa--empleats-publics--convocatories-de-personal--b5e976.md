@@ -39,7 +39,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
@@ -69,13 +68,10 @@ Les funcions del lloc de treball seran les corresponents al grup/subgrup profess
 
 - Vetllar per la seguretat i salut en el seu lloc de treball, utilitzant adequadament maquinària i eines relacionades amb la seva activitat, així com els mitjans i equips de protecció posats a la seva disposició, d'acord amb els procediments establerts i la normativa vigent en matèria de prevenció de riscos laborals. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 3 -->
@@ -114,13 +110,10 @@ Per ser admeses i prendre part en el procés selectiu, les persones aspirants ha
 
 - a) Tenir la nacionalitat espanyola, d’acord amb les lleis vigents, o tenir la nacionalitat de qualsevol dels estats membres de la Unió Europea o d'aquells estats als quals, en virtut de tractats internacionals celebrats per la Unió Europea i ratificats per Espanya, sigui d’aplicació la lliure circulació de persones treballadores, de conformitat amb el Reial decret legislatiu 5/2015, pel qual s’aprova el Text refós de la Llei de l’Estatut bàsic de l’empleat públic, i amb el que estableixen la Llei 4/2000 d’11 de gener, sobre drets i llibertats dels estrangers a Espanya, i la Llei 14/2003, de 20 de novembre, sobre els drets i llibertats de les persones estrangeres a Espanya 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 4 -->
@@ -144,8 +137,6 @@ Les persones aspirants que tinguin alguna discapacitat física s’atendran al q
 SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 5 -->
@@ -166,13 +157,10 @@ Aquests coneixements de llengua catalana també es podran acreditar quan les per
 
 nivell B2 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 6 -->
@@ -199,13 +187,10 @@ Es presentaran a la Seu electrònica de l’ajuntament, mitjançant instància g
 
 Les sol·licituds que es presentin d’acord amb el que preveu l’art. 16 de la de la Llei 39/2015 d’1 d’octubre  hauran d’entrar en aquelles dependències abans de l’acabament del termini de presentació d’instàncies, en sobre obert, per ser datades i segellades pel personal funcionari abans de la seva certificació. A més a més, els aspirants hauran de comunicar aquest enviament a l’adreça electrònica: <u>secretaria@passanantibelltall.cat.</u> 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 7 -->
@@ -236,13 +221,10 @@ En el seu cas, pels treballs desenvolupats a l’Administració Pública també 
 
 Per poder valorar els treballs desenvolupats, tant al Sector Públic com al Sector privat, és requisit indispensable que constin les funcions executades. En cas contrari, no es tindran en compte. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 8 -->
@@ -267,13 +249,10 @@ Pel sol fet de concórrer a la convocatòria s’entén que els aspirants accept
 
 Els successius anuncis es publicaran exclusivament al tauler d’anuncis i a la seu electrònica de l’Ajuntament. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 9 -->
@@ -296,13 +275,10 @@ En l’esmentada resolució s’han d’indicar els llocs en què es troben expo
 
 Si el Tribunal així ho estima convenient, com a mesura d’agilització del procés selectiu, es podrà disposar la realització en el mateix dia de la prova de llengua catalana i de la prova de llengua castellana i/o de les entrevistes i/o d’altres mèrits que requereixin la presència de les persones participants. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 10 -->
@@ -331,13 +307,10 @@ PRESIDENT : Un funcionari d’igual o superior categoria i el seu suplent. VOCAL
 
 SECRETARI/ÀRIA: Un funcionari d’igual o superior categoria i el seu suplent. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 11 -->
@@ -356,13 +329,10 @@ Els membres dels Tribunals qualificadors es poden abstenir i les persones aspira
 
 La possibilitat de recusació és extensiva als membres assessors del Tribunal des del moment de la seva incorporació. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 12 -->
@@ -383,13 +353,10 @@ Durant la realització de les proves de català i castellà, o en el seu cas, du
 
 Els Tribunals qualificadors adoptaran les mesures necessàries per tal que les persones aspirants discapacitades gaudeixin d’igualtat d’oportunitats que la resta de persones aspirants. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 13 -->
@@ -416,13 +383,10 @@ Segona part: S’hi avaluarà l’expressió oral amb la lectura en veu alta d�
 
 La durada màxima d’aquesta prova serà determinada pel Tribunal qualificador. El resultat de l’exercici serà d’APTE/A o de NO APTE/A. Els aspirants que no obtinguin la qualificació d’apte quedaran eliminats d’aquest procés de selecció. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 14 -->
@@ -449,13 +413,10 @@ La puntuació final de la fase de concurs serà la suma de tots els punts obting
 
 En aquesta fase es valoraran els mèrits que els/les aspirants hagin al·legat i acreditat documentalment, d’acord amb el barem següent: 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 15 -->
@@ -490,13 +451,10 @@ Per cada mes complet.........................0,1 punts.
 
 - <mark>La jornada desenvolupada</mark> 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 16 -->
@@ -529,13 +487,10 @@ Altra formació:
 
 - Per cursos, seminaris o programes de perfeccionament entre 21 i 50 hores lectives: 0,2 punts per curs 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 17 -->
@@ -566,13 +521,10 @@ Es valoraran tenir una titulació relacionada amb les funcions pròpies del lloc
 
 A efectes d’equivalència de titulació, només s’admeten les reconegudes pel Ministeri d’Educació i Formació Professional amb caràcter general i vàlides a tots els efectes. Si es tracta d’una titulació obtinguda a 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 18 -->
@@ -603,13 +555,10 @@ Per realitzar aquestes proves, el tribunal comptarà amb l’assessorament de pe
 
 Puntuació màxima 5 punts 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 19 -->
@@ -636,13 +585,10 @@ La persona aspirant proposada proposades han de presentar els documents original
 
 En aquest sentit, a més dels originals o còpies compulsades o autèntiques de les còpies simples aportades juntament amb la sol·licitud, caldrà presentar la documentació que s’indica a continuació: 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 20 -->
@@ -659,13 +605,10 @@ Així mateix, la persona aspirant que no posseeixi la nacionalitat espanyola hau
 
 _“El senyor/La senyora (nom i cognoms), amb domicili a (població, carrer, número) i passaport núm. (número), declara responsablement, a efectes de ser nomenat/ada com a personal funcionari de carrera de l’Ajuntament de Forès, que no ha estat sotmès/a a sanció disciplinària o condemna penal que li impossibiliti a (l’estat d’origen) l’accés a la funció pública.”_ 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 21 -->
@@ -686,13 +629,10 @@ Mentre estigui constituït, el Tribunal qualificador està facultat per resoldre
 
 Abans de la constitució del Tribunal qualificador i després que aquest hagi efectuat la seva proposta aquesta facultat correspondrà a l'alcaldia/presidència. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 22 -->
@@ -713,13 +653,10 @@ En el cas que la persona aspirant no superi satisfactòriament el període de pr
 
 En aquest cas, l’òrgan competent formularà proposta de contractació a la persona aspirant que tingui la puntuació següent més alta, la qual haurà de superar el corresponent període de prova. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 23 -->
@@ -740,13 +677,10 @@ Quan sorgeixi una necessitat de personal es contactarà la persona que tingui ma
 
 - Quan un empleat/da temporal finalitzi la seva relació de serveis s’incorporarà de nou a la borsa en la mateixa posició que tenia sempre i quan la valoració de l’Ens hagi estat favorable i supeditada, en tot cas, al compliment de la normativa corresponent de durada màxima de les relacions laborals/funcionarials temporals. A aquest efecte l’Ens emetrà, si escau, un informe sobre la idoneïtat de la prestació dels serveis i el manteniment de la persona a la borsa un cop finalitzada la relació de serveis. Els informes negatius que  s’emetin  sobre  la prestació  del  servei dels  empleats/ades es trametran a l’empleat/ada a fi i efecte d’al·legacions. Posteriorment l’Ens resoldrà sobre l’exclusió o no de la persona a la borsa. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 24 -->
@@ -770,8 +704,6 @@ Seran causes d’exclusió de la borsa de treball:
 SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 25 -->
@@ -813,8 +745,6 @@ Les sol·licituds que es presentin durant la vigència d’aquestes bases passar
 SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 26 -->
@@ -847,13 +777,10 @@ Totes les comunicacions derivades de la convocatòria s’efectuaran mitjançant
 
 - b) <mark>Recurs contenciós administratiu davant els Jutjats contenciosos administratius de Tarragona en el termini de dos mesos des de la recepció de la present notificació a l’empara de l’establert a l’art. 46 de la Llei 29/1998, de 13 de juliol, reguladora de la jurisdicció contenciosa administrativa.</mark> 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 27 -->
@@ -869,8 +796,6 @@ No obstant això, podrà interposar-se qualsevol altre recurs que s’estimi mé
 SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 28 -->
@@ -905,13 +830,10 @@ Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 
 14. Coneixement general de les instal·lacions de llauneria en habitatge. Coneixement sobre el treball de construcció i reparació. Material, eines i maquinària. Execució d’obra. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 29 -->
@@ -946,13 +868,10 @@ Que vista la convocatòria per cobrir un lloc de treball de Peó de serveis de l
 
 Que DECLARO sota jurament que no he estat inhabilitat per a l'exercici de les funcions públiques, ni he estat separat/da, mitjançant expedient disciplinari del servei de cap administració pública i que no pateixo cap malaltia ni estic 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 30 -->
@@ -967,13 +886,10 @@ Signatura
 
 Sr. Alcalde de l'Ajuntament de Passanant i Belltall 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 31 -->
@@ -991,8 +907,6 @@ Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 32 -->
@@ -1010,8 +924,6 @@ Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 
 <!-- pàgina 33 -->
@@ -1033,12 +945,9 @@ Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 
 i  Format de data: dd/mm/aaaa. Exemple: 01/01/2019. ii  Format de data: dd/mm/aaaa. Exemple: 01/01/2019. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 09/05/2023 a les 08:45:34 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 16/05/2023 a les 12:56:17
 ```
 

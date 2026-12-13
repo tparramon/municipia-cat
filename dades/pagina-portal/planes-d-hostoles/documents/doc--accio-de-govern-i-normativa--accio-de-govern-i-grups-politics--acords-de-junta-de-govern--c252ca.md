@@ -59,7 +59,6 @@ Oberta la sessió per la presidència, una vegada comprovada l’existència de 
 
 <!-- pàgina 2 -->
 
-Document anonimitzat 
 
 **<u>4. ANUNCI PUBLICITARI. REVISTA TAL COM SONA. INSTITUT CASTELL D’ESTELA</u>** 
 
@@ -101,7 +100,6 @@ Vist que l’Ajuntament de les Planes d’Hostoles ha de realitzar diverses cont
 
 <!-- pàgina 3 -->
 
-Document anonimitzat 
 
 |ABRACADABRAS<br>|**************|550,00 €|665,50 €|Disseny<br>i<br>maquetació llibre<br>de les carrosses|
 |---|---|---|---|---|
@@ -131,7 +129,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 4 -->
 
-Document anonimitzat 
 
 
 <!-- Start of picture text -->
@@ -175,7 +172,6 @@ Per tot això exposat, es proposa a la Junta de Govern;
 
 <!-- pàgina 5 -->
 
-Document anonimitzat 
 
 **D’INCLUSIÓ DE LES PERSONES AMB DISCAPACITAT INTEL·LECTUAL** pels anys 2024 a2027, per un import de 2.361 euros anuals. 
 
@@ -203,7 +199,6 @@ En data 9 d’octubre de 2023 amb número de R.E. 2460 es va comunicar la modifi
 
 <!-- pàgina 6 -->
 
-Document anonimitzat 
 
 Un cop avaluada la documentació presentada, que consta a l’expedient, SIGMA ha emés informe informe **favorable** en data 26 d’octubre de 2023, per la legalització de l’explotació semi-intensiva, amb titularitat de ************** , nom explotació ************** , respecte a l’article 52 de la Llei 20/2009. 
 
@@ -236,7 +231,6 @@ L’ import s’ haurà de satisfer en període voluntari, dins els terminis seg
 
 <!-- pàgina 7 -->
 
-Document anonimitzat 
 
 a) les notificacions de l’ 1 al 15, fins el dia 20 dels mes següent. 
 
@@ -272,7 +266,6 @@ L’explotació ramadera, en règim **intensiu** , de pollastres d’engreix; am
 
 <!-- pàgina 8 -->
 
-Document anonimitzat 
 
 Característiques de la instal·lació de compostatge de dejeccions ramaderes: 
 
@@ -315,7 +308,6 @@ L’ ingrés s’ ha d’ efectuar al número de compte corrent de “ La Caixa�
 
 <!-- pàgina 9 -->
 
-Document anonimitzat 
 
 **Quart.-** Notificar el present acord a l’ interessat, d’ acord amb la normativa del procediment administratiu comú. 
 
@@ -354,7 +346,6 @@ Un cop finalitzades les obres, s’haurà de procedir a la retirada immediata de
 
 <!-- pàgina 10 -->
 
-Document anonimitzat 
 
 Pagament i col·locació plaques de núm. de carrer a càrrec del titular. S’avisarà als serveis municipals si cal la retirada de la placa del nom del carrer i posterior col·locació. 
 
@@ -394,7 +385,6 @@ Està totalment prohibit dipositar o tirar les runes a la via pública o conteni
 
 <!-- pàgina 11 -->
 
-Document anonimitzat 
 
 2. Abans de l’inici de les obres s’haurà de lliurar a l’ajuntament la documentació següent: 
 
@@ -439,7 +429,6 @@ a) Les notificacions de l’1 al 15, fins el dia 20 del mes següent. b) Les not
 
 <!-- pàgina 12 -->
 
-Document anonimitzat 
 
 Un cop passat aquest període sense haver satisfet l’ import es procedirà al seu cobrament per via de constrenyiment. L’ ingrés s’ha d’efectuar en el número de compte corrent de l’entitat “La Caixa” : ES58 2100-0235-87-0200092192. 
 
@@ -479,7 +468,6 @@ Vist l’informe favorable de l’arquitecte de data 25 d’octubre de 2023 i d�
 
 <!-- pàgina 13 -->
 
-Document anonimitzat 
 
 Vist l’informe favorable emès pel Secretari de l’Ajuntament de data  31 d’octubre de 2023., d’acord amb el que estableix l’article188.3 de la LUC . 
 
@@ -527,7 +515,6 @@ Vist l’informe favorable de l’arquitecte de data 8 de novembre de 2023 i d�
 
 <!-- pàgina 14 -->
 
-Document anonimitzat 
 
 2. Per tal de donar compliment al que regeix en matèria de Seguretat i Salut, caldrà que el propi 
 
@@ -573,7 +560,6 @@ a) Les notificacions de l’1 al 15, fins el dia 20 del mes següent. b) Les not
 
 <!-- pàgina 15 -->
 
-Document anonimitzat 
 
 Un cop passat aquest període sense haver satisfet l’ import es procedirà al seu cobrament per via de constrenyiment. L’ ingrés s’ha d’efectuar en el número de compte corrent de l’entitat “La Caixa” : ************** 
 
@@ -600,7 +586,6 @@ Es posa a la consideració dels membres de la Junta de Govern Local la relació 
 
 <!-- pàgina 16 -->
 
-Document anonimitzat 
 
 20:00 h. 
 
@@ -637,7 +622,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 17 -->
 
-Document anonimitzat 
 
 # **12.- - PATRIMONI. CONCESSIONS. DRETS FUNERARIS. MODIFICACIONS TITULARITAT DE NÍNXOLS. ************ 
 
@@ -672,7 +656,6 @@ Considerant allò que disposa la normativa vigent d’aplicació en la matèria,
 
 <!-- pàgina 18 -->
 
-Document anonimitzat 
 
 **Primer.- Acceptar** la renúncia del títol concessional del nínxol  43 Lateral Dret. Les restes es traspassaran al dipòsit de restes comunes. 
 
@@ -724,7 +707,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 19 -->
 
-Document anonimitzat 
 
 ||||S.A - PUNT DIARI<br>||
 |---|---|---|---|---|
@@ -782,7 +764,6 @@ Document anonimitzat
 
 <!-- pàgina 20 -->
 
-Document anonimitzat 
 
 |F/2023/1379|07/11/2023|1|JOAN FIGUERAS B<br> <br>|AUTISTA<br> <br>|1058,83|
 |---|---|---|---|---|---|
@@ -841,7 +822,6 @@ Document anonimitzat
 
 <!-- pàgina 21 -->
 
-Document anonimitzat 
 
 ||||COMERCIAL S.L||
 |---|---|---|---|---|

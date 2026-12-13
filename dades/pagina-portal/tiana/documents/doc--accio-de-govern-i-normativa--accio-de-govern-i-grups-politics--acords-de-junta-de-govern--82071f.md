@@ -54,7 +54,6 @@ Obert l’acte per la Presidència, es procedeix a tractar els temes inclosos a 
 
 <!-- pàgina 2 -->
 
-JGL140219 
 
 # **1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ.** 
 
@@ -80,7 +79,6 @@ ANC i Òmnium Cultural sol·liciten autorització per celebrar a la Plaça de la
 
 <!-- pàgina 3 -->
 
-JGL140219 
 
 # **4.- LLICÈNCIES D’OBRES** 
 
@@ -108,7 +106,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 4 -->
 
-JGL140219 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -132,7 +129,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 5 -->
 
-JGL140219 
 
 **- Exp. 81/19.-** Autoritzar a P.R.N., per realitzar treballs consistents en pintar la façana. 
 
@@ -158,7 +154,6 @@ A proposta de l’Àrea d’Educació, i de conformitat amb l’informe tècnic 
 
 <!-- pàgina 6 -->
 
-JGL140219 
 
 com a interlocutores en representació de l’Ajuntament amb els responsables de la Xarxa. 
 
@@ -188,7 +183,6 @@ A proposta de l’Àrea d’Educació, i de conformitat amb l’informe tècnic 
 
 <!-- pàgina 7 -->
 
-JGL140219 
 
 # **7.- ADHESIÓ A LA XARXA D’ESCOLES BRESSOL MUNICIPALS DE LA PROVÍNCIA DE BARCELONA.** 
 
@@ -214,7 +208,6 @@ Atès que el Pressupost municipal de 2018 prorrogat actualment per a enguany té
 
 <!-- pàgina 8 -->
 
-JGL140219 
 
 2.- Aprovar l’abonament de la totalitat de l’ajut, sense perjudici de la revocació, reducció o reintegrament total o parcial de la subvenció en cas d’incompliment de les obligacions contingudes al conveni. 
 
@@ -250,7 +243,6 @@ A proposta de l’Àrea de Comunicació, són adoptats els següents acords:
 
 <!-- pàgina 9 -->
 
-JGL140219 
 
 2.4 – D.M.J. (52.405.590K), impressió de 9 agendes municipals. (març a desembre , excepte agost) per un import de 7.078,50 euros iva inclòs. 
 
@@ -276,7 +268,6 @@ Atès que la Junta de Govern de la Diputació de Barcelona, en data 8 de novembr
 
 <!-- pàgina 10 -->
 
-JGL140219 
 
 **11.- CONVENI AMB TIANA SOLIDÀRIA PER AL BANC D’ALIMENTS.** 
 
@@ -304,7 +295,6 @@ JGL140219
 
 <!-- pàgina 11 -->
 
-JGL140219 
 
 5.- Autoritzar la Sra. Alcaldessa Presidenta, Esther Pujol Martí, per signar quants documents siguin necessaris per a l’efectiu compliment dels anteriors acords. 
 

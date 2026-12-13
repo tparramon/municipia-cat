@@ -84,9 +84,7 @@ Pàgina 1 de 23
 
 <!-- pàgina 2 -->
 
-GENERALITAT DE CATALUNYA
 
-l Generalitat
 H de Catalunya
 
 I sl
@@ -146,19 +144,14 @@ Tel. 93 551 20 00
 Doc original signat per. Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al
 Llorenç Montalà Balcells vveb csv.gencat. cat fins al 22/12/2026
 16/06/2023, — un o. o. o. o. Data creació còpia:
-Tamara Garcia de la Calle Original electrònic / Còpia electrònica autèntica 29/12/2023 10:49:53
 
 11/07/2023
 
-CODI SEGUR DE VERIFICACIÓ
 
-Pàgina 2 de 23
 
 <!-- pàgina 3 -->
 
-GENERALITAT DE CATALUNYA
 
-l Generalitat
 H de Catalunya
 
 I sl
@@ -219,19 +212,14 @@ Tel. 93 551 20 00
 Doc original signat per. Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al
 Llorenç Montalà Balcells vveb csv.gencat. cat fins al 22/12/2026
 16/06/2023, — un o. o. o. o. Data creació còpia:
-Tamara Garcia de la Calle Original electrònic / Còpia electrònica autèntica 29/12/2023 10:49:53
 
 11/07/2023
 
-CODI SEGUR DE VERIFICACIÓ
 
-Pàgina 3 de 23
 
 <!-- pàgina 4 -->
 
-GENERALITAT DE CATALUNYA
 
-l Generalitat
 ) de Catalunya
 
 I sl
@@ -291,18 +279,13 @@ Tel. 93 551 20 00
 Doc original signat per. Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al
 Llorenç Montalà Balcells vveb csv.gencat cat fins al 22/12/2026
 16/06/2023, — un o. o. o. o. Data creació còpia:
-Tamara Garcia de la Calle Original electrònic / Còpia electrònica autèntica 29/12/2023 10:49:53
 
 11/07/2023
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 4 de 23
 
 <!-- pàgina 5 -->
 
-GENERALITAT DE CATALUNYA
 
-l Generalitat
 H de Catalunya
 
 I sl
@@ -366,18 +349,13 @@ Tel. 93 551 20 00
 Doc original signat per. Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al
 Llorenç Montalà Balcells vveb csv.gencat. cat fins al 22/12/2026
 16/06/2023, — un o. o. o. o. Data creació còpia:
-Tamara Garcia de la Calle Original electrònic / Còpia electrònica autèntica 29/12/2023 10:49:53
 
 11/07/2023
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 5 de 23
 
 <!-- pàgina 6 -->
 
-GENERALITAT DE CATALUNYA
 
-l Generalitat
 H de Catalunya
 
 I sl
@@ -442,18 +420,13 @@ Tel. 93 551 20 00
 Doc original signat per. Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al
 Llorenç Montalà Balcells vveb csv.gencat. cat fins al 22/12/2026
 16/06/2023, — un o. o. o. o. Data creació còpia:
-Tamara Garcia de la Calle Original electrònic / Còpia electrònica autèntica 29/12/2023 10:49:53
 
 11/07/2023
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 6 de 23
 
 <!-- pàgina 7 -->
 
-GENERALITAT DE CATALUNYA
 
-l Generalitat
 ) de Catalunya
 
 I sl
@@ -513,13 +486,10 @@ Tel. 93 551 20 00
 Doc original signat per. Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al
 Llorenç Montalà Balcells vveb csv.gencat. cat fins al 22/12/2026
 16/06/2023, — un o. o. o. o. Data creació còpia:
-Tamara Garcia de la Calle Original electrònic / Còpia electrònica autèntica 29/12/2023 10:49:53
 
 11/07/2023
 
-CODI SEGUR DE VERIFICACIÓ
 
-Pàgina 7 de 23
 
 <!-- pàgina 8 -->
 
@@ -527,7 +497,6 @@ Pàgina 7 de 23
 
 XL de Catalunya
 
-GENERALITAT DE CATALUNYA
 
 I sl
 i Generalitat de Catalunya 4
@@ -579,7 +548,6 @@ e El mutu acord de les parts.
 
 11/07/2023
 
-CODI SEGUR DE VERIFICACIÓ
 
 Diputació, 355
 
@@ -592,9 +560,7 @@ Tel. 93 551 20 00
 Doc original signat per. Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al
 Llorenç Montalà Balcells vveb csv.gencat. cat fins al 22/12/2026
 16/06/2023, — un o. o. o. o. Data creació còpia:
-Tamara Garcia de la Calle Original electrònic / Còpia electrònica autèntica 29/12/2023 10:49:53
 
-Pàgina 8 de 23
 
 <!-- pàgina 9 -->
 
@@ -621,7 +587,6 @@ contenciosa administrativa per resoldre els conflictes esmentats.
 I, com a prova de conformitat amb tot el que s'exposa i s'acorda, les parts
 signen aquest conveni.
 
-GENERALITAT DE CATALUNYA
 
 Secretària general del Alcalde de l'Ajuntament
 
@@ -640,9 +605,6 @@ Tel. 93 551 20 00
 Doc.original signat per: Document electrònic garantit amb Signatura electrònica. Podeu verificar la seva integritat al
 Llorenç Montalà Balcells vveb csv.gencat cat fins al 22/12/2026
 16/06/2023, — un o. o. o. o. Data creació còpia:
-Tamara Garcia de la Calle Original electrònic / Còpia electrònica autèntica 29/12/2023 10:49:53
 
 11/07/2023
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 9 de 23

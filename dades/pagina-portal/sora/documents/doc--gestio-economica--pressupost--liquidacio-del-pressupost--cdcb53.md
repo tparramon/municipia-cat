@@ -74,7 +74,6 @@ Pàg. 2
 
 **<mark>2720-2720 - Ajuntament de Sora</mark>** 
 
-Data obtenció 31/01/2025 11:09 Pàg. 3 
 
 |**LLIBRE**|**A**<br><br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**LIBRO A: BIENES, DER**<br>**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**|**ECHOS Y OB**|**LIGACIONES DEL E**|**NTE LOCAL**|||||
 |---|---|---|---|---|---|---|---|---|---|
@@ -100,7 +99,6 @@ Data obtenció 31/01/2025 11:09 Pàg. 3
 
 **<mark>2720-2720 - Ajuntament de Sora</mark>** 
 
-Data obtenció 31/01/2025 11:09 Pàg. 4 
 
 # **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -131,7 +129,6 @@ Data obtenció 31/01/2025 11:09 Pàg. 4
 
 **<mark>2720-2720 - Ajuntament de Sora</mark>** 
 
-Data obtenció 31/01/2025 11:09 Pàg. 5 
 
 **LLIBRE** 
 
@@ -196,7 +193,6 @@ Pàg. 6
 
 **<mark>2720-2720 - Ajuntament de Sora</mark>** 
 
-Data obtenció 31/01/2025 11:09 Pàg. 7 
 
 # **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -227,7 +223,6 @@ Data obtenció 31/01/2025 11:09 Pàg. 7
 
 **<mark>2720-2720 - Ajuntament de Sora</mark>** 
 
-Data obtenció 31/01/2025 11:09 Pàg. 8 
 
 **LLIBRE** 
 
@@ -262,7 +257,6 @@ Data obtenció 31/01/2025 11:09 Pàg. 8
 
 **<mark>2720-2720 - Ajuntament de Sora</mark>** 
 
-Data obtenció 31/01/2025 11:09 Pàg. 9 
 
 **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -293,7 +287,6 @@ Data obtenció 31/01/2025 11:09 Pàg. 9
 
 **<mark>2720-2720 - Ajuntament de Sora</mark>** 
 
-Data obtenció 31/01/2025 11:09 Pàg. 10 
 
 |**LLIBRE**|**A**<br><br>**EPÍGRAF:**|**I.1**|**LIBRO A: BIENES, DERECHOS Y OB**<br>**ÚS PÚBLIC**|**LIGACIONES DEL E**|**NTE LOCAL**|||||||
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -359,7 +352,6 @@ Pàg. 11
 
 Data obtenció 
 
-Data obtenció 31/01/2025 11:09 Pàg. 12 
 
 **LLIBRE** 
 
@@ -391,7 +383,6 @@ Data obtenció 31/01/2025 11:09 Pàg. 12
 
 **<mark>2720-2720 - Ajuntament de Sora</mark>** 
 
-Data obtenció 31/01/2025 11:09 Pàg. 13 
 
 **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -529,7 +520,6 @@ Pàg. 16
 
 **<mark>2720-2720 - Ajuntament de Sora</mark>** 
 
-Data obtenció 31/01/2025 11:09 Pàg. 17 
 
 **LLIBRE** 
 
@@ -632,7 +622,6 @@ Pàg. 19
 
 **<mark>2720-2720 - Ajuntament de Sora</mark>** 
 
-Data obtenció 31/01/2025 11:09 Pàg. 20 
 
 |**A**<br>**LLIBRE**||**LIBRO A: BIENES, DE**|**RECHOS Y OB**|**LIGACIONES DEL**|**ENTE LOCAL**||||||
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -649,7 +638,6 @@ Data obtenció 31/01/2025 11:09 Pàg. 20
 
 **<mark>2720-2720 - Ajuntament de Sora</mark>** 
 
-Data obtenció 31/01/2025 11:09 Pàg. 21 
 
 |**LLIBRE**|**A**<br>|**LIBRO A: BIENES, DER**|**ECHOS Y OB**|**LIGACIONES DEL E**|**NTE LOCAL**||||||
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -678,7 +666,6 @@ Data obtenció 31/01/2025 11:09 Pàg. 21
 
 **<mark>2720-2720 - Ajuntament de Sora</mark>** 
 
-Data obtenció 31/01/2025 11:09 Pàg. 22 
 
 # **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -694,7 +681,6 @@ Data obtenció 31/01/2025 11:09 Pàg. 22
 
 **<mark>2720-2720 - Ajuntament de Sora</mark>** 
 
-Data obtenció 31/01/2025 11:09 Pàg. 23 
 
 |**A**<br>**LLIBRE**||**LIBRO A: BIENES, DER**|**ECHOS Y OB**|**LIGACIONES DEL**|**ENTE LOCAL**|||||
 |---|---|---|---|---|---|---|---|---|---|
@@ -713,7 +699,6 @@ Data obtenció 31/01/2025 11:09 Pàg. 23
 
 Data obtenció 
 
-Data obtenció 31/01/2025 11:09 Pàg. 24 
 
 **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -852,7 +837,6 @@ Pàg. 27
 
 **<mark>2720-2720 - Ajuntament de Sora</mark>** 
 
-Data obtenció 31/01/2025 11:09 Pàg. 28 
 
 **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 

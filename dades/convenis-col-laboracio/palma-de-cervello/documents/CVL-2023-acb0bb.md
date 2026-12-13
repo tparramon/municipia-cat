@@ -92,9 +92,7 @@ Marc Sanglas Alcantarilla
 <!-- pàgina 2 -->
 
 MI) Generalitat de Catalunya
-XU Departament de Territori
 
-DEPARTAMENT DE TERRITORI
 
 d'abril, de mesures fiscals, financeres, administratives i del sector públic i de creació de
 l'impost sobre les instal-lacions que incideixen en el medi ambient, reconeix a
@@ -161,17 +159,13 @@ ALEJANDRO VALLS CODI SEGUR DE VERIFICACIÓ
 
 15/11/2023,
 
-PERE TORRES GRAU Pàgina 2 de 10
 21/11/2023,
 
-Marc Sanglas Alcantarilla
 
 23/11/2023
 
 <!-- pàgina 3 -->
 
-MI) Generalitat de Catalunya
-XU Departament de Territori
 
 6. La comunicació entre els diferents nuclis de les poblacions de Corbera de Llobregat i de
 la Palma de Cervelló l'atén el servei regular de transport públic de viatgers per carretera
@@ -218,7 +212,6 @@ d'aquests municipis adaptant-los a la demanda de transport detectada, al mateix 
 que fixa un règim de finançament estable que garanteix l'equilibri econòmic necessari per
 assolir uns nivells correctes de prestació del servei en benefici de les persones usuàries.
 
-DEPARTAMENT DE TERRITORI
 
 Per tot el que s'ha exposat, d' acord amb aquestes consideracions, les parts
 
@@ -240,19 +233,14 @@ ALEJANDRO VALLS CODI SEGUR DE VERIFICACIÓ
 
 15/11/2023,
 
-PERE TORRES GRAU Pàgina 3 de 10
 21/11/2023,
 
-Marc Sanglas Alcantarilla
 
 23/11/2023
 
 <!-- pàgina 4 -->
 
-MI) Generalitat de Catalunya
-XU Departament de Territori
 
-DEPARTAMENT DE TERRITORI
 
 Cervelló i Barcelona, a la línia exprés e8 en el servei regular de transport públic de viatgers
 per carretera entre Barcelona i Corbera de Llobregat (V-1848), del qual és concessionària
@@ -317,19 +305,14 @@ ALEJANDRO VALLS CODI SEGUR DE VERIFICACIÓ
 
 15/11/2023,
 
-PERE TORRES GRAU Pàgina 4 de 10
 21/11/2023,
 
-Marc Sanglas Alcantarilla
 
 23/11/2023
 
 <!-- pàgina 5 -->
 
-MI) Generalitat de Catalunya
-XU Departament de Territori
 
-DEPARTAMENT DE TERRITORI
 
 ajuntaments serà proporcional al percentatge en el repartiment de les aportacions
 esmentades anteriorment.
@@ -396,19 +379,14 @@ ALEJANDRO VALLS CODI SEGUR DE VERIFICACIÓ
 
 15/11/2023,
 
-PERE TORRES GRAU Pàgina 5 de 10
 21/11/2023,
 
-Marc Sanglas Alcantarilla
 
 23/11/2023
 
 <!-- pàgina 6 -->
 
-MI) Generalitat de Catalunya
-XU Departament de Territori
 
-DEPARTAMENT DE TERRITORI
 
 En ambdós casos, les modificacions en la prestació dels serveis es recolliran de forma
 expressa en la corresponent addenda de modificació de les condicions de prestació dels
@@ -469,19 +447,14 @@ ALEJANDRO VALLS CODI SEGUR DE VERIFICACIÓ
 
 15/11/2023,
 
-PERE TORRES GRAU Pàgina 6 de 10
 21/11/2023,
 
-Marc Sanglas Alcantarilla
 
 23/11/2023
 
 <!-- pàgina 7 -->
 
-MI) Generalitat de Catalunya
-XU Departament de Territori
 
-DEPARTAMENT DE TERRITORI
 
 Novè.- Vigència
 
@@ -540,17 +513,13 @@ Rosa Boladeras Serravifials vveb csv.gencat.cat fins al 24/11/2026
 2610/2023, riginal electrònic pia electrònica autèntica 24/11/2023 10:18:27
 ALEJANDRO VALLS CODI SEGUR DE VERIFICACIÓ
 15/11/2023,
-PERE TORRES GRAU Pàgina 7 de 10
 21/11/2023,
-Marc Sanglas Alcantarilla
 23/11/2023
 
 <!-- pàgina 8 -->
 
 MI Generalitat de Catalunya
-XU Departament de Territori
 
-DEPARTAMENT DE TERRITORI
 
 Onzè.- Publicitat i transparència
 
@@ -596,7 +565,5 @@ Rosa Boladeras Serravifials vveb csv.gencat.cat fins al 24/11/2026
 ANNA PASCUAL ROCA Original electrònic / Còpia electrònica autèntica 24/11/2023 1019797
 ALEJANDRO VALLS CODI SEGUR DE VERIFICACIÓ
 15/11/2023,
-PERE TORRES GRAU Pàgina 8 de 10
 21/11/2023,
-Marc Sanglas Alcantarilla
 23/11/2023

@@ -121,9 +121,7 @@ _Per tot això, he resolt:_
 
 ÒRGAN 
 
-DOCUMENT DEC 
 
-EXPEDIENT 
 
 SECRETARIA 
 
@@ -184,9 +182,7 @@ Per tot això, he resolt:
 
 <!-- pàgina 4 -->
 
-DOCUMENT DEC 
 
-EXPEDIENT 
 
 SECRETARIA 
 

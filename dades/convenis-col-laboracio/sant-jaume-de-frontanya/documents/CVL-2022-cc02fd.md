@@ -64,7 +64,6 @@ Segon.- Que el Consell Comarcal del Berguedà presta el servei de Secretaria
 
 <!-- pàgina 2 -->
 
-Consell Comarta
 es Berguedà
 
 - Intervenció de SAT a ajuntaments de la comarca i el servei d'assistència
@@ -114,7 +113,6 @@ tècnica en les matèries pròpies d'enginyer municipal.
 
 <!-- pàgina 3 -->
 
-Consell Comarta
 
 Berguedà
 
@@ -181,7 +179,6 @@ En virtut de tot el que precedeix, i a l'empara d'allò previst a l'article 303 
 <!-- pàgina 4 -->
 
 Consell Comarral
-Berguedà
 
 seguents del Decret 179/1995, de 13 de juny, pel qual s'aprova el Reglament
 d'obres, activitats i serveis dels ens locals, ambdues parts, reconeixent-se
@@ -229,9 +226,7 @@ Per serveis: 35 euros/hora
 
 <!-- pàgina 5 -->
 
-Consell Comarta
 
-Berguedà
 
 Taxa: per funcions pròpies de funcionari
 
@@ -290,7 +285,6 @@ personal i, en especial, les contingudes a l'article 12, apartats números 2 a 4
 
 Consell Comareal
 
-Berguedà
 
 de la Llei Orgànica 15/1999, de 13 de desembre, de protecció de dades de
 caràcter personal, i al Reglament de desenvolupament de la Llei de protecció

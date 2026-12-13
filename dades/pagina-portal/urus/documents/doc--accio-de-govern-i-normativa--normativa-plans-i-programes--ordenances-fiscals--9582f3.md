@@ -130,7 +130,6 @@ A J U N T A M E N T d’ **URÚS** (GIRONA)
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 #### **_SECCIÓ I.- DISPOSICIONS GENERALS_** 
 
@@ -164,7 +163,6 @@ No obstant, l'Ajuntament es reserva la facultat de realitzar per si mateix i sen
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 determinar els deutes tributaris o aprovar l’anul·lació, total o parcial, de les liquidacions, respecte d’alguns dels tributs o ingressos de dret públic la gestió dels quals ha estat delegada en un altra entitat, quan circumstàncies organitzatives, tècniques o de distribució competencial dels serveis municipals ho facin convenient. 
 
@@ -196,7 +194,6 @@ determinar els deutes tributaris o aprovar l’anul·lació, total o parcial, de
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 6. Per a garantir la confidencialitat de la informació, es requerirà del contribuent la seva deguda identificació mitjançant presentació del NIF quan es tracta de compareixença personal. Quan l’interessat/la interessada es relacioni amb l’Administració per mitjans telemàtics, podrà identificar-se utilitzant sistemes d’identificació que determini l’Ajuntament. 
 
@@ -228,7 +225,6 @@ Totes les autoritats o funcionaris que tinguin coneixement d’aquestes dades, i
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 el termini anterior, s’informarà al sol·licitant de la data en què podrà recollir les còpies sol·licitades. En circumstàncies especials, aquest termini no excedirà de 10 dies naturals. 
 
@@ -264,7 +260,6 @@ En les resolucions dictades en aquells procediments en què no hagi resultat nec
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 Amb caràcter general, el termini d’audiència serà de 10 dies. 
 
@@ -298,7 +293,6 @@ En el supòsit de presentació de declaracions, escrits o documents amb transcen
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 7. Amb referència als assentaments en els llibres del registre, podran expedir-se certificacions autoritzades pel  secretari/secretària municipal. 
 
@@ -332,7 +326,6 @@ En els procediments d'aplicació dels tributs, si el venciment de qualsevol term
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 ingressos de dret públic la gestió dels quals ha estat delegada o es realitza mitjançant col·laboració interadministrativa. 
 
@@ -400,7 +393,6 @@ b) La concessió de beneficis fiscals en els tributs locals es resoldrà en el t
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 #### **SECCIÓ III. NORMES SOBRE GESTIÓ** 
 
@@ -436,7 +428,6 @@ En els supòsits de separació matrimonial judicial o de divorci, amb atribució
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 comprendrà l’any natural, excepte en els supòsits d’inici o cessament en la recepció dels serveis o la utilització privativa o aprofitament especial, en què s’aplicarà el previst en els apartats següents: 
 
@@ -468,7 +459,6 @@ Aquest tràmit d’informació pública es realitza mitjançant anunci publicat 
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 2. Les variacions dels deutes i altres elements tributaris originades per l’aplicació de modificacions introduïdes en la llei i les ordenances fiscals reguladores dels tributs, o resultants de les declaracions d’alteració reglamentàries que hagi de presentar el subjecte passiu, seran notificades col·lectivament, a l'empara d'allò que preveu l'article 102 de la Llei general tributària i disposició addicional 14 del Text Refós de la Llei Reguladora de les Hisendes Locals. 
 
@@ -504,7 +494,6 @@ Vistes les al·legacions, podrà practicar-se liquidació provisional.
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 3. La manca de presentació de declaracions de forma completa i correcta, necessàries perquè l’Ajuntament pugui practicar la liquidació d’aquells tributs que no s’exigeixen pel procediment d’autoliquidació, constitueix infracció tributària, excepte que l’interessat/la interessada regularitzi la seva situació sense requeriment de l’Administració. 
 
@@ -532,7 +521,6 @@ d’ **URÚS** (GIRONA)
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 s’entendrà produïda a tots els efectes legals des del dia següent al del venciment del termini per comparèixer. 
 
@@ -566,7 +554,6 @@ No caldrà que l’interessat/la interessada aporti la documentació acreditativ
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 tribut no pot obtenir els esmentats documents, podrà sol·licitar novament a l’interessat/la interessada la seva aportació. 
 
@@ -600,7 +587,6 @@ b) Si no hi hagués resolució expressa, en el termini de sis mesos comptats des
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 2. El procediment de nul·litat a què es refereix l’apartat anterior podrà iniciar-se: 
 
@@ -636,7 +622,6 @@ Tramitat l'expedient en què es justifiqui la necessitat de procedir a la rectif
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 ### **_CAPÍTOL VI.- SUSPENSIÓ DEL PROCEDIMENT_** 
 
@@ -670,7 +655,6 @@ Quan el deute suspès es trobés en via de constrenyiment, abans de continuar le
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 7. Quan l'execució de l'acte hagués estat suspesa, un cop conclosa la via administrativa, els òrgans de recaptació no iniciaran o, en el seu cas, reiniciaran les actuacions del procediment de constrenyiment mentre no finalitzi el termini per interposar el recurs contenciós administratiu, sempre que la vigència i eficàcia de la caució aportada es mantingui fins llavors. Si durant aquest termini l’interessat/la interessada comuniqués a aquest òrgan la interposició del recurs amb petició de suspensió i oferiment de caució per garantir el pagament del deute, es mantindrà la paralització del procediment en tant conservi la seva vigència i eficàcia la garantia aportada en via administrativa. El procediment es reiniciarà o suspendrà a resultes de la decisió que adopti l'òrgan judicial. 
 
@@ -702,7 +686,6 @@ a) Diner efectiu o valors públics, els quals podran dipositar-se en la Caixa Ge
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 suspensió estigui delegada, el dipòsit també es podrà efectuar a la Tresoreria de l’ Organisme de Gestió Tributaria. 
 
@@ -740,7 +723,6 @@ El tipus d’interès, serà el vigent al llarg del període segons el que preve
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 cada any o fracció el tipus d’interès de demora fixat per a l’exercici per la Llei de pressupostos de l’Estat. 
 
@@ -772,7 +754,6 @@ d) Declaració expressa del mitjà escollit pel qual hagi d’efectuar-se el rei
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 #### - Xec nominatiu. 
 
@@ -810,7 +791,6 @@ b) El servei es presta efectivament pel sector privat, dins del terme municipal 
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 Estan obligats al pagament com a persones deutores principals, entre d’altres: 
 
@@ -854,7 +834,6 @@ S’exceptuen de responsabilitat:
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 a) Les que siguin causants o col·laborin en l’ocultació o transmissió de béns o drets de l’obligat al pagament amb la finalitat d’impedir l’actuació de l’Administració tributària. 
 
@@ -890,7 +869,6 @@ No es transmetran les sancions.
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 2. Les obligacions tributàries pendents de les societats i entitats amb personalitat jurídica dissoltes i liquidades es transmetran als/les socis, copartícips o cotitulars, que quedaran obligats solidàriament fins els límits següents: 
 
@@ -922,7 +900,6 @@ Si s’hagués de resoldre amb altres criteris diferents dels previstos a l’Or
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 - Que es realitzin mitjançant efectes timbrats. 
 
@@ -962,7 +939,6 @@ Interromput el termini de prescripció, la interrupció afecta tots les persones
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 #### **Article 37.- Compensació** 
 
@@ -992,7 +968,6 @@ d’ **URÚS** (GIRONA)
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 6. Les actuacions que, si escau, hagin de portar-se a terme seran aprovades per l'Alcalde/ssa, i de la seva resolució s'efectuarà notificació formal a l'entitat deutora. 
 
@@ -1024,7 +999,6 @@ a) Deutes de quantia igual o inferior a 100 EUR:
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 - Embarg de diner efectiu o en comptes obertes en entitats de crèdit. 
 
@@ -1060,7 +1034,6 @@ Quan el procediment recaptatori s’hagi tramitat per l’ORGT, un cop ultimades
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 Sens perjudici de la possible rehabilitació de l’expedient cas que es modifiquessin les circumstàncies relatives  a la persona deutora i l’ entorn  econòmic general. 
 
@@ -1096,7 +1069,6 @@ i) Comprovar el valor dels drets, rendes, productes, béns, patrimonis, empreses
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 j) Realitzar actuacions de comprovació limitada en els termes que estableixen els articles 136 a 140 de la Llei general tributària. 
 
@@ -1130,7 +1102,6 @@ j) Realitzar actuacions de comprovació limitada en els termes que estableixen e
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 c)  De valoració. 
 
@@ -1170,7 +1141,6 @@ d)  A les oficines de l’Ajuntament, quan els antecedents o elements sobre els 
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 b)  A petició de la persona obligada tributàriament, perquè tinguin caràcter general respecte del tribut i, si fos el cas, períodes afectats, les actuacions de caràcter parcial en curs. La petició s’haurà de formular dins dels 15 dies comptadors des de la notificació d’inici d’actuacions i haurà de ser atesa en el termini dels sis mesos següents a la sol·licitud. 
 
@@ -1194,7 +1164,6 @@ b)  A petició de la persona obligada tributàriament, perquè tinguin caràcter
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 liquidació i altres acords resolutoris. Les actes són els documents públics que estén la Inspecció amb la finalitat de recollir-hi els resultats de les seves actuacions; a més, s’hi ha de proposar la regularització que escaigui o declarar que la situació tributària de la persona oblifada és correcta. Les actes fan prova dels fets que motiven la seva formalització, llevat que s’acrediti el contrari; si els obligats tributaris accepten els fets hi recollits, aquests es presumeixen certs i només podran rectificar-se mitjançant prova d’haver incorregut en un error de fet. 
 
@@ -1220,7 +1189,6 @@ liquidació i altres acords resolutoris. Les actes són els documents públics q
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 #### **SECCIÓ VI.- RÈGIM SANCIONADOR** 
 
@@ -1248,7 +1216,6 @@ Qualsevol subjecte infractor tindrà la consideració de deutor principal.
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 #### **Article 48.- Concepte i classes d’infraccions i sancions tributàries** 
 
@@ -1280,7 +1247,6 @@ a)  Comissió repetida d’infraccions tributàries.
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 - b)  Perjudici econòmic per a la Hisenda pública local. 
 
@@ -1344,7 +1310,6 @@ _CLASSIFICACIÓ DE LES INFRACCIONS I SANCIONS TRIBUTÀRIES_
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 3.  La base de la sanció serà la quantia no ingressada a l’autoliquidació com a conseqüència de la comissió de la infracció. 
 
@@ -1378,7 +1343,6 @@ a)  Quan s’hagin utilitzat factures, justificants o documents falsos o falseja
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 b)  Quan la incidència d’haver portat incorrectament els llibres o registres representi un percentatge superior al 10% i inferior o igual al 50% de la base de la sanció. 
 
@@ -1414,7 +1378,6 @@ b)  Quan la incidència d’haver portat incorrectament els llibres o registres 
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 #### **Article 53.- Infracció tributària per presentar incorrectament autoliquidacions o declaracions sense que es produeixi perjudici econòmic o contestacions a requeriments individualitzats d’informació** 
 
@@ -1444,7 +1407,6 @@ b)  Quan el requeriment o la declaració tinguin per objecte dades que estiguin 
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 Si l’import de les operacions no declarades o declarades incorrectament representa un percentatge superior al 10, 25, 50 o 75 per cent de l’import de les operacions que havien de declarar-se, multa pecuniària proporcional del 0,5, 1, 1,5 o 2 per cent de l’import de les operacions no declarades o declarades incorrectament, respectivament. Si el percentatge és inferior al 10 per cent, multa pecuniària fixa de 500 euros. 
 
@@ -1478,7 +1440,6 @@ e)  Les coaccions als funcionaris de l’Administració tributària local.
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 3.  La sanció consistirà en multa pecuniària fixa de 150 euros, tret que sigui d’aplicació el que disposen els paràgrafs 4t, 5è, 6è, 7è o 8è de l’article 203 de la Llei general tributària; en aquest cas, s’aplicaran les multes pecuniàries que assenyalen aquests apartats. 
 
@@ -1512,7 +1473,6 @@ f)  Incomplir les obligacions relatives a la utilització del número d’identi
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 3.  El procediment sancionador en matèria tributària s’iniciarà sempre d’ofici, mitjançant notificació de l’acord de l’òrgan competent, que a falta de designació expressa serà el mateix que tingui atribuïda la competència per a resoldre’l. Aquesta notificació d’inici de l’expedient recollirà la identificació de la persona o entitat presumptament responsable, la conducta que motiva la incoació del procediment, la seva possible qualificació i les sancions que li poguessin correspondre, l’òrgan competent per a resoldre el procediment, la identificació de l’instructor i la indicació del dret a formular-hi al·legacions i a l’audiència en el procediment, així com la manera i els terminis per a exercir-los. 
 
@@ -1538,7 +1498,6 @@ d’ **URÚS** (GIRONA)
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 2.  Aquest acord es notificarà a l’interessat/la interessada, indicant-li que es posa de manifest l’expedient i concedint-li un termini de 15 dies perquè al·legui tot allò que consideri convenient i presenti els justificants, documents i proves que consideri oportuns. 
 
@@ -1566,7 +1525,6 @@ c)  En el cas d’actes de disconformitat, els interessos de demora es liquidara
 
 ## A J U N T A M E N T 
 
-d’ **URÚS** (GIRONA) 
 
 #### **DISPOSICIONS ADDICIONALS** 
 

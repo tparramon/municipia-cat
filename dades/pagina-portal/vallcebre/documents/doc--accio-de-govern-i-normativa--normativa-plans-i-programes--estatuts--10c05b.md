@@ -85,7 +85,6 @@ BOPB Butlletí Oficial de la Província de Barcelona
 
 <!-- pàgina 2 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 # **ESTATUTS DEL CONSORCI LOCALRET TÍTOL I** 
 
@@ -121,7 +120,6 @@ Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 
 
 <!-- pàgina 3 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 # **Article 4** 
 
@@ -161,11 +159,9 @@ Com a administració pública, i d'acord amb el que estableix l'article 8 del De
 - g) La presumpció de legitimitat i la d'executivitat de llurs actes i acords. 
 
 
-Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 1270 • www.vilanova.cat
 
 <!-- pàgina 4 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 h) La d'inembargabilitat de llurs béns i drets, en els termes establerts per les Lleis, i les de prelació, de preferència i altres prerrogatives reconegudes a la Hisenda pública en relació a llurs crèdits, sense perjudici de les que corresponen a la Hisenda de l'Estat i de la Generalitat. 
 
@@ -201,11 +197,9 @@ d) Coordinar i supervisar tècnicament en nom dels ens locals consorciats el pro
 e) Assessorar sobre la prestació de serveis de comunicacions electròniques, concloure acords marc i impulsar i portar a terme la contractació centralitzada de serveis de telecomunicacions i d’altres serveis en l’àmbit de les TIC, d'acord amb els principis de concurrència, neutralitat, transparència i no discriminació. 
 
 
-Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 1270 • www.vilanova.cat
 
 <!-- pàgina 5 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 f) Supervisar l'aplicació de la normativa fiscal aplicable als operadors en relació als tributs i preus públics de caràcter local i assumir la gestió de la recaptació en el cas que se li delegui. 
 
@@ -239,11 +233,9 @@ g) Contractar i/o gestionar la prestació de serveis TIC en l'àmbit dels ens lo
 h) Impulsar i/o participar directament en el desenvolupament d'aplicacions i serveis, pels ens locals consorciats. 
 
 
-Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 1270 • www.vilanova.cat
 
 <!-- pàgina 6 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 i) Exercir, per delegació dels municipis consorciats, les funcions de gestió tributària i recaptatòries dels tributs, preus públics i cànons de caràcter local que hagin de satisfer els operadors de telecomunicacions. 
 
@@ -283,11 +275,9 @@ També seran òrgans del Consorci les comissions específiques que es considerin
 10.2 Els representants dels ens locals en els òrgans de govern del Consorci hauran de ser necessàriament membres electes de les respectives corporacions i seran nomenats i substituïts lliurement pels respectius municipis consorciats. Llur mandat coincidirà amb el període que duri el del consistori que li hagi encomanat l'esmentada representació. 
 
 
-Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 1270 • www.vilanova.cat
 
 <!-- pàgina 7 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 10.3 La finalització del mandat dels òrgans de govern unipersonals i dels membres dels col·legiats coincidirà amb la de les Corporacions Locals. Una vegada finalitzat aquest mandat, continuaran en les seves funcions sols per a la gestió ordinària fins a la convocatòria i celebració de la sessió del Plenari de l’Assemblea general per a la renovació dels seus membres. Aquesta sessió s’haurà de celebrar preceptivament en el termini màxim de quatre mesos des de la constitució de les Corporacions Locals. 
 
@@ -315,11 +305,9 @@ Per tal d’articular la representació i participació de les entitat locals de
 12.5 La Federació de Municipis de Catalunya i l'Associació Catalana de Municipis i Comarques tindran un representant cadascuna a l'Assemblea general, que assistirà amb veu i sense vot a les reunions de l'esmentada Assemblea. 
 
 
-Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 1270 • www.vilanova.cat
 
 <!-- pàgina 8 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 12.6 L’Assemblea general podrà funcionar en règim de Plenari i de Comissió delegada. 
 
@@ -369,11 +357,9 @@ j) La deliberació sobre altres qüestions de caràcter general que afecten a le
 - l) La creació d’ens instrumentals amb personalitat jurídica pròpia. 
 
 
-Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 1270 • www.vilanova.cat
 
 <!-- pàgina 9 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 L’aprovació del pressupost, l’aprovació dels comptes i la creació d’ens instrumentals poden ser exercides per la Comissió delegada de l’Assemblea en el termes que s’indiquen a l’article 14. 
 
@@ -427,11 +413,9 @@ e) Deu (10) electes locals, com a màxim, corresponents a la demarcació no terr
 - 1 representant per cada Diputació Provincial. 
 
 
-Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 1270 • www.vilanova.cat
 
 <!-- pàgina 10 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 - 1 representant per cada tram de deu Consells comarcals amb un màxim de 
 
@@ -479,11 +463,9 @@ Quan ho decideixi la majoria del Consell d’Administració.
 15.4. La convocatòria extraordinària es farà, almenys, amb 7 dies d'antelació i per escrit. 
 
 
-Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 1270 • www.vilanova.cat
 
 <!-- pàgina 11 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 15.5. En casos d'urgència, es convocarà en el termini de 72 hores per qualsevol mitjà del que hi hagi constància. 
 
@@ -521,11 +503,9 @@ Els acords de l'Assemblea general s'adoptaran per majoria de vots emesos express
 - Àrea Metropolitana de Barcelona:10% 
 
 
-Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 1270 • www.vilanova.cat
 
 <!-- pàgina 12 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 Mentre no s’integri l’AMB, l’esmentat 10% serà distribuït entre la representació de les Diputacions i dels Consell Comarcals. 
 
@@ -559,11 +539,9 @@ Mentre no s’integri l’AMB, l’esmentat 10% serà distribuït entre la repre
 17.7 Per tal de poder celebrar sessió en primera convocatòria, caldrà l'assistència de, com a mínim, un terç dels membres que la formen i en segona convocatòria (que es constituirà mitja hora després de la primera) serà suficient amb els membres presents. 
 
 
-Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 1270 • www.vilanova.cat
 
 <!-- pàgina 13 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 17.8 Els acords de la Comissió delegada s’adoptaran en les mateixes proporcions que els indicats per al Plenari de l’Assemblea general. 
 
@@ -605,11 +583,9 @@ S’assignarà un representant per cada tram de deu Consells comarcals amb un re
 - però sense vot, el Director general del Consorci, un representant de l'Associació Catalana de Municipis i Comarques i un representant de la Federació de Municipis de Catalunya. 
 
 
-Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 1270 • www.vilanova.cat
 
 <!-- pàgina 14 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 18.2 El vot en el si del Consell d’Administració serà delegable i, en cas d'empat, correspondrà al President exercir el vot de qualitat. 
 
@@ -653,11 +629,9 @@ m) Qualsevol altra no atribuïda expressament a un altre òrgan de govern.
 # **Del President** 
 
 
-Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 1270 • www.vilanova.cat
 
 <!-- pàgina 15 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 # **Article 20** 
 
@@ -701,11 +675,9 @@ h) Aprovar les contractacions i concessions fins el límit fixat per la normativ
 22.2 Correspon a la Comissió executiva l’assistència a la Presidència en l’exercici de les seves funcions i la realització del seguiment de la gestió ordinària del 
 
 
-Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 1270 • www.vilanova.cat
 
 <!-- pàgina 16 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 Consorci. En aquest sentit, assistirà a la Presidència en la formació de l’ordre del dia de l’Assemblea general i del Consell d’Administració. 
 
@@ -749,11 +721,9 @@ f) Altres funcions que l'Assemblea general o el Consell d’Administració li de
 25.1 El Consorci disposarà del personal necessari pel compliment de les seves finalitats, i que estarà constituït per: 
 
 
-Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 1270 • www.vilanova.cat
 
 <!-- pàgina 17 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 a) personal adscrit per administracions participants. Aquest personal s’integrarà en la plantilla del Consorci, romanent el personal funcionari en la situació administrativa que correspongui en la seva administración d’origen, i el personal laboral mitjançant el mecanisme de la successió d’empresa o la que correspongui d’acord amb la legislació laboral vigent. 
 
@@ -793,11 +763,9 @@ El patrimoni del Consorci, que podrà consistir en béns i drets de qualsevol cl
 - e) Qualssevol altres que puguin correspondre al Consorci d'acord amb les lleis. 
 
 
-Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 1270 • www.vilanova.cat
 
 <!-- pàgina 18 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 28.2 Les aportacions econòmiques dels municipis del Consorci destinades al seu finançament es calcularan d'acord amb la participació de cada municipi en el tram de població i demarcació que li correspongui, de tal manera que cada demarcació haurà d'aportar una quantitat proporcional al pes del vot que té en el conjunt de la demarcació. 
 
@@ -825,11 +793,9 @@ Tecnologies de la Informació i la Comunicació
 Sense perjudici del compliment de les previsions aplicables sobre estabilitat pressupostària i sostenibilitat financera, cal l’autorització prèvia de l’Ajuntament de Barcelona per: 
 
 
-Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 1270 • www.vilanova.cat
 
 <!-- pàgina 19 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 a) La creació o participació en societats, fundacions, associacions o qualsevol altra persona jurídica d’àmbit nacional o estranger. 
 
@@ -875,11 +841,9 @@ El procediment de modificació dels Estatuts és el següent:
 # **Article 33** 
 
 
-Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 1270 • www.vilanova.cat
 
 <!-- pàgina 20 -->
 
-Tecnologies de la Informació i la Comunicació 
 
 # **Dissolució del Consorci** 
 
@@ -911,5 +875,4 @@ Vilanova i la Geltrú, 23 de novembre de 2021
 Isidre Martí i Sardà **Secretari general** 
 
 
-Plaça de la Vila, 11, 1r • 08800 Vilanova i la Geltrú • 93 814 00 00 ext. 1270 • www.vilanova.cat
 

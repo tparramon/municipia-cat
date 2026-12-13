@@ -48,7 +48,6 @@ JGL021019
 
 <!-- pàgina 2 -->
 
-JGL021019 
 
 # **<mark>2.- ASSUMPTES DE TRÀMIT.</mark>** 
 
@@ -78,7 +77,6 @@ JGL021019
 
 <!-- pàgina 3 -->
 
-JGL021019 
 
 <mark>Autoritzar a càrrec de l'aplicació pressupostària 2310-48011 "Ajuts Socials Habitatge ", una despesa de 253,30 euros , en concepte d'ajut Equipament Bàsic. Rentadora. (Exp. 1671/19)</mark> 
 
@@ -103,7 +101,6 @@ JGL021019
 
 <!-- pàgina 4 -->
 
-JGL021019 
 
 <mark>- Aprovar la justificació de la despeses presentada per la</mark> **_<mark>Regidoria de Cultura</mark>_** <mark>, a través de la seva tècnica</mark> **_<mark>Sra. Mariona Sagues</mark>_** <mark>, en relació al manament a justificar expedit al seu favor, per import de</mark> **_<mark>500,00 euros</mark>_** <mark>, per atendre despeses derivades</mark> **_<mark>de l’organització de la Festa Major Petita</mark>_** <mark>, d'acord amb l’informe favorable de la Regidoria i d’Intervenció. /(Exp. 1139/19)</mark> 
 
@@ -129,7 +126,6 @@ JGL021019
 
 <!-- pàgina 5 -->
 
-JGL021019 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -157,7 +153,6 @@ JGL021019
 
 <!-- pàgina 6 -->
 
-JGL021019 
 
 <mark>treballs consistents en la instal•lació solar fotovoltaica per aprofitament elèctric, segons projecte presentat.</mark> 
 
@@ -188,7 +183,6 @@ JGL021019
 
 <!-- pàgina 7 -->
 
-JGL021019 
 
 <mark>comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -216,7 +210,6 @@ JGL021019
 
 <!-- pàgina 8 -->
 
-JGL021019 
 
 concessió de subvencions per al programa treball i formació, amb la inclusió d’un peó de neteja viària: nom de la línia PRGC12. 
 
@@ -250,7 +243,6 @@ concessió de subvencions per al programa treball i formació, amb la inclusió 
 
 <!-- pàgina 9 -->
 
-JGL021019 
 
 concessió de llicència) però es manté l’obligació de pagament de la taxa donat que l’ordenança fiscal estableix que nascuda l’obligació de contribuir (es produeix en el moment de sol·licitar la llicència) no li afecta la renúncia o desistiment posterior a l’atorgament de la llicència. 
 
@@ -278,7 +270,6 @@ concessió de llicència) però es manté l’obligació de pagament de la taxa 
 
 <!-- pàgina 10 -->
 
-JGL021019 
 
 <mark>Desestimar la sol·licitud del Sr. XXX, en representació de la Comunitat de Propietaris, de conformitat amb l’informe emès per la Policia Local, respecte l’ampliació del gual del Cr. Mare de Deu de la Mercè, XX.</mark> 
 

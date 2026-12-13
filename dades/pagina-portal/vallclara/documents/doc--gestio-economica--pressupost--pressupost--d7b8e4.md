@@ -64,10 +64,7 @@ NIF: P-4316000-A Entitat núm.4315890004
 
 <!-- pàgina 2 -->
 
-Ajuntament
 
-de Vallclara
-CONCA DE BARBERÀ
 
 git Li LL:
 
@@ -112,14 +109,10 @@ OOAA 2
 consolidat
 
 C/Placeta, 12 - 43439 Vallclara Tel. 977 86 92 12 Fax. 877 05 08 35 - ajuntamentedvallciara.cat - vvvvvv.vallclara.cat
-NIF: P-4316000-A Entitat núm.4315890004
 
 <!-- pàgina 3 -->
 
-Ajuntament
 
-de Vallclara
-CONCA DE BARBERÀ
 
 4.4.- Al pressupost general, s'hi adjunten les bases d'execució, que contenen les
 disposicions necessàries per a una adequada gestió pressupostària.
@@ -141,14 +134,11 @@ na
 Vallclara, a 3 de no bre de 2017
 
 C/Placeta, 12 - 43439 Vallclara Tel. 977 86 92 12 Fax. 877 05 08 35 - ajuntamentevallcliara.cat - vvvvvv.vallclara.cat
-NIF: P-4316000-A Entitat núm.4315890004
 
 <!-- pàgina 4 -->
 
 / Ajuntament
 
-de Vallclara
-CONCA DE BARBERÀ
 
 b) INFORME DE LA INTERVENCIÓ SOBRE EL COMPLIMENT DE L'OBJECTIU
 D'ESTABILITAT, OBJECTIU DEL DEUTE PUBLIC Il LA REGLA DE LA DESPESA
@@ -191,14 +181,10 @@ de la Llei reguladora de les hisendes locals, en relació amb el Principi d'Esta
 Pressupostària (articles 54.7 i 146.1).
 
 C/Placeta, 12- 43439 Vallclara Tel. 977 86 92 12 Fax. 877 05 08 35 - ajuntamentedvaliciara.cat - vvvvvv.vallclara.cat
-NIF: P-4316000-A Entitat núm.4315890004
 
 <!-- pàgina 5 -->
 
-Ajuntament
-de Vallclara
 
-CONCA DE BARBERÀ
 
 e Manual de càlcul del dèficit en comptabilitat nacional adaptat a les corporacions
 locals, publicat per la Intervenció General de l'Administració de l'Estat, Ministeri
@@ -245,10 +231,7 @@ NIF: P-4316000-A Entitat núm. 4315890004
 
 <!-- pàgina 6 -->
 
-Ajuntament
-de Vallclara
 
-CONCA DE BARBERÀ
 
 1.2. Càlcul dels ajustos SEC
 
@@ -285,14 +268,10 @@ Capacitat de
 finançament
 
 C/Placeta, 12 - 43439 Vallclara Tel. 977 86 92 12 Fax. 8/7 05 08 35 - ajuntamentgQvallclara.cat - vvyvyv.vallclara.cat
-NIF: P-4316000-A Entitat núm.4315890004
 
 <!-- pàgina 7 -->
 
-Ajuntament
-de Vallclara
 
-CONCA DE BARBERÀ
 
 1.4. Anàlisi del compliment de l'objectiu d'estabilitat pressupostària
 
@@ -343,14 +322,10 @@ pressupost
 Associacions público privades
 
 C/Placeta, 12- 43439 Vallclara Tel. 977 86 92 12 Fax. 877 05 08 35 - ajuntamenteòvalliciara.cat - vvvvvv.vallclara.cat
-NIF: P-4316000-A Entitat núm.4315890004
 
 <!-- pàgina 8 -->
 
-Ajuntament
 
-de Vallclara
-CONCA DE BARBERÀ
 
 (t/-) Adquisicions amb pagament aplaçat
 (t/-) Arrendament financer
@@ -408,10 +383,7 @@ NIF: P-4316000-A Entitat núm. 4315890004
 
 <!-- pàgina 9 -->
 
-Ajuntament
 
-de Vallclara
-CONCA DE BARBERÀ
 
 3.1. Càlcul de la ràtio de deute viu
 
@@ -441,5 +413,4 @@ El nivell de deute és (d'un 09090, i per tant, estaria per sota del 11026 dels 
 corrents, límit previst/ Segons l'article 53 del Text refós de la Llei reguladora de les
 
 C/Placeta, 12 - 43439 Vallclara Tel. 977 86 92 12 Fax. 877 05 08 35 - ajuntamentedvallclara.cat - vvvvvv.vallclara.cat
-NIF: P-4316000-A Entitat núm.4315890004
 

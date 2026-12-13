@@ -81,8 +81,6 @@ TERCER.- Comunicar-ho a Intervenció i a Tresoreria, a l'efecte de registrar les
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 3 -->
@@ -116,8 +114,6 @@ La Legislació aplicable és la següent:
 ### **En conseqüència, S'ACORDA:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 4 -->
@@ -147,8 +143,6 @@ Es dóna compte de la certificació d’execució d’obra número 1 i única de
 ### **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 5 -->
@@ -186,8 +180,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió de Junta d
 3. S'ha incorporat a l'expedient el certificat d'existència de crèdit emesa per la intervenció. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 6 -->
@@ -227,8 +219,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS 
 **Tercer.** Nomenar responsable del contracte a Marina Rojals del Alamo. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 7 -->
@@ -264,8 +254,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió de Junta d
 - L’art. 29.8 de la LCSP, regula la durada dels contractes menors. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 8 -->
@@ -305,8 +293,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS 
 **Sisè** . Traslladar l'extracte de les dades bàsiques del present contracte al Registre Públic de Contractes de la Generalitat de Catalunya. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 9 -->
@@ -344,8 +330,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió de Junta d
 ### **En conseqüència, S'ACORDA:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 10 -->
@@ -381,8 +365,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 11 -->
@@ -422,8 +404,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió de Junta d
 - El pagament es realitzarà un cop presentada la factura al registre electrònic de factures de conformitat amb l'art. 198 de la LCSP. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 12 -->
@@ -457,8 +437,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió de Junta d
 ### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 13 -->
@@ -488,8 +466,6 @@ L’article 159 de la LCSP regula el procediment obert simplificat, el qual es p
 - Que el seu VEC sigui igual o inferior a 2.000.000 d’euros en el cas de contractes d’obres. Que entre els criteris d’adjudicació que preveu el plec no n’hi hagi cap d’avaluable mitjançant un judici de valor o, si n’hi ha, la seva ponderació no superi el vint-i-cinc per cent del total, excepte en el cas que el contracte tingui per objecte prestacions de caràcter intel·lectual, com els serveis d’enginyeria i arquitectura, en què la seva ponderació no pot superar el quaranta-cinc per cent del total. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 14 -->
@@ -529,8 +505,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 15 -->
@@ -568,8 +542,6 @@ La Legislació aplicable ve establerta per:
 - Els articles 3 a 8 i 17 Reial decret 1627/1997, de 24 d'octubre, pel qual s'estableixen disposicions mínimes de seguretat i de salut en les obres de construcció. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 16 -->
@@ -605,8 +577,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió de Junta d
 ### **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 17 -->
@@ -644,8 +614,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS 
 **Quart.** Notificar aquesta resolució a l'adjudicatari i al responsable del contracte, i comunicar a les àrees promotora i d'Intervenció. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 18 -->
@@ -681,8 +649,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió de Junta d
 - L'art. 118 de la LCSP regula l'expedient de contractació en contractes menors. En interpretació que fa d'aquest l'Informe de la Junta Consultiva de Contractació de la Generalitat de Catalunya 1/2018 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 19 -->
@@ -720,8 +686,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS 
 ### **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 20 -->
@@ -757,8 +721,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió de Junta d
 ### **En conseqüència, S'ACORDA:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 21 -->
@@ -798,8 +760,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 22 -->
@@ -841,8 +801,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió de Junta d
 - Les despeses de lliurament i transport seran a càrrec del contractista. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 23 -->
@@ -880,8 +838,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió de Junta d
 1. Justificada la necessitat de contractar la compra d'una llum LED per al parc infantil pels motius de tenir la zona millor iluminada durant la nit i a l'hivern. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 24 -->
@@ -921,8 +877,6 @@ Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS 
 - El contractista és responsable de la qualitat tècnica dels treballs que desenvolupi i de les prestacions i subministraments realitzats, així com de les conseqüències que es dedueixin per a l'Ajuntament o per tercers de les omissions, errors, mètodes inadequats o conclusions incorrectes en l'execució del contracte. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 25 -->
@@ -961,8 +915,6 @@ En data 6 d'agost, l'arquitecta municipal ha emès informe i ha valorat l'import
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 26 -->
@@ -1004,8 +956,6 @@ a) Les obres de referència hauran d’executar-se d’acord amb el planejament 
 b) Les obres s’executaran amb estricta subjecció al projecte i documentació tècnica aportats i sota la Direcció dels tècnics que figuren a l’expedient. Tota variació que es vulgui introduir precisarà la conformitat prèvia de l’Ajuntament. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 27 -->
@@ -1042,8 +992,6 @@ Transcorregut el termini de pagament voluntari sense que s’hagi efectuat el pa
 - Recursos: De conformitat amb el que disposen els articles 14 i 77 del RD Legislatiu 2/2004, de 5 de març, que aprova el text refós de la Llei d’Hisendes Locals, contra els actes de gestió liquidadora i recaptatòria pot interposar recurs de reposició previ al contenciós administratiu davant la presidència de BASE_Gestió d’Ingressos, en el termini d’un mes a comptar des de la recepció de la present notificació. No obstant això, podrà interposar qualsevol altre recurs que consideri oportú en defensa dels seus drets. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 28 -->
@@ -1078,8 +1026,6 @@ En data 6 d'agost, l'arquitecta municipal ha emès informe i ha valorat l'import
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 29 -->
@@ -1123,8 +1069,6 @@ b) Les obres s’executaran amb estricta subjecció al projecte i documentació 
 c) No es permetrà el dipòsit de materials a la via pública i la instal·lació de qualsevol element relacionat amb l’execució de l’obra, sense disposar de l’oportuna llicència municipal. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 30 -->
@@ -1167,8 +1111,6 @@ Transcorregut el termini de pagament voluntari sense que s’hagi efectuat el pa
 - Recursos: De conformitat amb el que disposen els articles 14 i 77 del RD Legislatiu 2/2004, de 5 de març, que aprova el text refós de la Llei d’Hisendes Locals, contra els actes de gestió liquidadora i recaptatòria pot interposar recurs de reposició previ al contenciós administratiu 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 31 -->
@@ -1206,8 +1148,6 @@ El/La tècnic/a municipal, en data 22 d'agost de 2025, ha emès informe FAVORABL
 Les façanes seran acabades tal com es descriu al projecte. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 32 -->
@@ -1265,8 +1205,6 @@ La remissió ha d’entendre’s feta al Decret legislatiu 1/2010, del 3 d’ago
 - k.  La constitució o modificació d’un règim de propietat horitzontal, simple o complexa. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 33 -->
@@ -1300,11 +1238,9 @@ Primer. Els moviments de terra, l’explanació de terrenys, l’obertura, la pa
 5. L'article 14 RPLU disposa que les llicències s'atorguen d'acord amb les previsions de la legislació i el planejament urbanístic i les ordenances municipals sobre ús del sòl i edificació vigents al moment de la seva resolució, o en la data en què s'entenen produïts els efectes de la 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 34 -->
@@ -1332,8 +1268,6 @@ Les façanes seran acabades tal com es descriu al projecte.
 En tot cas, les obres han d’iniciar-se en un termini màxim d'un any, comptat a partir de l’ endemà de la notificació d’aquesta resolució. En tot cas, la durada màxima de l’execució de l’ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 35 -->
@@ -1372,8 +1306,6 @@ Transcorregut el termini de pagament voluntari sense que s’hagi efectuat el pa
 - Recursos: De conformitat amb el que disposen els articles 14 i 77 del RD Legislatiu 2/2004, de 5 de març, que aprova el text refós de la Llei d’Hisendes Locals, contra els actes de gestió liquidadora i recaptatòria pot interposar recurs de reposició previ al contenciós administratiu 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 36 -->
@@ -1410,8 +1342,6 @@ En data 9 de setembre, l'arquitecta municipal ha emès informe i ha valorat l'im
 ### **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 37 -->
@@ -1455,11 +1385,9 @@ c) No es permetrà el dipòsit de materials a la via pública i la instal·laci�
 d) La gestió de les runes haurà d’efectuar-se, de conformitat amb l’establert en Decret 89/2010, de 29 de juny pel qual s’aprova el Programa de gestió de residus de la construcció de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 38 -->
@@ -1498,8 +1426,6 @@ Transcorregut el termini de pagament voluntari sense que s’hagi efectuat el pa
 - Pagament: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 39 -->
@@ -1531,8 +1457,6 @@ El/La tècnic/a municipal, en data 10 de setembre, ha emès informe FAVORABLE am
 - Els terraplens i/o talussos generats tindran un màxim de 3 m d'alçada amb un pendent 3H:2V. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 40 -->
@@ -1582,8 +1506,6 @@ La remissió ha d’entendre’s feta al Decret legislatiu 1/2010, del 3 d’ago
 - f.  L’extracció d’àrids i l’explotació de pedreres. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 41 -->
@@ -1627,11 +1549,9 @@ Primer. Els moviments de terra, l’explanació de terrenys, l’obertura, la pa
 4. L’art. 188.3 TRLU, i, en el mateix sentit, l'article 13.3 RPLU, estableixen que l’expedient per a atorgar la llicència urbanística ha d’incorporar els informes de caràcter tècnic i jurídic. L’informe previ del secretari/ària de l’ajuntament és preceptiu sempre que els informes anteriors siguin 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 42 -->
@@ -1655,8 +1575,6 @@ La persona titular de la llicència urbanística per a l’execució d’obres h
 PRIMER. Concedir la llicència urbanística, salvat el dret de propietat i sens perjudici de tercer, al Sr. OMC per realitzar uns moviments de terres, a la partida Comadevaques, polígon 17 parcel·la 5 i polígon 17 parcel·la 7, d’acord amb el projecte tècnic presentat. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 43 -->
@@ -1688,8 +1606,6 @@ QUART. Aprovar la liquidació de la taxa per la tramitació de la llicència urb
 CINQUÈ. Notificar el present acord als interessats. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 44 -->
@@ -1722,8 +1638,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 45 -->
@@ -1731,15 +1645,11 @@ Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS 
 Secretaria interventora Alcaldessa Sara Alcoverro Rel Marina Rojals Del Àlamo 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 46 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 47 -->
@@ -1777,8 +1687,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 48 -->
@@ -1814,8 +1722,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 49 -->
@@ -1849,8 +1755,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 50 -->
@@ -1885,8 +1789,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 51 -->
@@ -1924,8 +1826,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 52 -->
@@ -1961,8 +1861,6 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 
 <!-- pàgina 53 -->
@@ -1991,7 +1889,5 @@ Exercici comptable: 2025
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - ** (TCAT) el dia 10/09/2025 a les 16:00:46 i MARINA ROJALS DEL ALAMO  - DNI ** el dia 12/09/2025 a les 11:51:42
 ```
 

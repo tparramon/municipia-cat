@@ -109,9 +109,6 @@ Finalitzada la prova sense cap incidència, es procedeix a corregir-la amb el re
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-MARIA TERESA MACIA ARCE - DNI ** el dia 17/11/2023 a les 13:05:43, Jose Arjona Cruz - DNI ** (SIG) el dia 17/11/2023 a les 13:45:31
- i Antoni Garcia Jimenez - DNI ** (TCAT) el dia 19/11/2023 a les 21:20:24
 ```
 
 <!-- pàgina 3 -->
@@ -152,9 +149,6 @@ No hi ha intervencions.
 El tribunal acorda dur a terme una segona sessió per continuar amb el procés i publicar els resultats finals quan hagi transcorregut el termini de tres dies des del requeriment de documentació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-MARIA TERESA MACIA ARCE - DNI ** el dia 17/11/2023 a les 13:05:43, Jose Arjona Cruz - DNI ** (SIG) el dia 17/11/2023 a les 13:45:31
- i Antoni Garcia Jimenez - DNI ** (TCAT) el dia 19/11/2023 a les 21:20:24
 ```
 
 <!-- pàgina 4 -->
@@ -173,8 +167,5 @@ Passanant a la data de la signatura electrònica,
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-MARIA TERESA MACIA ARCE - DNI ** el dia 17/11/2023 a les 13:05:43, Jose Arjona Cruz - DNI ** (SIG) el dia 17/11/2023 a les 13:45:31
- i Antoni Garcia Jimenez - DNI ** (TCAT) el dia 19/11/2023 a les 21:20:24
 ```
 

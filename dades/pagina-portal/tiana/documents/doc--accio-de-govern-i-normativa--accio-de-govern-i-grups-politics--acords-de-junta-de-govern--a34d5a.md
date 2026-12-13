@@ -44,7 +44,6 @@ Assisteix també la interventora accidental Sra. Àngels Ros Artea.
 
 <!-- pàgina 2 -->
 
-JGL030424 
 
 ## **<mark>TIZIANA.</mark>** 
 
@@ -84,7 +83,6 @@ _<mark>10.1 Un cop extingides les autoritzacions, els/les titulars de parades in
 
 <!-- pàgina 3 -->
 
-JGL030424 
 
 <mark>Vist que s’han presentat les següents sol·licituds de renovació:</mark> 
 
@@ -126,7 +124,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 4 -->
 
-JGL030424 
 
 ## **<mark>SOCIALS</mark>** 
 
@@ -162,7 +159,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 5 -->
 
-JGL030424 
 
 <mark>pràctiques extracurriculars entre maig i juliol de 2024.</mark> 
 
@@ -198,7 +194,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 6 -->
 
-JGL030424 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 17 d’abril de 2024, obrant a l’expedient.</mark> 
 
@@ -234,7 +229,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 7 -->
 
-JGL030424 
 
 <mark>de 19 de juny, del Règim Electoral General, s’acorda  comunicar  a la Junta Electoral , que els</mark> **<mark>locals i llocs públics per a actes de campanya electoral per a les properes Eleccions al Parlament Europeu</mark>** <mark>, seran els següents:</mark> 
 
@@ -280,7 +274,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 8 -->
 
-JGL030424 
 
 <mark>- 19,90 euros per l'import de la taxa per l'expedició de llicències d'obres (tarifa mínima).</mark> 
 
@@ -316,7 +309,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 9 -->
 
-JGL030424 
 
 <mark>-          Instal·lació de pèrgoles perquè hi hagi més ombres als parcs infantils, amb un pressupost de 50.000 euros.</mark> 
 
@@ -352,7 +344,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL030424 
 
 <mark>Vist que durant el termini de presentació d'ofertes han presentat proposta els següents candidats:</mark> 
 
@@ -402,7 +393,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 11 -->
 
-JGL030424 
 
 
 **<mark>16.- EXPEDIENT 1115/2024. DESPESA REDACCIÓ DEL PLEC TÈCNIC DEL MANTENIMENT DEL VERD URBÀ.</mark>** 
@@ -437,7 +427,6 @@ JGL030424
 
 <!-- pàgina 12 -->
 
-JGL030424 
 
 <mark>professional” de l’exercici vigent.</mark> 
 
@@ -471,7 +460,6 @@ Ser personal funcionari de carrera de l’escala d'Administració local amb habi
 
 <!-- pàgina 13 -->
 
-JGL030424 
 
 ## 3.- Funcions del lloc de treball 
 
@@ -511,7 +499,6 @@ Aquesta proposta motivada a favor d'un/a dels candidats o candidates serà eleva
 
 <!-- pàgina 14 -->
 
-JGL030424 
 
 a l'Alcaldia per tal de cobrir el lloc de treball. 
 
@@ -661,7 +648,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 18 -->
 
-JGL030424 
 
 
    - <mark>20 per cent de les activitats objecte de col·laboració.</mark> 
@@ -698,7 +684,6 @@ _<mark>L’Ajuntament de Tiana dotarà amb una aportació econòmica anual de 7.
 
 <!-- pàgina 19 -->
 
-JGL030424 
 
 ## **<mark>Títol de competència</mark>** 
 
@@ -738,7 +723,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 20 -->
 
-JGL030424 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 

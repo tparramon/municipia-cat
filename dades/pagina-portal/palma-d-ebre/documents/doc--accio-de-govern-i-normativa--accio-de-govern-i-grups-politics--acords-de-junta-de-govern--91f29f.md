@@ -81,8 +81,6 @@ TERCER.- Comunicar-ho a Intervenció i a Tresoreria, a l'efecte de registrar les
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 07/05/2025 a les 13:28:10 i Marina Rojals - DNI ** (TCAT) el dia 07/05/2025 a les 13:41:27
 ```
 
 <!-- pàgina 3 -->
@@ -122,8 +120,6 @@ S'aprova per unanimitat dels membres assistents.
 L'execució del contracte es realitzaran amb subjecció al informe de necessitats. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 07/05/2025 a les 13:28:10 i Marina Rojals - DNI ** (TCAT) el dia 07/05/2025 a les 13:41:27
 ```
 
 <!-- pàgina 4 -->
@@ -163,8 +159,6 @@ Sara Alcoverro Rel
 Marina Rojals Del Àlamo 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 07/05/2025 a les 13:28:10 i Marina Rojals - DNI ** (TCAT) el dia 07/05/2025 a les 13:41:27
 ```
 
 <!-- pàgina 5 -->
@@ -215,7 +209,5 @@ Annex 1 del punt 2
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Alcoverro Rel - DNI ** (SIG) el dia 07/05/2025 a les 13:28:10 i Marina Rojals - DNI ** (TCAT) el dia 07/05/2025 a les 13:41:27
 ```
 

@@ -107,8 +107,6 @@ JOAN CARLES RODRÍGUEZ Il CASADEVALL (23/05/2023 12:41)
 
 <!-- pàgina 2 -->
 
-DOCUMENT
-CONV
 
 ÒRGAN . . REFERÈNCIA
 PROMOCIÓ ECONÒMICA 2240-000027-2023
@@ -188,10 +186,7 @@ requisits i les condicions que determinen la concessió o el gaudiment de la sub
 
 <!-- pàgina 3 -->
 
-DOCUMENT
-CONV
 
-ÒRGAN . . REFERÈNCIA
 PROMOCIÓ ECONÒMICA 2240-000027-2023
 
 Codi Segur de Verificació
@@ -281,10 +276,7 @@ previstes a l'annex.
 
 <!-- pàgina 4 -->
 
-DOCUMENT
-CONV
 
-ÒRGAN . . REFERÈNCIA
 PROMOCIÓ ECONÒMICA 2240-000027-2023
 
 Codi Segur de Verificació
@@ -365,10 +357,7 @@ EELL) (ref. BDNS 667328) per part del Servei Públic d'Ocupació de Catalunya. E
 
 <!-- pàgina 5 -->
 
-DOCUMENT
-CONV
 
-ÒRGAN . . REFERÈNCIA
 PROMOCIÓ ECONÒMICA 2240-000027-2023
 
 Codi Segur de Verificació
@@ -445,10 +434,7 @@ contenciós administratiu.
 
 <!-- pàgina 6 -->
 
-DOCUMENT
-CONV
 
-ÒRGAN . . REFERÈNCIA
 PROMOCIÓ ECONÒMICA 2240-000027-2023
 
 Codi Segur de Verificació

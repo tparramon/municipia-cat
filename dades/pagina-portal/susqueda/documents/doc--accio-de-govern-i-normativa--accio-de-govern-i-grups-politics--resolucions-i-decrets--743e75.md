@@ -58,7 +58,6 @@ Anualitat: 2023
 
 <!-- pàgina 2 -->
 
-Última actualització 04/01/2024 10:35 
 
 |14/02/2023|2023DECR000032|Contractació serveis desbrossar Cim de Sant Benet|
 |---|---|---|
@@ -109,7 +108,6 @@ Anualitat: 2023
 
 <!-- pàgina 3 -->
 
-Última actualització 04/01/2024 10:35 
 
 |23/05/2023|2023DECR000077|Contractació serveis arranjament camí Triola|
 |---|---|---|
@@ -160,7 +158,6 @@ Anualitat: 2023
 
 <!-- pàgina 4 -->
 
-Última actualització 04/01/2024 10:35 
 
 |03/08/2023|2023DECR000122|Contractació subministrament mapa Coll de Condreu.|
 |---|---|---|
@@ -207,7 +204,6 @@ Anualitat: 2023
 
 <!-- pàgina 5 -->
 
-Última actualització 04/01/2024 10:35 
 
 |04/10/2023|2023DECR000163|Esmena documentació segregació finca.|
 |---|---|---|
@@ -257,7 +253,6 @@ Anualitat: 2023
 
 <!-- pàgina 6 -->
 
-Última actualització 04/01/2024 10:35 
 
 |01/12/2023|2023DECR000207|Decret aprovant les nòmines del mes de novembre de 2023<br>|
 |---|---|---|

@@ -66,10 +66,7 @@ satisfacció de les necessitats socials, equilibri i homogeneitat territorial, a
 
 <!-- pàgina 2 -->
 
-CONSELL COMARCAL
-DEL BERGUEDÀ
 
-CI Barcelona, 49 3r.
 Telèfon 821 35 53 - Fax 822 09 55
 08600 BERGA
 
@@ -122,10 +119,7 @@ persones en situació de dependència.
 
 <!-- pàgina 3 -->
 
-CONSELL COMARCAL
-DEL BERGUEDÀ
 
-CI Barcelona, 49 3r.
 Telèfon 821 35 53 - Fax 822 09 55
 08600 BERGA
 
@@ -179,10 +173,7 @@ Respectant el principi d'autonomia local i la competència de la Generalitat de 
 
 <!-- pàgina 4 -->
 
-CONSELL COMARCAL
-DEL BERGUEDÀ
 
-CI Barcelona, 49 3r.
 Telèfon 821 35 53 - Fax 822 09 55
 08600 BERGA
 
@@ -256,10 +247,7 @@ com s'especifica en cada fitxa (Annex).
 
 <!-- pàgina 5 -->
 
-CONSELL COMARCAL
-DEL BERGUEDÀ
 
-CI Barcelona, 49 3r.
 Telèfon 821 35 53 - Fax 822 09 55
 08600 BERGA
 
@@ -313,10 +301,7 @@ propi Ajuntament.
 
 <!-- pàgina 6 -->
 
-CONSELL COMARCAL
-DEL BERGUEDÀ
 
-CI Barcelona, 49 3r.
 Telèfon 821 35 53 - Fax 822 09 55
 08600 BERGA
 
@@ -369,10 +354,7 @@ prestacions a les que tenen dret els usuaris. Desenvolupar iniciatives d'informa
 
 <!-- pàgina 7 -->
 
-CONSELL COMARCAL
-DEL BERGUEDÀ
 
-CI Barcelona, 49 3r.
 Telèfon 821 35 53 - Fax 822 09 55
 08600 BERGA
 
@@ -428,10 +410,7 @@ necessitat social a petició de l'usuari o usuària, del seu entorn familiar, co
 
 <!-- pàgina 8 -->
 
-CONSELL COMARCAL
-DEL BERGUEDÀ
 
-CI Barcelona, 49 3r.
 Telèfon 821 35 53 - Fax 822 09 55
 
 08600 BERGA
@@ -505,10 +484,7 @@ dins el termini establert.
 
 <!-- pàgina 9 -->
 
-CONSELL COMARCAL
-DEL BERGUEDÀ
 
-CI Barcelona, 49 3r.
 Telèfon 821 35 53 - Fax 822 09 55
 08600 BERGA
 

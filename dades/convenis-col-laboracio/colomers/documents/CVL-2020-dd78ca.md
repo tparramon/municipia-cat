@@ -29,7 +29,6 @@ REGISTRE D'ENTRADA E2020000305
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 2c222423-9efb-49b7-b159-7c5d96c573f0 Origen: Administració Identificador document original: ES_L01081000_2020_7911728 Data d'impressió: 01/04/2020 15:01:12 Pàgina 2 de 5 
 
-REGISTRE D'ENTRADA E2020000305 
 
 SIGNATURES 1.- Jaume Fontdevila Tarabal <mark>-</mark> (SIG) (Alcalde), 01/04/2020 14:38 2.- CPISR-1 C Josep Nadal Rius (Secretari - Interventor), 01/04/2020 14:43 3.- Joan Manel Loureiro Vall (TCAT), 31/03/2020 11:56 4.- CPISR-1 C Secundino Fernández Suárez, 31/03/2020 13:24 5.- Ajuntament de Gualta, 01/04/2020 14:24
 
@@ -37,7 +36,6 @@ SIGNATURES 1.- Jaume Fontdevila Tarabal <mark>-</mark> (SIG) (Alcalde), 01/04/20
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 2c222423-9efb-49b7-b159-7c5d96c573f0 Origen: Administració Identificador document original: ES_L01081000_2020_7911728 Data d'impressió: 01/04/2020 15:01:12 Pàgina 3 de 5 
 
-REGISTRE D'ENTRADA E2020000305 
 
 ÒRGAN REGISTRE D'ENTRADA AJUNTAMENT E2020000305 SIGNATURES 1.- Jaume Fontdevila Tarabal <mark>-</mark> (SIG) (Alcalde), 01/04/2020 14:38 2.- CPISR-1 C Josep Nadal Rius (Secretari - Interventor), 01/04/2020 14:43 3.- Joan Manel Loureiro Vall (TCAT), 31/03/2020 11:56 4.- CPISR-1 C Secundino Fernández Suárez, 31/03/2020 13:24 5.- Ajuntament de Gualta, 01/04/2020 14:24
 
@@ -45,7 +43,6 @@ REGISTRE D'ENTRADA E2020000305
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 2c222423-9efb-49b7-b159-7c5d96c573f0 Origen: Administració Identificador document original: ES_L01081000_2020_7911728 Data d'impressió: 01/04/2020 15:01:12 Pàgina 4 de 5 
 
-REGISTRE D'ENTRADA E2020000305 
 
 ÒRGAN REGISTRE D'ENTRADA AJUNTAMENT E2020000305 SIGNATURES 1.- Jaume Fontdevila Tarabal (SIG) (Alcalde), 01/04/2020 14:38 2.- CPISR-1 C Josep Nadal Rius (Secretari - Interventor), 01/04/2020 14:43 3.- Joan Manel Loureiro Vall (TCAT), 31/03/2020 11:56 4.- CPISR-1 C Secundino Fernández Suárez, 31/03/2020 13:24 5.- Ajuntament de Gualta, 01/04/2020 14:24
 
@@ -55,6 +52,5 @@ REGISTRE D'ENTRADA E2020000305
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 2c222423-9efb-49b7-b159-7c5d96c573f0 Origen: Administració Identificador document original: ES_L01081000_2020_7911728 Data d'impressió: 01/04/2020 15:01:12 Pàgina 5 de 5 
 
-REGISTRE D'ENTRADA E2020000305 
 
 SIGNATURES 1.- Jaume Fontdevila Tarabal <mark>-</mark> (SIG) (Alcalde), 01/04/2020 14:38 2.- CPISR-1 C Josep Nadal Rius (Secretari - Interventor), 01/04/2020 14:43 3.- Joan Manel Loureiro Vall (TCAT), 31/03/2020 11:56 4.- CPISR-1 C Secundino Fernández Suárez, 31/03/2020 13:24 5.- Ajuntament de Gualta, 01/04/2020 14:24

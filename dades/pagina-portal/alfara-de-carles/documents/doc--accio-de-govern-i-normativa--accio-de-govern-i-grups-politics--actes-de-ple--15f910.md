@@ -97,7 +97,6 @@ Atès que l’article 34 del RD 1372/1986 de 13 de juny, disposa que el Ple de l
 
 Es proposa al Ple l’adopció del següent **ACORD:** 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 3 -->
 
@@ -125,7 +124,6 @@ Per últim, els membres de les corporacions locals tenen dret a percebre indemni
 
 Per Decret de l’Alcaldia de data 19 d’abril de 2016, es va acordar quins serien els regidors/ores que exercirien el seu càrrec en règim de dedicació parcial. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 4 -->
 
@@ -157,7 +155,6 @@ Es dóna compte de la proposta d’aprovació de la declaració dels serveis ess
 
 1.1. Per providència de l’Alcaldia de data 29 de març de 2016, es va disposar que s'emetés informe en relació amb el procediment a seguir i la legislació aplicable per tal de poder dur a terme contractacions futures de personal laboral temporal o nomenaments de funcionaris interins, amb proposta d’acord sobre quins sectors, funcions i categories professionals es consideren prioritaris o afecten al funcionament dels serveis públics essencials. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 5 -->
 
@@ -192,7 +189,6 @@ Per tot això, el Ple **ACORDA** ,
 
 Declarar que L’Ajuntament d’Alfara de Carles  només procedirà a la contractació de personal laboral temporal o nomenament de personal funcionari interí en els casos següents: 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 6 -->
 
@@ -229,7 +225,6 @@ Per confeccionar aquests resums numèrics s’han tingut en compte les variacion
 
 2. Resolució de 17 de novembre de 2005, de la Sotssecretaria del Ministeri de la Presidència, per la qual es disposa la publicació de la Resolució de l’Institut Nacional d’Estadística i de la Direcció General per a l’Administració Local, de 25 d’octubre de 2005, per la qual es dicten instruccions tècniques als ajuntaments sobre la revisió anual del Padró municipal i sobre el procediment d’obtenció de la proposta de xifres oficials de població. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 7 -->
 
@@ -254,7 +249,6 @@ Essent tradicional la celebració de festes amb bous en aquest Municipi i consid
 
 **Primer.** Aprovar la celebració de les festes tradicionals amb bous amb motiu de la festa o festes que s’ especifiquen : 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 8 -->
 
@@ -293,7 +287,6 @@ En l’expedient d’acreditació, aprovació i publicitat de la massa salarial 
 
 ## **FONAMENTS DE DRET** 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 9 -->
 
@@ -315,7 +308,6 @@ Conforme a la proposta de l’Alcaldia, el Ple acorda:
 
 Se sotmet a votació el punt de l’ordre del dia que queda aprovat per 5 vots a favor del grup municipal PSC-PM i 1 en contra del grup municipal CiU. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 10 -->
 
@@ -350,7 +342,6 @@ Per tot això, es proposa al Ple de l’Ajuntament l’adopció del següent **A
 
 Indicar com a dies per a la realització de les sessions ordinàries del Ple, el tercer dijous de cada 3 mesos,  l’hora serà a les 20.00 hores, i, si fos festiu, el primer dia feiner. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 11 -->
 
@@ -378,7 +369,6 @@ Es per aquest motiu que es proposa al Ple el següent **ACORD:**
 
 **Segon.** Penjar a la plataforma EACAT el Pla Local de Joventut. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 12 -->
 
@@ -392,5 +382,4 @@ L’alcalde,
 
 Josep Mas Sabaté 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 

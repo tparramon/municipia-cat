@@ -83,8 +83,6 @@ SEGON.- Els pagaments s’efectuaran per ordre de l’alcaldia, procedint-se, a 
 TERCER.- Comunicar-ho a Intervenció i a Tresoreria, a l'efecte de registrar les corresponents anotacions comptables, i per tal que porti a terme les actuacions adients de conformitat amb la normativa aplicable. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 31/01/2025 a les 09:07:53 i Marina Rojals - DNI ** (TCAT) el dia 31/01/2025 a les 10:06:57
 ```
 
 <!-- pàgina 3 -->
@@ -124,8 +122,6 @@ S'aprova per unanimitat dels membres assistents.
 ## **En conseqüència, S'ACORDA:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 31/01/2025 a les 09:07:53 i Marina Rojals - DNI ** (TCAT) el dia 31/01/2025 a les 10:06:57
 ```
 
 <!-- pàgina 4 -->
@@ -163,8 +159,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 31/01/2025 a les 09:07:53 i Marina Rojals - DNI ** (TCAT) el dia 31/01/2025 a les 10:06:57
 ```
 
 <!-- pàgina 5 -->
@@ -202,8 +196,6 @@ S'aprova per unanimitat dels membres assistents.
 - El termini es fixa en 1 any a comptar des de la data de notificació del present acord. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 31/01/2025 a les 09:07:53 i Marina Rojals - DNI ** (TCAT) el dia 31/01/2025 a les 10:06:57
 ```
 
 <!-- pàgina 6 -->
@@ -241,8 +233,6 @@ S'aprova per unanimitat dels membres assistents.
 ## **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 31/01/2025 a les 09:07:53 i Marina Rojals - DNI ** (TCAT) el dia 31/01/2025 a les 10:06:57
 ```
 
 <!-- pàgina 7 -->
@@ -282,8 +272,6 @@ SARA ALCOVERRO REL - DNI ** (SIG) el dia 31/01/2025 a les 09:07:53 i Marina Roja
 - El contractista és responsable de la qualitat tècnica dels treballs que desenvolupi i de les prestacions i serveis realitzats, així com de les conseqüències que es dedueixin per a l'Ajuntament o per tercers de les omissions, errors, mètodes inadequats o conclusions incorrectes en l'execució del contracte. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 31/01/2025 a les 09:07:53 i Marina Rojals - DNI ** (TCAT) el dia 31/01/2025 a les 10:06:57
 ```
 
 <!-- pàgina 8 -->
@@ -319,8 +307,6 @@ S'aprova per unanimitat dels membres assistents.
 ## **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 31/01/2025 a les 09:07:53 i Marina Rojals - DNI ** (TCAT) el dia 31/01/2025 a les 10:06:57
 ```
 
 <!-- pàgina 9 -->
@@ -360,8 +346,6 @@ SARA ALCOVERRO REL - DNI ** (SIG) el dia 31/01/2025 a les 09:07:53 i Marina Roja
 **Quart.** Notificar aquesta resolució a l'adjudicatari i al responsable del contracte, i comunicar a les àrees promotora i d'Intervenció. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 31/01/2025 a les 09:07:53 i Marina Rojals - DNI ** (TCAT) el dia 31/01/2025 a les 10:06:57
 ```
 
 <!-- pàgina 10 -->
@@ -399,8 +383,6 @@ S'aprova per unanimitat dels membres assistents.
 - L'art. 63.4 de la LCSP determina la informació a publicar en el perfil de contractant 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 31/01/2025 a les 09:07:53 i Marina Rojals - DNI ** (TCAT) el dia 31/01/2025 a les 10:06:57
 ```
 
 <!-- pàgina 11 -->
@@ -440,8 +422,6 @@ Solutions S.L., vist que no s'han vulnerat les regles de contractació fracciona
 ## **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 31/01/2025 a les 09:07:53 i Marina Rojals - DNI ** (TCAT) el dia 31/01/2025 a les 10:06:57
 ```
 
 <!-- pàgina 12 -->
@@ -455,8 +435,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 Secretari Interventor Alcalde Sara Alcoverro Rel Marina Rojals Del Àlamo 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 31/01/2025 a les 09:07:53 i Marina Rojals - DNI ** (TCAT) el dia 31/01/2025 a les 10:06:57
 ```
 
 <!-- pàgina 13 -->
@@ -481,7 +459,5 @@ Annex 1 del punt 3
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 31/01/2025 a les 09:07:53 i Marina Rojals - DNI ** (TCAT) el dia 31/01/2025 a les 10:06:57
 ```
 

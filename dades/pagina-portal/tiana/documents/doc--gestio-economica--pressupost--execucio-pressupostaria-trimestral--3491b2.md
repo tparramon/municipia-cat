@@ -52,7 +52,6 @@ _Pàg._
 
 <!-- pàgina 2 -->
 
-_Data obtenció 23/12/2023 12:06:17A_ 
 
 **Ajuntament de Tiana** 
 
@@ -90,7 +89,6 @@ _Pàg._
 
 <!-- pàgina 3 -->
 
-_Data obtenció 23/12/2023 12:06:17A_ 
 
 **Ajuntament de Tiana** 
 
@@ -129,7 +127,6 @@ _Pàg._
 
 <!-- pàgina 4 -->
 
-_Data obtenció 23/12/2023 12:06:17A_ 
 
 **Ajuntament de Tiana** 
 
@@ -168,7 +165,6 @@ _Pàg._
 
 <!-- pàgina 5 -->
 
-_Data obtenció 23/12/2023 12:06:17A_ 
 
 **Ajuntament de Tiana** 
 
@@ -206,7 +202,6 @@ _Pàg._
 
 <!-- pàgina 6 -->
 
-_Data obtenció 23/12/2023 12:06:17A_ 
 
 **Ajuntament de Tiana** 
 
@@ -246,7 +241,6 @@ _Pàg._
 
 <!-- pàgina 7 -->
 
-_Data obtenció 23/12/2023 12:06:17A_ 
 
 **Ajuntament de Tiana** 
 
@@ -286,7 +280,6 @@ _Pàg._
 
 <!-- pàgina 8 -->
 
-_Data obtenció 23/12/2023 12:06:17A_ 
 
 **Ajuntament de Tiana** 
 
@@ -326,7 +319,6 @@ _Pàg._
 
 <!-- pàgina 9 -->
 
-_Data obtenció 23/12/2023 12:06:17A_ 
 
 **Ajuntament de Tiana** 
 
@@ -363,7 +355,6 @@ _Pàg._
 
 <!-- pàgina 10 -->
 
-_Data obtenció 23/12/2023 12:06:17A_ 
 
 **Ajuntament de Tiana** 
 
@@ -403,7 +394,6 @@ _Pàg._
 
 <!-- pàgina 11 -->
 
-_Data obtenció 23/12/2023 12:06:17A_ 
 
 **Ajuntament de Tiana** 
 
@@ -443,7 +433,6 @@ PRESSUPOST DE DESPESES 2020
 
 <!-- pàgina 12 -->
 
-_Data obtenció 23/12/2023 12:06:17A_ 
 
 **Ajuntament de Tiana** 
 
@@ -484,7 +473,6 @@ _Pàg._
 
 <!-- pàgina 13 -->
 
-_Data obtenció 23/12/2023 12:06:17A_ 
 
 **Ajuntament de Tiana** 
 
@@ -522,7 +510,6 @@ _Pàg._
 
 <!-- pàgina 14 -->
 
-_Data obtenció 23/12/2023 12:06:17A_ 
 
 **Ajuntament de Tiana** 
 
@@ -559,7 +546,6 @@ PRESSUPOST DE DESPESES 2020
 
 <!-- pàgina 15 -->
 
-_Data obtenció 23/12/2023 12:06:17A_ 
 
 **Ajuntament de Tiana** 
 

@@ -56,7 +56,6 @@ La sessió està presidida per l’Alcalde President, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL030724 
 
 **<mark>LA REVISIÓ DE PREUS DELS NOUS PLECS DE NETEJA VIARIA I RECOLLIDA DE RESIDUS.</mark>** 
 
@@ -96,7 +95,6 @@ _<mark>Vistos els valors per a la preservació dels valors naturals especificats
 
 <!-- pàgina 3 -->
 
-JGL030724 
 
 _<mark>desenvolupament d’esdeveniments d’aquesta naturalesa, Atès que resta acreditat la disponibilitat del sòl que atorga als sol.licitants per la condició de titulars del mateix, Es proposa: PRIMER.- Llicència municipal per al desenvolupament d’una activitat extraordinària consistent en un esdeveniment musical en espai obert a l’exterior a l’espai conegut com a “Era” de Can Reon, prevista pel dia el dia 9 de juliol del 2024 entre les 19h i les 23h condicionada al compliment dels següents aspectes:</mark>_ 
 
@@ -196,7 +194,6 @@ _<mark>No obstant, a l’hora de sortida i davant la possibilitat que no es real
 
 <!-- pàgina 6 -->
 
-JGL030724 
 
 _<mark>esglaonada, pel personal de la organització s’indicarà als conductors que hauran de transitar pel CAMÍ DE L’ALEGRIA en sentit al carrer CAMÍ DALT D’ALELLA (veure detall de l’itinerari a seguir a la fotografia 1).</mark>_ 
 
@@ -234,7 +231,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 7 -->
 
-JGL030724 
 
 <mark>final de festa, a favor de PIROTÈCNIA TOMÀS SL per un import de 6.776,00 euros, de conformitat amb l’oferta presentada per registre en data 10/06/2024 amb registre núm. 2024-E-RE-1982</mark> 
 
@@ -272,7 +268,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 8 -->
 
-JGL030724 
 
 <mark>Finalitzat el termini de validesa del conveni, l’entitat ha presentat justificació per import de 19.233,30 €.</mark> 
 
@@ -310,7 +305,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 9 -->
 
-JGL030724 
 
 <mark>de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -346,7 +340,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL030724 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 25/06/2024 obrant a l’expedient.</mark> 
 
@@ -382,7 +375,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 11 -->
 
-JGL030724 
 
 <mark>Contemporània a la Festa Major de Sant Cebrià de Tiana 2024.</mark> 
 
@@ -418,7 +410,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 12 -->
 
-JGL030724 
 
 ## **<mark>10.- EXPEDIENT 2141/2024. PRÒRROGA LLICÈNCIA URBANÍSTICA.</mark>** 
 
@@ -452,7 +443,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 13 -->
 
-JGL030724 
 
 <mark>divisió en lots, es determinen els criteris de valoració de les ofertes, la classificació del contractista, el termini d'execució dels treballs i els següents aspectes econòmics:</mark> 
 
@@ -484,7 +474,6 @@ JGL030724
 
 <!-- pàgina 14 -->
 
-JGL030724 
 
 <mark>amb els plecs de prescripcions tècniques particulars i la memòria justificativa de la necessitat del contracte, hauran de regir el present contracte.</mark> 
 
@@ -516,7 +505,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 15 -->
 
-JGL030724 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -550,7 +538,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 16 -->
 
-JGL030724 
 
 <mark>3.- Autoritzar la utilització de fogons de gas o graelles en l’esmentat equipament municipal, sempre i quan s’obtingui la corresponent autorització del Departament d’Acció Climàtica i la Direcció General de Boscos, la qual s’haurà de presentar a l’Ajuntament, abans de l’esdeveniment.</mark> 
 
@@ -584,7 +571,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 17 -->
 
-JGL030724 
 
 **<mark>Segon.</mark>** <mark>Autoritzar i disposar una despesa per import de 774,40 euros (Preu: 640,00 euros + 21% d’IVA: 134,40 euros), a favor de KLOUSNER SL. , amb CIF B64145550, amb càrrec a l’aplicació pressupostària de despesa 3300 22609 “Festivals Artístics”  de l’exercici vigent.</mark> 
 
@@ -620,7 +606,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 18 -->
 
-JGL030724 
 
 <mark>Primer. Adjudicar el contracte menor per participació d'”Arena y Mar” dins del cicle de Nits de Música al Jardí Lola Anglada a favor de DECIMO X ARTE, SL. per un import de 833,69 euros, de conformitat amb l’oferta presentada per registre en data 27 de juny amb registre núm. 2024-E-RC-2695</mark> 
 
@@ -654,7 +639,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 19 -->
 
-JGL030724 
 
 <mark>el tall de carrers adjacents a la Plaça, la instal·lació d’una barra de venda de begudes i diverses activitats, entre elles:</mark> 
 
@@ -694,7 +678,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 20 -->
 
-JGL030724 
 
 <mark>deu del matí, i s’estén la present acta que jo, el secretari, certifico.</mark> 
 

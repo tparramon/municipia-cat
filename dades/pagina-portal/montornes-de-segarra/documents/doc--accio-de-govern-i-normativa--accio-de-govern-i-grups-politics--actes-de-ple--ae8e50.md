@@ -121,7 +121,6 @@ A la vista de les següents circumstàncies que justifiquen la utilització del 
 
 L'article 168.a)1r de la LCSP estableix que els òrgans de contractació podran adjudicar contractes utilitzant el procediment negociat sense la prèvia publicació d'un anunci de licitació en els contractes d'obres, subministraments, serveis, concessió d'obres i 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 4 -->
 
@@ -161,7 +160,6 @@ Examinada la documentació que l'acompanya, vist l'informe de Secretaria, i de c
 
 **SISÈ.** Publicar en el perfil de contractant tota la documentació integrant de l'expedient de contractació, en particular el plec de clàusules administratives particulars i el de prescripcions tècniques 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 5 -->
 
@@ -197,5 +195,4 @@ DIONÍS OÑA Firmado digitalmente MARTÍN - DNI por DIONÍS OÑA MARTÍN - DNI 4
 
 Dionís Oña Martín 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 

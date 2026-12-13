@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/contractes-c
 data: "2016-09-07"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 77
+paraules: 80
 extraccio: "html"
 motor: "5"
 ---
@@ -17,8 +17,9 @@ Informe de contractes adjudicats segons el procediment de l'Ajuntament de Baleny
 
 Informe de l'import adjudicat durant l'any 2015, en funció del procediment de contractació
 
-| Tipus de procediment | Import Brut |
+|  |  |
 | --- | --- |
+| Tipus de procediment | Import Brut |
 | Procediments oberts | 165,00 |
 | Procediments negociats | 169.796,33 |
 | Contractes menors | 135.958,30 |

@@ -62,11 +62,9 @@ Administració Local
 
 <!-- pàgina 2 -->
 
-Número 116 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 17 de juny de 2021 
 
 
 ● Realitzar els treballs propis de l’ofici de paleta, de forma específica realitzar funcions vinculades a la construcció, reparació i manteniment d’obres, vies públiques, edificis i equipaments municipals. 
@@ -105,17 +103,14 @@ Les previsions del paràgraf anterior seran d’aplicació, qualsevol que sigui 
 
 Els estrangers a què es refereixen els apartats anteriors, així com els estrangers amb residència legal a Espanya, podran accedir a les administracions públiques, com a personal laboral, en igualtat de condicions que els espanyols. 
 
-Administració Local 
 
 18
 
 <!-- pàgina 3 -->
 
-Número 116 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 17 de juny de 2021 
 
 
 b) Edat: Haver complert 16 anys i no excedir de l’edat de jubilació forçosa en la data que finalitzi el termini de presentació de sol·licituds. 
@@ -146,17 +141,14 @@ Els/Les aspirants que tinguin la condició legal de discapacitats, per ser admes
 
 4. Sol·licituds 
 
-Administració Local 
 
 19
 
 <!-- pàgina 4 -->
 
-Número 116 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 17 de juny de 2021 
 
 
 4.1. Les persones que desitgin prendre part en aquest procés selectiu, hauran de presentar la corresponent sol·licitud en el termini de 20 dies naturals a partir de l’endemà de la publicació en el DOGC. 
@@ -189,17 +181,14 @@ b) Fotocòpia acreditativa d’estar en possessió de coneixements de llengua ca
 
 c) Fotocòpia del títol exigit per prendre part en la convocatòria, d’acord amb l’establert a la base condicions dels aspirants. 
 
-Administració Local 
 
 20
 
 <!-- pàgina 5 -->
 
-Número 116 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 17 de juny de 2021 
 
 
 d) Annex 1 – Declaració responsable d’acord amb l’establert a la base condicions dels aspirants. 
@@ -258,17 +247,14 @@ Els certificats dels cursos que no especifiquin la duració en hores i els curso
 
 4.7. Tots els documents requerits només es podran presentar durant el període de presentació d’instàncies. Els mèrits insuficientment justificats no seran valorats. 
 
-Administració Local 
 
 21
 
 <!-- pàgina 6 -->
 
-Número 116 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 17 de juny de 2021 
 
 
 4.8. Pel sol fet de concórrer al procés selectiu s’entén que els aspirants accepten íntegrament aquestes bases, llevat del cas que hagin exercit el seu dret a impugnar-les. 
@@ -309,17 +295,14 @@ Si no s’hi presenten esmenes, es considerarà elevada a definitiva la llista d
 |Vocals|Personal funcionari del Consell Comarcal de l’Alt Urgell, que farà les funcions a més<br>de secretari/ària.|
 
 
-Administració Local 
 
 22
 
 <!-- pàgina 7 -->
 
-Número 116 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 17 de juny de 2021 
 
 
 La designació nominal dels membres del Tribunal, i la dels respectius suplents, es publicarà a la pàgina web municipal de l’Ajuntament de Bassella i al tauler d’edictes de la Corporació, juntament amb la llista provisional d’admesos i exclosos al procés selectiu. 
@@ -354,17 +337,14 @@ El procés selectiu serà pel sistema de concurs-oposició lliure, i constarà d
 
 ## 8.1. Fase d’oposició 
 
-Administració Local 
 
 23
 
 <!-- pàgina 8 -->
 
-Número 116 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 17 de juny de 2021 
 
 
 ## a) Prova de coneixements de llengua catalana. 
@@ -402,17 +382,14 @@ Els serveis prestats a les administracions públiques en qualitat de personal ev
 
 La puntuació establerta en aquest apartat d’experiència s’entendrà referida a jornada completa, en el cas que sigui inferior s’aplicarà la puntuació que correspongui, per aquest motiu el còmput del temps treballat es valorarà d’acord amb el que consti a l’informe de vida laboral com a total de dies treballats. 
 
-Administració Local 
 
 24
 
 <!-- pàgina 9 -->
 
-Número 116 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 17 de juny de 2021 
 
 
 L’experiència s’acredita segons l’establert a l’apartat “experiència” de la base 4.6 que regula la documentació a presentar, juntament amb la sol·licitud, per prendre part en el procés selectiu. 
@@ -459,17 +436,14 @@ La qualificació definitiva de les persones aspirants no eliminades, serà la su
 
 ## 9.1. El resum de les fases del procés selectiu és el següent: 
 
-Administració Local 
 
 25
 
 <!-- pàgina 10 -->
 
-Número 116 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 17 de juny de 2021 
 
 
 |Fase oposició||
@@ -513,17 +487,14 @@ e) Número de compte corrent.
 
 10.2. Els aspirants proposats que no presentin la documentació anteriorment descrita, llevat de casos de força major que seran degudament comprovats per l’autoritat convocant i, o bé, que no compleixin les condicions i requisits exigits no podran ser proposats per nomenar-los i, quedaran anul·lades les seves actuacions, sens perjudici de la responsabilitat en què hagin pogut incórrer en cas de falsedat. 
 
-Administració Local 
 
 26
 
 <!-- pàgina 11 -->
 
-Número 116 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 17 de juny de 2021 
 
 
 En aquest cas, d’acord amb l’acta de l’òrgan de selecció, és pot procedir a nomenar l’aspirant següent segons ordre de puntuació, concedint-li, previ requeriment que li serà notificat individualment, un termini de 20 dies per presentar la documentació. 
@@ -565,17 +536,14 @@ Declaració responsable
 |Adreça:||
 
 
-Administració Local 
 
 27
 
 <!-- pàgina 12 -->
 
-Número 116 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 17 de juny de 2021 
 
 
 Telèfon: Adreça electrònica: Dades del procés de selecció 
@@ -598,7 +566,6 @@ Bassella, 15 de juny de 2021 L’alcaldessa, Cristina Barbens Casals
 
 Digitally signed by e- BOP Date: 2021.06.16 12:41:30 CEST Reason: Location: es_ca 
 
-Administració Local 
 
 28
 

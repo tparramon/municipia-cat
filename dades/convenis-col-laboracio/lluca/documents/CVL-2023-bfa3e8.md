@@ -61,8 +61,6 @@ ajuntaments.
 
 l— pe,
 
-Consell Comarcal RIERA DE MERLES
-Berguedà
 
 D'altra banda, el Consell Comarcal del Berguedà, d'acord amb les funcions d'assistència
 i cooperació atribuides la Llei municipal i de règim local de Catalunya i de la llei
@@ -102,8 +100,6 @@ TOTAL 29.428,64 € 10090
 
 ec ps, is
 
-Consell Comarcal RIERA DE MERLES
-Berguedà
 
 B) L' Ajuntament donarà el permís necessari per a l'execució de les actuacions
 
@@ -141,8 +137,6 @@ Rural de l'Espai Natural Protegit de la Riera de Merlès per a l'any 2023.
 
 ec pes, is
 
-Consell Comarcal RIERA DE MERLES
-Berguedà
 
 B) Assumirà el copagament del servei de Guarderia Rural acordat i contractat per part
 del Consell Comarcal del Berguedà per a l'àmbit de la Riera de Merlès en base als
@@ -183,8 +177,6 @@ que es distribuiran entre els caps de setmana del mes de juny i setembre i la re
 
 ec ps, is
 
-Consell Comarcal RIERA DE MERLES
-Berguedà
 
 dies (caps de setmana i laborables) dels mesos de juliol i agost a requeriment de la
 comissió de seguiment i d'acord amb l'empresa contractada.
@@ -221,7 +213,6 @@ Contenciosa-Administrativa.
 <!-- pàgina 6 -->
 
 Consell Comarcal
-Berguedà
 
 de Cinquè. Vigència
 
@@ -269,7 +260,5 @@ Fecha: 2023.06.01
 
 pb —) pa,
 
-Consell Comarcal RIERA DE MERLES
-Berguedà
 
 Sr. Josep Lara Tristante (president)

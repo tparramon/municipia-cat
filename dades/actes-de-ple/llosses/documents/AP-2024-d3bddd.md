@@ -59,7 +59,6 @@ S’ha aprovat l’acta de la sessió anterior per 3 vots a favor (Jaume Cuní S
 
 <!-- pàgina 2 -->
 
-EXPEDIENT X2024000333 
 
 RECURSOS HUMANS 
 
@@ -110,7 +109,6 @@ SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 0
 
 <!-- pàgina 3 -->
 
-EXPEDIENT X2024000333 
 
 RECURSOS HUMANS 
 
@@ -159,7 +157,6 @@ SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 0
 
 <!-- pàgina 4 -->
 
-EXPEDIENT X2024000333 
 
 RECURSOS HUMANS 
 
@@ -210,7 +207,6 @@ SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 0
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 5 de 68 
 
-EXPEDIENT X2024000333 
 
 RECURSOS HUMANS 
 
@@ -258,11 +254,9 @@ SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 0
 
 <!-- pàgina 6 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 6 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 DEC LLIC OBRES ZONA C17 MODIFI. 2024DECR000177 X2024000201 03/10/2024 LINIA ELECTRICA BT 03102024 
@@ -303,9 +297,7 @@ El pressupost general atendrà el compliment del principi d'estabilitat en els t
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 7 de 68 
 
-EXPEDIENT X2024000333 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 La legislació aplicable per a l’aprovació del pressupost ve determinada pels articles 162 a 171 del RDLEG 2/2004, així com pels articles 2 a 23 del Reial Decret 500/1990, de 20 d’abril, pel qual es desenvolupa el Capítol primer del Títol sisè de la Llei 39/1988, de 28 de desembre, reguladora de les hisendes locals, en matèria de pressupostos (en endavant RD 500/1990). 
@@ -320,11 +312,9 @@ Per tot això, vistos els annexos i la documentació complementària que conté 
 
 <!-- pàgina 8 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 8 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 Es detalla en l’annex d’aquesta proposta i el desglossament del qual per capítols és el següent pel que fa al Pressupost d’ingressos:
@@ -333,7 +323,6 @@ Es detalla en l’annex d’aquesta proposta i el desglossament del qual per cap
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 9 de 68 
 
-EXPEDIENT X2024000333 
 
 RECURSOS HUMANS 
 
@@ -351,7 +340,6 @@ Es detalla en l’annex d’aquesta proposta i el desglossament del qual per cap
 
 <!-- pàgina 10 -->
 
-EXPEDIENT X2024000333 
 
 RECURSOS HUMANS 
 
@@ -395,7 +383,6 @@ SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 0
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 11 de 68 
 
-EXPEDIENT X2024000333 
 
 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
@@ -410,9 +397,7 @@ SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 0
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 12 de 68 
 
-EXPEDIENT X2024000333 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 ## **1.2. Detall per aplicació pressupostària**
@@ -421,7 +406,6 @@ EXPEDIENT X2024000333
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 13 de 68 
 
-EXPEDIENT X2024000333 
 
 ÒRGAN 
 
@@ -436,7 +420,6 @@ RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 14 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 # **2.2. Per programes**
@@ -445,7 +428,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f3
 
 ÒRGAN RECURSOS HUMANS 
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 15 de 68 
 
@@ -515,11 +497,9 @@ SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 0
 
 <!-- pàgina 16 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 16 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 # **3. PROGRAMA D’INVERSIONS I EL SEU FINANÇAMENT** 
@@ -585,9 +565,7 @@ PROP_ACORD ADHESIO COMPRA AGREGADA ELECTRICITAT ACM 19112024
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 18 de 68 
 
-EXPEDIENT X2024000333 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 l’ACM conjuntament amb el Consorci Català pel desenvolupament Local, té constituïda. 
@@ -631,7 +609,6 @@ Plecs de clàusules administratives particulars i de prescripcions tècniques ap
 
 <!-- pàgina 20 -->
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 20 de 68 
 
@@ -668,7 +645,6 @@ LOT 1. CUPS del Lot 1 Baixa tensió de menys de 15 kW adjudic at a FACTOR ENERG�
 
 <!-- pàgina 21 -->
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 21 de 68 
 
@@ -697,11 +673,9 @@ Els preus del terme de potència, d’acord amb el que estableixen els plecs, s�
 
 <!-- pàgina 22 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 22 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 S’ha aprovat l’acord per 3 vots a favor (Jaume Cuní Soler, Teresa Agustí Blanch, Marc Ràfols Aparicio) 
@@ -732,11 +706,9 @@ D’acord amb els articles 29, 31, 32 i 40 del RD 424/2017, el control permanent
 
 <!-- pàgina 23 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 23 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 objectius que es vulguin aconseguir, les prioritats establertes per a cada exercici i els mitjans disponibles, i que s’hauran d’incloure en el PACF. 
@@ -757,11 +729,9 @@ Pel que fa les actuacions de control financer de les subvencions i ajudes conced
 
 <!-- pàgina 24 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 24 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 <mark>L’execució dels treballs de control financer inclosos en el present Pla, es realitzaran per l’òrgan interventor, de forma continua o amb posterioritat, d’acord amb el que preveuen el RD 424/2017 i les normes tècniques de control financer i auditoria pública dictades per la IGAE.</mark> 
@@ -788,11 +758,9 @@ D’acord amb l’article 29.2 del RD 424/2017, el control permanent s'exercirà
 
 <!-- pàgina 25 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 25 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 Aquestes actuacions es realitzaran amb caràcter posterior i mitjançant tècniques d’auditoria. 
@@ -819,11 +787,9 @@ Aquest Pla serà publicat en el Portal de transparència de l’entitat, en virt
 
 <!-- pàgina 26 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 26 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 ## **ANNEX I** 
@@ -856,11 +822,9 @@ Vist l’article 156 del Text refós de la Llei Municipal i de Règim Local de C
 
 <!-- pàgina 27 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 27 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 “Les sessions del ple de les corporacions locals són públiques. No obstant això, poden _ésser secrets el debat i la votació d’aquells assumptes que poden afectar el dret fonamental dels ciutadans a què es refereix l’article 18.1 de la Constitució, quan així s’acordi per majoria absoluta. No són públiques les sessions de les comissions de govern_ ”. 
@@ -889,7 +853,6 @@ S’ha aprovat l’acord per 3 vots a favor (Jaume Cuní Soler, Teresa Agustí B
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 28 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 **Assumpte:** Arrendament pis ajuntament Les Llosses (adjudicació directa) **Document signat per:** l’alcalde, la secretària- interventora 
@@ -925,11 +888,9 @@ El termini per a presentar ofertes va finalitzar, i en data 07 d’agost de 2024
 
 <!-- pàgina 29 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 29 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 Una vegada realitzada l’obertura dels sobres, l’única persona interessada esdevé la senyora ELISA PERRENOT, a la qual es formula requeriment per la presentació de la garantia definitiva per l’arrendament. 
@@ -960,11 +921,9 @@ Examinada la documentació que l'acompanya i de conformitat amb allò que s'ha f
 
 <!-- pàgina 30 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 30 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 **Vuitè.** Sotmetre a ratificació la present resolució en la propera sessió que se celebri. 
@@ -1003,11 +962,9 @@ S’ha aprovat l’acord per 3 vots a favor (Jaume Cuní Soler, Teresa Agustí B
 
 <!-- pàgina 31 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 31 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 ## **Títol:** 
@@ -1037,7 +994,6 @@ Amb la finalitat de donar compliment al requerit pels articles 213 i 220.4 del R
 
 <!-- pàgina 32 -->
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 32 de 68 
 
@@ -1054,7 +1010,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f3
 
 <!-- pàgina 33 -->
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 33 de 68 
 
@@ -1087,11 +1042,9 @@ Com a resultat dels treballs realitzats excepte pels resultats detallats a conti
 
 <!-- pàgina 34 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 34 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 A l’Annex 1 d’aquest informe s’inclou un detall dels resultats dels treballs realitzats i d’aquelles observacions i verificacions relacionades amb l’actuació realitzada que es considera que poden resultar d’interès per als destinataris d’aquest informe. 
@@ -1120,7 +1073,6 @@ L’objectiu de l’actuació de control és obtenir evidència d’auditoria su
 
 <!-- pàgina 35 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE RECURSOS HUMANS X2024000333 Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 SIGNATURES Origen: Administració 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 35 de 68 
 
@@ -1159,11 +1111,9 @@ d) S’ha tramès al MINHAP tota la informació prevista a l’article 16.6 de l
 
 <!-- pàgina 36 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 36 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 a) S’ha elaborat el càlcul del PMP de tots els trimestres de 2023 mitjançant l’aplicació informàtica de comptabilitat SICALWIN. 
@@ -1182,11 +1132,9 @@ c) S’ha tramès tota la informació relativa als PMP’s trimestrals del 2023 
 
 <!-- pàgina 37 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 37 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 ## **ANNEX B** 
@@ -1221,11 +1169,9 @@ L’Alcalde/President de l’Entitat, és el responsable de dissenyar, implantar
 
 <!-- pàgina 38 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 38 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 relatius a la fiabilitat de la informació financera, l'eficàcia i eficiència de les operacions, així com sobre el compliment de les disposicions legals i reglamentàries aplicables. 
@@ -1279,7 +1225,6 @@ Concepte no pressupostari/ compte PGCP: 5550 Descripció obligació pendent d'ap
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 40 de 68 
 
-EXPEDIENT X2024000333 
 
 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
@@ -1321,11 +1266,9 @@ S’ha revisat que la memòria del Compte general  si  concreta la informació i
 
 <!-- pàgina 42 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 42 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 **ANNEX C** 
@@ -1358,11 +1301,9 @@ L’Alcalde/President de l’Entitat, és el responsable de dissenyar, implantar
 
 <!-- pàgina 43 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 43 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 operacions, així com sobre el compliment de les disposicions legals i reglamentàries aplicables. 
@@ -1377,11 +1318,9 @@ En ser el resultat de l’informe favorable sense incidències significatives i 
 
 <!-- pàgina 44 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 44 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 ## **ANNEX 1. RESULTATS DEL TREBALL** 
@@ -1418,9 +1357,7 @@ L’objectiu principal del present informe se centra en verificar que el registr
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 45 de 68 
 
-EXPEDIENT X2024000333 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 sistema comptable SicalWin i el programa ARCF el que duu a terme de forma automàtica les següents accions: 
@@ -1457,9 +1394,7 @@ Per a la verificació dels punts esmentats s’ha comprovat que totes les factur
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 46 de 68 
 
-EXPEDIENT X2024000333 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 Es poden consultar les dades i taules generades pel programa ARCF per realitzar la mesura d’aquestes proves en l’Annex de dades Estadístiques que s’adjunta a continuació d’aquest informe. En concret per a aquest punt s’aporten les següents taules: 
@@ -1504,7 +1439,6 @@ Essent el resultat de les proves realitzades **favorable** .
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 47 de 68 
 
-EXPEDIENT X2024000333 
 
 ÒRGAN RECURSOS HUMANS SIGNATURES 
 
@@ -1543,11 +1477,9 @@ Es poden consultar les dades i taules generades pel programa ARCF per realitzar 
 
 <!-- pàgina 48 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 48 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 continuació d’aquest informe. En concret per aquest punt s’aporten les següents taules: 
@@ -1588,9 +1520,7 @@ En relació al que disposa l’article 10 de la Llei 25/2013, es comprova que s�
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 49 de 68 
 
-EXPEDIENT X2024000333 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 hagin transcorregut més de 20 dies des del seu registre en el RCF i no s’hagin conformat per l’òrgan gestor competent. 
@@ -1621,11 +1551,9 @@ Aytos Soluciones Informáticas SLU , empresa desenvolupadora del software SicalW
 
 <!-- pàgina 50 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 50 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 referència al tractament de dades personals i a la lliure circulació d’aquestes dades, en endavant RGPD, així com a la Llei Orgànica 3/2018, de 5 de desembre, de Protecció de Dades Personals i garantia dels drets digitals, en endavant (LOPD-GDD), havent desenvolupat accions de revisió i auditoria. Després d’aquesta revisió s’ha dictaminat que Aytos Soluciones Informáticas ha desenvolupat un projecte de compliment legal respecte a la normativa, comptant amb les MESURES DE SEGURETAT ORGANITZATIVES I TÈCNIQUES derivades del corresponent anàlisi del risc, podent destacar l’existència d’un sistema de gestió de seguretat de la informac ió alineat amb el tractament de les dades personals. 
@@ -1652,11 +1580,9 @@ Sistema d’Informació desenvolupat per AYTOS SOLUCIONES INFORMÁTICAS S.L.U., 
 
 <!-- pàgina 51 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 51 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 L’esmentada certificació pot consultar-se a https://www.ccn.cni.es/index.php/es/esquema-nacional-de-seguridadens/empresas-certificadas 
@@ -1746,7 +1672,6 @@ DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE RECURSOS HUMANS X2024000333 Codi Segur de Ver
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 56 de 68 
 
-EXPEDIENT X2024000333 
 
 RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
@@ -1796,7 +1721,6 @@ En aquesta entitat solament s’ha definit un òrgan gestor per a les factures a
 
 <!-- pàgina 57 -->
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 57 de 68 
 
@@ -1834,7 +1758,6 @@ No consten factures retingudes en PGEF-e.
 
 <!-- pàgina 58 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE RECURSOS HUMANS X2024000333 Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 SIGNATURES Origen: Administració 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 58 de 68 
 
@@ -1848,7 +1771,6 @@ DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE RECURSOS HUMANS X2024000333 Codi Segur de Ver
 
 <!-- pàgina 59 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE RECURSOS HUMANS X2024000333 Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 SIGNATURES Origen: Administració 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 59 de 68 
 
@@ -1879,7 +1801,6 @@ DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE RECURSOS HUMANS X2024000333 Codi Segur de Ver
 
 <!-- pàgina 61 -->
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 61 de 68 
 
@@ -1934,11 +1855,9 @@ X2024000333
 
 <!-- pàgina 62 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 62 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 FACTURA QUE PROVE DE RESPONSABILIT AT 1 0,21 PATRIMONIAL. SEGONS AJUNTAMENT S'HA D'IMPUTAR AL TERCER AFECTAT AUT. <error>FRA-C2023000378- Atención, ya existe una 1 0,21 factura con el mismo número y del mismo tercero (3462)</error> AUT. <error>1838-23IBAN: 1 0,21 ES2621008105732300107011 . El valor introducido no está dado de alta en la Base de Datos (11791)</error><error>1838-23Atención, ya existe una factura con el mismo número y del mismo tercero (3462)</error> AUT. <error>APSB000202300003802IBAN: 1 0,21 ES6701820089820010232933 . El valor introducido no está dado de alta en la Base de Datos (11791)</error> Núm. de factures rebutjada 19 3,97 
@@ -1966,11 +1885,9 @@ No s’han pogut verificar les dades d’aquesta taula, de caràcter merament in
 
 <!-- pàgina 63 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 63 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 - 3.2.3. **Tabla 15. Anàlisi de les seqüències d’estats interns de les factures.** 
@@ -2003,11 +1920,9 @@ Els cost d’aquestes classes és de 19 € al mes per alumne/a, els qual, de fo
 
 <!-- pàgina 64 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 64 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 En aquest sentit, i amb la voluntat de garantir l’accés de tots els estudiants del municipi a uns coneixements musicals bàsics i per tal de contribuir a la continuïtat en el seguiment de llur formació musical, l’Ajuntament de les Llosses està interessat a finançar els cursos d’iniciació a la música, adreçats a l’alumnat de I4 i I5 del nostre municipi que opti per fer ús d’aquest serveis durant el curs 2024 2025, i si s’escau, pels posteriors que pugui prorrogar-se el contracte del serveis per a la gestió de l’Escola Comarcal de Música del Ripollès. 
@@ -2026,9 +1941,7 @@ TERCER.- Delegar al Consell Comarcal del Ripollès la facultat de donar publicit
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 65 de 68 
 
-EXPEDIENT X2024000333 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 ## **ANNEX I** 
@@ -2057,11 +1970,9 @@ A tal efecte, l’Ajuntament de Les Llosses preveu fer una aportació trimestral
 
 <!-- pàgina 66 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 66 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 nombre d'alumnes usuaris del servei, durant el curs 2024-2025, i si escau, per als cursos 2025-2026, 2026-2027 i 2027-2028. 
@@ -2096,9 +2007,7 @@ El pagament s'efectuarà, com a màxim, durant els 2 mesos següents a les corre
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 67 de 68 
 
-EXPEDIENT X2024000333 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 ## **Tercer.- Vigència** 
@@ -2137,11 +2046,9 @@ Davant meu,
 
 <!-- pàgina 68 -->
 
-EXPEDIENT X2024000333 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: e4995c47-867d-43b9-8b93-ed3cc338f326 Origen: Administració Identificador document original: ES_L01170963_2025_29656014 Data d'impressió: 12/02/2025 09:41:55 Pàgina 68 de 68 
 
-ÒRGAN EXPEDIENT RECURSOS HUMANS X2024000333 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 31/01/2025 09:37 
 
 
 Amadeu Rosell i Martí Marta Arxé i Llagostera President Secretària accidental Per l’Ajuntament de Les Llosses Davant meu, Jaume Cuní i Soler Lluis Valero Cano Alcalde Secretari/ària 

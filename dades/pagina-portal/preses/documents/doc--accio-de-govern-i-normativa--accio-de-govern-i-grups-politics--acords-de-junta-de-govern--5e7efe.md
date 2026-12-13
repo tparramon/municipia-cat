@@ -50,7 +50,6 @@ Comprovat que el quòrum dels assistents compleix allò que estableix l’articl
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 8. Proposta d'aprovació d'una liquidació de la taxa administrativa de l'informe d'assitència tècnica, per la renovació del registre europeu EMAS, de l'empresa SACOPA SAU. 
 
@@ -84,7 +83,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 1
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 ## **DESENVOLUPAMENT DE LA SESSIÓ:** 
 
@@ -126,7 +124,6 @@ Ateses les determinacions dels articles 184.1 i 185 del Reial decret legislatiu 
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 desenvolupa el Capítol primer del Títol sisè de la Llei estatal 39/1988, de 28 de desembre, reguladora de les Hisendes locals, en matèria de pressupostos. 
 
@@ -156,7 +153,6 @@ Atès que, d’acord amb l’article 21.1.q) de la Llei 7/1985, de 2 d’abril, 
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -190,7 +186,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 construir-se un **gual** per a l’entrada i sortida de vehicles, s’haurà de sol·licitar l’oportuna llicència. 
 
@@ -222,7 +217,6 @@ Vist que, la documentació que integra l'expedient s'infereix que l'actuació pr
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 de desembre de 2002 (i Text refós aprovat pel Ple municipal en data 29 d’abril de 2003 i aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004. 
 
@@ -254,7 +248,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 **4** - Les obres hauran de concloure’s abans que s’esgoti el **termini de vigència** de la llicència que s’assenyalarà en concedir-se. Aquestes obres comprenen els interiors i a més les corresponents a les façanes. No es permetrà que les obres restin sense acabar, almenys en la seva part exterior. Si així esdevingués, l’autoritat Municipal adoptarà les disposicions que calguin per posar-hi remei, i podrà ordenar que se’n executin les indispensables per personal al servei de l’ajuntament, amb càrrec a l’interessat. 
 
@@ -288,7 +281,6 @@ _Setè.-_ Liquidar l’import de **52,70 euros** en concepte de: _“taxa per la
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 Vista la instància presentada, en data 12 de gener de 2016 (RE núm. 54/2016), per  la Sra. M.A.C.LL., on comunicava l’obra menor per tancar un portal exterior deixant una obertura per una finestra, ubicada al C. Sant Sebastià s/n (C. Puigsacalm, 7), amb referència cadastral Urbana 5562204DG5656S 0001 FZ. 
 
@@ -316,7 +308,6 @@ Quart.- Comunicar a l’interessat que el termini per iniciar les obres serà de
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 sis mesos a partir de l’inici de l’obra. 
 
@@ -348,7 +339,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 **14** - En lloc visible de l’obra, haurà de figurar el **cartell** que es lliura amb la corresponent llicència. La infracció d’aquesta condició donarà lloc als perjudicis legals que causi. **15** - Una vegada acabada l’obra l’interessat en el termini legal, haurà d’efectuar la corresponent **declaració d’alta** o variació de les condicions físiques de la finca, a efectes de la seva tributació en al **contribució** per riquesa urbana. 
 
@@ -376,7 +366,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 _Primer.-_ Donar-se per assabentat de la comunicació presentada en data 17 de desembre de 2016 (RE núm. 1219/2016), pel Sr. J.P.A., de l’obra menor per la pavimentació de l’entrada a casa per protecció d’aigües pluvials, ubicada a la Ctra. de la Pinya, 13, d’acord amb les determinacions establertes en l’informe favorable emès, en data 11 de febrer de 2016, per l’arquitecte tècnic, Sr. E.O.A. 
 
@@ -410,7 +399,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 plujanes. El sistema de residuals haurà de contenir el corresponent **sifó inodor** . **8** - Es prohibeix practicar als **soterranis** qualsevol obra que afecti la via pública o terrenys de seu domini. 
 
@@ -442,7 +430,6 @@ Vist que aquesta activitat disposa de llicència municipal d’obertura d’un t
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 D’acord amb l’expedient tramitat al respecte Núm. Exp: 06/06. 
 
@@ -470,7 +457,6 @@ _De conformitat amb la Llei 16/2015, del 21 de juliol, de simplificació de l’
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 _administrativa de l’Administració de la Generalitat i dels governs locals de Catalunya i d’impuls de l’activitat econòmica, així com els articles 21.1.q) de la LBRL i 53.1.r) del Decret Legislatiu 2/2003, de 28 d’abril pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya._ 
 
@@ -500,7 +486,6 @@ Vist que, en data 28 de novembre de 1996, el Sr. M.M.J. va sol·licitar el canvi
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 Vist que, en data 3 de desembre de 1996, per Comissió de govern es va autoritzar el canvi de nom de la titularitat del cafè-bar de M.M.J.  a Bar Bosc de Tosca, CB. 
 
@@ -530,7 +515,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 _Primer_ .- Aprovar el padró fiscal i la llista cobratòria de l'impost de vehicles de tracció mecànica (IVTM), corresponent a l'exercici 2016 quin import ascendeix a 162.892,95 euros. 
 
@@ -558,7 +542,6 @@ _Tercer.-_ Notificar als interessats amb indicació dels recursos que poden
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 interposar i els terminis per al seu pagament. 
 
@@ -600,7 +583,6 @@ Vist que es sol·licita l’exempció per tenir un grau de discapacitat declarat
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 Atès que l’article 93.1.e) del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les Hisendes Locals (TRLHL) determina que: 
 
@@ -635,7 +617,6 @@ _“Podran ser considerats vehicles històrics a l'efecte d'aquest Reglament:_
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 _1 . Els que tinguin una antiguitat mínima de vint-i-cinc anys, contats a partir de la data de la seva fabricació. Si aquesta no es conegués, es prendrà com a tal la de la seva primera matriculació o, en defecte d'això, la data que el corresponent tipus o variant es va deixar de fabricar._ 
 
@@ -663,7 +644,6 @@ _Segon.-_ Comunicar aquest acord a la Intervenció municipal als efectes de la s
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 _Tercer.-_ Notificar els presents acords al interessat. 
 
@@ -697,7 +677,6 @@ Vist que en el habitatge situat al C. Sant Sebastià, 12, només hi consten empa
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 Atès que l’article 8.a) de l’Ordenança núm. 14, reguladora de la _“Taxa per a la recollida, tractament i eliminació de residus”,_ segons el qual: 
 
@@ -737,7 +716,6 @@ _Segon.-_ Comunicar aquest acord a la Intervenció municipal als efectes de la s
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 _Tercer.-_ Notificar els presents acords al interessat. 
 
@@ -775,7 +753,6 @@ Atès que l’article 8.a) de l’Ordenança núm. 14, reguladora de la _“Taxa
 
 <!-- pàgina 24 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 _a) Habitatges de jubilats/des: S’estableix una bonificació del 30%. En aquest cas caldrà que la persona o persones empadronades al domicili tinguin, en el moment de meritament de la taxa (1 de gener de l’any natural), més de 60 anys i no hi consti empadronat/da cap més altra persona de menys de 60 anys. La bonificació serà sol·licitada per l’interessat/da._ 
 
@@ -813,7 +790,6 @@ _Segon.-_ Comunicar aquest acord a la Intervenció municipal als efectes de la s
 
 <!-- pàgina 25 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 _Tercer.-_ Notificar els presents acords al interessat i a l’Agència de l’Habitatge de Catalunya, per tal de que repercuteixi aquesta bonificació a l’interessat. 
 
@@ -845,7 +821,6 @@ Vist l’article 42 de l’ordenança fiscal general núm. 1 reguladora de la ge
 
 <!-- pàgina 26 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 a) Nom i cognoms, raó social o denominació, número d'identificació fiscal i domicili del sol·licitant. b) Deute tributari l'ajornament o fraccionament del qual es demana, indicant-ne l'import, el concepte, la data d'inici del termini d'ingrés voluntari o la referència comptable. 
 
@@ -881,7 +856,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 27 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 _Primer.-_ Estimar la sol·licitud presentada pel senyor V.M.T., i alhora, compensar el deute inicial per un import de **600,00€** (entre el deute pendent i la fiança depositada), quedant un import pendent de **5.349,14€.** 
 
@@ -923,7 +897,6 @@ _Tercer.-_ Fer avinent al sol·licitant que, en la data de venciment dels import
 
 <!-- pàgina 28 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 Oficina de La Caixa (Les Preses): ES47 2100.8184.00.2300022161 Oficina del Banc Popular (Les Preses): ES88 0075.0681.80.0660000271 Oficina del Banc de Sabadell: ES24 0081.7025.59.0001066908 
 
@@ -955,7 +928,6 @@ Vist que, en data 17 d’abril de 2008, mitjançant acord de la Junta de Govern 
 
 <!-- pàgina 29 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 aquest Ajuntament va aprovar adherir-se al conveni marc de col·laboració del Consell Comarcal de la Garrotxa que té per objecte establir les bases i condicions mitjançant les quals, aquest ajuntament, encomana al Consell Comarcal la gestió de la compra agregada de diversos subministraments i serveis de comú utilització. 
 
@@ -987,7 +959,6 @@ _“_ **_ADHESIÓ OPCIONAL A LA TARIFA SIMPLIFICADA_**
 
 <!-- pàgina 30 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 _Document d’adhesió opcional de la corporació local a la TARIFA SIMPLIFICADA creada a l’empara del que disposa el conveni subscrit entre la l’Associació Catalana de Municipis (ACM), la Federació de Municipis de Catalunya (FMC) i la Societat General d’Autors i Editors (SGAE) els anys 2001 i 2002._ 
 
@@ -1018,7 +989,6 @@ _L’Ajuntament desitja adherir-se a la TARIFA SIMPLIFICADA i opta per la següe
 
 <!-- pàgina 31 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 _programades s’ha de facilitar en un termini no superior a 30 dies a partir de la seva celebració._ 
 
@@ -1052,7 +1022,6 @@ Alhora podrà **<u>abonar l’import de 5,40 euros corresponent a l’expedició
 
 <!-- pàgina 32 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 l’Ajuntament de les Preses, o en qualsevol dels comptes bancaris titularitat de l’Ajuntament següents: 
 
@@ -1088,7 +1057,6 @@ Considerant que l’òrgan competent per a acordar les autoritzacions és l’al
 
 <!-- pàgina 33 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 decret de delegació a la Junta de Govern local de data 22 de juny de 2015. 
 
@@ -1122,7 +1090,6 @@ _Desè._ - Notificar aquest acord a la persona interessada.
 
 <!-- pàgina 34 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 ### **19. Proposta d'aprovació d'una concessió temporal de la utilització privativa de la Casa de Colònies de les Preses a favor de l'empresa RURAMBIT mentre no surti la licitació** 
 
@@ -1150,7 +1117,6 @@ Considerant el que preveu la disposició addicional segona del Reial Decret legi
 
 <!-- pàgina 35 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -1184,7 +1150,6 @@ Categoria: Secretaria-Interventora
 
 <!-- pàgina 36 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 Grup: A1 Règim: Funcionaria administració local habilitació caràcter nacional 
 
@@ -1224,7 +1189,6 @@ I d’altra part, el Sr Pere Vila Frigola, Alcalde-President de l’Ajuntament d
 
 <!-- pàgina 37 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 `–` 1.4 Camí de Canaderes, terme municipal de Les Preses, amb un pressupost d'execució per contracte de 17.018,46€. 
 
@@ -1256,7 +1220,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 38 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/2, de data 17/02/2016 19:00:00_ 
 
 _Primer_ .- Aprovar el referit “Conveni de col·laboració entre el Consell Comarcal de la Garrotxa i l'Ajuntament de les Preses pel finançament i l'execució del projecte _Pla de Camins 2015_ ”. 
 

@@ -61,7 +61,6 @@ A aquests efectes, s’admetran els certificats emesos, o validats, per l’Agè
 
 <!-- pàgina 2 -->
 
-Dimarts, 28 de desembre de 2010 
 
 
 5. Als interessats que no compleixin el que disposa l’apartat anterior, se’ls podrà declarar decaiguts en el seu dret al tràmit corresponent continuant amb el procediment; d’altra banda s’admetrà l’actuació de l’interessat i produirà els seus efectes legals, si es produeix abans o dins del dia que es notifiqui la resolució en la que es tingui per transcorregut el termini. 
@@ -107,7 +106,6 @@ La consulta es podrà realitzar així mateix de forma presencial en les oficines
 
 <!-- pàgina 3 -->
 
-Dimarts, 28 de desembre de 2010 
 
 
 2. Per a notificar altres liquidacions diferents a les previstes a l’apartat 1) s'expedirà un document de notificació que contindrà els requisits normatius. 
@@ -143,7 +141,6 @@ A la notificació de la denúncia per infraccions diferents a la d’estacioname
 
 <!-- pàgina 4 -->
 
-Dimarts, 28 de desembre de 2010 
 
 
 En els articles següents, es detalla, per a major claredat, el procediment de notificació postal i notificació telemàtica pels que es practicaran les notificacions de denuncies per infraccions de trànsit, quan no s’hagin pogut lliurar en l’acte de la infracció. 
@@ -289,7 +286,6 @@ Son societats dominades les que es trobin en relació amb la dominant en algun d
 
 <!-- pàgina 7 -->
 
-Dimarts, 28 de desembre de 2010 
 
 
 - H) Els subjectes passius als que els sigui d'aplicació l'exempció en virtut de tractats o convenis internacionals. 
@@ -333,7 +329,6 @@ També, i en el cas de baixa per cessament en l'exercici de l'activitat, les quo
 
 <!-- pàgina 8 -->
 
-Dimarts, 28 de desembre de 2010 
 
 
 qual tingui lloc l’operació no procedirà cap devolució o ingrés, derivats del prorrateig de les quotes pels trimestres durant els quals aquestes entitats hagin fet efectivament l’activitat). 
@@ -379,7 +374,6 @@ Pel que fa al text de l’Ordenança General de Gestió, Inspecció i Recaptaci�
 
 <!-- pàgina 9 -->
 
-Dimarts, 28 de desembre de 2010 
 
 
 l’Ajuntament-, es fa pública l’adhesió d’aquest Ajuntament al text/model aprovat per la Diputació de Barcelona i publicat al Butlletí Oficial de la Província de data 29 de setembre de 2010. 

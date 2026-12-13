@@ -71,11 +71,9 @@ Administració Local
 
 <!-- pàgina 2 -->
 
-Número 244 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 21 de desembre de 2021 
 
 
 b) Posseir la capacitat funcional per a l’acompliment de les tasques. 
@@ -110,17 +108,14 @@ Aquest coneixement s’acreditarà mitjançant la presentació d’un dels docum
 
 - Certificat d’aptitud en espanyol per a estrangers expedit per les escoles oficials d’idiomes. 
 
-Administració Local 
 
 67
 
 <!-- pàgina 3 -->
 
-Número 244 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 21 de desembre de 2021 
 
 
 En cas contrari, aquest coneixement s’acreditarà mitjançant la superació de la corresponent prova, que en cas de no superar-se, també tindrà caràcter eliminatori. 
@@ -153,17 +148,14 @@ També es presentaran amb la sol·licitud, sense que sigui un requisit de presen
 
 ● Certificació de formació amb especificació de l’entitat organitzadora, denominació del cursi durada del curs en hores o en crèdits. 
 
-Administració Local 
 
 68
 
 <!-- pàgina 4 -->
 
-Número 244 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 21 de desembre de 2021 
 
 
 Tota la documentació que es presenti en llengua estrangera haurà d’anar acompanyada de la corresponent traducció jurada. 
@@ -188,17 +180,14 @@ D’acord amb allò que s’ha fixat en l’article 60 del text refós de la Lle
 
 El personal d’elecció o de designació política, els funcionaris interins i el personal eventual no podran formar part dels òrgans de selecció. 
 
-Administració Local 
 
 69
 
 <!-- pàgina 5 -->
 
-Número 244 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 21 de desembre de 2021 
 
 
 La pertinença als òrgans de selecció serà sempre a títol individual, no podent ostentar-se aquesta en representació o per compte de ningú. 
@@ -243,17 +232,14 @@ Els candidats hauran d’acudir proveïts del NIF o, en defecte d’això, passa
 
 En cap cas podran accedit a la seu de la convocatòria les persones que estiguin diagnosticades d’infecció activa per coronavirus SARS-CoV-2 o estiguin en període de quarantena. 
 
-Administració Local 
 
 70
 
 <!-- pàgina 6 -->
 
-Número 244 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 21 de desembre de 2021 
 
 
 Només hi haurà una convocatòria per a cada exercici. Les persones que no compareguin a la crida del tribunal qualificador per al desenvolupament dels exercicis o proves a realitzar al lloc, data i hora que s’assenyali, hauran de ser exclosos, excepte els casos degudament justificats i discrecionalment apreciats pel tribunal qualificador i sempre que no es perjudiqui la igualtat entre les persones aspirants. 
@@ -291,17 +277,14 @@ Fase concurs:
 |perfeccionament|formació o perfeccionament relacionats amb el lloc de|
 
 
-Administració Local 
 
 71
 
 <!-- pàgina 7 -->
 
-Número 244 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 21 de desembre de 2021 
 
 
 ||treball amb un mínim de 4 hores lectives)|
@@ -339,17 +322,14 @@ Les presents bases i convocatòria podran ser impugnades de conformitat amb all�
 
 Contra la convocatòria i les seves bases, que esgoten la via administrativa, es podrà interposar pels interessats recurs de reposició en el termini d’un mes davant l’Alcaldia, previ al contenciós-administratiu en 
 
-Administració Local 
 
 72
 
 <!-- pàgina 8 -->
 
-Número 244 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 21 de desembre de 2021 
 
 
 el termini de dos mesos davant el Jutjat del Contenciós-Administratiu de Lleida o, a la seva elecció, el que correspongui al seu domicili,, a partir de l’endemà al de publicació del seu anunci en Butlletí Oficial de la Província (article 46 de la Llei 29/1998, de 13 de juliol, Reguladora de la Jurisdicció Contenciós-Administrativa). 
@@ -382,17 +362,14 @@ Sol·licitud de l’interessat
 |Exposa||||
 
 
-Administració Local 
 
 73
 
 <!-- pàgina 9 -->
 
-Número 244 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 21 de desembre de 2021 
 
 
 Que, vista la convocatòria anunciada en el Butlletí Oficial de la Província, de data __________, en relació amb la convocatòria per a la provisió d’una plaça de ____________, (estabilització d’ocupació temporal) conforme a les bases publicades en el [Butlletí Oficial de la Província/calmi electrònica de l’ajuntament/tauler d’anuncis] número _____, de data _________ [abans de 31 de desembre de 2022]. [En el seu cas] Que, en tenir una discapacitat, precís d’adaptació per realitzar les proves selectives. Adaptacions de mitjans i temps necessaris: 
@@ -428,17 +405,14 @@ Per tot això, sol·licito que, de conformitat amb el que es disposa en l’arti
 |Drets|Té dret a accedir, rectificar i suprimir les dades, així com qualssevol|
 
 
-Administració Local 
 
 74
 
 <!-- pàgina 10 -->
 
-Número 244 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 21 de desembre de 2021 
 
 
 altres drets que els corresponguin, tal com s’explica en la informació addicional Pot consultar la informació addicional i detallada sobre protecció de Informació Addicional dades en la següent url www.________________ 
@@ -468,17 +442,14 @@ Acreditació dels requisits exigits en la convocatòria per la persona seleccion
 
 <mark>Dades del sol·licitant</mark> Nom i Cognoms NIF Grup/Subgrup Escala Subescala Denominació del Lloc de treball Discapacitat Si Grau: No <mark>Dades a l’efecte de notificacions</mark> Mitjà de Notificació Notificació electrònica Notificació postal Direcció 
 
-Administració Local 
 
 75
 
 <!-- pàgina 11 -->
 
-Número 244 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 21 de desembre de 2021 
 
 
 |Codi Postal|Municipi||Província|
@@ -532,17 +503,14 @@ Referència legislativa: art. 61.5 del text refós de la Llei de l’Estatut Bà
 | Aquesta dada o el doc<br>consultar-se o recaptar-<br>l’Administració.|ument haurà de<br>se per|Òrgan a<br>en el qu<br>present|dministratiu<br>al es va<br>ar|Data de<br>lliurament|CSV|
 
 
-Administració Local 
 
 76
 
 <!-- pàgina 12 -->
 
-Número 244 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 21 de desembre de 2021 
 
 
 <mark> Aquesta dada o el document s’aporta amb la sol·licitud</mark> 
@@ -580,17 +548,14 @@ Nom de la dada o documentació: <mark>Motivació:</mark> Nom de la dada o docume
 |Informació Addicional|Pot consultar la informació addicional i detallada sobre protecció de|
 
 
-Administració Local 
 
 77
 
 <!-- pàgina 13 -->
 
-Número 244 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 21 de desembre de 2021 
 
 
 dades en la següent url www.comapedra.cat <mark>Data i signatura</mark> Declaro sota la meva responsabilitat que les dades facilitades són certes. A ___________________________, a __________ de __________ de 20__. El sol·licitant o el seu representant legal, Signat: _________________ [Il·lm.] Sr. Alcalde-President de l’Ajuntament de la Coma i la Pedra. 
@@ -633,17 +598,14 @@ ANNEX III Temari
 
 9. Aspectes bàsics de la protecció de dades personals: conceptes, principis i drets dels interessats. 
 
-Administració Local 
 
 78
 
 <!-- pàgina 14 -->
 
-Número 244 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 21 de desembre de 2021 
 
 
 10. La funció pública local: selecció i provisió de llocs. Adquisició i pèrdua de la condició de funcionari. 
@@ -680,17 +642,14 @@ Els successius anuncis d’aquesta convocatòria, quan procedeixin de conformita
 
 Contra les presents bases, que posen fi a la via administrativa, es pot interposar alternativament o recurs de reposició potestatiu, en el termini d’un mes a comptar des de l’endemà a la publicació del present anuncio, davant l’Alcaldia d’aquest Ajuntament de la Coma i la Pedra, de conformitat amb els articles 123 i 124 de la Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú de les Administracions públiques, o recurs contenciós administratiu, davant el Jutjat del Contenciós-Administratiu de Lleida o, a la seva elecció, el que correspongui al seu domicili, en el termini de dos mesos a comptar des de l’endemà a la publicació del present anuncio, de conformitat amb l’article 46 de la Llei 29/1998, de 13 de juliol, de la Jurisdicció Contenciós-Administrativa. Si s’optés per interposar el recurs de reposició potestatiu, no podrà interposar recurs contenciós administratiu fins que aquell sigui resolt expressament o s’hagi produït la seva 
 
-Administració Local 
 
 79
 
 <!-- pàgina 15 -->
 
-Número 244 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 21 de desembre de 2021 
 
 
 desestimació per silenci. Tot això sense perjudici de què pugui exercitar qualsevol altre recurs que estimi pertinent. 
@@ -699,6 +658,5 @@ La Coma i la Pedra, 16 de desembre de 2021 L’alcalde, Ramon Costa i Guinó
 
 Digitally signed by e- BOP Date: 2021.12.20 11:59:10 CET Reason: Location: es_ca 
 
-Administració Local 
 
 80

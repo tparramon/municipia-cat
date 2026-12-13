@@ -48,7 +48,6 @@ Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és a
 
 <!-- pàgina 2 -->
 
-JGL231220 
 
 # **2.- ASSUMPTES DE TRÀMIT.** 
 
@@ -77,7 +76,6 @@ Diputació de Barcelona comunica la concessió d’un recurs tècnic per a la re
 
 <!-- pàgina 3 -->
 
-JGL231220 
 
 - Aprovar la relació comptable de factures F/2020/79 comprensiva de 12 fulls, per un import de 72.443,56€ en els termes que consten a l’informe d’intervenció. (Exp. 2955/20). 
 
@@ -103,7 +101,6 @@ JGL231220
 
 <!-- pàgina 4 -->
 
-JGL231220 
 
 **- Exp. 2016/19.-** Aprovar, de conformitat amb l’informe emès pels Serveis Tècnics Municipals, la devolució sol·licitada pel Sr. XXX, dels avals constituïts en el seu dia, per respondre les obres de construcció d’un habitatge unifamiliar al carrer Lleida, XX (Exp. 525/18). 
 
@@ -127,7 +124,6 @@ Atès que la proposta de compensació de pagaments i  ingressos amb BROFAR Conce
 
 <!-- pàgina 5 -->
 
-JGL231220 
 
 Atès que les referides mercantils van presentar escrit manifestant la conformitat amb la proposta de compensació en els termes indicats en el mateix, s’acorda: 
 
@@ -155,7 +151,6 @@ Atès que s’ha portat a terme el referit procés selectiu amb el resultat que 
 
 <!-- pàgina 6 -->
 
-JGL231220 
 
 I no havent més assumptes a tractar, s’aixeca la sessió essent la una del migdia   i s’estén la present acta que jo, el Secretari , certifico. 
 

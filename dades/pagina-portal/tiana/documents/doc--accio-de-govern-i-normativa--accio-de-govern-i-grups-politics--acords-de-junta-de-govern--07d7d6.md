@@ -50,7 +50,6 @@ JGL140721
 
 <!-- pàgina 2 -->
 
-JGL140721 
 
 **<mark>---------------------</mark>** 
 
@@ -77,7 +76,6 @@ Autoritzar i disposar una despesa de 1.815 euros a càrrec de l'aplicació press
 
 <!-- pàgina 3 -->
 
-JGL140721 
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària _2310-48011 “Ajuts Socials Habitatge”,_ una despesa de **181,21** euros per l'ajut de subministrament de llum. (Exp. 1758/21) 
 
@@ -103,7 +101,6 @@ Caldrà presentar projecte executiu visat.
 
 <!-- pàgina 4 -->
 
-JGL140721 
 
 Caldrà presentar assumeix de direcció d'aparellador visat. 
 
@@ -127,7 +124,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 5 -->
 
-JGL140721 
 
 cuina i el desplaçament de la vidriera de la sala, segons documentació presentada. 
 
@@ -155,7 +151,6 @@ Condicions de la llicència:
 
 <!-- pàgina 6 -->
 
-JGL140721 
 
 Caldrà aportar per tal de garantir la reposició d’elements urbanístics malmesos en el decurs de l’obra una fiança o aval per un import de 2.800 euros. 
 
@@ -179,7 +174,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 7 -->
 
-JGL140721 
 
 - 19,90 euros per l'import de la taxa per l'expedició de llicències d'obres (tarifa mínima). 
 
@@ -201,7 +195,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 8 -->
 
-JGL140721 
 
 - 11.192 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). 
 
@@ -227,7 +220,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 9 -->
 
-JGL140721 
 
 Aprovar, a petició de la Regidoria de Benestar Social, el conveni de col·laboració amb Creu Roja relatiu als  Kits de Suport Social per a col·lectius vulnerables corresponents a l'any 2021. 
 
@@ -253,7 +245,6 @@ Per això s’acorda:
 
 <!-- pàgina 10 -->
 
-JGL140721 
 
 - Autoritzar la creació d’una aula mixta a l’Escola Bressol Municipal El més petit de tots, formada per nens i nenes del desembre de 2020 i gener de 2021 , i que permetrà cobrir les 6 vacants del grup de mitjans amb infants del grup de lactants  que estan en llista d’espera. 
 
@@ -275,7 +266,6 @@ JGL140721
 
 <!-- pàgina 11 -->
 
-JGL140721 
 
 signar quants documents siguin necessaris per a l’efectiu compliment dels anteriors acords. 
 

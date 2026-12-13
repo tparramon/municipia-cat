@@ -111,7 +111,6 @@ L’objecte d’aquest PEM és identificar les construccions susceptibles de rec
 
 **Ajuntament de Gavet de la Conca** 
 
-C/Únic, 20, GAVET DE LA CONCA. 25639 (Lleida). Tel. 973650217. Fax:
 
 <!-- pàgina 3 -->
 
@@ -144,7 +143,6 @@ Tal com estableix l’ article 46 del Reial decret 2011/1983 de 28 de juliol. El
 
 **Ajuntament de Gavet de la Conca** 
 
-C/Únic, 20, GAVET DE LA CONCA. 25639 (Lleida). Tel. 973650217. Fax:
 
 <!-- pàgina 4 -->
 
@@ -208,7 +206,6 @@ De conformitat amb l’ article 22.2 ñ) de la Llei 7/1985 reguladora de les bas
 
 **Ajuntament de Gavet de la Conca** 
 
-C/Únic, 20, GAVET DE LA CONCA. 25639 (Lleida). Tel. 973650217. Fax:
 
 <!-- pàgina 6 -->
 
@@ -244,7 +241,6 @@ Tipus de contracte: obra
 
 **Ajuntament de Gavet de la Conca** 
 
-C/Únic, 20, GAVET DE LA CONCA. 25639 (Lleida). Tel. 973650217. Fax:
 
 <!-- pàgina 7 -->
 
@@ -283,7 +279,6 @@ El Ple per unanimitat dels seus cinc membres presentes, ACORDA:
 
 **Ajuntament de Gavet de la Conca** 
 
-C/Únic, 20, GAVET DE LA CONCA. 25639 (Lleida). Tel. 973650217. Fax:
 
 <!-- pàgina 8 -->
 
@@ -324,7 +319,6 @@ El Ple de l’ Ajuntament, per unanimitat dels seus cinc membres presents, ACORD
 
 **Ajuntament de Gavet de la Conca** 
 
-C/Únic, 20, GAVET DE LA CONCA. 25639 (Lleida). Tel. 973650217. Fax:
 
 <!-- pàgina 9 -->
 
@@ -353,7 +347,6 @@ C/Únic, 20, GAVET DE LA CONCA. 25639 (Lleida). Tel. 973650217. Fax:
 
 **Ajuntament de Gavet de la Conca** 
 
-C/Únic, 20, GAVET DE LA CONCA. 25639 (Lleida). Tel. 973650217. Fax:
 
 <!-- pàgina 10 -->
 
@@ -376,4 +369,3 @@ L’alcalde respon que el contractista li va comentar que quan va realitzar les 
 
 **Ajuntament de Gavet de la Conca** 
 
-C/Únic, 20, GAVET DE LA CONCA. 25639 (Lleida). Tel. 973650217. Fax:

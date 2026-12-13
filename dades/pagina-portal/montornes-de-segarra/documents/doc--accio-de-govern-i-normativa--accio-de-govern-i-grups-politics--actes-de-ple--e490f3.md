@@ -75,7 +75,6 @@ SOLER ENERGY SERVICE pels lots 4.1, 4.2.1, 4.2.2, 4.2.3 i 4.2.4.
 
 2. Que en data 27 de maig de 2019 es va procedir a la formalització dels pertinents contractes administratius de l'Acord marc, amb les empreses ESITEC ENERGIA SL, GESTIÓ D’ENGINYERIA i ARQUITECTURA SL, SONIGEO SERVICIOS ENERGÉTICOS SL, INGENIEROS EMETRES SLP, CITLED SLU, ENRIC MORAN, LA VOLA 1981 SA, MIATEC INNOVA SL, NOVATILU SL, ELECTRICITAT BOQUET SL, UTE ETRABONAL-ETRALUX SAU, CITELUM IBERICA SA, CM SALVI SL, SACOPA SAU, PROVEIMENTS D’AIGUA SA, MUNTATGES LLEIDA SA, ALUMBRADOS 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 3 -->
 
@@ -190,7 +189,6 @@ L’alcalde proposa al ple l’adopció del següent acord:
 
 **Quart** .- Notificar la resolució a l'adjudicatari en el termini de deu dies a partir de la data de la signatura de la Resolució. 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 6 -->
 
@@ -285,7 +283,6 @@ Es dona compte dels decrets d’alcaldia que seguidament es relacionen:
 
 L’acord s’aprova per unanimitat dels assistents 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 8 -->
 
@@ -304,5 +301,4 @@ Sense més punts a l’ordre del dia es dona per acabada la sessió.
 
 L’alcalde Yasmina Masana Caston - DNI Vist i plau, 47691184V (AUT) DIONÍS OÑA Firmado Firmado digitalmente MARTÍN - digitalmente por DIONÍS OÑA DNI MARTÍN - DNI por Yasmina Masana Caston - DNI 40871569V 40871569V (SIG) Fecha: 2020.06.04 47691184V (AUT) (SIG) 13:46:20 +02'00' 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 

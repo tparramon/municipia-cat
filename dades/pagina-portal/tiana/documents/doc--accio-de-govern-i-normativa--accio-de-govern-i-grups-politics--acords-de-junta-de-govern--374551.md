@@ -50,7 +50,6 @@ Assisteix també la interventora accidental Sra. Àngels Ros Artea.
 
 <!-- pàgina 2 -->
 
-JGL120624 
 
 **<mark>14.- EXPEDIENT 479/2024. CONTRACTACIÓ DEL SERVEI DEL MANTENIMENT PREVENTIU I CORRECTIU DE LES INSTAL·LACIONS DE PROTECCIÓ CONTRA INCENDIS I SENYALITZACIÓ DELS EQUIPAMENTS, EDIFICIS I DEPENDÈNCIES MUNICIPALS.</mark>** 
 
@@ -82,7 +81,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 3 -->
 
-JGL120624 
 
 <mark>Vista la proposta presentada per ACTURA ART GLOBAL, SL obrant a l’expedient. Vist l’informe d’adjudicació de contractació menor de data 30/05/2024 obrant a l’expedient.</mark> 
 
@@ -116,7 +114,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 4 -->
 
-JGL120624 
 
 <mark>Vist l’informe d’inici d’expedient de data 6 de juny de 2024 per a la contractació d’un agent de suport a la Xarxa Comunitària Cuidadora, per un període de 6 mesos, de juny a desembre de 2024, amb una jornada de 5 hores setmanals.</mark> 
 
@@ -152,7 +149,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 5 -->
 
-JGL120624 
 
 ## **<mark>5.- EXPEDIENT 1862/2024. DESPESA OBSEQUIS TROBADA DE PUNTAIRES.</mark>** 
 
@@ -188,7 +184,6 @@ JGL120624
 
 <!-- pàgina 6 -->
 
-JGL120624 
 
 <mark>albarans i factures : AD número 2024-4499.</mark> 
 
@@ -226,7 +221,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 7 -->
 
-JGL120624 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures : AD 2024-4367</mark> 
 
@@ -262,7 +256,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 8 -->
 
-JGL120624 
 
 <mark>“CICLE FESTIU” de l’exercici vigent.</mark> 
 
@@ -300,7 +293,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 9 -->
 
-JGL120624 
 
 <mark>B Poesia       Val regal                    60,00 € C Prosa         Val regal                    75,00 €                      35,00 €</mark> 
 
@@ -330,7 +322,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL120624 
 
 <mark>import de</mark> **<mark>2.011,98 euros</mark>** <mark>en els termes que consten a l’informe d’intervenció. (Exp. 1906/2024).</mark> 
 
@@ -364,7 +355,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 11 -->
 
-JGL120624 
 
 <mark>22604 “Despeses jurídiques, contenciós, responsabilitat patrimonial”, de l’exercici vigent.</mark> 
 
@@ -402,7 +392,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 12 -->
 
-JGL120624 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte menor per a la compra de senyals verticals per a senyalitzar afectacions de trànsit per actes a la via pública a favor de SERVEIS VIALS DEL VALLÈS, SL   per un import de 2.861,30 euros, de conformitat amb l’oferta presentada per registre en data 30/05/2024 amb registre núm. 2024-E-RC2329</mark> 
 
@@ -438,7 +427,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 13 -->
 
-JGL120624 
 
 <mark>la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -506,7 +494,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 15 -->
 
-JGL120624 
 
 **<mark>PREU HORA CONTRACTE SENSE IVA 27,24 €</mark>** <mark>PREU HORA CONTRACTE AMB IVA 32,96 €</mark> 
 
@@ -540,7 +527,6 @@ JGL120624
 
 <!-- pàgina 16 -->
 
-JGL120624 
 
 <mark>aquesta corporació, essent les seves prescripcions, d’acord amb la seva clàusula quarta, automàticament modificades per les modificacions legislatives posteriors; i demés disposicions concordants i de legal aplicació.</mark> 
 
@@ -572,7 +558,6 @@ _<mark>El present projecte afecta a la finca registral 291, formada per dues par
 
 <!-- pàgina 17 -->
 
-JGL120624 
 
 _<mark>municipi de Tiana amb diferent classificació urbanística. L’objectiu d’aquest projecte es segregar la porció de sòl urbà de la finca matriu.</mark>_ 
 
@@ -642,7 +627,6 @@ _<mark>Se halla afecta a una servidumbre relativa a aguas por razón de su proce
 
 <!-- pàgina 19 -->
 
-JGL120624 
 
 _<mark>08282A001000090000WR i 9131504DF3993A0001MZ.</mark>_ 
 
@@ -672,7 +656,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 20 -->
 
-JGL120624 
 
 ## _<mark>=” INFORME</mark>_ 
 
@@ -722,7 +705,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 21 -->
 
-JGL120624 
 
 ## **<mark>18.- EXPEDIENT 1489/2024. LLICÈNCIA URBANÍSTICA.</mark>** 
 
@@ -764,7 +746,6 @@ _<mark>El titular de la llicència està obligat a comunicar als Serveis Tècnic
 
 <!-- pàgina 22 -->
 
-JGL120624 
 
 _<mark>EL CODI DE GESTOR, EL DOMICILI DE L'OBRA I L'IMPORT REBUT EN CONCEPTE DE DIPÒSIT PER A LA POSTERIOR GESTIÓ.</mark>_ 
 
@@ -806,7 +787,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 23 -->
 
-JGL120624 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 17 d’octubre de 2023.</mark> 
 
@@ -836,7 +816,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 24 -->
 
-JGL120624 
 
 <mark>les condicions de vida de la ciutadania i afavoreixin les persones més vulnerables, mitjançant un treball cooperatiu, solidari i de col·laboració municipal amb el teixit socioeconòmic metropolità.</mark> 
 
@@ -866,7 +845,6 @@ JGL120624
 
 <!-- pàgina 25 -->
 
-JGL120624 
 
 <mark>coneixement i efectes adients.</mark> 
 
@@ -896,7 +874,6 @@ JGL120624
 
 <!-- pàgina 26 -->
 
-JGL120624 
 
 <mark>Durada:                      5,5 mesos Adscripció:               Serveis a les Persones Sou brut mensual:    1.765,00€</mark> 
 
@@ -946,7 +923,6 @@ JGL120624
 
 <!-- pàgina 27 -->
 
-JGL120624 
 
 <mark>l’atenció a les persones usuàries de l’ajuntament de Tiana.</mark> 
 
@@ -986,7 +962,6 @@ JGL120624
 
 <!-- pàgina 28 -->
 
-JGL120624 
 
 ## **<mark>Base 5a .- PRESENTACIÓ DE CANDIDATURES</mark>** 
 
@@ -1026,7 +1001,6 @@ JGL120624
 
 <!-- pàgina 29 -->
 
-JGL120624 
 
 <mark>El Secretari/a designat/da, tindrà veu però sense vot.</mark> 
 
@@ -1058,7 +1032,6 @@ JGL120624
 
 <!-- pàgina 30 -->
 
-JGL120624 
 
 <mark>Aquesta prova té caràcter eliminatori. La puntuació màxima a obtenir en aquesta prova és de 6 punts i caldrà obtenir una puntuació mínima per superar-la de 3 punts.</mark> 
 
@@ -1100,7 +1073,6 @@ JGL120624
 
 <!-- pàgina 31 -->
 
-JGL120624 
 
 <mark>hores lectives i es valorarà a raó de 0,01 punts per hora.</mark> 
 
@@ -1134,7 +1106,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 32 -->
 
-JGL120624 
 
 ## <mark>ACORDA</mark> 
 

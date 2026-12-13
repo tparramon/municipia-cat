@@ -79,7 +79,6 @@ En cap cas es pot sol·licitar la divisió de la quota del tribut en els supòsi
 
 Una vegada acceptada per l’Administració la sol·licitud de divisió, les dades s’incorporaran al padró de l'exercici en què s'acordi la divisió, sempre i quan la liquidació no hagi adquirit fermesa; cas 
 
-O.F. 1 
 
 2
 
@@ -115,7 +114,6 @@ L’Ajuntament facilitarà la consulta informàtica dels deutes pendents als seu
 
 a) Els que essent propietat de l’Estat, de les Comunitats Autònomes o de les Entitats locals estan directament afectes a la defensa nacional, la seguretat ciutadana i als serveis educatiusi penitenciaris. 
 
-O.F. 1 
 
 3
 
@@ -151,7 +149,6 @@ Exercitada l’opció, l’entitat gaudirà de l’exempció en els períodes im
 
 2. Gaudiran de les bonificacions establertes en aquest apartat els següents béns: 
 
-O.F. 1 
 
 4
 
@@ -191,7 +188,6 @@ Per gaudir d’aquesta bonificació s’han de complir els següents requisits:
 
 a) La base imposable de l’impost sobre la renda de les persones físiques corresponents als membres de la unitat familiar no pot excedir dels 45.000,00 euros. Aquesta quantitat s’ha d’incrementar en 13.500,00 euros per cada fill que excedeix del nombre de fills que la legislació vigent exigeix com a mínim perquè una família tingui la consideració de nombrosa. Per a aquest 
 
-O.F. 1 
 
 5
 
@@ -221,7 +217,6 @@ Gaudiran d'una bonificació del 40%, 30% i 20% de la quota íntegra de l'impost 
 
 És requisit indispensable que les instal·lacions de sistemes per a l'aprofitament tèrmic incloguin col·lectors que disposin de la corresponent homologació per part de l'Administració competent. 
 
-O.F. 1 
 
 6
 
@@ -263,7 +258,6 @@ L'import de la bonificació no podrà excedir de les quantitats de la següent t
 |≥ 5 kW|120 €/any|
 
 
-O.F. 1 
 
 7
 
@@ -295,7 +289,6 @@ El coeficient reductor tindrà el valor de 0,9 el primer any de la seva aplicaci
 
 8. - El valor base serà el què s'indica a continuació en cadascun dels següents casos: 
 
-O.F. 1 
 
 8
 
@@ -323,7 +316,6 @@ En cas que els immobles es valorin com a béns de classe diferent de la qual ten
 
 11.- En cas de tractar-se de béns rústics construïts, el component individual de la reducció a què es refereix l'apartat 5 d'aquest article serà, en cada any, la diferència positiva entre el primer component del valor cadastral de l’immoble (Valor del sòl ocupat per la construcció + valor de la construcció) en el primer exercici de la seva vigència y el seu valor base. 
 
-O.F. 1 
 
 9
 
@@ -361,7 +353,6 @@ En tot cas, el concepte d'habitatge serà el previst en les Lleis 18/2007, de 28
 
 3. Tindrà la consideració d'immoble desocupat amb caràcter permanent aquell que romangui desocupat, de forma continuada i sense causa justificada, per un termini superior a dos anys, d'acord amb els requisits, mitjans de prova i procediment que estableixi la present ordenança fiscal, i pertanyin a titulars de quatre o més immobles d'ús residencial. 
 
-O.F. 1 
 
 10
 
@@ -397,7 +388,6 @@ i) Que l'habitatge hagi estat adquirit per herència i no hagi transcorregut el 
 
 5. Els habitatges que reuneixin les característiques exposades dels immobles desocupats amb caràcter permanent hauran de ser donats d'alta en el registre municipal d'immobles desocupats amb caràcter permanent que a aquest efecte gestioni l'ajuntament. Igualment, hauran de manifestar-se les variacions que afectin a aquest qualificació de l'immoble o que puguin determinar la seva baixa en el registre. 
 
-O.F. 1 
 
 11
 
@@ -435,7 +425,6 @@ El recàrrec a aplicar serà de fins al 100 per cent de la quota líquida de l'i
 
 A més el percentatge del recàrrec que correspongui segons la modulació establerta en la present ordenança en funció del període de temps de desocupació s'augmentarà en 50%  punts percentuals addicionals, en el cas d'immobles que pertanyin a titulars de dos o més immobles d'ús residencial que es trobin desocupats en el mateix terme municipal. 
 
-O.F. 1 
 
 12
 
@@ -467,7 +456,6 @@ Seran competència de l'ajuntament, sense que sigui delegable a la Diputació de
 
 1. Normes de gestió relatives als beneficis fiscals de l'article **<u>4</u>** <u>.</u> 
 
-O.F. 1 
 
 13
 
@@ -505,7 +493,6 @@ f)  Acreditar la titularitat de l’immoble, mitjançant el títol de propietat.
 
 - h) Així mateix, per tal de determinar el final del període bonificable, caldrà acreditar l' estat efectiu de les obres  a 31 de desembre de cada any  (mentre es realitzin obres d'urbanització o 
 
-O.F. 1 
 
 14
 
@@ -549,7 +536,6 @@ Per a gaudir de la bonificació, el subjecte passiu haurà de sol·licitar-la i 
 
 <u>Referent a instal·lacions solars tèrmiques:</u> 
 
-O.F. 1 
 
 15
 
@@ -595,7 +581,6 @@ Per a gaudir de la bonificació es requerirà que el subjecte passiu l'hagi sol�
 
 3. Els fets, actes i negocis que, d’ acord amb el què preveu l'article 10 d'aquesta Ordenança, hagin de ser objecte de declaració, comunicació o sol·licitud, tindran efectivitat en l'exercici immediat següent a aquell en que es van produir, amb independència del moment en que es notifiquin. 
 
-O.F. 1 
 
 16
 
@@ -635,7 +620,6 @@ Si escau, es deduirà de la liquidació corresponent a aquest i als exercicis an
 
 - b) L’ últim rebut pagat de l’ Impost sobre béns immobles. 
 
-O.F. 1 
 
 17
 
@@ -669,7 +653,6 @@ Les dates del càrrec en compte de cada termini figuraran en els edictes assenya
 
 Les liquidacions de venciment singular han de ser satisfetes en els períodes fixats per la Llei general tributària, que són: 
 
-O.F. 1 
 
 18
 
@@ -703,7 +686,6 @@ b) Si no hi hagués resolució expressa, en el termini de sis mesos comptats des
 
 1. Si la gestió i la recaptació del tribut ha estat delegada en la Diputació de Barcelona, les normes contingudes a l’article anterior seran aplicables a les actuacions que ha de fer l’Administració delegada. 
 
-O.F. 1 
 
 19
 
@@ -735,7 +717,6 @@ Així mateix, la quantia i l’abasta del benefici fiscal seran, per a cada exer
 
 ## **Disposició final** 
 
-O.F. 1 
 
 20
 
@@ -745,7 +726,6 @@ Aquesta Ordenança, aprovada provisionalment pel Ple en sessió celebrada en el 
 
 El secretari, Vist i Plau, L’alcalde, Jose Jiménez Muñoz Jordi Xena i Ibàñez 
 
-O.F. 1 
 
 21
 

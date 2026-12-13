@@ -80,7 +80,6 @@ NIF :P43170003
 
 ea Ajuntament de Vilanova de Prades
 
-Conca de Barberà
 
 Base 2. Composició del pressupost general
 
@@ -132,7 +131,6 @@ aquestes bases.
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesGaltanet.org
 vv. vilanovadeprades.cat
@@ -144,9 +142,7 @@ Núm. Registre Entitat Local: 4316870005
 NIF :P43170003
 
 El És
-Ajuntament de Vilanova de Prades
 
-Conca de Barberà
 
 1.3. Vinculacions jurídiques
 
@@ -194,7 +190,6 @@ de 5 de març, pel qual s'aprova el Text refós de la Llei reguladora de les
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 
 ai. vpradesQGaltanet.org
@@ -202,8 +197,6 @@ vvvvvy.vilanovadeprades.cat
 
 <!-- pàgina 4 -->
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 hisendes locals, per finançar el crèdit extraordinari o el suplement de crèdit es
 podran fer servir les fonts seguents:
@@ -255,7 +248,6 @@ Base 7. Transferències de crèdits
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesGaitanet,org
 vvvyyy. vilanovadeprades.cat
@@ -268,7 +260,6 @@ NIF :P431700903
 
 hè Ajuntament de Vilanova de Prades
 
-Conca de Barberà
 
 les hisendes locals, i en els articles 40 a 42 del RD 500/1990, es regula el
 règim de les transferències de crèdit del pressupost de l'Ajuntament.
@@ -318,15 +309,12 @@ PARTIDA DE DESPESES
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesGaltanet.org
 vviviv,vilanovadeprades.cat
 
 <!-- pàgina 6 -->
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 CONCEPTE INGRESSOS
 
@@ -381,15 +369,12 @@ precisar el finançament alternatiu que, si escau, caldrà aplicar.
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesQDaitanet.org
 vvyvyv vilanovadeprades.cat
 
 <!-- pàgina 7 -->
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 També s'hi adjuntaran els informes corresponents i, un cop realitzada aquesta
 formalitat, serà executat immediatament.
@@ -448,7 +433,6 @@ incorporats als corresponents crèdits del pressupost de l'exercici seguent els
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesQDaitanet.org
 vvvvyy.vilanovadeprades,cat
@@ -461,7 +445,6 @@ NIF :P43170003
 
 SNjè Ajuntament de Vilanova de Prades
 
-Conca de Barberà
 
 romanent de crèdit no utilitzats en l'exercici de 2016, en les condicions i amb
 les formalitats previstes en aquest article 47 del RD 500/1990 i en el 97 del
@@ -513,16 +496,13 @@ romanents de crèdit abans de la liquidació del Pressupost en els casos seguent
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesGaltanet.org
 vvveyv.vilanovadeprades.cat
 
 <!-- pàgina 9 -->
 
-Ajuntament de Vilanova de Prades
 
-Conca de Barberà
 
 a) Quan es tracti de crèdits de despesa finançat amb ingressos específics.
 
@@ -573,15 +553,12 @@ parcialment, crèdit d'una partida pressupostària, de l'execució de ja qual é
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesGaltanet.org
 vevvvv. vilanovadeprades.cat
 
 <!-- pàgina 10 -->
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 responsable, formularà una proposta raonada que haurà de ser conformada per
 l'Alcalde o el regidor delegat d'Hisenda.
@@ -635,7 +612,6 @@ d'un crèdit pressupostari. L'aprovació donarà lloc al document "A".
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 
 aj.vprades Galtanet.org
@@ -652,7 +628,6 @@ NIF :P43170003
 di
 P P Ajuntament de Vilanova de Prades
 
-Conca de Barberà
 
 La disposició és l'acte mitjançant el qual s'acorda la realització de despeses,
 prèviament autoritzades, per un import exactament fixat i amb determinació del
@@ -697,15 +672,12 @@ obligacions contretes per l'Ajuntament en un termini màxim de 60 dies. (30 dies
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesBaltanet.org
 Vvevevv.vilanovadeprades.cat
 
 <!-- pàgina 12 -->
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 des de la data registre fins el reconeixement de l'obligació, i 30 dies més des
 del reconeixement de l'obligació fins el pagament).
@@ -756,15 +728,12 @@ d'aquell document.
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesGaitanet.org
 vvyviv.vilanovadeprades.cat
 
 <!-- pàgina 13 -->
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 V. Amb relació a la resta de les despeses del capítol 1r., si són obligatòries i
 conegudes a principis d'any, s'ha de tramitar el corresponent document AD.
@@ -814,15 +783,12 @@ es contreu.
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesBaltanet.org
 vvvviv.vilanovadeprades.cat
 
 <!-- pàgina 14 -->
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 3. No es poden pagar quantitats contra còpies senzilles de comptes, factures o
 altres justificants de pagament.
@@ -876,7 +842,6 @@ corporació, en les quals hi consti expressament l'import i la quantia de les
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesQaltanet,org
 vevyv. vilanovadeprades.cat
@@ -887,8 +852,6 @@ Núm, Registre Entitat Local: 4336870005
 
 NIF :P43170003
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 obligacions, excepte quan estiguin subjectes al compliment d'una o diverses
 condicions.
@@ -937,7 +900,6 @@ realitzats i reintegrats els fons no invertits o no justificats. L'única justif
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesGaltanet.org
 vvinv.vilanovadeprades.cat
@@ -946,8 +908,6 @@ vvinv.vilanovadeprades.cat
 
 i,
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 admesa és el "rebut" o document mercantil equiparable, ja sigui en suport
 paper o a través de mitjans electrònics, informàtics i telemàtics, sempre que es
@@ -998,7 +958,6 @@ Base 29. Consideració de bestreta de caixa fixa
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesRaltanet.org
 vvvvvv. vilanovadeprades.cat
@@ -1009,8 +968,6 @@ Núm. Registre Entitat Local: 4316870005
 
 NiF :P4317000J
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 Es podran lliurar fons, de caràcter no pressupostari i permanent, a caixers i
 habilitats per atendre despeses corrents de caràcter periòdic o repetitiu, com
@@ -1057,7 +1014,6 @@ mínim, una justificació de fons quinze dies abans de l'acabament de l'exercici
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesQaltanet.org
 vvvvvv vilanovadeprades.cat
@@ -1070,7 +1026,6 @@ NIF :P4317000J/
 
 P 5 Ajuntament de Vilanova de Prades
 
-Conca de Barberà
 
 Els pagaments que el caixer realitzi als creditors finals s'han de registrar quan
 es produeixin o quan ho determini l'entitat local, sempre abans de l'elaboració
@@ -1116,15 +1071,12 @@ Base 30. Règim general
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesQGaltanet.org
 vv. vilanovadeprades.cat
 
 <!-- pàgina 19 -->
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 1. Els ingressos s'han d'aplicar al concepte pressupostari establert en el
 pressupost corresponent. En cas que s'hagi produit un ingrés que per la seva
@@ -1176,15 +1128,12 @@ decret legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text refós de la 
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesGaltanet.org
 vvvvyv. vilanovadeprades.cat
 
 <!-- pàgina 20 -->
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 reguladora de tes hisendes locals, l'article 63.1 del RDL 1091/1988, de 23 de
 setembre, i l'article 4 del RD 1174/1987, de 18 de setembre.
@@ -1233,7 +1182,6 @@ la Llei reguladora de les hisendes locals i la Instrucció de comptabilitat loca
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 
 aj.vprades QDaltanet.org
@@ -1245,8 +1193,6 @@ Núm. Registre Entitat Local: 4316870005
 
 NIF :P4317000j
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 Base 39. Pla pressupostari a mig termini
 
@@ -1293,15 +1239,12 @@ pagament de les obligacions de cada entitat local.
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesQGaltanet.org
 veveyv.vilanovadeprades.cat
 
 <!-- pàgina 22 -->
 
-Ajuntament de Vilanova de Prades
-Conca de Barberà
 
 Base 35. Càlcul dels drets pendents de cobrament de difícil o impossible
 recaptació
@@ -1352,16 +1295,13 @@ HAP/2105/2012, d'1 d'octubre, de subministrament d'informació.
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 977 869 056
 aj.vpradesQaltanet.org
 vvvyvv.vilanovadeprades.cat
 
 <!-- pàgina 23 -->
 
-Ajuntament de Vilanova de Prades
 
-Conca de Barberà
 
 terminis previstos en el RD 635/2014, de 25 de juliol, informant de:
 
@@ -1413,7 +1353,6 @@ Vilanova de Prades, 13 de gener de
 
 Carrer Major, 3
 
-43439 Vilanova de Prades
 
 Ajuntament de 977 869 056
 Vilanova de Prades aj.vprades Galtanet.org

@@ -68,7 +68,6 @@ ajuntament abaixpallars.ddl.net
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 En el seu apartat 2 recull: "La potestat de protecció de la legalitat urbanística és
 d'exercici preceptiu. L'exercici d'aquesta potestat dóna lloc a la instrucció i la
@@ -119,7 +118,6 @@ ajuntamentabaixpallars. ddi.net
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 Així mateix s'ha d'advertir les mesures de protecció de la realitat física alterada que
 es podrien adoptar en cas de no legalitzar de conformitat amb el requeriment
@@ -166,12 +164,10 @@ coercitives, en virtut del que disposen els articles 225 del TRLU i 128 del RPLU
 cas d'execució subsidiària, seran a càrrec de la persona interessada totes les
 despeses que aquella comporti.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentGbaixpallars.ddi.net
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Quart.- Atorgar a l'interessat una audiència per un termini de quinze dies perquè
 pugui formular al-legacions i presentar els documents i les justificacions que estimi
@@ -216,6 +212,5 @@ Josep M. Semino i Laguia
 
 Document signat electrònicament.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentdbaixpallars.ddl.net
 

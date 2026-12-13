@@ -98,8 +98,6 @@ _Primera. Segona. Tercera._
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 3 -->
@@ -125,8 +123,6 @@ _Aquesta problemàtica afecta, amb diferent intensitat, el conjunt de les conque
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 4 -->
@@ -180,8 +176,6 @@ _La regulació continguda en aquesta Ordenança serà aplicable sens perjudici d
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 5 -->
@@ -247,8 +241,6 @@ Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 6 -->
@@ -286,8 +278,6 @@ _Així mateix, resta prohibida la recol·lecció massiva d’espècies vegetals 
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 7 -->
@@ -331,8 +321,6 @@ _10.1 Totes les persones que accedeixin a les Valls del Glorieta i el Brugent ha
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 8 -->
@@ -368,8 +356,6 @@ _No es pot circular a una velocitat superior als 30km/h._
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 9 -->
@@ -411,8 +397,6 @@ _Els residus hauran de ser dipositats en els contenidors corresponents, segons c
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 10 -->
@@ -458,8 +442,6 @@ _El bany als rius Glorieta i Brugent queda restringit a les zones permeses i deg
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 11 -->
@@ -511,8 +493,6 @@ _Tots els usuaris de les Valls del Riu Glorieta i del Riu Brugent comparteixen e
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 12 -->
@@ -566,8 +546,6 @@ _1. Seran greus les infraccions que suposin:_
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 13 -->
@@ -625,8 +603,6 @@ _A l’hora de determinar la sanció corresponent, l’Ajuntament garantirà l�
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 14 -->
@@ -664,8 +640,6 @@ _En tot el no previst en aquesta Ordenança, vindrà determinat per la Llei 12/1
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 15 -->
@@ -687,8 +661,6 @@ _La present Ordenança entrarà en vigor el següent dia hàbil al de la publica
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 16 -->
@@ -708,8 +680,6 @@ Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 17 -->
@@ -747,8 +717,6 @@ Font: Associació per a la conservació dels Ecosistemes Naturals (CEN). Impacte
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 18 -->
@@ -776,8 +744,6 @@ La present normativa tracta de regular els grups, tan pel que fa al nombre d’i
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 19 -->
@@ -827,8 +793,6 @@ Es tracta també de fer viables els interessos dels propis esportistes federats 
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 20 -->
@@ -878,8 +842,6 @@ Abans d’emprendre qualsevol activitat de caire esportiu a la muntanya, cal:
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 21 -->
@@ -907,8 +869,6 @@ Es tracta de fer compatibles els interessos i necessitats dels propis banyistes,
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 
 <!-- pàgina 22 -->
@@ -962,7 +922,5 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Plaça Nova, s/n – CP-43364  Mont-ral - Tel. 977 760 149 – Correu aj.montral@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 30/03/2022 a les 20:45:15
 ```
 

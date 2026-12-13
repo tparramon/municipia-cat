@@ -85,10 +85,7 @@ LL... .....
 
 <!-- pàgina 2 -->
 
-qes Agència de l'Habitatge
-de Catalunya
 
-AGENCIA DE L'HABITATGE DE CATALUNYA
 
 d'habitatges, de la informació sobre les inspeccions tècniques d'edificis presentades en
 el seu corresponent àmbit territorial, per poder fer el seguiment de l'estat de conservació
@@ -145,18 +142,11 @@ tenir coneixement de l'estat del parc d'habitatges, fer-ne el seguiment, per don
 -' mei Doc.original signat per: Document electrònic garantit amb Signatura electrònica. Podeu verificar la seva integritat al
 mi Tl jordi Bou Compte 12/05/2025, vveb csv.gencat cat fins al 27/05/2028
 Miquel Bagudanch Gene Data creació còpia:
-j 21/05/2025 Original electrònic / Còpia electrònica autèntica 27/05/2025 14:26:33
-' CODI SEGUR DE VERIFICACIÓ
-I Pàgina 2 de 5
 
-LL... .....
 
 <!-- pàgina 3 -->
 
-qes Agència de l'Habitatge
-de Catalunya
 
-AGENCIA DE L'HABITATGE DE CATALUNYA
 
 resposta telemàticament en el tràmit d'audiència i d'assegurar un control públic
 
@@ -241,7 +231,6 @@ l ad A ol Jordi Bou Compte 12/05/2025, vveb csv.gencat cat fins al 27/05/2028
 Miquel Bagudanch Gene
 21/05/2025 Original electrònic / Còpia electrònica autèntica
 
-LL... .....
 
 CODI SEGUR DE VERIFICACIÓ
 
@@ -252,10 +241,7 @@ Pàgina 3 de 5
 
 <!-- pàgina 4 -->
 
-qes Agència de l'Habitatge
-de Catalunya
 
-AGENCIA DE L'HABITATGE DE CATALUNYA
 
 l'article 6.1.b) de l'RGPD. Les dades dels intervinents es conservaran fins que el conveni
 estigui vigent, moment en el qual es procedirà al seu bloqueig fins la prescripció de les
@@ -311,18 +297,11 @@ c) L'incompliment d'alguna de les clàusules per alguna de les parts.
 -' mei Doc.original signat per: Document electrònic garantit amb Signatura electrònica. Podeu verificar la seva integritat al
 mi Tl jordi Bou Compte 12/05/2025, vveb csv.gencat cat fins al 27/05/2028
 Miquel Bagudanch Gene Data creació còpia:
-j 21/05/2025 Original electrònic / Còpia electrònica autèntica 27/05/2025 14:26:33
-' CODI SEGUR DE VERIFICACIÓ
-I Pàgina 4 de 5
 
-LL... .....
 
 <!-- pàgina 5 -->
 
-qes Agència de l'Habitatge
-de Catalunya
 
-AGENCIA DE L'HABITATGE DE CATALUNYA
 
 d) La denúncia unilateral del conveni amb un preavís de tres mesos, perquè existeixen
 causes excepcionals i justificades que dificulten o impossibiliten el compliment del seu
@@ -358,7 +337,4 @@ Agència de l'Habitatge de Catalunya Ajuntament de El Papiol
 up me. Iocoriginai Signat per- Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al
 mi I Nordi Bou Compte 12/05/2025, vveb csv.gencat cat fins al 27/05/2028
 j 2105/2025 Original electrònic / Còpia electrònica autèntica 27/05/2025 14:26:33
-' CODI SEGUR DE VERIFICACIÓ
-I Pàgina 5 de 5
 
-LL... .....

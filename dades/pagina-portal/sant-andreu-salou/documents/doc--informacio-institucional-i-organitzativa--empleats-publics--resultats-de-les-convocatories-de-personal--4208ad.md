@@ -90,7 +90,6 @@ La plaça objecte de la convocatòria és la que s’indica a continuació:
 
    - Gestionar la bústia de correu electrònic de l'Ajuntament. 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 3 -->
 
@@ -131,7 +130,6 @@ Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 3
 
 - Vetllar per la seguretat i la salut en el seu lloc de treball, utilitzant de manera adequada els equips relacionats amb la seva activitat, d’acord 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 4 -->
 
@@ -160,7 +158,6 @@ Les particularitats d’aquesta borsa, així com el seu funcionament, es troben 
 
 La relació de persones aspirants aprovades sense plaça resta automàticament sense efecte un cop transcorreguts tres anys a comptar de la data de resolució de la convocatòria d’aquest procediment selectiu. En tot cas, aquesta relació de persones aprovades sense plaça també quedarà automàticament sense efecte quan es resolgui 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 5 -->
 
@@ -187,7 +184,6 @@ També podran ser admesos el cònjuge, els descendents i els descendents del cò
 
 b) Haver complert els 16 anys d’edat i no excedir de l’edat de jubilació forçosa. 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 6 -->
 
@@ -210,7 +206,6 @@ h) Les persones aspirants que no tinguin la nacionalitat espanyola hauran d'acre
 
 - Certificat conforme la persona aspirant ha cursat la primària i/o secundària i/o el batxillerat a l’Estat espanyol. 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 7 -->
 
@@ -235,7 +230,6 @@ En qualsevol moment durant el procés selectiu, el tribunal pot demanar a les pe
 
 4.2 La sol·licitud haurà d’anar adreçada a l’Il·lm. Sr. Alcalde de l’Ajuntament de Sant Andreu Salou i, en tot cas a la instància de participació s’haurà d’adjuntar: 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 8 -->
 
@@ -267,7 +261,6 @@ Aquesta resolució es publicarà en el tauler d’anuncis de la Corporació i, e
 5.2. En el cas d’exclusió d’algun/a aspirant, es concedirà un termini de 10 dies hàbils als efectes d’esmena de defectes i/o reclamacions. L’esmena de defectes es farà mitjançant la presentació d’una instància genèrica dirigida a l’Ajuntament de Sant Andreu Salou, acompanyada de la documentació acreditativa, per qualsevol dels mitjans previstos a la Llei 39/2015, d’1 d’octubre, del Procediment administratiu comú de les Administracions Públiques. 
 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 9 -->
 
@@ -299,7 +292,6 @@ La designació nominal dels membres del tribunal es farà mitjançant la resoluc
 6.3. Els membres del Tribunal s’hauran d’abstenir d’intervenir en les proves selectives, mitjançant notificació formal al president de la Corporació, quan considerin que incorren en algunes de les causes que estableix l’article 23 i 24 de la Llei 40/2015, d’ 1 d’octubre, de règim jurídic del sector públic, i també en el cas que hagin participat en la preparació prèvia d’algun dels aspirants declarats admesos en els cinc anys immediatament anteriors a la convocatòria de proves selectives. 
 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 10 -->
 
@@ -329,7 +321,6 @@ El procediment de selecció d’aquesta convocatòria és el concurs-oposició, 
 La fase d’oposició tindrà un valor de 80 punts sobre el valor total de tot el procés selectiu, havent d’obtenir la puntuació mínima que s’especifica a cada exercici per tal de superar aquesta fase i passar a la fase de concurs. 
 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 11 -->
 
@@ -364,7 +355,6 @@ L'acreditació del nivell de llengua catalana es podrà efectuar fins el mateix 
 
 - <u>Segon exercici: CONEIXEMENTS DE LLENGUA CASTELLANA.</u> 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 12 -->
 
@@ -394,7 +384,6 @@ Es valorarà en aquest exercici la resolució del supòsit, el coneixement sobre
 Per realitzar aquesta prova les persones aspirants no podran utilitzar material de suport. Aquest exercici que té caràcter eliminatori, puntuarà sobre un màxim de 30 punts, i per superar-lo caldrà obtenir un mínim de 15 punts. Les persones aspirants que no obtinguin una puntuació mínima de 15 punts quedaran desqualificades del procés selectiu i no podran realitzar els següents exercicis. 
 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 13 -->
 
@@ -426,7 +415,6 @@ La valoració de mèrits es farà d’acord amb el següent barem:
 Per tal d’acreditar el temps treballat a l’administració pública, caldrà presentar un certificat de serveis prestats de l’administració corresponent, excepte que el temps treballat ho hagi estat a l’Ajuntament convocant, cas en el qual aquest certificat es farà d’ofici. 
 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 14 -->
 
@@ -477,7 +465,6 @@ Els cursos de formació s’hauran d’acreditar mitjançant còpia de la certif
 
 La puntuació obtinguda en aquesta fase incrementarà la del conjunt de proves de la fase d’oposició. 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 15 -->
 
@@ -503,7 +490,6 @@ c) Declaració jurada, o promesa, de no haver estat separat mitjançant expedien
 8.5. Els aspirants que dins el termini fixat no presentin la documentació exigida o quan aquesta documentació no sigui suficient (excepte cas de força major) no podran ser nomenats i s’anul·laran les seves actuacions, sens perjudici de la responsabilitat en què hagin incorregut per falsejar la sol·licitud inicial. En aquest cas, l’autoritat convocant, a proposta del Tribunal, podrà contractar l’aspirant següent amb més bona puntuació final, sempre que hagi superat la fase d’oposició; en aquest cas, l’aspirant proposat, 
 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 16 -->
 
@@ -530,7 +516,6 @@ En cas d’incapacitat temporal, maternitat o paternitat, o per qualsevol causa 
 
 # **10. Nomenament com a funcionari/ària de carrera** 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 17 -->
 
@@ -555,7 +540,6 @@ Per Decret d’Alcaldia es dictarà Resolució de constitució de borsa, tot ind
 
 12.1. La crida dels integrants de la borsa de treball per proposar-los un nomenament interí dels contemplats a l’article 10 TREBEP, es realitzarà mitjançant l’enviament d’un correu electrònic a l'adreça de correu que la persona aspirant hagi indicat a la seva sol·licitud de participació a la convocatòria, i mitjançant una trucada telefònica al 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 18 -->
 
@@ -581,7 +565,6 @@ Els aspirants que no presentin la documentació exigida o quan aquesta documenta
 12.5. Dins el termini d'un mes, a partir de la data de notificació del nomenament, els aspirants nomenats funcionaris en pràctiques o funcionaris interins hauran de prendre possessió del seu càrrec després d'haver fet el jurament o la promesa al que fa referència el Decret 359/1986, de 4 de desembre. Els aspirants que injustificadament no prenguin oportunament possessió del seu càrrec seran declarats cessats amb pèrdua de tots els drets derivats del procés selectiu i del nomenament. 
 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 19 -->
 
@@ -646,7 +629,6 @@ En l'exercici de la funció pública atribuïda a la plaça a la qual ha estat d
 L'assistència dels membres del Tribunal aliens a l’Ajuntament de Sant Andreu Salou es retribuirà d'acord amb el que determina les bases d’execució del pressupost, en relació al Reial Decret 462/2002, sobre indemnitzacions per raó del servei. 
 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 21 -->
 
@@ -668,7 +650,6 @@ Signat electrònicament
 L’alcalde Francesc Xavier Casanovas Busquets 
 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 22 -->
 
@@ -717,7 +698,6 @@ Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 3
 
 20. El pressupost: concepte i aprovació. Principis pressupostaris. 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 23 -->
 
@@ -764,7 +744,6 @@ Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 3
 
 40. El padró municipal d’habitants. Regulació legal. Gestió del padró. Certificacions i volants. Actualització del padró. Comunicacions a l’Institut Nacional d’Estadística. Altes i baixes d’inscripcions al padró 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat 
 
 
 Signat per: Diputació de Girona 

@@ -77,7 +77,6 @@ IDENTIFICADORS Núm.: **2025/84**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/84_BENEFICIS FISCALS_09052025** 
 
 ESTAT 
 
@@ -126,11 +125,9 @@ _1. Las ordenanzas fiscales podrán regular una bonificación de hasta el 90 por
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/84_BENEFICIS FISCALS_09052025** 
 
 ESTAT 
 
@@ -173,11 +170,9 @@ _2 ter. Los ayuntamientos mediante ordenanza podrán regular una bonificación d
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/84_BENEFICIS FISCALS_09052025** 
 
 ESTAT 
 
@@ -226,11 +221,9 @@ _No s'admetrà l'analogia per estendre més enllà dels termes estrictes l'àmbi
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/84_BENEFICIS FISCALS_09052025** 
 
 ESTAT 
 
@@ -285,11 +278,9 @@ _1. El tipus de gravamen serà el 0%, quan existeixin motius de minusvàlua sobr
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/84_BENEFICIS FISCALS_09052025** 
 
 **SIGNAT** 09/05/2025 20:01 
 

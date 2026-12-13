@@ -38,7 +38,6 @@ Registre d’Activitats de Tractament
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -104,7 +103,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -130,7 +128,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -190,7 +187,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -237,7 +233,6 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -333,7 +328,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -429,7 +423,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -535,7 +528,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -599,7 +591,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -667,7 +658,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -764,7 +754,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -822,7 +811,6 @@ Dades tractades:
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -873,7 +861,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -981,7 +968,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1043,7 +1029,6 @@ Categoria:
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1109,7 +1094,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1173,7 +1157,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1229,7 +1212,6 @@ a) Nom i cognoms.
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1271,7 +1253,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1307,7 +1288,6 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1398,7 +1378,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1500,7 +1479,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1564,7 +1542,6 @@ Dades tractades:
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1612,7 +1589,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1640,7 +1616,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1696,7 +1671,6 @@ Dades tractades:
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1734,7 +1708,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1831,7 +1804,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1893,7 +1865,6 @@ Dades tractades:
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1940,7 +1911,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -1996,7 +1966,6 @@ Categoria:
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2050,7 +2019,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2108,7 +2076,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2165,7 +2132,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2193,7 +2159,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2305,7 +2270,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2369,7 +2333,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2437,7 +2400,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2483,7 +2445,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2561,7 +2522,6 @@ Legitimació: * RGPD: 9.2.b) Tractament necessari per complir obligacions i per 
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2600,7 +2560,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2668,7 +2627,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2711,7 +2669,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2777,7 +2734,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2820,7 +2776,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2872,7 +2827,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -2923,7 +2877,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3021,7 +2974,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3127,7 +3079,6 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3191,7 +3142,6 @@ Dades tractades:
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3238,7 +3188,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3294,7 +3243,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3340,7 +3288,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3394,7 +3341,6 @@ Dades tractades:
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3487,7 +3433,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO a g
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3537,7 +3482,6 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3601,7 +3545,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3641,7 +3584,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3699,7 +3641,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3753,7 +3694,6 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3821,7 +3761,6 @@ Dades tractades:
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3920,7 +3859,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -3976,7 +3914,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4082,7 +4019,6 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4196,7 +4132,6 @@ Les mesures tècniques i organitzatives de seguretat es troben recollides a l’
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4313,7 +4248,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4373,7 +4307,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4430,7 +4363,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Registre d’Activitats de Tractament Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 - **Codi TAAD 779** Expedients sancionadors per infraccions lleus en matèria d'activitats econòmiques i recreatives. **Avaluació:** Disposició: destrucció total .Termini: quatre anys des de la finalització de l’expedient. 
 
@@ -4456,7 +4388,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4562,7 +4493,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4675,7 +4605,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4800,7 +4729,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4856,7 +4784,6 @@ Dades tractades:
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4906,7 +4833,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -4958,7 +4884,6 @@ Categoria:
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -5011,7 +4936,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -5102,7 +5026,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -5162,7 +5085,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -5222,7 +5144,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -5286,7 +5207,6 @@ No es preveuen
 
 Data: Versió: 4 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -5310,7 +5230,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -5360,7 +5279,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -5390,7 +5308,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 
@@ -5438,7 +5355,6 @@ Versió: 4
 
 Data: 04/04/2024 
 
-Ajuntament de Palma d’Ebre 
 
 Registre d’Activitats de Tractament 
 

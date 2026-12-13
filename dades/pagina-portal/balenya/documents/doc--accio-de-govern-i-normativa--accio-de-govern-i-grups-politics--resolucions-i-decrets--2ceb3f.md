@@ -210,7 +210,6 @@ L'esmentada generació es finançarà amb càrrec als majors drets reconeguts en
 
 > **_1_** _L'Ordre EHA/3565/2008, de 3 de desembre, per la qual s'aprova l'estructura dels pressupostos de les entitats locals, indica que les aplicacions pressupostàries es definiran, almenys, per la conjunció de les classificacions per programes i econòmica. Resultarà obligatòria en ambdues la presentació, almenys, en l'àmbit de grup de programa o programa i concepte o subconcepte respectivament. L'estructura que s'especifica en l'annex I de l'Ordre sobre la classificació per programes s'ha de considerar tancada i obligatòria en aquelles categories ja existents, podent desenvolupar-se noves a partir d'elles. A més, la categoria subprogrames serà oberta._ 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -224,7 +223,6 @@ Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –
 
 **SEGON.** Donar trasllat a Ple de la Corporació de la present resolució en la primera sessió ordinària que aquest celebri, de conformitat amb allò que s'ha fixat en l'article 42 del Reial decret 2568/1986, de 28 de novembre. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -245,7 +243,6 @@ Segon.- NOTIFICAR la present resolució als membres regidors del Ple de la corpo
 
 Signat electrònicament. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 9 -->
 
@@ -369,7 +366,6 @@ SEGONA.- Publicitat de la convocatòria
 
 El contingut íntegre d'aquestes bases es publicarà al Butlletí Oficial de la Província de Barcelona i al tauler d’anuncis de l’ Ajuntament de Balenyà i a la pàgina web municipal <u>www.balenya.cat</u> i al Diari Oficial de la Generalitat de Catalunya. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 15 -->
 
@@ -395,7 +391,6 @@ g) Acreditar coneixements de llengua catalana de nivell C1 (nivell de suficiènc
 
 Aquelles persones que no acreditin documentalment els coneixements de llengua catalana hauran de superar una prova específica, d'acord amb el que estableix la base setena. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 16 -->
 
@@ -431,7 +426,6 @@ Així, la documentació que les persones aspirants han de presentar en el procé
 
 - Fotocòpia del document nacional d'identitat o del document equivalent. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 17 -->
 
@@ -467,7 +461,6 @@ Els/les membres del Tribunal Qualificador hauran de disposar d’una titulació 
 
 L'Ajuntament o el President del Tribunal podran disposar la incorporació d'assessors/res especialistes per a totes o algunes de les proves, els/les quals es 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 18 -->
 
@@ -505,7 +498,6 @@ Les persones aspirants que no tinguin la nacionalitat espanyola i no hagin acred
 
 La prova de coneixements de la llengua castellana consistirà en mantenir una conversa amb els/les assessors/es que el tribunal de selecció nomeni de manera que quedi demostrat un domini suficient de l’idioma per part de la persona aspirant. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 19 -->
 
@@ -539,7 +531,6 @@ L'entrevista en cap cas serà eliminatòria. Consistirà en mantenir una entrevi
 
 - Comunicació, persuasió, i influència. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 20 -->
 
@@ -571,7 +562,6 @@ Aquells/lles que tinguin la condició d’empleats/des públics/ques estaran exe
 
 Si dins el termini indicat, i llevat de casos de força major, les persones aspirants proposats no presentessin la documentació o no reunissin els requisits exigits, no podrien ser nomenats, i quedarien anul·lades totes les seves actuacions, sens 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 21 -->
 
@@ -591,7 +581,6 @@ ONZENA. – Borsa de treball
 
 Com a resultat d’aquest procés, totes les persones aspirants que hagin obtingut la puntuació mínima exigida, llevat d’aquella que sigui proposada per a ocupar la plaça que es convoca, passaran a formar part, per ordre de puntuació, d’una borsa de treball per cobrir les necessitats que es puguin produir a l’Ajuntament durant els propers dos anys, així com per cobrir vacants o incidències que es puguin donar entre el personal de la mateixa categoria. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 22 -->
 
@@ -657,7 +646,6 @@ Funcions Específiques:
 
 - s'escaiguin. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 23 -->
 
@@ -673,7 +661,6 @@ Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –
 
 - assignades 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 24 -->
 
@@ -729,7 +716,6 @@ Tema 24. Taxa per la prestació de serveis socials i culturals.
 
 Tema 25. Taxa per la prestació del servei d’escola bressol. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 25 -->
 
@@ -763,7 +749,6 @@ _Els cursos que no arribin a una durada de 10 h no seran valorats. Tampoc ho ser
 
 - • Certificat nivell mitjà: 0,50 punts. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 26 -->
 
@@ -790,7 +775,6 @@ PRIMER.-Proposo nomenar les següents persones, a proposta del tribunal qualific
 
 SEGON.- Exposar aquest Decret al Tauler d’Edictes de l’Ajuntament i a la web de l’Ajuntament de Balenyà. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 27 -->
 
@@ -819,7 +803,6 @@ PRIMER.- Aprovar l’aplicació de la VLT que acompanya la RLT a la nòmina de j
 
 SEGON.- Notificar aquest acord a la Diputació de Barcelona. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 28 -->
 
@@ -840,7 +823,6 @@ RESOLC:
 
 **Tercer.- DONAR COMPTE** d’aquest Decret en el proper ple. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 29 -->
 
@@ -867,7 +849,6 @@ Segon.- NOTIFICAR la present resolució als membres regidors de la Junta de Gove
 
 Signat electrònicament. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 30 -->
 
@@ -905,7 +886,6 @@ _En aquest pressupost es contemplen les gelosies següents:_
 
 _3 uts   2700 x 3130 mm_ 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 31 -->
 
@@ -949,7 +929,6 @@ _En el DOGC de 7 d'abril de 2022 s'ha publicat “l'_ **_Acord GOV/60/2022_** _,
 
 _Aquest Acord de Govern s’aplicarà a les entitats locals, quan ho acordin els seus òrgans competents._ 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 32 -->
 
@@ -973,7 +952,6 @@ _David Pujol Vila Arquitecte Tècnic director de l’execució de l’obra Nº C
 
 _Taradell, 19 de maig de 2022”_ 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 33 -->
 
@@ -983,7 +961,6 @@ Primer: Modificar el contracte signat amb l’empresa Industrias DURMI, S.A amb 
 
 Segon: Notificar el present acord a l’empresa interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 34 -->
 
@@ -1004,7 +981,6 @@ RESOLC:
 
 **Tercer.- DONAR COMPTE** d’aquest Decret en el proper ple. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 35 -->
 
@@ -1033,7 +1009,6 @@ Segon: Reconèixer les obligacions i ordenar els pagaments de les despeses relac
 |E20220029<br>48|29/06/2022|220144|34.348,79|OBRES I<br>PRESSEGUERSL|FAC. 220144 CERTIFICACIÓ<br>1- FASE 4- URBANITZACIÓ<br>EXTERIORS, REMODELACIÓ<br>I AMPLIACIÓ DE L’EDIFICI<br>DE LA PISTA|
 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
 5ddb6e74-88d0-43a2-a073-3c0058d63bcb
@@ -1043,7 +1018,6 @@ Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –
 
 Signat i datat electrònicament 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat 
 
 ```
 5ddb6e74-88d0-43a2-a073-3c0058d63bcb
@@ -1066,7 +1040,6 @@ RESOLC:
 
 **Segon.- ORDENAR** fer efectiu el seu pagament en la forma interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 38 -->
 
@@ -1108,7 +1081,6 @@ Havent-se exposat al públic l’expedient durant el termini de trenta dies no s
 
 **Segon:** Publicar l’anunci de la seva aprovació definitiva en el Butlletí Oficial de la Província de Barcelona. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 40 -->
 
@@ -1143,7 +1115,6 @@ Segon.- NOTIFICAR la present resolució als membres regidors de la Junta de Gove
 
 Signat electrònicament. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 41 -->
 

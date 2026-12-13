@@ -72,11 +72,9 @@ Seguidament se sotmet la proposta a votació que és aprovada per unanimitat del
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/3** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/3_ACTA_PLE__ACTA NÚM. 2/2024 _16052024_16052024** 
 
@@ -121,11 +119,9 @@ Vist que l’Ajuntament de Sora no disposa de relació de llocs de treball. Per 
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/3** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/3_ACTA_PLE__ACTA NÚM. 2/2024 _16052024_16052024** 
 
@@ -158,11 +154,9 @@ Primer.- MODIFICAR la plantilla de personal per l’exercici 2024 en el sentit s
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/3** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/3_ACTA_PLE__ACTA NÚM. 2/2024 _16052024_16052024** 
 

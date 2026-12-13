@@ -48,7 +48,6 @@ JGL070421
 
 <!-- pàgina 2 -->
 
-JGL070421 
 
 
 - Aprovar la relació comptable de factures **F/2021/23** comprensiva de **7** fulls, per un import de **16.102,31€** en els termes que consten a l’informe d’intervenció. (Exp. 1068/2021). 
@@ -72,7 +71,6 @@ JGL070421
 
 <!-- pàgina 3 -->
 
-JGL070421 
 
 **<mark>- Exp. 923/21.-</mark>** <mark>Aprovar, de conformitat amb l’informe emès per l’Arquitecta Tècnica Municipal, la devolució sol·licitada pel Sr. xxxx, en representació de la Comunitat de Propietaris, de la fiança constituïda en el seu dia, per respondre les obres de modificació d'escomesa d'aigua al carrer Matas, xxx (Exp. 2393/20).</mark> 
 
@@ -106,7 +104,6 @@ _<mark>10.1. Un cop extingides les autoritzacions, els/les titulars de parades i
 
 <!-- pàgina 4 -->
 
-JGL070421 
 
 <mark>Vist l'informe tècnic que consta a l'expedient,  i revisada la documentació requerida i aportada segons s’estableix a l’article 7.1 de l’ordenança reguladora, s'acorda:</mark> 
 

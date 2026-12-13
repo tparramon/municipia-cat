@@ -112,7 +112,6 @@ ACORDA:
 
 2.- Trametre a l’Àrea Metropolitana de Barcelona les fitxes corresponents, documentació relativa a les despeses derivades dels contractes de neteja viària del municipi, neteja de dependències i manteniment d’espais verds i altra documentació relativa a les actuacions indicades. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 1169/2025. CONTRACTACIÓ MENOR DE SERVEIS PER LA DINAMITZACIÓ EN PUNTS PRESENCIALS PER L'ASSESSORAMENT DEL PRESSUPOSTOS PARTICIPATIUS 2025** 
 
@@ -130,7 +129,6 @@ Tercer. Designar responsable del contracte al regidor de participació, Pau Seda
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte 220250002613 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 1178/2025. CONTRACTACIONS. CONTRACTE MENOR SERVEI D'ATENCIÓ SOCIOEDUCATIVA A LA LLAR** 
 
@@ -142,7 +140,6 @@ Tercer. Designar responsable del contracte Anna Bassols Duran, Coordinadora de S
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte 220250002026. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 638/2025. LLICÈNCIA D'OBRA MAJOR** 
 
@@ -166,7 +163,6 @@ El titular de la llicència està obligat a comunicar als Serveis Tècnics Munic
 
 3.-IMPOSTOS, TAXES I FIANCES PRESSUPOST OBRA 15.680€ Ordenança Fiscal 5 ICIO: 627,20€ Ordenança Fiscal 23 Taxa de llicència urbanística: 156,80€ Ordenança fiscal 8 Ocupació via pública: 0€ Fiances art.16 OME: Aval elements urbanístics públics malmesos: 0€ 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 323/2025. LLICÈNCIA D'OBRA MAJOR** 
 
@@ -186,7 +182,6 @@ Concedir a MªN. N. D. la llicència per executar obres a la finca situada a avd
 
 4.-IMPOSTOS, TAXES I FIANCES PRESSUPOST OBRA 38.400€ Ordenança Fiscal 5 ICIO: 1.536€ Ordenança Fiscal 23 Taxa de llicència urbanística: 384€ Ordenança fiscal 8 Ocupació via pública: 0€ Fiances art.16 OME: Aval elements urbanístics públics malmesos: 0€ 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 792/2025. LLICÈNCIA D'OBRA MAJOR** 
 
@@ -212,7 +207,6 @@ El titular de la llicència està obligat a comunicar als Serveis Tècnics Munic
 
 Aval elements urbanístics públics malmesos: 0€ 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 1372/2024. JUSTIFICACIÓ PER PART DE CREU ROJA DEL CONVENI 2024 CORRESPONENT A TARGETES DE PREPAGAMENT.** 
 
@@ -224,7 +218,6 @@ Donar conformitat a la memòria d’activitats i justificació econòmica, prese
 
 Abonar l’import de 4.800 euros corresponent al 50% restant del total de l’import del conveni. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 1371/2024. JUSTIFICACIÓ PER PART DE CREU ROJA DEL CONVENI 2024 CORRESPONENT A KITS.** 
 
@@ -240,7 +233,6 @@ ACORDA:
 
 2.- Abonar l’import de 2.363,09 euros, atès que l’import justificat és inferior al de la subvenció atorgada. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 1370/2024. JUSTIFICACIÓ PER PART DE CREU ROJA DEL CONVENI CORRESPONENT A PROJECTE DE COL·LABORACIÓ 2024.** 
 
@@ -252,7 +244,6 @@ ACORDA:
 
 2.- Abonar l’import de 2.500 euros corresponent al 50% restant del total de l’import del conveni. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 1310/2025. DESPESA - RELACIÓ DE FACTURES.** 
 
@@ -260,7 +251,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar les relacions comptables de factures que consten a l’expedient, per un import total de 235.359,01 euros, en els termes que s’indiquen a l’informe d’intervenció. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- EXPEDIENT 1124/2025. ESTABLIMENT PREU PÚBLIC.** 
 
@@ -282,7 +272,6 @@ Primer.- Aprovar l’establiment del preu públic per a la venda de tasses de Ti
 
 Segon.- Publicar el present acord al Butlletí Oficial de la Província. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 1140/2025. INCLUSIÓ ESPAI DIÒPTRIA A LA XARXA DE REFUGIS CLIMÀTICS DE L'AMB** 
 
@@ -292,7 +281,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 3.- Autoritzar al Sr. Alcalde President, Isaac Salvatierra Pujol, per signar quants documents siguin necessaris per a l’efectiu compliment de l’anterior acord. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **15.-EXPEDIENT 807/2025. LICITACIÓ SERVEI DE MILLORA PAISATGÍSTICA ALS PARTERRES LATERALS DEL CARRER LES COSTES DE TIANA** 
 
@@ -330,7 +318,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 **Cinquè.** Notificar aquest acord als candidats que han participat en el procediment. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 494/2023. APROVACIÓ PROTOCOL INTERN PER A LA PREVENCIÓ, DETECCIÓ, ACTUACIÓ, SEGUIMENT I REPARACIÓ DAVANT SITUACIONS D'ASSETJAMENT SEXUAL.** 
 
@@ -342,7 +329,6 @@ Vist l’Informe tècnic que consta a l’expedient, la Junta de Govern Local AC
 
 Aprovar el Protocol intern per a la prevenció, detecció, actuació, seguiment i reparació davant situacions d'assetjament sexual per raó de sexe, orientació sexual, identitat de gènere i expressió de gènere de l’Ajuntament de Tiana, segons text que consta a l’expedient. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **TEMES SOBREVINGUTS** 
 

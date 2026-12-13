@@ -85,7 +85,6 @@ ENGIAUX S.L VISIO SOLAR S.L ECOTELIA SERVICIOS ENERGETICOS, SL RENOVALTI 2017 SL
 
 GREENING INGENIERÍA CIVIL Y AMBIENTAL SL 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -107,15 +106,12 @@ Vist que l’empresa presenta la documentació justificativa i en sessió de 23 
 
 Vist que la Mesa de contractació tal i com preveu la Llei de contractes accepta l’oferta i fa la classificació de les empreses presentades per elevar-ho posteriorment a la Junta de Govern, quedant de la següent manera: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -149,7 +145,6 @@ Atès que l’Associació Amics de Balenyà amb NIF G08493454 presta un servei d
 
 Atès que l’Ajuntament no presta de forma directe aquest mateix servei. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -181,7 +176,6 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 **PRIMER** .- Autoritzar i disposar el pagament de la despesa corresponent a la subvenció de l’exercici 2023 a la Fundació Abadia de Montserrat,  per la quantitat de 1.500,00 euros, segons conveni aprovat el 2021, reservant el crèdit pressupostari corresponent a la partida 330 48922 SUBVENCIO ABADIA DE MONTSERRAT del pressupost de despeses de l’ajuntament de Balenyà per a l’exercici de 2023. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -215,7 +209,6 @@ Per tal de donar compliment a les previsions contemplades en l’aprovació del 
 
 **Segon.-** AUTORITZAR I DISPOSAR una despesa per l’import total de dos mil cinc-cents euros (2.500,00 €) amb càrrec a la partida PROJECTE AJUDA AL TERCER MÓN 231 48007, del pressupost 2023. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 9 -->
 
@@ -243,7 +236,6 @@ Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –
 
 La subvenció atorgada serà compatible amb qualsevol altra concedida per altres administracions o ens públics o privats. Tanmateix, l’import total de 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 10 -->
 
@@ -277,5 +269,4 @@ QUART.- Notificar el present acord a l’interessat.
 
 # **L’ ALCALDE LA SECRETÀRIA** 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

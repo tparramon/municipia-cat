@@ -71,7 +71,6 @@ Vist el projecte d’obra ordinària titulat **“Ampliació de la capacitat de 
 
 En el Pressupost municipal vigent hi ha consignació suficient per atendre aquesta despesa en la partida corresponent. 
 
-Ajuntament de Copons c/Àngel Guimerà,8 – 08289 Copons (Barcelona) T.938 090 000 www.copons.cat NIF P-0807000-E
 
 <!-- pàgina 3 -->
 
@@ -95,7 +94,6 @@ Vist el projecte d’obra ordinària titulat **“Annex al projecte de Rehabilit
 
 En el Pressupost municipal vigent hi ha consignació suficient per atendre aquesta despesa en la partida corresponent. 
 
-Ajuntament de Copons c/Àngel Guimerà,8 – 08289 Copons (Barcelona) T.938 090 000 www.copons.cat NIF P-0807000-E
 
 <!-- pàgina 4 -->
 
@@ -125,7 +123,6 @@ Avui, i vull dir avui, dimecres dia 22 de maig em sento traït per tot el que ha
 
 Per les teves paraules, el teus compromisos, allò que em va engrescar per formar part d’un equip. 
 
-Ajuntament de Copons c/Àngel Guimerà,8 – 08289 Copons (Barcelona) T.938 090 000 www.copons.cat NIF P-0807000-E
 
 <!-- pàgina 5 -->
 
@@ -152,4 +149,3 @@ Signat digitalment per TCAT P Francesc Salamé Sabater - DNI 38407227X Data: 201
 
 Firmado digitalmente por CPISR-1 C Albert Rica Villagra CPISR-1 C Nombre de reconocimiento (DN): c=ES, o=Ajuntament de Copons, ou=Vegeu Albert Rica https://www.aoc.cat/CATCert/Regulacio, ou=Secretaria, sn=Rica Villagra, givenName=Albert, serialNumber=46589532L, cn=CPISR-1 C Albert Rica Villagra Villagra Fecha: 2019.05.23 08:30:31 +02'00' 
 
-Ajuntament de Copons c/Àngel Guimerà,8 – 08289 Copons (Barcelona) T.938 090 000 www.copons.cat NIF P-0807000-E

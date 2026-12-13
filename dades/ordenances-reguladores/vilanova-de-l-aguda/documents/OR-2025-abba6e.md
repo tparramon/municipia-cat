@@ -79,7 +79,6 @@ Es considera part integrant de l’obra tota instal·lació que hi doni servei e
 
 **Ajuntament de Vilanova de l'Aguda** 
 
-Carrer Major 30, VILANOVA DE L'AGUDA. 25749 (Lleida). Tel. 973462177. Fax: 973460927
 
 <!-- pàgina 3 -->
 
@@ -106,7 +105,6 @@ En les obres de titularitat pública que aquest ajuntament sigui el productor - 
 
 **Ajuntament de Vilanova de l'Aguda** 
 
-Carrer Major 30, VILANOVA DE L'AGUDA. 25749 (Lleida). Tel. 973462177. Fax: 973460927
 
 <!-- pàgina 4 -->
 
@@ -224,7 +222,6 @@ Aprovada inicialment l'Ordenança municipal reguladora de **_<u>número 7, sobre
 
 **Ajuntament de Vilanova de l'Aguda** 
 
-Carrer Major 30, VILANOVA DE L'AGUDA. 25749 (Lleida). Tel. 973462177. Fax: 973460927
 
 <!-- pàgina 8 -->
 
@@ -241,7 +238,6 @@ El que es fa públic per a general coneixement, en compliment del preceptuat en 
 
 **Ajuntament de Vilanova de l'Aguda** 
 
-Carrer Major 30, VILANOVA DE L'AGUDA. 25749 (Lleida). Tel. 973462177. Fax: 973460927 
 
 Signat per: Diputació de Lleida 
 

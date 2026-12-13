@@ -59,7 +59,6 @@ Página **1** de **9**
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/21, de data 27/12/2017 19:30:00_ 
 
 ## **1. Aprovació de l’acta anterior.** 
 
@@ -85,11 +84,9 @@ R.E – 1-2017-002603-2 – Es rep provinent de l’Àrea de Cooperació Local d
 
 L’Alcalde explica que ha rebut per correu electrònic el document del Pla Local de Seguretat Viària de les Preses, en la seva versió inicial, redactat per l’empresa INTRA, fruït del conveni de col·laboració signat per l’Ajuntament amb el Servei Català de Trànsit, pendent ara de les consideracions que es creguin necessàries amb caràcter previ a acordar la seva aprovació pel consistori. 
 
-Página **2** de **9**
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/21, de data 27/12/2017 19:30:00_ 
 
 L’alcalde explica que des de SOREA s’ha tramès, també per correu electrònic, un llistat de persones que no estan al corrent del subministrament domèstic d’aigua. Es procedirà a demanar informe als Serveis Socials (Consell Comarcal) per identificar les persones que es trobin en situació d’exclusió residencial (article 5.10 de la Llei de mesures urgents per afrontar l’emergència en l’àmbit de l’habitatge i la pobresa energètica). 
 
@@ -113,11 +110,9 @@ Petició del Gremi Associat de Venedors Ambulants per dur a terme a les Preses e
 
 Vist que per motius d’urgència l’Alcaldia va aprovar els decrets que es relacionen tot seguit: 
 
-Página **3** de **9**
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/21, de data 27/12/2017 19:30:00_ 
 
 - **_Decret d'Alcaldia núm. 51/2017, de data 10 de juliol de 2017_** : Mitjançant aquest Decret es concedeix Llicència d'obres urgent per fer una rasa més profunda per passar un tub d'aigua al camí de les Llongaines. 
 
@@ -149,11 +144,9 @@ _Tercer.-_ Fer constar que hi ha hagut reintegraments a favor d’aquest Ajuntam
 
 _Quart.-_ Expedir les corresponents ordres de pagament contra la Tresoreria municipal en favor de les persones interessades que es detallen a les relacions de referència, d’acord amb la previsió i disponibilitats de la Tresoreria. 
 
-Página **4** de **9**
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/21, de data 27/12/2017 19:30:00_ 
 
 ## **6. Proposta d'aprovació d'una subvenció de solidaritat en favor del Pare JSR pel finançament de portes i finestres per la construcció de 3 classes a Nassablé.** 
 
@@ -187,11 +180,9 @@ _Cinquè_ .- Comunicar aquest acord al Sr. JSR.
 
 Amb data en data 12 de desembre de 2017 (RE núm. E/000039-2017), l’Agencia de residus de Catalunya, ens fa traslladar l’informe per l’emmagatzematge de residus perillosos de l’empresa CARTOLOT SA ubicada a la carretera del Corb, 6 de les 
 
-Página **5** de **9**
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/21, de data 27/12/2017 19:30:00_ 
 
 Preses, que en data 19 de juliol de 2017, els van sol·licitar l’autorització per emmagatzemar residus perillosos per un termini de temps superior a 6 mesos. 
 
@@ -217,11 +208,9 @@ _Cinquè.-_ Notificar el present acord a l’empresa CARTOLOT SA i al Consorci d
 
 Prèvia declaració d’urgència proposada per la Presidència i aprovada per unanimitat dels assistents, i de conformitat amb els articles 103.3 del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, i l’article 82.3 del ROF, es tracten les propostes següents: 
 
-Página **6** de **9**
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/21, de data 27/12/2017 19:30:00_ 
 
 ## **8.1. Proposta d'aprovació d'una subvenció a favor de l'entitat els Amics de les Preses per l'any 2017.** 
 
@@ -255,11 +244,9 @@ I d’una altra part:
 
 **Segon.-** L’Ajuntament es compromet  a  subvencionar aquestes activitats amb la quantitat que es detalla a continuació: 
 
-Página **7** de **9**
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/21, de data 27/12/2017 19:30:00_ 
 
 |**Núm.**|**SUBVENCIÓ**|
 |---|---|
@@ -296,11 +283,9 @@ _Quart.-_ Comunicar aquest acord als Amics de les Preses.
 
 No hi ha precs ni preguntes. 
 
-Página **8** de **9**
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/21, de data 27/12/2017 19:30:00_ 
 
 I no havent-hi cap altre assumpte a tractar, el Sr. alcalde aixeca la sessió, essent les 22:10 h de la nit, i per a constància del que s’hi ha tractat i dels acords presos, estenc aquesta acta que signa el Sr. alcalde i la certifico amb la meva signatura. 
 
@@ -310,5 +295,4 @@ En dono fe SECRETARIA INTERVENCIÓ Rafael Berga Vayreda
 
 Les Preses, data de la signatura electrònica. 
 
-Página **9** de **9**
 

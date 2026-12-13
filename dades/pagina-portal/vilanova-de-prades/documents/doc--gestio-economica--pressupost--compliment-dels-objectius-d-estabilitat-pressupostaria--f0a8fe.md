@@ -69,7 +69,6 @@ en la LOEPSF (OM).
 dià
 HP Ajuntament de
 
-Vilanova de Prades
 
 e El document que apareix a l'oficina Virtual de coordinació financera amb
 les entitats locals, pel qual es materialitzen les obligacions de
@@ -119,8 +118,6 @@ disposarà d'aquesta partida fins que no sigui necessari.
 
 <!-- pàgina 3 -->
 
-Ajuntament de
-Vilanova de Prades
 
 Informo que el pressupost general s'ha elaborat observant les prescripcions
 legals aplicables i conté les previsions racionals per atendre les obligacions i els
@@ -166,8 +163,6 @@ vvvyvv.vilanovadeprades.cat
 
 <!-- pàgina 4 -->
 
-Ajuntament de
-Vilanova de Prades
 
 3.2.3. Càlcul de la capacitat o necessitat de finançament
 
@@ -218,8 +213,6 @@ vvyvv.vilanovadeprades.cat
 
 <!-- pàgina 5 -->
 
-Ajuntament de
-Vilanova de Prades
 
 de recaptació avalades per canvis normatius) i les obligacions reconegudes
 
@@ -290,8 +283,6 @@ vvvyy.vilanovadeprades.cat
 
 <!-- pàgina 6 -->
 
-Ajuntament de
-Vilanova de Prades
 
 L'import corresponent a la despesa finançada amb fons finalistes provinents
 d'administracions públiques no s'hi ha computat la subvenció dels interessos
@@ -340,8 +331,6 @@ vvvvyy.vilanovedeprades.cat
 
 <!-- pàgina 7 -->
 
-Ajuntament de
-Vilanova de Prades
 
 reguladora de les hisendes locals. Per la qual cosa, es compleix l'objectiu del
 
@@ -351,8 +340,6 @@ Vilanova de Prades, 1 de desembre de 2017
 
 El Secretari 4
 
-Ajuntament de
-Vilanova de Prades
 
 Joan Anton Font Monclús
 

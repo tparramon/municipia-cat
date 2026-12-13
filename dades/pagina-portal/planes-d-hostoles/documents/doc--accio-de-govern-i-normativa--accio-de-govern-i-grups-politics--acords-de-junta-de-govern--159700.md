@@ -72,7 +72,6 @@ Oberta la sessió per la presidència, una vegada comprovada l’existència de 
 
 <!-- pàgina 2 -->
 
-Document anonimitzat 
 
 ## **<mark>1.JUNTA DE GOVERN LOCAL APROVACIÓ DE LES ACTES ANTERIORS</mark>** 
 
@@ -109,7 +108,6 @@ Atès que actualment existeix consignació suficient a les patides del Pressupos
 
 <!-- pàgina 3 -->
 
-Document anonimitzat 
 
 Que per l’import del contracte aquest es tramitarà com a contracte menor i de conformitat amb l’article 118.3 de la Llei 9/2017 de 8 de novembre de Contractes del Sector Públic es posa de manifest que el contractista no ha subscrit més contractes menors que superin la xifra de 15.000 euros així com tampoc s’ està alterant l’objecte del contracte per evitar l’aplicació de les regles generals de contractació. 
 
@@ -145,7 +143,6 @@ La Junta de Govern Local es dona per **assabentada.**
 
 <!-- pàgina 4 -->
 
-Document anonimitzat 
 
 ## **5.ACTIVITATS ESPORTIVES** 
 
@@ -183,7 +180,6 @@ Vist l’informe favorable de l’arquitecte de data 2 de gener de 2023 i d’ac
 
 <!-- pàgina 5 -->
 
-Document anonimitzat 
 
 “ Donat que l’article 9 bis del text refós de la Llei d’urbanisme preveu la instal·lació de plaques solars sobre les cobertes sense la modificació dels instruments de planejament, i que l’article 187 preveu que no és un acte de llicència prèvia s’emet informe **FAVORABLE** sobre la sol·licitud, amb inclusió de les següents condicions: 
 
@@ -279,7 +275,6 @@ L’import de la present liquidació s’haurà de satisfer en període voluntar
 
 <!-- pàgina 7 -->
 
-Document anonimitzat 
 
 - a) Les notificacions de l’1 al 15, fins el dia 20 del mes següent. 
 
@@ -325,7 +320,6 @@ Vist l’informe favorable de l’arquitecte de data 3 de gener de 2023 i d’ac
 
 <!-- pàgina 8 -->
 
-Document anonimitzat 
 
 Terminis: 
 
@@ -373,7 +367,6 @@ Posat a debat, s’aprova per unanimitat.
 
 <!-- pàgina 9 -->
 
-Document anonimitzat 
 
 **10.- PATRIMONI. CONCESSIONS. DRETS FUNERARIS.** 
 
@@ -408,7 +401,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 10 -->
 
-Document anonimitzat 
 
 |**11.-**|**RELACIÓ DE DESPESES**<br>**FACTURES**|
 |---|---|
@@ -457,7 +449,6 @@ Document anonimitzat
 
 <!-- pàgina 11 -->
 
-Document anonimitzat 
 
 |F/2022/1966|29/12/2022|9,22123E+15|CURENERGIA<br>COMERCIALIZADOR DE<br>ULTIMO RECURSO, SAU|12,76|
 |---|---|---|---|---|

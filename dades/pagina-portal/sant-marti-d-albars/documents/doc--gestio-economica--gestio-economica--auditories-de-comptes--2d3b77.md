@@ -65,7 +65,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023
 
 <!-- pàgina 6 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 ## **ABREVIACIONS** 
 
@@ -75,7 +74,6 @@ EACAT Extranet de les administracions catalanes LOEPSF Llei orgànica 2/2012, de
 
 <!-- pàgina 7 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 ## **1. INTRODUCCIÓ** 
 
@@ -99,7 +97,6 @@ Les conclusions de l’informe inclouen les observacions més significatives i l
 
 <!-- pàgina 8 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 ## **1.2. TRAMESA I SITUACIÓ DEL COMPTE GENERAL DELS EXERCICIS 2004-2021** 
 
@@ -145,7 +142,6 @@ En el gràfic següent es mostra l’evolució del grau de tramesa del Compte ge
 
 <!-- pàgina 9 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 **Gràfic 1. Evolució de la tramesa del Compte general dins de termini (per exercicis)** 
 
@@ -167,7 +163,6 @@ Del període del treball realitzat, des de l’any 2004 fins al 2021, la Sindica
 
 <!-- pàgina 10 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 nacions. El nombre de recomanacions per exercicis i la seva evolució consta en el gràfic següent: 
 
@@ -193,7 +188,6 @@ En l’annex 4.1 es detallen els 43 títols els quals s’han assignats a cada r
 
 <!-- pàgina 11 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 El nombre d’informes en què s’ha inclòs cadascuna d’aquestes recomanacions es detalla en el quadre següent: 
 
@@ -241,7 +235,6 @@ Destaquen, perquè apareixen en els 18 informes analitzats, les recomanacions so
 
 <!-- pàgina 12 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 ## **2.1.1. Finalitat de les recomanacions** 
 
@@ -280,7 +273,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 13 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 Com es pot veure en el quadre anterior hi ha 2 temàtiques que destaquen de la resta, que són les relacionades amb les qüestions comptables i amb la tramesa dels comptes. 
 
@@ -306,7 +298,6 @@ De les 43 recomanacions efectives que s’han inclòs en els diferents informes 
 
 <!-- pàgina 14 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 En els apartats següents s’analitzen les recomanacions que estan en cada una de les situacions descrites en el paràgraf anterior i en l’annex 4.3 es detalla l’estat individual de cada una d’elles. 
 
@@ -334,7 +325,6 @@ En conseqüència, hi ha 18 recomanacions que no són vigents en l’informe de 
 
 <!-- pàgina 15 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 **Quadre 5. Recomanacions no vigents en l’informe del Compte general de les corporacions locals de l’exercici 2021** 
 
@@ -372,7 +362,6 @@ En el quadre següent es mostra, per temàtiques, la distribució de l’estat d
 
 <!-- pàgina 16 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 **Quadre 6. Finalitat de les recomanacions no vigents** 
 
@@ -416,7 +405,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 17 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 Pel que fa als destinataris de les recomanacions no vigents, en el quadre següent figura el detall del nombre i percentatge d’aquestes amb relació a les 43 recomanacions incloses a tots els informes: 
 
@@ -453,7 +441,6 @@ Per a les 13 recomanacions que s’han analitzat s’ha determinat un grau d’a
 
 <!-- pàgina 18 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 - No aplicada: No s’ha observat cap canvi de tendència en el comportament dels ens a què es dirigia. 
 
@@ -490,7 +477,6 @@ En els gràfics següents es representa de manera agrupada el grau d’implement
 
 <!-- pàgina 19 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 **Gràfic 4. Proporció del grau d’implementació per destinatari** 
 
@@ -514,7 +500,6 @@ Els ens locals són els destinataris als quals es dirigeixen més recomanacions.
 
 <!-- pàgina 20 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 Pel que fa a la temàtica, les 2 que s’havien destacat anteriorment com les principals que incloïen més recomanacions –Tramesa dels comptes per EACAT i les qüestions comptables, millora de contingut i validació dels fitxers– han assolit un percentatge d’implementació del 50% i del 60%, respectivament. La resta difereixen una mica en funció de la temàtica però predominen les assolides parcialment. 
 
@@ -543,7 +528,6 @@ Si es tenen en compte els ens a què anaven dirigides les recomanacions i millor
 
 <!-- pàgina 21 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 ## **3.1. OBSERVACIONS** 
 
@@ -571,7 +555,6 @@ D’entre les recomanacions que no han estat aplicades cal destacar-ne dues de r
 
 <!-- pàgina 22 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 habilitació de caràcter nacional, en especial dels relacionats amb l’exercici de les funcions del control intern i de la tresoreria. 
 
@@ -739,7 +722,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 32 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 ## **4.3. ESTAT DE LES RECOMANACIONS** 
 
@@ -774,7 +756,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023
 
 <!-- pàgina 33 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 |Referència|Títols de les recomanacions|Estat|
 |---|---|---|
@@ -813,7 +794,6 @@ n/d: No s’ha pogut verificar l’estat d’implementació de la recomanació.
 
 <!-- pàgina 34 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 36/2023 
 
 ## **APROVACIÓ DE L’INFORME** 
 

@@ -61,11 +61,8 @@ P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30
 
 <!-- pàgina 2 -->
 
-ÒRGAN 
 
-DOCUMENT DEC 
 
-EXPEDIENT X2023000102 
 
 RECURSOS HUMANS 
 
@@ -104,15 +101,11 @@ De conformitat amb la Base novena, un cop superat el període en pràctiques de 
 
 En virtut de l’anterior, **RESOLC:** 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 3 -->
 
-ÒRGAN 
 
-DOCUMENT DEC 
 
-EXPEDIENT X2023000102 
 
 RECURSOS HUMANS 
 
@@ -165,15 +158,11 @@ SIGNATURES 1.- FRANCESC XAVIER CASANOVAS BUSQUETS (TCAT) (Alcalde), 11/07/2023 1
 
 - I, en general, altres de caràcter similar que li siguin atribuïdes. 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 4 -->
 
-ÒRGAN 
 
-DOCUMENT DEC 
 
-EXPEDIENT X2023000102 
 
 RECURSOS HUMANS 
 
@@ -194,5 +183,4 @@ AJUNTAMENT DE SANT ANDREU SALOU
 
 Document datat i signat electrònicament. 
 
-P laça de l'Església s/n · 17454 · T elèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 

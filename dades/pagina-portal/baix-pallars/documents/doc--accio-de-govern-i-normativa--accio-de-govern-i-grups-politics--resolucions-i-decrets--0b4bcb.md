@@ -88,9 +88,7 @@ Exercici comptable: 2021
 
 <!-- pàgina 3 -->
 
-Pàgina: 3 
 
-Data: 20/10/2021 
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
@@ -125,9 +123,7 @@ Exercici comptable: 2021
 
 **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 4 
 
-Data: 20/10/2021 
 
 Exercici comptable: 2021 
 
@@ -159,9 +155,7 @@ Exercici comptable: 2021
 
 <!-- pàgina 5 -->
 
-Pàgina: 5 
 
-Data: 20/10/2021 
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
@@ -197,11 +191,9 @@ Exercici comptable: 2021
 
 <!-- pàgina 6 -->
 
-Pàgina: 6 
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Data: 20/10/2021 
 
 Exercici comptable: 2021 
 

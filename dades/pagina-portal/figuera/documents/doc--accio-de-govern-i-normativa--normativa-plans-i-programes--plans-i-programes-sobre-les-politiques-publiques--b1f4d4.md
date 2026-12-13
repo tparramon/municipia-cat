@@ -110,8 +110,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 3 -->
@@ -145,8 +143,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 4 -->
@@ -186,8 +182,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 5 -->
@@ -225,8 +219,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 6 -->
@@ -258,8 +250,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 7 -->
@@ -296,11 +286,9 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 8 -->
@@ -339,8 +327,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 9 -->
@@ -398,8 +384,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 10 -->
@@ -451,8 +435,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 11 -->
@@ -486,8 +468,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 12 -->
@@ -533,11 +513,9 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 13 -->
@@ -583,8 +561,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 14 -->
@@ -622,8 +598,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 15 -->
@@ -659,8 +633,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 16 -->
@@ -704,8 +676,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 17 -->
@@ -749,8 +719,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 18 -->
@@ -782,8 +750,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 19 -->
@@ -843,8 +809,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 20 -->
@@ -916,8 +880,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 21 -->
@@ -961,8 +923,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 22 -->
@@ -1000,8 +960,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 23 -->
@@ -1021,8 +979,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 24 -->
@@ -1050,8 +1006,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 25 -->
@@ -1091,8 +1045,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 26 -->
@@ -1132,8 +1084,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 27 -->
@@ -1181,8 +1131,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 28 -->
@@ -1222,8 +1170,6 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 
 <!-- pàgina 29 -->
@@ -1269,7 +1215,5 @@ AJUNTAMENT DE LA FIGUERA                                                        
 P4305900E – Plaça de la Vila, 4 – La Figuera 43736  http://www.figuera.altanet.org/ - aj.figuera@altanet.org – Tel. 977825201 – Fax 977825258 – INE 430580 – DIR3 L01430580 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Porqueres Giral - DNI ** (SIG) el dia 21/03/2023 a les 08:49:40
 ```
 

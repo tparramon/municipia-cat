@@ -80,7 +80,6 @@ Doc.original signat per: JOAN SOLÀ BOSCH 29/10/2024, Jose Luis Armenter Ferrand
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 04/11/2027 Data creació còpia: Original electrònic / Còpia electrònica autèntica 04/11/2024 09:23:50 CODI SEGUR DE VERIFICACIÓ Pàgina 2 de 6 
 
-`*0EU7MTFSSYR4BLS1984YVZALP1Z22KC6*` 0EU7MTFSSYR4BLS1984YVZALP1Z22KC6
 
 <!-- pàgina 3 -->
 
@@ -115,7 +114,6 @@ Doc.original signat per: JOAN SOLÀ BOSCH 29/10/2024, Jose Luis Armenter Ferrand
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 04/11/2027 Original electrònic / Còpia electrònica autèntica CODI SEGUR DE VERIFICACIÓ 
 
-`*0EU7MTFSSYR4BLS1984YVZALP1Z22KC6*` 0EU7MTFSSYR4BLS1984YVZALP1Z22KC6 
 
 Data creació còpia: 04/11/2024 09:23:50 Pàgina 3 de 6
 
@@ -150,9 +148,7 @@ Doc.original signat per: JOAN SOLÀ BOSCH 29/10/2024, Jose Luis Armenter Ferrand
 
 Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 04/11/2027 Original electrònic / Còpia electrònica autèntica CODI SEGUR DE VERIFICACIÓ 
 
-`*0EU7MTFSSYR4BLS1984YVZALP1Z22KC6*` 0EU7MTFSSYR4BLS1984YVZALP1Z22KC6 
 
-Data creació còpia: 04/11/2024 09:23:50 Pàgina 4 de 6
 
 <!-- pàgina 5 -->
 
@@ -193,7 +189,6 @@ Document electrònic garantit amb signatura electrònica. Podeu verificar la sev
 
 0EU7MTFSSYR4BLS1984YVZALP1Z22KC6 
 
-Data creació còpia: 04/11/2024 09:23:50 Pàgina 5 de 6
 
 <!-- pàgina 6 -->
 
@@ -236,4 +231,3 @@ Document electrònic garantit amb signatura electrònica. Podeu verificar la sev
 
 0EU7MTFSSYR4BLS1984YVZALP1Z22KC6 
 
-Data creació còpia: 04/11/2024 09:23:50 Pàgina 6 de 6

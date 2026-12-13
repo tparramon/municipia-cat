@@ -58,7 +58,6 @@ E2021000771 27/08/2021 CONSELL COMARCAL DE L'ALT EMPORDÀ 1.034,49€ AS: Medi a
 
 ÒRGAN AJUNTAMENT 
 
-EXPEDIENT X2021000287 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 719061e5-d906-4f26-8f82-dd61c6f10b47 Origen: Ciutadà Identificador document original: ES_L01081000_2021_13834818 Data d'impressió: 24/01/2022 19:51:43 Pàgina 2 de 18 
 
@@ -77,7 +76,6 @@ OB:https://pl6.eacat.cat/group/aoc/overtramits?ensActiu=1705190004&id=7199838" E
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000287 
 
 Codi Segur de Verificació: 719061e5-d906-4f26-8f82-dd61c6f10b47 Origen: Ciutadà Identificador document original: ES_L01081000_2021_13834818 Data d'impressió: 24/01/2022 19:51:43 Pàgina 3 de 18 
 
@@ -125,7 +123,6 @@ SIGNATURES 1.- OLGA SERRATS JUANOLA (AUT) (Secretària - Interventora), 10/09/20
 
 ÒRGAN AJUNTAMENT 
 
-EXPEDIENT X2021000287 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 719061e5-d906-4f26-8f82-dd61c6f10b47 Origen: Ciutadà Identificador document original: ES_L01081000_2021_13834818 Data d'impressió: 24/01/2022 19:51:43 Pàgina 4 de 18 
 
@@ -144,7 +141,6 @@ E2021000726 06/08/2021 GESTORIA ALBERT ASSESSORIA CONSULTORIA, S.L.P. 604,38€ 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 719061e5-d906-4f26-8f82-dd61c6f10b47 Origen: Ciutadà Identificador document original: ES_L01081000_2021_13834818 Data d'impressió: 24/01/2022 19:51:43 Pàgina 5 de 18 
 
-EXPEDIENT X2021000287 
 
 AJUNTAMENT 
 
@@ -165,7 +161,6 @@ El Ple es dona per assabentat. **3.- Aprovació de despeses**
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 719061e5-d906-4f26-8f82-dd61c6f10b47 Origen: Ciutadà Identificador document original: ES_L01081000_2021_13834818 Data d'impressió: 24/01/2022 19:51:43 Pàgina 6 de 18 
 
-EXPEDIENT X2021000287 
 
 - SIGNATURES 1.- OLGA SERRATS JUANOLA (AUT) (Secretària - Interventora), 10/09/2021 11:06 
 
@@ -220,7 +215,6 @@ De conformitat amb el que estableix l’article 42 del Reglament d'Organització
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000287 
 
 AJUNTAMENT 
 
@@ -267,7 +261,6 @@ SIGNATURES 1.- OLGA SERRATS JUANOLA (AUT) (Secretària - Interventora), 10/09/20
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 719061e5-d906-4f26-8f82-dd61c6f10b47 Origen: Ciutadà Identificador document original: ES_L01081000_2021_13834818 Data d'impressió: 24/01/2022 19:51:43 Pàgina 8 de 18 
 
-EXPEDIENT X2021000287 
 
 AJUNTAMENT 
 
@@ -345,7 +338,6 @@ SIGNATURES 1.- OLGA SERRATS JUANOLA (AUT) (Secretària - Interventora), 10/09/20
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000287 
 
 Codi Segur de Verificació: 719061e5-d906-4f26-8f82-dd61c6f10b47 Origen: Ciutadà Identificador document original: ES_L01081000_2021_13834818 Data d'impressió: 24/01/2022 19:51:43 Pàgina 10 de 18 
 
@@ -390,7 +382,6 @@ SIGNATURES 1.- OLGA SERRATS JUANOLA (AUT) (Secretària - Interventora), 10/09/20
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000287 
 
 AJUNTAMENT 
 
@@ -445,7 +436,6 @@ Atès que com a conseqüència de la suspensió de les regles fiscals, les entit
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 719061e5-d906-4f26-8f82-dd61c6f10b47 Origen: Ciutadà Identificador document original: ES_L01081000_2021_13834818 Data d'impressió: 24/01/2022 19:51:43 Pàgina 12 de 18 
 
-EXPEDIENT X2021000287 
 
 SIGNATURES 1.- OLGA SERRATS JUANOLA (AUT) (Secretària - Interventora), 10/09/2021 11:06 2.- ENRIC GIRONELLA COLOMER (AUT) (Alcalde), 10/09/2021 11:06 
 
@@ -480,7 +470,6 @@ Olga Serrats Juanola, interventora de l’Ajuntament de Cistella, en l’exercic
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000287 
 
 AJUNTAMENT 
 
@@ -548,7 +537,6 @@ Import del pendent de pagament (dins període legal): 13.998,17 Import del pende
 
 ÒRGAN AJUNTAMENT 
 
-EXPEDIENT X2021000287 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 719061e5-d906-4f26-8f82-dd61c6f10b47 Origen: Ciutadà Identificador document original: ES_L01081000_2021_13834818 Data d'impressió: 24/01/2022 19:51:43 Pàgina 15 de 18 
 
@@ -591,7 +579,6 @@ Les dades corresponents al 2on trimestre de 2021 són les següents:
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000287 
 
 AJUNTAMENT 
 
@@ -640,7 +627,6 @@ L’article 10.2 de la Llei 25/2013, de 27 de desembre, d’impuls de la factura
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000287 
 
 Codi Segur de Verificació: 719061e5-d906-4f26-8f82-dd61c6f10b47 Origen: Ciutadà Identificador document original: ES_L01081000_2021_13834818 Data d'impressió: 24/01/2022 19:51:43 Pàgina 17 de 18 
 

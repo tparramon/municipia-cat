@@ -24,7 +24,6 @@ SIGNATURES 1.- TCAT P Rafael Berga Vayreda - DNI (Secretari - Interventor), 29/0
 
 <!-- pàgina 2 -->
 
-REFERÈNCIA 2244-000019-2020 
 
 DOCUMENT DEC 
 
@@ -131,7 +130,6 @@ AJUNTAMENT DE LES PRESES
 
 <!-- pàgina 4 -->
 
-REFERÈNCIA 1046-000011-2020 
 
 DOCUMENT DEC 
 

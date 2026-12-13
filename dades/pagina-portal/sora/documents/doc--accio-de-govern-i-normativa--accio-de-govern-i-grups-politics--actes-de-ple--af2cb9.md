@@ -160,11 +160,9 @@ Es dona coneixement al Ple dels següents temes:
 
 3 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS Núm.: **2025/3** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/3_ORDINARI SETEMBRE _02012025** 
 
@@ -213,13 +211,11 @@ NECESSITAT:
 
 - Professionalització de la gestió: L'agrupació permet accedir a professionals amb una alta qualificació i experiència, cosa que millora la  qualitat de la gestió municipal. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 4
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2025/3** 
 
 **DOCUMENT** 
 
@@ -278,7 +274,6 @@ La Legislació aplicable és la següent:
 
 Per allò exposat i considerant que l’expedient ha seguit el tràmit reglamentari, escau sotmetre la seva aprovació al Ple de la Corporació, que l’ha de sancionar  per majoria absoluta, de conformitat amb l'article 114.3.d) del Text Refós de la  Llei Municipal i de Règim Local de Catalunya aprovat per Decret Legislatiu  2/2003, de 28 d'abril. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 5
 
@@ -335,13 +330,11 @@ Per allò exposat, el Ple de la corporació,
 
 Sotmesa la proposta a debat resulta aprovada per unanimitat dels assistents amb el següent resultat: 4 vots  a favor dels Grups Polítics Junts per Sora- Compromís Municipal 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 6
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS Núm.: **2025/3** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/3_ORDINARI SETEMBRE _02012025** 
 
@@ -394,11 +387,9 @@ Per allò exposat, el Ple de la Corporació,
 
 7 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS Núm.: **2025/3** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/3_ORDINARI SETEMBRE _02012025** 
 
@@ -439,13 +430,11 @@ D’acord amb l'article 50.3 de la Llei de demarcació i de planta judicial, en 
 
 De conformitat amb la disposició addicional del Decret 75/1997, de 18 de  març, pel qual es regula el procediment de creació i modificació de les  agrupacions de secretaries de jutjats de pau, i els criteris interpretatius de la  Direcció General de Registres i del Notariat, tot i que existeixi una Agrupació  de secretaries de jutjats de pau, les funcions de secretari del registre civil de  cada municipi, hauran de ser desenvolupades per la persona que designi  l’Ajuntament, de conformitat amb el que estableix l’article 50.3 de la Llei de  demarcació i planta judicial esmentada. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 8
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS Núm.: **2025/3** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/3_ORDINARI SETEMBRE _02012025** 
 
@@ -488,13 +477,11 @@ Per allò exposat el Ple de Corporació
 
 **<mark>Expedient:</mark>** <mark>49/2024</mark> 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 9
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS Núm.: **2025/3** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/3_ORDINARI SETEMBRE _02012025** 
 
@@ -545,13 +532,11 @@ Sotmesa la proposta a debat i a posterior votació resulta aprovada per  unanimi
 
 **<mark>Expedient:</mark>** <mark>99/2024</mark> 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 10
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS Núm.: **2025/3** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/3_ORDINARI SETEMBRE _02012025** 
 
@@ -595,13 +580,11 @@ Donat que hi hagut una sola instancia, per imperatiu dels principis d’economia
 
 S’escau per consegüent de procedir a l’adjudicació del contracte que ha de recaure en l’únic interessat que ha pres part en la licitació. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 11
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS Núm.: **2025/3** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/3_ORDINARI SETEMBRE _02012025** 
 
@@ -656,13 +639,11 @@ Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimit
 
 **<mark>Expedient:</mark>** <mark>66/2024</mark> 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 12
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS Núm.: **2025/3** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/3_ORDINARI SETEMBRE _02012025** 
 
@@ -713,13 +694,11 @@ Els plans de protecció civil municipals han de ser elaborats i aprovats pels  m
 
 D'acord amb el Decret 155/2014, s'ha elaborat la guia i la plantilla del Document  únic de protecció civil municipal (DUPROCIM) per facilitar la redacció dels plans  de protecció civil municipals. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 13
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS Núm.: **2025/3** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/3_ORDINARI SETEMBRE _02012025** 
 
@@ -768,13 +747,11 @@ Ho certifico i en dono fe, el Secretari-Interventor, Miquel Colom Vistiplau, l�
 
 Sora, a la data i hora que resten enregistrades a la diligència de signatura electrònica del document. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 14
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS Núm.: **2025/3** 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/3_ORDINARI SETEMBRE _02012025** 
 
@@ -801,7 +778,6 @@ ESTAT
 
 _Aquesta acta ha estat redactada i confeccionada pel Secretari-Interventor Arnau Bonell i López atès que l’anterior Secretari-Interventor no va realitzar-la en l’exercici de les seves obligacions a l’Ajuntament de Sora._ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba. 
 
 15
 

@@ -75,7 +75,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 c) Decret 305/2006, de 18 de juliol, pel qual s'aprova el Reglament de la Llei d'Urbanis-
 me (RLU).
@@ -131,7 +130,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 persona instructora, en particular quan, atesa la dinàmica de les deficiències analitzades,
 puguin repercutir en la salut de les persones o en la seguretat de les persones o de les
@@ -187,7 +185,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 ens locals de Catalunya, i 98 i 99 de la Llei 30/1992, de 26 de novembre, de Règim jurí-
 dic de les Administracions Públiques i del Procediment administratiu comú, aquestes or-
@@ -243,7 +240,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y aposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 El cost estimat de les obres és de 3.819,14 euros.
 

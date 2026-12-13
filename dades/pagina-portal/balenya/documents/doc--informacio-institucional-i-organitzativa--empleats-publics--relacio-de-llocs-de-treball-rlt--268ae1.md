@@ -174,8 +174,6 @@ AJUNTAMENT DE BALENYA
 
 <!-- pàgina 4 -->
 
-DOCUMENT ÒRGAN EXPEDIENT
-DOC AMPLIA SECRETARIA 1450-000001-2025
 
 - ibn A. SIGNATURES
 
@@ -242,12 +240,9 @@ Plaça Josep Espona s/n— 08550 BALENYÀ (BARCELONA) — TEL. 93 889 83 85 — 
 
 Aquest document és una còpia autèntica del document electrònic original.
 
-AJUNTAMENT DE BALENYA
 
 <!-- pàgina 5 -->
 
-DOCUMENT ÒRGAN EXPEDIENT
-DOC AMPLIA SECRETARIA 1450-000001-2025
 
 - ME A. SIGNATURES
 
@@ -333,12 +328,9 @@ Plaça Josep Espona s/n— 08550 BALENYÀ (BARCELONA) — TEL. 93 889 83 85 — 
 
 Aquest document és una còpia autèntica del document electrònic original.
 
-AJUNTAMENT DE BALENYA
 
 <!-- pàgina 6 -->
 
-DOCUMENT ÒRGAN EXPEDIENT
-DOC AMPLIA SECRETARIA 1450-000001-2025
 
 - ibn A. SIGNATURES
 
@@ -411,12 +403,9 @@ Plaça Josep Espona s/n— 08550 BALENYÀ (BARCELONA) — TEL. 93 889 83 85 — 
 
 Aquest document és una còpia autèntica del document electrònic original.
 
-AJUNTAMENT DE BALENYA
 
 <!-- pàgina 7 -->
 
-DOCUMENT ÒRGAN EXPEDIENT
-DOC AMPLIA SECRETARIA 1450-000001-2025
 
 - ibn A. SIGNATURES
 
@@ -530,12 +519,9 @@ i
 I
 dx
 
-AJUNTAMENT DE BALENYA
 
 <!-- pàgina 8 -->
 
-DOCUMENT ÒRGAN EXPEDIENT
-DOC AMPLIA SECRETARIA 1450-000001-2025
 
 - ibn A. SIGNATURES
 
@@ -655,12 +641,9 @@ i
 I
 dx
 
-AJUNTAMENT DE BALENYA
 
 <!-- pàgina 9 -->
 
-DOCUMENT ÒRGAN EXPEDIENT
-DOC AMPLIA SECRETARIA 1450-000001-2025
 
 - ME A. SIGNATURES
 
@@ -746,12 +729,9 @@ Plaça Josep Espona s/n— 08550 BALENYÀ (BARCELONA) — TEL. 93 889 83 85 — 
 
 Aquest document és una còpia autèntica del document electrònic original.
 
-AJUNTAMENT DE BALENYA
 
 <!-- pàgina 10 -->
 
-DOCUMENT ÒRGAN EXPEDIENT
-DOC AMPLIA SECRETARIA 1450-000001-2025
 
 - ME A. SIGNATURES
 
@@ -880,7 +860,6 @@ i
 I
 dx
 
-AJUNTAMENT DE BALENYA
 
 <!-- pàgina 11 -->
 
@@ -983,7 +962,6 @@ Concurs
 
 Aquest document és una còpia autèntica del document electrònic original.
 
-AJUNTAMENT DE BALENYA
 
 3a32cc4a-1505-4600-aeef -5ded13a2e900f
 
@@ -1044,8 +1022,6 @@ Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –
 
 <!-- pàgina 13 -->
 
-DOCUMENT ÒRGAN EXPEDIENT
-DOC AMPLIA SECRETARIA 1450-000001-2025
 
 - ME A. SIGNATURES
 
@@ -1173,12 +1149,9 @@ i
 I
 dx
 
-AJUNTAMENT DE BALENYA
 
 <!-- pàgina 14 -->
 
-DOCUMENT ÒRGAN EXPEDIENT
-DOC AMPLIA SECRETARIA 1450-000001-2025
 
 - ME A. SIGNATURES
 
@@ -1267,7 +1240,6 @@ Plaça Josep Espona s/n— 08550 BALENYÀ (BARCELONA) — TEL. 93 889 83 85 — 
 
 Aquest document és una còpia autèntica del document electrònic original.
 
-AJUNTAMENT DE BALENYA
 
 <!-- pàgina 15 -->
 
@@ -1406,7 +1378,6 @@ i
 I
 dx
 
-AJUNTAMENT DE BALENYA
 
 Plaça Josep Espona s/n— 08550 BALENYÀ (BARCELONA) — TEL. 93 889 83 85 — Email: balenyaGdiba.cat
 
@@ -1414,8 +1385,6 @@ Plaça Josep Espona s/n— 08550 BALENYÀ (BARCELONA) — TEL. 93 889 83 85 — 
 
 <!-- pàgina 16 -->
 
-DOCUMENT ÒRGAN EXPEDIENT
-DOC AMPLIA SECRETARIA 1450-000001-2025
 
 - ibn A. SIGNATURES
 
@@ -1517,12 +1486,9 @@ i
 I
 dx
 
-AJUNTAMENT DE BALENYA
 
 <!-- pàgina 17 -->
 
-DOCUMENT ÒRGAN EXPEDIENT
-DOC AMPLIA SECRETARIA 1450-000001-2025
 
 - ibn A. SIGNATURES
 
@@ -1631,12 +1597,9 @@ i
 I
 dx
 
-AJUNTAMENT DE BALENYA
 
 <!-- pàgina 18 -->
 
-DOCUMENT ÒRGAN EXPEDIENT
-DOC AMPLIA SECRETARIA 1450-000001-2025
 
 - ibn A. SIGNATURES
 
@@ -1721,7 +1684,6 @@ Plaça Josep Espona s/n— 08550 BALENYÀ (BARCELONA) — TEL. 93 889 83 85 — 
 
 Aquest document és una còpia autèntica del document electrònic original.
 
-AJUNTAMENT DE BALENYA
 
 <!-- pàgina 19 -->
 
@@ -1785,8 +1747,6 @@ Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –
 
 <!-- pàgina 21 -->
 
-DOCUMENT ÒRGAN EXPEDIENT
-DOC AMPLIA SECRETARIA 1450-000001-2025
 
 - ibn A. SIGNATURES
 
@@ -1912,4 +1872,3 @@ i
 I
 dx
 
-AJUNTAMENT DE BALENYA

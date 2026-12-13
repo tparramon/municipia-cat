@@ -80,11 +80,9 @@ L’alcalde obre la sessió, la secretària  llegeix l’ esborrany de l’acta 
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 SIGNATURES 
 
@@ -124,11 +122,9 @@ L’article 150 del Decret legislatiu 2/2003, de 28 d’abril, per qual s’apro
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 SIGNATURES 
 
@@ -164,11 +160,9 @@ El senyor alcalde d'aquest Ajuntament, Jordi Vistós Mas, davant la secretària 
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 SIGNATURES 
 
@@ -212,11 +206,9 @@ En data 2 d’agost de 2019 s’ha signat amb el propietari Víctor Pallàs Aris
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 ESTAT 
 
@@ -260,11 +252,9 @@ El Document Únic de Protecció Civil Municipal és el document que estableix el
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 ESTAT 
 
@@ -308,11 +298,9 @@ La publicació dels textos actualitzats de les ordenances fiscals municipals res
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 ESTAT 
 
@@ -360,11 +348,9 @@ _Article 5.- Beneficis fiscals de concessió potestativa o de quantia variable._
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 ESTAT 
 
@@ -412,11 +398,9 @@ Per poder gaudir de l’exempció a què es refereix l’apartat anterior, els i
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 ESTAT 
 
@@ -458,11 +442,9 @@ Es requisit indispensable que les instal·lacions de sistemes d’aprofitament t
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 SIGNATURES 
 
@@ -510,11 +492,9 @@ A l’ANNEX que es cita a l’article 9 d’aquesta ordenança s’actualitza el
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 SIGNATURES 
 
@@ -567,11 +547,9 @@ D’acord amb el que preveu l’article 28.1 del Decret Legislatiu 2/2001, de 28
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 ESTAT 
 
@@ -611,11 +589,9 @@ Resolucions d'alcaldia aprovades del 22 de maig de 2019 fins a 4 d'octubre de 20
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 SIGNATURES 
 
@@ -636,11 +612,9 @@ Codi de verificació: **T2WD3-N6RJR-XLYXC** Data d'emissió: **14 de octubre de 
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 SIGNATURES 
 
@@ -680,11 +654,9 @@ Tot això evidencia la necessitat de posar en valor totes aquelles empreses, de 
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 ESTAT 
 
@@ -718,11 +690,9 @@ El Ple, per unanimitat dels sis regidors presents del set que formen el nombre l
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 ESTAT 
 
@@ -746,11 +716,9 @@ subministraments i els serveis oferts per les empreses inscrites en el registre 
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 ESTAT 
 
@@ -774,11 +742,9 @@ SIGNATURES
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 ESTAT 
 
@@ -813,11 +779,9 @@ La seguretat és un dels pilars de la nostra societat, i el Departament d’Inte
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 SIGNATURES 
 
@@ -857,11 +821,9 @@ El Ple, per unanimitat dels sis regidors presents del set que formen el nombre l
 
 <!-- pàgina 20 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 ESTAT 
 
@@ -900,11 +862,9 @@ Tant Jordi Gros com l’alcalde manifesten la seva voluntat de fer front comú i
 
 <!-- pàgina 21 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ACTA (TD10-010): **ACTA_PLE ORD OCTUBRE 8_19 10_10 09082019_14102019** 
 
 SIGNATURES 
 

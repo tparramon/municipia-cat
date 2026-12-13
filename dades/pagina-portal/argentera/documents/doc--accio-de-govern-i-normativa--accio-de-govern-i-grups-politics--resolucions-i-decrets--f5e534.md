@@ -75,7 +75,6 @@ Ajuntament de l’Argentera
 
 <!-- pàgina 3 -->
 
-Ajuntament de l’Argentera 
 
 
 |**049/2016**|**APROVACIÓ GASTO I ORDENACIÓ PAGAMENTS**|9 de maig de 2016|
@@ -102,7 +101,6 @@ Ajuntament de l’Argentera
 
 <!-- pàgina 4 -->
 
-Ajuntament de l’Argentera 
 
 |**070/2016**|**CONCESSIÓ AVANÇAMENT RETRIBUCIONS A CÀRREC**<br>**ELECTE AMB DEDICACIÓ PARCIAL**<br>|22 de juny de 2016|
 |---|---|---|

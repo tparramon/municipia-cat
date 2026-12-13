@@ -50,7 +50,6 @@ JGL220223
 
 <!-- pàgina 2 -->
 
-JGL220223 
 
 **<mark>CONTRACTACIÓ DEL SERVEI DE CASTRACIÓ I ESTERILITZACIÓ DE LA POBLACIÓ DE GATS AL CARRER 10.- EXPEDIENT 464/2023. CONTRACTACIÓ REPARACIÓ DE CONTENIDORS DE LA DEIXALLERIA MUNICIPAL. 11.- EXPEDIENT 3296/2022. LLICÈNCIA O AUTORITZACIÓ URBANÍSTICA 12.- EXPEDIENT 3412/2022. LLICÈNCIA O AUTORITZACIÓ URBANÍSTICA 13.- EXPEDIENT 1432/2022. LLICÈNCIA O AUTORITZACIÓ URBANÍSTICA 14.- EXPEDIENT 80/2023. LLICÈNCIA O AUTORITZACIÓ URBANÍSTICA</mark>** 
 
@@ -75,7 +74,6 @@ JGL220223
 
 <!-- pàgina 3 -->
 
-JGL220223 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -105,7 +103,6 @@ JGL220223
 
 <!-- pàgina 4 -->
 
-JGL220223 
 
 <mark>Autoritzar, a petició de la Coordinadora de Serveis Socials, l'expedició d'un pagament a justificar a càrrec de l'aplicació pressupostària 2310-48010 "Ajuts Socials"  per import de cent cinquanta euros (150,00 euros) a favor de la Sra. M. S. S. , Coordinadora de Serveis Socials, per atendre despeses derivades de petits imprevistos i urgències de l'Àrea de Serveis Socials, d'acord amb l'informe favorable d'Intervenció.</mark> 
 
@@ -135,7 +132,6 @@ JGL220223
 
 <!-- pàgina 5 -->
 
-JGL220223 
 
 <mark>la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -169,7 +165,6 @@ JGL220223
 
 <!-- pàgina 6 -->
 
-JGL220223 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -197,7 +192,6 @@ JGL220223
 
 <!-- pàgina 7 -->
 
-JGL220223 
 
 # **<mark>CONTRACTACIÓ DEL SERVEI DE CASTRACIÓ I ESTERILITZACIÓ DE LA POBLACIÓ DE GATS AL CARRER</mark>** 
 
@@ -218,7 +212,6 @@ JGL220223
 
 <!-- pàgina 8 -->
 
-JGL220223 
 
 <mark>l'aprovació dels plecs de clàusules administratives particulars que hauran de regir la contractació del servei, prèviament a l’autorització de la despesa o conjuntament amb ella.</mark> 
 
@@ -240,7 +233,6 @@ JGL220223
 
 <!-- pàgina 9 -->
 
-JGL220223 
 
 <mark>(Preu: 7.296,00 + IVA 21%: 1.532,16) amb càrrec a l'aplicació pressupostària de despesa 3112- 227.06 (Colònies de gats) del vigent pressupost municipal, d'acord amb el següent desglossament:</mark> 
 
@@ -263,7 +255,6 @@ JGL220223
 
 <!-- pàgina 10 -->
 
-JGL220223 
 
 <mark>a l’expedient.</mark> 
 
@@ -291,7 +282,6 @@ JGL220223
 
 <!-- pàgina 11 -->
 
-JGL220223 
 
 <mark>4-Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures: adjuntar al corresponent expedient 464/23.</mark> 
 
@@ -326,7 +316,6 @@ _<mark>3.- El projecte FORMALITZACIÓ GUAL</mark>_
 
 <!-- pàgina 12 -->
 
-JGL220223 
 
 # _<mark>4.- Informe</mark>_ 
 
@@ -360,7 +349,6 @@ _<mark>1.- Normativa planejament aplicable: Identificació planejament: PGM Clas
 
 <!-- pàgina 13 -->
 
-JGL220223 
 
 _<mark>Paràmetres aplicables: NN.UU. Pla General Metropolità</mark>_ 
 
@@ -403,7 +391,6 @@ _<mark>PRESSUPOST OBRA   600,00€ Fiança                      600,00€"=</mar
 
 <!-- pàgina 14 -->
 
-JGL220223 
 
 <mark>mitjançant les liquidacions adjuntes.</mark> 
 
@@ -455,7 +442,6 @@ _<mark>7. Caldrà restituir els acabats superficials del carrer amb el mateixes<
 
 <!-- pàgina 16 -->
 
-JGL220223 
 
 _<mark>característiques que els originaris.</mark>_ 
 
@@ -486,7 +472,6 @@ _<mark>- Ordenança de Paisatge Urbà ES COMPLEIX</mark>_
 
 <!-- pàgina 17 -->
 
-JGL220223 
 
 _<mark>- ORDENANÇA METROPOLITANA DE REHABILITACIÓ ES COMPLEIX - Ordenança de construcció sostenible ES COMPLEIX</mark>_ 
 
@@ -514,7 +499,6 @@ _<mark>CONDICIONS DE LA LLICÈNCIA</mark>_
 
 <!-- pàgina 18 -->
 
-JGL220223 
 
 _<mark>1.- PREVI A L’INICI DE LES OBRES ,CALDRÀ PRESENTAR PROJECTE D’EXECUCIÓ I ASSUMEIX DE DIRECCIÓ VISAT PER COL·LEGI PROFESSIONAL.</mark>_ 
 
@@ -544,7 +528,6 @@ _<mark>PRESSUPOST OBRA   103.476,00€ Fiança                                  
 
 <!-- pàgina 19 -->
 
-JGL220223 
 
 # **<mark>D'INGRESSOS INDEGUTS</mark>** 
 

@@ -56,7 +56,6 @@ JGL301019
 
 <!-- pàgina 2 -->
 
-JGL301019 
 
 <mark>Diputació de Barcelona comunica l’aprovació dels contractes menors per a la realització de l’actuació: 19/Y/275626 “Senyalització turística d’itineraris a Tiana” en el marc del Catàleg de la Xarxa de Governs Locals de l’any 2019. (Exp. 2156/19).</mark> 
 
@@ -82,7 +81,6 @@ JGL301019
 
 <!-- pàgina 3 -->
 
-JGL301019 
 
 <mark>l'espectacle de Bambolines de novembre “La nena dels Pardals”. (Exp. 110/19)</mark> 
 
@@ -108,7 +106,6 @@ JGL301019
 
 <!-- pàgina 4 -->
 
-JGL301019 
 
 <mark>Services SL, de la fiança constituïda en el seu dia en concepte de gestió de residus, per respondre dels treballs d'instal·lació solar fotovoltaica per aprofitament elèctric, al Cr. Vessants, 50 (Exp. 982/19).</mark> 
 
@@ -128,7 +125,6 @@ JGL301019
 
 <!-- pàgina 5 -->
 
-JGL301019 
 
 **<mark>- Exp. 1996/19.-</mark>** <mark>Aprovar, de conformitat amb l’informe emès per l’Arquitecte Municipal, la devolució sol·licitada per Solar Profit Energy Services SL, de la fiança constituïda en el seu dia en concepte de gestió de residus, per respondre dels treballs d'instal·lació solar fotovoltaica per aprofitament elèctric, al Cr. Rovira i Virgili, 4 (Exp. 936/19).</mark> 
 
@@ -148,7 +144,6 @@ JGL301019
 
 <!-- pàgina 6 -->
 
-JGL301019 
 
 **<mark>- Exp. 1993/19.-</mark>** <mark>Aprovar, de conformitat amb l’informe emès per l’Arquitecte Municipal, la devolució sol·licitada per Solar Profit Energy Services SL, de la fiança constituïda en el seu dia en concepte de gestió de residus, per respondre dels treballs d'instal·lació solar fotovoltaica per aprofitament elèctric, al Cr. Matas, 102 D (Exp. 1482/19).</mark> 
 
@@ -173,7 +168,6 @@ JGL301019
 
 <!-- pàgina 7 -->
 
-JGL301019 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -200,7 +194,6 @@ JGL301019
 
 <!-- pàgina 8 -->
 
-JGL301019 
 
 <mark>serà retornat un cop els serveis tècnics hagin informat favorablement la reposició.</mark> 
 
@@ -232,7 +225,6 @@ JGL301019
 
 <!-- pàgina 9 -->
 
-JGL301019 
 
 <mark>Abans de l’inici de les obres caldrà avisar als Tècnics Municipals per l’acta de replanteig.</mark> 
 
@@ -259,7 +251,6 @@ JGL301019
 
 <!-- pàgina 10 -->
 
-JGL301019 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -285,7 +276,6 @@ JGL301019
 
 <!-- pàgina 11 -->
 
-JGL301019 
 
 <mark>llicència núm. 36/17, concedida per acord de la Junta de Govern Local de data 18 de gener de 2017.</mark> 
 
@@ -320,7 +310,6 @@ JGL301019
 
 <!-- pàgina 12 -->
 
-JGL301019 
 
 # **<mark>Exp. 1735/19</mark>** 
 
@@ -356,7 +345,6 @@ Per als domiciliats: primera fracció:  4 de maig; segona fracció: 1 de setembr
 
 <!-- pàgina 13 -->
 
-JGL301019 
 
 - Taxa per recollida de residus comercials: Del 4 de setembre al 5 de novembre. 
 
@@ -380,7 +368,6 @@ Mitjançant Decret de l’Alcaldia, 39/2018 es va acordar iniciar els treballs p
 
 <!-- pàgina 14 -->
 
-JGL301019 
 
 suspensió, Focomin Residencial va comunicar l’inici de les obres d’urbanització, va sol·licitar el retorn de la possessió de terrenys del sector afectats provisionalment a l’ús públic i va sol·licitar llicència d’obres per a la construcció de 66 habitatges en el sector. 
 
@@ -408,7 +395,6 @@ La referida clàusula segona estableix que l’Ajuntament procedirà a l’aprov
 
 <!-- pàgina 15 -->
 
-JGL301019 
 
 Per part dels serveis tècnics municipals s’ha emès informe favorable acreditant que el document s’ajusta a la normativa urbanística vigent i al contingut del conveni signat el 16 de maig de 2019. 
 
@@ -430,7 +416,6 @@ Per tot això, per la present vinc en disposar:
 
 <!-- pàgina 16 -->
 
-JGL301019 
 
 2.- Exposar-ho al públic pel termini d’un mes, mitjançant anunci a publicar en el Butlletí Oficial de la Província, Diari d’informació general, tauler d’anuncis i web de l’Ajuntament, a l’objecte del seu examen i presentació de possibles reclamacions. 
 

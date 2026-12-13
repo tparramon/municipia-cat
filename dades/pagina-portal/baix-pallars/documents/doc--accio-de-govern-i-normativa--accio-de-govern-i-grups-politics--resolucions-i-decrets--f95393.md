@@ -97,11 +97,9 @@ htips://simplifica. diputaciolleida. ca/ABSIS/absDatos/186/ASP/verilicadortfirma
 
 <!-- pàgina 2 -->
 
-Aiuntament de Baix Pallars
 
 30/06/2017 l ALCALDE
 
-Josep Maria Semino Laguia
 
 Signatura 2 de 2
 
@@ -166,11 +164,9 @@ Per descarregar una còpia d'aq
 
 uest document pot consultar la seguent url:
 
-Codi Segur de Validació
 
 d2f157d2e12b4dbbada1876677911e25001
 
-Uri de validació
 
 htlps://simplifica. diputaciolleida.caVABSIS/absDatos/186/ASP/verificadorfirma. asp
 
@@ -178,7 +174,6 @@ htlps://simplifica. diputaciolleida.caVABSIS/absDatos/186/ASP/verificadorfirma. 
 
 30/06/2047 l ALCALDE
 
-Josep Maria Semino Laguia
 
 Signatura 2 de 2
 
@@ -189,7 +184,6 @@ R
 Signatura 1 de 2
 Nuria Agulló Salvà
 
-Aiuntament de Baix Pallars
 
 - Decret Legislatiu 1/2010, de 3 d'agost, pel qual s'aprova el Text refós de la llei
 d'urbanisme, modificat per la Llei 3/2012, del 22 de febrer, i per la Llei 7/2011, de
@@ -258,7 +252,6 @@ Puede ejercer sus derechos de acceso, reciificación, cancelación y oposición,
 
 Per descarregar una còpia d'aquest document pot consultar la seguent url:
 
-Codi Segur de Validació
 
 d2f157d2e12b4dbbada1876677911ee5001
 
@@ -270,7 +263,6 @@ htips://simplitica.diputaciolleida.cat/ABSIS/absDalos/186/ASP/verificadorfirma. 
 
 130/06/2017 lALCALDE
 
-Josep Maria Semino Laguia
 
 Signatura 2 de 2
 
@@ -280,7 +272,6 @@ I 30/06/2017 i SECRETARI-INTERVENTOR
 
 (Signatura 1 de 2
 
-Aiuntament de Baix Pallars
 
 vulnerat per actes executats sense disposar del títol administratiu habilitant o sense
 efectuar la comunicació prèvia que s'exigeixen, o sense ajustar-se a les condicions
@@ -340,21 +331,17 @@ Per descarregar una còpia d'aq
 
 Juest document pot consultar la segilent url:
 
-Codi Segur de Validació
 
 d2f157d2e12b4dbbadat876677911ee5001
 
-Uri de validació
 
 hitps://simplifica. diputaciolleida.caVABSIS/absDatos/1 86/ASP/verificadorfirma. asp
 
 <!-- pàgina 5 -->
 
-Aiuntament de Baix Pallars
 
 (30/06/2017 lALCALDE
 
-Josep Maria Semino Laguia
 
 Signatura 2 de 2
 
@@ -424,11 +411,9 @@ Per descarregar una còpia d'aq
 
 juest document pot consultar la seguent url:
 
-Codi Segur de Validació
 
 d2f157d2e12b4dbbada1876677911ee5001
 
-Uri de validació
 
 htips://simplifica.diputaciolleida caVABSIS/absDatos/186/ASP/verificadortirma, asp
 

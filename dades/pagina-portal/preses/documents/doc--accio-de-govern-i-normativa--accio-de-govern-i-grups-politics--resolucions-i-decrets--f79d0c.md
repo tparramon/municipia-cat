@@ -82,7 +82,6 @@ Aq
 
 <!-- pàgina 2 -->
 
-DOCUMENT ORGAN . REFERÈNCIA
 
 DEC SECRETARIA GENERAL I NTERVENCIO 1468-000001-2020
 
@@ -105,7 +104,6 @@ pia autèntica del document electrònic ori
 
 https://lespreses emunicipis ddgi. cat/OAC /ValidarDoc.jsp - Utilitzi el
 
-AJUNTAMENT DE LES PRESES
 uest document és una còi
 
 Aq
@@ -164,7 +162,6 @@ http://vevavlespreses.cat — Seu electrònica: https:/Avivyy seu-e.cat/veeblles
 
 <!-- pàgina 3 -->
 
-DOCUMENT ORGAN . REFERÈNCIA
 DEC SECRETARIA GENERAL I NTERVENCIÓO 1468-000001-2020
 
 Identificador document original: ES L01081000 2020 7598150 - h -
@@ -193,11 +190,9 @@ Aquest document és una còpia autèntica del document electrònic original. Com
 
 https://lespreses emunicipis ddgi. cat/OAC /ValidarDoc.jsp
 
-AJUNTAMENT DE LES PRESES
 
 <!-- pàgina 4 -->
 
-DOCUMENT ORGAN . REFERÈNCIA
 
 DEC SECRETARIA GENERAL Il NTERVENCIO 1468-000001-2020
 
@@ -271,11 +266,9 @@ https://lespreses emunicipis ddgi. cat/OAC /ValidarDoc.jsp - Utilitzi el Ed Segu
 
 Aquest document és una còpia autèntica del document electrònic original. Comprovi l'autenticitat del document a
 
-AJUNTAMENT DE LES PRESES
 
 <!-- pàgina 5 -->
 
-DOCUMENT ORGAN . REFERÈNCIA
 DEC SECRETARIA GENERAL I NTERVENCIÓ 1599-000002-2020
 Segur de Verifc: 1 TST 1.- TCAT P Pere Vila Frigola - DNI ""trrtet (Alcalde), 27/02/2020 14:28 2.-
 
@@ -338,13 +331,11 @@ uest document és una
 
 https://lespreses emunicipis ddgi. cat/OAC /ValidarDoc.jsp - Utilitzi el
 
-AJUNTAMENT DE LES PRESES
 
 Aq
 
 <!-- pàgina 6 -->
 
-DOCUMENT ORGAN . REFERÈNCIA
 DEC CONTRACTACIÓ 1046-000003-2020
 Codi Segui erificació: 0825147 1-38d4-4b29-86f2-trrrerrer SIGNATURES .
 
@@ -434,7 +425,6 @@ https://lespreses emunicipis ddgi. cat/OAC /ValidarDoc.jsp - Utilitzi el Ed Segu
 
 Aquest document és una còpia autèntica del document electrònic original. Comprovi l'autenticitat del document a
 
-AJUNTAMENT DE LES PRESES
 
 <!-- pàgina 7 -->
 
@@ -458,7 +448,6 @@ https://lespreses emunicipis ddgi. cat/OAC /ValidarDoc.jsp - Utilitzi el Ed Segu
 
 Aquest document és una còpia autèntica del document electrònic original. Comprovi l'autenticitat del document a
 
-AJUNTAMENT DE LES PRESES
 
 Ajuntament de
 
@@ -482,7 +471,6 @@ http://veeavlespreses.cat — Seu electrònica: https:/imyyr Seu-e. cat/veeblies
 
 <!-- pàgina 8 -->
 
-DOCUMENT ORGAN . REFERÈNCIA
 
 DEC SECRETARIA GENERAL I NTERVENCIÓ 2240-000033-2019
 Codi Segu erificació: 72368292-2e14-4209-885e-11011 —
@@ -552,5 +540,4 @@ https://lespreses emunicipis ddgi. cat/OAC /ValidarDoc.jsp - Utilitzi el Ed Segu
 
 Aquest document és una còpia autèntica del document electrònic original. Comprovi l'autenticitat del document a
 
-AJUNTAMENT DE LES PRESES
 

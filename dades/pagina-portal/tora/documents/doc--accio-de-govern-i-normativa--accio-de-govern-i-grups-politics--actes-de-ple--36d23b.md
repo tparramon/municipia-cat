@@ -86,7 +86,6 @@ S’aproven per unanimitat.
 
 S’aprova per unanimitat dels assistents. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -124,7 +123,6 @@ _Segon. Compromisos del Consell Comarcal de la Segarra_
 
 _El Consell Comarcal de la Segarra es compromet a:_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -164,7 +162,6 @@ _Signen aquest document en duplicat exemplar i a un efecte en el lloc i data mé
 
 _Xavier Casoliva Pla Magí Coscollola Andreu_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -210,7 +207,6 @@ Per tot, l’exposat es proposa al Ple de la Corporació adoptar els següents *
 
 **QUART.-** Trametre l’acord i còpia del conveni a la Direcció General d’Administració Local del 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -248,7 +244,6 @@ S’aprova per majoria absoluta.
 
 **_Vots a favor: 7_** _dels regidors ( el Sr. Magí COSCOLLOLA i ANDREU, el Sr. Joan CLOSA i VILADRICH, el Sr. Jordi DURAN i BAGÁN del grup municipal d’Esquerra Republicana de Catalunya – Acord Municipal (ERC-AM); el Sr. Josep M. ALSINA i SIMÓ, el Sr. Roman RAGA i LLEIDA del grup municipal de Independents per a la Segarra - Junts per Torà (InSe); la Sra._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -278,7 +273,6 @@ _Atès que en la part dispositiva dels acords en el punt segon es va acordar “
 
 Vist que els actuals ocupants de la casa del toranès que va ser deportat al camp nazi de Gusen, no tenen cap inconvenient en què es situï al seu davant la llamborda, es proposa al Ple de l’Ajuntament: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -306,7 +300,6 @@ El Ple de l’Ajuntament en data 5 d’agost de 2016 va aprovar un pla econòmic
 
 Aprovada la liquidació de l’exercici 2016, l’impacte de les mesures previstes en el pla econòmic financer ha estat: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -336,7 +329,6 @@ Com es pot observar, l’Ajuntament en l’exercici 2016 torna a acomplir els ob
 
 Respecte a la previsió de la liquidació per l’exercici 2017 una vegada conegudes les dades de la liquidació de l’exercici 2016, a continuació es presenten els objectius pressupostaris esperables: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -377,7 +369,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |**Capacitat de finançament**|**177.764,09**||
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -418,7 +409,6 @@ Al hora, es preveu que de seguir aplicant les mesures proposades en el pla esmen
 
 En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d’abril, pel què s’aprova el text refós de la Llei Municipal i de Règim Local de Catalunya (TRLMRLC), es fa constar que el resum de les intervencions i opinions emeses és el següent: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -447,7 +437,6 @@ S’adjunta la relació de decrets pendents de donar-ne compte al Ple:
 
 # **Intervencions i opinions:** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -491,7 +480,6 @@ El Sr. Alcalde li respon que el tècnic està redactant el projecte.
 
 - El Sr. Màrius CODINA i CLOSA, diu que hi ha una persona als horts de les Marites que fa el que vol, i n’hi ha un altre als horts del Clots que tot i que se li va donar permís per tancar l’hort perquè li entraven a robar, es va ser més estrictes. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -525,7 +513,6 @@ Essent les 22:20h s’absenta del Ple el regidor el Sr. Rubén PASTOR i TOMÀS.
 
 El  Sr. Alcalde li respon que aquest ajuntament no li ha donat permís de cap obra. I que el permís de l’accés és el que va anar a judici i ho va guanyar. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -535,5 +522,4 @@ Vist-i-plau La Secretària,                                                     
 
 Essent les 22:30 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

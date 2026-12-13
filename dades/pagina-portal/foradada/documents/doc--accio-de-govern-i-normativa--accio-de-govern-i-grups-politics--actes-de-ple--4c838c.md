@@ -56,7 +56,6 @@ En relació a aquest punt, el senyor Naudi demana que en l’acta on es diu: _La
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Introduïda aquesta especificació, **s’aprova per unanimitat.** 
@@ -87,7 +86,6 @@ Introduïda aquesta especificació, **s’aprova per unanimitat.**
 
 <!-- pàgina 3 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 cubs de flors. 
@@ -118,7 +116,6 @@ Considerant que en el procés de modificació dels Estatuts del Consorci, de con
 
 <!-- pàgina 4 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Transport Públic pugui aprovar definitivament els nous Estatuts, 
@@ -157,7 +154,6 @@ Es sotmet a votació i es ratifica aquesta aprovació amb el vot favorable de TR
 
 <!-- pàgina 5 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 # - Vots en contra: - 
@@ -192,7 +188,6 @@ El dia 16 de març de 2015 es va emetre informe d’Intervenció relatiu a l’e
 
 <!-- pàgina 6 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Per tot això, RESOLC: 
@@ -233,7 +228,6 @@ L’objecte d’aquest Conveni és el traspàs per part de la Diputació de Llei
 
 <!-- pàgina 7 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 l’Ajuntament de Foradada de la carretera LV-9137z, que té el seu origen al pk 0+390  marge esquerre de la carretera local LV-9137 i el seu final al pk 0+510 marges esquerre de la mateixa carretera local LV-9137, amb una longitud total de 250 ml 
@@ -270,7 +264,6 @@ Amb la  signatura de l’Acta de cessió, l’Ajuntament de Foradada rebrà i la
 
 <!-- pàgina 8 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Que amb la signatura de l’Acta de traspàs, la Diputació de Lleida resta exonerada de tota obligació envers la carretera objecte d’aquest Conveni  i la donarà de baixa del seu Catàleg oficial. 
@@ -307,7 +300,6 @@ Es sotmet a votació i s’aprova amb el vot favorable de TRES membres presents 
 
 <!-- pàgina 9 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Considerant que per Provisió de l’Alcaldia de 2 de març de 2015, s’incoà procediment per a proposar al Ple Municipal l’acord d’alteració de la qualificació jurídica _[desafectació]_ de 0,80 ha de la finca rústica situada a la parcel·la 1 del polígon 7 de Foradada, amb la qualificació jurídica de bé comunal, propietat de l’Ajuntament de Foradada, convertint-se en un bé de caràcter patrimonial ja que l’any 1993 es va concedir permís d’obres per a la construcció d’una explotació ramadera a la parcel·la 57 del polígon 7 (colindant a la parcel·la comunal). Per error una de les naus va ocupar part de la parcel·la 1, propietat de l’Ajuntament de Foradada. Actualment cal arreglar aquesta situació. 
@@ -334,7 +326,6 @@ Es sotmet a votació i s’aprova amb el vot favorable de TRES membres presents 
 
 <!-- pàgina 10 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 - Abstencions: - 

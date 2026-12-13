@@ -74,11 +74,9 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/101_CONVOCATÒRIA PLE EXTRAORDINARI 27 DE MAIG 2025_19052025** 
 
 **SIGNAT** 19/05/2025 14:15 
 
@@ -115,17 +113,14 @@ _b) Les sessions plenàries s'han de convocar, com a mínim, amb dos dies hàbil
 
 **III.** Igualment com disposa l’article 78 del RD 2568/86, de 28 de novembre, pel qual s’aprova el Reglament d’Organització, Funcionament i Règim Jurídic de les entitats Locals: 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 2
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/101_CONVOCATÒRIA PLE EXTRAORDINARI 27 DE MAIG 2025_19052025** 
 
 ESTAT 
 
@@ -173,17 +168,14 @@ Donar compte del Decret 90/2025 de Contractació del Sr. Arnau Ortega **2** Rate
 |**6**|2025/130|Aprovació Inicial de l’Agrupació de Funcions de Secretaria-<br>Intervenció entre l’Ajuntament de Sora i l’Ajuntament de<br>Copons|
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 3
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/101_CONVOCATÒRIA PLE EXTRAORDINARI 27 DE MAIG 2025_19052025** 
 
 **SIGNAT** 19/05/2025 14:15 
 
@@ -214,7 +206,6 @@ Ajuntament de Sora, dilluns, 19 de maig de 2025
 
 **Signat electrònicament per qui s’indica.** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 4
 

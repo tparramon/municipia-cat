@@ -42,7 +42,6 @@ JGL190423
 
 <!-- pàgina 2 -->
 
-JGL190423 
 
 **<mark>I MANTENIMENT DE PROGRAMARI DE MICROSOFT, BASAT EN L’ACORD MARC DE SUBMINISTRAMENT I MANTENIMENT DE PROGRAMARI DE MICROSOFT I VMWARE DEL CONSORCI LOCALRET.</mark>** 
 
@@ -74,7 +73,6 @@ JGL190423
 
 <!-- pàgina 3 -->
 
-JGL190423 
 
 **<mark>1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ.</mark>** 
 
@@ -99,7 +97,6 @@ JGL190423
 
 <!-- pàgina 4 -->
 
-JGL190423 
 
 <mark>procediment de les Administracions Públiques de Catalunya.</mark> 
 
@@ -125,7 +122,6 @@ JGL190423
 
 <!-- pàgina 5 -->
 
-JGL190423 
 
 <mark>Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48011 del pressupost vigent, "Ajuts Socials Habitatge", una despesa de 237,14 euros per l'ajut per subministrament aigua i llum.</mark> 
 
@@ -155,7 +151,6 @@ JGL190423
 
 <!-- pàgina 6 -->
 
-JGL190423 
 
 <mark>de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -181,7 +176,6 @@ JGL190423
 
 <!-- pàgina 7 -->
 
-JGL190423 
 
 # <mark>formalitzat amb Localret.</mark> **<mark>Antecedents</mark>** 
 
@@ -209,7 +203,6 @@ JGL190423
 
 <!-- pàgina 8 -->
 
-JGL190423 
 
 <mark>-        Els articles 219 a 222 de la LCSP, quant a les funcionalitats, límits i procediment de subscripció d’acords marc, i a l’adjudicació dels contractes basats en un acord marc.</mark> 
 
@@ -226,7 +219,6 @@ JGL190423
 
 <!-- pàgina 9 -->
 
-JGL190423 
 
 <mark>parcialment la Llei 30/2007, de 30 d’octubre, de contractes del sector públic; el Reglament general de la Llei de contractes de les administracions públiques aprovat pel Reial decret 1098/2001, de 12 d’octubre, en tot allò no modificat ni derogat per les disposicions esmentades anteriorment; així com pel Plec de Clàusules Administratives Generals aprovat per aquesta corporació, essent les seves prescripcions, d’acord amb la seva clàusula quarta, automàticament modificades per les modificacions legislatives posteriors; i demés disposicions concordants i de legal aplicació.</mark> 
 
@@ -247,7 +239,6 @@ JGL190423
 
 <!-- pàgina 10 -->
 
-JGL190423 
 
 <mark>compliment del contracte: 5.309,96 euros, inclòs l’IVA, es farà amb càrrec a l’aplicació pressupostària que es detallà tot seguit:</mark> 
 
@@ -292,7 +283,6 @@ JGL190423
 
 <!-- pàgina 12 -->
 
-JGL190423 
 
 # **<mark>ANNEX</mark>** 
 
@@ -318,7 +308,6 @@ JGL190423
 
 <!-- pàgina 13 -->
 
-JGL190423 
 
 **<mark>JORNADA:  Complerta 37,5 hores DURADA: 7 mesos ADSCRIPCIÓ: Oficina Atenció Ciutadana (OAC) SOU BRUT MENSUAL: 1.761,59€</mark>** 
 
@@ -350,7 +339,6 @@ JGL190423
 
 <!-- pàgina 14 -->
 
-JGL190423 
 
 <mark>corresponents de de la Corporació.</mark> 
 
@@ -422,7 +410,6 @@ JGL190423
 
 <!-- pàgina 16 -->
 
-JGL190423 
 
 **<mark>La possessió dels certificats o documents caldrà acreditar-se documentalment.</mark>** 
 
@@ -486,7 +473,6 @@ JGL190423
 
 <!-- pàgina 18 -->
 
-JGL190423 
 
 <mark>6.4.- El tribunal resoldrà tots els dubtes que puguin sorgir en l’aplicació de les bases, així com el que calgui fer en els casos no previstos. 6.5.- A l'efecte del que preveu el Decret 3/2014, de 7 de gener, sobre l'avaluació i certificació de coneixements de català, el Consorci de Normalització Lingüística, a petició de l'Ajuntament de Tiana, nomenarà una persona per tal que assessori el tribunal qualificador en relació amb la prova de coneixements de la llengua catalana, si s'escau.</mark> 
 
@@ -540,7 +526,6 @@ JGL190423
 
 <!-- pàgina 20 -->
 
-JGL190423 
 
 <mark>Els aspirants seran cridats en crida única.</mark> 
 
@@ -570,7 +555,6 @@ _<mark>="1.- Fonaments de dret</mark>_
 
 <!-- pàgina 21 -->
 
-JGL190423 
 
 _<mark>1.- Normativa planejament aplicable: Identificació planejament: PGM Classificació del sòl: Urbà Qualificació del sòl: Clau 12 ZONA EDIFICACIÓ CASC ANTIC Normativa aplicable: NNUU PGM</mark>_ 
 
@@ -636,7 +620,6 @@ _<mark>Ocupació via pública                   €"=</mark>_
 
 <!-- pàgina 23 -->
 
-JGL190423 
 
 <mark>Es retira de l’ordre del dia donat que és un tema de Ple, ja que regula relacions amb ciutadania.</mark> 
 
@@ -661,7 +644,6 @@ JGL190423
 
 <!-- pàgina 24 -->
 
-JGL190423 
 
 # **<mark>11.- EXPEDIENT 845/2023. DESPESA ADQUISICIÓ BANCS I PAPERERES PER A REPOSICIÓ.</mark>** 
 
@@ -691,7 +673,6 @@ JGL190423
 
 <!-- pàgina 25 -->
 
-JGL190423 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte menor per al subministrament de bancs i papereres per a reposicions, a favor d'Ado Urban Forniture S.A., per un import de 1.708,70 IVA inclòs, de conformitat amb l’oferta presentada per registre en data 4/04/23,  2023-E-RC-1563</mark> 
 
@@ -717,7 +698,6 @@ A proposta de l’Àrea d’Atenció a les Persones, s’acorda:
 
 <!-- pàgina 26 -->
 
-JGL190423 
 
 signar quants documents siguin necessaris per a l’efectiu compliment dels anteriors acords i en especial per a la signatura del conveni. 
 
@@ -745,7 +725,6 @@ _<mark>“Caldrà presentar davant l'ajuntament, juntament amb la sol·licitud d
 
 <!-- pàgina 27 -->
 
-JGL190423 
 
 _<mark>3).- Atès que s’ha sol·licitat la simultaneïtat de la construcció dels habitatges i l’execució de la urbanització, les obres no podran començar fins que:</mark>_ 
 
@@ -772,7 +751,6 @@ _<mark>L’import de l’aval és el que figura en el projecte d’urbanització
 
 <!-- pàgina 28 -->
 
-JGL190423 
 
 _<mark>2.- El termini de pagament en període voluntari restarà comprès entre el 2 de maig i el 5 de juliol en els llocs i condicions publicats per l'Organisme de Gestió Tributària de la Diputació de Barcelona, mitjançant edicte publicat al BOP del dia 12 de desembre de 2022.</mark>_ 
 

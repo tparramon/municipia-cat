@@ -49,7 +49,6 @@ Adreça de validació: https://seuelectronica.diba.cat
 
 <!-- pàgina 2 -->
 
-Àrea de Territori i Sostenibilitat **Servei Jurídico-Administratiu** 
 
 cases es proposa col·locar jardineres. També es proposa el trasllat de les plataformes elevades del PK 7,970 i del PK 8,185 aproximant-les al nucli urbà. 
 
@@ -73,13 +72,11 @@ Es valora l’import total de l’actuació en 31.695,53 EUR. IVA inclòs, amb c
 
 Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. Codi Segur de Verificació (CSV): Adreça de validació: https://seuelectronica.diba.cat 
 
-Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 2**
 
 <!-- pàgina 3 -->
 
-Àrea de Territori i Sostenibilitat **Servei Jurídico-Administratiu** 
 
 - La Diputació de Barcelona és l’Administració responsable de les actuacions següents, a les quals es refereix aquest conveni, de les quals es farà càrrec: **REORDENACIÓ DE LA TRAVESSERA DE LA CARRETERA BV-2154 ENTRE EL P.K.7,950 I 8.190 AL NUCLI URBÀ DE BONAVISTA. TM PLA DE PENEDÈS** , redactat per l’Oficina Tècnica de Mobilitat i Seguretat Viària Local, amb un import total de 31.695,53 EUR, IVA inclòs, amb càrrec a l’aplicació pressupostària G/50100/45301/61104 del pressupost de la Diputació de Barcelona de l’exercici 2018. 
 
@@ -105,17 +102,13 @@ Cadascuna de les administracions signants d’aquest conveni i dintre del seu à
 
 **Cinquè.-** Vigència del conveni 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-Codi Segur de Verificació (CSV): 
 
-Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 3**
 
 <!-- pàgina 4 -->
 
-Àrea de Territori i Sostenibilitat **Servei Jurídico-Administratiu** 
 
 
 Aquest conveni serà vigent des de la seva signatura. Des de la data de la seva formalització per part dels legals representants d'ambdues parts, les obligacions previstes en el conveni per a cadascuna de les parts referents a l'execució de les obres seran vigents fins a la data d'acabament de les obres o actuacions, que en cap cas serà superior a 4 anys. 
@@ -138,17 +131,13 @@ La resolució del conveni i qualsevol altre litigi o controvèrsia que se suscit
 
 Si s’escau, la Diputació de Barcelona podrà aplicar cautelarment, en via administrativa, qualsevol de les mesures previstes al Capítol I del Títol III del Reglament d’obres, activitats i serveis dels ens destinataris de Catalunya (ROAS), aprovat pel Decret 179/1995, de 13 de juny. 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-Codi Segur de Verificació (CSV): 
 
-Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 4**
 
 <!-- pàgina 5 -->
 
-Àrea de Territori i Sostenibilitat **Servei Jurídico-Administratiu** 
 
 
 ### **Novè.-** Formes d’extinció 
@@ -179,11 +168,8 @@ I en prova de conformitat, les persones que l’atorguen signen aquest conveni, 
 
 CPISR-1 C Signat digitalment Signat digitalment MARIA per CPISR-1 C MARIA MILAGROS CPISR-1 C per CPISR-1 C MILAGROS LEGORBURU  MARTORELL Santiago Santiago Soler Vives LEGORBURU Data: 2018.10.04 Soler Vives Data: 2018.10.05 MARTORELL 13:43:14 +02'00' 10:44:35 +02'00' 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-Codi Segur de Verificació (CSV): 
 
-Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 5**
 
@@ -205,10 +191,7 @@ Adreça de validació: https://seuelectronica.diba.cat
 **Codi (CSV) A** **<mark>d</mark> r** **<mark>eça de</mark> v** **<mark>a</mark> li** **<mark>dac</mark> i** **<mark>ó QR</mark>** https://seuelectronica.diba.cat 
 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-Codi Segur de Verificació (CSV): 
 
-Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 6**

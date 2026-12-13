@@ -73,7 +73,6 @@ https://infoparticipa.info/maps
 
 4/8/26, 11:37 
 
-Infoparticipa 
 
 |Número|Franges d'habitants<br>~~0-500~~<br>~~501-49~~<br>~~5k-9999~~<br>~~10k-199~~<br>~~20k-49~~<br>~~+50k~~<br>Indicador|<br>Punt.|
 |---|---|---|
@@ -99,7 +98,6 @@ Infoparticipa
 
 Dades del mapa ©2026 Google, Inst. Geogr. Nacional Informeu d'un error al mapa 
 
-https://infoparticipa.info/maps 
 
 2/7
 
@@ -107,7 +105,6 @@ https://infoparticipa.info/maps
 
 4/8/26, 11:37 
 
-Infoparticipa 
 
  
 
@@ -137,7 +134,6 @@ autònoma.
 
  
 
-https://infoparticipa.info/maps 
 
 3/7
 
@@ -145,7 +141,6 @@ https://infoparticipa.info/maps
 
 4/8/26, 11:37 
 
-Infoparticipa 
 
 2. Informació per a la participacióIndicador Cataluña ✔ ✘ Total % ✔ 
 
@@ -174,7 +169,6 @@ Infoparticipa
 |46 )|básica sobre las<br>personas<br>representantesque no<br>forman parte del<br>2. Informació per a la participació<br>S’ofereixen al web l'execució de les consultes i/o de participació sobre temes actuals d’interès<br>local?|<br>|
 
 
-https://infoparticipa.info/maps 
 
 4/7
 
@@ -193,13 +187,11 @@ https://infoparticipa.info/maps
 |https://infoparti|« Previous<br>1<br>2<br>3<br>4<br>5<br>6<br>Next »<br><sup>Sobre Infoparticipa</sup><br>2. Informació per a la participació<br>cipa.info/maps|<br>5/7|
 
 
-https://infoparticipa.info/maps
 
 <!-- pàgina 6 -->
 
 4/8/26, 11:37 
 
-Infoparticipa 
 
  
 
@@ -209,7 +201,6 @@ Infoparticipa
 <!-- Start of picture text -->
 És un producte del grup de recerca ComSET del Departament de Pu-<br>blicitat, Relacions Públiques i Comunicació Audiovisual de la UAB en<br>col·laboració amb l’Associació Infoparticipa.<br> Enllaços<br>Ajuntaments 2023<br>  Avís Legal<br>  Política de Privadesa Data de creació: 19/02/2024<br>Data de tancament: 04/12/2024<br> Universitat Autònoma de Barcelona<br> Facultat de Ciències de la Comunicació, Edifici I. Carrer de la Vinya<br>Ens avaluada:<br>s/n<br>Planes d´Hostoles, Les  <br> 08193 Bellaterra (Barcelona)<br>Qualificació:<br> Associació Infoparticipa<br>49 / 52  <br> Carrer Llull, 1 Percentatge:<br> 08005 Barcelona 94,23 %<br>  www.lesplanes.cat<br> Contacte<br>Població: 1756 Homes: 880 Dones: 876<br> Ens liderada per:  +34 624 556 407 Hombre<br>Sello Infoparticipa: Sí  <br> Marta.corcoy@uab.cat<br>Partit: 2024-ESTIMEM LES PLANES (ELPH)<br> ainfoparticipa@gmail.com<br>Coalició:<br>Ents promotors<br>1.- Transparència de la Corporació<br>Ent col·laborador<br>2. Informació per a la participació<br><!-- End of picture text -->
 
-https://infoparticipa.info/maps 
 
 6/7
 
@@ -217,7 +208,6 @@ https://infoparticipa.info/maps
 
 4/8/26, 11:37 
 
-Infoparticipa 
 
  
 
@@ -227,7 +217,6 @@ Infoparticipa
 <!-- Start of picture text -->
 © 2026 Infoparticipa · Tots els drets reservats<br>Ajuntaments 2023<br>Data de creació: 19/02/2024<br>Data de tancament: 04/12/2024<br>Ens avaluada:<br>Planes d´Hostoles, Les  <br>Qualificació:<br>49 / 52  <br>Percentatge:<br>94,23 %<br>  www.lesplanes.cat<br>Població: 1756 Homes: 880 Dones: 876<br>Ens liderada per: Hombre<br>Sello Infoparticipa: Sí  <br>Partit: 2024-ESTIMEM LES PLANES (ELPH)<br>Coalició:<br>1.- Transparència de la Corporació<br>2. Informació per a la participació<br><!-- End of picture text -->
 
-https://infoparticipa.info/maps 
 
 7/7
 

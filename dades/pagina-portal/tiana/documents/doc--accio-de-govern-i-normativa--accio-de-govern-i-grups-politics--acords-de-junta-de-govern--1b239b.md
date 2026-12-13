@@ -56,7 +56,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL161220 
 
 **14.- EXPEDIENT RESPONSABILITAT PATRIMONIAL PER DANYS AL PARC DE L’ANTIC CAMP DE FUTBOL. (7-9-20) 15.- EXPEDIENT RESPONSABILITAT PATRIMONIAL PER CAIGUDA A LA VIA PÚBLICA (27-10-20)** 
 
@@ -90,7 +89,6 @@ Diputació de Barcelona procedeix al lliurament de l’estudi “Inventari d’e
 
 <!-- pàgina 3 -->
 
-JGL161220 
 
 Diputació de Barcelona procedeix al lliurament de l’estudi “Instal·lació plaques fotovoltaiques a l’edifici de l’Ajuntament” . Codi 20/Y/283865. (Exp. 1195/20). 
 
@@ -115,7 +113,6 @@ Consell Metropolità de l’AMB de 24 de novembre, aprova inicialment el program
 
 <!-- pàgina 4 -->
 
-JGL161220 
 
 Instància reiterant la petició de plaça d’aparcament per a minusvàlid amb identificació de la matrícula del vehicle (Cr. Dr. Mascaró( (re-4474) 
 
@@ -141,7 +138,6 @@ Resolució del Departament de Presidència PRE/3237/2020 de 10 de desembre, (DOG
 
 <!-- pàgina 5 -->
 
-JGL161220 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _2310-48011 “Ajuts Socials Habitatge”,_ una despesa de **368,11** euros per l'ajut de subministrament d'aigua. (Exp. 2795/20) 
 
@@ -165,7 +161,6 @@ ERC: 4 MEMBRES + 1 GRUP: 600 euros + 150 euros = 750 euros.
 
 <!-- pàgina 6 -->
 
-JGL161220 
 
 JUNTS PER CATALUNYA: 2 MEMBRES + 1 GRUP: 300 euros + 150 euros = 450 euros. 
 
@@ -187,7 +182,6 @@ Aprovar, d’acord amb els informes que consten a l’expedient, la relació d�
 
 <!-- pàgina 7 -->
 
-JGL161220 
 
 - Exp. 2913/20.- Aprovar a càrrec de l'aplicació pressupostària 1522-22700 "Neteja dependències" que va ser objecte d'ampliació en 83.000 euros a l'expedient de modificació de crèdit 9/2020, les següents despeses per increment de les freqüències de neteja i desinfecció de dependències municipals com a conseqüència de la COVID-19: 
 
@@ -211,7 +205,6 @@ S’hauran de complir les condicions per obertura de rases en la via pública en
 
 <!-- pàgina 8 -->
 
-JGL161220 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 216 euros, s’aprova la següent liquidació: 
 
@@ -241,7 +234,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 9 -->
 
-JGL161220 
 
 nova línia elèctrica de baixa tensió subterrània per variant de línia a l'Av. Creu de Terme, 26, segons documentació presentada. 
 
@@ -275,7 +267,6 @@ Caldrà aportar una fiança de 758 euros, en concepte de gestió de residus als 
 
 <!-- pàgina 10 -->
 
-JGL161220 
 
 Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 84.279 euros, s’aprova la següent liquidació: 
 
@@ -305,7 +296,6 @@ L’Associació Cultura i Conflicte es compromet a fer un ús responsable de l�
 
 <!-- pàgina 11 -->
 
-JGL161220 
 
 # **6.- CONTRACTE MENOR ELABORACIÓ DIAGNOSI DEL PLA D’IGUALTAT INTERN.** 
 
@@ -333,7 +323,6 @@ _Atesa la competència que la legislació local atribueix als òrgans municipals
 
 <!-- pàgina 12 -->
 
-JGL161220 
 
 _greus d’ aquests, les mesures necessàries i adequades per a fer front a aquestes situacions._ 
 
@@ -361,7 +350,6 @@ A proposta de l’Àrea d’Esports i de l’Àrea de Promoció Econòmica, s’
 
 <!-- pàgina 13 -->
 
-JGL161220 
 
 # **9.- RESOLUCIÓ FESTIVAL DE MURALS TIANART EDICIÓ 2020** 
 
@@ -391,7 +379,6 @@ _- Inversions: fins a un màxim de  295.968,96 euros._
 
 <!-- pàgina 14 -->
 
-JGL161220 
 
 _- Obra 1: reforma de l’oficina d’atenció al ciutadà (OAC) de la Casa de la Vila. 180.000 euros._ 
 
@@ -425,7 +412,6 @@ A proposta de la tècnica de serveis socials, s’acorda:
 
 <!-- pàgina 15 -->
 
-JGL161220 
 
 Atesa la resolució de l’Agència de Residus de Catalunya TES/2375/2020 de 23 de setembre per la qual s’aproven les bases reguladores dels ajuts destinats a la retirada de residus de materials d’aïllament  i de la construcció que continguin amiant. 
 
@@ -451,7 +437,6 @@ Atès que la companyia d’assegurances de l’Ajuntament informa que a la vista
 
 <!-- pàgina 16 -->
 
-JGL161220 
 
 1.- Formular proposta de desestimació de la reclamació de responsabilitat patrimonial presentada pel Sr. Sergi Ruiz Ucles per danys soferts pel seu fill Arnau Ruiz Giralt al Parc del Camp de Futbol Vell, el dia 14 de febrer de 2020, de conformitat amb l’informe emès per la companyia d’assegurances de l’Ajuntament. 
 
@@ -475,7 +460,6 @@ Atès que segons l’informe de la companyia d’assegurances, la zona on es va 
 
 <!-- pàgina 17 -->
 
-JGL161220 
 
 formular les al·legacions que consideri adients i, en el seu cas presentar les proves pertinents. 
 
@@ -497,7 +481,6 @@ Atès que els Serveis Tècnics Municipals informen que en aquesta zona s’està
 
 <!-- pàgina 18 -->
 
-JGL161220 
 
 al·legacions que consideri adients i presentar, en el seu cas, les proves pertinents. 
 
@@ -525,7 +508,6 @@ al·legacions que consideri adients i presentar, en el seu cas, les proves perti
 
 <!-- pàgina 19 -->
 
-JGL161220 
 
 **Exp. 1653/20** 
 
@@ -557,7 +539,6 @@ JGL161220
 
 <!-- pàgina 20 -->
 
-JGL161220 
 
 1.- Aprovar inicialment el projecte d’obra local ordinària “Reforma OAC i vestíbul de l’Ajuntament”, redactat pels serveis tècnics municipals. 
 

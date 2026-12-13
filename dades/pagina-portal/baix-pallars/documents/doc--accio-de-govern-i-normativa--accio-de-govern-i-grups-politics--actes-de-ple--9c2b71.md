@@ -61,7 +61,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 Desenvolupament de la sessió:
 
@@ -117,7 +116,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 Vist el Reial Decret 233/2015, de 30 de març, pel qual es convoquen eleccions
 locals i a les Assemblees de Ceuta i Melilla pel 24 de maig de 2015 (BOE núm. 77,
@@ -167,7 +165,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Tercer.- Notificar als interessats la present designació, en el termini de tres dies,
 pel seu coneixement,

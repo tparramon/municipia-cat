@@ -60,8 +60,6 @@ Per part de la Intervenció s'ha procedit a l'elaboració de l'informe de fiscal
 Informe emès d’acord amb l’art. 172 en relació amb el contingut de l’art. 175 del Reial Decret 2568/1986, de 28 de novembre, pel qual s’aprova el Reglament d’ organització, funcionament i règim jurídic de les entitats locals. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 20/07/2023 a les 09:52:14
 ```
 
 <!-- pàgina 3 -->
@@ -97,8 +95,6 @@ ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 20/07/2023 a les 09:52:14
 Pel personal laboral fix, l’art. 93 del D 214/1990 preveu que l’òrgan competent al qual s’ha elevat la proposta de persones candidates ha de procedir a la formalització per escrit dels contractes en el termini d’un mes. Fins que no es formalitzin els contractes, les persones aspirants no tindran dret a cap 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 20/07/2023 a les 09:52:14
 ```
 
 <!-- pàgina 4 -->
@@ -126,8 +122,6 @@ percepció econòmica. Abans de la formalització dels contractes s’han de jus
 ## **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 20/07/2023 a les 09:52:14
 ```
 
 <!-- pàgina 5 -->
@@ -139,7 +133,5 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 ## **Albert Sabaté Rull L'Alcalde** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 20/07/2023 a les 09:52:14
 ```
 

@@ -46,7 +46,6 @@ JGL080622
 
 <!-- pàgina 2 -->
 
-JGL080622 
 
 **8.- CONVENI AMB L’ ASSOCIACIÓ TIANA SOLIDÀRIA ANY 2022** **<mark>9.- JUSTIFICACIÓ SUBVENCIÓ ASS. GENT GRAN.</mark>** 
 
@@ -82,7 +81,6 @@ JGL080622
 
 <!-- pàgina 3 -->
 
-JGL080622 
 
 <mark>amb l'informe emès per l'Arquitecte municipal que diu el següent:</mark> 
 
@@ -122,7 +120,6 @@ _<mark>PRESSUPOST OBRA    8.000,00€."=</mark>_
 
 <!-- pàgina 4 -->
 
-JGL080622 
 
 - <mark>320 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost).</mark> 
 
@@ -157,7 +154,6 @@ _<mark>-Ordenança de construcció sostenible    ES COMPLEIX</mark>_
 
 <!-- pàgina 5 -->
 
-JGL080622 
 
 _<mark>3.-El projecte</mark>_ 
 
@@ -193,7 +189,6 @@ _<mark>PRESSUPOST OBRA    12.250,00€."=</mark>_
 
 <!-- pàgina 6 -->
 
-JGL080622 
 
 Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regidora assistents. 
 
@@ -231,7 +226,6 @@ _<mark>Aquest document NO autoritza el muntatge de BASTIDA.</mark>_
 
 <!-- pàgina 7 -->
 
-JGL080622 
 
 _<mark>CONDICIONS DE LA LLICÈNCIA</mark>_ 
 
@@ -301,7 +295,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 9 -->
 
-JGL080622 
 
 
 **<mark>- Exp. 1568/22</mark>** <mark>.- S’acorda restar assabentats de la comunicació prèvia d’obres realitzada per BOSCOHEN S.L. , en representació de AGH, per realitzar treballs consistents en la instal·lació solar fotovoltaica per aprofitament elèctric al Av/Onze de setembre xxx, segons projecte presentat i de conformitat amb l’informe emès per l’Arquitecte Municipal que diu el següent:</mark> 
@@ -336,7 +329,6 @@ _<mark>La autorització resta condicionada a la conformitat de la comunitat de p
 
 <!-- pàgina 10 -->
 
-JGL080622 
 
 _<mark>Aquest document no autoritza la ocupació de la via pública amb contenidors, sacs de runa o bastides.</mark>_ 
 
@@ -368,7 +360,6 @@ _<mark>1.- Normativa planejament aplicable:</mark>_
 
 <!-- pàgina 11 -->
 
-JGL080622 
 
 _<mark>Identificació planejament: PGM Classificació del sòl: SÒL URBÀ Qualificació del sòl: CLAU 20a/10 ZONA EDIFICACIÓ AÏLLADA Paràmetres aplicables: NN.UU. Pla General Metropolità</mark>_ 
 
@@ -406,7 +397,6 @@ _<mark>PER TAL DE OBTENIR LA BONIFICACIÓ DEL IBI CALDRÀ PRESENTAR ELS DOCUMENT
 
 <!-- pàgina 12 -->
 
-JGL080622 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 16.884,00€, s’aprova la següent liquidació:</mark> 
 
@@ -475,7 +465,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 14 -->
 
-JGL080622 
 
 <mark>el seu dia, per respondre les obres de construcció d’un habitatge unifamiliar al carrer Els Vessants, xxx (Exp. 1388/19).</mark> 
 
@@ -533,7 +522,6 @@ _<mark>Des de la Regidoria d’Educació, sol·licitem l’aprovació del calend
 
 <!-- pàgina 16 -->
 
-JGL080622 
 
 <mark>Per això, la Junta de Govern Local acorda:</mark> 
 
@@ -589,7 +577,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 19 -->
 
-JGL080622 
 
 **Quart.** Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament de Tiana en la forma prevista a l'article 135 de la LCSP per a que en el termini de deu dies hàbils es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
@@ -618,7 +605,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 20 -->
 
-JGL080622 
 
 <mark>- Autoritzar i disposar, a càrrec de l'aplicació pressupostària 2310-49000 "Fons Solidaritat" una despesa de 7.200 euros del pressupost de 2022, prorrogat de l'exercici 2021.</mark> 
 
@@ -649,7 +635,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 21 -->
 
-JGL080622 
 
 <mark>- Autoritzar i disposar, a càrrec de l'aplicació pressupostària 231048000 "Subvenció Esplai Gent Gran" una despesa de 4.700 euros del pressupost de 2022, prorrogat de l'exercici 2021.</mark> 
 
@@ -708,7 +693,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 23 -->
 
-JGL080622 
 
 <mark>maig de 2022.</mark> 
 
@@ -742,7 +726,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 24 -->
 
-JGL080622 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -769,7 +752,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 25 -->
 
-JGL080622 
 
 **<mark>Exp. 1667/2022</mark>** <mark>.</mark> 
 
@@ -801,7 +783,6 @@ JGL080622
 
 <!-- pàgina 26 -->
 
-JGL080622 
 
 <mark>117,81 euros (21% IVA), de conformitat amb l’oferta presentada per registre en de data 31 de maig de 2022 amb registre E-RC- 2439.</mark> 
 
@@ -835,7 +816,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 27 -->
 
-JGL080622 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -862,7 +842,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 28 -->
 
-JGL080622 
 
 <mark>Sotmesa a votació la urgència dels temes següents, és aprovada per unanimitat dels regidors i regidora assistents.</mark> 
 
@@ -883,7 +862,6 @@ JGL080622
 
 <!-- pàgina 29 -->
 
-JGL080622 
 
 <mark>Vist que en data 3 de maig de 2022 es va requerir a la mercantil IBERTRAC, SL (2022-S-RE-748) per a la justificació de l'oferta per haver estat considerada anormal o desproporcionada en els termes de l'exposat a l'article 149 de la Llei de Contractes del Sector Públic.</mark> 
 
@@ -906,7 +884,6 @@ Vista l'acta de la mesa de contractació sobre la reunió celebrada en data 20 d
 
 <!-- pàgina 30 -->
 
-JGL080622 
 
 
 <mark>·         Reducció del temps de resposta en les incidències classificades d'urgents per sota de les 48h d'haver rebut la notificació per part de l'Ajuntament: Reducció en 42 hores.</mark> 
@@ -925,7 +902,6 @@ JGL080622
 
 <!-- pàgina 31 -->
 
-JGL080622 
 
 <mark>habitatges particulars. (5 assessoraments anuals sense cap cost extra): SI.</mark> 
 
@@ -948,7 +924,6 @@ JGL080622
 
 <!-- pàgina 32 -->
 
-JGL080622 
 
 <mark>de conformitat amb el disposat a l’article 153.3 de la Llei de Contractes del Sector Públic.</mark> 
 
@@ -978,7 +953,6 @@ Segon.- Adjudicar l'autorització per a l'ocupació temporal del domini públic 
 
 <!-- pàgina 33 -->
 
-JGL080622 
 
 <mark>I no havent més assumptes a tractar, s’aixeca la sessió essent les nou cinquanta del matí ,  i s’estén la present acta que jo, la Secretària , certifico.</mark> 
 

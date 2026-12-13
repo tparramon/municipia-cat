@@ -71,7 +71,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y aposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 6.- Aprovació de la modificació de crèdits 03/2015,
 
@@ -135,7 +134,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 . Decret 83/2015, de data 22 de setembre de 2015, pel qual s'aproven les factures
 de despeses del mes d'agost, per import total de 6.726,83 euros.
@@ -193,7 +191,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 . Decret 96/2015, de data 12 de novembre de 2015, pel qual es dóna d'alta i
 s'inscriu al Padró municipal d'habitants dos persones al nucli de Bresca.
@@ -255,7 +252,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 i disposar l'obertura del procediment d'adjudicació, convocant simultàniament la
 seva licitació.
@@ -312,7 +308,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 Quart.- Notificar, en els termes que preveu l'article 151.4 del text refós de la Llei de
 contractes del sector públic, l'adjudicació als licitadors que no han resultat
@@ -434,7 +429,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 corresponents per a la proposta de les persones que han de desenvolupar els
 càrrecs de Jutge de Pau Titular i Substitut de Baix Pallars.
@@ -498,7 +492,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 Substitut d'aquest municipi a la Sala de Govern del Tribunal Superior de Justicia de
 Catalunya.
@@ -553,7 +546,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-Ajuntament de Baix Pallars
 
 que estableix que l'aprovació de les transferències de crèdit entre diferents grups
 de funcions correspon al Ple de la corporació i els articles 169 i seguents del mateix
@@ -664,7 +656,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 12 -->
 
-Ajuntament de Baix Pallars
 
 electric, Fra. 214905
 2007 0.920.22100 Subministrament Hidroflamicell, SL 29,08
@@ -717,7 +708,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 13 -->
 
-Ajuntament de Baix Pallars
 
 2009 10.920.22604 Ajut — festa — Major Guadalupe Nieto 300,00
 Bresca 2009 Martinez
@@ -770,7 +760,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 14 -->
 
-Ajuntament de Baix Pallars
 
 Primer.- Aprovar inicialment la baixa dels drets pendents de cobrament dels
 exercicis 2009 i 2010, esmentats en els antecedents.

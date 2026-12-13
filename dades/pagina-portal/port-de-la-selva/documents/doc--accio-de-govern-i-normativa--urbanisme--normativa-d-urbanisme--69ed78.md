@@ -141,7 +141,6 @@ _j) Una descripción de las medidas previstas para el seguimiento ambiental del 
 
 L'objecte del Document Ambiental Estratègic (DAE) és l'avaluació ambiental de les alternatives plantejades en el document d'avanç del Pla Especial, i la tria de l'alternativa ambientalment més sostenible, avançant un seguit de mesures preventives i correctores que facilitaran la seva inserció en el territori. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 4 -->
 
@@ -177,7 +176,6 @@ Aquest informe s‟ajusta segons:
 
 - Directiva 2001/42/CE, del Parlamento Europeo y del Consejo de 27-06-2001, relativa a la evaluación de los efectos de determinados planes y programas en el medio ambiente. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 5 -->
 
@@ -196,7 +194,6 @@ La Comissió Territorial d‟Urbanisme de Girona el 29 de setembre de 2004, va d
 
 Figura 3. Extracte del mapa de règim del sòl del POUM de El Port de la Selva. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 6 -->
 
@@ -211,7 +208,6 @@ L'àmbit territorial s'emmarca en el sòl no urbanitzable, en concret a la zona 
 
 Extractes dels plànols del POUM de El Port de la Selva. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 7 -->
 
@@ -251,7 +247,6 @@ El PTG defineix espais de protecció segons els seus valors culturals, segons el
 
 - Fer de la mobilitat un dret i no una obligació. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 8 -->
 
@@ -270,7 +265,6 @@ Figura 3. Espais oberts. Estratègies d‟assentaments. Alt Empordà (plànol O6
 
 L'article 2.7 de la normativa accepta els càmpings com a equipaments d'interès públic en SNU a l'empara dels apartats 4a i 6d de l'article 47 del TRLU (Decret 1/2010). 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 9 -->
 
@@ -283,7 +277,6 @@ Document Ambiental Estratègic per a l'inici del tràmit d'Avaluació ambiental 
 
 Figura 4. Llegenda de l‟estructura del sistema d‟espais oberts. PTPCG 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 10 -->
 
@@ -304,7 +297,6 @@ El PDUSC admet les activitats o equipaments d‟interès públic que necessària
 
 Figura 2. Classificació del sòl atenent al PDUSC. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 11 -->
 
@@ -330,7 +322,6 @@ Aquest document té com a principal objectiu, l‟estudi de tres alternatives de
 
 L‟anàlisi de les conseqüències socioambientals d‟una proposta urbanística o d‟implantació de l‟activitat d‟acampada en el sòl no urbanitzable es fonamenta principalment en la contraposició dels efectes que es deriven de la minimització en relació a l‟ocupació del sòl i de la implantació d‟una nova ordenació proposadaintegrant-se en l‟espai natural i paisatgístic del seu entorn. A tal efecte els següents criteris són els de les directrius del planejament urbanístic de sostenibilitat i sensibilitat ambiental de preservació dels valors paisatgístics i agrícola, i de manteniment d‟identitat del territori. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 12 -->
 
@@ -366,7 +357,6 @@ El Pla Especial Urbanístic, tindrà cura i regularà els conceptes generals de 
 
 Les alternatives de zonificació busquen la reordenació dels usos del sòl existents al càmping, principalment la zona d‟equipaments, peça important a l‟hora de distribuir les diferents zones en l‟àmbit, millorant la seva unificació per exemple, <u>intentar concentrar-los al nord de l‟àmbit, per tal que protegeixin les unitats d‟acampada de la Tramuntana, apropar-se a la zona de recepció, per tal de donar una continuïtat d‟aquesta peça, eliminar les barreres visuals a la façana marítima des de l‟interior del càmping, i a la mateixa vegada allunyar-los del front marítim</u> 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 13 -->
 
@@ -405,7 +395,6 @@ Atenent al resultat de l'anàlisi d'alternatives es planteja el següent quadre 
 |**Superfície àmbit total**|**33.642,23**|
 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 14 -->
 
@@ -427,7 +416,6 @@ L‟àmbit d‟estudi s'emplaça al pk 2 de la carretera GI-612, de El Port de l
 
 Limita al S amb la riera de la Vall, al N amb un camí  i a llevant amb el camí de ronda que voreja la platja. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 15 -->
 
@@ -445,7 +433,6 @@ La finca que s‟emmarca en el Pla Especial Urbanístic té una superfície de 3
 
 Figura 6. Situació geogràfica del sector 2. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 16 -->
 
@@ -479,7 +466,6 @@ La velocitat mitjana del vent és de 8.6 m/s amb una clara dominància dels vent
 
 L‟Empordà es caracteritza per l‟elevada freqüència de vents fluixos: un 65 % es troba amb força 0 a 3 de l‟escala de Beaufort, i només el 35 % són vents moderats i forts. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 17 -->
 
@@ -505,7 +491,6 @@ Segons el mapa geològic 1:25.000 del full de Llançà, l‟àmbit d‟estudi es
 
 **MRac.** Esquists biotítics amb porfiroblasts d‟andalusita i cordierita, amfibolites, marbres, roques calcosilicatades, quarsites i gneis. Metamorfisme regional hercinià, zona de l'andalusitacordierita. Es troben per sota dels materials quaternaris anteriors i només afloren en el sector més elevat, a continuació d'on hi ha el punt verd. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 18 -->
 
@@ -516,7 +501,6 @@ Document Ambiental Estratègic per a l'inici del tràmit d'Avaluació ambiental 
 
 Mapa geològic de Catalunya 1:25.000 (full de Llançà 221-1-2). 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 19 -->
 
@@ -541,7 +525,6 @@ En data de 26 de novembre de 2010 es va aprovar definitivament el Catàleg del p
 
 Figura 5. Unitats del Paisatge. Catàleg de Paisatge de les comarques gironines 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 20 -->
 
@@ -581,7 +564,6 @@ Document Ambiental Estratègic per a l'inici del tràmit d'Avaluació ambiental 
 
 La importància dels **valors naturals i ecològics** del Cap de Creus queda recollida en les diferents figures de protecció existents al Parc Natural del Cap de Creus En total la superfície protegida abasta 15.043 hectàrees i suposa el 79% de la superfície total de la unitat Cap de Creus. La totalitat del Parc Natural del Cap de Creus, més algun afegit, forma part de la xarxa Natura 2000, ja sigui pel fet de ser un Lloc d‟Importància Comunitària (LIC) o una Zona d‟Especial Protecció per a les Aus (ZEPA), vista la presència de fins a 18 hàbitats, 4 espècies de mamífers o amfibis i 11 d‟aus. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 21 -->
 
@@ -605,7 +587,6 @@ La presència d‟alguns castells resten avui com a testimonis de la importànci
 
 Una menció especial es mereix el <u>monestir de Sant Pere de Rodes, situat dins el terme</u> municipal del Port de la Selva, al peu del turó de Sant Salvador. En un punt estratègic des d‟on <u>es gaudeix d‟una bona panoràmica de la badia del Port de la Selva. L‟edifici més notable del</u> conjunt arquitectònic és la basílica, que data del segle XI i constitueix una de les millors mostres del romànic català de l‟època. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 22 -->
 
@@ -621,7 +602,6 @@ Els **valors productius** del paisatge del Cap de Creus <u>es concentren actualm
 
 En quant als **valors socials** relacionats amb l‟esbarjo i la interacció de la població amb el paisatge únic del Cap de Creus, i deixant de banda el turisme estacional, destaquen <u>els senders de gran recorregut que s‟originen i creuen la unitat, el GR-92 que ressegueix tota la</u> costa catalana, i el GR-11 que enllaça el cap de Creus amb el mar Cantàbric travessant tot el Pirineu. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 23 -->
 
@@ -638,7 +618,6 @@ Figura 6. Extracte del mapa 6.1. Valors estètics. Unitat Cap de Creus.<br><!-- 
 
 Com es pot veure en el mapa de sobre, l‟àmbit d‟estudi contempla l'obertura de la riera de la Vall com una vall litoral de la costa de tramuntana amb l'element del bosc de ribera, i l'estructura geomorfologica del litoral de Cap de Creus. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 24 -->
 
@@ -663,7 +642,6 @@ La zona en qüestió se situa limítrof amb la trama urbana per ponent, en concr
 
 Figura 7. Orotofotmapa de l‟àmbit d‟estudi amb les diferents subunitats paisatgistiques. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 25 -->
 
@@ -688,7 +666,6 @@ Dins del Parc Natural del Cap de Creus es poden realitzar diferents itineraris p
 
 Itineari pedestre nº 1 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 26 -->
 
@@ -720,7 +697,6 @@ Quant als punts d‟observació, són molt reduïts degut a la manca d‟accessi
 
 - Punt d'observació nº 4 (PO-4). Cota 485m i 2.500m de distància del càmping 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 27 -->
 
@@ -750,7 +726,6 @@ No s'ha de deixar de banda que un dels factors més importants que han modelat e
 
 Les **bosquines xeròfiles** , formacions especialment adaptades a les condicions de sequera, dominen el paisatge. Varien segons les característiques edàfiques, del substrat i microclimàtiques i segons les possibilitats d‟evolucionar cap a estadis més madurs. Les més comunes són les brolles silícoles ( _Cisto-Sarothamnetum_ ), bé en forma de timonedes i estepars, bé com màquies i brugueres. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 28 -->
 
@@ -778,7 +753,6 @@ L‟àmbit d‟estudi es troba sencerament antropitzat per la presència de les 
 
 A l'interior de les instal.lacions trobem alguns peus de pi pinyer (Pinus pinea) a l'entrada, mentre que la resta està monopolitzat per la morera (Morus alba), invasores com la mèlia, l'eucalipte, i alguna planta d'atzavara, bàlsam i figuera de moro. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 29 -->
 
@@ -799,7 +773,6 @@ Actualment hi ha 198 hàbitats d'interès comunitari definits a la Unió Europea
 
 A Catalunya han estat identificats **94 hàbitats d'interès comunitari, dels quals 22 són prioritaris.** 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 30 -->
 
@@ -824,7 +797,6 @@ Totes les espècies de **rèptils** són pròpies del bioma mediterrani. Hi són
 
 La mida de les **poblacions ornítiques** es correlaciona amb la superfície dels diferents ambients als que s‟associen: brolles, formacions forestals, ambients rocosos litorals i 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 31 -->
 
@@ -844,7 +816,6 @@ En els **mamífers** destaca el talp ( _Talpa europaea),_ la mussaranya comuna _
 
 La guineu _(Vulpes vulpes),_ el senglar _(Sus scrofa),_ el gat mesquer _(Genetta genetta),_ el toixó _(Meles meles),_ la fagina _(Martes foina),_ el turó _(Mustela putorius),_ i la mostela _(Mustela nivalis)._ 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 32 -->
 
@@ -873,7 +844,6 @@ L'àmbit d'estudi queda fora dels espais d'interès connector, que aqui coincide
 
 Figura 19. Mapa 05. Estructura del sistema d‟espais oberts. Àmbits d‟especial valor connector. (PTPCG). 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 33 -->
 
@@ -883,7 +853,6 @@ Document Ambiental Estratègic per a l'inici del tràmit d'Avaluació ambiental 
 
 31 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 34 -->
 
@@ -902,7 +871,6 @@ Tot i això, l‟àmbit d‟estudi queda fora del PEIN del Paarc Natural de Cap 
 
 Figura 13. Cartografia dels espais PEIN i Xarxa Natura 2000 de l‟àmbit d‟estudi. Font: DMAH. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 35 -->
 
@@ -930,7 +898,6 @@ Amb una simple inspecció de la zona es pot constatar la greu obstrucció que pe
 
 La conclusió de l‟estudi d‟inundabilitat es la proposta de construcció d‟un mur de defensa que garanteix un nivell de seguretat raonable en front les avingudes extraordinàries de la riera de la Vall. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 36 -->
 
@@ -946,7 +913,6 @@ Extracte del plànol “Estat actual, abast i calats de l‟avinguda T100” de 
 
 Extracte del plànol “Estat actual, Perillositat avinguda T500” de l‟estudi d‟inundabilitat. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 37 -->
 
@@ -974,7 +940,6 @@ A l‟àmbit del Parc del Cap de Creus, només en el que són zones de pastures 
 
 El Decret 64/1995, de 7 de març, de mesures per a la prevenció del risc d‟incendi forestal, el municipi de Port de la Selva té un alt risc d‟incendi forestal. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 38 -->
 
@@ -991,7 +956,6 @@ Figura 15. Mapa de perill bàsic d‟incendi forestal (DMAH).
 
 No existeix risc geològic en l‟àmbit del pla atès que es tracta d'una superfície molt planera amb subsòl a base de materials al.luvials homogenis que no produiran caigudes de blocs, esllavissaments, ni esfondraments. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 39 -->
 
@@ -1041,7 +1005,6 @@ L‟estructura poblacional de Port de la Selva presenta una població principalm
 
 Atenent a les darreres dades sobre població (994 habitants al 2016) i a la superfície municipal (41,6 km2), a Port de la Selva li correspon una densitat de població de 23,9 habitants per km2. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 40 -->
 
@@ -1103,7 +1066,6 @@ S‟entén com a entitat singular de població, qualsevol àrea del municipi hab
 
 - Urb. Perafita 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 41 -->
 
@@ -1143,7 +1105,6 @@ Tot seguit exposem com es reparteixen els treballadors per grans sectors:
 
 D‟aquestes dades extraiem que domina el sector serveis, seguit de la construcció, indústria i finalment tenim l‟agricultura. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 42 -->
 
@@ -1195,7 +1156,6 @@ Tot seguit anem a desglossar els principals sectors d‟activitat empresarial:
 
 Del quadre es desprèn que el sector amb major nombre d‟empreses és el de serveis, seguit pel comerç de detall, pel de construcció i per últim tenim els professionals i artistes i el sector industrial. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 43 -->
 
@@ -1245,7 +1205,6 @@ Les aigües residuals s'aboquen a la xarxa de clavegueram, i d'aqui a l'EDAR de 
 
 De la fitxa tècnica es desprèn que l‟EDAR funciona al 30% la major part de l'any, amb una punta del 50% per setmana santa, i un màxim del 90% durant el mes d'agost. Segons el Consorci de la Costa Brava, l'EDAR ha tractat un volum total de 196.233m3 durant l'any 2016. Atenent, que el cabal subministrat d‟aigua potable a les instal.lacions del càmping és de 6.290 m3, això representa 3,2% del total que arriba a l‟EDAR, la qual cosa indica que aquest equipament respon davant aquest cabal amb suficiència. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 44 -->
 
@@ -1277,7 +1236,6 @@ A l‟interior del càmping la mobilitat queda reduïda a un carrer principal pa
 
 el càmping d'E a W, i una xarxa secundària ortogonal a aquella; tota acaba unint-se al camí paral.lel al camí de ronda. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 45 -->
 
@@ -1303,7 +1261,6 @@ La taxa de generació de residus municipals per habitant a El Port de la Selva s
 
 La recollida selectiva municipal se situa a l‟entorn del 29%, mentre que la fracció resta ha anat disminuint fins assolir el 71%. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 46 -->
 
@@ -1346,7 +1303,6 @@ Les dades de selectiva s'han obtingut directament des de l'empresa de recollida,
 
 Atenent que cada contenidor de rebuig recull uns 60kg, que es disposa de 6 contenidors i que a l'estiu la recollida és diària, tindrem una generació total de 10.800 kg durant el mes d'agost, que sumats als 2.500 kg de selectiva fan un total de 13.300 kg de residus en el mes punta. Amb aquests càlculs aproximats podrem extreure una ràtio màxima de 0,47 kg/dia.resident, amb una quota del 19% de selectiva. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 47 -->
 
@@ -1396,7 +1352,6 @@ Malgrat només s‟hagin trobat feixes de pedra seca, se n‟anomenen els següe
 
 - <u>Forn de l‟Argilera. GIV-6121(Port de la Selva). Funcional</u> 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 48 -->
 
@@ -1422,7 +1377,6 @@ Al municipi no hi ha cap industria inclosa en el Catàleg d‟Activitats Potenci
 
 La principal font emissora de compostos gasosos a l‟atmosfera pot ser degut al sector de transport, tant de caràcter urbà com interurbà, aguditzada a l‟estiu atès el fort caràcter estacional de la població. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 49 -->
 
@@ -1453,7 +1407,6 @@ Pel que fa les dades del Departament de Medi Ambient i Habitatge es proposa la s
 
 - No hi ha cap zona dins del terme classificada com a zona de sensibilitat baixa C (Lar < 70 dBA). 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 50 -->
 
@@ -1478,7 +1431,6 @@ Atenent a l‟article 5 de la Llei 6/2001, de 31 de maig, d‟ordenació ambient
 
 - Zona E4. Protecció menor. Trams de vials urbans principals, zones industrials i activitats comercials en ús intensiu. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 51 -->
 
@@ -1493,7 +1445,6 @@ Figura 15. Mapa de protecció contra la contaminació lluminosa. Font: DMAiH.
 
 Tal i com es pot veure en el mapa, l‟àmbit del PEU, se situa a la zona de protecció lluminosa alta (E2). 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 52 -->
 
@@ -1517,7 +1468,6 @@ D‟altra banda, és important notar que quan es parla de gasos amb efecte d‟h
 
 A través de “La _Guia pràctica per al càlcul d’emissions de gasos amb efecte d’hivernacle_ (GEH), març 2014, hem arribat a quantificar les emissions de GEH pel que fa al consum elèctric, tèrmic en el cas de l‟habitatge, i el relacionat amb la generació dels residus, i finalment, una estimació de la producción de CO2 per mobilitat. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 53 -->
 
@@ -1559,7 +1509,6 @@ Tenint en compte que cada hectàrea de superfície vegetal (boscos i conreus de 
 
 Coneixent que el municipi disposa de més de 4.000 ha de bosc, U <u>totes les emissions generades per la nova proposta seran fixades amb escreix</u> U . 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 54 -->
 
@@ -1601,7 +1550,6 @@ Aquesta alternativa respon a l'estat actual de les instal.lacions, avui dia func
 
 - En l'opció sense mur de defensa (alternativa P0) es delimita al S una zona de jardins privats per a prohibir la implantació d'unitats d'acampada. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 55 -->
 
@@ -1615,7 +1563,6 @@ Document Ambiental Estratègic per a l'inici del tràmit d'avaluació ambiental 
 <!-- Start of picture text -->
 P0*<br>P1*<br>P2*<br><!-- End of picture text -->
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 56 -->
 
@@ -1664,7 +1611,6 @@ Document Ambiental Estratègic per a l'inici del tràmit d'avaluació ambiental 
 
 Quadre resum de les superfícies de totes les alternatives. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 57 -->
 
@@ -1712,7 +1658,6 @@ Tot seguit desgranem les incidències de cadascuna de les tres alternatives per 
 
 - **Medi atmosfèric** . Implementació de mesures per a l'estalvi energètic. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 58 -->
 
@@ -1759,7 +1704,6 @@ La valoració s‟ha fet atenent a uns valors que s‟han atribuït a les següe
 |**TOTAL**|**16,5**|**13,5**|**11**|
 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 59 -->
 
@@ -1785,7 +1729,6 @@ Com es desprèn del quadre resum anterior destaca com alternativa més viable i 
 
 - **Riscos naturals** . El risc d'inundabilitat queda anul.lat en desplaçar-se la bossa d'equipaments al N de la finca, sempre comptant amb la construcció del mur de defensa al límit S de la finca. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 60 -->
 
@@ -1811,7 +1754,6 @@ Tot seguit es plantegen els principals objectius i criteris ambientals adoptats 
 
 6. <u>Increment del nombre de parcel.les de 306 actuals a 368 amb la nova distribució dels</u> equipaments privats i la construcció del mur de defensa hidràulica. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 61 -->
 
@@ -1839,7 +1781,6 @@ Document Ambiental Estratègic per a l'inici del tràmit d'avaluació ambiental 
 
 2. <u>Assolir un grau de millora ecològica de l'equipament</u> introduint U criteris de biodiversitat amb la plantació d‟arbres i arbusts autòctons diversos, resistents a l‟estrés hídric, el vent, la salinitat i la insolació. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 62 -->
 
@@ -1873,7 +1814,6 @@ Document Ambiental Estratègic per a l'inici del tràmit d'avaluació ambiental 
 
 1. U <u>Adaptació al Decret 21/2006</u> U , de 14 de febrer, pel qual es regula l‟adaptació de criteris ambientals i d‟ecoeficiència en els edificis: solucions constructives en façanes, cobertes i finestres; aprofitament de la llum natural, il.luminació de baix consum, foment d‟energies renovables. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 63 -->
 
@@ -1905,7 +1845,6 @@ Document Ambiental Estratègic per a l'inici del tràmit d'avaluació ambiental 
 
 3. <u>Elaboració d'un pla d'enderroc, separació i reaprofitament dels residus derivats dels</u> actuals equipaments privats, per al disseny dels previstos. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 64 -->
 
@@ -1931,7 +1870,6 @@ Document Ambiental Estratègic per a l'inici del tràmit d'avaluació ambiental 
 
 8. Assolir el certificat de qualitat ambiental ISO 14001. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 65 -->
 
@@ -1969,7 +1907,6 @@ Es proposen com a mesures pel foment en l‟estalvi d‟aigua:
 
 2. U <u>Airejadors per a aixetes i dutxes</u> U , com a sistemes economitzadors d‟aigua i/o reductors de cabal, de manera que amb la pressió anterior es doni un cabal màxim de 8 l/mn per 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 66 -->
 
@@ -2013,7 +1950,6 @@ Instal.lació de vàters quimics per a buidar els dipòsits de les caravanes.
 
 Impacte final: **compatible.** 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 67 -->
 
@@ -2050,7 +1986,6 @@ _Impacte 2._
 
 A l'interior del bosc de ribera de la riera de la Vall, en el sector W i al costat de la caseta de serveis de la recepció, s'han inventariat plantes invasores com: canya, bàlsam, atzavara i figuera de moro. Qualificació de l‟impacte: U <u>compatible-moderat.</u> 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 68 -->
 
@@ -2078,7 +2013,6 @@ Quedarà prohibida la introducció de les plantes exòtiques i/o naturalitzadore
 
 UArbres <mark>acàcia</mark> ( _Robinia pseudoacacia)_ <mark>ailant</mark> ( _Ailanthus altissima)_ freixe americà _(Fraxinus pennsylvanica)_ freixe de flor ( _Fraxinus ornus_ ) Acàcia de tres punxes ( _Gleditsia tracanthos)_ <mark>mimosa</mark> ( _Acacia dealbata)_ morera del paper ( _Broussonetia papyrifera)_ negundo _(Acer negundo)_ <mark>troana</mark> _(Ligustrum lucidum)_ 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 69 -->
 
@@ -2100,7 +2034,6 @@ UGramínies per a hidrosembra i gespes _Eragrostis curvula Paspalum saurae_ “K
 
 _Aster pilosus Aster squamatus Datura stramonium Oxalis pes-caprae_ Tabac de jardí _Nicotiana glauca_ Seneci del Cap _Senecio inaequidens Solanum chrysotrichum_ 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 70 -->
 
@@ -2133,7 +2066,6 @@ La redistribució de la bossa d'equipaments privats al sector N, a continuació 
 
 Impacte final: **compatible** . 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 71 -->
 
@@ -2161,7 +2093,6 @@ S'establiran els paràmetres edificatoris que regularan altures màximes, tipolo
 
 Impacte final: **compatible** . 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 72 -->
 
@@ -2202,7 +2133,6 @@ Substitució per d'altres elements amb formes i colors acords amb l'entorn.
 
 Impacte final: **compatible** . 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 73 -->
 
@@ -2232,7 +2162,6 @@ Les visuals des de la carretera GI-612 seran mitigades amb la plantació del tal
 
 ## Impacte final: **compatible-moderat** . 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 74 -->
 
@@ -2270,7 +2199,6 @@ Adaptació al Decret 21/2006, d‟adaptació de criteris ambientals i d‟ecoefi
 
 - Foment de les energies renovables tot aprofitant el sostre dels edificis principals per a instal.lar plaques fotovoltaiques; a partir de les quals es pot escalfar l‟aigua de la piscina en temporada baixa i la dels sanitaris en temporada alta. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 75 -->
 
@@ -2299,7 +2227,6 @@ Qualificació de l‟impacte: moderat.
 
 S'introduirà un enllumenat públic eficaç i que causi la mínima contaminació lumínica. El disseny de les lluminàries serà de projecció horitzontal i les làmpades de VSAP. Adaptació al Decret 82/2005, de 3 de maig, que aprova el Reglament de desenvolupament de la Llei 6/2001, de 31 de maig, d‟ordenació ambiental de l‟enllumenat per a la protecció del medi nocturn, així com al RD 1890/2008, pel que s‟aprova el reglament d‟eficiència energètica en instal.lacions d‟enllumentat exterior. En les zones exteriors la instal.lació es farà amb pàmpols que tindran un flux a l‟hemisferi superior inferior a l‟1%. Qualificació final: **compatible** . 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 76 -->
 
@@ -2336,7 +2263,6 @@ Qualificació final: **compatible** .
 
 En el sector NW, i en paral.lel amb la carretera GI-612, es localitza el punt verd de la instal.lació on s'acumulen la major part de contenidors grans de rebuig i selectiva. És l'indret on les empreses de recollida fan les buidades. Qualificació final: **compatible** . 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 77 -->
 
@@ -2376,7 +2302,6 @@ L‟Autor de l‟estudi
 
 Geòleg i Consultor ambiental, col.legiat nº 1.685 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 78 -->
 
@@ -2388,7 +2313,6 @@ Document Ambiental Estratègic per a l'inici del tràmit d'avaluació ambiental 
 
 ## **5.1. Reportatge fotogràfic** 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 79 -->
 
@@ -2405,7 +2329,6 @@ Foto 2. Camì perimetral que fa de límit N.
 
 Foto 3. Àrea de gestió integral de residus. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 80 -->
 
@@ -2422,7 +2345,6 @@ Foto 5. Font tipus amb aixeta reguladora.
 
 Foto 6. Aparcament costat de recepció amb murets integrats construïts amb pedra seca. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 81 -->
 
@@ -2437,7 +2359,6 @@ Foto 9. Edificació de serveis i taller al sector S.
 
 41 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 82 -->
 
@@ -2454,7 +2375,6 @@ Foto 11. Parc infantil al costat de l'àrea de serveis.
 
 Foto 12. Edificació de restaurant-bar amb façana amb pedra del lloc. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 83 -->
 
@@ -2472,7 +2392,6 @@ Foto  14.  Bungalous  amb<br>tonalitats  i  elements<br>constructius integradors
 <!-- Start of picture text -->
 Foto 15. Bungalous situats a<br>l'extrem NE.<br><!-- End of picture text -->
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 84 -->
 
@@ -2489,7 +2408,6 @@ Foto 17. Extrem SE amb la passera que travessa la riera de la Vall.
 
 Foto 18. Parcel.les de mar. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 85 -->
 
@@ -2501,7 +2419,6 @@ Document Ambiental Estratègic per a l'inici del tràmit d'avaluació ambiental 
 
 Mapa 1. Usos del sòl Mapa 2. Reportatge fotogràfic. Mapa 3. Perspectives Mapa 4. Conques visuals Mapa 5. Anàlisi d'alternatives. 
 
-Miquel Fort i Costa. Geòleg i consultor mediambiental, col.legiat nº 1.685. C/Pi i Sunyer, 11, 1er, Roses (17480)
 
 <!-- pàgina 86 -->
 

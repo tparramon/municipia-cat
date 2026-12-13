@@ -52,7 +52,6 @@ Assisteix també la interventora accidental Sra. Àngels Ros Artea.
 
 <!-- pàgina 2 -->
 
-JGL100724 
 
 <mark>assumptes previstos a l’ordre del dia.</mark> 
 
@@ -124,7 +123,6 @@ _<mark>Atès la configuració del carrer a plataforma única, el tipus de circul
 
 <!-- pàgina 4 -->
 
-JGL100724 
 
 <mark>En data 2 de maig de 2023, es traslladen a “La Bodega del Mascaró” els informes de l’Enginyer municipal i la Policia Local amb registre de sortida 2023-S-RC-490.</mark> 
 
@@ -154,7 +152,6 @@ JGL100724
 
 <!-- pàgina 5 -->
 
-JGL100724 
 
 <mark>Condicions específiques de la present autorització:</mark> 
 
@@ -234,7 +231,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 7 -->
 
-JGL100724 
 
 <mark>Tercer. Aprovar i autoritzar la despesa per un import màxim de 38.500 euros de l’aplicació pressupostària 3200-48000 “Beques Àrea d’Educació”</mark> 
 
@@ -272,7 +268,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 8 -->
 
-JGL100724 
 
 <mark>Segon. Autoritzar i disposar una despesa per import de 1.520,85 euros (Preu: 1.256,90€ euros + 21% d’IVA: 263,95€ euros), a favor de Navarro Aubanell S.A., amb CIF A08730855, amb càrrec a l’aplicació pressupostària de despesa 920063500 adquisició mobiliari, de l’exercici vigent.</mark> 
 
@@ -308,7 +303,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 9 -->
 
-JGL100724 
 
 <mark>Primer. Adjudicar el contracte menor per l’organització i producció del Festival d’Estiu Jazz i Altres Músiques, a favor de J. T. V. per un import de 7.178,93 euros, de conformitat amb l’oferta presentada per registre en data 4 de juny de 2024 amb registre núm. 2024-E-RE-1883.</mark> 
 
@@ -336,7 +330,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL100724 
 
 <mark>licitat de conformitat amb el procediment referenciat a l’apartat anterior.</mark> 
 
@@ -368,7 +361,6 @@ JGL100724
 
 <!-- pàgina 11 -->
 
-JGL100724 
 
 <mark>Primer.- Disposar l’adhesió de l’Ajuntament de Tiana a  la primera pròrroga de l’Acord marc del servei de manteniment d’aparells elevadors i de subministrament d’elements substitutius  amb destinació a les entitats locals de Catalunya (Exp. 2020.02) per un període de 12 mesos.</mark> 
 
@@ -400,7 +392,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 12 -->
 
-JGL100724 
 
 <mark>- Placa de gual: 13,53 euros.</mark> 
 

@@ -95,7 +95,6 @@ Pl. Ajuntament, s/n - 17256 Palau-sator (Girona) Tel. 972 63 41 32 - Fax 972 63 
 
 <!-- pàgina 3 -->
 
-Ajuntament del municipi de **Palau-sator Sant Feliu de Boada, Fontclara i Sant Julià de Boada** _Baix Empordà_ 
 
 **3** 
 
@@ -147,13 +146,10 @@ c) Poden ser acumulables les autoritzacions de l’apartat anterior amb el prime
 
 d) Tot això sense perjudici de les autoritzacions específiques que es poguessin atorgar en casos degudament justificats (autorització específica). 
 
-Pl. Ajuntament, s/n - 17256 Palau-sator (Girona) 
 
-Tel. 972 63 41 32 - Fax 972 63 47 06 - ajuntament@palau-sator.cat - www.palau-sator.cat - NIF: P-1712900-H
 
 <!-- pàgina 4 -->
 
-Ajuntament del municipi de **Palau-sator Sant Feliu de Boada, Fontclara i Sant Julià de Boada** _Baix Empordà_ 
 
 
 # Article 5. Zones habilitades per estacionar 
@@ -212,13 +208,10 @@ Article 7. Prohibicions específiques a l’estacionament
 
 1. La resta de vehicles, i altres elements capaços de circular per les vies públiques, amb independència de la seva qualificació normativa, els patins, els monopatins o similars, així com els animals aptes per al transport de persones, no podran circular ni estacionar sense autorització expressa de l’Ajuntament. 
 
-Pl. Ajuntament, s/n - 17256 Palau-sator (Girona) 
 
-Tel. 972 63 41 32 - Fax 972 63 47 06 - ajuntament@palau-sator.cat - www.palau-sator.cat - NIF: P-1712900-H
 
 <!-- pàgina 5 -->
 
-Ajuntament del municipi de **Palau-sator Sant Feliu de Boada, Fontclara i Sant Julià de Boada** _Baix Empordà_ 
 
 **5** 
 
@@ -253,13 +246,10 @@ El control del compliment de les normes contingudes en la present ordenança i e
 
 Les sancions per a les infraccions lleus d’aquesta Ordenança són per un import de multa de fins a 100 euros, d’acord amb l’article 80 Reial Decret Legislatiu 6/2015, de 30 d’octubre, pel qual s’aprova el text refós de la Llei sobre Trànsit, Circulació de Vehicles a Motor i 
 
-Pl. Ajuntament, s/n - 17256 Palau-sator (Girona) 
 
-Tel. 972 63 41 32 - Fax 972 63 47 06 - ajuntament@palau-sator.cat - www.palau-sator.cat - NIF: P-1712900-H
 
 <!-- pàgina 6 -->
 
-Ajuntament del municipi de **Palau-sator Sant Feliu de Boada, Fontclara i Sant Julià de Boada** _Baix Empordà_ 
 
 **6** 
 

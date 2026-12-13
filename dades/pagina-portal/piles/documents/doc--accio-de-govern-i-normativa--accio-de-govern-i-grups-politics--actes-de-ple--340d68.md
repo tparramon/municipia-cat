@@ -56,9 +56,7 @@ Sense procedir a la seva lectura, ja que es va fer arribar còpia de la mateixa 
 
 <!-- pàgina 2 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
-Núm. Exp.: 2016- 
 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
@@ -104,9 +102,7 @@ Aprovar provisionalment  per a l’exercici de 2016 i següents l’ Ordenança 
 
 <!-- pàgina 3 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
-Núm. Exp.: 2016- 
 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
@@ -143,9 +139,7 @@ reguladora de la taxa de piscines Local Social de Les Piles.
 
 <!-- pàgina 4 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
-Núm. Exp.: 2016- 
 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
@@ -180,11 +174,9 @@ Es proposa al Ple de la Corporació adoptar el següent acord:
 
 <!-- pàgina 5 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016- 
 
 
 Pagar el quilometratge per viatges realitzats per qüestions relacionades amb l’Ajuntament de les Piles. 
@@ -221,11 +213,9 @@ Ambdues parts, en la representació que cadascuna exerceix.
 
 <!-- pàgina 6 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016- 
 
 
 Així mateix els Ajuntaments han de realitzar els controls de qualitat de l’aigua de consum humà i portar un sistema de registre per a cada cas i en concordança amb el Sistema d’Informació Nacional d’Aigua de Consum (en endavant SINAC), tal com s’estableix als articles 1,3 i 4 del Reial Decret 140/2003, de 7 de febrer, pel qual es fixen els criteris sanitaris de la qualitat de l'aigua de consum humà. 
@@ -252,11 +242,9 @@ L’objecte del present Conveni és establir el contingut de l’encàrrec de ge
 
 <!-- pàgina 7 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016- 
 
 
 La fase d’implantació de dades, per tal d’incorporar els sistemes d’abastament i gestió al SINAC, no és objecte de preu públic per part de la Diputació de Tarragona. 
@@ -295,12 +283,10 @@ Per a l’execució de les tasques objecte de l’encàrrec de gestió, l’Ajun
 
 <!-- pàgina 8 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
 
-Núm. Exp.: 2016- 
 
 - Navegador i accés a internet 
 
@@ -338,11 +324,9 @@ L’Ajuntament notificarà de forma oficial al Servei Regional corresponent de l
 
 <!-- pàgina 9 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
 
-Núm. Exp.: 2016- 
 
 
 6. L’Ajuntament col·laborarà amb la Diputació per al bon funcionament de l’aplicació. L’Ajuntament informarà de qualsevol canvi que esdevingui en la seva gestió i manteniment de la xarxa durant el procés de gravació de les seves dades. 
@@ -375,7 +359,6 @@ I en prova de conformitat i ratificant-se en el seu contingut, signen el present
 
 <!-- pàgina 10 -->
 
-<u>aj.piles@altanet.org</u> http://www.lespiles.cat 
 
 **Ajuntament de Les Piles** <u>aj.piles@altanet.org</u> c/ Major 23 Bx http://www.lespiles.cat 43428 Les Piles Telf. Fax: 977881088 Núm. Exp.: 2016Per la Diputació de Tarragona Per l’Ajuntament de Les Pile El President, L’Alcalde Josep Poblet i Tous Magí Balcells Gasol 
 

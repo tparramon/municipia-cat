@@ -29,13 +29,10 @@ AJUNTAMENT
 
 <!-- pàgina 2 -->
 
-ÒRGAN 
 
-REFERÈNCIA E2019000079 
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 641f0a56-5c5a-4601-a899-41f032b498ed Origen: Administració Identificador document original: ES_L01081000_2019_4269440 Data d'impressió: 14/02/2019 11:04:24 Pàgina 2 de 4 
 
-AJUNTAMENT 
 
 - SIGNATURES 1.- CPISR-1 C Albert Peracaula (Alcalde), 14/02/2019 10:59 
 
@@ -43,9 +40,7 @@ AJUNTAMENT
 
 <!-- pàgina 3 -->
 
-ÒRGAN 
 
-REFERÈNCIA E2019000079 
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 641f0a56-5c5a-4601-a899-41f032b498ed Origen: Administració Identificador document original: ES_L01081000_2019_4269440 Data d'impressió: 14/02/2019 11:04:24 Pàgina 3 de 4 
 
@@ -53,13 +48,10 @@ AJUNTAMENT SIGNATURES 1.- CPISR-1 C Albert Peracaula (Alcalde), 14/02/2019 10:59
 
 <!-- pàgina 4 -->
 
-ÒRGAN 
 
-REFERÈNCIA E2019000079 
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 641f0a56-5c5a-4601-a899-41f032b498ed Origen: Administració Identificador document original: ES_L01081000_2019_4269440 Data d'impressió: 14/02/2019 11:04:24 Pàgina 4 de 4 
 
-AJUNTAMENT 
 
 - SIGNATURES 1.- CPISR-1 C Albert Peracaula (Alcalde), 14/02/2019 10:59 
 

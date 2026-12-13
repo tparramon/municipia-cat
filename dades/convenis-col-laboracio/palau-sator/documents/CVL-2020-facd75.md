@@ -25,17 +25,13 @@ DOCUMENT CONV Codi Segur de Verificació: 9e9e5679-1acc-401d-a85d-06c766eef75f O
 
 <!-- pàgina 2 -->
 
-ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- CPISR-1 C Joan Sabrià Giralt (Alcalde), 12/11/2019 13:24 
 
-REFERÈNCIA 2240-000018-2019 
 
 DOCUMENT CONV Codi Segur de Verificació: 9e9e5679-1acc-401d-a85d-06c766eef75f Origen: Administració Identificador document original: ES_L01081000_2019_6343719 Data d'impressió: 12/11/2019 13:32:19 Pàgina 2 de 4
 
 <!-- pàgina 3 -->
 
-ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- CPISR-1 C Joan Sabrià Giralt (Alcalde), 12/11/2019 13:24 
 
-REFERÈNCIA 2240-000018-2019 
 
 DOCUMENT CONV Codi Segur de Verificació: 9e9e5679-1acc-401d-a85d-06c766eef75f Origen: Administració Identificador document original: ES_L01081000_2019_6343719 Data d'impressió: 12/11/2019 13:32:19 Pàgina 3 de 4
 

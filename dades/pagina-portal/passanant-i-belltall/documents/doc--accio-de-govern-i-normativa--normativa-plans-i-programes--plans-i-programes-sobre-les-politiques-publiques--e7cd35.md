@@ -101,7 +101,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 |Acció 8.  Elaborar un pla de difusió i seguiment del pamh ................................................................ 134|
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 3
 
 <!-- pàgina 4 -->
 
@@ -134,7 +133,6 @@ El document s’estructura en dues grans fases: la diagnosi i el pla d’acció.
 _Font: Elaboració pròpia._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 4
 
 <!-- pàgina 5 -->
 
@@ -156,7 +154,6 @@ Ambdues sessions s’han estructurat al voltant de tres eixos, aquests són:
 - → Oferta i demanda d’habitatge i planejament urbanístic 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 5
 
 <!-- pàgina 6 -->
 
@@ -166,7 +163,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 La situació de l’habitatge: Anàlisi 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 6
 
 <!-- pàgina 7 -->
 
@@ -197,7 +193,6 @@ _“El millor són les vistes de les que es pot gaudir i, sobretot, la seva tran
 > 1 La informació ombrejada i presentada entre cometes i cursiva fa referencia a declaracions literals de les sessions participatives. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 7
 
 <!-- pàgina 8 -->
 
@@ -219,7 +214,6 @@ _Font: Elaboració pròpia, 2024._
 > 2 Elaboració pròpia a partir de l’extracte sintetitzat de les Normes de Planejament Urbanístic dels Municipis del Camp de Tarragona aprovades definitivament el 18 de febrer de 2015. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 8
 
 <!-- pàgina 9 -->
 
@@ -237,7 +231,6 @@ _Font: Elaboració pròpia, 2024._
 _Font: Elaboració pròpia, 2024._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 9
 
 <!-- pàgina 10 -->
 
@@ -256,7 +249,6 @@ _Font: Elaboració pròpia, 2024._
 Per últim, citar el parc eòlic Serra del Tallat, de nova construcció, situat sobre la mateixa serra del Tallat, al sud del municipi i a cavall amb Vallbona de les Monges. Es tracta del parc eòlic més gran de la Conca de Barberà, amb una potència de 49,5 MW. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 10
 
 <!-- pàgina 11 -->
 
@@ -271,7 +263,6 @@ _Font: Elaboració pròpia, 2024._
 Part de la població es dedica a l'agricultura. Com que l’aigua és escassa, els conreus són de secà. Ocupen un 71'85% del terme, dedicats bàsicament a cereals, blat i ordi. Les terres incultivades són ocupades per pasturatges, boscs de pins i alzines i muntanya baixa. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 11
 
 <!-- pàgina 12 -->
 
@@ -300,7 +291,6 @@ Passanant i Belltall no es troba en el seu màxim històric de població, doncs 
 _Font: Elaboració pròpia a partir de les dades de l’IDESCAT, Padró continu de l’INE_ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 12
 
 <!-- pàgina 13 -->
 
@@ -346,7 +336,6 @@ Al procés participatiu es posa en dubte l’evolució de la població del Padr�
 _“Hi ha gent que es manté empadronada perquè els impostos són més barats o per poder obtenir beques rurals”. “ Al nucli de Passanant hi ha molta gent gran, els empadronats cada vegada som menys”. “Hi ha una família amb dos nens que han vingut durant la pandèmia. Qui ve al municipi a viure de nou ja hi té una casa familiar, una segona residència... la facilitat és tenir una residència i, per tant, et pots traslladar i la converteixes en primera residència”._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 13
 
 <!-- pàgina 14 -->
 
@@ -395,7 +384,6 @@ Aquest envelliment natural de la població s’accentua al municipi de Passanant
 _“A Passanant la població jove no vindrà, no hi ha treball ni poden fer res. A més, quan tens fills i filles és molt complicat, ja que has d’estar tot el dia amunt i avall amb el cotxe”._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 14
 
 <!-- pàgina 15 -->
 
@@ -436,7 +424,6 @@ Segons les dades disponibles, el saldo migratori de Passanant i Belltall present
 _Font: elaboració pròpia a partir de les dades de l’IDESCAT._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 15
 
 <!-- pàgina 16 -->
 
@@ -478,7 +465,6 @@ En aquest punt s’inclouen els diferents elements que destaquen de la distribuc
 _Font: Elaboració pròpia a partir de les dades de l’IDESCAT, Padró continu de l’INE_ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 16
 
 <!-- pàgina 17 -->
 
@@ -510,7 +496,6 @@ Passanant i Belltall té una mitjana d’edat força més alta que els municipis
 _Font: Elaboració pròpia a partir de l’INE._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 17
 
 <!-- pàgina 18 -->
 
@@ -558,7 +543,6 @@ _Font: Elaboració pròpia a partir de l’INE._
 _Font: Elaboració pròpia a partir de l’INE._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 18
 
 <!-- pàgina 19 -->
 
@@ -605,7 +589,6 @@ L’any 2022 el percentatge de població estrangera es situa al 5,3%, un percent
 _Font: Elaboració pròpia a partir de les dades de l’IDESCAT, Padró continu de l’INE_ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 19
 
 <!-- pàgina 20 -->
 
@@ -648,7 +631,6 @@ A les sessions de participació es constata que hi ha molt poca immigració perq
 _“No hi ha immigració perquè no hi ha treball la municipi”. “No tenim cap fàbrica, ni res que pugui donar feina a la gent que viu al municipi. Els immigrants venen per treballar, sinó hi ha treball, no els interessa”._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 20
 
 <!-- pàgina 21 -->
 
@@ -671,7 +653,6 @@ A continuació es presenta un gràfic amb la corba de l’atur on es pot observa
 _Font: Elaboració pròpia a partir de les dades del Departament de Treball, Afers Socials i Famílies._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 21
 
 <!-- pàgina 22 -->
 
@@ -715,7 +696,6 @@ _Font: Elaboració pròpia a partir de les dades del Departament de Treball, Afe
 Com es pot apreciar a la taula següent, la distribució per gènere de l’atur registrat, aquesta no ha sigut fins al 2023 gaire desigual. Al 2023 hi ha hagut un augment de l’atur entre els homes a Passanant i Belltall. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 22
 
 <!-- pàgina 23 -->
 
@@ -751,7 +731,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 _Font: Elaboració pròpia a partir de les dades del Departament de Treball, Afers Socials i Famílies_ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 23
 
 <!-- pàgina 24 -->
 
@@ -797,7 +776,6 @@ Un element complementari al component laboral és el nivell econòmic. La taula 
 _Font: Elaboració pròpia a partir de l’INE._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 24
 
 <!-- pàgina 25 -->
 
@@ -833,7 +811,6 @@ Si es comparen les rendes de Passanant i Belltall amb els municipis més propers
 _Font: Elaboració pròpia a partir de l’INE._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 25
 
 <!-- pàgina 26 -->
 
@@ -881,7 +858,6 @@ Pel que fa al nombre de llars unipersonals, a la taula següent s’observa com 
 _Font: Elaboració pròpia a partir de l’INE._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 26
 
 <!-- pàgina 27 -->
 
@@ -926,7 +902,6 @@ _Font: Elaboració pròpia a partir de l’IDESCAT. Projeccions de població._
 Tot i no disposar de dades de projecció a nivell municipal, a la taula següent es presenta la projecció de la grandària de les llars a Espanya, ja que aquesta pot servir d’indicador del que pot passar en un futur també al municipi. De complir-se aquesta previsió de progressiu increment de les llars unipersonals és important que l’habitatge i la seva planificació comptin amb aquesta realitat social d’augment de llars unipersonals tal i com ha anat succeint en els darrers anys. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 27
 
 <!-- pàgina 28 -->
 
@@ -954,7 +929,6 @@ _“No hi ha joves, no vindrà gent a viure perquè no hi ha de què treballar �
 _“Som entusiastes de l’entorn. Si des de casa acabes veien plaques fotovoltaiques, si aquest projecte es fa macro, i sense una bona implantació i controlat, serà la mort del municipi”._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 28
 
 <!-- pàgina 29 -->
 
@@ -987,7 +961,6 @@ En qualsevol cas, dels 86 habitatges principals del cens de 2001, 79 eren de pro
 _Font: Elaboració pròpia, 2024._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 29
 
 <!-- pàgina 30 -->
 
@@ -1004,7 +977,6 @@ Segons la Memòria de les Normes de Planejament Urbanístic, darrerament resulta
 En termes d’activitat econòmica,  si bé hi haver un augment de places hoteleres, a l’actualitat la principal activitat d’allotjament es situa a Belltall a l’Hostal-Restaurant, Cal Feliuet. Hi ha altres iniciatives d’allotjament rural però amb poca activitat. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 30
 
 <!-- pàgina 31 -->
 
@@ -1023,7 +995,6 @@ L’esquema següent presenta l’estructura morfològica dels diferents agregat
 _Font: Elaboració pròpia, 2024._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 31
 
 <!-- pàgina 32 -->
 
@@ -1059,7 +1030,6 @@ El llistat d’elements protegits patrimonialment, inclou:
 - Arcada c/Castell 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 32
 
 <!-- pàgina 33 -->
 
@@ -1085,7 +1055,6 @@ Aquesta estructura queda connectada a la infraestructura viària principal, a no
 En la part central d’aquest _pinyol_ , s’hi troba el nucli històric on s’hi ubica l’Ajuntament i l’església. Al seu voltant, s’hi identifica un eixample del casc antic que, no obstant, manté la mateixa 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 33
 
 <!-- pàgina 34 -->
 
@@ -1106,7 +1075,6 @@ Per últim, en termes del catàleg d’elements patrimonials protegits, aquest i
 _Fonts: ICGC i NNSS, 2024._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 34
 
 <!-- pàgina 35 -->
 
@@ -1126,7 +1094,6 @@ Com la resta de nuclis i agregats, la tipologia edificatòria és de cases entre
 **Figura 2-35: Ortofoto i imatges del nucli de La Pobla de Ferran.** 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 35
 
 <!-- pàgina 36 -->
 
@@ -1148,7 +1115,6 @@ Pel que fa a la seva morfologia, el nucli de la Sala de Comalats és molt compac
 En el centre del nucli trobem l’església de la Nativitat, catalogada i protegida de la mateixa manera que el portal. Per últim, la torre és Bé Cultural d’Interès Nacional (BCIN) i se situa al centre del conjunt. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 36
 
 <!-- pàgina 37 -->
 
@@ -1167,7 +1133,6 @@ Pel que fa al nucli de la Glorieta, aquest es localitza al sector central-orient
 Pel que fa a la seva morfologia, com mostra la fig. 11, presenta una estructura molt compacte amb carrers curts, estrets de secció irregular i amb trams d’escales.  En referència a la tipologia edificatòria, tots els edificis mantenen la imatge homogènia del conjunt a partir de l’ús unitari de la pedra per murs perimetrals i cobertes de doble vessant i de teula àrab ceràmica. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 37
 
 <!-- pàgina 38 -->
 
@@ -1188,7 +1153,6 @@ L’últim dels nuclis agregats que conformen el municipi de Passanant i Belltal
 En termes morfològics. Es tracta d’un conjunt compacte d’edificacions entre mitgeres i alineades a carrer situades sobre un turó a 640 msnm. De nou, l’ús de la pedra, la composició dels buits en façana i la lectura homogènia del conjunt, li confereixen una homogeneïtat morfològica destacable. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 38
 
 <!-- pàgina 39 -->
 
@@ -1205,7 +1169,6 @@ Pel que fa als elements catalogats, hi destaca el conjunt de l’església.
 _Fonts: ICGC i NNSS, 2024._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 39
 
 <!-- pàgina 40 -->
 
@@ -1220,7 +1183,6 @@ En termes sintètics, a continuació es presenten els usos principals de l’edi
 _Font: Elaboració pròpia a partir de base cadastral Inspire, 2024._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 40
 
 <!-- pàgina 41 -->
 
@@ -1239,7 +1201,6 @@ _Font: Elaboració pròpia a partir de MUC, 2024._
 En total, són 5,9 ha repartides en 55 illes que conformen els sis nuclis i agregats. Les amplades de parcel·la, en el seu front de façana, varien entre els 3,5 m les més estretes i més de 20 m les més generoses. La major part d’aquestes són habitatges residencials. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 41
 
 <!-- pàgina 42 -->
 
@@ -1260,7 +1221,6 @@ Pel que fa als buits i tancaments, aquests solen ser de dimensions reduïdes i p
 _Font: Elaboració pròpia, 2024._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 42
 
 <!-- pàgina 43 -->
 
@@ -1282,7 +1242,6 @@ Al seu torn, els edificis que es van construir al llarg del segle XX completaven
 La cartografia i gràfica següents mostra la distribució de les dates de construcció del parc edificat i, en particular, dels habitatges principals. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 43
 
 <!-- pàgina 44 -->
 
@@ -1295,7 +1254,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 _Font: Elaboració pròpia a partir de la informació cadastral Inspire, 2024._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 44
 
 <!-- pàgina 45 -->
 
@@ -1313,7 +1271,6 @@ _Font: Elaboració pròpia a partir del Cadastre, 2024._
 _Font: Elaboració pròpia a partir del Cens 2021._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 45
 
 <!-- pàgina 46 -->
 
@@ -1332,7 +1289,6 @@ L’esquema següent mostra, segons informació cadastral, les alçades dels edi
 _Font: Elaboració pròpia a partir de la informació cadastral Inspire, 2024._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 46
 
 <!-- pàgina 47 -->
 
@@ -1349,7 +1305,6 @@ Pel que fa a la qualitat constructiva del teixit residencial dels diferents nucl
 _Font: Elaboració pròpia a partir de la informació cadastral Inspire, 2024._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 47
 
 <!-- pàgina 48 -->
 
@@ -1381,7 +1336,6 @@ _“Venen caps de setmana i, sobretot, a les vacances de Setmana Santa i d’est
 El cens més recent, de 2021, la xifra d’habitatges total és de 250, dels quals, 81 són principals convencionals i 169 són no convencionals (o secundaris, en la terminologia dels censos previs). Aquesta xifra representa un 32% del total. No obstant, no hi ha dades referents als habitatges vacants a partir d’estadístiques oficials. Tot i això, l’Ajuntament calcula que al municipi hi ha entre 46 i 48 habitatges buits, el que representa aproximadament entre un 18-19% dels habitatges. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 48
 
 <!-- pàgina 49 -->
 
@@ -1394,7 +1348,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 _Font: Elaboració pròpia, 2024._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 49
 
 <!-- pàgina 50 -->
 
@@ -1443,7 +1396,6 @@ Les compravendes d’immobles és un factor important en el mercat immobiliari i
 _Font: elaboració pròpia, dades obtingudes a partir de la recerca realitzada als diferents portals esmentats, juny 2024._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 50
 
 <!-- pàgina 51 -->
 
@@ -1458,7 +1410,6 @@ Les cases que surten en aquests portals són cases de grans dimensions, la major
 _Font: elaboració pròpia, dades Habitaclia, juny 2024._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 51
 
 <!-- pàgina 52 -->
 
@@ -1480,7 +1431,6 @@ _“Hi ha moltes cases que venen 1 dia a l’any i no tenen pensament ni de vend
 _“A Passanant i Belltall la gent no passa necessitats, per tant, no els cal vendre”._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 52
 
 <!-- pàgina 53 -->
 
@@ -1503,7 +1453,6 @@ Tot i no disposar del preu mig, sí que es pot fer un anàlisi comparatiu del pr
 _Font: Generalitat de Catalunya. Direcció General d’Habitatge._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 53
 
 <!-- pàgina 54 -->
 
@@ -1553,7 +1502,6 @@ _Font: Elaboració pròpia, dades Ajuntament Passanant i Belltall, 2024._
 No obstant, des del procés participatiu s’ha posat en qüestió si el lloguer assequible dels habitatges de propietat municipal ha pogut perjudicar d’alguna manera al preu de l’habitatge privat de lloguer al municipi. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 54
 
 <!-- pàgina 55 -->
 
@@ -1578,7 +1526,6 @@ L’article 4 de la normativa urbanística del les “Normes de planejament urba
 Posteriorment, la Disposició addicional vuitena del Text refós de la Llei d’urbanisme, aprovat pel Decret legislatiu 1/2010, de 3 d’agost i modificat per la Llei 3/2012, de 22 de febrer, estableix que els municipis que es regeixen per unes normes de planejament urbanístic dictades pel departament competent en matèria d’urbanisme per a suplir transitòriament l’absència de planejament urbanístic general municipal tenen el termini de tres anys a partir de l’entrada en vigor d’aquestes normes per a elaborar i tramitar un pla d’ordenació urbanística municipal. En el cas que dins aquest termini el municipi no hagi aprovat provisionalment el pla d’ordenació urbanística municipal, correspon al departament competent en matèria d’urbanisme completar la tramitació per atorgar vigència indefinida a les dites normes. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 55
 
 <!-- pàgina 56 -->
 
@@ -1602,7 +1549,6 @@ A efectes pràctics, aquestes directrius es tradueixen en les Normes vigents que
 En alguns dels nuclis de població s’han incorporat al sòl urbà àmbits urbanitzats i petits ajustos de la delimitació del sòl urbà relatius a vials i zones verdes. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 56
 
 <!-- pàgina 57 -->
 
@@ -1620,7 +1566,6 @@ _Font: Normes de Planejament Urbanístic dels Municipis del Camp de Tarragona (2
 _Font: Normes de Planejament Urbanístic dels Municipis del Camp de Tarragona (2015)._ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 57
 
 <!-- pàgina 58 -->
 
@@ -1646,7 +1591,6 @@ Amb la voluntat de mantenir i conservar el caràcter del nucli de Passanant, les
 - PAU 2: Situat en el nucli històric i compacte i per sobre el carrer Castell, adjacent al PAU 4. Es pretén donar continuïtat i connectivitat al nucli, assegurar la cessió i connexió entre 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 58
 
 <!-- pàgina 59 -->
 
@@ -1666,7 +1610,6 @@ els dos viaris existents a cotes diferents alhora que donar continuïtat a itine
 - PAU 7: Situat al nord del nucli sota el Castell i amb façana al mateix i a un carrer a nivell inferior. Es pretén completar l’itinerari de pujada al Castell des de la part baixa del nucli, amb la cessió de sòls qualificats de vialitat, i re ordenant l’edificació resultant. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 59
 
 <!-- pàgina 60 -->
 
@@ -1696,7 +1639,6 @@ Les Normes proposen que l’objectiu principal és la conservació del nucli en 
 Les Normes no inclouen el nucli del Fonoll en sòl urbà ni preveuen, per tant, cap Pla d’Actuació Urbanística concreta. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 60
 
 <!-- pàgina 61 -->
 
@@ -1738,7 +1680,6 @@ Municipi: Passanant La superfície del sector es de 103,2 m<sup>2</sup> . Sostre
 Municipi: Passanant 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 61
 
 <!-- pàgina 62 -->
 
@@ -1770,7 +1711,6 @@ De la mateixa manera, aquestes Normes tampoc preveuen habitatge de protecció p�
 (HPP), dotacional ni de reallotjament. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 62
 
 <!-- pàgina 63 -->
 
@@ -1780,7 +1720,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 La situació de l’habitatge: Diagnosi 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 63
 
 <!-- pàgina 64 -->
 
@@ -1812,7 +1751,6 @@ La tècnica DAFO s’ha introduït des de la planificació estratègica i actual
 - → **Manca d’oportunitats laborals.** Actualment només hi ha un restaurant-hostal a Belltall, 2 cases rurals a Belltall i una casa rural a La Glorieta. Al municipi hi ha instal·lats tres 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 64
 
 <!-- pàgina 65 -->
 
@@ -1844,7 +1782,6 @@ parcs eòlics però no donen llocs de treball al municipi. Per altra banda, l’
 - → **Manca d’un pla de regularització dels habitatges públics** que serveixi d’estratègia per posar en ordre la situació d’aquests habitatges, assegurant la seva correcta gestió i utilització. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 65
 
 <!-- pàgina 66 -->
 
@@ -1877,7 +1814,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 - → **Presència d’experiències “informals” de masoveria urbana.** Existència de dos casos on el propietari, de forma informal, cedeix l’ús de l’habitatge a canvi del seu manteniment i de la realització de millores. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 66
 
 <!-- pàgina 67 -->
 
@@ -1904,7 +1840,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 - → **Voluntat de dissenyar una estratègia en matèria d’habitatge** per assegurar la viabilitat del municipi a llarg termini. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 67
 
 <!-- pàgina 68 -->
 
@@ -1926,7 +1861,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 - → **Millora energètica.** Existència de fons europeus per impulsar la millora energètica, facilitant la inversió. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 68
 
 <!-- pàgina 69 -->
 
@@ -1936,7 +1870,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 PAMH Passanant i Belltall: Pla d’acció 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 69
 
 <!-- pàgina 70 -->
 
@@ -1967,7 +1900,6 @@ El primer pas de la redacció del pla d’acció va ser consensuar els objectius
 Una vegada consensuats els objectius estratègics del PAMH, des de la Càtedra UNESCO d’habitatge de la URV s’ha treballat per operativitzar-los i crear accions per tal d’assolir-los. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 70
 
 <!-- pàgina 71 -->
 
@@ -1984,7 +1916,6 @@ Per tal de poder organitzar de forma més sistemàtica l’aplicació de les acc
 _Font: elaboració pròpia_ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 71
 
 <!-- pàgina 72 -->
 
@@ -2017,7 +1948,6 @@ La segona part de la fitxa fa referencia a l’execució de l’acció, incorpor
 _Font: elaboració pròpia_ 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 72
 
 <!-- pàgina 73 -->
 
@@ -2047,7 +1977,6 @@ El pla recull les següents 8 accions:
 Algunes d’elles donen resposta a més d’un objectiu per la seva transversalitat. També inclouen en molts casos subaccions que estan relaciones entre elles. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 73
 
 <!-- pàgina 74 -->
 
@@ -2065,7 +1994,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 ||Totes aquestes particularitats quant a perfil dels potencials demandants d’aquests habitatges, s’han de tenir també presents a l’hora<br>de construir i/o captar habitatge privat buit cap al sector públic i/o social, sobre tot quant a les característiques dels habitatges, les<br>tipologies d’accés i els models d’adjudicació i grups prioritaris.|
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 74
 
 <!-- pàgina 75 -->
 
@@ -2085,7 +2013,6 @@ Quant al procediment d'adjudicació dels habitatges, les fórmules d'accés a l'
 - La fórmula d'accés a l'habitatge també es lligarà a l'establert al punt anterior. A més, tenir present que quanta més diversitat de fórmules, més possibilitat d'adaptar-se a les diverses necessitats dels potencials demandants d'habitatge i, també, més <u>possibilitat de diversificar fonts d'ingressos per part de l'ajuntament.</u> 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 75
 
 <!-- pàgina 76 -->
 
@@ -2117,7 +2044,6 @@ Una vegada dissenyat i aprovat el Protocol de regulació, adjudicació i gestió
 - Difusió per mitjà dels diferents canals que ofereix l’acció 8 amb la creació del Punt d'informació sobre habitatge, per exemple, per mitjà de campanyes d’informació específiques. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 76
 
 <!-- pàgina 77 -->
 
@@ -2137,7 +2063,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 - **MARC** Catalunya i els procediments d'adjudicació dels habitatges amb protecció oficial **NORMATIU** → Llei 12/2023, de 24 de maig, pel dret a l'habitatge → Llei 29/1994, de 24 de novembre, d'arrendaments urbans → Llei 5/2006, de 10 de maig, del llibre cinquè del Codi civil de Catalunya, relatiu als drets reals → Llei 3/2017, del llibre sisè del Codi civil de Catalunya. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 77
 
 <!-- pàgina 78 -->
 
@@ -2152,7 +2077,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 |**ACCIONS**<br>**VINCULADES**|→ **Acció 2.**: Promoure i fomentar noves formes d’accés a l’habitatge amb fórmules innovadores<br>→ **Acció 3.**Donar suport a programes específics per l’accés a l’habitat dels joves, a través de subsidis i ajuts<br>→ **Acció 4.**Aplicar mesures de foment de la rehabilitació i, subsidiàriament, mesures d’intervenció administrativa<br>→ **Acció 5**. Detectar els habitatges buits i adoptar mesures incentivadores o penalitzadores per la seva mobilització<br>→ **Acció 8**. Elaborar un pla de difusió i seguiment del PAMH|
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 78
 
 <!-- pàgina 79 -->
 
@@ -2184,7 +2108,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 - → Número de campanyes d’informació específiques celebrades per a donar a conèixer el Protocol aprovat. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 79
 
 <!-- pàgina 80 -->
 
@@ -2201,7 +2124,6 @@ Acció 2. Promoure i fomentar noves formes d’accés a l’habitatge amb fórmu
 ||De l'estoc d'habitatge disponible a Passanant i Belltall (un total de 254 immobles), el 60% corresponen a segones residències, el 2%<br>està en estat ruïnós i el 18% són habitatges buits. En termes generals, el parc d'habitatge al municipi es troba envellit i hi ha habitatges<br>construïts al Fonoll que**no compleixen amb les condicions mínimes d’habitabilitat**previstes al Decret 141/2012, sobre condicions<br>mínimes d’habitabilitat, el que implicaria que, legalment, no es podrien vendre ni llogar sota aquestes condicions d’inhabitabilitat.<br>Una figura que podria implementar el municipi és la**masoveria urbana**, fins ara practicada en un parell de casos entre particulars i<br>de manera informal, que està definida a l’art. 3.k de la Llei 18/2007, pel dret a l’habitatge, com “el contracte onerós en virtut del qual<br>el propietari d’un immoble el cedeix al masover urbà per a que faci obres de reparació, manteniment i millora necessàries per a que<br>l’immoble sigui habitable o per a mantenir-lo en condicions d’habitabilitat”. Amb aquesta figura es permet, doncs, que una persona<br>amb recursos econòmics limitats pugui accedir a un habitatge sense pagar una renda en diners, a canvi de dur a terme obres de<br>rehabilitació. A més a més, la masoveria urbana serviriaper a**evitar la desocupaciópermanent d’habitatges**atesa la falta|
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 80
 
 <!-- pàgina 81 -->
 
@@ -2233,7 +2155,6 @@ Tampoc hi ha inconvenient en que la part **arrendadora i arrendatària decideixi
 - c. Publicar ajuts per al pagament del certificat d’eficiència energètica, per a la cèdula habitabilitat o ajuts a l’adquisició de <u>materials per a les parts que celebrin contractes de masoveria urbana o rehabilitació per renda.</u> 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 81
 
 <!-- pàgina 82 -->
 
@@ -2257,7 +2178,6 @@ Pels altres, les tinences intermèdies poden **incentivar els propietaris** perq
 El _cohousing_ (segons terminologia nord-americana) és una modalitat d’habitatge col·laboratiu per la qual els habitatges són **<u>dissenyats, planificats i gestionats amb vista a una alta i contínua interacció social entre els seus membres</u>** . Aquest model 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 82
 
 <!-- pàgina 83 -->
 
@@ -2275,7 +2195,6 @@ No obstant, poden ser una **opció habitacional** per a un número determinat de
 Així mateix, el _cohousing_ per al Municipi pot servir com a instrument per atraure persones, mitjançant comunitats atractives, de cara a la **despoblació rural** . Això, però, implicaria una gran inversió de capital per propiciar instal·lacions i serveis atractius que, a més, ofereixin oportunitats laborals als nous habitants. També el _cohousing_ es pot destinar a **integrar diferents col·lectius** , on les necessitats pròpies d'un col·lectiu se satisfan amb les necessitats d'un altre de diferent. Per exemple, integrant en una mateixa comunitat adults grans, amb recursos estables i necessitats d'acompanyament i assistència; i a joves, amb escassos recursos econòmics i necessitats d’ocupació. Igualment, el _cohousing_ és una pràctica que es pot realitzar en la conversió d’edificis antics, històrics, fàbriques, etc., en **espais oblidats del municipi** que es poden recuperar arquitectònicament i donar-los un ús habitacional o bé professional (per exemple, espais de **_coworking_ per a nòmades digitals** ). 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 83
 
 <!-- pàgina 84 -->
 
@@ -2313,7 +2232,6 @@ Pel que fa a la **subactuació 1** , relativa a la masoveria, els beneficiaris s
 - → Famílies o persones que no poden accedir a la propietat o al lloguer tradicional. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 84
 
 <!-- pàgina 85 -->
 
@@ -2327,7 +2245,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 |**CALENDARI**|1. La promoció de la**masoveria urbana** **(subactuació 1)**es durà a terme d’acord amb el següent calendari:<br>`o`<br>2024/25: Detecció, estudi i selecció dels habitatges en mal estat de Passanant i Belltall per a incloure’ls al pla pilot de<br>masoveria urbana.<br>`o`<br>2024/25: Estudi tècnic dels habitatges, elaboració del pressupost necessari per a dur a terme la rehabilitació, i redacció dels<br>criteris de priorització de les famílies que es podran acollir al programa.<br>`o`<br>2025/26: Publicació del programa i selecció de les unitats familiars. Disseny dels incentius per a dur a terme contractes de<br>rehabilitació per renda entre particulars.|
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 85
 
 <!-- pàgina 86 -->
 
@@ -2343,7 +2260,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 |**ACCIONS**<br>**VINCULADES**|→ **Acció 1.**Regularització habitatges existents.<br>→ **Acció 4.**Donar suport a programes específics per l’accés a l’habitatge dels joves, a través de subsidis i ajuts.<br>→ **Acció 9.**Elaborar unpla de difusió i seguiment dels ciutadans del PAMH|
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 86
 
 <!-- pàgina 87 -->
 
@@ -2361,7 +2277,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 **INDICADORS** → Nombre de famílies que han pogut accedir a un habitatge amb la masoveria urbana. **DE RESULTAT** → Nombre total de famílies que s’han acollit al pla d’incentius per a contractes de masoveria urbana entre privats. → Grau de satisfacció de persones propietàries i masoveres. → Nombre d’habitatges en règim de masoveria urbana inclosos a la borsa de mediació. → Nombre de bonificacions concedides a l’IBI i a l’ICIO (si aquest es volgués recaptar). 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 87
 
 <!-- pàgina 88 -->
 
@@ -2387,7 +2302,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
    - → % d’habitatges de la promoció respecte al total d’habitatges assequibles del municipi (per tipologia). 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 88
 
 <!-- pàgina 89 -->
 
@@ -2408,7 +2322,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 - (https://dretssocials.gencat.cat/web/.content/JOVENTUT_observatori_catala_de_la_joventut/documents/arxiu/enquesta_joventut/E_ejc2017_Informes_territori <u>als_Mobilitat-residencial.pdf).</u> 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 89
 
 <!-- pàgina 90 -->
 
@@ -2438,7 +2351,6 @@ L’habitatge inter-generacional permet que **joves i persones de la tercera eda
 - 6 <u>https://www.red-social-innovation.com/es/solution/humanitas-promoting-intergenerational-housing/.</u> 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 90
 
 <!-- pàgina 91 -->
 
@@ -2460,7 +2372,6 @@ Cal tenir present les subvencions existents per part de l’Agència Catalana de
 > 8 <u>https://www.ico.es/linea-avales-hipoteca-primera-vivienda.</u> 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 91
 
 <!-- pàgina 92 -->
 
@@ -2475,7 +2386,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 |**CALENDARI**|1. Respecte a la**subactuació 1 Habitatge inter-generacional**:<br>→2024/2025: Disseny del programa i difusió.<br>→2025: Selecció dels joves i de les persones grans incloses al programa i negociació dels termes del contracte.<br>→2025/2028: Inici de la convivència.<br>2. Respecte a la**subactuació 3. Borsa d'habitatge per a persones joves:**<br>→2025/2026: Estudiar i plantejar un conveni amb el Consell Comarcal de la Conca de Barberà, per tal de poder crear, en marc<br>del Programa de Borsa de Mediació per al lloguer social, una secció de Borsa Jove d'Habitatge o determinar l'instrument<br>adequat per destinar part dels habitatges captats a la borsa al col·lectiu jove<br>→2026/2028: Posar en marxa la mesura dotant-se dels mecanismes de captació establerts en aquest Pla..|
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 92
 
 <!-- pàgina 93 -->
 
@@ -2491,7 +2401,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 |**INDICADORS**<br>**DEL PROCÉS**|→Disseny de les bases dels diferents programes.<br>→Nombre de consultes ateses.<br>→Nombre d’entrevistes efectuades per al programa d’habitatge inter-generacional.<br>→Nombre de sol·licituds dels diferentsprogrames.|
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 93
 
 <!-- pàgina 94 -->
 
@@ -2513,7 +2422,6 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
    - → Nombre d’ajuts econòmics concedits. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 94
 
 <!-- pàgina 95 -->
 
@@ -2541,7 +2449,6 @@ Tot i aquesta necessitat, existeixen **diverses limitacions** per a poder rehabi
 - • Finalment, i tal com succeeix amb els habitatges buits, caldrà **conèixer** les condicions de manteniment, conservació i rehabilitació dels habitatges a Passanant i Belltall. En aquest sentit, les llicències de rehabilitació concedides, els ajuts ja concedits per l’Ajuntament o altres administracions o processos participatius poden ajudar en aquest propòsit, a més del <u>cens previst en</u> **<u>l’acció 5</u>** <u>.</u> 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 95
 
 <!-- pàgina 96 -->
 
@@ -2563,7 +2470,6 @@ Atenent a la necessitat de suport als habitants de Passanant i Belltall sobre co
 - 10 <u>https://habitatge.gencat.cat/ca/detalls/Tramits/22763-Next_generation.</u> 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 96
 
 <!-- pàgina 97 -->
 
@@ -2585,7 +2491,6 @@ Això es pot vehicular a través d’una **ordenança de rehabilitació́** , qu
 14 http://habitatge.concadebarbera.cat/ajuts/. 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 97
 
 <!-- pàgina 98 -->
 
@@ -2609,7 +2514,6 @@ Aquests plans pilot, així mateix, poden executar-se en immobles dels que ja tin
 Aquesta acció té com a objectiu el disseny d’un protocol per a la **detecció, negociació amb la propietat i posterior subvenció d’obres de rehabilitació** en habitatges que no compleixin les condicions d’habitabilitat, independentment dels ingressos del propietari, amb la condició que, un cop finalitzada la rehabilitació, s’assumeixi el compromís d’incloure l’habitatge a la borsa de mediació per al lloguer social comarcal, o bé es destini a un dels plans pilot mencionats en la subactuació 2. En general, un cop 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 98
 
 <!-- pàgina 99 -->
 
@@ -2641,7 +2545,6 @@ Una de les problemàtiques detectades a la diagnosi és l’existència **d’ha
 Aquesta subactuació es vincula les mesures i programes anteriors per tal de fomentar la rehabilitació dels habitatges i augmentar el parc d'habitatge disponible. Aquestes mesures tenen un caràcter voluntari, i només en aquells casos on les problemàtiques de conservació i rehabilitació dels habitatges no quedin resoltes per les actuacions allà proposades (sempre adequadament dotades i acompanyades), es podrà plantejar una intervenció directa de l'Ajuntament amb **mesures coercitives** , només desitjables en cas de veritable desídia dels propietaris afectats vers tots els ajuts i acompanyaments i sempre que li sigui atribuïble la inacció i que la intervenció coercitiva sigui absolutament necessària atenent a totes les circumstàncies que hi concorrin (arts. 5 i 30.5 Llei 18/2007). Per tant, les mesures coercitives aquí establertes en aquesta subactuació 4 seran **sempre de caràcter subsidiari** a les altres possibles actuacions. L’Ajuntament, doncs actuaria amb un caràcter **substitutiu** o **coercitiu** . 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 99
 
 <!-- pàgina 100 -->
 
@@ -3501,5 +3404,4 @@ PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029
 **PLA D’ACCIÓ** 
 
 
-PROGRAMA D’ACTUACIÓ MUNICIPAL D’HABITATGE DE PASSANANT I BELLTALL 2024-2029 | 0
 

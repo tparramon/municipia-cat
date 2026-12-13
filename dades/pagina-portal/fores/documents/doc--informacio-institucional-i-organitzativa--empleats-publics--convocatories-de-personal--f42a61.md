@@ -70,7 +70,6 @@ DADES PERSONALS<br>(Indicar: nom i cognoms, DNI, data i lloc de naixement, lloc 
 ### **AJUNTAMENT DE FORÈS** 
 
 
-<!-- Start of picture text -->
 Especificació  detallada de l’experiència professional per serveis prestats en categoria<br>similars en empresa privada<br>(Indicar: institució, activitat, data inici i final ii ,  jornada i torn)<br>MÈRITS FORMACIÓ PROFESSIONAL<br>Especificació detallada de la realització de cursos, seminaris o programes de<br>perfeccionament relacionat amb el lloc de treball, objecte d’aquesta borsa<br>(Indicar: tipus de curs, hores lectives, i empresa o institució a on s’ha realitzat)<br><!-- End of picture text -->
 
 <!-- pàgina 4 -->
@@ -78,7 +77,6 @@ Especificació  detallada de l’experiència professional per serveis prestats 
 ### **AJUNTAMENT DE FORÈS** 
 
 
-<!-- Start of picture text -->
  Titulacions de cicles formatius de grau i graus universitaris relacionats amb disseny gràfic,<br>promoció turística i la comunicació<br>(Indicar: tipus de cicle, nota)<br>Coneixement de llengua catalana<br>(Indicar: Data del certificat de llengua catalana nivell C2 del MERC)<br>Acreditació de competència en tecnologia de la informació i la comunicació ACTIC<br>(Indicar: Nivell)<br><!-- End of picture text -->
 
 <!-- pàgina 5 -->

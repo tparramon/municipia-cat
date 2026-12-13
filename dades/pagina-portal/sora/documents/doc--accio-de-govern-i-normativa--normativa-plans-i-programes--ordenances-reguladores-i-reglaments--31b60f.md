@@ -81,7 +81,6 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE SORA 
 
 
 ### **TÍTOL I.- OBJECTIU I ÀMBIT D’APLICACIÓ** 
@@ -116,7 +115,6 @@ Les persones que tinguin gossos per a la vigilància, els hauran de procurar ali
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE SORA 
 
 
 ### **Article 6.-** 
@@ -157,7 +155,6 @@ Els propietaris o posseïdors d'animals de companyia han de vetllar pel bon esta
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE SORA 
 
 
 amb la protectora amb qui te signat conveni administratiu de col·laboració, per tal que el traslladi a les seves instal·lacions. En aquest cas, per recollir l'animal de la protectora caldrà satisfer a l'Ajuntament l'import meritat per la protectora per aquest concepte. 
@@ -188,7 +185,6 @@ Els propietaris o posseïdors d'animals de companyia, indistintament, estan obli
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE SORA 
 
 
 - 3) En la base de dades d’identificació d'animals de companyia del registre censal de l'Ajuntament, s’haurà d'incloure un apartat específic pels gossos potencialment perillosos. 
@@ -225,7 +221,6 @@ Es prohibeix rentar els animals a la via publica, fonts i estanys i a les lleres
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE SORA 
 
 
 **Article 19.-** 
@@ -262,7 +257,6 @@ Akita inu American bully* Bullmastiff Dòberman Dog argentí
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DE SORA 
 
 
 Dog de Bordeus Fila brasileiro Mastí napolità Pit bull terrier Gos de presa canari (o dog canari) Rottweiler 
@@ -303,7 +297,6 @@ La llicencia tindrà un període de validesa de cinc anys podent ser renovada pe
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DE SORA 
 
 
 la seva vigència en el moment en que el seu titular deixi de complir qualsevol dels requisits exigits. 
@@ -334,7 +327,6 @@ la seva vigència en el moment en que el seu titular deixi de complir qualsevol 
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DE SORA 
 
 
 1.- Constitueixen infracció administrativa d'aquesta ordenança les accions o omissions que representin vulneració dels seus preceptes, tal i com apareixen tipificats en els diferents articles de desenvolupament. 
@@ -375,7 +367,6 @@ D'acord amb la legislació vigent, l'incompliment de les normes que preveu l’o
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT DE SORA 
 
 
 ### **Infraccions de caràcter lleu:** 
@@ -416,7 +407,6 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT DE SORA 
 
 
 - q) No donar als animals l’atenció veterinària necessària per garantir-ne la salut, si això no els causa perjudicis greus. 
@@ -455,7 +445,6 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT DE SORA 
 
 
 - l) Abandonar animals, si s'ha fet en unes circumstancies que no comporten cap risc per a l'animal. 
@@ -496,7 +485,6 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 15 -->
 
-AJUNTAMENT DE SORA 
 
 
 - d) Capturar gossos i gats ensalvatgits mitjançant l’ús d'armes de foc sense l’autorització corresponent del departament competent en matèria de medi ambient. 

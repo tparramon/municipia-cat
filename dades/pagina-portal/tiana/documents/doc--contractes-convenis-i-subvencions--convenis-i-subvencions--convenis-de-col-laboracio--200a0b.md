@@ -63,9 +63,7 @@ tel.: .34 983955011 - mal: tanaetiana.cat - vveb: http:/Ammv tiana.cat
 
 <!-- pàgina 2 -->
 
-LRRS
 
-TIANA
 
 Acorden
 
@@ -134,15 +132,11 @@ vigència d'aquest conveni.
 
 Fer constar als elements publicitaris i de difusió de les activitats
 
-Ajuntament de Tiana - Plaça de la Via, 1 - 088391 Tiana (Barcelona) - CIF: P-0828200-F
 
-tel.: .34 983955011 - mal: tanaetiana.cat - vveb: http:/Ammv tiana.cat
 
 <!-- pàgina 3 -->
 
-LRRS
 
-TIANA
 
 culturals que l'Ajuntament de Tiana és col-laborador de l'esdeveniment,
 iinserir el seu logotip corporatiu.
@@ -186,8 +180,6 @@ proveidors locals.
 
 A. Justificació econòmica.
 
-Ajuntament de Tiana - Plaça de la Via, 1 - 088391 Tiana (Barcelona) - CIF: P-0828200-F
-tel.: .34 983955011 - mal: tanaetiana.cat - vveb: http:/Ammv tiana.cat
 
 <!-- pàgina 4 -->
 
@@ -246,14 +238,10 @@ e Breu descripció d'aquesta
 
 e Presentar els elements de difusió on consti la col-laboració de l'Ajuntament
 
-Ajuntament de Tiana - Plaça de la Via, 1 - 088391 Tiana (Barcelona) - CIF: P-0828200-F
-tel.: .34 983955011 - mal: tanaetiana.cat - vveb: http:/Ammv tiana.cat
 
 <!-- pàgina 5 -->
 
-LRRS
 
-TIANA
 
 El termini per presentar la memòria detallada de totes les activitats objecte d'aquest
 conveni (si es contemplen actes imprevistos també d'aquests), finalitza el 31 de
@@ -302,8 +290,6 @@ Incompliment de les obligacions i compromisos assumits per part d'algun dels
 signants. En aquest cas qualsevol de les parts podrà notificar a la part
 incomplidora un requeriment per a que compleixi en un termini sobre les
 
-Ajuntament de Tiana - Plaça de la Via, 1 - 088391 Tiana (Barcelona) - CIF: P-0828200-F
-tel.: .34 983955011 - mal: tanaetiana.cat - vveb: http:/Ammv tiana.cat
 
 <!-- pàgina 6 -->
 
@@ -350,14 +336,10 @@ desembre, de protecció de dades de caràcter personal, i el Reglament de
 desenvolupament de la LOPD, aprovat pel Reial decret 17/20/2007, de 21 de
 desembre.
 
-Ajuntament de Tiana - Plaça de la Via, 1 - 088391 Tiana (Barcelona) - CIF: P-0828200-F
-tel.: .34 983955011 - mal: tanaetiana.cat - vveb: http:/Ammv tiana.cat
 
 <!-- pàgina 7 -->
 
-LRRS
 
-TIANA
 
 Novena. PUBLICITAT
 
@@ -409,8 +391,6 @@ duplicat en el lloc i data indicats a l'encapçalament, entregant una còpia al
 representant de la Societat Coral Joventut Tianenca i un exemplar que s'incorpora a
 l'expedient.
 
-Ajuntament de Tiana - Plaça de la Via, 1 - 088391 Tiana (Barcelona) - CIF: P-0828200-F
-tel.: .34 983955011 - mal: tanaetiana.cat - vveb: http:/Ammv tiana.cat
 
 <!-- pàgina 8 -->
 
@@ -432,6 +412,4 @@ DNI
 DNI 2026.07.09 13:24:24
 (TCAT) 4-02'00'
 
-Ajuntament de Tiana - Plaça de la Via, 1 - 088391 Tiana (Barcelona) - CIF: P-0828200-F
-tel.: .34 983955011 - mal: tanaetiana.cat - vveb: http:/Ammv tiana.cat
 

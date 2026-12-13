@@ -46,7 +46,6 @@ JGL191022
 
 <!-- pàgina 2 -->
 
-JGL191022 
 
 **<mark>8.- EXPEDIENT 2360/2022. SOL·LICITUD DE LLICÈNCIA PER A LA TINENÇA D'ANIMALS POTENCIALMENT PERILLOSOS 9.- EXPEDIENT 2574/2022. CRÈDITS INCOBRABLES ORGT. 10.- EXPEDIENT 2558/2022. APROVACIÓ DE L'EXPEDIENT DE CONTRACTACIÓ MIXT DE SUBMINISTRAMENT, INSTAL·LACIÓ I POSADA EN MARXA I SERVEI DE MANTENIMENT DELS EQUIPS DE VIDEOVIGILÀNCIA.</mark>** 
 
@@ -76,7 +75,6 @@ JGL191022
 
 <!-- pàgina 3 -->
 
-JGL191022 
 
 _<mark>Manteniment Parc Mòbil Brigada Obres”</mark>_ <mark>per import de</mark> _<mark>500,00 euros</mark>_ <mark>, per atendre despeses derivades</mark> _<mark>per afrontar el pagament de la revisió de la furgoneta elèctrica NV200e</mark>_ <mark>, d’acord amb l’informe favorable d’Intervenció. (Exp. 2593/2022)</mark> 
 
@@ -104,7 +102,6 @@ _<mark>Manteniment Parc Mòbil Brigada Obres”</mark>_ <mark>per import de</mar
 
 <!-- pàgina 4 -->
 
-JGL191022 
 
 <mark>De conformitat amb l’establert a l’Ordenança Fiscal núm. 23, reguladora de la Taxa per Llicències Urbanístiques, s’aprova la següent liquidació:</mark> 
 
@@ -132,7 +129,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 5 -->
 
-JGL191022 
 
 El dipòsit previ serà retingut com a garantia. El termini per efectuar la reposició es considera de 9 mesos. Transcorregut aquest termini, el dipòsit serà retornat un cop els serveis tècnics hagin informat favorablement la reposició. 
 
@@ -176,7 +172,6 @@ _S’informa favorablement l’expedient_
 
 <!-- pàgina 6 -->
 
-JGL191022 
 
 _Aquest document NO autoritza la ocupació de la via pública amb contenidors, sacs de runa O BASTIDA._ 
 
@@ -214,7 +209,6 @@ _Qualificació del sòl:_
 
 <!-- pàgina 7 -->
 
-JGL191022 
 
 _Zona AGROFORESTAL_ 
 
@@ -256,7 +250,6 @@ _e) Moviments de terres: es demana realitzar els mínims possibles i reutilitzar
 
 <!-- pàgina 8 -->
 
-JGL191022 
 
 _f) Avís de les actuacions: l'inici dels treballs serà comunicat a l'oficina del Parc. g) Accessos: s’utilitzaran els accessos existents per a l’accés a la zona de treball. h) Residus: Els residus generats s’apilaran en un espai designat de manera separada i seran retirats al final de l’obra, transportant-los, si s’escau, a dipòsits autoritzats. Es prohibeix expressament la crema de residus. Que les tanques s’ajustin a les prescripcions que figuren en l’informe del Parc de Serralada de Marina._ 
 
@@ -282,7 +275,6 @@ _<mark>CONDICIONS PER PODER INICIAR LES OBRES:</mark>_
 
 <!-- pàgina 9 -->
 
-JGL191022 
 
 _<mark>1) Caldrà aportar, per tal de garantir la reposició d’elements de mobiliari urbà o infraestructures, malmeses en el decurs de l’obra, un aval per import de 1.902,58€.</mark>_ 
 
@@ -316,7 +308,6 @@ _<mark>6) Caldrà CONTACTAR AMB LA POLICIA LOCAL PER TAL DE DEFINIR EL RECORREGU
 
 <!-- pàgina 10 -->
 
-JGL191022 
 
 _<mark>7) Un cop acabada l’obra s’entregarà la vorera i la calçada en perfectes condicions."=</mark>_ 
 
@@ -352,7 +343,6 @@ _<mark>Atès que els serveis tècnics municipals informen, que el pressupost de 
 
 <!-- pàgina 11 -->
 
-JGL191022 
 
 <mark>de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -388,7 +378,6 @@ JGL191022
 
 <!-- pàgina 12 -->
 
-JGL191022 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -414,7 +403,6 @@ JGL191022
 
 <!-- pàgina 13 -->
 
-JGL191022 
 
 <mark>(Exp. 778/21).</mark> 
 
@@ -435,7 +423,6 @@ JGL191022
 
 <!-- pàgina 14 -->
 
-JGL191022 
 
 <mark>sigui de legal aplicació, hauran de regir el contracte.</mark> 
 
@@ -457,7 +444,6 @@ JGL191022
 
 <!-- pàgina 15 -->
 
-JGL191022 
 
 <mark>serveis de consultoria en protecció de dades  i transparència.</mark> 
 
@@ -482,7 +468,6 @@ JGL191022
 
 <!-- pàgina 16 -->
 
-JGL191022 
 
 <mark>Riera d’en Font, xxx , respecte d’un gos de raça pit bull terrier (número d’identificació xxx098104773292) de nom Bxxx.</mark> 
 
@@ -506,7 +491,6 @@ JGL191022
 
 <!-- pàgina 17 -->
 
-JGL191022 
 
 <mark>disposa l’article 62 del Reglament General de Recaptació, i l’ordenança general de l’ORGT de la Diputació,  sense perjudici de fer efectius els dèbits en cas que els deutors esdevinguin a una millor fortuna.</mark> 
 
@@ -534,7 +518,6 @@ JGL191022
 
 <!-- pàgina 18 -->
 
-JGL191022 
 
 <mark>criteris d'adjudicació basats en el principi de millor relació qualitat-preu.</mark> 
 
@@ -554,7 +537,6 @@ JGL191022
 
 <!-- pàgina 19 -->
 
-JGL191022 
 
 
 **<mark>Quart</mark>** <mark>. Aprovar i autoritzar la intervenció en el procediment de valoració de les ofertes de la mercantil Actualtic, SL en els termes de l'exposat a l'article 326.5 de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, representada pel següent personal tècnic:</mark> 
@@ -578,7 +560,6 @@ JGL191022
 
 <!-- pàgina 20 -->
 
-JGL191022 
 
 # **11.EXPEDIENT 2296/2022. RECTIFICACIÓ ACORD ADJUDICACIÓ COMPRA MOTOCICLETA PER A LA POLICIA LOCAL.** 
 
@@ -603,7 +584,6 @@ _Primer. Adjudicar el contracte menor del subministrament mitjançant_
 
 <!-- pàgina 21 -->
 
-JGL191022 
 
 _compra d’una motocicleta tipus scooter per a la Policia Local de Tiana a la mercantil NEXT MOTORBIKE, S.L. en les següents condicions:_ 
 
@@ -656,7 +636,6 @@ Segon. Autoritzar i disposar una despesa per import de 9.000,71 euros (Preu: 7.4
 
 <!-- pàgina 23 -->
 
-JGL191022 
 
 Motorbike SL,  amb CIF B-66.170.689 a càrrec de la partida pressupostària 1320 624.0100 del vigent pressupost municipal. 
 
@@ -682,7 +661,6 @@ Quart. Designar com a responsable del present contracte a la Sra. Carla Albarrac
 
 <!-- pàgina 24 -->
 
-JGL191022 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 

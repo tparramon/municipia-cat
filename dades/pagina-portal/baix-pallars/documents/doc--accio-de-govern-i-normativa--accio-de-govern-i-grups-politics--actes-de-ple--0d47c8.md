@@ -65,7 +65,6 @@ Pueda ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 6.- Aprovació de la modificació del pressupost 02/2014,
 7.- Aprovació del Compte General de l'exercici 2013.
@@ -124,7 +123,6 @@ Puede ejercer sus derechos de acceso, rectiticación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 . Decret 31/2014, de data 5 de maig de 2014, pel qual es sol-licita un ajut a la
 Direcció General del Medi Naturat i Biodiversitat per a la realització d'actuacions de
@@ -189,7 +187,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 a a a
 
-Ajuntament de Baix Pallars
 
 . Decret 44/2014, de data 27 de maig de 2014, pel qual s'autoritza el matrimoni
 civil entre el Sr, . NT 7
@@ -252,7 +249,6 @@ Puede gjercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 . Decret 57/2014, de data 17 de juny de 2014, pel qual es concedeix llicència
 d'obres al Sr. / per canviar rajoles d'una paret de la terrassa i
@@ -313,7 +309,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 . Decret 68/2014, de data 3 de juliol de 2014, pel qual es retorna al Sr. j
 ta fiança de residus per import de 540,90 €.
@@ -372,7 +367,6 @@ Puede ejercer sus derechos de acceso, rectiticación, cancetación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 d'octubre, en el qual s'estableix que les dues festes locals seran fixades per Ordre
 del Conseller d'Empresa i Ocupació, a proposta dels municipis respectius.
@@ -430,7 +424,6 @@ Puede ejercer sus derechos de acceso, rectificación, cencelación y oposición,
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 D'acord amb l'article 75 del Reial Decret 1690/1986, d'11 de juliol, pel qual
 s'aprova el Reglament de Població i Demarcació Territorial de les Entitats Locals, i
@@ -495,7 +488,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 El Ple de la Corporació, per unanimitat dels membres presents, sis dels set
 membres que integren la Corporació, acorda:
@@ -553,7 +545,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-Ajuntament de Baix Pallars
 
 De conformitat amb el que disposa l'article 177.2 del Reial Decret 2/2004, de 5 de
 març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals, i
@@ -623,7 +614,6 @@ Pueda ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 <!-- pàgina 11 -->
 
-Ajuntament de Baix Pallars
 
 Marge brut 97.216,56 €
 
@@ -697,7 +687,6 @@ Pueda ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 12 -->
 
-Ajuntament de Baix Pallars
 
 El Ple de la Corporació, per majoria dels membres presents, amb quatre vots a
 favor dels regidors Srs. Josep M. Semino Laguia, Albert Font Gasa, M. Teresa Doria
@@ -757,7 +746,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 13 -->
 
-Ajuntament de Baix Pallars
 
 La
 

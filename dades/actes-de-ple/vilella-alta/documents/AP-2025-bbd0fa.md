@@ -95,7 +95,6 @@ S'aprova per unanimitat
 2. De conformitat amb l’article 75 LRBRL, en relació amb l’article 166 TRLMRLC, els membres de la corporació tenen dret a percebre retribucions per exercir els seus càrrecs, quan els desenvolupin en règim de dedicació exclusiva o amb dedicació parcial, així com a percebre assistències per la concurrència efectiva a les sessions dels òrgans col·legiats de la corporació, en les condicions que estableixi el ple de la corporació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -120,7 +119,6 @@ En aquest sentit, el Reial decret 462/2002, així com també les Ordres EHA/3770
 7. En aplicació l’ article 75.5 LRBRL s'haurà de donar publicitat de l'acord plenari al Butlletí Oficial de la Província i al tauler d'anuncis de la corporació. Així mateix, d’acord amb l’art. 11 LTC, relatiu a la _Transparència en la gestió econòmica, comptable, pressupostària i patrimonial_ , l’Administració ha de fer pública, entre d’altres _b) Les retribucions, indemnitzacions i dietes, les activitats i els béns dels membres del Govern, dels alts càrrecs de l’Administració pública i del personal directiu dels ens públics, les societats, les fundacions i els consorcis, i les indemnitzacions que han de percebre en deixar d’exercir el càrrec._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -156,7 +154,6 @@ S'aprova per unanimitat
 ## **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -193,7 +190,6 @@ La Legislació aplicable a l'assumpte és la següent:
 Vist quant antecedeix, es considera que l'expedient ha seguit la tramitació establerta en la Legislació aplicable procedint la seva aprovació inicial pel Ple de la Corporació d'acord amb els articles 22.2.q) de la Llei 7/1985, de 2 d'abril, Reguladora de les Bases del Règim Local, 52.2.r) del Text refós de la Llei Municipal i de Règim Local de Catalunya, aprovat per Decret Legislatiu 2/2003, de 28 d'abril, i 4.1 del Decret 155/2014, de 25 de novembre, pel qual s'aprova el contingut mínim per a l'elaboració i homologació dels plans de protecció civil municipals i estableix el procediment per a la seva tramitació conjunta. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -228,7 +224,6 @@ D’aquests documents es deriva que el contingut del conveni que es promou respe
 ## **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -273,7 +268,6 @@ A més, tal com disposa l’article 50.1 LRJSP, és un tràmit preceptiu per a l
 Tal i com s’indica als antecedents, consta a l’expedient memòria justificativa per la subscripció del conveni que es proposa, amb el redactat que s’adjunta/annexa com a esborrany de conveni. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -304,7 +298,6 @@ De conformitat amb l’establert a l’article 110.3 de la Llei 26/2010, de 3 d'
 S'adjunta al present informe proposta la documentació que es detalla a continuació: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -335,7 +328,6 @@ De manera més precisa, en 2025 s'estableix per al sector públic una pujada sal
 2. Com sigui que la situació de pròrroga pressupostària dels Pressupostos Generals de l'Estat per a 2023 es manté en l'actualitat i es mantindrà a l'inici de 2026, per al compliment dels compromisos assumits en el citat Acord és precís aprovar una norma que possibiliti l’aplicació de l’increment de les retribucions del personal al servei del sector públic. A tal fi, s’aprova el 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -362,7 +354,6 @@ La disposició addicional única del RDL 14/2025 habilita a la Secretaria d’Es
 **Primer.** Ratificar l’acord de la Mesa General de Negociació quant a: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -400,7 +391,6 @@ Es dóna compte, en compliment de l'article 42 del Reglament d'organització, fu
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -431,7 +421,6 @@ Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -459,7 +448,6 @@ Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -487,7 +475,6 @@ Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -515,7 +502,6 @@ Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -546,7 +532,6 @@ L’article 58 del DL 2/2003, de 28 d’abril pel qual s’aprova el Text refós
 ## **En conseqüència, S'ACORDA:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -585,7 +570,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 S'aprova per unanimitat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -620,7 +604,6 @@ Els convenis interadministratius corresponen als signats entre dues o més admin
 **TERCER.** L’ens local, en l’àmbit de les seves competències, pot subscriure convenis amb subjectes de dret públic i privat, sense que això pugui suposar cessió de la titularitat de la competència; no obstant, quan el conveni tingui per objecte la delegació de competències en 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -657,7 +640,6 @@ A més, tal com disposa l’article 50.1 LRJSP, és un tràmit preceptiu per a l
 Tal i com s’indica als antecedents, consta a l’expedient memòria justificativa per la subscripció del conveni que es proposa, amb el redactat que s’adjunta/annexa com a esborrany de conveni. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -690,7 +672,6 @@ De conformitat amb l’establert a l’article 110.3 de la Llei 26/2010, de 3 d'
 ## **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```
 
@@ -705,6 +686,5 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 Secretària interventora Alcalde Esther Ortuño Escobar Jordi Argiles Serres 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Esther Ortuño Escobar - DNI ** (TCAT) el dia 30/12/2025 a les 19:45:54 i Jordi Argiles Serres - DNI ** (TCAT) el dia 31/12/2025 a les 10:44:24
 ```

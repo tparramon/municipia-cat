@@ -44,7 +44,6 @@ Data obtenció 17/10/2024 12:38 Pàg. 1
 
 # **<mark>0950-Ajuntament de Granera</mark>** 
 
-Data obtenció 17/10/2024 12:38 Pàg. 2 
 
 **LLIBRE** 
 
@@ -109,7 +108,6 @@ Data obtenció 17/10/2024 Pàg. 3
 
 # **<mark>0950-Ajuntament de Granera</mark>** 
 
-Data obtenció 17/10/2024 12:38 Pàg. 4 
 
 ## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -159,7 +157,6 @@ Data obtenció 17/10/2024 Pàg. 5
 
 Data obtenció 
 
-Data obtenció 17/10/2024 12:38 Pàg. 6 
 
 ## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -187,7 +184,6 @@ Data obtenció 17/10/2024 12:38 Pàg. 6
 
 **<mark>0950-Ajuntament de Granera</mark>** 
 
-Data obtenció 17/10/2024 12:38 Pàg. 7 
 
 **LLIBRE** 
 
@@ -220,7 +216,6 @@ Data obtenció 17/10/2024 12:38 Pàg. 7
 
 **<mark>0950-Ajuntament de Granera</mark>** 
 
-Data obtenció 17/10/2024 12:38 Pàg. 8 
 
 **LLIBRE** 
 
@@ -291,7 +286,6 @@ Pàg.
 
 Data obtenció 
 
-Data obtenció 17/10/2024 12:38 Pàg. 10 
 
 **LLIBRE** 
 
@@ -328,7 +322,6 @@ Data obtenció 17/10/2024 12:38 Pàg. 10
 
 Data obtenció 
 
-Data obtenció 17/10/2024 12:38 Pàg. 11 
 
 **LLIBRE** 
 
@@ -363,7 +356,6 @@ Data obtenció 17/10/2024 12:38 Pàg. 11
 
 Data obtenció 
 
-Data obtenció 17/10/2024 12:38 Pàg. 12 
 
 **LLIBRE** 
 
@@ -399,7 +391,6 @@ Data obtenció 17/10/2024 12:38 Pàg. 12
 
 Data obtenció 
 
-Data obtenció 17/10/2024 12:38 Pàg. 13 
 
 **LLIBRE** 
 
@@ -469,7 +460,6 @@ Pàg. 14
 
 # **<mark>0950-Ajuntament de Granera</mark>** 
 
-Data obtenció 17/10/2024 12:38 Pàg. 15 
 
 |**A**<br>**LLIBRE**||**LIBRO A: BIENES, DE**|**RECHOS Y OBLIGACIONES DEL**|**ENTE LOCAL**||||||||
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -484,7 +474,6 @@ Data obtenció 17/10/2024 12:38 Pàg. 15
 
 # **<mark>0950-Ajuntament de Granera</mark>** 
 
-Data obtenció 17/10/2024 12:38 Pàg. 16 
 
 |**A**<br>**LLIBRE**||**LIBRO A: BIENES, DER**|**ECHOS Y OB**|**LIGACIONES DEL**|**ENTE LOCAL**|||||
 |---|---|---|---|---|---|---|---|---|---|
@@ -501,7 +490,6 @@ Data obtenció 17/10/2024 12:38 Pàg. 16
 
 **<mark>0950-Ajuntament de Granera</mark>** 
 
-Data obtenció 17/10/2024 12:38 Pàg. 17 
 
 |**LLIBRE**|**A**<br>|**LIBRO A: BIENES, DER**|**ECHOS Y OB**|**LIGACIONES DEL E**|**NTE LOCAL**|||||||
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -524,7 +512,6 @@ Data obtenció 17/10/2024 12:38 Pàg. 17
 
 # **<mark>0950-Ajuntament de Granera</mark>** 
 
-Data obtenció 17/10/2024 12:38 Pàg. 18 
 
 **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -544,7 +531,6 @@ Data obtenció 17/10/2024 12:38 Pàg. 18
 
 # **<mark>0950-Ajuntament de Granera</mark>** 
 
-Data obtenció 17/10/2024 12:38 Pàg. 19 
 
 ## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 

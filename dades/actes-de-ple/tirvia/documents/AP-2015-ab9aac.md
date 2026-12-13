@@ -49,7 +49,6 @@ Tanmateix manifesta que s’han pres les mesures precises segons disposa l'artic
 **DE TÍRVIA** 
 
 
-Plaça de l’Ajuntament, 1 25595 TÍRVIA (Pallars Sobirà-Lleida) Tfn./fax. : 973-622073 
 
 # **<u>Desenvolupament de la sessió:</u>** 
 
@@ -86,7 +85,6 @@ Per tant, tots els regidors electes han complit els requisits previs necessaris 
 **DE TÍRVIA** 
 
 
-Plaça de l’Ajuntament, 1 25595 TÍRVIA (Pallars Sobirà-Lleida) Tfn./fax. : 973-622073 
 
 # **<u>TERCER.- ACTE DE JURAMENT O PROMESA DELS REGIDORS ELECTES I CONSTITUCIÓ DE LA CORPORACIÓ</u>** 
 
@@ -119,7 +117,6 @@ A continuació es sotmet a votació les candidatures presentades, el resultat de
 **DE TÍRVIA** 
 
 
-Plaça de l’Ajuntament, 1 25595 TÍRVIA (Pallars Sobirà-Lleida) Tfn./fax. : 973-622073 
 
 - JOAN FARRERA GRANJA (AGIN)  4 vots a favor dels regidors Sr Joan Farrera Granja, Sr Antonio Mallol Lladós , Sr. Evarist Hidalgo Lladós i Sra. Montserrat Arnau Liarte 
 

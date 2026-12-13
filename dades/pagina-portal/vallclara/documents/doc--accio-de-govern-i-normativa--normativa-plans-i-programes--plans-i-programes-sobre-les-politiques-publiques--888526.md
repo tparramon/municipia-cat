@@ -125,7 +125,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |4.1.3.<br>|Avisos : Organització, Sistemes i Recorreguts _______________________________________ 63|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **3**
 
@@ -172,7 +171,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**_8._**<br>**_ANNEXES ____________________________________________________________ 120_**|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **4**
 
@@ -180,7 +178,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 1. DOCUMENT 1. Generalitats i organització municipal 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **5**
 
@@ -214,7 +211,6 @@ A nivell autonòmic:
 
 - ACORD GOV/115/2017, d'1 d'agost, pel qual s'aprova el Pla especial d'emergències per risc de vent a Catalunya (VENTCAT). 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **6**
 
@@ -252,7 +248,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**EL VILOSELL**|973 175 221|No en disposa|Oest|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **7**
 
@@ -288,7 +283,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**POBLACIÓ ESTACIONAL**<br>**(Turística)**||350 habitants||
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **8**
 
@@ -321,7 +315,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 > <u>Camins terciaris: camins i pistes forestals que no permeten el pas creuat de camions tipus BRP i que tampoc no disposen de</u> sobre-amples cada 100–150 metres. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **9**
 
@@ -348,7 +341,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |_El mu_|_nicipi de Vallclara no dispo_|_sa de Línia de ferroc_|_arril_|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **10**
 
@@ -387,7 +379,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Ajuntament de Vallclara**|C/ La Placeta, 12 43439 Vallclara|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **11**
 
@@ -415,7 +406,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 **VALORS DOMINANTS VENTS DOMINANTS*** 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **12**
 
@@ -451,7 +441,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 ||Barranc dels<br>Castanyers|Situat a l’est del municipi, per la zona<br>superior de la Riera del Mas de l’Anglès|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **13**
 
@@ -481,7 +470,6 @@ La composició de la Comissió municipal de Protecció Civil serà diferent en c
 |_No es constitueix degut a la capacitat tècnica i organitzativa del municipi._|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **14**
 
@@ -517,7 +505,6 @@ Funcions:
 
 - Analitzar i valorar la situació. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **15**
 
@@ -567,7 +554,6 @@ El Consell Assessor es compon de:
 
 - El / La cap del Grup Local d’ Avisos a la Població 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **16**
 
@@ -621,7 +607,6 @@ Les seves funcions són:
 
 - Donar suport tècnic al personal dels vehicles desviats als aparcaments. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **17**
 
@@ -659,7 +644,6 @@ Les seves funcions són:
 
 - Transmetre (o difondre) la informació generada dins el Comitè d’Emergències a la població en general i a les persones directament o indirectament afectades 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **18**
 
@@ -678,7 +662,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Cap del Grup local logístic i**<br>**d’acollida**|**Responsable**: 1er tinent i regidor de<br>Serveis Públics i Serveis Generals<br>**Substitut**: Regidora de Benestar<br>Social, Turisme, Esports, Cultura,<br>Festes i Joventut|6|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **19**
 
@@ -691,7 +674,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 ||Hisenda i Tresoreria|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **20**
 
@@ -726,7 +708,6 @@ Funcions
 
 - Establir contacte amb el coordinador municipal de l'emergència o l'alcalde. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **21**
 
@@ -760,7 +741,6 @@ Funcions:
 
 - Donar suport als mitjans d'emergències, de seguretat i als serveis especialitzats aliens que intervinguin en el municipi sota l'estructura del Pla activat. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **22**
 
@@ -792,7 +772,6 @@ Es plantegen quatre sessions de formació i informació anuals. Per una banda, d
 |Periòdic anual: 4t<br>trimestre|Reunió de coordinació i exercici pràctic:<br>-<br>Repàs del manual d’actuació.<br>-<br>Supòsits<br>pràctics<br>d’emergència.|1 o 2 riscos per<br>any|Comitè d’emergències|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **23**
 
@@ -832,7 +811,6 @@ Es proposa una sèrie d’actuacions per al manteniment de la vigència del pres
 
 - Durant el 1r trimestre de cada any es realitzarà una actualització de les dades de contacte de tots els elements vulnerables. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **24**
 
@@ -872,7 +850,6 @@ La realització de simulacres té per objecte l’activació total o parcial de 
 
 De la mateixa manera, i tenint en compte que la DGPC de la Generalitat de Catalunya convoca els corresponents simulacres dels plans especials, quan un d’aquests simulacres afecti al municipi es podrà substituir pel simulacre anual programat. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **25**
 
@@ -884,7 +861,6 @@ A continuació es mostra una taula resum amb les dades que s’enviaran al DGPC 
 <!-- Start of picture text -->
 PROGRAMA D’EXERCICIS I SIMULACRES<br>EXERCICI NÚM.<br>DATA  HORA<br>ESCENARI<br>ZONA INVOLUCRADA<br>CARACTERÍSTIQUES<br>VERIFICACIÓ I COMUNICACIÓ D’EXERCICI A ORGANISME OFICIAL COMPETENT:<br>AVALUACIÓ<br><!-- End of picture text -->
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **26**
 
@@ -940,7 +916,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 - Proveïment de recursos a la població. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **27**
 
@@ -968,7 +943,6 @@ Al marge de les subvencions que dóna l’Estat, pot haver-hi ajudes de les comu
 
 Cal destacar que queden excloses les ajudes de les diferents administracions als danys produïts en béns assegurats, ja que existeix el Consorci de Compensació d’Assegurances, entitat autònoma de caràcter públic que actua com a reasseguradora de les companyies privades en cas que es produeixin catàstrofes. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **28**
 
@@ -977,7 +951,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 # 2. DOCUMENT 2. Anàlisi del risc 
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **29**
 
@@ -992,7 +965,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Emergències**<br>**per**<br>**actes**<br>**en**<br>**zones**<br>**pública concurrència**|Es preveu que es poden produir emergències per<br>aglomeració de persones en actes de públic<br>concurrència.|Les activitats<br>esmentades no estan<br>afectades pel Decret<br>30/2015.|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **30**
 
@@ -1018,7 +990,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 ||Aquests esdeveniments són realitzats als carrers del nucli urbà.|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **31**
 
@@ -1034,7 +1005,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Risc**<br>**per**<br>**pandèmies:**|Una emergència associada a malaltia transmissible<br>emergent amb potencial alt risc pot produir-se en un sol<br>episodi però normalment retorna en forma de diverses<br>onades, cadascuna amb característiques particulars pel<br>què fa a l’afectació i a la mortalitat però possiblement<br>més severes que la primera.<br>Davant d’una determinada malaltia, caldrà valorar en<br>cada cas, com a mínim, els paràmetres següents: taxa<br>d’atac, taxa de malaltia clínica dels afectats, taxa de<br>letalitat, taxa de mortalitat i percentatge de casos<br>esperats a la setmana pic. En base a això, caldrà definir<br>en cada cas els grups de risc, la població de més<br>transmissibilitat i el grau de vulnerabilitat dels llocs de<br>pública concurrència i com aquest poden actuar com<br>escenaris que afavoreixen la propagació de l’agent<br>causant.|**No obligat**<br>La població no supera<br>els 20.000 habitants i<br>no es considerat<br>municipi turístic|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **32**
 
@@ -1072,7 +1042,6 @@ A continuació es mostren el nombre total i tipus de vegetació afectada pels in
 |2015|0|0|0|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **33**
 
@@ -1090,7 +1059,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 Altres incendis importants esdevinguts al municipi han sigut els de 2002 (31 ha) i els de 2006 (123 ha). 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **34**
 
@@ -1107,7 +1075,6 @@ Pel que respecta als sectors d’incendi, al municipi s’han identificat un tot
 |i Serret de<br>la Mina||La vegetació està dominada per boscos d’aciculifolis amb<br>presència aïllada d’algun camp de fruiters de secà||
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **35**
 
@@ -1116,7 +1083,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 <!-- Start of picture text -->
 Sector<br>Codi<br>perill  Característiques Superfície<br>mapa<br>d’incendis<br>Sector situat al sud-oest del terme municipal. Limita a l’est<br>amb el Barranc de Viern i al nord amb el riu de Milans, el<br>Sector 2:<br>nucli urbà de Vallclara i amb el Barranc de Vallclara.<br>Barranc de<br>Viern i  IIFF02  La part sud del sector està dominada per boscos  288,1 Ha.<br>Barranc de  d’aciculifolis mentre que a la part més propera al nucli urbà<br>Vallclara   de Vallclara el domini és dels camps de fruiters de secà. No<br>obstant això, també inclou clapes de bosc en zones<br>properes al nucli de població.<br><!-- End of picture text -->
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **36**
 
@@ -1125,7 +1091,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 <!-- Start of picture text -->
 Sector<br>perill  Codi mapa  Característiques  Superfície<br>d’incendis<br>Sector 3:  Sector situat al nord del terme municipal. Limita al sud<br>Les Eres,  amb el Barranc de Vallclara i el riu de Milans. Engloba el<br>Coma d’en  nucli urbà de Vallclara.<br>IIFF03  418,0 Ha.<br>Ramon i  La vegetació està dominada per un mosaic agroforestal<br>Coma d’en  amb alternança entre boscos d’aciculifolis i camps de<br>Sans  fruiters de secà.<br><!-- End of picture text -->
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **37**
 
@@ -1168,7 +1133,6 @@ A la taula següent s’indica el llistat de punts d’aigua ubicats al terme mu
 |PAB-15|Punt natural (Riu de<br>Milans)|150|Sí|No|332.535|4.582.777|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **38**
 
@@ -1207,7 +1171,6 @@ Al municipi de Vallclara els punts d’emmagatzematge de fundents es troben a:
 |Magatzem municipal<br>C/ de la Muralla|331.236|4.582.639|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **39**
 
@@ -1254,7 +1217,6 @@ Es disposa de les següents zones d’aparcament:
 |ZA-3|Av. Diputació Tarragona, 6,<br>43439 Vallclara|Aparcament municipal<br>ubicat a l'entrada nord del<br>municipi|331.064|4.582.588|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **40**
 
@@ -1302,7 +1264,6 @@ Segons el Pla VENTCAT el municipi de Vallclara, es supera el llindar de ratxes d
 
 El llindar a la comarca de la Conca de Barberà, de situació meteorològica de perill (SMP) de nivell 1 correspon a una ratxa màxima de vent de **25 m/s (90 km/h)** ; i el llindar de SMP de nivell 2 correspon a una ratxa màxima de vent de **35 m/s (126 km/h)** . 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **41**
 
@@ -1325,7 +1286,6 @@ Segons la informació facilitada per l’ajuntament, no es té constància de ve
 
 No es contemplem riscos específics al terme municipal de Vallclara. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **42**
 
@@ -1334,7 +1294,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 # 3. DOCUMENT 3.Vulnerabilitat 
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **43**
 
@@ -1379,7 +1338,6 @@ Actes en zona de perill:
 |Sector 3|sectors 1 i 2. Possibles afectacions als nuclis de població de Vallclara,<br>edificacions de tipus aïllat i la carretera TV-7004.|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **44**
 
@@ -1406,7 +1364,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 No es contemplem riscos específics al terme municipal de Vallclara. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **45**
 
@@ -1433,7 +1390,6 @@ D’altra banda, les característiques de tallades de cada nucli de població po
 |Pista<br>poliesportiva|Variable|Av. de la<br>Diputació, s/n|Ajuntament de Vallclara<br>977869212<br>Web municipal|Sector 3|X: 331.084<br>Y: 4.582.650|EV-ESP -8|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **46**
 
@@ -1464,7 +1420,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |Piscina<br>de<br>Vallclara|Variable|C/ de la Piscina,<br>s/n|Ajuntament de Vallclara<br>977869212<br>Web municipal<br>Ebando<br>Avís presencial|Sector 3|X: 331.227<br>Y: 4.582.563|EV-ESP -7|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **47**
 
@@ -1487,7 +1442,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |Era del Rajolet|En ruïnes||Web municipal<br>Ebando|Sector 2|X: 331.290<br>Y: 4.581.909|EV-M -22|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **48**
 
@@ -1539,7 +1493,6 @@ Document Únic de Protecció Civil Municipal de Vallclara
 |Mas granja de<br>Xais|1||Enrique Josa<br>977869267|Sector 3|X: 331.474<br>Y: 4.58.3018|EV-RAM -24|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **50**
 
@@ -1565,7 +1518,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 No es contemplem riscos específics al terme municipal de Vallclara. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **51**
 
@@ -1573,7 +1525,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 4. DOCUMENT 4. Procediments operatius per risc 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **52**
 
@@ -1615,7 +1566,6 @@ El Pla s'activa en fase d’emergència, en general davant de les situacions seg
 
 Al document 6 es detallen criteris concrets per riscos concrets. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **53**
 
@@ -1653,7 +1603,6 @@ Per a emergències on sigui possible una previsió, abans d’activar el Pla d�
 
 - Davant de la previsió del risc, el Centre Receptor d’Alarmes trametrà els corresponents avisos preventius segons els procediments establerts. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **54**
 
@@ -1695,7 +1644,6 @@ En general, en produir-se l’activació del Pla, s’ha de procedir a:
 
 - La constitució del CECOPAL. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **55**
 
@@ -1719,7 +1667,6 @@ En general, aquestes accions es concreten en cas d’alerta o emergència de la 
 
 A continuació, es fa un recull de les actuacions principals a realitzar en cada cas, en funció del tipus de risc: 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **56**
 
@@ -1734,7 +1681,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**EMERGÈNCIA 2**|•<br>Controlar el trànsit i l’accés a les zones afectades per l’emergència.<br>•<br>Obrir i habilitar els centres d’acollida i fer l’acolliment de la població<br>afectada, si escau.<br>•<br>Col·laborar en les evacuacions, si escau.<br>•<br>Habilitar punts d’informació a la població.<br>•<br>Registre i organització dels voluntaris ocasionals.<br>•<br>Comunicar canvis de fase d’activació del Pla bàsic d’emergències municipal<br>al CECAT i als integrants del Comitè d’emergències municipal.|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **57**
 
@@ -1749,7 +1695,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 ||•<br>Comunicar canvis de fase d’activació del Pla d’actuació municipal al CECAT i<br>als integrants del Comitè d’emergències municipal.|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **58**
 
@@ -1795,7 +1740,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 ##### **ALERTA EMERGÈNCIA** 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **59**
 
@@ -1842,7 +1786,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 - Comunicar canvis de fase d’activació del Pla d’actuació municipal al CECAT i als integrants del Comitè d’emergències municipal. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **60**
 
@@ -1857,7 +1800,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 ||`-` Pista poliesportiva.<br>`-` Cementiri municipal.|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **61**
 
@@ -1882,7 +1824,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 - Comunicar canvis de fase d’activació del Pla d’actuació municipal al CECAT i als integrants del Comitè d’emergències municipal. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **62**
 
@@ -1916,7 +1857,6 @@ Sistemes/mitjans d’avís a la població:
 |**RISC 3:**<br>**NEUCAT**|Responsable<br>coordinador<br>l’emergència<br>(Alcalde)|i<br>de|Megafonia fixa<br>Web municipal<br>Ebando|Població i elements vulnerables de les<br>zones més aïllades, que es situïn a major<br>cota o zones amb més pendent.|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **63**
 
@@ -1944,7 +1884,6 @@ Aquesta coordinació es reflecteix, bàsicament, en els següents aspectes:
 |**Fi**|Alcalde o persona<br>que delegui|Comunicar desactivació Pla al<br>CECAT|Telèfon,<br>Correu electrònic o<br>Xarxa Rescat|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **64**
 
@@ -1973,7 +1912,6 @@ Llocs de possible evacuació: Les zones a evacuar es definiran d’acord amb la 
 
 > 2 Relació de mitjans de transport: vegeu al document 6 que acompanya aquest manual el Catàleg de Mitjans i Recursos municipals. En cas de necessitar més mitjans, s’han de sol·licitar al Centre de Coordinació Operativa de Catalunya (CECAT). 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **65**
 
@@ -2008,7 +1946,6 @@ Possibles zones d’allunyament:
 |**VENTCAT**|Persones que es trobin a l’aire lliure, i<br>de caràcter especialment vulnerable:<br>zones esportives, cementiri...etc.|EV|Persones usuàries d’espais<br>a l’aire lliure (Elements<br>vulnerables)|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **66**
 
@@ -2038,7 +1975,6 @@ Les zones de confinament es definiran d’acord amb la localització i les carac
 |CA-6|Local Social|Ajuntament de<br>Vallclara|Pl. De Sant<br>Gil Cristià|100<br>persones<br>aprox.|PROCICAT,<br>INFOCAT,<br>NEUCAT i<br>VENTCAT|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **67**
 
@@ -2047,7 +1983,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 5. DOCUMENT 5. Fitxes d’actuació 
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **68**
 
@@ -2105,7 +2040,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 ##### **_<u>LLOC ON DIRIGIR-SE</u>_** 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **69**
 
@@ -2128,7 +2062,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 - Si s’escau, informació sobre avisos a elements vulnerables per a diferents supòsits. 
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **70**
 
@@ -2182,7 +2115,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 - Donar l’ordre d’informar als elements vulnerables. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **71**
 
@@ -2224,7 +2156,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 - Avisos a la població, especialment dels elements vulnerables. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **72**
 
@@ -2280,7 +2211,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 - Criteris d’activació del Pla Especial de la Generalitat i del Pla de protecció civil municipal. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **73**
 
@@ -2346,7 +2276,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 - Cartografia general i cartografia específica.(Vegeu annexos generals i annex 4 d’aquest manual). 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **74**
 
@@ -2360,7 +2289,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 - Criteris d’activació del Pla Especial de la Generalitat i del Pla de protecció civil municipal per incendi forestal. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **75**
 
@@ -2396,7 +2324,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 - Llistat telefònic 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **76**
 
@@ -2452,7 +2379,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 ##### **_<u>MITJANS I RECURSOS</u>_** 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **77**
 
@@ -2461,7 +2387,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 <!-- Start of picture text -->
 FITXA D'ACTUACIÓ<br>CAP DEL GABINET D’INFORMACIÓ<br>5<br>ACCIONS A REALITZAR<br>• Els propis de l’Ajuntament<br>• Comunicacions<br>LLOC ON DIRIGIR-SE<br>• CECOPAL<br>DOCUMENTACIÓ NECESSARIA<br>• Llistat telefònic.<br><!-- End of picture text -->
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **78**
 
@@ -2521,7 +2446,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 ##### **<u>Emergència 1</u>** 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **79**
 
@@ -2561,7 +2485,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 - Duprocim i plànols 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **80**
 
@@ -2617,7 +2540,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 ##### **<u>Pre-alerta</u>** 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **81**
 
@@ -2665,7 +2587,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 - Col·laborar amb la resta de grups actuants en les tasques de subministrament del material necessari per fer front a l’emergència. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **82**
 
@@ -2713,7 +2634,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 - Duprocim i plànols municipals 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **83**
 
@@ -2769,7 +2689,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 ##### **<u>Emergència 1</u>** 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **84**
 
@@ -2825,7 +2744,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 - Duprocim i plànols del municipi. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **85**
 
@@ -2833,7 +2751,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 6. DOCUMENT 6. Directori telefònic i catàleg de mitjans i recursos 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **86**
 
@@ -2859,7 +2776,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Cap del grup local**<br>**d’avisos a la**<br>**població**|**Titular:**Ramon Nadal<br>Rubio<br>**Substitut:**Raimon Martí i<br>Arbós|Agutzil<br>Alcalde i Àrea d'Urbanisme,<br>Medi Ambient, Hisenda i<br>Tresoreria|629 357 597<br>609 979 414|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **87**
 
@@ -2894,7 +2810,6 @@ _No es disposa de grup local d’intervenció degut a la capacitat tècnica i or
 |_No es disposa de gr_|_up local sanitari degut a la ca_|_pacitat tècnica i organitzativ_|_a del municipi._|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **88**
 
@@ -2935,7 +2850,6 @@ _No es constitueix degut a la capacitat tècnica i organitzativa del municipi._
 |**SERVEI D’EMERGÈNCIES MÈDIQUES**|||
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **89**
 
@@ -2969,7 +2883,6 @@ Accés per camí en pendent sense pavimentar
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **90**
 
@@ -2994,7 +2907,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **91**
 
@@ -3015,7 +2927,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **92**
 
@@ -3035,7 +2946,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **93**
 
@@ -3060,7 +2970,6 @@ Accés per camí regular, millor anar-hi amb un 4x4
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **94**
 
@@ -3086,7 +2995,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del**|**propietari**||**Telèfon de contacte**|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **95**
 
@@ -3111,7 +3019,6 @@ Accés pel Camí del Bosc fins al pla de Ruau on s'agafa el camí del Mas de Lla
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **96**
 
@@ -3135,7 +3042,6 @@ Accés pel camí en pendent sense pavimentar. El mas se situa en una corba del t
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **97**
 
@@ -3155,7 +3061,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **98**
 
@@ -3185,7 +3090,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del**|**propietari**||**Telèfon de contacte**|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **99**
 
@@ -3210,7 +3114,6 @@ Accés per camí en bon estat
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **100**
 
@@ -3230,7 +3133,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **101**
 
@@ -3253,7 +3155,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **102**
 
@@ -3273,7 +3174,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Maquinària**<br>**d’emergència**|**en**<br>**cas**<br>|**Nom del propietari**|**Telèfon de contacte**|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **103**
 
@@ -3296,7 +3196,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Punt de reunió**|<br>Zona d'apar|cament d|el C/|del Priorat|||||
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **104**
 
@@ -3334,7 +3233,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**EL VILOSELL**|973 175 221|_No en disposa_|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **105**
 
@@ -3374,7 +3272,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**PAH-11**|70|331.287|4.582.618|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **106**
 
@@ -3406,7 +3303,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Associació**<br>**de**<br>**caçadors**|Ramon Baptista|669 908 495|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **107**
 
@@ -3439,7 +3335,6 @@ El municipi de Vallclara disposa de tractors de propietat de diferents veïns, l
 |**Consultori local de Vallclara**|C/ La Placeta, 12 43439 Vallclara<br>977 869 221|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **108**
 
@@ -3454,7 +3349,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Incendis**<br>**forestals**|En base<br>•<br>•<br>•|als criteris següents:<br>Grau d’afectació a la població i actuacions sobre la mateixa<br>(informació, evacuació, d’urbanitzacions, barris perifèrics, barris<br>de nuclis urbans, etc.).<br>Extensió (nombre de municipis afectats, nombre d’hectàrees<br>afectades depenent del tipus de terreny, etc.) (per exemple<br>>500 ha).<br>Mitjans necessaris.|EMERGÈNCIA<br>1|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **109**
 
@@ -3466,7 +3360,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Incendis**<br>**forestals**|•<br>Quan es produeixi un GIF o conjunt d’incendis simultanis els<br>efectes dels quals afectin una extensió important del territori.<br>Aquesta<br>circumstància<br>s'avalua<br>a<br>partir<br>dels<br>criteris<br>anteriorment esmentats (per exemple, que posi en perill greu<br>nuclis importants de població, duració superior a 48 hores,<br>requeriment de mitjans externs a Catalunya, etc.)|EMERGÈNCIA<br>2|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **110**
 
@@ -3480,7 +3373,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Nevades**|Com a conseqüència de la neu, es comencin a produir afectacions<br>importants a la xarxa viària i/o ferroviària, algun dels serveis bàsics o a<br>la població en un àmbit territorial reduït o extens.|EMERGÈNCIA|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **111**
 
@@ -3491,7 +3383,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 ||En aquelles situacions en què una o més comarques es trobin en<br>situació de risc extrem per nevades com a conseqüència de l’emissió<br>d’un avís de perill meteorològic SMP graus 5 i 6 per neu per part del<br>Servei Meteorològic de Catalunya, la Direcció del Pla valorarà en cada<br>cas la necessitat d’activar el Pla NEUCAT en ALERTA o en EMERGÈNCIA.<br>Les activacions en emergència es corresponen amb situacions en les<br>que en una zona, comarca o comarques:<br>•<br>Es decideixi tallar el trànsit a un nombre considerable de vies<br>per facilitar les tasques de neteja.<br>•<br>Es comenci a produir el bloqueig de vehicles i/o persones de<br>manera descontrolada.<br>•<br>Es tingui constància que comencen a quedar aïllats nuclis de<br>població com a conseqüència dels talls a les vies de<br>comunicació.<br>•<br>S’interrompi el funcionament de diferents mitjans de transport<br>com RENFE, FGC, autobusos de línia, transport escolar, etc...<br>•<br>Es produeixin talls de subministrament generalitzats i/o de<br>llarga durada d’algun dels serveis bàsics. Especial atenció amb<br>els talls de subministrament elèctric i amb possibles fallades en<br>les telecomunicacions.||
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **112**
 
@@ -3504,7 +3395,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |**Ventades**|•<br>El vent està provocant danys importants i amb un abast<br>territorial extens.|EMERGÈNCIA|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **113**
 
@@ -3512,7 +3402,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 7. DOCUMENT 7. Cartografia bàsica i específica 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **114**
 
@@ -3558,7 +3447,6 @@ La cartografia específica s’ha de fer dels elements vulnerables separats per 
 
 En la cartografia es representen els recursos i les infraestructures de la llista adjunta, amb la simbologia i el color corresponents. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **115**
 
@@ -3576,7 +3464,6 @@ Cal incloure a cada mapa la cartografia següent:
 |**Mapa de risc**<br>**ventades**|**per**|CECOPAL<br>CRA<br>Centres d’acollida|Tot el<br>municipi|Elements vulnerables<br>per<br>al<br>risc<br>de<br>ventades (consultar<br>punt 3.2).|Local social|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **116**
 
@@ -3616,7 +3503,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 - Plànol RE11 Risc especial per ventades. Elements vulnerables. Vista nucli urbà. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **117**
 
@@ -3650,7 +3536,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 ||Infraestructures de la xarxa viària|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **118**
 
@@ -3684,7 +3569,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 ||Terciari||
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **119**
 
@@ -3797,7 +3681,6 @@ CLAU 2019-0017202 TÍTOL<br>DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL DE VALL
 
 **_ANNEX II:  Consells d’autoprotecció pel risc ________________________________ 125_** 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **120**
 
@@ -3833,7 +3716,6 @@ Les **mesures** previstes són:
 
 • • Alcalde/ssa de Vallclara, de/d’ de 202 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **121**
 
@@ -3866,7 +3748,6 @@ Les **mesures** previstes són:
 |deVallclara, de/d’<br>de 202|
 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **122**
 
@@ -3898,7 +3779,6 @@ L’Ajuntament comunica que la població, ……………………, ha de quedar
 
 - No sortiu de casa fins que us ho diguem nosaltres. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **123**
 
@@ -3932,7 +3812,6 @@ ATENCIÓ, ATENCIÓ: L’Ajuntament comunica a la població, ………………..
 
 - No sortiu de casa fins que us ho diguem nosaltres 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **124**
 
@@ -3978,7 +3857,6 @@ A continuació es presenten els principals consells d’autoprotecció pels dife
 
 - Estigueu atents a les indicacions dels responsables municipals, dels bombers i de la policia. Mantingueu-vos informats amb la ràdio, la televisió, via web o via Twitter (@emergenciescat, @112 i @bomberscat. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **125**
 
@@ -4038,7 +3916,6 @@ _Si ets a camp obert:_
 
 - Si pots, mulla un mocador per tapar-te la cara i evita així els efectes nocius del fum. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **126**
 
@@ -4054,7 +3931,6 @@ _Si ets al cotxe:_
 
 - Si hi ets a temps, busca un lloc arrecerat i atura't. Si el front del foc travessa la carretera, no surtis del vehicle, tanca els vidres i encén els fars perquè et puguin trobar entre el fum. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **127**
 
@@ -4126,7 +4002,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
    - **Si heu de sortir al carrer o sou fora:** 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **128**
 
@@ -4190,7 +4065,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
    - Si  baixeu un pendent, manteniu una distància superior a la normal. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **129**
 
@@ -4224,7 +4098,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 
 - A la muntanya, extremeu les precaucions i no us apropeu ni passegeu pels penya-segats. Tingueu en compte que el vent pot arrossegar objectes voluminosos ( per exemple, pedres per un pendent pronunciat) i afavorir l’acumulació de neu, amb l’augment consegüent del perill d’allaus. 
 
-Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023 
 
 **130**
 

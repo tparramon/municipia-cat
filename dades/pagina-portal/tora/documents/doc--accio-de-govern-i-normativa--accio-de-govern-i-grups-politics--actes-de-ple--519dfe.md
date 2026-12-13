@@ -87,7 +87,6 @@ N **ombre de regidors presents durant la votació** : **8 Vots a favor: 8**
 
 **Acord:** Aprovar la proposta que tot seguit es transcriu, 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -103,7 +102,6 @@ _“PROPOSTA D’ACORD DE  l’AJUNTAMENT DE TORÀ D’ADHESIÓ AL CONTRACTE DER
 
 **_4.-_** _En data 9 de març de 2017 la Comissió executiva del CCDL, prèvia tramitació del corresponent procediment administratiu a tal efecte i  havent adoptat, el Comitè Executiu de l’ACM en la sessió celebrada el dia 13 de desembre de 2016, un acord pel que es resolgué acceptar formalment la cessió del contracte derivat en qüestió, al seu favor, va acordar formalment la cessió del contracte derivat de l’Acord marc pel subministrament elèctric amb destinació a les entitats locals de Catalunya (Expedient de contractació núm. 2015.05 – D01) a favor de l’ACM, com a modificació subjectiva de l’òrgan de contractació, actuacions que es formalitzaren en data 17 de març de 2017 mitjançant la signatura del corresponent contracte._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -129,7 +127,6 @@ _En data 9 de maig de 2019, la Presidència del CCDL per Resolució 24/2019 va c
 
 _Primer.- Plecs de clàusules administratives particulars i prescripcions tècniques aprovats per acord de la Comissió Executiva del CCDL de data 9 de juny de 2016 i publicats al perfil de contractant de l’entitat,  que regeixen l’Acord marc pel subministrament d’energia elèctrica, amb destinació a les entitats locals de Catalunya (Exp. 2015.05)._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -162,7 +159,6 @@ _<u>Lot 1 Baixa Tensió (BT):</u>_
 |_Sublot_<br>_BT9_|_2.1DHAP2_|_89,37_|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -207,7 +203,6 @@ _Preus del terme de potència:_
 |_2.1_|_44,444710_|||
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -243,7 +238,6 @@ El Sr Alcalde diu que és el concurs que fa l’ACM pel subministrament elèctri
 
 De conformitat amb el que estableix l’article 42 del Reglament d'Organització, Funcionament i Règim Jurídic de les Entitats Locals, aprovat pel Reial Decret 2568/1986, de 28 de novembre, l’Alcalde sotmet a la consideració de la corporació la relació de resolucions de l’Alcaldia (decrets) 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -277,7 +271,6 @@ que consten en la relació següent,  les quals han estat a disposició dels ass
 |210/2019|30/10/2019|Aprovació relació de factures|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -313,7 +306,6 @@ Respecte la resolució d’alcaldia núm. 181/2019, se li respon que correspon a
 
 Respecte la resolució d’alcaldia núm. 180/2019, el Sr. Alcalde diu que s’està fent un llibre sobre la Torre de Vallferosa i els coordinadors van considerar que s’haurien d’incloure unes fotografies antigues del poble de Vallferosa. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -341,7 +333,6 @@ Seguidament s’informa del període mig de pagament de l’Ajuntament de Torà 
 
 El període mig de pagament 3r TRIM. 2019 **:  22,20 dies** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -377,7 +368,6 @@ El Sr. Alcalde informa de les actuacions que a priori es pretenen presentar per 
 
 - <u>Segona sessió de treball de camp sobre la delimitació amb el municipi de Llobera</u> 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -429,7 +419,6 @@ El Sr. Alcalde li respon que mirarà si es pot assumir, el projecte ja està fet
 
 - La Sra. Mercè VALLS QUEROL, pregunta si els arbres que falten a la Plaça del Vall es replantaran. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -463,5 +452,4 @@ El Sr. Alcalde li respon que al Convent inversions molt importants en diners no 
 
 Acaben les intervencions del públic essent les 23:30h. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

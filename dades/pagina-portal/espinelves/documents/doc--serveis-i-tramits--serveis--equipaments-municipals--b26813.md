@@ -49,9 +49,7 @@ A) Que la parròquia de Sant Vicenç d’Espinelves, del Bisbat de Vic, és prop
 
 <!-- pàgina 2 -->
 
-ÒRGAN OFICINA ATENCIÓ CIUTADANA SIGNATURES Cap signatura aplicada 
 
-EXPEDIENT X2024000099 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: b29aaa28-8214-43e0-819f-cd3a3db61f6f Origen: Administració Identificador document original: ES_L01170638_2024_27885848 Data d'impressió: 18/09/2024 16:49:13 Pàgina 2 de 5 
 
@@ -84,7 +82,6 @@ L’Ajuntament accepta la cessió temporal de la gestió de l’esmentat cementi
 
 DOCUMENT ANUNCI 
 
-EXPEDIENT X2024000099 
 
 ÒRGAN 
 
@@ -123,9 +120,7 @@ L’Ajuntament d’Espinelves s’obliga a tenir contractada una assegurança de
 
 <!-- pàgina 4 -->
 
-ÒRGAN OFICINA ATENCIÓ CIUTADANA SIGNATURES Cap signatura aplicada 
 
-EXPEDIENT X2024000099 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: b29aaa28-8214-43e0-819f-cd3a3db61f6f Origen: Administració Identificador document original: ES_L01170638_2024_27885848 Data d'impressió: 18/09/2024 16:49:13 Pàgina 4 de 5 
 
@@ -164,9 +159,7 @@ S'adjunten en aquest Conveni, i en formen part indissoluble, els següents annex
 
 DOCUMENT ANUNCI Codi Segur de Verificació: b29aaa28-8214-43e0-819f-cd3a3db61f6f Origen: Administració Identificador document original: ES_L01170638_2024_27885848 Data d'impressió: 18/09/2024 16:49:13 Pàgina 5 de 5 
 
-EXPEDIENT X2024000099 
 
-ÒRGAN OFICINA ATENCIÓ CIUTADANA SIGNATURES Cap signatura aplicada 
 
 
 ANNEX l: Plànol de situació i identificació del cementiri. ANNEX II: Informació gràfica cadastral. ANNEX III: Llistat de sepultures amb indicació dels respectius titulars i inhumacions, (deficient) ANNEX IV: Altra informació relacionada amb la gestió. ANNEX V: projecte d’adequació i millora de l’accessibilitat. 

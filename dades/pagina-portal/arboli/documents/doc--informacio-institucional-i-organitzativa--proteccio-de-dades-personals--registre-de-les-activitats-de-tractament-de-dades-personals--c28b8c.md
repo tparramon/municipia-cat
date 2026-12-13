@@ -36,7 +36,6 @@ Versió: 04
 
 Registre d’Activitats de Tractament Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **ÍNDEX** 
 
@@ -74,7 +73,6 @@ Ajuntament d’Arbolí
 |**32. Ocupacions temporals via pública .............................................................77**|
 
 
-Versió : 04 
 
 2
 
@@ -97,7 +95,6 @@ Ajuntament d’Arbolí Registre d’Activitats de Tractament Data: Versió: 04 2
 |**44. Tauletes amb signatura biomètrica ..........................................................104**|
 
 
-Versió : 04 
 
 3
 
@@ -107,7 +104,6 @@ Versió: 04
 
 Registre d’Activitats de Tractament Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>Parts intervinents</mark>** 
 
@@ -137,7 +133,6 @@ Nom o raó social: Alcalde
 
 Adreça: C/ Major, 20 43365 Arbolí 
 
-Versió : 04 
 
 4
 
@@ -147,7 +142,6 @@ Versió: 04
 
 Registre d’Activitats de Tractament Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>1. Ple i Comissió Especial de Comptes</mark>** 
 
@@ -205,7 +199,6 @@ Dades tractades:
 
 - Imatge 
 
-Versió : 04 
 
 5
 
@@ -215,7 +208,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -250,7 +242,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 6
 
@@ -258,7 +249,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>2. Relacions amb la justícia municipal / jutge de pau</mark>** 
 
@@ -310,7 +300,6 @@ Dades tractades:
 
 - Signatura 
 
-Versió : 04 
 
 7
 
@@ -318,7 +307,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 - Currículum 
 
@@ -348,7 +336,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 8
 
@@ -356,7 +343,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>3. Alcaldia</mark>** 
 
@@ -396,7 +382,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 **Col·lectius vulnerables:** NO 
 
-Versió : 04 
 
 9
 
@@ -404,7 +389,6 @@ Versió : 04
 
 Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -446,7 +430,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 10
 
@@ -454,7 +437,6 @@ Versió : 04
 
 Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -508,7 +490,6 @@ Categoria:
 
 - Nom i cognoms 
 
-Versió : 04 
 
 11
 
@@ -518,7 +499,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -573,7 +553,6 @@ Administracions públiques  quan es pugui realitzar la  comunicació de dades co
 |--|No hi ha transferències internacionals de<br>dades||
 
 
-Versió : 04 
 
 12
 
@@ -591,7 +570,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 13
 
@@ -599,7 +577,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>5. Ordenances i reglaments</mark>** 
 
@@ -645,7 +622,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 **Categories de dades personals** 
 
-Versió : 04 
 
 14
 
@@ -653,7 +629,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Dades tractades: 
 
@@ -691,7 +666,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 15
 
@@ -701,7 +675,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -757,7 +730,6 @@ Dades tractades:
 
 - NIF / DNI / Passaport / NIE 
 
-Versió : 04 
 
 16
 
@@ -767,7 +739,6 @@ Versió: 04
 
 Registre d’Activitats de Tractament Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 - Adreça  postal i/o electrònica 
 
@@ -806,7 +777,6 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 17
 
@@ -816,7 +786,6 @@ Versió: 04
 
 Registre d’Activitats de Tractament Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>7. Representació,</mark>** **<u><mark>protocol</mark></u>** 
 
@@ -864,7 +833,6 @@ Categoria:
 
 **Col·lectius vulnerables:** NO 
 
-Versió : 04 
 
 18
 
@@ -874,7 +842,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -918,7 +885,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 19
 
@@ -926,7 +892,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>8. Gestió del patrimoni</mark>** 
 
@@ -978,7 +943,6 @@ Categoria:
 
 #### **Categories de dades personals** 
 
-Versió : 04 
 
 20
 
@@ -988,7 +952,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -1039,7 +1002,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 - **Codi TAAD 048** Adquisició de béns immobles a títol lucratiu: **Resolució:** conservació permanent 
 
-Versió : 04 
 
 21
 
@@ -1049,7 +1011,6 @@ Versió: 04
 
 Registre d’Activitats de Tractament Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 - **Codi TAAD 049**<sup>Adquisició de béns immobles per successió testada.</sup> **Resolució:** conservació permanent. 
 
@@ -1085,7 +1046,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 22
 
@@ -1137,7 +1097,6 @@ Categoria:
 
 **Col·lectius vulnerables:** NO 
 
-Versió : 04 
 
 23
 
@@ -1177,7 +1136,6 @@ k) Signatura
 
 **Categories especials de dades:** NO 
 
-Versió : 04 
 
 24
 
@@ -1185,7 +1143,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 #### **Categories de destinataris** 
 
@@ -1216,7 +1173,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 #### **Descripció general de les mesures tècniques i organitzatives de seguretat** 
 
-Versió : 04 
 
 25
 
@@ -1226,7 +1182,6 @@ Ajuntament d’Arbolí Registre d’Activitats de Tractament Data: Versió: 04 2
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 26
 
@@ -1284,7 +1239,6 @@ Dades tractades:
 
 - Adreça postal 
 
-Versió : 04 
 
 27
 
@@ -1292,7 +1246,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 - Nom i cognoms 
 
@@ -1330,7 +1283,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 28
 
@@ -1338,7 +1290,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>11. Contractes</mark>** 
 
@@ -1386,7 +1337,6 @@ Categoria:
 
 #### **Categories de dades personals** 
 
-Versió : 04 
 
 29
 
@@ -1396,7 +1346,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -1444,7 +1393,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Termini: quinze anys per a tota la documentació aportada pel licitador que resulti adjudicatari; i també per a la documentació aportada per la resta de licitadors, llevat 
 
-Versió : 04 
 
 30
 
@@ -1452,7 +1400,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 de l’acreditativa de llur aptitud per contractar i de la resta de requisits previs, que se'ls ha de retornar un cop adjudicat el contracte i que pot ser destruïda quan hagi transcorregut un any des de l’adjudicació i no hagi estat recollida. 
 
@@ -1472,7 +1419,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 31
 
@@ -1482,7 +1428,6 @@ Versió: 04
 
 Registre d’Activitats de Tractament Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>12. Registre general de documents</mark>** 
 
@@ -1524,7 +1469,6 @@ Dades tractades:
 
 - NIF / DNI / Passaport / NIE 
 
-Versió : 04 
 
 32
 
@@ -1532,7 +1476,6 @@ Versió : 04
 
 Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -1572,7 +1515,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 33
 
@@ -1582,7 +1524,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -1634,7 +1575,6 @@ Dades tractades:
 
 - NIF / DNI / Passaport / NIE 
 
-Versió : 04 
 
 34
 
@@ -1642,7 +1582,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 - Adreça  postal i/o electrònica 
 
@@ -1674,7 +1613,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 35
 
@@ -1682,7 +1620,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>14. Transparència</mark>** 
 
@@ -1724,7 +1661,6 @@ Categoria:
 
 **Col·lectius vulnerables:** NO 
 
-Versió : 04 
 
 36
 
@@ -1732,7 +1668,6 @@ Versió : 04
 
 Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -1775,7 +1710,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 37
 
@@ -1783,7 +1717,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>15. Participació ciutadania</mark>** 
 
@@ -1835,7 +1768,6 @@ Categoria:
 
 **Col·lectius vulnerables:** NO 
 
-Versió : 04 
 
 38
 
@@ -1845,7 +1777,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -1891,7 +1822,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 39
 
@@ -1901,7 +1831,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -1951,7 +1880,6 @@ Categoria:
 
 *Altres persones que hagin ocasionat desperfectes als béns municipals o se’ls obri un expedient sancionador. 
 
-Versió : 04 
 
 40
 
@@ -1961,7 +1889,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -2012,7 +1939,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 - **Codi TAAD 441** Expedients de comunicats d’accidents de circulació de vehicles municipals: **Resolució** : destrucció total en un termini de dos anys. 
 
-Versió : 04 
 
 41
 
@@ -2022,7 +1948,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -2044,7 +1969,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 42
 
@@ -2054,7 +1978,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -2104,7 +2027,6 @@ Dades tractades:
 
 - NIF / DNI / Passaport / NIE 
 
-Versió : 04 
 
 43
 
@@ -2112,7 +2034,6 @@ Versió : 04
 
 Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -2160,7 +2081,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 44
 
@@ -2168,7 +2088,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>18. Selecció i provisió RH</mark>** 
 
@@ -2212,7 +2131,6 @@ Categoria:
 
 **Col·lectius vulnerables:** NO 
 
-Versió : 04 
 
 45
 
@@ -2222,7 +2140,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -2269,7 +2186,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 ● **Codi TAAD 016** Expedients de convocatòries de selecció de personal: **Avaluació:** Disposició: Per a l’Administració local, conservació permanent de l’acta definitiva del tribunal qualificador i destrucció total de la resta de documentació un cop sigui ferma la resolució de la convocatòria i el nomenament del personal sempre que consti en els corresponents llibres de decrets o de la Junta de Govern Local. 
 
-Versió : 04 
 
 46
 
@@ -2291,7 +2207,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 47
 
@@ -2337,7 +2252,6 @@ Observació sistemàtica d'una zona d'accés públic: NO
 
 Gran escala categories especials de dades/condemnes i infraccions penals a gran escala: NO 
 
-Versió : 04 
 
 48
 
@@ -2407,7 +2321,6 @@ Ajuntament d’Arbolí Registre d’Activitats de Tractament Data: Versió: 04 2
 
 Legitimació: * RGPD: 9.2.b) Tractament necessari per complir obligacions i per exercir els drets específics del responsable del tractament o l’interessat, en l’àmbit del dret laboral i de la seguretat i la protecció social. 
 
-Versió : 04 
 
 49
 
@@ -2440,7 +2353,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 50
 
@@ -2448,7 +2360,6 @@ Versió : 04
 
 Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -2502,7 +2413,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - Telèfon 
 
-Versió : 04 
 
 51
 
@@ -2512,7 +2422,6 @@ Versió: 04
 
 Registre d’Activitats de Tractament Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
    - Nom i cognoms 
 
@@ -2552,7 +2461,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 52
 
@@ -2560,7 +2468,6 @@ Versió : 04
 
 Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -2608,7 +2515,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 **Col·lectius vulnerables:** NO 
 
-Versió : 04 
 
 53
 
@@ -2618,7 +2524,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -2668,7 +2573,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 54
 
@@ -2716,7 +2620,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - NIF / DNI / Passaport / NIE 
 
-Versió : 04 
 
 55
 
@@ -2724,7 +2627,6 @@ Versió : 04
 
 Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -2766,7 +2668,6 @@ Enllaç a la informació: https://analisi.transparenciacatalunya.cat/Sector-P- <
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 56
 
@@ -2824,7 +2725,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - Telèfon 
 
-Versió : 04 
 
 57
 
@@ -2832,7 +2732,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 - Nom i cognoms 
 
@@ -2864,7 +2763,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 58
 
@@ -2872,7 +2770,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>24. Mobilitat, senyalització i estacionament</mark>** 
 
@@ -2928,7 +2825,6 @@ Dades tractades:
 
 - Adreça  postal i/o electrònica 
 
-Versió : 04 
 
 59
 
@@ -2936,7 +2832,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 - Telèfon 
 
@@ -2980,7 +2875,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 60
 
@@ -2988,7 +2882,6 @@ Versió : 04
 
 Ajuntament d’Arbolí Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Versió : 04 
 
 61
 
@@ -2998,7 +2891,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -3050,7 +2942,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - Nom i cognoms 
 
-Versió : 04 
 
 62
 
@@ -3058,7 +2949,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 - Signatura 
 
@@ -3092,7 +2982,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 63
 
@@ -3100,7 +2989,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>26. Registre d’animals</mark>** 
 
@@ -3150,7 +3038,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - Signatura 
 
-Versió : 04 
 
 64
 
@@ -3158,7 +3045,6 @@ Versió : 04
 
 Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -3187,7 +3073,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 65
 
@@ -3195,7 +3080,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>27. Gossos perillosos</mark>** 
 
@@ -3243,7 +3127,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO a g
 
 - *Titulars dels gossos 
 
-Versió : 04 
 
 66
 
@@ -3253,7 +3136,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -3304,7 +3186,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 67
 
@@ -3312,7 +3193,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>28. Gestió del servei de subministrament d’aigua</mark>** 
 
@@ -3360,7 +3240,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - NIF / DNI / Passaport / NIE 
 
-Versió : 04 
 
 68
 
@@ -3370,7 +3249,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -3410,7 +3288,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 69
 
@@ -3418,7 +3295,6 @@ Versió : 04
 
 Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -3470,7 +3346,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 #### **Categories de dades personals Dades tractades:** 
 
-Versió : 04 
 
 70
 
@@ -3480,7 +3355,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -3534,7 +3408,6 @@ Enllaç a la informació: https://analisi.transparenciacatalunya.cat/Sector-P- <
 
 #### **Descripció general de les mesures tècniques i organitzatives de seguretat** 
 
-Versió : 04 
 
 71
 
@@ -3542,7 +3415,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
@@ -3592,7 +3464,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 **Categories de dades personals Dades tractades:** 
 
-Versió : 04 
 
 72
 
@@ -3602,7 +3473,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -3653,7 +3523,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 #### **Descripció general de les mesures tècniques i organitzatives de seguretat** 
 
-Versió : 04 
 
 73
 
@@ -3705,7 +3574,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - Representants legals 
 
-Versió : 04 
 
 74
 
@@ -3713,7 +3581,6 @@ Versió : 04
 
 Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -3762,7 +3629,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 75
 
@@ -3770,7 +3636,6 @@ Versió : 04
 
 Ajuntament d’Arbolí Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Versió : 04 
 
 76
 
@@ -3780,7 +3645,6 @@ Versió: 04
 
 Registre d’Activitats de Tractament Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>32. Ocupacions temporals via pública</mark>** 
 
@@ -3834,7 +3698,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - Nom i cognoms 
 
-Versió : 04 
 
 77
 
@@ -3877,7 +3740,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 78
 
@@ -3887,7 +3749,6 @@ Versió: 04
 
 Registre d’Activitats de Tractament Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>33. Llicències / comunicacions urbanístiques</mark>** 
 
@@ -3943,7 +3804,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - Propietats 
 
-Versió : 04 
 
 79
 
@@ -3986,7 +3846,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 #### **Descripció general de les mesures tècniques i organitzatives de seguretat** 
 
-Versió : 04 
 
 80
 
@@ -3994,7 +3853,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi <u>de riscos del tractament, realitzat per l’Ajuntament.</u> 
 
@@ -4044,7 +3902,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - Nom i cognoms 
 
-Versió : 04 
 
 81
 
@@ -4052,7 +3909,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 - Signatura 
 
@@ -4103,7 +3959,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 82
 
@@ -4111,7 +3966,6 @@ Versió : 04
 
 Ajuntament d’Arbolí Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Versió : 04 
 
 83
 
@@ -4165,7 +4019,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - Representants legals 
 
-Versió : 04 
 
 84
 
@@ -4175,7 +4028,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -4229,7 +4081,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 ● **Codi TAAD 101** Expedient d'infracció d'activitats recreatives. **Resolució:** conservació permanent. 
 
-Versió : 04 
 
 85
 
@@ -4251,7 +4102,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 86
 
@@ -4307,7 +4157,6 @@ Interessats
 
 **Col·lectius vulnerables** : SI *Menors, persones amb discapacitats psíquica, persones amb risc d’exclusió social,... 
 
-Versió : 04 
 
 87
 
@@ -4317,7 +4166,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -4360,7 +4208,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 88
 
@@ -4368,7 +4215,6 @@ Versió : 04
 
 Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -4424,7 +4270,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - NIF / DNI / Passaport / NIE 
 
-Versió : 04 
 
 89
 
@@ -4432,7 +4277,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 - Adreça  postal i/o electrònica 
 
@@ -4475,7 +4319,6 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 ● **Codi TAAD 433** Expedients de contractació de serveis funeraris. **Resolució:** Destrucció total en un termini de cinc anys. 
 
-Versió : 04 
 
 90
 
@@ -4483,7 +4326,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ● **Codi TAAD 434** Llibre de registre general de sepultures i parcel·les. **Resolució:** conservació permanent. 
 
@@ -4501,7 +4343,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 91
 
@@ -4509,7 +4350,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>38. Serveis culturals, esports, lleure i joventut</mark>** 
 
@@ -4551,7 +4391,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - Sol·licitants i usuaris 
 
-Versió : 04 
 
 92
 
@@ -4561,7 +4400,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -4607,7 +4445,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 93
 
@@ -4615,7 +4452,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>39. Premsa i comunicació</mark>** 
 
@@ -4657,7 +4493,6 @@ Gran escala categories especials de dades/condemnes i infraccions penals: NO
 
 - Membres de la corporació, veïns, altres persones amb rellevància municipal **Col·lectius vulnerables** : NO 
 
-Versió : 04 
 
 94
 
@@ -4665,7 +4500,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 #### **Categories de dades personals** 
 
@@ -4696,7 +4530,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 95
 
@@ -4704,7 +4537,6 @@ Versió : 04
 
 Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -4756,7 +4588,6 @@ Dades tractades:
 
 - Signatura 
 
-Versió : 04 
 
 96
 
@@ -4766,7 +4597,6 @@ Versió: 04
 
 Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 Registre d’Activitats de Tractament 
 
@@ -4800,7 +4630,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures tècniques , organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament, realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 97
 
@@ -4862,7 +4691,6 @@ No es comunicaran les dades, tret que hi hagi una obligació legal.
 
 No es preveuen 
 
-Versió : 04 
 
 98
 
@@ -4872,7 +4700,6 @@ Versió: 04
 
 Registre d’Activitats de Tractament Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 #### **Termini previst per suprimir les diferents categories de dades** 
 
@@ -4886,7 +4713,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de  forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió : 04 
 
 99
 
@@ -4896,7 +4722,6 @@ Versió: 04
 
 Registre d’Activitats de Tractament Data: 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>42. Tecnologies de la informació</mark>** 
 
@@ -4936,7 +4761,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 #### **Termini previst per suprimir les diferents categories de dades** 
 
-Versió : 04 
 
 100
 
@@ -4960,7 +4784,6 @@ Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-P
 
 Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a garantir, de  forma particular: el control d’accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i del seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Versió : 04 
 
 101
 
@@ -4968,7 +4791,6 @@ Versió : 04
 
 Registre d’Activitats de Tractament Data: Versió: 04 22/01/2025 
 
-Ajuntament d’Arbolí 
 
 ### **<mark>43. Canal intern d’alertes</mark>** 
 
@@ -5004,7 +4826,6 @@ Les dades s’hauran de conservar durant els temps imprescindible per dur a term
 
 Quan hagin transcorregut 3 mesos a partir que es rep la denúncia, sense iniciar actuacions d’investigació (tret que la finalitat de la conservació sigui deixar en evidència el funcionament del sistema). En aquests supòsits, només podrà constar 
 
-Versió : 04 
 
 102
 
@@ -5024,7 +4845,6 @@ Les activitats de tractament que duu a terme l’Ajuntament es desenvolupen tant
 
 Així mateix, hi ha establert un procés de verificació, avaluació i revisió periòdica de l’eficàcia de les mesures implantades. 
 
-Versió : 04 
 
 103
 
@@ -5064,7 +4884,6 @@ Les dades no es comuniquen a tercers excepte a l'autoritat administrativa o judi
 
 Les dades es conserven en la UE. 
 
-Versió : 04 
 
 104
 
@@ -5084,7 +4903,6 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'Avaluació d’Impacte en Protecció de Dades del tractament realitzat per l’Ajuntament. 
 
-Versió : 04 
 
 105
 

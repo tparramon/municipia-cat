@@ -76,7 +76,6 @@ La recent STJUE de 22 de setembre de 2020, ass. C724/18 i ass. C727/18, avala l�
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 
 <!-- pàgina 3 -->
 
@@ -99,7 +98,6 @@ L’article 73 del Text Refós de la Llei d’Urbanisme de Catalunya estableix q
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 
 <!-- pàgina 4 -->
 
@@ -132,7 +130,6 @@ Prats i Sansor, a la data de la signatura
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 
 <!-- pàgina 5 -->
 
@@ -144,5 +141,4 @@ Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 9728905
 
 **Ajuntament de Prats i Sansor** 
 
-Plaça La Font S/N, Prats i Sansor. 25721 (Lleida). Tel. 972890594. Fax: 972890594
 

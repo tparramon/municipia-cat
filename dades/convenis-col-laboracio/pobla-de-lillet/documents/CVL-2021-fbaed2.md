@@ -45,7 +45,6 @@ Es reconeixen la capacitat legal necessària per actuar en la representació que
 
 <!-- pàgina 2 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 documental, adreçada a aquells municipis que disposin d’un Servei d’Arxiu Municipal i que aquest pertanyi al Sistema d’Arxius de Catalunya. 
@@ -78,7 +77,6 @@ L’adhesió a la Xarxa d’Arxius Municipals dona dret a participar i gaudir de
 
 <!-- pàgina 3 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 Cultural. I en concret a aparèixer en tots els materials de difusió i promoció genèrics que es puguin publicar (fulletons, publicitat, web, xarxes socials...) 
@@ -115,7 +113,6 @@ L’Ajuntament de la  Pobla de Lillet, es compromet a:
 
 <!-- pàgina 4 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 La Diputació de Barcelona i els ens adherits a la Xarxa d’Arxius Municipals han de complir els requeriments previstos a la normativa vigent sobre protecció de dades personals i, en particular l‘establert en el Reglament 2016/679 del Parlament Europeu i del Consell, de 27 d’abril de 2016 (en endavant RGPD) i la Llei orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garanties dels drets digitals, tant quan ostentin la condició de responsables del tractament com d’encarregats del tractament de les dades personals a tractar en el decurs de les actuacions que es desenvolupin des de i en el marc de la Xarxa d’Arxius Municipals. 
@@ -148,7 +145,6 @@ El tractament de les dades personals s’ha de dur a terme d’acord amb les pre
 
 <!-- pàgina 5 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 - a) Es comprometen, de forma expressa i per escrit, a respectar la confidencialitat i a complir les mesures de seguretat corresponents, de les quals cal informar-los convenientment. 
@@ -179,7 +175,6 @@ Es crearà una Comissió de Seguiment del present conveni, de caràcter paritari
 
 <!-- pàgina 6 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 - Fer i el seguiment i l’avaluació de les actuacions derivades del conveni i dictar les especificacions necessàries per al seu correcte desenvolupament. 

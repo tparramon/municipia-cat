@@ -54,7 +54,6 @@ Restar assabentats dels assumptes de tràmit següents:
 
 <!-- pàgina 2 -->
 
-JGL170119 
 
 Direcció General d’Administració de Seguretat del Departament d’Interior de la Generalitat, comunica aprovació de protocol d’ús dels dispositius conductors d’energia per part dels membres dels cossos de les policies locals de Catalunya. 
 
@@ -78,7 +77,6 @@ Ajuntament de Badalona tramet moció aprovada pel Ple de 18 de desembre demanant
 
 <!-- pàgina 3 -->
 
-JGL170119 
 
 “Actes i Activitats de Joventut” per import de 200,00 euros, a favor de la Sra. S.T., (Dinamitzadora de Joventut), per atendre despeses derivades en la renovació dels jocs del Casal de Joves, d’acord amb l’informe favorable d’Intervenció. (Exp. 117/2019) 
 
@@ -98,7 +96,6 @@ JGL170119
 
 <!-- pàgina 4 -->
 
-JGL170119 
 
 - Acordar, de conformitat amb l’informe tècnic que consta a l’expedient, la devolució a Espais Verds del Vallès S.A. dels avals constituïts en el seu dia per garantir l’execució dels treballs d’esporga de l’arbrat públic  any 2017 (981,41 euros) i any 2018 (1.215,53 euros). Exp. 35/2019 
 
@@ -124,7 +121,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 5 -->
 
-JGL170119 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -152,7 +148,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 6 -->
 
-JGL170119 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -182,7 +177,6 @@ A proposta de la Mesa de Contractació s’acorda:
 
 <!-- pàgina 7 -->
 
-JGL170119 
 
 3.- Adoptar el compromís financer d’incloure en els pressupostos la quantitat suficient i adequada per atendre les obligacions derivades d’aquesta contractació. 
 
@@ -210,7 +204,6 @@ A proposta de l’Àrea de Serveis Socials , i d’acord amb el procés de selec
 
 <!-- pàgina 8 -->
 
-JGL170119 
 
 - Autoritzar la contractació en règim laboral temporal i sota la modalitat de interinitat per substitució, amb caràcter d’urgència, a la senyora F.H.E.H.  com a educadora social, amb efectes del 1 de febrer de 2019 i fins la reincorporació de la senyora S.A.M., amb una dedicació del 100% i la retribució establerta per a aquest lloc de treball. 
 

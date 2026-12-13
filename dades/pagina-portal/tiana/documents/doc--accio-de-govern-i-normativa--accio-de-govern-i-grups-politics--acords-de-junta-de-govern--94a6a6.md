@@ -50,7 +50,6 @@ JGL061119
 
 <!-- pàgina 2 -->
 
-JGL061119 
 
 <mark>Comunicació festa privada als vivers de El Rocar (Cultius Tiana) el dia 9 de novembre a la tarda-nit.  (re-5689)</mark> 
 
@@ -78,7 +77,6 @@ JGL061119
 
 <!-- pàgina 3 -->
 
-JGL061119 
 
 <mark>un import de</mark> _<mark>sis cents vint-i-nou euros amb cinquanta dos cèntims (629,52 euros),</mark>_ <mark>d'acord amb l'informe favorable d'intervenció. (Exp. 328/19).</mark> 
 
@@ -106,7 +104,6 @@ JGL061119
 
 <!-- pàgina 4 -->
 
-JGL061119 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -132,7 +129,6 @@ JGL061119
 
 <!-- pàgina 5 -->
 
-JGL061119 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -158,7 +154,6 @@ Atès que la documentació presentada s’ajusta a l’establert al Reial Decret
 
 <!-- pàgina 6 -->
 
-JGL061119 
 
 2.- Autoritzar a càrrec de l’aplicació pressupostària 2311-22699 “Promoció Social i Treball Comunitari”, una despesa de 1.500 euros. 
 

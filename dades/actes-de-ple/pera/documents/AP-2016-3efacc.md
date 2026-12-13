@@ -69,9 +69,7 @@ Decret núm. 9/2016, pel qual l’Alcaldessa-Presidenta aprova i ordena el pagam
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE LA PERA 
 
-(Baix Empordà) 
 
 dels serveis prestats i facturats pel Consell Comarcal per un import total de 1.023,19€ (Serveis de liquidació i notificació IBI i Deixalleria Mòbil). 
 
@@ -95,9 +93,7 @@ No n’hi ha.
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE LA PERA 
 
-(Baix Empordà) 
 
 **Ullastret i Ultramort de traspàs dels serveis socials bàsics d’atenció primària (SBAS Sector 1).** 
 
@@ -127,9 +123,7 @@ Subvenció del PUOSC: 273.132,86€ Fons Feder: 326.700,00€ Governació Viure 
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE LA PERA 
 
-(Baix Empordà) 
 
 No produint-se cap intervenció, se sotmet la proposta a votació resultant aprovada per unanimitat. 
 
@@ -155,9 +149,7 @@ Segon.- Aprovar les sol·licituds i documentació que figuren als expedients de 
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE LA PERA 
 
-(Baix Empordà) 
 
 No produint-se cap intervenció, se sotmet la proposta a votació resultant aprovada per unanimitat. 
 
@@ -177,9 +169,7 @@ Quart-Encomanar a la Sra. Alcaldessa que disposi del necessari per al seu cobram
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE LA PERA 
 
-(Baix Empordà) 
 
 No produint-se cap intervenció, se sotmet la proposta a votació resultant aprovada per unanimitat. 
 
@@ -203,9 +193,7 @@ El regidor Julià Salvà pren la paraula per dir que a la carretera de Riuràs e
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE LA PERA 
 
-(Baix Empordà) 
 
 En no haver-hi altres assumptes per tractar, s’aixeca la sessió quan són les vint-iuna  hores i vint  minuts. En dono fe. 
 

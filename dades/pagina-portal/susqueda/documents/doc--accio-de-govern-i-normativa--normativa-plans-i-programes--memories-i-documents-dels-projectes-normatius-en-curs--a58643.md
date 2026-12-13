@@ -111,9 +111,7 @@ Memòria
 
 <!-- pàgina 6 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 |**Índex d’imatges**|
 |---|
@@ -164,9 +162,7 @@ Memòria
 
 <!-- pàgina 7 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 |Imatge 38. Aparcament condicionat a la Presa de Susqueda ..................................................... 49|
 |---|
@@ -220,9 +216,7 @@ Memòria
 
 <!-- pàgina 8 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 |Imatge 82. Punts de neteja i desinfecció d'embarcacions ........................................................ 123|
 |---|
@@ -234,9 +228,7 @@ Memòria
 
 <!-- pàgina 9 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 |**Índex de taules**|
 |---|
@@ -275,9 +267,7 @@ Memòria
 
 <!-- pàgina 10 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### **1. INTRODUCCIÓ** 
 
@@ -301,9 +291,7 @@ En coherència amb aquestes actuacions, l’Ajuntament de Susqueda promou la red
 
 <!-- pàgina 11 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### **2. ANTECEDENTS** 
 
@@ -318,18 +306,14 @@ En aquest document es recollia una proposta de zonificació de l’embassament e
 
 <!-- pàgina 12 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 
 10
 
 <!-- pàgina 13 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### 2.2. Resolució TES/2543/2014 
 
@@ -367,9 +351,7 @@ _La navegació comporta l’aplicació dels requeriments de neteja i desinfecci�
 
 <!-- pàgina 14 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Així, és obligatòria la neteja i desinfecció de les embarcacions i aparells de navegació ABANS d’entrar al embassament de Susqueda. S’utilitzarà el _Protocol de neteja d’embarcacions i altres materials per evitar la propagació d’espècies exòtiques_ de l’Agència Catalana de l’Aigua (2018) o manual equivalent actualitzat. 
 
@@ -390,9 +372,7 @@ Font: Document d’avanç del Pla d’usos sobre serveis i activitats recreative
 
 <!-- pàgina 15 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 
 <!-- Start of picture text -->
@@ -412,9 +392,7 @@ Actualment s’està redactant el document per aprovació inicial del Pla d’us
 
 <!-- pàgina 16 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### **3. OBJECTE** 
 
@@ -464,9 +442,7 @@ Els objectius específics del present Pla d’usos són:
 
 <!-- pàgina 17 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### **4. ÀMBIT TERRITORIAL** 
 
@@ -497,9 +473,7 @@ Font: Elaboració pròpia a partir de la base cartogràfica de l’ICGC; Model d
 
 <!-- pàgina 18 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 La cua de l’embassament de Susqueda arriba a la base de la presa de l’embassament de Sau, al municipi de Vilanova de Sau. La presa de Susqueda està situada entre la Carena del Puigvell i el Turó de la Creu del Portell, al municipi d’Osor. L’embassament té una superfície de 563 ha<sup>(1)</sup> i una capacitat de 233 hm<sup>3 (2)</sup> . La distància entre la presa de Susqueda i la central hidroelèctrica, que es troba aigües avall de la presa, és de 5,5 km aproximadament. 
 
@@ -522,9 +496,7 @@ El pont de Sau situat uns 200 m aigües avall de la presa de Sau comunica ambdue
 
 <!-- pàgina 19 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 4. Pont de Sau 
 
@@ -543,9 +515,7 @@ En l’àmbit del Pla d’Usos, les delimitacions de les dues zones incloses en 
 
 <!-- pàgina 20 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 
 <!-- Start of picture text -->
@@ -569,9 +539,7 @@ Es tracta d’un espai situat a l’extrem més septentrional de les serres lito
 
 <!-- pàgina 21 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Hàbitats i espècies de conservació als dos espais de Xarxa Natura 2000: 
 
@@ -623,9 +591,7 @@ Taula 5. Hàbitats d’interès comunitari (HIC) incloses en l’àmbit de prote
 
 <!-- pàgina 22 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 |**Hàbitat d’interès comunitari**|**ZEC i ZEPA Sistema**<br>**transversal Català**|**ZEC Les**<br>**Guilleries**|
 |---|---|---|
@@ -665,9 +631,7 @@ Font: Annex I de la Directiva 97/62/CE
 
 <!-- pàgina 23 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### 4.2.2. Xarxa de Parcs Naturals de la Diputació de Barcelona 
 
@@ -692,9 +656,7 @@ Els hàbitats d’interès comunitari presents a l’àmbit del Pla són:
 
 <!-- pàgina 24 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Taula 6. Hàbitats d’interès comunitari (HIC) presents dins l’àmbit del Pla i que es poden veure afectats pel desenvolupament del Pla d'Usos. L’asterisc (*) darrere el codi HIC significa que és un HIC prioritari. **X** “en negreta” significa <u>que està considerat com a hàbitat clau.</u> 
 
@@ -726,9 +688,7 @@ Font: Elaboració pròpia a partir de dades del Departament de Territori i Soste
 
 <!-- pàgina 25 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 8. Hàbitats d'interès comunitari en l'àmbit del Pla d'Usos dels municipis de Susqueda i Osor 
 
@@ -747,9 +707,7 @@ Font: Elaboració pròpia a partir de dades del Departament de Territori i Soste
 
 <!-- pàgina 26 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 **8220 - Costers rocosos silicis amb vegetació rupícola.** Roques d’aspecte divers, amb un recobriment variable de líquens i on les plantes superiors, si existeixen, resten limitades a escletxes, replanets i relleixos, on s’acumula una mica de sòl. El recobriment de la vegetació gairebé sempre és baix. D’una banda, ocupa un tram de 2 km del marge esquerre de l’embassament entre la cua i la làmina d’aigua central. D’altra banda, ocupa un tram del marge esquerre, de 850 m aproximadament, situat entre el Torrent del Quer i la Serra dels Morers. 
 
@@ -769,9 +727,7 @@ Memòria
 
 <!-- pàgina 27 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### 4.2.4. Àrees d’interès faunístic i florístic 
 
@@ -796,9 +752,7 @@ Cal destacar, la llúdriga de riu europea ( _Lutra lutra_ ), una espècie semiaq
 
 <!-- pàgina 28 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 carreteres. Tot i això, durant les últimes dècades s'ha observat una ràpida recuperació gràcies als esforços destinats a la seva conservació. Actualment es troba protegida però no amenaçada en el Catàleg de fauna salvatge autòctona amenaçada de Catalunya. És una espècie de protecció prioritària en la Directiva Hàbitats, amb presència segura al Sistema transversal Català i a Les Guilleries. 
 
@@ -827,9 +781,7 @@ Taula 7. Grau de protecció de les espècies presents en l’àmbit del Pla sego
 
 <!-- pàgina 29 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 |**Espècie**|**Grau de protecció**|
 |---|---|
@@ -866,9 +818,7 @@ Font: elaboració pròpia a partir de dades del programa de Seguiment de Ratpena
 
 <!-- pàgina 30 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### 4.2.5. Espècies de flora presents a l’àmbit 
 
@@ -891,9 +841,7 @@ L'Inventari d'espais d'interès geològic de Catalunya (IEIGC) és una selecció
 
 <!-- pàgina 31 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 i “geòtop” per tal de distingir entre llocs amplis i punts concrets de dimensions reduïdes. De manera que una geozona pot englobar diversos geòtops pròxims. Dins l’àmbit del Pla hi ha presents una geozona i un geòtop. 
 
@@ -924,9 +872,7 @@ Dins de la geozona 351 hi ha el Geòtop 35103 Presa de Susqueda. La presa de Sus
 
 <!-- pàgina 32 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 d’una peculiar roca massissa i compacte, no gens comuna a l’Hercinià de Catalunya. Per aquesta raó les rodalies de la presa han estat considerades com aflorament idoni per reconèixer in situ les característiques d’aquest tipus de roca plutònica. Es tracta d’una roca magmàtica que s’emplaçà en estat de magma a temperatures molt més altes a les que ho fan els granits i, conseqüentment, provocaren també un efecte anòmal en els esquistos encaixants que per efecte del metamorfisme tèrmic es transformaren en cornianes d’alta temperatura. La massa de diorites es troba per tant emplaçada en contacte amb els esquistos, però es troba al seu torn intruïda per filons granítics i porfírics. 
 
@@ -952,9 +898,7 @@ Al marge esquerre de l’embassament, en el municipi de Susqueda, predomina el r
 
 <!-- pàgina 33 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 
 <!-- Start of picture text -->
@@ -976,9 +920,7 @@ Font: elaboració pròpia a partir del Mapa Municipal de Catalunya de l’ICGC
 
 <!-- pàgina 34 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Susqueda és un municipi amb una població de de 99 habitants (a 1 de gener de 2022), amb una tendència decreixent en l’evolució de la població des del 2009 fins el 2014 i una possible estabilització fins el 2022. 
 
@@ -998,9 +940,7 @@ Imatge 16. Evolució de la població. Osor
 
 <!-- pàgina 35 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 17. Evolució de la població. Sant Hilari Sacalm 
 
@@ -1026,9 +966,7 @@ Font: IDESCAT (03/2023)
 
 <!-- pàgina 36 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 |**Afilia**|**cions al règim d'aut**<br>|**ònoms de la S**<br>|**.S. Per Sectors (03**<br>|**/2023)**<br>|
 |---|---|---|---|---|
@@ -1077,9 +1015,7 @@ Pel què fa a l’oferta d’allotjaments turístics, a Susqueda hi ha 3 hotels 
 
 <!-- pàgina 37 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Pont” amb 411 places i 5 allotjaments de turisme rural amb 52 places. Aquest nombre d’allotjament i capacitats reflexa la baixa orientació al sector turisme i oci principalment al municipi de Susqueda i Osor. Tot i això, principalment el turisme rural està creixent ja que l’entorn rural i forestal afavoreix molt aquest tipus d’activitat econòmica. 
 
@@ -1115,9 +1051,7 @@ L’entorn de Susqueda es caracteritza per vessants d’alts pendents amb una ve
 
 <!-- pàgina 38 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 planeres: al marge esquerre a la cua de l’embassament (municipi de Vilanova de Sau) es troba la zona del Mas Sellabona; al marge oest del final de la Raconada de la Muntada es troba l’antic Mas de Can Gelada, concretament situat al costat de l’antic camí de Puig de Rajols a Susqueda; al costat de la pista que ressegueix la riba esquerra i prop del trencant que s’enfila cap al coll de Malafaranda (municipi de Susqueda), hi ha la zona de l’antic Mas el Llomà, ja molt enrunat, les restes del qual deixen veure que segurament va ser abandonat quan es va omplir l’embassament; al costat del camí que voreja l’embassament de Susqueda per la seva riba esquerra provinent de Puig de Rajols es troba l’antic Mas La Grevolosa; i al costat esquerre de la presa de Susqueda (municipi de Susqueda) es troba la Pedrera de Susqueda. 
 
@@ -1139,9 +1073,7 @@ L’any 1963 es va iniciar la construcció de la presa de Susqueda creada per l'
 
 <!-- pàgina 39 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 torres de 105 m d' altura i 12 de diàmetre. En la primera hi ha quatre entrades a diverses cotes per on es capta l’aigua de consum per Barcelona gestionada per l’Ens d’Abastament d’Aigua Ter-Llobregat (ATL). A la segona hi ha la comporta que regula l'aigua amb destí a la central hidroelèctrica. És una obra d’enginyeria molt singular, amb elements que no són específics d’enginyeria hidràulica, com dos grans sales en els extrems de la presa on destaquen diferents elements arquitectònics únics. El titular i gestor actual de la presa de l’embassament és Enel Green Power S.p.A. 
 
@@ -1156,9 +1088,7 @@ Font: Fitxa tècnica de la presa de Susqueda. Ministerio para la transición eco
 
 <!-- pàgina 40 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 22. Imatges de la presa de Susqueda 
 
@@ -1187,9 +1117,7 @@ Taula 9. Comparativa de la diversitat de descripcions de l’embassament segons 
 
 <!-- pàgina 41 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 La delimitació de l’embassament del present Pla d’Usos s’ha realitzat cartogràficament resseguint la cota del nivell màxim normal de l’embassament (351 msnm, que correspon a la cota màxima a la que arriba l’aigua en condicions normals i amb les comportes tancades), digitalitzada a una escala 1:200. La superfície corresponent és de 563 ha. 
 
@@ -1216,9 +1144,7 @@ L'aigua arriba des de la presa a través d'una galeria de 3.500 m de longitud i 
 
 <!-- pàgina 42 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 24. Central hidroelèctrica de Susqueda 
 
@@ -1240,9 +1166,7 @@ Font: elaboració pròpia 18/01/2023
 
 <!-- pàgina 43 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 
 <!-- Start of picture text -->
@@ -1266,9 +1190,7 @@ Font: elaboració pròpia 01/02/2023
 
 <!-- pàgina 44 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 
 <!-- Start of picture text -->
@@ -1295,9 +1217,7 @@ Per l’extrem est de l’embassament es pot accedir des de la carretera C-63 (P
 
 <!-- pàgina 45 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 arribar a la punta de la Serra dels Morers. Actualment la Carretera de la Muntada ha quedat inaccessible a causa d’una esllavissada a l’encreuament de la carretera amb el Camí de Puig Rajols (que connecta amb Rupit i Pruit). Aquesta pista, del marge nord de l’embassament de Susqueda, no connecta amb l’embassament de Sau. 
 
@@ -1323,9 +1243,7 @@ Font: elaboració pròpia 18/01/2023 i 01/02/2023
 
 <!-- pàgina 46 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### **Sector nord** 
 
@@ -1357,9 +1275,7 @@ Font: Elaboració pròpia a partir de la base cartogràfica de l’ICGC; Mapa to
 
 <!-- pàgina 47 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 El Pla d’Usos recull i regula els accessos a l’embassament de Susqueda que s’han de tancar o regular per tal de millorar l’ordenació a l’entorn de l’embassament. Aquesta informació es pot consultar a l’apartat _8.3.1. Accessos per vehicles (8. Actuacions de control)_ i es troba als plànols _7 i 7.x Ordenació. Accessibilitat i Usos permesos._ 
 
@@ -1385,9 +1301,7 @@ També cal mencionar el **GR 2 - De la Jonquera a Sant Adrià de Besòs** i el *
 
 <!-- pàgina 48 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 El Consell Comarcal de la Selva ofereix un servei integral de gestió d’itineraris turístics de senderisme, cicloturisme, BTT, dels municipis de la comarca de la Selva, que dóna cobertura a més de 800 km d’itineraris a la comarca de la Selva. Dins l’àmbit del Pla hi transcorre el **Camí Ral de Sant Benet al Far (PR-C222)** , una ruta que forma part d’un antic camí ral que unia històricament dos punts elevats del municipi de Susqueda. El tram que va des del Santuari del Coll fins a St. Benet forma part del camí carreter d’unió entre Girona i Vic, que aprofitava moltes carenes de muntanyes. També hi ha evidencies que des de Susqueda (actualment sota les aigües de l’embassament) sortia un camí cap a St. Martí Sacalm, i des d’aquí fins al Far. És una ruta lineal de 15,1 km, de temps aproximat 5 h i de nivell de dificultat elevat. 
 
@@ -1404,9 +1318,7 @@ En diferents punts de l’entorn de l’embassament hi ha senyalitzats alguns it
 
 <!-- pàgina 49 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 32. Senyalització d’itineraris a l’entorn de l’embassament 
 
@@ -1431,9 +1343,7 @@ Imatge 34. Punt d’accés de pescadors
 
 <!-- pàgina 50 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Font: elaboració pròpia 04/04/2023 
 
@@ -1469,9 +1379,7 @@ Concretament, hi ha tres aparcaments habilitats:
 
 <!-- pàgina 51 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 
 <!-- Start of picture text -->
@@ -1495,9 +1403,7 @@ El Pla d’Usos identifica els punts d’accés de vehicles, les pistes o camins
 
 <!-- pàgina 52 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### 5.2.8. Zones de pícnic, acampada i zones recreatives 
 
@@ -1525,9 +1431,7 @@ El Pla d’Usos identifica els miradors de l’entorn de l’embassament i es po
 
 <!-- pàgina 53 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### 5.2.10. Elements d’interès 
 
@@ -1556,9 +1460,7 @@ L’accés és difícil; cal trencar a la dreta de la pista Susqueda-Sau, a uns 
 
 <!-- pàgina 54 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 
 <!-- Start of picture text -->
@@ -1588,9 +1490,7 @@ L’accés és fàcil; trencall a la dreta de la pista Susqueda - Sau (Camí de 
 
 <!-- pàgina 55 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Querós. El corriol baixa directament fins al pont, que només es veu quan l'aigua de l’embassament baixa per sota del 35-40%. 
 
@@ -1618,9 +1518,7 @@ Antiga masia en ruïnes situada al marge esquerre de l’embassament, al municip
 
 <!-- pàgina 56 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 
 <!-- Start of picture text -->
@@ -1666,9 +1564,7 @@ Taula 10. Elements <u>d’interès presents a l’embassament de Susqueda i al s
 
 <!-- pàgina 57 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 |**Nom**|**Tipus**|**Codi**|
 |---|---|---|
@@ -1721,9 +1617,7 @@ Memòria
 
 <!-- pàgina 58 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 |**Nom**|**Tipus**|**Codi**|
 |---|---|---|
@@ -1757,9 +1651,7 @@ Font: elaboració pròpia
 
 <!-- pàgina 59 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 El Pla d’Usos recull els punts d’interès de l’entorn de l’embassament de Susqueda i es poden consultar en el plànol extern _2. Elements d’interès._ 
 
@@ -1783,9 +1675,7 @@ Segons la Resolució TES/2543/2014, de 3 de novembre, per la qual es classifique
 
 <!-- pàgina 60 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Taula 11. Ordenació del bany a l’embassament de Susqueda 
 
@@ -1803,9 +1693,7 @@ Font: Ajuntament de Susqueda
 
 <!-- pàgina 61 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### 5.2.14. Navegació 
 
@@ -1839,9 +1727,7 @@ Actualment l’empresa Aquaterra Club, situats al Mas la Riba prop del Pantà de
 
 <!-- pàgina 62 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ||comença a la capçalera de l’embassament i en<br>ressegueix durant 25 km el recorregut total.|||
 |---|---|---|---|
@@ -1868,9 +1754,7 @@ Mencionar que la gestió dels desembassaments, i en concret les neteges de fons,
 
 <!-- pàgina 63 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 50. Regulació de la pesca 
 
@@ -1901,9 +1785,7 @@ En l’àmbit dels embassaments es troben quatre àrees privades de caça: G-101
 
 <!-- pàgina 64 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ||de Caçadors de<br>Susqueda|Susqueda||
 |---|---|---|---|
@@ -1934,9 +1816,7 @@ _2.1.5 Dies hàbils per a la caça menor_
 
 <!-- pàgina 65 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 _Durant els períodes hàbils per a la caça menor descrits als apartats 2.1.1 i 2.1.2, en els terrenys cinegètics d'aprofitament comú, l'exercici de la caça resta limitat als diumenges i festius no locals, i, en el cas de la falconeria, també als dijous i els dissabtes._ 
 
@@ -1959,9 +1839,7 @@ Imatge 53. Regulació de la caça
 
 <!-- pàgina 66 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Font: elaboració pròpia a partir de dades de la Direcció General d'Ecosistemes Forestals i Gestió del Medi 
 
@@ -1993,9 +1871,7 @@ L’embassament és un espai natural magnífic en el qual és inevitable fer-hi 
 
 <!-- pàgina 67 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 La principal problemàtica detectada durant el treball de camp realitzat entre gener i abril de 2023 va ser la generació i acumulació de deixalles a l’entorn natural i immediat de l’embassament. Aquestes deixalles majoritàriament són plàstics, llaunes o vidre. També es troba l’acumulació de deixalles orgàniques com pell de fruita o restes de menjar, de residus d’origen humà (femtes, orina i paper higiènic). En molts casos aquesta acumulació de deixalles va associada a la presència de zones de pesca, descans, lleure o bany, on el nou perfil de visitants va a passar-hi tot el dia, equipats amb neveres i acaben deixant l’espai i els accessos bruts. 
 
@@ -2020,9 +1896,7 @@ També s’han detectat usos no admesos com la realització de fogueres i la pra
 
 <!-- pàgina 68 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 57. Foguera a la pista i foguera al marge de l’embassament 
 
@@ -2051,9 +1925,7 @@ Els usos habituals actuals dels embassaments són el senderisme, la pesca i l’
 
 <!-- pàgina 69 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 El mateix document assenyala com a observacions la manca de senyalització de les rutes de senderisme, la manca d’informació turística a l’entorn de l’embassament, la manca de serveis a la presa, l’adequació de zones de bany i la millora dels accessos a l’embassament. 
 
@@ -2079,9 +1951,7 @@ Existeixen una sèrie d’activitats que encara no es realitzen a l’embassamen
 
 <!-- pàgina 70 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 activitats amb drons, parcs als arbres que creuin l’embassament, snorkel, paddle surf amb leds, motos d’aigua, wakeboards i planxes de surf elèctriques, bicicletes elèctriques, kitesurf, puenting, paintball, parcs d’enduro, kartings, entre d’altres. S’ha de tenir en compte que aquest no és un llistat exhaustiu, ja que l’avenç de la tecnologia provoca que vagin sorgint nous materials i noves variants d’activitats. 
 
@@ -2111,9 +1981,7 @@ _2. Amb relació a les actuacions en sòl no urbanitzable que es poden autoritza
 
 <!-- pàgina 71 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 _3. En el sòl de protecció especial, només es poden autoritzar les següents edificacions de nova planta o ampliació de les existents:_ 
 
@@ -2129,9 +1997,7 @@ _9. Als espais de protecció especial destinats a la producció agrària s'ha d'
 
 <!-- pàgina 72 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 58. Pla territorial parcial de les Comarques Gironines 
 
@@ -2156,9 +2022,7 @@ Amb relació a les actuacions en sòl no urbanitzable que es poden autoritzar a 
 
 <!-- pàgina 73 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 1/2005, de 26 de juliol, i dels articles concordants del Reglament aprovat pel Decret 305/2006, s’entén que el sòl de protecció especial està sotmès a un règim especial de protecció al qual fa referència l’apartat 5 de l’article esmentat i que són incompatibles totes aquelles actuacions d’edificació o de transformació de sòl que puguin afectar de forma clara els valors que motiven la protecció especial. 
 
@@ -2182,9 +2046,7 @@ El **sòl de protecció territorial** _“Comprèn aquell sòl que el Pla no con
 
 <!-- pàgina 74 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 El pla distingeix quatre motius pels quals el sòl ha d’ésser considerat sòl de protecció territorial i en conseqüència ha de ser preservat o se n’ha de condicionar la transformació a un suficient interès territorial, dels quals dues tipologies es troben en el sòl afectat pel Pla d’usos recreatius: **sòl de protecció territorial d’interès agrari i/o paisatgístic** _correspon a àrees d’activitats agràries d’interès per al territori, en aquells terrenys que aporten paisatges significatius o identitaris de l’àmbit territorial i també en terrenys que per estar molt poc contaminats per l’edificació convé mantenir en el període de vigència del pla com espais no urbanitzats estructuradors de l’ordenació del territori._ 
 
@@ -2205,9 +2067,7 @@ El POUM de Susqueda qualifica el sòl en sistemes urbanístics i zones. La regul
 
 <!-- pàgina 75 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### Qualificacions urbanístiques dins l’àmbit del Pla d’usos recreatius: 
 
@@ -2240,9 +2100,7 @@ El sistema viari del municipi previst en el POUM comprèn les instal·lacions i 
 
 <!-- pàgina 76 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 A més dels usos propis del sistema viari, circulació de vianants i rodada, s’admet la utilització del subsòl per al pas de línies d’infraestructures i serveis tècnics, així mateix l’ús del sòl per il·luminació, senyalització, ubicació d’elements del sistema de serveis tècnics relatius a la recollida de residus i altres. Els terrenys destinats al sistema viari i les seves franges de servitud urbanística no són edificables ni amb caràcter provisional. 
 
@@ -2276,9 +2134,7 @@ Compren els entorns que conformen el paisatge pròxim als cursos d’aigua i els
 
 <!-- pàgina 77 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 L’ocupació, modificació del relleu o construcció en la franja de terreny de 100 m d’amplada al costat de les lleres públiques, que correspon a la xona de policia del domini públic hidràulic haurà de ser autoritzada per l’Agència Catalana de l’Aigua. A més, a les vessants boscoses no es permet cap moviment de terres. 
 
@@ -2308,9 +2164,7 @@ Els usos permesos en aquesta categoria de sòl estan definits a l’article 86.4
 
 <!-- pàgina 78 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 
 <!-- Start of picture text -->
@@ -2343,9 +2197,7 @@ Qualificacions urbanístiques dins l’àmbit del Pla d’usos recreatius:
 
 <!-- pàgina 79 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ||naturals protegits|||
 |---|---|---|---|
@@ -2381,9 +2233,7 @@ En termes generals, d’acord amb les determinacions del planejament territorial
 
 <!-- pàgina 80 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 que recull el planejament territorial i urbanístic vigents (PTP de les Comarques Gironines). Dins l’àmbit del Pla d’usos hi ha les següents qualificacions. 
 
@@ -2403,9 +2253,7 @@ Es regula els sòls naturals protegits d’acord amb l’establert al PTP les Co
 
 <!-- pàgina 81 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 61. Planificació urbanística Osor 
 
@@ -2438,9 +2286,7 @@ Taula 17. Qualificacions <u>urbanístiques de Sant Hilari Sacalm. Embassament de
 
 <!-- pàgina 82 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### **5.1.1 Vials** 
 
@@ -2462,9 +2308,7 @@ L’article 96 defineix la protecció de l’embassament de Susqueda com a zona 
 
 <!-- pàgina 83 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 62. Planificació urbanística Sant Hilari Sacalm 
 
@@ -2495,9 +2339,7 @@ L’article 53 estableix una zona de protecció de la ribera de l’embassament.
 
 <!-- pàgina 84 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 63. Planificació urbanística Vilanova de Sau 
 
@@ -2518,9 +2360,7 @@ Classificació d’àrees i zones dins l’àmbit del Pla d’usos recreatius:
 
 <!-- pàgina 85 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 64. Cartografia del Pla Especial de les Guilleries-Savassona 
 
@@ -2543,9 +2383,7 @@ Una petita part de l’àmbit del Pla d’Usos, també a la cua de l’embassame
 
 <!-- pàgina 86 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 En aquestes àrees l’òrgan gestor de l'espai organitzarà i prioritzarà les seves actuacions, posarà els mitjans de gestió i establirà les mesures de foment necessaris per dur a terme les funcions ecològiques i culturals d’aquests indrets. 
 
@@ -2589,9 +2427,7 @@ _TRACTAMENT I GESTIÓ:_
 
 <!-- pàgina 87 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### **6. VALORACIÓ NATURAL I TURÍSTICA DEL RIU** 
 
@@ -2625,9 +2461,7 @@ Els valors ambientals i elements d’especial interès que s’ha analitzat a ni
 
 <!-- pàgina 88 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 - d) Directiva Hàbitats (espècies amenaçades) 
 
@@ -2677,9 +2511,7 @@ S’ha donat una puntuació a cadascun dels elements presents a les capes d’in
 
 <!-- pàgina 89 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 |Boscos clars d'aciculifolis|1|3%|0,17|
 |---|---|---|---|
@@ -2723,9 +2555,7 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 90 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 El resultat de l’anàlisi de sensibilitat es mostra al plànol següent, destacant les zones de major sensibilitat i/o on s’acumulen diversos valors ambientals amb colors més foscos, i les zones menys sensibles amb colors clars. 
 
@@ -2746,9 +2576,7 @@ La vulnerabilitat al marge de l’embassament és menor i ve donada per la suma 
 
 <!-- pàgina 91 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### 6.3. Actuacions generals i per municipi 
 
@@ -2766,9 +2594,7 @@ Els altres ajuntaments no tenen prevista cap actuació de promoció del usos ni 
 
 <!-- pàgina 92 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### **7. PROPOSTA D’ORDENACIÓ D’USOS I ACTIVITATS A L’EMBASSAMENT** 
 
@@ -2808,9 +2634,7 @@ La normativa d’aplicació general es composa dels següents articles més l’
 
 <!-- pàgina 93 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 3. No es permet l’ús de sabó ni qualsevol altra substància o objecte que pugui causar contaminació de les aigües. 
 
@@ -2858,9 +2682,7 @@ Memòria
 
 <!-- pàgina 94 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 19. No es permet aplecs organitzats ni competicions d’animals domèstics als marges de l’embassament. 
 
@@ -2896,9 +2718,7 @@ Memòria
 
 <!-- pàgina 95 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### 7.2. Zonificació 
 
@@ -2928,9 +2748,7 @@ Actualment la zona de seguretat de la presa de Susqueda aigües amunt de la pres
 
 <!-- pàgina 96 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 67. Zona de seguretat de la presa del Pasteral 1 
 
@@ -2951,9 +2769,7 @@ Els punts de captació d’aigua es troben dins la zona de seguretat de la presa
 
 <!-- pàgina 97 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 - 7.3.3. Zona de seguretat del retorn d’aigua de la central hidroelèctrica de Sau 
 
@@ -2975,9 +2791,7 @@ Font: elaboració pròpia 01/02/2023
 
 <!-- pàgina 98 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 71. Zona de seguretat del retorn d’aigua de la central hidroelèctrica de Sau 
 
@@ -3012,9 +2826,7 @@ Per aquests motius en aquest sector es definiran uns usos més tous i de baix im
 
 <!-- pàgina 99 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 72. Sector 1. Zona de protecció de la llera i la biodiversitat 
 
@@ -3031,9 +2843,7 @@ La ubicació de les balises es situa en els punts on orogràficament es permet u
 
 <!-- pàgina 100 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 73. Vista general de l’abalisament a l’embassament de Susqueda 
 
@@ -3045,9 +2855,7 @@ Imatge 74. Abalisament entre sector 1 i sector 2
 
 <!-- pàgina 101 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 75. Abalisament entre el sector 2 i la zona de seguretat de la presa (sector 3) 
 
@@ -3074,9 +2882,7 @@ Per motius d’accessibilitat i seguretat es recomana l’accés a la làmina d�
 
 <!-- pàgina 102 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 En els punts d’accés a l’aigua pel bany definits a l’apartat _8.1.1. Punts d’accés a l’aigua_ i en els plànols _7 i 7.x Ordenació. Accessibilitat i Usos permesos_ no es permeten altres usos com la pesca o l’accés d’embarcacions a l’aigua per incompatibilitat d’usos. 
 
@@ -3132,9 +2938,7 @@ No es permet l’obertura de noves pistes, camins o corriols sense l’informe f
 
 <!-- pàgina 103 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### 7.4.5. Equitació 
 
@@ -3178,9 +2982,7 @@ _Els vehicles motoritzats únicament poden circular per camins o pistes aptes pe
 
 <!-- pàgina 104 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 _camins delimitats a aquest efecte i pels tallafocs, les vies forestals d'extracció de fusta i els camins ramaders i pel llit sec i per la làmina d'aigua dels rius, els torrents i tota mena de corrents d'aigua._ 
 
@@ -3230,9 +3032,7 @@ S’admet l’esplai passiu en l’àmbit del Pla d’usos complint amb la norma
 
 <!-- pàgina 105 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 S’entén per esplai passiu l’estada, el passeig i la contemplació del medi. 
 
@@ -3285,9 +3085,7 @@ No es permet l’esquí aquàtic, les motos d’aigua, wakeboards, aquaslider o 
 
 <!-- pàgina 106 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 No es permet la navegació amb leds o qualsevol il·luminació en tot l’àmbit del Pla. 
 
@@ -3323,9 +3121,7 @@ Taula 24. Normativa per sectors: navegació.
 
 <!-- pàgina 107 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 |**(elèctrica o no)**|40 embarcacions/dia total i<br>màxim 20 embarcacions totals<br>simultàniament.|permès.|
 |---|---|---|
@@ -3370,9 +3166,7 @@ No es permeten els parcs d’aventura (ponts, tirolines, etc), el pònting ni el
 
 <!-- pàgina 108 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### 7.5.11. Altres modalitats esportives 
 
@@ -3410,9 +3204,7 @@ Tots els artefactes de navegació, independentment de la seva mida, requereixen 
 
 <!-- pàgina 109 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Tot el material que entri en contacte amb l'aigua (embarcació, artefactes complementaris al bany i estris de pesca) ha de ser correctament rentat i desinfectat d'acord amb les obligacions que estableixin els organismes de conca per a la prevenció de l'expansió d'espècies exòtiques invasores, molt especialment del musclo zebrat. 
 
@@ -3466,9 +3258,7 @@ _Arts, modalitats i accions de pesca en aigües continentals_
 
 <!-- pàgina 110 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 _1. Per a la pesca recreativa i la pesca esportiva de competició, únicament es permet com a art de pesca la canya de pescar. Per cada pescador o pescadora, es permet la utilització de dues canyes en acció de pesca, separades per una distància inferior als deu metres. Resten exceptuades d’aquest precepte les aigües de salmònids, en les quals només es permet la utilització d’una canya._ 
 
@@ -3520,9 +3310,7 @@ _1. Els departaments competents en matèria de pesca en aigües continentals, d�
 
 <!-- pàgina 111 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 _per a disposar dels trams de cursos d’aigua i dels escenaris de pesca més adients per a desenvolupar-hi les dites competicions._ 
 
@@ -3564,9 +3352,7 @@ No es permet realitzar esdeveniments esportius a les zones de Seguretat.
 
 <!-- pàgina 112 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Per a la realització d’esdeveniments esportius caldrà: 
 
@@ -3608,9 +3394,7 @@ El material de senyalització haurà de ser totalment desmuntable. Es prohibeix 
 
 <!-- pàgina 113 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Caldrà que l’organització tingui especial cura en que els participants en l’activitat no abandonin cap mena de deixalles en el terreny ni cap altre material utilitzat, obligant-se aquesta a retirarlos i gestionar-los en instal·lacions autoritzades el mateix dia de la prova. En aquest sentit, caldrà que algun membre de l’organització tanqui la prova amb l’objectiu d’anar netejant les àrees per on hagi transcorregut la cursa i retiri els possibles residus que s’hagin pogut generar incloent les restes orgàniques, mesura necessària per evitar l’augment de depredadors generalistes i disminuir l’impacte que aquests tenen sobre les aus nidificants. 
 
@@ -3642,9 +3426,7 @@ Taula 25. Normativa per sectors: esdeveniments esportius.
 
 <!-- pàgina 114 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Taula 26. Taula resum de la delimitació de les zones de se <mark>g</mark> uretat i la re <mark>g</mark> ulació dels usos recreatius i es <mark>p</mark> ortius en funció del sector. 
 
@@ -3674,9 +3456,7 @@ Taula 26. Taula resum de la delimitació de les zones de se <mark>g</mark> ureta
 
 <!-- pàgina 115 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 |**Espectacles i activitats d’afluència**<br>**multitudinària**|No permès a la làmina d’aig|ua.<br>Es permet.|No permès a la làmina d’aigua.|
 |---|---|---|---|
@@ -3701,9 +3481,7 @@ Memòria
 
 <!-- pàgina 116 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 |**Parcs d’aventura (ponts, tirolines, etc), el**<br>**pònting i  paintball**||No permès.||
 |---|---|---|---|
@@ -3718,9 +3496,7 @@ Memòria
 
 <!-- pàgina 117 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### 7.6. Actuacions dotacionals 
 
@@ -3749,9 +3525,7 @@ Només es permetran dos embarcadors en tot l’embassament, un al sector est i u
 
 <!-- pàgina 118 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 77. Plànol de l’Embarcador 
 
@@ -3769,9 +3543,7 @@ Imatge 78. Miradors a l’entorn de l’embassament de Susqueda
 
 <!-- pàgina 119 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### 7.6.5. Punt de recollida de residus 
 
@@ -3804,9 +3576,7 @@ L’àmbit del Pla haurà d’estar convenientment senyalitzat atenent a les seg
 
 <!-- pàgina 120 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 - Senyalització de l’Embarcador (punt d’accés d’embarcacions a l’aigua). 
 
@@ -3858,9 +3628,7 @@ El model de senyalització per tot l’àmbit del Pla serà el mateix **_model d
 
 <!-- pàgina 121 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 
 <!-- Start of picture text -->
@@ -3896,9 +3664,7 @@ En tot l’àmbit del Pla:
 
 <!-- pàgina 122 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
    - Fora d’aquestes, no s’admet la retirada de sòls o terres, llevat de les operacions de manteniment efectuades per personal autoritzat. 
 
@@ -3942,9 +3708,7 @@ Per tal d’evitar l’ús de punts d’accessos no controlats a la làmina d’
 
 <!-- pàgina 123 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### **Punts d’accés a l’aigua pel bany** 
 
@@ -3990,9 +3754,7 @@ L’accés a la làmina d’aigua es realitzarà exclusivament pels punts especi
 
 <!-- pàgina 124 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 81. Punts d’accés a la làmina d’aigua de l’embassament de Susqueda 
 
@@ -4026,9 +3788,7 @@ No es permet la navegació de cap embarcació o utilització de cap aparell aqu�
 
 <!-- pàgina 125 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 _de neteja d’embarcacions i altres materials per evitar la propagació d’espècies exòtiques_ de l’Agència Catalana de l’Aigua (2018) o manual equivalent actualitzat. 
 
@@ -4057,9 +3817,7 @@ Des de la Carretera C-63 (PK 44, entre els nuclis urbans de La Cellera de Ter i 
 
 <!-- pàgina 126 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 - Pel Camí de Sallent fins a l’encreuament amb el Camí de Puig Rajols (que connecta amb Rupit), al marge nord de l’embassament. 
 
@@ -4107,9 +3865,7 @@ La Carretera del Pantà de Susqueda i la Carretera de la Presa són carreteres p
 
 <!-- pàgina 127 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 83. Accessos generals 
 
@@ -4134,9 +3890,7 @@ Fora d’aquestes àrees, la senyalització haurà d’especificar que no està 
 
 <!-- pàgina 128 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Imatge 84. Aparcaments i punts de parada 
 
@@ -4167,9 +3921,7 @@ S’inclourà, com a mínim, els següents organismes competents:
 
 <!-- pàgina 129 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 - Consell Comarcal de la Selva 
 
@@ -4209,9 +3961,7 @@ Cal assegurar la vigilància i control dels usos i de les activitats que es real
 
 <!-- pàgina 130 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 És necessari, doncs, reforçar aquestes tasques de vigilància i informació amb la presència de personal amb **capacitat sancionadora** , per tal que les infraccions es puguin tramitar i fer efectives. Per aquesta funció es preveu la contractació d’un **vigilant o guarda fluvial** amb capacitat sancionadora. 
 
@@ -4251,9 +4001,7 @@ La tasca del vigilant serà vetllar pel compliment de la normativa establerta en
 
 <!-- pàgina 131 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 Taula 29. Taula resum de les actuacions de control 
 
@@ -4273,9 +4021,7 @@ Taula 29. Taula resum de les actuacions de control
 
 <!-- pàgina 132 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### **9. ÀMBIT TEMPORAL DEL PLA** 
 
@@ -4307,9 +4053,7 @@ Es preveuen les següents actuacions de manteniment:
 
 <!-- pàgina 133 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### **11. PLA DE SEGURETAT** 
 
@@ -4361,9 +4105,7 @@ Les infraccions lleus impliquen una sanció de menys de 300 €.
 
 <!-- pàgina 134 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### **Infraccions greus:** 
 
@@ -4431,9 +4173,7 @@ Revisió del Pla d’usos
 
 <!-- pàgina 135 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### **14. PREVISIÓ APROXIMADA DE DOTACIÓ ECONÒMICA** 
 
@@ -4477,9 +4217,7 @@ El cobrament de taxes i fiances es gestionarà a través de l’òrgan gestor de
 
 <!-- pàgina 136 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### 14.2. Aproximació de despeses i ingressos 
 
@@ -4513,9 +4251,7 @@ Memòria
 
 <!-- pàgina 137 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ||PREVIS|IÓ DE D'IN|GRESSOS||||
 |---|---|---|---|---|---|---|
@@ -4544,9 +4280,7 @@ Memòria
 
 <!-- pàgina 138 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 ###### **15. DOCUMENTS QUE INTEGREN EL PLA D’USOS** 
 
@@ -4590,9 +4324,7 @@ Annex 3. Declaració responsable de navegació i flotació a les conques interne
 
 <!-- pàgina 139 -->
 
-Pla d’usos sobre serveis i activitats recreatives de l’embassament de Susqueda 
 
-Memòria 
 
 
 Gran Via de Jaume I 35acc, 2n 1a  – Girona 17001 

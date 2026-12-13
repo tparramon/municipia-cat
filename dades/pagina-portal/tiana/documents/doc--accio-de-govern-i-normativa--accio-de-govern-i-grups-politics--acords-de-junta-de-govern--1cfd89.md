@@ -44,7 +44,6 @@ La sessió està presidida per l’Alcalde President, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL060923 
 
 **<mark>10.- EXPEDIENT 2148/2023. GUAL PROVISIONAL OBRES. 11.- EXPEDIENT 2157/2023. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS 12.- EXPEDIENT 2005/2023. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS 13.- EXPEDIENT 2191/2023. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS 14.- EXPEDIENT 1956/2023. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS 15.- EXPEDIENT 2208/2023. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS 16.- EXPEDIENT 2190/2023. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS 17.- EXPEDIENT 2081/2023. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS 18.- EXPEDIENT 2216/2023. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS 19.- EXPEDIENT 2124/2023. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS 20.- EXPEDIENT 1918/2023. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS 21.- EXPEDIENT 421/2023. LIQUIDACIÓ PRESTACIÓ DEL SERVEI DE SAD DEL MES DE JULIOL. 22.EXPEDIENT 1000/2023. LIQUIDACIÓ DEL SERVEI DE TELEASSISTÈNCIA 2ON TRIMESTRE 23.- EXPEDIENT 2013/2023. LLICÈNCIA URBANÍSTICA 24.- EXPEDIENT 217/2023. LLICÈNCIA URBANÍSTICA</mark>** 
 
@@ -60,7 +59,6 @@ JGL060923
 
 <!-- pàgina 3 -->
 
-JGL060923 
 
 # **<mark>MITJANIT</mark>** 
 
@@ -122,7 +120,6 @@ JGL060923 <mark>l’expedient.</mark>
 
 <!-- pàgina 5 -->
 
-JGL060923 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l'interessat que haurà d'incloure la referència següent als albarans i factures: 220230007003.</mark> 
 
@@ -181,7 +178,6 @@ JGL060923 **<mark>ACORDA:</mark>**
 
 <!-- pàgina 7 -->
 
-JGL060923 
 
 <mark>Vist l’informe d’inici d’expedient de data  25 de juliol de 2023 per la compra d’un ciclorama per a projeccions a la Sala Albéniz.</mark> 
 
@@ -243,7 +239,6 @@ JGL060923 <mark>ARTÍSTICS de l’exercici vigent.</mark>
 
 <!-- pàgina 9 -->
 
-JGL060923 
 
 <mark>plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -304,7 +299,6 @@ JGL060923 <mark>pressupost de 2023.</mark>
 
 <!-- pàgina 11 -->
 
-JGL060923 
 
 <mark>conformitat amb l'informe emès per l'Arquitecte municipal que diu el següent:</mark> 
 
@@ -344,7 +338,6 @@ _<mark>5.-CONDICIONS DE LA LLICÈNCIA</mark>_
 
 <!-- pàgina 12 -->
 
-JGL060923 
 
 _<mark>1) Caldrà aportar, per tal de garantir la reposició d’elements de mobiliari urbà o infraestructures, malmeses en el decurs de l’obra, un aval per import de 5.784€</mark>_ 
 
@@ -380,7 +373,6 @@ _<mark>PRESSUPOST OBRA 210.785,42€”=</mark>_
 
 <!-- pàgina 13 -->
 
-JGL060923 
 
 <mark>d'obres (1% del pressupost).</mark> 
 
@@ -414,7 +406,6 @@ JGL060923
 
 <!-- pàgina 14 -->
 
-JGL060923 
 
 <mark>Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48011 del pressupost vigent, "Ajuts Socials Habitatge", una despesa de 34,53 euros per ajut subministraments SERMAVI.</mark> 
 
@@ -446,7 +437,6 @@ JGL060923
 
 <!-- pàgina 15 -->
 
-JGL060923 
 
 <mark>Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48010 del pressupost vigent, "Ajuts Socials ", una despesa de 646,32 euros per ajut Casal d'estiu.</mark> 
 
@@ -504,7 +494,6 @@ JGL060923 <mark>ajut deutes escolarització 22-23.</mark>
 
 <!-- pàgina 17 -->
 
-JGL060923 
 
 _<mark>="NÚM. EXPEDIENT: 2013/2023 LLICENCIA 0BRA GUAL SOL·LICITANT: ..... HABITAT LAND MARESME SL SITUACIÓ:………... CARRER MOSSEN CINTO VERDAGUER, ASSUMPTE:........... SOL·LICITUD CONFECCIÓ DE GUAL PER A L’ENTRADA DE VEHICLES A LA VORERA</mark>_ 
 
@@ -558,7 +547,6 @@ _<mark>2.Caldrà notificar amb una antelació de 48 hores als veïns afectats</m
 
 <!-- pàgina 19 -->
 
-JGL060923 
 
 _<mark>mitjaçant informació escrita personalitzada i/o notes informatives generals en l'àmbit d'afectació de les obres.</mark>_ 
 
@@ -584,7 +572,6 @@ _<mark>11.Als encreuaments dels carrers s'hauran d'instal·lar dos tubs de reser
 
 <!-- pàgina 20 -->
 
-JGL060923 
 
 _<mark>12.Tota obra haurà d'estar perfectament protegida amb elements adequats i balissada i senyalitzada amb discos i senyals de trànsit reglamentaris per tal de garantir la total seguretat a tercers. La senyalització nocturna s'haurà de fer mitjançant llums elèctrics vermells, que no podran connectar-se a les instal·lacions de l'enllumenat, i que en conseqüència disposaran d'una font pròpia d'energia.</mark>_ 
 
@@ -612,7 +599,6 @@ _<mark>13.En tot moment s'haurà de garantir el pas de vianants en les voreres i
 
 <!-- pàgina 21 -->
 
-JGL060923 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -638,7 +624,6 @@ JGL060923
 
 <!-- pàgina 22 -->
 
-JGL060923 
 
 <mark>partir d’ara TRLLRHL), estableix en el seu article 9 el següent:</mark> 
 
@@ -700,7 +685,6 @@ JGL060923 **_<mark>(...)”</mark>_**
 
 <!-- pàgina 24 -->
 
-JGL060923 
 
 
 **<mark>27.- EXPEDIENT 1267/2023. RESOLUCIÓ PETICIÓ BONIFICACIÓ IBI FAMÍLIA MONOPARENTAL.</mark>** 
@@ -727,7 +711,6 @@ JGL060923
 
 <!-- pàgina 25 -->
 
-JGL060923 
 
 **_<mark>“Artículo 9. Beneficios fiscales, régimen y compensación.</mark>_** 
 
@@ -795,7 +778,6 @@ JGL060923
 
 <!-- pàgina 27 -->
 
-JGL060923 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -822,7 +804,6 @@ JGL060923
 
 <!-- pàgina 28 -->
 
-JGL060923 
 
 
 **_<mark>“Artículo 9. Beneficios fiscales, régimen y compensación.</mark>_** 
@@ -855,7 +836,6 @@ JGL060923
 
 <!-- pàgina 29 -->
 
-JGL060923 
 
 **<u><mark>Immobles</mark></u>** <mark>donat que aquest precepte es refereix a taxes i preus públics i es remet a la legislació estatal i autonòmica sobre règim local o sectorial.</mark> 
 
@@ -893,7 +873,6 @@ JGL060923
 
 <!-- pàgina 30 -->
 
-JGL060923 
 
 <mark>Vist l’informe d’inici d’expedient de data  28 de juliol de 2023 per a l’adjudicació de la contractació del servei tècnic de so i llums per al divendres 15 i diumenge 17 de setembre per diversos actes de Festa Major de Sant Cebrià 2023</mark> 
 
@@ -921,7 +900,6 @@ JGL060923
 
 <!-- pàgina 31 -->
 
-JGL060923 
 
 **<mark>Segon.</mark>** <mark>Autoritzar i disposar una despesa per import de 13.229,35 euros (Preu: 10.991,20 euros + 21% d’IVA: 2.308,15 euros), a favor de BARCELONA TRES CENTS SEIXANTA GRAUS SL. amb CIF B66279852 , amb càrrec a l’aplicació pressupostària de despesa SERVEIS TÈCNICS – 3340 22706- (9.000,00 euros) I CICLE FESTIU /FESTIVALS ARTÍSTICS – 3380 22609 – (4.299,35 euros) de l’exercici vigent.</mark> 
 
@@ -985,7 +963,6 @@ JGL060923
 
 <!-- pàgina 33 -->
 
-JGL060923 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 26-7-2023, obrant a l’expedient.</mark> 
 
@@ -1015,7 +992,6 @@ JGL060923
 
 <!-- pàgina 34 -->
 
-JGL060923 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -1050,7 +1026,6 @@ JGL060923
 
 <!-- pàgina 35 -->
 
-JGL060923 
 
 <mark>Mitjanit, a favor de J. Ll. N. , per un import de 2.722,50 euros IVA inclòs, de conformitat amb l’oferta presentada per registre en data 26 de juliol de 2023 amb registre 2023-E-RC-3245</mark> 
 
@@ -1112,7 +1087,6 @@ JGL060923
 
 <!-- pàgina 37 -->
 
-JGL060923 
 
 <mark>Vista la proposta presentada per repromabe sl obrant a l’expedient.</mark> 
 
@@ -1142,7 +1116,6 @@ JGL060923
 
 <!-- pàgina 38 -->
 
-JGL060923 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures: AD 2023-7579</mark> 
 
@@ -1174,7 +1147,6 @@ JGL060923
 
 <!-- pàgina 39 -->
 
-JGL060923 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte menor per a la contractació externa del servei d'actuació musical a la Festa major a Banda Patilla , per un import de 600 Euros ( 600 €  exempt d’IVA), de conformitat amb l’oferta presentada per registre en data 30 d’agost de 2023 amb registre  2023E-RC-3518</mark> 
 
@@ -1203,7 +1175,6 @@ JGL060923
 
 <!-- pàgina 40 -->
 
-JGL060923 
 
 <mark>a favor de la tècnica de cultura, Sra. Mariona Sagués,  per atendre despeses derivades de petits imprevistos i urgències de la Festa Major 2023, d'acord amb l'informe favorable d'Intervenció.</mark> 
 
@@ -1234,7 +1205,6 @@ JGL060923
 
 <!-- pàgina 41 -->
 
-JGL060923 
 
 <mark>premis a atorgar.</mark> 
 
@@ -1272,7 +1242,6 @@ JGL060923
 
 <!-- pàgina 42 -->
 
-JGL060923 
 
 <mark>El Jurat estarà format per:</mark> 
 
@@ -1309,7 +1278,6 @@ JGL060923
 
 <!-- pàgina 43 -->
 
-JGL060923 
 
 <mark>contractació de les cabines sanitàries i servei de neteja i buidatge de les mateixes, per a la Festa Major  Sant Cebrià 2023</mark> 
 
@@ -1339,7 +1307,6 @@ JGL060923
 
 <!-- pàgina 44 -->
 
-JGL060923 
 
 <mark>3380 22609 -  de l’exercici vigent.</mark> 
 
@@ -1369,7 +1336,6 @@ JGL060923
 
 <!-- pàgina 45 -->
 
-JGL060923 
 
 <mark>Atès que, d’acord amb el disposat per l’article 122 de la LCSP, procedeix l'aprovació dels plecs de clàusules administratives particulars que hauran de regir la contractació del servei, prèviament a l’autorització de la despesa o conjuntament amb ella.</mark> 
 

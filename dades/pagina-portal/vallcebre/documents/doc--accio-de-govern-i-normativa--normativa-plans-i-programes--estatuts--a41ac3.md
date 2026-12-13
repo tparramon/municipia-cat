@@ -187,7 +187,6 @@ c) La participació, amb veu però sense vot,
 
 25302 
 
-Diari Oficial de la Generalitat de Catalunya      Núm. 4277 – 10.12.2004 
 
 d’un representant de cada Diputació vinculada en el Consell d’Administració del Consorci. 
 
@@ -297,7 +296,6 @@ e) Realitzar la contractació d’obres, serveis i subministraments, així com d
 
 25303 
 
-Diari Oficial de la Generalitat de Catalunya      Núm. 4277 – 10.12.2004 
 
 f) Contractar i/o gestionar la prestació de serveis de telecomunicacions en l’àmbit dels municipis consorciats. 
 
@@ -451,7 +449,6 @@ _Funcionament i règim de sessions del Plenari de l’Assemblea general_
 
 25304 
 
-Diari Oficial de la Generalitat de Catalunya      Núm. 4277 – 10.12.2004 
 
 16.1. L’Assemblea general en règim de Plenari celebrarà una sessió cada dos anys com a mínim. 
 
@@ -605,7 +602,6 @@ g) Aprovar la liquidació del pressupost.
 
 25305 
 
-Diari Oficial de la Generalitat de Catalunya      Núm. 4277 – 10.12.2004 
 
 ## Article 22 
 

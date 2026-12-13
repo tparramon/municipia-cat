@@ -66,9 +66,7 @@ https://www.gencat.cat/dogc
 
 2/9 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8205 - 20.8.2020 
 
 CVE-DOGC-A-20226022-2020 
 
@@ -92,19 +90,14 @@ NNUU_cat.pdf
 
 (20.226.022) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/9 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8205 - 20.8.2020 
 
 CVE-DOGC-A-20226022-2020 
 
@@ -146,19 +139,14 @@ CVE-DOGC-A-20226022-2020
 
 1 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/9 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8205 - 20.8.2020 
 
 CVE-DOGC-A-20226022-2020 
 
@@ -194,19 +182,14 @@ Documentació gràfica: Format Din-A3 - Plànols d’informació urbanística: I
 
 2 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/9 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8205 - 20.8.2020 
 
 #### CVE-DOGC-A-20226022-2020 
 
@@ -248,19 +231,14 @@ La vigència d’aquesta Modificació puntual s’inicia a partir del dia de la 
 
 3 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 6 -->
 
 6/9 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8205 - 20.8.2020 
 
 CVE-DOGC-A-20226022-2020 
 
@@ -292,19 +270,14 @@ Els sòls inclosos en la present Modificació puntual, atenent a la naturalesa j
 
 4 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 7 -->
 
 7/9 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8205 - 20.8.2020 
 
 CVE-DOGC-A-20226022-2020 
 
@@ -342,19 +315,14 @@ CVE-DOGC-A-20226022-2020
 
 5 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 8 -->
 
 8/9 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8205 - 20.8.2020 
 
 CVE-DOGC-A-20226022-2020 
 
@@ -400,19 +368,14 @@ a) El nou edifici per a l’ampliació de l’equipament docent tindrà un nombr
 
 6 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 9 -->
 
 9/9 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8205 - 20.8.2020 
 
 #### CVE-DOGC-A-20226022-2020 
 
@@ -431,8 +394,5 @@ e) Les àrees cobertes però sense tancament, no computaran a efectes d’edific
 
 7 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc

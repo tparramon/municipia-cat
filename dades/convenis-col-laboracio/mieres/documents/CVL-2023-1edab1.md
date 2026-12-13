@@ -119,7 +119,6 @@ AJUNTAMENT DE M ERES
 
 ÒRGAN AJUNTAMENT 
 
-REGISTRE D'ENTRADA E2023001055 
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 9667d6d5-a7ba-47bb-a544-d89861de66e3 Origen: Administració Identificador document original: ES_L01171058_2023_23785254 Data d'impressió: 24/10/2023 16:43 51 Pàgina 3 de 11 
 
@@ -158,7 +157,6 @@ L'objecte d'aquest conveni és establir les condicions que regulen l’encàrrec
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 9667d6d5-a7ba-47bb-a544-d89861de66e3 Origen: Administració Identificador document original: ES_L01171058_2023_23785254 Data d'impressió: 24/10/2023 16:43 51 Pàgina 4 de 11 
 
-REGISTRE D'ENTRADA E2023001055 
 
 SIGNATURES 1.- SANTI REIXACH GARRIGA (TCAT) (President), 16/10/2023 12:36 2.) (Secretaria), 17/10/2023 07:46 3.- NÚRIA MARTÍNEZ J MÉNEZ (SIG) (Alcaldessa), 23/10/2023 14 36 4.(TCAT) (Secretari - Interventor), 24/10/2023 09:37 
 
@@ -189,7 +187,6 @@ SIGNATURES 1.- SANTI REIXACH GARRIGA (TCAT) (President), 16/10/2023 12:36 2.) (S
 
 <!-- pàgina 5 -->
 
-REGISTRE D'ENTRADA E2023001055 
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 9667d6d5-a7ba-47bb-a544-d89861de66e3 Origen: Administració Identificador document original: ES_L01171058_2023_23785254 Data d'impressió: 24/10/2023 16:43 51 Pàgina 5 de 11 
 
@@ -228,7 +225,6 @@ DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 9667d6d5
 
 ÒRGAN 
 
-REGISTRE D'ENTRADA E2023001055 
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 9667d6d5-a7ba-47bb-a544-d89861de66e3 Origen: Administració Identificador document original: ES_L01171058_2023_23785254 Data d'impressió: 24/10/2023 16:43 51 Pàgina 6 de 11 
 
@@ -269,7 +265,6 @@ En senyal de conformitat, ambdues parts signen el present conveni, a la data de 
 
 <!-- pàgina 7 -->
 
-REGISTRE D'ENTRADA E2023001055 
 
 AJUNTAMENT 
 
@@ -300,7 +295,6 @@ SIGNATURES 1.- SANTI REIXACH GARRIGA (TCAT) (President), 16/10/2023 12:36 2.) (S
 
 <!-- pàgina 8 -->
 
-REGISTRE D'ENTRADA E2023001055 
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 9667d6d5-a7ba-47bb-a544-d89861de66e3 Origen: Administració Identificador document original: ES_L01171058_2023_23785254 Data d'impressió: 24/10/2023 16:43 51 Pàgina 8 de 11 
 
@@ -339,7 +333,6 @@ DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 9667d6d5
 
 <!-- pàgina 9 -->
 
-REGISTRE D'ENTRADA E2023001055 
 
 AJUNTAMENT 
 
@@ -408,7 +401,6 @@ Utilització de tots els equips de protecció individual:
 
 ÒRGAN AJUNTAMENT 
 
-REGISTRE D'ENTRADA E2023001055 
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 9667d6d5-a7ba-47bb-a544-d89861de66e3 Origen: Administració Identificador document original: ES_L01171058_2023_23785254 Data d'impressió: 24/10/2023 16:43 51 Pàgina 10 de 11 
 
@@ -459,7 +451,6 @@ AJUNTAMENT
 
 DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 9667d6d5-a7ba-47bb-a544-d89861de66e3 Origen: Administració Identificador document original: ES_L01171058_2023_23785254 Data d'impressió: 24/10/2023 16:43 51 Pàgina 11 de 11 
 
-REGISTRE D'ENTRADA E2023001055 
 
 SIGNATURES 1.- SANTI REIXACH GARRIGA (TCAT) (President), 16/10/2023 12:36 2.) (Secretaria), 17/10/2023 07:46 3.- NÚRIA MARTÍNEZ J MÉNEZ (SIG) (Alcaldessa), 23/10/2023 14 36 4.(TCAT) (Secretari - Interventor), 24/10/2023 09:37 
 

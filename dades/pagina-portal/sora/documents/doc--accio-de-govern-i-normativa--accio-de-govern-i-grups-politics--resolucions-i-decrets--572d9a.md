@@ -136,11 +136,9 @@ Fent ús de les atribucions que tinc atorgades com a Alcalde-President de la Cor
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/52** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/52_RECTIFICACIÓ TAXA GESTIÓ DE RESIDUS_14032025** 
 
@@ -197,11 +195,9 @@ Ara diu:
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/52** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/52_RECTIFICACIÓ TAXA GESTIÓ DE RESIDUS_14032025** 
 

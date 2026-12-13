@@ -98,7 +98,6 @@ Metadades Origen: Origen administració Estat d'elaboració: Original
 Signatura 1 de 1
 David Saro Arroyo
 
-Ajuntament de Baix Pallars
 
 2. Els articles 15 TRLSRU, 197 TRLU i 29 del RLU, estableixen l'obligació dels propietaris
 de tota classe de terrenys, construccions, instal-lacions i edificacions de conservar-los en
@@ -167,7 +166,6 @@ lOrigen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 D'acord amb l'article 90 del RPLU, l'ordre d'execució ha de detallar amb claredat i
 precisió els actes que les persones obligades han d'executar i establir el termini per
@@ -231,7 +229,6 @@ Per descarregar una còpia d'aquest document pot consultar la úent url:
 Codi Segur de Validació fd8425C64750481822ff70b2793fC59C001
 Url de validació https://simplifica. diputaciolleida es/validador/verificadorfirma asp2NodeAbsisini-186
 
-Metadades Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 4 -->
 
@@ -240,7 +237,6 @@ Metadades Origen: Origen administració Estat d'elaboració: Original
 (Signatura 1de1
 David Saro Arroyo
 
-Ajuntament de Baix Pallars
 
 mitjans seguents:
 
@@ -308,7 +304,6 @@ Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 L'adopció d'aquesta proposta d'ordre d'execució d'obres de conservació i de rehabilitació
 es justifica pel fet que s'agreugen les condicions d'inestabilitat de l'edificació i existeixen
@@ -349,5 +344,4 @@ Per d regar una còpia d'aquest document pot co Itar la seguent url:
 Codi Segur de Validació (d842506475048182e2ff70b2793fC59C001
 Uri de validació https://simplifica.diputaciolleida es/validador/verificadorfirma. asp 2NodeAbsisini-186
 
-Metadades Origen: Origen administració Estat d'elaboració: Original
 

@@ -56,7 +56,6 @@ Exercici comptable: 2016
 
 2 
 
-Data: 14/12/2016 
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
@@ -97,7 +96,6 @@ Pàgina:
 
 3 
 
-Data: 14/12/2016 
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 

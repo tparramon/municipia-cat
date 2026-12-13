@@ -77,7 +77,6 @@ _Vist que durant el període d’informació pública s’han presentat dues al�
 
 _Vist que en data 22 de juliol de 2019 en relació a les al·legacions presentades s’informaren per l’arquitecte, el Sr. Josep Esteve Vila, tècnic redactor del projecte, el qual informa:_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -119,7 +118,6 @@ _Atès tot l’exposat, aquesta alcaldia proposa al Ple, l’adopció dels segü
 
 **_TERCER_** _.- Dur a terme el replantejament del projecte d’obres, de conformitat amb l’article 236 de la Llei 9/2017, de 8 de novembre, de contractes del sector públic._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -147,7 +145,6 @@ _Un cop celebrades les eleccions locals convocades mitjançant Reial decret 209/
 
 **_PRIMER .-_** _Adscriure els vocals designats pels portaveus de cada grup municipal, en la mateixa sessió plenària, a la Comissió de seguiment del codi de conducta del alts càrrecs de l’Ajuntament de Torà, que restarà integrada per les persones següents:_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -177,5 +174,4 @@ Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU
 
 Essent les 21:20 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

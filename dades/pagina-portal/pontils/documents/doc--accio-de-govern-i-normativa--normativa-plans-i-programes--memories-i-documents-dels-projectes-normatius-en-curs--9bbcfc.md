@@ -72,8 +72,6 @@ La ciutadania, organitzacions i associacions que així ho considerin, poden fer 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Janer Ferrando - DNI ** (TCAT) el dia 02/12/2025 a les 11:46:04
 ```
 
 <!-- pàgina 3 -->
@@ -89,8 +87,6 @@ Sara Janer Ferrando - DNI ** (TCAT) el dia 02/12/2025 a les 11:46:04
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Janer Ferrando - DNI ** (TCAT) el dia 02/12/2025 a les 11:46:04
 ```
 
 <!-- pàgina 4 -->
@@ -103,8 +99,6 @@ Sara Janer Ferrando - DNI ** (TCAT) el dia 02/12/2025 a les 11:46:04
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Janer Ferrando - DNI ** (TCAT) el dia 02/12/2025 a les 11:46:04
 ```
 
 <!-- pàgina 5 -->
@@ -119,8 +113,6 @@ Sara Janer Ferrando - DNI ** (TCAT) el dia 02/12/2025 a les 11:46:04
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Janer Ferrando - DNI ** (TCAT) el dia 02/12/2025 a les 11:46:04
 ```
 
 <!-- pàgina 6 -->
@@ -135,7 +127,5 @@ Sara Janer Ferrando - DNI ** (TCAT) el dia 02/12/2025 a les 11:46:04
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Sara Janer Ferrando - DNI ** (TCAT) el dia 02/12/2025 a les 11:46:04
 ```
 

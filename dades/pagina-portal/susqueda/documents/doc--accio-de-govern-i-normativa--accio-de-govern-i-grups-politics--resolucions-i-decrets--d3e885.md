@@ -63,7 +63,6 @@ Anualitat: 2022
 
 <!-- pàgina 2 -->
 
-Última actualització 02/01/2023 11:20 
 
 |09/03/2022|2022DECR000036|Sol·licitud de la subvenció del Fons de Cooperació Econòmica i Cultural<br>per l’exercici 2022|
 |---|---|---|
@@ -116,7 +115,6 @@ Anualitat: 2022
 
 <!-- pàgina 3 -->
 
-Última actualització 02/01/2023 11:20 
 
 |11/05/2022|2022DECR000078|Requeriment<br>d'esmena<br>de<br>documentació<br>per<br>tramitar<br>la<br>llicència<br>d'instal·lació de plaques solars a S.P.|
 |---|---|---|
@@ -163,7 +161,6 @@ Anualitat: 2022
 
 <!-- pàgina 4 -->
 
-Última actualització 02/01/2023 11:20 
 
 |25/07/2022|2022DECR000117|Concórrer a la subvenció de drets socials (Next Generation).<br>|
 |---|---|---|
@@ -212,7 +209,6 @@ Anualitat: 2022
 
 <!-- pàgina 5 -->
 
-Última actualització 02/01/2023 11:20 
 
 |22/10/2022<br>24/10/2022|2022DECR000157<br>2022DECR000158|Inici de l’expedient del pressupost municipal per l’exercici 2023<br>Contractació de serveis per la revisió del gas del Local Social|
 |---|---|---|
@@ -262,7 +258,6 @@ Anualitat: 2022
 
 <!-- pàgina 6 -->
 
-Última actualització 02/01/2023 11:20 
 
 |15/12/2022|2022DECR000196|Decret d’aprovació de l’adhesió al Servei d’assistència als òrgans<br>interventors de les Entitats Locals de la Diputació de Girona<br>|
 |---|---|---|

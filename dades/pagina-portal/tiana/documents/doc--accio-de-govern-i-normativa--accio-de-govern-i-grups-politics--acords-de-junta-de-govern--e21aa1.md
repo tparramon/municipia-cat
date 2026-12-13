@@ -46,7 +46,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL120620 
 
 **11.- ADDENDA AL CONVENI DE COL·LABORACIÓ ENTRE L’AJUNTAMENT I L’ESCOLA LOLA ANGLADA. 12.- AUTORITZACIÓ AMPLIACIÓ TERRASSA BAR CAFETERIA TIANA SL** 
 
@@ -78,7 +77,6 @@ Acord del Consell Metropolità de l’AMB de 28-05-20:
 
 <!-- pàgina 3 -->
 
-JGL120620 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _2310-48011 “Ajuts Socials Habitatge”,_ una despesa de **384,86** euros per l'ajut de subministraments de llum. (Exp. 1202/20) 
 
@@ -104,7 +102,6 @@ JGL120620
 
 <!-- pàgina 4 -->
 
-JGL120620 
 
 - Autoritzar a càrrec de l’aplicació pressupostària 3380-22609 “Cicle Festiu" una despesa de 1.149,50 euros a ACTURA 12 S.L,  pel concert Clarisima de la Festa Major Petita. (Exp. 1268/20) 
 
@@ -132,7 +129,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 5 -->
 
-JGL120620 
 
 - 20 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). 
 
@@ -160,7 +156,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 6 -->
 
-JGL120620 
 
 L’execució efectiva de les obres resta subjecta a què la normativa reguladora o complementària de l’estat d’alarma  ho autoritzi o, en el seu cas, amb subjecció a les limitacions o requisits que la referida normativa imposi. 
 
@@ -189,7 +184,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 7 -->
 
-JGL120620 
 
 - 357,32 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). 
 
@@ -218,7 +212,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 8 -->
 
-JGL120620 
 
 L’execució efectiva de les obres resta subjecta a què la normativa reguladora o complementària de l’estat d’alarma  ho autoritzi o, en el seu cas, amb subjecció a les limitacions o requisits que la referida normativa imposi. 
 
@@ -248,7 +241,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 9 -->
 
-JGL120620 
 
 - 50 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
@@ -276,7 +268,6 @@ L’execució efectiva de les obres resta subjecta a què la normativa regulador
 
 <!-- pàgina 10 -->
 
-JGL120620 
 
 **- Exp. 1066/20.-** Autoritzar a XXX, per realitzar a la finca sita al Cr. Antoni Clapés, XXX, treballs consistents en la reforma de paviments i instal·lacions. 
 
@@ -306,7 +297,6 @@ L’execució efectiva de les obres resta subjecta a què la normativa regulador
 
 <!-- pàgina 11 -->
 
-JGL120620 
 
 - Programa Participació Ciutadana; actuació: “1a edició dels pressupostos participatius de Tiana”; codi 20/Y/289323; per import de 2.570 euros. 
 
@@ -334,7 +324,6 @@ JGL120620
 
 <!-- pàgina 12 -->
 
-JGL120620 
 
 # **6.- APROVACIÓ PADRÓ DEL PREU PÚBLIC DE NETEJA DE SOLARS ANY 2020** 
 
@@ -366,7 +355,6 @@ Aprovar, a proposta de l’àrea de medi ambient,   el padró de l’exercici 20
 
 <!-- pàgina 13 -->
 
-JGL120620 
 
 # **Exp. 1247/2020** 
 
@@ -386,7 +374,6 @@ Amb aquests antecedents i atenent que aquesta activitat complementària constitu
 
 <!-- pàgina 14 -->
 
-JGL120620 
 
 amb l’ús residencial existent a l’entorn, per la present i de conformitat amb l’informe tècnic que consta a l’expedient, s’acorda: 
 
@@ -411,7 +398,6 @@ En cap cas aquests horaris podran superar els màxims permesos per a l’activit
 
 <!-- pàgina 15 -->
 
-JGL120620 
 
 - El mobiliari de la terrassa (taules, cadires)  no es podrà muntar abans de 08 hores del matí. 
 
@@ -440,7 +426,6 @@ Atès  que,  a l’emparament de la normativa dictada en relació al COVID19 el 
 
 <!-- pàgina 16 -->
 
-JGL120620 
 
 terrassa, als efectes de complir amb la normativa reguladora de les mesures de retorn progressiu a l’activitat quotidiana i el reinici de l’activitat econòmica, i en particular el compliment de les mesures de separació social. 
 
@@ -460,7 +445,6 @@ Amb aquests antecedents i atenent que aquesta activitat complementària constitu
 
 <!-- pàgina 17 -->
 
-JGL120620 
 
 distància de seguretat de 2 metres entre taules i es disposin segons plànol presentat. 
 
@@ -487,7 +471,6 @@ Aquest horari té caràcter excepcional atesa la situació singular, i podrà se
 
 <!-- pàgina 18 -->
 
-JGL120620 
 
 9.- Resta absolutament prohibit instal·lar a la terrassa o a la via pública aparells de televisió, ràdio etc, i altres no expressament autoritzats . 
 
@@ -513,7 +496,6 @@ Atès que l’Ajuntament  ha demanat a l’entitat que compleixi el protocol (An
 
 <!-- pàgina 19 -->
 
-JGL120620 
 
 1.- Aprovar i incorporar, com a addenda,  al conveni signat amb l’Escola Lola Anglada (curs 2019-2020) , en data 4 de setembre de 2019, en el qual es defineix un marc de col·laboració per al desenvolupament d’activitats extraescolars, el protocol  sobre l’ús de les instal·lacions i les mesures de seguretat i higiene que s’han de complir. (Annex I, segons text que consta a l’expedient) . 
 
@@ -542,7 +524,6 @@ Acordar la reanudació de l’activitat del Bar del Casal, a partir del dilluns 
 
 <!-- pàgina 20 -->
 
-JGL120620 
 
 - Respectar l’horari d’obertura autoritzat, que per l’època d’estiu és des de les 9 del matí fins a la una de la matinada. 
 

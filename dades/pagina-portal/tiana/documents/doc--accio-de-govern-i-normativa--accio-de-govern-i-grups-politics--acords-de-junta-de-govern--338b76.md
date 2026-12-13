@@ -40,7 +40,6 @@ JGL170523
 
 <!-- pàgina 2 -->
 
-JGL170523 
 
 **<mark>7.- EXPEDIENT 1203/2023. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS 8.- EXPEDIENT 547/2023. JUSTIFICACIÓ DE DESPESES ÀREA INFORMÀTICA. 9.- EXPEDIENT 1343/2023. DESPESA SERVEI TÈCNIC CONCERT DEL 20 DE MAIG.</mark>** 
 
@@ -62,7 +61,6 @@ JGL170523
 
 <!-- pàgina 3 -->
 
-JGL170523 
 
 # **<mark>FONT I AL TORRENT DE MONTCERDÀ.</mark>** 
 
@@ -92,7 +90,6 @@ JGL170523
 
 <!-- pàgina 4 -->
 
-JGL170523 
 
 # **<mark>4.- EXPEDIENT 709/2023. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS</mark>** 
 
@@ -122,7 +119,6 @@ JGL170523
 
 <!-- pàgina 5 -->
 
-JGL170523 
 
 # **<mark>8.- EXPEDIENT 547/2023. JUSTIFICACIÓ DE DESPESES ÀREA INFORMÀTICA.</mark>** 
 
@@ -154,7 +150,6 @@ De conformitat amb els preceptes citats anteriorment i altres de procedent i gen
 
 <!-- pàgina 6 -->
 
-JGL170523 
 
 En conseqüència, la Junta de Govern Local 
 
@@ -188,7 +183,6 @@ Vist el document comptable provisional emès per intervenció.
 
 <!-- pàgina 7 -->
 
-JGL170523 
 
 Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023. 
 
@@ -216,7 +210,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 8 -->
 
-JGL170523 
 
 # **Antecedents de fet** 
 
@@ -250,7 +243,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 9 -->
 
-JGL170523 
 
 **Quart.** Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures : 220230003269 
 
@@ -284,7 +276,6 @@ De conformitat amb els preceptes citats anteriorment i altres de procedent i gen
 
 <!-- pàgina 10 -->
 
-JGL170523 
 
 de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -318,7 +309,6 @@ Vists els informes de la Regidoria d'Educació, i dels serveis tècnics,  la Jun
 
 <!-- pàgina 11 -->
 
-JGL170523 
 
 4.- Les autoritzacions resten condicionades a què es presenti un assumeix de personal tècnic seu,  informant de la perfecta col·locació del tendall, donat que s'hauran de fer una càlculs per determinar si es pot posar allà on vulguin.  El tendall no es pot collar a cap fanal ni a cap element que no hagi indicat ni supervisat el/la seu/seva tècnic/ca. 
 
@@ -348,7 +338,6 @@ Aprovar la següent liquidació:
 
 <!-- pàgina 12 -->
 
-JGL170523 
 
 **<mark>17.- EXPEDIENT 1339/2023. CONTRACTACIÓ DEL SERVEI D’AMBULÀNCIA PER AL CAP DE SETMANA DEL TAST TIANA I FESTA MAJOR PETITA.</mark>** 
 
@@ -378,7 +367,6 @@ JGL170523
 
 <!-- pàgina 13 -->
 
-JGL170523 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -406,7 +394,6 @@ JGL170523
 
 <!-- pàgina 14 -->
 
-JGL170523 
 
 # **<mark>ROJA 2022.</mark>** 
 
@@ -436,7 +423,6 @@ JGL170523
 
 <!-- pàgina 15 -->
 
-JGL170523 
 
 # **<mark>Fonaments de dret</mark>** 
 
@@ -464,7 +450,6 @@ JGL170523
 
 <!-- pàgina 16 -->
 
-JGL170523 
 
 
 # **<mark>23.- EXPEDIENT 1342/2023. PROPOSTA DE DESPESA - RELACIÓ DE FACTURES</mark>** 
@@ -489,7 +474,6 @@ JGL170523
 
 <!-- pàgina 17 -->
 
-JGL170523 
 
 <mark>conservació de lleres 2020-2021 a conques internes MCL001 executada en el decurs de l’any 2022.</mark> 
 
@@ -514,7 +498,6 @@ JGL170523
 
 <!-- pàgina 18 -->
 
-JGL170523 
 
 <mark>la llera de la Riera d’en Font, amb l’objectiu de recuperar l’espai fluvial de la Riera d’en Font, entre la zona de Can Comas fins a la zona de confluència situada al carrer d’en Gosch, millorar la biodiversitat d’aquest espai fluvial i permetre a la ciutadania gaudir d’aquest riera, que degudament diligenciat obra a l’expedient.</mark> 
 

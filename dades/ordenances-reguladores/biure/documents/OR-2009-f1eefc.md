@@ -96,7 +96,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 4 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |**3.3.1. Riscos ambientals d’origen natural**<br>**3.3.2. Riscos ambientals relacionats amb activitats antròpiques**<br>**3.3.3. El Pla d’Emergència Municipal i els plans d’actuació**|
 |---|
@@ -135,7 +134,6 @@ ________________________________________________________________________________
 
 <!-- pàgina 5 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - **3.9. Estructura energètica** ....................................................................... 260 _A. Memòria_ .............................................................................................. 260 **3.9.1. Inventari d’infraestructures energètiques** 
 
@@ -183,11 +181,9 @@ ________________________________________________________________________________
 
 **5.2.1. Evolució del nombre d’habitatges 5.2.2. Característiques dels habitatges** 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 3
 
 <!-- pàgina 6 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **5.3. Telecomunicacions i connectivitat** 
 
@@ -263,11 +259,9 @@ _B. Diagnosi estratègica_ .....................................................
 
 **Bibliografia** ................................................................................................................. 359 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 4
 
 <!-- pàgina 7 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |Índex de g|ràfics||
 |---|---|---|
@@ -300,11 +294,9 @@ ________________________________________________________________________________
 |Gràfic 4.4.2.|Percentatge de supefície de conreus de Biure. Any 1999 .......................................|..<br>283|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 5
 
 <!-- pàgina 8 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |Gràfic 4.4.3. Nombre de caps de bestiar a Biure. Anys 1982, 1989 i 1999 .................................|...<br>285|
 |---|---|
@@ -333,11 +325,9 @@ ________________________________________________________________________________
 |Gràfic 5.8.2. Aspectes a millorar per part de l’Ajuntament de Biure en temes medi<br>ambientals, al 2008  ..................................................................................................|.<br>348|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 6
 
 <!-- pàgina 9 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### Índex de taules 
 
@@ -383,7 +373,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 10 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |Taula 3.5.1. Captacions del municipi de Biure i volums màxims permesos per captació.........|.....<br>177|
 |---|---|
@@ -428,7 +417,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 11 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |Taula 3.8.1. Producció de residus municipals a Biure (període 2000-2007) .............................|.....<br>239|
 |---|---|
@@ -457,11 +445,9 @@ ________________________________________________________________________________
 |Taula 4.6.2. Evolució dels habitatges familiars per tipus de Biure. Any 1991 i 2001..................|....<br>294|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 9
 
 <!-- pàgina 12 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |Taula 5.1.1. Grups d’edat de Biure, Alt Empordà i Catalunya, en percentatges. Anys 1981,<br>1991 i 2001 ..............................................................................................................|.....<br>310|
 |---|---|
@@ -500,7 +486,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 13 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |Taula 5.5.2. Població segons nivell d’instrucció de Biure, l’Alt Empordà i Catalunya. 2001 .....|....<br>335|
 |---|---|
@@ -519,13 +504,10 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 14 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 12
 
 <!-- pàgina 15 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **Índex cartogràfic** 
 
@@ -567,11 +549,9 @@ ________________________________________________________________________________
 |Mapa 35. Risc d’incendis forestals a Biure ..............................................................................|........<br>138|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 13
 
 <!-- pàgina 16 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |Mapa 36. Models d’inflamabilitat a Biure ...................................................................................|......<br>140|
 |---|---|
@@ -608,7 +588,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 17 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### Índex de figures 
 
@@ -630,13 +609,10 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 18 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 16
 
 <!-- pàgina 19 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## 0.- Introducció al procés d’Agenda 21 Local 
 
@@ -674,7 +650,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 20 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 van tenir, l’any 1994 la seva concreció en el marc de la Primera Conferència Europea de Ciutats i Pobles Sostenibles celebrada a Aalborg (Dinamarca) l’any 1994, i que va tenir com a resultat la redacció de la _Carta d’Aalborg_ , que instava els municipis a iniciar, seguint la filosofia de l’Agenda 21 de la Cimera de la Terra, el procés de les Agendes 21 Locals per al desenvolupament sostenible d’aquests municipis: 
 
@@ -696,11 +671,9 @@ Finalment, la darrera Conferència Europea de Ciutats i Pobles Sostenibles fou c
 
 En aquest mateix any, 2004, la Diputació de Girona va ampliar la cobertura per donar suport a aquelles **iniciatives supramunicipals per la redacció del Pla d’Acció Local per la Sostenibilitat** , atesos els seus avantatges en un planejament més coherent territorialment, en la incorporació de municipis petits, en la potenciació de la compartició de serveis o en el profit de sinergies existents. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 18
 
 <!-- pàgina 21 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 És per això que l’any 2007 els Ajuntaments de Biure, Cabanes, Capmany, Cistella, Llers, Masarac, Mollet de Peralada, Pont de Molins, Sant Climent Sescebes i Terrades prenen el compromís d’engegar el procés d’Agenda 21 amb el suport de la Diputació de Girona. 
 
@@ -742,7 +715,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 22 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 les mancances d’informació existents, sobretot, en els casos de municipis amb població inferior a 1000 habitants. 
 
@@ -774,7 +746,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 23 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 #### _Esquema de treball per l’elaboració de l’Agenda 21 Local_ 
 
@@ -788,17 +759,13 @@ A més dels documents esmentats, i que són els que formen part de l’Agenda 21
 
 - **ESTUDI DE LA CONNECTIVITAT SOCIAL, ECOLÒGICA I PAISATGÍSTICA** entre els espais lliures. La connectivitat és una mesura de l’estructuració del territori en el sentit de si es dóna funcionalment una continuïtat física entre els paisatges d’un lloc determinat, depenent de cadascuna de les tres naturaleses de fluxos esmentades anteriorment. Només garantint aquests tres factors es garantirà un correcte funcionament del territori, protegint la biodiversitat, mantenint la riquesa dels nostres paisatges propis i millorant la qualitat de vida de les persones. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 21
 
 <!-- pàgina 24 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 22
 
 <!-- pàgina 25 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## 1.- Generalitats 
 
@@ -828,7 +795,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 26 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 L’agricultura és gairebé totalment de secà on els conreus més estesos són els cereals (sobretot blat de moro), la vinya i les oliveres.  En el terreny  planer de la vall del Ricardell hi ha hortes regades amb aigua del riu i pous. 
 
@@ -856,24 +822,19 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 27 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 1. Situació geogràfica de Biure_ 
 
 
 _Font: Elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 25
 
 <!-- pàgina 28 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 26
 
 <!-- pàgina 29 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## 2.- Descripció de l’entorn físic 
 
@@ -903,7 +864,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 30 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 2. Amplitud tèrmica anual_ 
 
@@ -926,11 +886,9 @@ Caracterització segons el valor de l'ETP:
 
 El municipi de Biure és cataloga segons l’ETP en un interval de 712 a 855 mm i per tant es troba inclosa en la regió Mesotèrmica II. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 28
 
 <!-- pàgina 31 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 3. Evapotranspiració potencial i regions tèrmiques_ 
 
@@ -959,7 +917,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 32 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 4. Concentració estival de l’eficàcia tèrmica_ 
 
@@ -977,11 +934,9 @@ _Mapa 5. Dèficit hídric anual_
 
 _Font: Elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 30
 
 <!-- pàgina 33 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - <u>Irradiació global diària, mitjana anual (MJ/m2):</u> 
 
@@ -1000,11 +955,9 @@ _Font: Elaboració pròpia_
 
 La precipitació mitjana anual de Biure és, en la majoria del seu territori, d’entre 700 i 750 mm seguint una progressió d’augment a mesura que ens desplacem cap a l’oest. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 31
 
 <!-- pàgina 34 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 7. Precipitació mitjana anual_ 
 
@@ -1025,7 +978,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 35 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 8. Règim pluviomètric estacional_ 
 
@@ -1043,11 +995,9 @@ _Mapa 9. Temperatura mitjana anual_
 
 _Font: Elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 33
 
 <!-- pàgina 36 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### • <u>Tipus de clima:</u> 
 
@@ -1088,7 +1038,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 37 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 11. Estacions meteorològiques ubicades a Biure_ 
 
@@ -1105,11 +1054,9 @@ L’amplitud tèrmica anual dóna valors de 15,7°C. Les temperatures al llarg d
 
 Com sol passar en gran part del litoral català, el nombre més alt de dies de precipitació s’assoleix durant els mesos de primavera, cosa que indica que tenen un caràcter menys irregular i torrencial, al contrari del que succeeix durant la tardor. Durant els mesos d’estiu sempre es produeix una davallada important com passa també amb les precipitacions mitjanes, i gairebé en tots els casos el mínim coincideix en el mes de juliol. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 35
 
 <!-- pàgina 38 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 
 <!-- Start of picture text -->
@@ -1132,7 +1079,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 39 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **2.2.- Geologia i geomorfologia** 
 
@@ -1168,7 +1114,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 40 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 12. Mapa tectònic de l’Alt Empordà_ 
 
@@ -1185,11 +1130,9 @@ El sector Prepirineu, el constitueixen un conjunt de materials mesozoics i dels 
 
 1. La de Masarac-Ullastre-Mont Pedrós. Són tres afloraments: al nord, el d’Ullastre, que aflora en aquest veïnat fins al coll d’Aus a la base militar de Sant Climent; un quilòmetre al sud, el de Masarac, que configura la serra de l’Altrera amb el turó del mateix nom (162 m) i queda tallat a Vilarnadal bruscament per una petita però significativa falla. El tercer, un poc més al sud, és 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 38
 
 <!-- pàgina 41 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 representat pel relleu de mont Pedrós (92 m), que s’estén al sud poc més de 2 km. Estan formats per materials del triàsic (buntsandstein i muschelkalk) i del cretaci superior. Al mont Pedrós hi ha també paleocè calcari i margós, tot plegat molt tectonitzat, amb plecs i falles. Es considera, però, que es tracta d’una subunitat autòctona que no s’ha arribat a desenganxar totalment del sòcol, a diferència de les altres dues que descrivim a continuació i que són clarament al·lòctones. 
 
@@ -1217,7 +1160,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 42 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 13. Mapa morfològic de l’Alt Empordà_ 
 
@@ -1232,7 +1174,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 43 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **2.2.4.- Geologia de Biure** 
 
@@ -1240,22 +1181,18 @@ El terme de Biure es troba a les darreres estivacions  de la depressió de l’E
 
 Aquesta depressió és una conca formada, com s’ha comentat amb anterioritat, durant la distensió neògena i que s’ha reblert amb dipòsits neògens i quaternaris. Està definida per un sistema de falles principal de direcció NW-Se, sobreposades a les estructures pirinenques i litorals (Falles d’Albanyà, de Figueres, de Roses i de la Jonquera). Són falles de gran continuïtat cartogràfica i de salts de l’ordre del quilòmetre, que podrien haver començat la seva activitat a partir del Miocè superior. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 41
 
 <!-- pàgina 44 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 14. Mapa geològic de Biure_ 
 
 
 _Font: Elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 42
 
 <!-- pàgina 45 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 A Biure doncs, afloren, a banda dels dipòsits quaternaris, materials de totes les eres geològiques. És doncs un territori geològic divers, de gran interès tal i com demostra la inclusió parcial del seu territori a l’Inventari d’Espais d’Interès Geològic de Catalunya (sector el Mont-roig i els encavalcaments de Biure) que es defineix per les següents categories: 
 
@@ -1289,11 +1226,9 @@ Materials del secundari o mesozoic
 
 Unitat carbonatada formada per dos trams: (Unitat Carbonatada Inferior) calcàries micrítiques o calcàries noduloses massives. Presenten intercalacions de paleosòls o de nivells oncolítics detrítics;i (Unitat Carbonatada Superior) alternança de calcàries fosques i argiles roges. Les 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 43
 
 <!-- pàgina 46 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 calcàries són de gra fi i presenten laminació algal. Les argiles tenen nivells de paleosòls. A sostre hi ha una bretxa dolomítica (carniola) d'ordre decimètric-mètric. La potència d'aquesta unitat és molt variables oscil·lant entre pocs metres i 100 metres. Correspon a una sedimentació en un ambient lacustre-palustre. 
 
@@ -1325,11 +1260,9 @@ Materials del primari o paleozoic tots pertanyents a la transició del carboníf
 
 Leucogranits. Presenten microestructura heterogènia i variacions de textura des de granítica a aplítica i pegmatítica. També mostren estructures de flux magmàtic. Estan formats essencialment per feldspat potàssic, plagiòclasi i quars. Els minerals accessoris més destacables són biotita, moscovita i turmalina. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 44
 
 <!-- pàgina 47 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### • <u>Gpf</u> 
 
@@ -1359,11 +1292,9 @@ Des d’un punt de vista de la gènesi dels sòls dins la comarca de l’Alt Emp
 
 - Els inceptisòls són, generalment, sòls poc evolucionats, amb horitzons superficials d’alteració i acumulació de matèria orgànica parcialment humificada i acumulacions de carbonats (epipedions mòl·lics) o de sílice (epipedions úmbrics). 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 45
 
 <!-- pàgina 48 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - Els mol·lisòls es formen per acumulació d’una capa d’humus en superfície als prats de muntanya. Són formacions esporàdiques i sotmeses a canvis freqüents en funció de l’acció del clima. 
 
@@ -1376,11 +1307,9 @@ A les zones de la plana la tipologia dels sòls es manté invariable en la major
 
 D’altra banda, les franges de material col·luvial als peus dels terraprims o al·luvial dels terrenys del quaternari, que corresponen generalment a sòls cultivats o abandonats en època recent, presenten les mateixes característiques, encara que la profunditat és més elevada i el continu rejoveniment per les pràctiques de conreu ha permès la formació d’un horitzó mineral superficial difús, amb incorporació de matèria orgànica humificada com a resultat de les aportacions externes. Aquests entisòls podrien correspondre a uns xerofluvents o udifluvents. Els aiguamolls i les closes presenten unes característiques edàfiques totalment diferents. En aquestes àrees, la periodicitat d’èpoques de saturació o submersió (generalment a l’hivern o en estacions particularment plujoses) i d’èpoques de sequera ha determinat una conformació molt peculiar del perfil del sòl. La conductivitat elèctrica d’aquests sòls és molt elevada, i confirma la presència de grans quantitats de sals solubles. Genèticament, aquests processos han contribuït a la formació de sòls amb característiques gleiques o pseudogleiques (gleïsòls), que presenten una alta capacitat de retenció hídrica. D’altra banda, l’elevat contingut de sals i la presència d’un epipedió mòl·lic pot portar a parlar de sòls salins o salsodimorfs. Els sòls de les closes serien més fàcilment gleïsòls, amb característiques i un contingut salí variable en funció del règim hídric i dels períodes de sequera. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 46
 
 <!-- pàgina 49 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **2.4.- Hidrologia i hidrogeologia** 
 
@@ -1401,11 +1330,9 @@ Una altra característica comuna d’aquest règim són les avingudes, que, a ca
 
 Del Ricardell no se’n tenen dades concretes que puguin ser tingudes en compte tot i que, pel que fa a patró de comportament hidrològic, cal aplicar-li el mateix esquema que el Llobregat amb un cabal menor degut a la diferència de conques hidrogràfiques entre ambdóse. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 47
 
 <!-- pàgina 50 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **2.4.1.- Aigües superficials** 
 
@@ -1415,22 +1342,18 @@ El Ricardell neix al sud d’Agullana, a les estivacions de la Serra de la Solan
 
 El Llobregat neix sobre la Jonquera i parteix en dues parts desiguals el terme municipal, quedant-ne la part més important clarament situada a l’oest del curs fluvial i, conseqüentment, de l’eix de comunicacions que aprofita la depressió fluvial per ubicar-se. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 48
 
 <!-- pàgina 51 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 17. Mapa hidrològic de Biure_ 
 
 
 _Font: Elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 49
 
 <!-- pàgina 52 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **2.4.2.- Aigües subterrànies** 
 
@@ -1468,11 +1391,9 @@ També cal tenir en compte l’aqüífer al·luvial associat a les terrasses flu
 
 La recàrrega natural es produeix mitjançant infiltració directe de l’aigua de pluja així com en aquells trams fluvilas de forma directe. Les zones de recàrrega per infiltració directe de la pluja són als afloraments granítics i metamòrfics, així com a les zones d’infiltració d’aigües superficials a les àrees càrstiques paleogenes. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 50
 
 <!-- pàgina 53 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Vinculada a aquesta unitat, i pel que fa a les surgències d’aigua, cal destacar la existència de la font, anomenada la Fonteta, que recull les aigües que circulen per les roques cretàciques de la serra de Tramonts i que té una baix contingut en clor. 
 
@@ -1516,7 +1437,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 54 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **B. Diagnosi estratègica** 
 
@@ -1558,7 +1478,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 55 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Climograma Cabanes (dades 2000-2006) 
 
@@ -1583,7 +1502,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 56 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Dels dos cursos fluvials principals (Ricardell i Llobregat) que travessen el municipi de Biure, és el tributari (o sigui el Ricardell) el que vertebra i dóna major personalitat al territori municipal tot i ser menys important que el Llobregat. A banda també cal destacar, encara que de forma tangencial, el tram del tram de la riera de Torrelles (inclòs dins la Xarxa Natura 2000) que fa de límit amb el municipi veí de Masarac. 
 
@@ -1620,7 +1538,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 57 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **b) Diagnosi municipal** 
 
@@ -1663,13 +1580,10 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 58 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 56
 
 <!-- pàgina 59 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## 3.- Aspectes de sostenibilitat ambiental 
 
@@ -1715,7 +1629,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 60 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 18 . Evolució dels usos del sòl a Biure al llarg del període 1987-2002_ 
 
@@ -1728,7 +1641,6 @@ _Document I i II: Memòria descriptiva i Diagnosi estratègica_
 
 <!-- pàgina 61 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Per quantificar d’una manera més detallada els diferents usos i cobertes del sòl de Biure cal analitzar el Mapa de Cobertes del Sòl de Catalunya elaborat pel Centre de Recerca i Aplicacions  Forestals (CREAF) que presenta un major detall. 
 
@@ -1769,11 +1681,9 @@ _Taula 3.1.2. Usos_ _<u>del sòl de Biure any 2003</u>_
 
 Els usos del sòl predominants en el municipi de Biure són els matollars que prop d’un 48% de la superfície total de l’àrea d’estudi, seguits boscos densos amb el 19% i els conreus herbacis (no arrossars) amb el 18%. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 59
 
 <!-- pàgina 62 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **3.1.2.- Aspectes territorials i planejament directriu** 
 
@@ -1802,11 +1712,9 @@ El Pla inclou les determinacions següents:
 
 - La previsió de l’emplaçament de grans infraestructures, especialment de comunicació, de sanejament i energètiques i d’equipaments d’interès general. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 60
 
 <!-- pàgina 63 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - La indicació de les àrees del territori en les quals cal promoure usos específics. 
 
@@ -1852,7 +1760,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 64 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 El Pla director territorial de l'Empordà avarca 5 comarques de l’àmbit de les comarques gironines. I serà objecte d’un Pla territorial parcial d’acord amb les disposicions del Pla Territorial General de Catalunya (1995). 
 
@@ -1912,7 +1819,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 65 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Atenent la seva morfologia se’ n distingeixen dos tipus bàsics. 
 
@@ -1942,11 +1848,9 @@ Les estratègies proposades per a les _àrees especialitzades_ són les següent
 
 -Extinció o reducció: per aquelles àrees físicament existents o previstes pel planejament urbanístic que poden afectar de manera especialment greu els valors o la potencialitat del territori. En aquests casos es considera socialment rendible abordar l’extinció d‘aquestes àrees encara que aquesta no pogués ser a curt termini. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 63
 
 <!-- pàgina 66 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 El Pla Director estableix unes recomanacions específiques per protegir i potenciar els petits _nuclis de població_ : 
 
@@ -1992,11 +1896,9 @@ El sistema comprèn els municipis d’Agullana, Albanyà, Biure, Boadella d’Em
 
 Vuit dels dotze municipis tenen una població inferior als 500 habitants, dels quals set no arriben als 250 i, en el conjunt, cap assoleix els 750. En total hi ha 20 assentaments, amb una superfície de 230 ha en sòl urbà i 98 en sòl urbanitzable. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 64
 
 <!-- pàgina 67 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 La població de 3.858 habitants l’any 2001, representa el 3,9% de la de l’Alt Empordà i, l’any 1981, amb 4.053, representava el 4,8%. La taxa de creixement anual durant el període 81/01 ha estat negativa (-0,25%), però s’apunta una certa recuperació durant el quinquenni 96/01: +0,84%. L’índex d’envelliment és alt; en tots els municipis es supera la mitjana de l’Empordà, ja de per si superior a la catalana, i cinc ho fan en 1,5 vegades. 
 
@@ -2028,11 +1930,9 @@ Així mateix, en el marc del Text refós de la llei d’urbanisme de Catalunya, 
 
 El pla proposa en el sistema d’espais oberts tres tipus bàsics de sòl segons el grau de protecció que els atorga en front a les transformacions: el _de protecció especial_ , els _de protecció territorial_ i els _de protecció preventiva_ . La categorització del sòl en un o altre tipus esdevé en funció dels seus valors intrínsecs, així com la localització i la topografia. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 65
 
 <!-- pàgina 68 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - El sòl de _protecció especial_ inclou aquells terrenys els valors dels quals aconsellen el seu manteniment indefinit com a no urbanitzables. Incorpora doncs, per una banda els sòls inclosos en la xarxa d’espais d’interès natural – tant els que gaudien ja d’alguna figura de protecció, com els proposats de nou pels seus valors naturals intrínsecs – i els connectors ecològics, seleccionats segons els criteris adoptats a l’apartat 6.3. D’altra banda, incorpora també la major part dels sòls seleccionats com sòls d’alt valor agrícola, segons els criteris esmentats a l’apartat 6.4, completats amb criteris de localització. 
 
@@ -2069,7 +1969,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 69 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Els criteris de planejament plantejats per a aquest sistema són els següents: 
 
@@ -2103,7 +2002,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 70 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Taula 3.1.4. Estratègies de Planejament definides en el Pla Director Territorial de l’Empordà que afecten al municipi de Biure._ 
 
@@ -2127,11 +2025,9 @@ Els plans territorials sectorials han de comprendre també l’àmbit de tot Cat
 
 - Pla hidrològic de les conques internes de Catalunya (1998). L’objectiu principal del Pla és assegurar que hi hagi aigua disponible, en prou quantitat i en qualitat adequada, per als diferents sectors i àrees demandants, sempre que aquesta demanda vagi d’acord amb l’ordenació del territori i en harmonia amb el medi ambient i la resta de recursos naturals. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 68
 
 <!-- pàgina 71 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - Pla sectorial de cabals de manteniment de les conques internes de Catalunya (2005). El Pla defineix un règim de cabals mínims per sota dels quals la vida piscícola i el funcionament dels ecosistemes fluvials poden mostrar dificultats per mantenir-se. 
 
@@ -2147,11 +2043,9 @@ Els objectius principals del PEIN són per una banda establir una xarxa d’espa
 
 - Pla de l’energia de Catalunya 2006-1015. El Pla s’estructura en quatre grans blocs. En primer lloc, un pla estratègic d’estalvi i eficiència energètica, que marca els objectius i les línies d’actuació en aquesta matèria. En segon lloc, un pla d’energies renovables que estableix els objectius per a Catalunya pel que fa a aquestes energies en l’horitzó de l’any 2015. El pla d’infraestructures és el tercer gran bloc, el qual defineix les infraestructures necessàries per garantir el subministrament energètic amb la qualitat màxima, el cost mínim i el respecte màxim al medi ambient com a criteris bàsics. Finalment, hi ha un pla d’R+D+I, el qual ens ha de permetre avançar en àmbits com el de les energies renovables. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 69
 
 <!-- pàgina 72 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - Pla sectorial territorial d’infraestructures de gestió de residus municipals (2005-2012). El Pla té com a objectiu racionalitzar la planificació territorial de les instal·lacions existents i de les noves instal·lacions de tractament i disposició de residus municipals de Catalunya, amb la finalitat d’assolir la màxima autosuficiència de gestió de cada territori, els dèficits existents i els recursos disponibles. 
 
@@ -2179,11 +2073,9 @@ L’església parroquial de Sant Esteve de Biure, es esmentada els anys 1279 i 1
 
 El municipi de Biure, de 979ha de superfície, es localitza a la vall formada pel riu Ricardell, la qual ofereix poques superfícies planes per el conreu en la seva part més occidental del 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 70
 
 <!-- pàgina 73 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 municipi.  La part de llevant, on es produeix l’aiguabarreig del riu Llobregat amb el riu Ricardell és una zona més planera amb amplies zones destinades al conreu de la vinya i altres productes agrícoles de secà. 
 
@@ -2191,22 +2083,18 @@ El municipi de Biure presenta un nucli compacte situat a la Vall del Ricardell, 
 
 A l’altre banda del riu Ricardell hi ha un petit nucli a l’entorn de la casa pairal de Can Gallard, anomenat el raval de la Fonteta.  Aquest nucli queda limitat pel torrent i per camí que mena a Pont de Molins. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 71
 
 <!-- pàgina 74 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 19 . Mapa del traçat urbà de Biure_ 
 
 
 _Font: elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 72
 
 <!-- pàgina 75 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### _3.1.3.3.- Perspectives d’evolució del municipi_ 
 
@@ -2248,11 +2136,9 @@ Les normes regulen tant les obres de nova construcció com també les actuacions
 
 Pel que fa al verd privat, fa referència a les parcel·les que tenen la condició de identificable per tal de garantir l’esponjament necessari del teixit urbà i les característiques de salubritat necessàries. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 73
 
 <!-- pàgina 76 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### <u>Sòl apte per urbanitzar</u> 
 
@@ -2294,11 +2180,9 @@ D’acord amb aquestes dades el sòl urbà o apte per urbanitzar del municipi no
 
 El municipi de Biure degut a la seva morfologia presenta un estancament o una poca dinàmica de creixement.  Les Normes Subsidiàries de l’any 2001 orienten el planejament a la conservació i compactació del nucli urbà donant la possibilitat al municipi de mantenir aquest caire rural. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 74
 
 <!-- pàgina 77 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 El creixement potencial s’orienta com a una altre eina de compactació del existent del nucli urbà i amb la intenció de mantenir l’estructura actual 
 
@@ -2308,22 +2192,18 @@ El bonic paisatge que forma la petita vall on es troba el poble ben encaixat ent
 
 La presència d’un bon nombre de cases d’alguns dels seus carrers que encara conserven l’aspecte tradicional al mantenir la pedra i el seu color terrós, atorguen a tot el conjunt un caire rural. Un d’aquests indrets és el barri del Castell, situat al vessant de ponent del turó on hi ha les restes del Castell de Biure, on hi ha localitzades una dotzena de casalots del segle XVIII, la majoria dels quals s’arrengleren al carrer dels Castellans. Unes altres edificacions residencials d’interès són els habitatges dels segles XVIII-XIX situats a l’entorn de l’església. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 75
 
 <!-- pàgina 78 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 20. Mapa del principal patrimoni arquitectònic i geològic de Biure_ 
 
 
 _Font: elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 76
 
 <!-- pàgina 79 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **-** <u>Els edificis col·lectius i d’interès</u> 
 
@@ -2360,7 +2240,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 80 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### _Can Machacau_ 
 
@@ -2394,11 +2273,9 @@ Cabanes de pedra seca repartides per tot el terme municipal.
 _Les cabanes de la Vinya.  Cabanya de pedra seca._ 
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 78
 
 <!-- pàgina 81 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Les fonts (d’en Buixó, la Fonteta i de l’Hostal Nou)_ 
 
@@ -2448,7 +2325,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 82 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **3.1.7.- Qualitat dels diferents espais públics** 
 
@@ -2474,7 +2350,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 83 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **B.- Diagnosi estratègica** 
 
@@ -2511,11 +2386,9 @@ Els usos del sòl predominants en el municipi de Biure són els matollars que pr
 ||Sòls nus forestals|16197,38|0,162|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 81
 
 <!-- pàgina 84 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |Prats i herbassars|212425,64|2,120|
 |---|---|---|
@@ -2575,11 +2448,9 @@ La normes Subsidiàries, davant dels acotaments físics que impedeixen que el mu
 
 El nucli de Biure està envoltat de zona muntanyosa ben formada.  Aquesta proximitat dóna lloc a poder desenvolupar diverses activitats relacionades amb el de l’excursionisme.  Així com el senderisme, les rutes a peu o amb bicicleta (BTT) són algunes de les activitats que es duen a terme per els voltants de 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 82
 
 <!-- pàgina 85 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Biure.  Mantenir l’activitat a la natura dóna vida, no només al municipi de Biure, sinó també als municipis del voltant i en general a tota la comarca, sobretot a la part d’interior, ja que la zona de costa es mou per un turisme de sol i platja. 
 
@@ -2610,7 +2481,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 86 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **3.2.- Biodiversitat i paisatge** 
 
@@ -2639,7 +2509,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 87 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 El paisatge de Biure pot dividir-se en les següents unitats paisatgístiques: unitat forestal, unitat d’aigües continentals, unitat agrícola i unitat urbana. 
 
@@ -2673,11 +2542,9 @@ _Gràfic 3.2.1. Hàbitats forestals de Biure_
 
 _Font: Elaboració pròpia a partir de dades del Departament de Medi Ambient i Habitatge_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 85
 
 <!-- pàgina 88 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### _Boscos de coníferes_ 
 
@@ -2727,7 +2594,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 89 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### _Boscos escleròfil·les_ 
 
@@ -2761,11 +2627,9 @@ _Cistus monspeliensis_ (estepa negra)
 
 _Cistus salviifolius_ (estepa borrera) 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 87
 
 <!-- pàgina 90 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Ulex parviflorus_ (gatosa) 
 
@@ -2801,11 +2665,9 @@ A Biure, entremig de pinedes o fins i tot formant part d’elles com a sotabosc,
 
 A Biure també hi ha brolles de matollars (estepars i brolles) silicícoles de terra baixa. Es troben en sòls secs i prims, sobre substrats clarament àcids. Es tracta d’un tipus de brolles de composició florística variable, però sempre dominades per l’estepa negra, tot i que poden abundar-hi altres espècies arbustives, com són l’estepa borrera i el tomaní. Aquestes tres mates són de fulla blana, deformable sense sofrir lesions mecàniques quan es deshidraten. Sovint hi ha un estrat arbori clar, format per pins, alzines o sureres. Els arbustos no ultrapassen gaire el metre d’alçada i generalment no formen poblaments densos. Això permet el desenvolupament d’un estrat herbaci força divers, format de manera molt constant pel llistó i l’albellatge i on, a la primavera, poden aparèixer algunes espècies anuals. El mes de maig, quan les flors blanques de l’estepa negra estan en flor, l’hàbitat presenta un aspecte realment vistós. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 88
 
 <!-- pàgina 91 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - Garriga 
 
@@ -2829,11 +2691,9 @@ A Biure hi ha 437,28 ha d’hàbitats de prats, el que representa un 36,45% dels
 
 Aquests llistonars calcícoles amb teròfits estan catalogats com a hàbitat d’interès comunitari (annex I de la directiva 97/62/UE), codificat com a hàbitat “6220  Prats mediterranis rics en anuals, basòfils ( _Thero-Brachypodietalia_ )”. És un hàbitat prioritari, és a dir, amenaçat de desaparició. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 89
 
 <!-- pàgina 92 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### _Vegetació de ribera_ 
 
@@ -2848,11 +2708,9 @@ Resultat de la intensa relació bosc-home, actualment no es pot saber fins a on 
 
 _Vegetació de ribera escassa a la riera del Ricardell_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 90
 
 <!-- pàgina 93 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 La vegetació de ribera creix i es desenvolupa de forma relativament independent a les condicions ecològiques de la zona. El clima és similar al de la resta de territori, tot i això les plantes no pateixen cap estrès hídric important i gaudeixen d’un ambient fresc, fet que propicia que aquests boscos riparis, siguin boscos caducifolis, amb espècies vegetals pròpies de climes submediterranis o medioeuropeus. Apareix com una formació arbòria frondosa, que ressegueix els rius i rierols al llarg del seu curs, per aquesta raó és anomenat bosc o vegetació en galeria. Les diferents espècies arbòries es distribueixen al llarg de la ribera en base a l’afectació hídrica, l’altitud i el tipus de sòl. A Biure trobem l’hàbitat de les vernedes i pollancredes. 
 
@@ -2869,11 +2727,9 @@ Està catalogat com a hàbitat d’interès comunitari (annex I de la directiva 
 
 Els cursos d’aigua corresponents al Llobregat i rieres de Ricardell i Merdançà tenen trams on l’aigua hi és present durant tot l’any, tot generant unes condicions particulars i diferencials de l’ambient que els envolta; són indrets sempre o gairebé sempre negats, on es troben 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 91
 
 <!-- pàgina 94 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 comunitats exclusivament de caràcter herbaci, ja que a Catalunya no existeixen comunitats forestals que tolerin la inundació permanent. Són comunitats amb una dependència directa de l’aigua, però capaces d’afrontar períodes d’eixutesa estival. 
 
@@ -2896,11 +2752,9 @@ Els creixenars són herbassars relativament freqüents als rius i rierols de ter
 
 El nombre d’espècies és molt baix, clarament dominat per els créixens bords ( _Apium nodiflorum_ ) que donen nom a la comunitat, i amb la presència d’altres espècies com els créixens verds ( _Nasturtium officinale_ ), espècie comestible utilitzada en algunes amanides. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 92
 
 <!-- pàgina 95 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 
 _Creixenar en aigües encalmades_ 
@@ -2916,11 +2770,9 @@ La distribució espacial de les dos espècies més importants està força marca
 
 _Canyissar en aigües encalmades_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 93
 
 <!-- pàgina 96 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **<u>Unitat Agrícola</u>** 
 
@@ -2944,11 +2796,9 @@ Dins de la unitat agrícola es pot destacar la vegetació dels regalls i marges 
 
 Els camps d’oliveres i les vinyes són els conreus arboris de secà majoritaris que es conreen al municipi. Biure com a poble de l’Alt Empordà, està dins de la zona de Denominació d’origen Protegida Oli de l’Empordà, denominació concedida pel Departament d’Agricultura, Alimentació i Acció Rural (“RESOLUCIÓ AAR/1340/2007”) a l’abril del 2007 i al mateix temps està inclòs dins de la regió vitícola amb denominació d’origen Empordà. La majoria dels camps d’oliveres més vells són oliveres de varietats autòctones empordaneses, com ara Argudell, Picual, Corivell o Verdal, en canvi les plantacions més joves estan dominades per varietats com l’arbequina. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 94
 
 <!-- pàgina 97 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 
 _Camp d’oliveres joves a Biure_ 
@@ -2963,11 +2813,9 @@ Les hortes tenen una importància com a patrimoni ecològic, amb una extensió r
 
 La irrigació continuada i l’abundant enriquiment de la terra amb adobs del que són objecte els horts i conreus de regadiu, són factors que determinen l’establiment d’espècies majoritàriament d’origen euro-siberià, que conformen densos herbeis entre els arbres o enmig dels vegetals conreats. La comunitat que engloba tot aquest seguit de plantes, és la comunitat de cerreig i panissoles, constituïda per panissoles ( _Echinochloa sp_ ) i cerreigs ( _Setaria sp_ ), que donen nom a la comunitat, i altres espècies acompanyants com la verdolaga ( _Portulaca oleracea_ ), la verònica ( _Veronica persica_ ) o els blets blancs ( _Chenopodium album_ ). 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 95
 
 <!-- pàgina 98 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### _Sembrats de secà_ 
 
@@ -2990,11 +2838,9 @@ Com ja s’ha comentat amb anterioritat, el 19,74% de la superfície municipal �
 
 Comunitat estretament vinculada a l’espai agrari, dominada per la canya ( _Arundo donax_ ), espècie que tot i resultar tan familiar i abundant, el seu origen és asiàtic, es va  començar a conrear a la regió mediterrània per la seva utilitat agrícola, en la confecció de coves i cistells o per a la utilització com a aspre de tomateres i mongeteres. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 96
 
 <!-- pàgina 99 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - Herbassars i tanques  arbrades 
 
@@ -3022,11 +2868,9 @@ En el cas dels mamífers, és important la presència de la llúdriga en el tram
 
 Els invertebrats són el grup faunístic amb un nombre més important d’individus, però al mateix temps, és el grup menys estudiat i amb menys informació tant a nivell del municipi de Biure, com a nivell empordanès. Trobem gran nombre de cargols, escarabats, formigues, etc. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 97
 
 <!-- pàgina 100 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Una problemàtica important en el municipi és la introducció d’espècies exòtiques. Per exemple el cranc roig americà ( _Procambarus carkii_ ) és una espècie portadora de la malaltia de l’afanomicosi que ha tingut una forta incidència en l’espècie de cranc de riu autòcton ( _Autropotamobius pallipes_ ), fins al punt que actualment es considera extingida al municipi. Una situació semblant pateix la tortuga de rierol ( _Mauremys leprosa_ ), la població de la qual es veu afectada per la presència d’espècies exòtiques com la tortuga de Florida ( _(Trachemys scripta elegans_ ), la qual és més gran i agressiva. També el visó americà ( _Mustela vison_ ) competeix amb espècies autòctones com el turó (espècie amenaçada) i la llúdriga. 
 
@@ -3072,7 +2916,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 101 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |Colltort|_Jynx torquilla_|C|II|NA||II|
 |---|---|---|---|---|---|---|
@@ -3125,7 +2968,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 102 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |Guineu|_Vulpes vulpes_|||NA|||
 |---|---|---|---|---|---|---|
@@ -3164,13 +3006,11 @@ La unitat agrícola és una unitat paisatgística constituïda per una gran quan
 
 La transformació que ha patit l’agricultura en els darrers anys ha comportat la desaparició de la petita agricultura, motiu pel qual s’ha arribat a la actual homogeneïtzació del paisatge, que ha anat acompanyada d’una pèrdua de biodiversitat important. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 100 
 
 100
 
 <!-- pàgina 103 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### La fauna associada en aquest ambients antropitzats, és la següent: 
 
@@ -3222,7 +3062,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 104 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |Colom roquer|_Columba livia_|||||III|
 |---|---|---|---|---|---|---|
@@ -3277,7 +3116,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 105 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |Tord|_Turdusphilomelos_||||||III|
 |---|---|---|---|---|---|---|---|
@@ -3314,13 +3152,11 @@ ________________________________________________________________________________
 
 _Font: Elaboració pròpia a partir de dades de Atles dels ocells nidificants de Catalunya 1999-2002, Departament de Medi Ambient i Habitatge, Servidor Informació Ornitològica de Catalunya (SIOC), Institució Catalana d’Història Natural, Banc de dades de biodiversitat de Catalunya, Llei 22/2003 (4/07/2003), Reial Decret 439/1990 (30/03/1990), Directiva Hàbitat (Directiva 97/62/CE (27/10/1997), Directiva aus, 79/409/CEE (02/04/1979) i Conveni de Berna (07/06/1988)._ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 103 
 
 103
 
 <!-- pàgina 106 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **3.2.2.- Estat de conservació i gestió dels espais naturals i rurals.** 
 
@@ -3365,20 +3201,17 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 107 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 21.Hàbitats d’Interès Comunitari a Biure_ 
 
 
 _Font: elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 105 
 
 105
 
 <!-- pàgina 108 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **<u>Xarxa Natura 2000</u>** 
 
@@ -3396,20 +3229,17 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 109 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 22. Espais naturals protegits a Biure_ 
 
 
 _Font: Elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 107 
 
 107
 
 <!-- pàgina 110 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **<u>Catàleg d’espai d’interès natural i paisatgístic de les comarques gironines.</u>** 
 
@@ -3443,7 +3273,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 111 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Distribuïdes pel terme municipal de Biure hi ha dues àrees privades de caça gestionades per entitats privades, una d’aquestes comparteix territori amb municipis del voltant en canvi l’altra és exclusiva de Biure. 
 
@@ -3473,13 +3302,11 @@ Es considera espai fluvial a la zona ocupada per la llera del riu i a tots els t
 
 Una de les figures legals més importants que fa referència a aquests espais fluvials és la Directiva Marc de l’Aigua (Directiva 2000/60/CE), del 23 d’octubre de 2000, que s’estableix com a marc d’actuació comunitari en l’àmbit de la política d’aigües de la Unió Europea i que l‘Agència Catalana de l’Aigua està assumint, seguint un calendari, des de fa uns anys. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 109 
 
 109
 
 <!-- pàgina 112 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Encara més recent és l’aparició dels Plans d’Espais Fluvials, una important eina de planificació i gestió dels rius de les conques internes de Catalunya i les intercomunitàries, que la pròpia ACA s’està encarregant de desenvolupar compromesa al màxim amb el marc comunitari d’actuació en l’àmbit de la política d’aigües que estableix la Directiva Marc de l’Aigua. D’aquesta manera, els PEF coincideixen plenament amb les línies bàsiques de la “Proposta de Directiva d’Avaluació i Gestió de les Inundacions” de la Unió Europea presentada el 15 de juny de 2006. 
 
@@ -3513,13 +3340,11 @@ Altres punts d’aigua són les possibles fonts o surgències d’aigua. Una fon
 
 - Font de l’Hostal Nou – com el seu nom indica es troba al costat de l’Hostal Nou, i a diferència de les altres dues desemboca directament al Llobregat 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 110 
 
 110
 
 <!-- pàgina 113 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 
 _Font de Biure_ 
@@ -3552,7 +3377,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 114 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - Els connectors fluvials corresponen a rius, el flux de connectivitat és lineal. 
 
@@ -3578,13 +3402,11 @@ Els principals elements fragmentadors del paisatge són:
 
 Els principals efectes negatius de les carreteres i vies de tren són l’efecte barrera, la pèrdua d’hàbitats, el destorb per la fauna i la contaminació acústica. En el cas del terme municipal de Biure, les grans infraestructures que passen pel municipi són l’autopista A-7, la N-II i en un futur no molt llunyà el TGV. Cal tenir en compte a més que aquestes tres grans infraestructures transcorren de forma paral·lela en un espai relativament petit. Les carreteres locals GIV-5044, GIV-5043, GI-502 i GI-504, no generen una fragmentació destacable. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 112 
 
 112
 
 <!-- pàgina 115 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 
 _Vista d’un pont del TGV que passa pel municipi de Biure_ 
@@ -3615,7 +3437,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 116 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 paisatgístic que generen, o la modificació de l’estructura i la morfologia del relleu afectat, així com un augment dels processos erosius. Factors com la situació de l’explotació, ja sigui subterrània i/o a cel obert, la distribució geològica del material extret, la durada de l’activitat, l’àrea d’afecció, i els usos i les cobertes del sòl anteriors a l’explotació, són fonamentals a l’hora de determinar el grau d’impacte ambiental de l’activitat extractora. 
 
@@ -3637,7 +3458,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 117 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **B.-Diagnosi estratègica** 
 
@@ -3685,7 +3505,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 118 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ||Indrets<br>caràcter<br>tolerin l<br>vegetals<br>a)|sempre o gairebé sempre negats amb comunitats exclusivament de<br>herbaci, ja que al nostre país no existeixen comunitats forestals que<br>a inundació permanent. Hi ha representades les següents comunitats<br>:<br>Llenties d’aigua: plantes que suren a l’aigua, que creixen en aigües<br>encalmades i que poden sobreviure durant petits períodes d’eixutesa.|
 |---|---|---|
@@ -3702,7 +3521,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 119 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Els hàbitats més representatius de Biure són els hàbitats forestals, ocupen gairebé el 74% del municipi, són l’ambient idoni per espècies típiques dels boscos mediterranis. 
 
@@ -3733,13 +3551,11 @@ A Biure hi ha els següents hàbitats d’interès comunitari, la majoria dels <
 |Aigües corrents(rius i torrents)|noprioritari|8,86|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 117 
 
 117
 
 <!-- pàgina 120 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - 2) <u>Xarxa Natura 2000: creada per la Directiva Hàbitats (Directiva</u> 92/43/CEE) com a xarxa ecològica europea de zones especials de conservació. Es compon de dos tipus d’espais, les Zones Especials de Conservació (ZEC), que han estat prèviament catalogats com a “llocs d’interès comunitari”(LIC), i les Zones d’Especial Protecció per a les Aus (ZEPA). 
 
@@ -3772,7 +3588,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 121 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Definicions: 
 
@@ -3810,7 +3625,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 122 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 La combinació de les diferents formes de conreus existents a Biure, com les oliveres i les vinyes, juntament amb l’extensa superfície forestal del terme municipal i els diferents petits emplaçaments urbans com masies disperses, Paisatge i elements configuren tots plegats un paisatge de gran valor per sí sol. A més, l’existència paisatgístics de determinats indrets com el castell de Biure, la Fonteta, o l’entorn fluvial que singulars constitueixen el seguit de rieres i recs que passen pel municipi de Biure, contribueixen a augmentar la qualitat i singularitat del paisatge. 
 
@@ -3833,13 +3647,11 @@ Com ja s’ha comentat les àrees urbanitzades tenen un clar efecte negatiu per 
 |impactes significatius<br>associats al sòl no<br>urbà|Com a conseqüència de tots els possibles impactes generats per les activitats<br>extractives, des d’un punt de vista legal, dites activitats s’han de cloure amb la<br>restauració de l’espai afectat. Una vegada conclouen els treballs d’extracció de<br>graves, solen quedar uns grans forats que s’han d’omplir i restaurar de la<br>manera ambientalment més correcta, evitant convertir-se en un abocador de<br>residus.|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 120 
 
 120
 
 <!-- pàgina 123 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **b) Diagnosi municipal** 
 
@@ -3891,7 +3703,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 124 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 cendrós, el torlit, la ratapinyada de ferradura mediterrània, la ratapinyada de ferradura petita i el teixó, espècies catalogades com a “vulnerables” segons l’ICHN (Institució Catalana d’Història Natural), i el turó catalogat com a espècie “en perill”. 
 
@@ -3921,13 +3732,11 @@ Com a conseqüència de tots els possibles impactes generats per les activitats 
 
 A partir de la sessió participativa de la Pre-diagnosis, s’ha detectat que aquesta activitat extractiva fa temps que està aturada, per bé que legalment encara consta com activa. Des de l’ajuntament es té la voluntat de donar per tancada legalment l’activitat i restaurar la zona. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 122 
 
 122
 
 <!-- pàgina 125 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **c) Diagnosi estratègica. Detecció de punts forts i punts febles** 
 
@@ -3948,7 +3757,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 126 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **3.3.- Riscos ambientals** 
 
@@ -3972,13 +3780,11 @@ Existeixen diversos tipus de riscos i diferents formes de classificar-los, una d
 
 - Riscos antròpics: són aquells relacionats amb l’activitat i l’existència pròpia de l’home i que inclouen tots aquells sinistres i accidents fortuïts o provocats, no inclosos concretament en els dos apartats anteriors. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 124 
 
 124
 
 <!-- pàgina 127 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Des del punt de vista legal, destacar la Llei 4/1997 de 20 de maig, de Protecció Civil de Catalunya, que regula els instruments de planificació de la protecció civil amb la finalitat de cobrir les diverses situacions de risc que presenta la realitat i d’oferir un marc territorial i orgànic adequat per afrontar-les. 
 
@@ -4000,13 +3806,11 @@ L’aigua és un element omnipresent a la plana de l’Empordà, amb molts benef
 
 Resultat de tot plegat, han estat el succés molt habitual d’episodis d’inundacions en aquesta àmplia plana al·luvial constituïda per les conques dels rius Muga i Fluvià. Entre els episodis d’inundació més recordats destaquen: els de febrer del 1982; les inundacions de setembre dels anys 1913 (“l’aiguat de Sant Miquel”), 1970 i 1992; les inundacions d’octubre dels anys 1940 (“l’aiguat de Sant Lluc”), 1962, 1965, 1986, 1987, 1994, 1997 i 2005; i les de novembre del 1989, 1993 i 1999. Majoritàriament, com es pot observar, es dóna una coincidència temporal d’episodis durant els mesos de tardor (principalment al mes d’octubre), època en 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 125 
 
 125
 
 <!-- pàgina 128 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 què a la Mediterrània el risc de precipitacions torrencials és més elevat. De fet, la disposició del relleu té un paper decisiu a l’hora d’explicar el caràcter torrencial de les precipitacions que afecten especialment les capçaleres dels rius, en situacions sinòptiques d’advecció de l’est: les llevantades. En aquest sentit, el conjunt orogràfic format per l’Alta Garrotxa i el massís de les Salines actua de barrera per als vents humits de llevant, que després de travessar la plana ascendeixen bruscament obligats per aquest conjunt muntanyós de més de 1.000 metres. Aquest fenomen explica perquè l’Alt Empordà és una de les comarques del litoral català més afectades per les llevantades. Aquestes precipitacions tenen una relació directa amb les crescudes que experimenten els rius i rieres de tota la comarca i expliquen els valors tan elevats de cabals màxims instantanis que molts d’aquests cursos han assolit al llarg de la seva història. 
 
@@ -4025,20 +3829,17 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 129 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 25. Mapa de zonificació de l’espai fluvial a Biure_ 
 
 
 _Font: elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 127 
 
 127
 
 <!-- pàgina 130 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 El traçat del riu Llobregat d’Empordà passa pel sector oriental del municipi creuant-lo de nord a sud, per una vall que es troba emmarcada per la serra de Mont-roig al oest i la Serra de la Llosta a llevant. El fet de drenar les aigües del vessant meridional de l’Albera, juntament amb una part de les Salines més orientals, li permet recollir un cabal semblant al de la Muga, amb l’agreujant que no hi ha un control del nivell d’aquestes aigües. Això fa que estableixi una àrea inundable més important que qualsevol altre curs fluvial del municipi i afectant principalment a terrenys agrícoles, de manera que més que un perjudici, aquestes inundacions han estat vistes com un benefici per aquestes terres. Aquest riu és força estable durant la major part de l’any, excepte en moments de pluges torrencials quan el seu cabal augmenta considerablement en poc espai de temps. Aquest fet, agreujat per la pèrdua de cobertura vegetal que experimenta al llarg de la seva conca, així com l’increment de les aportacions sòlides i la major taxa d’erosionabilitat, provoca que el risc d’inundació s’agreugi en molts punts. A pesar de tot això, el fet que vagi tan encaixat propicia que la franja de la seva àrea inundable sigui força reduïda. 
 
@@ -4052,20 +3853,17 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 131 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 26. Mapa d’àrees inundables de Biure per diferents períodes de retorn_ 
 
 
 _Font: elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 129 
 
 129
 
 <!-- pàgina 132 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Les diferents àrees inundades segons els diferents períodes de retorn, tot i estendre’s únicament per l’entorn més immediat dels dos cursos dels rius Llobregat d’Empordà i Ricardell, són una mostra de poca afectació que han tingut entre els anys 1960-2005 que podem observar en el següent mapa. 
 
@@ -4088,13 +3886,11 @@ L’estudi de les zones inundables de Catalunya que l’Agència Catalana de l�
 
 L a determinació d’aquest nivell de risc obliga al propi municipi a redactar un Pla d’Actuació Municipal (PAM), que no és més que el pla d’emergències a desenvolupar en l’àmbit municipal basant-se en les directrius del Pla INUNCAT al qual s’integra. En canvi, els municipis amb un nivell moderat no estan obligats a redactar-lo encara que són recomanables. Diferent és la situació dels municipis amb un nivell de risc baix que no tenen necessitat de redactar-lo. Tots aquells municipis que estiguin obligats o tinguin la recomanació d’elaborar el PAM i el desenvolupin cal que tinguin en compte que unes de les funcions principals d’aquest pla d’emergències d’àmbit local són la catalogació dels elements de risc existents i la zonificació del territori. Aquest pla pot donar-se a manera d’alerta o d’emergència en funció de la perillositat de l’episodi, cal actualitzar-lo anualment i revisar-lo cada quatre anys. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 130 
 
 130
 
 <!-- pàgina 133 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Taula 3.3.1. Obligatorietat de redactar un PAM_ 
 
@@ -4115,13 +3911,11 @@ _Mapa 28. Nombre de punts crítics de risc d’inundació a Biure_
 
 _Font: elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 131 
 
 131
 
 <!-- pàgina 134 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 29. Grau de perillositat dels punts crítics de risc d’inundació_ 
 
@@ -4145,13 +3939,11 @@ El municipi de Biure, tot i tenir un nivell de risc d’inundació moderat, amb 
 
 Catalunya, i la Mediterrània Occidental, es troba ubicada en una zona de col·lisió entre les plaques tectòniques d’Europa i Àfrica. La taxa de convergència d’ambdues plaques és moderada i els terratrèmols resultants d’aquest moviment es produeixen amb poca freqüència i solen ser d’una intensitat moderada. A pesar d’això, a Catalunya han tingut lloc alguns terratrèmols greus, els pitjors, daten dels segles XIV i XV. El més important en la història de 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 132 
 
 132
 
 <!-- pàgina 135 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Catalunya es va viure, però, el 22 de febrer del 1428 amb l’epicentre situat prop de Camprodon. El moviment va assolir una intensitat (MSK) percebuda de IX i una magnitud de 6.5 en l’escala de Richter, ocasionant danys per tot Catalunya i també a França. Entre altres terratrèmols més recents cal destacar un de 1783 amb epicentre a Prats de Molló, estimat amb una magnitud de 5-6 en l’escala de Richter. Al llarg d’aquest segle, també hi hagut sismes importants a Catalunya, els més significatius van ser els enregistrats el dia 19 de novembre de 1927 a la Vall d’Aran (intensitat VIII, MSK), i el del dia 12 de març de 1927 a la zona de Sant Celoni (intensitat màxima de VIII, MSK). 
 
@@ -4172,7 +3964,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 136 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Taula 3.3.3. Correspondència aproximada entre la magnitud (Richter) d’un sisme i la intensitat_ _<u>(MSK) percebuda a l’àrea epicentral</u>_ 
 
@@ -4210,7 +4001,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 137 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 31. Sismicitat de Biure._ 
 
@@ -4234,7 +4024,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 138 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 danys moderats en les estructures. Aquest mapa té en compte la tipologia de sòls del municipi, tenint en compte la velocitat que tenen les ones S en travessar-los. 
 
@@ -4262,13 +4051,11 @@ El mapa de vulnerabilitat sísmica dels edificis indica el grau de dany dels edi
 
 Pel que fa a la incidència del risc sísmic en l’activitat constructiva cal tenir present que en el terme de Biure el valor de l’acceleració sísmica bàsica respecte la gravetat es calcula en 0.09 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 136 
 
 136
 
 <!-- pàgina 139 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 g, valor alt en relació al conjunt de Catalunya, per la qual cosa els edificis de nova construcció han d’acomplir la Normativa sísmica que es recull en la Normativa NCSR-02. 
 
@@ -4287,13 +4074,11 @@ Els riscos resultat de processos geològics naturals presents a la comarca de l�
 
 L’altre risc geològic destacable al conjunt de la comarca de l’Alt Empordà és l’associat a l’inestabilitat de vessants o esllavissaments de masses de terra o rocam com a conseqüència de la presència de fractures i l’acció directa o indirecta de l’aigua. D’aquesta manera, resulten especialment sensibles els vessants de muntanya amb materials poc consolidats, cons de dejecció o terrasses i al·luvials. El relleu de Biure que compte amb importants pendents ben escarpats propicia que aquest tipus de risc geològic sigui present. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 137 
 
 137
 
 <!-- pàgina 140 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **3.3.2.- Riscos ambientals relacionats amb activitats antròpiques** 
 
@@ -4308,13 +4093,11 @@ _Mapa 35. Risc d’incendis forestals a Biure_
 
 _Font: Elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 138 
 
 138
 
 <!-- pàgina 141 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 El municipi de Biure es troba classificat pel Servei de Prevenció d’incendis com a municipi d’alt risc d’incendi (Decret 64/1995, de 7 de març, pel qual s’estableixen mesures de prevenció d’incendis forestals). En el mapa anterior del Pla de Protecció Civil d’Emergències per incendis forestals a Catalunya (INFOCAT), la major part de la superfície del municipi de Biure es considera zona de risc alt o molt alt d’incendi forestal. Això és degut a que la presència del bosc dens (especialment escleròfil·les) al municipi és força elevada amb una superfície que pràcticament és una quarta part de la superfície total municipal, és a dir, 248,2 ha. Encara més rellevant és la presència de matollars al terme municipal amb una superfície de 370,4 ha, xifra que representa més del 37% del total de la superfície municipal. Molt diferent és la situació a la part nord-est del municipi, tocant al municipi veí de Capmany, on hi passen la carretera N-II i l’autopista A-7. Al voltant d’aquestes infraestructures viàries el risc d’incendi és baix, per la presència de les mateixes i també pel domini d’usos de conreu herbaci de secà al seu voltant. A l’oest del municipi de Biure també hi ha una petita zona de baix risc d’incendi amb conreus de secà. 
 
@@ -4338,7 +4121,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 142 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 36. Models d’inflamabilitat a Biure_ 
 
@@ -4350,13 +4132,11 @@ _Mapa 37. Models de combustible a Biure_
 
 _Font: Elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 140 
 
 140
 
 <!-- pàgina 143 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 El mapa de models de combustibles classifica les zones arbrades en funció de la seva combustibilitat, quedant excloses les zones no arbrades. El model de combustible més abundant en el municipi de Biure és el model tipus 6, referit al matollar dens i verd que pot arribar a alçades d’un metre o més, amb la presència d’espècies força inflamables i amb possibles restes de tallades. La quantitat de combustible per aquest model es troba entre 10 i 15 Mg/ha. El foc es propaga pel matollar amb vents moderats i en cas de vent fort, pot baixar a terra. 
 
@@ -4390,13 +4170,11 @@ _Taula 3.3.6. Agrupacions_ _<u>de Defensa Forestal de Biure</u>_
 
 _Font: Departament de Medi Ambient i Habitatge_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 141 
 
 141
 
 <!-- pàgina 144 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### _3.3.2.2.- Contaminació de sòls i d’aigües superficials i subterrànies_ 
 
@@ -4424,13 +4202,11 @@ La presència de les explotacions no són excessivament significatives pel munic
 
 Altres tipologies de risc de contaminació dels sòls i de les aigües subterrànies a Biure són: 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 142 
 
 142
 
 <!-- pàgina 145 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 #### _Taula_ _<u>3.3.8. Altres tipus de contaminació</u>_ 
 
@@ -4463,7 +4239,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 146 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 #### _Mapa 38. Residus industrials declarats_ 
 
@@ -4494,13 +4269,11 @@ Segons el TRANSCAT els tipus d’accidents es classifiquen en diferents categori
 
 - Categoria 1: Accidents en els quals el contingut ha quedat afectat o pot quedar-hi, però no hi ha afectació greu a la població ni itinerant ni fixa, ni al medi ambient. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 144 
 
 144
 
 <!-- pàgina 147 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - Categoria 2: Accidents que malgrat són o poden ser importants, només poden afectar les persones, els béns i el medi ambient de l’entorn immediat. 
 
@@ -4526,7 +4299,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 148 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **B.- Diagnosi estratègica** 
 
@@ -4553,13 +4325,11 @@ Risc d’inundacions
 
 - d’inundació. Dos són al Llobregat d’Empordà: el primer, al pont de Capmany a la N-II, cruïlla amb la GI-502 de Darnius, i el segons per inundació de la N-II al tram de l’Hostal Nou a la gasolinera BP. En tots dos punts, el risc assoleix la categoria B que estableix en tancament d’aquests punts prèvia inspecció per avinguda. Un altre punt crític existent al municipi té lloc a la conca del Ricardell, concretament, a la carretera GIV-5044 al pas pel cas urbà de Biure, on hi ha risc d’inundació i on s’estableix la necessitat de tancament prèvia inspecció per avinguda. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 146 
 
 146
 
 <!-- pàgina 149 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - Biure es troba classificat pel Servei de Prevenció d’incendis com a municipi 
 
@@ -4616,7 +4386,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 150 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Pla de Protecció Civil Municipal 
 
@@ -4650,13 +4419,11 @@ Entre el riu Llobregat i el Ricardell hi ha un total de tres punts negres per ri
 
 L’Alt Empordà no és una comarca amb un caràcter sísmic important, si bé és cert que la seva proximitat amb zones que sí ho són li dona un cert risc a patir-ne un de magnituds considerables. Tal és així, que encara que la probabilitat que hi tingui lloc un de magnituds importants és molt petita, existeix, de manera que el municipi està obligat a elaborar un PAM contra aquest tipus de risc. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 148 
 
 148
 
 <!-- pàgina 151 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 #### 7. Reduït impacte de les activitats ramaderes sobre la contaminació del sòl i l’aigua 
 
@@ -4683,13 +4450,11 @@ A l’any 2006 el municipi de Biure va respondre a les necessitats d’elaborar 
 ||▼Diversos punts negres d’inundació associats a<br>vies de comunicació.|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 149 
 
 149
 
 <!-- pàgina 152 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **3.4.- Mobilitat** 
 
@@ -4718,13 +4483,11 @@ _Mapa 39. Tipologies d’infraestructures viàries existents als voltants de Biu
 
 _Font: Mapa topogràfic 1:250000 de l’ICC_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 150 
 
 150
 
 <!-- pàgina 153 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Els objectius del Pla d’infraestructures de transport de Catalunya (PITC) plantegen: 
 
@@ -4768,13 +4531,11 @@ L’accessibilitat a la resta del territori es recolza en una xarxa de carretere
 
 - Cabanes - Peralada. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 151 
 
 151
 
 <!-- pàgina 154 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 L’esquema ferroviari s’articula entorn al pas de les línies convencional i d’altes prestacions, totes dues creuant de sud a nord la comarca de l’Alt Empordà. Per tal de garantir la intermodalitat entre les dues xarxes ferroviàries es preveu l’execució d’una variant del ferrocarril convencional a Figueres que connecti per l’oest amb l’estació dels ferrocarrils d’altes prestacions i que continuï, vorejant el municipi pel nord, a prop del municipi de Cabanes, fins recuperar el traçat actual. 
 
@@ -4797,13 +4558,11 @@ _Font: Elaboració  pròpia_
 
 L’IMD (Intensitat Mitjana Diària) indica la quantitat de vehicles que transiten diàriament per un vial determinat. La Direcció General de Carreteres disposa d’aquestes dades en 32 trams de carretera de la comarca de l’Alt Empordà (dades del 2001). Com s’observa en la taula següent hi ha un tram específic per al municipi de Biure que correspon a la carretera Gi-503 direcció Darnius. De totes maneres aquest tram de carretera  es situa fora del nucli urbà de Biure. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 152 
 
 152
 
 <!-- pàgina 155 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Taula 3.4.1. Intensitat Mitjana Diària (IMD)_ _<u>de vehicles que circulen a l’Alt Empordà</u>_ 
 
@@ -4851,13 +4610,11 @@ Les intensitats de tràfic de les carreteres secundàries que accedeixen al muni
 
 La magnitud de la programació de les infraestructures de caire estatal, com són la línia ferroviària d’altes prestacions i els desdoblaments de l’autopista AP-7 i les nacionals N-II i N- 260, posen de manifest la necessitat de plantejar un esquema de mobilitat que consideri les 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 153 
 
 153
 
 <!-- pàgina 156 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 diferents escales de planejament, estatal, autonòmica i local, i la racionalització de les diferents xarxes de mobilitat independentment de la seva titularitat, a fi de garantir el funcionament del sistema urbà amb un grau elevat de cohesió. 
 
@@ -4893,7 +4650,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 157 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Aquestes xifres ens indiquen que Biure manifesta una expulsió de persones per treballar fora del municipi i que són majoritàries a les persones que es queden a treballar al municipi i d’altres que venen de fora per treballar-hi. 
 
@@ -4939,13 +4695,11 @@ _Taula 3.4.3. Localització de l’ocupació per branques_ _<u>d’activitat. Po
 
 _Font: IDESCAT_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 155 
 
 155
 
 <!-- pàgina 158 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Les dades de la taula anterior ens indiquen que les persones que resideixen i treballen a Biure ho fan en un 24,1% en el sector de la construcció, seguit d’un 20,7% que es dediquen a treballar en les indústries manufactureres. 
 
@@ -4957,26 +4711,22 @@ Per analitzar la mobilitat laboral en relació a Biure s’han definit uns àmbi
 
 L’anàlisi dels desplaçaments de les persones ocupades de Biure i dels orígens de les persones ocupades de fora de Biure però que hi van a treballar permet concretar la dinàmica d’interrelació del municipi amb el seu entorn. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 156 
 
 156
 
 <!-- pàgina 159 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 41. Desplaçaments de la població ocupada de Biure a altres municipis_ 
 
 
 _Font: elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 157 
 
 157
 
 <!-- pàgina 160 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 L’any 2001, dels 115 desplaçaments generats per motius laborals al municipi de Biure un total de 29 residents a Biure (prop del 26%) es desplacen dins del mateix terme municipal. En canvi es produeixen 79 desplaçaments (69%) cap a fora del terme municipal. D’aquests es desplacen 34 persones per a treballar a Figueres, sent aquest municipi el principal receptor de població ocupada de Biure. La influència i atracció de Figueres ha anat augmentant amb el pas dels anys. El municipi de La Jonquera es converteix en el segon que rep més població de Biure per treballar (12 persones) i aquest fet s’ha anat mantenint des de 1996, doncs al 1991 Pont de Molins era el segon municipi escollit per els biurencs per anar a treballar. 
 
@@ -5021,20 +4771,17 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 161 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 42. Desplaçaments de població ocupada des d’altres municipis a Biure_ 
 
 
 _Font: Elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 159 
 
 159
 
 <!-- pàgina 162 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Al llarg dels anys el municipi principal emissor de població ocupada cap a Biure ha anat variant, però es manté des de l’any 1996 amb Pont de Molins. 
 
@@ -5066,20 +4813,17 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 163 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 43. Desplaçaments d’estudiants de Biure a altres municipis (sortides)_ 
 
 
 _Font: Elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 161 
 
 161
 
 <!-- pàgina 164 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Al municipi de Biure hi ha construït el CEIP Manuel de Pedrolo, escola que forma part de la Zona Rural Escolar (ZER) les Salines que va ser creada l’any 1995 i que està constituïda per les escoles d’altres municipis com Agullana, Boadella d’Empordà, Maçanet de Cabrenys, la Vajol i Biure d’Empordà. 
 
@@ -5128,13 +4872,11 @@ _Taula 3.4.7.  Índex de motorització del municipi de Biure_
 
 _Font: IDESCAT (1991-2006)_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 162 
 
 162
 
 <!-- pàgina 165 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Dins del conjunt de Catalunya, l’Alt Empordà presenta un elevat nombre de vehicles per cada 1.000 habitants (índex de motorització), essent la segona comarca del Principat amb un major nombre de vehicles per habitant), per darrera del Solsonès. Com s’observa en el gràfic següent el municipi de Biure es situa molt per sobre de la mitjana catalana i una mica per sobre de la comarca de l’Alt Empordà. 
 
@@ -5160,7 +4902,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 166 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 44. Mapa de camins que integren la xarxa viària del municipi de Biure_ 
 
@@ -5202,7 +4943,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 167 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Considerant el conjunt de la mobilitat obligada per motius de treball, es pot dir que només el 18% dels desplaçaments dins del propi municipi, concretament 6,es fa a peu, mentre el 63% (17) es fan en transport privat. La utilització del transport col·lectiu per realitzar desplaçaments dins del propi municipi és nul. L’alt percentatge de desplaçaments en transport privat s’explica, en part, perquè no hi ha xarxa de transports públics eficaç. 
 
@@ -5247,13 +4987,11 @@ _Taula 3.4.10. Horari línia Figueres-Maçanet 2008_
 |Maçanet Cabrenys|13:30|19:40|19:40|13:30|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 165 
 
 165
 
 <!-- pàgina 168 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Taula 3.4.11. Horari línia Maçanet-Figueres  2008_ 
 
@@ -5289,7 +5027,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 169 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 45. Infraestructures viàries que afecten el municipi de  Biure_ 
 
@@ -5318,7 +5055,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 170 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 oblidar un altre factor que té una incidència clara en l’emissió de soroll a les infraestructures viàries i és l’estil de conducció de cada conductor en el qual no es pot intervenir. 
 
@@ -5352,7 +5088,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 171 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - a. La sostenibilitat ecològica 
 
@@ -5372,7 +5107,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 172 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **B.- Diagnosi estratègica** 
 
@@ -5425,13 +5159,11 @@ Mobilitat per raons de treball
 |municipis|2|1|3|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 170 
 
 170
 
 <!-- pàgina 173 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 #### Mobilitat obligada per raons d’estudi dels biurencs estudiants de més de 16 anys 
 
@@ -5479,7 +5211,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 174 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 #### Modes de desplaçament en la mobilitat per motius laborals 
 
@@ -5520,13 +5251,11 @@ La trama urbana del nucli urbà de Biure es distribueix a través de carrers est
 
 La bicicleta no és un mitjà de transport gaire utilitzat, bàsicament per les pendents dels carrers presenta certes dificultats, però d’altra banda tampoc hi ha cap carril bici que reguli aquest trànsit. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 172 
 
 172
 
 <!-- pàgina 175 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 #### 2. Bona accessibilitat al municipi des de la N-II 
 
@@ -5563,13 +5292,11 @@ L’inexistència d’altres ofertes de transport com el públic fa que els biur
 ||▼ Trama urbana complicada per l’aparcament i<br>per el pas de vehicles i vianants|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 173 
 
 173
 
 <!-- pàgina 176 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **3.5.- Balanç de l’aigua** 
 
@@ -5611,7 +5338,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 177 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Al 2005, la xarxa d’abastament de Biure està formada per tres pous que es troben connectats, dels quals només el pou número 3, de l’any 1996, s’explota. Aquest té una fondària de 44 metres i es troba situat a una cota de 73 metres. Les aigües que s’extreuen d’aquest són impulsades al dipòsit de regulació, situat a una cota de 120 metres d’alçada i amb una capacitat de 80 m<sup>3</sup> . Des del dipòsit es realitza el subministrament en baixa a la població de Biure. L’altre pou que es troba molt a prop del Pou 3 és el Pou nou. Aquest està fora de servei per problemes de terbolesa de l’aigua degut a que està mal entubat. El tercer pou, l’anomenat Pou Vell, va ser construït l’any 1975, l’explota l’aqüífer del Ricardell amb els seus dos metres de profunditat i actualment està en reserva. De la mateixa manera, el Pou 3, de 44 metres de fondària, sembla ser que també explota les seves aigües d’aquest aqüífer al·luvial del Ricardell. 
 
@@ -5631,13 +5357,11 @@ La presència de l’aqüífer de la Muga mitjana a Biure es redueix únicament 
 
 El conjunt de la massa d’aigua subterrània del Fluviodeltaic del Fluvià-Muga, a la part alta, presenta unes concentracions de nitrats localitzades però significatives, resultat d’aplicacions 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 175 
 
 175
 
 <!-- pàgina 178 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 entre 170 i 210 kg N/ha i any en municipis com Biure. També s’ha detectat la presència de plaguicides i concentracions elevades de metalls fruit de la presència d’un bon nombre d’extraccions d’àrids com a la mateixa població de Biure i altres municipis veïns com Mollet de Peralada i Masarac. Segons la Directiva comunitària que regula la qualitat de les aigües destinades al consum humà els valors màxims admesos són 50 mg/l de nitrats i 0,5 mg/l de nitrits. A l'Estat espanyol la norma que transposa l'esmentada directiva (RD 140/2003) també estableix un valor paramètric de 50 mg/l de nitrats. En canvi, per als nitrits la concentració màxima a sortida de tractament (0,1 mg/l) mentre que manté els 0,5 mg/l en l’aigua de la xarxa de distribució. 
 
@@ -5655,13 +5379,11 @@ Biure<br><!-- End of picture text -->
 
 _Font: Ventura, M. (2004)._ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 176 
 
 176
 
 <!-- pàgina 179 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### � **Captacions** 
 
@@ -5707,7 +5429,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 180 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 una que destaca molt per sobre la resta, la corresponent al reg agrícola de Maria del Carmen Muntades que té, ella sola, el 90,3% del total de l’aigua màxima permesa per captar. 
 
@@ -5735,13 +5456,11 @@ _Taula 3.5.2. Inventari d’aprofitaments inscrits al Registre d’Aigües de l�
 
 _Font: Agència Catalana de l’Aigua._ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 178 
 
 178
 
 <!-- pàgina 181 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - 3) De fonts pròpies que no estan en el Registre d’Aigües de l’Agència Catalana de l’Aigua, possiblement no hi hagi un nombre important de pous degut a que el nombre de masies aïllades i repartides pel terme municipal és força baix. Tot i això, les dades de volum captat per aquests tipus de fonts és difícil de quantificar, fet que comporta que el volum final d’aigua provinent de fonts pròpies no sigui del tot real. 
 
@@ -5765,13 +5484,11 @@ En definitiva, tota aquesta xarxa de distribució de Biure funciona per gravetat
 
 Pel que fa a la presència de vàlvules, hi ha un total de 8, tot i que hi ha 2 que es troben en desús degut al seu mal estat de conservació. Pel que fa als hidrants, hi ha un total de 5, dels quals dos es troben connectats a una canonada de 60 mm, de manera que no es compleix la normativa d’incendis. No existeix cap vàlvula de purga no cap ventosa, de manera que la funció de ventosa la desenvolupa un hidrant, situat en l’extrem del poble, que s’obra manualment en el moment que es vol descarregar d’aire les canonades. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 179 
 
 179
 
 <!-- pàgina 182 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Figura 3.5.1. Esquema de funcionament actual de la xarxa de distribució de Biure_ 
 
@@ -5790,13 +5507,11 @@ Una part de l’aigua que s’introdueix a la xarxa es perd abans d’arribar al
 
 Tenir un coneixement exhaustiu i detallat de les pèrdues o fuites produïdes en la xarxa de subministrament d’un municipi, pot arribar a ser un procés difícil, inclús pels mateixos gestors 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 180 
 
 180
 
 <!-- pàgina 183 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 del municipi que difícilment poden arribar a conèixer amb exactitud quanta aigua es perd a la xarxa del municipi. Les majors dificultats estan relacionades amb les pèrdues en baixa, on el nombre de sortides a controlar és molt gran i les magnituds també. En canvi, les pèrdues en alta solen menys significatives i més fàcils de calcular. Sigui el cas que sigui, les pèrdues que pot haver-hi poden ser de varis tipus: fuites per manca d’estanqueïtat a la xarxa de distribució, el subcomptatge consistent amb errors d’enregistrament i, finalment, les pèrdues no controlades per motius diversos com neteja de dipòsits, drenatges, procés de tractament, avaries, fraus, etc. 
 
@@ -5834,13 +5549,11 @@ _Font: Pla d’Abastament i Distribució d’Aigua en Alta de Biure_
 
 El municipi de Biure hi ha un dipòsit municipal amb una capacitat de 80 m<sup>3</sup> , que dóna servei als 245 habitants residents habituals de la població. En aquest dipòsit, a més d’acumular l’aigua procedent dels pous de Biure per tal de subministrar-la a la població, també es realitza el procés de desinfecció de l’aigua mitjançant una estació. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 181 
 
 181
 
 <!-- pàgina 184 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Taula 3.5.5. Mitjana de m_<sup>_3_</sup> _del comptador de l’aigua de sortida del dipòsit. Període febrer 2007-octubre 2008._ 
 
@@ -5890,13 +5603,11 @@ _Taula 3.5.6. Volums_ _<u>per trams</u>_
 
 _Font. Agència Catalana de l’Aigua_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 182 
 
 182
 
 <!-- pàgina 185 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 La següent taula mostra el tipus impositiu general per cada tram i els coeficients aplicats 
 
@@ -5935,13 +5646,11 @@ La normativa bàsica d’aplicació en el servei d’abastament d’aigua potabl
 
 L’entitat gestora del subministrament és l’encarregada de portar-ne el control i realitzar les analítiques corresponents per tal de garantir la qualitat de l’aigua. Es considerarà que l’aigua és apta per al consum humà si aquesta aigua està desinfectada i lliure de la presència de microorganismes. L’aigua potable ha de complir amb uns valors analítics establerts en el RD 140/2003. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 183 
 
 183
 
 <!-- pàgina 186 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - 1) Valors establerts en les parts A i D de l’Annex I. 
 
@@ -5983,13 +5692,11 @@ L’estimació del possible consum total d’aigua al conjunt del municipi cal f
 
 La dotació en alta domèstica al municipi de Biure és de 157 litres per habitant i dia o de 37 m<sup>3</sup> /dia, amb la qual cosa si a l’any 2007 hi havia de 245 persones, el consum domèstic per habitant i dia és de 38.465 litres, que calculat per tot l’any resulta un consum total de 13.505 m<sup>3</sup> . Tenint en compte la importància del turisme amb una destacada població estacional, resulta fonamental tenir en consideració el cabal punta d’aigua consumit, concretament durant 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 184 
 
 184
 
 <!-- pàgina 187 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 el segons semestre de l’any 2006, que assoleix un valor de 204 litres per habitant i dia, o el que és el mateix, 48 m<sup>3</sup> per dia. 
 
@@ -6040,13 +5747,11 @@ A partir de les Declaracions dels Establiments Industrials incloses en el DUCA (
 
 El 12,13% de la superfície municipal de Biure, per l’any 2007, estava ocupada per sòl agrícola. Això representa una superfície de 122 hectàrees, les quals són totes de secà. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 185 
 
 185
 
 <!-- pàgina 188 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 La majoria d’aquestes terres de conreus del municipi es troben a la zona de la plana al·luvial del riu Llobregat d’Empordà, degut a que són terrenys amb sediments rics en matèries orgàniques, i també perquè presenten una orografia més suau que facilita els treballs agrícoles. 
 
@@ -6082,13 +5787,11 @@ _Font: Agència Catalana de l’Aigua, 2007_
 
 Dels 358.307 m<sup>3</sup> /any permesos per a ús agrícola, 331.200 m<sup>3</sup> /any són de captacions subàlvies (per sota la llera del riu), 5.000 m<sup>3</sup> /any són de captacions superficials, i la resta, 22.107 m<sup>3</sup> /any, són de captacions subterrànies. Les captacions per als altres usos són totes subterrànies. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 186 
 
 186
 
 <!-- pàgina 189 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 En relació als aprofitaments de fonts pròpies de Biure cal afegir que el nombre d’habitatges aïllats de les urbanitzacions no connectades a la xarxa municipal i dels masos aïllats, fan preveure que el nombre de captacions no inscrites en cap registre (situació habitual a bona part del territori català) no sigui elevat, un fet que podrà significar que el càlcul del volum d’aigua explotat en el municipi procedent de fonts pròpies sigui en certa manera estimable tot i que de difícil quantificació. 
 
@@ -6126,13 +5829,11 @@ _Font: Agència Catalana de l’Aigua_
 
 Del llistat de pous del Registre d’Aigües facilitat per l’Agència Catalana de l’Aigua, tan sols cinc tenen la seva localització, mentre dels nous restants no hi ha dades. Aquests cinc pous de Biure es troben localitzats al sector oriental del municipi, prop del traçat de la carretera N-II. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 187 
 
 187
 
 <!-- pàgina 190 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 47. Localització dels pous inscrits al Registre d’Aigües de l’Agència Catalana de l’Aigua a Biure. Any 2008_ 
 
@@ -6159,13 +5860,11 @@ La llei permet que els municipis amb una població inferior als 2.000 habitants 
 
 Les aigües residuals o brutes generades en una vivenda o una indústria poden tenir dos destinacions, l’abocament directe al domini públic hidràulic o a la xarxa de clavegueram. En el cas dels abocaments al domini públic hidràulic, és l’Agència Catalana de l’Aigua la que autoritza i inspecciona els abocaments realitzats, analitzant la qualitat de l’aigua i inspeccionant als establiments que fan l’abocament. També inspecciona els abocaments a la 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 188 
 
 188
 
 <!-- pàgina 191 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 xarxa de clavegueram obrint en els dos casos expedients sancionadors quan ho creu convenient. Únicament és competència municipal l’abocament d’aigües residuals a la xarxa. 
 
@@ -6184,13 +5883,11 @@ El sanejament de les aigües residuals és un procés que es porta a terme amb l
 
 La llei permet que els municipis amb una població inferior als 2.000 habitants no hagin de construir una depuradora, d’aquí que els municipis de l’àrea d’estudi no en tinguin. Malgrat això, l’absència d’un sistema de tractament de les aigües residuals provoca problemàtiques localitzades a les zones on es produeixen els abocaments i aigües avall, amb la qual cosa la solució definitiva als abocaments a la llera del Ricardell vindran com a conseqüència de 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 189 
 
 189
 
 <!-- pàgina 192 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 l’aplicació del Programa de Sanejament d’Aigües Urbanes (PSARU) aprovat per la Generalitat l’any 2002, que preveu l’execució d’una EDAR a Biure pel període 2009-2014, així com un col·lector en alta que connectarà la xarxa existent al poble amb la nova EDAR. El pressupost d’aquestes obres ascendeix fins als 268.110 euros. 
 
@@ -6211,13 +5908,11 @@ El clima de Biure és, al sector oriental del terme municipal, de tipus subhumit
 
 Els diversos recs i sèquies artificials presents al terme municipal de Biure no conformen una xarxa de regadiu molt important, tot i que sí cal destacar alguns dels seus principals com són el Rec dels Tossols, tributari del Llobregat d’Empordà pel seu marge dret, i el Rec de Sant Miquel, tributari del Ricardell pel seu marge dret. De fet, la presència de conreus de regadiu és, per l’any 2007, totalment inexistent, reflex d’aquesta situació de manca d’un sistema artificial de reg important. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 190 
 
 190
 
 <!-- pàgina 193 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **3.5.5.- Balanç de l’aigua** 
 
@@ -6301,7 +5996,6 @@ Document I i ll: Memòria descriptiva i Diagnosis estratègica 192
 
 <!-- pàgina 195 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - Existeixen tres tipus de captacions: les utilitzades per abastir la xarxa de 
 
@@ -6353,13 +6047,11 @@ Consum d’aigua
 |Total|53.423|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 193 
 
 193
 
 <!-- pàgina 196 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Aigües residuals, clavegueram i abocaments 
 
@@ -6397,13 +6089,11 @@ El municipi de Biure està a l’espera que es porti a terme un projecte per mil
 
 Del conjunt de 14 captacions pròpies registrades que hi ha al municipi, tretze són subterrànies i una superficial. Les majoritàries són les d’utilitat agrícola, entre les que destaca amb un consum molt elevat. D’usos com la ramaderia, el industrial o el domèstic hi ha molt pocs pous, mentre de no registrats es preveu que tampoc siguin gaires tenint en compte el baix volum d’habitatges disseminats pel territori. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 194 
 
 194
 
 <!-- pàgina 197 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 #### 7. Afectació de la situació de sequera a l’aqüífer de la conca alta de la Muga 
 
@@ -6433,13 +6123,11 @@ Les aigües residuals urbanes de Biure són abocades directament a la llera del 
 
 La manca d’una depuradora que permeti el tractament de les aigües residuals de la població és una de les principals problemàtiques i demandes del municipi que trobarà solució durant el període 2009-2014 quan es desenvolupi el projecte del Pla Únic d’Obres i Serveis de Catalunya, majoritàriament subvencionat. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 195 
 
 195
 
 <!-- pàgina 198 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **c) Diagnosi estratègica. Detecció de punts forts i punts febles** 
 
@@ -6464,7 +6152,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 199 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **3.6.- Contaminació atmosfèrica** 
 
@@ -6496,13 +6183,11 @@ Per determinar la qualitat de l’aire, la legislació actual defineix els terme
 
 - **Valors d’emergència:** Valors de concentració dels diferents contaminants de referència per a la declaració de situació d’emergència. S’hi han d’aplicar els plans d’actuació específics. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 197 
 
 197
 
 <!-- pàgina 200 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - **Percentil X:** Valor de l’element d’ordre K d’una sèrie d'N dades, ordenades segons valors creixents (X1 < X2 < X3 < ... < XK < ... < XN), on K s’ha de calcular com a K = (X x N)/100. 
 
@@ -6538,7 +6223,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 201 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ||Objectiu a llarg termini per a la protecció de la vegetació: 6000 µg/h·m<sup>3</sup><br>(paràmetre AOT40,calculat apartir dels valors horaris de maigajuliol)<br>Llindar d’alerta: 240µg/m<sup>3</sup> (mitjana horària)<br>Llindar d’informació a lapoblació: 180µg/m<sup>3</sup> (mitjana horària)|
 |---|---|
@@ -6572,13 +6256,11 @@ A partir de les activitats socioeconòmiqes, que es desenvolupen en el terme mun
 
    - associats a l’activitat ramadera (dejeccions animals que produeixen metà) 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 199 
 
 199
 
 <!-- pàgina 202 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - Focus emissors difusos (principalment emissions del trànsit). 
 
@@ -6603,7 +6285,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 203 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 nombre de vehicles que circulen per una via al llarg d’un dia tindrà un nivell d’intensitat viària escassa, moderada, intensa o molt intensa. A més, a cadascun d’aquests quatre nivells d’intensitat mitjana diària li corresponen el seguit d’intervals que es mostren a continuació: 
 
@@ -6631,13 +6312,11 @@ La determinació de les emissions de contaminants emesos pel transport s’ha ef
 
 Per determinar quantitativament les emissions de contaminants procedents del transport s’han utilitzat les dades d’intensitats mitjanes diàries de trànsit (IMD) de les principals carreteres interurbanes i urbanes. Algunes d’aquestes IMD són detallades al capítol de mobilitat, i d’altres són estimades a partir de les intensitats disponibles de la xarxa viària secundària amb característiques similars. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 201 
 
 201
 
 <!-- pàgina 204 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Per convertir les dades d’intensitat de trànsit a tones de contaminant atmosfèric emès s’han aplicat uns factors de conversió (extrets de bibliografia del Departament de Medi Ambient i de l’inventari _Corinair_ ). 
 
@@ -6690,7 +6369,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 205 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Taula 3.6.5. IMD en les principals vies urbanes de Biure_ 
 
@@ -6733,7 +6411,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 206 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic 3.6.1. Emissions generades pel transport a Biure_ 
 
@@ -6756,13 +6433,11 @@ _Taula 3.6.7. Consum de combustibles líquids_ _<u>en funció del tipus de vehic
 |vehicles degasoil(<3,5 tones)|12,6 litres/100 Km|8,0 litres/100 Km|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 204 
 
 204
 
 <!-- pàgina 207 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |vehicles degasoil(>3,5 tones)|26,8 litres/100 Km|11,9 litres/100 Km|
 |---|---|---|
@@ -6812,13 +6487,11 @@ Així, seguint aquesta metodologia, s’obté que el consum de gasoils i gasolin
 
 Un cop obtinguda aquesta dada, es pot procedir al càlcul de les emissions de CO2 mitjançant el factor d’emissió que està entre 2,87 i 3,20 tones CO2/tep, d’acord amb l’ _IPCC_ ( _Intergovernmental Panel on Climate Change)._ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 205 
 
 205
 
 <!-- pàgina 208 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic 3.6.2. Emissions de CO2 generades pel transport a Biure_ 
 
@@ -6844,13 +6517,11 @@ La llei 3/1998 de la Intervenció Integral de l’Administració Ambiental autor
 
 3) Reduir les càrregues administratives dels particulars i agilitar els procediments administratius garantint la col·laboració i la coordinació de les administracions que han d’intervenir. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 206 
 
 206
 
 <!-- pàgina 209 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Les activitats incloses en l’àmbit d’aplicació de la Llei, d’acord amb la potencialitat d’incidència sobre el medi ambient, la seguretat i la salut, es classifiquen en tres règims d’intervenció administrativa: 
 
@@ -6884,7 +6555,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 210 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 51. Zones de qualitat de l’aire per superfície industial a Biure_ 
 
@@ -6921,7 +6591,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 211 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 els gasos liquats del petroli (GLP) generen menys quantitat de contaminants atmosfèrics per Tep en comparació amb els altres combustibles, excepte per les partícules en suspensió totals (PST), que en generen més. 
 
@@ -6947,13 +6616,11 @@ _Font: elaboració pròpia_
 
 Les emissions de CO2 generades en el municipi de Biure tant per les activitats industrials, com per les domèstiques i de serveis, es presenten al gràfic següent: 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 209 
 
 209
 
 <!-- pàgina 212 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic 3.6.4. Emissions de CO2  generades en els sectors industrial, domèstic i serveis_ 
 
@@ -6993,7 +6660,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 213 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |N2O|0,47|
 |---|---|
@@ -7025,7 +6691,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 214 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic 3.6.5. Emissions amb efectes locals a Biure per sectors (2007)_ 
 
@@ -7041,7 +6706,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 215 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 
 <!-- Start of picture text -->
@@ -7057,13 +6721,11 @@ El diòxid de carboni es troba normalment a l’atmosfera en una concentració m
 
 Hi ha, a més del CO2, altres gasos amb efecte hivernacle, com el metà, que té un potencial de reescalfament global 21 vegades superior al CO2 i que, per tant, també s’ha considerat a l’hora de valorar la contribució del municipi a l’escalfament global del planeta. Per fer-ho s’han traduït 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 213 
 
 213
 
 <!-- pàgina 216 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 aquestes emissions a “CO2 equivalent”, és a dir les tones de CO2 que s’haurien d’emetre per tenir el mateix efecte hivernacle que les tones de CH4 que s’emeten anualment al municipi. 
 
@@ -7097,13 +6759,11 @@ _Figura 3.6.1. Contribució a l’increment de l’efecte hivernacle de Biure_
 
 _Font: elaboració pròpia a partir de les estimacions anteriors i el mapa d’usos del sòl del Departament de Medi Ambient i Habitatge_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 214 
 
 214
 
 <!-- pàgina 217 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 52. Zones de qualitat de l’aire per superfície urbanitzada a Biure_ 
 
@@ -7126,13 +6786,11 @@ Per estudiar la qualitat de l’aire d’una zona concreta s’utilitzen els niv
 
 El terme immissió correspon a la concentració dels contaminants en l’ambient gasós, a nivell de superfície, i en punts suficientment allunyats de les fonts generadores de contaminació com per a no poder diferenciar quina d’elles és la causant dels nivells de contaminació. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 215 
 
 215
 
 <!-- pàgina 218 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Així doncs, la concentració de contaminants a nivell de superfície variarà com a conseqüència del desequilibri entre els índex de producció de contaminants (emissió) i els de dilució i desaparició dels mateixos. És a dir, els nivells d’immissió dependran de la relació entre les fonts contaminants i la capacitat d’autodepuració de l’atmosfera la qual depèn dels diversos processos meteorològics (principalment el transport convectiu de contaminants). És per aquest motiu que, a banda de mostrejar la concentració dels contaminants, també es té en compte la velocitat de l’aire, temperatura, humitat, etc. 
 
@@ -7170,7 +6828,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 219 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic 3.6.7. SO2 a l’estació de la XVPCA de Figueres_ 
 
@@ -7194,13 +6851,11 @@ _Font: elaboració pròpia_
 
 Tenint en compte que el límit en període anual es de 250 µg/m<sup>3</sup> s’observa com els valors enregistrats a l’estació de Figueres es troben molt per sota, fet que corrobora la bona qualitat de l’aire en referència al nivell de Fums Negres. Es pot observar una certa tendència a la disminució dels valors enregistrats al llarg del temps. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 217 
 
 217
 
 <!-- pàgina 220 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Aquest paràmetre contaminant es troba fortament correlacionat amb la contaminació antròpica per mobilitat, activitat domèstico-comercial i industrial; per tant, al municipi de Biure és d’esperar que els nivells siguin força més reduïts. 
 
@@ -7239,13 +6894,11 @@ Pel que fa al monòxid de carboni a partir de l’inventari d’emissions i les 
 
 Finalment, cal esmentar (per la seva proximitat amb el municipi de Biure) la campanya de mesuraments al municipi de les Escaules (Boadella de l’Empordà), que es va dur a terme amb la unitat mòbil d’immissions del Departament de Medi Ambient de la Generalitat de Catalunya, com a part d’una inspecció d’ofici a l’empresa Ciments Figueres, S.A. La campanya va començar el 30/11/2004 i va finalitzar el 28/02/2005. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 218 
 
 218
 
 <!-- pàgina 221 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 En aquesta campanya es van mesurar, ja sigui de forma automàtica o manual, els següents contaminants: SO2, CO, NO2, O3, PM10 i benzè. La valoració final de la campanya va ser que la qualitat de l’aire respecte tots els contaminants esmentats era òptima. 
 
@@ -7272,13 +6925,11 @@ _Taula 3.6.15. Característiques, fonts d’emissió antropogèniques i mètodes
 |Gas inodor i incolor. Tòxic a altes<br>concentracions i a exposicions<br>curtes de temps. Gran indicador del<br>trànsit.|• Transport: principalment vehicles de<br>gasolina<br>• Centrals tèrmiques<br>• Combustió de carburants: gas natural,<br>líquids i sòlids<br>• Incineradores<br>• Cremacions agrícoles|<br> <br> <br>• Analitzador automàtic per absorció<br>de radiació infraroja|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 219 
 
 219
 
 <!-- pàgina 222 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |PST(partícules totals en suspensió)<br>|||
 |---|---|---|
@@ -7303,13 +6954,11 @@ Els municipi de Biure es troba inclòs en la ZQA número 9, corresponent al terr
 
 Aquesta zona presenta unes òptimes condicions de dispersió dels contaminants atmosfèrics, ja que és una franja costera que s’endinsa cap a l’interior en una plana, i que es veu afectada sovint per la tramuntana. Si més no, quan no hi ha vent a escala sinòptica, predomina el règim de brises. Aquest fet, conjuntament amb la baixa presència de focus fixes potencialment contaminants de l’atmosfera, fa que les incidències i els episodis de contaminació siguin gairebé inexistents. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 220 
 
 220
 
 <!-- pàgina 223 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Altrament, aquestes òptimes condicions es remarquen quan es defineix la Vulnerabilitat i la Capacitat Atmosfèrica de la ZQA a la que pertany el municipi de Biure. 
 
@@ -7331,13 +6980,11 @@ FLUXOS ATMOSFÈRICS BIURE<br>FONTS FIXES<br>(Industrial, domèstic i serveis, i 
 
 _Font::Elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 221 
 
 221
 
 <!-- pàgina 224 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **3.6.5.- Plans de protecció especial** 
 
@@ -7351,7 +6998,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 225 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **B.-Diagnosi estratègica** 
 
@@ -7389,7 +7035,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 226 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 
 <!-- Start of picture text -->
@@ -7411,13 +7056,11 @@ Les condicions externes són favorables per a la dispersió de contaminants, ja 
 
 El departament de Medi Ambient i Habitatge de la Generalitat de Catalunya instal·la estacions de control de la qualitat de l’aire per tot el territori català, formant així la Xarxa de Vigilància i Previsió de la Contaminació Atmosfèrica, en funció de diferents factors com són: 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 224 
 
 224
 
 <!-- pàgina 227 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - El tipus i la distribució de les fonts emissores 
 
@@ -7455,13 +7098,11 @@ Pel municipi de Biure hi passen les carreteres A-7 i N-II, la primera amb una In
 
 Els contaminants emesos pel transport són: en la combustió el monòxid de carboni (CO), els òxids de nitrogen (NOx), les partícules en suspensió (PST), els fums negres (FN), el metà (CH4), alguns metalls pesants com el plom (amb clara reducció degut a la implantació de les gasolines sense plom) i els òxids de sofre (SOx) en alguns vehicles de gas-oil; i en l’evaporació del combustible sobretot en processos de reposició, els compostos orgànics volàtils (COVs), grup principal dins dels hidrocarburs (HC). 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 225 
 
 225
 
 <!-- pàgina 228 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 #### 7. La ramaderia provoca emissió de metà 
 
@@ -7498,7 +7139,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 229 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **3.7.- Soroll** 
 
@@ -7530,13 +7170,11 @@ La política mediambiental a la Unió Europea en els darrers vint anys ha consis
 
 Dins la legislació espanyola, el mandat constitucional de protegir la salut i el medi ambient incloïen la protecció contra la contaminació acústica. Recentment Les Corts Generals han aprovat la llei 37/2003, del 17 de novembre, del soroll.  Fins l’aprovació d’aquesta llei, el soroll no tenia una norma general reguladora d’àmbit estatal. Compleix l’objectiu de transposar al dret espanyol la directiva  europea, sobre avaluació i gestió del soroll ambiental (2002/49/CE). 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 227 
 
 227
 
 <!-- pàgina 230 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 El Parlament de Catalunya va aprovar per unanimitat, el dia 12 de juny de 2002, la Llei 16/2002, de 28 de juny, de protecció contra la contaminació acústica publicada en el Diari Oficial de la Generalitat de Catalunya (DOGC) número 3675, del 11 de juliol de 2002. Aquesta Llei va entrar en vigor al cap de tres mesos d’haver estat publicada en el DOGC. 
 
@@ -7591,7 +7229,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 231 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **3.7.4.- Anàlisi qualitatiu i quantitatiu del soroll (diürn, nocturn i per temporades en municipis  turístics)** 
 
@@ -7635,13 +7272,11 @@ La contaminació acústica és percebuda com una temàtica important a nivell mu
 
 Per completar l’anàlisi del soroll s’ha fet un punt de mostreig amb un sonòmetre de tipus 1 ref. PCE 322-A.  La mesura s’ha fet en un interval de 10 minuts en horari diürn i en dB. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 229 
 
 229
 
 <!-- pàgina 232 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 **Punt:** Biure Carrer Nou (davant de l’ajuntament) 
 
@@ -7670,20 +7305,17 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 233 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 54. Sensibilitat acústica del municipi de Biure_ 
 
 
 _Font: elaboració pròpia._ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 231 
 
 231
 
 <!-- pàgina 234 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### _3.7.5.2.-  Adequació amb la normativa urbanística_ 
 
@@ -7721,7 +7353,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 235 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **B.- Diagnosi estratègica** 
 
@@ -7750,13 +7381,11 @@ ________________________________________________________________________________
 ||Total|9|100,00|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 233 
 
 233
 
 <!-- pàgina 236 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **b) Diagnosi municipal** 
 
@@ -7780,13 +7409,11 @@ Malgrat el mapa de cadastre sònic que elabora la Generalitat de Catalunya on s�
 
 ▲ Sensació de satisfacció de soroll 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 234 
 
 234
 
 <!-- pàgina 237 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **3.8.- Residus** 
 
@@ -7824,13 +7451,11 @@ A més d’un canvi purament terminològic, la nova Llei també modifica les fra
 
 Pel que respecta a l’abast del servei, la Llei modifica i amplia l’obligatorietat dels ens locals en matèria de gestió dels residus municipals, essent obligatori per a tots els municipis la recollida, el transport i, com a mínim, l’eliminació (abocador controlat) de tots els residus municipals. A més els municipis de més de 5.000 habitants estan obligats a realitzar la recollida selectiva dels residus municipals.  Es tracta bàsicament de la recollida dels residus orgànics, donat que la recollida selectiva dels envasos es defineix com a voluntària en la Llei 11/1997 d’envasos i residus d’envasos. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 235 
 
 235
 
 <!-- pàgina 238 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 La Llei 10/98 estableix clarament que aquests serveis mínims de gestió de residus poden realitzar-se de manera individual o mancomunada (art. 26.1 de la Llei Bàsica de Règim Local), i per tant es pot portar a terme a nivell comarcal o d’entitats metropolitanes (en el cas que ens ocupa, a nivell comarcal). 
 
@@ -7856,13 +7481,11 @@ Aquesta Llei determina que els municipis són els responsables del servei de rec
 
 Per aconseguir els objectius que fixa la Llei es planteja la implantació d’una recollida selectiva de la fracció orgànica, amb caràcter obligatori a tots els municipis de més de 5.000 habitants. En aquest sentit, en l’article 5.2 de la Llei 9/2008, de 10 de juliol, de modificació de l’article 4 de la Llei 6/1993, de 15 de juliol, hi diu que s’han de promoure anualment accions de foment i suport adreçades als ens locals, tals com: “Establir i consolidar el servei de recollida selectiva, inclosa la fracció orgànica, en els municipis de menys de 5.000 habitants en què la distància, la dispersió demogràfica i la quantitat de residus produïts condicionen econòmicament la prestació d’aquest servei, i també en els municipis en què l’afluència de població estacional condiciona econòmicament i logísticament la prestació d’aquest servei.” 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 236 
 
 236
 
 <!-- pàgina 239 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 També de manera obligatòria, als municipis de més de 5.000 habitants, s’haurà de disposar d’un servei de deixalleria. Es tracta d’un centre de recepció i emmagatzematge, selectius, de residus municipals (principalment residus especials, residus voluminosos, i d’altres residus valoritzables) que no són objecte de recollida domiciliària. 
 
@@ -7904,13 +7527,11 @@ El Programa de gestió dels residus municipals a Catalunya (Agència de Residus 
 
 - Limitar la disposició del rebuig dels residus a les fraccions residuals no susceptibles de valorització. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 237 
 
 237
 
 <!-- pàgina 240 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - Dotar de la infraestructura per a la disposició del rebuig i la recollida selectiva que se’n deriva de la llei 6/93. 
 
@@ -7948,7 +7569,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 241 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic 3.8.1. Producció total de residus municipals a Biure (període 2000-2007)_ 
 
@@ -7979,13 +7599,11 @@ _Font: Consell Comarcal de l’Alt Empordà_
 
 En la taula anterior podem veure l’evolució de la producció de residus municipals a Biure en el període 2000-2007. En la primera columna de la taula s’hi troben els valors per la fracció de rebuig. En les tres columnes següents s’hi troben les fraccions de selectiva (paper i cartró, envasos lleugers i vidre), i en la columna següent la suma de totes tres. A continuació hi ha la part proporcional de residus selectius que genera cada habitant de Biure durant un dia. En les dues columnes següents s’hi suma el total de residus, resultat de sumar les quatre primeres columnes de la taula, i la part proporcional de residus totals generats per habitant i dia, 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 239 
 
 239
 
 <!-- pàgina 242 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 respectivament. Finalment, en la última columna hi ha el càlcul del percentatge que representa la fracció selectiva respecta el total de residus. 
 
@@ -8017,13 +7635,11 @@ _Font: Consell Comarcal de l’Alt Empordà_
 
 L’evolució de la producció de residus de la fracció rebuig a Biure segueix una tendència global de creixement, tot i que durant els períodes 2000-2002 i 2005-2007 la producció de residus baixa lleugerament. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 240 
 
 240
 
 <!-- pàgina 243 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### _3.8.1.3.- Anàlisi de la gestió actual del servei de recollida_ 
 
@@ -8049,13 +7665,11 @@ El CCAE té delegat el servei de la recollida selectiva al carrer de tots els mu
 
 Per compensar el cost addicional que resulta d’aquesta recollida selectiva, el CCAE gestiona els fons econòmics procedents de les associacions de fabricants d’envasos (Ecoembes i Ecovidrio). L’ajuntament de Biure participa en la gestió mancomunada de residus de l’Alt Empordà que coordina el CCAE i compleix en relació a les seves responsabilitats amb la normativa vigent d’aplicació. L’ajuntament pot gestionar les seves incidències, demanar nous contenidors i també consultar les dades de recollida privades. Actualment el municipi de Biure disposa de 2 contenidors d’envasos, 3 de paper i 3 de vidre. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 241 
 
 241
 
 <!-- pàgina 244 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 El cost de la recollida selectiva del paper-cartró, vidre i envasos lleugers a Biure és de 1121,11 €/any (dada per l’any 2007, 60,36 €/tona recollida de vidre, 224,64 €/tona recollida d'envasos i 32,78 €/tona recollida de paper). Aquest cost el gestiona el CCAE, però l’assumeixen íntegrament les associacions de fabricants d’envasos Ecoembes i Ecovidrio. 
 
@@ -8079,13 +7693,11 @@ _Gràfic 3.8.3. Evolució de la producció de residus de la fracció paper i car
 
 _Font: Consell Comarcal de l’Alt Empordà_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 242 
 
 242
 
 <!-- pàgina 245 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 L’evolució de la producció dels residus de la fracció de paper i cartró segueix una tendència lleugerament positiva, amb moltes oscil·lacions, passant de 3,67 Tn l’any 2000 a 4,71 l’any 2007. L’augment és més o menys correlatiu amb l’augment de la població del municipi. 
 
@@ -8121,13 +7733,11 @@ _en el període 2000-2007_
 
 _Font: Consell Comarcal de l’Alt Empordà_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 243 
 
 243
 
 <!-- pàgina 246 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 L’evolució de la producció dels residus de la fracció d’envasos lleugers no segueix una tendència clara, presenta una irregularitat marcada. 
 
@@ -8161,13 +7771,11 @@ _Gràfic 3.8.5. Evolució de la producció de residus de la fracció vidres a Bi
 
 _Font: Consell Comarcal de l’Alt Empordà_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 244 
 
 244
 
 <!-- pàgina 247 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 L’evolució de la producció de residus de la fracció vidres a Biure en el període estudiat també té una tendència positiva, però té una evolució més irregular que els altres residus de recollida selectiva, amb alguns anys de lleuger decreixement. 
 
@@ -8205,7 +7813,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 248 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic 3.8.6. Evolució dels residus municipals abocats al dipòsit controlat de Pedret i Marzà_ 
 
@@ -8239,13 +7846,11 @@ Biure és un municipi amb poca població, i per tant el percentatge que represen
 
 La deixalleria comarcal, com el seu nom indica, està oberta a tots els municipis de la comarca de l’Alt Empordà, i és gestionada pel CCAE. Es troba situada en el mateix recinte que l’abocador comarcal de Pedret i Marzà. Actualment l’empresa GBI Serveis,SA en té la concessió del servei. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 246 
 
 246
 
 <!-- pàgina 249 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 La deixalleria és una instal·lació on s’admeten residus voluminosos, residus especials, i d’altres residus reciclables provinents de particulars, comerços, oficines i activitats de petits professionals. Actualment la deixalleria està oberta de dilluns a dissabte un total de 29 hores a la setmana. L’horari d’obertura és dilluns de 17-19 h, de dimarts a divendres de 10-13 h i de 17-19 h, i els dissabtes de 10-13 h i de 16-20 h. 
 
@@ -8269,7 +7874,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 250 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - Els residus especials inclosos dins l’espai cobert es gestionen a la Deixalleria comarcal, dins el marc del servei de recollida de residus especials fet per la deixalleria mòbil. 
 
@@ -8311,7 +7915,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 251 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 En relació a la gestió de les runes i residus de la construcció, en el terme municipal de Biure no hi ha cap dipòsit controlat de runes, essent els més propers el dipòsit controlat de runes d’Avinyonet de Puigventós (Les Tres Cases), el titular del qual és l’empresa Tamuz SA, la planta de reciclatge del Far d’Empordà (ctra. Figueres - El Far, Km 1), el titular de la qual és Obres Pirinaiques SL, o la planta de runes de Peralada, gestionada per Gestora de Runes de la Construcció. 
 
@@ -8341,13 +7944,11 @@ En data 1 de gener de 2002 entra en vigor el nou Catàleg europeu de residus (CE
 
 El nou Catàleg europeu de residus el conformen quatre decisions de la Comissió de les Comunitats Europees: 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 249 
 
 249
 
 <!-- pàgina 252 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 • La Decisió de la Comissió 2000/532/CE, de 3 de maig, que estableix una llista de residus de conformitat amb la Directiva 75/442/CEE. 
 
@@ -8381,13 +7982,11 @@ Segons dades facilitades per l’Agència de Residus de Catalunya (ARC), a Biure
 
 Per últim, cal esmentar que a Biure no hi ha cap empresa de transport autoritzada per l’Agència de Residus de Catalunya (ARC) per al transport de residus. Tampoc hi ha cap 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 250 
 
 250
 
 <!-- pàgina 253 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 empresa gestora de residus, tot i que sí que n’hi ha en municipis propers com Llers i Pont de Molins. 
 
@@ -8421,13 +8020,11 @@ Segons dades de l’Agència de Residus de Catalunya no hi ha cap establiment de
 
 A Biure, les dades més recents de què es disposen són de l’any 1999. En aquest any a Biure hi ha 11 explotacions ramaderes. En aquest apartat només es tractaran aquelles activitats 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 251 
 
 251
 
 <!-- pàgina 254 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ramaderes que comportin una producció de dejeccions ramaderes a tenir en compte per al balanç municipal de residus. 
 
@@ -8463,13 +8060,11 @@ El principal ús que es fa a Biure dels residus ramaders és l’agrícola, per 
 
 Donat que la principal font de contaminació de les dejeccions ramaderes és el nitrogen, aquest serà el paràmetre que es tindrà en compte per a avaluar el risc de contaminació potencial. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 252 
 
 252
 
 <!-- pàgina 255 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 L’anàlisi de 34 pous de l’Alt Empordà, la majoria d’ells situats a la plana, revela que les concentracions de compostos nitrogenats (amoni, nitrats i nitrits) supera els límits que garanteixen la potabilitat de l’aigua en 14 casos (dades extretes de l’Atles Comarcal de l’Alt Empordà, edició 2006). 
 
@@ -8485,13 +8080,11 @@ Producció de dejeccions (entrades):<br>La producció de nitrogen d’origen<br>
 
 La relació de càrrega de nitrogen procedent de fonts ramaderes per superfície de conreus es valora en 36,2 kg N/ha, en contraposició amb els 170 Kg N/ha que s’ha estipulat com a dosis d’aplicació a la qual s’ha d’arribar a llarg termini segons la Directiva de nitrats (Directiva 91/676/CEE, del Consell, de 12 de desembre de 1991, relativa a la protecció de les aigües contra la contaminació produïda per nitrats procedents de fonts agràries. DOCE L 75, de 31.12.1991). 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 253 
 
 253
 
 <!-- pàgina 256 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **3.8.8.- Abocaments incontrolats** 
 
@@ -8515,7 +8108,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 257 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **B.-Diagnosi estratègica** 
 
@@ -8535,13 +8127,11 @@ Caracterització dels residus municipals
 
 Recollida: FOMENTO DE CONSTRUCCIONES I CONTRATAS, SA Ràtio: 22 habitants / contenidor (11 contenidors) Destí: Abocador comarcal de Pedret i Marzà 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 255 
 
 255
 
 <!-- pàgina 258 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 A partir de les dades de generació de residus municipals del període 2000-2007 s’observa com l’evolució de la producció total de residus presenta un cert paral·lelisme amb l’evolució de la població municipal, amb poques oscil·lacions, destacant un lleuger estancament en els últims anys. Els kg/habitant·dia han augmentat sensiblement passant dels 1,17 del 2000 als 1,40 del 2007, valor clarament inferior a la mitjana comarcal (2,60) i a la mitjana de Catalunya (1,64). 
 
@@ -8578,13 +8168,11 @@ El percentatge de reciclatge ha disminuït lleugerament en el període 2000-2007
 
 Segons el cens de l’habitatge realitzat l’any 2001, el 26% dels habitatges de Biure que Neteja viària han afirmat percebre una problemàtica diuen tenir mancances en la neteja viària dels carrers. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 256 
 
 256
 
 <!-- pàgina 259 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **b) Diagnosi municipal** 
 
@@ -8620,13 +8208,11 @@ Pel que fa a l’eficiència, la fracció amb una eficiència de recollida major
 
 És negatiu que el municipi de Biure no disposi d’aquesta ordenança, ja que aquesta permetria tenir un control i una gestió correcta dels enderrocs, runes de la construcció i terres d’excavació generades per les diferents obres del municipi. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 257 
 
 257
 
 <!-- pàgina 260 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 #### 5.  Dejeccions ramaderes 
 
@@ -8655,13 +8241,11 @@ A partir de la sessió participativa de la pre-diagnosis, s’han detectat dues 
 |hectàrees conreades<br>▲El CEIP Manuel de Pedrolo de Biure consta en|▼Saturació dels contenidors de rebuig, sobretot<br>els situats a la sortida del nucli urbà|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 258 
 
 258
 
 <!-- pàgina 261 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |el llistat d’escoles inscrites en la campanya “Re-<br>paper”|▼La gent gran del municipi sovint ha de deixar<br>les bosses de brossa al terra perquè té dificultats|
 |---|---|
@@ -8679,7 +8263,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 262 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **3.9.- Estructura energètica** 
 
@@ -8723,13 +8306,11 @@ No hi ha xarxa de subministrament de Gas Natural al municipi de Biure.
 
 La cogeneració s’utilitza per definir aquells processos en els quals es produeix conjuntament energia elèctrica i energia calorífica útil, a partir d’una font d’energia primària.  És una tecnologia que suposa un increment notable d’eficiència energètica respecte a les centrals convencionals, i per tant, un aprofitament millor dels recursos energètics.  Els sistemes de cogeneració són una alternativa a la tradicional obtenció d’energia elèctrica subministrada per 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 260 
 
 260
 
 <!-- pàgina 263 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 la xarxa i a la generació d’energia tèrmica mitjançant la combustió de fueloil o gas natural en un generador. 
 
@@ -8759,13 +8340,11 @@ _Font: elaboració pròpia a partir de dades de l’ICAEN_
 
 Aquest increment de consum energètic s’ha produït en dos sectors, el domèstic i el terciari i transports.  Els altres sectors queden sota el secret estadístic que estableix la llei de protecció de dades i no es pot obtenir cap dada de consum, atès que el número d’abonats per sector es inferior a tres. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 261 
 
 261
 
 <!-- pàgina 264 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Taula 3.9.1. Consum elèctric a Biure_ _<u>per sectors d’activitat (en MWh)</u>_ 
 
@@ -8804,7 +8383,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 265 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Taula 3.9.2. Extrapolació del consum de combustibles d’automoció a Biure any 2006_ 
 
@@ -8854,7 +8432,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 266 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic 3.9.3. Distribució de la despesa energètica municipal l’any 2002 de 25 municipis de Catalunya_ 
 
@@ -8896,7 +8473,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 267 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### _3.9.4.4.- Mesures d’eficiència energètica_ 
 
@@ -8938,13 +8514,11 @@ Cal assenyalar que el municipi conta amb un Pla d’adequació de l’enllumenat
 
 Impulsar la utilització de les energies renovables és una prioritat del Pla d’Energia  de la Generalitat  per quatre raons fonamentals: són netes, es restitueixen gratuïtament si no se’n fa una explotació excessiva i s’ajusta la demanda a les seves possibilitats.  Poden se la solució al problema energètic a llarg termini, i finalment, representen el recurs energètic autòcton més important de Catalunya. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 265 
 
 265
 
 <!-- pàgina 268 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### _3.9.5.1.- Potencialitats_ 
 
@@ -8952,26 +8526,22 @@ No totes les energies renovables es troben en el mateix punt d’evolució.  L�
 
 El sector de l’energia eòlica és el que presenta més possibilitats ja que la tecnologia associada es troba ja en la fase de desenvolupament del seu potencial. Assolir el màxim potencial eòlic de què disposa Catalunya serà una de les prioritats de la política energètica per als anys vinents. El municipi de Biure presenta una potencialitat molt interessant en aquest tema en concret, i per aquest motiu hi ha interès en la instal·lació d’infraestructures energètiques eòliques. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 266 
 
 266
 
 <!-- pàgina 269 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 55. Mapa de potencialitat eòlica al municipi de Biure_ 
 
 
 _Font: elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 267 
 
 267
 
 <!-- pàgina 270 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Encara més allunyades d’una situació de plena maduresa quant a la seva introducció en el mercat, hi ha els aprofitaments de biomassa forestal i agrícola i els biocombustibles. 
 
@@ -9009,7 +8579,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 271 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 56. Zonificació segons la protecció envers la contaminació lumínica de Biure_ 
 
@@ -9024,7 +8593,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 272 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **3.9.7.- Balanç d’energia** 
 
@@ -9048,7 +8616,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 273 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **B.- Diagnosi  estratègica** 
 
@@ -9086,13 +8653,11 @@ Aquest increment de consum energètic s’ha produït en dos sectors, el domèst
 <!-- Start of picture text -->
 0,90%<br>46,22%<br>52,91%<br>Primari / industrial / construcció Terciari i Transport<br>Usos domèstics<br><!-- End of picture text -->
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 271 
 
 271
 
 <!-- pàgina 274 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 El municipi de Biure no disposa de cap tipus d’instal·lació que generi energia Energies renovables renovable.  Tanmateix ha rebut sol·licituds per tal d’instal·lar parcs eòlics. 
 
@@ -9148,7 +8713,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 275 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## 4.- Aspectes de sostenibilitat econòmica 
 
@@ -9170,13 +8734,11 @@ Any 1991<br>100%<br>90%<br>39,19<br>80% 56,20 52,00<br>70%<br>60%<br>17,57<br>50
 
 _Font: Institut d’Estadística de Catalunya_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 273 
 
 273
 
 <!-- pàgina 276 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 A la comparativa entre els valors del 1991 i els del 2001 pel municipi de Biure, hi destaca un augment molt important del 19,1% del pes del sector serveis, evolució força superior al 2,8% experimentat pel sector de la construcció. Amb signe contrari, ha sofert una disminució important el sector de l’agricultura amb una pèrdua del 12,4% del seu pes sobre la població ocupada total, mentre la indústria ha experimentat una pèrdua del 9,51%. 
 
@@ -9206,13 +8768,11 @@ _Taula 4.2.1. Mobilitat obligada per motius_ _<u>de treball de la població de B
 
 _Font: Institut d’Estadística de Catalunya_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 274 
 
 274
 
 <!-- pàgina 277 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Una altra dada relacionada amb l’anterior és l’índex d’autocontenció per motius de treball, la qual fa referència al nombre de desplaçaments realitzats dins el municipi en relació als desplaçaments totals en el municipi, és a dir, el total de desplaçaments generats més els desplaçaments des de fora cap al municipi. Així doncs, el càlcul d’aquest índex determinarà la capacitat d’absorbir la força de treball del municipi, de manera que quan més gran sigui l’índex més contenció laboral hi haurà al municipi respecte a la població ocupada que hi resideix. Aquests seran els casos de municipis que gaudeixen d’una situació econòmica i d’activitat suficientment bona com per què la seva població no s’hagi de desplaçar a altres municipis per disposar d’una feina adequada als diferents perfils i expectatives existents. 
 
@@ -9240,13 +8800,11 @@ La població no activa és del 51,1%, dels quals el 24% són jubilats o pensioni
 
 La distinció dels diferents grups de població activa i no activa per sexes mostra als homes com el dominant en nombre d’ocupats, representant el 64,81% de la població activa, si bé és cert que el nombre total de població de setze anys i més també és una mica major que la de dones (51,47% i 48,52% respectivament), a l’igual que també ho és el conjunt de la població activa masculina (64,91%), mentre la femenina és del 35,09%. D’aquesta manera, la població no 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 275 
 
 275
 
 <!-- pàgina 278 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 activa femenina és més important que la masculina, mostrant uns nombres majors per tots els casos analitzats. El grup de jubilats o pensionistes dones representa el 57,15% del total d’aquest grup de població, de la mateixa manera que altres grups com les dedicades a la feina de la llar, també són molt superiors pel sexe femení. 
 
@@ -9285,13 +8843,11 @@ _Font: Institut d’Estadística de Catalunya_
 
 Atenent a les dades de la taula 4.3.2 el sector econòmic que va guanyar més població ocupada a Biure va ser els serveis, que va créixer un 19,1%. El sector de la construcció també va guanyar treballadors, tot i que només un 2,8%. En canvi, a la resta de sectors econòmics va disminuir la mà d’obra, especialment l’agricultura (12,4%) i la indústria (9,5%). 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 276 
 
 276
 
 <!-- pàgina 279 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Taula 4.3.3. Evolució del nombre d’establiments d’empreses i professionals per grans sectors d’activitat a Biure. Període 1996- 2002._ 
 
@@ -9327,7 +8883,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 280 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic 4.3.2. Evolució del percentatge de la població aturada de Biure, de l’Alt Empordà i de Catalunya. Període 1983- 2007_ 
 
@@ -9354,13 +8909,11 @@ _Taula 4.3.4. Percentatge de població aturada de Biure, l’Alt Empordà i de C
 
 _Font: Institut d’Estadística de Catalunya_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 278 
 
 278
 
 <!-- pàgina 281 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic 4.3.3. Percentatge de població aturada de Biure segons l’edat. Any 2007_ 
 
@@ -9380,13 +8933,11 @@ _Gràfic 4.3.4.Percentatge de població aturada de Biure segons el grup professi
 
 _Font: Institut d’Estadística de Catalunya_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 279 
 
 279
 
 <!-- pàgina 282 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 La majoria de la població aturada de Biure al 2007 treballava al sector dels serveis, concretament el 72% dels aturats. La resta dels aturats pertanyien al sector de la indústria (14%) i aquells que encara havien de treballar per primera vegada (14%). Els sectors econòmics on no hi havia cap persona aturada era l’agricultura i la construcció. 
 
@@ -9408,13 +8959,11 @@ _Font: Institut d’Estadística de Catalunya_
 
 La superfície agrícola utilitzada a tot Catalunya, per l’any 1999, representa més del 36% del territori, xifra un 6,9% superior a la presentada pel conjunt de la comarca de l’Alt Empordà. La SAU del municipi de Biure es troba bastant per sota d’aquestes dues dades de referència no arribant a representar més del 19% del total de la superfície municipal. Aquest baix percentatge d’ocupació reflecteix una situació socioeconòmica on el sector primari ha anat perdent força fins a convertir-se en un sector molt secundari dins l’economia local. Bona mostra d’això és l’evolució que aquestes han sofert durant el període 1982-1999 en el que ha passat de representar el 31,9% a l’esmentat 18,9% del total de la superfície de Biure. Molt 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 280 
 
 280
 
 <!-- pàgina 283 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 diferent és l’evolució mostrada pel conjunt de la comarca de l’Alt Empordà i de Catalunya que han experimentat unes tendències a l’estabilització de la SAU, mantenint-se força estable en el cas de l’Alt Empordà i incrementant lleugerament en el cas de Catalunya. 
 
@@ -9436,7 +8985,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 284 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic 4.4.1. Evolució de la superfície agrícola utilitzada (SAU) de Biure . Any 1982, 1989, 1999 i 2006_ 
 
@@ -9466,13 +9014,11 @@ _Font: Departament d’Agricultura, Alimentació i Acció Rural_
 
 Entre les diferents tipus de conreus existents al municipi l’any 2006, els majoritaris són els herbacis amb un 69,4% del total de la superfície agrícola utilitzada. D’aquests, una bona són 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 282 
 
 282
 
 <!-- pàgina 285 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 els farratges, concretament els farratges verds i l’alfals. El segon conreu d’herbacis amb més presència de SAU al municipi de Biure eren els cereals per a gra, amb una producció de les diferents classes d’aquests cereals per a gra d’ordi, civada i melca. En canvi, el conreu d’hortalisses és poc significatiu. Les terres ocupades per conreus llenyosos també tenen una gran rellevància amb una superfície agrícola utilitzada del 27,1%. Entre aquests tipus de conreus, el més cultivat és la vinya, seguit del cultiu de l’olivera i, en menor grau, els fruiters de clima temperat, concretament presseguers i cirerers. Menor presència tenien els conreus de fruits secs com l’ametller. Finalment la superfície de terres llaurades dedicades a guarets i altres terres no ocupades és molt reduïda (0,69%). 
 
@@ -9496,7 +9042,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 286 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **4.4.2.- La ramaderia** 
 
@@ -9539,13 +9084,11 @@ Pel que fa al nombre de caps de bestiar per espècies, va experimentar un creixe
 
 Especialment destacable és la presència dels bovins amb un 43,3% del total de caps de bestiar que hi havia a Biure al 1999, seguit per l’oví amb el 29,0% i el porcí amb el 26,5%. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 284 
 
 284
 
 <!-- pàgina 287 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 El sector boví va experimentar un important augment de caps de bestiar del 75,8% entre els anys 1989 i 1999, mentre que pel període 1982-1989 es va mantenir pràcticament estable. Un altre tipus de bestiar a destacar és l’oví que va experimentar un augment progressiu del nombre de caps del 70,5%. Molt diferent es l’evolució del bestiar porcí que va mostrar un comportament fluctuant amb augments i descensos que en termes globals situa aquesta categoria per sota dels 200 caps de bestiar al 1999, quan disset anys abans havia arribat a ser pràcticament del doble. 
 
@@ -9597,7 +9140,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 288 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - Aviram: 
 
@@ -9643,7 +9185,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 289 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 mateixa manera que al conjunt de la comarca de l’Alt Empordà la presència d’aquests és molt reduïda en comparació amb l’existent al conjunt de Catalunya. A més, cal considerar que la superfície forestal de l’Alt Empordà està fonamentalment gestionada per la Generalitat, que s’encarrega del 99,9% de la superfície forestal pública, mentre el 0,1% restant (2,90 ha) són les pròpies entitats locals les que les gestionen. 
 
@@ -9683,13 +9224,11 @@ _Taula 4.5.1. Evolució del nombre d’empreses i professionals dedicats a l’a
 
 _Font: Institut d’Estadística de Catalunya_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 287 
 
 287
 
 <!-- pàgina 290 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 El nombre d’establiments d’empreses i professionals dedicats a la indústria ha oscil·lat, durant el període 1994-2002, entre el zero i els dos establiments. En el moment inicial de la sèrie hi havia un únic establiment, quantitat que va canviar a l’any següent i durant quatre anys més a dos establiments. A partir d’aquí va anar disminuint el nombre fins arribar a zero l’any 2001. 
 
@@ -9716,13 +9255,11 @@ _Font: Institut d’Estadística de Catalunya_
 
 El gràfic número 4.5.1. està realitzat amb nombres índex 100, en base a les dades de 1994. Aquest gràfic permet la comparació de l’evolució del nombre d’empreses dedicades al sector secundari de tres zones geogràfiques d’escales diferents: Catalunya, Alt Empordà i Biure. Els resultats es donen en percentatge. Les dades absolutes es troben a la taula prèvia 4.5.2. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 288 
 
 288
 
 <!-- pàgina 291 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic 4.5.1. Evolució del nombre d’empreses dedicades al sector secundari a Catalunya, Alt Empordà i Biure (percentatge). Anys 1994-2002_ 
 
@@ -9755,13 +9292,11 @@ _Font: Institut d’Estadística de Catalunya_
 
 En el Registre d’Establiments Industrials de Catalunya (REIC), on es recullen les indústries de tot Catalunya, hi ha registrada una empresa industrial al municipi de Biure anomenada 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 289 
 
 289
 
 <!-- pàgina 292 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 “Eurovenesco, SL”. La plantilla d’aquest establiment industrial és de 7 treballadors, i la seva activitat és la construcció completa, la reparació i la conservació d’edificacions. 
 
@@ -9799,7 +9334,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 293 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Les activitats industrials també poden emetre contaminants per aire o bé per focus difusos que resulten perjudicials pel medi ambient i els habitants del territori. Els controls d’aquestes emissions a l’atmosfera d’origen industrial és una funció del Departament de Medi Ambient, que actua en els següents camps: 
 
@@ -9825,13 +9359,11 @@ El sector terciari correspon a les empreses dedicades als serveis, tals com acti
 
 La majoria d’aquestes 108 persones actives treballaven a la branca de comerç i reparació, representant el 21% de la població ocupada per aquest any 2001. La resta d’aquest grup de població, el 37%, ho fan a les altres branques d’activitat terciàries, destacant els transports i comunicacions on hi treballen el 10% de la població ocupada de Biure per aquest mateix any 2001. Les altres branques d’activitat es reparteixen la població ocupada en aquest sector de la següent manera: l’hostaleria (6%), l’administració pública, defensa i SS (5%), les immobiliàries de lloguer i serveis a les empreses (5%), els altres serveis no classificats (4%), l’educació (3%), la sanitat i els serveis socials (3%) i la mediació financera (1%). 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 291 
 
 291
 
 <!-- pàgina 294 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic 4.6.1. Població ocupada de Biure segons la branca d’activitat. Any 2001_ 
 
@@ -9853,7 +9385,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 295 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic 4.6.2. Nombre d’establiments d’empreses de comerç al detall per branques d’activitat de Biure. Any 2002_ 
 
@@ -9883,13 +9414,11 @@ _Taula 4.6.1. Nombre d’establiments d’empreses de serveis (no detall) per br
 
 _Font:Institut d’Estadística de Catalunya_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 293 
 
 293
 
 <!-- pàgina 296 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Existeixen en el municipi un establiment dedicat al comerç a l’engròs, també un a la branca de l’hostaleria, un altre dedicat al transport i les telecomunicacions i un altre establiment que ofereix serveis empresarials. En canvi, hi han dos establiments de la branca d’activitat corresponent a immobiliàries i altres serveis. 
 
@@ -9922,7 +9451,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 297 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **B.- Diagnosi estratègica** 
 
@@ -9950,7 +9478,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 298 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Mobilitat obligada per motius de treball de la població de Biure. Any 2001 _(Font: Institut d’Estadística de Catalunya)_ 
 
@@ -10003,7 +9530,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 299 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Evolució de la població ocupada de Biure per grans sectors d’activitat. Any 2001 _(Font: Institut d’Estadística de Catalunya)_ 
 
@@ -10046,13 +9572,11 @@ Prototip de persona aturada:
 
 - La majoria pertanyen al sector dels serveis, <u>el 71,4% a l’any 2007.</u> 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 297 
 
 297
 
 <!-- pàgina 300 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Percentatge de població ocupada al sector primari de Biure, l’Alt Empordà i Catalunya. Anys 1991, 1996 i 2001. _(Font: Institut d’Estadística de Catalunya)_ 
 
@@ -10089,7 +9613,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 301 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Evolució del número d’explotacions i Unitats Ramaderes de Biure, en el període 1982- 1999. _(Font: Institut d’Estadística de Catalunya)_ 
 
@@ -10144,7 +9667,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 302 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |1999|2|8|
 |---|---|---|
@@ -10178,13 +9700,11 @@ Establiments d’empreses industrials per branques d’activitat _(Font: Institu
 
 La inexistència d’empreses industrials en el municipi de Biure fa que no existeixi, Ubicació de ni estigui previst en les normes subsidiràries, un sector per a la ubicació l’activitat industrial d’aquest tipus d’empreses. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 300 
 
 300
 
 <!-- pàgina 303 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Número de 3 (1 empresa d’explotació minera, 1  d’excavacions i transports, 1 explotació certificats de qualitat ramadera). ambiental 
 
@@ -10203,13 +9723,11 @@ Població ocupada de Biure en el sector terciari segons branques d’activitat. 
 <!-- Start of picture text -->
 Número d’establiments d’empreses de comerç al detall per branques d’activitat de<br>Biure. Any 2002  (Font: Institut d’Estadística de Catalunya)<br>3,5<br>3<br>3<br>2,5<br>2 2<br>Característiques  2<br>del sector<br>1,5<br>1<br>1<br>0,5<br>0<br>Productes alimentaris Articles per a la llar Productes químics Comerç NCAA<br>Núm. Establiments<br><!-- End of picture text -->
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 301 
 
 301
 
 <!-- pàgina 304 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Actualment, desembre del 2008, existeixen 2 establiments dedicats al comerç al detall: el Bar- Queviures, al qual proporciona una diversitat de productes de primera necessitat, i una fleca. _(Font: grup de participació ciutadana en la presentació de la pre- diagnosi de Biure, desembre 2008)._ 
 
@@ -10245,13 +9763,11 @@ D’altra banda, aquesta realitat es reafirma, observant que el 58% dels establi
 
 El sector de la construcció té un elevat pes en l’economia local del municipi de Biure, amb un 20,4% de la població ocupada, la qual és superior a la mitjana comarcal, d’un 15%, per l’any 2001. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 302 
 
 302
 
 <!-- pàgina 305 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 A més, existeix un elevat nombre d’empreses dedicades a la construcció, un total de 8 que representen el 34% de tots establiments instal·lats al municipi. 
 
@@ -10293,13 +9809,11 @@ Dels productes resultants de la producció agrícola de Biure cap és qualificat
 
 Durant el període 1982 a1999 el número d’explotacions ramaderes ha disminuït. No obstant, el número de caps de bestiar ha experimentat un lleuger increment. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 303 
 
 303
 
 <!-- pàgina 306 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 El fet que l’activitat ramadera no representi un pes important en l’economia del municipi de Biure, amb un reduït nombre d’explotacions ramaderes i de caps de bestiar, ha permès que el municipi no es trobi catalogat com a zona vulnerable per la contaminació de nitrats generada per fonts agràries. 
 
@@ -10333,13 +9847,11 @@ Per aquest motiu, molts dels seus habitants es desplacen fins a municipis veïns
 
 A Biure només existeix una oferta de turisme rural, al qual només disposa d’una capacitat per a 8 persones. Tanmateix, però, hi ha un elevat nombre de segones residències (el 36,1% dels habitatges en el 2001). 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 304 
 
 304
 
 <!-- pàgina 307 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **c) Diagnosi estratègica. Detecció de punts forts i punts febles** 
 
@@ -10369,15 +9881,12 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 308 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 306 
 
 306
 
 <!-- pàgina 309 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## 5.- Aspectes de sostenibilitat social 
 
@@ -10407,13 +9916,11 @@ Des de l’any 1950 fins al 2007 la població de Biure ha disminuït un 32,8% pa
 
 - 1950- 1955: aquest descens demogràfic ja porta una camí successiu d’altres anys motivat per una crisi de les fonts de riqueses locals.  L’explotació del suro, les guixeres i de les pedreres deixen de ser els recursos econòmics dels biurencs. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 307 
 
 307
 
 <!-- pàgina 310 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - 1955- 1960: en aquests cinc anys la població de Biure recupera població i es situa en 328 habitants.  Un increment impulsat per l’onada immigració que arriba a Catalunya  i a les comarques gironines. 
 
@@ -10443,7 +9950,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 311 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic 5.1.3. Evolució de la població de l’Alt Empordà. Període 1950- 2007_ 
 
@@ -10455,13 +9961,11 @@ _Font:Institut d’Estadística de Catalunya_
 
 S’observa a les gràfiques que l’evolució del poble de Biure presenta un comportament molt diferenciat a l’evolució del conjunt de la comarca i del global de Catalunya.  Mentre la comarca de l’Alt Empordà i Catalunya presenten una clara tendència al creixement, a Biure es marca una tendència de decreixement constant amb alts i baixos. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 309 
 
 309
 
 <!-- pàgina 312 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### _5.1.1.2.-  Estructura de la població_ 
 
@@ -10494,13 +9998,11 @@ HOMES                    DONES<br>84 i més<br>80 - 84<br>75 - 79<br>70 - 74<br>
 
 _Font: Institut d’Estadística de Catalunya_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 310 
 
 310
 
 <!-- pàgina 313 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 La piràmide de població de Biure presenta una estructura una mica peculiar.  La seva reduïda base indica el poc nombre d’infants del municipi, tanmateix sobresurten les dones a la franja d’edat de 10 a 14 que trenquen la tendència.  La franja d’edat d’entre 25 i 64 anys és la més pronunciada i la que té més representació en aquesta estructura de població, sobretot la part masculina que és més gran en nombre.  D’altra banda, ens queda la part alta de la piràmide, on s’hi identifiquen les persones de més de 64 anys i que tenen també un pes important en l’estructura poblacional. 
 
@@ -10551,7 +10053,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 314 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |1993|1|0|2|-3|**0**|
 |---|---|---|---|---|---|
@@ -10600,13 +10101,11 @@ A nivell internacional, el contingent d’immigrants prové dels països europeu
 
 En el cens de població del 2001 es defineix com a llar al conjunt de persones que habiten al mateix habitatge i comparteixen despeses comunes. Les unitats domèstiques són les persones que habiten a un mateix habitatge. Aquestes dades permeten extrapolar l’estil de vida i de consum de la població, així com les seves variacions. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 312 
 
 312
 
 <!-- pàgina 315 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Taula 5.1.5. Evolució de les unitats domèstiques a Biure, l’Alt Empordà i Catalunya, en percentatges. Anys 1991, 1996 i 2001_ 
 
@@ -10646,7 +10145,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 316 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **5.2.- Habitatge** 
 
@@ -10680,13 +10178,11 @@ _Font: Institut d’Estadística de Catalunya_
 
 3 Habitatge que es troba deshabitat, sense estar en estat ruïnós i no és utilitzat com habitatge principal ni com a secundari. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 314 
 
 314
 
 <!-- pàgina 317 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 La comparativa amb el comportament a nivell comarcal i de Catalunya deixa clara l’anomalia que representen els valors obtingut per l’alt Empordà.  En aquest cas concret els habitatges secundaris superen en volum als principals, fet molt lligat a la quantitat d’apartaments turístics i habitatges de segona residència ubicats principalment a la costa però també a l’interior de la comarca. 
 
@@ -10739,7 +10235,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 318 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Tampoc s’identifica, d’una forma tant evident com a la resta dels casos, el període d’activitat immobiliària de les dècades dels 60 i 70 del segle passat.  Mancaria ratificar aquesta dada durant la dècada actual donada la seva importància a nivell de l’activitat immobiliària com a sector productiu. 
 
@@ -10774,13 +10269,11 @@ _2001_
 
 _Font: Institut d’Estadística de Catalunya_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 316 
 
 316
 
 <!-- pàgina 319 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Es tracta d’una composició molt diferent a la que registra el conjunt del país, en què només una quarta part dels habitatges (25,5%) són en edificis de dues plantes com a màxim. 
 
@@ -10833,7 +10326,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 320 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 En Resum, l’estat de conservació del parc d’habitatge és molt semblant al conjunt de l’Alt Empordà i de Catalunya.  Cal destacar, però que en 10 anys l’estat dels habitatges de Biure ha millorat considerablement, sobretot superant certes deficiències. 
 
@@ -10857,13 +10349,11 @@ _Gràfic  5.2.3. Habitatges principals segons règim de tinença de Biure, Alt E
 
 _Font: Institut d’Estadística de Catalunya_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 318 
 
 318
 
 <!-- pàgina 321 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### _5.2.2.6.- Habitatges de protecció oficial_ 
 
@@ -10899,13 +10389,11 @@ El coneixement de les característiques dels habitatges es fa a través del cens
 
 Les dades indiquen que de les 19 puntualitzacions recollides, la problemàtica  de la contaminació i les males olors afecta el 32% dels habitatges, seguit per la poca neteja dels carrers (26%) i els sorolls exteriors (21%).  D’altre banda, les males comunicacions afecten l’11% dels habitatges.  Les problemàtiques amb menys representació a Biure són les poques zones verdes i la delinqüència o vandalisme, que tenen un 5% cadascuna. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 319 
 
 319
 
 <!-- pàgina 322 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic 5.2.4. Problemàtiques que presenten els habitatges principals de Biure, en percentatge. Any 2001_ 
 
@@ -10933,13 +10421,11 @@ _Taula 5.2.9. Disponibilitat de vehicles_ _<u>per habitatges, en percentatges. A
 
 _Font: Institut d’Estadística de Catalunya_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 320 
 
 320
 
 <!-- pàgina 323 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **5.3.- Telecomunicacions i Connectivitat** 
 
@@ -10973,13 +10459,11 @@ Les dades de desplegament es donen a nivell orientatiu, i el desplegament real d
 
 La informació sobre la cobertura de TDT que es publica és el resultat de simulacions per ordinador i cal considerar-la com a orientativa. Per confirmar la viabilitat d’aquest servei sempre caldrà que un tècnic instal·lador comprovi que des de la ubicació no es troba l’usuari es rep correctament el senyal TDT. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 321 
 
 321
 
 <!-- pàgina 324 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Taula 5.3.2. Recepció de les emissions de Televisió Digital Terrestre a Biure. Any 2009_ 
 
@@ -11008,7 +10492,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 325 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 57. Mapa de cobertura de telefonia mòbil a Biure. Any 2008_ 
 
@@ -11029,13 +10512,11 @@ Actualment, el desplegament i explotació de la xarxa s’està fent mitjançant
 
 El municipi de Biure, no disposa de cobertura d’ADSL i tampoc de disponibilitat comercial del servei WIMAX. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 323 
 
 323
 
 <!-- pàgina 326 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Taula 5.3.3. Cobertura de banda ampla de Biure. Any 2008_ 
 
@@ -11080,7 +10561,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 327 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **5.3.3.- Aspectes de connectivitat supramunicipal** 
 
@@ -11116,13 +10596,11 @@ L’eix  vertebrador del sistema sanitari és l’Àrea Bàsica de Salut, unitat
 
 Biure disposa d’un dispensari mèdic local situat al número 2 del carrer Font, que està regit per l’organització de l’àrea bàsica de la salut de La Jonquera. Per tant, els professionals de l’ABS de La Jonquera es desplacen fins al dispensari mèdic de Biure per tal d’oferir l’assistència mèdica als biurencs. Els horaris de visita al dispensari mèdic, amb el metge de família, la Dra. Bonet, són programades. El dilluns atenen de 13 a 15 h,  el dimecres de 9 a 11 del matí  i el divendres de 12 a 14 h. Cada quinze dies, fent coincidir amb els dimecres, es fan analítiques a 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 325 
 
 325
 
 <!-- pàgina 328 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 partir de dos quarts de vuit del matí.  Per tal de rebre atenció més especialitzada, com ara, el pediatre és necessari anar fins al CAP de La Jonquera. 
 
@@ -11154,20 +10632,17 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 329 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Mapa 58. Centres hospitalaris i centres d’atenció primària_ 
 
 
 _Font: elaboració pròpia_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 327 
 
 327
 
 <!-- pàgina 330 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **5.4.2.- Ús dels serveis mèdics i grau de satisfacció sanitària** 
 
@@ -11217,7 +10692,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 331 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ampliar els serveis a la gent gran. Aquesta dada cal tenir-la molt en compte donada l’estructura de població del municipi i la tipologia concreta de serveis que necessita aquest col·lectiu. 
 
@@ -11270,7 +10744,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 332 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |Congènites||0,10|0,15|0,15|0,20|
 |---|---|---|---|---|---|
@@ -11322,19 +10795,16 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 333 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Programa d’ajuts socials per a la infància i l’adolescència Unitat d’escolarització compartida (UEC) Centre Obert Programa d’atenció a dones víctimes de violència Tramitació targeta <u>d’aparcament per persones amb mobilitat reduïda</u> Programa suport de fisioteràpia en atenció domiciliària de serveis socials **Consell Comarcal** Ajuts per menjador escolar Consell Comarcal EAIA, Equip d’Atenció a la Infància i l’Adolescència Programa suport econòmic a famílies amb persones dependents Programa viure en família Ajuts de suport econòmic per l’acolliment residencial, centre de dia i habitatge tutelat per a gent gran Prestació no contributiva per jubilació Ajuts personalitzats a l’allotjament Ajuts complementaris a les pensions de viduïtat Servei de valoració i orientació per a persones amb disminució (CAD) Reconeixement del grau de disminució Programes d’ajudes d’atenció social a persones amb disminució Programa d’ajuts a la formació de les famílies que tenen al seu càrrec una **Departament de Benestar i** persona amb disminució **Família de la Generalitat de Catalunya** Prog de suport a l’autonomia a la pròpia llar per a persones amb disminució i/o amb problemàtica social derivada de malaltia mental Prestació no contributiva per invalidesa Títol de família nombrosa Ajuts de suport a les famílies amb infants menors de 3 anys i per a famílies nombroses amb infants menors de 6 anys Programa de renda mínima d’inserció Medalla del centenari Programa de Termalisme Social Programa de vacances per a la gent gran Reducció de l’impost de matriculació de vehicles per famílies nombroses Cases d’acolliment per a dones maltractades Residència assistida per a gent gran Servei d’Assessorament a persones amb dificultats econòmiques Repartiment d’aliments **Altres** Programa de suport a famílies i rehabilitació cognitiva per malalts d’alzheimer i altres demències Programa de suport a famílies i malalts crònics Centre Residencial per a persones disminuïdes 
 
 _Font: Elaboració pròpia a partir de la  Memòria Serveis Socials Consell Comarcal Alt Empordà 2007_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 331 
 
 331
 
 <!-- pàgina 334 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 L’equip Bàsic d’Atenció Social Primària (EBASP) en el que està inclòs Biure engloba els municipis d’Agullana, Boadella, Cantallops, Capmany, Darnius, la Vajol, Maçanet de Cabrenys, Masarac-Vilarnadal, Sant Climent Sescebes i la Jonquera. Els recursos personals d’aquest EBASP són una treballadora social i dues educadores socials, que es divideixen les tasques en funció de la població: l’educadora social desenvolupa les tasques a infància i adolescència i la treballadora social es responsabilitza de la resta de la població. Alhora també es realitzen casos en comú i treball familiar. Aquests recursos fixes es coordinen amb equips externs d’intervenció familiar (EIF), de servei de resposta urgent i de dependència quan és precís. Cadascun d’aquests equips externs també dona servei a la resta d’EBASP de la comarca. 
 
@@ -11381,7 +10851,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 335 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Tot i això, la consulta amb els tècnics del Consell Comarcal ha donat com a resultat un perfil força definit de problemàtiques detectades a Biure: econòmiques, de salut i de discapacitats, vinculades a una part de l’ampli percentatge de gent gran present al municipi. 
 
@@ -11424,13 +10893,11 @@ _Taula 5.4.8. Relació de problemàtiques detectades i treballades pels EBASP a 
 ||Altres|15|**1160**|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 333 
 
 333
 
 <!-- pàgina 336 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ||Discapacitat física<br>250||
 |---|---|---|
@@ -11474,13 +10941,11 @@ ________________________________________________________________________________
 ||Altres<br>9|**1611**|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 334 
 
 334
 
 <!-- pàgina 337 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |Problemes legals d'estrangeria|221||
 |---|---|---|
@@ -11531,13 +10996,11 @@ _Taula 5.5.2. Població segons nivell d’instrucció de Biure, l’Alt Empordà
 
 _Font: Institut d’Estadística de Catalunya_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 335 
 
 335
 
 <!-- pàgina 338 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 L’anàlisi del nivell d’instrucció de la població es realitza en base a aquelles persones majors de 10 anys, col·lectiu que representen el 98,1% de la població total del municipi. 
 
@@ -11563,13 +11026,11 @@ _Font: Enquestes de participació ciutadana_
 
 El Grau de satisfacció dels biurencs amb els equipaments educatius és força alt, el 77,78% manifesten sentir-se satisfets o molt satisfets.  Només el 22,22% mostren sentir-se poc satisfets. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 336 
 
 336
 
 <!-- pàgina 339 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic  5.5.2. Grau de necessitat de millora de l’oferta educativa a Biure, al 2008_ 
 
@@ -11587,13 +11048,11 @@ _Font: Institut d’Estadística de Catalunya_
 
 Al municipi de Biure no es desenvolupa cap tipus d’ensenyament no formal. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 337 
 
 337
 
 <!-- pàgina 340 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **5.5.3.- Educació ambiental** 
 
@@ -11634,13 +11093,11 @@ Els equipaments municipals que ofereix el municipi de Biure als seus habitants s
 
 - en el centre del casc urbà del municipi, en concret al número 2 del carrer Font, s’ubica el dispensari mèdic local que depèn de l’ABS de La Jonquera, com a tal es dóna hores amb cita prèvia als habitants de Biure per a consultes amb el metge i per sol·licitar receptes; 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 338 
 
 338
 
 <!-- pàgina 341 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - la Fonteta és una font natural que desemboca al Ricardell, en les seves proximitats es troba el tradicional rentador en el qual les dones del poble hi feien la bugada; 
 
@@ -11678,13 +11135,11 @@ El nombre d’equipaments municipals de Biure és el que es correspon a un munic
 
 L’opinió dels habitants de Biure, captada a les enquestes realitzades, respecte a la dotació i qualitat dels equipaments municipals varia segons l’element tractat.  Així doncs, l’opinió sobre 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 339 
 
 339
 
 <!-- pàgina 342 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 els equipaments sanitaris, els educatius i els esportius és, a grans trets, positiva tal i com queda indicat a la gràfiques següents. 
 
@@ -11714,13 +11169,11 @@ A Biure, els aspectes culturals destacats estan relacionats amb les festivitats 
 
 - • i a finals del mes de desembre es realitzen les quines tant pels biurencs com la gents visitant. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 340 
 
 340
 
 <!-- pàgina 343 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic 5.6.3. Valoració respecte a les possibles millores d’àmbit cultural a Biure, al 2008_ 
 
@@ -11766,7 +11219,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 344 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |2004<br>78,57<br>76,96|
 |---|
@@ -11816,7 +11268,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 345 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 que limita la velocitat en les zones urbanes a 50 km/h. 
 
@@ -11861,7 +11312,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 346 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 _Gràfic 5.7.1. Percepció estat de la via pública de Biure, al  2008_ 
 
@@ -11893,7 +11343,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 347 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **5.7.4.- Conflictivitat i nivells de convivència ciutadana** 
 
@@ -11933,13 +11382,11 @@ L’Ajuntament de Biure obra les seves portes els dilluns i els dimecres de les 
 
 Altres serveis vinculats a l’ajuntament són els relatius a l’aigua, enllumenat, gas, residus i neteja viària. En la majoria dels casos es tracta de serveis delegats o subcontractats a d’altres empreses o administracions (veure taula 5.7.2) a excepció de la neteja viària que es 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 345 
 
 345
 
 <!-- pàgina 348 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 responsabilitat directe dels agutzils municipals. En tots els casos però se’n parla més extensament en els capítols d’energia i residus respectivament, així com en el proper punt. 
 
@@ -11971,13 +11418,11 @@ El Consell Comarcal és l’encarregat de dur a terme la recollida selectiva a t
 
 El Consell Comarcal també posa a disposició dels municipis de la comarca el servei de Deixalleria comarcal que troba situada a les instal·lacions de l’Abocador comarcal. Però la 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 346 
 
 346
 
 <!-- pàgina 349 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 Deixalleria comarcal és gestionada pel mateix Consell Comarcal i per l’empresa privada GBI Serveis, SA també en règim d’explotació. 
 
@@ -12021,7 +11466,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 350 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 municipis amb menys de 5.000 habitants de tota la comarca. El Consell Comarcal de l’Alt Empordà està adherit al Sistema integrat de gestió dels residus de paper i cartró, envasos lleugers i envasos de vidre amb l’adhesió entre Ecoembes i Ecovidrio i l’Agència de Residus de Catalunya. 
 
@@ -12049,7 +11493,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 351 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **5.9.- Impacte social de declaració d’espais amb protecció especial** 
 
@@ -12068,13 +11511,11 @@ Aquesta riquesa que envolta Biure també imprimeix una petja social al municipi,
 
 Actualment s’està redactant el Catàleg de Paisatge de les comarques gironines per part de l’Observatori del Paisatge i per encàrrec per la Direcció General d’Arquitectura i Paisatge del Departament de Política Territorial i Obres Públiques amb l’objectiu de determinar i estudiar les unitats paisatgístiques. El Catàleg de Paisatge de l’Alt Empordà anirà acompanyat de la Carta del Paisatge, acabada d’adjudicar pel Consell Comarcal de l’Alt Empordà, com a instrument de concertació d’estratègies entre agents públics, privats i socials per tal de promoure la millora i conservació del paisatge, així com la qualitat de vida de les comunitats. Aquests 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 349 
 
 349
 
 <!-- pàgina 352 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 documents seran d’obligada referència per tots els plans i programes de planificació territorial i urbanística de la comarca. 
 
@@ -12082,13 +11523,11 @@ A banda, el municipi de Biure forma part del Consorci Salines- Bassegoda conjunt
 
 L’actuació del Consorci es divideix en quatre grans eixos: la protecció, restauració i millora del patrimoni natural i cultural dels municipis que en formen part; el desenvolupament sostenible local per millorar les condicions de vida de la població; l’ordenació dels usos de lleure i, per últim, afavorir el foment de l’educació ambiental i la recerca científica. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 350 
 
 350
 
 <!-- pàgina 353 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ## **B.- Diagnosi estratègica** 
 
@@ -12132,7 +11571,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 354 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 #### Habitatges familiars segons tipologia a l’any 2001 
 
@@ -12175,7 +11613,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 355 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 #### Centres de Salut 
 
@@ -12209,13 +11646,11 @@ Mapa de cobertura de telefonia mòbil
 |Biure|NO|NO|NO COBERT|NO<br>DISPONIBLE|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 353 
 
 353
 
 <!-- pàgina 356 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 El CEIP Manel de Pedrolo és el centre d’educació infantil i primària de Biure. No disposa de centre d’educació secundària, ni tampoc llar d’infants. 
 
@@ -12243,13 +11678,11 @@ Els equipaments municipals són:<br>EQUIPAMENTS MUNICIPALS<br>Tipus  Nom de l’
 <!-- Start of picture text -->
 L’Ajuntament de Biure té com a principal responsabilitat la recollida, el transport,<br>l’eliminació dels residus urbans, així com la neteja viària, l’abastament domiciliària<br>d’aigua potable i el clavegueram<br>Gràfic 5.7.2. Taula de serveis municipals<br>Subcontractació o<br>Serveis municipals delegació<br>Aigua Empresa municipal<br>Serveis municipals  Enllumenat  FECSA<br>Gas  No n’hi ha<br>Recollida residus<br>Envasos** Sersaill95<br>Paper** Sersaill95<br>Vidre** Santos Jorge S.A.<br>Fomento de construcciones<br>Rebuig*** y contratas SA<br><!-- End of picture text -->
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 354 
 
 354
 
 <!-- pàgina 357 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |***<br>Fomento de construcciones<br>|
 |---|
@@ -12298,7 +11731,6 @@ _Document I i II: Memòria descriptiva i Diagnosis estratègica_
 
 <!-- pàgina 358 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 #### 4. Cobertura  de telecomunicacions 
 
@@ -12337,13 +11769,11 @@ La pàgina web de l’ajuntament, que és gestionada des de la Diputació de Gir
 |optimitza el consum de sòl|▼Manca d’habitatges de protecció oficial|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 356 
 
 356
 
 <!-- pàgina 359 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 |▲Els serveis bàsics són a l’abast de gairebé totes|▼Deficiència en recepció de telecomunicacions:|
 |---|---|
@@ -12356,21 +11786,17 @@ ________________________________________________________________________________
 ||▼Pàgina web millorable|
 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 357 
 
 357
 
 <!-- pàgina 360 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 358 
 
 358
 
 <!-- pàgina 361 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **BIBLIOGRAFIA BÀSICA** 
 
@@ -12412,13 +11838,11 @@ ________________________________________________________________________________
 
 - **Bolós, O.** (2001): _Vegetació dels països catalans._ Col·lecció Gaia, 8. Editorial Aster. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 359 
 
 359
 
 <!-- pàgina 362 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - **Brusi, D., Pallí, B. i Roqué, C.** (2007, 2a edició): _Riscs, Atles comarcal de Catalunya. Baix Empordà_ , Generalitat de Catalunya, Institut Cartogràfic de Catalunya, Barcelona. 
 
@@ -12456,13 +11880,11 @@ ________________________________________________________________________________
 
 - **Direcció General d’Emergències i Seguretat Civil** . Subdirecció General de Prevenció i Avaluació. Plans de protecció civil de la Generalitat de Catalunya. Generalitat de Catalunya. Departament d’Interior. Secretaria de Seguretat Pública. Plans: TRANSCAT, INFOCAT, PROCICAT, PLASEQCAT, CAMCAT, NEUCAT, INUNCAT I SISMICAT. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 360 
 
 360
 
 <!-- pàgina 363 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - **DPTOP** (2008); _Pla Director Urbanístic del Sistema Urbà de Figueres_ . Generalitat de Catalunya. Departament de Política Territorial i Obres Públiques. 
 
@@ -12504,13 +11926,11 @@ ________________________________________________________________________________
 
 - **Oliver i Alonso, Josep** et al. (2007). _Anuari Econòmic Comarcal Caixa Catalunya 2007._ Caixa d’Estalvis de Catalunya. Barcelona. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 361 
 
 361
 
 <!-- pàgina 364 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 - **Olcina, J.** (2008): “ _Cambios en la consideración territorial, conceptual y de método de los riesgos naturales_ ”, _Scripta Nova, Revista Electrónica de Geografía y Ciencias Sociales_ . Vol. XII, núm. 270. Universitat de Barcelona. <u>(www.ub.es/geocrit/sn/sn270/sn-270-24.htm).</u> 
 
@@ -12548,13 +11968,11 @@ ________________________________________________________________________________
 
 - **Xarxa de Vigilància i Previsió de la Contaminació Atmosfèrica de Catalunya** (XVPCA). _Resum de la campanya de vigilància dels nivells d'ozó  troposfèric_ **.** Generalitat de Catalunya Departament de Medi i Habitatge Ambient. 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 362 
 
 362
 
 <!-- pàgina 365 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 ### **PÀGINES WEB** 
 
@@ -12612,13 +12030,11 @@ ________________________________________________________________________________
 
 <u>http://www.ecobiogas.es</u> (Empresa especialitzada en el sector del biogàs) 
 
-—————————————————————————————————————————————— _Document I i II: Memòria descriptiva i Diagnosis estratègica_ 363 
 
 363
 
 <!-- pàgina 366 -->
 
-__________________________________________________________________________________________________ A21 Biure_ 
 
 <u>http://www.eco2site.com/News/julio-03/espa%F1a-gei.asp</u> (Informe elaborat per Comissions Obreres y José Santamarta. Butlletí d’Energies Renovables. 22 de juliol, 2003). 
 

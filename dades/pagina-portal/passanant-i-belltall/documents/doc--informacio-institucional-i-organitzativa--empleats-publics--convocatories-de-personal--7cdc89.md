@@ -101,9 +101,6 @@ En la primera sessió, el tribunal va observa falta de documentació, per part d
 D’acord amb la base 9a, es va requerir a aquestes persones candidates relacionades en la taula anterior, per tal que aportin la documentació detallada, donant-les un termini de tres dies. En cas que no l’aportessin no es procedirà a la valoració dels seus mèrits. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-MARIA TERESA MACIA ARCE - DNI ** el dia 12/12/2023 a les 10:43:23, Jose Arjona Cruz - DNI ** (SIG) el dia 12/12/2023 a les 12:47:24
- i ** ANTONIO GARCIA (R: P2515100B) el dia 12/12/2023 a les 13:16:07
 ```
 
 <!-- pàgina 3 -->
@@ -151,9 +148,6 @@ El tribunal, amb l’assessorament de la Sra. Lluïsa Pascual Beltran i Alejandr
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-MARIA TERESA MACIA ARCE - DNI ** el dia 12/12/2023 a les 10:43:23, Jose Arjona Cruz - DNI ** (SIG) el dia 12/12/2023 a les 12:47:24
- i ** ANTONIO GARCIA (R: P2515100B) el dia 12/12/2023 a les 13:16:07
 ```
 
 <!-- pàgina 4 -->
@@ -190,9 +184,6 @@ Segon. PROPOSAR la constitució de la borsa de treball d’auxiliar administrati
 Tercer. FER PÚBLICA la relació esmentada i trametre-la a l’alcalde de l’Ajuntament de Passanant i Belltall. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-MARIA TERESA MACIA ARCE - DNI ** el dia 12/12/2023 a les 10:43:23, Jose Arjona Cruz - DNI ** (SIG) el dia 12/12/2023 a les 12:47:24
- i ** ANTONIO GARCIA (R: P2515100B) el dia 12/12/2023 a les 13:16:07
 ```
 
 <!-- pàgina 5 -->
@@ -210,8 +201,5 @@ A la data de la signatura electrònica,
 José Arjona i Cruz Teresa Macià i Arce Antoni Garcia i Jiménez José Arjona Cruz 2023.11.28 10:15:04 +01'00' President Vocal Secretaria Vocal 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-MARIA TERESA MACIA ARCE - DNI ** el dia 12/12/2023 a les 10:43:23, Jose Arjona Cruz - DNI ** (SIG) el dia 12/12/2023 a les 12:47:24
- i ** ANTONIO GARCIA (R: P2515100B) el dia 12/12/2023 a les 13:16:07
 ```
 

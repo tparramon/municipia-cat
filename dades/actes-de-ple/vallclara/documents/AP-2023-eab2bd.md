@@ -79,7 +79,6 @@ S'aprova l'acta de Ple de constitució per Unanimitat (2 ERC i 1 ERC).
 La corporació es dona per assabentada. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (TCAT) el dia 11/12/2023 a les 10:42:44 i Raimon Martí Arbós - DNI ** (TCAT) el dia 11/12/2023 a les 10:48:23
 ```
 
@@ -108,7 +107,6 @@ Es dóna compte, en compliment de l'article 42 del Reglament d'organització, fu
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (TCAT) el dia 11/12/2023 a les 10:42:44 i Raimon Martí Arbós - DNI ** (TCAT) el dia 11/12/2023 a les 10:48:23
 ```
 
@@ -134,7 +132,6 @@ Susanna Andreu Casasola - DNI ** (TCAT) el dia 11/12/2023 a les 10:42:44 i Raimo
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (TCAT) el dia 11/12/2023 a les 10:42:44 i Raimon Martí Arbós - DNI ** (TCAT) el dia 11/12/2023 a les 10:48:23
 ```
 
@@ -170,7 +167,6 @@ _3. Consta en l’expedient l’informe d’Intervenció on es conclou:_
 #### _Conclusions_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (TCAT) el dia 11/12/2023 a les 10:42:44 i Raimon Martí Arbós - DNI ** (TCAT) el dia 11/12/2023 a les 10:48:23
 ```
 
@@ -209,7 +205,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 S'aprova el Compte General per unanimitat (2 ERC i 1 JUNTS). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (TCAT) el dia 11/12/2023 a les 10:42:44 i Raimon Martí Arbós - DNI ** (TCAT) el dia 11/12/2023 a les 10:48:23
 ```
 
@@ -248,7 +243,6 @@ Art. 212 del Text refós de la Llei reguladora de les Hisendes Locals aprovat pe
 - La memòria: document que completa, amplia i comenta la informació continguda al balanç, en el compte de resultat econòmic patrimonial i en l’estat de liquidació del pressupost. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (TCAT) el dia 11/12/2023 a les 10:42:44 i Raimon Martí Arbós - DNI ** (TCAT) el dia 11/12/2023 a les 10:48:23
 ```
 
@@ -285,7 +279,6 @@ S'aprova la designació del càrrec de Jutge de Pau suplent per Unanimitat (2 ER
 3. Per acord de Ple celebrada el 19 de maig, es van proposar nomenar a càrrecs del Jutjat de Pau de Vallclara a Marina Roig Pijuan com a Jutgessa de Pau titular i a Manel Roig Morgades com a Jutge de Pau substitut de presentació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (TCAT) el dia 11/12/2023 a les 10:42:44 i Raimon Martí Arbós - DNI ** (TCAT) el dia 11/12/2023 a les 10:48:23
 ```
 
@@ -326,7 +319,6 @@ La regidora Sra. Emma Pérez, explica les activitats que organitzarà la Creu Ro
 - 16 novembre, viu el moment.  Matí: 10.30- 12h 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (TCAT) el dia 11/12/2023 a les 10:42:44 i Raimon Martí Arbós - DNI ** (TCAT) el dia 11/12/2023 a les 10:48:23
 ```
 
@@ -337,7 +329,6 @@ Essent les 19 hores i 45 minuts, i no havent-hi més assumptes a tractar, s'aixe
 Secretari Interventor Alcalde Susanna Andreu Casasola Raimon Martí Arbós 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (TCAT) el dia 11/12/2023 a les 10:42:44 i Raimon Martí Arbós - DNI ** (TCAT) el dia 11/12/2023 a les 10:48:23
 ```
 
@@ -390,6 +381,5 @@ CONCA DE BARBERÀ
 C/Placeta, 12 - 43439  Vallclara  Tel. 977 86 92 12   Fax. 877 05 08 35 **- ajuntament@vallclara.cat** - **<u>www.vallclara.cat</u>** NIF: P-4316000-A           Entitat núm.4315890004 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Susanna Andreu Casasola - DNI ** (TCAT) el dia 11/12/2023 a les 10:42:44 i Raimon Martí Arbós - DNI ** (TCAT) el dia 11/12/2023 a les 10:48:23
 ```

@@ -42,7 +42,6 @@ AJUNTAMENT DE BALENYÀ, representat per l’lŀlm. Alcalde-president de l’Ajun
 
 <!-- pàgina 2 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 **Ajuntament de Balenyà** 
 
@@ -67,7 +66,6 @@ Es valora l’import total de l’actuació en 457.966,33 EUR (IVA inclòs), amb
 
 <!-- pàgina 3 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 **Ajuntament de Balenyà** 
 
@@ -106,7 +104,6 @@ condicionat a l’existència de crèdit hàbil i suficient en el pressupost de 
 
 <!-- pàgina 4 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 **Ajuntament de Balenyà** 
 
@@ -135,7 +132,6 @@ No obstant l’anterior, quedarà com a romanent fins l’acabament de les obres
 
 <!-- pàgina 5 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 
 **Ajuntament de Balenyà** 
@@ -197,7 +193,6 @@ La resolució del conveni i qualsevol altre litigi o controvèrsia que se suscit
 
 <!-- pàgina 7 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 
 **Ajuntament de Balenyà** 

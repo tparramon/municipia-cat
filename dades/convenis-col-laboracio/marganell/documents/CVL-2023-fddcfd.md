@@ -24,7 +24,6 @@ Sant Salvador de Guardiola
 
 Hi
 
-Ajuntament de
 AJUNTAMENT DE MARGANELL Castellbell i el Vilar
 
 CONVENI PEL SUBMINISTRAMENT D'EMERGÈNCIA D'AIGUA POTABLE DES DEL SISTEMA
@@ -83,12 +82,9 @@ resultant un preu d'1,7668 €/m-.
 
 -
 
-Ajuntament de
-Sant Salvador de Guardiola
 
 Hi
 
-Ajuntament de
 AJUNTAMENT DE MARGANELL Castellbell i el Vilar
 
 ACORDEN
@@ -152,10 +148,7 @@ representant de cada una de les parts signants. Aquesta comissió es reunirà se
 
 Els
 
-Ajuntament de
 
-Ajuntament de
-Sant Salvador de Guardiola
 AJUNTAMENT DE MARGANELL Castellbell i el Vilar
 
 de les parts ho requereixi i tindrà per funcions:
@@ -234,8 +227,6 @@ execució seran resoltes per mutu acord de les parts.
 
 y
 
-Ajuntament de
-Sant Salvador de Guardiola
 
 €
 
@@ -243,7 +234,6 @@ AJUNTAMENT DE MARGANELL
 
 edr
 
-Ajuntament de
 Castellbell i el Vilar
 
 Els conflictes derivats de l'aplicació d'aquest conveni són competència dels òrgans de l'ordre
@@ -281,7 +271,6 @@ CAD (SIG) Drroepenieil Fech mn
 Secretària Interventora
 
 Secretària Interventora
-Sant Salvador de Guardiola
 
 Secretària Interventora
 Marganell

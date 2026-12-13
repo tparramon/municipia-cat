@@ -48,7 +48,6 @@ Restar assabentats dels assumptes de tràmit següents:
 
 <!-- pàgina 2 -->
 
-JGL210219 
 
 - Informe de l’Àrea d’Educació sobre utilització de les instal·lacions de l’escola Tiziana per a la Festa dels Racons (exp. 71/2019). 
 
@@ -70,7 +69,6 @@ JGL210219
 
 <!-- pàgina 3 -->
 
-JGL210219 
 
 <mark>-</mark> **<mark>Exp. 1242/18</mark>** <mark>.- Aprovar la proposta de compensació amb SOREA, Sociedad Regional de Abastecimiento de Aguas S.A., corresponent al 4rt. trimestre 2018, segons consta a l'expedient, i que comprèn el pagament per part de SOREA dels corresponents cànons previstos a la concessió per un import total de 10.900,59 euros i l'abonament per part de l'Ajuntament dels consums de subministrament d'aigua, per import de 10.124,08 euros, restant un saldo a favor de SOREA de 776,51 euros, a abonar per l'Ajuntament.</mark> 
 
@@ -94,7 +92,6 @@ Atesa la previsió de llarga durada de la baixa per malaltia d’una treballador
 
 <!-- pàgina 4 -->
 
-JGL210219 
 
 contractació de la Sra. C.L.V. (39.401.418A) amb efectes del dia 1 de març i fins a la reincorporació de la titular de la plaça. 
 
@@ -124,7 +121,6 @@ A proposta de l’Àrea de Medi Ambient, s’acorda:
 
 <!-- pàgina 5 -->
 
-JGL210219 
 
 Exp. 407/19 
 

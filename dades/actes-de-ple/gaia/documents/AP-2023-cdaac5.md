@@ -133,15 +133,12 @@ També es fa constar que tots els regidors electes que han de prendre possessió
 
 CODI DE L’EXPEDIENT: 265  NOM DE L’EXPEDIENT: 2023_265_PLE DE CONSTITUCIO ELECCIONS MUNICIPALS 28 DE MAIG DE 2023 
 
-Pl. Ajuntament,1  08672 **Gaià** gaia@diba.cat  Tel. 93 8390151 DIR3. L01080902
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2023/6** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE CONSTITUCIO 17 JUNY DE 2023 _03072023** (versión 2) 
 
@@ -190,17 +187,13 @@ Tenint en compte que es compleix l'exigència de l'article 195.4 de la Llei Org�
 
 El President de la Mesa pren la paraula per la formulació del jurament o promesa d’acatar la Constitució, pel que convida a tots els regidors a posar-se en peu i sol·licita que per part de la secretària es procedeixi a la lectura de la fórmula de jurament o promesa de càrrec. 
 
-CODI DE L’EXPEDIENT: 265  NOM DE L’EXPEDIENT: 2023_265_PLE DE CONSTITUCIO ELECCIONS MUNICIPALS 28 DE MAIG DE 2023 
 
-Pl. Ajuntament,1  08672 **Gaià** gaia@diba.cat  Tel. 93 8390151 DIR3. L01080902
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2023/6** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE CONSTITUCIO 17 JUNY DE 2023 _03072023** (versión 2) 
 
@@ -256,15 +249,12 @@ CODI DE L’EXPEDIENT: 265  NOM DE L’EXPEDIENT: 2023_265_PLE DE CONSTITUCIO EL
 
 - MUNICIPALS 28 DE MAIG DE 2023 
 
-Pl. Ajuntament,1  08672 **Gaià** gaia@diba.cat  Tel. 93 8390151 DIR3. L01080902
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2023/6** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_PLE CONSTITUCIO 17 JUNY DE 2023 _03072023** (versión 2) 
 
@@ -315,9 +305,7 @@ A continuació, de conformitat amb l'article 18 del TRRL i article 40.2 del Regl
 
 Seguidament, el Senyor contesta: SI HO PROMETO 
 
-CODI DE L’EXPEDIENT: 265  NOM DE L’EXPEDIENT: 2023_265_PLE DE CONSTITUCIO ELECCIONS MUNICIPALS 28 DE MAIG DE 2023 
 
-Pl. Ajuntament,1  08672 **Gaià** gaia@diba.cat  Tel. 93 8390151 DIR3. L01080902
 
 <!-- pàgina 6 -->
 
@@ -354,6 +342,4 @@ L'alcalde La secretaria
 
 Document signat electrònicament, 
 
-CODI DE L’EXPEDIENT: 265  NOM DE L’EXPEDIENT: 2023_265_PLE DE CONSTITUCIO ELECCIONS MUNICIPALS 28 DE MAIG DE 2023 
 
-Pl. Ajuntament,1  08672 **Gaià** gaia@diba.cat  Tel. 93 8390151 DIR3. L01080902

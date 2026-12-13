@@ -87,7 +87,6 @@ El termini de presentació de sol·licituds serà de **8 dies hàbils** comptats
 
 <!-- pàgina 3 -->
 
-A J U N T A M E N T D E G R A N E R A 
 
 # **Base 6. Llista d’admesos i exclosos** 
 
@@ -119,7 +118,6 @@ La puntuació de cada persona aspirant en el procés selectiu, s’obtindrà de 
 
 El Tribunal qualificador  farà pública la puntuació al tauler d’anuncis i a la pàgina web de la Corporació l’endemà de la realització de les proves (www.granera.cat) i serà proposada per ocupar el lloc de treball aquella persona aspirant que hagi obtingut la puntuació més alta en el conjunt de les proves i valoracions. 
 
-Plaça de l’Església, s/n  –  08183 GRANERA  –  Tel. 93 866 81 52  –  Fax 93 866 81 52  –  granera@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -159,7 +157,6 @@ Es faculta al Tribunal qualificador per interpretar aquestes bases i resoldre el
 
 <!-- pàgina 5 -->
 
-A J U N T A M E N T D E G R A N E R A 
 
 # **Base 11. Llista de persones aprovades i Borsa de treball.** 
 
@@ -177,5 +174,4 @@ Aquestes bases, la convocatòria i tots els actes administratius que se’n deri
 
 Granera, 22 de febrer de 2017 
 
-Plaça de l’Església, s/n  –  08183 GRANERA  –  Tel. 93 866 81 52  –  Fax 93 866 81 52  –  granera@diba.cat
 

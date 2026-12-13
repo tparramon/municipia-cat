@@ -69,7 +69,6 @@ _2. Tots els padrons municipals es gestionaran per mitjans informàtics. Les Com
 
 - DNI * (SIG) el dia 08/02/2022 a les 15:50:46, JAUME-JOSEP PUJALS PUJALS - DNI ** (SIG) el dia 09/02/2022 a les 09:23:06, Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:58:32 i DNI ** (SIG) el dia 11/02/2022 a les 10:56:04 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:58:32 i
 
 <!-- pàgina 3 -->
 
@@ -103,7 +102,6 @@ Les raons que justifiquen l’encàrrec de gestió són les següents:
 
 - DNI * (SIG) el dia 08/02/2022 a les 15:50:46, JAUME-JOSEP PUJALS PUJALS - DNI ** (SIG) el dia 09/02/2022 a les 09:23:06, Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:58:32 i DNI ** (SIG) el dia 11/02/2022 a les 10:56:04 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:58:32 i
 
 <!-- pàgina 4 -->
 
@@ -143,7 +141,6 @@ Amb motiu de l’encàrrec de la gestió informatitzada del Padró d’habitants
 
 - DNI * (SIG) el dia 08/02/2022 a les 15:50:46, JAUME-JOSEP PUJALS PUJALS - DNI ** (SIG) el dia 09/02/2022 a les 09:23:06, 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:58:32 i 
 
 DNI ** (SIG) el dia 11/02/2022 a les 10:56:04
 
@@ -217,7 +214,6 @@ La categoria de persones interessades afectades és la dels veïns del municipi 
 
 - DNI * (SIG) el dia 08/02/2022 a les 15:50:46, JAUME-JOSEP PUJALS PUJALS - DNI ** (SIG) el dia 09/02/2022 a les 09:23:06, 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:58:32 i 
 
 DNI ** (SIG) el dia 11/02/2022 a les 10:56:04
 
@@ -249,7 +245,6 @@ El contractista, que també té la condició d'encarregat del tractament, està 
 
 - DNI * (SIG) el dia 08/02/2022 a les 15:50:46, JAUME-JOSEP PUJALS PUJALS - DNI ** (SIG) el dia 09/02/2022 a les 09:23:06, Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:58:32 i DNI ** (SIG) el dia 11/02/2022 a les 10:56:04 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:58:32 i
 
 <!-- pàgina 7 -->
 
@@ -287,7 +282,6 @@ Si se’n disposa, cal facilitar, com a mínim, la informació següent:
 
 - DNI * (SIG) el dia 08/02/2022 a les 15:50:46, JAUME-JOSEP PUJALS PUJALS - DNI ** (SIG) el dia 09/02/2022 a les 09:23:06, 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:58:32 i 
 
 DNI ** (SIG) el dia 11/02/2022 a les 10:56:04
 
@@ -329,7 +323,6 @@ La comunicació s’ha de fer en un llenguatge clar i senzill i, com a mínim, c
 
 - DNI * (SIG) el dia 08/02/2022 a les 15:50:46, JAUME-JOSEP PUJALS PUJALS - DNI ** (SIG) el dia 09/02/2022 a les 09:23:06, 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:58:32 i 
 
 DNI ** (SIG) el dia 11/02/2022 a les 10:56:04
 
@@ -375,7 +368,6 @@ Això no obstant, si la Diputació de Tarragona establís un preu públic per la
 
 - DNI * (SIG) el dia 08/02/2022 a les 15:50:46, JAUME-JOSEP PUJALS PUJALS - DNI ** (SIG) el dia 09/02/2022 a les 09:23:06, Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:58:32 i DNI ** (SIG) el dia 11/02/2022 a les 10:56:04 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:58:32 i
 
 <!-- pàgina 10 -->
 
@@ -415,7 +407,6 @@ La naturalesa jurídica d’aquest Conveni és administrativa, i en el supòsit 
 
 - DNI * (SIG) el dia 08/02/2022 a les 15:50:46, JAUME-JOSEP PUJALS PUJALS - DNI ** (SIG) el dia 09/02/2022 a les 09:23:06, Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:58:32 i DNI ** (SIG) el dia 11/02/2022 a les 10:56:04 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:58:32 i
 
 <!-- pàgina 11 -->
 
@@ -429,6 +420,5 @@ La secretària general El secretari de l’Ajuntament de la Diputació de Tarrag
 
 - DNI * (SIG) el dia 08/02/2022 a les 15:50:46, JAUME-JOSEP PUJALS PUJALS - DNI ** (SIG) el dia 09/02/2022 a les 09:23:06, 
 
-Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:58:32 i 
 
 DNI ** (SIG) el dia 11/02/2022 a les 10:56:04

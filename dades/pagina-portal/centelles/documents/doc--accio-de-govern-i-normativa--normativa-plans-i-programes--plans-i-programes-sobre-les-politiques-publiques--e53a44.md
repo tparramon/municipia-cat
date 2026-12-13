@@ -89,9 +89,7 @@ El projecte pretén obtenir aquests 4 resultats :
 
 Després de la presentació de l’informe de la fase I del projecte, que incorporava la presentació de les bones pràctiques d’RSC i la proposta de comunicació de l’RSC (resultats 1 i 2), es presenta ara l’informe de diagnosi de l’actuació municipal en matèria d’RSC (resultat 3), amb els punts forts i les propostes de millora. Aquestes propostes de millora, sorgides de les sessions de treball i de l’anàlisi posterior, seran la base per elaborar el pla d’acció, que es consensuarà en una sessió participativa amb representants de tots els àmbits municipals. La finalitat és definir accions concretes a impulsar per part de l’Ajuntament per avançar en la integració de l’RS en la seva estratègia i millorar el seu comportament socialment responsable. 
 
-Pàg:   3 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 4 -->
 
@@ -125,9 +123,7 @@ Una vegada identificades totes les actuacions d’RSC, es va treballar el seu en
 
 A _l’Annex 2_ de l’informe de situació actual es troba tota la relació d’actuacions (ressaltades en verd les 35 bones pràctiques destacades). 
 
-Pàg:   4 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 5 -->
 
@@ -159,9 +155,7 @@ La dimensió de bon govern es refereix a la integració de l'RS al govern corpor
 
 - � Comunicació, diàleg i participació 
 
-Pàg:   5 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 6 -->
 
@@ -190,9 +184,7 @@ D’acord amb les voluntats polítiques manifestades en el si de l’entrevista 
 
 El bon govern és un concepte extens i complex que es desprèn del concepte d'ètica pública i que es pot resumir com un conjunt de principis, valors, normes i bones pràctiques que han de guiar l'actuació dels alts càrrecs, els càrrecs directius i la resta de treballadors del sector públic, amb l'objectiu que les administracions funcionin amb la màxima transparència i ètica pública i els serveis que presten siguin de qualitat, eficients i útils per a les persones. En aquesta línia, el comportament de l’ajuntament ha d’estar guiat per uns principis i valors ètics, que s’han de concretar en actuacions i conductes que assegurin el bon govern municipal i la satisfacció les necessitats i els interessos de la ciutadania. Analitzem, doncs, com a aspectes de responsabilitat social, el lideratge i estratègia de govern, i l’ètica municipal. 
 
-Pàg:   6 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 7 -->
 
@@ -220,9 +212,7 @@ Actualment, l’Ajuntament de Centelles, no compta amb cap mecanisme global d’
 
 L’administració electrònica ha suposat un canvi de paradigma en el concepte d’administració pública, dotant-la de nous instruments orientats a millorar la qualitat i l’agilitat de la prestació dels serveis públics. En compliment de la Llei 11/2007, d’accés electrònic dels ciutadans als serveis públics, l´Ajuntament de Centelles ha posat a disposició de la ciutadania la Seu electrònica, que permet la realització d’alguns tràmits electrònicament. 
 
-Pàg:   7 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 8 -->
 
@@ -250,9 +240,7 @@ Actualment, cada regidoria es gestiona les compres, de forma descentralitzada, s
 
 El diàleg i la participació són dos conceptes estretament vinculats amb la responsabilitat social i indispensables en el funcionament de qualsevol organització responsable. En el cas dels ajuntaments cal assegurar aquest diàleg i participació tant a nivell intern, entre àmbits funcionals, com extern, amb la ciutadania. 
 
-Pàg:   8 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 9 -->
 
@@ -278,9 +266,7 @@ Cada àrea publica els continguts segons el criteri propi i faltaria una figura 
 
 Pel que fa a la participació ciutadana, ja es treballa de manera inherent a moltes actuacions que es desenvolupen des de les diferents regidories, però tal com s’estableix explícitament al Pla de mandat, cal potenciar els mecanismes de participació ciutadana, per enfortir el lligam amb la ciutadania i fer-la partícip de la presa de decisions. 
 
-Pàg:   9 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 10 -->
 
@@ -315,9 +301,7 @@ Subdirecció de Modernització Corporativa i Publicacions Oficials Rbla. Catalun
 
 - Homogeneïtzar els criteris de disseny i incorporació de continguts al web i al Portal de transparència 
 
-Pàg:   10 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 11 -->
 
@@ -349,9 +333,7 @@ La dimensió laboral fa referència a la millora de les condicions laborals del 
 
 En la dimensió laboral sí que es detecta un nivell més baix d’actuacions d’RSC, 10, ja sigui per la mida de l’organització, que fa que es desenvolupin bones pràctiques a nivell informal, com a resultat de la confiança i la bona fe. Sí que cal, però, un replantejament de les actuacions en aquest àmbit per integrar-hi aspectes de responsabilitat social. 
 
-Pàg:   11 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 12 -->
 
@@ -386,9 +368,7 @@ Els responsables municipals són conscients que la formació millora la professi
 
 D’altra banda, i complementàriament a la formació, les accions de sensibilització tenen una importància crucial per al desenvolupament de les persones. 
 
-Pàg:   12 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 13 -->
 
@@ -423,9 +403,7 @@ En quant a l’acció social a nivell intern, es fan accions puntuals de volunta
 
 - Fomentar la formació del personal en matèria d’RSC 
 
-Pàg:   13 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 14 -->
 
@@ -475,9 +453,7 @@ Destaquen en quantitat les iniciatives responsables de la dimensió social (62 d
 
 Això fa que s’hagin identificat bones pràctiques de totes les temàtiques d’RSC, i que moltes d’elles hagin estat destacades. Així mateix, no sorgeixen tantes propostes de millora d’aquesta dimensió pel fet d’estar ja més desenvolupada. 
 
-Pàg:   14 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 15 -->
 
@@ -514,9 +490,7 @@ A nivell educatiu, destaca l’impuls de programes per la promoció de l’èxit
 
 Pel que fa a la cultura, hi ha un teixit cultural potent, amb relació contínua amb l’Ajuntament, es potencia l’ús del teatre municipal per totes les entitats i associacions del municipi i es planifica un calendari festiu anual molt intens. 
 
-Pàg:   15 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 16 -->
 
@@ -550,9 +524,7 @@ Pel que fa al foment de l’ocupació, a banda dels plans d’ocupació i la bor
 
 L’Ajuntament de Centelles, conscient dels reptes socials que té com a institució pública més propera a la ciutadania, impulsa actuacions solidàries i de cooperació al municipi. Un instrument clau és el Consell municipal de cooperació, un òrgan de participació consultiu amb temes de participació liderat per la regidoria de Cooperació que compta amb la participació d’entitats del municipi. 
 
-Pàg:   16 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 17 -->
 
@@ -589,9 +561,7 @@ Malgrat l’elevat grau de tractament dels aspectes de salut i qualitat de vida 
 
 - Organitzar campanyes internes de promoció de la salut i l’esport entre el personal municipal 
 
-Pàg:   17 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 18 -->
 
@@ -629,9 +599,7 @@ La Dimensió ambiental fa referència a la protecció del medi ambient, amb rela
 
 Cal ressaltar, també, l’elevada quantitat d’actuacions relatives al medi ambient (32 de les 130 bones pràctiques identificades), segurament degut a que la sensibilització a nivell ambiental es treballa des de fa més temps a tots nivells, tant a escala domèstica com a través de les escoles, ja sigui per requeriments legals o per la consciència general entorn dels efectes negatius de les males pràctiques sobre el nostre planeta. 
 
-Pàg:   18 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 19 -->
 
@@ -667,9 +635,7 @@ Actualment es procura que el seu manteniment sigui respectuós amb el medi ambie
 
 L’Ajuntament vetlla per la protecció de la biodiversitat a través de la col·laboració amb entitats i escoles del municipi, per assegurar la participació de la ciutadania i treballar el seu compromís amb el medi natural del municipi. Destaca la col·laboració amb les escoles i els casals d’estiu en la neteja de fonts i rius, plantació d’espècies, col·locació de nius artificials d’oreneta, etc. . 
 
-Pàg:   19 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 20 -->
 
@@ -700,9 +666,7 @@ Amb les activitats de sensibilització ambiental per la ciutadania l’Ajuntamen
 
 S’organitzen nombroses activitats de sensibilització en temes ambientals (estalvi d’aigua i energia i residus) dirigides a les escoles i a la ciutadania en general, aprofitant actes al carrer. 
 
-Pàg:   20 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 21 -->
 
@@ -724,9 +688,7 @@ També és destacable el projecte de camins escolars, que inclou propostes de ru
 
 Pel que fa a la mobilitat interurbana, s’ha presentat un estudi alternatiu a desviar la carretera entre Centelles i Hostalets de Balenyà (projecte molt car) que consisteix en una via verda per connectar les dues poblacions a peu o amb bicicleta, més segura, perquè no va pel costat de la carretera. 
 
-Pàg:   21 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 22 -->
 
@@ -772,9 +734,7 @@ Subdirecció de Modernització Corporativa i Publicacions Oficials Rbla. Catalun
 
 - Impulsar la implementació de la proposta de mobilitat entre Centelles i Hostalets de Balenyà 
 
-Pàg:   22 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 23 -->
 
@@ -810,9 +770,7 @@ Pel que fa a la dimensió econòmica, la proporció, 9, respon a la limitació d
 |_Destacades les temàtiques amb menys actuacions tre_|_ballades i/o menys des_|_tacades_|
 
 
-Pàg:   23 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 24 -->
 
@@ -840,9 +798,7 @@ Responsabilitat social empresarial
 
 Hi ha molt bona comunicació de l’Ajuntament amb les empreses dels polígons i es treballa per assegurar el seu “confort” al municipi. Malgrat això, es podria estudiar com fomentar la incorporació de criteris de responsabilitat social empresarial. 
 
-Pàg:   24 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 25 -->
 
@@ -874,9 +830,7 @@ Per complementar aquesta oferta de turisme de natura, es podria incloure en els 
 
 - Estudiar com promoure iniciatives d’RSE entre les empreses del municipi 
 
-Pàg:   25 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 26 -->
 
@@ -903,9 +857,7 @@ Subdirecció de Modernització Corporativa i Publicacions Oficials Rbla. Catalun
 
 - � Evidències de comunicació � Dissenyar alguna campanya de sensibilització del interdepartamental en el personal de l’Ajuntament en matèria d’RSC desenvolupament d’accions municipals � Fomentar la formació del personal en matèria d’RSC 
 
-Pàg:   26 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 27 -->
 
@@ -956,9 +908,7 @@ Subdirecció de Modernització Corporativa i Publicacions Oficials Rbla. Catalun
 
 - Instaurar l’energia solar com a font d’energia exclusiva de tots els equipaments municipals i eliminar el consum de combustible fòssil. 
 
-Pàg:   27 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 
 <!-- pàgina 28 -->
 
@@ -1005,7 +955,5 @@ Subdirecció de Modernització Corporativa i Publicacions Oficials Rbla. Catalun
 
 - <mark>Estudiar com promoure iniciatives d’RSE entre</mark> les empreses del municipi 
 
-Pàg:   28 de 28 
 
-Diagnosi RSC – Ajuntament de Centelles
 

@@ -51,11 +51,9 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/33** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/33_ATORGAMENT LLICÈNCIA CARRER MAJOR 26_27022025** 
 
@@ -104,7 +102,6 @@ _3. En els procediments iniciats a sol·licitud dels interessats, l'òrgan compe
 
 _4. Si algun dels subjectes als quals fa referència l'article 14.2 i 14.3 presenta la seva sol·licitud presencialment, les Administracions Públiques requeriran a l'interessat perquè l'esmeni a través de la seva presentació electrònica. A aquest_ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 2
 
@@ -155,17 +152,14 @@ _d) Si abans d’expirar el termini esmentat s’aprecia l’existència de defi
 
 _1. S’estableix l’autoliquidació com a forma de gestió del pagament provisional a compte que cal fer amb motiu de la concessió de la llicència preceptiva o de la presentació de la declaració responsable o comunicació prèvia, o de l’inici de la construcció, instal·lació o obra quan no s’hagin realitzat els tràmits esmentats; conseqüentment, el subjecte_ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 3
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/33** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/33_ATORGAMENT LLICÈNCIA CARRER MAJOR 26_27022025** 
 
@@ -220,7 +214,6 @@ DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/33_ATORGAME
 
 **SIGNAT** 28/02/2025 13:31 
 
-IDENTIFICADORS 
 
 # Núm.: **2025/33** 
 
@@ -271,7 +264,6 @@ S’informa als interessats que l’Ajuntament tractarà i guardarà les dades a
 
 **Drets-** Teniu dret a accedir, rectificar i suprimir les dades, així com qualssevol altres drets que els corresponguin **Informació Addicional** -Podeu consultar la informació addicional detallada sobre protecció de dades en la web municipal. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 5
 

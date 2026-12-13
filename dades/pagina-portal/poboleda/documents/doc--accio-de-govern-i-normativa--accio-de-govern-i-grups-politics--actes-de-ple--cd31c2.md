@@ -74,7 +74,6 @@ aj.poboledaQpoboleda.cat vvvvv.poboleda.cat
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE POBOLEDA
 
 5.- Acord increment retributiu art. 18 LPGE (16/2018, de 3 de juliol de pressupostos
 generals de l'Estat per l'any 2018)
@@ -131,12 +130,10 @@ seria de 202.929,44 euros.
 Per altra banda, la gestió de la tresoreria presenta un superàvit anual de
 95.891,06 € euros.
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.poboledaQpoboleda.cat vvvvvv.poboleda.cat
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE POBOLEDA
 
 3. La gestió pressupostària de l'entitat local mostra un resultat pressupostari
 ajustat de 96.788,53 euros, un grau d'execució del pressupost de despeses del
@@ -197,7 +194,6 @@ aj.poboledaQpoboleda.cat vvvvvv.poboleda.cat
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE POBOLEDA
 
 El Compte General se sotmetrà al Ple per a ser aprovat abans de l'1 d'octubre
 acompanyat dels informes de la comissió especial i de les reclamacions i objeccions
@@ -255,7 +251,6 @@ Les competències de la comissió especial de comptes s'entenen sens perjudici d
 que corresponen al Tribunal de Comptes i a la Sindicatura de Comptes, d'acord amb llur
 legislació específica.
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.vobotedaQpoboleda.cat vvyvvv.poboleda.cat
 
 <!-- pàgina 5 -->
@@ -320,12 +315,10 @@ l'exercici econòmic 2017, a la Sindicatura de Comptes i al Tribunal de Comptes.
 Sotmès a votació, el Ple de l'Ajuntament aprova el punt per unanimitat dels quatre (4)
 membres assistents
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.poboledaQQpoboleda.cat vvvvvv.poboleda.cat
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE POBOLEDA
 
 3.- ACORD D'APROVACIÓ DE LA MASSA SALARIAL DEL PERSONAL
 LABORAL PER L'ANY 2018.
@@ -376,12 +369,10 @@ Dos. La massa salarial del personal laboral del sector públic estatal no podrà
 experimentar un creixement superior a l'establert en l'article 18.dos d'aquesta
 Llei, sense perjudici del que pogués derivar-se de la consecució dels objectius
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.poboledaQpoboleda.cat vvvvvv.poboleda.cat
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE POBOLEDA
 
 assignats a cada departament ministerial, organisme públic, resta d'ens públics,
 societats mercantils estatals, fundacions del sector públic estatal i consorcis
@@ -442,7 +433,6 @@ aj.poboledaQQpoboleda.cat vvvvvv.poboleda.cat
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE POBOLEDA
 
 PRIMER.- Aprovar la massa salarial del personal laboral d'aquesta Entitat per a
 l'exercici 2018, la qual, en termes d'homogeneitat amb la meritada en 2017 per
@@ -493,12 +483,10 @@ de la Història
 Sotmès a votació, el Ple de l'Ajuntament aprova el punt per unanimitat dels quatre (4)
 membres assistents
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.poboledaQpoboleda.cat vvvvvv.poboleda.cat
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DE POBOLEDA
 
 5.- ACORD INCREMENT RETRIBUTIU ART. 18 LPGE (L6/2018, DE 3 DE
 JULIOL DE PRESSUPOSTOS GENERALS DE L'ESTAT PER L'ANY 2018)
@@ -554,12 +542,10 @@ Secretaria d'Estat de Funció Pública, per la que es dicten instruccions sobre 
 pagament al personal del sector públic estatal dels endarreriments
 corresponents a l'increment de l'1.590 i a l'increment addicional del 0.2590
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.poboledaQpoboleda.cat vvvvvv.poboleda.cat
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DE POBOLEDA
 
 previstos en la Llei 6/2018, de 3 de juliol, de Pressupostos Generals de l'Estat
 per l'any 2018.
@@ -612,12 +598,10 @@ la productivitat o "eficiència.
 de la Llei de l'Estatut bàsic de l'empleat públic disposa que per la validesa i eficàcia dels
 Acords és necessària la seva aprovació expressa i formal per aquests òrgans.
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 ai.poboledaQpoboleda.cat vvyvvv.poboleda.cat
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DE POBOLEDA
 
 6. Per l'exposat i com a consequència de l'actual situació econòmica i financera
 en què es troba aquest Ajuntament és possible assumir en l'exercici 2018 el
@@ -668,12 +652,10 @@ Praga, Alerta Solidària, Òmnium Cultural, la Fundació Catalunya i la Fundaci�
 de Cultura Catalana, i la col'laboració del Col-lectiu Ronda, Drets, lrídia, la Càtedra
 Enric Prat de la Riba, l'Assemblea Nacional Catalana i l'OSPDH, així com el suport de
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.poboledaQpoboleda.cat vvyvvv.poboleda.cat
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT DE POBOLEDA
 
 la Federació d'Associacions d'Advocats Europea AED i de l'Associació Europea de
 Juristes ELDH.
@@ -735,12 +717,10 @@ se pacificament a través del seu vot i la policia va atacar-la violentament. i
 darrerament, després del referèndum, s'han produit vuineracions amb molta
 intensitat, en un moment en què l'Estat ha entrat en una dinàmica d'atemoriment
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 ai.poboledaQGpoboleda.cat vvvvvv.poboleda.cat
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT DE POBOLEDA
 
 i assetjament dels plantejaments independentistes, ja siguin defensats per
 polítics, artistes, periodistes, mestres, o per la ciutadania en general. Totes
@@ -786,12 +766,10 @@ la tramitació de l'expedient i formula objecció de legalitat al reconeixement 
 TRLRHL, la qual cosa determina la suspensió de la tramitació de l'expedient (art. 216.2), i que es
 descriuen a continuació:
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.poboledaQpoboleda.cat vvyvyv.poboleda.cat
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT DE POBOLEDA
 
 RELACIÓ 07/2018 d'autorització, disposició i reconeixement d'obligacions comprensiva de les factures que s'han presentat en el registre generat d'entrada
 d'aquest sjuntament durant els mesos de juliott agosti que resten pendents de pagament
@@ -845,12 +823,10 @@ que resol la discrepància, i que es relacionen a continuació:
 SEGON.- Ordenar l'inici de l'expedient de modificació de crèdits 2/2018 per tal de dotar de crèdit
 adequat i suficient les referides obligacions al pressupost municipal.
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.poboledaQpoboleda.cat vvvvvv.poboleda.cat
 
 <!-- pàgina 15 -->
 
-AJUNTAMENT DE POBOLEDA
 
 TERCER.- Ordenar el seu pagament d'acord amb la disponibilitat de la tresoreria. "
 Sotmès a votació, el Ple de l'Ajuntament aprova el punt per unanimitat dels quatre (4)
@@ -906,7 +882,6 @@ aj.poboledaQpoboleda.cat vnmyv.poboleda.cat
 
 <!-- pàgina 16 -->
 
-AJUNTAMENT DE POBOLEDA
 
 En tot allò no previst en els apartats anteriors seran aplicables la resta de normes de
 dret administratiu i, en últim terme, les de dret privat.
@@ -961,12 +936,10 @@ MUNICIPAL
 a) El beneficiari de la llicència té el dret a l'ús i gaudi de les instal-lacions propietat de
 l'Ajuntament on s'ubica el bar/restaurant conegut com "La Closa".
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.poboledaQpoboleda.cat vvevvv.poboleda.cat
 
 <!-- pàgina 17 -->
 
-AJUNTAMENT DE POBOLEDA
 
 b) Per tal de posar en funcionament el bar/restaurant conegut com "La Closa" objecte
 de l'atorgament d'aquesta llicència, el beneficiari haurà d'aportar els elements
@@ -1021,12 +994,10 @@ import de 300,00 €.
 Aquesta garantia s'haurà de dipositar mitjançant ingrés al compte de l'Ajuntament que
 es facilitarà a tal efecte, immediatament abans de l'atorgament de la llicència.
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.poboledaQQpoboleda.cat vvvvvv.poboleda.cat
 
 <!-- pàgina 18 -->
 
-AJUNTAMENT DE POBOLEDA
 
 Si el beneficiari no constitueix la garantia definitiva en el termini indicat , se'l tindrà per
 retirat del procediment.
@@ -1084,12 +1055,10 @@ e) Que compleixo amb les obligacions tributàries i de la Seguretat Social
 - Documentació acreditativa de la. proposta segons els dels criteris de valoració
 especificats a la clàusula 9a, segons el model previst en l'Annex 2.
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.poboledaQdpoboleda.cat vvvyv.poboleda.cat
 
 <!-- pàgina 19 -->
 
-AJUNTAMENT DE POBOLEDA
 
 NOTIFICACIÓ ELECTRÒNICA
 
@@ -1140,12 +1109,10 @@ d'establiments.................0eeueniaiiiiiaiiiaianamanananininaiaiaiainiiinini
 -Organització d'actes.......................ueeuee.naaai iaia iniciaran rara fins a 5 punts
 -Personal adscrit al Servei........................02.e0eeiir riera fins a 5 punts
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.poboledaQpoboleda.cat vvvvvv.poboleda.cat
 
 <!-- pàgina 20 -->
 
-AJUNTAMENT DE POBOLEDA
 
 -Millora de l'equipament, mobiliari o parament del servei. ...........................u fins a 5 punts
 
@@ -1204,12 +1171,10 @@ OBLIGACIONS GENÈRIQUES:
 
 - — Protegir el domini públic que quedi vinculat a l'atorgament de la llicència.
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.poboledaQpoboleda.cat vvvvv.poboleda.cat
 
 <!-- pàgina 21 -->
 
-AJUNTAMENT DE POBOLEDA
 
 . —Abonarla taxa i altres despeses de conformitat amb les presents bases.
 
@@ -1279,12 +1244,10 @@ llicència, única i exclusivament.
 reparació, conservació i manteniment que s'hagin de realitzar 'en les
 instal-lacions.
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.poboledaQbpoboleda.cat vvinv.poboleda.cat
 
 <!-- pàgina 22 -->
 
-AJUNTAMENT DE POBOLEDA
 
 - No es podran emmagatzemar a les installacions substàncies perilloses,
 inflamables, verinoses o prohibides per la legislació vigent en aquesta matèria.
@@ -1357,12 +1320,10 @@ L3
 
 LI
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.poboledaQGpoboleda.cat vvvvv.poboleda.cat
 
 <!-- pàgina 23 -->
 
-AJUNTAMENT DE POBOLEDA
 
 Imposar al beneficiari de la llicència multes coercitives quan persisteixi en
 l'incompliment de les seves obligacions, sempre que hagués estat requerit
@@ -1429,12 +1390,10 @@ autoritzacions podran ser revocades unilateralment per l'Administració conceden
 qualsevol moment per raons d'interès públic, sense generar dret a indemnització, quan
 resultin incompatibles amb les condicions generals aprovades amb posterioritat,
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.poboledaQGpoboleda.cat vvvvvv.poboleda.cat
 
 <!-- pàgina 24 -->
 
-AJUNTAMENT DE POBOLEDA
 
 produeixin danys en el domini públic, impedeixin la seva utilització per a activitats de
 major interès públic o empitjorin l'ús general".
@@ -1494,7 +1453,6 @@ bon estat l'Ajuntament les donarà per rebudes. En cas contrari s'assenyalarà u
 per esmenar els defectes observats, transcorregut el qual es procedirà a aixecar
 novament l'acta de recepció.
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.poboledaQpoboleda.cat vvvvvv.poboleda.cat
 
 <!-- pàgina 25 -->
@@ -1542,6 +1500,5 @@ Josep M. Diaz Franquet Le
 
 ——— Julen barriola
 
-C/ Nou, 94 — Tel. 977 827 097 — Fax. 977 827 036 — 43376 Poboleda (Priorat)
 aj.poboledaQpoboleda.cat vvvvvv.poboleda.cat
 

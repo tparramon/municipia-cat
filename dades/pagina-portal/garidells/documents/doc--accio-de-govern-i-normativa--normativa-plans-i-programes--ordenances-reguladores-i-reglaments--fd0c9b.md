@@ -60,7 +60,6 @@ b) Els vehicles de representacions diplomàtiques, oficines consulars, agents di
 
 Així mateix, els vehicles dels organismes internacionals amb seu o oficina a Espanya i dels seus funcionaris o membres amb estatut diplomàtic c) Els vehicles respecte dels quals així es deriva d’allò que es disposa en tractats internacionals. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 3 -->
 
@@ -84,7 +83,6 @@ g) Els tractors, remolcs i semiremolcs i maquinària proveïts de la Cartilla d�
 
 El caràcter històric del vehicle s’acreditarà aportant certificació de catalogació com a tal per l’òrgan competent de la Generalitat de Catalunya. Els vehicles amb motor elèctric subjectes a aquest impost gaudiran d’una bonificació de 75% de la quota. Per gaudir d’aquesta bonificació, els interessats han d’acompanyar a l’escrit de la sol·licitud la fotocòpia de la documentació tècnica del vehicle. Als vehicles bimodals (elèctric i gasolina) se’ls aplicarà, a la 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 4 -->
 
@@ -112,7 +110,6 @@ Segon potència fiscal
 
 2.Tractors, tractocamions, tractors d’obres i serveis, tractora dels vehicles articulats, vehicles articulats, vehicles especials, màquines agrícoles, màquines autopropulsades que poden circular per les vies públiques sense ser transportades o arrossegades per altres vehicles de tracció mecànica. De menys de 16 cavalls fiscals 17,67 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 5 -->
 
@@ -140,7 +137,6 @@ El concepte de les diverses classes de vehicles i les regles per a l’aplicaci�
 
 3. En els casos de primera adquisició del vehicle l’import de la quota a exigir es prorrateja per trimestres i s’ha de satisfer la quota que correspongui als trimestres que resten per transcórrer de l’any, inclòs aquell en què es produeix l’adquisició. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 6 -->
 
@@ -160,7 +156,6 @@ Les baixes temporals per transmissió regulades al paràgraf anterior tenen una 
 
 4. En els supòsits de baixa, transferència o canvi de domicili que consta en el permís de circulació del vehicle, els subjectes passius hauran d’acreditar el 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 7 -->
 
@@ -186,5 +181,4 @@ Les modificacions produïdes per la Llei de Pressupostos Generals de l'Estat o q
 
 Aquesta ordenança fiscal, aprovada provisionalment pel Ple en sessió celebrada a 30 d’octubre de 2017 i comença a regir el dia 1 de gener de 2018, i continua vigent mentre no se n’acorda la modificació o derogació. En cas de modificació parcial, els Articles no modificats, resten vigents. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 

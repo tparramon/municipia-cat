@@ -72,7 +72,6 @@ Així com també que l’Ajuntament per la seva banda, es comprometi a assumir l
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>DECRET NÚM. 048 de 8 de maig de 2017. Mitjançant el qual es resol aprovar la relació de</u> factures 173 a 184 de 2017. 
@@ -109,7 +108,6 @@ CINQUÈ. Notificar la resolució a l'adjudicatari en el termini de deu dies a pa
 
 <!-- pàgina 3 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 ## **3. APROVAR LA CREACIÓ DE NOUS FITXERS DE PROTECCIÓ DE DADES.** 

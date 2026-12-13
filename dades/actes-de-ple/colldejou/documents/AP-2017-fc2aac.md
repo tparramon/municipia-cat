@@ -113,7 +113,6 @@ Donat que s’han  confeccionat les bases que han de regir la convocatòria.
 
 Per tot això, el Ple, per unanimitat dels  presents ( 4 vots) ACORDA: 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 3 -->
 
@@ -147,7 +146,6 @@ Ateses les Bases per a la concessió de subvencions per a l’any 2017 de la Dip
 
 Aquest Ajuntament vol contractar una línia telefònica pel desfibril·lador situat a l’edifici del consultori perquè aquest es pugui posar en contacte directament amb el telèfon d’emergències 112 en el moment que sigui utilitzat. 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 4 -->
 
@@ -185,7 +183,6 @@ Per tot això, el Ple, per unanimitat dels seus assistents (4 vots), ACORDA:
 
 2n. Comunicar a l’INE la xifra de població a 1 de gener de 2017, que resulta d’aquesta rectificació, juntament amb el fitxer que conté tots els registres dels habitants empadronats en aquest municipi a la data esmentada, als efectes del que disposa la Resolució de 25 d’octubre de 2005 d’instruccions tècniques sobre la revisió anual del padró municipal i sobre el procediment d’obtenció de la proposta de xifres oficials de població. 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 5 -->
 
@@ -221,7 +218,6 @@ La normativa aplicable és la següent:
 
 - b) L’article 72 del Reial decret 1098/2001, de 12 d’octubre, pel qual s’aprova el Reglament general de la Llei de contractes de les administracions públiques. 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat
 
 <!-- pàgina 6 -->
 
@@ -253,4 +249,3 @@ L’Alcalde explica que referent a la possible adquisició del terreny de darrer
 
 No havent-hi més punts a tractar, s’aixeca la sessió, de la qual, com a secretari, estenc aquesta acta. 
 
-Plaça Sitjar s/n.   43310 COLLDEJOU.   CIF: P-4304600-B     Tel. i Fax: 977 83 72 87    mail:  aj.colldejou@colldejou.cat

@@ -68,7 +68,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 5.- Aprovació de la sol-licitud d'incorporació a la zona de caça controlada Sort-
 Soriguera-Rialp i Tornafort de la Forest "Muntanya de Peramea", propietat de la
@@ -115,7 +114,6 @@ coneixement.
 
 Relació de Decrets d'Alcaldia:
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 
 ajuntamentebaixpallars.ddl.net
 
@@ -126,7 +124,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 sr
 
-Ajuntament de Baix Pallars
 
 Número Data Extracte Decret
 
@@ -177,7 +174,6 @@ i manteniment dels consultoris mèdics locals
 51/2016 25/05/16 Aprovació de despeses — relació núm. 5
 52/2016 — 25/05/16 Convocatòria sessió ordinària del Ple de l'Ajuntament
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -185,7 +181,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Durant el desenvolupament del punt de relació de Decrets d'Alcaldia s'incorpora la
 Sra. Teresa Doria Laguia, essent les 21:15 hores.
@@ -230,7 +225,6 @@ Vista l'escriptura de ratificació, de data 5 d'abril de 2011, davant del Sr. Vi
 Daudi Arnal, Notari de l'Il-lustre Col-legi de Notaris de Catalunya, que consta a
 l'expedient.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -240,7 +234,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ES
 
-Ajuntament de Baix Pallars
 
 Vist l'informe pericial sobre la cartografia i delimitació dels "Comunals d'Ancs",
 redactat per Ivan Afonso Jordana, tècnic redactor, col-legiat núm. 286 COAMB, en
@@ -293,8 +286,6 @@ Banyades).
 
 — No inscrit en el Registre de la Propietat.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
@@ -303,7 +294,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ss
 
-Ajuntament de Baix Pallars
 
 -— —Destinació i acord que l'ha disposat: Bé comunal per acord inicial del Ple de
 l'Ajuntament de Baix Pallars de data 31 de maig de 2016.
@@ -353,15 +343,12 @@ revisió de límits entre les dues Àrees privades de caça, iniciat pel Departa
 d'Agricultura, Ramaderia i Pesca, es fa necessari cedir provisionalment, a l'APC L-
 10.444, 76,66 ha. de l'APC L-10.602,
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 Vista la proposta de modificació dels límits de les Àrees Privades de Caça L-10.444 i
 L-10.602, redactada per Ivan Afonso, per la qual es proposa cedir 76,66 ha. a l'APC
@@ -405,7 +392,6 @@ caçadors i per tal d'evitar-lo seria convenient demanar la incorporació de la
 Muntanya de Peramea a la Zona de Caça Controlada de Sort — Soriguera - Rialp i
 Tornafort per tal que l'aprofitament cinegètic quedes regulat.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQObaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -416,7 +402,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 Es
 $
 
-Ajuntament de Baix Pallars
 
 Vist que aquesta incorporació a la Zona de Caça Controlada de Sort — Soriguera —
 Rialp i Tornafort ha d'estar condicionada al fet que només hi puguin anar les
@@ -463,15 +448,12 @@ membres de la Mesa.
 El Ple de la Corporació, per unanimitat dels membres presents, set dels set
 membres que integren la Corporació, acorda:
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 Primer.- Procedir a realitzar el sorteig públic amb l'objecte de designar al President i
 Vocals de la Mesa Electoral per les eleccions a les Corts Generals del dia 26 de juny
@@ -510,8 +492,6 @@ pel seu coneixement.
 Quart.- Comunicar el present acord a la Junta Electoral de Zona pel seu
 coneixement i als efectes oportuns.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
-ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
@@ -520,7 +500,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ds
 
-Ajuntament de Baix Pallars
 
 SETÈ.- INFORMES D'ALCALDIA.
 En aquesta sessió no es donen informes d'Alcaldia.
@@ -572,7 +551,6 @@ La Secretària
 y
 C/ Sant Sebastià, 1 — 25590 - Gerri de la Sal Tel. dd
 
-ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada

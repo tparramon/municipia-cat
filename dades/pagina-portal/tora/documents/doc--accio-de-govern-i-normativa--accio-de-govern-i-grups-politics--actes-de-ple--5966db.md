@@ -82,7 +82,6 @@ S’aproven per unanimitat.
 
 ## **<u>2.- APROVACIÓ, SI S’ESCAU, DEL CONTRACTE DE SERVEIS PER DUR A TERME EL SERVEI DE TÈCNIC INTERVENTOR PER SUPERVISAR LA REVERSIÓ DELS BÉNS I ELEMENTS AFECTES AL SERVEI D’ABASTAMENT D’AIGUA AL MUNICIPI DE TORÀ PER</u>** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -112,7 +111,6 @@ S’aprova per unanimitat dels assistents.
 |2|Anna<br>Ma<br>Sardans|***************|8.250,00 €|Supervisió de les condicions de reversió<br>de les instal·lacions afectes al Servei|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -138,7 +136,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 - c) La llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -166,7 +163,6 @@ Atès tot l’exposat, es proposa al Ple, l’adopció dels següents **ACORDS:*
 
 En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d’abril, pel què s’aprova el text refós de la Llei Municipal i de Règim Local de Catalunya (TRLMRLC), es fa constar que el resum de les intervencions i opinions emeses és el següent: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -194,7 +190,6 @@ _“PROPOSTA D’ACORD DE L’AJUNTAMENT DE TORÀ D’ADHESIÓ ALS ACORDS MARC D
 
 _I. Que per  resolució de la Presidència, del dia 20 de maig de 2015, es va acordar l’inici d’expedient de servei de pòlisses d’assegurances per les entitats locals de Catalunya, amb la denominació d'expedient 2015.04. de les quals serà prenedor el Consorci Català de Desenvolupament Local i co-prenedores aquelles administracions i/o organismes públiques, sòcies del CCDL que s'hi adhereixin._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -222,7 +217,6 @@ _VI. Que d’acord amb la contractació realitzada per EL Consorci Català de De
 
 # **_LICITACIÓ SERVEIS DE MEDIACIÓ_** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -244,7 +238,6 @@ _Per tot l’exposat, es proposa al Ple l’adopció dels següents_ **_ACORDS:_
 
 **_PRIMER_** _.- Que l’Ajuntament de Torà s’adhereix a l’Acord marc del servei de mediació d’assegurances amb destinació a les entitats locals de Catalunya (Exp. 2015.01) adjudicat a Ferrer & Ojeda, i per tant, Ferrer & Ojeda passa a tenir la condició de Mediador de l’Ajuntament._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -272,7 +265,6 @@ En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d�
 
 El Sr. Alcalde diu que el malgrat que regidor, el Sr. Joan CLOSA I VILADRICH,  ha treballat molt aquest tema el més pràctic és adherir-nos a l’acord marc de l’ACM. La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Convergència i Unió (CiU), diu que això ja hi era i ara es renova. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -306,7 +298,6 @@ _Vist que es poden fer consultes sobre l’estat d’estar al corrent d’obliga
 
 _Per a l'accés a la consulta d’aquestes dades és necessari prèviament disposar d'un conveni amb l'AEAT o estar adherit a algun conveni que autoritzi a la consulta de les dades tributàries._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -344,7 +335,6 @@ _Per tot l’exposat es proposa al Ple de la Corporació adoptar els següents_ 
 
 ## **Intervencions i opinions:** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -381,7 +371,6 @@ El Sr. Alcalde pregunta als regidors  si volen algun aclariment.
 
 La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Convergència i Unió (CiU), pregunta pel decret 140/2017. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -423,7 +412,6 @@ El Sr. Alcalde li respon que miraran d’agilitzar-ho tot però no és fàcil.
 
 - El Sr. Màrius CODINA i CLOSA, es queixa per la conducció temerària d’un vilatà. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -463,7 +451,6 @@ El Sr. Alcalde li respon que el tècnic no ho té clar , que no és un problema 
 
 El Sr. Rubén PASTOR i TOMÀS, regidor del grup municipal de Convergència i Unió (CiU), diu que és cert que ja ho havia dit. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -495,5 +482,4 @@ Magí COSCOLLOLA i ANDREU
 
 Essent les 22:40 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

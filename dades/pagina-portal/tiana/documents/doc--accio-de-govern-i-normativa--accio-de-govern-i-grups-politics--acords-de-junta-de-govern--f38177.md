@@ -46,7 +46,6 @@ JGL120122
 
 <!-- pàgina 2 -->
 
-JGL120122 
 
 # **<mark>1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ</mark>** 
 
@@ -73,7 +72,6 @@ JGL120122
 
 <!-- pàgina 3 -->
 
-JGL120122 
 
 <mark>- 118,50 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost).</mark> 
 
@@ -102,7 +100,6 @@ JGL120122
 
 <!-- pàgina 4 -->
 
-JGL120122 
 
 <mark>Exp. 1735/2019</mark> 
 
@@ -123,7 +120,6 @@ JGL120122
 
 <!-- pàgina 5 -->
 
-JGL120122 
 
 <mark>Finalitzat el procés, es va presentar una sola empresa, METROPOLITANA DE OBRAS Y PROYECTOS SL.</mark> 
 
@@ -152,7 +148,6 @@ JGL120122
 
 <!-- pàgina 6 -->
 
-JGL120122 
 
 <mark>Presidenta: Sra. Marta Martorell Camps. Vocals:</mark> 
 
@@ -174,7 +169,6 @@ JGL120122
 
 <!-- pàgina 7 -->
 
-JGL120122 
 
 <mark>si bé al formar part del preu del contracte és oportú aclarir l'exactitud del licitador ja que l'IVA ha de recollir-se necessàriament en el document de formalització del contracte, i per la incidència que té en l'àmbit tributari a l'efectuar la repercussió segons els antecedents i fonaments jurídics exposats:</mark> 
 
@@ -200,7 +194,6 @@ JGL120122
 
 <!-- pàgina 8 -->
 
-JGL120122 
 
 <mark>locals associatius a Cals Frares i entorn</mark> 
 
@@ -228,7 +221,6 @@ JGL120122
 
 <!-- pàgina 9 -->
 
-JGL120122 
 
 
 ||**VALOR**|**ACIÓ SOBRE Nº**|**2 LOCALS ASSO**|**CIATIUS**||
@@ -258,7 +250,6 @@ JGL120122
 
 <!-- pàgina 10 -->
 
-JGL120122 
 
 <mark>proposicions presentades, tenint en compte els criteris d’adjudicació assenyalats al Plec.</mark> 
 
@@ -282,7 +273,6 @@ JGL120122
 
 <!-- pàgina 11 -->
 
-JGL120122 
 
 <mark>Tiana.</mark> 
 

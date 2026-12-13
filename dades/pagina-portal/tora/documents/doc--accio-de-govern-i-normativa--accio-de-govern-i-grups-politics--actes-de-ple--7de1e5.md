@@ -99,7 +99,6 @@ Finalment, els membres de la mesa juren o prometen el càrrec, començant pel de
 
 El president de la mesa declara constituïda la corporació. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -139,7 +138,6 @@ _“Per expressió democràtica de la voluntat ciutadana, anuncio que resto a di
 
 La mesa d’edat cedeix el seu lloc a l’alcalde, qui dóna la paraula a cada cap de llista per si desitgen explicar el sentit del seu vot. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -167,5 +165,4 @@ Sr. Magí COSCOLLOLA i ANDREU
 
 Sr Joan BALCELLS SORIGUERA 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

@@ -56,8 +56,6 @@ Lourdes Bretón Díaz - DNI ** (SIG) el dia 25/01/2022 a les 08:27:27
 de desembre, d'impuls de la factura electrònica i creació del registre comptable de factures en el Sector Públic (LFE) i la normativa de desenvolupament i, en particular, que no 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Lourdes Bretón Díaz - DNI ** (SIG) el dia 25/01/2022 a les 08:27:27
 ```
 
 <!-- pàgina 3 -->
@@ -97,8 +95,6 @@ El Pla anual de control financer té com a objectius principals
 - L’adequat i correcte finançament de les activitats subvencionades. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Lourdes Bretón Díaz - DNI ** (SIG) el dia 25/01/2022 a les 08:27:27
 ```
 
 <!-- pàgina 4 -->
@@ -150,8 +146,6 @@ L’abast d’aquests treballs d’acord amb el riscos existents per a l’exerc
 - Ajut a la Societat Unió l'Argentera 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Lourdes Bretón Díaz - DNI ** (SIG) el dia 25/01/2022 a les 08:27:27
 ```
 
 <!-- pàgina 5 -->
@@ -191,8 +185,6 @@ D’acord amb els articles 220.3 del TRLRHL i 36.1 del RCIL, els informes defini
 Igualment, de conformitat amb l’article 36.2 del RCIL, la informació comptable de les entitats del sector públic local i, si s’escau, els informes d’auditoria de comptes anuals, s’hauran de publicar a la seu electrònica. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Lourdes Bretón Díaz - DNI ** (SIG) el dia 25/01/2022 a les 08:27:27
 ```
 
 <!-- pàgina 6 -->
@@ -206,8 +198,6 @@ Secretaria Intervenció
 Signat electrònicament 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Lourdes Bretón Díaz - DNI ** (SIG) el dia 25/01/2022 a les 08:27:27
 ```
 
 <!-- pàgina 7 -->
@@ -223,7 +213,5 @@ ANNEX I<br>Data inici  Data finalitzac  Responsable<br>Actuacions de caràcter p
 Plaça de l’Església, 5 – 43773 L’Argentera – Tel. 977834070 – Fax 977834081 – <u>ajuntament@argentera.cat</u> – www. argentera.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Lourdes Bretón Díaz - DNI ** (SIG) el dia 25/01/2022 a les 08:27:27
 ```
 

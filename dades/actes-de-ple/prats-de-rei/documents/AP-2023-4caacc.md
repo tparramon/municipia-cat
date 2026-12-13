@@ -116,9 +116,7 @@ Atès que en el seu escrit de remarques i observacions al repetit Compte General
 
 “ _Vaig detectar diverses anomalies greus en l’Estat d’Ingressos, entre els qual vull detectar les següents:_ 
 
-CODI DE L’EXPEDIENT: 302  NOM DE L’EXPEDIENT: 2023_302_SESSIO DE PLE EXTRAORDINARIA 07/2023 DEL 22/05/2023 
 
-Plaça Major, 1   08281 Els Prats de Rei    *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 3 -->
 
@@ -171,9 +169,7 @@ CONSIDERANT que efectivament hi hagut un error material de fet pel que fa a l’
 
 ja s’havia advertit i esmenat en la comptabilitat de l’exercici 2022. Les dades efectivament correctes son les següents: 
 
-CODI DE L’EXPEDIENT: 302  NOM DE L’EXPEDIENT: 2023_302_SESSIO DE PLE EXTRAORDINARIA 07/2023 DEL 22/05/2023 
 
-Plaça Major, 1   08281 Els Prats de Rei    *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 4 -->
 
@@ -234,9 +230,7 @@ CONSIDERANT que pel que fa a la resta de concepte d’ingressos objecte d’obse
 
 El dia 7 de gener del 2021, l’Ajuntament rep un ingrés de 48.604,44 euros, dels quals es procedeix a fer la fase I de 42.726,00 euros, tibant del RD de tancats núm. 12020/39 i una altra fase I, de 5.878,44 tibant del RD 12019/4. 
 
-CODI DE L’EXPEDIENT: 302  NOM DE L’EXPEDIENT: 2023_302_SESSIO DE PLE EXTRAORDINARIA 07/2023 DEL 22/05/2023 
 
-Plaça Major, 1   08281 Els Prats de Rei    *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 5 -->
 
@@ -275,9 +269,7 @@ Darrerament, s’ha pogut comprovar que aquesta anòmala situació en l’àrea 
 
 Per tot això, el personal del servei intervenció municipal, des del 29 d’abril de 2021 en què es va jubilar el Sr. JFN ha estat incapaç de saber amb exactitud, a que fa referencia aquest ingrés, degut a que feia una relació conjunta de les tres taxes (escombraries, guals i clavegueram) i, per tant, ens hem trobat amb un ingrés global sense disposar d’informació suficient per desglossar aquests tres conceptes d’ingressos. 
 
-CODI DE L’EXPEDIENT: 302  NOM DE L’EXPEDIENT: 2023_302_SESSIO DE PLE EXTRAORDINARIA 07/2023 DEL 22/05/2023 
 
-Plaça Major, 1   08281 Els Prats de Rei    *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 6 -->
 
@@ -322,9 +314,7 @@ Per tot això, la Comissió Especial de Comptes proposa al ple de la Corporació
 
 Vista la Plantilla orgànica que comprèn els llocs de treball reservats a funcionaris i personal laboral d’aquest Ajuntament, aprovada juntament amb el Pressupost General de 2023. 
 
-CODI DE L’EXPEDIENT: 302  NOM DE L’EXPEDIENT: 2023_302_SESSIO DE PLE EXTRAORDINARIA 07/2023 DEL 22/05/2023 
 
-Plaça Major, 1   08281 Els Prats de Rei    *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 7 -->
 
@@ -371,9 +361,7 @@ Es proposa al plenari de la corporació l’adopció dels següents
 
 **I.-** El municipi dels Prats de rei, com a normativa de planejament disposa d’un Text Refós de Normes Subsidiàries de Planejament tipus b aprovat definitivament per a ser executiu en data 25 d’octubre de 1989, unificat en un text únic verificat pel Ple de l’Ajuntament del 21 d’abril del 2006, conformat per la Comissió Territorial d’Urbanisme de Barcelona en data 22 de juny de 2006 i publicat per a la seva executivitat al DOGC del 22 de novembre de 2006, per donar compliment a la disposició transitòria vuitena del Decret Legislatiu 1/2005, de 26 de juliol, pel qual s’aprova el text refós de la llei d’Urbanisme (TRLUC). 
 
-CODI DE L’EXPEDIENT: 302  NOM DE L’EXPEDIENT: 2023_302_SESSIO DE PLE EXTRAORDINARIA 07/2023 DEL 22/05/2023 
 
-Plaça Major, 1   08281 Els Prats de Rei    *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 8 -->
 
@@ -428,9 +416,7 @@ Els objectius de la modificació puntual, doncs, són:
 
 **III.-** En data 14/11/2022 va ésser emès informe favorable per part de l’arquitecte tècnic del Consell Comarcal de l’Anoia, actuant com a tècnic de l’Ajuntament dels Prats de Rei. 
 
-CODI DE L’EXPEDIENT: 302  NOM DE L’EXPEDIENT: 2023_302_SESSIO DE PLE EXTRAORDINARIA 07/2023 DEL 22/05/2023 
 
-Plaça Major, 1   08281 Els Prats de Rei    *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 9 -->
 
@@ -489,7 +475,6 @@ El document ha estat signat per :
 
 - CODI DE L’EXPEDIENT: 302  NOM DE L’EXPEDIENT: 2023_302_SESSIO DE PLE EXTRAORDINARIA 07/2023 DEL 22/05/2023 
 
-Plaça Major, 1   08281 Els Prats de Rei    *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 10 -->
 
@@ -554,9 +539,7 @@ El document ha estat signat per :
 
 Vist que s’ha emès l’informe de Secretaria-Intervenció en relació amb la legislació aplicable i el procediment a seguir per a la modificació puntual. 
 
-CODI DE L’EXPEDIENT: 302  NOM DE L’EXPEDIENT: 2023_302_SESSIO DE PLE EXTRAORDINARIA 07/2023 DEL 22/05/2023 
 
-Plaça Major, 1   08281 Els Prats de Rei    *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 11 -->
 
@@ -603,7 +586,6 @@ CODI DE L’EXPEDIENT: 302  NOM DE L’EXPEDIENT: 2023_302_SESSIO DE PLE EXTRAOR
 
 DEL 22/05/2023 
 
-Plaça Major, 1   08281 Els Prats de Rei    *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 12 -->
 
@@ -650,9 +632,7 @@ Vist el Conveni de col·laboració pel desenvolupament del Catàleg de serveis d
 
 Atès que el Conveni contempla addendes de revisió per anualitats, vigents des de l’1 de gener de l’exercici d’aplicació, per modificacions en l’increment dels salaris del personal al servei del sector públic, en les quantitats o els serveis demanats pels ajuntaments i en funció de la repercussió de possibles ajuts d’altres administracions públiques. Atès que el Consell Comarcal de l’Anoia és un ens que té com a principal objectiu la prestació de serveis als ajuntaments de la comarca de l’Anoia, es proposa a l’Ajuntament Ple l’adopció del següent 
 
-CODI DE L’EXPEDIENT: 302  NOM DE L’EXPEDIENT: 2023_302_SESSIO DE PLE EXTRAORDINARIA 07/2023 DEL 22/05/2023 
 
-Plaça Major, 1   08281 Els Prats de Rei    *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 13 -->
 
@@ -705,9 +685,7 @@ Vista la Resolució de la Junta Electoral de Zona, que dona l’excusa presentad
 
 SECCIÓ  001 MESA U 
 
-CODI DE L’EXPEDIENT: 302  NOM DE L’EXPEDIENT: 2023_302_SESSIO DE PLE EXTRAORDINARIA 07/2023 DEL 22/05/2023 
 
-Plaça Major, 1   08281 Els Prats de Rei    *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>
 
 <!-- pàgina 14 -->
 
@@ -759,6 +737,4 @@ Exhaurit el debat dels assumptes que consten a l’ordre del dia, l’Alcaldessa
 
 Els Prats de Rei, signat electrònicament per qui s’indica. 
 
-CODI DE L’EXPEDIENT: 302  NOM DE L’EXPEDIENT: 2023_302_SESSIO DE PLE EXTRAORDINARIA 07/2023 DEL 22/05/2023 
 
-Plaça Major, 1   08281 Els Prats de Rei    *   Tel. 938698192   *   correu electronic: <u>pratsr@diba.cat</u>

@@ -108,7 +108,6 @@ SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 
 
 Per ser admesos/es en aquest procés de selecció per cobrir un lloc de treball d’auxiliar administratiu de l’Ajuntament de Passanant i Belltall, mitjançant concurs-oposició i creació d’una borsa de treball, les persones aspirants hauran de reunir els següents requisits: 
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 18/02/2019 a les 12:53:25
 
 <!-- pàgina 3 -->
 
@@ -216,7 +215,6 @@ Cal acompanyar a la sol·licitud la documentació següent:
 
 - de contractes en el cas d’haver treballat en l’empresa privada. 
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 18/02/2019 a les 12:53:25
 
 <!-- pàgina 5 -->
 
@@ -246,7 +244,6 @@ Les reclamacions presentades es resoldran en els deu dies següents a la finalit
 
 Consistirà en les fases següents: 
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 18/02/2019 a les 12:53:25
 
 <!-- pàgina 6 -->
 
@@ -282,7 +279,6 @@ Per cada mes complet.........................0,10 punts.
 
 **Total puntuació màxima .....  2 punts** 
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 18/02/2019 a les 12:53:25
 
 <!-- pàgina 7 -->
 
@@ -332,7 +328,6 @@ Es comptarà el nivell més elevat.
 
 # **Puntuació màxima: 0,25 punts** 
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 18/02/2019 a les 12:53:25
 
 <!-- pàgina 8 -->
 
@@ -366,7 +361,6 @@ Per realitzar aquestes proves, el tribunal  comptarà amb l’assessorament de p
 
 Acabada la qualificació del aspirants, la Comissió publicarà una llista amb la relació de les persones aspirants per ordre de puntuació. 
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 18/02/2019 a les 12:53:25
 
 <!-- pàgina 9 -->
 
@@ -402,7 +396,6 @@ Es constituirà una Comissió Tècnica d’Avaluació (CTA) formada pels membres
 
 <u>President/a:</u> El secretari interventor i un suplent que serà un empleat d’altres administracions pertanyents a la mateixa o superior categoria a la plaça objecte de la convocatòria i un suplent. <u>Primer Vocals:</u> un representats de escola administració pública i el seu suplent 
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 18/02/2019 a les 12:53:25
 
 <!-- pàgina 10 -->
 
@@ -434,7 +427,6 @@ L’alcaldessa
 
 M. Carme Amenós i Fabregat 
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 18/02/2019 a les 12:53:25
 
 <!-- pàgina 11 -->
 
@@ -474,7 +466,6 @@ Signatura
 
 **Sra. Alcaldessa de l'Ajuntament de Passanant i Belltall** 
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 18/02/2019 a les 12:53:25
 
 <!-- pàgina 12 -->
 
@@ -490,7 +481,6 @@ SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 
 |(Indicar: institució, activitat, data inici i final<sup>**i**</sup>**,**jornada i torn)|
 
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 18/02/2019 a les 12:53:25
 
 <!-- pàgina 13 -->
 
@@ -504,7 +494,6 @@ SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 
 |(Indicar: tipus de curs, hores lectives, i empresa o institució a on s’ha realitzat)|
 
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 18/02/2019 a les 12:53:25
 
 <!-- pàgina 14 -->
 
@@ -514,7 +503,6 @@ SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 
 <!-- Start of picture text -->
  Titulacions de cicles formatius de grau i graus universitaris relacionats amb disseny gràfic,<br>promoció turística i la comunicació<br>(Indicar: tipus de cicle, nota)<br>Coneixement de llengua catalana<br>(Indicar: Data del certificat de llengua catalana nivell C2 del MERC)<br>Acreditació de competència en tecnologia de la informació i la comunicació ACTIC<br>(Indicar: Nivell)<br><!-- End of picture text -->
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 18/02/2019 a les 12:53:25
 
 <!-- pàgina 15 -->
 
@@ -535,7 +523,6 @@ SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 
 
 - i  Format de data: dd/mm/aaaa. Exemple: 01/01/2019. ii  Format de data: dd/mm/aaaa. Exemple: 01/01/2019. 
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 18/02/2019 a les 12:53:25
 
 <!-- pàgina 16 -->
 
@@ -565,7 +552,6 @@ Tema 5. L'Administració pública: concepte i principis. La divisió de poders i
 
 Tema 6. Les activitats de l’Administració pública. Els principis de l’activitat administrativa. Classificació material: activitat de limitació, de foment i de servei públic. Altres formes d’activitat administrativa: econòmica, arbitral, planificadora i inspectora. Els principis de transparència i bon govern. 
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 18/02/2019 a les 12:53:25
 
 <!-- pàgina 17 -->
 
@@ -595,7 +581,6 @@ Tema 16. El règim jurídic de la funció pública catalana. Les bases del règi
 
 Tema 17. La funció pública local: selecció i provisió de llocs. Adquisició i pèrdua de la condició de funcionari. 
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 18/02/2019 a les 12:53:25
 
 <!-- pàgina 18 -->
 
@@ -609,5 +594,4 @@ Tema 19. El dret tributari a l’administració local. Els tributs: concepte, na
 
 Tema 20. Els impostos: concepte i principis. Els impostos directes. Els impostos indirectes. Taxes i contribucions especials. Els preus públics. 
 
-SIGNAT ELECTRÒNICAMENT PER: Maria Carme Amenós Fabregat - DNI ** (SIG) el dia 18/02/2019 a les 12:53:25
 

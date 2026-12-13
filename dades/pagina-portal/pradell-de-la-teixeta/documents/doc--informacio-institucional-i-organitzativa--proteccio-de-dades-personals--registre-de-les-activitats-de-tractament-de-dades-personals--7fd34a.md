@@ -76,7 +76,6 @@ Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de 
 
 Registre d’Activitats de Tractament 27-01-2025 Edició: 1 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **INDEX** 
 
@@ -118,9 +117,7 @@ Ajuntament de Pradell de la Teixeta
 |**34. LLICÈNCIES / COMUNICACIONS URBANÍSTIQUES ................................................................................79**|
 
 
-Model Versió : 28 
 
-Página **2** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
@@ -141,9 +138,7 @@ Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de 
 |**45. TAULETES AMB SIGNATURA BIOMÈTRICA.............................................**|**.......................**|**.........................99**|
 
 
-Model Versió : 28 
 
-Página **3** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en 
 
@@ -151,17 +146,14 @@ data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:
 
 <!-- pàgina 6 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>Parts intervinents</mark>** 
 
 #### **Responsable del tractament** 
 
-Ajuntament de Pradell de la Teixeta 
 
 Carrer de Dalt, 19   43774 Pradell de la Teixeta 
 
@@ -181,19 +173,15 @@ C/ Pere Martell, núm. 2 43001 Tarragona A/e:    protecciodades.municipis@dipta.
 
 Telèfon: 977-29-66-99 
 
-Model Versió : 28 
 
-Página **4** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 7 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>1. PLE i COMISSIÓ ESPECIAL DE COMPTES</mark>** 
 
@@ -251,19 +239,15 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **5** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 8 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **Termini previst per suprimir les diferents categories de dades** 
 
@@ -279,19 +263,15 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **6** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 9 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -353,19 +333,15 @@ Enllaç a la informació:
 
 <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio-documental/cnaatd/</u> 
 
-Model Versió : 28 
 
-Página **7** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 10 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -373,9 +349,7 @@ Registre d’Activitats de Tractament
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **8** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en 
 
@@ -383,11 +357,9 @@ data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:
 
 <!-- pàgina 11 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -443,15 +415,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Es conservaran durant el temps necessari per complir amb la finalitat per a la qual es van demanar i per determinar les possibles responsabilitats que es puguin derivar d'aquesta finalitat i del tractament de les dades. És aplicable el que disposa la normativa d'arxius i documentació. 
 
-Model Versió : 28 
 
-Página **9** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 12 -->
 
-Edició: 1 
 
 Ajuntament de Pradell de la Teixeta Registre d’Activitats de Tractament 27-01-2025 
 
@@ -461,9 +430,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **10** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en 
 
@@ -471,11 +438,9 @@ data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:
 
 <!-- pàgina 13 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>4. CÀRRECS PÚBLICS (NOMENAMENTS, REGISTRE D’INTERESSOS,...)</mark>** 
 
@@ -549,19 +514,15 @@ Usos també amb fins històrics, estadístics i científics.
 
 - Dades bancàries 
 
-Model Versió : 28 
 
-Página **11** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 14 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -605,19 +566,15 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **12** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 15 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -675,19 +632,15 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **13** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 16 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -707,19 +660,15 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **14** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 17 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>6. CONVENIS I TERRITORI</mark>** 
 
@@ -779,19 +728,15 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. Registre de convenis. 
 
-Model Versió : 28 
 
-Página **15** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 18 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -815,19 +760,15 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **16** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 19 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -883,19 +824,15 @@ Dades tractades:
 
 Jutjats 
 
-Model Versió : 28 
 
-Página **17** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 20 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -929,19 +866,15 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **18** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 21 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>8. GESTIÓ DEL PATRIMONI</mark>** 
 
@@ -1001,19 +934,15 @@ Gestió del patrimoni de l'Ajuntament (béns patrimonials i de domini públic): 
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **19** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 22 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -1083,19 +1012,15 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 - permanent. 
 
-Model Versió : 28 
 
-Página **20** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 23 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -1113,19 +1038,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **21** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 24 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>9. PADRÓ D’HABITANTS</mark>** 
 
@@ -1181,19 +1102,15 @@ c) Domicili habitual, amb la referència cadastral
 
 #### **Categories de persones destinatàries** 
 
-Model Versió : 28 
 
-Página **22** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 25 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -1233,19 +1150,15 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **23** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 26 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>10 ELECCIONS</mark>** 
 
@@ -1301,7 +1214,6 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
 
 <!-- Start of picture text -->
@@ -1311,11 +1223,9 @@ Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de 
 
 <!-- pàgina 27 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -1335,19 +1245,15 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **25** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 28 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>11. CONTRACTES</mark>** 
 
@@ -1411,19 +1317,15 @@ Usos també amb fins històrics, estadístics i científics
 
 #### **Categories de persones destinatàries** 
 
-Model Versió : 28 
 
-Página **26** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 29 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Sindicatura de comptes. Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. Registre de contractes. Perfil del contractant. Plataforma de contractació. 
 
@@ -1455,19 +1357,15 @@ Termini: deu anys per a tota la documentació aportada pel licitador que resulti
 
 ● **Codi TAAD 638** Operacions de crèdit per a inversions. **Resolució:** Destrucció total en el termini de sis anys des de la data de remissió del Compte General de l’exercici de cancel·lació del crèdit a la Sindicatura de Comptes 
 
-Model Versió : 28 
 
-Página **27** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 30 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -1479,9 +1377,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **28** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en 
 
@@ -1489,11 +1385,9 @@ data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:
 
 <!-- pàgina 31 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -1547,19 +1441,15 @@ Quan es pugui realitzar la  comunicació de dades conforme a l’article 6 del R
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **29** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 32 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -1577,19 +1467,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **30** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 33 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -1645,19 +1531,15 @@ Dades tractades:
 
 No es comunicaran les dades, tret que hi hagi una obligació legal. 
 
-Model Versió : 28 
 
-Página **31** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 34 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -1679,15 +1561,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **32** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 35 -->
 
-Edició: 1 
 
 Ajuntament de Pradell de la Teixeta Registre d’Activitats de Tractament 27-01-2025 
 
@@ -1745,19 +1624,15 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **33** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 36 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -1771,15 +1646,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **34** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 37 -->
 
-Edició: 1 
 
 Ajuntament de Pradell de la Teixeta Registre d’Activitats de Tractament 27-01-2025 
 
@@ -1835,19 +1707,15 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
-Model Versió : 28 
 
-Página **35** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 38 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -1883,19 +1751,15 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **36** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 39 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -1953,19 +1817,15 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **37** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 40 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -1997,9 +1857,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **38** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
@@ -2007,7 +1865,6 @@ Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de 
 
 27-01-2025 Edició: 1 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -2071,19 +1928,15 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **39** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 42 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -2137,19 +1990,15 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **40** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 43 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>18. ESTRUCTURA, ORGANITZACIÓ I PLANIFICACIÓ DELS RH</mark>** 
 
@@ -2207,19 +2056,15 @@ Dades tractades:
 
 #### **Categories especials de dades** : No 
 
-Model Versió : 28 
 
-Página **41** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 44 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -2247,19 +2092,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **42** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 45 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -2321,19 +2162,15 @@ Gestió dels processos de selecció  i provisió del personal de l'Ajuntament Us
 
 -Circumstància aplicable: RGPD: 9.2.b) Tractament necessari per complir obligacions i per exercir els drets específics del responsable del tractament o l’interessat, en l’àmbit del dret laboral i de la seguretat i la protecció social 
 
-Model Versió : 28 
 
-Página **43** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 46 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **Categories de persones destinatàries** 
 
@@ -2369,19 +2206,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **44** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 47 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>20. GESTIÓ RRHH</mark>** 
 
@@ -2435,19 +2268,15 @@ Dades tractades:
 
 - Telèfon 
 
-Model Versió : 28 
 
-Página **45** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 48 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 - Nom i cognoms 
 
@@ -2515,19 +2344,15 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 En la tramitació d’expedients  per assetjament, No es cedeixen dades a tercers. Accés restringit de les dades a les persones que gestionen la prevenció i tractament de 
 
-Model Versió : 28 
 
-Página **46** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 49 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 l’assetjament laboral. En cas que els fets siguin delictius es posarà en coneixement del Ministeri fiscal i si s’escau en coneixements de l’autoritat administrativa corresponent. 
 
@@ -2561,19 +2386,15 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Termini: 10 anys des de la data de jubilació o defunció del treballador o treballadora 
 
-Página **47** de **100** 
 
-Model Versió : 28 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 50 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 **Codi TAAD 086: Identificació del personal al servei de l’Administració pública (llistes de personal i targetes identificatives).** Avaluació: Disposició: eliminació total quan s'hagi exhaurit el termini d'ús establert. 
 
@@ -2607,19 +2428,15 @@ Ajuntament de Pradell de la Teixeta
 
 **Codi TAAD 801: Expedients d’inspecció de treball** . Avaluació: Disposició: eliminació total. Termini: deu anys. 
 
-Model Versió : 28 
 
-Página **48** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 51 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -2645,19 +2462,15 @@ Registre d’Activitats de Tractament
 
 **Codi TAAD 1006: Negociació col·lectiva de les condicions de treball dels empleats públics.** Avaluació: Disposició: conservació permanent de les actes i eliminació total de la resta de documentació. Termini: quatre anys des de la signatura de l’acta 
 
-Model Versió : 28 
 
-Página **49** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 52 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -2677,19 +2490,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **50** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 53 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>21. SUBVENCIONS</mark>** 
 
@@ -2751,19 +2560,15 @@ Sindicatura de comptes; Base Nacional de Subvencions; Registre de Subvencions de
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **51** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 54 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -2791,15 +2596,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **52** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 55 -->
 
-Edició: 1 
 
 Ajuntament de Pradell de la Teixeta Registre d’Activitats de Tractament 27-01-2025 
 
@@ -2853,19 +2655,15 @@ Sindicatura de Comptes de la Generalitat de Catalunya, Tribunal de Comptes, Mini
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
-Model Versió : 28 
 
-Página **53** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 56 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -2901,19 +2699,15 @@ Pel que fa als terminis de conservació s’aplicaran els que es corresponen a l
 
 **Codi TAAD 587: Càrrecs domiciliats a entitats bancàries.** Resolució: Destrucció total en el termini d’un any 
 
-Página **54** de **100** 
 
-Model Versió : 28 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 57 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -2943,19 +2737,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **55** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 58 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -3015,19 +2805,15 @@ Usos també amb fins històrics, estadístics i científics.
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **56** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 59 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -3063,19 +2849,15 @@ Pel que fa als terminis de conservació s’aplicaran els que es corresponen a l
 
 **Codi TAAD 584: Fraccionament i/o ajornaments de deutes tributaris.** Avaluació: Disposició: eliminació total. Termini: 6 anys, comptats des de la data de remissió a la Sindicatura de Comptes o òrgans de control extern 
 
-Model Versió : 28 
 
-Página **57** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 60 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 **Codi TAAD 600: Expedients de liquidació de l’impost sobre l’increment del valor dels terrenys urbans.** Avaluació: Disposició: eliminació total. Termini: sis anys, comptats des de la remissió dels comptes anuals a la Sindicatura de Comptes o òrgans de control extern. 
 
@@ -3105,19 +2887,15 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Página **58** de **100** 
 
-Model Versió : 28 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 61 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>24. CONTROL D’ARMES</mark>** 
 
@@ -3175,15 +2953,12 @@ No es preveuen
 
 Es conservaran durant el temps necessari per complir amb la finalitat per a la qual es van demanar i per determinar les possibles responsabilitats que es puguin derivar d'aquesta 
 
-Model Versió : 28 
 
-Página **59** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 62 -->
 
-Edició: 1 
 
 Ajuntament de Pradell de la Teixeta Registre d’Activitats de Tractament 27-01-2025 
 
@@ -3197,9 +2972,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **60** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en 
 
@@ -3207,11 +2980,9 @@ data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:
 
 <!-- pàgina 63 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>25. MOBILITAT, SENYALITZACIÓ I ESTACIONAMENT</mark>** 
 
@@ -3269,19 +3040,15 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Página **61** de **100** 
 
-Model Versió : 28 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 64 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -3307,19 +3074,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **62** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 65 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -3375,15 +3138,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **63** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 66 -->
 
-Edició: 1 
 
 27-01-2025 
 
@@ -3407,19 +3167,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **64** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 67 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>27. REGISTRE D’ANIMALS</mark>** 
 
@@ -3473,19 +3229,15 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **65** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 68 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **Termini previst per suprimir les diferents categories de dades** 
 
@@ -3499,19 +3251,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **66** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 69 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>28. GOSSOS PERILLOSOS</mark>** 
 
@@ -3573,19 +3321,15 @@ Usos també amb fins històrics, estadístics i científics
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **67** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 70 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -3605,15 +3349,12 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **68** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 71 -->
 
-Edició: 1 
 
 Ajuntament de Pradell de la Teixeta Registre d’Activitats de Tractament 27-01-2025 
 
@@ -3675,15 +3416,12 @@ No es preveuen
 
 Es conservaran durant el temps necessari per complir amb la finalitat per a la qual es van demanar i per determinar les possibles responsabilitats que es puguin derivar d'aquesta finalitat i del tractament de les dades. És aplicable el que disposa la normativa d'arxius i documentació 
 
-Model Versió : 28 
 
-Página **69** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 72 -->
 
-Edició: 1 
 
 27-01-2025 
 
@@ -3695,9 +3433,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **70** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en 
 
@@ -3705,7 +3441,6 @@ data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:
 
 <!-- pàgina 73 -->
 
-Edició: 1 
 
 Ajuntament de Pradell de la Teixeta Registre d’Activitats de Tractament 27-01-2025 
 
@@ -3759,19 +3494,15 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **71** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 74 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -3805,19 +3536,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **72** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 75 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>31. PLANEJAMENT URBANÍSTIC I PROJECTES D’URBANITZACIÓ</mark>** 
 
@@ -3871,19 +3598,15 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 28 
 
-Página **73** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 76 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -3923,19 +3646,15 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **74** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 77 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>32. GESTIÓ URBANÍSTICA</mark>** 
 
@@ -3991,19 +3710,15 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 28 
 
-Página **75** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 78 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -4023,19 +3738,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **76** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 79 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>33. OCUPACIONS TEMPORALS VIA PÚBLICA</mark>** 
 
@@ -4081,19 +3792,15 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 28 
 
-Página **77** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 80 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -4121,19 +3828,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **78** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 81 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>34. LLICÈNCIES / COMUNICACIONS URBANÍSTIQUES</mark>** 
 
@@ -4193,19 +3896,15 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
-Model Versió : 28 
 
-Página **79** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 82 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -4247,19 +3946,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **80** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 83 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>35. PROTECCIÓ LEGALITAT URBANÍSTICA</mark>** 
 
@@ -4317,19 +4012,15 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **81** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 84 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -4369,19 +4060,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **82** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 85 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>36. ACTIVITATS</mark>** 
 
@@ -4445,19 +4132,15 @@ Usos també amb fins històrics, estadístics i científics
 
 #### **Categories de persones destinatàries** 
 
-Model Versió : 28 
 
-Página **83** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 86 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
@@ -4509,19 +4192,15 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **84** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 87 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -4591,19 +4270,15 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **85** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 88 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **Termini previst per suprimir les diferents categories de dades** 
 
@@ -4621,19 +4296,15 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **86** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 89 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>38. CEMENTIRIS</mark>** 
 
@@ -4695,19 +4366,15 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **87** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 90 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -4753,19 +4420,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **88** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 91 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>39. SERVEIS CULTURALS, ESPORTS, LLEURE I JOVENTUT</mark>** 
 
@@ -4823,19 +4486,15 @@ Circumstància aplicable: RGPD 9.2.g) tractament necessari per raons d’interè
 
 #### **Categories de persones destinatàries** 
 
-Model Versió : 28 
 
-Página **89** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 92 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -4859,19 +4518,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **90** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 93 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -4925,19 +4580,15 @@ Els titulars de les xarxes socials són responsables dels usos i finalitats que 
 
 #### **Categories especials de dades** : NO 
 
-Model Versió : 28 
 
-Página **91** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 94 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -4961,19 +4612,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **92** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 95 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -5019,19 +4666,15 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Es conservaran durant el temps necessari per complir amb la finalitat per a la qual es van demanar i per determinar les possibles responsabilitats que es puguin derivar d'aquesta 
 
-Model Versió : 28 
 
-Página **93** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 96 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -5047,19 +4690,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **94** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 97 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>42. CANAL INTERN ALERTES</mark>** 
 
@@ -5101,15 +4740,12 @@ Després de la petició de supressió, les dades podran quedar bloquejades duran
 
 Quan hagin transcorregut 3 mesos a partir que es rep la denúncia, sense iniciar actuacions d’investigació (tret que la finalitat de la conservació sigui deixar en evidència el 
 
-Model Versió : 28 
 
-Página **95** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 98 -->
 
-Edició: 1 
 
 Ajuntament de Pradell de la Teixeta Registre d’Activitats de Tractament 27-01-2025 
 
@@ -5123,9 +4759,7 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **96** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en 
 
@@ -5133,11 +4767,9 @@ data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:
 
 <!-- pàgina 99 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>43. VIDEOVIGILÀNCIA / ALARMA AMB FOTOS</mark>** 
 
@@ -5191,19 +4823,15 @@ Es conserven com a màxim un mes, excepte comunicació a Forces i Cossos de segu
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **97** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 100 -->
 
-Edició: 1 
 
 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 Registre d’Activitats de Tractament 
 
@@ -5257,19 +4885,15 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **98** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 101 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **<mark>45. TAULETES AMB SIGNATURA BIOMÈTRICA</mark>** 
 
@@ -5313,19 +4937,15 @@ Les dades no es comuniquen a tercers excepte a l'autoritat administrativa o judi
 
 Les dades es conserven en la UE. 
 
-Model Versió : 28 
 
-Página **99** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 
 <!-- pàgina 102 -->
 
-Edició: 1 
 
 Registre d’Activitats de Tractament 27-01-2025 
 
-Ajuntament de Pradell de la Teixeta 
 
 #### **Termini previst per suprimir les diferents categories de dades** 
 
@@ -5341,9 +4961,7 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'Avaluació d’Impacte en Protecció de Dades del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **100** de **100** 
 
 Transcripció del decret número 2025-0000018 de l'ens Ajuntament de Pradell de la Teixeta signat per: LOURDES ALUJA MATAS - DNI *** (TCAT) en data: 19/02/2025 `SIGNAT ELECTRÒNICAMENT PER: ACTIO el dia 19/02/2025 a les 19:49:06`
 

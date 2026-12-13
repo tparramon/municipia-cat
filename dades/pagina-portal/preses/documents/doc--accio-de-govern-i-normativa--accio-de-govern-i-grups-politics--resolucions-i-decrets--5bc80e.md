@@ -61,7 +61,6 @@ D’acord amb això exposat,
 
 DOCUMENT DEC Codi Segur de Verificació: dff81d64-937a-404f-9267 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13715204 Data d'impressió: 22/10/2021 12:08:31 Pàgina 2 de 2 
 
-EXPEDIENT X2021000476 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 27/08/2021 14:27 2.- Ajuntament de les Preses. 2021DECR000057 27/08/2021 
 
@@ -132,7 +131,6 @@ Les Preses, a la data de la signatura electrònica.
 
 <!-- pàgina 5 -->
 
-EXPEDIENT X2021000556 
 
 DOCUMENT DEC Codi Segur de Verificació: 852fc62c-8132-49ac-93a3 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13653384 Data d'impressió: 22/10/2021 12:08:33 Pàgina 1 de 2 
 
@@ -171,7 +169,6 @@ Ateses les determinacions dels articles 184.1 i 185 del Reial decret legislatiu 
 
 DOCUMENT DEC Codi Segur de Verificació: 852fc62c-8132-49ac-93a3 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13653384 Data d'impressió: 22/10/2021 12:08:33 Pàgina 2 de 2 
 
-EXPEDIENT X2021000556 
 
 SIGNATURES 1.- Rafael Berga Vayreda (TCAT) (Secretari - Interventor), 20/08/2021 09:06 
 
@@ -190,7 +187,6 @@ Signat electrònicament,
 
 DOCUMENT DEC Codi Segur de Verificació: be0176aa-4778-4785-926a <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13650863 Data d'impressió: 22/10/2021 12:08:34 Pàgina 1 de 12 
 
-EXPEDIENT X2021000386 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/08/2021 13:39 2.- Ajuntament de les Preses. 2021DECR000054 19/08/2021 
 
@@ -221,7 +217,6 @@ Nom persones  Telèfon  Càrrec<br><!-- End of picture text -->
 
 DOCUMENT DEC Codi Segur de Verificació: be0176aa-4778-4785-926a <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13650863 Data d'impressió: 22/10/2021 12:08:34 Pàgina 2 de 12 
 
-EXPEDIENT X2021000386 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/08/2021 13:39 2.- Ajuntament de les Preses. 2021DECR000054 19/08/2021 
 
@@ -246,7 +241,6 @@ En relació a la zona de l’aparcament dels Noguers i del Mas Codella deixar co
 
 DOCUMENT DEC Codi Segur de Verificació: be0176aa-4778-4785-926a <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021 <mark>_</mark> Data d'impressió: 22/10/2021 12:08:34 Pàgina 3 de 12 
 
-EXPEDIENT X2021000386 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/08/2021 13:39 2.- Ajuntament de les Preses. 2021DECR000054 19/08/2021 
 
@@ -269,7 +263,6 @@ Alta política va ser la qualificació que la censura franquista va donar al fil
 
 DOCUMENT DEC Codi Segur de Verificació: be0176aa-4778-4785-926a <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13650863 Data d'impressió: 22/10/2021 12:08:34 Pàgina 4 de 12 
 
-EXPEDIENT X2021000386 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/08/2021 13:39 2.- Ajuntament de les Preses. 2021DECR000054 19/08/2021 
 
@@ -294,7 +287,6 @@ L’Esbart de Rubí recorda i homenatja a Manuel Cubeles a través de dos dels s
 
 DOCUMENT DEC Codi Segur de Verificació: be0176aa-4778-4785-926a <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13650863 Data d'impressió: 22/10/2021 12:08:34 Pàgina 5 de 12 
 
-EXPEDIENT X2021000386 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/08/2021 13:39 2.- Ajuntament de les Preses. 2021DECR000054 19/08/2021 
 
@@ -317,7 +309,6 @@ L’Esbart de Rubí recorda i homenatja a Manuel Cubeles a través de dos dels s
 
 DOCUMENT DEC Codi Segur de Verificació: be0176aa-4778-4785-926a <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13650863 Data d'impressió: 22/10/2021 12:08:34 Pàgina 6 de 12 
 
-EXPEDIENT X2021000386 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/08/2021 13:39 2.- Ajuntament de les Preses. 2021DECR000054 19/08/2021 
 
@@ -344,7 +335,6 @@ Què hi ha més tradicional que un mur? LÓNG té com a eix conceptual i de movi
 
 DOCUMENT DEC Codi Segur de Verificació: be0176aa-4778-4785-926a <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13650863 Data d'impressió: 22/10/2021 12:08:34 Pàgina 7 de 12 
 
-EXPEDIENT X2021000386 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/08/2021 13:39 2.- Ajuntament de les Preses. 2021DECR000054 19/08/2021 
 
@@ -371,7 +361,6 @@ La Festa al Parc és una passejada popular al so de la música i el ritme de la 
 
 DOCUMENT DEC Codi Segur de Verificació: be0176aa-4778-4785-926a <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13650863 Data d'impressió: 22/10/2021 12:08:34 Pàgina 8 de 12 
 
-EXPEDIENT X2021000386 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/08/2021 13:39 2.- Ajuntament de les Preses. 2021DECR000054 19/08/2021 
 
@@ -418,7 +407,6 @@ Dijous 26 d’agost a les 11.15h
 
 DOCUMENT DEC Codi Segur de Verificació: be0176aa-4778-4785-926a <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021 <mark>_</mark> Data d'impressió: 22/10/2021 12:08:34 Pàgina 9 de 12 
 
-EXPEDIENT X2021000386 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/08/2021 13:39 2.- Ajuntament de les Preses. 2021DECR000054 19/08/2021 
 
@@ -459,7 +447,6 @@ Els espectacles públics i les activitats recreatives de caràcter extraordinari
 
 DOCUMENT DEC Codi Segur de Verificació: be0176aa-4778-4785-926a <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13650863 Data d'impressió: 22/10/2021 12:08:34 Pàgina 10 de 12 
 
-EXPEDIENT X2021000386 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/08/2021 13:39 2.- Ajuntament de les Preses. 2021DECR000054 19/08/2021 
 
@@ -484,7 +471,6 @@ L’article 200 del Decret Legislatiu 2/2003, de 28 d’abril, pel qual s'aprova
 
 DOCUMENT DEC Codi Segur de Verificació: be0176aa-4778-4785 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13650863 Data d'impressió: 22/10/2021 12:08:34 Pàgina 11 de 12 
 
-EXPEDIENT X2021000386 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/08/2021 13:39 2.- Ajuntament de les Preses. 2021DECR000054 19/08/2021 
 
@@ -515,7 +501,6 @@ D’acord amb els fets i fonaments de dret exposats, aquesta Alcaldia resol:
 
 DOCUMENT DEC Codi Segur de Verificació: be0176aa-4778-4785-926a <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13650863 Data d'impressió: 22/10/2021 12:08:34 Pàgina 12 de 12 
 
-EXPEDIENT X2021000386 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/08/2021 13:39 2.- Ajuntament de les Preses. 2021DECR000054 19/08/2021 
 
@@ -538,7 +523,6 @@ Les Preses, data de la signatura electrònica.
 
 DOCUMENT DEC Codi Segur de Verificació: 39f6192e-6a82-4ea8-b79e <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13632303 Data d'impressió: 22/10/2021 12:08:35 Pàgina 1 de 2 
 
-EXPEDIENT X2021000567 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/08/2021 12:20 2.- Ajuntament de les Preses. 2021DECR000053 19/08/2021 
 
@@ -573,7 +557,6 @@ D’acord amb els fets i fonaments de dret exposats, DECRETO:
 
 DOCUMENT DEC Codi Segur de Verificació: 39f6192e-6a82-4ea8-b79e <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13632303 Data d'impressió: 22/10/2021 12:08:35 Pàgina 2 de 2 
 
-EXPEDIENT X2021000567 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 19/08/2021 12:20 2.- Ajuntament de les Preses. 2021DECR000053 19/08/2021 
 
@@ -592,7 +575,6 @@ Signat electrònicament,
 
 <!-- pàgina 21 -->
 
-EXPEDIENT X2021000557 
 
 DOCUMENT DEC Codi Segur de Verificació: 399130b8-6fe9-4d41-ab29 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13580480 Data d'impressió: 22/10/2021 12:08:36 Pàgina 1 de 4 
 
@@ -627,7 +609,6 @@ _La ràtio màxima d’ocupació d’aquest pis és de dues (2) persones. No obs
 
 DOCUMENT DEC Codi Segur de Verificació: 399130b8-6fe9-4d41-ab29 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13580480 Data d'impressió: 22/10/2021 12:08:36 Pàgina 2 de 4 
 
-EXPEDIENT X2021000557 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 10/08/2021 14:31 2.- Ajuntament de les Preses. 2021DECR000052 10/08/2021 
 
@@ -658,7 +639,6 @@ _Es deixa constància que l’Ajuntament ha gestionat i costejat al seu càrrec 
 
 DOCUMENT DEC Codi Segur de Verificació: 399130b8-6fe9-4d41-ab29 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13580480 Data d'impressió: 22/10/2021 12:08:36 Pàgina 3 de 4 
 
-EXPEDIENT X2021000557 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 10/08/2021 14:31 2.- Ajuntament de les Preses. 2021DECR000052 10/08/2021 
 
@@ -695,7 +675,6 @@ _5ª) La finalització del termini de vigència del conveni subsrit entre l’Ag
 
 DOCUMENT DEC Codi Segur de Verificació: 399130b8-6fe9-4d41-ab29 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13580480 Data d'impressió: 22/10/2021 12:08:36 Pàgina 4 de 4 
 
-EXPEDIENT X2021000557 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 10/08/2021 14:31 2.- Ajuntament de les Preses. 2021DECR000052 10/08/2021 
 
@@ -716,7 +695,6 @@ DOCUMENT DEC Codi Segur de Verificació: 2c465a1b-d5ce-4d07-bc51 <mark>-</mark> 
 
 ÒRGAN CONTRACTACIÓ SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 03/08/2021 11:57 2.- Ajuntament de les Preses. 2021DECR000051 03/08/2021 
 
-EXPEDIENT X2021000544 
 
 
 **Núm. de Decret i Data: 2021DECR000051 03/08/2021** 
@@ -755,7 +733,6 @@ _Una d'aquestes accions és el projecte Parelles de Ball que té com a objectiu 
 
 DOCUMENT DEC Codi Segur de Verificació: 2c465a1b-d5ce-4d07-bc51 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13505458 Data d'impressió: 22/10/2021 12:08:37 Pàgina 2 de 4 
 
-EXPEDIENT X2021000544 
 
 
 _dansa._ 
@@ -792,7 +769,6 @@ _Anirà a càrrec  també de l'ajuntament la coorganització de les activitats a
 
 DOCUMENT DEC Codi Segur de Verificació: 2c465a1b-d5ce-4d07 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13505458 Data d'impressió: 22/10/2021 12:08:37 Pàgina 3 de 4 
 
-EXPEDIENT X2021000544 
 
 ÒRGAN 
 
@@ -843,7 +819,6 @@ D’acord amb això exposat, aquesta Alcaldia, resol:
 
 DOCUMENT DEC Codi Segur de Verificació: 2c465a1b-d5ce-4d07-bc51 <mark>-</mark> Origen: Administració Identificador document original: ES_L01081000_2021_13505458 Data d'impressió: 22/10/2021 12:08:37 Pàgina 4 de 4 
 
-EXPEDIENT X2021000544 
 
 SIGNATURES 1.- Pere Vila Frigola (TCAT) (Alcalde), 03/08/2021 11:57 2.- Ajuntament de les Preses. 2021DECR000051 03/08/2021 
 

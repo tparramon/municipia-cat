@@ -204,7 +204,6 @@ pública.
 
 DOCUMENT DEC 
 
-EXPEDIENT X2022000060 
 
 Codi Segur de Verificació: Origen: Ciutadà Identificador document original Data d'impressió: 30/03/2023 14:32 37 Pàgina 4 de 15 
 
@@ -320,7 +319,6 @@ Vetllar per la seguretat i salut en el seu lloc de treball, utilitzant adequadam
 
 DOCUMENT DEC 
 
-EXPEDIENT X2022000060 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -362,7 +360,6 @@ Els/les aspirants que tinguin la condició de persones amb discapacitat hauran
 
 DOCUMENT DEC 
 
-EXPEDIENT X2022000060 
 
 Codi Segur de Verificació Origen: Ciutadà Identificador document original Data d'impressió: 30/03/2023 14:32 37 Pàgina 7 de 15 
 
@@ -400,7 +397,6 @@ Tots els requisits exigits s’hauran de posseir el dia de finalització del ter
 
 DOCUMENT DEC Codi Segur de Origen: Ciutadà Identificador document original: Data d'impressió: 30/03/2023 14:32 37 Pàgina 8 de 15 
 
-EXPEDIENT X2022000060 
 
 ÒRGAN 
 
@@ -583,7 +579,6 @@ d'acord amb l'article 24 de Llei 40/2015, d'1 d'octubre, de règim jurídic del 
 
 DOCUMENT DEC 
 
-EXPEDIENT X2022000060 
 
 Codi Segur de Verificació Origen: Ciutadà Identificador document original: Data d'impressió: 30/03/2023 14:32 37 Pàgina 11 de 15 
 
@@ -626,7 +621,6 @@ Els aspirants seran convocats a l’exercici de coneixements de llengua catalana
 
 DOCUMENT DEC Codi Segur de Verificació: Origen: Ciutadà Identificador document original: Data d'impressió: 30/03/2023 14:32 37 Pàgina 12 de 15 
 
-EXPEDIENT X2022000060 
 
 ÒRGAN 
 
@@ -684,7 +678,6 @@ Caldrà aportar el corresponent certificat de serveis prestats de l’administra
 
 DOCUMENT DEC Codi Segur de Verificació: Origen: Ciutadà Identificador document original: Data d'impressió: 30/03/2023 14:32 37 Pàgina 13 de 15 
 
-EXPEDIENT X2022000060 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- Eduard Llorà Cullet (TCAT), 30/03/2023 14:15 
 
@@ -723,7 +716,6 @@ Es valoraran si versen sobre matèries relaciones amb l’administració públic
 
 DOCUMENT DEC Codi Segur de Verificació: Origen: Ciutadà Identificador document original: Data d'impressió: 30/03/2023 14:32 37 Pàgina 14 de 15 
 
-EXPEDIENT X2022000060 
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- Eduard Llorà Cullet (TCAT), 30/03/2023 14:15 
 
@@ -757,7 +749,6 @@ En l'exercici de la funció pública atribuïda a la plaça a la qual ha estat d
 
 DOCUMENT DEC 
 
-EXPEDIENT X2022000060 
 
 Codi Segur de Verificació Origen: Ciutadà Identificador document original: Data d'impressió: 30/03/2023 14:32 37 Pàgina 15 de 15 
 

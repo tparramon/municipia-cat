@@ -70,7 +70,6 @@ Pl. Sant Miquel, 15, Tel. 977819167 vvvvvv.margalef.org
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE MARGALEF
 
 de drets fonamentals, la censura d'internet i de mitjans de comunicació, la violació del secret
 postal, les detencions de càrrecs públics, querelles i processos judicials contra el govern, la
@@ -120,12 +119,9 @@ pacífica l'1 d'octubre, l'empresonament dels líders de la societat civil, el g
 forces policials que encara es manté a Catalunya i la intervenció i congelació dels comptes de la
 Generalitat de Catalunya.
 
-Pl. Sant Miquel, 15, Tel. 977819167 vvvvvv.margalef.org
-43371 - MARGALEF (Tarragona) Fax 977819360 aj.margalefGaltanet.org
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE MARGALEF
 
 El Govern espanyol i els partits polítics que li donen suport continuen optant per la via de la
 repressió i la vulneració de drets enlloc d'escoltar el clam del poble i les institucions de Catalunya
@@ -185,12 +181,10 @@ sobirania nacional i la indissoluble unitat de la Nació espanyola.
 Publicada en el BOE núm. 256, de data 24 d'octubre de 2017, i per tant produeix efectes
 d'aquesta data (Art. 38 de la Ley Orgànica 2/1979, de 3 de octubre, del Tribunal Constitucional)
 
-Pl. Sant Miquel, 15, Tel. 977819167 vvvvvv.margalef.org
 43371 - MARGALEF (Tarragona) Fax 977819360 aj.margalefQaltanet.org
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE MARGALEF
 
 2) Llei 20/2017, del 8 de setembre, de transitorietat jurídica i fundacional de la República
 (DOGC 8/9/2017) té per objectiu garantir la seguretat jurídica, així com la successió ordenada de
@@ -210,6 +204,4 @@ disset minuts, de la qual com a Secretari, estenc aquesta acta.
 L'Alcalde, La Secretària interventora,
 Joaquim Vila Gi Elena Gisb j
 
-Pl. Sant Miquel, 15, Tel. 977819167 vvvvvv.margalef.org
-43371 - MARGALEF (Tarragona) Fax 977819360 aj.margalefGaltanet.org
 

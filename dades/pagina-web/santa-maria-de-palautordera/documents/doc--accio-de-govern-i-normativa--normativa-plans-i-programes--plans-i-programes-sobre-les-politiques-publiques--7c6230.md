@@ -147,9 +147,7 @@ L’any 2006, es van crear, sota la dependència del Departament de Medi Ambient
 
 Seguint els acords i directrius presos en la Carta de Leipzig la Comissió Europea ha posat en funcionament el "Pacte d'Alcaldes i alcaldesses". Constituït formalment el 29 de gener del 2008, el Pacte d'alcaldes/alcaldesses és la iniciativa fins ara més ambiciosa de 
 
-Pàg. 8 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 9 -->
 
@@ -163,9 +161,7 @@ El PAES és doncs el document que traça el full de ruta dels governs locals per
 
 Com a primera estructura de suport que es va crear, la Diputació de Barcelona promou l’adhesió dels municipis de la província al Pacte d’Alcaldes/alcaldesses, ofereix suport econòmic i tècnic als municipis per complir les obligacions derivades de l’adhesió al Pacte i desenvolupa instruments per ajudar a la realització de les inversions necessàries per assolir els objectius de reducció de GEH. 
 
-Pàg. 9 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 11 -->
 
@@ -209,9 +205,7 @@ Fòrum PAA AG21 Santa Maria de Palautordera – abril 2007
 
 _Font: Agenda 21 Santa Maria de Palautordera._ 
 
-Pàg. 11 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 12 -->
 
@@ -244,9 +238,7 @@ La població es troba repartida en 12 nuclis, amb la conseqüent dispersió que 
 
 La Tordera travessa el terme municipal, essent el principal dels diversos eixos de drenatge que davallen de les faldes del Montseny cap a la depressió del Vallès estructurant l’orografia del terme. El nucli principal de 
 
-Pàg. 12 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 13 -->
 
@@ -263,9 +255,7 @@ El nucli de Santa Maria sembla ser que es va originar entre els segles XII i XII
 
 A mitjans del segle XX és produeix una important expansió urbana amb l’obertura de nous carrers i l’emplaçament de cases senyorials i d’estiueig. També és l’època en que s’inicia la implantació industrial a la vora de la Tordera. En la dècada dels 60, el fenomen de les segones residències arriba al municipi amb la generació de les primeres urbanitzacions residencials fora dels nuclis urbans però relativament pròximes: el Virgili, a tocar de Sant Celoni; els Bruguers, a l’oest de Santa Maria... Més endavant apareixen les urbanitzacions totalment desvinculades del nucli com Can Pagà o Can Bosc, properes a les vies de comunicació. Les segones residències i, per tant, un percentatge important de població són característiques a tenir en compte en el municipi. 
 
-Pàg. 13 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 14 -->
 
@@ -299,9 +289,7 @@ Malgrat això, el teixit urbanístic al municipi es continua caracteritzant per 
 
 Les estimacions fetes per a la revisió del pla general xifren el nombre actual d’habitatges (2008) al municipi en uns 4.400. 
 
-Pàg. 14 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 15 -->
 
@@ -331,9 +319,7 @@ _Font: Ajuntament_
 
 _FONT: Auditoria ambiental_ 
 
-Pàg. 15 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 16 -->
 
@@ -369,9 +355,7 @@ La dinàmica de creixement enregistrada en aquesta darrera dècada és comú a m
 
 Les previsions del POUM, en procés de redacció, pren com a xifra de projecció de la població els 11.500 habitants en l’horitzó 2022, que es correspon a un escenari de creixement mitjà formulat a partir de la hipòtesi d’un ritme de creixement anual del 2,5% en els primers anys i una reducció quinquennal d’un quart de punt. 
 
-Pàg. 16 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 17 -->
 
@@ -397,9 +381,7 @@ L’evolució del producte interior brut ha estat a l’alça en els dos anys en
 
 _Font: 2001 i 2006, IDESCAT; resta d’anys estimat a partir de la taxa de variació interanual del PIB comarcal publicat per la Caixa de Catalunya, Anuari econòmic comarcal 2008._ 
 
-Pàg. 17 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 18 -->
 
@@ -438,9 +420,7 @@ Pel que fa a altres mitjans de transport col·lectiu, el municipi és servit per
 
 El Consell comarcal disposa d’una ruta de transport escolar no obligatori a l’escola Fontmartina. Aquesta ruta va des de la urbanització el Bosc, passant pel Temple i fins l’escola; fa dos viatges diaris d’anada i tornada durant el curs escolar. Segons les dades recollides, el transport escolar 
 
-Pàg. 18 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 19 -->
 
@@ -458,9 +438,7 @@ El parc de vehicles ha tendit a l’alça en els darrers 10 anys, tanmateix, l�
 
 _Font: elaboració pròpia a partir de l’IDESCAT_ 
 
-Pàg. 19 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 20 -->
 
@@ -500,9 +478,7 @@ Part del municipi s’abasta de la xarxa de Sant Celoni, segons les dades de l�
 
 Pel que fa al sanejament, l’EDAR Santa Maria de Palautordera és titularitat de l’Ajuntament, hi s’hi connecta el nucli de Sant Esteve de Palautordera 
 
-Pàg. 20 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 21 -->
 
@@ -522,9 +498,7 @@ Pel que fa a l’evolució del consum, el volum total ha anat a l’alça des de
 
 > 1 A efectes dels càlculs per a l’inventari d’emissions, s’han considerat compensats el consums energètic  atribuïble a Sant Esteve amb el que es deriva a Sant Celoni. 
 
-Pàg. 21 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 22 -->
 
@@ -550,9 +524,7 @@ Aquestes dues fraccions, rebuig i FORM, són gestionades directament per l’Aju
 
 La generació de residus ha tingut una tendència a l’alça des del 2007. Tanmateix, cal dir que la taxa de generació per habitant ha disminuït i que s’han incrementat el volum de recollida selectiva, sobretot des de la implantació de la recollida selectiva de la FORM. 
 
-Pàg. 22 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 23 -->
 
@@ -590,9 +562,7 @@ L’estructura orgànica de l’Ajuntament comprèn unes 16 àrees que es distri
 ||Igualtat d’oportunitats|
 
 
-Pàg. 23 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 24 -->
 
@@ -622,9 +592,7 @@ La brigada municipal efectua tasques de neteja i manteniment de la via pública,
 
 El transport públic urbà es duu a terme a través de l’empresa Sagalés. 
 
-Pàg. 24 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 25 -->
 
@@ -648,9 +616,7 @@ La taula següent resumeix la distribució de competències municipals en matèr
 |Residus|Serveis municipals<br>-Servei municipal i coordinació<br>amb el Consorci GRVO: tècnica<br>de medi ambient.<br>-Recollida i tractament: CESPA,<br>CGRVO.|
 
 
-Pàg. 25 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 26 -->
 
@@ -665,9 +631,7 @@ _MARC GENERAL DEL PAES DE SANTA MARIA DE PALAUTORDERA_
 
 _Font: Elaboració pròpia a partir de la informació proporcionada per l’ajuntament_ 
 
-Pàg. 26 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 27 -->
 
@@ -694,9 +658,7 @@ _Font: Diputació de Barcelona._
 
 Pel que fa a l’abast temporal, els compromisos de reducció per al 2020 es fixen en base a les emissions generades l’any 2005, considerat l’any de referència per la UE. Així mateix, el pacte requereix una revisió biennal que permeti seguir la tendència i avaluar l’eficàcia de les mesures proposades. L’anàlisi de les emissions, doncs, s’ha fet per aquests dos anys: 2005 i 2007. Tanmateix, s’ha analitzat tota la sèrie temporal de 
 
-Pàg. 27 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 28 -->
 
@@ -732,9 +694,7 @@ Les dades de partida per a l’anàlisi es detallen a continuació.
 
    - Domèstic 61% 
 
-Pàg. 28 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 29 -->
 
@@ -770,9 +730,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 
    - Any 2005: un 25% de la despesa en euros s’ha assignat a gasolina i un 75% a gasoil A. 
 
-Pàg. 29 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 30 -->
 
@@ -798,9 +756,7 @@ _INVENTARI D’EMISSIONS_
 
    - Potabilització: aigua subministrada al municipi de cadascun dels dos sistemes: Ter – Llobregat (ETAP Cardedeu) i de la Tordera (ETAP Sant Esteve de Palautordera) i aplicació de factors de consum elèctric per m<sup>3</sup> . S’ha considerat el mateix consum en les dues plantes, a partir de les dades proporcionades en la metodologia de la Diputació de Barcelona per a l’ETAP Ter. 
 
-Pàg. 30 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 31 -->
 
@@ -829,9 +785,7 @@ L’estimació de les emissions s’ha fet aplicant a cadascun dels consums ener
 
 _Extret de Diputació de Barcelona, Metodologia per a la redacció del PAES_ 
 
-Pàg. 31 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 32 -->
 
@@ -851,9 +805,7 @@ _Extret de Diputació de Barcelona, Metodologia per a la redacció del PAES_
 
 _Extret de Diputació de Barcelona, Metodologia per a la redacció del PAES_ 
 
-Pàg. 32 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 33 -->
 
@@ -894,9 +846,7 @@ _Taula 3.1: Indicadors de consum energètic en l’àmbit municipi. 2005 i 2007.
 |**15. Intensitat energètica loca**|**1,00**|kWh/€|
 
 
-Pàg. 33 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 34 -->
 
@@ -927,9 +877,7 @@ _Font: elaboració pròpia a partir de diverses fonts._
 
 Per fonts, els combustibles líquids constitueixen la principal font energètica al municipi amb una contribució del 57% l’any 2007. Totes les fonts d’energia han vist incrementat el seu consum entre els anys 2005 i 2007 excepte, com és habitual, els GLP que representen només l’1% del consum energètic total. Proporcionalment, l’energia elèctrica ha augmentat la seva contribució, des del 33 % de l’any 2005 al 35% de l’any 2007. 
 
-Pàg. 34 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 35 -->
 
@@ -943,9 +891,7 @@ Consum d'energia per fonts. 2005<br>CL<br>58%<br>GLP<br>2%<br>elèctric<br>GN<br
 
 _Font: elaboració pròpia a partir de diverses fonts._ 
 
-Pàg. 35 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 36 -->
 
@@ -969,9 +915,7 @@ Des del punt de vista dels usos de l’energia és de destacar el gran pes del s
 <!-- Start of picture text -->
 Consum d'energia per sectors. 2005<br>aigua industrial<br>residus<br>0,3% 10%<br>0,1%<br>domèstic<br>20%<br>primari<br>4%<br>transport<br>49% serveis<br>17%<br>industrial domèstic primari serveis transport residus aigua<br>12.887.758,6 27.396.149,0 5.068.297,0 23.002.814,7 66.720.852,0 193.556,0 72.436,3<br>9,52% 20,24% 3,74% 17,00% 49,30% 0,14% 0,05%<br><!-- End of picture text -->
 
-Pàg. 36 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 37 -->
 
@@ -999,9 +943,7 @@ El consum del sector primari prové principalment del gasoil d’ús agrícola o
 
 A l’interpretar aquestes dades, cal tenir en compte que el consum de carburants es calcula a partir de les dades provincials ponderades pel parc de tractors industrials del municipi. Igualment, el consum de GLP també està estimat des de les dades provincials i assignada la contribució per sectors seguint els criteris de la metodologia fixada per la Diputació de Barcelona. 
 
-Pàg. 37 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 38 -->
 
@@ -1025,9 +967,7 @@ El gas natural també ha anat tenint una major contribució des de la seva impla
 
 El consum global de la indústria s’ha mantingut força estable en els anys analitzats. L’increment entre l’any 2007 i 2005 ha estat del 15%. 
 
-Pàg. 38 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 39 -->
 
@@ -1051,9 +991,7 @@ Pel que fa a la distribució del consum per fonts, l’energia elèctrica és la
 
 Igual que ja s’ha indicat en els apartats anteriors, cal tenir en compte les estimacions realitzades per avaluar el consum de combustibles líquids i GLP. 
 
-Pàg. 39 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 40 -->
 
@@ -1077,9 +1015,7 @@ El consum del sector serveis s’ha mantingut força estable en els anys analitz
 
 > 1 Com s’ha especificat al parlar del sector industrial, s’ha estimat la mateixa contribució dels dos sectors, industrial i serveis, en el consum de gas natural. 
 
-Pàg. 40 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 41 -->
 
@@ -1107,9 +1043,7 @@ Figura 3.11: Evolució i fonts del consum energètic en el transport<br>2000 200
 
 _Font: consum provincial de gasoils i gasolines en t  de l’ICAEN subministrat per la Diputació de Barcelona; parc de vehicles i padró d’habitants de l’IDESCAT._ 
 
-Pàg. 41 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 42 -->
 
@@ -1139,9 +1073,7 @@ El consum energètic s’ha estimat a partir de les dades següents:
 
 - Potabilització: la contribució de les diferents fonts de subministrament d’aigua i el percentatge de pèrdues s’ha pres de l’auditoria ambiental. El volum subministrat del sistema ATLL és tractat a l’ETAP de Cardedeu i el volum per derivació superficial de la Tordera a l’ETAP de Sant Esteve de Palautordera. No s’ha disposat del consum d’aquesta planta, 
 
-Pàg. 42 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 43 -->
 
@@ -1176,9 +1108,7 @@ La contribució al consum global d’energia al municipi és escassa: 0,3%.
 
 > 1 No així el de potabilització, ja que les plantes no es troben al municipi. 
 
-Pàg. 43 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 44 -->
 
@@ -1211,9 +1141,7 @@ Per sectors, domina el transport, seguit dels sectors domèstics i de serveis. L
 
 > 1 Les emissions de l’energia elèctrica s’han corregit tenint en compte la generació elèctrica en el tractament de residus. 
 
-Pàg. 44 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 45 -->
 
@@ -1243,9 +1171,7 @@ Figura 3.16: Emissions del sector primari<br>GEH        GEH t<br>t CO 2 eq CO2eq
 
 Les emissions del sector primari han evolucionat a l’alça, sobretot per la contribució del consum elèctric. En canvi, el consum de fuel hauria 
 
-Pàg. 45 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 46 -->
 
@@ -1281,9 +1207,7 @@ El sector domèstic, un dels que més contribueix a les emissions globals del mu
 <!-- Start of picture text -->
 12000,00<br>10000,00<br>8000,00<br>6000,00<br>4000,00<br>2000,00<br>0,00<br>2005 2007<br>elèctric GLP GN CL: Gasoil C<br>contribució per fonst d'energia<br><!-- End of picture text -->
 
-Pàg. 46 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 47 -->
 
@@ -1311,9 +1235,7 @@ Les emissions del sector transport s’han incrementat lleugerament.
 <!-- Start of picture text -->
 Figura 3.20: Emissions del transport<br>GEH         GEH t<br>t CO 2 eq CO2eq/hab<br>2005 17566,04 2,26<br>2007 18809,50 2,28<br>20000,00<br>18000,00<br>16000,00<br>14000,00<br>12000,00<br>10000,00<br>8000,00<br>6000,00<br>4000,00<br>2000,00<br>0,00<br>2005 2007<br>CL: Gasoil A CL: Gasolines<br>contribució per fonst d'energia<br><!-- End of picture text -->
 
-Pàg. 47 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 48 -->
 
@@ -1352,9 +1274,7 @@ Les emissions del tractament s’han reduït significativament al 2007. En el pe
 
 Les emissions del transport s’han incrementat com a conseqüència de la implantació de la nova ruta de recollida (FORM), tanmateix, la contribució del transport a les emissions globals del vector residus és molt menor que la del tractament. 
 
-Pàg. 48 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 49 -->
 
@@ -1378,9 +1298,7 @@ Les emissions associades al cicle de l’aigua s’han mantingut força estables
 
 El consum en l’àmbit PAES, és a dir, en el que l’Ajuntament de Santa Maria de Palautordera pren compromís de reducció va ser de 125.439.968 kWh l’any 2007, amb un increment del 7,3% respecte al consum en el mateix àmbit de l’any 2005. La taxa de consum per habitant va ser de 15.300 kWh/hab/any (1,32 tep/hab/any) que representa un increment del 1,2% respecte a l’any de referència. 
 
-Pàg. 49 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 50 -->
 
@@ -1411,9 +1329,7 @@ Per fonts, els combustibles líquids constitueixen la principal font energètica
 <!-- Start of picture text -->
 Consum d'energia per fonts. 2005<br>CL<br>59%<br>GLP<br>2%<br>elèctric GN<br>31% 8%<br>elèctric CL GLP GN total<br>36.711.689,3 69.025.625,2 2.138.586,2 9.509.907,3 117.385.808,0<br>31% 59% 2% 8% 100%<br><!-- End of picture text -->
 
-Pàg. 50 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 51 -->
 
@@ -1435,9 +1351,7 @@ Des del punt de vista dels usos de l’energia és de destacar el gran pes del s
 <!-- Start of picture text -->
 Consum d'energia per sectors. 2005<br>residus<br>aigua<br>0,2%<br>0,1% domèstic<br>23%<br>transport<br>57%<br>serveis<br>20%<br>domèstic serveis transport residus aigua total<br>27.396.149,0 23.002.814,7 66.720.852,0 193.556,0 72.436,3 117.385.808,0<br>23,3% 19,6% 56,8% 0,2% 0,1% 100,0%<br><!-- End of picture text -->
 
-Pàg. 51 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 52 -->
 
@@ -1471,9 +1385,7 @@ _Font: elaboració pròpia a partir dels consums energètics detallats anteriorm
 
 Per fonts, els combustibles representen un 45% de les emissions, seguits de prop per l’energia elèctrica. Les emissions atribuïbles al tractament de 
 
-Pàg. 52 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 53 -->
 
@@ -1511,9 +1423,7 @@ No hi ha plans directors ni de gestió energètica dels equipaments. En el cas d
 
 El consum propi de l’Ajuntament va ser de 4.096.183 kWh l’any 2009, amb un increment de l’11,8% respecte al consum de l’any 2005. La taxa 
 
-Pàg. 53 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 54 -->
 
@@ -1535,9 +1445,7 @@ Per fonts, l’electricitat constitueix la principal font de subministrament ene
 
 Per sectors, l’evolució mostra com el consum dels equipaments té cada cop un pes específic més gran i arriba a superar al de l’enllumenat ja l’any 2007, amb una contribució del 42%. 
 
-Pàg. 54 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 55 -->
 
@@ -1557,9 +1465,7 @@ El consum energètic detallat a l’apartat anterior ha comportat unes emissions
 
 L’any 2009 s’han estimat unes emissions inferiors en quelcom més d’un 50% a les de l’any de referència. Aquesta reducció, com s’ha dit, se centra en les estimacions fetes per a l’energia elèctrica, mentre que augmenten les emissions tant del consum de carburants com el de gas natural. Tenint en compte que l’evolució del mix elèctric és un factor extern, des del punt de vista municipal és important incidir en la gestió del consum. 
 
-Pàg. 55 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 56 -->
 
@@ -1583,9 +1489,7 @@ El consum elèctric ha tingut una tendència a l’alça en coherència amb el m
 
 > 1 L’estimació de les emissions atribuïbles a l’electricitat al 2009 és provisional, atès que encara no es disposa del factor d’emissió definitiu. 
 
-Pàg. 56 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 57 -->
 
@@ -1605,9 +1509,7 @@ El consum de gas natural ha seguit una tendència a l’alça molt més marcada,
 
 > 1 Aquesta punta de consum potser es pot atribuir a l’origen diferent de les dades disponibles per a aquest any. 
 
-Pàg. 57 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 58 -->
 
@@ -1627,9 +1529,7 @@ Les emissions que disminueixen són les atribuïbles a l’energia elèctrica, e
 
 Com ja s’ha exposat al parlar de les emissions globals de l’Ajuntament, la reducció de les emissions calculades per a l’energia elèctrica es deu a l’evolució dels factors d’emissió aplicables que depenen del mix elèctric estatal. Aquesta evolució pot ser favorable o desfavorable a les emissions, per tant, la manera d’assegurar la disminució en l’àmbit de l’Ajuntament és incidir en el consum. 
 
-Pàg. 58 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 59 -->
 
@@ -1647,9 +1547,7 @@ L’escola Fontmartina és clarament l’equipament amb un major consum energèt
 
 > 1 L’estimació de les emissions atribuïbles a l’electricitat al 2009 és provisional, atès que encara no es disposa del factor d’emissió definitiu. 
 
-Pàg. 59 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 60 -->
 
@@ -1703,9 +1601,7 @@ _Font: elaboració pròpia a partir de diverses fonts indicades a l’Annex_
 
 _Font: elaboració pròpia a partir de diverses fonts indicades a l’Annex_ 
 
-Pàg. 60 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 61 -->
 
@@ -1750,9 +1646,7 @@ Els 10 equipaments amb un major consum, excepte el CEIP la Tordera i l’antic A
 
 > 2 En el cas de la piscina, la dada no és real perquè només s’ha tingut en compte la superficie construïda, és a dir, la corresponent a l’edifici de vestuaris. 
 
-Pàg. 61 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 62 -->
 
@@ -1778,9 +1672,7 @@ A nivell global, es poden esmentar algunes problemàtiques comunes a tots o gran
 |VAE 2: Pavelló d’esports|Electricitat<br>Gas natural|Edifici<br>amb<br>una<br>elevada<br>volumetria, tot i que el sistema de<br>climatització no està concebut per<br>a tot l’espai sinó només per a la<br>graderia i vestuaris.<br>L’edifici,<br>de<br>nova<br>construcció,<br>disposa d’un sistema de control<br>centralitzat<br>que<br>ha<br>passat<br>un<br>període de proves i ajustos i que<br>ha anat millorant l’eficiència a<br>través d’un major coneixement del<br>sistema.|
 
 
-Pàg. 62 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 63 -->
 
@@ -1794,9 +1686,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 |VAE 6: Biblioteca Ferran<br>Soldevila|Electricitat|S’han<br>fet<br>reformes<br>que<br>han<br>solucionat part dels problemes de<br>confort<br>tèrmic,<br>sobretot<br>amb<br>l’eliminació<br>de<br>la<br>bòveda<br>transparent.<br>Per la tipologia de l’edifici té unes<br>necessitats<br>d’il·luminació<br>importants<br>i<br>la<br>distribució<br>de<br>làmpades i tipus de lluminària no|
 
 
-Pàg. 63 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 64 -->
 
@@ -1815,9 +1705,7 @@ _INVENTARI D’EMISSIONS_
 
 Fins a l’actualitat, al municipi no hi ha instal·lat cap semàfor. 
 
-Pàg. 64 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 65 -->
 
@@ -1839,9 +1727,7 @@ Segons les dades del darrer inventari disponible (novembre del 2008) hi ha un to
 
 > 1 L’estimació de les emissions atribuïbles a l’electricitat al 2009 és provisional, atès que encara no es disposa del factor d’emissió definitiu. 
 
-Pàg. 65 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 66 -->
 
@@ -1874,9 +1760,7 @@ Nombre de punts de llum<br>Altres Fluorescents<br>2% 3%<br>VSAP<br>45%<br>VM<br>
 
 _Font: elaboració pròpia a partir de les dades de l’empresa mantenidora facilitades per l’ajuntament._ 
 
-Pàg. 66 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 67 -->
 
@@ -1909,9 +1793,7 @@ Amb aquestes dades, l’emissió de GEH de la flota municipal hauria estat de 96
 
 _Font: Elaboració pròpia a partir de la despesa en euros proporcionada per l'Ajuntament._ 
 
-Pàg. 67 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 68 -->
 
@@ -1940,9 +1822,7 @@ La **recollida de residus** , també és un servei municipal que es presta mitja
 
 > 1 La recollida selectiva la gestiona el Consell comarcal del Vallès Oriental. 
 
-Pàg. 68 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 69 -->
 
@@ -1979,9 +1859,7 @@ Segons les estimacions realitzades, el consum de carburants és de 6.263,15 kWh/
 
 Conjuntament, el servei de transport públic local i el servei de transport escolar intramunicipal representen menys de l’1% de les emissions associades a la mobilitat al municipi (veure estimacions del parc municipal de vehicles a l’apartat 3.2.1.3). 
 
-Pàg. 69 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 70 -->
 
@@ -2028,9 +1906,7 @@ Al DIPÒSIT CONTROLAT DE SANTA MARIA DE PALAUTORDERA, conegut com a dipòsit con
 
 > 1 S’entenen com a tal l’eòlica, la fotovoltaica i la minihidràulica. No es considera com a producció neta la procedent de l’energia solar tèrmica ja que la seva contribució ja es veu reflectida en la disminució en els consum de combustible de suport. 
 
-Pàg. 70 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 71 -->
 
@@ -2079,9 +1955,7 @@ Pel que fa a la instal·lació fotovoltaica al sostre del pavelló de la Fontmar
 
 > 1 Aplicant el factor d’emissió del mix elèctric de l’any 2009 (provisional). 
 
-Pàg. 71 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 72 -->
 
@@ -2089,9 +1963,7 @@ _INVENTARI D’EMISSIONS_
 
 s’ha dit abans, en haver començat a funcionar l’any 2010 no afecta als balanços dels anys analitzats. 
 
-Pàg. 72 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 73 -->
 
@@ -2139,9 +2011,7 @@ Les emissions de GEH a Santa Maria de Palautordera van ser de **47.851 t de CO2e
 
 > 1 Font: Inventario Nacional i Pla mitigació Canvi Climàtic a Catalunya, dada subministrada per la Diputació de Barcelona. 
 
-Pàg. 73 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 74 -->
 
@@ -2171,9 +2041,7 @@ Les emissions atribuïbles directament a l’acció municipal, el que s’ha ano
 
 A les emissions reflectides a la Taula 4.1, cal restar les **estalviades per la producció local d’energia, que s’han estimat en 1.401 t de GEH** l’any 2005 i 1.290 t de GEH l’any 2007 (veure Taula 3.14). Aquest estalvi, però, prové majoritàriament de la generació elèctrica en la planta d’aprofitament del biogàs del dipòsit controlat, no considerat una font renovable. La potència instal·lada de fonts renovables s’ha mantingut estable en els anys analitzats, l’augment s’ha produït l’any 2010 amb la nova instal·lació de titularitat municipal. 
 
-Pàg. 74 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 75 -->
 
@@ -2211,9 +2079,7 @@ En la taula següent es fa un resum dels principals punts forts i punts febles p
 |ha<br>incrementat<br>les<br>seves<br>emissions, el consum per càpita<br>es manté estable.||
 
 
-Pàg. 75 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 76 -->
 
@@ -2249,9 +2115,7 @@ D’altra banda, la dispersió de la població i la baixa densitat incrementen l
 ||||||estabilitzat la ràtio d’emissions|
 
 
-Pàg. 76 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 77 -->
 
@@ -2283,9 +2147,7 @@ El consum energètic s’ha anat incrementant d’acord amb l’augment del volu
 
 L’evolució en el consum d’aigua al municipi és el factor que manca la tendència d’augment o disminució del consum energètic associat al cicle de l’aigua. Cal tenir en compte, també, la introducció de mesures d’eficiència com la reducció del percentatge de pèrdues, que, segons dades de l’auditoria ambiental, és del 31%. L’any 2009 es trenca la tendència a la disminució en la taxa de consum per habitant, amb un mínim enregistrat l’any 2008 coincidint amb l’episodi de sequera viscut a 
 
-Pàg. 77 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 78 -->
 
@@ -2327,9 +2189,7 @@ Un dels punts febles en aquest àmbit és la dispersió de la població que incr
 |10.292,30|25|12.006,80|28|augment|En<br>ambdós<br>sectors|<br>el|
 
 
-Pàg. 78 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 79 -->
 
@@ -2373,9 +2233,7 @@ En els darrers anys s’ha incrementat tant el nombre d’equipaments com els qu
 
 s’incideixi de forma important en la implantació de criteris d’estalvi i eficiència en les noves instal·lacions. 
 
-Pàg. 79 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 80 -->
 
@@ -2404,9 +2262,7 @@ Com a punt fort, cal indicar la utilització del gas natural en tots els edifici
 
 A partir de les dades recollides, s’ha calculat el consum global i la taxa mitjana de consum per superfície segons les tipologies d’equipaments. 
 
-Pàg. 80 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 81 -->
 
@@ -2441,9 +2297,7 @@ Els equipaments esportius representen el 21% del consum i, com és habitual, ten
 
 Pel que fa als edificis administratius, contribueixen amb el 15% del consum. La tendència és a l’alça ja que actualment s’està rehabilitant l’edifici de l’antic ajuntament per tornar a la seva funció com a seu del consistori, sumant superfície a les dependències de la corporació. La recent remodelada Masia Can Rahull presentat taxes elevades de consum tant per superfície com per usuari. El consum d’aquest edifici abasta també el de la sala annexa La Quadra d’ús cultural que té ràtios molt elevades sobretot pel que fa al consum de gas natural. 
 
-Pàg. 81 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 82 -->
 
@@ -2487,9 +2341,7 @@ Alguns indicadors, com els punts de llum per habitant o els wats per habitant, a
 
 propis de l’Ajuntament i dels serveis de recollida domiciliària de residus (rebuig i FORM), manteniment de zones verdes i de transport públic local. 
 
-Pàg. 82 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 83 -->
 
@@ -2531,9 +2383,7 @@ A continuació es resumeixen els principals punts forts i punts febles dels dife
 |Estructura urbana<br>i territori|Morfologia planera i<br>adequada per a l’ús de la<br>bicicleta|Baixa densitat urbana i<br>presència important<br>habitatge unifamilar.|
 
 
-Pàg. 83 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 84 -->
 
@@ -2548,9 +2398,7 @@ _DIAGNOSI_
 |Domèstic (25%)|Tendència a la disminució del<br>consum i les emissions.<br>Implantació del gas natural<br>en l’àmbit domèstic, amb<br>menors emissions per kWh<br>respecte a altres<br>combustibles (gasoil,<br>fuels...)|Predomini de l’habitatge<br>unifamiliar, amb una<br>demanda energètica major<br>(taxa d’emissió per habitatge<br>superior a la mitjana de<br>Catalunya).|
 
 
-Pàg. 84 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 85 -->
 
@@ -2566,9 +2414,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 |Infraestructures<br>municipals:<br>bombament<br>(0,1%)|Les necessitats de<br>bombament al municipi són<br>molt reduïdes.||
 
 
-Pàg. 85 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 86 -->
 
@@ -2592,9 +2438,7 @@ El potencial d’implantació d’energies renovables al municipi és alt, ja qu
 
 En el marc del PAES, es proposen una sèrie d’instal·lacions en cobertes municipals per incrementar la potència instal·lada fins a 217 kWp. Les instal·lacions proposades es detallen a la taula següent. 
 
-Pàg. 86 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 87 -->
 
@@ -2621,9 +2465,7 @@ En l’àmbit industrial, s’han comptabilitzat 132.000 m<sup>2</sup> de cobert
 
 > 1 mesurades sobre ortofotomapa digital (ICC) 
 
-Pàg. 87 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 89 -->
 
@@ -2651,9 +2493,7 @@ El conjunt de les accions és el que ha de permetre la reducció del 20% de les 
 
 La taula següent recull els àmbits per als quals es formulen propostes d’actuació i la possibilitat d’estimar al càlcul de la reducció d’emissions de GEH. 
 
-Pàg. 89 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 90 -->
 
@@ -2696,9 +2536,7 @@ _Font: Diputació de Barcelona, Metodologia per a l’elaboració de PAES_
 
 Les propostes d’actuació que integren el PAES es presenten en un seguit de fitxes, una per a cada proposta d’actuació, que conté la informació següent: 
 
-Pàg. 90 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 91 -->
 
@@ -2740,9 +2578,7 @@ _Font: Diputació de Barcelona, Metodologia per a l’elaboració de PAES_
 
 > 1 Només per aquelles instal·lacions connectades directament a la xarxa. Les instal·lacions d’energies renovables destinades al consum en el propi edifici es contemplen dins l’àmbit “equipaments i serveis”. 
 
-Pàg. 91 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 92 -->
 
@@ -2774,9 +2610,7 @@ _Font: Diputació de Barcelona, Metodologia per a l’elaboració de PAES_
 
 - **Relació amb altres plans:** esmentar accions d’altres plans que hi puguin estar relacionades (per exemple, plans d’acció local per a la sostenibilitat). 
 
-Pàg. 92 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 93 -->
 
@@ -2828,9 +2662,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 
 - **Indicadors de seguiment:** indicador proposat per avaluar la implantació de cada acció concreta que es proposa. la consecució de l’objectiu de l’acció. S’han proposat els indicadors següents: 
 
-Pàg. 93 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 94 -->
 
@@ -2852,9 +2684,7 @@ Aprovació de l'ordenança o guia tècnica o normativa del POUM Nombre de contra
 
 _Font: Elaboració pròpia_ 
 
-Pàg. 94 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 95 -->
 
@@ -2888,9 +2718,7 @@ _Font: Diputació de Barcelona, Metodologia per a l’elaboració de PAES_
 
 Les fitxes de les actuacions proposades s’adjunten a continuació. 
 
-Pàg. 95 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 97 -->
 
@@ -2932,9 +2760,7 @@ El seguiment dels consums ha de servir també per elaborar els informes bianuals
 |Hores de personal assignades a les tasques de seguiment<br>energètic|160.594,95|
 
 
-Pàg. 97 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 98 -->
 
@@ -2946,9 +2772,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA||
 
 
-Pàg. 98 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 99 -->
 
@@ -2990,9 +2814,7 @@ Es valora que l'estalvi que es pot assolir és de l'1% del consum en aquests equ
 |Consum final d'energia de l’ajuntament|NA|
 
 
-Pàg. 99 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 100 -->
 
@@ -3030,9 +2852,7 @@ La Diputació de Barcelona a través de l'Oficina Tècnica de Canvi Climàtic i 
 |Superfície de captadors tèrmics instal lada.|26.000,|
 
 
-Pàg. 100 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 101 -->
 
@@ -3043,9 +2863,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 |Consum final d'energia de l’ajuntament|NA||
 
 
-Pàg. 101 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 102 -->
 
@@ -3087,9 +2905,7 @@ En els cassos de nous projectes de construcció o rehabilitació, el termini d'a
 |12,0||
 
 
-Pàg. 102 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 103 -->
 
@@ -3102,9 +2918,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 |Consum final d'energia de l’ajuntament|NA|
 
 
-Pàg. 103 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 105 -->
 
@@ -3148,9 +2962,7 @@ Els edificis de parvulari i primària formen part del pla de desenvolupament d'i
 |Consum energètic de l'equipament|51.584,6|
 
 
-Pàg. 105 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 106 -->
 
@@ -3161,9 +2973,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA||
 
 
-Pàg. 106 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 107 -->
 
@@ -3203,9 +3013,7 @@ També es proposa designar un responsable energètic de l'equipament (acció 112
 |Consum energètic de l'equipament|27.737,|
 
 
-Pàg. 107 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 108 -->
 
@@ -3216,9 +3024,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA||
 
 
-Pàg. 108 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 109 -->
 
@@ -3256,9 +3062,7 @@ També es proposa designar un responsable energètic de l'equipament (acció 112
 |Consum energètic de l'equipament|23.308,|
 
 
-Pàg. 109 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 110 -->
 
@@ -3269,9 +3073,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA||
 
 
-Pàg. 110 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 111 -->
 
@@ -3312,9 +3114,7 @@ Complementàriament, es proposa una actuació sobre el sistema de climatització
 |Consum energètic de l'equipament|16.891,|
 
 
-Pàg. 111 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 112 -->
 
@@ -3325,9 +3125,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA||
 
 
-Pàg. 112 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 113 -->
 
@@ -3369,9 +3167,7 @@ L'edifici de la biblioteca és un dels proposats per formar part del pla de dese
 |Consum energètic de l'equipament|15.113,|
 
 
-Pàg. 113 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 114 -->
 
@@ -3382,9 +3178,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA||
 
 
-Pàg. 114 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 115 -->
 
@@ -3422,9 +3216,7 @@ Les actuacions proposades es detallen a l'informe d'avaluació energètica corre
 |Consum energètic de l'equipament|7.728,0|
 
 
-Pàg. 115 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 116 -->
 
@@ -3435,9 +3227,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA||
 
 
-Pàg. 116 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 117 -->
 
@@ -3466,9 +3256,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 |Consum energètic de lequipament|8.100,0|
 
 
-Pàg. 117 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 118 -->
 
@@ -3479,9 +3267,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA||
 
 
-Pàg. 118 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 119 -->
 
@@ -3518,9 +3304,7 @@ Les actuacions proposades es detallen a l'informe d'avaluació energètica corre
 |Consum energètic de l'equipament|1.446,0|
 
 
-Pàg. 119 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 120 -->
 
@@ -3531,9 +3315,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA||
 
 
-Pàg. 120 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 121 -->
 
@@ -3573,9 +3355,7 @@ També es proposa designar un responsable energètic de l'equipament (acció 112
 |Consum energètic de l'equipament|44.380,0|
 
 
-Pàg. 121 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 122 -->
 
@@ -3586,9 +3366,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA||
 
 
-Pàg. 122 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 123 -->
 
@@ -3628,9 +3406,7 @@ La inversió i estalvis indicats corresponen a la situació actual i no s'ha com
 |Consum energètic de l'equipament|13.287,0|
 
 
-Pàg. 123 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 124 -->
 
@@ -3641,9 +3417,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA||
 
 
-Pàg. 124 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 125 -->
 
@@ -3684,9 +3458,7 @@ La inversió és de difícil quantificació, però els estalvis energètics pode
 |Consum energètic de l'equipament|10.000,0|
 
 
-Pàg. 125 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 126 -->
 
@@ -3697,9 +3469,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA||
 
 
-Pàg. 126 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 127 -->
 
@@ -3742,9 +3512,7 @@ L'ICAEN emet anualment línies de subvenció entre les quals es contempla les ac
 |0,8||
 
 
-Pàg. 127 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 128 -->
 
@@ -3757,9 +3525,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA|
 
 
-Pàg. 128 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 129 -->
 
@@ -3798,9 +3564,7 @@ L'Oficina per a la Protecció de la Contaminació Lluminosa ofereix assessoramen
 |**Termini d’amortització (anys)**<br>NQ|DMAH (finançament)|
 
 
-Pàg. 129 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 130 -->
 
@@ -3813,9 +3577,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA|
 
 
-Pàg. 130 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 131 -->
 
@@ -3859,9 +3621,7 @@ L'ICAEN emet anualment línies de subvenció entre les quals es contempla les ac
 |% punts de llum per tipus de làmpada|31.695,43|
 
 
-Pàg. 131 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 132 -->
 
@@ -3872,9 +3632,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA||
 
 
-Pàg. 132 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 133 -->
 
@@ -3912,9 +3670,7 @@ Recursos per promoure les actuacions de millora en edificis d'habitatges es pode
 |**Termini d’amortització (anys)**<br>0,0||
 
 
-Pàg. 133 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 134 -->
 
@@ -3928,9 +3684,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia total|NA|
 
 
-Pàg. 134 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 135 -->
 
@@ -3975,9 +3729,7 @@ Agenda 21, Acció 613 PAA
 |NA||
 
 
-Pàg. 135 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 136 -->
 
@@ -3992,9 +3744,7 @@ _PLA D’ACCIÓ_
 |Abastament d'aigua municipal||
 
 
-Pàg. 136 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 137 -->
 
@@ -4033,9 +3783,7 @@ S'estima que a Catalunya les bombetes d'incandescència representen un 18% del c
 |Consum del sector domèstic|350.069,48|
 
 
-Pàg. 137 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 138 -->
 
@@ -4046,9 +3794,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia total|NA||
 
 
-Pàg. 138 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 139 -->
 
@@ -4088,9 +3834,7 @@ La inversió indicada correspon a un possible cost d'edició de material i dedic
 |Consum del sector domèstic|1.130.091,15|
 
 
-Pàg. 139 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 140 -->
 
@@ -4101,9 +3845,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia total|NA||
 
 
-Pàg. 140 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 141 -->
 
@@ -4143,9 +3885,7 @@ La inversió indicada correspon a un possible cost d'edició de material i dedic
 |Consum del sector domèstic|565.045,57|
 
 
-Pàg. 141 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 142 -->
 
@@ -4156,9 +3896,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia total|NA||
 
 
-Pàg. 142 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 143 -->
 
@@ -4201,9 +3939,7 @@ La inversió estimada anual contempla la dotació de personal per a la campanya 
 |Nombre de visites realitzades|575.070,37|
 
 
-Pàg. 143 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 144 -->
 
@@ -4215,9 +3951,7 @@ _PLA D’ACCIÓ_
 |Intensitat energètica local|||
 
 
-Pàg. 144 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 145 -->
 
@@ -4256,9 +3990,7 @@ Segons les dades de l'ICAEN els quatre anys d'experiència en cursos de conducci
 |**Termini d’amortització (anys)**<br>0,0||
 
 
-Pàg. 145 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 146 -->
 
@@ -4271,9 +4003,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA|
 
 
-Pàg. 146 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 147 -->
 
@@ -4313,9 +4043,7 @@ L'estimació de l'estalvi d'emissions s'ha fet considerant un estalvi de la meit
 |0,4||
 
 
-Pàg. 147 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 148 -->
 
@@ -4328,9 +4056,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA|
 
 
-Pàg. 148 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 149 -->
 
@@ -4373,9 +4099,7 @@ Agenda 21, Accions 342 i 343 PAA. Estudi de mobilitat del POUM
 |**Termini d’amortització (anys)**<br>NA||
 
 
-Pàg. 149 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 150 -->
 
@@ -4390,9 +4114,7 @@ _PLA D’ACCIÓ_
 |Intensitat energètica local||
 
 
-Pàg. 150 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 151 -->
 
@@ -4422,9 +4144,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 |NA||
 
 
-Pàg. 151 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 152 -->
 
@@ -4438,9 +4158,7 @@ _PLA D’ACCIÓ_
 |Mobilitat de la població||
 
 
-Pàg. 152 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 153 -->
 
@@ -4480,9 +4198,7 @@ El cost indicat és una estimació de la dotació de recursos per a la promoció
 |3.000,00||Ciutadania|
 
 
-Pàg. 153 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 154 -->
 
@@ -4497,9 +4213,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia total|NA|
 
 
-Pàg. 154 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 155 -->
 
@@ -4543,9 +4257,7 @@ Agenda 21, Acció 631 PAA
 |7,8||
 
 
-Pàg. 155 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 156 -->
 
@@ -4558,9 +4270,7 @@ _PLA D’ACCIÓ_
 |Producció local d'energies renovables|290.340,|
 
 
-Pàg. 156 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 157 -->
 
@@ -4597,9 +4307,7 @@ Per al càlcul de l'energia generada i les emissions estalviades s'ha considerat
 |**Termini d’amortització (anys)**<br>0,0||
 
 
-Pàg. 157 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 158 -->
 
@@ -4612,9 +4320,7 @@ _PLA D’ACCIÓ_
 |Producció local d'energies renovables|2.579.040,|
 
 
-Pàg. 158 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 159 -->
 
@@ -4654,9 +4360,7 @@ Agenda 21, Acció 623 PAA
 |**Termini d’amortització (anys)**<br>0,0||
 
 
-Pàg. 159 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 160 -->
 
@@ -4669,9 +4373,7 @@ _PLA D’ACCIÓ_
 |Producció local d'energies renovables|2.747.013,46|
 
 
-Pàg. 160 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 161 -->
 
@@ -4714,9 +4416,7 @@ Agenda 21, Accions 341 i 313 del PAA. POUM (en fase de tramitació)
 |0,0||
 
 
-Pàg. 161 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 162 -->
 
@@ -4730,9 +4430,7 @@ _PLA D’ACCIÓ_
 |Mobilitat de la població||
 
 
-Pàg. 162 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 163 -->
 
@@ -4774,9 +4472,7 @@ Agenda 21, Acció 422 PAA
 |Nombre d'objectius i criteris que redundin en la mitigació del canvi<br>climàtic en el POUM que s'aprovi definitivament.|NQ|
 
 
-Pàg. 163 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 164 -->
 
@@ -4788,9 +4484,7 @@ _PLA D’ACCIÓ_
 |Intensitat energètica local|||
 
 
-Pàg. 164 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 165 -->
 
@@ -4837,9 +4531,7 @@ Agenda 21, Acció 612 PAA
 |Aprovació de l'ordenança o guia tècnica o normativa del POUM|NQ|
 
 
-Pàg. 165 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 166 -->
 
@@ -4851,9 +4543,7 @@ _PLA D’ACCIÓ_
 |Abastament d'aigua municipal|||
 
 
-Pàg. 166 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 167 -->
 
@@ -4894,9 +4584,7 @@ No hi ha inversió ja que l'acció es basa en l'aplicació de criteris interns i
 |Nombre de contractes amb clàusules ambientals|73.962,96|
 
 
-Pàg. 167 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 168 -->
 
@@ -4907,9 +4595,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA||
 
 
-Pàg. 168 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 169 -->
 
@@ -4950,9 +4636,7 @@ No hi ha inversió associada ja que l'acció es basa en l'aplicació de criteris
 |**Termini d’amortització (anys)**<br>0,0||
 
 
-Pàg. 169 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 170 -->
 
@@ -4965,9 +4649,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA|
 
 
-Pàg. 170 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 171 -->
 
@@ -5005,9 +4687,7 @@ D'altra banda, no requereix inversió ja que es basa en l'aplicació de criteris
 |0,0|Empreses comercialitzadores d'energia elèctrica.|
 
 
-Pàg. 171 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 172 -->
 
@@ -5021,9 +4701,7 @@ _PLA D’ACCIÓ_
 |**Indicadors objectiu i/o de xarxa influenciats**|**Expectativa de producció energètica local**<br>**(kWh/any)**<br>NA|
 
 
-Pàg. 172 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 173 -->
 
@@ -5062,9 +4740,7 @@ Agenda 21, Acció 811 PAA
 |0,0||
 
 
-Pàg. 173 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 174 -->
 
@@ -5079,9 +4755,7 @@ _PLA D’ACCIÓ_
 |Intensitat energètica local||
 
 
-Pàg. 174 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 175 -->
 
@@ -5123,9 +4797,7 @@ La inversió indicada és una estimació de possibles costos derivats de la impl
 |Nombre de centres participants.|16.249,58|
 
 
-Pàg. 175 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 176 -->
 
@@ -5136,9 +4808,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA||
 
 
-Pàg. 176 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 177 -->
 
@@ -5183,9 +4853,7 @@ Aquesta acció no comporta estalvi d'emissions en sí mateixa sinó que és una 
 |Nombre d'activitats realitzades en el marc de la setmana de<br>l'energia|NQ|
 
 
-Pàg. 177 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 178 -->
 
@@ -5196,9 +4864,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia total|NQ||
 
 
-Pàg. 178 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 179 -->
 
@@ -5241,9 +4907,7 @@ La inversió indicada és una estimació del cost de les eines i materials de di
 |Nombre de sessions formatives adreçades a treballadors<br>municipals|18.904,19|
 
 
-Pàg. 179 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 180 -->
 
@@ -5254,9 +4918,7 @@ _PLA D’ACCIÓ_
 |Consum final d'energia de l’ajuntament|NA||
 
 
-Pàg. 180 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 181 -->
 
@@ -5298,9 +4960,7 @@ Segons les dades del Manual Municipal de Recollida Selectiva Porta a Porta a Cat
 |NA||
 
 
-Pàg. 181 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 182 -->
 
@@ -5313,9 +4973,7 @@ _PLA D’ACCIÓ_
 |Percentatge de recollida selectiva|NA|
 
 
-Pàg. 182 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 183 -->
 
@@ -5354,9 +5012,7 @@ La inversió indicada correspon a una dotació anual per a aquesta acció.
 |**Termini d’amortització (anys)**<br>NA|Agència de Residus de Catalunya (finançament)|
 
 
-Pàg. 183 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 184 -->
 
@@ -5370,9 +5026,7 @@ _PLA D’ACCIÓ_
 |Percentatge de recollida selectiva|NA|
 
 
-Pàg. 184 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 185 -->
 
@@ -5412,9 +5066,7 @@ No s'ha indicat el cost per a aquesta acció ja que dependrà de les actuacions 
 |Relació aigua subministrada/aigua facturada|11.266,55|
 
 
-Pàg. 185 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 186 -->
 
@@ -5425,9 +5077,7 @@ _PLA D’ACCIÓ_
 |Abastament d'aigua municipal|NA||
 
 
-Pàg. 186 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 187 -->
 
@@ -5468,9 +5118,7 @@ L’aplicació del Pla d’Acció per l’energia sostenible de Santa Maria de P
 
 La meitat de les accions proposades es refereixen a l’àmbit dels serveis i equipaments, amb 23 accions de les quals 15 s’apliquen a **equipaments municipals** . La majoria deriven de les visites d’avaluació energètica (VAE) descrites a l’apartat 3.2.3.4 els informes complets de les quals es recullen a l’Annex 2 del document V: ANNEXOS. 
 
-Pàg. 187 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 188 -->
 
@@ -5499,9 +5147,7 @@ D’altra banda, cal considerar que moltes de les accions proposades redunden en
 |**Total**|**1.121.166,80**|**184.237,78**|**6,1**|
 
 
-Pàg. 188 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 189 -->
 
@@ -5524,9 +5170,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 |1.1<br>118|Incloure mesures de millora<br>energètica en l’execució de les<br>obres de rehabilitació de l'Esplai.|Edificis i<br>equipaments<br>municipals|CP|Curt<br>termini|164.025|147.134|16.891|5.040,00|1.576,20|0,3|0,000481<br>0,000202|6,50|
 
 
-Pàg. 189 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 190 -->
 
@@ -5546,9 +5190,7 @@ _PLA D’ACCIÓ_
 |1.3<br>132|Fer una auditoria de l’enllumenat<br>públic i adequar l’enllumenat a la<br>prevenció de la contaminació<br>lluminosa.|Enllumenat<br>públic i<br>semàfors|CP|Curt<br>termini|1.710.142|1.624.635|85.507|NQ|5.586,20|NQ|0,000481|41,13|
 
 
-Pàg. 190 
 
-DOCUMENT I: PAES 
 
 0
 
@@ -5570,9 +5212,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 |2.1<br>212|Implantar la bicicleta com a mitjà<br>de transport dels serveis<br>municipals.|Flota de<br>vehicles<br>municipal<br>(pròpia i ext.)|CP|Curt<br>termini|320.488|267.073|53.415|2.400,00|5.785,15|0,4|0,000267<br>0,000249|14,00|
 
 
-Pàg. 191 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 192 -->
 
@@ -5590,9 +5230,7 @@ _PLA D’ACCIÓ_
 |4.1<br>412|Incorporar criteris de<br>sostenibilitat en la planificació<br>urbana municipal|Planejament<br>urbà|PDR|Mig termini|||NQ|0,00|NA|NA||NQ|
 
 
-Pàg. 192 
 
-DOCUMENT I: PAES 
 
 2
 
@@ -5613,9 +5251,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 |6.4<br>641|Sensibilitzar el personal propi i<br>els usuaris dels equipaments<br>municipals en matèria de bones<br>pràctiques ambientals i<br>energètiques.|Formació i<br>educació<br>ambiental|AM|Curt<br>termini|1.260.280|1.241.375|18.904|1.500,00|895,60|1,1|0,000481<br>0,000202|5,97|
 
 
-Pàg. 193 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 194 -->
 
@@ -5638,9 +5274,7 @@ _PLA D’ACCIÓ_
 |1.1<br>113|Instal·lar captadors solars tèrmics al Pavelló Esportiu|CP|20.400,00|1.227,20|Possibilitat de suport tècnic i econòmic extern en les<br>fases d’estudi i implantació|
 
 
-Pàg. 194 
 
-DOCUMENT I: PAES 
 
 4
 
@@ -5661,9 +5295,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 |1.1|1112|Executar les mesures de millora de l’eficiència energètica a la llar<br>d’infants El Cabirol|CP|4.570,00|119,5|Possibilitat de subvencions en les convocatòries de<br>l'ICAEN per a ens municipals.|
 
 
-Pàg. 195 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 196 -->
 
@@ -5683,9 +5315,7 @@ _PLA D’ACCIÓ_
 |1.4|142|Fer una campanya d’auditories ambientals a les llars.|AM|30.000,00|NA|Actuació subvencionable.|
 
 
-Pàg. 196 
 
-DOCUMENT I: PAES 
 
 6
 
@@ -5710,9 +5340,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 |2.3|232|Fomentar la renovació del parc de vehicles privats|PDR|3.000,00|NA|Despeses d’eines de promoció/difusió.|
 
 
-Pàg. 197 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 198 -->
 
@@ -5729,11 +5357,9 @@ _PLA D’ACCIÓ_
 |**PLAN**<br>4.2|**S DE M**<br>411|<br>**OBILITAT O TRANSPORT**<br>Desenvolupar les actuacions per complir amb l’objectiu estratègic<br>4 del POUM que ha de permetre potenciar els mitjans de<br>transport alternatius al vehicle privat motoritzat|PDR|NA|NA|.<br>La inversió no s’assigna al PAES ja que són<br>actuacions ja previstes en el POUM.|
 
 
-Pàg. 198 
 
 8 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 199 -->
 
@@ -5755,9 +5381,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 |6.3|632|Participar en la setmana de l’energia|AM|25.000,00|NA|Actuació subvencionable.|
 
 
-Pàg. 199 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 200 -->
 
@@ -5774,9 +5398,7 @@ _PLA D’ACCIÓ_
 |7.2<br>721|Controlar les fuites a la xarxa de distribució d’aigua potable|PDR|0|13.554,57|L’actuació es pot finançat a través de les<br>empreses gestores del subministrament.|
 
 
-Pàg. 200 
 
-DOCUMENT I: PAES 
 
 0
 
@@ -5819,9 +5441,7 @@ Els indicadors es descriuen als apartats que segueixen. La taula següent resume
 |O.3|Intensitat<br>energètica<br>local<br>(indicador de la XCPCS 15)|kWh/milers €|999||Disminuir|
 
 
-Pàg. 201 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 202 -->
 
@@ -5839,9 +5459,7 @@ _PLA DE SEGUIMENT_
 |E.2|Balanç econòmic|€|s/d|||
 
 
-Pàg. 202 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 203 -->
 
@@ -5869,9 +5487,7 @@ EMISSIONS GLOBALS MUNICIPI<br>52.000<br>51.263,91<br>51.000<br>50.000<br>49.000<
 
 **Tendència desitjada:** disminució 
 
-Pàg. 203 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 204 -->
 
@@ -5895,9 +5511,7 @@ EMISSIONS PER HABITANT MUNICIPI<br>8,0<br>7,5<br>7,0<br>6,5 6,16 6,23<br>6,0<br>
 
 **Tendència desitjada:** disminució 
 
-Pàg. 204 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 205 -->
 
@@ -5921,9 +5535,7 @@ EMISSIONS TOTALS ÀMBIT PAES<br>50000<br>45000 41.729 42.756<br>40000<br>33.383<
 
 **Unitats:** t CO2 eq/any **Periodicitat:** bianual **Tendència desitjada:** disminució fins als 33.383 t CO2 eq l’any 2020. 
 
-Pàg. 205 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 206 -->
 
@@ -5947,9 +5559,7 @@ EMISSIONS PER HABITANT ÀMBIT PAES<br>6<br>5,4<br>5,2<br>5<br>4,3<br>4<br>3<br>2
 
 **Tendència desitjada:** disminució fins a les 4,3 t CO2 eq/hab l’any 2020. 
 
-Pàg. 206 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 207 -->
 
@@ -5975,9 +5585,7 @@ Emissions Ajuntament<br>1.600<br>1.400<br>1.200<br>1.000<br>800<br>1.405,131.387
 
 **Tendència desitjada:** mantenir o disminuir (objectiu màxim 2020 1.124,10 t CO2 eq. 
 
-Pàg. 207 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 208 -->
 
@@ -6001,9 +5609,7 @@ Emissions per habitant Ajuntament<br>0,20<br>0,18<br>0,16<br>0,14<br>0,12<br>0,1
 
 **Tendència desitjada:** mantenir o disminuir (objectiu màxim 2020 0,14 t CO2 eq<sup>/hab.</sup> 
 
-Pàg. 208 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 209 -->
 
@@ -6029,9 +5635,7 @@ Consum final d'energia<br>18.500 18.304<br>18.000<br>17.402<br>17.500 17.261<br>
 
 > 1 Del Sistema d’indicadors de la Xarxa de Ciutats i Pobles cap a la Sostenibilitat 
 
-Pàg. 209 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 210 -->
 
@@ -6051,9 +5655,7 @@ _PLA DE SEGUIMENT_
 <!-- Start of picture text -->
 Producció local renovables<br>70.000<br>60.000<br>50.000<br>40.000<br>30.000<br>20.000<br>10.000<br>0<br>2004 2005 2006 2007 2008 2009 2010<br>Unitats:  kWh/any Periodicitat:  bianual<br>Tendència desitjada:  augment.<br>64.475<br>kWh<br>5.475 5.475 5.475 5.475 5.475 5.475<br><!-- End of picture text -->
 
-Pàg. 210 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 211 -->
 
@@ -6069,9 +5671,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 <!-- Start of picture text -->
 Dades disponibles i representació gràfica :<br>Intensitat energètica local<br>1.025<br>1.000<br>999<br>991<br>975<br>950<br>925<br>900<br>2005 2006 2007<br>Unitats:  kWh/milers € Periodicitat:  quinquenal<br>Tendència desitjada:  disminució.<br>kWh/milers €<br><!-- End of picture text -->
 
-Pàg. 211 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 212 -->
 
@@ -6091,9 +5691,7 @@ _PLA DE SEGUIMENT_
 <!-- Start of picture text -->
 consum en l/hab/dia<br>205<br>200 200<br>198 199<br>195<br>192<br>190<br>185<br>180<br>177<br>175<br>170<br>165<br>2.005 2.006 2.007 2.008 2.009<br>Unitats:  l/hab/dia Periodicitat:  anual<br>Tendència desitjada:  disminució.<br>l/hab/dia<br><!-- End of picture text -->
 
-Pàg. 212 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 213 -->
 
@@ -6113,9 +5711,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 <!-- Start of picture text -->
 Mobilitat en vehicle privat<br>100%<br>90%<br>79,26%<br>80%<br>70%<br>60%<br>50%<br>40%<br>30%<br>20%<br>10%<br>0%<br>2001<br>Unitats:  % Periodicitat: decennal  (les  dades<br>necessàries procedeixen de l’Enquesta<br>de  Mobilitat  Obligada  –EMO-  que<br>s’elabora amb aquesta periodicitat a no<br>ser que el municipi disposi d’estudis<br>propis.<br>Tendència desitjada:  disminució.<br><!-- End of picture text -->
 
-Pàg. 213 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 214 -->
 
@@ -6139,9 +5735,7 @@ Consum ajuntament<br>4.500.000<br>4.000.000<br>3.500.000<br>3.000.000<br>2.500.0
 
 **Tendència desitjada:** disminució. La dada per a l’any 2020 reflecteix l’estalvi en consums propis derivat de les accions del PAES. 
 
-Pàg. 214 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 215 -->
 
@@ -6151,9 +5745,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 <!-- Start of picture text -->
 O 7 Grau d’autoabastament amb energies renovables (X16.2)<br>Descripció : Determina el consum local d’energies renovables respecte al<br>consum total d’energia del municipi.<br>Font de les dades : Oficina Tècnica de Canvi climàtic i sostenibilitat de la<br>Diputació de Barcelona, Ajuntament (Urbanisme, Medi Ambient).<br>Mètode de càlcul : es relaciona la producció local d’energies renovables<br>(indicador O 2) amb el consum final d’energia total del municipi.<br>Dades disponibles i representació gràfica :<br>AUTOABASTAMENT ENERGIES RENOVABLES<br>20,000<br>20<br>18<br>16<br>14<br>12<br>10<br>8<br>6<br>4<br>2<br>0,004 0,004 0,004 0,004 0,004 0,004 0,004 0,004 0,004 0,004 0,004 0,004 0,004 0,004 0,004 0,004<br>0<br>2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020<br>Unitats:  % Periodicitat:  anual<br>Tendència desitjada:  augment. L’objectiu de l’abastament en un 20% amb<br>energies renovables forma part del compromís adquirit amb l’adhesió al Pacte<br>d’Alcaldes/esses.<br>%<br><!-- End of picture text -->
 
-Pàg. 215 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 216 -->
 
@@ -6177,9 +5769,7 @@ Recollida Selectiva<br>70 65<br>60<br>50<br>40<br>30 25<br>19 20<br>20<br>10 9 9
 
 **Tendència desitjada:** augment. L’objectiu en el marc del PAES és que s’assoleixin les quotes de reciclatge fixades en el PROGREMIC (programa de gestió de residus municipals de Catalunya). 
 
-Pàg. 216 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 217 -->
 
@@ -6191,9 +5781,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 <!-- Start of picture text -->
 E.1 Percentatge d’accions fetes sobre el total<br>Descripció : Calcula el percentatge d’accions fetes, accions en curs i accions no<br>fetes sobre el total d’accions del PAES.<br>Font de les dades : Ajuntament.<br>Mètode de càlcul : Es comptabilitzaran anualment les accions realitzades i les<br>que es trobin en curs. Les accions contínues o periòdiques que s’hagin iniciat es<br>consideraran fetes.<br>Dades disponibles i representació gràfica :<br>Execució del PAES<br>100<br>90<br>80<br>70<br>60<br>89<br>50 100<br>40<br>30<br>20<br>10 2<br>9<br>0 0<br>2.010 2.011 2.013 2.015 2.017 2.019 2.020<br>en curs fetes no fetes<br>Unitats:  % Periodicitat:  anual<br>Actuacions fetes 2010:  1 (9%)<br>Actuacions en curs o iniciades (2010):  1 (2%)<br>Actuacions no fetes 2010:  40 (89%); objectiu 2020 = 100%<br>%<br><!-- End of picture text -->
 
-Pàg. 217 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 218 -->
 
@@ -6213,9 +5801,7 @@ _PLA DE SEGUIMENT_
 <!-- Start of picture text -->
 Balanç econòmic<br>10.000<br>8.000<br>6.000<br>4.000<br>2.000<br>0<br>2.010 2.011 2.013 2.015 2.017 2.019 2.020<br>Unitats:  € o milers d’€ Periodicitat:  anual<br>milers €<br><!-- End of picture text -->
 
-Pàg. 218 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 219 -->
 
@@ -6237,9 +5823,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 
 **INSTITUT CATALÀ D’ENERGIA (2009)** : “Estalvi i eficiència energètica <u>en els edificis públics”. Col·lecció Quaderns pràctics, núm. 2: 211 pp.</u> Barcelona. 
 
-Pàg. 219 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 221 -->
 
@@ -6282,9 +5866,7 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 |Taula 5.5 Indicadors objectiu i de xarxa ........................................................95|
 
 
-Pàg. 221 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 222 -->
 
@@ -6328,9 +5910,7 @@ _ÍNDEXS_
 |Figura 3.14: Emissions per fonts en t CO2 eqi contribució en %........................ 44|
 
 
-Pàg. 222 
 
-DOCUMENT I: PAES
 
 <!-- pàgina 223 -->
 
@@ -6363,7 +5943,5 @@ _PLA D’ACCIÓ PER A L’ENERGIA SOSTENIBLE_
 |Figura 4.2 Evolució del consum energètic per habitant en els diferents escenaris86|
 
 
-Pàg. 223 
 
-DOCUMENT I: PAES
 

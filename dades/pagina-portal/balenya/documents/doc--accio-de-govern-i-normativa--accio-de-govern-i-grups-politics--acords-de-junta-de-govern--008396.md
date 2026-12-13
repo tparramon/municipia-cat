@@ -56,7 +56,6 @@ DOCUMENT ACTA Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 O
 
 DOCUMENT ACTA 
 
-EXPEDIENT 1046-000008-2026 
 
 Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 Origen: Administració Identificador document: ES_L01081000_2026_27885540 Data d'impressió: 06/05/2026 12:25:15 Pàgina 2 de 19 
 
@@ -103,7 +102,6 @@ En data 6 de març de 2026, la tècnica municipal va emetre informe favorable a 
 
 <!-- pàgina 3 -->
 
-EXPEDIENT 1046-000008-2026 
 
 DOCUMENT ACTA Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 Origen: Administració Identificador document: ES_L01081000_2026_27885540 Data d'impressió: 06/05/2026 12:25:15 Pàgina 3 de 19 
 
@@ -161,7 +159,6 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 DOCUMENT ACTA 
 
-EXPEDIENT 1046-000008-2026 
 
 Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 Origen: Administració Identificador document: ES_L01081000_2026_27885540 Data d'impressió: 06/05/2026 12:25:15 Pàgina 4 de 19 
 
@@ -196,7 +193,6 @@ TERCER.- En el supòsit que no es presentin al·legacions o reclamacions contra 
 
 DOCUMENT ACTA 
 
-EXPEDIENT 1046-000008-2026 
 
 ÒRGAN 
 
@@ -241,7 +237,6 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 6 -->
 
-EXPEDIENT 1046-000008-2026 
 
 DOCUMENT ACTA Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 Origen: Administració Identificador document: ES_L01081000_2026_27885540 Data d'impressió: 06/05/2026 12:25:15 Pàgina 6 de 19 
 
@@ -290,7 +285,6 @@ _LIMITA –agafant com a front el carrer Verdaguer-: al front amb carrer de situ
 
 DOCUMENT ACTA 
 
-EXPEDIENT 1046-000008-2026 
 
 Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 Origen: Administració Identificador document: ES_L01081000_2026_27885540 Data d'impressió: 06/05/2026 12:25:15 Pàgina 7 de 19 
 
@@ -337,7 +331,6 @@ _Forma part d’aquesta entitat un terrat amb façana a la carretera de Ribes qu
 
 DOCUMENT ACTA 
 
-EXPEDIENT 1046-000008-2026 
 
 Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 Origen: Administració Identificador document: ES_L01081000_2026_27885540 Data d'impressió: 06/05/2026 12:25:15 Pàgina 8 de 19 
 
@@ -388,7 +381,6 @@ PRIMER.- Concedir al senyor P. M. V. en nom de X. O. C., l’autorització de la
 
 DOCUMENT ACTA 
 
-EXPEDIENT 1046-000008-2026 
 
 Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 Origen: Administració Identificador document: ES_L01081000_2026_27885540 Data d'impressió: 06/05/2026 12:25:15 Pàgina 9 de 19 
 
@@ -437,7 +429,6 @@ Atesa la sol·licitud presentada pel senyor J. F. M. amb NIF ***3751**, amb domi
 
 DOCUMENT ACTA 
 
-EXPEDIENT 1046-000008-2026 
 
 Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 Origen: Administració Identificador document: ES_L01081000_2026_27885540 Data d'impressió: 06/05/2026 12:25:15 Pàgina 10 de 19 
 
@@ -484,7 +475,6 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 DOCUMENT ACTA 
 
-EXPEDIENT 1046-000008-2026 
 
 Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 Origen: Administració Identificador document: ES_L01081000_2026_27885540 Data d'impressió: 06/05/2026 12:25:15 Pàgina 11 de 19 
 
@@ -528,7 +518,6 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 ÒRGAN SERVEIS TECNICS SIGNATURES Cap signatura aplicada 
 
-EXPEDIENT 1046-000008-2026 
 
 DOCUMENT ACTA Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 Origen: Administració Identificador document: ES_L01081000_2026_27885540 Data d'impressió: 06/05/2026 12:25:15 Pàgina 12 de 19 
 
@@ -568,7 +557,6 @@ DOCUMENT ACTA Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 O
 
 ÒRGAN SERVEIS TECNICS SIGNATURES Cap signatura aplicada 
 
-EXPEDIENT 1046-000008-2026 
 
 DOCUMENT ACTA Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 Origen: Administració Identificador document: ES_L01081000_2026_27885540 Data d'impressió: 06/05/2026 12:25:15 Pàgina 13 de 19 
 
@@ -610,7 +598,6 @@ DOCUMENT ACTA Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 O
 
 DOCUMENT ACTA Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 Origen: Administració Identificador document: ES_L01081000_2026_27885540 Data d'impressió: 06/05/2026 12:25:15 Pàgina 14 de 19 
 
-EXPEDIENT 1046-000008-2026 
 
 SERVEIS TECNICS SIGNATURES Cap signatura aplicada 
 
@@ -650,7 +637,6 @@ SERVEIS TECNICS SIGNATURES Cap signatura aplicada
 
 ÒRGAN SERVEIS TECNICS SIGNATURES Cap signatura aplicada 
 
-EXPEDIENT 1046-000008-2026 
 
 DOCUMENT ACTA Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 Origen: Administració Identificador document: ES_L01081000_2026_27885540 Data d'impressió: 06/05/2026 12:25:15 Pàgina 15 de 19 
 
@@ -689,7 +675,6 @@ DOCUMENT ACTA Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 O
 
 ÒRGAN SERVEIS TECNICS 
 
-EXPEDIENT 1046-000008-2026 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -731,7 +716,6 @@ DOCUMENT ACTA Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 O
 
 ÒRGAN SERVEIS TECNICS 
 
-EXPEDIENT 1046-000008-2026 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -774,7 +758,6 @@ DOCUMENT ACTA Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 O
 
 ÒRGAN 
 
-EXPEDIENT 1046-000008-2026 
 
 SERVEIS TECNICS 
 
@@ -818,7 +801,6 @@ DOCUMENT ACTA Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 O
 
 DOCUMENT ACTA 
 
-EXPEDIENT 1046-000008-2026 
 
 Codi Segur de Verificació: 153ba77b-aae9-40bf-a229-29fc5f94dbb5 Origen: Administració Identificador document: ES_L01081000_2026_27885540 Data d'impressió: 06/05/2026 12:25:15 Pàgina 19 de 19 
 

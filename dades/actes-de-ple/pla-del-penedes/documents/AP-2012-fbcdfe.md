@@ -84,7 +84,6 @@ Pl. Pau Fontanals, I — Tel. 93 898 80 03 — Fax 93 898 90 31 — 08733 EL PLA
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 Resta pendent pel proper Ple de Gener.
 
@@ -147,7 +146,6 @@ Pl. Pau Fontanals, 1 — Tel. 93 898 80 03 — Fax 93 898 90 31 — 08733 EL PLA
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 La Sra. Cristina Quesada Parera, en data 21 de novembre de 2012, ha presentat
 al.legacions contra l'acord del Ple de data 24 d'octubre de 2012, pel que s'amortitzava una
@@ -287,7 +285,6 @@ Pl. Pau Fontanals, 1 — Tel. 93 898 80 03 — Fax 93 898 90 31 — 08733 EL PLA
 
 is
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 Segon:
 
 Aprovar definitivament la modificació de la plantilla municipal mitjançant
@@ -353,7 +350,6 @@ Pl. Pau Fontanals, 1 — Tel. 93 898 80 03 — Fax 93 898 90 31 — 08733 EL PLA
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 Atès que l'ingrés es va aplicar a la partida pressupostària 399.00 del Capítol II.
 
@@ -410,7 +406,6 @@ Pl. Pau Fontanals. 1 — Tel. 93 898 80 03 — Fax 93 898 90 31 — 08733 EL PLA
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 G. Programa Econòmic Concepte Import
 339.00 ALTRES INGRESSOS 29.059,40
@@ -472,7 +467,6 @@ Pl. Pau Fontanals, 1 — Tel. 93 898 80 03 — Fax 93 898 90 31 — 08733 EL PLA
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 Atès que en aquest moment no es pot determinar la quantia que serà necessària la seva
 renovació de per l'any 2013, depenent de la situació de la Tresoreria Municipal, però, estaria
@@ -536,7 +530,6 @@ Pl. Pau Fontanals, I — Tel. 93 898 80 03 — Fax 93 898 90 31 — 08733 EL PLA
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 Val a dir que la societat catalana ha avançat i ha de continuar fent-ho. Fa anys que vàrem
 començar a caminar amb passes molt fermes a fi d'eradicar la violència envers les dones, i
@@ -604,7 +597,6 @@ Pl. Pau Fontanals, 1 — Tel. 93 898 80 03 — Fax 93 898 90 31 — 08733 EL PLA
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 Es proposa al Ple de la Corporació:
 
@@ -664,7 +656,6 @@ Pl. Pau Fontanals, 1 — Tel. 93 898 80 03 — Fax 93 898 90 31 — 08733 EL PLA
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 La Sra. Anna Rosaura contesta que la reunió s'ha fet es va aprofitar el Consell Escolar, que
 estan pendents d'una reunió amb Claustre aquesta setmana, però el tema està exposat.

@@ -32,11 +32,8 @@ Página **1** de **101**
 
 <!-- pàgina 2 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -76,9 +73,7 @@ Registre d’Activitats de Tractament
 |**31. PLANEJAMENT URBANÍSTIC I PROJECTES D’URBANITZACIÓ ..........................................................74**|
 
 
-Model Versió : 28 
 
-Página **2** de **101**
 
 <!-- pàgina 3 -->
 
@@ -99,17 +94,12 @@ Página **2** de **101**
 |**44. TAULETES AMB SIGNATURA BIOMÈTRICA.................................**|**..................................**|**........................ 100**|
 
 
-Model Versió : 28 
 
-Página **3** de **101**
 
 <!-- pàgina 4 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -133,17 +123,12 @@ C/ Pere Martell, núm. 2 43001 Tarragona A/e:    protecciodades.municipis@dipta.
 
 Telèfon: 977-29-66-99 
 
-Model Versió : 28 
 
-Página **4** de **101**
 
 <!-- pàgina 5 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -201,17 +186,12 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **5** de **101**
 
 <!-- pàgina 6 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -229,17 +209,12 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **6** de **101**
 
 <!-- pàgina 7 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -293,17 +268,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **7** de **101**
 
 <!-- pàgina 8 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -317,17 +287,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **8** de **101**
 
 <!-- pàgina 9 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -375,17 +340,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 **Transferències internacionals:** No es preveuen 
 
-Model Versió : 28 
 
-Página **9** de **101**
 
 <!-- pàgina 10 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -401,17 +361,12 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **10** de **101**
 
 <!-- pàgina 11 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -485,17 +440,12 @@ Dades tractades:
 
 - Dades bancàries 
 
-Model Versió : 28 
 
-Página **11** de **101**
 
 <!-- pàgina 12 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -539,17 +489,12 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **12** de **101**
 
 <!-- pàgina 13 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -607,17 +552,12 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **13** de **101**
 
 <!-- pàgina 14 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -633,17 +573,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **14** de **101**
 
 <!-- pàgina 15 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -705,17 +640,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. Registre de convenis. 
 
-Model Versió : 28 
 
-Página **15** de **101**
 
 <!-- pàgina 16 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -739,17 +669,12 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **16** de **101**
 
 <!-- pàgina 17 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -801,17 +726,12 @@ Dades tractades:
 
 Jutjats 
 
-Model Versió : 28 
 
-Página **17** de **101**
 
 <!-- pàgina 18 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -843,17 +763,12 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **18** de **101**
 
 <!-- pàgina 19 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -915,17 +830,12 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **19** de **101**
 
 <!-- pàgina 20 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -995,17 +905,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 - permanent. 
 
-Model Versió : 28 
 
-Página **20** de **101**
 
 <!-- pàgina 21 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -1023,17 +928,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **21** de **101**
 
 <!-- pàgina 22 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -1091,17 +991,12 @@ i) Quantes altres dades puguin ser necessaris per a l'elaboració del Cens Elect
 
 Institut Nacional d'Estadística. 
 
-Model Versió : 28 
 
-Página **22** de **101**
 
 <!-- pàgina 23 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -1135,15 +1030,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **23** de **101**
 
 <!-- pàgina 24 -->
 
 Data: 12/02/2025 Edició: 3 Versió: 28 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -1201,17 +1093,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **24** de **101**
 
 <!-- pàgina 25 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -1233,17 +1120,12 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **25** de **101**
 
 <!-- pàgina 26 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -1307,15 +1189,12 @@ Usos també amb fins històrics, estadístics i científics
 
 ### **Categories especials de dades** : No 
 
-Model Versió : 28 
 
-Página **26** de **101**
 
 <!-- pàgina 27 -->
 
 Data: 12/02/2025 Edició: 3 Versió: 28 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -1347,17 +1226,12 @@ Termini: deu anys per a tota la documentació aportada pel licitador que resulti
 
 ● **Codi TAAD 240** Expedients de contractació de serveis: **Avaluació:** conservació permanent del contracte i de l’estudi o projecte que en resulti, si n’hi ha; el plec de clàusules i les prescripcions tècniques i destrucció total de la resta de documentació en el termini de deu anys per a tota la documentació aportada pel licitador que resulti adjudicatari; i també per a la documentació aportada per la resta de licitadors, llevat de l’acreditativa de llur aptitud per contractar i de la resta de requisits previs, que se'ls ha de retornar un cop adjudicat el contracte i que pot ser destruïda quan hagi transcorregut un any des de l’adjudicació i no hagi estat recollida. 
 
-Model Versió : 28 
 
-Página **27** de **101**
 
 <!-- pàgina 28 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -1369,17 +1243,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **28** de **101**
 
 <!-- pàgina 29 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -1431,17 +1300,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l’article 6 del R
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **29** de **101**
 
 <!-- pàgina 30 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -1457,17 +1321,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **30** de **101**
 
 <!-- pàgina 31 -->
 
-Edició: 3 Versió: 28 
 
 Registre d’Activitats de Tractament Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 ### **<mark>13. ARXIU I GESTIÓ DOCUMENTAL</mark>** 
 
@@ -1523,17 +1383,12 @@ No es comunicaran les dades, tret que hi hagi una obligació legal.
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **31** de **101**
 
 <!-- pàgina 32 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -1553,17 +1408,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **32** de **101**
 
 <!-- pàgina 33 -->
 
-Edició: 3 Versió: 28 
 
 Registre d’Activitats de Tractament Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 ### **<mark>14. GESTIÓ DE PROTECCIÓ DE DADES PERSONALS</mark>** 
 
@@ -1619,17 +1470,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **33** de **101**
 
 <!-- pàgina 34 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -1643,17 +1489,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **34** de **101**
 
 <!-- pàgina 35 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -1709,17 +1550,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
-Model Versió : 28 
 
-Página **35** de **101**
 
 <!-- pàgina 36 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -1749,17 +1585,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **36** de **101**
 
 <!-- pàgina 37 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -1817,17 +1648,12 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **37** de **101**
 
 <!-- pàgina 38 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -1859,17 +1685,12 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **38** de **101**
 
 <!-- pàgina 39 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -1933,17 +1754,12 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **39** de **101**
 
 <!-- pàgina 40 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -1985,17 +1801,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **40** de **101**
 
 <!-- pàgina 41 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -2061,17 +1872,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon Govern. 
 
-Model Versió : 28 
 
-Página **41** de **101**
 
 <!-- pàgina 42 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -2093,17 +1899,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **42** de **101**
 
 <!-- pàgina 43 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -2165,17 +1966,12 @@ Dades tractades:
 
 -Circumstància aplicable: RGPD: 9.2.b) Tractament necessari per complir obligacions i per exercir els drets específics del responsable del tractament o l’interessat, en l’àmbit del dret laboral i de la seguretat i la protecció social 
 
-Model Versió : 28 
 
-Página **43** de **101**
 
 <!-- pàgina 44 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -2213,17 +2009,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **44** de **101**
 
 <!-- pàgina 45 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -2283,17 +2074,12 @@ Dades tractades:
 
 - Nom i cognoms 
 
-Model Versió : 28 
 
-Página **45** de **101**
 
 <!-- pàgina 46 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -2359,17 +2145,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 28 
 
-Página **46** de **101**
 
 <!-- pàgina 47 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -2403,17 +2184,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 **Codi TAAD 080: Expedients de personal al servei de l'administració pública** . Avaluació: Conservació permanent 
 
-Model Versió : 28 
 
-Página **47** de **101**
 
 <!-- pàgina 48 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -2447,17 +2223,13 @@ Registre d’Activitats de Tractament
 
 **Codi TAAD 801: Expedients d’inspecció de treball** . Avaluació: Disposició: eliminació total. Termini: deu anys. 
 
-Model Versió : 28 
 
-Página **48** de **101**
 
 <!-- pàgina 49 -->
 
-Edició: 3 Versió: 28 
 
 Registre d’Activitats de Tractament Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 **Codi TAAD 898: Confecció de la nòmina.** Avaluació: Disposició: conservació permanent de les dades en suport informàtic que conformen la nòmina i de les dades de la traçabilitat de l’execució del procés; i eliminació total de la documentació en paper de suport a la confecció de la nòmina i els llistats de nòmines. Termini: deu anys. 
 
@@ -2481,17 +2253,12 @@ Ajuntament de El Molar
 
 **Codi TAAD 1006: Negociació col·lectiva de les condicions de treball dels empleats públics.** Avaluació: Disposició: conservació permanent de les actes i eliminació total de la resta de documentació. Termini: quatre anys des de la signatura de l’acta 
 
-Model Versió : 28 
 
-Página **49** de **101**
 
 <!-- pàgina 50 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -2511,17 +2278,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **50** de **101**
 
 <!-- pàgina 51 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -2587,17 +2349,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 28 
 
-Página **51** de **101**
 
 <!-- pàgina 52 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -2623,17 +2380,12 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **52** de **101**
 
 <!-- pàgina 53 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -2685,17 +2437,12 @@ Tramitació, modificació i gestió del pressupost. Realitzar el registre d'oper
 
 Sindicatura de Comptes de la Generalitat de Catalunya, Tribunal de Comptes, Ministeri d’Hisenda, Entitats  bancàries. 
 
-Model Versió : 28 
 
-Página **53** de **101**
 
 <!-- pàgina 54 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -2731,17 +2478,12 @@ Pel que fa als terminis de conservació s’aplicaran els que es corresponen a l
 
 **Codi TAAD 586: Resums comptables.** Resolució: Destrucció total un cop l’Ajuntament hagi aprovat el compte general. 
 
-Model Versió : 28 
 
-Página **54** de **101**
 
 <!-- pàgina 55 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -2773,17 +2515,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **55** de **101**
 
 <!-- pàgina 56 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -2843,17 +2580,12 @@ Direcció General Cadastre.
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **56** de **101**
 
 <!-- pàgina 57 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -2889,17 +2621,12 @@ Pel que fa als terminis de conservació s’aplicaran els que es corresponen a l
 
 **Codi TAAD 584: Fraccionament i/o ajornaments de deutes tributaris.** Avaluació: Disposició: eliminació total. Termini: 6 anys, comptats des de la data de remissió a la Sindicatura de Comptes o òrgans de control extern 
 
-Model Versió : 28 
 
-Página **57** de **101**
 
 <!-- pàgina 58 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -2925,17 +2652,12 @@ Registre d’Activitats de Tractament
 
 **Codi TAAD 1070: Padrons de contribuents.** Avaluació: Disposició: conservació permanent dels padrons dels anys acabats en 0 i 5; i des de l’any 1981, conservació permanent dels padrons dels anys acabats en 1 i en 6. Eliminació total dels padrons de la resta d’anys. Termini: sis anys, comptats des de la data de remissió dels comptes anuals a la Sindicatura de Comptes o òrgans de control extern 
 
-Model Versió : 28 
 
-Página **58** de **101**
 
 <!-- pàgina 59 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -2945,17 +2667,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **59** de **101**
 
 <!-- pàgina 60 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -3017,17 +2734,13 @@ No es preveuen
 
 Es conservaran durant el temps necessari per complir amb la finalitat per a la qual es van demanar i per determinar les possibles responsabilitats que es puguin derivar d'aquesta 
 
-Model Versió : 28 
 
-Página **60** de **101**
 
 <!-- pàgina 61 -->
 
-Edició: 3 Versió: 28 
 
 Registre d’Activitats de Tractament Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 finalitat i del tractament de les dades. És aplicable el que disposa la normativa d'arxius i documentació. 
 
@@ -3039,17 +2752,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **61** de **101**
 
 <!-- pàgina 62 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -3107,17 +2815,12 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **62** de **101**
 
 <!-- pàgina 63 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -3143,17 +2846,12 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **63** de **101**
 
 <!-- pàgina 64 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -3209,13 +2907,10 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **64** de **101**
 
 <!-- pàgina 65 -->
 
-Edició: 3 Versió: 28 
 
 Ajuntament de El Molar Registre d’Activitats de Tractament Data: 12/02/2025 
 
@@ -3233,17 +2928,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **65** de **101**
 
 <!-- pàgina 66 -->
 
-Edició: 3 Versió: 28 
 
 Registre d’Activitats de Tractament Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 ### **<mark>27. REGISTRE D’ANIMALS</mark>** 
 
@@ -3293,17 +2984,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **66** de **101**
 
 <!-- pàgina 67 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -3319,17 +3005,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **67** de **101**
 
 <!-- pàgina 68 -->
 
-Edició: 3 Versió: 28 
 
 Registre d’Activitats de Tractament Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 ### **<mark>28. GOSSOS PERILLOSOS</mark>** 
 
@@ -3391,17 +3073,12 @@ Usos també amb fins històrics, estadístics i científics
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 28 
 
-Página **68** de **101**
 
 <!-- pàgina 69 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -3417,17 +3094,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **69** de **101**
 
 <!-- pàgina 70 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -3485,17 +3157,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 ### No es preveuen 
 
-Model Versió : 28 
 
-Página **70** de **101**
 
 <!-- pàgina 71 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -3511,17 +3178,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **71** de **101**
 
 <!-- pàgina 72 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -3575,17 +3237,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **72** de **101**
 
 <!-- pàgina 73 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -3615,17 +3272,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **73** de **101**
 
 <!-- pàgina 74 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -3681,17 +3333,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 28 
 
-Página **74** de **101**
 
 <!-- pàgina 75 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -3719,17 +3366,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **75** de **101**
 
 <!-- pàgina 76 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -3785,17 +3427,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 28 
 
-Página **76** de **101**
 
 <!-- pàgina 77 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -3813,17 +3450,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **77** de **101**
 
 <!-- pàgina 78 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -3873,17 +3505,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 28 
 
-Página **78** de **101**
 
 <!-- pàgina 79 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -3909,15 +3536,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **79** de **101**
 
 <!-- pàgina 80 -->
 
 Data: 12/02/2025 Edició: 3 Versió: 28 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -3975,17 +3599,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
-Model Versió : 28 
 
-Página **80** de **101**
 
 <!-- pàgina 81 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4027,15 +3646,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **81** de **101**
 
 <!-- pàgina 82 -->
 
 Data: 12/02/2025 Edició: 3 Versió: 28 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4095,17 +3711,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **82** de **101**
 
 <!-- pàgina 83 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4141,17 +3752,12 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **83** de **101**
 
 <!-- pàgina 84 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4213,17 +3819,12 @@ Registre d’activitats. Registre d’activitats sanitàries.  Consultes i gesti
 
 ### **Categories especials de dades** : NO 
 
-Model Versió : 28 
 
-Página **84** de **101**
 
 <!-- pàgina 85 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4269,17 +3870,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **85** de **101**
 
 <!-- pàgina 86 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4331,17 +3927,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 **Transferències internacionals** No es preveuen 
 
-Model Versió : 28 
 
-Página **86** de **101**
 
 <!-- pàgina 87 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4355,17 +3946,12 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **87** de **101**
 
 <!-- pàgina 88 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4433,17 +4019,12 @@ Usos també amb fins històrics, estadístics i científics
 
 Departament de Benestar Social i Família de la Generalitat de Catalunya, quan procedeixi. 
 
-Model Versió : 28 
 
-Página **88** de **101**
 
 <!-- pàgina 89 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4471,17 +4052,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **89** de **101**
 
 <!-- pàgina 90 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4547,17 +4123,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 28 
 
-Página **90** de **101**
 
 <!-- pàgina 91 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4595,17 +4166,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **91** de **101**
 
 <!-- pàgina 92 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4669,17 +4235,12 @@ Usos també amb fins històrics, estadístics i científics
 
 Circumstància aplicable: RGPD 9.2.g) tractament necessari per raons d’interès públic 
 
-Model Versió : 28 
 
-Página **92** de **101**
 
 <!-- pàgina 93 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4705,17 +4266,12 @@ Enllaç a la informació:
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **93** de **101**
 
 <!-- pàgina 94 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4773,17 +4329,12 @@ Els titulars de les xarxes socials són responsables dels usos i finalitats que 
 
 ### **Categories especials de dades** : NO 
 
-Model Versió : 28 
 
-Página **94** de **101**
 
 <!-- pàgina 95 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4807,17 +4358,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **95** de **101**
 
 <!-- pàgina 96 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4861,17 +4407,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 ### **Transferències internacionals** No es preveuen 
 
-Model Versió : 28 
 
-Página **96** de **101**
 
 <!-- pàgina 97 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4889,17 +4430,12 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **97** de **101**
 
 <!-- pàgina 98 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4943,17 +4479,12 @@ Després de la petició de supressió, les dades podran quedar bloquejades duran
 
 Quan hagin transcorregut 3 mesos a partir que es rep la denúncia, sense iniciar actuacions d’investigació (tret que la finalitat de la conservació sigui deixar en evidència el 
 
-Model Versió : 28 
 
-Página **98** de **101**
 
 <!-- pàgina 99 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -4967,17 +4498,13 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **99** de **101**
 
 <!-- pàgina 100 -->
 
-Edició: 3 Versió: 28 
 
 Registre d’Activitats de Tractament Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 ### **<mark>44. TAULETES AMB SIGNATURA BIOMÈTRICA</mark>** 
 
@@ -5019,17 +4546,12 @@ Les dades no es comuniquen a tercers excepte a l'autoritat administrativa o judi
 
 Les dades es conserven en la UE. 
 
-Model Versió : 28 
 
-Página **100** de **101**
 
 <!-- pàgina 101 -->
 
-Edició: 3 Versió: 28 
 
-Data: 12/02/2025 
 
-Ajuntament de El Molar 
 
 Registre d’Activitats de Tractament 
 
@@ -5045,7 +4567,5 @@ Enllaç a la informació: <u>https://cultura.gencat.cat/ca/temes/arxius-i-gestio
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'Avaluació d’Impacte en Protecció de Dades del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 28 
 
-Página **101** de **101**
 

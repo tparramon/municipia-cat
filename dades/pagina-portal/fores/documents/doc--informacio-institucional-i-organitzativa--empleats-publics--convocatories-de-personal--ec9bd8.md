@@ -50,7 +50,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Butlletí Oficial de la Província de Tarragona el dia 22/07/2024 a les 12:28:14
 ```
 
@@ -107,8 +106,6 @@ Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44
 § Realitzar els treballs vinculats al servei de subministrament d’aigua potable, control sanitari de SIGNAT ELECTRÒNICAMENT PER: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 22/07/2024 a les 12:28:14
 ```
 
 <!-- pàgina 3 -->
@@ -158,8 +155,6 @@ a) Ésser ciutadà espanyol o ser nacional d’algun dels altres estats membres 
 També podran ser admesos el cònjuge, els descendents i els descendents del cònjuge, tant dels ciutadans espanyols com dels nacionals dels altres estats membres de la Unió Europea o dels estats als quals, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per Espanya, els sigui aplicable la lliure circulació de treballadors, qualsevol que sigui la seva SIGNAT ELECTRÒNICAMENT PER:Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44nacionalitat, sempre que els cònjuges no estiguin separats de dret i, pel que fa als 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 22/07/2024 a les 12:28:14
 ```
 
 <!-- pàgina 4 -->
@@ -201,8 +196,6 @@ Un cop finalitzat el termini de presentació d’instàncies, l’Alcalde, ha de
 Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 22/07/2024 a les 12:28:14
 ```
 
 <!-- pàgina 5 -->
@@ -239,16 +232,13 @@ El secretaria del Tribunal s’encarregarà d’atendre les consultes i les inci
 
 El Tribunal no podrà proposar l’accés a la condició de funcionari de carrera d’un nombre superior d’aprovats al de places convocades. Tanmateix, les persones aspirants aprovades 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-Butlletí Oficial de la Província de Tarragona el dia 22/07/2024 a les 12:28:14
 ```
 
 <!-- pàgina 6 -->
@@ -285,13 +275,10 @@ El sistema de selecció serà per concurs-oposició,
 
 La Presidència del Tribunal, en qualsevol moment del procés selectiu, té la facultat de convocar personalment a les persones aspirants per tal d’aclarir punts dubtosos de les capacitats o altres aspectes de la documentació aportada quan cregui que hi ha inexactituds o falsedats en les quals hagin pogut incórrer. Aquesta circumstància, i amb audiència prèvia de la persona 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 22/07/2024 a les 12:28:14
 ```
 
 <!-- pàgina 7 -->
@@ -326,11 +313,8 @@ La valoració de la fase de concurs no pot significar més d’un quaranta per c
 
 Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 22/07/2024 a les 12:28:14
 ```
 
 <!-- pàgina 8 -->
@@ -370,8 +354,6 @@ Aquesta prova és de caràcter obligatori i no eliminatori.
 **<u>Tercer exercici</u>** : Prova de català. Constarà d’exercicis de comprensió oral i escrita. Quedaran exempts de realitzar aquest exercici els aspirants que presentin en la fase d’admissió el certificat emès per l’òrgan competent, determinat pel Departament de Cultura, nivell elemental de català (B1) o equivalent, o igualment quedaran exempts de realitzar aquesta prova els/les aspirants que, en algun procés de provisió de places de personal funcionari públic, hagin SIGNAT ELECTRÒNICAMENT PER:superat un prova o un exercici de coneixements de llengua catalana del mateix nivell o superior Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 22/07/2024 a les 12:28:14
 ```
 
 <!-- pàgina 9 -->
@@ -409,8 +391,6 @@ Una vegada finalitzat el procés selectiu i aportats els documents a què fa ref
 SIGNAT ELECTRÒNICAMENT PER: Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 22/07/2024 a les 12:28:14
 ```
 
 <!-- pàgina 10 -->
@@ -442,8 +422,6 @@ La convocatòria i les seves bases, les llistes definitives de persones admeses 
 SIGNAT ELECTRÒNICAMENT PER: Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 22/07/2024 a les 12:28:14
 ```
 
 <!-- pàgina 11 -->
@@ -462,13 +440,10 @@ Contra aquest acte administratiu que posa fi a la via administrativa es podrà i
 
 En el cas en què s’interposi el recurs de reposició potestatiu no es podrà interposar recurs contenciós administratiu fins que sigui resolt expressament o s’hagi produït la desestimació presumpta del recurs de reposició interposat. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 22/07/2024 a les 12:28:14
 ```
 
 <!-- pàgina 12 -->
@@ -512,13 +487,10 @@ E) Tenir formació en manipulador d’aigua de consum humà: 1,5 punts (mínim 1
 
 F) Tenir carnet de aplicador de fitosanitaris.( 1 punt) 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 22/07/2024 a les 12:28:14
 ```
 
 <!-- pàgina 13 -->
@@ -551,12 +523,9 @@ Butlletí Oficial de la Província de Tarragona el dia 22/07/2024 a les 12:28:14
 
 12. Coneixement general de les instal·lacions de llauneria en habitatge. Coneixement sobre el treball de construcció i reparació. Material, eines i maquinària. Execució d’obra. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Julia Josep Plaza Brianso - DNI ** (SIG) el dia 12/07/2024 a les 18:21:44 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 22/07/2024 a les 12:28:14
 ```
 

@@ -48,7 +48,6 @@ JGL220622
 
 <!-- pàgina 2 -->
 
-JGL220622 
 
 **<mark>DE L'ÀMBIT DEL CR. ANSELM CLAVÉ I ENTORN. 10.DEVOLUCIÓ FIANÇA CONSTITUÏDA LICITACIÓ "PROJECTE DE REASFALTAT DE L'AVDA. ONZE DE SETEMBRE". 11.- DEVOLUCIÓ FIANÇA "PROJECTE REURBANITZACIÓ CARRERS SANT CEBRIÀ, LOLA ANGLADA I CENTRE.</mark>** 
 
@@ -74,7 +73,6 @@ JGL220622
 
 <!-- pàgina 3 -->
 
-JGL220622 
 
 Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regidora assistents. 
 
@@ -110,7 +108,6 @@ _<mark>1.- PREVI A L’INICI DE LES OBRES, SEMPRE I QUAN ES MUNTI UNA BASTIDA, C
 
 <!-- pàgina 4 -->
 
-JGL220622 
 
 _<mark>BASTIDA.</mark>_ 
 
@@ -147,7 +144,6 @@ _<mark>1.- Normativa planejament aplicable:</mark>_
 
 <!-- pàgina 5 -->
 
-JGL220622 
 
 _<mark>Identificació planejament:    PGM Classificació del sòl:     SÒL URBÀ Qualificació del sòl:    CLAU 20A/B ZONA EDIFICACIÓ AÏLLADA Paràmetres aplicables:      NN.UU. Pla General Metropolità</mark>_ 
 
@@ -185,7 +181,6 @@ _<mark>PER TAL D’OBTENIR LA REDUCCIÓ DE L’IBI CALDRÀ PRESENTAR ELS CERTIFI
 
 <!-- pàgina 6 -->
 
-JGL220622 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 8.409,09 euros, s’aprova la següent liquidació:</mark> 
 
@@ -218,7 +213,6 @@ _<mark>3.- El projecte</mark>_
 
 <!-- pàgina 7 -->
 
-JGL220622 
 
 _<mark>ES PROPOSA CP4 INSTAL·LACIÓ SOLAR FOTOVOLTAICA (<10KW) PER APROFITAMENT ELÈCTRIC</mark>_ 
 
@@ -256,7 +250,6 @@ _<mark>PER TAL DE OBTENIR LA REDUCCIÓ DEL IBI CALDRA PRESENTAR ELS CERTIFICATS 
 
 <!-- pàgina 8 -->
 
-JGL220622 
 
 **<mark>- Exp. 1487/22.-</mark>** <mark>Vists els informes tècnic i jurídic de l’Arquitecte Municipal i la Secretària, s’acorda autoritzar a AMG en representació de l'empresa Focomín Residencial, S.L., per realitzar treballs consistents en la instal·lació provisional de caseta de venda per promoció immobiliària al Cr. Edith Llaurador / Av. Joan Garí, de conformitat amb l’informe emès per l’Arquitecte Municipal que diu el següent:</mark> 
 
@@ -290,7 +283,6 @@ _<mark>CONDICIONS DE LA LLICÈNCIA</mark>_
 
 <!-- pàgina 9 -->
 
-JGL220622 
 
 _<mark>1.- PREVI A L’INICI DE LES OBRES , SEMPRE I QUAN ES MUNTI UNA BASTIDA, CALDRÀ PRESENTAR VISAT L’ASSUMEIX DE DIRECCIÓ DEL MUNTATGE DE LA BASTIDA.</mark>_ 
 
@@ -322,7 +314,6 @@ _<mark>PRESSUPOST OBRA              11.200,00€ Fiança restitució topogràfic
 
 <!-- pàgina 10 -->
 
-JGL220622 
 
 <mark>informe que s’adjuntarà a la notificació del present acord.</mark> 
 
@@ -356,7 +347,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 11 -->
 
-JGL220622 
 
 <mark>quants documents siguin necessaris per a l’efectiu compliment dels anteriors acords i en especial per a la signatura del conveni.</mark> 
 
@@ -386,7 +376,6 @@ JGL220622
 
 <!-- pàgina 12 -->
 
-JGL220622 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -413,7 +402,6 @@ JGL220622
 
 <!-- pàgina 13 -->
 
-JGL220622 
 
 <mark>aprovant el seu Consell Metropolità en data 27 de juliol de 2021 el nou model de conveni, que ha de ser aprovar per l’Ajuntament.</mark> 
 
@@ -442,7 +430,6 @@ Aprovar, de conformitat amb els informes tècnics favorables que consten a l'exp
 
 <!-- pàgina 14 -->
 
-JGL220622 
 
 les obres d'urbanització de l'àmbit del Carrer Anselm Clavé i entorn (fase 2), per import de 2.676,19 euros. (Exp. 320/17) 
 
@@ -474,7 +461,6 @@ Aprovar, de conformitat amb els informes tècnics favorables que consten a l'exp
 
 <!-- pàgina 15 -->
 
-JGL220622 
 
 **<mark>12.- FIXACIÓ PREU PÚBLIC ESPECTACLE BAMBOLINES DIA 28 DE JUNY.</mark>** 
 
@@ -504,7 +490,6 @@ Llei 7/1985, de 2 d’abril, Reguladora de les Bases del Règim Local - LRBRL-.
 
 <!-- pàgina 16 -->
 
-JGL220622 
 
 -Reglament general de recaptació, aprovat per  reial decret 939/2005, de 29 de juliol. 
 

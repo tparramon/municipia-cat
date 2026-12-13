@@ -69,11 +69,8 @@ estacionals, complementaris a d'altres ofertes i respectuosos amb el patrimoni l
 
 <!-- pàgina 2 -->
 
-aje'.
 
-Consell Comarcal JH
 
-de la Selva Ajutamentda
 Sant Esteve de Palautordera
 
 VI. Que els dominis històrics del Vescomtat de Cabrera abastaren part de les actuals
@@ -121,11 +118,8 @@ de l'organització comarcal de Catalunya que, entre d'altres, determina que corr
 
 <!-- pàgina 3 -->
 
-aje'.
 
-Consell Comarcal JH
 
-de la Selva Ajutamentda
 Sant Esteve de Palautordera
 
 comarques la prestació d'assistència tècnica, jurídica i econòmica als municipis (article
@@ -183,11 +177,8 @@ possibles incidències vinculades al projecte.
 
 <!-- pàgina 4 -->
 
-aje'.
 
-Consell Comarcal JH
 
-de la Selva Ajutamentda
 Sant Esteve de Palautordera
 
 Ajuntament de Sant Esteve de Palautordera
@@ -241,11 +232,8 @@ aportacions fetes.
 
 <!-- pàgina 5 -->
 
-aje'.
 
-Consell Comarcal JH
 
-de la Selva Ajutamentda
 Sant Esteve de Palautordera
 
 Cinquè. Seguiment del conveni
@@ -303,9 +291,7 @@ acordar unànimement la seva pròrroga per un període màxim en total de fins q
 
 <!-- pàgina 6 -->
 
-aje'.
 
-Consell Comarcal JH
 
 de la Selva Ajuntament de
 
@@ -356,7 +342,6 @@ govern.
 
 <!-- pàgina 7 -->
 
-Consell Comarcal JH
 
 de la Selva Ajuntament de
 

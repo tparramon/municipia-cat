@@ -56,7 +56,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL111023 
 
 <mark>assumptes previstos a l’ordre del dia.</mark> 
 
@@ -100,7 +99,6 @@ JGL111023
 
 <!-- pàgina 3 -->
 
-JGL111023 
 
 ## **<mark>Fonaments de dret</mark>** 
 
@@ -196,7 +194,6 @@ JGL111023
 
 <!-- pàgina 6 -->
 
-JGL111023 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -232,7 +229,6 @@ JGL111023
 
 <!-- pàgina 7 -->
 
-JGL111023 
 
 ## <mark>ACORDA:</mark> 
 
@@ -266,7 +262,6 @@ JGL111023
 
 <!-- pàgina 8 -->
 
-JGL111023 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 

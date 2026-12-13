@@ -43,11 +43,9 @@ Firmado digitalmente por FRANCESC ROSELL MIRET - FRANCESC DNI 78083978J Nombre d
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -59,11 +57,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -77,11 +73,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -93,11 +87,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -145,11 +137,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -161,11 +151,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -179,11 +167,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -195,11 +181,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -237,11 +221,9 @@ La intervenció en l’edifici haurà d’encarar-se cap a la resolució de dos 
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -275,11 +257,9 @@ Les plaques de l’estructura de la coberta han patit deformacions considerables
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -318,11 +298,9 @@ La coberta es disposarà a dues aigües amb els pendents actuals, sense modifica
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -364,11 +342,9 @@ Seguretat i salut
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -412,11 +388,9 @@ Sobre l’entramat de biguetes de fusta es disposarà a dues aigües l’entrama
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -446,11 +420,9 @@ Es complirà la normativa vigent i les indicacions de l'estudi de Seguretat i Sa
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -482,11 +454,9 @@ Es complirà la normativa vigent i les indicacions de l'Estudi Bàsic de Seguret
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -516,11 +486,9 @@ Tot i que la present obra està exceptuada de l’aplicació del CTE, al tractar
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -564,11 +532,9 @@ Per tal de justificar la capacitat portant de l’estructura, s’utilitzarà el
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -624,11 +590,9 @@ Les accions que actuen sobre un edifici poden establir-se entre permanents, vari
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -685,11 +649,9 @@ g, per la qual cosa no és d’aplicació la NCSE 2002 sempre i quan es disposi 
 
 <!-- pàgina 20 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -729,11 +691,9 @@ El document es refereix a diversos aspectes relacionats amb l’acer estructural
 
 <!-- pàgina 21 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -775,11 +735,9 @@ El DB SI té per objectiu reduir a límits acceptables el risc que els usuaris d
 
 <!-- pàgina 22 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -827,11 +785,9 @@ Malgrat això, certs punts sí s’han tingut en compte a l’hora de redactar e
 
 <!-- pàgina 23 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -875,11 +831,9 @@ El DB-SUA 1 determina el lliscament de terres, les discontinuïtats, els desnive
 
 <!-- pàgina 24 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -921,13 +875,11 @@ El DB-SUA 4 estableix les bases per a l’enllumenat en zones de circulació i l
 
 <!-- pàgina 25 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -967,7 +919,6 @@ No és d’aplicació en aquest projecte al no variar les condicions volumètriq
 
 <!-- pàgina 26 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -979,7 +930,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2022 a les 12:47:12 Pàgina 26 de 241** 
 
@@ -1017,11 +967,9 @@ La comprovació de la limitació d’humitats de condensació superficials i int
 
 <!-- pàgina 27 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1063,11 +1011,9 @@ El compliment del DB-HE 0 no és obligatori al present projecte, ja que es tract
 
 <!-- pàgina 28 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1107,11 +1053,9 @@ L’objectiu del document bàsic DB-HR consisteix en establir regles i procedime
 
 <!-- pàgina 29 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1145,11 +1089,9 @@ Annexa a aquesta memòria, s’afegeix fitxa justificativa del compliment del de
 
 <!-- pàgina 30 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1189,11 +1131,9 @@ El Procediment bàsic per a la certificació d’eficiència energètica d’edi
 
 <!-- pàgina 31 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1225,11 +1165,9 @@ La inexistència d’intervenció en instalꞏlacions d’electricitat i d’enl
 
 <!-- pàgina 32 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1267,11 +1205,9 @@ El propietari o els propietaris han de consignar en els Llibre de l’Edifici le
 
 <!-- pàgina 33 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1291,11 +1227,9 @@ Mentre no s’estableixi una altra quantitat, es destinarà un 2,50 % del pressu
 
 <!-- pàgina 34 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1319,11 +1253,9 @@ Es fa constar que les obres compreses al pressupost de l’obra compleixen els r
 
 <!-- pàgina 35 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1353,11 +1285,9 @@ Arquitecte tècnic / Enginyer d’edificació
 
 <!-- pàgina 36 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1369,11 +1299,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 37 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1387,11 +1315,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 38 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1403,11 +1329,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 39 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1422,11 +1346,9 @@ A dalt, vista de les façanes nord i est de l’edifici, des del carrer Major. A
 
 <!-- pàgina 40 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT **NO REQUEREIX SIGNATURES** 
 
@@ -1439,11 +1361,9 @@ A dalt, vista des del camí del cementiri de la coberta a substituir de l’edif
 
 <!-- pàgina 41 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1457,11 +1377,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 42 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1473,11 +1391,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 43 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1495,11 +1411,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 44 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1511,11 +1425,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 45 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1529,11 +1441,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 46 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1545,11 +1455,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 47 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1578,11 +1486,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 48 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1650,11 +1556,9 @@ f) Elaborar un programa de control de qualitat i fer o disposar les proves i ass
 
 <!-- pàgina 49 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1681,11 +1585,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 50 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1716,11 +1618,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 51 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1747,11 +1647,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 52 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1780,11 +1678,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 53 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1818,11 +1714,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 54 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1842,11 +1736,9 @@ Article 52.- El càlcul dels preus de les distintes unitats d'obra és el result
 
 <!-- pàgina 55 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1876,11 +1768,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 56 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1904,11 +1794,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 57 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1936,11 +1824,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 58 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1967,11 +1853,9 @@ Plec Condicions Facultatives i Econòmiques Pàg. 12 de 12
 
 <!-- pàgina 59 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -1985,11 +1869,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 60 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2007,11 +1889,9 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2022 a les 12:47:12 Pàgina 61 de 241** 
 
@@ -2023,11 +1903,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 62 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2105,11 +1983,9 @@ El Decret 462/71 del _Ministerio de la Vivienda_ (BOE: 24/3/71): _"Normas sobre 
 
 <!-- pàgina 63 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2163,11 +2039,9 @@ _Instal·lació de mesures de protecció col·lectives_ tant en relació amb els
 
 <!-- pàgina 64 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2187,11 +2061,9 @@ Retirada i transport de materials. L'evacuació d'enderrocs es pot realitzar de 
 
 <!-- pàgina 65 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2253,11 +2125,9 @@ _Enderroc de murs i pilars de càrrega_ . Com a norma general, haurà d’efectu
 
 <!-- pàgina 66 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2275,11 +2145,9 @@ _Enderroc de forjats._ S’enderrocaran, per regla general, després d'haver sup
 
 <!-- pàgina 67 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2313,11 +2181,9 @@ Components Pilars, Jàsseres, Bigues triangulars, Grades i Escales
 
 <!-- pàgina 68 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2337,11 +2203,9 @@ _Preparació de la zona de treball. Preparació de la superfície de recolzament
 
 <!-- pàgina 69 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2383,11 +2247,9 @@ _Criteris generals._ Les matèries primeres es pastaran de manera que s'aconsegu
 
 <!-- pàgina 70 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2437,11 +2299,9 @@ m<sup>3</sup> de formigó, d'acord amb les especificacions de la D.T. Per a l'ab
 
 <!-- pàgina 71 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2487,11 +2347,9 @@ _Desmuntatge i retirada de l'encofrat i de tot el material auxiliar, la partida 
 
 <!-- pàgina 72 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2537,11 +2395,9 @@ _Condicions de manipulació i emmagatzematge_ S’han de seguir les instruccions
 
 <!-- pàgina 73 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2587,11 +2443,9 @@ _Maons._ Compliran les condicions que s'especifiquen en el Plec general per a la
 
 <!-- pàgina 74 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2629,11 +2483,9 @@ _Volta o doblat de volta._ Els recolzaments han de resistir les empentes vertica
 
 <!-- pàgina 75 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2697,11 +2549,9 @@ _Teulada._ Per la rebuda de les teules sobre suports continus es podrà utilitza
 
 <!-- pàgina 76 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2721,11 +2571,9 @@ _Cambra d’aire._ Durant la construcció de la coberta s’ha d’evitar que ca
 
 <!-- pàgina 77 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2753,11 +2601,9 @@ Verificació La prova de servei per a comprovar la seva estanquitat, ha de consi
 
 <!-- pàgina 78 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2813,11 +2659,9 @@ Les fàbriques es treballaran sempre a una temperatura ambient que oscil·li ent
 
 <!-- pàgina 79 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2841,11 +2685,9 @@ _Col·locació de blocs de formigó._ Degut a la conicitat dels alvèols dels bl
 
 <!-- pàgina 80 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2881,11 +2723,9 @@ _Aïllant tèrmic._ La col·locació dels panells variarà segons el sistema de 
 
 <!-- pàgina 81 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2923,11 +2763,9 @@ Materials o productes que tenen propietats per impedir o retardar la propagació
 
 <!-- pàgina 82 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -2983,11 +2821,9 @@ m² de planxes o panells totalment col·locats, incloent segellat de les fixacio
 
 <!-- pàgina 83 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3035,11 +2871,9 @@ _Fixació dels tirants de filferro al sostre. Col·locació de les plaques. Sege
 
 <!-- pàgina 84 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3073,11 +2907,9 @@ Se suspendrà l'execució quan la temperatura ambient sigui inferior a 0 ºC o s
 
 <!-- pàgina 85 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3091,11 +2923,9 @@ _Arrebossat esquerdejat:_ Neteja i preparació de la superfície de suport. Apli
 
 <!-- pàgina 86 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3157,11 +2987,9 @@ Execució
 
 <!-- pàgina 87 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3195,11 +3023,9 @@ Normes d’aplicació **Codi Tècnic de l’Edificació.** RD 314/2006. DB HS 5,
 
 <!-- pàgina 88 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3223,11 +3049,9 @@ _Unions i accessoris:_ El material serà el mateix que el tub i es seguiran les 
 
 <!-- pàgina 89 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3293,11 +3117,9 @@ _S_ ifons individuals a cada aparell: Ha de tenir un dispositiu roscat de regist
 
 <!-- pàgina 90 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3323,11 +3145,9 @@ _Canal de recollida amb reixa de desguàs:_ Canal. La solera ha de quedar plana,
 
 <!-- pàgina 91 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3381,11 +3201,9 @@ _Conductes:_ Poden ser de xapa d’acer galvanitzat, acer inoxidable, alumini r�
 
 <!-- pàgina 92 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3401,7 +3219,6 @@ Verificacions _Conductes:_ Unió de les peces i subjecció. _Xemeneies:_ Aplomat
 
 <!-- pàgina 93 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
@@ -3411,7 +3228,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2022 a les 12:47:12 Pàgina 93 de 241** 
 
@@ -3425,11 +3241,9 @@ Firmado digitalmente por FRANCESC ROSELL MIRET - DNI 78083978J FRANCESC ROSELL N
 
 <!-- pàgina 94 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3441,11 +3255,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 95 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3459,11 +3271,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 96 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3475,7 +3285,6 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 97 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
@@ -3485,7 +3294,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2022 a les 12:47:12 Pàgina 97 de 241** 
 
@@ -3516,11 +3324,9 @@ desembre 2013
 
 <!-- pàgina 98 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3604,7 +3410,6 @@ RD 486/1997, de 14 d’abril (BOE: 24/04/97). Modifica i deroga alguns capítols
 
 <!-- pàgina 99 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
@@ -3614,7 +3419,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2022 a les 12:47:12 Pàgina 99 de 241** 
 
@@ -3656,7 +3460,6 @@ Oficina Consultora Tècnica. COAC desembre 2013 3/12
 
 <!-- pàgina 100 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
@@ -3666,7 +3469,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2022 a les 12:47:12 Pàgina 100 de 241** 
 
@@ -3708,11 +3510,9 @@ Oficina Consultora Tècnica. COAC desembre 2013 4/12
 
 <!-- pàgina 101 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3788,11 +3588,9 @@ desembre 2013
 
 <!-- pàgina 102 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3874,11 +3672,9 @@ desembre 2013
 
 <!-- pàgina 103 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -3940,11 +3736,9 @@ Oficina Consultora Tècnica. COAC desembre 2013 7/12
 
 <!-- pàgina 104 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -4006,11 +3800,9 @@ desembre 2013
 
 <!-- pàgina 105 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -4090,11 +3882,9 @@ Oficina Consultora Tècnica. COAC desembre 2013 9/12
 
 <!-- pàgina 106 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -4156,7 +3946,6 @@ desembre 2013
 
 <!-- pàgina 107 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
@@ -4166,7 +3955,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2022 a les 12:47:12 Pàgina 107 de 241** 
 
@@ -4226,11 +4014,9 @@ desembre 2013
 
 <!-- pàgina 108 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -4439,11 +4225,9 @@ verificació pot comprovar la validesa de la signatura elec:
 
 <!-- pàgina 110 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -4591,7 +4375,6 @@ Data d'emissió: 26 de Abril de 2022 a les 12:47:12
 
 Pàgina 112 de 241
 
-IDENTIFICADORS
 
 SIGNATURES ESTAT
 
@@ -4830,9 +4613,7 @@ Codi per a validació: LVZRB-IYR3U-811C4
 Data d'emissió: 26 de Abril de 2022 a les 12:47:12
 Pàgina 114 de 241
 
-IDENTIFICADORS
 
-SIGNATURES
 
 ESTAT
 NO REQUEREIX SIGNATURES
@@ -5071,9 +4852,7 @@ verificació pot comprovar la validesa de la signatura electrònica dels documen
 
 montmaneu
 
-IDENTIFICADORS
 
-SIGNATURES
 
 ESTAT
 NO REQUEREIX SIGNATURES
@@ -5218,7 +4997,6 @@ DOCUMENT
 PROJECTE (TD99-010): PROJECT COBERTA
 MONTMANEU 13072021
 
-IDENTIFICADORS
 
 ALTRES DADES SIGNATURES
 
@@ -5464,9 +5242,7 @@ Data d'emissió: 26 de Abril de 2022 a les 12:47:12
 
 Pàgina 118 de 241
 
-IDENTIFICADORS
 
-SIGNATURES
 
 ESTAT
 
@@ -5651,11 +5427,9 @@ verificació pot comprovar la validesa de la signatura electrònica dels documen
 
 <!-- pàgina 119 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -5681,11 +5455,9 @@ Ref. del projecte:                                                              
 
 <!-- pàgina 120 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -5909,7 +5681,6 @@ verificació pot comprovar la validesa de la signatura electrònica dels documen
 
 DOCUMENT
 
-IDENTIFICADORS
 
 PROJECTE (TD99-010): PROJECT COBERTA
 MONTMANEU 13072021
@@ -6009,13 +5780,11 @@ UI
 
 <!-- pàgina 124 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -6052,7 +5821,6 @@ DOCUMENT
 PROJECTE (TD99-010): PROJECT COBERTA
 MONTMANEU 13072021
 
-IDENTIFICADORS
 
 ALTRES DADES SIGNATURES
 
@@ -6307,7 +6075,6 @@ ALTRES DADES
 
 Pàgina 127 de 241
 
-IDENTIFICADORS
 
 SIGNATURES ESTAT
 NO REQUEREIX SIGNATURE
@@ -6385,11 +6152,9 @@ verificació pot comprovar la validesa de la signatura elecí
 
 <!-- pàgina 128 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -6401,13 +6166,11 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 129 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -6470,11 +6233,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 130 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -6546,13 +6307,11 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 131 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -6568,11 +6327,9 @@ ESTUDI DE GESTIÓ DE RESIDUS                                                    
 
 <!-- pàgina 132 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -6588,13 +6345,11 @@ ESTUDI DE GESTIÓ DE RESIDUS                                                    
 
 <!-- pàgina 133 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -6620,13 +6375,11 @@ donarà comunicació per a la seva acceptació a la Propietat.
 
 <!-- pàgina 134 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -6656,11 +6409,9 @@ L'Ajuntament d'/de Montmaneu<br>   Càlcul de la fiança<br>Residus d'excavació
 
 <!-- pàgina 135 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -6674,11 +6425,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 136 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -6690,11 +6439,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 137 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -6758,11 +6505,9 @@ Pàg. 1 de 22
 
 <!-- pàgina 138 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -6804,11 +6549,9 @@ Pàg. 2 de 22
 
 <!-- pàgina 139 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -6870,11 +6613,9 @@ Pàg. 3 de 22
 
 <!-- pàgina 140 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -6974,11 +6715,9 @@ Pàg. 4 de 22
 
 <!-- pàgina 141 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -7044,11 +6783,9 @@ Pàg. 5 de 22
 
 <!-- pàgina 142 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -7138,11 +6875,9 @@ Pàg. 6 de 22
 
 <!-- pàgina 143 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -7232,11 +6967,9 @@ Pàg. 7 de 22
 
 <!-- pàgina 144 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -7316,7 +7049,6 @@ Pàg. 8 de 22
 
 <!-- pàgina 145 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
@@ -7326,7 +7058,6 @@ ALTRES DADES
 
 **NO REQUEREIX SIGNATURES** 
 
-SIGNATURES 
 
 Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2022 a les 12:47:12 Pàgina 145 de 241** 
 
@@ -7378,11 +7109,9 @@ Element a construir: <mark>Fonaments, Estructura</mark> Designació del formigó
 
 <!-- pàgina 146 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -7450,11 +7179,9 @@ Pàg. 10 de 22
 
 <!-- pàgina 147 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -7520,11 +7247,9 @@ Es realitzaran prescriptivament les següents determinacions en laboratori homol
 
 <!-- pàgina 148 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -7590,11 +7315,9 @@ Pàg. 12 de 22
 
 <!-- pàgina 149 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -7666,11 +7389,9 @@ Pàg. 13 de 22
 
 <!-- pàgina 150 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -7731,11 +7452,9 @@ Pàg. 14 de 22
 
 <!-- pàgina 151 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -7803,11 +7522,9 @@ Pàg. 15 de 22
 
 <!-- pàgina 152 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -7891,11 +7608,9 @@ Pàg. 16 de 22
 
 <!-- pàgina 153 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -7981,11 +7696,9 @@ Pàg. 17 de 22
 
 <!-- pàgina 154 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8055,11 +7768,9 @@ En cas que no quedi expressament indicat, l’aparellador o arquitecte tècnic r
 
 <!-- pàgina 155 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8137,11 +7848,9 @@ PLA DE  CONTROL DE QUALITAT DE MATERIALS Pàg. 19 de 22
 
 <!-- pàgina 156 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8211,11 +7920,9 @@ Pàg. 20 de 22
 
 <!-- pàgina 157 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8295,7 +8002,6 @@ Pàg. 21 de 22
 
 <!-- pàgina 158 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
@@ -8305,7 +8011,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2022 a les 12:47:12 Pàgina 158 de 241** 
 
@@ -8357,11 +8062,9 @@ Pàg. 22 de 22
 
 <!-- pàgina 159 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8375,11 +8078,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 160 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8391,11 +8092,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 161 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8428,11 +8127,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 162 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8500,11 +8197,9 @@ Els usos previstos a l’edifici són els següents:
 
 <!-- pàgina 163 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8553,11 +8248,9 @@ Les sobrecàrregues d’ús dels sostres s’han calculat en funció de l’ús 
 
 <!-- pàgina 164 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8617,11 +8310,9 @@ Els diferents components de l’estructura tindran un manteniment periòdic d’
 
 <!-- pàgina 165 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8673,11 +8364,9 @@ Les cobertes s’han de mantenir netes i lliures d’herbes.
 
 <!-- pàgina 166 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8731,11 +8420,9 @@ Per a les reposicions dels elements que tinguin una durada més curta que la pr�
 
 <!-- pàgina 167 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8799,11 +8486,9 @@ En el cas d’intervencions que impliquin la reforma, reparació o rehabilitaci�
 
 <!-- pàgina 168 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8839,11 +8524,9 @@ De forma general, es tindran en consideració les següents operacions:
 
 <!-- pàgina 169 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8862,11 +8545,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 170 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8883,11 +8564,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 171 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8903,11 +8582,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 172 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8924,11 +8601,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 173 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8944,11 +8619,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 174 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8963,11 +8636,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 175 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8979,11 +8650,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 176 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -8995,11 +8664,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 177 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9013,11 +8680,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 178 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9029,11 +8694,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 179 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9047,11 +8710,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 180 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9063,11 +8724,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 181 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9097,11 +8756,9 @@ Pàgina 1
 
 <!-- pàgina 182 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9123,13 +8780,11 @@ Pàgina 2
 
 <!-- pàgina 183 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9178,11 +8833,9 @@ Pàgina 4
 
 <!-- pàgina 185 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9196,11 +8849,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 186 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9212,11 +8863,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 187 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9265,11 +8914,9 @@ Pàgina 1
 
 <!-- pàgina 188 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9298,11 +8945,9 @@ Pàgina 2
 
 <!-- pàgina 189 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9358,11 +9003,9 @@ Pàgina 3
 
 <!-- pàgina 190 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9395,11 +9038,9 @@ Pàgina 4
 
 <!-- pàgina 191 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9413,11 +9054,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 192 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9429,11 +9068,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 193 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9500,11 +9137,9 @@ Pàgina 1
 
 <!-- pàgina 194 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9534,11 +9169,9 @@ Pàgina 2
 
 <!-- pàgina 195 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9603,11 +9236,9 @@ Pàgina 3
 
 <!-- pàgina 196 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9667,11 +9298,9 @@ Pàgina 4
 
 <!-- pàgina 197 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9731,11 +9360,9 @@ Pàgina 5
 
 <!-- pàgina 198 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9802,11 +9429,9 @@ Pàgina 6
 
 <!-- pàgina 199 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9855,11 +9480,9 @@ Pàgina 7
 
 <!-- pàgina 200 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9871,11 +9494,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 201 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9889,11 +9510,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 202 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9905,11 +9524,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 203 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9964,11 +9581,9 @@ Pàgina 1
 
 <!-- pàgina 204 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -9993,11 +9608,9 @@ Pàgina 2
 
 <!-- pàgina 205 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10039,11 +9652,9 @@ Pàgina 3
 
 <!-- pàgina 206 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10074,11 +9685,9 @@ Pàgina 4
 
 <!-- pàgina 207 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10092,11 +9701,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 208 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10108,11 +9715,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 209 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10166,11 +9771,9 @@ Pàgina 1
 
 <!-- pàgina 210 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10200,11 +9803,9 @@ Pàgina 2
 
 <!-- pàgina 211 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10245,11 +9846,9 @@ Pàgina 3
 
 <!-- pàgina 212 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10284,11 +9883,9 @@ Pàgina 4
 
 <!-- pàgina 213 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10302,11 +9899,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 214 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10326,11 +9921,9 @@ ESTAT
 
 **NO REQUEREIX SIGNATURES** 
 
-IDENTIFICADORS 
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2022 a les 12:47:12 Pàgina 215 de 241** 
 
@@ -10357,11 +9950,9 @@ Pàgina 1
 
 <!-- pàgina 216 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10375,11 +9966,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 217 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10391,7 +9980,6 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 218 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
@@ -10401,7 +9989,6 @@ ESTAT
 
 ALTRES DADES 
 
-SIGNATURES 
 
 Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2022 a les 12:47:12 Pàgina 218 de 241** 
 
@@ -10417,11 +10004,9 @@ Pàg 1 de 19
 
 <!-- pàgina 219 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10470,11 +10055,9 @@ Pàg 2 de 19
 
 <!-- pàgina 220 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10524,11 +10107,9 @@ Pàg 3 de 19
 
 <!-- pàgina 221 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10560,11 +10141,9 @@ Pàg 4 de 19
 
 <!-- pàgina 222 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10660,11 +10239,9 @@ Pàg 5 de 19
 
 <!-- pàgina 223 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10764,11 +10341,9 @@ Pàg 6 de 19
 
 <!-- pàgina 224 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10872,11 +10447,9 @@ Pàg 7 de 19
 
 <!-- pàgina 225 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -10982,11 +10555,9 @@ Pàg 8 de 19
 
 <!-- pàgina 226 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -11092,11 +10663,9 @@ Pàg 9 de 19
 
 <!-- pàgina 227 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -11198,11 +10767,9 @@ Pàg 10 de 19
 
 <!-- pàgina 228 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -11292,11 +10859,9 @@ Pàg 11 de 19
 
 <!-- pàgina 229 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -11356,11 +10921,9 @@ Pàg 12 de 19
 
 <!-- pàgina 230 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -11422,11 +10985,9 @@ Pàg 13 de 19
 
 <!-- pàgina 231 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -11490,11 +11051,9 @@ Pàg 14 de 19
 
 <!-- pàgina 232 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -11552,11 +11111,9 @@ Pàg 15 de 19
 
 <!-- pàgina 233 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -11612,11 +11169,9 @@ Pàg 16 de 19
 
 <!-- pàgina 234 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -11672,11 +11227,9 @@ Pàg 17 de 19
 
 <!-- pàgina 235 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -11722,11 +11275,9 @@ Pàg 18 de 19
 
 <!-- pàgina 236 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -11774,11 +11325,9 @@ Pàg 19 de 19
 
 <!-- pàgina 237 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -11792,11 +11341,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 238 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -11826,11 +11373,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 240 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -11846,11 +11391,9 @@ Codi per a validació: **LVZRB-IYK3U-811C4** Data d'emissió: **26 de Abril de 2
 
 <!-- pàgina 241 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** PROJECTE (TD99-010): **PROJECT_COBERTA MONTMANEU_13072021** 
 
-SIGNATURES 
 
 ESTAT 
 

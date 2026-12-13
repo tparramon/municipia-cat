@@ -74,11 +74,9 @@ BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA
 |_Disposiciones finales . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ._|85|
 
 
-Página 2
 
 <!-- pàgina 3 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 # TEXTO CONSOLIDADO 
 
@@ -106,11 +104,9 @@ Se comprenderá fácilmente que, al elaborar las presentes normas reguladoras de
 
 Pensemos ante todo en el Municipio, marco por excelencia de la convivencia civil, cuya historia es en muy buena medida la del Occidente a que pertenecemos. Tanto en España como en Europa el progreso y el equilibrio social han estado asociados desde la antigüedad al esplendor de la vida urbana y al consiguiente florecimiento municipal. Y viceversa, los 
 
-Página 3
 
 <!-- pàgina 4 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 períodos de estancamiento o de retroceso se han caracterizado igualmente por la simultánea decadencia de las comunidades ciudadanas, que en siglos ya lejanos llegó a consumarse con la ruina y extinción de los municipios. 
 
@@ -124,11 +120,9 @@ No obstante, la participación inicialmente igualitaria de la totalidad de los v
 
 La tendencia a la oligarquización del gobierno municipal, la descomposición y endémicos desórdenes del régimen urbano, la paralela propensión del poder central (en camino hacia el absolutismo) a fortalecer sus atribuciones en detrimento de la autonomía local, facilitaron la 
 
-Página 4
 
 <!-- pàgina 5 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 intervención de la monarquía. Entre mediados del siglo XIV y finales del XV la organización municipal experimentó profundas mutaciones que contribuyeron a estrechar considerablemente el ámbito del anterior autogobierno. Mencionemos, a título de ejemplo, sendas manifestaciones paradigmáticas del fenómeno que se acaba de indicar: las tempranas reformas de Alfonso XI en Castilla y las tardías de Fernando II en Cataluña, distintas y distanciadas en el tiempo, pero inspiradas a la postre en directrices políticas análogas. 
 
@@ -140,11 +134,9 @@ La historia del municipio moderno es, con todo, sumamente compleja y está colma
 
 En el tramo postrero del Antiguo Régimen, la organización municipal que los Austrias habían recibido, conservado y exportado a América, fue objeto de reformas inspiradas en los principios uniformistas y centralizadores característicos de la ilustración. Por más que resulten antagónicos de la orientación que preside esta Ley rehuyamos, en aras del rigor histórico, la tentación de silenciarlos o valorarlos acríticamente. No sería aceptable la atribución al Despotismo Ilustrado de pretensiones democratizadoras de la vida local. Interesa subrayar, sin embargo, tres vertientes de las reformas aludidas. Su gradación misma no carece de significado, por cuanto insinúa el orden de prioridades de los gobernantes de la época. En una primera etapa se acomete la unificación de los modelos municipales regnícolas. 
 
-Página 5
 
 <!-- pàgina 6 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 Se aborda luego el saneamiento de las postradas haciendas locales. Y se ensaya, en fin, la tímida aplicación de determinados mecanismos representativos. Salvo en lo que se refiere al primer aspecto, las transformaciones del longevo régimen municipal absolutista no fueron demasiado profundas, a pesar de lo cual su ejecución tropezó con los intereses estamentales y provocó fuerte resistencia. 
 
@@ -158,11 +150,9 @@ La aportación de la inmediata Revolución de septiembre al régimen local -que 
 
 En verdad, el panorama que ofrecían las instituciones locales finiseculares era desolador. En el plano provincial, las Diputaciones permanecen subordinadas por completo a los Gobernadores civiles; en el municipal, los Ayuntamientos, escasamente representativos, siguen sometidos a la estrecha tutela del Estado. El poder central continúa investido de atribuciones sobradas para intervenir en la designación de los alcaldes, remover a las autoridades locales o suspender los acuerdos municipales. Los criterios a que respondía la legislación local mencionada, lejos de infundir vitalidad a Ayuntamientos y Diputaciones, propiciaron su parálisis. La incidencia del caciquismo agravó la situación: atrapó al régimen local en las mallas de la inautenticidad, lo rodeó de prácticas corruptoras y lo condenó a 
 
-Página 6
 
 <!-- pàgina 7 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 pervivir en estado agónico. Los testimonios de los contemporáneos, unánimes a este respecto, no dejan lugar a dudas. 
 
@@ -172,11 +162,9 @@ La trayectoria legislativa del régimen local desembocó durante la dictadura de
 
 El rapidísimo bosquejo que antecede sugiere algunas reflexiones, demasiado obvias por su misma elementalidad como para que el legislador prescinda de ellas y las olvide. La experiencia histórica demuestra de modo irrefutable que el florecimiento de la vida local presupone el disfrute de amplia autonomía nutrida por la participación auténtica de los vecinos. Es igualmente indudable que los entes locales precisan recursos suficientes, susceptibles de satisfacer las necesidades y de procurar los servicios que el administrado requiere y reclama. Tampoco parece cuestionable, por último, que régimen local y régimen político han evolucionado al unísono, vertebrados ambos por idénticos principios. No por otro motivo la historia tardía de nuestro régimen local es la historia de una prolongada, creciente y devastadora frustración. Cuando, como ocurrió de manera particularmente aleccionadora a partir de mediados del ochocientos, se coarta la participación vecinal, se adultera la representación, se usa y abusa de la centralización, las instituciones locales languidecen hasta agotarse. No se debió al azar que los reiterados intentos de reforma del régimen local de la Restauración resultaran a la postre estériles. El advenimiento del Estado democrático y autonómico exige consolidar de forma definitiva unas instituciones locales capaces de responsabilizarse de sus propios intereses y vivificadoras de todo el tejido del Estado. 
 
-Página 7
 
 <!-- pàgina 8 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### II 
 
@@ -192,11 +180,9 @@ Muy al contrario, la realidad social, cultural, tecnológica y económica ha rot
 
 Esa continuidad del tejido social hace imposible marcar unas fronteras nítidas a los intereses cuya tutela respectiva se encomienda a los distintos poderes que destacan así su condición de formar parte de un conjunto institucional de arquitectura compleja en que las partes adquieren sentido en función del todo, pero articulándose entre sí no por principios formales, sino por criterios materiales que tratan de adaptar las competencias a los intereses reales en juego. 
 
-Página 8
 
 <!-- pàgina 9 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 La autonomía local no puede definirse de forma unidimensional desde el puro objetivismo localista o regionalista, sino que requiere ser situada en el marco del ordenamiento integral del Estado. 
 
@@ -210,11 +196,9 @@ La peculiar estructura de dicho marco -decisión básica constitucional en térm
 
 Pero el régimen local, para cumplir su función de garantía de la autonomía e, incluso, su cometido específico en cuanto norma institucional de la Administración local, precisa extravasar lo puramente organizativo y de funcionamiento para penetrar en el campo de las competencias, las reglas de la actividad pública y el régimen de los medios personales y materiales. Obvio resulta decir que, en este campo, la regulación legal ha de tener muy presente la opción constitucional, expresada en el artículo 149.1, apartado 18, en favor de 
 
-Página 9
 
 <!-- pàgina 10 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 una ordenación común, configurando las inevitables peculiaridades de la Administración local desde ese fondo homogéneo, para su integración coherente en el mismo. 
 
@@ -234,11 +218,9 @@ Finalmente, la organización básica de las Corporaciones locales y las relacion
 
 Por lo que hace a las relaciones interadministrativas, salta a la vista la radical inadecuación del mantenimiento en el nuevo y compuesto Estado constitucional de las técnicas y las categorías cristalizadas en el Estado centralista y autoritario. En particular, ese juicio de radical obsolescencia merece predicarse de las técnicas formalizadas actuables por voluntad unilateral de una de las administraciones e incidentes normalmente en la validez o la eficacia de los actos emanados de otra, en este sentido subordinada a la anterior, técnicas que no son sino trasunto y consecuencia lógicos de la construcción piramidal y jerárquica del poder público administrativo, puesto que la tutela, a la que todas ellas se reconducen, no es sino una categoría que expresa una situación de fuerte dependencia casi jerárquica. El principio constitucional de autonomía y el administrativo de la descentralización, en que se fundamenta el nuevo Estado, implican las diversificaciones de los centros del poder público administrativo y la actuación de cada uno de ellos, en su ámbito propio, con plena capacidad y bajo la propia responsabilidad, es decir, impiden la atribución a alguno de ellos de facultades de control que recaigan sobre la actividad en general de los otros y que supongan una limitación de la capacidad de éstos. Cierto que ello no significa en modo alguno la 
 
-Página 10
 
 <!-- pàgina 11 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 invertebración del poder público administrativo, pues simultáneamente juega el principio de unidad y su traducción administrativa en los de coordinación y eficacia. Sucede sólo que ya no es legítima la realización de estos valores por las vías expuestas; antes bien, ha de ser el resultado del juego mismo de la vida institucional desde sus presupuestos de representatividad democrática y gestión autónoma de las propias competencias (con lo que todas las instancias administrativas son idénticas en cuanto a capacidad en la esfera de sus asuntos, derivando la desigualdad únicamente de la estructura inherente al interés público) como fruto del esfuerzo permanente de integración político-social en el orden constituido. De este modo, las técnicas de relación entre Administraciones han de tener por objeto más bien la definición del marco y de los procedimientos que faciliten el encuentro y la comunicación, incluso de carácter informal, para la colaboración y la coordinación interadministrativas, fundamentalmente voluntarios y de base negocial. Naturalmente que el cuadro de técnicas ha de cerrarse por un sistema resolutorio del supuesto límite del conflicto, por fracaso de las mismas. La configuración de ese sistema de conflictos tiene que ser, a la vez, respetuosa con la esencial igualdad posicional de las Administraciones territoriales y aseguradora de que el planteamiento y la sustanciación del conflicto no alteran la específica estructura constitucional de los intereses públicos a los que sirven dichas Administraciones. 
 
@@ -266,11 +248,9 @@ a) El Municipio. b) La Provincia.
 
 c) La Isla en los archipiélagos balear y canario. 
 
-Página 11
 
 <!-- pàgina 12 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 2. Gozan, asimismo, de la condición de Entidades Locales: 
 
@@ -318,11 +298,9 @@ Para el cumplimiento de sus fines y en el ámbito de sus respectivas competencia
 
 1. Las competencias de las Entidades Locales son propias o atribuidas por delegación. 2. Las competencias propias de los Municipios, las Provincias, las Islas y demás Entidades Locales territoriales solo podrán ser determinadas por Ley y se ejercen en régimen de autonomía y bajo la propia responsabilidad, atendiendo siempre a la debida coordinación en su programación y ejecución con las demás Administraciones Públicas. 
 
-Página 12
 
 <!-- pàgina 13 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 3. El Estado y las Comunidades Autónomas, en el ejercicio de sus respectivas competencias, podrán delegar en las Entidades Locales el ejercicio de sus competencias. 
 
@@ -362,11 +340,9 @@ cumplimiento de la legislación de estabilidad presupuestaria y sostenibilidad f
 
 2. Son elementos del Municipio el territorio, la población y la organización. 
 
-Página 13
 
 <!-- pàgina 14 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### CAPÍTULO I 
 
@@ -404,11 +380,9 @@ f) Queda dispensado de prestar nuevos servicios mínimos de los previstos en el 
 
 26 que le corresponda por razón de su aumento poblacional. 
 
-Página 14
 
 <!-- pàgina 15 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 g) Durante, al menos, los cinco primeros años desde la adopción del convenio de fusión, tendrá preferencia en la asignación de planes de cooperación local, subvenciones, convenios u otros instrumentos basados en la concurrencia. Este plazo podrá prorrogarse por la Ley de Presupuestos Generales del Estado. 
 
@@ -450,11 +424,9 @@ Los inscritos en el Padrón municipal son los vecinos del municipio.
 
 La condición de vecino se adquiere en el mismo momento de su inscripción en el Padrón. 
 
-Página 15
 
 <!-- pàgina 16 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### **Artículo 16.** 
 
@@ -490,11 +462,9 @@ Asimismo, de conformidad con la Ley 39/2015, de 1 de octubre, del Procedimiento 
 
 3. Los datos obligatorios del Padrón Municipal se cederán a otras Administraciones públicas que lo soliciten sin consentimiento previo del afectado solamente cuando les sean necesarios para el ejercicio de sus respectivas competencias, y exclusivamente para asuntos en los que la residencia o el domicilio sean datos relevantes. También pueden servir para elaborar estadísticas oficiales sometidas al secreto estadístico, en los términos previstos en la Ley 12/1989, de 9 de mayo, de la Función Estadística Pública y en las leyes 
 
-Página 16
 
 <!-- pàgina 17 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 de estadística de las Comunidades Autónomas con competencia en la materia. Los datos de aportación voluntaria no serán susceptibles de cesión en ningún caso. 
 
@@ -526,11 +496,9 @@ El Consejo funcionará en Pleno y en Comisión, existiendo en cada provincia una
 
 El Consejo de Empadronamiento desempeñará las siguientes funciones: 
 
-Página 17
 
 <!-- pàgina 18 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 A) Elevar a la decisión de la persona que ejerza la Presidencia del Instituto Nacional de Estadística propuesta vinculante de resolución de las discrepancias que surjan en materia de empadronamiento entre Ayuntamientos, Diputaciones Provinciales o entidades equivalentes, Cabildos, Consejos insulares o entre estos entes y el Instituto Nacional de Estadística. 
 
@@ -584,11 +552,9 @@ i) Aquellos otros derechos y deberes establecidos en las leyes.
 
 3. El régimen de organización de los municipios señalados en el título X de esta ley se ajustará a lo dispuesto en el mismo. En lo no previsto por dicho título, será de aplicación el régimen común regulado en los artículos siguientes. 
 
-Página 18
 
 <!-- pàgina 19 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### **Artículo 20.** 
 
@@ -628,11 +594,9 @@ g) Aprobar la oferta de empleo público de acuerdo con el Presupuesto y la plant
 
 h) Desempeñar la jefatura superior de todo el personal, y acordar su nombramiento y sanciones, incluida la separación del servicio de los funcionarios de la Corporación y el despido del personal laboral, dando cuenta al Pleno, en estos dos últimos casos, en la primera sesión que celebre. Esta atribución se entenderá sin perjuicio de lo dispuesto en los artículos 99.1 y 3 de esta ley. 
 
-Página 19
 
 <!-- pàgina 20 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 i) Ejercer la jefatura de la Policía Municipal. 
 
@@ -680,11 +644,9 @@ e) La determinación de los recursos propios de carácter tributario; la aprobac
 
 f) La aprobación de las formas de gestión de los servicios y de los expedientes de municipalización. 
 
-Página 20
 
 <!-- pàgina 21 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 g) La aceptación de la delegación de competencias hecha por otras Administraciones públicas. 
 
@@ -734,11 +696,9 @@ leyes.
 
 1. Para facilitar la participación ciudadana en la gestión de los asuntos locales y mejorar ésta, los municipios podrán establecer órganos territoriales de gestión desconcentrada, con la organización, funciones y competencias que cada ayuntamiento les confiera, atendiendo a las características del asentamiento de la población en el término municipal, sin perjuicio de la unidad de gobierno y gestión del municipio. 
 
-Página 21
 
 <!-- pàgina 22 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 2. En los municipios señalados en el artículo 121 será de aplicación el régimen de gestión desconcentrada establecido en el artículo 128. 
 
@@ -798,11 +758,9 @@ n) Participar en la vigilancia del cumplimiento de la escolaridad obligatoria y 
 
 o) Actuaciones en la promoción de la igualdad entre hombres y mujeres así como contra la violencia de género. 
 
-Página 22
 
 <!-- pàgina 23 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 p) Promoción y participación en comunidades ciudadanas de energía y comunidades de energías renovables que permitan contribuir a la obtención de beneficios medioambientales, económicos o sociales en los municipios donde operan, así como el impulso de actuaciones de transición energética tales como la eficiencia energética, la electrificación y el fomento del autoconsumo. 
 
@@ -850,11 +808,9 @@ d) Acceso a los núcleos de población.
 
 Para coordinar la citada prestación de servicios la Diputación propondrá, con la conformidad de los municipios afectados, **al Ministerio de Hacienda y Administraciones Públicas** la forma de prestación, consistente en la prestación directa por la Diputación o la implantación de fórmulas de gestión compartida a través de consorcios, mancomunidades u otras fórmulas. **Para reducir los costes efectivos de los servicios el mencionado** 
 
-Página 23
 
 <!-- pàgina 24 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 **Ministerio decidirá sobre la propuesta formulada que deberá contar con el informe preceptivo de la Comunidad Autónoma si es la Administración que ejerce la tutela financiera.** 
 
@@ -900,11 +856,9 @@ titularidad pública de primer ciclo de educación infantil.
 
 f) Realización de actividades complementarias en los centros docentes. 
 
-Página 24
 
 <!-- pàgina 25 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 g) Gestión de instalaciones culturales de titularidad de la Comunidad Autónoma o del Estado, con estricta sujeción al alcance y condiciones que derivan del artículo 149.1.28.ª de la Constitución Española. 
 
@@ -944,11 +898,9 @@ Podrán establecerse, en municipios determinados de menos de 20.000 habitantes, 
 
 La aplicación efectiva a un municipio de la gestión colaborativa requerirá decisión en tal sentido de la Comunidad Autónoma respectiva, adoptada conforme a su legislación de régimen local propia, y en todo caso, con la conformidad previa del municipio afectado y el informe de las entidades locales afectadas. 
 
-Página 25
 
 <!-- pàgina 26 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### CAPÍTULO IV 
 
@@ -994,11 +946,9 @@ b) Participar en la coordinación de la Administración local con la de la Comun
 
 3. El gobierno y la administración autónoma de la Provincia corresponden a la Diputación u otras Corporaciones de carácter representativo. 
 
-Página 26
 
 <!-- pàgina 27 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### CAPÍTULO I 
 
@@ -1050,11 +1000,9 @@ j) La declaración de lesividad de los actos de la Diputación.
 
 k) La concertación de las operaciones de crédito cuya cuantía acumulada en el ejercicio económico exceda del 10 por 100 de los recursos ordinarios, salvo las de tesorería, que le corresponderán cuando el importe acumulado de las operaciones vivas en cada momento supere el 15 por 100 de los ingresos corrientes liquidados en el ejercicio anterior, todo ello de conformidad con lo dispuesto en la Ley Reguladora de las Haciendas Locales. 
 
-Página 27
 
 <!-- pàgina 28 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### l) **(Derogada)** 
 
@@ -1108,11 +1056,9 @@ n) Ordenar la publicación y ejecución y hacer cumplir los acuerdos de la Diput
 
 ñ) Las demás que expresamente les atribuyan las leyes. 
 
-Página 28
 
 <!-- pàgina 29 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 o) El ejercicio de aquellas otras atribuciones que la legislación del Estado o de las Comunidades Autónomas asigne a la Diputación y no estén expresamente atribuidas a otros órganos. 
 
@@ -1156,11 +1102,9 @@ f) Asistencia en la prestación de los servicios de gestión de la recaudación 
 
 g) La prestación de los servicios de administración electrónica y la contratación centralizada en los municipios con población inferior a 20.000 habitantes. 
 
-Página 29
 
 <!-- pàgina 30 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 h) El seguimiento de los costes efectivos de los servicios prestados por los municipios de su provincia. Cuando la Diputación detecte que estos costes son superiores a los de los servicios coordinados o prestados por ella, ofrecerá a los municipios su colaboración para una gestión coordinada más eficiente de los servicios que permita reducir estos costes. 
 
@@ -1190,11 +1134,9 @@ d) Da soporte a los Ayuntamientos para la tramitación de procedimientos adminis
 
 3. El ejercicio por las Diputaciones de las facultades delegadas se acomodará a lo dispuesto en el artículo 27. 
 
-Página 30
 
 <!-- pàgina 31 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### **Artículo 38.** 
 
@@ -1232,11 +1174,9 @@ Las Comunidades Autónomas uniprovinciales y la Foral de Navarra asumen las comp
 
 3. Las Leyes de las Comunidades Autónomas determinarán el ámbito territorial de las comarcas, la composición y el funcionamiento de sus órganos de gobierno, que serán 
 
-Página 31
 
 <!-- pàgina 32 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 representativos de los Ayuntamientos que agrupen, así como las competencias y recursos económicos que, en todo caso, se les asignen. 
 
@@ -1276,11 +1216,9 @@ c) Los Plenos de todos los ayuntamientos aprueban los estatutos.
 
 ### **(Sin contenido)** 
 
-Página 32
 
 <!-- pàgina 33 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### TÍTULO V 
 
@@ -1318,11 +1256,9 @@ persistiera el empate, decidirá el voto de calidad del Presidente.
 
 e) En los plenos ordinarios la parte dedicada al control de los demás órganos de la Corporación deberá presentar sustantividad propia y diferenciada de la parte resolutiva, debiéndose garantizar de forma efectiva en su funcionamiento y, en su caso, en su regulación, la participación de todos los grupos municipales en la formulación de ruegos, preguntas y mociones. 
 
-Página 33
 
 <!-- pàgina 34 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 3. En todo caso, cuando concurran situaciones excepcionales de fuerza mayor, de grave riesgo colectivo, o catástrofes públicas que impidan o dificulten de manera desproporcionada el normal funcionamiento del régimen presencial de las sesiones de los órganos colegiados de las Entidades Locales, estos podrán, apreciada la concurrencia de la situación descrita por el Alcalde o Presidente o quien válidamente les sustituya al efecto de la convocatoria de acuerdo con la normativa vigente, constituirse, celebrar sesiones y adoptar acuerdos a distancia por medios electrónicos y telemáticos, siempre que sus miembros participantes se encuentren en territorio español y quede acreditada su identidad. Asimismo, se deberá asegurar la comunicación entre ellos en tiempo real durante la sesión, disponiéndose los medios necesarios para garantizar el carácter público o secreto de las mismas según proceda legalmente en cada caso. 
 
@@ -1372,11 +1308,9 @@ o) Las restantes determinadas por la ley.
 
 3. Las normas relativas a adopción de acuerdos en los municipios señalados en el artículo 121 de esta ley, son las contenidas en el apartado 2 del artículo 123. 
 
-Página 34
 
 <!-- pàgina 35 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### **Artículo 48.** 
 
@@ -1426,11 +1360,9 @@ Los actos de las entidades locales son inmediatamente ejecutivos, salvo en aquel
 
 a) Las del Pleno, los Alcaldes o Presidentes y las Juntas de Gobierno, salvo en los casos excepcionales en que una ley sectorial requiera la aprobación ulterior de la Administración del Estado o de la comunidad autónoma, o cuando proceda recurso ante éstas en los supuestos del artículo 27.2. 
 
-Página 35
 
 <!-- pàgina 36 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 b) Las de autoridades y órganos inferiores en los casos que resuelvan por delegación del Alcalde, del Presidente o de otro órgano cuyas resoluciones pongan fin a la vía administrativa. 
 
@@ -1474,11 +1406,9 @@ Administraciones pudieran precisar para el eficaz cumplimiento de sus tareas.
 
 3. La Administración del Estado y la de las Comunidades Autónomas deberán facilitar el acceso de los representantes legales de las entidades locales a los instrumentos de planificación, programación y gestión de obras y servicios que les afecten directamente. 
 
-Página 36
 
 <!-- pàgina 37 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### **Artículo 57.** 
 
@@ -1506,11 +1436,9 @@ En todo caso, las Administraciones que tengan atribuidas la formulación y aprob
 
 La participación de los municipios en la formación de los planes generales de obras públicas que les afecten se realizará en todo caso de conformidad con lo que disponga la correspondiente legislación sectorial. Asimismo, en la determinación de usos y en la adopción de resoluciones por parte de otras Administraciones públicas en materia de concesiones o autorizaciones relativa al dominio público de su competencia, será requisito indispensable para su aprobación el informe previo de los municipios en cuyo territorio se encuentre dicho dominio público, de acuerdo con lo establecido en los artículos 82 y 83 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común. 
 
-Página 37
 
 <!-- pàgina 38 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### **Artículo 59.** 
 
@@ -1542,11 +1470,9 @@ En ningún caso estas técnicas podrán afectar a la potestad de autoorganizaci�
 
 servicios que corresponde a la entidad local. 
 
-Página 38
 
 <!-- pàgina 39 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### CAPÍTULO III 
 
@@ -1588,11 +1514,9 @@ Los actos o acuerdos de las Entidades locales que menoscaben competencias del Es
 
 La impugnación deberá precisar la lesión o, en su caso, extralimitación competencial que la motiva y las normas legales vulneradas en que se funda. En el caso de que, además, contuviera petición expresa de suspensión del acto o acuerdo impugnado, razonada en la 
 
-Página 39
 
 <!-- pàgina 40 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 integridad y efectividad del interés general o comunitario afectado, el Tribunal, si la estima fundada, acordará dicha suspensión en el primer trámite subsiguiente a la presentación de la impugnación. No obstante, a instancia de la entidad local y oyendo a la Administración demandante, podrá alzar en cualquier momento, en todo o en parte, la suspensión decretada, en caso de que de ella hubiera de derivarse perjuicio al interés local no justificado por las exigencias del interés general o comunitario hecho valer en la impugnación. 
 
@@ -1634,11 +1558,9 @@ No son públicas las sesiones de la Junta de Gobierno Local.
 
 2. Los acuerdos que adopten las corporaciones locales se publican o notifican en la forma prevista por la Ley. Las ordenanzas, incluidos el articulado de las normas de los 
 
-Página 40
 
 <!-- pàgina 41 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 planes urbanísticos, así como los acuerdos correspondientes a éstos cuya aprobación definitiva sea competencia de los entes locales, se publicarán en el "Boletín Oficial" de la Provincia y no entrarán en vigor hasta que se haya publicado completamente su texto y haya transcurrido el plazo previsto en el artículo 65.2 salvo los presupuestos y las ordenanzas fiscales que se publican y entran en vigor en los términos establecidos en la Ley 39/1988, de 28 de diciembre, reguladora de las Haciendas Locales. Las Administraciones públicas con competencias urbanísticas deberán tener, a disposición de los ciudadanos que lo soliciten, copias completas del planeamiento vigente en su ámbito territorial. 
 
@@ -1672,11 +1594,9 @@ Las Diputaciones provinciales, Cabildos y Consejos insulares colaborarán con lo
 
 Asimismo, las Entidades Locales garantizarán, dentro del ámbito de sus competencias, que los prestadores de servicios puedan a través de la ventanilla única obtener la 
 
-Página 41
 
 <!-- pàgina 42 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 información y formularios necesarios para el acceso a una actividad y su ejercicio, y conocer las resoluciones y resto de comunicaciones de las autoridades competentes en relación con sus solicitudes. Las Entidades Locales impulsarán la coordinación para la normalización de los formularios necesarios para el acceso a una actividad y su ejercicio. 
 
@@ -1708,11 +1628,9 @@ De conformidad con la legislación del Estado y de la Comunidad Autónoma, cuand
 
 Las Corporaciones locales favorecen el desarrollo de las asociaciones para la defensa de los intereses generales o sectoriales de los vecinos, les facilitan la más amplia 
 
-Página 42
 
 <!-- pàgina 43 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 información sobre sus actividades y, dentro de sus posibilidades, el uso de los medios públicos y el acceso a las ayudas económicas para la realización de sus actividades e impulsan su participación en la gestión de la Corporación en los términos del número 2 del artículo 69. A tales efectos pueden ser declaradas de utilidad pública. 
 
@@ -1748,11 +1666,9 @@ a) Cuando sean funcionarios de la propia Corporación para la que han sido elegi
 
 b) Cuando sean funcionarios de carrera de otras Administraciones públicas y desempeñen en la Corporación para la que han sido elegidos un cargo retribuido y de dedicación exclusiva. 
 
-Página 43
 
 <!-- pàgina 44 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 En ambos supuestos, las Corporaciones afectadas abonarán las cotizaciones de las mutualidades obligatorias correspondientes para aquellos funcionarios que dejen de prestar el servicio que motivaba su pertenencia a ellas, extendiéndose a las cuotas de clases pasivas. 
 
@@ -1778,11 +1694,9 @@ Los miembros de las Corporaciones locales que sean personal de las Administracio
 
 6. A efectos de lo dispuesto en el artículo 37.3.d) del Estatuto de los Trabajadores y en el artículo 30.2 de la Ley 30/1984, se entiende por tiempo indispensable para el desempeño del 
 
-Página 44
 
 <!-- pàgina 45 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 cargo electivo de una Corporación local, el necesario para la asistencia a las sesiones del pleno de la Corporación o de las Comisiones y atención a las Delegaciones de que forme parte o que desempeñe el interesado. 
 
@@ -1812,11 +1726,9 @@ A estos efectos, los Ayuntamientos podrán contemplar una compensación económi
 
 1. Los miembros de las Corporaciones Locales serán retribuidos por el ejercicio de su cargo en los términos establecidos en el artículo anterior. Los Presupuestos Generales del Estado determinarán, anualmente, el límite máximo total que pueden percibir los miembros de las Corporaciones Locales por todos los conceptos retributivos y asistencias, excluidos los trienios a los que en su caso tengan derecho aquellos funcionarios de carrera que se encuentren en situación de servicios especiales, atendiendo entre otros criterios a la naturaleza de la Corporación local y a su población según la siguiente tabla: 
 
-Página 45
 
 <!-- pàgina 46 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 |**Habitantes**|**Referencia**|
 |---|---|
@@ -1857,11 +1769,9 @@ habitantes, solo un miembro podrá prestar sus servicios en régimen de dedicaci
 
 c) En los Ayuntamientos de Municipios con población comprendida entre 2.001 y 3.000 habitantes, los miembros que podrán prestar sus servicios en régimen de dedicación exclusiva no excederá de dos. 
 
-Página 46
 
 <!-- pàgina 47 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 d) En los Ayuntamientos de Municipios con población comprendida entre 3.001 y 10.000 habitantes, los miembros que podrán prestar sus servicios en régimen de dedicación exclusiva no excederá de tres. 
 
@@ -1899,11 +1809,9 @@ Todos los miembros de las Corporaciones locales tienen derecho a obtener del Alc
 
 La solicitud de ejercicio del derecho recogido en el párrafo anterior habrá de ser resuelta motivadamente en los cinco días naturales siguientes a aquél en que se hubiese presentado. 
 
-Página 47
 
 <!-- pàgina 48 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### **Artículo 78.** 
 
@@ -1963,11 +1871,9 @@ b) La de deslinde, que se ajustará a lo dispuesto en la legislación del Patrim
 
 Estado y, en su caso, en la legislación de los montes. 
 
-Página 48
 
 <!-- pàgina 49 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### **Artículo 83.** 
 
@@ -2021,11 +1927,9 @@ e) La existencia de materiales inflamables o contaminantes.
 
 - f) Las instalaciones que afecten a bienes declarados integrantes del patrimonio histórico. 
 
-Página 49
 
 <!-- pàgina 50 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 3. En caso de existencia de licencias o autorizaciones concurrentes entre una Entidad Local y otra Administración, la Entidad Local deberá motivar expresamente en la justificación de la necesidad de la autorización o licencia el interés general concreto que se pretende proteger y que éste no se encuentra ya cubierto mediante otra autorización ya existente. 
 
@@ -2065,11 +1969,9 @@ a) Su creación, modificación, refundición y supresión corresponderá al Plen
 
 b) El titular del máximo órgano de dirección de los mismos deberá ser un funcionario de carrera o laboral de las Administraciones públicas o un profesional del sector privado, 
 
-Página 50
 
 <!-- pàgina 51 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 titulados superiores en ambos casos, y con más de cinco años de ejercicio profesional en el segundo. En los municipios señalados en el título X, tendrá la consideración de órgano directivo. 
 
@@ -2119,11 +2021,9 @@ f) El régimen presupuestario, económico-financiero, de contabilidad, de interv
 
 2. La sociedad deberá adoptar una de las formas previstas en el texto refundido de la Ley de Sociedades de Capital aprobado por el Real Decreto Legislativo 1/2010, de 2 de julio, y en la escritura de constitución constará el capital que deberá ser aportado por las 
 
-Página 51
 
 <!-- pàgina 52 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 Administraciones Públicas o por las entidades del sector público dependientes de las mismas a las que corresponda su titularidad. 
 
@@ -2167,11 +2067,9 @@ La efectiva ejecución de estas actividades en régimen de monopolio requiere, a
 
 El personal al servicio de las entidades locales estará integrado por funcionarios de carrera, contratados en régimen de derecho laboral y personal eventual que desempeña puestos de confianza o asesoramiento especial. 
 
-Página 52
 
 <!-- pàgina 53 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### **Artículo 90.** 
 
@@ -2217,11 +2115,9 @@ b) El control y la fiscalización interna de la gestión económico-financiera y
 
 No obstante, en los municipios de gran población se tendrá en cuenta lo dispuesto en el Título X de la presente Ley y en los municipios de Madrid y de Barcelona la regulación 
 
-Página 53
 
 <!-- pàgina 54 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 contenida en las Leyes 22/2006, de 4 de julio, de Capitalidad y de Régimen Especial de Madrid y 1/2006, de 13 de marzo, por la que se regula el Régimen Especial del municipio de Barcelona respectivamente. 
 
@@ -2251,11 +2147,9 @@ Excepcionalmente, en las Entidades Locales incluidas en el ámbito subjetivo def
 
 En los supuestos de cese de aquellos funcionarios que tengan asignadas las funciones contenidas en el apartado 1 de este artículo y que hubieran sido nombrados por libre designación, el acuerdo del cese deberá ser comunicado al órgano competente de la Administración General del Estado en materia de Función Pública. Esta comunicación deberá incluir la correspondiente motivación del cese referido al desempeño profesional del funcionario. 
 
-Página 54
 
 <!-- pàgina 55 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 Acordado el cese en un puesto de libre designación, la Corporación local deberá asignar al funcionario cesado un puesto de trabajo de su mismo grupo de titulación. 
 
@@ -2297,11 +2191,9 @@ La sanción de destitución implicará la pérdida del puesto de trabajo, con la
 
 La sanción de suspensión de funciones tendrá una duración máxima de seis años, para las faltas muy graves, y de tres años para las faltas graves. 
 
-Página 55
 
 <!-- pàgina 56 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### **Artículo 93.** 
 
@@ -2339,11 +2231,9 @@ Téngase en cuenta que este Capítulo, derogado por la disposición derogatoria 
 
 1. La selección, formación y habilitación de los funcionarios a que se refiere el número 3 del artículo 92 corresponde al Instituto de Estudios de Administración Local, conforme a las bases y programas aprobados reglamentariamente. 
 
-Página 56
 
 <!-- pàgina 57 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 Podrá descentralizarse territorialmente la realización de las pruebas de selección para el acceso a los cursos de formación en relación con las Corporaciones de determinado nivel de población, en los términos que establezca la Administración del Estado. 
 
@@ -2373,11 +2263,9 @@ hubiesen quedado desiertos.
 
 c) Aquellos puestos que, habiendo sido incluidos en el concurso ordinario, no se hubieran adjudicado por la Corporación Local por otras causas. 
 
-Página 57
 
 <!-- pàgina 58 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 d) Aquellos puestos cuyas Corporaciones Locales soliciten expresamente su inclusión, a pesar de haber resultado vacantes con posterioridad a la convocatoria del concurso ordinario. La solicitud de la inclusión de nuevos puestos en el concurso unitario se efectuará por el Presidente de la Corporación que la enviará a la Dirección General para la Administración Local del Ministerio de Administraciones Públicas. 
 
@@ -2409,11 +2297,9 @@ b) Los títulos académicos requeridos para tomar parte en las pruebas selectiva
 
 Los puestos de trabajo vacantes que deban ser cubiertos por los funcionarios a que se refiere el artículo anterior se proveerán en convocatoria pública por los procedimientos de 
 
-Página 58
 
 <!-- pàgina 59 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 concurso de méritos o de libre designación, de acuerdo con las normas que regulen estos procedimientos en todas las Administraciones públicas. 
 
@@ -2455,11 +2341,9 @@ de un 50 por 100 por bienes o derechos aportados o cedidos por las referidas ent
 
 3. Los nombramientos de funcionarios de empleo, el régimen de sus retribuciones y su dedicación se publicarán en el «Boletín Oficial» de la Provincia y, en su caso, en el propio de la Corporación. 
 
-Página 59
 
 <!-- pàgina 60 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### **Artículo 104 bis.** _Personal eventual de las Entidades Locales._ 
 
@@ -2507,11 +2391,9 @@ cumplimiento de lo previsto en este artículo.
 
 1. De conformidad con la legislación prevista en el artículo 5, se dotará a las Haciendas locales de recursos suficientes para el cumplimiento de los fines de las entidades locales. 
 
-Página 60
 
 <!-- pàgina 61 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 2. Las Haciendas locales se nutren, además de tributos propios y de las participaciones reconocidas en los del Estado y en los de las Comunidades Autónomas, de aquellos otros recursos que prevea la Ley. 
 
@@ -2549,11 +2431,9 @@ Lo previsto en este apartado se aplicará de conformidad con lo dispuesto en la 
 
 2. En los demás casos, las entidades locales no podrán anular sus propios actos declarativos de derechos, y su revisión requerirá la previa declaración de lesividad para el 
 
-Página 61
 
 <!-- pàgina 62 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 interés público y su impugnación en vía contencioso-administrativa, con arreglo a la Ley de dicha Jurisdicción. 
 
@@ -2599,11 +2479,9 @@ La fiscalización externa de las cuentas y de la gestión económica de las enti
 
 Las cuentas anuales se someterán antes del 1 de junio a informe de la Comisión Especial de Cuentas de la entidad local, la cual estará constituida por miembros de los 
 
-Página 62
 
 <!-- pàgina 63 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 distintos grupos políticos integrantes de la Corporación, y serán asimismo objeto de información pública antes de someterse a la aprobación del Pleno, a fin de que puedan formularse contra las mismas reclamaciones, reparos u observaciones. Todo ello sin perjuicio de que pueda denunciarse ante el Tribunal de Cuentas la existencia de irregularidades en la gestión económica y en las cuentas aprobadas. 
 
@@ -2647,11 +2525,9 @@ servicios al Ministerio de Hacienda y Administraciones Públicas para su publica
 
 1. La Comisión Nacional de Administración Local es el órgano permanente para la colaboración entre la Administración General del Estado y la Administración local. 
 
-Página 63
 
 <!-- pàgina 64 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 2. La Comisión estará formada, bajo la presidencia del Ministro de Administraciones Públicas, por un número igual de representantes de las entidades locales y de la Administración General del Estado. La designación de los representantes de las entidades locales corresponde en todo caso a la asociación de ámbito estatal con mayor implantación. 
 
@@ -2703,11 +2579,9 @@ Esta misma solicitud podrá realizarla la representación de las entidades local
 
 1. El Instituto de Estudios de Administración Local, adscrito al Ministerio de Administración Territorial, es una entidad de Derecho público, dotada de personalidad y capacidad jurídicas y patrimonio propios, que actúa con plena autonomía funcional para el cumplimiento de sus fines. 
 
-Página 64
 
 <!-- pàgina 65 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 Son fines esenciales del Instituto la investigación, el estudio, la información y la difusión sobre todas las materias que afecten a la Administración local, así como la selección, formación y perfeccionamiento de funcionarios de las entidades locales. 
 
@@ -2751,11 +2625,9 @@ En los supuestos previstos en los párrafos c) y d), se exigirá que así lo dec
 
 A estos efectos, se tendrá en cuenta exclusivamente la población resultante de la indicada revisión del padrón, y no las correspondientes a otros años de cada mandato. 
 
-Página 65
 
 <!-- pàgina 66 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 3. Los municipios a los que resulte de aplicación el régimen previsto en este título, continuarán rigiéndose por el mismo aun cuando su cifra oficial de población se reduzca posteriormente por debajo del límite establecido en esta ley. 
 
@@ -2805,11 +2677,9 @@ e) El asesoramiento legal al Pleno y a las comisiones, que será preceptivo en l
 
 Dichas funciones quedan reservadas a funcionarios de Administración local con habilitación de carácter nacional. Su nombramiento corresponderá al Presidente en los términos previstos en la disposición adicional octava, teniendo la misma equiparación que los órganos directivos previstos en el artículo 130 de esta ley, sin perjuicio de lo que determinen a este respecto las normas orgánicas que regulen el Pleno. 
 
-Página 66
 
 <!-- pàgina 67 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### **Artículo 123.** _Atribuciones del Pleno._ 
 
@@ -2859,11 +2729,9 @@ n) Establecer el régimen retributivo de los miembros del Pleno, de su secretari
 
 ñ) El planteamiento de conflictos de competencia a otras entidades locales y otras Administraciones públicas. 
 
-Página 67
 
 <!-- pàgina 68 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 o) Acordar la iniciativa prevista en el último inciso del artículo 121.1, para que el municipio pueda ser incluido en el ámbito de aplicación del título X de esta ley. 
 
@@ -2921,11 +2789,9 @@ n) La autorización y disposición de gastos en las materias de su competencia.
 
 1. El Alcalde podrá nombrar entre los concejales que formen parte de la Junta de Gobierno Local a los Tenientes de Alcalde, que le sustituirán, por el orden de su nombramiento, en los casos de vacante, ausencia o enfermedad. 
 
-Página 68
 
 <!-- pàgina 69 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 2. Los Tenientes de Alcalde tendrán el tratamiento de Ilustrísima. 
 
@@ -2973,11 +2839,9 @@ e) La concesión de cualquier tipo de licencia, salvo que la legislación sector
 
 f) **(Derogada)** 
 
-Página 69
 
 <!-- pàgina 70 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 g) El desarrollo de la gestión económica, autorizar y disponer gastos en materia de su competencia, disponer gastos previamente autorizados por el Pleno, y la gestión del personal. 
 
@@ -3017,11 +2881,9 @@ a) Estar en posesión del título de licenciado en derecho.
 
 b) Ostentar la condición de funcionario de administración local con habilitación de carácter nacional, o bien funcionario de carrera del Estado, de las comunidades autónomas 
 
-Página 70
 
 <!-- pàgina 71 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 o de las entidades locales, a los que se exija para su ingreso el título de doctor, licenciado, ingeniero, arquitecto o equivalente. 
 
@@ -3071,11 +2933,9 @@ g) En su caso, el titular del órgano de gestión tributaria.
 
 3. La citada Comisión podrá supervisar la actividad de la Administración municipal, y deberá dar cuenta al Pleno, mediante un informe anual, de las quejas presentadas y de las deficiencias observadas en el funcionamiento de los servicios municipales, con especificación de las sugerencias o recomendaciones no admitidas por la Administración 
 
-Página 71
 
 <!-- pàgina 72 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 municipal. No obstante, también podrá realizar informes extraordinarios cuando la gravedad o la urgencia de los hechos lo aconsejen. 
 
@@ -3131,11 +2991,9 @@ tributos cuya competencia gestora tenga atribuida.
 
 d) El análisis y diseño de la política global de ingresos públicos en lo relativo al sistema tributario municipal. 
 
-Página 72
 
 <!-- pàgina 73 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 e) La propuesta, elaboración e interpretación de las normas tributarias propias del ayuntamiento. 
 
@@ -3181,11 +3039,9 @@ Solamente el Pleno podrá acordar la incoación y la resolución del correspondi
 
 5. Su funcionamiento se basará en criterios de independencia técnica, celeridad y gratuidad. Su composición, competencias, organización y funcionamiento, así como el procedimiento de las reclamaciones se regulará por reglamento aprobado por el Pleno, de acuerdo en todo caso con lo establecido en la Ley General Tributaria y en la normativa estatal reguladora de las reclamaciones económico-administrativas, sin perjuicio de las adaptaciones necesarias en consideración al ámbito de actuación y funcionamiento del órgano. 
 
-Página 73
 
 <!-- pàgina 74 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 6. La reclamación regulada en el presente artículo se entiende sin perjuicio de los supuestos en los que la ley prevé la reclamación económico-administrativa ante los Tribunales Económico-Administrativos del Estado. 
 
@@ -3233,11 +3089,9 @@ b) La intensidad de la perturbación causada a la salubridad u ornato públicos.
 
 c) La intensidad de la perturbación ocasionada en el uso de un servicio o de un espacio público por parte de las personas con derecho a utilizarlos. 
 
-Página 74
 
 <!-- pàgina 75 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 d) La intensidad de la perturbación ocasionada en el normal funcionamiento de un servicio público. 
 
@@ -3271,11 +3125,9 @@ Las disposiciones de la presente Ley, de acuerdo con la Constitución y el Estat
 
 5. En materia de Hacienda las relaciones de los Territorios Históricos con la Administración del Estado se ajustarán a lo dispuesto en la Ley 12/2002, de 23 de mayo, por la que se aprueba el concierto económico con la Comunidad Autónoma del País Vasco. Las 
 
-Página 75
 
 <!-- pàgina 76 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 funciones que los artículos 7.4 y 26.2 atribuyen a la Administración que ejerza la tutela financiera, serán ejercidas en el País Vasco por sus Instituciones competentes de conformidad con el artículo 48.5 de la mencionada Ley 12/2002, de 23 de mayo. 
 
@@ -3299,11 +3151,9 @@ Dentro del 5 por 100 restante, la Corporación Local interesada podrá establece
 
 11. En el marco de los objetivos de estabilidad presupuestaria y en virtud de las competencias y facultades que en materia de régimen local y financiación local les confiere la disposición adicional primera de la Constitución Española, el Estatuto de Autonomía, la 
 
-Página 76
 
 <!-- pàgina 77 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 Ley del Concierto Económico y la disposición adicional segunda de la Ley de Bases de Régimen Local, los órganos forales de los Territorios Históricos vascos determinarán los límites máximos totales del conjunto de las retribuciones y asistencias de los miembros de las Corporaciones Locales, del personal eventual y del resto de personal al servicio de las Corporaciones Locales y su sector público y de los funcionarios con habilitación de carácter nacional. La determinación de tales retribuciones atenderá a los principios y estructura establecidos, en su caso, por la legislación estatal. 
 
@@ -3329,11 +3179,9 @@ Las asociaciones de Entidades Locales podrán adherirse al sistema de contrataci
 
 Conforme a lo previsto en el artículo 203 del Texto Refundido de la Ley de Contratos del Sector Público, estas asociaciones podrán crear centrales de contratación. Las Entidades Locales a ellas asociadas, podrán adherirse a dichas centrales para aquéllos servicios, suministros y obras cuya contratación se haya efectuado por aquéllas, de acuerdo con las normas previstas en ese Texto Refundido, para la preparación y adjudicación de los contratos de las Administraciones Públicas. 
 
-Página 77
 
 <!-- pàgina 78 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 4. Las asociaciones de Entidades Locales de ámbito estatal con mayor implantación en todo el territorio ostentarán la representación institucional de la Administración local en sus relaciones con la Administración General del Estado. 
 
@@ -3371,11 +3219,9 @@ Para la exclusiva finalidad del ejercicio de las competencias establecidas en la
 
 A fin de asegurar el estricto cumplimiento de la legislación de protección de datos de carácter personal, los accesos se realizarán con las máximas medidas de seguridad. A estos efectos, quedará constancia en la Dirección General de la Policía de cada acceso, la identificación de usuario, fecha y hora en que se realizó, así como de los datos consultados. 
 
-Página 78
 
 <!-- pàgina 79 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 Con el fin de mantener actualizados los datos de inscripción padronal de extranjeros en los padrones municipales, la Dirección General de la Policía, comunicará, al menos mensualmente, al Instituto Nacional de Estadística, para el ejercicio de sus competencias, los datos de los extranjeros anotados en el Registro Central de Extranjeros. 
 
@@ -3405,11 +3251,9 @@ Las entidades mencionadas en el párrafo anterior durante el tiempo de vigencia 
 
 2. Aquellas entidades que a la entrada en vigor de la presente Ley desarrollen actividades económicas, estén adscritas a efectos del Sistema Europeo de Cuentas a cualesquiera de las Entidades Locales del artículo 3.1 de esta Ley o de sus organismos autónomos, y se encuentren en desequilibrio financiero, dispondrán del plazo de dos meses 
 
-Página 79
 
 <!-- pàgina 80 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 desde la entrada en vigor de esta Ley para aprobar, previo informe del órgano interventor de la Entidad Local, un plan de corrección de dicho desequilibrio. A estos efectos, y como parte del mencionado plan de corrección, la Entidad Local de la que dependa podrá realizar aportaciones patrimoniales o suscribir ampliaciones de capital de sus entidades solo si, en el ejercicio presupuestario inmediato anterior, esa Entidad Local hubiere cumplido con los objetivos de estabilidad presupuestaria y deuda pública y su período medio de pago a proveedores no supere en más de treinta días el plazo máximo previsto en la normativa de morosidad. 
 
@@ -3431,11 +3275,9 @@ Los plazos para el cambio de adscripción, vinculación o dependencia, la disolu
 
 En el marco de lo dispuesto en las Leyes Orgánicas 6/1985, de 1 de julio, del Poder Judicial ; 2/1986, de 13 de marzo, de Fuerzas y Cuerpos de Seguridad ; 1/1992, de 21 de febrero, sobre Protección de la Seguridad Ciudadana, y en las disposiciones legales reguladoras del régimen local, se potenciará la participación de los Cuerpos de policía local en el mantenimiento de la seguridad ciudadana, como policía de proximidad, así como en el 
 
-Página 80
 
 <!-- pàgina 81 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ejercicio de las funciones de policía judicial, a cuyos efectos, por el Gobierno de la Nación, se promoverán las actuaciones necesarias para la elaboración de una norma que defina y concrete el ámbito material de dicha participación. 
 
@@ -3481,11 +3323,9 @@ La adaptación no podrá producir ningún incremento, en relación a su situaci�
 
 Las entidades adoptarán las medidas necesarias para adaptar sus estatutos o normas de funcionamiento interno a lo previsto en esta Ley en el plazo máximo de tres meses contados desde la comunicación de la clasificación. 
 
-Página 81
 
 <!-- pàgina 82 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 7. La extinción de los contratos mercantiles o de alta dirección no generará derecho alguno a integrarse en la estructura de la Administración Local de la que dependa la entidad del sector público en la que se prestaban tales servicios, fuera de los sistemas ordinarios de acceso. 
 
@@ -3521,11 +3361,9 @@ A estos efectos, tendrán la consideración de personal directivo los titulares 
 
 2. El régimen previsto en el artículo 75.7 de esta Ley será de aplicación al personal directivo local y a los funcionarios de las Corporaciones Locales con habilitación de carácter estatal que, conforme a lo previsto en el artículo 5.2 de la disposición adicional segunda de la Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público, desempeñen en las 
 
-Página 82
 
 <!-- pàgina 83 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 Entidades locales puestos que hayan sido provistos mediante libre designación en atención al carácter directivo de sus funciones o a la especial responsabilidad que asuman. 
 
@@ -3559,11 +3397,9 @@ e) Cuantas otras normas, de igual o inferior rango, incurran en la oposición, c
 
 Las disposiciones que ha de refundir el Gobierno en uso de la autorización que le confiere la disposición final primera de esta Ley constituyen la legislación del Estado transitoriamente aplicable en los términos de los diferentes apartados de su artículo 5, teniendo, en consecuencia, según los diversos supuestos en él contemplados, el carácter de normativa estatal básica o, en su caso, supletoria de la que puedan ir aprobando las Comunidades Autónomas. 
 
-Página 83
 
 <!-- pàgina 84 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 ### **Disposición transitoria segunda.** 
 
@@ -3597,11 +3433,9 @@ En el plazo de seis meses desde la entrada en vigor de la presente Ley, la Admin
 
 2. Se autoriza al Gobierno para que, a iniciativa del Ministro de Administración Territorial y a propuesta del Ministro de la Presidencia, declare a extinguir determinados Cuerpos cuando lo exija el proceso general de racionalización o el debido cumplimiento de la presente Ley, estableciendo los criterios, requisitos y condiciones para que los funcionarios de estos Cuerpos se integren en otros. 
 
-Página 84
 
 <!-- pàgina 85 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 3. Los funcionarios del actual Cuerpo Nacional de Directores de Bandas de Música Civiles, que queda suprimido en virtud de lo dispuesto en esta Ley, pasarán a formar parte de la plantilla de la respectiva Corporación como funcionarios propios de la misma, con respeto íntegro de sus derechos y situación jurídica surgidos al amparo de la legislación anterior, incluido el de traslado a otras Corporaciones locales, para lo cual gozarán de preferencia absoluta en los concursos que éstas convoquen para cubrir plazas de esa naturaleza. 
 
@@ -3637,11 +3471,9 @@ En el plazo máximo de un año desde la entrada en vigor de la presente Ley el G
 
 Se autoriza al Gobierno de la Nación para refundir en el plazo de un año, y en un solo texto, las disposiciones legales vigentes de acuerdo con lo dispuesto en la disposición 
 
-Página 85
 
 <!-- pàgina 86 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 derogatoria. La refundición comprenderá también la regularización, aclaración y armonización de dichas disposiciones. 
 
@@ -3679,11 +3511,9 @@ El personal de las Policías Municipales y de los Cuerpos de Bomberos gozará de
 
 2. El Gobierno regulará en el plazo de tres meses, a contar desde la entrada en vigor de la presente Ley, las peculiaridades del régimen orgánico y funcional del personal anteriormente adscrito a dicho Servicio, que se regirá por la legislación de funcionarios civiles del Estado. 
 
-Página 86
 
 <!-- pàgina 87 -->
 
-BOLETÍN OFICIAL DEL ESTADO LEGISLACIÓN CONSOLIDADA 
 
 3. Para el debido cumplimiento de las funciones que le competen a la Administración del Estado, en relación con las entidades locales, el Gobierno podrá adscribir a sus servicios funcionarios de las Corporaciones Locales. 
 
@@ -3705,5 +3535,4 @@ El Presidente del Gobierno, FELIPE GONZALEZ MARQUEZ
 
 Este documento es de carácter informativo y no tiene valor jurídico. 
 
-Página 87
 

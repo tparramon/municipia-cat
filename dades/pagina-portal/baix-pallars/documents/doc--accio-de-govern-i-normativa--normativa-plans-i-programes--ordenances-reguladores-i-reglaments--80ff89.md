@@ -198,7 +198,6 @@ previst en l'article 178 del Decret legislatiu 2/2003, de 28 d'abril,
 
 BUTLLETÍ OFICIAL DE LA PROVÍNCIA NÚM. 165
 
-27 DE NOVEMBRE DE 2012
 
 pel qual s'aprova el Text refós de la Llei municipal i de règim
 local de Catalunya, i 65 del Decret 179/1995, de 13 de juny, pel
@@ -370,7 +369,6 @@ d'ocupació temporal del domini públic
 
 <!-- pàgina 3 -->
 
-27 DE NOVEMBRE DE 2012
 
 BUTLLETÍ OFICIAL DE LA PROVÍNCIA NÚM. 165 17
 
@@ -556,7 +554,6 @@ les 22.00 hores.
 
 BUTLLETÍ OFICIAL DE LA PROVÍNCIA NÚM. 165
 
-27 DE NOVEMBRE DE 2012
 
 Article 14. Obres i actuacions de manteniment privades al domini
 públic
@@ -728,7 +725,6 @@ arquitectòniques per a vianants.
 
 <!-- pàgina 5 -->
 
-27 DE NOVEMBRE DE 2012
 
 BUTLLETÍ OFICIAL DE LA PROVÍNCIA NÚM. 165 19
 
@@ -911,7 +907,6 @@ no hagi estat informada favorablement pels serveis tècnics la
 
 BUTLLETÍ OFICIAL DE LA PROVÍNCIA NÚM. 165
 
-27 DE NOVEMBRE DE 2012
 
 idoneitat de la documentació aportada per a la venda als mercats
 de venda no sedentària, de què sigui titular el/la comerciant

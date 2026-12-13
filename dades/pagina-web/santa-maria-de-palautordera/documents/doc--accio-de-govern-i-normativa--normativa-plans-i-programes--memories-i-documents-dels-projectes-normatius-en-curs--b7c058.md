@@ -44,11 +44,9 @@ SIGNAT ELECTRÒNICAMENT
 
 <!-- pàgina 2 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 2 de 39 
 
-EXPEDIENT X2018000407 
 
 
 |**_ANNEX_**||
@@ -103,11 +101,9 @@ EXPEDIENT X2018000407
 
 <!-- pàgina 3 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 3 de 39 
 
-EXPEDIENT X2018000407 
 
 
 |_CAPÍTOL IV. INSTAL·LACIONS INTERIORS_|_28_|
@@ -159,11 +155,9 @@ EXPEDIENT X2018000407
 
 <!-- pàgina 4 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 4 de 39 
 
-EXPEDIENT X2018000407 
 
 
 |_TÍTOL CINQUÈ: CONSUM I FACTURACIÓ_|_45_|
@@ -214,11 +208,9 @@ EXPEDIENT X2018000407
 
 <!-- pàgina 5 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 5 de 39 
 
-EXPEDIENT X2018000407 
 
 
 ## **_PREÀMBUL_** 
@@ -251,11 +243,9 @@ _3. El Servei d’abastament i distribució d’aigua potable és un servei de r
 
 <!-- pàgina 6 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 6 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _c) Organitzar, coordinar i reglamentar el servei._ 
@@ -296,11 +286,9 @@ _c) Abonat: persona física, jurídica, comunitat d'usuaris o de béns que ha su
 
 <!-- pàgina 7 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 7 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _d) Usuari: abonats del servei i qualsevol persona física o jurídica que es beneficiï del servei d’abastament. L’usuari assumirà els drets i les obligacions establerts en el present Reglament en allò que afecti._ 
@@ -325,11 +313,9 @@ _d) Col·laborar amb l’abonat en la solució de les situacions que el subminis
 
 <!-- pàgina 8 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 8 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _e) Efectuar la facturació prenent com a base les lectures periòdiques dels comptadors o altres sistemes de mesura previstos a la normativa vigent, i la tarifa o taxa legalment autoritzada per l’organisme competent. f) Assegurar-se de què els comptadors dels abonats compleixen amb la normativa vigent i estan adequadament calibrats._ 
@@ -372,11 +358,9 @@ _l) Els altres que es puguin derivar d’aquest Reglament i de la legislació vi
 
 <!-- pàgina 9 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 9 de 39 
 
-EXPEDIENT X2018000407 
 
 
 **_Article 10. Obligacions de l’abonat_** _L’abonat està subjecte a les següents obligacions: a) Satisfer puntualment l’import de les factures del servei d’aigua d’acord amb el que preveu aquest Reglament, les ordenances i els acords municipals sobre el seu establiment i exigència. b) Pagar les quantitats resultants de liquidació per errada, frau o avaria imputables a l’abonat. c) Usar l’aigua subministrada en la forma i per als usos establerts al contracte o pòlissa de subministrament. d) Abstenir-se d’establir o permetre derivacions en la seva instal·lació per a subministrament d’aigua a altres locals, finques o habitatges diferents als consignats a la pòlissa. e) Permetre l’entrada a la propietat objecte del subministrament en les hores hàbils o de normal relació amb l’exterior, al personal del servei que, exhibint l’acreditació pertinent, tracti de revisar o comprovar les instal·lacions relacionades amb el subministrament._ 
@@ -407,11 +391,9 @@ _2. En cap cas aquesta fiança podrà ser superior a la xifra resultant de sumar
 
 <!-- pàgina 10 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 10 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _corresponents a cinquanta hores de funcionament del comptador que ha d'instal·lar-se, a la seva capacitat nominal._ 
@@ -438,11 +420,9 @@ _1. Quan es realitzin millores o ampliacions en la xarxa d’abastament municipa
 
 <!-- pàgina 11 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 11 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _previsió consistirà en la construcció d’arquetes i col·locació de la clau de presa i registre en llocs de la via pública que determini l’Ajuntament._ 
@@ -467,11 +447,9 @@ _1. Les instal·lacions utilitzades pels abonats en tot moment han de reunir les
 
 <!-- pàgina 12 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 12 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _3. El prestador del servei no percebrà cap quantitat per la revisió d’instal·lacions, quan es produeixi per la seva pròpia iniciativa._ 
@@ -504,11 +482,9 @@ _1. En cas de restriccions per sequera, catàstrofes o accidents greus en les in
 
 <!-- pàgina 13 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 13 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _l’Ajuntament, prendran les mesures pertinents en allò referent a l’ús d’aigua potable, donant compte posteriorment al Ple. Aquestes mesures es basaran en:_ 
@@ -545,11 +521,9 @@ _b. Reduir la superfície ocupada per les zones de consum elevat d'aigua en favo
 
 <!-- pàgina 14 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 14 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _c. Seleccionar espècies amb requisits d'aigua modests o que no necessitin reg una vegada han arrelat bé._ 
@@ -580,11 +554,9 @@ _S'entenen per comptadors divisionaris els que mesuren els consums particulars d
 
 <!-- pàgina 15 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 15 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _3. En el cas de sistemes conjunts de calefacció o aigua calenta, dispositius per a rec de jardins, etc., caldrà subscriure una pòlissa general d'abonament, independent de les restants de l'immoble, a nom de la propietat o comunitat de propietaris._ 
@@ -613,11 +585,9 @@ _a)Dipòsits d'emmagatzematge: La capacitat en els dipòsits de regulació i res
 
 <!-- pàgina 16 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 16 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _d)Clau de presa: Es troba col·locada sobre la canonada de la xarxa de distribució i obre el pas d'aigua al ramal d'escomesa. La seva utilització correspondrà exclusivament al prestador del servei o aquella persona que aquest autoritzi._ 
@@ -660,11 +630,9 @@ _1. Instal·lat el ramal d’escomesa el prestador el posarà en càrrega fins a
 
 <!-- pàgina 17 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 17 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _2. Passats vuit dies de l’inici del subministrament, sense que s’hagi formulat reclamació sobre el ramal d’escomesa, s’entén que el propietari de la finca està conforme amb la seva instal·lació._ 
@@ -699,11 +667,9 @@ _3. Les prolongacions, modificacions i/o reforços de la xarxa seran autoritzade
 
 <!-- pàgina 18 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 18 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _4. La construcció de prolongacions, modificacions i/o reforços de la xarxa, podrà portar-se a terme també per l’Ajuntament o una altra administració pública, amb previ informe del prestador del Servei que es compleixen les condicions per al servei._ 
@@ -736,11 +702,9 @@ _El prestador del servei facilitarà les dades de cabal i pressió que serviran 
 
 <!-- pàgina 19 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 19 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _necessitat de subministrament d’aigua. A tal efecte, el promotor haurà de presentar les dades tècniques necessàries._ 
@@ -777,11 +741,9 @@ _No s'imposarà a l'abonat l'obligació d'adquirir el material per a la seva ins
 
 <!-- pàgina 20 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 20 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _s'ajusti a allò que disposin les normes bàsiques per les instal·lacions interiors per el subministrament d'aigua vigents en el moment de la contractació._ 
@@ -818,11 +780,9 @@ _2. Per a poder aprovar el pla haurà d'existir un informe que:_
 
 <!-- pàgina 21 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 21 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _2. A l'efecte d'aquest Reglament, s'entendrà per urbanitzacions i polígons aquells conjunts de terrenys sobre els quals l'actuació urbanística exigeixi la creació, modificació o ampliació d'una infraestructura viària i de servei entre les diferents parcel·les o solars en què es divideix el terreny i d'aquestes amb la zona urbanitzada de l'entorn urbà._ 
@@ -857,11 +817,9 @@ _3. En funció de la instal·lació, el prestador del servei, de comú acord amb
 
 <!-- pàgina 22 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 22 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _2. En la mesura del possible, els titulars de les mines i pous hauran de realitzar les obres de conservació i manteniment perquè es pugui gestionar l’aprofitament del recurs hídric. 3. L’Ajuntament vetllarà per la seva conservació. Els titulars de pous i mines realitzaran els controls, segons la normativa vigent, i les mesures sanitàries periòdiques que hagi d’adoptar perquè l’aigua compleixi els requisits sanitaris legislats._ 
@@ -886,11 +844,9 @@ _6. La represa del subministrament després d’haver causat baixa en el servei,
 
 <!-- pàgina 23 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 23 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _7. La baixa no podrà mai reprendre's a nom del mateix abonat, a no ser que aboni els mínims de consum o quotes de servei establertes, durant el temps que hagi estat de baixa, excepte en aquells casos que des de Serveis Socials Municipals es determini situació excepcional d'insuficiència de recursos o necessitat social, en els que es subscriurà pòlissa social i es garantirà el subministrament del mínim vital de manera gratuïta._ 
@@ -931,11 +887,9 @@ _3. Les condiciones indicades anteriorment també són d’aplicació en sòl ur
 
 <!-- pàgina 24 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 24 de 39 
 
-EXPEDIENT X2018000407 
 
 
 ## **_Article 55. Durada de la pòlissa_** 
@@ -972,11 +926,9 @@ _L’incompliment per les parts de qualsevol de les obligacions recíproques con
 
 <!-- pàgina 25 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 25 de 39 
 
-EXPEDIENT X2018000407 
 
 
 ## **_CAPÍTOL II. SUSPENSIÓ DEL SERVEI I RESCISSIÓ DEL CONTRACTE_** 
@@ -1017,11 +969,9 @@ _1. Transcorreguts dos mesos des la suspensió del subministrament sense que l�
 
 <!-- pàgina 26 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 26 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _prestador del servei estarà facultat per resoldre el contracte, a l’empara del que disposa l’article 1124 del Codi Civil o la legislació vigent al respecte, sens perjudici dels drets del prestador del servei a l’exigència del deute i al rescabalament dels danys i perjudicis pertinents. 2. La manipulació de precintes de tal forma que permeti el subministrament de l’abonat durant la suspensió del subministrament donarà lloc a la resolució del contracte._ 
@@ -1064,11 +1014,9 @@ _b. Bateria de comptadors divisionaris: quan existeixi més d’un habitatge o l
 
 <!-- pàgina 27 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 27 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _instal·lar un aparell de mesura per a cada un i els necessaris per als serveis comuns. El sistema de control de consums per als immobles situats en carrers de caràcter privat o supòsits similars, i els conjunts d’edificacions sobre soterranis comuns, es podrà controlar mitjançant un comptador general, independentment de la bateria de comptadors divisionaris per verificar el consum general de la instal·lació receptora._ 
@@ -1107,11 +1055,9 @@ _2. La selecció del tipus de comptador, el seu diàmetre i l’emplaçament, es
 
 <!-- pàgina 28 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 28 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _substituït per un altre de diàmetre adequat, quedant obligat l'abonat a satisfer les despeses ocasionades._ 
@@ -1148,11 +1094,9 @@ _2. Sempre que sigui possible la comprovació particular s’ha de realitzar uti
 
 <!-- pàgina 29 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 29 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _verificat oficialment, de secció i característiques similars al de l’aparell que es pretén comprovar i instal·lat en sèrie respecte el comprovat, de manera que serveixi com a testimoni del volum d’aigües realment subministrat. Les proves s’han de realitzar prenent com a referència l’interval d’errors admesos per la legislació vigent._ 
@@ -1185,11 +1129,9 @@ _En el cas d'instal·lació de bateria de comptadors divisionaris aquesta quedar
 
 <!-- pàgina 30 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 30 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _2. Quan s'hagués de procedir a substituir un comptador per un altre de diàmetre major, i fos indispensable ampliar l'armari, les obres d'adequació correran a càrrec de l'abonat. 3. Quan les condicions del subministrament obliguin a disposar de grup de pressió i dipòsit regulador, el prestador del Servei o instal·lador autoritzat instal·larà un comptador general de control a l'entrada de l'immoble, el qual detectarà les possibles fuites a la instal·lació esmentada. La instal·lació del comptador serà per compte de la comunitat de propietaris així com els sobre consums que es puguin arribar a mesurar, sempre aplicant la tarifa vigent. 4. La bateria de comptadors serà mantinguda en bon estat de funcionament i custodiada per els usuaris i/o abonats que de ella s’abasteixin. Els treballs de substitució i manteniment d’aquesta aniran a càrrec dels abonats i/o de la comunitat de propietaris._ 
@@ -1224,11 +1166,9 @@ _1. Quan es detecti l'atur o mal funcionament de l'aparell de mesura, la factura
 
 <!-- pàgina 31 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 31 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _a. En relació a la mitjana dels tres períodes de facturació anteriors a detectar-se l'anomalia. b. En el cas de consum estacional, en relació als mateixos períodes de l'any anterior que haguessin registrat consum._ 
@@ -1263,11 +1203,9 @@ _1. El prestador del servei percebrà de cada abonat l'import del subministramen
 
 <!-- pàgina 32 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 32 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _Si existís quota del servei, a l'import d'aquesta s'hi afegirà la facturació del consum corresponent als registres de l'aparell de mesura._ 
@@ -1320,11 +1258,9 @@ _4. Si no es fa efectiu el rebut dins dels primers 30 dies naturals de la seva p
 
 <!-- pàgina 33 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 33 de 39 
 
-EXPEDIENT X2018000407 
 
 
 **_Article 87. Fraus_** _Es consideraran com a fraus, totes les accions dutes a terme per l'usuari d'un subministrament d'aigua, sigui abonat o no del mateix, amb ànim de lucre il·lícit i/o amb un perjudici per al prestador del servei. S’estimaran, com a tals:_ 
@@ -1359,11 +1295,9 @@ _4. L’inspector precintarà, si és necessari, els elements inherents a la inf
 
 <!-- pàgina 34 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 34 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _b) Permetre que es practiqui l'oportuna presa de mostres. c) Permetre als inspectors la comprovació directa de qualsevol acció que es relacioni amb la seva funció derivada d’aquest Reglament._ 
@@ -1400,11 +1334,9 @@ _a) Qualsevol de les conductes descrites als articles anteriors quan causi danys
 
 <!-- pàgina 35 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 35 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _b) la reiteració de tres infraccions greus en un any . c) Establiment de connexions, derivacions, implantacions, ponts, o circuits paral·lels que permetin l'ús fraudulent de l'aigua._ 
@@ -1445,11 +1377,9 @@ _La imposició de les sancions és independent de l'obligació exigible en quals
 
 <!-- pàgina 36 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 36 de 39 
 
-EXPEDIENT X2018000407 
 
 
 ## **_Article 101. Compatibilitat de les sancions amb altres mesures_** 
@@ -1496,11 +1426,9 @@ _2. Quan l’abonat presenti una reclamació per a la devolució d’ingressos q
 
 <!-- pàgina 37 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 37 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _ha d’acompanyar els justificants dels ingressos suposadament indeguts i qualsevol altra documentació que correspongui._ 
@@ -1541,11 +1469,9 @@ _L’Ajuntament de Santa Maria de Palautordera té elaborat el registre d’acti
 
 <!-- pàgina 38 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 38 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _27 d’abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d’aquestes dades (RGPD) i l’article 31 de la Llei orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets digitals (LOPDGDD). La creació i el manteniment d’aquest registre d’activitats de tractament serveix per demostrar la conformitat amb l’RGPD i proporciona les evidències per acreditar-ne el compliment, de conformitat amb el principi de responsabilitat proactiva establert en l’article 5.2 de l’RGPD. D’acord amb la normativa de règim local, l’Ajuntament presta serveis públics vinculats amb les diferents competències o funcions pròpies. Qualsevol de les activitats en què hi constin dades de caràcter personal implica un tractament de dades que es pot realitzar de forma no automatitzada o automatitzada, parcial o totalment. Per tant, aquest registre d’activitats de tractament recull la informació relativa als tractaments que són responsabilitat de l’Ajuntament._ 
@@ -1590,11 +1516,9 @@ _8. L’abonat es compromet a pagar el consum meritat, així com la resta de con
 
 <!-- pàgina 39 -->
 
-ÒRGAN EXPEDIENT SECRETARIA X2018000407 SIGNATURES 1.- SERVEI SECRETARIA DIPUTACIÓ DE BARCELONA, 21/10/2024 13:27 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 8695d59c-93fd-4e56-87dc-1fe0a9a6e3c7 Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775725 Data d'impressió: 17/07/2025 14:38:26 Pàgina 39 de 39 
 
-EXPEDIENT X2018000407 
 
 
 _conformitat amb el que estableix el Reglament del servei, i d’acord amb les tarifes vigents a cada moment._ 

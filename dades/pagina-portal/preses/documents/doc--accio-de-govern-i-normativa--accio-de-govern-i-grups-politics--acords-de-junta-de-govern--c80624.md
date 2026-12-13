@@ -54,7 +54,6 @@ Página **1** de **15**
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/9, de data 09/05/2018 19:30:00_ 
 
 ## **DESENVOLUPAMENT DE LA SESSIÓ:** 
 
@@ -84,11 +83,9 @@ L’Alcalde comenta el despatx oficial, d’acord amb el llistat d’assentament
 
 04/05/2018 – Visita a Xenacs a l’objecte de concretar les acccions subvencionables, Es preveu realitzar les següents obres; 1ª) Obertura d’una pista per aclarir la zona que es troba al dessota de l’àrea recreativa de Xenacs; 2ª) Actuacions d’aclarida de pi roig a la zona del marge dret existent abans d’arrribar a la segona barrera d’accés a l’àrea 
 
-Página **2** de **15**
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/9, de data 09/05/2018 19:30:00_ 
 
 27/04/ 2018 i 04/05/2018  - Xerrades informatives a les Preses i a Bosc de Tosca sobre els pressupostos de participació ciutadana al municipi. S’hi va explicar els passos que se seguiran des de l’Ajuntament perquè els veïns de les Preses puguin participar en la presa de decisions relatives a obres, projectes, i/o activitats amb càrrec al pressupost municipal. Es va destacar que un dels punts de l’ordre del dia del proper ple municipal serà l’aprovació del reglament dels pressupostos participatius com a eina amb la qual la ciutadania decidirà, a través d’un procés de participació, a què aniran destinats una part dels recursos públics. 
 
@@ -116,11 +113,9 @@ _Tercer.-_ Expedir les corresponents ordres de pagament contra la Tresoreria mun
 
 ### **5. Proposta d'aprovació del padró d'arbitris 2018** 
 
-Página **3** de **15**
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/9, de data 09/05/2018 19:30:00_ 
 
 Vist que s’ha confeccionat el padró i les llistes cobratòries de la taxa d’exaccions municipals corresponents a l’exercici 2018, a l’objecte de procedir a l’aprovació del padró fiscal. 
 
@@ -148,11 +143,9 @@ Vist l’informe favorable emès pel secretari municipal.
 
 Vist que, la documentació que integra l'expedient s'infereix que l'actuació projectada és correcta i ajustada a dret  per tal com s'adequa plenament a les prescripcions i requisits exigits per  les vigents Normes Subsidiàries de Planejament de les Preses, aprovades definitivament per la Comissió Territorial d’Urbanisme de Girona en data 4 de desembre de 2002 (i Text refós aprovat pel Ple municipal en data 29 d’abril de 2003 i aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004. 
 
-Página **4** de **15**
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/9, de data 09/05/2018 19:30:00_ 
 
 Vist que, l’actuació es dóna en sòl urbà amb la qualificació de densificació urbana clau 6.2.3 i que la titularitat del sòl on es porta l’actuació es de caràcter privada. 
 
@@ -182,11 +175,9 @@ _Setè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 **3** - El **termini de vigència** de la llicència es comptarà a partir de la notificació a l’interessat de l’acord de concessió adoptat per la junta de govern, llevat que el propi interessat sol·licités per escrit el contrari i es resolgués favorablement aquesta petició. 
 
-Página **5** de **15**
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/9, de data 09/05/2018 19:30:00_ 
 
 **4** - Les obres hauran de concloure’s abans que s’esgoti el **termini de vigència** de la llicència que s’assenyalarà en concedir-se. Aquestes obres comprenen els interiors i a més les corresponents a les façanes. No es permetrà que les obres restin sense acabar, almenys en la seva part exterior. Si així esdevingués, l’autoritat Municipal adoptarà les disposicions que calguin per posar-hi remei, i podrà ordenar que se’n executin les indispensables per personal al servei de l’ajuntament, amb càrrec a l’interessat. 
 
@@ -218,11 +209,9 @@ _Vuitè.-_ Liquidar l’import de **34,60 euros** en concepte de: “taxa per la
 
 Vista la instància presentada en data  3 de maig de 2018 (RE núm. 1-2018-001033-1), per la Sra. [...], amb NIF núm. [...], en representació del Sr. [...], on sol·licita el 
 
-Página **6** de **15**
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/9, de data 09/05/2018 19:30:00_ 
 
 fraccionament sobre les quotes d’IBI en relació a la finca amb referència cadastral número Urbana [...] de l’habitatge situat a [...] i la finca amb referència cadastral número Urbana [...] del garatge situat a [...], corresponent a l’exercici 2018. 
 
@@ -261,11 +250,9 @@ f) Lloc, data i signatura del peticionari.
 
 2. El sol·licitant pot adjuntar a la seva petició els documents acreditatius o els justificants que consideri adequats per donar suport a la seva sol·licitud. 
 
-Página **7** de **15**
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/9, de data 09/05/2018 19:30:00_ 
 
 3. El termini màxim per resoldre les sol·licituds d'ajornament i fraccionament és de 6 mesos. Transcorregut aquest termini sense que hagin estat resoltes de manera expressa, aquelles s'entendran desestimades. 
 
@@ -290,11 +277,9 @@ _Tercer.-_ Traslladar el present acord a l’Àrea de Recaptació Municipal als 
 
 _Quart.-_ Notificar aquest acord a l’interessat. 
 
-Página **8** de **15**
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/9, de data 09/05/2018 19:30:00_ 
 
 ### **6.3. Proposta d'aprovació d'una baixa de la liquidació d'IBI 2018 a nom de Construccions Pere Barcons SLU i alta de nova liquidació a nom del [...], per canvi de titularitat al cadastre amb efectes des de la data 18/09/2017,de l'habitatge ubicat al carrer[...] de les Preses.** 
 
@@ -323,11 +308,9 @@ _Quart.-_ Notificar els presents acords a l’interessat.
 
 Vist que, en data 30 d'abril de 2018, (REN núm. 1-2018-001002-1), la Sra. [...], amb NIF núm. [...], va sol·licitar  la bonificació de l’Impost de vehicles de tracció mecànica (IVTM) del vehicle VOLKSWAGEN 1303 amb número de matrícula [...], per tractar-se 
 
-Página **9** de **15**
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/9, de data 09/05/2018 19:30:00_ 
 
 d’un vehicle històric amb 44 anys d’antiguitat, segons la data de primera matriculació del vehicle 04/04/1974. 
 
@@ -355,11 +338,9 @@ Vist que, des de l’Àrea de Recaptació d’aquest Ajuntament, s’ha presenta
 
 ### [...] 
 
-Página **10** de **15**
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/9, de data 09/05/2018 19:30:00_ 
 
 Vist que la petició de l’interessat s’ajusta a les anteriors determinacions. 
 
@@ -391,11 +372,9 @@ _Quart.-_ Notificar el present acord a la senyora [...].
 
 **6.6. Proposta d'aprovació d'un canvi de titularitat d’un dret funerari a 50 anys, en règim de concessió, del nínxol 207 del cementiri de les Preses, a favor de les senyores [...].** 
 
-Página **11** de **15**
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/9, de data 09/05/2018 19:30:00_ 
 
 Vist l’escrit presentat per la Sra. [...], en data 9 de maig de 2018 (RE núm.1-2018001024-1), amb NIF núm. [...], on sol·licita un canvi de titularitat sobre el dret funerari del nínxol número 207 del Cementiri municipal de les Preses ( _titularitat de la Sra. [...], difunta)_ a favor de les senyores [...]. 
 
@@ -425,11 +404,9 @@ _Segon.-_ Comunicar als interessats que la taxa anual de conservació del Cement
 
 Alhora podrà **<u>abonar l’import de 5,40 euros corresponent a l’expedició del present títol funerari, el qual podrà passar a recollir per l’Àrea de Recaptació municipal de l’Ajuntament</u>** <u>. Podeu fer efectiu aquest import presencialment davant de</u> 
 
-Página **12** de **15**
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/9, de data 09/05/2018 19:30:00_ 
 
 l’Ajuntament de les Preses, o en qualsevol dels comptes bancaris titularitat de l’Ajuntament següents: 
 
@@ -465,11 +442,9 @@ _La resta de l’edifici de la carretera de Xenacs, la destinarà el concessiona
 
 _Cànon de licitació – El cànon del contracte durant el primer any s’estima en un mínim anual de MIL DOSCENTS EUROS (1.200’-€) més l’impost sobre el valor afegit (IVA) que correspongui. El segon i sucessius anys del contracte, pel supòsit que es prorrogués, el cànon s’incrementarà en un 5% sobre el cànon fixat l’any anterior._ 
 
-Página **13** de **15**
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/9, de data 09/05/2018 19:30:00_ 
 
 _Durada del contracte - El contracte tindrà una durada dos anys, a comptar del dia següent a la seva formalització. El termini esmentat podrà ser objecte de pròrroga, que haurà de ser expressa, per successius períodes d’un any i fins a un màxim de dos anys més._ 
 
@@ -507,11 +482,9 @@ _L’adjudicatari s’haurà de fer càrrec a més de la neteja dels espais seg�
 
 _La resta de l’edifici de la carretera de Xenacs, la destinarà el concessionari de forma privativa a l’explotació d’un servei de bar-restaurant, sens perjudici que pugui desenvolupar altres activitats vinculades al lleure, prèvia autorització municipal._ 
 
-Página **14** de **15**
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/9, de data 09/05/2018 19:30:00_ 
 
 _Cànon de licitació – El cànon del contracte durant el primer any s’estima en un mínim anual de MIL DOS-CENTS EUROS (1.200’-€) més l’impost sobre el valor afegit (IVA) que correspongui. El segon i sucessius anys del contracte, pel supòsit que es prorrogués, el cànon s’incrementarà en un 5% sobre el cànon fixat l’any anterior._ 
 
@@ -545,5 +518,4 @@ Vist i plau En dono fe L’ALCALDE SECRETARIA INTERVENCIÓ Pere Vila Frigola Raf
 
 Les Preses, data de la signatura electrònica. 
 
-Página **15** de **15**
 

@@ -122,7 +122,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 Decret 122/2014, de ss 19 de desembre de 2014, pel qual es concedeix
 llicència d'obres al Sr. IO REGEENES per la realització del repicat de la part
@@ -178,7 +177,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 TERCER.- APROVACIÓ DELS CONVENIS D'ASSISTÈNCIA SANITÀRIA DE
 COBERTURA PÚBLICA ENTRE L'AJUNTAMENT DE BAIX PALLARS I EL
@@ -237,7 +235,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 Atès que el pressupost conté la documentació i els annexos previstos al Reial
 Decret Legislaitu 2/2004, de 5 de març, pel qual s'aprova el Text refós de la Llei
@@ -295,7 +292,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 A.i1. OPERACIONS CORRENTS
 
@@ -355,7 +351,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 6.2.- El Sr, Eloi Calvo Ruiz, regidor, exposa que fa uns dies que es perd la senyai
 de radio i de televisió al nucli de Gerri de la Sal i no es sintonitza correctament el

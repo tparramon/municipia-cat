@@ -104,13 +104,11 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Aprovar, a petició de la Regidoria de Drets Socials, la liquidació corresponent a la prestació del servei de TELEASSISTÈNCIA del  2N TRIMESTRE 2025, concepte d'ingrés 311-02 "Taxa Prestació de Serveis d’Ajut a la Llar", per un import de MIL SIS-CENTS SETANTA-VUIT EUROS AMB DOS CÈNTIMS (1.678,02 euros), d'acord amb l'informe favorable d'intervenció. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 2199/2025. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts Socials”, una despesa de 224€ a la Sra. S. M. M. S. amb DNI XXX0387XX en concepte d’ajut diagnòstic terapèutic. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 2054/2025. PADRÓ HORTS MUNICIPALS ANY 2024** 
 
@@ -118,7 +116,6 @@ De conformitat amb l'informe tècnic que consta a l'expedient, s'acorda:
 
 Aprovar el padró de la taxa dels horts municipals corresponent a l'exercici 2024, per un import total de 5.046,08 euros, comprensiu de 55 contribuents, que comença per MMG i acaba per STP i procedir al seu cobrament pel departament corresponent. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 1655/2025. ADJUDICACIÓ DEL SERVEI DE MONITORATGE DE L'ACTIVITAT ESPORTIVA MUNICIPAL AL PARC CAN PUIGCARBÓ DE TIANA** 
 
@@ -146,7 +143,6 @@ Tercer. Designar com a responsable del present contracte a l’assessora tècnic
 
 Quart. Notificar aquest acord als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 1698/2025. ADJUDICACIÓ DEL SERVEI DE RETIRADA DE VEHICLES DE LA VIA PÚBLICA** 
 
@@ -182,7 +178,6 @@ Tercer. Designar com a responsable del present contracte al Cap de la Policia Lo
 
 Quart. Notificar aquest acord als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 5
 
@@ -202,7 +197,6 @@ Primer. Prorrogar el contracte del servei d’activitats educatives de promoció
 
 Segon. Notificar aquest acord als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 689/2022. PRÒRROGA DEL CONTRACTE DEL SERVEI D'UN AGENT DE LA PROPIETAT IMMOBILIÀRIA PER A LA GESTIÓ I SEGUIMENT DELS CONTRACTES DELS HABITATGES D'HPO** 
 
@@ -230,7 +224,6 @@ Segon. Aprovar la següent disposició de despesa per import de 5.248,50 euros (
 
 Tercer. Notificar aquest acord a l’empresa adjudicatària. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.EXPEDIENT 2029/2025. APROVACIÓ DE L'EXPEDIENT DE CONTRACTACIÓ DEL SERVEI D'ESCOLTA I ACOMPANYAMENT EMOCIONAL DIRIGIT A JOVES DEL MUNICIPI DE TIANA** 
 
@@ -268,7 +261,6 @@ Segon. Aprovar els Plecs de clàusules administratives particulars que, juntamen
 
 Tercer. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament de Tiana en la forma prevista a l'article 135 de la LCSP per a que en el termini de quinze dies naturals es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **11.- EXPEDIENT 2175/2025. DESPESA. TREBALLS D'ACTUALITZACIÓ DE LA TAXA DE RESIDUS DOMÈSTICA I COMERCIAL I DELS PREUS PÚBLICS DE LA DEIXALLERIA MUNICIPAL DE L’ANY 2026** 
 
@@ -280,7 +272,6 @@ Tercer: Designar la Sra. Olga Llobet i Gràcia, Tècnica de Medi Ambient, com a 
 
 Quart: Comunicar a l’adjudicatari que, en execució del contracte, haurà d’incloure als albarans i factures la referència 220250006317. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **12.- EXPEDIENT 2959/2024. JUSTIFICACIONS SUBVENCIONS ENTITATS ESPORTIVES ANY 2024** 
 
@@ -296,7 +287,6 @@ Atès que les entitats han presentat la documentació corresponent a la justific
 Aprovar les justificacions de la subvenció de l’any 2024, presentades per les entitats esportives que s’indiquen, i procedir a l’abonament de l’import pendent de transferir, segons el següent detall: 
 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- EXPEDIENT 394/2023. DEVOLUCIÓ DE GARANTIA** 
 
@@ -342,7 +332,6 @@ ICIO 2.250,00€ Ordenança Fiscal 23 Taxa de llicència urbanística 562,50€ 
 
 Aval elements urbanístics públics malmesos 843,75€ 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **15.- EXPEDIENT 2201/2025. LLICÈNCIA URBANÍSTICA** 
 
@@ -376,7 +365,6 @@ TAXA ADMINISTRATIVA: 32,11€
 
 9. Aval per a garantir la reposició del domini públic afectat: 600€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 2076/2024. PRÒRROGA LLICÈNCIA URBANÍSTICA** 
 
@@ -392,7 +380,6 @@ ADVERTIR que l’incompliment del termini d’acabament de l’obra i la conseq�
 
 i la incoació del corresponent expedient sancionador amb imposició de sanció per import de fins a 3.000 euros. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **17.- EXPEDIENT 459/2025. LLICÈNCIA URBANÍSTICA** 
 
@@ -432,7 +419,6 @@ Aval elements urbanístics públics malmesos: 949,50€
 
 <!-- pàgina 15 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **18.- EXPEDIENT 784/2025. LLICÈNCIA URBANÍSTICA** 
 
@@ -442,13 +428,11 @@ El tema resta sobre la taula.
 
 Aprovar, de conformitat amb l’informe emès per la Tècnica de Medi Ambient i de l’informe emès per Tresoreria favorables que consten a l’expedient, la devolució sol·licitada per AMBITEC SERVICIOS AMBIENTALES SAU amb CIF:A65208084 de la fiança constituïda en el seu dia, per un import de 48.099,11€ en concepte de garantia pel servei de manteniment integral dels espais verds públics urbans del exp. 2066/17. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **20.- EXPEDIENT 2591/2025. DESPESA-RELACIÓ DE FACTURES** 
 
 Aprovar la relació comptable de factures O-2025-63 comprensiva de 5 fulls per un import de 134.355,76 euros en els termes que consten a l’informe d’intervenció amb observacions. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **21.- EXPEDIENT 2106/2025. CONVENI DE COL·LABORACIÓ AMB L'ACIST** 
 
@@ -466,7 +450,6 @@ Quart. Publicar el conveni al Registre de convenis de col·laboració i cooperac
 
 Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament de Tiana, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **22.- EXPEDIENT 2622/2025. CONTRACTACIÓ DEL SERVEI DE CONSERGERIA A LA LLAR DE PERSONES GRANS DURANT EL MES D'AGOST** 
 
@@ -478,7 +461,6 @@ Tercer. Designar responsable del contracte a Susanna Alonso, educadora social.
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: 220250006750. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **23.- EXPEDIENT 2497/2025. CONVENI AMB TORCA INDUSTRIAL, S.A. PER DONACIÓ GRATUÏTA EQUIPS DE PROJECCCIÓ I SO** 
 
@@ -516,7 +498,6 @@ Tercer. Notificar la present resolució a l’interessat als efectes oportuns.
 
 Quart. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **24.EXPEDIENT 2623/2025. CONVENI DE COL·LABORACIÓ AMB L'ASSOCIACIÓ POBLES QUE CUIDEN** 
 
@@ -556,7 +537,6 @@ Tercer. Notificar la present resolució a l’interessat als efectes oportuns.
 
 Quart. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament de Tiana, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **TEMES SOBREVINGUTS** 
 
@@ -566,7 +546,6 @@ Sotmesa a votació la urgència dels temes següents aquesta és aprovada per un
 
 Acceptar la subvenció concedida per l’Àrea d’Infraestructures i Territori de la Diputació de Barcelona, recurs camins municipals, codi 25/Y/388262m per import de 5.445 euros, així com les condicions per a la seva concessió i execució, en el marc del règim regulador de la convocatòria del Catàleg 20256 del Pla de cooperació Xarxa de Governs Locals 2024-2027. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **26.- EXPEDIENT 1951/2025. DESPESA PINTAR AULES ESCOLA TIZIANA** 
 
@@ -578,7 +557,6 @@ Tercer. Designar responsable del contracte a Núria Darbra, arquitecta tècnica.
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220250007174. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **27.- EXPEDIENT 548/2025. DESPESA SUBMINISTRAMENT I COL·LOCACIÓ DE VÀRIES PERSIANES A L'EMMD** 
 
@@ -596,7 +574,6 @@ Tercer. Designar responsable del contracte a Núria Darbra, arquitecta tècnica.
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 220250007167. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 I no havent més assumptes a tractar, s’aixeca la sessió a dos quarts de deu del matí, i s’estén la present acta que jo, el secretari, certifico. 
 

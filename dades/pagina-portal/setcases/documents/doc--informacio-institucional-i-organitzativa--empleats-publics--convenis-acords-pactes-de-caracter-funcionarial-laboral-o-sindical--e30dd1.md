@@ -224,9 +224,7 @@ Pàgina 1 de 56
 
 Es mantindran a títol individual les condicions de treball que superin el que es preveu en aquest Acord i que hagin estat reconegudes abans de la seva entrada en vigor. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 2 de 56
 
 <!-- pàgina 7 -->
 
@@ -256,9 +254,7 @@ Anualment, la Comissió paritària general de seguiment de l'Acord concretarà, 
 
 3. Sense perjudici de la jornada de treball general anual que contempla l’apartat 1 d’aquest precepte, cada ens adherit podrà negociar altres jornades ordinàries de treball o un repartiment anual de la jornada diferent, en atenció a les peculiaritats de cada funció, tasca i àmbit sectorial, sempre que complexi amb els objectius d’estabilitat pressupostària, deute públic, regle de la despesa i objectiu de temporalitat en l’ocupació pública. Igualment, es podrà establir un sistema específic de jornada contínua per aquells empleats públics que tinguin a càrrec seu fills menors de dotze anys o discapacitats. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 3 de 56
 
 <!-- pàgina 8 -->
 
@@ -296,9 +292,7 @@ Sempre i en tot cas, el gaudiment de les hores incloses en la borsa, quedarà su
 
 - f) A torns: és la que es realitza de manera habitual i programada, de manera rotativa, en els torns de matí, tarda i nit, indistintament. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 4 de 56
 
 <!-- pàgina 9 -->
 
@@ -334,9 +328,7 @@ Pàgina 4 de 56
 
 1. Dins del darrer trimestre de l’any, les entitats definides a l’article 1 d’aquest Acord determinaran, prèvia negociació amb els representats legals dels empleats públics, el calendari laboral en funció del nombre de 
 
-_Versió novembre de 2022_ 
 
-Pàgina 5 de 56
 
 <!-- pàgina 10 -->
 
@@ -376,9 +368,7 @@ dies festius oficials aprovat per l’Estat i la Generalitat de Catalunya. Aques
 
 11. Les hores de descans acumulades per aquest motiu podran gaudir-se juntament amb altres períodes de vacances d’estiu, Setmana Santa o Nadal, previ acord de les parts. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 6 de 56
 
 <!-- pàgina 11 -->
 
@@ -418,9 +408,7 @@ Aquests dies es podran gaudir des de l'endemà al de compliment dels corresponen
 
 2. El còmput de les vacances es realitzarà per dies hàbils computats de dilluns a divendres per a aquells col·lectius de les entitats definides a l’article 1 d’aquest Acord, la jornada diària dels quals sigui la mateixa al llarg de tot l’any. Per als col·lectius que tenen establerts períodes horaris diferents al llarg de l’any (amb una jornada diària diferent en funció del mes de l’any o en funció de torns o quadrants), l’equivalència del gaudi d’aquest dret s’haurà de computar en hores i no en jornades (equivalent a 165 hores per al col·lectiu de personal que realitza una jornada ordinària de 37,5 hores de mitjana en còmput anual i de 176 hores per al col·lectiu de personal que realitza una jornada ordinària de 40 hores de mitjana en còmput anual). 
 
-_Versió novembre de 2022_ 
 
-Pàgina 7 de 56
 
 <!-- pàgina 12 -->
 
@@ -454,9 +442,7 @@ Pàgina 7 de 56
 
 1. Excepte casos excepcionals degudament justificats, la petició de permisos i llicències s’haurà de formular mitjançant escrit amb 48 hores d’antelació per tal que l’òrgan competent pugui resoldre adequadament la 
 
-_Versió novembre de 2022_ 
 
-Pàgina 8 de 56
 
 <!-- pàgina 13 -->
 
@@ -486,9 +472,7 @@ sol·licitud i planificar el servei. Aquesta comunicació es farà sens perjudic
 
    - h) **Permís per a deures inexcusables de caràcter públic o personal, i per deures relacionats amb la conciliació de la vida familiar i laboral** : serà pel temps indispensable per complir-los. Es considerarà, a aquest efecte, com a deure inexcusable de caràcter públic o personal, aquell l'incompliment del qual 
 
-_Versió novembre de 2022_ 
 
-Pàgina 9 de 56
 
 <!-- pàgina 14 -->
 
@@ -520,9 +504,7 @@ En el supòsit de defunció del fill o filla, el període de durada del permís 
 
 Aquest permís s'ampliarà en dues setmanes més en el supòsit de discapacitat del menor adoptat o acollit i per cada fill o filla, a partir del segon, en els supòsits d'adopció, guarda amb finalitats d'adopció o acolliment múltiple, una per a cadascun dels progenitors. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 10 de 56
 
 <!-- pàgina 15 -->
 
@@ -552,9 +534,7 @@ En els casos de part prematur i en aquells en què, per qualsevol altra causa, e
 
 En el supòsit de defunció del fill o filla, el període de durada del permís no es veurà reduït, tret que, una vegada finalitzades les sis setmanes de descans obligatori se sol·liciti la reincorporació al lloc de treball. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 11 de 56
 
 <!-- pàgina 16 -->
 
@@ -578,9 +558,7 @@ Aquestes mesures seran adoptades i mantingudes en el temps en tant que resultin 
 
 3. Els empleats públics que hagin fet ús del permís per naixement, adopció, guarda amb finalitats d'adopció o acolliment, tant temporal com permanent, tindran dret, una vegada finalitzat el període de permís, a reintegrarse al seu lloc de treball en termes i condicions que no els resultin menys favorables al gaudi del permís, així com 
 
-_Versió novembre de 2022_ 
 
-Pàgina 12 de 56
 
 <!-- pàgina 17 -->
 
@@ -616,9 +594,7 @@ Es poden concedir llicències per a fer estudis sobre matèries directament rela
 
    - a) Per tenir cura d'un fill o filla menor de sis anys, sempre que se'n tingui la guarda legal. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 13 de 56
 
 <!-- pàgina 18 -->
 
@@ -650,9 +626,7 @@ Pàgina 13 de 56
 
 1. Els empleats públics amb discapacitat legalment reconeguda que, per aquest motiu, han de rebre tractament en centres públics o privats, poden sol·licitar una reducció de jornada equivalent al temps que hi han de dedicar, sense pèrdua de llurs retribucions íntegres. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 14 de 56
 
 <!-- pàgina 19 -->
 
@@ -684,9 +658,7 @@ Es pot sol·licitar una reducció en relació amb la jornada ordinària o parcia
 
 7. En el cas d’excedència voluntària per raó de violència de gènere, l’Administració ha de notificar a la persona afectada, amb un mes d’antelació, que fineix l’excedència i que disposa d’un mes, a comptar des del finiment de l’excedència, per a demanar-ne l’ampliació o per a reincorporar-se. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 15 de 56
 
 <!-- pàgina 20 -->
 
@@ -720,9 +692,7 @@ Pàgina 15 de 56
 
 1. S’atorga a les dones víctimes de la violència de gènere per a fer efectiva la seva protecció o el seu dret a l'assistència social integral sense haver d'haver de prestar un temps mínim de serveis previs i sense que sigui exigible termini de permanència. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 16 de 56
 
 <!-- pàgina 21 -->
 
@@ -758,9 +728,7 @@ Pàgina 16 de 56
 
 2. Mentre no es desenvolupi la legislació bàsica recollida al Capítol III —dels drets retributius— del Títol III de la Llei 7/2007 de 12, d’abril, de l’Estatut bàsic de l’empleat públic, l’estructura i el règim de les retribucions seran els establerts per la normativa aplicable a la funció pública local i, en particular, els que resulten del Reial decret 861/1986, de retribucions dels funcionaris de l’Administració local i del Decret 214/1990, pel qual s’aprova el Reglament de personal al servei de les entitats locals. En el cas que, durant la vigència d’aquest Acord, es modifiqui el sistema de retribucions, es duran a terme les adaptacions necessàries al nou marc normatiu vigent. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 17 de 56
 
 <!-- pàgina 22 -->
 
@@ -795,9 +763,7 @@ Aquests intervals comprenen tota l’escala possible entre el nivell inicial o d
 
 - b) _Complement específic_ : està destinat a retribuir les condicions particulars d’algun lloc de treball atenent l’especial dificultat tècnica, el grau de dedicació, la responsabilitat, la incompatibilitat o les condicions en què es desenvolupa el treball (perillositat o penositat). Aquest complement ve determinat per la valoració de llocs de treball que acompanya la relació de llocs de treball i ha de figurar a la relació de llocs de treball en el moment de la creació del lloc de treball. Aquest complement és de caràcter funcional i la seva percepció dependrà exclusivament de l’exercici de l’activitat professional en funció 
 
-_Versió novembre de 2022_ 
 
-Pàgina 18 de 56
 
 <!-- pàgina 23 -->
 
@@ -827,9 +793,7 @@ Un cop l’any, abans que finalitzi la vigència de l’acord del Ple respecte a
 
 2. Les absències per motius de salut generaran l'obligació de lliurar un justificant mèdic de baixa emès pel facultatiu del Servei Públic de Salut a partir del tercer dia de l'absència, des d'aquella data si no ha estat possible preveure que la indisposició per motius de salut seria superior a 48 hores. La tercera i següents absències justificades per motius de salut que es produeixin en el període d'un mes seran objecte de recuperació horària en el mateix mes natural en què s'hagi produït l'absència o bé en el següent. Això no 
 
-_Versió novembre de 2022_ 
 
-Pàgina 19 de 56
 
 <!-- pàgina 24 -->
 
@@ -859,9 +823,7 @@ obstant, no són objecte de recuperació horària les absències derivades de ma
 
 2. Per tal de proveir les vacants que es vagin produint durant el procés selectiu, les ofertes d’ocupació pública que s’aprovin durant la vigència de l’acord podran preveure que les convocatòries de processos selectius incrementin en un 10% addicional les places, objecte de l’oferta, de conformitat amb les característiques i especificitats de les categories les places de les quals s’ofereixen. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 20 de 56
 
 <!-- pàgina 25 -->
 
@@ -911,9 +873,7 @@ Pàgina 20 de 56
 
 2. Les entitats definides a l’article 1 d’aquest Acord, abans d’aprovar els llocs de treball tipus, negociaran amb la representació legal dels empleats públics les seves característiques retributives, i els requisits i la forma de provisió del lloc, que s’elaboraran preferentment mitjançant processos de valoració de llocs de treball. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 21 de 56
 
 <!-- pàgina 26 -->
 
@@ -956,9 +916,7 @@ La plantilla serà la que resulti adequada, en cada moment, per al bon funcionam
 |Agrupacionsprofessionals|1 mes|
 
 
-_Versió novembre de 2022_ 
 
-Pàgina 22 de 56
 
 <!-- pàgina 27 -->
 
@@ -1000,9 +958,7 @@ Pàgina 22 de 56
 
 1. Les entitats definides a l’article 1 d’aquest Acord avaluaran les necessitats formatives dels seus empleats públics i elaboraran, d'acord amb aquestes necessitats, les seves accions formatives. A fi de contribuir al bon 
 
-_Versió novembre de 2022_ 
 
-Pàgina 23 de 56
 
 <!-- pàgina 28 -->
 
@@ -1034,9 +990,7 @@ funcionament de l'oferta formativa, l'avaluació i cobertura de necessitats es f
 
 3. Sens perjudici de la normativa aplicable, les modalitats de carrera poden consistir, entre d’altres, en l'aplicació aïllada o simultània d'alguna o algunes de les següents modalitats: 
 
-_Versió novembre de 2022_ 
 
-Pàgina 24 de 56
 
 <!-- pàgina 29 -->
 
@@ -1070,9 +1024,7 @@ Pàgina 24 de 56
 
 6. L'adscripció a les vacants existents dels empleats públics, que accedeixin pel sistema de promoció interna a una altra escala, s'efectuarà conforme a les preferències que aquells manifestin, segons l'ordre amb el qual figurin en la classificació definitiva del procés selectiu i sempre que reuneixin els requisits establerts per a la seva cobertura segons l’instrument d’ordenació de recursos humans de què disposin les entitats definides a l’article 1 d’aquest Acord. En tot cas, per a l'elecció de destinacions, tindran preferència sobre aquells aspirants que provinguin del torn lliure en la respectiva convocatòria. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 25 de 56
 
 <!-- pàgina 30 -->
 
@@ -1120,9 +1072,7 @@ Pàgina 25 de 56
 
    - e) La publicació o utilització indeguda de la documentació o informació a què tinguin o hagin tingut accés per raó del seu càrrec o funció. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 26 de 56
 
 <!-- pàgina 31 -->
 
@@ -1184,9 +1134,7 @@ Pàgina 26 de 56
 
    - l) L'atemptat greu contra la dignitat dels empleats públics o de l'Administració. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 27 de 56
 
 <!-- pàgina 32 -->
 
@@ -1246,9 +1194,7 @@ Pàgina 27 de 56
 
 3. L'abast de cada sanció s'establirà tenint en compte el grau d'intencionalitat, descuit o negligència que es reveli en la conducta, el dany a l'interès públic, la reiteració o reincidència, i també el grau de participació. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 28 de 56
 
 <!-- pàgina 33 -->
 
@@ -1290,9 +1236,7 @@ Pàgina 28 de 56
 
    - Si ocupa una plaça de grup A2: un mes 
 
-_Versió novembre de 2022_ 
 
-Pàgina 29 de 56
 
 <!-- pàgina 34 -->
 
@@ -1330,9 +1274,7 @@ Les entitats definides a l’article 1 d’aquest Acord estan obligades a respec
 
 4. El Pla d’igualtat podrà contenir les fases següents: diagnosi, disseny, programació, implantació, seguiment i avaluació. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 30 de 56
 
 <!-- pàgina 35 -->
 
@@ -1376,9 +1318,7 @@ Pàgina 30 de 56
 
 4. Els delegats sindicals, en el supòsit que no formin part dels òrgans de representació legal dels empleats públics, tindran les mateixes garanties que ells, a més dels següents drets: 
 
-_Versió novembre de 2022_ 
 
-Pàgina 31 de 56
 
 <!-- pàgina 36 -->
 
@@ -1410,9 +1350,7 @@ Les entitats definides a l’article 1 d’aquest Acord s’abstindran d’aprov
 
 Qualsevol empleat públic o sindicat que consideri lesionat llur dret de llibertat sindical, per una actuació de les entitats definides a l’article 1 d’aquest Acord, tindrà dret a demanar la tutela del dret davant la jurisdicció competent en els termes que reconeix la Llei orgànica 11/1985, de 2 d’agost, de llibertat sindical. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 32 de 56
 
 <!-- pàgina 37 -->
 
@@ -1452,9 +1390,7 @@ Els empleats públics al servei de les administracions locals tindran dret a la 
 
 1. A fi de possibilitar la participació dels empleats públics en la determinació de les seves condicions de treball, es constituirà una mesa de negociació en la qual estaran presents els representants de les entitats locals i 
 
-_Versió novembre de 2022_ 
 
-Pàgina 33 de 56
 
 <!-- pàgina 38 -->
 
@@ -1502,9 +1438,7 @@ les organitzacions sindicals més representatives, com també els sindicats que 
 
 Les entitats definides a l’article 1 d’aquest Acord es comprometen a visualitzar les condicions de treball i salut amb una perspectiva de gènere, relacionant les condicions de treball i salut. Per això caldrà contemplar, tant en l’avaluació de riscos com en els plans de prevenció, els riscos específics de gènere: doble presència, situacions de discriminació, risc reproductiu, etc. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 34 de 56
 
 <!-- pàgina 39 -->
 
@@ -1532,9 +1466,7 @@ Pàgina 34 de 56
 
 - Per tal de vetllar per l'atenció al risc reproductiu, si s’escau, haurà d'elaborar una relació de llocs de treball sense risc per a l'embaràs, amb prèvia consulta a la representació sindical. Les empleades hauran de conèixer aquesta relació. En el moment que una empleada posi en coneixement de les entitats 
 
-_Versió novembre de 2022_ 
 
-Pàgina 35 de 56
 
 <!-- pàgina 40 -->
 
@@ -1560,9 +1492,7 @@ definides a l’article 1 d’aquest Acord la seva situació d’embaràs quan o
 
 1. Els representants dels empleats designaran els/les delegats/des de prevenció que notificaran per escrit a les entitats definides a l’article 1 d’aquest Acord i a l’Oficina Pública de Registre d’Actes del Departament d’Empresa i Ocupació de la Generalitat de Catalunya (OPRA). 
 
-_Versió novembre de 2022_ 
 
-Pàgina 36 de 56
 
 <!-- pàgina 41 -->
 
@@ -1602,9 +1532,7 @@ Pàgina 36 de 56
 
    - d) Ser informats per les entitats definides a l’article 1 d’aquest Acord sobre els danys produïts en la salut del personal al seu servei quan aquest n’hagués tingut coneixement; els delegats es poden presentar, encara que sigui fora de la seva jornada laboral, al lloc dels fets a fi de conèixer-ne les circumstàncies. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 37 de 56
 
 <!-- pàgina 42 -->
 
@@ -1636,9 +1564,7 @@ Pàgina 37 de 56
 
 Aquesta modalitat de prestació de serveis serà aplicable a tots els empleats públics de l’art. 2 d’aquest Acord, sens perjudici de les particularitats que es puguin establir per determinats col·lectius per raó de la naturalesa de les funcions que desenvolupen. Quan sigui possible, aquests col·lectius podran prestar serveis en la modalitat de teletreball en la part de la jornada en què no duguin a terme funcions estrictament presencials . La detecció de les particularitats seran objecte de negociació particularitzada amb la representació dels treballadors. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 38 de 56
 
 <!-- pàgina 43 -->
 
@@ -1688,9 +1614,7 @@ Pàgina 38 de 56
 
    - <mark>g) Aquells que exerceixi funcions de direcció, coordinació o supervisió d’equips de treball que acompleixin la seva activitat de manera presencial, els equips directius de centres, zones i serveis educatius.</mark> 
 
-_Versió novembre de 2022_ 
 
-Pàgina 39 de 56
 
 <!-- pàgina 44 -->
 
@@ -1730,9 +1654,7 @@ Pàgina 39 de 56
 
    - d) Haurà de contribuir a millorar l'organització del treball i les funcions assignades al lloc de treball, l’execució d’un projecte, o l’activitat o tasca determinada, i del conjunt de l’organització. Per aquest motiu, en el moment en què s’autoritzi aquesta modalitat de prestació de serveis, s’identificaran els objectius que s’hauran d’assolir així com els mecanismes que avaluaran el seu assoliment efectiu mitjançant l’establiment d’un “Pla individual de teletreball” o instrument similar. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 40 de 56
 
 <!-- pàgina 45 -->
 
@@ -1762,9 +1684,7 @@ Pàgina 40 de 56
 
    - h) Deure de realitzar, amb anterioritat a l’inici del teletreball, la formació específica en matèria de ciberseguretat i protecció de dades, eines ofimàtiques de treball en remot o col·laboratives, prevenció de riscos laborals, seguiment per objectius, i altres de naturalesa semblant que pugui determinar l’ens local o ens instrumental. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 41 de 56
 
 <!-- pàgina 46 -->
 
@@ -1794,9 +1714,7 @@ En el cas que concorrin causes de funcionament deficient dels equips informàtic
 
 1. La utilització dels mitjans telemàtics i el control de la prestació laboral mitjançant dispositius automàtics garantirà adequadament el dret a la intimitat i a la protecció de dades, en els termes previstos en la 
 
-_Versió novembre de 2022_ 
 
-Pàgina 42 de 56
 
 <!-- pàgina 47 -->
 
@@ -1824,9 +1742,7 @@ normativa de protecció de dades personals, d'acord amb els principis d'idoneït
 
 4. S’entendran com accidents de treball els previstos per l’art. 156 del Reial decret legislatiu 8/2015, de 30 d’octubre, pel qual s’aprova el text refós de la Llei de la seguretat social. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 43 de 56
 
 <!-- pàgina 48 -->
 
@@ -1858,9 +1774,7 @@ Pàgina 43 de 56
 
 3. Les dates d’inici i fi del període de prestació de serveis en la modalitat de teletreball respectaran els límits temporals fixats en la resolució d’autorització i la distribució de la jornada setmanal de treball. Aquestes dates es fixaran de comú acord entre la personal teletreballadora i el responsable de qui depengui. Es tindran en compte les necessitats del servei, i les necessitats de la persona teletreballadora. L’aprovació correspondrà a l'òrgan competent en matèria de personal en el moment de la resolució 
 
-_Versió novembre de 2022_ 
 
-Pàgina 44 de 56
 
 <!-- pàgina 49 -->
 
@@ -1892,9 +1806,7 @@ La prestació de serveis en la modalitat de teletreball no comporta una especial
 
 3. Quan en relació amb un mateix servei s’hagi d’establir un ordre de prelació respecte de diverses sol·licituds de prestació de servei en la modalitat de teletreball, amb la prèvia acreditació documental corresponent, es prioritzaran les peticions atenent als criteris següents: 
 
-_Versió novembre de 2022_ 
 
-Pàgina 45 de 56
 
 <!-- pàgina 50 -->
 
@@ -1954,9 +1866,7 @@ Si cap dels sol·licitants reuneix les circumstàncies descrites en les lletres 
 
    - i) per renúncia de la persona autoritzada. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 46 de 56
 
 <!-- pàgina 51 -->
 
@@ -1988,9 +1898,7 @@ Als municipis rurals, entenent com a tals els municipis de Catalunya amb una pob
 
 2. Els membres d’aquesta comissió no generaran cap dret a la percepció de retribucions econòmiques o d'indemnitzacions per causa de la seva participació en aquestes. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 47 de 56
 
 <!-- pàgina 52 -->
 
@@ -2018,9 +1926,7 @@ Queden derogats la totalitat dels acords, convenis i pactes anteriors, com tamb�
 
 Aquest Acord comú de les condicions de treball es registrarà, dipositarà i publicarà de conformitat amb el que disposa la normativa vigent i desplegarà els efectes que determina l’article 38.8 de l’EBEP. 
 
-_Versió novembre de 2022_ 
 
-Pàgina 48 de 56
 
 <!-- pàgina 53 -->
 
@@ -2034,9 +1940,7 @@ Consanguinis<br>Col·laterals consanguinis<br>Col·laterals afins  Afins<br>Besa
 <!-- Start of picture text -->
 1r grau<br>2n grau<br>3r grau<br>4t grau<br><!-- End of picture text -->
 
-_Versió novembre de 2022_ 
 
-Pàgina 49 de 56
 
 <!-- pàgina 54 -->
 
@@ -2078,9 +1982,7 @@ _L’Ajuntament de Setcases analitzarà les peticions de jubilació parcial i an
 
    - _7) La compensació econòmica en els casos 1, 2, 3 i 4 seran respectivament de 12,10€/h, 16,10€/h, 20€/h i 27€/h._ 
 
-_Versió novembre de 2022_ 
 
-Pàgina 50 de 56
 
 <!-- pàgina 55 -->
 
@@ -2125,9 +2027,7 @@ _3.4.-_ Aprovar l’esborrany  del detall d’hores del brigada municipal que ha
 |1 dissabte de febrer el carnestoltes|A concretar|
 
 
-_Versió novembre de 2022_ 
 
-Pàgina 51 de 56
 
 <!-- pàgina 56 -->
 
@@ -2151,7 +2051,5 @@ Fixar l’horari de la brigada de dilluns a divendres i que és el següent:
 
 - Els divendres de 8:00 h a 13:30 h 
 
-_Versió novembre de 2022_ 
 
-Pàgina 52 de 56
 

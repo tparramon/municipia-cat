@@ -73,7 +73,6 @@ Respecte a les urbanitzacions que es troben dins de dos o més termes municipals
 
 - Llei 5/2017, del 28 de març, de mesures fiscals, administratives, financeres i del sector públic. 
 
-Plànol de delimitació del municipi de Sora
 
 <!-- pàgina 4 -->
 
@@ -99,7 +98,6 @@ El treball realitzat i que es descriu a continuació s’ha basat en aquest marc
 
    - Per identificar les edificacions i instal∙lacions s’ha utilitzat l’inventari d’edificis de la Direcció General del Cadastre. S’ha tingut en compte únicament les edificacions que com a ús principal hi consta algun dels següents valors: Residencial, Agrícola, Industrial, Comerç, Serveis Públics i Oficines. Aquests valors corresponen a la codificació definida a l’especificació tècnica del conjunt de dades “Edificis” que acompanya la Directiva INSPIRE 
 
-Plànol de delimitació del municipi de Sora
 
 <!-- pàgina 5 -->
 
@@ -127,7 +125,6 @@ El procediment d'elaboració del plànol ha seguit els següents passos:
 
 - **Identificació de les franges planificades** Primer de tot s’han incorporat les delimitacions i franges perimetrals dels projectes redactats pel PPU (Pla de Prevenció d’Incendis Forestals en Urbanitzacions i nuclis de 
 
-Plànol de delimitació del municipi de Sora
 
 <!-- pàgina 6 -->
 
@@ -163,7 +160,6 @@ El nom de les zones urbanes s’obté de la base de polígons i/o urbanitzacions
 
 El nom de les edificacions aïllades s’obté a partir del creuament amb la base de dades geogràfica d’adreces municipals. En el cas de no disposar‐ne, es creua amb la base de 
 
-Plànol de delimitació del municipi de Sora
 
 <!-- pàgina 7 -->
 
@@ -199,7 +195,6 @@ La relació numerada de les urbanitzacions, nuclis de població, edificacions i 
 
    - _Nucli de població:_ Agregat d’edificacions destinades a habitatges de caire històric i primigeni, o nuclis urbanitzats de poblacions 
 
-Plànol de delimitació del municipi de Sora
 
 <!-- pàgina 8 -->
 
@@ -227,7 +222,6 @@ En resposta al que estableix l’esmentat article 4.3 del Decret 123/2005, aques
 
 ##### **1.** **<u>Aprovació del plànol de delimitació</u>** 
 
-Plànol de delimitació del municipi de Sora
 
 <!-- pàgina 9 -->
 
@@ -267,7 +261,6 @@ Si l’expedient no prospera es recorrerà a l’execució forçosa d’aquestes
 
 - Sol∙licitar, si s’escau, ajut tècnic i econòmic a les diferents administracions per tal de poder fer efectives les opcions anteriors. 
 
-Plànol de delimitació del municipi de Sora
 
 <!-- pàgina 10 -->
 
@@ -287,5 +280,4 @@ Les mesures de prevenció d’incendis c i d establertes en l’art. 3 de la Lle
 
 L’Ajuntament es compromet a informar als propietaris de les finques de les urbanitzacions, les edificacions i les instal∙lacions de les obligacions que aquesta Llei els atribueix i a requerir que procedeixin a la seva execució. 
 
-Plànol de delimitació del municipi de Sora
 

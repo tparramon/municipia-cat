@@ -61,7 +61,6 @@ referenciada.
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 tasques a realitzar en la xarxa de camins municipals i per a la gestió del
 servei de viabilitat hivernal de les carreteres de titularitat municipal i dels
@@ -122,7 +121,6 @@ referenciada.
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 PRIMER.- APROVACIÓ, SI S'ESCAU, DE L'ESBORRANY DE L'ACTA DE LA
 SESSIÓ ANTERIOR.
@@ -189,7 +187,6 @@ referenciada.
 
 Es
 
-Ajuntament de Baix Pallars
 
 124/2016 j 14/12/16 /( Alta al Padró Municipal d'Habitants.
 
@@ -250,7 +247,6 @@ referenciada.
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 De l'altra part, el Sr. Josep M. Semino Laguia, alcalde de l'Ajuntament de Baix
 Pallars, d'ara endavant l'Ajuntament, que actua en el nom i representació
@@ -304,7 +300,6 @@ referenciada.
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 Aquest conveni té per objecte establir la col-laboració i encàrrec de gestions entre
 l'Ajuntament i el Consell Comarcal del Pallars Sobirà, en relació a les tasques de
@@ -361,7 +356,6 @@ referenciada.
 
 SS
 
-Ajuntament de Baix Pallars
 
 La petició feta per l'Ajuntament inclourà l'autorització al Consell Comarcal per dur
 a terme les obres, que no comportarà la imposició de cap tribut municipal.
@@ -418,7 +412,6 @@ referenciada.
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 En cas de discrepància en l'aplicació o la interpretació d'aquest conveni, es pacta
 que les parts intentaran resoldre les seves diferències de mutu acord abans de
@@ -475,7 +468,6 @@ referenciada.
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 Llei 26/2010, del 3 d'agost, de règim jurídic i de procediment de les
 administracions públiques de Catalunya, i en el Portal de transparència, d'acord
@@ -530,7 +522,6 @@ referenciada.
 
 <!-- pàgina 10 -->
 
-Ajuntament de Baix Pallars
 
 En data 9 de desembre de 2016, es va formalitzar, entre el CCDL i l'entitat
 mercantil adjudicatària ENDESA ENERGIA, SAU, el corresponent contracte de
@@ -587,7 +578,6 @@ referenciada.
 
 <!-- pàgina 11 -->
 
-Ajuntament de Baix Pallars
 
 Preus terme d'energia:
 
@@ -636,7 +626,6 @@ referenciada.
 
 <!-- pàgina 12 -->
 
-Ajuntament de Baix Pallars
 
 Els preus del contracte seran actualitzats, d'acord amb el què preveu la clàusula 23 del
 Plec de clàusules administratives particulars del procediment derivat (Exp.2015.05 D1).
@@ -691,7 +680,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 <!-- pàgina 13 -->
 
-Ajuntament de Baix Pallars
 
 2014.03) que resten integrats en l'expedient d'aquest contracte derivat com a
 documents contractuals.
@@ -748,7 +736,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 14 -->
 
-Ajuntament de Baix Pallars
 
 Primer.- Plec de clàusules administratives particulars del procediment derivat de l'Acord
 marc del subministrament de gas natural amb destinació a les entitats locals de
@@ -805,7 +792,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 15 -->
 
-Ajuntament de Baix Pallars
 
 Tercçer.- Notificar aquest acord a Endesa Energia SAU, com a empresa adjudicatària del
 contracte derivat de l'Acord marc de subministrament de gas natural (Avinguda
@@ -866,7 +852,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 Es
 
-Ajuntament de Baix Pallars
 
 Atès que el pressupost conté la documentació i els annexos previstos al Reial Decret
 Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text refós de la Llei reguladora de
@@ -922,7 +907,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 17 -->
 
-Ajuntament de Baix Pallars
 
 A.1. OPERACIONS CORRENTS
 
@@ -976,7 +960,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 18 -->
 
-Ajuntament de Baix Pallars
 
 Cinquè.- Aprovar la massa salarial del personal laboral de l'ajuntament per l'anualitat
 2017 en terme d'homogeneitat amb la meritada en 2016 per aquest personal, que tant
@@ -1036,7 +1019,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ss
 
-Ajuntament de Baix Pallars
 
 Carlos Labrada Ruiz, arquitecte col-legiat num 33345/1 del Col:legi d'arquitectes de
 Catalunya, en exercici legal de la professió i a petició del Consistori Municipal.
@@ -1102,7 +1084,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelaclón y oposición,
 
 HS
 
-Ajuntament de Baix Pallars
 
 Prové de l'al-legació 1.1 de l'escrit registre n"438 com a novetat inclou la indicació de que no
 han localitzat l'autorització d'un contenidor de cadàvers al costat de la carretera i la
@@ -1164,7 +1145,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 21 -->
 
-Ajuntament de Baix Pallars
 
 L'article 100 és genèric sobre els deures dels propietaris en SNU i parla d'acomplir les
 condicions que determini un pla especial o l'acord d'aprovació del projecte.
@@ -1226,7 +1206,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 22 -->
 
-Ajuntament de Baix Pallars
 
 En quant a l'Informe de Paisatge es remet a la resposta indicada al punt D. Per als punts
 normatius s'indica que a la revisió de projecte s'ha tingut en compte sempre tota la normativa
@@ -1287,7 +1266,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 23 -->
 
-Ajuntament de Baix Pallars
 
 INFORME:
 
@@ -1349,7 +1327,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 24 -->
 
-Ajuntament de Baix Pallars
 
 Quart.- En relació al punt C) referent a les autoritzacions ambientals, llicències
 ambientals o llicències en règim de comunicació d'activitats autoritzades a la parcel-la MB
@@ -1410,7 +1387,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 25 -->
 
-Ajuntament de Baix Pallars
 
 El Ple de la Corporació, per unanimitat dels membres presents, cinc dels set membres
 que integren la Corporació, acorda:
@@ -1468,7 +1444,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y aposición,
 
 ss
 
-Ajuntament de Baix Pallars
 
 I de l'altra, l'IlIm. senyor Josep Ma. Semino Laguia, alcalde-president de l'Ajuntament de
 Baix Pallars, en virtut de l'Acord Segon del Ple de l'ajuntament de Baix Pallars de data
@@ -1529,7 +1504,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 27 -->
 
-Ajuntament de Baix Pallars
 
 - Contribuir a la estabilitat de la població rural del terme municipal. Manteniment de
 professions especialitzades relacionades amb la gestió del bosc i creació de llocs nous
@@ -1588,7 +1562,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposiclón,
 
 <!-- pàgina 28 -->
 
-Ajuntament de Baix Pallars
 
 Quarta. Activitats en la gestió de les masses forestals
 Les actuacions a realitzar pel personal tècnic del DARP són les seguents:
@@ -1658,7 +1631,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 29 -->
 
-Ajuntament de Baix Pallars
 
 costos de extracció i transport si existeixen) al fons comú per a la realització de tasques de
 gestió i divulgació de les actuacions — forestals. A tal efecte s'ingressarà l'import
@@ -1722,7 +1694,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 30 -->
 
-Ajuntament de Baix Pallars
 
 Aquest conveni entra en vigor l'endemà de la seva signatura i per un període de tres anys
 prorrogable per acord d'ambdues parts. No obstant això, es resoldrà anticipadament quan
@@ -1784,7 +1755,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelaclón y oposición,
 
 <!-- pàgina 31 -->
 
-Ajuntament de Baix Pallars
 
 Primer.- Aprovar el Conveni de gestió entre el Departament d'Agricultura, Ramaderia,
 Pesca i Alimentació i l'Ajuntament de Baix Pallars per tal de realitzar la gestió forestal a
@@ -1849,7 +1819,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 32 -->
 
-Ajuntament de Baix Pallars
 
 Atès l'informe de secretaria — intervenció, de data 26 de gener de 2017, sobre la
 legislació aplicable i el procediment a seguir.

@@ -84,7 +84,6 @@ Amb aquesta finalitat, s’establiran fitxes censals amb documentació sobre l�
 
 b) Comunicar la baixa per mort o desaparició dels animals a l’esmenat cens caní municipal en el termini màxim de 15 dies a partir dels fets. c) Comunicar els canvis de domicili del propietari o responsable del gos, i també les variacions per que da a la possessió de l’animal, en el termini màxim de 15 dies. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 3 -->
 
@@ -116,7 +115,6 @@ e) Identificar els animals amb qualsevol dels sistemes que especifica la Llei 22
 
 **2.** Els titulars o les persones que passegin gossos hauran d'evitar que aquests animals facin llurs deposicions a la via pública o en algun espai d'ús comú general; i en el supòsit que es produeixi la deposició hauran de retirar immediatament els excrements o la brutícia produïda i netejar el lloc afectat. Si s'infringeix aquesta norma, l'autoritat municipal podrà requerir el propietari o la persona que condueix l‘animal perquè procedeixi a retirar les dejeccions. Si no s'atenen els requeriments, podrà imposar-los la sanció pertinent. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 4 -->
 
@@ -160,7 +158,6 @@ _h. No portar l'animal amb morrió quan l'ús d'aquest estri sigui obligat per d
 
 - **_3_** _. Infraccions de caràcter molt greu ( fins a 3.000 € )_ 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 5 -->
 
@@ -200,7 +197,6 @@ _Per la imposició de multes superiors a la màxima permesa en aquesta Ordenanç
 
 # **DISPOSICIÓ ADDICIONAL** 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 6 -->
 
@@ -214,5 +210,4 @@ Aquesta modificació de l’ordenança fiscal ha estat aprovada pel Ple de la Co
 
 BOP de Tarragona Núm.292 Divendres,19 -12-2008 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 

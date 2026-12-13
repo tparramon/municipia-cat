@@ -52,7 +52,6 @@ JGL050220
 
 <!-- pàgina 2 -->
 
-JGL050220 
 
 # **<mark>2.- ASSUMPTES DE TRÀMIT.</mark>** 
 
@@ -78,7 +77,6 @@ JGL050220
 
 <!-- pàgina 3 -->
 
-JGL050220 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _1532-22400 “Renting vehicles brigada municipal”_ del pressupost prorrogat del 2019 _,_ una despesa de **1.410,04 euros,** a BANCO DE SANTANDER, per l'adquisició del vehicle Bobcat. (Exp. 2104/19) 
 
@@ -98,7 +96,6 @@ JGL050220
 
 <!-- pàgina 4 -->
 
-JGL050220 
 
 **<mark>- Exp. 2511/19.-</mark>** <mark>Autoritzar a XXXX, per realitzar a la finca sita al Cr. Marqués de Monistrol, X, treballs consistents en la rehabilitació de façana posterior.</mark> 
 
@@ -128,7 +125,6 @@ JGL050220
 
 <!-- pàgina 5 -->
 
-JGL050220 
 
 # **<mark>5.- COMUNICACIÓ ACTIVITAT APARCAMENT PRIVAT.</mark>** 
 
@@ -157,7 +153,6 @@ Atès que des de les diferents àrees s’han formulat propostes de sol·licitud
 
 <!-- pàgina 6 -->
 
-JGL050220 
 
 1.- Aprovar les sol·licituds dels recursos del Catàleg de Serveis 2020 de la Diputació de Barcelona (econòmics i tècnics i materials) amb la corresponent documentació, en la forma que consta a l’expedient. 
 
@@ -187,7 +182,6 @@ JGL050220
 
 <!-- pàgina 7 -->
 
-JGL050220 
 
 **<mark>10.PRÒRROGA CONTRACTE GESTIÓ DEL BAR DEL PAVELLÓ, PISCINA D’ESTIU I SERVEI DE CONSERGERIA.</mark>** 
 

@@ -56,7 +56,6 @@ La Garrotxa
 
 <!-- pàgina 2 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -94,7 +93,6 @@ del procediment de
 
 <!-- pàgina 3 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -118,7 +116,6 @@ Marc Puig Bosch
 
 <!-- pàgina 4 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -160,7 +157,6 @@ Marc Puig Bosch
 
 <!-- pàgina 5 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -202,7 +198,6 @@ ARCLAP, SC: 76 punts
 
 <!-- pàgina 6 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -232,7 +227,6 @@ Marc Puig Bosch
 
 <!-- pàgina 7 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -272,7 +266,6 @@ Vist el qual,
 
 <!-- pàgina 8 -->
 
-DOCUMENT ANONIMITZAT 
 
 **Ajuntament de les Planes d’Hostoles** Vall d’Hostoles La Garrotxa 
 
@@ -320,7 +313,6 @@ Les Planes d’Hostoles, en data de la signatura electrònica.
 
 <!-- pàgina 9 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 
@@ -358,7 +350,6 @@ La Garrotxa
 
 <!-- pàgina 10 -->
 
-DOCUMENT ANONIMITZAT 
 
 # **Ajuntament de** 
 

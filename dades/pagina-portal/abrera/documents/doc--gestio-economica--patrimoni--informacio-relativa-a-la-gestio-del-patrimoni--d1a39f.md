@@ -70,7 +70,6 @@ Data obtenció 03/07/2025 15:55 Pàg. 1
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 03/07/2025 15:55 Pàg. 3 
 
 ## **RELACIÓ DE BÉNS I MILLORES** 
 
@@ -122,7 +121,6 @@ Data obtenció 03/07/2025 15:55 Pàg. 3
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 03/07/2025 15:55 Pàg. 5 
 
 ## **RELACIÓ DE BÉNS I MILLORES** 
 
@@ -153,7 +151,6 @@ Data obtenció 03/07/2025 15:55 Pàg. 5
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 03/07/2025 15:55 Pàg. 6 
 
 ## **RELACIÓ DE BÉNS I MILLORES** 
 
@@ -180,7 +177,6 @@ Data obtenció 03/07/2025 15:55 Pàg. 6
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 03/07/2025 15:55 Pàg. 7 
 
 ## **RELACIÓ DE BÉNS I MILLORES** 
 
@@ -206,7 +202,6 @@ Data obtenció 03/07/2025 15:55 Pàg. 7
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 03/07/2025 15:55 Pàg. 8 
 
 ## **RELACIÓ DE BÉNS I MILLORES** 
 
@@ -239,7 +234,6 @@ Data obtenció 03/07/2025 15:55 Pàg. 8
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 03/07/2025 15:55 Pàg. 9 
 
 ## **RELACIÓ DE BÉNS I MILLORES** 
 
@@ -288,7 +282,6 @@ Data obtenció 03/07/2025 15:55 Pàg. 9
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 03/07/2025 15:55 Pàg. 11 
 
 ## **RELACIÓ DE BÉNS I MILLORES** 
 
@@ -319,7 +312,6 @@ Data obtenció 03/07/2025 15:55 Pàg. 11
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 03/07/2025 15:55 Pàg. 12 
 
 ## **RELACIÓ DE BÉNS I MILLORES** 
 
@@ -350,7 +342,6 @@ Data obtenció 03/07/2025 15:55 Pàg. 12
 
 **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 03/07/2025 15:55 Pàg. 13 
 
 ## **RELACIÓ DE BÉNS I MILLORES** 
 
@@ -381,7 +372,6 @@ Data obtenció 03/07/2025 15:55 Pàg. 13
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 03/07/2025 15:55 Pàg. 14 
 
 ## **RELACIÓ DE BÉNS I MILLORES** 
 
@@ -407,7 +397,6 @@ Data obtenció 03/07/2025 15:55 Pàg. 14
 
 # **<mark>0010-Ajuntament d´Abrera</mark>** 
 
-Data obtenció 03/07/2025 15:55 Pàg. 15 
 
 ## **RELACIÓ DE BÉNS I MILLORES** 
 

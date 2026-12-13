@@ -80,9 +80,7 @@ Amb l’objectiu de garantir un ús adequat, la conservació correcta del refugi
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 <mark>espai destinat a l’estada i pernocta regulades per aquesta corporació en aquesta Ordenança.</mark> 
 
@@ -120,9 +118,7 @@ El primer dia d’utilització, el sol·licitant haurà de recollir les claus d�
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 ## **Article 6. Normes** 
 
@@ -168,9 +164,7 @@ q) Durant el/s dia/es d’ús, portar l’autorització per part de l’Ajuntame
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 <u>D’altra banda, queda expressament prohibit que la persona usuària pugui:</u> 
 
@@ -208,9 +202,7 @@ En cas de trobar el refugi en mal estat de neteja o amb desperfectes d’alguna 
 
 # A J U N T A M E N T 
 
-d’ **URÚS** 
 
-(GIRONA) 
 
 ## **Article 9. Règim sancionador** 
 

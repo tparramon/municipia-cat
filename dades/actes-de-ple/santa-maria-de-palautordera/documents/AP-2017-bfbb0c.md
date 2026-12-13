@@ -29,7 +29,6 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari), 30
 
 DOCUMENT ACTA_PLE ALTRES DADES Codi per a la validació: 5a479e5d-cc6f-48d6-8acb-2d308607211f Data d'impressió: 01/12/2017 10:03:47 Pàgina 2 de 10 
 
-ESTAT SIGNAT 
 
 IDENTIFICADORS 9998-000001-2017 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari), 30/11/2017 18:26 2.- CPISR-1 Jordi Xena i  Ibañez (Alcalde), 01/12/2017 09:14
 
@@ -37,7 +36,6 @@ IDENTIFICADORS 9998-000001-2017 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas
 
 DOCUMENT ACTA_PLE ALTRES DADES Codi per a la validació: 5a479e5d-cc6f-48d6-8acb-2d308607211f Data d'impressió: 01/12/2017 10:03:47 Pàgina 3 de 10 
 
-ESTAT SIGNAT 
 
 IDENTIFICADORS 9998-000001-2017 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari), 30/11/2017 18:26 2.- CPISR-1 Jordi Xena i  Ibañez (Alcalde), 01/12/2017 09:14
 
@@ -45,9 +43,7 @@ IDENTIFICADORS 9998-000001-2017 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas
 
 DOCUMENT ACTA_PLE ALTRES DADES Codi per a la validació: 5a479e5d-cc6f-48d6-8acb-2d308607211f Data d'impressió: 01/12/2017 10:03:47 Pàgina 4 de 10 
 
-IDENTIFICADORS 9998-000001-2017 
 
-ESTAT SIGNAT 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari), 30/11/2017 18:26 2.- CPISR-1 Jordi Xena i  Ibañez (Alcalde), 01/12/2017 09:14
 
@@ -55,9 +51,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari), 30
 
 DOCUMENT ACTA_PLE ALTRES DADES Codi per a la validació: 5a479e5d-cc6f-48d6-8acb-2d308607211f Data d'impressió: 01/12/2017 10:03:47 Pàgina 5 de 10 
 
-IDENTIFICADORS 9998-000001-2017 
 
-ESTAT SIGNAT 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari), 30/11/2017 18:26 2.- CPISR-1 Jordi Xena i  Ibañez (Alcalde), 01/12/2017 09:14
 
@@ -65,9 +59,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari), 30
 
 DOCUMENT ACTA_PLE ALTRES DADES Codi per a la validació: 5a479e5d-cc6f-48d6-8acb-2d308607211f Data d'impressió: 01/12/2017 10:03:47 Pàgina 6 de 10 
 
-IDENTIFICADORS 9998-000001-2017 
 
-ESTAT SIGNAT 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari), 30/11/2017 18:26 2.- CPISR-1 Jordi Xena i  Ibañez (Alcalde), 01/12/2017 09:14
 
@@ -75,9 +67,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari), 30
 
 DOCUMENT ACTA_PLE ALTRES DADES Codi per a la validació: 5a479e5d-cc6f-48d6-8acb-2d308607211f Data d'impressió: 01/12/2017 10:03:47 Pàgina 7 de 10 
 
-IDENTIFICADORS 9998-000001-2017 
 
-ESTAT SIGNAT 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari), 30/11/2017 18:26 2.- CPISR-1 Jordi Xena i  Ibañez (Alcalde), 01/12/2017 09:14
 
@@ -85,9 +75,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari), 30
 
 DOCUMENT ACTA_PLE ALTRES DADES Codi per a la validació: 5a479e5d-cc6f-48d6-8acb-2d308607211f Data d'impressió: 01/12/2017 10:03:47 Pàgina 8 de 10 
 
-IDENTIFICADORS 9998-000001-2017 
 
-ESTAT SIGNAT 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari), 30/11/2017 18:26 2.- CPISR-1 Jordi Xena i  Ibañez (Alcalde), 01/12/2017 09:14
 
@@ -95,9 +83,7 @@ SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari), 30
 
 DOCUMENT ACTA_PLE ALTRES DADES Codi per a la validació: 5a479e5d-cc6f-48d6-8acb-2d308607211f Data d'impressió: 01/12/2017 10:03:47 Pàgina 9 de 10 
 
-IDENTIFICADORS 9998-000001-2017 
 
-ESTAT SIGNAT 
 
 SIGNATURES 
 
@@ -107,8 +93,6 @@ SIGNATURES
 
 DOCUMENT ACTA_PLE ALTRES DADES Codi per a la validació: 5a479e5d-cc6f-48d6-8acb-2d308607211f Data d'impressió: 01/12/2017 10:03:47 Pàgina 10 de 10 
 
-IDENTIFICADORS 9998-000001-2017 
 
-ESTAT SIGNAT 
 
 SIGNATURES 1.- TCAT P Jordi Villacrosa Fàbregas - DNI 77530717V (Secretari), 30/11/2017 18:26 2.- CPISR-1 Jordi Xena i  Ibañez (Alcalde), 01/12/2017 09:14

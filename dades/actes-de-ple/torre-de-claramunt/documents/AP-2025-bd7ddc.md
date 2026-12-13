@@ -65,7 +65,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -124,7 +123,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -191,7 +189,6 @@ Página 3 de 72
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -248,11 +245,9 @@ Página 4 de 72
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -304,11 +299,9 @@ Página 5 de 72
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/5** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -371,11 +364,9 @@ Página 6 de 72
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -431,11 +422,9 @@ Página 7 de 72
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/5** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -496,7 +485,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -541,11 +529,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -592,11 +578,9 @@ Página 10 de 72
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -700,11 +684,9 @@ Telèfon 93 801 03 29 Fax 93 801 08 17  a/e <u>torre@diba.cat</u> Página 12 de 
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/5** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -747,11 +729,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -851,11 +831,9 @@ Página 15 de 72
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -894,11 +872,9 @@ Telèfon 93 801 03 29 Fax 93 801 08 17  a/e <u>torre@diba.cat</u> Página 16 de 
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/5** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -955,11 +931,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/5** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -1012,11 +986,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -1040,11 +1012,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 20 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -1082,11 +1052,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 21 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -1133,11 +1101,9 @@ Telèfon 93 801 03 29 Fax 93 801 08 17  a/e <u>torre@diba.cat</u> Página 21 de 
 
 <!-- pàgina 22 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -1190,7 +1156,6 @@ Telèfon 93 801 03 29 Fax 93 801 08 17  a/e <u>torre@diba.cat</u> Página 22 de 
 
 <!-- pàgina 23 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -1235,11 +1200,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 24 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/5** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -1282,11 +1245,9 @@ Página 24 de 72
 
 <!-- pàgina 25 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -1321,11 +1282,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 26 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -1368,11 +1327,9 @@ Página 26 de 72
 
 <!-- pàgina 27 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -1419,7 +1376,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 28 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -1468,11 +1424,9 @@ Página 28 de 72
 
 <!-- pàgina 29 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -1509,11 +1463,9 @@ Telèfon 93 801 03 29 Fax 93 801 08 17  a/e <u>torre@diba.cat</u> Página 29 de 
 
 <!-- pàgina 30 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -1552,11 +1504,9 @@ Telèfon 93 801 03 29 Fax 93 801 08 17  a/e <u>torre@diba.cat</u> Página 30 de 
 
 <!-- pàgina 31 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -1593,11 +1543,9 @@ Telèfon 93 801 03 29 Fax 93 801 08 17  a/e <u>torre@diba.cat</u> Página 31 de 
 
 <!-- pàgina 32 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -1634,7 +1582,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 33 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -1675,11 +1622,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 34 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -1736,11 +1681,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 35 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -1856,11 +1799,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 37 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -1909,7 +1850,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 38 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -1970,7 +1910,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 39 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -2035,11 +1974,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 40 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -2108,7 +2045,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 **SIGNAT** 19/03/2025 08:52 
 
-IDENTIFICADORS 
 
 # Núm.: **2025/5** 
 
@@ -2171,7 +2107,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 42 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -2239,7 +2174,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 43 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -2294,7 +2228,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 44 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -2351,7 +2284,6 @@ Página 44 de 72
 
 <!-- pàgina 45 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -2452,7 +2384,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 47 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -2497,11 +2428,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 48 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 **SIGNAT** 19/03/2025 08:52 
 
@@ -2546,11 +2475,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 49 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/5** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -2586,11 +2513,9 @@ Ambdues parts es reconeixen, en la representació en què actuen, la capacitat l
 
 <!-- pàgina 50 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/5** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -2645,11 +2570,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 51 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -2808,11 +2731,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 54 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 **SIGNAT** 19/03/2025 08:52 
 
@@ -2857,7 +2778,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 55 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -2904,7 +2824,6 @@ Página 55 de 72
 
 <!-- pàgina 56 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -2949,11 +2868,9 @@ Telèfon 93 801 03 29 Fax 93 801 08 17  a/e <u>torre@diba.cat</u> Página 56 de 
 
 <!-- pàgina 57 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -2986,11 +2903,9 @@ Página 57 de 72
 
 <!-- pàgina 58 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -3031,11 +2946,9 @@ Telèfon 93 801 03 29 Fax 93 801 08 17  a/e <u>torre@diba.cat</u> Página 58 de 
 
 <!-- pàgina 59 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -3135,11 +3048,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 61 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/5** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -3182,11 +3093,9 @@ Página 61 de 72
 
 <!-- pàgina 62 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -3227,11 +3136,9 @@ Telèfon 93 801 03 29 Fax 93 801 08 17  a/e <u>torre@diba.cat</u> Página 62 de 
 
 <!-- pàgina 63 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -3270,11 +3177,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 64 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -3315,7 +3220,6 @@ Página 64 de 72
 
 <!-- pàgina 65 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -3358,11 +3262,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 66 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -3399,7 +3301,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 67 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -3438,7 +3339,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 68 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
@@ -3481,11 +3381,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 69 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -3524,11 +3422,9 @@ Telèfon 93 801 03 29 Fax 93 801 08 17  a/e <u>torre@diba.cat</u> Página 69 de 
 
 <!-- pàgina 70 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 
@@ -3563,7 +3459,6 @@ Telèfon 93 801 03 29 Fax 93 801 08 17  a/e <u>torre@diba.cat</u> Página 70 de 
 
 <!-- pàgina 71 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -3604,11 +3499,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 72 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2025/5_ACTA PLE ORDINARI SESSIO 19 LEGISLATURA XII 15.01.2025_03032025** 
 
-Núm.: **2025/5** 
 
 ESTAT 
 

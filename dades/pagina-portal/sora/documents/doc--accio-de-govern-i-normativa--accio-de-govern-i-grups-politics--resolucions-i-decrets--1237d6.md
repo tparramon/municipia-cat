@@ -72,11 +72,9 @@ Sora, a la data i hora que queden enregistrades a la diligència de signatura el
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS Núm.: **2025/28** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/28_Decret aprovació nòmina mes de febrer de 2025_24022025** 
 
 SIGNATURES 
 
@@ -88,9 +86,7 @@ ALTRES DADES
 
 Codi per a validació: **4UFO1-H4FLH-6RYR5 Pàgina 2 de 6** 
 
-1.- Isern Casaramona, Josep Maria, Alcalde/essa, de Ajuntament de Sora. Conformitat 24/02/2025 10:14 
 
-2.- Bonell Lopez, Arnau, Secretari/a-Interventor/a, de Ajuntament de Sora. Signat 24/02/2025 10:20 
 
 
 ## **Ajuntament de Sora** 
@@ -100,11 +96,9 @@ Codi per a validació: **4UFO1-H4FLH-6RYR5 Pàgina 2 de 6**
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS Núm.: **2025/28** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/28_Decret aprovació nòmina mes de febrer de 2025_24022025** 
 
 SIGNATURES 
 
@@ -116,9 +110,7 @@ ALTRES DADES
 
 Codi per a validació: **4UFO1-H4FLH-6RYR5 Pàgina 3 de 6** 
 
-1.- Isern Casaramona, Josep Maria, Alcalde/essa, de Ajuntament de Sora. Conformitat 24/02/2025 10:14 
 
-2.- Bonell Lopez, Arnau, Secretari/a-Interventor/a, de Ajuntament de Sora. Signat 24/02/2025 10:20 
 
 
 ## **Ajuntament de Sora** 
@@ -128,11 +120,9 @@ Codi per a validació: **4UFO1-H4FLH-6RYR5 Pàgina 3 de 6**
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS Núm.: **2025/28** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/28_Decret aprovació nòmina mes de febrer de 2025_24022025** 
 
 SIGNATURES 
 
@@ -144,9 +134,7 @@ ALTRES DADES
 
 Codi per a validació: **4UFO1-H4FLH-6RYR5 Pàgina 4 de 6** 
 
-1.- Isern Casaramona, Josep Maria, Alcalde/essa, de Ajuntament de Sora. Conformitat 24/02/2025 10:14 
 
-2.- Bonell Lopez, Arnau, Secretari/a-Interventor/a, de Ajuntament de Sora. Signat 24/02/2025 10:20 
 
 
 ## **Ajuntament de Sora** 
@@ -156,11 +144,9 @@ Codi per a validació: **4UFO1-H4FLH-6RYR5 Pàgina 4 de 6**
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS Núm.: **2025/28** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/28_Decret aprovació nòmina mes de febrer de 2025_24022025** 
 
 SIGNATURES 
 
@@ -172,9 +158,7 @@ ALTRES DADES
 
 Codi per a validació: **4UFO1-H4FLH-6RYR5 Pàgina 5 de 6** 
 
-1.- Isern Casaramona, Josep Maria, Alcalde/essa, de Ajuntament de Sora. Conformitat 24/02/2025 10:14 
 
-2.- Bonell Lopez, Arnau, Secretari/a-Interventor/a, de Ajuntament de Sora. Signat 24/02/2025 10:20 
 
 
 ## **Ajuntament de Sora** 
@@ -184,11 +168,9 @@ Codi per a validació: **4UFO1-H4FLH-6RYR5 Pàgina 5 de 6**
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS Núm.: **2025/28** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/28_Decret aprovació nòmina mes de febrer de 2025_24022025** 
 
 SIGNATURES 
 
@@ -200,9 +182,7 @@ ALTRES DADES
 
 Codi per a validació: **4UFO1-H4FLH-6RYR5 Pàgina 6 de 6** 
 
-1.- Isern Casaramona, Josep Maria, Alcalde/essa, de Ajuntament de Sora. Conformitat 24/02/2025 10:14 
 
-2.- Bonell Lopez, Arnau, Secretari/a-Interventor/a, de Ajuntament de Sora. Signat 24/02/2025 10:20 
 
 
 ## **Ajuntament de Sora** 

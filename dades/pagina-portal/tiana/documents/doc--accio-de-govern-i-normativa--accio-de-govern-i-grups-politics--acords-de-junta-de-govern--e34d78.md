@@ -42,7 +42,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL130324 
 
 **<mark>BIBLIOTECA CAN BARATAU.</mark>** 
 
@@ -84,7 +83,6 @@ JGL130324
 
 <!-- pàgina 3 -->
 
-JGL130324 
 
 ## **<mark>2.- EXPEDIENT 646/2024. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS</mark>** 
 
@@ -116,7 +114,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 4 -->
 
-JGL130324 
 
 <mark>Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48010 del pressupost vigent, "Ajuts Socials", una despesa de 280,00 euros en concepte d’ajut colònies escolars.</mark> 
 
@@ -150,7 +147,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 5 -->
 
-JGL130324 
 
 <mark>Vista la proposta presentada per KOOBINEVENT SL  obrant a l’expedient.</mark> 
 
@@ -184,7 +180,6 @@ JGL130324
 
 <!-- pàgina 6 -->
 
-JGL130324 
 
 **<mark>Sisè.</mark>** <mark>Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -220,7 +215,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 7 -->
 
-JGL130324 
 
 <mark>amb l’oferta presentada per registre en data 5 de març amb registre núm. 2024-ERC-1043.</mark> 
 
@@ -258,7 +252,6 @@ Sotmesa la proposta a votació, aquesta és aprovada, amb esmena,  per unanimita
 
 <!-- pàgina 8 -->
 
-JGL130324 
 
 ## **<mark>ACORDA:</mark>** 
 
@@ -292,7 +285,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 9 -->
 
-JGL130324 
 
 <mark>Vist l'informe de la directora de la Biblioteca Can Baratau on proposa dies de tancament al públic de la Biblioteca Municipal Can Baratau , s'acorda:</mark> 
 
@@ -332,7 +324,6 @@ Sotmesa la proposta a votació, aquesta és aprovada, amb esmena,  per unanimita
 
 <!-- pàgina 10 -->
 
-JGL130324 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte menor per la contracció de personal extra per a la trobada del món de la melmelada del dia 16 de març, a favor de KLOUSNER, per un import de 290,40€ euros IVA inclòs, de conformitat amb l’oferta presentada per registre en data 4 de març amb registre núm. 2024-E-RE-633.</mark> 
 
@@ -364,7 +355,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 11 -->
 
-JGL130324 
 
 **<mark>Segon</mark>** <mark>. Aprovar una disposició despesa per import de 15.600,00 euros a càrrec de l’aplicació pressupostària de despesa que es detalla tot seguit:</mark> **<mark>9200-22706,</mark>** <mark>HONORARIS JURÍDICS/TÈCNICS I ALTRES PROFESSIONALS de l’exercici vigent.</mark> 
 
@@ -402,7 +392,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 12 -->
 
-JGL130324 
 
 <mark>de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -436,7 +425,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 13 -->
 
-JGL130324 
 
 
 <mark>Vists els informes tècnic i jurídic que consten a l’expedient, en relació a la  pròrroga del contracte en les mateixes condicions d’execució inicials.</mark> 
@@ -475,7 +463,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 14 -->
 
-JGL130324 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -503,7 +490,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 15 -->
 
-JGL130324 
 
 _<mark>Qualificació del sòl: Clau 20a/10 ZONA EDIFICACIÓ AÏLLADA Normativa aplicable:NNUU PGM 2.- Planejament derivat aplicable: La finca NO figura en la relació de bens protegits pel Pla Especial de Protecció i Catàleg del Patrimoni Arquitectònic i Ambiental de Tiana. ( PEPCPAA). La finca NO pertany a cap dels conjunts urbans identificats en el PEPCPAA i per tant no si estableix cap limitació.</mark>_ 
 
@@ -545,7 +531,6 @@ _<mark>El titular de la llicència esta obligat a comunicar als Serveis Tècnics
 
 <!-- pàgina 16 -->
 
-JGL130324 
 
 <mark>s’aprova  el Pla especial d'actuació en situació d'alerta i eventual sequera, malgrat s’autoritza la construcció de la piscina, aquesta NO ES PODRÀ OMPLIR.</mark> 
 
@@ -575,7 +560,6 @@ _<mark>El projecte consisteix en la reforma dels forjats existents, de les faça
 
 <!-- pàgina 17 -->
 
-JGL130324 
 
 _<mark>habitatges.</mark>_ 
 
@@ -607,7 +591,6 @@ _<mark>PREVI A L’INICI DE LES OBRES CALDRÀ PRESENTAR DAVANT L'AJUNTAMENT, JUN
 
 <!-- pàgina 18 -->
 
-JGL130324 
 
 <mark>les liquidacions adjuntes.</mark> 
 
@@ -633,7 +616,6 @@ _<mark>En planta primera es realitza un terrassa, conformada per una estructura 
 
 <!-- pàgina 19 -->
 
-JGL130324 
 
 _<mark>ceràmica vista, recolzada al jardí de planta baixa. Per tant, l’augment de volumetria es en planta baixa.</mark>_ 
 
@@ -677,7 +659,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 20 -->
 
-JGL130324 
 
 <mark>la dotzeava part de l’import de les despeses a nom de l’Ajuntament de Tiana. L’Ajuntament de Tiana rebrà mensualment de l’empresa concessionària una relació dels ingressos obtinguts pels preus públics i dels obtinguts per la venda de subproductes.</mark> 
 
@@ -702,7 +683,6 @@ JGL130324
 
 <!-- pàgina 21 -->
 
-JGL130324 
 
 <mark>- Aprovar la relació dels abonaments presentada per FCC Medio Ambiente SAU, amb CIF A28541639 per la venda de subproductes i preu públic de la deixalleria, corresponents als exercicis 2022 i 2023, per un import total de 67.712,25 euros.</mark> 
 
@@ -738,7 +718,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 22 -->
 
-JGL130324 
 
 XXX7683XX , amb càrrec a l’aplicació pressupostària de despesa 4391 22614 _PROMOCIÓ ACTIVITAT COMERCIAL_ de l’exercici vigent. 
 
@@ -776,7 +755,6 @@ Sotmesa a votació la urgència dels temes següents, aquesta és aprovada per u
 
 <!-- pàgina 23 -->
 
-JGL130324 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -806,7 +784,6 @@ Primer.- Aprovar les bases reguladores i convocatòria per a la provisió interi
 
 <!-- pàgina 24 -->
 
-JGL130324 
 
 **CONCURS- OPOSICIÓ PER COBRIR AMB CARÀCTER DE FUNCIONARI INTERÍ EL LLOC DE TREBALL DE SECRETARIA DE CLASSE SEGONA, AMB CONSTITUCIÓ DE BORSA DE L’AJUNTAMENT DE TIANA.** 
 
@@ -926,7 +903,6 @@ Transcorregut el termini anterior, el President de la corporació aprovarà mitj
 
 <!-- pàgina 28 -->
 
-JGL130324 
 
 ## primera prova. 
 
@@ -996,7 +972,6 @@ El procediment de selecció està constituït per les fases que s'indiquen a con
 
 <!-- pàgina 30 -->
 
-JGL130324 
 
 ### 6.1. Fase d’oposició 
 
@@ -1042,7 +1017,6 @@ Es valoraran les mèrits següents:
 
 <!-- pàgina 31 -->
 
-JGL130324 
 
 ## _SECRETARI D’ENTRADA)_ 
 
@@ -1086,7 +1060,6 @@ A efectes d’equivalència de titulació, només s’admeten les reconegudes pe
 
 <!-- pàgina 32 -->
 
-JGL130324 
 
 Ministeri d’Educació i Formació Professional amb caràcter general i vàlides a tots els efectes. Si es tracta d’una titulació obtinguda a l’estranger, cal que estigui homologada pel Ministeri. Les equivalències hauran de ser acreditades per la persona aspirant. 
 
@@ -1204,7 +1177,6 @@ No obstant això, aquest sistema de penalització no s’aplicarà a les persone
 
 <!-- pàgina 36 -->
 
-JGL130324 
 
 grau de consanguinitat o afinitat que no es puguin valer per ells mateixos. 
 
@@ -1244,7 +1216,6 @@ a) Reial decret legislatiu 5/2015, de 30 d’octubre, pel que s’aprova el
 
 <!-- pàgina 37 -->
 
-JGL130324 
 
 Text refós de la Llei de l’Estatut bàsic de l’empleat públic. 
 
@@ -1278,7 +1249,6 @@ Segon.- Procedir a la publicació de la corresponent convocatòria.
 
 <!-- pàgina 38 -->
 
-JGL130324 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -1318,7 +1288,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 39 -->
 
-JGL130324 
 
 Sotmesa la proposta a votació, aquesta és aprovada, amb esmena,  per unanimitat. 
 
@@ -1354,7 +1323,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 40 -->
 
-JGL130324 
 
 XXX1630XX, amb càrrec a l’aplicació pressupostària de despesa 9200-22706 honoraris jurídics, tècnics i altres professionals de l’exercici vigent. 
 
@@ -1382,7 +1350,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 41 -->
 
-JGL130324 
 
 ## ACORDA 
 

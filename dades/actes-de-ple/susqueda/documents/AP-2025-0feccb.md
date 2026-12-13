@@ -76,9 +76,7 @@ Plaça Ajuntament, i — 17171 Sant Marti Sacalm (Girona) — Tel 372,130.188 �
 
 <!-- pàgina 2 -->
 
-y
 
-Ajuntament de Susqueda
 
 Lectura i aprovació de les actes de les sessions anteriors
 
@@ -146,13 +144,10 @@ nuclis rurals.
 
 30/07/2025/1 2025DECR000150 J Aprovació nòmines juliol.
 
-Plaça Ajuntament, i — 17171 Sant Marti Sacalm (Girona) — Tel 372,130.188 — NIF P17206000D — viveer.susqgueda,cat
 
 <!-- pàgina 3 -->
 
-y
 
-Ajuntament de Susqueda
 
 31/07/2025
 
@@ -407,13 +402,10 @@ Contractació servei manteniment extintors Local Social.
 
 Adhesió al Pla Agrupat de Formació Continua de
 
-Plaça Ajuntament, i — 17171 Sant Marti Sacalm (Girona) — Tel 372,130.188 — NIF P17206000D — viveer.susqgueda,cat
 
 <!-- pàgina 4 -->
 
-y
 
-Ajuntament de Susqueda
 
 l'exercici 2026.
 
@@ -463,13 +455,10 @@ de la xarxa d'aigua al veinat del Far
 
 Aquest punt es deixa sobre la taula.
 
-Plaça Ajuntament, i — 17171 Sant Marti Sacalm (Girona) — Tel 372,130.188 — NIF P17206000D — viveer.susqgueda,cat
 
 <!-- pàgina 5 -->
 
-y
 
-Ajuntament de Susqueda
 
 Exp: X2025000353
 5 Licitació de les obres de pavimentació i obres complementàries de
@@ -513,13 +502,10 @@ vigent.
 Quart.- CONVOCAR el procediment obert simplificat i de tramitació ordinària per a
 l'adjudicació de l'esmentada contractació, per un valor estimat de 478.013,61
 
-Plaça Ajuntament, i — 17171 Sant Marti Sacalm (Girona) — Tel 372,130.188 — NIF P17206000D — viveer.susqgueda,cat
 
 <!-- pàgina 6 -->
 
-y
 
-Ajuntament de Susqueda
 euros, de conformitat amb els articles 116 i 159 de la Llei de Contractes del Sector
 Públic i un termini d'execució de 3 mesos.
 
@@ -568,13 +554,10 @@ FESTES Òò "POPULARS I —òACTES
 1623.22/00J TRACTAMENT DE RESIDUS 6.700,00 2.000,00 8.700,00
 27.700,00
 
-Plaça Ajuntament, i — 17171 Sant Marti Sacalm (Girona) — Tel 372,130.188 — NIF P17206000D — viveer.susqgueda,cat
 
 <!-- pàgina 7 -->
 
-y
 
-Ajuntament de Susqueda
 
 Finançament:
 
@@ -626,13 +609,10 @@ de l'EBEP.
 personal. De totes formes, l'Alcaldessa pot delegar la competència al Ple de la
 Corporació.
 
-Plaça Ajuntament, i — 17171 Sant Marti Sacalm (Girona) — Tel 372,130.188 — NIF P17206000D — viveer.susqgueda,cat
 
 <!-- pàgina 8 -->
 
-y
 
-Ajuntament de Susqueda
 
 Pel reconeixement de triennis, son computables els serveis prestats en qualsevol de
 les administracions públiques, sigui com a funcionari de carrera, interí o en règim
@@ -674,13 +654,10 @@ Gestoria Cànovas als efectes oportuns.
 Posat a debat, s'aprova per unanimitat que, amb el quòrum de la totalitat del membres de la
 Corporació, representa la majoria absoluta del nombre legal de membres que la componen.
 
-Plaça Ajuntament, i — 17171 Sant Marti Sacalm (Girona) — Tel 372,130.188 — NIF P17206000D — viveer.susqgueda,cat
 
 <!-- pàgina 9 -->
 
-y
 
-Ajuntament de Susqueda
 
 Exp: X2025000319
 Moció per donar suport als ajuntaments de la Catalunya Nord
@@ -725,13 +702,10 @@ Per tot això, l'Ajuntament de Susqueda ACORDA:
 en la seva demanda a l'Estat francès perquè doni suport al reconeixement
 del català com a llengua oficial de la Unió Europea.
 
-Plaça Ajuntament, i — 17171 Sant Marti Sacalm (Girona) — Tel 372,130.188 — NIF P17206000D — viveer.susqgueda,cat
 
 <!-- pàgina 10 -->
 
-y
 
-Ajuntament de Susqueda
 
 2. Expressar el nostre agraiment i reconeixement per la solidaritat que la
 Catalunya Nord ha demostrat envers la ciutadania de la Catalunya Sud en
@@ -778,13 +752,10 @@ les polítiques linguístiques amb una perspectiva renovada i compromesa.
 Per tot això, a proposta del grup municipal ERC-AM, el Ple de l'Ajuntament adopta
 els acords seguents:
 
-Plaça Ajuntament, i — 17171 Sant Marti Sacalm (Girona) — Tel 372,130.188 — NIF P17206000D — viveer.susqgueda,cat
 
 <!-- pàgina 11 -->
 
-y
 
-Ajuntament de Susqueda
 ACORDS:
 
 Primer.- Adherir-se al Pacte Nacional per la Llengua.
@@ -830,13 +801,10 @@ capaç d'entendre, escriure, llegir i parlar tant el català com el castellà,
 independentment de l'origen lingúístic familiar, essent la llengua vehicular el català.
 En aquest sentit, les dades de les enquestes d'usos lingúístics i dels estudis
 
-Plaça Ajuntament, i — 17171 Sant Marti Sacalm (Girona) — Tel 372,130.188 — NIF P17206000D — viveer.susqgueda,cat
 
 <!-- pàgina 12 -->
 
-y
 
-Ajuntament de Susqueda
 
 educatius confirmen que el coneixement de les llengues catalana i castellana és
 pràcticament total al conjunt de la població catalana.
@@ -890,13 +858,10 @@ Es tracta, doncs, d'un nou intent de politització de la llengua que suposa un a
 model linguístic de l'escola catalana, ignora la diversitat de la nostra societat i posa
 en risc l'escola inclusiva i integradora.
 
-Plaça Ajuntament, i — 17171 Sant Marti Sacalm (Girona) — Tel 372,130.188 — NIF P17206000D — viveer.susqgueda,cat
 
 <!-- pàgina 13 -->
 
-y
 
-Ajuntament de Susqueda
 
 Per tots els motius exposats anteriorment, el GM d'Esquerra Republicana de
 Catalunya/AM proposa al Ple de l'Ajuntament de Susqueda l'adopció dels segúents
@@ -951,13 +916,10 @@ reunir amics, families i amants de l'acordió en un ambient immillorable.
 e — El 12 d'agost es va produir un incendi forestal entre Amer i Susqueda, a una
 zona de difícil accés i que va suposar un important desplegament d'efectius
 
-Plaça Ajuntament, i — 17171 Sant Marti Sacalm (Girona) — Tel 372,130.188 — NIF P17206000D — viveer.susqgueda,cat
 
 <!-- pàgina 14 -->
 
-y
 
-Ajuntament de Susqueda
 
 a la zona. Al matí els 3 focus ja es trobaven controlats però s'hi continuà
 treballant, sumant-hi els mitjans aeris. Des de l'Ajuntament de Susqueda
@@ -1007,4 +969,3 @@ estenc la present acta.
 
 Susqueda, a data de signatura electrònica
 
-Plaça Ajuntament, i — 17171 Sant Marti Sacalm (Girona) — Tel 372,130.188 — NIF P17206000D — viveer.susqgueda,cat

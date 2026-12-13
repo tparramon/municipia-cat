@@ -52,7 +52,6 @@ Restar assabentats dels assumptes de tràmit següents:
 
 <!-- pàgina 2 -->
 
-JGL071020 
 
 Donar conformitat a la proposta de calendari escolar 2020-2021 de l’escola bressol municipal “El més petit de Tots”.  (Exp. 2252/20) 
 
@@ -77,7 +76,6 @@ Resolució del Departament de Territori i Sostenibilitat TES/2375/2020 publicada
 
 <!-- pàgina 3 -->
 
-JGL071020 
 
 - Autoritzar a càrrec de l’aplicació pressupostària 2310-48011 “Ajuts Socials Habitatge”, una despesa de 66,36 euros per l’ajut de subministrament gas. (Exp. 2199/20) 
 
@@ -103,7 +101,6 @@ JGL071020
 
 <!-- pàgina 4 -->
 
-JGL071020 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _2310-48011 “Ajuts Socials Habitatge”,_ una despesa de **336,69** euros per l’ajut de subministrament llum. (Exp. 2222/20) 
 
@@ -125,7 +122,6 @@ JGL071020
 
 <!-- pàgina 5 -->
 
-JGL071020 
 
 segons i tercer trimestre per 8.506,40 euros, a càrrec de l’aplicació pressupostària 2021-3200-48000 “Beques àrea d’educació”;   en la forma que consta a l’informe dels serveis d’educació. (Exp. 2026/20). 
 
@@ -157,7 +153,6 @@ Exp. 2220/20
 
 <!-- pàgina 6 -->
 
-JGL071020 
 
 3.- Autoritzar la Sra. Alcaldessa Presidenta, Marta Martorell Camps , per signar quants documents siguin necessaris per a l’efectiu compliment dels anteriors acords i en especial per a la signatura del conveni indicat. 
 
@@ -190,7 +185,6 @@ Atès que en data 24 de setembre de 2020 representants de les esmentades mercant
 
 <!-- pàgina 7 -->
 
-JGL071020 
 
 |ABRIL|residència|AI20009|34.426,54|
 |---|---|---|---|
@@ -225,7 +219,6 @@ A proposta de l’Àrea de Solidaritat i Cooperació, s’acorda modificar puntu
 
 <!-- pàgina 8 -->
 
-JGL071020 
 
 I no havent més assumptes a tractar, s’aixeca la sessió essent les dotze del migdia  i s’estén la present acta que jo, el Secretari , certifico. 
 

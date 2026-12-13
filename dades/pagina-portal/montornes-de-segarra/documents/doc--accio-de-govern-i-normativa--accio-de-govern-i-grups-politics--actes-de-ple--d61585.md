@@ -85,7 +85,6 @@ C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montorn
 |6|26/01/2021|Aprovació contracte cessió en comodat pergamins Arxiu|
 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 3 -->
 
@@ -125,7 +124,6 @@ L’Alcalde,
 
 Dionís Oña Martín” 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 4 -->
 
@@ -200,7 +198,6 @@ GIROCOPI, S.L – SISTEMES D’ORGANITZACIÓ, S.A. – UTE:
 
 Lot: 1,2,3,4,5,6,7,8,9,10,11,12,17 i 19 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 6 -->
 
@@ -229,7 +226,6 @@ Disposició addicional 3a. de la nova LSCP.
 
 Plecs de clàusules administratives particulars i prescripcions tècniques que regeixen l’Acord marc de subministrament d’equips d’impressió i de multifunció en les modalitats de compra i arrendament, amb destinació a les entitats locals de Catalunya (Exp. 2017.02) aprovats per la Resolució de Presidència de 5 de març de 2018 i publicats al perfil de contractant de l’entitat. 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 7 -->
 
@@ -264,7 +260,6 @@ Per tot això, d’acord als els antecedents abans esmentats i els fonaments de 
 
 **Cinquè.-** Ratificar aquesta resolució en el proper ple ordinari que se celebri. 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 8 -->
 
@@ -307,7 +302,6 @@ El Sr. Alcalde informa que estem en tràmits de reparar el retaule i estem a l�
 
 El regidor Ferran Pardos explica, quant a la restauració del retaule, s’està treballant perquè ens indiquin quina és l’actuació que s’ha de fer exactament i paral·lelament, estem a l’espera que la Generalitat tregui a convocatòria un ajut que pugui subvencionar l’actuació, tot i que aquesta, normalment, és d’import reduït. També es parlarà amb la Diputació de Lleida  perquè subvencionin l’actuació en una part. 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 
 <!-- pàgina 9 -->
 
@@ -335,5 +329,4 @@ DIONÍS OÑA Firmado digitalmente MARTÍN - DNI por DIONÍS OÑA MARTÍN - DNI 4
 
 Dionís Oña Martín 
 
-C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montornes.ddl.net <u>ajuntament@montornes.ddl.net</u>
 

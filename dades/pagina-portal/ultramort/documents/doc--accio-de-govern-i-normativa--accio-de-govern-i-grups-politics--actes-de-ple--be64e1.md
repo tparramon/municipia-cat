@@ -72,11 +72,8 @@ També es fa constar que tots els regidors electes que han de prendre possessió
 
 <!-- pàgina 2 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000128 
 
 AJUNTAMENT 
 
@@ -125,11 +122,8 @@ Pel Secretari es procedeix a cridar de forma individualitzada i per ordre alfab�
 
 <!-- pàgina 3 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000128 
 
 AJUNTAMENT 
 
@@ -183,9 +177,7 @@ Seguidament el President de la mesa d’edat, pregunta per ordre de menor a majo
 
 ÒRGAN AJUNTAMENT 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000128 
 
 Codi Segur de Verificació: 64284d04-c7c7-4115-895e-f1ee96502a40 Origen: Administració Identificador document original: ES_L01172039_2023_22700791 Data d'impressió: 04/07/2023 11:45:33 Pàgina 4 de 5 
 
@@ -235,11 +227,8 @@ A continuació, de conformitat amb l'article 18 del TRRL i article 40.2 del Regl
 
 <!-- pàgina 5 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000128 
 
 AJUNTAMENT 
 

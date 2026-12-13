@@ -82,7 +82,6 @@ Metadades Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 l'Administració municipal per a imposar el compliment del deure de conservació als
 propietaris.
@@ -147,7 +146,6 @@ Per descarregar una còpia d'aquest document pot consultar la segqiient url:
 Codi Segur de Validació 75953042f4cf4d0eb976bb621c682951001
 
 Url de validació https://simplifica diputaciolleida es/validador/verificadorfirma. asp 2NodeAbsisini- 186
-Metadades Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 3 -->
 
@@ -157,7 +155,6 @@ Josep Maria Semino Laguia
 
 Signatura 1 de 1
 
-Ajuntament de Baix Pallars
 
 iniciació d'ofici o, si es va iniciar a sol-licitud d'una o diverses persones interessades, des
 de la recepció de la sol-licitud en el registre de l'òrgan competent per la seva tramitació.
@@ -227,7 +224,6 @@ Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Recaptació).
 
@@ -300,7 +296,6 @@ Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 Aquest decret s'ha d'inscriure al llibre registre obert a tal efecte i se n'ha de donar
 compte al Plenari de la Corporació en propera sessió que faci pel seu coneixement.
@@ -350,5 +345,4 @@ Per descarregar una còpia d'aquest document pot consultar la seqient url:
 Codi Segur de Validació 75953042f4cf4d0eb9760b621C6829b1001
 
 Url de validació https://simplifica diputaciolleida es/validador/verificadorfirma asp2NodeAbsisini- 186
-Metadades Origen: Origen administració Estat d'elaboració: Original
 

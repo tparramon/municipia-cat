@@ -51,11 +51,9 @@ En virtut del principi de proporcionalitat, la iniciativa que es proposi haurà 
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** INFORME, DICTAMEN (TD13-013): **INF_informe secretaria OOFF_07032025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -96,11 +94,9 @@ En aquest sentit, de l’informe emès pel tècnic de territori es desprèn el s
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** INFORME, DICTAMEN (TD13-013): **INF_informe secretaria OOFF_07032025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -121,7 +117,6 @@ Pel que fa a la memòria econòmica emesa per tal tècnica de gestió econòmica
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** INFORME, DICTAMEN (TD13-013): **INF_informe secretaria OOFF_07032025** 
 
@@ -144,11 +139,9 @@ L’article 2TRLRHL disposa que la Hisenda de les entitats locals estarà consti
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** INFORME, DICTAMEN (TD13-013): **INF_informe secretaria OOFF_07032025** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -189,7 +182,6 @@ Disposa l’article 18TRLRHL, que tenen la consideració de persona interessada 
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** INFORME, DICTAMEN (TD13-013): **INF_informe secretaria OOFF_07032025** 
 

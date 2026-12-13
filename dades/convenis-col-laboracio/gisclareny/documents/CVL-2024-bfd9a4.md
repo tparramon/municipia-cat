@@ -37,7 +37,6 @@ AJUNTAMENT DE GISCLARENY representat per l’Alcalde, Il·lma. Sra. Queralt Tor 
 
 <!-- pàgina 2 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 
 - III. En el marc de redacció del Pla s’han identificat un seguit de camins en què, malgrat ser susceptibles de ser transformats en carretera, l’elevat cost de les actuacions de transformació o l’impacte ambiental en el territori en dificulten l’alteració. 
@@ -56,7 +55,6 @@ AJUNTAMENT DE GISCLARENY representat per l’Alcalde, Il·lma. Sra. Queralt Tor 
 
 <!-- pàgina 3 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 Per tot això, les parts, de comú acord, i reconeixent-se plena capacitat per a aquest acte, formalitzen el present conveni que es regirà pels següents 
 
@@ -82,7 +80,6 @@ L’àmbit d’aplicació material del present conveni és el Camí de Gisclaren
 
 <!-- pàgina 4 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 - 3.2 Les obres de millora de la seguretat viaria es realitzaran d’acord amb els estàndards següents: 
 
@@ -108,7 +105,6 @@ Així mateix, els Ajuntaments incorporaran en el seu patrimoni qualsevol element
 
 <!-- pàgina 5 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 - 4.6 Els Ajuntaments hauran de donar avís al personal de conservació de la Diputació de Barcelona de qualsevol fet o incidència que detecti en el camí i que pugui afectar a la seguretat de la circulació. En aquests casos, els Ajuntaments s’encarregaran de senyalitzar la incidència fins que la mateixa sigui atesa per la Diputació de Barcelona. Així mateix, hauran de vetllar per a que quedi garantida la seguretat del trànsit. 
 
@@ -128,7 +124,6 @@ Les previsions contingudes en l’informe emès per la Diputació de Barcelona s
 
 <!-- pàgina 6 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 - 5.2 Un cop finalitzada l’execució de les obres o actuacions objecte d’aquest conveni, i dins de l’àmbit d’aquestes, la Diputació vetllarà per la conservació i manteniment dels següents elements del camí: 
 
@@ -160,7 +155,6 @@ Sense perjudici de l’anterior, els Ajuntaments podran repetir contra la Diputa
 
 <!-- pàgina 7 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 respecte dels quals n’assumeix la conservació i manteniment d’acord amb els anteriors pactes. 
 
@@ -186,7 +180,6 @@ La resolució del conveni i qualsevol altre litigi o controvèrsia que se suscit
 
 <!-- pàgina 8 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 
 ## **Onzè.- Formes d’extinció** 
@@ -225,7 +218,6 @@ Els litigis o controvèrsies que se suscitin en la seva aplicació, requereixen 
 
 <!-- pàgina 9 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 davant l’altra part. La desestimació expressa o presumpta de dita sol·licitud serà susceptible de recurs contenciós administratiu. 
 

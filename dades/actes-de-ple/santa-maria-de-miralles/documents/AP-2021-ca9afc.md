@@ -70,11 +70,9 @@ Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2021/8** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2021/8_8/2021_PLE ORDINARI 20 12 21_16032022** 
 
@@ -132,17 +130,14 @@ Segon.- Aprovar la plantilla del personal que es detalla a continuació:
 |**I- HABILITACIÓ ESTATAL**|||||
 
 
-CODI DE L’EXPEDIENT: 89  NOM DE L’EXPEDIENT: 2022_89_PLE ORDINARI 21 03 22 
 
 Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba.cat www.santamariademiralles.cat Telèfon 93 808 03 01
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2021/8** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2021/8_8/2021_PLE ORDINARI 20 12 21_16032022** 
 
@@ -186,17 +181,14 @@ Es transcriu la proposta d’acord:
 
 “L’Ajuntament vol realitzar aportacions directes a diverses associacions i a la Fundació de la Marató de TV3 per l’especial de Nadal 2021 (500,00€). Els ajuts directes s’atorguen a l’Associació Abrigats (protectora de gats) un import de 350,00€, Associació Protectora d’Animals de l’Anoia (APAN) un import de 350,00€ i a l’Associació cívico-cultural INAMA un total de 1.300,00€. 
 
-CODI DE L’EXPEDIENT: 89  NOM DE L’EXPEDIENT: 2022_89_PLE ORDINARI 21 03 22 
 
 Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba.cat www.santamariademiralles.cat Telèfon 93 808 03 01
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2021/8** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2021/8_8/2021_PLE ORDINARI 20 12 21_16032022** 
 
@@ -244,17 +236,14 @@ I el seu finançament:
 
 Majors ingressos: 
 
-CODI DE L’EXPEDIENT: 89  NOM DE L’EXPEDIENT: 2022_89_PLE ORDINARI 21 03 22 
 
 Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba.cat www.santamariademiralles.cat Telèfon 93 808 03 01
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2021/8_8/2021_PLE ORDINARI 20 12 21_16032022** 
 
-Núm.: **2021/8** 
 
 ESTAT 
 
@@ -304,17 +293,14 @@ Per la Secretària de la Corporació, a efectes del seu coneixement, es dona lec
 |DEC_ALC_2021/175_CONCESSIO LLICENCIA NO RETRIBUÏDA_|
 
 
-CODI DE L’EXPEDIENT: 89  NOM DE L’EXPEDIENT: 2022_89_PLE ORDINARI 21 03 22 
 
 Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba.cat www.santamariademiralles.cat Telèfon 93 808 03 01
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2021/8** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2021/8_8/2021_PLE ORDINARI 20 12 21_16032022** 
 
@@ -364,17 +350,14 @@ SIGNATURES
 |DEC_ALC_2021/147_CONCESSIO LLICENCIA LEGALITZACIO OBRES<br>DEC_ALC_2021/146_CONVOCATORIA PLE ORDINARI 20 09 21|
 
 
-CODI DE L’EXPEDIENT: 89  NOM DE L’EXPEDIENT: 2022_89_PLE ORDINARI 21 03 22 
 
 Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba.cat www.santamariademiralles.cat Telèfon 93 808 03 01
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2021/8_8/2021_PLE ORDINARI 20 12 21_16032022** 
 
-Núm.: **2021/8** 
 
 ESTAT 
 
@@ -423,17 +406,14 @@ Ha de dir: “Data 20/09/2021”
 
 - “ **MOCIÓ DE SUPORT AL MODEL D’ESCOLA I A LA LLENGUA CATALANA** 
 
-CODI DE L’EXPEDIENT: 89  NOM DE L’EXPEDIENT: 2022_89_PLE ORDINARI 21 03 22 
 
 Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba.cat www.santamariademiralles.cat Telèfon 93 808 03 01
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2021/8_8/2021_PLE ORDINARI 20 12 21_16032022** 
 
-Núm.: **2021/8** 
 
 ESTAT 
 
@@ -466,17 +446,14 @@ Davant del recent aval del Tribunal Suprem a la sentència del Tribunal Superior
 
 Per tot això, l’Ajuntament de Santa Maria de Miralles s’afegeix als següents **ACORDS** : 
 
-CODI DE L’EXPEDIENT: 89  NOM DE L’EXPEDIENT: 2022_89_PLE ORDINARI 21 03 22 
 
 Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba.cat www.santamariademiralles.cat Telèfon 93 808 03 01
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2021/8_8/2021_PLE ORDINARI 20 12 21_16032022** 
 
-Núm.: **2021/8** 
 
 ESTAT 
 
@@ -509,6 +486,5 @@ I per a constància de tot això s'estén la present acta, el contingut de la qu
 
 # **Signat i datat electrònicament per qui s’indica.** 
 
-CODI DE L’EXPEDIENT: 89  NOM DE L’EXPEDIENT: 2022_89_PLE ORDINARI 21 03 22 
 
 Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba.cat www.santamariademiralles.cat Telèfon 93 808 03 01

@@ -91,7 +91,6 @@ Els substituts podran exigir del contribuent l’import de la quota tributària 
 
 1. Està exempta de pagament de l’impost la realització de qualsevol construcció, instal·lació o obra de la qual sigui propietari l’Estat, les Comunitats Autònomes o les Entitats Locals que, tot i estar subjectes a l’impost, estiguin directament destinades a carreteres, ferrocarrils, ports, aeroports, obres hidràuliques, 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 3 -->
 
@@ -123,7 +122,6 @@ No formen part de la base imposable:
 
 La quota de l’impost serà el resultat d’aplicar a la base imposable el tipus de gravamen. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 4 -->
 
@@ -153,7 +151,6 @@ A aquests efectes, la data de finalització de les construccions, instal·lacion
 
 8. En base a la declaració a què es refereix l’apartat anterior o d’ofici, si escau, l’Ajuntament practicarà la liquidació corresponent. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 5 -->
 
@@ -189,7 +186,6 @@ A partir de la data d'entrada en vigor d'aquesta ordenança, queda derogada l’
 
 ### **Disposició final.** 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 6 -->
 
@@ -203,7 +199,6 @@ Contra el present Acord, es podrà interposar recurs contenciós-administratiu, 
 
 Urús, 5 de desembre de 2022. L’alcaldessa, Montserrat Medalla Vila. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat 
 
 
 Signat per: Diputació de Girona 

@@ -80,7 +80,6 @@ Les persones aspirants disposen d’un **termini de deu dies hàbils** , per a e
 
 **Suplent:** Sr. Tomàs Toran Solaní, secretari interventor FHN del Servei d’Assistència Tècnica als Municipis (SAT) de la Diputació de Girona. 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 3 -->
 
@@ -115,7 +114,6 @@ Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 3
 
 **Cinquè.** DETERMINAR que **l’òrgan de selecció es constituirà a l’Ajuntament de Sant Andreu Salou el dia  17 de juny de 2021 a les 09:30 hores** 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 4 -->
 
@@ -129,5 +127,4 @@ Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 3
 
 Document signat electrònicament 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 

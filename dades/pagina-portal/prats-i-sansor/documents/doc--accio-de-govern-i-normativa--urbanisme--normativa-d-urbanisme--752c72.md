@@ -249,7 +249,6 @@ Raquel Gonzàlez Gàllego d'aquest document a l'adreça vveb csv.gencat.cat
 
 11/06/2020 19:18:03
 
-Data caducitat còpia:
 
 11/06/2023 00:00:00
 Pàgina 2 de 6
@@ -329,9 +328,7 @@ ECAA
 
 QAOEPLP6800Y74GAY3FEL2GPGQ2LJOP6
 
-Data caducitat còpia:
 11/06/2023 00:00:00
-Pàgina 3 de 6
 
 <!-- pàgina 6 -->
 
@@ -411,10 +408,8 @@ OAOEPLP6800Y74GAY3FEL2GPGQ2LJ0P6
 
 11/06/2020 19:18:03
 
-Data caducitat còpia:
 
 11/06/2023 00:00:00
-Pàgina 4 de 6
 
 <!-- pàgina 7 -->
 
@@ -494,10 +489,8 @@ OAOEPLP6800Y74GAY3FEL2GPGQ2LJ0P6
 
 11/06/2020 19:18:03
 
-Data caducitat còpia:
 
 11/06/2023 00:00:00
-Pàgina 5 de 6
 
 <!-- pàgina 8 -->
 
@@ -551,8 +544,6 @@ Raquel Gonzàlez Gallego d'aquest document a l'adreça vveb csv.gencat.cat
 
 11/06/2020 19:18:03
 
-Data caducitat còpia:
 
 11/06/2023 00:00:00
-Pàgina 6 de 6
 

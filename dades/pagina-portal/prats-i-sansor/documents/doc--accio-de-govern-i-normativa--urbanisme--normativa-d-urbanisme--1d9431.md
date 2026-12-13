@@ -75,7 +75,6 @@ març 2020
 |Annex fotogràfic.......................................................................................................36|
 
 
-<u>Estudi d’Impacte Paisatgístic</u>
 
 <!-- pàgina 4 -->
 
@@ -120,13 +119,11 @@ La naturalesa del present projecte és la construcció per part de Cal Tuniet SC
 
 Actualment, aquesta explotació es troba situada a l’interior del poble de Talltendre, al terme municipal de Bellver de Cerdanya, concretament es troba situada a Cal Tuniet, en la qual hi ha les estabulacions de l’explotació per a vaques alletants, les quals són antigues i no s’han modernitzat, no tenen capacitat suficient per a allotjar‐hi la majoria dels animals de l’explotació, hi ha moltes dificultats per a poder accedir a les instal∙lacions amb tractors i maquinària i per això, actualment la major 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 5
 
 <!-- pàgina 6 -->
 
-<u>Memòria</u> 
 
 part dels animals de l’explotació es troben pasturant durant l’època hivernal sense disposar de cap allotjament a on poder‐se refugiar en cas que les condicions climatològiques siguin adverses. En les instal∙lacions existents solament s’hi estabulen els animals que es troben malalts i/o tenen necessitat d’estar tancats un petit període de temps, utilitzant les instal∙lacions únicament com a infermeria. 
 
@@ -160,13 +157,11 @@ El desnivell longitudinal mitjà entre l’extrem Est i l’extrem Oest de la na
 
 Les rases per a les riostres tindran una amplada de 40 cm i una fondària de 50 cm, les dimensions de les quals seran de 40 cm d’amplada i 40 cm de fondària. Les rases de les sabates de la cara Nord i les del garatge seran de 1,5 x 1,5 x 1,0 m, mentre que les sabates d’aquests pilars tindran unes dimensions de 1,3 x 1,3 cm i una fondària de 100 cm. Per altra banda, les rases de les sabates de la cara Sud seran de 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 6
 
 <!-- pàgina 7 -->
 
-<u>Memòria</u> 
 
 1,3 x 1,3 x 1,0 m, mentre que les sabates d’aquests pilars tindran unes dimensions de 1,1 x 1,1 cm i una fondària de 100 cm. 
 
@@ -197,13 +192,11 @@ A l’interior de la nau ramadera s’ha de realitzar la pavimentació del sòl 
 
 La coberta del magatzem tindrà un pendent del 20 % i estarà formada per una Planxa grecada d’acer galvanitzat antigoteig i prelacat col∙locada “in situ”, de color 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 7
 
 <!-- pàgina 8 -->
 
-<u>Memòria</u> 
 
 negre amb nervis cada 24 a 28 cm, de gruix 0,6 mm i amb una inèrcia entre 12 i 13 cm<sup>4</sup> i un pes de 5,9 i 6,5 Kg/m<sup>2</sup> ,col∙locada amb fixacions mecàniques. Disposarà d'una capa de fibres de PES que li permetran absorbir la condensació l'aigua. 
 
@@ -236,13 +229,11 @@ El nucli habitat més proper és el de Sansor situat sobre els 350 metres en dir
 
 > 2 La distància als nuclis esmentats s’ha traçat seguint una línia recta des de l’àrea d’estudi fins els nuclis en qüestió. 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 8
 
 <!-- pàgina 9 -->
 
-<u>Memòria</u> 
 
 En el plànol de localització es pot observar la situació del nuclis anteriorment esmentats i dels accessos a la instal∙lació. 
 
@@ -279,13 +270,11 @@ En el nostre cas s’ha considerat fixa el límit en els 2.500 metres, aquesta d
 
 > 3 Font: Atles Climàtic de Catalunya. 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 9
 
 <!-- pàgina 10 -->
 
-<u>Memòria</u> 
 
 En el plànol de visibilitat queda delimitada la conca visual de la instal∙lació amb els principals punts d’observació. 
 
@@ -318,13 +307,11 @@ En l’apartat de plànols, el plànol nº4 presenta els perfils longitudinals e
 
 A partir d’aquests perfils podem observar que la variació d’altitud entre la nau i els punts d’observació més propers es troba entre els 5 i els 65 metres el que condiciona, juntament amb la vegetació arbòria existent, que les visuals d’aquest indrets amb la nau no siguin netes i la conca visual potencial sigui en realitat molt menor a la descrita. De fet, des de l’emplaçament estudiat no existeix cap visual 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 10
 
 <!-- pàgina 11 -->
 
-<u>Memòria</u> 
 
 directa amb els nuclis descrits, ja que tot i que n’hi ha que queden dins la conca visual, la vegetació arbòria n’impedeix la visibilitat. Tots aquests factors s’han tingut en compte alhora de realitzar les pertinents mesures correctores descrites en els punts 6 i 7 d’aquest estudi. 
 
@@ -351,13 +338,11 @@ Figura 1. Pla territorial de l’Alt Pirineu i Aran (municipi de Bellver)
 
 Observant la figura anterior podem comprovar com la zona d’estudi es qualifica com a sòl de protecció especial, sols de valor natural i de connexió. S’inclouen en aquesta classe aquells sòls en què concorren valors que justifiquen un grau de 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 11
 
 <!-- pàgina 12 -->
 
-<u>Memòria</u> 
 
 protecció altament restrictiu de les possibilitats de transformacions que els poguessin afectar. Comprèn aquells espais que formen part d’àmbits de protecció establerts en la normativa sectorial i aquells que el Pla considera que cal preservar pel seu valor com a peces i connectors d’interès natural i agronatural o com a sòls <u>d’alt valor agrícola productiu i també per la seva funció específica en l’equilibri</u> mediambiental. 
 
@@ -374,13 +359,11 @@ Aquests catàlegs de paisatge són un nou instrument per protegir, gestionar i o
 L’article 10 de la Llei de protecció, gestió i ordenació del paisatge de Catalunya defineix els catàlegs de paisatge de Catalunya com “els documents de caràcter descriptiu i prospectiu que determinen la tipologia dels paisatges de Catalunya, n’identifiquen els valors i l’estat de conservació i proposen els objectius de qualitat que han de complir.” Són, per tant, una eina extremadament útil per a la implementació de polítiques de paisatge, especialment la integració d’objectius paisatgístics en les estratègies territorials, amb la convivència i participació activa de tots els agents socials que intervenen en el territori. Aquest últim aspecte és important perquè implica el conjunt de la societat catalana en la gestió i planificació del seu propi paisatge. 
 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 12
 
 <!-- pàgina 13 -->
 
-<u>Memòria</u> 
 
 D’altra banda, tal com defineix la mateixa Llei 8/2005, les cartes del paisatge són els instruments de concertació d’estratègies entre els agents públics i els privats per a complir actuacions de protecció, gestió i ordenació dels paisatges que tinguin per objectiu mantenir‐ne els valors, tenint en compte el que estableixen els catàlegs del paisatge que incideixen en llur àmbit. 
 
@@ -401,13 +384,11 @@ Figura 2. Plànol de valors productius, Catàleg del Paisatge de l’Alt Pirineu
 
 El Pla de carreteres de Catalunya és l'instrument bàsic d'ordenació del sistema de carreteres, en el marc de les directrius de l'ordenació territorial. Aprovat el 5 de 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 13
 
 <!-- pàgina 14 -->
 
-<u>Memòria</u> 
 
 juliol de 1996 pel govern de la Generalitat i publicat el 10 de juliol de 1996 en el DOGC (núm. 2228). 
 
@@ -441,13 +422,11 @@ Cal destacar que les Serres del Cadí‐Moixeró configuren el Parc Natural del 
 La informació urbanística de la zona on es durà a terme la construcció de la nau ramadera ve definida en la taula següent. 
 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 14
 
 <!-- pàgina 15 -->
 
-<u>Memòria</u> 
 
 #### Classificació 
 
@@ -484,13 +463,11 @@ La instal∙lació es situa sobre els 1.043 metres d’altitud en una zona plana
 
 Segons “l’Institut Geològic de Catalunya” i a partir del “Mapa Geològic de Catalunya. Escala 1:250.000”, el sòl de la finca d’objecte del present projecte, es troba una zona de terrenys caracteritzats per sòls de l’era Cenozoic, corresponents al període del Neogen. Dins aquest període, més concretament, es tracta de sòls pertanyents al miocè superior, els quals estan constituïts per lutites grises, gresos i carbó. 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 15
 
 <!-- pàgina 16 -->
 
-<u>Memòria</u> 
 
 La zona on es durà a terme la construcció de la nau, es troba a la plana de la Cerdanya la qual està formada per aqüífers en formació de graves, sorres i argiles, concretament es troba en una zona geològica formada pel substrat NMlg. Es tracta de sediments i roques sedimentàries del Neògen . Té el seu origen en l’edat del Miocé superior. 
 
@@ -515,13 +492,11 @@ Referent a la hidrologia de la zona, destaquem el riu Segre com a curs principal
 
 En el plànol de localització es poden observar els elements descrits anteriorment. 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 16
 
 <!-- pàgina 17 -->
 
-<u>Memòria</u> 
 
 ### <u>Vegetació</u> 
 
@@ -558,13 +533,11 @@ Per a realitzar l’anàlisi formal de la imatge paisatgística s’han pres com
 
 > 4 La distància als nuclis esmentats s’ha traçat seguint una línia recta des de l’àrea d’estudi fins els nuclis en qüestió. 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 17
 
 <!-- pàgina 18 -->
 
-<u>Memòria</u> 
 
 ### _1. Isòvol_ 
 
@@ -603,13 +576,11 @@ Recordem que la conca visual correspon a una conca potencial sense cap tipus de 
 
 En aquest apartat es realitzarà una avaluació del paisatge lligat a l’entorn de la zona d’estudi. Aquesta avaluació és realitzarà mitjançant la determinació de dos paràmetres, la _qualitat visual del paisatge_ , lligada intrínsecament al paisatge que defineix l’entorn de la instal∙lació, i la _fragilitat visual del paisatge_ , lligada al tipus d’activitat que es vulgui desenvolupar i la susceptibilitat del medi als canvis que comporti l’activitat. Un cop determinats aquests paràmetres es realitzarà la 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 18
 
 <!-- pàgina 19 -->
 
-<u>Memòria</u> 
 
 integració dels models amb la finalitat de conèixer la classificació visual de l’emplaçament per al desenvolupament de l’activitat. 
 
@@ -641,13 +612,11 @@ En la taula 5 es descriuen els criteris d’ordenació i puntuació segons el m�
 
 Taula 5. Criteris d’ordenació i puntuació segons el BLM. 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 19
 
 <!-- pàgina 20 -->
 
-<u>Memòria</u> 
 
 La qualitat visual del paisatge es classifica dins la classe B segons el mètode utilitzat. 
 
@@ -686,13 +655,11 @@ _<u>Fragilitat visual de l’entorn del punt</u>_
 
 La conca visual delimitada pels punts visibles des de la instal∙lació comprèn una superfície de 284 ha d’un total de 1.964 ha, el que correspon a una mica més del 14% del territori estudiat. Aquesta superfície, degut a l’orografia, no presenta una 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 20
 
 <!-- pàgina 21 -->
 
-<u>Memòria</u> 
 
 continuïtat en el territori i es troba representada seguint dues franges, la primera direcció nord‐est i la segona direcció sud‐est respecte de la nau. 
 
@@ -729,13 +696,11 @@ El nucli habitat més proper, el nucli de Sansor, no és visible des de la ubica
 
 La fragilitat s’incrementa amb la proximitat a les vies de comunicació i als nuclis habitats tot i així en el nostre cas no es considerà una factor significatiu degut a la limitada visibilitat conseqüència de la vegetació arbòria existent i de la orografia. La principal via de comunicació de la zona, la carretera N‐260, es troba a distàncies 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 21
 
 <!-- pàgina 22 -->
 
-<u>Memòria</u> 
 
 compreses entre els 650 i els 2.000 metres, existeix un tram d’uns 1.500 metres localitzat direcció nord a partir de la línia de visibilitat traçada cap a Isòvol direcció est el qual es troba inclòs dins la conca visual. 
 
@@ -756,13 +721,11 @@ A partir de la combinació dels models de qualitat i fragilitat definirem la cla
 En la taula 6 tenim descrites les diferents possibilitats de combinació dels models de qualitat i fragilitat. 
 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 22
 
 <!-- pàgina 23 -->
 
-<u>Memòria</u> 
 
 |Fragilitat<br>|Baixa|Qualita<br>|t<br>|Alta|
 |---|---|---|---|---|
@@ -792,13 +755,11 @@ Per aquest motiu i tenint en compte l’entorn on es troba es considera que nau 
 
 Com és inevitable hi haurà la introducció de nous elements en el paisatge, concretament el de la nau ramadera. 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 23
 
 <!-- pàgina 24 -->
 
-<u>Memòria</u> 
 
 Tenint en compte que es tracta d’un emplaçament dins una zona no urbanitzable, ja s’ha previst en el disseny del projecte, minimitzar al màxim els possibles impactes. 
 
@@ -835,13 +796,11 @@ A continuació es presenta en la taula 7 un resum de la valoració dels impactes
 Taula 7. Valoració dels impactes paisatgístics. 
 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 24
 
 <!-- pàgina 25 -->
 
-<u>Memòria</u> 
 
 ### 6.5. Avaluació final dels impactes 
 
@@ -884,13 +843,11 @@ L’emplaçament de la instal∙lació s’ubica dins d’una finca propietat de
 
 L’accés a l’explotació es realitzarà a través d’un camí de terra que té el seu origen a l’interior del poble de Sansor i que continua en direcció Nord cap al riu Segre i després gira cap a l’Est per anar a trobar el Molí de Prats i posteriorment Prats. 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 25
 
 <!-- pàgina 26 -->
 
-<u>Memòria</u> 
 
 El projecte que s’ha analitzat en el present estudi consisteix en la construcció d’una nau ramadera per a vaques alletants. 
 
@@ -911,7 +868,6 @@ Xavier LLombart i Pubill Enginyer Agrònom Col∙legiat 1268
 Age, març de 2020 
 
 
-<u>Estudi d’Impacte Paisatgístic</u> 
 
 26
 
@@ -982,5 +938,4 @@ v/9I
 **Foto 2.** Vista panoràmica orientacions est, nord i oest. 
 
 
-<u>Estudi d’Impacte Paisatgístic</u>
 

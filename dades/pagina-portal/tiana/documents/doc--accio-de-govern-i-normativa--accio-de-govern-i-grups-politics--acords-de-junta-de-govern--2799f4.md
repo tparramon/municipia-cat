@@ -50,7 +50,6 @@ JGL250522
 
 <!-- pàgina 2 -->
 
-JGL250522 
 
 **10.- DESPESA GIMCANA FESTA MAJOR 11.- DESPESA COBLA FESTA MAJOR 12.- APROVACIÓ CERTIFICACIÓ OBRES INSTITUT.** 
 
@@ -80,7 +79,6 @@ JGL250522
 
 <!-- pàgina 3 -->
 
-JGL250522 
 
 <mark>2.2.- Aprovar la relació d'ajuts de beques de menjador del mes d'abril de 2022 de l'Escola Lola Anglada, i Escola Tiziana: F/2022/36 i F/2022/37, per uns imports de 517,41€ i 1.737,62 en els termes que consten a l’informe d’intervenció. (Exp. 1519/2021).</mark> 
 
@@ -100,7 +98,6 @@ JGL250522
 
 <!-- pàgina 4 -->
 
-JGL250522 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regidora assistents.</mark> 
 
@@ -167,7 +164,6 @@ JGL250522
 
 <!-- pàgina 6 -->
 
-JGL250522 
 
 Per acord de la Junta de Govern Local de data 6 d’abril de 2022 es va aprovar l'expedient de contractació dels serveis de consergeria de caps de setmana i festius al pavelló poliesportiu de Tiana. 
 
@@ -203,7 +199,6 @@ Per tot l'exposat es proposa a la Junta de Govern l'adopció del següent acord:
 
 <!-- pàgina 8 -->
 
-JGL250522 
 
 
 **Segon** . Adjudicar el contracte de servei de consergeria de caps de setmana i festius al pavelló poliesportiu de Tiana a la mercantil Wakeful Seguretat SL, en les següents condicions: 
@@ -229,7 +224,6 @@ JGL250522
 
 <!-- pàgina 9 -->
 
-JGL250522 
 
 Condicionant les despeses posteriors a l'anualitat 2022 a l'existència de crèdit adequat i suficient. 
 
@@ -263,7 +257,6 @@ Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.
 
 <!-- pàgina 10 -->
 
-JGL250522 
 
 Per la present, de conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -291,7 +284,6 @@ Vist l’informe d’inici d’expedient de data 9 de maig de 2022 per la contra
 
 <!-- pàgina 11 -->
 
-JGL250522 
 
 Vista la proposta presentada per Barcelonina de Establiments, S.L., obrant a l’expedient. 
 
@@ -319,7 +311,6 @@ Tercer. Notificar a l’interessat amb el peu de recurs que correspongui.
 
 <!-- pàgina 12 -->
 
-JGL250522 
 
 Quart. Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures: AD-2022-4587. 
 
@@ -351,7 +342,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 13 -->
 
-JGL250522 
 
 # ACORDA: 
 
@@ -383,7 +373,6 @@ Fonaments de dret
 
 <!-- pàgina 14 -->
 
-JGL250522 
 
 Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 4 de maig de 2021. 
 
@@ -409,7 +398,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 15 -->
 
-JGL250522 
 
 # **Exp. 1516/2022.** 
 
@@ -441,7 +429,6 @@ Segon: Autoritzar i disposar una despesa per import de 1.796,85  euros (Preu: 1.
 
 <!-- pàgina 16 -->
 
-JGL250522 
 
 xxx7083xx , amb càrrec a l’aplicació pressupostària de despesa CICLE FESTIU / FESTIVALS ARTÍSTICS - 3380 22609 - de l’exercici 2022, prorrogat del 2021. 
 
@@ -475,7 +462,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 17 -->
 
-JGL250522 
 
 no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -503,7 +489,6 @@ D'acord amb els informes tècnics que consten a l'expedient, s'acorda:
 
 <!-- pàgina 18 -->
 
-JGL250522 
 
 FV22/009505 de la certificació d'obres núm. 14, d’import 135.718,97 euros. 
 
@@ -535,7 +520,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 19 -->
 
-JGL250522 
 
 Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -561,7 +545,6 @@ Vista la providència d’inici de l’expedient 1473/2022, amb referència cont
 
 <!-- pàgina 20 -->
 
-JGL250522 
 
 Vist l'informe de necessitats emès pel Cap en funcions del cos de la Policia Local de Tiana en data 16 de maig de 2022, mitjançant el qual es justifica la necessitat de la contractació del servei, la no divisió en lots, es determinen els criteris de valoració de les ofertes, la classificació del contractista, el termini d'execució dels treballs i els següents aspectes econòmics: 
 
@@ -579,7 +562,6 @@ Atès que, d’acord amb el disposat per l’article 159 de la LCSP, el present 
 
 <!-- pàgina 21 -->
 
-JGL250522 
 
 previsió de l'apartat sisè es seguirà la tramitació del procediment simplificat. 
 
@@ -598,7 +580,6 @@ Quart. Procedir al tràmit de publicació de la licitació al Perfil del contrac
 
 <!-- pàgina 22 -->
 
-JGL250522 
 
 proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
@@ -630,7 +611,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 23 -->
 
-JGL250522 
 
 # ACORDA: 
 
@@ -660,7 +640,6 @@ Des de la Regidoria es sol·licita:
 
 <!-- pàgina 24 -->
 
-JGL250522 
 
 -         L’aprovació del conveni i l’import establert al conveni de 7.000 euros (IVA inclòs) 
 
@@ -690,7 +669,6 @@ En data 16 de maig de 2022 l'enginyera municipal emet informe favorable :
 
 <!-- pàgina 25 -->
 
-JGL250522 
 
 =" Atès que es tracta d’una activitat recreativa organitzada per una associació cultural, que es du a terme en espais oberts al públic. 
 
@@ -722,7 +700,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels regidors i regi
 
 <!-- pàgina 26 -->
 
-JGL250522 
 
 # **TEMES SOBREVINGUTS.** 
 
@@ -750,7 +727,6 @@ L’Àrea de Promoció Econòmica informa que per a l’organització del Tast T
 
 <!-- pàgina 27 -->
 
-JGL250522 
 
 Vista l’evolució dels ingressos dels darrers anys s’ha fet una previsió i s’ha acordat amb els participants el retorn d’un euro quaranta (1,40 euros), iva inclòs, pel tiquet de celler i d’un euro seixanta (1,60 euros), iva inclòs, pel tiquet de degustació, per la venda de l’ampolla de vi (6€), iva inclòs, prèvia presentació de la factura corresponent. 
 
@@ -777,7 +753,6 @@ Amb aquests antecedents, s’acorda:
 
 <!-- pàgina 28 -->
 
-JGL250522 
 
 3.- Publicar el present acord al Butlletí Oficial de la Província, podent els interessats interposar recurs contenciós administratiu davant la Sala del mateix ordre del Tribunal Superior de Justícia de Catalunya, dins del termini de dos mesos des del dia següent a la seva publicació. 
 

@@ -38,7 +38,6 @@ Nom del document  Calendari d’accés<br>Versió  2<br>Identificador de la pol�
 
 <!-- pàgina 3 -->
 
-Calendari d’accés Versió 2.0 
 
 
 ## **Contingut** 
@@ -56,7 +55,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 4 -->
 
-Calendari d’accés Versió 2.0 
 
 
 ## **Definició de l’eina** 
@@ -83,7 +81,6 @@ Els criteris d’accés utilitzats per determinar el règim d’accés estan est
 
 <!-- pàgina 5 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM 07.02**<br>**Tipus d'accés**|**XAM 07.03**<br>**Motiu de la restricció**|
@@ -100,7 +97,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 6 -->
 
-Calendari d’accés Versió 2.0 
 
 
 ## **Estructura de la informació** 
@@ -126,7 +122,6 @@ Les pautes seguides per analitzar les sèries documentals del calendari i  ident
 
 <!-- pàgina 7 -->
 
-Calendari d’accés Versió 2.0 
 
 
 ## **Calendari d’accés** 
@@ -150,7 +145,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 8 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -166,7 +160,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 9 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -181,7 +174,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 10 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -198,7 +190,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 11 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -214,7 +205,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 12 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -230,7 +220,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 13 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -246,7 +235,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 14 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -263,7 +251,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 15 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -280,7 +267,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 16 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -295,7 +281,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 17 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -310,7 +295,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 18 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -325,7 +309,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 19 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -341,7 +324,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 20 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -357,7 +339,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 21 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -372,7 +353,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 22 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -389,7 +369,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 23 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -404,7 +383,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 24 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -419,7 +397,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 25 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -435,7 +412,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 26 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -449,7 +425,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 27 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -466,7 +441,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 28 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -482,7 +456,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 29 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -496,7 +469,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 30 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -509,7 +481,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 31 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -524,7 +495,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 32 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -541,7 +511,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 33 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -559,7 +528,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 34 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -577,7 +545,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 35 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -593,7 +560,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 36 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -610,7 +576,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 37 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -627,7 +592,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 38 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -642,7 +606,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 39 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -660,7 +623,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 40 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -675,7 +637,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 41 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -691,7 +652,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 42 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|
@@ -706,7 +666,6 @@ Calendari d’accés Versió 2.0
 
 <!-- pàgina 43 -->
 
-Calendari d’accés Versió 2.0 
 
 
 |**XAM**<br>**19.01**|**XAM**<br>**19.04**|**XAM**<br>**10.02.01**|**Xam 10.02.02**|**XAM 07.01**|**XAM 07.02**|**XAM 07.03**|**XAM 07.04**|

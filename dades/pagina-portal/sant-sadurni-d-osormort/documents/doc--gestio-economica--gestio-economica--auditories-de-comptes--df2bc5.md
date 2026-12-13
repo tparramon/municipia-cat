@@ -74,7 +74,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 6 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||4.1.3.|Diputacions ........................................................................................... 93|
 |---|---|---|
@@ -106,7 +105,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 7 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **ABREVIACIONS** 
 
@@ -130,7 +128,6 @@ Els imports que es presenten en els quadres d’aquest informe s’han arrodonit
 
 <!-- pàgina 9 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **1. INTRODUCCIÓ** 
 
@@ -158,7 +155,6 @@ L’àmbit objectiu de l’informe se circumscriu als comptes generals de les co
 
 <!-- pàgina 10 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 - Comptes anuals dels ens locals<sup>1</sup> 
 
@@ -196,7 +192,6 @@ La tramesa dels comptes i estats de l’exercici 2023 està regulada en l’Acor
 
 <!-- pàgina 11 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 de Catalunya han de trametre a la Sindicatura el Compte general per mitjans telemàtics per a l’exercici 2022 i successius, i que modificava els acords anteriors. 
 
@@ -216,7 +211,6 @@ El tractament del Compte general s’ha centrat en els comptes i estats comptabl
 
 <!-- pàgina 12 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Quadre 1. Comptes i estats a considerar segons el tipus d’entitat** 
 
@@ -250,7 +244,6 @@ En qualsevol moment es pot fer el seguiment en temps real de l’estat de situac
 
 <!-- pàgina 13 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 Els condicionants i les limitacions més importants al treball efectuat quant a la presentació i tramesa de comptes i estats anuals, es posen de manifest en les observacions, i fan referència als aspectes següents: 
 
@@ -286,7 +279,6 @@ Existeixen diferències entre el cens dels ens que constitueixen l’àmbit subj
 
 <!-- pàgina 14 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 pals)– que encara figuraven en el RSPLC. Els motius d’aquestes exclusions han estat la supressió del Consell comarcal del Barcelonès, per estar inactives i no haver enviat mai comptes en el cas de les mancomunitats, i la falta d’adscripció o vinculació a una administració pública en el cas dels els dependents. 
 
@@ -314,7 +306,6 @@ Es continua observant l’incompliment reiterat en com a mínim 3 exercicis en e
 
 <!-- pàgina 15 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 #### **Contingut del Compte general** 
 
@@ -344,7 +335,6 @@ Així mateix, s’ha posat de manifest que el 44,25% de les memòries enviades a
 
 <!-- pàgina 16 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 #### 8) Altra documentació 
 
@@ -368,7 +358,6 @@ Hi ha 1 societat anònima que en l’exercici 2023 havia reduït la xifra del pa
 
 <!-- pàgina 17 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 Per altra banda, 5 societats mercantils, que van presentar els comptes dins del termini legal previst, estaven en situació de dissolució perquè havien reduït la xifra del patrimoni net a una quantitat inferior a la meitat del capital social (vegeu els apartats 3.5.3 i 3.5.4). 
 
@@ -394,7 +383,6 @@ Les àrees de despesa que van tenir una major execució pel que fa al pressupost
 
 <!-- pàgina 18 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 Del total de despesa executada pels ajuntaments, la política de benestar comunitari destinada a millorar la qualitat de vida dels veïns és la que va tenir un major pes seguida de la política de serveis de caràcter general (vegeu l’apartat 3.6.1.4). 
 
@@ -422,7 +410,6 @@ Atès que, tot i la millora en quasi 4 punts percentuals respecte a l’any 2022
 
 <!-- pàgina 19 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 En el cas que el justificant de recepció del Compte general que envia la Sindicatura requereixi l’ens a completar la documentació tramesa, es recomana que la resposta sigui com més immediata millor. 
 
@@ -448,7 +435,6 @@ Seria convenient incloure en el document acreditatiu de l’aprovació del Compt
 
 <!-- pàgina 20 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 #### 7) Control financer dels ens dependents 
 
@@ -472,7 +458,6 @@ Els ens locals, al marge del seu volum de població, haurien de prendre les mesu
 
 <!-- pàgina 21 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 #### 11) Integració de processos i optimització del programari 
 
@@ -498,7 +483,6 @@ Per millorar el compliment de les obligacions que tenen els ens locals de presen
 
 <!-- pàgina 22 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 #### 16) Seguretat de la informació 
 
@@ -522,7 +506,6 @@ Per altra banda, atès que l’òrgan responsable del RSPLC ha de fer una anotac
 
 <!-- pàgina 23 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **Als òrgans corresponents** 
 
@@ -548,7 +531,6 @@ S’hi inclou també el treball efectuat per determinar el cens dels ens locals 
 
 <!-- pàgina 24 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **3.1. CENS DE LES ENTITATS DEL SECTOR PÚBLIC LOCAL CATALÀ DE L’EXERCICI 2023** 
 
@@ -586,7 +568,6 @@ En el diagrama 1 es detalla la distribució del sector públic local, per tipus 
 
 <!-- pàgina 25 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ##### **Diagrama 1. Sector públic local català. Exercici 2023** 
 
@@ -600,7 +581,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 26 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 En els apartats següents es detalla quina ha estat la variació del cens en relació amb el de l’any 2022 i la inscripció al RSPLC o no dels ens que conformen aquests cens. Algunes de les entitats dependents dels ens locals i tractades en el Compte general poden no constar inscrites en el Registre esmentat, de la mateixa manera que no tots els consorcis inscrits en el Registre consten adscrits a una corporació local.<sup>6</sup> 
 
@@ -634,7 +614,6 @@ El detall de les variacions en el cens per tipus d’ens dependent adscrit o vin
 
 <!-- pàgina 27 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ànim de lucre vinculada a un ens local en aplicació de la LOEPSF) i una modificació del percentatge de participació d’un ens local en el capital social d’una societat mercantil local encara que aquests canvis no suposin una alta o una baixa efectives en el nombre total d’ens. 
 
@@ -652,7 +631,6 @@ Hi ha diferències entre el cens de les entitats que constitueix l’àmbit subj
 
 <!-- pàgina 28 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Quadre 4. Diferències del cens utilitzat en l’informe respecte als ens del Registre del sector públic local de Catalunya** 
 
@@ -699,7 +677,6 @@ Continuen inscrites en el RSPLC 7 mancomunitats de municipis que no han enviat m
 
 <!-- pàgina 29 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 la seva dissolució; es detallen en l’annex 4.2.2 i es mostren distribuïdes territorialment en el mapa següent: 
 
@@ -721,7 +698,6 @@ La Llei de règim jurídic del sector públic estableix que els estatuts dels co
 
 <!-- pàgina 30 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 hi ha 6 consorcis que no han informat de la seva adscripció, 6 menys que en l’exercici 2022. En l’annex 4.2.3 es mostra el detall d’aquests consorcis. 
 
@@ -757,7 +733,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 31 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 Quant a les entitats sense ànim de lucre incloses en l’àmbit d’aplicació de la LOEPSF, el cens del Compte general de l’exercici 2023 inclou 71 entitats (64 vinculades a ajuntaments, 1 vinculada a un consell comarcal, 5 vinculades a diputacions i la restant, vinculada a l’Àrea Metropolitana de Barcelona), 2 més que en l’exercici anterior. 
 
@@ -795,7 +770,6 @@ El grau de presentació del Compte general dels ens locals a 15 d’octubre del 
 
 <!-- pàgina 32 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Quadre 7. Grau de presentació del Compte general a 15 d’octubre del 2024. Exercici 2023** 
 
@@ -826,7 +800,6 @@ Pel que fa als ajuntaments, els resultats de la tramesa dels comptes generals de
 
 <!-- pàgina 33 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Quadre 8. Grau de tramesa dins de termini del Compte general dels municipis, per estrats de població** 
 
@@ -860,7 +833,6 @@ En el gràfic següent es mostra el nombre de comptes lliurats complets, incompl
 
 <!-- pàgina 34 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Gràfic 1. Situació del lliurament del Compte general del 2023 dels municipis catalans per estrats de població dins de termini** 
 
@@ -876,7 +848,6 @@ La distribució territorial per demarcació provincial posa de manifest que els 
 
 <!-- pàgina 35 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Mapa 2. Lliurament dins de termini del Compte general dels municipis per àmbit provincial** 
 
@@ -892,7 +863,6 @@ El percentatge de lliurament del Compte general dels municipis catalans a 15 d�
 
 <!-- pàgina 36 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Mapa 3. Lliurament dins de termini del Compte general del 2023 dels municipis catalans, per comarques** 
 
@@ -912,7 +882,6 @@ Per altra banda, només 2 comarques han situat el lliurament dels comptes dels s
 
 <!-- pàgina 37 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 En el mapa següent es mostra gràficament la informació sobre el lliurament del Compte general dels municipis catalans a 15 d’octubre del 2024, amb el detall de si els comptes s’han lliurat complets, incomplets o no han estat lliurats a la Sindicatura. 
 
@@ -930,7 +899,6 @@ El detall dels resultats de la presentació del Compte general per municipi i co
 
 <!-- pàgina 38 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **3.2.2. Evolució en el lliurament** 
 
@@ -954,7 +922,6 @@ La Sindicatura ha continuat portant a terme una sèrie d’accions per promoure 
 
 <!-- pàgina 39 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ##### **Diagrama 2. Accions per promoure la tramesa del Compte general de l’exercici 2023** 
 
@@ -968,7 +935,6 @@ Font: Elaboració pròpia. Nota: La data límit del lliurament del Compte genera
 
 <!-- pàgina 40 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 En l’exercici 2023, les diputacions i l’entitat metropolitana han mantingut el mateix nivell de lliurament que l’any anterior. La resta d’ens, excepte les mancomunitats de municipis, han incrementat de forma considerable el nivell de lliurament del Compte general. 
 
@@ -1012,7 +978,6 @@ L’incompliment de lliurament del conjunt de municipis es va situar en un 28,51
 
 <!-- pàgina 41 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 plidors en el lliurament del Compte general de l’exercici 2023; van superar el percentatge del 30% de comptes no lliurats. 
 
@@ -1051,7 +1016,6 @@ Els ens locals que no han tramès el Compte general dins de termini es detallen 
 
 <!-- pàgina 42 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 |Consell comarcal|Població|Consell comarcal|Població|
 |---|---|---|---|
@@ -1092,7 +1056,6 @@ Hi ha una sèrie d’ens que, reiteradament, no han tramès el Compte general di
 
 <!-- pàgina 43 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 posteriorment hagin pogut lliurar o completar la tramesa. En el quadre següent es detalla la situació per tipus d’ens: 
 
@@ -1122,7 +1085,6 @@ Pel que fa a les mancomunitats de municipis, n’hi ha 8 que, a 31 de desembre d
 
 <!-- pàgina 44 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ##### **Mapa 5. Mancomunitats de municipis que no han enviat el Compte general dels exercicis 2021, 2022 i 2023** 
 
@@ -1138,7 +1100,6 @@ El detall dels exercicis dels comptes que no s’han lliurat a la Sindicatura es
 
 <!-- pàgina 45 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Quadre 12. Mancomunitats de municipis i comptes generals pendents de lliurar a la Sindicatura de Comptes a 31.12.2024** 
 
@@ -1174,7 +1135,6 @@ El Compte general s’ha de sotmetre al Ple de la corporació, perquè, si s’e
 
 <!-- pàgina 46 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ##### **Diagrama 3. Procediment d’aprovació del Compte general de l’exercici 2023** 
 
@@ -1205,7 +1165,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 47 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 Les mancomunitats de municipis són el grup que més ha incomplert el termini d’aprovació del Compte general de l’exercici 2023, en un 27,27% dels casos; seguit dels consells comarcals en un 12,90%, les entitats municipals descentralitzades en un 10,20% i els ajuntaments en un 8,71%. Tots els ens locals, a excepció de les entitats municipals descentralitzades, han experimentat un empitjorament respecte als resultats de l’exercici anterior, que en el cas de les mancomunitats de municipis ha estat de quasi 6 punts percentuals. 
 
@@ -1223,7 +1182,6 @@ En el gràfic següent es mostren, per separat, les dades acumulades dels compte
 
 <!-- pàgina 48 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Gràfic 4. Comparació entre la data d’aprovació i la data de lliurament. Exercici 2023** 
 
@@ -1256,7 +1214,6 @@ En tots els grups d’entitats s’ha reduït el període entre l’aprovació i
 
 <!-- pàgina 49 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 L’Ajuntament de Torroella de Montgrí va ser el primer a lliurar el Compte general a la Sindicatura; el Compte va entrar al Registre general de la Sindicatura el 7 de maig del 2024, 5 dies després que el Ple l’hagués aprovat. Els primers comptes de l’exercici 2022 havien entrat el 18 d’abril del 2023. 
 
@@ -1308,7 +1265,6 @@ Clau: ELP: Estat de liquidació del pressupost; ERT: Estat del romanent de Treso
 
 <!-- pàgina 51 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 El 81,35% (637/783) ens locals sotmesos a la ICAL que han lliurat el Compte general dins de termini aplicaven el model normal. 
 
@@ -1344,7 +1300,6 @@ El 42,79% (92/215) dels ens locals sotmesos al Pla general de comptabilitat (PGC
 
 <!-- pàgina 52 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **3.3.2.2.** **_Comptes generals incomplets_** 
 
@@ -1381,7 +1336,6 @@ La distribució percentual de les causes que han fet que els comptes lliurats es
 
 <!-- pàgina 53 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Gràfic 5. Distribució percentual de les causes d’incompleció del Compte general. Exercici 2023** 
 
@@ -1407,7 +1361,6 @@ Per altra banda, tot i no comportar la incompleció del Compte general, en 24 ca
 
 <!-- pàgina 54 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 que contenien els fitxers en format PDF no eren completes, es referien a annexos no enviats a la Sindicatura, o no seguien correctament les normes i els models establerts pel Pla general de comptabilitat pública adaptat a l’Administració local. A tots els ens afectats se’ls va comunicar aquesta circumstància. 
 
@@ -1449,7 +1402,6 @@ Per altra banda, en la revisió dels fitxers tramesos amb la informació de la M
 
 <!-- pàgina 55 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 A partir del Compte general de l’exercici 2017, a més, els municipis amb més de 50.000 habitants i els ens supramunicipals també havien d’incloure en la Memòria del Compte general la informació sobre el cost de les activitats (nota 26 del model normal de la Memòria) i els indicadors de gestió (nota 27 del model normal de la Memòria), almenys per als serveis i les activitats que es financin amb taxes o preus públics. 
 
@@ -1485,7 +1437,6 @@ Respecte de la informació sobre els indicadors de gestió, el 42,86% (9/21) del
 
 <!-- pàgina 56 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 En l’annex 4.6.1 es mostra la llista dels 37 ens locals que no han inclòs ni la informació relativa al cost de les activitats ni la relativa a indicadors de gestió en la Memòria que han enviat a la Sindicatura. 
 
@@ -1529,7 +1480,6 @@ El grau de tramesa de la informació de tresoreria és la que presenta, globalme
 
 <!-- pàgina 57 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **3.3.2.3.** **_Altra documentació_** 
 
@@ -1564,7 +1514,6 @@ El lliurament d’ambdues memòries continua essent baix, sobretot en els ens su
 
 <!-- pàgina 58 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 En el cas dels ajuntaments, 23 superaven els 50.000 habitants l’exercici 2023, 21 dels quals han lliurat el Compte general dins de termini. L’Ajuntament del Prat de Llobregat i els consells comarcals de l’Alt Camp, de l’Anoia, del Bages, del Baix Ebre, del Pla de l’Estany, del Pla d’Urgell i de la Terra Alta, no van lliurar cap de les 2 memòries, que representen el 4,76% (1/21) i el 22,58% (7/31), respectivament. 
 
@@ -1590,7 +1539,6 @@ Del conjunt de 37 ens locals que no havien enviat l’informe d’auditoria, hi 
 
 <!-- pàgina 59 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Quadre 22. Nombre d’entitats dependents sense l’informe d’auditoria dels seus comptes anuals** 
 
@@ -1636,7 +1584,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 60 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 En l’annex 4.6.3 es mostren els ens locals que no han inclòs en la tramesa del Compte general dins de termini l’auditoria dels comptes d’alguna de les entitats dependents o de totes amb indicació del nom de l’entitat dependent afectada. En el cas dels ajuntaments únicament es mostren els municipis amb més de 50.000 habitants. 
 
@@ -1660,7 +1607,6 @@ El 15 d’octubre del 2024, el grau de lliurament dels comptes anuals consolidat
 
 <!-- pàgina 61 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Quadre 23. Grau de lliurament dels comptes anuals consolidats dels ens locals obligats a enviar-los a 15 d’octubre del 2024. Exercici 2023** 
 
@@ -1694,7 +1640,6 @@ Per complir l’objectiu de millorar la formulació dels comptes anuals, com en 
 
 <!-- pàgina 62 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 dels ens subjectes al règim públic local i formulats d’acord amb el Pla de comptabilitat pública adaptat a l’Administració local. 
 
@@ -1730,7 +1675,6 @@ El nombre de comptes generals de l’exercici 2023 que les entitats van enviar a
 
 <!-- pàgina 63 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Quadre 25. Nombre d’ens locals amb incidències en el Compte general de l’exercici 2023** 
 
@@ -1771,7 +1715,6 @@ A tots els municipis de més de 50.000 habitants que han lliurat el Compte gener
 
 <!-- pàgina 64 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Quadre 26. Municipis amb incidències en el Compte general de l’exercici 2023 per estrats de població** 
 
@@ -1802,7 +1745,6 @@ S’ha analitzat la distribució del nombre d’incidències respecte a les dife
 
 <!-- pàgina 65 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Quadre 27. Anàlisi de les incidències, per aplicació informàtica** 
 
@@ -1844,7 +1786,6 @@ El resum de les entitats que han presentat el resultat pressupostari de l’exer
 
 <!-- pàgina 66 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 generals i amb les desviacions negatives i positives de l’exercici es mostra en el quadre següent, per tipus d’ens: 
 
@@ -1891,7 +1832,6 @@ Tots els ens esmentats haurien d’haver actuat tal com indica la normativa, i e
 
 <!-- pàgina 67 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 despeses generals negatiu, hauria d’haver reduït la despesa en el pressupost de l’exercici en curs fins a igualar el dèficit. Si això no hagués estat possible o fos insuficient, hauria d’haver concertat una operació de crèdit per una quantia igual a la del dèficit produït. En cas que aquestes mesures per cobrir tot el romanent negatiu per a despeses generals no s’haguessin adoptat s’hauria d’haver aprovat el pressupost de l’exercici següent amb un superàvit inicial amb una quantia no inferior al dèficit esmentat. 
 
@@ -1927,7 +1867,6 @@ Les 3 societats limitades ja estaven en aquesta situació l’exercici 2022.
 
 <!-- pàgina 68 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 De les 4 societats mercantils del quadre anterior, 3 estan participades íntegrament per ajuntaments i la societat Parc Audiovisual de Catalunya, SL, està participada en un 80% per l’Ajuntament de Terrassa. 
 
@@ -1963,7 +1902,6 @@ L’agregació inclou els ens locals que han tramès els comptes a la Sindicatur
 
 <!-- pàgina 69 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 El grau de presentació del Compte general dins de termini i a l’esmentada data es mostra en el quadre següent: 
 
@@ -2009,7 +1947,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 70 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Quadre 34. Agregat de la liquidació del pressupost de despeses dels ens locals, els organismes autònoms i els consorcis tramesos a 31 de desembre del 2024** 
 
@@ -2042,7 +1979,6 @@ En el cas de l’agregació de la liquidació pressupostària de les despeses se
 
 <!-- pàgina 71 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **3.6.1.1.** **_Liquidació del pressupost d’ingressos_** 
 
@@ -2076,7 +2012,6 @@ Els ajuntaments és el grup que presenta un índex d’execució pressupostària
 
 <!-- pàgina 72 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Quadre 36. Índex d’execució del pressupost d’ingressos i de realització dels cobraments** 
 
@@ -2123,7 +2058,6 @@ Estrat 1: Municipis de més de 500.000 habitants. Estrat 2: Municipis de 100.001
 
 <!-- pàgina 73 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 El gràfic següent mostra el grau de dependència de les subvencions dels municipis per estrats de població; el grup de municipis més petits és el que mostra, en conjunt, un major grau de dependència. 
 
@@ -2161,7 +2095,6 @@ Imports en euros. Font: Elaboració pròpia.
 
 <!-- pàgina 74 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 Les previsions inicials del pressupost de despeses van ascendir a 14.713,73 M€ i es van veure modificades en un 33,41%. En el cas de les mancomunitats de municipis aquest índex de modificació assoleix el 186,06%.El pressupost definitiu de despeses va ser de 19.629,90 M€ i les obligacions reconegudes en l’exercici 2024, de 14.816,62 M€, de les quals es va pagar el 88,81%. 
 
@@ -2188,7 +2121,6 @@ Respecte al pes que representen les diferents despeses en la liquidació del pre
 
 <!-- pàgina 75 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Quadre 40. Estructura de la liquidació del pressupost de despeses** 
 
@@ -2236,7 +2168,6 @@ Estrat 1: Municipis de més de 500.000 habitants. Estrat 2: Municipis de 100.001
 
 <!-- pàgina 76 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 L’exercici 2023, la despesa total per habitant del conjunt de municipis va ser de 1.565,54 €, quasi 81 € més que l’any 2022. Aquesta despesa creix a mesura que disminueix la població, a excepció de l’estrat 1, corresponent a l’Ajuntament de Barcelona i l’estrat 5, dels municipis de 5001 a 20.000 habitants. En el gràfic següent es mostra la despesa per habitant per cadascun dels estrats considerats. 
 
@@ -2262,7 +2193,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 77 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **3.6.1.3.** **_Resultat pressupostari ajustat_** 
 
@@ -2299,7 +2229,6 @@ En aquest apartat es mostra l’agregat de les despeses executades segons les fi
 
 <!-- pàgina 78 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 - Àrea de despesa 1, Serveis públics bàsics. Inclou totes les despeses originades pels serveis públics bàsics que, amb caràcter obligatori, han de prestar els ens locals<sup>16</sup> classificades en 4 polítiques de despesa: la de seguretat i mobilitat ciutadana, la d’habitatge i urbanisme, la de benestar comunitari i la de medi ambient. 
 
@@ -2323,7 +2252,6 @@ L’execució de la despesa de les 6 àrees descrites en els paràgrafs anterior
 
 <!-- pàgina 79 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Quadre 43. Agregat de la liquidació del pressupost de despeses dels ens locals, per àrees dels comptes tramesos a 31 de desembre del 2024** 
 
@@ -2358,7 +2286,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 80 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 Les despeses executades de cada àrea en relació amb les previstes i el percentatge d’execució, es mostra en el gràfic següent: 
 
@@ -2376,7 +2303,6 @@ El conjunt dels ajuntaments van destinar més recursos, el 14%, a les actuacions
 
 <!-- pàgina 81 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Gràfic 12. Distribució de la despesa executada per política en els ajuntaments. Exercici 2023** 
 
@@ -2394,7 +2320,6 @@ La distribució de les despeses executades en cada àrea pels 851 ajuntaments i 
 
 <!-- pàgina 82 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Quadre 44. Agregat de la liquidació del pressupost en els ajuntaments i els seus ens dependents dels comptes tramesos a 31 de desembre del 2024, per àrees de despesa i per estrats de població** 
 
@@ -2433,7 +2358,6 @@ Estrat 1. Municipis de més de 500.000  Estrat 2. Municipis de 100.001 a 500.000
 
 <!-- pàgina 83 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 
 <!-- Start of picture text -->
@@ -2445,7 +2369,6 @@ Font: Elaboració pròpia. Clau: Àrea 1: Serveis públics bàsics. Àrea 2: Act
 
 <!-- pàgina 84 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 Els municipis de 5.001 a 20.000 habitants són els que van destinar més despeses del seu pressupost a la prestació dels serveis públics bàsics a què els obliga la normativa,<sup>17</sup> el 40,50% en conjunt. Tot i això, 4 municipis no van arribar a dedicar-hi el 20% del seu pressupost total. 
 
@@ -2467,7 +2390,6 @@ En els gràfics següents es mostra la despesa total per habitant per cadascun d
 
 <!-- pàgina 85 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Gràfic 14. Despesa total per habitant en serveis públics bàsics dels municipis, per estrats de població (àrea 1)** 
 
@@ -2497,7 +2419,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 86 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ##### **Gràfic 17. Despesa total per habitant en actuacions de caràcter econòmic dels municipis, per estrats de població (àrea 4)** 
 
@@ -2525,7 +2446,6 @@ En aquest apartat es mostra l’agregat del romanent de tresoreria per a despese
 
 <!-- pàgina 87 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 L’agregat del romanent de tresoreria per a despeses generals, un cop ajustat el romanent de tresoreria amb els saldos de dubtós cobrament i l’excés de finançament afectat, dels 949 ens locals que han presentat un romanent de tresoreria per a despeses generals positiu ascendeix a 2.731,17 M€; en el quadre següent es mostra, per tipus d’ens locals: 
 
@@ -2555,7 +2475,6 @@ En el quadre següent es detallen els 821 municipis que tenien un romanent de tr
 
 <!-- pàgina 88 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Quadre 46. Agregat del romanent de tresoreria per a despeses generals positiu dels municipis per estrats de població dels comptes tramesos a 31 de desembre del 2024** 
 
@@ -2586,7 +2505,6 @@ Els imports agregats dels 32 ens que tenien el romanent de tresoreria per a desp
 
 <!-- pàgina 89 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Quadre 47. Agregat dels romanents de tresoreria per a despeses generals negatius dels ens locals tramesos a 31 de desembre del 2024** 
 
@@ -2629,7 +2547,6 @@ En el quadre següent es mostra el resultat economicopatrimonial agregat obtingu
 
 <!-- pàgina 90 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 **Quadre 49. Agregat del resultat economicopatrimonial dels ens locals, tramesos a 31 de desembre del 2024** 
 
@@ -2773,7 +2690,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 95 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **4.2. CONCILIACIÓ DEL CENS AMB EL REGISTRE DEL SECTOR PÚBLIC LOCAL DE CATALUNYA** 
 
@@ -2819,7 +2735,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 96 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 |Codi RSPLC|Nom del consorci|
 |---|---|
@@ -2847,7 +2762,6 @@ Font: Registre del sector públic local de Catalunya.
 
 <!-- pàgina 97 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **4.2.2. Mancomunitats de municipis inactives. Exercici 2023** 
 
@@ -2882,7 +2796,6 @@ Font: Registre del sector públic local de Catalunya.
 
 <!-- pàgina 98 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **4.2.4. Societats municipals no vinculades a cap administració pública. Exercici** 
 
@@ -2922,7 +2835,6 @@ Font: Registre del sector públic local de Catalunya.
 
 <!-- pàgina 99 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **4.2.6. Entitats sense ànim de lucre no inscrites en el Registre del sector públic local de Catalunya. Exercici 2023** 
 
@@ -2974,7 +2886,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 100 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3029,7 +2940,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 101 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3084,7 +2994,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 102 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3138,7 +3047,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 103 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3191,7 +3099,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 104 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3247,7 +3154,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 105 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3303,7 +3209,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 106 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3360,7 +3265,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 107 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3415,7 +3319,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 108 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3470,7 +3373,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 109 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3525,7 +3427,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 110 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incompl|ets|No lliur|ats|
 |---|---|---|---|---|---|---|---|---|
@@ -3580,7 +3481,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 111 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3635,7 +3535,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 112 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3690,7 +3589,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 113 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3745,7 +3643,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 114 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3800,7 +3697,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 115 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3855,7 +3751,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 116 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3910,7 +3805,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 117 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3965,7 +3859,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 118 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -4018,7 +3911,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 119 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -4070,7 +3962,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 120 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -4125,7 +4016,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 121 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -4180,7 +4070,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 122 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -4233,7 +4122,6 @@ Clau: C: Comptes lliurats complets, I: Comptes lliurats incomplets; N: Comptes n
 
 <!-- pàgina 123 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 |Municipi|Municipi|Municipi|
 |---|---|---|
@@ -4278,7 +4166,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 124 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 |Municipi|Municipi|Municipi|
 |---|---|---|
@@ -4339,7 +4226,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 125 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **4.5. MANCOMUNITATS DE MUNICIPIS QUE NO HAN ENVIAT EL COMPTE GENERAL DELS EXERCICIS 2021, 2022 I 2023** 
 
@@ -4361,7 +4247,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 126 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **4.6. CONTINGUT DEL COMPTE GENERAL** 
 
@@ -4410,7 +4295,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 127 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **4.6.2. Tramesa dins de termini de les memòries previstes en l’article 211 del text refós de la Llei reguladora de les hisendes locals** 
 
@@ -4456,7 +4340,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 128 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 |Ens|Població|Cost i rendiment dels<br>serveis públics|Grau de compliment<br>d’objectius programats|
 |---|---|---|---|
@@ -4501,7 +4384,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 129 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 |Ens|Població|Cost i rendiment dels<br>serveis públics|Grau de compliment<br>d’objectius programats|
 |---|---|---|---|
@@ -4538,7 +4420,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 130 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **4.6.3. Ens locals que no han inclòs en la tramesa del Compte general l’auditoria dels comptes de les entitats dependents** 
 
@@ -4580,7 +4461,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 131 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 |Ens|Població|
 |---|---|
@@ -4628,7 +4508,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 132 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 |Ens|Població|Tramesa dels<br>comptes i estats<br>consolidats|Tramesa de la Memòria<br>consolidada|
 |---|---|---|---|
@@ -4674,7 +4553,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 133 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 |Ens|Població|Tramesa dels<br>comptes i estats<br>consolidats|Tramesa de la Memòria<br>consolidada|
 |---|---|---|---|
@@ -4719,7 +4597,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 134 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||Import del resultat<br>|
 |---|---|
@@ -4765,7 +4642,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 135 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 |Ens|Import del resultat<br>pressupostari ajustat|
 |---|---|
@@ -4810,7 +4686,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 136 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||Import del resultat<br>|
 |---|---|
@@ -4856,7 +4731,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 137 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 |Ens|Import del resultat<br>pressupostari ajustat|
 |---|---|
@@ -4899,7 +4773,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 138 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 |Ens|Import del resultat<br>pressupostari ajustat|
 |---|---|
@@ -4936,7 +4809,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 139 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **4.7.2. Ens locals amb romanent de tresoreria per a despeses generals negatiu** 
 
@@ -4980,7 +4852,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025
 
 <!-- pàgina 140 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ||Import del romane<br>per a despese|nt de tresoreria<br>s generals|
 |---|---|---|
@@ -5063,7 +4934,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 143 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 9/2025 
 
 ### **APROVACIÓ DE L’INFORME** 
 

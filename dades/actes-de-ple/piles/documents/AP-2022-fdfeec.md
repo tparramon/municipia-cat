@@ -76,7 +76,6 @@ Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -106,7 +105,6 @@ Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -147,7 +145,6 @@ Tercer.- Publicar aquesta resolució en el Butlletí Oficial de la Província de
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -186,7 +183,6 @@ La legislació aplicable és la següent:
 **Primer.** Aprovar l’expedient de contractació de Pavimentació i serveis al Carrer Plantada de Biure de Gaià. mitjançant procediment obert simplificat, amb pressupost base de licitació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -215,7 +211,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -255,7 +250,6 @@ Càlculs:
 - **Total cost 2022: 16.119,63 €** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -292,7 +286,6 @@ S'aprova per unanimitat
 L’Associació de Micropobles de Catalunya, a proposta de la Junta de l’Associació, ha proposat modificar els estatuts vigents de l’entitat que daten del 2008, per adaptar-los a la realitat social i administrativa actual i facilitar la tasca de l’Associació que els últims anys s’ha vist incrementada per la pròpia activitat i les relacions institucionals. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -325,7 +318,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -362,7 +354,6 @@ post covid19 La Xarxa de Turisme Sostenible - XatsConca és un punt de trobada d
 col·lectiu per fer front a la nova realitat turística amb criteris de sostenibilitat que permetin preservar els valors culturals, socials i mediambientals. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -399,7 +390,6 @@ Atès que  l’Ajuntament de Les Piles, en endavant l’AJUNTAMENT, no disposa d
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -436,7 +426,6 @@ Atès que el dia 25 de juliol de 1989 el Ple del Consell Comarcal, va acordar la
 **Tercer.-** Facultar l’Alcaldia- Presidència per la signatura del conveni i per dur a terme les actuacions que calguin per donar compliment als presents acords. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -465,7 +454,6 @@ El Consell Comarcal, en el desplegament de la seva actuació del serveis inform�
 ### **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -504,7 +492,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 **10.** PROPOSTA D'APROVACIÓ INICIAL 'MODIFICACIÓ CRÈDIT EXTRAORDINARI I SUPLEM 01/2022' 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -541,7 +528,6 @@ _El resum per capítols del pressupost consolidat vigent amb les modificacions p
 ### _2. Compliment de l’estabilitat pressupostària_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -574,7 +560,6 @@ _4.1. El volum de deute viu estimat a 31 de desembre de l’exercici en curs, en
 _4.2. El nivell de deute és d’un 1,20%, i per tant, estaria per sota del 110% dels ingressos corrents, límit previst segons l'article 53 del Text refós de la Llei reguladora de les hisendes locals. Per la qual cosa, es compleix l'objectiu del deute públic._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -599,7 +584,6 @@ _5. El Pressupost general de l’exercici 2022, incorporant la modificació de c
 7. L’article 47.1 de la LBRL disposa que els acords de les corporacions locals s’adopten com a regla general, per majoria simple dels membres presents. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -628,7 +612,6 @@ Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç 
 18. L’article 169 del TRLRHL disposa que   l’expedient s’ha de publicar al BOP i al tauler d'anuncis durant quinze dies perquè els interessats el puguin examinar i puguin formular-hi reclamacions. L’expedient es considerarà definitivament aprovat  si en el termini d’exposició al públic no es presenten reclamacions; en cas contrari, el Ple disposarà d’un mes per resoldreles. Quan la modificació estigui aprovada definitivament caldrà publicar el pressupost modificat resumit per capítols, al BOP i al tauler d'anuncis. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -663,7 +646,6 @@ S'aprova per unanimitat
 4. La intervenció ha elaborat l’informe definitiu relatiu a l’auditoria del registre de factures per a l’ exercici 2020 d’acord amb allò que disposa l’article 12 de la Llei 25/2013, de 27 de desembre, d'impuls de la factura electrònica i creació del registre comptable de factures en el Sector Públic. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -698,7 +680,6 @@ Donant compliment a l’art. 12 de la Llei 25/2013, de 27 de desembre, d'impuls 
 ### **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -731,7 +712,6 @@ El PACF inclourà totes aquelles actuacions que derivin d'una obligació i aquel
 ### **En conseqüència, S'ACORDA:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -766,7 +746,6 @@ S’haurà de trametre el Pla a l’òrgan interventor que valorar la seva adequ
 1. L’estat d’execució del pla d’acció és el que consta a l’annex 1. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -787,14 +766,12 @@ Sense cap més tema a tractar es tanca la sessió
 Secretaria interventora Alcalde President Sílvia Pomés Roset Llorenç Montalà Balcells 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
 <!-- pàgina 24 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -839,7 +816,6 @@ Càlculs:
 - <mark>43,20 m</mark><sup>3</sup> <mark>/dia dotació de reserva x 0,3867 €/m</mark><sup>3</sup> <mark>x 365 dies = 6.097,49 €</mark> 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -868,7 +844,6 @@ Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç 
 Montblanc, a data de la signatura electrònica. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -924,7 +899,6 @@ El finançament de la despesa serà el següent:
 El finançament de la despesa serà el següent: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -981,7 +955,6 @@ El finançament de la despesa serà el següent:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -1054,7 +1027,6 @@ INGRESSOS  DESPESES<br>previsions  modificacions de  previsions  crèdits  modif
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -1076,7 +1048,6 @@ Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -1121,7 +1092,6 @@ Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -1138,7 +1108,6 @@ Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```
 
@@ -1159,6 +1128,5 @@ Annex 1 del punt 13
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sílvia Pomés Roset - DNI ** (SIG) el dia 14/03/2022 a les 14:44:36 i Llorenç Montalà Balcells - DNI ** (SIG) el dia 14/03/2022 a les 14:45:52
 ```

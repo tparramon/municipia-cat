@@ -46,7 +46,6 @@ Les característiques de la plaça objecte d’estabilització d’aquesta convo
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE BASSELLA 
 
 - Habilitació: DA 6a/8a Llei 20/2021 
 
@@ -98,7 +97,6 @@ b) Posseir la capacitat funcional per al desenvolupament de les tasques i l’ex
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE BASSELLA 
 
 c) Tenir complerts setze anys i no excedir, si escau, l’edat màxima de jubilació forçosa. 
 
@@ -120,7 +118,6 @@ g)En el cas de persones aspirants que no tinguin la nacionalitat espanyola i no 
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE BASSELLA 
 
 superar, com a fase prèvia, una prova o l’exercici de coneixements orals i escrits de llengua castellana. 
 
@@ -148,7 +145,6 @@ Les instàncies també es podran presentar en qualsevol de les formes admeses pe
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE BASSELLA 
 
 presentades per aquesta via, cal avisar dins del termini de dos dies naturals posteriors a la presentació de la instància, enviant un correu electrònic a l’adreça <u>ajuntament@bassella.ddl.net</u> adjuntant la sol·licitud degudament registrada. 
 
@@ -180,7 +176,6 @@ La sol·licitud i tota documentació adjunta ha de presentar-se dins el termini 
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE BASSELLA 
 
 # presentació d’instàncies indicat en la Base 4a. 
 
@@ -206,7 +201,6 @@ Es publicaran el nom i cognoms de les persones aspirants admeses i excloses i el
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE BASSELLA 
 
 El Tribunal qualificador del procés selectiu serà col·legiat i la seva composició s’haurà d’ajustar als principis d’imparcialitat i professionalitat dels seus membres, i es tendirà, així mateix, a la paritat entre home i dona. 
 
@@ -236,7 +230,6 @@ D’acord amb el principi d’unitat d’acte en l’actuació dels òrgans col�
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE BASSELLA 
 
 finalitzar-la. 
 
@@ -262,7 +255,6 @@ Durant la realització de la fase prèvia - les proves de català/castellà – 
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DE BASSELLA 
 
 aspirants no podran fer ús de telèfons mòbils ni altres mitjans de comunicació amb tercers ni amb l’exterior, ni podran sortir del recinte on es duguin a terme. L’incompliment d’aquestes normes o bé les actituds de falta de respecte o consideració envers la resta de persones aspirants del procés selectiu o envers el propi Tribunal qualificador comportaran l’expulsió de la persona aspirant en qüestió de forma immediata del procés selectiu, la qual cosa es farà constar de forma expressa en l’acta emesa pel Tribunal qualificador. 
 
@@ -296,7 +288,6 @@ Resten exemptes de la realització d’aquesta prova les persones aspirants que
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DE BASSELLA 
 
 acreditin documentalment, fins el moment de la realització d’aquesta prova, estar en possessió dels coneixements de llengua castellana del nivell requerit i es consideraran com a aptes. 
 
@@ -334,7 +325,6 @@ Per acreditar els treballs realitzat en l’empresa privada caldrà aportar com 
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DE BASSELLA 
 
 es tindran en compte aquells que tinguin relació directa amb les funcions del lloc de treball a proveir i la persona aspirant haurà de presentar l’informe de vida laboral, una declaració responsable dels treballs realitzats acompanyats de documentació acreditativa d’aquests. 
 
@@ -370,7 +360,6 @@ Certificat de nivell de coneixements de llengua catalana 3 punt <u>superior a l�
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT DE BASSELLA 
 
 convocatòria ~~ACTIC o equivalent 1 punt~~ 
 
@@ -400,7 +389,6 @@ En cas d’empat, en el resultat final de la valoració dels mèrits, se selecci
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT DE BASSELLA 
 
 En cap cas, el tribunal podrà proposar el nomenament d’un nombre d’aspirants seleccionats superior al de les places convocades. 
 
@@ -426,7 +414,6 @@ _“El senyor/La senyora (nom i cognoms), amb domicili a (població, carrer, nú
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT DE BASSELLA 
 
 Així mateix, la persona aspirant que no posseeixi la nacionalitat espanyola haurà de presentar declaració responsable de no estar sotmesa a sanció disciplinària o condemna penal que impossibiliti l’accés a la funció pública en el seu estat d’origen, segons el model que figura a continuació: 
 
@@ -450,7 +437,6 @@ Mentre estigui constituït, el Tribunal qualificador està facultat per resoldre
 
 <!-- pàgina 15 -->
 
-AJUNTAMENT DE BASSELLA 
 
 constitució del Tribunal qualificador i després que aquest hagi efectuat la seva proposta aquesta facultat correspondrà al president. 
 
@@ -484,7 +470,6 @@ Correspon als aspirants l’obligació de facilitar i actualitzar en tot moment 
 
 <!-- pàgina 16 -->
 
-AJUNTAMENT DE BASSELLA 
 
 En el cas de no poder-hi contactar, el candidat o candidata mantindrà la seva posició a la borsa per ulteriors necessitats i es contactarà amb la persona següent de la llista. 
 
@@ -512,7 +497,6 @@ Setè. Quan la persona aspirant finalitzi el contracte mantindrà la seva posici
 
 <!-- pàgina 17 -->
 
-AJUNTAMENT DE BASSELLA 
 
 Vuitè. En els casos en què en finalitzar, hi hagi un informe negatiu de la persona responsable del servei on hagi estat destinada, la persona aspirant deixarà de formar part de la borsa de treball. 
 
@@ -556,7 +540,6 @@ Contra els actes i resolucions del Tribunal qualificador, en tant que es tracta 
 
 <!-- pàgina 18 -->
 
-AJUNTAMENT DE BASSELLA 
 
 # **ANNEX 1_ MODEL INSTÀNCIA** 
 
@@ -600,7 +583,6 @@ La notificació electrònica es practicarà mitjançant compareixença a la Seu 
 
 <!-- pàgina 19 -->
 
-AJUNTAMENT DE BASSELLA 
 
 # **EXPOSO** 
 
@@ -635,7 +617,6 @@ Altres requisits exigits a les Bases per a la plaça _(_ si n’hi ha _) .......
 
 <!-- pàgina 20 -->
 
-AJUNTAMENT DE BASSELLA 
 
 # **DADES PERSONALS** 
 

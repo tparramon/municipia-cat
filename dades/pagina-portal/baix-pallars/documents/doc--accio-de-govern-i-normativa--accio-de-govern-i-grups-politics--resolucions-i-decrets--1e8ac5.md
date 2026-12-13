@@ -76,7 +76,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 2, En el supòsit a què fa referència l'apartat 1, les noves edificacions compreses en l'àmbit
 del sòl urbà no poden tenir més de tres plantes ni superar en alçada la mitjana de la de les
@@ -221,7 +220,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Primer.- Raycar la suspensió de les obres que es realitzen a la finca situada al
 carrer del Qmenmenenty, núm. $, del nucli de EE Éb consistents en la

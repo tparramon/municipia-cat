@@ -57,7 +57,6 @@ P. 1
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE VALLBONA DE LES MONGES 
 
 
 |**Fitxer**|**Descripció**|**Data aprovació/darrera**<br>**modificació**|
@@ -95,11 +94,9 @@ AJUNTAMENT DE VALLBONA DE LES MONGES
 
 **AJUNTAMENT DE VALLBONA DE LES MONGES** Carrer Prat de la Riba, 3 - 25268 Vallbona de les Monges (Lleida) 
 
-P. 2
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE VALLBONA DE LES MONGES 
 
 
 |Criteris de conservació|Conservades mentre existeixin prescripcions legals que en dictaminin la custòdia per una OBLIGACIÓ LEGAL|
@@ -134,11 +131,9 @@ AJUNTAMENT DE VALLBONA DE LES MONGES
 
 **AJUNTAMENT DE VALLBONA DE LES MONGES** Carrer Prat de la Riba, 3 - 25268 Vallbona de les Monges (Lleida) 
 
-P. 3
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE VALLBONA DE LES MONGES 
 
 
 |Descripció general de les<br>mesures tècniques i<br>organitzatives de<br>seguretat|Les mesures de seguretat tècniques i organitzatives implantades es dirigeixen a garantir, particularment: el<br>control d'accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les<br>dades personals, el control de l'emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les<br>dades i del tipus d'accés que tenen, el control de la transmissió de les dades i el seu transport i el control de la<br>disponibilitat i integritat de les dades.|
@@ -179,11 +174,9 @@ AJUNTAMENT DE VALLBONA DE LES MONGES
 
 **AJUNTAMENT DE VALLBONA DE LES MONGES** Carrer Prat de la Riba, 3 - 25268 Vallbona de les Monges (Lleida) 
 
-P. 4
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE VALLBONA DE LES MONGES 
 
 
 |Sistema de tractament|Parcialment automatitzat|
@@ -218,11 +211,9 @@ AJUNTAMENT DE VALLBONA DE LES MONGES
 
 **AJUNTAMENT DE VALLBONA DE LES MONGES** Carrer Prat de la Riba, 3 - 25268 Vallbona de les Monges (Lleida) 
 
-P. 5
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE VALLBONA DE LES MONGES 
 
 
 Les mesures de seguretat tècniques i organitzatives implantades es dirigeixen a garantir, particularment: el Descripció general de les control d'accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les mesures tècniques i dades personals, el control de l'emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les organitzatives de dades i del tipus d'accés que tenen, el control de la transmissió de les dades i el seu transport i el control de la seguretat disponibilitat i integritat de les dades. 
@@ -261,11 +252,9 @@ Les mesures de seguretat tècniques i organitzatives implantades es dirigeixen a
 
 **AJUNTAMENT DE VALLBONA DE LES MONGES** Carrer Prat de la Riba, 3 - 25268 Vallbona de les Monges (Lleida) 
 
-P. 6
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE VALLBONA DE LES MONGES 
 
 
 |Sistema de tractament|Parcialment automatitzat|
@@ -300,11 +289,9 @@ AJUNTAMENT DE VALLBONA DE LES MONGES
 
 **AJUNTAMENT DE VALLBONA DE LES MONGES** Carrer Prat de la Riba, 3 - 25268 Vallbona de les Monges (Lleida) 
 
-P. 7
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE VALLBONA DE LES MONGES 
 
 
 |Descripció general de les<br>mesures tècniques i<br>organitzatives de<br>seguretat|Les mesures de seguretat tècniques i organitzatives implantades es dirigeixen a garantir, particularment: el<br>control d'accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les<br>dades personals, el control de l'emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les<br>dades i del tipus d'accés que tenen, el control de la transmissió de les dades i el seu transport i el control de la<br>disponibilitat i integritat de les dades.|
@@ -344,11 +331,9 @@ AJUNTAMENT DE VALLBONA DE LES MONGES
 
 **AJUNTAMENT DE VALLBONA DE LES MONGES** Carrer Prat de la Riba, 3 - 25268 Vallbona de les Monges (Lleida) 
 
-P. 8
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DE VALLBONA DE LES MONGES 
 
 
 |Criteris de conservació|Conservades durant NO MÉS TEMPS DEL NECESSARI per a assolir les finalitats|
@@ -383,11 +368,9 @@ AJUNTAMENT DE VALLBONA DE LES MONGES
 
 **AJUNTAMENT DE VALLBONA DE LES MONGES** Carrer Prat de la Riba, 3 - 25268 Vallbona de les Monges (Lleida) 
 
-P. 9
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DE VALLBONA DE LES MONGES 
 
 
 Les mesures de seguretat tècniques i organitzatives implantades es dirigeixen a garantir, particularment: el Descripció general de les control d'accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les mesures tècniques i dades personals, el control de l'emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les organitzatives de dades i del tipus d'accés que tenen, el control de la transmissió de les dades i el seu transport i el control de la seguretat disponibilitat i integritat de les dades. 
@@ -426,11 +409,9 @@ Les mesures de seguretat tècniques i organitzatives implantades es dirigeixen a
 
 **AJUNTAMENT DE VALLBONA DE LES MONGES** Carrer Prat de la Riba, 3 - 25268 Vallbona de les Monges (Lleida) 
 
-P. 10
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DE VALLBONA DE LES MONGES 
 
 
 |Sistema de tractament|Parcialment automatitzat|
@@ -468,11 +449,9 @@ AJUNTAMENT DE VALLBONA DE LES MONGES
 
 **AJUNTAMENT DE VALLBONA DE LES MONGES** Carrer Prat de la Riba, 3 - 25268 Vallbona de les Monges (Lleida) 
 
-P. 11
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT DE VALLBONA DE LES MONGES 
 
 
 |Descripció general de les<br>mesures tècniques i<br>organitzatives de<br>seguretat|Les mesures de seguretat tècniques i organitzatives implantades es dirigeixen a garantir, particularment: el<br>control d'accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les<br>dades personals, el control de l'emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les<br>dades i del tipus d'accés que tenen, el control de la transmissió de les dades i el seu transport i el control de la<br>disponibilitat i integritat de les dades.|
@@ -513,11 +492,9 @@ AJUNTAMENT DE VALLBONA DE LES MONGES
 
 **AJUNTAMENT DE VALLBONA DE LES MONGES** Carrer Prat de la Riba, 3 - 25268 Vallbona de les Monges (Lleida) 
 
-P. 12
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT DE VALLBONA DE LES MONGES 
 
 
 |Sistema de tractament|Parcialment automatitzat|
@@ -552,11 +529,9 @@ AJUNTAMENT DE VALLBONA DE LES MONGES
 
 **AJUNTAMENT DE VALLBONA DE LES MONGES** Carrer Prat de la Riba, 3 - 25268 Vallbona de les Monges (Lleida) 
 
-P. 13
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT DE VALLBONA DE LES MONGES 
 
 
 |Descripció general de les<br>mesures tècniques i<br>organitzatives de<br>seguretat|Les mesures de seguretat tècniques i organitzatives implantades es dirigeixen a garantir, particularment: el<br>control d'accés físic als equipaments on es processen les dades, el control dels suports que poden contenir les<br>dades personals, el control de l'emmagatzematge de les dades, el control dels usuaris autoritzats a accedir a les<br>dades i del tipus d'accés que tenen, el control de la transmissió de les dades i el seu transport i el control de la<br>disponibilitat i integritat de les dades.|
@@ -565,5 +540,4 @@ AJUNTAMENT DE VALLBONA DE LES MONGES
 
 **AJUNTAMENT DE VALLBONA DE LES MONGES** Carrer Prat de la Riba, 3 - 25268 Vallbona de les Monges (Lleida) 
 
-P. 14
 

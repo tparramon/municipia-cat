@@ -50,7 +50,6 @@ Restar assabentats dels assumptes de tràmit següents:
 
 <!-- pàgina 2 -->
 
-JGL301219 
 
 Informe del control sanitari de les piscines d’ús públic del municipi. (re-6429) 
 
@@ -80,7 +79,6 @@ PARTIT DELS SOCIALISTES: 2 MEMBRES + 1 GRUP: 300 euros + 150 euros = 450 euros.
 
 <!-- pàgina 3 -->
 
-JGL301219 
 
 Es fa constar que de conformitat amb l’acordat pel Ple de l’Ajuntament en data 9 de juliol de 2019, l’ús d’aquestes dotacions econòmiques , el règim de retiment de comptes i la periodicitat en què aquestes s’han de presentar al Ple, serà objecte d’una normativa reguladora. 
 
@@ -106,7 +104,6 @@ Aprovar, a petició de la Regidoria de Benestar Social, la liquidació correspon
 
 <!-- pàgina 4 -->
 
-JGL301219 
 
 2019, concepte d'ingrés _311-02 "Taxa serveis treballadora familiar"_ , per un import de _vuit cents quaranta-nou euros amb setanta nou cèntims (849,79 euros),_ d'acord amb l'informe favorable d'intervenció. (Exp. 328/19) 
 
@@ -134,7 +131,6 @@ JGL301219
 
 <!-- pàgina 5 -->
 
-JGL301219 
 
 <mark>comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -166,7 +162,6 @@ JGL301219
 
 <!-- pàgina 6 -->
 
-JGL301219 
 
 <mark>De conformitat amb l’establert a l’Ordenança Fiscal núm. 23, reguladora de la Taxa per Llicències Urbanístiques, s’haurà de constituir un dipòsit previ de 389,52 euros (194,76 per arbre tallat de diàmetre superior a 30 cm) a fi de garantir el plantat d'un nou arbre.</mark> 
 
@@ -199,7 +194,6 @@ Restar assabentats de la comunicació de data 6 de setembre de 2019 del Sr. J.E.
 
 <!-- pàgina 7 -->
 
-JGL301219 
 
 <mark>2.- Autoritzar la Sra. Alcaldessa Presidenta, Marta Martorell Camps per signar quants documents siguin necessaris per a l’efectiu compliment dels anteriors acords i formalització de les aportacions.</mark> 
 

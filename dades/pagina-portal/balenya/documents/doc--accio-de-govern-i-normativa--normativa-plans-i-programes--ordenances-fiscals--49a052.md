@@ -78,7 +78,6 @@ Tot això en concordança amb el que respecte a la classificació de béns immob
 
 9. - En cas que es realitzi un procediment de valoració col·lectiva general referit a immobles urbans, s’ha de determinar simultàniament un nou valor cadastral per a tots els 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -114,7 +113,6 @@ b) Els següents béns immobles propietat d'aquest Ajuntament:
 
 En el cas de béns immobles de característiques especials, quan la condició de contribuent recaigui en un o en diversos concessionaris, cadascun d'ells ho serà per la seva quota, que es determinarà en raó a la part del valor cadastral que correspongui a la superfície concedida i a la construcció directament vinculada a cada concessió. Sense perjudici del deure dels concessionaris de formalitzar les declaracions a què es refereix l'article 10 d'aquesta Ordenança, l' ens o organisme públic al que es trobi afectat o adscrit l'immoble o aquell al càrrec del qual es trobi la seva administració i gestió, estarà obligat a subministrar anualment al Ministeri d'Economia i Hisenda la informació relativa a aquestes concessions en els termes i altres condicions que es determinin per ordre. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -140,7 +138,6 @@ No està prevista la divisió del deute en les liquidacions d’ingrés directe 
 
 4. En els supòsits de separació matrimonial judicial, anul·lació o divorci, amb atribució de l’ús de l’habitatge a un dels cotitulars, es pot sol·licitar l’alteració de l’ordre dels subjectes passius per a fer constar, en primer lloc, qui és beneficiari de l’ús. En aquest cas s’exigeix l’acord exprés  dels interessats. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -206,7 +203,6 @@ Exercitada l’opció, l’entitat gaudirà de l’exempció en els períodes im
 
 2. Gaudiran de les bonificacions establertes en aquest apartat els següents béns: 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -244,7 +240,6 @@ S’entén per habitatge habitual aquell que figura com a domicili del subjecte 
 |≥5 kW|550,00 €/any|
 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -280,7 +275,6 @@ L’aplicació de la bonificació quedarà condicionada a l’emissió d’un in
 
 5. En cap cas les bonificacions establertes en l’article 5 seran acumulables entre elles ni amb les establertes en altres articles, aplicant-se sempre la de major quantia. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 9 -->
 
@@ -310,7 +304,6 @@ El coeficient reductor tindrà el valor de 0,9 el primer any de la seva aplicaci
 
 a) Per a aquells immobles en els quals, havent-se produït alteracions susceptibles d’inscripció cadastral prèviament a la modificació del planejament o a l’1 de gener de l’any 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 10 -->
 
@@ -334,7 +327,6 @@ El valor base abans esmentat serà la base liquidable de l’any anterior a l’
 
 11. En cas de tractar-se de béns rústics construïts,  el component individual de la reducció a què es refereix l'apartat 5 d'aquest article  serà, en cada any, la diferència positiva entre el primer component del valor cadastral de l’immoble ( Valor del sòl ocupat per la construcció + valor de la construcció) en el primer exercici de la seva vigència y el seu valor base. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 11 -->
 
@@ -370,7 +362,6 @@ L’Ajuntament podrà agrupar en un únic document de cobrament totes les quotes
 
 2.2. El termini d’aplicació de la bonificació de l’apartat 2 comprendrà des del període impositiu següent a aquell en què s’iniciïn les obres fins el posterior a l’acabament d’ aquestes, sempre que durant aquest temps es realitzin obres d’urbanització, construcció o rehabilitació efectiva, i sense que, en cap cas, es pugui excedir de tres períodes impositius. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 12 -->
 
@@ -406,7 +397,6 @@ Els contribuents hauran de comunicar qualsevol modificació a l’Ajuntament.
 
 La bonificació es podrà sol·licitar fins el 31 de desembre de l’exercici immediat anterior a aquell en què hagi de tenir efectivitat, sense que pugui tenir caràcter retroactiu. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 13 -->
 
@@ -472,7 +462,6 @@ Si escau, es deduirà de la liquidació corresponent a aquest i als exercicis an
 
 2. Les sol·licituds per a acollir-se als beneficis fiscals de caràcter pregat, que preveu aquesta Ordenança han de presentar-se davant l’Ajuntament, acreditant les circumstàncies que fonamenten la sol·licitud. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 15 -->
 
@@ -506,7 +495,6 @@ a) Per a les notificades durant la primera quinzena del mes, fins el dia 20 del 
 
 2. Contra els actes de gestió tributària, competència de l’Ajuntament, els interessats poden formular recurs de reposició, previ al contenciós administratiu, en el termini d’un mes a 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 16 -->
 
@@ -538,7 +526,6 @@ Els tècnics d’aquest Organisme responsables de la col·laboració en matèria
 
 4. Totes les actuacions de gestió i recaptació que dugui a terme l’Organisme de Gestió Tributària s’ajustaran a allò que preveu la normativa vigent i a la seva Ordenança General de Gestió, Inspecció i Recaptació, aplicable als processos de gestió dels ingressos locals, 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 17 -->
 
@@ -562,5 +549,4 @@ Aquesta Ordenança aprovada pel ple en sessió celebrada a Balenyà, el dia 11 d
 
 Vist i plau, L’alcalde La secretària interventora Carles Valls Arnó Miriam Menéndez Galceran 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

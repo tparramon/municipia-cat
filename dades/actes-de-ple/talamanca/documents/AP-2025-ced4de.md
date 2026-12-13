@@ -76,7 +76,6 @@ En sessió Ordinària de Ple, celebrada el dia 16 de gener de 2025, s’ha pres 
 
 Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimitat dels membres amb el següent resultat: 5 vots a favor dels Grups Polítics Fem Talamanca- Acord Municipal, Talamanca Unida- Ara Pacte Local i Partit dels Socialistes de CatalunyaCandidatura de Progrés. No s'han produït abstencions. No hi ha vots en contra. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 3 -->
 
@@ -116,7 +115,6 @@ En sessió Ordinària de Ple, celebrada el dia 16 de gener de 2025, s’ha donat
 |**Decret 2024/179,**de13.12.2024|AutoritzacióúsCasal del Poble assaigs Coral|
 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 4 -->
 
@@ -147,7 +145,6 @@ En data 28 d’octubre de 1992 es va signar  entre l’Ajuntament de Talamanca i
 
 En data 20 de maig de 2009 es va signar un segon contracte amb la mateixa finalitat  per 16 anys més, indicant que transcorregut aquest termini el contracte es considerarà 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 5 -->
 
@@ -171,7 +168,6 @@ Pels fets i fonaments exposats, es proposa al Ple de la Corporació, l’adopci�
 
 **Tercer.- Notificar** la present resolució al Club Esportiu Talamanca.” 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 6 -->
 
@@ -201,7 +197,6 @@ Atès que cap de les parts ha expressat la seva voluntat de renúncia ni cap mot
 
 Atès que el Consell Comarcal té disponibilitat de personal especialitzat per continuar assumint la prestació d’aquest servei. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 7 -->
 
@@ -231,7 +226,6 @@ En la condició que intervenen, totes les parts es reconeixen mútuament la capa
 
 3. Que la Llei 16/2017, d’1 d‘agost, de canvi climàtic, modificada pel Decret Llei 16/2019, de 26 de novembre, de mesures urgents per a l’emergència climàtica i l’impuls a les energies renovables, estableix que cal promoure les mesures necessàries en l'àmbit de l'estalvi i l'eficiència energètica perquè el consum final d'energia l'any 2030 sigui un mínim del 32,5% inferior respecte al 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 8 -->
 
@@ -257,7 +251,6 @@ tendencial, en el marc de la normativa estatal bàsica en matèria d'energia. Ai
 
 13. Que, d’acord amb el pacte quart del conveni, la seva vigència s’estableix amb efectes des del moment de la seva signatura fins el 31 de desembre de 2024, podent ser objecte de dues pròrrogues d’una durada de dos anys cadascuna mitjançant acord exprés de les parts. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 9 -->
 
@@ -293,7 +286,6 @@ El **Consell Comarcal del Bages** és l’organisme responsable de prestar el se
 
 - a) Implantació i explotació d’un sistema de comptabilitat i gestió dels subministraments energètics municipals (electricitat, gas natural, biomassa, gasoil...), que permeti centralitzar la informació dels consums i despeses associades, detectar errors de facturació, analitzar els consums i identificar oportunitats d’estalvi i millora. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 10 -->
 
@@ -335,7 +327,6 @@ Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@
 
 - a) Finançar les despeses del servei, d’acord amb el pacte tercer. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 11 -->
 
@@ -372,7 +363,6 @@ L’aportació municipal es farà efectiva semestralment contra liquidació de l
 
 Amb l’aprovació de la primera pròrroga, la vigència del conveni s’estableix amb efectes des de 1 de gener de 2025 fins a 31 de desembre de 2026. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 12 -->
 
@@ -400,7 +390,6 @@ En cas que durant el període de vigència qualsevol de les parts vulgui renunci
 
 L’ incompliment del present conveni per qualsevol de les parts signatàries pot donar lloc a la seva resolució. La resolució del conveni i qualsevol altre litigi o controvèrsia que se susciti, requereix que la part interessada o que es consideri lesionada formuli una sol·licitud en aquest sentit davant de l’altra. La desestimació expressa o presumpta d’aquesta sol·licitud serà susceptible de recurs contenciós administratiu. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 13 -->
 
@@ -427,7 +416,6 @@ Aida Molner Pejoan Lídia Portí i Purtí Secretària Secretària acctal.
 # **ANNEX 1. Finançament municipal del servei** 
 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 14 -->
 
@@ -440,7 +428,6 @@ Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@
 
 Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimitat dels membres amb el següent resultat: 5 vots a favor dels Grups Polítics Fem Talamanca- Acord Municipal, Talamanca Unida- Ara Pacte Local i Partit dels Socialistes de CatalunyaCandidatura de Progrés. No s'han produït abstencions. No hi ha vots en contra. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 15 -->
 
@@ -460,7 +447,6 @@ Atès que en data 25 de gener de 2021 en sessió ordinària pel Ple del Consell 
 
 Atès que aquest Protocol aprovat dona una resposta institucional des d’una lògica comunitària tenint en compte la Llei 5/2008, de 24 d'abril, del dret de les dones a erradicar la violència masclista i la Llei 11/2014, del 10 d'octubre, per a garantir els drets de lesbianes, gais, bisexuals, transgèneres i intersexuals i per a erradicar l'homofòbia, la bifòbia i la transfòbia. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 16 -->
 
@@ -486,7 +472,6 @@ Es proposa al Ple l’adopció dels següents
 
 Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimitat dels membres amb el següent resultat: 5 vots a favor dels Grups Polítics Fem Talamanca- Acord Municipal, Talamanca Unida- Ara Pacte Local i Partit dels Socialistes de CatalunyaCandidatura de Progrés. No s'han produït abstencions. No hi ha vots en contra. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 17 -->
 
@@ -512,7 +497,6 @@ I és <mark>per això que</mark> es <mark>proposa</mark> al <mark>Ple</mark> de 
 
 **<mark>Segon.-</mark>** <mark>Encarregar</mark> a <mark>l’arquitecta municipal l’estudi</mark> i <mark>redacció del document tècnic necessari per l’esmentada Modificació Puntual, per</mark> tal <mark>que pugui ser posteriorment avaluat jurídicament amb</mark> la <mark>modificació</mark> de la <mark>normativa</mark> i <mark>sotmès</mark> a <mark>participació ciutadana amb caràcter previ</mark> a la <mark>seva aprovació inicial pel Ple</mark> de la <mark>Corporació.”</mark> 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 18 -->
 
@@ -530,7 +514,6 @@ L’actual normativa contractual, constituïda per la Llei 9/2017, de 8 de novem
 
 Amb motiu de la finalització del contracte de concessió del servei públic, i atesa l’antiguitat del mateix, l’Ajuntament de Talamanca està considerant realitzar un canvi en la modalitat de gestió d’aquest servei públic, passant de la modalitat de gestió indirecta a gestió directa, en 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 19 -->
 
@@ -556,7 +539,6 @@ Vista la necessitat de prestar el servei públic d’abastament d’aigua i vist
 
 - Des del punt de vista polític i social, el context del qual també ha variat. La consideració de la societat sobre l’aigua i la seva funció vital és diferent d’aleshores. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 20 -->
 
@@ -600,7 +582,6 @@ Pels fets i fonaments exposats, es proposa al Ple de la Corporació l’adopció
 
 Actuarà com a secretària de la Comissió, la Secretària de la corporació municipal o persona en qui delegui. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 21 -->
 
@@ -630,7 +611,6 @@ La Secretària acctal. explica que en tractar-se d’un tema d’aigua, s’agaf
 
 La regidora Sra. Rosa Ma. Verneda Rabell comenta que un dels dos membres d’aquesta associació ja s’ha venut la casa, però l’Alcalde li respon que continua sent el president de 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 22 -->
 
@@ -654,7 +634,6 @@ En relació a si hi ha nova data per fer una reunió amb la comissió del Club E
 
 Pel que fa a la pregunta de si s’està estudiant de construir un aparcament municipal al costat de l’edifici Montcau, l’Alcalde explica que desconeix d’on ha sortit aquesta informació, que també va ser objecte d’una instància demanant informació i que ja es va respondre. L’Alcalde 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 23 -->
 
@@ -670,7 +649,6 @@ L’Alcalde respon que s’ha d’anar avançant en els temes pràctics per comp
 
 El regidor Sr. Dídac Pozo González vol demanar per un parell de temes, i que si no es poden respondre ara que ja es farà al següent Ple. En primer lloc comenta que tot i que fa poc va venir el camió-grua a revisar l’enllumenat, ha detectat diversos fanals a la Quintana que, o bé 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F
 
 <!-- pàgina 24 -->
 
@@ -684,4 +662,3 @@ Talamanca, a data de la signatura digital.
 
 Vist-i-plau L’Alcalde La Secretària acctal. 
 
-Plaça Església, núm. 1 – 08278 Talamanca     Tel.: 938270036     talamanca@talamanca.cat     www.talamanca.cat     CIF P0827700F

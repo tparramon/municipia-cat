@@ -82,7 +82,6 @@ Oberta la sessió per la presidència, una vegada comprovada l’existència de 
 
 <!-- pàgina 2 -->
 
-Document anonimitzat 
 
 ## **1.GESTIÓ DE DESPESES. FACTURA** **<mark>CONTRACTACIONS DIVERSES</mark>** 
 
@@ -120,7 +119,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 3 -->
 
-Document anonimitzat 
 
 |**2.-**<br>**ACTIVITATS. CANVI TITULARITAT**|
 |---|
@@ -165,7 +163,6 @@ Les entitats hauran de justificar el 100% d’aquestes subvencions en el termini
 
 <!-- pàgina 4 -->
 
-Document anonimitzat 
 
 **<u>Quart.-</u>** . Notificar el present a totes les persones interessades en el mateix. 
 
@@ -211,7 +208,6 @@ Avaluada la documentació presentada, que consta a l’expedient, aquesta es con
 
 <!-- pàgina 5 -->
 
-Document anonimitzat 
 
 *Ha totals disponibles explotació 175,4 Ha. 117,23 Ha no vulnerables, s’agafa aquest valor per donar una referència practicable, complint amb els valors per el compliment de dejeccions en règim semintensiu, article 33.1.c. 
 
@@ -249,7 +245,6 @@ Vist que l’informe tècnic de data 28 de juny de 2023 és favorable.
 
 <!-- pàgina 6 -->
 
-Document anonimitzat 
 
 A la Junta de Govern Local es proposa l’adopció de **l’ACORD** següent: 
 
@@ -285,7 +280,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 7 -->
 
-Document anonimitzat 
 
 ## **7.- LLICÈNCIA  OBRES MENORS** 
 
@@ -331,7 +325,6 @@ Terminis:
 
 <!-- pàgina 8 -->
 
-Document anonimitzat 
 
 Liquidació: 
 
@@ -375,7 +368,6 @@ Vist l’informe favorable de l’arquitecte de data 14 de juny de 2023 i d’ac
 
 <!-- pàgina 9 -->
 
-Document anonimitzat 
 
 urbanístics, caldrà aportar el projecte tècnic i la resta de la documentació necessària per l’obra d’aquestes característiques. 
 
@@ -419,7 +411,6 @@ L’import de la present liquidació s’haurà de satisfer en període voluntar
 
 <!-- pàgina 10 -->
 
-Document anonimitzat 
 
 - a) Les notificacions de l’1 al 15, fins el dia 20 del mes següent. 
 
@@ -461,7 +452,6 @@ Vist l’informe favorable emès pel Secretari de l’Ajuntament de data 5 de ju
 
 <!-- pàgina 11 -->
 
-Document anonimitzat 
 
 - Per tal de donar compliment al que regeix en matèria de Seguretat i Salut, caldrà que el propi industrial que realitzarà l’obra, efectuï l’avaluació de riscos de cada una de les empreses que intervinguin, referida al centre de treball i que tingui en compte les seves característiques. 
 
@@ -508,7 +498,6 @@ Vist l’informe favorable de l’arquitecte de data 28 de juny de 2023 i d’ac
 
 <!-- pàgina 12 -->
 
-Document anonimitzat 
 
 “ Donat que les obres no afecten l’estructura de l’edifici, ni parts importants a efectes urbanístics s’emet informe **FAVORABLE** sobre la sol·licitud, amb inclusió de les següents condicions: 
 
@@ -557,7 +546,6 @@ Terminis d’ingrés:
 
 <!-- pàgina 13 -->
 
-Document anonimitzat 
 
 L’import de la present liquidació s’haurà de satisfer en període voluntari, dins els terminis següents: 
 
@@ -594,7 +582,6 @@ Article 39 del Decret 112/2010, pel qual s’aprova el Reglament d’espectables
 
 <!-- pàgina 14 -->
 
-Document anonimitzat 
 
 L’article 9 de l’Ordre INT/358/2011, de 19 de desembre, per la qual es regulen els horaris dels establiments oberts al públic, dels espectacles públics i de les activitats recreatives sotmesos a la Llei 11/2009, de 6 de juliol, de regulació administrativa dels espectacles públics i de les activitats recreatives, i el seu Reglament estableix que les activitats recreatives que tinguin caràcter extraordinari han de complir els horaris d’inici i de tancament que es concretin en la llicència corresponent. 
 
@@ -626,7 +613,6 @@ El titular de la llicència és el responsable de mantenir l’espai afectat, le
 
 <!-- pàgina 15 -->
 
-Document anonimitzat 
 
 Els elements i estructures no permanents i desmuntables, com tarimes, envelats, carpes, circs, atraccions mecàniques o qualsevol altra anàloga que s’instal·lin a la via pública o a l’aire lliure, han de complir les condicions de seguretat, higiene i comoditat per als espectadors i executants, que són assimilables a les exigides a una instal·lació fixa per les normatives vigents. 
 
@@ -667,7 +653,6 @@ Es posa a la consideració dels membres de la Junta de Govern Local el padró d�
 
 <!-- pàgina 16 -->
 
-Document anonimitzat 
 
 A la vista del que s’exposa, es proposa a la Junta de Govern Local l’adopció del següent acord: 
 
@@ -707,7 +692,6 @@ Posat a debat, s’aprova per **unanimitat** .
 
 <!-- pàgina 17 -->
 
-Document anonimitzat 
 
 |||||A SANT ROC|
 |---|---|---|---|---|
@@ -763,7 +747,6 @@ Document anonimitzat
 
 <!-- pàgina 18 -->
 
-Document anonimitzat 
 
 |2023/801|03/07/202<br>3|P123049000473174|20,22|GAS NATURAL REDES GLP|
 |---|---|---|---|---|

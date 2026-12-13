@@ -132,7 +132,6 @@ La modificació puntual de les normes subsidiàries la promou l’Ajuntament de 
 
 El planejament vigent és la Revisió de les Normes Subsidiàries de Planejament del terme municipal de Les Preses, aprovada per la Comissió d’Urbanisme de Girona en sessió de data 18 de juny de 2003. A la secció cinquena d’aquesta revisió es delimita el Polígon d’Actuació PAU-2  Les Tosques, dins el sòl urbà amb les següents especificacions: 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 2
 
@@ -171,7 +170,6 @@ PLANEJAMENT :  Revisió Normes Subsidiàries  CLASSIFICACIÓ DEL SÒL :  Sòl ur
 |Coef. Càrrega Urbanització (m2 s|òl urb./m2 sostre privat)|0,23||
 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 3
 
@@ -218,7 +216,6 @@ El quadre resum dels paràmetres edificatoris de la Zona Suburbana d’Edificaci
 
 3. Queden exclosos per aquesta zona, els usos que especificats en els Annexes I, II.1 i II.2 de la Llei 3/98, de 27 de febrer, de la Intervenció Integral de l’Administració Ambiental (DOGC 2598, de 13/3/98). 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 4
 
@@ -236,7 +233,6 @@ Aquesta modificació, tal i com estableix l’article 10.4 de les Normes Subsidi
 
 Donat l’interès públic de la present modificació, i conforme el que estableixen les NNSS i la legislació vigent, es procedeix a la present modificació puntual. 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 5
 
@@ -264,7 +260,6 @@ D’aquesta manera a l’hora que es dóna resposta a una demanda dels propietar
 
 En aquest cas es considera que la present Modificació del PAU-2 Les Tosques de les NNSS ajusta a la realitat l’àmbit d’actuació, reconeix la realitat construïda, regularitza les cessions de vials, voreres i zones verdes i augmenta la densitat d’habitatges ajustant-la a les possibilitats reals pel seu desenvolupament i edificació. 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 6
 
@@ -284,7 +279,6 @@ MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntam
 
 Tal i com s’ha explicat anteriorment, aquesta modificació no suposa una alteració de les determinacions bàsiques de les NNSS, perquè la proposta ajusta el perímetre de l’àmbit del PAU-2 Les Tosques als límits reals de les finques existents, inclou una part de la vorera de la carretera C-152, que no s’havia cedit a l’ajuntament quan va executar les voreres, inclou la totalitat de la vorera del tram que connecta la carretera C-152 amb la carretera vella de Les Preses, reconeix la preexistència de les finques edificades amb habitatges i augmenta la densitat d’habitatges del sector a causa del reconeixement d’aquestes preexistències. 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 7
 
@@ -314,7 +308,6 @@ MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntam
 
    - Es soterra la línia elèctrica aèria que travessa el sector, provinent del transformador situat a l’altre costat de la carretera C-152 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 8
 
@@ -356,7 +349,6 @@ Segons la Disposició Addicional Segona del DL 1/2010 amb les modificacions intr
 
 Per tant, s’haurà de cedir el sòl necessari per a construir el sostre corresponent al 10% de l’aprofitament urbanístic del sector. 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 9
 
@@ -388,7 +380,6 @@ Per tant, se supera en escreix la reserva inicial d’espais lliures.
 
 D’acord amb l’article 121 del de la Llei 3/2012 de modificació del Text Refós de la Llei d’Urbanisme Decret Legislatiu 1/2010, el PAU 7 es desenvoluparà mitjançant el sistema de reparcel.lació en la modalitat de compensació bàsica. 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 10
 
@@ -428,7 +419,6 @@ Quadres comparatiu entre el PAU-2 Les Tosques aprovat en les NNSS vigents i la M
 
 Tot i augmentar la densitat d’habitatges, i ampliar la superfície del sector s’ha mantingut l’edificabilitat bruta del sector i s’ha augmentat la superfície destinada a espais lliures i vialitat. 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 11
 
@@ -460,7 +450,6 @@ L’àmbit està subjecte al 15% de cessió de l’aprofitament urbanístic, cor
 
 Reparcel·lació. Modalitat bàsica 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 12
 
@@ -490,7 +479,6 @@ L’informe d’avaluació econòmica forma part de la documentació obligatòri
 
 Aquesta avaluació  econòmica i financera està incorporada en un annex a la documentació 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 13
 
@@ -520,7 +508,6 @@ La present modificació puntual de les NNSS no suposa cap alteració de les dete
 
 La present modificació puntual de les NNSS del terme municipal de Les Preses es tramita d’acord amb el que determina l’article 96 de la LUC que remet al que estableixen els articles 99 i 100 de la Llei 3/2012 de modificació del Text Refós de la Llei d’Urbanisme Decret Legislatiu 1/2010. 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 14
 
@@ -567,7 +554,6 @@ En funció de les estimacions de costos descrites anteriorment, es dedueix:
 
 Que representen una repercussió de càrregues per m2 de sostre edificable de 44,73.-€/m2 (IVA exclòs) 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 15
 
@@ -609,7 +595,6 @@ En funció de les estimacions de costos descrites anteriorment es dedueix:
 
 Que representen una repercussió de càrregues per m2 de sostre edificable de 43,92.-€/m2 (IVA exclòs) 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 16
 
@@ -625,7 +610,6 @@ L’estudi comparat que s’acompanya descriu en un primer quadre les caracterí
 <!-- Start of picture text -->
 PAU-2  LES TOSQUES<br>CARACTERÍSTIQUES<br>ESTIMACIÓ ECONÒMICA<br>CARACTERÍSTIQUES PLANEJAMENT PAU-2 NNSS VIGENT  PAU-2 MODIFICAT<br>SUPERFÍCIE SECTOR 11.787,00 12.561,90<br>SUPERFÍCIE COMPUTABLE 11.787,00 100% 12.561,90 100%<br>SÒL PÚBLIC 1.134,00 9,62% 2.028,32 16,15%<br>ESPAIS LLIURES - TOTAL 119,00 1,01% 333,68 2,66%<br>zona verda ( 4.4.2) 119,00 333,68<br>SISTEMA VIALITAT 1.015,00 8,61% 1.694,64 13,49%<br>vials 379,00<br>vial actual 636,00<br>Vial (vorera C-152) 705,04<br>Vial (vorera ctra connexió C-152 amb ctra Vella de Les Preses) 129,47<br>Vial (ctra vella Les Preses+ vial interior) 860,13<br>EQUIPAMENTS 174,00 0,00<br>SERVEIS TÈCNICS 0,00 0,00<br>SÒL PRIVAT 10.479,00 88,90% 10.533,58 83,85%<br>Zona Suburbana - Edificació Extensiva 7.2 10.479,00<br>Zona Suburbana - Edificació Extensiva 7.2.2 6.080,23<br>Zona Suburbana - Edificació Extensiva 7.2.3 4.453,35<br>EDIFICABILITAT BRUTA 0,37 0,37<br>SOSTRE TOTAL 4.364,76 100,00% 4.648,14 100,00%<br>Zona Suburbana - Edificació Extensiva 7.2 4.364,76<br>Zona Suburbana - Edificació Extensiva 7.2.2 3.648,14<br>Zona Suburbana - Edificació Extensiva 7.2.3 1000,00<br>APROFITAMENT MIG<br>NNSS 0,00 0<br>M-NNSS 0,00 15%<br>DENSITAT<br>Nombre Habitatges Lliures 12 14<br>Densitat ( hab/Ha) 10 11<br><!-- End of picture text -->
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 17
 
@@ -636,7 +620,6 @@ ESTIMACIÓ ECONÒMICA<br>DRETS TEÒRICS 1.091.190,00 1.162.035,00<br>Ingressos H
 
 El resultat d’aquest estudi comparat ens indica que el valor residual del sòl en els dos supòsits analitzats (ordenació vigent i proposta de nova ordenació) és similar. Tot i augmentar la superfície de vialitat i espais lliures, com que s’ha augmentat el nombre d’habitatges mantenint l’edificabilitat del sector s’ha pogut compensar el valor del sòl de la modificació amb l’inicial de les NNSS. 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 18
 
@@ -674,7 +657,6 @@ Els particulars, de la mateixa manera que l’Administració, estaran obligats a
 
 Els sistemes urbanístics ordenats en el PAU- 2 LES TOSUES es regulen pel que es disposa en el Títol Tercer: Sistemes Generals i Locals de les NNSS del municipi de les Preses. 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 19
 
@@ -731,7 +713,6 @@ Amb l’objectiu d’esmenar la superfície destinada a parcs, places i jardins 
 |Zona verda PAU-7 : c/ St. Sebastià- Campde Futbol|74|4.4.2|786|
 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 20
 
@@ -764,7 +745,6 @@ Es fixa un pla d’etapes d’un any per a l’aprovació del projecte d’urban
 
 Les condicions d’ordenació de les edificacions i usos de la zona qualificada de Zona Suburbana Edificació Extensiva (claus 7.2.2 i 7.2.3) es regirà pel que estableixen les Normes Subsidiàries vigents. 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 21
 
@@ -798,7 +778,6 @@ L’àmbit està subjecte al 15% de cessió de l’aprofitament urbanístic, cor
 
 Reparcel·lació. Modalitat bàsica 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 22
 
@@ -826,7 +805,6 @@ Les Preses, Desembre de 2017
 |Arquitecta|num:32774-3|13:30:57 +01'00'|
 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 23
 
@@ -852,7 +830,6 @@ MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntam
 
 3. QUALIFICACIÓ DEL SÒL URBÀ I URBANITZABLE - Modificació Plànol 04.10 
 
-MODIFICACIÓ NNSS – PAU-2      LES TOSQUES Text aprovació inicial – Ajuntament de les Preses 
 
 24
 

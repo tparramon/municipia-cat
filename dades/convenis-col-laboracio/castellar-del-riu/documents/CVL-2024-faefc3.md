@@ -37,7 +37,6 @@ AJUNTAMENT DE CASTELLAR DEL RIU, representat per l’lŀlm. Alcalde-president de
 
 <!-- pàgina 2 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 2. Aquest projecte té per finalitat millorar la seguretat viària de la carretera BV4243, millorant els revolts, afegint els sobreamples necessaris, les interseccions i disposant cunetes remuntables en aquells trams on calgui. 
 
@@ -67,7 +66,6 @@ AJUNTAMENT DE CASTELLAR DEL RIU, representat per l’lŀlm. Alcalde-president de
 
 <!-- pàgina 3 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 competència de cadascuna de les administracions interessades en ordre a l’execució de les obres i a la seva conservació i explotació, una vegada hagin estat executades, així com el finançament de les mateixes. 
 
@@ -93,7 +91,6 @@ La Diputació de Barcelona és l’Administració responsable de les actuacions 
 
 <!-- pàgina 4 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 − la direcció facultativa de les obres i la coordinació de seguretat i salut, del document tècnic de referència, mitjançant tècnics de la Diputació o amb contractes externs de serveis. 
 
@@ -120,7 +117,6 @@ Que els Ajuntaments de Berga i Castellar del Riu, quant als terrenys de titulari
 
 <!-- pàgina 5 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 |2|AJUNTAMENT<br>DE BERGA|Rústica<br>Improductiu/<br>pastures|8|66|243|973|SNU|
 |---|---|---|---|---|---|---|---|
@@ -145,7 +141,6 @@ Cadascuna de les administracions signants d’aquest conveni i dintre del seu à
 
 <!-- pàgina 6 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 ### **Cinquè.-** Vigència del conveni 
 
@@ -173,7 +168,6 @@ El present conveni es pot extingir per les causes següents:
 
 <!-- pàgina 7 -->
 
-Àrea d’Infraestructures i Territori **Servei Jurídico-Administratiu** 
 
 - Per la realització del seu objecte o finalització del seu termini de vigència. 
 

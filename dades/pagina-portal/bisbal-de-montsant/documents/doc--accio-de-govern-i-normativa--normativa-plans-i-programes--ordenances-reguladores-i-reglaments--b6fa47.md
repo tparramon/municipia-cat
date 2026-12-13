@@ -58,7 +58,6 @@ motor: "3"
 |13.|<br>TERCERES PARTS .................................................................................................................................... 12|
 
 
-[Document intern] **Esquema Nacional de Seguretat Ajuntament de la Bisbal de Falset** 
 
 2
 
@@ -88,7 +87,6 @@ motor: "3"
 |---|---|---|---|---|
 
 
-[Document intern] **Esquema Nacional de Seguretat Ajuntament de la Bisbal de Falset** 
 
 3
 
@@ -125,7 +123,6 @@ La Política de Seguretat de l’Ajuntament de la Bisbal de Falset és d’oblig
 
 L’Ajuntament de la Bisbal de Falset té la principal missió d’Impulsar la qualitat de vida al municipi a través de la millora en la prestació dels serveis, fent-la més sostenible, participativa, i integrada social i territorialment amb major eficiència en la gestió dels recursos. 
 
-[Document intern] **Esquema Nacional de Seguretat Ajuntament de la Bisbal de Falset** 
 
 4
 
@@ -190,7 +187,6 @@ Per a l'execució de la present política s'ha tingut en compte la legislació q
 
 L’Ajuntament de la Bisbal de Falset, per aconseguir el compliment dels articles del Reial Decret 3/2010, de 8 de gener, pel qual es regula l'Esquema Nacional de Seguretat en l'àmbit de l'administració electrònica, que recullen els principis bàsics i 
 
-[Document intern] **Esquema Nacional de Seguretat Ajuntament de la Bisbal de Falset** 
 
 5
 
@@ -232,7 +228,6 @@ Les persones amb responsabilitat en l'ús, operació o administració de sisteme
 
 L’Ajuntament de la Bisbal de Falset, ha implementat un procés integral de detecció, reacció i recuperació davant de codi nociu mitjançant el desenvolupament de procediments que cobreixen els mecanismes de detecció, els criteris de classificació, els procediments d'anàlisi i resolució, així com les vies de comunicació a les parts interessades i el registre de les actuacions. Aquest registre es farà servir per a la millora contínua de la seguretat de sistema. 
 
-[Document intern] **Esquema Nacional de Seguretat Ajuntament de la Bisbal de Falset** 
 
 6
 
@@ -283,7 +278,6 @@ L’Ajuntament de la Bisbal de Falset, ha implementat mecanismes de control d'ac
 
 Per a l'adquisició de productes, L’Ajuntament de la Bisbal de Falset, té en compte que aquests productes tinguin certificada la funcionalitat de seguretat relacionada amb l'objecte de la seva adquisició, excepte en aquells casos en què les exigències de proporcionalitat pel que fa als riscos assumits no ho justifiquin, segons el parer del responsable de Seguretat. 
 
-[Document intern] **Esquema Nacional de Seguretat Ajuntament de la Bisbal de Falset** 
 
 7
 
@@ -318,7 +312,6 @@ L’Alcaldia de **l’Ajuntament de la Bisbal de Falset** expressa el seu compro
 
 L'organització de la Seguretat de la Informació de l’ **Ajuntament de la Bisbal de Falset** s'estableix en la forma que s'indica a continuació. 
 
-[Document intern] **Esquema Nacional de Seguretat Ajuntament de la Bisbal de Falset** 
 
 8
 
@@ -372,7 +365,6 @@ Seran tasques per dur a terme pel Responsable de Seguretat de Sistemes de la Inf
 
 - Identificar, valorar i aprovar la informació i serveis de ciutadans o d'altres administracions públiques que fos tractada pel seu Ajuntament. 
 
-[Document intern] **Esquema Nacional de Seguretat Ajuntament de la Bisbal de Falset** 
 
 9
 
@@ -440,7 +432,6 @@ El Comitè de Seguretat TIC tindrà les següents funcions:
 
 Es defineix com a Responsable de Seguretat de Sistemes de la informació Municipal al Secretari/interventor de l’Ajuntament de la Bisbal de Falset. 
 
-[Document intern] **Esquema Nacional de Seguretat Ajuntament de la Bisbal de Falset** 
 
 10
 
@@ -483,7 +474,6 @@ Correspon al **Comitè STIC** la revisió anual de la present Política proposan
 
 ## 12. OBLIGACIONS DEL PERSONAL 
 
-[Document intern] **Esquema Nacional de Seguretat Ajuntament de la Bisbal de Falset** 
 
 11
 
@@ -504,7 +494,6 @@ Quan l’Ajuntament de la Bisbal de Falset utilitzi serveis de tercers o cedeixi
 
 Quan algun aspecte de la Política no pugui ser satisfet per una tercera part segons es requereix en els parràgrafs anteriors, es requerirà un informe del responsable de seguretat que indiqui els riscos en què s'incorre i la forma de tractar-los. Es requerirà l'aprovació d'aquest informe pels responsables de la informació i els serveis afectats abans de seguir endavant. 
 
-[Document intern] **Esquema Nacional de Seguretat Ajuntament de la Bisbal de Falset** 
 
 12
 

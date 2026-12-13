@@ -92,7 +92,6 @@ Article 6.- Projectes d’obres
 
 En els projectes de noves edificacions, s’haurà de preveure la ubicació dels aparells de climatització i altres instal·lacions assimilables, i també les seves canalitzacions (subministraments d’electricitat, líquid refrigerant, desguàs, etc.), de conformitat amb el que disposa aquesta ordenança. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 3 -->
 
@@ -136,7 +135,6 @@ En el cas que la instal·lació no s'adeqüi a aquesta ordenança, l’Alcalde r
 
 Transcorregut el termini expressat sense haver sol·licitat la llicència, sense haver-se ajustat la instal·lació a les condicions assenyalades, o sense haver retirat la instal·lació, 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 4 -->
 
@@ -168,5 +166,4 @@ Tercera.- Amb independència d’aquest termini serà obligatori regularitzar la
 
 Quarta.- En el supòsit d’incompliment l’Alcaldia-Presidència disposarà el precinte de l’aparell. També podrà disposar la instrucció d'expedient sancionador per a imposició de les multes que procedeixen, les quals en els termes de l'article 107 de la Llei de Procediment Administratiu podran tenir el caràcter de coercitives. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 

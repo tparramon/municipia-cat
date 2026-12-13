@@ -49,7 +49,6 @@ Son subjectes passius les persones físiques i jurídiques i les entitats a què
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE SORA 
 
 
 2. La derivació de responsabilitat requerirà que, prèvia audiència de l’interessat, es dicti acte administratiu, en els termes previstos a la Llei General Tributària. 
@@ -83,7 +82,6 @@ No aplicaran bonificacions ni reduccions per a la determinació del deute.
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE SORA 
 
 
 ## Article 7. Acreditació 
@@ -114,7 +112,6 @@ Els preceptes de la present Ordenança que per raons sistèmiques, reprodueixin 
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE SORA 
 
 
 ## Disposició Final 

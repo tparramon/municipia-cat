@@ -63,59 +63,42 @@ https://www.gencat.cat/dogc
 
 <!-- pàgina 2 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 2 de 41 
 
-EXPEDIENT X2018000407 
 
 2/41 Diari Oficial de la Generalitat de Catalunya Núm. 9271 - 18.10.2024 CVE-DOGC-A-24285076-2024 Article 1. Objecte Article 2. Gestió i titularitat del servei Article 3. Funcions de l'Ajuntament i garantia de subministrament Article 4. Accés al servei Article 5. Règim jurídic Article 6. Definicions CAPÍTOL II. DRETS I OBLIGACIONS DEL PRESTADOR DEL SERVEI I DELS ABONATS Article 7. Drets del prestador del servei Article 8. Obligacions del prestador del servei Article 9. Drets de l'abonat Article 10. Obligacions de l'abonat Article 11. Prohibicions específiques TÍTOL SEGON: CONNEXIÓ AL SERVEI DE SUBMINISTRAMENT CAPÍTOL I. CONDICIONS DEL SUBMINISTRAMENT Article 12. Fiança Article 13. Classes de subministrament Article 14. Subministraments per a servei contra incendis Article 15. Prioritat de subministrament Article 16. Instal·lacions de l'abonat Article 17. Regularitat del subministrament Article 18. Reserves d'aigua Article 19. Restriccions en el subministrament Article 20. Mesures per a l'estalvi d'aigua Article 21. Import del subministrament Article 22. Condicions tecnicosanitàries de les aigües subministrades Article 23. Pluralitat de pòlisses en un immoble CAPÍTOL II. INSTAL·LACIONS D'ABASTAMENT Article 24. Definicions i límits Article 25. Competència de les instal·lacions Article 26. Condicions generals de les instal·lacions CAPÍTOL III. INSTAL·LACIONS EXTERIORS I ESCOMESES Article 27. Elements materials del servei Article 28. Execució de les instal·lacions exteriors Article 29. Escomeses especials Article 30. Escomesa divisionària Article 31. Protecció de l'escomesa Article 32. Posada en càrrega de l'escomesa 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 3 de 41 
 
-EXPEDIENT X2018000407 
 
 3/41 Diari Oficial de la Generalitat de Catalunya Núm. 9271 - 18.10.2024 CVE-DOGC-A-24285076-2024 Article 33. Escomesa en desús Article 34. Execució i finançament de la nova xarxa de subministrament d'aigua Article 35. Ampliacions de xarxa i les seves escomeses Article 36. Conservació Article 37. Construcció de nous edificis Article 38. Subministraments temporals d'aigua CAPÍTOL IV. INSTAL·LACIONS INTERIORS Article 39. Execució de les instal·lacions Article 40. Inspecció de la instal·lació Article 41 Prohibició de barrejar aigua de diferents procedències Article 42. Materials de la instal·lació CAPÍTOL V. PLANEJAMENT URBANÍSTIC I URBANITZACÍO Article 43. Consideracions generals Article 44. Sistemes de drenatge sostenible, filtració i aprofitament d'aigües pluvials Article 45. Conservació dels espais de vessament natural CAPÍTOL V. AIGÜES PÚBLIQUES I RECURSOS HÍDRICS LOCALS Article 46. Fonts Naturals Article 47. Fonts públiques i ornamentals Article 48. Aigües lúdiques Article 49. Protecció de pous i mines TÍTOL TERCER: CONTRACTACIÓ DEL SERVEI CAPÍTOL I. PÒLISSA O CONTRACTE DE SERVEI Article 50. Subscripció de la pòlissa o contracte de servei Article 51. Pòlissa única per a cada subministrament Article 52. Condicions de contractació Article 53. Abastament en sòl no urbanitzable Article 55. Durada de la pòlissa Article 55. Modificacions en la pòlissa Article 56. Cessió del contracte Article 57. Subrogació Article 58. Resolució CAPÍTOL II. SUSPENSIÓ DEL SERVEI I RESCISSIÓ DEL CONTRACTE Article 59. Causes de suspensió Article 60. Procediment de suspensió del subministrament Article 61. Renovació del subministrament Article 62. Resolució del contracte Article 63. Retirada de l'aparell de mesura 
 
-ISSN 1988-298X 
 
-https://www.gencat.cat/dogc 
 
-DL B 38014-2007
 
 <!-- pàgina 4 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 4 de 41 
 
-EXPEDIENT X2018000407 
 
 4/41 Diari Oficial de la Generalitat de Catalunya Núm. 9271 - 18.10.2024 CVE-DOGC-A-24285076-2024 Article 64. Compatibilitat de procediments Article 65. Accions legals TÍTOL QUART: SISTEMES DE MESURA Article 66. Propietat i substitució dels comptadors Article 67. Normes generals Article 68. Tipus de comptadors Article 69. Instal·lació del comptador Article 70. Ubicació del comptador Article 71. Verificació i conservació dels comptadors Article 72. Comprovacions particulars Article 73. Verificació oficial Article 74. Subministrament amb més d'un comptador Article 75. Bateria de comptadors Article 76. Nous comptadors electrònics amb telemesura TÍTOL CINQUÈ: CONSUM I FACTURACIÓ Article 77. Consum Article 78. Lectura de comptadors Article 79. Determinació de consums Article 80. Anomalies en el mesurament Article 81. Sanitat del consum Article 82. Facturació Article 83. Objecte i periodicitat de la facturació Article 84. Factures Article 85. Pagament Article 87. Fraus TÍTOL SISÈ: INSPECCIÓ, RÈGIM SANCIONADOR I RECLAMACIONS CAPÍTOL I. INSPECCIÓ Article 88. Inspecció Article 89. Actuació inspectora Article 90. Obligacions de les persones o entitats inspeccionades CAPÍTOL II. RÈGIM SANCIONADOR Article 91. Objecte i abast del règim sancionador Article 92. Potestat sancionadora Article 93. Responsables Article 94. Infraccions lleus Article 95. Infraccions greus Article 96. Infraccions molt greus 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 5 de 41 
 
-EXPEDIENT X2018000407 
 
 5/41 Diari Oficial de la Generalitat de Catalunya Núm. 9271 - 18.10.2024 
 
@@ -135,19 +118,14 @@ Una millor racionalització de la utilització de les instal·lacions i la reduc
 
 TÍTOL PRIMER: DISPOSICIONS GENERALS CAPÍTOL I. OBJECTE I ÀMBIT D'APLICACIÓ 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 6 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 6 de 41 
 
-EXPEDIENT X2018000407 
 
 6/41 
 
@@ -199,19 +177,14 @@ g) Qualsevol altra funció que li sigui assignada per aquest Reglament i la legi
 
 En aquest cas, el prestador del servei resta obligat a informar, pels mitjans de comunicació de major difusió, per la web del Ajuntament o del servei, i en la mesura del possible, directament als abonats, de les restriccions, així com de la resta de mesures que caldrà implantar. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 7 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 7 de 41 
 
-EXPEDIENT X2018000407 
 
 7/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -255,19 +228,14 @@ g) Clau o dispositiu de presa: es troba col·locada sobre la canonada de la xarx
 
 h) Clau de registre: s'ubica sobre el ramal d'escomesa en la via pública junt a l'edifici. La seva utilització correspon exclusivament al prestador del servei o persona autoritzada per aquest. És el punt de lliurament d'aigua al consumidor o abonat i per tant és el punt on acaba la responsabilitat del prestador del servei i on comença la instal·lació responsabilitat de l'abonat. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 8 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 8 de 41 
 
-EXPEDIENT X2018000407 
 
 8/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -325,19 +293,14 @@ k) Informar als usuaris sobre l'evolució del seu consum i sobre la qualitat de 
 
 m) Realitzar al seu càrrec les operacions que calguin tant pel que fa a la prestació i funcionament del servei 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 9 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 9 de 41 
 
-EXPEDIENT X2018000407 
 
 9/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -393,19 +356,14 @@ d) Abstenir-se d'establir o permetre derivacions en la seva instal·lació per a
 
 e) Permetre l'entrada a la propietat objecte del subministrament en les hores hàbils o de normal relació amb l'exterior, al personal del servei que, exhibint l'acreditació pertinent, tracti de revisar o comprovar les 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 10 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 10 de 41 
 
-EXPEDIENT X2018000407 
 
 10/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -459,19 +417,14 @@ Article 12. Fiança
 
 3. En el cas de no existir responsabilitats pendents a la resolució del contracte, s'haurà de procedir a la devolució de la fiança al seu titular o al seu representant legal. Si existís responsabilitat pendent, l'import de la qual fos inferior al de la fiança, es retornaria la diferència resultant. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 11 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 11 de 41 
 
-EXPEDIENT X2018000407 
 
 11/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -521,19 +474,14 @@ No es contemplen els subministraments per rec agrícola amb aigua potable.
 
 2. Les instal·lacions contra incendis a l'interior d'edificacions requereixen l'establiment d'un subministrament d'aigua per a aquest ús exclusiu i el compliment a tots els efectes, de les condicions que aquest Reglament prescriu per a les instal·lacions destinades a l'abastament ordinari, de conformitat amb els següents criteris: 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 12 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 12 de 41 
 
-EXPEDIENT X2018000407 
 
 12/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -577,19 +525,14 @@ d. Les boques d'incendis equipades hauran de disposar del cabal i pressió sufic
 
 a) Degut a la realització de treballs de reforç o extensions de les xarxes respectives i a noves instal·lacions. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 13 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 13 de 41 
 
-EXPEDIENT X2018000407 
 
 13/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -629,19 +572,14 @@ b. El que estableix la normativa vigent de Protecció Civil.
 
 4. En cas de sequera, l'Ajuntament adoptarà les mesures per limitar, restringir o prohibir el consum no 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 14 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 14 de 41 
 
-EXPEDIENT X2018000407 
 
 14/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -689,15 +627,11 @@ El sistema de reg haurà d'adequar-se a la vegetació; s'utilitzaran aquells que
 
 6. Les fonts públiques que s'instal·lin a partir de l'entrada en vigència del present Reglament hauran de disposar d'elements de reducció de cabal com són els airejadors. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 15 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 15 de 41 
 
@@ -749,19 +683,14 @@ S'entenen per comptadors divisionaris els que mesuren els consums particulars de
 
 2. Es consideraran instal·lacions interiors de subministrament d'aigua al conjunt de canonades i els seus elements de control, maniobra i seguretat, posteriors a la clau de registre de l'escomesa, en el sentit de la 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 16 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 16 de 41 
 
-EXPEDIENT X2018000407 
 
 16/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -807,19 +736,14 @@ d)Clau de presa: Es troba col·locada sobre la canonada de la xarxa de distribuc
 
 La instal·lació del ramal d'escomesa, amb les seves claus de maniobra i els seus aparells de mesura, ha de ser efectuada pel prestador del Servei o sota la seva supervisió, amb tots els costos a càrrec del propietari de 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 17 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 17 de 41 
 
-EXPEDIENT X2018000407 
 
 17/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -865,19 +789,14 @@ Si un propietari o arrendatari de tot o part d'un immoble que es proveeixi d'aig
 
 Finalitzat o rescindit el contracte de subministrament, el ramal d'escomesa queda a lliure disposició del prestador del servei en aquell tram que es considera instal·lació exterior, i fins el límit de la propietat privada 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 18 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 18 de 41 
 
-EXPEDIENT X2018000407 
 
 18/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -921,19 +840,14 @@ c) Pel prestador del Servei, prèvia autorització de l'Ajuntament, quan els pro
 
 5. Els costos dels treballs de prolongació, modificació i/o reforç de la xarxa seran a càrrec íntegrament del sol·licitant dels mateixos, segons s'estableixi en l'ordenança de les prestacions patrimonials de caràcter públic no tributàries, i només s'executaran una vegada liquidats els imports corresponents. No obstant, l'Ajuntament 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 19 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 19 de 41 
 
-EXPEDIENT X2018000407 
 
 19/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -977,19 +891,14 @@ b) El subministrament a l'obra es tallarà quan es comuniqui o se sol·liciti, p
 
 c) Els subministraments per a activitats temporals es tallaran quan finalitzi aquesta activitat o per caducitat de 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 20 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 20 de 41 
 
-EXPEDIENT X2018000407 
 
 20/41 
 
@@ -1035,15 +944,11 @@ No s'imposarà a l'abonat l'obligació d'adquirir el material per a la seva inst
 
 2. Per a l'aprovació del planejament urbanístic i els projectes d'urbanització s'hauran de tenir 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 21 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 21 de 41 
 
@@ -1089,19 +994,14 @@ b) La necessitat o no de condicionar-los per tal de rebre les càrregues d'aigua
 
 ### CAPÍTOL V. AIGÜES PÚBLIQUES I RECURSOS HÍDRICS LOCALS 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 22 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 22 de 41 
 
-EXPEDIENT X2018000407 
 
 22/41 
 
@@ -1153,19 +1053,14 @@ El prestador del servei garantirà la potabilitat d'aquestes aigües, dins el se
 
 5. Els titulars dels solars, edificis o obres en els quals apareguin surgències naturals d'aigua freàtica o d'antigues mines en desús, hauran de fer-se càrrec de la seva desviació o alteració de traçat, en el marc del planejament urbanístic i de les infraestructures hidràuliques del municipi, prèvia comunicació de la solució adoptada a l'Ajuntament i l'Agència Catalana de l'Aigua. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 23 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 23 de 41 
 
-EXPEDIENT X2018000407 
 
 23/41 
 
@@ -1209,19 +1104,14 @@ d) Quan el peticionari no presenti la documentació legalment exigida.
 
 La pòlissa o contracte de subministrament s'establirà per cada servei i ús, essent obligatori estendre pòlisses separades per aquells subministraments que exigeixin l'aplicació de tarifes o condicions diferents. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 24 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 24 de 41 
 
-EXPEDIENT X2018000407 
 
 24/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -1271,19 +1161,14 @@ b) En la sol·licitud es farà constar el nom del sol·licitant o la seva raó s
 
 2. En el cas de subministrament per obres o actuacions temporals la durada de la pòlissa serà la de la llicència concedida i de les seves pròrrogues legalment concedides, i es considerarà finalitzat el contracte el dia en què caduqui la llicència i les seves pròrrogues. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 25 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 25 de 41 
 
-EXPEDIENT X2018000407 
 
 25/41 
 
@@ -1329,19 +1214,14 @@ L'incompliment per les parts de qualsevol de les obligacions recíproques contin
 
 2. Serà, així mateix, causa de suspensió aquelles altres que expressament s'indiquin en aquest Reglament. 
 
-https://www.gencat.cat/dogc 
 
-ISSN 1988-298X 
 
-DL B 38014-2007
 
 <!-- pàgina 26 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 26 de 41 
 
-EXPEDIENT X2018000407 
 
 26/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -1387,19 +1267,14 @@ Les despeses que origini la suspensió seran a compte del prestador del servei, 
 
 2. La manipulació de precintes de tal forma que permeti el subministrament de l'abonat durant la suspensió del subministrament donarà lloc a la resolució del contracte. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 27 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 27 de 41 
 
-EXPEDIENT X2018000407 
 
 27/41 
 
@@ -1445,15 +1320,11 @@ b. Bateria de comptadors divisionaris: quan existeixi més d'un habitatge o loca
 
 3. De forma transitòria i en els subministraments que disposin d'aquest sistema, el mesurament de consums podrà fer-se mitjançant: 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 28 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 28 de 41 
 
@@ -1509,19 +1380,14 @@ En el cas de que el consum real no correspongui al concertat entre ambdues parts
 
 1. El comptador serà instal·lat pel prestador del servei o instal·lador autoritzat i únicament podrà ser manipulat 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 29 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 29 de 41 
 
-EXPEDIENT X2018000407 
 
 29/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -1569,19 +1435,14 @@ b) A instància de l'abonat: L'abonat pot sol·licitar del prestador del servei 
 
 a) Quan el funcionament sigui correcte, les despeses de verificació aniran a càrrec de la part que l'ha 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 30 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 30 de 41 
 
-EXPEDIENT X2018000407 
 
 30/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -1621,19 +1482,14 @@ En el cas d'instal·lació de bateria de comptadors divisionaris aquesta quedar�
 
 3. Quan les condicions del subministrament obliguin a disposar de grup de pressió i dipòsit regulador, el prestador del Servei o instal·lador autoritzat instal·larà un comptador general de control a l'entrada de l'immoble, el qual detectarà les possibles fuites a la instal·lació esmentada. La instal·lació del comptador serà per compte de la comunitat de propietaris així com els sobre consums que es puguin arribar a mesurar, sempre aplicant la tarifa vigent. 
 
-https://www.gencat.cat/dogc 
 
-ISSN 1988-298X 
 
-DL B 38014-2007
 
 <!-- pàgina 31 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 31 de 41 
 
-EXPEDIENT X2018000407 
 
 31/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -1679,19 +1535,14 @@ Com a norma general, la determinació dels consums que es realitzi per a cada ab
 
 a. En relació a la mitjana dels tres períodes de facturació anteriors a detectar-se l'anomalia. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 32 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 32 de 41 
 
-EXPEDIENT X2018000407 
 
 32/41 
 
@@ -1737,19 +1588,14 @@ Als subministraments industrials i assimilables o comercials no se'ls aplicarà 
 
 Si existís quota del servei, a l'import d'aquesta s'hi afegirà la facturació del consum corresponent als registres de l'aparell de mesura. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 33 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 33 de 41 
 
-EXPEDIENT X2018000407 
 
 33/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -1811,19 +1657,14 @@ Es detallaran els tributs que es repercuteixin.
 
 3. En cas de devolució de la factura per l'entitat bancària on es troba domiciliat el pagament per causes imputables a l'abonat, aniran a compte de l'abonat la totalitat de les despeses que es produeixin amb motiu 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 34 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 34 de 41 
 
-EXPEDIENT X2018000407 
 
 34/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -1875,19 +1716,14 @@ El prestador del servei vigilarà les condicions i formes en què els abonats i 
 
 2. L'actuació dels inspectors acreditats pel prestador del servei es reflectirà en una acta on constarà el nom i 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 35 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 35 de 41 
 
-EXPEDIENT X2018000407 
 
 35/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -1937,19 +1773,14 @@ Aquest capítol té per objecte la regulació del règim sancionador de les infr
 
 4. En el cas de les persones jurídiques, la responsabilitat s'atribueix també amb caràcter subsidiari als seus administradors. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 36 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 36 de 41 
 
-EXPEDIENT X2018000407 
 
 36/41 
 
@@ -2011,19 +1842,14 @@ b) El grau de participació en els fets de l'infractor.
 
 c) El benefici obtingut per aquest amb motiu de la infracció administrativa. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 37 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 37 de 41 
 
-EXPEDIENT X2018000407 
 
 37/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -2065,15 +1891,11 @@ b) Si no es dona la circumstància prevista al paràgraf anterior, serà d'aplic
 
 Article 104. Mesures provisionals 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 38 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 38 de 41 
 
@@ -2125,19 +1947,14 @@ Sense perjudici de les competències legals que puguin correspondre a qualsevol 
 
 El prestador del servei establirà en els seus contractes amb els abonats l'acolliment a un sistema d'arbitratge per resoldre els conflictes i les reclamacions derivats de la prestació del servei o activitats als consumidors. Les parts, a petició de l'usuari, es podran acollir a la Junta Arbitral de Consum de Catalunya. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 39 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 39 de 41 
 
-EXPEDIENT X2018000407 
 
 39/41 
 
@@ -2177,19 +1994,14 @@ Les dades de caràcter personal del servei d'abastament d'aigua potable s'incorp
 
 Resten derogades totes aquelles disposicions, reglaments o ordenances de rang igual o inferior que s'oposin a les disposicions d'aquest Reglament. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 40 -->
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 40 de 41 
 
-EXPEDIENT X2018000407 
 
 40/41 Diari Oficial de la Generalitat de Catalunya 
 
@@ -2229,19 +2041,14 @@ S'han convingut els pactes següents:
 
 6. El tipus de subministrament contractat és el següent: (...) 
 
-ISSN 1988-298X 
 
-https://www.gencat.cat/dogc 
 
-DL B 38014-2007
 
 <!-- pàgina 41 -->
 
 DOCUMENT ANUNCI Codi Segur de Verificació: f31633ca-aa0e-4df8-95a3-948fed67ab3a Origen: Ciutadà Identificador document original: ES_L01081000_2024_2775724 Data d'impressió: 17/07/2025 14:35:44 Pàgina 41 de 41 
 
-EXPEDIENT X2018000407 
 
-ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
 41/41 
 
@@ -2277,9 +2084,6 @@ En aquest cas es cobrarà a l'abonat el dèbit per la via de constrenyiment i si
 
 (24.285.076) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 

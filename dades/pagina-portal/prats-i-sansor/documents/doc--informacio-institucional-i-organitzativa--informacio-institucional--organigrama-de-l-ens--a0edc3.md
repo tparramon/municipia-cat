@@ -63,11 +63,9 @@ Administració Local
 
 <!-- pàgina 2 -->
 
-Número 125 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dilluns, 1 de juliol de 2019 
 
 
 1. Àrea de Territori i Urbanisme 
@@ -148,17 +146,14 @@ Dilluns, 1 de juliol de 2019
 
 - recollida i tractament residus 
 
-Administració Local 
 
 37
 
 <!-- pàgina 3 -->
 
-Número 125 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dilluns, 1 de juliol de 2019 
 
 
 - recollida selectiva 
@@ -213,17 +208,14 @@ Per tot això, s’acorda establir que les sessions ordinàries del Ple Corporat
 
 També es faculta al Sr. Alcalde per suspendre la celebració del Ple ordinari del mes d’agost, com a conseqüència del període vacacional, sense que això perjudiqui la gestió dels assumptes municipals, així 
 
-Administració Local 
 
 38
 
 <!-- pàgina 4 -->
 
-Número 125 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dilluns, 1 de juliol de 2019 
 
 
 com a retrocedir o avançar la celebració de les sessions ordinàries del Ple Corporatiu, dins del mateix mes de celebració, quan el dia fixat sigui festiu, es trobi en període vacacional o existeixin altres causes justificades d’organització municipal. 
@@ -256,17 +248,14 @@ Per tot això exposat, el Ple, per majoria absoluta, adopta el següent acord:
 
 1r. Delegar a l’alcalde les atribucions següents: 
 
-Administració Local 
 
 39
 
 <!-- pàgina 5 -->
 
-Número 125 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dilluns, 1 de juliol de 2019 
 
 
 a) L’exercici d’accions judicials i administratives i la defensa de la corporació en matèries de competència plenària. 
@@ -303,17 +292,14 @@ Per tot això exposat, el Ple, per unanimitat dels seus membres adopta el següe
 
 2n. Els membres de la corporació esmentats seran donats d’alta en el règim general de la Seguretat Social i percebran les seves retribucions en catorze pagues, dotze corresponents a les mensualitats de l’any i les dues restants corresponents a les mensualitats de juny i desembre. La retribució anterior tindrà les 
 
-Administració Local 
 
 40
 
 <!-- pàgina 6 -->
 
-Número 125 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dilluns, 1 de juliol de 2019 
 
 
 retencions legalment establertes a compte de l’impost sobre la renda de les persones físiques i per quotes a la Seguretat Social. 
@@ -348,17 +334,14 @@ h) Acord del Ple 9/2019 de 25.06.2019 sobre representants en òrgans col·legiat
 
 Un cop constituït el nou Ajuntament el 15 de juny del 2019, com a conseqüència de les eleccions locals convocades pel Reial decret 209/2019, d’1 d’abril, i celebrades el 26 de maig del 2019, és necessari nomenar els representants de la corporació en els òrgans col·legiats que són de la competència del Ple, 
 
-Administració Local 
 
 41
 
 <!-- pàgina 7 -->
 
-Número 125 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dilluns, 1 de juliol de 2019 
 
 
 d’acord amb el que disposa l’article 38.c) del Reglament d’organització, funcionament i règim jurídic de les entitats locals, aprovat pel Reial decret 2568/1986, de 28 de novembre. 
@@ -385,7 +368,6 @@ Prats i Sansor, 26 de juny del 2019 L’Alcalde
 
 Digitally signed by e- BOP Date: 2019.06.28 12:16:40 CEST Reason: Location: es_ca 
 
-Administració Local 
 
 42
 

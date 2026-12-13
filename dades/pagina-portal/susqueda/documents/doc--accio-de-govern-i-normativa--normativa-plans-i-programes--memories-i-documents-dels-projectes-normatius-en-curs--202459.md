@@ -71,9 +71,7 @@ Pàg.  2
 
 <!-- pàgina 3 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 # **1. INTRODUCCIÓ DADES GENERAL** 
 
@@ -117,13 +115,10 @@ Fus: 31
 
 - X: 456806.46 E  // Y: 4655382.12 N 
 
-Pàg.  3
 
 <!-- pàgina 4 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 <u>Emplaçament nº2 ( Mas ubicació del comptador=</u> 
 
@@ -168,13 +163,10 @@ Emplaçament<br><!-- End of picture text -->
 
 **Classificació:** 
 
-Pàg.  4
 
 <!-- pàgina 5 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Codi Ajuntament: SNU; Sòl No Urbanitzable Codi MUC: SNU; Sòl No Urbanitzable 
 
@@ -189,13 +181,10 @@ Nom: DANIEL CARRERAS SÁNCHEZ
 
 Adreça: Població: DNI: Telf: mail: 
 
-Pàg.  5
 
 <!-- pàgina 6 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 # **2. MEMÒRIA** 
 
@@ -236,13 +225,10 @@ Pes: 61 Kg
 
 - Autonomia mínima de bateria de 12 anys. 
 
-Pàg.  6
 
 <!-- pàgina 7 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 - horaris. 
 
@@ -267,13 +253,10 @@ El dipòsit nº1 de 500 litres de capacitat, estarà situat a la cota 1006,8m a 
 En la següent imatge, es pot veure la proposta de ubicació del 
 
 
-Pàg.  7
 
 <!-- pàgina 8 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 
 ## **<u>Consums</u>** 
@@ -283,13 +266,10 @@ Dimensionarem el tram entre el nou comptador i la connexió amb la instal·laci�
 
 -> 1,8 dm<sup>3</sup> /s 
 
-Pàg.  8
 
 <!-- pàgina 9 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 ## 2.1.1. <u>Selecció dels equips</u> 
 
@@ -310,13 +290,10 @@ ssa
 Per tant la bomba escollida és una Bomba submergible Marca ESPA Model Multi 35 8 N o similar 
 
 
-Pàg.  9
 
 <!-- pàgina 10 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 ## **b)** **<u>Dimensionament de la bomba impulsió del dipòsit nº2 de 209 litres</u>** 
 
@@ -335,13 +312,10 @@ funcionament: 5 h
 Per tant la bomba escollida és una bomba centrífuga multi etapa vertical Marca Espa Model Prisma 15 4 de 0,7 kW elèctrics  o similar 
 
 
-Pàg.  10
 
 <!-- pàgina 11 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 ## **2.2. Descripció de les obres** 
 
@@ -383,13 +357,10 @@ vegetal.
 - Pes: 9,7 Kg 
 
 
-Pàg.  11
 
 <!-- pàgina 12 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 **7.** AQUAVAULT DC 200 de 209 litres, per a instal·lació aèria, de  fabricada en plàstic reforçat amb fibra de vidre (GRP) i mitjançant hand-lay-up. Les resines utilitzades formen part de les llistes positives de la norma nº10/2011. Equip en format vertical i en compliment segons la norma UNE-EN 976-1:1998. 
 
@@ -434,13 +405,10 @@ Són propietari el Sr. i el consistori municipal realitzarà un conveni i/o cont
 
 amb el propietari de la finca 
 
-Pàg.  12
 
 <!-- pàgina 13 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 La parcel.la nº3, amb referencia cadastrals: 17206A002000530000XR i 17206A002000530001MT, són propietat de la Sra. i el Sr. 
 
@@ -468,218 +436,149 @@ DECRET 89/2010, de 29 de juny, pel qual s'aprova el Programa de gestió de resid
 
 Per tot el que s'ha exposat en línies precedents, és factible formar-se una idea de les condicions reunides per la instal·lació de referència, motiu de la present memòria, no obstant, la propietat es compromet a efectuar quantes modificacions estimin oportunes els Organismes Corresponents 
 
-Pàg.  13
 
 <!-- pàgina 14 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 # **3. PRESSUPOST.** 
 
 ## **3.1. Amidaments** 
 
-Pàg.  14
 
 <!-- pàgina 15 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  15
+
 
 <!-- pàgina 16 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  16
+
 
 <!-- pàgina 17 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  17
+
 
 <!-- pàgina 18 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  18
+
 
 <!-- pàgina 19 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  19
+
 
 <!-- pàgina 20 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  20
+
 
 <!-- pàgina 21 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 ## **3.2. Quadre Preus número 1** 
 
-Pàg.  21
 
 <!-- pàgina 22 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  22
+
 
 <!-- pàgina 23 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  23
+
 
 <!-- pàgina 24 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 ## **3.3. Quadre Preus número 2** 
 
-Pàg.  24
 
 <!-- pàgina 25 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  25
+
 
 <!-- pàgina 26 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  26
+
 
 <!-- pàgina 27 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  27
+
 
 <!-- pàgina 28 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  28
+
 
 <!-- pàgina 29 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 ## **3.4. Pressupost** 
 
-Pàg.  29
 
 <!-- pàgina 30 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  30
+
 
 <!-- pàgina 31 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  31
+
 
 <!-- pàgina 32 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  32
+
 
 <!-- pàgina 33 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  33
+
 
 <!-- pàgina 34 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 ## **3.5. Últim Full** 
 
-Pàg.  34
 
 <!-- pàgina 35 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  35
+
 
 <!-- pàgina 36 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 # **4. PLEC DE CONDICIONS** 
 
@@ -733,13 +632,10 @@ c) Efectuar el replanteig de l'obra i preparar l'acta corresponent subscribint-l
 
 d) Comprovar les instal.lacions provisionals, mitjans auxiliars i sistemes de seguretat i salut en el treball, controlant-ne la seva correcta execució. 
 
-Pàg.  36
 
 <!-- pàgina 37 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 e) Ordenar i dirigir l'execució material d'acord amb el projecte, amb les normes tècniques i amb les regles de bona construcció. 
 
@@ -787,13 +683,10 @@ Els contractistes i subcontractistes seran responsables de l'execució correcta 
 
 _Oficina a l'obra_ 
 
-Pàg.  37
 
 <!-- pàgina 38 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Article 8.- El Constructor habilitarà a l'obra una oficina en la qual hi haurà una taula o taulell adequat, on s'hi puguin estendre i consultar els plànols. 
 
@@ -829,13 +722,10 @@ Article 12.- Quan es tracti d'aclarir, interpretar o modificar preceptes dels Pl
 
 Article 13.- El Constructor podrà requerir de l'Arquitecte o de l'Aparellador o Arquitecte Tècnic, segons les seves respectives comeses, les instruccions o aclariments que calguin per a la correcta interpretació i execució del projecte. 
 
-Pàg.  38
 
 <!-- pàgina 39 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 ## _Reclamacions contra les ordres de la Direcció Facultativa_ 
 
@@ -871,13 +761,10 @@ Article 21.- En general, la determinació de l'ordre dels treballs és facultat 
 
 Article 22.- D'acord amb el que requereixi la Direcció Facultativa, el Contractista General haurà de donar totes les facilitats raonables per a la realització dels treballs que siguin encomanats a tots els altres Contractistes que intervinguin en l'obra. Això sense perjudici de les compensacions econòmiques que tinguin lloc entre Contractistes per utilització de mitjans auxiliars o subministraments d'energia o altres conceptes. 
 
-Pàg.  39
 
 <!-- pàgina 40 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 En cas de litigi, ambdós Contractistes respectaran allò que resolgui la Direcció Facultativa. _Ampliació del projecte per causes imprevistes o de força major_ Article 23.- Quan sigui necessari per motiu imprevist o per qualsevol accident ampliar el Projecte, no s'interrompran els treballs i es continuaran segons les instruccions fetes per l'Arquitecte en tant es formula o tramita el Projecte Reformat. 
 
@@ -905,13 +792,10 @@ Article 28.- El Constructor haurà d'emprar materials que acompleixin les condic
 
 Com a conseqüència, quan l'Aparellador o Arquitecte Tècnic detecti defectes en els treballs executats, o que els materials emprats o els aparells col·locats no reuneixin les condicions preceptuades, ja sigui en el decurs de l'execució dels treballs o un cop finalitzats, i abans de ser verificada la recepció definitiva de l'obra, podrà disposar que les parts defectuoses siguin enderrocades i reconstruïdes, i tot això a càrrec de la Contracta. 
 
-Pàg.  40
 
 <!-- pàgina 41 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Si la Contracta no estimés justa la decisió i es negués a l'enderroc i reconstrucció ordenades, es plantejarà la qüestió davant l'Arquitecte de l'obra, que ho resoldrà. 
 
@@ -951,13 +835,10 @@ _Obres sense prescripcions_
 
 Article 36.- En l'execució de treballs que entren en la construcció de les obres i pels quals no existeixin prescripcions consignades explícitament en aquest Plec ni en la documentació restant del Projecte, el Constructor s'atendrà, en primer lloc, a les instruccions que dicti la Direcció Facultativa de les obres i, en segon lloc, a les regles i pràctiques de la bona construcció. 
 
-Pàg.  41
 
 <!-- pàgina 42 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 **_Epígraf 4: de les recepcions d'edificis i obres annexes_** _De les recepcions provisionals_ Article 37.- Trenta dies abans de finalitzar les obres, l'Arquitecte comunicarà a la Propietat la proximitat del seu acabament amb la finalitat de convenir la data per a l'acte de recepció provisional. 
 
@@ -997,13 +878,10 @@ _De les recepcions de treballs la contracta de les quals hagi estat rescindida_
 
 Article 44.- En el cas de resolució del contracte, el Contractista estarà obligat a retirar, en el termini que es fixi en el Plec de Condicions Particulars, la maquinària, mitjans auxiliars, instal·lacions, etc., a 
 
-Pàg.  42
 
 <!-- pàgina 43 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 resoldre els subcontractes que tingués concertats i a deixar l'obra en condicions de ser recomençada per una altra empresa. 
 
@@ -1031,13 +909,10 @@ Article 50.- La fiança retinguda serà retornada al Contractista en un termini 
 
 Article 52.- El càlcul dels preus de les distintes unitats d'obra és el resultat de sumar els costos directes, els indirectes, les despeses generals i el benefici industrial. 
 
-Pàg.  43
 
 <!-- pàgina 44 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Es consideran costos directes: 
 
@@ -1085,13 +960,10 @@ _Formes tradicionals de mesurar o d'aplicar els preus_
 
 Article 56.- En cap cas podrà al·legar el Contractistes els usos i costums del país respecte a l'aplicació dels preus  o de la forma de mesurar les unitats d'obra executades, es respectarà allò 
 
-Pàg.  44
 
 <!-- pàgina 45 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 previst en primer lloc, al Plec General de Condicions Tècniques, i en segon lloc, al Plec General de Condicions particulars. 
 
@@ -1127,13 +999,10 @@ Article 68.- En cada una de les èpoques o dates que es fixin en contracte o en 
 
 Al Contractista, que podrà presenciar les medicions necessàries per estendre aquesta relació, l'Aparellador li facilitarà les dades corresponents de la relació valorada, acompanyant-les d'una nota d'enviament, a l'objecte que, dins del termini de deu (10) dies a partir de la data de recepció d'aquesta nota, el Contractista pugui en examinar-les i tornar-les firmades amb la seva conformitat o fer, en cas contrari, les observacions o reclamacions que consideri oportunes. Dins dels deu (10) dies següents a la seva recepció, l'Arquitecte-Director acceptarà o refusarà les reclamacions del Contractista si hi fossin, donant-li compte de la seva resolució i podent el Contractista, en el segon cas, acudir davant el Propietari contra la resolució de l'Arquitecte-Director en la forma prevista en els "Plecs Generals de Condicions Facultatives i Legals". 
 
-Pàg.  45
 
 <!-- pàgina 46 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Prenent com a base la relació valorada indicada en el paràgraf anterior, l'Arquitecte-Director expedirà la certificació de les obres executades. 
 
@@ -1161,13 +1030,10 @@ _Abonament de treballs executats durant el termini de garantia_
 
 Article 73.- Efectuada la recepció provisional i si durant el termini de garantia s'haguessin executat treballs, per al seu abonament es procedirà així: 1r. Si els treballs estiguessin especificats en el Projecte i, sense causa justificada, no s'haguessin realitzat pel Contractista al seu temps, i l'Arquitecte-Director exigís la seva realització durant el termini de garantia, seran valorats els preus que figuren en el pressupost i abonats d'acord amb el que es va establir en "Plecs Particulars" o en els Generals, en el cas que aquests preus fossin inferiors als vigents en l'època de la seva realització; en cas contrari, s'aplicaran aquests últims. 
 
-Pàg.  46
 
 <!-- pàgina 47 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 2n. Si s'han fet treballs puntuals per a la reparació de desperfectes, degut a que aquest ha estat utilitzat durant aquest temps pel Propietari, es valoraran i abonaran els preus del dia, acordats. 3r. Si s'han fet treballs per a la reparació de desperfectes ocasionats per deficiència de la construcció o de la qualitat dels materials, no s'abonarà per aquests treballs res al Contractista. 
 
@@ -1203,13 +1069,10 @@ _Assegurança de les obres_
 
 Article 78.- El Contractista estarà obligat a assegurar l'obra contractada durant tot el temps que duri la seva execució fins la recepció definitiva; la quantia de l'assegurança coincidirà en cada moment amb el valor que tinguin per Contracta els objectes assegurats. L'import abonat per la Societat Asseguradora, en el cas de sinistre, s'ingressarà en compte a nom del Propietari, perquè amb càrrec al compte s'aboni l'obra que es construeixi, i a mesura que aquesta es vagi fent. El reintegrament d'aquesta quantitat al Contractista es farà per certificacions, com la resta dels treballs de la construcció. En cap cas, llevat conformitat expressa del Contractista, fet en document públic, el Propietari podrà disposar d'aquest import per menesters distints del de reconstrucció de la part sinistrada; la infracció del què anteriorment s'ha exposat serà motiu suficient perquè el Contractista pugui resoldre el contracte, amb devolució de fiança, abonament complet de despeses, materials 
 
-Pàg.  47
 
 <!-- pàgina 48 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 emmagatzemats, etc., i una indemnització equivalent a l'import dels danys causats al Contractista pel sinistre i que no se li haguessin abonat, però sols en proporció equivalent a allò que representi la indemnització abonada per la Companyia Asseguradora, respecte a l'import dels danys causats pel sinistre, que seran tassats amb aquesta finalitat per l'Arquitecte-Director. 
 
@@ -1239,13 +1102,10 @@ establertes a _Conformitat amb el CTE dels productes, equips i materials_ , Part
 
 _ents directives Europees._ Control de recepció: 
 
-Pàg.  48
 
 <!-- pàgina 49 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 condicions establertes a Part I. Capítol 2. del CTE, i comprendrà: Control de la documentació dels subministres. _1. Els subministradors lliuraran els documents_ 
 
@@ -1279,13 +1139,10 @@ CTE:
 
 _elements constructius i de les instal·lacions, així com les verificacions i altres controls a realitzar normes de bona pràctica constructiva i les instruccions de la direcció facultativa. A la recepció de bra executada poden tenir-se en compte les certificacions de conformitat que ostentin els_ 
 
-Pàg.  49
 
 <!-- pàgina 50 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 _entre els diferents productes, elements i sistemes constructius._ 
 
@@ -1326,13 +1183,10 @@ _Execució dels materials objecte de l'esbrossada._
 
 amb les precaucions necessàries per aconseguir unes condicions de seguretat suficients i evitar sobre el particular, ordeni la D.F., la qual designarà i marcarà els elements que s'hagin de conservar intactes. Per a evitar el deteriorament dels arbres que hagin de conservar-se, es procurarà que els que s'han de tirar a terra caiguin cap al centre de la zona objecte de neteja. Quan sigui necessari evitar danys a altres arbres, al tràfic per carretera o ferrocarril o a 
 
-Pàg.  50
 
 <!-- pàgina 51 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 estructures pròximes, els arbres s'aniran trossejant per la seva brancada i tronc progressivament. Si per a protegir aquests arbres o altra vegetació destinada a romandre en un lloc, es precisa aixecar barreres o utilitzar qualsevol altre mitjà, els treballs corresponents s'ajustaran al que, sobre el particular, ordeni la D.F. Aquells arbres que ofereixin possibilitats comercials, seran esporgats i netejats; tallats en trossos adequats i finalment emmagatzemats acuradament, separats dels munts no aprofitables. Els treballs es realitzaran de manera que produeixin la menor molèstia possible als ocupants de les zones pròximes a les obres. Cap fita/marca de propietat o punt de referència de dades topogràfiques de qualsevol classe, serà feta malbé o desplaçada, fins desplaçament. Simultàniament a les operacions d'esbrossada, es podrà excavar la capa de terra vegetal, que es transportarà al dipòsit autoritzat o s'arreplegarà en les zones on indiqui la DF. Tots els subproductes forestals, excepte la llenya de valor comercial, seran gestionats per un agent autoritzat en aquest tipus de residus, d'acord amb el que, sobre el particular, ordeni la D. F. 
 
@@ -1362,13 +1216,10 @@ Es comprovaran i rectificaran les alineacions i rasants, així com l'amplada de 
 
 causa, s'executaran els treballs que ordeni la D.F., i es consideraran inclosos en els preus d'excavació. La unitat d'excavació inclourà l'ampliació, millora o rectificació dels talussos de zones de desmuntatge, així com el seu refinat i l'execució de cunetes provisionals o definitives. 
 
-Pàg.  51
 
 <!-- pàgina 52 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 -C punt 
 
@@ -1404,13 +1255,10 @@ Terres procedents de la pròpia excavació o en préstec autoritzats per la D.F.
 
 evitar segregació en la posta en obra per obtenir la compactació exigida, segons CTE DB SE-C, 
 
-Pàg.  52
 
 <!-- pàgina 53 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 percentatge del obtingut com a màxim en un assaig de referència com el Proctor. _El suport._ L'excavació de la rasa o pou presentarà un aspecte cohesiu, amb fons nets i perfilats, segons el CTE DB SE-C punt 4.5.3. 
 
@@ -1440,13 +1288,10 @@ Comprèn totes les operacions necessàries per tal d'obrir les rases definides p
 
 Maquinària: pala carregadora, compressor, retroexcavadora, martell pneumàtic, motoanivelladora, etc. 
 
-Pàg.  53
 
 <!-- pàgina 54 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 ## Control i acceptació: 
 
@@ -1472,13 +1317,10 @@ Terres. Es considera un increment per esponjament d'acord amb els criteris segü
 
 Residus de la construcció. Es considera un increment per esponjament d'un 35%. Execució: 
 
-Pàg.  54
 
 <!-- pàgina 55 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Totes aquelles terres, així com els materials que la D.F. declari de rebuig, els carregarà i els transportarà el contractista i/o constructor fins a dipòsit autoritzat. 
 
@@ -1510,13 +1352,10 @@ resistència, dosificació i característiques físiques i mecàniques indicades
 
 Localització i traçat de les instal·lacions dels serveis que existeixin, i les previstes per a l'edifici en la zona de terreny on es va a actuar. Estudi geotècnic del terreny segons CTE DB SE-C, punt 3. Les juntes de l'estructura no es perllongaran en la fonamentació, sent, per tant, la sabata contínua en tota la rasa. En murs amb buits de passada o perforacions les dimensions de les quals siguin menors que els valors límit estables, la sabata serà passant, en cas contrari s'interromprà com si es tractés de dos murs independents. Les sabates es perllongaran una dimensió igual al seu vol, en els extrems lliures dels murs. 
 
-Pàg.  55
 
 <!-- pàgina 56 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 El plànol de suport de les sabates quedarà encastat en el ferm triat un mínim de 10 cm. La profunditat del ferm serà tal, que el terreny subjacent no quedi sotmès a eventuals alteracions degudes als agents climatològics, com vessaments i gelades. 
 
@@ -1546,13 +1385,10 @@ Les sabates aïllades són els fonaments d'aquells elements estructurals que tra
 
 resistència, dosificació i característiques físiques i mecàniques indicades a la D.T. Control i acceptació: següents: formigó, aigua i llots Execució: Condicions prèvies: 
 
-Pàg.  56
 
 <!-- pàgina 57 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Localització i traçat de les instal·lacions dels serveis que existeixin, i les previstes per a l'edifici en la zona de terreny on es va a actuar. S'estudiaran les soleres, arquetes dempeus del pilar, sanejament en general, etc., perquè no s'alterin les condicions de treball o es donin, per possibles fugides, vies d'aigua que produeixin rentats del terreny amb el possible descalç del fonament. Estudi geotècnic del terreny segons el CTE DB SE-C, punt 3. 
 
@@ -1582,13 +1418,10 @@ següents: formigó, aigua i llots. Execució: Condicions prèvies: Localitzaci�
 
 Estudi geotècnic del terreny segons el CTE DB SE-C, punt 3. Condicions de disseny: 
 
-Pàg.  57
 
 <!-- pàgina 58 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Ha de procurar-se que la planta de les lloses sigui bastant regular, evitant entrants, angles aguts, etc., per a les sol·licitacions anòmales que puguin donar lloc. És convenient que les llums entre altres. Si en un edifici hi ha zones desigualment carregades o les lloses han de tenir gran longitud, han de separar-se mitjançant juntes. Quan la llosa queda sota el nivell freàtic es combina normalment amb murs pantalla per a crear un recinte estanc. En casos de terrenys molt tous de gran espessor, la llosa pot combinar-se amb pilotis flotants per a reduir els assentaments. Excepte estudi especial, no es realitzaran buits en les lloses de fonamentació, evitant-se les conduccions enterrades sota la mateixa. 
 
@@ -1620,13 +1453,10 @@ resistència, dosificació i característiques físiques i mecàniques indicades
 
 làmines, pintures, productes líquids (polímers i cautxús acrílics, resines o polièster) i productes de sellat segons el CTE DB HS1,punt 2.1. _Tipus de drenatge_ àrids de reblert o una capa drenant. Control i acceptació 
 
-Pàg.  58
 
 <!-- pàgina 59 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 formigó i llots. Execució 
 
@@ -1654,13 +1484,10 @@ _Conservació fins a la recepció de les obres._ No es col·locaran càrregues, 
 
 Amidament i abonament 
 
-Pàg.  59
 
 <!-- pàgina 60 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 ## col·locació i retirada. 
 
@@ -1685,13 +1512,10 @@ ts de juntes, demolició dels caps de panells, execució de la biga de travada d
 
 _Col·locació de les armadures._ Les armadures es construiran al taller formant un conjunt solidari, anomenat gàbia, de la mateixa longitud, en horitzontal, que la del panell. Les gàbies hauran de portar rigiditzadors i estar soldades en els punts precisos per evitar la seva deformació durant el transport, hissat i col·locació de la rasa. La separació mínima entre barres verticals i horitzontals 
 
-Pàg.  60
 
 <!-- pàgina 61 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 amb la biga de travada. _Formigonat de panells._ canonada de Ømínim de 15 cm. El formigonat es farà de manera contínua. Quan la longitud del panell sigui canonades de formigonat, abocant el formigó simultàniament. La cota final de formigonat sobrepassarà a la teòrica com a mínim 30 cm. Aquest excés de formigó serà enderrocat abans de construir la biga de travada dels panells. 
 
@@ -1725,13 +1549,10 @@ _Maons._ Compliran les condicions que s'especifiquen en el Plec general per a la
 
 _Morter._ Les sorres emprades compliran les limitacions relatives a grandària màxima de grans, contingut de fins, granulometria i contingut de matèria orgànica establertes al CTE DB SE-F punt 4.2. S'admetran totes les aigües potables i les tradicionalment emprades. El ciment utilitzat complirà les exigències de composició, característiques mecàniques, físiques i químiques que estableix la Instrucció per a la recepció de ciments RC-03. Els possibles additius incorporats al morter abans o durant el pastat, arribaran a obra amb la designació corresponent segons normes UNE, així com la garantia del fabricant que l'additiu, agregat en les proporcions i condicions previstes, produeix la funció principal desitjada. Les barreges preparades en sec per a morters portaran el nom del fabricant i la dosificació segons CTE DB SE-F punt 4.2, així com la quantitat 
 
-Pàg.  61
 
 <!-- pàgina 62 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 d'aigua a afegir per a obtenir les resistències dels morters tipus. La resistència a compressió del morter estarà dintre dels mínims establerts al CTE DB SE-F taula 4.4. Així mateix, la dosificació seguirà l'establert al CTE DB SE-F punt 4.2, pel que fa referència a parts en volum dels seus components. 
 
@@ -1743,13 +1564,10 @@ Es replantejarà en primer lloc la fàbrica de maó a realitzar. Posteriorment p
 
 -lo a un gruix constant dels junts. Si hi ha regates, cal que es facin amb màquina. Durant la construcció dels murs, i mentre aquests no hagin estat estabilitzats, es travaran els murs a les bastides, si l'estructura ho acabar cada jornada de treball. El morter haurà d'omplir les juntes, junt horitzontal i nafres totalment. Si després de refregar el maó no quedés alguna junta totalment plena, s'afegirà el morter. Els murs haurien de mantenir-se nets durant la construcció. Tot excés de morter haurà de ser retirat, netejant la zona a continuació. S'haurien de deixar les lligades quan dues parts d'una fàbrica hagin d'aixecar-se en èpoques distintes. La que s'executi primer es deixarà escalonada, si no fos possible es deixarà formant alternativament entrants, dents, sortints i, queixals. Les obertures portaran una llinda resistent, prefabricada o realitzada in situ d'acord amb la llum a salvar. Es protegiran de les humitats degudes al contacte amb el terreny col·locant drenatges perimetrals i barreres impermeables segons CTE DB HS1 punt 2.3.3.2. En cas de tancament compost de diverses fulles i cambra d'aire, s'aixecarà primer el tancament exterior i es preveurà l'eliminació de l'aigua que pugui acumular-se a la cambra d'aire. Així mateix s'eliminaran els contactes entre les 2 fulles del tancament, que poden produir humitats a la fulla interior. Els murs resistents de maó enllaçaran amb els forjats mitjançant cadenes de formigó armat de cantell igual o superior al del forjat. La malla de repartiment del forjat entrarà a la cadena una longitud igual a la d'ancoratge. Quan els murs tinguin excessiva longitud, es disposaran juntes de dilatació per a evitar la fissuració produïda per la retracció dels morters i per variacions higrotèrmiques. 
 
-Pàg.  62
 
 <!-- pàgina 63 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 _Parets i pilars._ Els paraments han d'estar aplomats. Les filades han de ser horitzontals. Els maons d'estar travada en les trobades amb altres parets. El nombre de peces que traven cada pla d'enllaç ha de ser més gran que 1/4 del total. Les obertures han de portar una llinda resistent. Els recolzaments puntuals d'elements estructurals han d'estar fets amb una sabata prou resistent i rígida per distribuir uniformement les càrregues. Els sostres han d'enllaçar amb els murs mitjançant cadenes de formigó armat. _Parets de totxana._ 
 
@@ -1761,13 +1579,10 @@ _Llinda prefabricada de ceràmica armada._ En els sistemes patentats s'han de se
 
 segons el CTE DB SE- F taula 8.2. Control i acceptació: 
 
-Pàg.  63
 
 <!-- pàgina 64 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 següents: Replanteig, protecció de la fàbrica, execució de sobrellinda i reforços, ciments, arenes, segons el CTE DB SE-F punt 8. 
 
@@ -1793,13 +1608,10 @@ en el D.T. vindrà donada segons CTE DB SE-F taula 3.3. Execució: Condicions pr
 
 Es replantejarà la fàbrica de bloc a realitzar. Per a l'alçat de la fàbrica es col·locaran en cada cantó de la planta una mira recta i aplomada, amb les referències precises a les altures de les 
 
-Pàg.  64
 
 <!-- pàgina 65 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 filades, i es procedirà a l'estesa dels cordills entre les mires, de suport sobre les seves marques, que s'elevaran amb l'altura d'una o diverses filades per a assegurar l'horitzontalitat d'aquestes. S'humitejaran únicament la superfície del bloc en contacte amb el morter, per filades a nivell, excepte quan el bloc contingui additiu hidrofugant. Durant la construcció dels murs, i mentre aquests no hagin estat estabilitzats, es travaran els murs a les bastides, si l'estructura ho permet, 
 
@@ -1823,13 +1635,10 @@ Amidament i abonament:
 
 m² de superfície amidada segons les especificacions de la D.T., amb deducció de la superfície corresponent a obertures, de 2,00 m² com a màxim, no es dedueixen; de 2,00 m² fins a 4,00 m² com a màxim, es dedueix el 50%; de més de 4,00 m² , es dedueix el 100%. Als forats que no es dedueixin, o que es dedueixin parcialment, l'amidament inclou la feina de fer els retorns, com 
 
-Pàg.  65
 
 <!-- pàgina 66 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 brancals. En cas de deduir-se el 100% del forat cal amidar també aquests paraments. Aquests criteris inclouen la col·locació dels elements que configuren l'obertura, com és ara bastiments, excepte en el cas de forats de més de 4,00 m² en què aquesta col·locació es compta a part. Inclouen l'execució de tots els treballs necessaris per a resoldre l'obertura, pel que fa a brancals i ampit, i s'utilitzaran, si cal, materials diferents dels que normalment conformen la unitat. 
 
@@ -1856,13 +1665,10 @@ en el D.T. vindrà donada segons
 
 Es replantejarà la fàbrica de bloc a realitzar. Per a l'alçat de la fàbrica es col·locaran en cada cantó de la planta una mira recta i aplomada, amb les referències precises a les altures de les filades, i es procedirà a l'estesa dels cordills entre les mires, donades suport sobre les seves marques, que s'elevaran amb l'altura d'una o diverses filades per a assegurar l'horitzontalitat d'aquestes. Els blocs haurien d'humitejar-se abans de la seva col·locació, per a assegurar l'adherència amb el morter. Durant la construcció dels murs, i mentre aquests no hagin estat taulons al acabar cada jornada el treball. Els treballs es suspendran amb vent superior a 50 km/h i s'asseguraran les parts realitzades. Quan es prevegin pluges es protegiran les parts recentment executades amb làmines de material plàstic o altres mitjans, a fi d'evitar l'erosió de les juntes de morter. En cas de gelada, si es produeix abans d'iniciar la jornada, no es reprendrà el treball sense haver revisat l'obra executada les 48 hores prèvies i es demoliran les parts danyades. Si gelés quan és hora de començar la jornada o durant aquesta, es suspendrà el treball. En temps calorós es mantindrà humida la fàbrica recentment executada. 
 
-Pàg.  66
 
 <!-- pàgina 67 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 L'obra s'ha d'aixecar, si és possible, per filades senceres. S'ha d'humitejar la zona del junt del bloc per col·locar. No s'ha d'humitejar si el bloc conté additiu hidrofugant. Les peces que han de reblirse de formigó han de tenir la humitat necessària abans de l'abocada, per tal de no absorbir l'aigua del formigó. Si el bloc conté additiu hidrofugant, ha d'estar sec. El formigó de brancals, de junts de control i d'acords de parets, s'ha d'abocar cada 5 filades, com a màxim, i ha de quedar compactat i sense buits dins de les peces. La paret ha de ser estable, resistent i ha d'estar aplomada. S'ha de dividir la paret en parts iguals de llargària màxima no més gran de 20 m, separades amb junts estructurals. La paret ha d'estar formada per peces senceres, excepte en els junts singulars on poden col·locar-se peces de mig bloc. Els blocs s'han de col·locar a trencajunt i les filades han de ser horitzontals. Per a la realització de totes les singularitats, els junts han de coincidir amb el modulat general. Els junts cal que estiguin plens i enrasats. Les obertures han de portar una llinda resistent. El coronament d'ampits s'ha de fer amb peces llinda, plenes de formigó i armades. Els brancals i les peces que formen els junts de control han de ser senceres, plenes de formigó i armades, formant un pilar del terra al sostre. Si l'acord amb d'altres parets és articulat, la unió s'ha de fer per mitjà d'elements auxiliars, d'acord amb els criteris fixats per la D.F.. El recolzament del sostre a la paret ha de ser suficient per a transmetre-li tots els esforços. Es disposarà en l'última filada de la fàbrica com enllaç unilateral del forjat, un cèrcol (encadenat) de formigó armat. Les obertures portaran una llinda resistent, prefabricat o realitzat in situ d'acord amb la llum a salvar. Per a evitar el pont tèrmic en murs exteriors, es disposarà el morter en dues bandes separades per un espai central lliure de 2 o 3 cm, quedant així una junta horitzontal discontínua. En el cas que el mur sigui de format petit, no s'adoptarà aquesta solució per a no reduir la capacitat mecànica del mur. No es tallaran les peces, sinó que s'utilitzaran les degudes peces complementàries de coordinació modular. Les juntes verticals no duran morter al ser encadellades. La separació entre juntes verticals de dues filades consecutives no serà inferior a 7 cm. Quan el recobriment exterior sigui esquerdejat, es disposaran malles de fibra de vidre embegudes en aquest per a evitar la possibilitat de fissuració del mateix, amb la consegüent 
 
@@ -1872,13 +1678,10 @@ L'element col·locat ha de quedar pla, anivellat i aplomat amb la paret. Ha d'es
 
 2 comprovacions cada 250 m²  de mur. Es realitzaran les comprovacions corresponents fàbriques. Execució de sobrellindes i reforços. Protecció de la fàbrica _._ Amidament i abonament 
 
-Pàg.  67
 
 <!-- pàgina 68 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 m² de superfície amidada segons les especificacions de la D.T., amb deducció de la superfície corresponent a obertures, de 2,00 m²  com a màxim, no es dedueixen; de 2,00 m²  fins a 4,00 m²  com a màxim, es dedueix el 50%; de més de 4,00 m² , es dedueix el 100%. Als forats que no es dedueixin, o que es dedueixin parcialment, l'amidament inclou la feina de fer els retorns, com brancals. En cas de deduir-se el 100% del forat cal amidar també aquests paraments. Aquests criteris inclouen la col·locació dels elements que configuren l'obertura, com és ara bastiments, excepte en el cas de forats de més de 4,00 m²  en què aquesta col·locació es compta a part. Inclouen l'execució de tots els treballs necessaris per a resoldre l'obertura, pel que fa a brancals i ampit, i s'utilitzaran, si cal, materials diferents dels que normalment conformen la unitat. 
 
@@ -1904,13 +1707,10 @@ _Pedres col·locades amb morter._ Les peces per col·locar han de tenir la humit
 
 m³ de volum amidat segons les especificacions de la D.T., amb deducció de la superfície corresponent a obertures, de 2,00 m²  com a màxim, no es dedueixen; de 2,00 m²  fins a 4,00 m²  com a màxim, es dedueix el 50%; de més de 4,00 m² , es dedueix el 100%. Als forats que no es dedueixin, o que es dedueixin parcialment, l'amidament inclou la feina de fer els retorns, com brancals. En cas de deduir-se el 100% del forat cal amidar també aquests paraments. Aquests criteris inclouen la col·locació dels elements que configuren l'obertura, com és ara bastiments, excepte en el cas de forats de més de 4,00 m²  en què aquesta col·locació es compta a part. 
 
-Pàg.  68
 
 <!-- pàgina 69 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Inclouen l'execució de tots els treballs necessaris per a resoldre l'obertura, pel què fa a brancals i ampit, i s'utilitzaran, si cal, materials diferents dels que normalment conformen la unitat. 
 
@@ -1949,13 +1749,10 @@ _Subjecció definitiva a la paret o bastiment de base._
 
 _Segellat._ Si cal de les juntes amb massilles especials. 
 
-Pàg.  69
 
 <!-- pàgina 70 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 _Eliminació dels rigiditzadors,_ i tapat de forats si és el cas, amb els materials adequats. _Col·locació dels mecanismes. Neteja de tots els elements._ 
 
@@ -2001,13 +1798,10 @@ _Subjecció definitiva a la paret o bastiment de base._
 
 _Segellat._ Si convé les juntes se segellaran amb massilles especials. _Eliminació dels rigiditzadors,_ i tapat de forats si és el cas, amb els materials adequats. 
 
-Pàg.  70
 
 <!-- pàgina 71 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 _Col·locació dels mecanismes. Neteja de tots els elements._ 
 
@@ -2041,13 +1835,10 @@ _Material de juntes._ Sellador de juntes de retracció: serà de material elàst
 
 capítols: ciment, àrids, malles electrosoldades, aigua, tubs drenants. 
 
-Pàg.  71
 
 <!-- pàgina 72 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 ## Execució: 
 
@@ -2073,13 +1864,10 @@ _Protecció i cura del formigó fresc._ S'ha de vibrar fins a aconseguir una mas
 
 e disposar d'una envoltant filtrant capaç d'impedir l'arrossegament de fins del terreny. Han de disposar-se dues bombes, una connexió per a la evacuació a la xarxa de sanejament o a qualsevol sistema de recollida per a la seva reutilització posterior i un dispositiu automàtic per a que l'amironament sigui permanent. Gruix: -10mm, +15mm. Nivell: +-10mm. Planor: +-5mm/3m 
 
-Pàg.  72
 
 <!-- pàgina 73 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 _Acabat._ 
 
@@ -2111,13 +1899,10 @@ _Aplicació de la imprimació, en el seu cas_ . Aplicació successiva, amb els i
 
 Els imprimadors haurien de dur en l'envàs del producte les seves incompatibilitats i l'interval de temperatures per ser aplicats. En la recepció del material ha de controlar-se que tota la partida subministrada sigui del mateix tipus. Si durant l'emmagatzematge les emulsions asfàltiques se sedimenten, han de poder adquirir la seva condició primitiva mitjançant agitació moderada. Amidament i abonament: 
 
-Pàg.  73
 
 <!-- pàgina 74 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 m² de superfície amidada segons les especificacions de la D.T. Dins d'aquesta unitat s'inclou la preparació de la superfície i els treballs que calguin per a la seva completa finalització. **1.2. Làmines** 
 
@@ -2139,13 +1924,10 @@ Els treballs s'han de realitzar a la temperatura ambient t indicada. S'han d'atu
 
 _Bituminoses. Membrana formada per làmines o armadures bituminoses o fulls d'alumini._ Les làmines adherides en calent, s'han d'adherir entre elles i al suport, per pressió, un cop estovat el betum propi en aplicar calor _._ La membrana ha de cavalcar sobre els paraments verticals 15 cm 
 
-Pàg.  74
 
 <!-- pàgina 75 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 mínim i ha de quedar ben adherida. Prèviament s'ha de donar una mà d'imprimació a la paret. Els junts de dilatació de la capa de pendents han de portar un material de reblert elàstic, compatible químicament amb els components de la impermeabilització. La làmina ha de ser contínua sobre el junt. Els acords amb els paraments verticals, buneres i altres elements que traspassin la membrana, han d'anar reforçats. _Toleràncies d'execució:_ encavalcaments: ± 20 mm. _Làmines adherides amb oxiasfalt._ Les làmines s'han d'adherir entre elles i al suport, amb oxiasfalt en calent. S'han de desenrotllar a sobre d'aquest abans que no es refredi. En les làmines semiadherides s'ha de pressionar de manera que l'oxiasfalt penetri en les perforacions de la làmina perforada. La làmina auto protegida es pot estendre sobre l'oxiasfalt fred, aplicant escalfor a mida que es desenrotlla. L'oxiasfalt s'ha d'estendre a una temperatura entre 160°C i 200°C. No s'han de superar mai els 260°C en caldera. _Membrana fixada mecànicament._ Els elements de la membrana han de quedar fixats sòlidament al suport amb tatxes d'acer. En les membranes formades per una làmina bituminosa, abans de col·locar les plaques, el suport ha de quedar cobert per la làmina. Les cabotes de les tatxes han de quedar sempre cobertes per un gruix de placa. Les plaques han de cavalcar entre elles i protegir el sentit del recorregut de l'aigua. A cada punt ha d'haver-hi un mínim de dues plaques superposades. El carener ha de quedar reforçat, de manera que a cada punt es superposin tres plaques. Les plaques molt exposades al vent, o bé en contacte amb accessoris metàl·lics han de quedar adherides per aplicació d'escalfor o amb adhesiu asfàltic. Les plaques s'han de començar a col·locar a partir de la cota més baixa. La primera filada del ràfec s'ha de col·locar invertida. 
 
@@ -2155,13 +1937,10 @@ _Membrana adherida._ Aplicació de l'adhesiu. Col·locació de la làmina. Resol
 
 _Membranes amb lamines de PVC._ Cal assegurar-se que la membrana que no porta armadura, no es separarà, dels paraments verticals del perímetre. Els acords amb els paraments verticals han de ser aixamfranats o corbats. Les làmines han de cavalcar entre elles i protegir el sentit del recorregut de l'aigua, aquests cavalcaments no han de coincidir amb els aiguafons ni amb els junts de dilatació de la capa de pendents. La membrana ha de cavalcar sobre els paraments verticals 15 cm com a mínim, ha de quedar ben adherida en aquesta prolongació i encastada dins 
 
-Pàg.  75
 
 <!-- pàgina 76 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 d'una regata que s'ha de tapar amb morter de pòrtland. En el cas que no es pugui fer regata, la membrana ha de quedar soldada a un connector amb acabat termoplàstic, fixat mecànicament. Els junts de dilatació de la capa de pendents han de portar encastat un cordó cel·lular de polietilè tou. La làmina ha de ser contínua sobre el junt. La làmina ha de cavalcar un mínim de 5 cm dintre dels elements de desguàs. En aquests punts ha d'anar soldada o fixada a pressió. 
 
@@ -2201,13 +1980,10 @@ _Aigua._ S'admetran totes les aigües potables i les tradicionalment emprades. _
 
 _Productes d'acabat. Pintura._ Constituiran mà de fons o d'acabat de la superfície a revestir. Mitjà de dissolució: aigua (és el cas de la pintura al tremp, pintura a la calç, pintura al silicat, pintura al ciment, pintura plàstica, etc...) o dissolvent orgànic (és el cas de la pintura a l'oli, pintura a l'esmalt, pintura martelè, laca nitrocel·lulòsica, pintura de vernís per a interiors, pintura de resina vinílica, vernissos, pintures bituminoses, intumescents i ignífugues, etc...). Aglutinants com: cues cel·lulòsiques, calç apagada, silicat de sosa, ciment blanc, resines sintètiques, etc...). 
 
-Pàg.  76
 
 <!-- pàgina 77 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Desmoldejant, servirà de material desencofrant per als motlles o patrons d'imprimir, en cas de superfícies de formigó durant el seu procés d'enduriment. No alterarà cap de les propietats del formigó, haurà de ser estable, servirà al formigó com producte impermeabilitzant impedint el pas de l'aigua, alhora que dota al formigó de major resistència a la gelada. Així mateix serà un element de guarit que impedirà l'evaporació de l'aigua del formigó. 
 
@@ -2225,13 +2001,10 @@ _Paviment de terratzo continu._
 
 marques ni senyals de la polidora. La superfície acabada ha de ser plana i ha de tenir una textura 
 
-Pàg.  77
 
 <!-- pàgina 78 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 -002). 
 
@@ -2243,13 +2016,10 @@ _Amb morter hidràulic polimèric._ L'acabat final podrà ser de pintat amb resi
 
 _Juntes. En cas de junta de dilatació:_ l'ample de la junta serà de 10 a 20 mm i la seva profunditat igual al del paviment. El segellat podrà ser de massilla o perfil preformat o bé amb tapajunts per pressió o ajustament. _En cas de juntes de retracció:_ l'ample de la junta serà de 5 a 10 mm i la seva profunditat igual a 1/3 del gruix del paviment. El segellat podrà ser de massilla o perfil preformat o bé amb tapajunts. Prèviament la junta es realitzarà mitjançant un calaix practicat a màquina en el paviment. Segons el CTE DB HS punt 2.2.3. Control i acceptació 
 
-Pàg.  78
 
 <!-- pàgina 79 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Comprovació del suport: Es comprovarà la neteja del suport i emprimació. Gruix de la capa de base i de la capa d'acabat. Disposició i separació entre bandes de juntes. Planor amb regla de 2m. 
 
@@ -2279,13 +2049,10 @@ Control i acceptació
 
 Amb la finalitat de limitar el risc de lliscament, els paviments dels edificis o zones d'ús Sanitari, Docent, Comercial, Administratiu, Aparcament i Pública Concurrència, excloses les zones d'ús restringit, tindran una classe adequada conforme al CTE <mark>DB</mark> SU 1. El valor de resistència al lliscament <mark>Rd</mark> es determina mitjançant l'assaig del pèndol descrit en l'Annex A de la norma UNEENV/ 12633:2003 emprant l'escala C en provetes sense desgast accelerat. La mostra seleccionada serà representativa de les condicions més desfavorables de lliscament. Aquesta classe es mantindrà durant la vida útil del paviment. 
 
-Pàg.  79
 
 <!-- pàgina 80 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Identificació de les llosetes, rajoles o rotllos del material. Comprovar característiques complint <mark>CTE DB</mark> ~~S~~ I. 
 
@@ -2309,13 +2076,10 @@ _Col·locació de les làmines o les llosetes._ Les peces han d'estar ben adheri
 
 _Segellat dels junts. Paviment de làmines de PVC._ Els junts han d'estar tancats en fred pel procediment de soldadura líquida. En cas de llosetes de <mark>PVC</mark> homogeni adherits amb juntes soldades, quan en els cantells del material no hi hagi bisellat de fàbrica, s'obrirà una regata en la junta amb una fresa triangular on s'introduirà per calor i pressió el cordó de soldadura. _Neteja de la superfície del paviment._ Es netejaran les taques d'adhesiu o ciment que haguessin quedat. 
 
-Pàg.  80
 
 <!-- pàgina 81 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 _Protecció del paviment acabat._ La distància entre el paviment i els paraments ha de ser de 2 a 5 mm i ha de quedar coberta amb el sòcol. 
 
@@ -2341,13 +2105,10 @@ m² de superfície de paviment totalment executat. Inclosos tots els treballs, e
 
 Revestiment continu per a acabats de paraments interiors o exteriors amb morters de ciment, de onsiderat els tipus següents: Arrebossat esquerdejat, aplicat directament sobre les superfícies, pot servir de base per un posterior arrebossat o altre tipus d'acabat; Arrebossat a bona vista, aplicat sobre esquerdejats o 
 
-Pàg.  81
 
 <!-- pàgina 82 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 paraments sense revestir; Arrebossat reglejat, aplicat sobre esquerdejats o paraments sense revestir, executat amb mestres. Components: 
 
@@ -2375,13 +2136,10 @@ _Arrebossat a bona vista o arrebossat reglejat._ Neteja i preparació de la supe
 
 lejat (Mestres ben aplomades, distància <= 150 cm). Aplicació del revestiment. Gruix de la capa <= 1,1 cm. Cura del morter i repassos i neteja final. En funció dels components dels morters utilitzats i les capes executades, es tindran en compte les següents especificacions: L'espessor total del arrebossat no serà inferior a 8 mm. Dosificació (Ciment - sorra): 1:1. _Arrebossat projectat amb morter de ciment._ Una vegada aplicada una primera capa de morter amb el remolinador d'espessor no inferior a 3 mm, es projectaran manualment amb escombreta o mecànicament 
 
-Pàg.  82
 
 <!-- pàgina 83 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 dues capes més fins a aconseguir un espessor total no inferior a 7 mm, continuant amb successives capes fins a aconseguir la rugositat desitjada. Dosificació (Ciment - sorra): 1:2 **.** _Arrebossat lliscat amb morter de calç o estuc._ S'aplicarà amb remolinador una primera capa de morter de calç de dosificació 1:4 amb gra gruixut, havent-se de començar per la part superior del parament. Una vegada endurida, s'aplicarà amb el remolinador altra capa de morter de calç de dosificació 1:4 amb el tipus de gra especificat. L'espessor total del arrebossat no serà inferior a 10 mm. _Arrebossat lliscat amb morter preparat de resines sintètiques._ S'iniciarà l'estesa per la part superior del parament. El morter s'aplicarà amb plana i la superfície a revestir es dividirà en draps no superiors a 10 m²  . L'espessor del arrebossat no serà inferior a 1 mm. _Arrebossat projectat amb morter preparat de resines sintètiques._ S'aplicarà el morter manual o mecànicament en successives capes evitant les acumulacions. La superfície a revestir es dividirà en panys no superiors a 10 m² . L'espessor total del arrebossat no serà inferior a 3 mm. Admet els acabats petri, raspat o picat amb corró d'esponja. 
 
@@ -2397,13 +2155,10 @@ Quan l'acabat és deixat de regle, esquitxat o remolinat sense lliscar, a l'arre
 
 en paraments verticals: <= 2,00: no es dedueixen. Entre > 2,00 m²  i <= 4,00 m²: es dedueix el 50%. > 4,00 m²: Es dedueix el 100%. Obertures en paraments horitzontals: <= 1,00 m²: No es dedueixen. Obertures > 1,00 m²: Es dedueix el 100%. Als forats que no es dedueixin, o que es dedueixin parcialment, l'amidament inclou la feina de fer els retorns, com ara brancals, llindes, etc. En cas de deduir-se el 100% del forat cal amidar també aquests paraments. 
 
-Pàg.  83
 
 <!-- pàgina 84 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 ## **2. PINTATS** 
 
@@ -2433,13 +2188,10 @@ _Pintura al tremp._ S'aplicarà una mà de fons amb tremp diluït, fins a la imp
 
 _Pintura al ciment._ Dues capes espaiades en mes de 24 hores. 
 
-Pàg.  84
 
 <!-- pàgina 85 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 _Pintura plàstica, acrílica, vinílica._ posterior escatat i dues mans d'acabat. _Pintura a l'oli._ -les un temps entre 24 i 48 hores. _Pintura a l'esmalt._ Prèvia imprimació del suport s'aplicarà una mà de fons amb la mateixa pintura diluïda en cas que el suport sigui guix, ciment o fusta, o dues mans d'acabat en cas de superfícies metàl·liques. _Pintura martelè. Laca nitrocel·lulòsica._ dues mans d'acabat a pistola. _Vernís hidròfug de silicona._ Una vegada net el suport, s'aplicarà el nombre de mans. _Vernís gras o sintètic._ Es donarà una mà de fons amb vernís diluït i després d'un escatat fi del suport, s'aplicaran dues mans d'acabat. Control i acceptació: Comprovació exterior, una cada 300 m². Comprovació interior, una cada 4 habitatges o equivalent. Fusta: humitat, segons exposició (exterior o interior) i nusos. Maó, guix o ciment: humitat inferior al 7 % i absència de pols, taques o eflorescències. Ferro i acer: neteja de brutícia i òxid. Galvanització i materials no ferris: neteja de brutícia i desgreixat de la superfície. Preparació del suport: imprimació selladora, anticorrosiva, etc.; Pintat: nombre de mans. Aspecte i color, escrostonament, falta d'uniformitat, etc. Amidament i abonament: m² de superfície de revestiment continu amb pintura o vernís, fins i tot preparació del suport i de la pintura, mà de fons i mà/s d'acabat totalment acabat, i neteja final. 
 
@@ -2457,13 +2209,10 @@ Connexions entre elements, distàncies entre suports, toleràncies i aplomat de 
 
 de la seva col·locació. 
 
-Pàg.  85
 
 <!-- pàgina 86 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 La fixació de les llumeneres es realitzarà amb el parament suport completament acabat. Un cop replantejada la situació de la llumenera i la fixació al suport es connectaran, tant la llumenera com els accessoris, al circuit corresponent, amb regletes. Cada 
 
@@ -2493,13 +2242,10 @@ Verificacions
 
 Les llumeneres és situaran 2m per sobre del nivell de terra; com a mínim es disposaran en els canvis de direcció i trobades amb passadissos, sobre les senyals de seguretat, als locals que alberguin equips generals de les instal·lacions de protecció contra incendis. produirsota del 70% del seu valor nominal. 
 
-Pàg.  86
 
 <!-- pàgina 87 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 ## Amidament i abonament 
 
@@ -2528,13 +2274,10 @@ Emmagatzematge: Les peces han d'estar apilades en posició horitzontal sobre sup
 
 molestos, procurant les condicions necessàries per a la llarga durabilitat de la instal·lació així com les millors condicions pel seu manteniment i conservació. 
 
-Pàg.  87
 
 <!-- pàgina 88 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Abans de començar els treballs de muntatge, es farà un replanteig previ que ha de ser aprovat perfecte estat i no haver rebut cops en el seu transport. 
 
@@ -2548,13 +2291,10 @@ _Baixants:_ El baixant muntat ha de quedar aplomat i fixat sòlidament a l'obra,
 
 ser horitzontals o en contrapendent. Nombre d'abraçadores per tub: >= 2. Distància entre les abraçadores: <= 150 cm. Toleràncies d'execució: desploms verticals: <= 1%, <= 30 mm. Per a fer la unió dels tubs no s'han de forçar ni deformar els extrems. No s'han de manipular ni corbar els tubs de PVC, planxa, zinc, titani o coure. Els canvis direccionals i les connexions s'han de fer per mitjà de peces especials o també amb unions soldades en el cas de baixants de planxa, zinc, titani o coure. Tots els talls s'han de fer perpendicularment a l'eix del tub. Les peces de ceràmica han de tenir la humitat necessària per tal que no absorbeixin l'aigua del morter. 
 
-Pàg.  88
 
 <!-- pàgina 89 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 _Ventilacions:_ La seva execució correspon al mateix que fa referència als baixants. Si la ventilació i el tub. Si la ventilació és secundària el diàmetre de la columna de ventilació serà com a mínim igual a la meitat del diàmetre del baixant que serveix. Si la ventilació és terciària el diàmetre de la columna és el corresponent a la taula 4.11 del DB-HS5 de Salubritat del CTE. 
 
@@ -2566,13 +2306,10 @@ _Pericons:_ Ha d'estar format amb parets de peces ceràmiques, sobre solera de f
 
 _Boneres:_ La tapa i els seus accessoris han de quedar correctament col·locats i subjectats a la bonera, amb els procediments indicats pel fabricant. En la bonera de goma termoplàstica, la làmina impermeable només ha de cavalcar sobre la plataforma de base de la bonera, i no ha de penetrar dins del tub d'aquesta. La bonera de fosa col·locada amb morter, ha de quedar enrasada 
 
-Pàg.  89
 
 <!-- pàgina 90 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 amb el paviment del terrat. La base de la bonera de PVC, ha de quedar fixada al suport amb cargols i tacs d'expansió. La bonera de PVC o goma termoplàstica s'ha de fixar al baixant amb soldadura química. Toleràncies d'execució: nivell entre la bonera de fosa i el paviment: ± 5 mm. No s'ha de treballar amb pluja intensa, neu o vent superior a 50 km/h. Elements de goma termoplàstica. La bonera s'ha de soldar sobre un reforç de làmina bituminosa, que ha d'estar adherida a la solera, escalfant-la prèviament en la zona corresponent al perímetre de la bonera, i fixant-la a pressió sobre la làmina. Element col·locat amb morter. El morter ha de formar una mescla homogènia que s'ha d'utilitzar abans d'iniciar l'adormiment. S'ha d'aplicar sobre superfícies netes. Si el suport és absorbent s'ha d'humitejar abans d'estendre el morter. _Canal de recollida amb reixa de desguàs:_ Canal. La solera ha de quedar plana, anivellada i a la fondària prevista a la D.T. La caixa ha de quedar aplomada i ben assentada sobre la solera. El nivell del coronament ha de permetre la col·locació del bastiment i de la reixa enrasats amb el paviment o zona adjacent sense sobresortir d'ella. El forat per al pas del tub de desguàs ha de quedar preparat. La caixa acabada ha d'estar neta de qualsevol tipus de residu. Toleràncies d'execució: nivell de la solera: ± 20 mm, aplomat total: ± 5 mm, planor: ± 5 mm/m, escairat: ± 5 mm respecte el rectangle teòric. Reixa. El bastiment, o la reixa fixa, ha de quedar ben assentat sobre les parets de l'element drenant, anivellades abans amb morter. Ha d'estar sòlidament fixat amb potes d'ancoratge. La part superior del bastiment i de la reixa han de quedar al mateix pla que el paviment perimetral, amb el seu pendent. La reixa no fixa, ha de quedar recolzada sobre el bastiment a tot el seu perímetre. La reixa col·locada no ha de tenir moviments que puguin provocar el seu trencament per impacte o bé produir sorolls. Les reixes practicables han d'obrir i tancar correctament. Toleràncies d'execució: guerxament: ± 2 mm, nivell entre el bastiment o la reixa i el paviment: - 10 mm, + 0 mm. El procés de col·locació no ha de produir desperfectes, ni ha de modificar les condicions exigides pel material. _Separador de greixos:_ al suport o a la base. Ha de ser estable a les càrregues estàtiques i dinàmiques a les que estarà sotmès en condicions de servei. Les tapes de registre han de ser accessibles i han de permetre les operacions de manteniment, neteja i extracció de productes del seu interior. Toleràncies: posició: ± 20 mm, nivell: ± 1 mm. Si el muntatge és soterrat: La cara superior de la tapa ha de quedar al mateix nivell que el paviment. El junt entre el paviment i la caixa sifònica ha de quedar cobert per la tapa. 
 
@@ -2582,13 +2319,10 @@ _Vàlvules antiretorn de seguretat:_ La vàlvula ha de quedar de manera que el s
 
 Control i acceptació: Connexions, soldadures, segellats, ancoratges i distàncies entre suports. 
 
-Pàg.  90
 
 <!-- pàgina 91 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Distància mín. encreuaments amb altres instal·lacions. 
 
@@ -2618,7 +2352,6 @@ _Sistema de columna seca:_
 
 ser la reflectida a la D.T. o, en el seu defecte, la indicada per la D.F. Les vàlvules i les unions han de ser estanques a la pressió de treball. La connexió siamesa, així com la vàlvula d'accionament, han d'anar connectades directament a la canonada de la columna seca. La palanca de la vàlvula de seccionament de les boques tipus IPF-40, ha de quedar inclosa dins de l'armari o nínxol de la 
 
-Pàg.  91
 
 <!-- pàgina 92 -->
 
@@ -2626,17 +2359,13 @@ Promotor: Ajuntament de Susqueda
 
 Projecte tècnic pel subministrament 
 
-ssa 
 
 connexió siamesa. Toleràncies d'instal·lació: posició: ± 30 mm, horitzontalitat i aplomat: ± 3 mm. Si porta bastiment ha de quedar anivellat, aplomat i enrasat amb la paret, amb les frontisses al costat inferior. Fondària del nínxol: 300 mm. Si està muntat en armari ha de quedar anivellat, aplomat i sòlidament fixat a la paret, amb les frontisses al costat inferior. La porta ha de girar lliurement i el pany ha d'obrir i tancar amb facilitat. Els enllaços ràpids han de quedar tapats amb les tapes corresponents. Alçària entre enllaços ràpids des del paviment: 900 mm. Sortides de posició ha de ser la reflectida a la D.T. o, en el seu defecte, la indicada per la D.F. Els junts han de ser estancs a la pressió de prova, han de resistir els esforços mecànics i no han de produir alteracions apreciables en el règim hidràulic de la canonada. Totes les unions, canvis de direcció i sortides de ramals s'han de fer únicament per mitjà dels accessoris corresponents al tipus d'unió amb que s'executi la conducció (accessoris roscats o soldats). Si cal aplicar un element enroscat, no s'ha d'enroscar al tub, s'ha d'utilitzar el corresponent enllaç de con elàstic de compressió. El pas a través d'elements estructurals s'ha de fer amb passa murs i l'espai que quedi s'ha d'omplir amb material elàstic. Els passa murs han de sobresortir >= 3 mm del parament. Dins del passa murs no hi pot quedar cap accessori. La superfície del tub o del calorifugant, si n'hi ha d'haver, ha d'estar a >= 300 mm de qualsevol conductor elèctric i s'ha de procurar que passi per sota. Les canonades s'han d'estendre perpendicularment o paral·lelament respecte a l'estructura de l'edifici. Les horitzontals han de passar preferentment a prop del paviment o del sostre. La separació entre els tubs o entre aquests i els paraments ha de ser >= 30 mm. Aquesta separació ha d'augmentar convenientment si han d'anar aïllats. Els dispositius de suport han d'estar situats de tal manera que garanteixin l'estabilitat i l'alineació del tub. Distància entre suports: en vertical cada 2 o 6 metres depenent del diàmetre, en horitzontal de 0,8 a 6 metres depenent del diàmetre. Toleràncies d'instal·lació: nivell o aplomat: <= 2 mm/m, <= 15 mm/total. Si la unió és roscada, l'estanquitat dels accessoris s'ha d'aconseguir preferentment amb tefló. Per a fer la unió dels tubs no s'han de forçar ni deformar els extrems. La unió entre els tubs i altres elements d'obra s'ha de fer garantint la no transmissió de càrregues, la impermeabilitat i l'adherència amb les parets. seu defecte, la indicada per la D.F. Les vàlvules i les unions han de ser estanques a la pressió de treball. La connexió siamesa, així com la vàlvula d'accionament, han d'anar connectades directament a la canonada de la columna seca. La palanca de la vàlvula de seccionament de les boques tipus IPF-40, ha de quedar inclosa dins de l'armari o nínxol de la connexió siamesa. Toleràncies d'instal·lació: posició: ± 30 mm, horitzontalitat i aplomat: ± 3 mm. Si porta bastiment ha de quedar anivellat, aplomat i enrasat amb la paret, amb les frontisses al costat inferior. Fondària del nínxol: 300 mm. Si està muntat en armari ha de quedar anivellat, aplomat i sòlidament fixat a la paret, amb les frontisses al costat inferior. La porta ha de girar lliurement i el pany ha d'obrir i tancar amb facilitat. Els enllaços ràpids han de quedar tapats amb les tapes corresponents. Alçària entre enllaços ràpids des del paviment: 900 mm La posició ha de ser la reflectida a la D.T. o, en el seu defecte, la indicada per la D.F. Els junts han de ser estancs a la pressió de prova, han de resistir els esforços mecànics i no han de produir alteracions apreciables en el règim hidràulic de la canonada. Totes les unions, canvis de direcció i sortides de ramals s'han de fer únicament per mitjà dels accessoris corresponents al tipus d'unió amb que s'executi la conducció (accessoris roscats o soldats). Si cal aplicar un element enroscat, no s'ha d'enroscar al tub, s'ha d'utilitzar el corresponent enllaç de con elàstic de compressió. El pas a través d'elements estructurals s'ha de fer amb passa murs i l'espai que quedi s'ha d'omplir amb material elàstic. Els passa murs han de sobresortir >= 3 mm del parament. Dins del passa murs no hi pot quedar cap accessori. La superfície del tub o del calorifugant, si n'hi ha d'haver, ha d'estar a >= 300 mm de qualsevol conductor elèctric i s'ha de procurar que passi per sota. Les canonades s'han d'estendre perpendicularment o paral·lelament respecte a l'estructura de l'edifici. Les horitzontals han de passar preferentment a prop del paviment o del sostre. La separació entre els tubs o entre aquests i els paraments ha de ser >= 30 mm. Aquesta separació ha d'augmentar convenientment si han d'anar aïllats. Els dispositius de suport han d'estar situats de tal manera que garanteixin l'estabilitat i l'alineació del tub. Distància entre suports: en vertical cada 2 o 6 metres depenent del diàmetre, en horitzontal de 0,8 a 6 metres depenent del diàmetre. 
 
-Pàg.  92
 
 <!-- pàgina 93 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Toleràncies d'instal·lació: nivell o aplomat: <= 2 mm/m, <= 15 mm/total. Si la unió és roscada, l'estanquitat dels accessoris s'ha d'aconseguir preferentment amb tefló. Per a fer la unió dels tubs no s'han de forçar ni deformar els extrems. La unió entre els tubs i altres elements d'obra s'ha de fer garantint la no transmissió de càrregues, la impermeabilitat i l'adherència amb les parets. Boques d'incendi tipus BIE-25 i BIE-45 amb armari, muntades superficialment a la paret. L'execució de la unitat d'obra inclou les operacions següents: fixació de l'armari a la paret, connexió a la xarxa d'alimentació, col·locació de la tapa de l'armari amb la inscripció "Trenqueu-lo en cas d'incendi". La posició ha de ser la reflectida a la D.T. o, en el seu defecte, la indicada per la D.F. La vàlvula i les unions han de ser estanques a la pressió de treball. La vàlvula s'ha de connectar directament a la xarxa d'alimentació. L'armari ha de quedar anivellat, aplomat i sòlidament fixat a la paret. Els enllaços per a la connexió dels elements han d'estar sòlidament fixats a aquests elements. El vidre de la tapa ha de quedar fixat sòlidament. Alçària del centre de l'armari al paviment: 1500 mm. Toleràncies d'instal·lació: posició: ± 30 mm, horitzontalitat i aplomat: ± 3 mm. Les unions roscades han de quedar segellades amb cinta d'estanquitat. L'enroscada, en el seu cas, s'ha de fer sense forçar ni malmetre la rosca. 
 
@@ -2646,13 +2375,10 @@ _Hidrants exteriors:_ L'eix d'enllaç ràpid ha de quedar vertical i encarat cap
 
 L'element de senyalització ha d'estar fixat al suport en la posició indicada a la D.T., amb les modificacions introduïdes al replanteig previ, aprovades per la D.F. Ha de tenir col·locats i cargolats tots els visos previstos per la seva fixació. La cara exterior de la placa ha d'estar en un pla vertical, amb l'aresta superior horitzontal. El caràcter numèric ha d'estar en un pla vertical i correctament orientat. Toleràncies d'execució: nivell: ± 5 mm, aplomat: ± 1 mm/15 cm. El parament on s'ha de col·locar ha d'estar totalment acabat. No s'han de produir danys a la pintura ni bonys a la planxa durant la col·locació. No s'ha de foradar la placa per fixarla. S'han d'utilitzar els forats existents. Control i acceptació: 
 
-Pàg.  93
 
 <!-- pàgina 94 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Comprovar característiques dels detectors, polsadors, elements de la instal·lació, mànegues i ruixadors, així com la seva ubicació i muntatge. Instal·lació i traçat de línies elèctriques, comprovant la seva alineació i subjecció. Prova hidràulica de mànegues i ruixadors, i prova de funcionament dels detectors i de la central. Verificacions: 
 
@@ -2674,13 +2400,10 @@ _Derivadors o conductes de baixada: ._ Ha de quedar connectada a la instal·laci
 
 Amidament i abonament ut els captadors. ml els derivadors o conductes de baixada. 
 
-Pàg.  94
 
 <!-- pàgina 95 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 ## **SUBSISTEMA CONNEXIONS** 
 
@@ -2712,13 +2435,10 @@ El suport dels tubs de la instal·lació seran rases amb llit de recolzament, i 
 
 _Caixa General Protecció:_ Cal fixar-ne la situació de comú acord entre la propietat i la companyia. façana exterior dels edificis amb lliure i permanent accés. Si la façana no llinda amb la via pública es col·locarà en el límit entre la propietat pública i privada. Per una escomesa soterrada el nínxol a paret tindrà unes mesures aprox. de 60x30x150cm, separat 30 cm de terra. Si la escomesa és aèria el muntatge serà superficial i la distància de terra serà de 3 a 4 metres. Si hi ha 1 únic usuari 
 
-Pàg.  95
 
 <!-- pàgina 96 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 - 20mm i aplomat 
 
@@ -2737,13 +2457,10 @@ Connecta CGP amb la centralització en un sol lloc de comptadors. Poden ser de c
 
 Omnipolar, Magneto tèrmics, per a cada un dels circuits interiors. 
 
-Pàg.  96
 
 <!-- pàgina 97 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 _Tubs, canals i safates:_ És el lloc per on passa el cablejat; poden ser de diferents mides i materials. _Cable o conductor:_ El conjunt format per un o diversos fils conductors reunits amb o sense recobriment protector. _Caixes de derivació:_ de tubs protectors. Poden ser amb muntatge encastat o superficial. _Mecanismes:_ Són els elements finals de la instal·lació interior. Poden ser endolls, interruptors i commutats. Aniran encastats o muntats superficialment. Característiques tècniques mínimes: 
 
@@ -2761,13 +2478,10 @@ _Emplaçament dels comptadors_ : Es construiran amb materials no inflamables, no
 
 _Comptadors:_ S'han d'instal·lar a l'interior del local o a la façana, en lloc accessible fàcilment, a prop de l'entrada i a una alçada de col·locació dels comptadors serà 0,25m des del terra i com a màxim 1,80m alçada de lectura del comptador més alt. Segons el grau d'electrificació s'ha 
 
-Pàg.  97
 
 <!-- pàgina 98 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 d'instal·lar la protecció contra contactes indirectes (interruptors diferencials) i PIA (Interruptors magneto tèrmics) necessaris. Han d'estar fixats sobre una paret, mai sobre un envà. Sobre les bases s'han de col·locar els fusibles de seguretat. Un cop instal·lat i connectat a la xarxa, no han de ser accessibles les parts que hagin d'estar en tensió. Les fases (o fase i neutre) i el conductor de protecció, si n'hi ha, han d'estar connectades als borns de la fase per pressió del cargol. Ha de quedar amb els costats aplomats i en el mateix pla que el parament. La posició ha de ser la fixada a la documentació tècnica. Quan es col·loca muntat superficialment, l'element ha de quedar fixat sòlidament al suport. Quan es col·loca encastat, l'element ha de quedar fixat sòlidament a la caixa de mecanismes, que ha de complir les especificacions fixades per la direcció facultativa. Resistència de les connexions a la tracció: >= 3 kg. Toleràncies d'instal·lació: posició: ± 20 mm i aplomat: ± 2%. 
 
@@ -2779,13 +2493,10 @@ _Canals i safates :_ El muntatge s'ha de fer amb peces de suport, amb un mínim 
 
 _Cable o conductor:_ S'han considerat els tipus següents: Cables unipolars o multipolars (tipus mànega, sota coberta única) amb aïllament de polietilè reticulat (XLPE) i coberta de policlorur de vinil (PVC) de designació UNE RV. Cables unipolars o multipolars (tipus mànega, sota coberta única) amb aïllament de polietilè reticulat (XLPE) i coberta de material lliure d'halògens a base de poliolefina, de baixa emissió de gasos tòxics i corrosius, de designació UNE RZ1K (AS). S'han considerat els tipus de col·locació següents: Cables UNE RFV, RV, RZ1K per anar col·locats en tubs. Cables UNE RV, RZ1K per anar muntats superficialment. L'execució de la unitat d'obra inclou les operacions següents: estesa, col·locació i tibat del cable si es el cas, connexió a les 
 
-Pàg.  98
 
 <!-- pàgina 99 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 caixes i mecanismes, en el seu cas. Els empalmaments i derivacions s'han de fer amb borns o regletes de connexió, prohibint-se expressament el fer-ho per simple recargolament o enrotllament dels fils. El recorregut ha de ser l'indicat a la DT. Els conductors han de quedar estesos de manera que les seves propietats no quedin danyades. Els conductors han d'estar protegits contra els danys mecànics que puguin venir després de la seva instal·lació. RV-K O RZ1-K: El conductor ha de penetrar dins les caixes de derivació i de mecanismes. El cable ha de portar una identificació mitjançant anelles o brides del circuit al qual pertany, a la sortida del quadre de protecció. No han d'haver-hi empalmaments entre les caixes de derivació, ni entre aquestes i els mecanismes. En tots els llocs on el cable sigui susceptible d'estar sotmès a danys, es protegirà mecànicament mitjançant tub o safata d'acer galvanitzat. Radi de curvatura mínim admissible durant l'estesa: Cables unipolars: radi mínim de quinze vegades el diàmetre del cable. Cables multi conductors: radi mínim de dotze vegades el diàmetre del cable. Penetració del conductor dins les caixes: >= 10 cm. Toleràncies d'instal·lació: Penetració del conductor dins les caixes: ± 10 mm. RV-K O RZ1-K superficial: la seva fixació al parament ha de quedar alineada paral·lelament al sostre o al paviment i la seva posició ha de ser la fixada al projecte. Distància horitzontal entre fixacions: <= 80cm.Distància vertical entre fixacions: <= 150cm. 
 
@@ -2813,13 +2524,10 @@ ml conductors, tubs, canals, safates i dispositius generals de comandament i pro
 
 És la instal·lació de protecció, independent a la xarxa elèctrica, unida directament a terra, que te com a missió evacuar els corrents de defecte o de derivació que es produeixen per a eventual 
 
-Pàg.  99
 
 <!-- pàgina 100 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 antenes de ràdio i televisió. Components: 
 
@@ -2839,13 +2547,10 @@ _Placa o piqueta de connexió a terra._ Ha d'estar col·locat en posició vertic
 
 Conductor de coure nu. Les connexions del conductor s'han de fer per soldadura sense la utilització d'àcids, o amb peces de connexió de material inoxidable, per pressió de cargol, aquest últim mètode sempre en llocs visitables. El cargol ha de portar un dispositiu per tal d'evitar que s'afluixi. Les connexions entre metalls diferents no han de produir deteriorament per causes electroquímiques. El circuit de terra no serà interromput per a la col·locació de seccionadors, interruptors o fusibles. El pas del conductor pel paviment, murs o d'altres elements constructius s'ha de fer dins d'un tub rígid d'acer galvanitzat. El conductor no ha d'estar en contacte amb elements combustibles. Col·locat superficialment: El conductor ha de quedar fixat mitjançant grapes al parament o sostre, o bé mitjançant brides en el cas de canals i safates. Distància entre fixacions: <= 75 cm. En malla de connexió a terra: El conductor ha de quedar instal·lat al fons de rases reblertes posteriorment amb terra garbellada i compactada. El radi de curvatura mínim admès ha de ser 10 vegades el diàmetre exterior del cable en mm. 
 
-Pàg.  100
 
 <!-- pàgina 101 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Control i acceptació: Tot el que fa referència a la seva execució en especial comprovació de la resistència de la xarxa de terra. Amidament i abonament: 
 
@@ -2867,13 +2572,10 @@ _Dipols:_ Les antenes o dipols quedaran en contacte metàl·lic directe amb el p
 
 punt de llum incandescent de 60 W amb corrent monofàsic per a treballs de manteniment. El conjunt metàl·lic de l'equip i el blindatge dels cables de sortida a la distribució han de connectarse a terra. Distància dels conductors d'enllaç al peu del pal: <= 8 m. Alçària part inferior de l'equip 
 
-Pàg.  101
 
 <!-- pàgina 102 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 a la part accessible per manteniment: <= 2 m. Distància del llum a la part superior de l'equip: <= 0,2 m. Secció conductors a terra: >= 2 mm2 
 
@@ -2907,13 +2609,10 @@ _Equips de recepció i processat de la senyal. Cables de canalització principal
 
 _Cables coaxials:_ Conjunt de cables i altres elements que van des del registre principal RITI, fins al Elements de connexió: _Punt de distribució final:_ Interconnexió 
 
-Pàg.  102
 
 <!-- pàgina 103 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Punt de finalització de la instal·lació dels serveis de televisió, telèfon, vídeo a la carta i vídeo sota demanda. La infraestructura inicialment el cablejat de la xarxa de distribució. Control i acceptació: 
 
@@ -2943,13 +2642,10 @@ Per cable: _Pericó_
 
 Per mitjans radioelèctrics: _Elements de captació de coberta_ 
 
-Pàg.  103
 
 <!-- pàgina 104 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 _Equips de recepció i processat de la senyal. Cables de canalització principal:_ Unió amb el RITI. 
 
@@ -2986,13 +2682,10 @@ m de diàmetre o corda plàstica
 
 _Pressa de senyal de Telefonia:_ Són els elements finals de la instal·lació interior. Aniran encastats o muntats superficialment. La posició ha de ser la fixada a la DT. Els costats han d'estar 5 cm. 
 
-Pàg.  104
 
 <!-- pàgina 105 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Distància presa des de terra telèfon mural (d): 1,50 m. Distància presa des de terra telèfon sobre taula (d): 0,20 m. 
 
@@ -3008,13 +2701,10 @@ Amidament i abonament:
 
 ut pericó i pressa. / ml canalitzacions, cables punts de connexió. 
 
-Pàg.  105
 
 <!-- pàgina 106 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 # **5. ESTUDI BÀSIC DE SEGURETAT I SALUT** 
 
@@ -3042,13 +2732,10 @@ Jassa
 
 <u>Emplaçament nº1 ( camí de la Granja de la Casassa)</u> Adreça: La Cassasa; Polígon 12 Parcel.la 1 Població: Rupit i Pruit Referència cadastral: 08185A012000010000WY Coordenades UTM: Fus: 31 X: 456806.46 E  // Y: 4655382.12 N <u>Emplaçament nº2 ( Mas ubicació del comptador=</u> Adreça: Mas la Jassa; Polígon 2 Parcel.la 53 Població: Susqueda Referència cadastral: 17206A002000530001MT Coordenades UTM: Fus: 31 X: 457640.36E // Y: 4655445.2 N 
 
-Pàg.  106
 
 <!-- pàgina 107 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Nom: Daniel Carreras Sánchez Nº Col·legiat: 16.537Adreça: Població: Girona Telf: mail: 
 
@@ -3101,13 +2788,10 @@ gravetat, afectats i situació dels mateixos. - Servei de Prevenció.
 
 -Important, recobrir la ferida amb compreses i si sagna abundantment, pressionar amb la mà o amb una banda molt ajustada sense interrompre la circulació de la sang. 
 
-Pàg.  107
 
 <!-- pàgina 108 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 <u>Localització dels serveis assistencials</u> CAP Vall d'en Bas, situat al Carrer Doctor Turró, 2, 17176 Sant Esteve d'en Bas.  El telèfon és el 972.69.03.02 
 
@@ -3119,13 +2803,10 @@ CAP de la Vall d'en Bas
 En cas de produir- 
 
 
-Pàg.  108
 
 <!-- pàgina 109 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 |CAP Sant|972 32 60 09|
 |---|---|
@@ -3156,13 +2837,10 @@ Compactador vibratori de tambor llis. Compactador tàndem vibratori
 
 #### <u>MÀQUINES PER A TRANSPORT PER CARRETERA</u> 
 
-Pàg.  109
 
 <!-- pàgina 110 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Transport per carretera (Camions) Cisternes per a combustibles. 
 
@@ -3226,13 +2904,10 @@ Es faran servir els següents colors:
 
 - Es connectarà la fase al punt central del portalàmpades i el neutre al lateral més pròxim a la virolla. 
 
-Pàg.  110
 
 <!-- pàgina 111 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 - -ne la inaccessibilitat a les persones. 
 
@@ -3278,13 +2953,10 @@ Els extintors manuals es col·locaran, senyalitzats, sobre suports fixats a para
 
 Els extintors mòbils hauran de col·locar-se un incendi, a ser possible, pròxims a les sortides i sempre en llocs de fàcil visibilitat i accés. En locals grans o quan existeixin 
 
-Pàg.  111
 
 <!-- pàgina 112 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 #### **Serveis sanitaris i comuns** 
 
@@ -3317,13 +2989,10 @@ La zona climatològica de La Selva presenta hiverns freds i estius calorosos. LA
 #### **Unitats constructives** 
 
 
-Pàg.  112
 
 <!-- pàgina 113 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 
 #### **Determinació del procés constructiu** 
@@ -3353,13 +3022,10 @@ següents:
 |100 lux|Quan sigui necessària una petita distinció de detalls, com en sales de màquines<br>i calderes, ascensors, magatzems i dipòsits, vestuaris i banys petits del<br>personal. Baixes exigències visuals.|
 
 
-Pàg.  113
 
 <!-- pàgina 114 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 |200 lux|Si és essencial una distinció moderada de detalls com en els muntatges<br>mitjans, en treballs senzills en bancs de taller, treballs en màquines, fratasat de<br>paviments i tancament mecànic. Moderades exigències visuals.|
 |---|---|
@@ -3396,13 +3062,10 @@ Per a facilitar el seu desenvolupament al Pla de Seguretat i Salut del contracti
 
 Rinitis Asma bronquial Bronquitis destructiva Bronquitis crònica Efisemes pulmonars Neumoconiosis Asbestosis (asbest fibrociment - amiant) Càncer de pulmó (asbest fibrociment - amiant) Mesotelioma (asbest fibrociment - amiant) 
 
-Pàg.  114
 
 <!-- pàgina 115 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 2<sup>) que és el component que ho fa</sup> 
 
@@ -3458,13 +3121,10 @@ situacions en les que aquest treballadors amb la finalitat de prendre les decisi
 
 1er.- Retirada dels objectes i coses innecessàries. 2on.3er.- 
 
-Pàg.  115
 
 <!-- pàgina 116 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 4art.- 
 
@@ -3518,13 +3178,10 @@ UVA: 315 - UVB: 280 - UVC: 200 -
 
 La radiació a la regió UVA, la més propera a pel contrari les radiacions UVB i UVC, són més perilloses. La norma més completa és nord americana i està, acceptada per la WHO (World Health Organization). 
 
-Pàg.  116
 
 <!-- pàgina 117 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 màxims entorn als 270 nm (la llàntia de quars amb vapor de mercuri a baixa pressió té una emissió a 254 nm aproximadament). També varien amb e 
 
@@ -3566,13 +3223,10 @@ Intentar evitar la manipulació manual de càrregues mitjançant:
 
 Automatització i mecanització dels processos. Mesures organitzatives que eliminin o minimitzin el transport. 
 
-Pàg.  117
 
 <!-- pàgina 118 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 Adoptar Mesures preventives quan no es pugui evitar la manipulació com: 
 
@@ -3605,13 +3259,10 @@ Als efectes del present Pla de Seguretat i Salut, tindran la consideració de MA
 
 Els 
 
-Pàg.  118
 
 <!-- pàgina 119 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 |Codi|UA|Descripció|
 |---|---|---|
@@ -3656,13 +3307,10 @@ El Contractista Principal portarà un control documental del seu lliurament indi
 
 adequada a les 
 
-Pàg.  119
 
 <!-- pàgina 120 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 En aquesta previsió cal tenir en compte la rotació del personal, la vida útil dels equips i la data de caducitat, la necessitat de facilitar- 
 
@@ -3703,13 +3351,10 @@ compte que aquesta senyalització haurà de fixar-se en els llocs adequats i ten
 
 **_Càrrega i descàrrega_** 
 
-Pàg.  120
 
 <!-- pàgina 121 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 
 envair el carril de circulació que correspongui i contactar prèviament amb la Guàrdia Urbana. Es protegirà el pas de vianants amb tanques metàl·liques de 200 x 100 cm, delimitant el camí pels dos costats i es col·locarà la senyalització que correspongui. 
@@ -3736,13 +3381,10 @@ Es regaran les pistes de circulació de vehicles. Es regaran els elements a ende
 
 #### **Recurs preventiu** 
 
-Pàg.  121
 
 <!-- pàgina 122 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 construcció serà preceptiva en els següents casos: 
 
@@ -3783,13 +3425,10 @@ seguiment del pla de seguretat i salut que constarà de fulls per duplicat:
 
 El llibre el facilita, el col·legi professional del tècnic que aprova el pla de seguretat i salut. 
 
-Pàg.  122
 
 <!-- pàgina 123 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 
 , 
@@ -3824,237 +3463,159 @@ Es disposarà de la documentació o títol que acrediti la possessió de la maqu
 #### **FITXES D'ACTIVITATS-RISC-AVALUACIÓ-MESURES** 
 
 
-Pàg.  123
 
 <!-- pàgina 124 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  124
+
 
 <!-- pàgina 125 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  125
+
 
 <!-- pàgina 126 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  126
+
 
 <!-- pàgina 127 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  127
+
 
 <!-- pàgina 128 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  128
+
 
 <!-- pàgina 129 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  129
+
 
 <!-- pàgina 130 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  130
+
 
 <!-- pàgina 131 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  131
+
 
 <!-- pàgina 132 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  132
+
 
 <!-- pàgina 133 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  133
+
 
 <!-- pàgina 134 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  134
+
 
 <!-- pàgina 135 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  135
+
 
 <!-- pàgina 136 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  136
+
 
 <!-- pàgina 137 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
-Pàg.  137
 
 <!-- pàgina 138 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  138
+
 
 <!-- pàgina 139 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  139
+
 
 <!-- pàgina 140 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  140
+
 
 <!-- pàgina 141 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  141
+
 
 <!-- pàgina 142 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  142
+
 
 <!-- pàgina 143 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  143
+
 
 <!-- pàgina 144 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  144
+
 
 <!-- pàgina 145 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  145
+
 
 <!-- pàgina 146 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  146
+
 
 <!-- pàgina 147 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  147
+
 
 <!-- pàgina 148 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  148
+
 
 <!-- pàgina 149 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 # **6. Annexos** 
 
@@ -4075,13 +3636,10 @@ ssa
 Per tant la bomba escollida és una Bomba submergible Marca ESPA Model Multi 35 8 N o similar 
 
 
-Pàg.  149
 
 <!-- pàgina 150 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 ## **<u>Dimensionament de la bomba impulsió del dipòsit nº2 de 209 litres</u>** 
 
@@ -4098,132 +3656,90 @@ ssa
 Per tant la bomba escollida és una bomba centrífuga multi etapa vertical Marca Espa Model Prisma 15 4 de 0,7 kW elèctrics  o similar 
 
 
-Pàg.  150
 
 <!-- pàgina 151 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 ## **6.2. Gestió de Residus** 
 
-Pàg.  151
 
 <!-- pàgina 152 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  152
+
 
 <!-- pàgina 153 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  153
+
 
 <!-- pàgina 154 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  154
+
 
 <!-- pàgina 155 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  155
+
 
 <!-- pàgina 156 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  156
+
 
 <!-- pàgina 157 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  157
+
 
 <!-- pàgina 158 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  158
+
 
 <!-- pàgina 159 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  159
+
 
 <!-- pàgina 160 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  160
+
 
 <!-- pàgina 161 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  161
+
 
 <!-- pàgina 162 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
-
-ssa 
 
 
-Pàg.  162
+
 
 <!-- pàgina 163 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 ## **6.3. Fotografies emplaçament** 
 
-Pàg.  163
 
 <!-- pàgina 164 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 
 Fotografia 1. Imatge ubicació nou pou 
@@ -4231,13 +3747,10 @@ Fotografia 1. Imatge ubicació nou pou
 
 Fotografia 2. Imatge traçat 
 
-Pàg.  164
 
 <!-- pàgina 165 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 
 Fotografia 3. Imatge traçat 
@@ -4245,24 +3758,18 @@ Fotografia 3. Imatge traçat
 
 Fotografia 4. Imatge traçat 
 
-Pàg.  165
 
 <!-- pàgina 166 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 
 Fotografia 5. Imatge traçat 
 
-Pàg.  166
 
 <!-- pàgina 167 -->
 
-Promotor: Ajuntament de Susqueda Projecte tècnic pel subministrament 
 
-ssa 
 
 # **7. PLÀNOLS** 
 
@@ -4278,7 +3785,6 @@ ssa
 
 6. Perfil longitudinal 
 
-Pàg.  167
 
 <!-- pàgina 168 -->
 

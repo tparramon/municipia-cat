@@ -81,7 +81,6 @@ DESENVOLUPAMENT DE LA SESSIÓ:
 <!-- pàgina 2 -->
 
 Avda. Moisès Torrens, 8
-17531 Gombrèn
 
 AJUNTAMENT DE GOMBRÈN CIF P-1708600-J
 El Ripollès - Girona pe oTE Sa,
@@ -184,7 +183,6 @@ l'associacionisme per corporacions locals i entitats privades sense finalitat de
 <!-- pàgina 4 -->
 
 Avda. Moisès Torrens, 8
-17531 Gombrèn
 
 hà AJUNTAMENT DE GOMBRÈN CIF P-1708600-)
 b El Ripollès - Girona Tel 972 730 300
@@ -237,7 +235,6 @@ nacional de joventut dins l'exercici 2014.
 
 <!-- pàgina 5 -->
 
-17531 Gombrèn
 
 ay Avda. Moisès Torrens, 8
 AJUNTAMENT DE GOMBRÈN CIF P-1708600-J
@@ -293,7 +290,6 @@ sy
 El Ripollès - Girona
 
 Avda. Moisès Torrens. 8
-17531 Gombrèn
 
 CIF P-1708600-J
 
@@ -392,7 +388,6 @@ Import Import Import
 
 gp Avda. Moisès Torrens, 8
 
-17531 Gombrèn
 
 hà AJUNTAMENT DE GOMBRÈN CIF P-1708800-J
 y El Ripollès - Girona Tel 972 730 300
@@ -443,7 +438,6 @@ ho finançarà també la Diputació.
 <!-- pàgina 8 -->
 
 Avda. Moisès Torrens, 8
-17531 Gombrèn
 
 AJUNTAMENT DE GOMBRÈN CIF P-1708600-4
 El Ripollès - Girona Fan 92219294
@@ -496,7 +490,6 @@ de dia, i que la gestió, si es fa, s'ha de fer bé.
 <!-- pàgina 9 -->
 
 Avda. Moisès Torrens, 8
-17531 Gombrèn
 
 AJUNTAMENT DE GOMBRÈN CIF P-1708600-4
 El Ripollès - Girona Es 973 es an

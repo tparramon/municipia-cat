@@ -23,7 +23,6 @@ DOCUMENT DEC Codi Segur de Verificació: 93f93225-ca6f-4a52-bbc0-463060a4af20 Or
 
 <!-- pàgina 2 -->
 
-REFERÈNCIA 9999-000082-2019 
 
 DOCUMENT DEC Codi Segur de Verificació: 93f93225-ca6f-4a52-bbc0-463060a4af20 Origen: Administració Identificador document original: ES_L01081000_2019_5385807 Data d'impressió: 08/07/2019 11:17:39 Pàgina 2 de 8 
 
@@ -31,7 +30,6 @@ DOCUMENT DEC Codi Segur de Verificació: 93f93225-ca6f-4a52-bbc0-463060a4af20 Or
 
 <!-- pàgina 3 -->
 
-REFERÈNCIA 9999-000082-2019 
 
 DOCUMENT DEC Codi Segur de Verificació: 93f93225-ca6f-4a52-bbc0-463060a4af20 Origen: Administració Identificador document original: ES_L01081000_2019_5385807 Data d'impressió: 08/07/2019 11:17:39 Pàgina 3 de 8 
 
@@ -39,7 +37,6 @@ DOCUMENT DEC Codi Segur de Verificació: 93f93225-ca6f-4a52-bbc0-463060a4af20 Or
 
 <!-- pàgina 4 -->
 
-REFERÈNCIA 9999-000082-2019 
 
 DOCUMENT DEC Codi Segur de Verificació: 93f93225-ca6f-4a52-bbc0-463060a4af20 Origen: Administració Identificador document original: ES_L01081000_2019_5385807 Data d'impressió: 08/07/2019 11:17:39 Pàgina 4 de 8 
 
@@ -47,7 +44,6 @@ DOCUMENT DEC Codi Segur de Verificació: 93f93225-ca6f-4a52-bbc0-463060a4af20 Or
 
 <!-- pàgina 5 -->
 
-REFERÈNCIA 9999-000082-2019 
 
 DOCUMENT DEC Codi Segur de Verificació: 93f93225-ca6f-4a52-bbc0-463060a4af20 Origen: Administració Identificador document original: ES_L01081000_2019_5385807 Data d'impressió: 08/07/2019 11:17:39 Pàgina 5 de 8 
 
@@ -55,7 +51,6 @@ DOCUMENT DEC Codi Segur de Verificació: 93f93225-ca6f-4a52-bbc0-463060a4af20 Or
 
 <!-- pàgina 6 -->
 
-REFERÈNCIA 9999-000082-2019 
 
 DOCUMENT DEC Codi Segur de Verificació: 93f93225-ca6f-4a52-bbc0-463060a4af20 Origen: Administració Identificador document original: ES_L01081000_2019_5385807 Data d'impressió: 08/07/2019 11:17:39 Pàgina 6 de 8 
 
@@ -63,7 +58,6 @@ DOCUMENT DEC Codi Segur de Verificació: 93f93225-ca6f-4a52-bbc0-463060a4af20 Or
 
 <!-- pàgina 7 -->
 
-REFERÈNCIA 9999-000082-2019 
 
 DOCUMENT DEC Codi Segur de Verificació: 93f93225-ca6f-4a52-bbc0-463060a4af20 Origen: Administració Identificador document original: ES_L01081000_2019_5385807 Data d'impressió: 08/07/2019 11:17:39 Pàgina 7 de 8 
 
@@ -73,7 +67,6 @@ AJUNTAMENT 9999-000082-2019 SIGNATURES 1.- CPISR-1 C MARIA GRÀCIA SERRATS PARET
 
 <!-- pàgina 8 -->
 
-REFERÈNCIA 9999-000082-2019 
 
 DOCUMENT DEC Codi Segur de Verificació: 93f93225-ca6f-4a52-bbc0-463060a4af20 Origen: Administració Identificador document original: ES_L01081000_2019_5385807 Data d'impressió: 08/07/2019 11:17:39 Pàgina 8 de 8 
 

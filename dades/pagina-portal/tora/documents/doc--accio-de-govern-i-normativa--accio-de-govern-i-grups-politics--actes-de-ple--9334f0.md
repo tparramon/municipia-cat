@@ -83,7 +83,6 @@ _D’acord amb els antecedents i fonaments de dret indicats, es proposa al ple d
 
 2 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -158,7 +157,6 @@ D’acord amb els antecedents i fonaments de dret indicats, es proposa al ple de
 
 6 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -169,7 +167,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 7 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -233,7 +230,6 @@ _De conformitat amb l'article 21.1.h) de la Llei 7/1985, de 2 d'abril, de Bases 
 
 9 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -278,7 +274,6 @@ Atès tot l’exposat, es proposa al Ple, l’adopció dels següents **ACORDS:*
 
 10 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -309,5 +304,4 @@ Essent les 21:45 h  es donen per finalitzades les intervencions dels regidors/es
 
 11 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

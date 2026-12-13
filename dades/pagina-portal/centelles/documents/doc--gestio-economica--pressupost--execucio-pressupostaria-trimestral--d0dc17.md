@@ -19,7 +19,6 @@ motor: "3"
 
 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local: /09-08-067-AV-001) (F. Pca. Res. San Gabriel
 
@@ -89,7 +88,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/Ec
 
 24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local:
 
@@ -162,7 +160,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 220.04 Impuesto sobre hidrocarburos
 
@@ -341,7 +338,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 342
 
@@ -596,7 +592,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 suscritos con la Comunidad Autónoma en materia de
 Servicios Sociales y Políticas de Igualdad.
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Transferencias corrientes en cumplimiento de convenios
 450.30'suscritos con la Comunidad Autónoma en materia de
@@ -826,7 +821,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local:
 
@@ -997,7 +991,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local:
 
@@ -1128,7 +1121,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 124.02 Sueldos del Grupo B
 
@@ -1381,7 +1373,6 @@ i
 24/10/2019
 LL
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 El /22IMaterial, suministros y otros
 
@@ -1753,7 +1744,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 24/10/2019
 all
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 240 Gastos de edición y distribución
 
@@ -1939,7 +1929,6 @@ A fundaciones de las Comunidades Autónomas
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 453
 
@@ -2036,7 +2025,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local:
 
@@ -2117,7 +2105,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 682
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Edificios y otras construcciones
 
@@ -2367,7 +2354,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 821.20 lA Entidades locales
 
@@ -2561,7 +2547,6 @@ No olvide pulsar "Enviar" antes de abandonar el formulario
 
 24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local: (09-08-067-AV-001) F. Pca. Res. San Gabriel
 
@@ -2680,7 +2665,6 @@ $
 <!-- pàgina 21 -->
 
 24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 Entidad Local: /09-08-067-AV-001) (F. Pca. Res. San Gabriel (18628). va0as-
 10.34.251.74
 F.1.1.9 Calendario y Presupuesto de Tesoreria
@@ -2790,9 +2774,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local:
 
@@ -2893,9 +2875,7 @@ $%%%#&
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local:
 
@@ -2974,9 +2954,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/An
 
 Entidad Local:
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 09-08-067-AV-0011
 
@@ -3035,7 +3013,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/An
 
 24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local: F. Pca. Res. San Gabriel
 
@@ -3092,9 +3069,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/An
 
 24/10/2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
 Entidad Local:
 

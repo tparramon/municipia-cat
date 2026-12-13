@@ -50,7 +50,6 @@ Obert l’acte per la Presidència, es procedeix a tractar els temes inclosos  a
 
 <!-- pàgina 2 -->
 
-JGL301122 
 
 **8.EXPEDIENT 2503/2022. RENÚNCIA LLICÈNCIA URBANÍSTICA 9.- EXPEDIENT 3153/2022. RENÚNCIA LLICÈNCIA D'OBRES. 10.EXPEDIENT 1528/2022. BONIFICACIÓ IBI FAMÍLIA MONOPARENTAL.** 
 
@@ -82,7 +81,6 @@ Es dona compte de l’esborrany de l’acta de la darrera sessió, corresponent 
 
 <!-- pàgina 3 -->
 
-JGL301122 
 
 - Aprovar la relació d'ajuts de beques de menjador i escolaritat dels mesos de setembre a novembre de 2022 de l'Escola Bressol Municipal **F/2022/71** comprensiva de **4** fulls, per un import de **2.545,38€,** en els termes que consten a l’informe d’intervenció. (Exp. 3212/2022). 
 
@@ -114,7 +112,6 @@ Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.
 
 <!-- pàgina 4 -->
 
-JGL301122 
 
 De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -142,7 +139,6 @@ Vist l’informe d’inici d’expedient de data 9/11/22 per a la representació
 
 <!-- pàgina 5 -->
 
-JGL301122 
 
 Vista la proposta presentada per ZUM-ZUM TEATRE SL, obrant a l’expedient. 
 
@@ -172,7 +168,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 6 -->
 
-JGL301122 
 
 **Quart.** Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures: AD-2022-12631. 
 
@@ -206,7 +201,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 7 -->
 
-JGL301122 
 
 **Primer.** Adjudicar el contracte menor pel lloguer de les perruques i postissos de reis, a favor de CARACTERIZACIONES ESCENICAS, SL, per un import 500,00 euros + 105,00 euros (21% IVA) = 605,00 EUROS, de conformitat amb l’oferta presentada per registre en data 07/11/2022 amb referència 2022-E-RC-4760. 
 
@@ -234,7 +228,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 8 -->
 
-JGL301122 
 
 Concedir, de conformitat amb l'informe emès per l'Arquitecte Municipal, a Inversions Canera, SL, pròrroga de la llicència d'obres corresponent a l'expedient 2480/21 consistent en l'enderroc d'un edifici al carrer Bisbe Català, xxx, fins al 23 de novembre de 2023. 
 
@@ -260,7 +253,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 9 -->
 
-JGL301122 
 
 condició de família monoparental prevista a l’article 5.3 de l’Ordenança Fiscal núm. 1, reguladora de l’impost, per a l’exercici 2022. 
 
@@ -294,7 +286,6 @@ De conformitat amb els preceptes citats anteriorment i altres de procedent i
 
 <!-- pàgina 10 -->
 
-JGL301122 
 
 general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -322,7 +313,6 @@ Vist l’informe d’inici d’expedient de data 4 /11/2022 per al disseny i il�
 
 <!-- pàgina 11 -->
 
-JGL301122 
 
 Vista la proposta presentada per MTG , obrant a l’expedient. 
 
@@ -352,7 +342,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 12 -->
 
-JGL301122 
 
 **Quart.** Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures:  220220012538 
 
@@ -378,7 +367,6 @@ Aquest procés selectiu s’ajusta a allò que s’estableix en les disposicions
 
 <!-- pàgina 13 -->
 
-JGL301122 
 
 En base als antecedents i fonaments de dret exposats la Junta de Govern Local 
 
@@ -413,7 +401,6 @@ En base als antecedents i fonaments de dret exposats la Junta de Govern Local
 
 <!-- pàgina 14 -->
 
-JGL301122 
 
 |Auxiliar informàtica|C2|1|Lliure|Concurs|
 |---|---|---|---|---|
@@ -443,7 +430,6 @@ Sotmesa a votació la urgència del tema següent, és aprovada per unanimitat d
 
 <!-- pàgina 15 -->
 
-JGL301122 
 
 Vist l’informe d’inici d’expedient de data 22 de novembre de 2022 per la contractació de la impressió del calendari d’advent. 
 
@@ -473,7 +459,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 16 -->
 
-JGL301122 
 
 despesa 4311 – 22706 promoció al comerç de proximitat del pressupost de l’exercici 2022. 
 

@@ -50,7 +50,6 @@ Codi Segur de Verificació (CSV) <mark>: 0587f8bc369c5f94e32a</mark> Adreça de 
 
 <!-- pàgina 2 -->
 
-Àrea de Cultura 
 
 **Oficina de Difusió Artística                                                                    Ajuntament de La Pobla de Lillet** 
 
@@ -96,7 +95,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 <!-- pàgina 3 -->
 
-Àrea de Cultura 
 
 **Oficina de Difusió Artística                                                                    Ajuntament de La Pobla de Lillet** 
 
@@ -140,7 +138,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 <!-- pàgina 4 -->
 
-Àrea de Cultura 
 
 **Oficina de Difusió Artística                                                                    Ajuntament de La Pobla de Lillet** 
 
@@ -196,7 +193,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 <!-- pàgina 5 -->
 
-Àrea de Cultura 
 
 **Oficina de Difusió Artística                                                                    Ajuntament de La Pobla de Lillet** 
 
@@ -234,7 +230,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 <!-- pàgina 6 -->
 
-Àrea de Cultura 
 
 **Oficina de Difusió Artística                                                                    Ajuntament de La Pobla de Lillet** 
 
@@ -268,7 +263,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 <!-- pàgina 7 -->
 
-Àrea de Cultura 
 
 **Oficina de Difusió Artística                                                                    Ajuntament de La Pobla de Lillet** 
 
@@ -328,7 +322,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 <!-- pàgina 8 -->
 
-Àrea de Cultura 
 
 **Oficina de Difusió Artística                                                                    Ajuntament de La Pobla de Lillet** 
 
@@ -372,7 +365,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 <!-- pàgina 9 -->
 
-Àrea de Cultura 
 
 **Oficina de Difusió Artística                                                                    Ajuntament de La Pobla de Lillet** 
 
@@ -414,7 +406,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 <!-- pàgina 10 -->
 
-Àrea de Cultura 
 
 **Oficina de Difusió Artística                                                                    Ajuntament de La Pobla de Lillet** 
 
@@ -458,7 +449,6 @@ Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’
 
 <!-- pàgina 11 -->
 
-Àrea de Cultura 
 
 **Oficina de Difusió Artística                                                                    Ajuntament de La Pobla de Lillet** 
 

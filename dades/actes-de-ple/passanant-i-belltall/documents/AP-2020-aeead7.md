@@ -69,7 +69,6 @@ Així, s’afegeix un nou apartat 3 a l’article 46 de la LBRL:
 «3. En todo caso, cuando concurran situaciones excepcionales de fuerza mayor, de grave riesgo colectivo, o catástrofes públicas que impidan o dificulten de manera desproporcionada el normal funcionamiento del régimen presencial de las sesiones de los órganos colegiados de las Entidades Locales, estos podrán, apreciada la concurrencia de la situación descrita por el Alcalde o Presidente o quien válidamente les sustituya al efecto de la convocatoria de acuerdo con la normativa vigente, constituirse, celebrar sesiones y adoptar acuerdos a distancia por medios electrónicos y telemáticos, siempre que sus miembros participantes se encuentren en territorio español y quede acreditada su identidad. Asimismo, se deberá asegurar la comunicación entre ellos en tiempo real durante la sesión, disponiéndose los medios necesarios para garantizar el carácter público o secreto de las mismas según proceda legalmente en cada caso. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -100,7 +99,6 @@ A aquests efectes, per resolució d’Alcaldia de 7 d’abril de 2020 es va reso
 Reial Decret llei 11/2020 de 31 de març, de noves mesures per fer front al COVID-19,( en la seva DF2), una modificació de la Llei 7/1985,reguladora de les bases de règim local (LBRL), per facilitar a les entitats locals la possibilitat de convocar i celebrar sessions dels òrgans col·legiats i adoptar acords a distància per mitjans electrònics. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -139,7 +137,6 @@ Per al desenvolupament de les sessions dels òrgans col·legiats a distància s�
 ### 2.  Avís de la Convocatòria 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -176,7 +173,6 @@ c) L’ús de l’app si es connecta des d’un telèfon mòbil o “tauleta tà
 5.4. Per a l’òptim ús del servei de videoconferència es recomana: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -203,7 +199,6 @@ En el cas que alguna persona assistent es desconnecti per dificultats tècniques
 6.4. Les sessions començaran preguntant la persona que ocupa la Presidència si algun membre de l’òrgan ha de formular alguna observació a l'acta de la sessió anterior que s'hagués distribuït amb la convocatòria. Si no hi hagués observacions es considerarà aprovada. Si n'hi hagués es debatran i decidiran les rectificacions que procedeixin. A aquests efectes Alcaldia o Presidència donarà la paraula a qui l’hagi demanat, silenciarà el seu micròfon i prendrà la paraula aquesta darrer activant el seu micròfon. Finalitzada la intervenció, s’haurà de silenciar el micròfon i Alcaldia o Presidència activarà el seu, acte seguit es votaran les rectificacions que procedeixin. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -234,7 +229,6 @@ d) Si ho sol·licités algun grup, es procedirà a un segon torn. Consumit aques
 e) El personal funcionari responsable de la Secretaria i de la Intervenció podran intervenir quan fossin requerits per la Presidència per raons d'assessorament tècnic o aclariment de conceptes. Quan aquest personal funcionari entengui que en el debat s'ha plantejat alguna qüestió sobre la qual pugui dubtar-se sobre la legalitat o repercussions pressupostàries del punt debatut podran sol·licitar a la Presidència l'ús de la paraula, mitjançant l’opció prevista en la mateixa eina electrònica, per a assessorar la Corporació, activant el seu micròfon i desactivant-lo acte seguit. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -269,7 +263,6 @@ Són nominals aquelles votacions que es realitzen mitjançant crida per ordre al
 El sistema normal de votació serà la votació ordinària, no obstant, si el servei de videoconferència no permet apreciar amb claredat el sentit del vot de les persones membres, s’ efectuarà una votació nominal. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -305,7 +298,6 @@ Es dóna compte, en compliment de l'article 42 del Reglament d'organització, fu
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -328,7 +320,6 @@ Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí N
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -355,7 +346,6 @@ Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí N
 L'alcalde informa sobre l'avançant d'execució del pressupost, de l'exercici 2020, fins el mes de maig, del qual es desprenen les dades següents: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -384,7 +374,6 @@ Import: 76.334,36.-€, amb 4 documents cobratoris.
 - 4t. Aprovar inicialment el següent padró i per l’import següent: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -421,7 +410,6 @@ IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA, EXERCICI 2020. Import: 8.084,20.-�
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -448,7 +436,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 ### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -489,7 +476,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 ### **_L'alcalde dóna la paraula al secretari interventor per tal que expliqui la liquidació._** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -521,7 +507,6 @@ L'alcalde informa de la liquidació del pressupost consolidat, exercici 2019 de 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -534,7 +519,6 @@ Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí N
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -546,7 +530,6 @@ El romanent de tresoreria, segons l’estat financer que figura a continuació:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -595,7 +578,6 @@ Els compromesos estan formats pels romanents d’incorporació obligatòria i vo
 - 5.669,13.-€ Substitució fanals trencats per accidents. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -622,14 +604,12 @@ En el quadre següent es detallen els càlculs realitzats a fi d'analitzar si la
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
 <!-- pàgina 21 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -671,7 +651,6 @@ El període mig de pagament ha donat els següents resultats els quals s’han i
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -707,7 +686,6 @@ Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí N
 - Respecte al pressupost d’ingressos, i per a cada concepte: les previsions inicials, les seves modificacions i les previsions definitives, els drets reconeguts i anul·lats, així com la recaptació neta. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -730,7 +708,6 @@ Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí N
 10. La disposició addicional sisena de la LOEPSF estableix  que si les corporacions locals compleixen amb els nivells d’endeutament que fixa la legislació reguladora de les Hisendes locals en matèria d’autoritzacions d’operacions d’endeutament, ha liquidat l’ exercici anterior amb capacitat de finançament i romanent de tresoreria per a despeses generals positiu i el seu  període mig de pagament no supera el valor de 30, podran destinar l’import del superàvit un cop deduïdes, si escau, les despeses pendents d’aplicar a pressupost, a finançar inversions financerament sostenibles amb el límit de la previsió de la capacitat de finançament de l’exercici següent. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -765,7 +742,6 @@ Havent-se detectat una errada en els càlculs de la liquidació, l'alcalde dicta
 2. Per resolució d’alcaldia, 2020-0000029, de data 17 de març, l'alcaldia ha resolt iniciar l’ expedient d’aprovació de la liquidació així com encarregar a la intervenció municipal l’ elaboració dels documents necessaris per a formar i l’emissió dels informes corresponents. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -793,7 +769,6 @@ L'entitat local presenta una capacitat de finançament per import de 221.192,24.
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -809,7 +784,6 @@ En el quadre següent es detallen els càlculs realitzats a fi d'analitzar si la
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -824,7 +798,6 @@ Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí N
 - Respecte al pressupost de despeses i per a cada partida pressupostària: els crèdits inicials, les modificacions i els crèdits definitius, les despeses autoritzades i compromeses, les obligacions reconegudes, els pagaments ordenats i els realitzats. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -849,7 +822,6 @@ Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí N
 10. La disposició addicional sisena de la LOEPSF estableix  que si les corporacions locals compleixen amb els nivells d’endeutament que fixa la legislació reguladora de les Hisendes locals en matèria d’autoritzacions d’operacions d’endeutament, ha liquidat l’ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -884,7 +856,6 @@ exercici anterior amb capacitat de finançament i romanent de tresoreria per a d
 **_El secretari interventor dóna les explicacions tècniques de l'expedient de modificació de crèdit._** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -915,7 +886,6 @@ Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí N
 3. L’article 177.4 del TRLRHL i l’article 36 del RD 500/1990, de 20 d’abril, estableixen que a l’ expedient s’hi especificarà la corresponent aplicació pressupostària així com el finançament corresponent, el qual podrà ser amb càrrec al romanent líquid de tresoreria, nous o majors ingressos recaptats sobre els totals previstos al pressupost corrent i mitjançant anul·lacions o baixes de crèdits de despeses de d’altres aplicacions pressupostàries del pressupost vigent, sempre que no s’afecti al servei. L’expedient haurà d’acreditar que els ingressos previstos al pressupost es venen efectuant amb normalitat amb l’excepció d’aquells que tinguin caràcter finalista. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -942,7 +912,6 @@ Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí N
 13. L’article 177.2 del TRLRHL enuncia que l’expedient, l’haurà d’informar la intervenció i se sotmetrà a l’aprovació del Ple amb els mateixos tràmits i requisits que el pressupost. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -979,7 +948,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 **_També s'ha incrementat la partida de compra de terrenys per les necessitats que hi haurà en el nou servei de recollida de residus._** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -1010,7 +978,6 @@ Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí N
 3. L’article 177.4 del TRLRHL i l’article 36 del RD 500/1990, de 20 d’abril, estableixen que a l’ expedient s’hi especificarà la corresponent aplicació pressupostària així com el finançament corresponent, el qual podrà ser amb càrrec al romanent líquid de tresoreria, nous o majors ingressos recaptats sobre els totals previstos al pressupost corrent i mitjançant anul·lacions o baixes de crèdits de despeses de d’altres aplicacions pressupostàries del pressupost vigent, sempre que no s’afecti al servei. L’expedient haurà d’acreditar que els ingressos previstos al pressupost es venen efectuant amb normalitat amb l’excepció d’aquells que tinguin caràcter finalista. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -1039,7 +1006,6 @@ Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí N
 14. L’article 22.2.e i 47 de la LBRL estableix que l’aprovació de la modificació del pressupost correspon al Ple per majoria simple. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -1072,7 +1038,6 @@ Atesa la situació creada per la pandèmia del Covid-19, l’Associació Catalan
 Ateses les atribucions de representació de l’ajuntament que corresponen a l’alcaldia, en virtut de l’article 21.1 de la Llei 7/1985, de 2 d’abril, Reguladora de les Bases de Règim Local, i de l’ article 53.1 del text refós de la Llei Municipal i de Règim Local de Catalunya aprovat pel Decret Legislatiu 2/2003, de 28 d’abril, 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -1097,7 +1062,6 @@ Per altra banda, també hem d’estar al costat de totes aquelles persones que, 
 Paral·lelament, i en l’àmbit econòmic, cal legislar per crear les condicions idònies per a què els autònoms, les petites i mitjanes empreses i, en general, el teixit productiu del nostre país pugui tenir un horitzó de recuperació ràpida amb els menors costos possibles per tornar a la normalitat quan abans millor. No podem permetre que algunes empreses i comerços no tornin a obrir. Des de les administracions competents, cal ser contundents per enfortir la reactivació econòmica del nostre teixit empresarial. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -1118,7 +1082,6 @@ Finalment, volem mostrar el nostre suport i el nostre condol més sentit a les p
 Al mateix temps, volem agrair sincerament a totes les persones que treballen en serveis essencials per a garantir que donem resposta com a societat en moments difícils, especialment a totes i tots els professionals sanitaris i als equips d’emergència que, de manera exemplar, treballen dia i nit, incansablement, per revertir aquesta situació. L’esperit de tota aquesta gent és el que ha de conduir a mirar al futur amb esperança. Ens en sortirem!” 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -1147,7 +1110,6 @@ Des del Govern de l’Estat s’ha pres alguna iniciativa en aquest sentit per a
 És per aquest motiu que el Ple de l'Ajuntament de Passanant i Belltall, ACORDA demanar que es prenguin les següents mesures per part del Govern de l’Estat: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -1186,7 +1148,6 @@ Desprès de tot aquest temps sense fer-me arribar aquesta documentació, sinó h
 Potser quan es faci la Comissió Especial de Compte podré saber que s’ha gastat i que s’ha ingressat en la Festa Major, ja que es un tema que hem preocupa, perquè heu volgut fer creure que es gastava molt per festes i jo crec que amb tots els ingressos que teníem per aquest concepte, l’ajuntament no gastava tants recursos propis com heu volgut fer creure a la gent. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -1207,7 +1168,6 @@ Tanmateix també parleu d’una zona de lleure a Belltall i voldria saber on ten
 Finalment donar-vos la raó en aquell escrit que vau posar de que l’administració es molt lenta, molt lenta, ho se, i ho se per experiència i, si es volen fer les coses be, com marquen les lleis i les normatives es molt lent. I això ho dic perquè quan hi erem el meu equip de govern se’ns retreia que no fèiem res, que no fèiem les depuradores, veig que amb un any de mandat tampoc les heu fet, que perquè havíem regulat els locals, semblava que vosaltres els tindríeu oberts nit i dia veig que tampoc ho heu fet, la cobertura de mòbil i internet ha anat millorant però en general continua sent bastant minsa. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -1238,7 +1198,6 @@ La regidora Carme Amenós respon que si que es va fer la feina, però encara esp
 _En relació amb els projectes que es presentaran al PAM encarà estem esperant la resolució del PUOSC ha on hem presentat dos projectes. A nosaltres ens encantaria parlar amb tu a l’_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -1259,7 +1218,6 @@ _Pren la paraula el regidor Pau Minguet i diu que per que la gent pugui viure be
 _Pel que fa el tema de les comissions de festes, i tal com portàvem al programa electoral, nosaltres pensem que les festes tenien que tornar al poble i, per tant les mateixes s’haurien de fer d’acord amb el que digui la ciutadania. Això és el que ha succeït, gent que s’han posat amb contacte amb nosaltres, veïns fent suggeriments sobre programes, però tenint en compte que es a nosaltres com a ajuntament a qui ens correspon decidir i qui a nivell legal té tota la responsabilitat._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -1278,7 +1236,6 @@ Secretari Interventor Alcalde
 Antoni Garcia Jimenez Magí Ninot Aloy 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -1319,14 +1276,12 @@ Annex 1 del punt 9
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
 <!-- pàgina 46 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```
 
@@ -1370,6 +1325,5 @@ Annex 1 del punt 10
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 15/08/2020 a les 10:07:26 i Magí Ninot Aloy - DNI ** (TCAT) el dia 25/08/2020 a les 12:43:57
 ```

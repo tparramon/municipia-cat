@@ -68,7 +68,6 @@ Relació de proveïdors Exercici 2022.
 
 <!-- pàgina 2 -->
 
-Relació de proveïdors Exercici 2022. 
 
 02/01/2023 
 
@@ -132,7 +131,6 @@ Relació de proveïdors Exercici 2022.
 
 <!-- pàgina 3 -->
 
-Relació de proveïdors Exercici 2022. 
 
 02/01/2023 
 
@@ -195,7 +193,6 @@ Relació de proveïdors Exercici 2022.
 
 <!-- pàgina 4 -->
 
-Relació de proveïdors Exercici 2022. 
 
 02/01/2023 
 
@@ -259,7 +256,6 @@ Relació de proveïdors Exercici 2022.
 
 <!-- pàgina 5 -->
 
-Relació de proveïdors Exercici 2022. 
 
 02/01/2023 
 
@@ -323,7 +319,6 @@ Relació de proveïdors Exercici 2022.
 
 <!-- pàgina 6 -->
 
-Relació de proveïdors Exercici 2022. 
 
 02/01/2023 
 
@@ -387,7 +382,6 @@ Relació de proveïdors Exercici 2022.
 
 <!-- pàgina 7 -->
 
-Relació de proveïdors Exercici 2022. 
 
 02/01/2023 
 
@@ -451,7 +445,6 @@ Relació de proveïdors Exercici 2022.
 
 <!-- pàgina 8 -->
 
-Relació de proveïdors Exercici 2022. 
 
 02/01/2023 
 
@@ -515,7 +508,6 @@ Relació de proveïdors Exercici 2022.
 
 <!-- pàgina 9 -->
 
-Relació de proveïdors Exercici 2022. 
 
 02/01/2023 
 
@@ -579,7 +571,6 @@ Relació de proveïdors Exercici 2022.
 
 <!-- pàgina 10 -->
 
-Relació de proveïdors Exercici 2022. 
 
 02/01/2023 
 
@@ -643,7 +634,6 @@ Relació de proveïdors Exercici 2022.
 
 <!-- pàgina 11 -->
 
-Relació de proveïdors Exercici 2022. 
 
 02/01/2023 
 
@@ -707,7 +697,6 @@ Relació de proveïdors Exercici 2022.
 
 <!-- pàgina 12 -->
 
-Relació de proveïdors Exercici 2022. 
 
 02/01/2023 
 
@@ -771,7 +760,6 @@ Relació de proveïdors Exercici 2022.
 
 <!-- pàgina 13 -->
 
-Relació de proveïdors Exercici 2022. 
 
 02/01/2023 
 

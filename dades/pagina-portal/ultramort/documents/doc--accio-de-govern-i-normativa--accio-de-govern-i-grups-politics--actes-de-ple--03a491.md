@@ -58,7 +58,6 @@ Aprovada l’acta de la sessió anterior per 4 vots a favor (Miquel Palles Blanc
 
 <!-- pàgina 2 -->
 
-EXPEDIENT X2025000226 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Administració Identificador documento: ES_L01172039_2025_33323759 Data d'impressió: 19/11/2025 12:32:03 Pàgina 2 de 38 
 
@@ -165,7 +164,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e5
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2025000226 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 18/11/2025 13:29 
 
-EXPEDIENT X2025000226 
 
 
 **PRIMER.** Aprovar el Conveni de col·laboració entre els Ajuntaments de Cruïlles - Monells i Sant Sadurní de l’Heura, Ultramort, Jafre, La Tallada d’Empordà, Ultramort, Rupià, Verges, Ultramort, Serra de Daró i l’Assemblea Local de Creu Roja Espanyola a Palafrugell, que té per objecte l’acompanyament sociosanitari de persones d’aquests municipi amb problemes de mobilitat o amb dificultats d’accés a serveis sociosanitaris de la comarca,  i també de forma excepcional, i a demanda de les persones necessitades,  l’acompanyament a altres serveis com a centres de salut mental públics o altres. (ANNEX 1) 
@@ -194,7 +192,6 @@ Sra. Maria Dolors Guàrdia Gasull, amb DNI     en la seva qualitat de Alcaldessa
 
 <!-- pàgina 5 -->
 
-EXPEDIENT X2025000226 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Administració Identificador documento: ES_L01172039_2025_33323759 Data d'impressió: 19/11/2025 12:32:03 Pàgina 5 de 38 
 
@@ -229,7 +226,6 @@ De l’altra part, la Sra. Sofia Font Palahi, Presidenta de Creu Roja Espanyola 
 
 <!-- pàgina 6 -->
 
-EXPEDIENT X2025000226 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Administració Identificador documento: ES_L01172039_2025_33323759 Data d'impressió: 19/11/2025 12:32:03 Pàgina 6 de 38 
 
@@ -270,7 +266,6 @@ a/. Els punts de sortida i de retorn d’aquests acompanyaments seran:
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2025000226 
 
 Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Administració Identificador documento: ES_L01172039_2025_33323759 Data d'impressió: 19/11/2025 12:32:03 Pàgina 7 de 38 
 
@@ -313,7 +308,6 @@ Per part dels Ajuntament signants, l’Alcalde o persona a qui delegui i el/la r
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2025000226 
 
 ÒRGAN 
 
@@ -358,7 +352,6 @@ La vigència d’aquest conveni serà de l’1 de gener de 2025  fins  el 31 de 
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2025000226 
 
 ÒRGAN 
 
@@ -395,7 +388,6 @@ En concret, a fi i efecte que la Creu Roja pugui desenvolupar adequadament el su
 
 DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2025000226 Codi Segur de Verificació: SIGNATURES 213460e2-675b-4d93-a133-fdae8146e51d 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 18/11/2025 13:29 Origen: Administració Identificador documento: ES_L01172039_2025_33323759 Data d'impressió: 19/11/2025 12:32:03 Pàgina 10 de 38 
 
-EXPEDIENT X2025000226 
 
 
 I, com a prova de conformitat, les dues parts signen per duplicat aquest conveni, rubricat en tots els fulls, en el lloc i la data de l’encapçalament. Per l’Ajuntament de Foixà El Sr. 
@@ -441,7 +433,6 @@ Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Adminis
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2025000226 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 18/11/2025 13:29 
 
-EXPEDIENT X2025000226 
 
 
 Aprovat per 4 vots a favor (Miquel Palles Blanco, Josep Maria Cals Mascarreras, Jaume Paretas Ferrer, Lidia Farreras Gali) 
@@ -468,7 +459,6 @@ Vist l’informe d’Intervenció relatiu a la formació del compte general d’
 
 <!-- pàgina 13 -->
 
-EXPEDIENT X2025000226 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Administració Identificador documento: ES_L01172039_2025_33323759 Data d'impressió: 19/11/2025 12:32:03 Pàgina 13 de 38 
 
@@ -482,7 +472,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e5
 
 <!-- pàgina 14 -->
 
-EXPEDIENT X2025000226 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Administració Identificador documento: ES_L01172039_2025_33323759 Data d'impressió: 19/11/2025 12:32:03 Pàgina 14 de 38 
 
@@ -494,7 +483,6 @@ DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2025000226
 
 <!-- pàgina 16 -->
 
-EXPEDIENT X2025000226 
 
 SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 
 
@@ -512,7 +500,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e5
 
 <!-- pàgina 17 -->
 
-EXPEDIENT X2025000226 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Administració Identificador documento: ES_L01172039_2025_33323759 Data d'impressió: 19/11/2025 12:32:03 Pàgina 17 de 38 
 
@@ -523,7 +510,6 @@ _1.5. L’estat de liquidació del pressupost, integrat per la liquidació del p
 
 <!-- pàgina 18 -->
 
-EXPEDIENT X2025000226 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Administració Identificador documento: ES_L01172039_2025_33323759 Data d'impressió: 19/11/2025 12:32:03 Pàgina 18 de 38 
 
@@ -533,7 +519,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e5
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2025000226 
 
 Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Administració Identificador documento: ES_L01172039_2025_33323759 Data d'impressió: 19/11/2025 12:32:03 Pàgina 19 de 38 
 
@@ -574,7 +559,6 @@ Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Adminis
 
 ÒRGAN 
 
-EXPEDIENT X2025000226 
 
 SECRETARIA GENERAL I INTERVENCIÓ X2025000226 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 18/11/2025 13:29 
 
@@ -609,7 +593,6 @@ PROP_ACORD MOCIO SUPORT NOMENAMENT ENS GESTOR XARXA NATURA 2000
 
 <!-- pàgina 21 -->
 
-EXPEDIENT X2025000226 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Administració Identificador documento: ES_L01172039_2025_33323759 Data d'impressió: 19/11/2025 12:32:03 Pàgina 21 de 38 
 
@@ -642,7 +625,6 @@ El Ple municipal resol:
 
 <!-- pàgina 22 -->
 
-EXPEDIENT X2025000226 
 
 DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2025000226 Codi Segur de Verificació: SIGNATURES 213460e2-675b-4d93-a133-fdae8146e51d 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 18/11/2025 13:29 Origen: Administració Identificador documento: ES_L01172039_2025_33323759 Data d'impressió: 19/11/2025 12:32:03 Pàgina 22 de 38 
 
@@ -679,7 +661,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e5
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2025000226 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 18/11/2025 13:29 
 
-EXPEDIENT X2025000226 
 
 
 En virtut del procediment establert a la Base 20 de les Bases d’execució del pressupost de l’exercici 2025. 
@@ -714,7 +695,6 @@ Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Adminis
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2025000226 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 18/11/2025 13:29 
 
-EXPEDIENT X2025000226 
 
 
 **9.0.- PROP_ACORD PROPOSTA ACORD DONAR COMPTE TRAMESA EXECUCIO PRESSUPOSTARIA 2T_2025 23072025** 
@@ -771,7 +751,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e5
 
 <!-- pàgina 28 -->
 
-EXPEDIENT X2025000226 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Administració Identificador documento: ES_L01172039_2025_33323759 Data d'impressió: 19/11/2025 12:32:03 Pàgina 28 de 38 
 
@@ -786,7 +765,6 @@ SECRETARIA GENERAL I INTERVENCIÓ X2025000226 SIGNATURES 1.- Lluís Valero Cano 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Administració Identificador documento: ES_L01172039_2025_33323759 Data d'impressió: 19/11/2025 12:32:03 Pàgina 29 de 38 
 
-EXPEDIENT X2025000226 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2025000226 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 18/11/2025 13:29
 
@@ -847,7 +825,6 @@ S’ha donat compte al Ple.
 
 <!-- pàgina 32 -->
 
-EXPEDIENT X2025000226 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Administració Identificador documento: ES_L01172039_2025_33323759 Data d'impressió: 19/11/2025 12:32:03 Pàgina 32 de 38 
 
@@ -894,7 +871,6 @@ Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Adminis
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2025000226 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 18/11/2025 13:29 
 
-EXPEDIENT X2025000226 
 
 
 **Quart.** Donar compte d’aquest acord a la Intervenció, a l’efecte oportú i per a la seva comptabilització. 
@@ -938,7 +914,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e5
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2025000226 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 18/11/2025 13:29 
 
-EXPEDIENT X2025000226 
 
 
 **Primer** . Aprovar inicialment l’expedient de modificació de pressupost número 3SC 08/2025, de suplement de crèdit, en la forma i contingut que a continuació es detalla: 
@@ -982,7 +957,6 @@ Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Adminis
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2025000226 SIGNATURES 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 18/11/2025 13:29 
 
-EXPEDIENT X2025000226 
 
 
 **Quart.** Donar compte d’aquest acord a la Intervenció, a l’efecte oportú i per a la seva comptabilització. 
@@ -1024,7 +998,6 @@ Per tot això, l'alcalde proposa al Ple l’adopció de l’acord següent:
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2025000226 
 
 ÒRGAN 
 
@@ -1060,7 +1033,6 @@ El Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text refós
 
 <!-- pàgina 37 -->
 
-EXPEDIENT X2025000226 
 
 DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2025000226 Codi Segur de Verificació: SIGNATURES 213460e2-675b-4d93-a133-fdae8146e51d 1.- Lluís Valero Cano (TCAT) (Secretari - Interventor), 18/11/2025 13:29 Origen: Administració Identificador documento: ES_L01172039_2025_33323759 Data d'impressió: 19/11/2025 12:32:03 Pàgina 37 de 38 
 
@@ -1088,7 +1060,6 @@ Vist l’informe emès per la secretaria-intervenció.
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2025000226 
 
 Codi Segur de Verificació: 213460e2-675b-4d93-a133-fdae8146e51d Origen: Administració Identificador documento: ES_L01172039_2025_33323759 Data d'impressió: 19/11/2025 12:32:03 Pàgina 38 de 38 
 

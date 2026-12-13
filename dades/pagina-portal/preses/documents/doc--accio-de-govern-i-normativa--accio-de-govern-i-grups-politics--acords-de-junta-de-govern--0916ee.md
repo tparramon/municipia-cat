@@ -46,7 +46,6 @@ Comprovat que el quòrum dels assistents compleix allò que estableix l’articl
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/8, de data 01/06/2016 19:00:00_ 
 
 6. Proposta d'aprovació d'una llicència d'obra per l'ampliació i millora a l'empresa Embotits Collell, SLU, ubicada al carrer l'Avellana, 11. 
 
@@ -76,7 +75,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/8, de data 01/06/2016 1
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/8, de data 01/06/2016 19:00:00_ 
 
 - Reunió amb el Sr. E., propietari de la finca paral·lela al carrer continuació del carrer Hospital cap al carrer de la Mata, per tal que cedís uns 4 metres al llarg i adequar el vial i asfaltar que es pogués circular amb vehicle, facilitant l’accés a la casa de Colònies i el Càmping per aquesta zona, evitant el pas pel carrer Major. Resta pendent aclarir el resultat de la proposta. 
 
@@ -94,7 +92,6 @@ REN 1050-2016 – l’Alcalde comenta que s’ha rebut escrit del legal represen
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/8, de data 01/06/2016 19:00:00_ 
 
 - REN 1061-2016 – L’alcalde explica que el regidor d’ERC Sr. JOSEP AYATS NOGUÉ ha demanat accés a la liquidació del pressupost 2015 i al compte de resultats i balanç de situació. Explica que tots els referits expedients estan a disposició de tots els regidors de l’Ajuntament, podent ser examinats a la seu municipal. 
 
@@ -124,7 +121,6 @@ Vist l’informe desfavorable emès pel director del Parc Natural de la Zona Vol
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/8, de data 01/06/2016 19:00:00_ 
 
 - En substitució de la caseta de fusta proposada per un mòdul/menjador mòbil, amb la cobertura mínima indispensable per als 5 caps d’oví, fàcilment traslladable i sense ancoratges al terreny. 
 
@@ -154,7 +150,6 @@ _Tercer.-_ Liquidar l’import de **10,00 euros** en concepte de: _“taxa per l
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/8, de data 01/06/2016 19:00:00_ 
 
 ### **6. Proposta d'aprovació d'una llicència d'obra per l'ampliació i millora a l'empresa Embotits Collell, SLU, ubicada al carrer l'Avellana, 11.** 
 
@@ -180,7 +175,6 @@ _Primer.-_ Atorgar la llicència urbanística sol·licitada en data  6 d'abril d
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/8, de data 01/06/2016 19:00:00_ 
 
 JVM (BERENGUER ENGINYERS, S.L.P), amb VISAT E:1600112 del Col·legi Oficial d’Enginyers Agrònoms de Catalunya, informat favorablement pels serveis tècnics municipals. 
 
@@ -220,7 +214,6 @@ les següents:
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/8, de data 01/06/2016 19:00:00_ 
 
 **9-** El titular de la llicència haurà de construir al seu càrrec la **vorera** , segons el model, rasant i amplada que figura a la corresponent ordenança reguladora de la zona. En cas de construir-se un **gual** per a l’entrada i sortida de vehicles, s’haurà de sol·licitar l’oportuna llicència. 
 
@@ -250,7 +243,6 @@ _1 . Els que tinguin una antiguitat mínima de vint-i-cinc anys, contats a parti
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/8, de data 01/06/2016 19:00:00_ 
 
 _matriculació o, en defecte d'això, la data que el corresponent tipus o variant es va deixar de fabricar._ 
 
@@ -276,7 +268,6 @@ _Quart.-_ Notificar els presents acords al interessat.
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/8, de data 01/06/2016 19:00:00_ 
 
 ### **8. Proposta d'aprovació del padró d'arbitris 2016** 
 
@@ -315,7 +306,6 @@ _Segon.-_ Aprovar la relació de les liquidacions següents, elaborada per l’�
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/8, de data 01/06/2016 19:00:00_ 
 
 |**NOM:**|**REFERÈNCIA:**|**CONCEPTE**|**NÚM. LIQUIDACIÓ**|**IMPORT**|
 |---|---|---|---|---|
@@ -356,7 +346,6 @@ Es comenta la possibilitat de modificar els preus públics corresponents a llogu
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/8, de data 01/06/2016 19:00:00_ 
 
 necessitat de realitzar un estudi econòmic financer per tal de prendre la decisió que correspongui. 
 

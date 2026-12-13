@@ -89,9 +89,7 @@ Totes les autoritats o funcionaris que tinguin coneixement d’aquestes dades, i
 
 1. L’Ajuntament disposa d’un Registre electrònic general, per a la recepció i la remissió de sol·licituds, escrits i comunicacions corresponents als procediments i actuacions que són de la seva competència, o per a la seva remissió telemàtica a altres administracions públiques. 
 
-Pàgina 2 
 
-OOFF. 00 General
 
 <!-- pàgina 3 -->
 
@@ -135,9 +133,7 @@ En els procediments d'aplicació dels tributs, si el venciment de qualsevol term
 
 3. Si el termini es fixa en mesos o anys, aquests es computen a partir de l’endemà d’aquell en què tingui lloc la notificació o publicació de l’acte, o des del següent a aquell en què es produeixi l’estimació o desestimació per 
 
-Pàgina 3 
 
-OOFF. 00 General
 
 <!-- pàgina 4 -->
 
@@ -181,9 +177,7 @@ _Article 9. Presentació de declaracions, autoliquidacions, comunicacions de dad
 
 A l’empara del previst a la LGT, els models de declaració, autoliquidació i comunicació de dades i sol·licituds seran aprovats per l’òrgan municipal competent, que establirà la forma, el lloc i els terminis de presentació i, si s’escau, de l’ingrés del deute tributari, així com els supòsits i condicions de presentació per mitjans electrònics, informàtics i telemàtics. 
 
-Pàgina 4 
 
-OOFF. 00 General
 
 <!-- pàgina 5 -->
 
@@ -231,9 +225,7 @@ e) Altres supòsits previstos legalment.
 
 3. També s’entendrà desestimada la sol·licitud de devolució d’ingressos indeguts en el termini de 6 mesos sempre que amb anterioritat no hagi estat anul·lada la liquidació que va motivar l’ingrés. 
 
-Pàgina 5 
 
-OOFF. 00 General
 
 <!-- pàgina 6 -->
 
@@ -277,9 +269,7 @@ _Article 14.- Taxes_
 
 3. En relació amb les taxes de cobrament periòdic, es practicarà una liquidació de venciment singular en aquests casos: 
 
-Pàgina 6 
 
-OOFF. 00 General
 
 <!-- pàgina 7 -->
 
@@ -321,9 +311,7 @@ En el cas que aquest Ajuntament ho tingui establert mitjançant ordenança fisca
 
 _Article 16.- Exposició pública de padrons_ 
 
-Pàgina 7 
 
-OOFF. 00 General
 
 <!-- pàgina 8 -->
 
@@ -367,9 +355,7 @@ Vistes les al·legacions, podrà practicar-se liquidació provisional.
 
 _Article 19.- Notificació de les liquidacions de venciment singular i altres actes de gestió, liquidació, recaptació i inspecció_ 
 
-Pàgina 8 
 
-OOFF. 00 General
 
 <!-- pàgina 9 -->
 
@@ -405,9 +391,7 @@ _Article 20.- Sol·licitud_
 
 No caldrà que l’interessat aporti la documentació acreditativa dels beneficis fiscals sol·licitats, quan l'Administració gestora del tribut pugui consultar i verificar telemàticament les dades declarades. Es presumirà que la consulta o obtenció es autoritzada pels interessats excepte que consti en el procediment la seva oposició 
 
-Pàgina 9 
 
-OOFF. 00 General
 
 <!-- pàgina 10 -->
 
@@ -455,9 +439,7 @@ En el procediment s’haurà de concedir audiència a aquells a favor dels quals
 
 _Article 24.- Revocació d'actes i rectificació d’errors_ 
 
-Pàgina 10 
 
-OOFF. 00 General
 
 <!-- pàgina 11 -->
 
@@ -507,9 +489,7 @@ Quan la suspensió es sol·liciti per al període de resolució del recurs de re
 
 6 Quan hagi estat resolt el recurs de reposició interposat en període de pagament voluntari en sentit desestimatori, es notificarà a la persona interessada concedint-li termini per pagar en període voluntari, en els termes següents: 
 
-Pàgina 11 
 
-OOFF. 00 General
 
 <!-- pàgina 12 -->
 
@@ -555,9 +535,7 @@ b) Aval o fiança de caràcter solidari prestat per entitat de crèdit o societa
 
 c) Fiança personal i solidària d'altres contribuents de reconeguda solvència per als supòsits que s'estableixin en la normativa tributària, per deutes d’import igual o inferior a 1.500 euros. 
 
-Pàgina 12 
 
-OOFF. 00 General
 
 <!-- pàgina 13 -->
 
@@ -597,9 +575,7 @@ Amb el reemborsament del cost de les garanties que en el seu cas resulti procede
 
 a) Nom i cognoms o denominació social, si es tracta de persona jurídica, número d’identificació fiscal, i domicili de l’interessat. 
 
-Pàgina 13 
 
-OOFF. 00 General
 
 <!-- pàgina 14 -->
 
@@ -655,9 +631,7 @@ e) els responsables subsidiaris, prèvia declaració de fallit dels deutors prin
 
 a) Les que siguin causants o col·laborin activament en la realització d’una infracció tributària. La seva responsabilitat s’estén a la sanció. 
 
-Pàgina 14 
 
-OOFF. 00 General
 
 <!-- pàgina 15 -->
 
@@ -705,9 +679,7 @@ Podran transmetre’s els deutes acreditats en la data de mort del causant, enca
 
 No es transmetran les sancions. 
 
-Pàgina 15 
 
-OOFF. 00 General
 
 <!-- pàgina 16 -->
 
@@ -755,9 +727,7 @@ d) El dret a la devolució d’ingressos i el reembossament del cost de les gara
 
 4. El termini de prescripció s’interromprà en els casos i termes previstos a l’article 68 de la Llei general tributària. 
 
-Pàgina 16 
 
-OOFF. 00 General
 
 <!-- pàgina 17 -->
 
@@ -803,9 +773,7 @@ _Article 38.- Compensació i extinció de deutes de les entitats de dret públic
 
 Quan es tracti d’ingressos de dret públic recaptats per l’ORGT, aquesta competència pot ser delegada en l’Organisme gestor. 
 
-Pàgina 17 
 
-OOFF. 00 General
 
 <!-- pàgina 18 -->
 
@@ -847,9 +815,7 @@ b) Deutes de quantia superior a 300 euros i inferior a 2.000 euros:
 
 8. En els casos de procediments d’execució forçosa on no s’hagin adjudicat en subhasta pública els béns propietat dels deutors, correspondrà al/a la Tresorer/a municipal fer la proposta a l’Alcaldia d’adjudicació de béns a favor de l’Ajuntament, de conformitat a allò establert en els articles 108 i següents del Reglament general de recaptació. Si es tracta de béns immobles que no tinguin càrregues o gravàmens o, fins i tot tenint-los, l'import d'aquestes càrregues sigui inferior al valor en què hagin de ser adjudicats, el/a la Tresorer/a municipal proposarà l'adjudicació. No obstant això, podrà no proposar-la quan existeixin circumstàncies que permetin preveure que 
 
-Pàgina 18 
 
-OOFF. 00 General
 
 <!-- pàgina 19 -->
 
@@ -899,9 +865,7 @@ j) Realitzar actuacions de comprovació limitada en els termes que estableixen e
 
 1.  Les actuacions de comprovació i investigació a què es refereix l’article anterior seran realitzades pels funcionaris del Departament d’inspecció o altres funcionaris i empleats públics de l’Ajuntament, sota la immediata 
 
-Pàgina 19 
 
-OOFF. 00 General
 
 <!-- pàgina 20 -->
 
@@ -949,9 +913,7 @@ e)    Als llocs assenyalats a les lletres anteriors o en un altre lloc, quan les
 
 3.  Les actuacions que es desenvolupin a les oficines municipals respectaran preferentment l’horari d’obertura al públic i, en tot, cas, la jornada de treball vigent. Si es fan als locals dels interessats hauran de respectar la 
 
-Pàgina 20 
 
-OOFF. 00 General
 
 <!-- pàgina 21 -->
 
@@ -987,9 +949,7 @@ _Article 46.- Terminació de les actuacions inspectores_
 
 1.  Les actuacions inspectores hauran de prosseguir fins enllestir-les, en un termini màxim de 18 mesos comptadors des de la notificació del seu inici fins que s’hagi d’entendre notificat l’acte administratiu resultant 
 
-Pàgina 21 
 
-OOFF. 00 General
 
 <!-- pàgina 22 -->
 
@@ -1023,9 +983,7 @@ Qualsevol subjecte infractor tindrà la consideració de deutor principal.
 
 5.  Les sancions tributàries no es transmetran als hereus i legataris de les persones físiques infractores. Sí es trametran però, als successors de les societats i entitats dissoltes, en els termes establerts a l’article 40 de la Llei general tributària. 
 
-Pàgina 22 
 
-OOFF. 00 General
 
 <!-- pàgina 23 -->
 
@@ -1069,9 +1027,7 @@ Els criteris de graduació s’han d’aplicar simultàniament.
 
 Si el subjecte infractor hagués estat sancionat dins dels quatre anys anteriors a l’actual infracció, mitjançant resolució ferma en via administrativa, per una infracció lleu de la mateixa naturalesa, l’increment serà de cinc punts percentuals; quan la infracció que es pren com a antecedent hagués estat greu, l’increment serà de quinze punts percentuals; i si fos molt greu, l’increment serà de vint-i-cinc punts percentuals. A aquestes efectes, es consideraran de la mateixa naturalesa les infraccions tipificades al mateix article de la Llei general tributària, llevat que es tracti d’infraccions per deixar d’ingressar el deute que resultaria d’un autoliquidació correcta, 
 
-Pàgina 23 
 
-OOFF. 00 General
 
 <!-- pàgina 24 -->
 
@@ -1113,9 +1069,7 @@ _Article 49.- Infracció tributària per deixar d’ingressar el deute tributari
 
 2.  La infracció tributària prevista en aquest article serà lleu, greu o molt greu d’acord amb el que disposen els paràgrafs següents. 
 
-Pàgina 24 
 
-OOFF. 00 General
 
 <!-- pàgina 25 -->
 
@@ -1169,9 +1123,7 @@ _Article 51.- Infracció tributària per obtenir indegudament devolucions_
 
 b) Quan la incidència d’haver portat incorrectament els llibres o registres representi un percentatge superior al 10% i inferior o igual al 50% de la base de la sanció. 
 
-Pàgina 25 
 
-OOFF. 00 General
 
 <!-- pàgina 26 -->
 
@@ -1213,9 +1165,7 @@ La sanció serà de l’1 per cent de l’import de les operacions declarades pe
 
 _Article 54.- Infracció tributaria per resistència, obstrucció, excusa o negativa a les actuacions de l’Administració tributària local_ 
 
-Pàgina 26 
 
-OOFF. 00 General
 
 <!-- pàgina 27 -->
 
@@ -1267,9 +1217,7 @@ _Article 56.- Procediment sancionador_
 
 2.  El procediment sancionador en matèria tributària es tramitarà de forma separada als d’aplicació dels tributs, llevat que es tracti d’actes amb acord o que l’obligat hagi renunciat expressament a la tramitació separada. Si s’hagués enllestit un procediment d’aplicació dels tributs iniciat mitjançant declaració o un procediment de verificació de dades, comprovació limitada o inspecció, no es podrà incoar cap expedient sancionador respecte de la persona o entitat que hagués estat objecte d’aquests procediments quan hagi transcorregut un termini de sis mesos des que s’hagués notificat o s’entengués notificada la liquidació o resolució derivada dels mateixos. 
 
-Pàgina 27 
 
-OOFF. 00 General
 
 <!-- pàgina 28 -->
 
@@ -1303,9 +1251,7 @@ OOFF. 00 General
 
 2.  L’interès de demora serà exigible durant el temps que s’estengui el retard de l’obligat. No obstant això, no s’exigiran interessos de demora pel temps que transcorri fins l’acabament del termini de pagament en període voluntari obert per la notificació de la resolució que posi fi a la via administrativa en un recurs o reclamació contra una sanció tributària. 
 
-Pàgina 28 
 
-OOFF. 00 General
 
 <!-- pàgina 29 -->
 
@@ -1341,7 +1287,5 @@ Jose Jiménez Muñoz
 
 Vist i Plau, L’alcalde, Jordi Xena i Ibàñez 
 
-Pàgina 29 
 
-OOFF. 00 General
 

@@ -38,7 +38,6 @@ JGL110123
 
 <!-- pàgina 2 -->
 
-JGL110123 
 
 # **<mark>TEMES SOBREVINGUTS</mark>** 
 
@@ -72,7 +71,6 @@ JGL110123
 
 <!-- pàgina 3 -->
 
-JGL110123 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 30 d'agost de 2022.</mark> 
 
@@ -98,7 +96,6 @@ JGL110123
 
 <!-- pàgina 4 -->
 
-JGL110123 
 
 # **<mark>3.EXPEDIENT 3020/2022. DESPESA PROJECTE DE COMUNICACIÓ DE L'11È FESTIVAL TIANA NEGRA.</mark>** 
 
@@ -128,7 +125,6 @@ JGL110123
 
 <!-- pàgina 5 -->
 
-JGL110123 
 
 **<mark>Segon:</mark>** <mark>Autoritzar i disposar una despesa per import de 3.388 euros (Preu: 2.800 euros + 21% d’IVA: 3388 euros), a favor de LGS, NIF xxx4662xx amb càrrec a l’aplicació pressupostària de despesa FESTIVALS ARTÍSTICS - 3380 22609 del pressupost vigent.</mark> 
 
@@ -162,7 +158,6 @@ JGL110123
 
 <!-- pàgina 6 -->
 
-JGL110123 
 
 <mark>d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -191,7 +186,6 @@ JGL110123
 
 <!-- pàgina 7 -->
 
-JGL110123 
 
 <mark>Vista la proposta presentada per AMVF, obrant a l’expedient.</mark> 
 
@@ -221,7 +215,6 @@ JGL110123
 
 <!-- pàgina 8 -->
 
-JGL110123 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -253,7 +246,6 @@ JGL110123
 
 <!-- pàgina 9 -->
 
-JGL110123 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -283,7 +275,6 @@ JGL110123
 
 <!-- pàgina 10 -->
 
-JGL110123 
 
 <mark>amb esmena pel que fa a l’aplicació pressupostària.</mark> 
 

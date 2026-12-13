@@ -44,7 +44,6 @@ JGL021122
 
 <!-- pàgina 2 -->
 
-JGL021122 
 
 # **<mark>PER A LES ESCOLES.</mark>** 
 
@@ -80,7 +79,6 @@ JGL021122
 
 <!-- pàgina 3 -->
 
-JGL021122 
 
 <mark>fulls, per un import de</mark> **<mark>169.977,99€</mark>** <mark>en els termes que consten a l’informe d’intervenció. (Exp. 2887/2022).</mark> 
 
@@ -111,7 +109,6 @@ JGL021122
 
 <!-- pàgina 4 -->
 
-JGL021122 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -139,7 +136,6 @@ JGL021122
 
 <!-- pàgina 5 -->
 
-JGL021122 
 
 <mark>MORTER SENSE RETRACCIO DE FRAGUAT RAPID PER A LA REPARACIÓ DE LA PLAÇA DE LA VILA.</mark> 
 
@@ -169,7 +165,6 @@ JGL021122
 
 <!-- pàgina 6 -->
 
-JGL021122 
 
 <mark>1532.21000 REPARACIONS VIA PÚBLICA de l’exercici 2022.</mark> 
 
@@ -200,7 +195,6 @@ JGL021122
 
 <!-- pàgina 7 -->
 
-JGL021122 
 
 <mark>residus, a favor de Marcadiferencia S.L., per un import 1.881€ (2.276,01€ amb IVA), de conformitat amb l’oferta presentada en data 25 d'octubre de 2022.</mark> 
 
@@ -228,7 +222,6 @@ JGL021122
 
 <!-- pàgina 8 -->
 
-JGL021122 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -258,7 +251,6 @@ JGL021122
 
 <!-- pàgina 9 -->
 
-JGL021122 
 
 # <mark>Fonaments de dret</mark> 
 
@@ -286,7 +278,6 @@ JGL021122
 
 <!-- pàgina 10 -->
 
-JGL021122 
 
 # **<mark>9.- EXPEDIENT 2755/2022. DESPESA REPARACIÓ PORTA VEHICLE POLICIAL KIA NIRO.</mark>** 
 
@@ -318,7 +309,6 @@ JGL021122
 
 <!-- pàgina 11 -->
 
-JGL021122 
 
 <mark>euros + 230,83 euros IVA, de conformitat amb l’oferta presentada per registre en data 24/10/2022 i REGISTRE D’ENTRADA nº 4535</mark> 
 
@@ -373,7 +363,6 @@ _<mark>S’informa favorablement les obres de connexió de la xarxa de residuals
 
 <!-- pàgina 13 -->
 
-JGL021122 
 
 **<mark>12.- EXPEDIENT 1518/2022. DISTRIBUCIÓ SUBVENCIONS A ENTITATS ESPORTIVES ANY 2022.</mark>** 
 
@@ -409,7 +398,6 @@ JGL021122
 
 <!-- pàgina 14 -->
 
-JGL021122 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -440,7 +428,6 @@ _<mark>De conformitat amb l’art. 29.c) de la LLei LLEI 11/2009, del 6 de julio
 
 <!-- pàgina 15 -->
 
-JGL021122 
 
 _<mark>l’aforament reduït i l’objectiu cultural de l’esdeveniment es considera oportú tramitar l’expedient en règim de comunicació.</mark>_ 
 
@@ -462,7 +449,6 @@ _<mark>Una vegada analitzada tota la documentació continguda en l’expedient i
 
 <!-- pàgina 16 -->
 
-JGL021122 
 
 _<mark>1. L’horari de funcionament de l’esdeveniment cultural és exclusivament diürn des de les 11 del matí a les 12.30h del dia 6 de novembre del 2022.</mark>_ 
 
@@ -496,7 +482,6 @@ _<mark>El caràcter de favorable del present informe ho és des d’un punt de v
 
 <!-- pàgina 17 -->
 
-JGL021122 
 
 <mark>3120-48010 “Subvenció Creu Roja”.</mark> 
 

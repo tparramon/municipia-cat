@@ -91,11 +91,8 @@ per unanimitat dels regidors assistents.
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT
 
-DE
 
-VALLCLARA
 
 CONCA DE BARBERÀ
 
@@ -256,10 +253,7 @@ L l'ajuntament de 2012.
 
 8
 
-AJUNTAMENT
-DE
 
-VALLCLARA
 
 CONCA DE BARBERA
 
@@ -405,10 +399,7 @@ LL06/2012
 
 Les
 
-AJUNTAMENT
-DE
 
-VALLCLARA
 
 DE GARBERA
 
@@ -471,10 +462,7 @@ Obligacions pendents de pagament: 204.2/4,74
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT
-DE
 
-VALLCLARA
 
 CONCA DE BARBERÀ
 
@@ -534,9 +522,6 @@ RESULTAT PRESSUPOSTARI AJUSTAT 7.673, 28
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT
-DE
-VALLCLARA
 
 CONCA DE BARBERÀ
 1.4. Romanent de tresoreria:
@@ -604,10 +589,7 @@ EXercici actual: 599
 
 8
 
-AJUNTAMENT
-DE
 
-VALLCLARA
 
 CONCA DE BARBERÀ
 
@@ -660,10 +642,7 @@ LGEP.
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT
-DE
 
-VALLCLARA
 
 CONCA DE BARBERÀ
 Les entitats locals, segons l'article 19 del TRLGEP, ajustaran els seus pressupostos al
@@ -720,10 +699,7 @@ de color envellit.
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT
-DE
 
-VALLCLARA
 
 CONCA DE BARBERÀ
 
@@ -777,10 +753,7 @@ Relacions Institucionals de la Generalitat de Catalunya.
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT
-DE
 
-VALLCLARA
 
 CONCA DE BARBERÀ
 
@@ -834,10 +807,7 @@ de xifres oficials de població.
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT
-DE
 
-VALLCLARA
 
 CONCA DE BARBERÀ
 
@@ -891,10 +861,7 @@ matèria de personal.
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT
-DE
 
-VALLCLARA
 
 CONCA DE BARBERÀ
 Intervencions:
@@ -947,10 +914,7 @@ Relació de fets
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT
-DE
 
-VALLCLARA
 
 CONCA DE BARBERÀ
 
@@ -1006,9 +970,6 @@ esmentada amb totes les facultats previstes en els Estatuts. Quan l'alcalde no h
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT
-DE
-VALLCLARA
 
 CONCA DE BARBERÀ
 pugui assistir, mitjançant resolució expressa, podrà delegar aquesta representació

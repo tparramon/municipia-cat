@@ -42,7 +42,6 @@ JGL080223
 
 <!-- pàgina 2 -->
 
-JGL080223 
 
 **<mark>ICONOGRAFIA I MATERIAL DE DIFUSIÓ PER A L’ACTIVITAT ‘TIANA LLEGIM’</mark>** 
 
@@ -80,7 +79,6 @@ JGL080223
 
 <!-- pàgina 3 -->
 
-JGL080223 
 
 **<mark>MORAGAS (LOCAL 6) 26.- EXPEDIENT 1625/2022. NOMENAMENT REPRESENTANTS CONVENI AMB AMB IMPULS DELS CANVIS EN ELS SISTEMES DE RECOLLIDA DE RESIDUS MUNICIPALS I TRACTAMENT DE RESIDUS</mark>** 
 
@@ -110,7 +108,6 @@ JGL080223
 
 <!-- pàgina 4 -->
 
-JGL080223 
 
 <mark>Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48011 del pressupost vigent, "Ajuts Socials Habitatge", una despesa de  223,87 euros per l'ajut subministrament gas. (EXP. 635/2023)</mark> 
 
@@ -139,7 +136,6 @@ JGL080223
 
 <!-- pàgina 5 -->
 
-JGL080223 
 
 <mark>obrant a l’expedient. Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -167,7 +163,6 @@ JGL080223
 
 <!-- pàgina 6 -->
 
-JGL080223 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -199,7 +194,6 @@ JGL080223
 
 <!-- pàgina 7 -->
 
-JGL080223 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte menor per contractar l'espectacle del mes de març del cicle de teatre familiar Bambolines, a favor d’E. W. J. ,  per un import de 1.650,00 + 346,50 €=1.996,50 €, de conformitat amb l’oferta presentada per registre en data 2023-E-RC-974 a data 23 de febrer de 2023.</mark> 
 
@@ -259,7 +253,6 @@ JGL080223
 
 <!-- pàgina 9 -->
 
-JGL080223 
 
 <mark>de logotip, iconografia i material de difusió per a l’activitat ‘Tiana Llegim’ que es realitzarà a la Biblioteca Can Baratau.</mark> 
 
@@ -289,7 +282,6 @@ JGL080223
 
 <!-- pàgina 10 -->
 
-JGL080223 
 
 <mark>700,00 euros + 21% d’IVA: 147,00 euros), a favor de M. P. D. , amb DNI XXX9249XX, amb càrrec a l’aplicació pressupostària de despesa 924022602</mark> _<mark>Comunicació Institucional</mark>_ <mark>de l’exercici vigent.</mark> 
 
@@ -323,7 +315,6 @@ JGL080223
 
 <!-- pàgina 11 -->
 
-JGL080223 
 
 <mark>10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -355,7 +346,6 @@ JGL080223
 
 <!-- pàgina 12 -->
 
-JGL080223 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -381,7 +371,6 @@ JGL080223
 
 <!-- pàgina 13 -->
 
-JGL080223 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures: AD- 2023 -690</mark> 
 
@@ -411,7 +400,6 @@ JGL080223
 
 <!-- pàgina 14 -->
 
-JGL080223 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -443,7 +431,6 @@ JGL080223
 
 <!-- pàgina 15 -->
 
-JGL080223 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -471,7 +458,6 @@ JGL080223
 
 <!-- pàgina 16 -->
 
-JGL080223 
 
 # **<mark>WEB LA LOCAL –RÀDIO TIANA.</mark>** 
 
@@ -501,7 +487,6 @@ JGL080223
 
 <!-- pàgina 17 -->
 
-JGL080223 
 
 **<mark>Segon.</mark>** <mark>Autoritzar i disposar una despesa per import de 3.811,50 euros (Preu: 3.150,00 euros + IVA 21%: 661,50 euros)  , a favor de S. A. B. , amb CIF XXX8072XX, amb càrrec a l’aplicació pressupostària de despesa 9240-22602 Comunicació Institucional de l’exercici vigent.</mark> 
 
@@ -535,7 +520,6 @@ JGL080223
 
 <!-- pàgina 18 -->
 
-JGL080223 
 
 <mark>Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -563,7 +547,6 @@ JGL080223
 
 <!-- pàgina 19 -->
 
-JGL080223 
 
 <mark>Tercer-  .- Autoritzar una despesa de 1.630,00 euros a càrrec de l’aplicació pressupostària 3340 22609 “Programació estable” com a dotació econòmica dels premis de la fase local.</mark> 
 
@@ -597,7 +580,6 @@ JGL080223
 
 <!-- pàgina 20 -->
 
-JGL080223 
 
 <mark>3.- CARACTERÍSTIQUES</mark> 
 
@@ -627,7 +609,6 @@ JGL080223
 
 <!-- pàgina 21 -->
 
-JGL080223 
 
 
 <mark>4.4.- Per accedir a la fase comarcal, un mateix autor no podrà presentar originals en més d'una població; en cas contrari quedarà desqualificat.</mark> 
@@ -678,7 +659,6 @@ JGL080223
 
 <!-- pàgina 22 -->
 
-JGL080223 
 
 <mark>6.1.- El  veredicte  del  jurat  es  farà  públic el diumenge 18 de juny de 2023, dins dels actes de celebració dels 25 anys de la Biblioteca Can Baratau.</mark> 
 
@@ -713,7 +693,6 @@ JGL080223
 
 <!-- pàgina 23 -->
 
-JGL080223 
 
 <mark>7.5.- En compliment del Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d'abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals, us informem que el Consell Comarcal del Maresme coma responsable del tractament de les dades dels participants de la Mostra Literària, tractarà les dades amb tota la confidencialitat i aplicant les mesures de seguretat que corresponguin.</mark> 
 
@@ -740,7 +719,6 @@ JGL080223
 
 <!-- pàgina 24 -->
 
-JGL080223 
 
 <mark>A fi d’iniciar la tramitació de sol·licituds per part de les entitats, de la convocatòria de l'any 2023,  la Junta de Govern Local,</mark> 
 
@@ -768,7 +746,6 @@ JGL080223
 
 <!-- pàgina 25 -->
 
-JGL080223 
 
 <mark>aprovar el pagament del 50% restant, per la qual cosa s’acorda:</mark> 
 
@@ -792,7 +769,6 @@ JGL080223
 
 <!-- pàgina 26 -->
 
-JGL080223 
 
 <mark>=” En relació a l’escrit presentat pel sol·licitant de la llicència exp. 2214/2022, en el que demana el re-càlcul de la taxa d’ocupació de la via pública considerant que aquesta solament s’ocuparà 1mes.</mark> 
 
@@ -856,7 +832,6 @@ _<mark>4) El titular de la llicència està obligat a comunicar als Serveis Tèc
 
 <!-- pàgina 28 -->
 
-JGL080223 
 
 <mark>de conformitat amb l'informe emès per l'Arquitecte municipal que diu el següent:</mark> 
 
@@ -898,7 +873,6 @@ _<mark>2.- PREVI A L’INICI DE LES OBRES SEMPRE I QUAN ES MONTI UNA</mark>_
 
 <!-- pàgina 29 -->
 
-JGL080223 
 
 _<mark>BASTIDA, CALDRÀ PRESENTAR VISAT L’ASSUMEIX DE DIRECCIÓ DEL MUNTATGE DE LA BASTIDA.</mark>_ 
 
@@ -926,7 +900,6 @@ _<mark>PRESSUPOST OBRA   1.718,65€ Fiança                               ,00�
 
 <!-- pàgina 30 -->
 
-JGL080223 
 
 <mark>emès pels Serveis Tècnics Municipals que diu el següent:</mark> 
 
@@ -950,7 +923,6 @@ _<mark>En relació a la prorroga sol·licitada, atès que l’ajuntament va decr
 
 <!-- pàgina 31 -->
 
-JGL080223 
 
 <mark>unifamiliar aïllat, al Cr. Camí Can Basora, XX a l’emparament de la llicència núm. 1875/21, concedida per acord de la Junta de Govern Local de data 14 de juliol de 2021.</mark> 
 
@@ -986,7 +958,6 @@ JGL080223
 
 <!-- pàgina 32 -->
 
-JGL080223 
 
 <mark>Donar trasllat a l'Organisme de Gestió Tributària per donar d'alta al corresponent padró en els exercicis posteriors.</mark> 
 
@@ -1008,7 +979,6 @@ JGL080223
 
 <!-- pàgina 33 -->
 
-JGL080223 
 
 <mark>Per la present, de conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, la Junta de Govern Local</mark> 
 
@@ -1034,7 +1004,6 @@ JGL080223
 
 <!-- pàgina 34 -->
 
-JGL080223 
 
 <mark>Vist que l'article 107.1 de la Llei 33/2003, disposa que els contractes per a l'explotació dels béns i drets patrimonials s'adjudicaran per concurs tret que, per les peculiaritats del bé, la limitació de la demanda, la urgència resultant d'esdeveniments imprevisibles o la singularitat de l'operació, procedeixi l'adjudicació directa. Les circumstàncies determinants de l'adjudicació directa hauran de justificar-se suficientment en l'expedient.</mark> 
 
@@ -1054,7 +1023,6 @@ JGL080223
 
 <!-- pàgina 35 -->
 
-JGL080223 
 
 <mark>Quart. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament de Tiana en la forma prevista a l'article 135 de la LCSP per a que en el termini de quinze dies naturals es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0.</mark> 
 
@@ -1077,7 +1045,6 @@ JGL080223
 
 <!-- pàgina 36 -->
 
-JGL080223 
 
 |**Any**|**Import**|
 |---|---|
@@ -1106,7 +1073,6 @@ JGL080223
 
 <!-- pàgina 37 -->
 
-JGL080223 
 
 <mark>NOTIFICAR el present acord a l’Àrea Metropolitana</mark> 
 
@@ -1134,7 +1100,6 @@ La Junta de Govern Local acorda:
 
 <!-- pàgina 38 -->
 
-JGL080223 
 
 ANNEX 
 
@@ -1292,7 +1257,6 @@ Per realitzar aquestes proves, el tribunal ha de comptar amb l’assessorament d
 
 <!-- pàgina 43 -->
 
-JGL080223 
 
 Consorci per a la Normalització Lingüística. 
 
@@ -1332,7 +1296,6 @@ El tribunal proposarà als opositors un o més casos pràctics que han de resold
 
 <!-- pàgina 44 -->
 
-JGL080223 
 
 Consisteix en una bateria de tests objectius que compleixin els requisits de validesa i fiabilitat i hagin estat baremats, estandarditzats i tipificats en una àmplia mostra de població que permeti garantir la confiança en els resultats obtinguts. 
 
@@ -1725,7 +1688,6 @@ s’observi un desenvolupament muscular important, s’admetrà un marge de tole
 
 <!-- pàgina 53 -->
 
-JGL080223 
 
 ### **6. Aparell locomotor:** 
 

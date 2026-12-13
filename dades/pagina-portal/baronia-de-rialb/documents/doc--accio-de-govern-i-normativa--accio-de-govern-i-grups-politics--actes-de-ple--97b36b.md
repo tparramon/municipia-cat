@@ -83,9 +83,6 @@ RECTORIA DE LA TORRE COM A EQUIPAMENT"
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 10. PROPOSTA DE NOMENAMENT DEL JUTGE DE PAU TITULAR DE LA BARONIA
 DE RIALB.
@@ -135,9 +132,6 @@ d'abril, d'estabilitat pressupostària i sostenibilitat financera.
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 4. DONAR COMPTE DE L'INFORME DE LA INTERVENCIÓ DE SEGUIMENT DEL
 PLA D'AJUST CORRESPONENT AL QUART TRIMESTRE 2015 ENVIAT AL
@@ -189,9 +183,6 @@ de gener de 2016:
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Nom i cognoms Règim de Percentatge de Retribució (euros
 dedicació dedicació bruts anuals)
@@ -246,9 +237,6 @@ Grups (més de 10 persones) ............................... 2 € per persona
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 - Visites Guiades: Itineraris a la Baronia de Rialb
 
@@ -302,9 +290,6 @@ de la Fundació Paco Puerto.
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Segon.- Aprovar els dos convenis de data 11 de març de 2016, el primer per l'acció
 formativa "Manipulador i aplicador de productes biocides d'ús ramader", amb una
@@ -353,9 +338,6 @@ Se sotmet a votació i és aprovat per majoria absoluta amb l'abstenció del Sr.
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 10. PROPOSTA DE NOMENAMENT DEL JUTGE DE PAU TITULAR DE LA BARONIA
 DE RIALB.
@@ -412,9 +394,6 @@ càrrec.
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 2. Fer tramesa d'aquest acord i resta de documentació necessària, al Jutge de primera
 instància i instrucció, el qual l'elevarà a la sala de govern, del Tribunal Superior de
@@ -468,9 +447,6 @@ Preus terme d'energia ( sense Impost electricitat i sense IVA)
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 PREUS ENERGÍA (€/MVVH)
 T.A. PRODUCTE P1 P2 P3 P4 P5 PG
@@ -520,9 +496,6 @@ contractes.
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 Cinquè.- Article 53.1 del decret Legislatiu 2/2003, de 28 d'abril pel qual s'aprova el text refós
 de la Llei municipal i de règim local de Catalunya, i resta de disposicions vigents en matèria
@@ -575,9 +548,6 @@ Se sotmet a votació i és aprovat per unanimitat de tots els membres.
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 12. PROPOSTA RATIFICACIÓ APORTACIÓ MUNICIPAL AL CONSORCI SEGRE-
 RIALB.
@@ -634,9 +604,6 @@ I
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 14. PROPOSTA RATIFICACIÓ DEL DECRET D'APROVACIÓ DEL MARC
 PRESSUPOSTARI A MIG TERMINI 2017-2019
@@ -694,9 +661,6 @@ Tercer.- Ratificar aquest acord en el proper ple que tingui lloc."
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 15. PROPOSTA RATIFICACIÓ DEL DECRET DE SOL:LICITUD DE SUBVENCIÓ AL
 PROGRAMA LEADER PER L'ACTUACIÓ "REHABILITACIÓ DE LA RECTORIA
@@ -749,9 +713,6 @@ d'adjudicació de l'actuació ascendeix a 15.062,94€, i es certifica la totali
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT
-DE
-LA BARONIA DE RIALB
 
 e Actuació "Xarxa pública de distribució "district heating" al nucli de Vilaplana de La
 Baronia de Rialb, Fase 2":

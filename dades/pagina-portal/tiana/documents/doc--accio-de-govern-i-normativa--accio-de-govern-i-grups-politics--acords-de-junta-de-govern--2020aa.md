@@ -56,7 +56,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL170424 
 
 ## **<mark>FACTURES.</mark>** 
 
@@ -91,7 +90,6 @@ JGL170424
 
 <!-- pàgina 3 -->
 
-JGL170424 
 
 
 **<mark>2.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ.</mark>** 
@@ -126,7 +124,6 @@ JGL170424
 
 <!-- pàgina 4 -->
 
-JGL170424 
 
 **<mark>Segon.</mark>** <mark>Autoritzar i disposar una despesa per import de 3.509,00 euros (Preu: 2.900,00 euros + 21% d’IVA: 609,00 euros), a favor de XIMENEZ CATALUNYA, S.L., amb CIF B65848889, amb càrrec a l’aplicació pressupostària de despesa PROMOCIÓ ACTIVITAT COMERCIAL 4391-22614 (A-2024-2667) de l’exercici vigent.</mark> 
 
@@ -164,7 +161,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 5 -->
 
-JGL170424 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte pel subministrament de 14.000 plats i 9.000 sets de coberts per al Tast Tiana 2024., a favor de BIONATIC SPAIN, S.L., per un import 2.778,16€ euros IVA inclòs, de conformitat amb l’oferta presentada per registre en data 12 de març amb registre núm. 2024-E-RC-1147.</mark> 
 
@@ -200,7 +196,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 6 -->
 
-JGL170424 
 
 <mark>durada no sigui superior a quatre anys.</mark> 
 
@@ -240,7 +235,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat amb esmena p
 
 <!-- pàgina 7 -->
 
-JGL170424 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 , de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -276,7 +270,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 8 -->
 
-JGL170424 
 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 17 d’octubre de 2023.</mark> 
@@ -309,7 +302,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 9 -->
 
-JGL170424 
 
 <mark>Vista la proposta presentada per JEREZANA DE SERIGRAFIA PUBLICITARIA, S.L. obrant a l’expedient.</mark> 
 
@@ -343,7 +335,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL170424 
 
 
 ## **<mark>9.- EXPEDIENT 710/2024. DESPESA GRUP ELECTRÒGEN PER AL TAST.</mark>** 
@@ -380,7 +371,6 @@ JGL170424
 
 <!-- pàgina 11 -->
 
-JGL170424 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures : D número 220240002841.</mark> 
 
@@ -416,7 +406,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 12 -->
 
-JGL170424 
 
 <mark>1039.</mark> 
 
@@ -452,7 +441,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 13 -->
 
-JGL170424 
 
 ## **<mark>ACORDA:</mark>** 
 
@@ -486,7 +474,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 14 -->
 
-JGL170424 
 
 <mark>A proposta de l’Àrea Poble Cuidador, s’acorda:</mark> 
 
@@ -524,7 +511,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 15 -->
 
-JGL170424 
 
 <mark>1.- Autoritzar a l’Agrupament Escolta Roger de Flor la realització de la “Festa Major del Cau”, a l’entorn i esplanada superior dels equipaments municipals de Cals Frares, entre les 12 i les 23,30 hores del dia 27 d’abril.</mark> 
 
@@ -592,7 +578,6 @@ DEMANO que es tingui per formulat RECURS DE REPOSICIÓ, l'admeti, i d'acord amb 
 
 <!-- pàgina 17 -->
 
-JGL170424 
 
 <mark>Local  s’ adoptin els següents acords:</mark> 
 
@@ -632,7 +617,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 18 -->
 
-JGL170424 
 
 <mark>que els emplaçaments disponibles per a la col·locació gratuïta de cartells, pancartes i banderoles  per a les properes Eleccions al Parlament Europeu del dia 9 de juny, seran els següents:</mark> 
 
@@ -670,7 +654,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 19 -->
 
-JGL170424 
 
 <mark>piscina municipal de Tiana a la mercantil FIELDTURF POLIGRAS en les següents condicions:</mark> **<mark>1.    Oferta econòmica</mark>** <mark>: 68.762,22 euros (Preu: 56.828,28 + IVA 21%: 11.933,94 euros).</mark> 
 
@@ -734,7 +717,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 21 -->
 
-JGL170424 
 
 <mark>3.- Sotmetre-ho a informació pública i audiència del interessats per un termini de vint dies naturals.</mark> 
 

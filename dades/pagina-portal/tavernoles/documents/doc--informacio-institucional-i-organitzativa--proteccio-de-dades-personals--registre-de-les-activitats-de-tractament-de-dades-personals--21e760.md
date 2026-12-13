@@ -66,9 +66,7 @@ Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@
 
 ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 2 de 33 
 
@@ -101,15 +99,11 @@ L’alcalde, Pep de la Mora Costas
 
 Davant meu, El secretari interventor Jordi Gros Roca 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 3 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 3 de 33 
 
@@ -149,15 +143,11 @@ D’acord amb la normativa de règim local, l’Ajuntament presta serveis públi
 ||Pg. de la Vall d’Hebron, 171  08035 Barcelona|||
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 4 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 4 de 33 
 
@@ -198,13 +188,10 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Categories d’interessats**|-Ciutadans|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 5 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
 EXPEDIENT 
 
@@ -236,15 +223,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Base jurídica**|-Consentiment de l’interessat, d’acord amb l’article 6.1.a)<br>RGPD<br>-Execució d’un contracte en el qual l’interessat n’és part,|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 6 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 6 de 33 
 
@@ -258,15 +241,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Categories de dades personals**|Dades identificatives:<br>-<br>Nom i cognoms<br>-<br>DNI/NIE/Passaport/Targeta de resident<br>-<br>Número de la Seguretat Social o mutualitat<br>-<br>Adreça postal<br>-<br>Adreça electrònica<br>-<br>Telèfon fix<br>-<br>Telèfon mòbil<br>-<br>Signatura manuscrita<br>-<br>Signatura electrònica<br>-<br>Imatge<br>-<br>Nom d’usuari<br>-<br>Identificador personal<br>-<br>Número de registre personal<br>-<br>Targeta sanitària<br>Dades de característiques personals:<br>-<br>Sexe<br>-<br>Estat civil<br>-<br>Dades familiars<br>-<br>Data de naixement<br>-<br>Lloc de naixement<br>-<br>Edat<br>-<br>Nacionalitat<br>-<br>Informe d’aptitud psicològica<br>Dades de circumstàncies socials:<br>-<br>Permisos i autoritzacions personals<br>-<br>Situació familiar<br>-<br>Llicències|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 7 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 7 de 33 
 
@@ -281,15 +260,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Termini previst de conservació**|En relació a la confecció de la nòmina dels empleats de<br>l’Ajuntament a efectes d’abonament de les contraprestacions<br>econòmiques pel seu treball, d’acord amb l’article 24 del Reial<br>Decret Legislatiu 8/2015, de 30 d’octubre, pel que s’aprova el|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 8 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 8 de 33 
 
@@ -307,13 +282,10 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |En relació a les baixes mèdiques s’eliminarà un cop hagi<br>transcorregut el període d’obligacions legals d’acord amb<br>l’establert en el Reial Decret 625/2014, de 18 de juliol, pel qual<br>es regulen determinats aspectes de la gestió i control dels<br>processos per incapacitat temporal en els primers tres-cents<br>setanta i quatre dies de la seva duració, en aquest cas serà de<br>4 anys.|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 9 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
 EXPEDIENT 
 
@@ -331,13 +303,10 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 
 ## **AT 3: ACTIVITATS DE TRACTAMENT DE L’ÀMBIT DELS EXPEDIENTS ADMINISTRATIUS NO INCLOSOS EN ALTRES ÀMBITS** 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 10 -->
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 10 de 33 
 
@@ -355,13 +324,10 @@ Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Adminis
 |**Categories de destinataris de**<br>**comunicacions**<br>**Transferències internacionals**|-Altres administracions públiques competents en la matèria<br>-Tercers encarregats del tractament<br>-Usuaris del lloc web municipal, en relació a la publicitat activa<br>de la Llei 19/2014, del 29 de desembre, de transparència,<br>accés a la informació pública.<br>No es realitzen|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 11 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
 EXPEDIENT 
 
@@ -388,15 +354,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Categories de dades personals**|Dades identificatives:<br>-<br>Nom i cognoms|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 12 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 12 de 33 
 
@@ -411,15 +373,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Termini**<br>**previst**<br>**de**<br>**conservació**|En relació a la gestió dels procediments de contractació les<br>dades es conservaran mentre duri el procediment i, una vegada<br>finalitzat, mentre es puguin derivar obligacions legals o<br>responsabilitats derivades del procediment.<br>En relació al sistema de control i registre de les despeses i<br>ingressos i altres operacions econòmiques que realitza<br>l’ajuntament, les dades es conservaran mentre duri el període<br>de prescripció d’obligacions legals.<br>En relació a la gestió de proveïdors, les dades es conservaran<br>mentre es dugui a terme la relació contractual i, una vegada<br>finalitzat<br>aquest<br>període,<br>metre<br>es<br>poguessin<br>derivar<br>obligacions legals o responsabilitats derivades amb el<br>procediment.<br>Les dades seran conservades durant el termini necessari per<br>complir amb la finalitat per la qual van ser recollides i d’acord<br>amb els terminis previstos a les taules d’avaluació documental,<br>aprovades per la Comissió Nacional d’Accés, Avaluació i Tria<br>Documental o en la normativa de procediment administratiu i<br>d’arxiu històric.|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 13 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 13 de 33 
 
@@ -437,15 +395,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Categories de dades personals**|Dades identificatives:<br>-<br>Nom i cognoms<br>-<br>DNI/NIE/Passaport/Targeta de resident<br>-<br>Adreça postal<br>-<br>Adreça electrònica<br>-<br>Telèfon fix<br>-<br>Telèfon mòbil<br>-<br>Signatura manuscrita<br>-<br>Signatura electrònica<br>Dades de característiques personals<br>-<br>Dades familiars<br>-<br>Estat civil<br>-<br>Edat<br>-<br>Nacionalitat<br>Dades de circumstàncies socials:<br>-<br>Propietats o possessions<br>-<br>Matrícula vehicle<br>-<br>Situació familiar<br>Dades relatives a sancions i infraccions administratives:<br>-<br>Infraccions administratives|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 14 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 14 de 33 
 
@@ -472,15 +426,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Finalitats del tractament**|Registre de cens d’animals de companyia:<br>-<br>Registre d’animals domèstics i dels seus propietaris. Altes,<br>baixes i modificacions.<br>-<br>Control d’animals de companyia<br>-<br>Seguiment d’infraccions relacionades.<br>-<br>Consultes referents al cens d’animals domèstics<br>Registre d’animals perillosos:<br>-<br>Registre dels animals considerats potencialment perillosos<br>-<br>Control de les incidències i renovació de les llicències|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 15 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 15 de 33 
 
@@ -493,15 +443,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Categories de dades personals**|Dades identificatives:<br>-<br>Nom i cognoms<br>-<br>DNI/NIE/Passaport/Targeta de resident<br>-<br>Adreça postal<br>-<br>Adreça electrònica<br>-<br>Signatura manuscrita<br>-<br>Signatura electrònica<br>-<br>Telèfon fix<br>-<br>Telèfon mòbil<br>-<br>Imatge<br>-<br>Veu<br>Dades de característiques personals|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 16 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 16 de 33 
 
@@ -525,15 +471,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Finalitats del tractament**|-Gestió del cementiri municipal<br>-Gestió del transport públic<br>-Gestió i promoció de les activitats municipals (culturals,<br>esportives, entre d’altres)<br>-Gestió del servei de camp de futbol municipal, espai cobert,|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 17 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 17 de 33 
 
@@ -550,15 +492,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Termini previst de conservació**|Les dades seran conservades durant el termini necessari per<br>complir amb la finalitat per la qual van ser recollides i d’acord<br>amb els terminis previstos a les taules d’avaluació documental,<br>aprovades per la Comissió Nacional d’Accés, Avaluació i Tria<br>Documental o en la normativa de procediment administratiu i|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 18 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 18 de 33 
 
@@ -580,15 +518,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Categories de dades personals**|Dades identificatives:<br>-<br>Nom i cognoms<br>-<br>DNI/NIE/Passaport/Targeta de resident<br>-<br>Signatura manuscrita<br>-<br>Signatura electrònica<br>-<br>Telèfon fix<br>-<br>Telèfon mòbil<br>-<br>Targeta sanitària<br>-<br>Imatge<br>-<br>Veu<br>Dades de característiques personals:<br>-<br>Sexe<br>-<br>Dades familiars<br>-<br>Data de naixement<br>-<br>Lloc de naixement|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 19 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 19 de 33 
 
@@ -614,9 +548,7 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 
 <!-- pàgina 20 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
 EXPEDIENT 
 
@@ -644,15 +576,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Denominació de l’activitat del**|Declaració de béns i drets patrimonials, d’activitats, possibles|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 21 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 21 de 33 
 
@@ -671,15 +599,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Termini previst de conservació**|Les dades seran conservades durant el termini necessari per<br>complir amb la finalitat per la qual van ser recollides i d’acord<br>amb els terminis previstos a les taules d’avaluació documental,<br>aprovades per la Comissió Nacional d’Accés, Avaluació i Tria<br>Documental o en la normativa de procediment administratiu i<br>d’arxiu històric.|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 22 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 22 de 33 
 
@@ -698,15 +622,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Dades de categories especials**|No es tracten|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 23 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 23 de 33 
 
@@ -731,15 +651,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Categories de dades personals**|Dades identificatives:<br>-<br>Nom i cognoms<br>-<br>DNI/NIE/Passaport/Targeta de resident<br>-<br>Número de la Seguretat Social o mutualitat<br>-<br>Adreça postal<br>-<br>Adreça electrònica<br>-<br>Telèfon fix<br>-<br>Telèfon mòbil<br>-<br>Signatura manuscrita<br>-<br>Signatura electrònica<br>-<br>Imatge<br>-<br>Nom d’usuari|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 24 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 24 de 33 
 
@@ -755,15 +671,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Descripció**<br>**general**<br>**de**<br>**les**<br>**mesures**<br>**tècniques**<br>**i**<br>**organitzatives de seguretat**|Les activitats de tractament que duu a terme l’Ajuntament es<br>desenvolupen<br>tant<br>de<br>forma<br>automatitzada<br>com<br>no<br>automatitzada.<br>Les<br>mesures<br>de<br>seguretat<br>tècniques<br>i<br>organitzatives implantades s’adrecen a garantir, de forma<br>particular: el control d’accés físic als equipaments on es<br>processen les dades, el control dels suports que poden contenir<br>les dades personals, el control de l’emmagatzemament de les<br>dades, el control dels usuaris autoritzats a accedir a les dades i<br>del tipus d’accés que hi fan, el control de la transmissió de les<br>dades i el seu transport i el control de la disponibilitat i integritat<br>de les dades.|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 25 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 25 de 33 
 
@@ -784,15 +696,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Termini previst de conservació**|Les dades seran conservades durant el termini necessari per<br>complir amb la finalitat per la qual van ser recollides i d’acord<br>amb els terminis previstos a les taules d’avaluació documental,<br>aprovades per la Comissió Nacional d’Accés, Avaluació i Tria<br>Documental o en la normativa de procediment administratiu i|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 26 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 26 de 33 
 
@@ -815,15 +723,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Categories de dades personals**|Dades identificatives:<br>-<br>Nom i cognoms<br>-<br>Adreça postal<br>-<br>Adreça electrònica<br>-<br>Telèfon fix<br>-<br>Telèfon mòbil<br>-<br>Imatge<br>-<br>Veu<br>-<br>Nom d’usuari<br>-<br>Número de registre personal<br>-<br>Signatura manuscrita<br>-<br>Signatura electrònica<br>-<br>Matrícula<br>-<br>IP|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 27 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 27 de 33 
 
@@ -839,15 +743,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Descripció**<br>**general**<br>**de**<br>**les**|Les activitats de tractament que duu a terme l’Ajuntament es|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 28 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 28 de 33 
 
@@ -868,15 +768,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Categories de dades personals**|Dades identificatives:<br>-<br>Nom i cognoms<br>-<br>DNI/NIE/Passaport/Targeta de resident<br>-<br>Número de la seguretat social<br>-<br>Adreça postal<br>-<br>Adreça electrònica<br>-<br>Telèfon fix<br>-<br>Telèfon mòbil<br>-<br>Signatura manuscrita<br>-<br>Signatura electrònica|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 29 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 29 de 33 
 
@@ -895,15 +791,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Descripció**<br>**general**<br>**de**<br>**les**<br>**mesures**<br>**tècniques**<br>**i**<br>**organitzatives de seguretat**|Les activitats de tractament que duu a terme l’Ajuntament es<br>desenvolupen<br>tant<br>de<br>forma<br>automatitzada<br>com<br>no<br>automatitzada.<br>Les<br>mesures<br>de<br>seguretat<br>tècniques<br>i<br>organitzatives implantades s’adrecen a garantir, de forma<br>particular: el control d’accés físic als equipaments on es|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 30 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 30 de 33 
 
@@ -912,15 +804,11 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 
 processen les dades, el control dels suports que poden contenir les dades personals, el control de l’emmagatzemament de les dades, el control dels usuaris autoritzats a accedir a les dades i del tipus d’accés que hi fan, el control de la transmissió de les dades i el seu transport i el control de la disponibilitat i integritat de les dades. 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 31 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 31 de 33 
 
@@ -937,13 +825,10 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Dades**<br>**acadèmiques**<br>**o**<br>**professionals**|-Formació i titulacions<br>-Historial acadèmic<br>-Experiència professional|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 32 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
 EXPEDIENT 
 
@@ -965,20 +850,15 @@ SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:4
 |**Dades**<br>**de**<br>**categories**<br>**especials**|-Origen ètnic o racial<br>-Opinions polítiques<br>-Conviccions religioses o filosòfiques<br>-Afiliació sindical<br>-Dades genètiques<br>-Dades biomètriques<br>-Dades relatives a la salut<br>-Dades relatives a la vida sexual o les orientacions sexuals<br>-Dades relatives a condemnes i infraccions penals o<br>mesures connexes|
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 
 <!-- pàgina 33 -->
 
-ÒRGAN SECRETARIA INTERVENCIO 
 
-DOCUMENT DEC 
 
-EXPEDIENT 1274-000001-2024 
 
 Codi Segur de Verificació: a3401def-5265-41aa-af17-ed767b5cfd03 Origen: Administració Identificador document original: ES_L01082750_2024_21714896 Data d'impressió: 01/10/2024 12:01:11 Pàgina 33 de 33 
 
 - SIGNATURES 1.- Jordi Gros Roca (TCAT) (Secretari - Interventor), 30/09/2024 16:42 2.- Jose Antonio De la Mora Costas (TCAT) (Alcalde), 30/09/2024 19:52 3.- Ajuntament de Tavèrnoles. 2024DECR000142 30/09/2024 
 
 
-Plaça de l’Església núm. 1 08519 TAVÈRNOLES telf. 93 888 73 08 tavernoles@tavernoles.cat
 

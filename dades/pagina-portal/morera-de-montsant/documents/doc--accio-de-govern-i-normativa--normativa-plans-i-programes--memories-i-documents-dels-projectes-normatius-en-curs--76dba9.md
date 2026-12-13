@@ -84,8 +84,6 @@ Els arts. 49 de la LRBRL i 178 del TRLMRLC estableixen el procediment per l'apro
 2/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 3 -->
@@ -117,8 +115,6 @@ S'adjunta al present informe la documentació que es detalla a continuació:
 3/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 4 -->
@@ -172,8 +168,6 @@ Article 21. Mecanismes d'identificació i signatura per a l'autenticació de la 
 4/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 5 -->
@@ -235,8 +229,6 @@ Article 46. Límits a l’accés i accés parcial 35
 5/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 6 -->
@@ -294,8 +286,6 @@ L’aprovació de les Lleis 39/2015, d'1 d'octubre, de procediment administratiu
 6/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 7 -->
@@ -321,8 +311,6 @@ L'ordenança també es fonamenta en el previst en l’article 70 bis 3) de la LR
 7/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 8 -->
@@ -366,8 +354,6 @@ Als efectes d’aquesta ordenança s’entén per:
 8/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 9 -->
@@ -399,8 +385,6 @@ Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 9/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 10 -->
@@ -432,8 +416,6 @@ Per mitjà de la seu electrònica es realitzaran totes les actuacions i tràmits
 10/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 11 -->
@@ -473,8 +455,6 @@ c) Les entitats privades que percebin subvencions o ajuts públics de més de 10
 11/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 12 -->
@@ -518,8 +498,6 @@ c) Principi de neutralitat tecnològica: Per a la realització de les actuacions
 12/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 13 -->
@@ -553,8 +531,6 @@ D’acord amb la informació i les dades què disposa, l’ens local pot promour
 13/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 14 -->
@@ -594,8 +570,6 @@ i) Dret a fer propostes d’actuació o millora i suggeriments, i a participar e
 14/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 15 -->
@@ -635,8 +609,6 @@ L'avís legal ha d'informar a les persones usuàries sobre la disponibilitat de 
 15/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 16 -->
@@ -676,8 +648,6 @@ f) Qualsevol altre canal mitjançant el qual es pugui identificar la ciutadania 
 16/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 17 -->
@@ -731,8 +701,6 @@ g) La relació actualitzada de les actuacions administratives automatitzades vin
 17/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 18 -->
@@ -786,8 +754,6 @@ m) Accés al Catàleg de dades i documents interoperables.
 18/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 19 -->
@@ -825,8 +791,6 @@ S’emetrà un rebut consistent en una còpia autenticada del document de què e
 19/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 20 -->
@@ -864,8 +828,6 @@ d) Garantir amb els recursos disponibles un punt d’accés digital per la ciuta
 20/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 21 -->
@@ -903,8 +865,6 @@ f) Realitzar notificacions per compareixença espontània de la persona interess
 21/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 22 -->
@@ -942,8 +902,6 @@ L’accés és a través de la seu electrònica i requereix la identificació el
 22/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 23 -->
@@ -983,8 +941,6 @@ e) En tot cas, l’ús de la cartera europea d’identitat digital de les person
 23/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 24 -->
@@ -1020,8 +976,6 @@ e) Certificats de representant de persona jurídica, amb caràcter restrictiu i 
 24/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 25 -->
@@ -1063,8 +1017,6 @@ c) Un poder per la realització de determinats tràmits especificats al poder.
 25/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 26 -->
@@ -1104,8 +1056,6 @@ c) Qui exerceixi una activitat professional per a la qual es requereixi la col·
 26/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 27 -->
@@ -1145,8 +1095,6 @@ Article 27. Comunicacions electròniques
 27/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 28 -->
@@ -1180,8 +1128,6 @@ Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 28/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 29 -->
@@ -1213,8 +1159,6 @@ Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 29/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 30 -->
@@ -1256,8 +1200,6 @@ i) El catàleg de serveis, procediments i tràmits.
 30/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 31 -->
@@ -1293,8 +1235,6 @@ A través de la plataforma de serveis digitals de la Diputació de Tarragona es 
 31/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 32 -->
@@ -1332,8 +1272,6 @@ Aquest compte de correu electrònic corporatiu serà l’utilitzat per part de l
 32/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 33 -->
@@ -1371,8 +1309,6 @@ a) Coordinar, donar suport i assessorar als òrgans i les unitats de l’ens loc
 33/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 34 -->
@@ -1416,8 +1352,6 @@ Article 44. Obligacions de publicitat activa
 34/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 35 -->
@@ -1453,8 +1387,6 @@ Article 46. Límits a l’accés i accés parcial
 35/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 36 -->
@@ -1496,8 +1428,6 @@ f) Quan la informació s'hagi facilitat de manera anonimitzada o pseudonimitzada
 36/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 37 -->
@@ -1531,8 +1461,6 @@ Article 49. Portal de dades obertes
 37/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 38 -->
@@ -1566,8 +1494,6 @@ Article 52. Foment del govern obert per mitjans electrònics
 38/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 39 -->
@@ -1607,8 +1533,6 @@ Article 54. Registre municipal de sistemes d’intel·ligència artificial
 39/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 40 -->
@@ -1658,8 +1582,6 @@ l) Adoptar les mesures de seguretat necessàries d’acord amb el que estableix
 40/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 41 -->
@@ -1703,8 +1625,6 @@ DISPOSICIONS DEROGATÒRIES
 41/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 
 <!-- pàgina 42 -->
@@ -1732,7 +1652,5 @@ Meritxell Martorell Porqueres
 42/42 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Meritxell Martorell Porqueres - DNI ** (TCAT) el dia 31/03/2026 a les 11:36:44
 ```
 

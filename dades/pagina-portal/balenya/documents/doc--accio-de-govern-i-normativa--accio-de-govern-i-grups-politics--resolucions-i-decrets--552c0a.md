@@ -88,13 +88,11 @@ QUART: Desestimar pel que fa als mitjans de prova proposats per l’empresa OBRE
 
 CINQUÈ: Requerir a l’empresa OBRES I SERVEIS ROIG S.A a que aporti els documents proposats en la prova “Més documental” consistents en el certificat del cap de producció de l’obra; les fotografies de l’obra on s’aprecia l’estricte compliment de les mesures de seguretat i la manifestació escrita del Sr. A.G. , testimoni directe dels fets i operari de l’empresa subcontractada, en un termini no superior a 15 dies per aportar aquesta documentació a l’Ajuntament. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
 SISÈ: Notificar el present acord a la Sra. G.A.C. i a l’empresa OBRES I SERVEIS ROIG SA. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -303,7 +301,6 @@ Pressupost d’obres: 1.700’00 € Impost construccions, obres (3% pressupost)
 
 Segon.- Notificar aquest acord als interessats. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 11 -->
 
@@ -336,13 +333,11 @@ HE RESOLT:
 
 **Primer.-** Imposar a F.L.L , la sanció de 600 euros per la denúncia per infracció de l’Art. 11. 01. A. 1, no identificar el conductor del vehicle en el moment de la infracció, havent estat requerit; al precepte del Text articulat de la Llei sobre trànsit, circulació de vehicles a motor i seguretat vial i al corresponent Reglament General de Circulació, que obren l’expedient i forma part integrant d’aquesta resolució. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 12 -->
 
 **Segon.-** Comunicar la present resolució a l’ORGT de Barcelona a efectes que es comuniqui a l’interessat la resolució adoptada, assabentant-lo de la via de recurs adient i el termini i forma de pagament de la multa en període voluntari. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 13 -->
 
@@ -402,7 +397,6 @@ L’instructor que sota signa, després d’haver valorat conjuntament, d’acor
 
 Atès que la Sra. M.S.P.  formula al·legacions fora del termini de cinc dies posterior a la notificació de l’acord d’incoació. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 15 -->
 
@@ -422,7 +416,6 @@ Primer. ANUL·LAR la sanció imposada al Sr./Sra. J.M.E  per una infracció lleu
 
 Segon. Notificar la present proposta definitiva de resolució a la persona interessada als efectes de deixar sense efecte la sanció. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 16 -->
 
@@ -451,11 +444,9 @@ Atès que de l’informe de la Guàrdia Municipal se’n desprèn que:
 
 ..Que l’àrea d’aportació està degudament senyalitzada, exposant clarament els residus que s’hi poden dipositar i els residus que no estan permesos. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 17 -->
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 18 -->
 
@@ -473,7 +464,6 @@ Atès que de l’expedient no es desprèn que els fets constitutius hagin causat
 
 Primer. CONCEDIR al Sr./Sra. J.A.F.  una pròrroga de 20 dies naturals per identificar la persona que conduïa el vehicle, en el cas que no sigui el mateix interessat. La identificació del conductor la podeu fer presentant instància genèrica electrònica (www.balenya.cat) o presencial a les oficines de l’Ajuntament. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 19 -->
 
@@ -485,7 +475,6 @@ Així mateix, s’adverteix a la persona interessada de la possibilitat de recon
 
 En aquest cas, la quantia de la multa ascendeix a un total de 40,00 euros (quaranta euros). 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 20 -->
 
@@ -518,7 +507,6 @@ HE RESOLT:
 
 **Primer.-** Imposar a V..S., la sanció de 500 euros per la denúncia per infracció de l’Art. 003. 01. . 19, conduir de forma temerària, conduir a gran velocitat en una via limitada a 30 km/h posant en risc el mateix conductor, ocupants i usuaris de la via i circular amb una roda punxada; al precepte del Text articulat de la Llei sobre 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 21 -->
 
@@ -526,7 +514,6 @@ trànsit, circulació de vehicles a motor i seguretat vial i al corresponent Reg
 
 **Segon.-** Comunicar la present resolució a l’ORGT de Barcelona a efectes que es comuniqui a l’interessat la resolució adoptada, assabentant-lo de la via de recurs adient i el termini i forma de pagament de la multa en període voluntari. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 22 -->
 
@@ -592,7 +579,6 @@ L’instructor que sota signa, després d’haver valorat conjuntament, d’acor
 
 Atès que la Sra. M.S.P.  formula al·legacions fora del termini de cinc dies posterior a la notificació de l’acord d’incoació. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 24 -->
 
@@ -612,7 +598,6 @@ Primer. ANUL·LAR la sanció imposada al Sr./Sra. J.M.E. r per una infracció ll
 
 Segon. Notificar la present proposta definitiva de resolució a la persona interessada als efectes de deixar sense efecte la sanció. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 25 -->
 
@@ -649,7 +634,6 @@ Objecte: c/Doctor Fleming núm. 9
 
 Segon.- Notificar aquest acord a la interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 26 -->
 
@@ -682,7 +666,6 @@ La ubicació i horari de funcionament de les diferents parades autoritzades s’
 
 Els sol·licitants han d’estar donats d’alta a l’Impost sobre **Activitats Econòmiques** en l’epígraf corresponent, donats d’alta al règim corresponent de la **Seguretat Social** i han de tenir concertada una **assegurança de responsabilitat civil** per l’atracció que es pretén instal·lar. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 27 -->
 
@@ -716,7 +699,6 @@ Parets revestides de rajola o materials rentables fins a una alçada mínima de 
 
 Combustibles: Sòlid: si les masses estan en contacte amb els fums o gasos, aquests hauran de ser de tal naturalesa que no puguin originar cap contaminació. Queda prohibit 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 28 -->
 
@@ -734,7 +716,6 @@ Espai per a emmagatzemar productes i estris de la neteja.
 
 S’haurà d’acreditar formació en manipulació d’aliments. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 29 -->
 
@@ -784,7 +765,6 @@ PRIMER.- Procedir al retorn de la fiança per reposició de paviment, sol.licita
 
 SEGON.- Notificar el present acord a l’interessat. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 31 -->
 
@@ -878,7 +858,6 @@ _No obstant, es recorda que els captadors o els panells s’han d’ubicar adoss
 
 _En conseqüència s’informa FAVORABLEMENT, amb els següents condicionants:_ 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 34 -->
 
@@ -900,7 +879,6 @@ Objecte: Avinguda Osona núm. 15
 
 Segon.- Notificar aquest acord a l’interessat. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 35 -->
 
@@ -941,7 +919,6 @@ _No obstant, es recorda que els captadors o els panells s’han d’ubicar adoss
 
 _En conseqüència s’informa FAVORABLEMENT, amb els següents condicionants:_ 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 36 -->
 
@@ -965,7 +942,6 @@ Objecte: c/Sant Josep, 17
 
 Segon.- Notificar aquest acord a l’interessat. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 37 -->
 
@@ -1006,7 +982,6 @@ _No obstant, es recorda que els captadors o els panells s’han d’ubicar adoss
 
 _En conseqüència s’informa FAVORABLEMENT, amb els següents condicionants:_ 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 38 -->
 
@@ -1030,7 +1005,6 @@ Objecte: c/Verge de Núria núm. 13
 
 Segon.- Notificar aquest acord als interessats. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 39 -->
 
@@ -1061,7 +1035,6 @@ Tots els preceptes habiliten a la corporació municipal a instruir l’expedient
 
 També és d’aplicació el què preveu el Decret de la Generalitat de Catalunya, número 278/1993 de 9 de novembre, regulador del procediment administratiu sancionador que els òrgans de l’Administració de la Generalitat han d’aplicar, d’acord amb la normativa estatal i que, alhora és d’aplicació supletòria pels ens locals de Catalunya, en defecte total o parcial dels procediments sancionadors específics regulats en ordenaments sectorials o en les 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 40 -->
 
@@ -1099,7 +1072,6 @@ Per tot això,
 
 **Primer.- INCOAR** expedient sancionador, en una quantia entre 50,00€ i 100,00€ al Sr/a. J.C.N. , amb DNI ***8434**, amb domicili al carrer Sant Valentí, 13 de la localitat de Tiana per dipositar andròmines, residus, fora dels llocs determinats (contenidors, papereres, deixalleria) constituint aquests fets una infracció lleu prevista a l’article 87.24 de l’Ordenança reguladora de civisme que s’ha de tramitar mitjançant el procediment ordinari previst a la llei 39/2015 de Procediment Administratiu Comú. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 41 -->
 
@@ -1111,7 +1083,6 @@ Tanmateix, d’acord amb l’article 64.2.f) de la Llei 39/2015, en el cas que n
 
 Així mateix, s’adverteix a la persona interessada de la possibilitat de reconèixer la seva responsabilitat i fer el pagament de manera voluntària, fet que implicarà una reducció del 20% sobre l’import de la sanció, per cadascun dels conceptes, que poden ser acumulables (40%), d’acord amb l’article 85 de la Llei 39/2015, d’1 d’octubre, de procediment administratiu comú de les administracions públiques. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 42 -->
 
@@ -1144,7 +1115,6 @@ Atès que de l’informe de la Guàrdia Municipal emès en data 22 de març de 2
 
 “Referent a l’al·legació presentada en data 26 d’octubre de 2021 per la Sr./Sra. AA.A.L. Lozano amb DNI núm. ***9694**, sobre l’expedient sancionador amb número X2021000680, aquests serveis manifesten el que segueix: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 43 -->
 
@@ -1166,7 +1136,6 @@ Així mateix, s’adverteix a la persona interessada de la possibilitat de recon
 
 En aquest cas, la quantia de la multa ascendeix a un total de 240,00€ (dos-cents quaranta euros). 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 44 -->
 
@@ -1203,7 +1172,6 @@ L’instructor que sota signa, després d’haver valorat conjuntament, d’acor
 
 Atès que la Sra. M.S.P.  formula al·legacions fora del termini de cinc dies posterior a la notificació de l’acord d’incoació. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 45 -->
 
@@ -1223,7 +1191,6 @@ Primer. ANUL·LAR la sanció imposada al Sr./Sra. J.M.E.  per una infracció lle
 
 Segon. Notificar la present proposta definitiva de resolució a la persona interessada als efectes de deixar sense efecte la sanció. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 46 -->
 

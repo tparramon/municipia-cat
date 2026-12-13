@@ -61,7 +61,6 @@ Plaça de l’Església, 10  –  08183 GRANERA  –  Tel. 93 866 81 52  –  Fa
 
 ### D E 
 
-G R A N E R A 
 
 Tal i com s’estableix en l’article 42 del Reglament d’Organització i Règim jurídic de les Corporacions Locals, l’Alcalde ha de donar compte de les resolucions que ha dictat des de la darrera sessió ordinària per tal que els regidors/es coneguin el desenvolupament de l’Administració municipal als efectes de control i fiscalització dels òrgans de govern, previst en els articles 22.2.a i 46.2 e de la Llei de Bases de Règim Local i 50.2 a de la llei Municipal de Catalunya. 
 
@@ -89,15 +88,11 @@ Davant l’existència de les despeses que no es poden demorar fins a l’exerci
 
 Atès l’informe de Secretaria de data 18 de gener de 2017 sobre la Legislació aplicable i el procediment a seguir, atesa la Memòria d’Alcaldia i l’informe d’Intervenció de data 18 de gener de 2017, així com el certificat de disponibilitat de crèdit a minorar. 
 
-Plaça de l’Església, 10  –  08183 GRANERA  –  Tel. 93 866 81 52  –  Fax 93 866 81 52  –  granera@diba.cat
 
 <!-- pàgina 3 -->
 
-A J U N T A M E N T 
 
-D E 
 
-G R A N E R A 
 
 Atès l’informe – proposta de resolució emès per la secretaria, l’alcalde proposa al Ple l’aprovació del següent: 
 
@@ -123,15 +118,11 @@ Atès l’informe – proposta de resolució emès per la secretaria, l’alcald
 
 **SEGON.** Exposar aquest expedient al públic mitjançant anunci en el Butlletí Oficial de la Província, per quinze dies, durant els quals els interessats<sup>1</sup> podran examinar-lo i presentar reclamacions davant el Ple. L’expedient es considerarà definitivament aprovat si durant 
 
-Plaça de l’Església, 10  –  08183 GRANERA  –  Tel. 93 866 81 52  –  Fax 93 866 81 52  –  granera@diba.cat
 
 <!-- pàgina 4 -->
 
-A J U N T A M E N T 
 
-D E 
 
-G R A N E R A 
 
 l’esmentat termini no es presenten reclamacions; en cas contrari, el Ple disposarà d’un termini d’un mes per a resoldre-les. 
 
@@ -167,15 +158,11 @@ Primer.- Informar favorablement el Compte de la Gestió Recaptatòria de l’exe
 
 Segon. Trametre aquesta resolució a l’Organisme de Gestió Tributària. 
 
-Plaça de l’Església, 10  –  08183 GRANERA  –  Tel. 93 866 81 52  –  Fax 93 866 81 52  –  granera@diba.cat
 
 <!-- pàgina 5 -->
 
-A J U N T A M E N T 
 
-D E 
 
-G R A N E R A 
 
 Sotmesa la proposta a votació aquesta es va aprovar per unanimitat dels assistents. 
 
@@ -209,15 +196,11 @@ ACORD
 
 Sotmesa la proposta a votació aquesta es va aprovar per unanimitat dels assistents. 
 
-Plaça de l’Església, 10  –  08183 GRANERA  –  Tel. 93 866 81 52  –  Fax 93 866 81 52  –  granera@diba.cat
 
 <!-- pàgina 6 -->
 
-A J U N T A M E N T 
 
-D E 
 
-G R A N E R A 
 
 - 7.- Precs i preguntes 
 
@@ -229,4 +212,3 @@ La secretària
 
 Vist i plau L’alcalde 
 
-Plaça de l’Església, 10  –  08183 GRANERA  –  Tel. 93 866 81 52  –  Fax 93 866 81 52  –  granera@diba.cat

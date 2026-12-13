@@ -73,7 +73,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -134,7 +133,6 @@ Página 2 de 18
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -175,7 +173,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -232,7 +229,6 @@ Página 4 de 18
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ EXTRAORDINARI URGENT 04_08_2022 _03102022** 
 
@@ -285,7 +281,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ EXTRAORDINARI URGENT 04_08_2022 _03102022** 
 
@@ -340,7 +335,6 @@ Página 6 de 18
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ EXTRAORDINARI URGENT 04_08_2022 _03102022** 
 
@@ -383,7 +377,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -436,7 +429,6 @@ Página 8 de 18
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -505,7 +497,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -560,7 +551,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -611,7 +601,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ EXTRAORDINARI URGENT 04_08_2022 _03102022** 
 
@@ -651,7 +640,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ EXTRAORDINARI URGENT 04_08_2022 _03102022** 
 
@@ -710,7 +698,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ EXTRAORDINARI URGENT 04_08_2022 _03102022** 
 
@@ -761,7 +748,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -808,7 +794,6 @@ Página 15 de 18
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -857,7 +842,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -912,7 +896,6 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 

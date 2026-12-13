@@ -53,7 +53,6 @@ JGL190521
 
 <!-- pàgina 2 -->
 
-JGL190521 
 
 # **<mark>1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ</mark>** 
 
@@ -78,7 +77,6 @@ Aprovar la relació R-O-2021-4 de reconeixement d'obligacions comptables de la n
 
 <!-- pàgina 3 -->
 
-JGL190521 
 
 
 <mark>- Autoritzar a càrrec de l’aplicació pressupostària 3422-21200 “Manteniment Instal·lacions Esportives" del pressupost prorrogat del 2020, una despesa de 2.492,60 euros, (IVA inclòs) a NETEJA I MANTENIMENT D'EDIFICIS I INSTAL·LACIONS S.L, per la reparació de la sala de màquines de la Piscina Municipal.   (Exp. 1295/21)</mark> 
@@ -104,7 +102,6 @@ JGL190521
 
 <!-- pàgina 4 -->
 
-JGL190521 
 
 
 **<mark>- Exp. 1339/21.-</mark>** <mark>Autoritzar a xxx, per realitzar a la finca sita al Cr. Rovira i Virgili, xx, treballs consistents en la reforma del bany.</mark> 
@@ -131,7 +128,6 @@ Atenent l’ofici rebut de la Direcció General de Centres Públics del Departam
 
 <!-- pàgina 5 -->
 
-JGL190521 
 
 2.- Autoritzar la Sra. Alcaldessa Presidenta, Marta Martorell Camps , per signar quants documents siguin necessaris per a l’efectiu compliment de l’anterior acord. 
 
@@ -153,7 +149,6 @@ Atenent l’ofici rebut de la Direcció General de Centres Públics del Departam
 
 <!-- pàgina 6 -->
 
-JGL190521 
 
 - Aprovar la següent liquidació: 
 
@@ -179,7 +174,6 @@ Amb aquests antecedents, i a proposta dels departaments de promoció econòmica 
 
 <!-- pàgina 7 -->
 
-JGL190521 
 
 2.- Autoritzar una despesa de 363 euros, a favor de la Confederació, corresponents a la quota anual, a càrrec de l’aplicació pressupostària 439122614 “Promoció al comerç local”. 
 
@@ -199,7 +193,6 @@ JGL190521
 
 <!-- pàgina 8 -->
 
-JGL190521 
 
 <mark>"Prestació Serveis Assistencials".</mark> 
 
@@ -224,7 +217,6 @@ _3.- Autoritzar la Sra. Alcaldessa Presidenta, Marta Martorell Camps per signar 
 
 <!-- pàgina 9 -->
 
-JGL190521 
 
 Atès que des dels serveis tècnics corresponents s’han detectat errors en les bases inicials i se n’han redactat unes de noves, s’acorda: 
 
@@ -248,7 +240,6 @@ Atès que des dels serveis tècnics corresponents s’han detectat errors en les
 
 <!-- pàgina 10 -->
 
-JGL190521 
 
 <mark>Vist allò que estableixen els articles 25 a 27 de la Refosa vigent a Catalunya en matèria de Funció Pública, aprovada per Decret legislatiu 1/1997, de 31 d’octubre i els articles 56 i següents del Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglament del Personal al Servei de les Entitats Locals.</mark> 
 
@@ -270,7 +261,6 @@ JGL190521
 
 <!-- pàgina 11 -->
 
-JGL190521 
 
 <mark>3.- Remetre una còpia de la resolució a la Direcció General d’Administració Local del Departament de Governació de la Generalitat de Catalunya.</mark> 
 

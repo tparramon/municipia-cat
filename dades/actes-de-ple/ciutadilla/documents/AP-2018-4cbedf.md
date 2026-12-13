@@ -71,7 +71,6 @@ Pàgina 1 de 12
 <!-- pàgina 2 -->
 
 ```
-Acta Ple 12 de setembre de 2018
 ```
 
 
@@ -105,12 +104,10 @@ Per unanimitat és aprovada l’acta del ple ordinari del 18 de juliol de 2018, 
 |101|19/07/2018|Concessióllicència obres 06/18|
 
 
-Pàgina 2 de 12
 
 <!-- pàgina 3 -->
 
 ```
-Acta Ple 12 de setembre de 2018
 ```
 
 
@@ -151,12 +148,10 @@ Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla
 
 Pel Decret de l’Alcaldia de data 14 d’agost de 2018 s’inicia l’expedient per a l’aprovació de la modificació de crèdit número cinc mitjançant transferència de crèdit com a 
 
-Pàgina 3 de 12
 
 <!-- pàgina 4 -->
 
 ```
-Acta Ple 12 de setembre de 2018
 ```
 
 
@@ -193,12 +188,10 @@ Per tot això, es **PROPOSA** l’aprovació de l’acord següent:
 
 **SEGON.-** Exposar aquest expedient al públic mitjançant anunci inserit en el Butlletí Oficial de la Província, pel termini de quinze dies, durant els quals els interessats posaran examinar-ho i presentar reclamacions davant el Ple. L'expedient es considerarà definitivament aprovat si durant el citat termini no s'haguessin presentat reclamacions; en cas contrari, el Ple disposarà d'un termini d'un mes per resoldre-les. 
 
-Pàgina 4 de 12
 
 <!-- pàgina 5 -->
 
 ```
-Acta Ple 12 de setembre de 2018
 ```
 
 
@@ -220,12 +213,10 @@ En l’expedient relatiu a l’adopció de model de **control intern simplificat
 
 **4.** Per l’Alcaldia, en Resolució de data 26 de juliol de 2018, s’ha disposat la formació d’Expedient per a, conforme l’article 13.1 del Reial decret 424/2017, de 28 d'abril, pel qual es regula el règim jurídic del control intern en les entitats del Sector Públic Local, la implantació, en el seu cas, del règim de fiscalització i intervenció limitada prèvia de requisits bàsics en quan a les despeses i obligacions, respecte 
 
-Pàgina 5 de 12
 
 <!-- pàgina 6 -->
 
 ```
-Acta Ple 12 de setembre de 2018
 ```
 
 
@@ -257,12 +248,10 @@ Està constituïda bàsicament per les següents normes :
 
 **Tercer .-** D’adopció del règim de **fiscalització i intervenció limitada prèvia** de requisits bàsics per a l’exercici de la funció interventora sobre despeses i obligacions, en els termes que preveu l’article 13.1 de l’esmentat Reial Decret 424/2017, de 28 d’abril, i respecte dels extrems fixats per l'Acord del Consell de Ministres previst en 
 
-Pàgina 6 de 12
 
 <!-- pàgina 7 -->
 
 ```
-Acta Ple 12 de setembre de 2018
 ```
 
 
@@ -292,12 +281,10 @@ Cal tenir presents els articles 208 a 212 del Reial decret legislatiu 2/2004, de
 
 Per tot això, es **PROPOSA** l’aprovació de l’acord següent: 
 
-Pàgina 7 de 12
 
 <!-- pàgina 8 -->
 
 ```
-Acta Ple 12 de setembre de 2018
 ```
 
 
@@ -327,12 +314,10 @@ Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla
 
 Sotmès l’assumpte a votació, el ple de l’ajuntament, **APROVA** per unanimitat (4 vots) la proposta en tots els seus termes. 
 
-Pàgina 8 de 12
 
 <!-- pàgina 9 -->
 
 ```
-Acta Ple 12 de setembre de 2018
 ```
 
 
@@ -376,7 +361,6 @@ Sotmès l’assumpte a votació, el ple de l’ajuntament, **APROVA** per unanim
 <!-- pàgina 10 -->
 
 ```
-Acta Ple 12 de setembre de 2018
 ```
 
 
@@ -404,12 +388,10 @@ Així mateix, estarà a la disposició dels interessats a la seu electrònica d'
 
 Sotmès l’assumpte a votació, el ple de l’ajuntament, **APROVA** per unanimitat (4 vots) la proposta en tots els seus termes. 
 
-Pàgina 10 de 12
 
 <!-- pàgina 11 -->
 
 ```
-Acta Ple 12 de setembre de 2018
 ```
 
 
@@ -449,12 +431,10 @@ Així mateix, estarà a la disposició dels interessats a la seu electrònica d'
 
 **TERCER.** Considerar, en el cas que no es presentessin reclamacions a l'expedient, en el termini anteriorment indicat, que l'Acord és definitiu, sobre la base de l'article 17.3 del Text Refós de la Llei Reguladora de les Hisendes Locals, aprovat pel Reial decret Legislatiu 2/2004, de 5 de març. 
 
-Pàgina 11 de 12
 
 <!-- pàgina 12 -->
 
 ```
-Acta Ple 12 de setembre de 2018
 ```
 
 
@@ -480,4 +460,3 @@ Núria Pérez Simó
 
 Vist i plau L’Alcalde-President, CPISR-1 C Firmado digitalmente por Òscar CPISR-1 C Òscar Martínez i Martínez i Agustí Fecha: 2018.09.13 Agustí 20:19:13 +02'00' Òscar Martínez i Agustí 
 
-Pàgina 12 de 12

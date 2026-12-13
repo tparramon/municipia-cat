@@ -68,7 +68,6 @@ VII.- Que el Departament de Drets Socials i el Consell Comarcal del Vallès Occi
 
 b) -2025 preveu que el Consell Comarcal subscrigui amb cadascun dels ajuntaments que presten els serveis bàsica un conveni que contingui, com a mínim, les condicions  que figuren en el mateix. VIII.els fons Next Generation EU (NGEU), que són els fons creats per la UE per ajudar a mitigar l'impacte econòmic i social de la pandèmia de COVID-19 i fer que les economies i societats europees siguin més sostenibles i resilients. Aquests fons han estat aprovats mitjançant el 
 
-Carretera N-150, km. 15 - 08227 - Terrassa · Tel. 93 727 35 34 <u>ccvoc@ccvoc.cat</u> - consellvallesoccidental.cat
 
 <!-- pàgina 3 -->
 
@@ -90,7 +89,6 @@ X.- Que per tal de fer extensius aquests criteris i condicions de col·laboraci�
 
 integrat pel personal professional necessari per al compliment de llurs funcions, amb teleassistèn adolescents. 
 
-Carretera N-150, km. 15 - 08227 - Terrassa · Tel. 93 727 35 34 <u>ccvoc@ccvoc.cat</u> - consellvallesoccidental.cat
 
 <!-- pàgina 4 -->
 
@@ -122,7 +120,6 @@ servei, donant preferència a la dotació de serveis a tot el territori.
 
 _onificació, ubicació, prestació i gestió dels normes de coordinació dictades pel Govern_ 
 
-Carretera N-150, km. 15 - 08227 - Terrassa · Tel. 93 727 35 34 <u>ccvoc@ccvoc.cat</u> - consellvallesoccidental.cat
 
 <!-- pàgina 5 -->
 
@@ -156,7 +153,6 @@ s per orientar la
 
 gestió digital dels serveis socials locals, com a eina bàsica de treball. Aquest servei permet gestionar bona part de les matèries que es porten a terme des de l , mentre el Departament de Drets Socials no adopti alguna altra eina de gestió. 
 
-Carretera N-150, km. 15 - 08227 - Terrassa · Tel. 93 727 35 34 <u>ccvoc@ccvoc.cat</u> - consellvallesoccidental.cat
 
 <!-- pàgina 6 -->
 
@@ -197,7 +193,6 @@ garantir el funcionament descentralitzat dels equips bàsics i especialitzats al
 
 - Informar al Consell Comarcal del llistat del personal que ha de constar com a usuari dels serveis socials amb accés al programa Hèstia, juntament amb la 
 
-Carretera N-150, km. 15 - 08227 - Terrassa · Tel. 93 727 35 34 <u>ccvoc@ccvoc.cat</u> - consellvallesoccidental.cat
 
 <!-- pàgina 7 -->
 
@@ -232,7 +227,6 @@ per la complimentar les dades del Lsocial tota la informació requerida de cada 
 
 el present conveni, determinarà la resolució del present conveni de col·laboració, previ 
 
-Carretera N-150, km. 15 - 08227 - Terrassa · Tel. 93 727 35 34 <u>ccvoc@ccvoc.cat</u> - consellvallesoccidental.cat
 
 <!-- pàgina 8 -->
 
@@ -263,7 +257,6 @@ Els termes del present conveni podran ser modificats per acord unànime de les p
 
 objecte o per incórrer en causa de resolució. 
 
-Carretera N-150, km. 15 - 08227 - Terrassa · Tel. 93 727 35 34 <u>ccvoc@ccvoc.cat</u> - consellvallesoccidental.cat
 
 <!-- pàgina 9 -->
 
@@ -299,7 +292,6 @@ cció contenciosa
 
 administrativa, de conformitat amb les previsions contingudes en la Llei 29/1998 de 13 de Juliol. 
 
-Carretera N-150, km. 15 - 08227 - Terrassa · Tel. 93 727 35 34 <u>ccvoc@ccvoc.cat</u> - consellvallesoccidental.cat
 
 <!-- pàgina 10 -->
 
@@ -323,4 +315,3 @@ I en prova de conformitat, se signa el present Conveni, en la data de la darrera
 El President del Alcalde Consell Comarcal del Vallès Occidental Ajuntament de Gallifa Secretària accidental del Secretària accidental municipal Consell Comarcal del Vallès Occidental Ajuntament de Gallifa 
 
 
-Carretera N-150, km. 15 - 08227 - Terrassa · Tel. 93 727 35 34 <u>ccvoc@ccvoc.cat</u> - consellvallesoccidental.cat

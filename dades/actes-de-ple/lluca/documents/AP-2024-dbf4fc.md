@@ -122,7 +122,6 @@ Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimit
 
 Vist que el procediment d’aprovació dels projectes d’obres locals requereix, segons l’article 37 del Decret 179/1995, de 13 de juny, pel qual s'aprova el Reglament d'obres, activitats i serveis dels ens locals (ROAS), la seva aprovació inicial, la submissió a informació pública per un període mínim de trenta dies i l’aprovació definitiva, sense que es pugui aplicar en el present cas el procediment abreujat, propi de les obres de reparacions menors i de conservació i manteniment a què fan referència els articles 34, 35.2 i 37.6 del ROAS. 
 
-CODI DE L’EXPEDIENT: 19  NOM DE L’EXPEDIENT: Sessió PLE-29/01/2024-1
 
 <!-- pàgina 3 -->
 
@@ -177,11 +176,9 @@ Les modificacions pressupostàries per transferència entre diferents grups de f
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/1** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/1_PLE 29 DE GENER DE 2024_31012024** 
 
@@ -223,15 +220,12 @@ Cal tenir en compte l’article 165.1 del TRLRHL, amb relació als articles 3 i 
 
 Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimitat dels assistentes amb el següent resultat: 3 vots a favor del Grup Polític Independents per Lluçà i Santa Eulàlia-Acord Municipal. No s'han produït abstencions. No hi ha vots en contra. 
 
-CODI DE L’EXPEDIENT: 19  NOM DE L’EXPEDIENT: Sessió PLE-29/01/2024-1
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/1** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/1_PLE 29 DE GENER DE 2024_31012024** 
 
@@ -278,15 +272,12 @@ A tal efecte, es proposa al ple l’adopció dels següents
 
 **CINQUÉ.-** De conformitat amb allò establert al plec de clàusules administratives particulars, fixar en VINT DIES naturals el termini de presentació de les ofertes, comptadors des de la publicació al perfil del contractant i al tauler d’anuncis de l’ajuntament. 
 
-CODI DE L’EXPEDIENT: 19  NOM DE L’EXPEDIENT: Sessió PLE-29/01/2024-1
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/1** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/1_PLE 29 DE GENER DE 2024_31012024** 
 
@@ -327,15 +318,12 @@ Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimit
 
 - 2- SERVEIS INTEGRALS DE MANTENIMENT RUBATEC S.A. 
 
-CODI DE L’EXPEDIENT: 19  NOM DE L’EXPEDIENT: Sessió PLE-29/01/2024-1
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/1** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/1_PLE 29 DE GENER DE 2024_31012024** 
 
@@ -382,7 +370,6 @@ Article 153 i 220 de la LCSP pel que fa a la formalització dels contractes admi
 
 L’Acord marc té com a objecte la regulació de les condicions en què tindran lloc els subministraments i/o obres d’instal·lació d’equips per a la generació d’energia solar fotovoltaica en els béns de domini públic i/o patrimonials de les entitats locals de Catalunya  destinatàries d’aquest Acord marc. 
 
-CODI DE L’EXPEDIENT: 19  NOM DE L’EXPEDIENT: Sessió PLE-29/01/2024-1
 
 <!-- pàgina 8 -->
 
@@ -430,15 +417,12 @@ Per tot això, i d’acord als els antecedents abans esmentats i els fonaments d
 
 Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimitat dels assistentes amb el següent resultat: 3 vots a favor del Grup Polític Independents per Lluçà i Santa Eulàlia-Acord Municipal. No s'han produït abstencions. No hi ha vots en 
 
-CODI DE L’EXPEDIENT: 19  NOM DE L’EXPEDIENT: Sessió PLE-29/01/2024-1
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/1** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/1_PLE 29 DE GENER DE 2024_31012024** 
 
@@ -479,15 +463,12 @@ D’acord amb la normativa esmentada, el primer cicle de l’educació infantil 
 
 <mark>L'Ordre ENS/273/2015, de 25 d'agost, per la qual s'estableix el Pla experimental del primer cicle d'educació infantil en escoles rurals, va possibilitar la implantació d'aquests ensenyaments en determinades escoles rurals úniques en el nucli de població, a iniciativa dels ens locals i amb la seva col·laboració. Aquest Pla experimental es va compartir amb la Taula d'Escoles Rurals, amb el Secretariat de l'Escola Rural i amb els</mark> 
 
-CODI DE L’EXPEDIENT: 19  NOM DE L’EXPEDIENT: Sessió PLE-29/01/2024-1
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/1** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/1_PLE 29 DE GENER DE 2024_31012024** 
 
@@ -526,15 +507,12 @@ Poden sol·licitar la implantació dels ensenyaments de primer cicle d'educació
 
 El procediment per sol·licitar la implantació dels ensenyaments de primer cicle d'educació infantil s'iniciarà a sol·licitud de l'ens local i s'ha de formular per via 
 
-CODI DE L’EXPEDIENT: 19  NOM DE L’EXPEDIENT: Sessió PLE-29/01/2024-1
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/1** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/1_PLE 29 DE GENER DE 2024_31012024** 
 
@@ -579,15 +557,12 @@ Atès el que disposa l’article 21.1.f) de la Llei 7/1985, de 2 d'abril, regula
 
 **SEGON.** Publicar la present Resolució en el Butlletí Oficial de la Província i en el Tauler d'anuncis de l'Ajuntament a l'efecte del seu general coneixement. Així mateix, posar-ho a la disposició dels interessats a la seu electrònica d'aquest Ajuntament. 
 
-CODI DE L’EXPEDIENT: 19  NOM DE L’EXPEDIENT: Sessió PLE-29/01/2024-1
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/1** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/1_PLE 29 DE GENER DE 2024_31012024** 
 
@@ -630,15 +605,12 @@ Sotmesa la proposta a debat i a posterior votació resulta aprovada per unanimit
 
 Vist que el procediment d’aprovació dels projectes d’obres locals requereix, segons l’article 37 del Decret 179/1995, de 13 de juny, pel qual s'aprova el Reglament d'obres, activitats i serveis dels ens locals (ROAS), la seva aprovació inicial, la submissió a informació pública per un període mínim de trenta dies i l’aprovació definitiva, sense que es pugui aplicar en el present cas el procediment abreujat, propi de les obres de 
 
-CODI DE L’EXPEDIENT: 19  NOM DE L’EXPEDIENT: Sessió PLE-29/01/2024-1
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2024/1** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2024/1_PLE 29 DE GENER DE 2024_31012024** 
 
@@ -685,4 +657,3 @@ Ajuntament de Lluça,
 
 _Document signat electrònicament_ 
 
-CODI DE L’EXPEDIENT: 19  NOM DE L’EXPEDIENT: Sessió PLE-29/01/2024-1

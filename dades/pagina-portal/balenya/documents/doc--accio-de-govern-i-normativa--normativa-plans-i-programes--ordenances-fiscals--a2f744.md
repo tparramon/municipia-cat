@@ -90,7 +90,6 @@ L'Ajuntament podrà, potestativament, acordar la imposició i l'ordenació de co
 
 # **<u>CAPÍTOL II.- EXEMPCIONS I BONIFICACIONS</u>** 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -124,7 +123,6 @@ d) En les contribucions especials per construcció de galeries subterrànies,  l
 
 2. En els casos de règim de propietat horitzontal, la representació de la comunitat de propietaris facilitarà a l'administració municipal el nom dels copropietaris i el seu coeficient de participació en la comunitat, per tal de procedir al gir de les quotes individuals. Si no es fa així, hom entendrà acceptat el fet que es giri una quota única, de la distribució de la qual se n'ocuparà la mateixa comunitat. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -154,7 +152,6 @@ C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: ba
 
 # **Article 9è. Determinació de la base imposable** 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -180,7 +177,6 @@ La Corporació determinarà en l'acord d'ordenació respectiu el percentatge del
 
 2. En el cas que l'import total de les contribucions especials es repartís tenint en compte els metres lineals de façana dels immobles, s'entendrà per finques amb façana a la via pública no només les que estiguin edificades coincidint  amb l'alineació exterior de la façana sinó també les que estan construïdes en blocs aïllats sigui quina sigui la seva situació en relació a  la via pública que delimita aquella illa de cases i sigui objecte de 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -202,7 +198,6 @@ l'obra. Conseqüentment, la longitud de la façana es mesurarà, en aquests caso
 
 5. Si els pagaments realitzats a la  bestreta els haguessin efectuat persones que no tenen la condició de subjectes  passius en  la  data de l'acreditament del tribut o bé excedissin de la quota individual definitiva que els  correspongui,  l'Ajuntament practicarà d'ofici la devolució corresponent. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -234,7 +229,6 @@ La gestió, la liquidació, la inspecció i la recaptació de les contribucions 
 
 3. L'acord d'ordenació o ordenança reguladora serà d'adopció inexcusable contindrà la determinació del cost previ de les obres i serveis, de la quantitat que s'ha de repartir entre els beneficiaris i dels criteris de repartiment. L'acord d'ordenació concret o ordenança reguladora es remetrà en les altres qüestions 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -266,7 +260,6 @@ En el cas de delegació de l'execució d'obres o establiment o ampliació de ser
 
 # **Article 19è. Constitució d'associacions administratives de contribuents** 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 9 -->
 
@@ -300,7 +293,6 @@ Segon.- Aprovar l'Ordenança específica reguladora que figura a l'annex d'aques
 
 Aquesta  ordenança  fiscal  entrarà en vigor el dia  de  la  seva publicació  en el Butlletí Oficial de la Província i començarà  a regir a partir del dia 1 de gener de 1990.  El  seu període  de vigència es  mantindrà  fins  que s'esdevinguin la seva modificació o la seva derogació expresses. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 10 -->
 
@@ -308,7 +300,6 @@ Aquesta ordenança que consta de 21 articles, ha estat aprovada per l'ajuntament
 
 Vist i plau l’alcalde la secretària interventora, Tomàs Girvent i Oliva Maria Remei Sala i Leal 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 11 -->
 
@@ -344,5 +335,4 @@ En tot allò no previst en la present Ordenança Fiscal regirà l'Ordenança Gen
 
 Aquesta Ordenança entrarà en vigor el dia de la seva publicació en el B.O.P. 
 
-C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 

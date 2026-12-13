@@ -70,9 +70,7 @@ APROVACIO DEL PRESSUPOST GENERAL DE L'EXERCICI 2024
 
 ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000240 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -120,9 +118,7 @@ L’expedient administratiu del pressupost general, inclou la documentació que 
 
 <!-- pàgina 3 -->
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000240 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -152,9 +148,7 @@ Es detalla en l’annex d’aquesta proposta i el desglossament del qual per cap
 
 ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000240 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -184,7 +178,6 @@ Es detalla en l’annex d’aquesta proposta i el desglossament del qual per cap
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 92282679-ab95-443d-a53e-192e0ee75e30 Origen: Administració Identificador document original: ES_L01172039_2024_24884175 Data d'impressió: 30/01/2024 11:16:42 Pàgina 5 de 10 
 
-EXPEDIENT X2023000240 
 
 - SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 29/01/2024 13:43 
 
@@ -206,7 +199,6 @@ EXPEDIENT X2023000240
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 92282679-ab95-443d-a53e-192e0ee75e30 Origen: Administració Identificador document original: ES_L01172039_2024_24884175 Data d'impressió: 30/01/2024 11:16:42 Pàgina 6 de 10 
 
-EXPEDIENT X2023000240 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2023000240 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 29/01/2024 13:43 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 30/01/2024 11:14
 
@@ -214,9 +206,7 @@ EXPEDIENT X2023000240
 
 ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000240 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -240,9 +230,7 @@ SIGNATURES
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000240 
 
 Codi Segur de Verificació: 92282679-ab95-443d-a53e-192e0ee75e30 Origen: Administració Identificador document original: ES_L01172039_2024_24884175 Data d'impressió: 30/01/2024 11:16:42 Pàgina 8 de 10 
 
@@ -270,9 +258,7 @@ SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 29/01/20
 
 <!-- pàgina 9 -->
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000240 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -329,9 +315,7 @@ SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 29/01/20
 
 <!-- pàgina 10 -->
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000240 
 
 SECRETARIA GENERAL I INTERVENCIÓ 
 

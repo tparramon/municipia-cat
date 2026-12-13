@@ -112,7 +112,6 @@ El Ple l’aprova sense cap esmena ni observació.
 
 **Ajuntament de Fígols I Alinyà** 
 
-Plaça de l'Església, 8, FÍGOLS I ALINYÀ. 25794 (Lleida). Tel. 973383100. Fax:
 
 <!-- pàgina 3 -->
 
@@ -149,7 +148,6 @@ Per tot l’exposat, el Ple de l’Ajuntament, **ACORDA** :
 
 **Ajuntament de Fígols I Alinyà** 
 
-Plaça de l'Església, 8, FÍGOLS I ALINYÀ. 25794 (Lleida). Tel. 973383100. Fax:
 
 <!-- pàgina 4 -->
 
@@ -190,7 +188,6 @@ Sotmesa la proposta a deliberació, pel Ple de l’Ajuntament, s’ **ACORDA** :
 
 **Ajuntament de Fígols I Alinyà** 
 
-Plaça de l'Església, 8, FÍGOLS I ALINYÀ. 25794 (Lleida). Tel. 973383100. Fax:
 
 <!-- pàgina 5 -->
 
@@ -221,7 +218,6 @@ Plaça de l'Església, 8, FÍGOLS I ALINYÀ. 25794 (Lleida). Tel. 973383100. Fax
 
 **Ajuntament de Fígols I Alinyà** 
 
-Plaça de l'Església, 8, FÍGOLS I ALINYÀ. 25794 (Lleida). Tel. 973383100. Fax:
 
 <!-- pàgina 6 -->
 
@@ -260,7 +256,6 @@ Vista la següent relació de factures:
 
 **Ajuntament de Fígols I Alinyà** 
 
-Plaça de l'Església, 8, FÍGOLS I ALINYÀ. 25794 (Lleida). Tel. 973383100. Fax:
 
 <!-- pàgina 7 -->
 
@@ -309,7 +304,6 @@ El Sr. Alcalde pren la paraula i explica que l’antic peó de brigada municipal
 
 **Ajuntament de Fígols I Alinyà** 
 
-Plaça de l'Església, 8, FÍGOLS I ALINYÀ. 25794 (Lleida). Tel. 973383100. Fax:
 
 <!-- pàgina 8 -->
 
@@ -322,4 +316,3 @@ I no havent-hi més assumptes a l’ordre del dia, el senyor alcalde aixeca la s
 
 **Ajuntament de Fígols I Alinyà** 
 
-Plaça de l'Església, 8, FÍGOLS I ALINYÀ. 25794 (Lleida). Tel. 973383100. Fax:

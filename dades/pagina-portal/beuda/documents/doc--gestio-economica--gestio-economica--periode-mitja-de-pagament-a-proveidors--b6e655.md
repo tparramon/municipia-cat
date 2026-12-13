@@ -55,7 +55,6 @@ d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 
 ÒRGAN EXPEDIENT SERVEIS ECONÒMICS I TRESORERIA X2025000263 SIGNATURES 1.- Maria Puigdemont Viñals (TCAT) (Membre Organ), 31/07/2025 15:27 
 
-EXPEDIENT X2025000263 
 
 DOCUMENT INF Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Origen: Administració Identificador document original: ES_L01170216_2025_32124573 Data d'impressió: 31/07/2025 16:17:19 Pàgina 2 de 16 
 
@@ -63,14 +62,12 @@ DOCUMENT INF Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Or
 - **_1.2. Detall per aplicacions pressupostàries del Pressupost de despeses:_** 
 
 ```
-d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 ```
 
 <!-- pàgina 3 -->
 
 DOCUMENT INF 
 
-EXPEDIENT X2025000263 
 
 Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Origen: Administració Identificador document original: ES_L01170216_2025_32124573 Data d'impressió: 31/07/2025 16:17:19 Pàgina 3 de 16 
 
@@ -78,7 +75,6 @@ Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Origen: Adminis
 
 
 ```
-d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 ```
 
 <!-- pàgina 4 -->
@@ -87,18 +83,15 @@ d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 
 DOCUMENT INF Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Origen: Administració Identificador document original: ES_L01170216_2025_32124573 Data d'impressió: 31/07/2025 16:17:19 Pàgina 4 de 16 
 
-EXPEDIENT X2025000263 
 
 
 ```
-d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 ```
 
 <!-- pàgina 5 -->
 
 DOCUMENT INF 
 
-EXPEDIENT X2025000263 
 
 Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Origen: Administració Identificador document original: ES_L01170216_2025_32124573 Data d'impressió: 31/07/2025 16:17:19 Pàgina 5 de 16 
 
@@ -106,14 +99,12 @@ Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Origen: Adminis
 
 
 ```
-d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 ```
 
 <!-- pàgina 6 -->
 
 DOCUMENT INF 
 
-EXPEDIENT X2025000263 
 
 Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Origen: Administració Identificador document original: ES_L01170216_2025_32124573 Data d'impressió: 31/07/2025 16:17:19 Pàgina 6 de 16 
 
@@ -121,7 +112,6 @@ Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Origen: Adminis
 
 
 ```
-d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 ```
 
 <!-- pàgina 7 -->
@@ -130,13 +120,11 @@ d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 
 DOCUMENT INF 
 
-EXPEDIENT X2025000263 
 
 Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Origen: Administració Identificador document original: ES_L01170216_2025_32124573 Data d'impressió: 31/07/2025 16:17:19 Pàgina 7 de 16 
 
 
 ```
-d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 ```
 
 <!-- pàgina 8 -->
@@ -145,11 +133,9 @@ d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 
 DOCUMENT INF Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Origen: Administració Identificador document original: ES_L01170216_2025_32124573 Data d'impressió: 31/07/2025 16:17:19 Pàgina 8 de 16 
 
-EXPEDIENT X2025000263 
 
 
 ```
-d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 ```
 
 <!-- pàgina 9 -->
@@ -158,13 +144,11 @@ d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 
 DOCUMENT INF 
 
-EXPEDIENT X2025000263 
 
 Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Origen: Administració Identificador document original: ES_L01170216_2025_32124573 Data d'impressió: 31/07/2025 16:17:19 Pàgina 9 de 16 
 
 
 ```
-d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 ```
 
 <!-- pàgina 10 -->
@@ -173,7 +157,6 @@ d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 
 DOCUMENT INF 
 
-EXPEDIENT X2025000263 
 
 Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Origen: Administració Identificador document original: ES_L01170216_2025_32124573 Data d'impressió: 31/07/2025 16:17:19 Pàgina 10 de 16 
 
@@ -181,27 +164,23 @@ Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Origen: Adminis
 - **_1.3. Detall per conceptes d’ingrés del Pressupost d’ingressos:_** 
 
 ```
-d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 ```
 
 <!-- pàgina 11 -->
 
 DOCUMENT INF Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Origen: Administració Identificador document original: ES_L01170216_2025_32124573 Data d'impressió: 31/07/2025 16:17:19 Pàgina 11 de 16 
 
-EXPEDIENT X2025000263 
 
 ÒRGAN EXPEDIENT SERVEIS ECONÒMICS I TRESORERIA X2025000263 SIGNATURES 1.- Maria Puigdemont Viñals (TCAT) (Membre Organ), 31/07/2025 15:27 
 
 
 ```
-d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 ```
 
 <!-- pàgina 12 -->
 
 DOCUMENT INF Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Origen: Administració Identificador document original: ES_L01170216_2025_32124573 Data d'impressió: 31/07/2025 16:17:19 Pàgina 12 de 16 
 
-EXPEDIENT X2025000263 
 
 SERVEIS ECONÒMICS I TRESORERIA 
 
@@ -211,20 +190,17 @@ SIGNATURES 1.- Maria Puigdemont Viñals (TCAT) (Membre Organ), 31/07/2025 15:27
 
 
 ```
-d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 ```
 
 <!-- pàgina 13 -->
 
 DOCUMENT INF Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Origen: Administració Identificador document original: ES_L01170216_2025_32124573 Data d'impressió: 31/07/2025 16:17:19 Pàgina 13 de 16 
 
-EXPEDIENT X2025000263 
 
 ÒRGAN EXPEDIENT SERVEIS ECONÒMICS I TRESORERIA X2025000263 SIGNATURES 1.- Maria Puigdemont Viñals (TCAT) (Membre Organ), 31/07/2025 15:27 
 
 
 ```
-d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 ```
 
 <!-- pàgina 14 -->
@@ -233,11 +209,9 @@ d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 
 DOCUMENT INF Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Origen: Administració Identificador document original: ES_L01170216_2025_32124573 Data d'impressió: 31/07/2025 16:17:19 Pàgina 14 de 16 
 
-EXPEDIENT X2025000263 
 
 
 ```
-d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 ```
 
 <!-- pàgina 15 -->
@@ -260,12 +234,10 @@ DOCUMENT ÒRGAN EXPEDIENT INF SERVEIS ECONÒMICS I TRESORERIA X2025000263 Codi S
    - _Segon trimestre: 24,62_ 
 
 ```
-d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 ```
 
 <!-- pàgina 16 -->
 
-EXPEDIENT X2025000263 
 
 DOCUMENT INF Codi Segur de Verificació: d3c8b98e-bb35-49d9-ba88-7667ca0ce895 Origen: Administració Identificador document original: ES_L01170216_2025_32124573 Data d'impressió: 31/07/2025 16:17:19 Pàgina 16 de 16 
 
@@ -313,6 +285,5 @@ Aquesta entitat local no té deute
 
 
 ```
-d3c8b98e-bb35-49d9-ba88-7667ca0ce895
 ```
 

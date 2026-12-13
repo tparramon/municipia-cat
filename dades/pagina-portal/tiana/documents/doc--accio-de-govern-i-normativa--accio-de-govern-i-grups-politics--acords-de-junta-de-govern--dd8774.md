@@ -46,7 +46,6 @@ JGL151221
 
 <!-- pàgina 2 -->
 
-JGL151221 
 
 # **11.- EXPEDIENT DE CONTRACTACIÓ DEL SERVEI DE SUPORT A LA GESTIÓ DEL SISTEMA ESPORTIU MUNICIPAL.** 
 
@@ -74,7 +73,6 @@ JUNTS PER CATALUNYA: 1 MEMBRE + 1 GRUP: 150 euros + 150 euros = 300 euros.
 
 <!-- pàgina 3 -->
 
-JGL151221 
 
 PARTIT DELS SOCIALISTES: 2 MEMBRES + 1 GRUP: 300 euros + 150 euros = 450 euros. 
 
@@ -96,7 +94,6 @@ PARTIT DELS SOCIALISTES: 2 MEMBRES + 1 GRUP: 300 euros + 150 euros = 450 euros.
 
 <!-- pàgina 4 -->
 
-JGL151221 
 
 <mark>Reis 2022.(Exp.3259/21).</mark> 
 
@@ -114,7 +111,6 @@ JGL151221
 
 <!-- pàgina 5 -->
 
-JGL151221 
 
 - Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-49000 “Fons Solidaritat”, una despesa de 4.000 euros com a aportació de l’Ajuntament al Fons Català de Cooperació al Desenvolupament en el projecte “ _Una vida plena: enfortiment de la llar d’avis del Sauce”_ (Exp. 3011/21). 
 
@@ -132,7 +128,6 @@ JGL151221
 
 <!-- pàgina 6 -->
 
-JGL151221 
 
 <mark>connectivitat xarxa videovigilància”.</mark> 
 
@@ -157,7 +152,6 @@ JGL151221
 
 <!-- pàgina 7 -->
 
-JGL151221 
 
 <mark>Atès que segon resulta de l’informe tècnic que consta a l’expedient resta motivada la necessitat de contractar la compra de material de so i llum per a l'equip mòbil de la Sala Albèniz,   s’acorda:</mark> 
 
@@ -183,7 +177,6 @@ Per acord de la Junta de Govern Local del dia 21 de juliol de 2021 es va iniciar
 
 <!-- pàgina 8 -->
 
-JGL151221 
 
 l’adjudicació del projecte executiu de les obres d’urbanització del carrer Sant Bru, amb un pressupost base de licitació de 60.364,43 euros i una durada de sis mesos. 
 
@@ -262,7 +255,6 @@ La valoració de les ofertes econòmiques , segons el prescrit als plecs, és:
 
 <!-- pàgina 10 -->
 
-JGL151221 
 
 <mark>requerida, i considerant allò que preveuen els articles 151 i 153 de la Llei 9/2017 de 8 de novembre, de contractes del sector públic, s’acorda:</mark> 
 
@@ -288,7 +280,6 @@ Finalitzat el procés, s’han presentat les empreses següents:
 
 <!-- pàgina 11 -->
 
-JGL151221 
 
 - ERCIECO D’INTERIORISME ASSOCIATS S.L. : B-61348223. 
 
@@ -316,7 +307,6 @@ Per això, s’acorda:
 
 <!-- pàgina 12 -->
 
-JGL151221 
 
 123.905,00 euros. 
 
@@ -420,7 +410,6 @@ Cas de no complir el requeriment en el termini assenyalat, s’entendrà que l�
 
 <!-- pàgina 15 -->
 
-JGL151221 
 
 1.- Adjudicar el contracte de l’execució dels serveis educatius dels treballs de docència del projecte singular de diversificació curricular de l’institut Tiana  ,  a l’empresa ACTUA SCCL,  amb NIF F61826053, per un import de 32.782,80  euros , i una durada de dos anys, de conformitat amb els plecs que han regit la licitació i l’oferta presentada. 
 
@@ -444,7 +433,6 @@ El contracte es regeix, a més de per la normativa aplicable en matèria de cont
 
 <!-- pàgina 16 -->
 
-JGL151221 
 
 La clàusula 35.1 del plec administratiu, preveu com a clàusula de resolució del contracte el mutu acord entre l’administració i el contractista, que només podrà tenir lloc quan no concorri una altra causa de resolució que sigui imputable al contractista. 
 
@@ -470,7 +458,6 @@ Resulta necessari tramitar un contracte de serveis de suport a la gestió del si
 
 <!-- pàgina 17 -->
 
-JGL151221 
 
 Consten a l’expedient els plecs de clàusules administratives i el plec tècnic. 
 

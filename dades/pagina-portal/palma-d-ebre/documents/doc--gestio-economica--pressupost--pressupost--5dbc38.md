@@ -105,8 +105,6 @@ g) Un informe econòmic-financer, en el qual s'exposin les bases utilitzades per
 **C/ Major, 11 – 43370 La Palma d’Ebre** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C LUIS MARTIN MONTULL el dia 26/11/2018 a les 13:45:49
 ```
 
 <!-- pàgina 3 -->
@@ -156,8 +154,6 @@ Finalment, disposa que si a l’iniciar-se l’exercici econòmic no hagués ent
 **C/ Major, 11 – 43370 La Palma d’Ebre** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C LUIS MARTIN MONTULL el dia 26/11/2018 a les 13:45:49
 ```
 
 <!-- pàgina 4 -->
@@ -189,7 +185,5 @@ Favorable
 **C/ Major, 11 – 43370 La Palma d’Ebre** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C LUIS MARTIN MONTULL el dia 26/11/2018 a les 13:45:49
 ```
 

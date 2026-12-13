@@ -75,11 +75,8 @@ establerta legalment. A més, és voluntat del Departament de Drets Socials
 
 <!-- pàgina 2 -->
 
-Document signat digitalment per:
 
-Ramon Caballé Planas (21/08/2024 11:31)
 
-Raquel Sala Prat (09/09/2024 14:34)
 
 Consell Comarca
 
@@ -143,11 +140,8 @@ Resum de dades econòmiques 2024
 
 <!-- pàgina 3 -->
 
-Document signat digitalment per:
 
-Ramon Caballé Planas (21/08/2024 11:31)
 
-Raquel Sala Prat (09/09/2024 14:34)
 
 Consell Comarca
 
@@ -205,11 +199,8 @@ contemplades les despes de direcció, telefonia mòbil, material digital i cost 
 
 <!-- pàgina 4 -->
 
-Document signat digitalment per:
 
-Ramon Caballé Planas (21/08/2024 11:31)
 
-Raquel Sala Prat (09/09/2024 14:34)
 
 Consell Comarca
 
@@ -260,11 +251,8 @@ anys 2024 i 2025.
 
 <!-- pàgina 5 -->
 
-Document signat digitalment per:
 
-Ramon Caballé Planas (21/08/2024 11:31)
 
-Raquel Sala Prat (09/09/2024 14:34)
 
 Consell Comarca
 
@@ -319,11 +307,8 @@ totes aquelles situacions que es requereixin
 
 <!-- pàgina 6 -->
 
-Document signat digitalment per:
 
-Ramon Caballé Planas (21/08/2024 11:31)
 
-Raquel Sala Prat (09/09/2024 14:34)
 
 Consell Comarca
 
@@ -374,11 +359,8 @@ Es liquidarà en una liquidació anual el mes de novembre.
 
 <!-- pàgina 7 -->
 
-Document signat digitalment per:
 
-Ramon Caballé Planas (21/08/2024 11:31)
 
-Raquel Sala Prat (09/09/2024 14:34)
 
 Consell Comarca
 
@@ -445,10 +427,7 @@ COST DEL APORTACIÓ DSO APORTACIÓ CCB APORTACIÓ ENS
 PROGRAMA 2024 LOCALS
 115.903,47€ 95.050,8/€ 12.511,56€ 8.341,04€
 
-Ramon Caballé Planas (21/08/2024 11:31)
-Raquel Sala Prat (09/09/2024 14:34)
 
-Document signat digitalment per:
 
 A continuació detallem com queden dividits els 8.341,04€ de cofinançament per part
 dels ens locals:
@@ -487,11 +466,8 @@ desembre de 2024.
 
 <!-- pàgina 9 -->
 
-Document signat digitalment per:
 
-Ramon Caballé Planas (21/08/2024 11:31)
 
-Raquel Sala Prat (09/09/2024 14:34)
 
 Consell Comarca
 
@@ -544,10 +520,7 @@ La resta de serveis sotmesos a cofinançament
 
 <!-- pàgina 10 -->
 
-Document signat digitalment per:
 
-Ramon Caballé Planas (21/08/2024 11:31)
-Raquel Sala Prat (09/09/2024 14:34)
 
 Consell Comarca
 

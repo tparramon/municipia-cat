@@ -49,7 +49,6 @@ Exercici comptable: 2016
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 2 Data: 14/12/2016 
 
 Exercici comptable: 2016 
 
@@ -86,7 +85,6 @@ Exercici comptable: 2016
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 3 Data: 14/12/2016 
 
 Exercici comptable: 2016 
 
@@ -120,7 +118,6 @@ Exercici comptable: 2016
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 4 Data: 14/12/2016 
 
 Exercici comptable: 2016 
 
@@ -155,7 +152,6 @@ Exercici comptable: 2016
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 5 Data: 14/12/2016 
 
 Exercici comptable: 2016 
 

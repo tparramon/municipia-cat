@@ -60,9 +60,7 @@ https://www.gencat.cat/dogc
 
 2/9 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 7854 - 15.4.2019 
 
 CVE-DOGC-A-19100011-2019 
 
@@ -106,19 +104,14 @@ L'Ametlla del Vallès
 
 Bigues i Riells Caldes de Montbui Campins Canovelles Cardedeu Fogars de Montclús Les Franqueses del Vallès La Garriga Granollers 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/9 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 7854 - 15.4.2019 
 
 CVE-DOGC-A-19100011-2019 
 
@@ -180,19 +173,14 @@ c) Entitats privades sense ànim de lucre amb finalitats públiques d'interès c
 
 a) La construcció, l'explotació, la conservació i el manteniment de les instal.lacions necessàries per a les 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/9 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 7854 - 15.4.2019 
 
 CVE-DOGC-A-19100011-2019 
 
@@ -242,19 +230,14 @@ e) El gerent
 
 Corresponen al Consell Plenari les atribucions següents: 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/9 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 7854 - 15.4.2019 
 
 CVE-DOGC-A-19100011-2019 
 
@@ -322,19 +305,14 @@ i) Aprovar la plantilla de personal i retribucions, així com les bases de selec
 
 j) Exercir totes aquelles atribucions no expressament assignades a altres òrgans pels estatuts, així com 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 6 -->
 
 6/9 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 7854 - 15.4.2019 
 
 CVE-DOGC-A-19100011-2019 
 
@@ -394,19 +372,14 @@ d) Autoritzar i disposar despeses d'acord amb les directrius preses pels òrgans
 
 e) Dirigir el personal i constituir les comissions de treball que cregui oportunes per a un millor funcionament 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 7 -->
 
 7/9 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 7854 - 15.4.2019 
 
 CVE-DOGC-A-19100011-2019 
 
@@ -456,19 +429,14 @@ Municipis de més de 50.000 habitants: 4 vots
 
 Consell Comarcal del Vallès Oriental: 4 vots 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 8 -->
 
 8/9 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 7854 - 15.4.2019 
 
 CVE-DOGC-A-19100011-2019 
 
@@ -520,19 +488,14 @@ d) Subvencions
 
 e) Préstecs i emprèstits i altres ingressos de dret públic 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 9 -->
 
 9/9 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 7854 - 15.4.2019 
 
 CVE-DOGC-A-19100011-2019 
 
@@ -574,9 +537,6 @@ President
 
 (19.100.011) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 

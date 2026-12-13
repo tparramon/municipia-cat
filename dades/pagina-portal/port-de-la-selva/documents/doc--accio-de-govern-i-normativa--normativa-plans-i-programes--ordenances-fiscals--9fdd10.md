@@ -85,7 +85,6 @@ El període impositiu és el temps durant el qual s’ha efectuat el gaudiment d
 
 ## **Article 9. Règim de declaració i d’ingrés** 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 3 -->
 
@@ -113,7 +112,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 
 4. Si el sol·licitant de la llicència d’obres o urbanística no especifiqués cap ocupació de terrenys d’ús públic amb cap material, sempre a criteri dels Serveis Tècnics municipals i en funció de la naturalesa de l’obra, es liquidarà juntament amb l’ICIO i de forma provisional, la taxa per ocupació de terrenys d’ús públic amb materials de la construcció o tanques i bastides, o altres. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 4 -->
 
@@ -135,5 +133,4 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a la
 
 Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts,  en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 

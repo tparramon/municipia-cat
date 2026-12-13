@@ -103,7 +103,6 @@ A continuació s'informa sobre els decrets d'alcaldia:
 
 2022/30 Adjudicació contracte.
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 3 -->
 
@@ -151,7 +150,6 @@ Es sotmet a votació la proposta, la qual s'aprova per unanimitat dels membres
 presents (1 vot a favor del Grup Polític Municipal ENDAVANT PER CAPOLAT i
 1 vot a favor del Grup Polític Municipal SOM CAPOLAT-AM).
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 4 -->
 
@@ -210,7 +208,6 @@ b) Negoci jurídic "inter vivos", sigui de caràcter onerós o gratuirt.
 c) — Alienació en subhasta pública o altra forma d'execució forçosa.
 d) —Expropiació forçosa.
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 5 -->
 
@@ -275,7 +272,6 @@ l'empara de la normativa de reestructuració bancària.
 favor d'una societat per a la gestió d'actius, sempre i quan els esmentats immobles hagin estat
 adquirits per l'entitat de crèdit en pagament de deutes relacionats amb el sòl per a promoció
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 6 -->
 
@@ -339,7 +335,6 @@ proporció s'aplicarà tant al valor de transmissió com, en el seu cas, al valo
 Per a determinar la inexistència d'increment de valor no podran computar-se les despeses o
 tributs que gravin les esmentades transmissions.
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 7 -->
 
@@ -410,7 +405,6 @@ béns o drets en quantia suficient per a satisfer la totalitat del deute hipotec
 compliment d'aquest requisit. No obstant, si amb posterioritat es comprova el contrari, es procedirà a
 practicar la liquidació tributària corresponent.
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 8 -->
 
@@ -484,7 +478,6 @@ en la transmissió o constitució de drets reals de gaudiment limitatiu del domi
 habitual del causant realitzades a títol lucratiu per causa de mort a favor dels seus descendents de
 primer grau i adoptats, els cònjuges i els seus ascendents de primer grau i adoptants.
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 9 -->
 
@@ -550,7 +543,6 @@ l'import de l'increment de valor cal prendre la part del valor del terreny propo
 drets esmentats, calculat mitjançant l'aplicació de les normes fixades a l'efecte en l'impost sobre
 transmissions patrimonials i actes jurídics documentats i, en particular, dels preceptes seguents:
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 10 -->
 
@@ -616,7 +608,6 @@ establert en el quadre seguent:
 
 l Període coeficien Període coeficien
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 11 -->
 
@@ -692,7 +683,6 @@ anys
 3 anys 2494, 10 244 17 2499
 anys anys
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 12 -->
 
@@ -770,7 +760,6 @@ Article 11è.- Règim de gestió
 S'estableix l'autoliquidació com a forma de gestió general del tribut, que suposa l'obligació del subjecte
 passiu de declarar les dades, determinar el deute tributari i ingressar la quota resultant en els terminis
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 13 -->
 
@@ -837,7 +826,6 @@ informatitzat, el qual, una vegada processat i verificat, es posarà a disposici
 que pugui obtenir-lo mitjançant comunicacions telemàtiques entre tots dos servidors. El mateix
 procediment es farà servir per comunicar a l'Ajuntament la relació dels documents privats comprensius
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 14 -->
 
@@ -906,7 +894,6 @@ aprovar l'anul:lació, total o parcial, de les liquidacions respecte de l'impost
 circumstàncies organitzatives, tècniques o de distribució competencial dels serveis municipals ho facin
 convenient.
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 15 -->
 
@@ -954,7 +941,6 @@ Es sotmet a votació la proposta, la qual s'aprova per unanimitat dels membres
 presents (1 vot a favor del Grup Polític Municipal ENDAVANT PER CAPOLAT i
 1 vot a favor del Grup Polític Municipal SOM CAPOLAT-AM).
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 16 -->
 
@@ -1003,7 +989,6 @@ D'INGRESSOS
 MAJORS
 INGRESSOS...........oouooeeeaeaaanaannnnnenininriiiiriniianinnnne 57.913,48 €
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 17 -->
 
@@ -1052,7 +1037,6 @@ Es sotmet a votació la proposta, la qual s'aprova per unanimitat dels membres
 presents (1 vot a favor del Grup Polític Municipal ENDAVANT PER CAPOLAT i
 1 vot a favor del Grup Polític Municipal SOM CAPOLAT-AM).
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 18 -->
 
@@ -1153,7 +1137,6 @@ vigent, als efectes de determinar l'òrgan competent per contractar i sobre la
 Legislació aplicable i el procediment a seguir i l'Òrgan competent per aprovar i
 adjudicar el contracte.
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 20 -->
 
@@ -1206,7 +1189,6 @@ contracte d'obres consistent en el "Projecte constructiu de nou pou de captació
 d'aigua per a l'abastament del nucli de Coforb" per procediment obert, tramitació
 simplificada, oferta amb millor relació qualitat-preu, diversos criteris d'adjudicació
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 21 -->
 
@@ -1257,7 +1239,6 @@ del Sector Públic, de conformitat amb el disposat en l'article 346.3 de la Llei
 SETÈ. Facultar l'Alcalde per a que pugui signar qualsevol document que calgui
 per fer efectius els acords precedents.
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 22 -->
 
@@ -1309,7 +1290,6 @@ de material escolar, adreçats a l'alumnat d'ensenyament obligatori pel curs
 Vist el marc legal pel qual es regeixen les subvencions ( en endavant LGS) i el
 seu Reglament de Desenvolupament, aprovat pel Reial 887/2006, de 21 de
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 23 -->
 
@@ -1362,7 +1342,6 @@ La Sra. Primera Tinenta d'Alcaldia, Neus Martínez Vilarrasa, com a tinent
 d'alcalde segons nomenament per decret d'alcaldia 33/2019, del qual es va
 donar coneixement en el Ple del Cartipàs de 10 de juny de 2019, comunica als
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 24 -->
 
@@ -1416,7 +1395,6 @@ com a tinent d'alcalde segons nomenament per decret d'alcaldia 33/2019, del
 qual es va donar coneixement en el Ple del Cartipàs de 10 de juny de 2019, com
 a la Secretària general de la Corporació, senyora Elisabet Fustagueras Ruiz, per
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022
 
 <!-- pàgina 25 -->
 
@@ -1447,4 +1425,3 @@ La Tinent d'alcalde La Secretària,
 
 Signat electrònicament per qui s'indica.
 
-CODI DE L'EXPEDIENT: 41 NOM DE L'EXPEDIENT: 2022 41 PLE ORDINARI 07.06.2022

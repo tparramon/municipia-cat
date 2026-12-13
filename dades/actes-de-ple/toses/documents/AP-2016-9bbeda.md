@@ -53,7 +53,6 @@ Sotmesa a votació, la proposta és aprovada per unanimitat dels membres assiste
 
 <!-- pàgina 2 -->
 
-Ple extraordinari 3/2016 Data: 26.04.2016 
 
 2. Pel Decret d’ Alcaldia de data 31 de març de 2016 s’inicia l’expedient per a l’aprovació i comptabilització, si escau, de baixes de drets reconeguts en exercicis anteriors, pendents de cobrament amb número 34/2016, atès que s’ha detectat irregularitats comptables amb els drets reconeguts comptabilitzats i el compte de recaptació del Consorci servei de recaptació Cerdanya - Ripollès 
 
@@ -96,7 +95,6 @@ Quart.- Fer els assentaments comptables que calguin per fer efectiva la baixa de
 
 <!-- pàgina 3 -->
 
-Ple extraordinari 3/2016 Data: 26.04.2016 
 
 |120110000004|2011.1.115|Regularització DRN segons  compte<br>recaptació Consorci Cerdanya-Ripollès|84,16 €|0,00 €|0,00€|84,16 €|
 |---|---|---|---|---|---|---|
@@ -133,7 +131,6 @@ Ple extraordinari 3/2016 Data: 26.04.2016
 
 <!-- pàgina 4 -->
 
-Ple extraordinari 3/2016 Data: 26.04.2016 
 
 ## b) Cancel·lació de drets reconeguts en exercici anteriors per errada comptable. 
 
@@ -166,7 +163,6 @@ Ple extraordinari 3/2016 Data: 26.04.2016
 
 <!-- pàgina 5 -->
 
-Ple extraordinari 3/2016 Data: 26.04.2016 
 
 |2012|2012.1.300|Alta comptable DRN segons<br>consorci Recaptació – Aigua<br>potablejardí|65,00 €|0,00 €|0,00 €|65,00 €|
 |---|---|---|---|---|---|---|
@@ -199,7 +195,6 @@ Sotmesa a votació, la proposta és aprovada per unanimitat dels membres assiste
 
 <!-- pàgina 6 -->
 
-Ple extraordinari 3/2016 Data: 26.04.2016 
 
 de les bases del règim local, 48.1.c) del Text refós de la Llei municipal i de règim local de Catalunya, aprovat pel Decret legislatiu 2/2003, de 28 d'abril, i 127.1 del Reglament d’organització, funcionament i règim jurídic de les entitats locals, aprovat pel Reial decret 2568/1986, de 28 de novembre. 
 
@@ -243,7 +238,6 @@ Sotmesa a votació, la proposta és aprovada per unanimitat dels membres assiste
 
 <!-- pàgina 7 -->
 
-Ple extraordinari 3/2016 Data: 26.04.2016 
 
 Vist l’acord del Consell de Govern del Consell Comarcal del Ripollès d’aprovació dels convenis de col·laboració entre el Consell Coamrcal del Ripollès i els ajuntaments de Gombrèn, Molló, Ogassa, Pardines, Planoles, Sant Pau de Segúries, Setcases, Toses i Vilallonga del Ter per a la contractació agregada del manteniment informàtic, així com la implantació de l’administració electrònica i serveis del Consorci AOC. 
 
@@ -277,7 +271,6 @@ L'article 109.5 del TRLCSP preveu que si el finançament del contracte s'ha de r
 
 <!-- pàgina 8 -->
 
-Ple extraordinari 3/2016 Data: 26.04.2016 
 
 un únic expedient per l'òrgan de contractació al que correspongui l'adjudicació del contracte, havent-se d'acreditar  en l'expedient la plena disponibilitat de totes les aportacions i determinar l'ordre del seu abonament, amb inclusió d'una garantia per a la seva viabilitat. 
 
@@ -313,7 +306,6 @@ Sobre la base d’aquest conveni, l’aprovació i disposició de la despesa cor
 
 <!-- pàgina 9 -->
 
-Ple extraordinari 3/2016 Data: 26.04.2016 
 
 El contracte preveurà un preu màxim hora de 30 €, més 6,30 € corresponent al 21% d'IVA, que resulta un import total de 36,30 €/hora. 
 
@@ -359,7 +351,6 @@ _c_ ) per mutu acord.
 
 <!-- pàgina 10 -->
 
-Ple extraordinari 3/2016 Data: 26.04.2016 
 
 _d_ ) per qualsevol altra causa admissible en dret. 
 

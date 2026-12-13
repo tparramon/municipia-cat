@@ -106,7 +106,6 @@ _"Es considera convenient estimar el recurs d'alçada interposat en data 1 de fe
 
 _Desestimar el recurs d'alçada pel que respecte a l'admissió de la proposta de l'empesa OBRES FEBIAL, SL atès que no s'ha procedit a aprovar la rectificació de l'errada material per l'òrgan de contractació i la seva publicació en el BOP, restant una infracció no esmenable del procediment, per vulnerar-se els principis de contractació de igualtat, publicitat i concurrència._ 
 
-www.margalef.org 3 aj.margalef@altanet.org 
 
 Pl. Sant Miquel, 15, Tel. 977819167 43371 - **MARGALEF** (Tarragona) Fax 977819360
 
@@ -179,7 +178,6 @@ requeriment de documentació acordat pel Ple en l'acord de la relació classific
 
 - <u>Secretari:</u> El Senyor Josep Guinovart Mallafré, Secretari-Interventor del SAM de la Diputació de Tarragona. 
 
-www.margalef.org 5 aj.margalef@altanet.org 
 
 Pl. Sant Miquel, 15, Tel. 977819167 43371 - **MARGALEF** (Tarragona) Fax 977819360
 
@@ -201,7 +199,6 @@ Sotmès a votació, el Ple de l’Ajuntament aprova el punt per unanimitat dels 
 
 I no havent-hi més assumptes a tractar, el senyor President, aixeca la sessió a les tretze hores i trenta cinc minuts, de la qual com a Secretari, estenc aquesta acta. 
 
-www.margalef.org 6 aj.margalef@altanet.org 
 
 Pl. Sant Miquel, 15, 43371 - **MARGALEF** (Tarragona) 
 

@@ -29,18 +29,14 @@ Desembre 2022
 
 ### **[Document en format DINA3]** 
 
-Desembre 2022
 
 <!-- pàgina 2 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 
-Desembre 2022
 
 <!-- pàgina 3 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 
 ### **EQUIP DE TREBALL** 
@@ -54,11 +50,9 @@ Soci núm. 365 de l’Associació Catalana de Pèrits Judicials i Forenses Caste
 
 3 
 
-Desembre 2022
 
 <!-- pàgina 4 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 
 ## **ÍNDEX  DEL DOCUMENT** 
@@ -85,7 +79,6 @@ Inventari de camins municipals de Susqueda - Document per a l’aprovació inici
 
 4 
 
-Desembre 2022
 
 <!-- pàgina 5 -->
 
@@ -118,11 +111,9 @@ Amb aquests antecedents s’ha procedit a elaborar l’inventari de camins munic
 
 Desaparegut sota l’aigua el poble històric de Susqueda, una característica de l’actual municipi és l’existència de dos nuclis de població als quals s’accedeix de manera independent i que tenen una mala 
 
-Desembre 2022
 
 <!-- pàgina 6 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 ### **2. OBJECTE D’ESTUDI I METODOLOGIA** 
 
@@ -168,11 +159,9 @@ Amb aquests antecedents, el present inventari de camins municipals de Susqueda t
 
 6 
 
-Desembre 2022
 
 <!-- pàgina 7 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 Amb caràcter general no s’han inclòs a l’Inventari: 
 
@@ -216,11 +205,9 @@ denominarán en los sucesivo caminos vecinales de primero y segundo orden...” 
 
 6 Conveni entre l’Ajuntament de Susqueda i ENDESA GENERACIÓN per a la cessió de finques rústiques corresponents a diversos trams del camí entre el santuari del Coll i Sant Martí Sacalm en l’àmbit de l’embassament de Susqueda (09/11/2017). 
 
-Desembre 2022
 
 <!-- pàgina 8 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 Nom 
 
@@ -266,7 +253,6 @@ Els trams de camí de ferradura històric que transcorren actualment per pistes 
 
 > 9 Això no obstant, en el cas de Susqueda no consta l’existència de servirtuds o drets de pas constituïts a favor de l’Ajuntament. 
 
-Desembre 2022
 
 <!-- pàgina 9 -->
 
@@ -313,11 +299,9 @@ Xi.  Xarxa d’itinerari paisatgístic: Camins que aquest POUM considera recorre
 
 11 Campillo, X., Dictamen pericial del termenal de Susqueda amb Osor. Ajuntament de Susqueda, 2015. 
 
-Desembre 2022
 
 <!-- pàgina 10 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 Addicionalment, el catàleg de béns a protegir del POUM de Susqueda inclou cinc camins o grups de camins en qualitat de Patrimoni ambiental i paisatgístic, amb la categoria C (Taula 1): 
 
@@ -327,7 +311,6 @@ A l’últim, l’any 2017, una secció del camí de la presa a Sant Martí Saca
 
 10 
 
-Desembre 2022
 
 <!-- pàgina 11 -->
 
@@ -384,11 +367,9 @@ Desembre 2022
 
 19. Provincia de Gerona. Zona de Amer-Susqueda. Acta de la operación practicada para reconocer la línea de término y señalar los mojones comunes a los términos de Amer y Susqueda. 1927. Archivo del Instituto Geográfico Nacional (www.ign.es). 
 
-Desembre 2022
 
 <!-- pàgina 12 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 20. Provincia de Gerona. Término municipal de Osor. Acta de la operación practicada para reconocer la línea de término y señalar los mojones comunes a los términos de Susqueda y Osor. 1927. Archivo del Instituto Geográfico Nacional (www.ign.es). 
 
@@ -430,49 +411,40 @@ Inventari de camins municipals de Susqueda - Document per a l’aprovació inici
 
 12 
 
-Desembre 2022
 
 <!-- pàgina 13 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 
 Fig. 1. _Croquis que manifiesta el terreno comprehendido entre los caminos de Vich a Hostalrich pasando por Espinelvas y Arbucias y de Vich a Gerona pasando por Coll Sacabra, altura de la Salud y Amer_ de Ramon Folgueras (1809). 
 
 13 
 
-Desembre 2022
 
 <!-- pàgina 14 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 
 Fig. 2. Detall del mapa _Provincia de Gerona_ de Francisco Coello (1851). 
 
 14 
 
-Desembre 2022
 
 <!-- pàgina 15 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 
 Fig. 3. Detall del mapa del Montseny, les Guilleries i el Collsacabra de Juli Serra (1890). 
 
 15 
 
-Desembre 2022
 
 <!-- pàgina 16 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 
 Fig. 4. Detall del _Mapa Militar Itinerario de España_ (1914). 
 
-Desembre 2022
 
 <!-- pàgina 17 -->
 
@@ -481,7 +453,6 @@ Desembre 2022
 
 Fig. 5. Detall del plànol _Provincia de Gerona. Zona “Osor”. Hojas 1ª y 2ª (Planimetría)_ . Còpia de la Mancomunitat de Catalunya (ca. 1928). 
 
-Desembre 2022
 
 <!-- pàgina 18 -->
 
@@ -490,16 +461,13 @@ Desembre 2022
 
 Fig. 6. Detall de la planimetria municipal de Susqueda elaborada pel _Instituto Geográfico y Catastral_ (1928). 
 
-Desembre 2022
 
 <!-- pàgina 19 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 
 Fig. 7. Plànol topogràfic de Sant Martí Sacalm realitzat a partir de les planimetries de l’ _Instituto Geográfico y Catastral_ (1936). 
 
-Desembre 2022
 
 <!-- pàgina 20 -->
 
@@ -508,20 +476,16 @@ Desembre 2022
 
 Fig. 8. Detall de les minutes del MTN elaborades el 1929 i actualitzades el 1950 pel _Servicio Geográfico del Ejército_ . 
 
-Desembre 2022
 
 <!-- pàgina 21 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 
 Fig. 9. Detall de la planimetria municipal de Susqueda dibuixada sobre fotogrames del vol d’Hisenda, Sèrie H, de 1953-1954. 
 
-Desembre 2022
 
 <!-- pàgina 22 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 
 ### TAULA 1. Situació urbanística dels camins inventariats. 
@@ -568,11 +532,9 @@ Inventari de camins municipals de Susqueda - Document per a l’aprovació inici
 
 22 
 
-Desembre 2022
 
 <!-- pàgina 23 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 |_36_|Camí vell del Coll a Osor|Xi (parcialment)||GR178|
 |---|---|---|---|---|
@@ -596,11 +558,9 @@ Inventari de camins municipals de Susqueda - Document per a l’aprovació inici
 
 23 
 
-Desembre 2022
 
 <!-- pàgina 24 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 ### **4. RESULTATS** 
 
@@ -654,11 +614,9 @@ Al POUM de Susqueda el camí està inclòs dins la Xarxa bàsica local (X2): con
 
 El camí de Susqueda al Coll és un camí de ferradura amb una amplada mitjana de 2,0 metres. Aquest camí era tradicionalment l’itinerari més directe per accedir al Coll des del nucli de Susqueda. 
 
-Desembre 2022
 
 <!-- pàgina 25 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 Es tracta d’un camí històric documentat cartogràficament al _Mapa del Montseny, les Guilleries i Collsacabra_ de Juli Serra, de 1890, i al _Mapa Militar Itinerario de España_ , de 1914. 
 
@@ -724,11 +682,9 @@ L’existència i el traçat del camí estan documentats fotogramètricament pel
 
 25 
 
-Desembre 2022
 
 <!-- pàgina 26 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 El camí  figura amb el nom de “ _Camí del Puig_ ”, “ _Camí de Puig de Rajols_ ” i “ _Camí de Paderneres_ ” a la cartografia oficial vigent de l’Institut Cartogràfic i Geològic de Catalunya (sèrie 5000). 
 
@@ -790,11 +746,9 @@ Al POUM de Susqueda el camí està inclòs dins la Xarxa complementària (X3p: x
 
 26 
 
-Desembre 2022
 
 <!-- pàgina 27 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 El camí està inclòs al catàleg de béns a protegir del POUM de Susqueda (C-01), en qualitat de Patrimoni ambiental i paisatgístic, amb la categoria C: Bé amb protecció urbanística (BPU), amb un nivell de proteccció: Integral. Es protegeix el conjunt del camí encara existent, tant en el traçat com en els seus elements més característics, parets, paviments, que el delimiten. 
 
@@ -862,7 +816,6 @@ i apareix també dibuixat al quadern del _Instituto Geográfico_ , de l’any 19
 
 27 
 
-Desembre 2022
 
 <!-- pàgina 28 -->
 
@@ -935,11 +888,9 @@ Es tracta d’un dels dos camins històrics que connectaven Sant Martí amb Amer
 
 La primera representació cartogràfica del camí es troba al _Croquis que manifiesta el terreno comprehendido entre los caminos de Vich a Gerona pasando por Coll Sacabra, altura de la Salud y Amer_ , de l’any 1809. 
 
-Desembre 2022
 
 <!-- pàgina 29 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 El camí històric ja figura al mapa de la província de Girona de Francisco Coello, de l’any 1851, i està documentat cartogràficament també al _Mapa del Montseny, les Guilleries i Collsacabra_ de Juli Serra, de 1890, al _Mapa Militar Itinerario de España_ , de 1914, i al mapa del municipi de Sant Martí Sacalm, de l’any 1936. 
 
@@ -1007,11 +958,9 @@ El camí de Rupit al Far és un camí de terra amb una amplada mitjana de 3,0 me
 
 29 
 
-Desembre 2022
 
 <!-- pàgina 30 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 #### **25. Camí de Sant Martí Sacalm a Sant Joan de Fàbregues** 
 
@@ -1073,11 +1022,9 @@ Es tracta d’un camí històric que està documentat cartogràficament al _Mapa
 
 30 
 
-Desembre 2022
 
 <!-- pàgina 31 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 El camí històric apareix dibuixat al quadern del _Instituto Geográfico_ , de l’any 1926, que acompanya l’acta d’atermenament dels termes municipals de Susqueda i Pruit-Rupit del mateix any, amb el nom de “ _Camino Viejo de la Salud”._ 
 
@@ -1141,11 +1088,9 @@ El camí figura al primer mapa oficial del terme municipal de Susqueda, la plani
 
 31 
 
-Desembre 2022
 
 <!-- pàgina 32 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 L’existència i el traçat del camí estan documentats fotogramètricament pels vols americans Sèrie A, de 1945-1946, i Sèrie B, de 1956-1957. 
 
@@ -1211,11 +1156,9 @@ Al POUM el camí està parcialment inclòs dins la Xarxa d’itineraris paisatg�
 
 32 
 
-Desembre 2022
 
 <!-- pàgina 33 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 #### **41. Camí del Grau de Casadevall** 
 
@@ -1283,11 +1226,9 @@ El camí està senyalitzat formant part dels itinerari GR83 i PR222 (Camí ral d
 
 33 
 
-Desembre 2022
 
 <!-- pàgina 34 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 Al POUM de Susqueda el camí està inclòs dins la Xarxa bàsica local (X2): constituïda per el camí de Sant Martí Sacalm al Santuari de la Mare de Déu del Coll, la carretera del Pasteral a la presa de Susqueda i la carretera d’Amer a Sant Martí Sacalm. Subjectes a la seva legislació específica i les condicions de "via integrada" establertes a l'apartat 6 de l'article 4.4 de les NOT. 
 
@@ -1361,11 +1302,9 @@ A aquesta secció del camí, amb caràcter general, són d’aplicació les mate
 
 34 
 
-Desembre 2022
 
 <!-- pàgina 35 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 ### **5. RESUM** 
 
@@ -1415,11 +1354,9 @@ El camí 47 (Camí de Serrallonga) s’ha incorporat al camí 8 (Camí del Sui).
 
 35 
 
-Desembre 2022
 
 <!-- pàgina 36 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 44- Camí del Grau de Santa Anna 45- Camí de l'Esquerra 
 
@@ -1449,35 +1386,28 @@ Quant a morfologia i tipus de ferm, les vies asfaltades sumen una longitud de 15
 
 36 
 
-Desembre 2022
 
 <!-- pàgina 37 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 #### **Figura 11. Mapa general** 
 
 37 
 
-Desembre 2022
 
 <!-- pàgina 38 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 ### **ANNEX 1. FITXES DESCRIPTIVES** 
 
 38 
 
-Desembre 2022
 
 <!-- pàgina 39 -->
 
-Inventari de camins municipals de Susqueda - Document per a l’aprovació inicial 
 
 ### **ANNEX 2. ATLES DE L’INVENTARI** 
 
 39 
 
-Desembre 2022
 

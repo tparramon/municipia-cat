@@ -62,75 +62,53 @@ Quantitat: 12.000 €
 
 2) Comunitat de Propietaris Pl. Rafael Casanova, 5 
 
-CIF: H59471607 
 
-Quantitat: 12.000 € 
 
 3) Comunitat de Propietaris Pg. Estació, 20 
 
-CIF: H59638684 
 
-Quantitat: 12.000 € 
 
 4) Comunitat de Propietaris Av. Lluís Companys, 2 
 
-CIF: H59500397 
 
-Quantitat: 12.000 €
 
 <!-- pàgina 3 -->
 
 5) Comunitat de Propietaris Pg. Estació, 24 
 
-CIF: H59471581 
 
-Quantitat: 12.000 € 
 
 6) Comunitat de Propietaris Carrer Jacint Verdaguer, 1 
 
-CIF: H59485169 
 
-Quantitat: 12.000 € 
 
 **Segon.** Disposar les despeses que se’n deriven per import de 72.000 euros, amb càrrec a l’ aplicació pressupostaria 501 1522 78000 de l’exercici 2022, que s’indica a continuació: 
 
 1) Comunitat de Propietaris Carrer Casamada, 2 
 
-CIF: H59638676 
 
-Quantitat: 12.000 € 
 
 2) Comunitat de Propietaris Pl. Rafael Casanova, 5 
 
-CIF: H59471607 
 
-Quantitat: 12.000 € 
 
 3) Comunitat de Propietaris Pg. Estació, 20 
 
-CIF: H59638684 
 
-Quantitat: 12.000 € 
 
 4) Comunitat de Propietaris Av. Lluís Companys, 2 
 
-CIF: H59500397 
 
-Quantitat: 12.000 €
 
 <!-- pàgina 4 -->
 
 5) Comunitat de Propietaris Pg. Estació, 24 
 
-CIF: H59471581 
 
-Quantitat: 12.000 € 
 
 6) Comunitat de Propietaris Carrer Jacint Verdaguer, 1 
 
-CIF: H59485169 
 
-Quantitat: 12.000 € 
 
 **Tercer** .- Publicar el present acord al tauler municipal d’anuncis, tenint aquesta efectes de notificació, en compliment del que disposa la base 13 de les Bases reguladores per a la concessió de subvencions, en règim de concurrència no competitiva, per a la instal·lació d’ ascensors en edificis de tipologia residencial plurifamiliar, en relació a l’article 45.1.b) de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques, i comunicar-lo als Serveis Econòmics. 
 

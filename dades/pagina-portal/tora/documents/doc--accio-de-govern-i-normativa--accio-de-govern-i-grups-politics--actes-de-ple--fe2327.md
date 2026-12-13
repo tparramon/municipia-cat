@@ -87,7 +87,6 @@ El Sr. Alcalde, efectúa les següents esmenes:
 
 S’aprova per unanimitat dels assistents. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -123,7 +122,6 @@ El Sr. Alcalde diu que des del Departament han sol·licitat que s’aprovessin m
 
 El Sr. Màrius CODINA i CLOSA, regidor no adscrit, pregunta quins dies seran la festa major d’enguany. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -151,7 +149,6 @@ S’aprova per unanimitat dels assistents.
 
 2.2. L’art. 20.Dos LPGE 2016, que té caràcter bàsic, determina que durant l’any 2016 no es procedirà a la contractació de personal temporal, ni al nomenament de personal estatutari temporal o de funcionaris interins, llevat en casos excepcionals i per a cobrir necessitats urgents i inajornables que es restringiran als sectors, funcions i categories professionals que es considerin prioritaris o que afectin al funcionament dels serveis públics essencials. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -195,7 +192,6 @@ La majoria corresponen a serveis públics essencials d’atenció directa, refer
 
 # **Intervencions i opinions:** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -223,7 +219,6 @@ S’aprova per unanimitat dels assistents.
 
 Per manca de pressupost del Departament de Territori i Sostenibilitat en les successives anualitats no es va poder executar l’obra.  Durant l’any 2015 es van portar a terme  negociacions que van conduir a un nou conveni per realitzar el projecte amb un ajust pressupostari, per facilitar la seva viabilitat, passant a un pressupost per contracte de 125.000,02 € (Iva inclòs). 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -255,7 +250,6 @@ La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Convergència i Un
 
 El Sr. Alcalde diu que a la proposta d’aprovació ja se’n parla d’això, i que l’aprovació inicial es va fer a l’octubre  del 2010 i incloïa més carrers però que fruit de les restriccions pressupostàries s’ha passat d’un conveni d’un import de 180.000,00 € a 120.000,00 € . 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -287,7 +281,6 @@ S’aprova per unanimitat dels assistents.
 
 2.1. La normativa aplicable és la següent: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -329,7 +322,6 @@ En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d�
 
 El Sr. Alcalde diu que es ja va parlar a la comissió de l’aigua i també que en aquesta legislatura es va aprovar pel Ple la contractació de la redacció del projecte sobre l’abastament d’aigua al municipi de Torà cap a la MAAS, a més d’un informe sobre un hipotètic subministrament d’aigua de màxim i un de mínim.  Enguany l’ACA ha publicat una convocatòria de subvenció d’aigua, per 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -358,7 +350,6 @@ S’adjunta la relació de decrets pendents de donar-ne compte al Ple:
 |44/2016|08/06/2016|Aprovació de la sol·licitud de subvenció “Programació anual<br>d’activitats adreçades a les dones. 2016” davant de l’Institut<br>Català de les Dones.|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -397,5 +388,4 @@ En compliment de l’article 111 del Decret Legislatiu 2/2003, estenc la present
 
 Vist-i-plau La Secretària,                                                              L’Alcalde, Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

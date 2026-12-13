@@ -51,7 +51,6 @@ Amb el quòrum suficient per que la celebració d’aquest ple sigui vàlida, el
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA c/ Major, 1 43774 La Torre de Fontaubella PRIORAT 
 
 # **1.-  Memòria valorada “Recuperació del primer punt d’abastiment d’aigua potable” i la inclusió d’aquesta memòria en el Fons Estatal per l’Ocupació i la Sostenibilitat Local** 
 
@@ -77,7 +76,6 @@ Examinats els requisits de l’esmentat Reial decret-llei i de la Resolució de 
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA c/ Major, 1 43774 La Torre de Fontaubella PRIORAT 
 
 Passada a votació les propostes, resulten APROVADES per la totalitat dels assistents. 
 
@@ -107,7 +105,6 @@ Per tant, es proposa al Ple l’adopció dels següents acords:
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA c/ Major, 1 43774 La Torre de Fontaubella PRIORAT 
 
 **Primer.-** Aprovar la memòria Valorada per a la realització de l’estació de transferència de Residus de La Torre de Fontaubella. 
 
@@ -131,7 +128,6 @@ En una situació com l’actual, d’atzucacs jurídics i desorientació políti
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE LA TORRE DE FONTAUBELLA c/ Major, 1 43774 La Torre de Fontaubella PRIORAT 
 
 democràcia espanyola quan topa de ple, encara que sigui en un pla merament simbòlic, amb el dret a decidir del poble català. 
 

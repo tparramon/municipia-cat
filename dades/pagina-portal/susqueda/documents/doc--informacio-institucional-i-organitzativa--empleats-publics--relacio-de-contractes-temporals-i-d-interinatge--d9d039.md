@@ -135,7 +135,6 @@ L’òrgan de selecció, sota el seu criteri, proposarà a l’autoritat convoca
 
 _________________________________________________________________________ Ajuntament, 1 - 17171 Sant Martí Sacalm Tel. 972.190.188 www.susqueda.cat ajuntament@susqueda.cat 
 
-Tel. 972.190.188 ajuntament@susqueda.cat
 
 <!-- pàgina 5 -->
 
@@ -174,7 +173,6 @@ La puntuació total obtinguda serà la suma de les qualificacions obtingudes per
 
 Ajuntament, 1 - 17171 Sant Martí Sacalm www.susqueda.cat 
 
-Tel. 972.190.188 ajuntament@susqueda.cat
 
 <!-- pàgina 6 -->
 
@@ -199,7 +197,6 @@ Autoritzada la contractació, el servei de secretaria procedirà a efectuar la l
 
 Ajuntament, 1 - 17171 Sant Martí Sacalm www.susqueda.cat 
 
-Tel. 972.190.188 ajuntament@susqueda.cat
 
 <!-- pàgina 7 -->
 
@@ -228,7 +225,6 @@ L’òrgan de selecció resoldrà totes les incidències o dubtes que es planteg
 
 _________________________________________________________________________ Ajuntament, 1 - 17171 Sant Martí Sacalm Tel. 972.190.188 www.susqueda.cat ajuntament@susqueda.cat 
 
-Tel. 972.190.188 ajuntament@susqueda.cat
 
 <!-- pàgina 8 -->
 
@@ -248,7 +244,6 @@ Susqueda, a la data de la signatura electrònica
 
 _________________________________________________________________________ Ajuntament, 1 - 17171 Sant Martí Sacalm Tel. 972.190.188 www.susqueda.cat ajuntament@susqueda.cat 
 
-Tel. 972.190.188 ajuntament@susqueda.cat 
 
 
 Signat per: Diputació de Girona 

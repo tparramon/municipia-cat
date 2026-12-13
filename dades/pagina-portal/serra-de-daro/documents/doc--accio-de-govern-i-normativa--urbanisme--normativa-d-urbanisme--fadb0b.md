@@ -69,7 +69,6 @@ Aprovació provisional: Ple 23/03/2016
 
 i Generalitat de Catalunya SCUG/00312/2015 / 057620 / G/3271320
 Hi Departament de Territori
-i Sostenibilitat
 
 No s'ha presentat cap al-legació dins el nou termini d'informació pública.
 
@@ -123,8 +122,6 @@ la futura edificació de la parcel-la situada a la banda de ponent del camí de 
 
 MI Generalitat de Catalunya SCUG/00312/2015 / 057620 / G/3271320
 
-Departament de Territori
-i Sostenibilitat
 
 ressegueix el nucli antic de Sant Iscle d'Empordà, qualificada amb la Clau 2, zona de
 creixement rural.
@@ -175,8 +172,6 @@ de Sant Iscle de les NNSS.
 <!-- pàgina 4 -->
 
 Generalitat de Catalunya SCUG/00312/2015 / 057620 / G/3271320
-Departament de Territori
-i Sostenibilitat
 
 Valoració de l'expedient
 

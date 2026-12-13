@@ -50,7 +50,6 @@ L’article 58 del conveni col·lectiu diu que els/les empleats/des que en el de
 
 **Segon** . Notificar el present acord a la persona interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -146,7 +145,6 @@ La ubicació i horari de funcionament de les diferents parades autoritzades s’
 
 Els sol·licitants han d’estar donats d’alta a l’Impost sobre **Activitats Econòmiques** en l’epígraf corresponent, donats d’alta al règim corresponent de la **Seguretat Social** i han de tenir concertada una **assegurança de responsabilitat civil** per l’atracció que es pretén instal·lar. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -182,7 +180,6 @@ Parets revestides de rajola o materials rentables fins a una alçada mínima de 
 
 Combustibles: Sòlid: si les masses estan en contacte amb els fums o gasos, aquests hauran de ser de tal naturalesa que no puguin originar cap contaminació. Queda prohibit 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -200,7 +197,6 @@ Espai per a emmagatzemar productes i estris de la neteja.
 
 S’haurà d’acreditar formació en manipulació d’aliments. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -233,7 +229,6 @@ _En conseqüència caldrà requerir al propietari del la parcel.la amb referènc
 
 Vist l’article 15 del Reial Decret Legislatiu 7/2015, de 30 d’octubre, pel que s’aprova el Text Refós de la Llei del Sòl i Rehabilitació Urbana, de caràcter bàsic, preveu el deure de conservació de les condicions legals de seguretat, salubritat, accessibilitat universal i ornament, inherent al dret de propietat dels terrenys, instal·lacions, construccions i edificacions. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 9 -->
 
@@ -259,7 +254,6 @@ Atès que l'incompliment injustificat de les ordres d’execució habilita a l�
 
 a) L’execució subsidiària a càrrec de la persona obligada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 10 -->
 
@@ -273,7 +267,6 @@ Segon: Concedir a la senyora N.S.F. un tràmit d’audiència per un termini de 
 
 Tercer: Comunicar aquesta resolució a la interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 11 -->
 
@@ -324,13 +317,11 @@ Segon: Reconèixer les obligacions i ordenar els pagaments de les despeses relac
 |F/1212|29/06/2022|FAC00581|3.000€|MURPHYLAND|CONCERT<br>HOSTALETS<br>19<br>D’AGOST|
 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 13 -->
 
 Signat i datat electrònicament 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 14 -->
 
@@ -372,7 +363,6 @@ Vistos els documents presentats pel guàrdia municipal indicant la nocturnitat d
 
 **Segon** . Notificar el present acord a la persona interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 16 -->
 
@@ -403,7 +393,6 @@ Assistència al Judici al Jutjat de Primera Instància i Instrucció núm.1 de V
 
 **Tercer** : Notificar l’acord a la persona interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 17 -->
 
@@ -422,7 +411,6 @@ Vistos els documents presentats pel guàrdia municipal indicant la nocturnitat d
 
 **Segon** . Notificar el present acord a la persona interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 18 -->
 
@@ -441,7 +429,6 @@ Vistos els documents presentats pel guàrdia municipal indicant la nocturnitat d
 
 **Segon** . Notificar el present acord a la persona interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 
 <!-- pàgina 19 -->
 
@@ -472,5 +459,4 @@ Assistència al Judici al Jutjat de Primera Instància i Instrucció núm.1 de V
 
 **Tercer** : Notificar l’acord a la persona interessada. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85 – Email: balenya@diba.cat
 

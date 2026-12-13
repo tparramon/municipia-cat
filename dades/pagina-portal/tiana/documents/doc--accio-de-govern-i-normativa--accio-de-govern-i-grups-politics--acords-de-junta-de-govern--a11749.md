@@ -54,7 +54,6 @@ Sindicatura de Greuges presenta informe sobre dotació de pistoles elèctriques 
 
 <!-- pàgina 2 -->
 
-JGL300519 
 
 sobre la situació actual després de transcorreguts dos anys des de la publicació de les conclusions del grup de treball del Parlament. 
 
@@ -80,7 +79,6 @@ Sra. Esther Pujol Martí, 1.522 euros; Sra. Núria Blasco Cervera, 1.322 euros; 
 
 <!-- pàgina 3 -->
 
-JGL300519 
 
 - CiU: 3 membres + 1 grup = 495 euros. 
 
@@ -114,7 +112,6 @@ JGL300519
 
 <!-- pàgina 4 -->
 
-JGL300519 
 
 - Autoritzar, a petició de l’Alcaldia, l’expedició d’un manament a justificar per import de 1.000,00 euros, a favor de la Sra. M.D., (Secretària d’Alcaldia), per atendre despeses derivades de l’organització del TAST TIANA 2019 i altres, d’acord amb l’informe favorable d’Intervenció. (Exp. 1153/19) 
 
@@ -144,7 +141,6 @@ S'autoritza la simultaneïtat de les obres d'urbanització i edificació, de con
 
 <!-- pàgina 5 -->
 
-JGL300519 
 
 protecció de la legalitat urbanística, aprovat per Decret 64/2014, de 13 de maig. 
 
@@ -170,7 +166,6 @@ Caldrà aportar per a garantir la reposició d'elements de mobiliari urbà o inf
 
 <!-- pàgina 6 -->
 
-JGL300519 
 
 Caldrà abonar en concepte d'ocupació de la via pública la quantitat de 1.009 euros. 
 
@@ -200,7 +195,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 7 -->
 
-JGL300519 
 
 **- Exp. 1109/2019.-** Autoritzar a C.B.C., per realitzar treballs consistents en reforma bany. 
 
@@ -232,7 +226,6 @@ Havent-se procedit a l’examen i valoració de les sol·licituds i elaboració 
 
 <!-- pàgina 8 -->
 
-JGL300519 
 
 - Aula Extensió Universitària: 2.241,25 euros. 
 
@@ -276,7 +269,6 @@ Havent-se procedit a l’examen i valoració de les sol·licituds i elaboració 
 
 <!-- pàgina 9 -->
 
-JGL300519 
 
 - Tri Tiana: 2.183 euros. 
 
@@ -344,7 +336,6 @@ JGL300519
 
 <!-- pàgina 10 -->
 
-JGL300519 
 
 3.- Fer avinent a les entitats que abans de transferir la resta de la subvenció es verificarà que hagin acreditat degudament les despeses corresponents als ajuts rebuts. 
 

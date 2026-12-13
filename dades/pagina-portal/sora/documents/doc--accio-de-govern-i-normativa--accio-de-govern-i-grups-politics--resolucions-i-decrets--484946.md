@@ -67,7 +67,6 @@ IDENTIFICADORS
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/63_ASSABENTAT MODIFICACIÓ EXPLOTACIÓ_03042025** 
 
 ESTAT 
 
@@ -112,7 +111,6 @@ _d) Règim de comunicació. Hi són sotmeses les activitats de l'annex III. El t
 
 - **IV.** Així doncs, tanmateix com estableix l’article 51 de la mateixa normativa referent a les activitats sotmeses a comunicació: 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 2
 
@@ -120,7 +118,6 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/63_ASSABENTAT MODIFICACIÓ EXPLOTACIÓ_03042025** 
 
 **SIGNAT** 03/04/2025 11:48 
 
@@ -171,7 +168,6 @@ IDENTIFICADORS Núm.: **2025/63**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/63_ASSABENTAT MODIFICACIÓ EXPLOTACIÓ_03042025** 
 
 **SIGNAT** 03/04/2025 11:48 
 
@@ -202,7 +198,6 @@ Ho certifico i en dono fe, el Secretari-Interventor, Arnau Bonell i López
 
 Sora, a la data i hora que resten enregistrades a la diligència de signatura electrònica del document. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 4
 

@@ -236,7 +236,6 @@ accés a la informació pública i bon govern, es donarà publicitat del present
 Registre de convenis de col-laboració i cooperació de la Generalitat de Catalunya i el vveb de l'Agència
 de l'Habitatge de Catalunya.
 
-Pàgina4
 04 Exp. núm.: 2020/3096
 
 into Loioma
@@ -296,5 +295,4 @@ Secretari de l'Ajuntament
 8:06:58
 -02'00'
 
-Pàgina5
 Exp. núm.: 2020/3096

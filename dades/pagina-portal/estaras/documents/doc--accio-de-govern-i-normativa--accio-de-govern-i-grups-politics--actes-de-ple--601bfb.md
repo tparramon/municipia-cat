@@ -91,7 +91,6 @@ Com a ciutadans europeus i catalans, compromesos amb les decisions de les nostre
 
 Que els nostres municipis han d'atendre les directrius dels nostres parlaments i participar activament procurant la implantació de qualsevol sistema de producció d'energia renovable en el nostre territori. A la vegada, coordinadament amb la Generalitat de Catalunya: 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 3 -->
 
@@ -127,7 +126,6 @@ Vist que el grup municipal d’Inse-AM proposa:
 
 1. Reiterar l’aposta de l’Ajuntament d’Estaràs per les energies renovables, com a eina fonamental en el canvi energètic, per deixar de dependre de les energies d’origen fòssil i nuclear. 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 4 -->
 
@@ -157,7 +155,6 @@ Les regidores Montserrat Coberó i Montserrat Farrera, voten a favor. La regidor
 
 El Sr. Jaume Trilla i el regidor Jordi Duocastella i la regidora Carme Diví voten en contra. La regidora manifesta que havent un manifest part part del Consell Comarcal la Segarra, considera que no és necessari un d’altre. 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 5 -->
 
@@ -194,7 +191,6 @@ La regidora Montse Coberó s’absté en el seu vot.
 
 Els regidors Jordi Duocastella, Montse Farrera, Montse Divi i Jaume Trilla voten a favor de l’acord. 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 6 -->
 
@@ -235,7 +231,6 @@ S’aprova l’acord per majoria absoluta.
 
 - El preu del contracte es fixa en 29.090,00€ IVA exclòs i 6.108,9€ d'IVA 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 7 -->
 
@@ -303,7 +298,6 @@ De conformitat amb el que es disposa en l'article 177.2 del Text Refós de la Ll
 
 Aquesta modificació es finança amb càrrec al romanent líquid de Tresoreria, en els següents termes: 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 9 -->
 
@@ -331,7 +325,6 @@ Estaràs, 3 de desembre de 2020
 
 La secretària                                                                         L’Alcalde Yasmina Fecha: Vist i plau Masana Caston - 2021.04. Jaume Trilla Firmado digitalmente DNI 29 Torné - DNI por Jaume Trilla Torné - 11:18:59 DNI 40868321N (TCAT) 47691184V (TCAT) +02'00' 40868321N (TCAT) Fecha: 2021.04.29 11:59:08 +02'00' Jaume Trilla Torné 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 10 -->
 
@@ -366,7 +359,6 @@ Us reenvio la mail que vaig fer arribar al responsable tècnic de la creació de
 
 Molt bon dia, 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 11 -->
 
@@ -400,7 +392,6 @@ Queda clar que el mecanisme és el mateix que per incorporar-se com a membre de 
 
 _Article 13. Competències de l’Assemblea General Seran competències de l’Assemblea General les que s’enumeren a continuació: f) L’admissió de nous integrants a l’AMEP i la separació dels seus membres, inclosa la derivada de la baixa  disciplinària dels associats._ 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 
 <!-- pàgina 12 -->
 
@@ -414,5 +405,4 @@ Si us trobeu en alguna situació que pugueu plantejar com a excepcional, o amb a
 
 Salutacions. Ajuntament de Terrassa Director del Programa per la Transició Energètica” 
 
-Plaça de l’Església, 6 25214  ESTARÀS (Lleida) Tel / Fax  973 556 340
 

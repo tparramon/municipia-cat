@@ -59,7 +59,6 @@ Sra. Montserrat Bonet, Secretària
 <!-- pàgina 2 -->
 
 ```
-Acta Ple 05/07/2011
 ```
 
 
@@ -88,7 +87,6 @@ S’aprova per UNANIMITAT, l’Acta de la sessió constitutiva de la corporació
 <!-- pàgina 3 -->
 
 ```
-Acta Ple 05/07/2011
 ```
 
 
@@ -125,7 +123,6 @@ Per tot això, es proposa al Ple l’adopció dels acords següents:
 <!-- pàgina 4 -->
 
 ```
-Acta Ple 05/07/2011
 ```
 
 
@@ -162,7 +159,6 @@ TERCER.- Nomenar a Sandra Garrido Ramon com a representant municipal a l’Assoc
 <!-- pàgina 5 -->
 
 ```
-Acta Ple 05/07/2011
 ```
 
 
@@ -197,7 +193,6 @@ De conformitat amb el que disposa l’article 35.2.b) del Reglament d’organitz
 <!-- pàgina 6 -->
 
 ```
-Acta Ple 05/07/2011
 ```
 
 
@@ -236,7 +231,6 @@ En virtut del principi d’autoorganització i amb la finalitzat de fer més efi
 <!-- pàgina 7 -->
 
 ```
-Acta Ple 05/07/2011
 ```
 
 
@@ -275,7 +269,6 @@ L’abast de les funcions d’aquesta delegació comporta facultats de direcció
 <!-- pàgina 8 -->
 
 ```
-Acta Ple 05/07/2011
 ```
 
 
@@ -306,7 +299,6 @@ Es dona compte de la següent proposta d’acord:
 <!-- pàgina 9 -->
 
 ```
-Acta Ple 05/07/2011
 ```
 
 
@@ -339,7 +331,6 @@ Sotmesa la proposta a votació és aprovada per UNANIMITAT dels membres presents
 <!-- pàgina 10 -->
 
 ```
-Acta Ple 05/07/2011
 ```
 
 
@@ -372,7 +363,6 @@ Vista la certificació d’obra cinquena de l’obra de rehabilitació de la pla
 <!-- pàgina 11 -->
 
 ```
-Acta Ple 05/07/2011
 ```
 
 
@@ -409,7 +399,6 @@ Es proposa al Ple l’adopció del següent ACORD:
 <!-- pàgina 12 -->
 
 ```
-Acta Ple 05/07/2011
 ```
 
 
@@ -446,7 +435,6 @@ Per tot l’anterior es proposa a la consideració del ple:
 <!-- pàgina 13 -->
 
 ```
-Acta Ple 05/07/2011
 ```
 
 
@@ -481,7 +469,6 @@ D’acord amb l’assignació que se’ns fa en aquesta Resolució, per al 2010,
 <!-- pàgina 14 -->
 
 ```
-Acta Ple 05/07/2011
 ```
 
 

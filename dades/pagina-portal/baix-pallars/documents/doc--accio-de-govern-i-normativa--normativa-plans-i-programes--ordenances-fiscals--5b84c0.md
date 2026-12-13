@@ -137,7 +137,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 
 4 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada.
 
@@ -157,7 +156,6 @@ La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació
 
 5 
 
-C/ Sant Sebastià, 1 – 25590 – Gerri de la Sal Tel. 973662040 Fax. 973662183 <u>ajuntament@baixpallars.ddl.net</u> 
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizándolos a efectos de gestión operativa. Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicándolo por escrito a la dirección arriba referenciada.
 

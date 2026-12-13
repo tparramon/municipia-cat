@@ -128,9 +128,7 @@ CERTIFICADO
 Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 2 de 6
 
 Codi Validació: EC4RVVAS9P9Y GESQ4RMEENPCJR
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
-El
 
 <!-- pàgina 3 -->
 
@@ -176,12 +174,8 @@ Número: 2023-0905 Data: 03/05/2023
 
 CERTIFICADO
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 3 de 6
 
-Codi Validació: EC4RVVAS9P9Y GESQ4RMEENPCJR
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
-El
 
 <!-- pàgina 4 -->
 
@@ -234,12 +228,8 @@ Número: 2023-0905 Data: 03/05/2023
 
 CERTIFICADO
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 4 de 6
 
-Codi Validació: EC4RVVAS9P9Y GESQ4RMEENPCJR
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
-El
 
 <!-- pàgina 5 -->
 
@@ -295,12 +285,8 @@ Número: 2023-0905 Data: 03/05/2023
 
 CERTIFICADO
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 5 de 6
 
-Codi Validació: EC4RVVAS9P9Y GESQ4RMEENPCJR
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
-El
 
 <!-- pàgina 6 -->
 
@@ -337,10 +323,6 @@ Número: 2023-0905 Data: 03/05/2023
 
 CERTIFICADO
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 6 de 6
 
-Codi Validació: EC4RVVAS9P9Y GESQ4RMEENPCJR
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
-El
 

@@ -158,10 +158,7 @@ Dec.original signat per: Document electrònic garantit amb signatura electrònic
 Ger irrre ss 10/05/2022, vveb csv.gencat.cat fins al 17/05/2026
 avid Mascort Subiranas i i
 4 caus 2544 : : 3 Data creació còpia:
-12/05/2022 Original electrònic / Còpia electrònica autèntica 17/05/2022 08:54:50
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 2 de 8
 
 <!-- pàgina 3 -->
 
@@ -241,10 +238,7 @@ Dec.original signat per: Document electrònic garantit amb signatura electrònic
 Ger irrre ss 10/05/2022, vveb csv.gencat.cat fins al 17/05/2026
 avid Mascort Subiranas i i
 4 caus 2544 : : 3 Data creació còpia:
-12/05/2022 Original electrònic / Còpia electrònica autèntica 17/05/2022 08:54:50
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 3 de 8
 
 <!-- pàgina 4 -->
 
@@ -320,10 +314,7 @@ Dec.original signat per: Document electrònic garantit amb signatura electrònic
 Ger irrre ss 10/05/2022, vveb csv.gencat.cat fins al 17/05/2026
 avid Mascort Subiranas i i
 4 caus 2544 : : 3 Data creació còpia:
-12/05/2022 Original electrònic / Còpia electrònica autèntica 17/05/2022 08:54:50
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 4 de 8
 
 <!-- pàgina 5 -->
 
@@ -400,12 +391,10 @@ vveb csv.gencat.cat fins al 17/05/2026
 
 12/05/2022 Original electrònic / Còpia electrònica autèntica
 
-CODI SEGUR DE VERIFICACIÓ
 
 Data creació còpia:
 17/05/2022 08:54:50
 
-Pàgina 5 de 8
 
 <!-- pàgina 6 -->
 
@@ -447,7 +436,4 @@ Doc.original signat per: Document electrònic garantit amb signatura electrònic
 Gota Es aa 10/05/2022, vveb csv.gencat.cat fins al 17/05/2026
 avid Mascort Subiranas . .
 H sas 2544 : ç 3 Data creació còpia:
-12/05/2022 Original electrònic / Còpia electrònica autèntica 17/05/2022 08:54:50
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 6 de 8

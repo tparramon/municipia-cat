@@ -66,11 +66,8 @@ Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <!-- pàgina 2 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000067 
 
 AJUNTAMENT 
 
@@ -97,15 +94,11 @@ SIGNATURES 1.- JOSEP GIBERT MARTI (AUT) (Alcalde), 22/10/2021 10:02 2.- JORDI TU
 
 **<mark>Primer.</mark>** <mark>- Aprovar l’inici de l’expropiació forçosa per raó d’urbanisme per tal d’adquirir una part de la finca registral núm. 576, parcel·la cadastral 2619801EG0621N0001IU, qualificada com a sòl urbà, clau 1 de casc urbà segons les Normes Subsidiàries de Planejament de Garrigoles,</mark> 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <!-- pàgina 3 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000067 
 
 AJUNTAMENT 
 
@@ -140,15 +133,11 @@ SIGNATURES 1.- JOSEP GIBERT MARTI (AUT) (Alcalde), 22/10/2021 10:02 2.- JORDI TU
 
 <mark>Atès que cal col·laborar en el sosteniment en comú de les despeses ordinàries de manteniment que es produeixen, a 100 euros per alumne x 16 alumnes del municipi, total 16.000 euros de despesa.</mark> 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 
 <!-- pàgina 4 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2021000067 
 
 AJUNTAMENT 
 
@@ -193,5 +182,4 @@ _<mark>TERCER. Notificar aquest acord a totes les parts signants del conveni.</m
 
 <mark>Alcalde                                                                                                        El Secretari Josep Gibert Marti                                                                                      Jordi Turon Serra</mark> 
 
-Ajuntament de Garrigoles    c/ Sant Vicenç, 7 17466 GARRIGOLES
 

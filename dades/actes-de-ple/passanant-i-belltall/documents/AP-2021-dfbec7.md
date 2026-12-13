@@ -78,7 +78,6 @@ Es dóna compte, en compliment de l'article 42 del Reglament d'organització, fu
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 16/05/2021 a les 19:44:41 i Magí Ninot Aloy - DNI ** (TCAT) el dia 16/05/2021 a les 21:55:23
 ```
 
@@ -107,7 +106,6 @@ Antoni Garcia Jimenez - DNI ** (TCAT) el dia 16/05/2021 a les 19:44:41 i Magí N
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 16/05/2021 a les 19:44:41 i Magí Ninot Aloy - DNI ** (TCAT) el dia 16/05/2021 a les 21:55:23
 ```
 
@@ -137,7 +135,6 @@ L'alcalde informa sobre l'avançant d'execució del pressupost, de l'exercici 20
 **6.** APROVACIÓ DELS PADRONS FISCALS DE TAXES I PREUS PÚBLICS AGRUPATS 1R I 2N TRIMESTRE DE 2021 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 16/05/2021 a les 19:44:41 i Magí Ninot Aloy - DNI ** (TCAT) el dia 16/05/2021 a les 21:55:23
 ```
 
@@ -172,7 +169,6 @@ _La regidora Miriam Berengué comenta que els números que han passat resposnen 
 Per altra banda i referent el mateix, la regidora Carme Amenós, diu que el que la deixat més sorpresa és el mil set-cents quaranta-nou euros que va costar la seguretat de les festes. Es 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 16/05/2021 a les 19:44:41 i Magí Ninot Aloy - DNI ** (TCAT) el dia 16/05/2021 a les 21:55:23
 ```
 
@@ -191,6 +187,5 @@ _El regidor Pau Minguet, diu que en funció de com evolucioni la pàndemia, mira
 Secretari Interventor Alcalde Antoni Garcia Jimenez Magí Ninot Aloy 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Antoni Garcia Jimenez - DNI ** (TCAT) el dia 16/05/2021 a les 19:44:41 i Magí Ninot Aloy - DNI ** (TCAT) el dia 16/05/2021 a les 21:55:23
 ```

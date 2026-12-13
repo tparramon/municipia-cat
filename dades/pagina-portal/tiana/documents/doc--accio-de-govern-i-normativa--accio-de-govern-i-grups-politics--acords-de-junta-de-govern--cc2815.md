@@ -54,7 +54,6 @@ Restar assabentats dels assumptes de tràmit següents:
 
 <!-- pàgina 2 -->
 
-JGL170419 
 
 Diputació de Barcelona informa del Programa tècnica del pla d’informació i vigilància contra incendis forestals (PVI) per a l’any 2019. 
 
@@ -82,7 +81,6 @@ Agrupació Escolta Roger de Flor comunica instal·lació parada de roses i altre
 
 <!-- pàgina 3 -->
 
-JGL170419 
 
 **- Exp. 245/18.-** Autoritzar a l'empresa Giró Planet, S.L., per realitzar a la finca sita al Cr. Josep Roselló/ Rafael Ballús/ Santiago Rusiñol, parcel·la 3, obres consistents en la construcció d'un edifici plurifamiliar aïllat de 12 habitatges, segons projecte presentat. 
 
@@ -112,7 +110,6 @@ La llicència resta condicionada a la presentació de la següent documentació:
 
 <!-- pàgina 4 -->
 
-JGL170419 
 
 - Caldrà formalitzar el caràcter mancomunat i indivisible de la parcel·la mitjançant inscripció en el Registre de la Propietat. 
 
@@ -142,7 +139,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 5 -->
 
-JGL170419 
 
 Abans d'iniciar les obres, caldrà aportar el projecte i l'assumeix de direcció visat pel col·legi professional corresponent. 
 
@@ -170,7 +166,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 6 -->
 
-JGL170419 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -198,7 +193,6 @@ Autoritzar a X.P.B. per instal·lar una caseta de pirotècnia al Cr. Mar amb acc
 
 <!-- pàgina 7 -->
 
-JGL170419 
 
 **Exp: 689/2019** .- Aprovar  el padró de l’exercici 2018 dels horts municipals, que inclou cànon i despeses consum aigua, segons relació que consta a l'expedient, per un import de 7.104,49 euros. 
 
@@ -222,7 +216,6 @@ Exp. 834/19
 
 <!-- pàgina 8 -->
 
-JGL170419 
 
 - Exercici 2014.- Taxa llicència urbanística.- Clau ORGT 015469180000021350.- Import 3.294,00 euros . 
 

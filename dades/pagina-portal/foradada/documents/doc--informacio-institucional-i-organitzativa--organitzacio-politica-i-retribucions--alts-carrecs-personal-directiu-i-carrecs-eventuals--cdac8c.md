@@ -62,7 +62,6 @@ Títol tècnic superior en Indústria Agropecuària. Professió: Gerent en una d
 
 - **RETRIBUCIONS:** 
 
-No rep cap remuneració mensual. Dieta per assistència al Ple 20€.
 
 <!-- pàgina 4 -->
 
@@ -76,7 +75,6 @@ Regidor de l’Ajuntament des del maig de 2019. Nascut a Ponts l’ any 1945. Ca
 
 - **RETRIBUCIONS:** 
 
-No rep cap remuneració mensual. Dieta per assistència al Ple 20€.
 
 <!-- pàgina 5 -->
 

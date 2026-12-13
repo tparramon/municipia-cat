@@ -84,7 +84,6 @@ Art. 11.  Són funcions específiques del Plenari no renunciables ni delegables:
 
 - d) L’emplaçament dels centres docents dins la demarcació municipal. 
 
-Reglament_Consell_Escolar_Municipal 
 
 2
 
@@ -132,7 +131,6 @@ Art. 16.  Les funcions de les comissions de treball seran les següents:
 
 ## CAPÍTOL V 
 
-Reglament_Consell_Escolar_Municipal 
 
 3
 
@@ -158,7 +156,6 @@ Aquest reglament es va modificar en allò referent a la seva composició, es va 
 
 Aquest reglament es va modificar en allò referent a la seva composició, es va aprovar definitivament al no presentar-se al·legacions a l’acord d’aprovació inicial adoptat pel Ple de l’Ajuntament en sessió de data 30 de març de 2009, i es va publicar en el BOP núm. 133 de data 4 de juny de 2009. 
 
-Reglament_Consell_Escolar_Municipal 
 
 4
 
@@ -166,7 +163,6 @@ Reglament_Consell_Escolar_Municipal
 
 Aquest reglament es va modificar en allò referent a la seva composició, es va aprovar definitivament al no presentar-se al·legacions a l’acord d’aprovació inicial adoptat pel Ple de l’Ajuntament en sessió de data 29 de novembre de 2012, i es va publicar en el BOP de data 11 de febrer de 2013. 
 
-Reglament_Consell_Escolar_Municipal 
 
 5
 

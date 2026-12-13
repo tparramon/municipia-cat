@@ -175,9 +175,7 @@ dels objectius d'interès comú".
 
 <!-- pàgina 4 -->
 
-Mieres
 
-CONSELL COMARCAL DE LA GARROTXA
 
 5. De conformitat amb l'acord delegació de competències del Ple al Consell de Presidència de 17
 d'agost de 2023, l'òrgan competent és el Consell de Presidència per aprovar convenis de
@@ -226,9 +224,7 @@ Aportació Consell 9.682,00 € / 9.500,00 € / 2.500,00 € 4.895,79€ ) 2.75
 
 <!-- pàgina 5 -->
 
-Mieres
 
-CONSELL COMARCAL DE LA GARROTXA
 
 El Consell es compromet a garantir els serveis d'ensenyament, esports i arxiu d'àmbit
 comarcal amb el compromís de qualitat que en exercicis anteriors.
@@ -286,9 +282,7 @@ Consell i a l'alcalde/essa de l'Ajuntament.
 
 <!-- pàgina 6 -->
 
-CONSELL COMARCAL DE LA GARROTXA
 
-Mieres
 
 Cinquè: Modificacions
 

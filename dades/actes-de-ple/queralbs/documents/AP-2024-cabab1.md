@@ -481,7 +481,6 @@ El present conveni té per objecte regular l’encàrrec de gestió entre  l’A
 
 - a)  En cas que el Consell Comarcal del Ripollès no rebi cap ajut per al finançament dels treballs de manteniment i senyalització de la xarxa de senders Itinerànnia i camins 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 20 -->
 
@@ -507,7 +506,6 @@ a) El Consell Comarcal del Ripollès s’encarregarà de contractar o encarregar
 
 - Itinerànnia i les marques blanques i vermelles de senyalització horitzontal GR’s. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 21 -->
 
@@ -533,7 +531,6 @@ Si l’ajut atorgat fos superior a l’import d’executar aquests treballs, i c
 
 - d) Si es dona el cas que el finançament obtingut a través de l’impost en estades en establiments turístics (clàusula tercera.b) i, si és el cas, de l’import rebut mitjançant una subvenció per part de la Conselleria de Territori de la Generalitat 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 22 -->
 
@@ -561,7 +558,6 @@ Les parts que subscriuen el present conveni informen a la resta de les parts que
 
 La base jurídica que legitima el tractament de les dades personals és la formalització i execució del present conveni. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 23 -->
 
@@ -603,7 +599,6 @@ Per a la solució de qualsevol qüestió litigiosa derivada del present acord de
 
 **Quart.** - Facultat tan àmpliament com en dret sigui necessari a l’Alcaldessa il·lustríssima Senyora Maria Immaculada Constans i Ruiz a signat tots i cada un dels documents necessaris per a dur a terme els anteriors acords, i de forma expressa per a la signatura del nou conveni 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 24 -->
 
@@ -641,7 +636,6 @@ La competència en compliment a allò establert en l’article 22 de la Llei 7/1
 
 Entre els serveis que ofereix el Consell Comarcal del Ripollès hi figura el servei de Disseny, redacció, execució i justificació del Pla Local de Joventut del municipi, el projecte d’activitats anual (antic projecte de tècnics compartits de joventut) i el Pla Comarcal de Joventut. Els objectius d’aquest projecte són els de potenciar el desenvolupament de polítiques de joventut als municipis del Ripollès, dinamitzar les accions ja existents en matèria de joventut als municipis per tal que esdevinguin veritables polítiques, potenciar que els ajuntaments aprofitin d’una manera òptima els 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 25 -->
 
@@ -671,7 +665,6 @@ L’encàrrec concret dels serveis que sol·liciti cada ajuntament es formalitza
 
 D’una banda, l’Il·lustríssim senyor **AMADEU ROSELL I MARTÍ** , president del Consell Comarcal del Ripollès, qui actua a l’empara de les facultats de representació que li atorga  l’article 13.1.a del Decret Legislatiu 4/2003, de 4 de novembre, pel qual s’aprova el Text refós de la Llei sobre l’Organització comarcal de Catalunya, i facultat per la signatura del present conveni mitjançant acord de Consell de Govern de la corporació, 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 26 -->
 
@@ -719,7 +712,6 @@ Els serveis universals que s’ofereixen i que, per tant, no tenen cost per als 
 
 - - Projecte d’assessorament educatiu (dubtes sobre orientació educativa, beques, preinscripcions i d’altres). 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 27 -->
 
@@ -743,7 +735,6 @@ per tal que esdevinguin veritables polítiques, potenciar que els ajuntaments ap
 
 **IX** . En el cas que algunes de les accions descrites en el pla local de Joventut es portin a terme per altres tècnics i/o entitats del municipi, la funció del tècnic/a de joventut passa per la coordinació, entenent com a coordinació l’aportació de possibles millores en 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 28 -->
 
@@ -785,7 +776,6 @@ El Consell Comarcal del Ripollès realitzarà les funcions a què es refereix aq
 
 - Disseny, redacció, execució i justificació del Pla Local de Joventut i/o projecte d’activitats anual _(menys aquells projectes que s’especifiquen a continuació i tenen un cost a part)._ 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 29 -->
 
@@ -831,7 +821,6 @@ Les dades podran ser publicades, si escau, en els taulers físics o electrònics
 
 De conformitat amb el Reglament 2016/679 general de protecció de dades i la Llei orgànica 3/2018, de 5 de de desembre, de protecció de dades personals i garantia dels drets digitals, els titulars de les dades personals podran exercitar els drets d'accés, rectificació, supressió, limitació, portabilitat i, si escau, oposició, mitjançant un escrit, acompanyat de fotocòpia del DNI, Passaport o document identificatiu equivalent, a presentar a través del Registre d'Entrada de cadascuna de les entitats. En cas d'estimar una vulneració del dret a la protecció de dades, podrà presentar una reclamació, en primer lloc, davant del Delegat de Protecció de dades corresponent (en el cas del 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 30 -->
 
@@ -869,7 +858,6 @@ Consell Comarcal del Ripollès, dpd@ripolles.cat) i, si escau, davant l’Autori
 
 3.6 Designar la persona responsable del servei a l’ajuntament, que actuarà com a interlocutor/a amb el Consell Comarcal del Ripollès. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 31 -->
 
@@ -913,7 +901,6 @@ La competència en compliment a allò establert en l’article 22 de la Llei 7/1
 
 # **I. Antecedents** 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 32 -->
 
@@ -943,7 +930,6 @@ Als anteriors antecedents li són d’aplicació els següents,
 
 L’Alcadessa resol: 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 33 -->
 
@@ -985,7 +971,6 @@ La competència en compliment a allò establert en l’article 22 de la Llei 7/1
 
 El Consell Comarcal del Ripollès, en el marc de les competències atribuïdes pel Decret Legislatiu 4/2003, de 4 de novembre, pel qual s’aprova el text refós de la Llei 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 34 -->
 
@@ -1007,7 +992,6 @@ En data 04 de desembre de 2023 el Ple de l’Ajuntament de Queralbs es va aprova
 
 Atès que s’ha rebut un entrada per part del Consell Comarcal del Ripollès amb registre d’entrada E2023001701 de data 04 de desembre de 2023 mitjançant la qual es comunicava l’acord relatiu a la formalització del conveni d’encàrrec de gestió entre els ajuntament de Queralbs i Sant Joan de les Abadesses i el Consell Comarcal del Ripollès per a la prestació del servei de confecció de nòmines i assessorament laboral. Deixar sense efecte, des de la formalització del conveni, la pròrroga del conveni de 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 35 -->
 
@@ -1031,7 +1015,6 @@ L’article 110.3 de la Llei 26/2010, estableix que els convenis i protocols s�
 
 V.La competència per a l’aprovació d’aquest Conveni correspon al Ple, atès que de conformitat amb l’article 47.2.h) de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, els acord relatius a l’acceptació d’encàrrecs de gestió realitzats per d’altres administracions requereixen de majoria absoluta del número legal de membres de la corporació. De conformitat amb l’article 22.4 de la mateixa Llei 7/1985 no podran ser objecte de delegació ni a la Presidència ni al Consell de Govern aquelles atribucions que corresponen al Ple per exigir per a la seva aprovació una majoria especial. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 36 -->
 
@@ -1059,7 +1042,6 @@ Que en data [...] va tenir entrada al Registre del Consell Comarcal del Ripollè
 
 Que en data [...] es va formalitzar un conveni de col·laboració entre el Consell Comarcal del Ripollès i l’Ajuntament de [...]/l’entitat [...], la vigència del qual s’iniciava el dia [...], relatiu a la prestació del servei de confecció de nòmines i assessorament laboral. O 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 37 -->
 
@@ -1130,7 +1112,6 @@ Per tal que el cobrament quedi garantit, [...] autoritza expressament al Consell
 
 Les dades personals facilitades, per als casos en què es tracti de persona/es física/ques, o en el cas de ser representant/s d'una persona jurídica, així com la curricular i altres d'índole laboral, del/els treballador/es que realitzaran el servei, seran tractats per [...], en qualitat de Responsable de Tractament. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 39 -->
 
@@ -1156,7 +1137,6 @@ De manera enunciativa i no limitativa, l’Encarregat del Tractament, assumirà 
 
 **iii.Seguretat** de les dades.- Atendrà a les instruccions que en matèria de seguretat li pugui transmetre el Responsable del Tractament, tenint en compte l'estat de la tècnica, els costos d'aplicació i la naturalesa, l'abast, el context i les finalitats del tractament, així com els riscos de probabilitat variables per als drets i les llibertats de les persones físiques. L’Encarregat del 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 40 -->
 
@@ -1168,7 +1148,6 @@ Tractament establirà les mesures tècniques i organitzatives necessàries per a
 
 **vi.Deure de devolució i no conservació.-** A elecció del Responsable de Tractament, l’Encarregat del Tractament suprimirà o retornarà totes les dades personals una vegada finalitzi la prestació dels serveis de tractament, i suprimirà les còpies existents tret que es requereixi la 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 41 -->
 
@@ -1204,7 +1183,6 @@ Per a la solució de qualsevol qüestió litigiosa derivada del present acord de
 
 **Tercer.-** Disposar i delegar la publicació d’aquest conveni al Consell Comarcal en el Diari Oficial de la Generalitat de Catalunya i al Registre de conveni de col·laboració i 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 42 -->
 
@@ -1236,7 +1214,6 @@ Que el Servei Català de Trànsit estableix com una de les línies prioritàries
 
 Que al Pla de seguretat viària s’estableix una línia de cooperació amb els governs locals, donada la importància que té la seguretat viària a les vies urbanes. Una de les accions establertes al Pla de seguretat viària per tal d’impulsar un espai continu de seguretat viària i involucrar i coordinar entitats públiques i privades en la millora de la mobilitat segura, és la d’establir un marc de col·laboració en matèria de seguretat viària entre el Servei Català de Trànsit i l’Ajuntament per tal de desenvolupar una participació millor i més efectiva d’ambdues parts en el disseny, execució i evolució de 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 43 -->
 
@@ -1260,7 +1237,6 @@ Per tot l’exposat es proposa al Ple municipal els següents **ACORDS:**
 
 D'una banda, el senyor Ramon Lamiel Villaró, director del Servei Català de Trànsit. D’una altra, la senyora Maria Inmaculada Constans Ruiz, alcaldessa de l'Ajuntament de Queralbs. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 44 -->
 
@@ -1284,7 +1260,6 @@ Ambdues parts es reconeixen mútuament la capacitat legal per formalitzar aquest
 
 **5.** Que al Pla de seguretat viària s’estableix una línia de cooperació amb els governs locals, donada la importància que té la seguretat viària a les vies urbanes. Una de les accions establertes al Pla de seguretat viària per tal d’impulsar un espai continu de seguretat viària i involucrar i coordinar entitats públiques i privades en la millora de la mobilitat segura, és la d’establir un marc de col·laboració en matèria de seguretat viària entre el Servei Català de Trànsit i l’Ajuntament per tal de desenvolupar una participació millor i més efectiva d’ambdues parts en el disseny, execució i evolució de les polítiques 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 45 -->
 
@@ -1328,7 +1303,6 @@ Les accions inicials en què es concretarà aquesta col·laboració durant el pr
 
 Les parts poden constituir una comissió de seguiment, vigilància i control del present conveni, que ha d’estar integrada per dos membres designats per cadascuna de les parts signants, o, en el seu defecte, designar un responsable del mecanisme de seguiment, vigilància i control, essent els encarregats de portar a terme els convenis 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 46 -->
 
@@ -1374,7 +1348,6 @@ En aquest sentit, qualsevol de les parts pot notificar a la part incomplidora un
 
 Si, un cop transcorregut el termini indicat en el requeriment, l’incompliment persisteix, 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 47 -->
 
@@ -1412,7 +1385,6 @@ D'una banda, el senyor Ramon Lamiel Villaró, director del Servei Català de Tr�
 
 El primer, en nom i representació del Servei Català de Trànsit, organisme autònom de caràcter administratiu, adscrit al Departament d’Interior de la Generalitat de Catalunya, 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 48 -->
 
@@ -1460,7 +1432,6 @@ Les dues parts convenen el conveni específic de col·laboració a l’empara de
 
 La vigència d’aquest conveni serà la del Conveni marc de col·laboració a partir de la 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 49 -->
 
@@ -1504,7 +1475,6 @@ Per a qualsevol qüestió litigiosa derivada de la interpretació o aplicació d
 
 En conseqüència, la proposta queda aprovada. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 50 -->
 
@@ -1526,7 +1496,6 @@ Aquest conveni està sent objecte de revisió, a fi d’adaptar-lo al servei que
 
 El Refugi d’Animals del Ripollès, amb número d’inscripció G25/00254 al Registre de Nuclis Zoològics, està ubicat a la finca de Baups, Camí de Casadesús, km 2.300, del terme municipal de Ripoll. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 51 -->
 
@@ -1548,7 +1517,6 @@ Correspon al Consell de Govern la competència per a l’aprovació d’aquests 
 
 Per tot l’exposat es proposa al Ple municipal els següents **ACORDS:** 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 52 -->
 
@@ -1572,7 +1540,6 @@ El Sr. ......................., president del Consell Comarcal del Ripollès, as
 
 **IV.-** El Consell Comarcal del Ripollès presta el servei de recollida dels gossos abandonats a la comarca del Ripollès per delegació dels 19 municipis de la comarca. L'acceptació de la delegació d'aquesta competència es va acordar en la sessió plenària de data 14 de maig de 2008. Des de l’any 2008 fins a l’any 2015, el Consell Comarcal del Ripollès va prestar el servei a través de gestió indirecta. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 53 -->
 
@@ -1596,7 +1563,6 @@ _El pagament de l’import total s’efectuarà durant el quart trimestre de l�
 
 **VII.-** L’article 9.2 del Reglament regulador del Consell d’alcaldes i alcaldesses de la comarca del Ripollès (BOP Girona núm. 229, de 27 de novembre de 2015) preveu que el Consell d’alcaldes i alcaldesses ha d’emetre dictamen previ de les resolucions sobre l’exercici de competències delegades o facultats atribuïdes pels municipis i que aquests 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 54 -->
 
@@ -1642,7 +1608,6 @@ Les possibles actualitzacions i/o modificacions dels citats protocols s’incorp
 
 # **SEGON.- Obligacions de les parts** 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 55 -->
 
@@ -1680,7 +1645,6 @@ Aquest servei d’acollida i allotjament està definit en els Protocols que s’
 
 Aquest servei de recuperació està definit en els Protocols que s’annexen al present Conveni. Les possibles actualitzacions i/o modificacions dels citats protocols s’incorporaran automàticament al conveni i seran notificades als ajuntaments de la comarca un cop aprovats per l’òrgan competent. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 56 -->
 
@@ -1710,7 +1674,6 @@ El Consell Comarcal elaborarà, aprovarà i publicarà, d’acord amb el pressup
 
 La taxa que correspon a cada municipi per la prestació i disponibilitat del servei delegat es determinarà d’acord amb el següent criteri: el nombre d’habitants del municipi (IDESCAT). 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 57 -->
 
@@ -1750,7 +1713,6 @@ Són causes d’extinció del conveni:
 
 - Per qualsevol altra causa diferent de les anteriors prevista en el conveni o en altres 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 58 -->
 
@@ -1776,7 +1738,6 @@ El present Conveni es publicarà íntegrament al Portal de Transparència d’am
 
 Aquest conveni s’ha de publicar en el Diari Oficial de la Generalitat, d’acord amb el que estableix l’article 112.2 de la Llei 26/2010, del 3 d'agost, de règim jurídic i de procediment de les administracions públiques de Catalunya. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 59 -->
 
@@ -1820,7 +1781,6 @@ No es recolliran els gossos la sol·licitud de recollida dels quals procedeixi d
 
 No es recolliran gossos en municipis que no siguin de la comarca del Ripollès. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 60 -->
 
@@ -1860,7 +1820,6 @@ a) En cas que el gos estigui identificat: es portarà al Refugi d’animals.
 
 Els ajuntaments hauran de disposar d’un espai municipal on allotjar temporalment els gossos abandonats i perduts. Aquest allotjament temporal servirà per acollir els gossos abandonats capturats pels propis serveis municipals fins que el Consell Comarcal del Ripollès en faci el servei de recollida. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 61 -->
 
@@ -1894,7 +1853,6 @@ Els gossos comissats entraran al Refugi d’animals, o al centre caní que es co
 
 El personal del Refugi procedirà al trasllat de l’animal, mitjançant el vehicle del Refugi d’animals del Ripollès habilitat a tal efecte, fins a les seves instal·lacions. En cas que el Refugi no tingui suficient capacitat per acollir el gos comissat, o bé es tracti d’un gos de raça potencialment perillosa, es traslladarà l’animal fins un centre caní tingui suficient capacitat. En cas que es tracti de gossos de raça potencialment perillosa, aquest centre 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 62 -->
 
@@ -1922,7 +1880,6 @@ Una vegada es disposi del codi del xip, aquest es comunicarà a l’Ajuntament q
 
 **Quart:** En cas que el gos no estigui identificat, el treballadora del refugi traslladarà el gos al centre veterinari per tal d’implantar-li el xip identificatiu. En el cas que el gos sigui traslladat a un centre caní preparat per acollir gossos de raça potencialment perillosa, seran els serveis veterinaris del centre els que identificaran l’animal, i aquests hauran de comunicar el codi del xip al Consell Comarcal. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 63 -->
 
@@ -1944,7 +1901,6 @@ Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralb
 
 - b) En cas que es resolgui l’expedient i no s’hagi acordat el retorn de l’animal al seu propietari, el gos temporalment quedarà allotjat al Refugi d’animals del Ripollès fins que es produeixi la seva adopció, quedant adscrit a l’ajuntament que hagi acordat el comís, el qual haurà de fer-se càrrec de les despeses de manutenció de l’animal, d’acord amb les taxes establertes a l’article 5 de la ordenança fiscal reguladora de la taxa dels serveis prestats pel Refugi d’animals de la comarca del Ripollès. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 64 -->
 
@@ -1978,7 +1934,6 @@ Un cop feta la recollida del gos i feta la comprovació de si el gos està degud
 
    - En el cas que el gos recollit estigui registrat en el registre AIAC es comunicarà al veterinari i aquest es posarà en contacte amb l’AIAC, que serà qui es posarà amb contacte amb el propietari del gos per tal de comunicar-li que 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 65 -->
 
@@ -2006,7 +1961,6 @@ Un cop fet el comís del gos i feta la comprovació de si el gos està degudamen
 
 - En cas que el gos estigui identificat en el moment de la recollida: el propietari del gos que el vingui a recollir haurà de signar l’acta de recuperació i haurà de facilitar el seu DNI al treballador del Refugi, per tal de verificar que les dades existents en el registre coincideixen amb la persona que ve a buscar el gos. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 66 -->
 
@@ -2032,7 +1986,6 @@ En cas que el gos en el moment del comís no estigues identificat i des del Refu
 
 - El Consell Comarcal del Ripollès procedirà a donar d’alta el gos a l’ANICOM. 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 67 -->
 
@@ -2082,7 +2035,6 @@ Totes les sol·licituds d’adopció que es reben, i tots els procediments d’a
 
          - Còpia de la sol·licitud d’alta del xip del gos al registre ANICOM. En el cas de gossos que resideixin en la comarca del Ripollès, el Consell 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 68 -->
 
@@ -2124,7 +2076,6 @@ Comarcal del Ripollès donarà d’alta el xip en nom del nou propietari, al reg
 
 **Abstencions:** 1 (Francesc Coll Bonada) 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 69 -->
 
@@ -2158,7 +2109,6 @@ L’alcalde resol:
 
 # **Votació** 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 70 -->
 
@@ -2192,7 +2142,6 @@ En virtut d’allò establert a l'article 42 del Decret 336/1988, de 17 d'octubr
 
 **Tercer.** Disposar que es sotmeti el plec de condicions a informació pública durant el termini de vint dies hàbils mitjançant la inserció d’un anunci en el Butlletí Oficial de la 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 71 -->
 
@@ -2230,7 +2179,6 @@ L’Ajuntament de Queralbs disposa d’un habitatge situat a l’edifici de les 
 
 Atès que es considera oportú arrendar aquest immoble per tal de poder donar compliment al què en el seu dia es va considerar convenient en ares a intentar 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 72 -->
 
@@ -2268,7 +2216,6 @@ En conseqüència, la proposta queda aprovada.
 
 # **MOTIVACIÓ Antecedents** 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 73 -->
 
@@ -2304,7 +2251,6 @@ El Ple Municipal resol
 
 **Tercer.** Adoptar la disposició de consignació pressupostària per import del projecte per fer front a la despesa per a aquest Ajuntament representa la contractació referenciada **.** 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 74 -->
 
@@ -2346,7 +2292,6 @@ El regidor senyor Genís Coll Subirà demana si l’escala de La Manet es durà 
 
 El regidor senyor Genís Coll Subirà comenta que hi ha una cosa recurrent d’aquest ajuntament que és contestar les entrades i es fan fer les coses per entrades, i creu que s’haurien de contestar i creu que és una cosa recurrent. Hi ha molta gent que les 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 75 -->
 
@@ -2378,7 +2323,6 @@ I sense més assumptes a tractar, l’alcaldessa aixeca la sessió
 
 # **Declaració de fe pública** 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat
 
 <!-- pàgina 76 -->
 
@@ -2392,4 +2336,3 @@ Vist i plau, L’Alcaldessa presidenta Maria Immaculada  Constans i Ruiz
 
 Signat electrònicament, 
 
-Plaça de la Vila, 3  17534 QUERALBS (Girona) - Tel.972 72 73 61 - www.ajqueralbs.cat

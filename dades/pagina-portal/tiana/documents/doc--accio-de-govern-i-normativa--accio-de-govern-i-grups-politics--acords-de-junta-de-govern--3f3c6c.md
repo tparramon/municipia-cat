@@ -54,7 +54,6 @@ Assisteix també la interventora accidental Sra. Àngels Ros Artea.
 
 <!-- pàgina 2 -->
 
-JGL050624 
 
 **<mark>16.- EXPEDIENT 1360/2024. CONVOCATÒRIA AJUTS CASAL D'ESTIU 2024. 17.- EXPEDIENT 1872/2024. DESPESA - RELACIÓ FACTURES.</mark>** 
 
@@ -94,7 +93,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 3 -->
 
-JGL050624 
 
 <mark>4391-22614 PROMOCIÓ ACTIVITAT COMERCIAL,  per a la realització, el dia 7 de juny, de l’ENOTAST a Can Riera amb el Celler Quim Batlle i el Celler Can Roda, maridat amb productes de la Cuina de Can Vilaró.</mark> 
 
@@ -130,7 +128,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 4 -->
 
-JGL050624 
 
 <mark>artístiques de data 27 de maig del grup de música Aren.Vii trio per al dissabte 15 de juny dins els actes del Tast Tiana, a favor de MUBA MANAGEMENT & BOOKING, per un import 786,50 euros IVA inclòs, de conformitat amb la oferta presentada per registre en data 24 de maig amb registre núm. 2024-E-RC-4362.</mark> 
 
@@ -164,7 +161,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 5 -->
 
-JGL050624 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -202,7 +198,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 6 -->
 
-JGL050624 
 
 <mark>serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -276,7 +271,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 8 -->
 
-JGL050624 
 
 
 ## **<mark>Fonaments de dret</mark>** 
@@ -311,7 +305,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 9 -->
 
-JGL050624 
 
 <mark>obrant a l’expedient.</mark> 
 
@@ -349,7 +342,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL050624 
 
 <mark>de 4 hores)</mark> 
 
@@ -387,7 +379,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 11 -->
 
-JGL050624 
 
 <mark>Vist l’informe d’inici d’expedient de data 30 de maig de 2024 per al concert de cobla a càrrec de la Cobla Maricel dins dels actes de la Festa Major Petita 2024.</mark> 
 
@@ -423,7 +414,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 12 -->
 
-JGL050624 
 
 **<mark>12.- EXPEDIENT 1730/2024. DESPESA - MANAMENT A JUSTIFICAR TAST TIANA.</mark>** 
 
@@ -489,7 +479,6 @@ _<mark>C) Previ a l'inici de les obres caldrà presentar davant l'Ajuntament, ju
 
 <!-- pàgina 14 -->
 
-JGL050624 
 
 <mark>7.419,42 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant les liquidacions adjuntes.</mark> 
 
@@ -521,7 +510,6 @@ _<mark>3. En tot moment s'haurà de garantir el pas de vianants en les voreres i
 
 <!-- pàgina 15 -->
 
-JGL050624 
 
 _<mark>4. En tot moment l'obra haurà d'estar neta de terres i runa. Un cop acabada l'obra s'haurà d'escombrar completament. El rebutjall i sobrants de l’excavació no podran arreplegar-se a la via pública, per tant, s’hauran de dur a l’abocador.</mark>_ 
 
@@ -559,7 +547,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 16 -->
 
-JGL050624 
 
 
 ## <mark>Graella intervals econòmics per ajuts casal estiu 2024:</mark> 
@@ -591,7 +578,6 @@ JGL050624
 
 <!-- pàgina 17 -->
 
-JGL050624 
 
 <mark>de la llei 5/2008, de 24 d’abril del dret de les dones a erradicar la violència masclista)</mark> 
 
@@ -625,7 +611,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 18 -->
 
-JGL050624 
 
 <mark>En data 28 de juliol de 2022 es signa conveni de col·laboració entre l’Ajuntament de Tiana i l’Àrea Metropolitana de Barcelona per a l’impuls dels canvis en els Sistemes de recollida de residus municipals i per a l’harmonització de les taxes de recollida i tractament de residus. (Exp. 1625/2022).</mark> 
 
@@ -661,7 +646,6 @@ JGL050624
 
 <!-- pàgina 19 -->
 
-JGL050624 
 
 <mark>un import de 100.000€ per any destinats a sufragar les despeses que suposaran la implantació dels nou sistema de gestió de residus municipals.</mark> 
 

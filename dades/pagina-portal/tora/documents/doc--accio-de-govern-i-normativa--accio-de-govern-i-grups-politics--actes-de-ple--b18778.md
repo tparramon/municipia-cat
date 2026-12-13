@@ -83,7 +83,6 @@ Tot seguit, el Sr. Alcalde passa a tractar els assumptes de l’ordre del dia se
 
 # **S’aprova per unanimitat dels presents** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 2
 
@@ -117,7 +116,6 @@ _2. Així mateix s'aplicaran, si escau, els següents increments respecte de les
 
 - _a) Increment vinculat a l'evolució de l'índex de preus al consum harmonitzat (IPCA). Si la suma de l’IPCA de l’any 2022 i de l’IPCA avançat del mes de setembre del 2023 fos_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 3
 
@@ -161,7 +159,6 @@ _2.Els funcionaris a què es refereix el punt anterior percebran, en cadascuna d
 
 _“Un. L'any 2023 les retribucions dels funcionaris seran les següents:_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 4
 
@@ -209,7 +206,6 @@ _Quan els funcionaris hagin prestat una jornada de treball reduïda durant els s
 |_3_|_1.748,52_<br>_145,71_|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 5
 
@@ -243,7 +239,6 @@ _La legislació bàsica aplicable és la següent:_
 
 _«1. Les retribucions bàsiques dels funcionaris locals tindran la mateixa estructura i idèntica quantia que les establertes amb caràcter general per a tota la funció pública. 2. Les retribucions complementàries s'han d'atenir, així mateix, a l'estructura i criteris de valoració objectiva de les de la resta dels funcionaris públics. La seva quantia_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 6
 
@@ -269,7 +264,6 @@ _A l'efecte de l'absorció que preveuen els paràgrafs anteriors, l'increment de
 
 _En cap cas no es consideren els triennis, el complement de productivitat, ni les gratificacions per serveis extraordinaris.”_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 7
 
@@ -295,7 +289,6 @@ _C) El complement de destinació corresponent al nivell del lloc de treball que 
 
 _D) La quantia del complement específic que estigui assignat al lloc que s'ocupi, s'incrementarà en un percentatge del 2,5% d’acord amb el previst l’article 19.Dos de la Llei 31/2022, de 23 de desembre, de Pressupostos Generals de l’Estat per l’any 2023, respecte_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 8
 
@@ -327,7 +320,6 @@ _1. El Ple de la Corporació en sessió ordinària de data 7/05/2021 es va aprov
 
 _2. El Consell Comarcal de la Segarra ha comunicat la modificació de l’annex 1 per a l’any 2023 del conveni de col·laboració entre el Consell Comarcal de la Segarra i l’Ajuntament de Torà en matèries de polítiques de Joventut amb data de resolució de presidència 21 d’octubre de 2022._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 9
 
@@ -353,7 +345,6 @@ _Per tot l’exposat, es proposa al Ple l’adopció dels següents_ **_ACORDS:_
 
 **_QUART.-_** _Facultar al Sr. Alcalde, o persona en qui delegui, per a la signatura dels documents necessaris per fer efectiu el present acord, de conformitat amb l’article 21.1.b) de la Llei 7/1985 de 2 d’abril reguladora de les bases de règim local, i l’article 53.1.a) del Decret Legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya_ .” 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 10
 
@@ -379,7 +370,6 @@ _Atès que l’Ajuntament de Torà, d’acord amb les xifres de població result
 
 _Respecte al procediment per a l’exercici de la funció interventora sobre els drets i ingressos, l’article 9 del RD 424/2017, en el seu apartat 1, estableix que la fiscalització prèvia dels drets i ingressos de la Tresoreria de l’entitat local i la dels seus organismes autònoms es pot substituir, sempre que ho acordi el ple, pel control inherent a la presa de raó en comptabilitat i pel control posterior, si s’escau, dels drets i ingressos de la Tresoreria de l’entitat mitjançant l’exercici del control financer._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 11
 
@@ -415,7 +405,6 @@ _Per acord de Ple de data 11/10/2018 es va aprovar el model de control intern pe
 
 _Per tot això, vist l’informe emès per la Intervenció en els termes previstos en el RD 424/2017, les atribucions conferides al ple d’aquesta corporació i d’acord amb l’article 52 del Decret legislatiu_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 12
 
@@ -450,7 +439,6 @@ _(Es relacionen, a títol informatiu, quines són les disposicions de l’ACM co
 ||_1.1.2_|_Aprovació de convocatòria depersonal funcionari interí_|_-_|_-_|_-_|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 13
 
@@ -489,7 +477,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 ||_1.5.1_<br>_0_|_Reconeixement de serveis (fase ADO/O)_|_-_|_-_|_-_|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 14
 
@@ -520,7 +507,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 ||_2.1.1_|_Aprovació de la despesa(fase RC/A)_|_-_|_2.1.1.A)_|_-_|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 15
 
@@ -553,7 +539,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 ||_2.5.2_|_Adjudicació(sense fasepressupostària/AD/D)_|_-_|_6.1.B.1)_<br>_-_|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 16
 
@@ -584,7 +569,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 ||_2.6.8_|_Entreguesparcials i Liquidació(fase O)_|_-_|_3.1.5_|_-_|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 17
 
@@ -618,7 +602,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 ||_2.8.7_|_Abonaments en el cas que el finançament del servei es_<br>_realitzi a través de subvencions o préstecs reintegrables_<br>_(fase O)_|_-_|_-_|_-_|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 18
 
@@ -650,7 +633,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |**_2.1_**<br>**_2_**|**_Permu_**|**_ta de béns_**||||
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 19
 
@@ -681,7 +663,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 ||_2.15._<br>_12_|_Pagament de primes o compensacions als participants en_<br>_el diàleg competitiu o als candidats o licitadors en el cas_<br>_de renúncia a la celebració del contracte o desistiment del_<br>_procediment (fase ADO)_|_-_|_7.2_|_-_|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 20
 
@@ -710,7 +691,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 ||_2.19._<br>_12_|_Adjudicació a través de sistemes dinàmics de contractació_<br>_de subministraments (fase AD)_|_-_|_5.2.2_|_-_|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 21
 
@@ -751,7 +731,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 ||_3.6.3_|_Pròrroga del conveni(fase AD)_|_-_|_-_|_2.4.2.2_|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 22
 
@@ -793,7 +772,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |**_4.3_**|**_Exped_**|**_ients de despesa derivats d'expropiacions forçoses_**||||
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 23
 
@@ -833,7 +811,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 ||_5.3.4_|_Reconeixement de l'obligació(fase ADO/O)_|_-_|_-_|_2.5.2.3_|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 24
 
@@ -877,7 +854,6 @@ D’acord amb els antecedents i fonaments de dret indicats, es proposa al ple de
 
 # **ACORD** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 25
 
@@ -885,7 +861,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 **Únic.-** Aprovar el reconeixement extrajudicial de crèdit de les següents obligacions i autoritzar, disposar i reconèixer les obligacions en el pressupost 2023, tal com segueix: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 26
 
@@ -908,7 +883,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |22069|12/12/2022|LLOGUER<br>I<br>MUNTATGE<br>PROJECTOR|<br>338001-20300|DAVID<br>JOU<br>MASANES|NOU<br>I|<br>450,00 €|544,50 €|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 27
 
@@ -932,7 +906,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |8687|14/03/2023|PRODUCTES<br>RESIDÈNCIA|ALIMENTARIS|231001-22105|DISTRIBUIDORA BOSCH<br>HNOS, SA|43,36 €|47,70 €|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 28
 
@@ -955,7 +928,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |002/23|30/01/2023|LLOGUER<br>PLATAFORMA<br>ELEVADORA|338002-20300<br>165000-20300|FUSTERIA JOU,SL|120,00 €|145,20 €|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 29
 
@@ -979,7 +951,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |23000147|15/02/2023|MATERIAL<br>PER<br>FESTES(CINTA<br>AMERICANA PAVELLÓ)|338000-22609<br>163000-20300|MIRAMUNT-VILAMÚ, SLU|<br>1.012,79 €|<br>881,65 €|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 30
 
@@ -1004,7 +975,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |S1-220641|31/12/2022|ALIMENTACIÓ RESIDÈNCIA|231001-22105|SOLÉ VILASECA, JAUME|||
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 31
 
@@ -1029,7 +999,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |23-00115|13/01/2023|REVISIO<br>EXTINTORS<br>EDIFICI|920000-21300|STAR FOC ANOIA S.L.U.|||
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 32
 
@@ -1054,7 +1023,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |P-23F00190|20/03/2023|INT. LLETRADA EN LA RECLAMACIÓ|920000-22799|TEIXIDO<br>ASSOCIATS|||
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 33
 
@@ -1079,7 +1047,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |000091|30/11/2022|ALIMENTACIÓ RESIDÈNCIA|231001-22105|ZALDO VILADRICH NATI|||
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 34
 
@@ -1092,7 +1059,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 ||||||**44.853,38**||
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 35
 
@@ -1134,7 +1100,6 @@ Exp. 2023/05 OFI  ( EXP 108//2023)
 
 D’acord amb els antecedents i fonaments de dret indicats, es proposa al ple de la Corporació l’adopció dels següents **ACORDS:** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 36
 
@@ -1142,13 +1107,11 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 **1.-** Aprovar el reconeixement extrajudicial de crèdit de les següents obligacions, nòmines del mes en curs: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 37
 
 <!-- pàgina 38 -->
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 38
 
@@ -1165,7 +1128,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |CRISTINA<br>MAS FUSTA|206,24€<br>10,08€|231001-13100|65,78€<br>3,22€|MARÇ 2023 I<br>REGUL LPGE|231001-16000|Psicologa|Residència|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 39
 
@@ -1182,13 +1144,11 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |**TOTAL**|**13.357,77€**||**4.949,88€**|**Nòmines, liquid**|**acions i regularitz**|**ació LPGE mes MARÇ**|**de 2023**|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 40
 
 <!-- pàgina 41 -->
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 41
 
@@ -1229,7 +1189,6 @@ _Per tot l’exposat,_
 
 _amb caràcter d’urgència, per part de l’actual equip de govern de l’Ajuntament, sigui atesa aquesta MOCIÓ i es reclami, allò que es just i necessari i que ja hem manifestat als plens municipals , una atenció digna del nostre Municipi de Torà._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 42
 
@@ -1259,7 +1218,6 @@ El Sr. Francesc Xavier NIÑEROLA XUCLÀ, diu que igual hi ha poca cultura sanit�
 
 La Sra. Mercè VALLS QUEROL, diu que ara no hi ha servei, que és molt precari i deficitari. La Sra. Isabel TORRES CRESPO, diu que s’ha de tenir en compte que la infermera fa domicilis. El Sr. Alcalde diu que ja s’han fet queixes i que davant la baixa llarga d’aquest professional s’hauria de busca una solució. Fa temps que té demanada una reunió amb la gerent i encara no li han donat. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 43
 
@@ -1301,7 +1259,6 @@ De conformitat amb el que estableix l’article 42 del Reglament d'Organització
 |2023-0032|27/01/2023|<br>Aprovació de la convalidació de l'omissió de la funció interventora de l'expedient<br>núm. 2023/5 OFI obligacions factures Hostal Jaumet SL|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 44
 
@@ -1336,7 +1293,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |2023-0048|23/02/2023|Aprovació de la convalidació de l’omissió de la funció interventora de l’expedient|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 45
 
@@ -1373,7 +1329,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |2023-0077|23/02/2023|Aprovació de la convalidació de l'omissió de la funció interventora de l'expedient|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 46
 
@@ -1408,7 +1363,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |2023-0101|27/03/2023|<br>Resolució d'alcaldia d'aprovació de la sol·licitud de bestreta del 75% de la<br>subvenció del Pla de Cooperació Municipal per al finançament d'inversions dels|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 47
 
@@ -1432,7 +1386,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |2023-0115|28/03/2023|Resolució d’alcaldia d’aprovació de la convalidació de l’omissió de la funció|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 48
 
@@ -1458,7 +1411,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |2023-0132|28/03/2023|<br>Resolució d’alcaldia d’aprovació de la convalidació de l’omissió de la funció<br>interventora de l’expedient núm. 109/2023 OFI obligacions factures Maria<br>Casanellas Casanovas|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 49
 
@@ -1487,7 +1439,6 @@ El Sr. Alcalde pregunta si volen que se’ls expliqui algun decret, la majoria q
 
 El Sr. Alcalde diu perquè no es una nomina sinó una indemnització. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 50
 
@@ -1516,7 +1467,6 @@ Seguidament s’informa del període mig de pagament de l’Ajuntament de Torà 
 El període mig de pagament del 4r trimestre 2022: **11,58 dies** 
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 51
 
@@ -1534,7 +1484,6 @@ Es l’informe que s’envia trimestralment a hisenda.
 
 **Segon.-** Donar compte de la sentència número 539/2023 ( secció 111/2023) del Tribunal Superior de Justícia de Catalunya, sala contenciosa, secció segona. Recurs d’apel·lació contra sentències núm. 113/2022, resol estimar el recurs d’apel·lació interposat per l’Ajuntament de Torà i revocar la sentència d’instància, estima el recurs contenciós administratiu de lesivitat interposat per l’Ajuntament de Torà i anul·lar l’Acta de recepció de l’obra d’urbanització del Pla Parcial PP2 “L’Aguda Sud”, atorgada en data 1 de juny de 2015. I no s’efectua imposició de costes. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 52
 
@@ -1564,7 +1513,6 @@ La Sra. Mercè VALLS QUEROL diu que hi havia el tècnic, el Sr. Xavier Terribas 
 
 El Sr. Alcalde diu que la carta té un to correcte comparat amb altres vegades/mocions. La Sra. Mercè VALLS QUEROL, portaveu del Grup Municipal de Junts per Torà (JUNTS), diu que aquesta carta no l’ha escrit ell. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 53
 
@@ -1592,7 +1540,6 @@ Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU
 
 Essent les 22:45 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 54
 

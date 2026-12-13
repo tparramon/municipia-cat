@@ -91,7 +91,6 @@ _Correspon al ple de la corporació determinar el nombre i la denominació de le
 
 - _La Comissió de l’aigua té el règim jurídic corresponent al d’una comissió informativa, òrgan complementari de l’entitat local._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -131,7 +130,6 @@ El Sr. Alcalde diu que es porta aquest punt al ple arran de la petició que van 
 
 _Un cop celebrades les eleccions locals convocades mitjançant Reial decret 209/2019, d’1 d’abril, pel qual es convoca eleccions locals i a les assemblees de Ceuta i Melilla pel 26 de maig de 2019, i constituïda la nova Corporació municipal en data 15 de juny de 2019._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -175,7 +173,6 @@ El Sr. Alcalde diu que és el mateix que en l’anterior punt.
 
 **S’aprova per unanimitat dels presents.** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -213,7 +210,6 @@ _Es proposa al ple de la corporació l’adopció dels següents,_ **_ACORDS:_**
 ||_JUNTS_|_2_|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -244,7 +240,6 @@ En aplicació de l’article 91.3 del Real Decret 2568/1986, de 28 de novembre, 
 
 _Atès que l’Ajuntament de Torà en sessió plenària ordinària de data 3 de maig de 2019 va ratificar la Resolució d’alcaldia núm. 64/2019 i aprovar inicialment del projecte bàsic i d’execució “Rehabilitació interior de la torre de Vallferosa i adequació del seu entorn 4.19”._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -288,7 +283,6 @@ _Atès tot l’exposat, aquesta alcaldia proposa al Ple, l’adopció dels segü
 
 **_PRIMER.-_** _Desestimar les al·legacions presentades per l’Associació de Patrimoni Artístic i Cultural de Torà , i per l’Associació amics de la Torre de Vallferosa en relació amb l’expedient d’aprovació del projecte bàsic i d’execució “REHABILITACIÓ INTERIOR DE LA TORRE DE VALLFEROSA I_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -322,7 +316,6 @@ _Atès que s’ha rebut requeriment del Departament de Treball, Afers Socials i 
 
 _Atès el  que estableix l’art. 46 del Reial decret 2001/1983, de 28 de juliol, l’acord ha de ser adoptat pel Ple de la corporació._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -356,7 +349,6 @@ _Un cop celebrades les eleccions locals convocades mitjançant Reial decret 209/
 
 _Atès que per Resolució d’Alcaldia núm. 114/2019,  de data 28 de juny de 2019 ja foren nomenats els Tinents d’Alcalde de l’Ajuntament de Torà, els quals s’han d’escollir entre els membres de la Junta de Govern Local._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -388,7 +380,6 @@ _Podran assistir com a oients les regidores:_
 
 - _Sra. Isabel Torres Crespo._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -407,7 +398,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |_DA 2a.1 LCSP_|_Les competències com a òrgan de contractació respecte_<br>_dels contractes d'obres, de subministrament, de serveis,_<br>_de gestió de serveis públics, els contractes administratius_<br>_especials, i els contractes privats quan el seu import no_<br>_superi el 10 per cent dels recursos ordinaris del_<br>_pressupost ni , en qualsevol cas, la quantia de sis milions_<br>_d'euros, inclosos els de caràcter plurianual quan la seva_<br>_durada no sigui superior a quatre anys, eventuals_<br>_pròrrogues incloses  sempre que l'import acumulat de_<br>_totes les seves anualitats no superi ni el percentatge_<br>_indicat, referit als recursos ordinaris del pressupost del_<br>_primer exercici, ni la quantia assenyalada._|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -442,7 +432,6 @@ _“...mitjançant la Resolució d’Alcaldia núm. 128/2019  de data 22 de juli
 
 **_TERCER._** _En períodes de vacances o electorals en els quals no es convoquin les sessions  de la Junta de Govern Local o en situacions d’emergència o urgència l’alcaldia podrà avocar per a sí el coneixement de les atribucions delegades. En el Decret de resolució es faran constar els motius_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -474,7 +463,6 @@ _Un cop celebrades les eleccions locals convocades mitjançant Reial decret 209/
 
 ◼ _President: L'Alcalde , el Sr. Magí Coscollola i Andreu o el Regidor en qui delegui._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -506,5 +494,4 @@ Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU
 
 Essent les 21:30 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

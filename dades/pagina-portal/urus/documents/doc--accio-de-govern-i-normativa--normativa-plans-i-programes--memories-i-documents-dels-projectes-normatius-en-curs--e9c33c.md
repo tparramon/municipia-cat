@@ -62,7 +62,6 @@ D’acord amb aquests objectius, el sistema intern d’informació es configura 
 
    - h) Garanteix mesures de protecció davant d’eventuals represàlies en el cas que els alertadors poguessin ser identificats, en coordinació amb altres organismes competents en la matèria, en particular amb l’Oficina Antifrau de Catalunya. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 3 -->
 
@@ -86,7 +85,6 @@ En aquesta mateixa voluntat s’emmarquen també, entre altres, els codis ètics
 
 Aquest reglament, que es dicta en compliment del que estableix la Llei 2/2023, de 20 de febrer, de protecció de les persones que informen sobre infraccions normatives i de lluita contra la corrupció, té per objecte la creació i regulació del funcionament del 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 4 -->
 
@@ -122,7 +120,6 @@ A l’efecte d’aquest reglament, i d’acord amb l’article 5 de la Directiva
 
 - Informació (sobre infraccions): la informació, incloses les sospites raonables, sobre infraccions reals o potencials, que s’hagin produït o que molt probablement puguin produir-se en l’ens local en què treballa l’informant, o en una altra organització amb la qual l’informant estigui o hagi estat en contacte a conseqüència del seu treball, i sobre els intents d’ocultar aquestes infraccions. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 5 -->
 
@@ -156,7 +153,6 @@ S’ha de garantir la protecció dels informants i la seva indemnitat, i s’han
 
 ## **Article 6. Àmbit material** 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 6 -->
 
@@ -184,7 +180,6 @@ En el registre del sistema intern d’informació s’hi ha de fer constar, resp
 
 El registre del sistema intern d’informació no és públic, i únicament a petició raonada de l’autoritat judicial competent, mitjançant una interlocutòria, i en el marc d’un 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 7 -->
 
@@ -216,7 +211,6 @@ El responsable del sistema i totes les persones que tinguin assignades tasques r
 
 - <mark>de dur a terme el procés de provisió del responsable del sistema intern d’informació. En aquesta redacció alternativa es proposa incorporar una</mark> 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 8 -->
 
@@ -290,7 +284,6 @@ Les comunicacions s’han de presentar, preferentment de manera telemàtica, en 
 
 També s’admet la presentació de comunicacions per escrit o verbalment, o d’ambdues maneres, en els termes següents: 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 10 -->
 
@@ -322,7 +315,6 @@ La presentació de comunicacions al canal intern d’informació no té l’efec
 
 La comunicació amb l’informant es du a terme preferentment mitjançant el canal intern telemàtic d’informació de l’Ajuntament. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 11 -->
 
@@ -354,7 +346,6 @@ Feta aquesta anàlisi, es resol:
 
    - Quan els fets comunicats no aportin informació nova en relació amb comunicacions prèvies sobre les quals s’hagi conclòs el procediment corresponent. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 12 -->
 
@@ -384,7 +375,6 @@ Un cop admesa la comunicació, l’òrgan gestor de les comunicacions comprova e
 
 En els supòsits en què es constati que els fets comunicats poden constituir infraccions administratives o il·lícits penals, s’han de suspendre totes les actuacions i remetre la 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 13 -->
 
@@ -416,7 +406,6 @@ La persona afectada té dret a ser informada de les accions i omissions que se l
 
 La persona afectada pot presentar al·legacions per escrit i entrevistar-se amb l’òrgan gestor de la comunicació, acompanyada d’un advocat o advocada o d’un representant sindical, si ho considera oportú. Sempre amb un respecte absolut a la presumpció d’innocència, la persona afectada pot exposar la seva versió dels fets i aportar els mitjans de prova que consideri pertinents. En cas d’una entrevista, la informació es documenta en l’acta corresponent, que la persona ha de signar com a mostra de la seva conformitat amb el contingut. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 14 -->
 
@@ -442,7 +431,6 @@ El responsable del sistema ha de proporcionar una resposta a la comunicació en 
 
 El tractament de les dades de caràcter personal en el marc del sistema intern d’informació es regeix per les disposicions del Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d’abril de 2016, relatiu a la protecció de les persones físiques quant al tractament de les dades personals i a la lliure circulació d’aquestes dades; la Llei Orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets digitals; la Llei 2/2023, de 20 de febrer, reguladora de la protecció de les persones que informin sobre infraccions normatives i de lluita contra la corrupció, i la resta de la normativa aplicable. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 
 <!-- pàgina 15 -->
 
@@ -478,5 +466,4 @@ Les mesures de suport i protecció dels informants habilitades per l’Ajuntamen
 
 Aquest reglament és aplicable a conductes que es duguin a terme a partir de la seva entrada en vigor, si bé les mesures de protecció i suport que regula la Llei 2/2023 s’estenen a les comunicacions sobre accions i omissions que recull l’art. 2 presentades a partir de l’entrada en vigor de la Directiva 2019/1937, de 23 d’octubre de 2019, relativa a la protecció de les persones que informin sobre infraccions del dret de la Unió. 
 
-C/ Sant Climent , 3 – 17538 **URÚS** (Girona).- Tel 972 89 02 10 – Fax 972 89 08  91- ajuntament@urus.cat
 

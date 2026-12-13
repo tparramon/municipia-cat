@@ -53,7 +53,6 @@ Es proposa:
 
 <!-- pàgina 2 -->
 
-Acta extraordinària (1) 19/05/2011 
 
 Primer.- APROVAR  el  Compte  General  de l’Ajuntament de Planoles corresponent a l'any 2010 en la forma en què ha estat presentat i retut. 
 
@@ -81,7 +80,6 @@ Segon.- EXPOSAR al públic l’esmentat Plec de Prescripcions, durant el termini
 
 <!-- pàgina 3 -->
 
-Acta extraordinària (1) 19/05/2011 
 
 Tercer.- Un cop s’aprovi el Pla d’aprofitaments forestals 2011, DELEGUEM en el Consorci d’Espais d’Interès Natural del Ripollès la publicació de l’anunci de licitació de la contractació, mitjançant procediment obert, únic criteri d’adjudicació, millor oferta econòmica, corresponent al municipi de Planoles. 
 
@@ -119,7 +117,6 @@ Tots els membres assistents es donen per enterrats i assabentats.
 
 <!-- pàgina 4 -->
 
-Acta extraordinària (1) 19/05/2011 
 
 10. D.04/05/2011: S’acorda atorgar llicència de parcel·lació a la FUNDACIO CENTRE OBERT SALVADOR DE GAVINA de la finca coneguda com la Rectoria. 
 

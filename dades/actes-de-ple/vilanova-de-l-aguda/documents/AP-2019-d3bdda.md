@@ -91,7 +91,6 @@ Segons l’article 22.2.e i 47 de la Llei 7/1985, de 2 de abril, reguladora de l
 
 En compliment del que disposa l’article 169 del TRLRHL, l’expedient s’ha de publicar al BOP i al tauler d'anuncis durant quinze dies perquè els interessats el puguin examinar i puguin formular-hi reclamacions. L’expedient es considerarà definitivament aprovat  si en el termini d’exposició al públic no es presenten reclamacions; en cas contrari, el Ple disposarà d’un mes per resoldre-les. 
 
-Sessió Ordinària – 28.01.2019 Página 2 de 9
 
 <!-- pàgina 3 -->
 
@@ -132,7 +131,6 @@ Per tant,
 
 **_Votació: L’acord és aprovat per unanimitat de tots els membres del Ple_** 
 
-Sessió Ordinària – 28.01.2019 Página 3 de 9
 
 <!-- pàgina 4 -->
 
@@ -171,7 +169,6 @@ Examina’t l’expedient del pressupost, es proposa al Ple de l’Ajuntament l�
 
 **Primer.-** Aprovar el sostre màxim de despesa no financera, que marcarà el sostre d’assignació de recursos del Pressupost de la Corporació per a l’anualitat 2019, el qual es fixa en **301.411,90 €** 
 
-Sessió Ordinària – 28.01.2019 Página 4 de 9
 
 <!-- pàgina 5 -->
 
@@ -219,7 +216,6 @@ _Càlcul a partir de les dades de la previsió de la despesa del nou pressupost_
 ||**TOTAL INGRESSOS**|**260.303,00**||**TOTAL DESPESES**|**260.303,00**|
 
 
-Sessió Ordinària – 28.01.2019 Página 5 de 9
 
 <!-- pàgina 6 -->
 
@@ -255,7 +251,6 @@ L'article 62.3 de la Llei General Tributaria estableix que el cobrament en perí
 
 L’Administració tributària competent pot modificar el termini establert assenyalat en el paràgraf anterior sempre que el termini esmentat no sigui inferior a dos mesos. 
 
-Sessió Ordinària – 28.01.2019 Página 6 de 9
 
 <!-- pàgina 7 -->
 
@@ -284,7 +279,6 @@ Finalitzat el termini voluntari d'ingrés, s'iniciarà el procediment administra
 
 **_Votació: Sotmesa la proposta a votació és aprovada per unanimitat de tots els membres del ple._** 
 
-Sessió Ordinària – 28.01.2019 Página 7 de 9
 
 <!-- pàgina 8 -->
 
@@ -317,7 +311,6 @@ El Ple de la corporació s’ha donat per assabentat de l’informe sobre el Per
 
 ### **El Període Mig de Pagament Global a Proveïdors Trimestral  .......... 8,17 dies** 
 
-Sessió Ordinària – 28.01.2019 Página 8 de 9
 
 <!-- pàgina 9 -->
 
@@ -360,4 +353,3 @@ I no havent-hi més assumptes a tractar, la Sra. Alcaldessa, aixeca la sessió a
 |Maria Trullols Roselló|Montserrat Fornells Solé|
 
 
-Sessió Ordinària – 28.01.2019 Página 9 de 9

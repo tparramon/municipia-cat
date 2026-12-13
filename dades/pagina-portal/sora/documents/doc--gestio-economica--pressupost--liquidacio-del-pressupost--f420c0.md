@@ -31,7 +31,6 @@ ESTAT **SIGNAT** 07/02/2025 12:33
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** LLISTATS (TD99-203): **LLISTATS_Resum d'obligacions reconegudes netes per classificació, econòmica i programa - ex.2024_07022025** 
 
@@ -49,7 +48,6 @@ IDENTIFICADORS
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -75,7 +73,6 @@ ESTAT
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** LLISTATS (TD99-203): **LLISTATS_Resum d'obligacions reconegudes netes per classificació, econòmica i programa - ex.2024_07022025** 
 
@@ -98,7 +95,6 @@ ALTRES DADES Codi per a validació: **GPN1V-THPFF-CMWA6 Pàgina 4 de 8**
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -124,7 +120,6 @@ Codi per a validació: **GPN1V-THPFF-CMWA6 Pàgina 5 de 8**
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** LLISTATS (TD99-203): **LLISTATS_Resum d'obligacions reconegudes netes per classificació, econòmica i programa - ex.2024_07022025** 
 
@@ -147,7 +142,6 @@ Ajuntament de Sora<br>PROGRAMA<br>(2024)<br>CAPÍTOL<br>ARTICLE<br>23 22<br>CONC
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** LLISTATS (TD99-203): **LLISTATS_Resum d'obligacions reconegudes netes per classificació, econòmica i programa - ex.2024_07022025** 
 
@@ -165,7 +159,6 @@ IDENTIFICADORS
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 

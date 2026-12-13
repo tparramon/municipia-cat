@@ -69,9 +69,7 @@ https://www.gencat.cat/dogc
 
 2/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8319 - 18.1.2021 
 
 CVE-DOGC-A-20365095-2021 
 
@@ -111,19 +109,14 @@ Per tot això, ambdues parts, de comú acord i reconeixent-se plena capacitat pe
 
 L’objecte del present conveni de col·laboració interadministrativa és formalitzar la integració del Consell Comarcal del Consell Comarcal del Segrià com a membre de ple dret del Consorci Localret, un cop adoptat en data 29 de desembre de 2020 pel Ple d’aquest Consell Comarcal l’acord inicial d’adhesió i d’aprovació dels seus Estatuts, així com la seva aprovació per part del Consorci en data....., en virtut d’allò que disposa l’article 3 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8319 - 18.1.2021 
 
 CVE-DOGC-A-20365095-2021 
 
@@ -169,19 +162,14 @@ Aquest conveni es podrà modificar quan, per causes sobrevingudes d’interès g
 
 #### VUITÈ.- NATURALESA JURÍDICA I RESOLUCIÓ DE QÜESTIONS LITIGIOSES 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/4 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8319 - 18.1.2021 
 
 CVE-DOGC-A-20365095-2021 
 
@@ -213,9 +201,6 @@ President
 
 (20.365.095) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 

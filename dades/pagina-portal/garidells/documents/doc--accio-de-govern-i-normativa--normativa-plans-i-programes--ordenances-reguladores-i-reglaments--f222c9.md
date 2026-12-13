@@ -78,7 +78,6 @@ a) La quota tributària se’n desprendrà d’aplicar els següents tipus de gr
 
 # a) Industrials: 400€/ha o fracció. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 3 -->
 
@@ -112,7 +111,6 @@ e) Si l’expedient es declara caducat s’haurà de liquidar el 50% del cost qu
 
 2. Quan les obres s’hagin iniciat o executat sense haver obtingut la llicència corresponent, la taxa s’acreditarà quan s’iniciï efectivament l’activitat municipal que porti a determinar si l’obra en qüestió és autoritzable o no, independentment de l’inici d l’expedient administratiu que pugui instruir-se per a l’autorització d’aquestes obres o la seva demolició, en el cas que no fossin autoritzables. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 4 -->
 
@@ -144,7 +142,6 @@ Altres fiances:
 
 b) Per obertura de rases per a connexions a xarxes públiques: 1.000€. c) En les llicències d’obres que incloguin obertures de rases en al via pública, l’import de la fiança podrà ser incrementat en l’import que determinin els Serveis Tècnics. 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 5 -->
 
@@ -174,7 +171,6 @@ BOP DE TARRAGONA Núm.294 dissabte, 24/12/2005
 
 Aquesta ordenança fiscal, aprovada provisionalment per Ple de la Corporació en sessió realitzada el 2 d’octubre de 2007 i començarà a regir el dia 1 de gener de 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 6 -->
 
@@ -200,5 +196,4 @@ Aquesta Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació en
 
 BOP DE TARRAGONA 0 Inserció 2019-11094 de data 16/12/2019 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 

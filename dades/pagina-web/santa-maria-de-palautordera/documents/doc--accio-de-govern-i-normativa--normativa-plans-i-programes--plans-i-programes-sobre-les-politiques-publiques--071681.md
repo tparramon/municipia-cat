@@ -42,7 +42,6 @@ Desembre 2022
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 2 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -75,11 +74,9 @@ SIGNATURES 1.- SERVEIS AOC, 13/02/2023 11:29 2.- Francesc Palau Sabater (TCAT) (
 
 <!-- pàgina 3 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 3 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **3** 
 
@@ -97,11 +94,9 @@ El present document pauta, estructura i descriu les polítiques de joventut a ex
 
 <!-- pàgina 4 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 4 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **4** 
 
@@ -137,7 +132,6 @@ Els set grans reptes que el PNJCat 2011-2020 vol abordar són:
 
 ÒRGAN 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -169,11 +163,9 @@ La segona conceptualització, de caràcter pràctic-administratiu, estableix un 
 
 <!-- pàgina 6 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 6 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **6** 
 
@@ -195,7 +187,6 @@ Els principis d’actuació que han de seguir els poders públics són, d’acor
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 7 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -225,9 +216,7 @@ Descripció de les accions participatives realitzades:
 
 <!-- pàgina 8 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **8** 
 
@@ -265,7 +254,6 @@ Tot seguit s’enumeren les principals fonts d’informació emprades per a la c
 
 <!-- pàgina 9 -->
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -317,7 +305,6 @@ Un cop definides totes les actuacions i programes es procedirà a calendaritzar-
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -333,11 +320,9 @@ MARC TERRITORIAL I ANÀLISI INICIAL
 
 <!-- pàgina 11 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 11 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **11** 
 
@@ -362,11 +347,9 @@ Per la seva situació geogràfica i la seva proximitat i connectivitat amb Barce
 
 <!-- pàgina 12 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 12 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **12** 
 
@@ -392,7 +375,6 @@ _Font: Elaboració pròpia a partir de les dades d’Idescat._
 
 <!-- pàgina 13 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 13 de 118 
 
@@ -416,11 +398,9 @@ Del total de població de Santa Maria de Palautordera, **1.598 persones tenen en
 
 <!-- pàgina 14 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 14 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **14** 
 
@@ -442,9 +422,7 @@ D’aquesta primera anàlisi de la població podem observar diverses particulari
 
 <!-- pàgina 15 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 15 de 118 
 
@@ -470,7 +448,6 @@ Com s’ha explicat amb anterioritat, la franja d’edat més nombrosa actualmen
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 16 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -498,11 +475,9 @@ Entre la població d’origen estranger total, les nacionalitats més nombroses 
 
 <!-- pàgina 17 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 17 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SIGNATURES 
 
@@ -528,9 +503,7 @@ _Font: Elaboració pròpia a partir de les dades d’Idescat._
 
 <!-- pàgina 18 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **18** 
 
@@ -559,7 +532,6 @@ Per acabar, com hem pogut observar, no es tracta de dades amb variacions relleva
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -601,9 +573,7 @@ El retard en l’edat d’emancipació és una realitat flagrant que respon a di
 
 <!-- pàgina 21 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **21** 
 
@@ -623,11 +593,9 @@ Per tant, respecte l’any 2014 el preu mitjà dels lloguers a Santa Maria s’h
 
 <!-- pàgina 22 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 22 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SIGNATURES 1.- SERVEIS AOC, 13/02/2023 11:29 2.- Francesc Palau Sabater (TCAT) (Secretari - Aprovat definitivament al no presentar-se al·legacions a l'acord d'aprovació inicial adoptat en sessió plenària de data 2/3/2023.), 28/04/2023 09:52 
 
@@ -651,11 +619,9 @@ _Font: Elaboració pròpia a partir de les dades d’Idescat (2020)._
 
 <!-- pàgina 23 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 23 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **23** 
 
@@ -675,9 +641,7 @@ _Font: Observatori de l’Habitatge de la Diputació de Barcelona (2021)._
 
 <!-- pàgina 24 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **24** 
 
@@ -698,7 +662,6 @@ La dada més significativa en aquest sentit és que la meitat de joves majors de
 
 <!-- pàgina 25 -->
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -725,7 +688,6 @@ _Font: Enquesta a joves de Santa Maria de Palautordera (2022)._
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 26 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -757,11 +719,9 @@ L’habitatge és, sens dubte, un dels àmbits en els quals el marge de maniobra
 
 <!-- pàgina 27 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 27 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **27** 
 
@@ -782,11 +742,9 @@ _Font: Enquesta a joves de Santa Maria de Palautordera (2022)._
 
 <!-- pàgina 28 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 28 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **28** 
 
@@ -803,11 +761,9 @@ lluny del seu municipi, malgrat que un terç dels mateixos confessa que no ho ve
 
 <!-- pàgina 29 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 29 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **29** 
 
@@ -833,11 +789,9 @@ _Font: Elaboració pròpia a partir de dades de l’Idescat (2021)._
 
 <!-- pàgina 30 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 30 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **30** 
 
@@ -855,7 +809,6 @@ Les elevades dades d’atur del col·lectiu que presenta avui Santa Maria són f
 
 <!-- pàgina 31 -->
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -887,11 +840,9 @@ _Font: Informació estadística local de la Diputació de Barcelona (2021)._
 
 <!-- pàgina 32 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 32 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **32** 
 
@@ -909,7 +860,6 @@ Per analitzar les polítiques de joventut que es duen a terme a Santa Maria s’
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -934,11 +884,9 @@ SIGNATURES
 
 <!-- pàgina 34 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 34 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **34** 
 
@@ -954,9 +902,7 @@ Tenint en compte aquestes diverses consideracions, l’apropament dels serveis d
 
 <!-- pàgina 35 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 35 de 118 
 
@@ -974,11 +920,9 @@ _Font: Enquesta a joves majors d’edat de Santa Maria de Palautordera (2022)._
 
 <!-- pàgina 36 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 36 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **36** 
 
@@ -992,11 +936,9 @@ Així, cal aprofundir en les fórmules endegades per tal que el suport al jovent
 
 <!-- pàgina 37 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 37 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **37** 
 
@@ -1022,11 +964,9 @@ Actualment hi ha matriculats als centres educatius d’ensenyament secundari del
 
 <!-- pàgina 38 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 38 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **38** 
 
@@ -1044,11 +984,9 @@ Santa Maria no és aliè a aquesta tendència, tot i que, tal com es pot aprecia
 
 <!-- pàgina 39 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 39 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **39** 
 
@@ -1072,11 +1010,9 @@ _Font: Enquesta a joves majors d’edat de Santa Maria de Palautordera (2022)._
 
 <!-- pàgina 40 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 40 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **40** 
 
@@ -1093,11 +1029,9 @@ Un cop constatada la necessitat de posar l’accent en els serveis d’informaci
 
 <!-- pàgina 41 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 41 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **41** 
 
@@ -1114,11 +1048,9 @@ Els i les joves menors que van participar a l’enquesta sembla que tenen el cen
 
 <!-- pàgina 42 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 42 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **42** 
 
@@ -1139,11 +1071,9 @@ _Font: Elaboració pròpia a partir de les dades d’Idescat_
 
 <!-- pàgina 43 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 43 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **43** 
 
@@ -1163,7 +1093,6 @@ Per analitzar les polítiques de joventut s’ha creat una taula amb les accions
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -1184,9 +1113,7 @@ SIGNATURES
 
 <!-- pàgina 45 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **45** 
 
@@ -1206,11 +1133,9 @@ Així doncs, i malgrat la bona feina feta, segueixen latents necessitats importa
 
 <!-- pàgina 46 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 46 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **46** 
 
@@ -1228,11 +1153,9 @@ Assolir l’èxit en aquestes necessitats detectades passa, necessàriament, per
 
 <!-- pàgina 47 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 47 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **47** 
 
@@ -1256,11 +1179,9 @@ D’altra banda, s’aprecia un extensió progressiva del consum de drogues il·
 
 <!-- pàgina 48 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 48 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **48** 
 
@@ -1287,7 +1208,6 @@ Per últim, si s'analitza el consum de drogues entre els 14 i 18 anys en relaci�
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 49 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -1314,11 +1234,9 @@ _Font: Enquesta a joves menors d’edat de Santa Maria de Palautordera (2022)._
 
 <!-- pàgina 50 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 50 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **50** 
 
@@ -1339,7 +1257,6 @@ _Font: Enquesta a joves menors d’edat de Santa Maria de Palautordera (2022)._
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 51 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -1369,11 +1286,9 @@ Les problemàtiques de salut mental i les conseqüències socials que se’n der
 
 <!-- pàgina 52 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 52 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **52** 
 
@@ -1392,9 +1307,7 @@ _Font: Enquesta a joves majors de Santa Maria de Palautordera (2022)_
 
 <!-- pàgina 53 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **53** 
 
@@ -1413,11 +1326,9 @@ La sensació de coneixement és sempre un fet amb una doble cara. D’una banda,
 
 <!-- pàgina 54 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 54 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **54** 
 
@@ -1441,11 +1352,9 @@ La salut, i més concretament les seves manifestacions a nivell emocional, sexua
 
 <!-- pàgina 55 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 55 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **55** 
 
@@ -1461,11 +1370,9 @@ De nou, un servei d’acompanyament al jovent s’intueix molt necessari, fins i
 
 <!-- pàgina 56 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 56 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **56** 
 
@@ -1481,11 +1388,9 @@ Així mateix, una de les dades més rellevants que es podien extreure de l’est
 
 <!-- pàgina 57 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 57 de 118 
 
@@ -1509,9 +1414,7 @@ Pel que fa a les respostes de les enquestes juvenils i les opinions que es van f
 
 <!-- pàgina 58 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 58 de 118 
 
@@ -1529,11 +1432,9 @@ Aquestes percepcions també són recollides en altres documents d’avaluació d
 
 <!-- pàgina 59 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 59 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **59** 
 
@@ -1556,11 +1457,9 @@ Tot seguit es relacionen les polítiques, accions i serveis relacionats amb la i
 
 <!-- pàgina 60 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 60 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **60** 
 
@@ -1578,11 +1477,9 @@ Tot un camp per explorar és el treball d’accions de promoció de la salut i d
 
 <!-- pàgina 61 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 61 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **61** 
 
@@ -1604,7 +1501,6 @@ L’oferta d’oci és un dels àmbits que tradicionalment genera més demandes 
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -1626,11 +1522,9 @@ Si entrem en un nivell més alt de concreció, veiem com entre les demandes en r
 
 <!-- pàgina 63 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 63 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **63** 
 
@@ -1648,11 +1542,9 @@ Per aprofundir en aquest àmbit es pot recórrer a les sessions amb joves realit
 
 <!-- pàgina 64 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 64 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **64** 
 
@@ -1671,11 +1563,9 @@ Quedar-se en els espais públics del municipi, ja sigui en parcs, places o espai
 
 <!-- pàgina 65 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 65 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **65** 
 
@@ -1692,7 +1582,6 @@ _Font: Enquesta a joves menors de Santa Maria de Palautordera (2022)._
 
 <!-- pàgina 66 -->
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -1714,11 +1603,9 @@ _Font: Enquesta a joves majors de Santa Maria de Palautordera (2022)._
 
 <!-- pàgina 67 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 67 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **67** 
 
@@ -1730,11 +1617,9 @@ La cerca d’activitats d’oci i culturals fa que molts joves surtin del munici
 
 <!-- pàgina 68 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 68 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **68** 
 
@@ -1772,7 +1657,6 @@ Camp de futbol municipal Pavelló municipal **Equipaments** Pista esportiva Joan
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -1796,11 +1680,9 @@ Com es pot observar, Santa Maria compta amb diversos equipaments, tant esportius
 
 <!-- pàgina 70 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 70 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **70** 
 
@@ -1816,11 +1698,9 @@ En aquest sentit, a l’espai de respostes obertes els joves menors d’edat ass
 
 <!-- pàgina 71 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 71 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **71** 
 
@@ -1836,11 +1716,9 @@ Per últim, entre els tècnics i tècniques municipals també es va posar de man
 
 <!-- pàgina 72 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 72 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **72** 
 
@@ -1868,9 +1746,7 @@ _Font: Elaboració pròpia a partir de l’Enquesta de Participació i Política
 
 <!-- pàgina 73 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **73** 
 
@@ -1888,11 +1764,9 @@ _Font: Enquesta a joves majors de Santa Maria de Palautordera (2022)._
 
 <!-- pàgina 74 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 74 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **74** 
 
@@ -1911,9 +1785,7 @@ _Font: Enquesta a joves majors de Santa Maria de Palautordera (2022)._
 
 <!-- pàgina 75 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **75** 
 
@@ -1935,9 +1807,7 @@ La principal problemàtica a superar quant a aquesta necessària promoció de la
 
 <!-- pàgina 76 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 76 de 118 
 
@@ -1954,11 +1824,9 @@ _Font: Enquesta a joves majors de Santa Maria de Palautordera (2022)._
 
 <!-- pàgina 77 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 77 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **77** 
 
@@ -1980,7 +1848,6 @@ Per analitzar les polítiques de joventut que es duen a terme en les esferes de 
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -2022,11 +1889,9 @@ Nova proposta per fer arribar informació directament **Grup de difusió per** a
 
 <!-- pàgina 79 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 79 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **79** 
 
@@ -2044,11 +1909,9 @@ Si en matèria de participació l’Ajuntament pot ser comparat a qualsevol altr
 
 <!-- pàgina 80 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 80 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **80** 
 
@@ -2062,11 +1925,9 @@ No cal dir que tota la feina de promoció de la participació juvenil en tots el
 
 <!-- pàgina 81 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 81 de 118 
 
@@ -2080,11 +1941,9 @@ OBJECTIUS DEL PLJ
 
 <!-- pàgina 82 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 82 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **82** 
 
@@ -2104,11 +1963,9 @@ Pel que fa a l’oci espontani, Joventut ha de ser clau en dos sentits. D’una 
 
 <!-- pàgina 83 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 83 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **83** 
 
@@ -2128,11 +1985,9 @@ Tal com s’ha anat repetint de forma continuada al llarg del treball d’anàli
 
 <!-- pàgina 84 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 84 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **84** 
 
@@ -2164,9 +2019,7 @@ De res serveix la creació de recursos i serveis juvenils si no va acompanyada d
 
 <!-- pàgina 85 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **85** 
 
@@ -2186,7 +2039,6 @@ I, per últim, tal i com s’ha assenyalat anteriorment existeix una certa desco
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -2204,9 +2056,7 @@ En aquest apartat s’introdueixen les noves accions que es desenvoluparan en el
 
 <!-- pàgina 87 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **87** 
 
@@ -2218,11 +2068,9 @@ DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36
 
 <!-- pàgina 88 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 88 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **88** 
 
@@ -2260,7 +2108,6 @@ Nombre de reunions fetes
 
 <!-- pàgina 89 -->
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -2302,7 +2149,6 @@ Nombre de tallers, activitats i tornejos que es faran sorgits de les consultes
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -2344,7 +2190,6 @@ Nombre de persones que s’interessin pels circuits o se’ls descarreguin del w
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -2390,7 +2235,6 @@ Nombre d’entitats que participen a les portes obertes
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -2434,7 +2278,6 @@ Nombre de persones que participen en aquesta programació
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -2478,7 +2321,6 @@ Nombre de joves que participen el dia de l’activitat
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -2520,9 +2362,7 @@ Nombre de joves que participen en la gala
 
 <!-- pàgina 95 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **95** 
 
@@ -2562,9 +2402,7 @@ Nombre de joves que participen en la gala
 
 <!-- pàgina 96 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **96** 
 
@@ -2576,7 +2414,6 @@ DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36
 
 <!-- pàgina 97 -->
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -2624,7 +2461,6 @@ Nombre de joves assistents a les cites
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -2664,7 +2500,6 @@ Nombre de joves assistents al salonet
 
 <!-- pàgina 99 -->
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -2702,7 +2537,6 @@ Nombre de joves que assisteixen a les jornades d’aules d’estudi
 
 <!-- pàgina 100 -->
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -2742,11 +2576,9 @@ Nombre d’entrades de sol·licituds
 
 <!-- pàgina 101 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 101 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **101** 
 
@@ -2778,9 +2610,7 @@ Nombre de persones assistents a les jornades
 
 <!-- pàgina 102 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **102** 
 
@@ -2822,7 +2652,6 @@ Nombre de joves que rebin formació en el marc del projecte
 
 ÒRGAN 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -2862,9 +2691,7 @@ Nombre de joves inscrits en la Borsa
 
 <!-- pàgina 104 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **104** 
 
@@ -2904,7 +2731,6 @@ Nombre de joves que sol·liciten realitzar les pràctiques
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **105** 
 
@@ -2942,11 +2768,9 @@ Nombre de sessions de formació realitzades
 
 <!-- pàgina 106 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **106** 
 
@@ -2984,7 +2808,6 @@ Sumatori del nombre total de persones assistents a les xerrades cada any
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -3030,9 +2853,7 @@ Nombre de joves que participen en projectes de ciutat derivants d’aquesta form
 
 <!-- pàgina 108 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **108** 
 
@@ -3046,7 +2867,6 @@ DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -3086,7 +2906,6 @@ Nombre de joves que participin en el procés d’elaboració de la Marca
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -3158,9 +2977,7 @@ Nombre de joves que s’apuntin a la llista de difusió via Whatsapp i Telegram
 
 <!-- pàgina 112 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **112** 
 
@@ -3198,11 +3015,9 @@ Impacte de les píndoles (likes, comparticions, mencions...)
 
 <!-- pàgina 113 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **113** 
 
@@ -3236,7 +3051,6 @@ Nombre de Taules celebrades, actes de les mateixes
 
 <!-- pàgina 114 -->
 
-REGISTRE D'ENTRADA E2023001712 
 
 SECRETARIA 
 
@@ -3279,11 +3093,9 @@ SIGNATURES 1.- SERVEIS AOC, 13/02/2023 11:29 2.- Francesc Palau Sabater (TCAT) (
 
 <!-- pàgina 115 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT 
 
-REGISTRE D'ENTRADA E2023001712 
 
 Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 115 de 118 
 
@@ -3295,9 +3107,7 @@ METODOLOGIA D’AVALUACIÓ
 
 <!-- pàgina 116 -->
 
-ÒRGAN SECRETARIA 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **116** 
 
@@ -3323,11 +3133,9 @@ Tenint en compte la necessitat d’interdepartamentalitat i participació juveni
 
 <!-- pàgina 117 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 117 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 **117** 
 
@@ -3349,11 +3157,9 @@ Un cop finalitzi el període temporal previst per al desplegament del PLJ, es du
 
 <!-- pàgina 118 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT PROJECT Codi Segur de Verificació: ea99a2c3-6b14-41a1-80bc-7e858afae36a Origen: Administració Identificador document original: ES_L01081000_2023_2188786 Data d'impressió: 02/05/2023 13:16:18 Pàgina 118 de 118 
 
-REGISTRE D'ENTRADA E2023001712 
 
 118 
 

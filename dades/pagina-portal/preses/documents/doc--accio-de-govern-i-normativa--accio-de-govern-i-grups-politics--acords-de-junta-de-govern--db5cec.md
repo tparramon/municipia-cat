@@ -53,7 +53,6 @@ Comprovat que el quòrum dels assistents compleix allò que estableix l’articl
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 7. Proposta de presa en coneixement d’una comunicació prèvia d’obra consistent en un canvi d’una banyera per un plat de dutxa. 
 
@@ -92,7 +91,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 ## **1. Aprovació de l’acta anterior.** 
 
@@ -123,7 +121,6 @@ En data 30/11/2016 hi va haver una reunió a Barcelona a la Conselleria de Terri
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 Els tres Ajuntaments veuen positives les opcions i per tant es queda que es tirarà endavant amb l’estudi informatiu sense assenyalar cap de les tres opcions sinó l’àrea que ocupen per què siguin els estudis tècnics els que determinin el millor traçat, especialment pel tema inundable. A instàncies de la Vall una de les opcions passa pel damunt de l’escola Verntallat per tal que es construeixi una nova escola situada a l’àrea de sant Esteve, opció que el Dtor. General no veu massa factible atesa la situació econòmica actual. 
 
@@ -152,7 +149,6 @@ Vist que les factures han estat conformades pel personal i/o regidors/es, autori
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 Vista l’existència de la corresponent consignació pressupostària. 
 
@@ -187,7 +183,6 @@ L’actuació es dóna en Sòl urbà amb la qualificació de suburbana clau 7.2.
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 El cost estimat de les obres, segons es de veure del pressupost aportat per l’interessat és de 296,28 € als efectes de la liquidació provisional. 
 
@@ -222,7 +217,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 acabar, almenys en la seva part exterior. Si així esdevingués, l’autoritat Municipal adoptarà les disposicions que calguin per posar-hi remei, i podrà ordenar que se’n executin les indispensables per personal al servei de l’ajuntament, amb càrrec a l’interessat. 
 
@@ -259,7 +253,6 @@ _Setè.-_ Liquidar l’import de **27,11 euros** en concepte de: _“taxa per la
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 _núm.13”, “impost sobre construccions, instal·lacions i obres, d’acord amb la vigent Ordenança fiscal núm. 5”, “taxa per l’ocupació o aprofitament especial de la via pública, d’acord amb la vigent Ordenança fiscal núm. 19”._ 
 
@@ -294,7 +287,6 @@ _Segon.-_ Advertir a l’interessat que, un cop efectuada la comunicació, l’o
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 _Tercer.-_ Fer avinent a l’interessat que, per tal de donar compliment al que regeix en matèria de Seguretat i Salut, caldrà que el propi industrial que realitzarà l’obra, efectuï l’avaluació de riscos i adopti les mesures que calgui. 
 
@@ -329,7 +321,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 zona. En cas de construir-se un **gual** per a l’entrada i sortida de vehicles, s’haurà de sol·licitar l’oportuna llicència. 
 
@@ -366,7 +357,6 @@ De la documentació que integra l'expedient s'infereix que l'actuació projectad
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 requisits exigits per  les vigents Normes Subsidiàries de Planejament de les Preses, aprovades definitivament per la Comissió Territorial d’Urbanisme de Girona en data 4 de desembre de 2002 (i Text refós aprovat pel Ple municipal en data 29 d’abril de 2003 i aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004. 
 
@@ -401,7 +391,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 sol·licitant d’obtenir d’altres administracions, les llicències que legalment corresponguin. 
 
@@ -436,7 +425,6 @@ sol·licitant d’obtenir d’altres administracions, les llicències que legalm
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 **15** - Una vegada acabada l’obra l’interessat en el termini legal, haurà d’efectuar la corresponent **declaració d’alta** o variació de les condicions físiques de la finca, a efectes de la seva tributació en al **contribució** per riquesa urbana. 
 
@@ -469,7 +457,6 @@ Vist que en el Pressupost de la Corporació de l’exercici 2016, al capítol IV
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 hi consta una aplicació pressupostària nominativa per a l’atorgament de subvencions a entitats. 
 
@@ -517,7 +504,6 @@ I d’una altra part:
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 **Tercer.-** En els materials de promoció impresos de totes les activitats o projectes inclosos en aquest conveni, s’hi haurà de fer aparèixer el logotip de l’Ajuntament de les Preses, en un lloc visible, o bé s’haurà de citar amb missatges audiovisuals. 
 
@@ -556,7 +542,6 @@ Per l’Ajuntament Per l’associació ALCALDE PRESIDENTA”
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 Vista la sol·licitud formulada per “C.C. ONG Ajuda al Desenvolupament” interessant que l’Ajuntament de les Preses presti un ajut econòmic a l’objecte de poder _reconstruir un Centre Mèdic a Sala (Mali)._ 
 
@@ -591,7 +576,6 @@ Vist que en data 2 de juliol de 2016 es va publicar al BOE núm. 159, la interlo
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 _derechos del concurso voluntario de la mercantil INDOPLAST, S.L. con CIF B- 17731076, con domicilio en c/Industria, 1-3 de Les Preses (Girona). Y para que sirva de publicidad a los efectos prevenidos en el art. 177.3 de la L.C. en relación con el segundo párrafo del art. 23 de la Ley Concursal, expido el presente. Girona, 7 de junio de 2016.- El letrado de la Administración de Justicia."_ 
 
@@ -641,7 +625,6 @@ _Primer.-_ Aprovar la baixa dels rebuts inclosos en les relacions de deutors del
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 |_3357576-0_|_AIGUESP_|_2012_<br>|_45,00 €_|
 |---|---|---|---|
@@ -686,7 +669,6 @@ Ateses les determinacions dels articles 21, 22, 25 i 72 de la Llei estatal 7/198
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 179/1995 de 13 juny, relatives a la concessió directa de subvencions i a les Bases d’execució del Pressupost municipal. 
 
@@ -734,7 +716,6 @@ _Tercer_ .- Notificar els presents acords a l’interessat.
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 **14. Proposta d'aprovació d'una subvenció de solidaritat a favor de Càritas Garrotxa per l'any 2016.** 
 
@@ -767,7 +748,6 @@ _Primer_ .- Atorgar, amb càrrec a la següent aplicació del Pressupost de desp
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 |**Aplicació**|**Beneficiari**||**Import**|
 |---|---|---|---|
@@ -813,7 +793,6 @@ _Tercer.-_ Notificar als interessats amb indicació dels recursos que poden inte
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 Vist que, en data 10 de novembre de 2016, (REN núm. 1-2016-002112-1), la Sra. IDSB, amb NIF núm. (...) 951E, en representació del Sr. ATP, va sol·licitar una bonificació del 10% en relació a la “Taxa per la recollida, tractament i eliminació de residus”, així com en relació a l’Impost de Bens Immobles (IBI), en relació a l’immoble amb referència cadastral 5665112DG5656N0001HD. 
 
@@ -842,7 +821,6 @@ _Segon.-_ Comunicar aquest acord a la Intervenció municipal als efectes de la s
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 _Tercer.-_ Aportar el nou títol emès de familia nombrosa general, a la caducitat de l’actual. 
 
@@ -877,7 +855,6 @@ Vist l’estat de comptes en concepte de cànon d’aigua, de taxa de drets de c
 
 <!-- pàgina 24 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
@@ -895,7 +872,6 @@ _Tercer_ .- Notificar el present aquest acord a l’empresa SOREA, SA als efecte
 
 <!-- pàgina 25 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 ## **19. Propostes urgents** 
 
@@ -934,7 +910,6 @@ Finca amb ref. cadastral : 17148A004000150000GU polígon  4 parcel·la  15 de r�
 
 <!-- pàgina 26 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 Finca amb ref. cadastral : 17148A003000880000GM polígon 3 parcel·la  88 de rústica de les Preses, propietat de GIRONA BUILDING, S.L. 
 
@@ -967,7 +942,6 @@ A la vista dels antecedents exposats, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 27 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 ## **19.3. Proposta d'aprovació de la devolució d'ingressos indeguts corresponents al Padró d'arbitris (entrades de vehicles) per l'any 2014 i 2015 referida a l'habitatge situat a l'Av. de la Zona Esportiva, 32.** 
 
@@ -1007,7 +981,6 @@ Atès que l’article 1.1 del Reial Decret 1247/1995, de 14 de juliol, pel qual 
 
 <!-- pàgina 28 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 ## _“Podran ser considerats vehicles històrics a l'efecte d'aquest Reglament:_ 
 
@@ -1042,7 +1015,6 @@ _Tercer.-_ Notificar els presents acords al interessat.
 
 <!-- pàgina 29 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/17, de data 07/12/2016 19:15:00_ 
 
 I no havent-hi cap altre assumpte a tractar, el Sr. alcalde aixeca la sessió, essent les 22:00 h de la nit, i per a constància del que s’hi ha tractat i dels acords presos, estenc aquesta acta que signa el Sr. alcalde i la certifico amb la meva signatura. 
 

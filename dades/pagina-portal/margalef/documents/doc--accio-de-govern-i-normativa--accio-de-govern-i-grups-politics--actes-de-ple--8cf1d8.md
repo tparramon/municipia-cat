@@ -73,7 +73,6 @@ Es proposa al Ple de la Corporació el següent acord:
 
 PRIMER.- Iniciar l’expedient de delimitació del terme municipal de Margalef amb el municipi de Flix. 
 
-Pl. Sant Miquel, 15, Tel. 977819167 www.margalef.org 43371 - **MARGALEF** (Tarragona) Fax 977819360 aj.margalef@altanet.org
 
 <!-- pàgina 3 -->
 
@@ -105,7 +104,6 @@ PACTES:
 
 Primer.- L’Ajuntament de Margalef, representat pel seu alcalde, En Josep Mª Díaz Franquet, CEDEIX EN COMODAT a la Generalitat de Catalunya, que l'ACCEPTA, el fons documental 
 
-Pl. Sant Miquel, 15, Tel. 977819167 www.margalef.org 43371 - **MARGALEF** (Tarragona) Fax 977819360 aj.margalef@altanet.org
 
 <!-- pàgina 4 -->
 
@@ -131,7 +129,6 @@ Tercera part. Gestió del fons cedit en comodat
 
 Vuitè.- L’Ajuntament de Margalef autoritza a la Generalitat de Catalunya mitjançant l’Arxiu Comarcal de Falset a  procedir, si escau, a la reproducció digital d’una part o de la totalitat dels documents cedits i a difondre la documentació digitalitzada a través d’Internet segons la normativa pròpia de l’Arxiu Comarcal de Falset, que s’aplica a la difusió dels seus altres fons documentals. 
 
-Pl. Sant Miquel, 15, Tel. 977819167 www.margalef.org 43371 - **MARGALEF** (Tarragona) Fax 977819360 aj.margalef@altanet.org
 
 <!-- pàgina 5 -->
 

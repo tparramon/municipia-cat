@@ -66,7 +66,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 5.- Aprovació de l'adjudicació de l'aprofitament forestal de pastures del CUP 168
 OBAGA DE CASTELLASSOS.
@@ -117,7 +116,6 @@ d'aquesta sessió perquè els membres de la Corporació en tinguin coneixement.
 
 Relació de Decrets d'Alcaldia:
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentdbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -127,7 +125,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 FS
 
-Ajuntament de Baix Pallars
 
 Número Data Extracte Decret
 
@@ -193,7 +190,6 @@ goteres, al nucli d'Useu.
 
 45/2017 I 23/05/17 / Sol-licitud d'alta al Padró Municipal d'Habitants per canvi de
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 
 ajuntamentabaixpallars.ddl.net
 
@@ -204,7 +200,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 El
 
-Ajuntament de Baix Pallars
 
 residència a Peramea.
 
@@ -262,7 +257,6 @@ Actua com a secretari de la Mesa, el Sra. Núria Agulló Salvà.
 En data 3 de maig de 2017, es signa l'acta final on les parts manifesten la voluntat
 d'adherir-se a l'Acord comú de condicions per als empleats públics dels ens locals de
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentdbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -270,7 +264,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 Catalunya de menys de 20.000 habitants (2015-2017), que s'annexa a l'expedient per a
 la seva aprovació.
@@ -316,7 +309,6 @@ representatives de Comunitat Autònoma, així com els sindicats que hagin obting
 per 100 o més dels representants en les eleccions per a delegats i Juntes de Personal,
 en les unitats electorals compreses en l'àmbit específic de la seva constitució.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentGbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -324,7 +316,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 6. Ara bé, en el cas que aquí ens ocupa s'ha procedit a la negociació i fixació de les
 condicions comunes d'ocupació dels empleats públics de l'Ajuntament de Baix Pallars per
@@ -373,7 +364,6 @@ publicat en el diari oficial corresponent, d'acord amb el que estableix l'articl
 
 6
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -381,7 +371,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 Decret 1040/1981, de 22 de maig, sobre registre i dipòsit de convenis col-lectius de
 treball. Per tant, caldrà trametre a la Delegació territorial del Departament de Treball de
@@ -433,7 +422,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 Vista la Provisió d'Alcaldia, de data 30 de març de 2017, per la qual s'acorda iniciar el
 procediment de l'adjudicació de l'aprofitament forestal de la muntanya CUP 168, conegut
@@ -480,7 +468,6 @@ donat que a la data de finalització no havia rebut cap comunicació per ser adj
 de l'aprofitament esmentat, vaig haver de sol-licitar hectàrees per pastures en una altra
 muntanya".
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -488,7 +475,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 Vist que, en data 11 de maig de 2017, la Sra. Montserrat Gallart Morera, que va
 presentar la segona millor oferta, va presentar escrit mitjançant el qual manifesta que
@@ -535,7 +521,6 @@ conegut com "Obaga de Castellassos", presentat pel Sr. Javier Ribera Jordana, en
 10 de maig de 2017, per la Sra. Montserrat Gallart Morera i pel Sr. David Moli Contra, en
 data 11 de maig de 2017.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentdbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -545,7 +530,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y aposición,
 
 ss
 
-Ajuntament de Baix Pallars
 
 Segon.- Incautar la fiança provisional del Sr. Javier Ribera Jordana, de la Sra.
 Montserrat Gallart Morera i del Sr. David Moli Contra, per haver retirat injustificadament
@@ -592,7 +576,6 @@ condicions administratives que han de regir la subhasta.
 
 10
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -600,7 +583,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-Ajuntament de Baix Pallars
 
 Vist que, en data 11 d'abril de 2017, es va publicar anunci de licitació per termini de
 tretze dies naturals en el Butlletí Oficial de la Província de Lleida i en el Perfil de
@@ -649,7 +631,6 @@ de condicions administratives.
 
 11
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentGbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -657,7 +638,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 12 -->
 
-Ajuntament de Baix Pallars
 
 Terçer.- Adjudicar a la Sra. M. Pilar Hervas Garcia, l'aprofitament forestal de la
 muntanya CUP 121, conegut com "Estergados i Serrat Cadenat", per pastures, per
@@ -704,7 +684,6 @@ va realitzar proposta d'adjudicació a favor del Sr. Jordi Baró Mentuy.
 
 12
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars. ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -712,7 +691,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 13 -->
 
-Ajuntament de Baix Pallars
 
 Vist que, en data 28 d'abril de 2017, el Sr. Jordi Baró Mentuy va presentar escrit
 mitjançant el qual manifesta la renuncia de la seva oferta de l'adjudicació de
@@ -761,7 +739,6 @@ DEL TRANSPORT PÚBLIC.
 
 13
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentibaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -769,7 +746,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 14 -->
 
-Ajuntament de Baix Pallars
 
 Vist que l'actual parada del transport públic del nucli de Gerri de la Sal es troba en una
 zona de canvi de rasant que no ofereix un bon desembarcament i espera dels usuaris,
@@ -825,7 +801,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 ss
 
-Ajuntament de Baix Pallars
 
 9.2.- El Sr. Alcalde informa als membres presents de la Corporació de la instància
 presentada pel Sr. Pep Beltran Coma, en data 31 de maig de 2017, el qual sol-licita a
@@ -860,7 +835,6 @@ dino Laguia
 
 15
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.

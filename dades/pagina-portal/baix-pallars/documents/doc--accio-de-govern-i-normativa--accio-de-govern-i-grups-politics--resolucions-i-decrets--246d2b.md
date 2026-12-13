@@ -105,7 +105,6 @@ Ura 1 de 1
 
 nati
 
-Anna Sentinella Amengual
 
 Ajuntament de Baix Pallars
 
@@ -171,13 +170,11 @@ Codi Segur de Validació
 
 lBefc1bdd4029411 6859f39227048he0b001
 
-Uri de validació
 
 https://simplifica.diputaciolleida.es/validador/verificadorfirna. asp2NodeAbsisini-186
 
 Ú Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 3 -->
 
@@ -185,7 +182,6 @@ Origen: Origen administració Estat d'elaboració: Original
 
 Signatura 1 de 1
 
-Anna Sentinella Amengual
 
 el
 
@@ -252,9 +248,7 @@ Url de validació
 
 hitps://simplifica.diputaciolleida. es/validador/verificadorfirma.asp PNodeAbsisini-186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 4 -->
 
@@ -336,7 +330,6 @@ Metadades Origen: Origen administració Estat d'elaboració: Original
 
 (27/12/2049 Í ALCALDIA
 
-Anna Sentinella Amengual
 
 Signatura 1 de 1
 
@@ -385,7 +378,6 @@ Així ho mano i signo.
 Gerri de la Sal, 27 de desembre de 2019.
 
 L'Alcaldessa
-Anna Sentinella Amengual
 
 Document signat electrònicament
 
@@ -401,11 +393,8 @@ Codi Segur de Validació
 
 Scfc10dd402941168b9f39227048b20h001
 
-Uri de validació
 
 hitps:i/simplifica. diputaciolleida.es/validador/verificadorfirma. asp 2NodeAbsisini- 186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 

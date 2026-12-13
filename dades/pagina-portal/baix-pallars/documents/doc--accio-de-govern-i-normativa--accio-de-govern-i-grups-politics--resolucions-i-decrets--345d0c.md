@@ -169,9 +169,7 @@ Uri de validació
 
 hitps://simplifica,diputaciolleida.es/validador/verificadorfirma.aso2NodeAbsisini—-186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 3 -->
 
@@ -310,9 +308,7 @@ Url de validació
 
 hittps://simplifica. diputaciolleida. es/validador/verificadorfirma. asp 2NodeAbsisini—186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 I.
 

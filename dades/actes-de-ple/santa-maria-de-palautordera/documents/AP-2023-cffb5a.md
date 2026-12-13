@@ -107,7 +107,6 @@ _Per tot això he resolt,_
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9e5728c4-7744-425e-91dc-5197ca6e6f19 Origen: Administració Identificador document original: ES_L01081000_2023_2238844 Data d'impressió: 26/05/2023 12:27:15 Pàgina 3 de 21 
 
-EXPEDIENT X2023000794 
 
 SECRETARIA 
 
@@ -146,11 +145,9 @@ _En virtut de tot això, es proposa al Ple l’adopció dels següents acords:_
 
 <!-- pàgina 4 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9e5728c4-7744-425e-91dc-5197ca6e6f19 Origen: Administració Identificador document original: ES_L01081000_2023_2238844 Data d'impressió: 26/05/2023 12:27:15 Pàgina 4 de 21 
 
-EXPEDIENT X2023000794 
 
 SIGNATURES 1.- Francesc Palau Sabater (TCAT), 11/04/2023 10:08 2.- Jordi Xena Ibañez (TCAT), 11/04/2023 10:39 3.- SERVEIS AOC. Aprovada en sessió plenària extraordinària de data 2/5/2023. 
 
@@ -191,11 +188,9 @@ _Només es podran presentar imatges en format digital, amb resolució de 300 pí
 
 <!-- pàgina 5 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9e5728c4-7744-425e-91dc-5197ca6e6f19 Origen: Administració Identificador document original: ES_L01081000_2023_2238844 Data d'impressió: 26/05/2023 12:27:15 Pàgina 5 de 21 
 
-EXPEDIENT X2023000794 
 
 SIGNATURES 1.- Francesc Palau Sabater (TCAT), 11/04/2023 10:08 2.- Jordi Xena Ibañez (TCAT), 11/04/2023 10:39 3.- SERVEIS AOC. Aprovada en sessió plenària extraordinària de data 2/5/2023. 
 
@@ -244,7 +239,6 @@ _El procediment per a la concessió dels premis s’inicia d’ofici amb l’apr
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000794 
 
 SECRETARIA 
 
@@ -397,11 +391,9 @@ _Segons l’acord plenari de data 27 de juny de 2019 (BOPB de 16 de juliol de 20
 
 <!-- pàgina 9 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9e5728c4-7744-425e-91dc-5197ca6e6f19 Origen: Administració Identificador document original: ES_L01081000_2023_2238844 Data d'impressió: 26/05/2023 12:27:15 Pàgina 9 de 21 
 
-EXPEDIENT X2023000794 
 
 SIGNATURES 1.- Francesc Palau Sabater (TCAT), 11/04/2023 10:08 2.- Jordi Xena Ibañez (TCAT), 11/04/2023 10:39 3.- SERVEIS AOC. Aprovada en sessió plenària extraordinària de data 2/5/2023. 
 
@@ -485,11 +477,9 @@ _• L’Article 3 del Decret 344/2006 del 19 de setembre, de regulació dels es
 
 <!-- pàgina 11 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000794 
 
 Codi Segur de Verificació: 9e5728c4-7744-425e-91dc-5197ca6e6f19 Origen: Administració Identificador document original: ES_L01081000_2023_2238844 Data d'impressió: 26/05/2023 12:27:15 Pàgina 11 de 21 
 
@@ -534,7 +524,6 @@ _D’acord amb la documentació presentada, aquesta Modificació preveu “fer p
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000794 
 
 SECRETARIA 
 
@@ -611,11 +600,9 @@ _El 06.02.2023 es rep informe de mobilitat favorable emès per l'Autoritat del T
 
 <!-- pàgina 13 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000794 
 
 Codi Segur de Verificació: 9e5728c4-7744-425e-91dc-5197ca6e6f19 Origen: Administració Identificador document original: ES_L01081000_2023_2238844 Data d'impressió: 26/05/2023 12:27:15 Pàgina 13 de 21 
 
@@ -664,11 +651,9 @@ _Aquesta alcaldia proposa al Ple de l’ajuntament l’adopció dels acords seg�
 
 <!-- pàgina 14 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9e5728c4-7744-425e-91dc-5197ca6e6f19 Origen: Administració Identificador document original: ES_L01081000_2023_2238844 Data d'impressió: 26/05/2023 12:27:15 Pàgina 14 de 21 
 
-EXPEDIENT X2023000794 
 
 SIGNATURES 1.- Francesc Palau Sabater (TCAT), 11/04/2023 10:08 2.- Jordi Xena Ibañez (TCAT), 11/04/2023 10:39 3.- SERVEIS AOC. Aprovada en sessió plenària extraordinària de data 2/5/2023. 
 
@@ -705,11 +690,9 @@ _b) Descripció de la finca que es vol segregar pels quatre punts cardinals_
 
 <!-- pàgina 15 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000794 
 
 Codi Segur de Verificació: 9e5728c4-7744-425e-91dc-5197ca6e6f19 Origen: Administració Identificador document original: ES_L01081000_2023_2238844 Data d'impressió: 26/05/2023 12:27:15 Pàgina 15 de 21 
 
@@ -758,11 +741,9 @@ _Aquestes figuren en els plànols núm. 3 i 4 del Projecte de segregació d'un t
 
 <!-- pàgina 16 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9e5728c4-7744-425e-91dc-5197ca6e6f19 Origen: Administració Identificador document original: ES_L01081000_2023_2238844 Data d'impressió: 26/05/2023 12:27:15 Pàgina 16 de 21 
 
-EXPEDIENT X2023000794 
 
 SIGNATURES 1.- Francesc Palau Sabater (TCAT), 11/04/2023 10:08 2.- Jordi Xena Ibañez (TCAT), 11/04/2023 10:39 3.- SERVEIS AOC. Aprovada en sessió plenària extraordinària de data 2/5/2023. 
 
@@ -820,11 +801,9 @@ _5.- Correspon al Ple la competència per resoldre les al·legacions i, en el se
 
 <!-- pàgina 18 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9e5728c4-7744-425e-91dc-5197ca6e6f19 Origen: Administració Identificador document original: ES_L01081000_2023_2238844 Data d'impressió: 26/05/2023 12:27:15 Pàgina 18 de 21 
 
-EXPEDIENT X2023000794 
 
 SIGNATURES 1.- Francesc Palau Sabater (TCAT), 11/04/2023 10:08 2.- Jordi Xena Ibañez (TCAT), 11/04/2023 10:39 3.- SERVEIS AOC. Aprovada en sessió plenària extraordinària de data 2/5/2023. 
 
@@ -876,11 +855,9 @@ _Pels motius exposats i vist l’informe de la tècnica de Recursos Humans, aque
 
 <!-- pàgina 19 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000794 
 
 Codi Segur de Verificació: 9e5728c4-7744-425e-91dc-5197ca6e6f19 Origen: Administració Identificador document original: ES_L01081000_2023_2238844 Data d'impressió: 26/05/2023 12:27:15 Pàgina 19 de 21 
 
@@ -933,11 +910,9 @@ S’adona de la proposta del Grup Municipal CUP que diu:
 
 <!-- pàgina 20 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 9e5728c4-7744-425e-91dc-5197ca6e6f19 Origen: Administració Identificador document original: ES_L01081000_2023_2238844 Data d'impressió: 26/05/2023 12:27:15 Pàgina 20 de 21 
 
-EXPEDIENT X2023000794 
 
 SIGNATURES 1.- Francesc Palau Sabater (TCAT), 11/04/2023 10:08 2.- Jordi Xena Ibañez (TCAT), 11/04/2023 10:39 3.- SERVEIS AOC. Aprovada en sessió plenària extraordinària de data 2/5/2023. 
 
@@ -966,11 +941,9 @@ _Davant d’aquesta problemàtica i per la urgència de moltes persones del pobl
 
 <!-- pàgina 21 -->
 
-ÒRGAN SECRETARIA 
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000794 
 
 Codi Segur de Verificació: 9e5728c4-7744-425e-91dc-5197ca6e6f19 Origen: Administració Identificador document original: ES_L01081000_2023_2238844 Data d'impressió: 26/05/2023 12:27:15 Pàgina 21 de 21 
 

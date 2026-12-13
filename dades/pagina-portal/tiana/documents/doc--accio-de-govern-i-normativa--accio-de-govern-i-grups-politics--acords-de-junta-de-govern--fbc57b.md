@@ -50,7 +50,6 @@ JGL150120
 
 <!-- pàgina 2 -->
 
-JGL150120 
 
 <mark>Consell Metropolità de l’AMB ha aprovat inicialment, en data 17-1219 el Pla Metropolità de suport a les polítiques socials municipals 20202023 (Programa metropolità de dinamització del mercat de treball i programa metropolità de foment de la cohesió social). (Exp. 53/2020).</mark> 
 
@@ -74,7 +73,6 @@ JGL150120
 
 <!-- pàgina 3 -->
 
-JGL150120 
 
 **<mark>1.214,54 euros,</mark>** <mark>a REPROMABE S.L, per la realització del material de difusió del Tiana Negra 2020. (Exp. 47/2020)</mark> 
 
@@ -96,7 +94,6 @@ JGL150120
 
 <!-- pàgina 4 -->
 
-JGL150120 
 
 <mark>- Autoritzar a càrrec de l’actuació “Carrers-Millora Accessibilitat” finançada a càrrec de romanent líquid de tresoreria provinent de la liquidació del pressupost 2018, de conformitat amb l’acord del Ple del dia 9 de setembre de 2019, una despesa de 7.905,05 euros iva inclòs, per a l’execució per part de Infraestructuras Coser S.L., de treballs d’arranjament de tram de vorera amb escocell fins a 10m2 de superfície (millora de l’accessibilitat de les voreres de la zona d’Escalfapé).  (Exp. 2533/19).</mark> 
 
@@ -124,7 +121,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 5 -->
 
-JGL150120 
 
 Caldrà aportar un aval o fiança de 990 euros, en concepte de gestió de residus als efectes que disposa el decret 89/2010 de 29 de juny. 
 
@@ -156,7 +152,6 @@ Atès que segons resulta de l’informe dels serveis tècnics municipals que con
 
 <!-- pàgina 6 -->
 
-JGL150120 
 
 Atès que els germans  M.I., M., E., R., G. i J. V.F., i el Sr. D.Z., les senyores  A. i C. Z.V. , i les senyores A. i S. M.V., són propietaris i propietàries d’un cens de nua percepció de pensió anual dotze pessetes i capitalització al 3% que recau sobre la següent finca: 
 
@@ -174,7 +169,6 @@ Atès que els esmentats propietaris van atorgar escriptura pública de cessió g
 
 <!-- pàgina 7 -->
 
-JGL150120 
 
 de vint-i-vuit metres, noranta centímetres;  i pel Sud i Oest amb restant finca de la que procedeix la que estableix mitjançant la projectada carretera de Cornellà a Fogàs de Tordera. 
 

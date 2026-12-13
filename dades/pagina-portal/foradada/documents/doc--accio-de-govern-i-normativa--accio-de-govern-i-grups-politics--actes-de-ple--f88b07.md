@@ -58,7 +58,6 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
       - **a. AJUNTAMENT D’AGRAMUNT.** 
 
@@ -163,7 +162,6 @@ Igualment, es comunica que el cost per hora del servei de SAT i del serveis tèc
 
 <!-- pàgina 4 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 3. S’informa que des del Consell Comarcal de la Noguera s’ha rebut un escrit a través del qual informen que hi ha interès en engegar el Consell Consultiu de la Gent Gran de la Noguera com a òrgan de consulta i participació per a potenciar i canalitzar aspectes relacionats amb la gent gran de la comarca. 
@@ -206,7 +204,6 @@ A més a més, pel que fa al local de Rubió també tindran claus l’alcalde/es
 
 <!-- pàgina 5 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 4. Es modifica l’apartat dotzè de l’article 5, amb el següent text: Horari d’ús: serà de 12 a 21 hores a l’estiu i de 12 a 20 a l’hivern. No obstant, per l’Ajuntament es poden establir excepcions segons el tipus d’activitat. 
@@ -251,7 +248,6 @@ En virtut de la providència dictada per l’alcaldia el passat dia 26 d’octub
 
 <!-- pàgina 6 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 ## <u>ÚS ESPORTIU</u> 
@@ -292,7 +288,6 @@ Es sotmet a votació i s’aprova per unanimitat per CINC vots a favor dels regi
 
 <!-- pàgina 7 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 ## **5. APROVAR LA MODIFICACIÓ DE L’ORDENANÇA FISCAL NÚM. 10, REGULADORA DE LA TAXA PER AL SUBMINISTRAMENT D’AIGUA.** 
@@ -332,7 +327,6 @@ La quantia de la taxa serà la que resulti de l’aplicació de les tarifes seg�
 
 <!-- pàgina 8 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 **Segon.-** Donar a l'expedient la tramitació i publicitat preceptiva, mitjançant exposició del mateix en el tauler d'anuncis d'aquest Ajuntament i en el Butlletí Oficial de la Província, per termini de trenta dies hàbils, dins dels quals els interessats  podran examinar-ho i plantejar les reclamacions que estimin oportunes. 
@@ -375,7 +369,6 @@ i l'informe de Secretaria, conforme a l'article 54 del Reial decret Legislatiu 7
 
 <!-- pàgina 9 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Catalunya. 

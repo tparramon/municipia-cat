@@ -64,7 +64,6 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>DECRET NÚM. 009 de 30 de gener de 2017. Mitjançant el qual es resol aprovar les nòmines del</u> personal municipal per al mes de gener de 2017. 
@@ -105,7 +104,6 @@ S’informa per trimestre natural:
 
 <!-- pàgina 3 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Per aquest motiu, des d’alcaldia ES DONA COMPTE AL PLE en relació amb el 4T TRIMESTRE DE 2016: Que d’acord amb l’article 4.3. de la Llei 15/2010, de 5 de juliol, de modificació de la Llei 3/2004, de 29 de desembre, per la qual s’estableixen mesures de lluita contra la morositat de les operacions comercial, en data 31 de desembre de 2016 hi ha 58,08€ pendents de pagar <u>que incompleixen els terminis de l’article 216.4 del Reial Decret Legislatiu 3/2011, de 14 de novembre, pel que s’aprova el</u> text refós de la Llei de Contractes del Sector Públic. Aquests imports es deuen a dues factures, una de fer còpies de claus i una altra de control de fitosanitaris. 
@@ -180,7 +178,6 @@ Es sotmet a la consideració del ple i s’aprova per unanimitat per CINC vots a
 
 <!-- pàgina 5 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 D’acord amb l’article 82.3 del reglament d’Organització, Funcionament i Règim Jurídic de les Entitats Locals, la senyora alcaldessa per raons d’urgència, demana incloure la votació d’aquests punts en l’ordre del dia. El ple ratifica la urgència i accepta la inclusió d’aquests punts. 
@@ -263,7 +260,6 @@ Es sotmet a la consideració del ple i s’aprova per unanimitat per CINC vots a
 
 <!-- pàgina 7 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 ## **7. PRECS I PREGUNTES** 

@@ -89,8 +89,6 @@ En la prova teòrica-pràctica a la que es refereix la base 7ena. Desenvolupamen
 - Ha aportat la documentació de nivell de català C1. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ADOLF BARCELÓ PENAS - DNI ** el dia 27/10/2023 a les 13:40:46
 ```
 
 <!-- pàgina 3 -->
@@ -140,8 +138,6 @@ ADOLF BARCELÓ PENAS - DNI ** el dia 27/10/2023 a les 13:40:46
 Els membres del tribunal es poden abstenir i els aspirants poden recusar-los si concorre algun dels motius de l’article 23 i 24 de la Llei 40/2015, d’1 d’octubre de règim jurídic del sector públic. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ADOLF BARCELÓ PENAS - DNI ** el dia 27/10/2023 a les 13:40:46
 ```
 
 <!-- pàgina 4 -->
@@ -165,7 +161,5 @@ Forès, a la data de la signatura
 El secretari Adolf Barceló Penas 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ADOLF BARCELÓ PENAS - DNI ** el dia 27/10/2023 a les 13:40:46
 ```
 

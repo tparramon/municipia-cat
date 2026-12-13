@@ -89,7 +89,6 @@ Els senyals verticals autoritzats s'han d'instal·lar seguint les següents pres
 
 3. La vora inferior del senyal ha d'estar a una alçada de 2,20 metres sobre el nivell de la vorera. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 3 -->
 
@@ -121,7 +120,6 @@ Per raons de seguretat, d'ordre públic, d'emergència o per garantir la fluïde
 
 Article 9. Definició i llicències 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 4 -->
 
@@ -165,7 +163,6 @@ Article 11. Normes de comportament
 
 3. Els vianants que utilitzin un pas de vianants, amb semàfor o sense, regulat per un agent de circulació han de complir les seves indicacions. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 5 -->
 
@@ -211,7 +208,6 @@ b) Mitjançant una línia longitudinal contínua groga a la calçada al costat d
 
 5. A les cruïlles i interseccions, excepte en els xamfrans autoritzats, en els supòsits que no es dificulti la visibilitat ni obligui a fer maniobres brusques i reglamentàries. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 6 -->
 
@@ -257,7 +253,6 @@ Es prohibeix l'estacionament:
 
 1. En els llocs on ho prohibeixi la senyalització: 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 7 -->
 
@@ -313,7 +308,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 
 24. A les zones que, eventualment, hagin de ser ocupades per a activitats autoritzades, o que hagin de ser objecte de reparació, senyalització o neteja. En aquests supòsits es comunicarà la prohibició a través dels mitjans de difusió oportuns, i a més es col·locaran senyals provisionals o altres sistemes de senyalització. Aquesta 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 8 -->
 
@@ -355,7 +349,6 @@ E ls estacionaments amb horari limitat es regeixen per les prescripcions següen
 
 Article 19. Infraccions en estacionaments amb horari limitat 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 9 -->
 
@@ -393,7 +386,6 @@ Article 22. Estacionament de motocicletes, ciclomotors, vehicles de tres rodes i
 
 4. Es prohibeix lligar o encadenar amb qualsevol mitjà una bicicleta, motocicleta o ciclomotor a un element estructural, mobiliari urbà (excepte que no estigui 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 10 -->
 
@@ -425,7 +417,6 @@ L'Ajuntament pot retirar de les vies i traslladar-lo a un dipòsit de vehicles, 
 
 9. Quan estigui lligat o encadenat a un element estructural, mobiliari urbà (excepte que no estigui destinat a l’estacionament de bicicletes), arbrat o qualsevol element d’una façana i excepte quan en tractar-se de bicicletes no hi hagin aparcaments per a elles a la via pública a una distància inferior a 250 metres (entre aparcaments) i sempre i quan no menyscabin en la funció o malmetin els elements als quals es lliguen o interfereixin en l’ús de la via pública. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 11 -->
 
@@ -471,7 +462,6 @@ Es considera que un vehicle està en les circumstàncies determinades en l'apart
 
 18. Quan estigui estacionat en una zona de vianants fora de les hores permeses, llevat de casos expressament autoritzats. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 12 -->
 
@@ -509,7 +499,6 @@ En el tercer supòsit, el vehicle romandrà en dipòsit del Consell Comarcal de 
 
 Als titulars dels vehicles abandonats descrits en els tres supòsits de l'article anterior, se'ls requerirà que en el termini màxim de 20 dies retirin el vehicles del dipòsit, amb l'advertiment que en cas contrari es tractaran com a residus sòlids urbans. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 13 -->
 
@@ -534,7 +523,6 @@ Article 30. Immobilització de vehicles
 
 a) El vehicle no tingui autorització administrativa per circular, bé per no haver-la obtingut, perquè hagi estat objecte d'anul·lació o declarada la seva pèrdua de vigència, o s'incompleixin les condicions de l'autorització que habilita la seva circulació. b) El vehicle presenti deficiències que constitueixin un risc especialment greu per a la seguretat viària. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 14 -->
 
@@ -572,7 +560,6 @@ q) Quant estigui estacionat en zona blava mes de 48 hores sense tiquet.
 
 2. La immobilització dels vehicles es practicarà en el carrer, si hi és permès l'estacionament i no representa cap risc per a la seguretat del propi vehicle, o la de les persones o béns. La immobilització del vehicle es produirà en el lloc assenyalat pels agents de l'autoritat. A aquests efectes, l'Agent podrà indicar al conductor del vehicle que continuï circulant fins al lloc designat. Quan no sigui possible la immobilització en el carrer, o quan es consideri que no es garanteix l'efectiva immobilització del vehicle a la via pública, es practicarà en el dipòsit 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 15 -->
 
@@ -648,7 +635,6 @@ Article 37. Espais destinats a la càrrega i descàrrega
 
 1. La càrrega i descàrrega de mercaderies s'ha de fer a l'interior dels locals comercials i industrials, sempre que reuneixin les condicions adequades. L'obertura de nous locals d'aquesta classe la superfície, finalitat i situació dels quals permeti presumir racionalment que s'hi hauran de fer habitualment o amb especial intensitat operacions de càrrega i descàrrega, se subordinarà al fet que els titulars reservin l'espai interior suficient per desenvolupar-hi aquestes operacions. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 17 -->
 
@@ -678,7 +664,6 @@ Les operacions de càrrega i descàrrega s'han de realitzar amb les degudes prec
 
 Llevat que es disposi de llicència municipal, no es permeten les operacions de càrrega i descàrrega de mercaderies els dies festius. Els dies laborables les operacions de càrrega i descàrrega s’hauran de desenvolupar entre les 7.00 hores del matí i les 11.00 hores del migdia. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 18 -->
 
@@ -708,7 +693,6 @@ Article 44. Velocitat dels vehicles
 
 Article 45. Element de moderació de la velocitat 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 19 -->
 
@@ -751,7 +735,6 @@ En tots els altres supòsits hi seran aplicables les normes generals sobre prior
 
 9. La velocitat màxima que poden circular els cicles i les bicicletes és de 30 km/h excepte les limitacions establertes en el punt 7. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 20 -->
 
@@ -782,7 +765,6 @@ Article 51. Limitacions
 
 1. A les zones reservades al trànsit de vianants i de vehicles, no es permeten els jocs, les diversions o les activitats que puguin representar un perill per als transeünts o, fins i tot, per als mateixos que els practiquin. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 21 -->
 
@@ -814,7 +796,6 @@ Els vehicles pesants amb una MMA superior a 12 tones que tinguin la circulació 
 
 3. Es prohibeix la circulació de transport d’embarcacions de més de 7m. d’eslora llevat d’autorització municipal i es limitarà l’horari per transport d’embarcacions inferior, de les 8h a les 11h i de les 15h a les 17h. Els vehicles i remolcs utilitzats per aquest transport hauran de ser adients per cada cas a mes d’ajustar-se a la legalitat vigent. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 22 -->
 
@@ -847,7 +828,6 @@ Constitueix infracció d'aquesta Ordenança, la comissió d'actes o omissions ti
 
 Article 56. Sancions 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 23 -->
 
@@ -883,7 +863,6 @@ a) Les infraccions que preveu l'article 65.5.c) i d) seran sancionades amb multa
 
 b) La multa per la infracció prevista en l'article 65.5.j) serà el doble de la prevista per la infracció originària que la va motivar, si és infracció lleu, i el triple, si és infracció greu o molt greu. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 24 -->
 
@@ -911,7 +890,6 @@ Article 58. Normativa aplicable
 
 No podrà imposar-se cap sanció de les previstes en aquesta Ordenança si no és en virtut del procediment instruït, de conformitat al que es disposa en el títol VI del Reial decret legislatiu 339/1990, de 2 de març, pel qual s'aprova el text articulat de la Llei 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 25 -->
 
@@ -944,7 +922,6 @@ Aquesta Ordenança entrarà en vigor l’endemà de la seva publicació en el Bu
 |9.3.a|Col·locar un obstacle a la via pública que dificulti la circulació de<br>vianants o la de vehicles i/o la seva parada o estacionament|L|100,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 26 -->
 
@@ -981,7 +958,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |15.5|Estacionar un vehicle en doble fila, encara que no destorbi la<br>circulació|G|200,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 27 -->
 
@@ -1014,7 +990,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |19.1|Estacionar un vehicle en una zona d’estacionament amb horari limitat<br>i no tenir o no posar en un lloc visible el comprovant horari|L|100,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 28 -->
 
@@ -1048,7 +1023,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |47.8|<br>Circular més de dues bicicletes o cicles en paral·lel.|G|200,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 29 -->
 
@@ -1080,7 +1054,6 @@ APARTAT B: INFRACCIONS DE LA LLEI SOBRE TRÀNSIT, CIRCULACIÓ DE VEHICLES DE MOT
 |65.5.m|Participar o col·laborar en la instal·lació o posada en marxa<br>d’elements que alterin el normal funcionament de l’ús del tacògraf o<br>del limitador de velocitat|MG|500,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 30 -->
 
@@ -1118,7 +1091,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |6.1.b.|Tirar a la via o a la seva vora qualsevol objecte que pugui posar en<br>perill la seguretat viària.|G|200,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 31 -->
 
@@ -1149,7 +1121,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |11.1|<br>No efectuar una parada tan a la vora com sigui possible del costat|L|100,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 32 -->
 
@@ -1180,7 +1151,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |14.1.c|Circular, un vehicle, amb una càrrega que faci soroll o altres<br>molèsties que es puguin evitar|||
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 33 -->
 
@@ -1209,7 +1179,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |18.1|Conduir un vehicle sense mantenir la posició adequada o sense<br>fer-la mantenir als passatgers, per tal que no interfereixin la<br>conducció.|L|100,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 34 -->
 
@@ -1253,7 +1222,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |21|No sotmetre’s, el conductor d’un vehicle, a la prova reglamentària<br>de detecció d’alcohol mitjançant aire espirat|MG||
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 35 -->
 
@@ -1283,7 +1251,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |37.1|<br>Circular en sentit contrari a l’ordenat per l’autoritat competent per|MG|500,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 36 -->
 
@@ -1315,7 +1282,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |46.1.a|Circular, un vehicle, sense moderar prou la velocitat quan hi hagi<br>vianants a la part de la via que s’està utilitzant o quan es pot<br>preveure racionalment que hi irrompran.|G|200,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 37 -->
 
@@ -1347,7 +1313,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |55.1|.<br>Portar a terme una marxa ciclista o un altre event sense|MG|500,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 38 -->
 
@@ -1381,7 +1346,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |63.1|No respectar la preferència de pas del vehicle que circula en sentit<br>ascendent en un tram estret de gran pendent que fa impossible o|G|200,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 39 -->
 
@@ -1416,7 +1380,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |70.1|No senyalitzar de forma reglamentària la circulació d’un vehicle no<br>prioritari en servei d’urgència.|L|100,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 40 -->
 
@@ -1448,7 +1411,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |75.1.b|Fer un canvi de direcció sense col·locar el vehicle en el lloc<br>adequat|G|200,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 41 -->
 
@@ -1482,7 +1444,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |83.2|Avançar a un vehicle canviant de carril quan la densitat de|G|200,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 42 -->
 
@@ -1512,7 +1473,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |85.5|Avançar, el conductor d'un vehicle de dues rodes, fora de poblat,<br>sense deixar un espai superior a 1,5 metres.<br>OBLIGACIONS DEL CONDUCTOR AVANÇAT|G|200,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 43 -->
 
@@ -1542,7 +1502,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |94.1.h|<br>Parar un vehicle en un carril o part de la via, reservats<br>exclusivament per a la circulació o el servei de transport públic<br>urbà|G|200,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 44 -->
 
@@ -1574,7 +1533,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |103|No portar, un vehicle de motor, il·luminada la placa posterior de<br>matrícula entre el vespre i l'alba, o quan hi ha condicions<br>meteorològiques o ambientals que fan disminuir sensiblement la<br>visibilitat|G|200,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 45 -->
 
@@ -1611,7 +1569,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |114.2|<br>Entrar i sortir del vehicle sense fer-ho per costat més pròxim al|L|100,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 46 -->
 
@@ -1639,7 +1596,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |118.1|No utilitzar adequadament el casc de protecció, el passatger d'una<br>motocicleta o d'un ciclomotor de dues rodes autoritzat per a dues<br>persones, tricicle o quadricicle. (es denunciarà al conductor)|G|200,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 47 -->
 
@@ -1674,7 +1630,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |139.4|Incomplir les instruccions donades per a la realització d’obres que<br>afectin a la via pública respecte la senyalització, regulació, gestió i|MG|500,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 48 -->
 
@@ -1713,7 +1668,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |152|Cicles o bicicletes. R114|||
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 49 -->
 
@@ -1755,7 +1709,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |155|No respectar, el conductor d'un vehicle, un senyal d'úniques<br>direccions permeses, recte i gir a la dreta. R403.a|G|200,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 50 -->
 
@@ -1797,7 +1750,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |54.a|Incomplir les parades fixades a l’autorització especial de|G|200,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 51 -->
 
@@ -1811,5 +1763,4 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 |54.a|Incomplir altres condicions fixades a l’autorització especial de<br>transport especial de transport escolar|G|200,00|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 

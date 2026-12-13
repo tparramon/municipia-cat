@@ -87,7 +87,6 @@ HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 11/10/2022 a les 10:34:28 i EMILIA B
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 11/10/2022 a les 10:34:28 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 11/10/2022 a les 10:36:43
 ```
 
@@ -138,7 +137,6 @@ i considerant que el crèdit de les següents aplicacions pressupostàries s’e
 2. L’article 40.1 del RD 500/1990, de 20 d’abril enuncia que la transferència de crèdit és la modificació del pressupost de despeses mitjançant el qual, sense alterar la quantitat del mateix, s’imputa total o parcialment el crèdit d’una aplicació pressupostària a altres aplicacions pressupostàries amb diferent vinculació jurídica. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 11/10/2022 a les 10:34:28 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 11/10/2022 a les 10:36:43
 ```
 
@@ -184,7 +182,6 @@ La modificació afectarà les següents aplicacions pressupostàries:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 11/10/2022 a les 10:34:28 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 11/10/2022 a les 10:36:43
 ```
 
@@ -219,7 +216,6 @@ D’acord amb l’art. 4.2 del Reial Decret 128/2018, de 16 de març, pel qual e
 L’article 58 del DL 2/2003, de 28 d’abril pel qual s’aprova el Text refós de la Llei municipal i de règim local de Catalunya estableix que correspon a la comissió especial de comptes l'examen, l'estudi i l'informe dels comptes anuals de la corporació. Afegeix que per a l'exercici adequat de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 11/10/2022 a les 10:34:28 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 11/10/2022 a les 10:36:43
 ```
 
@@ -260,7 +256,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 **5.** DONAR COMPTE DE LES LÍNIES FONAMENTALS DEL PRESSUPOST DEL 2023 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 11/10/2022 a les 10:34:28 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 11/10/2022 a les 10:36:43
 ```
 
@@ -309,7 +304,6 @@ Saldos pressupostaris i explicació de la seva adequació a l'objectiu d'estabil
 amb la capacitat i necessitat de finançament calculada d'acord amb normes del sistema europeu de comptes. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 11/10/2022 a les 10:34:28 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 11/10/2022 a les 10:36:43
 ```
 
@@ -352,7 +346,6 @@ ANNEX 1
 **INGRESSOS 2023** Capítol 1 74.527 Capítol 2 2.500 Capítol 3 94.873 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 11/10/2022 a les 10:34:28 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 11/10/2022 a les 10:36:43
 ```
 
@@ -391,7 +384,6 @@ MOCIÓ DE DEFENSA DE LA CREMA DE RESTES VEGETALS ALS CAMPS DE CONREU. EXPOSICIÓ
 En els darrers mesos, el sector agrari català ha expressat el seu malestar per la limitació i prohibició de la crema de restes vegetals, derivada del compliment de la "Ley 7/2022, de 8 d'abril, de residuos y suelos contaminados para una economia circular" aprovada pel Congrés dels Diputats i al Senat el passat mes de desembre. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 11/10/2022 a les 10:34:28 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 11/10/2022 a les 10:36:43
 ```
 
@@ -420,7 +412,6 @@ Helena Masegosa Marin
 Emilia Busquets Canal 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 11/10/2022 a les 10:34:28 i EMILIA BUSQUETS CANAL - DNI ** (SIG) el dia 11/10/2022 a les 10:36:43
 ```
 

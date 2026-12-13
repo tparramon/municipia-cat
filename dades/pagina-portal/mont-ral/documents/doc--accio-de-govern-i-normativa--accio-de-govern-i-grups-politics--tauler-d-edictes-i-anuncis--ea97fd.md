@@ -73,7 +73,6 @@ Tarragona, març de 2018
 |7.15. PLÀNOL DETALL CANALITZACIONS .............................................................. 83|
 
 
-3 de 83
 
 <!-- pàgina 4 -->
 
@@ -114,7 +113,6 @@ En aquest Projecte s’han tingut en compte tots els Reglaments vigents i normat
 - ∗ **NORMES TÈCNIQUES PARTICULARS.** De la companyia elèctrica subministradora. 
 
 
-4 de 83
 
 <!-- pàgina 5 -->
 
@@ -154,7 +152,6 @@ La línia aèria està projectada, segons l’indicat en el “ _Reglamento sobr
 La longitud d'aquest tram aeri serà de 2,764 km de línia d’un circuit de RHVS 3x1x50 Al H16+50Ac , instal·lat sobre suports metàl·lics. 
 
 
-5 de 83
 
 <!-- pàgina 6 -->
 
@@ -187,7 +184,6 @@ A l’apartat de càlculs es mostren les corbes de les tensions de pas admissibl
 En el capítol de Plànols es detalla el traçat, el perfil i la distribució dels suports amb les seves característiques. 
 
 
-6 de 83
 
 <!-- pàgina 7 -->
 
@@ -212,7 +208,6 @@ A l’execució dels treballs es compliran quantes condicions tècniques imposin
 La línia, en aquests trams subterranis, està formada per tres conductors unipolars, tipus RH5Z1 Al, nou conductor de Mitja Tensió aprovat pel “Ministerio de Industria, Energia y Turismo”, que garanteix la equivalència tècnica y de seguretat entre la Norma UNE 211620 y la UNE HD 620-5-E-1, inclosa al llistat de normes de obligat compliment de la ITC-LAT 02), les característiques dels quals s’ajustaran a les definides en la Norma CEI 60502-2, pels cables indicats. La tensió assignada del cable serà de 18/30kV, el conductor serà d’alumini de 240 mm2, la pantalla serà d’alumini monoplaca de 0,3 mm de gruix, el recobriment extern estarà format per una capa de material aïllant resistent a l’erosió i als contaminants que puguin trobar-se en el subsòl. 
 
 
-7 de 83
 
 <!-- pàgina 8 -->
 
@@ -250,7 +245,6 @@ Son les indicades a la taula inferior. S’han extret de la norma UNE 20.435, pe
 |||-<br>Resistivitat<br>tèrmica<br>del<br>terreny: 1 K·m/W.|
 
 
-8 de 83
 
 <!-- pàgina 9 -->
 
@@ -291,7 +285,6 @@ S’aplicaran els coeficients indicats a la següent taula:
 |**a 20 cm.**|0,88|0,79|0,74|0,70|0,68|0,64|0,62|0,60|
 
 
-9 de 83
 
 <!-- pàgina 10 -->
 
@@ -330,7 +323,6 @@ Les intensitats de curtcircuit admissibles a la pantalla amb kA son:
 |16|8,3|5,9|5,1|4,1|3,9|3,1|2,7|2,4|2,3|2,2|
 
 
-10 de 83
 
 <!-- pàgina 11 -->
 
@@ -371,7 +363,6 @@ En marcar el traçat de les rases, es tindrà en compte el radi mínim que calgu
 Els cables es disposaran soterrats directament en el terreny. Sota les voreres, en les zones d’entrada i sortida de vehicles a les finques, a les quals no es prevegi el pas de vehicles de gran tonatge, es disposaran a dins de tubs en sec (sense formigonar). En els accessos a finques de vehicles de gran tonatge i en els encreuaments de la calçada, es disposaran a dins de tubs formigonats. 
 
 
-11 de 83
 
 <!-- pàgina 12 -->
 
@@ -406,7 +397,6 @@ Els cables es col·locaran en tubs formigonats, perpendiculars a la via sempre q
 La distància mínima entre cables d’energia elèctrica de MT d’una mateixa empresa serà de 0,30 m. La distància mínima entre cables de MT d’empreses diferents o entre un de MT i un de BT serà de 0,30 m. La distància del punt d’encreuament a les unions, quan existeixin, serà superior a 1 m. Quan no es pugui respectar alguna d’aquestes distàncies, el cable que s’estengui en darrer lloc es disposarà separat mitjançant tubs, conductes o divisòries constituïdes per materials incombustibles d’adequada resistència mecànica. 
 
 
-12 de 83
 
 <!-- pàgina 13 -->
 
@@ -437,7 +427,6 @@ Caldrà mantenir una distància mínima de 0,30 m entre els cables d’energia e
 En el cas de conduccions d’aigua es procurarà que aquestes quedin per sota del cable elèctric. 
 
 
-13 de 83
 
 <!-- pàgina 14 -->
 
@@ -478,7 +467,6 @@ Les instal·lacions que quedaran fora de servei, tal i com es mostra al plànol 
 - No hi ha instal·lacions a deixar fora de servei. 
 
 
-14 de 83
 
 <!-- pàgina 15 -->
 
@@ -523,7 +511,6 @@ Les instal·lacions que quedaran fora de servei, tal i com es mostra al plànol 
 |13. Nivell d’aïllament|70/170 kV|
 
 
-15 de 83
 
 <!-- pàgina 16 -->
 
@@ -560,7 +547,6 @@ Es disposa de les autoritzacions dels Propietaris afectats pel pas, la construcc
 |CAPAFONTS|L|T5 i Vol línia|3|24|CORTS POCORULL,<br>JAIME|
 
 
-16 de 83
 
 <!-- pàgina 17 -->
 
@@ -594,7 +580,6 @@ Acompanyen a aquesta Memòria, el Pressupost, els corresponents Plànols, l’Es
 Tarragona, març de 2018 El Tècnic Responsable 
 
 
-17 de 83
 
 <!-- pàgina 18 -->
 
@@ -638,7 +623,6 @@ Tarragona, març de 2018 El Tècnic Responsable
 |ESTESA EN TUBULAR 1C 240 MM2 AL 18-30 KV|215,00|26,92|5.787,80|
 
 
-18 de 83
 
 <!-- pàgina 19 -->
 
@@ -663,7 +647,6 @@ Tarragona, març de 2018 El Tècnic Responsable
 ### Tarragona, març de 2018 El Tècnic Responsable 
 
 
-19 de 83
 
 <!-- pàgina 20 -->
 
@@ -682,7 +665,6 @@ Tarragona, març de 2018
 ### **SUBDIRECCIÓ GENERAL D’INDÚSTRIA, COMERÇ I TURISME A TARRAGONA** 
 
 
-20 de 83
 
 <!-- pàgina 21 -->
 
@@ -693,7 +675,6 @@ Tarragona, març de 2018
 ### **<u>SUPORT T1</u>** 
 
 
-21 de 83
 
 <!-- pàgina 22 -->
 
@@ -740,7 +721,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-22 de 83
 
 <!-- pàgina 23 -->
 
@@ -787,7 +767,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-23 de 83
 
 <!-- pàgina 24 -->
 
@@ -833,7 +812,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-24 de 83
 
 <!-- pàgina 25 -->
 
@@ -880,7 +858,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-25 de 83
 
 <!-- pàgina 26 -->
 
@@ -972,7 +949,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-27 de 83
 
 <!-- pàgina 28 -->
 
@@ -1092,7 +1068,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-30 de 83
 
 <!-- pàgina 31 -->
 
@@ -1138,7 +1113,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-31 de 83
 
 <!-- pàgina 32 -->
 
@@ -1185,7 +1159,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-32 de 83
 
 <!-- pàgina 33 -->
 
@@ -1276,7 +1249,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-34 de 83
 
 <!-- pàgina 35 -->
 
@@ -1322,7 +1294,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-35 de 83
 
 <!-- pàgina 36 -->
 
@@ -1368,7 +1339,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-36 de 83
 
 <!-- pàgina 37 -->
 
@@ -1415,7 +1385,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-37 de 83
 
 <!-- pàgina 38 -->
 
@@ -1507,7 +1476,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-39 de 83
 
 <!-- pàgina 40 -->
 
@@ -1590,7 +1558,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-41 de 83
 
 <!-- pàgina 42 -->
 
@@ -1637,7 +1604,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-42 de 83
 
 <!-- pàgina 43 -->
 
@@ -1683,7 +1649,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-43 de 83
 
 <!-- pàgina 44 -->
 
@@ -1730,7 +1695,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-44 de 83
 
 <!-- pàgina 45 -->
 
@@ -1822,7 +1786,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-46 de 83
 
 <!-- pàgina 47 -->
 
@@ -1869,7 +1832,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-47 de 83
 
 <!-- pàgina 48 -->
 
@@ -1916,7 +1878,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-48 de 83
 
 <!-- pàgina 49 -->
 
@@ -1962,7 +1923,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-49 de 83
 
 <!-- pàgina 50 -->
 
@@ -2054,7 +2014,6 @@ Emplaçament: (Pol. 3 Parc. 2,3,6,8,17,18,22,24,30,31,32,205,211)
 , o. Capafonts i (Pol.11 Par.9,7,22,195,200 i 201)Mont-Ral
 Situació: Capafonts i Mont-Ral
 
-51 de 83
 
 <!-- pàgina 52 -->
 
@@ -2072,7 +2031,6 @@ Vp=f(Rt);
 V’p=f(Rt) 
 
 
-52 de 83
 
 <!-- pàgina 53 -->
 
@@ -2125,7 +2083,6 @@ Pel càlcul de la corrent de curtcircuit en la instal·lació, s’utilitza l’
 ||_Vp_<br>3<br>⋅|25<br>3<br>⋅|
 
 
-53 de 83
 
 <!-- pàgina 54 -->
 
@@ -2164,7 +2121,6 @@ Valors per sota del 7%, valors permesos segons les Normes Tècniques Particulars
 ### Tarragona, març de 2018 El Tècnic Responsable 
 
 
-54 de 83
 
 <!-- pàgina 55 -->
 
@@ -2201,7 +2157,6 @@ c) Article 1588 i següents del Codi Civil, en els casos que sigui procedent la 
 d) Decret de 12 de març de 1954 pel qual s'aprova el Reglament de Verificacions elèctriques i Regularitat en el subministrament d'energia. 
 
 
-55 de 83
 
 <!-- pàgina 56 -->
 
@@ -2234,7 +2189,6 @@ El Director d'Obra podrà exigir del Contractista en qualsevol moment, abans o d
 El Contractista haurà de prendre totes les precaucions màximes en totes les operacions i usos d'equips per protegir les persones, animals i coses dels perills procedents del treball, sent del seu compte les responsabilitats que per tals accidents s'ocasionin. 
 
 
-56 de 83
 
 <!-- pàgina 57 -->
 
@@ -2277,7 +2231,6 @@ El Director d'Obra d'acord amb el Contractista donarà en el moment oportú la s
 La vigilància i conservació del material subministrat serà per compte del Contractista. 
 
 
-57 de 83
 
 <!-- pàgina 58 -->
 
@@ -2310,7 +2263,6 @@ Es prendran les mesures oportunes de tal manera que durant l'execució de les ob
 No s'abonaran en concepte de mitjans auxiliars més quantitats que les que figurin explícitament consignades en pressupost, entenent-se que en tots els altres casos el cost d'aquests mitjans està inclòs en els corresponents preus del pressupost. 
 
 
-58 de 83
 
 <!-- pàgina 59 -->
 
@@ -2349,7 +2301,6 @@ No obstant l'anteriorment indicat, els terminis podran ser objecte de modificaci
 Si per qualsevol causa, aliena per complet al Contractista, no fos possible començar els treballs en la data prevista o haguessin de ser suspesos una vegada començats, es concedirà pel Director d'Obra, la pròrroga estrictament necessària. 
 
 
-59 de 83
 
 <!-- pàgina 60 -->
 
@@ -2380,7 +2331,6 @@ El pagament d'obres realitzades es farà sobre Certificacions parcials que es pr
 Seran de compte del Contractista les operacions necessàries per mesurar unitats ocultes o enterrades, si no s'ha advertit al Director d'Obra oportunament per al seu mesurament, les despeses de replanteig, inspecció i liquidació de les mateixes, d'acord amb les disposicions vigents, i els despeses que s'originin per inspecció i vigilància facultativa, quan la Direcció Tècnica consideri necessari establir-la. 
 
 
-60 de 83
 
 <!-- pàgina 61 -->
 
@@ -2399,7 +2349,6 @@ La restitució de les bobines buides es farà en el termini d'un mes, un cop que
 La concurrència a qualsevol Subhasta, Concurs o Concurs-Subhasta el Projecte inclogui el present Plec de Condicions Generals, pressuposa la plena acceptació de totes i cadascuna de les seves clàusules 
 
 
-61 de 83
 
 <!-- pàgina 62 -->
 
@@ -2442,7 +2391,6 @@ Les dimensions de les excavacions s'ajustaran el més possible a les donades en 
 Si per qualsevol causa s'originés un augment en el volum de l'excavació, aquesta serà per compte del Contractista, certificant només el volum teòric. Quan sigui necessari variar les dimensions de l'excavació, es farà d'acord amb la Direcció Tècnica. 
 
 
-62 de 83
 
 <!-- pàgina 63 -->
 
@@ -2465,7 +2413,6 @@ Els suports de formigó es transportaran en góndoles per carretera fins al Maga
 El Contractista prendrà nota dels materials rebuts donant compte al Director d'Obra de les anomalies que es produeixin. 
 
 
-63 de 83
 
 <!-- pàgina 64 -->
 
@@ -2502,7 +2449,6 @@ Els assajos de les sorres es faran sobre morter de la següent dosificació (en 
 Aquesta proveta de morter conservada en aigua durant set dies haurà de resistir a la tracció en la romana de Michaelis un esforç comprès entre els 12 i 14 kg / cm². Tota sorra que sense contenir matèries orgàniques no resisteixi l'esforç de tracció anteriorment indicat, serà rebutjada. 
 
 
-64 de 83
 
 <!-- pàgina 65 -->
 
@@ -2543,7 +2489,6 @@ La dosi d'aigua no és una dada fixa, i varia segons les circumstàncies climato
 El formigó obtingut serà de consistència plàstica, podent comprovar la seva docilitat per mitjà del con d'Abrams. Aquest con consisteix en un motlle tronc-cònic de 30 cm. d'alçada i bases de 10 i 20 cm. de diàmetre. Per a la prova es col·loca el motlle recolzat per la seva base major, sobre un tauler, omplint-per la seva base menor, i un cop ple de formigó i enrasat s'aixeca deixant caure amb compte la massa. 
 
 
-65 de 83
 
 <!-- pàgina 66 -->
 
@@ -2578,7 +2523,6 @@ e) L'endemà de formigonada la fundació, i en cas que tingui encofrat lateral, 
 f) En els recorreguts, es tindrà cura la verticalitat dels encofrats i que aquests no es moguin durant el seu farciment. Aquests recrescuts es realitzaran de manera que les superfícies vistes quedin ben acabades. 
 
 
-66 de 83
 
 <!-- pàgina 67 -->
 
@@ -2609,7 +2553,6 @@ Un cop acabat el muntatge del suport, es retiraran els vents sustentadors, no ab
 Després del seu hissat i abans de l'estesa dels conductors, s'estrenyeran els cargols donant a les femelles la pressió correcta. El cargol ha de sobresortir de la rosca almenys tres passos de rosca. Una vegada que s'hagi comprovat el perfecte muntatge dels suports, es procedirà al granetejat dels cargols, per tal d'impedir que s'afluixin. 
 
 
-67 de 83
 
 <!-- pàgina 68 -->
 
@@ -2652,7 +2595,6 @@ Durant l'estesa es prendran totes les precaucions possibles, com ara travada, pe
 Es disposaran, almenys, d'un nombre de politges igual a tres vegades el nombre de vans del cantó més gran. Les goles de les politges d'estesa han de ser d'aliatge d'alumini, fusta o tefló i el seu diàmetre com a mínim 20 vegades el del conductor. 
 
 
-68 de 83
 
 <!-- pàgina 69 -->
 
@@ -2687,7 +2629,6 @@ El Contractista serà el responsable de les avaries que es produeixin per la no 
 Prèviament al tensat dels conductors, han de ser ventejats els suports primer i últim del cantó, de manera que es contrarestin els esforços deguts al tensat. 
 
 
-69 de 83
 
 <!-- pàgina 70 -->
 
@@ -2724,7 +2665,6 @@ Les terres sobrants, així com les restes del formigonat, hauran de ser esteses 
 Tots els danys seran per compte del Contractista, llevat d'aquells acceptats pel Director d'Obra. 
 
 
-70 de 83
 
 <!-- pàgina 71 -->
 
@@ -2767,7 +2707,6 @@ El Contractista facilitarà a la Direcció Tècnica, per la seva comprovació, e
 Els materials emprats en la instal·lació seran lliurats pel contractista sempre que no s'especifiqui el contrari en el Plec de Condicions particulars. 
 
 
-71 de 83
 
 <!-- pàgina 72 -->
 
@@ -2818,7 +2757,6 @@ Els conductors d'acer han de complir la norma UNE-EN 50182. Les especificacions 
 Els conductors de coure podran estar constituïts per fils rodons de coure o aliatge de coure, d'acord amb la norma UNE 207015. 
 
 
-72 de 83
 
 <!-- pàgina 73 -->
 
@@ -2859,7 +2797,6 @@ En suports d'alineació s'admet una tolerància del 0,2% sobre l'altura del supo
 De ± 4% entre dos conductors situats en plans horitzontals. 
 
 
-73 de 83
 
 <!-- pàgina 74 -->
 
@@ -2868,7 +2805,6 @@ Aquests errors es refereixen als apreciats abans de presentar-se la afluència. 
 Tarragona, març de 2018 El Tècnic Responsable 
 
 
-74 de 83
 
 <!-- pàgina 75 -->
 
@@ -2915,7 +2851,6 @@ Durant l’execució dels treballs en l’obra es poden destacar com activitats 
 - ° Desmuntatge d’instal·lacions (si és necessari) 
 
 
-75 de 83
 
 <!-- pàgina 76 -->
 
@@ -2970,7 +2905,6 @@ Durant l’execució dels treballs en l’obra es poden destacar com activitats 
 - ° Desmuntatge d’instal·lacions (si és necessari) 
 
 
-76 de 83
 
 <!-- pàgina 77 -->
 
@@ -3031,7 +2965,6 @@ Durant l’execució dels treballs en l’obra es poden destacar com activitats 
 |· Per projecció|X|X|
 
 
-77 de 83
 
 <!-- pàgina 78 -->
 
@@ -3083,7 +3016,6 @@ Durant l’execució dels treballs en l’obra es poden destacar com activitats 
 |· Per l’existència de canonades de gas o d’aigua|X|X|
 
 
-78 de 83
 
 <!-- pàgina 79 -->
 
@@ -3152,7 +3084,6 @@ Per evitar o reduir els riscos relacionats, s’adoptaran les següents mesures:
 - Els armaris d’alimentació elèctrica disposaran d’interruptors diferencials i preses de terra. 
 
 
-79 de 83
 
 <!-- pàgina 80 -->
 
@@ -3225,7 +3156,6 @@ El personal d’obra ha de disposar, amb caràcter general, del material de prot
 - Trepadors i elements de subjecció personal per evitar caigudes entre diferents nivells 
 
 
-80 de 83
 
 <!-- pàgina 81 -->
 
@@ -3283,7 +3213,6 @@ En el procés d’execució dels treballs hauran d’observar-se les normes i re
 
 - Ordres i Disposicions del Govern Central i de la Generalitat de Catalunya, que modifiquen o complementen les Instruccions Tècniques Complementàries MIE-RAT. 
 
-81 de 83
 
 <!-- pàgina 82 -->
 
@@ -3332,7 +3261,6 @@ En el procés d’execució dels treballs hauran d’observar-se les normes i re
 ### Tarragona, març de 2018 El Tècnic Responsable 
 
 
-82 de 83
 
 <!-- pàgina 83 -->
 
@@ -3371,5 +3299,4 @@ En el procés d’execució dels treballs hauran d’observar-se les normes i re
 Tarragona, març de 2018 El Tècnic Responsable 
 
 
-83 de 83
 

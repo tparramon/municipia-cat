@@ -54,7 +54,6 @@ JGL051219
 
 <!-- pàgina 2 -->
 
-JGL051219 
 
 <mark>Restar assabentats dels assumptes de tràmit següents:</mark> 
 
@@ -84,7 +83,6 @@ JGL051219
 
 <!-- pàgina 3 -->
 
-JGL051219 
 
 <mark>concepte subvenció entitat Fundació Privada el Maresme Pro persones amb disminució psíquica. (Exp. 2078/19)</mark> 
 
@@ -113,7 +111,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 4 -->
 
-JGL051219 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -141,7 +138,6 @@ Caldrà aportar per tal de garantir la reposició d’elements urbanístics malm
 
 <!-- pàgina 5 -->
 
-JGL051219 
 
 <mark>3.- Autoritzar la Sra. Alcaldessa Presidenta, Marta Martorell i Camps, per signar quants documents siguin necessaris per a l’efectiu compliment dels anteriors acords, i en especial per a la signatura del conveni indicat.</mark> 
 
@@ -168,7 +164,6 @@ JGL051219
 
 <!-- pàgina 6 -->
 
-JGL051219 
 
 # **<mark>Exp. 2277/19</mark>** 
 
@@ -196,7 +191,6 @@ JGL051219
 
 <!-- pàgina 7 -->
 
-JGL051219 
 
 **<mark>11.MARATÓ TV3: APROVACIÓ PREUS PÚBLICS I APORTACIÓ.</mark>** 
 

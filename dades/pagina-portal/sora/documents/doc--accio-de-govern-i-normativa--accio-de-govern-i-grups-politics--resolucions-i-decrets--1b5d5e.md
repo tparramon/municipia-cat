@@ -55,13 +55,11 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 Núm.: **2025/73** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/73_ASSABENTAT OBRES MILLORA CARRER MAJOR 30_16042025** 
 
 **SIGNAT** 16/04/2025 19:02 
 
@@ -114,7 +112,6 @@ _1. Si la sol·licitud d'iniciació no reuneix els requisits que assenyala l'art
 
 _2. Sempre que no es tracti de procediments selectius o de concurrència competitiva, aquest termini podrà ser ampliat prudencialment, fins a cinc dies, a_ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 2
 
@@ -124,7 +121,6 @@ IDENTIFICADORS Núm.: **2025/73**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/73_ASSABENTAT OBRES MILLORA CARRER MAJOR 30_16042025** 
 
 ESTAT 
 
@@ -165,7 +161,6 @@ _c) Els informes s’han d’emetre deu dies abans, com a màxim, de la data en 
 
 _d) Si abans d’expirar el termini esmentat s’aprecia l’existència de deficiències esmenables que afectin la sol·licitud o la documentació presentades, s’ha de requerir l’interessat perquè les esmeni en el termini de deu dies hàbils a comptar del següent al de la notificació del requeriment._ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 3
 
@@ -175,7 +170,6 @@ IDENTIFICADORS Núm.: **2025/73**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/73_ASSABENTAT OBRES MILLORA CARRER MAJOR 30_16042025** 
 
 ESTAT 
 
@@ -218,19 +212,16 @@ amb NIF sobre de , amb referència
 
 **SEGON.- CONCERTAR** que les millores es poden realitzar sota l’exclusiva responsabilitat de la persona titular i  l’Ajuntament podrà exercir la corresponent acció inspectora en qualsevol moment, amb independència de la funció inspectora regulada per la legislació sectorial vigent i resta condicionada al compliment de les actuacions recollides en la documentació presentada. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 4
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
 Núm.: **2025/73** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/73_ASSABENTAT OBRES MILLORA CARRER MAJOR 30_16042025** 
 
 ESTAT 
 
@@ -290,11 +281,9 @@ NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/73_ASSABENTAT OBRES MILLORA CARRER MAJOR 30_16042025** 
 
 ESTAT 
 
@@ -335,7 +324,6 @@ Sora, a la data i hora que resten enregistrades a la diligència de signatura el
 
 S’informa als interessats que l’Ajuntament tractarà i guardarà les dades aportades en la instància i en la documentació que l’acompanya per a la tramitació i gestió d'expedients administratius: **Responsable del Tractament-** Ajuntament de Sora **Finalitat Principal-** Tramitació, gestió d'expedients administratius i actuacions administratives derivades d'aquests. **Legitimació-** Compliment d'una missió realitzada en interès públic o en l'exercici de poders públics atorgats a aquest Ajuntament: Legislació invocada a fonaments de dret de la resolució. **Destinataris** -Les dades se cediran les Administracions competents en matèria urbanística i de gestió tributària. No hi ha previsió de transferències a tercers països. **Drets-** Teniu dret a accedir, rectificar i suprimir les dades, així com qualssevol altres drets que els corresponguin **Informació Addicional** -Podeu consultar la informació addicional detallada sobre protecció de dades en la web municipal. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 6
 

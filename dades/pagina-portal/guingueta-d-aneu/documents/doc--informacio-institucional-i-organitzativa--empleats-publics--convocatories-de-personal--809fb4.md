@@ -61,11 +61,9 @@ Administració Local
 
 <!-- pàgina 2 -->
 
-Número 96 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 18 de maig de 2023 
 
 
 - Permís de maternitat i les contingències que se’n derivin. 
@@ -140,17 +138,14 @@ d’altres) amb autonomia i d’acord amb la normativa general específica, aix�
 
 - amb la seva activitat, d’acord amb els procediments establerts i la normativa vigent en matèria de prevenció de riscos laborals. 
 
-Administració Local 
 
 55
 
 <!-- pàgina 3 -->
 
-Número 96 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 18 de maig de 2023 
 
 
 - I, en general, totes aquelles funcions de caràcter similar que li siguin atribuïdes en el seu àmbit de gestió 
@@ -173,17 +168,14 @@ Si no es pot contactar amb la persona aspirant per cap dels mitjans esmentats en
 
 En aquest sentit la persona interessada pot sol·licitar a l’Ajuntament la suspensió de la seva situació dins la llista en el moment en què se li faci l’oferta del lloc de treball per alguna de les causes següents degudament justificades: la incapacitat temporal; el part, adopció o acolliment, tant preadoptiu com permanent o simple, paternitat i naixement de fills/es prematurs/es o que per qualsevol altra causa hagin de romandre hospitalitzats/des a continuació del part, sempre que concorrin els requisits que donen dret a gaudir del permís corresponent; defunció de familiars fins a segon grau de consanguinitat o afinitat, amb una limitació temporal de fins a quatre dies; compliment d’un deure inexcusable de caràcter públic, pel temps que sigui 
 
-Administració Local 
 
 56
 
 <!-- pàgina 4 -->
 
-Número 96 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 18 de maig de 2023 
 
 
 indispensable per donar compliment al deure; matrimoni propi, si la celebració ha tingut lloc dins dels vint dies naturals anteriors a l’oferiment de la proposta de contractació o ha de tenir lloc dins dels vint dies naturals següents. 
@@ -226,17 +218,14 @@ a) Tenir la nacionalitat espanyola, d’acord amb les lleis vigents, o tenir la 
 
 Les previsions del paràgraf anterior seran d’aplicació, qualsevol que sigui la seva nacionalitat, al/a la cònjuge de les persones espanyoles i nacionals d’altres estats membres de la Unió Europea, sempre que no 
 
-Administració Local 
 
 57
 
 <!-- pàgina 5 -->
 
-Número 96 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 18 de maig de 2023 
 
 
 estiguin separades de dret i als/a les seus/seves descendents i als/a les del/de la seu/va cònjuge sempre que no estiguin separades de dret, siguin menors de vint-i-un anys o majors d’aquesta edat dependents. 
@@ -261,17 +250,14 @@ g) Estar en possessió del títol de batxillerat, formació professional 2n grau
 
 L’equivalència de les titulacions haurà de ser acreditada per la persona aspirant, mitjançant norma legal o certificació expedida pel Ministeri d’Educació i Formació Professional. h) En el cas de persones aspirants que no tinguin la nacionalitat espanyola i no siguin originàries de països en què el castellà sigui llengua oficial, han d’acreditar un coneixement de nivell C2 del castellà. En cas que les persones aspirants no puguin acreditar documentalment la possessió d’un coneixement adequat del castellà, el procés de selecció ha de contenir una prova o l’exercici de coneixements orals i escrits de llengua castellana que han de superar. 
 
-Administració Local 
 
 58
 
 <!-- pàgina 6 -->
 
-Número 96 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 18 de maig de 2023 
 
 
 La prova, si escau, s’ha de qualificar d’apte/a o no apte/a, sent necessari obtenir la valoració d’apte/a per passar a la fase de concurs de mèrits. 
@@ -312,17 +298,14 @@ b. Si s’escau, còpia o fotocòpia del certificat acreditatiu dels coneixement
 
 - c. Si s’escau, còpia o fotocòpia de la titulació requerida. 
 
-Administració Local 
 
 59
 
 <!-- pàgina 7 -->
 
-Número 96 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 18 de maig de 2023 
 
 
 - d. Model normalitzat de sol·licitud segons Annex 1, degudament omplert. 
@@ -349,17 +332,14 @@ El termini per presentar sol·licituds és de 10 dies hàbils a partir de l’en
 
 Les sol·licituds que es presentin des de la publicació de la convocatòria a la seu electrònica de l’Ens abans que es publiqui al BOP, es tindran per presentades el primer dia del termini assenyalat per a la presentació de sol·licituds. 
 
-Administració Local 
 
 60
 
 <!-- pàgina 8 -->
 
-Número 96 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 18 de maig de 2023 
 
 
 Base 6a. Admissió de les persones aspirants 
@@ -392,17 +372,14 @@ La Comissió de valoració que s’ha de constituir per valorar el procés selec
 
 La identitat dels membres del tribunal i els corresponents suplents es resoldrà juntament amb la resolució d’admesos i exclosos referida a la Base 6. 
 
-Administració Local 
 
 61
 
 <!-- pàgina 9 -->
 
-Número 96 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 18 de maig de 2023 
 
 
 La designació nominal dels membres de la Comissió de valoració, que ha d’incloure la dels respectius suplents, correspon a l’Alcaldia de la corporació i s’ha de fer en la resolució per la qual s’aprova la llista de persones admeses i excloses. 
@@ -429,17 +406,14 @@ El sistema de selecció serà per concurs de valoració de mèrits, amb la fase 
 
 Llevat que la Comissió de valoració ho determini, en cap cas, ni tampoc per a ús merament personal o domèstic, es permetrà que les persones aspirants durant la realització de les proves de coneixements de llengües ni durant la realització de les entrevistes personals utilitzin telèfons mòbils o qualsevol altre dispositiu que permeti la gravació, reproducció, transmissió o recepció de dades, imatges o so. L’incompliment d’aquesta norma comportarà l’exclusió de la persona aspirant del procés de selecció i la pèrdua dels drets d’examen. 
 
-Administració Local 
 
 62
 
 <!-- pàgina 10 -->
 
-Número 96 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 18 de maig de 2023 
 
 
 Fase de concurs: 
@@ -482,17 +456,14 @@ Es valorarà a raó de 0,20 punts per mes treballat complert i fins al límit m�
 
 No es computen els serveis prestats simultàniament amb d’altres igualment al·legats. 
 
-Administració Local 
 
 63
 
 <!-- pàgina 11 -->
 
-Número 96 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 18 de maig de 2023 
 
 
 En cas que constin informes negatius emesos per l’òrgan competent de l’Ajuntament de La Guingueta d’Àneu, en cas, que el candidat hagi treballat anteriorment com a personal laboral del Consistori, es restarà fins a màxim d’1 punt (0,5 punts per cada informe negatiu). 
@@ -549,17 +520,14 @@ En aquesta entrevista, l’òrgan de selecció valorarà qüestions relacionades
 
 - Sobre el municipi de La Guingueta d’Àneu i el seu entorn. 
 
-Administració Local 
 
 64
 
 <!-- pàgina 12 -->
 
-Número 96 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 18 de maig de 2023 
 
 
 Els criteris per puntuar cadascun dels factors seran tant el desenvolupament de l’entrevista com la valoració curricular aportada per les persones aspirants, tenint en compte la naturalesa del lloc de treball al qual s’aspira. 
@@ -590,17 +558,14 @@ En cas que cap de les persones aspirants superi el procés selectiu la Comissió
 
 La puntuació final de les persones aspirants que formaran part de la borsa s’ha de publicar a la Seu electrònica de l’Ens. 
 
-Administració Local 
 
 65
 
 <!-- pàgina 13 -->
 
-Número 96 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 18 de maig de 2023 
 
 
 Les persones aspirants proposades presentaran les còpies o fotocòpies acreditatives de compliment de les condicions de capacitat i dels requisits exigits a la convocatòria, així com dels mèrits al·legats, en el termini de 3 dies hàbils, comptats a partir del moment en que l’Ens realitzi la crida per treballar, excepte que ja les haguessin aportat prèviament. 
@@ -627,17 +592,14 @@ L’alcaldia de la corporació procedirà a la formalització per escrit dels co
 
 Les persones contractades hauran de superar un període de prova d’1 mes o el proporcional al temps de feina per la qual sigui contractat/da. Aquest període no s’aplicarà si la persona candidata seleccionada ja hagués realitzat les mateixes funcions amb anterioritat a l’Ens, sota qualsevol modalitat de contractació, amb una durada mínima d’un mes. 
 
-Administració Local 
 
 66
 
 <!-- pàgina 14 -->
 
-Número 96 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 18 de maig de 2023 
 
 
 En finalitzar el període de prova, l’Ens farà un informe d’avaluació de la persona aspirant sobre l’aplicació dels seus coneixements i les seves capacitats a les activitats realitzades, la qualitat i l’eficàcia en el desenvolupament de les diferents tasques i l’adaptació a l’entorn de treball. 
@@ -684,17 +646,14 @@ Si es vol impugnar la resolució d’aprovació d’aquestes bases, així com, l
 
 Contra els actes i resolucions de la Comissió de valoració, en tant que es tracta d’òrgans col·legiats dependents de l’alcaldia de la corporació els actes dels quals no exhaureixen la via administrativa, es pot 
 
-Administració Local 
 
 67
 
 <!-- pàgina 15 -->
 
-Número 96 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 18 de maig de 2023 
 
 
 interposar recurs d’alçada davant l’alcaldia en el termini i amb els efectes que estableixen els articles 121 i 122 de la Llei 39/2015, d’1 d’octubre 
@@ -733,17 +692,14 @@ DECLARACIÓ JURADA: Declaro que reuneixo totes i cadascuna de les condicions exi
 
 SOL·LICITO: La meva participació en el procés selectiu, d’acord amb el que preveu les bases del procés. Signatura Us informem que les vostres dades personals s’incorporen al fitxer REGISTRE D’ENTRADA I SORTIDA de titularitat de l’Ajuntament de La Guingueta d’Àneu o són objecte de tractament amb la finalitat de donar resposta a la vostra sol·licitud. Les vostres dades 
 
-Administració Local 
 
 68
 
 <!-- pàgina 16 -->
 
-Número 96 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 18 de maig de 2023 
 
 
 La Guingueta d’Àneu, ……. de …………. de 20…. no són cedides sense el vostre consentiment, excepte si ho autoritza una llei. Podeu exercir els drets d’accés, rectificació i cancel·lació de les vostres dades i a 
@@ -776,17 +732,14 @@ A.1) Per serveis prestats a l’Administració Pública
 |De ___-___-_____ a ___-___-_____|||
 
 
-Administració Local 
 
 69
 
 <!-- pàgina 17 -->
 
-Número 96 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 18 de maig de 2023 
 
 
 A.2) Altres treballs realitzats en empreses privades 
@@ -823,17 +776,14 @@ B.2) Pels cursos de formació rebuts o impartits, en el marc de l’Acord de For
 |---|---|
 
 
-Administració Local 
 
 70
 
 <!-- pàgina 18 -->
 
-Número 96 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dijous, 18 de maig de 2023 
 
 
 B.3) Altres mèrits a determinar per l’Ajuntament convocant en funció de les característiques i requeriment de la plaça cobrir. 
@@ -860,7 +810,6 @@ La Guingueta d’Àneu, 15 de maig de 2023 L’alcalde, Jordi Pallé Cases
 
 Digitally signed by e- BOP Date: 2023.05.17 13:05:45 CEST Reason: Location: es_ca 
 
-Administració Local 
 
 71
 

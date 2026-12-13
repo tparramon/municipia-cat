@@ -83,7 +83,6 @@ DECRET 2023-137 Decret alcaldia sol·licitud Ajuts per a equipaments culturals (
 
 DECRET 2023-0135 [Decret alcaldia Certificat Aprofitament Urbanístic] 05/12/2023 
 
-4460194  A
 
 <!-- pàgina 3 -->
 
@@ -114,7 +113,6 @@ _El resum final de la proposició rebuda i el resultat de la valoració ha estat
 
 _Es proposa l’adjudicació de la contractació de les obres de construcció de la primera fase d’ampliació de la instal·lació de producció de neu de l’estació d’alta muntanya de Tavascan,_ 
 
-4460195  A
 
 <!-- pàgina 4 -->
 
@@ -146,7 +144,6 @@ Atès que l’ajuntament de Lladorre, des de fa mes trenta anys, està utilitzan
 
 Redactat el pertinent conveni de cessió que acompanya ala presenta proposta, i que es posa a consideració del Plenari de la corporació, tot sol·licitant l’adopció del següent acord: 
 
-4460196  A
 
 <!-- pàgina 5 -->
 
@@ -182,7 +179,6 @@ En la tramitació dels pressupostos s’han seguit els requisits exigits  per la
 |Capítol 8<br>|30.000,00|Capítol 8||
 
 
-4460197  A
 
 <!-- pàgina 6 -->
 
@@ -209,7 +205,6 @@ Atès que l’article 111 del RDL 781/86, de 18 d’abril, que aprova el Text re
 
 De conformitat amb el que preveuen els articles del 303 al 311 del Decret 179/95, de 13 de juny, pel qual s’aprova el Reglament d’obres, activitats i serveis (ROAS), en relació als 
 
-4460198  A
 
 <!-- pàgina 7 -->
 
@@ -253,4 +248,3 @@ Salvador Tomàs Firmado digitalmente por Salvador Tomàs Bosch - DNI Bosch - DNI
 
 Cristina Carbó Riart Salvador Tomàs Bosch 
 
-4460199  A

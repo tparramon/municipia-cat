@@ -52,7 +52,6 @@ Les parts es reconeixen mútuament la capacitat legal necessària per atorgar aq
 
 <!-- pàgina 2 -->
 
-EXPEDIENT X2019007050 
 
 DOCUMENT Conveni Codi Segur de Verificació: 9c45e200-867c-4e9b-af62-adfc1154f2b9 Origen: Administració Identificador document original: ES_L01010014_2020_548448 Data d'impressió: 08/03/2022 16:08:38 Pàgina 2 de 17 
 
@@ -83,7 +82,6 @@ o) Economia, eficiència i eficàcia: Els serveis socials s'han de gestionar amb
 
 <!-- pàgina 3 -->
 
-EXPEDIENT X2019007050 
 
 DOCUMENT Conveni Codi Segur de Verificació: 9c45e200-867c-4e9b-af62-adfc1154f2b9 Origen: Administració Identificador document original: ES_L01010014_2020_548448 Data d'impressió: 08/03/2022 16:08:38 Pàgina 3 de 17 
 
@@ -130,7 +128,6 @@ compliment de llurs funcions, amb l'estructura directiva i de suport tècnic i a
 
 DOCUMENT Conveni Codi Segur de Verificació: 9c45e200-867c-4e9b-af62-adfc1154f2b9 Origen: Administració Identificador document original: ES_L01010014_2020_548448 Data d'impressió: 08/03/2022 16:08:38 Pàgina 4 de 17 
 
-EXPEDIENT X2019007050 
 
 ÒRGAN EXPEDIENT Polítiques Socials i d'Igualtat SIGNATURES 1.- TCAT P Jordi Xena Ibañez (Alcalde), 23/11/2020 20:15 2.- Francesc Palau Sabater (TCAT) (Secretari), 26/11/2020 16:27 3.- Francesc Colomé Tenas (SIG) (President), 27/11/2020 10:28 4.- Jordi Vendrell i Ros (TCAT) (Secretari accidental), 27/11/2020 12:01 
 
@@ -171,7 +168,6 @@ EXPEDIENT X2019007050
 
 DOCUMENT Conveni Codi Segur de Verificació: 9c45e200-867c-4e9b-af62-adfc1154f2b9 Origen: Administració Identificador document original: ES_L01010014_2020_548448 Data d'impressió: 08/03/2022 16:08:38 Pàgina 5 de 17 
 
-EXPEDIENT X2019007050 
 
 ÒRGAN EXPEDIENT Polítiques Socials i d'Igualtat SIGNATURES 1.- TCAT P Jordi Xena Ibañez (Alcalde), 23/11/2020 20:15 2.- Francesc Palau Sabater (TCAT) (Secretari), 26/11/2020 16:27 3.- Francesc Colomé Tenas (SIG) (President), 27/11/2020 10:28 4.- Jordi Vendrell i Ros (TCAT) (Secretari accidental), 27/11/2020 12:01 
 
@@ -220,7 +216,6 @@ EXPEDIENT X2019007050
 
 <!-- pàgina 6 -->
 
-EXPEDIENT X2019007050 
 
 DOCUMENT Conveni Codi Segur de Verificació: 9c45e200-867c-4e9b-af62-adfc1154f2b9 Origen: Administració Identificador document original: ES_L01010014_2020_548448 Data d'impressió: 08/03/2022 16:08:38 Pàgina 6 de 17 
 
@@ -247,7 +242,6 @@ Així mateix, la disposició final primera de la Llei 4/2011, de 8 de juny, sota
 
 <!-- pàgina 7 -->
 
-EXPEDIENT X2019007050 
 
 DOCUMENT Conveni Codi Segur de Verificació: 9c45e200-867c-4e9b-af62-adfc1154f2b9 Origen: Administració Identificador document original: ES_L01010014_2020_548448 Data d'impressió: 08/03/2022 16:08:38 Pàgina 7 de 17 
 
@@ -280,7 +274,6 @@ c) L'assessorament i la formació dels recursos humans en matèria de serveis so
 
 ÒRGAN Polítiques Socials i d'Igualtat 
 
-EXPEDIENT X2019007050 
 
 DOCUMENT Conveni Codi Segur de Verificació: 9c45e200-867c-4e9b-af62-adfc1154f2b9 Origen: Administració Identificador document original: ES_L01010014_2020_548448 Data d'impressió: 08/03/2022 16:08:38 Pàgina 8 de 17 
 
@@ -309,7 +302,6 @@ c) Les que li deleguin o li encarreguin de gestionar l'Administració de la Gene
 
 <!-- pàgina 9 -->
 
-EXPEDIENT X2019007050 
 
 DOCUMENT Conveni Codi Segur de Verificació: 9c45e200-867c-4e9b-af62-adfc1154f2b9 Origen: Administració Identificador document original: ES_L01010014_2020_548448 Data d'impressió: 08/03/2022 16:08:38 Pàgina 9 de 17 
 
@@ -401,7 +393,6 @@ DOCUMENT Conveni Codi Segur de Verificació: 9c45e200-867c-4e9b-af62-adfc1154f2b
 
 ÒRGAN Polítiques Socials i d'Igualtat 
 
-EXPEDIENT X2019007050 
 
 DOCUMENT Conveni Codi Segur de Verificació: 9c45e200-867c-4e9b-af62-adfc1154f2b9 Origen: Administració Identificador document original: ES_L01010014_2020_548448 Data d'impressió: 08/03/2022 16:08:38 Pàgina 11 de 17 
 
@@ -436,7 +427,6 @@ En el cas que hi hagi administratius o administratives en l’equip, aquests des
 
 DOCUMENT Conveni Codi Segur de Verificació: 9c45e200-867c-4e9b-af62-adfc1154f2b9 Origen: Administració Identificador document original: ES_L01010014_2020_548448 Data d'impressió: 08/03/2022 16:08:38 Pàgina 12 de 17 
 
-EXPEDIENT X2019007050 
 
 ÒRGAN EXPEDIENT Polítiques Socials i d'Igualtat SIGNATURES 1.- TCAT P Jordi Xena Ibañez (Alcalde), 23/11/2020 20:15 2.- Francesc Palau Sabater (TCAT) (Secretari), 26/11/2020 16:27 3.- Francesc Colomé Tenas (SIG) (President), 27/11/2020 10:28 4.- Jordi Vendrell i Ros (TCAT) (Secretari accidental), 27/11/2020 12:01 
 
@@ -493,7 +483,6 @@ EXPEDIENT X2019007050
 
 <!-- pàgina 13 -->
 
-EXPEDIENT X2019007050 
 
 DOCUMENT Conveni Codi Segur de Verificació: 9c45e200-867c-4e9b-af62-adfc1154f2b9 Origen: Administració Identificador document original: ES_L01010014_2020_548448 Data d'impressió: 08/03/2022 16:08:38 Pàgina 13 de 17 
 
@@ -528,7 +517,6 @@ En el cas que pel CONSELL COMARCAL es modifiqui la jornada de treball de 37,5 ho
 
 DOCUMENT Conveni Codi Segur de Verificació: 9c45e200-867c-4e9b-af62-adfc1154f2b9 Origen: Administració Identificador document original: ES_L01010014_2020_548448 Data d'impressió: 08/03/2022 16:08:38 Pàgina 14 de 17 
 
-EXPEDIENT X2019007050 
 
 - ÒRGAN EXPEDIENT Polítiques Socials i d'Igualtat SIGNATURES 1.- TCAT P Jordi Xena Ibañez (Alcalde), 23/11/2020 20:15 2.- Francesc Palau Sabater (TCAT) (Secretari), 26/11/2020 16:27 3.- Francesc Colomé Tenas (SIG) (President), 27/11/2020 10:28 4.- Jordi Vendrell i Ros (TCAT) (Secretari accidental), 27/11/2020 12:01 
 
@@ -567,7 +555,6 @@ El cost estimat per a l’any 2020, subjecte a liquidacions del cost real, és e
 
 ÒRGAN Polítiques Socials i d'Igualtat SIGNATURES 1.- TCAT P Jordi Xena Ibañez (Alcalde), 23/11/2020 20:15 2.- Francesc Palau Sabater (TCAT) (Secretari), 26/11/2020 16:27 
 
-EXPEDIENT X2019007050 
 
 DOCUMENT Conveni Codi Segur de Verificació: 9c45e200-867c-4e9b-af62-adfc1154f2b9 Origen: Administració Identificador document original: ES_L01010014_2020_548448 Data d'impressió: 08/03/2022 16:08:38 Pàgina 15 de 17 
 
@@ -609,7 +596,6 @@ En relació amb el finançament de la Generalitat de Catalunya pel servei bàsic
 
 <!-- pàgina 16 -->
 
-EXPEDIENT X2019007050 
 
 DOCUMENT Conveni Codi Segur de Verificació: 9c45e200-867c-4e9b-af62-adfc1154f2b9 Origen: Administració Identificador document original: ES_L01010014_2020_548448 Data d'impressió: 08/03/2022 16:08:38 Pàgina 16 de 17 
 
@@ -650,7 +636,6 @@ DOCUMENT Conveni Codi Segur de Verificació: 9c45e200-867c-4e9b-af62-adfc1154f2b
 
 <!-- pàgina 17 -->
 
-EXPEDIENT X2019007050 
 
 DOCUMENT Conveni Codi Segur de Verificació: 9c45e200-867c-4e9b-af62-adfc1154f2b9 Origen: Administració Identificador document original: ES_L01010014_2020_548448 Data d'impressió: 08/03/2022 16:08:38 Pàgina 17 de 17 
 

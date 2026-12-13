@@ -128,7 +128,6 @@ Per a determinar la capacitat de finançament partim del superàvit/dèficit no 
 
 ## **C) Càlcul de la capacitat o necessitat de finançament** 
 
-Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà) – NIF: P-4307400-D email: ajuntament@llorac.cat
 
 <!-- pàgina 3 -->
 
@@ -281,7 +280,6 @@ La tramitació i aprovació del pressupost s’ha de fer de conformitat  amb els
 |INGRESSOS NO FINANCERS C I-<br>~~VII~~|360.000,00|DESPESES NO FINANCERES C I-<br>~~VII~~|360.000,00|
 
 
-Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà) – NIF: P-4307400-D email: ajuntament@llorac.cat
 
 <!-- pàgina 6 -->
 
@@ -329,7 +327,6 @@ LLORAC
 
 5. Exposar el pressupost al públic mitjançant la inserció de l’anunci al Butlletí Oficial de la Província i al tauler d’anuncis de la corporació durant el termini de quinze dies hàbils, durant el qual els interessats podran presentar-hi reclamacions. 
 
-Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà) – NIF: P-4307400-D email: ajuntament@llorac.cat
 
 <!-- pàgina 7 -->
 
@@ -346,5 +343,4 @@ Vist i plau El secretari de la comissió                                        
 
 M. Carme Valls Cabestany                                                 Santiago Trilla Guim 
 
-Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà) – NIF: P-4307400-D email: ajuntament@llorac.cat
 

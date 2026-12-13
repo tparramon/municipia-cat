@@ -62,7 +62,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL210224 
 
 **<mark>JUSTIFICAR.</mark>** 
 
@@ -104,7 +103,6 @@ JGL210224
 
 <!-- pàgina 3 -->
 
-JGL210224 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 9 de febrer de 2024, obrant a l’expedient.</mark> 
 
@@ -140,7 +138,6 @@ JGL210224
 
 <!-- pàgina 4 -->
 
-JGL210224 
 
 <mark>CINQUANTA-TRES EUROS AMB SETANTA CÈNTIMS, (1.453,70 euros)  d'acord amb l’informe tècnic que consta a l’expedient.</mark> 
 
@@ -174,7 +171,6 @@ _<mark>S’informa favorablement les obres de substitució del clavegueró malm�
 
 <!-- pàgina 5 -->
 
-JGL210224 
 
 ## **<mark>7.- EXPEDIENT 2939/2023. DESESTIMACIÓ AMPLIACIÓ GUAL.</mark>** 
 
@@ -220,7 +216,6 @@ _<mark>Donat que no es tracta d’una ampliació de gual, sinó demanar una nova
 
 <!-- pàgina 6 -->
 
-JGL210224 
 
 <mark>padró en els exercicis posteriors.</mark> 
 
@@ -258,7 +253,6 @@ JGL210224
 
 <!-- pàgina 7 -->
 
-JGL210224 
 
 <mark>55.160.071, amb càrrec a l’aplicació pressupostària de despesa 1701-22606 “Educació Ambiental” RC núm. 2024-289 de l’exercici vigent.</mark> 
 
@@ -298,7 +292,6 @@ JGL210224
 
 <!-- pàgina 8 -->
 
-JGL210224 
 
 <mark>presentada .</mark> 
 
@@ -334,7 +327,6 @@ JGL210224
 
 <!-- pàgina 9 -->
 
-JGL210224 
 
 <mark>-       L’article 227 i següents de la  LCSP, i la disposició addicional cinquena de la LBRL, pel que fa a la creació i règim general de les centrals de contractació. -       Els articles 219 a 222 de la LCSP, quant a les funcionalitats, límits i procediment de subscripció d’acords marc, i a l’adjudicació dels contractes basats en un acord marc.</mark> 
 
@@ -353,7 +345,6 @@ JGL210224
 
 <!-- pàgina 10 -->
 
-JGL210224 
 
 **<mark>Primer.</mark>** <mark>Adherir l’Ajuntament de Tiana a l’acord marc de subministrament de sistemes de vídeo-acta, equips de gravació, transmissió d’actes i el seu manteniment -Expedient de contractació núm. 2018.09-.</mark> 
 
@@ -375,7 +366,6 @@ JGL210224
 
 <!-- pàgina 11 -->
 
-JGL210224 
 
 <mark>Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.</mark> 
 
@@ -411,7 +401,6 @@ JGL210224
 
 <!-- pàgina 12 -->
 
-JGL210224 
 
 <mark>àrea, la Junta de Govern Local</mark> 
 
@@ -454,7 +443,6 @@ JGL210224
 
 <!-- pàgina 13 -->
 
-JGL210224 
 
 ## **<mark>TEMES SOBREVINGUTS</mark>** 
 
@@ -492,7 +480,6 @@ JGL210224
 
 <!-- pàgina 14 -->
 
-JGL210224 
 
 ## **<mark>ACORDA:</mark>** 
 
@@ -528,7 +515,6 @@ ACORDA
 
 <!-- pàgina 15 -->
 
-JGL210224 
 
 <mark>Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.</mark> 
 
@@ -587,7 +573,6 @@ Vist que durant el termini de presentació d'ofertes han presentat proposta per 
 
 <!-- pàgina 17 -->
 
-JGL210224 
 
 - **Estudi de comunicació Intus, S.L** amb CIF B-64702699 amb registre d’entrada 2024-E-RC-879 del 08/02/2024 a les 19:42 h 
 

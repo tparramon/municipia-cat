@@ -50,7 +50,6 @@ Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà)
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE LLORAC 
 
 k) L'exercici de les accions judicials i administratives i la defensa de l'ajuntament en les matèries de la seva competència, fins i tot quan les hagués delegat en un altre òrgan, i, en cas d'urgència, en matèries de la competència del Ple, en aquest supòsit adonant al mateix en la primera sessió que celebri per a la seva ratificació. 
 
@@ -118,9 +117,7 @@ El Ple pot delegar l'exercici de les seves atribucions en l'Alcalde i en la Junt
 |Exercir accions judicials i administratives i la defensa de la corporació en<br>matèries de competènciaplenària|22.2.j LBRL|
 
 
-Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà) – NIF: P-4307400-D 
 
-email: ajuntament@llorac.cat
 
 <!-- pàgina 4 -->
 
@@ -152,13 +149,10 @@ LLORAC
 |Alienar el patrimoni quan el pressupost base de licitació superi el 10 %<br>dels recursos ordinaris del pressupost o l'import de 3 milions d'euros,<br>sempre que no siguin béns declarats de valor històric o artístic qualsevol<br>que sigues el seu valor; o en el cas d'informe desfavorable del<br>departament competent de l'Administració local d'acord amb l'art.<br>209.2d.)del TRLMRLC.|DA 2a.10 LCSP|
 
 
-Plaça Major, 1  - Tel i Fax: 977 88 13 80 – 43427 LLORAC ( Conca de Barberà) – NIF: P-4307400-D 
 
-email: ajuntament@llorac.cat
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE LLORAC 
 
 |Alienar el patrimoni declarat de valor històric o artístic qualsevol que<br>sigues el seu valor.|DA 2a.10 LCSP|
 |---|---|

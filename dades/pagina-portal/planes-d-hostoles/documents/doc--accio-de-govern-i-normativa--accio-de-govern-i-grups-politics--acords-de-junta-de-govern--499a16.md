@@ -68,7 +68,6 @@ Oberta la sessió per la presidència, una vegada comprovada l’existència de 
 
 <!-- pàgina 2 -->
 
-Document anonimitzat 
 
 <u>PER A LA REALITZACIÓ D’ACTUACIONS DE MILLORA D’INFRAESTRUCTURES VIÀRIES D’ACCÉS A NUCLIS RURALS HABITATS, ALS SERVEIS BÀSICS I A LES EXPLOTACIONS AGRÀRIES EN ÀREES RURALS I EN COMARQUES DE MUNTANYA.</u> 
 
@@ -101,7 +100,6 @@ Que per l’import del contracte aquest es tramitarà com a contracte menor i de
 
 <!-- pàgina 3 -->
 
-Document anonimitzat 
 
 xifra de 15.000 euros així com tampoc s’ està alterant l’objecte del contracte per evitar l’aplicació de les regles generals de contractació. 
 
@@ -144,7 +142,6 @@ Les entitats hauran de justificar el 100% d’aquestes subvencions en el termini
 
 <!-- pàgina 4 -->
 
-Document anonimitzat 
 
 **<u>Tercer.-</u>** L’incompliment de la justificació de la despesa objecte de la subvenció donarà lloc a la revocació de la subvenció concedida i, en conseqüència, la restitució de la mateixa o la part proporcional. 
 
@@ -184,7 +181,6 @@ El conveni té com a objecte determinar els termes i les condicions de col·labo
 
 <!-- pàgina 5 -->
 
-Document anonimitzat 
 
 preus del títols de transport del Consorci ATMG, entre les persones residents al municipi de les Planes que compleixin els requisits contemplats al conveni. 
 
@@ -218,7 +214,6 @@ La documentació generada i/o rebuda per l’Ajuntament de les Planes d’Hostol
 
 <!-- pàgina 6 -->
 
-Document anonimitzat 
 
 Atès que actualment es procedeix a efectuar el trasllat a l’Arxiu Municipal i que s’ha acordat per Ple la cessió en règim de comodat a la Generalitat de Catalunya, en destí a l’Arxiu Comarcal de la Garrotxa, d’una part del fons documental de l’Ajuntament de les Planes d’Hostoles. 
 
@@ -264,7 +259,6 @@ Es posa a la consideració dels membres de la Junta de Govern Local la relació 
 
 <!-- pàgina 7 -->
 
-Document anonimitzat 
 
 |**************|Quina|Taules, cadires, barra,<br>congelador i taquilla a la<br>Sala Polivalent|25 i 26 de desembre i<br>6 de gener|
 |---|---|---|---|
@@ -299,7 +293,6 @@ L’àrea econòmica ha relacionat els concessionaris que no han satisfet la tax
 
 <!-- pàgina 8 -->
 
-Document anonimitzat 
 
 8 ************** Nínxol 34 F.D. 
 
@@ -337,7 +330,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 9 -->
 
-Document anonimitzat 
 
 ## **11.- LLICÈNCIA  OBRES MENORS** 
 
@@ -375,7 +367,6 @@ Per tal de donar compliment al que regeix en matèria de Seguretat i Salut, cald
 
 <!-- pàgina 10 -->
 
-Document anonimitzat 
 
 El termini màxim per a iniciar les obres és de 6 mesos, i d’un any per a finalitzar-les. “ 
 
@@ -423,7 +414,6 @@ Vist l’informe favorable de l’arquitecte de data 30 de novembre de 2023 i d�
 
 <!-- pàgina 11 -->
 
-Document anonimitzat 
 
 - La llicència fa referència únicament a obres de conservació parcial, sense intervenció en l’estructura global de l’edificació, ni alteració de la volumetria, ni dels usos existents. 
 
@@ -459,7 +449,6 @@ Termini inici obres: 6 mesos
 
 <!-- pàgina 12 -->
 
-Document anonimitzat 
 
 Termini d’execució d’obres: 1 any 
 
@@ -505,7 +494,6 @@ Vist l’informe favorable de l’arquitecte de data 30 de novembre de 2023 i d�
 
 <!-- pàgina 13 -->
 
-Document anonimitzat 
 
 Per tal de donar compliment al que regeix en matèria de Seguretat i Salut, caldrà que el propi industrial que realitzarà l’obra, efectuï l’avaluació de riscos i adopti les mesures que calgui. 
 
@@ -550,7 +538,6 @@ L’import de la present liquidació s’haurà de satisfer en període voluntar
 
 <!-- pàgina 14 -->
 
-Document anonimitzat 
 
 b) Les notificacions del 16 a l’últim dia del mes, fins el dia 5 del segon mes següent. 
 
@@ -595,7 +582,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 15 -->
 
-Document anonimitzat 
 
 |F/2023/1453|22/11/2023|SL/23/0015|S.L<br>ALPHANET SECURITY SYSTEMS,<br>SL<br>OLIVERAS DERIVATS I|1.173,70|
 |---|---|---|---|---|

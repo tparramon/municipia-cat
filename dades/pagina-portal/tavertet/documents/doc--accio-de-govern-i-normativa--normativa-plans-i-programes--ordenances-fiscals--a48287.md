@@ -77,7 +77,6 @@ No obstant, l'Ajuntament es reserva la facultat de realitzar per si mateix i sen
 
 1. La tramitació d'expedients estarà guiada per criteris de racionalitat i eficàcia, i es procurarà també simplificar els tràmits que hagi de realitzar el ciutadà i facilitar-li l'accés a la informació administrativa. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -109,7 +108,6 @@ La utilització d’aquests sistemes es produirà quan ho determini l’administ
 
 2. L’Administració tributària municipal ha d’adoptar les mesures necessàries per garantir la confidencialitat de la informació tributària i el seu ús adequat. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -147,7 +145,6 @@ Les sol·licituds dels contribuents relatives a la identificació dels responsab
 
 En el procediment de gestió, es donarà tràmit d’audiència quan, per a l’adopció de la resolució administrativa, es tinguin en compte fets o dades diferents dels aportats per altres administracions o per l’interessat. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -231,7 +228,6 @@ En els procediments d'aplicació dels tributs, si el venciment de qualsevol term
 
 7. La terminació convencional del procediment haurà de ser autoritzada pel Ple. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -269,7 +265,6 @@ En els supòsits de separació matrimonial judicial o de divorci, amb atribució
 
 3. A les actuacions que, en relació als tributs enumerats en el present article, dugui a terme l’Organisme de Gestió Tributària, se’ls aplicarà el que preveu la seva Ordenança General de Gestió, Liquidació, Inspecció 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -309,7 +304,6 @@ En el cas que aquest Ajuntament ho tingui establert mitjançant Ordenança Fisca
 
 _Article 16.- Exposició pública de padrons_ 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 9 -->
 
@@ -353,7 +347,6 @@ Vistes les al·legacions, podrà practicar-se liquidació provisional.
 
 _Article 19.- Notificació de les liquidacions de venciment singular i altres actes de gestió, liquidació, recaptació i inspecció_ 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 10 -->
 
@@ -391,7 +384,6 @@ C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@d
 
 5. L’acord de concessió o denegació dels beneficis fiscals de caràcter pregat s’adoptarà en el termini de sis mesos comptats des de la data d’aquella sol·licitud. Si no es dicta resolució en aquest termini, la sol·licitud formulada s’entendrà desestimada. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 11 -->
 
@@ -431,7 +423,6 @@ En el procediment s’haurà de concedir audiència a aquells a favor dels quals
 
 # _Article 23.- Declaració de lesivitat_ 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 12 -->
 
@@ -473,7 +464,6 @@ b) Que la impugnació es fonamenti en una causa de nul·litat de ple dret.
 
 - Si la resolució es notifica entre els dies 16 i últim de cada mes, el deute es podrà satisfer fins el dia 5 del segon mes posterior, o l'immediat hàbil posterior. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 13 -->
 
@@ -513,7 +503,6 @@ b) Aval o fiança de caràcter solidari prestat per entitat de crèdit o societa
 
 c) Altres mitjans que es considerin suficients, quan es provi les dificultats per aportar la garantia en qualsevol de les formes ressenyades. La suficiència de la garantia en aquest cas haurà de ser valorada per la Intervenció. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 14 -->
 
@@ -557,7 +546,6 @@ Amb el reemborsament del cost de les garanties que en el seu cas resulti procede
 
 a) Nom i cognoms o denominació social, si es tracta de persona jurídica, número d’identificació fiscal, i domicili de l’interessat. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 15 -->
 
@@ -603,7 +591,6 @@ Estan obligats al pagament com a deutors principals, entre d’altres:
 
 a) Els subjectes passius dels tributs, siguin contribuents o substituts. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 16 -->
 
@@ -647,7 +634,6 @@ c) Les que, amb coneixement de l’embargament, la mesura cautelar o la constitu
 
 d) Les persones o entitats dipositàries dels béns del deutor que, un cop rebuda la notificació de l’embargament, col·laborin o consentin en l’aixecament d’aquests. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 17 -->
 
@@ -687,7 +673,6 @@ Podran transmetre’s els deutes acreditats en la data d’extinció de la perso
 
 _Article 35.- Ajornaments i fraccionaments_ 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 18 -->
 
@@ -735,7 +720,6 @@ Interromput el termini de prescripció, la interrupció afecta tots els obligats
 
 _Article 37.- Compensació_ 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 19 -->
 
@@ -773,7 +757,6 @@ Quan es tracti d’ingressos de dret públic recaptats per l’ORGT, aquesta com
 
 4. Quan s’hagi delegat en la Diputació de Barcelona la competència per aprovar la declaració de crèdits incobrables, l’ORGT procedirà aplicant els criteris de la seva Ordenança General; en tot cas, restaran a disposició de l’Ajuntament les justificacions de les actuacions dutes a terme en ordre a assolir la realització del crèdit. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 20 -->
 
@@ -811,7 +794,6 @@ Pel que fa a les multes de trànsit, quan ha estat delegada la gestió recaptat�
 
 7. En els casos de procediments d'execució forçosa duts a terme per l’Ajuntament on no s'hagin adjudicat en subhasta pública, concurs  i/o venda mitjançant adjudicació directa béns propietat dels deutors correspondrà, llevat que l’Ajuntament hagi delegat la recaptació dels ingressos en la Diputació de Barcelona, 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 21 -->
 
@@ -849,7 +831,6 @@ h) Recercar la informació necessària perquè els òrgans de l’Administració
 
 i) Comprovar el valor dels drets, rendes, productes, béns, patrimonis, empreses i d’altres elements quan sigui necessari per a determinar les obligacions tributàries. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 22 -->
 
@@ -885,7 +866,6 @@ j) Realitzar actuacions de comprovació limitada en els termes que estableixen e
 
 3. L’exercici de les funcions pròpies de la Inspecció s’adequarà al corresponent Pla de control tributari aprovat per l’alcalde/ssa. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 23 -->
 
@@ -925,7 +905,6 @@ b) A petició de l’obligat tributari, per tal que tinguin caràcter general re
 
 3. Les actuacions del procediment d’inspecció tindran caràcter general en relació a l’obligació tributària i període comprovat, o caràcter parcial si no afecten la totalitat dels elements d’aquesta obligació i així s’adverteix en la comunicació d’inici d’actuacions o en la de modificació de l’abast de les ja iniciades. En aquest últim cas, si s’haguessin acabat amb una liquidació provisional, els fets regularitzats en l’actuació no podran tornar a ser objecte d’un nou procediment. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 24 -->
 
@@ -953,7 +932,6 @@ C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@d
 
 5.  En qualsevol cas, i amb caràcter previ a la formalització de les actes de conformitat o disconformitat, es donarà audiència a l’obligat tributari perquè pugui al·legar tot allò que convingui al seu dret en relació amb la proposta de regularització que es vagi a formular. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 25 -->
 
@@ -985,7 +963,6 @@ Qualsevol subjecte infractor tindrà la consideració de deutor principal.
 
 2.  Cada infracció tributària es qualificarà de forma unitària com a lleu, greu o molt greu i, si li correspon una multa proporcional, s’aplicarà sobre la totalitat de la base de la sanció que en cada cas correspongui. La base de la sanció serà, en general, l’import de la quantitat a ingressar resultant de la regularització practicada, excepte les parts d’aqueix import regularitzat que es derivin de conductes no sancionables. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 26 -->
 
@@ -1021,7 +998,6 @@ Els criteris de graduació s’han d’aplicar simultàniament.
 
 Si el subjecte infractor hagués estat sancionat dins dels quatre anys anteriors a l’actual infracció, mitjançant resolució ferma en via administrativa, per una infracció lleu de la mateixa naturalesa, l’increment serà de cinc punts percentuals; quan la infracció que es pren com a antecedent hagués estat greu, l’increment serà de quinze punts percentuals; i si fos molt greu, l’increment serà de vint-i-cinc punts percentuals. A aquestes efectes, es consideraran de la mateixa naturalesa les infraccions tipificades al 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 27 -->
 
@@ -1055,7 +1031,6 @@ Aquest termini de prescripció s’interromprà per qualsevol acció de l’Admi
 
 _Article 49.- Infracció tributària per deixar d’ingressar el deute tributari que hagués de resultar d’una autoliquidació_ 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 28 -->
 
@@ -1097,7 +1072,6 @@ _Article 51.- Infracció tributària per obtenir indegudament devolucions_
 
 1.  Constitueix infracció tributària obtenir indegudament devolucions derivades de la normativa de cada tribut. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 29 -->
 
@@ -1137,7 +1111,6 @@ Si es presenten autoliquidacions, declaracions o altres documents amb transcend�
 
 5.  Si es tracta de requeriments individualitzats o de declaracions exigides amb caràcter general en compliment de l’obligació de subministrament d’informació recollida als articles 93 i 94 de la Llei general tributària, que hagin estat contestats o presentades de forma incompleta, inexacta o amb dades falses, la sanció consistirà en: 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 30 -->
 
@@ -1177,7 +1150,6 @@ e) Les coaccions als funcionaris de l’Administració tributària local.
 
 _Article 55.- Altres infraccions tributàries_ 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 31 -->
 
@@ -1211,7 +1183,6 @@ _Article 56.- Normes generals del procediment sancionador_
 
 5.  El procediment sancionador ha de concloure sempre mitjançant resolució expressa o per caducitat, en un termini de sis mesos comptadors des de la notificació d’inici del procediment fins la notificació de la resolució que calgui dictar. A aquest respecte, n’hi ha prou amb acreditar que s’ha fet un intent de notificació que contingui el text íntegre de la resolució. Si s’hagués ultrapassat aquest termini, la caducitat impedeix l’inici d’un procediment nou. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 32 -->
 
@@ -1313,7 +1284,6 @@ f) La construcció i la instal·lació de murs i tanques.
 
 g) Els moviments de terres, com desmunts, explanacions, excavacions, terraplens, etc., així com les obres de la xarxa viària, d’infraestructures i altres actes d’urbanització, llevat que aquests actes estiguin detallats 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 35 -->
 
@@ -1397,7 +1367,6 @@ _Article 7è.- Base imposable, quota i meritació._
 
 - L’Impost sobre el valor afegit, les taxes, preus públics i altres prestacions patrimonials de caràcter públic local relacionades, en el seu cas, amb la construcció, instal·lació o obra. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 37 -->
 
@@ -1427,7 +1396,6 @@ Això no obstant, quan la construcció, instal·lació o obra de què es tracti 
 
 4. L’import referit al precedent apartat 3, que tindrà caràcter d’ingrés a compte, s’haurà de fer efectiu des del moment en què es sol·liciti la llicència preceptiva o es presenti la declaració responsable o la comunicació prèvia, conjuntament amb el dipòsit de la taxa per l’activitat administrativa duta a terme. El termini per a fer l’ingrés del pagament provisional a compte de l’ICIO conclou, en tot cas, deu dies després de la notificació de la concessió de la llicència o de la presentació de la declaració responsable o de la comunicació prèvia. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 38 -->
 
@@ -1451,7 +1419,6 @@ En el cas que de la liquidació resultés un import a retornar, s’ordenarà la
 
 11. Les sol·licituds de devolució, total o parcial, de l’import satisfet a compte de l’impost, per no haver iniciat o realitzat totalment la construcció, instal·lació o obra per a la qual es va fer el pagament, hauran d’anar acompanyades d’un informe emès pels serveis tècnics d’urbanisme de l’Ajuntament, en el qual es faci constar l’acceptació municipal de la renúncia total o parcial a l’execució de la construcció, instal·lació o obra, 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 39 -->
 
@@ -1479,7 +1446,6 @@ Els preceptes d’aquesta Ordenança fiscal que, per raons sistemàtiques reprod
 
 _Disposició final._ 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 40 -->
 
@@ -1597,7 +1563,6 @@ Pr = V × Mb × Ct × Cu.
 
 Definicions: 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 43 -->
 
@@ -1638,7 +1603,6 @@ _TAXA PER LLICÈNCIES O LA COMPROVACIÓ D’ACTIVITATS COMUNICADES EN MATÈRIA D
 
 A l’empara del previst als articles 15 a 20 del Text refós de la Llei reguladora de les hisendes locals aprovat pel Reial decret legislatiu 2/2004, de 5 de març (TRHL) i de conformitat amb el que disposa l’article 187 i 187 bis del Decret legislatiu 1/2010, de 3 d’agost, pel qual s’aprovà el Text refós de la Llei d’urbanisme de Catalunya (TRLU, modificat per la Llei 16/2015, de 21 de juliol, de simplificació de l’activitat administrativa de l’Administració de la Generalitat i dels governs locals de Catalunya i d’impuls de l’activitat econòmica) l’Ajuntament estableix la taxa per l’activitat administrativa originada per la concessió o denegació de llicències urbanístiques i per la comprovació d’activitats comunicades en matèria d’urbanisme. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 44 -->
 
@@ -1670,7 +1634,6 @@ b) El cost real i efectiu de l'habitatge, local o instal·lació, quan es tracti
 
 c) El valor que tinguin assignat els terrenys i les construccions a l'efecte de l'impost sobre béns immobles, quan es tracti de parcel·lacions urbanístiques, de demolició total o parcial de construccions i instal·lacions existents, la constitució o modificació d’un règim de propietat horitzontal, simple o complexa, o la 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 45 -->
 
@@ -1704,7 +1667,6 @@ h) 2 EUR per m<sup>2</sup> de superfície afectada per l’acumulació de residu
 
 3. En cas que el sol·licitant hagi formulat desistiment abans de la finalització del procediment previst per a la tramitació de la llicència, o de les activitats administratives de control, quan el règim d’intervenció sigui el de comunicació prèvia, les quotes que s'hauran de liquidar seran el 50 per cent de les que s'assenyalen en els apartats anteriors, sempre que l'activitat municipal s'hagués iniciat efectivament. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 46 -->
 
@@ -1736,7 +1698,6 @@ C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@d
 
 5. En el cas de la llicència relativa a la primera utilització i ocupació parcial dels edificis i les construccions a que fa referència l’article 187.1 d) del  Text refós de la Llei d’urbanisme de Catalunya, es prendrà com a cost real i efectiu dels edificis i les construccions el declarat davant de l’Ajuntament pel subjecte passiu un cop executades les obres de la part que es pretén utilitzar i ocupar, o el comprovat pel propi Ajuntament, tal i com estableix l’ordenança fiscal reguladora de l’Impost de construccions, instal·lacions i obres. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 
 <!-- pàgina 47 -->
 
@@ -1758,5 +1719,4 @@ Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodue
 
 La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació en sessió celebrada el 14 d’octubre de 2021 i que ha quedat definitivament aprovada en data 17 de desembre de 2021, entrarà en vigor al dia següent al de publicació en el Butlletí Oficial de la Província i regirà fins la seva modificació o derogació expressa. 
 
-C. Balmes, 1 -08511 Tavertet (Barcelona) – Tel. 93 8565079- e-mail: Tavertet@diba.cat
 

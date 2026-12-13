@@ -132,11 +132,8 @@ conveni.
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informa(dccosona.cat
 
 vyyy.ccosona.cat
 
@@ -201,13 +198,9 @@ Tercera.- Obligacions de les parts
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informa(dccosona.cat
 
-vyyy.ccosona.cat
 
 <!-- pàgina 4 -->
 
@@ -263,13 +256,9 @@ signatura, d'acord amb el que disposa la disposició addicional 312 del Decret L
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informa(dccosona.cat
 
-vyyy.ccosona.cat
 
 <!-- pàgina 5 -->
 
@@ -330,13 +319,9 @@ la vigència del present conveni.
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informa(dccosona.cat
 
-vyyy.ccosona.cat
 
 <!-- pàgina 6 -->
 
@@ -389,13 +374,9 @@ Catorzena.- Clàusula derogatòria
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informa(dccosona.cat
 
-vyyy.ccosona.cat
 
 <!-- pàgina 7 -->
 
@@ -412,10 +393,6 @@ Signat electrònicament
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informa(dccosona.cat
 
-vyyy.ccosona.cat

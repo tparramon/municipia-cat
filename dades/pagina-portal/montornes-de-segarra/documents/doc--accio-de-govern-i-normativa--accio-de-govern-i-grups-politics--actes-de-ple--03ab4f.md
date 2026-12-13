@@ -80,8 +80,6 @@ valors de l'Ajuntament dipositats en la Caixa Municipal i en Entitats Bancàries
 
 ds
 
-AJUNTAMENT
-DE
 MONTORNÈS DE SEGARRA
 
 constància de la impossibilitat d'adjuntar la documentació relativa a l'inventari del patrimoni de la
@@ -141,8 +139,6 @@ SÍ, prometo.
 
 ds
 
-AJUNTAMENT
-DE
 MONTORNÈS DE SEGARRA
 
 El President de la Mesa d'edat, el Sr. Fernando Pardos Llaquet, declara constituit el nou Ajuntament de
@@ -208,8 +204,6 @@ escons.
 
 vis
 
-AJUNTAMENT
-DE
 MONTORNÈS DE SEGARRA
 
 Acte seguit pren la paraula el Sr. Alcalde, Sr. Dionís Ofia Martin, el qual manifesta el segient:

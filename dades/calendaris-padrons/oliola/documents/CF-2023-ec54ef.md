@@ -61,7 +61,6 @@ Abella de la Conca, Àger, Agramunt, Aitona, els Alamús, Alàs i Cerc, l’Alba
 |Ajuntament d'Alpicat|Cementiri|23 001|
 
 
-Rambla Ferran, 18 - 25007 Lleida           oagrtl@diputaciolleida.es           http://www.oagrtl.cat
 
 <!-- pàgina 3 -->
 
@@ -113,7 +112,6 @@ Rambla Ferran, 18 - 25007 Lleida           oagrtl@diputaciolleida.es           h
 |Ajuntament de La Fuliola|Escombraries|23 002|
 
 
-Rambla Ferran, 18 - 25007 Lleida           oagrtl@diputaciolleida.es           http://www.oagrtl.cat
 
 <!-- pàgina 4 -->
 
@@ -170,7 +168,6 @@ Rambla Ferran, 18 - 25007 Lleida           oagrtl@diputaciolleida.es           h
 |Ajuntament de Puigverd d'Agramunt|Abast. aigua|23 001|
 
 
-Rambla Ferran, 18 - 25007 Lleida           oagrtl@diputaciolleida.es           http://www.oagrtl.cat
 
 <!-- pàgina 5 -->
 
@@ -227,7 +224,6 @@ Rambla Ferran, 18 - 25007 Lleida           oagrtl@diputaciolleida.es           h
 |Ajuntament de les Valls d'Aguilar|Abast. aigua|23 001|
 
 
-Rambla Ferran, 18 - 25007 Lleida           oagrtl@diputaciolleida.es           http://www.oagrtl.cat
 
 <!-- pàgina 6 -->
 
@@ -276,7 +272,6 @@ El pagament efectuat directament a l’OAGRTL, mitjançant xec bancari, transfer
 # **Pagaments domiciliats** 
 
 
-Rambla Ferran, 18 - 25007 Lleida           oagrtl@diputaciolleida.es           http://www.oagrtl.cat
 
 <!-- pàgina 7 -->
 
@@ -316,7 +311,6 @@ Recàrrecs (article 28 de la Llei 58/2003, de 17 de desembre, General Tributàri
 
 Joan Talarn i Gilabert President 
 
-Rambla Ferran, 18 - 25007 Lleida           oagrtl@diputaciolleida.es           http://www.oagrtl.cat 
 
 
 Signat per: Diputació de Lleida 

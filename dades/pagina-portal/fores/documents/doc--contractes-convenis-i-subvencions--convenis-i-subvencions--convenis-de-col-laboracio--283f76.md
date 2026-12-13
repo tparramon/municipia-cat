@@ -96,7 +96,6 @@ Carme Pallàs Gallego - DNI ** (SIG) el dia 04/05/2023 a les 09:43:35 i Julià J
 3.2. L’aportació econòmica anual per a la prestació del servei per a cada exercici s’estableix en l’annex a aquest conveni. Les variacions en l’aportació econòmica per a cada anualitat del conveni, si escauen, es comunicaran a l’ajuntament abans de l’inici de cada exercici. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Carme Pallàs Gallego - DNI ** (SIG) el dia 04/05/2023 a les 09:43:35 i Julià Josep Plaza Briansó - DNI ** (AUT) el dia 24/05/2023 a les 20:44:44
 ```
 
@@ -137,7 +136,6 @@ Per revisar aspectes de funcionament i interpretació de les clàusules del pres
 En virtut de la normativa sobre Protecció de Dades de Caràcter Personal s’informa de que les dades personals incloses en el present conveni seran tractades per tal de gestionar el present conveni. Aquestes dades personals facilitades seran tractades de responsabilitat del Consell Comarcal de la Conca de Barberà amb seu a Carrer de Sant Josep, 18 Montblanc 43400 (Tarragona). Aquestes dades no seran transmeses a terceres persones i seran conservades fins a 5 anys. En qualsevol cas podrà indicar la 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Carme Pallàs Gallego - DNI ** (SIG) el dia 04/05/2023 a les 09:43:35 i Julià Josep Plaza Briansó - DNI ** (AUT) el dia 24/05/2023 a les 20:44:44
 ```
 
@@ -176,7 +174,6 @@ El Consell Comarcal i tot el seu personal s’obliga a:
 - b) Tractar les dades d’acord amb les instruccions documentades de l’ajuntament, responsable del tractament. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -214,7 +211,6 @@ Quan les persones afectades exerceixin aquests drets, davant el Consell Comarcal
 - k) Correspon a l’ajuntament facilitar el dret d'informació en el moment de recollir les dades. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Carme Pallàs Gallego - DNI ** (SIG) el dia 04/05/2023 a les 09:43:35 i Julià Josep Plaza Briansó - DNI ** (AUT) el dia 24/05/2023 a les 20:44:44
 ```
 
@@ -257,7 +253,6 @@ La comunicació s’ha de fer en un llenguatge clar i senzill i, com a mínim, c
 - p) Posarà a disposició de l’ajuntament tota la informació necessària per demostrar que compleix les seves obligacions, així com per realitzar les auditories o les 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -305,7 +300,6 @@ Carme Pallàs Gallego
 Julià Josep Plaza Briansó 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Carme Pallàs Gallego - DNI ** (SIG) el dia 04/05/2023 a les 09:43:35 i Julià Josep Plaza Briansó - DNI ** (AUT) el dia 24/05/2023 a les 20:44:44
 ```
 
@@ -328,7 +322,6 @@ Carme Pallàs Gallego - DNI ** (SIG) el dia 04/05/2023 a les 09:43:35 i Julià J
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Carme Pallàs Gallego - DNI ** (SIG) el dia 04/05/2023 a les 09:43:35 i Julià Josep Plaza Briansó - DNI ** (AUT) el dia 24/05/2023 a les 20:44:44
 ```
 

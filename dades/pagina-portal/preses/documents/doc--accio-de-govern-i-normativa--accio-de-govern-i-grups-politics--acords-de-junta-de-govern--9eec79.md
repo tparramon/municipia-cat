@@ -51,7 +51,6 @@ Página **1** de **24**
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 7. Proposta d'aprovació de varies liquidacions de plusvàlues corresponents a la compravenda amb protocol núm. 5567/2017 del notari Sr. José Maria Mateu Garcia de la finca ubicada a la Ctra. del Corb, [...]. 
 
@@ -83,11 +82,9 @@ L’Alcalde comenta el despatx oficial, d’acord amb el llistat d’assentament
 
 R.E -  1-2018-000036-2 de 05/01/2018 –  Sol·licitud formulada pel Gremi Associat de Venedors No Sedentaris (GAVANS) interessant una autorització per dur a terme el dia 4 de març de 2018 una fira de liquidació d’estocs de temporada d’hivern al municipi de les Preses. 
 
-Página **2** de **24**
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 ## **3. Comunicacions d’Alcaldia** 
 
@@ -113,11 +110,9 @@ _Tercer.-_ Fer constar que hi ha hagut reintegraments a favor d’aquest Ajuntam
 
 _Quart.-_ Expedir les corresponents ordres de pagament contra la Tresoreria municipal en favor de les persones interessades que es detallen a les relacions de referència, d’acord amb la previsió i disponibilitats de la Tresoreria. 
 
-Página **3** de **24**
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 ## **5. Proposta d'aprovació d'una liquidació de plusvàlua corresponent a la compravenda  amb protocol 2913 del notari Sr. Àngel Arregui Laborda de la finca ubicada al carrer del Portal [...]** 
 
@@ -150,11 +145,9 @@ Vista la liquidació elaborada per l’Àrea de Recaptació d’aquest Ajuntamen
 |1816000002|ARTEC, SL|26,22€|
 
 
-Página **4** de **24**
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 **TOTAL: 26,22 €** 
 
@@ -189,11 +182,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 _Primer.-_ Aprovar les liquidacions elaborades per l’Àrea de Recaptació d’aquest Ajuntament, corresponent a l’Impost sobre l’increment dels terrenys de naturalesa urbana (plusvàlua), per a l’expedient 457 - 01 05 003 220/2017, i per la Taxa sobre liquidació 
 
-Página **5** de **24**
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 d’expedients de plusvàlua (IIVTNU), per un import total de **2.647,98 euros** (inclosa la taxa municipal). 
 
@@ -226,11 +217,9 @@ _Tercer.-_ Notificar el present acord als interessats i obligats al pgament amb 
 
 Vistes les facultats concedides pels articles 133.2 i 142 de la Constitució Espanyola, per l’article 106 de la Llei estatal 7/1985, de 2 d’abril, reguladora de les bases del règim local (LRBRL), i d’acord amb allò que disposen els articles 15 a 27 i 57 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei estatal reguladora de les hisendes locals (TRLHL), i l’article 8 de l’Ordenança fiscal núm. 8 reguladora de la _“taxa per al subministrament d’aigua de reg (no potable ) al Parc de Pedra Tosca de les Preses”_ , i un cop comprovats els consums individuals 
 
-Página **6** de **24**
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 corresponent al segon semestre de l’exercici 2017 als comptadors d’aigua de reg (no potable) de les parcel·les ubicades al Parc de Pedra Tosca de les Preses. 
 
@@ -252,11 +241,9 @@ _Segon.-_ Encomanar al Sr. Alcalde el seu cobrament en la forma legalment establ
 
 ## **10. Proposta de llicència d'obres per a l'ampliació de la superfície envidriada de la façana nord de la nau "Bellapart"** 
 
-Página **7** de **24**
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 Mitjançant instància amb registre d’entrada núm. 108/2018, de data 15 de gener de 2018 el Sr. FAB en representació de Bellapart, S.A.U sol·licita una llicència d’obres per a l’obertura de la façana nord de l’edifici Bellapart situat a la ctra. de la Parcel·lària, 32 de les Preses amb referència cadastral Urbana 6271108DG5667S 0001 ZL. 
 
@@ -282,11 +269,9 @@ _Primer. Atorgar a Bellapart, S.A.U llicència d’obres per a l’obertura de l
 
 _Segon.-_ Advertir a l’interessat que, un cop efectuada la comunicació de la present llicència, l’obra es pot iniciar sota la seva única i exclusiva responsabilitat. 
 
-Página **8** de **24**
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 _Tercer.-_ Fer avinent a l’interessat que, per tal de donar compliment al que regeix en matèria de Seguretat i Salut, caldrà que el propi industrial que realitzarà l’obra, efectuï l’avaluació de riscos i adopti les mesures que calgui. 
 
@@ -314,11 +299,9 @@ Sisè.- Advertir que les condicions generals per a la present llicència d’obr
 
 **9** - El titular de la llicència haurà de construir al seu càrrec la **vorera** , segons el model, rasant i amplada que figura a la corresponent ordenança reguladora de la zona. En cas de construir-se un **gual** per a l’entrada i sortida de vehicles, s’haurà de sol·licitar l’oportuna llicència. 
 
-Página **9** de **24**
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 **10** - Quan per causes imperioses de l’obra emparada per la present llicència s’hagi d’ **ocupar la via pública** , amb materials, grues, bastides, contenidors, instal·lacions, etc.... així com interrompre la normal circulació pel carrer o vorera, s’haurà de sol·licitar el corresponent permís, quedant el contractista sotmès a la legislació vigent en la matèria i a les ordres que en aquest sentit li transmeti l’Agutzil Municipal. 
 
@@ -342,11 +325,9 @@ Mitjançant instància amb registre d’entrada núm. 106/2018, de data 15 de ge
 
 Amb la sol·licitud acompanya projecte bàsic i executiu redactat per l’arquitecte XMA (visat: 20184000178). D’acord amb aquests projectes el porxo actual es tanca per incorporar la seva superfície a l’ús d’habitatge. En el vestíbul a partir de l’escala existent, es desplaça la porta d’entrada i es redistribueix la planta que passa a disposar de tres dormitoris dobles, un bany general, un pas i una amplia sala destinada a estar i menjador. Es completa la planta amb un traster per instal·lacions tècniques accessibles des de l’exterior i es projecte una terrassa descoberta a la part posterior comunicant amb la resta de la finca que es destina a jardí i espai lliure. En el parament de façana de planta baixa s’obren i es modifiquen les obertures, d’acord amb la distribució interior. 
 
-Página **10** de **24**
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 No s’actua en la planta existent. No es varia l’edificabilitat ni l’ocupació existents. 
 
@@ -374,11 +355,9 @@ _Quart.-_ Comunicar a l’interessat que el termini per iniciar les obres serà 
 
 _Cinquè.-_ Advertir a l’interessat que si en el transcurs d’algun dels dos terminis sense haver començat les obres o bé sense haver-les acabat, comportarà la caducitat de la present llicència. Havent caducat la llicència, les obres no es podran iniciar ni prosseguir si no se’n demana i se n’obté una de nova. 
 
-Página **11** de **24**
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 _Sisè_ .- Advertir que les condicions generals per a la present comunicació d’obra són les següents: 
 
@@ -404,11 +383,9 @@ _Sisè_ .- Advertir que les condicions generals per a la present comunicació d�
 
 **11** - El davant de la casa o del solar on es realitzin les obres de nova construcció, o que afectin la façana o part anterior de la coberta, es tancaran sempre amb un **clos de protecció** , de fusta, maó o metàl·lic, que no impedeixi el trànsit públic. Les **bastides** hauran de reunir les condicions mínimes de seguretat previstes en la legislació vigent. 
 
-Página **12** de **24**
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 **12** - El contractista serà l’únic responsable que el personal que intervé a l’obra, es trobi emparat per les prestacions de la **seguretat social** així com també de les mesures de seguretat que s’ha de prendre en la seva execució. 
 
@@ -438,11 +415,9 @@ _“El termini per iniciar les obres serà d’un mes a partir de la data de not
 
 Consta informe  emès pel secretari municipal en data  23 de gener de 2018. 
 
-Página **13** de **24**
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 De la documentació que integra l'expedient s'infereix que l'actuació projectada és correcta i ajustada a dret  per tal com s'adequa plenament a les prescripcions i requisits exigits per  les vigents Normes Subsidiàries de Planejament de les Preses, aprovades definitivament per la Comissió Territorial d’Urbanisme de Girona en data 4 de desembre de 2002 (i Text refós aprovat pel Ple municipal en data 29 d’abril de 2003 i aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004. 
 
@@ -468,11 +443,9 @@ _Sisè_ .- Advertir que les condicions generals per a la present comunicació d�
 
 **1** - La llicència s’atorga fent **excepció del dret de propietat i sense perjudici de tercers** , i sens perjudici de les autoritzacions necessàries d’acord amb la legislació sectorial. 
 
-Página **14** de **24**
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 **2** - L’execució de les obres que empara la present llicència, amb tot allò no regulat expressament en aquestes condicions generals i a les particulars, s’haurà d’adaptar el que estableixen la llei i les ordenances Municipals. Aquesta llicència no eximeix el sol·licitant d’obtenir d’altres administracions, les llicències que legalment corresponguin. 
 
@@ -498,11 +471,9 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 1
 
 **13** - L’import dels drets que aquesta llicència pot comportar, l’interessat haurà d’ingressar-lo a la **dipositaria municipal** abans del dia 20 del mes següent al d’aquesta notificació, en conformitat en el que disposa el reglament general de 
 
-Página **15** de **24**
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 recaptació, sense perjudici d’aplicació dels recàrrecs de pròrroga i apressament consegüents si no ho efectua en l’esmentat termini. 
 
@@ -530,11 +501,9 @@ _D’acord amb l’article 43 del Pla especial de la Zona Volcànica, on es recu
 
 _L’esmentat Pla especial del Bosc de Tosca es troba en fase avançada de redacció i inclourà nova regulació pel que fa a les característiques constructives dels tancament de finques i terrenys. L’esmentat document serà sotmès properament a la pertinent tramitació._ 
 
-Página **16** de **24**
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 _D’altra banda, no s’han localitzat antecedents relatius a la tramitació i eventual autorització per a la construcció del portal i la tanca existents, aquesta darrera construïda de forma incorrecta i deficient directament sobre el mur de pedra seca._ 
 
@@ -568,11 +537,9 @@ _Segon._ Comunicar el present acord a la interessada, amb trasllat de l’inform
 
 _Tercer._ Comunicar el present acord al Parc Natural de la Zona Volcànica de la Garrotxa. 
 
-Página **17** de **24**
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 ## **12.3 Proposta d'aprovació de les liquidacions complementàries, per la revisió cadastral 2017, dels padrons d'IBI dels exercicis 2014, 2015, 2016 i 2017 i del padró d'IRUS 2017.** 
 
@@ -603,11 +570,9 @@ Vista la sol·licitud presentada per:
 |1-2018-000142-1|18/01/2018<br>[...]|
 
 
-Página **18** de **24**
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 Vist que es sol·licita l’exempció per tenir un grau de discapacitat declarat igual o superior al 33% de l’Impost de vehicles de tracció mecànica (IVTM) dels turismes següents: 
 
@@ -643,11 +608,9 @@ _Tercer.-_ Notificar el present acord a l’interessat.
 
 **12.5 Proposta d'aprovació d'una llicència d'ocupació temporal de les naus 3 i 4 del Centre d'Empreses a favor de l'empresa Auttin, SC.** 
 
-Página **19** de **24**
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 Mitjançant instància amb registre d’entrada núm. 01/2018 de data 02/01/2018, el Sr. MCP, amb NIF núm. […], en representació de l’empresa AUTTIN, SC, amb NIF núm. J55226591, manifesta que per raó de la llicència d’ocupació temporal atorgada per l’Ajuntament en data 1 d’abril de 2015 ve ocupant la a nau núm. 3 del Centre d’Empreses. Que l’evolució de l’empresa AUTTIN, SC, és favorable i que havent tingut coneixement que el cessionari de la nau 4 té intenció de deixar l’activitat, és del seu interès ampliar o realitzar un nou conveni per tal de disposar de les dues naus (3 i 4), en les condicions establertes al conveni de cessió signat l’any 2015, a partir del dia 1 de febrer de 2018. 
 
@@ -669,11 +632,9 @@ Vist que en el Pressupost de la Corporació de l’exercici 2018, al capítol IV
 
 Vista la sol·licitud presentada per la senyora OAA, en data 18 de gener de 2018 (REN núm. 140/2018), on fa petició d’un ajut per a la inscripció de l’equip PAS A PAS, a la marxa solidària Trailwalker de Girona 2018, organitzada per Oxfam Intermon i que destina tots els diners recollits a projectes de cooperació, acció humanitària, comerç just i sensibilització a més de 90 països de tot el món. 
 
-Página **20** de **24**
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 Vista l’existència de crèdit suficient, adequat i contret a l’aplicació pressupostària núm. 334.48912 del Pressupost de despeses de la Corporació per l’exercici 2018. 
 
@@ -712,11 +673,9 @@ Una vegada revisat el llistat de preus que es venen aplicant a aquest col·lecti
 |Cafè|1,00|
 
 
-Página **21** de **24**
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 |Tallat|1,10|
 |---|---|
@@ -751,11 +710,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 _Primer_ .- Aprovar la sol·licitud formulada per la Sra. SLZ, adjudicatària del servei de bar-cafeteria i punt d’informació turística al bar “Pati de ca les Monges” i modificar l’Annex 2 del plec de clàusules tècniques que regeixen la concessió d’acord amb el quadre contingut al cos de la present resolució. 
 
-Página **22** de **24**
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 _Segon_ .- Comunicar aquest acord a la Sra. SLZ. 
 
@@ -789,11 +746,9 @@ _Quart_ .- Convalidar aquesta resolució en la propera sessió plenària.
 
 ## **13. Precs i preguntes.** 
 
-Página **23** de **24**
 
 <!-- pàgina 24 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2018/2, de data 24/01/2018 19:30:00_ 
 
 No hi ha precs ni preguntes. 
 
@@ -803,5 +758,4 @@ Vist i plau En dono fe L’ALCALDE SECRETARIA INTERVENCIÓ Pere Vila Frigola Raf
 
 Les Preses, data de la signatura electrònica. 
 
-Página **24** de **24**
 

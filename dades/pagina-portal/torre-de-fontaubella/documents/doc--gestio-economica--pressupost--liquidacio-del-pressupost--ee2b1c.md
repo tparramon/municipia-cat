@@ -71,8 +71,6 @@ I finalment, s’ajusta per l’anualitat teòrica de 0,00 €, obtenint un esta
 El total de romanents de crèdits és de 531.629,61 €. D’aquests crèdits n’hi ha d’ incorporació obligatòria per import de 402.382,94 euros i dels d’incorporació voluntària se n’incorporaran 7.304,27. Es detallen a l’ANNEX 11 a) els crèdits d’ incorporació obligatòria i voluntària. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 3 -->
@@ -104,8 +102,6 @@ Compleix la regla de la despesa amb un marge de 62.334,25 € i una variació de
 ## **4.10.1. Deute públic:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 4 -->
@@ -137,8 +133,6 @@ Veure ANNEX 15.
 ## **4.12. Informe anual dels comptes justificatius dels pagaments a justificar i bestretes de caixa fixa** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 5 -->
@@ -166,8 +160,6 @@ Veure ANNEX 17.
 3. L’article 93.2 del RD 500/1990 determina que, a conseqüència de la liquidació del pressupost, s’hauran de determinar els drets pendents de cobrament i les obligacions pendents de pagament el 31 de desembre, el resultat pressupostari de l’exercici, els romanents de crèdit i el romanent de tresoreria per a despeses generals. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 6 -->
@@ -185,8 +177,6 @@ ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 9. L’article 32 de la Llei orgànica 2/2012, de 27 d’abril, d’Estabilitat pressupostària i sostenibilitat financera (LOEPSF, en endavant) estableix que si la liquidació se situa en superàvit, aquest es destinarà a reduir el nivell d’ endeutament net. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 7 -->
@@ -210,8 +200,6 @@ ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 **Primer.** Aprovar la liquidació del pressupost de l’exercici 2025. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 8 -->
@@ -233,8 +221,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 ## **Signat electrònicament** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 9 -->
@@ -267,8 +253,6 @@ AJUNTAMENT DE **LA TORRE DE FONTAUBELLA**
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 10 -->
@@ -279,8 +263,6 @@ AJUNTAMENT DE **LA TORRE DE FONTAUBELLA**
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 11 -->
@@ -313,8 +295,6 @@ AJUNTAMENT DE **LA TORRE DE FONTAUBELLA**
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 12 -->
@@ -325,8 +305,6 @@ AJUNTAMENT DE **LA TORRE DE FONTAUBELLA**
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 13 -->
@@ -337,8 +315,6 @@ ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 14 -->
@@ -348,8 +324,6 @@ AJUNTAMENT DE **LA TORRE DE FONTAUBELLA**
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 15 -->
@@ -359,15 +333,11 @@ AJUNTAMENT DE **LA TORRE DE FONTAUBELLA**
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 16 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 17 -->
@@ -378,15 +348,11 @@ ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 18 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 19 -->
@@ -407,8 +373,6 @@ ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 > C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 20 -->
@@ -419,8 +383,6 @@ AJUNTAMENT DE **LA TORRE DE FONTAUBELLA**
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 21 -->
@@ -459,8 +421,6 @@ ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 22 -->
@@ -509,8 +469,6 @@ ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 23 -->
@@ -537,8 +495,6 @@ ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 24 -->
@@ -549,8 +505,6 @@ AJUNTAMENT DE **LA TORRE DE FONTAUBELLA**
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 25 -->
@@ -585,8 +539,6 @@ AJUNTAMENT DE **LA TORRE DE FONTAUBELLA**
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 26 -->
@@ -597,8 +549,6 @@ AJUNTAMENT DE **LA TORRE DE FONTAUBELLA**
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 27 -->
@@ -656,15 +606,11 @@ AJUNTAMENT DE **LA TORRE DE FONTAUBELLA**
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 28 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 29 -->
@@ -689,15 +635,11 @@ AJUNTAMENT DE **LA TORRE DE FONTAUBELLA**
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 30 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 31 -->
@@ -712,15 +654,11 @@ No consten resolucions adoptades per la presidència de l’entitat local contr�
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 32 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 33 -->
@@ -734,15 +672,11 @@ No consten anomalies detectades en matèria d’ingressos.
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 34 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 35 -->
@@ -771,15 +705,11 @@ ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 > C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 36 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 37 -->
@@ -793,15 +723,11 @@ Durant l’exercici 2025 no s’han produït pagaments a justificar.
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 38 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 
 <!-- pàgina 39 -->
@@ -815,7 +741,5 @@ Durant l’exercici 2025 no s’han produït bestretes de caixa fixa.
 C/ Major, 1 · 43774 · LA TORRE DE FONTAUBELLA . Tel. 977 83 06 15 · Web: www.tfontaubella.altanet.org · Correu-e: aj.tfontaubella@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBERT SABATÉ RULL - DNI ** (TCAT) el dia 04/03/2026 a les 13:13:57
 ```
 

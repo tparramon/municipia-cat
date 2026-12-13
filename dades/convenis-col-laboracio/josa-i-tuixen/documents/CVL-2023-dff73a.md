@@ -90,8 +90,6 @@ Marta Poch Massegu (21/02/2023 16:34) O La Seu d'Urgell — Tel. 973 353 112 —
 
 12.
 
-Consell Comarcal
-de l'Alt Urgell
 
 Distribuir aquests fons considerant com a criteri principal el nombre d'infants
 potencialment beneficiaris en cadascun dels territoris perceptors. Aquest factor es
@@ -149,8 +147,6 @@ Passeig Joan Brudieu, 15 — 25700 La Seu d'Urgell — Tel. 978 358 112 — Fax:
 
 <!-- pàgina 3 -->
 
-Consell Comarcal
-de l'Alt Urgell
 
 L'objecte d'aquest conveni és definir la cooperació interadministrativa i econòmica entre el
 Consell Comarcal de l'Alt Urgell i l'Ajuntament de de Josa i Tuixén per la implementació de
@@ -195,12 +191,9 @@ El certificat es presentarà al Consell Comarcal de l'Alt Urgell via registre am
 de gener del 2023 (o 28 de gener del 2024). l en tot cas, estant subjectes a la sol-licitud de
 documentació del Consell Comarcal de l'Alt Urgell i/o del Departament d'Igualtat i Feminismes.
 
-Passeig Joan Brudieu, 15 — 25700 La Seu d'Urgell — Tel. 978 358 112 — Fax: 978 8352 788 — vvvvvv.alturgell.cat
 
 <!-- pàgina 4 -->
 
-Consell Comarcal
-de l'Alt Urgell
 
 En el cas d'un control financer a posteriori per part del Departament d'Igualtat i Feminismes,
 l'Ajuntament de Josa i Tuixén com a administració beneficiària haurà d'aportar els justificants i la
@@ -225,4 +218,3 @@ Signen aquest document en duplicat exemplar i a un efecte en el lloc i data més
 
 El president L'alcalde/essa
 
-Passeig Joan Brudieu, 15 — 25700 La Seu d'Urgell — Tel. 978 358 112 — Fax: 978 8352 788 — vvvvvv.alturgell.cat

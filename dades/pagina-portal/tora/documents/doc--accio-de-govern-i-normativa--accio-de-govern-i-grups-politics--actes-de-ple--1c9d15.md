@@ -86,7 +86,6 @@ S’aprova per unanimitat dels assistents.
 
 **Acord:** De conformitat amb el que estableix l’article 110.3 del Decret Legislatiu 2/2003, es dóna per llegida i s’aprova l’acta de referència amb la inclusió de les correccions esmentades en el seu redactat definitiu. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -122,7 +121,6 @@ _I de l’altra, el Sr. Xavier Casoliva Pla, president del Consell Comarcal de l
 
 **_Segon.-_** _Que actualment hi ha diversos serveis que es presten als ajuntaments que són deficitaris, és a dir no compten amb finançament procedent de cap administració i els preus públics que s’apliquen no cobreixen el cost. Aquestes serveis són els de premsa i comunicació, turisme i cultura, biblioteca comarcal, promoció econòmica i serveis tècnics (inclou noves tecnologies i protecció civil)._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -154,7 +152,6 @@ _L’Ajuntament de Torà podrà sol·licitar al Consell Comarcal la prestació d
 
 # **_TERCER.- DURADA_** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -196,7 +193,6 @@ _c) El Decret 179/1995, de 13 de juny, pel qual s’aprova el Reglament d’obre
 
 _d) La resta  normativa vigent en matèria de procediment, règim jurídic i de règim local aplicable als ens locals de Catalunya_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -249,7 +245,6 @@ _Annex número 1 - Ajuntament de Torà_
 |_Carnets emesos per municipi _|_13 _|_novembre de 2016_|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -298,7 +293,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 - 2.-  Amb data 23 de gener de 2017, es va emetre per Intervenció informi sobre els aspectes 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -338,7 +332,6 @@ Per tot, l’exposat es proposa al Ple de la Corporació adoptar els següents *
 
 # **Intervencions i opinions:** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -366,7 +359,6 @@ El Sr. Alcalde diu que el seu grup votarà a favor no perquè el Consell Comarca
 
 # **Nombre de regidors presents durant la votació: 8 Vots a favor: 8** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -398,7 +390,6 @@ _ASSOCIACIÓ DE PROPIETARIS FORESTALS REBROT, representada pel President, Antoni
 
 _Vist que en data de 28 d’abril de 2003 es va formalitzar un conveni marc de 25 anys de col·laboració entre el Consorci Agència Local de Desenvolupament Forestal, l’Associació de_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -428,7 +419,6 @@ _Per tot això, les parts signants del conveni esmentat, de comú acord, i recon
 
 _Primer: Modificar, els pactes vuitè i novè del Programa Anual 2016 per a l’execució del Pla Marc de Restauració i Millora Forestal de l’Associació de Propietaris Forestals Rebrot._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -460,7 +450,6 @@ _Per tot l’exposat, es proposa al Ple de la corporació,_
 
 **_SEGON.-_** _Notificar el present acord a les entitats signants del Conveni Marc: la Diputació de Barcelona, l’Associació de Propietaris Forestals Rebrot i als ajuntaments de Cardona, Castellfollit de Riubregós, La Molsosa, Llobera, Pinós i  Riner_ **_._** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -488,7 +477,6 @@ _Vista la Resolució d’alcaldia núm. 21/2017, de data 24 de febrer de 2017._
 
 _Atès que és considera competència plenària l’adopció d’acords en aquesta matèria, la qual amb caràcter urgent va ser aprovat per l’alcaldia, es considera necessari sotmetre aquesta resolució a ratificació del Ple de l’Ajuntament, d’acord amb el que preveuen els articles 22.2 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local (LRBRL); i 52.2 del Decret legislatiu 2/2003, de 28 d’abril, pel què s’aprova el Text refós de la Llei municipal i de règim local de Catalunya (TRLMRLC)._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -520,7 +508,6 @@ _En base als antecedents i preceptes legals esmentats,_ **_RESOLC:_**
 
 # **Intervencions i opinions:** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -552,7 +539,6 @@ _Per aquest motiu, en el cas català, la Direcció General de Cultura Popular, A
 
 _S’entén per patrimoni cultural immaterial, segons la UNESCO, les pràctiques, les representacions, els coneixements, les habilitats, els instruments, els objectes i els espais culturals associats que les comunitats, els grups i els individus reconeixen com a part del seu llegat cultural i d’un patrimoni que s’ha transmès de generació en generació i que cal conservar._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -588,7 +574,6 @@ La Sra. Mercè VALLS i QUEROL, diu que el pas següent a la presentació de la i
 
 El Sr. Alcalde respon que estan barrejant coses perquè la Torre de Vallferosa no és de pedra seca. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 17 -->
 
@@ -620,7 +605,6 @@ _Entre els drets essencials i inalienables de les societats democràtiques, es r
 
 _Posem de manifest que la voluntat d’expressió de les catalanes i dels catalans mitjançant un referèndum és majoritària i transversal; i congruent amb la determinació cívica, pacífica i democràtica que han expressat les multitudinàries mobilitzacions de la societat organitzada a favor del seu dret a decidir._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 18 -->
 
@@ -650,7 +634,6 @@ _Per tot això, els grups municipals d’Esquerra Republicana de Catalunya – A
 
 **_Primer.-_** _Manifestar l’adhesió al PACTE NACIONAL PEL REFERÈNDUM._ **_Segon.-_** _Subscriure el contingut del Manifest PACTE NACIONAL PEL REFERÈNDUM._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 19 -->
 
@@ -682,7 +665,6 @@ _Evidentment, aquest ús extensiu i intensiu de les tecnologies de la informaci�
 
 _Com que tots aquests reptes han de ser impulsats de manera compartida i coordinada pel conjunt de les Administracions Públiques de Catalunya, el Govern de la Generalitat de Catalunya, les_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 20 -->
 
@@ -714,7 +696,6 @@ En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d�
 
 El Sr. Alcalde diu que aquesta moció està avalada per l’ACM, Localret i Federació de municipis de Catalunya (FMC), i és per evitar que parts del territori es quedin sense connexió a internet ràpid, 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 21 -->
 
@@ -746,7 +727,6 @@ En virtut d’aquest canvi normatiu, es va dictar la Resolució d’alcaldia nú
 
 - _1.1. El passat 24 de maig de 2015 van tenir lloc les eleccions locals i el nou Ajuntament es va constituir en sessió pública del dia 13 de juny._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 22 -->
 
@@ -778,7 +758,6 @@ En sessió plenària de data 8 d’abril de 2016 es dóna compte al Ple d’aque
 
 En data 22 d’abril de 2016 es publica en el BOPL núm. 77 la designació del nou tresorer, aquest edicte també va estar exposat en l’e-tauler de la seu electrònica de l’Ajuntament així com en el taulell d’anuncis de l’Ajuntament. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 23 -->
 
@@ -819,7 +798,6 @@ S’adjunta la relació de decrets pendents de donar-ne compte al Ple:
 |14/2017|06/02/2017|Aprovació de la memòria tècnica valorada GFS 2016. Camins|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 24 -->
 
@@ -863,7 +841,6 @@ El Sr. Alcalde li respon que el primer correspon a una compensació de taxes i e
 
 El Sr. Alcalde informa al Ple que dimecres 1 de març es va estar al Parlament pel tema del canvi de comarca amb el Sr. Joan Garriga diputat de la CUP. El dia 13 de febrer es va enviar una petició de reunió tant a la CUP com a JUNTS PEL SÍ, aquests últims no han dit res. La setmana vinent el Sr. Joan Garriga parlarà amb el Sr. Marc Solsona i el Sr. Sanglas de Junts pel Sí. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 25 -->
 
@@ -895,7 +872,6 @@ El Sr. Màrius CODINA i CLOSA, regidor no adscrit, pregunta si hi ha novetats de
 
 Entren en un debat el Sr. Alcalde, el regidor Sr. Màrius Codina i Closa i el regidor Sr. Joan CLOSA VILADRICH, regidor del grup municipal d’Esquerra Republicana de Catalunya – Acord Municipal (ERC-AM  sobre l’assegurança del conjunt monumental de Vallferosa. L’Alcalde i el regidor el Sr. JOAN Closa i Viladrich diuen que s’han revisat totes les pòlisses, entre elles les de responsabilitat civil de la Torre de Vallferosa ara està assegurada, en resposta a això el regidor el Sr. Màrius Codina Closa manifesta que ell en la legislatura passada va insistir molt en què estigués assegurat , desconeix si n’estava o no, s’afegeix en la 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 26 -->
 
@@ -937,5 +913,4 @@ Núria CASTELLÀ i GOU
 
 Magí COSCOLLOLA i ANDREU 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

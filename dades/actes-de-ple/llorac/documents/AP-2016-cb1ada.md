@@ -98,7 +98,6 @@ DECRET DE L'ALCALDIA: 08/16
 
 1.5 Elaborada la liquidació del pressupost de l'exercici 2015 a 31 de desembre del mateix exercici, s'obté el següent resultat: 
 
-Pág. 2 de 20
 
 <!-- pàgina 3 -->
 
@@ -145,7 +144,6 @@ Pág. 2 de 20
 |**DEUTORS PENDENT DE COBRAMENT:**|772814,43|
 
 
-Pág. 3 de 20
 
 <!-- pàgina 4 -->
 
@@ -206,7 +204,6 @@ Exercici Comptable: <mark>2015</mark>
 
 El total de romanents de crèdit ascendeix a 0,00 €. 
 
-Pág. 4 de 20
 
 <!-- pàgina 5 -->
 
@@ -248,7 +245,6 @@ A fi de determinar si l'entitat local, en termes consolidats, compleix amb la Re
 
 La despesa computable de l'exercici 2015 serà la no financera,  exclosos els interessos del deute, la part de la despesa finançada amb fons finalistes procedents d’Administracions Públiques i transferències vinculades als sistemes de finançament de les Corporacions Locals, les despeses finançades amb superàvit de la liquidació i, si escau, aplicarem els ajustos que estableix la tercera edició de la “Guia per la determinació de la Regla de la despesa de l’article 12 de la Llei 2/2012 Orgànica d’estabilitat pressupostària i sostenibilitat financera per a les Corporacions Locals”, de la IGAE. 
 
-Pág. 5 de 20
 
 <!-- pàgina 6 -->
 
@@ -283,7 +279,6 @@ Aquest resultat el compararem amb l'obtingut en la liquidació del 2014 a la qua
 |-Pagaments per transferències (i altresoperacions<br>internes) a altresens que integren la Corporació Local||0,00|
 
 
-Pág. 6 de 20
 
 <!-- pàgina 7 -->
 
@@ -326,7 +321,6 @@ FONAMENTS DE DRET
 
 1. La liquidació posa de manifest, respecte al pressupost de despeses i per a cada partida pressupostària, els crèdits inicials, les seves modificacions i els crèdits definitius, les despeses autoritzades i compromeses, les obligacions reconegudes, els pagaments ordenats i els realitzats. 
 
-Pág. 7 de 20
 
 <!-- pàgina 8 -->
 
@@ -358,7 +352,6 @@ del Sistema Europeu de Comptes i l’informe de la intervenció d’avaluació d
 
 7. S'ha complert el que estableixen els articles 92 a 105 del RD 500/1990, de 20 d'abril, segons el qual es desenvolupa la Llei d’hisendes locals, en matèria de pressupostos. 
 
-Pág. 8 de 20
 
 <!-- pàgina 9 -->
 
@@ -392,7 +385,6 @@ Ambdues parts, en la representació que cadascuna exerceix.
 
 **Segon.-** Els municipis han de prestar el servei de proveïment domiciliari d’aigua potable segons l’art. 25.2 c) i 26.1 a) Llei 7/1985, de 2 de abril, reguladora de les bases de règim local. 
 
-Pág. 9 de 20
 
 <!-- pàgina 10 -->
 
@@ -422,7 +414,6 @@ L’objecte del present Conveni és establir el contingut de l’encàrrec de ge
 
 La fase d’implantació de dades, per tal d’incorporar els sistemes d’abastament i gestió al SINAC, no és objecte de preu públic per part de la Diputació de Tarragona. 
 
-Pág. 10 de 20
 
 <!-- pàgina 11 -->
 
@@ -460,7 +451,6 @@ La Diputació de Tarragona informarà a l’Ajuntament de qualsevol incidència 
 
 Per a l’execució de les tasques objecte de l’encàrrec de gestió, l’Ajuntament de Llorac,  es compromet a: 
 
-Pág. 11 de 20
 
 <!-- pàgina 12 -->
 
@@ -500,7 +490,6 @@ Autoritzada per part de l’autoritat sanitària la zona de l’abastament, l’
 
 L’Ajuntament també caldrà que obligui al laboratori que contracti per l’elaboració de les analítiques d’aigua potable que estigui registrat i reconegut pel SINAC. A més el laboratori ha d’estar en disposició d’oferir les dades analítiques en els fitxers d’intercanvi, en el format .xml, que SINAC ha descrit i estandarditzat. 
 
-Pág. 12 de 20
 
 <!-- pàgina 13 -->
 
@@ -534,7 +523,6 @@ La cessació de l’encàrrec de gestió requereix l’adopció de la correspone
 
 La naturalesa d'aquest acord de col·laboració és administrativa i, en el supòsit de litigi entre les parts, seran competents per a resoldre en darrera instància els conflictes i incidències que puguin suscitar-se, els òrgans de l’ordre jurisdiccional contenciós administratiu. 
 
-Pág. 13 de 20
 
 <!-- pàgina 14 -->
 
@@ -577,7 +565,6 @@ El Sr. Xavier Salvadó i Vives actua com a secretari de l’Organisme Autònom d
 
 Les parts es reconeixen la capacitat legal suficient per a l’eficàcia d’aquest Conveni que subscriuen. 
 
-Pág. 14 de 20
 
 <!-- pàgina 15 -->
 
@@ -609,7 +596,6 @@ L’Objecte d’aquest document és establir els termes de col·laboració entre
 
 L’Ajuntament de Llorac, proposarà els espais, instal·lacions i edificis públics municipals per tal que l’OAD pugui desenvolupar el projecte de Servei de millora i embelliment dels <u>espais i edificis públics dels municipis de la comarca.</u> 
 
-Pág. 15 de 20
 
 <!-- pàgina 16 -->
 
@@ -651,7 +637,6 @@ Seguidament i per unanimitat dels senyors reunits, s’acorda:
 
 **Segon.** Autoritzar al senyor alcalde de l’Ajuntament per a la signatura del referit conveni. 
 
-Pág. 16 de 20
 
 <!-- pàgina 17 -->
 
@@ -679,7 +664,6 @@ En data 27 de novembre de 2015, s’ha fet una declaració expressa per part del
 
 - Vist el  corresponent informe tècnic valoratiu favorable, dels suggeriments presentats, els quals correspon al Ple acceptar o no en l’acord d’aprovació inicial. 
 
-Pág. 17 de 20
 
 <!-- pàgina 18 -->
 
@@ -713,7 +697,6 @@ En data 2 de març de 2016, s’emet l’informe d’Intervenció relatiu a l’
 
 2.2.3. Els principals supòsits en els quals es basen les esmentades projeccions d'ingressos i despeses. 
 
-Pág. 18 de 20
 
 <!-- pàgina 19 -->
 
@@ -760,7 +743,6 @@ Per tant, proposo que s’acordi:
 |**Despesesfinanceres**|**0**|**0**|**0**|**0**|**0**|
 
 
-Pág. 19 de 20
 
 <!-- pàgina 20 -->
 
@@ -792,4 +774,3 @@ Vist-i-plau                                                                     
 
 Santiago Trilla Guim                                                              M. Carme Valls Cabestany 
 
-Pág. 20 de 20

@@ -56,7 +56,6 @@ Un cop el secretari ha comprovat l’existència del quòrum que cal perquè es 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6d92889e-7e8f-412f-abe1-efbbbf2829fd Origen: Administració Identificador document original: ES_L01081000_2023_2441797 Data d'impressió: 27/10/2023 12:58:33 Pàgina 2 de 17 
 
-EXPEDIENT X2023002513 
 
 ÒRGAN SECRETARIA SIGNATURES 1.- JOSE JIMENEZ MUÑOZ (TCAT), 27/10/2023 11:50 2.- Jordi Xena Ibañez (TCAT), 27/10/2023 11:59 
 
@@ -95,7 +94,6 @@ _Aquesta alcaldia proposa al Ple de l’ajuntament l’adopció dels acords seg�
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023002513 
 
 Codi Segur de Verificació: 6d92889e-7e8f-412f-abe1-efbbbf2829fd Origen: Administració Identificador document original: ES_L01081000_2023_2441797 Data d'impressió: 27/10/2023 12:58:33 Pàgina 3 de 17 
 
@@ -201,7 +199,6 @@ SIGNATURES 1.- JOSE JIMENEZ MUÑOZ (TCAT), 27/10/2023 11:50 2.- Jordi Xena Ibañ
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023002513 
 
 SECRETARIA 
 
@@ -254,7 +251,6 @@ _Ordenança Fiscal núm. 10 Reguladora de la Taxa per la prestació del servei d
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023002513 
 
 SECRETARIA 
 
@@ -421,7 +417,6 @@ _1. Les tarifes que cal aplicar són les següents:_
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023002513 
 
 SECRETARIA 
 
@@ -467,7 +462,6 @@ _Durant el període d’exposició pública de les Ordenances, els qui tinguin u
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6d92889e-7e8f-412f-abe1-efbbbf2829fd Origen: Administració Identificador document original: ES_L01081000_2023_2441797 Data d'impressió: 27/10/2023 12:58:33 Pàgina 10 de 17 
 
-EXPEDIENT X2023002513 
 
 ÒRGAN SECRETARIA SIGNATURES 1.- JOSE JIMENEZ MUÑOZ (TCAT), 27/10/2023 11:50 2.- Jordi Xena Ibañez (TCAT), 27/10/2023 11:59 
 
@@ -504,7 +498,6 @@ _L'objecte d'aquesta modificació puntual de planejament general és el de possi
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6d92889e-7e8f-412f-abe1-efbbbf2829fd Origen: Administració Identificador document original: ES_L01081000_2023_2441797 Data d'impressió: 27/10/2023 12:58:33 Pàgina 11 de 17 
 
-EXPEDIENT X2023002513 
 
 ÒRGAN SECRETARIA SIGNATURES 1.- JOSE JIMENEZ MUÑOZ (TCAT), 27/10/2023 11:50 2.- Jordi Xena Ibañez (TCAT), 27/10/2023 11:59 
 
@@ -535,7 +528,6 @@ _S'ha redactat el document corresponent per part dels serveis tècnics municipal
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6d92889e-7e8f-412f-abe1-efbbbf2829fd Origen: Administració Identificador document original: ES_L01081000_2023_2441797 Data d'impressió: 27/10/2023 12:58:33 Pàgina 12 de 17 
 
-EXPEDIENT X2023002513 
 
 ÒRGAN SECRETARIA SIGNATURES 1.- JOSE JIMENEZ MUÑOZ (TCAT), 27/10/2023 11:50 2.- Jordi Xena Ibañez (TCAT), 27/10/2023 11:59 
 
@@ -645,7 +637,6 @@ _Aquesta suspensió es publicarà conjuntament amb l'aprovació inicial._
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6d92889e-7e8f-412f-abe1-efbbbf2829fd Origen: Administració Identificador document original: ES_L01081000_2023_2441797 Data d'impressió: 27/10/2023 12:58:33 Pàgina 14 de 17 
 
-EXPEDIENT X2023002513 
 
 ÒRGAN SECRETARIA SIGNATURES 1.- JOSE JIMENEZ MUÑOZ (TCAT), 27/10/2023 11:50 2.- Jordi Xena Ibañez (TCAT), 27/10/2023 11:59 
 
@@ -680,7 +671,6 @@ _Vist allò establert en el Decret 336/1988, de 17 d’octubre, pel qual s’apr
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 6d92889e-7e8f-412f-abe1-efbbbf2829fd Origen: Administració Identificador document original: ES_L01081000_2023_2441797 Data d'impressió: 27/10/2023 12:58:33 Pàgina 15 de 17 
 
-EXPEDIENT X2023002513 
 
 ÒRGAN SECRETARIA SIGNATURES 1.- JOSE JIMENEZ MUÑOZ (TCAT), 27/10/2023 11:50 2.- Jordi Xena Ibañez (TCAT), 27/10/2023 11:59 
 
@@ -725,7 +715,6 @@ _- Situació: Carrer de l'Institut cantonada amb passeig dels Esports_
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023002513 
 
 Codi Segur de Verificació: 6d92889e-7e8f-412f-abe1-efbbbf2829fd Origen: Administració Identificador document original: ES_L01081000_2023_2441797 Data d'impressió: 27/10/2023 12:58:33 Pàgina 16 de 17 
 

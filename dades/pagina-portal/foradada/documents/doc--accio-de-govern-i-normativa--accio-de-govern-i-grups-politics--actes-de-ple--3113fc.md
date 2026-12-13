@@ -62,7 +62,6 @@ L’acta de la sessió anterior ha estat distribuïda entre els membres del ple 
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 1.Es dóna compte al Ple dels decrets dictats per l’alcaldia, següents: 
@@ -93,7 +92,6 @@ _<u>AJUNTAMENT DE FORADADA</u>_
 
 <!-- pàgina 3 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>DECRET NÚM. 18 de 27 de febrer de 2015. Mitjançant el qual es resol:</u> 
@@ -130,7 +128,6 @@ No hi ha cap inconvenient per part dels regidors. S’accepta la proposta.
 
 <!-- pàgina 4 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 ## **3.  APROVAR LA MODIFICACIÓ DE CRÈDIT 04/2014.** 
@@ -163,7 +160,6 @@ Per tant,
 
 <!-- pàgina 5 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 ## 1/ Suplements de crèdit: 
@@ -207,7 +203,6 @@ Romanent líquid <u>de tresoreria no afectat i disponible: 5.413,63</u>
 
 <!-- pàgina 6 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Es sotmet a votació i s’aprova amb el vot favorable de QUATRE membres presents en la sessió dels CINC que legalment la composen; amb el següent detall: 
@@ -244,7 +239,6 @@ Tenint en compte que el dia **20 de febrer de 2015 va tenir entrada al registre 
 
 <!-- pàgina 7 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 ## vehicles, 
@@ -281,7 +275,6 @@ D’acord amb les competències atorgades per la llei,
 
 <!-- pàgina 8 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Es sotmeten a votació i es ratifiquen amb el vot favorable de QUATRE membres presents en la sessió dels CINC que legalment la composen; amb el següent detall: 
@@ -326,7 +319,6 @@ Tenint en compte que segons informe econòmic de secretària intervenció s’in
 
 <!-- pàgina 9 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>favorablement</u> la procedència de portar a terme la depuració de saldos dels comptes no pressupostaris, 
@@ -375,7 +367,6 @@ Es sotmet a votació i s’aprova amb el vot favorable de QUATRE membres present
 
 <!-- pàgina 10 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 **7. APROVAR EL CONVENI ENTRE L’AJUNTAMENT DE FORADADA I EL CONSELL COMARCAL DE LA NOGUERA EN MATÈRIA DE SERVEIS SOCIALS I ALTRES PROGRAMES RELATIUS AL BENESTAR SOCIAL I A POLÍTIQUES D’IGUALTAT.** 
@@ -400,7 +391,6 @@ Es sotmet a votació i s’aprova amb el vot favorable de QUATRE membres present
 
 <!-- pàgina 11 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 - Vots en contra: - 
@@ -442,7 +432,6 @@ Elaborada la liquidació del pressupost de l’exercici 2014 s’obté, a 31 de 
 
 <!-- pàgina 12 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 |**1. Exercici en curs:**||
@@ -490,7 +479,6 @@ Exercici Comptable:
 
 <!-- pàgina 13 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 # **AJUNTAMENT DE** FORADADA 
@@ -542,7 +530,6 @@ Exercici Comptable: 2014
 
 <!-- pàgina 14 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 ## **2.3. Compliment de la regla de la despesa** 
@@ -571,7 +558,6 @@ _<u>AJUNTAMENT DE FORADADA</u>_
 
 <!-- pàgina 15 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 |**- Despesa finançada amb**<br>**fons finalistes procedents de**<br>**la Unió Europea o d'altres**<br>**Administracions públiques**|**62.343,56**|**61.989,88**|
@@ -602,7 +588,6 @@ _<u>AJUNTAMENT DE FORADADA</u>_
 
 <!-- pàgina 16 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 ||**Nivellde deute viu**|**Import**|
@@ -648,7 +633,6 @@ L’article 21 de la LOEPSF,  estableix que les entitats locals que no hagin ass
 
 <!-- pàgina 17 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 net, sempre amb el límit del volum d'endeutament si aquest fos inferior a l'import del superàvit a destinar a la reducció del deute,  tenint en compte la nova disposició addicional sexta de la LOEPSF, on es regulen les regles especials per aquesta distribució i destí del superàvit. 
@@ -681,7 +665,6 @@ Vist que el camí de titularitat municipal, que va des de Montsonís fins a Arte
 
 <!-- pàgina 18 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Vist que hi ha informe del tècnic municipal on es recomana l’actuació urgent per garantir la seguretat dels usuaris del camí municipal. 
@@ -722,7 +705,6 @@ PROPOSO AL PLE:
 
 <!-- pàgina 19 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>Segon: Sol·licitar a la Diputació de Lleida faci una valoració econòmica de l’actuació</u> demanada pel camí municipal. 

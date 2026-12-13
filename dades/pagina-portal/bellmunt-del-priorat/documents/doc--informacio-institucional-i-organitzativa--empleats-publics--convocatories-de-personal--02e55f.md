@@ -222,7 +222,6 @@ Serà suficient amb l’aportació de la documentació adjunta en còpia simple,
 
 Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT 
 
-Telf. 977 83 00 28 
 
 aj.bellmunt@altanet.org
 
@@ -260,7 +259,6 @@ A tal fi hauran d’aportar el corresponent dictamen dels equips multiprofession
 
 Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT aj.bellmunt@altanet.org 
 
-Telf. 977 83 00 28
 
 <!-- pàgina 8 -->
 
@@ -292,7 +290,6 @@ Es publicaran el nom i cognoms de les persones aspirants admeses i excloses i el
 
 Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT aj.bellmunt@altanet.org 
 
-Telf. 977 83 00 28
 
 <!-- pàgina 9 -->
 
@@ -352,7 +349,6 @@ De cada sessió s’aixecarà Acta per la secretaria que especificarà les perso
 
 Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT aj.bellmunt@altanet.org 
 
-Telf. 977 83 00 28
 
 <!-- pàgina 11 -->
 
@@ -384,7 +380,6 @@ Queden exempts de la realització d’aquesta prova els aspirants que acreditin 
 
 Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT aj.bellmunt@altanet.org 
 
-Telf. 977 83 00 28
 
 <!-- pàgina 12 -->
 
@@ -419,7 +414,6 @@ _<u>Formació (màxim 2 punts):</u>_
 
 Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT 
 
-Telf. 977 83 00 28 
 
 aj.bellmunt@altanet.org
 
@@ -459,7 +453,6 @@ Un cop finalitzada la valoració del concurs de mèrits s’ha de fer pública a
 
 Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT aj.bellmunt@altanet.org 
 
-Telf. 977 83 00 28
 
 <!-- pàgina 14 -->
 
@@ -515,7 +508,6 @@ Mentre estigui constituïda, la Comissió de valoració està facultada per reso
 
 Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT 
 
-Telf. 977 83 00 28 
 
 aj.bellmunt@altanet.org
 
@@ -559,7 +551,6 @@ Primera **.** En tot allò no previst en aquestes bases s’ha d’aplicar la no
 
 Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT aj.bellmunt@altanet.org 
 
-Telf. 977 83 00 28
 
 <!-- pàgina 17 -->
 
@@ -577,7 +568,6 @@ Contra els actes i resolucions de la Comissió de valoració, en tant que es tra
 
 Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT aj.bellmunt@altanet.org 
 
-Telf. 977 83 00 28
 
 <!-- pàgina 18 -->
 
@@ -676,7 +666,6 @@ Si aquest tràmit està subjecte al pagament de la/es taxa/es corresponent/s mit
 
 Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT 
 
-Telf. 977 83 00 28 
 
 aj.bellmunt@altanet.org
 
@@ -693,7 +682,6 @@ Tarragona
 
 Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT aj.bellmunt@altanet.org 
 
-Telf. 977 83 00 28
 
 <!-- pàgina 21 -->
 
@@ -714,7 +702,6 @@ Telf. 977 83 00 28
 
 Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT 
 
-Telf. 977 83 00 28 
 
 aj.bellmunt@altanet.org
 
@@ -732,7 +719,6 @@ aj.bellmunt@altanet.org
 
 Pl. Miquel Muntané, 2 43738 BELLMUNT DEL PRIORAT 
 
-Telf. 977 83 00 28 
 
 aj.bellmunt@altanet.org
 

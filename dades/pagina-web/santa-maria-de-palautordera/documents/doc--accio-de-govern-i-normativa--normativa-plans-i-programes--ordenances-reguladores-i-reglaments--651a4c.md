@@ -73,16 +73,13 @@ Article 38. Infraccions. Article 39. Competència. Article 40. Règim general de
 
 **DISPOSICIÓ FINAL** 
 
-Ordenança reguladora de les terrasses 
 
 2
 
 <!-- pàgina 3 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
 
-c/e: ajuntament@smpalautordera.cat 
 
 ### **ANNEXES** 
 
@@ -110,15 +107,12 @@ Annex 9. Jardineres
 
 Annex 10. Documentació sol·licitud ocupació de via pública (establiments). 
 
-Ordenança reguladora de les terrasses 
 
 3
 
 <!-- pàgina 4 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
-c/e: ajuntament@smpalautordera.cat 
 
 
 ### **PREÀMBUL** 
@@ -137,15 +131,12 @@ L’objectiu d’aquesta ordenança és afavorir l’equilibri entre els usos de
 
 El municipi, en exercici de les seves competències regula l’ús especial dels béns de domini públic. Aquests estan sotmesos a una protecció especial que es basa en els principis constitucionals d’inalienabilitat, imprescriptibilitat i inembargabilitat. Amb aquesta finalitat, s’estableixen una sèrie de requisits per a la utilització dels béns i, especialment, el règim d’autorització prèvia per a l’ocupació dels espais d’ús públic. 
 
-Ordenança reguladora de les terrasses 
 
 4
 
 <!-- pàgina 5 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
-c/e: ajuntament@smpalautordera.cat 
 
 
 ### **CONCEPTES GENERALS** 
@@ -178,15 +169,12 @@ c/e: ajuntament@smpalautordera.cat
 
 - **Terrassa:** espai lliure degudament autoritzat i delimitat on s’ubiquen els elements bàsics i accessoris, vinculat i complementari a un establiment de restauració o assimilat situat en planta baixa o en altres situacions amb accés directe i exclusiu des de l’espai públic i on es duen a terme les mateixes activitats i s’ofereixen els mateixos productes que a l’establiment del qual depenen. 
 
-Ordenança reguladora de les terrasses 
 
 5
 
 <!-- pàgina 6 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
-c/e: ajuntament@smpalautordera.cat 
 
 
 - **Vela:** Tendal. <mark>Tros de lona o de tela molt forta que es posa en un lloc per a fer ombra, per a protegir-lo de la pluja, etc., cloure un espai.</mark> 
@@ -287,15 +275,12 @@ Sens perjudici d’aquelles que l’ajuntament pugui delimitar en el desenvolupa
 
 a) En voreres que disposin d’una amplada de menys de tres metres, excepte aquells casos en què, per circumstàncies excepcionals, previ informe dels serveis tècnics de l’ajuntament i sempre 
 
-Ordenança reguladora de les terrasses 
 
 8
 
 <!-- pàgina 9 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
-c/e: ajuntament@smpalautordera.cat 
 
 
 que, no es dificulti i quedi garantit el pas de vianants per la zona, es pugui concedir la corresponent autorització. 
@@ -328,7 +313,6 @@ Zona 3. Disseminats (resta del municipi). Annex núm. 4.
 
 5. Tant de dia com de nit, tant la implantació com la recollida del mobiliari es realitzarà amb el màxim silenci possible evitant l’arrossegament i colpeig del mobiliari i d’acord amb les disposicions establertes en l’Ordenança de convivència ciutadana, via pública i medi ambient. 
 
-Ordenança reguladora de les terrasses 
 
 9
 
@@ -396,7 +380,6 @@ Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 c/e: ajuntament@s
 
 6. El nombre d’ombrel·les autoritzades serà el que s’especifiqui en el corresponent permís municipal. No se’n podrà modificar l’ocupació ni incrementar-ne el nombre sense la corresponent autorització. 
 
-Ordenança reguladora de les terrasses 
 
 11
 
@@ -429,7 +412,6 @@ Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 c/e: ajuntament@s
 
 1. Només podrà ser autoritzada la instal·lació de les pèrgoles, vetlladors o estructures desmuntables especificades pels serveis tècnics de l’ajuntament que s’estableixen a l’Annex núm. 7 d’aquesta  ordenança. 
 
-Ordenança reguladora de les terrasses 
 
 12
 
@@ -458,15 +440,12 @@ Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 c/e: ajuntament@s
 
 2. Les tarimes o enrassats que s’autoritzin de manera excepcional, obligatòriament hauran de ser aquells que els serveis tècnics considerin més adients atenent a les circumstàncies especials de cada cas i informe favorable de la Policia Local. Les tarimes que es puguin autoritzar han d’anar destinades a compensar el possible desnivell de la via pública, sent aquestes de la mínima altura 
 
-Ordenança reguladora de les terrasses 
 
 13
 
 <!-- pàgina 14 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
-c/e: ajuntament@smpalautordera.cat 
 
 
 necessària, o bé, per anivellar la terrassa de l’establiment a la vorera quan aquesta ocupi zona d’estacionament de vehicles. 
@@ -499,15 +478,12 @@ necessària, o bé, per anivellar la terrassa de l’establiment a la vorera qua
 
 3. Els serveis tècnics de l’ajuntament, tenint en compte les circumstàncies i condicions de cada establiment, determinaran en cada cas, el nombre d’estufes que es podran utilitzar i el seu lloc d’ubicació. No se’n podrà modificar l’ocupació ni incrementar-ne el nombre sense la corresponent 
 
-Ordenança reguladora de les terrasses 
 
 14
 
 <!-- pàgina 15 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
-c/e: ajuntament@smpalautordera.cat 
 
 
 autorització. El nombre màxim d’estufes autoritzable està limitat segons la potència total instal·lada: 
@@ -536,15 +512,12 @@ autorització. El nombre màxim d’estufes autoritzable està limitat segons la
 
 2. Només es podran autoritzar anuncis d’informació de l’establiment, de menús, de cartes o de publicitat, sempre que, prèvia autorització de l’ajuntament, siguin tipus pissarra, faristol o “sandwich” i hauran de ser instal·lats dins l’ocupació de via pública autoritzada, havent-se de retirar a partir de l’hora de tancament de l’activitat de la terrassa. 
 
-Ordenança reguladora de les terrasses 
 
 15
 
 <!-- pàgina 16 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
-c/e: ajuntament@smpalautordera.cat 
 
 
 3. Per a qualsevol utilització a la zona d’ocupació d’algun tipus de mobiliari o d’element diferent dels especificats en aquesta  ordenança, s’haurà de realitzar una sol·licitud específica a l’ajuntament, el qual podrà denegar la seva utilització si les circumstàncies del lloc així ho aconsellen. 
@@ -575,15 +548,12 @@ c/e: ajuntament@smpalautordera.cat
 
 3. La instal·lació es podrà autoritzar a establiments comercials dins el seu espai central, quan no ho permeti la vorera i l’aparcament frontals, encara que s’hagi de creuar una calçada de trànsit rodat, previ informe de l’Àrea competent i criteri de la Policia Local. No es permetrà en carrers de doble sentit de circulació o amb més d’un carril per a trànsit rodat. 
 
-Ordenança reguladora de les terrasses 
 
 16
 
 <!-- pàgina 17 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
-c/e: ajuntament@smpalautordera.cat 
 
 
 4. La instal·lació d’elements de cobertura, s’autoritzarà tenint en compte la possibilitat d’optar entre un o altre en atenció a la ubicació de l’establiment dins el plànol de delimitació de zones de l’Annex núm. 1 d’aquesta  ordenança. 
@@ -614,15 +584,12 @@ No s’autoritzarà cap ocupació temporal davant o al voltant d’edificis d’
 
 6. Els documents que l’interessat cregui oportuns aportar per al millor coneixement de les instal·lacions i la seva posterior configuració. 
 
-Ordenança reguladora de les terrasses 
 
 17
 
 <!-- pàgina 18 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
-c/e: ajuntament@smpalautordera.cat 
 
 
 7. S’haurà d’aportar el justificant de l’assegurança de responsabilitat civil que inclogui l’espai màxim de terrassa vigent durant tot el període d’autorització. 
@@ -655,15 +622,12 @@ c/e: ajuntament@smpalautordera.cat
 
 7. El titular del permís serà el responsable del compliment de les obligacions que estableixen les ordenances municipals i d’altres disposicions aplicables. 
 
-Ordenança reguladora de les terrasses 
 
 18
 
 <!-- pàgina 19 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
-c/e: ajuntament@smpalautordera.cat 
 
 
 8. L’ajuntament no es farà càrrec dels danys i perjudicis que el muntatge de la terrassa o la seva presència causin a tercers. En cas de produir-se, aquests hauran de quedar coberts per l’assegurança de responsabilitat civil del local. 
@@ -690,15 +654,12 @@ En els casos de suspensió de l’ocupació de via pública que no superin els s
 
 1. El permís s’atorgarà a qui ostenti la titularitat de la llicència d’obertura de l’establiment. Aquest permís s’entendrà com a complementari a la llicència d’obertura de l’establiment, pel que podrà ser objecte d’inspecció conjunta o separada, afectant la decisió municipal a tot el conjunt o només a la part corresponent a la terrassa. 
 
-Ordenança reguladora de les terrasses 
 
 19
 
 <!-- pàgina 20 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
-c/e: ajuntament@smpalautordera.cat 
 
 
 2. El permís no podrà ser arrendat ni cedit, directa o indirectament, en la seva totalitat o en part. 
@@ -723,7 +684,6 @@ Un cop presentada la sol·licitud i concedida l’autorització d’ocupació de
 
 2. Quan es produeixi un canvi de titular d’un establiment que tingui permís municipal per a la instal·lació i ús a espais públics de terrassa o ocupació de la via pública, l’adquirent haurà de sol·licitar canvi de titularitat del mateix, essent suficient la comunicació a l’ajuntament i el pagament de les taxes corresponents, sempre que no suposi una modificació de les condicions del permís. 
 
-Ordenança reguladora de les terrasses 
 
 20
 
@@ -758,16 +718,13 @@ En els casos en què el titular del permís d’ocupació de la via pública o d
 
 8. Està totalment prohibida l’ocupació de la via pública amb motiu de festes o celebracions privades, excepte els casos en que es disposi del permís municipal, previ informe de l’àrea competent. 
 
-Ordenança reguladora de les terrasses 
 
 21
 
 <!-- pàgina 22 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
 
-c/e: ajuntament@smpalautordera.cat 
 
 9. No es permetrà l’ocupació de la via pública amb qualsevol suport o mobiliari auxiliar per a la realització d’activitats fraudulentes. 
 
@@ -797,15 +754,12 @@ c/e: ajuntament@smpalautordera.cat
 
 9. Retirar de la via pública els elements o estructures instal·lades, passat el període d’ocupació autoritzat. 
 
-Ordenança reguladora de les terrasses 
 
 22
 
 <!-- pàgina 23 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
-c/e: ajuntament@smpalautordera.cat 
 
 
 10. La reposició dels béns danyats en el termini que determini l’ajuntament, quan la instal·lació i ús de les terrasses porti aparellat el deteriorament o destrucció del domini públic local. 
@@ -830,15 +784,12 @@ c/e: ajuntament@smpalautordera.cat
 
 ### **Article 37. Recuperació dels béns retirats per l’autoritat a la via pública.** 
 
-Ordenança reguladora de les terrasses 
 
 23
 
 <!-- pàgina 24 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
-c/e: ajuntament@smpalautordera.cat 
 
 
 1. Els béns intervinguts o retirats de la via pública per algun dels motius previstos en aquesta ordenança, es podran recuperar a partir de les 24 hores de la seva retirada o intervenció, sempre que hagin estat esmenats els motius que la van motivar, que s’acrediti el dret sobre el bé i no hi hagi sospita de la seva procedència il·lícita, no estiguin intervinguts judicialment o a disposició judicial, o puguin constituir prova d’alguna actuació policial, previ pagament de la taxa prevista a les Ordenances Fiscals de l’ajuntament de Santa Maria de Palautordera. 
@@ -873,15 +824,12 @@ a) La gravetat de la infracció.
 
 f) La reincidència. 
 
-Ordenança reguladora de les terrasses 
 
 24
 
 <!-- pàgina 25 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
-c/e: ajuntament@smpalautordera.cat 
 
 
 2. S’entén que hi ha reincidència quan s’ha comès més d’una infracció d’aquesta ordenança, declarada per resolució administrativa ferma en el termini d’un any. 
@@ -928,15 +876,12 @@ c/e: ajuntament@smpalautordera.cat
 
    - h) No respectar els requisits estètics determinats en els annexos d’aquesta  ordenança. i) La col·locació de taulells, quioscos, frigorífics, màquines expenedores de productes, màquines de jocs i similars. 
 
-Ordenança reguladora de les terrasses 
 
 25
 
 <!-- pàgina 26 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
-c/e: ajuntament@smpalautordera.cat 
 
 
 - j) La instal·lació d’equips reproductors musicals així com la realització d’actuacions en directe de caràcter fix o mòbil a l’espai de la terrassa, ja siguin organitzades o permeses per l’establiment, sense el corresponent permís municipal. 
@@ -989,15 +934,12 @@ c/e: ajuntament@smpalautordera.cat
 
 - c) Les infraccions molt greus seran sancionades amb multa de 1.501 fins a 3.000 euros. 
 
-Ordenança reguladora de les terrasses 
 
 26
 
 <!-- pàgina 27 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
-c/e: ajuntament@smpalautordera.cat 
 
 
 2. Quan les circumstàncies així ho aconsellin i sempre de manera motivada, la comissió d’infraccions molt greus podran comportar la revocació del permís municipal que, en el seu cas, s’hagués atorgat. 
@@ -1040,15 +982,12 @@ Les sancions que s’imposin com a resultat d’una infracció a les disposicion
 
 1. Les infraccions administratives previstes en aquesta ordenança s’entenen sense perjudici que, eventualment, els fets puguin ser també constitutius d’una infracció penal. En aquest cas, es remetran al Ministeri Fiscal o a l’autoritat judicial que correspongui els antecedents necessaris de les actuacions practicades. 
 
-Ordenança reguladora de les terrasses 
 
 27
 
 <!-- pàgina 28 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
-c/e: ajuntament@smpalautordera.cat 
 
 
 2. En el cas d’identitat de subjecte, fet i fonament de les conductes il·lícites, la incoació d’un procés penal no impedirà la tramitació d’expedients sancionadors pels mateixos fets, però la resolució definitiva de l’expedient només podrà produir-se quan sigui ferma la resolució recaiguda en l’àmbit penal, restant fins aleshores interromput el termini de prescripció. Els fets declarats provats en via judicial vincularan l’autoritat competent per imposar la sanció administrativa. 
@@ -1075,16 +1014,13 @@ Els titulars de permisos municipals d’ocupació de via pública, amb estructur
 
 Amb l’entrada en vigor d’aquesta ordenança, quedaran derogades totes les disposicions contingudes a les Ordenances Municipals de Santa Maria de Palautordera que contradiguin allò disposat en aquesta  ordenança. 
 
-Ordenança reguladora de les terrasses 
 
 28
 
 <!-- pàgina 29 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
 
-c/e: ajuntament@smpalautordera.cat 
 
 ### **DISPOSICIÓ FINAL.** 
 
@@ -1092,7 +1028,6 @@ D’acord amb allò establert en l’article 70.2 de la Llei 7/85, del 2 d’abr
 
 Aquesta ordenança s’ha aprovat definitivament al no presentar-se al·legacions a l’acord d’aprovació inicial pres en sessió plenària de data 25 de maig de 2017, i s’ha publicat en el BOP de data 1 d’agost de 2017. 
 
-Ordenança reguladora de les terrasses 
 
 29
 
@@ -1104,7 +1039,6 @@ Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 c/e: ajuntament@s
 **ANNEX 1: Zones del municipi.** 
 
 
-Ordenança reguladora de les terrasses 
 
 30
 
@@ -1116,7 +1050,6 @@ Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 c/e: ajuntament@s
 **ANNEX 2: Zona vianants sol urbà.** 
 
 
-Ordenança reguladora de les terrasses 
 
 31
 
@@ -1128,7 +1061,6 @@ Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 c/e: ajuntament@s
 **ANNEX 3: Zona nucli urbà i camí vell de Sant Celoni.** 
 
 
-Ordenança reguladora de les terrasses 
 
 32
 
@@ -1140,7 +1072,6 @@ Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 c/e: ajuntament@s
 **ANNEX 4: Disseminats (resta del municipi).** 
 
 
-Ordenança reguladora de les terrasses 
 
 33
 
@@ -1152,7 +1083,6 @@ Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 c/e: ajuntament@s
 **ANNEX 5: Ombrel·les / Para-sols.** 
 
 
-Ordenança reguladora de les terrasses 
 
 34
 
@@ -1164,35 +1094,28 @@ Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 c/e: ajuntament@s
 ## **ANNEX 6: Tendals / Veles.** 
 
 
-Ordenança reguladora de les terrasses 
 
 35
 
 <!-- pàgina 36 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
 
-c/e: ajuntament@smpalautordera.cat 
 
 **ANNEX 7: Regulació zona nucli urbà i camí vell de Sant Celoni.** 
 
 
-Ordenança reguladora de les terrasses 
 
 36
 
 <!-- pàgina 37 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
 
-c/e: ajuntament@smpalautordera.cat 
 
 ## **ANNEX 8: Estructures / mampares.** 
 
 
-Ordenança reguladora de les terrasses 
 
 37
 
@@ -1208,16 +1131,13 @@ Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 c/e: ajuntament@s
 -----------------------------------------------------------------------------------------------------------------------------------<br><!-- End of picture text -->
 
 
-Ordenança reguladora de les terrasses 
 
 38
 
 <!-- pàgina 39 -->
 
-Plaça de la Vila, 1 - 08460 Tel 93.847.96.20 Fax 93.847.96.29 
 
 
-c/e: ajuntament@smpalautordera.cat 
 
 ## **ANNEX 10: Documentació sol·licitud ocupació de via pública.** 
 
@@ -1233,7 +1153,6 @@ c/e: ajuntament@smpalautordera.cat
 
 - **Qualsevol altra documentació d’interès, complementària o no, per l’autorització de l’ocupació de via pública.** 
 
-Ordenança reguladora de les terrasses 
 
 39
 

@@ -41,7 +41,6 @@ _Ajuntament de Sant Agustí de Lluçanès_ Serveis generals **Secretari/ària - 
 
 _Ajuntament de Sant Agustí de Lluçanès_ Serveis generals **Secretari/ària - Interventor/a** 
 
-<mark>L-0</mark> 
 
 **SG1** 
 
@@ -86,7 +85,6 @@ Emetre informes previs en aquells supòsits en que així ho ordeni el president/
 
 _Ajuntament de Sant Agustí de Lluçanès_ Serveis generals **Secretari/ària - Interventor/a** 
 
-<mark>L-0</mark> 
 
 **SG1** 
 
@@ -131,7 +129,6 @@ Realitzar i desenvolupar la comptabilitat financera i la d'execució del pressup
 
 _Ajuntament de Sant Agustí de Lluçanès_ Serveis generals **Secretari/ària - Interventor/a** 
 
-<mark>L-0</mark> 
 
 **SG1** 
 
@@ -180,7 +177,6 @@ Impulsar i dirigir els procediments de gestió i recaptació, en cas que aqueste
 
 _Ajuntament de Sant Agustí de Lluçanès_ Serveis generals **Secretari/ària - Interventor/a** 
 
-<mark>L-0</mark> 
 
 **SG1** 
 
@@ -201,7 +197,6 @@ I totes aquelles de caràcter similar que li siguin atribuïdes.
 
 _Ajuntament de Sant Agustí de Lluçanès_ Serveis generals **Secretari/ària - Interventor/a** 
 
-<mark>L-0</mark> 
 
 **SG1** 
 
@@ -236,7 +231,6 @@ Coneixements de llengua catalana.
 
 _Ajuntament de Sant Agustí de Lluçanès_ Serveis generals **Administratiu/va Serveis generals SG2** 
 
-<mark>L-0</mark> 
 
 
 # **<mark>F</mark> ITXA** **<mark>D</mark> ESCRIPTIVA DEL** **<mark>L</mark> LOC DE** **<mark>T</mark> REBALL** 
@@ -253,7 +247,6 @@ _Ajuntament de Sant Agustí de Lluçanès_ Serveis generals **Administratiu/va S
 
 _Ajuntament de Sant Agustí de Lluçanès_ Serveis generals **Administratiu/va Serveis generals** 
 
-<mark>L-0</mark> 
 
 **SG2** 
 
@@ -298,7 +291,6 @@ Preparar la documentació censal i electoral.
 
 _Ajuntament de Sant Agustí de Lluçanès_ Serveis generals 
 
-<mark>L-0</mark> 
 
 **Administratiu/va Serveis generals** 
 
@@ -333,7 +325,6 @@ I, en general, totes aquelles de caràcter similar que li siguin atribuïdes.
 
 _Ajuntament de Sant Agustí de Lluçanès_ Serveis generals **Administratiu/va Serveis generals SG2** 
 
-<mark>L-0</mark> 
 
 
 ## <mark>E</mark> **PROVISIÓ DEL LLOC** 
@@ -370,7 +361,6 @@ Coneixements de la normativa de l'àmbit de treball
 
 _Ajuntament de Sant Agustí de Lluçanès_ Serveis generals **Oficial polivalent de manteniment SG3** 
 
-<mark>L-0</mark> 
 
 
 # **<mark>F</mark> ITXA** **<mark>D</mark> ESCRIPTIVA DEL** **<mark>L</mark> LOC DE** **<mark>T</mark> REBALL** 
@@ -387,7 +377,6 @@ _Ajuntament de Sant Agustí de Lluçanès_ Serveis generals **Oficial polivalent
 
 _Ajuntament de Sant Agustí de Lluçanès_ Serveis generals **Oficial polivalent de manteniment** 
 
-<mark>L-0</mark> 
 
 **SG3** 
 
@@ -435,7 +424,6 @@ _Ajuntament de Sant Agustí de Lluçanès_ Serveis generals **Oficial polivalent
 **SG3** 
 
 
-<mark>L-0</mark> 
 
 I, en general, totes aquelles de caràcter similar que li siguin atribuïdes
 
@@ -443,7 +431,6 @@ I, en general, totes aquelles de caràcter similar que li siguin atribuïdes
 
 _Ajuntament de Sant Agustí de Lluçanès_ Serveis generals **Oficial polivalent de manteniment** 
 
-<mark>L-0</mark> 
 
 **SG3** 
 

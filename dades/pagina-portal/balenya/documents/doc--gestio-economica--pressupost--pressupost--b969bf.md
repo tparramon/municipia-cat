@@ -115,7 +115,6 @@ Pàgina 1
 |Base 70 – Omissió de la intervenció .................................................................... 104|
 
 
-Pàgina 2
 
 <!-- pàgina 4 -->
 
@@ -132,7 +131,6 @@ Pàgina 2
 |Base 77 – Terminis .............................................................................................. 111|
 
 
-Pàgina 3
 
 <!-- pàgina 5 -->
 
@@ -162,7 +160,6 @@ L’aprovació, gestió, fiscalització i liquidació del Pressupost s’haurà 
 
 - RD 1463/2007, de 2 de novembre, pel que s’aprova el Reglament de 
 
-Pàgina 4
 
 <!-- pàgina 6 -->
 
@@ -186,7 +183,6 @@ desenvolupament de la Llei 18/2001, en quan la seva aplicació a les entitats lo
 
 Igualment, la gestió del Pressupost s’haurà d’ajustar a la normativa específica dictada pel Ple de la Corporació i pels altres òrgans de govern en el marc de 
 
-Pàgina 5
 
 <!-- pàgina 7 -->
 
@@ -212,7 +208,6 @@ Als efectes d'aquestes Bases, els Directors o Gerents de possibles futurs Organi
 
 Els òrgans competents en els assumptes que són objecte d’aquestes Bases d’execució seran els determinats per la normativa vigent així com aquells que s’han fixat en els acords de delegació de competències i atribucions dictades 
 
-Pàgina 6
 
 <!-- pàgina 8 -->
 
@@ -236,7 +231,6 @@ El pressupost es gestionarà de forma descentralitzada de manera que correspondr
 
 Així, els caps dels centres o serveis gestors són els responsables de la instrucció i tramitació dels expedients que impulsin, de conformitat  amb les 
 
-Pàgina 7
 
 <!-- pàgina 9 -->
 
@@ -258,7 +252,6 @@ Correspon, en tot cas, als serveis gestors generar les operacions comptables de 
 
 Quan correspongui d’acord amb el regulat al TRLRHL i a aquestes Bases 
 
-Pàgina 8
 
 <!-- pàgina 10 -->
 
@@ -280,7 +273,6 @@ Amb subjecció a les normes de gestió pressupostària i a les presents Bases, l
 
 El Pressupost general per a l’exercici 2024 està integrat pel Pressupost de l’Ajuntament que conté l’expressió xifrada i sistemàtica de les obligacions que com a màxim pot reconèixer i dels drets que es preveu liquidar durant l’exercici. 
 
-Pàgina 9
 
 <!-- pàgina 11 -->
 
@@ -306,7 +298,6 @@ Als efectes previstos a la Llei Orgànica 2/2012, de 27 d’abril, d’Estabilit
 
 - Societats mercantils participades directa o indirectament, per l’Ajuntament en 
 
-Pàgina 10
 
 <!-- pàgina 12 -->
 
@@ -328,7 +319,6 @@ Els crèdits de l'estat de despeses es presenten classificats de la següent man
 
 - Per classificació per programes.- Es classifiquen per àrees de despesa, polítiques de despesa, grups de programes, i programes que es detallen a l'annex I de l'Ordre EHA/3565/2008. Aquests últims podran desenvolupar-se en subprogrames. 
 
-Pàgina 11
 
 <!-- pàgina 13 -->
 
@@ -360,7 +350,6 @@ Queden exceptuats de les regles anteriors:
 
 a) En els crèdits declarats ampliables, els quals la vinculació jurídica s'estableix 
 
-Pàgina 12
 
 <!-- pàgina 14 -->
 
@@ -388,7 +377,6 @@ Correspondrà als Centres o serveis gestors la gestió de les aplicacions pressu
 
 De tot procediment pressupostari s'haurà de deixar constància a l’expedient mitjançat acord, resolució o diligència subscrita pel respectiu Regidor de l'Àrea gestora. 
 
-Pàgina 13
 
 <!-- pàgina 15 -->
 
@@ -416,7 +404,6 @@ Aprovats per l’òrgan competent correspondrà a la Intervenció  la seva compt
 
 Quan s'hagi d'efectuar una despesa que excedeixi del nivell de vinculació jurídica, es tramitarà prèviament un expedient de modificació de crèdit amb subjecció a les particularitats regulades en aquest capítol. 
 
-Pàgina 14
 
 <!-- pàgina 16 -->
 
@@ -452,7 +439,6 @@ Les modalitats de modificació pressupostària que es poden realitzar són, de c
 
 Les propostes de modificació de crèdit inclouran una Memòria justificativa de la necessitat i urgència per a la seva aprovació i de la documentació addicional que justifiqui la modificació o finançament, així com la concreció del tipus de modificació a realitzar. 
 
-Pàgina 15
 
 <!-- pàgina 17 -->
 
@@ -476,7 +462,6 @@ A la proposta s’acompanyarà memòria justificativa amb els requisits de l’a
 
 L’expedient, informat per l’Interventor, es sotmetrà a l’aprovació del Ple, amb subjecció als mateixos tràmits i requisits que els pressupostos essent d’aplicació les mateixes normes sobre informació, reclamacions i publicitat de 
 
-Pàgina 16
 
 <!-- pàgina 18 -->
 
@@ -496,7 +481,6 @@ D'acord amb l'establert en l'apartat 4 de l'art. 177 del TRLRHL, per finançar e
 
 - Excepcionalment, i per acords adoptats amb el quòrum de majoria absoluta del nombre legal dels membres de la Corporació establert per la Llei 7/1985, es 
 
-Pàgina 17
 
 <!-- pàgina 19 -->
 
@@ -516,7 +500,6 @@ Els acords de l’Ajuntament que tinguin per objecte l'habilitació o suplement 
 
 Quan la dotació de crèdits extraordinaris sigui per al finançament d’obligacions reconegudes per despeses realitzades en exercicis anteriors d’acord amb l’article 60.2 del RD. 500/1990, l’aprovació de l’expedient comportarà el reconeixement de l’obligació, havent d’incorporar l’expedient, no obstant, allò previst en la base 31 per als reconeixements extrajudicials de crèdit. 
 
-Pàgina 18
 
 <!-- pàgina 20 -->
 
@@ -540,7 +523,6 @@ Aprovat l’expedient d’ampliació de crèdit per l’òrgan competent, la mod
 
 Quan s’hagi d'efectuar una despesa aplicable a una aplicació pressupostària, el crèdit de la qual sigui insuficient i resulti possible minorar el crèdit d'altres aplicacions corresponents a diferents nivells de vinculació jurídica, sense alterar la quantia total de l'estat de despeses, s'aprovarà un expedient de transferència de crèdit, d’acord amb les limitacions previstes a l'article 180 del TRLRHL. 
 
-Pàgina 19
 
 <!-- pàgina 21 -->
 
@@ -564,7 +546,6 @@ Les transferències de crèdits aprovades segons la base 13.2  seran executives 
 
 Les transferències de crèdit resten subjectes a les limitacions establertes en l’art. 41 del RD 500/1990, com ara que no es poden minorar els crèdits incrementats per incorporacions de romanents, suplements de crèdit, i/o transferències positives, i no es poden incrementar els crèdits pressupostaris que prèviament havien estat objecte de transferències negatives. Aquestes limitacions no afectaran als crèdits d’aplicacions pressupostàries de capítol I, ni a les transferències motivades per reorganitzacions administratives aprovades pel Ple. 
 
-Pàgina 20
 
 <!-- pàgina 22 -->
 
@@ -588,7 +569,6 @@ Els romanents de crèdit de l’exercici anterior, llevat dels exceptuats a l’
 
 Durant el mes de gener, i amb referència a l’exercici anterior, la Intervenció elaborarà una proposta raonada d’incorporació de romanents de crèdit. 
 
-Pàgina 21
 
 <!-- pàgina 23 -->
 
@@ -612,7 +592,6 @@ L’aprovació de la incorporació de romanents correspondrà a l’Alcalde o Re
 
 Quan l'Alcalde estimi que el saldo d'un crèdit és reductible o anul·lable sense perjudici del servei, podrà ordenar la incoació de l'expedient de baixa per anul·lació, d’acord amb el que s’estableix a l’art. 50 del RD 500/1990. 
 
-Pàgina 22
 
 <!-- pàgina 24 -->
 
@@ -642,7 +621,6 @@ Ordenada la incoació de l’expedient, la Intervenció tramitarà les operacion
 
 - L’existència de recursos suficients i adequats atenent al que s’exposa en el 
 
-Pàgina 23
 
 <!-- pàgina 25 -->
 
@@ -662,7 +640,6 @@ Després de la resolució adoptada pel Ple, es publicarà l’edicte i anunci  d
 
 La resta de propostes que no s’hagin d’aprovar pel Ple, s’aprovaran per l’Alcalde o Regidor en qui delegui, o en el seu cas, la Junta de Govern Local. 
 
-Pàgina 24
 
 <!-- pàgina 26 -->
 
@@ -688,7 +665,6 @@ La proposta anterior, es traslladarà al Regidor d’Hisenda per a que, en el se
 
 Ordenada la incoació de l’expedient, la Intervenció tramitarà les operacions 
 
-Pàgina 25
 
 <!-- pàgina 27 -->
 
@@ -716,7 +692,6 @@ La Intervenció rebrà les propostes d’incorporació emeses pels diferents cen
 
 - Els saldos autoritzats respecte a disposicions de despesa i crèdits disponibles en les partides afectades per expedients de concessió de crèdits extraordinaris, 
 
-Pàgina 26
 
 <!-- pàgina 28 -->
 
@@ -742,7 +717,6 @@ L’aprovació de la modificació és executiva des del moment en què s’hagi 
 
 La Intervenció incorporarà d’ofici els romanents de crèdit corresponents a aquelles despeses no executades i que disposin de finançament afectat per ser aquests últims d’incorporació obligatòria, llevat que es desisteixi totalment o parcialment d’iniciar o de continuar amb l’execució de la despesa, o que esdevingui impossible la seva realització. 
 
-Pàgina 27
 
 <!-- pàgina 29 -->
 
@@ -776,7 +750,6 @@ La gestió del Pressupost de despeses es realitzarà en les fases següents
 
 Els responsables dels serveis gestors presentaran ordres de comandes de despesa, a conformitat del Regidor delegat i el vistiplau del responsable del centre gestor, a la Intervenció, que serà la que tramitarà i fiscalitzarà les operacions de despesa en les fases RC, A, o AD segons la naturalesa i compromís derivat de les mateixes. 
 
-Pàgina 28
 
 <!-- pàgina 30 -->
 
@@ -802,7 +775,6 @@ Quan es tracti de sobrants de disposició, conseqüència de baixes o sobrants d
 
 Amb càrrec als crèdits de l’estat de despeses només es podran contreure 
 
-Pàgina 29
 
 <!-- pàgina 31 -->
 
@@ -820,7 +792,6 @@ c) Les procedents d'exercicis anteriors com a conseqüència de la realització 
 
 Als efectes de l’esmentat en el paràgraf anterior, en els contractes i despeses menors, s’entendrà degudament adquirit el compromís sempre que la despesa s’hagi encarregat per persona autoritzada, i que es disposava de consignació pressupostària suficient en el moment de l’encàrrec, circumstància que pot ser acreditada amb l’existència d’una retenció de crèdit per a aquesta despesa o amb l’existència de romanent de crèdit suficient a la vinculació jurídica que li correspongui atenent a la naturalesa de la mateixa, per al seu finançament. 
 
-Pàgina 30
 
 <!-- pàgina 32 -->
 
@@ -842,7 +813,6 @@ Correspondrà als centres gestors pressupostaris formular propostes raonades de 
 
 Les propostes d’anul•lació o modificació d’operacions seran validades, 
 
-Pàgina 31
 
 <!-- pàgina 33 -->
 
@@ -870,7 +840,6 @@ Iniciat l’exercici, de forma opcional, els centres i serveis gestors podran el
 
 - Per no haver iniciat un tràmit de licitació o adjudicació de la despesa. 
 
-Pàgina 32
 
 <!-- pàgina 34 -->
 
@@ -904,7 +873,6 @@ La proposta s’elevarà a l’òrgan competent per a la seva aprovació.
 
 La declaració de no disponibilitat de crèdits, així com la seva reposició a disponible, correspon al Ple d’acord amb la seva regulació en l’article 33 del 
 
-Pàgina 33
 
 <!-- pàgina 35 -->
 
@@ -924,7 +892,6 @@ Quan es disposi del compromís d’ingrés, o en el seu cas de l’autorització
 
 Correspondrà a  l’òrgan que tingui atribuïda la competència i que es detalla en la refosa annexa, resoldre el canvi de situació dels referits crèdits. 
 
-Pàgina 34
 
 <!-- pàgina 36 -->
 
@@ -948,7 +915,6 @@ Correspon a la Intervenció l’emissió de la certificació sobre l’existènc
 
 L’autorització de la despesa, regulada en els articles 54 i 55 del R.D. 500/1990, és l’acte mitjançant el qual s’acorda la realització d’una despesa determinada per una quantia certa o aproximada, reservant per a aquesta finalitat la totalitat o part d’un crèdit pressupostari. L'autorització de despeses requerirà la 
 
-Pàgina 35
 
 <!-- pàgina 37 -->
 
@@ -976,7 +942,6 @@ L’aprovació de la disposició de la despesa correspondrà a l’òrgan que ti
 
 En cas de que s’hagi de tramitar el document comptable invers a la disposició de la despesa, document D/, s’acompanyarà al mateix un informe justificant la 
 
-Pàgina 36
 
 <!-- pàgina 38 -->
 
@@ -1004,7 +969,6 @@ Aquelles despeses suportades en exercicis anteriors que no es van aplicar al Pre
 
 No obstant, les despeses d’imports individuals inferiors als 300,00 € euros seran tractats com a despesa generada en l’exercici en que s’aproven. 
 
-Pàgina 37
 
 <!-- pàgina 39 -->
 
@@ -1028,7 +992,6 @@ Formen part d'aquest grup les despeses que es detallen a continuació:
 
 - Despeses plurianuals, per l'import de l'anualitat compromesa. 
 
-Pàgina 38
 
 <!-- pàgina 40 -->
 
@@ -1072,7 +1035,6 @@ Quan, per la naturalesa de la despesa, siguin simultànies les fases d'autoritza
 
 - Interessos de demora. 
 
-Pàgina 39
 
 <!-- pàgina 41 -->
 
@@ -1100,7 +1062,6 @@ Per al pagament de les factures s’estarà als terminis que estableix l’artic
 
 Si la naturalesa o urgència del pagament ho requereix, l'ordenació del mateix 
 
-Pàgina 40
 
 <!-- pàgina 42 -->
 
@@ -1122,7 +1083,6 @@ a. Inversions i transferències de capital.
 
 b. Contractes de subministrament, assistència tècnica, prestació de serveis, execució d’obres de manteniment, arrendament d’equips no habitual de les Entitats locals, sotmesos a les normes de la Llei de Contractes del Sector Públic, que no puguin ser estipulats o resultin antieconòmics per un any. c. Arrendament d’immobles. 
 
-Pàgina 41
 
 <!-- pàgina 43 -->
 
@@ -1146,7 +1106,6 @@ Per delegació del Ple, els diferents òrgans competents per autoritzar la despe
 
 L'aprovació de la plantilla i de la relació de llocs de treball suposa l'aprovació de la despesa que prové de les retribucions bàsiques i complementàries, tramitant per l'import corresponent als llocs de treball efectivament ocupats a començament de l'exercici, el document AD. Per això, durant el mes de gener, amb anterioritat a la tramitació de la primera nòmina de l'exercici, el departament de recursos humans remetrà a la Intervenció un informe amb la 
 
-Pàgina 42
 
 <!-- pàgina 44 -->
 
@@ -1170,7 +1129,6 @@ Les modificacions de plantilla i de la relació de llocs de treball que es dugui
 
 En iniciar un procediment per a cobrir un lloc de treball, independentment de la 
 
-Pàgina 43
 
 <!-- pàgina 45 -->
 
@@ -1194,7 +1152,6 @@ f. Que les retribucions que s'atorguin a la persona a cobrir el lloc s'ajustin a
 
 g. Pronunciament en relació a l'òrgan competent per a l'aprovació de l'operació. h. Proposta de resolució. 
 
-Pàgina 44
 
 <!-- pàgina 46 -->
 
@@ -1214,7 +1171,6 @@ Les quotes de Seguretat Social queden justificades mitjançant les liquidacions 
 
 La concessió de bestretes al personal generarà la tramitació de la corresponent operació no pressupostària, amb la conformitat de la Intervenció que acrediti que la concessió corresponent s’ajusta a la normativa. 
 
-Pàgina 45
 
 <!-- pàgina 47 -->
 
@@ -1240,7 +1196,6 @@ L’esmentada proposta haurà de tenir el contingut mínim següent:
 
 - Durada, que no pot superar l’any, ni el contracte ser objecte de pròrroga. 
 
-Pàgina 46
 
 <!-- pàgina 48 -->
 
@@ -1260,7 +1215,6 @@ En els contractes menors s’ha de deixar constància a l’expedient de la data
 
 L’ús dels procediments establerts en aquesta base no pot suposar fraccionament del contracte. 
 
-Pàgina 47
 
 <!-- pàgina 49 -->
 
@@ -1282,7 +1236,6 @@ Previ a l’adopció de l’acord, l’expedient s’haurà de trametre a la Int
 
 Pels contractes que derivin d’un procediment negociat, llevat dels complementaris a un contracte tramitat per un procediment obert o restringit, l’expedient de la despesa, juntament amb la proposta requerida en el punt 1 
 
-Pàgina 48
 
 <!-- pàgina 50 -->
 
@@ -1302,7 +1255,6 @@ Aprovada l'autorització o disposició de la despesa, el servei de comptabilitat
 
 En les despeses del capítol II i capítol VI, en béns corrents i serveis i inversions, amb caràcter general s'exigirà la presentació de la factura corresponent. Nogensmenys, quan la naturalesa de la despesa i el procediment d’execució ho requereixi, s'emetrà la corresponent certificació. 
 
-Pàgina 49
 
 <!-- pàgina 51 -->
 
@@ -1346,7 +1298,6 @@ Les factures expedides pels contractistes es presentaran al registre de factures
 
 Estaran obligats a facturar electrònicament tots els proveïdors que hagin lliurat béns o prestat serveis a aquest Ajuntament des del 15 de gener de 2015 i en concret, tal i com disposa l'article 4 de la Llei 25/2013, de 27 de desembre, 
 
-Pàgina 50
 
 <!-- pàgina 52 -->
 
@@ -1370,7 +1321,6 @@ L’autenticitat de l’origen i de la integritat del contingut de les factures 
 
 Les factures electròniques destinades a l’Ajuntament s’hauran d’ajustar al format [facturae]. 
 
-Pàgina 51
 
 <!-- pàgina 53 -->
 
@@ -1398,7 +1348,6 @@ Respecte a les certificacions d'obra, caldrà adjuntar-hi  les corresponents fac
 
 ## <u>13.  Tramitació de les factures. Demora en la conformitat</u> 
 
-Pàgina 52
 
 <!-- pàgina 54 -->
 
@@ -1418,7 +1367,6 @@ Aquest contractes no podran tenir una durada superior a un any, ni ser objecte d
 
 3. La tramitació de l’expedient solament exigirà l’aprovació de la despesa i la incorporació al mateix de la factura corresponent, que reuneixin els requisits reglamentàriament establerts i en el contracte menor d’obres, a més, el pressupost de les obres, sense perjudici de l’existència de Projecte quan normes específiques així ho requereixin. Haurà d’ igualment sol·licitar-ne l’informe de supervisió  que es refereix l’article 235 de Llei 9/2017, de 8 de novembre, de Contractes del Sector 
 
-Pàgina 53
 
 <!-- pàgina 55 -->
 
@@ -1450,7 +1398,6 @@ Públic, quan el treball afecte a l’estabilitat, seguretat o estanqueïtat e l
 
 - Certificat d’Intervenció d’existència de crèdit pressupostari adequat i suficient (Document comptable RC) 
 
-Pàgina 54
 
 <!-- pàgina 56 -->
 
@@ -1474,7 +1421,6 @@ Pàgina 54
 
 4. Queda prohibit tot fraccionament de la despesa que tingui per objecte eludir els tràmits i quanties regulats en la present Secció. 
 
-Pàgina 55
 
 <!-- pàgina 57 -->
 
@@ -1499,7 +1445,6 @@ Pàgina 55
 |10%<br>Recursos|Aprovació<br>del Plec de<br>Clàusules|er segons<br>Llei 9/2017 8<br>nov Ctes. SP|Fiscalització<br>Prèvia|Plenari<br>Municipal|A|
 
 
-Pàgina 56
 
 <!-- pàgina 58 -->
 
@@ -1524,7 +1469,6 @@ Pàgina 56
 |e ..|adjudicació<br>del contracte|SP|Acomplimet<br>criteris LCSP|Alcalde-<br>President|D|
 
 
-Pàgina 57
 
 <!-- pàgina 59 -->
 
@@ -1550,7 +1494,6 @@ Atès que no existeix cap entitat que conforme els seus estatuts tingui atribuï
 
 NO APLICABLE 
 
-Pàgina 58
 
 <!-- pàgina 60 -->
 
@@ -1576,7 +1519,6 @@ Les disposicions, el procediment per a la concessió i el tràmit de les subvenc
 
 S’exclouen d’aquest àmbit, entre d'altres, les subvencions i transferències següents: 
 
-Pàgina 59
 
 <!-- pàgina 61 -->
 
@@ -1607,7 +1549,6 @@ Les subvencions nominatives que podran atorgar les diferents àrees  i serveis g
 
 A l’inici de l’exercici pressupostari, d’acord amb el que s’estableix a la base 24, els centres o serveis gestors sol•licitaran a la Intervenció  una reserva de crèdit RC per a atendre: 
 
-Pàgina 60
 
 <!-- pàgina 62 -->
 
@@ -1639,7 +1580,6 @@ L’expedient haurà d’anar acompanyat d’un informe del servei o centre gest
 
 A la vista de l’expedient, un cop fiscalitzat i aprovat, la Intervenció enregistrarà una d’operació comptable A. 
 
-Pàgina 61
 
 <!-- pàgina 63 -->
 
@@ -1659,7 +1599,6 @@ Les sol•licituds de subvenció admeses es remetran a l’òrgan col•legiat q
 
 Juntament amb la proposta de resolució, l’expedient haurà d’anar acompanyat d’un informe del servei o centre  gestor de la subvenció en el qual es posi de manifest, a més del contingut enumerat anteriorment, el resultats de les valoracions de les sol•licituds presentades i les propostes d’atorgament dels 
 
-Pàgina 62
 
 <!-- pàgina 64 -->
 
@@ -1685,7 +1624,6 @@ A l’expedient s’inclourà un informe tècnic del  centre o servei gestor res
 
 - Quan la subvenció s’atorgui amb caràcter excepcional per raons d’interès públic, social, econòmic o humanitari i altres, que justifiqui que la subvenció s’emmarca en els supòsits previstos a la Llei. 
 
-Pàgina 63
 
 <!-- pàgina 65 -->
 
@@ -1709,7 +1647,6 @@ Quan els justificants presentats per l’interessat siguin incorrectes, insufici
 
 En els casos que el beneficiari hagi percebut una bestreta, el centre o servei gestor iniciarà un expedient de reintegrament de pagaments indeguts. 
 
-Pàgina 64
 
 <!-- pàgina 66 -->
 
@@ -1737,7 +1674,6 @@ Quan es pugui procedir al pagament avançat de la subvenció, el gestor tramitar
 
 - Que, si escau, es dóna compliment al règim de garanties establert a les 
 
-Pàgina 65
 
 <!-- pàgina 67 -->
 
@@ -1761,7 +1697,6 @@ L’Impost sobre el Valor Afegit dels justificants queda exclòs de la subvenci�
 
 En els ajuts individuals o d’urgència social, formats per aquells que es concedeixin per tal de pal•liar situacions objectives de necessitat a persones en situació de risc social o econòmic, serà document suficient per a la justificació de la subvenció l’informe de l’assistent social que acrediti la correcta aplicació de la despesa. 
 
-Pàgina 66
 
 <!-- pàgina 68 -->
 
@@ -1789,7 +1724,6 @@ A l’efecte de poder donar compliment a aquest tràmit, les àrees gestores de 
 
 Així mateix, els centres o serveis gestors facilitaran a la Intervenció les dades 
 
-Pàgina 67
 
 <!-- pàgina 69 -->
 
@@ -1815,7 +1749,6 @@ Mensualment, enviaran a la tresoreria un estat resumit per cada lliurament a jus
 
 Quan s’hagi d’atendre una despesa amb càrrec al pressupost que no pugui seguir el tràmit imposat en les bases anteriors, per no poder disposar dels documents justificatius en el moment d’expedir l’ordre de pagament, es podrà lliurar un pagament a justificar. 
 
-Pàgina 68
 
 <!-- pàgina 70 -->
 
@@ -1845,7 +1778,6 @@ De la custòdia i correcta aplicació dels fons se'n responsabilitzarà el perce
 
 Els fons tan sols poden ésser destinats a la finalitat per la qual van ser concedits i els comprovants han de ser documents originals correctament expedits i amb especificació del servei o bé adquirit. 
 
-Pàgina 69
 
 <!-- pàgina 71 -->
 
@@ -1873,7 +1805,6 @@ L’Ajuntament no utilitzarà en la seva gestió la bestreta de caixa fixa.
 
 NO PROCEDEIX 
 
-Pàgina 70
 
 <!-- pàgina 72 -->
 
@@ -1913,7 +1844,6 @@ NO PROCEDEIX
 
 NO PROCEDEIX 
 
-Pàgina 71
 
 <!-- pàgina 73 -->
 
@@ -1941,7 +1871,6 @@ Les quantitats es lliuraran de forma trimestral a parts iguals, i es tramitaran 
 
 Cada Grup polític haurà de portar una comptabilitat específica de la seva 
 
-Pàgina 72
 
 <!-- pàgina 74 -->
 
@@ -1973,7 +1902,6 @@ Les “dietes” a que tenen dret per l’estança fora de la localitat els seny
 
 Dieta sencera: 60,10 €. Dieta reduïda: 30,05 €. 
 
-Pàgina 73
 
 <!-- pàgina 75 -->
 
@@ -2017,7 +1945,6 @@ Dels imports rebuts en concepte d’assistències es procedirà a retenir, en co
 
 L’execució del Pressupost d’ingressos  s’haurà d’ajustar al que preceptuen les normes legals, aquestes Bases d’execució, les Ordenances Fiscals i altra regulació interna. 
 
-Pàgina 74
 
 <!-- pàgina 76 -->
 
@@ -2043,7 +1970,6 @@ Correspondrà al servei de gestió tributària la tramitació dels ingressos de 
 
 Quan es tingui coneixement que l’ Ajuntament ha de rebre d’una entitat o persona física o jurídica, pública o privada, un ingrés per finançar o cofinançar les activitats de la Corporació, s’haurà de tramitar un compromís d’ingrés. 
 
-Pàgina 75
 
 <!-- pàgina 77 -->
 
@@ -2073,7 +1999,6 @@ Es tramitaran com ingressos de contret simultani aquells recaptats els quals per
 
 Conegut un ingrés susceptible de ser enregistrat com a ingrés de contret 
 
-Pàgina 76
 
 <!-- pàgina 78 -->
 
@@ -2099,7 +2024,6 @@ En la devolució d’ingressos duplicats  i en el pagament de deutes anul•lats
 
 - En els supòsits de ingressos duplicats, la devolució material de l’ingrés indegut es podrà realitzar per la tresoreria municipal en el mateix moment en 
 
-Pàgina 77
 
 <!-- pàgina 79 -->
 
@@ -2123,7 +2047,6 @@ Un cop aprovada, la Intervenció tramitarà la corresponent ordre de pagament, q
 
 Per a la devolució d'avals i d'altres garanties aportades per suspendre 
 
-Pàgina 78
 
 <!-- pàgina 80 -->
 
@@ -2149,7 +2072,6 @@ Com a tret diferencial, caldrà incorporar-hi un informe sobre el finançament d
 
 L’ Ajuntament podrà concertar les operacions d’endeutament a llarg termini previstes anualment en el seu pressupost, d’acord amb les principis establerts per la Llei Orgànica 2/2012, de 27 d’abril, d’Estabilitat Pressupostària i 
 
-Pàgina 79
 
 <!-- pàgina 81 -->
 
@@ -2167,7 +2089,6 @@ Per la seva aprovació, d’acord amb l’article 52 del TRLRHL, cal un informe 
 
 S’inclouen en aquest capítol aquelles operacions que van associades a un moviment de tresoreria i que no tenen un reflex pressupostari i tampoc el tindran al moment del seu venciment. 
 
-Pàgina 80
 
 <!-- pàgina 82 -->
 
@@ -2189,7 +2110,6 @@ Segueixen la regulació establerta en la Instrucció de Comptabilitat Local.
 
 Els crèdits assignats a projectes de despesa queden subjectes exclusivament a les vinculacions jurídiques establertes per a les aplicacions pressupostàries amb càrrec a les quals s'ha previst la seva realització. No s'estableix doncs, 
 
-Pàgina 81
 
 <!-- pàgina 83 -->
 
@@ -2207,7 +2127,6 @@ La Intervenció realitzarà un seguiment d’aquestes despeses i dels projectes 
 
 Les despeses amb finançament afectat hauran de ser objecte necessàriament d’un seguiment com a projecte de despesa o d’inversió. El centre gestor respectiu informarà a la Intervenció del naixement d’un projecte amb finançament afectat, un cop hagi estat aprovat per l’òrgan competent, tot aportant-ne la documentació acreditativa corresponent. Així mateix, el centre gestor respectiu també informarà a la Intervenció  l’acabament dels projectes que hagin gestionat. A la fi de l’exercici, des de la Intervenció, es calcularan les desviacions de finançament que s’hagin produït, tant a nivell de projecte com a 
 
-Pàgina 82
 
 <!-- pàgina 84 -->
 
@@ -2231,7 +2150,6 @@ En el cas que s’obtingui un ingrés afectat no previst respecte un projecte de
 
 Correspondrà al Tresorer elaborar les línies bàsiques de funcionament de la Tresoreria Municipal. 
 
-Pàgina 83
 
 <!-- pàgina 85 -->
 
@@ -2255,7 +2173,6 @@ Els moviments interns de Tresoreria seran autoritzats amb la única signatura de
 
 Correspondrà a la Tresoreria el compliment de l'obligació legal de la prestació 
 
-Pàgina 84
 
 <!-- pàgina 86 -->
 
@@ -2279,7 +2196,6 @@ La realització material del pagament s’acreditarà mitjançant els següents 
 
 - Pagaments en metàl•lic. Aquest sistema s’utilitzarà atenent a raons d’excepcionalitat i d’eficàcia administrativa, per atendre despeses de petita 
 
-Pàgina 85
 
 <!-- pàgina 87 -->
 
@@ -2303,7 +2219,6 @@ b) Els drets pendents de cobrament liquidats dintre dels pressupostos de l’exe
 
 c) Els drets pendents de cobrament liquidats dintre dels pressupostos dels 
 
-Pàgina 86
 
 <!-- pàgina 88 -->
 
@@ -2321,7 +2236,6 @@ A la fi de cada exercici, la Intervenció estimarà una provisió per transferè
 
 Així mateix, s’avaluaran els possibles actius o passius contingents, quan s’estimin drets o obligacions futurs, respectivament, amb una probabilitat que esdevinguin realment inferior al 50%. Tant els actius com els passius 
 
-Pàgina 87
 
 <!-- pàgina 89 -->
 
@@ -2339,7 +2253,6 @@ A final de l’exercici i a l’objecte de registrar les despeses i els ingresso
 
 Es tracta de despeses i ingressos comptabilitzats en l’exercici que es tanca però el consum dels quals es produeix en els següents. Per això, en aplicació 
 
-Pàgina 88
 
 <!-- pàgina 90 -->
 
@@ -2359,7 +2272,6 @@ La intervenció confeccionarà una relació detallada de tots els ajustaments re
 
 A la fi de l’exercici, des de la Intervenció  es calcularan les desviacions de finançament que s’hagin produït, tant a nivell de projecte com a nivell d’agent finançador. 
 
-Pàgina 89
 
 <!-- pàgina 91 -->
 
@@ -2385,7 +2297,6 @@ En atenció a l’article 6 de la L.O. 2/2012 d’Estabilitat Pressupostària i 
 
 D’acord amb l’article 21 de la L.O. 2/2012 d’Estabilitat Pressupostària i Sostenibilitat Financera, cas d’incomplir l’objectiu d’estabilitat pressupostària, de deute públic o de la regla de la despesa, s’haurà de formular un Pla econòmic financer que permeti en un  any el compliment dels objectius, d’acord amb el que disposa aquest article i tramitat de conformitat amb l’article 23 de la 
 
-Pàgina 90
 
 <!-- pàgina 92 -->
 
@@ -2407,7 +2318,6 @@ Els òrgans o unitats administratives que tinguin atribuïda la funció de compt
 
 Anualment, la Intervenció elaborarà un informe en el que s’avaluarà el compliment de la normativa en matèria de morositat. Aquest informe s’elevarà 
 
-Pàgina 91
 
 <!-- pàgina 93 -->
 
@@ -2429,7 +2339,6 @@ Quan el PMP publicat superi el termini màxim previst a la normativa de morosita
 
 La Intervenció realitzarà el seguiment del compliment del PMP. 
 
-Pàgina 92
 
 <!-- pàgina 94 -->
 
@@ -2449,7 +2358,6 @@ D’acord amb la Regla 48.1c) de la Instrucció de Comptabilitat per a l’Admin
 
 El control intern de la gestió econòmica de la Corporació s'efectuarà per la Intervenció en la triple accepció de funció interventora, de control financer i control d'eficàcia, de conformitat amb el que disposa l'art. 213 del TRLRHL, i 
 
-Pàgina 93
 
 <!-- pàgina 95 -->
 
@@ -2473,7 +2381,6 @@ El Control d’eficàcia tindrà per objecte la comprovació periòdica del grau
 
 Correspondrà a la Intervenció de l’Ajuntament l’exercici de la funció interventora 
 
-Pàgina 94
 
 <!-- pàgina 96 -->
 
@@ -2501,7 +2408,6 @@ La intervenció formal de l’ordenació del pagament consistirà en la verifica
 
 La intervenció material del pagament tindrà per finalitat verificar que el pagament s’ha ordenat per l'òrgan competent i es realitza a favor del perceptor 
 
-Pàgina 95
 
 <!-- pàgina 97 -->
 
@@ -2527,7 +2433,6 @@ La Intervenció general efectuarà el control intern amb plena independència i 
 
 Els funcionaris que exerceixen la funció interventora hauran de guardar sigil en relació als assumptes que coneguin en el desenvolupament de les seves funcions. 
 
-Pàgina 96
 
 <!-- pàgina 98 -->
 
@@ -2549,7 +2454,6 @@ La fiscalització prèvia de drets quedarà substituïda per la presa de raó en
 
 La fiscalització prèvia de les nòmines del personal es podrà dur a terme mitjançant mostres representatives del conjunt d’operacions. Quan s’utilitzi aquesta tècnica, se’n deixarà constància a l’expedient amb indicació del procediments emprat en la determinació de la mostra i la seva selecció. 
 
-Pàgina 97
 
 <!-- pàgina 99 -->
 
@@ -2573,7 +2477,6 @@ a) Que existeix crèdit pressupostari suficient i que el proposat és l’adient
 
 b) Que l’òrgan al qual s’eleva la proposta és el competent legalment. 
 
-Pàgina 98
 
 <!-- pàgina 100 -->
 
@@ -2601,7 +2504,6 @@ b) En els llistats de les nòmines a satisfer:
 
 Addicionalment als aspectes recollits en el punt anterior, en les despeses subjectes a la Llei de Contractes del Sector Públic es dedicarà especial atenció als aspectes següents: 
 
-Pàgina 99
 
 <!-- pàgina 101 -->
 
@@ -2625,7 +2527,6 @@ Addicionalment als aspectes recollits en el punt anterior, en altres operacions 
 
 a) En les indemnitzacions als contractistes i particulars, que existeix informe 
 
-Pàgina 100
 
 <!-- pàgina 102 -->
 
@@ -2649,7 +2550,6 @@ b3) En la fase de reconeixement d’obligacions, que hi consti informe del tècn
 
 b4) En el pagament avançat de la subvenció, caldrà que l’informe del tècnic de 
 
-Pàgina 101
 
 <!-- pàgina 103 -->
 
@@ -2673,7 +2573,6 @@ Una vegada intervingut l’expedient s’elevarà a l’òrgan competent per a l
 
 Si l’expedient estigués mancat d’un o diversos documents essencials que impossibilitin l’exercici de la fiscalització prèvia amb l’abast determinat per a cada cas en aquestes bases, o impossibilitin la fiscalització condicionada que es descriu en paràgrafs posteriors, l’òrgan interventor els sol•licitarà al centre o 
 
-Pàgina 102
 
 <!-- pàgina 104 -->
 
@@ -2697,7 +2596,6 @@ Quan l’òrgan al que es dirigeixin les objeccions ho accepti, haurà de soluci
 
 Quan l’òrgan al que es dirigeixin les objeccions no les accepti, iniciarà un 
 
-Pàgina 103
 
 <!-- pàgina 105 -->
 
@@ -2721,7 +2619,6 @@ En els casos en els que la intervenció fos preceptiva i s'hagués omès, no es 
 
 Si la Intervenció al conèixer un expedient observés alguna de les omissions indicades a l'apartat anterior, ho manifestarà així al servei gestor que hagués 
 
-Pàgina 104
 
 <!-- pàgina 106 -->
 
@@ -2739,7 +2636,6 @@ Podrà declarar-se exempt de convalidació únicament aquells casos en que l'exp
 
 Per a la presentació de l'expedient a l'aprovació de l'òrgan competent, per part del centre o servei gestor que els va iniciar caldrà incorporar una memòria que inclogui una explicació de l'omissió de la preceptiva fiscalització o intervenció prèvia i, en el seu cas, on quedin reflectides totes les dades rellevants per tal d’analitzar la naturalesa de la despesa compromesa, l’exigència de responsabilitats,  així com les observacions addicionals que es considerin oportunes. 
 
-Pàgina 105
 
 <!-- pàgina 107 -->
 
@@ -2769,7 +2665,6 @@ d) Comprovació de que existeix crèdit pressupostari adequat i suficient per ta
 
 ## <u>7.  Efectes de la convalidació</u> 
 
-Pàgina 106
 
 <!-- pàgina 108 -->
 
@@ -2803,7 +2698,6 @@ El control financer i el control d’eficàcia, definits als art. 220 i 221 del 
 
 a) Serveis propis de l'Ajuntament, el qual podrà consistir en l'examen d'operacions individualitzades i concretes; examen de registre comptables, 
 
-Pàgina 107
 
 <!-- pàgina 109 -->
 
@@ -2825,7 +2719,6 @@ L'òrgan que ha desenvolupat aquests controls haurà d'emetre informe escrit com
 
 Per a la realització d'aquestes funcions de control, i si els mitjans personals no són suficients, es podran contractar aquesta classe de treballs amb professionals o empreses externes. En els casos de les Societats mercantils 
 
-Pàgina 108
 
 <!-- pàgina 110 -->
 
@@ -2855,7 +2748,6 @@ Aquestes Bases entraran  en vigor, juntament amb el Pressupost, una vegada s’h
 
 Si a l’1 de gener no ha entrat en vigor el pressupost corresponent a aquell exercici, es considerarà automàticament prorrogat el pressupost de l’exercici anterior d’acord amb allò estipulat en l’article 21 del RD. 500/1990. A aquest 
 
-Pàgina 109
 
 <!-- pàgina 111 -->
 
@@ -2879,7 +2771,6 @@ Així mateix, s’haurà d’aprovar el límit màxim de despesa no financera, c
 
 S’haurà d’elaborar un marc pressupostari a mitjà termini, que abastarà un període mínim de tres anys, amb el contingut requerit per l’article 29 de la L.O. 
 
-Pàgina 110
 
 <!-- pàgina 112 -->
 
@@ -2899,7 +2790,6 @@ Abans del 15 de setembre de l’exercici en curs, s’haurà de preparar i remet
 
 Abans del 15 d’octubre s’haurà de remetre al Ple el projecte de Pressupost general per al seu debat i, en el seu cas, aprovació. 
 
-Pàgina 111
 
 <!-- pàgina 113 -->
 
@@ -2910,5 +2800,4 @@ te
 AJUNTAMENT
 DE BALENYÀ
 
-Pàgina 112
 

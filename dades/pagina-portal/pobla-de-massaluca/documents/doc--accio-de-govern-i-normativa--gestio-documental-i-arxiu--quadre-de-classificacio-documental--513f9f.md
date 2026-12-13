@@ -62,9 +62,7 @@ El codi de referència, en color verd, és el vàlid / El codi jeràrquic només
 
 <!-- pàgina 2 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura **Direcció General del Patrimoni Cultural** 
 
 
 # **MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC)** 
@@ -110,9 +108,7 @@ El codi de referència, en color verd, és el vàlid / El codi jeràrquic només
 
 <!-- pàgina 3 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura **Direcció General del Patrimoni Cultural** 
 
 
 # **MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC)** 
@@ -157,9 +153,7 @@ El codi de referència, en color verd, és el vàlid / El codi jeràrquic només
 
 <!-- pàgina 4 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura **Direcció General del Patrimoni Cultural** 
 
 
 # **MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC)** 
@@ -205,9 +199,7 @@ El codi de referència, en color verd, és el vàlid / El codi jeràrquic només
 
 <!-- pàgina 5 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura **Direcció General del Patrimoni Cultural** 
 
 
 # **MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC)** 
@@ -253,9 +245,7 @@ El codi de referència, en color verd, és el vàlid / El codi jeràrquic només
 
 <!-- pàgina 6 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura **Direcció General del Patrimoni Cultural** 
 
 
 # **MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC)** 
@@ -301,9 +291,7 @@ El codi de referència, en color verd, és el vàlid / El codi jeràrquic només
 
 <!-- pàgina 7 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura **Direcció General del Patrimoni Cultural** 
 
 
 # **MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC)** 
@@ -349,9 +337,7 @@ El codi de referència, en color verd, és el vàlid / El codi jeràrquic només
 
 <!-- pàgina 8 -->
 
-Visualització AJUNTAMENTS 
 
-Generalitat de Catalunya Departament de Cultura **Direcció General del Patrimoni Cultural** 
 
 
 # **MODEL DE QUADRE DE CLASSIFICACIÓ D'AJUNTAMENTS I CONSELLS (QdCAC)** 

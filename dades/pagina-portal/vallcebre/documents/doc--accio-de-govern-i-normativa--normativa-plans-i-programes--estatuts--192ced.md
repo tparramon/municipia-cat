@@ -62,11 +62,9 @@ Administració Local
 
 <!-- pàgina 2 -->
 
-Número 2 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 5 de gener de 2021 
 
 
 d) Coordinar i supervisar tècnicament en nom dels ens locals consorciats el procés d’implantació i construcció d’infraestructures i xarxes de comunicacions electròniques i, en cas de delegació d’algun d’aquests ens locals, exercir les funcions de direcció del procés. 
@@ -99,17 +97,14 @@ II. Que, per acomplir amb els seus objectius, de conformitat amb l’article 9 d
 
 III. Que, d’acord amb els Estatuts, entre les entitats que podran ser membres del Consorci estan les entitats locals catalanes de caràcter territorial, com ara els Consells Comarcals, que hagin expressat la seva voluntat d’integrar-se en el Consorci. La integració s’articularà mitjançant la signatura d’un conveni de 
 
-Administració Local 
 
 88
 
 <!-- pàgina 3 -->
 
-Número 2 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 5 de gener de 2021 
 
 
 cooperació interadministrativa, i serà efectiva una vegada s’acrediti haver adoptat l’acord d’adhesió i d’aprovació dels estatus i sigui aprovada pel Consell d’Administració del Consorci. 
@@ -150,17 +145,14 @@ Es constitueix una Comissió de Seguiment del present Conveni, formada pel Direc
 
 Aquesta Comissió es reunirà quan ho sol·liciti alguna de les parts. 
 
-Administració Local 
 
 89
 
 <!-- pàgina 4 -->
 
-Número 2 
 
 **Butlletí Oficial** de la Província de Lleida 
 
-Dimarts, 5 de gener de 2021 
 
 
 Cinquena. Durada i resolució Aquest conveni tindrà una vigència de quatre anys, i serà prorrogable de manera expressa abans de la finalització del termini previst, per un termini màxim de fins a quatre anys més. 
@@ -195,7 +187,6 @@ El president, David Masot Florensa
 
 Digitally signed by e- BOP Date: 2021.01.04 12:13:57 CET Reason: Location: es_ca 
 
-Administració Local 
 
 90
 

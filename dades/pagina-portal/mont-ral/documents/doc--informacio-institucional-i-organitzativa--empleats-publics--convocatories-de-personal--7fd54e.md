@@ -63,8 +63,6 @@ Persones _a_ dmeses:
 Les persones aspirants excloses i les omeses per no figurar en la llista provisional de persones admeses i excloses tenen un termini de 10 dies comptats a partir de l’endemà de la publicació de la present Resolució a la seu electrònica de l’Ajuntament i al Butlletí Oficial de la Província de Tarragona per formular reclamacions i fer esmenes. En defecte, la llista provisional esdevindrà definitiva sense necessitat de nova resolució. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 02/08/2023 a les 12:16:09
 ```
 
 <!-- pàgina 3 -->
@@ -96,8 +94,6 @@ Tercer. la Comissió de valoració s’ha de constituir **a Mont-ral, el dia 7 d
 El mateix dia s’ha d’anunciar la data, l’hora i el lloc de realització del segon exercici, mitjançant exposició pública a la seu electrònica de l’Ajuntament. Les persones que no han acreditdat el nivell de Català exigit, hauran de fer **la** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 02/08/2023 a les 12:16:09
 ```
 
 <!-- pàgina 4 -->
@@ -128,7 +124,5 @@ La qual cosa es fa pública per al coneixement general i efectes oportuns, donan
 ## **Mont-ral a la data de la signatura electrònica** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 02/08/2023 a les 12:16:09
 ```
 

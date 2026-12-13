@@ -78,7 +78,6 @@ Relació de factures. Exercici 2021.
 
 <!-- pàgina 2 -->
 
-Relació de factures. Exercici 2021. 
 
 08/02/2022 
 
@@ -145,7 +144,6 @@ Relació de factures. Exercici 2021.
 
 <!-- pàgina 3 -->
 
-Relació de factures. Exercici 2021. 
 
 08/02/2022 
 
@@ -209,7 +207,6 @@ Relació de factures. Exercici 2021.
 
 <!-- pàgina 4 -->
 
-Relació de factures. Exercici 2021. 
 
 08/02/2022 
 
@@ -272,7 +269,6 @@ Relació de factures. Exercici 2021.
 
 <!-- pàgina 5 -->
 
-Relació de factures. Exercici 2021. 
 
 08/02/2022 
 
@@ -336,7 +332,6 @@ Relació de factures. Exercici 2021.
 
 <!-- pàgina 6 -->
 
-Relació de factures. Exercici 2021. 
 
 08/02/2022 
 
@@ -400,7 +395,6 @@ Relació de factures. Exercici 2021.
 
 <!-- pàgina 7 -->
 
-Relació de factures. Exercici 2021. 
 
 08/02/2022 
 
@@ -464,7 +458,6 @@ Relació de factures. Exercici 2021.
 
 <!-- pàgina 8 -->
 
-Relació de factures. Exercici 2021. 
 
 08/02/2022 
 
@@ -528,7 +521,6 @@ Relació de factures. Exercici 2021.
 
 <!-- pàgina 9 -->
 
-Relació de factures. Exercici 2021. 
 
 08/02/2022 
 
@@ -592,7 +584,6 @@ Relació de factures. Exercici 2021.
 
 <!-- pàgina 10 -->
 
-Relació de factures. Exercici 2021. 
 
 08/02/2022 
 
@@ -655,7 +646,6 @@ Relació de factures. Exercici 2021.
 
 <!-- pàgina 11 -->
 
-Relació de factures. Exercici 2021. 
 
 08/02/2022 
 
@@ -719,7 +709,6 @@ Relació de factures. Exercici 2021.
 
 <!-- pàgina 12 -->
 
-Relació de factures. Exercici 2021. 
 
 08/02/2022 
 

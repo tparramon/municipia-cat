@@ -81,9 +81,7 @@ mateixa manera que quan es gestiona directament el servei i, entre d'altres, la
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE RIUMORS
 
-Carrer Plaça Vella, 2
 ao ae, 17469 RIUMORS
 Tel. 972 53 42 10
 — Fax 972 53 42 72
@@ -146,9 +144,7 @@ despeses o disminueixin la retribució.
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE RIUMORS
 
-Carrer Plaça Vella, 2
 
 Qe ae 17469 RIUMORS
 
@@ -212,9 +208,7 @@ h) L'incompliment de les obligacions essencials de l'empresari o de l'administra
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE RIUMORS
 
-Carrer Plaça Vella, 2
 ao ae, 17469 RIUMORS
 Tel. 972 53 42 10
 P Fax 972 53 42 72
@@ -269,9 +263,7 @@ setembre, mitjançant l'aplicació de l'IPC català.
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE RIUMORS
 
-Carrer Plaça Vella, 2
 
 ae qe 17469 RIUMORS
 
@@ -338,9 +330,7 @@ dies de l'any), hores extres i en la duració més amplia del període lectiu: F
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE RIUMORS
 
-Carrer Plaça Vella, 2
 
 a a 17469 RIUMORS
 
@@ -402,9 +392,7 @@ d'explotació i de la situació patrimonial en relació a la gestió del servei.
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE RIUMORS
 
-Carrer Plaça Vella, 2
 
 ae ge 17469 RIUMORS
 
@@ -475,9 +463,7 @@ cas, pel que estableix la legislació vigent.
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE RIUMORS
 
-Carrer Plaça Vella, 2
 
 pa qe 17469 RIUMORS
 
@@ -544,9 +530,7 @@ enfront d'un incompliment contractual greu imputable al contractista.
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DE RIUMORS
 
-Carrer Plaça Vella, 2
 
 Qe ge 17469 RIUMORS
 
@@ -613,9 +597,7 @@ d'indemnització.
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DE RIUMORS
 
-Carrer Plaça Vella, 2
 17469 RIUMORS
 
 Tel. 972 53 42 10
@@ -679,9 +661,7 @@ capacitat.
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DE RIUMORS
 
-Carrer Plaça Vella, 2
 
 ae ne 17469 RIUMORS
 m—— a
@@ -740,9 +720,7 @@ referida a la gestió d'una Llar d'infants.
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT DE RIUMORS
 
-Carrer Plaça Vella, 2
 17469 RIUMORS
 
 Tel. 972 53 42 10
@@ -812,9 +790,7 @@ Mercantil.
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT DE RIUMORS
 
-Carrer Plaça Vella, 2
 ae ae, 17469 RIUMORS
 Tel. 972 53 42 10
 Fax 972 53 42 72
@@ -879,9 +855,7 @@ corregeixin o esmenin els defectes o omissions davant la pròpia Mesa de
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT DE RIUMORS
 
-Carrer Plaça Vella, 2
 
 ae sa 17469 RIUMORS
 
@@ -942,9 +916,7 @@ corresponent a l'objecte del contracte o el darrer rebut de l'impost, acompanyat
 
 <!-- pàgina 15 -->
 
-AJUNTAMENT DE RIUMORS
 
-Carrer Plaça Vella, 2
 ae ae, 17469 RIUMORS
 Tel. 972 53 42 10
 Fax 972 53 42 72
@@ -1006,9 +978,7 @@ d'adjudicació.
 
 <!-- pàgina 16 -->
 
-AJUNTAMENT DE RIUMORS
 
-Carrer Plaça Vella, 2
 
 a Qe 17469 RIUMORS
 

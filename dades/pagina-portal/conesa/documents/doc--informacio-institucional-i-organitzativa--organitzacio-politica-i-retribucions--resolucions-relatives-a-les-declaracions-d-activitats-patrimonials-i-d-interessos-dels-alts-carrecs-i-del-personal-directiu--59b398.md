@@ -71,10 +71,7 @@ Signatura
 
 <!-- pàgina 2 -->
 
-Ajuntament de Conesa Annex 2
 
-Resum de la declaració de béns patrimonials dels alts càrrecs, d'acord amb
-l'establert a la Llei 19/2014, del 29 de desembre, de transparència, accés a la
 informació pública i bon govern, i la Llei 7/1985, de 2 d'abril, reguladora de les
 bases de règim local, així com per la normativa concordant, pel mandat 2015-2019
 Nom i cognoms: Jordi Canals Anglès
@@ -113,17 +110,13 @@ Tributació: Renda, Societats, Patrimoni Renda AQU 1NCOR3 704056 HM
 
 Amb la signatura d'aquesta declaració el/la declarant, es dona per informat/da de la normativa que
 regula la declaració d'activitats, béns i interessos, als efectes de la Llei 7/1985, de 2 d'abril, reguladora
-de les bases de règim local i de la Llei 19/2014, de transparència, accés a la informació pública i bon
 govern.
 
 ranaca Ma NUNY na JA
 
 <!-- pàgina 3 -->
 
-Ajuntament de Conesa Annex 2
 
-Resum de la declaració de béns patrimonials dels alts càrrecs, d'acord amb
-l'establert a la Llei 19/2014, del 29 de desembre, de transparència, accés a la
 informació pública i bon govern, i la Llei 7/1985, de 2 d'abril, reguladora de les
 bases de règim local, així com per la normativa concordant, pel mandat 2015-2019
 
@@ -174,12 +167,9 @@ Tributació: Renda, Societats, Patrimoni Renda
 
 Amb la signatura d'aquesta declaració el/la declarant, es dona per informat/da de la normativa que
 regula la declaració d'activitats, béns i interessos, als efectes de la Llei 7/1985, de 2 d'abril, reguladora
-de les bases de règim local i de la Llei 19/2014, de transparència, accés a la informació pública i bon
-govern.
 
 Conesa, d9 de A  eaii nes de 2017
 
-Signatura
 
 <!-- pàgina 4 -->
 
@@ -187,8 +177,6 @@ Ajuntament de Conesa
 
 Annex 2
 
-Resum de la declaració de béns patrimonials dels alts càrrecs, d'acord amb
-l'establert a la Llei 19/2014, del 29 de desembre, de transparència, accés a la
 informació pública i bon govern, i la Llei 7/1985, de 2 d'abril, reguladora de les
 bases de règim local, així com per la normativa concordant, pel mandat 2015-2019
 
@@ -248,20 +236,15 @@ Renda
 
 Amb la signatura d'aquesta declaració el/la declarant, es dona per informat/da de la normativa que
 regula la declaració d'activitats, béns i interessos, als efectes de la Llei 7/1985, de 2 d'abril, reguladora
-de les bases de règim local i de la Llei 19/2014, de transparència, accés a la informació pública i bon
 
-govern.
 
 Conesa, G.. de Any JE de 20)3
 
-Signatura
 
 <!-- pàgina 5 -->
 
-Ajuntament de Conesa Annex 2
 
 Resum de la declaració de béns patrimonials dels alts Càrrecs, d'acord amb
-l'establert a la Llei 19/2014, del 29 de desembre, de transparència, accés a la
 informació pública i bon govern, i la Llei 7/1985, de 2 d'abril, reguladora de les
 
 bases de règim local,,així com per la o care mandat 2015-2019
@@ -303,8 +286,6 @@ Tributació: Renda, Societats, Patrimoni Renda
 
 Amb la signatura d'aquesta declaració el/la declarant, es dona per informat/da de la normativa que
 regula la declaració d'activitats, béns i interessos, als efectes de la Llei 7/1985, de 2 d'abril, reguladora
-de les bases de règim local i de la Llei 19/2014, de transparència, accés a la informació pública i bon
-govern.
 
 Conesa, /.2. de din. LeSrte de 2QÍ1
 

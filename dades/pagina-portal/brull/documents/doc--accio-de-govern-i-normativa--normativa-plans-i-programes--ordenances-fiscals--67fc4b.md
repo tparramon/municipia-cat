@@ -30,51 +30,34 @@ Codi per a validació: **WK23O-F8N0G-C04SI Pàgina 1 de 4**
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_15_PARADES _19112021** 
 
 ESTAT 
 
 **NO REQUEREIX SIGNATURES** 
 
-ALTRES DADES 
 
-SIGNATURES 
 
-Codi per a validació: **WK23O-F8N0G-C04SI Pàgina 2 de 4**
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_15_PARADES _19112021** 
 
-ESTAT **NO REQUEREIX SIGNATURES** 
 
-ALTRES DADES 
 
-SIGNATURES 
 
-Codi per a validació: **WK23O-F8N0G-C04SI Pàgina 3 de 4**
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_15_PARADES _19112021** 
 
-ESTAT **NO REQUEREIX SIGNATURES** 
 
-ALTRES DADES 
 
-SIGNATURES 
 
-Codi per a validació: **WK23O-F8N0G-C04SI Pàgina 4 de 4**
 

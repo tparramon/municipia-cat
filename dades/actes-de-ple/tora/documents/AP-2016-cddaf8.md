@@ -89,7 +89,6 @@ S’aprova per unanimitat dels presents.
 
 2. En data 24/08/2016 la secretària interventora acctal va emetre informe relatiu al compte general de la corporació corresponent a l’exercici de 2015, les principals conclusions del qual són les següents: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -123,7 +122,6 @@ Els estats i comptes anuals de l’exercici pressupostari 2015 s’han sotmès a
 
 Cal tenir presents els articles 208 a 212 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les hisendes locals; la Instrucció de comptabilitat 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -173,7 +171,6 @@ S’adjunta la relació de decrets pendents de donar-ne compte al Ple:
 
 # **Intervencions i opinions:** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -211,7 +208,6 @@ El Sr. Alcalde informa al Ple que ha arribat la confirmació oficial de l’IEI 
 
 El Sr. Màrius CODINA i CLOSA, pregunta si s’ha dit de quina època és la ceràmica. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -243,7 +239,6 @@ El Sr. Màrius CODINA i CLOSA proposa que des de l’Ajuntament es faci algun pe
 
 El Sr. Alcalde li diu que ja s’ha mirat i s’ha sol·licitat un pressupost, que suma un import de 10.000,00 € aproximadament. Afegeix que es va parlar amb Pinós i ens van dir que no es faria cap actuació fins a meitats de 2017, també se’ls va demanar col·laboració amb els diners que rebran de la subvenció de la Diputació de Lleida per la convocatòria del Pla de manteniment de camins de titularitat municipal com ho faria Torà però van dir que no, també se’ls ha dit d’articular-ho com un ajut directe de Presidència de la Diputació de Lleida, però primer s’espera tenir una reunió amb el president per saber perquè no es fa l’obra. Si l’Ajuntament de Torà no estigués econòmicament tant malament aquesta actuació en el camí d’Ardèvol valorada en 10.000,00 € ja s’hauria fet. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -277,7 +272,6 @@ El Sr. Alcalde li diu que està tot col·locat  i que la resta està espatllat p
 
 - El Sr. Roman RAGA i LLEIDA, regidor del grup municipal Independents per a la Segarra - Junts per Torà (InSe), pregunta sobre l’estat de reclamació de la devolució de la fiança del PP2. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -313,4 +307,3 @@ En compliment de l’article 111 del Decret Legislatiu 2/2003, estenc la present
 |Núria CASTELLÀ i GOU|Magí COSCO|LLOLA i ANDREU|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597

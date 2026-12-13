@@ -113,7 +113,6 @@ El Programa d’actuació consta de diferents camps concrets a desenvolupar dins
 
 ##### **VII. Valorització del patrimoni històric-cultural** 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _3_
 
@@ -175,7 +174,6 @@ Mitjana: no es realitza cap gestió i és necessari portar-la a terme.
 
 Alta: hi ha un incompliment legal o una mancança significativa i per tant és imminent realitzar l’actuació. 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _4_
 
@@ -199,7 +197,6 @@ Finalment, la **valoració econòmica** és una aproximació del cost que pot su
 
 El Consell Comarcal del Ripollès, com a impulsor de l’Agenda 21, serà responsable d’executar directament les actuacions previstes, o de negociar la seva execució amb les institucions i altres ens que es plantegi en cada cas. 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _5_
 
@@ -242,7 +239,6 @@ Alguns dels punts que convé tenir en compte en el planejament i que s’hauran 
 
 **Termini** :Mig **Periodicitat** : Puntual **Prioritat** : Mitjana **Entitats involucrades en la seva execució** : AjS, DPTOP, DMAH, Ciutadania **Fonts de finançament** : AjS, DPTOP **Valoració econòmica** : 45.000€ **Observacions** : - 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _6_
 
@@ -272,7 +268,6 @@ Per tal de fomentar i incentivar que la població no marxi del municipi i que hi
 
 **Termini** : Curt **Periodicitat** : Puntual **Prioritat** : Alta **Entitats involucrades en la seva execució** : AjS, CCR, DdG, DIUE **Fonts de finançament** : DdG, DIUE **Valoració econòmica** : - **Observacions** : **-** 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _7_
 
@@ -306,7 +301,6 @@ Es proposa potenciar els serveis assistencials a domicili per tal que les person
 
 **Termini** : Curt **Periodicitat** : Puntual **Prioritat** : Mitjana **Entitats involucrades en la seva execució** : CCR, DASC, DS **Fonts de finançament** : CCR, DASC, DS **Valoració econòmica** : Dependrà de les actuacions concretes que es vulguin dur a terme **Observacions** : - 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _8_
 
@@ -353,7 +347,6 @@ Partint del fet que tothom ha de tenir dret a la mobilitat, es proposa crear un 
 
 **Ens involucrats en la seva execució** : AjS, altres ajuntaments de la comarca, CCR, DdG, **Fonts de finançament** : CCR, ajuntaments de la comarca, DPTOP, DMAH **Valoració econòmica** : 2.000 €/any + partida d’actuacions **Observacions** : Indicador 5: Dependència de l’automòbil 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _9_
 
@@ -403,7 +396,6 @@ Per aquest fet, es proposa crear una línia d’autobusos els caps de setmana, p
 
 **Observacions** : Indicador 5: Dependència de l’automòbil 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _10_
 
@@ -425,7 +417,6 @@ Per altra banda es proposa que es faci un conveni entre l’Ajuntament i els nou
 
 **Termini** :Mig **Periodicitat** : Contínua **Prioritat** : Baixa **Entitats involucrades en la seva execució** : AjS **Fonts de finançament** : AjS **Valoració econòmica** : Dependrà de la utilització dels taxis **Observacions** : Indicador 4: Dependència de l’automòbil 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _11_
 
@@ -457,7 +448,6 @@ Seria interessant poder divulgar a través de tríptics i pannells els elements 
 
 **Termini** : Mig **Periodicitat** : Puntual **Prioritat** : Baixa **Ens involucrats en la seva execució** : AjS, CCR **Fonts de finançament** : DdG **Valoració econòmica** : 12.000 € **Observacions** : - 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _12_
 
@@ -487,7 +477,6 @@ Les jornades anirien destinades a la potenciació i divulgació de treballs real
 
 **Prioritat** : Mitjana **Ens involucrats en la seva execució** : AjS, CCR, entitats locals i/o comarcals, centres d’educació del municipi i/o de la comarca. **Fonts de finançament** : AjS, CCR **Valoració econòmica** : Entre 3.000-5.000€ **Observacions** : Es poden abaratir costos si es porten a terme en locals municipals. Cal la implicació directa i activa de representants d’entitats i de centres escolars. 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _13_
 
@@ -515,7 +504,6 @@ Aquest catàleg ha d’incloure, entre altres aspectes, unes fitxes descriptives
 
 **Termini** : Llarg **Periodicitat** : Puntual **Prioritat** : Mitjana **Ens involucrats en la seva execució** : AjS **Fonts de finançament** : DdG, CCR **Valoració econòmica** : Entre 12.000 i 35.000 € **Observacions** : - 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _14_
 
@@ -547,7 +535,6 @@ Per tant, es fa necessària la realització d’un projecte de minimització de 
 
 **Termini** : Curt **Periodicitat** : Puntual **Prioritat** : Alta **Ens involucrats en la seva execució** : AjS, DMAH, ACA, Fecsa-Endesa, DdG **Fonts de finançament** : DdG **Valoració econòmica** : Entre 18.000 i 25.000 € **Observacions** : - 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _15_
 
@@ -573,7 +560,6 @@ Aquest tipus d’activitats poden tenir un impacte negatiu sobre espècies de fl
 
 **Termini** : Curt/Mig **Periodicitat:** Puntual **Prioritat** : Alta **Ens involucrats en la seva execució** : AjS, DMAH, ACA **Fonts de finançament** : DdG, ACA **Valoració econòmica** : Depenent de la necessitar de realitzar l’estudi **Observacions** : - 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _16_
 
@@ -603,7 +589,6 @@ Aquesta actuació funciona perfectament a Molló, per el que es considera que po
 
 **Termini** : Curt **Periodicitat:** Puntual **Prioritat** : Mitjana **Ens involucrats en la seva execució** : AjS, ciutadania **Fonts de finançament** : AjS, altres gremis implicats en l’acció **Valoració econòmica** : - **Observacions** : - 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _17_
 
@@ -645,7 +630,6 @@ També s’ha de tenir en compte que segons la legislació vigent a nivell de l�
 
 **Termini** : Mig **Periodicitat** : Puntual **Prioritat** : Mitjana-Alta **Ens involucrats en la seva execució** : AjS, CCR, DdG **Fonts de finançament** : AjS, CCR, DdG **Valoració econòmica** : Entre 6000-8000 € l’elaboració del document. No es pressuposten, els possibles projectes executius que calguin per l’adequació d’alguns trams dels camins identificats, així com la senyalització adequada d’aquests. **Observacions** : Caldria realitzar-ho amb celeritat elevada, donat que cada any que passa es perden nous camins i moren els vells pastors que recorden per on passaven aquestes rutes de transhumància. 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _18_
 
@@ -681,7 +665,6 @@ A més es podria aconseguir la protecció d’aquest, incloent-los en els elemen
 
 **Observacions** : Es pot fer conjuntament als escolars, com a activitat de descoberta, perquè els nens i nenes se sentin més “seus” aquells peus concrets que es vulguin salvaguardar de cara al futur. 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _19_
 
@@ -711,7 +694,6 @@ El municipi compta amb un important referent del món de l’esport de neu, l’
 
 **Ens involucrats en la seva execució** : AjS, responsables de l’estació d’esquí **Fonts de finançament** :  AjS, estació d’esquí de Vall Ter 2000, DPTOP **Valoració econòmica** : 4.000-5.000 € **Observacions** : - 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _20_
 
@@ -738,7 +720,6 @@ Es proposa l’adopció de mesures per a potenciar l’ús de la bicicleta (sigu
 |**ACTUACIÓ: **|**27. Programa de manteniment i conservació de les lleres 2007-2010**|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _21_
 
@@ -772,7 +753,6 @@ Per aquest motiu, es proposa realitzar un inventari dels usos associats al lleur
 
 **Termini** : Curt/Mig **Periodicitat:** Puntual **Prioritat** : Alta **Ens involucrats en la seva execució** : AjS, DMAH, ACA **Fonts de finançament** : DdG, ACA **Valoració econòmica** : - **Observacions: -** 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _22_
 
@@ -811,7 +791,6 @@ El Catàleg determinaria les àrees a incloure partint de paràmetres com la pro
 
 **ACTUACIÓ: 31. Promoció dels productes locals** 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _23_
 
@@ -831,7 +810,6 @@ Finalment, es pot crear una marca de productes a nivell local i/o comarcal.
 
 **Valoració econòmica:** Estudi per determinar els productes locals i disseny de la campanya de difusió: 8.000 € **Observacions:** Indicador 15: Dependència econòmica exterior, Indicador 16: Vulnerabilitat econòmica del municipi, Indicador 17: Proximitat de l’oferta comercial 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _24_
 
@@ -861,7 +839,6 @@ Es proposa que des del consistori municipal, s’informi i es promocioni el Cont
 
 **Termini** : Curt **Periodicitat** :Contínua **Prioritat** : Alta **Entitats involucrades en la seva execució** : AjS, CCR, DAAA **Fonts de finançament** : Unió Europea, DAAA, DMAH **Valoració econòmica** : No es valora **Observacions** : Indicador 6: Sòls de Sostenibilitat garantida, Indicador 16: Vulnerabilitat econòmica del municipi, Indicador 19: Qualitat ambiental de les activitats econòmiques 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _25_
 
@@ -902,7 +879,6 @@ Aquest projecte informarà dels valors naturals, culturals i històrics de Setca
 
 **Termini** : Mig **Periodicitat:** Puntual **Prioritat** : Baixa **Ens involucrats en la seva execució** : AjS, CCR, DdG **Fonts de finançament** : AjS, CCR, DdG **Valoració econòmica** : 15.000 € **Observacions** : - 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _26_
 
@@ -922,7 +898,6 @@ Amb aquesta acció es pretén facilitar la informació al visitant i donar una i
 
 **Termini** : Llarg **Periodicitat** : Puntual **Prioritat** : Mitjana **Entitats involucrades en la seva execució** : AjS, CCR, DdG, consorcis i entitats **Fonts de finançament** : DdG, Consorci Ripollès desenvolupament, CCR **Valoració econòmica** : 2.000 € recull + edició i impressió+ web **Observacions** : - 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _27_
 
@@ -970,7 +945,6 @@ Altres criteris a tenir en compte en la construcció de la zona urbana són:
 
 **Termini** : Curt **Periodicitat** : Puntual **Prioritat** : Mitjana **Entitats involucrades en la seva execució** : AjS, DMAH, CCR, DPTOP **Fonts de finançament** : DdG **Valoració econòmica** : 5.000 € **Observacions** : - 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _28_
 
@@ -1000,7 +974,6 @@ El municipi de Setcases pateix problemes de subministrament d’aigua, al detect
 
 **Termini** : Curt **Periodicitat** : Puntual **Prioritat** : Alta **Entitats involucrades en la seva execució** : AjS, ACA, CCR **Fonts de finançament** : AjS, ACA, CCR **Valoració econòmica** : 8.000 € **Observacions** : - 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _29_
 
@@ -1044,7 +1017,6 @@ Un cop es coneguin les dades anteriors, caldrà procedir a legalitzar tots aquel
 
 **Termini** : Curt **Periodicitat** : Puntual **Prioritat** : Alta **Entitats involucrades en la seva execució** : AjS, Comunitat d’Usuaris d’Aigües, ACA **Fonts de finançament** : DdG **Valoració econòmica** : 4.000 € **Observacions** : - 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _30_
 
@@ -1079,7 +1051,6 @@ Es proposa millorar la ubicació, quantitat i servei de la recollida selectiva d
 
 **Termini** : Mig **Periodicitat** : Puntual **Prioritat** : Baixa **Entitats involucrades en la seva execució** : AjS, CCR **Fonts de finançament** : CCR **Valoració econòmica** : Variable en funció de la implantació **Observacions** : Indicador 2: Producció neta de residus; Indicador 3: Rendiment de la recollida selectiva 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _31_
 
@@ -1105,7 +1076,6 @@ Es proposa instal·lar una deixalleria mòbil a Setcases, que estigui instal·la
 
 **Termini** : Llarg **Periodicitat** : Puntual **Prioritat** : Baixa **Entitats involucrades en la seva execució** : AjS, CCR **Fonts de finançament** : CCR **Valoració econòmica** : Variable en funció de la implantació **Observacions** : Indicador 2: Producció neta de residus; Indicador 3: Rendiment de la recollida selectiva 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _32_
 
@@ -1141,7 +1111,6 @@ A més, l’Ajuntament també ha d’establir els requisits que han de complir l
 
 **Termini** : Curt **Periodicitat** : Puntual **Prioritat** : Alta **Entitats involucrades en la seva execució** : AjS, CCR, DMAH **Fonts de finançament** : DdG **Valoració econòmica** : 1.000 € **Observacions** : Indicador 19: Despesa municipal en matèria de sostenibilitat 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _33_
 
@@ -1176,7 +1145,6 @@ Es proposa establir com a prioritat municipal l’ús d’energies alternatives 
 
 **Termini** : Llarg **Periodicitat** : Puntual **Prioritat** : Baixa **Entitats involucrades en la seva execució** : AjS, ICAEN **Fonts de finançament** : DdG **Valoració econòmica** : En funció de cada instal·lació **Observacions** : - 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _34_
 
@@ -1188,7 +1156,6 @@ _34_
 
 **Termini** : Mig **Periodicitat** : Contínua **Prioritat** : Mitjana **Entitats involucrades en la seva execució** : AjS, CAP, CCR **Fonts de finançament** : Àrea de sanitat CCR **Valoració econòmica** : 3.000 € **Observacions** : Indicador 10: Índex d’envelliment de la població, Indicador 12: Taxa de mortalitat, Indicador 13: Equipaments assistencials per a la gent gran 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _35_
 
@@ -1225,7 +1192,6 @@ El coneixement d’aquests punts conflictius ha de potenciar la no instal·laci�
 
 **Termini** : Mig **Periodicitat:** Contínua **Prioritat** : Mitjana **Ens involucrats en la seva execució** : AjS, CCR, DdG, ACA **Fonts de finançament** : AjS, CCR, DdG **Valoració econòmica** : 15.000 **Observacions** : - 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _36_
 
@@ -1268,7 +1234,6 @@ A continuació, en la proposta de pla d’acció s’exposa per a cada una de le
 |18|Coordinació de les actuacions entre l’Ajuntament i<br>l’Associació de Caçadors, les Societats de pesca, les<br>associacions de veïns...|Curt|Periòdica|Mitjana|-|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _37_
 
@@ -1339,7 +1304,6 @@ _Document II: Pla d’Acció Local per a la Sostenibilitat_
 |50|Realització de mapes de riscos geològics de detall|Mig|Contínua|Mitjana|15.000|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _39_
 
@@ -1413,7 +1377,6 @@ _Document II: Pla d’Acció Local per a la Sostenibilitat_
 |14|Elaboració d’un catàleg del patrimoni natural|Llarg|Puntual|Mitjana|23.500|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _41_
 
@@ -1432,7 +1395,6 @@ _41_
 ||**_TOTAL_**||**_51 actuacions_**||**_258.400_**|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _42_
 
@@ -1472,7 +1434,6 @@ Atès que els indicadors de sostenibilitat són eines d’avaluació, caldrà do
 
 Els indicadors han de complir una sèrie de requisits per dotar al sistema de la major qualitat estadística possible. Aquests requisits són: 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _43_
 
@@ -1530,7 +1491,6 @@ Els indicadors generals, establerts per la Diputació de Girona, els quals serve
 
 4. Consum net d’energia 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _44_
 
@@ -1572,7 +1532,6 @@ _44_
 
 20. Despesa municipal en matèria de sostenibilitat 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _45_
 
@@ -1613,7 +1572,6 @@ En la següent taula s’enumeren tots els indicadors.
 
 A continuació hi ha una fitxa per a cada indicador en la qual es descriuen totes les característiques de cada un dels indicadors proposats. 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _46_
 
@@ -1635,7 +1593,6 @@ _46_
 |**Observacions**|Uns valors alts d’aquest indicador ens donaran a entendre consums<br>racionals d’aigua i, alhora, estats dels sistemes fluvials poc o molt<br>sanejats i amb comunitats biològiques ben estructurades. Tanmateix,<br>un índex baix significarà despeses d’aigua no adequades i cabals als<br>corrents d’aigua de poca qualitat.|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _47_
 
@@ -1656,7 +1613,6 @@ _47_
 |**Observacions**|Un valor elevat de l’indicador (proper a 500) significarà baixes taxes de<br>reciclatge, és a dir, producció unitària de residus poc conformes amb<br>els objectius del PGRM.<br>Com més baix sigui el valor, més elevada serà la taxa d’aprofitament.<br>L’indicador en aquest punt valora de la mateixa manera el residu no<br>produït (minimització) que el produït i reaprofitat.|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _48_
 
@@ -1677,7 +1633,6 @@ _48_
 |**Observacions**|Un valor baix de l’indicador (lluny del 60%) significarà baixes taxes de<br>reciclatge, és a dir, producció unitària de residus poc conformes amb<br>els objectius del PGRM.<br>Com més baix sigui el valor, més elevada serà la taxa d’aprofitament.|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _49_
 
@@ -1698,7 +1653,6 @@ _49_
 |**Observacions**|Els valors alts indiquen consums bruts d’energia no renovable més<br>elevats, tant si es poden imputar a minsos consums absoluts com si és<br>per una major quota d’energia renovable utilitzada.<br>Contràriament, els valors baixos significaran estalvi net o bé increment<br>de la taxa d’energia renovable utilitzada. En qualsevol dels casos es<br>tractarà, en definitiva, de consums menys òptims d’energia no<br>renovable.|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _50_
 
@@ -1719,7 +1673,6 @@ _50_
 |**Observacions**|Un valor baix de l’indicador (proper a 0) representarà poc ús de<br>l’automòbil, mentre que un valor elevat (proper a 100) significarà una<br>elevada dependència de l’automòbil per a les necessitats de mobilitat.|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _51_
 
@@ -1761,7 +1714,6 @@ _Document II: Pla d’Acció Local per a la Sostenibilitat_
 |**Observacions**|Una alta afinitat per aquest índex significarà que la comarca manté<br>espècies indicadores amb bona estructuració en els diferents hàbitats<br>representats. Tot i que no necessàriament, també pot indicar<br>l’existència d’un territori prou diversificat pet que fa als principals<br>ambients naturals que s’exemplifiquen en el conjunt de les nostres<br>comarques.<br>De manera genèrica, d’un valor alt de l’indicador se’n podrà deduir una<br>baixa pressió antròpica damunt els ecosistemes o bé una bona<br>integració de les activitats humanes en el seu entorn natural.<br>De forma contrària, una baixa biodiversitat estructural comportarà<br>l’existència de territoris molt homogeneïtzats des del punt de vista<br>ambiental i/o una important afectació de l’activitat antròpica en els<br>ecosistemes, fet que es traduirà en una vanalització de les seves<br>comunitats biològiques.<br>Actualment no es disposa d’un catàleg faunístic que permeti calcular<br>l’indicador.|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _53_
 
@@ -1783,7 +1735,6 @@ _53_
 |**Observacions**|El grau de compacitat està dins els límits establerts, segons el barem<br>de la Diputació de Girona, que considera que l'indicador hauria d’estar<br>entre els 30 i els 100 habitatges/hectàrea.|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _54_
 
@@ -1804,7 +1755,6 @@ _54_
 |**Observacions**|Un nombre elevat d’habitatges vacants (desocupats i/o de segona<br>residència) pot indicar una baixa cohesió social i l’existència de zones<br>urbanes degradades.|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _55_
 
@@ -1829,7 +1779,6 @@ Aquest indicador avalua el grau amb que una comunitat local envelleix, calculant
 |**Observacions**|L’índex d’envelliment de la població és molt elevat, clarament per sobre<br>del màxim desitjat (120), el que indica per una banda una gran franja<br>de població d’edat superior als 65 anys, i per altra una escassa franja<br>de població jove. Aquest paràmetre s’ha d’intentar reduir fins als nivells<br>desitjats.|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _56_
 
@@ -1850,7 +1799,6 @@ _56_
 |**Observacions**|Aquest indicador té en compte la població amb estudis de ESO, EGB,<br>batxillerat, FP, batxillerat superior i estudis universitaris.|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _57_
 
@@ -1871,7 +1819,6 @@ _57_
 |**Observacions**|-|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _58_
 
@@ -1892,7 +1839,6 @@ _58_
 |**Observacions**|-|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _59_
 
@@ -1913,7 +1859,6 @@ _59_
 |Observacions|Aquest indicador pot ser també una mesura del grau de cohesió i<br>d’implicació de la població en aquells assumptes de caire municipal.|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _60_
 
@@ -1935,7 +1880,6 @@ _60_
 |**Observacions**|-|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _61_
 
@@ -1956,7 +1900,6 @@ _61_
 |**Observacions**|Els serveis és el principal sector econòmic del municipi|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _62_
 
@@ -1977,7 +1920,6 @@ _62_
 |**Observacions**|El fet que un municipi tingui un comerç minorista fort i distribuït pels<br>diferents barris urbans, a més de la importància econòmica que això<br>representa, suposa que la ciutat té una estructura urbana amb<br>diversitat d’usos que permet una bona accessibilitat als comerços, i per<br>tant, redueix també els possibles problemes de mobilitat.|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _63_
 
@@ -1998,7 +1940,6 @@ _63_
 |**Observacions**|La taxa d’atur sobre la població activa (Taxa d’atur 1), és un indicador<br>estandarditzat que permet treballar i comparar amb altres municipis, o a<br>nivell comarcal i de tot Catalunya. La taxa d’atur sobre el total de<br>població compresa entre 15-64 anys (Taxa d’atur 2), tot i no ser<br>comparatiu en d’altres municipis, dóna una idea més aproximada de la<br>taxa d’atur real del municipi.|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _64_
 
@@ -2019,7 +1960,6 @@ _64_
 |**Observacions**|Aquest indicador no té en compte aquelles empreses que tot i haver<br>realitzat millores mediambientals no consten en cap registre ja que les<br>millores realitzades no han estat verificades per una entitat de control<br>acreditada per l’administració.|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _65_
 
@@ -2040,7 +1980,6 @@ _65_
 |**Observacions**|-|
 
 
-_Agenda 21 local Document II: Pla d’Acció Local per a la Sostenibilitat_ 
 
 _66_
 

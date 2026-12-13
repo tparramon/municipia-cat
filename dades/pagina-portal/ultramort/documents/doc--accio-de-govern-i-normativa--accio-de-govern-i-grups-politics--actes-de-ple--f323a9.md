@@ -66,7 +66,6 @@ Actua com a Secretària, la Secretària-Interventora de la Corporació, Joana Ma
 
 ÓRGANO EXPEDIENTE AJUNTAMENT X2021000035 SIGNATURES 1.- MARIA GRÀCIA SERRATS PARETAS (SIG) (Alcaldessa), 12/07/2021 16:46 2.- JOANA MARIA LLOR SERRA (SIG) (Secretària - Interventora), 12/07/2021 16:48 
 
-DOCUMENT ACTA_PLE 
 
 Codi Segur de Verificació: 7c724d8c-57eb-4b7f-8053-fd8e038f7068 Origen: Administració Identificador documento original: ES_L01081000_2021_13263557 Data d'impressió: 12/07/2021 16:49:32 Pàgina 2 de 12 
 
@@ -103,11 +102,8 @@ plànol que s’incorpora annex en el present acord.
 
 <!-- pàgina 3 -->
 
-ÓRGANO 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000035 
 
 AJUNTAMENT 
 
@@ -135,13 +131,10 @@ Atès la Intervenció va informar favorablement la proposta d’Alcaldia.
 
 <!-- pàgina 4 -->
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000035 
 
 AJUNTAMENT 
 
-ÓRGANO 
 
 Codi Segur de Verificació: 7c724d8c-57eb-4b7f-8053-fd8e038f7068 Origen: Administració Identificador documento original: ES_L01081000_2021_13263557 Data d'impressió: 12/07/2021 16:49:32 Pàgina 4 de 12 
 
@@ -193,11 +186,8 @@ Els regidors es donen per assabentats.
 
 <!-- pàgina 5 -->
 
-ÓRGANO 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000035 
 
 AJUNTAMENT 
 
@@ -240,11 +230,8 @@ Vist l'informe de Secretaria de data 30 de desembre de 2020 sobre la Legislació
 
 <!-- pàgina 6 -->
 
-ÓRGANO 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000035 
 
 AJUNTAMENT 
 
@@ -302,13 +289,10 @@ detall:
 
 <!-- pàgina 7 -->
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000035 
 
 AJUNTAMENT 
 
-ÓRGANO 
 
 Codi Segur de Verificació: 7c724d8c-57eb-4b7f-8053-fd8e038f7068 Origen: Administració Identificador documento original: ES_L01081000_2021_13263557 Data d'impressió: 12/07/2021 16:49:32 Pàgina 7 de 12 
 
@@ -355,11 +339,8 @@ L'Ajuntament d’Ultramort  té la voluntat d'avançar cap a l'establiment de po
 
 <!-- pàgina 8 -->
 
-ÓRGANO 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000035 
 
 AJUNTAMENT 
 
@@ -404,11 +385,8 @@ El/La primer/a, en representació del Servei Català de Trànsit, organisme aut�
 
 <!-- pàgina 9 -->
 
-ÓRGANO 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000035 
 
 AJUNTAMENT 
 
@@ -441,11 +419,8 @@ Cinquè.- D'acord amb el que s'ha exposat, es considera convenient establir el m
 
 <!-- pàgina 10 -->
 
-ÓRGANO 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000035 
 
 AJUNTAMENT 
 
@@ -498,11 +473,8 @@ El Servei Català de Trànsit gestionarà i ingressarà el cobrament de les sanc
 
 <!-- pàgina 11 -->
 
-ÓRGANO 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000035 
 
 AJUNTAMENT 
 
@@ -559,9 +531,7 @@ No obstant això, el Ple, amb superior criteri acordarà allò que cregui més c
 
 ÓRGANO AJUNTAMENT 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENTE X2021000035 
 
 Codi Segur de Verificació: 7c724d8c-57eb-4b7f-8053-fd8e038f7068 Origen: Administració Identificador documento original: ES_L01081000_2021_13263557 Data d'impressió: 12/07/2021 16:49:32 Pàgina 12 de 12 
 

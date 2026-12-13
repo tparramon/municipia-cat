@@ -285,7 +285,6 @@ XHTML XP LONALRA Xf
 
 Desglose de los ingresos corrientes
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -454,7 +453,6 @@ indirecto canario (IGIC)
 
 Desglose de los ingresos corrientes
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -551,7 +549,6 @@ CSS af EoxuTmi t l'VALAA xò
 
 <!-- pàgina 5 -->
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -651,7 +648,6 @@ requerimiento previo
 
 Desglose de los ingresos corrientes
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -747,7 +743,6 @@ CSS af EoxuTmi t l'VALAA xò
 
 Desglose de los ingresos corrientes
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -919,7 +914,6 @@ XHTML XP LONALRA Xf
 
 Desglose de los ingresos corrientes
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -1013,7 +1007,6 @@ beneficios
 
 Desglose de los ingresos corrientes
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -1308,7 +1301,6 @@ Desglose de los ingresos de operaciones de
 
 capital y financieras
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -1459,7 +1451,6 @@ Desglose de los ingresos de operaciones de
 
 capital y financieras
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -1633,7 +1624,6 @@ Desglose de los ingresos de operaciones de
 
 capital y financieras
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -1817,7 +1807,6 @@ en moneda distinta del
 Desglose de los ingresos de operaciones de
 capital y financieras
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -1957,7 +1946,6 @@ CSS af EoxuTmi t l'VALAA xò
 
 Desglose de los gastos corrientes
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -2047,7 +2035,6 @@ personal
 
 Desglose de los gastos corrientes
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -2144,7 +2131,6 @@ Cambhuctihlac v
 
 Desglose de los gastos corrientes
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -2237,7 +2223,6 @@ peritajes
 
 Desglose de los gastos corrientes
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -2420,7 +2405,6 @@ Diferencias de cambio
 
 Desglose de los gastos corrientes
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -2588,7 +2572,6 @@ otros organismos
 
 Desglose de los gastos corrientes
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -2751,7 +2734,6 @@ XHTML XP LONALRA Xf
 
 Desglose de los gastos corrientes
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -2953,7 +2935,6 @@ Desglose de los gastos de operaciones de capital
 
 y financieras
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -3063,7 +3044,6 @@ Desglose de los gastos de operaciones de capital
 
 y financieras
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -3157,7 +3137,6 @@ Desglose de los gastos de operaciones de capital
 
 y financieras
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 
@@ -3253,7 +3232,6 @@ Desglose de los gastos de operaciones de capital
 
 y financieras
 
-Ejercicio Corriente
 
 Ejercicios cerrados
 

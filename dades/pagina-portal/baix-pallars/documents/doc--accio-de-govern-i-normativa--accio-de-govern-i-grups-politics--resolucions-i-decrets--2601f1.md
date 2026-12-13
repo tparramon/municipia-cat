@@ -81,11 +81,9 @@ Uri de validació FUBSS RR SR BUS OERSOS SRA GP A ROS PDR BS Cap iranyolgpor esc
 
 Josep Maria Semino Laguia
 
-Signatura 2 de 2
 
 144/11/2016 ÍSECRETARIINTERVENTOR
 
-Signatura 1 de 2
 Nuria Agulló Salvà
 
 Aiuntament de Baix Pallars
@@ -159,13 +157,10 @@ RIBES REALS CASA DISC E AIS DS PSAR0 988) O VE Ca mI Ans ajggor esorto a la dire
 
 (14/14/2016 TALCALDE
 
-Josep Maria Semino Laguia
 
-Signatura 2 de 2
 
 14/11/2046 ÍSECRETARIINTERVENTOR
 
-Signatura 1 de 2
 Nuria Agulló Salvà
 
 Aiuntament de Baix Pallars
@@ -241,17 +236,14 @@ RB RIBAS LAS RS OB E P VA SS RS ABS PIDIGI9S DE PPP CIRURIFARS jor escrio a ha d
 
 <!-- pàgina 4 -->
 
-Signatura 2 de 2
 
 (44/11/2016 lALCALDE
 
-Josep Maria Semino Laguia
 
 Aiuntament de Baix Pallars
 
 14/11/2016 ÍSECRETARIINTERVENTOR
 
-Signatura 1 de 2
 
 Nuria Agulló Salvà
 

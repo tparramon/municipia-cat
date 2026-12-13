@@ -156,7 +156,6 @@ DATOS DEL CONTRATISTA
 NIF: 77616900L - JORDI SABE TORT - SPAIN (ESPANA)
 - SPAIN (ESPANA)
 
-Fecha y Hora: 06/02/2013 13:43:19
 
 http://rpe.meh.es/regeon2/contratos/Justificante.aspx"tipo-CONTRATO 02/03/2016
 
@@ -241,7 +240,6 @@ DATOS DEL CONTRATISTA
 NIF: 37315780M - MARTA MORATO PASALODOS - SPAIN CESPANA)
 - SPAIN (ESPANA) ,
 
-Fecha y Hora: 13/12/2013 13:42:48
 
 http://rpe.meh.es/regcon2/contratos/Justificante.aspxetipocCONTRATO 02/03/2016
 
@@ -315,7 +313,6 @@ DATOS DEL CONTRATISTA
 CIF: A59082644 - - CONSTRUCCIONS DEUMAL SA - SPAIN (ESPANA)
 CIF: 360697000 - MATERIALS SOLER SCP - SPAIN (ESPANA)
 
-Fecha y Hora: 16/09/2013 11:11:10
 
 http://rpc.meh.es/regcon2/contratos/Justificante.aspx "tipo CONTRATO 02/03/2016
 
@@ -373,7 +370,6 @@ DATOS DEL CONTRATISTA
 
 CIF: A08523094 - ALUMBRADOS VIARIOS SA - SPAIN (ESPANA)
 
-Fecha y Hora: 23/07/2013 14:13:08
 
 http://rpc.meh.es/regcon2/contratos/Justificante.aspx "tipo sCONTRATO 02/03/2016
 
@@ -449,7 +445,6 @@ DATOS DEL CONTRATISTA
 
 CIF: A08478067 - GRAFICAS ARCO SA - SPAIN (ESPANA)
 
-Fecha y Hora: 20/03/2013 10:00:18
 
 . http://rpc.meh.es/regcon2/contratos/Justificante.aspxtiposCONTRATO 02/03/2016
 
@@ -532,7 +527,6 @@ Invitaciones Directas: 10
 
 CIF: B62071998 - SIC BOSCH SL - SPAIN (ESPANA)
 
-Fecha y Hora: 18/06/2013 17:08:52
 
 http://rpe.meh.es/regeon2/contratos/Justificante.aspxtipo-CONTRATO 02/03/2016
 
@@ -587,7 +581,6 @@ DATOS DEL CONTRATISTA
 
 CIF: A08190696 - COPCISA, SA - SPAIN (ESPANA)
 
-Fecha y Hora: 16/10/2013 11:48:56
 
 http://rpc.meh.es/regcon2/contratos/Justificante.aspx tipo CONTRATO / 02/03/2016
 
@@ -664,7 +657,6 @@ DATOS DEL CONTRATÍSTA
 
 CIF: J65245854 - MARAGDA SCP - SPAIN (ESPANA) I
 
-Fecha y Hora: 20/06/2013 09:19:05
 
 http://rpe.meh.es/regcon2/contratos/Justificante.aspx "tipo CONTRATO 02/03/2016
 
@@ -724,7 +716,6 @@ DATOS DEL CONTRATISTA
 
 CIF: J60697000 - MATERIALS SOLER SCP - SPAIN (ESPANA)
 
-Fecha y Hora: 18/06/2013 17:02:43
 
 http://rpe.meh.es/regeon2/contratos/Justificante.aspx tipo CONTRATO
 
@@ -808,7 +799,6 @@ DATOS DEL CONTRATISTA
 
 CIF: B63845952 - TREMUN CONSULTING SLU - SPAIN (ESPANA)
 
-Fecha y Hora: 23/08/2013 08:24:12
 
 http://tpe.meh.es/regcon2/contratos/Justificante.aspxTtipo-CONTRATO 02/03/2016
 
@@ -866,7 +856,6 @@ DATOS DEL: CONTRATISTA
 
 CIF: A59082644 - CONSTRUCCIONES DEUMAL SA - SPAIN (ESPANA)
 
-Fecha y Hora: 16/04/2013 09:31:45
 
 http :/rpe.meh.es/re gcon2/contratos/Justificante.aspxtipocCONTRATO 02/03/2016
 
@@ -937,7 +926,6 @@ DATOS DEL CONTRATISTA : .
 NIF: 40956884VI - ELISEO ALONSO GARCIA - SPAIN (ESPANA)
 - SPAIN (ESPANA)
 
-Fecha y Hora: 10/04/2013 17:19:01
 
 http://rpe.meh.es/regcon2/contratos/Justificante.aspx"tipo-CONTRATO 02/03/2016
 

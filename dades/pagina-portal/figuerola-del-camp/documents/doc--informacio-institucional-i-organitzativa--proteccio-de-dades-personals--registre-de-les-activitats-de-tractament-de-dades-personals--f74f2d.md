@@ -656,7 +656,6 @@ Pág. 1
 
 <!-- pàgina 21 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 # **<mark>Document Control</mark>** 
@@ -701,11 +700,9 @@ Informe-guía EIPD VID BIO v1.1
 |**Signature:**||
 
 
-Pág. 2
 
 <!-- pàgina 22 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 ## **Contenido** 
@@ -744,11 +741,9 @@ Informe-guía EIPD VID BIO v1.1
 |8.2|Juicio de necesidad|25|
 
 
-Pág. 3
 
 <!-- pàgina 23 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 |8.3<br>Juicio de proporcionalidad en sentido estricto: análisis del balance entre riesgo-||
@@ -764,11 +759,9 @@ Informe-guía EIPD VID BIO v1.1
 |5.<br>ANEXO II VIDSIGNER SECURITY|54|
 
 
-Pág. 4
 
 <!-- pàgina 24 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 ## **<mark>1 Introducción</mark>** 
@@ -785,20 +778,16 @@ Aunque VID, conforme al art. 35.1<sup>1</sup> RGPD, no está obligada a la reali
 
 > 1 “1.Cuando sea probable que un tipo de tratamiento, en particular si utiliza nuevas tecnologías, por su naturaleza, alcance, contexto o fines, entrañe un alto riesgo para los derechos y libertades de las personas físicas, el responsable del tratamiento realizará, antes del tratamiento, una evaluación del impacto de las operaciones de tratamiento en la protección de datos personales. Una única evaluación podrá abordar una serie de operaciones de tratamiento similares que entrañen altos riesgos similares.” 
 
-Pág. 5
 
 <!-- pàgina 25 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 Por ello, el presente informe es el resultado de dicho trabajo de ayuda para la realización de un análisis de riesgos del tratamiento que deben llevar a cabo los responsables, el cual es necesario para la utilización del servicio VIDsigner BIO, con el objeto de analizar los riesgos de protección de datos y seguridad del tratamiento de datos, que deberá abordar los riesgos normativos del tratamiento en cuanto a los fines legítimos del mismo y al juicio de necesidad y proporcionalidad del tratamiento, evaluación que es competencia y responsabilidad de los responsables del tratamiento, en virtud del referido art. 35.1 del RGPD. 
 
-Pág. 6
 
 <!-- pàgina 26 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 ## **<mark>2 Resumen ejecutivo</mark>** 
@@ -837,11 +826,9 @@ Los aspectos más significativos de los capítulos que se desarrollan a lo largo
 
 - <u>Subencargados del tratamiento contratados por VID para prestarle diversos servicios:</u> 
 
-Pág. 7
 
 <!-- pàgina 27 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
    - FIRMAPROFESIONAL, para la prestación a VID de servicios de emisión de certificados digitales. 
@@ -878,11 +865,9 @@ El responsable debe escoger una metodología para llevar adelante la EIPD, por e
 
 La EIPD se extiende a todo el proceso del tratamiento de los datos biométricos. 
 
-Pág. 8
 
 <!-- pàgina 28 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 #### **Principales riesgos de privacidad identificados** 
@@ -909,11 +894,9 @@ Se indicará un resumen del juicio de proporcionalidad en sentido estricto (apar
 
 Se debe indicar un resumen de las conclusiones del riesgo. 
 
-Pág. 9
 
 <!-- pàgina 29 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 **<mark>3 Descripción del tratamiento</mark>** 
@@ -962,11 +945,9 @@ ser identificada también como subencargado del tratamiento en aquellos supuesto
 
 `o` FIRMAPROFESIONAL, para la prestación a VID de servicios de firma electrónica. 
 
-Pág. 10
 
 <!-- pàgina 30 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 - MICROSOFT IRELAND OPERATIONS LIMITED, para la prestación a VID de servicios de infraestructura tecnológica (AZURE). 
@@ -999,11 +980,9 @@ Durante el plazo temporal que el tratamiento de los datos biométricos es realiz
 
 Se trata de datos biométricos. Dichos datos son la posición, tiempo y presión de los rasgos de la firma. 
 
-Pág. 11
 
 <!-- pàgina 31 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 ### **3.4 Identificación del Responsable-RGPD** 
@@ -1046,11 +1025,9 @@ Identificar todos los procesos de la organización que pueden estar relacionados
 
 - Indicar el contexto del sistema/s propuesto/s para la implementación del tratamiento y el detalle de las tecnologías empleadas: …….. 
 
-Pág. 12
 
 <!-- pàgina 32 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 ### **3.7 Contexto externo de la entidad y el tratamiento** 
@@ -1065,11 +1042,9 @@ Si bien la firma electrónica cualificada (denominada “reconocida” en la Ley
 
 Los servicios de firma electrónica manuscrita de VIDsigner BIO están orientados a entornos presenciales de firma, lo cual permite a las administraciones que los ciudadanos que acudan a hacer alguna tramitación, aunque no dispongan de medios electrónicos o no deseen utilizar los sistemas IDCat o IDCat móvil (sistemas de firma electrónica proporcionados por la Administración basados en certificados electrónicos), puedan firmar, con la máxima seguridad jurídica, sus solicitudes e instancias sobre una tablet, tal como lo harían en papel. De esta forma, los ciudadanos no necesitan disponer de ningún elemento tecnológico adicional y a la administración pública le permite incluir el documento (instancia, solicitud, etc..) firmado en el expediente de forma totalmente electrónica, cumpliendo de esta forma el mandato de la Ley 39/2015. Por tanto, el servicio VIDsigner garantiza el derecho del ciudadano a firmar manuscritamente el documento electrónico presentado ante la Administración, otorgando a ambas partes la seguridad jurídica de la autoría y autenticidad de la firma. 
 
-Pág. 13
 
 <!-- pàgina 33 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 ## **<mark>4 Licitud del tratamiento y cumplimiento normativo</mark>** 
@@ -1098,11 +1073,9 @@ En relación a los referidos aspectos de cumplimiento normativo y el resto de as
 
 > 3 Excepto lo establecido por la Disposición final undécima de la LOPDGDD (Modificación de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno), que modifica el apartado 1 del artículo 15. 
 
-Pág. 14
 
 <!-- pàgina 34 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 7. Derechos del interesado. derecho de acceso 
@@ -1139,11 +1112,9 @@ Informe-guía EIPD VID BIO v1.1
 
 23. Evaluación de impacto relativa a la protección de datos 
 
-Pág. 15
 
 <!-- pàgina 35 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 **<mark>5 Metodología de la EIPD</mark>** 
@@ -1174,11 +1145,9 @@ tratamiento<br>Asesoramiento por parte Revisiónantecambiosdel<br>del DPD<br><!-
 
 La EIPD se circunscribe al tratamiento de los datos biométricos por considerar que únicamente dicho tratamiento <u>resulta probable que supone un riesgo significativo para los derechos y libertades de las personas.</u> 
 
-Pág. 16
 
 <!-- pàgina 36 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 ## **<mark>6 Análisis del tratamiento</mark>** 
@@ -1223,11 +1192,9 @@ Se identifican tres categorías de datos personales en la fase de entrada de dat
 
    - NIF (obligatorio) 
 
-Pág. 17
 
 <!-- pàgina 37 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 `o` correo electrónico (opcional) 
@@ -1282,11 +1249,9 @@ Así, en el servicio de firma VIDsigner BIO la aplicación del responsable se co
 
 La APP VIDsigner BIO es responsable de mostrar el documento al usuario y recabar la firma que procesará el Servicio de Cloud. 
 
-Pág. 18
 
 <!-- pàgina 38 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 <u>Autenticación: todas las peticiones enviadas al API de VIDsigner son autenticadas siguiendo el</u> esquema básico de autenticación HTTP como está definido en RFC-2617. 
@@ -1333,11 +1298,9 @@ Este autenticador ID se almacena en un área privada “sandboxed” para evitar
 
 <u>Información intercambiada</u> 
 
-Pág. 19
 
 <!-- pàgina 39 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 - Datos del servicio a los dispositivos: El servicio envía a los dispositivos (tabletas) la información necesaria para realizar un proceso de firma, que incluye: 
@@ -1386,11 +1349,9 @@ Esta información se almacena cifrada, así que incluso si se accede al almacena
 
 Todos los datos obtenidos, una vez realizada la operación de firma mediante la herramienta VIDsigner BIO, se cargan, a través de la API correspondiente, en los sistemas centrales de Azure, los cuales quedan almacenados temporalmente en dos repositorios: 
 
-Pág. 20
 
 <!-- pàgina 40 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 - En la base de datos del sistema (cifrado) 
@@ -1427,22 +1388,18 @@ En caso de que el documento que se ha enviado al servicio cloud se haya rechazad
 
 Una vez finalizado el proceso de descarga del documento por el responsable del tratamiento, VID elimina el documento y la información del firmane de sus sistemas y el responsable de tratamiento conserva el documento en sus sistemas de información durante el tiempo necesario para poder garantizar el derecho del responsable de demostrar, ante la autoridad judicial o administrativa competente, la autoría y autenticidad de la firma realizada en su documento presentado por un ciudadano al responsable del tratamiento con el objeto de evitar cualquier responsabilidad que se pudiera derivar de reclamaciones o acciones interpuestas ante dicho responsable. 
 
-Pág. 21
 
 <!-- pàgina 41 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 ## **7 Análisis de la obligación de realizar una EIPD: evaluación del riesgo** 
 
 El responsable del tratamiento ha determinado que tiene la obligación de realizar la EIPD, pues el tratamiento puede entrar en la lista de casos enumerados en el artículo 35.3 del RGPD (“tratamiento a gran escala de las categorías especiales de datos a que se refiere el artículo 9, apartado 1, o de los datos personales relativos a condenas e infracciones penales a que se refiere el artículo 10”) y, específicamente, también cumple con las condiciones que se detallan en la lista de tratamientos obligados (artículo 35.4 del RGPD) establecidos en el apartado 5 de la lista publicada por la Agencia Española de Protección de Datos (“Tratamientos que impliquen el uso de datos biométricos con el propósito de identificar de manera única a una persona física”). 
 
-Pág. 22
 
 <!-- pàgina 42 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 ## **<mark>8 Análisis de la necesidad del tratamiento</mark>** 
@@ -1463,11 +1420,9 @@ Este sistema garantiza la seguridad y la integridad, pues evita cualquier posibl
 
 > 4 <u>https://ec.europa.eu/justice/article-29/documentation/opinionrecommendation/files/2012/wp193_en.pdf</u> 
 
-Pág. 23
 
 <!-- pàgina 43 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 Así, el registro de la información biométrica permite a un perito calígrafo determinar la autoría de la firma, habiendo sido codificado los datos según la ISO/IEC 19794-7 y la ISO/IEC 29109-7:2011, lo que garantiza su valoración pericial futura, con independencia de la evolución tecnológica. 
@@ -1494,11 +1449,9 @@ Así mismo se reconoce lo siguiente en el Dictamen 3/2012 del Grupo de Trabajo d
 
 _“Los datos biométricos se utilizan con éxito y eficacia en la investigación científica, son un elemento clave de la ciencia forense y un valioso elemento de los sistemas de control de acceso. Pueden contribuir a aumentar el nivel de seguridad y a facilitar, acelerar y simplificar los procedimientos de identificación y autenticación.”_ 
 
-Pág. 24
 
 <!-- pàgina 44 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 De lo anterior cabe significar que VIDsigner es una herramienta útil y muy valiosa, por tanto, para contribuir, en el ámbito digital, al desarrollo y evolución de la ciencia forense, entendida como la ciencia aplicada que se encarga de estudiar los indicios o pruebas periciales en procedimientos judiciales, y concretamente la grafología forense, que analiza la autenticidad de un texto o firma y su autoría. 
@@ -1517,11 +1470,9 @@ _“El tratamiento de datos personales debe estar concebido para servir a la hum
 
 Y no hay duda de que una solución digital de firma que no utilice datos biométricos no puede garantizar con igual eficacia, en sede judicial, la obtención de una prueba robusta y segura de una firma, como los servicios de firma electrónica manuscrita de VIDsigner. 
 
-Pág. 25
 
 <!-- pàgina 45 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 A mayor abundamiento, como es sabido, en los últimos años la tendencia del legislador español y europeo está forzando a los ciudadanos a utilizar en exclusiva medios electrónicos, como la _Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas_ , que obliga a las personas jurídicas, y en algunos casos incluso físicas, a relacionarse con las Administraciones Públicas únicamente por medios electrónicos. En este sentido, pues, puede afirmarse que la utilización de documentos electrónicos y en consecuencia de la firma electrónica es, hoy en día una necesidad, siendo el uso de sistemas de firma biométrica la única opción de firma electrónica posible para los casos en los que el firmante no cuenta con los medios tecnológicos necesarios para emplear otras tecnologías de firma (como el certificado digital). 
@@ -1548,11 +1499,9 @@ La opción del certificado electrónico llamado “IdCAT” o la clave “IdCAT 
 
 - mismos con un sello electrónico de órgano utilizado para realizar copias auténticas del documento en papel. Dicho proceso de digitalización es un proceso automático (actuación 
 
-Pág. 26
 
 <!-- pàgina 46 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 administrativa automatizada) en el que no interviene el empleado público, salvo la función de poner el documento papel en el escáner que sería una actuación preliminar y propia de asistencia a los interesados. 
@@ -1577,11 +1526,9 @@ La opción más evidente que nos ofrece la Ley 39/2015 es la utilización de los
 
 - Quinto, en determinados casos en los que es la propia administración la que se desplaza físicamente para la realización del trámite (inspecciones, cuerpos y fuerzas de seguridad, trabajadores sociales, autoridades portuarias, …) no es materialmente posible habilitar a todos los funcionarios implicados para asistir a los administrados, pro que se requieren necesariamente sistemas como los utilizados 
 
-Pág. 27
 
 <!-- pàgina 47 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 - Sexto, la aplicación práctica del funcionario habilitado nos conduce a una perversa paradoja: para que un funcionario pueda actuar en nombre del ciudadano éste debe prestar su consentimiento expreso, consentimiento que, al no disponer de medios electrónicos se deberá firmar necesariamente en papel, que es precisamente lo que se trata de evitar. 
@@ -1606,11 +1553,9 @@ Por tanto, como conclusión, la asistencia a los interesados en las relaciones p
 
 2. El apartado 2 del artículo 12 <u>prohíbe expresamente la asistencia a los ciudadanos cuando estos dispongan de medios electrónicos, lo que se traduce en que:</u> 
 
-Pág. 28
 
 <!-- pàgina 48 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
    - a. A día de hoy <u>es difícil afirmar que un ciudadano no dispone de medios electrónicos</u> con el actual despliegue del DNI electrónico que cubre a prácticamente la totalidad de los firmantes o la posibilidad de usar sistemas de claves concertadas. Cuestión distinta son sus conocidos problemas de usabilidad que se convierten en una auténtica barrera en la tramitación presencial y que precisamente hacen que se requieran sistemas de firma alternativos, pero la ley exclusivamente de “carencia” de medios no de conocimientos ni usabilidad. 
@@ -1633,11 +1578,9 @@ Entre otras AAPP que utilizan firma biométrica, por existir una alternativa de 
 
 <u>Autenticaci%C3%B3n,%20Certificados%20y%20Firma%20electr%C3%B3nica.pdf?idFile</u> =7bd7502e-262e-4e3f-a453-070bc960c750) y que ya son una realidad en algunos juzgados 
 
-Pág. 29
 
 <!-- pàgina 49 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 <u>(https://cadenaser.com/emisora/2019/11/19/radio_segovia/1574198596_879210.ht ml )</u> 
@@ -1654,11 +1597,9 @@ Debe señalarse además que, para llevar a cabo firmas electrónicas presenciale
 
 > 5 El Dictamen 3/2012 del Grupo de Trabajo del artículo 29 precisamente indica que “Por lo que respecta a los sistemas biométricos, la intimidad desde el diseño se refiere a toda la cadena de valor de los sistemas biométricos” indicando que “Por lo que respecta a la seguridad, deberán adoptarse medidas adecuadas para proteger los datos almacenados y tratados por el sistema biométrico: <u>la información biométrica deberá almacenarse siempre de forma cifrada.”</u> 
 
-Pág. 30
 
 <!-- pàgina 50 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 Por último, en relación al periodo de conservación de los datos biométricos, hay que indicar que el sistema VIDsigner entrega, por un medio telemático cifrado, única y exclusivamente al responsable del tratamiento, los ficheros cifrados con los datos biométricos incrustados, al cual en cada caso incumbirá determinar el periodo de conservación de los mismos que no podrá ser superior al necesario para los fines para los que dichos datos son recabados o para los que se traten ulteriormente. 
@@ -1669,11 +1610,9 @@ Según lo anterior, pues, cuando proceda a la supresión de los datos una vez tr
 
 Para concluir, un resultado probable de la evaluación del riesgo es que aplicando las medidas expuestas en este documento para su reducción tanto por el proveedor VID como por el responsable del tratamiento, y teniendo en cuenta los beneficios expuestos para el ciudadano y las AAPP que se derivan del tratamiento, justifica sobradamente que las ventajas del tratamiento para los ciudadanos se compensan con los riesgos que corren los ciudadanos. 
 
-Pág. 31
 
 <!-- pàgina 51 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 Medidas para la reducción del riesgo 
@@ -1714,11 +1653,9 @@ El responsable debe implantar medidas de accountability, que son todas aquellas 
 
 - Intervención humana por parte del responsable en los tratamientos que impliquen decisiones individuales automatizadas. 
 
-Pág. 32
 
 <!-- pàgina 52 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 ### **8.7 Medidas de Seguridad** 
@@ -1751,11 +1688,9 @@ Todas las operaciones de negocios están orientadas a un tratamiento de datos se
 
 El almacenamiento de datos en las oficinas de Validated ID se evita deliberadamente y por completo. Todas las copias de seguridad se almacenan en CPD especializados bajo altos estándares de disponibilidad. 
 
-Pág. 33
 
 <!-- pàgina 53 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 Las oficinas de Validated ID cuentan con posibilidades de acceso a los grupos de datos necesarios para la implementación de tareas relacionadas con los productos en los departamentos relevantes. Se ha implementado un concepto comprehensivo de roles y derechos para alinear en todo momento los derechos de acceso con el principio de la cuenta de usuario menos privilegiada. El concepto de protección de datos en las oficinas y con respecto a los clientes de los empleados en los respectivos departamentos es continuo, para prevenir todo acceso no autorizado a las bases de datos y a la infraestructura informática. 
@@ -1808,11 +1743,9 @@ Sistemas de control de acceso
 
 - Actualización periódica de los filtros antivirus y contra spyware 
 
-Pág. 34
 
 <!-- pàgina 54 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 - firewalls; prevención y detección de intrusión adicional; escaneos de vulnerabilidad y 
@@ -1875,11 +1808,9 @@ Control de transmisión de datos
 
 Medidas para asegurar la disponibilidad y resiliencia 
 
-Pág. 35
 
 <!-- pàgina 55 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 Los datos se encuentran en CPD propiedad de Azure, con alta disponibilidad y facilidad de movimiento entre centros de forma que si uno es afectado, otro puede ocupar su carga de trabajo. 
@@ -1920,11 +1851,9 @@ El estándar RFC-3161 (TimeStamp Protocol) se utiliza para solicitar y crear los
 
 Por defecto, el VIDsigner utiliza el prestador de Servicios de confianza FirmaProfesional como TSP para la emisión de TimeStamps pero puede ser configurado para utilizar TimeStamps de otros TSPs. 
 
-Pág. 36
 
 <!-- pàgina 56 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 ## **<mark>9 Plan de acción</mark>** 
@@ -1937,22 +1866,18 @@ En el mismo se ha de detallar los objetivos, tareas, calendario, los recursos ne
 
 En particular, tienen que quedar reflejadas las medidas de privacidad desde el diseño que se han definido para que la protección de datos sea una integral al producto/servicio, no una capa añadida. 
 
-Pág. 37
 
 <!-- pàgina 57 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 **<mark>10 Conclusiones y recomendaciones</mark>** 
 
 En este capítulo se establece el resultado final del análisis de riesgos, las directrices generales para la implementación del tratamiento, se determina si el riesgo es lo suficientemente bajo y si procede la Consulta Previa a la AEPD de acuerdo con el artículo 36 del RGPD. 
 
-Pág. 38
 
 <!-- pàgina 58 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 ## **<mark>4. ANEXO I CUADRO DE CUMPLIMIENTO</mark>** 
@@ -1986,11 +1911,9 @@ Informe-guía EIPD VID BIO v1.1
 |El tratamiento es necesario para el cumplimiento de interés público||
 
 
-Pág. 39
 
 <!-- pàgina 59 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 El tratamiento es necesario para satisfacer intereses legítimos 
@@ -2018,11 +1941,9 @@ El tratamiento es necesario para satisfacer intereses legítimos
 |Es necesario para el cumplimiento de obligaciones y el ejercicio de derechos<br>específicos en el ámbito del derecho laboral y de la seguridad y protección en la<br>medida que existe un convenio colectivo con arreglo a derecho<br>Es necesario para proteger los intereses vitales de una persona y el interesado<br>no está capacitado, física o jurídicamente, para dar su consentimiento<br>Se efectúa en el ámbito de actividades legítimas y con las debidas garantías y se<br>refiere exclusivamente a los miembros actuales o antiguos o apersonasque||
 
 
-Pág. 40
 
 <!-- pàgina 60 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 <!-- Start of picture text -->
@@ -2039,11 +1960,9 @@ mantienen contactos regulares en relación con la finalidad (política, filosóf
 |Se informa al interesado en el plazo de un mes desde la recepción de su solitud||
 
 
-Pág. 41
 
 <!-- pàgina 61 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 |Se informa ante el ejercicio de derechos complejos o ante muchas solicitudes en<br>el plazo máximo de tres meses desde la recepción de la solicitud|
@@ -2069,11 +1988,9 @@ Informe-guía EIPD VID BIO v1.1
 |Si el tratamiento se basa en el consentimiento se informa de la existencia del<br>derecho a retirarlo en cualquier momento||
 
 
-Pág. 42
 
 <!-- pàgina 62 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 Se informa del derecho a presentar una reclamación ante una autoridad de control Se informa de las cesiones basadas en requisitos legales o contractuales Se informa de las cesiones basadas en un requisito necesario para suscribir un contrato Se informa de la existencia de decisiones automatizas, elaboración de perfiles, sobre la lógica aplicada, la importancia y consecuencias previstas del tratamiento Antes de realizar tratamientos de datos personales para una finalidad distinta de la que fueron recogidos, se informa al interesado y la información abarca esa otra finalidad y cualquier otra información pertinente 
@@ -2094,11 +2011,9 @@ Se informa del derecho a presentar una reclamación ante una autoridad de contro
 |Se facilita la información en formato electrónico de uso común si lo solicita por<br>medios electrónicos salvo que se facilite otro medio||
 
 
-Pág. 43
 
 <!-- pàgina 63 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 |8.  DERECHOS DEL INTERESADO. DERECHO DE RECTIFICACIÓN|CUMPLE<br>SI/NO|
@@ -2119,11 +2034,9 @@ Informe-guía EIPD VID BIO v1.1
 |Se limita el tratamiento cuando el interesado se opone al tratamiento mientras<br>se verifica si los motivos legítimos del responsable prevalecen sobre los del<br>interesado<br>Se informa al interesado cuando se levanta la limitación del tratamiento||
 
 
-Pág. 44
 
 <!-- pàgina 64 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 |11. INFORMACIÓN AL INTERESADO ANTE RECTIFICACIÓN, SUPRESIÓN O<br>LIMITACIÓN EN EL TRATAMIENTO|CUMPLE<br>SI/NO|
@@ -2145,11 +2058,9 @@ Informe-guía EIPD VID BIO v1.1
 |No se realizan tratamientos que supongan la toma una decisión basada<br>únicamente en el tratamiento automatizado y que produzca efectos jurídicos||
 
 
-Pág. 45
 
 <!-- pàgina 65 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 <!-- Start of picture text -->
@@ -2157,11 +2068,9 @@ Se realizan tratamientos que suponen la toma una decisión basada únicamente<br
 
 15. RESPONSABILIDAD DEL RESPONSABLE DEL TRATAMIENTO CUMPLE SI/NO Se tienen en cuenta los riesgos de diversa probabilidad y gravedad para los derechos y libertades de las personas físicas 
 
-Pág. 46
 
 <!-- pàgina 66 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 <!-- Start of picture text -->
@@ -2171,11 +2080,9 @@ Se tiene en cuenta la naturaleza, el ámbito, el contexto y los fines del tratam
 <!-- Start of picture text -->
 16. PROTECCIÓN DE DATOS DESDE EL DISEÑO Y POR DEFECTO  CUMPLE<br>SI/NO<br>Se analizan las medidas técnicas y organizativas apropiadas antes de determinar<br>los medios de tratamiento Durante el diseño del tratamiento se tienen en<br>cuenta las medidas técnicas y organizativas apropiadas para cumplir con el RGPD<br>Durante el tratamiento se aplican las medidas que han sido determinadas<br>Durante el tratamiento se comprueba la efectividad de las medidas aplicadas<br>Se aplican medidas técnicas y organizativas apropiadas para garantizar que, por<br>defecto, solo se tratan datos necesarios para cada uno de los fines<br>Se aplican medidas técnicas y organizativas teniendo en cuenta la cantidad de<br>datos personales recogidos, la extensión del tratamiento, el plazo de<br>conservación y la accesibilidad<br>Las medidas garantizan que, por defecto, los datos no son accesibles a un<br>número indeterminado de personas físicas, sin la intervención de personal<br>17. CORRESPONSABLES DEL TRATAMIENTO  CUMPLE<br>SI/NO<br>Se han determinado de modo transparente, y de mutuo acuerdo, las<br>responsabilidades respectivas de los corresponsables en el cumplimiento de las<br>obligaciones impuestas por el RGPD<br>El acuerdo fija las respectivas obligaciones de suministro de información al<br>interesado<br>El acuerdo entre corresponsables del tratamiento refleja las funciones y<br>relaciones respectivas de ambos en relación con los interesados<br>Los aspectos esenciales del acuerdo están a disposición del interesado<br><!-- End of picture text -->
 
-Pág. 47
 
 <!-- pàgina 67 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 |18. ENCARGADO DEL TRATAMIENTO|CUMPLE<br>SI/NO|
@@ -2195,21 +2102,17 @@ Informe-guía EIPD VID BIO v1.1
 |El contrato consta por escrito<br>Sólo se accede a los datos siguiendo instrucciones del responsable||
 
 
-Pág. 48
 
 <!-- pàgina 68 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 <!-- Start of picture text -->
 19. REGISTRO DE LAS ACTIVIDADES DE TRATAMIENTO  CUMPLE<br>SI/NO<br>Se lleva un registro de las actividades de tratamiento<br>El registro recoge el nombre y los datos de contacto del responsable y, en su<br>caso, del corresponsable, del representante del responsable, y del delegado de<br>protección de datos<br>El registro recoge los fines del tratamiento<br>Recoge una descripción de las categorías de interesados y de las categorías de<br>datos personales<br>Recoge las categorías de destinatarios a quienes se comunicaron o comunicarán<br>los datos personales, incluidos los destinatarios en terceros países u<br>organizaciones internacionales<br>Recogen las transferencias de datos personales a un tercer país o una<br>organización internacional, incluida la identificación de dicho tercer país u<br>organización internacional<br>Incluye los plazos previstos para la supresión de las categorías de datos Incluye<br>una descripción general de las medidas técnicas y organizativas apropiadas al<br>riesgo de los tratamientos<br>20. SEGURIDAD DEL TRATAMIENTO  CUMPLE<br>SI/NO<br>Para determinar las medidas a aplicar se tiene en cuenta el estado de la técnica,<br>costes de aplicación, y la naturaleza, alcance, contexto y fines del tratamiento,<br>así como riesgos de probabilidad y gravedad variables para los derechos y<br>libertades de las personas físicas<br>Se aplican las medidas técnicas y organizativas apropiadas para garantizar un<br>nivel de seguridad adecuado al riesgo<br>Se han incluido medidas para asegurar la confidencialidad, integridad,<br>disponibilidad y resiliencia permanentes de los sistemas y servicios de<br>tratamiento<br>Medidas para asegurar la capacidad de restaurar la disponibilidad y el acceso a<br>los datos personales de forma rápida en caso de incidente físico o técnico<br>Existe un proceso de verificación, evaluación y valoración regular de la eficacia<br>de las medidas técnicas y organizativas para garantizar la seguridad del<br>tratamiento<br><!-- End of picture text -->
 
-Pág. 49
 
 <!-- pàgina 69 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 |Se han tenido en cuenta los riesgos que presenta el tratamiento como<br>consecuencia de su destrucción, pérdida o alteración accidental o ilícita que son<br>transmitidos, conservados o tratados, o la comunicación o acceso no autorizados<br>a dichos datos para evaluar el nivel de seguridad aplicado|
@@ -2235,21 +2138,17 @@ Informe-guía EIPD VID BIO v1.1
 |La comunicación al interesado se lleva a cabo en un lenguaje claro y sencillo,<br>describe la naturaleza de la brecha||
 
 
-Pág. 50
 
 <!-- pàgina 70 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 <!-- Start of picture text -->
 23. EVALUACIÓN DE IMPACTO RELATIVA A LA PROTECCIÓN DE DATOS  CUMPLE<br>SI/NO<br>Se recaba el asesoramiento del DPD<br>Se realiza EIPD antes del tratamiento cuando es probable que entrañe un alto<br>riesgo para los derechos y libertades de las personas<br>Se realiza una EIPD antes en tratamientos a gran escala de categorías especiales<br>de datos o relativos a condenas e infracciones penales<br>Se realiza una EIPD antes de tratamiento que suponen una observación<br>sistemática a gran escala de una zona de acceso público<br>Se realiza una EIPD en operaciones de tratamiento incluidas en la lista publicada<br>por la autoridad de control<br>La EIPD incluye una descripción sistemática de las operaciones de tratamiento<br>previstas y de los fines del tratamiento, y cuando procede el interés legítimo<br>perseguido<br>Incluye una evaluación de la necesidad y la proporcionalidad de las operaciones<br>de tratamiento con respecto a su finalidad<br>La EIPD incluye una evaluación de los riesgos para los derechos y libertades<br>Incluye medidas previstas para demostrar la conformidad con el RGPD, teniendo<br>en cuenta los derechos e intereses legítimos de los interesados y de otras<br>personas afectadas<br>Incluye las medidas previstas para afrontar los riesgos, garantías y mecanismos<br>para garantizar la protección de datos<br>Se reexaminan las EIPD siempre que es necesario y cuando exista un cambio de<br>los riesgos que representen las operaciones de tratamiento<br>Se consulta a la autoridad de control antes de proceder al tratamiento cuando<br>una EIPD muestre que el mismo entrañaría un alto riesgo si no se toman medidas<br>para mitigarlo<br>Se informa de las responsabilidades respectivas de los implicados en el<br>tratamiento en la consulta a la autoridad de control<br>Se informa de los fines y medios del tratamiento previsto en la consulta<br>Se informa de las medidas y garantías establecidas para proteger los derechos y<br>libertades en la consulta<br>Se facilitan los datos de contacto del delegado de protección de datos<br>Se incluye la evaluación de impacto<br>Cuando se consulta se facilita cualquier información adicional que solicite la<br>autoridad de control<br><!-- End of picture text -->
 
-Pág. 51
 
 <!-- pàgina 71 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 |24. DELEGADO DE PROTECCIÓN DE DATOS|CUMPLE<br>SI/NO|
@@ -2270,11 +2169,9 @@ Informe-guía EIPD VID BIO v1.1
 |El DPD coopera y actúa como punto de contacto con la autoridad de control||
 
 
-Pág. 52
 
 <!-- pàgina 72 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 |25. TRANSFERENCIAS<br>A<br>PAÍSES<br>TERCEROS<br>U<br>ORGANIZACIONES<br>INTERNACIONALES|CUMPLE<br>SI/NO|
@@ -2299,11 +2196,9 @@ Informe-guía EIPD VID BIO v1.1
 |Afecta a un número limitado de interesados y no es repetitiva||
 
 
-Pág. 53
 
 <!-- pàgina 73 -->
 
-Informe-guía EIPD VID BIO v1.1 
 
 
 |Se han evaluado todas las circunstancias concurrentes y se han ofrecido<br>garantías apropiadas|
@@ -2311,5 +2206,4 @@ Informe-guía EIPD VID BIO v1.1
 |Se ha informado a la autoridad de control|
 
 
-Pág. 54
 

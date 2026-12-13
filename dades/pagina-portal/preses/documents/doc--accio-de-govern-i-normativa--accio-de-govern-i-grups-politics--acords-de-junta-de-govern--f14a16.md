@@ -48,7 +48,6 @@ Comprovat que el quòrum dels assistents compleix allò que estableix l’articl
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 9. Proposta d'aprovació de l’adjudicació d’un contracte per a l’adjudicació de les obres d'"Adequació i millora del carrer Puigsacalm, al terme municipal de les Preses (Fase 1)", a favor de l'empresa PERE BOADA, SL. 
 
@@ -88,7 +87,6 @@ La Sra. Secretària interventora comenta el despatx oficial, d’acord amb el ll
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 situació ja li va traslladar el Cap Sr. B. a instàncies de l’ajuntament i , el Sr. C., ja ho va traslladar als efectius de trànsit que si posaven l’àmbar, la patrulla es quedés a regular el trànsit. Vaig insistir amb la necessitat d’aquesta regulació per minimitzar cues i embussos, amb el perill que podia comportar d’accidents. 
 
@@ -108,7 +106,6 @@ Vista la sol·licitud presentada en data 20 de gener de 2016 (REN. 18) per J.MS.
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 execució del contracte per les obres del projecte d’obra ordinària per la "Consolidació del terra de la segona planta de l'edifici de l'Ajuntament de les Preses”. 
 
@@ -130,7 +127,6 @@ _Primer.-_ Retornar la garantia  presentada per l’empresa CONSTRUCCIONS SALA �
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 _Segon.-_ Comunicar el present acord a la Tresoreria municipal i a l’Intervenció municipal de l'Ajuntament, perquè procedeixi a la devolució de la garantia a l’empresa CONSTRUCCIONS SALA – LES PRESES, SL, i a la seva comptabilització. 
 
@@ -158,7 +154,6 @@ _Primer.-_ Donar-se per assabentat de la comunicació presentada, en data 19 de 
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 _Segon.-_ Advertir a l’interessat que, un cop efectuada la comunicació, l’obra es pot iniciar sota la seva única i exclusiva responsabilitat. 
 
@@ -192,7 +187,6 @@ _Sisè_ .- S’informa de les condicions particulars d’acord amb l’informe t
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 **10** - Quan per causes imperioses de l’obra emparada per la present llicència s’hagi d’ **ocupar la via pública** , amb materials, grues, bastides, contenidors, instal·lacions, etc.... així com interrompre la normal circulació pel carrer o vorera, s’haurà de sol·licitar el corresponent permís, quedant el contractista sotmès a la legislació vigent en la matèria i a les ordres que en aquest sentit li transmeti l’Agutzil Municipal. 
 
@@ -222,7 +216,6 @@ Vist que, la documentació que integra l'expedient s'infereix que l'actuació pr
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 exigits per  les vigents Normes Subsidiàries de Planejament de les Preses,  aprovades definitivament per la Comissió Territorial d’Urbanisme de Girona, en data 4 de desembre de 2002 (i Text refós aprovat pel Ple municipal en data 29 d’abril de 2003 i aprovat definitivament per la Comissió Territorial d’Urbanisme de Girona en data 18 de juny de 2003), i publicades al DOGC núm. 4091, de data 15 de març de 2004. 
 
@@ -252,7 +245,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 estableixen la llei i les ordenances Municipals. Aquesta llicència no eximeix el sol·licitant d’obtenir d’altres administracions, les llicències que legalment corresponguin. 
 
@@ -282,7 +274,6 @@ estableixen la llei i les ordenances Municipals. Aquesta llicència no eximeix e
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 _Setè.-_ Liquidar l’import de **160,80 euros** en concepte de: _“taxa per la tramitació d’expedients de llicències urbanístiques, d’acord amb la vigent Ordenança fiscal núm.13”, “impost sobre construccions, instal·lacions i obres, d’acord amb la vigent Ordenança fiscal núm. 5”, “taxa per l’ocupació o aprofitament especial de la via pública, d’acord amb la vigent Ordenança fiscal núm. 20”._ 
 
@@ -308,7 +299,6 @@ _Primer.-_ Donar-se per assabentat de la comunicació presentada en data 29 de d
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 _Segon.-_ Advertir a l’interessat que, un cop efectuada la comunicació, l’obra es pot iniciar sota la seva única i exclusiva responsabilitat. 
 
@@ -344,7 +334,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 **protecció** , de fusta, maó o metàl·lic, que no impedeixi el trànsit públic. Les **bastides** hauran de reunir les condicions mínimes de seguretat previstes en la legislació vigent. 
 
@@ -370,7 +359,6 @@ Vistes les lectures realitzades als comptadors d’aigua de reg (no potable) dur
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 |**COMPTADOR**|**PARCEL·LA**|<br>**LECTURA (m3)**<br>**(30/06/2015)**|**LECTURA (m3)**<br>**(31/12/2015)**|**TOTAL**<br>**LECTURES (m3)**|**QUOTA TOTAL**<br>**TAXA**<br>**2n semestre**|
 |---|---|---|---|---|---|
@@ -412,7 +400,6 @@ Vist que per motius d’urgència l’Alcaldia va aprovar els decrets que es rel
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 **_Decret d’Alcaldia núm. 49/2015 de 18 de novembre de 2015:_** D’aprovació l'expedient de modificació de crèdits núm. GC 15-01 del Pressupost vigent en la modalitat de generació de crèdit. 
 
@@ -448,7 +435,6 @@ Vist que, en data 10 de març de 2015, es va aprovar les liquidacions elaborades
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 Vist que es detecta que per error es van elaborar les liquidacions amb una referència cadastral erronea, que no correspon al subjecte passiu, MADRID RMBS III FTA. 
 
@@ -490,7 +476,6 @@ Vist que es sol·licita l’exempció per tenir un grau de discapacitat declarat
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 Atès que l’article 93.1.e) del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les Hisendes Locals (TRLHL) determina que: 
 
@@ -536,7 +521,6 @@ Vist que es sol·licita la devolució de l’IVTM del quart trimestre del 2015.
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 Vist que en data 5 de novembre de 2015 es va liquidar l’import corresponent al quart trimestre de l’IVTM 2015, per un import de 16,10 euros. 
 
@@ -574,7 +558,6 @@ _Tercer.-_ Notificar el present acord a l’interessat.
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 #### **8.3.- Proposta d'aprovació d'una exempció de l'IVTM, per una minusvalia del 33%, del vehicle amb matrícula 7146FTN, a nom del Sr. M.C.M.** 
 
@@ -617,7 +600,6 @@ _Segon.-_ Notificar el present acord a l’interessat.
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 #### **9.- Proposta d'aprovació d'una adjudicació per les obres d'"Adequació i millora del carrer Puigsacalm, al terme municipal de les Preses (Fase 1)" a l'empresa Pere Boada Comas, SL.** 
 
@@ -649,7 +631,6 @@ Vist que, en data 9 de setembre de 2015, l’òrgan de contractació es va reuni
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 |PERE BOADACOMAS, SL|1270|20/08/2015|29.124,74€|
 |---|---|---|---|
@@ -695,7 +676,6 @@ Vist que la legislació aplicable és la següent:
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 Llei 30/2007, de 30 d'octubre, de Contractes del Sector Públic (RPLCSP). 
 
@@ -749,7 +729,6 @@ Llei 30/2007, de 30 d'octubre, de Contractes del Sector Públic (RPLCSP).
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 • El **Decret legislatiu 2/2003** , de 28 d’abril, pel qual s’aprova el Text refós de la Llei municipal i de règim local de Catalunya (TRLMRLC). Arts. 273-281 (en allò que no s’oposi al TRLCSP). 
 
@@ -795,7 +774,6 @@ _Tercer.-_ Notificar a l’empresa PERE BOADA COMAS, SL, adjudicatari del contra
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 l’adjudicatari podrà sol·licitar que el contracte s’elevi a escriptura pública, i anirà a càrrec seu les corresponents despeses. 
 
@@ -827,7 +805,6 @@ _Cinquè_ .- Notificar l’adjudicació del contracte al Sr. E.O.A.
 
 <!-- pàgina 24 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 **11.- Proposta d'aprovació d'un contracte menor de serveis per a l'assessorament i gestió laboral i de la Seguretat Social a l'Ajuntament de les Preses per l'any 2016 amb el Gabinet Permar, SL.** 
 
@@ -853,7 +830,6 @@ Cinquè.- Notificar l’adjudicació del contracte al Gabinet Permar, SL.
 
 <!-- pàgina 25 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 **12.- Proposta d'aprovació de la destinació de la subvenció de l'obra Social de la La Caixa a favor de les famílies necessitades dels clubs de futbol de les Preses** 
 
@@ -881,7 +857,6 @@ Vist que, en data 7 d’abril de 2014, la Junta de govern local, va aprovar, ent
 
 <!-- pàgina 26 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 “ _Primer.- Aprovar la pròrroga sol·licitada pel Sr. J.P.F.P., amb NIF núm . (…)570N (REN núm. 62/2014, de data 16 de gener de 2014) de la concessió administrativa d’ús privatiu del bé de domini públic de l’espai destinat a bar a l’edifici del carrer Major, 2 de les Preses (Bar la Plaça), i l’explotació del servei de bar, immoble amb referència cadastral núm. 5560131DG5656S0001QZ, convocada per acord de la Junta de Govern Local de data 3 de novembre de 2011, i publicada al BOP de Girona núm. 224, de 23 de novembre de 2011 i en el perfil del contractant_ **_, amb efectes a patir del dia 15 de febrer de 2014 fins al 14 de febrer de_** **_<u>2016.</u>_** 
 
@@ -905,7 +880,6 @@ _Tercer.-_ Emplaçar a l’interessat per a la signatura de l’acta de recepci�
 
 <!-- pàgina 27 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 _Quart.-_ Encomanar i facultar al Sr. alcalde per realitzar totes les gestions necessàries per implementar els presents acords. 
 
@@ -931,7 +905,6 @@ _Segon_ .- Encomanar i facultar al Sr. Alcalde per realitzar totes les gestions 
 
 <!-- pàgina 28 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 #### **14.2. - Proposta d'aprovació d'una llicència d'ocupació temporal del despatx núm. 1 del Centre d'Empreses a favor de l'empresa JOMEC GRUP, SL** 
 
@@ -957,7 +930,6 @@ _Tercer.-_ Notificar aquests acords a l’interessat.
 
 <!-- pàgina 29 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 **14.3. - Proposta d'aprovació d'un conveni amb la Xarxa Audiovisual Local, SL (XAL), en el marc de la convocatòria de la línia d'ajuts econòmics per donar suport a les ràdios de titularitat pública de municipis amb menys de 10.000 habitants.** 
 
@@ -987,7 +959,6 @@ _III.- Que les emissores locals de municipis amb una població inferior als 10.0
 
 <!-- pàgina 30 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 _IV.- Que L’AJUNTAMENT DE LES PRESES (en endavant, l’ENTITAT) és una entitat pública adherida al Protocol General dels Serveis de la XAL que gestiona la ràdio municipal RÀDIO LA VALL (en endavant, la PRODUCTORA) i ha presentat a la XAL un projecte de producció radiofònica que reuneix els requisits exigits per la XAL per tal de dur a terme aquesta col·laboració._ 
 
@@ -1029,7 +1000,6 @@ _4. Sense perjudici de l’anterior, LA PRODUCTORA, assumirà, mitjançant el se
 
 <!-- pàgina 31 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 _relacionats amb el PROGRAMA, la presentació d’enquestes i fòrums i la incorporació de links recomanats. Tot l’anterior, a fi i efecte de proporcionar la millor informació i promoció del PROGRAMA._ 
 
@@ -1059,7 +1029,6 @@ _1. La XAL podrà contractar espais publicitaris per a la seva inclusió en el P
 
 <!-- pàgina 32 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 _2. En qualsevol cas LA PRODUCTORA no podrà acordar la inserció de publicitat o patrocini, ni arribar a acords de col·laboració promocionals amb tercers sense la prèvia autorització de la XAL._ 
 
@@ -1089,7 +1058,6 @@ _1. El PROGRAMA serà identificat sempre i a tots els efectes com a programació
 
 <!-- pàgina 33 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 _PRODUCTORA. En qualsevol cas, la marca La Xarxa figurarà sempre en qualsevol tipus de promoció i haurà d’aparèixer, de forma única, en tots els micròfons o suports identificatius de qualsevol tipus utilitzats per a la producció del PROGRAMA._ 
 
@@ -1117,7 +1085,6 @@ _Com a domicili de notificacions, correspondència i facturació s’estableixen
 
 <!-- pàgina 34 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 _ONZENA. Resolució del contracte._ 
 
@@ -1151,7 +1118,6 @@ _2. La XAL garanteix a LA PRODUCTORA l’exercici dels drets d’accés, rectifi
 
 <!-- pàgina 35 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 _La persona responsable del fitxer ha adoptat les mesures legalment exigides de seguretat dels fitxers, obligant-se a  respectar la seva confidencialitat i a utilitzar les dades d’acord amb les finalitats del fitxer._ 
 
@@ -1187,7 +1153,6 @@ _Segon_ .- Exposar-les al públic, mitjançant la publicació a la pàgina web d
 
 <!-- pàgina 36 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 _Tercer_ .- Obrir la corresponent convocatòria per presentar els relats des del 28 d’abril de 2016 al 2 de maig de 2016, data límit per a la presentació dels treballs concursants. 
 
@@ -1217,7 +1182,6 @@ _Tercer_ .- Facultar el Sr. alcalde, tan àmpliament com en dret sigui menester,
 
 <!-- pàgina 37 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 **14.6. - Proposta d'aprovació del "Conveni entre l'Agència de l'Habitatge de Catalunya i l'Ajuntament de les Preses, relatiu a la cessió d'habitatges per a impulsar les polítiques socials municipals per a col·lectius amb risc d'exclusió social", del c. dels Teixos, 4 Esc: B Pis: 1 Porta: 7.** 
 
@@ -1241,7 +1205,6 @@ D’una part, el senyor J.F.P., director de l’Agència de l’Habitatge de Cat
 
 <!-- pàgina 38 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 I d’una altra part, el Sr. Pere Vila Frigola, que actua en nom i representació de l’esmentat Ajuntament, en ús de les funcions que li atribueixen els articles 21.1.b) de la Llei 7/1985, de 2 d’abril, Reguladora de les Bases de Règim Local i l’article 53 del Decret Legislatiu 2/2003 de 28 d’abril, pel qual s’aprova el Text refós de la Llei Municipal de Règim Local de Catalunya i de conformitat amb l’Acord del Ple de l’Ajuntament de data               . 
 
@@ -1265,7 +1228,6 @@ VII.- L’article 108.3 de la Llei 26/2010, de 3 d’agost, de règim jurídic i
 
 <!-- pàgina 39 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 #### **CLÀUSULES** 
 
@@ -1295,7 +1257,6 @@ La vigència del contracte estarà supeditada al termini de vigència d’aquest
 
 <!-- pàgina 40 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 L’Ajuntament haurà de demanar autorització expressa a l’Agència per fer obres en l’habitatge objecte del conveni. 
 
@@ -1323,7 +1284,6 @@ Seran a càrrec de l’Agència de l’Habitatge de Catalunya, l’execució de 
 
 <!-- pàgina 41 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 Anirà a càrrec de l’Ajuntament el pagament dels consums de serveis que es derivin de l’ús de l’habitatge cedit i de les contractacions de les corresponents pòlisses de subministraments. 
 
@@ -1365,7 +1325,6 @@ Les funcions d’aquesta comissió de seguiment són:
 
 <!-- pàgina 42 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 Aquest conveni té una vigència d’un any a partir de la data de la seva signatura. No obstant, s’entendrà prorrogat per anys successius, sempre que una de les parts no el denunciï, en el termini d’un mes previ al venciment del termini inicial i sempre i quan no es constati un ús inadequat dels habitatges i dels elements comuns de l’edifici. 
 
@@ -1411,7 +1370,6 @@ _Primer_ .- Aprovar el referit “Conveni entre l’Agència de l’Habitatge de
 
 <!-- pàgina 43 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 _Segon_ .- Facultar al Sr. Alcalde per a la signatura de tots els documents necessaris per implementar els presents acords. 
 
@@ -1439,7 +1397,6 @@ _Tercer.-_ Notificar el contracte a la Sra. I.P.T.
 
 <!-- pàgina 44 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 # **<u>C O N T R A C T E D E C E S S I Ó D</u> ’** **<u>Ú S D</u> ’** **<u>H A B I T A T G E</u>** 
 
@@ -1473,7 +1430,6 @@ Malgrat això, una vegada arribat el termini de la seva vigència, aquest contra
 
 <!-- pàgina 45 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 de Catalunya no prorrogués el corresponent conveni amb l’Ajuntament, aquest garantirà, fins a l’11 de juliol de 2035, un habitatge alternatiu a la Sra. I.P.T.. 
 
@@ -1503,7 +1459,6 @@ Aquesta fiança li serà retornada a la conclusió del contracte i després de c
 
 <!-- pàgina 46 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/1, de data 20/01/2016 19:00:00_ 
 
 **<u>Vuitè</u>** .-  La cessionària es fa directament i exclusivament responsable, eximint de tota responsabilitat a l’Ajuntament, pels danys que puguin produir-se a persones o coses derivades de les instal·lacions, serveis, objectes i ocupants de l’habitatge objecte del present contracte. 
 

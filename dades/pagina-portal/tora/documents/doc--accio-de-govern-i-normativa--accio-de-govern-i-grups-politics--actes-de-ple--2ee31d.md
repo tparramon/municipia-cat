@@ -87,7 +87,6 @@ S’adjunta la relació de decrets pendents de donar-ne compte al Ple:
 |77/2016|24/08/2016|Devolució de 91 dies o part proporcional de la paga extra de<br>desembre de 2012|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -124,7 +123,6 @@ El Sr. Alcalde manifesta que en la proposta de decrets hi ha un error en els dec
 
 El Sr. Alcalde li respon que correspon a una sol·licitud d’un ajut directe a l’IEI per import de 15.000,00 €, per les obres de restauració de la coberta de la Torre de Vallferosa, que una part de les obres compten també amb finançament del Departament de Cultura, ara si ens atorguen aquest ajut l’Ajuntament haurà d’afegir com a fons propis 10.000,00 €. El Sr. Josep Ma. ALSINA i SIMÓ, pregunta pel decret núm. 81/2016. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -160,7 +158,6 @@ El Sr. Alcalde informa que les obres es van iniciar el passat 19 de setembre i l
 
 - **d)** Departament de cultura, direcció general de patrimoni cultural, ha atorgat una subvenció de 4.000,00 € per efectuar les proves de c-14, analítiques de morters... sota la coordinació del Sr. J. Menchón. L’ajuntament haurà d’aportar 135 € per aquesta actuació. El 2017 pot ser que s’atorgui una altra subvenció per ampliar l’actuació, i aprofitant que hi ha una bastida col·locada per les obres, ara s’estan traient les mostres. Aquestes analítiques les està fent 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -190,7 +187,6 @@ El Sr. Joan CLOSA i VILADRICH, regidor del grup municipal d’Esquerra Republica
 
 La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Convergència i Unió (CiU), diu que en la legislatura passada, l’equip de govern, va decidir vendre la màquina de netejar per la precarietat existent a l’Ajuntament per la falta de conductor i, per l’elevat cost de manteniment. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -220,7 +216,6 @@ El Sr. Alcalde diu que en cap moment se’l va excloure, entén que se sentís f
 
 Seguidament el Sr. Alcalde dóna resposta a les següents preguntes: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -244,5 +239,4 @@ Vist-i-plau La Secretària,                                                     
 
 Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

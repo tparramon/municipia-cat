@@ -86,8 +86,6 @@ el dia 30/12/2035 a les 13:88:33
 
 <!-- pàgina 2 -->
 
-. Podeu verificar la seva autenticitat a
-i data d'emissió 04/08/2026 a les 11:48:31
 
 CVE
 
@@ -152,13 +150,10 @@ e Actes d'arqueig de les existències en caixa a fi d'exercici de la pròpia ent
 cadascun dels seus organismes autònoms: en tancar l'exercici hi ha unes existències
 finals de 411.223,45 euros.
 
-SIGNAT ELECTRÒNICAMENT PER: :
 Esther Ortufio Escobar — DNI t' (TCATI) el dia 30/13/2025 a les 13:42:53 i JAUME MONTALBO ROIGE — DNI ff (3IG) el dia 30/12/2035 a les 13:88:33
 
 <!-- pàgina 3 -->
 
-. Podeu verificar la seva autenticitat a
-i data d'emissió 04/08/2026 a les 11:48:31
 
 al
 CVE
@@ -225,13 +220,10 @@ Reial decret llei 14/2025, de 2 de desembre, pel qual s'aproven mesures urgents 
 retribucions en l'àmbit del sector públic, BOE de 3 de desembre de 2025 (d'ara en endavant,
 RDL 14/2025).
 
-SIGNAT ELECTRÒNICAMENT PER: :
 Esther Ortufio Escobar — DNI t' (TCATI) el dia 30/13/2025 a les 13:42:53 i JAUME MONTALBO ROIGE — DNI ff (3IG) el dia 30/12/2035 a les 13:88:33
 
 <!-- pàgina 4 -->
 
-. Podeu verificar la seva autenticitat a
-i data d'emissió 04/08/2026 a les 11:48:31
 
 ne
 
@@ -303,13 +295,10 @@ L'increment és en termes d'homogeneitat per als dos períodes de la comparació
 fa a efectius de personal com a l'antiguitat d'aquest i tindrà efectes econòmics des de l'1 de
 gener de 2025.
 
-SIGNAT ELECTRÒNICAMENT PER: :
 Esther Ortufio Escobar — DNI t' (TCATI) el dia 30/13/2025 a les 13:42:53 i JAUME MONTALBO ROIGE — DNI ff (3IG) el dia 30/12/2035 a les 13:88:33
 
 <!-- pàgina 5 -->
 
-. Podeu verificar la seva autenticitat a
-i data d'emissió 04/08/2026 a les 11:48:31
 
 nal
 
@@ -380,15 +369,12 @@ octubre de Convocatòria de 'Ple ordinari 03/2025
 19 d'I,
 2025- octubre dejArea Aprovació del càlcul del cost efectiu costos 2024
 
-SIGNAT ELECTRÒNICAMENT PER: :
 Esther Ortufio Escobar — DNI 1" (TCAT) el dia 30/13/2035 a les 13:42:53 i JAUME MONTALBO ROIGE — DNI tt (SIG) el dia 30/12/2023 a les 13:38:3
 
 ia
 
 <!-- pàgina 6 -->
 
-. Podeu verificar la seva autenticitat a
-i data d'emissió 04/08/2036 a les 11:48:31
 
 nal
 l
@@ -462,13 +448,10 @@ de 2025
 2025- v b ge Àrea Aprovació i ordenació del pagament de les nòmines de la paga
 0000097 fagi P ISecretarialextraordinària de desembre 2025
 
-SIGNAT ELECTRÒNICAMENT PER: :
 Esther Ortufio Escobar — DNI t' (TCATI) el dia 30/13/2025 a les 13:42:53 i JAUME MONTALBO ROIGE — DNI ff (3IG) el dia 30/12/2035 a les 13:88:33
 
 <!-- pàgina 7 -->
 
-. Podeu verificar la seva autenticitat a
-i data d'emissió 04/08/2026 a les 11:48:31
 
 al
 CVE
@@ -512,5 +495,4 @@ secretaria interventora Alcalde
 
 Esther Ortuiio Escobar Jaume Montalbo Roige
 
-SIGNAT ELECTRÒNICAMENT PER: :
 Esther Ortufio Escobar — DNI t' (TCATI) el dia 30/13/2025 a les 13:42:53 i JAUME MONTALBO ROIGE — DNI ff (3IG) el dia 30/12/2035 a les 13:88:33

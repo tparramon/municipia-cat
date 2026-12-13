@@ -46,7 +46,6 @@ JGL190122
 
 <!-- pàgina 2 -->
 
-JGL190122 
 
 # **<mark>---------------------</mark>** 
 
@@ -74,7 +73,6 @@ JGL190122
 
 <!-- pàgina 3 -->
 
-JGL190122 
 
 <mark>càrrec de l'aplicació pressupostària 3380-22609 "Cicle Festiu/Festivals Artístics", del pressupost prorrogat de l'exercici de 2021, a favor de Dídac Atzet Llagostera  amb NIF 47.270.839C, pels treballs d'ambientació del 10è Festival de Tiana Negra de novel·la negra catalana . (Exp. 119/22).</mark> 
 
@@ -92,7 +90,6 @@ JGL190122
 
 <!-- pàgina 4 -->
 
-JGL190122 
 
 <mark>l'aplicació pressupostària 3231-22609 "Projectes Escolars"  del pressupost prorrogat de l'exercici de 2021, a favor de Funbrain S.L amb NIF B- 64430515, per la realització de tallers "Ciència, tecnologia i dona" a les escoles. (Exp. 110/22)</mark> 
 
@@ -112,7 +109,6 @@ JGL190122
 
 <!-- pàgina 5 -->
 
-JGL190122 
 
 <mark>3.3. - Autoritzar i disposar a càrrec de l’aplicació pressupostària del pressupost prorrogat del 2021 2310-48010 “Ajuts Socials”, una despesa de 78,00 euros per l'ajut de material escolar de l'IES Tiana. (Exp.3252/21).</mark> 
 
@@ -138,7 +134,6 @@ JGL190122
 
 <!-- pàgina 6 -->
 
-JGL190122 
 
 <mark>aprofitament elèctric, segons projecte presentat.</mark> 
 
@@ -164,7 +159,6 @@ JGL190122
 
 <!-- pàgina 7 -->
 
-JGL190122 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 394,91 euros, s’aprova la següent liquidació:</mark> 
 
@@ -192,7 +186,6 @@ JGL190122
 
 <!-- pàgina 8 -->
 
-JGL190122 
 
 <mark>en representació xxx, per realitzar a la finca sita a la Plaça Jordana, xxx treballs consistents en la instal·lació solar fotovoltaica per aprofitament elèctric, segons projecte presentat.</mark> 
 
@@ -220,7 +213,6 @@ JGL190122
 
 <!-- pàgina 9 -->
 
-JGL190122 
 
 <mark>Per tal d'obtenir la bonificació de l'IBI, caldrà presentar al finalitzar les obres, la sol·licitud amb els certificats corresponents de posta en marxa de la instal·lació.</mark> 
 
@@ -245,7 +237,6 @@ JGL190122
 
 <!-- pàgina 10 -->
 
-JGL190122 
 
 <mark>S’hauran de complir les condicions per instal·lar xarxes de serveis en la via pública del municipi de Tiana adjuntes amb la llicència, obertura de rases en la via pública en paviments de formigó i asfalt.</mark> 
 
@@ -269,7 +260,6 @@ JGL190122
 
 <!-- pàgina 11 -->
 
-JGL190122 
 
 <mark>presentada i l’informe   que consta a l’expedient.</mark> 
 
@@ -296,7 +286,6 @@ JGL190122
 
 <!-- pàgina 12 -->
 
-JGL190122 
 
 <mark>corresponent al 5% de l'import d'adjudicació.</mark> 
 
@@ -324,7 +313,6 @@ JGL190122
 
 <!-- pàgina 14 -->
 
-JGL190122 
 
 
 <mark>Atès que la Junta de Govern Local té la condició d'òrgan de contractació en aquest expedient, tenint en compte la delegació efectuada per l'Alcaldessa mitjançant el Decret 165/2019, de 3 de juliol.</mark> 
@@ -344,7 +332,6 @@ JGL190122
 
 <!-- pàgina 15 -->
 
-JGL190122 
 
 
 <mark>Condicionant les despeses corresponents als exercicis posteriors al 2022 a l'existència de crèdit adequat i suficient per a finançar les obligacions derivades del contracte a l'exercici corresponent, de conformitat amb l'Ordre del Ministeri d’Hisenda 1357/2013, de 11 de juny.</mark> 
@@ -365,7 +352,6 @@ JGL190122
 
 <!-- pàgina 16 -->
 
-JGL190122 
 
 <mark>Es sotmet a votació la urgència d’incloure el tema, que s’aprova per unanimitat.</mark> 
 
@@ -397,7 +383,6 @@ JGL190122
 
 <!-- pàgina 17 -->
 
-JGL190122 
 
 <mark>Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE, de 26 de febrer de 2014; el Reial decret 817/2009, de 8 de maig, pel qual es desenvolupa parcialment la Llei 30/2007, de 30 d’octubre, de contractes del sector públic; Reglament general de la Llei de contractes de les administracions públiques aprovat pel Reial decret 1098/2001, de 12 d’octubre, en tot allò no modificat ni derogat per les disposicions esmentades anteriorment; Decret Llei 3/2016, de 31 de maig, de mesures urgents en matèria de contractació pública, així com pel Plec de Clàusules Administratives Generals aprovat per aquesta corporació, essent les seves prescripcions, d’acord amb la seva clàusula quarta, automàticament modificades per les modificacions legislatives posteriors; i demés disposicions concordants i de legal aplicació.</mark> 
 
@@ -413,7 +398,6 @@ JGL190122
 
 <!-- pàgina 18 -->
 
-JGL190122 
 
 **<mark>Quart.</mark>** <mark>Autoritzar la licitació del contracte de serveis esmentat, que es realitzarà per procediment obert simplificat sumari i amb la utilització de diversos criteris per a la valoració de les ofertes, tots ells avaluables mitjançant l'aplicació d'una fórmula matemàtica.</mark> 
 

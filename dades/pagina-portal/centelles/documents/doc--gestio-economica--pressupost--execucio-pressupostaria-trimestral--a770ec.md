@@ -24,7 +24,6 @@ SECRETARIA GENERAL
 CE FINANCIACIÓN
 Oca
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 Entidad Local: (09-08-067-AV-001/ (F. Pca. Res. San Gabriel
 
@@ -106,7 +105,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales20 1 6/aspx/Economica.asp
 
 <!-- pàgina 2 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 SECRE AMA CE ESTADO
 CE MU GEN
@@ -117,7 +115,6 @@ AUTONGIACA Y LOCAL
 
 Pàgina 1 de $
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 Entidad Local: (09-08-067-AV-001/ (F. Pca. Res. San Gabriel
 
@@ -258,7 +255,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales201 6/aspx/DesgloselG.asp
 
 <!-- pàgina 3 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 220.02jImpuesto sobre el vino y bebidas fermentadas
 
@@ -467,7 +463,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales20 1 6/aspx/DesgloselG.as
 
 <!-- pàgina 4 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 339Jotras tasas por utilización privativa del dominio público
 
@@ -656,7 +651,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales20 1 6/aspx/DesgloselG.as
 
 <!-- pàgina 5 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 Pàgina 4 de 5
 
@@ -999,7 +993,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales201 6/aspx/DesgloselG.asp
 
 Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016 Pàgina 1 de 3
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 Entidad Local: (09-08-067-AV-001) /F. Pca. Res. San Gabriel lezs)
 
@@ -1097,7 +1090,6 @@ Transferencias de capital en cumplimiento de
 convenios suscritos con la Comunidad Autónoma en
 materia de Servicios Sociales y Políticas de Igualdad.
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 Pàgina 2 de 3
 
@@ -1259,7 +1251,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales201 6/aspx/DesgloselG.asp
 
 <!-- pàgina 9 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 Pàgina 3 de 3
 
@@ -1329,13 +1320,11 @@ VOLVER IMPRIMIR
 
 <!-- pàgina 10 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 SECRETARIA GENERAL
 CE Fi
 AUTONÒBICA Y LOCAL
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 Entidad Local: (09-08-067-AV-001) (F. Pca. Res. San Gabriel liesez3)
 
@@ -1519,7 +1508,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales20 16/aspx/DesgloselG.asp
 
 <!-- pàgina 12 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 Pàgina 3 de 5
 
@@ -1835,7 +1823,6 @@ SECA TARA GEMERAL
 
 AUTONÒGRCA Y LOCAL
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 Entidad Local: /09-08-067-AV-001/ (F. Pca. Res. San Gabriel il3623
 
@@ -2068,7 +2055,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales20 1 6/aspx/DesgloselG.as
 
 <!-- pàgina 17 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 821/préstamos a largo plazo
 
@@ -2229,7 +2215,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales20 1 6/aspx/DesgloselG.as
 
 <!-- pàgina 19 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 SECRETASIA DE EStUDD
 DE MACIEMDA
@@ -2238,7 +2223,6 @@ BUCASTASTA (al hac ma).
 DE FAC
 ALITRÀMCA Y DEA.
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 Entidad Local: (09-08-067-AV-001/ IF. Pca. Res. San Gabriel ifase23))
 v.1.1-10.34.251.173
@@ -2296,11 +2280,9 @@ Pàgina 1 de 1 l
 
 <!-- pàgina 20 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 Pàgina 1 de 1
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 Entidad Local: (09-08-067-AV-001) (F. Pca. Res. San Gabriel
 
@@ -2340,14 +2322,12 @@ https://serviciostelematicos.minhap. gob.es/Trimestrales20 1 6/aspx/RemanenteAct
 
 <!-- pàgina 21 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 SECRETARÍA CE ESTADO
 CE HACENMA
 
 SECRETARIA GENERAL
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 Entidad Local: (09-08-067-AV-001/ (F. Pca. Res. San Gabriel
 
@@ -2424,7 +2404,6 @@ https://serviciostelematicos.minhap. gob.es/Trimestrales2016/aspx/AnexoF 1 1 10 
 
 <!-- pàgina 22 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 I uns. L 099 nt 0,00 009) 9.09) o.oof
 
@@ -2461,7 +2440,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales2016/aspx/AnexoF 1 1 10 R
 
 Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016 Pàgina 1 de 1
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 Entidad Local: /09-08-067-AV-001/ (F. Pca. Res. San Gabriel 18623)
 
@@ -2524,7 +2502,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales2016/aspx/AnexoF. 1 1 A3D
 
 <!-- pàgina 24 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 DE HACIENDA
 
@@ -2538,7 +2515,6 @@ AUTOMRÍMCA Y DC A
 
 Pàgina 1 de 1
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 Entidad Local:
 
@@ -2613,7 +2589,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales2016/aspx/AnexoB I Ajuste
 
 <!-- pàgina 25 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 SECRETARIA DE ESUDD
 DE HACIFADA
@@ -2624,7 +2599,6 @@ AR MCA Y LDCA,
 
 Pàgina 1 de 2
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 Entidad Local: (09-08-067-AV-0011 (F. Pca. Res. San Gabriel
 
@@ -2724,7 +2698,6 @@ https://serviciostelematicos.minhap.gob.es/Trimestrales20 16/aspx/AnexoB2Informa
 
 <!-- pàgina 27 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 UE MACIENCA
 
@@ -2736,7 +2709,6 @@ AUTOMÀNICA Y LDCA
 
 Pàgina 1 de 1
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 Entidad Local: (09-08-067-AV-001/ /F. Pca. Res. San Gabriel
 
@@ -2781,7 +2753,6 @@ SUCRE VAGA Ca he aa.
 DE FANCIACIÓN
 AUINAMCA Y i DCA.
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2016
 
 Entidad Local: (09-08-067-AV-001)/ lF. Pca. Res. San Gabriel lfase23J
 

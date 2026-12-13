@@ -30,11 +30,8 @@ Registre d’Activitats de  Tractament
 
 <!-- pàgina 2 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -96,11 +93,8 @@ Registre d’Activitats de  Tractament
 
 <!-- pàgina 4 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -108,7 +102,6 @@ Registre d’Activitats de  Tractament
 
 #### **Responsable del tractament** 
 
-Ajuntament de Llorac 
 
 Pl. de Catalunya, 2 43427 - Llorac A/e:  aj.llorac@altanet.org 
 
@@ -126,11 +119,8 @@ Telèfon: 977-29-66-99
 
 <!-- pàgina 5 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -190,11 +180,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 6 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -230,11 +217,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 7 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -298,11 +282,8 @@ Enllaç a la informació: http://taad.cultura.gencat.cat/
 
 <!-- pàgina 8 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -314,11 +295,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 9 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -378,11 +356,8 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 <!-- pàgina 10 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -400,11 +375,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 11 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -482,11 +454,8 @@ Registre de dades dels càrrecs electes, nomenaments, delegacions, renúncies, c
 
 <!-- pàgina 12 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -520,11 +489,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 13 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -588,7 +554,6 @@ No es preveuen
 
 Data: 10-02-2025 Versió: 03 
 
-Ajuntament de Llorac 
 
 Registre d’Activitats de  Tractament 
 
@@ -606,11 +571,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 15 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -670,11 +632,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 16 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -700,11 +659,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 17 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -762,11 +718,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 18 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -796,11 +749,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 19 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -860,11 +810,8 @@ Dades tractades:
 
 <!-- pàgina 20 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -910,11 +857,8 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 <!-- pàgina 21 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -948,11 +892,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 22 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1008,11 +949,8 @@ f) Número de document nacional d'identitat o, tractant-se d'estrangers:
 
 <!-- pàgina 23 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1060,11 +998,8 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 <!-- pàgina 24 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1082,11 +1017,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 25 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1150,11 +1082,8 @@ No es preveuen
 
 <!-- pàgina 26 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1174,11 +1103,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 27 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1242,11 +1168,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 28 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1282,11 +1205,8 @@ Termini: deu anys per a tota la documentació aportada pel licitador que resulti
 
 <!-- pàgina 29 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1304,11 +1224,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 30 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1362,11 +1279,8 @@ No es preveuen
 
 <!-- pàgina 31 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1386,11 +1300,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 32 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1454,11 +1365,8 @@ No es preveuen
 
 <!-- pàgina 33 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1474,11 +1382,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 34 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1540,11 +1445,8 @@ No es preveuen
 
 <!-- pàgina 35 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1572,11 +1474,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 36 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1642,11 +1541,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 37 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1680,11 +1576,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 38 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1750,11 +1643,8 @@ Dades tractades:
 
 <!-- pàgina 39 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1792,11 +1682,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 40 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1862,11 +1749,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 41 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1896,11 +1780,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 42 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1968,9 +1849,7 @@ Dades tractades:
 
 <!-- pàgina 43 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
 Registre d’Activitats de  Tractament Data: 10-02-2025 
 
@@ -2010,11 +1889,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 44 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2068,11 +1944,8 @@ Dades tractades:
 
 <!-- pàgina 45 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2140,11 +2013,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 46 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2166,11 +2036,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 47 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2232,11 +2099,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 48 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2264,11 +2128,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 49 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2328,11 +2189,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 50 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2354,11 +2212,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 51 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2416,11 +2271,8 @@ Direcció General Cadastre.
 
 <!-- pàgina 52 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2446,11 +2298,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 53 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2510,11 +2359,8 @@ No es preveuen
 
 <!-- pàgina 54 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2536,11 +2382,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 55 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2598,11 +2441,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 56 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2634,11 +2474,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 57 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2692,11 +2529,8 @@ No es preveuen
 
 <!-- pàgina 58 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2724,7 +2558,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 Registre d’Activitats de  Tractament Data: 10-02-2025 Versió: 03 
 
-Ajuntament de Llorac 
 
 - Obligació legal 
 
@@ -2776,11 +2609,8 @@ No es preveuen
 
 <!-- pàgina 60 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2800,11 +2630,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 61 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2866,11 +2693,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 62 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2898,7 +2722,6 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 Data: 10-02-2025 Versió: 03 
 
-Ajuntament de Llorac 
 
 Registre d’Activitats de  Tractament 
 
@@ -2958,11 +2781,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 64 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2980,11 +2800,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 65 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3046,11 +2863,8 @@ No es preveuen
 
 <!-- pàgina 66 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3080,11 +2894,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 67 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3142,9 +2953,7 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 68 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
 Registre d’Activitats de  Tractament Data: 10-02-2025 
 
@@ -3184,11 +2993,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 69 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3248,11 +3054,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 70 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3280,11 +3083,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 71 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3338,11 +3138,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 72 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3372,11 +3169,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 73 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3436,11 +3230,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 74 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3490,11 +3281,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 75 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3556,11 +3344,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 76 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3602,11 +3387,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 77 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3670,11 +3452,8 @@ Registre d’activitats. Registre d’activitats sanitàries.  Consultes i gesti
 
 <!-- pàgina 78 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3718,11 +3497,8 @@ Enllaç a la informació: http://taad.cultura.gencat.cat/
 
 <!-- pàgina 79 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3732,11 +3508,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 80 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3802,11 +3575,8 @@ La  comunicació de dades es realitzarà conforme a l'article 6 del RGPD relatiu
 
 <!-- pàgina 81 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3832,11 +3602,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 82 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3906,11 +3673,8 @@ No es preveuen
 
 <!-- pàgina 83 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3946,11 +3710,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 84 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4004,11 +3765,8 @@ Registre d’Activitats de  Tractament
 
 <!-- pàgina 85 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4034,11 +3792,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 86 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4096,11 +3851,8 @@ Publicació de les dades
 
 <!-- pàgina 87 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4124,11 +3876,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 88 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4168,7 +3917,6 @@ Les dades s’hauran de conservar durant els temps imprescindible per dur a term
 
 Registre d’Activitats de  Tractament Data: 10-02-2025 Versió: 03 
 
-Ajuntament de Llorac 
 
 Després de la petició de supressió, les dades podran quedar bloquejades durant els terminis en què de les denúncies o de les actuacions dutes a terme per l’organització poguessin derivar-se responsabilitats. 
 
@@ -4188,11 +3936,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 90 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4236,11 +3981,8 @@ Les dades no es comuniquen a tercers excepte a l'autoritat administrativa o judi
 
 <!-- pàgina 91 -->
 
-Versió: 03 
 
-Ajuntament de Llorac 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 

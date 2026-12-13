@@ -56,7 +56,6 @@ DOCUMENT ACTA_JGL Codi Segur de Verificació: d0ca9532-a71f-4207-aac9-fc079dff1b
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000013-2025 
 
 Codi Segur de Verificació: d0ca9532-a71f-4207-aac9-fc079dff1ba8 Origen: Administració Identificador documento: ES_L01081000_2025_24581534 Data d'impressió: 22/12/2025 10:53:10 Pàgina 2 de 10 
 
@@ -99,9 +98,7 @@ Atès informe jurídic favorable de secretaria intervenció.
 
 <!-- pàgina 3 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000013-2025 
 
 Codi Segur de Verificació: d0ca9532-a71f-4207-aac9-fc079dff1ba8 Origen: Administració Identificador documento: ES_L01081000_2025_24581534 Data d'impressió: 22/12/2025 10:53:10 Pàgina 3 de 10 
 
@@ -134,9 +131,7 @@ Vist que l’article 118.1 de la LCSP determina que seran considerats contractes
 
 <!-- pàgina 4 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000013-2025 
 
 Codi Segur de Verificació: d0ca9532-a71f-4207-aac9-fc079dff1ba8 Origen: Administració Identificador documento: ES_L01081000_2025_24581534 Data d'impressió: 22/12/2025 10:53:10 Pàgina 4 de 10 
 
@@ -171,9 +166,7 @@ _A la vista de la documentació presentada per la llicència de canvi de titular
 
 <!-- pàgina 5 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000013-2025 
 
 Codi Segur de Verificació: d0ca9532-a71f-4207-aac9-fc079dff1ba8 Origen: Administració Identificador documento: ES_L01081000_2025_24581534 Data d'impressió: 22/12/2025 10:53:10 Pàgina 5 de 10 
 
@@ -214,9 +207,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 6 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000013-2025 
 
 Codi Segur de Verificació: d0ca9532-a71f-4207-aac9-fc079dff1ba8 Origen: Administració Identificador documento: ES_L01081000_2025_24581534 Data d'impressió: 22/12/2025 10:53:10 Pàgina 6 de 10 
 
@@ -251,9 +242,7 @@ Atès l’interès públic i la necessitat de les obres previstes en el Projecte
 
 <!-- pàgina 7 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000013-2025 
 
 Codi Segur de Verificació: d0ca9532-a71f-4207-aac9-fc079dff1ba8 Origen: Administració Identificador documento: ES_L01081000_2025_24581534 Data d'impressió: 22/12/2025 10:53:10 Pàgina 7 de 10 
 
@@ -288,9 +277,7 @@ Vist que la Mesa de Contractació es va reunir el dia 23 de maig de 2025 i va ac
 
 <!-- pàgina 8 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000013-2025 
 
 Codi Segur de Verificació: d0ca9532-a71f-4207-aac9-fc079dff1ba8 Origen: Administració Identificador documento: ES_L01081000_2025_24581534 Data d'impressió: 22/12/2025 10:53:10 Pàgina 8 de 10 
 
@@ -323,9 +310,7 @@ Un cop efectuada la declaració d’urgència a què es refereix l’article 83 
 
 <!-- pàgina 9 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000013-2025 
 
 Codi Segur de Verificació: d0ca9532-a71f-4207-aac9-fc079dff1ba8 Origen: Administració Identificador documento: ES_L01081000_2025_24581534 Data d'impressió: 22/12/2025 10:53:10 Pàgina 9 de 10 
 
@@ -399,9 +384,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES Cap signatura aplicada 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000013-2025 
 
 Codi Segur de Verificació: d0ca9532-a71f-4207-aac9-fc079dff1ba8 Origen: Administració Identificador documento: ES_L01081000_2025_24581534 Data d'impressió: 22/12/2025 10:53:10 Pàgina 10 de 10 
 

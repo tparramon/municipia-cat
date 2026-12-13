@@ -62,7 +62,6 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>DECRET NÚM. 8 d’1 de febrer de 2016. Mitjançant el qual es resol aprovar la relació de factures</u> 32 a 35/2016. 
@@ -101,7 +100,6 @@ Es sotmet a votació i s’aprova per UNANIMITAT de CINC VOTS A FAVOR dels regid
 
 <!-- pàgina 3 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 ## **4. APROVAR EL CODI DE CONDUCTA I BON GOVERN DELS CÀRRECS ELECTESE DE FORADADA.** 
@@ -200,7 +198,6 @@ Es manifesta la conformitat del ple.
 
 <!-- pàgina 5 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 No se’n formulen 
 

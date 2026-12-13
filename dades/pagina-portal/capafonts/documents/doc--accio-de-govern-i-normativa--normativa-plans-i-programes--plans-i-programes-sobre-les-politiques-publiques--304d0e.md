@@ -75,7 +75,6 @@ Els ajuntaments tenen l’obligació directa per la Llei 5/2003 de redactar i ap
 
 - Llei 2/2014, de 27 de gener, de mesures fiscals, administratives, financeres i del sector públic. Article 179. Modificació de la Llei 5/2003. 
 
-Plànol de delimitació de les mesures de prevenció dels incendis forestals al municipi de Capafonts **Clau 2025-0020994** 
 
 **2**
 
@@ -98,7 +97,6 @@ Segons la informació consultable a l’hipermapa (www.gencat.cat/visors/hiperma
 
 D’acord amb l’establert en el Decret 64/1195, de 7 de març, pel qual s’estableixen mesures de prevenció d’incendis forestals (DOGC núm. 2022, de 10.03.95), i com la major part dels municipis de les comarques de Tarragona, el municipi de Capafonts està declarat zona d’alt risc d’incendi forestal (durant el període comprès entre el 15 de juny i el 15 de setembre, ambdós inclosos). Aquest, a més, es troba íntegrament dins del perímetre de protecció prioritària de les Muntanyes de Prades – Bosc de Poblet, amb identificador 3T. 
 
-Plànol de delimitació de les mesures de prevenció dels incendis forestals al municipi de Capafonts **Clau 2025-0020994** 
 
 **3**
 
@@ -128,7 +126,6 @@ Plànol de delimitació de les mesures de prevenció dels incendis forestals al 
 
 - En algunes ocasions, s’han inclòs terrenys classificats en el planejament com a sòl urbanitzable no delimitat, però en d’altres, s’han exclòs de la protecció de la franja per tractar-se d’àmbits no desenvolupats i sense previsió de serho a curt o mitjà termini. Tot això segons amb el consens dels equips tècnics municipals. 
 
-Plànol de delimitació de les mesures de prevenció dels incendis forestals al municipi de Capafonts **Clau 2025-0020994** 
 
 **4**
 
@@ -159,7 +156,6 @@ Plànol de delimitació de les mesures de prevenció dels incendis forestals al 
 
 En el cas dels nuclis i urbanitzacions, segons les característiques de les urbanitzacions, distàncies entre edificacions, presència d’illes interiors, etc. s’han definit àmbits més extensos de delimitació d’obertura de franges, segons criteri tècnic específic i per no disposar de discontinuïtats. 
 
-Plànol de delimitació de les mesures de prevenció dels incendis forestals al municipi de Capafonts **Clau 2025-0020994** 
 
 **5**
 
@@ -209,7 +205,6 @@ En zones de pendents superiors al 40% i barrancs requereixen un estudi d’un fa
 
 - El tractament de les restes 
 
-Plànol de delimitació de les mesures de prevenció dels incendis forestals al municipi de Capafonts **Clau 2025-0020994** 
 
 **6**
 
@@ -253,7 +248,6 @@ Els camps associats a la taula que es mostra a continuació són:
 
 - **Superfície obertura** . Franja forestal no arbrat (m<sup>2</sup> ) 
 
-Plànol de delimitació de les mesures de prevenció dels incendis forestals al municipi de Capafonts **Clau 2025-0020994** 
 
 **7**
 
@@ -269,7 +263,6 @@ Plànol de delimitació de les mesures de prevenció dels incendis forestals al 
 
 - **Fases d’execució** . 1 en els casos on s’obrirà la franja en única fase que correspon a la majoria dels casos. En els subjectes obligats en franges ja realitzades i trams on les fases són diferents, es numeraran les fases previstes segons la prioritat o seqüència recomanada: (1, 2, 3...). 
 
-Plànol de delimitació de les mesures de prevenció dels incendis forestals al municipi de Capafonts **Clau 2025-0020994** 
 
 **8**
 
@@ -302,7 +295,6 @@ Plànol de delimitació de les mesures de prevenció dels incendis forestals al 
 |43039-021|21<br> <br>municipal|Instal·lació|AparcamentVehicles|334679,44|4573567,64 No|Si<br>X|||0,65|0,65||1|1||
 
 
-Plànol de delimitació de les mesures de prevenció dels incendis forestals al municipi de Capafonts **Clau 2025-0020994** 
 
 **9**
 
@@ -342,7 +334,6 @@ El traçat dels polígons obligats així com el traçat de la franja exterior de
 
 Aquest Plànol de delimitació de mesures de prevenció dels incendis forestals del municipi de Capafonts (Baix Camp) i document d’acompanyament el signa a data de la signatura digital. 
 
-Plànol de delimitació de les mesures de prevenció dels incendis forestals al municipi de Capafonts **Clau 2025-0020994**
 
 <!-- pàgina 12 -->
 
@@ -358,5 +349,4 @@ Col·legiat nº 3051
 
 Josep Fontacaba Sais en representació d’ **ÀPEX FORESTAL I AMBIENTAL SCP** 
 
-Plànol de delimitació de les mesures de prevenció dels incendis forestals al municipi de Capafonts **Clau 2025-0020994**
 

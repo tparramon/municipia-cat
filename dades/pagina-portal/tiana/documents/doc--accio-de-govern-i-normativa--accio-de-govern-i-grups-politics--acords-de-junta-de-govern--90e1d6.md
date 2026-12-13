@@ -56,7 +56,6 @@ Assisteix també la interventora accidental Sra. Àngels Ros Artea.
 
 <!-- pàgina 2 -->
 
-JGL290524 
 
 **<mark>DE CONCERTS DELS DIJOUS DE JULIOL AL JARDÍ LOLA ANGLADA. 14.- EXPEDIENT 1616/2024. DESPESA ADJUDICACIÓ DEL CAMPUS MAR – INCLÒS EN LA PROGRAMACIÓ ESTIU JOVE 2024. 15.- EXPEDIENT 1403/2024. DESPESA TREBALLS DE REPÀS DEL FERM I MANTENIMENT DE LA SECCIÓ DEL SERVEI (INCLOU PODA VERTICAL I DESBROSSAMENT) AL CAMÍ DE MONTCERDÀ. 16.- EXPEDIENT 1374/2024. DESPESA DISSENY D'IMATGE I MAQUETACIÓ DE LA PROGRAMACIÓ ESTIU JOVE TIANA - MONTGAT 2024. 17.- EXPEDIENT 1296/2024. DESPESA PLA D'AUTOPROTECCIÓ (PAU) DE LA FESTA MAJOR. 18.- EXPEDIENT 1766/2024. DESPESA DEL SERVEI DE SO PER A LA CANTATA DEL 14 DE JUNY. 19.- EXPEDIENT 1707/2024. LIQUIDACIÓ SERVEI DE TELEASSISTÈNCIA O D'AJUDA A DOMICILI, PRIMER TRIMESTRE 2024. 20.- EXPEDIENT 462/2024. LIQUIDACIÓ SAD ABRIL 2024.</mark>** 
 
@@ -78,7 +77,6 @@ JGL290524
 
 <!-- pàgina 3 -->
 
-JGL290524 
 
 **<mark>---------------------</mark>** 
 
@@ -116,7 +114,6 @@ Vist l’informe d’inici d’expedient de data 21 de maig per a l’adjudicaci
 
 <!-- pàgina 4 -->
 
-JGL290524 
 
 transport per a una sortida escolar de l’escola adults Timó. 
 
@@ -154,7 +151,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 5 -->
 
-JGL290524 
 
 ## **Antecedents de fet** 
 
@@ -194,7 +190,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 6 -->
 
-JGL290524 
 
 ## **Antecedents de fet** 
 
@@ -234,7 +229,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 7 -->
 
-JGL290524 
 
 ## **Antecedents de fet** 
 
@@ -276,7 +270,6 @@ Vist l’informe d’inici d’expedient de contractació de serveis per raons a
 
 <!-- pàgina 8 -->
 
-JGL290524 
 
 de juny dins els actes del Tast Tiana. 
 
@@ -396,7 +389,6 @@ Vist l’informe d’inici d’expedient de data 20 de maig del 2024 per a l’a
 
 <!-- pàgina 11 -->
 
-JGL290524 
 
 Vista la proposta presentada per URBACET SL obrant a l’expedient. 
 
@@ -436,7 +428,6 @@ Vist l’informe d’inici d’expedient per a l’adjudicació del servei de ll
 
 <!-- pàgina 12 -->
 
-JGL290524 
 
 Vista la proposta presentada per R J SERVEIS FESTES I ESPECTACLES SL obrant a l’expedient. 
 
@@ -476,7 +467,6 @@ Vist l’informe d’inici d’expedient de data 15/5/2024 per a l’adjudicaci�
 
 <!-- pàgina 13 -->
 
-JGL290524 
 
 Vista la proposta presentada per Ferrer Fuchs  S.L, obrant a l’expedient. 
 
@@ -554,7 +544,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 15 -->
 
-JGL290524 
 
 ## **Antecedents de fet** 
 
@@ -594,7 +583,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 16 -->
 
-JGL290524 
 
 ## **Antecedents de fet** 
 
@@ -674,7 +662,6 @@ Aprovar, a petició de la Regidoria de Drets Socials, la liquidació corresponen
 
 <!-- pàgina 18 -->
 
-JGL290524 
 
 <mark>prestació del servei de TELEASSISTÈNCIA del  1r TRIMESTRE 2024, concepte d'ingrés</mark> _<mark>311-02 "Taxa serveis treballadora familiar"</mark>_ <mark>, per un import</mark> _<mark>de MIL CINCCENTS VUIT EUROS AMB VINT-I-QUATRE CÈNTIMS (1.508,24 euros),</mark>_ <mark>d'acord amb l'informe favorable d'intervenció.</mark> 
 
@@ -714,7 +701,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 19 -->
 
-JGL290524 
 
 ## **<mark>23.- EXPEDIENT 719/2023. JUSTIFICACIÓ ECONÒMICA CORRESPONENT A</mark> L’EXERCICI DE 2023 PRESENTADA PER L’ASSOCIACIÓ TIANA SOLIDÀRIA** 
 
@@ -756,7 +742,6 @@ L’Ordenança municipal reguladora de la venda no sedentària a la via pública
 
 <!-- pàgina 20 -->
 
-JGL290524 
 
 “Article 6. Sol·licitud inicial d'autorització. 
 
@@ -800,7 +785,6 @@ Donar trasllat a l'Organisme de Gestió Tributària per donar d'alta al correspo
 
 <!-- pàgina 21 -->
 
-JGL290524 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -842,7 +826,6 @@ _Amb la instància presentada, el sol.licitant comunica a aquest Ajuntament la v
 
 <!-- pàgina 22 -->
 
-JGL290524 
 
 _L’article 187.n) del Decret Legislatiu 1/2010, de 3 d’agost, pel qual s’aprova el Text_ _<mark>Refós de la Llei d’Urbanisme de Catalunya, disposa que estan subjectes a llicència urbanística les obres La instal·lació d’infraestructures de serveis de subministrament d’energia, d’aigua, de sanejament, de telefonia o altres serveis similars, (...) entre</mark> altres_ 
 
@@ -868,7 +851,6 @@ _8. En l'obra s'haurà de col·locar un rètol amb fons blanc, en lloc visible, 
 
 <!-- pàgina 23 -->
 
-JGL290524 
 
 _que la realitzi._ 
 
@@ -1050,7 +1032,6 @@ En concret, d’acord amb l’article 34.5 del TRLU, ell sistema urbanístic d'e
 
 <!-- pàgina 28 -->
 
-JGL290524 
 
 dotacionals públics en les condicions pactades en el present conveni. 
 
@@ -1080,7 +1061,6 @@ Una vegada l’Ajuntament acordi dita mutació demanial, l’ÀREA METROPOLITANA
 
 <!-- pàgina 29 -->
 
-JGL290524 
 
 
 La mutació demanial no es podrà fer efectiva fins que no s’hagin realitzat les actuacions prèvies establertes a l’apartat a) relatives a la concreció de l’ordenació detallada pel planejament derivat i la segregació amb configuració de la nova finca Ead. L’acta administrativa que acordi la mutació demanial haurà d’identificar la finca registral que en resulti objecte de la dita mutació fent constar el títol de propietat, les càrregues, la qualificació urbanística, la referència cadastral i el codi del bé dins de l’inventari municipal. 
@@ -1111,7 +1091,6 @@ Aquest futur contracte de cessió temporal de l’ús d’habitatge recollirà, 
 
 <!-- pàgina 30 -->
 
-JGL290524 
 
 
 ### **CINQUÈ.- ACTUACIONS A REALITZAR** 
@@ -1156,7 +1135,6 @@ En desenvolupament d’aquest conveni s'hauran de dur a terme, entre d<sup>'</su
 
 <!-- pàgina 31 -->
 
-JGL290524 
 
 ### **SISÈ.- REVERSIÓ** 
 
@@ -1231,7 +1209,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 33 -->
 
-JGL290524 
 
 avançat del 100% dels 35.720 euros atorgats. 
 
@@ -1267,7 +1244,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 34 -->
 
-JGL290524 
 
 <mark>públiques posaran a disposició de qualsevol que ho sol·liciti les aplicacions, desenvolupades pels seus serveis o que hagin estat objecte de contractació i dels</mark> drets de propietat intel·lectual dels quals siguin titulars. 
 
@@ -1303,7 +1279,6 @@ ACORDA:
 
 <!-- pàgina 35 -->
 
-JGL290524 
 
 **Cinquè.-** Designar a la Sra. Teresa Duran Barragan (auxiliar administrativa)  i al Sr. <mark>Hector Bojados Beltran (Auxiliar informàtic),  com a responsables de seguiment i</mark> control del conveni d’acord amb el que s’estableix a la clàusula cinquena de conveni. 
 
@@ -1363,7 +1338,6 @@ _X.- Que l’Ajuntament de TIANA coneix el projecte GESCEM i està interessat en
 
 <!-- pàgina 37 -->
 
-JGL290524 
 
 _de les despeses de associades al Projecte._ 
 
@@ -1395,7 +1369,6 @@ _2)  Actualitzarà i posarà a disposició dels usuaris els manuals de funcionam
 
 <!-- pàgina 38 -->
 
-JGL290524 
 
 _3) Realitzarà les sessions necessàries de consultoria i formació al personal de l’Ajuntament per garantir l’ús correcte i continuat de l’aplicatiu._ 
 
@@ -1433,7 +1406,6 @@ _2)    Designarà, al menys, una persona de referència que:_
 
 <!-- pàgina 39 -->
 
-JGL290524 
 
 _a.    Serà la interlocutora preferent amb el Consell Comarcal i és a qui s’adreçaran les comunicacions relacionades amb el projecte._ 
 
@@ -1468,7 +1440,6 @@ _L’aportació anual de l’Ajuntament es calcula en funció del nombre d’uni
 
 <!-- pàgina 40 -->
 
-JGL290524 
 
 _<mark>De 501 a 1.000 unitats  d’enterrament</mark>_ **_<mark>1.100</mark>_** 
 
@@ -1506,7 +1477,6 @@ _Les persones designades formen part d'una Comissió Mixta de Seguiment i contro
 
 <!-- pàgina 41 -->
 
-JGL290524 
 
 _<mark>constituïda ad hoc en virtut del present acord. Quan resulti necessari tenir en consideració judicis o informes que  requereixin un especial coneixement tècnic o científic en alguna matèria podran incorporar-se a la Comissió Mixta de Seguiment altres persones que ostentin coneixements acreditats en el camp requerit. A més de vetllar per la correcta aplicació del que es disposa en aquest acord, s'ocuparà de tractar de resoldre en via prèvia a la judicial qualsevol dubte o conflicte d'interpretació o aplicació que pogués sorgir entre les parts. En tot cas, qualsevol acord de la Comissió haurà de respectar tot el contingut del que es disposa en</mark> aquest conveni._ 
 
@@ -1540,7 +1510,6 @@ _Aquest conveni serà vigent fins el 31 de desembre de l’any 2027, i es podrà
 
 <!-- pàgina 42 -->
 
-JGL290524 
 
 _En qualsevol moment abans de la finalització del termini de vigència les parts podran_ _<mark>acordar unànimement i de forma expressa la seva pròrroga per un període de fins a</mark> un any addicional  o la seva extinció._ 
 
@@ -1604,7 +1573,6 @@ _·     Servidor físic: ProLiant ML30 Gen9 (4 CPUs x Intel Xeon @ 3.00GHz) 40 G
 
 <!-- pàgina 44 -->
 
-JGL290524 
 
 ## _RAM_ 
 
@@ -1726,7 +1694,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 47 -->
 
-JGL290524 
 
 <mark>Tiana de data 17 d’octubre de 2023.</mark> 
 
@@ -1762,7 +1729,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 48 -->
 
-JGL290524 
 
 <mark>l’expedient.</mark> 
 
@@ -1798,7 +1764,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 49 -->
 
-JGL290524 
 
 <mark>gastronòmica i del vi de gran rellevància per al municipi.</mark> 
 
@@ -1836,7 +1801,6 @@ JGL290524
 
 <!-- pàgina 50 -->
 
-JGL290524 
 
 <mark>parada del Tast per a la venta de begudes no alcohòliques i aquest any l’Ajuntament vol seguir amb aquesta iniciativa.</mark> 
 
@@ -1874,7 +1838,6 @@ JGL290524
 
 <!-- pàgina 51 -->
 
-JGL290524 
 
 <mark>Aquest conveni podrà ser resolt per mutu acord de les parts o per incompliment de qualsevol de les clàusules establertes en el present document.”=</mark> 
 

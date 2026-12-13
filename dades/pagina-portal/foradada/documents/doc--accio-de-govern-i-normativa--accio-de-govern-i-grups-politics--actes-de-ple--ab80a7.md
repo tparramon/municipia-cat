@@ -58,7 +58,6 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>DECRET NÚM. 36 de 18 d’abril de 2016. Mitjançant el qual es resol aprovar la relació de factures 119</u> a 128/2016. 
@@ -102,7 +101,6 @@ El finançament d'aquestes incorporacions de Romanent de Crèdit es farà amb c�
 
 <!-- pàgina 3 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>DECRET NÚM. 45 de 6 de maig de 2016. Mitjançant el qual es resol aprovar la relació de factures</u> 145 a 155/2016. 

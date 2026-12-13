@@ -54,7 +54,6 @@ JGL260919
 
 <!-- pàgina 2 -->
 
-JGL260919 
 
 <mark>Metropolità de mesures contra la pobresa energètica, a càrrec del pressupost 2019.</mark> 
 
@@ -80,7 +79,6 @@ JGL260919
 
 <!-- pàgina 3 -->
 
-JGL260919 
 
 <mark>extraordinaris, dietes desplaçaments, dietes jornada, nocturnitat) per incloure en la nòmina del mes de setembre,  que han estat autoritzades per un import total de 2.834,41 euros .</mark> 
 
@@ -107,7 +105,6 @@ JGL260919
 
 <!-- pàgina 4 -->
 
-JGL260919 
 
 <mark>Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -134,7 +131,6 @@ JGL260919
 
 <!-- pàgina 5 -->
 
-JGL260919 
 
 
 <mark>Caldrà aportar una fiança de 150 euros, en concepte de gestió de residus als efectes que disposa el decret 89/2010 de 29 de juny.</mark> 
@@ -163,7 +159,6 @@ JGL260919
 
 <!-- pàgina 6 -->
 
-JGL260919 
 
 <mark>ambiental de les activitats, del tècnic redactor del projecte i de l’informe dels serveis tècnics municipals.</mark> 
 
@@ -191,7 +186,6 @@ JGL260919
 
 <!-- pàgina 7 -->
 
-JGL260919 
 
 2.- Autoritzar la Sra. Alcaldessa Presidenta, Marta Martorell Camps, per signar quants documents siguin necessaris per a l’efectiu compliment de l’anterior acord i en especial per a la signatura de l’addenda indicada. 
 

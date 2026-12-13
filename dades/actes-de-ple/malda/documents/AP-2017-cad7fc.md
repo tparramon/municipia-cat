@@ -102,7 +102,6 @@ A continuació el Sr. Alcalde dóna compte dels decrets d’Alcaldia que es deta
 |106|26/09/2017|Sol·licitud subvenció Arrendaments i subministraments 2017-2019|
 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 3 -->
 
@@ -147,7 +146,6 @@ Per l’ anteriorment exposat , els membres de l’ Ajuntament de Maldà, per un
 
 **Segon** .- Aprovar definitivament la documentació complementària següent: 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 4 -->
 
@@ -181,7 +179,6 @@ El cost total del projecte és de 3.836.103,47€, IVA inclòs, distribuït en e
 
 Per Resolució GAH/1214/2017, de 26 de maig, per la qual es seleccionen les operacions de les entitats locals susceptibles de cofinançament pel PO FEDER de Catalunya 2014-2020, eixos 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 5 -->
 
@@ -221,7 +218,6 @@ següent desglossament:
 
 L’Ajuntament és compromet a aportar al finançament de l’operació “PONENT ACTIU” la quantitat de 4.348,47€ que correspon al 25% del pressupost de les actuacions a realitzar en el  terme municipal. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 6 -->
 
@@ -271,7 +267,6 @@ Seran causes d’extinció del present conveni les següents:
 
 # **VUITENA.- Possibles modificacions del conveni** 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 7 -->
 
@@ -313,7 +308,6 @@ Articles 37 i 38 del Decret 179/1995, de 13 de juny, pel qual s’ aprova el Reg
 
 Per l’ exposat anteriorment, el Ple de l’ Ajuntament per unanimitat,  ACORDA: 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 8 -->
 
@@ -345,7 +339,6 @@ En cas de no presentar-se al·legacions durant l ‘ esmentat termini, l’acord
 
 **7. Acord de sol·licitar una subvenció per a projectes singulars d’entitats locals del Programa operatiu FEDER de creixement sostenible 2014-2020.** 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 9 -->
 
@@ -377,7 +370,6 @@ Segon.- Preveure crèdit suficient en el pressupost vigent de l’entitat local 
 
 Tercer.-  Autoritzar l’ alcalde per a la signatura de la documentació que sigui necessària per a l’ efectivitat del present acord. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 10 -->
 
@@ -409,7 +401,6 @@ Primer : Que s’ encarregui la gestió de la minideixalleria rural de Maldà a 
 
 Segon : Donar compte de certificació del present acord al Consell Comarcal de l’Urgell i a la societat mercantil Urgell Net, S.A. per al seu coneixement i a efectes pertinents. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 11 -->
 
@@ -439,7 +430,6 @@ Atès que es tramita una subvenció del FEDER , creixement sostenible 2014-2020.
 
 Vist que amb data 26 de setembre de 2017 la Intervenció va emetre un informe sobre el percentatge que suposa la contractació en relació amb els recursos ordinaris del pressupost vigent. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 12 -->
 
@@ -473,4 +463,3 @@ No n’ hi ha cap
 |Ester Armengol Rovira|Sebastià M|ata Molinero|
 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat

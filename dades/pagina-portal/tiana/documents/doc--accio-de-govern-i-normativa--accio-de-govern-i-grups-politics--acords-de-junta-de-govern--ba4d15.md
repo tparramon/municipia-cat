@@ -40,7 +40,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL290520 
 
 **8.- ADJUDICACIÓ TREBALLS D’ELABORACIÓ D’AUDITORIA ECONÒMICA DE LES EMPRESES DE LA RESIDÈNCIA I CENTRE DE DIA SANT CEBRIÀ.** 
 
@@ -70,7 +69,6 @@ De conformitat amb l’establert a l’Ordenança Fiscal núm. 23, reguladora de
 
 <!-- pàgina 3 -->
 
-JGL290520 
 
 -    389,52 euros com a dipòsit previ (194,76 euros per arbre tallat de diàmetre superior a 30 cm  a fi de garantir el plantat d'un nou arbre). 
 
@@ -100,7 +98,6 @@ L’execució efectiva de les obres resta subjecta a què la normativa regulador
 
 <!-- pàgina 4 -->
 
-JGL290520 
 
 obert simplificat, dels serveis de suport a la gestió del sistema esportiu municipal. 
 
@@ -130,7 +127,6 @@ Atès que l’apartat quart està dedicat a les condicions de reobertura al púb
 
 <!-- pàgina 5 -->
 
-JGL290520 
 
 _=” a. Les terrasses a l'aire lliure i que es troben en la via pública podran reobrir al 50% de les taules permeses i per a les que tenien llicència municipal d'ocupació. En tot cas s'haurà de respectar la deguda distància física de dos metres com a mínim entre taules._ 
 
@@ -148,7 +144,6 @@ Atès que l’activitat complementària de terrassa es configura com a ocupació
 
 <!-- pàgina 6 -->
 
-JGL290520 
 
 obtenir la preceptiva llicència (article 82) i es regulen les ocupacions de la via pública en general (article 91) i les destinades a terrasses (article 101). 
 
@@ -170,7 +165,6 @@ Aquesta autorització complementa la terrassa existent actualment, la qual no po
 
 <!-- pàgina 7 -->
 
-JGL290520 
 
 5.- Els horaris màxims d’obertura i funcionament de la terrassa seran els següents: 
 
@@ -198,7 +192,6 @@ Aquests horaris tenen caràcter excepcional atesa la situació singular, i podra
 
 <!-- pàgina 8 -->
 
-JGL290520 
 
 10.- L’ocupació de la via pública per la terrassa es concedeix a precari, restant supeditada a la disponibilitat de l’espai públic per força major, necessitat de servei públic, obres a la via pública, o necessitat d’ocupació de l’espai per a actes públics organitzats per l’Ajuntament. 
 
@@ -224,7 +217,6 @@ JGL290520
 
 <!-- pàgina 9 -->
 
-JGL290520 
 
 mercantils Brofar Concesiones y Servicios S.L. i Serveis Assistencials Sant Cebrià S.L. 
 

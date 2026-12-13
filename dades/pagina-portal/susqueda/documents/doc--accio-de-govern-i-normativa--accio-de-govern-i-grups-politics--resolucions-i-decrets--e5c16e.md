@@ -59,7 +59,6 @@ Anualitat: 2025
 
 <!-- pàgina 2 -->
 
-Última actualització 08/01/2026 13:12 
 
 |06/02/2025|2025DECR0000033|Retorn de lagarantia definitiva d’A.G. referent al contracte d’obres depavimentació del camí del Pantà de Susqueda a Coll de Nafrè.|
 |---|---|---|
@@ -106,7 +105,6 @@ Anualitat: 2025
 
 <!-- pàgina 3 -->
 
-Última actualització 08/01/2026 13:12 
 
 |03/04/2025|2025DECR0000074|Incoació de l’expedient de modificació de crèdit 03/2025.|
 |---|---|---|
@@ -152,7 +150,6 @@ Anualitat: 2025
 
 <!-- pàgina 4 -->
 
-Última actualització 08/01/2026 13:12 
 
 |21/06/2025|2025DECR000115|Inici expedient comptegeneral.|
 |---|---|---|
@@ -203,7 +200,6 @@ Anualitat: 2025
 
 <!-- pàgina 5 -->
 
-Última actualització 08/01/2026 13:12 
 
 |26/08/2025|2025DECR000160|Contractació serveis coordinació seguretat i salut fase 7 Castell de Fornils.|
 |---|---|---|
@@ -251,7 +247,6 @@ Anualitat: 2025
 
 <!-- pàgina 6 -->
 
-Última actualització 08/01/2026 13:12 
 
 |09/10/2025|2025DECR000202|Caducitat de la llicència d’obres menors d’una tanca cinegètica.|
 |---|---|---|
@@ -302,7 +297,6 @@ Anualitat: 2025
 
 <!-- pàgina 7 -->
 
-Última actualització 08/01/2026 13:12 
 
 |21/11/2025|2025DECR000247|Ordre del dia delple de 27 de novembre de 2025.|
 |---|---|---|

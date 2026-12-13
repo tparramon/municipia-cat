@@ -82,7 +82,6 @@ ajuntamentQbaixpallars.ddl.net
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 Advertir als responsables de la explotació MO ES 8 que aquestes actuacions poden donar
 lloc a infraccions greus o molt greus segons f'article 82 de la Llei 20/2009, de 4 de
@@ -144,7 +143,6 @@ ajuntamentebaixpallars.ddi.net
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 -— —El Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text refós de
 la Llei municipal i de règim local de Catalunya.
@@ -220,7 +218,6 @@ ajuntamentQbaixpallars.ddl.net
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 s'exigeixen, o sense ajustar-se a les condicions del títol administratiu atorgat o la
 comunicació prèvia efectuada, la resolució d'iniciació, segons correspongui, ha de:

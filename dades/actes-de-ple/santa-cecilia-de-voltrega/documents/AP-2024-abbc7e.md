@@ -64,7 +64,6 @@ Atès que amb la convocatòria del Ple s’han posat a disposició dels regidors
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 2 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 
 
@@ -104,7 +103,6 @@ Primer.-  Determinar com a festes locals del municipi de Santa Cecília de Voltr
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 3 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 - 2.- Joan Senmartí Escarrà (TCAT) (Alcalde), 30/07/2024 21:15 
 
@@ -131,7 +129,6 @@ Atès que en l’àmbit de l’Administració local, les corporacions locals pod
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 4 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 2.- Joan Senmartí Escarrà (TCAT) (Alcalde), 30/07/2024 21:15 
 
@@ -167,7 +164,6 @@ Atès que així mateix en data 28 de juny de 2024, s’ha publicat al BOE la Res
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 5 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 2.- Joan Senmartí Escarrà (TCAT) (Alcalde), 30/07/2024 21:15 
 
@@ -196,7 +192,6 @@ TERCER. Aprovar l’increment de les retribucions addicionals màximes establert
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 6 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 2.- Joan Senmartí Escarrà (TCAT) (Alcalde), 30/07/2024 21:15 
 
@@ -230,7 +225,6 @@ _1. La present Ordenança general, dictada a l’empara del que preveuen l’art
 
 <!-- pàgina 7 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 7 de 66 
 
@@ -275,7 +269,6 @@ _3. Les actuacions de l’administració i dels obligats tributaris en els proce
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 8 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 2.- Joan Senmartí Escarrà (TCAT) (Alcalde), 30/07/2024 21:15 
 
@@ -321,7 +314,6 @@ _3. Al registre de l’Ajuntament es pot accedir a través de la seu electrònic
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 9 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 
 
@@ -370,7 +362,6 @@ _1. En la tramitació dels procediments administratius competència de l’Ajunt
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 10 de 66 
 
@@ -418,7 +409,6 @@ _3. Quan les necessitats del servei ho permetin, es complimentarà la petició d
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 11 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 2.- Joan Senmartí Escarrà (TCAT) (Alcalde), 30/07/2024 21:15 
 
@@ -465,7 +455,6 @@ _1. En la gestió dels impostos sobre béns immobles, sobre activitats econòmiq
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 12 de 66 
 
@@ -513,7 +502,6 @@ _4. Es podrà sol·licitar la divisió de la quota tributària, sent indispensab
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 13 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 
 
@@ -556,7 +544,6 @@ _2. Les variacions dels deutes i altres elements tributaris originades per l’a
 
 <!-- pàgina 14 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 14 de 66 
 
@@ -610,7 +597,6 @@ _4. Quan la notificació es practiqui en el domicili de la persona interessada, 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 15 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 2.- Joan Senmartí Escarrà (TCAT) (Alcalde), 30/07/2024 21:15 
 
@@ -651,7 +637,6 @@ _CAPÍTOL V.- PROCEDIMENTS DE REVISIÓ_
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 16 de 66 
 
@@ -707,7 +692,6 @@ _La revocació serà possible mentre no hagi transcorregut el termini de prescri
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 17 de 66 
 
@@ -750,7 +734,6 @@ _7. Quan l’Ajuntament tingui coneixement de la desestimació d’un recurs con
 
 <!-- pàgina 18 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 18 de 66 
 
@@ -784,7 +767,6 @@ _2. Les garanties necessàries per tal d’obtenir la suspensió automàtica, se
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 19 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 2.- Joan Senmartí Escarrà (TCAT) (Alcalde), 30/07/2024 21:15 
 
@@ -817,7 +799,6 @@ _2. Les dades necessàries que haurà de facilitar el contribuent perquè puguin
 
 <!-- pàgina 20 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 20 de 66 
 
@@ -883,7 +864,6 @@ _S’exceptuen de responsabilitat:_
 
 <!-- pàgina 21 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 21 de 66 
 
@@ -930,7 +910,6 @@ _3. Les obligacions tributàries pendents de les societats mercantils i entitats
 
 <!-- pàgina 22 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 22 de 66 
 
@@ -984,7 +963,6 @@ _2. Quan la compensació afecti deutes en període voluntari, serà necessari qu
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 23 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 
 
@@ -1031,7 +1009,6 @@ _a) Deutes de quantia igual o inferior a 300euros:_
 
 <!-- pàgina 24 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 24 de 66 
 
@@ -1081,7 +1058,6 @@ _2.  En l’exercici d’aquestes funcions administratives, li correspon realitz
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 25 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 
 
@@ -1130,7 +1106,6 @@ _1.  Les actuacions inspectores podran ser:_
 
 ÒRGAN SECRETARIA INTERVENCIO SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 2.- Joan Senmartí Escarrà (TCAT) (Alcalde), 30/07/2024 21:15 
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 26 de 66 
 
@@ -1178,7 +1153,6 @@ _4.  Els obligats tributaris amb capacitat d’obrar podran actuar per mitjà de
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 27 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 
 
@@ -1213,7 +1187,6 @@ _6.  L’autorització per a subscriure una acta amb acord s’ha d’atorgar am
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 28 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 2.- Joan Senmartí Escarrà (TCAT) (Alcalde), 30/07/2024 21:15 
 
@@ -1251,7 +1224,6 @@ _4.  Llevat que la LGT estableixi una sanció pecuniària fixa o assenyali un pe
 
 <!-- pàgina 29 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 29 de 66 
 
@@ -1296,7 +1268,6 @@ _7.  Les sancions establertes al paràgraf 4t anterior es reduiran en un 30% del
 
 <!-- pàgina 30 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 30 de 66 
 
@@ -1332,7 +1303,6 @@ _5.  La infracció serà greu quan la base de la sanció sigui superior a 3.000 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 31 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN SECRETARIA INTERVENCIO SIGNATURES 
 
@@ -1379,7 +1349,6 @@ _2.  La infracció tributària prevista en aquest article serà greu, la base de
 
 <!-- pàgina 32 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 32 de 66 
 
@@ -1425,7 +1394,6 @@ _Entre d’altres, constitueixen resistència, obstrucció, excusa o negativa a 
 
 <!-- pàgina 33 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 33 de 66 
 
@@ -1440,7 +1408,6 @@ _1.  També es consideraran infraccions tributàries: a) Determinar o acreditar 
 
 <!-- pàgina 34 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 34 de 66 
 
@@ -1484,7 +1451,6 @@ _a) En el cas d’actes amb acord, els interessos de demora es calcularan fins e
 
 <!-- pàgina 35 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 35 de 66 
 
@@ -1527,7 +1493,6 @@ _Article 1.- Fet imposable_
 
 <!-- pàgina 36 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 36 de 66 
 
@@ -1573,7 +1538,6 @@ _Per als béns immobles de característiques especials, quan el propietari tingu
 
 <!-- pàgina 37 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 37 de 66 
 
@@ -1608,7 +1572,6 @@ _L’Ajuntament facilitarà la consulta informàtica dels deutes pendents als se
 
 <!-- pàgina 38 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 38 de 66 
 
@@ -1658,7 +1621,6 @@ _l) Els béns que constitueixin el patrimoni de les Universitats afectes al comp
 
 <!-- pàgina 39 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 39 de 66 
 
@@ -1705,7 +1667,6 @@ _Aquesta bonificació, que tindrà caràcter pregat, s'haurà de sol·licitar pe
 
 <!-- pàgina 40 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 40 de 66 
 
@@ -1745,7 +1706,6 @@ _a) Per a aquells immobles en els quals, havent-se produït alteracions suscepti
 
 <!-- pàgina 41 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 41 de 66 
 
@@ -1786,7 +1746,6 @@ _3. El tipus de gravamen aplicable als béns immobles de característiques espec
 
 <!-- pàgina 42 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 42 de 66 
 
@@ -1838,7 +1797,6 @@ _Referent a instal·lacions solars tèrmiques:_
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 43 de 66 
 
@@ -1891,7 +1849,6 @@ _1. Els subjectes passius que siguin titulars dels drets constitutius del fet im
 
 <!-- pàgina 44 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 44 de 66 
 
@@ -1939,7 +1896,6 @@ _Tampoc serà necessària la notificació individual de les liquidacions tribut�
 
 <!-- pàgina 45 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 45 de 66 
 
@@ -1980,7 +1936,6 @@ _6. Contra la denegació del recurs de reposició pot interposar-se recurs conte
 
 <!-- pàgina 46 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 46 de 66 
 
@@ -2030,7 +1985,6 @@ _2. Es considera vehicle apte per a la circulació el que hagi estat matriculat 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 47 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 2.- Joan Senmartí Escarrà (TCAT) (Alcalde), 30/07/2024 21:15 
 
@@ -2077,7 +2031,6 @@ _Per poder gaudir de l’exempció a què es refereix l’apartat anterior, els 
 
 <!-- pàgina 48 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 48 de 66 
 
@@ -2129,7 +2082,6 @@ _1. Les quotes del quadre de tarifes fixat en l’article 95.1 del text refós d
 
 ÒRGAN SECRETARIA INTERVENCIO 
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 49 de 66 
 
@@ -2190,7 +2142,6 @@ _No obstant això, a efectes d'aplicació del prorrateig de la quota en els sup�
 
 <!-- pàgina 50 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 50 de 66 
 
@@ -2232,7 +2183,6 @@ _3. L’ORGT comprovarà que les dades declarades siguin correctes i, en particu
 
 <!-- pàgina 51 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 51 de 66 
 
@@ -2275,7 +2225,6 @@ _Disposició addicional primera.- Beneficis fiscals concedits a l’empara de la
 
 <!-- pàgina 52 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 52 de 66 
 
@@ -2319,7 +2268,6 @@ _3. Les transmissions de béns immobles a títol lucratiu en benefici dels fills
 
 <!-- pàgina 53 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 53 de 66 
 
@@ -2352,7 +2300,6 @@ _15. Les transmissions de terrenys de naturalesa urbana que es realitzin com a c
 
 <!-- pàgina 54 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 54 de 66 
 
@@ -2394,7 +2341,6 @@ _Article 4t.- Successors i responsables_
 
 <!-- pàgina 55 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 55 de 66 
 
@@ -2421,7 +2367,6 @@ _3. També estan exempts d’aquest impost els corresponents increments de valor
 
 <!-- pàgina 56 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 56 de 66 
 
@@ -2465,7 +2410,6 @@ _Quan el terreny, encara que sigui de naturalesa urbana en el moment dela merita
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 57 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 
 
@@ -2506,7 +2450,6 @@ _9. Per a determinar la base imposable es multiplicarà el valor del terreny en 
 
 <!-- pàgina 58 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 58 de 66 
 
@@ -2563,7 +2506,6 @@ _Article 10è.- Nul·litat de la transmissió_
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 59 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 
 
@@ -2600,7 +2542,6 @@ _6. Independentment del que es disposa en l'apartat primer d'aquest article, tam
 
 <!-- pàgina 60 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 60 de 66 
 
@@ -2640,7 +2581,6 @@ _4. Totes  les actuacions de gestió i recaptació que dugui a terme l'Organisme
 
 <!-- pàgina 61 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 61 de 66 
 
@@ -2677,7 +2617,6 @@ _El fet imposable de la taxa el constitueix l'activitat municipal, tècnica i ad
 
 <!-- pàgina 62 -->
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 62 de 66 
 
@@ -2715,7 +2654,6 @@ _d) La superfície dels cartells i tanques de propaganda col·locats de manera v
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 
 
-EXPEDIENT 1032-000004-2024 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 63 de 66 
 
@@ -2762,7 +2700,6 @@ _3. Quan les obres s'hagin iniciat o executat sense haver sol·licitat la llicè
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 64 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 2.- Joan Senmartí Escarrà (TCAT) (Alcalde), 30/07/2024 21:15 
 
@@ -2794,7 +2731,6 @@ _Pel que respecta a les infraccions i sancions tributàries que, en relació a l
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 65 de 66 
 
-EXPEDIENT 1032-000004-2024 
 
 ÒRGAN EXPEDIENT SECRETARIA INTERVENCIO 1032-000004-2024 SIGNATURES 1.- Jean-Pierre Baurier Casanovas (AUT) (Secretari accidental), 30/07/2024 20:50 2.- Joan Senmartí Escarrà (TCAT) (Alcalde), 30/07/2024 21:15 
 
@@ -2825,7 +2761,6 @@ Número Decret Data Contingut 2024DECR000036 09/04/2024 CONVOCATORIA PLE ORDINAR
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT 1032-000004-2024 
 
 Codi Segur de Verificació: 5841e9e9-5fea-4bd4-95e2-a7d3f462a2e0 Origen: Administració Identificador document original: ES_L01081000_2024_21186138 Data d'impressió: 31/07/2024 10:31:52 Pàgina 66 de 66 
 

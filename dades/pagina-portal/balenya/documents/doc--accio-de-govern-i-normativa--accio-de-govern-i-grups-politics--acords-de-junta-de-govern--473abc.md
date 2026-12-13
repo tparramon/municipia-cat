@@ -60,7 +60,6 @@ Una vegada comprovada per la secretària l’existència del “quòrum” que c
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000020-2025 
 
 Codi Segur de Verificació: dfc3493e-9c13-4dad-b674-bd0ca6280b55 Origen: Administració Identificador documento: ES_L01081000_2025_25741020 Data d'impressió: 22/12/2025 11:02:07 Pàgina 2 de 7 
 
@@ -105,7 +104,6 @@ Vist que la Mesa de contractació tal i com preveu la Llei de contractes fa la c
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: dfc3493e-9c13-4dad-b674-bd0ca6280b55 Origen: Administració Identificador documento: ES_L01081000_2025_25741020 Data d'impressió: 22/12/2025 11:02:07 Pàgina 3 de 7 
 
-EXPEDIENT 1046-000020-2025 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -118,7 +116,6 @@ SIGNATURES Cap signatura aplicada
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000020-2025 
 
 Codi Segur de Verificació: dfc3493e-9c13-4dad-b674-bd0ca6280b55 Origen: Administració Identificador documento: ES_L01081000_2025_25741020 Data d'impressió: 22/12/2025 11:02:07 Pàgina 4 de 7 
 
@@ -161,7 +158,6 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000020-2025 
 
 Codi Segur de Verificació: dfc3493e-9c13-4dad-b674-bd0ca6280b55 Origen: Administració Identificador documento: ES_L01081000_2025_25741020 Data d'impressió: 22/12/2025 11:02:07 Pàgina 5 de 7 
 
@@ -190,7 +186,6 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000020-2025 
 
 Codi Segur de Verificació: dfc3493e-9c13-4dad-b674-bd0ca6280b55 Origen: Administració Identificador documento: ES_L01081000_2025_25741020 Data d'impressió: 22/12/2025 11:02:07 Pàgina 6 de 7 
 
@@ -261,7 +256,6 @@ Codi Segur de Verificació: dfc3493e-9c13-4dad-b674-bd0ca6280b55 Origen: Adminis
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: dfc3493e-9c13-4dad-b674-bd0ca6280b55 Origen: Administració Identificador documento: ES_L01081000_2025_25741020 Data d'impressió: 22/12/2025 11:02:07 Pàgina 7 de 7 
 
-EXPEDIENT 1046-000020-2025 
 
 
 <!-- Start of picture text -->

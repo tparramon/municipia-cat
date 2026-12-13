@@ -106,7 +106,6 @@ JOAN CARLES RODRIGUEZ Il CASADEVALL (10/10/2022 13:33)
 <!-- pàgina 2 -->
 
 Consell Comarcal d'Osona Ajuntament
-de Tavèrnoles
 
 Sisè. Ambdues parts, el Consell Comarcal d'Osona i l'Ajuntament, tenen interès a
 instrumentar el marc jurídic adequat que reguli les actuacions necessàries de cadascuna, pel
@@ -166,7 +165,6 @@ lliurament la forma de prestació del servei d'entre les diverses possibilitats 
 Ajuntament
 
 Consell Comarcal d'Osona I
-de Tavèrnoles
 
 Segona. Condicions particulars de la prestació del servei
 
@@ -223,7 +221,6 @@ tramitació de la devolució del ingressos derivats d'aquest conveni.
 Ajuntament
 
 Consell Comarcal d'Osona I
-de Tavèrnoles
 
 El Consell Comarcal retornarà a l'Ajuntament el 9690 dels retorns d'Ecovidrio i es quedarà el
 490 restant en concepte de supervisió i gestió administrativa del servei.
@@ -280,7 +277,6 @@ a) El mutu acord entre les parts
 <!-- pàgina 5 -->
 
 Consell Comarcal d'Osona Ajuntament
-de Tavèrnoles
 
 b) L'incompliment de les obligacions i compromisos assumits per part d'una de les parts
 signatàries.
@@ -341,7 +337,6 @@ el capítol 1 del Títol 7 del Decret 179/1995, de 13 de juny, del reglament d'o
 <!-- pàgina 6 -->
 
 Consell Comarcal d'Osona Ajuntament
-de Tavèrnoles
 
 serveis dels ens locals, els articles 47 a 53 i 140 de la Llei 40/2015, d'1 d'octubre, de Règim
 Jurídic del Sector Públic, així com els articles 108 al 112, de la Llei 26/2010, del 3 d'agost, de

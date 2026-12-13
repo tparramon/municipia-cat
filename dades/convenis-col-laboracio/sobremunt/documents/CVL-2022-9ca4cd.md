@@ -111,7 +111,6 @@ JOAN CARLES RODRÍGUEZ Il CASADEVALL (06/04/2022 09:41)
 
 <!-- pàgina 2 -->
 
-Consell Comarcal GD d'Osona
 
 Decret Legislatiu 4/2003, de 4 de novembre, pel qual s'aprova Text refós de la Llei de l'Organització
 comarcal de Catalunya i la Llei 26/2010, de 83 d'agost, de règim jurídic i de procediment de les
@@ -177,17 +176,13 @@ d'acord amb el catàleg de mitjans i recursos comarcal.
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informa(iccosona.cat
 
 vnnr.ccosona. cat
 
 <!-- pàgina 3 -->
 
-Consell Comarcal GD d'Osona
 
 mu. — Participar en el finançament de les despeses d'un/a tècnic/a de protecció civil comarcal, d'acord
 amb el que s'estableix a l'apartat quart d'aquest conveni.
@@ -248,15 +243,10 @@ Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
 
-08500 Vic
 
-Tel. 93 883 22 12
-informa(iccosona.cat
-vnnr.ccosona. cat
 
 <!-- pàgina 4 -->
 
-Consell Comarcal GD d'Osona
 
 Per tal que la pròrroga no tingui efecte, s'haurà de comunicar la voluntat de no continuar la relació
 convinguda amb una anticipació de tres mesos a la data de finalització de vigència, ja sigui del termini
@@ -316,17 +306,12 @@ principals es publicaran al Portal de la Transparència.
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informa(iccosona.cat
 
-vnnr.ccosona. cat
 
 <!-- pàgina 5 -->
 
-Consell Comarcal GD d'Osona
 
 DOTZÈ.- Protecció de dades
 
@@ -347,10 +332,6 @@ certificat electrònic.
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informa(iccosona.cat
 
-vnnr.ccosona. cat

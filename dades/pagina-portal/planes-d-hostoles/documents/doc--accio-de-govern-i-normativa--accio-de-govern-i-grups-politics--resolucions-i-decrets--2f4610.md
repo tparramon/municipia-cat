@@ -80,7 +80,6 @@ A aquest efecte, remetre finalitzada la instrucció, l'actuat a aquesta Alcaldia
 per dictar Resolució. 
 
 
-Pàg. 2 de 4
 
 <!-- pàgina 3 -->
 
@@ -103,7 +102,6 @@ L'efectivitat de les citades reduccions estarà condicionada al desistiment o re
 > **_1_** _Se'ls reconeix la possibilitat de resoldre anticipadament el procediment sancionador en el supòsit de reconèixer la seva responsabilitat en la comissió de la infracció, conforme a l'article 85.1 de la Llei 39/2015, d'1 d'octubre. D'igual manera, advertir de què, el pagament voluntari de la sanció, efectuat conforme als termes assenyalats en l'article 85.2 de la Llei 39/2015, d'1 d'octubre, implicarà la terminació del procediment, excepte en el relatiu a la reposició de la situació alterada o a la determinació de la indemnització pels danys i perjudicis causats per la comissió de la infracció._ 
 
 
-Pàg. 3 de 4
 
 <!-- pàgina 4 -->
 
@@ -116,5 +114,4 @@ Pàg. 3 de 4
 ## **Alcalde** 
 
 
-Pàg. 4 de 4
 

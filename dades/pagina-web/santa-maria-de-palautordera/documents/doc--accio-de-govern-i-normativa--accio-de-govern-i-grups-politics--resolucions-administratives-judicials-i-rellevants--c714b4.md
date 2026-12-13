@@ -78,9 +78,7 @@ Para fundamentar su recurso la actora alega, en síntesis, que se dan todos los 
 El artículo 32 y siguientes de la Ley 40/2015, del Régimen Jurídico de las Administraciones públicas (LRJAP), como antes hacía el artículo 139 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo común (LRJPAC), regula el instituto de la responsabilidad patrimonial de la Administración. De la redacción de dicho precepto y de su interpretación por la Jurisprudencia se deduce que para que proceda dicha responsabilidad patrimonial deben darse, cumulativamente, los 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 2 de 6
 
 <!-- pàgina 3 -->
 
@@ -101,9 +99,7 @@ Pues bien, ninguna prueba se propuso entontes –ni tampoco en esta instanciade 
 Atendidas las circunstancias descritas, debe desestimarse la demanda presentada. 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 3 de 6
 
 <!-- pàgina 4 -->
 
@@ -130,9 +126,7 @@ La Magistrada Juez
 Puede consultar el estado de su expediente en el área privada de seujudicial.gencat.cat 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 4 de 6
 
 <!-- pàgina 5 -->
 
@@ -149,9 +143,7 @@ En relación con el tratamiento de datos con fines jurisdiccionales, los derecho
 Todo ello conforme a lo previsto en el Reglamento EU 2016/679 del Parlamento Europeo y del Consejo, en la Ley Orgánica 3/2018, de 6 de diciembre, de protección de datos personales y garantía de los derechos digitales y en el Capítulo I Bis, del Título III del Libro III de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial. 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 5 de 6
 
 <!-- pàgina 6 -->
 
@@ -166,7 +158,5 @@ _En aplicación de la Orden JUS/394/2020, dictada con motivo de la situación so
 - _Los usuarios que accedan al edificio judicial con cita previa, deberán disponer y usar mascarillas propias y utilizar el gel desinfectante en las manos._ 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 6 de 6
 

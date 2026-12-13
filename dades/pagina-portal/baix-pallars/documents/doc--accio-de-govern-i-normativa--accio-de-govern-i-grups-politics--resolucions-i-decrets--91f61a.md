@@ -82,7 +82,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 L'article 197 del Decret Legislatiu 1/2010, de 3 d'agost, pel qual s'aprova el Text refós
 de la Llei d'urbanisme, estableix:
@@ -158,7 +157,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 85.2 Quan no s'hagin practicat actuacions prèvies, les inspeccions i els informes a què fa
 referència l'apartat 1 s'han d'efectuar i emetre després que s'hagi iniciat el procediment, d'ofici
@@ -234,7 +232,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Segons l'article 77,2 del RPLU són òrgans competents per incoar i resoldre el
 procediment corresponent a les ordres d'execució els que es determinin de

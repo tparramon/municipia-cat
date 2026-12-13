@@ -100,7 +100,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts socials”, una despesa de 94,77 euros al Sr. A. B. amb NIE XXX8829XX en concepte de deute extraescolars fills menors (AD 2026-4118). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 351/2024. FINALITZACIÓ SERVEI D’ATENCIÓ DOMICILIÀRIA (SAD)** 
 
@@ -146,7 +145,6 @@ Quart. Informar que aquesta finalització no impedeix que, en cas de canvi de si
 
 <!-- pàgina 5 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 2174/2026. CONTRACTE DE LLOGUER DE L’HABITATGE 5È PORTA 7 DEL CARRER DE CAN GAIETÀ 38-40** 
 
@@ -156,7 +154,6 @@ Segon. Notificar a la mercantil Visoren Renta SA, empresa concessionària de la 
 
 Tercer. Notificar la present resolució a l’interessat. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 4580/2025. APROVACIÓ APLICACIÓ INFORMÀTICA «AMB APARCAMENT RESIDENTS** 
 
@@ -188,7 +185,6 @@ Tercer. Designar Núria Darbra, arquitecta tècnica municipal, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-3905. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **8.- EXPEDIENT 1499/2026. DESPESA. OBRES PER A L’ADEQUACIÓ DE L’ESCOMESA ELÈCTRICA DE BAIXA TENSIÓ DEL PAVELLÓ POLIESPORTIU MUNICIPAL** 
 
@@ -204,7 +200,6 @@ Tercer. Designar Jordi Marsol Llorens, enginyer municipal, responsable del contr
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-3907. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 1474/2026. DESPESA. SUBMINISTRAMENT DE CADIRES PER A LA SALA CAN RIERA** 
 
@@ -216,7 +211,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-3908. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.EXPEDIENT 1589/2026. DESPESA. OBRES DE CONSERVACIÓ I MANTENIMENT PER A LA COL·LOCACIÓ DE NOVA COBERTA TIPUS SANDWICH A LA SALA ALBÉNIZ** 
 
@@ -232,7 +226,6 @@ Tercer. Designar Núria Darbra, Arquitecta Tècnica Municipal, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-3904. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **11.- EXPEDIENT 1971/2026. DESPESA. ACTUACIÓ MUSICAL CARLA COLLADO & MAIO PEL 28J** 
 
@@ -244,7 +237,6 @@ Tercer. Designar Sara Torruella Martínez, dinamitzadora de joventut i lleure, r
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-3710. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 2130/2026. DESPESA. OBRES EXTRACCIÓ AMIANT SALA ALBÉNIZ** 
 
@@ -260,7 +252,6 @@ Tercer. Designar Núria Darbra, Arquitecta Tècnica Municipal, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-4121. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.EXPEDIENT 2244/2026. DESPESA. CONTRACTACIÓ ESPECTACLE INIFINITA INTOLERÀNCIA** 
 
@@ -272,7 +263,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260004119. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 1107/2026. DESPESA. RENOVACIÓ DE L'ARMER DE POLICIA LOCAL I INSTAL·LACIÓ DE ZONA FREDA** 
 
@@ -288,7 +278,6 @@ Tercer. Designar Jose Carlos Pesquera Marín, Cap de la Policia Local, responsab
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-4058. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **15.- EXPEDIENT 2131/2026. DESPESA. RELACIÓ DE FACTURES** 
 
@@ -298,7 +287,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2026-43 comprensiva de 5 fulls per un import de 2.933,03 euros, que correspon a factures de IBERDROLA CLIENTES SAU, en els termes que consten a l’informe d’intervenció. (Exp. 2131/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 419/2026. LLICÈNCIA URBANÍSTICA A L'AV. JOAN GARÍ, XX** 
 
@@ -334,7 +322,6 @@ Ordenança Fiscal 23 Taxa de llicència urbanística: 108,30€.
 
 Fiances art.16 OME Aval elements urbanístics públics malmesos: 162,45€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **17.- EXPEDIENT 970/2026. LLICÈNCIA URBANÍSTICA A L'EDIFICI DEL PARC SERRALADA DE MARINA (LA CONRERIA)** 
 
@@ -366,7 +353,6 @@ Ordenança Fiscal 5 ICIO: 2.026,95€.
 
 Ordenança Fiscal 23 Taxa de llicència urbanística: 506,74€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **18.- EXPEDIENT 450/2026. LLICÈNCIA URBANÍSTICA RONDA ERNEST LLUCH, XX** 
 
@@ -402,7 +388,6 @@ Ordenança Fiscal 23 Taxa de llicència urbanística: 899,43€.
 
 Fiances art.16 OME Aval elements urbanístics públics malmesos: 1.349,15€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **19.- EXPEDIENT 1574/2026. LLICÈNCIA URBANÍSTICA AL CARRER MARE DE DÉU DE LA MERCÈ, XX** 
 
@@ -424,7 +409,6 @@ la Mercè, XX amb les següents condicions tècniques particulars:
 
 8. Aval per a garantir la reposició del domini públic afectat: 600€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **20.- EXPEDIENT 977/2026. LLICÈNCIA DE PRIMERA OCUPACIÓ A L'AV. CREU DE TERME, XX** 
 
@@ -452,7 +436,6 @@ Segon.- La llicència resta condicionada al compliment dels següents requisits:
 
 Tercer.- Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **21.- EXPEDIENT 1128/2026. LLICÈNCIA URBANÍSTICA A CAN MAYBÉ** 
 
@@ -468,7 +451,6 @@ Aprovar, de conformitat amb els informes favorables emesos per l'enginyer de For
 
 en el seu dia en concepte de garantia de reposició d'arbrat a la finca situada a la B- 500 km XX, per un import de 194,76€, (Exp. 4543/2025). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **23.- EXPEDIENT 2273/2026. LLICÈNCIA D'OCUPACIÓ PER POSAR UNA PARADA DE JUNTS PER CATALUNYA A LA PLAÇA SALVADOR ESPRIU** 
 
@@ -476,7 +458,6 @@ Primer. Estimar la sol·licitud de data 14 de maig de 2026 presentada per partit
 
 Segon. L’activitat autoritzada quedarà condicionada al compliment de la normativa municipal vigent en matèria d’ocupació de l’espai públic, convivència ciutadana, seguretat i neteja, i sense que es produeixin molèsties a tercers ni danys a l’espai públic. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **24.EXPEDIENT 2185/2026. CONTRACTACIONS. SERVEIS DE COL·LABORACIÓ EN LES TASQUES D’ENGINYER MUNICIPAL** 
 
@@ -492,7 +473,6 @@ Quart. Procedir al tràmit de publicació de la licitació al Perfil del contrac
 
 <!-- pàgina 17 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **TEMES SOBREVINGUTS** 
 
@@ -516,7 +496,6 @@ Sisè. Publicar aquesta resolució al tauler d’edictes electrònic de l’Ajun
 
 <!-- pàgina 18 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 I no havent més assumptes a tractar, s’aixeca la sessió a les nou-i-trenta minuts, i s’estén la present acta que jo, el secretari, certifico. 
 

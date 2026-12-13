@@ -71,7 +71,6 @@ Atès que el projecte esmentat descriu l’obra a portar a terme en un edifici e
 
 * _Degut a l’esmentat en l’apartat anterior la volumetria resultant proposada incompleix la normativa vigent (POUM art. 108, punt 3. Condicions de l’edificació)._ 
 
-445163  A
 
 <!-- pàgina 3 -->
 
@@ -105,7 +104,6 @@ Quart.- Autoritzar al Sr Alcalde pel desenvolupament del present acord.
 
 # **4.-** **<u>PROPOSTA CELEBRACIÓ ACTE COMMEMORATIU DE 10 ANYS DE VISITES GUIADES A LA CENTRAL HIDROELÈCTRICA DE TAVASCAN I CREACIÓ DEL PARC NATURAL DE L’ALT PIRINEU</u>** <u>.</u> 
 
-445164  A
 
 <!-- pàgina 4 -->
 
@@ -123,4 +121,3 @@ El Sr Alcalde dona coneixement als Srs Regidors del contingut correspondència r
 
 No havent cap altre assumpte a tractar, el Sr Alcalde  dona per conclòs el Ple de la Corporació, essent les 14:10 hores a Lladorre, 5 d’abril de 2013, de la qual jo com a Secretària en dono fe. 
 
-445165  A

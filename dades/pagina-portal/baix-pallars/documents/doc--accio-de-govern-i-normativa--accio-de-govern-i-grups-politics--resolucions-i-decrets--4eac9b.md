@@ -243,9 +243,7 @@ Uri de validació
 
 https.//simplifica diputaciolleida. es/validador/verificadorfirma asp2NodeAbsisinic186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 4 -->
 
@@ -315,13 +313,10 @@ Codi Segur de Validació
 
 133357183C2C460885440320C979688Í001
 
-Uri de validació
 
 https://simplifica diputaciolleida es/validador/verificadorfirma asp2NodeAbsisini- 186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 5 -->
 
@@ -396,11 +391,8 @@ Codi Segur de Validació
 
 133357183C2C460885440320C978688Í001
 
-Uri de validació
 
 https://simplifica.diputaciolleida es/validador/verificadorfirma asp 2NodeAbsisini- 186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 

@@ -97,10 +97,7 @@ Valls Arnó (20/01/2022 12:46), JOAN CARLES RODRIGUEZ l CASADEVALL (20/01/2022 1
 
 <!-- pàgina 2 -->
 
-DOCUMENT
 
-Òrgan REFERÈNCIA
-MEDI AMBIENT 2534-000028-2021
 
 Codi Segur de Verificaci
 
@@ -184,10 +181,7 @@ vnnr.ccosona. cat
 
 <!-- pàgina 3 -->
 
-DOCUMENT
 
-Òrgan REFERÈNCIA
-MEDI AMBIENT 2534-000028-2021
 
 Codi Segur de Verificació
 
@@ -265,18 +259,11 @@ Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
 
-08500 Vic
 
-Tel. 93 883 22 12
-informa(iccosona.cat
-vnnr.ccosona. cat
 
 <!-- pàgina 4 -->
 
-DOCUMENT
 
-Òrgan REFERÈNCIA
-MEDI AMBIENT 2534-000028-2021
 
 Codi Segur de Verificació
 
@@ -353,18 +340,11 @@ Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
 
-08500 Vic
 
-Tel. 93 883 22 12
-informa(iccosona.cat
-vnnr.ccosona. cat
 
 <!-- pàgina 5 -->
 
-DOCUMENT
 
-Òrgan REFERÈNCIA
-MEDI AMBIENT 2534-000028-2021
 
 Codi Segur de Verificació
 
@@ -442,18 +422,11 @@ Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
 
-08500 Vic
 
-Tel. 93 883 22 12
-informa(iccosona.cat
-vnnr.ccosona. cat
 
 <!-- pàgina 6 -->
 
-DOCUMENT
 
-Òrgan REFERÈNCIA
-MEDI AMBIENT 2534-000028-2021
 
 Codi Segur de Verificació
 
@@ -483,10 +456,6 @@ subscriuen mitjançant la signatura electrònica dels representants.
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informa(iccosona.cat
 
-vnnr.ccosona. cat

@@ -79,7 +79,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 El projecte s'ha d'ajustar a la normativa vigent i l'execució de les obres curosa amb
 l'entorn on es situen les obres, evitant l'acopi exagerat de material dispers per la finca i
@@ -135,7 +134,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 Així mateix s'ha d'advertir les mesures de protecció de la realitat física alterada que es
 podrien adoptar en cas de no legalitzar de conformitat amb el requeriment efectuat.
@@ -180,7 +178,6 @@ vulneració de la legalitat urbanística o, si s'escau, del finiment de les actu
 o el cessament de l'activitat il-lícita. Si aquestes actuacions tenen l'empara d'un títol
 administratiu il-lícit, l'acció de restauració prescriu al cap de sis anys d'haver-se produit
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -188,7 +185,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 la declaració de nul-litat o anul-labilitat pertinent, sia en via administrativa o sia per
 sentència judicial ferma.
@@ -251,7 +247,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 Sisè.- Ordenar l'enderrocament de les obres realitzades per part del Sr. Letra: aasianmenta mei)
 Ga) Qi, situada al polígon B, parcel-la SBP, del nucli de Gerri de la Sal,
@@ -300,7 +295,6 @@ Josep M. Semino i Laguia
 
 Document signat electrònicament
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentGibaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -308,9 +302,7 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.

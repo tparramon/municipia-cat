@@ -30,7 +30,6 @@ motor: "3"
 
 <!-- pàgina 3 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 # **ÀMBIT DE TREBALL I OBJECTIUS** 
 
@@ -52,7 +51,6 @@ motor: "3"
 
 <!-- pàgina 4 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Llegenda 
 
@@ -62,7 +60,6 @@ ESQUEMA DE LA XARXA<br><!-- End of picture text -->
 
 <!-- pàgina 5 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 # **INVENTARI DE LA XARXA INFRAESTRUCTURAL** 
 
@@ -72,7 +69,6 @@ ESQUEMA DE LA XARXA<br><!-- End of picture text -->
 
 <!-- pàgina 6 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 <!-- Start of picture text -->
@@ -84,7 +80,6 @@ Llegenda<br><!-- End of picture text -->
 
 <!-- pàgina 7 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 # **DIAGNOSI DE FUNCIONAMENT – DISFUNCIONS DE LA XARXA** 
 
@@ -96,7 +91,6 @@ Llegenda<br><!-- End of picture text -->
 
 <!-- pàgina 8 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **DIAGNOSI PER PLUJA T2** 
 
@@ -106,7 +100,6 @@ DIAGNOSI PER PLUJA T2<br>Llegenda<br><!-- End of picture text -->
 
 <!-- pàgina 9 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 # **CRITERIS GENERALS** 
 
@@ -126,7 +119,6 @@ vii. Redactar una <u>ordenança que reguli la utilització de la xarxa municipal
 
 <!-- pàgina 10 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 <!-- Start of picture text -->
@@ -134,7 +126,6 @@ PLÀNOL DE CONQUES<br>Llegenda<br><!-- End of picture text -->
 
 <!-- pàgina 11 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 # **PROPOSTES D’ACTUACIÓ** 
 
@@ -162,11 +153,9 @@ PLÀNOL DE CONQUES<br>Llegenda<br><!-- End of picture text -->
 
 <!-- pàgina 12 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic**
 
 <!-- pàgina 13 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 # **VALORACIÓ ECONÒMICA** 
 
@@ -197,7 +186,6 @@ PLÀNOL DE CONQUES<br>Llegenda<br><!-- End of picture text -->
 
 <!-- pàgina 14 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **PLÀNOLD’ACTUACIONS** 
 

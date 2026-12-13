@@ -77,7 +77,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 6 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||4.1.3.|Diputacions ........................................................................................... 80|
 |---|---|---|
@@ -109,7 +108,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 7 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ### **ABREVIACIONS** 
 
@@ -135,7 +133,6 @@ Els imports que es presenten en els quadres d’aquest informe s’han arrodonit
 
 <!-- pàgina 9 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ### **1. INTRODUCCIÓ** 
 
@@ -167,7 +164,6 @@ L’àmbit objectiu de l’informe se circumscriu als comptes generals de les co
 
 <!-- pàgina 10 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 - Comptes anuals dels organismes autònoms 
 
@@ -205,7 +201,6 @@ La Sindicatura considera retut el Compte general de la corporació local quan re
 
 <!-- pàgina 11 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 Per altra banda, es consideren comptes lliurats aquells comptes generals en què manca la informació d’algun ens dependent integrant de la corporació o algun compte o estat considerat bàsic per la Sindicatura en l’Acord regulador, o bé que tot i haver-se enviat presenti alguna deficiència greu. Quan falta la documentació relativa a tot l’expedient d’aprovació o la tramesa s’ha enviat amb una signatura electrònica diferent de la del comptedonant el Compte general no es pot considerar enviat. 
 
@@ -240,7 +235,6 @@ En el moment d’efectuar la tramesa telemàtica del Compte general a la Sindica
 
 <!-- pàgina 12 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 general vagi acompanyat dels estats integrats i consolidats. En cas que sigui així, en els models normal i simplificat han d’enviar-los obligatòriament. 
 
@@ -274,7 +268,6 @@ En aquest apartat de l’informe s’inclouen aquelles observacions i recomanaci
 
 <!-- pàgina 13 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ### **2.1. OBSERVACIONS** 
 
@@ -306,7 +299,6 @@ Pel que fa l’evolució respecte a l’any 2020, el percentatge de lliurament d
 
 <!-- pàgina 14 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 L’evolució en els darrers 5 anys de la tramesa del Compte general de tots els tipus d’ens a excepció de les diputacions ha estat positiva amb un lleuger increment (vegeu l’apartat 3.2.2). 
 
@@ -336,7 +328,6 @@ Pel que fa al model del Pla comptable en què es basen els comptes presentats, u
 
 <!-- pàgina 15 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 En relació amb la legislació mercantil corresponent, el model abreujat és el més aplicat en el cas de les entitats públiques empresarials, les empreses municipals i les entitats sense ànim de lucre dependents (vegeu l’apartat 3.3.2.1). 
 
@@ -364,7 +355,6 @@ Pel que fa a les memòries complementàries –la justificativa del cost i rendi
 
 <!-- pàgina 16 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 sells comarcals i el 9,52% dels municipis majors de 50.000 habitants, tot i estar obligats a lliurar-les. 
 
@@ -392,7 +382,6 @@ En el cas dels municipis, la despesa mitjana que van realitzar per habitant l’
 
 <!-- pàgina 17 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 que representen les subvencions rebudes en el conjunt dels ingressos és major en el municipis de menor població. 
 
@@ -420,7 +409,6 @@ Es recomana que l’acord del Ple d’aprovació del Compte general incorpori el
 
 <!-- pàgina 18 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 #### **3) Lliurament complet dels comptes** 
 
@@ -450,7 +438,6 @@ Es recomana incloure en el document acreditatiu de l’aprovació del Compte gen
 
 <!-- pàgina 19 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ens dependents que conformen l’àmbit subjectiu del Compte general que s’ha presentat al Ple. 
 
@@ -476,7 +463,6 @@ Es recomana que tots els processos que afectin la funció comptable s’integrin
 
 <!-- pàgina 20 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 #### **11) Supressió de mancomunitats, d’ens associatius i d’ens dependents dels ens locals** 
 
@@ -504,7 +490,6 @@ El Govern de la Generalitat de Catalunya, que té atribuïdes funcions d’assis
 
 <!-- pàgina 21 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 litat d’integrar aquestes funcions en un sistema global, per assolir una actuació conjunta efectiva i eliminar disfuncionalitats. 
 
@@ -532,7 +517,6 @@ S’insta els òrgans competents de les administracions central i autonòmica a 
 
 <!-- pàgina 22 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 litació de caràcter nacional, en especial dels relacionats amb l’exercici de les funcions del control intern i de la tresoreria. 
 
@@ -560,7 +544,6 @@ S’hi inclou també el treball efectuat per determinar el cens dels ens locals 
 
 <!-- pàgina 23 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 obligats a trametre comptes a la Sindicatura. Així mateix s’hi inclou el treball efectuat en relació amb l’anàlisi dels comptes i estats i l’agregació dels principals estats dels ens locals. 
 
@@ -598,7 +581,6 @@ El 31 de desembre del 2022, data de referència per determinar el cens dels ens 
 
 <!-- pàgina 24 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ##### **Diagrama 1. Sector públic local català. Exercici 2021** 
 
@@ -614,7 +596,6 @@ En els apartats següents es detalla quina ha estat la variació del cens en rel
 
 <!-- pàgina 25 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 inscrites en el Registre esmentat, de la mateixa manera que no tots els consorcis inscrits en el Registre consten adscrits a una corporació local.<sup>7</sup> 
 
@@ -650,7 +631,6 @@ Les variacions en el cens del total d’ens tenen efectes en l’exercici object
 
 <!-- pàgina 26 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 En els annexos 4.1.1. a 4.1.6. es detalla la data de constitució o supressió de cada ens, que és quan es generen els canvis corresponents en el total d’ens considerats en aquest informe, independentment de la data en què es va inscriure en el RSPLC, 
 
@@ -690,7 +670,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 27 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 A continuació es detallen les diferències que figuren en el quadre anterior per cada tipus d’ens. 
 
@@ -710,7 +689,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 28 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 #### **b) Consorcis** 
 
@@ -745,7 +723,6 @@ Pel que fa a les societats participades majoritàriament, existeix una divergèn
 
 <!-- pàgina 29 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 #### **d) Entitats sense ànim de lucre** 
 
@@ -779,7 +756,6 @@ Si haguessin enviat el Compte general dins del termini establert hauria comporta
 
 <!-- pàgina 30 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ### **3.2. TRAMESA DEL COMPTE GENERAL** 
 
@@ -815,7 +791,6 @@ El grau de presentació del Compte general a 17 d’octubre del 2022 dels altres
 
 <!-- pàgina 31 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 Quan es fa referència al lliurament complet dels comptes aquests percentatges es redueixen al 75,61% (31/41) en el cas dels consells comarcals, el 75,38% (49/65) de les entitats municipals descentralitzades i el 40,68% (24/59) pel que fa a les mancomunitats de municipis. Les diputacions i l’entitat metropolitana mantenen el mateix percentatge que el del lliurament complet dels comptes. Pel que fa als ajuntaments, els resultats de la tramesa dels comptes generals dels municipis catalans per estrats de població van ser els següents: 
 
@@ -850,7 +825,6 @@ El gràfic següent mostra el nombre de comptes retuts complets, incomplets i co
 
 <!-- pàgina 32 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 **Gràfic 1. Situació del lliurament del Compte general dels municipis catalans per estrats de població dins de termini** 
 
@@ -868,7 +842,6 @@ La distribució territorial per demarcació provincial posa de manifest que els 
 
 <!-- pàgina 33 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 **Mapa 2. Lliurament dins de termini del Compte general dels municipis per àmbit provincial** 
 
@@ -884,7 +857,6 @@ El percentatge de lliurament del Compte general dels municipis catalans a 17 d�
 
 <!-- pàgina 34 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 **Mapa 3. Lliurament dins de termini del Compte general dels municipis catalans per comarques** 
 
@@ -904,7 +876,6 @@ En el mapa següent es mostra gràficament la informació sobre el lliurament de
 
 <!-- pàgina 35 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 **Mapa 4. Lliurament dins de termini del Compte general dels municipis catalans** 
 
@@ -924,7 +895,6 @@ L’evolució en els darrers 5 exercicis en el lliurament del Compte general pel
 
 <!-- pàgina 36 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 **Gràfic 2. Evolució del lliurament dins de termini del Compte general (pel total d’ens local i percentatge)** 
 
@@ -954,7 +924,6 @@ Nota: En el termini donat, la Sindicatura va rebre un total de 32 escrits d’al
 
 <!-- pàgina 37 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 L’evolució en els darrers 5 anys, en el lliurament del Compte general diferenciat per tipus d’ens es mostra en el gràfic següent: 
 
@@ -976,7 +945,6 @@ L’evolució en els darrers 5 anys del lliurament del Compte general per tots e
 
 <!-- pàgina 38 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ### **3.2.3. Incompliments en el lliurament** 
 
@@ -1018,7 +986,6 @@ El 31 de desembre del 2022 encara restava pendent de lliurament el Compte genera
 
 <!-- pàgina 39 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 encara restaven pendents de lliurament el 12,88% (122/947) dels comptes generals dels ajuntaments; els dels consells comarcals del Montsià, la Noguera i l’Urgell, el de la Diputació de Lleida; el del 13,85% (9/65) de les entitats municipals descentralitzades i el del 37,29% (22/59) de les mancomunitats de municipis. 
 
@@ -1058,7 +1025,6 @@ Els ens locals que no han tramès el Compte general dins de termini es detallen 
 
 <!-- pàgina 40 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 |Consell comarcal|Població|Consell comarcal|Població|
 |---|---|---|---|
@@ -1094,7 +1060,6 @@ Pel que fa a les mancomunitats de municipis, hi ha 8 mancomunitats que, a 31 de 
 
 <!-- pàgina 41 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 **Mapa 5. Mancomunitats de municipis que no han enviat el Compte general dels exercicis 2019, 2020 i 2021** 
 
@@ -1116,7 +1081,6 @@ El Compte general s’ha de sotmetre al Ple de la corporació, perquè, si s’e
 
 <!-- pàgina 42 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 **Gràfic 5. Procediment d’aprovació del Compte general de l’exercici 2021** 
 
@@ -1149,7 +1113,6 @@ El 8,38% del total dels comptes generals lliurats dins de termini (68/811) van s
 
 <!-- pàgina 43 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 Els ajuntaments són el grup que més han incomplert el termini d’aprovació del Compte general de l’exercici 2021, en un 9,09% dels casos; els consells comarcals en un 2,78%, les entitats municipals descentralitzades en un 6% i les mancomunitats de municipis en un 3,57%. Les 3 diputacions que han lliurat els comptes dins de termini i l’entitat metropolitana van aprovar el Compte general abans del 3 d’octubre del 2022. 
 
@@ -1171,7 +1134,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 44 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 La mitjana de dies que triguen les entitats a lliurar els comptes des que els van aprovar es mostra en el quadre següent: 
 
@@ -1241,7 +1203,6 @@ ELP: Estat de liquidació del pressupost; ERT: Estat del romanent de Tresoreria;
 
 <!-- pàgina 46 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 Els ens locals sotmesos a la ICAL que han lliurat el Compte general dins de termini aplicaven, majoritàriament, el model normal, amb la distribució que es mostra en el gràfic següent: 
 
@@ -1261,7 +1222,6 @@ Tots els organismes autònoms locals i els consorcis adscrits apliquen el mateix
 
 <!-- pàgina 47 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 **Gràfic 8. Percentatge del model de la ICAL utilitzat pels organismes autònoms i percentatge de distribució de cada model per tipus d’ens local a què pertanyen els organismes autònoms** 
 
@@ -1283,7 +1243,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 48 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 El lliurament dels comptes i estats, de les entitats dependents dels ens locals, que segueixen els plans generals de comptabilitat i les adaptacions sectorials (entitats públiques empresarials locals, societats mercantils i entitats sense ànim de lucre) és el que es mostra en el quadre següent: 
 
@@ -1321,7 +1280,6 @@ El gràfic següent mostra els diferents models dels comptes anuals de les entit
 
 <!-- pàgina 49 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 empreses (PGC-PIME) i al pla general de comptabilitat de les entitats sense ànim de lucre (PGC-ESAL). 
 
@@ -1345,7 +1303,6 @@ Per tipus d’ens locals, la distribució de les causes d’incompleció es most
 
 <!-- pàgina 50 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 **Quadre 15. Causes d’incompleció** 
 
@@ -1380,7 +1337,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 51 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 La causa més repetida en l’incompliment i que en representa el 37,29% és la manca de lliurament dels comptes d’entitats dependents seguida de la manca total o parcial de la documentació de tresoreria, ja sigui de l’ens local o d’alguna de les entitats dependents, que representa el 27,12% dels comptes incomplets. Un altre motiu d’incompliment és l’enviament del fitxer de comptes anuals incomplet. El 15,25% dels comptes generals incomplets ho han estat per més d’una de les causes assenyalades. 
 
@@ -1400,7 +1356,6 @@ Aquestes deficiències afecten el 2,68% de les memòries lliurades pels ens loca
 
 <!-- pàgina 52 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 **Quadre 16. Memòries comptables lliurades amb alguna deficiència** 
 
@@ -1442,7 +1397,6 @@ El detall, per grups, dels ens locals que no han inclòs en la Memòria la infor
 
 <!-- pàgina 53 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 **Quadre 17. Incompliment en retiment la tramesa de la informació sobre el cost de les activitats o sobre els indicadors de gestió. Exercici 2021** 
 
@@ -1474,7 +1428,6 @@ En l’annex 4.5.1 es mostra el llistat dels ens locals que no han inclòs ni la
 
 <!-- pàgina 54 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 #### **b) Documentació de tresoreria** 
 
@@ -1516,7 +1469,6 @@ El grau de tramesa de la informació de tresoreria és la que presenta, globalme
 
 <!-- pàgina 55 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ### **3.3.2.3.** **_Altra documentació_** 
 
@@ -1552,7 +1504,6 @@ El lliurament d’ambdues memòries continua essent baix, sobretot en els ens su
 
 <!-- pàgina 56 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 les 2. Tanmateix, bona part de les memòries que s’han considerat lliurades no s’ajusten a l’enunciat que les descriu o no tenen un contingut informatiu mínim. 
 
@@ -1576,7 +1527,6 @@ Del conjunt de 56 ens locals que no havien enviat l’informe d’auditoria, hi 
 
 <!-- pàgina 57 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 **Quadre 20. Nombre d’entitats dependents sense l’informe d’auditoria dels seus comptes anuals** 
 
@@ -1625,7 +1575,6 @@ En l’informe d’auditoria dels comptes de les entitats dependents que els ens
 
 <!-- pàgina 58 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 les entitats del sector públic local, no sempre s’acredita la supervisió i coordinació de l’òrgan interventor en els treballs efectuats, quan aquests s’encarreguen a firmes privades d’auditoria. 
 
@@ -1659,7 +1608,6 @@ Aquest percentatge tan baix dels ens que han enviat els comptes anuals consolida
 
 <!-- pàgina 59 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ### **3.4. VALIDACIÓ DELS COMPTES ANUALS I DE LES DADES COMPTABLES** 
 
@@ -1695,7 +1643,6 @@ Si s’analitzen les validacions que es porten a terme en cada un dels estats es
 
 <!-- pàgina 60 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 Segons la tipologia, el 73,52% de les validacions han estat orientades a analitzar la coherència interna de les dades comptables, el 23,36% són per detectar en els comptes i estats saldos amb signe contrari a la seva naturalesa i el 3,12% restant analitzen la integritat de les dades o verifiquen l’incompliment de la normativa vigent. 
 
@@ -1736,7 +1683,6 @@ El nombre total d’incidències detectades en el procés de validació del cont
 
 <!-- pàgina 61 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 comptes i estats dels ens locals, el 7,93% als d’organismes autònoms i el 15,57% restant als de consorcis. 
 
@@ -1771,7 +1717,6 @@ S’ha analitzat la distribució del nombre d’incidències respecte a les dife
 
 <!-- pàgina 62 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 **Quadre 25. Anàlisi de les incidències per aplicació informàtica** 
 
@@ -1812,7 +1757,6 @@ El resum dels ens que han presentat el resultat pressupostari de l’exercici 20
 
 <!-- pàgina 63 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 **Quadre 26. Ens amb resultat pressupostari ajustat negatiu en l’exercici 2021, per tipus d’ens local** 
 
@@ -1857,7 +1801,6 @@ Tots els ens esmentats haurien d’haver actuat tal com indica la normativa, i e
 
 <!-- pàgina 64 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 s’hauria d’haver aprovat el pressupost de l’exercici següent amb un superàvit inicial amb una quantia no inferior al dèficit esmentat. 
 
@@ -1895,7 +1838,6 @@ El patrimoni net de 6 societats mercantils dependents de 6 ajuntaments és infer
 
 <!-- pàgina 65 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 procedent sol·licitar la declaració de concurs. Totes elles, llevat de La Cala Serveis Municipals, SL, ja estaven en aquesta situació el 2020. 
 
@@ -1933,7 +1875,6 @@ En els següents subapartats es mostra el resultat de l’agregació de l’Esta
 
 <!-- pàgina 66 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ### **3.6.1.1.** **_Liquidació del pressupost d’ingressos_** 
 
@@ -1980,7 +1921,6 @@ En el cas dels municipis s’han agregat les dades en 8 estrats de població. En
 
 <!-- pàgina 67 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 **Quadre 32. Agregat de la liquidació del pressupost d’ingressos dels municipis per estrats de població. Exercici 2021** 
 
@@ -2014,7 +1954,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 68 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ### **3.6.1.2.** **_Liquidació del pressupost de despeses_** 
 
@@ -2061,7 +2000,6 @@ Respecte al pes que representen les diferents despeses en la liquidació del pre
 
 <!-- pàgina 69 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 les despeses de personal i les transferències corrents. El detall, per tipus d’ens, es mostra en el quadre següent: 
 
@@ -2106,7 +2044,6 @@ L’exercici 2021, les despeses per habitant del conjunt de municipis va ser de 
 
 <!-- pàgina 70 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 a l’Ajuntament de Barcelona. En el gràfic següent es mostra la despesa per habitant per cadascun dels estrats considerats. 
 
@@ -2138,7 +2075,6 @@ El resultat pressupostari del conjunt d’ens locals, un cop ajustades les oblig
 
 <!-- pàgina 71 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 de l’exercici derivades de despeses amb finançament afectat, és positiu i ascendeix a 1.118,01 M€. 
 
@@ -2173,7 +2109,6 @@ L’agregat del romanent de tresoreria per a despeses generals, un cop ajustat e
 
 <!-- pàgina 72 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 **Quadre 38. Agregat dels romanents de tresoreria per a despeses generals positius dels ens locals. Exercici 2021** 
 
@@ -2217,7 +2152,6 @@ Imports en euros. Font: Elaboració pròpia.
 
 <!-- pàgina 73 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 Per altra banda, els imports agregats dels 10 ens que tenien el romanent de tresoreria per a despeses generals agregat negatiu, per valor de 38,26 M€, es mostren en el quadre següent: 
 
@@ -2260,7 +2194,6 @@ El resultat economicopatrimonial agregat obtingut en l’exercici 2021, amb indi
 
 <!-- pàgina 74 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 **Quadre 42. Agregat del resultat economicopatrimonial dels ens locals. Exercici 2021** 
 
@@ -2333,7 +2266,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 76 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 La comparació de les xifres de la liquidació estimada del total d’ajuntaments i les de la liquidació agregada dels ajuntaments que han tramès l’Estat de liquidació (vegeu els quadres 30 i 33) es mostra en el quadre següent: 
 
@@ -2500,7 +2432,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 81 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ### **4.2. CONCILIACIÓ DEL CENS AMB EL REGISTRE DEL SECTOR LOCAL DE CATALUNYA** 
 
@@ -2536,7 +2467,6 @@ Font: Registre del sector públic local de Catalunya.
 
 <!-- pàgina 82 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 - Codi RSPLC Nom del consorci 9813640003 Consorci Escola Industrial de Barcelona 9818260009 Consorci per a l’Execució del PRODER a la Comarca de la Noguera 9817900000 Consorci per a l’Execució del Programa de Desenvolupament Rural de la Comarca de l’Urgell 9806370005 Consorci del Ferrocarril Turístic de l’Alt Llobregat 9819450006 Consorci Garrigues Activa 9816920002 Consorci Garrigues per al Desenvolupament del Territori 9825090004 Consorci per a la Gestió dels Residus de la Comarca del Baix Ebre 9808120002 Consorci per a la Gestió dels Residus Municipals de la Comarca del Montsià 9828100000 Consorci per a la Gestió de la TV digital local pública demarcació Vallès Occidental Sud 9818320002 Consorci del Grup d’Acció Local “Montsec Sostenible” 9817520002 Consorci d’Iniciatives Terra Alta (CITA) 9820430008 Consorci Institut d’Antropologia Viària 9830160009 Consorci Leader Priorat - Baix Camp 9829760009 Consorci Leader Urgell - Pla d’Urgell 9810820002 Consorci Lidebre 9806550006 Consorci Lleidatà de Control 9814310007 Consorci Local i Comarcal de Comunicació 9819830008 Consorci Municipal del Camp 9812660009 Consorci de l’Observatori Astronòmic i Centre de Natura del Montsec 9802540003 Consorci del Palau de la Música Catalana 9818470005 Consorci Pla d’Urgell Desenvolupament 9820000000 Consorci de Promoció Comercial i Turística del Pont de Suert 
 
@@ -2558,7 +2488,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 83 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ### **4.2.3. Consorcis inscrits en el Registre del sector públic local de Catalunya no adscrits a una administració pública. Exercici 2021** 
 
@@ -2610,7 +2539,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 84 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ### **4.3. PRESENTACIÓ DEL COMPTE GENERAL DELS MUNICIPIS AGRUPATS PER COMARQUES** 
 
@@ -2664,7 +2592,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 85 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Comple|ts|Incompl|ets|No lliur|ats|
 |---|---|---|---|---|---|---|---|---|
@@ -2719,7 +2646,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 86 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -2774,7 +2700,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 87 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -2829,7 +2754,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 88 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -2885,7 +2809,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 89 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -2941,7 +2864,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 90 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -2997,7 +2919,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 91 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3054,7 +2975,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 92 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3108,7 +3028,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 93 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3163,7 +3082,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 94 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Comp|lets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3218,7 +3136,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 95 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3273,7 +3190,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 96 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3328,7 +3244,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 97 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3382,7 +3297,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 98 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Comp|lets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3437,7 +3351,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 99 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3492,7 +3405,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 100 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3547,7 +3459,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 101 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Comp|lets|Incomp|lets|No lliur|ats|
 |---|---|---|---|---|---|---|---|---|
@@ -3602,7 +3513,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 102 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3657,7 +3567,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 103 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Comp|lets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3710,7 +3619,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 104 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3764,7 +3672,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 105 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Comp|lets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3820,7 +3727,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 106 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ||||Comp|lets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3876,7 +3782,6 @@ Clau: C: Comptes lliurats complets, I: Comptes lliurats incomplets; N: Comptes n
 
 <!-- pàgina 107 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ### **4.4. MANCOMUNITATS DE MUNICIPIS QUE NO HAN ENVIAT EL COMPTE GENERAL DELS EXERCICIS 2019, 2020 I 2021** 
 
@@ -3914,7 +3819,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 108 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 |Ens|Població|Cost i rendiment dels<br>serveis públics|Grau de compliment<br>d’objectius programats|
 |---|---|---|---|
@@ -3960,7 +3864,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 109 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 |Ens|Població|Cost i rendiment dels<br>serveis públics|Grau de compliment<br>d’objectius programats|
 |---|---|---|---|
@@ -4004,7 +3907,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 110 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 |Ens|Població|Cost i rendiment dels<br>serveis públics|Grau de compliment<br>d’objectius programats|
 |---|---|---|---|
@@ -4047,7 +3949,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 111 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ### **4.5.2. Ens locals que en la Memòria no han inclòs ni la informació sobre el cost de les activitats ni la informació sobre els indicadors de gestió en l’exercici 2021** 
 
@@ -4091,7 +3992,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 112 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ### **4.5.3. Ens locals que no han inclòs en la tramesa del Compte general l’auditoria dels comptes de les entitats dependents** 
 
@@ -4144,7 +4044,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 113 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ### **4.6. COMPTES GENERALS AMB PRINCIPALS ESTATS AMB RESULTAT NEGATIU** 
 
@@ -4193,7 +4092,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 114 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 |Ens|Import del resultat<br>pressupostari ajustat|
 |---|---|
@@ -4242,7 +4140,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023
 
 <!-- pàgina 115 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 |Ens|Import del resultat<br>pressupostari ajustat|
 |---|---|
@@ -4290,7 +4187,6 @@ Imports en euros. Font: Elaboració pròpia.
 
 <!-- pàgina 116 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ### **4.6.2. Ens locals amb romanent de tresoreria per a despeses generals negatiu de l’ens local, dels organismes autònoms o dels consorcis. Exercici 2021** 
 
@@ -4540,7 +4436,6 @@ Nota: Comptes i estats anuals no fiscalitzats.
 
 <!-- pàgina 123 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 29/2023 
 
 ### **APROVACIÓ DE L’INFORME** 
 

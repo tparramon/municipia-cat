@@ -81,7 +81,6 @@ Els nomenaments podran ser revocats per l’alcaldia en qualsevol moment.
 **Cinquè.** Publicar aquesta Resolució al Butlletí Oficial de la Província, Tauler d'Anuncis municipal i portal de transparència d’acord amb l’art. 9.1.a) de la LTAIPBG. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 25/07/2023 a les 14:49:35 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 26/07/2023 a les 07:12:05
 ```
 
@@ -110,7 +109,6 @@ Un cop celebrades les eleccions locals el proppassat dia 28 de maig, i constitu�
 5. D’acord amb l’article 44.4 el ROF se’n donarà compte al ple en la primera sessió que celebri de totes les delegacions i de les seves modificacions. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 25/07/2023 a les 14:49:35 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 26/07/2023 a les 07:12:05
 ```
 
@@ -151,7 +149,6 @@ Per majoria
 Celebrades les eleccions locals el dia 28 de maig, i havent-se constituït la Corporació el dia 17 de juny de 2023, és necessari procedir a l’adopció dels acords que configuraran l’organització municipal en aquest mandat, per a la qual cosa l’article 38 del Reglament d'Organització, 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 25/07/2023 a les 14:49:35 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 26/07/2023 a les 07:12:05
 ```
 
@@ -190,7 +187,6 @@ Per majoria de vots
 Celebrades les eleccions locals el dia 28 de maig, i havent-se constituït la Corporació el dia 17 de juny de 2023, és necessari procedir a l’adopció dels acords que configuraran l’organització municipal en aquest mandat, per a la qual cosa l'article 38 del Reglament d'Organització, Funcionament i Règim Jurídic de les Entitats Locals (ROF) estableix que en el termini dels 30 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 25/07/2023 a les 14:49:35 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 26/07/2023 a les 07:12:05
 ```
 
@@ -227,7 +223,6 @@ PRESIDENT: Alcalde de la Corporació o persona en qui delegui. VOCALS:  La resta
 per majoria 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 25/07/2023 a les 14:49:35 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 26/07/2023 a les 07:12:05
 ```
 
@@ -266,7 +261,6 @@ Celebrades les eleccions locals el dia 28 de maig, i havent-se constituït la Co
 - L'article 13.4 del Reglament d'Organització, Funcionament i Règim Jurídic de les Entitats Locals aprovat per Reial decret 2568/1986, de 28 de novembre. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 25/07/2023 a les 14:49:35 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 26/07/2023 a les 07:12:05
 ```
 
@@ -305,7 +299,6 @@ b) Per assistència a reunions dels altres òrgans col·legiats: Comissió de Co
 **Sisè.-** Les retribucions brutes anuals dels membres electes de la Corporació amb dedicació, així com, les quanties dels límits anuals de la indemnització per assistències establertes, s’ incrementaran durant aquest mandat, de forma automàtica i sense necessitat d’acord exprés, en funció dels límits anuals que es fixen en les Lleis de pressupostos generals de l’Estat. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 25/07/2023 a les 14:49:35 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 26/07/2023 a les 07:12:05
 ```
 
@@ -352,7 +345,6 @@ Delegar l'exercici de les següents competències del Ple a l'Alcalde, ajustant-
 - la concertació de les operacions de crèdit la quantia acumulada del qual, dins de cada exercici econòmic, excedeixi del 10% dels recursos ordinaris del pressupost, excepte les de tresoreria, que li correspondran quan l'import acumulat de les operacions vives a cada moment superi el 15% dels ingressos corrents liquidats en l'exercici anterior. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 25/07/2023 a les 14:49:35 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 26/07/2023 a les 07:12:05
 ```
 
@@ -389,7 +381,6 @@ L’art. 26.1 de la LOREG diu que:
 4.  Els sortejos esmentats més amunt s’han de fer entre els dies vint-i-cinquè i vint-i-novè posteriors a la convocatòria”. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 25/07/2023 a les 14:49:35 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 26/07/2023 a les 07:12:05
 ```
 
@@ -416,7 +407,6 @@ Segons disposa l’Acord de la Junta Electoral Central, pres en sessió de 29/4/
 **Segon.-** Designar com a membres de les meses resultants les persones escollides en el sorteig. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 25/07/2023 a les 14:49:35 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 26/07/2023 a les 07:12:05
 ```
 
@@ -458,7 +448,6 @@ El Decret 214/1990, de 30 de juliol, pel qual s' aprova el Reglament del persona
 a) L'optimització de l' eficàcia i la productivitat en la prestació dels serveis. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 25/07/2023 a les 14:49:35 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 26/07/2023 a les 07:12:05
 ```
 
@@ -485,7 +474,6 @@ En aquest cas, l' Ajuntament de Margalef no disposa de delegats de personal, aix
 Un cop negociat amb el personal funcionari de l' Ajuntament, àquests es mostren conformes en modificar la seva jornada laboral per tal que l' Ajuntament estigui obert de cara al públic els dimecres de 15:00 a 17:00 fent torns rotatius setmanals, d' administratiu d'11.00 a 17:30 un dimecres cada quinze dies i la secretària de 12:00 a 18:30, d' aquesta manera l' Ajuntament mantindria l' atenció al públic de dilluns a divendres de 09:00 a 12:00 i afegiria atenció al públic els dimecres de 15:00 a 17:00 hores. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 25/07/2023 a les 14:49:35 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 26/07/2023 a les 07:12:05
 ```
 
@@ -528,7 +516,6 @@ La legislació i normativa aplicable és:
 - Article 30.7 de la Llei 39/2015, d'1 d'octubre, del procediment administratiu comú de les administracions públiques 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 25/07/2023 a les 14:49:35 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 26/07/2023 a les 07:12:05
 ```
 
@@ -559,7 +546,6 @@ Per tot l’exposat, es proposa l’adopció del següent acord:
 Primer.- Proposar al Departament de Treball, Afers Socials i Famílies (o equivalent, segons la distribució departamental adoptada en cada moment per la generalitat de Catalunya) les dates de les dues festes locals, retribuïdes i no recuperables per al proper any: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 25/07/2023 a les 14:49:35 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 26/07/2023 a les 07:12:05
 ```
 
@@ -578,7 +564,6 @@ Aquest acord no és objecte de recurs
 Secretari Interventor Alcalde Helena Masegosa Marin Alex Vilà Molina 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 HELENA MASEGOSA MARIN - DNI ** (SIG) el dia 25/07/2023 a les 14:49:35 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 26/07/2023 a les 07:12:05
 ```
 

@@ -60,8 +60,6 @@ Lourdes Anglada Codina (26/11/2020 09:16), Josep Lara Tristante (26/11/2020 20:0
 
 —
 
-Consell Comarcal
-Berguedà
 
 Municipi Actuació Cost final
 Viver i Serrateix / Arranjament del Camí de Viver a Puig-reig 20.000,00
@@ -114,9 +112,7 @@ ri executar les actuacions.
 
 I
 
-Consell Comarcal
 
-Berguedà
 
 ll. Com
 unicar a l'Ajuntament tota desviació pressupostària que pugui sorgir, que l'haurà
@@ -209,8 +205,6 @@ JEJJELUCZ) JJ8SUC TD
 
 —
 
-Consell Comarcal
-Berguedà
 
 En cas de què existeixi cofinançament per part de l'Ajuntament, una vegada adjudicat
 el camí, l'Ajuntament realitzarà l'aportació al Consell de l'import corresponent.

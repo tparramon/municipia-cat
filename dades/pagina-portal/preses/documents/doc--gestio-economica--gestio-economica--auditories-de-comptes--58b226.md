@@ -163,7 +163,6 @@ Consell d'Administració, convenis, contractes diversos, etc.).
 /)
 
 Gabinet Tècnic 3
-d'Auditoria i Consultoria, s.a.
 
 IH
 
@@ -216,7 +215,6 @@ propi article 4.1.n) referenciat.
 
 CE Gabinet Tècnic
 
-d'Auditoria i Consultoria, s.a.
 
 UI.4 - Estructura organitzativa i Òrgans de govern de la SOCIETAT
 
@@ -230,7 +228,6 @@ e Gerència
 
 //) Gabinet Tècnic 5
 
-d'Auditoria i Consultoria, s.a.
 
 IV - NOTES EXPLICATIVES AL BALANÇ IL COMPTE DE PÈRDUES I
 GUANYS DE LA SOCIETAT DE L'EXERCICI 2014
@@ -280,7 +277,6 @@ General de Comptabilitat.
 /
 
 Gabinet Tècnic 6
-d'Auditoria i Consultoria, s.a.
 
 e R.D. Legislatiu 1/2010, de 2 de juliol, pel qual s'aprova el text refós
 de la Llei de Societats de Capital.
@@ -331,7 +327,6 @@ de manera que la informació presentada es homogènia i comparable.
 /
 
 Gabinet Tècnic
-d'Auditoria i Consultoria, s.a.
 
 IV.2
 
@@ -399,7 +394,6 @@ d'euros.
 /
 
 Gabinet Tècnic 3
-d'Auditoria i Consultoria, s.a.
 
 IV.3
 
@@ -449,7 +443,6 @@ d'ésser aprovats sense dèficit.
 
 Es Gabinet Tècnic 9
 
-d'Auditoria i Consultoria, s.a.
 
 IV.3.2. —- Liquidació del pressupost d'ingressos i despeses
 
@@ -486,7 +479,6 @@ dotació a la amortització de l'immobilitzat.
 
 Es Gabinet Tècnic 10
 
-d'Auditoria i Consultoria, s.a.
 
 IV.4 - Immobilitzat Material
 IV.4.1. ——- Normes de valoració
@@ -516,7 +508,6 @@ produeixen.
 /
 
 Gabinet Tècnic u
-d'Auditoria i Consultoria, s.a.
 
 IV.4.2
 
@@ -570,7 +561,6 @@ efectes.
 /
 
 Gabinet Tècnic P
-d'Auditoria i Consultoria, s.a.
 
 IV.S
 
@@ -621,7 +611,6 @@ gener de 2015.
 L/1
 
 Gabinet Tècnic 13
-d'Auditoria i Consultoria, s.a.
 
 IV.5.4. - La SOCIETAT manté registrats deutors de dubtós cobrament per import de
 7.516 euros, no obstant, la provisió constituida pel deteriorament dels mateixos
@@ -663,7 +652,6 @@ e Saldo a 31.12.14 12.020 60.679 (-) 25.424 505 47.780
 
 Gabinet Tècnic
 9 8 e e e 14
-d'Auditoria i Consultoria, s.a.
 
 IV.8
 
@@ -717,7 +705,6 @@ SOCIETAT hauria de ser 3.609 euros.
 
 // Gabinet Tècnic 15
 
-d'Auditoria i Consultoria, s.a.
 
 IV9
 
@@ -762,7 +749,6 @@ e Seguretat Social mes de desembre de 2014 - 6.501
 
 //) Gabinet Tècnic 16
 
-d'Auditoria i Consultoria, s.a.
 
 IV.10
 
@@ -871,7 +857,6 @@ e Altres serveis 62.296
 
 (es Gabinet Tècnic
 
-d'Auditoria i Consultoria, s.a.
 
 d) L'apartat d'altres serveis inclou, bàsicament, les seguents:
 
@@ -897,7 +882,6 @@ Altres
 
 (Cs Gabinet Tècnic 15
 
-d'Auditoria i Consultoria, s.a.
 
 V - ANÀLISI DE LA SITUACIÓ ECONÒMICO-FINANCERA AL 31 DE
 DESEMBRE DE 2014
@@ -933,7 +917,6 @@ e — Fons de maniobra (Actiu corrent — Passiu Corrent) 61
 
 /1 Gabinet Tècnic 20
 
-d'Auditoria i Consultoria, s.a.
 
 VI - FETS POSTERIORS
 
@@ -982,7 +965,6 @@ Enric Ribas i Miràngels
 
 // Gabinet Tècnic
 
-d'Auditoria i Consultoria, s.a.
 
 ANNEX I
 

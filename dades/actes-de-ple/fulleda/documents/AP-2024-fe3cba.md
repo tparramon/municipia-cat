@@ -102,7 +102,6 @@ _A la vista dels següents antecedents:_
 
 **Ajuntament de Fulleda** 
 
-CARRER Forn 2, FULLEDA. 25411 (Lleida). Tel. 973156201. Fax: 973156201
 
 <!-- pàgina 3 -->
 
@@ -131,7 +130,6 @@ _Es proposa al PLE l’ adopció dels següents_ **_ACORDS:_**
 
 **Ajuntament de Fulleda** 
 
-CARRER Forn 2, FULLEDA. 25411 (Lleida). Tel. 973156201. Fax: 973156201
 
 <!-- pàgina 4 -->
 
@@ -163,7 +161,6 @@ _Tercer_ *.-** Disposar la despesa corresponent per import de 67.675,30 euros.*
 
 **Ajuntament de Fulleda** 
 
-CARRER Forn 2, FULLEDA. 25411 (Lleida). Tel. 973156201. Fax: 973156201
 
 <!-- pàgina 5 -->
 
@@ -189,4 +186,3 @@ _Vuitè.- Publicar anunci de formalització del contracte en el Perfil de contra
 
 **Ajuntament de Fulleda** 
 
-CARRER Forn 2, FULLEDA. 25411 (Lleida). Tel. 973156201. Fax: 973156201

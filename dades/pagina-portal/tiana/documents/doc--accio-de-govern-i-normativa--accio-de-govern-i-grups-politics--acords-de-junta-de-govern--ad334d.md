@@ -54,7 +54,6 @@ Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és a
 
 <!-- pàgina 2 -->
 
-JGL301220 
 
 # **2.- ASSUMPTES DE TRÀMIT.** 
 
@@ -80,7 +79,6 @@ Aprovar les dietes per assistència a sessions de  la Junta de Govern Local del 
 
 <!-- pàgina 3 -->
 
-JGL301220 
 
 - Aprovar la relació comptable de factures **F/2020/83** comprensiva de **11** fulls, per un import de **106.881,59€** en els termes que consten a l’informe d’intervenció. (Exp. 2972/20) 
 
@@ -101,7 +99,6 @@ JGL301220
 
 <!-- pàgina 4 -->
 
-JGL301220 
 
 - Setembre 2020: escola bressol edifici Can Gaietà: 649,66 euros; escola bressol edifici Cr. Josep París: 649,66 euros. 
 
@@ -137,7 +134,6 @@ D’acord amb l’oferta pública d’ocupació que per a l’any 2020 va aprova
 
 <!-- pàgina 5 -->
 
-JGL301220 
 
 3.- Autoritzar la Sra. Alcaldessa Presidenta, Marta Martorell Camps per signar quants documents siguin necessaris per a l’efectiu compliments dels anteriors acords. 
 
@@ -171,7 +167,6 @@ Atès que en el marc de la posada en marxa del Pla i amb la finalitat de crear u
 
 <!-- pàgina 6 -->
 
-JGL301220 
 
 2.- Acordar la seva composició en la forma següent: 
 
@@ -217,7 +212,6 @@ JGL301220
 
 <!-- pàgina 7 -->
 
-JGL301220 
 
 2.- Obrir un període d’informació pública, en la forma reglamentària, i pel termini de trenta dies, mitjançant publicació dels corresponents edictes al BOP, DOGC, Diari El Punt Avui,  pàgina web i tauler d’anuncis, a l’objecte del seu examen i presentació de possibles al·legacions, restant aprovat definitivament pel cas de no presentar-se’n. 
 
@@ -243,7 +237,6 @@ _Atès que convocada la corresponent licitació es van presentar, un cop finalit
 
 <!-- pàgina 8 -->
 
-JGL301220 
 
 # _- D.L. STARBAIX S.L.  (B64858400)_ 
 
@@ -291,7 +284,6 @@ _Atès que la Mesa de Contractació ha formulat proposta de classificació de le
 
 <!-- pàgina 9 -->
 
-JGL301220 
 
 _- SEMPROCAR S.L.U : 97,5 punts._ 
 
@@ -321,7 +313,6 @@ _3.- Notificar el present acord a SEMPROCAR S.L.U.”=_
 
 <!-- pàgina 10 -->
 
-JGL301220 
 
 4.- Notificar el present acord a l’empresa adjudicatària i a l’altra empresa participant a la licitació. 
 

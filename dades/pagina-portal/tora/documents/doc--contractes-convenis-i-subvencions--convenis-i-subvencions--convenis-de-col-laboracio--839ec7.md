@@ -53,7 +53,6 @@ dispositius necessaris per coordinar-los, i també la d’organitzar, coordinar 
 
 9. La xarxa Rescat es basa en la tecnologia Tetra i es caracteritza per un ús eficient de la banda de freqüències de seguretat i emergències, la possibilitat de comptar amb comunicacions xifrades, una bona cobertura en els àmbits 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 2
 
@@ -73,7 +72,6 @@ urbà i rural, i la capacitat d’establir comunicacions entre grups d’usuaris
 
 I, en virtut d’això, les parts decideixen subscriure el present conveni de col·laboració per a l’adhesió de l’Ajuntament de Torà a la xarxa Rescat. 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 3
 
@@ -105,7 +103,6 @@ El Departament s’obliga a:
 
 L’Ajuntament s’obliga a: 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 4
 
@@ -127,7 +124,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 
 - Informar el CECAT dels contactes municipals en matèria de protecció civil i de les seves dades per a l’intercanvi d’informació en situacions de risc i d’emergència en cas d’activació d’algun pla d’emergència de protecció civil (alcalde, CRA, tècnic de protecció civil...), en aquells casos en què es 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 5
 
@@ -159,7 +155,6 @@ El Departament i l’Ajuntament es comprometen mútuament a la reciprocitat de l
 
 Amb la signatura d’aquest conveni, l’Ajuntament es compromet a adquirir els terminals i accessoris Rescat que pugui necessitar si és el cas, a banda dels dos terminals cedits per aquest conveni, i a contractar-ne el manteniment, amb les mateixes condicions d’homologació i compatibilitat tecnològica amb la xarxa exigides a les contractacions de terminals i accessoris del Departament d’Interior. 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 6
 
@@ -187,7 +182,6 @@ Atès que els annexos al present conveni contenen informació tècnica que ha de
 
 El tractament de les dades és responsabilitat d’ambdues parts i se sotmet a la normativa de protecció de dades, en especial a la Llei orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets digitals, així com al Reglament (UE) número 2016/679 del Parlament Europeu i del Consell, de 27 d’abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d’aquestes dades i pel qual es deroga la Directiva 95/46. 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 7
 
@@ -223,7 +217,6 @@ No obstant això, aquest conveni es pot resoldre per alguna de les causes següe
 
 - El mutu acord de les parts. 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 8
 
@@ -241,7 +234,6 @@ I, com a prova de conformitat amb tot el que s’exposa i s’acorda, les parts 
 
 Secretari general del Alcalde de l’Ajuntament Departament d’Interior de Torà MAGÍ Firmado COSCOLLOLA digitalmente por MAGÍ COSCOLLOLA ANDREU - DNI ANDREU - DNI 39318058H (SIG) 39318058H (SIG) <mark>Oriol Amorós March Magí Coscollola Andreu</mark> 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 9
 
@@ -277,7 +269,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 |3. Paràmetres de qualitat de la xarxa ........................................................................ 18|
 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 10
 
@@ -290,7 +281,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 |3.2.2 Grau de tràfic i temps màxim de permanència en cua.................................. 19|
 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 11
 
@@ -324,7 +314,6 @@ La xarxa preveurà inicialment els terminals següents:
 
 Els terminals i grups s’estructuren en blocs organitzatius amb l’objectiu de facilitar la gestió: alta i baixa de terminals, assignació de drets i prioritats, etc. 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 12
 
@@ -366,7 +355,6 @@ Tots els terminals tindran drets per enviar i rebre missatges de text SDS al blo
 
 > 1 El valor d’aquest paràmetre pot tenir una gran incidència sobre l’ocupació de xarxa en el cas dels terminals que utilitzin la trucada individual. 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 13
 
@@ -409,7 +397,6 @@ Quant a les trucades sortints:
 
 Els ajuntaments disposaran d’un grup de treball propi per a les tasques habituals dins del municipi i d’un grup comarcal de Protecció Civil (per comunicar amb el CECAT) actius al terminal. També tindran configurats tres grups de demarcació i tres grups globals a tot el territori de Catalunya per a la 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 14
 
@@ -458,7 +445,6 @@ Es defineixen els paràmetres següents com a comuns per a totes les flotes:
 
 Es defineixen els paràmetres següents: 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 15
 
@@ -508,7 +494,6 @@ La configuració del mòdul GPS dels terminals es farà segons la configuració 
 
 El destí de GPS està configurat per fer l’enviament a: 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 16
 
@@ -559,7 +544,6 @@ El Servei de Gestió Integral de la Xarxa Rescat ofereix els serveis següents:
 
 - Recepció de suggeriments 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 17
 
@@ -595,7 +579,6 @@ Els serveis oferts tenen compromisos de qualitat (Acord de Nivell de Servei, ANS
 
 Aquest ANS està suportat contractualment amb el prestador del servei de manteniment i operació amb penalització en cas d’incompliment. 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 18
 
@@ -629,7 +612,6 @@ Es defineix el “grau de tràfic” com el percentatge de trucades que resten e
 
 - Grau de tràfic = 5% 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 19
 
@@ -637,7 +619,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 
 - Temps màxim de permanència en cua = 10 segons 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 20
 
@@ -691,7 +672,6 @@ L’Ajuntament haurà de comunicar en temps real al CECAT les informacions i sit
 
    - Incidències generalitzades del subministrament o serveis bàsics (aigua, gas, electricitat i telecomunicacions) 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 21
 
@@ -729,7 +709,6 @@ El CECAT i l’Ajuntament es podran sol·licitar mútuament dades o informació 
 
 Els equips terminals Rescat de l’Ajuntament tindran activat el canal municipal, que serà el d’ús habitual, i també podran fer la trucada directa al CECAT. També tindran activat el canal comarcal, que serà el canal habitual de comunicació amb el CECAT. 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 22
 
@@ -753,7 +732,6 @@ Per comunicar-se amb el CECAT s’utilitzaran els sistemes de comunicació habit
 
 Des dels municipis s’informarà a través de Rescat o trucada telefònica al CECAT que es fa un enviament de correu electrònic, sempre que es tracti d’informació urgent o sensible en relació amb una situació de risc o d’emergència. 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 23
 

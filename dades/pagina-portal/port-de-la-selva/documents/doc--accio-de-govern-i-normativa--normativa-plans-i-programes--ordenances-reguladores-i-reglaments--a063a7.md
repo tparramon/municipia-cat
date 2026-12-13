@@ -79,7 +79,6 @@ Article 4. Usuaris de la deixalleria
 
 L’accés a la deixalleria i les operacions d’abocament de residus dins dels contenidors específics, i les maniobres dels vehicles es faran sota l’exclusiva responsabilitat dels usuaris, quedant totalment alliberat l’Ajuntament de Port de la Selva de qualsevol responsabilitat que pogués derivar d’una manipulació indeguda dels residus al ser traslladats i abocats pels usuaris, d’un error en la maniobra del conductor, etc. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 3 -->
 
@@ -163,7 +162,6 @@ Residus municipals especials:
 
 - Barreja de vidre. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 4 -->
 
@@ -219,7 +217,6 @@ Així mateix, l’Ajuntament atenent la capacitat d’emmagatzematge de la insta
 
 A la taula 1 s’indica els residus admesos a la deixalleria (columna 1), gratuïtament en funció d’un límit establert per usuari i període de temps marcat (columna 2), i a partir d’aquest s’haurà d’abonar el corresponent preu públic segons el procediment establert a l’ordenança fiscal. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 5 -->
 
@@ -252,7 +249,6 @@ En el cas d’usuaris particulars se’ls pot oferir la possibilitat de lliurar 
 |Electrodomèstics<br>línia<br>marró (televisors<br>i<br>monitors)|sense límit|sense límit|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 6 -->
 
@@ -286,7 +282,6 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 
 S’admetran els residus d’aparells elèctrics i electrònics, procedents tant de llars particulars com d’usos professionals. L’admissió d’aquesta tipologia de residus quan prové d’una activitat econòmica resta subjecte de les condicions diàries d’ompliment de la instal·lació, i per tant, l’Ajuntament es reserva el dret d’admissió dels usuaris professionals, quan per motiu de la capacitat d’emmagatzematge i gestió la instal·ació no pugui absorbir aquests residus. En cap cas s’admetran residus d’aparells elèctrics i 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 7 -->
 
@@ -315,7 +310,6 @@ Article 11. Sobre De l’atenció i disposició de l’encarregat i l’autogest
 
 En accedir a la deixalleria l’usuari s’haurà d’adreçar a l’encarregat de la deixalleria i identificar-se perquè l’encarregat pugui determinar si està donat d’alta d’acord amb l’article 4 i mostrar el tipus i les quantitats de residus aportats. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 8 -->
 
@@ -351,7 +345,6 @@ Contenidor de plàstic dur: caixes de fruita, taules, cadires de jardí sense im
 
 Contenidor d’envasos. Envasos lleugers (brics, llaunes, envasos de PVC, PET, PE…) 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 9 -->
 
@@ -391,7 +384,6 @@ Es dipositaran al contenidor de ferralla els materials en que predominin els com
 
 El personal del servei desballestarà els voluminosos per recuperar fraccions més valorades i emmagatzemarà de manera diferenciada els següents metalls: coure, plom, zinc, acer inoxidable, alumini i llautó. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 10 -->
 
@@ -431,7 +423,6 @@ La manipulació de frigorífics i electrodomèstics amb CFC es farà prenent les
 
 El dipòsit de les piles s’acumularan en un mateix contenidor les piles bastó i les piles botó, així com també les bateries seques de petit tamany i les bateries de telèfons mòbils. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 11 -->
 
@@ -471,7 +462,6 @@ Article 13. Deures dels usuaris
 
 - Facilitar a l’encarregat de la deixalleria les dades personals, de veïnatge i l’origen del residu que aporta pel que fa als usuaris domèstics; i pel que fa als usuaris d’activitats econòmiques les dades de l’empresa d’on provenen els residus aportats. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 12 -->
 
@@ -567,7 +557,6 @@ El seguiment d’aquestes àrees és responsabilitat del personal de la deixalle
 
 - e) Els materials i equips utilitzats per a la manipulació de contenidors compliran les prescripcions en matèria d’emissió sonora. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 14 -->
 
@@ -661,7 +650,6 @@ Son criteris subjectius:
 
 - A) El grau de malícia del causant de la infracció 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 16 -->
 
@@ -712,7 +700,6 @@ DADES PROFESSIONALS:
 
 Fer ús dels serveis de la deixalleria municipal, d’acord amb l’establert al Reglament d’ús i gestió de la Deixalleria i ordenances fiscals vigents. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 17 -->
 
@@ -763,7 +750,6 @@ Tipus de residus que es preveu aportar:
 |Vidre envàs|unitats/mes|
 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 18 -->
 
@@ -799,5 +785,4 @@ I, perquè així consti, signa en data d’avui.
 
 Signatura. Lloc i data: 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 

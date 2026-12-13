@@ -73,8 +73,6 @@ Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu,en el termini de dos mesos a comptar de l'endemà de la seva notificació. Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l'ha dictat, en el termini d'un mes a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 3 -->
@@ -108,8 +106,6 @@ Ha estat enviat amb la convocatòria l'esborrany de l'Acta plenària de data 7 d
 Decret 30/12/2019 Resolució aprovació nòmines desembre 2019 Decret 30/12/2019 Concessió de vacances Decret 30/12/2019 Ajut nominatiu R.A. Decret 31/12/2019 Aprovació de factures desembre 2019 Decret 31/12/2019 Convocatòria de 'Ple extraordinari gener 2020' Decret 15/01/2020 Autorització d'ús de la sala d'actes de l'Ajuntament Decret 22/01/2020 Resolució accés a la informació pública Decret 22/01/2020 Autorització d'ús de la sala d'actes de l'Ajuntament a l'ADF Decret 22/01/2020 Comunicació d'obres Mas de Fonoll de la Cadeneta Decret 29/01/2020 Resolució aprovació nòmines gener 2020 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 4 -->
@@ -149,8 +145,6 @@ Es proposa per part de l'Alcaldia aprovar inicialment l'ordenança general relat
 _Aquesta ordenança regula la tinença i protecció d’animals en el terme municipal de Mont-ral. Els animals a què fa referència aquesta ordenança s'agrupen de la següent forma:_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 5 -->
@@ -196,8 +190,6 @@ _Les obligacions essencials de les persones propietàries i posseïdores d'anima
 - _La persona posseïdora d'un animal ha de donar-li l'atenció veterinària bàsica per a garantir-ne la salut, i estaran obligats a vacunar-los i fer els tractaments contra les malalties objecte de prevenció_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 6 -->
@@ -243,8 +235,6 @@ _El propietari de l’animal de companyia que hagi agredit o lesionat alguna per
 - _Presentar a l'Ajuntament la documentació sanitària del gos o animal agressor i el certificat d'observació veterinària, en un termini no superior a les 48 hores._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 7 -->
@@ -308,8 +298,6 @@ _És prohibit donar de menjar als animals a la via o espais públics, ja siguin 
 _La cria domèstica d'aus, conills, coloms i altres animals anàlegs en domicilis particulars ubicats en sòl urbà, tant si es tracta de terrasses, terrats o patis, queda prohibida._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 8 -->
@@ -349,8 +337,6 @@ _D’acord amb el Decret 328/1998, de 24 de desembre, pel qual es regula la iden
 _Per a l’enregistrament en el Cens Municipal de Gossos, els propietaris i/o posseïdors hauran de facilitar al Registre Municipal d’animals de companyia les dades següents: I.- Dades del propietari i/o posseïdor de l’animal: Nom i cognoms: ………………………………………………………………. DNI: …………………….. Adreça: ……………………………………………………………………….. Població: ……………………………………………………………………… Telèfon: …………………………….. En cas de ser menor, representant legal: ……………………………… DNI del representant legal: …………………………… Adreça: ……………………………………………………………………….. Població: ……………………………………………………………………… Telèfon: …………………………….. II.- Dades de l’animal_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 9 -->
@@ -408,8 +394,6 @@ _L’Ajuntament podrà fixar anualment una taxa municipal per a la prestació de
 ###### **_Article 28_** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 10 -->
@@ -443,8 +427,6 @@ _És prohibit que els animals (especialment gossos) dipositin les seves dejeccio
 _Els posseïdors de gossos han d’adoptar mesures perquè les deposicions fecals dels animals no embrutin voravies, zones de vianants, parcs, parcs infantils i en general qualsevol lloc destinat al trànsit de vianants. Igualment, són responsables de recollir els excrements mitjançant bosses de plàstic o paper, o recollidor especialment indicat a l’efecte; i en el supòsit_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 11 -->
@@ -490,8 +472,6 @@ _Els establiments o nuclis zoològics hauran de reunir, com a mínim, els següe
 - _El venedor d'un animal viu haurà de lliurar al comprador el document acreditatiu de l'espècie, la raça, l'edat, la procedència i la resta de característiques que siguin d'interès._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 12 -->
@@ -541,8 +521,6 @@ _e. Alimentar animals a la via pública i, en especial, els animals abandonats._
 _f. No inscriure el gos en el cens municipal o, en el seu cas, en el registre municipal de gossos potencialment perillosos._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 13 -->
@@ -612,8 +590,6 @@ _g. Maltractar els animals._
 _h. Abandonar un gos, entenent-se per animal abandonat tant aquell que vagi preceptivament identificat, com els que no portin cap identificació sobre el seu origen o propietari, empre que no vagin acompanyats de cap persona._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 14 -->
@@ -671,8 +647,6 @@ _D’acord amb allò que disposa l’article 21 de la Llei 7/1985, de 2 d’abri
 _Per la imposició de multes superiors a la màxima permesa en aquesta Ordenança, són d'aplicació el Decret Legislatiu 2/2008 i la Llei 7/85, reguladora de bases de règim local._ **_Article 41_** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 15 -->
@@ -714,8 +688,6 @@ S'informa que Telefónica España, S.A.U  ha proposat a l'Ajuntament un Pla de d
 Atès que l’article 37.2 de l’Estatut dels Treballadors indica que de les catorze festes laborals, dues seran locals, i per Decret de la Generalitat de Catalunya s’estableix que les dues festes locals seran fixades per Ordre del Conseller de Treball, a proposta dels municipis respectius. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 16 -->
@@ -775,8 +747,6 @@ A aquests efectes s'han sol.licitat diversos pressupostos i s'han presentat els 
 -Reial Decret 1098/2001, de 12 d’octubre, pel qual s’aprova el Reglament general de la Llei de contractes de les administracions públiques, en tot allò que no estigui derogat per la LCSP. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 17 -->
@@ -816,15 +786,11 @@ Josep Antoni López Alañá
 Xavier Pagès Alonso 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 18 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 19 -->
@@ -852,8 +818,6 @@ Alhora, l’article 30 de l’esmentat Reial decret 140/2003 determina que la ut
 1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 20 -->
@@ -881,8 +845,6 @@ La fase d’implantació de dades, per tal d’incorporar els sistemes d’abast
 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 21 -->
@@ -918,8 +880,6 @@ La Diputació de Tarragona informarà a l’Ajuntament de qualsevol incidència 
 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 22 -->
@@ -961,8 +921,6 @@ L’Ajuntament notificarà de forma oficial al Servei Regional corresponent de l
 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 23 -->
@@ -998,8 +956,6 @@ La cessació de l’encàrrec de gestió requereix l’adopció de la correspone
 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 24 -->
@@ -1027,22 +983,16 @@ Pilar Sánchez Peña
 6 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 25 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 26 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 27 -->
@@ -1064,8 +1014,6 @@ Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 28 -->
@@ -1073,8 +1021,6 @@ Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 29 -->
@@ -1100,8 +1046,6 @@ Finalment, volem mostrar el nostre suport i manifestar el nostre més sincer con
 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 30 -->
@@ -1111,8 +1055,6 @@ ingressats als hospitals. I al mateix temps, l'agraïment més coratjós als qui
 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 31 -->
@@ -1126,8 +1068,6 @@ Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 32 -->
@@ -1149,8 +1089,6 @@ Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 33 -->
@@ -1168,8 +1106,6 @@ Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 6 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 34 -->
@@ -1191,8 +1127,6 @@ Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 7 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 35 -->
@@ -1214,8 +1148,6 @@ Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 8 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 36 -->
@@ -1225,8 +1157,6 @@ Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 37 -->
@@ -1252,8 +1182,6 @@ Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 10 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 38 -->
@@ -1263,8 +1191,6 @@ Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 39 -->
@@ -1286,8 +1212,6 @@ Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 12 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 40 -->
@@ -1297,8 +1221,6 @@ Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 41 -->
@@ -1320,8 +1242,6 @@ Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 14 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 42 -->
@@ -1353,8 +1273,6 @@ Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 15 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 43 -->
@@ -1364,8 +1282,6 @@ d’aquelles persones que no poden fer front a la nova situació per haver perdu
 16 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 44 -->
@@ -1387,8 +1303,6 @@ Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 17 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 45 -->
@@ -1412,8 +1326,6 @@ Per tots aquests motius, cal una modificació de la _llei Orgànica 2/2012 d’e
 És  més necessari que mai **reorientar la política d'austeritat** recollida en l'actual Llei d’Estabilitat pressupostària, més encara davant l'anunci de la Comissió Europea d'activar la clàusula de salvaguarda, que en la pràctica suposa la congelació de les 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 
 <!-- pàgina 46 -->
@@ -1437,7 +1349,5 @@ CINQUÈ.- Mentre no es materialitzin els canvis estructurals necessaris al nostr
 SISÈ.- Traslladar aquests acords a la mesa del Congrés dels Diputats, i a la mesa del Senat, i a les entitats municipalistes. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Francesc Xavier Pagès Alonso - DNI ** (SIG) el dia 22/04/2020 a les 16:59:53
 ```
 

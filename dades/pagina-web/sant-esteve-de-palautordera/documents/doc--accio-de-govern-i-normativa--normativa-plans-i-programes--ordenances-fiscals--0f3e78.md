@@ -91,7 +91,6 @@ e) Per a qualsevol altre petició que no s’ajusti als conceptes tributaris ant
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 3 -->
 
@@ -128,7 +127,6 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a la
 ## **Ajuntament de Sant Esteve de Palautordera** 
 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 
 <!-- pàgina 4 -->
 
@@ -143,5 +141,4 @@ La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació
 
 **Ajuntament de Sant Esteve de Palautordera** 
 
-C/ Major, 14, Sant Esteve de Palautordera. 08461 (Barcelona). Tel. 938480082. Fax: 938482750
 

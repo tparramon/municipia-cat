@@ -62,9 +62,7 @@ https://www.gencat.cat/dogc
 
 2/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -101,19 +99,14 @@ Així mateix, i d'acord amb el Decret 66/1999, de 9 de març, les persones que n
 
 - No haver estat separat mitjançant expedient disciplinari del servei de qualsevol de les Administracions Públiques o dels òrgans constitucionals o estatutaris de les Comunitats Autònomes, ni trobar-se en inhabilitació absoluta o especial per a ocupacions o càrrecs públics per resolució judicial per a l'accés al cos o escala de funcionari, o per a exercir funcions similars a les que desenvolupa el personal laboral. En el cas de ser nacional 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -151,19 +144,14 @@ Les sol·licituds per formar part a les proves d'accés, on els aspirants hauran
 
 L'enviament de la sol·licitud per prendre part en el procés de selecció, a través del correu electrònic, no està considerada com a forma de presentació de les sol·licituds. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -209,19 +197,14 @@ Amb la presentació de la sol·licitud les persones aspirants permeten que l'Aju
 
 Els aspirants que ja hagin aportat amb anterioritat a l'Ajuntament de la Tallada d'Empordà documentació referida als mèrits, que no requereixi actualització, no hauran d'aportar-la de nou, però sí que hauran d'indicar a la sol·licitud de manera expressa de quina documentació es tracta i en quin procediment i data es va aportar. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -263,19 +246,14 @@ D'acord amb aquesta normativa, la composició del Tribunal serà la que s'indica
 
 - L'altre terç integrat per representants de l'Escola d'Administració Pública de Catalunya, a proposta de la mateixa Escola. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 6 -->
 
 6/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -317,19 +295,14 @@ La fase de concurs es regirà per allò establert en els diferents annexos per a
 
 Els serveis prestats a l'administració pública hauran d'acreditar-se mitjançant el corresponent certificat de serveis prestats emès per l'administració pública on s'han prestat els serveis. Si els serveis prestats a l'administració pública ho fossin a l'Administració convocant, aquest certificat es farà d'ofici i no caldrà sol·licitar-lo. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 7 -->
 
 7/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -365,19 +338,14 @@ Si alguna persona no presentés l'esmentada documentació dins del termini de 20
 
 Els/les aspirants que tinguin la condició de funcionaris públics restaran exempts/es de justificar les condicions i els requisits ja acreditats i que no requereixin actualització. En aquest cas, caldrà indicar de forma expressa de quina documentació es tracta i en quin procediment es va aportar. Únicament caldrà acreditar la seva condició 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 8 -->
 
 8/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -409,19 +377,14 @@ Quan s'ofereixi un nomenament temporal a una persona que no ha tingut cap vincle
 
 La durada màxima del nomenament del funcionari en pràctiques serà de 3 mesos, i aquest període de pràctiques formarà part del procés de selecció. El resultat del període de pràctiques serà de “apte” o “no apte”. En el moment de realitzar el nomenament es designarà la persona tutora que farà el seguiment de les pràctiques de l'aspirant, la qual estarà obligada a fer un seguiment setmanal dels progressos del funcionari en pràctiques. En particular, s'avaluarà l'aprenentatge i utilització dels programes informàtics que siguin d'aplicació a l'exercici del seu lloc de treball. Abans de finalitzar el període de tres mesos, la persona tutora haurà d'enviar a la unitat responsable de Recursos Humans l'informe final d'avaluació del funcionari en pràctiques. Si l'informe és favorable, i la necessitat de cobertura temporal del lloc de treball persisteix, es realitzarà un nou nomenament com a funcionari interí de l'aspirant, que tindrà la durada que requereixi la necessitat temporal existent. Si l'informe final del període de pràctiques és desfavorable, s'elevarà l'informe al tribunal qualificador d'aquest procés selectiu, el qual avaluarà la situació, i podrà concloure l'exclusió definitiva de l'aspirant del procés selectiu, atès que les pràctiques, que són eliminatòries, formen part del procés de selecció. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 9 -->
 
 9/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -461,19 +424,14 @@ Els actes de tràmit del tribunal no podran ser objecte de recurs, sense perjudi
 
 Tot això, sense perjudici d'altres recursos dels quals les persones interessades vulguin valer-se per a la defensa del seu dret o interès. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 10 -->
 
 10/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 #### CVE-DOGC-A-22360003-2022 
 
@@ -517,19 +475,14 @@ Seran motius d'exclusió de la borsa de treball:
 
 - La declaració falsa, per part de l'aspirant, dels mèrits i requisits de participació en la convocatòria 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 11 -->
 
 11/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -581,19 +534,14 @@ Comprèn la realització de totes les tasques necessàries per netejar i manteni
 
 - Controlar l'estoc de material i productes de neteja procedint a la seva reposició d'acord amb els procediments establerts. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 12 -->
 
 12/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -647,19 +595,14 @@ Restaran exempts de realitzar aquesta prova les persones aspirants que no tingui
 
 Aquest exercici es qualificarà com a APTE/A o NO APTE/A i és eliminatori, per la qual cosa les persones 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 13 -->
 
 13/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -713,19 +656,14 @@ Procés selectiu 01/22 EST Concurs
 
 Lloc de treball: Operari/ària neteja. Règim jurídic: Laboral fix. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 14 -->
 
 14/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -761,19 +699,14 @@ CINQUÈ. Que no he estat comprès en cap de les causes d'incompatibilitat del pe
 
 - Diploma d'espanyol (nivell intermedi) o certificació acadèmica que acrediti que s'han superat totes les proves 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 15 -->
 
 15/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -805,19 +738,14 @@ FORMACIÓ REGLADA I FORMACIÓ CONTÍNUA:
 
 ##### **_NOM DE LA TITULACIÓ CENTRE ANY D'OBTENCIÓ_** 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 16 -->
 
 16/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -839,19 +767,14 @@ A (...), (...) de (...) de 2022
 
 (signatura del sol·licitant o representant legal i segellat) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 17 -->
 
 17/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -884,19 +807,14 @@ Els restants i successius anuncis de cada convocatòria es faran públics única
 
 1.6. Les proves selectives es regeixen per aquestes bases, per la Llei 20/2021, de 28 de desembre, de mesures 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 18 -->
 
 18/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -932,19 +850,14 @@ Així mateix, i d'acord amb el Decret 66/1999, de 9 de març, les persones que n
 
 - Tenir la nacionalitat espanyola o la dels altres estats membres de la Unió Europea o la dels estats als quals, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per Espanya, els sigui aplicable la lliure circulació de treballadors. També seran admesos el cònjuge, els descendents i els descendents del 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 19 -->
 
 19/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -990,19 +903,14 @@ En tot cas, juntament amb la instància genèrica de la sol·licitud haurà de p
 
 Si la sol·licitud es presenta electrònicament caldrà que els documents que s'adjuntin siguin en format PDF. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 20 -->
 
 20/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -1046,19 +954,14 @@ Aquesta resolució, que es publicarà a la Seu electrònica de la Corporació ht
 
 Per tal de facilitar l'exercici dels drets previstos als articles 23 i 24 de la Llei 40/2015, d'1 d'octubre, de Règim Jurídic del Sector Públic (LRJSP), sobre abstenció i recusació, la llei de transparència, l'accés a la informació pública i bon govern, i la llei de protecció de dades, la identificació dels aspirants admesos i exclosos al procés de selecció, així com tots els anuncis que identifiquin els aspirants, es realitzarà de forma que respecti les previsions de la Disposició addicional 7a de la Llei orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets digitals. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 21 -->
 
 21/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -1102,19 +1005,14 @@ Tots els membres del Tribunal tindran veu i vot, i el president dirimirà els em
 
 Els membres del Tribunal s'hauran d'abstenir d'intervenir en les proves selectives, mitjançant notificació formal al president de la Corporació, quan considerin que incorren en algunes de les causes que estableix l'article 23 i 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 22 -->
 
 22/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -1156,19 +1054,14 @@ Quan es publiquin al tauler electrònic d'edictes de l'Ajuntament de la Tallada 
 
 Els aspirants que ja hagin aportat amb anterioritat a l'Ajuntament de la Tallada d'Empordà documentació referida als mèrits, que no requereixi actualització, no hauran d'aportar-la de nou, però sí que hauran d'indicar a la sol·licitud de manera expressa de quina documentació es tracta i en quin procediment i data es va aportar. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 23 -->
 
 23/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -1204,19 +1097,14 @@ A partir de l'endemà de la publicació dels resultats finals les persones aspir
 
 - Declaració de no estar en cap dels supòsits d'incompatibilitat previstos en la legislació vigent o declaració que 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 24 -->
 
 24/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -1252,19 +1140,14 @@ Quan la legislació laboral vigent ho permeti, s'establirà un període de prova
 
 #### 10.2. Personal funcionari 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 25 -->
 
 25/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -1300,19 +1183,14 @@ L'ordre de preferència estarà determinat per al nombre de dies de treball efec
 
 La crida per ocupar les noves vacants que es vagin produint en l'administració convocant es farà mitjançant aquesta borsa. Un cop cobertes totes les vacants amb aquest sistema, s'atendrà les necessitats en matèria de 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 26 -->
 
 26/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -1364,19 +1242,14 @@ Seran motius d'exclusió de la borsa de treball:
 
 - La resolució d'un expedient disciplinari amb sanció ferma 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 27 -->
 
 27/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -1416,19 +1289,14 @@ A aquestes bases i els seus annexes, en tot allò que no estigui previst en les 
 
 #### Annex 2: Sol·licitud d'admissió i acreditació de mèrits. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 28 -->
 
 28/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -1484,19 +1352,14 @@ p) Esmalt de postes, jardineres i ferreteria.
 
 q) Manteniment del mobiliari urbà en general. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 29 -->
 
 29/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -1554,19 +1417,14 @@ Les tasques d'aquest lloc de treball, que s'han de desenvolupar sobre un marc re
 
 12. Altres requisits : Estar en possessió del permís de conduir vehicles de la classe B i tenir-lo en vigor mentre es mantingui la relació laboral amb l'Ajuntament. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 30 -->
 
 30/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -1622,19 +1480,14 @@ Aquesta prova, que tindrà una durada de seixanta minuts, es puntuarà de zero a
 
 La prova de coneixements pràctics consistirà en resoldre de forma pràctica, un dels dos supòsits que proposi el 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 31 -->
 
 31/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -1690,19 +1543,14 @@ Es valorarà, fins a un màxim de deu punts, i segons el barem següent, els est
 
 - Carnet d'aplicador i manipulador de productes fitosanitaris: 4 punts. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 32 -->
 
 32/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -1740,19 +1588,14 @@ TERCER. Que no he estat condemnat/da en cap delicte o en el cas d'haver-ho estat
 
 QUART. Que no he estat inhabilitat/da per a l´exercici de les funcions públiques, ni he estat separat/da mitjançant expedient disciplinari del servei de cap Administració pública. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 33 -->
 
 33/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -1788,19 +1631,14 @@ d) Serveis prestats en qualsevol altra administració o ens del sector públic q
 
 * al currículum vitae aportat amb la sol·licitud, hauran de constar les funcions realitzades als llocs de treball 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 34 -->
 
 34/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -1824,19 +1662,14 @@ NOM DE LA TITULACIÓ CENTRE DURADA EN HORES<br><!-- End of picture text -->
 
 D'acord amb l'establert a les bases reguladores, NO APORTO la documentació següent que ja es troba en poder de l'Ajuntament de la Tallada d'Empordà: 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 35 -->
 
 35/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -1860,19 +1693,14 @@ Contra les presents bases, que posen fi a la via administrativa, es pot interpos
 
 La Tallada d'Empordà, 26 de desembre de 2022 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 36 -->
 
 36/36 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8823A - 30.12.2022 
 
 CVE-DOGC-A-22360003-2022 
 
@@ -1886,8 +1714,5 @@ CVE-DOGC-A-22360003-2022
 
 (22.360.003) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc

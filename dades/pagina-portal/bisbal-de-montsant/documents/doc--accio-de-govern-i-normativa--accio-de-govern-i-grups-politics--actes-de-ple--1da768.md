@@ -69,8 +69,6 @@ A aquests efectes el model ha d’assegurar, amb mitjans propis o externs, el co
 2. L’article 6 del mateix RD 424/2017, estableix que l’òrgan interventor pot fer ús, en l’ exercici de les seves funcions de control, del deure de col·laboració, de la facultat de sol·licitar assessorament, de la defensa jurídica i de la facultat de revisió dels sistemes informàtics de gestió d’acord amb el que preveuen els paràgrafs següents. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 29/06/2018 a les 12:45:47 i CPISR-1 C SERGI MASIP MASIP el dia 29/06/2018 a les 13:06:34
 ```
 
 <!-- pàgina 3 -->
@@ -96,8 +94,6 @@ Aquest Ajuntament, d’acord amb les xifres de població resultants de la últim
 L’article 40 del RD 424/2017 estableix que les entitats acollides al règim de control intern simplificat hauran d’exercir la funció interventora, en les seves dues modalitats de règim 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 29/06/2018 a les 12:45:47 i CPISR-1 C SERGI MASIP MASIP el dia 29/06/2018 a les 13:06:34
 ```
 
 <!-- pàgina 4 -->
@@ -123,8 +119,6 @@ En tot cas, de no acordar-se de forma expressa la referida substitució, serà a
 6.Els articles 7 i següents del RD 424/2017 estableixen que la funció interventora, que podrà ser exercida com a fiscalització prèvia o com a intervenció prèvia, segons el cas, té per objecte controlar, abans que siguin aprovats, els actes de l’entitat local i dels seus organismes autònoms, sigui quina sigui la seva qualificació, i, en els supòsits en què ho determini la normativa aplicable, els consorcis adscrits, que donen lloc al reconeixement de drets o a la realització de despeses, així com els ingressos i pagaments que se’n derivin, i la inversió o l’aplicació en general dels seus fons públics, amb la finalitat d’assegurar que la seva gestió s’ajusti a les disposicions aplicables en cada cas. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 29/06/2018 a les 12:45:47 i CPISR-1 C SERGI MASIP MASIP el dia 29/06/2018 a les 13:06:34
 ```
 
 <!-- pàgina 5 -->
@@ -146,8 +140,6 @@ En els casos en què el crèdit pressupostari doni cobertura a despeses amb fina
 3.  Els altres aspectes que, per la seva transcendència en el procés de gestió, determini el ple a proposta del president i previ informe de l’òrgan interventor. A aquests efectes, independentment que el Ple hagi dictat acord o no, es consideren, en tot cas, transcendents en el procés de gestió els aspectes que fixi l’acord de Consell de Ministres vigent respecte l’exercici de la funció interventora en règim de requisits bàsics, en els supòsits que siguin aplicables a 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 29/06/2018 a les 12:45:47 i CPISR-1 C SERGI MASIP MASIP el dia 29/06/2018 a les 13:06:34
 ```
 
 <!-- pàgina 6 -->
@@ -171,8 +163,6 @@ No obstant, encara que l’Entitat no hi acordi d’addicionals essencials, els 
 **Tercer .-** Adopció del règim de **fiscalització i intervenció limitada prèvia** de requisits bàsics per a l’exercici de la funció interventora sobre despeses i obligacions, en els termes que preveu l’article 13.1 de l’esmentat Reial Decret 424/2017, de 28 d’abril, i respecte dels extrems fixats per l'Acord del Consell de Ministres previst en l'article 152.1 de la Llei 47 /2003, de 26 de novembre, General Pressupostària, i també amb efectes d’1 de juliol de 2018. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 29/06/2018 a les 12:45:47 i CPISR-1 C SERGI MASIP MASIP el dia 29/06/2018 a les 13:06:34
 ```
 
 <!-- pàgina 7 -->
@@ -188,15 +178,11 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 Secretari Interventor Alcalde Helena Masegosa Marin Sergi Masip Masip 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 29/06/2018 a les 12:45:47 i CPISR-1 C SERGI MASIP MASIP el dia 29/06/2018 a les 13:06:34
 ```
 
 <!-- pàgina 8 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 29/06/2018 a les 12:45:47 i CPISR-1 C SERGI MASIP MASIP el dia 29/06/2018 a les 13:06:34
 ```
 
 <!-- pàgina 9 -->
@@ -221,8 +207,6 @@ CONTROL INTERN SIMPLIFICAT EN RÈGIM DE FISCALITZACIÓ I INTERVENCIÓ LIMITADA P
 N.I.F. P-4302700B  C/ La Palma, 4    43372 LA BISBAL DE FALSET  Tel. 977 81 90 12 Fax 977 81 91 50   aj.bisbalfalset@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 29/06/2018 a les 12:45:47 i CPISR-1 C SERGI MASIP MASIP el dia 29/06/2018 a les 13:06:34
 ```
 
 <!-- pàgina 10 -->
@@ -254,8 +238,6 @@ A aquests efectes el model ha d’assegurar, amb mitjans propis o externs, el co
 N.I.F. P-4302700B  C/ La Palma, 4    43372 LA BISBAL DE FALSET  Tel. 977 81 90 12 Fax 977 81 91 50   aj.bisbalfalset@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 29/06/2018 a les 12:45:47 i CPISR-1 C SERGI MASIP MASIP el dia 29/06/2018 a les 13:06:34
 ```
 
 <!-- pàgina 11 -->
@@ -285,8 +267,6 @@ Quan una entitat que aplica el règim de control simplificat deixa de complir
 N.I.F. P-4302700B  C/ La Palma, 4    43372 LA BISBAL DE FALSET  Tel. 977 81 90 12 Fax 977 81 91 50   aj.bisbalfalset@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 29/06/2018 a les 12:45:47 i CPISR-1 C SERGI MASIP MASIP el dia 29/06/2018 a les 13:06:34
 ```
 
 <!-- pàgina 12 -->
@@ -308,8 +288,6 @@ La fiscalització prèvia dels drets i ingressos de la tresoreria de l’entitat
 N.I.F. P-4302700B  C/ La Palma, 4    43372 LA BISBAL DE FALSET  Tel. 977 81 90 12 Fax 977 81 91 50   aj.bisbalfalset@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 29/06/2018 a les 12:45:47 i CPISR-1 C SERGI MASIP MASIP el dia 29/06/2018 a les 13:06:34
 ```
 
 <!-- pàgina 13 -->
@@ -335,8 +313,6 @@ Pel que fa referència al procediment per a l’exercici de la funció intervent
 N.I.F. P-4302700B  C/ La Palma, 4    43372 LA BISBAL DE FALSET  Tel. 977 81 90 12 Fax 977 81 91 50   aj.bisbalfalset@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 29/06/2018 a les 12:45:47 i CPISR-1 C SERGI MASIP MASIP el dia 29/06/2018 a les 13:06:34
 ```
 
 <!-- pàgina 14 -->
@@ -366,8 +342,6 @@ c. Els altres aspectes que, per la seva transcendència en el procés de gestió
 N.I.F. P-4302700B  C/ La Palma, 4    43372 LA BISBAL DE FALSET  Tel. 977 81 90 12 Fax 977 81 91 50   aj.bisbalfalset@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 29/06/2018 a les 12:45:47 i CPISR-1 C SERGI MASIP MASIP el dia 29/06/2018 a les 13:06:34
 ```
 
 <!-- pàgina 15 -->
@@ -393,8 +367,6 @@ Primer .- D’aplicació del règim simplificat pel control intern de l’activi
 N.I.F. P-4302700B  C/ La Palma, 4    43372 LA BISBAL DE FALSET  Tel. 977 81 90 12 Fax 977 81 91 50   aj.bisbalfalset@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 29/06/2018 a les 12:45:47 i CPISR-1 C SERGI MASIP MASIP el dia 29/06/2018 a les 13:06:34
 ```
 
 <!-- pàgina 16 -->
@@ -414,7 +386,5 @@ Cinquè .- De deixar sense efecte tot allò que reguli l’exercici del control 
 N.I.F. P-4302700B  C/ La Palma, 4    43372 LA BISBAL DE FALSET  Tel. 977 81 90 12 Fax 977 81 91 50   aj.bisbalfalset@altanet.org 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C ELENA MASEGOSA MARIN el dia 29/06/2018 a les 12:45:47 i CPISR-1 C SERGI MASIP MASIP el dia 29/06/2018 a les 13:06:34
 ```
 

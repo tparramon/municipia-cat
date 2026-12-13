@@ -86,7 +86,6 @@ Els criteris de reparcel·lació seran:
 
 El dret de les persones propietàries, si no hi ha acord unànime, és proporcional a la superfície de les finques originàries respectives en el moment de l'aprovació definitiva de la delimitació del polígon d'actuació urbanística. 
 
-Aprovat inicialment el 12/09/2016
 
 <!-- pàgina 3 -->
 
@@ -102,7 +101,6 @@ Les plantacions, les obres, les edificacions, les instal·lacions i les millores
 
 S'han d'adjudicar com a finques independents les superfícies que compleixin els requisits de parcel·la mínima edificable i tinguin la configuració i les característiques 
 
-Aprovat inicialment el 12/09/2016
 
 <!-- pàgina 4 -->
 
@@ -122,7 +120,6 @@ Els criteris de selecció dels contractistes es portarà a terme en funció de l
 
 **QUART.-** Les facultats de vigilància que corresponen a l'Administració. 
 
-Aprovat inicialment el 12/09/2016
 
 <!-- pàgina 5 -->
 
@@ -142,7 +139,6 @@ Un cop efectuada la recepció s’iniciarà un període de garantia d’un any d
 
 La Junta de Concertació serà directament responsable davant l’Ajuntament de la completa urbanització del Polígon d’Actuació, tant pel que fa referència a les característiques tècniques de les obres, com les dels terminis d’execució i transmissió a l’Ajuntament. 
 
-Aprovat inicialment el 12/09/2016
 
 <!-- pàgina 6 -->
 
@@ -164,7 +160,6 @@ En tots els casos, les persones propietàries han de constituir fiança en quals
 
 DESÈ.- S’acompanya un avanç del projecte de reparcel·lació, del planejament urbanístic derivat del sector i del projecte d'urbanització. 
 
-Aprovat inicialment el 12/09/2016
 
 <!-- pàgina 7 -->
 
@@ -181,7 +176,6 @@ Així ho atorguen en prova de conformitat, al lloc i data a dalt esmentats.
 |**Finca 4.**|FRANCIS JOELLE VIVES|||
 
 
-Aprovat inicialment el 12/09/2016
 
 <!-- pàgina 8 -->
 
@@ -201,7 +195,6 @@ Aprovat inicialment el 12/09/2016
 |**TOTAL**|**386.940,00 €**|.+.IVA.|
 
 
-Aprovat inicialment el 12/09/2016
 
 <!-- pàgina 9 -->
 
@@ -223,7 +216,6 @@ Aprovat inicialment el 12/09/2016
 |||22.068,10|100,00|100,00|18,00|386.940,00|
 
 
-Aprovat inicialment el 12/09/2016
 
 <!-- pàgina 10 -->
 
@@ -597,7 +589,6 @@ GENER 2016
 
 CAP DE BOL 5 . CAP DE BOL
 
-Aprovat inicialment el 12/09/2016
 
 <!-- pàgina 14 -->
 
@@ -706,7 +697,6 @@ GENER 2016
 
 4
 
-Aprovat inicialment el 12/09/2016
 
 <!-- pàgina 15 -->
 
@@ -799,5 +789,4 @@ GENER 2016
 
 5
 
-Aprovat inicialment el 12/09/2016
 

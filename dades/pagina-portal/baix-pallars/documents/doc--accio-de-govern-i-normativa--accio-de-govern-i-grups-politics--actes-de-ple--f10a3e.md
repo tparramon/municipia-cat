@@ -71,7 +71,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 — a a
 
-Ajuntament de Baix Pallars
 
 6.- Aprovació del plec de clàusules administratives particulars i licitació de
 l'aprofitament cinegètic de l'APC L- 10.602 "Ancs i Sellui",
@@ -132,7 +131,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 Es presenta als membres de la Corporació la relació de Decrets d'Alcaldia dictats
 des de la darrera sessió plenària, la qual ha estat lliurada juntament amb la
@@ -192,7 +190,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 en l'arrebossat de la paret del i refere la tanca deteriorada del mateix , del
 nucli de
@@ -257,7 +254,6 @@ Puede ejercer sus derechos de acceso, rectificació, cancetación y aposición, 
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 TERCER.- APROVACIÓ DE LA RENÚNCIA DE LES ACTUACIONS INCLOSES EN
 EL PUOSC 20411 1 2012.
@@ -313,7 +309,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 de les anualitat 2011 i 2012 esmentades, es creu necessari acordar la renúncia a
 les mateixes destinant el 5090 de la subvenció inicialment atorgada al pagament de
@@ -375,7 +370,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 Primer.- Aprovar la memòria del projecte de "Neteja dels pobles i desbrossada de
 camins al Terme Municipat de Baix Pallars".
@@ -435,7 +429,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 ACORDEN:
 
@@ -494,7 +487,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 Tercer.- Notificar la present Resolució a la Sra. Anna Servent Grau i al Sr. Jordi
 Canut Bartra, pel seu coneixement i als efectes oportuns.
@@ -555,7 +547,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-Ajuntament de Baix Pallars
 
 — — Tipus de caça: caça major i menor,
 
@@ -623,7 +614,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-Ajuntament de Baix Pallars
 
 Vuitena.- Presentació d'ofertes i documentació administrativa.
 
@@ -692,7 +682,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 12 -->
 
-Ajuntament de Baix Pallars
 
 SOBRE 4B9
 OFERTA ECONÒMICA
@@ -765,7 +754,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 13 -->
 
-Ajuntament de Baix Pallars
 
 Tretzena.- Garanties.
 
@@ -834,7 +822,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 TL
 
-Ajuntament de Baix Pallars
 
 Natural de la Generalitat de Catalunya, tes quals quedaran exposades juntament amb els
 corresponents plecs de clàusules, a la secretaria de la corporació, durant el període de
@@ -902,7 +889,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 15 -->
 
-Ajuntament de Baix Pallars
 
 la fegislació continguda en el Text refós de la Llei de contractes del sector públic, aprovat pel
 Reial decret legislatiu 3/2011, de 14 de novembre, i les seves disposicions de
@@ -964,7 +950,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 16 -->
 
-Ajuntament de Baix Pallars
 
 (Únicament caldrà emplenar tes caselles que correspongui amb una X)
 
@@ -1089,7 +1074,6 @@ Puede sjercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 a
 
-Ajuntament de Baix Pallars
 
 inicial definitiva
 2 Despeses corrents en béns 126.787,88 11.000,00 137.787,88
@@ -1148,7 +1132,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 19 -->
 
-Ajuntament de Baix Pallars
 
 Enguany celebrem 5 anys de la primera consulta popular a Arenys de Munt, un fet
 que ens va fer adonar que aquesta via era possible, i que va evidenciar que hi havia
@@ -1209,7 +1192,6 @@ Puede ejorcer sus derechos de acceso, rectificación, cancetación y oposición,
 
 <!-- pàgina 20 -->
 
-Ajuntament de Baix Pallars
 
 consulta que hem demanat i que ens hem compromès a tirar endavant els
 ajuntaments catalans de forma reiterada.
@@ -1271,7 +1253,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 21 -->
 
-Ajuntament de Baix Pallars
 
 9.2.- El Sr. Jaume Montaner Capdevila, regidor del grup CIU, pregunta sobre la
 possibilitat de demanat un ajut Leader pel Llac de Montcortés,

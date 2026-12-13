@@ -77,7 +77,6 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 PRIMER.- Acceptar la reversió de la concessió a l’Ajuntament  del nínxol núm. ... del cementiri municipal. 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -101,7 +100,6 @@ Vist el comunicat dels Serveis Funeraris de la Mancomunitat La Plana comunicant 
 
 Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’Alcaldia i el Ple d’aquest Ajuntament, la Junta de Govern Local acorda per unanimitat: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -125,7 +123,6 @@ Atès que la competència de contractar és de  L’Ajuntament de Balenyà quan 
 
 Vist que d’acord amb el que determinen els articles 118 i 131.3 de la Llei 9/2017 de 8 de novembre, de contractes del sector públic (en endavant LCSP9, en els contractes 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -147,7 +144,6 @@ Un cop efectuada la declaració d’urgència a què es refereix l’article 83 
 
 Vist que en data 17 d’octubre la Mesa de contractació reunida a la seu de l’Ajuntament de Balenyà va procedir a l’obertura del sobre de la documentació administrativa de la licitació per a la contractació mitjançant procediment obert pel subministrament, muntatge i instal·lació de plaques fotovoltaiques per autoconsum a cobertes de dos edificis d’ús municipal a Balenyà, presentant-se les següents empreses: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -171,7 +167,6 @@ VISIO SOLAR SL ( **<u>PEL LOT NÚMERO 2</u>** ).
 
 Vist que tal i com preveuen els plecs i l’article 149 de la LCSP, requerim a l’empresa VISIO SOLAR S.L perquè justifiqui i desglossi raonadament i detalladament el baix nivell 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -181,15 +176,12 @@ Vist que l’empresa presenta la documentació justificativa i en sessió de 30 
 
 Vist que la Mesa de contractació tal i com preveu la Llei de contractes accepta l’oferta i fa la classificació de les empreses presentades per elevar-ho posteriorment a la Junta de Govern, quedant de la següent manera: 
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 8 -->
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 9 -->
 
-Plaça Josep Espona s/n– 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
 
 <!-- pàgina 10 -->
 

@@ -40,7 +40,6 @@ _Ajuntament Alfara de Carles_
 
 <!-- pàgina 2 -->
 
-_Ajuntament Alfara de Carles_ 
 
 
 |**Data**|**Acte**|
@@ -65,7 +64,6 @@ _Ajuntament Alfara de Carles_
 
 <!-- pàgina 3 -->
 
-_Ajuntament Alfara de Carles_ 
 
 
 |**Data**|**Acte**|
@@ -154,7 +152,6 @@ _Ajuntament Alfara de Carles_
 
 <!-- pàgina 7 -->
 
-_Ajuntament Alfara de Carles_ 
 
 
 |**Data**|**Acte**|
@@ -177,7 +174,6 @@ _Ajuntament Alfara de Carles_
 
 <!-- pàgina 8 -->
 
-_Ajuntament Alfara de Carles_ 
 
 
 |**CO**|**Acte**|
@@ -200,7 +196,6 @@ _Ajuntament Alfara de Carles_
 
 <!-- pàgina 9 -->
 
-_Ajuntament Alfara de Carles_ 
 
 
 |**Data**|**Acte**|

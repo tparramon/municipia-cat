@@ -58,7 +58,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 Desenvolupament de la sessió:
 
@@ -113,7 +112,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 destinar, en primer lloc el superàvit a absorbir, si s'escau, despeses pendents d'aplicar al
 pressupost i a continuació, a finançar inversions financerament sostenibles sempre amb
@@ -165,7 +163,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 Import màxim d'Inversió financerament sostenible
 
@@ -211,7 +208,6 @@ són:
 ler. Finançar inversions sempre que al llarg de la vida útil de la inversió aquesta sigui
 financerament sostenible, per la quantitat de 100.000,00 €.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentúbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -219,7 +215,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 20n. Amortitzar operacions d'endeutament que estiguin vigents, per la quantitat de
 50.905,62 €.
@@ -271,7 +266,6 @@ La Secretària Vist ipla
 
 Somino Laguia
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentdabaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.

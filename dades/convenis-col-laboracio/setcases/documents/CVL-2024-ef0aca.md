@@ -129,7 +129,6 @@ Mali)
 
 EF)
 
-I Consell Comarcal
 a del Ripollès
 
 (2)
@@ -174,8 +173,6 @@ d'autorització d'abocament d'aigues residuals directament o indirecta a la xarx
 prohibicions i limitacions d'abocaments, les funcions d'inspecció, control i sanció als usuaris, i
 els programes de reducció de la contaminació.
 
-Consell Comarcal del Ripollès - NIF: P67/00004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54 : ccripollesQripolles.cat
 
 <!-- pàgina 4 -->
 
@@ -183,7 +180,6 @@ Mali)
 
 EF)
 
-I Consell Comarcal
 a del Ripollès
 
 (2)
@@ -227,8 +223,6 @@ A tal efecte, l'Agència Catalana de l'Aigua atribueix anualment la corresponent
 recursos al Consell Comarcal del Ripollès, que garanteix el finançament de les actuacions
 objecte d'aquest conveni.
 
-Consell Comarcal del Ripollès - NIF: P67/00004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54 : ccripollesQripolles.cat
 
 <!-- pàgina 5 -->
 
@@ -236,7 +230,6 @@ Mali)
 
 EF)
 
-I Consell Comarcal
 a del Ripollès
 
 (2)
@@ -283,8 +276,6 @@ la data de finiment, la voluntat de no prorrogar la vigència.
 - . L'aprovació de modificacions normatives que contradiguin l'essència del present
 conveni o per qualsevol circumstància que impossibiliti l'acompliment del seu objecte.
 
-Consell Comarcal del Ripollès - NIF: P67/00004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54 : ccripollesQripolles.cat
 
 <!-- pàgina 6 -->
 
@@ -292,7 +283,6 @@ Mali)
 
 EF)
 
-I Consell Comarcal
 a del Ripollès
 
 (2)
@@ -343,14 +333,11 @@ i, si escau, oposició, mitjançant un escrit, acompanyat de fotocòpia del DNI,
 document identificatiu equivalent, a presentar a través del Registre d'Entrada de cadascuna de
 les entitats. En cas d'estimar una vulneració del dret a la protecció de dades, podrà presentar
 
-Consell Comarcal del Ripollès - NIF: P67/00004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54 : ccripollesQripolles.cat
 
 <!-- pàgina 7 -->
 
 vai
 
-I Consell Comarcal
 a del Ripollès
 
 una reclamació, en primer lloc, davant del Delegat de Protecció de dades corresponent (en el
@@ -382,5 +369,3 @@ interpretació i compliment, se sotmetran a la jurisdicció contenciosa administ
 
 len prova de conformitat, les parts signen aquest document i a un sol efecte
 
-Consell Comarcal del Ripollès - NIF: P67/00004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 : FAX 972 70 26 54 : ccripollesQripolles.cat

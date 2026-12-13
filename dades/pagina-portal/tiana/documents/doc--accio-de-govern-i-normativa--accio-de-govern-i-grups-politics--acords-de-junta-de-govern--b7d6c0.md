@@ -48,7 +48,6 @@ ________________<br><!-- End of picture text -->
 
 <!-- pàgina 2 -->
 
-JGL070520 
 
 # **1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ** 
 
@@ -76,7 +75,6 @@ No n’hi ha.
 
 <!-- pàgina 3 -->
 
-JGL070520 
 
 - Autoritzar a càrrec de l’aplicació pressupostària 2310-48011 “Ajuts Socials Habitatge”, una despesa de 324,55 euros per l'ajut de subministraments. (Exp. 1005/20) 
 
@@ -102,7 +100,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 4 -->
 
-JGL070520 
 
 - 95,06 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
@@ -129,7 +126,6 @@ L’execució efectiva de les obres resta subjecta a què la normativa regulador
 
 <!-- pàgina 5 -->
 
-JGL070520 
 
 **- Exp. 900/20.-** Autoritzar a xxx, en representació de xxx, per realitzar a la finca sita a la Ronda d'Ernest Lluch, xxx, obres consistents en la construcció d'una piscina, segons projecte presentat. 
 
@@ -159,7 +155,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 6 -->
 
-JGL070520 
 
 - 96,76 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost). 
 
@@ -186,7 +181,6 @@ El dipòsit previ serà retingut com a garantia. El termini per efectuar la repo
 
 <!-- pàgina 7 -->
 
-JGL070520 
 
 De conformitat amb l’establert a l’Ordenança Fiscal núm. 23, reguladora de la Taxa per Llicències Urbanístiques, s’aprova la següent liquidació: 
 
@@ -215,7 +209,6 @@ El dipòsit previ serà retingut com a garantia. El termini per efectuar la repo
 
 <!-- pàgina 8 -->
 
-JGL070520 
 
 Tècnica Agrícola, per realitzar a la finca sita al Passeig de la Vilesa, xxx treballs consistents en la tala d'un arbre un pi (Pinus halepensis). 
 
@@ -247,7 +240,6 @@ L’execució efectiva de les obres resta subjecta a què la normativa regulador
 
 <!-- pàgina 9 -->
 
-JGL070520 
 
 cas, amb subjecció a les limitacions o requisits que la referida normativa imposi. 
 
@@ -276,7 +268,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 10 -->
 
-JGL070520 
 
 - 140 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). 
 
@@ -304,7 +295,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 11 -->
 
-JGL070520 
 
 - 19,90 euros per l'import de la taxa per l'expedició de llicències d'obres (tarifa mínima). 
 
@@ -332,7 +322,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 12 -->
 
-JGL070520 
 
 L’execució efectiva de les obres resta subjecta a què la normativa reguladora o complementària de l’estat d’alarma  ho autoritzi o, en el seu cas, amb subjecció a les limitacions o requisits que la referida normativa imposi. 
 
@@ -362,7 +351,6 @@ Vist l’ informe dels serveis tècnics municipals on es justifica la necessitat
 
 <!-- pàgina 13 -->
 
-JGL070520 
 
 Atès que no s’ altera el seu objecte als efectes de no sobrepassar els límits màxims de la contractació menor, s’ acorda. 
 
@@ -390,7 +378,6 @@ Atès que durant aquest període s’ha portat a terme una selecció de personal
 
 <!-- pàgina 14 -->
 
-JGL070520 
 
 Atès que es preveu que la situació canviï a partir de les fases previstes del retorn a la nova normalitat que obligarà a una tasca de control sobre el desenvolupament d’activitats autoritzades d’acord amb les limitacions imposades, es fa imprescindible disposar d’un enginyer/a que comenci l’exercici de llurs funcions a partir del dia 11 de maig, data prevista per a l’inici d’una nova fase de retorn a la normalitat. 
 
@@ -414,7 +401,6 @@ Atès que el Sr. XXX ocupa interinament la plaça de peó de la brigada i que ha
 
 <!-- pàgina 15 -->
 
-JGL070520 
 
 Atès que des del 13 de gener de 2020 l’empleat Sr. XXX es troba de baixa d’IT , per raons de preservar la salut laboral del Sr. XXX, és possible la seva adscripció funcional al lloc de treball del Sr. XXX (Conserge instal·lacions esportives). 
 

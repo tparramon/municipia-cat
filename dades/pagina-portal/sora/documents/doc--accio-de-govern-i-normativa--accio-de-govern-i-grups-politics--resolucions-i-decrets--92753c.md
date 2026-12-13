@@ -68,7 +68,6 @@ AJUNTAMENT DE SORA
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS Núm.: **2025/23** 
 
 **DOCUMENT** 
 
@@ -176,7 +175,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS Núm.: **2025/23** 
 
 **DOCUMENT** 
 

@@ -136,7 +136,6 @@ ella.
 L'acord d'aprovació definitiva de les Normes Subsidiàries de l'Ajuntament d'Alfara
 de Carles es publiquen al DOG núm. 2674 de 6 de juliol de 1998.
 
-AJUNTAMENT D'ALFARA DE CARLES Pàg.-2
 
 <!-- pàgina 4 -->
 
@@ -189,11 +188,9 @@ Per tals motius, el Ports son respectats i protegits pels seus habitants, i aix�
 manifesta en l'apartat B.6 "Diagnosis" del PEIN, on es qualifica el mateix amb un
 bon grau de conservació i un alt percentatge de naturalitat.
 
-AJUNTAMENT D'ALFARA DE CARLES Pàg.-3
 
 <!-- pàgina 5 -->
 
-NORMES SUBSIDIÀRIES D'ALFARA DE CARLES. ZONA DELS PORTS DE TORTOSA-BESSEIT
 
 Aquesta delimitació proposada per a la zona de Els Ports de Tortosa es troba
 excessiva i inadequada, per la qual cosa es proposen les segiients modificacions:
@@ -244,11 +241,9 @@ tres zones esmentades.
 Quart.- No es fins l'aparició del text inicial del Pla Parcial Territorial de les Terres de
 l'Ebre, que es fa públic al DOG de data 16 d'abril d'enguany, quan s'aprova
 
-AJUNTAMENT D'ALFARA DE CARLES Pàg.-4
 
 <!-- pàgina 6 -->
 
-NORMES SUBSIDIÀRIES D'ALFARA DE CARLES. ZONA DELS PORTS DE TORTOSA-BESSEIT
 
 inicialment, que es veu un text que proposa una ordenació conjunta de les zones
 incloses als Ports de Tortosa-Besseit.
@@ -300,7 +295,6 @@ AJUNTAMENT D'ALFARA DE CARLES Pàg.-$
 
 <!-- pàgina 7 -->
 
-NORMES SUBSIDIÀRIES D'ALFARA DE CARLES. ZONA DELS PORTS DE TORTOSA-BESSEIT
 
 Hi ha tres zones diferents: La del Toscar i la Vall Cervera, totes dues dintre del terme
 municipal d'Alfara, i la del Mascar, compartida amb els termes de Tortosa i
@@ -354,11 +348,9 @@ hipòtesis anteriors caldrà fer les segients actuacions:
 l.- Aixecament topogràfic pormenoritzat de cadascuna de les tres zones a escala
 1/1000, assenyalant clarament el límit del perímetre, els límits entre cada
 
-AJUNTAMENT D'ALFARA DE CARLES Pàg.-6
 
 <!-- pàgina 8 -->
 
-NORMES SUBSIDIÀRIES D'ALFARA DE CARLES. ZONA DELS PORTS DE TORTOSA-BESSEIT
 
 propietat, les edificacions existents i la condició de cadascuna d'elles (
 habitatge, magatzem, construccions auxiliars, serveis...), els espais d'ús públic,
@@ -377,5 +369,4 @@ FRA
 ERALTA I PUIG
 Arquitecte -
 
-AJUNTAMENT D'ALFARA DE CARLES Pàg.-7
 

@@ -52,7 +52,6 @@ Restar assabentats dels assumptes de tràmit següents:
 
 <!-- pàgina 2 -->
 
-JGL090519 
 
 Aula Universitària TIMO comunica composició de la nova Junta Directiva. 
 
@@ -82,7 +81,6 @@ Sol·licituds d’ocupació de via pública per a actes electorals.
 
 <!-- pàgina 3 -->
 
-JGL090519 
 
 import de 34.180,44 euros i la factura corresponent presentada, pel mateix import, per Vialitat i Serveis S.L.U. (Exp. 954/19) 
 
@@ -112,7 +110,6 @@ import de 34.180,44 euros i la factura corresponent presentada, pel mateix impor
 
 <!-- pàgina 4 -->
 
-JGL090519 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _2310-48011 “Ajuts Socials Habitatge”,_ una despesa de **400,** euros per l'ajut de lloguer 2 mesos (abril i maig). Exp. 904/19 
 
@@ -140,7 +137,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 5 -->
 
-JGL090519 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -170,7 +166,6 @@ La llicència resta condicionada a la presentació de la següent documentació:
 
 <!-- pàgina 6 -->
 
-JGL090519 
 
 els sectors d'incèndi, espais de risc especial i la ventilació de la zona de trasters ajustat a les prescripcions de la TINSTI DT7/DT8/DT9. 
 
@@ -198,7 +193,6 @@ A proposta de l’Àrea de Joventut, s’acorda:
 
 <!-- pàgina 7 -->
 
-JGL090519 
 
 1.- Aprovar el conveni de col·laboració entre l’Ajuntament i l’associació Descorxats, segons text que consta a l’expedient, anant  les despeses que es derivin a càrrec de l’aplicació pressupostària 3370-22609 “Actes i activitats joventut”. 
 

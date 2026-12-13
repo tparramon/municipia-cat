@@ -50,7 +50,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL030424 
 
 # **<mark>1.- APROVACIÓ DE L’ACTA DE LA DARRERA SESSIÓ.</mark>** 
 
@@ -86,7 +85,6 @@ JGL030424
 
 <!-- pàgina 3 -->
 
-JGL030424 
 
 **<mark>Tercer.</mark>** <mark>Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -124,7 +122,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 4 -->
 
-JGL030424 
 
 **<mark>Primer.</mark>** <mark>Adjudicar el contracte menor contracte menor – per a la recol·locació de càmeres de seguretat i connexió elèctrica c/Camí dalt d'Alella amb c/Sant Cebrià, a favor de PARADIS BLAU, S.L. , per un import de 750,20€ euros IVA inclòs, de conformitat amb l’oferta presentada per registre en data 21 de març amb registre núm. 2024-E-RE-1300.</mark> 
 
@@ -160,7 +157,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 5 -->
 
-JGL030424 
 
 <mark>aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 , de 20 de juny, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -192,7 +188,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 6 -->
 
-JGL030424 
 
 # **<mark>6.- EXPEDIENT 974/2024. DESPESA ESPECTACLE DIA MUNDIAL DEL CIRC.</mark>** 
 
@@ -230,7 +225,6 @@ JGL030424
 
 <!-- pàgina 7 -->
 
-JGL030424 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -268,7 +262,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 8 -->
 
-JGL030424 
 
 **<mark>Quart.</mark>** <mark>Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures : AD 2024-2312.</mark> 
 
@@ -306,7 +299,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 9 -->
 
-JGL030424 
 
 **<mark>Tercer.</mark>** <mark>Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -346,7 +338,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL030424 
 
 <mark>XXX9474XX , amb càrrec a l’aplicació pressupostària de despesa “Programació Estable (Dansa, música, teatre i cine)” 3340 22609 de l’exercici vigent.</mark> 
 

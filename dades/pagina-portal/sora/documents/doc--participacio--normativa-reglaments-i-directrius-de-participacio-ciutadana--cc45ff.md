@@ -34,7 +34,6 @@ Codi per a validació: **EYT75-8CQPL-CS3T5 Pàgina 1 de 18**
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** REGLAMENT (TD01-014): **REGLA_PARTICIPACIÓ CIUTADANA_23052025** 
 
@@ -98,7 +97,6 @@ Codi per a validació: **EYT75-8CQPL-CS3T5 Pàgina 2 de 18**
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** REGLAMENT (TD01-014): **REGLA_PARTICIPACIÓ CIUTADANA_23052025** 
 
@@ -137,7 +135,6 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** REGLAMENT (TD01-014): **REGLA_PARTICIPACIÓ CIUTADANA_23052025** 
 
@@ -160,13 +157,11 @@ AJUNTAMENT DE SORA
 
 Ens trobem en temps de canvis constants a escala econòmica, tecnològica i social. La introducció de les noves tecnologies en tots els àmbits de la vida, la crisi ecològica que despunta, la sortida de la crisi econòmica i política de l’any 2008 i, més recentment, la crisi sanitària mundial derivada de la COVID-19, són fets que estan afectant la manera com la ciutadania i l’administració pública es relacionen: la ciutadania ha d’integrar tots aquests canvis amb rapidesa i les administracions, per la seva banda, les han de gestionar amb molta pressió. Aquesta adaptació de les administracions a les noves necessitats i maneres de fer s'està portant a terme relaxant les estructures de decisió i adoptant mesures bottom up (de baix a dalt), cosa que permet la resolució conjunta de problemes i la definició d’una agenda comuna, definint les prioritats en col·laboració entre el conjunt de la ciutadania i les administracions. Les administracions locals, com a administració pública més propera a la ciutadania, es veuen afectades per les ràpides i constants transformacions a escala econòmica, tecnològica i social que està vivint el món actual. Nous reptes de futur que fan necessària una revisió a fons i constant dels instruments, dels mètodes i, per descomptat, dels objectius i finalitats de les polítiques públiques i, per tant, de les polítiques de participació ciutadana. Els ajuntaments, més enllà de la prestació de serveis, tenen la responsabilitat de garantir el benestar de les veïnes i veïns i, per això, han de tenir en compte els interessos agregats de les persones que formen part del municipi, reconeixent les diversitats (funcionals, d’origen, de gènere, d’edat, etc.). Estem doncs, davant l’oportunitat de revisar els instruments de participació ciutadana adaptant-los a la nova governança, que es basa en la interrelació entre els organismes de govern i la societat civil, així com en una creixent capacitat dels agents socials d’intervenir en la definició dels objectius polítics. No podem deixar de banda, tampoc, el marc definit per la política supranacional que també influeix i determina la política municipal: l’horitzó de l’Agenda Urbana Europea, els Objectius de Desenvolupament Sostenible i l’Agenda Urbana Local ofereixen el context estratègic per emmarcar la participació ciutadana, atesos els reptes i els criteris que exigeix la nova governança. És per això que l’Ajuntament vol contribuir impulsant experiències de participació ciutadana i vol avançar de manera continuada en millorar els sistemes de participació. Ens trobem doncs, en el marc adequat per definir quins són els principals reptes de futur, tot analitzant les fortaleses, les oportunitats i els aspectes a millorar: aquest reglament té en un dels seus principals objectius fer racional i ordenar aquesta enorme complexitat per respondre reptes presents i futurs. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 4
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** REGLAMENT (TD01-014): **REGLA_PARTICIPACIÓ CIUTADANA_23052025** 
 
@@ -203,13 +198,11 @@ El concepte està inspirat en els principis generals de l'anomenat govern obert,
 
 -SECCIÓ I. Consultes populars no referendàries de caràcter sectorial. -SECCIÓ II. Dret de petició. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 5
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** REGLAMENT (TD01-014): **REGLA_PARTICIPACIÓ CIUTADANA_23052025** 
 
@@ -256,13 +249,11 @@ Aquest Reglament no pretén reiterar la redacció dels aspectes que ja estan con
 
 1. Les formes de participació s'han d'adequar als principis de transparència, publicitat, claredat, accés a la informació, neutralitat institucional, primacia de l'interès col·lectiu, inclusió, protecció de dades de caràcter personal i rendició de comptes. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 6
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** REGLAMENT (TD01-014): **REGLA_PARTICIPACIÓ CIUTADANA_23052025** 
 
@@ -303,13 +294,11 @@ El document ha estat signat per :
 
 1. L'Ajuntament impulsarà, dintre de les possibilitats i recursos de cada moment, mecanismes i instruments que permetin la interrelació amb la ciutadania, preferentment amb l'ús de mitjans electrònics i les tecnologies de la informació i la comunicació, sense perjudici del dret de les persones físiques no especialment obligades a la utilització de mitjans digitals, a 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 7
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** REGLAMENT (TD01-014): **REGLA_PARTICIPACIÓ CIUTADANA_23052025** 
 
@@ -354,13 +343,11 @@ relacionar-se personalment o a accedir als serveis i mitjans que permetin la sev
 
 ## **SECCIÓ I. Consultes populars no referendàries de caràcter sectorial** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 8
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** REGLAMENT (TD01-014): **REGLA_PARTICIPACIÓ CIUTADANA_23052025** 
 
@@ -407,13 +394,11 @@ Codi per a validació: **EYT75-8CQPL-CS3T5 Pàgina 9 de 18**
 
 1. Les **consultes populars** es poden promoure per iniciativa institucional o per iniciativa ciutadana. S’entén per iniciativa institucional la consulta 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 9
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** REGLAMENT (TD01-014): **REGLA_PARTICIPACIÓ CIUTADANA_23052025** 
 
@@ -452,13 +437,11 @@ promoguda pel Ple municipal, mitjançant acord adoptat per majoria simple, a pro
 
 - b. El termini de **recollida de signatures és de vint dies** . Els terminis computen a partir de la data de notificació de l'admissió a tràmit. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 10
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -507,13 +490,11 @@ SIGNATURES
 
 La iniciativa ciutadana és un mecanisme mitjançant el qual la ciutadania intervé per promoure una determinada actuació d’interès general i de competència municipal. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 11
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** REGLAMENT (TD01-014): **REGLA_PARTICIPACIÓ CIUTADANA_23052025** 
 
@@ -568,13 +549,11 @@ a. Afectar, limitar o restringir els drets i les llibertats fonamentals. b. Esta
 
 ## **SECCIÓ V. Sessions públiques** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 12
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** REGLAMENT (TD01-014): **REGLA_PARTICIPACIÓ CIUTADANA_23052025** 
 
@@ -619,13 +598,11 @@ El document ha estat signat per :
 
 ### **Article 16. Definició i funcions** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 13
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** REGLAMENT (TD01-014): **REGLA_PARTICIPACIÓ CIUTADANA_23052025** 
 
@@ -676,13 +653,11 @@ Les funcions dels consells sectorials es defineix en el reglament específic de 
 
 ## **SECCIÓ I. Disposicions generals** 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 14
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** REGLAMENT (TD01-014): **REGLA_PARTICIPACIÓ CIUTADANA_23052025** 
 
@@ -723,13 +698,11 @@ Codi per a validació: **EYT75-8CQPL-CS3T5 Pàgina 15 de 18**
 
 4. Hi poden també participar les entitats, organitzacions i persones jurídiques en general amb independència de la seva forma o estatut jurídic, en interès propi o d'altres persones, així com les plataformes, xarxes o altres formes d'acció col·lectiva que, tot i no tenir personalitat jurídica, constitueixen de facto una font d'influència organitzada. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 15
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** REGLAMENT (TD01-014): **REGLA_PARTICIPACIÓ CIUTADANA_23052025** 
 
@@ -778,13 +751,11 @@ Avaluació i retiment de comptes.
 
 1. La convocatòria d’aquests processos ha d’establir un termini perquè les persones que poden participar realitzin les seves aportacions i propostes, que no pot ser inferior en cap cas a un mes. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 16
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** REGLAMENT (TD01-014): **REGLA_PARTICIPACIÓ CIUTADANA_23052025** 
 
@@ -829,13 +800,11 @@ El document ha estat signat per :
 
 2. Allò establert en aquesta secció és d’aplicació supletòria a totes les modalitats participatives regulades en aquest reglament, o a altres que es puguin crear o implementar institucionalment o a iniciativa ciutadana. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 17
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** REGLAMENT (TD01-014): **REGLA_PARTICIPACIÓ CIUTADANA_23052025** 
 
@@ -876,7 +845,6 @@ ESTAT
 
 <mark>Aquest Reglament entrarà vigor una vegada sigui publicat completament el seu text en el Butlletí Oficial de la Província i hagi transcorregut el termini de quinze dies hàbils previst a l’article 65.2 de la Llei 7/1985, Reguladora de les Bases de Règim Local.</mark> 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 18
 

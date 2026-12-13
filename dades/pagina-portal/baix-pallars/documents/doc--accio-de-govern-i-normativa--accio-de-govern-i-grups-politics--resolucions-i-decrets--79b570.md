@@ -80,7 +80,6 @@ Puede ejercer sus derechos de acceso, rectiticación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 Segons l'article 68 de la Llei 3/2012 (Modificació de l'article 206 del text refós de la
 Llei d'Urbanisme) i articles de la subsecció segona del Decret 64/2014, de 13 de
@@ -152,7 +151,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 a terme, o efectui la comunicació requerida o, si s'escau, ajusti les obres o les actuacions al
 contingut del títol administratiu atorgat o de la comunicació prèvia efectuada, llevat que
@@ -224,7 +222,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 En tot cas, s'ha d'advertir de les mesures de restauració de la realitat física alterada i l'ordre
 jurídic vulnerat que es podrien adoptar en el cas que l'acte no sigui jegalitzable o no es
@@ -289,7 +286,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 obres executades i la reposició dels terrenys al seu estat inicial, a càrrec de la
 persona interessada i s'impediran definitivament els usos a què podrien donar lloc.

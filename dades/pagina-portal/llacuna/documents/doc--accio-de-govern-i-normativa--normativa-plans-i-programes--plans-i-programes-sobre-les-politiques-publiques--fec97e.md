@@ -42,7 +42,6 @@ _Porta Cabot, S.L: Sergi Fernàndez, Oriol Valls, Álvaro Alonso, Marta Dalmau, 
 
 <!-- pàgina 3 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 # **Índex** 
 
@@ -87,7 +86,6 @@ _Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol
 
 <!-- pàgina 4 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 # 1. Introducció 
 
@@ -109,7 +107,6 @@ Aquesta iniciativa és fruit d’una necessitat detectada entre el jovent del mu
 
 <!-- pàgina 5 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 L’elaboració de la diagnosi pel futur _Pla Local de Joventut de La Llacuna 2022-2025_ va deixar molt clar que pràcticament la totalitat dels i les joves demanden d’un espai de trobada propi. En aquell moment, es va creure oportú treballar per oferir un espai d’oci al municipi amb clara tendència juvenil a l’antic Escorxador municipal, un espai que fins ara ha estat al servei de les entitats del municipi. 
 
@@ -129,7 +126,6 @@ Aquest informe es presenta com un recull dels resultats de tot el procés amb la
 
 <!-- pàgina 6 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 El present _Pla d’Usos_ , doncs, incorpora una anàlisi del servei de Joventut, els resultats del procés participatiu (jornades participatives, entrevista i qüestionari en línia) i, finalment, un recull que incorpora diferents propostes a valorar des del consistori en la gestió del nou equipament juvenil. Resulta d’especial interès la proposta de reglament i la declaració responsable que s’inclou en aquest pla, les quals facilitaran el model de cogestió de l’antic espai de l’Escorxador. 
 
@@ -139,7 +135,6 @@ Cal esmentar que aquest _Pla d’Usos_ no s’ha elaborat en un context de norma
 
 <!-- pàgina 7 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 # 2.  Metodologia i desenvolupament del procés 
 
@@ -160,7 +155,6 @@ Aquest projecte es basa en uns principis metodològics que regiran el procés d�
 
 <!-- pàgina 8 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 - **Potencial transformador:** Impulsant polítiques de joventut que apostin per l’apoderament i el pensament crític de les persones joves, com també valorant les iniciatives ja existents que es creïn. 
 
@@ -181,7 +175,6 @@ C. Confecció d’un _Pla d’Usos_ en relació amb el nou espai juvenil, el qua
 
 <!-- pàgina 9 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 ## **2.3. Anàlisi del servei** 
 
@@ -209,7 +202,6 @@ Tal com es va definir al Pla de Treball inicial que es va consensuar amb la tèc
 
 <!-- pàgina 10 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 aquest informe una anàlisi de les respostes obtingudes en el qüestionari fet per l’Ajuntament i que guarden relació amb l’equipament juvenil. 
 
@@ -225,7 +217,6 @@ Una segona sessió s’adreçava al grup de joves que han portat la iniciativa d
 
 <!-- pàgina 11 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 **Imatge 1. Fotografia extreta d’una de les sessions participatives (19/06/2021)** 
 
@@ -243,7 +234,6 @@ _Font: Tècnica Compartida de Joventut_
 
 <!-- pàgina 12 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 ## **2.7. Redacció de l’informe de recomanacions** 
 
@@ -267,7 +257,6 @@ L’última fase de la intervenció és la fase de recollida de conclusions a pa
 
 <!-- pàgina 13 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 # 3. Anàlisi del servei de Joventut 
 
@@ -295,7 +284,6 @@ _Font: Informació proporcionada per l’Ajuntament de La Llacuna_
 
 <!-- pàgina 14 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 A la vegada, aquests objectius generals estan desenvolupats en eixos estratègics, els quals es varen elaborar a partir de tota la informació extreta durant les fases de _Diagnosi_ de la realitat juvenil. Els eixos estratègics plantejats en el _Pla_ són els següents: 
 
@@ -319,7 +307,6 @@ _Font: Informació proporcionada per l’Ajuntament de La Llacuna_
 
 <!-- pàgina 15 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 Els eixos estratègics constitueixen la base sobre la qual es desenvolupen una sèrie de projectes de futur, els quals formen la part operativa del PLJ. A continuació es recullen el conjunt d’actuacions previstes pels 4 anys de vigència del _Pla_ , agrupades en 6 àmbits: 
 
@@ -360,7 +347,6 @@ Els eixos estratègics constitueixen la base sobre la qual es desenvolupen una s
 
 <!-- pàgina 16 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 ||Impuls d’una Comissió Juvenil de Festes|
 |---|---|
@@ -395,7 +381,6 @@ _Font: Informació proporcionada per l’Ajuntament de La Llacuna_
 
 <!-- pàgina 17 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 ## **3.3. Recursos econòmics** 
 
@@ -435,7 +420,6 @@ Al següent mapa, el punt vermell marca la ubicació concreta de l’equipament 
 
 <!-- pàgina 18 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 **Mapa 1. Situació de l’antic Escorxador al municipi de La Llacuna.** 
 
@@ -453,7 +437,6 @@ _Font: Elaboració pròpia_
 
 <!-- pàgina 19 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 **Imatges 4 i 5. Passadís i armariets de l’antic Escorxador** 
 
@@ -464,7 +447,6 @@ _Font: Elaboració pròpia_
 
 <!-- pàgina 20 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 # 4.   Resultats del procés participatiu 
 
@@ -493,7 +475,6 @@ La primera entrevista es va realitzar el 21 de juny amb la presidenta del CRABA,
 
 <!-- pàgina 21 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 ||-Pot ser molt positiu perquè és una reivindicació de fa<br>molt de temps.|
 |---|---|
@@ -525,7 +506,6 @@ _Font: Segona Entrevista_
 
 <!-- pàgina 22 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 ### **4.1.3. Tercera Entrevista: regidor de Joventut** 
 
@@ -549,7 +529,6 @@ _Font: Tercera Entrevista_
 
 <!-- pàgina 23 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 ## **4.2. Sessions participatives** 
 
@@ -567,7 +546,6 @@ La sessió es va estructurar, primerament, amb una presentació sobre el project
 
 <!-- pàgina 24 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 **Taula 8. Guió de la sessió (** **_Alumnes de 5è i 6è de primària_ )** 
 
@@ -600,7 +578,6 @@ Els i les joves varen ser molt creatius a l’hora de participar en el debat. É
 
 <!-- pàgina 25 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 |_Serveis_|-Sala d’estudi<br>-Lloc de trobada|
 |---|---|
@@ -620,7 +597,6 @@ A continuació es troben dues fotos de les cartolines que varen emplenar:
 
 <!-- pàgina 26 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 
 _Font: Elaboració pròpia_ 
@@ -635,7 +611,6 @@ La sessió es va estructurar de la següent manera. Els primers minuts es varen 
 
 <!-- pàgina 27 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 **Taula 10. Guió de la sessió (** **_Comissió Jove_ )** 
 
@@ -666,7 +641,6 @@ _Elaboració pròpia_
 
 <!-- pàgina 28 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 La relació malmesa entre Ajuntament i jovent contribueix a fer que el procés generi dubtes en el col·lectiu de joves. Creuen que des del consistori es poden posar dificultats, i que quan passi alguna cosa, els hi retiraran el local. No els hi agradarà ni que es begui ni que es fumi. Tampoc que estiguin fins tard a l’equipament o amb el volum de la música alt. Així, els problemes de l’autogestió seran difícils de gestionar. A més, temen que la neteja del local generi malentesos amb l’Ajuntament. 
 
@@ -680,7 +654,6 @@ Respecte de l’edat dels usuaris i qui pot participar de l’espai, es mantenen
 
 <!-- pàgina 29 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 S’accepta que des de l’Ajuntament es puguin realitzar dinàmiques, tallers, etc. A la vegada, s’assumeix un canal de comunicació estable amb l’Ajuntament per gestionar els possibles conflictes que puguin sorgir al voltant del local. Tot amb vistes a que no els hi treguin l’espai. 
 
@@ -708,7 +681,6 @@ _Font: Elaboració pròpia_
 
 <!-- pàgina 30 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 Els primers minuts de la sessió es dedicaren a recapitular tot el procés que ha estat la demanda per tenir un espai propi per les persones joves de La Llacuna. Tot i que la relació entre el col·lectiu jove i l’Ajuntament havia estat complicada en els darrers anys, ara s’obria l’oportunitat de crear un bon vincle a través de l’equipament juvenil. Aquesta explicació va ser especialment útil pel grup de joves que no havien assistit a la segona sessió participativa. 
 
@@ -722,7 +694,6 @@ Es remarca que hauran d’anar amb compte amb els horaris. Així mateix, es rati
 
 <!-- pàgina 31 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 **Imatges 8 i 9. Tercera sessió participativa (09/07/2021)** 
 
@@ -733,7 +704,6 @@ _Font: Elaboració pròpia i de la tècnica de Joventut compartida_
 
 <!-- pàgina 32 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 ## **4.3. Qüestionari en línia** 
 
@@ -755,7 +725,6 @@ _Font: Elaboració pròpia a partir del qüestionari en línia_
 
 <!-- pàgina 33 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 **Gràfic 2. Quin és el teu gènere?** 
 
@@ -783,7 +752,6 @@ _Font: Elaboració pròpia a partir del qüestionari en línia_
 
 <!-- pàgina 34 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 Gairebé el 80% de les persones que han respost han nascut a partir del 1999, és a dir, tenen 22 anys o menys. A més a més, són majoritàriament dones (3 de cada 4 respostes). Tot i que el 100% dels que han contestat han nascut a Catalunya, un 37,5% viu fora de La Llacuna i hi va per algun motiu concret. 
 
@@ -805,7 +773,6 @@ _Font: Elaboració pròpia a partir del qüestionari en línia_
 
 <!-- pàgina 35 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 **Gràfic 6. Quin model de gestió t'agradaria per aquest espai?** 
 
@@ -825,7 +792,6 @@ Respecte de l’organització d’activitats més concretes (Gràfic 8), destaqu
 
 <!-- pàgina 36 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 les xerrades sobre addiccions (56,30%) i gènere i LGTBIQ+ (56,30%). Per últim, remarcar la seva voluntat de fer cursos de llengües (50,00%), cuina (50,00%) i fotografia (46,90%). 
 
@@ -847,7 +813,6 @@ _Font: Elaboració pròpia a partir del qüestionari en línia_
 
 <!-- pàgina 37 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 # 5.   Conclusions i orientacions 
 
@@ -873,7 +838,6 @@ Al llarg del present _Pla d’Usos_ s’ha evidenciat que les joves de La Llacun
 
 <!-- pàgina 38 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 Els consensos arribats durant el procés participatiu apunten que l’espai serà autogestionat per una Comissió de Joves, la qual restarà oberta a qualsevol persona jove del municipi amb interès en participar-hi. A la tercera sessió participativa, de fet, diverses joves que havien participat de forma activa en tot el procés de cessió de l’espai va firmar un document en el qual varen manifestar la seva voluntat de formar part d’aquesta Comissió Jove (Annex 5). La tècnica de Joventut ja compta amb una llista de membres que està en contacte amb el consistori i que manté la comunicació via un grup de WhatsApp. 
 
@@ -897,7 +861,6 @@ _Font: sessions participatives_
 
 <!-- pàgina 39 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 Començar un projecte d’autogestió d’un equipament juvenil és una tasca complexa, com evidencia l’antiga experiència que va tenir el municipi. Es tracta d’un camí d’aprenentatge col·lectiu per part de l’Ajuntament i per part dels i les joves que el gestionen. Aquest tipus de participació  juvenil pot esdevenir una autèntica escola cívica de participació, i com a tal, el projecte ha de desenvolupar mecanismes perquè la seva durada es perpetuí en el temps. 
 
@@ -914,7 +877,6 @@ _Font: Elaboració pròpia_
 
 <!-- pàgina 40 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 Juntament amb aquesta signatura, al llarg de la sessió els i les joves varen signar també una declaració responsable (Annex 5) en la qual exposaven haver-se llegit les normes i la seva disposició a complir-les. Aquestes declaracions es guardaran a l’Ajuntament, on més joves podran anar a demanar una còpia per tal d’entrar a la Comissió Jove. 
 
@@ -952,7 +914,6 @@ Arran del procés participatiu que s’ha dut a terme, ja siguin les sessions pa
 
 <!-- pàgina 41 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 Resulta interessant constatar que una gran part d’aquestes activitats recomanades interessen tant a les persones joves més grans del municipi com als més petits de 5è i 6è de primària, amb els que es realitzà la primera sessió participativa. 
 
@@ -970,7 +931,6 @@ També resulta molt positiu la voluntat de l’Ajuntament de cercar un nou espai
 
 <!-- pàgina 42 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 aprenguin a gestionar un espai. En un futur, el municipi disposarà d’un espai més gran on poder combinar més usos i acollir més recursos. A l’actual projecte seran principalment els i les joves, tal com varen decidir ells mateixos, els encarregats d’aportar el mobiliari necessari per poder gaudir de l’espai. Tot i així, es deixa constància de les preferències que les persones joves han mostrat al llarg del procés participatiu en relació als recursos materials que deuria tenir l’equipament juvenil, quan l’espai ho permeti: 
 
@@ -1004,7 +964,6 @@ Si tenim en compte el potencial que el jovent del municipi ha demostrat al llarg
 
 <!-- pàgina 43 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 # Annexes 
 
@@ -1024,7 +983,6 @@ També es posa sobre la taula a l’entrevista el fet que fa 15 anys es va cedir
 
 <!-- pàgina 44 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 normal que hi hagi controvèrsies, però cal confiar en ells i no retirar-los el local quan passi alguna cosa. 
 
@@ -1044,7 +1002,6 @@ Creu que està bé el procés que s’ha engegat amb l’Ajuntament en relació 
 
 <!-- pàgina 45 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 Per últim, no sembla del tot convençuda de compartir l’espai entre colles i edats diverses. Diu que el tema de la comunitat és molt _guai_ , però que les altres entitats facin el que vulguin generarà problemes. En principi no hi hauria problema amb compartir l’espai. La Comissió Jove està oberta a tothom, però es demanarà un mínim d’implicació. Implicarse per agafar estima al projecte. També s’hauria de fer una graella de neteja per mantenir l’espai endreçat. 
 
@@ -1062,7 +1019,6 @@ Creu que el jovent ha canviat i que ara és molt diferent. Tenen altres inquietu
 
 <!-- pàgina 46 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 Entre feina, festes majors d’altres municipis, estudis fora del poble, el CRABA... Des de l’Ajuntament es posarà “tota la carn a la graella”, tots els mitjans disponibles a l’abast perquè gaudeixin de l’espai. També es poden organitzar sortides _xules_ com a Portaventura o a la Patum. 
 
@@ -1078,7 +1034,6 @@ Finalitzem l’entrevista parlant que abans que acabi el mes de juliol es durà 
 
 <!-- pàgina 47 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 ## **Annex 4: Reglament de funcionament intern** 
 
@@ -1121,7 +1076,6 @@ El local és un espai **per a tota la joventut** del poble i això implica que s
 
 <!-- pàgina 48 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 persones que hi hagi al local de joves en aquell moment (veure registre). El fet que succeeixi s’avisarà pel grup de whatsapp de la Comissió Jove. 
 
@@ -1145,7 +1099,6 @@ Per part de la Comissió Jove de La Llacuna:
 
 <!-- pàgina 49 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 ## **Annex 5: Declaració responsable d’ús** 
 
@@ -1164,7 +1117,6 @@ La Llacuna, _____ de ________________ de ________
 
 <!-- pàgina 50 -->
 
-_Pla d’usos de l’equipament juvenil_ . **Ajuntament de La Llacuna** . Juliol 2021 
 
 
 **Àrea d’Educació, Esports i Joventut Oficina del Pla Jove** Recinte Mundet – Edifici Migjorn, 4a planta Harmonia, 24. 08035 Barcelona Telèfon 93 402 25 57 www.diba.cat/joventut 

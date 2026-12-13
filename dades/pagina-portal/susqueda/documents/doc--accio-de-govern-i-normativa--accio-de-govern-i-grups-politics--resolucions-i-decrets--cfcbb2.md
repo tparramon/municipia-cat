@@ -62,7 +62,6 @@ Anualitat: 2024
 
 <!-- pàgina 2 -->
 
-Última actualització 08/01/2025 13:47 
 
 |22/02/2024|2024DECR000036|Aprovació de les factures del mes de gener de 2024.|
 |---|---|---|
@@ -112,7 +111,6 @@ Anualitat: 2024
 
 <!-- pàgina 3 -->
 
-Última actualització 08/01/2025 13:47 
 
 |30/04/2024|2024DECR000080|Reconeixement de les indemnitzacions dels càrrecs electes del primer trimestre de 2024.|
 |---|---|---|
@@ -161,7 +159,6 @@ Anualitat: 2024
 
 <!-- pàgina 4 -->
 
-Última actualització 08/01/2025 13:47 
 
 |18/07/2024|2024DECR000123|Contractació serveis desbrossar la zona de St. Benet.|
 |---|---|---|
@@ -212,7 +209,6 @@ Anualitat: 2024
 
 <!-- pàgina 5 -->
 
-Última actualització 08/01/2025 13:47 
 
 |20/09/2024|2024DECR000168|Requeriment de documentació de pasde la Tramun.|
 |---|---|---|
@@ -263,7 +259,6 @@ Anualitat: 2024
 
 <!-- pàgina 6 -->
 
-Última actualització 08/01/2025 13:47 
 
 |20/11/2024|2024DECR000213|Esmena de documentació de la llicència d'obres per la rehabilitació i ampliació de C.T.|
 |---|---|---|

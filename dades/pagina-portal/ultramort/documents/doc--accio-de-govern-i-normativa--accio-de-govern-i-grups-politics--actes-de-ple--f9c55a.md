@@ -78,11 +78,8 @@ El tipus de gravamen serà el 0,85 per cent quan es tracti de béns de naturales
 
 <!-- pàgina 2 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000220 
 
 AJUNTAMENT 
 
@@ -131,11 +128,8 @@ Està exempt de pagament de l’impost, la realització de qualsevol construcci�
 
 <!-- pàgina 3 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000220 
 
 AJUNTAMENT 
 
@@ -181,11 +175,8 @@ Primer.- Modificar l’article 5.- **Quota tributària** La quota tributària a 
 
 <!-- pàgina 4 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000220 
 
 AJUNTAMENT 
 
@@ -234,11 +225,8 @@ Primer.- Aprovar inicialment  l’ordenança municipal reguladora de les mesures
 
 <!-- pàgina 5 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000220 
 
 AJUNTAMENT 
 
@@ -263,9 +251,7 @@ D’acord amb aquest marc normatiu, en l’actualitat les mesures aplicables en 
 
 ÒRGAN AJUNTAMENT 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000220 
 
 Codi Segur de Verificació: c8ea5290-a0d2-4af1-8b37-3d2fec5904fc Origen: Administració Identificador document original: ES_L01172039_2023_24355490 Data d'impressió: 12/12/2023 11:08:53 Pàgina 6 de 12 
 
@@ -308,11 +294,8 @@ Les entitats subministradores resten obligades a prestar la col·laboració nece
 
 <!-- pàgina 7 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000220 
 
 AJUNTAMENT 
 
@@ -363,11 +346,8 @@ b) Adoptar les mesures necessàries i adequades, determinant dotacions limitants
 
 <!-- pàgina 8 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000220 
 
 AJUNTAMENT 
 
@@ -428,11 +408,8 @@ b) Son infraccions greus, les accions u omissions que vulnerin les mesures i lim
 
 <!-- pàgina 9 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000220 
 
 AJUNTAMENT 
 
@@ -497,11 +474,8 @@ e) La reincidència, per la comissió en el termini d’un any de dues infraccio
 
 <!-- pàgina 10 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000220 
 
 AJUNTAMENT 
 
@@ -544,11 +518,8 @@ Aquesta Ordenança entrarà en vigor una vegada hagi estat aprovada definitivame
 
 <!-- pàgina 11 -->
 
-ÒRGAN 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2023000220 
 
 AJUNTAMENT 
 
@@ -613,9 +584,7 @@ Segon.- Obrir un període d’informació pública per un període de 30 dies pe
 
 <!-- pàgina 12 -->
 
-ÒRGAN 
 
-EXPEDIENT X2023000220 
 
 AJUNTAMENT 
 

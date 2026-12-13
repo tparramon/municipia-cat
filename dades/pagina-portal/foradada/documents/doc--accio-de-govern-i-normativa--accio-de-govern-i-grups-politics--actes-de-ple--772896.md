@@ -58,7 +58,6 @@ L’acta de la sessió anterior ha estat distribuïda entre els membres del ple 
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>DECRET NÚM. 4 de 20 de gener de 2015. Mitjançant el qual es resol atorgar a R. R. S.L.  el</u> termini d’un any i mig per a finalitzar les obres de rehabilitació d’un habitatge unifamiliar situat al carrer Tramuntana núm. 14 de Rubió de Dalt (Foradada).  El termini per a acabar les obres finalitzarà el dia 6/09/2016. 
@@ -85,7 +84,6 @@ S’adopta el compromís de mirar que cal fer al respecte i deixa a debat fins a
 
 <!-- pàgina 3 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 tot tal i com està sense donar de baixa l’emissora. 
@@ -120,7 +118,6 @@ D’acord amb l’article 4.3 de la Llei 15/2010, de 5 de juliol,  de modificaci
 
 <!-- pàgina 4 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 trimestral natural, un informe sobre el compliment dels terminis de pagament estipulats en la mateixa llei. 
@@ -159,7 +156,6 @@ Considerant que el dia 31 de desembre de 2014 es va publicar l'ORDRE AAM/387/201
 
 <!-- pàgina 5 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 _es dicten les normes per la seva presentació i els criteris de selecció d'estratègies de desenvolupament rural per a l'aplicació a Catalunya del desenvolupament local participatiu en el marc del Programa de desenvolupament rural de Catalunya 2014-2020,_ 
@@ -194,7 +190,6 @@ En qualsevol cas, el mateix Reial Decret llei 20/2012 va disposar que la mencion
 
 <!-- pàgina 6 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 anual 1,5 vegades el salari mínim interprofessional establert en el Real Decret 1888/2011, de 30 de desembre. 
@@ -217,7 +212,6 @@ Per resolució de l’alcaldia número 11 de data 5 de febrer de 2015, es va res
 
 <!-- pàgina 7 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 de març, pel que s'aprova el text refós de la Llei reguladora de les Hisendes Locals, motiu pel qual compleix l'objectiu del deute públic. 
@@ -240,7 +234,6 @@ Correspon a l'Alcaldessa, d'acord amb l'establert als art. 21.1.h) de la Llei 7/
 
 <!-- pàgina 8 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 # Per tot això, 
@@ -275,7 +268,6 @@ Es proposa dos formats i s’accepta el del logo més gran a peu de pàgina.
 
 <!-- pàgina 9 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Es sotmet a votació i s’aprova per unanimitat pels quatre membres presents en la sessió, dels cinc que legalment formen la corporació. 

@@ -49,7 +49,6 @@ Ajuntamiento de Gavet de la Conca
 
 <!-- pàgina 3 -->
 
-Plan de Medidas Antifraude 
 
 
 |ANEXO 1.-CÓDIGO ÉTICO Y DE CONDUCTA<br>37|
@@ -78,13 +77,11 @@ Plan de Medidas Antifraude
 |PLAN DE RECUPERACIÓN, TRANSFORMACIÓN Y RESILIENCIA (PRTR)<br>104|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 3
 
 <!-- pàgina 4 -->
 
-Plan de Medidas Antifraude 
 
 
 ## 1. INTRODUCCIÓN 
@@ -108,13 +105,11 @@ Este Instrumento Europeo de Recuperación, se basa en tres pilares:
 Por su parte, el artículo 3 del Reglamento (UE) 2021/241 del Parlamento Europeo y del Consejo de 12 de febrero de 2021 por el que se establece el Mecanismo de Recuperación y Resiliencia, dispone que el ámbito de aplicación del Mecanismo incluirá ámbitos de actuación de importancia europea estructurados en seis pilares, a saber: 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 4
 
 <!-- pàgina 5 -->
 
-Plan de Medidas Antifraude 
 
 
 - a) transición ecológica; 
@@ -136,13 +131,11 @@ Para lograr ese objetivo general, el objetivo específico del Mecanismo será pr
 Por su parte, la Orden HFP/1030/2021, de 29 de septiembre, por la que se configura el sistema de gestión del Plan de Recuperación, Transformación y Resiliencia, establece la obligación de toda entidad, decisora o ejecutora, que participe en la ejecución de las medidas del Plan de Recuperación, Transformación y Resiliencia de disponer de un «Plan de medidas antifraude» que le permita garantizar y declarar que, en su respectivo ámbito de actuación, los fondos correspondientes se han utilizado de conformidad con las normas aplicables, en particular, en lo que se refiere a la prevención, detección y corrección del fraude, la corrupción y los conflictos de intereses (art.6.1 Orden HFP/1030/2021). 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 5
 
 <!-- pàgina 6 -->
 
-Plan de Medidas Antifraude 
 
 
 ## 2. ÁMBITO DE APLICACIÓN Y COMPOSICIÓN 
@@ -172,13 +165,11 @@ La Unidad Antifraude de Ajuntamiento de Gavet de la Conca, estará constituida p
 Marta Bages Sabarich - Secretària-interventora Xavier Badia Verdeny - Alcalde 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 6
 
 <!-- pàgina 7 -->
 
-Plan de Medidas Antifraude 
 
 
 ### **COMPOSICIÓN DEL/DE LOS COMITÉS DE EVALUACIÓN** 
@@ -188,13 +179,11 @@ El/Los Comités de Evaluación de Ajuntamiento de Gavet de la Conca, estará/est
 Marta Bages Sabarich - Secretària-interventora Xavier Badia Verdeny - Alcalde 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 7
 
 <!-- pàgina 8 -->
 
-Plan de Medidas Antifraude 
 
 
 ## 3. CONCEPTOS 
@@ -220,13 +209,11 @@ Se consideran posibles actores implicados en el conflicto de intereses:
 - Los empleados públicos que realizan tareas de gestión, control y pago y otros agentes en los que se han delegado alguna/s de esta/s función/es. 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 8
 
 <!-- pàgina 9 -->
 
-Plan de Medidas Antifraude 
 
 
 - Aquellos beneficiarios privados, socios, contratistas y subcontratistas, cuyas actuaciones sean financiadas con fondos, que puedan actuar en favor de sus propios intereses, pero en contra de los intereses financieros de la UE, en el marco de un conflicto de intereses. 
@@ -252,13 +239,11 @@ De conformidad con el artículo 3.1 de la Directiva (UE) 2017/1371 del Parlament
 Todo acto de corrupción supone el incumplimiento consciente de la obligación de un decisor público que, en abierta deslealtad con el mandato asumido legal o contractualmente, 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 9
 
 <!-- pàgina 10 -->
 
-Plan de Medidas Antifraude 
 
 
 únicamente persigue la obtención de un beneficio particular, al margen de la ciudadanía o de los legítimos intereses de terceros. Así entendida, la corrupción pública y la corrupción en el sector privado comparten los siguientes rasgos identificadores: 
@@ -278,13 +263,11 @@ A efectos del Reglamento (CE, Euratom) nº 2988/95 del Consejo, de 18 de diciemb
 El artículo 1, apartado 2, del Reglamento (CE, Euratom) nº 2988/95 define irregularidad como «toda infracción de una disposición del Derecho comunitario correspondiente a una acción u omisión de un agente económico que tenga o tendría por efecto perjudicar al presupuesto general de las Comunidades o a los presupuestos administrados por éstas, bien sea mediante la disminución o la supresión de ingresos procedentes de recursos propios percibidos directamente por cuenta de las Comunidades, bien mediante un gasto indebido». 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 10
 
 <!-- pàgina 11 -->
 
-Plan de Medidas Antifraude 
 
 
 ### **CORRUPCIÓN** 
@@ -308,13 +291,11 @@ De acuerdo con el artículo 4 de la Directiva PIF, relativo a otras infracciones
 - Cumplimentación de una declaración de ausencia de conflicto de intereses (DACI) a los intervinientes en los procedimientos, en todo caso el responsable del órgano de contratación/concesión de subvención, el personal que redacte los documentos de licitación/bases y/o convocatorias, los expertos que evalúen las solicitudes/ofertas/propuestas, los miembros de los comités de evaluación de solicitudes/ofertas/propuestas y demás órganos colegiados del procedimiento. En caso de órganos colegiados, dicha declaración puede realizarse al inicio de la correspondiente reunión por todos los intervinientes en la misma y reflejándose en el Acta. Igualmente, establecimiento cumplimentación de la DACI como requisito a 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 11
 
 <!-- pàgina 12 -->
 
-Plan de Medidas Antifraude 
 
 
 aportar por el/los beneficiarios que, dentro de los requisitos de concesión de la ayuda, deban llevar a cabo actividades que presenten un conflicto de intereses potencial. 
@@ -342,13 +323,11 @@ aportar por el/los beneficiarios que, dentro de los requisitos de concesión de 
 - Reparto claro y segregado de funciones y responsabilidades en las actuaciones de gestión, control y pago, evidenciándose esa separación de forma clara. 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 12
 
 <!-- pàgina 13 -->
 
-Plan de Medidas Antifraude 
 
 
 - Mecanismos adecuados de evaluación del riesgo para todas las medidas gestionadas, dejando evidencia del mismo, en busca de las partes del proceso más susceptibles de sufrir fraude, y controlarlas especialmente, sobre la siguiente base: 
@@ -378,13 +357,11 @@ Cuando cualquiera de las actividades financiadas con fondos del PRTR se realice 
 - Concepto de hito y objetivo, así como los criterios para su seguimiento y acreditación del resultado. 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 13
 
 <!-- pàgina 14 -->
 
-Plan de Medidas Antifraude 
 
 
 - Etiquetado verde y etiquetado digital. 
@@ -414,13 +391,11 @@ Tales funciones se plasman en todas las fases del contrato público, teniendo en
 Esta obligación se impone en las diferentes fases del contrato a todos los intervinientes en el mismo y, de una manera especial al titular o titulares del órgano de contratación, a los que participen en la redacción de los pliegos del contrato (tanto el de cláusulas administrativas particulares como el de prescripciones técnicas), a los miembros de las mesas o juntas de contratación, a los miembros del comité de expertos o a los técnicos que elaboren los informes de valoración en el seno del contrato. 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 14
 
 <!-- pàgina 15 -->
 
-Plan de Medidas Antifraude 
 
 
 En el caso de órganos colegiados como el comité de expertos, la mesa o la junta de contratación dicha declaración se realizará, por una sola vez para cada licitación, al inicio de la primera reunión y se dejará constancia en el acta. También resulta imprescindible que el contratista presente la declaración, la cual en su caso debe aportarse en el mismo momento de la formalización del contrato o inmediatamente después. Igualmente habrá de presentarse por todos los subcontratistas. 
@@ -448,7 +423,6 @@ Ajuntamiento de Gavet de la Conca 15
 
 <!-- pàgina 16 -->
 
-Plan de Medidas Antifraude 
 
 
 - El desarrollo de indicadores de fraude (banderas rojas) y comunicación de los mismos al personal en posición de detectarlos (de utilidad para su definición, los documentos de la OLAF). 
@@ -480,13 +454,11 @@ A la mayor brevedad posible se procederá a:
 El Reglamento (UE, Euratom) 2018/1046 del Parlamento Europeo y del Consejo, de 18 de julio de 2018, sobre las normas financieras aplicables al presupuesto general de la Unión (en adelante, Reglamento Financiero) ha reforzado las medidas de protección de los intereses 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 16
 
 <!-- pàgina 17 -->
 
-Plan de Medidas Antifraude 
 
 
 financieros de la UE. Este reglamento regula el conflicto de intereses en su artículo 61, cuya redacción literal es la siguiente: 
@@ -506,13 +478,11 @@ Posibles actores implicados en el conflicto de intereses serán:
 - Los empleados públicos que realizan tareas de gestión, control y pago y otros agentes en los que se han delegado alguna/s de esta/s función/es. 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 17
 
 <!-- pàgina 18 -->
 
-Plan de Medidas Antifraude 
 
 
 - Aquellos beneficiarios privados, socios, contratistas y subcontratistas, cuyas actuaciones sean financiadas con fondos, que puedan actuar en favor de sus propios intereses, pero en contra de los intereses financieros de la UE, en el marco de un conflicto de intereses. 
@@ -536,13 +506,11 @@ En aplicación de lo dispuesto en las normas anteriores se ha elaborado este doc
    - El conflicto de intereses en la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público: 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 18
 
 <!-- pàgina 19 -->
 
-Plan de Medidas Antifraude 
 
 
 - Artículo 64: los órganos de contratación deberán tomar las medidas adecuadas para luchar contra el fraude, el favoritismo y la corrupción, y prevenir, detectar y solucionar de modo efectivo el conflicto de intereses que puedan surgir en los procedimientos de licitación. Aquellas personas o entidades que tengan conocimiento de un posible conflicto de interés deberán ponerlo inmediatamente en conocimiento del órgano de contratación. 
@@ -552,13 +520,11 @@ Plan de Medidas Antifraude
 - Artículo 336. Informes específicos sobre los procedimientos para la adjudicación de los contratos. Los órganos de contratación redactarán un informe escrito sobre cada contrato de obras, suministros o servicios o acuerdo marco, sujetos a regulación armonizada, así como cada vez que establezcan un sistema dinámico de adquisición, que incluya al menos lo siguiente: (…) i) En su caso, el conflicto de intereses detectados y las medidas tomadas al respecto. 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 19
 
 <!-- pàgina 20 -->
 
-Plan de Medidas Antifraude 
 
 
    - El conflicto de intereses en la Ley 38/2003, de 17 de noviembre, General de Subvenciones: 
@@ -572,13 +538,11 @@ Plan de Medidas Antifraude
 Las declaraciones de ausencia de conflicto de intereses se formalizarán una vez conocidos los solicitantes de las ayudas o los participantes en la licitación en el caso 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 20
 
 <!-- pàgina 21 -->
 
-Plan de Medidas Antifraude 
 
 
 de personal participante en los comités de evaluación de solicitudes o de ofertas y una vez conocidos los beneficiarios de las ayudas o el adjudicatario del contrato, en el caso del personal que haya de encargarse del seguimiento del contrato/encargo/convenio/subvención o de la gestión económica del expediente. 
@@ -598,7 +562,6 @@ Ajuntamiento de Gavet de la Conca 21
 
 <!-- pàgina 22 -->
 
-Plan de Medidas Antifraude 
 
 
 - Si surge una situación de conflicto de interés después de la presentación de la declaración inicial se deberá declarar en cuanto se tenga conocimiento de ella, abstenerse de actuar en el procedimiento y remitir el caso al superior jerárquico (ello no significa necesariamente que la declaración inicial fuera falsa). 
@@ -616,13 +579,11 @@ Se documentarán los hechos producidos y se pondrá la situación en conocimient
 Siguiendo la Guía práctica para los responsables de gestión elaborada por la Oficina Europea de Lucha contra el Fraude (OLAF), una bandera roja es un indicador de alerta de un posible fraude o corrupción. Se trata de un elemento o una serie de elementos de carácter atípico o que difieren de la actividad normal. Constituyen, por tanto, una señal de que algo se sale de lo habitual y debe examinarse con más detenimiento. 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 22
 
 <!-- pàgina 23 -->
 
-Plan de Medidas Antifraude 
 
 
 La presencia de indicadores de alerta deberá hacer que el personal y los responsables aumenten la vigilancia: deberán adoptar las medidas necesarias para confirmar o negar que existe un riesgo de conflicto de intereses. Es de suma importancia reaccionar ante estos indicadores. Los órganos de contratación, en primer lugar, y las autoridades de gestión, después, tienen la responsabilidad de despejar cualquier duda que haya suscitado la bandera roja. La existencia de una bandera roja no significa que se haya producido un fraude o que pueda producirse sino que la situación debe verificarse y supervisarse con la diligencia debida. En relación con la contratación se establecen las siguientes: 
@@ -656,7 +617,6 @@ Ajuntamiento de Gavet de la Conca 23
 
 <!-- pàgina 24 -->
 
-Plan de Medidas Antifraude 
 
 
 - Un empleado del órgano de contratación que tiene familiares que trabajan para una sociedad que puede concursar. 
@@ -692,13 +652,11 @@ Se consideran banderas rojas en estas fases del procedimiento:
 - Pocas sociedades que adquirieron la documentación de la licitación presentan ofertas, especialmente si más de la mitad abandonan. 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 24
 
 <!-- pàgina 25 -->
 
-Plan de Medidas Antifraude 
 
 
 - Sociedades desconocidas sin ningún historial obtienen el contrato. 
@@ -736,13 +694,11 @@ Son banderas rojas en estas fases:
 - Se aumentan las horas de trabajo pero no hay aumentos correspondientes de los materiales utilizados. 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 25
 
 <!-- pàgina 26 -->
 
-Plan de Medidas Antifraude 
 
 
 - Falta el contrato o la documentación que acredita una compra es inadecuada. 
@@ -776,13 +732,11 @@ Actuaciones:
 Se utilizará la herramienta incluida en el producto Centinela Gestión de proyectos63 de Lefebvre. Esta herramienta está basada en la Guía para la aplicación de medidas antifraude del 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 26
 
 <!-- pàgina 27 -->
 
-Plan de Medidas Antifraude 
 
 
 Servicio Nacional de Coordinación Antifraude y del modelo ARACHNE, que es una herramienta de evaluación del riesgo desarrollada por la Unión Europea. 
@@ -805,13 +759,11 @@ Cada uno de estos riesgos contendrá la siguiente información:
 Una vez definido el Riesgo y valorando que podría producirse en la organización, a quién afectaría y la tipología del mismo, se incluyen una serie de Indicadores que actuarían como marcadores de que el riesgo potencial se está produciendo o puede materializarse. Cada uno de estos indicadores deberá evaluarse y calcular su Riesgo Bruto, establecer controles para mitigar este riesgo y convertirlo en un Riesgo Neto y si el riesgo sigue sin ser aceptable, deberán establecerse nuevos controles con los que establecer un Riesgo Objetivo. 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 27
 
 <!-- pàgina 28 -->
 
-Plan de Medidas Antifraude 
 
 
 ### **_Riesgo bruto_** 
@@ -830,13 +782,11 @@ Para asegurar la coherencia de la evaluación, al determinar la probabilidad del
 ||_En los objetivos_: Se pone en peligro la consecución del|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 28
 
 <!-- pàgina 29 -->
 
-Plan de Medidas Antifraude 
 
 
 ||objetivo estratégico.|
@@ -864,14 +814,12 @@ Cada uno de estos controles contendrá la siguiente información:
 |**¿Qué grado de confianza**|El Comité de Evaluación debe indicar su grado de|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 
 29
 
 <!-- pàgina 30 -->
 
-Plan de Medidas Antifraude 
 
 
 |**merece la eficacia de este**|confianza en la eficacia del control para paliar el riesgo|
@@ -903,14 +851,12 @@ Con estos valores se calcula la probabilidad, el impacto y el riesgo netos.
 ||El resultado debe revisarse teniendo en cuenta los criterios<br>que se exponen a continuación, para confirmar que la<br>valoración es correcta:<br>**Valor 1**:|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 
 30
 
 <!-- pàgina 31 -->
 
-Plan de Medidas Antifraude 
 
 
 ||_En la reputación_: Impacto limitado<br>_En los objetivos_: Un trabajo adicional que supone el<br>retraso de otros procesos<br>**Valor 2**:<br>_En la reputación_: Impacto medio<br>_En los objetivos_: Se retrasa la consecución del objetivo<br>operativo<br>**Valor 3**:<br>_En la reputación_: Impacto significativo (debido, por<br>ejemplo, a que el carácter del fraude es<br>especialmente grave o a que hay varios beneficiarios<br>involucrados).<br>_En los objetivos_: Se pone en peligro la consecución del<br>objetivo operativo o se retrasa la consecución del<br>objetivo estratégico.<br>**Valor 4**:<br>_En la reputación_: Investigación oficial de las partes<br>interesadas (por ejemplo, el Parlamento) o percepción<br>negativa en los medios de comunicación<br>_En los objetivos_: Se pone en peligro la consecución del<br>objetivo estratégico.|
@@ -919,13 +865,11 @@ Plan de Medidas Antifraude
 |**Puntuación total del riesgo**<br>**(NETO)**|Se calcula automáticamente a partir de los valores del<br>impacto y de la probabilidad del riesgo.<br>Los riesgos quedan clasificados por su puntuación total:|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 31
 
 <!-- pàgina 32 -->
 
-Plan de Medidas Antifraude 
 
 
 |**De 1 a 3**: aceptable (verde)|
@@ -961,13 +905,11 @@ Con estos valores se calcula la probabilidad, el impacto y el riesgo objetivos.
 |**del riesgo**||
 
 
-Ajuntamiento de Gavet de la Conca 
 
 32
 
 <!-- pàgina 33 -->
 
-Plan de Medidas Antifraude 
 
 
 Con estos valores se calcula la probabilidad, el impacto y el riesgo objetivos. 
@@ -978,14 +920,12 @@ Con estos valores se calcula la probabilidad, el impacto y el riesgo objetivos.
 |**Probabilidad del riesgo**<br>**(OBJETIVO)**|Se calcula automáticamente, deduciendo el efecto de la<br>combinación de los controles atenuantes previstos de la<br>probabilidad del riesgo BRUTO.<br>El resultado debe revisarse teniendo en cuenta los criterios|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 
 33
 
 <!-- pàgina 34 -->
 
-Plan de Medidas Antifraude 
 
 
 ||que se exponen a continuación, para confirmar que la<br>valoración es correcta:<br>**Valor 1**: Va a ocurrir en muy pocos casos<br>**Valor 2**: Puede ocurrir alguna vez<br>**Valor 3**: Es probable que ocurra<br>**Valor 4**: Va a ocurrir con frecuencia|
@@ -999,13 +939,11 @@ Plan de Medidas Antifraude
 Con esta información la herramienta creará los informes con las Matrices de Riegos brutos, netos y objetivos. 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 34
 
 <!-- pàgina 35 -->
 
-Plan de Medidas Antifraude 
 
 
 ## 4. REFERENCIA Y CONTEXTO NORMATIVO 
@@ -1029,25 +967,21 @@ Plan de Medidas Antifraude
 - Ley 38/2003, de 17 de noviembre, General de Subvenciones (LGS). (EDL 2003/120317) 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 35
 
 <!-- pàgina 36 -->
 
-Plan de Medidas Antifraude 
 
 
 - Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (LRJSP). (EDL 2015/167833) 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 36
 
 <!-- pàgina 37 -->
 
-Plan de Medidas Antifraude 
 
 
 ## ANEXO 1.- CÓDIGO ÉTICO Y DE CONDUCTA 
@@ -1075,7 +1009,6 @@ Ajuntamiento de Gavet de la Conca 37
 
 <!-- pàgina 38 -->
 
-Plan de Medidas Antifraude 
 
 
 - Promover entre sus Organismos públicos dependientes la adopción de pautas de conducta coherentes con esta norma 
@@ -1107,13 +1040,11 @@ Artículo 52. Deberes de los empleados públicos. Código de Conducta.
 Los empleados públicos deberán desempeñar con diligencia las tareas que tengan asignadas y velar por los intereses generales con sujeción y observancia de la Constitución y del resto del ordenamiento jurídico, y deberán actuar con arreglo a los siguientes principios: objetividad, integridad, neutralidad, responsabilidad, imparcialidad, confidencialidad, dedicación al servicio público, transparencia, ejemplaridad, austeridad, accesibilidad, eficacia, honradez, promoción del entorno cultural y medioambiental, y respeto a la igualdad entre mujeres y hombres, que inspiran el Código de Conducta de los empleados públicos configurado por los principios éticos y de conducta regulados en los artículos siguientes. Los principios y reglas establecidos en este 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 38
 
 <!-- pàgina 39 -->
 
-Plan de Medidas Antifraude 
 
 
 capítulo informarán la interpretación y aplicación del régimen disciplinario de los empleados públicos. 
@@ -1143,13 +1074,11 @@ Artículo 53. Principios éticos.
 11. Ejercerán sus atribuciones según el principio de dedicación al servicio público absteniéndose no solo de conductas contrarias al mismo, sino también de cualesquiera otras que comprometan la neutralidad en el ejercicio de los servicios públicos. 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 39
 
 <!-- pàgina 40 -->
 
-Plan de Medidas Antifraude 
 
 
 12. Guardarán secreto de las materias clasificadas u otras cuya difusión esté prohibida legalmente, y mantendrán la debida discreción sobre aquellos asuntos que conozcan por razón de su cargo, sin que puedan hacer uso de la información obtenida para beneficio propio o de terceros, o en perjuicio del interés público. 
@@ -1181,13 +1110,11 @@ Artículo 54. Principios de conducta.
 ▪ Conductas éticas en la gestión de los fondos del PTR. 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 40
 
 <!-- pàgina 41 -->
 
-Plan de Medidas Antifraude 
 
 
 Con independencia de lo establecido en el Estatuto Básico del Empleado Público, las personas que ejerzan tareas de gestión, seguimiento y/o control del PRTR, prestarán especial atención a los siguientes aspectos y fases del procedimiento: 
@@ -1225,13 +1152,11 @@ Se tendrá especial cuidado de que no se produzcan conflictos de intereses en aq
 Podrá utilizarse la herramienta ARACHNE para detectar proyectos que puedan tener riesgo de conflicto de intereses, debiendo tenerse en cuenta las “banderas rojas” establecidas en el Plan Antifraude. En el caso de que efectivamente se haya producido un conflicto de intereses, se aplicará el régimen disciplinario correspondiente 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 41
 
 <!-- pàgina 42 -->
 
-Plan de Medidas Antifraude 
 
 
 ## ANEXO 2.- DECLARACIÓN INSTITUCIONAL 
@@ -1268,14 +1193,12 @@ El presente Código Ético y de Conducta entrará en vigor el día siguiente a s
 
 El Ajuntamiento de Gavet de la Conca tiene la condición de Entidad Ejecutora del Plan de Recuperación, Transformación y Resiliencia según lo dispuesto en la Orden 1030/2021, de 29 de septiembre, <u>por la que se configura el sistema de gestión del plan de Recuperación y</u> 
 
-Ajuntamiento de Gavet de la Conca 
 
 
 42
 
 <!-- pàgina 43 -->
 
-Plan de Medidas Antifraude 
 
 
 Resiliencia, en tanto le corresponde, en el ámbito de sus competencias, la ejecución de Subproyectos de las Reformas e Inversiones incluidas en el Plan de Recuperación, Transformación y Resiliencia. 
@@ -1291,13 +1214,11 @@ Se ha elaborado un Plan de medidas antifraude para poner en marcha medidas efica
 El objetivo de esta política es promover dentro de la organización una cultura que desaliente toda actividad fraudulenta y que facilite su prevención y detección, promoviendo el desarrollo de procedimientos efectivos para la gestión de estos supuestos. 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 43
 
 <!-- pàgina 44 -->
 
-Plan de Medidas Antifraude 
 
 
 ## ANEXO 3.- MEDIDAS SELECCIONADAS 
@@ -1314,13 +1235,11 @@ En Gavet de la Conca, a 07/12/2022
 |Situacione<br>s de<br>conflictos<br>de interés|Declaración de<br>ausencia de<br>conflicto de<br>intereses (DACI)|Cumplimentació<br>n de una<br>declaración de<br>ausencia de<br>conflicto de<br>intereses (DACI)<br>a los<br>intervinientes en<br>los<br>procedimientos,<br>en todo caso el<br>responsable del<br>órgano de<br>contratación/con<br>cesión de<br>subvención, el<br>personal que<br>redacte los|Sí||2023|Corre<br>o con<br>acuse<br>de<br>recibo|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 44
 
 <!-- pàgina 45 -->
 
-Plan de Medidas Antifraude 
 
 
 |documentos de|
@@ -1361,13 +1280,11 @@ Plan de Medidas Antifraude
 |ayuda, deban<br>llevar a cabo|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 45
 
 <!-- pàgina 46 -->
 
-Plan de Medidas Antifraude 
 
 
 |||actividades que<br>presenten un<br>conflicto de<br>intereses<br>potencial.||||
@@ -1380,7 +1297,6 @@ Ajuntamiento de Gavet de la Conca 46
 
 <!-- pàgina 47 -->
 
-Plan de Medidas Antifraude 
 
 
 |||por el que se<br>aprueba el texto<br>refundido de la<br>Ley del Estatuto<br>Básico del<br>Empleado<br>Público relativo<br>a los Principios<br>éticos, el art.23<br>de la L 40/2015,<br>de Régimen<br>Jurídico del<br>Sector Público,<br>relativo a la<br>Abstención y la<br>L 19/2013, de<br>transparencia,<br>acceso a la<br>información<br>pública y buen<br>gobierno.||||
@@ -1389,13 +1305,11 @@ Plan de Medidas Antifraude
 |Antifraude<br>y<br>anticorrup<br>ción|Desarrollo de<br>una cultura ética|Desarrollo de<br>una cultura<br>ética, basada<br>algunos<br>aspectos como<br>pueden ser:   -<br>El fomento de<br>valores como la<br>integridad,<br>objetividad,<br>rendición de<br>cuentas y<br>honradez.  - El<br>establecimiento<br>de un código de<br>conducta ante el<br>fraude que|Sí|2023|Codig<br>o de<br>condu<br>cta<br>aprov<br>ado<br>por el<br>Pleno|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 47
 
 <!-- pàgina 48 -->
 
-Plan de Medidas Antifraude 
 
 
 |||pueda incluir<br>aspectos como:<br>el conflicto de<br>interés,<br>obsequios,<br>confidencialidad,<br>cauces de<br>denuncia (buzón<br>de denuncias<br>y/o enlace al<br>canal de<br>denuncias del<br>SNCA), etc.|||
@@ -1403,13 +1317,11 @@ Plan de Medidas Antifraude
 |Antifraude<br>y<br>anticorrup<br>ción|Formación y<br>concienciación|Formación y<br>concienciación.<br>Las acciones<br>formativas, que<br>deben dirigirse a<br>todos los niveles<br>jerárquicos,<br>incluirían<br>reuniones,<br>seminarios,<br>grupos de<br>trabajo, etc. que<br>fomenten la<br>adquisición y<br>transferencia de<br>conocimientos.<br>Se centran en la<br>identificación y<br>evaluación de<br>riesgos,<br>establecimiento<br>de controles<br>específicos,<br>actuación en<br>caso de<br>detección de<br>fraude, casos<br>prácticos de<br>referencia, etc.|Sí|Plan<br>de<br>forma<br>ción<br>agrup<br>ado<br>AFED<br>AP<br>(Asso<br>ciació<br>Catala<br>na de<br>Munici<br>pis),<br>Diputa<br>ción<br>de<br>Lleida<br>i FMC.|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 48
 
 <!-- pàgina 49 -->
 
-Plan de Medidas Antifraude 
 
 
 |Antifraude<br>y<br>anticorrup<br>ción|Implicación de<br>las autoridades|Implicación de<br>las autoridades<br>de la<br>organización,<br>que deberán:   -<br>Manifestar un<br>compromiso<br>firme contra el<br>fraude y<br>comunicado con<br>claridad, que<br>implique una<br>tolerancia cero<br>ante el fraude.  -<br>Desarrollar<br>planteamiento<br>proactivo,<br>estructurado,<br>específico y<br>eficaz en la<br>toma de<br>decisiones para<br>gestionar riesgo<br>de fraude.  -<br>Elaborar un plan<br>de actuaciones<br>contra el fraude<br>que transmita<br>dentro y fuera<br>de la<br>organización su<br>postura oficial<br>con respecto al<br>fraude y la<br>corrupción.|Sí|2023|Declar<br>ación<br>institu<br>cional<br>contra<br>el<br>fraude|
@@ -1417,13 +1329,11 @@ Plan de Medidas Antifraude
 |Antifraude<br>y<br>anticorrup<br>ción|Reparto de<br>funciones y<br>responsabilidade<br>s|Reparto claro y<br>segregado de<br>funciones y<br>responsabilidad<br>es en las<br>actuaciones de<br>gestión, control<br>y pago,|Sí|2023|Aplica<br>ción<br>norma<br>tiva|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 49
 
 <!-- pàgina 50 -->
 
-Plan de Medidas Antifraude 
 
 
 |||evidenciándose<br>esa separación<br>de forma clara.||
@@ -1431,13 +1341,11 @@ Plan de Medidas Antifraude
 |Antifraude<br>y<br>anticorrup<br>ción|Mecanismos de<br>evaluación del<br>riesgo|Mecanismos<br>adecuados de<br>evaluación del<br>riesgo para<br>todas las<br>medidas<br>gestionadas,<br>dejando<br>evidencia del<br>mismo, en<br>busca de las<br>partes del<br>proceso más<br>susceptibles de<br>sufrir fraude, y<br>controlarlas<br>especialmente,<br>sobre la<br>siguiente base:<br>I. Identificación<br>de medidas que<br>son más<br>susceptibles del<br>fraude, como<br>pueden ser<br>aquellas con<br>alta intensidad,<br>alto<br>presupuesto,<br>muchos<br>requisitos a<br>justificar por el<br>solicitante,<br>controles<br>complejos, etc.<br>II. Identificación<br>de posibles<br>conflictos de<br>intereses.  III.<br>Resultados de|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 50
 
 <!-- pàgina 51 -->
 
-Plan de Medidas Antifraude 
 
 
 |||trabajos previos<br>de auditorías<br>internas.  IV.<br>Resultados de<br>auditorías de la<br>Comisión<br>Europea o del<br>Tribunal de<br>Cuentas<br>Europeo, en su<br>caso.  V. Casos<br>de fraude<br>detectados con<br>anterioridad.||
@@ -1446,13 +1354,11 @@ Plan de Medidas Antifraude
 |Antifraude<br>y<br>anticorrup<br>ción|Análisis de datos|Análisis de<br>datos. Dentro de<br>los límites<br>relativos a la<br>protección de<br>datos, cruce de<br>datos con otros<br>organismos<br>públicos o<br>privados del<br>sector que<br>permitan<br>detectar<br>posibles<br>situaciones de<br>alto riesgo<br>incluso antes de|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 51
 
 <!-- pàgina 52 -->
 
-Plan de Medidas Antifraude 
 
 
 |||la concesión de<br>los fondos.||
@@ -1470,11 +1376,9 @@ Plan de Medidas Antifraude
 |Ajuntamient|o de Gavet de la C|onca||||52|
 
 
-Ajuntamiento de Gavet de la Conca
 
 <!-- pàgina 53 -->
 
-Plan de Medidas Antifraude 
 
 
 |||que se trate<br>cese toda<br>actividad en ese<br>asunto,<br>pudiendo<br>adoptar<br>cualquier<br>otra medida adic<br>ional de<br>conformidad con<br>el Derecho<br>aplicable.||||
@@ -1484,14 +1388,12 @@ Plan de Medidas Antifraude
 |Antifraude<br>y<br>anticorrupc<br>ión|Comprobación y<br>cruce de datos|El uso de bases<br>de datos como<br>la Base<br>Nacional de|No|||
 
 
-Ajuntamiento de Gavet de la Conca 
 
 
 53
 
 <!-- pàgina 54 -->
 
-Plan de Medidas Antifraude 
 
 
 |||Datos de<br>Subvenciones<br>(BNDS),<br>herramientas de<br>prospección de<br>datos («data<br>mining») o de<br>puntuación de<br>riesgos<br>(ARACHNE).||||
@@ -1501,13 +1403,11 @@ Plan de Medidas Antifraude
 |Antifraude<br>y<br>anticorrupc<br>ión|Otras medidas<br>detección<br>antifraude y<br>anticorrupción|Describir|No|||
 
 
-Ajuntamiento de Gavet de la Conca 
 
 54
 
 <!-- pàgina 55 -->
 
-Plan de Medidas Antifraude 
 
 
 ### **Medidas de corrección** 
@@ -1527,14 +1427,12 @@ Plan de Medidas Antifraude
 |anticorrupc<br>ión|responsables|producidos y las<br>medidas||||nor<br>mati<br>va|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 
 55
 
 <!-- pàgina 56 -->
 
-Plan de Medidas Antifraude 
 
 
 |||adoptadas a la<br>entidad decisora<br>(o a la entidad<br>ejecutora que le<br>haya<br>encomendado la<br>ejecución de las<br>actuaciones, en<br>cuyo caso será<br>esta la que se<br>los comunicará<br>a la entidad<br>decisora), quien<br>comunicará el<br>asunto a la<br>Autoridad<br>Responsable, la<br>cual podrá<br>solicitar la<br>información<br>adicional que<br>considere<br>oportuna de<br>cara su<br>seguimiento y<br>comunicación a<br>la Autoridad de<br>Control.|||
@@ -1542,13 +1440,11 @@ Plan de Medidas Antifraude
 |Antifraude<br>y<br>anticorrupc<br>ión|Denunciar<br>ante<br>autoridades<br>públicas|Denunciar, si<br>fuese el caso,<br>los hechos<br>punibles a las<br>Autoridades<br>Públicas<br>competentes<br>(Servicio<br>Nacional de<br>Coordinación<br>Antifraude –<br>SNCA-) y para<br>su valoración y<br>eventual<br>comunicación a<br>Sí|2023|Apli<br>caci<br>ón<br>nor<br>mati<br>va|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 56
 
 <!-- pàgina 57 -->
 
-Plan de Medidas Antifraude 
 
 
 <u>ANEXO 4.- BANDERAS ROJAS</u> 
@@ -1572,11 +1468,9 @@ Plan de Medidas Antifraude
 |Ajuntamiento de Gavet|de la Conca||57|
 
 
-Ajuntamiento de Gavet de la Conca
 
 <!-- pàgina 58 -->
 
-Plan de Medidas Antifraude 
 
 
 |||subvenciones en régimen de||
@@ -1587,13 +1481,11 @@ Plan de Medidas Antifraude
 |Limitación de la|Incumplimiento de la|El beneficiario o destinatario de|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 58
 
 <!-- pàgina 59 -->
 
-Plan de Medidas Antifraude 
 
 
 |concurrencia|obligación de|las ayudas incumple la obligación||
@@ -1603,11 +1495,9 @@ Plan de Medidas Antifraude
 |Limitación de la<br>concurrencia<br>Ajuntamiento de Gav|Insuficiente difusión de<br>las bases reguladoras<br>y convocatoria<br>et de la Conca|La publicación de las bases<br>reguladoras y convocatoria no se<br>realiza de acuerdo con los<br>principios de publicidad y<br>transparencia que garanticen la|No<br>59|
 
 
-Ajuntamiento de Gavet de la Conca
 
 <!-- pàgina 60 -->
 
-Plan de Medidas Antifraude 
 
 
 |||máxima difusión de las mismas<br>según los medios obligatorios<br>establecidos en la Legislación.<br>Las bases reguladoras de cada<br>tipo de subvención deben<br>publicarse en el Boletín Oficial<br>del Estado o en el diario oficial<br>correspondiente. Debe<br>comunicarse a la Base de Datos<br>Nacional de Subvenciones<br>(BDNS) el texto de la<br>convocatoria y la información<br>requerida para el posterior<br>traslado al diario oficial<br>correspondiente del extracto de<br>la convocatoria para su<br>publicación.  Tal y como<br>establecen las medidas de<br>agilización de las subvenciones<br>financiables con fondos europeos<br>las bases reguladoras podrán<br>incorporar la convocatoria de las<br>mismas.||
@@ -1617,13 +1507,11 @@ Plan de Medidas Antifraude
 |Incumplimiento del|No se ha seguido el|No se ha comprobado que la|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 60
 
 <!-- pàgina 61 -->
 
-Plan de Medidas Antifraude 
 
 
 |régimen de ayudas de|procedimiento de|ayuda pueda constituir ayuda de||
@@ -1635,13 +1523,11 @@ Plan de Medidas Antifraude
 |Desviación del objeto<br>de subvención|Bases reguladoras o<br>convocatoria no<br>recogen el principio de<br>«no causar un daño<br>significativo»|Las bases reguladoras no<br>recogen expresamente la<br>obligación de los beneficiarios de<br>que ninguna de las medidas<br>incluidas en el PRTR pueden<br>causar un perjuicio significativo a<br>objetivos medioambientales.|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 61
 
 <!-- pàgina 62 -->
 
-Plan de Medidas Antifraude 
 
 
 |Doble financiación|No existe|No existe documentación soporte|No|
@@ -1653,13 +1539,11 @@ Plan de Medidas Antifraude
 |Falsedad documental|Manipulación del<br>soporte documental de<br>justificación de los|Manipulación de facturas y de los<br>datos contenidos en ellas o<br>presentación de facturas falsas|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 62
 
 <!-- pàgina 63 -->
 
-Plan de Medidas Antifraude 
 
 
 ||gastos|como justificación de los gastos<br>incurridos en la operación<br>subvencionada, por ejemplo<br>facturas duplicadas, facturas<br>falsas o infladas, facturación de<br>actividades que no se han<br>realizado o que se han realizado<br>de forma diferente a lo recogido<br>en la facturación (costes<br>incorrectos de mano de obra,<br>tarifas horarias inadecuadas,<br>gastos reclamados para personal<br>inexistente o por actividades<br>realizadas fuera del plazo de<br>ejecución...), sobrestimación de<br>la calidad o de las actividades del<br>personal, etc.  Las medidas de<br>agilización de las subvenciones<br>financiables con fondos europeos<br>establecen que dentro del<br>contenido de la cuenta<br>justificativa, las bases<br>reguladoras podrán eximir de la<br>obligación de presentar aquellas<br>facturas que tengan un importe<br>inferior a 3.000 euros.|
@@ -1667,13 +1551,11 @@ Plan de Medidas Antifraude
 |Falsedad documental|Documentación<br>falsificada presentada<br>por los solicitantes|Presentación de documentos o<br>declaraciones falsas para<br>justificar que se cumplen los<br>criterios de elegibilidad,<br>generales y específicos. Dicha<br>falsedad puede versar sobre<br>cualquier documentación<br>requerida en la solicitud para la<br>obtención de la ayuda:<br>declaraciones firmadas,<br>información financiera,<br>compromisos, etc.<br>No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 63
 
 <!-- pàgina 64 -->
 
-Plan de Medidas Antifraude 
 
 
 |Incumplimiento de las|Deberes de|Incumplimiento de los deberes|No|
@@ -1686,13 +1568,11 @@ Plan de Medidas Antifraude
 |Pérdida pista de<br>auditoría|La convocatoria no<br>recoge la sujeción a<br>los controles de los<br>organismos europeos.|Dentro de las referencias a las<br>obligaciones que asume el<br>beneficiario como consecuencia<br>de la financiación por el MRR, las|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 64
 
 <!-- pàgina 65 -->
 
-Plan de Medidas Antifraude 
 
 
 |||bases reguladoras de la<br>convocatoria no prevén<br>expresamente el<br>condicionamiento de la<br>concesión de la ayuda al<br>compromiso escrito de la<br>concesión de los derechos y<br>accesos a la Comisión Europea,<br>a la Oficina Europea de Lucha<br>contra el Fraude (OLAF), al<br>Tribunal de Cuentas Europeo y a<br>la Fiscalía Europea.||
@@ -1709,11 +1589,9 @@ Plan de Medidas Antifraude
 |Ajuntamiento de Gav|et de la Conca||65|
 
 
-Ajuntamiento de Gavet de la Conca
 
 <!-- pàgina 66 -->
 
-Plan de Medidas Antifraude 
 
 
 |concurrencia|restrictivas o más|requisitos más restrictivos (por||
@@ -1724,13 +1602,11 @@ Plan de Medidas Antifraude
 |Limitación de la|Reclamaciones de|Se producen reclamaciones o|Sí|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 66
 
 <!-- pàgina 67 -->
 
-Plan de Medidas Antifraude 
 
 
 |concurrencia|otros licitadores|quejas por escrito referidas a la<br>limitación de la concurrencia en<br>el procedimiento de contratación.||
@@ -1739,11 +1615,9 @@ Plan de Medidas Antifraude
 |Limitación de la<br>concurrencia<br>Ajuntamiento de Gav|Procedimiento<br>declarado desierto, se<br>vuelve a convocar a<br>pesar de que se<br>recibieron ofertas<br>admisibles<br>et de la Conca|Un procedimiento se declara<br>desierto, a pesar de que existen<br>ofertas que cumplen los criterios<br>para ser admitidas en el<br>procedimiento, y se vuelve a<br>convocar restringiendo los<br>requisitos en beneficio de un|Sí<br>67|
 
 
-Ajuntamiento de Gavet de la Conca
 
 <!-- pàgina 68 -->
 
-Plan de Medidas Antifraude 
 
 
 |||licitador en concreto.||
@@ -1755,11 +1629,9 @@ Plan de Medidas Antifraude
 |Ajuntamiento de Gavet d|e la Conca||68|
 
 
-Ajuntamiento de Gavet de la Conca
 
 <!-- pàgina 69 -->
 
-Plan de Medidas Antifraude 
 
 
 |||formales, o declaraciones<br>similares.||
@@ -1769,13 +1641,11 @@ Plan de Medidas Antifraude
 |Prácticas colusorias en<br>las ofertas|Posibles acuerdos<br>entre los licitadores<br>con proveedores<br>fantasma|Los licitadores manipulan el<br>procedimiento de contratación<br>mediante acuerdos colusorios<br>con otros ofertantes o mediante<br>la simulación de falsos licitadores<br>(por ejemplo, presentación de<br>distintas ofertas por entidades<br>que presentan vinculación<br>empresarial, por licitadores<br>inactivos o sin experiencia en el<br>sector, o presentación de ofertas<br>fantasma que no presentan la<br>calidad suficiente y existe la duda<br>de que su finalidad sea la<br>obtención del contrato). La<br>probabilidad de ocurrencia de<br>este indicador de riesgo aumenta<br>cuando se trata de proyectos|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 69
 
 <!-- pàgina 70 -->
 
-Plan de Medidas Antifraude 
 
 
 |||grandes, con diferentes<br>prestaciones, o cuando<br>intervienen diferentes órganos de<br>contratación.||
@@ -1786,13 +1656,11 @@ Plan de Medidas Antifraude
 |Conflicto de intereses|Indicios de que un<br>miembro del órgano de<br>contratación pudiera<br>estar recibiendo<br>contraprestaciones<br>indebidas a cambio de<br>favores relacionados<br>con el procedimiento|En breve espacio de tiempo y sin<br>aparente razón justificada, un<br>miembro del órgano encargado<br>de la contratación tiene un<br>aumento súbito de la riqueza o<br>nivel de vida que puede estar<br>relacionado con actos a favor de|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 70
 
 <!-- pàgina 71 -->
 
-Plan de Medidas Antifraude 
 
 
 ||de contratación|determinados adjudicatarios.||
@@ -1804,13 +1672,11 @@ Plan de Medidas Antifraude
 |Conflicto de intereses|Empleado encargado<br>de contratación no<br>presenta declaración|Un empleado del órgano de<br>contratación no presenta la<br>Declaración de ausencia de|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 71
 
 <!-- pàgina 72 -->
 
-Plan de Medidas Antifraude 
 
 
 ||de ausencia de|conflictos de interés prevista para||
@@ -1823,14 +1689,12 @@ Plan de Medidas Antifraude
 |Manipulación en la<br>valoración técnica o<br>económica de las<br>ofertas presentadas|Criterios de<br>adjudicación incumplen<br>o son contrarios al<br>principio de "no causar<br>un daño significativo" y<br>al etiquetado verde y<br>digital|Los criterios de adjudicación<br>incumplen obligaciones<br>tranversales del PRTR como son<br>el principio de "no causar daño<br>significativo" o cumplir con el<br>etiquetado verde o digital, sin<br>que se haga referencia a estas<br>obligaciones en los documentos|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 
 72
 
 <!-- pàgina 73 -->
 
-Plan de Medidas Antifraude 
 
 
 |||del contrato.||
@@ -1842,13 +1706,11 @@ Plan de Medidas Antifraude
 |Manipulación en la<br>valoración técnica o<br>económica de las<br>ofertas presentadas|Ofertas excluidas por<br>errores o por razones<br>dudosas|Se excluyen ofertas por errores y<br>razones insuficientemente<br>justificadas o licitadores<br>capacitados han sido|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 73
 
 <!-- pàgina 74 -->
 
-Plan de Medidas Antifraude 
 
 
 |||descartados por razones<br>dudosas,  lo que podría<br>responder a intereses para la<br>selección de un contratista en<br>particular.||
@@ -1860,14 +1722,12 @@ Plan de Medidas Antifraude
 |Fraccionamiento<br>fraudulento del<br>contrato|Fraccionamiento en<br>dos o más contratos|Se hacen dos o más contratos en<br>distintos procedimientos con<br>idéntico adjudicatario donde los<br>trabajos realizados o los bienes<br>suministrados parecen ser casi<br>idénticos en cuanto a contenido y<br>ubicación, por debajo de los|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 
 74
 
 <!-- pàgina 75 -->
 
-Plan de Medidas Antifraude 
 
 
 |||límites admitidos para la<br>utilización de procedimientos de<br>adjudicación directa o de los<br>umbrales de publicidad que<br>exigirían procedimientos con<br>mayores garantías de<br>concurrencia y publicidad.||
@@ -1878,13 +1738,11 @@ Plan de Medidas Antifraude
 |Incumplimientos en la<br>formalización del|Inexistencia de<br>contrato o expediente|No existe documento de<br>formalización del contrato y/o la|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 75
 
 <!-- pàgina 76 -->
 
-Plan de Medidas Antifraude 
 
 
 |contrato|de contratación|documentación del expediente<br>de contratación es insuficiente,<br>incompleta o inexistente (por<br>ejemplo, sin la documentación de<br>los licitadores en el<br>procedimiento). Deben tenerse<br>en cuenta las especialidades en<br>los procedimientos de<br>contratación establecidas en el<br>Real Decreto-ley 30/2020 para<br>los contratos financiados por el<br>PRTR.||
@@ -1895,13 +1753,11 @@ Plan de Medidas Antifraude
 |Incumplimientos o<br>deficiencias en la<br>ejecución del contrato|Importe total pagado al<br>contratista que supera<br>el valor del contrato del<br>contrato|Esta situación se produce<br>cuando el importe pagado al<br>contratista es superior al precio<br>total del contrato, sin que se|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 76
 
 <!-- pàgina 77 -->
 
-Plan de Medidas Antifraude 
 
 
 |||haya justificado la realización de<br>prestaciones adicionales ni la<br>revisión de precios.||
@@ -1911,11 +1767,9 @@ Plan de Medidas Antifraude
 |Ajuntamiento de Gavet|de la Conca||77|
 
 
-Ajuntamiento de Gavet de la Conca
 
 <!-- pàgina 78 -->
 
-Plan de Medidas Antifraude 
 
 
 |||responsable del contrato) de<br>estas modificaciones no<br>justificadas aumenta la gravedad<br>del indicador de riesgo.||
@@ -1925,11 +1779,9 @@ Plan de Medidas Antifraude
 |Ajuntamiento de Gavet|de la Conca||78|
 
 
-Ajuntamiento de Gavet de la Conca
 
 <!-- pàgina 79 -->
 
-Plan de Medidas Antifraude 
 
 
 |||de contratación.||
@@ -1941,13 +1793,11 @@ Plan de Medidas Antifraude
 |Pérdida de pista de<br>auditoría|Incumplimiento de la<br>obligación de<br>conservación de|No se cumple la obligación de<br>conservación de documentos<br>prevista en la legislación.|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 79
 
 <!-- pàgina 80 -->
 
-Plan de Medidas Antifraude 
 
 
 ||documentos|||
@@ -1965,14 +1815,12 @@ Plan de Medidas Antifraude
 |Objeto del convenio|Convenio cuyo|Existencia de convenios cuyo|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 
 80
 
 <!-- pàgina 81 -->
 
-Plan de Medidas Antifraude 
 
 
 ||contenido son<br>prestaciones propias<br>de contratos|contenido son prestaciones que<br>no son propias de este<br>instrumento jurídico por su<br>naturaleza, sino de un contrato,<br>debiendo aplicarse la legislación<br>de contratos del sector público.||
@@ -1983,13 +1831,11 @@ Plan de Medidas Antifraude
 |Incumplimiento del<br>procedimiento|Incumplimiento de las<br>obligaciones de<br>publicidad y<br>comunicación de los<br>convenios|El convenio no se ha inscrito en<br>el Registro Electrónico estatal de<br>Órganos e Instrumentos de<br>Cooperación del sector público<br>estatal (en el caso de la<br>Administración General del<br>Estado), ni publicado en el BOE<br>o boletín de la comunidad<br>autónoma o provincia que<br>proceda, y/o no se ha cumplido<br>la obligación de remisión al<br>Tribunal de Cuentas u órgano de|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 81
 
 <!-- pàgina 82 -->
 
-Plan de Medidas Antifraude 
 
 
 |||control externo autonómico<br>establecida.||
@@ -2001,13 +1847,11 @@ Plan de Medidas Antifraude
 |Limitación de la<br>concurrencia en<br>ejecución del convenio<br>por terceros|Incumplimiento de la<br>obligación de<br>garantizar la<br>concurrencia|La entidad colaboradora que, en<br>su caso, desee negociar o<br>contratar a proveedores, no<br>garantiza la elección de los<br>mismos a través de un proceso<br>de concurrencia competitiva.<br>Además, en el texto del convenio<br>no se incluyen cláusulas que|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 82
 
 <!-- pàgina 83 -->
 
-Plan de Medidas Antifraude 
 
 
 |||incluyan la obligación de<br>comunicar cualquier<br>subcontratación que se realice.||
@@ -2019,13 +1863,11 @@ Plan de Medidas Antifraude
 |Pérdida de pista de<br>auditoría|Falta de pista de<br>auditoría|En el expediente del convenio no<br>consta la documentación que<br>permite garantizar la pista de<br>auditoría en todas las fases del<br>convenio, desde las actuaciones<br>previas hasta la  extinción y<br>liquidación, así como la<br>contabilización de los|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 83
 
 <!-- pàgina 84 -->
 
-Plan de Medidas Antifraude 
 
 
 |compromisos financieros|
@@ -2049,14 +1891,12 @@ Plan de Medidas Antifraude
 |Falta de justificación|Ejecución paralela de|La entidad realiza con sus||
 
 
-Ajuntamiento de Gavet de la Conca 
 
 
 84
 
 <!-- pàgina 85 -->
 
-Plan de Medidas Antifraude 
 
 
 |del encargo|actividades semejantes<br>o recurrentes|propios medios actividades<br>similares sin acudir al encargo, o<br>bien se está utilizando el encargo<br>para cubrir necesidades<br>recurrentes que deberían<br>realizarse por personal de la<br>propia entidad, de tal manera<br>que no queda justificado el<br>recurso al encargo al medio<br>propio.||
@@ -2068,13 +1908,11 @@ Plan de Medidas Antifraude
 |Incumplimiento de<br>requisitos para ser|El medio propio no<br>cumple los requisitos|La entidad a la que se le ha<br>realizado el encargo no reúne los|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 85
 
 <!-- pàgina 86 -->
 
-Plan de Medidas Antifraude 
 
 
 |medio propio|para serlo|requisitos para ser medio propio<br>del ente que realiza el encargo<br>establecidos en la normativa, o la<br>ha perdido antes o después de<br>formalizar el encargo.||
@@ -2087,13 +1925,11 @@ Plan de Medidas Antifraude
 |Incorrecta aplicación<br>de tarifas y costes|Ausencia de tarifas<br>aprobadas por el<br>órgano competente o<br>falta de actualización|El medio propio no dispone de<br>tarifas aprobadas por el órgano<br>competente para ello (o<br>actualizadas convenientemente<br>para reflejar los costes reales de<br>la actividad) para determinar el|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 86
 
 <!-- pàgina 87 -->
 
-Plan de Medidas Antifraude 
 
 
 |||importe del encargo.||
@@ -2106,13 +1942,11 @@ Plan de Medidas Antifraude
 |Incumplimiento de<br>prestaciones objeto de|l<br>Falta de entrega de<br>productos o de|No existe constancia de la<br>entrega o de la realización total|No|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 87
 
 <!-- pàgina 88 -->
 
-Plan de Medidas Antifraude 
 
 
 |encargo|realización del servicio|de los productos o servicios<br>objeto del encargo.||
@@ -2127,11 +1961,9 @@ Plan de Medidas Antifraude
 |Ajuntamiento de Gavet d|e la Conca||88|
 
 
-Ajuntamiento de Gavet de la Conca
 
 <!-- pàgina 89 -->
 
-Plan de Medidas Antifraude 
 
 
 <u>ANEXO 5.- TESTS DE AUTOEVALUACIÓN Y RIESGO</u> 
@@ -2151,13 +1983,11 @@ Adicionalmente, el alcance y diversidad de las entidades implicadas en el desarr
 En este contexto, se ha estimado pertinente concretar unas referencias que faciliten la aplicación de un estándar en el conjunto del PRTR. Para ello, se ha diseñado un esquema de autoevaluación de diversos aspectos críticos para asegurar el mejor cumplimiento de los requerimientos establecidos por la normativa comunitaria. Se configura sobre la base de una 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 89
 
 <!-- pàgina 90 -->
 
-Plan de Medidas Antifraude 
 
 
 serie de preguntas relativamente sencillas, pero con gran trascendencia en cuanto a la exigencia que subyace en cada término, atendiendo a que son garantías básicas para la gestión de los proyectos y subproyectos, así como para hacer posible el éxito en la consecución de los resultados previstos. 
@@ -2175,13 +2005,11 @@ En el supuesto de que no se alcance, la entidad objeto de análisis debe adoptar
 Tomando en consideración que las actuaciones a desarrollar para la consecución de los hitos y objetivos son susceptibles de revisión por la Autoridad de Control, la Intervención General de la Administración del Estado, por el Tribunal de Cuentas, por los Servicios de la Comisión Europea y por el Tribunal de Cuentas de la UE, se considera imprescindible que la autoevaluación se lleve a cabo de forma recurrente, al menos una vez al año, y que el resultado de la misma forme parte de la documentación que se incorpora al sistema. En última instancia, constituye una referencia de acreditación de buenas prácticas en la ejecución de los proyectos y subproyectos que desarrollan los componentes del PRTR, por lo que a la entrada en vigor de la OM se realizará la primera autoevaluación, adoptando en su caso las medidas necesarias para dotar de operatividad el modelo de gestión. 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 90
 
 <!-- pàgina 91 -->
 
-Plan de Medidas Antifraude 
 
 
 B. TESTS 
@@ -2204,13 +2032,11 @@ B. TESTS
 |vii Comunicación|Sí||||
 
 
-Ajuntamiento de Gavet de la Conca 
 
 91
 
 <!-- pàgina 92 -->
 
-Plan de Medidas Antifraude 
 
 
 ### **2. TEST DE CONTROL DE GESTIÓN** 
@@ -2236,13 +2062,11 @@ Análisis por áreas, grado de cumplimiento y riesgo
 |Puntos relativos (puntos totales/puntos<br>máximos)||0,5|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 92
 
 <!-- pàgina 93 -->
 
-Plan de Medidas Antifraude 
 
 
 ### **3. TEST DE HITOS Y OBJETIVOS** 
@@ -2252,13 +2076,11 @@ Plan de Medidas Antifraude
 Pregunta Grado de cumplimiento Observaciones<br>1. ¿Se dispone de experiencia previa en gestión<br>2<br>por objetivos?<br>2. ¿Se aplican procedimientos para gestionar los<br>1<br>hitos y objetivos?<br>3. ¿Se ha recibido formación para la gestión de<br>1<br>hitos y objetivos?<br>4. ¿Se dispone de recursos humanos<br>específicos para suministrar la información de<br>1<br>hitos y objetivos en el Sistema de Información de<br>Gestión y Seguimiento?<br>Puntos totales 5<br>Puntos máximos 16<br>Puntos relativos (puntos totales/puntos<br>0,313<br>máximos)<br><!-- End of picture text -->
 
 
-Ajuntamiento de Gavet de la Conca 
 
 93
 
 <!-- pàgina 94 -->
 
-Plan de Medidas Antifraude 
 
 
 ### **4. TEST DE DAÑOS MEDIOAMBIENTALES** 
@@ -2268,13 +2090,11 @@ Plan de Medidas Antifraude
 Pregunta Grado de cumplimiento Observaciones<br>1. ¿Se aplican procedimientos para valorar el<br>cumplimiento del principio de «no causar un  1<br>perjuicio significativo»?<br>2. ¿Se dispone de recursos humanos<br>1<br>específicos para realizar esta tarea?<br>3. ¿Se carece de incidencias previas en relación<br>con el cumplimiento del principio de «no causar  4<br>un perjuicio significativo»?<br>4. ¿Se constata la realización del análisis sobre<br>el cumplimiento del principio de «no causar un<br>1<br>perjuicio significativo» por todos los niveles de<br>ejecución?<br>Puntos totales 7<br>Puntos máximos 16<br>Puntos relativos (puntos totales/puntos<br>0,438<br>máximos)<br><!-- End of picture text -->
 
 
-Ajuntamiento de Gavet de la Conca 
 
 94
 
 <!-- pàgina 95 -->
 
-Plan de Medidas Antifraude 
 
 
 ### **5. TEST DE CONFLICTO DE INTERESES Y DE PREVENCIÓN DEL FRAUDE Y LA CORRUPCIÓN** 
@@ -2296,14 +2116,12 @@ Plan de Medidas Antifraude
 |11. ¿Existe algún cauce para que cualquier<br>interesado pueda presentar denuncias?|1|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 
 95
 
 <!-- pàgina 96 -->
 
-Plan de Medidas Antifraude 
 
 
 |12. ¿Se dispone de alguna Unidad encargada de<br>examinar las denuncias y proponer medidas?|1||
@@ -2321,13 +2139,11 @@ Plan de Medidas Antifraude
 |Puntos relativos (puntos totales / puntos máximos)||0,297|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 96
 
 <!-- pàgina 97 -->
 
-Plan de Medidas Antifraude 
 
 
 ### **6. TEST DE COMPATIBILIDAD RÉGIMEN DE AYUDAS DE ESTADO Y EVITAR DOBLE FINANCIACIÓN** 
@@ -2345,13 +2161,11 @@ Plan de Medidas Antifraude
 |Puntos relativos (puntos totales/puntos<br>máximos)|0,813||
 
 
-Ajuntamiento de Gavet de la Conca 
 
 97
 
 <!-- pàgina 98 -->
 
-Plan de Medidas Antifraude 
 
 Doble financiación 
 
@@ -2360,13 +2174,11 @@ Doble financiación
 Pregunta Grado de cumplimiento Observaciones<br>1. ¿Se aplican procedimientos para valorar la<br>posible existencia, en su ámbito de gestión, de  3<br>doble financiación en la ejecución del PRTR?<br>2. ¿Se dispone de recursos humanos<br>3<br>específicos para realizar esta tarea?<br>3. ¿Se carece de incidencias previas en relación<br>con doble financiación (en el marco del MRR o  4<br>de cualquier otro fondo europeo)?<br>4. ¿Se constata la realización del análisis sobre<br>la posible existencia de doble financiación por  1<br>todos los niveles de ejecución?<br>Puntos totales 11<br>Puntos máximos 16<br>Puntos relativos (puntos totales/puntos<br>0,688<br>máximos)<br><!-- End of picture text -->
 
 
-Ajuntamiento de Gavet de la Conca 
 
 98
 
 <!-- pàgina 99 -->
 
-Plan de Medidas Antifraude 
 
 
 ### **7. ESTIMACIÓN DEL RIESGO** 
@@ -2395,13 +2207,11 @@ Valores de referencia.
 **Riesgo medio:** Total Valor asignado ≥80 **Riesgo alto:** Total Valor asignado ≥70 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 99
 
 <!-- pàgina 100 -->
 
-Plan de Medidas Antifraude 
 
 
 ## ANEXO 6.- REFERENCIAS PRINCIPIOS Y CRITERIOS DE GESTIÓN 
@@ -2428,11 +2238,9 @@ Responsable: Entidad ejecutora (Órgano gestor)
 |Ajuntamiento de Gavet de la Conca|||100|
 
 
-Ajuntamiento de Gavet de la Conca
 
 <!-- pàgina 101 -->
 
-Plan de Medidas Antifraude 
 
 
 |vinculados al correspondiente hito u objetivo No Crítico del|
@@ -2452,13 +2260,11 @@ Plan de Medidas Antifraude
 |definición del Proyecto/Subproyecto?|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 101
 
 <!-- pàgina 102 -->
 
-Plan de Medidas Antifraude 
 
 
 ### Planificación Anual de Proyectos y Subproyectos 
@@ -2480,11 +2286,9 @@ Plan de Medidas Antifraude
 |Ajuntamiento de Gavet de la Conca|||102|
 
 
-Ajuntamiento de Gavet de la Conca
 
 <!-- pàgina 103 -->
 
-Plan de Medidas Antifraude 
 
 
 |establecido hitos de gestión que permitan la incorporación|
@@ -2511,13 +2315,11 @@ Plan de Medidas Antifraude
 |planificación anual del Proyecto?|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 103
 
 <!-- pàgina 104 -->
 
-Plan de Medidas Antifraude 
 
 
 ### Ejecución de Líneas de acción 
@@ -2541,11 +2343,9 @@ Plan de Medidas Antifraude
 |Ajuntamiento de Gavet de la Conca|||104|
 
 
-Ajuntamiento de Gavet de la Conca
 
 <!-- pàgina 105 -->
 
-Plan de Medidas Antifraude 
 
 
 |importes comprometidos/ejecutados que contribuyen la<br>transición digital en las Actuaciones correspondientes?|
@@ -2573,7 +2373,6 @@ Ajuntamiento de Gavet de la Conca 105
 
 <!-- pàgina 106 -->
 
-Plan de Medidas Antifraude 
 
 
 |24. ¿Se ha calculado en la herramienta informática la|
@@ -2593,13 +2392,11 @@ Plan de Medidas Antifraude
 |28. ¿El hito u objetivo cumplido ha sido marcado en la<br>herramienta informática como finalizado (esta acción<br>requiere firma electrónica)?|||||
 
 
-Ajuntamiento de Gavet de la Conca 
 
 106
 
 <!-- pàgina 107 -->
 
-Plan de Medidas Antifraude 
 
 
 ### Ejecución de Subproyectos (HyO críticos y no críticos) 
@@ -2621,11 +2418,9 @@ Responsable: Entidad ejecutora (Órgano gestor de Subproyecto)
 |Ajuntamiento de Gavet de la Conca|||107|
 
 
-Ajuntamiento de Gavet de la Conca
 
 <!-- pàgina 108 -->
 
-Plan de Medidas Antifraude 
 
 
 |11. En su caso, ¿se ha comprobado que los importes que<br>contribuyen la transición digital del Subproyecto se ha<br>agregado correctamente?||||
@@ -2647,7 +2442,6 @@ Ajuntamiento de Gavet de la Conca 108
 
 <!-- pàgina 109 -->
 
-Plan de Medidas Antifraude 
 
 
 |22. ¿Se ha comprobado que el Subproyecto agrega la|
@@ -2668,13 +2462,11 @@ Plan de Medidas Antifraude
 |tres trimestres siguientes del Subproyecto?|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 109
 
 <!-- pàgina 110 -->
 
-Plan de Medidas Antifraude 
 
 
 |**Cumplimiento HyO críticos y no críticos**|**Sí**|**No**|**No**<br>**aplica**|**Observaciones**|
@@ -2687,13 +2479,11 @@ Plan de Medidas Antifraude
 |38. ¿Se ha cerrado en la herramienta reporte semestral del<br>Subproyecto?|||||
 
 
-Ajuntamiento de Gavet de la Conca 
 
 110
 
 <!-- pàgina 111 -->
 
-Plan de Medidas Antifraude 
 
 
 ### Ejecución de Proyectos (HyO críticos y no críticos) 
@@ -2719,7 +2509,6 @@ Responsable: Entidad ejecutora (Órgano gestor de Proyecto)
 
 <!-- pàgina 112 -->
 
-Plan de Medidas Antifraude 
 
 
 |integran el Proyecto y sus propuestas de acciones<br>correctoras?|
@@ -2742,13 +2531,11 @@ Plan de Medidas Antifraude
 |25. En su caso, ¿ha sido necesaria alguna acción<br>correctiva para que el Proyecto haya agregado la<br>información de previsiones de contribución a la transición<br>ecológica?|||||
 
 
-Ajuntamiento de Gavet de la Conca 
 
 112
 
 <!-- pàgina 113 -->
 
-Plan de Medidas Antifraude 
 
 
 |26. En su caso, ¿se ha comprobado que el Proyecto<br>agrega la información de previsiones de contribución a la<br>transición digital correctamente?|
@@ -2773,7 +2560,6 @@ Ajuntamiento de Gavet de la Conca 113
 
 <!-- pàgina 114 -->
 
-Plan de Medidas Antifraude 
 
 
 |37. ¿Se ha generado en la herramienta el Informe de<br>Gestión del semestre correspondiente y ha sido firmado<br>electrónicamente por el Órgano gestor del Proyecto?|
@@ -2781,13 +2567,11 @@ Plan de Medidas Antifraude
 |38. ¿Se ha cerrado en la herramienta reporte semestral del<br>Proyecto?|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 114
 
 <!-- pàgina 115 -->
 
-Plan de Medidas Antifraude 
 
 
 ### Ejecución de Medidas (HyO CID y OA) 
@@ -2810,13 +2594,11 @@ Responsable: Entidad decisora (Órgano responsable de Medida)
 |12. ¿Se ha generado en la herramienta el Informe de<br>Seguimiento mensual de la Medida?||
 
 
-Ajuntamiento de Gavet de la Conca 
 
 115
 
 <!-- pàgina 116 -->
 
-Plan de Medidas Antifraude 
 
 
 |**Previsiones trimestrales HyO CID y OA**|**Sí**<br>**No**<br>**No aplica**<br>**Observaciones**|
@@ -2834,13 +2616,11 @@ Plan de Medidas Antifraude
 |23. En los casos en los que existe desviación entre la<br>información de previsión de la Medida y la planificada, ¿se<br>han identificado los riesgos y las acciones preventivas y<br>correctorasyse han registrado en la herramienta||
 
 
-Ajuntamiento de Gavet de la Conca 
 
 116
 
 <!-- pàgina 117 -->
 
-Plan de Medidas Antifraude 
 
 
 |informática?|
@@ -2867,7 +2647,6 @@ Ajuntamiento de Gavet de la Conca 117
 
 <!-- pàgina 118 -->
 
-Plan de Medidas Antifraude 
 
 
 |33. ¿Se ha generado en la herramienta el Informe de|
@@ -2878,13 +2657,11 @@ Plan de Medidas Antifraude
 |de la Medida?|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 118
 
 <!-- pàgina 119 -->
 
-Plan de Medidas Antifraude 
 
 
 ### Ejecución de Componentes (HyO CID y OA) 
@@ -2904,13 +2681,11 @@ Responsable: Entidad decisora (Órgano responsable de Componente)
 |7. ¿Se ha cerrado en la herramienta reporte semestral del<br>Componente?|||||
 
 
-Ajuntamiento de Gavet de la Conca 
 
 119
 
 <!-- pàgina 120 -->
 
-Plan de Medidas Antifraude 
 
 
 **2. REFERENCIA ANÁLISIS DE RIESGO SOBRE IMPACTOS MEDIOAMBIENTALES NO DESEADOS (DNSH)** 
@@ -2936,7 +2711,6 @@ Ejecución de líneas de acción-Principio de no hacer daño significativo al Me
 
 <!-- pàgina 121 -->
 
-Plan de Medidas Antifraude 
 
 
 |**Adaptación al cambio climático**<br>¿Su actuación contribuye positivamente a la adaptación al<br>cambio climático de acuerdo con la descripción recogida<br>en el CID?|
@@ -2952,7 +2726,6 @@ Plan de Medidas Antifraude
 
 <!-- pàgina 122 -->
 
-Plan de Medidas Antifraude 
 
 
 |(i) dé lugar a un aumento significativo de la generación,<br>incineración o eliminación de residuos, con la excepción de<br>la incineración de residuos peligrosos no reciclables; o<br>(ii) conduzcan a ineficiencias significativas en el uso directo<br>o indirecto de cualquier recurso natural en cualquier etapa<br>de su ciclo de vida que no se minimicen con medidas<br>adecuadas; o<br>(iii) causar un daño significativo y a largo plazo al medio<br>ambiente con respecto a la economía circular?|
@@ -2966,20 +2739,17 @@ Plan de Medidas Antifraude
 
 <!-- pàgina 123 -->
 
-Plan de Medidas Antifraude 
 
 
 |reduzcan el uso de plaguicidas?|
 |---|
 
 
-Ajuntamiento de Gavet de la Conca 
 
 123
 
 <!-- pàgina 124 -->
 
-Plan de Medidas Antifraude 
 
 
 ### **3. REFERENCIA SOBRE AYUDAS DE ESTADO Y DOBLE FINANCIACIÓN EN EL MARCO DEL PRTR** 
@@ -3008,11 +2778,9 @@ Con el fin de asegurar el cumplimiento de la normativa europea en materia de ayu
 |Ajuntamiento de Gavet de la Conca||||124|
 
 
-Ajuntamiento de Gavet de la Conca
 
 <!-- pàgina 125 -->
 
-Plan de Medidas Antifraude 
 
 
 |mercado interior, o por otras excepciones legalmente<br>establecidas?|
@@ -3042,13 +2810,11 @@ iv. A la solicitud de pago se debe adjuntar «una declaración de gestión en la
 […] los fondos se han gestionado de conformidad con todas las normas aplicables, en 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 125
 
 <!-- pàgina 126 -->
 
-Plan de Medidas Antifraude 
 
 
 particular las normas relativas a la prevención de conflictos de intereses, del fraude, de la corrupción y de la doble financiación procedente del Mecanismo y de otros programas de la Unión, de conformidad con el principio de buena gestión financiera» (art.22). 
@@ -3068,26 +2834,22 @@ i. El apartado 4.6.6 contempla la realización de auditorías específicas sobre
 |4. ¿El proyecto cuenta con su propio Código Único de<br>Identificación de Proyecto, conforme a lo establecido en||||
 
 
-Ajuntamiento de Gavet de la Conca 
 
 
 126
 
 <!-- pàgina 127 -->
 
-Plan de Medidas Antifraude 
 
 
 la Orden HAC XXX/2021, de XX de junio? En caso de responder «NO» en cualquiera de las preguntas 2, 3 y 4, debería saltar la alarma. 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 127
 
 <!-- pàgina 128 -->
 
-Plan de Medidas Antifraude 
 
 
 ## ANEXO 7.- MODELOS DE DECLARACIÓN 
@@ -3113,13 +2875,11 @@ De presentarse tal caso, el agente de que se trate se abstendrá de actuar y ele
 2. A los efectos del apartado 1, existirá conflicto de intereses cuando el ejercicio imparcial y objetivo de las funciones de los agentes financieros y demás personas a que se refiere el apartado 1 se vea comprometido por razones familiares, afectivas, de afinidad política o nacional, de interés económico o por cualquier otro motivo de interés común con el beneficiario.” 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 128
 
 <!-- pàgina 129 -->
 
-Plan de Medidas Antifraude 
 
 
 ### Según proceda: 
@@ -3143,13 +2903,11 @@ Don/Doña ____, DNI ____,como Consejero Delegado/Gerente/ de la entidad ____, co
 1. La letra d) del apartado 2: «recabar, a efectos de auditoría y control del uso de fondos en 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 129
 
 <!-- pàgina 130 -->
 
-Plan de Medidas Antifraude 
 
 
 relación con las medidas destinadas a la ejecución de reformas y proyectos de inversión en el marco del plan de recuperación y resiliencia, en un formato electrónico que permita realizar búsquedas y en una base de datos única, las categorías armonizadas de datos siguientes: 
@@ -3173,13 +2931,11 @@ Fdo. ____
 Cargo: ____ 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 130
 
 <!-- pàgina 131 -->
 
-Plan de Medidas Antifraude 
 
 
 **C. DECLARACIÓN DE COMPROMISO EN RELACIÓN CON LA EJECUCIÓN DE ACTUACIONES DEL PLAN DE RECUPERACIÓN, TRANSFORMACIÓN Y RESILIENCIA (PRTR)** 
@@ -3195,7 +2951,6 @@ Fdo. ____
 Cargo: ____ 
 
 
-Ajuntamiento de Gavet de la Conca 
 
 131
 

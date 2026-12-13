@@ -31,7 +31,6 @@ Requisits tècnics per accedir a les notificacions Pág. 1/4 electròniques
 
 <!-- pàgina 3 -->
 
-Requisits tècnics per accedir a les notificacions electròniques 
 
 Pág. 1/1 
 
@@ -66,7 +65,6 @@ En cas de dubtes o problemes tècnics amb el certificat digital, cal que us pose
 
 <!-- pàgina 4 -->
 
-Requisits tècnics per accedir a les notificacions electròniques 
 
 Pág. 2/1 
 

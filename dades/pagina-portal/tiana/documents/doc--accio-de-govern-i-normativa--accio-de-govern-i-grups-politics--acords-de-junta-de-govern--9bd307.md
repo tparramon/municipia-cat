@@ -49,7 +49,6 @@ JGL031121
 
 <!-- pàgina 2 -->
 
-JGL031121 
 
 <mark>l’Alcaldessa declara constituïda vàlidament la Junta de Govern Local i es procedeix a tractar els assumptes previstos a l’ordre del dia.</mark> 
 
@@ -73,7 +72,6 @@ JGL031121
 
 <!-- pàgina 3 -->
 
-JGL031121 
 
 <mark>B58507575, per la revisió i manteniment anual dels extintors. (Exp. 2910/21).</mark> 
 
@@ -97,7 +95,6 @@ JGL031121
 
 <!-- pàgina 4 -->
 
-JGL031121 
 
 <mark>(1% del pressupost).</mark> 
 
@@ -123,7 +120,6 @@ JGL031121
 
 <!-- pàgina 5 -->
 
-JGL031121 
 
 <mark>dipòsit per a la posterior gestió.</mark> 
 
@@ -150,7 +146,6 @@ JGL031121
 
 <!-- pàgina 6 -->
 
-JGL031121 
 
 - <mark>248,68 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost).</mark> 
 
@@ -176,7 +171,6 @@ JGL031121
 
 <!-- pàgina 7 -->
 
-JGL031121 
 
 **<mark>- Exp. 2844/21.-</mark>** <mark>Aprovar, de conformitat amb l’informe emès per l’Arquitecte Municipal, la devolució sol·licitada per xxx, de la fiança constituïda en el seu dia en concepte de gestió de residus, per respondre dels treballs d'instal·lació solar fotovoltaica per aprofitament elèctric, al Cr. Pau Casals, xxx (Exp. 2048/21).</mark> 
 
@@ -199,7 +193,6 @@ JGL031121
 
 <!-- pàgina 8 -->
 
-JGL031121 
 
 <mark>la instal·lació.</mark> 
 
@@ -226,7 +219,6 @@ JGL031121
 
 <!-- pàgina 9 -->
 
-JGL031121 
 
 <mark>el codi de gestor, el domicili de l'obra i l'import rebut en concepte de dipòsit per a la posterior gestió.</mark> 
 
@@ -254,7 +246,6 @@ JGL031121
 
 <!-- pàgina 10 -->
 
-JGL031121 
 
 <mark>obres, la sol·licitud amb els certificats corresponents de posta en marxa de la instal·lació.</mark> 
 
@@ -278,7 +269,6 @@ JGL031121
 
 <!-- pàgina 11 -->
 
-JGL031121 
 
 <mark>obres, la sol·licitud amb els certificats corresponents de posta en marxa de la instal·lació.</mark> 
 
@@ -302,7 +292,6 @@ JGL031121
 
 <!-- pàgina 12 -->
 
-JGL031121 
 
 <mark>La primera ocupació resta condicionada al compliment dels següents requisits:</mark> 
 
@@ -334,7 +323,6 @@ _<mark>2.- Donar conformitat a l’escriptura de consolidació de permuta i canc
 
 <!-- pàgina 13 -->
 
-JGL031121 
 
 _<mark>Ciutat SCCL en els termes indicats a la part expositiva de l’acord i en relació a l’escriptura de permuta de finques a canvi d’obra futura atorgada en data 13 de novembre de 2018 en virtut de la qual es va fer transmissió a Fem Ciutat SCCL de la propietat d’una parcel·la agrupada de titularitat municipal ubicada a l’àmbit del Pla Parcial Vessants II, a canvi de 18 habitatges i 18 places d’aparcament. “=</mark>_ 
 
@@ -354,7 +342,6 @@ _<mark>=” Donar conformitat a la constitució per part de Fem Ciutat, d’un a
 
 <!-- pàgina 14 -->
 
-JGL031121 
 
 # **<mark>FRARES.</mark>** 
 
@@ -388,7 +375,6 @@ _3.- Requerir a Igreen Eco Concept Services  com a empresa millor classificada, 
 
 <!-- pàgina 15 -->
 
-JGL031121 
 
 _per signar quants documents siguin necessaris per a l’efectiu compliment dels anteriors acords."=_ 
 
@@ -405,7 +391,6 @@ Considerant allò que preveuen els articles 151 i 153 de la Llei 9/2017 de 8 de 
 
 <!-- pàgina 16 -->
 
-JGL031121 
 
 iva exclòs, de conformitat amb els plecs que han regit la licitació i l’oferta presentada. 
 
@@ -427,7 +412,6 @@ iva exclòs, de conformitat amb els plecs que han regit la licitació i l’ofer
 
 <!-- pàgina 17 -->
 
-JGL031121 
 
 
 <mark>1.- Aprovar, a l’emparament de l’establert a l’article 118 de la Llei 9/2017 de Contractes del Sector Públic,  el contracte menor per realitzar una anàlisi prèvia del sistema de videovigilancia i el procés de licitació, incloent la redacció del plec tècnic, suport en la redacció del plec administratiu, suport en la resposta a consulta, anàlisi comparativa de les ofertes de criteris de judici de valor, anàlisi comparativa de les ofertes de criteris automàtics i elaboració de l’informe d’adjudicació, d’acord amb l’oferta presentada i l’informe  dels serveis tècnics que consta a l’expedient.</mark> 

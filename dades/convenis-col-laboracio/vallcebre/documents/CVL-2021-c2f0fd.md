@@ -44,7 +44,6 @@ Es reconeixen la capacitat legal necessària per actuar en la representació que
 
 <!-- pàgina 2 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 - **VI** Que l'Ajuntament de  Vallcebre, està interessat a garantir el normal desenvolupament del Servei d’Arxiu Municipal dotant-lo dels recursos i serveis necessaris per a l’acompliment de les seves funcions. 
@@ -73,7 +72,6 @@ L’adhesió a la Xarxa d’Arxius Municipals dona dret a participar i gaudir de
 
 <!-- pàgina 3 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 ## **<u>Quart</u> Obligacions de la Diputació de Barcelona** 
@@ -110,7 +108,6 @@ La Diputació de Barcelona i els ens adherits a la Xarxa d’Arxius Municipals h
 
 <!-- pàgina 4 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 responsables del tractament com d’encarregats del tractament de les dades personals a tractar en el decurs de les actuacions que es desenvolupin des de i en el marc de la Xarxa d’Arxius Municipals. 
@@ -145,7 +142,6 @@ El tractament de les dades personals s’ha de dur a terme d’acord amb les pre
 
 <!-- pàgina 5 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 - b) Mantenen el deure de secret respecte de les dades de caràcter personal a les quals hagin tingut accés en virtut del corresponent encàrrec, fins i tot després que en finalitzi l’objecte. 
@@ -176,7 +172,6 @@ Es crearà una Comissió de Seguiment del present conveni, de caràcter paritari
 
 <!-- pàgina 6 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 ## **<u>Novè</u> Modificació del conveni** 

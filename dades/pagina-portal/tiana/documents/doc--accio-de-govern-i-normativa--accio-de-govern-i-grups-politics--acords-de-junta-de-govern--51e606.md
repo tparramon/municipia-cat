@@ -50,7 +50,6 @@ Diputació de Barcelona comunica i tramet el treball “Pla d’Estalvi Energèt
 
 <!-- pàgina 2 -->
 
-JGL030119 
 
 Resolució del Vicepresident de l’Àrea Metropolitana de Barcelona aprovant l’adjudicació del contracte per a la realització de la certificació energètica a 44 edificis d’equipaments públics del municipis metropolitans. 
 
@@ -80,7 +79,6 @@ Atès que la Junta de Govern Local a la sessió celebrada el dia 15 de novembre 
 
 <!-- pàgina 3 -->
 
-JGL030119 
 
 _2.- Aprovar, de conformitat amb l’article  117 de la Llei 9/2017 de Contractes del Sector Públic, l’expedient de contractació, per procediment obert no harmonitzat, de l’execució dels treballs  “Implantació del carril bici al llarg de la Riera de Tiana”._ 
 
@@ -114,7 +112,6 @@ Atès que practicada la licitació s’han presentat set ofertes, i la mesa de c
 
 <!-- pàgina 4 -->
 
-JGL030119 
 
 3.- Adjudicar el contracte de l’execució dels treballs _“Implantació del carril bici al llarg de la Riera de Tiana  ”_ a l’empresa OBRES I SERVEIS ROIG S.A. (A-08743098) per un import de 197.828,38 euros iva inclòs, condicionat al compliment del requeriment contingut a l’apartat anterior i amb subjecció al Plec i a l’oferta presentada. 
 

@@ -47,7 +47,6 @@ Pupes: insecte que ha passat I’estat de larva i prepara la seva darrera metamo
 
 <!-- pàgina 2 -->
 
-Plaça de la Vila, 1 
 
 Aigües estancades: acumulació d’aigua que, en quedar lliurement a disposició dels insectes, aquests poden pondre-hi ous i, per tant, reproduir-se. 
 
@@ -147,7 +146,6 @@ Les infraccions es quantifiquen con a lleus, greus o molt greus, tenint en compt
 
 <!-- pàgina 5 -->
 
-Plaça de la Vila, 1 
 
 <u>Es consideren infraccions molt greus:</u> 
 

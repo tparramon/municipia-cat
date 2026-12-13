@@ -73,11 +73,9 @@ Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 05
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
 SIGNATURES 
 
@@ -112,17 +110,13 @@ Les Administracions Públiques i els ens o organismes gestors dels béns immoble
 
 Per als béns immobles de característiques especials, quan el propietari tingui la condició de contribuent en raó de la superfície no afectada per les concessions, actuarà com substitut del contribuent, l'ens o organisme públic al que es refereix l'apartat anterior, el qual no podrà repercutir en el contribuent l'import del deute tributari satisfet. 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
 SIGNATURES 
 
@@ -163,17 +157,13 @@ Una vegada acceptada per l’Administració la sol·licitud de divisió, les dad
 
 _Article 3.- Responsables i successors_ 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
 SIGNATURES 
 
@@ -216,17 +206,13 @@ _Article 4.- Beneficis fiscals de concessió obligatòria_
 
 a) Els que essent propietat de l’Estat, de les Comunitats Autònomes o de les Entitats locals estan directament afectes a la defensa nacional, la seguretat ciutadana i als serveis educatius i penitenciaris, així com els de l’Estat afectes a la defensa nacional. 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
 SIGNATURES 
 
@@ -269,17 +255,13 @@ j) La superfície de les forest en què es realitzin repoblacions forestals o re
 
 Aquesta exempció té una durada de quinze anys, comptats a partir del període impositiu següent al que es realitzi la sol·licitud. 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
 SIGNATURES 
 
@@ -324,17 +306,13 @@ a) Els urbans, la quota líquida dels quals sigui inferior a 10 euros.
 
 b) Els rústics, en el cas que, per a cada subjecte passiu, la quota líquida corresponent a la totalitat de béns rústics posseïts en el Municipi sigui inferior a 10 euros. 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
 SIGNATURES 
 
@@ -381,17 +359,13 @@ El termini d’aplicació d’aquesta bonificació comprendrà des del període 
 
 ## _Als efectes d’aquesta Ordenança s’entendrà per:_ 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
 SIGNATURES 
 
@@ -438,17 +412,13 @@ _L’aplicació de la bonificació quedarà condicionada a l’emissió d’un i
 
 _Article 6.- Base imposable i base liquidable_ 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
 SIGNATURES 
 
@@ -489,17 +459,13 @@ Aquesta reducció s’aplicarà d’ofici sense que sigui necessari que els subj
 
 El coeficient reductor tindrà el valor de 0,9 el primer any de la seva aplicació i anirà disminuint en 0,1 anualment fins la seva desaparició. El component individual de la reducció serà la diferència positiva entre el nou valor cadastral assignat a l’immoble i la base liquidable de l’exercici immediat anterior a l’entrada en vigor d’aquell. 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
 SIGNATURES 
 
@@ -536,17 +502,13 @@ e) El component individual, en el cas d'actualització de valors cadastrals per 
 
 El valor base abans esmentat serà la base liquidable de l’any anterior a l’entrada en vigor del nou valor, sempre que els immobles conservin la seva anterior classificació. 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 11 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
 SIGNATURES 
 
@@ -591,15 +553,12 @@ _4. La quota líquida s’obtindrà minorant la quota íntegra en l’import de 
 
 - CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 12 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
 SIGNATURES 
 
@@ -644,17 +603,13 @@ Per a gaudir de l’esmentada bonificació, els interessats hauran de sol·licit
 
 a) Acreditar que l’empresa es dedica a l’activitat d’urbanització, construcció i promoció immobiliària, mitjançant la presentació dels estatuts de la societat. 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 13 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
 SIGNATURES 
 
@@ -699,17 +654,13 @@ Per a gaudir de la bonificació, s’haurà de presentar davant la hisenda munic
 
 Aquesta bonificació, que tindrà caràcter pregat, es concedirà pel període de vigència del títol de família nombrosa i es mantindrà mentre no variïn les circumstàncies familiars. 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 14 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
 SIGNATURES 
 
@@ -756,17 +707,13 @@ Per a gaudir de la bonificació es requerirà que el subjecte passiu l'hagi sol�
 
 ## _Article 9.- Període impositiu i meritació de l’impost_ 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 15 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
 SIGNATURES 
 
@@ -807,13 +754,10 @@ _Article 10.- Règim de declaracions, comunicacions i sol·licituds_
 
 a) La realització de noves construccions i l’ampliació, rehabilitació, demolició o enderrocament de les ja existents, ja sigui parcial o total. No es consideraran com a tal les obres o reparacions que tinguin per objecte la mera conservació i manteniment dels edificis, i les que afectin només a característiques ornamentals o decoratives. 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 16 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
@@ -868,11 +812,9 @@ CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCE
 
 <!-- pàgina 17 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
 SIGNATURES 
 
@@ -913,17 +855,13 @@ _Article 12.- Règim d’ingrés_
 
 Les liquidacions de venciment singular han de ser satisfetes en els períodes fixats per la Llei general tributària, que són: 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 18 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
 SIGNATURES 
 
@@ -962,17 +900,13 @@ No obstant, en casos excepcionals, l’Ajuntament pot acordar la suspensió del 
 
 5. Si el motiu d’oposició es fonamenta l'existència de possibles errades en la descripció cadastral de l'immoble, imputables a la Direcció General del Cadastre, no se suspendrà en cap cas, per aquest fet, el cobrament de la liquidació impugnada. Sense perjudici 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 19 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
 SIGNATURES 
 
@@ -1015,17 +949,13 @@ Els tècnics d’aquest Organisme responsables de la col·laboració en matèria
 
 5. No obstant l’anterior, en els casos en que la gestió hagi estat delegada en la Diputació de Barcelona, l’Ajuntament es reserva la facultat de realitzar per si mateix i sense necessitat d’avocar de forma expressa la competència, les facultats d’aprovar determinades actuacions singulars de recaptació, concedir beneficis fiscals, realitzar liquidacions per determinar els deutes tributaris o aprovar l’anul·lació, total o parcial, de 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 20 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_1_IBI _2025_09012025** 
 
 SIGNATURES 
 
@@ -1068,7 +998,5 @@ Vist i plau L’alcalde
 
 ## **Signat electrònicament per qui s’indica.** 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 

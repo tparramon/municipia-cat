@@ -88,7 +88,6 @@ N **ombre de regidors presents durant la votació** : 7 **Vots a favo** r: 7
 
 # N **ombre de regidors presents durant la votació: 7** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -126,7 +125,6 @@ Atès tot l’exposat, es proposa al Ple, l’adopció dels següents **ACORDS:*
 
 **SEGON.** Sotmetre l’expedient al tràmit d’informació pública per un termini de trenta dies, mitjançant la publicació d’anuncis en el BOP, a l’e-tauler i al tauler d’anuncis de l’Ajuntament, a fi de què qualsevol interessat pugui presentar al·legacions o reclamacions que consideri escaients. En el cas de què no es presentin al·legacions durant aquest termini, l’acord d’aprovació inicial s’elevarà a definitiu. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -171,7 +169,6 @@ S’adjunta la relació de decrets pendents de donar-ne compte al Ple:
 |219/2018|28/12/2018|Inici expedient de contractació. Enllumenat públic. Renovació de les|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -206,7 +203,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |17/2019|<br>01/02/2018|<br>Compareixença, Emplaçament als possibles interessats, i remissió<br>de l'expedient administratiu al JCA de Lleida, RCA ordinari<br>499/2018-Secció B-|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -238,7 +234,6 @@ La Sra. Mercè VALLS i QUEROL, diu que el que més li preocupa són els preceden
 
 **Acord:** El Ple de la corporació es dóna per assabentat de les rendicions efectuades i que contenen la següent informació: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -257,15 +252,12 @@ El període mig de pagament 4r TRIM. 2018 **:  11,03 dies**
 
 # **INFORME DE MOROSITAT** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -299,7 +291,6 @@ _No obstante, el plan de ajuste ha de considerarse vigente hasta la completa amo
 
 _Este es el informe que se emite y se somete a superior criterio de la Corporación.”_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -333,7 +324,6 @@ El Sr. Màrius CODINA i CLOSA, regidor no adscrit, diu que li fa por aquesta act
 
 El Sr. Alcalde diu que comparteix aquesta preocupació i mirarà de controlar-ho en la mesura que pugui, malgrat no poder-hi fer massa cosa. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -377,7 +367,6 @@ La Sra. Mercè VALLS i QUEROL, diu que entén el tarannà humà però aquest és
 
 Essent les 22:55h la Sra. M. Angeles LOUZAN i VÁZQUEZ, regidora del grup municipal d’Esquerra Republicana de Catalunya – Acord Municipal (ERC-AM), s’absenta de la sessió. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -405,5 +394,4 @@ Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU
 
 Essent les 23:00 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

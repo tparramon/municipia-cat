@@ -70,7 +70,6 @@ Segon. Aprovar els Plecs de clàusules administratives particulars que, juntamen
 
 Tercer. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament en la forma prevista a l'article 135 de la LCSP per a que en el termini de 10 dies hàbils a comptar des de l’endemà de la publicació es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 2
 
@@ -86,7 +85,6 @@ Tercer. Designar l’administrativa de contractació responsable del contracte.
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-10864 i AD 20269-64. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 3459/2026. DESPESA. SUBMINISTRAMENT DE 9 MALETES PEL CONTROL DE CLOR LLIURE, PH I TEMPERATURA AIXÍ COM LÍQUID REACTIU PER EL CONTROL DE LA LEGIONEL·LOSI** 
 
@@ -102,7 +100,6 @@ Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència 
 
 <!-- pàgina 4 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 3980/2026. DESPESA. SUBMINISTRAMENT DE L'EQUIPAMENT TÈCNIC I DEL SERVEI DE POSADA A PUNT D'UN ESPAI MULTIDISCIPLINARI A LA MASIA CAN RIERA** 
 
@@ -114,7 +111,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-9119. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 1340/2026. DESPESA. SUBMINISTRAMENT D’ESPAIS ACTIUS AL PARC JOAN ARMENGOL** 
 
@@ -132,7 +128,6 @@ Quart. Designar l’arquitecta municipal responsable del contracte.
 
 Cinquè. Notificar aquest acord als candidats que han participat en el procediment. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 2762/2026. DESPESA. SUBMINISTRAMENT I INSTAL·LACIÓ D’ESPAIS ACTIUS AL PARC DELS VESSANTS** 
 
@@ -146,7 +141,6 @@ Quart. Designar l’arquitecta municipal responsable del contracte.
 
 Cinquè. Notificar aquest acord als candidats que han participat en el procediment. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 3353/2026. DESPESA. SERVEI DE DIRECCIÓ D’OBRA DE L'EXECUCIÓ DEL PROJECTE D'ENLLUMENAT PÚBLIC EN EL NOU PARC ENTRE CR. MARE DE DEU DE LA MERCÈ I AV. ONZE DE SETEMBRE** 
 
@@ -162,7 +156,6 @@ Tercer. Designar Antoni Tubau, tècnic de medi ambient, responsable del contract
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-10238. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 4488/2026. DESPESA. RELACIÓ DE FACTURES** 
 
@@ -172,7 +165,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2026-98 comprensiva de 7 fulls per un import de  88.959,71 euros en els termes que consten a l’informe d’intervenció (Exp. 4488/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 2537/2026. LLICÈNCIA URBANÍSTICA A CAN FATJÓ, C. SANT JOSEP, XX** 
 
@@ -210,7 +202,6 @@ Ordenança Fiscal 23 Taxa de llicència urbanística: 755,00€.
 
 Fiances art.16 OME Aval elements urbanístics públics malmesos: 1.132,50€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 3317/2026. LLICÈNCIA URBANÍSTICA A LA RIERA DE TIANA, XX ENTRESOL XX** 
 
@@ -250,7 +241,6 @@ Ordenança Fiscal 23 Taxa de llicència urbanística: 100,00€.
 
 Fiances art.16 OME Aval elements urbanístics públics malmesos: 150,00€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **12.- EXPEDIENT 4453/2026. LLICÈNCIA PER LA TALA D'UN PI I UN EUCALIPTUS A LA CAN MOSA, A LA RIERA D'EN FONT, XX** 
 
@@ -268,7 +258,6 @@ Quantitat que haurà d'ingressar dins dels terminis legalment establerts mitjan�
 
 No cal dipòsit previ, en aplicació de la Ordenança Fiscal núm. 23 per la Norma Granada, atès que el 19 d’octubre es comunica que el pi  va caure, degut a les pluges, ja que el pi pinyer ja tenia risc de fallada biomecànica i una inclinació superior als 40º respecte de la vertical i presentava fissures al terreny i al voltant del coll del arrel i l’eucaliptus era mort en el moment de realitzar el primer informe. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- TEMES SOBREVINGUTS** 
 

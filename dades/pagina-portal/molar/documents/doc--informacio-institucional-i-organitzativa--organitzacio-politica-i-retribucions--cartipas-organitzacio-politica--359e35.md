@@ -77,7 +77,6 @@ La Mesa d’edat està integrada per la Regidora electe de major edat, Sra. Mari
 Els designats per compondre la Mesa constitueixen i passen a presidir la sessió dient la regidora de menor edat  "ES DECLARA CONSTITUÏDA LA MESA D’EDAT PER ESTAR 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -108,7 +107,6 @@ Així, d’acord amb l’Acta de proclamació, són membres electes:
 Alentorn Magdaleno, Anna (AM – AM) Bargalló Rosell, Montse (AM – AM) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -143,7 +141,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -174,7 +171,6 @@ Normativa aplicable:
 La mesa d’edat verifica les credencials dels membres electes així com la seva identitat. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -205,7 +201,6 @@ En data 28/5/2023 es van celebrar les eleccions locals, en virtut del que dispos
 Per part de la Junta Electoral de Zona s’ha remés l’acta de proclamació que conté esment exprés del nombre d'electors de les Seccions, de votants, dels vots obtinguts per cada candidatura, dels vots en blanc, dels vots vàlids i dels vots nuls, i dels escons obtinguts per cada candidatura, així com la relació nominal dels electes. Altrament consta a l’esmentada Acta que no s’ha presentat recurs contenciós electoral davant la Junta Electoral Central. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -238,7 +233,6 @@ La Sra. Anna Alentorn Magdaleno respon: Prometo.
 **Segon.-** Donar possessió del càrrec de regidora el càrrec electe referenciat. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -267,7 +261,6 @@ Alentorn Magdaleno, Anna (AM – AM) Bargalló Rosell, Montse (AM – AM) Cubell
 ### **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -302,7 +295,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 ### **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -333,7 +325,6 @@ La mesa d’edat verifica les credencials dels membres electes així com la seva
 **Primer.-** Convidar a la Sra. Cubells Batiste, Judith (AM – AM) per tal que prengui possessió del càrrec de regidora de la Corporació, un cop hagi atorgat el seu jurament o promesa davant el Ple, de conformitat amb el Reial decret 707/1979, de 5 d’abril, regulador de la fórmula per a la presa de possessió de càrrecs o funcions públiques, que diu: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -364,7 +355,6 @@ Per procedir a la constitució de la Corporació cal que els membres electes pre
 Així, d’acord amb l’Acta de proclamació, són membres electes: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -399,7 +389,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -428,7 +417,6 @@ Normativa aplicable:
 - b.  Reial decret 2568/1986, de 28 de novembre, pel qual s’aprova el Reglament d’ organització funcionament i règim jurídic de les entitats locals (ROF) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -467,7 +455,6 @@ _a. Poden ser candidats tots els regidors que encapçalin les seves corresponent
 _b. Si algun d'ells obté la majoria absoluta dels vots dels regidors és proclamat electe. c. Si cap d'ells obté aquesta majoria és proclamat Alcalde el regidor que encapçali la llista que hagi obtingut major nombre de vots populars en el corresponent municipi. En cas d'empat es resoldrà per sorteig._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -498,7 +485,6 @@ Poden ser candidats tots els Regidors que encapçalin els seus corresponents lli
 En aquest sentit, encapçalen les corresponents llistes els següents regidors: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -535,7 +521,6 @@ _El Sr._ Pere Pellejà llop promet segons la fórmula indicada.
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -568,7 +553,6 @@ La legislació i normativa aplicable és:
 L’article 36 del ROF estableix l’obligació de les persones titulars de la Secretaria i de la Intervenció municipals de prendre les mesures necessàries perquè el dia de la constitució de la nova corporació es faci un arqueig i estiguin preparats i actualitzats els justificants de les existències en metàl·lic o valors propis de la corporació, dipositats en la caixa municipal o en entitats bancàries, així com la documentació relativa a l’inventari del patrimoni de la corporació i al dels seus organismes autònoms. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -603,7 +587,6 @@ Una vegada finalitzat el procés electoral pertoca realitzar totes les tramitaci
 ### **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -634,7 +617,6 @@ No obstant, S'aporta Balanç de Situació a 31 de desembre de 2022, que reflecte
 El secretari interventor 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -677,7 +659,6 @@ _Reptes del municipi- Solvència i seguretat econòmica, cohesió social i proje
 _Reptes com a comarca: fer front a l’envelliment i la despoblació, a les agressions del territori com les línies MATT i els parcs eòlics i solars irracionals i la gestió dels recursos hídrics com el cas urgent de la gestió del riu Siurana._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -698,14 +679,12 @@ s’aixeca la sessió essent les xx:xx hores del dissabte 17 de juny de 2023
 Secretari Interventor Alcalde President Adolf Pellejà Llebaria Pere Pellejà Llop 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
 <!-- pàgina 22 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -757,7 +736,6 @@ Annex 1 del punt 13
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -795,7 +773,6 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere P
 **7** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
@@ -839,14 +816,12 @@ Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere P
 **8** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 
 <!-- pàgina 26 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Adolf PELLEJÀ LLEBARIA - DNI ** (SIG) el dia 21/06/2023 a les 14:45:10 i Pere Pellejà Llop - DNI ** (TCAT) el dia 22/06/2023 a les 07:37:48
 ```
 

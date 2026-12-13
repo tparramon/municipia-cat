@@ -83,7 +83,6 @@ Si les fusteries noves són de fusta hauran de ser de procedència controlada o 
 
 <!-- pàgina 2 -->
 
-Dilluns, 16 de març de 2015 
 
 
 En cas de fusteries de fusta en què es mantingui el marc i se substitueixi el vidre per a aconseguir la transmitància requerida, se subvencionarà la renovació del vidre i l'adaptació del marc. 
@@ -149,7 +148,6 @@ Es subvencionen les instal·lacions d'aprofitament de l'energia solar mitjançan
 
 <!-- pàgina 3 -->
 
-Dilluns, 16 de març de 2015 
 
 
 ## 2.3. En referència als tres apartats següents: 
@@ -221,7 +219,6 @@ Memòria tècnica del projecte, on ha d'incloure, com a mínim, les dades següe
 
 <!-- pàgina 4 -->
 
-Dilluns, 16 de març de 2015 
 
 
 2.c.8.4.2) Demanda anual (kWh). 
@@ -289,7 +286,6 @@ Seran subvencionables tots aquells sistemes i mecanismes que comportin un aprofi
 
 <!-- pàgina 5 -->
 
-Dilluns, 16 de març de 2015 
 
 
 3.c.a) Neteja de superfícies 
@@ -359,7 +355,6 @@ La quantia màxima de cada una de les línies de subvencions es la següent:
 
 <!-- pàgina 6 -->
 
-Dilluns, 16 de març de 2015 
 
 
 - Per renovar finestres i tancaments exteriors- la quantitat màxima és del 50% del cost subvencionable i fins un màxim de 1.000 EUR per instal·lació. 
@@ -421,7 +416,6 @@ b) En cas que la persona beneficiària no justifiqui correctament tot l'import e
 
 <!-- pàgina 7 -->
 
-Dilluns, 16 de març de 2015 
 
 
 c) Una vegada presentades les justificacions l'Ajuntament d'Orís pagarà a les persones beneficiàries la subvenció concedida sempre que s'acrediti el pagament de l'obra realitzada. 

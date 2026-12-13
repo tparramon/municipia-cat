@@ -54,7 +54,6 @@ JGL100321
 
 <!-- pàgina 2 -->
 
-JGL100321 
 
 <mark>subvencions en règim de concurrència competitiva, per a l’execució d’actuacions de manteniment i conservació de lleres públiques. (re 1016).</mark> 
 
@@ -81,7 +80,6 @@ JGL100321
 
 <!-- pàgina 3 -->
 
-JGL100321 
 
 **<mark>1.000,00 euros,</mark>** <mark>a L'ORTIGACOOP SCCL, pels Tallers d'alimentació saludable a l'Escola Lola Anglada. (Exp. 745/21)</mark> 
 
@@ -108,7 +106,6 @@ JGL100321
 
 <!-- pàgina 4 -->
 
-JGL100321 
 
 <mark>del 2020</mark> _<mark>,</mark>_ <mark>una despesa de</mark> **<mark>4.858,44 euros,</mark>** <mark>a A.S.P.A SLU, pel manteniment i prestacions de Serveis Audiovisuals a Ràdio Tiana. (Exp. 645/21)</mark> 
 
@@ -132,7 +129,6 @@ JGL100321
 
 <!-- pàgina 5 -->
 
-JGL100321 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 203,82 euros, s’aprova la següent liquidació:</mark> 
 
@@ -162,7 +158,6 @@ JGL100321
 
 <!-- pàgina 6 -->
 
-JGL100321 
 
 
 <mark>Abans de l’inici de les obres caldrà avisar als Tècnics Municipals per l’acta de replanteig.</mark> 
@@ -193,7 +188,6 @@ JGL100321
 
 <!-- pàgina 7 -->
 
-JGL100321 
 
 - <mark>Només es deixa canviar la peça de borada. No és podrà modificar la cota de la vorera en la resta de la seva extensió.</mark> 
 
@@ -223,7 +217,6 @@ JGL100321
 
 <!-- pàgina 8 -->
 
-JGL100321 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -251,7 +244,6 @@ JGL100321
 
 <!-- pàgina 9 -->
 
-JGL100321 
 
 - <mark>158,34 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost).</mark> 
 
@@ -277,7 +269,6 @@ JGL100321
 
 <!-- pàgina 10 -->
 
-JGL100321 
 
 <mark>La primera ocupació resta condicionada al compliment dels següents requisits:</mark> 
 

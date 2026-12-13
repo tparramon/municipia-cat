@@ -51,7 +51,6 @@ JGL020621
 
 <!-- pàgina 2 -->
 
-JGL020621 
 
 **12.APROVACIÓ MODEL CONVENI COL·LABORACIÓ DESENVOLUPAMENT CAMPUS I CASALS ESTIU 2021.** **<mark>13.- URGÈNCIA.- PROTOCOL DE FUNCIONAMENT DE LA PISCINA ESTIU 2021.</mark>** 
 
@@ -76,7 +75,6 @@ _<mark>Atès que el Sr. xxx té interposat un recurs contenciós administratiu a
 
 <!-- pàgina 3 -->
 
-JGL020621 
 
 _<mark>Atès que dels informes que consten a l’expedient es dedueix que l’asfalt de la via pública estava aixecat com a conseqüència de les arrels dels arbres i, en tot cas presentava un estat de degradació i importants irregularitats del ferm.</mark>_ 
 
@@ -98,7 +96,6 @@ _<mark>- Comunicar a la Lletrada representant de la companyia d’assegurances d
 
 <!-- pàgina 4 -->
 
-JGL020621 
 
 <mark>Papers de Vi.</mark> 
 
@@ -117,7 +114,6 @@ JGL020621
 
 <!-- pàgina 5 -->
 
-JGL020621 
 
 - Autoritzar a càrrec de l'aplicació pressupostària 1522-22701 "Prestació Serveis Manteniment (ascensors/alarmes..) ", del pressupost prorrogat de 2020, una despesa de 3.101,08 euros iva inclòs, a Climatización Saufer (B25325622) pel manteniment de la caldera de l’Escola Tiziana.(Exp. 91/2021). 
 
@@ -143,7 +139,6 @@ JGL020621
 
 <!-- pàgina 6 -->
 
-JGL020621 
 
 <mark>finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat.</mark> 
 
@@ -170,7 +165,6 @@ JGL020621
 
 <!-- pàgina 7 -->
 
-JGL020621 
 
 <mark>- 43,50 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost).</mark> 
 
@@ -196,7 +190,6 @@ JGL020621
 
 <!-- pàgina 8 -->
 
-JGL020621 
 
 <mark>Atès que els serveis tècnics municipals informen, que el pressupost de les obres és de 720 euros, s’aprova la següent liquidació:</mark> 
 
@@ -224,7 +217,6 @@ JGL020621
 
 <!-- pàgina 9 -->
 
-JGL020621 
 
 <mark>Propietaris, per realitzar a la finca sita al Cr. Telèfon, xxx, treballs consistents en la rehabilitació de pati interior, segons documentació presentada.</mark> 
 
@@ -254,7 +246,6 @@ La Junta de Govern Local a la sessió celebrada el dia 19 de febrer de 2021 va a
 
 <!-- pàgina 10 -->
 
-JGL020621 
 
 _=” - Donar conformitat a Fem Ciutat SCCL per al lliurament, en dues fases,  a l’Ajuntament de Tiana,  dels 18 habitatges i 18 places d’aparcament, ubicats a l’àmbit del Pla Parcial Els Vessants II,  previstos a l’escriptura de permuta de finques a canvi d’obra futura atorgada en data 13 de novembre de 2018, en les condicions establertes a la part expositiva de l’acord. (avalar l’import de les obres pendent d’executar)._ 
 
@@ -272,7 +263,6 @@ Donar conformitat  a la constitució per part de Fem Ciutat, d’un aval a favor
 
 <!-- pàgina 11 -->
 
-JGL020621 
 
 respondre del lliurament pendent del total de l’obra a executar que es correspon al  21,97% , relatiu als  edificis A i B,  de l’obra de construcció de 80 habitatges, 89 places d’aparcament i local comercial al Pla Parcial Urbanístic Els Vessants II, donant compliment a la condició establerta per acord de la Junta de Govern de 19 de febrer de 2021 sobre lliurament de l’obra de construcció. 
 
@@ -300,7 +290,6 @@ A proposta de l'Àrea d'Educació, i d'acord amb el seu informe, s'acorda:
 
 <!-- pàgina 12 -->
 
-JGL020621 
 
 - Els espais sol·licitats són: 
 
@@ -334,7 +323,6 @@ Prorrogar el contracte de rènting del vehicle Ford Ranger, matrícula 6320JPJ, 
 
 <!-- pàgina 13 -->
 
-JGL020621 
 
 1710-20400 "Rènting vehicle brigada verda, del pressupost prorrogat de 2020.  (Exp. 566/21) 
 
@@ -356,7 +344,6 @@ Atès que durant tot el període de tramitació de l’expedient l’ajuntament 
 
 <!-- pàgina 14 -->
 
-JGL020621 
 
 Atès que pel temps transcorregut des que es va instar l’expedient la reclamació patrimonial s’ha d’entendre desestimada restant expedita la via contenciosa administrativa, la qual cosa s’ha posat de manifest reiteradament al Sr. JME i a la seva representant legal la qual ha reclamat reiteradament una resolució expressa del procediment prèvia a iniciar la via contenciosa administrativa. 
 
@@ -380,7 +367,6 @@ Atès que segon resulta de l’informe tècnic  que consta a l’expedient resta
 
 <!-- pàgina 15 -->
 
-JGL020621 
 
 1.- Aprovar, a l’emparament de l’establert a l’article 118 de la Llei 9/2017 de Contractes del Sector Públic,  el contracte menor dels  serveis de subministrament i muntatge dels equips de so i llum per a la celebració dels concerts programats dins dels actes del Tast Tiana , d’acord amb l’oferta presentada i l’informe  que consta a l’expedient. 
 
@@ -408,7 +394,6 @@ _Les anteriors subvencions aniran a càrrec de l'aplicació pressupostària de l
 
 <!-- pàgina 16 -->
 
-JGL020621 
 
 Constatat per part de la Regidoria corresponent un error en l'import adjudicat al CCE Tiana, s'acorda: 
 
@@ -434,7 +419,6 @@ A proposta de les regidores d'educació i esports, s'acorda:
 
 <!-- pàgina 17 -->
 
-JGL020621 
 
 A proposta de la Regidora d'Esports, s'aprova el protocol de funcionament de la piscina municipal per a la temporada de l'estiu 2021, segons text que consta a l'expedient i que contempla Protocol d'accés a la piscina ( control de l'aforament, desinfecció d'espais, mesures de protecció front la covid19, tancament i regulació de l'espai) ; Plataforma Online (plataforma, horaris i calendari d'obertura), compra d'abonaments i compra d'entrades) i pla de comunicació. 
 

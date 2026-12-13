@@ -127,9 +127,7 @@ aprovada.
 
 Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 2 de 7
 
-Verificació: https://ecurgell.eadministracio.cat/
 
-Codi Validació:
 
 <!-- pàgina 3 -->
 
@@ -180,11 +178,8 @@ per la qual s'aprova la transferència destinada a finançar la prestació de se
 de cura puntual per a nens i nenes dels O als 16 anys en relació amb els
 serveis finançats.
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 3 de 7
 
-Verificació: https://ecurgell.eadministracio.cat/
 
-Codi Validació:
 
 <!-- pàgina 4 -->
 
@@ -234,11 +229,8 @@ quatre anys més.
 2. Aquest conveni no serà plenament vigent fins que hagi estat aprovat pels
 òrgans competents de cada entitat i signat pels seus representants legals.
 
-Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 4 de 7
 
-Verificació: https://ecurgell.eadministracio.cat/
 
-Codi Validació:
 
 <!-- pàgina 5 -->
 
@@ -306,4 +298,3 @@ Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgi
 
 Verificació: https://ccurgell.eadministracio.cat/
 
-Codi Validació:

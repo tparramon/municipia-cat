@@ -50,7 +50,6 @@ Restar assabentats dels assumptes de tràmit següent:
 
 <!-- pàgina 2 -->
 
-JGL010720 
 
 Diputació de Barcelona comunica l’aprovació del Programa Sectorial per a la millora de camins municipals amb una dotació de 15.044,10 euros (7.522,05 per a l’any 2020 i 7.522,05 per a l’any 2021). Codi 20/X/291276. Acceptació tàcita. Període d’execució: del 14 de març de 2020 al 30 de juny de 2021.  (Exp. 1460/20) 
 
@@ -76,7 +75,6 @@ Protocol d’utilització del recinte de la Petanca, elaborat per la regidoria d
 
 <!-- pàgina 3 -->
 
-JGL010720 
 
 diferents agents esportius han de complir per tal de garantir la seguretat i la salut de les persones. 
 
@@ -104,7 +102,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 4 -->
 
-JGL010720 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -132,7 +129,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 5 -->
 
-JGL010720 
 
 - 11,52 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). 
 
@@ -163,7 +159,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 6 -->
 
-JGL010720 
 
 Atès que la Junta de Govern Local a la sessió celebrada el dia 29 de maig va acordar: 
 
@@ -191,7 +186,6 @@ Acceptar expressament , donant conformitat a tots els termes de la concessió i 
 
 <!-- pàgina 7 -->
 
-JGL010720 
 
 I no havent més assumptes a tractar, s’aixeca la sessió essent les dotze del migdia i s’estén la present acta que jo, el Secretari , certifico. 
 

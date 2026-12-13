@@ -239,7 +239,6 @@ seguretat
 - Les previstes en el Document de seguretat.
 - Les pròpies de l'aplicació i de la plataforma de gestió d'expedients.
 
-Legitimació
 
 - Compliment d'obligació legal.
 
@@ -308,7 +307,6 @@ seguretat
 
 - Les previstes en el Document de seguretat.
 
-Legitimació
 
 - Compliment d'obligacions legals i de les derivades d'una relació contractual.
 
@@ -365,7 +363,6 @@ seguretat
 
 - Les previstes en el Document de seguretat.
 
-Legitimació
 
 - Compliment d'obligació legal i de les derivades d'una relació contractual.
 
@@ -418,7 +415,6 @@ seguretat
 
 - Les previstes en el Document de seguretat.
 
-Legitimació
 
 - Compliment d'obligació legal (art. 75 de la Llei 7/1985 de 2 d'abril, reguladora de les bases de règim local, i art.
 11.1bi 56 de la Llei 19/2014, de 29 de desembre, de transparència, accés a la informació pública i bon govern.
@@ -468,7 +464,6 @@ seguretat
 
 - Les previstes en el Document de seguretat.
 
-Legitimació
 
 - Compliment d'obligació legal.
 
@@ -507,7 +502,6 @@ seguretat
 
 - Les previstes en el Document de seguretat.
 
-Legitimació
 
 - Compliment de missió d'interès públic.
 
@@ -562,7 +556,6 @@ seguretat
 
 - Les previstes en el Document de seguretat.
 
-Legitimació
 
 - Compliment d'obligacions legals i de les derivades d'una relació contractual.
 
@@ -604,7 +597,6 @@ seguretat
 
 - Les previstes en el Document de seguretat.
 
-Legitimació
 
 - Compliment de missió d'interès públic.
 
@@ -648,7 +640,6 @@ seguretat
 
 - Les previstes en el Document de seguretat.
 
-Legitimació
 
 - Compliment d'obligació legal.
 
@@ -695,7 +686,6 @@ seguretat
 
 - Les previstes en el Document de seguretat.
 
-Legitimació
 
 - Compliment d'obligació legal.
 

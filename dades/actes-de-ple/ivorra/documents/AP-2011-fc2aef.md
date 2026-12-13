@@ -103,8 +103,6 @@ de 500 euros anuals més IVA.
 
 El Ple de la corporació aprova per unanimitat aquest acord.
 
-Plaça Major, 1 25216-IVORRA - Tel 973.52.40.36 - Fax 973.52.43.99-
-E-Mail: ajuntamentQlivorra.ddi.net ,
 
 <!-- pàgina 3 -->
 
@@ -151,8 +149,6 @@ sr. Joan Ramon Renyer Flix de gener de 2011, i de conformitat amb allò que disp
 en l'article 17.2 de la Llei 9/1993, de 30 de setembre, del Patrimoni Cultural Català,
 l'Alcalde President proposa al Ple l'aprovació del segiient acord:
 
-Plaça Major, 1 25216-IVORRA - Tel 973.52.40.36 - Fax 973.52.43.99-
-E-Mail: ajuntamentQlivorra.ddi.net ,
 
 <!-- pàgina 4 -->
 
@@ -197,8 +193,6 @@ de Governació de la Generalitat de Catalunya i que està executant el contracti
 Constructora de Calaf, SAU pel preu de 259.385,32 euros i 41.501,65 euros
 corresponents a l'Impost sobre el Valor Afegit,
 
-Plaça Major, 1 25216-IVORRA - Tel 973.52.40.36 - Fax 973.52.43.99-
-E-Mail: ajuntamentQlivorra.ddi.net ,
 
 <!-- pàgina 5 -->
 
@@ -244,7 +238,6 @@ En referència a la certificació núm. 4 de l'obra "Plaça Major d'Ivorra", inc
 oi i. Unic d'Obres i Serveis 2010, s'informa que els arquitectes redactors no han preparat
 4 la corresponent certificació d'obres, per la qual cosa no s'escau aprovar-la.
 
-Plaça Major, 1 25216-IVORRA - Tel 973.52.40.36 - Fax 973.52.43.99-
 E-Mail: ajuntamentQivorra.ddi.net ,
 
 <!-- pàgina 6 -->
@@ -286,7 +279,6 @@ l'Ajuntament d'Ivorra per al desplegament d'accions en favor de la joventut.
 En el marc de la col laboració entre el Consell Comarcal de la Segarra i l'Ajuntament
 d'Ivorra per promoure accions en matèria de joventut en col laboració amb
 
-Plaça Major, 1 25216-IVORRA - Tel 973.52.40.36 - Fax 973.52.43.99-
 E-Mail: ajuntamentQivorra.ddi.net ,
 
 <!-- pàgina 7 -->
@@ -332,8 +324,6 @@ polígon 2, parcel 1a 32, del T.M. d'Ivorra.
 
 12.- Informes d'alcaldia.
 
-Plaça Major, 1 25216-IVORRA - Tel 973.52.40.36 - Fax 973.92.43.99-
-E-Mail: ajuntamentQlivorra.ddi.net ,
 
 <!-- pàgina 8 -->
 
@@ -378,8 +368,6 @@ n'estenc la present acta, que signo per odre i amb el seu vistiplau.
 
 Visti plau, La Secretària, SAT Segarra,
 
-Plaça Major, 1 25216-IVORRA - Tel 973.52.40.36 - Fax 973.52.43.99-
-E-Mail: ajuntamentQlivorra.ddi.net ,
 
 <!-- pàgina 9 -->
 
@@ -389,5 +377,3 @@ d'IVorra
 
 L'Alcalde,
 
-Plaça Major, 1 25216-IVORRA - Tel 973.52.40.36 - Fax 973.52.43.99-
-E-Mail: ajuntamentQlivorra.ddi.net ,

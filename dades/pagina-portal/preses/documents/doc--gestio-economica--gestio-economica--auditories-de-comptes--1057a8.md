@@ -110,7 +110,6 @@ Registre Mercantil de Barcelona. Tom 10.296, Llibre 9.349, Foli 42, Full B-27.83
 
 Gabinet Tècnic
 
-d'Auditoria i Consultoria, s.a.
 
 e Resposta a la circularització efectuada a la Generalitat de
 
@@ -161,7 +160,6 @@ Ple de l'AJUNTAMENT a data del present informe.
 <!-- pàgina 5 -->
 
 Gabinet Tècnic
-d'Auditoria i Consultoria, s.a.
 
 Els Comptes Anuals de l'exercici 2014 resten pendents
 d'elaboració a data del present informe. D'aquesta manera, cal
@@ -196,7 +194,6 @@ contractes diversos, etc.).
 <!-- pàgina 6 -->
 
 Gabinet Tècnic 4
-d'Auditoria i Consultoria, s.a.
 
 2.1
 
@@ -241,7 +238,6 @@ serveis. Les característiques de les concessions són les segúents:
 <!-- pàgina 7 -->
 
 Gabinet Tècnic
-d'Auditoria i Consultoria, s.a.
 
 e Recollida, tractament i eliminació de residus sòlids urbans (delegat
 al Consell Comarcal de la Garrotxa):
@@ -284,7 +280,6 @@ la Societat Municipal Empris, S.L. constituida a l'exercici 1989.
 <!-- pàgina 8 -->
 
 Gabinet Tècnic 6
-d'Auditoria i Consultoria, s.a.
 
 3
 
@@ -332,7 +327,6 @@ que integren els epígrafs d'immobilitzacions immaterials i materials
 v
 
 Gabinet Tècnic
-d'Auditoria i Consultoria, s.a.
 
 e L'AJUNTAMENT no disposa d'un inventari municipal de béns
 actualitzat (Nota 5.3).
@@ -351,7 +345,6 @@ decisió (Nota 5.4).
 <!-- pàgina 10 -->
 
 Gabinet Tècnic 3
-d'Auditoria i Consultoria, s.a.
 
 4 - PRESSUPOST
 
@@ -400,7 +393,6 @@ seves modificacions han d'ésser aprovats sense dèficit.
 <!-- pàgina 11 -->
 
 Gabinet Tècnic 9
-d'Auditoria i Consultoria, s.a.
 
 4.2
 
@@ -441,7 +433,6 @@ comptabilitat nacional.
 <!-- pàgina 12 -->
 
 Gabinet Tècnic 10
-d'Auditoria i Consultoria, s.a.
 
 4.2
 
@@ -522,7 +513,6 @@ detat
 Gabinet Tècnic
 
 6 da E : 13
-d'Auditoria i Consultoria, s.a.
 
 4.2.5 —- Obligacions pendents de pagament
 
@@ -567,7 +557,6 @@ Certificats de legionel:la d'alt i baix risc per import de 2.719 euros.
 <!-- pàgina 14 -->
 
 Gabinet Tècnic 14
-d'Auditoria i Consultoria, s.a.
 
 4.3
 
@@ -621,7 +610,6 @@ comunicació no es demorés en el temps.
 Gabinet Tècnic
 
 : nt . 15
-d'Auditoria i Consultoria, s.a.
 
 4.3.1.3. - L'AJUNTAMENT no ha reconegut en el pressupost d'ingressos de l'exercici
 2014 els drets corresponents a dues liquidacions complementàries de l'Impost
@@ -654,7 +642,6 @@ principals figures tributàries són els que es detallen a continuació:
 <!-- pàgina 16 -->
 
 Gabinet Tècnic 16
-d'Auditoria i Consultoria, s.a.
 
 Gravamen o
 coeficient
@@ -696,7 +683,6 @@ e Consell Comarcal de la Garrotxa 360 -
 Gabinet Tècnic
 
 e e e e 17
-d'Auditoria i Consultoria, s.a.
 
 4.3.3.2: - L'AJUNTAMENT ha registrat dues vegades en el capítol IV del pressupost
 d'ingressos de l'exercici 2014 la mateixa subvenció de la Diputació de Girona
@@ -740,7 +726,6 @@ troba registrat a l'epígraf d'"Altres deutes a curt i a llarg termini".
 <!-- pàgina 18 -->
 
 Gabinet Tècnic 18
-d'Auditoria i Consultoria, s.a.
 
 4.3.5. ——- Ingressos patrimonials
 
@@ -782,7 +767,6 @@ efectuada a la Generalitat de Catalunya.
 Gabinet Tècnic
 
 " a € É 19
-d'Auditoria i Consultoria, s.a.
 
 4.3.7 ——- Provisió per cobertura de saldos de dubtós cobrament
 
@@ -827,7 +811,6 @@ respectivament.
 
 Gabinet Tècnic 20
 9 Ll e LI e
-d'Auditoria i Consultoria, s.a.
 
 FI
 3
@@ -875,7 +858,6 @@ e Altres 14.290
 <!-- pàgina 21 -->
 
 Gabinet Tècnic
-d'Auditoria i Consultoria, s.a.
 
 44
 
@@ -932,7 +914,6 @@ e Resultat Pressupostari ajustat 526.456
 Gabinet Tècnic
 
 A ee . 22
-d'Auditoria i Consultoria, s.a.
 
 4.5 ——- Romanent de Tresoreria
 
@@ -984,7 +965,6 @@ e — Estalvi net 435
 <!-- pàgina 23 -->
 
 Gabinei Tècnic 23
-d'Auditoria i Consultoria, s.a.
 
 S —- BALANÇ DE SITUACIÓ
 S.1. —- Deutors i Creditors no pressupostaris
@@ -1022,7 +1002,6 @@ de la provisió per insolvències (Nota 4.3.7).
 Gabinet Tècnic
 
 Ta LL . 24
-d'Auditoria i Consultoria, s.a.
 5.2: - Comptes financers i de formalització
 $.2.1. - La composició d'aquest epígraf al 31 de desembre de 2014 és la segúent:
 e Caixa 2.591
@@ -1066,7 +1045,6 @@ ep
 e e e eo
 
 Gabinet Tècnic
-d'Auditoria i Consultoria, s.a.
 
 25
 
@@ -1094,7 +1072,6 @@ s'aprovi aquesta decisió.
 Gabinet Tècnic
 
 " RE . 26
-d'Auditoria i Consultoria, s.a.
 
 6 - ANÀLISI DE LA SITUACIÓ ECONÒMICO-FINANCERA AL 31 DE
 DESEMBRE DE 2014
@@ -1143,7 +1120,6 @@ situació econòmica i financera de l'AJUNTAMENT al 31 de desembre de
 <!-- pàgina 27 -->
 
 Gabinet Tècnic
-d'Auditoria i Consultoria, s.a.
 
 e dRomanent de Tresoreria:
 — Valor absolut
@@ -1178,7 +1154,6 @@ econòmico-financera de
 <!-- pàgina 28 -->
 
 Gabinet Tècnic 30
-d'Auditoria i Consultoria, s.a.
 
 En relació a aquests tres indicadors cal esmentar que en el pressupost
 preventiu de l'exercici 2015 de l'AJUNTAMENT:
@@ -1200,7 +1175,6 @@ Enric Ribas Miràngels
 <!-- pàgina 29 -->
 
 Gabinet Tècnic
-d'Auditoria i Consultoria, s.a.
 
 ANNEXOS
 
@@ -1209,7 +1183,6 @@ ANNEXOS
 <!-- pàgina 30 -->
 
 Gabinet Tècnic
-d'Auditoria i Consultoria, s.a.
 
 ANNEX I
 

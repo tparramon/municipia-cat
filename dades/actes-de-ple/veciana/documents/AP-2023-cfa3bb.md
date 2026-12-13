@@ -62,7 +62,6 @@ L’acord queda aprovat per unanimitat.
 
 El ple es dona per assabentat i ratifica els decrets per unanimitat. 
 
-L’acord queda aprovat per unanimitat. 
 
 # **3. Aprovació Pla de Mesures Antifrau** 
 
@@ -78,15 +77,12 @@ El Pla de Mesures Antifrau és un mecanisme definit a la Ordre HFP/1030/2021 i n
 
 I.- Aprovar el Pla de Mesures Antifrau que consta a l’expedient i annex al present acord.” 
 
-L’acord queda aprovat per unanimitat.
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2023/3** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2023/3_28 MARÇ 23_13062023** 
 
@@ -129,7 +125,6 @@ Vistos els canvis normatius que afecten a l’impost.
 
 **Tercer.-** Exposar al públic en el tauler d'anuncis de l'Ajuntament els anteriors acords provisionals, així com el text complet de les Ordenances fiscals modificades durant el termini de trenta dies hàbils, comptats des del dia següent al de la publicació de l'anunci d’exposició en el Butlletí Oficial de la Província. Durant el període d’exposició publica de les Ordenances, els qui tinguin un interès directe, en els termes previstos a l'article 18 del text refós de la Llei reguladora de les Hisendes Locals aprovat pel Reial Decret Legislatiu 2/2004, de 5 de marc, podran examinar l'expedient i presentar-hi les reclamacions que estimin oportunes. Transcorregut el període d’exposició publica sense haver-se presentat reclamacions, els acords adoptats restaran definitivament aprovats.” 
 
-L’acord queda aprovat per unanimitat. 
 
 **5. Aprovació del Conveni amb el Consell Comarcal de l’Anoia en l’àmbit de Benestar Social.** 
 
@@ -137,11 +132,9 @@ Es llegeix la següent proposta:
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2023/3** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2023/3_28 MARÇ 23_13062023** 
 
@@ -180,7 +173,6 @@ I.- Aprovar el conveni que hi consta l’expedient:
 
 II.- Autoritzar l’Alcalde per la signatura del conveni. “ 
 
-L’acord queda aprovat per unanimitat. 
 
 # **6. Moció a favor de la suficiència financera del Consell Comarcal.** 
 
@@ -198,11 +190,9 @@ El proppassat 30 de gener es va reunir l’Assemblea del Fòrum Comarcal de l’
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2023/3** 
 
 ACTA PLE (TD10-010): **ACTA_PLE_2023/3_28 MARÇ 23_13062023** 
 
@@ -241,7 +231,6 @@ CINQUÈ.- Instar al Govern de l’Estat perquè en totes les convocatòries de F
 
 SISÈ.- Comunicar l’adopció d’aquests acords al Departament de la Presidència de la Generalitat de Catalunya, al Parlament de Catalunya, als grups parlamentaris amb representació al Parlament de Catalunya, al Congrés de Diputats, a l’Associació Catalana de Municipis i Comarques, i als Ajuntaments de la nostra comarca.” 
 
-L’acord queda aprovat per unanimitat. 
 
 **7. Precs i preguntes** 
 

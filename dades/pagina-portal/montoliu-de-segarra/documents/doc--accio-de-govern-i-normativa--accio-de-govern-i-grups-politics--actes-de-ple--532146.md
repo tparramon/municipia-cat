@@ -45,7 +45,6 @@ C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montolius
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE MONTOLIU DE SEGARRA (Lleida) 
 
 
 **SEGON. APROVACIÓ, SI ESCAU, DE L’ACTA DE LA SESSIÓ EXTRAORDINÀRIA DE 15 DE JUNY DE 2019.** 
@@ -70,7 +69,6 @@ La percepció d’aquestes retribucions, en règim de dedicació parcial, la per
 
    - a) Per assistència a les sessions de Ple: 70 € 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 3 -->
 
@@ -113,7 +111,6 @@ La proposta s’aprova per unanimitat.
 
 Un cop celebrades les Eleccions Locals convocades el passat dia 26 de maig de 2019 i constituït el nou Ajuntament, es fa necessari procedir, d'acord amb el que disposen 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 4 -->
 
@@ -160,11 +157,9 @@ En temps i forma s’ha rebut a la secretaria d’aquesta corporació, la sol·l
 
 - Acord per Montoliu – AM – ERC 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE MONTOLIU DE SEGARRA (Lleida) 
 
 
 `o` Portaveu: Ana Flix Mampel `o` Suplent: Eva Bonet Baqué. `o` Regidors: Vicenç Roig Solé, Guillem Duch-Pérez Trujillo 
@@ -197,11 +192,9 @@ De no efectuar-se aquesta designació expressament, aquesta Alcaldia serà subst
 
 Així ho disposo i signo. Vicenç Roig Solé 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE MONTOLIU DE SEGARRA (Lleida) 
 
 
 Alcalde Montoliu de Segarra, 25 de juny de 2019” 
@@ -234,11 +227,9 @@ D E C R E T    D E    L ’ A L C A L D I A NÚM. 27/2019
 
 Vist que es considera convenient a efectes d’una millor gestió dels diversos serveis municipals de Montoliu de Segarra i del nucli agregat de Cabestany nomenar un veí que col·labori amb la gestió municipal; 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE MONTOLIU DE SEGARRA (Lleida) 
 
 Vist el que disposa l’article 122 del Reglament d’organització i funcionament, en cada un dels nuclis del municipi, l’alcalde podrà nombrar un representant personal entre els veïns residents en els mateixos. La duració del càrrec estarà subjecte al mandat de l’Alcalde  que el va nombrar, qui podrà cessar-lo quan ho jutgi convenient. 
 
@@ -262,5 +253,4 @@ VICENÇ ROIG VICENÇ ROIG SOLÉ - DNI SOLÉ - DNI 47104586B (AUT) 47104586B 2020
 
 L’Alcalde, Vistiplau, Vicenç Roig Solé 
 
-C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montoliusegarra.cat e-mail: Ajuntament@montoliusegarra.cat
 

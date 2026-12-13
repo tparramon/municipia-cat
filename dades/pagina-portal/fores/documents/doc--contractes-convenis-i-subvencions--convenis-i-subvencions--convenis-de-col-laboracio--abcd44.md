@@ -65,8 +65,6 @@ sostenibilitat turística en destins, inclòs al Pla territorial 2022.
 En virtut de tot això, totes dues parts presten el seu consentiment i estan d'acord a subscriure el present conveni, que es regirà per les següents: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SIGNATAntoni Garcia Jimenez - DNI ** (TCAT) el dia 22/04/2024 a les 13:51:05ELECTRÒNICAMENT PER:
 Joan Canela RíRegistrat de sos - DNI ** (TCAT) el dia 26/04/2024 a les 12:23:53rtida el dia 22/04/2024 a les 13:51:25 amb el número d'assentament 4306140003-2-2024-000126-2
 ```
 
@@ -91,8 +89,6 @@ Es pot fer a peu amb un total de 105 quilòmetres o amb BTT amb un total de 108 
 L’itinerari és una ruta circular que permet començar i finalitzar a qualsevol punt i es pot realitzar en ambdós sentits de la marxa indistintament. Normalment es planteja fer-ho per etapes, entre quatre i cinc dies tenint en compte els dies de què disposa el visitant i de la seva preparació física. Amb aquest projecte es pretén convertir el GR175 La Ruta del Cister a peu i amb bicicleta en un producte turístic sostenible de primera ordre per donar resposta a la demanda dels usuaris que ens visiten i per convertir el territori en una destinació més competitiva al mercat turístic. Representa un desenvolupament 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SIGNATAntoni Garcia Jimenez - DNI ** (TCAT) el dia 22/04/2024 a les 13:51:05ELECTRÒNICAMENT PER:
 Joan Canela RíRegistrat de sos - DNI ** (TCAT) el dia 26/04/2024 a les 12:23:53rtida el dia 22/04/2024 a les 13:51:25 amb el número d'assentament 4306140003-2-2024-000126-2
 ```
 
@@ -121,8 +117,6 @@ Es pretén desenvolupar accions que permetin convertir aquestes tres comarques e
 Aquesta intervenció representa un impuls per a la recuperació econòmica del territori; sempre desenvolupant i potenciant el turisme sostenible centrat en la responsabilitat ambiental, social i econòmica. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SIGNATAntoni Garcia Jimenez - DNI ** (TCAT) el dia 22/04/2024 a les 13:51:05ELECTRÒNICAMENT PER:
 Joan Canela RíRegistrat de sos - DNI ** (TCAT) el dia 26/04/2024 a les 12:23:53rtida el dia 22/04/2024 a les 13:51:25 amb el número d'assentament 4306140003-2-2024-000126-2
 ```
 
@@ -183,8 +177,6 @@ El Consell Comarcal, com a ens executor, assumeix les obligacions següents:
    - Adoptar les mesures antifrau eficaces i proporcionades en l'execució de l'operació com a elements prioritaris de gestió dels fons Next Generation, i segons article 6.5 de l’Ordre HFP/1030/2021 on es detalla 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SIGNATAntoni Garcia Jimenez - DNI ** (TCAT) el dia 22/04/2024 a les 13:51:05ELECTRÒNICAMENT PER:
 Joan Canela RíRegistrat de sos - DNI ** (TCAT) el dia 26/04/2024 a les 12:23:53rtida el dia 22/04/2024 a les 13:51:25 amb el número d'assentament 4306140003-2-2024-000126-2
 ```
 
@@ -219,8 +211,6 @@ Els ajuntaments situats en l’itinerari i variants del GR175 La Ruta del Cister
 - Els cost dels treballs de manteniment i conservació d’aquests materials i/o equipaments, excepte _l’actuació 2_ , inclosa en l’ _eix 4. Competitivitat_ (senyalització del recorregut), seran assumits en la seva integritat per part de l’Ajuntament. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SIGNATAntoni Garcia Jimenez - DNI ** (TCAT) el dia 22/04/2024 a les 13:51:05ELECTRÒNICAMENT PER:
 Joan Canela RíRegistrat de sos - DNI ** (TCAT) el dia 26/04/2024 a les 12:23:53rtida el dia 22/04/2024 a les 13:51:25 amb el número d'assentament 4306140003-2-2024-000126-2
 ```
 
@@ -265,8 +255,6 @@ Les parts s'obliguen respecte a la protecció de les dades de caràcter personal
 Del tractament de les dades de caràcter personal es donarà la corresponent informació als interessats, amb el contingut que contempla la legislació referenciada de protecció de dades de caràcter personal. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SIGNATAntoni Garcia Jimenez - DNI ** (TCAT) el dia 22/04/2024 a les 13:51:05ELECTRÒNICAMENT PER:
 Joan Canela RíRegistrat de sos - DNI ** (TCAT) el dia 26/04/2024 a les 12:23:53rtida el dia 22/04/2024 a les 13:51:25 amb el número d'assentament 4306140003-2-2024-000126-2
 ```
 
@@ -293,8 +281,6 @@ El conveni no es pot modificar unilateralment. Qualsevol variació del conveni r
 L‘entrada en vigor de normes legislatives posteriors a l’aprovació d'aquest conveni que afectin, de manera directa o indirecta, l'activitat municipal i comarcal  pot ser motiu per revisar el present conveni i perquè les parts n’acordin l’adaptació. Això no obstant, no serà necessari modificar el conveni quan les variacions siguin conseqüència de les modificacions de la normativa en matèria de contractació pública; en aquest cas, l’actuació de les parts s‘haurà d'adequar al marc normatiu vigent. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SIGNATAntoni Garcia Jimenez - DNI ** (TCAT) el dia 22/04/2024 a les 13:51:05ELECTRÒNICAMENT PER:
 Joan Canela RíRegistrat de sos - DNI ** (TCAT) el dia 26/04/2024 a les 12:23:53rtida el dia 22/04/2024 a les 13:51:25 amb el número d'assentament 4306140003-2-2024-000126-2
 ```
 
@@ -319,8 +305,6 @@ d) Per decisió judicial declaratòria de la nul·litat del conveni.El complimen
 El present conveni queda fora de l'àmbit d'aplicació de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, conforme a el que s'estableix en el seu article 6, regint-se pel contingut de les seves estipulacionsiper la normativa administrativa de caràcter bàsic, com són la LRJSP i la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques, així com, si s’escau, els articles 108 a 112 i Disposició addicional cinquena de la Llei 26/2010, de 3 d’agost, de règim jurídic i de procediment de les administracions públiques catalanes, ipels articles 303 a 311 del Decret 179/1995, de 13 de juny, pel qual s'aprova el Reglament d'obres, activitats i serveis dels ens locals. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SIGNATAntoni Garcia Jimenez - DNI ** (TCAT) el dia 22/04/2024 a les 13:51:05ELECTRÒNICAMENT PER:
 Joan Canela RíRegistrat de sos - DNI ** (TCAT) el dia 26/04/2024 a les 12:23:53rtida el dia 22/04/2024 a les 13:51:25 amb el número d'assentament 4306140003-2-2024-000126-2
 ```
 
@@ -335,8 +319,6 @@ I en prova de conformitat, les parts signen electrònicament el present Conveni.
 Signatura ens local Signatura Consell Comarcal de la Conca de Barberà Alcaldia Presidència 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SIGNATAntoni Garcia Jimenez - DNI ** (TCAT) el dia 22/04/2024 a les 13:51:05ELECTRÒNICAMENT PER:
 Joan Canela RíRegistrat de sos - DNI ** (TCAT) el dia 26/04/2024 a les 12:23:53rtida el dia 22/04/2024 a les 13:51:25 amb el número d'assentament 4306140003-2-2024-000126-2
 ```
 
@@ -369,16 +351,12 @@ Joan Canela RíRegistrat de sos - DNI ** (TCAT) el dia 26/04/2024 a les 12:23:53
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SIGNATAntoni Garcia Jimenez - DNI ** (TCAT) el dia 22/04/2024 a les 13:51:05ELECTRÒNICAMENT PER:
 Joan Canela RíRegistrat de sos - DNI ** (TCAT) el dia 26/04/2024 a les 12:23:53rtida el dia 22/04/2024 a les 13:51:25 amb el número d'assentament 4306140003-2-2024-000126-2
 ```
 
 <!-- pàgina 12 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SIGNATAntoni Garcia Jimenez - DNI ** (TCAT) el dia 22/04/2024 a les 13:51:05ELECTRÒNICAMENT PER:
 Joan Canela RíRegistrat de sos - DNI ** (TCAT) el dia 26/04/2024 a les 12:23:53rtida el dia 22/04/2024 a les 13:51:25 amb el número d'assentament 4306140003-2-2024-000126-2
 ```
 

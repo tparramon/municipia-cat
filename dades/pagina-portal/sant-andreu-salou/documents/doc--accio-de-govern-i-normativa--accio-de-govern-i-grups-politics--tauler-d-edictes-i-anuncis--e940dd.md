@@ -69,7 +69,6 @@ D’acord amb les bases esmentades, aquesta Alcaldia-Presidència, fent ús de l
 |E2025000622|JOAQUIM BOFILL BUIXEDA|****5300*|
 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 3 -->
 
@@ -94,7 +93,6 @@ Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 3
 
 **Segon.** Atès que els aspirants provisionalment exclosos, no han esmenat la seva sol·licitud i han resultat exclosos definitivament i que tots els aspirants definitivament admesos han acreditat tenir els coneixements de llengua catalana exigits a la convocatòria,  no procedeix convocar les proves específiques  sobre coneixement de la llengua catalana prevista a les bases 3.1.g) i 7.1. primer exercici. 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 4 -->
 
@@ -112,5 +110,4 @@ Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 3
 
 Document signat electrònicament 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 

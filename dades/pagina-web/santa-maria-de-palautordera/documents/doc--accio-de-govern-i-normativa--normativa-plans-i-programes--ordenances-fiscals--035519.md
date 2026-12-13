@@ -85,7 +85,6 @@ A aquests efectes, s’entendrà que els casos de l’article 42 del Codi de com
 
 4a) En el supòsit dels contribuents per l’impost sobre la renda de no residents, s’atendrà a l’import net del volum de negoci imputable al conjunt dels establiments permanents situats en territori espanyol. 
 
-O.F. 5 
 
 2
 
@@ -115,7 +114,6 @@ O.F. 5
 
 3. Els beneficis regulats en les lletres E) i F) de l'apartat 1 anterior tindran caràcter pregat i es concediran, quan procedeixi, a instància de part. 
 
-O.F. 5 
 
 3
 
@@ -139,7 +137,6 @@ O.F. 5
 
 Per poder gaudir de la bonificació es requereix que l'activitat econòmica no s'hagi exercit anteriorment sota cap altra titularitat, en els termes regulats a l’apartat B de l’article 4.1 de la present Ordenança. 
 
-O.F. 5 
 
 4
 
@@ -171,7 +168,6 @@ Les bonificacions i reduccions establertes en aquest article abasten exclusivame
 
 1. Les sol·licituds per al reconeixement dels beneficis fiscals amb caràcter pregat regulats en els articles 4t i 5è d’aquesta ordenança, quan no tinguin regulat un termini específic de presentació, s'hauran de presentar abans que les respectives liquidacions adquireixin fermesa, o juntament amb la declaració d'alta per l’impost, a l'entitat que dugui a terme la gestió censal, i hauran d'anar acompanyades de la documentació acreditativa. En tal 
 
-O.F. 5 
 
 5
 
@@ -209,7 +205,6 @@ Quan al moment de practicar la liquidació es desconegui l’import net de la xi
 
 1. Als efectes del que preveu l'article 87 de la Llei 39/1988, de 28 de desembre, reguladora de les hisendes locals, les vies públiques d'aquest municipi es classifiquen en tres categories fiscals. Annex a aquesta ordenança figura l'índex alfabètic de les vies públiques amb expressió de la categoria fiscal que correspon a cadascuna d'elles. 
 
-O.F. 5 
 
 6
 
@@ -244,7 +239,6 @@ També, i en el cas de baixa per cessament en l'exercici de l'activitat, les quo
 
 2. Contra els actes de gestió tributària competència de l'Ajuntament, els interessats poden formular recurs de reposició, previ al contenciós administratiu, en el termini d'un mes a 
 
-O.F. 5 
 
 7
 
@@ -276,7 +270,6 @@ Per delegació del Ministeri d'Hisenda, l'Ajuntament, o l’Ens al qual hagi del
 
 3. Totes les actuacions de gestió i recaptació que dugui a terme l'Organisme de Gestió Tributària s'ajustaran al que preveu la normativa vigent i la seva ordenança general de gestió, inspecció i recaptació, aplicable als processos de gestió dels ingressos locals, la 
 
-O.F. 5 
 
 8
 
@@ -302,7 +295,6 @@ El secretari, Vist i Plau, L’alcalde,
 
 Jose Jiménez Muñoz Jordi Xena i Ibàñez 
 
-O.F. 5 
 
 9
 
@@ -322,7 +314,6 @@ O.F. 5
 
 **<u>POLIGON DE CAN BALMES</u>** <u>C. de Can Balmes C. del Rec dels Templaris Pg. del Mig C. de la Bonavista</u> **Sector 11** 
 
-O.F. 5 
 
 10
 
@@ -335,7 +326,6 @@ POLIGON DE CAN VERNEDES I CA L'AULEDA<br>C. de Can Vernedes<br>C. de la Fàbrica
 <!-- Start of picture text -->
 POLIGON DE LA SERRA<br>Av. de la Serra<br>C. d'Antoni Puigvert<br>C. de Joan Oró<br>C. de Josep Trueta<br>C. de Magalhaes<br>C. de Pizarro<br>C. d'Isaac Peral<br>C. d'Hernán Cortés<br>C. de Cristòfor Colom<br>C. de Monturiol<br>C. d'Ignasi Barraquer<br>Sector 13<br><!-- End of picture text -->
 
-O.F. 5 
 
 11
 
@@ -374,7 +364,6 @@ O.F. 5
 |C. de Rafael Morató|
 
 
-O.F. 5 
 
 12
 
@@ -408,7 +397,6 @@ C. del Dos Maig C. de Ramón i Cajal C. de Martí i Julià C. de la Tordera BV-5
 |C. de Joan Maragall|
 
 
-O.F. 5 
 
 13
 
@@ -448,7 +436,6 @@ O.F. 5
 |Pl.del Dr. Fleming|
 
 
-O.F. 5 
 
 14
 
@@ -484,7 +471,6 @@ Ptge. de Gimferrer C. de l'Empordà C. de la Capella de Sant Sebastià <u>C. de 
 |Rda.Sud<br>**Sector 2**|
 
 
-O.F. 5 
 
 15
 
@@ -512,7 +498,6 @@ O.F. 5
 |C. de la Selva|
 
 
-O.F. 5 
 
 16
 
@@ -524,7 +509,6 @@ Av. del Vallès C. del Segrià C. de l'Anoia C. d'Osona <u>C. del Pla de l'Estan
 
 **PONT TRENCAT / PONT ROMA / MOIXERIGUES** C. de Mosqueroles C. de Moixerigues C. de Campins C. del Treball <u>Pl. Petita</u> 
 
-O.F. 5 
 
 17
 
@@ -564,7 +548,6 @@ O.F. 5
 |C. de la Farigola|
 
 
-O.F. 5 
 
 18
 
@@ -586,7 +569,6 @@ O.F. 5
 |Ptge. de la Margarida<br>**Sector 9**|
 
 
-O.F. 5 
 
 19
 

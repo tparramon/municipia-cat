@@ -119,7 +119,6 @@ La declaració de no disponibilitat no suposarà l'anul·lació del crèdit, per
 
 **Ajuntament de Lladorre** 
 
-Carrer Únic S/N, LLADORRE. 25576 (Lleida). Tel. 973623000. Fax: 973623052
 
 <!-- pàgina 3 -->
 
@@ -155,7 +154,6 @@ Donar compte d’aquest acord a Intervenció perquè procedeixi a dur a terme le
 
 **Ajuntament de Lladorre** 
 
-Carrer Únic S/N, LLADORRE. 25576 (Lleida). Tel. 973623000. Fax: 973623052
 
 <!-- pàgina 4 -->
 
@@ -185,7 +183,6 @@ Vista la proposta de resolució PR/2025/40 de 25 / de juliol / 2025.
 
 **Ajuntament de Lladorre** 
 
-Carrer Únic S/N, LLADORRE. 25576 (Lleida). Tel. 973623000. Fax: 973623052
 
 <!-- pàgina 5 -->
 
@@ -211,4 +208,3 @@ L’Alcalde dona compte dels decrets del 2025-139 (11/07/2025) al 2025-146 (24/0
 
 **Ajuntament de Lladorre** 
 
-Carrer Únic S/N, LLADORRE. 25576 (Lleida). Tel. 973623000. Fax: 973623052

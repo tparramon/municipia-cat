@@ -98,7 +98,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts socials”, una despesa de 123,50 euros a la Sra. R. M. Rius amb DNI  XXX9647XX en concepte d’ajut colònies escolars menors (AD 2026-4797). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 1006/2026. CONVENI DE COL·LABORACIÓ PER IMPULSAR ACCIONS PER AL DESENVOLUPAMENT ECONÒMIC I L’OCUPACIÓ - BAIX MARESME (ALELLA, MASNOU, MONTGAT, TEIÀ I TIANA) 2026-2027** 
 
@@ -130,7 +129,6 @@ Tercer Notificar la present resolució a la interessada als efectes oportuns.
 
 Quart. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament de Tiana, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 1850/2020. JUSTIFICACIÓ DEL PAGAMENT RESTANT DEL CONVENI AMB LES HERMANAS FRANCISCANAS** 
 
@@ -156,7 +154,6 @@ Segona. Procedir al pagament dels 3.299,00 euros restants de l'ajut econòmic pa
 
 Tercera.- Notificar la present a la part interessada. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 2263/2026. CONVOCATÒRIA DE LA LÍNIA D’AJUTS PEL SERVEI DEL CASAL D’ESTIU MUNICIPAL** 
 
@@ -166,7 +163,6 @@ Segon. Aprovar i disposar la despesa per un import màxim de 3.000 €, de confo
 
 Tercer. Publicar aquesta convocatòria a l’e-tauler de la seu electrònica de l’Ajuntament. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 5
 
@@ -186,7 +182,6 @@ Segon. Publicar l’oferta en el tauler d’anuncis de l’Ajuntament, al Diari 
 
 Tercer. Remetre una còpia de la resolució a la Direcció General d’Administració Local del Departament de Governació de la Generalitat de Catalunya. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 2500/2026. DESPESA. CONTRACTACIÓ DE LA COBLA DINS DELS ACTES DE FM PETITA 2026.** 
 
@@ -202,13 +197,11 @@ Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència 
 
 <!-- pàgina 7 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 2574/2026. DESPESA. MANAMENT PER ATENDRE DESPESES DEL TAST TIANA** 
 
 Autoritzar, a petició de la Regidoria de Comerç, l'expedició d'un pagament a justificar a càrrec de l'aplicació pressupostària 4391-22614 "Promoció Activitat Comercial" per import de mil euros (1.000,00 euros) a favor de l’Administrativa, Sra. Mite Diez, per atendre despeses sobrevingudes per a la correcta organització de la Mostra Gastronòmica i del Vi (TAST TIANA), d'acord amb l'informe favorable d'Intervenció. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 2496/2026. DESPESA. CONTRACTACIÓ DE LES ACTUACIONS MUSICALS DEL TAST TIANA** 
 
@@ -220,7 +213,6 @@ Tercer. Designar Mite Diez i Alicia Aguilera, administratives, responsables del 
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-4645. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 2242/2026. DESPESA. MANTENIMENT I DESBROSSADA DE LA VEGETACIÓ HERBÀCIA A 38 SOLARS** 
 
@@ -238,7 +230,6 @@ Tercer. Designar Antoni Tubau, tècnic de medi ambient, responsable del contract
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-4647. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 2368/2026. DESPESA. INTEGRACIÓ RECICLAN AMB IDWASTE** 
 
@@ -250,7 +241,6 @@ Tercer. Designar Antoni Tubau, tècnic de medi ambient, responsable del contract
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-4646. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 8
 
@@ -266,7 +256,6 @@ Tercer. Designar Antoni Tubau, tècnic de medi ambient, responsable del contract
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 26-4726. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- EXPEDIENT 2541/2026. DESPESA. CONSTRUCCIÓ DEL CAPGRÒS DE L'ANY 2026** 
 
@@ -278,7 +267,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260004725. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 9
 
@@ -294,7 +282,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260004786. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **15.- EXPEDIENT 2554/2026. DESPESA. SUBMINISTRAMENT DE MOBILIARI PER A LA BIBLIOTECA** 
 
@@ -306,7 +293,6 @@ Tercer. Designar Lorena Soriano, arquitecta municipal, responsable del contracte
 
 Quart. Comunicar a l'adjudicatari que ha d'incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-4844. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 10
 
@@ -316,7 +302,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2026-49 comprensiva de 10 fulls per un import de  47.243,08 euros en els termes que consten a l’informe d’intervenció (Exp. 2458/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **17.- EXPEDIENT 2181/2026. LLICÈNCIA URBANÍSTICA AL CAMÍ DE CAN BASORA, XX** 
 
@@ -348,7 +333,6 @@ Ordenança Fiscal 23 Taxa de llicència urbanística (1%): 20,00€.
 
 Ordenança fiscal 8 Fiances art.16 OME Aval elements urbanístics públics malmesos: 600€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **18.- EXPEDIENT 1772/2026. LLICÈNCIA URBANÍSTICA AL CR. ANTONI CLAPÉS, XX** 
 
@@ -374,7 +358,6 @@ Ordenança Fiscal 23 Taxa de llicència urbanística: 138,65€.
 
 Fiances art.16 OME Aval elements urbanístics públics malmesos: 207,98€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 12
 
@@ -428,7 +411,6 @@ Aval per a garantir la reposició del domini públic afectat: 2.000€.
 
 <!-- pàgina 15 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **20.- EXPEDIENT 2025/2026. LLICÈNCIA DE PRIMERA OCUPACIÓ A LA PLAÇA JORDANA, XX** 
 
@@ -442,7 +424,6 @@ Segon.- La llicència resta condicionada al compliment dels següents requisits:
 
 Tercer.- Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **21.- EXPEDIENT 1129/2026. LLICÈNCIA DE PRIMERA OCUPACIÓ A LA RONDA ERNEST LLUCH, XX** 
 
@@ -460,7 +441,6 @@ Segon.- La llicència resta condicionada al compliment dels següents requisits:
 
 Tercer.- Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **22.- EXPEDIENT 2584/2026. LLICÈNCIA D'OCUPACIÓ AMB UNA PARADA D'ALIANÇA CATALANA AL PARC DE L'ANTIC CAMP DE FUTBOL** 
 
@@ -480,7 +460,6 @@ Primer. Denegar la sol·licitud de data 1 de juny de 2026 formulada per la senyo
 
 Segon. Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 16
 
@@ -492,7 +471,6 @@ Primer. Concórrer a la subvenció del Ministerio de derechos sociales y agenda 
 
 Segon. Autoritzar al Sr. Alcalde President, Isaac Salvatierra i Pujol per signar quants document siguin necessaris per tal de poder concórrer a l’esmentada subvenció del Ministerio de derechos sociales y agenda 2030. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **24.- TEMES SOBREVINGUTS** 
 

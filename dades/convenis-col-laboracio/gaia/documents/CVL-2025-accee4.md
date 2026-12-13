@@ -60,9 +60,7 @@ Pàgina 1
 
 <!-- pàgina 2 -->
 
-o
 
-Diputació
 Barcelona Q
 
 Ajuntament de Gaià
@@ -101,13 +99,10 @@ anualitats fixades.
 Garanties - L'Ajuntament, en garantia de la devolució del capital prestat i dels
 interessos vençuts, afectarà recursos suficients, d'entre qualsevol dels ingressos
 
-Pàgina 2
 
 <!-- pàgina 3 -->
 
-o
 
-Diputació
 Barcelona
 
 Ajuntament de Gaià
@@ -133,11 +128,9 @@ que sorgeixin del seu compliment.
 l, en prova de conformitat, les persones que l'atorguen signen aquest conveni, en el
 lloc i la data que s'assenyalen.
 
-Pàgina 3
 
 <!-- pàgina 4 -->
 
-Diputació
 O Barcelona èÈDibaOberta
 
 Metadades específiques del document
@@ -172,4 +165,3 @@ Perfil Signatari Acte Data acte
 JOAN COLL PRAT Signa 17/12/2025, 16:21
 President/a delegat/da d'ÀreaFilomena Cafiete Carrillo (TCAT) Signa 18/12/2025, 22:49
 
-Pàgina 4

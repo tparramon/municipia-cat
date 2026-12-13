@@ -123,7 +123,6 @@ El ple de l’ajuntament per unanimitat dels quatre membres de fet, del cinc que
 
 **PRIMER** . Aprovar provisionalment per a l’exercici 2026 i següents la modificació de les Ordenances Fiscals que seguidament es relacionen així com el seu text refós: - Ordenança fiscal núm. 1.    Impost sobre béns immobles. 
 
-C. Balmes, 1 – 08511 Tavertet (Barcelona) – Tel. 938.525.023 – e-mail: tavertet@diba.cat
 
 <!-- pàgina 3 -->
 
@@ -195,7 +194,6 @@ Modificació de l’article 6è, quota tributaria
 
 € En els supòsits de fuita d’aigua degudament acreditades com un fet fortuït **0,55** €/m3 no atribuïble a negligència dels abonats, al consum que excedeixi del consum **promig dels darrers dos anys** 
 
-C. Balmes, 1 – 08511 Tavertet (Barcelona) – Tel. 938.525.023 – e-mail: tavertet@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -246,7 +244,6 @@ El ple de l’ajuntament per unanimitat dels quatre membres de fet, del cinc que
 
 # **PARTIDES QUE CAUSEN ALTA EN APLICACIONS D’INGRESSOS** 
 
-C. Balmes, 1 – 08511 Tavertet (Barcelona) – Tel. 938.525.023 – e-mail: tavertet@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -300,7 +297,6 @@ El document ha estat signat per :
 |||TOTAL DESPESES||26.702,74 €||
 
 
-C. Balmes, 1 – 08511 Tavertet (Barcelona) – Tel. 938.525.023 – e-mail: tavertet@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -351,7 +347,6 @@ A més, queda acreditat el compliment dels requisits que estableix l'article 37.
 
 4. En data 24 de setembre de 2025 es va procedir a l’aprovació de la modificació dels estatuts vigents publicats en el Butlletí Oficial de la Província de Girona i en el 
 
-C. Balmes, 1 – 08511 Tavertet (Barcelona) – Tel. 938.525.023 – e-mail: tavertet@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -396,7 +391,6 @@ VII. La proposta de modificació ha de ser dictaminada per la corresponent Comis
 
 El ple de l’ajuntament per unanimitat dels quatre membres de fet, del cinc que composen la Corporació, ACORDA: 
 
-C. Balmes, 1 – 08511 Tavertet (Barcelona) – Tel. 938.525.023 – e-mail: tavertet@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -437,4 +431,3 @@ Albert Prado Olmos
 
 El Secretari Valentí Costa Casademunt 
 
-C. Balmes, 1 – 08511 Tavertet (Barcelona) – Tel. 938.525.023 – e-mail: tavertet@diba.cat

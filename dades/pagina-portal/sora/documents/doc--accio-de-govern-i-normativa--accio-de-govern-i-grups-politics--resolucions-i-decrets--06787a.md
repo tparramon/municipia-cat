@@ -102,17 +102,14 @@ _Que a la vista de la documentació presentada aquesta s’ajusta en contingut i
 
 - Ordenança Fiscal Municipal Núm. 5 de l’Impost de Construccions, Instal·lacions i Obres. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 2
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/41** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/41_REQUERIMENT ICIO I DOCUMENTACIÓ GINESTET_05032025** 
 
@@ -153,7 +150,6 @@ _3. En els procediments iniciats a sol·licitud dels interessats, l'òrgan compe
 
 _4. Si algun dels subjectes als quals fa referència l'article 14.2 i 14.3 presenta la seva sol·licitud presencialment, les Administracions Públiques requeriran a l'interessat perquè l'esmeni a través de la seva presentació electrònica. A aquest efecte, es considerarà com a data de presentació de la sol·licitud aquella en la qual hagi estat realitzada l'esmena._ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 3
 
@@ -210,11 +206,9 @@ NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/41** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/41_REQUERIMENT ICIO I DOCUMENTACIÓ GINESTET_05032025** 
 
@@ -249,17 +243,14 @@ Fent ús de les atribucions que tinc atorgades com a Alcalde-President de la Cor
 
 1 Protecció de Dades Personals S’informa als interessats que l’Ajuntament tractarà i guardarà les dades aportades en la instància i en la documentació que l’acompanya per a la tramitació i gestió d'expedients administratius: Responsable del Tractament-Ajuntament de Sora Finalitat Principal-Tramitació, gestió d'expedients administratius i actuacions administratives derivades d'aquests. Legitimació-Compliment d'una missió realitzada en interès públic o en l'exercici de poders públics atorgats a aquest Ajuntament: Legislació invocada a fonaments de dret de la resolució. Destinataris- Les dades se cediran les Administracions competents en matèria urbanística i de gestió tributària. No hi ha previsió de transferències a tercers països. Drets-Teniu dret a accedir, rectificar i suprimir les dades, així com qualssevol altres drets que els corresponguin Informació Addicional-Podeu consultar la informació addicional detallada sobre protecció de dades en la web municipal. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 5
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/41** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/41_REQUERIMENT ICIO I DOCUMENTACIÓ GINESTET_05032025** 
 
@@ -304,17 +295,14 @@ AJUNTAMENT DE SORA
 
 **TERCER.- APROVAR LA LIQUIDACIÓ PROVISIONAL** de l’Impost següent: 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 6
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-Núm.: **2025/41** 
 
 DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/41_REQUERIMENT ICIO I DOCUMENTACIÓ GINESTET_05032025** 
 
@@ -356,7 +344,6 @@ Ho certifico i en dono fe, el Secretari-Interventor, Arnau Bonell i López
 
 Sora, a la data i hora que resten enregistrades a la diligència de signatura electrònica del document. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 7
 

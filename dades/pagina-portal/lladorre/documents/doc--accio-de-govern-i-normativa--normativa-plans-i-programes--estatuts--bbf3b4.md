@@ -39,12 +39,10 @@ MUNICIPIS PER A LA PROMOCIÓ DE LES PISTES D'ESQUI NÒRDIC, els
 Ajuntaments de: Lles de Cerdanya, Montferrer-Castellbó, Josa-Tuixent, La
 Vansa-Fórnols La Seu d'Urgell, Guils de Cerdanya, Lladorre i Alins.
 
-Article 2
 
 La seu de la Mancomunitat i el seu domicili es trobaran a les dependències de
 l'Ajuntament de La Seu d'Urgell.
 
-Article 3
 
 1. L'objecte de la Mancomunitat és el treball conjunt de tots els municipis, que
 posseeixen dins el seu terme municipal estacions d'esquí nòrdic, per a dotar
@@ -64,12 +62,9 @@ conjunt del municipi, en períodes no hivernals.
 
 B. RÈGIM ECONÒMIC
 
-Article 4
 
 <!-- pàgina 2 -->
 
-DILIGÈNCIA: Aquest text el va aprovar l'assemblea de regidors dels municipis afectats per la
-modificació dels estatuts de la Mancomunitat per a la promoció de l'esquí nòrdic en sessió de
 29.08.2006.
 
 El el Ajòntam
@@ -88,24 +83,20 @@ Cada membre de la Mancomunitat aportarà una quota anyal per a portar a
 terme les accions previstes en el pressupost. Aquesta quota la aportarà cada
 municipi en funció dels criteris que fixi l'Assemblea.
 
-Article 5
 
 En el cas de realització d'accions extraordinàries, previ acord de l'Assemblea,
 la Mancomunitat fixarà una quota extraordinària que aportarà cada municipi en
 funció dels criteris que fixi l'assemblea.
 
-Article 6
 
 El desenvolupament, la fiscalització i el rendiment de comptes dels
 Pressupostos, sigui quin sigui el seu caràcter, tindrà lloc d'acord amb la
 normativa en matèria de regim local.
 
-Article 7
 
 Els fons de la Mancomunitat s'administraran d'acord amb la normativa en
 matèria de regim local.
 
-Article 8
 
 Per assolir les seves finalitats, la Mancomunitat pot comptar amb els recursos
 enumerats al Text refós L.H.L.
@@ -131,12 +122,9 @@ Les quotes aportades per cada municipi.
 
 sarmpag
 
-Article 9
 
 <!-- pàgina 3 -->
 
-DILIGÈNCIA: Aquest text el va aprovar l'assemblea de regidors dels municipis afectats per la
-modificació dels estatuts de la Mancomunitat per a la promoció de l'esquí nòrdic en sessió de
 29.08.2008.
 
 El secretari de MAjuntament de La Seu d'Urgell i de la Mancomunitat.
@@ -153,18 +141,15 @@ una estació llevat de que els municipis afectats acordin una altra cosa.
 a cada exercici econòmic d'acord amb el pressupost aprovat i eventualment en
 accions concretes amb aportacions específiques si hi ha acord.
 
-Article 10
 
 El patrimoni de la Mancomunitat es constitueix a partir de tota classe de béns,
 drets i accions que legítimament pugui. L'inventari es realitzarà d'acord amb el
 que estableix la normativa en matèria de règim local.
 
-Article 11
 
 El cobrament de les aportacions dels diferents municipis les gestionarà la
 Mancomunitat.
 
-Article 12
 L'Assemblea fixarà les retribucions que correspondran al secretari, interventor i
 personal administratiu dins els límits legals vigents. Per la resta de personal
 
@@ -173,7 +158,6 @@ específiques d'acord amb la legislació en vigor.
 
 C.ORGANITZACIÓ I FUNCIONAMENT
 
-Article 13
 
 Els òrgans de govern i administració de la Mancomunitat són:
 a. L'Assemblea
@@ -182,12 +166,9 @@ b. El President
 
 c. El Vicepresident
 
-Article 14
 
 <!-- pàgina 4 -->
 
-DILIGÈNCIA: Aquest text el va aprovar l'assemblea de regidors dels municipis afectats per la
-modificació dels estatuts de la Mancomunitat per a la promoció de l'esquí nòrdic en sessió de
 29.08.2008.
 
 El secretari deN'
@@ -246,12 +227,9 @@ integrants a la Mancomunitat. D'aquesta comissió tècnica es nomenarà un
 representant que podrà assistir al President de la Mancomunitat en les reunions
 necessàries per tal d'aconseguir els objectius previstos per la Mancomunitat.
 
-Article 15
 
 <!-- pàgina 5 -->
 
-DILIGÈNCIA: Aquest text el va aprovar l'assemblea de regidors dels municipis afectats per la
-modificació dels estatuts de la Mancomunitat per a la promoció de l'esquí nòrdic en sessió de
 29.08.2006.
 
 El secretari de l'Ajuntaméht de La Seu d'Urgell i de la Mancomunitat.
@@ -267,7 +245,6 @@ càrrec recaurà, per designació de l'Assemblea, en un dels secretaris
 d'habilitació nacional que exerceixi en qualsevol dels —vajuntaments
 mancomunats.
 
-Article 16
 
 El càrrec d'interventor, que assumirà el control dels serveis econòmics de la
 Mancomunitat, la assessoria en matèria econòmica i financera i la missió
@@ -277,7 +254,6 @@ estatal. En cas contrari, així com en el de produir-se vacant, aquest càrrec s
 assumit per un dels Secretaris-Interventors d'habilitació estatal que exerceixin
 en qualsevol dels ajuntaments mancomunats, elegit per l'Assemblea.
 
-Article 17
 
 Les funcions de tresorer de la Mancomunitat seran assumides pel funcionari
 que exerceixi aquest càrrec a l'ajuntament de La Seu d'Urgell, en cas de
@@ -285,7 +261,6 @@ tractar-se de funcionari d'habilitació estatal. En cas contrari, així com en e
 produir-se vacant, aquest càrrec serà assumit per un funcionari de carrera de la
 Mancomunitat.
 
-Article 18
 
 Les sessions celebrades per l'Assemblea podran ser ordinàries o
 extraordinàries.
@@ -298,18 +273,14 @@ Les sessions extraordinàries tindran lloc quan per pròpia iniciativa les convo
 el President o a petició de la tercera part dels membres que legalment
 constitueixen l'assemblea.
 
-Article 19
 Les atribucions del President de la Mancomunitat seran, en el seu àmbit, les
 que la normativa en matèria de règim local atorga a l'Alcalde—President
 
 respecte de l'Ajuntament. La seva substitució legal li correspon al vicepresident.
 
-Article 20
 
 <!-- pàgina 6 -->
 
-DILIGÈNCIA: Aquest text el va aprovar l'assemblea de regidors dels municipis afectats per la
-modificació dels estatuts de la Mancomunitat per a la promoció de l'esquí nòrdic en sessió de
 29.08.2008.
 
 El secretari ji e l'Ajun
@@ -330,19 +301,16 @@ ent de La Seu d'Urgell i de la Mancomunitat.
 h
 J
 
-Article 21
 
 La Mancomunitat podrà contractar personal tècnic, administratiu i de serveis
 especials que es necessitin, per a desenvolupar els seus fins.
 
-Article 22
 
 El Secretari portarà un llibre d'actes amb les mateixes formalitat exigides als
 Ajuntaments.
 
 D. GESTIÓ
 
-Article 23
 
 La Mancomunitat podrà realitzar la prestació o l'explotació dels serveis per
 administració, arrendament, concessió o qualsevol forma de gestió directa o
@@ -350,17 +318,14 @@ indirecta, dels serveis que regula la normativa aplicable als serveis locals.
 
 E. RÈGIM JURÍDIC
 
-Article 24
 
 Per al seu regim jurídic la Mancomunitat s'atendrà a la normativa en matèria de
 règim local.
 
 F. TERMINI, MODIFICACIONS I DISSOLUCIÓ
 
-Article 25
 La durada de la Mancomunitat és indefinida.
 
-Article 26
 
 La incorporació de nous municipis s'ha de fer a proposta de l'Assemblea i
 requereix l'aprovació dels plens de tots els ajuntaments dels municipis
@@ -370,8 +335,6 @@ els informes previs de la Diputació Provincial i el Consell Comarcal.
 
 <!-- pàgina 7 -->
 
-DILIGÈNCIA: Aquest text el va aprovar l'assemblea de regidors dels municipis afectats per la
-modificació dels estatuts de la Mancomunitat per a la promoció de l'esquí nòrdic en sessió de
 29.08.2008.
 
 El secretari d ( nt de La Seu d'Urgell i de la Mancomunitat.
@@ -392,7 +355,6 @@ integrants. (aportació d'entrada)
 c. Acord favorable de l'Assemblea, amb el quòrum especial dels 2/3 dels seus
 membres.
 
-Article 27
 
 1. Perquè alguns dels ajuntaments pugui separar-se de la Mancomunitat caldrà
 tramitar l'expedient d'acord a la normativa en matèria de règim local.
@@ -405,7 +367,6 @@ la valoració dels danys i perjudicis corresponents. Es valorarà especialment l
 repercussions que aquesta separació tingui en els contractes vigents per a la
 prestació del servei.
 
-Article 28
 
 En cas de liquidació, venda o traspàs de les obres, instal-lacions, béns o drets
 que constitueixen l'actiu de la Mancomunitat, l'ajuntament separat que hagués
@@ -417,7 +378,6 @@ Amb l'objecte que aquest reintegrament sigui just en el moment de produir-se,
 aquest valor serà actualitzat segons l'Il.P.C. que publica l'Institut Nacional
 d'Estadística.
 
-Article 29
 
 La Mancomunitat es podrà dissoldre:
 
@@ -426,8 +386,6 @@ b. Per disposició legal
 
 <!-- pàgina 8 -->
 
-DILIGÈNCIA: Aquest text el va aprovar l'assemblea de regidors dels municipis afectats per la
-modificació dels estatuts de la Mancomunitat per a la promoció de l'esquí nòrdic en sessió de
 29.08.2008.
 
 El secretari de (a xo La Seu d'Urgell i de la Mancomunitat.
@@ -440,7 +398,6 @@ Reguladora de les bases de règim local.
 
 G.MODIFICACIÓ DELS ESTATUTS
 
-Article 30
 
 La modificació dels estatuts s'ha de fer a proposta de l'Assemblea o de
 qualsevol dels ajuntaments integrants i requereix l'aprovació dels plens de tots

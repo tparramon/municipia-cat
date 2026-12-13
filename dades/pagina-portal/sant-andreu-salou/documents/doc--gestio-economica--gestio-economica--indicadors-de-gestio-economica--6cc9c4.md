@@ -72,7 +72,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023
 
 <!-- pàgina 6 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 ## **ABREVIACIONS** 
 
@@ -86,7 +85,6 @@ Els imports monetaris que es presenten en els quadres d’aquest informe s’han
 
 <!-- pàgina 7 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 ## **1. INTRODUCCIÓ** 
 
@@ -118,7 +116,6 @@ Les conclusions de l’informe inclouen les observacions més significatives, el
 
 <!-- pàgina 8 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 normatius detectats i les recomanacions sobre aquells aspectes susceptibles de millora que s’han posat de manifest durant la realització del treball. 
 
@@ -159,7 +156,6 @@ L’entrada en vigor del Reial decret 424/2017, del 28 d’abril, pel qual es re
 
 <!-- pàgina 9 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 del 2020 s’aprovés un nou acord que derogava l’anterior i que regulava les novetats incloses en el RCI. Aquestes regles de presentació inclouen els àmbits següents: 
 
@@ -189,7 +185,6 @@ La informació lliurada dins del termini previst en l’acord regulador i fins a
 
 <!-- pàgina 10 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 **Quadre 2. Lliuraments d’informació sobre el control intern dins de termini. Exercicis 2019, 2020 i 2021** 
 
@@ -245,7 +240,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 11 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 La tramesa de la informació de control intern dins de termini ha tingut una evolució positiva per a tots els grups d’ens i ha sofert un lleuger increment cada any. Les diputacions han lliurat la informació dins de termini els 3 exercicis i pel que fa als consells comarcals el seu percentatge de lliurament està per damunt de la mitjana global. 
 
@@ -269,7 +263,6 @@ Nota: La data límit per lliurar la informació del 2019 va ser el 7 d’agost d
 
 <!-- pàgina 12 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 ## **2.2.2. Incompliment reiterat en el lliurament de la informació** 
 
@@ -286,7 +279,6 @@ En el quadre 30 de l’annex es detallen tots els ens que tenen pendent de lliur
 
 <!-- pàgina 13 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 **Mapa 1. Municipis que no han lliurat la informació en més d’un exercici. Exercicis 2019, 2020 i 2021** 
 
@@ -306,7 +298,6 @@ La documentació en relació amb la qual es pot donar aquesta situació és la s
 
 <!-- pàgina 14 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 - El pressupost aprovat o prorrogat amb les modificacions corresponents, que s’ha de lliurar durant el primer trimestre de l’any al qual faci referència i la liquidació del pressupost, que s’ha de lliurar al Departament de Presidència abans del 31 de març de l’exercici següent al qual fa referència. 
 
@@ -341,7 +332,6 @@ L’òrgan interventor té l’obligació d’enviar la informació relativa al 
 
 <!-- pàgina 15 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 Tal com consta en l’apartat de metodologia, la informació analitzada ha estat la inclosa en la documentació lliurada fins al 31 de desembre del 2022. Així mateix, a la finalització del treball de camp (agost 2023) s’ha analitzat quin havia estat l’increment de trameses rebudes. En total s’havien rebut 26 noves trameses: 6 referides al 2019, 9 al 2020 i 11 al 2021, per tant no han tingut un impacte significatiu en els percentatges i les anàlisis. 
 
@@ -365,7 +355,6 @@ El Reial decret 128/2018, del 16 de març, pel qual es regula el règim jurídic
 
 <!-- pàgina 16 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 La forma de provisió dels titulars de l’òrgan interventor, reservat a funcionaris d’habilitació nacional es mostra en el gràfic següent: 
 
@@ -389,7 +378,6 @@ Aquests llocs de col·laboració es concentren en municipis de major població, 
 
 <!-- pàgina 17 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 com la normativa no estableix límits pel que fa a aquest llocs, existeixen municipis de menor població que també n’havien definit. Així, 89 municipis de menys de 1.000 habitants tenien definits llocs de col·laboració. 
 
@@ -413,7 +401,6 @@ Pel que fa als municipis, tots el que han lliurat la informació amb població d
 
 <!-- pàgina 18 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 ## **2.3.2. Sistema de control intern** 
 
@@ -456,7 +443,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 19 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 El 65,38% dels ens va aplicar el règim de fiscalització de requisits bàsics. D’aquests, el Ple va aprovar comprovar altres requisits o tràmits essencials en l’11,02%, dels quals en el 91,46% dels casos s’aplicava a tota mena de despeses i obligacions. Els altres requisits aprovats pel Ple eren sobretot comprovacions en les àrees de personal, contractació i subvencions. 
 
@@ -495,7 +481,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 20 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 El 36,55% dels ens que substitueixen la fiscalització prèvia per la presa de raó han realitzat el control financer posterior. De totes maneres, l’obligació de realitzar el control financer posterior és per als ens que apliquen el règim de control general, que l’any 2021 van ser 225. 
 
@@ -519,7 +504,6 @@ Dins d’aquest àmbit de control, l’òrgan interventor ha d’informar sobre 
 
 <!-- pàgina 21 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 postària o de regla de la despesa. En el quadre següent es mostren els informes que van elaborar els interventors l’any 2021 en relació amb el control financer: 
 
@@ -560,7 +544,6 @@ L’altra modalitat del control financer és l’auditoria pública, que consist
 
 <!-- pàgina 22 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 públic local, i que aglutina, en particular, les modalitats d’auditoria de comptes, la de compliment i la de legalitat. Per portar a terme les actuacions d’auditoria pública, els ens locals poden sol·licitar la col·laboració d’altres òrgans públics i concertar els convenis oportuns i també contractar firmes privades d’auditoria per col·laborar amb l’òrgan interventor, les quals s’han d’ajustar a les instruccions dictades per aquest òrgan. 
 
@@ -601,7 +584,6 @@ Aquestes actuacions de control permanent i d’auditoria pública que s’han de
 
 <!-- pàgina 23 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 tent amb els objectius que es pretenguin aconseguir, les prioritats establertes per a cada exercici i els mitjans disponibles, s’ha d’enviar al Ple de la corporació als efectes informatius. L’elaboració d’aquest pla, per tipus d’ens, es mostra en el quadre següent: 
 
@@ -643,7 +625,6 @@ Aquest informe, anual i elaborat un cop aprovat el Compte general, s’ha de tra
 
 <!-- pàgina 24 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 A més, el president de la corporació ha de formalitzar un pla d’acció que determini les mesures que s’han d’adoptar per esmenar les debilitats, les deficiències, els errors i els incompliments que es posin de manifest en l’informe resum. 
 
@@ -687,7 +668,6 @@ Una diputació i l’entitat metropolitana no van elaborar l’informe, i les en
 
 <!-- pàgina 25 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 12,73% i un 32,56%, respectivament. Pel que els municipis, a mesura que disminueix la població es redueix el nombre d’ens que van elaborar aquest informe resum. 
 
@@ -731,7 +711,6 @@ El nombre d’ens que han comunicat l’existència d’expedients en algun dels
 
 <!-- pàgina 26 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 **Quadre 12. Nombre d’ens que han informat de l’existència d’expedients en algun dels supòsits. Exercicis 2019, 2020 i 2021** 
 
@@ -781,7 +760,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 27 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 El percentatge de certificacions negatives lliurades pels òrgans interventors dels ens locals és molt similar en els 3 exercicis, i supera el 72% del total de la informació lliurada. L’any 2020, amb el 74,62%, és del que més certificacions negatives s’han lliurat. 
 
@@ -798,7 +776,6 @@ Un total de 576 ens havien lliurat una certificació negativa els 3 exercicis, e
 
 <!-- pàgina 28 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 d’ens, les entitats municipals descentralitzades i les mancomunitats de municipis són els que tenen un major percentatge de certificacions negatives dels que han presentat la informació amb un 80% (44/55) i un 79,07% (34/43), respectivament. 
 
@@ -815,7 +792,6 @@ En l’exercici 2021, el 72,42% (520/718) dels òrgans interventors que van comu
 
 <!-- pàgina 29 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 Si es té en compte en nombre d’ens que aplicaven el règim de control intern simplificat l’any 2021, 618, el percentatge de certificacions negatives d’aquests ens va ser del 84,14% (520/618). 
 
@@ -845,7 +821,6 @@ Respecte al 2019, el 2021 l’evolució del nombre d’ens que informen d’acor
 
 <!-- pàgina 30 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 **Quadre 14. Nombre d’ens amb acords i resolucions adoptats contraris a objeccions de l’òrgan interventor. Exercicis 20219, 2020 i 2021** 
 
@@ -902,7 +877,6 @@ Imports en milers d’euros. Font: Elaboració pròpia.
 
 <!-- pàgina 31 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 L’any 2021 hi va haver un total de 4.792 expedients amb acords adoptats contraris a objeccions, que representaven un increment del 5% i del 7,08% en relació amb els dels anys 2020 i 2019, respectivament. 
 
@@ -944,7 +918,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 32 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 L’omissió en l’expedient de diferents requisits o tràmits essencials és la causa més habitual en les objeccions formulades per l’òrgan interventor; arriben a ser el 89,63% dels casos. D’aquestes omissions, destaquen les que podrien donar lloc a la nul·litat de l’acte, que representen un 54,92% i l’absència d’algun dels requisits bàsics establerts en l’acord del Consell de Ministres, que són el 14,90% de les causes. Els expedients amb més d’una causa representen el 4,32% del total. 
 
@@ -962,7 +935,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 33 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 En el quadre següent es mostra la modalitat de la despesa a la qual es refereixen les objeccions formulades per l’interventor: 
 
@@ -1000,7 +972,6 @@ En el gràfic següent es mostra la diferència, en percentatge, entre el nombre
 
 <!-- pàgina 34 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 **Gràfic 7. Representació de les modalitats de despesa per nombre i per import. Exercici 2021** 
 
@@ -1020,7 +991,6 @@ En l’exercici 2021 en el 84,27% d’acords i resolucions adoptats en contra de
 
 <!-- pàgina 35 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 **Gràfic 8. Òrgan que va resoldre la discrepància. Exercici 2021** 
 
@@ -1064,7 +1034,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 36 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 En el 6,89% (330/4.792) dels expedients amb acords contraris a les objeccions per 8,34 M€, l’òrgan interventor va apreciar que els fets acreditats podrien ser susceptibles de constituir una infracció administrativa o donar lloc a l’exigència de responsabilitats penals o comptables. Aquests expedients sobre els quals s’ha informat corresponen únicament a municipis i, concretament, a municipis amb una població inferior a 500.000 habitants. 
 
@@ -1090,7 +1059,6 @@ Una de les fases de la funció interventora és la fiscalització prèvia. Aques
 
 <!-- pàgina 37 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 corresponent, qualsevol acte, document o expedient susceptible de produir drets o obligacions de contingut econòmic o moviment de fons i valors, amb la finalitat d’assegurar, segons el procediment establert legalment, la seva conformitat amb les disposicions aplicables en cada cas. 
 
@@ -1132,7 +1100,6 @@ Totes les diputacions, en tots els exercicis, han presentat algun expedient sens
 
 <!-- pàgina 38 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 sobre aquest tipus d’expedients. En el cas dels municipis hi ha molta diferència en el percentatge entre els d’estrats de major i menor població. 
 
@@ -1170,7 +1137,6 @@ El nombre d’expedients amb omissió de la fiscalització prèvia va augmentar 
 
 <!-- pàgina 39 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 ### **Detall dels expedients de l’exercici 2021** 
 
@@ -1208,7 +1174,6 @@ Les 2 causes que en el període fiscalitzat més es van repetir són la falta de
 
 <!-- pàgina 40 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 **Gràfic 10. Representació de la causa de l’omissió per nombre i per import. Exercici 2021** 
 
@@ -1248,7 +1213,6 @@ La informació quant a la modalitat de la despesa dels expedients amb omissió d
 
 <!-- pàgina 41 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 Les despeses en contractació són el gruix, tant en nombre com en import, de la modalitat de despesa en la qual s’ha omès la fiscalització prèvia, i representen un 89,11% de les modalitats i un 89,02% de la despesa total. 
 
@@ -1286,7 +1250,6 @@ La falta de tramitació de l’expedient corresponent i la incorrecta utilitzaci
 
 <!-- pàgina 42 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 **Gràfic 11. Representació de la causa de l’omissió per nombre i per import en els expedients de contractació. Exercici 2021** 
 
@@ -1326,7 +1289,6 @@ Imports en euros. Font: Elaboració pròpia.
 
 <!-- pàgina 43 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 En el 23,17% (1.151/4.967) dels expedients amb omissió de la fiscalització prèvia, per un total de 23,02 M€, l’òrgan interventor va apreciar que els fets acreditats o comprovats podien ser susceptibles de constituir una infracció administrativa o donar lloc a l’exigència de responsabilitats penals o comptables. Aquests expedients corresponen només a municipis i consells comarcals. 
 
@@ -1352,7 +1314,6 @@ El nombre d’ens que han informat d’expedients amb anomalies en els ingressos
 
 <!-- pàgina 44 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 ficats per tipus i per estrat de població en el cas dels municipis, es mostra en el quadre següent: 
 
@@ -1394,7 +1355,6 @@ El nombre d’aquest tipus d’expedients i els imports es mostren en el quadre 
 
 <!-- pàgina 45 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 **Quadre 26. Anomalies en matèria d’ingressos. Exercicis 2019, 2020 i 2021** 
 
@@ -1431,7 +1391,6 @@ La informació sobre la naturalesa econòmica dels tipus d’ingrés i l’impor
 
 <!-- pàgina 46 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 **Quadre 27. Tipus d’ingrés. Exercici 2021** 
 
@@ -1466,7 +1425,6 @@ La variació més gran és en les operacions urbanístiques, que representen un 
 
 <!-- pàgina 47 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 En el quadre següent es mostra la informació respecte del tràmit en què es produeix l’anomalia: 
 
@@ -1507,7 +1465,6 @@ Font: Elaboració pròpia.
 
 <!-- pàgina 48 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 Tenint en compte l’import, el 2021 la liquidació individual representava un 46,90% del total, en canvi, l’autoliquidació només un 0,41% del total i els tràmits d’ajornament o fraccionament, que per nombre representaven un 0,90% dels tràmits, per import van ser un 13,24% del total. 
 
@@ -1546,7 +1503,6 @@ Per la naturalesa de la presumpta infracció detectada, l’exercici 2021 la res
 
 <!-- pàgina 49 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 **Gràfic 15. Percentatge d’infraccions o responsabilitats** 
 
@@ -1576,7 +1532,6 @@ Tot i l’evolució positiva, el 31 de desembre del 2022 un total de 115 ens enc
 
 <!-- pàgina 50 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 enviat la informació referida a algun dels exercicis (a 66 els faltaven 3 exercicis i a 49 els en faltaven 2). 
 
@@ -1604,7 +1559,6 @@ Malgrat els alts percentatges de cobertures en relació amb els llocs definits, 
 
 <!-- pàgina 51 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 ### 4) Funció interventora i control financer 
 
@@ -1636,7 +1590,6 @@ Els expedients amb omissió de fiscalització prèvia van ser 4.967 per un total
 
 <!-- pàgina 52 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 modalitat de despesa que més omissions van ser comunicades va ser la de despeses de contractació. 
 
@@ -1666,7 +1619,6 @@ A continuació s’inclouen les recomanacions sobre alguns aspectes que s’han 
 
 <!-- pàgina 53 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 ## **4. ANNEXOS** 
 
@@ -1721,7 +1673,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023
 
 <!-- pàgina 54 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 |Ajuntaments|Població (a)|2021|2020|2019|Total<br>exercicis|
 |---|---|---|---|---|---|
@@ -1830,7 +1781,6 @@ Notes:
 
 <!-- pàgina 56 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 **Quadre 31. Incompliments en el lliurament de determinada documentació economicofinancera. Exercicis 2019, 2020 i 2021** 
 
@@ -1921,7 +1871,6 @@ Font: Elaboració pròpia. Notes:
 
 <!-- pàgina 58 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 **Quadre 32. Ens que han lliurat certificació negativa els exercicis 2019, 2020 i 2021. Dades a 31 de desembre del 2022** 
 
@@ -2145,7 +2094,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023
 
 <!-- pàgina 62 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 |Ajuntaments|Règim de<br>control intern|Població|Ajuntaments|Règim de<br>control intern|Població|
 |---|---|---|---|---|---|
@@ -2341,7 +2289,6 @@ Nota: Població de l’exercici 2021.
 
 <!-- pàgina 65 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 25/2023 
 
 ## **APROVACIÓ DE L’INFORME** 
 

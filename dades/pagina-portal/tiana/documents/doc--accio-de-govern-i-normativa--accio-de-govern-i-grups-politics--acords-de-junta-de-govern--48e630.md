@@ -58,7 +58,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL081123 
 
 **<mark>SERVEI D’ESCOLARITZACIÓ I/O MENJADOR DE L’EBM DE TIANA “EL MÉS PETIT DE TOTS” CURS 2023-2024. 15.- EXPEDIENT 1865/2023. ACCEPTACIÓ CRÈDITS CONCEDITS PER LA CAIXA DE CRÈDIT DE LA DIPUTACIÓ. 16.- EXPEDIENT 2872/2023. PROPOSTA DE DESPESA - RELACIÓ FACTURES</mark>** 
 
@@ -94,7 +93,6 @@ JGL081123
 
 <!-- pàgina 3 -->
 
-JGL081123 
 
 <mark>concepte d'ajut deute subministraments d'aigua i llum.</mark> 
 
@@ -130,7 +128,6 @@ JGL081123
 
 <!-- pàgina 4 -->
 
-JGL081123 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 25 d’octubre, obrant a l’expedient.</mark> 
 
@@ -164,7 +161,6 @@ JGL081123
 
 <!-- pàgina 5 -->
 
-JGL081123 
 
 ## **<mark>TIANA PER ALS CURSOS 2023-2024 I 2024-2025</mark>** 
 
@@ -187,7 +183,6 @@ JGL081123
 
 <!-- pàgina 6 -->
 
-JGL081123 
 
 
 <mark>Segon. Aprovar les següents disposicions de despesa per import de 8.900 euros a favor de la mercantil Puntuajocs, S.L., amb NIF B-64958838  i amb càrrec a l’aplicació pressupostària de despesa que es detalla tot seguit:</mark> 
@@ -209,7 +204,6 @@ JGL081123
 
 <!-- pàgina 7 -->
 
-JGL081123 
 
 ## **<mark>C. RAFAEL BALLÚS</mark>** 
 
@@ -241,7 +235,6 @@ JGL081123
 
 <!-- pàgina 8 -->
 
-JGL081123 
 
 <mark>registre 2023-E-RC-4280.</mark> 
 
@@ -277,7 +270,6 @@ JGL081123
 
 <!-- pàgina 9 -->
 
-JGL081123 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -315,7 +307,6 @@ JGL081123
 
 <!-- pàgina 10 -->
 
-JGL081123 
 
 <mark>durada no sigui superior a quatre anys.</mark> 
 
@@ -351,7 +342,6 @@ JGL081123
 
 <!-- pàgina 11 -->
 
-JGL081123 
 
 <mark>aquests sector, liderada per l’IMPSOL, segons consta a l’informe de l’arquitecte municipal de data 26 de setembre de 2023.</mark> 
 
@@ -385,7 +375,6 @@ JGL081123
 
 <!-- pàgina 12 -->
 
-JGL081123 
 
 <mark>3.- Donar trasllat d’aquesta resolució a l’empresa Estudios y Contratas Silvícolas S.L.</mark> 
 
@@ -419,7 +408,6 @@ JGL081123
 
 <!-- pàgina 13 -->
 
-JGL081123 
 
 <mark>Anualitats: 10 Referència: 00067/2023</mark> 
 
@@ -453,7 +441,6 @@ JGL081123
 
 <!-- pàgina 14 -->
 
-JGL081123 
 
 <mark>III. ANTECEDENTS I MOTIVACIÓ</mark> 
 
@@ -515,7 +502,6 @@ JGL081123
 
 <!-- pàgina 16 -->
 
-JGL081123 
 
 <mark>adjudicatària de la contractació de les obres del Projecte de millora hidrològica i erradicació de vegetació invasora a la Riera d’en Font i al Torrent de Montcerdà, a Tiana.</mark> 
 
@@ -547,7 +533,6 @@ JGL081123
 
 <!-- pàgina 17 -->
 
-JGL081123 
 
 <mark>modificació d'ordenança fiscal núm. 18,  davant el Tribunal Superior de Justícia de Catalunya - Sala Contenciosa Administrativa, Secció Primera.</mark> 
 
@@ -583,7 +568,6 @@ JGL081123
 
 <!-- pàgina 18 -->
 
-JGL081123 
 
 
 <mark>I no havent més assumptes a tractar, s’aixeca la sessió essent dos quarts i cinc minuts de deu,  i  s’estén la present acta que jo, la secretària , certifico.</mark> 

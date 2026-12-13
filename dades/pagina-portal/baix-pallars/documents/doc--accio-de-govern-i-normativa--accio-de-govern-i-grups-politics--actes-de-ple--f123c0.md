@@ -64,7 +64,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 6.- Informes d'Alcaldia.
 47. Precs i preguntes.
@@ -123,7 +122,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 . Decret 70/2015, de data 23 de juliol de 2015, pel qual es dóna per assabentat
 
@@ -184,7 +182,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 . Decret 81/2015, de data 31 d'agost de 2015, pel qual es ratifica la suspensió de
 l'activitat que sobrepassa la legalemnt autoritzada de l'explotació ramadera de porcí
@@ -245,7 +242,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 4
 
-Ajuntament de Baix Pallars
 
 Primer.- Aprovar la constitució de l'Associació Geoparc Conca de Tremp - Montsec
 de conformitat amb l'Acta Fundacional de data 15 de setembre de 2015, així com
@@ -304,7 +300,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 "L'import que l'Ajuntament de Baix Pallars abonarà als propietaris de les finques
 que integren l'APC serà el resultant de dividir l'import de l'adjudicació per les ha.
@@ -363,7 +358,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 De conformitat amb el que disposa l'article 177 del Reial Decret 2/2004, de 5 de
 març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals, i

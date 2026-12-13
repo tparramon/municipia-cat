@@ -144,14 +144,10 @@ Moises Jounou
 servei de les administracions públiques ofertat per l'associació catalana de municipis i
 comarques en col.laboració amb Ferrerg: Ojeda correduria de seguros S.L i Chartis amb
 
-Sessió Ordinària — 23.12.2011
 Pàgina 2 de 2
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 límit d'indemnització de fins a 250.000 € per sinistre i un any, i una pri Re P,
 1.500,00 €. RN
@@ -201,14 +197,9 @@ el contracte, que és el Ple.
 Atès que per Acord de Ple de data 21 de desembre de 2010, es va aprovar iniciar
 l'expedient per a la contractació de referència tot motivant-ne la necessitat i idoneitat.
 
-Sessió Ordinària — 23.12.2011
-Pàgina 3 de 3
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 Atès que en data 17 de desembre ja s'havia redactat i elevat a l'alcaldia el Plec de
 clàusules.
@@ -261,14 +252,9 @@ Millores:
 MILLORES AL MUNICIPI DE VILANOVA DE L'AGUDA
 - —Installació d'un equip dispensador d'aigua amb control per a cada abonat
 
-Sessió Ordinària — 23.12.2011
-Pàgina 4 de 4
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 mitjançant una clau personal. Aquest dispensador tindrà capacitat per a un
 total de 1.000 usuaris. El dispensador funciona mitjançant una electrovàlvula
@@ -329,14 +315,9 @@ millora 2.400 €
 Instal-lar una arqueta soterrada amb tapa de fundició de 1 x 1. Aquesta
 arqueta contindrà tots els aparells hidràulics per evitar les gelades als
 
-Sessió Ordinària — 23.12.2011
-Pàgina 5 de 5
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 hiverns. Valor de la millora 500 € EN
 Millorar l'acabament del tub sortidor giratori amb un acabamènt galvanitzat
@@ -397,14 +378,9 @@ hiverns. Valor de la millora 500 €
 Millorar l'acabament del tub sortidor giratori amb un acabament galvanitzat
 per immersió per fer-lo mes durable amb el temps. Valoració de la millora
 
-Sessió Ordinària — 23.12.2011
-Pàgina 6 de 6
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 300 €.
 Instal-lar una nova línea de llum d'uns 150 m de longitud r
@@ -463,14 +439,9 @@ QUART. Notificar a SOREA, adjudicatari del contracte, la present Resolució i ci
 a la signatura del contracte que tindrà lloc a l'Ajuntament de Vilanova de l'Aguda el dia
 28 de desembre a les 12 hores del migdia.
 
-Sessió Ordinària — 23.12.2011
-Pàgina 7 de 7
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 CINQUÈ. Publicar l'adjudicació del contracte en el Perfil de contractaht i én el-But letí
 Oficial de la Província de Lleida en el termini de quaranta-vuit dies a cómptar des qe la
@@ -527,14 +498,9 @@ El ple per unanimitat, ACORDA:
 
 Primer. Aprovar definitivament els esmentats projectes.
 
-Sessió Ordinària — 23.12.2011
-Pàgina 8 de 8
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 Segon. Ordenar la publicació d'aquest acord en el BOP i en el DOGC.
 
@@ -586,14 +552,9 @@ Examinada la documentació que l'acompanya, i de conformitat amb allò que estab
 PRIMER. Iniciar el procediment d'adjudicació del contracte d'obres consistents en la
 substitució de la canonada i pavimentació del C. Josep Codina Costa, mitjançant
 
-Sessió Ordinària — 23.12.2011
-Pàgina 9 de 9
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 procediment negociat sense publicitat.
 
@@ -643,14 +604,9 @@ negociat sense publicació.
 SEGON. Que es redacti el corresponent Plec de Clàusules Administratives Particulars
 que ha de regir el Contracte i el procés d'adjudicació.
 
-Sessió Ordinària — 23.12.2011
-Pàgina 10 de 10
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 TERCER. Que la intervenció certifiqui l'existència de crèdit.
 
@@ -705,14 +661,10 @@ SEGON. Publicar el present acord al BOP.
 
 Sotmesa la proposta de votació s'aprova per unanimitat dels membres presents, reunint
 
-Sessió Ordinària — 23.12.2011
 Pàgina 11 de lI
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 el quòrum de majoria absoluta del nombre legal de membres de la Corporació.
 
@@ -758,14 +710,10 @@ Grup: B
 Escala: funcionari habilitació estatal
 Subescala: Secretaria-intervenció
 
-Sessió Ordinària — 23.12.2011
-Pàgina 12 de 12
 
 <!-- pàgina 13 -->
 
 TS AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 Nivell: 23
 Places vacants: 1
@@ -819,14 +767,9 @@ Jaume Gibal 244/10 28.04.2010 3.641,21
 Instal.lacions Sellés A compte E. Vilalta 40.000
 Estanís Solé Ribera Sub. F.Major 23.12.2011 600
 
-Sessió Ordinària — 23.12.2011
-Pàgina 13 de 13
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT
-DE
-VILANOVA DE L'AGUDA
 
 Jaume Junyent Ferreteria 23.12.2011 37,4
 Sot 375/11 19.12.2011 644,28
@@ -879,5 +822,3 @@ Montserrat Fornells Solé
 
 /J
 
-Sessió Ordinària — 23.12.2011
-Pàgina 14 de 14

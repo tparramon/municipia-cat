@@ -64,7 +64,6 @@ Aquest conveni te per objecte regular el régim d'obligacions derivat de la col-
 
 Aquest conveni té vigencia de l'1 de gener al 31 de desembre de 2025. Pot ser prorrogable un any més amb el consentiment d'ambdues parts. 
 
-Ajuntament de Tiana Placa de la Vila, 1 08391 Tiana(Barcelona)Tel. 933955011 mail: tianaOtiana.cat web: http://www.tiana.cat
 
 <!-- pàgina 3 -->
 
@@ -159,5 +158,4 @@ Presidenta AFA Esos Tiana
 Sra. Laura Cutillas/Zarco | 
 
 
-Ajuntament de Tiana Placa de la Vila, 1 08391 Tiana(Barcelona)Tel. 933955011 mail: tianaOtiana.cat web: http://www.tiana.cat
 

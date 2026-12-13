@@ -49,7 +49,6 @@ Josep Vaqué i Capdevila
 
 <!-- pàgina 2 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 ## **<u>Desenvolupament de la sessió:</u>** 
 
@@ -87,7 +86,6 @@ PROMOTOR
 
 <!-- pàgina 3 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 **DELS GUIAMETS PRIORAT MODIFICACIÓ POUM PER INCLOURE UN NOU POLÍGON POLÍGON D’ACTUACIÓ URBANÍSTICA NÚMERO 3 PAU-3** APROVACIÓ INICIAL MARÇ DE 2016 **AJUNTAMENT DELS GUIAMETS** PROMOTOR **PAU JANSÀ I OLIVÉ** ARQUITECTE **ÍNDEX:** ÍNDEX ANTECEDENTS PLANEJAMENT VIGENT OBJECTE I JUSTIFICACIÓ DE LA MODIFICACIÓ PROMOTOR I REDACTOR DE LA MODIFICACIÓ PUNTUAL ESTRUCTURA DE LA PROPIETAT ÀMBIT DE LA MODIFICACIÓ REQUERIMENTS DEL TEXT REFÓS DE LA LLEI D’URBANISME Agenda i avaluació econòmica i financera, art. 59.1.e LUC Informe mediambiental, art. 59.1.f LUC Informe de la mobilitat, 59.3.c LUC Memòria social, art. 59.1.h LUC Informe de sostenibilitat econòmica PLÀNOLS **ANTECEDENTS** 
 
@@ -105,7 +103,6 @@ D’acord amb aquest planejament, l’àrea afectada es troba classificada com a
 
 <!-- pàgina 4 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 Habitatge aparellat en parcel·la 220 m2 o Habitatge aïllat en parcel·la 280 m2 (Clau 6a1). **OBJECTE I JUSTIFICACIÓ DE LA MODIFICACIÓ** 
 
@@ -147,7 +144,6 @@ Pel que fa a la normativa urbanística s’afecta, únicament, l’article 104 c
 
 <!-- pàgina 5 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 l’article 104bis, que quedarà com segueix: **_Article 104bis Definició i característiques del Polígon d'Actuació Urbanística número 3, PAU-3._ PAU 03. POLÍGON D'ACTUACIÓ URBANÍSTICA N. 3 a.- Definició, àmbit i superfície** 
 
@@ -169,7 +165,6 @@ Atès que es tracta de la renovació dels serveis existents i completar els que 
 
 <!-- pàgina 6 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 1/2010 **f.- Condicions de gestió i execució** El sistema de gestió és el de Reparcel·lació per cooperació. **g.- Règim transitori d'edificació i usos** No es preveu. **h.- Quadre de dades** Clau Descripció Sup. Sòl % Zones 2.127,77 5a1 Sub-zona unifamiliar adossada parcel·la petita 1.026,04 48,22 6a1 Sub-zona parcel·la petita edificació aïllada o aparellada 1.101,73 51,78 Totals 2.127,77 100% **i.- Documentació gràfica** Plànol ordenació. **REQUERIMENTS DEL TEXT REFÓS DE LA LLEI D’URBANISME** 
 
@@ -185,7 +180,6 @@ no-subjecció de la mateixa a avaluació ambiental. Aquesta modificació no comp
 
 <!-- pàgina 7 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 modifica la mobilitat generada, més enllà del que ja es preveia en el POUM vigent. Per tant les determinacions d’aquesta modificació puntual no comporten afectacions ni incidències en la mobilitat, ni en el transport públic o privat del terme municipal dels Guiamets. En conseqüència no es considera necessària la redacció de l’Informe de mobilitat. 
 
@@ -211,7 +205,6 @@ I.2.1 POUM VIGENT I.2.2 POUM VIGENT (Detall) O.1 NOVA ORDENACIÓ
 
 <!-- pàgina 8 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 
 Un cop finalitzada l’exposició de la proposta de modificació per part de l’alcalde, demana la paraula la Mònica Rubio exposant la possible problemàtica que es poden trobar en el cas de que els veïns no estiguessin d’acord en pagar la part proporcional que els hi pertoca per l’urbanització del PAU 3. 
@@ -228,7 +221,6 @@ El regidor Manel Sales exposa el següent punt:
 
 <!-- pàgina 9 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 ## **<u>REGLAMENT DE PARTICIPACIÓ CIUTADANA DELS GUIAMETS</u>** 
 
@@ -246,7 +238,6 @@ També és important tenir en compte el nou marc resultant de la Llei 19/2014, d
 
 <!-- pàgina 10 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 Amb el present reglament, l’Ajuntament dels Guiamets vol fer un pas decidit cap a una democràcia participativa, on totes les guiametanes i guiametans s’impliquin de forma activa amb la política municipal i que no es limitin a l’elecció dels representants a l’Ajuntament cada quatre anys. És així doncs, que cal avançar cap a un nou model en el que el conjunt del poble participi de forma activa en les decisions clau en la política municipal. 
 
@@ -270,7 +261,6 @@ Aquest Reglament, com a instrument i forma de participació i col·laboració ci
 
 <!-- pàgina 11 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 ho requereixen o aconsellen, es pot reduir l’edat mínima dels participants. (art. 41 L10) 
 
@@ -306,7 +296,6 @@ a.   Totes les persones elegides com a membres del consistori.
 
 <!-- pàgina 12 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 - e. Un funcionari municipal que també aixecarà acta de la sessió. 
 
@@ -350,7 +339,6 @@ Resten excloses aquelles actuacions que es tramitin o s’aprovin amb caràcter 
 
 <!-- pàgina 13 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 pública; les que puguin donar lloc a l’aplicació dels límits d’accés a la informació pública establerts per la normativa. (art. 67 L19) 
 
@@ -382,7 +370,6 @@ Les guiametanes i els guiametans poden trametre les seves propostes i suggerimen
 
 <!-- pàgina 14 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 l’Ajuntament haurà de realitzar una valoració general de les contribucions, que s’haurà de publicar en el Portal de la Transparència. 
 
@@ -420,7 +407,6 @@ La convocatòria i la informació esmentades s’han de difondre públicament de
 
 <!-- pàgina 15 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 24-  Les sessions de l’Assemblea seran presidides pels membres del Consell de poble. 
 
@@ -462,7 +448,6 @@ La memòria final d’avaluació es farà pública al web ...... i es comunicar�
 
 <!-- pàgina 16 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 persones cridades a participar (art. 35 L10). En cas d’exercitar-se per iniciativa ciutadana caldrà presentar nom i cognoms, número de DNI o document oficial identificatiu que correspongui i signatura. La sol·licitud de la iniciativa s’ha d’adreçar al president de l’Ajuntament. 
 
@@ -482,7 +467,6 @@ persones cridades a participar (art. 35 L10). En cas d’exercitar-se per inicia
 
 <!-- pàgina 17 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 normativa vigent. L’Ajuntament s’haurà de pronunciar sobre llur incidència en l’actuació pública sotmesa a consulta (art. 8 L10) 
 
@@ -512,7 +496,6 @@ Les audiències públiques poden ésser generals o anar adreçades a col·lectiu
 
 <!-- pàgina 18 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 de la normativa de transparència en l’activitat pública. En l’exposició d’aquests documents, l’Ajuntament respectarà les limitacions establertes a la normativa vigent, especialment la relativa a la protecció de dades de caràcter personal (art. 24 L19) 
 
@@ -542,7 +525,6 @@ de la normativa de transparència en l’activitat pública. En l’exposició d
 
 <!-- pàgina 19 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 ## **Dret de proposta** 
 
@@ -572,7 +554,6 @@ ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016
 
 <!-- pàgina 20 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 recreatives, juvenils, sindicals, empresarials, professionals i qualsevol altre similar (art. 236 ROF).  En cap cas podran formar part les persones jurídiques de naturalesa mercantil i les que, sigui quina sigui la seva naturalesa jurídica, tinguin per objecte social una activitat econòmica o empresarial amb ànim de lucre. 
 
@@ -620,7 +601,6 @@ g. Nombre de registre al Registre General d’Associacions i/o altres registres 
 
 <!-- pàgina 21 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 - a.  No actualitzin les seves dades anuals quan l’Ajuntament els ho requereixi expressament i no hagin atès al requisit. 
 
@@ -652,7 +632,6 @@ a.  Que l’entitat estigui inscrita en el Registre Municipal d’Associacions V
 
 <!-- pàgina 22 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 propi Ajuntament i seran responsables del tracte donat a les instal·lacions. L’ús de mitjans públics municipals haurà de ser sol·licitat per escrit a l’Ajuntament, amb l’antelació que s’estableixi pels serveis corresponents. (art. 233 ROF) 
 
@@ -680,7 +659,6 @@ Amb el present reglament, l’Ajuntament dels Guiamets vol fer un pas decidit ca
 
 <!-- pàgina 23 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 D’aquesta manera és necessari crear una certa institucionalització dels processos, òrgans i mecanismes de participació ciutadana. Cal generar uns espais formals i públics que tinguin una incidència real sobre la presa de decisions, dins del marc legal, amb respecte als principis de transparència, publicitat, claredat, accés a la informació, neutralitat institucional, primacia de l’interès col·lectiu, pluralisme, igualtat i no discriminació, inclusió, protecció de les dades personals i retiment de comptes. 
 
@@ -702,7 +680,6 @@ Atès que es va realitzar l’aprovació en la sessió 02/2016 del Ple Ordinari 
 
 <!-- pàgina 24 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 ## **3. Aprovar si s’escau el primer padró de l’aigua de 2016.** El secretari dona lectura al 1er. Padró de l’aigua de 2016 
 
@@ -715,7 +692,6 @@ S’exposa que l’import d’aquest primer padró de l’aigua de 2016 ha estat
 
 <!-- pàgina 25 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 **4. Aprovar si s’escau la declaració de béns i activitats dels regidors per adequar-se a la Llei 19/2014 de Transparència i bon govern.** 
 
@@ -736,7 +712,6 @@ ACTA DEL PLE EXTRAORDINARI DEL 25/04/2016
 
 <!-- pàgina 27 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 
 S’exposa que des del SAM han fet una jornada de formació per complimentar el Portal de Transparència i que s’han d’aprovar uns modelatges que fan referència a la declaració de béns i activitats de l’alcalde i regidors/es. 
@@ -747,7 +722,6 @@ S’exposa que des del SAM han fet una jornada de formació per complimentar el 
 
 <!-- pàgina 28 -->
 
-ACTA DEL PLE  EXTRAORDINÀRI DEL 25/04/2016 
 
 Sense cap mes assumpte a tractar, s’aixeca la Sessió, essent l’hora que s’assenyala en l’encapçalament, la qual cosa com a Secretari, en dono fe. 
 

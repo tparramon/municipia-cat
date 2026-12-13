@@ -25,21 +25,17 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 58fd633b-2bc8-4b92-84c2-2f358d6752
 
 <!-- pàgina 2 -->
 
-REFERÈNCIA 9999-000082-2019 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 58fd633b-2bc8-4b92-84c2-2f358d675271 Origen: Administració Identificador document original: ES_L01081000_2019_6151680 Data d'impressió: 10/02/2020 16:58:39 Pàgina 2 de 6 
 
-ÒRGAN REFERÈNCIA AJUNTAMENT 9999-000082-2019 SIGNATURES 1.- CPISR-1 C MARIA GRÀCIA SERRATS PARETAS (Alcaldessa), 22/10/2019 15:54 
 
 - 2.- JOANA MARIA LLOR SERRA - DNI 46334458S (TCAT) (SecretÃ ria - Interventora), 23/10/2019 11:17
 
 <!-- pàgina 3 -->
 
-REFERÈNCIA 9999-000082-2019 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 58fd633b-2bc8-4b92-84c2-2f358d675271 Origen: Administració Identificador document original: ES_L01081000_2019_6151680 Data d'impressió: 10/02/2020 16:58:39 Pàgina 3 de 6 
 
-ÒRGAN REFERÈNCIA AJUNTAMENT 9999-000082-2019 SIGNATURES 1.- CPISR-1 C MARIA GRÀCIA SERRATS PARETAS (Alcaldessa), 22/10/2019 15:54 
 
 - 2.- JOANA MARIA LLOR SERRA - DNI 46334458S (TCAT) (SecretÃ ria - Interventora), 23/10/2019 11:17
 
@@ -51,21 +47,17 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 58fd633b-2bc8-4b92-84c2-2f358d6752
 
 <!-- pàgina 5 -->
 
-REFERÈNCIA 9999-000082-2019 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 58fd633b-2bc8-4b92-84c2-2f358d675271 Origen: Administració Identificador document original: ES_L01081000_2019_6151680 Data d'impressió: 10/02/2020 16:58:39 Pàgina 5 de 6 
 
-ÒRGAN REFERÈNCIA AJUNTAMENT 9999-000082-2019 SIGNATURES 1.- CPISR-1 C MARIA GRÀCIA SERRATS PARETAS (Alcaldessa), 22/10/2019 15:54 
 
 - 2.- JOANA MARIA LLOR SERRA - DNI 46334458S (TCAT) (SecretÃ ria - Interventora), 23/10/2019 11:17
 
 <!-- pàgina 6 -->
 
-REFERÈNCIA 9999-000082-2019 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 58fd633b-2bc8-4b92-84c2-2f358d675271 Origen: Administració Identificador document original: ES_L01081000_2019_6151680 Data d'impressió: 10/02/2020 16:58:39 Pàgina 6 de 6 
 
-ÒRGAN REFERÈNCIA AJUNTAMENT 9999-000082-2019 SIGNATURES 1.- CPISR-1 C MARIA GRÀCIA SERRATS PARETAS (Alcaldessa), 22/10/2019 15:54 
 
 - 2.- JOANA MARIA LLOR SERRA - DNI 46334458S (TCAT) (SecretÃ ria - Interventora), 23/10/2019 11:17
 

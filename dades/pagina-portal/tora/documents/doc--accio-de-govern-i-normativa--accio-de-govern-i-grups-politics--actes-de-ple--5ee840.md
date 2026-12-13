@@ -81,7 +81,6 @@ D’acord amb els antecedents i fonaments de dret indicats, es proposa al ple de
 
 # **ACORD** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 2
 
@@ -89,7 +88,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 **Únic.-** Aprovar el reconeixement extrajudicial de crèdit de les següents obligacions i autoritzar, disposar i reconèixer les obligacions en el pressupost 2023, tal com segueix: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 3
 
@@ -113,7 +111,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |68|30/09/2022|Subministrament de|231001-22105|Nati Zaldo Viladrich|216,15|<br>224,80|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 4
 
@@ -130,7 +127,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |2800|28/10/2022|Subministrament de<br>productes de neteja|231001-22110|QUIMICEL HIGIENE SL|255,05|308,61|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 5
 
@@ -158,7 +154,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |22FO00273|31/08/2022|Subministrament gasoil|333000-22103|ES MAS, SCP|37,07|44,85|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 6
 
@@ -184,7 +179,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |27866|30/09/2022|Subministrament de gas a la|323000-22102|XESGAS BY ELECTRA|80,64|97,58|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 7
 
@@ -202,7 +196,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |39|30/11/2022|Subministrament de<br>productes alimentaris<br>Residència|231001-22105|Silcor Carnica SL|1.016,53|1.112,52|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 8
 
@@ -219,7 +212,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |||**TOTAL**|||**35.228,76 41**|**.903,05**|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 9
 
@@ -261,7 +253,6 @@ Exp. 2023/04 OFI  ( EXP 78/2023)
 
 D’acord amb els antecedents i fonaments de dret indicats, es proposa al ple de la Corporació l’adopció dels següents **ACORDS:** 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 10
 
@@ -269,13 +260,11 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 **1.-** Aprovar el reconeixement extrajudicial de crèdit de les següents obligacions, nòmines del mes en curs: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 11
 
 <!-- pàgina 12 -->
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 12
 
@@ -294,13 +283,11 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |R. O. M. N.|865,20€|231001-13100|332,50€|FEBRER 2023|231001-16000|Cuidadora<br>Gerocultora|Residència|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 13
 
 <!-- pàgina 14 -->
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 14
 
@@ -316,7 +303,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |**TOTAL**|**14.620,67€**||**4.974,86 €**|**Nòmines i liquid**|**acions mes FEBR**|**ER de 2023**||
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 15
 
@@ -338,7 +324,6 @@ Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU
 
 Essent les 21:20 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
 
 16
 

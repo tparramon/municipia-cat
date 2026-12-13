@@ -30,11 +30,8 @@ Registre d’Activitats de  Tractament
 
 <!-- pàgina 2 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -97,11 +94,8 @@ Registre d’Activitats de  Tractament
 
 <!-- pàgina 4 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -129,11 +123,8 @@ Telèfon: 977-29-66-99
 
 <!-- pàgina 5 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -193,11 +184,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 6 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -235,11 +223,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 7 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -297,7 +282,6 @@ No es preveuen
 
 <!-- pàgina 8 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
 Data: 10-02-2025 Versió: 02 
 
@@ -315,11 +299,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 9 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -373,11 +354,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 10 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -397,11 +375,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 11 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -471,11 +446,8 @@ Dades tractades:
 
 <!-- pàgina 12 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -519,11 +491,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 13 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -581,11 +550,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 14 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -607,11 +573,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 15 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -673,9 +636,7 @@ Dades tractades:
 
 <!-- pàgina 16 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
 Registre d’Activitats de  Tractament Data: 10-02-2025 
 
@@ -703,11 +664,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 17 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -763,11 +721,8 @@ Dades tractades:
 
 <!-- pàgina 18 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -801,11 +756,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 19 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -972,11 +924,8 @@ i integritat de les dades.
 
 <!-- pàgina 22 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1030,11 +979,8 @@ f) Número de document nacional d'identitat o, tractant-se d'estrangers:
 
 <!-- pàgina 23 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1080,11 +1026,8 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 <!-- pàgina 24 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1102,11 +1045,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 25 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1168,11 +1108,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 26 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1194,11 +1131,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 27 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1260,11 +1194,8 @@ Sindicatura de comptes. Portal transparència d’acord amb el que preveu la Lle
 
 <!-- pàgina 28 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1298,7 +1229,6 @@ Termini: deu anys per a tota la documentació aportada pel licitador que resulti
 
 <!-- pàgina 29 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
 Data: 10-02-2025 Versió: 02 
 
@@ -1318,11 +1248,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 30 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1372,11 +1299,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l’article 6 del R
 
 <!-- pàgina 31 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1400,11 +1324,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 32 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1466,11 +1387,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 33 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1488,11 +1406,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 34 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1552,11 +1467,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 35 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1594,11 +1506,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 36 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1660,11 +1569,8 @@ Dades tractades:
 
 <!-- pàgina 37 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1698,11 +1604,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 38 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1831,11 +1734,8 @@ i integritat de les dades.
 
 <!-- pàgina 40 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1899,9 +1799,7 @@ Dades tractades:
 
 <!-- pàgina 41 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
 Registre d’Activitats de  Tractament Data: 10-02-2025 
 
@@ -1931,11 +1829,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 42 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1999,11 +1894,8 @@ Dades tractades:
 
 <!-- pàgina 43 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2043,11 +1935,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 44 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2103,11 +1992,8 @@ Dades tractades:
 
 <!-- pàgina 45 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2173,11 +2059,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 46 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2201,11 +2084,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 47 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2267,11 +2147,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 48 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2301,11 +2178,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 49 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2359,11 +2233,8 @@ Tramitació, modificació i gestió del pressupost. Realitzar el registre d'oper
 
 <!-- pàgina 50 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2393,11 +2264,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 51 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2453,11 +2321,8 @@ Gestió del procediment de cobrament de tributs i ingressos de dret  públic de 
 
 <!-- pàgina 52 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2485,11 +2350,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 53 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2547,11 +2409,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 54 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2575,11 +2434,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 55 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2635,11 +2491,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 56 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2673,11 +2526,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 57 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2731,11 +2581,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 58 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2761,11 +2608,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 59 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2817,11 +2661,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 60 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2845,11 +2686,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 61 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2911,11 +2749,8 @@ Gestió de Llicències per a tinença i conducció d'animals perillosos i sancio
 
 <!-- pàgina 62 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2941,11 +2776,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 63 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3007,11 +2839,8 @@ No es preveuen
 
 <!-- pàgina 64 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3029,11 +2858,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 65 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3093,11 +2919,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 66 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3127,11 +2950,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 67 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3187,9 +3007,7 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 68 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
 Registre d’Activitats de  Tractament Data: 10-02-2025 
 
@@ -3223,11 +3041,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 69 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3285,11 +3100,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 70 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3317,11 +3129,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 71 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3419,11 +3228,8 @@ i integritat de les dades.
 
 <!-- pàgina 73 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3481,11 +3287,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 74 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3533,11 +3336,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 75 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3599,11 +3399,8 @@ No es preveuen
 
 <!-- pàgina 76 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3645,11 +3442,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 77 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3715,11 +3509,8 @@ Registre d’activitats. Registre d’activitats sanitàries.  Consultes i gesti
 
 <!-- pàgina 78 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3763,11 +3554,8 @@ Enllaç a la informació: http://taad.cultura.gencat.cat/
 
 <!-- pàgina 79 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3777,11 +3565,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 80 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3843,11 +3628,8 @@ La  comunicació de dades es realitzarà conforme a l'article 6 del RGPD relatiu
 
 <!-- pàgina 81 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3873,11 +3655,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 82 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3945,11 +3724,8 @@ No es preveuen
 
 <!-- pàgina 83 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3985,11 +3761,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 84 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4043,11 +3816,8 @@ Registre d’Activitats de  Tractament
 
 <!-- pàgina 85 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4073,11 +3843,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 86 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4135,11 +3902,8 @@ Publicació de les dades
 
 <!-- pàgina 87 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4163,11 +3927,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 88 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4205,9 +3966,7 @@ Les dades s’hauran de conservar durant els temps imprescindible per dur a term
 
 <!-- pàgina 89 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
 Registre d’Activitats de  Tractament Data: 10-02-2025 
 
@@ -4229,11 +3988,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 90 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4283,11 +4039,8 @@ Les dades es conserven en la UE.
 
 <!-- pàgina 91 -->
 
-Ajuntament de Savallà de <u>Comtat</u> 
 
-Versió: 02 
 
-Data: 10-02-2025 
 
 Registre d’Activitats de  Tractament 
 

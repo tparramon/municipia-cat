@@ -79,7 +79,6 @@ La Sra. Mercè VALLS i QUEROL, portaveu del grup municipal de Junts per Torà (J
 
 2 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -113,7 +112,6 @@ _Els 34 metres que resten per diferència, un 0,7%, tenen un cost PEM aproximat 
 
 3 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -151,7 +149,6 @@ _Atès tot l’exposat, es proposa al Ple, l’adopció dels següents_ **_ACORD
 
 4 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -179,7 +176,6 @@ _“APROVACIÓ, SI ESCAU, DEL CONTRACTE DE SERVEIS PER DUR A TERME LA DIRECCIÓ 
 
 5 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -221,7 +217,6 @@ _Procediment de contractació: Contracte menor Tipus de Tramitació: ordinària_
 
 6 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -251,7 +246,6 @@ _Quedant d’aquesta manera acreditada que la contractació de la prestació d�
 
 7 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -285,7 +279,6 @@ _“APROVACIÓ DE L’EXPEDIENT DE CONTRACTACIÓ DE LES OBRES DEL PROJECTE PER_ 
 
 8 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -322,7 +315,6 @@ _Article 326 i la Disposició Addicional Segona.7 de la LCSP regula la Mesa de C
 
 9 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -356,7 +348,6 @@ _Sra. Núria Castellà Gou, Titular Sra. Concepció Felip i Poca, Titular Sr. Se
 
 10 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -382,7 +373,6 @@ _<mark>Seguidament, després de la votació efectua l´explicació de vot, dient
 
 11 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -402,5 +392,4 @@ Essent les 22:00h  es donen per finalitzades les intervencions dels regidors.
 
 12 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

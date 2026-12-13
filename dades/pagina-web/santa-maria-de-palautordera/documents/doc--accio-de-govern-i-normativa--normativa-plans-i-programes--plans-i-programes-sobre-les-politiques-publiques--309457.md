@@ -2549,7 +2549,6 @@ En l’inventari de pòlisses de titularitat municipal consten quatre pòlisses 
 |4|ENDESA|40036458294|0|s/d|Consten factures sense consum l’any<br>2005. Estaria desmantellat.|
 
 
-Pàg. 2/22 
 
 Informe d’avaluació energètica 1
 
@@ -2587,7 +2586,6 @@ A partir de les dades de consum subministrades per l’Ajuntament i les dades de
 <!-- Start of picture text -->
 Evolució del consum energètic de l'equipament<br>500.000<br>450.000<br>400.000<br>350.000<br>300.000<br>250.000<br>200.000<br>150.000<br>100.000<br>50.000<br>0<br>2004 2005 2006 2007 2008 2009 2010<br>E lèctric C ombustibles<br>kWh<br><!-- End of picture text -->
 
-Pàg. 3/22 
 
 Escola Fontmartina
 
@@ -2601,7 +2599,6 @@ _DOCUMENT V: ANNEXOS_
 <!-- Start of picture text -->
 Pòlissa elèctrica 40017785525 2005 2007 2009<br>12000<br>10000<br>8000<br>6000<br>4000<br>2000<br>0<br>2005 2007 2009<br>Pòlissa elèctrica 40017785530<br>12000<br>10000<br>8000<br>6000<br>4000<br>2000<br>0<br>Gener  Febrer Març Abril Maig  Juny Juliol AgostSetembreOctubreNovembreDesembre<br>Gener  Febrer Març Abril Maig  Juny Juliol AgostSetembreOctubreNovembreDesembre<br>kWh<br>kWh<br><!-- End of picture text -->
 
-Pàg. 4/22 
 
 Informe d’avaluació energètica 1
 
@@ -2621,7 +2618,6 @@ Contribució al consum elèctric anual<br>200000<br>180000<br>160000<br>140000<b
 <!-- Start of picture text -->
 Consum gas natural 2005 2007 2009<br>130000<br>120000<br>110000<br>100000<br>90000<br>80000<br>70000<br>60000<br>50000<br>40000<br>30000<br>20000<br>10000<br>0<br>Gener  Febrer Març Maig  Juny Juliol SetembreOctubreNovembreDesembre<br>Abril Agost<br>kWh<br><!-- End of picture text -->
 
-Pàg. 5/22 
 
 Escola Fontmartina
 
@@ -2637,7 +2633,6 @@ Consum energètic 2007<br>Elèctric<br>27%<br>Combustibles<br>73%<br>Figura 6: E
 
 **Figura 6: Emissions de GEH de l’equipament.** 
 
-Pàg. 6/22 
 
 Informe d’avaluació energètica 1
 
@@ -2678,7 +2673,6 @@ Quadre cuina.
 
 Quadre Parvulari. 
 
-Pàg. 7/22 
 
 Escola Fontmartina
 
@@ -2711,7 +2705,6 @@ Aula de parvulari amb dues línies d’il·luminació paral·leles a la façana 
 
 Al menjador, amb 43 fluorescents, la sectorització es fa per línies alternes. En els passadissos la sectorització també es fa amb línies alternes, no en paral·lel a la façana il·luminada; en aquest cas l’encesa es fa des del quadre elèctric. 
 
-Pàg. 8/22 
 
 Informe d’avaluació energètica 1
 
@@ -2745,7 +2738,6 @@ L’eficiència energètica (VEEI) de les diferents estances és variable, essen
 
 - Menjador: 4.5 W/m<sup>2</sup> a 100 lux 
 
-Pàg. 9/22 
 
 Escola Fontmartina
 
@@ -2782,7 +2774,6 @@ Forn elèctric.
 
 Congelador, refrigerador i escalfador de plats. 
 
-Pàg. 10/22 
 
 Informe d’avaluació energètica 1
 
@@ -2834,7 +2825,6 @@ Com equips amb consum de gas es disposa d’una cuina industrial REPA. GAS amb 8
 
 També es disposa de dos calderes murals marca BERETRA B11BS per a ACS, amb una potència de 21 kW. 
 
-Pàg. 11/22 
 
 Escola Fontmartina
 
@@ -2867,7 +2857,6 @@ Caldera edifici parvulari i caldera auxiliar.
 
 Les conduccions es troben convenientment aïllades. 
 
-Pàg. 12/22 
 
 Informe d’avaluació energètica 1
 
@@ -2899,7 +2888,6 @@ Sensors de temperatura a les aules.
 
 Electrovàlvula de tall. 
 
-Pàg. 13/22 
 
 Escola Fontmartina
 
@@ -2931,7 +2919,6 @@ El CEIP Fontmartina es distribueix en dos edificis aïllats, el de primària amb
 <!-- Start of picture text -->
 PARVULARI<br>PRIMARIA<br><!-- End of picture text -->
 
-Pàg. 14/22 
 
 Informe d’avaluació energètica 1
 
@@ -2957,7 +2944,6 @@ Pati interior.
 
 Passadís de connexió entre el cos principal i l’ala nord de l’edifici de primària. Estructura metàl·lica amb coberta de xapa. 
 
-Pàg. 15/22 
 
 Escola Fontmartina
 
@@ -2981,7 +2967,6 @@ Porta d’emergència del passadís de connexió amb l’ala nord de l’edifici
 
 <u>Edifici Parvulari: Les finestres són d’alumini amb vidre simple. Disposen de</u> persianes i de protecció solar mitjançant lames metàl·liques verticals a les finestres de la cara sud de la planta baixa. Quatre de les sis aules tenen les finestres a la façana sud, amb un elevat grau d’insolació, que provoca problemes de confort tèrmic a l’hivern per excés de calor. La porta d’accés principal és simple amb marc de ferro i vidre senzill, està sota una porxada. 
 
-Pàg. 16/22 
 
 Informe d’avaluació energètica 1
 
@@ -3011,7 +2996,6 @@ Les operacions de programació de la calefacció es realitzen des dels serveis d
 
 Pel que fa a la il·luminació, no està establert qui encén i apaga els llums; l’encesa es fa de forma individualitzada segons els diferents usuaris de cada espai. L’apagada la sol fer l’equip de neteja, que és el que roman fins més 
 
-Pàg. 17/22 
 
 Escola Fontmartina
 
@@ -3041,7 +3025,6 @@ Distribució del consum elèctric<br>INFORMATICA/M<br>ULTIMEDIA; 12% ALTRES; 2%<
 
 El principal consum elèctric per il·luminació es dóna en l’edifici de primària. 
 
-Pàg. 18/22 
 
 Informe d’avaluació energètica 1
 
@@ -3073,7 +3056,6 @@ Les emissions estimades per a l’equipament han disminuït en les dues fonts d�
 ||La persona en què recauen<br>espontàniament<br>aquestes<br>funcions,<br>en<br>alguns<br>aspectes, no és present en<br>tot l’horari de funcionament<br>del centre.||
 
 
-Pàg. 19/22 
 
 Escola Fontmartina
 
@@ -3089,7 +3071,6 @@ _DOCUMENT V: ANNEXOS_
 ||Deficiències en l’aïllament<br>tèrmic<br>a<br>través<br>de<br>les<br>finestres<br>de<br>l’edifici<br>de<br>parvulari i part de l’edifici de<br>primària.<br>No es disposa de finestres<br>amb vidre doble.||
 
 
-Pàg. 20/22 
 
 Informe d’avaluació energètica 1
 
@@ -3103,7 +3084,6 @@ _PAES DE SANTA MARIA DE PALAUTORDERA_
 ||Alta transmissivitat tèrmica<br>en el passadís de connexió<br>entre el cos principal i l’ala<br>nord a l’edifici de primària.||
 
 
-Pàg. 21/22 
 
 Escola Fontmartina
 
@@ -3128,7 +3108,6 @@ _DOCUMENT V: ANNEXOS_
 
 *L’ordre de prioritat ve determinat per la factibilitat de l’actuació, el període de retorn i l’estalvi obtingut (en €, energia i tn de CO2). 
 
-Pàg. 22/22 
 
 Informe d’avaluació energètica 1
 
@@ -3162,7 +3141,6 @@ Es calculen uns 180 usuaris, entre jugadors i entrenadors, que passen pel pavell
 
 Pavelló Municipal d’Esports 
 
-Pàg. 1/20
 
 <!-- pàgina 104 -->
 
@@ -3206,7 +3184,6 @@ En l’inventari de pòlisses de titularitat municipal consten quatre pòlisses 
 |1 GAS NATURAL SDG|13927886|3.4||
 
 
-Pàg. 2/20 
 
 Informe d’avaluació energètica 2
 
@@ -3240,7 +3217,6 @@ Evolució del consum energètic de l'equipament<br>350,000<br>300,000<br>250,000
 
 Pavelló Municipal d’Esports 
 
-Pàg. 3/20
 
 <!-- pàgina 106 -->
 
@@ -3252,7 +3228,6 @@ _DOCUMENT V: ANNEXOS_
 <!-- Start of picture text -->
 Consum elèctric<br>14000<br>12000 2007 2009<br>10000<br>8000<br>6000<br>4000<br>2000<br>0<br>Consum gas natural<br>100000<br>90000<br>80000<br>2007 2009<br>70000<br>60000<br>50000<br>40000<br>30000<br>20000<br>10000<br>0<br>Gener  Febrer Març Abril Maig  Juny Juliol AgostSetembreOctubreNovembreDesembre<br>Gener Febrer Març Abril Maig  Juny Juliol AgostSetembreOctubreNovembreDesembre<br>kWh<br>kWh<br><!-- End of picture text -->
 
-Pàg. 4/20 
 
 Informe d’avaluació energètica 2
 
@@ -3270,7 +3245,6 @@ Consum energètic 2009<br>Elèctric<br>22%<br>Combustibles<br>78%<br>Figura 4: E
 
 Pavelló Municipal d’Esports 
 
-Pàg. 5/20
 
 <!-- pàgina 108 -->
 
@@ -3307,7 +3281,6 @@ Quadre general  del vestíbul.
 
 Quadre caldera. 
 
-Pàg. 6/20 
 
 Informe d’avaluació energètica 2
 
@@ -3347,7 +3320,6 @@ Il·luminació exterior.
 
 Pavelló Municipal d’Esports 
 
-Pàg. 7/20
 
 <!-- pàgina 110 -->
 
@@ -3375,7 +3347,6 @@ L’eficiència energètica de la il·luminació interior (VEEI), en el cas dels
 
 Tota l’encesa de la il·luminació es fa des del quadre elèctric del vestíbul, excepte la del magatzem. 
 
-Pàg. 8/20 
 
 Informe d’avaluació energètica 2
 
@@ -3419,7 +3390,6 @@ La potència total instal·lada pels equips és de 62.6 kW, amb un consum anual 
 
 Pavelló Municipal d’Esports 
 
-Pàg. 9/20
 
 <!-- pàgina 112 -->
 
@@ -3469,7 +3439,6 @@ Com a emissors disposa de terra radiant als vestidors i climatitzadors (Fan-coil
 
 - Pavelló: 3 unitats penjades. 1.0 kW (potència elèctrica). 
 
-Pàg. 10/20 
 
 Informe d’avaluació energètica 2
 
@@ -3505,7 +3474,6 @@ La caldera es fica en marxa sempre que la temperatura exterior està per sota de
 
 Pavelló Municipal d’Esports 
 
-Pàg. 11/20
 
 <!-- pàgina 114 -->
 
@@ -3536,7 +3504,6 @@ L’edifici del poliesportiu es distribueix en dos cossos:
 
 - **Cos 2.** Envolta a la pista per la cara SW i NW i engloba el gimnàs, vestuaris amb una distribució en una sola planta, i vestíbul i despatxos distribuïts en dues plantes. 
 
-Pàg. 12/20 
 
 Informe d’avaluació energètica 2
 
@@ -3550,7 +3517,6 @@ PISTA<br>V ESTIBUL<br>VESTUARI<br>GIMNÀS<br>N<br>OFI CIN ES<br><!-- End of pict
 
 Pavelló Municipal d’Esports 
 
-Pàg. 13/20
 
 <!-- pàgina 116 -->
 
@@ -3580,7 +3546,6 @@ L’equipament disposa d’obertures practicables per als accessos i la ventilac
 
 Les portes i finestres són en fusteria d’alumini i vidre laminat. 
 
-Pàg. 14/20 
 
 Informe d’avaluació energètica 2
 
@@ -3607,7 +3572,6 @@ L’equipament disposa de proteccions solars exteriors en forma de lames no prac
 
 Pavelló Municipal d’Esports 
 
-Pàg. 15/20
 
 <!-- pàgina 118 -->
 
@@ -3635,7 +3599,6 @@ Totes les instal·lacions energètiques de calefacció i ACS estan sotmeses a ac
 
 No s’ha fet cap actuació específica encaminada a la conscienciació i/o millora dels hàbits energètics dels usuaris: consum d’ACS en els vestidors, calefacció en les grades. 
 
-Pàg. 16/20 
 
 Informe d’avaluació energètica 2
 
@@ -3671,7 +3634,6 @@ Si analitzem el consum de gas per àrees de climatització en funció de la pot�
 
 Pavelló Municipal d’Esports 
 
-Pàg. 17/20
 
 <!-- pàgina 120 -->
 
@@ -3693,7 +3655,6 @@ El consum de gas natural és el que més contribueix a les emissions; es detecta
 
 El consum energètic global presenta unes ràtios de consum (2009) elevades, 140 kWh/m<sup>2</sup> per superfície i 5129 kWh/usuari per usuari. 
 
-Pàg. 18/20 
 
 Informe d’avaluació energètica 2
 
@@ -3716,7 +3677,6 @@ _PAES DE SANTA MARIA DE PALAUTORDERA_
 
 Pavelló Municipal d’Esports 
 
-Pàg. 19/20
 
 <!-- pàgina 122 -->
 
@@ -3738,7 +3698,6 @@ _DOCUMENT V: ANNEXOS_
 
 *L’ordre de prioritat ve determinat per la factibilitat de l’actuació, el període de retorn i l’estalvi obtingut (en €, energia i tn de CO2). 
 
-Pàg. 20/20 
 
 Informe d’avaluació energètica 2
 
@@ -3766,7 +3725,6 @@ El període de funcionament respon al calendari escolar, tenint en compte que el
 
 L’escola té 246 alumnes i un equip d’unes 20 persones entre monitors/es i professorat. Cal tenir en compte que l’escola va iniciar les seves activitats el curs 2004-2005 i ha anat tenint un augment d’alumnes amb la implantació progressiva dels diferents nivells educatius. L’ocupació prevista en projecte és de 470 persones. 
 
-Pàg. 1/21 
 
 CEIP Matagalls
 
@@ -3812,7 +3770,6 @@ En l’inventari de pòlisses de titularitat municipal consten quatre pòlisses 
 |1 GAS NATURAL SDG|13861741|3.4||
 
 
-Pàg. 2/21 
 
 Informe d’avaluació energètica 3
 
@@ -3846,7 +3803,6 @@ Evolució del consum energètic de l'equipament<br>450,000<br>400,000<br>350,000
 
 1 No s’han localitzat factures de gas natural d’aquest equipament de l’any 2005. 
 
-Pàg. 3/21 
 
 CEIP Matagalls
 
@@ -3862,7 +3818,6 @@ Consum elèctric 2007 2009<br>9000<br>8000<br>7000<br>6000<br>5000<br>4000<br>30
 
 > 2 No s’ha representat el consum elèctric de l’any 2005 per no alterar el perfil de distribució mensual, ja que la facturació anyal s’inicia el mes de març amb el consum anyal acumulat. 
 
-Pàg. 4/21 
 
 Informe d’avaluació energètica 3
 
@@ -3882,7 +3837,6 @@ Consum energètic 2008<br>Elèctric<br>30%<br>Combustibles<br>70%<br><!-- End of
 <!-- Start of picture text -->
 Evolució de les emissions del consum energètic de l'equipament<br>120<br>100<br>80<br>60<br>40<br>20<br>0<br>2005 2006 2007 2008 2009<br>Elèctric Combustibles<br>t CO2<br><!-- End of picture text -->
 
-Pàg. 5/21 
 
 CEIP Matagalls
 
@@ -3916,7 +3870,6 @@ Quadre general al despatx de secretaria.
 
 Quadre gimnàs. 
 
-Pàg. 6/21 
 
 Informe d’avaluació energètica 3
 
@@ -3950,7 +3903,6 @@ Finestral amb porta d’accés al pati interior, planta baixa.
 
 Finestral des del passadís. 
 
-Pàg. 7/21 
 
 CEIP Matagalls
 
@@ -3975,7 +3927,6 @@ Té façana vidriada orientada a l’oest, el que permet una bona il·luminació
 
 La pista exterior disposa de 4 columnes amb 4 focus halògens de 250 W c/u. El seu funcionament és puntual. 
 
-Pàg. 8/21 
 
 Informe d’avaluació energètica 3
 
@@ -4013,7 +3964,6 @@ Els equips amb consum elèctric s’agrupen en:
 
 - Equips per a calefacció i ACS. S’inclou el consum de la caldera i les bombes de recirculació, el termos elèctric de parvulari i els ventiladors dels aerotermos del gimnàs. 
 
-Pàg. 9/21 
 
 CEIP Matagalls
 
@@ -4062,7 +4012,6 @@ Caldera.
 
 Rac amb bombes dels cinc circuits. 
 
-Pàg. 10/21 
 
 Informe d’avaluació energètica 3
 
@@ -4089,7 +4038,6 @@ La regulació del sistema de calefacció es fa amb centraleta situada en la sala
 
 El sistema de regulació establert en l’edifici principal regula la climatització en funció de la temperatura exterior i de l’aigua del circuit i no de la temperatura de l’espai. 
 
-Pàg. 11/21 
 
 CEIP Matagalls
 
@@ -4121,7 +4069,6 @@ Es destina a les dutxes dels vestuaris; la cuina té un escalfador de gas propi.
 
 La caldera instal·lada és un caldera marca ROCA model LAURA 30/30 F, amb una potència de 31,3 kW, que permet cobrir la demanda sense incloure l’aportació per energia solar. Es disposa de dos acumuladors connectats en sèrie, un destinat a l’aprofitament d’energia solar i el segon com a recolzament a partir de la caldera. 
 
-Pàg. 12/21 
 
 Informe d’avaluació energètica 3
 
@@ -4142,7 +4089,6 @@ Acumulador.
 
 El consum principal de gas natural es deriva de la calefacció en una relació 1/8 respecte al consum de la cuina i ACS. 
 
-Pàg. 13/21 
 
 CEIP Matagalls
 
@@ -4159,7 +4105,6 @@ CONSUM GAS<br>Kw/any<br>CALEFACCIÓ 198800<br>ACS 15500<br>CUINA 27500<br>241800
 El CEIP Matagalls es distribueix en un edifici principal de PB+P1, amb una superfície en planta de 1630 m<sup>2</sup> i una superfície total construïda de 2350 m<sup>2</sup> , l’edifici de vestuaris i caldera de PB, amb una superfície en planta de 50 m<sup>2</sup> i l’edifici de gimnàs de PB, amb una superfície en planta de 300 m<sup>2</sup> . L’edifici principal i els vestuaris i caldera tenen coberta comuna. 
 
 
-Pàg. 14/21 
 
 Informe d’avaluació energètica 3
 
@@ -4183,7 +4128,6 @@ Coberta.
 
 Hi ha finestres en totes les façanes, tant directes a l’exterior com al pati interior. La disposició de les obertures permet una bona il·luminació natural, especialment en les aules de la façana sud. 
 
-Pàg. 15/21 
 
 CEIP Matagalls
 
@@ -4211,7 +4155,6 @@ Accés secundari cap a l’edifici de vestuaris.
 
 Portes i finestres amb fusteria d’alumini anoditzat i vidres laminats amb cambra, amb un coeficient de transmissivitat del conjunt K=3 W/m<sup>2</sup> . 
 
-Pàg. 16/21 
 
 Informe d’avaluació energètica 3
 
@@ -4244,7 +4187,6 @@ Tot i que no ha estat designada específicament per a aquesta funció, la person
 
 Pel que fa a la il·luminació, el conserge és l’encarregat de regular la de les zones comunes, en les aules l’encesa es fa de forma individualitzada segons els diferents usuaris de cada espai. L’apagada la sol fer l’equip de neteja, que és el que roman fins més tard a l’edifici. 
 
-Pàg. 17/21 
 
 CEIP Matagalls
 
@@ -4272,7 +4214,6 @@ Distribució del consum elèctric<br>CALEFACCIÓ I<br>OFIMATICA I  ACS; 5%<br>EQ
 
 Respecte al consum de gas, els gràfics mostren la distribució característica en un equipament docent, amb un consum molt reduït (nul) els mesos d’estiu, coincidint amb el període entre curs i curs escolar. Aquest representa quasi tres quartes parts del consum energètic de l’equipament, essent la calefacció el principal consum. 
 
-Pàg. 18/21 
 
 Informe d’avaluació energètica 3
 
@@ -4299,7 +4240,6 @@ El consum de gas natural és el que més contribueix a les emissions; es detecta
 |Il·luminació de baix consum<br>_Downlights_amb làmpades<br>compactes.<br>Possibilitats<br>d’il·luminació<br>natural a tots els espais<br>amb<br>un<br>major<br>grau<br>d’ocupació.|La<br>sectorització<br>de<br>la<br>il·luminació<br>no<br>està<br>dissenyada<br>segons<br>proximitat<br>a<br>façana<br>il·luminada.<br>No s’aprofita suficientment<br>el<br>potencial<br>d’il·luminació<br>natural.|Implantar<br>sistemes<br>de<br>regulació de la il·luminació<br>artificial<br>en<br>funció<br>de<br>l’aportació de llum natural<br>(espais de pas, primera línia<br>d’il·luminació<br>respecte<br>a<br>façana...).<br>Conscienciació del personal i<br>usuaris.|
 
 
-Pàg. 19/21 
 
 CEIP Matagalls
 
@@ -4317,7 +4257,6 @@ _DOCUMENT V: ANNEXOS_
 |Potencial<br>per<br>a<br>la<br>implantació<br>d’energies<br>renovables.|||
 
 
-Pàg. 20/21 
 
 Informe d’avaluació energètica 3
 
@@ -4340,7 +4279,6 @@ _PAES DE SANTA MARIA DE PALAUTORDERA_
 
 *L’ordre de prioritat ve determinat per la factibilitat de l’actuació, el període de retorn i l’estalvi obtingut (en €, energia i tn de CO2). 
 
-Pàg. 21/21 
 
 CEIP Matagalls
 
@@ -4376,7 +4314,6 @@ La plantilla de personal municipal ubicat a Can Rahull és de 28 persones. Cal t
 
 La Quadra té un aforament aproximat per a 100 persones. És oberta de manera intermitent en funció de les activitats que acull. A partir de les 
 
-Pàg. 1/19 
 
 Can Rahull – La Quadra
 
@@ -4419,7 +4356,6 @@ En l’inventari de pòlisses de titularitat municipal consten dues pòlisses el
 |2 ENDESA|40018947503|3.0.2|27713|Comptador la Quadra|
 
 
-Pàg. 2/19 
 
 Informe d’avaluació energètica 4
 
@@ -4454,7 +4390,6 @@ A partir de les dades de consum subministrades per l’Ajuntament i les dades de
 |**Figura**|**1: Evolució del co**<br> <br>0<br>20,000<br>40,000<br>60,000<br>80,000<br>100,000<br>120,000<br>2004<br>kWh|**nsum ener**<br>**Evolució del co**<br>2005|**gètic 200**<br>**nsum ener**<br>2006|**5 – 2009.**<br>**gètic de l'equip**<br>2007<br>20<br>|**ament**<br>08<br>2009<br>Elèctric<br>Com|2010<br>bustibles||
 
 
-Pàg. 3/19 
 
 Can Rahull – La Quadra
 
@@ -4474,7 +4409,6 @@ Consum elèctric 2009 Comp. Ajuntament Compt. La Quadra<br>6000<br>5000<br>4000<
 <!-- Start of picture text -->
 Contribució al consum elèctric anual<br>50000<br>40000<br>30000<br>20000<br>10000<br>0<br>2009<br>Ajuntament La Quadra<br>kWh<br><!-- End of picture text -->
 
-Pàg. 4/19 
 
 Informe d’avaluació energètica 4
 
@@ -4504,7 +4438,6 @@ Evolució de les emissions del consum energètic de l'equipament<br>35<br>30<br>
 
    - la Quadra comptador digital ZIV 5CTD-E1C-06140201UA, núm. 2156113 
 
-Pàg. 5/19 
 
 Can Rahull – La Quadra
 
@@ -4540,7 +4473,6 @@ A Can Rahull la il·luminació interior és amb làmpades fluorescents amb refle
 
 L’eficiència energètica de la il·luminació interior (VEEI) és de l’ordre de 3 W/m<sup>2</sup> a 100 lux (segons CTE HE-3, el màxim per zones de no representació és de 3.5 W/m<sup>2</sup> i, per zones de representació, de 6 W/m<sup>2</sup> ). 
 
-Pàg. 6/19 
 
 Informe d’avaluació energètica 4
 
@@ -4572,7 +4504,6 @@ A Can Rahull els equips amb consum elèctric s’agrupen en:
 
 A la Quadra els equips principals amb consum són els ventiladors dels fancoils per a la calefacció (potència elèctrica per unitat 250 W) i, de manera secundària, l’equip de megafonia i àudio de la sala d’actes. 
 
-Pàg. 7/19 
 
 Can Rahull – La Quadra
 
@@ -4611,7 +4542,6 @@ La distribució del consum elèctric es reparteix de manera proporcional entre l
 <!-- Start of picture text -->
 Distribució consum elèctric Can Rahull<br>CLIMATITZACI<br>Ó; 33% OFIMATICS;<br>34%<br>ILUMINACIO;<br>33%<br><!-- End of picture text -->
 
-Pàg. 8/19 
 
 Informe d’avaluació energètica 4
 
@@ -4648,7 +4578,6 @@ Com a generadors hi ha instal·lades dues calderes de la casa _Cliber_ de 73 kW,
 
 El sistema de calefacció està dissenyat en dos circuits amb bomba centrífuga, un per Can Rahull i l’altre per la Quadra. El circuit de Can Rahull 
 
-Pàg. 9/19 
 
 Can Rahull – La Quadra
 
@@ -4695,7 +4624,6 @@ Els emissors tèrmics disposen de regulació individual:
 
 Així doncs, el sistema permet fer una regulació de la calefacció en funció de la temperatura interior de cada sector, complementada amb la regulació individual dels emissors. 
 
-Pàg. 10/19 
 
 Informe d’avaluació energètica 4
 
@@ -4728,7 +4656,6 @@ Remarcar que el volum de l’àrea de Can Rahull és molt compartimentat. En can
 <!-- Start of picture text -->
 Distribució consum  de gas de l'equipament<br>LA QUADRA;<br>69%<br>CAN RAHULL;<br>31%<br><!-- End of picture text -->
 
-Pàg. 11/19 
 
 Can Rahull – La Quadra
 
@@ -4752,7 +4679,6 @@ La Quadra<br>Can Rahull<br><!-- End of picture text -->
 
 Distribució de la planta primera de l’equipament. 
 
-Pàg. 12/19 
 
 Informe d’avaluació energètica 4
 
@@ -4782,7 +4708,6 @@ L’accés a Can Rahull es fa per la porta principal de la masia, que disposa de
 
 Les obertures són reduïdes en quantitat i en superfície, tret de la façana SO amb major nombre d’obertures. Els bastiments i marcs són de fusta i disposen de vidre doble. Aquesta configuració fa que no hi hagi pont tèrmic, i tingui un coeficient K reduït inferior, < 2 W/m<sup>2</sup> . 
 
-Pàg. 13/19 
 
 Can Rahull – La Quadra
 
@@ -4816,7 +4741,6 @@ Les característiques de la coberta en el cas de Can Rahull permeten el seu apro
 
 Destacar la instal·lació de la centraleta de regulació de la calefacció  el desembre 2009- gener 2010 que ha comportat una reducció significativa del consum de gas natural en l’any 2010. 
 
-Pàg. 14/19 
 
 Informe d’avaluació energètica 4
 
@@ -4846,7 +4770,6 @@ Al tractar-se d’un equipament recentment rehabilitat no es pot fer una anàlis
 
 El gas natural representa tres quartes parts del consum energètic de l’edifici i és el que més contribueix a les emissions. Analitzant de forma separada els dos equipaments, segons les estimacions realitzades, en el cas de Can Rahull es dóna una proporció al 50% entre les dues fonts energètiques, i per la Quadra una situació de baixa eficiència amb un gran consum de gas al 95%. La distribució en el cas de la Quadra és degut a que la calefacció funcionava de manera continuada les 24 h durant el període fred, independentment dels usuaris per deficiències en la regulació de la calefacció durant l’any 2009. 
 
-Pàg. 15/19 
 
 Can Rahull – La Quadra
 
@@ -4893,7 +4816,6 @@ La distribució del consum  durant l’any 2010 ha estat:
 |||||**78000**|
 
 
-Pàg. 16/19 
 
 Informe d’avaluació energètica 4
 
@@ -4909,7 +4831,6 @@ S’inverteix la proporció del consum de gas natural essent Can Rahull el consu
 
 El consum de gas natural continua essent el que més contribueix a les emissions. 
 
-Pàg. 17/19 
 
 Can Rahull – La Quadra
 
@@ -4930,7 +4851,6 @@ _DOCUMENT V: ANNEXOS_
 |Potencial<br>per<br>a<br>la<br>implantació<br>d’energies<br>renovables a la coberta.<br>Possibilitat<br>d’instal·lar<br>captadors geotèrmics al pati<br>posterior.||Aprofitar la geotèrmia per la<br>bomba de calor del servidor<br>i de l’arxiu i, en el cas de<br>necessitar<br>refredament<br>a<br>l’estiu,<br>en<br>la<br>resta<br>d’estances.|
 
 
-Pàg. 18/19 
 
 Informe d’avaluació energètica 4
 
@@ -4952,7 +4872,6 @@ _PAES DE SANTA MARIA DE PALAUTORDERA_
 
 *L’ordre de prioritat ve determinat per la factibilitat de l’actuació, el període de retorn i l’estalvi obtingut (en €, energia i tn de CO2). 
 
-Pàg. 19/19 
 
 Can Rahull
 
@@ -4984,7 +4903,6 @@ L’edifici principal està ocupat per un bar i altres espais on es presten serv
 
 > 1 Directe o per concessió. 
 
-Pàg. 1/20 
 
 L’Esplai
 
@@ -5025,7 +4943,6 @@ El consum energètic de la instal·lació prové de l’electricitat, per a la i
 
 Informe d’avaluació energètica 5 
 
-Pàg. 2/20
 
 <!-- pàgina 167 -->
 
@@ -5068,7 +4985,6 @@ A partir de les dades de consum subministrades per l’Ajuntament i les dades de
 |Emissions de GEH (t/any)|20,44|17,97|9,76|24,55|11,21|8,22|
 
 
-Pàg. 3/20 
 
 L’Esplai
 
@@ -5088,7 +5004,6 @@ Evolució del consum energètic de l'equipament<br>120,000<br>105,000<br>90,000<
 <!-- Start of picture text -->
 Consum elèctric<br>8000<br>2005 2007 2009<br>7000<br>6000<br>5000<br>4000<br>3000<br>2000<br>1000<br>0<br>Gener  Febrer Març Abril Maig  Juny Juliol AgostSetembreOctubreNovembreDesembre<br>kWh<br><!-- End of picture text -->
 
-Pàg. 4/20 
 
 Informe d’avaluació energètica 5
 
@@ -5106,7 +5021,6 @@ Consum  g as natural<br>60000<br>55000 2005 2007 2009<br>50000<br>45000<br>40000
 <!-- Start of picture text -->
 Contribució al consum elèctric<br>45000<br>40000<br>35000<br>30000<br>25000<br>20000<br>15000<br>10000<br>5000<br>0<br>2005 2007 2009<br>40001154511* 40001154525**<br>kWh<br><!-- End of picture text -->
 
-Pàg. 5/20 
 
 L’Esplai
 
@@ -5122,7 +5036,6 @@ Consum energètic 2009<br>Elèctric<br>30%<br>Combustibles<br>70%<br>Consum ener
 
 **Figura 5: Emissions de GEH de l’equipament.** 
 
-Pàg. 6/20 
 
 Informe d’avaluació energètica 5
 
@@ -5161,7 +5074,6 @@ Quadre general.
 
 Quadre d’il·luminació i endolls. 
 
-Pàg. 7/20 
 
 L’Esplai
 
@@ -5193,7 +5105,6 @@ _<u>Secretaria.</u>_ 7 fluorescents de 18 W. Contribució anual a la il·luminac
 
 _<u>Escenari i sala d’actes</u>_ . Il·luminació general amb 12 focus halògens de 250 W. 12 fluorescents de 36 W en l’altell i dues làmpades penjants, amb bombetes incandescents de 150 W. La il·luminació general amb focus funciona molt poc durant l’any, entre 50 i 100 h. Diàriament només s’obre la il·luminació puntual del billar i els fluorescents de la zona de pas. Contribució anual a la il·luminació 2000 kW. 
 
-Pàg. 8/20 
 
 Informe d’avaluació energètica 5
 
@@ -5223,7 +5134,6 @@ En la façana NW hi ha 9 lluminàries amb bombetes incandescents de 150 W proteg
 
 _<u>Altres</u>_ . En aquest apartat s’inclouen punts de llum dels lavabos, la perruqueria i zones de pas, emergència. S’ha estimat una contribució anual a la il·luminació en funció de la potencia global i les hores de funcionament de 800 kW. 
 
-Pàg. 9/20 
 
 L’Esplai
 
@@ -5258,7 +5168,6 @@ El consum anual associat als equips s’estima en 17600 kW anuals.
 
 El consum elèctric principal es deriva de la calefacció: ventiladors de l’intercanviador; en segon lloc, els equips del bar i en tercer terme, la perruqueria (les estimacions de consums són aproximades i responen a l’objectiu d’avaluar la contribució per àrees). 
 
-Pàg. 10/20 
 
 Informe d’avaluació energètica 5
 
@@ -5288,7 +5197,6 @@ Difusors sobre la barra del bar.
 
 La caldera i l’intercanviador estan separats en estances independents. 
 
-Pàg. 11/20 
 
 L’Esplai
 
@@ -5312,7 +5220,6 @@ Circuit d’aigua amb bombes en paral·lel.
 
 No hi ha entrada d’aire directament de l’exterior sinó que s’extreu de la mateixa sala. La sala és de petites dimensions, el que permet un preescalfament de l’aire d’entrada a l’intercanviador. 
 
-Pàg. 12/20 
 
 Informe d’avaluació energètica 5
 
@@ -5347,7 +5254,6 @@ L’ús d’ACS en aquest equipament es destina a la perruqueria. Es disposa d�
 
 L’esplai contempla l’edifici principal d’una sola planta amb 348 m<sup>2</sup> ; el Xiulet, de dues plantes (PB+1), amb una superfície total de 100 m<sup>2</sup> i la Cova, d’una sola planta (PB), amb 130 m<sup>2</sup> . 
 
-Pàg. 13/20 
 
 L’Esplai
 
@@ -5363,7 +5269,6 @@ Sala d’actes<br>Sala d’actes<br>Secretaria<br>BAR<br>BAR<br>Planta baixa.  P
 
 Estructura amb parets mestres de totxana i pilastres també de totxana, sense pilars interiors. Coberta a dues aigües construïda amb estructura de fusta: encavallades, cabirons i corretges, sobre les quals es disposa la solera de plaques encadellades i les teules de ceràmica. Es desconeix l’accessibilitat de la coberta. 
 
-Pàg. 14/20 
 
 Informe d’avaluació energètica 5
 
@@ -5394,7 +5299,6 @@ La última planta de l’edifici del xiulet, no ocupada, no disposa de tancament
 
 Edifici del Xiulet. Planta superior sense finestres. 
 
-Pàg. 15/20 
 
 L’Esplai
 
@@ -5426,7 +5330,6 @@ En quant a consum d’equips la contribució principal és el que es deriva de l
 
 En quant al consum elèctric global de l’equipament el principal és degut a la il·luminació i, en segon terme, a la climatització. 
 
-Pàg. 16/20 
 
 Informe d’avaluació energètica 5
 
@@ -5460,7 +5363,6 @@ Amb les dades disponibles no es pot analitzar l’evolució de les emissions de 
 ||responsable de la gestió<br>energètica de l’edifici.|matèria de gestió energètica<br>a l’equipament.|
 
 
-Pàg. 17/20 
 
 L’Esplai
 
@@ -5477,7 +5379,6 @@ _DOCUMENT V: ANNEXOS_
 ||La<br>coberta<br>de<br>l’edifici<br>presenta una conductivitat<br>tèrmica elevada.  A l’hivern<br>es produeixen pèrdues de<br>calor<br>i<br>a<br>l’estiu<br>un<br>sobreescalfament<br>de<br>l’interior.|Instal·lació de sistemes de<br>ventilació<br>natural,<br>practicables, en la coberta.<br>A<br>l’estiu<br>afavoririen<br>la<br>recirculació de l’aire de les<br>estances<br>reduint<br>el<br>sobreescalfament.<br>Augmentaria la il·luminació<br>natural.<br>Millora de l’aïllament de la<br>coberta.|
 
 
-Pàg. 18/20 
 
 Informe d’avaluació energètica 5
 
@@ -5490,7 +5391,6 @@ _PAES DE SANTA MARIA DE PALAUTORDERA_
 |La<br>calefacció<br>està<br>sectoritzada en dues àrees:<br>bar i sala d’actes.<br>Es pot activar tant la bomba<br>de circulació d’aigua com els<br>ventiladors.|Deficiències d’aïllament de<br>la sala de calderes respecte<br>l’edifici del Xiulet. Elevada<br>càrrega tèrmica a l’hivern<br>amb la caldera funcionant.<br>La calefacció no disposa de<br>sistemes<br>de<br>regulació<br>automàtica:<br>s’activa<br>o<br>desactiva manualment  en<br>la sala de calefacció en<br>funció de la sensació de<br>confort dels usuaris.<br>Les sortides d’aire estan<br>situades en la part alta de<br>les estances, prop de la<br>coberta,<br>el<br>que<br>fa<br>poc<br>eficient l’escalfament de les<br>sales al ser aquestes molt<br>altes, a la vegada que es<br>produeixen<br>pèrdues<br>importants a través de la<br>coberta.|Millora en l’aïllament de la<br>sala de calderes.<br>Disposar<br>de<br>sistemes<br>automàtics de regulació.<br>Instal·lar<br>sistemes<br>que<br>permetin<br>l’obertura<br>i<br>regulació de les sortides<br>d’aire<br>des<br>de<br>les<br>conduccions, de manera que<br>es pugui regular la sortida<br>d’aire per sectors en funció<br>de les necessitats de confort<br>del públic.<br>Instal·lar sortides d’aire en<br>la part inferior de les sales<br>per augmentar l’eficiència<br>d’escalfament.|
 
 
-Pàg. 19/20 
 
 L’Esplai
 
@@ -5518,7 +5418,6 @@ Relació d’actuacions que es proposen ja sigui en l’aplicació de bones prà
 
 *L’ordre de prioritat ve determinat per la factibilitat de l’actuació, el període de retorn i l’estalvi obtingut (en €, energia i tn de CO2). 
 
-Pàg. 20/20 
 
 Informe d’avaluació energètica 5
 
@@ -5557,7 +5456,6 @@ _Font: Direcció de la Biblioteca._
 
 > 1 Directe o per concessió. 
 
-Pàg. 1/17 
 
 Biblioteca Ferran Soldevila
 
@@ -5597,7 +5495,6 @@ En l’inventari de pòlisses de titularitat municipal consten un contracte amb 
 |1 ENDESA|40026363590|3.0.2|40000|Comptador consum pla – punta – vall<br>i reactiva.<br>Núm. ZHFQEDN06000958231|
 
 
-Pàg. 2/17 
 
 Informe d’avaluació energètica 6
 
@@ -5629,7 +5526,6 @@ A partir de les dades de consum subministrades per l’Ajuntament i les dades de
 <!-- Start of picture text -->
 Evolució del consum energètic de l'equipament<br>100,000<br>90,000<br>80,000<br>70,000<br>60,000<br>50,000<br>40,000<br>30,000<br>20,000<br>10,000<br>0<br>2004 2005 2006 2007 2008 2009 2010<br>E lèctric<br>kWh<br><!-- End of picture text -->
 
-Pàg. 3/17 
 
 Biblioteca Ferran Soldevila
 
@@ -5659,7 +5555,6 @@ L’escomesa elèctrica és soterrada. Entra a l’edifici pel vèrtex sud, cap 
 
 **Es disposa d’una línia amb un comptador** trifàsic digital ZIV-MEDIDA; 3x230/400V, núm. 958231. Transformador intensitat 100/5A. 
 
-Pàg. 4/17 
 
 Informe d’avaluació energètica 6
 
@@ -5688,7 +5583,6 @@ Quadre interior. Sectorització il·luminació i endolls.
 
 Sectorització il·luminació. 
 
-Pàg. 5/17 
 
 Biblioteca Ferran Soldevila
 
@@ -5730,7 +5624,6 @@ Disposa d’un sistema centralitzat d’encesa i apagada que només permet la pr
 
 El funcionament és continu durant tot l’any i l’activació és en funció de la temperatura interior programada. Segons el personal de la biblioteca l’equip està activat 10 mesos l’any. S’estima com a mitja un funcionament de 200 dies l’any amb un total de 2200 h. 
 
-Pàg. 6/17 
 
 Informe d’avaluació energètica 6
 
@@ -5760,7 +5653,6 @@ Sonda de temperatura sala lectura diària.
 
 Programador climatitzador Equip 2. 
 
-Pàg. 7/17 
 
 Biblioteca Ferran Soldevila
 
@@ -5796,7 +5688,6 @@ La potència total de la il·luminació s’estima en 15,5 kW.
 
 L’eficiència energètica (VEEI) del global de la biblioteca és d’uns 4,5 W/m<sup>2</sup> a 100 lux. 
 
-Pàg. 8/17 
 
 Informe d’avaluació energètica 6
 
@@ -5835,7 +5726,6 @@ S’ha considerat per al càlcul un promig de 2h de connexió a xarxa elèctrica
 
 El consum derivat dels equips auxiliars s’estima en 3500 kW/any. 
 
-Pàg. 9/17 
 
 Biblioteca Ferran Soldevila
 
@@ -5871,7 +5761,6 @@ Es tracta d’una edificació aïllada d’una sola planta constituïda per dos 
 <!-- Start of picture text -->
 U1<br>U2<br><!-- End of picture text -->
 
-Pàg. 10/17 
 
 Informe d’avaluació energètica 6
 
@@ -5901,7 +5790,6 @@ Vista interior del finestral de la coberta.
 
 Les cobertes estan orientades al NE-SW les de l’edifici U2 i al SE-NW les de l’edifici U1. Aquestes són accessibles des de l’exterior, salvant una alçada 
 
-Pàg. 11/17 
 
 Biblioteca Ferran Soldevila
 
@@ -5933,7 +5821,6 @@ Actualment no es disposa de cap instal·lació. La superfície de coberta i la o
 
 La climatització de l’edifici és mitjançant bomba de calor, tant per fred com per calefacció, amb funcionament tot l’any, el que permetria l’ús d’energia geotèrmica de baixa temperatura de manera rentable. Disposa de terreny adjacent de fàcil accés per a la instal·lació de sistemes geotèrmics de baixa temperatura. 
 
-Pàg. 12/17 
 
 Informe d’avaluació energètica 6
 
@@ -5974,7 +5861,6 @@ A partir de les dades de consum anual de l’any 2008, s’ha calculat la contri
 
 Biblioteca Ferran Soldevila 
 
-Pàg. 13/17
 
 <!-- pàgina 198 -->
 
@@ -6000,7 +5886,6 @@ Es desconeix la contribució del pont tèrmic que es genera entre els pilars met
 
 L’equipament utilitza la climatització tant per escalfar a l’hivern com refredar a l’estiu i funciona pràcticament durant tot l’any amb consum elèctric. 
 
-Pàg. 14/17 
 
 Informe d’avaluació energètica 6
 
@@ -6018,7 +5903,6 @@ _PAES DE SANTA MARIA DE PALAUTORDERA_
 ||La<br>programació<br>de<br>la<br>climatització es du a terme<br>per personal extern.<br>Manca de sectorització de<br>les zones climatitzades per<br>climatitzadors<br>independents, que a la<br>vegada<br>es<br>programen<br>també independentment.<br>La<br>programació<br>del<br>sistema<br>de<br>climatització<br>només admet dos cicles o<br>horaris.|Assignar<br>responsabilitats<br>en<br>matèria de gestió energètica a<br>l’equipament.<br>Instal·lar sistemes que permetin<br>l’obertura<br>i<br>regulació<br>de<br>les<br>sortides<br>d’aire<br>des<br>de<br>les<br>conduccions, de manera que es<br>pugui regular la sortida d’aire per<br>sectors<br>en<br>funció<br>de<br>les<br>necessitats de confort del públic.<br>Sistemes de distribució de cabal<br>variable amb vàlvules de control.<br>Millora de la sectorització del<br>sistema<br>per<br>aire<br>forçat:<br>sectorització<br>per<br>àrees<br>que<br>disposin d’equips independents,<br>com és el cas de la zona infantil<br>respecte<br>al<br>global<br>de<br>la<br>biblioteca.<br>Substituir el programador per<br>altres<br>que<br>permetin<br>la<br>programació<br>per<br>un<br>nombre<br>major de cicles.|
 
 
-Pàg. 15/17 
 
 Biblioteca Ferran Soldevila
 
@@ -6033,7 +5917,6 @@ _DOCUMENT V: ANNEXOS_
 |Potencial<br>per<br>a<br>la<br>implantació<br>instal·lació<br>d’energia geotèrmica de<br>baixa<br>temperatura.<br>L’equipament<br>disposa<br>d’espai<br>exterior<br>i<br>el<br>subsòl<br>té<br>bones<br>característiques<br>de<br>transmissivitat.||l’actual<br>bomba<br>de<br>calor,<br>combinada<br>amb<br>energia<br>fotovoltaica per a l’accionament<br>de les bombes de recirculació.|
 
 
-Pàg. 16/17 
 
 Informe d’avaluació energètica 6
 
@@ -6056,7 +5939,6 @@ _PAES DE SANTA MARIA DE PALAUTORDERA_
 
 *L’ordre de prioritat ve determinat per la factibilitat de l’actuació, el període de retorn i l’estalvi obtingut (en €, energia i tn de CO2). 
 
-Pàg. 17/17 
 
 Biblioteca Ferran Soldevila
 
@@ -6096,7 +5978,6 @@ L’avaluació energètica se centra en l’activitat pròpia de la piscina i in
 
 1 Directe o per concessió. 
 
-Pàg. 1/14 
 
 Piscina municipal
 
@@ -6128,7 +6009,6 @@ El consum energètic de la instal·lació és exclusivament elèctric, exceptuan
 
 En l’inventari de pòlisses de titularitat municipal consten tres contractes amb la companyia elèctrica corresponents a la piscina municipal. De les observacions realitzades en la visita d’avaluació energètica es dedueix que les tres pòlisses corresponen respectivament a la piscina municipal, al bar restaurant i al local del CEP. 
 
-Pàg. 2/14 
 
 Informe d’avaluació energètica 7
 
@@ -6170,7 +6050,6 @@ A partir de les dades de consum subministrades per l’Ajuntament i les dades de
 
 2 El consum inclou tant el propi de la piscina com el del bar i local del CEP ja que en als anys estudiats han anat a càrrec de l’Ajuntament. 
 
-Pàg. 3/14 
 
 Piscina municipal
 
@@ -6184,7 +6063,6 @@ _DOCUMENT V: ANNEXOS_
 <!-- Start of picture text -->
 2005 2007 2009<br>11000 Piscina<br>10000<br>9000<br>8000<br>7000<br>6000<br>5000<br>4000<br>3000<br>2000<br>1000<br>0<br>Total  p òlisses<br>9000<br>bar local piscina<br>8000<br>7000<br>6000<br>5000<br>4000<br>3000<br>2000<br>1000<br>0<br>Gener  Febrer Març Abril Maig  Juny Juliol AgostSetembreOctubreNovembreDesembre<br>Gener  Febrer Març Abril Maig  Juny Juliol AgostSetembreOctubreNovembreDesembre<br>kWh<br>kWh<br><!-- End of picture text -->
 
-Pàg. 4/14 
 
 Informe d’avaluació energètica 7
 
@@ -6204,7 +6082,6 @@ Contribució al consum anual<br>50000<br>45000<br>40000<br>35000<br>30000<br>250
 <!-- Start of picture text -->
 Evolució de les emissions del consum energètic de l'equipament<br>14<br>12<br>10<br>8<br>6<br>4<br>2<br>0<br>2005 2006 2007 2008 2009<br>Elèctric Combustibles<br>t CO2<br><!-- End of picture text -->
 
-Pàg. 5/14 
 
 Piscina municipal
 
@@ -6245,7 +6122,6 @@ El consum elèctric de la piscina prové de:
 
 - Equips. Motors i equips elèctrics del sistema de depuració de l’aigua i reg automàtic per aspersió. 
 
-Pàg. 6/14 
 
 Informe d’avaluació energètica 7
 
@@ -6275,7 +6151,6 @@ Globus il·luminació exterior zona jardí.
 
 Focus exterior sobre la façana. 
 
-Pàg. 7/14 
 
 Piscina municipal
 
@@ -6304,7 +6179,6 @@ Segons dades del titular el sistema de cloració salina resulta insuficient per 
 
 Es disposa d’un compressor elèctric pel sistema de control neumàtic. 
 
-Pàg. 8/14 
 
 Informe d’avaluació energètica 7
 
@@ -6342,7 +6216,6 @@ Bateria de reg del jardí amb electrovàlvules de regulació  i programador.
 
 Escalfador de gas butà per subministrament d’ACS. 
 
-Pàg. 9/14 
 
 Piscina municipal
 
@@ -6372,7 +6245,6 @@ L’edifici de serveis i vestuaris adscrit a la piscina és un edifici amb estru
 
 Hi ha finestres amb blocs de pavès que no són practicables. No disposa d’obertures, tret de la porta d’accés des de la piscina i la que comunica amb el bar. La ventilació del local és reduïda. Als lavabos s’hi accedeix directament des de l’exterior. 
 
-Pàg. 10/14 
 
 Informe d’avaluació energètica 7
 
@@ -6408,7 +6280,6 @@ En la sèrie d’anys estudiada les emissions de CO2 han tingut una tendència a
 
 El consum energètic més important correspon al sistema de depuració, amb un 95% del total (de la pòlissa de la piscina). Considerant que el sistema funciona les 24 hores al dia en els 70 dies d’obertura al públic de la instal·lació, el consum energètic és d’uns 34000 kWh, amb un pic de consum mensual de 9000 kW durant el mes de juliol. 
 
-Pàg. 11/14 
 
 Piscina municipal
 
@@ -6434,7 +6305,6 @@ No hi ha un coneixement de la durada del reg de la gespa, la qual cosa fa pensar
 
 L’enllumenat exterior no sembla necessari atès l’horari i època de funcionament de la instal·lació. D’altra banda, els fanals es troben força coberts de pols i no semblen funcionar totes les lluminàries. 
 
-Pàg. 12/14 
 
 Informe d’avaluació energètica 7
 
@@ -6451,7 +6321,6 @@ _PAES DE SANTA MARIA DE PALAUTORDERA_
 |Il·luminació de baix consum<br>(fluorescents).|Els llums s’activen des del<br>quadre elèctric.<br>Mala ventilació del local.|Implantar<br>sistemes<br>de<br>regulació de la il·luminació<br>artificial: instal·lar detectors<br>de presència.<br>Millora de la ventilació.|
 
 
-Pàg. 13/14 
 
 Piscina municipal
 
@@ -6470,7 +6339,6 @@ _DOCUMENT V: ANNEXOS_
 
 *L’ordre de prioritat ve determinada per la factibilitat de l’actuació, el període de retorn i l’estalvi obtingut (en €, energia i tn de CO2). 
 
-Pàg. 14/14 
 
 Informe d’avaluació energètica 7
 
@@ -6506,7 +6374,6 @@ Façana sud.
 
 Part de la façana nord amb la porta principal d’accés al centre. 
 
-Pàg. 1/17 
 
 Escola Pont Trencat
 
@@ -6562,7 +6429,6 @@ A partir de les dades de consum subministrades per l’Ajuntament i les dades de
 |Consum<br>per<br>usuari<br>(kWh/usuari)|557,00|525,26|305,04|---|---|197,96|
 
 
-Pàg. 2/17 
 
 Informe d’avaluació energètica 8
 
@@ -6590,7 +6456,6 @@ Evolució del consum energètic de l'equipament<br>50,000<br>40,000<br>30,000<br
 <!-- Start of picture text -->
 Consum elèctric 2005 2007 2009<br>10000<br>9000<br>8000<br>7000<br>6000<br>5000<br>4000<br>3000<br>2000<br>1000<br>0<br>Gener  Febrer Març Abril Maig  Juny Juliol AgostSetembreOctubreNovembreDesembre<br>kWh<br><!-- End of picture text -->
 
-Pàg. 3/17 
 
 Escola Pont Trencat
 
@@ -6606,7 +6471,6 @@ Contribució al consum elèctric anual<br>50000<br>45000<br>40000<br>35000<br>30
 
 **Figura 4: Contribució de les diferents fonts d’energia al consum total en kWh.** 
 
-Pàg. 4/17 
 
 Informe d’avaluació energètica 8
 
@@ -6624,7 +6488,6 @@ Consum energètic 2009<br>Combustibles<br>39%<br>Elèctric<br>61%<br><!-- End of
 <!-- Start of picture text -->
 Evolució de les emissions del consum energètic de l'equipament<br>25<br>20<br>15<br>10<br>5<br>0<br>2005 2006 2007 2008 2009<br>Elèctric Combustibles<br>t CO2<br><!-- End of picture text -->
 
-Pàg. 5/17 
 
 Escola Pont Trencat
 
@@ -6666,7 +6529,6 @@ La il·luminació interior està basada en làmpades fluorescents en configuraci
 
 Els fluorescents es disposen en portalàmpades convencionals amb reflector asimètric, sense coberta de protecció. 
 
-Pàg. 6/17 
 
 Informe d’avaluació energètica 8
 
@@ -6700,7 +6562,6 @@ La potència per il·luminació exterior és de 4 kW.
 
 La il·luminació de la pista s’activa des del quadre interior. La il·luminació general disposa de rellotge d’encesa i apagada. 
 
-Pàg. 7/17 
 
 Escola Pont Trencat
 
@@ -6740,7 +6601,6 @@ La potència total en equips s’estima en 7 kW.
 
 L’equipament disposa de calefacció centralitzada alimentada per gas natural per escalfar l’aigua que alimenta el sistema. Com a difusors tèrmics es disposa de radiadors d’alumini. 
 
-Pàg. 8/17 
 
 Informe d’avaluació energètica 8
 
@@ -6767,7 +6627,6 @@ Centraleta de regulació situada en la sala de calderes.
 
 Vàlvula reguladora de la calefacció. 
 
-Pàg. 9/17 
 
 Escola Pont Trencat
 
@@ -6787,7 +6646,6 @@ Acumuladors d’aigua calenta.
 L’edifici de l’escola Pont Trencat és un edifici aïllat de planta irregular amb entrants rectangulars i un pati interior obert cap a la façana NW. Té una sola planta que ocupa una superfície de 789 m<sup>2</sup> . 
 
 
-Pàg. 10/17 
 
 Informe d’avaluació energètica 8
 
@@ -6817,7 +6675,6 @@ La coberta és invertida, no transitable, amb reblert de grava. A l’interior e
 
 Disposa de finestres en totes les façanes amb orientació N i S i no se’n disposa en les façanes amb orientació E i O. Totes les estances disposen de finestres, almenys en una de les façanes. Part de la façana NE està recoberta amb lames de fusta, el que limita la il·luminació natural en els 
 
-Pàg. 11/17 
 
 Escola Pont Trencat
 
@@ -6850,7 +6707,6 @@ Es detecten deficiències en l’ajustament dels tancaments concretament de les 
 
 Disposa de proteccions solars exteriors en les aules de primària de la façana sud a base de lamel·les horitzontals orientables. 
 
-Pàg. 12/17 
 
 Informe d’avaluació energètica 8
 
@@ -6884,7 +6740,6 @@ Es tracta d’un edifici de nova construcció. Tot i això, s’ha col·locat un
 
 No hi ha designada cap persona per a la gestió energètica de l’equipament. La programació i regulació de la caldera es fa per persones externes, de manera desinteressada. Això fa que es detecti un cert desconeixement sobre algun dels aspectes (ubicació dels sensors de temperatura, temperatura de programació, etc.). 
 
-Pàg. 13/17 
 
 Escola Pont Trencat
 
@@ -6916,7 +6771,6 @@ Distribució consum elèctric<br>IL.LUMINACIÓ;<br>77%<br>EQUIPS; 23%<br><!-- En
 
 Tenint en compte que les dades del 2009 es poden considerar incompletes, ja que en l’historial de les pòlisses no consten consums de gas bona part de l’any, s’han extrapolat els consums disponibles de l’any 2010 (consum del període gener-febrer i un consum proporcional per al període març-abril). D’aquesta manera s’obté una millor aproximació del que pot ser el consum real de l’edifici. 
 
-Pàg. 14/17 
 
 Informe d’avaluació energètica 8
 
@@ -6944,7 +6798,6 @@ Cal esmentar que el dispositiu de parada d’emergència de la caldera es troba 
 |La<br>calefacció<br>està<br>sectoritzada en dos zones,<br>zona nord i zona sud.|No es disposa de mitjans<br>per regular la calefacció per<br>estances.|Incorporar<br>sistemes<br>de<br>regulació amb incorporació<br>de sensors de temperatura i<br>electrovàlvules de tall.|
 
 
-Pàg. 15/17 
 
 Escola Pont Trencat
 
@@ -6961,7 +6814,6 @@ _DOCUMENT V: ANNEXOS_
 |Potencial<br>per<br>a<br>la<br>implantació<br>d’energies<br>renovables.|||
 
 
-Pàg. 16/17 
 
 Informe d’avaluació energètica 8
 
@@ -6983,7 +6835,6 @@ _PAES DE SANTA MARIA DE PALAUTORDERA_
 
 *L’ordre de prioritat ve determinat per la factibilitat de l’actuació, el període de retorn i l’estalvi obtingut (en €, energia i tn de CO2). 
 
-Pàg. 17/17 
 
 Escola Pont Trencat
 
@@ -7017,7 +6868,6 @@ Vista general, façana SE.
 
 Façana NE. 
 
-Pàg. 1/14 
 
 Llar d’infants el Cabirol
 
@@ -7067,7 +6917,6 @@ A partir de les dades de consum subministrades per l’Ajuntament i les dades de
 |Emissions de GEH (t/any)|---|---|2,95|
 
 
-Pàg. 2/14 
 
 Informe d’avaluació energètica 9
 
@@ -7087,7 +6936,6 @@ Evolució del consum energètic de l'equipament<br>20,000<br>18,000<br>16,000<br
 <!-- Start of picture text -->
 Consum elèctric<br>2000<br>2009<br>1800<br>1600<br>1400<br>1200<br>1000<br>800<br>600<br>400<br>200<br>0<br>Gener  Febrer Març Abril Maig  Juny Juliol AgostSetembreOctubreNovembreDesembre<br>kWh<br><!-- End of picture text -->
 
-Pàg. 3/14 
 
 Llar d’infants el Cabirol
 
@@ -7114,7 +6962,6 @@ Els quadres elèctrics estan situats en el despatx i en la zona office.
 
 Caixa de comptador situada al costat de l’accés principal de la tanca. 
 
-Pàg. 4/14 
 
 Informe d’avaluació energètica 9
 
@@ -7152,7 +6999,6 @@ Detall unitat interior.
 
 Ubicació en el sostre de la unitat interior en l’aula infantil 2-3 anys. 
 
-Pàg. 5/14 
 
 Llar d’infants el Cabirol
 
@@ -7176,7 +7022,6 @@ En **mode fred** els equips funcionen únicament en els períodes més calorosos
 
 Per a la contribució al consum elèctric per fred s’ha considerat unes 50 h de funcionament a l’any. 
 
-Pàg. 6/14 
 
 Informe d’avaluació energètica 9
 
@@ -7210,7 +7055,6 @@ Fluorescents amb portalàmpades 2x36 amb coberta de protecció. Zones de baixa o
 
 Els llums s’obren en funció de les necessitats de cada aula. L’activació està sectoritzada per estances, i dins de cada estança cada lluminària és d’encesa independent. 
 
-Pàg. 7/14 
 
 Llar d’infants el Cabirol
 
@@ -7257,7 +7101,6 @@ contribució individual mes reduïda:
 
 Sala office. Il·luminació amb downlighs amb bombetes de baix consum. Aula 0- 1 anys. 
 
-Pàg. 8/14 
 
 Informe d’avaluació energètica 9
 
@@ -7275,7 +7118,6 @@ L’interior es distribueix de manera que totes les aules tenen façana amb bona
 
 **Estructura** . Metàl·lica, tant en pilars com en el forjat. 
 
-Pàg. 9/14 
 
 Llar d’infants el Cabirol
 
@@ -7305,7 +7147,6 @@ Detall finestra.
 
 Finestral amb vidre fins al terra. 
 
-Pàg. 10/14 
 
 Informe d’avaluació energètica 9
 
@@ -7338,7 +7179,6 @@ Les característiques de la coberta no permeten el seu aprofitament per implanta
 
 La climatització de l’edifici és mitjançant bomba de calor, tant per fred com per calefacció, amb funcionament tot l’any, el que permetria l’ús d’energia geotèrmica de baixa temperatura de manera rentable. Disposa de terreny adjacent de fàcil accés per la instal·lació de sistemes geotèrmics de baixa temperatura. 
 
-Pàg. 11/14 
 
 Llar d’infants el Cabirol
 
@@ -7370,7 +7210,6 @@ En general la situació energètica de l’equipament es pot considerar correcta
 
 Presenta unes ràtios de consum per superfície, any 2009, baixes: 31 kWh/m<sup>2</sup> , i un consum per usuari reduït, 147 kWh/usuari. 
 
-Pàg. 12/14 
 
 Informe d’avaluació energètica 9
 
@@ -7392,7 +7231,6 @@ També es podria incidir establint protocols de gestió que, actualment, ja s’
 ||La coberta no permet la<br>instal·lació<br>de<br>captadors<br>solars.|Instal·lar bomba de calor<br>geotèrmica en substitució<br>de l’actual bomba de calor.|
 
 
-Pàg. 13/14 
 
 Llar d’infants el Cabirol
 
@@ -7412,7 +7250,6 @@ _DOCUMENT V: ANNEXOS_
 
 *L’ordre de prioritat ve determinada per la factibilitat de l’actuació, el període de retorn i l’estalvi obtingut (en €, energia i tn de CO2). 
 
-Pàg. 14/14 
 
 Informe d’avaluació energètica 9
 
@@ -7443,7 +7280,6 @@ En aquest edifici hi treballen de forma fixa un total de 9 persones, distribuïd
 
 Vistes de les façanes de l’edifici. 
 
-Pàg. 1/14 
 
 Torre de Sant Josep
 
@@ -7496,7 +7332,6 @@ A partir de les dades de consum subministrades per l’Ajuntament i les dades de
 
 A l’interpretar aquests indicadors, cal tenir en compte que les dades analitzades corresponen al comptador núm. 172619. Aquest no és el que 
 
-Pàg. 2/14 
 
 Informe d’avaluació energètica 10
 
@@ -7520,7 +7355,6 @@ Evolució del consum energètic de l'equipament<br>5.000<br>4.500<br>4.000<br>3.
 <!-- Start of picture text -->
 Consum elèctric<br>250<br>2009<br>225<br>200<br>175<br>150<br>125<br>100<br>75<br>50<br>25<br>0<br>Gener  Febrer Març Abril Maig  Juny Juliol AgostSetembreOctubreNovembreDesembre<br>kWh<br><!-- End of picture text -->
 
-Pàg. 3/14 
 
 Torre de Sant Josep
 
@@ -7550,7 +7384,6 @@ Quadre de comptador, exterior.
 
 Escomesa al quadre interior. 
 
-Pàg. 4/14 
 
 Informe d’avaluació energètica 10
 
@@ -7590,7 +7423,6 @@ Equip interior split.
 
 Equip exterior compressor. 
 
-Pàg. 5/14 
 
 Torre de Sant Josep
 
@@ -7627,7 +7459,6 @@ L’eficiència energètica (VEEI) global de l’equipament, considerant únicam
 
 Per a la contribució de la il·luminació s’ha estimat un funcionament del 80%, donat que la llum artificial està encesa pràcticament durant tot l’horari d’obertura de l’equipament, amb un global de 1.800 h de funcionament anual. S’inclou el consum derivat de la il·luminació d’emergència. 
 
-Pàg. 6/14 
 
 Informe d’avaluació energètica 10
 
@@ -7671,7 +7502,6 @@ L’equipament disposa d’un termo acumulador en els vestuaris de la guàrdia u
 
 L’edifici de l’equipament és un conjunt configurat en diferents edificacions, la principal amb tres plantes, a la qual s’hi adjunten els altres cossos d’una sola planta. 
 
-Pàg. 7/14 
 
 Torre de Sant Josep
 
@@ -7695,7 +7525,6 @@ Es desconeix el coeficient de transmissivitat de les parets, però les caracter�
 
 Es desconeix l’estat de les plantes superiors i de la coberta. 
 
-Pàg. 8/14 
 
 Informe d’avaluació energètica 10
 
@@ -7725,7 +7554,6 @@ Porta d’accés a l’escala de la planta superior.
 
 Portes dobles de les dependències de la GU. 
 
-Pàg. 9/14 
 
 Torre de Sant Josep
 
@@ -7755,7 +7583,6 @@ Porticons exteriors.
 
 Persianes de fusta exteriors. 
 
-Pàg. 10/14 
 
 Informe d’avaluació energètica 10
 
@@ -7805,7 +7632,6 @@ Dades de l’any 2010:
 |Emissions de GEH (t/any)|8,8|
 
 
-Pàg. 11/14 
 
 Torre de Sant Josep
 
@@ -7847,7 +7673,6 @@ Per a una millora energètica en l’equipament caldria actuar en una remodelaci
 
 - Aïllament: Substitució i/o millora dels bastiments actuals de fusta. Incorporar vidres dobles amb cambra. Sectoritzar les àrees. 
 
-Pàg. 12/14 
 
 Informe d’avaluació energètica 10
 
@@ -7857,7 +7682,6 @@ _PAES DE SANTA MARIA DE PALAUTORDERA_
 
 - Climatització: Incorporar sistemes de climatització centralitzat regulable per estances i en funció de la demanda tèrmica. Pot resultar òptim la instal·lació de terra radiant amb bomba de calor geotèrmica. 
 
-Pàg. 13/14 
 
 Torre de Sant Josep
 
@@ -7876,7 +7700,6 @@ _DOCUMENT V: ANNEXOS_
 
 *L’ordre de prioritat ve determinat per la factibilitat de l’actuació, el període de retorn i l’estalvi obtingut (en €, energia i tn de CO2). 
 
-Pàg. 14/14 
 
 Informe d’avaluació energètica 10
 

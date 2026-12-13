@@ -49,9 +49,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Eco
 
 <!-- pàgina 2 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 5 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -76,9 +74,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Des
 
 <!-- pàgina 3 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 2 of 5 
 
 |220.05 Impuesto sobre determinados medios de transporte<br>22006 Imuesto sobre roductos intermedios||||||
 |---|---|---|---|---|---|
@@ -140,15 +136,12 @@ Page 2 of 5
 |343 Servicios deportivos<br>344 Entradas a museos, exposiciones, espectáculos.||||||
 
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Desglos... 
 
 14/10/2020
 
 <!-- pàgina 4 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 3 of 5 
 
 |345 Servicio de transporte público urbano<br>349Otros precios públicos||||||
 |---|---|---|---|---|---|
@@ -208,15 +201,12 @@ Page 3 of 5
 |convenos suscros con a omuna unoma en<br>materia de Empleo y Desarrollo local.||||||
 
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Desglos... 
 
 14/10/2020
 
 <!-- pàgina 5 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 4 of 5 
 
 |450.60<sup>Otras transferencias corrientes en cumplimiento de</sup><br>convenios suscritos con la Comunidad Autónoma.|**280.000,00**|**280.000,00**|**284.038,17**|**284.038,17**|**0,00**|
 |---|---|---|---|---|---|
@@ -276,15 +266,12 @@ Page 4 of 5
 |554.10 Fondo de mejora de montes<br>555 Aprovechamientos especiales con contraprestación||||||
 
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Desglos... 
 
 14/10/2020
 
 <!-- pàgina 6 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 5 of 5 
 
 |559 Otras concesiones y aprovechamientos||||||
 |---|---|---|---|---|---|
@@ -304,15 +291,12 @@ Page 5 of 5
 **No olvide pulsar “Enviar” antes de abandonar el formulario** 
 
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Desglos... 
 
 14/10/2020
 
 <!-- pàgina 7 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 3 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -331,15 +315,12 @@ v.1.1.6-10.34.251.85
 <!-- Start of picture text -->
 No olvide pulsar “Enviar” antes de abandonar el formulario<br>Desglose de los ingresos de operaciones de capital y  Ejercicios<br>financieras Ejercicio Corriente cerrados<br>Estimación<br>Previsiones  Derechos<br>Previsiones<br>iniciales Reconocidos  Recaudación Recaudación<br>definitivas<br>Presupuesto  al final de  Netos Líquida (2) Líquida (2)<br>2020 (2)<br>ejercicio (1)<br>6 ENAJENACIÓN DE INVERSIONES REALES 0,00<br>60 De terrenos 0,00<br>600 Venta de solares 0,00<br>601 Venta de fincas rústicas 0,00<br>602 Parcelas sobrantes de la vía pública 0,00<br>603 Patrimonio público del suelo 0,00<br>609 Otros terrenos. 0,00<br>61 De las demás inversiones reales 0,00<br>611 De inversiones de carácter inmaterial 0,00<br>612 De objetos valiosos 0,00<br>619 De otras inversiones reales 0,00<br>68 Reintegros por operaciones de capital 0,00<br>680 De ejercicios cerrados 0,00<br>7 TRANSFERENCIAS DE CAPITAL 0,00<br>70 De la Administración General de la Entidad Local. 0,00<br>71 De Organismos Autónomos de la Entidad Local 0,00<br>72 De la Administración del Estado 0,00<br>720 De la Administración General del Estado. 0,00<br>721 De Organismos Autónomos y agencias estatales. 0,00<br>721.00 Del Servicio Público de Empleo Estatal 0,00<br>721.90 De otros Organismos Autónomos y agencias. 0,00<br>722 De fundaciones estatales. 0,00<br>723  De sociedades mercantiles estatales, entidades públicas  empresariales y otros organismos públicos. 0,00<br>723.00 De Loterías y Apuestas del Estado 0,00<br>723.90  De otras sociedades mercantiles estatales, entidades  públicas empresariales y otros organismos públicos 0,00<br>73 De la Seguridad Social. 0,00<br>74  De entes públicos y sociedades mercantiles de la Entidad  local. 0,00<br>740 De entes públicos. 0,00<br>741 De sociedades mercantiles 0,00<br>75 De Comunidades Autónomas 0,00<br>750  De la Administración General de las Comunidades  Autónomas 0,00<br>750.00  Subvenciones afectas a la amortización de préstamos y  0,00<br>operaciones financieras.<br>Transferencias de capital en cumplimiento de<br>750.02 convenios suscritos con la Comunidad Autónoma en  0,00<br>materia de Servicios Sociales y Políticas de Igualdad.<br>Transferencias de capital en cumplimiento de<br>750.30 convenios suscritos con la Comunidad Autónoma en  0,00<br>materia de Educación.<br>750.50 0,00<br><!-- End of picture text -->
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Desglos... 
 
 14/10/2020
 
 <!-- pàgina 8 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 2 of 3 
 
 ||Transferencias de capital en cumplimiento de<br>convenios suscritos con la Comunidad Autónoma en<br>materia de Empleo  Desarrollo local||
 |---|---|---|
@@ -399,15 +380,12 @@ Page 2 of 3
 |**86**<br>**87**|<sup>**najenacn e accones y partcpacones uera e sector**</sup><br>**público.**<br>**Remanente de tesorería**|**0,00**|
 
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Desglos... 
 
 14/10/2020
 
 <!-- pàgina 9 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 3 of 3 
 
 ||||**0,00**|
 |---|---|---|---|
@@ -442,15 +420,12 @@ Page 3 of 3
 ###### **No olvide pulsar “Enviar” antes de abandonar el formulario** 
 
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Desglos... 
 
 14/10/2020
 
 <!-- pàgina 10 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 5 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -469,15 +444,12 @@ v.1.1.6-10.34.251.85
 <!-- Start of picture text -->
 No olvide pulsar “Enviar” antes de abandonar el formulario<br>Los totales coinciden con la Económica.<br>Ejercicios<br>Desglose de los gastos corrientes Ejercicio Corriente cerrados<br>Estimación<br>Créditos  Créditos Obligaciones<br>iniciales definitivos al  Reconocidas  Pagos Pagos<br>Presupuesto  final de Netos Líquidos (2) Líquidos (2)<br>2020 (2)<br>ejercicio (1)<br>1 GASTOS DE PERSONAL 1.184.300,00 1.184.300,00 1.021.145,46 1.021.145,46 0,00<br>10 Órganos de gobierno y personal directivo<br>100  Retribuciones básicas y otras remuneraciones de los<br>miembros de los órganos de gobierno<br>100.00 Retribuciones básicas<br>100.01 Otras remuneraciones<br>101  Retribuciones básicas y otras remuneraciones del<br>personal directivo<br>101.00 Retribuciones básicas<br>101.01 Otras remuneraciones<br>107 Contribuciones a planes y fondos de pensiones<br>107.00 De los miembros de los órganos de gobierno<br>107.01 Del personal directivo<br>11 Personal eventual<br>110  Retribuciones básicas y otras remuneraciones de<br>personal eventual<br>110.00 Retribuciones básicas<br>110.01 Retribuciones complementarias<br>110.02 Otras remuneraciones<br>117 Contribuciones a planes y fondos de pensiones<br>12 Personal Funcionario<br>120 Retribuciones básicas<br>120.00 Sueldos del Grupo A1<br>120.01 Sueldos del Grupo A2<br>120.02 Sueldos del Grupo B<br>120.03 Sueldos del Grupo C1<br>120.04 Sueldos del Grupo C2<br>120.05 Sueldos del Grupo E<br>120.06 Trienios<br>120.09 Otras retribuciones básicas<br>121 Retribuciones complementarias<br>121.00 Complemento de destino<br>121.01 Complemento específico<br>121.03 Otros complementos<br>122 Retribuciones en especie<br>124 Retribuciones de funcionarios en prácticas<br>124.00 Sueldos del Grupo A1<br>124.01 Sueldos del Grupo A2<br>124.02 Sueldos del Grupo B<br>124.03 Sueldos del Grupo C1<br><!-- End of picture text -->
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Desglos... 
 
 14/10/2020
 
 <!-- pàgina 11 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 2 of 5 
 
 |124.04 Sueldos del Grupo C2<br>124.05 Sueldos del Grupo E||||||
 |---|---|---|---|---|---|
@@ -539,15 +511,12 @@ Page 2 of 5
 |**220 Material de oficina**<br>220.00 Ordinario no inventariable|**6.000,00**<br>**6.000,00**|**6.000,00**<br>**6.000,00**|**1.523,49**<br>**1.523,49**|**1.523,49**<br>**1.523,49**|**0,00**<br>**0,00**|
 
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Desglos... 
 
 14/10/2020
 
 <!-- pàgina 12 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 3 of 5 
 
 |220.01 Prensa, revistas, libros y otras publicaciones<br>22002 Material informático no inventariable||||||
 |---|---|---|---|---|---|
@@ -609,29 +578,23 @@ Page 3 of 5
 |**3**<br>**GASTOS FINANCIEROS**<br>**30 De Deuda Pública en euros**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
 
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Desglos... 
 
 14/10/2020
 
 <!-- pàgina 13 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 4 of 5 
 
 
 <!-- Start of picture text -->
 300 Intereses<br>301 Gastos de emisión, modificación y cancelación<br>309 Otros gastos financieros de Deuda Pública<br>31 De préstamos y otras operaciones financieras en euros<br>310 Intereses<br>311 Gastos de formalización, modificación y cancelación<br>319 Otros gastos financieros de préstamos y otras operaciones<br>financieras en euros<br>32 De Deuda Pública en moneda distinta del euro<br>320 Intereses<br>321 Gastos de emisión, modificación y cancelación<br>322 Diferencias de cambio<br>329 Otros gastos financieros de Deuda Pública en moneda distinta<br>del euro<br>33  De préstamos y otras operaciones financieras en moneda<br>distinta del euro<br>330 Intereses<br>331 Gastos de formalización, modificación y cancelación<br>332 Diferencias de cambio<br>339 Otros gastos financieros de préstamos y otras operaciones<br>financieras en moneda distinta del euro<br>34 De depósitos, fianzas y otros<br>340 Intereses de depósitos<br>341 Intereses de fianzas<br>35 Intereses de demora y otros gastos financieros<br>352 Intereses de demora<br>353 Operaciones de intercambio financiero<br>357 Ejecución de avales<br>358 Intereses por operaciones de arrendamiento financiero<br>(leasing)<br>359 Otros gastos financieros<br>4 TRANSFERENCIAS CORRIENTES 0,00 0,00 0,00 0,00 0,00<br>40 A la Administración General de la Entidad Local<br>41 A Organismos Autónomos de la Entidad Local<br>42 A la Administración del Estado<br>420 A la Administración General del Estado<br>421 A Organismos Autónomos y agencias del Estado<br>421.00 Al Servicio Público de Empleo Estatal<br>421.10 A otros organismos autónomos<br>422 A Fundaciones estatales<br>423  A sociedades mercantiles estatales, entidades públicas<br>empresariales y otros organismos públicos<br>423.00 Subvenciones para fomento del empleo<br>423.10  Subvenciones para bonificación de intereses y primas<br>de seguros<br>423.20  Subvenciones para reducir el precio a pagar por los<br>consumidores<br>Otras subvenciones a sociedades mercantiles estatales,<br>423.90 entidades públicas empresariales y otros organismos<br>públicos<br>43 A la Seguridad Social<br>44  A entes públicos y sociedades mercantiles de la Entidad<br>Local<br>440 Subvenciones para fomento del empleo<br>441 Subvenciones para bonificación de intereses y primas de<br>seguros<br>442 Subvenciones para reducir el precio a pagar por los<br>consumidores<br>449 Otras subvenciones a entes públicos y sociedades mercantiles<br>de la Entidad Local<br>45 A Comunidades Autónomas<br>450 A la Administración General de las Comunidades Autónomas<br>451 A Organismos Autónomos y agencias de las Comunidades<br>Autónomas<br>452 A fundaciones de las Comunidades Autónomas<br>A sociedades mercantiles, entidades públicas<br>453 empresariales y otros organismos públicos<br>dependientes de las Comunidades Autónomas<br>453.00 Subvenciones para fomento del empleo<br>453.10  Subvenciones para bonificación de intereses y primas<br>de seguros<br>453.20  Subvenciones para reducir el precio a pagar por los<br>consumidores<br>Otras subvenciones a sociedades mercantiles,<br>453.90 entidades públicas empresariales y otros organismos<br>públicos dependientes de las Comunidades Autónomas<br>46 A Entidades Locales<br><!-- End of picture text -->
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Desglos... 
 
 14/10/2020
 
 <!-- pàgina 14 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 5 of 5 
 
 
 ||461 A Diputaciones, Consejos o Cabildos insulares||||||
@@ -666,15 +629,12 @@ Page 5 of 5
 **No olvide pulsar “Enviar” antes de abandonar el formulario** 
 
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Desglos... 
 
 14/10/2020
 
 <!-- pàgina 15 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 3 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -695,29 +655,23 @@ v.1.1.6-10.34.251.85
 <!-- Start of picture text -->
 No olvide pulsar “Enviar” antes de abandonar el formulario<br>Los totales coinciden con la Económica.<br>Desglose de los gastos de operaciones de capital y  Ejercicios<br>financieras Ejercicio Corriente cerrados<br>Estimación<br>Créditos  Créditos Obligaciones<br>iniciales definitivos al  Reconocidas  Pagos Pagos<br>Presupuesto  final de Netos Líquidos (2) Líquidos (2)<br>2020 (2)<br>ejercicio (1)<br>6 INVERSIONES REALES 7.000,00 7.000,00 0,00 0,00 0,00<br>60  Inversión nueva en infraestructuras y bienes destinados al<br>uso general<br>600 Inversiones en terrenos<br>609 Otras inversiones nuevas en infraestructuras y bienes<br>destinados al uso general<br>61  Inversiones de reposición de infraestructuras y bienes<br>destinados al uso general<br>610 Inversiones en terrenos<br>619 Otras inversiones de reposición en infraestructuras y bienes<br>destinados al uso general<br>62  Inversión nueva asociada al funcionamiento operativo de los  servicios 7.000,00 7.000,00 0,00 0,00 0,00<br>621 Terrenos y bienes naturales<br>622 Edificios y otras construcciones<br>623 Maquinaria, instalaciones técnicas y utillaje<br>624 Elementos de transporte<br>625 Mobiliario 7.000,00 7.000,00 0,00 0,00 0,00<br>626 Equipos para procesos de información<br>627 Proyectos complejos<br>629 Otras inversiones nuevas asociadas al funcionamiento<br>operativo de los servicios<br>63  Inversión de reposición asociada al funcionamiento<br>operativo de los servicios<br>631 Terrenos y bienes naturales<br>632 Edificios y otras construcciones<br>633 Maquinaria, instalaciones técnicas y utillaje<br>634 Elementos de transporte<br>635 Mobiliario<br>636 Equipos para procesos de información<br>637 Proyectos complejos<br>639 Otras inversiones de reposición asociadas al funcionamiento<br>operativo de los servicios<br>64 Gastos en inversiones de carácter inmaterial<br>640 Gastos en inversiones de carácter inmaterial<br>641 Gastos en aplicaciones informáticas<br>648 Cuotas netas de intereses por operaciones de arrendamiento<br>financiero (leasing)<br>65 Inversiones gestionadas para otros entes públicos<br>650 Gastos en inversiones gestionadas para otros entes públicos<br>68 Gastos en inversiones de bienes patrimoniales<br>681 Terrenos y bienes naturales<br>682 Edificios y otras construcciones<br>689 Otros gastos en inversiones de bienes patrimoniales<br><!-- End of picture text -->
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Desglos... 
 
 14/10/2020
 
 <!-- pàgina 16 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 2 of 3 
 
 
 <!-- Start of picture text -->
 69 Inversiones en bienes comunales<br>690 Terrenos y bienes naturales<br>692 Inversión en infraestructuras<br>7 TRANSFERENCIAS DE CAPITAL 0,00 0,00 0,00 0,00 0,00<br>70 A la Administración General de la Entidad Local<br>71 A Organismos Autónomos de la Entidad Local<br>72 A la Administración del Estado<br>720 A la Administración General del Estado<br>721 A Organismos Autónomos y agencias<br>721.00 Al Servicio Público de Empleo Estatal<br>721.09 A otros organismos autónomos<br>722 A fundaciones estatales<br>723 A sociedades mercantiles estatales, entidades públicas<br>empresariales y otros organismos públicos<br>73 A la Seguridad Social<br>74 A entes públicos y sociedades mercantiles de la Entidad local<br>75 A Comunidades Autónomas<br>750 A la Administración General de las Comunidades Autónomas<br>751 A Organismos Autónomos y agencias de las Comunidades<br>Autónomas<br>752 A fundaciones de las Comunidades Autónomas<br>A sociedades mercantiles, entidades públicas empresariales y<br>753 otros organismos públicos dependientes de las Comunidades<br>Autónomas<br>76 A Entidades Locales<br>761 A Diputaciones, Consejos o Cabildos<br>762 A Ayuntamientos<br>763 A Mancomunidades<br>764 A Áreas Metropolitanas<br>765 A Comarcas<br>766 A Entidades que agrupen Municipios<br>767 A Consorcios<br>768 A Entidades Locales Menores<br>77 A empresas privadas<br>78 A familias e instituciones sin fines de lucro<br>79 Al exterior<br>8 ACTIVOS FINANCIEROS 0,00 0,00 0,00 0,00 0,00<br>80 Adquisición de deuda del sector público<br>800 Adquisición de deuda del sector público a corto plazo<br>800.00 Al Estado<br>800.10 A Comunidades Autónomas<br>800.20 A Entidades locales<br>800.90 A otros subsectores<br>801 Adquisición de deuda del sector público a largo plazo<br>801.00 Al Estado<br>801.10 A Comunidades Autónomas<br>801.20 A Entidades locales<br>801.90 A otros subsectores<br>81 Adquisición de Obligaciones y Bonos fuera del sector público<br>810 Adquisición de obligaciones y bonos fuera del sector público a<br>corto plazo. Desarrollo por sectores.<br>811 Adquisición de obligaciones y bonos fuera del sector público a<br>largo plazo. Desarrollo por sectores.<br>82 Concesión préstamos al sector público<br>820 Préstamos a corto plazo<br>820.00 Al Estado<br>820.10 A Comunidades Autónomas<br>820.20 A Entidades locales<br>820.90 A otros subsectores<br>821 Préstamos a largo plazo<br>821.00 Al Estado<br>821.10 A Comunidades Autónomas<br>821.20 A Entidades locales<br>821.90 A otros subsectores<br>83 Concesión de préstamos fuera del sector público<br>830 Préstamos a corto plazo. Desarrollo por sectores.<br><!-- End of picture text -->
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Desglos... 
 
 14/10/2020
 
 <!-- pàgina 17 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 3 of 3 
 
 |831 Préstamos a largo plazo. Desarrollo por sectores.||||||
 |---|---|---|---|---|---|
@@ -775,15 +729,12 @@ Page 3 of 3
 **No olvide pulsar “Enviar” antes de abandonar el formulario** 
 
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Desglos... 
 
 14/10/2020
 
 <!-- pàgina 18 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 1 
 
 
 ## **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -834,9 +785,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Rem
 
 <!-- pàgina 19 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 2 
 
 
 ### **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -893,9 +842,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 <!-- pàgina 20 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 2 of 2 
 
 ###### **OBSERVACIONES** 
 
@@ -928,9 +875,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 <!-- pàgina 21 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 2 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -1008,9 +953,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 <!-- pàgina 22 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 2 of 2 
 
 
 https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/AnexoF... 
@@ -1019,9 +962,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 <!-- pàgina 23 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 1 
 
 
 **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 
@@ -1081,9 +1022,7 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2020/aspx/Ane
 
 <!-- pàgina 24 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020 
 
-Page 1 of 1 
 
 
 # **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2020** 

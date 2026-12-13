@@ -55,7 +55,6 @@ Plaça de la Vila, 1                                                            
 
 DOCUMENT DEC 
 
-EXPEDIENT X2022000028 
 
 AJUNTAMENT 
 
@@ -92,11 +91,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 3 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT DEC 
 
-EXPEDIENT X2022000028 
 
 Codi Segur de Verificació: f5f476bc-bab7-4635-9609-e798cd65b06d Origen: Ciutadà Identificador document original: ES_L01081000_2022_16277238 Data d'impressió: 17/03/2022 17:45:16 Pàgina 3 de 3 
 
@@ -121,11 +118,9 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 4 -->
 
-ÒRGAN AJUNTAMENT 
 
 DOCUMENT REGISTRE 
 
-EXPEDIENT X2022000028 
 
 Codi Segur de Verificació: abe439bb-94b7-4e91-b38d-7e77d1198731 Origen: Ciutadà Identificador document original: ES_L01081000_2022_16277239 Data d'impressió: 17/03/2022 17:46:21 Pàgina 1 de 14 
 
@@ -167,11 +162,8 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 5 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2022000028 
 
 Codi Segur de Verificació: abe439bb-94b7-4e91-b38d-7e77d1198731 Origen: Ciutadà Identificador document original: ES_L01081000_2022_16277239 Data d'impressió: 17/03/2022 17:46:21 Pàgina 2 de 14 
 
@@ -212,11 +204,8 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 6 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2022000028 
 
 Codi Segur de Verificació: abe439bb-94b7-4e91-b38d-7e77d1198731 Origen: Ciutadà Identificador document original: ES_L01081000_2022_16277239 Data d'impressió: 17/03/2022 17:46:21 Pàgina 3 de 14 
 
@@ -250,11 +239,8 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 7 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2022000028 
 
 Codi Segur de Verificació: abe439bb-94b7-4e91-b38d-7e77d1198731 Origen: Ciutadà Identificador document original: ES_L01081000_2022_16277239 Data d'impressió: 17/03/2022 17:46:21 Pàgina 4 de 14 
 
@@ -293,11 +279,8 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 8 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2022000028 
 
 Codi Segur de Verificació: abe439bb-94b7-4e91-b38d-7e77d1198731 Origen: Ciutadà Identificador document original: ES_L01081000_2022_16277239 Data d'impressió: 17/03/2022 17:46:21 Pàgina 5 de 14 
 
@@ -336,11 +319,8 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 9 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2022000028 
 
 Codi Segur de Verificació: abe439bb-94b7-4e91-b38d-7e77d1198731 Origen: Ciutadà Identificador document original: ES_L01081000_2022_16277239 Data d'impressió: 17/03/2022 17:46:21 Pàgina 6 de 14 
 
@@ -369,11 +349,8 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 10 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2022000028 
 
 Codi Segur de Verificació: abe439bb-94b7-4e91-b38d-7e77d1198731 Origen: Ciutadà Identificador document original: ES_L01081000_2022_16277239 Data d'impressió: 17/03/2022 17:46:21 Pàgina 7 de 14 
 
@@ -416,11 +393,8 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 11 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2022000028 
 
 Codi Segur de Verificació: abe439bb-94b7-4e91-b38d-7e77d1198731 Origen: Ciutadà Identificador document original: ES_L01081000_2022_16277239 Data d'impressió: 17/03/2022 17:46:21 Pàgina 8 de 14 
 
@@ -457,11 +431,8 @@ SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 17/03/2022 17:42 2.- F
 
 <!-- pàgina 12 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2022000028 
 
 Codi Segur de Verificació: abe439bb-94b7-4e91-b38d-7e77d1198731 Origen: Ciutadà Identificador document original: ES_L01081000_2022_16277239 Data d'impressió: 17/03/2022 17:46:21 Pàgina 9 de 14 
 
@@ -501,11 +472,8 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 13 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2022000028 
 
 Codi Segur de Verificació: abe439bb-94b7-4e91-b38d-7e77d1198731 Origen: Ciutadà Identificador document original: ES_L01081000_2022_16277239 Data d'impressió: 17/03/2022 17:46:21 Pàgina 10 de 14 
 
@@ -548,11 +516,8 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 14 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2022000028 
 
 Codi Segur de Verificació: abe439bb-94b7-4e91-b38d-7e77d1198731 Origen: Ciutadà Identificador document original: ES_L01081000_2022_16277239 Data d'impressió: 17/03/2022 17:46:21 Pàgina 11 de 14 
 
@@ -587,11 +552,8 @@ SIGNATURES 1.- Josep Manuel Lopez Gifreu (SIG) (Alcalde), 17/03/2022 17:42 2.- F
 
 <!-- pàgina 15 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2022000028 
 
 Codi Segur de Verificació: abe439bb-94b7-4e91-b38d-7e77d1198731 Origen: Ciutadà Identificador document original: ES_L01081000_2022_16277239 Data d'impressió: 17/03/2022 17:46:21 Pàgina 12 de 14 
 
@@ -633,11 +595,8 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 16 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2022000028 
 
 Codi Segur de Verificació: abe439bb-94b7-4e91-b38d-7e77d1198731 Origen: Ciutadà Identificador document original: ES_L01081000_2022_16277239 Data d'impressió: 17/03/2022 17:46:21 Pàgina 13 de 14 
 
@@ -674,11 +633,8 @@ Plaça de la Vila, 1                                                            
 
 <!-- pàgina 17 -->
 
-ÒRGAN AJUNTAMENT 
 
-DOCUMENT REGISTRE 
 
-EXPEDIENT X2022000028 
 
 Codi Segur de Verificació: abe439bb-94b7-4e91-b38d-7e77d1198731 Origen: Ciutadà Identificador document original: ES_L01081000_2022_16277239 Data d'impressió: 17/03/2022 17:46:21 Pàgina 14 de 14 
 

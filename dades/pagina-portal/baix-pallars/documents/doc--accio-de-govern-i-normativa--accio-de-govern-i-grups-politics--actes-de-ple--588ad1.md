@@ -63,7 +63,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 5.- Aprovació, si s'escau, de l'adhesió de la destinació de turisme familiar de
 l'Agència Catalana de Turisme.
@@ -119,7 +118,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 Aprovar la redacció de l'Acta 03/2018, de data 31 de maig de 2018, i de l'Acta 04/2018,
 de data 6 de juliol de 2018, ordenant la seva inscripció al Llibre d'Actes creat a l'efecte.
@@ -183,7 +181,6 @@ estructural al local sociocultural de Peramea" per import de
 71/2018 27/06/18 / Sol-licitud d'ajut al Ministeri de Foment per la "Col-locació
 d'un ascensor a l'Alfolí de la Sal", per import de 67.858,85
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -191,7 +188,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 euros.
 
@@ -328,7 +324,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y aposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 millores a l'abastament d'aigua al nucli urbà de Peramea" per
 import de 17.029,34 euros.
@@ -443,7 +438,6 @@ Donar-se per assabentat de la comunicació per la primera
 
 5
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 
 ajuntamentQbaixpallars.ddi.net
 
@@ -452,7 +446,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 ocupació de l'edifici situat al nucli de Baén.
 
@@ -584,7 +577,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 CONVENI ENTRE L'AJUNTAMENT DE BAIX PALLARS I LA PROTECTORA
 D'ANIMALS AMICS DELS ANIMALS DE LA NOGUERA.
@@ -628,7 +620,6 @@ aigua neta i menjar.
 gossos de raça potencialment perillosa) diners que utilitzarà la protectora per oferir a
 l'animal totes les atencions veterinàries que necessiti.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -638,7 +629,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 dis
 
-Ajuntament de Baix Pallars
 
 3.- L'Ajuntament o el responsable que contacti amb els responsables de l'Associació per
 comunicar que s'ha de recollir un animal, haurà d'informar de l'estat d'aquest
@@ -684,7 +674,6 @@ públiques de Catalunya, i en el Portal de transparència, d'acord amb allò pre
 articles 8.1.f) i 14 de la Llei 19/2014, del 29 de desembre, de transparència, accés a la
 informació pública i bon govern.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentdGbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -692,7 +681,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 Quart.- Comunicar la present resolució a l'Associació Amics dels Animals de la Noguera.
 
@@ -739,7 +727,6 @@ que integren la Corporació, acorda:
 Primer.- Aprovar inicialment el "Pla Especial Urbanístic en sòl no urbanitzable de
 reconstrucció del nucli de Buseu. Baix Pallars".
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -747,7 +734,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-Ajuntament de Baix Pallars
 
 Segon.- Publicar l'edicte d'informació pública, pel termini d'un mes, a un diari, al Butlletí
 Oficial de la Província de Lleida i a la veb municipal (e tauler).
@@ -797,7 +783,6 @@ l'empresa ENDESA ENERGÍA, SAU.
 
 10
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentGbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -805,7 +790,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-Ajuntament de Baix Pallars
 
 3.- Mitjançant la Resolució de Presidència núm. 44/2018, de data 10 de juliol, va ser
 aprovat el plec de clàusules administratives particulars que havia de regir el contracte
@@ -862,7 +846,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 HS
 
-Ajuntament de Baix Pallars
 
 Plec de clàusules administratives particulars del procediment derivat de l'Acord marc del
 subministrament de gas natural amb destinació a les entitats locals de Catalunya, a
@@ -916,7 +899,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 13 -->
 
-Ajuntament de Baix Pallars
 
 Quart.- Facultar al Sr. Alcalde per la tramitació del present acord.
 SETÈ.- APROVACIÓ DEL COMPTE GENERAL DE L'EXERCICI 2017.
@@ -964,7 +946,6 @@ s'ha de sotmetre a informe de la Comissió Especial de Comptes.
 
 13
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentabaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -974,7 +955,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 El
 
-Ajuntament de Baix Pallars
 
 El Compte General amb l'informe de la Comissió Especial de Comptes s'exposarà al
 públic per un termini de 15 dies, durant els quals i vuit més els interessats podran
@@ -1025,7 +1005,6 @@ municipal i de règim local de Catalunya estableix que correspon a la comissió 
 
 14
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentdibaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -1033,7 +1012,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 15 -->
 
-Ajuntament de Baix Pallars
 
 comptes l'examen, l'estudi i l'informe dels comptes anuals de la corporació. Afegeix que
 per a l'exercici adequat de les seves funcions, la comissió pot requerir, per mitjà de
@@ -1091,7 +1069,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 16 -->
 
-Ajuntament de Baix Pallars
 
 - Estat de fluxos d'efectiu: el qual presenta els cobraments i pagaments que hi ha hagut
 en l'exercici de manera que partint d'unes existències inicials de 349.286,66 euros i
@@ -1141,7 +1118,6 @@ Tercer.- Notificar aquest acord als familiars del Sr. Carlos Canut Bartra.
 
 16
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentdbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -1149,7 +1125,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 17 -->
 
-Ajuntament de Baix Pallars
 
 NOVÈ.- INFORMES DE PRESIDÈNCIA.
 9.1.- El Sr. Alcalde informa als membres presents del Ple de la Corporació de l'escrit de
@@ -1180,7 +1155,6 @@ La Secretària
 
 17
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
 ajuntamentdbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.

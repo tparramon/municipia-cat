@@ -72,11 +72,9 @@ NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/90_CONTRACTACIÓ ARNAU ORTEGA RATERA_09052025** 
 
 ESTAT 
 
@@ -129,7 +127,6 @@ AJUNTAMENT DE SORA
 
 - -Llei Orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets digitals. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 
 
 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
@@ -139,11 +136,9 @@ NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/90_CONTRACTACIÓ ARNAU ORTEGA RATERA_09052025** 
 
 **SIGNAT** 09/05/2025 20:02 
 
-IDENTIFICADORS 
 
 # Núm.: **2025/90** 
 
@@ -188,17 +183,14 @@ Fent ús de les atribucions que tinc atorgades com a Alcalde-President de la Cor
 
 **Drets-** Teniu dret a accedir, rectificar i suprimir les dades, així com qualssevol altres drets que els corresponguin **Informació Addicional** -Podeu consultar la informació addicional detallada sobre protecció de dades en la web municipal. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 
 
 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 3
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/90_CONTRACTACIÓ ARNAU ORTEGA RATERA_09052025** 
 
 **SIGNAT** 09/05/2025 20:02 
 

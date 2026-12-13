@@ -60,7 +60,6 @@ _Sense perjudici del que estableix l’article 13 d’aquest RD 424/2017, quan s
 
 DOCUMENT CERT_PLE Codi Segur de Verificació: 1db0d8e0-6697-492c-afb0-d320103e4bb0 Origen: Administració Identificador document original: ES_L01081000_2022_2002145 Data d'impressió: 08/07/2022 09:55:25 Pàgina 2 de 13 
 
-EXPEDIENT X2022001406 
 
 ÒRGAN INTERVENCIO SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari), 01/07/2022 14:21 2.- Jordi Xena Ibañez (TCAT) (Alcalde), 01/07/2022 17:19 
 
@@ -83,11 +82,9 @@ _Aquesta alcaldia proposa al Ple de l’ajuntament l’adopció dels acords seg�
 
 <!-- pàgina 3 -->
 
-ÒRGAN 
 
 DOCUMENT CERT_PLE Codi Segur de Verificació: 1db0d8e0-6697-492c-afb0-d320103e4bb0 Origen: Administració Identificador document original: ES_L01081000_2022_2002145 Data d'impressió: 08/07/2022 09:55:25 Pàgina 3 de 13 
 
-EXPEDIENT X2022001406 
 
 INTERVENCIO 
 
@@ -130,11 +127,9 @@ SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari), 01/07/2022 14:21 2.- J
 
 <!-- pàgina 4 -->
 
-ÒRGAN 
 
 DOCUMENT CERT_PLE Codi Segur de Verificació: 1db0d8e0-6697-492c-afb0-d320103e4bb0 Origen: Administració Identificador document original: ES_L01081000_2022_2002145 Data d'impressió: 08/07/2022 09:55:25 Pàgina 4 de 13 
 
-EXPEDIENT X2022001406 
 
 INTERVENCIO 
 
@@ -180,7 +175,6 @@ SIGNATURES
 
 DOCUMENT CERT_PLE Codi Segur de Verificació: 1db0d8e0-6697-492c-afb0-d320103e4bb0 Origen: Administració Identificador document original: ES_L01081000_2022_2002145 Data d'impressió: 08/07/2022 09:55:25 Pàgina 5 de 13 
 
-EXPEDIENT X2022001406 
 
 SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari), 01/07/2022 14:21 2.- Jordi Xena Ibañez (TCAT) (Alcalde), 01/07/2022 17:19 
 
@@ -214,7 +208,6 @@ SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari), 01/07/2022 14:21 2.- J
 
 <!-- pàgina 6 -->
 
-ÒRGAN 
 
 DOCUMENT CERT_PLE Codi Segur de Verificació: 1db0d8e0-6697-492c-afb0-d320103e4bb0 Origen: Administració Identificador document original: ES_L01081000_2022_2002145 Data d'impressió: 08/07/2022 09:55:25 Pàgina 6 de 13 
 
@@ -261,11 +254,9 @@ SIGNATURES
 
 <!-- pàgina 7 -->
 
-ÒRGAN 
 
 DOCUMENT CERT_PLE Codi Segur de Verificació: 1db0d8e0-6697-492c-afb0-d320103e4bb0 Origen: Administració Identificador document original: ES_L01081000_2022_2002145 Data d'impressió: 08/07/2022 09:55:25 Pàgina 7 de 13 
 
-EXPEDIENT X2022001406 
 
 INTERVENCIO 
 
@@ -305,7 +296,6 @@ SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari), 01/07/2022 14:21 2.- J
 
 <!-- pàgina 8 -->
 
-ÒRGAN 
 
 DOCUMENT CERT_PLE Codi Segur de Verificació: 1db0d8e0-6697-492c-afb0-d320103e4bb0 Origen: Administració Identificador document original: ES_L01081000_2022_2002145 Data d'impressió: 08/07/2022 09:55:25 Pàgina 8 de 13 
 
@@ -351,7 +341,6 @@ SIGNATURES
 
 <!-- pàgina 9 -->
 
-ÒRGAN 
 
 DOCUMENT CERT_PLE Codi Segur de Verificació: 1db0d8e0-6697-492c-afb0-d320103e4bb0 Origen: Administració Identificador document original: ES_L01081000_2022_2002145 Data d'impressió: 08/07/2022 09:55:25 Pàgina 9 de 13 
 
@@ -397,11 +386,9 @@ SIGNATURES
 
 <!-- pàgina 10 -->
 
-ÒRGAN 
 
 DOCUMENT CERT_PLE Codi Segur de Verificació: 1db0d8e0-6697-492c-afb0-d320103e4bb0 Origen: Administració Identificador document original: ES_L01081000_2022_2002145 Data d'impressió: 08/07/2022 09:55:25 Pàgina 10 de 13 
 
-EXPEDIENT X2022001406 
 
 INTERVENCIO 
 
@@ -444,11 +431,9 @@ SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari), 01/07/2022 14:21 2.- J
 
 <!-- pàgina 11 -->
 
-ÒRGAN 
 
 DOCUMENT CERT_PLE Codi Segur de Verificació: 1db0d8e0-6697-492c-afb0-d320103e4bb0 Origen: Administració Identificador document original: ES_L01081000_2022_2002145 Data d'impressió: 08/07/2022 09:55:25 Pàgina 11 de 13 
 
-EXPEDIENT X2022001406 
 
 INTERVENCIO 
 
@@ -489,11 +474,9 @@ SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari), 01/07/2022 14:21 2.- J
 
 <!-- pàgina 12 -->
 
-ÒRGAN 
 
 DOCUMENT CERT_PLE Codi Segur de Verificació: 1db0d8e0-6697-492c-afb0-d320103e4bb0 Origen: Administració Identificador document original: ES_L01081000_2022_2002145 Data d'impressió: 08/07/2022 09:55:25 Pàgina 12 de 13 
 
-EXPEDIENT X2022001406 
 
 INTERVENCIO 
 
@@ -543,7 +526,6 @@ SIGNATURES
 
 DOCUMENT CERT_PLE Codi Segur de Verificació: 1db0d8e0-6697-492c-afb0-d320103e4bb0 Origen: Administració Identificador document original: ES_L01081000_2022_2002145 Data d'impressió: 08/07/2022 09:55:25 Pàgina 13 de 13 
 
-EXPEDIENT X2022001406 
 
 SIGNATURES 1.- Francesc Palau Sabater (TCAT) (Secretari), 01/07/2022 14:21 2.- Jordi Xena Ibañez (TCAT) (Alcalde), 01/07/2022 17:19 
 

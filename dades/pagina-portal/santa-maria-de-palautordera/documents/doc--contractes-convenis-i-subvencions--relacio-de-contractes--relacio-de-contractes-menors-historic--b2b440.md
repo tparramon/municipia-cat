@@ -43,7 +43,6 @@ Pàg. 1
 
 <!-- pàgina 2 -->
 
-Contracte menors - any 2012 
 
 |**_EMPRESA_**<br>|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -67,11 +66,9 @@ Contracte menors - any 2012
 |MATERIALS SOLER SCP|Vestuaripersonal esports|1.083,33 €|195,00 €|1.278,33 €|23/05/2012|
 
 
-Pàg. 2
 
 <!-- pàgina 3 -->
 
-Contracte menors - any 2012 
 
 |**_EMPRESA_**|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -105,11 +102,9 @@ Contracte menors - any 2012
 |BECHTLE SL|Material informàtic com a conseqüència del trasllat|1.659,20 €|298,66 €|1.957,86 €|25/07/2012|
 
 
-Pàg. 3
 
 <!-- pàgina 4 -->
 
-Contracte menors - any 2012 
 
 |**_EMPRESA_**|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -132,11 +127,9 @@ Contracte menors - any 2012
 |MATERIALS SOLER SCP|Material concurs paletes i llançament totxana, Festa Major<br>Remei|3.011,52 €|632,42 €|3.643,94 €|03/10/2012|
 
 
-Pàg. 4
 
 <!-- pàgina 5 -->
 
-Contracte menors - any 2012 
 
 |**_EMPRESA_**|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -151,5 +144,4 @@ Contracte menors - any 2012
 |SERRALLERIA CASACUBERTA SL|Marquesina per Can Bosc|2.893,30 €|607,59 €|3.500,89 €|05/12/2012|
 
 
-Pàg. 5
 

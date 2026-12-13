@@ -92,9 +92,7 @@ Antoni Marzo Uson (03/12/2019 10:38), Fernando Rivares Baches (04/12/2019 10:17)
 
 <!-- pàgina 2 -->
 
-IMPULSA ENERGIA
 
-Millora de l'eficiència i gestió
 Rei Comarcal de l'enllumenat i edificis públics a
 
 de l'Alt Urgell V'Alt Urgell.
@@ -178,10 +176,7 @@ de
 
 <!-- pàgina 3 -->
 
-IMPULSA ENERGIA
 
-Millora de l'eficiència i gestió
-Gen Comarcal de l'enllumenat i edificis públics a
 
 de l'Alt Urgell V'Alt Urgell.
 
@@ -259,10 +254,7 @@ de
 
 <!-- pàgina 4 -->
 
-IMPULSA ENERGIA
 
-Millora de l'eficiència i gestió
-Gen Comarcal de l'enllumenat i edificis públics a
 
 de l'Alt Urgell V'Alt Urgell.
 
@@ -344,9 +336,7 @@ de
 Consell Comarcal
 de l'Alt Urgell V'Alt Urgell.
 
-IMPULSA ENERGIA
 
-Millora de l'eficiència i gestió
 de l'enllumenat i edificis públics a
 
 al projecte i dirigir-ne l'execució.
@@ -433,9 +423,7 @@ de l'Alt Urgell V'Alt Urgell.
 
 a.
 
-IMPULSA ENERGIA
 
-Millora de l'eficiència i gestió
 de l'enllumenat i edificis públics a
 
 projecte FEDER per l'import total de la despesa efectuada més l'import que
@@ -522,10 +510,7 @@ que
 
 <!-- pàgina 7 -->
 
-IMPULSA ENERGIA
 
-Millora de l'eficiència i gestió
-Gen Comarcal de l'enllumenat i edificis públics a
 
 de l'Alt Urgell V'Alt Urgell.
 
@@ -601,10 +586,7 @@ Qi
 
 <!-- pàgina 8 -->
 
-IMPULSA ENERGIA
 
-Millora de l'eficiència i gestió
-Gen Comarcal de l'enllumenat i edificis públics a
 
 de l'Alt Urgell V'Alt Urgell.
 

@@ -66,7 +66,6 @@ _Per una part, la Diputació de Girona, amb NIF P1700000A, representada pel seu 
 
 _I, per l’altra, l’Ajuntament de Torà, amb NIF P2527900A representat pel seu Alcalde, el Sr. Magí Coscollola i Andreu, assistit per la secretària interventora tresorera acctal, la Sra. Núria Castellà Gou._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -96,7 +95,6 @@ _Aquesta documentació, que facilita el desenvolupament de les tasques derivades
 
 _Aquest conveni interadministratiu s’empara en l’article 47, apartats 1 i 2.a, de la Llei 40/2015 d’1 d’octubre, de règim jurídic del sector públic, que estableix  la possibilitat de subscriure convenis entre dues o més administracions públiques, en els quals es pot incloure la utilització de mitjans, serveis o recursos d’una altra Administració Pública, per a l’exercici de les competències pròpies o delegades. Atès que l’objecte del conveni és el subministrament de documentació per a l’exercici del control intern a les entitats locals, està inclòs en les competències pròpies de la Diputació._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -134,7 +132,6 @@ _Facilitar i mantenir actualitzat, en suport informàtic de text i full de càlc
 
    - _Models d’informes resultants de l’exercici del control permanent derivats de les actuacions previstes a les normes pressupostàries i reguladores de la gestió econòmica del sector públic local atribuïdes a l’òrgan interventor._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -170,7 +167,6 @@ _No obstant el que s’ha dit anteriorment, seran causes d’extinció anticipad
 
 _<mark>El conveni obliga des del moment de la seva signatura.</mark>_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -202,5 +198,4 @@ La secretària interventora acctal,
 
 Núria 2020.06.2 Castellà Gou Secretaria 9 18:14:42 Núria Castellà Gou +02'00' 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

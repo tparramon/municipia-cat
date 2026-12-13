@@ -112,7 +112,6 @@ Primer.- Aprovar inicialment el Pressupost Municipal per a l'exercici de 2024, d
 
 **Ajuntament de Bellaguarda** 
 
-PLAÇA Escoles 10, BELLAGUARDA. 25177 (Lleida). Tel. 973124004. Fax: 973124004
 
 <!-- pàgina 3 -->
 
@@ -162,7 +161,6 @@ Núm. de llocs: 1. Denominació del lloc: neteja. Categoria professional: peó d
 
 **Ajuntament de Bellaguarda** 
 
-PLAÇA Escoles 10, BELLAGUARDA. 25177 (Lleida). Tel. 973124004. Fax: 973124004
 
 <!-- pàgina 4 -->
 
@@ -204,7 +202,6 @@ Desè.- Facultar el Sr. Alcalde per al desenvolupament del present acord. **”*
 
 **Ajuntament de Bellaguarda** 
 
-PLAÇA Escoles 10, BELLAGUARDA. 25177 (Lleida). Tel. 973124004. Fax: 973124004
 
 <!-- pàgina 5 -->
 
@@ -249,7 +246,6 @@ La secretària interventora dóna compte de les següents factures
 
 **Ajuntament de Bellaguarda** 
 
-PLAÇA Escoles 10, BELLAGUARDA. 25177 (Lleida). Tel. 973124004. Fax: 973124004
 
 <!-- pàgina 6 -->
 
@@ -279,7 +275,6 @@ PLAÇA Escoles 10, BELLAGUARDA. 25177 (Lleida). Tel. 973124004. Fax: 973124004
 
 **Ajuntament de Bellaguarda** 
 
-PLAÇA Escoles 10, BELLAGUARDA. 25177 (Lleida). Tel. 973124004. Fax: 973124004
 
 <!-- pàgina 7 -->
 
@@ -310,7 +305,6 @@ PLAÇA Escoles 10, BELLAGUARDA. 25177 (Lleida). Tel. 973124004. Fax: 973124004
 **Ajuntament de Bellaguarda** 
 
 
-PLAÇA Escoles 10, BELLAGUARDA. 25177 (Lleida). Tel. 973124004. Fax: 973124004
 
 <!-- pàgina 8 -->
 
@@ -340,7 +334,6 @@ PLAÇA Escoles 10, BELLAGUARDA. 25177 (Lleida). Tel. 973124004. Fax: 973124004
 
 **Ajuntament de Bellaguarda** 
 
-PLAÇA Escoles 10, BELLAGUARDA. 25177 (Lleida). Tel. 973124004. Fax: 973124004
 
 <!-- pàgina 9 -->
 
@@ -371,7 +364,6 @@ PLAÇA Escoles 10, BELLAGUARDA. 25177 (Lleida). Tel. 973124004. Fax: 973124004
 **Ajuntament de Bellaguarda** 
 
 
-PLAÇA Escoles 10, BELLAGUARDA. 25177 (Lleida). Tel. 973124004. Fax: 973124004
 
 <!-- pàgina 10 -->
 
@@ -405,7 +397,6 @@ MªCARME PIÑOL ABELLA secretària-interventora a l’Ajuntament de Bellaguarda,
 
 **Ajuntament de Bellaguarda** 
 
-PLAÇA Escoles 10, BELLAGUARDA. 25177 (Lleida). Tel. 973124004. Fax: 973124004
 
 <!-- pàgina 11 -->
 
@@ -448,7 +439,6 @@ La secretària interventora dóna compte de l’informe de la intervenció sobre
 
 **Ajuntament de Bellaguarda** 
 
-PLAÇA Escoles 10, BELLAGUARDA. 25177 (Lleida). Tel. 973124004. Fax: 973124004
 
 <!-- pàgina 12 -->
 
@@ -491,4 +481,3 @@ El ple es dóna per assabentat
 
 **Ajuntament de Bellaguarda** 
 
-PLAÇA Escoles 10, BELLAGUARDA. 25177 (Lleida). Tel. 973124004. Fax: 973124004

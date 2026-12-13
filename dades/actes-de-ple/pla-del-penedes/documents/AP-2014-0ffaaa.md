@@ -80,7 +80,6 @@ platidiba.es
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 QUÒRUM
 
@@ -106,7 +105,6 @@ plagidiba.es
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 1.- LECTURA I APROVACIÓ, SI S'ESCAU, DE L'ACTA DE DATA 27 DE
 GENER
@@ -163,7 +161,6 @@ platidiba.es
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 4.- PROPOSTA QUE PRESENTEN EL RUP CIU 1 PM-
 
@@ -229,7 +226,6 @@ plaídiba.es
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 LRSAL vulnera l'Estatut de Catalunya en matèria d'organització territorial i de
 règim local, i converteix als ajuntaments en un apèndix de l'estat, i en una
@@ -296,7 +292,6 @@ plaidiba.es
 
 És
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 Collegi de Procuradors de Madrid per tal que, en nom i representació de
 l'Ajuntament de EL PLA DEL PENEDÈS, de forma solidària i indistinta interposi
@@ -356,7 +351,6 @@ platèdita s5
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 5.- MO NS. PRECS I P TE
 
@@ -417,7 +411,6 @@ plaidiba.es
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 Deliberacions:
 La Secretària, explica el contingut de la moció.
@@ -478,7 +471,6 @@ plafidiba,es
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 di
 
@@ -601,7 +593,6 @@ plamidina.as
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DEL PLA DEL PENEDÈS
 
 El regidor Sr. Joan Gallego respon que si no es fa la gestió, no se sabrà el que
 pensa de tot això aquest senyor.

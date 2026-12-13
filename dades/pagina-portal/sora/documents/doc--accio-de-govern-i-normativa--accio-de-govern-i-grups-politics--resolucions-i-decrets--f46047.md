@@ -78,7 +78,6 @@ IDENTIFICADORS
 
 Núm.: **2025/78** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/78_CONVOCATÒRIA CEC _25042025** 
 
 ESTAT 
 
@@ -113,17 +112,14 @@ El document ha estat signat per :
 
 **IX.** El conveni de col·laboració signat el 3 de desembre del 2014 entre el Tribunal de Comptes i la Sindicatura de Comptes de Catalunya per a la coordinació de la tramesa telemàtica dels comptes generals de les entitats locals permet que les entitats locals de Catalunya enviïn la documentació relativa al Compte general mitjançant un únic procediment telemàtic i que es consideri presentat el Compte general en ambdues institucions a tots els efectes. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 2
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/78_CONVOCATÒRIA CEC _25042025** 
 
 ESTAT 
 
@@ -164,17 +160,14 @@ Afegeix que per a l'exercici adequat de les seves funcions, la comissió pot req
 
 Estableix que la comissió està integrada per membres de tots els grups polítics integrants de la corporació. El nombre de membres 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 3
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/78_CONVOCATÒRIA CEC _25042025** 
 
 ESTAT 
 
@@ -217,7 +210,6 @@ Fent ús de les atribucions que tinc atorgades com a Alcalde-President de la Cor
 |---|---|
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 4
 
@@ -227,7 +219,6 @@ IDENTIFICADORS Núm.: **2025/78**
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/78_CONVOCATÒRIA CEC _25042025** 
 
 ESTAT 
 
@@ -290,17 +281,14 @@ AJUNTAMENT DE SORA
 
 Sr. JOSEP MARIA ISERN CASARAMONA, ho decreta i ho signa el senyor Alcalde, Sr. ARNAU BONELL LOPEZ,  davant meu, , que com a Secretari en dono fe i certifico. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 5
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/78_CONVOCATÒRIA CEC _25042025** 
 
 **SIGNAT** 25/04/2025 13:21 
 
@@ -326,7 +314,6 @@ Ajuntament de Sora, divendres, 25 d’abril de 2025
 **Signat electrònicament per qui s’indica.** 
 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 6
 

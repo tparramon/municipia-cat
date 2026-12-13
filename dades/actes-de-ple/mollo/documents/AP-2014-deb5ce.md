@@ -67,7 +67,6 @@ Assisteix la interventora de l’Ajuntament, Sra. Sandra Porcel Cano, comissiona
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 9.3.Suport a la candidatura d’atorgament de la Creu de Sant Jordi al Dr. Eudald Maideu i Puig 
 
@@ -108,7 +107,6 @@ Es dona compte al Ple dels assumptes més rellevants rebuts a l’Ajuntament des
 |9|04/03|Carta de la Diputació de Girona sobre publicació al BOP núm. 48, de 8 de març de<br>2013 de les bases específiques reguladores d'ajuntaments de les comarques<br>gironines de fins a 30.000 habitants per facilitar l'accés a les noves tecnologies i|
 
 
-<mark>2</mark>
 
 <!-- pàgina 3 -->
 
@@ -161,13 +159,11 @@ que la convocatòria per l'any 2014 s'ha publicat al BOP núm. 41, de 28 de febr
 |23|03/02|D’atorgament de llicència d’obres per un parc de llúdrigues a la Ctra.<br>de França, 12|
 
 
-<mark>3</mark>
 
 <!-- pàgina 4 -->
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 <mark>El Ple en queda assabentat</mark> 
 
@@ -192,7 +188,6 @@ Es per tot això que es dóna compte al Ple d’aquesta corporació de l’infor
 ## **Dades econòmiques:** 
 
 
-<mark>4</mark>
 
 <!-- pàgina 5 -->
 
@@ -203,7 +198,6 @@ C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21
 <u>www.mollo.cat</u> 
 
 
-<mark>5</mark>
 
 <!-- pàgina 6 -->
 
@@ -240,7 +234,6 @@ Es dona compte del Decret d’Alcaldia de 25-2-2014 següent: “...”
 
 **DECRET D’ALCALDIA Expedient 74/2014** 
 
-<mark>6</mark>
 
 <!-- pàgina 7 -->
 
@@ -291,7 +284,6 @@ RESULTAT PRESSUPOSTARI:
 |(+) d'operacions no pressupostàries|20.070,48||1.334,39||
 
 
-<mark>7</mark>
 
 <!-- pàgina 8 -->
 
@@ -343,13 +335,11 @@ A destacar que l’endeutament de l’Ajuntament és del 40,12%, resultat de div
 
 Per determinar la imatge fidel de la situació patrimonial, financera i pressupostària d’aquest ajuntament, cal establir si els drets i les obligacions reconegudes procedents d’exercicis anteriors que resten pendents de cobrament i pagament són efectivament exigibles actualment. 
 
-<mark>8</mark>
 
 <!-- pàgina 9 -->
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 Pel Decret de l’Alcaldia de data 20 de febrer de 2014 s’inicià l’expedient per a l’aprovació i comptabilització de baixes de drets i d’obligacions reconegudes en exercicis anteriors, pendents de cobrament i pagament, respectivament. 
 
@@ -381,13 +371,11 @@ La part decisiva de la proposta queda redactada en els termes següents:
 
 ## **9. MOCIONS:** 
 
-<mark>9</mark>
 
 <!-- pàgina 10 -->
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 ## **9.1. MOCIÓ DE SUPORT A LA CANDIDATURA PER A LA DECLARACIÓ DE PATRIMONI MUNDIAL DE LA UNESCO DE LA PORTALADA DEL MONESTIR DE SANTA MARIA DE RIPOLL.** 
 
@@ -401,13 +389,11 @@ L'any 2013, Ripoll ha estat Capital de la Cultura Catalana i han estat diferents
 
 Atès que el Monestir de Santa Maria de Ripoll amb la Portalada com a joia reuneix i compleix totes i cada una de les condicions i dels requisits per a ser considerada un valor universal excepcional establerts principalment en el document d'Orientacions que han de guiar l'aplicació de la Convenció del Patrimoni Mundial i del Protocol sobre l'ordenació dels criteris per a la identificació i preparació de les candidatures de Patrimoni Mundial i Patrimoni Cultural Immaterial de la Humanitat a Catalunya, l'Ajuntament de Ripoll en sessió plenària de data 27 de desembre de 2011 va iniciar 
 
-<mark>10</mark>
 
 <!-- pàgina 11 -->
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 l'expedient per tal que durant l'any 2013, en motiu de que Ripoll era la Capital de la Cultura Catalana, la Portalada del Monestir de Santa Maria de Ripoll fos proposada per ser declarada Patrimoni Mundial de la Humanitat per part de la UNESCO. 
 
@@ -433,13 +419,11 @@ Ara mateix, doncs, som al cap del carrer i amb tots els elements a les nostres m
 
 Sense pròrrogues possibles. 
 
-<mark>11</mark>
 
 <!-- pàgina 12 -->
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 Aquesta etapa final és tan ineluctable com difícil. En conseqüència, és imprescindible la conjuminació de l’energia popular amb la solidesa institucional. Per això, l’AMI i l’ANC mantenen des de fa temps relacions estables de coordinació en base a la complementarietat de llurs objectius fundacionals. 
 
@@ -465,13 +449,11 @@ En conseqüència, l’Ajuntament de Molló, reunit en sessió plenària, recoll
 
 El dia 27 de gener de 2014 l’Ajuntament de Ripoll ha acordat iniciar les gestions per l’atorgament de la Creu de Sant Jordi al Dr. Eudald Maideu i Puig per la seva trajectòria professional dins el món de la medicina i la salut, però també pel seu treball de conservació i difusió del nostre patrimoni cultural. 
 
-<mark>12</mark>
 
 <!-- pàgina 13 -->
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 Vist que és pública i notària la tasca que el doctor Maideu ha realitzat al llarg del temps i realitza actualment en el mecenatge de les arts i la cultura del Ripollès i molt especialment en la recuperació de l’arquitectura del Castell de Mataplana i del Museu del Compte Arnau, al municipi veí de Gombrèn. 
 
@@ -502,7 +484,6 @@ Es proposa al Ple l’adopció de l’acord següent:
 ||152,356||Sublot 2 (2.1A)|35,517224|||
 
 
-<mark>13</mark>
 
 <!-- pàgina 14 -->
 
@@ -548,13 +529,11 @@ Preus terme d’energia ( sense Impost electricitat i sense  IVA)
 
 **Primer.-** Clàusula setena del plec de clàusules administratives que regula l’Acord marc del subministrament d’energia elèctrica i gas natural amb 
 
-<mark>14</mark>
 
 <!-- pàgina 15 -->
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 destinació als ens locals de Catalunya (Exp. 2012/01) en quan als períodes de pròrroga de la durada del contracte. 
 
@@ -592,13 +571,11 @@ Preus terme de Potència
 |6.1|17,683102|8,849205|6,476148|6,476148|6,476148|2,954837|
 
 
-<mark>15</mark>
 
 <!-- pàgina 16 -->
 
 # **Ajuntament de Molló** 
 
-C/ de Sant Sebastià, 2 l 17868 MOLLÓ T. 972.74.03.87 i 649.56.33.21 <u>www.mollo.cat</u> 
 
 (*) Segons Ordre IET 221/2013 de 16 de febrer (Eur./kW any). 
 
@@ -633,4 +610,3 @@ Vist i plau, Alcalde president,
 
 Firmado digitalmente por CPISR-1 C Josep Coma CPISR-1 C Guitart Nombre de reconocimiento (DN): c=ES, o=Ajuntament de Molló, ou=Serveis Públics de Certificació CPISR-1 amb càrrec, ou=Vegeu Josep Coma https://www.catcert.cat/verCPISR-1CarrecAL (c)05, sn=Coma Guitart, givenName=Josep, title=alcalde, serialNumber=43629298T, cn=CPISR-1 C Josep Coma Guitart Guitart Fecha: 2014.05.12 17:01:19 +02'00' Josep Coma i Guitart 
 
-<mark>16</mark>

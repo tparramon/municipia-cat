@@ -171,9 +171,7 @@ _Pàg._
 
 <!-- pàgina 5 -->
 
-_Data obtenció 27/09/2019_ 
 
-_9:36:06A_ 
 
 **Ajuntament de Tiana** 
 
@@ -212,9 +210,7 @@ _Pàg._
 
 <!-- pàgina 6 -->
 
-_Data obtenció 27/09/2019_ 
 
-_9:36:06A_ 
 
 **Ajuntament de Tiana** 
 
@@ -253,9 +249,7 @@ _Pàg._
 
 <!-- pàgina 7 -->
 
-_Data obtenció 27/09/2019_ 
 
-_9:36:06A_ 
 
 **Ajuntament de Tiana** 
 
@@ -295,9 +289,7 @@ _Pàg._
 
 <!-- pàgina 8 -->
 
-_Data obtenció 27/09/2019_ 
 
-_9:36:06A_ 
 
 **Ajuntament de Tiana** 
 
@@ -333,9 +325,7 @@ _Pàg._
 
 <!-- pàgina 9 -->
 
-_Data obtenció 27/09/2019_ 
 
-_9:36:06A_ 
 
 **Ajuntament de Tiana** 
 
@@ -374,9 +364,7 @@ _Pàg._
 
 <!-- pàgina 10 -->
 
-_Data obtenció 27/09/2019_ 
 
-_9:36:06A_ 
 
 **Ajuntament de Tiana** 
 
@@ -415,9 +403,7 @@ _Pàg._
 
 <!-- pàgina 11 -->
 
-_Data obtenció 27/09/2019_ 
 
-_9:36:06A_ 
 
 **Ajuntament de Tiana** 
 
@@ -458,9 +444,7 @@ _Pàg._
 
 <!-- pàgina 12 -->
 
-_Data obtenció 27/09/2019_ 
 
-_9:36:06A_ 
 
 **Ajuntament de Tiana** 
 
@@ -496,9 +480,7 @@ _Pàg._
 
 <!-- pàgina 13 -->
 
-_Data obtenció 27/09/2019_ 
 
-_9:36:06A_ 
 
 **Ajuntament de Tiana** 
 

@@ -79,7 +79,6 @@ _Per tot això, subscriuen aquest conveni que es regeix pels següents:_
 ## **_1. Objecte_** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 10/09/2024 a les 15:06:28 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 10/09/2024 a les 15:08:05
 ```
 
@@ -120,7 +119,6 @@ _El Consell Comarcal del Priorat, amb la signatura d’aquest document, es compr
 2. _Gestionar les ajudes per l’assistència als menjadors escolars per necessitats socioeconòmiques, de conformitat amb les bases aprovades per a cada curs._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 10/09/2024 a les 15:06:28 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 10/09/2024 a les 15:08:05
 ```
 
@@ -167,7 +165,6 @@ _Aquest conveni tindrà una durada de 4 anys i entra en vigor des del dia de la 
 _D’acord amb l’art.49.h) de la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic, en qualsevol moment abans de la finalització del termini, els signants podran acordar unànimement i de forma expressa la seva pròrroga per un període de fins a quatre anys addicionals._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 10/09/2024 a les 15:06:28 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 10/09/2024 a les 15:08:05
 ```
 
@@ -206,7 +203,6 @@ _Amb la signatura d’aquest conveni, ambdós parts s’obliguen al tractament d
 _I, perquè així consti i als efectes procedents, les parts s’afirmen i ratifiquen en tot el que ha quedat exposat i, en prova de conformitat, signen el conveni electrònicament  i a un sol efecte."_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 10/09/2024 a les 15:06:28 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 10/09/2024 a les 15:08:05
 ```
 
@@ -225,7 +221,6 @@ Secretari Interventor Alcalde
 Helena Masegosa Marin Oscar Vidal Rodríguez 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Helena Masegosa Marin - DNI ** (TCAT) el dia 10/09/2024 a les 15:06:28 i OSCAR VIDAL RODRIGUEZ - DNI ** (TCAT) el dia 10/09/2024 a les 15:08:05
 ```
 

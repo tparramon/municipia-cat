@@ -80,8 +80,6 @@ En aquest sentit la persona interessada pot sol·licitar a l’Ens la suspensió
 12 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 3 -->
@@ -139,8 +137,6 @@ Per a aixecar la causa de la suspensió haurà de ser la mateixa persona aspiran
 13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 4 -->
@@ -172,8 +168,6 @@ Les persones estrangeres referides en els apartats anteriors, i les persones est
 14 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 5 -->
@@ -203,8 +197,6 @@ L’equivalència de les titulacions haurà de ser acreditada per la persona asp
 15 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 6 -->
@@ -242,8 +234,6 @@ Presentació al Registre General de l’Ens:
 16 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 7 -->
@@ -287,8 +277,6 @@ Les persones interessades tenen dret a no aportar documents que ja estiguin en p
 17 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 8 -->
@@ -318,8 +306,6 @@ El pagament es pot fer efectiu a la tresoreria de la Corporació segons s’indi
 18 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 9 -->
@@ -353,8 +339,6 @@ Es publicaran el nom i cognoms de les persones aspirants admeses i excloses i el
 19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 10 -->
@@ -386,8 +370,6 @@ La Comissió de valoració no pot constituir-se ni actuar sense l’assistència
 110 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 11 -->
@@ -421,8 +403,6 @@ El procés de selecció estarà dividit en dues fases;
 111 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 12 -->
@@ -462,8 +442,6 @@ Resten exemptes de la realització d’aquesta prova les persones aspirants que 
 112 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 13 -->
@@ -495,8 +473,6 @@ En cas que hi hagi més d’una prova o moltes persones aspirants admeses, per a
 113 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 14 -->
@@ -534,8 +510,6 @@ La Comissió de valoració proposarà a l’alcaldia/presidència de l’Ens la 
 114 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 15 -->
@@ -567,8 +541,6 @@ En aquest sentit, a més dels originals o còpies compulsades o autèntiques, ca
 115 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 16 -->
@@ -602,8 +574,6 @@ Mentre estigui constituïda, la Comissió de valoració està facultada per reso
 116 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 17 -->
@@ -649,8 +619,6 @@ Reial Decret Legislatiu 2/2015, de 23 d’octubre, pel que s’ aprova el text r
 117 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 18 -->
@@ -676,8 +644,6 @@ Contra els actes i resolucions de la Comissió de valoració, en tant que es tra
 118 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 19 -->
@@ -715,8 +681,6 @@ Les funcions del lloc de treball a ocupar seran les següents:
 20 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 20 -->
@@ -762,8 +726,6 @@ Administrativa Ajuntament de Capafonts
 21 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 21 -->
@@ -775,8 +737,6 @@ Les persones aspirants han de presentar la documentació indicada a la Base 4ª 
 22 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 22 -->
@@ -822,8 +782,6 @@ Es farà una entrevista a les persones aspirants en la que es valoraran les comp
 23 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 23 -->
@@ -855,8 +813,6 @@ Tema 10. La protecció de dades de caràcter personal i la garantia dels drets d
 24 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 24 -->
@@ -875,8 +831,6 @@ AJUNTAMENT DE CAPAFONTS
 25 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 25 -->
@@ -929,8 +883,6 @@ Que m’admeteu a la convocatòria dalt indicada i DECLARO que són certes les d
 26 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 26 -->
@@ -997,8 +949,6 @@ Còpia digitalitzada de la documentació justificativa del grau de discapacitat 
 27 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 
 <!-- pàgina 27 -->
@@ -1031,7 +981,5 @@ Sergi Serra Monné, Alcalde.
 28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SERGI SERRA MONNE - DNI ** (SIG) el dia 09/12/2026 a les 12:45:22
 ```
 

@@ -46,7 +46,6 @@ Assisteix també la interventora accidental Sra. Àngels Ros Artea.
 
 <!-- pàgina 2 -->
 
-JGL260624 
 
 ## **<mark>SOCIALS</mark>** 
 
@@ -84,7 +83,6 @@ JGL260624
 
 <!-- pàgina 3 -->
 
-JGL260624 
 
 <mark>serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -120,7 +118,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 4 -->
 
-JGL260624 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de data 17 d’octubre de 2023.</mark> 
 
@@ -152,7 +149,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 5 -->
 
-JGL260624 
 
 <mark>obrant a l’expedient.</mark> 
 
@@ -186,7 +182,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 6 -->
 
-JGL260624 
 
 _<mark>"Taxa serveis treballadora familiar"</mark>_ <mark>, per un import de  MIL TRES CENTS QUARANTA-CINC EUROS AMB VUITANTA-NOU CÈNTIMS, (1.345,89 euros) d'acord amb l’informe tècnic que consta a l’expedient.</mark> 
 
@@ -226,7 +221,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 7 -->
 
-JGL260624 
 
 <mark>import de 1.947,50 euros en els termes que consten a l’informe d’intervenció. (Exp. 2106/2024). - Aprovar la relació comptable de factures F-2024-48 comprensiva de 7 fulls per un import de 77.384,61 euros en els termes que consten a l’informe d’intervenció. (Exp. 2106/2024).</mark> 
 
@@ -262,7 +256,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 8 -->
 
-JGL260624 
 
 <mark>PRODUCCIONS, SL per un import de 1.089,00 euros, de conformitat amb l’oferta presentada per registre en data 18-06-2024 amb registre núm. 2024-E-RC-2562.</mark> 
 
@@ -298,7 +291,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 9 -->
 
-JGL260624 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 
@@ -338,7 +330,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL260624 
 
 <mark>de 20 de juny, que atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -373,7 +364,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 11 -->
 
-JGL260624 
 
 ## **<mark>SOCIALS</mark>** 
 
@@ -449,7 +439,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 13 -->
 
-JGL260624 
 
 ## **<mark>Antecedents</mark>** 
 
@@ -509,7 +498,6 @@ JGL260624
 
 <!-- pàgina 15 -->
 
-JGL260624 
 
 <mark>obligacions derivades del contracte a l’exercici corresponent, de conformitat amb l’ordre del ministerio 1357/2013, d’ 11 de juny.</mark> 
 
@@ -543,7 +531,6 @@ Primer. Adjudicar el contracte menor per el servei de suport jurídic per al dep
 
 <!-- pàgina 16 -->
 
-JGL260624 
 
 2024), a favor del Sr. A. S. E., per un import de 3.630 euros, de conformitat amb l’oferta presentada per registre en data 25 de juny de 2024 i amb número 2024-ERC-2654 
 

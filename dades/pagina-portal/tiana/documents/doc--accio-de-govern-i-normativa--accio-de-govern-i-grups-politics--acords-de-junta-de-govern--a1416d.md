@@ -44,7 +44,6 @@ JGL300322
 
 <!-- pàgina 2 -->
 
-JGL300322 
 
 # **<mark>9.ADJUDICACIÓ DEL SERVEI DE SUPORT TÈCNIC INFORMÀTIC.</mark>** 
 
@@ -93,7 +92,6 @@ JGL300322
 
 <!-- pàgina 4 -->
 
-JGL300322 
 
 3.2.- Autoritzar i disposar a càrrec de l’aplicació pressupostària _231048010 del pressupost 2022,  prorrogat de 2021 “Ajuts Socials”,_ una despesa de **220,00** euros per l'ajut sortida curricular INS Tiana. (Exp.825/2022). 
 
@@ -123,7 +121,6 @@ _Ordenança de Paisatge Urbà ES COMPLEIX_
 
 <!-- pàgina 5 -->
 
-JGL300322 
 
 # _3.-El projecte_ 
 
@@ -159,7 +156,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 6 -->
 
-JGL300322 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -185,7 +181,6 @@ _<mark>ES PROPOSA CP4 INSTAL·LACIÓ SOLAR FOTOVOLTAICA (<10KW) PER APROFITAMENT
 
 <!-- pàgina 7 -->
 
-JGL300322 
 
 _<mark>4.- Informe</mark>_ 
 
@@ -217,7 +212,6 @@ _<mark>PER TAL DE OBTENIR LA BONIFICACIÓ DEL IBI CALDRA PRESENTAR AL FINALITZAR
 
 <!-- pàgina 8 -->
 
-JGL300322 
 
 <mark>mitjançant la liquidació adjunta.</mark> 
 
@@ -279,7 +273,6 @@ _<mark>PRESSUPOST OBRA  34.500,00 €"=</mark>_
 
 <!-- pàgina 10 -->
 
-JGL300322 
 
 - **Exp. 585/22** .- Autoritzar a Nedgia Catalunya, S.A., per realitzar treballs consistents en obrir una rasa de 0,4 x 1m per a obra de manteniment per realitzar anul·lació d’una escomesa directa de gas canalitzat al Cr. Matas, xxx, segons documentació presentada i de conformitat amb l'informe emès per l'Enginyera municipal que diu el següent: 
 
@@ -315,7 +308,6 @@ _INFORME_
 
 <!-- pàgina 11 -->
 
-JGL300322 
 
 **_PRIMER._** _Que les obres es pretenen realitzar sobre un terreny la qualificació urbanística del qual conforme al planejament aplicable és de VIAL._ 
 
@@ -339,7 +331,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 12 -->
 
-JGL300322 
 
 <mark>Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assistents.</mark> 
 
@@ -367,7 +358,6 @@ Taxa llicències urbanístiques:   0,65 €/m2 x 1.876,68 m2 = 1.219,84 euros.
 
 <!-- pàgina 13 -->
 
-JGL300322 
 
 Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assistents. 
 
@@ -419,7 +409,6 @@ Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assis
 
 <!-- pàgina 15 -->
 
-JGL300322 
 
 <mark>Segon. Anul·lar l'autorització de despesa aprovada a l'efecte.</mark> 
 
@@ -461,7 +450,6 @@ JGL300322
 
 <!-- pàgina 17 -->
 
-JGL300322 
 
 <mark>Sotmesa la proposta a votació , és aprovada per unanimitat dels regidors assistents.</mark> 
 
@@ -488,7 +476,6 @@ Primer. Adjudicar el contracte menor per a la prestació del servei de suport t�
 
 <!-- pàgina 18 -->
 
-JGL300322 
 
 Tecnología, SL per un import de 5.082,00 euros (Preu: 4.200,00 + IVA 21%: 882,00). 
 

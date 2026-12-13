@@ -54,7 +54,6 @@ El Secretari  procedeix a donar lectura de l’esborrany de l’acta de la sessi
 
 <!-- pàgina 2 -->
 
-JGL070219 
 
 # **2.- ASSUMPTES DE TRÀMIT.** 
 
@@ -80,7 +79,6 @@ R.C. sol·licita instal·lar taula informativa de Ciutadans el dia 16 de 10,30 a
 
 <!-- pàgina 3 -->
 
-JGL070219 
 
 **- Exp. 263/19.-** Autoritzar a E.P.N., en representació de la Comunitat de Propietaris, per realitzar a la finca sita al Cr. Matas, 108, treballs consistents en la reparació de terrats i escomesa d'aigua, segons documentació presentada. 
 
@@ -106,7 +104,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 4 -->
 
-JGL070219 
 
 49-51, treballs consistents en la rehabilitació de la façana principal, segons projecte presentat. 
 
@@ -134,7 +131,6 @@ A proposta de l’Àrea d’Atenció a les Persones, s’acorda:
 
 <!-- pàgina 5 -->
 
-JGL070219 
 
 2.- Aprovar el conveni regulador de la col·laboració de l’Ajuntament amb l’Associació de Gent Gran, Jubilats i Pensionistes de Tiana, segons text que consta a l’expedient, exercici 2018. 
 
@@ -162,7 +158,6 @@ Vist l’informe tècnic que consta a l’expedient, i a proposta de la Regidori
 
 <!-- pàgina 6 -->
 
-JGL070219 
 
 Vist l’informe dels serveis tècnics i a proposta de l’Àrea d’Urbanisme, s’acorda: 
 
@@ -192,7 +187,6 @@ Autoritzar a C.H.M., de conformitat amb els informes emesos per la Policia Local
 
 <!-- pàgina 7 -->
 
-JGL070219 
 
 Passeig de la Vilesa, 95, amb  subjecció a les condicions indicades en l’esmentat informe que s’adjuntarà a la notificació del present acord. 
 

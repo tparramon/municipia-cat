@@ -104,19 +104,16 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48012 del pressupost vigent, “Emergència social a l’habitatge”, una despesa de 223,27 euros al Sra. N. R., M. M. amb DNI XXX9767XX en concepte ajut deute subministrament (AD-26-5701). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **3.- EXPEDIENT 2696/2026. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts socials”, una despesa de 1.260,00 euros a la Sra. S. C. S. A. I. amb NIE XXXX8193XX en concepte d’ajut accés Casal d’estiu (AD-2026-5702). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 2775/2026. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts socials”, una despesa de 310,60 euros a la Sra. BELKIS Y. G. V. amb NIE XXX4451XX en concepte d’ajut Casal d’estiu (AD-2026-5703). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 3468/2026. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
@@ -126,19 +123,16 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 del pressupost vigent, “Ajuts socials”, una despesa de 612,00 euros al Sr. A. B. amb NIE XXX8829XX en concepte d’ajut tractament logopèdia fill menor (AD-26-7729). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.- EXPEDIENT 3469/2026. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS** 
 
 Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48012 del pressupost vigent, “Ajuts- emergència social a l'habitatge”, una despesa de 300,00 euros al Sr. A. K. amb NIE  XXX1116XX en concepte d’ajut lloguer habitatge setembre (AD-26-7728). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 1159/2026. LIQUIDACIÓ SERVEI SAD MES DE JULIOL** 
 
 Aprovar, a petició de la regidoria de drets socials, la liquidació corresponent a la prestació del servei de SAD del mes de JULIOL de 2026, concepte d'ingrés 31102 "Taxa prestació de serveis d’ajut a la llar", per un import de MIL SET CENTS CINQUANTA-DOS EUROS AMB QUARANTA-SIS CÈNTIMS, (1.752,46 euros) d'acord amb l’informe tècnic que consta a l’expedient (RD-26-2362). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **8.- EXPEDIENT 1846/2026. CONTRACTACIONS. SERVEI D’AGENT DE SUPORT A LA XARXA COMUNITÀRIA CUIDADORA** 
 
@@ -158,7 +152,6 @@ Quart. Designar Susanna Alonso Martínez, educadora social, responsable del cont
 
 Cinquè. Notificar aquest acord a les empreses candidates que han participat en el procediment. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 3605/2026. CONTRACTACIONS. ADHESIÓ A L’ACORD MARC DE SUBMINISTRAMENT D’UNIFORMITAT DE LA POLICIA LOCAL** 
 
@@ -172,7 +165,6 @@ Quart. Disposar les despeses a favor de les empreses adjudicatàries a càrrec d
 
 Cinquè. Notificar l’adopció d’aquest acord a les empreses adjudicatàries INSIGNA UNIFORMES, SL i SATARA SEGURIDAD, SL, al CCDL i a l’ACM (a través d’EACAT). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **10.- EXPEDIENT 3215/2026. CONTRACTACIÓ MITJANÇANT PROCEDIMENT OBERT DE SERVEIS DE DISSENY GRÀFIC, MAQUETACIÓ I ADAPTACIÓ DE SUPORTS DE COMUNICACIÓ PER ALS PROJECTES DE L’AJUNTAMENT** 
 
@@ -188,7 +180,6 @@ Tercer. Aprovar una autorització de despesa per import de 44.770,00 euros (IVA 
 
 Quart. Procedir al tràmit de publicació de la licitació al Perfil del contractant de l'Ajuntament de Tiana en la forma prevista a l'article 135 de la LCSP per a que en el termini de 15 dies naturals es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **11.- EXPEDIENT 2499/2025. AJUTS ESCOLARITZACIÓ I MENJADOR DE L'ESCOLA BRESSOL MUNICIPAL (TERCER TRIMESTRE)** 
 
@@ -198,7 +189,6 @@ Segon. Aprovar la disposició, obligació i el pagament dels ajuts amb càrrec a
 
 Tercer. Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 6
 
@@ -214,7 +204,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-7734. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- EXPEDIENT 3546/2026. DESPESA. CONTRACTACIÓ DEL SERVEI DE CONTROL D'ACCÉS DE LA ZONA DE CONCERTS DE FESTA MAJOR** 
 
@@ -226,7 +215,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-7733. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 7
 
@@ -242,7 +230,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 2026-7732. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **15.- EXPEDIENT 3127/2026. DESPESA. CONTRACTACIÓ DE L'ESPECTACLE PIROTÈCNIC DE FINAL DE FESTA MAJOR** 
 
@@ -254,7 +241,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-7731. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 8
 
@@ -270,7 +256,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260007501. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **17.- EXPEDIENT 3558/2026. DESPESA. SERVEI DE VIGILÀNCIA FESTA MAJOR** 
 
@@ -286,7 +271,6 @@ Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència 
 
 <!-- pàgina 10 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **18.- EXPEDIENT 3626/2026. DESPESA. CONTRACTACIÓ DEL COMISSARIAT EXPOSICIÓ "TIANA, VILA D'ART"** 
 
@@ -298,7 +282,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260007754. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **19.- EXPEDIENT 3557/2026. DESPESA. INSTAL·LACIÓ TEMPORAL ELECTRICA DE LA CARPA DE LA FESTA MAJOR** 
 
@@ -314,7 +297,6 @@ Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència 
 
 <!-- pàgina 11 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **20.- EXPEDIENT 3628/2026. DESPESA. LLOGUER, TRANSPORT, MUNTATGE I DESMUNTATGE D’UN ESCENARI PER ALS ACTES DE FESTA MAJOR** 
 
@@ -326,7 +308,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260007755. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **21.- EXPEDIENT 3632/2026. DESPESA. INSTAL·LACIÓ DEL CORTINATGE DE CAN RIERA** 
 
@@ -342,7 +323,6 @@ Tercer. Designar Mariona Sagués Pontacq, tècnica de cultura, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del contracte: AD 220260007873. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **22.- EXPEDIENT 3385/2026. DESPESA. CAMPANYA DE REFORÇ SOBRE LA RECOLLIDA PORTA A PORTA A HABITATGES DE BAIXA PARTICIPACIÓ DEL MUNICIPI** 
 
@@ -354,7 +334,6 @@ Tercer. Designar Antoni Tubau, tècnic de medi ambient, responsable del contract
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-7730. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **23.- EXPEDIENT 3654/2026. DESPESA. SUBMINISTRAMENT I INSTAL·LACIÓ D'UNA ZONA D'OMBRA PER UTILITZAR EN DIFERENTS ESPAIS PÚBLICS DEL MUNICIPI** 
 
@@ -370,7 +349,6 @@ Tercer. Designar Daniel Farrés Maresch, Arquitecte Municipal, responsable del c
 
 Quart. Comunicar a l'adjudicatari que ha d'incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026-8029. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **24.- EXPEDIENT 3296/2026. DESPESA. RELACIÓ DE FACTURES** 
 
@@ -386,7 +364,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2026-83 comprensiva de 16 fulls per un import de  286.444,98 euros en els termes que consten a l’informe d’intervenció (Exp. 3296/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **25.- EXPEDIENT 3024/2026. AUTORITZACIÓ CORREFOC DE LA FESTA MAJOR** 
 
@@ -430,7 +407,6 @@ Quarta. Vetllar perquè cap de les persones encarregades de la manipulació, el 
 
 Cinquena. Complir i fer complir totes les mesures de seguretat establertes per la normativa vigent en matèria de pirotècnia, així com les instruccions que puguin dictar els serveis municipals, la Policia Local i la resta d’autoritats competents durant el desenvolupament de l’activitat. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **26.- EXPEDIENT 3506/2026. LLICÈNCIA OCUPACIÓ DE LA PLAÇA DE L'ERMITA DE L'ALEGRIA** 
 
@@ -448,7 +424,6 @@ Tercer. Condicionar aquesta autorització a la situació en que es trobin els pl
 
 Quart. Comunicar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **27.- EXPEDIENT 1282/2023. PRÒRROGA DEL TERMINI D’EXECUCIÓ DEL PROJECTE CONSTRUCTIU DE RENOVACIÓ DE LA DERIVACIÓ I DEL DIPÒSIT DE TIANA** 
 
@@ -458,7 +433,6 @@ La pròrroga s’atorga amb subjecció a les condicions següents:
 
 1. Les obres s’hauran d’executar d’acord amb el projecte tècnic aprovat i la documentació que consta a l’expedient. 2. Es mantindran plenament vigents els condicionants establerts pels organismes sectorials competents que van informar l’actuació, així com els que derivin de les autoritzacions atorgades. 3. La totalitat dels elements de fibrociment existents que resultin afectats per les obres hauran de ser retirats, gestionats i eliminats per gestor autoritzat, de conformitat amb la normativa específica aplicable als treballs amb risc d’exposició a l’amiant. 4. Els materials que formin part de la infraestructura hidràulica i restin en contacte amb l’aigua destinada al consum humà hauran de complir les exigències establertes pel Reial decret 3/2023 i la resta de normativa sanitària aplicable. 5. Qualsevol modificació substancial respecte del projecte autoritzat requerirà la corresponent valoració tècnica i, si escau, la tramitació administrativa que resulti procedent. 6. La present pròrroga s’entén sense perjudici de tercers i sens perjudici de l’obtenció o manteniment de qualsevol altra autorització sectorial que resulti exigible. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 16
 

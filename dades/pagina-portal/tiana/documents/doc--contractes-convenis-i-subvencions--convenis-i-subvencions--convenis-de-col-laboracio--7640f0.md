@@ -83,7 +83,6 @@ QUART. Actuacions ¡ obligacions de AFA de l'Escola de Primaria Lola
 
 1.- L'AFA de l'Escola Lola Anglada es compromet a participar en projectes que tinguin com a objecte l'educació ¡ la formació adrecada a l'alumnat, als docents, a les famílies ¡ a la comunitat educativa en general. 
 
-Ajuntament de Tiana Placa de la Vila, 1 08391 Tiana(Barcelona)Tel. 933955011 mail: tianaOtiana.cat web: http://www.tiana.cat
 
 <!-- pàgina 3 -->
 
@@ -118,7 +117,6 @@ Es realitzará un primer pagament del 70% a la signatura del conveni ¡ el 30% r
 
 Aquesta justificació económica ha de ser pel mateix import económic, com a mínim, del lliurat per l'Ajuntament de Tiana, es a dir, de 2.000 euros. 
 
-Ajuntament de Tiana Placa de la Vila, 1 08391 Tiana(Barcelona)Tel. 933955011 mail: tianaOtiana.cat web: http://www.tiana.cat
 
 <!-- pàgina 4 -->
 
@@ -155,5 +153,4 @@ l, perque així consti, ¡ en prova de conformitat per ambdues parts, signen el 
 cretari 
 
 
-Ajuntament de Tiana Placa de la Vila, 1 08391 Tiana(Barcelona)Tel. 933955011 mail: tianaOtiana.cat web: http://www.tiana.cat
 

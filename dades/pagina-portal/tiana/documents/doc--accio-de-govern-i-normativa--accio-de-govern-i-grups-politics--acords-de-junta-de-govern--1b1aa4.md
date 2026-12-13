@@ -50,7 +50,6 @@ JGL090322
 
 <!-- pàgina 2 -->
 
-JGL090322 
 
 **<mark>PROJECTE “TECNOLOGIA I SOSTENIBILITAT EN LA CONSTRUCCIÓ AL BAIX MARESME” 10.- PLANS DE SEGURETAT I SALUT DE LES OBRES D’EXECUCIÓ DEL PROJECTE DE CONSERVACIÓ DE LA LLERA I ERRADICACIÓ DE FLORA INVASORA DE LA RIERA D’EN FONT</mark>** 
 
@@ -92,7 +91,6 @@ Aprovar, d’acord amb els informes que consten a l’expedient, la relació d�
 
 <!-- pàgina 4 -->
 
-JGL090322 
 
 # **<mark>SOCIALS.</mark>** 
 
@@ -120,7 +118,6 @@ _Qualificació del sòl: CLAU 20a/10 VOLUMETRIA ESPECÍFICA Paràmetres aplicabl
 
 <!-- pàgina 5 -->
 
-JGL090322 
 
 _La finca NO figura en la relació de bens protegits pel Pla Especial de Protecció i Catàleg del Patrimoni Arquitectònic i Ambiental de Tiana.( PEPCPAA)._ 
 
@@ -154,7 +151,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 6 -->
 
-JGL090322 
 
 - 6,02 euros per l'impost de construccions, instal·lacions i obres (95% bonificació). 
 
@@ -180,7 +176,6 @@ Primer. Adjudicar el contracte menor de serveis per a la realització dels treba
 
 <!-- pàgina 7 -->
 
-JGL090322 
 
 de TEMAVIAL S.L.  amb NIF B60736600, per un import de 5.498,79 euros iva inclòs  de conformitat amb l’oferta presentada , a càrrec de l'aplicació pressupostària 2021-1532-63100 "Camí dels Infants", que s'incorporarà preceptivament al pressupost 2022 com a romanent provinent de la liquidació de l'exercici 2021. 
 
@@ -208,7 +203,6 @@ El dipòsit previ serà retingut com a garantia. El termini per efectuar la repo
 
 <!-- pàgina 8 -->
 
-JGL090322 
 
 # **7.- APROVACIÓ DESPESA CULTURA** 
 
@@ -248,7 +242,6 @@ Autoritzar i disposar a càrrec de l’aplicació pressupostària _334022609 "Pr
 
 <!-- pàgina 10 -->
 
-JGL090322 
 
 <mark>entre els ajuntaments que participen de forma agrupada en el desenvolupament del projecte “Tecnologia i sostenibilitat en la construcció al Baix Maresme” en el marc del programa Treball, Talent i Tecnologia.</mark> 
 
@@ -268,7 +261,6 @@ JGL090322
 
 <!-- pàgina 11 -->
 
-JGL090322 
 
 <mark>Primer: Aprovar el conveni  de col·laboració per a l’execució del projecte “Tecnologia i sostenibilitat en la construcció al Baix Maresme” en el marc del programa Treball, Talent i Tecnologia de la Diputació de Barcelona entre els ajuntaments d’Argentona, Cabrera de Mar, Dosrius, El Masnou, Montgat, Òrrius, Premià de Dalt, Teià, Tiana i Vilassar de Mar, que consta a l’expedient.</mark> 
 
@@ -290,7 +282,6 @@ JGL090322
 
 <!-- pàgina 12 -->
 
-JGL090322 
 
 Atès que els informes elaborats per Serpa enginyeria i consultoria ambiental actuant com a coordinador de seguretat i salut de l’obra i relatius als corresponents plans de seguretat i salut presentats per les empreses adjudicatàries són favorables. 
 

@@ -84,7 +84,6 @@ f) Els autobusos, microbusos i altres vehicles destinats o adscrits al servei de
 
 <u>En relació amb l'exempció prevista al segon paràgraf del paràgraf e) de l'apartat 1 anterior, l'interessat haurà d'aportar el certificat de la minusvalidesa emès per l'òrgan competent i justificar la destinació del vehicle davant de l'ajuntament de la imposició, en els termes que aquest estableixi a la corresponent ordenança fiscal.</u> 
 
-<u>84</u>
 
 <!-- pàgina 3 -->
 
@@ -125,7 +124,6 @@ _Article 6. Quota tributària_
 
 1. Les quotes del quadre de tarifes fixat en l’article 95.1 del text refós de la Llei reguladora de les hisendes locals, aprovat pel Reial Decret Legislatiu 2/2004, de 5 de 
 
-<u>85</u>
 
 <!-- pàgina 4 -->
 
@@ -194,7 +192,6 @@ _Article 7. Quota tributària_
 
 <u>No obstant això, a efectes d'aplicació del prorrateig de la quota en els supòsits de vehicles retirats de la via pública per al seu posterior desballestament per l’ajuntament de la imposició, es prendrà com a data de la baixa la de la retirada o recepció del vehicle per part de l’ajuntament. En el supòsit de renúncia del vehicle en favor de l’ajuntament de la imposició per al seu posterior desballestament, es prendrà com a data de la baixa, a efectes d'aplicació del prorrateig de la quota, la de la recepció per part de l’ajuntament.</u> 
 
-<u>87</u>
 
 <!-- pàgina 6 -->
 
@@ -223,7 +220,6 @@ _Article 7. Quota tributària_
 
 <u>Les modificacions del padró de l'impost es fonamentaran en les dades dels vehicles que consten en el Registre Públic de la Direcció General de Trànsit i en les</u> 
 
-<u>88</u>
 
 <!-- pàgina 7 -->
 
@@ -252,7 +248,6 @@ b) Si la quantia ingressada excedís del deute correcte, l’ORGT comunicarà al
 
 5. Als efectes de complir amb allò que s’estableix a l’article 8.3 d’aquesta ordenança, l’ORGT comunicarà a la Prefectura Provincial de Trànsit, per mitjans telemàtics, les liquidacions impagades de cada exercici. 
 
-<u>89</u>
 
 <!-- pàgina 8 -->
 
@@ -283,7 +278,6 @@ b) Presentació telemàtica d'autoliquidacions, declaracions, comunicacions i al
 
 <u>Així mateix, la quantia i l’abast del benefici fiscal seran, per a cada exercici objecte de tributació, els que determini l’ordenança fiscal reguladora del present impost, vigent per a l’exercici de què es tracti.</u> 
 
-<u>90</u>
 
 <!-- pàgina 9 -->
 
@@ -299,5 +293,4 @@ _Article 15. Data d’aprovació i vigència_
 <u>Aquesta ordenança ha estat aprovada pel ple de  ...................... , entrarà en vigor el dia 1 de gener de 2025 i seguirà vigent mentre no se n’acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats continuaran vigents.</u> 
 
 
-<u>91</u>
 

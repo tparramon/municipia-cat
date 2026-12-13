@@ -26,7 +26,6 @@ AUTONÒLRCA € LOCAL
 
 Pàgina 1 de 1
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 Entidad Local: (09-08-067-AV-001/ (F. Pca. Res. San Gabriel
 
@@ -96,9 +95,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales20 1 7/aspx/Econ
 
 <!-- pàgina 3 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 SECRETARIA CE ESTADO
 CE HAGENDA
@@ -333,7 +330,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/Desglo
 
 <!-- pàgina 4 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 220.02jImpuesto sobre el vino y bebidas fermentadas
 
@@ -520,7 +516,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/Desglo
 
 <!-- pàgina 5 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 339Jotras tasas por utilización privativa del dominio público
 
@@ -707,7 +702,6 @@ https://serviciostelematicosext.minhap. gob.es/sgeal/trimestrales2017/aspx/Desgl
 
 <!-- pàgina 6 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 Pàgina 4 de 5
 
@@ -786,7 +780,6 @@ De sociedades y entidades no dependientes de las
 
 <!-- pàgina 7 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 Pàgina S de 5
 
@@ -854,7 +847,6 @@ https://serviciostelematicosext.minhap.gob.es/sgeal/trimestrales20 17/aspx/Desgl
 
 Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 Pàgina 1 de 3
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 Entidad Local: (09-08-067-AV-001/ (F. Pca. Res. San Gabriel lie3e23)
 
@@ -954,7 +946,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales20 17/aspx/Desgl
 
 <!-- pàgina 10 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 Pàgina 2 de 3
 
@@ -1213,7 +1204,6 @@ SECRETARIA GENERAL
 tEF
 AUTONÒMICA Y LOCAL
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 Entidad Local: (09-08-067-AV-001/ (F. Pca. Res. San Gabriel lle3623)
 
@@ -1275,7 +1265,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales20 1 7/aspx/Desg
 
 <!-- pàgina 14 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 124.00ISueldos del Grupo A1
 
@@ -1405,7 +1394,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/Desglo
 
 <!-- pàgina 15 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 Pàgina 3 de 5
 
@@ -1785,7 +1773,6 @@ SECATTAMA GEATRAL
 CE FINANCIACIÓN
 AUTONCARCA Y l'OCAL
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 Entidad Local: (09-08-067-AV-001/ (IF. Pca. Res. San Gabriel UE ER)
 
@@ -2121,7 +2108,6 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales20 1 7/aspx/Desg
 
 <!-- pàgina 23 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 SECRE LARÍA CE ESTADO
 CE HACENDA
@@ -2130,7 +2116,6 @@ SECRETARIA GERERAL
 DE FIMANCIACIÓN
 AUTONÒIRCA € LOCAL
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 Entidad Local: (09-08-067-AV-001) (F. Pca. Res. San Gabriel ls623)
 
@@ -2171,9 +2156,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales20 1 7/aspx/Rema
 
 <!-- pàgina 25 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 Entidad Local: /09-08-067-AV-001J (F. Pca. Res. San Gabriel
 
@@ -2235,7 +2218,6 @@ https://serviciostelematicosext.minhap.gob.es/sgeal/trimestrales2017/aspx/AnexoF
 
 <!-- pàgina 26 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 Pàgina 2 de 2
 
@@ -2289,9 +2271,7 @@ https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/AnexoF
 
 <!-- pàgina 27 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 Entidad Local: (09-08-067-AV-001/ (F. Pca. Res. San Gabriel
 
@@ -2365,9 +2345,7 @@ https://serviciostelematicosext.minhap.gob.es/SGCAL/Trimestrales2017/aspx/AnexoF
 
 <!-- pàgina 29 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 UE MACIENCA
 
@@ -2459,7 +2437,6 @@ MECRETANA GENERAL
 DE FUMPNCACIÓN
 AUTOMÒMICA Y (DC I
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017
 
 Entidad Local: (09-08-067-AV-0011 (F. Pca. Res. San Gabriel lles623
 

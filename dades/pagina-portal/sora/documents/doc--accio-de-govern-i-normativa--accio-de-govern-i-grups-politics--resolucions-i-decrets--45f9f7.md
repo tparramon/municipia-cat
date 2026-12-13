@@ -118,13 +118,11 @@ El document ha estat signat per :
 
 FACTURA 1: -Treballs d’excavació i subministrament de l’obra de Camí d’Angelats: 36.477,14€ IVA INCLÒS. FACTURA 2: - Preparació i subministre de l’obra de Rocalla: 12.705,00€ 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 2
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/72_APROVACIÓ LIQUIDACIÓ DEFINITIVA CONTRIBUCIÓ ESPECIAL PPI _16042025** 
 
@@ -185,7 +183,6 @@ NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/72_APROVACIÓ LIQUIDACIÓ DEFINITIVA CONTRIBUCIÓ ESPECIAL PPI _16042025** 
 
@@ -232,13 +229,11 @@ Fent ús de les atribucions que tinc atorgades com a Alcalde-President de la Cor
 
 Responsable del Tractament-Ajuntament de Sora 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 4
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/72_APROVACIÓ LIQUIDACIÓ DEFINITIVA CONTRIBUCIÓ ESPECIAL PPI _16042025** 
 
@@ -293,7 +288,6 @@ C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – T
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/72_APROVACIÓ LIQUIDACIÓ DEFINITIVA CONTRIBUCIÓ ESPECIAL PPI _16042025** 
 
@@ -330,7 +324,6 @@ Ho certifico i en dono fe, el Secretari-Interventor, Arnau Bonell i López
 
 Sora, a la data i hora que resten enregistrades a la diligència de signatura electrònica del document. 
 
-C/Església, Núm.1, 08558, Sora – Núm. RELC: 0827260009 NIF: P0827200G – Tel. 938529193 Correu: sora@diba.cat 
 
 6
 

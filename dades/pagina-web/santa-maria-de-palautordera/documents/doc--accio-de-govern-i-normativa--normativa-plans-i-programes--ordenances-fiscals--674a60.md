@@ -68,7 +68,6 @@ La quantia de la taxa serà la resultant d'aplicar les següents tarifes:
 |_8. Procediment de modificació d’activitats sotmeses a règim de_<br>_comunicació de l’Annex III LPCAA_|_148,00 €_|
 
 
-O.F. 8 
 
 2
 
@@ -93,7 +92,6 @@ O.F. 8
 |_2. Tramitació de procediment d'Autorització Ambiental o_<br>_d’Autorització Substantiva amb avaluació d’impacte ambiental,_<br>_per activitats incloses a l'Annex I de la LPCAA_|_756 € fins a 500 m2 i a_<br>_partir de 500 m2, 756 € +_<br>_2,70 €/m2_<br>_(Quota mínima 756,00 € /_<br>_Quota màxima 6.378,00 €)_|
 
 
-O.F. 8 
 
 3
 
@@ -114,7 +112,6 @@ O.F. 8
 |_14. Procediment d’Autorització Administrativa i Llicència_<br>_municipal d’establiments oberts al públic, segons Llei 11/2009 i_<br>_D. 112/2010 de REPAR_|_525 € fins a 150 m2 i a_<br>_partir de 150 m2, 525 € +_<br>_1,75 €/m2_<br>_(Quota mínima 525,00 € /_<br>_Quota màxima 4.838,00 €)_|
 
 
-O.F. 8 
 
 4
 
@@ -146,7 +143,6 @@ Si el desistiment es formulés abans de la finalització del procediment previst
 
 1. La taxa s’exigirà en règim d’autoliquidació quan els procediments s’iniciïn a instància del subjecte passiu. A aquests efectes, quan es presenti la sol·licitud que iniciï l’actuació o l’expedient es 
 
-O.F. 8 
 
 5
 
@@ -170,7 +166,6 @@ Aquesta Ordenança, aprovada provisionalment pel Ple en sessió celebrada en el 
 
 El secretari, Vist i Plau, L’alcalde, Jose Jiménez Muñoz Jordi Xena i Ibàñez 
 
-O.F. 8 
 
 6
 

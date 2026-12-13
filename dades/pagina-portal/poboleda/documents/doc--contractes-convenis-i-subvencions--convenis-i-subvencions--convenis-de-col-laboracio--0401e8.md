@@ -58,8 +58,6 @@ VIII.- En aquest sentit, l’article 25.1, del Text refós de la Llei de l’org
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 3 -->
@@ -87,8 +85,6 @@ X.- Que per tal de fer extensius aquests criteris i condicions de col·laboraci�
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 4 -->
@@ -116,8 +112,6 @@ Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 5 -->
@@ -159,8 +153,6 @@ Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 6 -->
@@ -190,8 +182,6 @@ a) Estudiar i detectar les necessitats socials en llur àmbit territorial.
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 7 -->
@@ -227,8 +217,6 @@ Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 8 -->
@@ -254,8 +242,6 @@ Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 9 -->
@@ -281,8 +267,6 @@ L'aportació de la Generalitat als serveis socials bàsics s'ha de fixar en els 
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 10 -->
@@ -310,8 +294,6 @@ Tanmateix, els convenis que incloguin compromisos financers han de ser financera
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 11 -->
@@ -347,8 +329,6 @@ Els convenis subscrits per l’Administració General de l’Estat són eficaço
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 12 -->
@@ -372,8 +352,6 @@ No obstant això, si, quan concorri qualsevol de les causes de resolució del co
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 13 -->
@@ -407,8 +385,6 @@ S’acorda que aquest conveni és l’eina de relació interadministrativa entre
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 14 -->
@@ -442,8 +418,6 @@ Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 15 -->
@@ -483,8 +457,6 @@ Els serveis i programes que són objecte d’aquest conveni entre el Consell Com
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 16 -->
@@ -534,8 +506,6 @@ Es podrà crear una Comissió de Seguiment la qual estarà encarregada de l’av
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 17 -->
@@ -583,8 +553,6 @@ I, perquè així consti, les parts s’afirmen i ratifiquen en tot el que ha que
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 18 -->
@@ -600,8 +568,6 @@ Per part del Consell Comarcal del Priorat,                          Assistit per
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 19 -->
@@ -639,8 +605,6 @@ La distribució del finançament del servei d’atenció domiciliària del munic
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 20 -->
@@ -686,8 +650,6 @@ Esgotada l’aportació econòmica de l’Ajuntament de Poboleda, el Consell Com
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 
 <!-- pàgina 21 -->
@@ -703,7 +665,5 @@ El Consell Comarcal emetrà i notificarà trimestralment a cada ajuntament el do
 Palau dels Comtes d’Azara | Plaça de la Quartera, 1 | 43730 Falset | Tel. 977830119 | Fax. 977830564 | consellcomarcal@priorat.cat |  www.priorat.cat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Josep Maria Díaz Franquet - DNI ** (SIG) el dia 05/05/2021 a les 11:51:20
 ```
 

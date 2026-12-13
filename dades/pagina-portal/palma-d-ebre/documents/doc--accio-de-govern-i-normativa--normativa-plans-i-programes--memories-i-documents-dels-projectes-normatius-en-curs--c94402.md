@@ -84,8 +84,6 @@ Per a ser beneficiari dels ajuts l’alumne haurà de tenir un màxim de 22 anys
 2/9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Marina Rojals - DNI ** (TCAT) el dia 14/10/2026 a les 14:57:59
 ```
 
 <!-- pàgina 3 -->
@@ -121,8 +119,6 @@ Per percebre l’import concedit, el beneficiari haurà de justificar les actuac
 3/9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Marina Rojals - DNI ** (TCAT) el dia 14/10/2026 a les 14:57:59
 ```
 
 <!-- pàgina 4 -->
@@ -162,8 +158,6 @@ La resolució del procediment posa fi a la via administrativa, i contra la matei
 4/9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Marina Rojals - DNI ** (TCAT) el dia 14/10/2026 a les 14:57:59
 ```
 
 <!-- pàgina 5 -->
@@ -199,8 +193,6 @@ Els formularis per sol·licitar els ajuts inclouran les perceptives caselles per
 5/9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Marina Rojals - DNI ** (TCAT) el dia 14/10/2026 a les 14:57:59
 ```
 
 <!-- pàgina 6 -->
@@ -242,8 +234,6 @@ ARTICLE 14. OBLIGACIONS DELS BENEFICIARIS
 6/9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Marina Rojals - DNI ** (TCAT) el dia 14/10/2026 a les 14:57:59
 ```
 
 <!-- pàgina 7 -->
@@ -277,8 +267,6 @@ Els/les beneficiaris/àries hauran de comunicar la sol·licitud i/o obtenció de
 7/9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Marina Rojals - DNI ** (TCAT) el dia 14/10/2026 a les 14:57:59
 ```
 
 <!-- pàgina 8 -->
@@ -312,8 +300,6 @@ La present ordenança entrarà en vigor el dia de la publicació d’aprovació 
 8/9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Marina Rojals - DNI ** (TCAT) el dia 14/10/2026 a les 14:57:59
 ```
 
 <!-- pàgina 9 -->
@@ -335,7 +321,5 @@ Marina Rojals del Alamo
 9/9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Marina Rojals - DNI ** (TCAT) el dia 14/10/2026 a les 14:57:59
 ```
 

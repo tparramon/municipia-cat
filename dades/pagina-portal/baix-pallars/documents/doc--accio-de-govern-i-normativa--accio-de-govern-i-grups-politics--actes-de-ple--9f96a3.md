@@ -60,7 +60,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 Desenvolupament de la sessió:
 
@@ -109,7 +108,6 @@ Atès el que disposa l'article 38 del Reial Decret 2568/1986, de 28 de novembre,
 qual s'aprova el Reglament d'Organització, Funcionament i Règim Jurídic de les
 Entitats Locals.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -120,7 +118,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 ss
 4
 
-Ajuntament de Baix Pallars
 
 El Ple de la Corporació, per unanimitat dels membres presents, set dels set
 membres presents de la Corporació, acorda:
@@ -173,7 +170,6 @@ Atès que en conformitat amb el que disposen els article 20.1.e) i 116 de la Lle
 
 3
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentObaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -181,7 +177,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 del Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text Refós de la Llei
 Municipal i de Règim Local de Catalunya, la Comissió Especial de Comptes existeix
@@ -232,7 +227,6 @@ Segon.- Establir que, aquesta Mesa, que actuarà en matèria de contractació
 administrativa prevista a la legislació sobre contractes del sector públic, estarà
 integrada pels membres seguents:
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -240,7 +234,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 - President: L'Alcalde o Regidor en qui delegui.
 - Vocals: Albert Font Gasa - M. Teresa Doria Laguia.
@@ -292,7 +285,6 @@ que són:
 
 - L'Alcalde, Sr. Josep M. Semino Laguia.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -300,7 +292,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 - El Tresorer, Sr. Ramon Ros Laguia.
 - La Secretària Interventora, Sra. Núria Agulló Salvà.
@@ -354,7 +345,6 @@ Sisè.- Comunicar aquesta Resolució als regidors afectats, pel seu coneixement 
 efectes oportuns.
 6
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -362,7 +352,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 Setè.- Comunicar aquesta Resolució als òrgans col-legiats corresponents pel seu
 coneixement i als efectes oportuns.
@@ -411,7 +400,6 @@ tauler d'anuncis de l'Ajuntament, d'acord amb allò previst a l'article 75.5 de 
 No havent cap altre assumpte a tractar, el Sr. Alcalde dóna per conclòs el Ple de la
 Corporació, sent les vint-i-una hores, a Gerri de la Sal, 2 de juliol de 2015.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
@@ -419,7 +407,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 La Secretària Vist-i-plau
 
@@ -427,7 +414,6 @@ CO. Age
 
 emino Laguia
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentObaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.

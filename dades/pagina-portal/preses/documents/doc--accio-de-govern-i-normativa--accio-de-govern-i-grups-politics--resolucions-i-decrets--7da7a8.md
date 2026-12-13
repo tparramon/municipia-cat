@@ -39,7 +39,6 @@ D’acord amb això exposat, RESOLC,
 
 <!-- pàgina 2 -->
 
-Núm. exp: 332 - 01 11 006 78/2017 
 
 _Primer.-_ Atorgar llicència d’obres al Sr. PBM, NIF 46.672.691-X, en representació  de CONSTRUCCIONS  PERE  BARCONS,  S.L,  NIF  B17488693,  de reforma interior de l’habitatge ubicat a la 2ª planta del c/Sant Sebastià núm. [...] a executar de conformitat amb el projecte bàsic i executiu redactat per l’arquitecte GSS visat el 20 de juliol de 2017 (VISAT 2017401683). 
 
@@ -61,7 +60,6 @@ Sisè.- Advertir a l’interessat que les condicions generals de la present llic
 
 <!-- pàgina 3 -->
 
-Núm. exp: 332 - 01 11 006 78/2017 
 
 executin les indispensables per personal al servei de l’ajuntament, amb càrrec a l’interessat. **5-** La comissió de govern podrà autoritzar, en casos justificats una o més **prorrogues** sempre que l’interessat ho sol·liciti abans de finir el termini que es troba en curs i s’acreditin les taxes corresponents. De no existir pròrroga la llicència estarà caducada en acabar el termini de vigència, assenyalat a l’esmentada llicència. 
 
@@ -85,7 +83,6 @@ executin les indispensables per personal al servei de l’ajuntament, amb càrre
 
 <!-- pàgina 4 -->
 
-Núm. exp: 332 - 01 11 006 78/2017 
 
 **15-** Una vegada acabada l’obra l’interessat en el termini legal, haurà d’efectuar la corresponent **declaració d’alta** o variació de les condicions físiques de la finca, a efectes de la seva tributació en al **contribució** per riquesa urbana. 
 

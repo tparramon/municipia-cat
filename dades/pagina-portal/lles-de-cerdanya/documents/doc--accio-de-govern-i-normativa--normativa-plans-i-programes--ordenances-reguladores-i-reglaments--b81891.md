@@ -43,7 +43,6 @@ trànsit i circulació en vigor, independentment de la permanència o no de pers
 
 <!-- pàgina 2 -->
 
-a  j  u  n  t  a  m  e  n  t LLES DE CERDANYA 
 
 
 marxa mitjançant la transformació o desplegament d’elements propis i no ocupi la via amb útils o estris com cadires, taules i similars, se sustenti sobre les seves pròpies rodes o falques, no tingui baixades les potes estabilitzadores ni qualsevol  altre  artefacte, i no aboqui fluids o residus a la via. 
@@ -74,7 +73,6 @@ a) Els vehicles es podran estacionar en bateria; i en semibateria,  obliquament,
 
 <!-- pàgina 3 -->
 
-a  j  u  n  t  a  m  e  n  t LLES DE CERDANYA 
 
 
 b) L’estacionament s’efectuarà de forma tal que permeti l’execució de les maniobres d’entrada i sortida i permeti la millor utilització de l’espai restant per altres usuaris. 
@@ -107,7 +105,6 @@ i) En les vies ràpides i d’atenció preferent.
 
 <!-- pàgina 4 -->
 
-a  j  u  n  t  a  m  e  n  t LLES DE CERDANYA 
 
 
 j) En els passejos centrals o laterals i zones senyalitzades amb franges al paviment, tant si l’ocupació és parcial com total. 
@@ -144,7 +141,6 @@ TÍTOL II RÈGIM SANCIONADOR
 
 <!-- pàgina 5 -->
 
-a  j  u  n  t  a  m  e  n  t LLES DE CERDANYA 
 
 
 meritats. 
@@ -187,7 +183,6 @@ a. La circulació d’autocaravanes contravenint el que indica la present ordena
 
 <!-- pàgina 6 -->
 
-a  j  u  n  t  a  m  e  n  t LLES DE CERDANYA 
 
 
 - f. L’incompliment de les instruccions donades per l’autoritat competent o falta de respecte als seus agents. 

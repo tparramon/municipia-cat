@@ -52,7 +52,6 @@ JGL231019
 
 <!-- pàgina 2 -->
 
-JGL231019 
 
 <mark>Diputació de Barcelona comunica l’aprovació d’un contracte menor per a la redacció d’un estudi sobre cens d’equipaments municipals amb amiant als Ajuntaments de Mataró, Sant Adrià i Tiana. (re-5092).</mark> 
 
@@ -79,7 +78,6 @@ JGL231019
 
 <!-- pàgina 3 -->
 
-JGL231019 
 
 <mark>- Aprovar la relació comptable de factures</mark> **<mark>F/2019/65</mark>** <mark>comprensiva de</mark> **<mark>22</mark>** <mark>fulls, per un import de</mark> **<mark>73.217,97€</mark>** <mark>en els termes que consten a l’informe d’intervenció. (Exp. 2036/19)</mark> 
 
@@ -103,7 +101,6 @@ JGL231019
 
 <!-- pàgina 4 -->
 
-JGL231019 
 
 <mark>EQUIPMENT, S.L.,  per a la reparació de jocs infantils malmesos per actes vandàlics. (Exp. 1855/19)</mark> 
 
@@ -129,7 +126,6 @@ JGL231019
 
 <!-- pàgina 5 -->
 
-JGL231019 
 
 <mark>l’Ajuntament, de la zona qualificada de Parc Urbà de la finca de Can Orella (Exp. 1136/19)</mark> 
 
@@ -158,7 +154,6 @@ JGL231019
 
 <!-- pàgina 6 -->
 
-JGL231019 
 
 <mark>S’hauran de complir les condicions per obertura de rases en la via pública en paviments de formigó i asfalt.</mark> 
 
@@ -184,7 +179,6 @@ JGL231019
 
 <!-- pàgina 7 -->
 
-JGL231019 
 
 <mark>(SEMIC) amb NIF A-25027145, del contracte de subministrament del sistema de video acta, equips de gravació i transmissió d’actes, i el seu manteniment, per un preu de 23.327,78 euros, segons pressupost presentat i en el marc de l’adquisició centralitzada destinada als ens locals que realitza l’ACM juntament amb el CCDL.</mark> 
 
@@ -211,7 +205,6 @@ JGL231019
 
 <!-- pàgina 8 -->
 
-JGL231019 
 
 _<u><mark>FURGON 109CV 5P automático COMERCIAL</mark></u>_ <mark>de la brigada d’obres, matrícula 4258JJV, per un import de 6.316,49 euros iva inclòs, fent ús de l’opció de compra (preu residual) contemplada en el contracte de rènting.</mark> 
 

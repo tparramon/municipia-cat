@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "08158",
+  "nom": "Papiol",
+  "comarca": "Baix Llobregat",
+  "provincia": "Barcelona",
+  "web": "http://www.elpapiol.cat",
+  "slug_portal": "elpapiol"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/elpapiol/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 3,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2025-21d436",
+   "titol": "Ajuntament del Papiol, empleats públics",
+   "data": "2025-03-28",
+   "url": "https://cido.diba.cat/convenis_collectius/15425366",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3440541",
+   "fitxer": "documents/CV-2025-21d436.md",
+   "pagines": 1,
+   "paraules": 200,
+   "sha256": "b1e31f33287497c5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2014-fa130a",
+   "titol": "Ajuntament del Papiol, personal laboral",
+   "data": "2014-03-31",
+   "url": "https://cido.diba.cat/convenis_collectius/18725",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&11/022013027493.pdf&fd1d7e90f3ff6113003b686b952f5008eb30a0edb8445a50f49a16c8fb2afbec",
+   "fitxer": "documents/CV-2014-fa130a.md",
+   "pagines": 1,
+   "paraules": 223,
+   "sha256": "caad857ad3676cec",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2014-1a8281",
+   "titol": "Ajuntament del Papiol, personal funcionari",
+   "data": "2014-03-31",
+   "url": "https://cido.diba.cat/convenis_collectius/18724",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&11/022013027493.pdf&fd1d7e90f3ff6113003b686b952f5008eb30a0edb8445a50f49a16c8fb2afbec",
+   "fitxer": "documents/CV-2014-1a8281.md",
+   "pagines": 1,
+   "paraules": 223,
+   "sha256": "caad857ad3676cec",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-1996-27d801",
+   "titol": "Ajuntament del Papiol",
+   "data": "1996-01-18",
+   "url": "https://cido.diba.cat/convenis_collectius/1835",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/1835 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

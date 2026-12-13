@@ -120,7 +120,6 @@ Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 7
 <!-- pàgina 3 -->
 
 7 Consell Comarcal
-ar del Ripollès
 
 5.3. La revocació de la delegació i/o la denúncia del conveni acordada per l'Ajuntament
 no li generarà cap tipus de responsabilitat, si té efectes un cop transcorreguts els
@@ -161,13 +160,10 @@ S'acorda la pròrroga per un termini de quatre anys, a comptar des del dia 1 de 
 fins el 30 de juny de 2026, del Conveni de delegació de les competències per a la gestió dels
 residus municipals.
 
-Consell Comarcal del Ripollès - NIF: P67/00004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 70 26 54 : ccripolles Oripolles.cat
 
 <!-- pàgina 4 -->
 
 Consell Comarcal
-ar del Ripollès
 
 Pel que fa concretament a la delegació del servei de deixalleries, que el termini inicial de
 vigència finalitza el 30 de novembre de 2023, també s'acorda la pròrroga per un termini de
@@ -184,5 +180,3 @@ len prova de conformitat, les parts signen aquest document i a un sol efecte
 
 Signat i datat electrònicament
 
-Consell Comarcal del Ripollès - NIF: P67/00004B
-Carrer del Progrés, 22 : 17500 Ripoll : ripolles.cat : 972 70 32 11 - FAX 972 70 26 54 : ccripolles Oripolles.cat

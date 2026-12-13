@@ -31,7 +31,6 @@ AJUNTAMENT DE BEUDA
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE BEUDA 
 
 1 
 
@@ -71,7 +70,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE BEUDA 
 
 2 
 
@@ -100,7 +98,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE BEUDA 
 
 3 
 
@@ -135,7 +132,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE BEUDA 
 
 4 
 
@@ -217,7 +213,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE BEUDA 
 
 5 
 
@@ -259,7 +254,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE BEUDA 
 
 6 
 
@@ -283,7 +277,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DE BEUDA 
 
 7 
 
@@ -319,7 +312,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DE BEUDA 
 
 8 
 
@@ -347,7 +339,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DE BEUDA 
 
 9 
 
@@ -360,7 +351,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT DE BEUDA 
 
 10 
 
@@ -396,7 +386,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT DE BEUDA 
 
 11 
 
@@ -423,7 +412,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT DE BEUDA 
 
 12 
 
@@ -454,7 +442,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 15 -->
 
-AJUNTAMENT DE BEUDA 
 
 13 
 
@@ -496,7 +483,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 16 -->
 
-AJUNTAMENT DE BEUDA 
 
 14 
 
@@ -524,7 +510,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 17 -->
 
-AJUNTAMENT DE BEUDA 
 
 15 
 
@@ -564,7 +549,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 18 -->
 
-AJUNTAMENT DE BEUDA 
 
 16 
 
@@ -592,7 +576,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 19 -->
 
-AJUNTAMENT DE BEUDA 
 
 17 
 
@@ -620,7 +603,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 20 -->
 
-AJUNTAMENT DE BEUDA 
 
 18 
 
@@ -666,7 +648,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 21 -->
 
-AJUNTAMENT DE BEUDA 
 
 19 
 
@@ -716,7 +697,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 22 -->
 
-AJUNTAMENT DE BEUDA 
 
 20 
 
@@ -755,7 +735,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 23 -->
 
-AJUNTAMENT DE BEUDA 
 
 21 
 
@@ -799,7 +778,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 24 -->
 
-AJUNTAMENT DE BEUDA 
 
 22 
 
@@ -845,7 +823,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 25 -->
 
-AJUNTAMENT DE BEUDA 
 
 23 
 
@@ -885,7 +862,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 26 -->
 
-AJUNTAMENT DE BEUDA 
 
 24 
 
@@ -931,7 +907,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 27 -->
 
-AJUNTAMENT DE BEUDA 
 
 25 
 
@@ -981,7 +956,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 28 -->
 
-AJUNTAMENT DE BEUDA 
 
 26 
 
@@ -1019,7 +993,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 29 -->
 
-AJUNTAMENT DE BEUDA 
 
 27 
 
@@ -1063,7 +1036,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 30 -->
 
-AJUNTAMENT DE BEUDA 
 
 28 
 
@@ -1111,7 +1083,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 31 -->
 
-AJUNTAMENT DE BEUDA 
 
 29 
 
@@ -1171,7 +1142,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 32 -->
 
-AJUNTAMENT DE BEUDA 
 
 30 
 
@@ -1187,7 +1157,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 33 -->
 
-AJUNTAMENT DE BEUDA 
 
 31 
 
@@ -1197,7 +1166,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 34 -->
 
-AJUNTAMENT DE BEUDA 
 
 32 
 
@@ -1205,7 +1173,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 35 -->
 
-AJUNTAMENT DE BEUDA 
 
 33 
 
@@ -1216,7 +1183,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 36 -->
 
-AJUNTAMENT DE BEUDA 
 
 34 
 
@@ -1225,7 +1191,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 37 -->
 
-AJUNTAMENT DE BEUDA 
 
 35 
 
@@ -1234,7 +1199,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 38 -->
 
-AJUNTAMENT DE BEUDA 
 
 36 
 
@@ -1243,7 +1207,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 39 -->
 
-AJUNTAMENT DE BEUDA 
 
 37 
 
@@ -1252,7 +1215,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 40 -->
 
-AJUNTAMENT DE BEUDA 
 
 38 
 
@@ -1263,7 +1225,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 41 -->
 
-AJUNTAMENT DE BEUDA 
 
 39 
 
@@ -1272,7 +1233,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 42 -->
 
-AJUNTAMENT DE BEUDA 
 
 40 
 
@@ -1281,7 +1241,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 43 -->
 
-AJUNTAMENT DE BEUDA 
 
 41 
 
@@ -1292,7 +1251,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 44 -->
 
-AJUNTAMENT DE BEUDA 
 
 42 
 
@@ -1301,7 +1259,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 45 -->
 
-AJUNTAMENT DE BEUDA 
 
 43 
 
@@ -1310,7 +1267,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 46 -->
 
-AJUNTAMENT DE BEUDA 
 
 44 
 
@@ -1319,7 +1275,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 47 -->
 
-AJUNTAMENT DE BEUDA 
 
 45 
 
@@ -1330,7 +1285,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 48 -->
 
-AJUNTAMENT DE BEUDA 
 
 46 
 
@@ -1341,7 +1295,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 49 -->
 
-AJUNTAMENT DE BEUDA 
 
 47 
 
@@ -1350,7 +1303,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 50 -->
 
-AJUNTAMENT DE BEUDA 
 
 48 
 
@@ -1358,7 +1310,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 51 -->
 
-AJUNTAMENT DE BEUDA 
 
 49 
 
@@ -1368,7 +1319,6 @@ MP-POUM núm. 7/2026. Implantació d’un nou equipament públic i reestructurac
 
 <!-- pàgina 52 -->
 
-AJUNTAMENT DE BEUDA 
 
 50 
 

@@ -97,7 +97,6 @@ Atès que en relació a <u>l’instrument de planejament derivat  que se sotmet 
 
 Adaptar determinacions de l’actual figura de planejament a l’estat actual de l’activitat extractiva i de rebliment, alhora que preveure la finalització de les mateixes amb una integració major donada la major protecció ambiental assolit en l’àmbit a conseqüència de la declaració de Parc Natural de la Serra de Collserola. 
 
-MD2119 Pàg. 2 / 12
 
 <!-- pàgina 3 -->
 
@@ -135,7 +134,6 @@ Adaptar morfològicament la restauració a la realitat preexistent.
 
 L’Avanç de Modificació puntual del PEU de restauració i delimitació de la zona extractiva d’argiles del Papiol es desenvolupa en el marc de les determinacions del Pla General Metropolità aprovat definitivament en data 14 de juliol de 1976, i les seves posteriors modificacions, així com 
 
-MD2119 Pàg. 3 / 12
 
 <!-- pàgina 4 -->
 
@@ -155,7 +153,6 @@ el Pla territorial metropolità de Barcelona aprovat definitivament el 20 d’ab
 
 1. SITUACIÓ. FOTOPLÀ 1:20.000 1:10.000 
 
-MD2119 Pàg. 4 / 12
 
 <!-- pàgina 5 -->
 
@@ -191,7 +188,6 @@ MD2119 Pàg. 4 / 12
 
 5. RELACIÓ AMB ALTRES PLANS I PROGRAMES 
 
-MD2119 Pàg. 5 / 12
 
 <!-- pàgina 6 -->
 
@@ -271,7 +267,6 @@ MD2119 Pàg. 5 / 12
 
 8.1.1. ESPECIES PER LA RESTAURACIO 8.1.2. CONDICIONS D’EXPLOTACIO 
 
-MD2119 Pàg. 6 / 12
 
 <!-- pàgina 7 -->
 
@@ -281,7 +276,6 @@ PLÀNOLS
 
 -Ortofotomapa de situació (E/1:25.000) -Plànol Topogràfic d’ubicació (E/1.7500) -Ortofotomapa ubicació i Espais de Protecció (E/1:5.000) -Plànol topogràfic extractives (E/1:7.500) -Plànol topogràfic d’usos del sol (E/1:5.000) -Plànol Proposta Alternativa 1 (E/1:5.000) -Plànol Proposta Alternativa 2 (E/1:5.000) -Plànol Proposta Alternativa 3 (E/1:5.000) -Plànol Proposta Alternativa 4 (E/1:5.000) -Plànol Proposta Alternativa 5 (E/1:5.000) -Comparatiu simulació relleu estat actual i futur -Plànol etapes de restauració 
 
-MD2119 Pàg. 7 / 12
 
 <!-- pàgina 8 -->
 
@@ -334,7 +328,6 @@ La proposta s’articula en els següents àmbits d’actuació:
 
 <mark>Ja que el document es sotmet a aprovació inicial, d’acord amb l’article 73.2 de la Llei d’Urbanisme 1/2010, de 03 d’agost de 2010, i la seva modificació 3/2012, de 22 de febrer de</mark> 
 
-MD2119 Pàg. 8 / 12
 
 <!-- pàgina 9 -->
 
@@ -373,7 +366,6 @@ S’haurà de sol·licitar informes o consultes als següents agents:
 |Servei d'Avaluació i Restauració d'Activitats Extractives(Generalitat)|
 
 
-MD2119 Pàg. 9 / 12
 
 <!-- pàgina 10 -->
 
@@ -412,7 +404,6 @@ Atesa la proposta que ha estat formulada per l’òrgan instructor mitjançant l
 
 **Primer.-** Aprovar inicialment l’instrument de planejament derivat anomenat Modificació puntual del Pla especial urbanístic de restauració i delimitació de la zona extractiva d’Argiles del Papiol. 
 
-MD2119 Pàg. 10 / 12
 
 <!-- pàgina 11 -->
 
@@ -451,7 +442,6 @@ MD2119 Pàg. 10 / 12
 
 **Cinquè.-** Ordenar la publicació d’aquest acord al BOPB, al tauler d'anuncis de la Casa Consistorial i al web municipal amb l'obertura d'un termini de 45 dies hàbils d'exposició pública on es posarà de manifest l'expedient als interessats. 
 
-MD2119 Pàg. 11 / 12
 
 <!-- pàgina 12 -->
 
@@ -475,4 +465,3 @@ La documentació exposada, restarà a disposició de les persones interessades a
 
 Alfons Díaz Rodríguez SECRETARI **El Papiol, 22 de juliol de 2025** 
 
-MD2119 Pàg. 12 / 12

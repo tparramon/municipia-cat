@@ -135,8 +135,6 @@ CERTIFICADO
 
 Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 2 de 6
 
-Codi Validació: 4GRTPNAFZENRQFY TAFQ4DQ2NV4
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
 LS
 
@@ -190,10 +188,7 @@ pràctica i promoció esportiva de la caça en:
 
 Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 3 de 6
 
-Codi Validació: 4GRTPNAFZENRQFY TAFQ4DQ2NV4
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
-El
 
 Plaça de la Constitució, 1 08630. Abrera (Barcelona) : Tel 93 770 03 25 - informacioQabrera.cat - vvvvvv.abrera.cat
 
@@ -202,7 +197,6 @@ EEX XEl
 <!-- pàgina 4 -->
 
 EI Ajuntament
-El
 
 ii 'Abrer
 Un d'Abrera
@@ -254,12 +248,8 @@ CERTIFICADO
 
 Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 4 de 6
 
-Codi Validació: 4GRTPNAFZENRQFY TAFQ4DQ2NV4
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
-El
 
-EEX XEl
 
 <!-- pàgina 5 -->
 
@@ -319,12 +309,8 @@ CERTIFICADO
 
 Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 5 de 6
 
-Codi Validació: 4GRTPNAFZENRQFY TAFQ4DQ2NV4
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
-El
 
-EEX XEl
 
 <!-- pàgina 6 -->
 
@@ -361,10 +347,6 @@ CERTIFICADO
 
 Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 6 de 6
 
-Codi Validació: 4GRTPNAFZENRQFY TAFQ4DQ2NV4
-Verificació: https://ajuntamentabrera.eadministracio.cat/
 
-El
 
-EEX XEl
 

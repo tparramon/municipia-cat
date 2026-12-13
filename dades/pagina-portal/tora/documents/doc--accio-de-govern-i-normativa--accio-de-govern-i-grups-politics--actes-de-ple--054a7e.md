@@ -89,7 +89,6 @@ N **ombre de regidors presents durant la votació** : **8 Vots a favor: 8**
 
 **Acord:** Aprovar la proposta que tot seguit es transcriu, 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -117,7 +116,6 @@ _Atès l’anterior, es proposa al Ple de l’Ajuntament l’adopció dels segü
 
 **_TERCER.-_** _Notificar aquest acord als Serveis Territorials d’Ensenyament a Lleida i a la intervenció de l’Ajuntament.”_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -149,7 +147,6 @@ _2.1. La normativa aplicable és la següent:_
 
 _— Els articles 52.2.o, 234 i següents del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya._ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -187,7 +184,6 @@ Per tot l’exposat, es proposa al Ple l’adopció dels següents **ACORDS:**
 
 **TERCER.-** Sotmetre l’expedient al tràmit d’informació pública per un termini de trenta dies, mitjançant la publicació d’anuncis en el BOP, a l’e-tauler i al tauler d’anuncis de l’Ajuntament, a fi 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -213,7 +209,6 @@ _1.1.- Vista la memòria valorada de les obres de consolidació urgent i restaur
 
 _1.2.- Atès que aquesta actuació es té previst efectuar-la en 2 fases, a tal efecte s’ha redactat pels arquitectes Sra. Anna Feu i Jordana i el Sr. Carlos Godoy Bregolat, de la societat “FEU I GODOY ARQUITECTES, SLP, la memòria valorada per la connectivitat i accés a l’espai sobre muralla a través de la Plaça Jaume Coberó, de Torà” amb un pressupost d’execució per contracta de 51.588,37 € més iva , fent un total de 62.421,81 € amb iva inclòs. I el projecte reduït denominat “Actuacions d’urgència per a l’estabilitat i la seguretat del tram de muralla del carrer Llanera, a Torà”, redactat pels arquitectes la Sra. Anna Feu i Jordana i el Sr. Carlos Godoy Bregolat, de la_ 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -249,7 +244,6 @@ _Atès tot l’exposat, es proposa al Ple, l’adopció dels següents_ **_ACORD
 
 **Intervencions:** En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d’abril, pel què s’aprova el text refós de la Llei Municipal i de Règim Local de Catalunya (TRLMRLC), es fa constar que el resum de les intervencions i opinions emeses és el següent: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -291,7 +285,6 @@ De conformitat amb el que estableix l’article 42 del Reglament d'Organització
 |182/2019|27/09/2019|Convocatòria JGL 02/10/2019|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -322,7 +315,6 @@ De conformitat amb el que estableix l’article 42 del Reglament d'Organització
 
 **Intervencions:** En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d’abril, pel què s’aprova el text refós de la Llei Municipal i de Règim Local de Catalunya (TRLMRLC), es fa constar que el resum de les intervencions i opinions emeses és el següent: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -360,7 +352,6 @@ La Sra. Secretària li respon que és perquè no s’havia fet encara cap sessi�
 
 - El Sr. Joan CLOSA VILADRICH, regidor del grup municipal d’Esquerra Republicana de Catalunya – Acord Municipal (ERC-AM) i responsable de l’àrea li respon que ho esbrinarà. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -394,5 +385,4 @@ Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU
 
 Essent les 23:15 h  es donen per finalitzades les intervencions dels regidors. 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 

@@ -109,7 +109,6 @@ JOAN CARLES RODRÍGUEZ Il CASADEVALL (25/04/2022 09:07)
 
 <!-- pàgina 2 -->
 
-Consell Comarcal GD d'Osona
 
 7. En general l'aprovació del Pla i l'establiment del règim de cooperació i delegació s'enquadren en la
 Llei 4/1997, de 20 de maig de Protecció Civil de Catalunya, així com en el Decret Legislatiu 2/2003,
@@ -169,15 +168,11 @@ Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
 
-08500 Vic
 
-Tel. 93 883 22 12
-informa(iccosona.cat
 vnnr.ccosona. cat
 
 <!-- pàgina 3 -->
 
-Consell Comarcal GD d'Osona
 
 b. Correspon a l'Ajuntament de Vidrà
 
@@ -235,15 +230,10 @@ Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
 
-08500 Vic
 
-Tel. 93 883 22 12
-informa(iccosona.cat
-vnnr.ccosona. cat
 
 <!-- pàgina 4 -->
 
-Consell Comarcal GD d'Osona
 
 censats al municipi i la quantitat corresponent a les despeses indirectes, corresponent-li un import
 total anual de 625,4 euros, segons el detall de la taula de l'Annex I.
@@ -295,17 +285,12 @@ Catalunya, per la normativa en matèria de Protecció civil i la resta de normat
 Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
-08500 Vic
 
-Tel. 93 883 22 12
 
-informa(iccosona.cat
 
-vnnr.ccosona. cat
 
 <!-- pàgina 5 -->
 
-Consell Comarcal GD d'Osona
 
 materialment aplicable a l'objecte del Conveni i, subsidiàriament, per les normes generals
 administratives que resultin d'aplicació.
@@ -344,8 +329,4 @@ Edifici El Sucre
 
 C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
 
-08500 Vic
 
-Tel. 93 883 22 12
-informa(iccosona.cat
-vnnr.ccosona. cat

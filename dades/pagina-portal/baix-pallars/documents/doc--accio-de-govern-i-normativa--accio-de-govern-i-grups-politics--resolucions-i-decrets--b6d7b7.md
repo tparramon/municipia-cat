@@ -166,9 +166,7 @@ Uri de validació
 
 hitos.//simplifica.diputaciolleida,es/validador/verificadorfirma,. asp2NodeAbsisini- 186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 3 -->
 
@@ -237,13 +235,10 @@ Codi Segur de Validació
 
 8f9045e916974568981324b40C901cC70001
 
-Uri de validació
 
 https://simplifica. diputaciolleida es/validador/verificadorfirma. asp2NodeAbsisini- 186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 4 -->
 
@@ -251,7 +246,6 @@ Origen: Origen administració Estat d'elaboració: Original
 
 Signatura 1de1
 
-David Saro Arroyo
 
 Ajuntament de Baix Pallars
 
@@ -312,20 +306,16 @@ Codi Segur de Validació
 
 8(904529f6974568981324b4bC901C70001
 
-Uri de validació
 
 https://simplifica.diputaciolleida. es/validador/verificadorfirma.asp2NodeAbsisini-186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 5 -->
 
 (18/09/2020 ÍTINENT D'ALCALDIA
 
 Signatura 1 de 1
-David Saro Arroyo
 
 Ajuntament de Baix Pallars
 
@@ -390,7 +380,5 @@ Url de validació
 
 https://simplifica. diputaciolleida es/validador/verificadorfirma. asp 2NodeAbsisini-186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 

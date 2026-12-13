@@ -85,7 +85,6 @@ Doc.original signat per: Document electrònic garantit amb signatura electrònic
 **Ajuntament de Municipi1** 
 
 
-Generalitat de Catalunya **Departament d’Educació** 
 
 tal d’assegurar el benestar i la seguretat dels infants. 
 
@@ -126,7 +125,6 @@ Document electrònic garantit amb signatura electrònica. Podeu verificar la sev
 
 <!-- pàgina 4 -->
 
-Generalitat de Catalunya **Departament d’Educació** 
 
 **Ajuntament de Municipi1** 
 
@@ -161,7 +159,6 @@ Doc.original signat per: Document electrònic garantit amb signatura electrònic
 
 <!-- pàgina 5 -->
 
-Generalitat de Catalunya **Departament d’Educació** 
 
 **Ajuntament de Municipi1** 
 

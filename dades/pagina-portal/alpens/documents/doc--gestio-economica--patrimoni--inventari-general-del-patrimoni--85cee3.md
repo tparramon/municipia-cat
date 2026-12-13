@@ -52,7 +52,6 @@ Data obtenció 09/03/2026 Pàg. 1
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
 Data obtenció 09/03/2026 Pàg. 2 
 
@@ -117,9 +116,7 @@ Data obtenció 09/03/2026 11:50 Pàg. 3
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
-Data obtenció 09/03/2026 11:50 Pàg. 4 
 
 **LLIBRE** 
 
@@ -151,9 +148,7 @@ Data obtenció 09/03/2026 11:50 Pàg. 4
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
-Data obtenció 09/03/2026 11:50 Pàg. 5 
 
 **LLIBRE** 
 
@@ -187,7 +182,6 @@ Data obtenció 09/03/2026 11:50 Pàg. 5
 
 # **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 09/03/2026 11:50 Pàg. 6 
 
 **LLIBRE** 
 
@@ -219,9 +213,7 @@ Data obtenció 09/03/2026 11:50 Pàg. 6
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
-Data obtenció 09/03/2026 11:50 Pàg. 7 
 
 **LLIBRE** 
 
@@ -250,9 +242,7 @@ Data obtenció 09/03/2026 11:50 Pàg. 7
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
-Data obtenció 09/03/2026 11:50 Pàg. 8 
 
 **LLIBRE** 
 
@@ -285,7 +275,6 @@ Data obtenció 09/03/2026 11:50 Pàg. 8
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
 Pàg. 
 
@@ -325,7 +314,6 @@ Pàg.
 
 # **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 09/03/2026 11:50 Pàg. 10 
 
 **LLIBRE A** 
 
@@ -355,7 +343,6 @@ Data obtenció 09/03/2026 11:50 Pàg. 10
 
 # **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
 Data obtenció 09/03/2026 Pàg. 11 
 
@@ -379,9 +366,7 @@ Data obtenció 09/03/2026 Pàg. 11
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
-Data obtenció 09/03/2026 11:50 Pàg. 12 
 
 **LLIBRE** 
 
@@ -414,7 +399,6 @@ Data obtenció 09/03/2026 11:50 Pàg. 12
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
 Data obtenció 09/03/2026 Pàg. 13 
 
@@ -452,7 +436,6 @@ Data obtenció 09/03/2026 Pàg. 13
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
 Data obtenció 09/03/2026 Pàg. 14 
 
@@ -523,7 +506,6 @@ Data obtenció 09/03/2026 Pàg. 15
 
 # **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 09/03/2026 11:50 Pàg. 16 
 
 **LLIBRE** 
 
@@ -556,9 +538,7 @@ Data obtenció 09/03/2026 11:50 Pàg. 16
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
-Data obtenció 09/03/2026 11:50 Pàg. 17 
 
 **LLIBRE** 
 
@@ -592,9 +572,7 @@ Data obtenció 09/03/2026 11:50 Pàg. 17
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
-Data obtenció 09/03/2026 11:50 Pàg. 18 
 
 **LLIBRE** 
 
@@ -627,7 +605,6 @@ Data obtenció 09/03/2026 11:50 Pàg. 18
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
 Data obtenció 09/03/2026 Pàg. 19 
 
@@ -662,7 +639,6 @@ Data obtenció 09/03/2026 Pàg. 19
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
 09/03/2026 11:50 
 
@@ -702,9 +678,7 @@ Pàg. 20
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
-Data obtenció 09/03/2026 11:50 Pàg. 21 
 
 **LLIBRE** 
 
@@ -737,9 +711,7 @@ Data obtenció 09/03/2026 11:50 Pàg. 21
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
-Data obtenció 09/03/2026 11:50 Pàg. 22 
 
 **LLIBRE** 
 
@@ -775,7 +747,6 @@ Data obtenció 09/03/2026 11:50 Pàg. 22
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
 09/03/2026 11:50 
 
@@ -812,9 +783,7 @@ Pàg. 23
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
-Data obtenció 09/03/2026 11:50 Pàg. 24 
 
 **LLIBRE** 
 
@@ -847,7 +816,6 @@ Data obtenció 09/03/2026 11:50 Pàg. 24
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
 09/03/2026 11:50 
 
@@ -880,7 +848,6 @@ Pàg. 25
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
 09/03/2026 11:50 
 
@@ -918,9 +885,7 @@ Pàg. 26
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
-Data obtenció 09/03/2026 11:50 Pàg. 27 
 
 **LLIBRE** 
 
@@ -956,7 +921,6 @@ Data obtenció 09/03/2026 11:50 Pàg. 27
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
 09/03/2026 11:50 
 
@@ -995,9 +959,7 @@ Pàg. 28
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
-Data obtenció 09/03/2026 11:50 Pàg. 29 
 
 **LLIBRE** 
 
@@ -1031,9 +993,7 @@ Data obtenció 09/03/2026 11:50 Pàg. 29
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
-Data obtenció 09/03/2026 11:50 Pàg. 30 
 
 **LLIBRE** 
 
@@ -1071,9 +1031,7 @@ Data obtenció 09/03/2026 11:50 Pàg. 30
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
-Data obtenció 09/03/2026 11:50 Pàg. 31 
 
 **LLIBRE** 
 
@@ -1110,9 +1068,7 @@ Data obtenció 09/03/2026 11:50 Pàg. 31
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
-Data obtenció 09/03/2026 11:50 Pàg. 32 
 
 **LLIBRE** 
 
@@ -1148,9 +1104,7 @@ Data obtenció 09/03/2026 11:50 Pàg. 32
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
-Data obtenció 09/03/2026 11:50 Pàg. 33 
 
 **LLIBRE** 
 
@@ -1185,7 +1139,6 @@ Data obtenció 09/03/2026 11:50 Pàg. 33
 
 # **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 09/03/2026 11:50 Pàg. 34 
 
 ## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -1216,9 +1169,7 @@ Data obtenció 09/03/2026 11:50 Pàg. 34
 
 **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
-Data obtenció 09/03/2026 11:50 Pàg. 35 
 
 **LLIBRE** 
 
@@ -1254,7 +1205,6 @@ Data obtenció 09/03/2026 11:50 Pàg. 35
 
 # **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
 09/03/2026 11:50 
 
@@ -1284,7 +1234,6 @@ Pàg. 36
 
 # **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 09/03/2026 11:50 Pàg. 37 
 
 **LLIBRE** 
 
@@ -1306,7 +1255,6 @@ Data obtenció 09/03/2026 11:50 Pàg. 37
 
 # **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 09/03/2026 11:50 Pàg. 38 
 
 ## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -1326,7 +1274,6 @@ Data obtenció 09/03/2026 11:50 Pàg. 38
 
 # **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 09/03/2026 11:50 Pàg. 39 
 
 ## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
 
@@ -1376,7 +1323,6 @@ Data obtenció 09/03/2026 Pàg. 1
 
 # **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 09/03/2026 11:53 Pàg. 2 
 
 **LLIBRE** 
 
@@ -1394,7 +1340,6 @@ Data obtenció 09/03/2026 11:53 Pàg. 2
 
 # **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 
 
 09/03/2026 11:54 
 
@@ -1418,7 +1363,6 @@ Pàg. 1
 
 # **<mark>0040-Ajuntament d´Alpens</mark>** 
 
-Data obtenció 09/03/2026 11:54 Pàg. 2 
 
 ## **LLIBRE E LIBRO E: LOS CEDIDOS A OTRAS ADM. O PARTICULARES PERO REVERT** 
 

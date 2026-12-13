@@ -86,8 +86,6 @@ Per obtenir la condició de beneficiari caldrà complir els requisits establerts
 2/11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Marina Rojals - DNI ** (TCAT) el dia 14/10/2026 a les 14:58:01
 ```
 
 <!-- pàgina 3 -->
@@ -131,8 +129,6 @@ Podran ser subvencionables les despeses directament relacionades amb el desenvol
 3/11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Marina Rojals - DNI ** (TCAT) el dia 14/10/2026 a les 14:58:01
 ```
 
 <!-- pàgina 4 -->
@@ -182,8 +178,6 @@ Quantia màxima de la subvenció:
 4/11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Marina Rojals - DNI ** (TCAT) el dia 14/10/2026 a les 14:58:01
 ```
 
 <!-- pàgina 5 -->
@@ -227,8 +221,6 @@ La sol·licitud s’haurà d’acompanyar, com a mínim, de la documentació seg
 5/11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Marina Rojals - DNI ** (TCAT) el dia 14/10/2026 a les 14:58:01
 ```
 
 <!-- pàgina 6 -->
@@ -272,8 +264,6 @@ Quan el cost efectiu de l’actuació subvencionada sigui inferior a l’import 
 6/11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Marina Rojals - DNI ** (TCAT) el dia 14/10/2026 a les 14:58:01
 ```
 
 <!-- pàgina 7 -->
@@ -311,8 +301,6 @@ L’Ajuntament de la Palma d’Ebre tractarà la informació facilitada pels sol
 7/11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Marina Rojals - DNI ** (TCAT) el dia 14/10/2026 a les 14:58:01
 ```
 
 <!-- pàgina 8 -->
@@ -352,8 +340,6 @@ El consentiment atorgat per a una finalitat específica podrà ser retirat en qu
 8/11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Marina Rojals - DNI ** (TCAT) el dia 14/10/2026 a les 14:58:01
 ```
 
 <!-- pàgina 9 -->
@@ -393,8 +379,6 @@ Les subvencions concedides a l’empara d’aquesta ordenança seran objecte de 
 9/11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Marina Rojals - DNI ** (TCAT) el dia 14/10/2026 a les 14:58:01
 ```
 
 <!-- pàgina 10 -->
@@ -426,8 +410,6 @@ Contra la present resolució, per tractar-se d'un acte administratiu de tràmit,
 10/11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Marina Rojals - DNI ** (TCAT) el dia 14/10/2026 a les 14:58:01
 ```
 
 <!-- pàgina 11 -->
@@ -441,7 +423,5 @@ La Palma d'Ebre, a data de la signatura electrònica
 11/11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Marina Rojals - DNI ** (TCAT) el dia 14/10/2026 a les 14:58:01
 ```
 

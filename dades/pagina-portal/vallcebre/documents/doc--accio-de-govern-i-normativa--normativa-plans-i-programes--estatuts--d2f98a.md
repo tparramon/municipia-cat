@@ -71,9 +71,7 @@ http://www.gencat.cat/dogc
 
 2/17 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6877 - 22.5.2015 
 
 CVE-DOGC-A-15134001-2015 
 
@@ -129,19 +127,14 @@ L’article 29 queda redactat de la següent manera:
 
 29.3 Les bases d'execució del pressupost regularan la gestió pressupostària pel que fa, entre d'altres, a les competències per a l'autorització o disposició de despeses, als dipòsits del fons i persones autoritzades per al seu moviment i a l'operatòria en pagaments. Tots els actes, documents i expedients de l’Administració del Consorci i de totes les entitats depenents d’aquest, amb independència de la seva naturalesa jurídica, de la que se’n derivin drets i obligacions de contingut econòmic estaran subjectes al control i la fiscalització interna per la 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/17 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6877 - 22.5.2015 
 
 CVE-DOGC-A-15134001-2015 
 
@@ -203,19 +196,14 @@ e) Quan les finalitats estatutàries hagin estat complertes.
 
 33.6. Les entitats consorciades podran acordar, amb les majories exigides per aquests Estatuts, la cessió global d’actius i passius a una altra entitat jurídicament adequada amb la finalitat de mantenir la continuïtat de l’activitat i poder així aconseguir els objectius del Consorci”. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/17 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6877 - 22.5.2015 
 
 CVE-DOGC-A-15134001-2015 
 
@@ -253,19 +241,14 @@ El Consorci és una entitat pública de caràcter associatiu amb personalitat ju
 
 2.2 Entitats locals catalanes de caràcter territorial que hagin expressat la seva voluntat d'integrar-se en el Consorci. En aquest sentit podran formar part del Consorci: les Diputacions provincials catalanes, els Consell 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/17 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6877 - 22.5.2015 
 
 CVE-DOGC-A-15134001-2015 
 
@@ -311,19 +294,14 @@ b) La tributària, referida exclusivament a l'establiment de preus públics, tax
 
 c) La de programació i planificació. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 6 -->
 
 6/17 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6877 - 22.5.2015 
 
 CVE-DOGC-A-15134001-2015 
 
@@ -375,19 +353,14 @@ h) Representar i coordinar la participació dels ens locals catalans en el Conso
 
 i) Establir relacions de col·laboració amb altres entitats públiques no consorciades per a la realització d’actuacions d’interès públic, d’acord amb allò disposat en l’article 7. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 7 -->
 
 7/17 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6877 - 22.5.2015 
 
 CVE-DOGC-A-15134001-2015 
 
@@ -437,19 +410,14 @@ TÍTOL II - Òrgans de govern
 
 - El Consell d’Administració. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 8 -->
 
 8/17 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6877 - 22.5.2015 
 
 CVE-DOGC-A-15134001-2015 
 
@@ -495,19 +463,14 @@ De l'Assemblea general
 
 Article 13 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 9 -->
 
 9/17 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6877 - 22.5.2015 
 
 CVE-DOGC-A-15134001-2015 
 
@@ -579,19 +542,14 @@ b) Tretze (13) electes locals corresponents a l’àmbit territorial de la demar
 
 c) Dotze (12) electes locals corresponents a l’àmbit territorial de la demarcació Barcelona-Besòs, segons la 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 10 -->
 
 10/17 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6877 - 22.5.2015 
 
 CVE-DOGC-A-15134001-2015 
 
@@ -659,19 +617,14 @@ Quan ho decideixi la majoria del Consell d’Administració.
 
 15.3. La convocatòria de les sessions de l'Assemblea general es farà per escrit amb el corresponent ordre del dia i es notificarà a cadascun dels representants dels membres del Consorci amb una antelació mínima de quinze dies. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 11 -->
 
 11/17 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6877 - 22.5.2015 
 
 CVE-DOGC-A-15134001-2015 
 
@@ -725,19 +678,14 @@ Mentre no s’integri l’AMB, l’esmentat 10% serà distribuït entre la repre
 
 Article 17 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 12 -->
 
 12/17 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6877 - 22.5.2015 
 
 CVE-DOGC-A-15134001-2015 
 
@@ -793,19 +741,14 @@ El Consell d’Administració del Consorci estarà format per un mínim de 16 i 
 
 - Tindran també la condició de membres del Consell d’Administració amb veu però sense vot, el Director 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 13 -->
 
 13/17 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6877 - 22.5.2015 
 
 CVE-DOGC-A-15134001-2015 
 
@@ -865,19 +808,14 @@ d) Ordenar la publicació dels acords del Consorci, executar i fer complir els a
 
 e) L'exercici de les atribucions que li deleguin l'Assemblea general i el Consell d’Administració en matèries de les seves respectives competències. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 14 -->
 
 14/17 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6877 - 22.5.2015 
 
 CVE-DOGC-A-15134001-2015 
 
@@ -929,19 +867,14 @@ b) Assumir la representació del Consorci quan no sigui exercida per la Presidè
 
 c) Autoritzar i disposar la despesa i reconèixer obligacions dins dels límits de la delegació que li atorgui el 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 15 -->
 
 15/17 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6877 - 22.5.2015 
 
 CVE-DOGC-A-15134001-2015 
 
@@ -997,19 +930,14 @@ c) Subvencions, ajudes i donatius.
 
 - e) Qualssevol altres que puguin correspondre al Consorci d'acord amb les lleis. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 16 -->
 
 16/17 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6877 - 22.5.2015 
 
 CVE-DOGC-A-15134001-2015 
 
@@ -1049,19 +977,14 @@ b) Per la concertació de qualsevol operació financera, tals com préstecs, cr�
 
 TÍTOL IV - Procediment de modificació dels Estatuts. Separació i dissolució del Consorci 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 
 <!-- pàgina 17 -->
 
 17/17 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 6877 - 22.5.2015 
 
 CVE-DOGC-A-15134001-2015 
 
@@ -1115,9 +1038,6 @@ j) Quan les finalitats estatutàries hagin estat complertes.
 
 (15.134.001) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-http://www.gencat.cat/dogc
 

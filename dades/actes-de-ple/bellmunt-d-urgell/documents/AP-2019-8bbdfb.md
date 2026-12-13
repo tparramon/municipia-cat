@@ -89,7 +89,6 @@ Objecte del contracte: MILLORA DE CLAVEGUERAM, AIGUA POTABLE I PAVIMENTACIÓ DE 
 
 Procediment de contractació: obert Tipus de Tramitació: ordinària Codi CPV: 45233252-0 Pressupost base de licitació IVA exclòs: IVA%: 11.354,12 € 54.067,26 € Pressupost base de licitació IVA inclòs: 65.421,38 € 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 3 -->
 
@@ -127,7 +126,6 @@ Vuitè.- Que s’accepten les ajudes incloses en el Programa del Pla Extraordina
 
 Que el projecte tècnic corresponent s’adapta a les normatives urbanístiques vigents, s’ha sotmès a la tramitació reglamentària i s’ha aprovat amb caràcter definitiu. 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 4 -->
 
@@ -196,7 +194,6 @@ L’article 21 de la Llei orgànica 2/2012, 27 d’abril, estableix que les enti
 
 L’aprovació d’aquest expedient es competència del Ple de la corporació i hi són d’aplicació les mateixes normes sobre informació, reclamacions i publicitat previstes en l’article 169 del RDL 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les hisendes locals, per a l’aprovació del pressupost. 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 6 -->
 
@@ -234,7 +231,6 @@ Atès la següent moció presentada per la senyora alcaldessa:
 
 _L’1 d’octubre de 2017 Catalunya va votar en Referèndum sobre el seu futur polític. Tot i els innombrables impediments polítics, jurídics i la violència exercida pels cossos de seguretat, més de dos milions de persones, en un acte de dignitat, van poder exercir el seu vot, de forma clarament majoritària a favor de la creació d’un nou Estat. El dret a decidir, reconegut per a tots els pobles del món en els Tractats Internacionals, es va imposar davant un Estat repressor i actuant amb fets antidemocràtics._ 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 7 -->
 
@@ -256,7 +252,6 @@ _<mark>Atès que el nou executiu espanyol també ha estat incapaç de buscar una
 
 _<mark>Atès que les peticions de presó i multes per part de la Fiscalia i l’Advocacia de l’Estat reflecteixen un caràcter venjatiu, de càstig i d’escarment contra aquells que defensen unes idees polítiques diferents a les dels que proclamen la ‘unidad de España’.</mark>_ 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 8 -->
 
@@ -286,7 +281,6 @@ _<mark>Sisè.- Donar trasllat d’aquesta moció al Parlament de Catalunya, i ta
 
 <mark>Tercer.- Denunciar la manca de separació de poders a l’Estat espanyol i la manipulació de la realitat, per crear un relat que es basa en la violència que no va existir mai en tots els actes i manifestacions cíviques i pacífiques dels catalans.</mark> 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 9 -->
 
@@ -318,7 +312,6 @@ _El període mig pagament definit en aquest reial decret mesura l’endarrerimen
 
 _El període mig de pagament mesurat amb criteris estrictament econòmics pot prendre valor negatiu si l’Administració abona abans de que hagin passat trenta dies naturals des de la presentació de les factures o certificacions d’obra, segons correspongui._ 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 10 -->
 
@@ -352,7 +345,6 @@ _La Llei 15/2010 de 5 de juliol, de modificació de la Llei 3/2004, de 29 de des
 
 _L’article 12 de la Llei 25/2013, de 27 de desembre, d'impuls de la factura electrònica i creació del registre comptable de factures en el sector públic._ 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net
 
 <!-- pàgina 11 -->
 
@@ -396,4 +388,3 @@ La Secretària-interventora (SAT),
 
 La Secretària-interventora (SAT), Vist i plau SONIA VALERO Firmado digitalmente por SONIA VALERO Anna Cornellana Martí Firmado digitalmente por Anna L’Alcaldessa, DENCAS - DNI DENCAS - DNI 37331899R (SIG) - DNI 47687615J (AUT) Cornellana Martí - DNI 47687615J (AUT) Fecha: 2019.05.02 10:33:41 +02'00' 37331899R (SIG) Fecha: 2019.05.02 10:34:12 +02'00' Anna Cornellana Martí Sònia Valero Dencas 
 
-Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 436. Fax: 973 610 436 Email: ajuntament@bellmunt.ddl.net

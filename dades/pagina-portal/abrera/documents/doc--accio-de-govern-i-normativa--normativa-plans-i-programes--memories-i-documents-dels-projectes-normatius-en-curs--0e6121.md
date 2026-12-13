@@ -76,9 +76,7 @@ L’aprovació del nou reglament és necessària per tal de regular l’adjudica
 
 <!-- pàgina 3 -->
 
-Processos participatius en tràmit - Ajuntament d\'Abrera 
 
-https://www.seu-e.cat/ca/web/abrera/govern-obert-i-transparencia/partic... 
 
 L’objectiu del nou reglament serà establir el règim jurídic de les llicències d’ocupació temporal sobre els horts de Can Morral del Riu. 
 
@@ -108,15 +106,12 @@ No es plantegen solucions alternatives més enllà de l’aprovació del present
 
 27-06-2024 18-07-2024 ► ► Actualització: 27/06/2024 | Font: Propi ens <u>Veus algun error en aquesta pàgina?</u> Darrera actualització: 27/06/2024  Font: Propi ens. Llei de Transparència 19/2014 (catalana): Article 9. Apartat 1. Punt l. ITA 2017: Indicador 36. Infoparticipa 2023: 
 
-2 de 4 
 
 27/06/2024, 15:27
 
 <!-- pàgina 4 -->
 
-Processos participatius en tràmit - Ajuntament d\'Abrera 
 
-https://www.seu-e.cat/ca/web/abrera/govern-obert-i-transparencia/partic... 
 
 Indicador 44,45,46,47. Infoparticipa 2022: Indicador 46,47. Infoparticipa 2021: Indicador 44,45. Infoparticipa 2020: Indicador 46, 47. Infoparticipa 2019: Indicador 44, 45. Infoparticipa 2017: Indicador 50. Infoparticipa 2016: Indicador 50. Classi cació documental:  Acció i òrgans de govern  Participació ciutadana Freqüencia actualització requerida: En disposar de noves dades, o per defecte mensualment 
 
@@ -138,7 +133,6 @@ Les diverses formes de contactar amb el teu ajuntament.
 <u>Els teus drets (https://www.seu-e.cat/ca/web/abrera/tramits-i-gestions/els-teus-drets) Política de privacitat (https://www.seu-e.cat/ca/web/abrera/tramits-i-gestions/politica-de-privacitat)</u> 
 
 
-3 de 4 
 
 27/06/2024, 15:27
 

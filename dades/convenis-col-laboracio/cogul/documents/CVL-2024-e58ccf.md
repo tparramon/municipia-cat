@@ -100,10 +100,7 @@ Pàgina 1 de 6
 
 <!-- pàgina 2 -->
 
-MI Generalitat
-XU de Catalunya
 
-GENERALITAT DE CATALUNYA
 
 is
 ( ) ES Ó€- Ajuntament de Consell Comarcal
@@ -169,14 +166,10 @@ Antoni Josep Villas Miranda CODI SEGUR DE VERIFICACIÓ
 
 19/09/2024
 
-Pàgina 2 de 6
 
 <!-- pàgina 3 -->
 
-MI Generalitat
-XU de Catalunya
 
-GENERALITAT DE CATALUNYA
 
 N ES Ó€- Ajuntament de Consell Comarcal
 J ncia ana i
@@ -239,13 +232,9 @@ Maria dels Angels Julià Monné Original electrònic / Còpia electrònica autè
 Antoni Josep Villas Miranda
 19/09/2024
 
-CODI SEGUR DE VERIFICACIÓ
-Pàgina 3 de 6
 
 <!-- pàgina 4 -->
 
-MI Generalitat
-XU de Catalunya
 
 is
 ( ) ES Ó€- Ajuntament de Consell Comarcal
@@ -295,7 +284,6 @@ e Vetllar per la seguretat dels béns patrimonials i per mantenir en bon estat e
 l'entorn del Conjunt rupestre i del Centre d'acollida i d'interpretació de la Roca dels
 Moros.
 
-GENERALITAT DE CATALUNYA
 
 e Collaborar activament amb l'Agència Catalana del Patrimoni Cultural en la
 implementació del projecte Els Ulls de la Història al Centre d'Acollida i d'Interpretació de
@@ -318,14 +306,10 @@ Antoni Josep Villas Miranda CODI SEGUR DE VERIFICACIÓ
 
 19/09/2024
 
-Pàgina 4 de 6
 
 <!-- pàgina 5 -->
 
-MI Generalitat
-XU de Catalunya
 
-GENERALITAT DE CATALUNYA
 
 is
 ( ) ES Ó€- Ajuntament de Consell Comarcal
@@ -398,19 +382,14 @@ Mara sets P ngels Julià Monné Original electrònic / Còpia electrònica autè
 Antoni Josep Villas Miranda
 19/09/2024
 
-CODI SEGUR DE VERIFICACIÓ
 
 Data creació còpia:
 14/07/2025 11:44:27
 
-Pàgina 5 de 6
 
 <!-- pàgina 6 -->
 
-MI Generalitat
-XU de Catalunya
 
-GENERALITAT DE CATALUNYA
 
 id
 í I ) Conrad de Catalunye Ajuntament de
@@ -460,6 +439,4 @@ Original electrònic / Còpia electrònica autèntica
 Data creació còpia:
 14/07/2025 11:44:27
 
-CODI SEGUR DE VERIFICACIÓ
 
-Pàgina 6 de 6

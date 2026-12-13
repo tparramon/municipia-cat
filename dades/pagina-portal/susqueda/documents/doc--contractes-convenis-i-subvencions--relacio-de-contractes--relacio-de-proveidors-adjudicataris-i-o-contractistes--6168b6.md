@@ -59,7 +59,6 @@ Relació de proveïdors Exercici 2021.
 
 22/02/2022 
 
-Relació de proveïdors Exercici 2021. 
 
 |E2021000921|Aquadirect Blue Planet SL|B62117783|39,93 € Lloguer font juliol.|
 |---|---|---|---|
@@ -101,7 +100,6 @@ Relació de proveïdors Exercici 2021.
 
 22/02/2022 
 
-Relació de proveïdors Exercici 2021. 
 
 |E2021000515|ASAL 2019 SC|J55350557|1.461,08 € Honoraris març.|
 |---|---|---|---|
@@ -143,7 +141,6 @@ Relació de proveïdors Exercici 2021.
 
 22/02/2022 
 
-Relació de proveïdors Exercici 2021. 
 
 |E2021001199|Bruna Harster Boada|***4040**|629,00 € 50% Cadires per obsequiar els jubilats.|
 |---|---|---|---|
@@ -185,7 +182,6 @@ Relació de proveïdors Exercici 2021.
 
 22/02/2022 
 
-Relació de proveïdors Exercici 2021. 
 
 |E2021000040|Comercia Global Payments|B65466997|18,00 € Serveis adquirència 12/2020.|
 |---|---|---|---|
@@ -227,7 +223,6 @@ Relació de proveïdors Exercici 2021.
 
 22/02/2022 
 
-Relació de proveïdors Exercici 2021. 
 
 |E2021001098|Consell Comarcal de la Selva|P6700002F|9,73 € Conveni administratiu benestar social agost.|
 |---|---|---|---|
@@ -269,7 +264,6 @@ Relació de proveïdors Exercici 2021.
 
 22/02/2022 
 
-Relació de proveïdors Exercici 2021. 
 
 |E2021000538|Consell Comarcal de la Selva|P6700002F|9,73 € Quota administratiu benestar social març.|
 |---|---|---|---|
@@ -311,7 +305,6 @@ Relació de proveïdors Exercici 2021.
 
 22/02/2022 
 
-Relació de proveïdors Exercici 2021. 
 
 |E2021001153|David Vila Ligero|***3593**|1.484,00 € Serveis consultoria setembre.|
 |---|---|---|---|
@@ -353,7 +346,6 @@ Relació de proveïdors Exercici 2021.
 
 22/02/2022 
 
-Relació de proveïdors Exercici 2021. 
 
 |E2021001116|Endesa Energía SAU|A81948077|65,22 € Consum 17/07-12/09.|
 |---|---|---|---|
@@ -395,7 +387,6 @@ Relació de proveïdors Exercici 2021.
 
 22/02/2022 
 
-Relació de proveïdors Exercici 2021. 
 
 |E2021000603|Energía XXI Comercializadora de referéncia SL|B82846825|103,70 € Consum 12/04-10/05.|
 |---|---|---|---|
@@ -437,7 +428,6 @@ Relació de proveïdors Exercici 2021.
 
 22/02/2022 
 
-Relació de proveïdors Exercici 2021. 
 
 |E2021000974|FABRICA NACIONAL DE MONEDA Y TIMBRE - REA|L CASA DE LA MONEDA|16,94 € Renovació certificat representant persona jurídica.|
 |---|---|---|---|
@@ -479,7 +469,6 @@ Relació de proveïdors Exercici 2021.
 
 22/02/2022 
 
-Relació de proveïdors Exercici 2021. 
 
 |E2021000786|Hermes Comunicacions, SA|A17374547|517,60 € Subscripció 29/06/2021 a 28/06/2022.|
 |---|---|---|---|
@@ -521,7 +510,6 @@ Relació de proveïdors Exercici 2021.
 
 22/02/2022 
 
-Relació de proveïdors Exercici 2021. 
 
 |E2021001196|Jardineria Joan Casas SL|B17525312|394,22 € Treballs adequació cementiri Sant Martí sacalm.|
 |---|---|---|---|
@@ -563,7 +551,6 @@ Relació de proveïdors Exercici 2021.
 
 22/02/2022 
 
-Relació de proveïdors Exercici 2021. 
 
 |E2021001482|Miguel Angel Santos Mendez|***0158**|349,69 € Quota anual suport monopuesto.|
 |---|---|---|---|
@@ -605,7 +592,6 @@ Relació de proveïdors Exercici 2021.
 
 22/02/2022 
 
-Relació de proveïdors Exercici 2021. 
 
 |E2021000355|Oliveras Derivats i Materials SLU|B17606625|244,69 € Compra guants i cola.|
 |---|---|---|---|
@@ -647,7 +633,6 @@ Relació de proveïdors Exercici 2021.
 
 22/02/2022 
 
-Relació de proveïdors Exercici 2021. 
 
 |E2021000816|Recuperacions Industrials Martí Puig SL|B17470576|417,64 € Recollida industrial de deixalles.|
 |---|---|---|---|
@@ -689,7 +674,6 @@ Relació de proveïdors Exercici 2021.
 
 22/02/2022 
 
-Relació de proveïdors Exercici 2021. 
 
 |E2021000529|Serveis vials del Vallès SL|B62175575|1.214,65 € Retolació vial i de dipòsits.|
 |---|---|---|---|
@@ -731,7 +715,6 @@ Relació de proveïdors Exercici 2021.
 
 22/02/2022 
 
-Relació de proveïdors Exercici 2021. 
 
 |E2021000275|Telecomunicacions Garrotxa SL|B17995358|155,95 € Quota internet febrer.|
 |---|---|---|---|
@@ -773,7 +756,6 @@ Relació de proveïdors Exercici 2021.
 
 22/02/2022 
 
-Relació de proveïdors Exercici 2021. 
 
 |E2021000121|Telefónica Móviles España SA|A78923125|130,44 € Línies mòbils.|
 |---|---|---|---|

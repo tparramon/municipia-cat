@@ -88,8 +88,6 @@ novembre, de les resolucions de la Presidència/Alcaldia, del núm. 84 al núm. 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 3 -->
@@ -127,8 +125,6 @@ En la tramitació dels pressupostos s'han seguit els requisits exigits per la le
 PRESSUPOST DE DESPESES 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 4 -->
@@ -181,8 +177,6 @@ CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Mir
 **Tercer.** Aprovar les bases d'execució del pressupost general. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 5 -->
@@ -212,8 +206,6 @@ Els estats i comptes anuals de l'exercici pressupostari 2018 s'han sotmès a l'i
 ## **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 6 -->
@@ -249,8 +241,6 @@ Se'n dona compte
 Per part de la secretaria intervenció de l'Ajuntament s'ha efectuat el càlcul del (PMP) període mig de pagament proveïdors 1r, 2n. i 3r. T/2019 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 7 -->
@@ -295,8 +285,6 @@ S'aprova per unanimitat
 ## **Fets** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 8 -->
@@ -324,8 +312,6 @@ Està constituïda bàsicament per les següents normes :
 - e. Resolució de 2 de juny de 2008, de la Intervenció General de l’Administració de l’Estat, per la qual es publica l’Acord del Consell de Ministres de 30 de maig de 2008, actualitzat per Acord de 7 de juliol de 2011, pel que és d’aplicació a la previsió dels articles 152 i 147 de la Llei general pressupostària, respecte l’exercici de la funció interventora en règim de requisits bàsics. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 9 -->
@@ -351,8 +337,6 @@ Concretament, l’apartat 4 d’aquest article 6, estableix que els òrgans inte
 - c.  La resta d’entitats locals sempre que el seu pressupost no excedeixi els 3.000.000€. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 10 -->
@@ -372,8 +356,6 @@ L’exercici d’aquesta funció interventora es realitzarà en els mateixos ter
 La fiscalització prèvia dels drets i ingressos de la tresoreria de l’entitat local (i la dels seus organismes autònoms) es podrà substituir, sempre que ho acordi el ple, pel control inherent a la 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 11 -->
@@ -397,8 +379,6 @@ Pel que fa referència al procediment per a l’exercici de la funció intervent
 Per a la determinació dels requisits considerats bàsics cal atendre a aquells que assegurin l’ objectivitat, la transparència, la no discriminació i la igualtat de tracte en les actuacions públiques, i resultaran d’aplicació en tot cas els requisits bàsics recollits en l’Acord del Consell de Ministres vigent en cada moment, en tot allò que sigui d’aplicació a les entitats locals. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 12 -->
@@ -424,8 +404,6 @@ S’entén que el crèdit és adequat quan financi obligacions a contreure o nas
 No obstant, encara que l’Entitat no hi acordi d’addicionals essencials, els òrgans de control que observin alguna incidència en el compliment dels requisits propis d’un expedient sempre podran fer ús de la seva facultat de formular observacions complementàries en la fiscalització i intervenció limitada prèvia, conforme es preveu a l’article 14 del RD 424/2017, de 28 d’abril, que disposa que “l’òrgan interventor pot formular les observacions complementàries que consideri convenients, sense que aquestes tinguin, en cap cas, efectes suspensius en la 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 13 -->
@@ -451,8 +429,6 @@ tramitació dels expedients. Respecte a aquestes observacions no és procedent e
 ## **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 14 -->
@@ -497,8 +473,6 @@ Exercici 2018:
 2. Inversions: Limitar les inversions finançades amb fons propis a uns 13.258 €, aquest import es podrà incrementar amb els fons aliens no financers (subvencions) que sigui capaç d’obtenir el consistori per finançar inversions 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 15 -->
@@ -536,8 +510,6 @@ L’informe esmentat al mateix article, una vegada conegut pel Ple, s’ha de tr
 L’article 12.1 de la LOEPSF estableix que quan existeixi un desequilibri estructural en els comptes públics o un deute públic superior a l’objectiu establert, el creixement de la despesa pública computable s’ajustarà a la senda establerta en el PEF. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 16 -->
@@ -582,8 +554,6 @@ Tenint en compte les dades disponibles d’execució pressupostària, correspone
 - Compleix la Regla de la despesa amb un marge de compliment de 4.929,16 € respecte al límit màxim de la despesa fixat al PEF per a l’exercici 2018. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 17 -->
@@ -625,8 +595,6 @@ La liquidació de l’exercici 2018 (segons dades estretes del decret de liquida
 D’acord amb el segon paràgraf de l’article 12.1 de la LOEPSF, quan existeixi un desequilibri estructural en els comptes públics o un deute públic superior a l’objectiu establert, el creixement de la despesa pública computable s’ajustarà a la senda establerta en el PEF, per tant, es compleix amb el límit de la Regla de la despesa amb un marge de compliment de 4.929 €. En conseqüència es proposen les mesures següents: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 18 -->
@@ -671,8 +639,6 @@ Andrea Fabiana Navarro Eudald Aragonès Casals Tarragona, 20 de juny de 2019 Ann
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 19 -->
@@ -713,8 +679,6 @@ CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Mir
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 20 -->
@@ -760,8 +724,6 @@ Durant el termini establert s’han presentat les següents sol·licituds:
 Articles 99 a 103 de la Llei Orgànica 6/1985, d'1 de juliol, del Poder Judicial 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```
 
 <!-- pàgina 21 -->
@@ -785,6 +747,4 @@ Secretari Interventor Alcalde
 Joan Anton Font Monclús Artur Miró Palau 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Joan Anton Font Monclús el dia 20/12/2019 a les 21:20:14 i Arturo Miró Palau - DNI ** (SIG) el dia 20/12/2019 a les 21:31:09
 ```

@@ -50,7 +50,6 @@ Codi Segur de Verificació (CSV): 0ff979763326d7a6f198   Adreça de validació: 
 
 <!-- pàgina 2 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 - **VI** Que l'Ajuntament de  Sant Esteve de Palautordera, està interessat a garantir el normal desenvolupament del Servei d’Arxiu Municipal dotant-lo dels recursos i serveis necessaris per a l’acompliment de les seves funcions. 
@@ -79,15 +78,12 @@ Podran adherir-se a aquesta Xarxa d’Arxius Municipals els ajuntaments i les en
 
 L’adhesió a la Xarxa d’Arxius Municipals dona dret a participar i gaudir dels serveis i accions segons els acords específics i en funció del calendari establert per l’Oficina de Patrimoni 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-Codi Segur de Verificació (CSV): 0ff979763326d7a6f198   Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 2**
 
 <!-- pàgina 3 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 Cultural. I en concret a aparèixer en tots els materials de difusió i promoció genèrics que es puguin publicar (fulletons, publicitat, web, xarxes socials...) 
@@ -120,15 +116,12 @@ L’Ajuntament de Sant Esteve de Palautordera, es compromet a:
 
 - -Garantir des de l’inici de l’actualització i manteniment i en tot moment, les condicions òptimes d’higiene, salubritat i conservació, amb unes instal·lacions adequades, tant de les persones com de la documentació dipositada. 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-Codi Segur de Verificació (CSV): 0ff979763326d7a6f198   Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 3**
 
 <!-- pàgina 4 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 ## **<u>Sisè</u> Protecció de dades** 
@@ -161,15 +154,12 @@ El tractament de les dades personals s’ha de dur a terme d’acord amb les pre
 
 - 3) Garantint que les persones autoritzades per tractar dades personals: 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-Codi Segur de Verificació (CSV): 0ff979763326d7a6f198   Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 4**
 
 <!-- pàgina 5 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 - a) Es comprometen, de forma expressa i per escrit, a respectar la confidencialitat i a complir les mesures de seguretat corresponents, de les quals cal informar-los convenientment. 
@@ -198,15 +188,12 @@ Es crearà una Comissió de Seguiment del present conveni, de caràcter paritari
 
 - Acordar els criteris de cooperació. 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-Codi Segur de Verificació (CSV): 0ff979763326d7a6f198   Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 5**
 
 <!-- pàgina 6 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 - Fer i el seguiment i l’avaluació de les actuacions derivades del conveni i dictar les especificacions necessàries per al seu correcte desenvolupament. 
@@ -255,9 +242,7 @@ El present conveni tindrà caràcter administratiu i obligarà a les entitats si
 
 I en prova de conformitat, les persones que l’atorguen signen electrònicament aquest document. 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-Codi Segur de Verificació (CSV): 0ff979763326d7a6f198   Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 6**
 
@@ -385,8 +370,6 @@ Pàgina 7
 **Codi (CSV) Adreça de validació** **<u>QR</u>** 0ff979763326d7a6f198 https://seuelectronica.diba.cat 
 
 
-Document signat electrònicament. Firmes vàlides. És còpia autèntica de l’original electrònic. 
 
-Codi Segur de Verificació (CSV): 0ff979763326d7a6f198   Adreça de validació: https://seuelectronica.diba.cat 
 
 **Pàgina 8**

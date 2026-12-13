@@ -39,7 +39,6 @@ I de l’altra, l’Ajuntament de Prats de Rei, representat per l’alcaldessa, 
 
 <!-- pàgina 2 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 **III.-** Que en data 15 de maig de 2000, l’Ajuntament de Prats de Rei va signar un conveni amb la Diputació de Barcelona per a la inventariació del fons documental municipal. 
@@ -70,7 +69,6 @@ El cost d’execució d’aquest projecte ascendeix a cinc mil tres-cents seixan
 
 <!-- pàgina 3 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 ## **<u>Quart.-</u> Obligacions de les parts** 
@@ -95,7 +93,6 @@ El cost d’execució d’aquest projecte ascendeix a cinc mil tres-cents seixan
 
 <!-- pàgina 4 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 <u>Per part de l’Ajuntament de Prats de Rei:</u> 
@@ -118,7 +115,6 @@ El cost d’execució d’aquest projecte ascendeix a cinc mil tres-cents seixan
 
 <!-- pàgina 5 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 - 9) L’Ajuntament de Prats de Rei, un cop de li hagi lliurat el treball objecte d’aquest conveni amb caràcter definitiu, es compromet a trametre electrònicament a l’Oficina de Patrimoni Cultural de la Diputació de Barcelona un informe de conformitat amb l’assistència prestada. Aquest informe s’haurà de presentar en un termini màxim d’un mes a partir de la data de recepció per l’ens beneficiari del lliurament definitiu. Transcorregut aquest termini sense haver presentat l’esmentat informe, el treball s’entendrà recepcionat tàcitament. 
@@ -141,7 +137,6 @@ L’Ajuntament de Prats de Rei autoritza a la Diputació de Barcelona com a enca
 
 <!-- pàgina 6 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 La Diputació tindrà a disposició de l’Ajuntament de Prats de Rei còpia del contracte subscrit amb el subcontractista per tal de poder fer-ne la consulta i li comunicarà la identitat del subcontractista i els tractaments subcontractats. 
@@ -164,7 +159,6 @@ L’Oficina de Patrimoni Cultural de la Diputació de Barcelona i l’Ajuntament
 
 <!-- pàgina 7 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 ## **<u>Vuitè.- Vigència del conveni</u>** 
@@ -201,7 +195,6 @@ El present conveni tindrà caràcter administratiu i obligarà a les institucion
 
 <!-- pàgina 8 -->
 
-Àrea de Cultura **Oficina de Patrimoni Cultural** 
 
 
 - La Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic. 

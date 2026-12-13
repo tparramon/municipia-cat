@@ -161,7 +161,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 Per descarregar una còpia d'aquest document pot consultar la segiient ur:
 
-Codi Segur de Validació
 
 357499f4ff084502928874í(bdf93f7802001
 
@@ -234,7 +233,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 Per descarregar una còpia d'aquest document pot consultar la segiient uri:
 
-Codi Segur de Validació
 
 357499(4Tf10845b292874Mb0T93f7802001
 

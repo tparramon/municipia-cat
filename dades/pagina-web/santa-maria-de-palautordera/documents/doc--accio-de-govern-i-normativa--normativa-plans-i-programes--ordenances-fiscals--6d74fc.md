@@ -85,7 +85,6 @@ Les exempcions previstes a les lletres f) i g) no seran aplicables als subjectes
 
 Les exempcions sol·licitades amb posterioritat al meritament de l’impost, referents a liquidacions que han estat girades i encara no han adquirit fermesa al moment de la sol·licitud, 
 
-O.F. 2 
 
 2
 
@@ -115,7 +114,6 @@ d) S’estableix una bonificació del 50 per cent de la quota de  l’impost a f
 
 L’Organisme de Gestió Tributària de la Diputació de Barcelona que és qui té delegada la gestió d’aquest impost, podrà aplicar les bonificacions corresponents als contribuents que ho sol·licitin sempre hi quan el vehicle pel que es sol·licita sigui de les característiques indicades en l’article. I caldrà que els interessats aportin la fitxa tècnica del vehicle o al seu defecte la documentació que acrediti les característiques indicades. 
 
-O.F. 2 
 
 3
 
@@ -162,7 +160,6 @@ O.F. 2
 |**E) REMOLCS I SEMIREMOLCS ARROSSEGATS PER**<br>**MECÀNICA**|**VEHICLE**|**S DE TRACCIÓ**|
 
 
-O.F. 2 
 
 4
 
@@ -201,7 +198,6 @@ Tanmateix, en el supòsit de renúncia del vehicle en favor de l’ajuntament de
 
 6. En el supòsit de transmissions de vehicles en què intervinguin persones que es dediquen a la seva compravenda, si la transmissió a un tercer no es produeix abans que finalitzi l’exercici es procedirà a la baixa del vehicle en el padró amb efectes a l’exercici següent. 
 
-O.F. 2 
 
 5
 
@@ -255,7 +251,6 @@ Totes les actuacions de gestió i recaptació que dugui a terme l’Organisme de
 
 7.   No obstant l’anterior, en els casos en que la gestió hagi estat delegada en la Diputació de Barcelona, l’Ajuntament es reserva la facultat de realitzar per si mateix i sense necessitat d’avocar de forma expressa la competència, les facultats d’aprovar  determinades actuacions  singulars  de recaptació , concedir beneficis fiscals, realitzar liquidacions per determinar els deutes tributaris o aprovar l’anul·lació, total o parcial, de les liquidacions respecte de l’impost aquí regulat, quan circumstàncies organitzatives, tècniques o de distribució competencial dels serveis municipals ho facin convenient. 
 
-O.F. 2 
 
 7
 
@@ -291,7 +286,6 @@ El secretari, Vist i Plau, L’alcalde,
 
 Jose Jiménez Muñoz Jordi Xena i Ibàñez 
 
-O.F. 2 
 
 8
 

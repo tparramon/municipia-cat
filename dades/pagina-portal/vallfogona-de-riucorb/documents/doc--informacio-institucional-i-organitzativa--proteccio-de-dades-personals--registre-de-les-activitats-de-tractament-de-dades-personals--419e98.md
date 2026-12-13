@@ -30,11 +30,8 @@ Registre d’Activitats de  Tractament
 
 <!-- pàgina 2 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -96,11 +93,8 @@ Registre d’Activitats de  Tractament
 
 <!-- pàgina 4 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -130,11 +124,8 @@ Telèfon: 977-29-66-99
 
 <!-- pàgina 5 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -196,11 +187,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 6 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -234,11 +222,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 7 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -300,11 +285,8 @@ Enllaç a la informació: http://taad.cultura.gencat.cat/
 
 <!-- pàgina 8 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -316,11 +298,9 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 9 -->
 
-Versió: 02 
 
 Ajuntament de Vallfogona de Registre d’Activitats de  Tractament <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 ### **<mark>3. Alcaldia</mark>** 
 
@@ -376,7 +356,6 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Data: 10/02/2025 Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
 Registre d’Activitats de  Tractament 
 
@@ -392,11 +371,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 11 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -474,11 +450,8 @@ Registre de dades dels càrrecs electes, nomenaments, delegacions, renúncies, c
 
 <!-- pàgina 12 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -512,11 +485,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 13 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -576,11 +546,8 @@ No es preveuen
 
 <!-- pàgina 14 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -598,11 +565,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 15 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -660,11 +624,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 16 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -690,11 +651,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 17 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -758,11 +716,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 18 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -792,11 +747,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 19 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -963,11 +915,8 @@ i integritat de les dades.
 
 <!-- pàgina 22 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1023,11 +972,8 @@ f) Número de document nacional d'identitat o, tractant-se d'estrangers:
 
 <!-- pàgina 23 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1075,11 +1021,8 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 <!-- pàgina 24 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1097,11 +1040,9 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 25 -->
 
-Versió: 02 
 
 Ajuntament de Vallfogona de Registre d’Activitats de  Tractament <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 ### **<mark>10. Eleccions</mark>** 
 
@@ -1161,11 +1102,8 @@ No es preveuen
 
 <!-- pàgina 26 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1185,11 +1123,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 27 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1253,11 +1188,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 28 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1289,11 +1221,8 @@ Termini: deu anys per a tota la documentació aportada pel licitador que resulti
 
 <!-- pàgina 29 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1309,11 +1238,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 30 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1367,11 +1293,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l’article 6 del R
 
 <!-- pàgina 31 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1391,11 +1314,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 32 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1461,7 +1381,6 @@ No es preveuen
 
 Data: 10/02/2025 Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
 Registre d’Activitats de  Tractament 
 
@@ -1477,11 +1396,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 34 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1543,11 +1459,8 @@ No es preveuen
 
 <!-- pàgina 35 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1577,11 +1490,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 36 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1647,11 +1557,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 37 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1685,11 +1592,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 38 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1818,11 +1722,8 @@ i integritat de les dades.
 
 <!-- pàgina 40 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1888,11 +1789,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 41 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1922,11 +1820,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 42 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -1994,11 +1889,8 @@ Dades tractades:
 
 <!-- pàgina 43 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2036,11 +1928,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 44 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2098,11 +1987,8 @@ Dades tractades:
 
 <!-- pàgina 45 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2168,11 +2054,8 @@ No es preveuen
 
 <!-- pàgina 46 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2192,11 +2075,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 47 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2258,11 +2138,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 48 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2290,11 +2167,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 49 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2354,11 +2228,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 50 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2382,11 +2253,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 51 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2444,11 +2312,8 @@ Gestió del procediment de cobrament de tributs i ingressos de dret  públic de 
 
 <!-- pàgina 52 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2474,11 +2339,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 53 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2534,11 +2396,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 54 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2562,11 +2421,9 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 55 -->
 
-Versió: 02 
 
 Ajuntament de Vallfogona de Registre d’Activitats de  Tractament <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 ### **<mark>24. Mobilitat, senyalització i estacionament</mark>** 
 
@@ -2618,11 +2475,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 56 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2658,11 +2512,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 57 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2714,11 +2565,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 58 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2744,11 +2592,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 59 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2804,11 +2649,8 @@ No es preveuen
 
 <!-- pàgina 60 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2828,11 +2670,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 61 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2890,11 +2729,8 @@ Gestió de Llicències per a tinença i conducció d'animals perillosos i sancio
 
 <!-- pàgina 62 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2920,11 +2756,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 63 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -2986,11 +2819,8 @@ No es preveuen
 
 <!-- pàgina 64 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3008,11 +2838,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 65 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3072,11 +2899,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 66 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3108,11 +2932,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 67 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3168,11 +2989,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 68 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3206,11 +3024,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 69 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3268,11 +3083,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 70 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3298,11 +3110,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 71 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3398,11 +3207,8 @@ i integritat de les dades.
 
 <!-- pàgina 73 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3462,11 +3268,8 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 74 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3514,11 +3317,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 75 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3580,11 +3380,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 76 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3622,11 +3419,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 77 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3688,11 +3482,8 @@ Registre d’activitats. Registre d’activitats sanitàries.  Consultes i gesti
 
 <!-- pàgina 78 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3734,11 +3525,8 @@ Enllaç a la informació: http://taad.cultura.gencat.cat/
 
 <!-- pàgina 79 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3748,11 +3536,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 80 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3814,11 +3599,8 @@ La  comunicació de dades es realitzarà conforme a l'article 6 del RGPD relatiu
 
 <!-- pàgina 81 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3844,11 +3626,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 82 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3918,11 +3697,8 @@ No es preveuen
 
 <!-- pàgina 83 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -3958,11 +3734,9 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 84 -->
 
-Versió: 02 
 
 Ajuntament de Vallfogona de Registre d’Activitats de  Tractament <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 ### **<mark>38. Serveis culturals, esports, lleure i joventut</mark>** 
 
@@ -4020,11 +3794,8 @@ Data: 10/02/2025
 
 <!-- pàgina 85 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4050,11 +3821,9 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 86 -->
 
-Versió: 02 
 
 Ajuntament de Vallfogona de Registre d’Activitats de  Tractament <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 ### **<mark>39. Premsa i comunicació</mark>** 
 
@@ -4114,11 +3883,8 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 <!-- pàgina 87 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4142,11 +3908,8 @@ Les mesures de seguretat tècniques i organitzatives implantades s’adrecen a g
 
 <!-- pàgina 88 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4182,9 +3945,7 @@ Les dades s’hauran de conservar durant els temps imprescindible per dur a term
 
 <!-- pàgina 89 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
 Registre d’Activitats de  Tractament Data: 10/02/2025 
 
@@ -4206,11 +3967,8 @@ Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'a
 
 <!-- pàgina 90 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 
@@ -4258,11 +4016,8 @@ Les dades es conserven en la UE.
 
 <!-- pàgina 91 -->
 
-Versió: 02 
 
-Ajuntament de Vallfogona de <u>Riucorb</u> 
 
-Data: 10/02/2025 
 
 Registre d’Activitats de  Tractament 
 

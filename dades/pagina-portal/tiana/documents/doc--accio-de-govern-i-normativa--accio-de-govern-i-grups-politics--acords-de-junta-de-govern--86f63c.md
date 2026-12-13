@@ -42,7 +42,6 @@ JGL080223
 
 <!-- pàgina 2 -->
 
-JGL080223 
 
 # **<mark>DANSA.</mark>** 
 
@@ -75,7 +74,6 @@ JGL080223
 
 <!-- pàgina 3 -->
 
-JGL080223 
 
 # **<mark>2.-EXPEDIENT 2272/2022. CT/SV-48/22: APROVACIÓ EXPEDIENT DE CONTRACTACIÓ DEL SERVEI I SUBMINISTRAMENT PER A LA PLANTACIÓ D'ARBRAT VIARI.</mark>** 
 
@@ -97,7 +95,6 @@ JGL080223
 
 <!-- pàgina 4 -->
 
-JGL080223 
 
 <mark>Atès que, d’acord amb el disposat per l’article 159 de la LCSP, el present contracte es tramitarà pel procediment obert simplificat i d'acord amb la previsió de l'apartat sisè es seguirà la tramitació del procediment simplificat sumari.</mark> 
 
@@ -119,7 +116,6 @@ JGL080223
 
 <!-- pàgina 5 -->
 
-JGL080223 
 
 <mark>contractant de l'Ajuntament de Tiana en la forma prevista a l'article 135 de la LCSP per a que en el termini de deu dies hàbils es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0.</mark> 
 
@@ -150,7 +146,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 6 -->
 
-JGL080223 
 
 <mark>Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -179,7 +174,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 7 -->
 
-JGL080223 
 
 <mark>Vista la proposta presentada per Peres Sports SL, obrant a l’expedient.</mark> 
 
@@ -207,7 +201,6 @@ JGL080223
 
 <!-- pàgina 8 -->
 
-JGL080223 
 
 **<mark>Tercer.</mark>** <mark>Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -237,7 +230,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 9 -->
 
-JGL080223 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -265,7 +257,6 @@ JGL080223
 
 <!-- pàgina 10 -->
 
-JGL080223 
 
 Sotmesa la proposta a votació, és aprovada per tres vots a favor (Sr. Salvatierra, Sra. Capell i Sr. Marí) i dues abstencions (Sr. Sales i Sr. Sanchez) . 
 
@@ -299,7 +290,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 11 -->
 
-JGL080223 
 
 <mark>l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -328,7 +318,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 12 -->
 
-JGL080223 
 
 # **<mark>MESOS D’IMPLANTACIÓ DE LA BIBLIOTEQUES DE LES COSES .</mark>** 
 
@@ -360,7 +349,6 @@ JGL080223
 
 <!-- pàgina 13 -->
 
-JGL080223 
 
 <mark>posada en marxa i seguiment dels primeres mesos d’implantació de la Biblioteques de les Coses, a favor de Nusos activitats científiques i culturals SCCL, per un import 8.240,10 € (6.810 € + 1.430,10 € d’IVA), de conformitat amb l’oferta presentada per registre en data el dia 19/12/22 amb referència registre d’entrada 2022-E-RE-3081.</mark> 
 
@@ -387,7 +375,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 14 -->
 
-JGL080223 
 
 Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents. 
 
@@ -420,7 +407,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 15 -->
 
-JGL080223 
 
 <mark>febrer, a favor d’E. S. CH.  (mànager) , per un import de 605 euros (500€ + 21%IVA: 105€, de conformitat amb l’oferta presentada per registre 2023-ERC-581 en data 31 de gener de 2023.</mark> 
 
@@ -446,7 +432,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents, amb
 
 <!-- pàgina 16 -->
 
-JGL080223 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -474,7 +459,6 @@ JGL080223
 
 <!-- pàgina 17 -->
 
-JGL080223 
 
 Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents. 
 
@@ -505,7 +489,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 18 -->
 
-JGL080223 
 
 <mark>1-Adjudicar el contracte menor per a la millora i adequació de l'enllumenat de la deixalleria municipal a la normativa de contaminació lumínica , a favor de SECE, per un import de 1.674,64€ IVA inclòs, de conformitat amb l’oferta presentada en data 05 de desembre de 2022, obrant a l'expedient.</mark> 
 
@@ -528,7 +511,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 19 -->
 
-JGL080223 
 
 
 <mark>Valor estimat del contracte: 53.491,20 euros.</mark> 
@@ -565,7 +547,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 21 -->
 
-JGL080223 
 
 <mark>considerant que la despesa corresponent a les anualitats posteriors al 2023, estaran condicionades a l'existència de crèdit adequat i suficient per a finançar les obligacions derivades del contracte a l'exercici corresponent, de conformitat amb l'Ordre del Ministeri d’Hisenda 1357/2013, de 11 de juny i així s’ha fet constar al plec de clàusules administratives particulars.</mark> 
 

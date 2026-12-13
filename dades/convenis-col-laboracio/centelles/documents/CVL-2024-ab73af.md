@@ -49,7 +49,6 @@ Código: Documemu e1ec.:uu1m.:u, µay1m1 1 ue 10.
 # **Diputació Barcelona** • 
 
 
-MINISTERIO DE INDUSTRIA Y TURISMO 
 
 la Disposición transitoria 2. 1 del Real Decreto 1009/2023 de 5 de diciembre, integrada en el Ministerio de Industria y Turismo, tiene encomendada, entre otras funciones la ejecución y seguimiento de las políticas del Gobierno orientadas a facilitar la creación de empresas, gestión del Centro de Información y Red de Creación de Empresas (CIRCE) regulado por el Real Decreto 682/2003, de 7 de j unio, y asesoramiento a los emprendedores y a pequeñas y medianas empresas, de acuerdo con lo establecido en el artículo 7 apartado 1. r) del Real Decreto 998/2018, de 3 de agosto, por el que se desarrolla la estructura orgánica básica del Ministerio de Industria, Comercio y Turismo. 
 
@@ -63,7 +62,6 @@ la Disposición transitoria 2. 1 del Real Decreto 1009/2023 de 5 de diciembre, i
 
 6. Que, según el artículo 13 de esta Ley, todos los trámites necesarios para la constitución de sociedades, el inicio efectivo de una actividad económica y su ejercicio por emprendedores, podrán realizarse a través del PAE electrónico del MINETUR, siendo en la actualidad el Ministerio de Industria y Turismo el 
 
-Autenticidad verificable en httns"//seryjcjosmjn gob es/arce 
 
 Código: Documemu e1ec.:uu1m.:u, µay1m1 _L_ ue 10.
 
@@ -74,7 +72,6 @@ Código: Documemu e1ec.:uu1m.:u, µay1m1 _L_ ue 10.
 # **Diputació Barcelona** • 
 
 
-MINISTERIO DE INDUSTRIA Y TURISMO 
 
 departamento responsable, en virtud del Real Decreto 595/2018, de 20 de j unio, por el que se reestructuran los departamentos ministeriales. 
 
@@ -86,7 +83,6 @@ departamento responsable, en virtud del Real Decreto 595/2018, de 20 de j unio, 
 
 - 1 O. Que la minuta del Convenio ha sido aprobada por la Junta de Gobierno de la Diputación de Barcelona, reunida en sesión de fecha 30 de noviembre de 2023 (ref. reg. AJG 717/2023). 
 
-Autenticidad verificable en httns"//seryjcjosmjn gob es/arce 
 
 Código: Documemu e1ec.:uu1m.:u, µay1m1., ue 10.
 
@@ -99,7 +95,6 @@ Código: Documemu e1ec.:uu1m.:u, µay1m1., ue 10.
 Diputació<br>Barcelona<br>•<br><!-- End of picture text -->
 
 
-MINISTERIO DE INDUSTRIA Y TURISMO 
 
 - 11 . Que la Diputación de Barcelona enviará el presente Convenio al Registro de Convenios de Colaboración y Cooperación de la Generalitat de Catalunya en cumplimiento de lo que establece la Ley 19/2014, de 29 de diciembre, de Transparencia, Acceso a la Información Pública y Buen Gobierno. 
 
@@ -123,7 +118,6 @@ Asimismo, la Diputación de Barcelona pondrá a disposición de la DGIPYME las i
 
 Los entes locales de la provincia de Barcelona que deseen adherirse al presente Convenio para establecer Puntos de Atención al Emprendedor en sus oficinas 
 
-Autenticidad verificable en httns"//seryjcjosmjn gob es/arce 
 
 Código: Documemu e1ec.:uu1m.:u, µay1m1 q ue 10.
 
@@ -156,7 +150,6 @@ El Ministerio de Industria y Turismo, actuando por medio de la DGIPYME:
 
 - Pondrá a disposición de los PAE, las herramientas de gestión empresarial elaboradas por DGIPYME disponibles en el portal PYME, www.pae.es. 
 
-Autenticidad verificable en httns"//seryjcjosmjn gob es/arce 
 
 Código: Documemu e1ec.:uu1m.:u, µay1m1 o ue 10.
 
@@ -167,7 +160,6 @@ Código: Documemu e1ec.:uu1m.:u, µay1m1 o ue 10.
 # **Diputació Barcelona** • 
 
 
-MINISTERIO DE INDUSTRIA Y TURISMO 
 
 ### **Quinta. Servicios de los PAE** 
 
@@ -189,7 +181,6 @@ MINISTERIO DE INDUSTRIA Y TURISMO
 
 4. Realización de la tramitación para el cese de la actividad mediante el sistema de tramitación telemática CIRCE y utilizando el PACDUE . 
 
-Autenticidad verificable en httns"//seryjcjosmjn gob es/arce 
 
 Código: Documemu e1ec.:uu1m.:u, µay1m1 o ue 10.
 
@@ -200,7 +191,6 @@ Código: Documemu e1ec.:uu1m.:u, µay1m1 o ue 10.
 **Diputació Barcelona** • 
 
 
-MINISTERIO DE INDUSTRIA Y TURISMO 
 
 5. Información a los emprendedores que lo demanden sobre el estado de tramitación de los procedimientos iniciados en su nombre, incluyendo, en su caso, información sobre el estado de la tramitación en los Ayuntamientos de las declaraciones responsables presentadas a través de la iniciativa "Emprende en 3". Esta información será accesible en el PAE electrónico. 
 
@@ -220,7 +210,6 @@ Los catálogos de servicios de los distintos PAE se publicarán en el PAE electr
 
 Los servicios, obligatorios u opcionales, consistentes en la realización de tramitaciones mediante el sistema de tramitación telemática CIRCE y utilizando el 
 
-Autenticidad verificable en httns"//seryjcjosmjn gob es/arce 
 
 Código: Documemu e1ec.:uu1m.:u, µay1m1 , ue 10.
 
@@ -231,7 +220,6 @@ Código: Documemu e1ec.:uu1m.:u, µay1m1 , ue 10.
 # **Diputació Barcelona** • 
 
 
-MINISTERIO DE INDUSTRIA Y TURISMO 
 
 PACDUE tendrán carácter gratuito. El resto de serv1c1os podrán prestarse con carácter gratuito o mediante contraprestación económica aprobada en forma de precios públicos, previa información suficiente al emprendedor. 
 
@@ -255,7 +243,6 @@ Se dotará al local, teniendo en cuenta los requerimientos y compatibilidades t�
 
 - Instalación de las líneas de comunicación de voz y datos que resulten necesarias para el funcionamiento del PAE . 
 
-Autenticidad verificable en httns"//seryjcjosmjn gob es/arce 
 
 Código: Documemu e1ec.:uu1m.:u, µay1m1 o ue 10.
 
@@ -266,7 +253,6 @@ Código: Documemu e1ec.:uu1m.:u, µay1m1 o ue 10.
 # **Diputació Barcelona** • 
 
 
-MINISTERIO DE INDUSTRIA Y TURISMO 
 
 - Instalación en los puestos de trabajo de equipos informáticos equipados para la ejecución del PACDUE. La configuración mínima exigida se publicará de manera actualizada en la Web de CIRCE y el PAE electrónico. 
 
@@ -294,7 +280,6 @@ Las características del personal adscrito responderán al siguiente perfil:
 
 El PAE deberá contar asimismo con personal técnico cualificado capaz de resolver aquellas incidencias relacionadas con el funcionamiento de los sistemas informáticos del PAE en su relación con el sistema CIRCE . 
 
-Autenticidad verificable en httns"//seryjcjosmjn gob es/arce 
 
 Código: Documemu e1ec.:uu1m.:u, µay1m1 l:I ue 10.
 
@@ -305,7 +290,6 @@ Código: Documemu e1ec.:uu1m.:u, µay1m1 l:I ue 10.
 **Diputació Barcelona** • 
 
 
-MINISTERIO DE INDUSTRIA Y TURISMO 
 
 ## **Novena. Responsable del Organismo y responsable del PAE** 
 
@@ -327,7 +311,6 @@ En las actuaciones de difusión del presente Convenio y de la actividad de los P
 
 Cada una de las oficinas de los entes locales, constituidas como PAE establecidos en virtud de este Convenio, podrá indicar mediante rótulos tanto interna como externamente la identificación como PAE. Para ello, la DGIPYME pone a disposición del PAE el material gráfico de la marca PAE . 
 
-Autenticidad verificable en httns"//seryjcjosmjn gob es/arce 
 
 Código: Documemu e1ec.:uu1m.:u, µay1m1 1u ue 10 .
 
@@ -338,7 +321,6 @@ Código: Documemu e1ec.:uu1m.:u, µay1m1 1u ue 10 .
 # **Diputació Barcelona** • 
 
 
-MINISTERIO DE INDUSTRIA Y TURISMO 
 
 ### **Decimosegunda. Comisión de seguimiento** 
 
@@ -360,7 +342,6 @@ En aplicación de la normativa sobre protección de datos personales en vigor, l
 
 Como encargados del tratamiento, los entes locales que se adhieran al presente convenio deberán cumplir las obligaciones establecidas por la legislación vigente en materia de tratamiento de datos personales . 
 
-Autenticidad verificable en httns"//seryjcjosmjn gob es/arce 
 
 Código: Documemu e1ec.:uu1m.:u, µay1m1 1 1 ue 10.
 
@@ -371,7 +352,6 @@ Código: Documemu e1ec.:uu1m.:u, µay1m1 1 1 ue 10.
 # **Diputació Barcelona** • 
 
 
-MINISTERIO DE INDUSTRIA Y TURISMO 
 
 En particular, los entes locales que se adhieran al presente Convenio y el personal adscrito a sus PAE se obligan a: 
 
@@ -395,7 +375,6 @@ En particular, los entes locales que se adhieran al presente Convenio y el perso
 
 - Ayudar a la DGIPYME a garantizar el cumplimiento, en su caso, de las obligaciones relativas a las medidas de seguridad, violaciones de seguridad y 
 
-Autenticidad verificable en httns"//seryjcjosmjn gob es/arce 
 
 Código: Documemu e1ec.:uu1m.:u, µay1m1 I L ue 10 .
 
@@ -406,7 +385,6 @@ Código: Documemu e1ec.:uu1m.:u, µay1m1 I L ue 10 .
 **Diputació Barcelona** • 
 
 
-MINISTERIO DE INDUSTRIA Y TURISMO 
 
 evaluaciones de impacto, teniendo en cuenta la naturaleza del tratamiento y la información a disposición del ente local. 
 
@@ -426,7 +404,6 @@ De acuerdo con los plazos de prescripción legal establecidos, los PAE deberán 
 
 - En el plazo de 6 meses desde la extinción de este Convenio, si alguna de las partes manifiesta a la otra que no tiene intención de firmar un nuevo convenio de establecimiento de Puntos de Atención al Emprendedor. 
 
-Autenticidad verificable en httns"//seryjcjosmjn gob es/arce 
 
 Código: Documemu e1ec.:uu1m.:u, µay1m1 1J ue 10.
 
@@ -437,7 +414,6 @@ Código: Documemu e1ec.:uu1m.:u, µay1m1 1J ue 10.
 # **Diputació Barcelona** • 
 
 
-MINISTERIO DE INDUSTRIA Y TURISMO 
 
 ## **Decimosexta. Efectos y extinción** 
 
@@ -459,7 +435,6 @@ Además, el presente Convenio podrá extinguirse por el cumplimiento de las actu
 
 - Por cualquier otra causa distinta de las anteriores previstas legalmente. 
 
-Autenticidad verificable en httns"//seryjcjosmjn gob es/arce 
 
 Código: Documemu e1ec.:uu1m.:u, µay1m1 1<1 ue 10 .
 
@@ -470,7 +445,6 @@ Código: Documemu e1ec.:uu1m.:u, µay1m1 1<1 ue 10 .
 .,¡ ·e: cií :, "E Q) ,:, o ,:, "' ~ Q) ,:, . g !!! Q) l3 ~ _-8_ .!!! ~ :, ,:, .E Q) ,:, o ,:, .l!! w"' Q) ,:, . g !!! ~ o Q) (/) _o:_ w o ...J (/) e<sup>o</sup> o:: ,: o:: • I:? l '<sup>•</sup> ~ e<sup>o</sup> e ii: : <( :E ·; .. ~ • <( (.) co w • w d o:: ON..-11)"" N m ü-; 11) o 11) o.;..:¡.,; ( ')(') <') NNN 000 ~~~ NNN .,.....,.....,.... ~~~ ai ai ai 000 ,:, ,:, ,:, §§§ ü: ü: ü: 
 
 
-MINISTERIO DE INDUSTRIA Y TURISMO 
 
 ### **Decimoséptima. Motivos de baja de los PAE** 
 
@@ -492,6 +466,5 @@ Y en prueba de conformidad firman las partes el presente documento en la fecha d
 
 Por el Ministerio de Industria y Turismo, P.D. (Orden ICT/1307/2023 de 5 de diciembre, BOE de 6 de diciembre de 2023) la Secretaria de Estado de Industria, Rebeca Mario la Torró Soler y por la Diputación de Barcelona, la Presidenta Delegada del Área de Desarrollo Económico y Turismo, Sra. Eva María Menor Cantador. 
 
-Autenticidad verificable en httns"//seryjcjosmjn gob es/arce 
 
 Código: Documemu e1ec.:uu1m.:u, µay1m1 10 ue 10.

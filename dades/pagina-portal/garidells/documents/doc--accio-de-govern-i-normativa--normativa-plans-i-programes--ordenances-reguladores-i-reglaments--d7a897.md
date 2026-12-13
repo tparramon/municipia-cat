@@ -86,7 +86,6 @@ Les quantitats de la taxa regulada es aquesta ordenança són les fixades a la t
 
    - d) Connexió per baixa o suspensió del subministrament: 420€ e) Per comptador: 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 3 -->
 
@@ -126,7 +125,6 @@ Aquesta Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació en
 
 BOP DE TARRAGONA número 286 dimecres, 15/12/2010 (fascicle segon) 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 4 -->
 
@@ -154,7 +152,6 @@ BOP DE TARRAGONA número 228. Inserció 2018-9856 de data 28/11/2018
 
 Aquesta Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació en sessió realitzada 3 d’octubre de 2019, començarà a regir el dia 1 de gener de 2020, i continuarà vigent mentre no s’acordi la seva modificació o derogació. En cas de modificació parcial, els articles no modificats, regiran vigents. BOP DE TARRAGONA – Inserció 2019-11094 amb data del 16/12/2019 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 5 -->
 

@@ -44,7 +44,6 @@ Obert l’acte per la Presidència, es procedeix a tractar els temes inclosos a 
 
 <!-- pàgina 2 -->
 
-JGL240119 
 
 El Secretari  procedeix a donar lectura de l’esborrany de l’acta de la sessió anterior, la qual és aprovada per unanimitat. 
 
@@ -72,7 +71,6 @@ Restar assabentats dels assumptes de tràmit següents:
 
 <!-- pàgina 3 -->
 
-JGL240119 
 
 a GARDEN LA FORJA S.L ,  pel desbrossat del pàrquing de la Petanca. (Exp. 116/19) 
 
@@ -96,7 +94,6 @@ a GARDEN LA FORJA S.L ,  pel desbrossat del pàrquing de la Petanca. (Exp. 116/1
 
 <!-- pàgina 4 -->
 
-JGL240119 
 
 - Autoritzar a càrrec de l'aplicació pressupostària 2310-48010 "Ajuts Socials", una despesa de 400,00 euros , en concepte d'ajut psicològic menor gener i febrer. (Exp. 24/19) 
 
@@ -124,7 +121,6 @@ Havent-se detectat la següent errada material a l’acord de la Junta de Govern
 
 <!-- pàgina 5 -->
 
-JGL240119 
 
 - 48 quotes mensuals de 816,75 euros iva inclòs. 
 
@@ -152,7 +148,6 @@ Atès que segons informa l’OGT s’ha acreditat la tramitació del crèdit inc
 
 <!-- pàgina 6 -->
 
-JGL240119 
 
 2.- Aprovar **,** a l’emparament de l’establert a l’article 118 de la Llei 9/2017 de Contractes del Sector Públic, el contracte menor de les obres del projecte esmentat anteriorment. 
 

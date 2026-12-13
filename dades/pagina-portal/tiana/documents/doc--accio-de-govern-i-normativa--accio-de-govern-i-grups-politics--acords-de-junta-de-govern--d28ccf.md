@@ -50,7 +50,6 @@ Assisteix també la interventora accidental Sra. Àngels Ros Artea.
 
 <!-- pàgina 2 -->
 
-JGL190624 
 
 **<mark>L’ACORD MARC DE SERVEIS DE MANTENIMENT D’APARELLS ELEVADORS I SUBMINISTRAMENT D’ELEMENT SUBSTITUTIUS DE L’ACM. 12.- EXPEDIENT 2012/2024. DESPESA CONTRACTACIÓ PER A POSADA EN MARXA I LEGALITZACIÓ DE L’ASCENSOR DE L’AMPLIACIÓ DE L’INSTITUT. 13.- EXPEDIENT 2003/2024. CONVOCATÒRIA AJUTS ESCOLARITZACIÓ I MENJADOR DE L'ESCOLA BRESSOL MUNICIPAL. 14.- EXPEDIENT 110/2024. ADHESIÓ A L'ACORD MARC DE L'ACM DEL SERVEI D'ASSESSORAMENT I MEDIACIÓ D'ASSEGURANCES: RESPONSABILITAT CIVIL PATRIMONIAL 15.- EXPEDIENT 1996/2024.- DESPESA - RELACIÓ DE FACTURES.</mark>** 
 
@@ -116,7 +115,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 4 -->
 
-JGL190624 
 
 <mark>la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -194,7 +192,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 6 -->
 
-JGL190624 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 229/2023 , de 20 de juny, que atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -226,7 +223,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 7 -->
 
-JGL190624 
 
 <mark>d’accions de servei comunitari amb la finalitat de facilitar que l’alumnat de secundària obligatòria, al llarg de la seva trajectòria escolar, experimenti i protagonitzi accions de compromís cívic, aprengui en l’exercici actiu de la ciutadania i posi en joc els seus coneixements i capacitats al servei de la comunitat.</mark> 
 
@@ -332,7 +328,6 @@ L’entitat col·laboradora on l’alumnat presta el Servei Comunitari ha de dis
 
 <!-- pàgina 10 -->
 
-JGL190624 
 
 **Vuitena.** La signatura d’aquest acord no suposa cap despesa per cap de les parts. 
 
@@ -356,7 +351,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 11 -->
 
-JGL190624 
 
 ## **<mark>MIMOSIFOLIA).</mark>** 
 
@@ -394,7 +388,6 @@ JGL190624
 
 <!-- pàgina 12 -->
 
-JGL190624 
 
 <mark>albarans i factures : AD número 220240005232.</mark> 
 
@@ -434,7 +427,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 13 -->
 
-JGL190624 
 
 <mark>l’ascensor de l’ampliació de l’institut.</mark> 
 
@@ -470,7 +462,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 14 -->
 
-JGL190624 
 
 ## **<mark>13.- EXPEDIENT 2003/2024. CONVOCATÒRIA AJUTS ESCOLARITZACIÓ I MENJADOR DE L'ESCOLA BRESSOL MUNICIPAL.</mark>** 
 
@@ -539,7 +530,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 16 -->
 
-JGL190624 
 
 <mark>legislació en matèria de contractes del sector públic, principalment el denominat Acord marc, que possibilita la contractació de forma agregada per bona part de les demandes de subministraments i serveis que es pretenen atendre, d’acord amb les necessitats a satisfer de les entitats locals adherides a l’Associació detectades a partir de les actuacions de prospecció de mercat i estudis que porta a terme l’àrea d’Estudis i contractació de l’entitat.</mark> 
 
@@ -563,7 +553,6 @@ JGL190624
 
 <!-- pàgina 17 -->
 
-JGL190624 
 
 <mark>En data 19 de desembre de 2022, la Comissió de Presidència de l’ACM aprova definitivament la segona pròrroga de l’Acord marc del servei d’assessorament i mediació d’assegurances, per un període addicional de 12 mesos més,  des del 27 de març de 2023 fins al 27 de març de 2024.</mark> 
 
@@ -595,7 +584,6 @@ JGL190624
 
 <!-- pàgina 18 -->
 
-JGL190624 
 
 <mark>addicionals, sempre i quan estigui vigent l’Acord marc de referència.</mark> 
 
@@ -633,7 +621,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 19 -->
 
-JGL190624 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -669,7 +656,6 @@ La Junta de Govern Local a la sessió celebrada el dia 17 d’abril passat va ac
 
 <!-- pàgina 20 -->
 
-JGL190624 
 
 =” Vista la petició formulada per l’Agrupament Escolta Roger de Flor per realitzar la seva festa anual “Festa Major del Cau” el dia 27 d’abril. 
 
@@ -703,7 +689,6 @@ ACORDA:
 
 <!-- pàgina 21 -->
 
-JGL190624 
 
 Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
@@ -743,7 +728,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 <!-- pàgina 22 -->
 
-JGL190624 
 
 
 <mark>I no havent més assumptes a tractar, s’aixeca la sessió a les nou del matí i quaranta minuts, i s’estén la present acta que jo, el secretari, certifico.</mark> 

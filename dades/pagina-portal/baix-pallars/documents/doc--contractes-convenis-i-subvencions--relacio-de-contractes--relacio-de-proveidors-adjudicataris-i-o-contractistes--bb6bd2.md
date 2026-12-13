@@ -34,7 +34,6 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 Pàgina: 2 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -69,7 +68,6 @@ Exercici Comptable: 2018
 <!-- Start of picture text -->
 Pàgina: 3<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -81,9 +79,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 4 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -113,9 +109,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 5 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -150,7 +144,6 @@ Exercici Comptable: 2018
 <!-- Start of picture text -->
 Pàgina: 6<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -181,13 +174,11 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 7 Data: 30/05/2018 
 
 
 <!-- Start of picture text -->
 7<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -223,7 +214,6 @@ Exercici Comptable: 2018
 <!-- Start of picture text -->
 Pàgina: 8<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -259,7 +249,6 @@ Exercici Comptable: 2018
 <!-- Start of picture text -->
 Pàgina: 9<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -294,7 +283,6 @@ Exercici Comptable: 2018
 <!-- Start of picture text -->
 Pàgina: 10<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -325,9 +313,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 11 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -362,7 +348,6 @@ Exercici Comptable: 2018
 <!-- Start of picture text -->
 Pàgina: 12<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -397,7 +382,6 @@ Exercici Comptable: 2018
 <!-- Start of picture text -->
 Pàgina: 13<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -428,9 +412,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 14 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -446,7 +428,6 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 <!-- Start of picture text -->
 Pàgina: 15<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -481,7 +462,6 @@ Exercici Comptable: 2018
 <!-- Start of picture text -->
 Pàgina: 16<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -520,7 +500,6 @@ Pàgina: 17<br>Data:  30/05/2018<br><!-- End of picture text -->
 <!-- Start of picture text -->
 17<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -551,9 +530,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 18 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -584,9 +561,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 19 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -617,9 +592,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 20 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -654,7 +627,6 @@ Exercici Comptable: 2018
 <!-- Start of picture text -->
 Pàgina: 21<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -666,9 +638,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 22 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -680,9 +650,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 23 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -694,9 +662,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 24 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -731,7 +697,6 @@ Exercici Comptable: 2018
 <!-- Start of picture text -->
 Pàgina: 25<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -766,7 +731,6 @@ Exercici Comptable: 2018
 <!-- Start of picture text -->
 Pàgina: 26<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -782,7 +746,6 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 <!-- Start of picture text -->
 Pàgina: 27<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -817,7 +780,6 @@ Exercici Comptable: 2018
 <!-- Start of picture text -->
 Pàgina: 28<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -829,9 +791,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 29 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -866,7 +826,6 @@ Exercici Comptable: 2018
 <!-- Start of picture text -->
 Pàgina: 30<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -878,9 +837,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 31 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -911,9 +868,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 32 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -948,7 +903,6 @@ Exercici Comptable: 2018
 <!-- Start of picture text -->
 Pàgina: 33<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -960,9 +914,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 34 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -978,7 +930,6 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 <!-- Start of picture text -->
 Pàgina: 35<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -990,9 +941,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 36 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1008,7 +957,6 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 <!-- Start of picture text -->
 Pàgina: 37<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1020,9 +968,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 38 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1053,9 +999,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 39 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1090,7 +1034,6 @@ Exercici Comptable: 2018
 <!-- Start of picture text -->
 Pàgina: 40<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1121,9 +1064,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 41 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1154,11 +1095,9 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 42 Data: 30/05/2018 
 
 42 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1189,9 +1128,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 43 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1222,9 +1159,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 44 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1254,9 +1189,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 45 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1289,11 +1222,9 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 46 Data: 30/05/2018 
 
 46 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1305,9 +1236,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 47 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1338,9 +1267,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 48 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1374,9 +1301,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 49 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1407,9 +1332,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 50 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1444,7 +1367,6 @@ Exercici Comptable: 2018
 <!-- Start of picture text -->
 Pàgina: 51<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1456,9 +1378,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 52 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1493,7 +1413,6 @@ Exercici Comptable: 2018
 <!-- Start of picture text -->
 Pàgina: 53<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1524,9 +1443,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 54 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1538,9 +1455,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 55 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1572,9 +1487,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 56 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1586,9 +1499,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 57 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1620,9 +1531,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 58 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1654,9 +1563,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 59 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1687,9 +1594,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 60 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1720,9 +1625,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 61 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1753,9 +1656,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 62 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1791,7 +1692,6 @@ Exercici Comptable: 2018
 <!-- Start of picture text -->
 Pàgina: 63<br>Data:  30/05/2018<br><!-- End of picture text -->
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1803,9 +1703,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 64 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1817,9 +1715,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 65 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1850,9 +1746,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 66 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1883,9 +1777,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 67 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1916,9 +1808,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 68 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1930,9 +1820,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 69 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1963,9 +1851,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 70 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -1996,9 +1882,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 71 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2029,9 +1913,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 72 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2043,9 +1925,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 73 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2076,9 +1956,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 74 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2090,9 +1968,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 75 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2123,9 +1999,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 76 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2156,9 +2030,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 77 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2189,9 +2061,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 78 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2222,9 +2092,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 79 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2255,9 +2123,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 80 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2288,9 +2154,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 81 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2321,9 +2185,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 82 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2354,9 +2216,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 83 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2387,9 +2247,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 84 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2420,9 +2278,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 85 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2453,9 +2309,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 86 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2486,9 +2340,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 87 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2519,9 +2371,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 88 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2533,9 +2383,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 89 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2566,9 +2414,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 90 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2599,9 +2445,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 91 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2632,9 +2476,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 92 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2665,9 +2507,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 93 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2698,9 +2538,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 94 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2731,9 +2569,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 95 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2764,9 +2600,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 96 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2797,9 +2631,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 97 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2830,9 +2662,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 98 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2863,9 +2693,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 99 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2896,9 +2724,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 100 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2929,9 +2755,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 101 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2962,9 +2786,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 102 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -2995,9 +2817,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 103 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3028,9 +2848,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 104 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3061,9 +2879,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 105 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3094,9 +2910,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 106 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3127,9 +2941,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 107 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3160,9 +2972,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 108 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3193,9 +3003,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 109 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3226,9 +3034,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 110 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3259,9 +3065,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 111 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3292,9 +3096,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 112 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3325,9 +3127,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 113 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3358,9 +3158,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 114 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3386,9 +3184,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 115 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3419,9 +3215,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 116 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3452,9 +3246,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 117 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3485,9 +3277,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 118 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3518,9 +3308,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 119 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3551,9 +3339,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 120 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3584,9 +3370,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 121 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3617,9 +3401,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 122 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3650,9 +3432,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 123 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3683,9 +3463,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 124 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3716,9 +3494,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 125 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3730,9 +3506,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 126 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3763,9 +3537,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 127 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3796,9 +3568,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 128 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3829,9 +3599,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 129 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3862,9 +3630,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 130 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3895,9 +3661,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 131 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3928,9 +3692,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 132 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3961,9 +3723,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 133 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -3994,9 +3754,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 134 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4008,9 +3766,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 135 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4041,9 +3797,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 136 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4074,9 +3828,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 137 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4107,9 +3859,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 138 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4140,9 +3890,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 139 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4173,9 +3921,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 140 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4206,9 +3952,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 141 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4239,9 +3983,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 142 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4272,9 +4014,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 143 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4305,9 +4045,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 144 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4338,9 +4076,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 145 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4371,9 +4107,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 146 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4404,9 +4138,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 147 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4436,9 +4168,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 148 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4450,9 +4180,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 149 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4464,9 +4192,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 150 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4497,9 +4223,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 151 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4530,9 +4254,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 152 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4563,9 +4285,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 153 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4596,9 +4316,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 154 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4629,9 +4347,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 155 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4662,9 +4378,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 156 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4694,9 +4408,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 157 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4722,9 +4434,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 158 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4755,9 +4465,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 159 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4788,9 +4496,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 160 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4821,9 +4527,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 161 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4854,9 +4558,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 162 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4887,9 +4589,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 163 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4920,9 +4620,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 164 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4953,9 +4651,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 165 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -4986,9 +4682,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 166 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5014,9 +4708,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 167 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5047,9 +4739,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 168 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5080,9 +4770,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 169 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5113,9 +4801,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 170 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5146,9 +4832,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 171 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5173,9 +4857,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 172 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5206,9 +4888,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 173 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5239,9 +4919,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 174 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5272,9 +4950,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 175 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5300,9 +4976,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 176 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5333,9 +5007,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 177 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5366,9 +5038,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 178 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5399,9 +5069,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 179 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5413,9 +5081,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 180 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5446,9 +5112,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 181 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5479,9 +5143,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 182 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5493,9 +5155,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 183 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5526,9 +5186,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 184 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5559,9 +5217,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 185 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5592,9 +5248,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 186 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5606,9 +5260,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 187 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5639,9 +5291,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 188 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5672,9 +5322,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 189 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5705,9 +5353,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 190 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5738,9 +5384,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 191 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5771,9 +5415,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 192 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5804,9 +5446,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 193 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5837,9 +5477,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 194 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5870,9 +5508,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 195 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5898,9 +5534,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 196 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5931,9 +5565,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 197 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5959,9 +5591,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 198 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -5987,9 +5617,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 199 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6020,9 +5648,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 200 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6053,9 +5679,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 201 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6086,9 +5710,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 202 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6119,9 +5741,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 203 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6152,9 +5772,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 204 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6166,9 +5784,7 @@ Tip. Doc. NIF. Nom Tip. Ter. Contacte Adreça C.P. Municipi Província País<br>
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 205 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6194,9 +5810,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 206 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6227,9 +5841,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 207 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6255,9 +5867,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 208 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6288,9 +5898,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 209 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6321,9 +5929,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 210 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6349,9 +5955,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 211 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6375,9 +5979,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 212 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6408,9 +6010,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 213 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6441,9 +6041,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 214 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6474,9 +6072,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 215 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6507,9 +6103,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 216 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6535,9 +6129,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 217 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6567,9 +6159,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 218 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6600,9 +6190,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 219 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6633,9 +6221,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 220 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6666,9 +6252,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 221 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6699,9 +6283,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 222 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 
@@ -6732,9 +6314,7 @@ Exercici Comptable: 2018
 
 # **AJUNTAMENT DE BAIX PALLARS** 
 
-Pàgina: 223 Data: 30/05/2018 
 
-Exercici Comptable: 2018 
 
 # **TERCERS** 
 

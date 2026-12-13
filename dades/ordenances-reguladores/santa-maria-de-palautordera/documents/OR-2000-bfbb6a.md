@@ -104,7 +104,6 @@ La present ordenança regula, dins del terme municipal de Santa Maria de Palauto
 
 Té en compte en tot moment els beneficis que els animals aporten a les persones, regula les condicions per al seu benestar, incideix especialment en els aspectes relacionats amb la seguretat i tranquil·litat (confort) dels ciutadans.# 
 
-Article 2# 
 
 Els animals a què fan referència les normes establertes per aquesta ordenança, agrupantúlos d'acord amb la seva destinació més usual, són:# 
 
@@ -114,11 +113,8 @@ a) Animals domèstics:#
 
 <!-- pàgina 2 -->
 
-óBUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
-ó9 / 3 / 2000 
 
-óNúm. 59 / Pàg. 19ó 
 
 ### ó#Administració Localó 
 
@@ -150,15 +146,12 @@ CAPÍTOL II#
 
 NORMES DE CARÀCTER GENERAL# 
 
-Article 4# 
 
 Amb caràcter general s'autoritza la tinença d'animals domèstics en els domicilis particulars, sempre que es reuneixin les condicions higièniques oportunes per allotjarú-los, i que no es produeixi cap situació de risc sanitari, perill o molèsties als veïns, a altres persones en general o a l'animal mateix.# 
 
-Article 5# 
 
 Les persones propietàries d'animals de convivència humana estan obligades a mantenirú-los en adequades condicions higiènic sanitàries, i en aquest sentit han d'estar correctament vacunats, desparasitats, allotjats, alimentats i controlats.# 
 
-Article 6# 
 
 Es prohibeix causar danys o cometre actes de crueltat i maltractaments als animals domèstics o salvatges en règim de convivèn- 
 
@@ -172,11 +165,9 @@ bleix l'article 1095 de Codi Civil.# Article 8#
 
 En cas que les persones propietàries o responsables dels animals incompleixin de manera greu o persistent les obligacions establertes en els paràgrafs anteriors, l'Administració municipal podrà comissar l'animal i disposar de traslladarú-lo a un establiment adequat, a càrrec del propietari i adoptar qualsevol altra mesura addicional que consideri necessària. Tot això sense perjudici de les sancions corresponents.# 
 
-Article 9# 
 
 Tindran qualificació d'animals perillosos aquells que així hi estiguin considerats per la Llei sobre la tinença de gossos considerats potencialment perillosos, així com aquells que hagin causat lesions a persones o animals. En el cas d'existir reincidència en aquestes lesions el gos podrà ser comissat.# 
 
-Article 10# 
 
 Aquell animal que hagi estat capturat a la via pública tres o més vegades en un període de sis mesos podrà ser comissat.# 
 
@@ -184,13 +175,11 @@ CAPÍTOL III#
 
 NORMES SANITÀRIES# 
 
-Article 11# 
 
 Es prohibeix l'abandó dels animals.# 
 
 Totes les persones que desitgin desferú-se d'un animal del qual són propietàries o responsables hauran de lliurarú-lo al servei municipal de recollida d'animals o a una societat protectora.# 
 
-Article 12# 
 
 1. Els propietaris d'animals que hagin causat lesions a persones o altres estan obligats a:# 
 
@@ -210,7 +199,6 @@ tra la ràbia i inclòs en el cens municipal.# 3. Quan les circumstàncies ho ac
 
 Els animals afectats per malalties sospitoses de causar perill a les persones i els que pateixin afeccions cròniques incurables d'aquesta naturalesa s'han de sacrificar. El sacrifici cal ferú-ho sota control veterinari utilitzant mètodes que impliquin el mínim sofriment i que provoquin una pèrdua de consciència immediata.# 
 
-Article 14# 
 
 Els serveis veterinaris de l'Administració pública i les clíniques i consultoris veterinaris privats, han de dur obligatòriament un arxiu amb la fitxa clínica dels animals que hagin estat vacunats o tractats. L'esmentat arxiu estarà a disposició de l'autoritat competent.# 
 
@@ -220,7 +208,6 @@ CAPÍTOL IV#
 
 NORMES ESPECÍFIQUES PER ALS GOSSOS# 
 
-Article 15# 
 
 Són aplicables als gossos totes les normes de caràcter general establertes per a tots els animals.# Article 16# 
 
@@ -234,7 +221,6 @@ Les persones propietàries o responsables de gossos estan obligades a:#
 
 4. Identificarú-los mitjançant els sistemes oficials i permanents, tal i com s'especifica a la Llei 3/94 de modificació de la Llei 3/88 de Protecció dels Animals.# 
 
-Article 17# 
 
 L'Administració municipal facilitarà, de forma gratuïta la implantació del sistema d'identificació a tots aquells propietaris de gossos que acreditin uns ingressos inferiors al salari mínim interprofessional.# Article 18# 
 
@@ -242,11 +228,8 @@ Els propietaris de gossos de vigilància han
 
 <!-- pàgina 3 -->
 
-óBUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
-óNúm. 59 / Pàg. 20ó 
 
-ó9 / 3 / 2000 
 
 ### ó#Administració Localó 
 
@@ -300,7 +283,6 @@ Presència d'animals a bars, restaurants i similars#
 
 Els propietaris d'establiments públics de tota mena, com ara hotels, pensions, restaurants, bars, cafeteries i similars, segons el seu criteri podran prohibir l'entrada i l'estada d'animals en llur establiment, llevat que es tracti de gossos pigall. Tot i comptar amb la seva autorització, s'exigirà que tinguin el morrió col·locat i que vagin subjectes per corretja o cadena.# 
 
-Article 26# 
 
 Presència d'animals a piscines i altres indrets# 
 
@@ -312,7 +294,6 @@ Els propietaris d'aquests locals han de col·locar a l'entrada dels establiments
 
 lloc ben visible, una placa indicadora de la prohibició. Els gossos pigall queden exempts d'aquesta prohibició.# 
 
-Article 27# 
 
 Nuclis Zoològics# 
 
@@ -324,7 +305,6 @@ El venedor d'un animal haurà de lliurar al comprador el document que n'acrediti
 
 Per a la instal·lació dins el municipi dels animals de circs ambulants, zoològics i similars s'haurà d'obtenir la llicència municipal corresponent, la qual cosa s'entendrà inclosa en la llicència obtinguda per a la instal·lació del circ si en la sol·licitud es fa constar l'existència dels esmentats animals.# 
 
-Article 28# 
 
 ## Nuclis Zoològics del nucli urbà# 
 
@@ -346,11 +326,8 @@ e) Disposar de mitjans per efectuar la neteja i la desinfecció dels materials i
 
 <!-- pàgina 4 -->
 
-óBUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
-ó9 / 3 / 2000 
 
-óNúm. 59 / Pàg. 21ó 
 
 ### ó#Administració Localó 
 
@@ -378,7 +355,6 @@ e) No es concedirà la llicència municipal a aquells laboratoris que utilitzin 
 
 NORMES PER A LA TINENÇA D'ALTRES ANIMALS# 
 
-Article 31# 
 
 La criança domèstica d'aus de corral, conills, coloms i altres animals anàlegs en domicilis particulars, en terrasses o patis, queda condicionada al fet que les circumstàncies de l'allotjament, l'adequació de les instal·lacions i el nombre d'animals ho permetin, tant en l'aspecte higiènic sanitari, com per la no existència d'incomoditat ni de perill per als veïns o per a altres persones.# 
 
@@ -388,7 +364,6 @@ Queda totalment prohibit l'establiment de
 
 noves vaqueries, estables, corrals de bestiar i aus dins del nucli urbà.# 
 
-Article 33# 
 
 La tinença d'altres animals domèstics no qualificats com de companyia i d'animals salvatges que no siguin cadells, tant si és dins el nucli urbà com a la rodalia, l'ha d'autoritzar expressament aquest Ajuntament i requereix que estigui d'acord amb les normatives vigents i que es compleixin les màximes condicions d'higiene i seguretat, a més de l'absència total de perillositat i de molèsties.# 
 
@@ -398,7 +373,6 @@ CAPÍTOL VII#
 
 SANCIONS# 
 
-Article 34# 
 
 A efectes d'aquesta ordenança, i d'acord amb la legislació vigent, l'incompliment de les normes que preveu serà sancionat basantúse en els criteris següents:# 
 
@@ -460,7 +434,6 @@ El comís té un caràcter preventiu fins a la resolució de l'expedient sancion
 
 Les despeses ocasionades pel trasllat, el manteniment i la manutenció, per raó del comís, seran a càrrec del propietari o posseïdor de l'animal.# 
 
-Article 36# 
 
 La imposició de qualsevol sanció prevista per aquesta ordenança no exclou la responsabilitat civil i l'eventual indemnització de danys i perjudicis que pugui correspondre al sancionat.# 
 
@@ -468,11 +441,9 @@ Els expedients sancionadors es tramitaran d'acord amb el procediment previst per
 
 La imposició de les sancions previstes per a les infraccions correspon a l'alcalde o al regidor en qui delegui, d'acord amb la Llei 8/1987, de 15 d'abril, Municipal i de Règim Local de Catalunya.# 
 
-Article 37# 
 
 L'import de la sanció prevista per a cada tipus d'infracció es fixarà, dins el rang que li correspongui, en funció de factors com el caràcter reiteratiu de la infracció, els perjudicis causats, les despeses de neteja ocasionades, el grau de responsabilitat de l'infractor, etc.# 
 
-Article 38# 
 
 Per imposar sancions superiors a la multa màxima permesa, són d'aplicació la Llei 3/1988, del 4 de març, de protecció dels animals i l'art. 21 de la Llei 7/1985, Reguladora de les Bases de Règim Local, i la Llei 10/1999, de 30 de juliol, sobre la tinença de gossos considerats potencialment perillosos.# Disposició addicional# 
 
@@ -480,11 +451,8 @@ Per tot allò que no prevegi aquesta ordenança municipal caldrà atenirú-se a 
 
 <!-- pàgina 5 -->
 
-óBUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
-óNúm. 59 / Pàg. 22ó 
 
-ó9 / 3 / 2000 
 
 ### ó#Administració Local, Administració de Justíciaó 
 

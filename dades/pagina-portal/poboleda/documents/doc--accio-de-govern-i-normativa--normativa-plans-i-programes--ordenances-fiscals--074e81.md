@@ -92,7 +92,6 @@ a) Es concedirà una bonificació del 80%:
 
 - Obres consistents en la neteja i el tancament de solars en qualsevol indret del terme municipal. 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 3 -->
 
@@ -128,7 +127,6 @@ En tot el relatiu a la qualificació de les infraccions tributàries i a la dete
 
 La present Ordenança fiscal, aprovada provisionalment pel Ple de la corporació en sessió realitzada el dia 6 de novembre de 2015 i que ha quedat definitivament aprovada en data 17 de desembre de 2015, i que ha estat modificada pel Ple de la corporació en sessió ordinària de data 4 d’octubre de 2022, regirà des del dia 1 de gener de 2023 i es mantindrà en vigor fins a la seva modificació o derogació expressa. 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 4 -->
 
@@ -170,7 +168,6 @@ Valors per l’ àrea geogràfica de la **província de Tarragona (excepte les c
 |3.2.4.- reformes de poca entitat que no afectin elements estructurals<br>ni instal·lacions. Rehabilitació de façanes sense substitució de<br>tancaments. (Aplicat a la superfície de façana).|388,62 €/m2|
 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 5 -->
 
@@ -204,7 +201,6 @@ C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) 
 |6.2.1.- rehabilitació integral d’ edifici conservant exclusivament les<br>façanes.|916,04 €/m2|
 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 6 -->
 
@@ -235,7 +231,6 @@ C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) 
 |<br>9.-**Botigues i comerços amb activitat. Estables de cria**<br>**intensiva i escorxadors. Habitatge adossat. Habitatge**<br>**unifamiliar. Sales d’ usos múltiples.**||
 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 7 -->
 
@@ -269,7 +264,6 @@ C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) 
 |11.2.3.- reformes que no afectin elements estructurals. Rehabilitació<br>de façanes amb substitució de fusteria o tancaments.<br>(Aplicat a la superfície de façana).|277,59 €/m2|
 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 8 -->
 
@@ -302,7 +296,6 @@ C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) 
 |<br>14.2.-OBRES DE REFORMA I REHABILITACIÓ||
 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 
 <!-- pàgina 9 -->
 
@@ -338,5 +331,4 @@ C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) 
 |Jardineria i mobiliari urbà<br>15%|
 
 
-C/ Nou, 94 – Tel. 977 827 097 – Fax 977 827 036 – 4337 Poboleda (Priorat) <u>aj.poboleda@poboleda.cat</u> www.poboleda.cat
 

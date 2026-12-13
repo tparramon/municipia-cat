@@ -48,7 +48,6 @@ El Secretari  procedeix a donar lectura de l’esborrany de l’acta de la sessi
 
 <!-- pàgina 2 -->
 
-JGL120619 
 
 Diputació de Barcelona comunica l’aprovació de l’aportació econòmica de 44.747 euros per finançar les despeses de la contractació del personal bibliotecari titular. 
 
@@ -74,7 +73,6 @@ Residència Sant Cebrià tramet memòria assistencial 2018.
 
 <!-- pàgina 3 -->
 
-JGL120619 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _9200-21200 “Actuacions compliment Riscos Laborals”,_ una despesa de **1.853,12** euros a CONSTRUCCIONES CARRANZA,  per a la reparació del cementiri segons informe tècnic de riscos laborals. (Exp. 1252/19) 
 
@@ -100,7 +98,6 @@ Autoritzar a càrrec de l’aplicació pressupostària _2310-48011 “Ajuts Soci
 
 <!-- pàgina 4 -->
 
-JGL120619 
 
 - Autoritzar a càrrec de l’aplicació pressupostària _2310-48011 “Ajuts Socials Habitatge”,_ una despesa de **291,28** euros per l'ajut de subministraments gas i llum. (Exp. 1267/19) 
 
@@ -124,7 +121,6 @@ JGL120619
 
 <!-- pàgina 5 -->
 
-JGL120619 
 
 - Autoritzar a càrrec de l'aplicació pressupostària 3360-21900 "Despeses conservació patrimoni" una despesa de 1.041,02 euros,  pera  la realització de d'intervencions artístiques dins del Museu de Cel Obert 2019 al Parc Joan Armengol, corresponent al subministrament de fustes per part d'Alberch S.A. (Exp. 1246/19) 
 
@@ -146,7 +142,6 @@ Atès que es considera oportú procedir a l’extinció del referit conveni, s�
 
 <!-- pàgina 6 -->
 
-JGL120619 
 
 **- Exp. 1077/2019.-** Autoritzar a ESG2013 SL, representada per Eduard Salvatierra Gonzalez , per realitzar a la finca sita a l'Avda. Ciutadella, 5 baixos, treballs consistents en reforma de local. 
 
@@ -172,7 +167,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 7 -->
 
-JGL120619 
 
 # presentat. 
 
@@ -202,7 +196,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 8 -->
 
-JGL120619 
 
 2018 (Exp. 1010/18) per realitzar treballs de manteniment d'una escomesa de gas al Cr. Doctor Fàbregas, 2 A, 4, anul·lant la corresponent liquidació tributària núm. 25073. 
 
@@ -228,7 +221,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 9 -->
 
-JGL120619 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -256,7 +248,6 @@ Caldrà, previ a l'inici de l'obra comunicar als Serveis Tècnics de l'Ajuntamen
 
 <!-- pàgina 10 -->
 
-JGL120619 
 
 Si fos necessari muntar una bastida caldrà sol·licitar un permís específic acompanyat d'un assumeix de direcció visat. 
 
@@ -284,7 +275,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 11 -->
 
-JGL120619 
 
 Caldrà aportar un aval o fiança de 600 euros, en concepte de gestió de residus als efectes del que disposa el decret 89/2010 de 29 de juny. 
 
@@ -310,7 +300,6 @@ La primera ocupació resta condicionada al compliment dels següents requisits:
 
 <!-- pàgina 12 -->
 
-JGL120619 
 
 - Abonament de la diferència de la taxa i l’impost de construccions de la llicència d’obres 1193/17. 
 

@@ -67,11 +67,9 @@ Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 05
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_10 _ESCOMBRARIES_2025_09012025** 
 
 SIGNATURES 
 
@@ -118,17 +116,13 @@ _Per cada habitatge ............................................................
 
 2. Una vegada s'hagi establert i funcioni el servei esmentat, les quotes s'acreditaran el primer dia de cada any natural i el període impositiu comprendrà l’any natural, excepte 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_10 _ESCOMBRARIES_2025_09012025** 
 
 SIGNATURES 
 
@@ -173,17 +167,13 @@ a) Recollida, transport i tractament de residus comercials no perillosos. b) Rec
 
 3. A aquests efectes, tenen la consideració de residus comercials els generats per l'activitat pròpia del comerç al detall i a l'engròs, dels serveis de restauració i bars, de les oficines i els mercats, així com de la resta del sector serveis. 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_10 _ESCOMBRARIES_2025_09012025** 
 
 SIGNATURES 
 
@@ -226,17 +216,13 @@ Per a exercicis successius, aquest acreditament s’haurà d’efectuar abans de
 
 1. Son responsables tributaris les persones físiques o jurídiques determinades com a tals a la Llei General tributària i a l’Ordenança General. 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_10 _ESCOMBRARIES_2025_09012025** 
 
 SIGNATURES 
 
@@ -289,17 +275,13 @@ Ajuntament
 
 1. Els subjectes passius de la taxa que per primer cop sol·licitin la prestació del  servei de   recollida, tractament i eliminació de residus comercials vindran obligats a practicar l’autoliquidació de la quota corresponent al primer període impositiu, en el moment de formular la sol·licitud del servei. 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_10 _ESCOMBRARIES_2025_09012025** 
 
 SIGNATURES 
 
@@ -338,17 +320,13 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a le
 
 4. No obstant l’anterior, en els casos en que la gestió hagi estat delegada en la Diputació de Barcelona,  l’Ajuntament es reserva la facultat de realitzar per si mateix i sense necessitat d’avocar de forma expressa la competència, les facultats d’aprovar determinades actuacions singulars de recaptació, concedir beneficis fiscals, realitzar liquidacions per determinar els deutes tributaris o aprovar l’anul·lació, total o parcial, de les liquidacions respecte de la taxa aquí regulada, quan circumstàncies organitzatives, tècniques o de distribució competencial dels serveis municipals ho facin convenient. 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_FISCAL_10 _ESCOMBRARIES_2025_09012025** 
 
 SIGNATURES 
 
@@ -383,7 +361,5 @@ Vist i plau L’alcalde
 
 **Signat electrònicament per qui s’indica.** 
 
-CODI DE L’EXPEDIENT: 186  NOM DE L’EXPEDIENT: 2024_186_MODIFICACIO ORDENANCES FISCALS PER A L ANY 2025 
 
-Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
 

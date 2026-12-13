@@ -50,7 +50,6 @@ Comunicació de la Presidència de la Diputació informant la inclusió en el ca
 
 <!-- pàgina 2 -->
 
-JGL060619 
 
 del Pla de Manteniment Escola Tiziana i Escola de Música amb la planificació amb programa excel”, amb una aportació de 6.200 euros. (19/Y/274757). 
 
@@ -76,7 +75,6 @@ Sentència del Jutjat Contenciós Administratiu núm. 6 en relació al recurs in
 
 <!-- pàgina 3 -->
 
-JGL060619 
 
 ACRO METAL S.L,  per a la substitució de la porta d'entrada del recinte del Carrer Escalfapé. (Exp. 1158/19) 
 
@@ -102,7 +100,6 @@ Atès que resta motivada la necessitat del contracte,  que no s’altera el seu 
 
 <!-- pàgina 4 -->
 
-JGL060619 
 
 2.- Adjudicar el referit contracte  a Carpes Aixopluc S.L. ,  amb CIF B65635443, per un import total de  14.465,55 euros, iva inclòs, segons oferta presentada, a càrrec de l’aplicació pressupostària 4391-22614 “Promoció al comerç local”. 
 

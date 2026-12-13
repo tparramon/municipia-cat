@@ -122,13 +122,10 @@ Quarta.- L'article 11 de la Llei 40/2015, d'1 d'octubre, de règim jurídic del 
 públic, estableix: "La realització d'activitats de caràcter material o tècnic de la
 competència dels òrgans administratius o de les entitats de dret públic es pot
 
-Consell Comarcal del Priorat
 
 Palau dels Comtes d'Azara l Plaça de la Quartera, 1 / 43730 Falset l Tel. 977830119 i Fax. 977830564 i consolicomarcalèpriorat.cat /. vvvy. priorat. cat
 
-Número: 2022-0004 Data: 19/01/2022
 
-CONVENI
 
 <!-- pàgina 3 -->
 
@@ -184,12 +181,9 @@ enderroc).
 
 c) Elaborar informes sobre llicències de primera ocupació.
 
-Consell Comarcal del Priorat
 Palau dels Comtes d'Azara l Plaça de la Quartera, 1 / 43730 Falset l Tel. 977830118 l Fax. 977830564 / conselicomarcalEpriorat.cat l vvvu.priorat.cat
 
-Número: 2022-0004 Data: 19/01/2022
 
-CONVENI
 
 <!-- pàgina 4 -->
 
@@ -251,13 +245,10 @@ tasques vinculades amb expedients de contractació d'obra.
 Redactar pressupostos, memòries valorades i plànols d'obres que puguin
 ser objecte de contractació menor (inferior a 40.000 € IVA exclòs), fins i tot
 
-Consell Comarcal del Priorat
 
 Palau dels Comtes d'Azara l Plaça de la Quartera, 1 (43730 Falset l Tel. 977830119 l Fax. 977830564 i conselicomarcalEpriorat.cai i. mvvv.prioral.cat
 
-Número: 2022-0004 Data: 19/01/2022
 
-CONVENI
 
 <!-- pàgina 5 -->
 
@@ -320,12 +311,9 @@ Llei de contractes del sector públic. Per a la seva interpretació i desenvolup
 regeix per les seves pròpies clàusules i, supletòriament, per l'ordenament jurídic
 administratiu i, en concret, per allò establert a la Llei 26/2010, de 3 d'agost, de règim
 
-Consell Comarcal del Priorat
 Palau dels Comtes d'Azara l Plaça de la Quartera, 1 l 43730 Falset / Tel. 977830119 l Fax. 977830564 / consellcomarcalEpriorat.cat /. im priorat.cat
 
-Número: 2022-0004 Data: 19/01/2022
 
-CONVENI
 
 <!-- pàgina 6 -->
 
@@ -387,13 +375,10 @@ assumirà les despeses que se'n derivin.
 L'ajuntament autoritza al Consell Comarcal del Priorat a fer compensació de crèdits,
 en cas necessari.
 
-Consell Comarcal del Priorat
 
 Palau dels Comtes d'Azara i Plaça de la Quartera, 1 143730 Falset Í Tel. 977830119 i Fax. 977830564 / consellcomarcaleopriorat.cat l. vrvvv.priorat.cat
 
-Número: 2022-0004 Data: 19/01/2022
 
-CONVENI
 
 <!-- pàgina 7 -->
 
@@ -451,12 +436,9 @@ del Priorat, el conseller comarcal delegat de Serveis al Territori i un vicepres
 del Consell, que farà les funcions de president de la Comissió. Aquesta Comissió
 elevarà un informe a la Presidència del Consell i a l'Alcaldia, que les parts es
 
-Consell Comarcal del Priorat
 Palau dels Comtes d'Azara i Plaça de la Quartera, 1 l 43730 Falset i Tel. 977830119 j Fax. 977830564 l consellcomarcalEpriorat.cat l vvm.priorat.cat
 
-Número: 2022-0004 Data: 19/01/2022
 
-CONVENI
 
 <!-- pàgina 8 -->
 
@@ -500,10 +482,8 @@ Fecha: 2022.01.18 15:14:58
 
 Jaume Josep Pujals Pujals
 
-Consell Comarcal del Priorat
 Palau dols Comtes d'Azara l Plaça ce la Quantera, 1 l 43730 Falset l Tel. 977830119 ( Fax. 977830564 j conselicomarcalÒpriorat.cat l. vv priorat.cat
 
-Número: 2022-0004 Data: 19/01/2022
 
 <!-- pàgina 9 -->
 
@@ -528,9 +508,7 @@ Efectes:
 
 Palau dels Comtes d'Azara i Plaça de la Quartera, 1 / 43730 Falset l Tel. 977830119 i Fax. 977830564 I consellcomarcalòpriorat.cat i. vvv.priorat.cat
 
-Consell Comarcal del Priorat
 
-CONVENI
 
 19/01/2022
 

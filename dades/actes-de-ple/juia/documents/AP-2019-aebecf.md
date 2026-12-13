@@ -71,7 +71,6 @@ En primer lloc pren la paraula la Secretària de la Corporació, per manifestar 
 
 > AJUNTAMENT DE JUIÀ  c. Baix Nº 10  17462 Juià (Girona)  tel. 972490230 **www.juia .cat** 
 
-correu electrònic **<u>ajuntament@juia.cat</u>**
 
 <!-- pàgina 3 -->
 
@@ -99,7 +98,6 @@ A aquest efecte, la Secretària de l’Ajuntament procedeix a cridar en veu alta
 
 > AJUNTAMENT DE JUIÀ  c. Baix Nº 10  17462 Juià (Girona)  tel. 972490230 **www.juia .cat** 
 
-correu electrònic **<u>ajuntament@juia.cat</u>**
 
 <!-- pàgina 4 -->
 
@@ -119,9 +117,7 @@ Seguidament la Mesa comprova les credencials presentades i les acreditacions de 
 
 A continuació, es comprova que tots els Regidors electes han formulat les declaracions referides a l'article 75.7 de la Llei 7/1985, de 2 d'abril, Reguladora de les Bases del Règim Local, convidant el President de la mesa d'Edat als Regidors electes a què exposin si els afecta alguna causa d'incompatibilitat sobrevinguda amb posterioritat a la seva declaració, sense que per part d'ells hi hagi manifestació alguna. 
 
-AJUNTAMENT DE JUIÀ  c. Baix Nº 10  17462 Juià (Girona)  tel. 972490230 **www.juia .cat** 
 
-correu electrònic **<u>ajuntament@juia.cat</u>**
 
 <!-- pàgina 5 -->
 
@@ -144,9 +140,7 @@ Els regidors electes, d’un en un, emeten el seu jurament o promesa de respecte
 |Carles Pages i Sala|JxCAT-JUNTS|SI HO PROMETO|
 
 
-AJUNTAMENT DE JUIÀ  c. Baix Nº 10  17462 Juià (Girona)  tel. 972490230 **www.juia .cat** 
 
-correu electrònic **<u>ajuntament@juia.cat</u>**
 
 <!-- pàgina 6 -->
 
@@ -174,7 +168,6 @@ a) _Poden ser candidats tots els regidors que encapçalin les seves corresponent
 
 > AJUNTAMENT DE JUIÀ  c. Baix Nº 10  17462 Juià (Girona)  tel. 972490230 **www.juia .cat** 
 
-correu electrònic **<u>ajuntament@juia.cat</u>**
 
 <!-- pàgina 7 -->
 
@@ -202,9 +195,7 @@ A la vista dels candidats presentats, la presidència de la Mesa proclama com a 
 
 A continuació es procedeix a la realització de la votació a mà alçada el resultat de la votació es el següent : 
 
-AJUNTAMENT DE JUIÀ  c. Baix Nº 10  17462 Juià (Girona)  tel. 972490230 **www.juia .cat** 
 
-correu electrònic **<u>ajuntament@juia.cat</u>**
 
 <!-- pàgina 8 -->
 
@@ -235,7 +226,6 @@ A continuació, de conformitat amb l'article 18 del TRRL i article 40.2 del Regl
 
 > correu electrònic **<u>ajuntament@juia.cat</u>** 
 
-AJUNTAMENT DE JUIÀ  c. Baix Nº 10  17462 Juià (Girona)  tel. 972490230 **www.juia .cat**
 
 <!-- pàgina 9 -->
 
@@ -251,9 +241,7 @@ Finalment pren la paraula l’Alcalde i procedeix a pronunciar el discurs corres
 
 Gràcies per aquesta vara d’alcalde, que representa la història que d’altres alcaldes han disposat i passat en el nostre poble al llarg dels anys. Es un element que diua la persona que la te,  que ho ha de fer amb dignitat i ha d’estar al servei del seu poble. Ja ho faré, hem comprometo a fe-ho, amb dignitat, amb orgull, i serenor. Gràcies al meu grup, que junts hem fet possible aquest moment. I també haig d’agrair als presents com als absents, que en un moment de la seva vida hagin 
 
-AJUNTAMENT DE JUIÀ  c. Baix Nº 10  17462 Juià (Girona)  tel. 972490230 **www.juia .cat** 
 
-correu electrònic **<u>ajuntament@juia.cat</u>**
 
 <!-- pàgina 10 -->
 
@@ -266,6 +254,4 @@ Seguidament, el Sr. Carlos Pages Salas Alcalde-President aixeca la Sessió sent 
 Així ho signa digitalment com Alcalde President de l’Ajuntament de Juià juntament amb la Secretaria-Interventora habilitada. 
 
 
-AJUNTAMENT DE JUIÀ  c. Baix Nº 10  17462 Juià (Girona)  tel. 972490230 **www.juia .cat** 
 
-correu electrònic **<u>ajuntament@juia.cat</u>**

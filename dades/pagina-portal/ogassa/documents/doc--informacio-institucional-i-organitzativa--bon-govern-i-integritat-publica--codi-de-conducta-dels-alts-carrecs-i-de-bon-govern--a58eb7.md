@@ -55,7 +55,6 @@ Av. de les Mines, 13 – Telèfon i fax 972 720 380 – 17861 Ogassa – El Ripo
 **Ajuntament d’Ogassa** 
 
 
-NIF: P1711900I 
 
 ## **Referents del Codi** 
 
@@ -74,7 +73,6 @@ Av. de les Mines, 13 – Telèfon i fax 972 720 380 – 17861 Ogassa – El Ripo
 **Ajuntament d’Ogassa** 
 
 
-NIF: P1711900I 
 
 ## **1. Objecte i finalitat** 
 
@@ -112,7 +110,6 @@ Av. de les Mines, 13 – Telèfon i fax 972 720 380 – 17861 Ogassa – El Ripo
 
 # **Ajuntament d’Ogassa** 
 
-NIF: P1711900I 
 
 les persones i institucions, sense perjudicis ni discriminacions, amb tota la dignitat que correspon. 
 
@@ -158,7 +155,6 @@ Av. de les Mines, 13 – Telèfon i fax 972 720 380 – 17861 Ogassa – El Ripo
 
 # **Ajuntament d’Ogassa** 
 
-NIF: P1711900I 
 
 - p) Impulsar el desenvolupament progressiu d’una cultura ètica en l’organització municipal, incorporant també el vessant ètic en el desenvolupament normatiu i competencial de l’Ajuntament. 
 

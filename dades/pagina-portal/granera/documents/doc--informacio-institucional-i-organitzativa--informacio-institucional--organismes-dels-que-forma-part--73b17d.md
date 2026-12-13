@@ -148,11 +148,9 @@ Dinamitzar econòmicament el Moianès i promocionar el territori com un lloc atr
 
 <!-- pàgina 2 -->
 
-BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
 22 / 6 / 2006 
 
-Núm. 148 / Pàg. 15 
 
 # Administració Local 
 
@@ -292,9 +290,7 @@ sorci i transigir sobre ells.
 
 <!-- pàgina 3 -->
 
-BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
-Núm. 148 / Pàg. 16 
 
 22 / 6 / 2006 
 
@@ -446,11 +442,9 @@ d. En els de consultoria i assistència, més
 
 <!-- pàgina 4 -->
 
-BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
 22 / 6 / 2006 
 
-Núm. 148 / Pàg. 17 
 
 # Administració Local 
 
@@ -592,9 +586,7 @@ De concórrer les circumstàncies indicades en el paràgraf anterior, quedaran a
 
 <!-- pàgina 5 -->
 
-BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
-Núm. 148 / Pàg. 18 
 
 22 / 6 / 2006 
 
@@ -748,11 +740,9 @@ Incorporació de membres
 
 <!-- pàgina 6 -->
 
-BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
 22 / 6 / 2006 
 
-Núm. 148 / Pàg. 19 
 
 # Administració Local 
 

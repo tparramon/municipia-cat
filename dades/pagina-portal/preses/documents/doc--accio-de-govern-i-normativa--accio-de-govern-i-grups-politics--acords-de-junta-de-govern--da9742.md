@@ -48,7 +48,6 @@ Comprovat que el quòrum dels assistents compleix allò que estableix l’articl
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 6. Proposta d'aprovació d'una llicència d'obres per canviar els remats de la paret de la tanca del davant de l'habitatge situat a la carretera de Santa Coloma, 28, a nom del Sr. P.M.G. 
 
@@ -84,7 +83,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 22. Proposa d'aprovació d'una sol·licitud de subvenció a la Diputació de Girona en el marc del "Programa per la realització d'activitats de promoció de la salut (Pm07)" per l'any 2016. 
 
@@ -130,7 +128,6 @@ Visites en dues ocasions Sra. P. i advocat, tema Ll.
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 Visita Sr. T. Planeta Màgic interessat en traspassar-ho ja que els actuals ho deixen. Interessaria obtenir el lloguer del terreny del davant per complementar l’activitat lúdica amb ponis. 
 
@@ -164,7 +161,6 @@ Tercer.- Expedir les corresponents ordres de pagament contra la Tresoreria munic
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 En data 12 de juliol de 2016 (REN núm. 1-2016-001381-1) la Sr. ACC en nom propi, va sol·licitar es tingués per formulada i es donés conformitat a la Comunicació Ambiental a l’Ajuntament de les Preses per l’obertura d’una activitat innòcua, de docència d’idiomes. 
 
@@ -190,7 +186,6 @@ _Cinquè -_ Liquidar l’import de **58,62 euros** en concepte de _“taxa per l
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 _Sisè.-_ Notificar els presents acords a la Sra. ACC i al Consorci de Medi ambient i salut pública de la Garrotxa (SIGMA). 
 
@@ -218,7 +213,6 @@ _Segon.-_ Advertir a l’interessat que, un cop efectuada la comunicació, l’o
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 _Tercer.-_ Fer avinent a l’interessat que, per tal de donar compliment al que regeix en matèria de Seguretat i Salut, caldrà que el propi industrial que realitzarà l’obra, efectuï l’avaluació de riscos i adopti les mesures que calgui. 
 
@@ -246,7 +240,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 **12** - El contractista serà l’únic responsable que el personal que intervé a l’obra, es trobi emparat per les prestacions de la **seguretat social** així com també de les mesures de seguretat que s’ha de prendre en la seva execució. 
 
@@ -274,7 +267,6 @@ Vist que, el pressupost conforme al cost estimat de les obres sol·licitades puj
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 Atès que, d’acord amb l’article 21.1.q) de la Llei 7/1985, de 2 d’abril, reguladora de les Bases de règim local i l’article 53.1.r) del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, la competència per l’atorgament de les llicències correspon a l’Alcaldia. No obstant això, aquesta competència va ser delegada a la Junta de govern local per l’Alcaldia en data 22 de juny de 2015. 
 
@@ -300,7 +292,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 les taxes corresponents. De no existir pròrroga la llicència estarà caducada en acabar el termini de vigència, assenyalat a l’esmentada llicència. 
 
@@ -334,7 +325,6 @@ Vist que la documentació presentada per l’interessat és suficient i adequada
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 Vist l’informe favorable emès, en data 25 d’agost de 2016, per l’arquitecte tècnic, Sr. Ernest Oliveras Aumallé, col·legiat al Col·legi d’Aparelladors, Arquitectes Tècnics i Enginyers d’Edificació de Girona amb el núm. 207. 
 
@@ -360,7 +350,6 @@ _Cinquè.-_ Advertir a l’interessat que si en el transcurs d’algun dels dos 
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 _Sisè.-_ Advertir que les condicions generals per a la present comunicació d’obra són les següents: 
 
@@ -384,7 +373,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 **16** - La present llicència només autoritza l’execució de les obres que s’hi esmenten, sense que en cap cas dispensi de tramitar amb les formalitats del cas la llicència corresponent als **usos** els quals es destinés l’immoble construït. 
 
@@ -414,7 +402,6 @@ _Primer.-_ Denegar la llicència urbanística sol·licitada en data  30 de juny 
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 on comença el terme municipal de les Preses, d’acord amb les determinacions establertes en l’informe desfavorable emès pel director del Parc Natural de la Zona Volcànica de la Garrotxa, de data 4 d’agost de 2016, ratificat per l’informe emès per l’arquitecte tècnic, Sr. Ernest Oliveras Aumallé. 
 
@@ -444,7 +431,6 @@ _Primer.-_ Donar-se per assabentat de la comunicació presentada en data  23 d'a
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 de comunicació per canviar els rajols de l'escala exterior, ubicada a l’avinguda de la Constitució, 34, 17178 de les Preses, d’acord amb les determinacions establertes en l’informe favorable emès, en data 28 d’agost de 2016, per l’arquitecte tècnic, Sr. Ernest Oliveras Aumallé. 
 
@@ -476,7 +462,6 @@ _Cinquè.-_ Advertir que les condicions generals per a la present comunicació d
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 **11** - El davant de la casa o del solar on es realitzin les obres de nova construcció, o que afectin la façana o part anterior de la coberta, es tancaran sempre amb un **clos de protecció** , de fusta, maó o metàl·lic, que no impedeixi el trànsit públic. Les **bastides** hauran de reunir les condicions mínimes de seguretat previstes en la legislació vigent. 
 
@@ -504,7 +489,6 @@ Vist que la documentació presentada per l’interessat és suficient i adequada
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 Vist l’informe favorable emès, en data 25 d’agost de 2016, per l’arquitecte tècnic, Sr. Ernest Oliveras Aumallé, col·legiat al Col·legi d’Aparelladors, Arquitectes Tècnics i Enginyers d’Edificació de Girona amb el núm. 207. 
 
@@ -530,7 +514,6 @@ _Quart.-_ Advertir a l’interessat que si en el transcurs d’algun dels dos te
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 _Cinquè - Un cop executada l’obra caldrà comunicar-ho a l’Ajuntament, entenent que es tracta d’una modificació no substancial, la posada en funcionament de l’ampliació projectada_ .” 
 
@@ -556,7 +539,6 @@ _Sisè -_ Advertir que les condicions generals de la present llicència d’obra
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 **15** - Una vegada acabada l’obra l’interessat en el termini legal, haurà d’efectuar la corresponent **declaració d’alta** o variació de les condicions físiques de la finca, a efectes de la seva tributació en al **contribució** per riquesa urbana. 
 
@@ -584,7 +566,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 _Primer.-_ Atorgar la pròrroga de llicència urbanística presentada en data  25 d'agost de 2016 (RE núm. 1616/2016), pel Sr. J.M.T.P., on sol·licitava una pròrroga de la llicència  d'obres de l’expedient núm. 37/11, per la reforma i rehabilitació d'una cabanya i adaptació per ús d'habitatge a la carretera d'Olot, 8, 17178 de les Preses, d’acord amb les determinacions establertes en l’informe favorable emès, en data 25 d’agost, per l’arquitecte tècnic, Sr. Ernest Oliveras Aumallé. 
 
@@ -614,7 +595,6 @@ _Cinquè.-_ Advertir que les condicions generals per a la present comunicació d
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 **9** - El titular de la llicència haurà de construir al seu càrrec la **vorera** , segons el model, rasant i amplada que figura a la corresponent ordenança reguladora de la zona. En cas de construir-se un **gual** per a l’entrada i sortida de vehicles, s’haurà de sol·licitar l’oportuna llicència. 
 
@@ -644,7 +624,6 @@ De conformitat amb la Llei 16/2015, del 21 de juliol, de simplificació de l’a
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 de 28 d’abril pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, 
 
@@ -674,7 +653,6 @@ Primer.- Aprovar inicialment el _<u>Projecte executiu de supressió de barreres 
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 Segon.- Obrir un termini d’informació pública i notificació individual si s’escau, de 30 dies hàbils, durant el qual es podran formular al·legacions i/o reclamacions. 
 
@@ -702,7 +680,6 @@ _Segon.-_ Advertir a l’interessat que, un cop efectuada la comunicació, l’o
 
 <!-- pàgina 24 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 _Tercer.-_ Fer avinent a l’interessat que, per tal de donar compliment al que regeix en matèria de Seguretat i Salut, caldrà que el propi industrial que realitzarà l’obra, efectuï l’avaluació de riscos i adopti les mesures que calgui. 
 
@@ -728,7 +705,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 25 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 **12** - El contractista serà l’únic responsable que el personal que intervé a l’obra, es trobi emparat per les prestacions de la **seguretat social** així com també de les mesures de seguretat que s’ha de prendre en la seva execució. 
 
@@ -756,7 +732,6 @@ Vist que, el pressupost conforme al cost estimat de les obres sol·licitades puj
 
 <!-- pàgina 26 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 Atès que, d’acord amb l’article 21.1.q) de la Llei 7/1985, de 2 d’abril, reguladora de les Bases de règim local i l’article 53.1.r) del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, la competència per l’atorgament de les llicències correspon a l’Alcaldia. No obstant això, aquesta competència va ser delegada a la Junta de govern local per l’Alcaldia en data 22 de juny de 2015. 
 
@@ -782,7 +757,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 27 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 les taxes corresponents. De no existir pròrroga la llicència estarà caducada en acabar el termini de vigència, assenyalat a l’esmentada llicència. 
 
@@ -812,7 +786,6 @@ Vist que la documentació presentada per l’interessat és suficient i adequada
 
 <!-- pàgina 28 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 Vist l’informe favorable emès, en data 6 de setembre de 2016, per l’arquitecte tècnic, Sr. Ernest Oliveras Aumallé, col·legiat al Col·legi d’Aparelladors, Arquitectes Tècnics i Enginyers d’Edificació de Girona amb el núm. 207. 
 
@@ -838,7 +811,6 @@ _Cinquè.-_ Advertir a l’interessat que si en el transcurs d’algun dels dos 
 
 <!-- pàgina 29 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 _Sisè.-_ Advertir que les condicions generals per a la present comunicació d’obra són les següents: 
 
@@ -864,7 +836,6 @@ _Sisè.-_ Advertir que les condicions generals per a la present comunicació d�
 
 <!-- pàgina 30 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 **16** - La present llicència només autoritza l’execució de les obres que s’hi esmenten, sense que en cap cas dispensi de tramitar amb les formalitats del cas la llicència corresponent als **usos** els quals es destinés l’immoble construït. 
 
@@ -896,7 +867,6 @@ Vist que en Junta de govern local, de data 13 de juliol de 2016, es va autoritza
 
 <!-- pàgina 31 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 Vist l’escrit presentat pel Sr. R.B.E., en data 5 d’agost de 2016 (REN núm. 1524/2016), mitjançant el qual feia constar la impossibilitat de fer efectiva la llicència d’ocupació temporal de l’Antiga Estació degut a la dissolució de l’empresa CAMPI QUI PUGUI, SCP i a la baixa mèdica del Sr. R.B.E. 
 
@@ -926,7 +896,6 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 <!-- pàgina 32 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 _Primer_ .- Sol·licitar la subvenció convocada per l’Organisme autònom de salut pública de la Diputació de Girona (Dipsalut), per a l’execució del programa en el marc del Catàleg de serveis per l’any 2016 (Pt10. Programa de suport econòmic a les actuacions per a la lluita i control integrat de plagues urbanes) per un import de 1.415,76 euros. 
 
@@ -958,7 +927,6 @@ Vist que en el Pressupost de la Corporació de l’exercici 2016, al capítol IV
 
 <!-- pàgina 33 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 entitats. 
 
@@ -999,7 +967,6 @@ I d’una altra part:
 
 <!-- pàgina 34 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 **“AMB LA COL·LABORACIÓ DE L’AJUNTAMENT DE LES PRESES”** 
 
@@ -1037,7 +1004,6 @@ El Sr. JM.M.C propietari del referit terreny i l’Ajuntament han arribar a un a
 
 <!-- pàgina 35 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 _Primera.- El Sr. JMM cedeix l’ús de la finca que llinda amb la calçada del carrer Camp del Prat, la qual es troba inclosa dins el sòl urbanitzable del Sector Sud (la Torre – Bellot)de les Preses descrites a l’antecedent I a l’Ajuntament de les Preses per a la instal·lació de zona d’aparcament per les festes del municipi, així com també per actes que es desenvolupin a la zona del Centre Cultural, Pista Poliesportiva o Camp de Futbol del C.F. les Preses._ 
 
@@ -1063,7 +1029,6 @@ _Tercer_ .-  NOTIFICAR l’adopció del present acords al Sr. J.M.M.C i emplaça
 
 <!-- pàgina 36 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 **22. Proposta d'aprovació d'una exempció de l'IVTM 2017 per minusvalia, del vehicle amb matrícula 9786BLY, a favor de la Sra. M.Á.S.L.** 
 
@@ -1108,7 +1073,6 @@ _Tercer.-_ Notificar els presents acords al interessat.
 
 <!-- pàgina 37 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 ### **23. Proposta d'aprovació d'una modificació de l'Ordenança núm. 3, reguladora dels preus públics de la Llar d'Infants** 
 
@@ -1136,7 +1100,6 @@ _<mark>ARTICLE 3 - Obligats al pagament</mark>_
 
 <!-- pàgina 38 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 _<mark>Estan obligats al pagament els que gaudeixin o utilitzin els serveis o activitats establerts a l'article anterior.</mark>_ 
 
@@ -1170,7 +1133,6 @@ _2._ _<mark>Llevat que expressament s'indiqui el contrari, les tarifes dels preu
 
 <!-- pàgina 39 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 _<mark>utilització o l'aprofitament, l'època o el moment en què es produeix, etc.) i es pot arribar, en casos justificats, a la gratuïtat del servei o l'aprofitament.</mark>_ 
 
@@ -1206,7 +1168,6 @@ _<mark>La present Ordenança, aprovada inicialment pel Ple en la sessió celebra
 
 <!-- pàgina 40 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 #### _<mark>ANNEX</mark>_ 
 
@@ -1240,7 +1201,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 
 
 <!-- pàgina 41 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 |**DESCOMPTE DEL SERVEI**<br>**PER FAMÍLIA NOMBROSA:**|Família 3 fills: 20%<br>Família més de 3 fills: 30%|
 |---|---|
@@ -1300,7 +1260,6 @@ _<mark>ARTICLE 7 – Tarifes</mark>_
 
 <!-- pàgina 43 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 _<mark>1. Els preus públics que s'estableixen són els que es consignen a l'annex de la present Ordenança, els quals podran ser modificats per acord de Junta de Govern Local.</mark>_ 
 
@@ -1339,7 +1298,6 @@ _<mark>Disposició final La present Ordenança, aprovada inicialment pel Ple en 
 
 <!-- pàgina 44 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 |_10 entrades_|_35,00 €_||
 |---|---|---|
@@ -1385,7 +1343,6 @@ _AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 
 
 <!-- pàgina 45 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 |_Tot el dia_|_7,80 €_|_9,35 €_||
 |---|---|---|---|
@@ -1428,7 +1385,6 @@ _Segon_ .- Sotmetre aquest acord a informació pública (mitjançant edicte publ
 
 <!-- pàgina 46 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 que creguin oportuns. Transcorregut el període indicat, i si no hi ha hagut cap reclamació o suggeriment, l’acord d’aprovació inicial esdevindrà definitiu. 
 
@@ -1467,7 +1423,6 @@ _Tercer.-_ Aprovar la baixa del rebut indegut corresponent a:
 
 <!-- pàgina 47 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 |**NOM:**|**CONCEPTE**|**NÚM. REBUT**|**IMPORT**|
 |---|---|---|---|
@@ -1511,7 +1466,6 @@ Vist que, des de l’Àrea de Recaptació d’aquest Ajuntament, s’ha calculat
 
 <!-- pàgina 48 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 |17148A005000630000GB|IRUS|913,00 €|5,93 €|IRUS|1.674,94 €|10,89 €|_-4,95 €_||
 |---|---|---|---|---|---|---|---|---|
@@ -1561,7 +1515,6 @@ I vist que l’import pendent de pagament dels rebuts del padró d’IBI 2016 as
 
 <!-- pàgina 49 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2016/13, de data 28/09/2016 19:00:00_ 
 
 Ateses les determinacions de l’article 14.1.a) del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les Hisendes Locals, l’article 221 de la Llei estatal 58/2003, de 17 de desembre, General Tributària i 55 i ss. del Real Decret 939/2005, de 29 de juliol, pel qual s’aprova el Reglament General de Recaptació. 
 

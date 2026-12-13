@@ -95,7 +95,6 @@ Abans de començar les obres caldrà presentar:
 2. D’acord amb l’art. 89 del Decret 179/1995, de 13 de juny, que aprova el Reglament d’obres, activitats i serveis de les entitats locals, estan subjectes a llicència prèvia els actes d’edificació i 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -148,7 +147,6 @@ No obstant el que disposa l'article 187.1 i 2 TRLU s'han de tenir en compte les 
 - a.  Les obres d’urbanització incloses en els plans o els projectes d’urbanització. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -175,7 +173,6 @@ Tal i com estableix l’art. 188.2 del Decret legislatiu 1/2010, del 3 d’agost
 La persona titular de la llicència urbanística per a l’execució d’obres ha de lliurar a l’Ajuntament una còpia de l’acta d’inici d’obres estesa per la direcció facultativa de les obres i, posteriorment, una còpia del certificat final d’obres expedit per aquesta mateixa direcció. Si les obres 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -206,7 +203,6 @@ S'adverteix la persona sol·licitant que en el termini d’un mes comptat des de
 TERCER. Sens perjudici de les comprovacions que siguin necessàries sobre el cost real i efectiu de l’obra una vegada finalitzada i de les liquidacions complementàries que procedeixin, 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -246,7 +242,6 @@ Transcorregut el termini de pagament voluntari sense que s’hagi efectuat el pa
 Per transferència bancària, fent constar el número d’expedient que figura en aquesta notificació. Caixa Agrària de la Palma d’Ebre (oficines) CAIXABANK ES40 2100 0702 0602 0001 4256 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -287,7 +282,6 @@ La Legislació aplicable és la següent:
 - El Reial decret 1000/2010, de 5 d'agost, sobre Visat Col·legial Obligatori. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -325,7 +319,6 @@ Contra la present resolució, per tractar-se d’un acte administratiu de tràmi
 S'aprova per unanimitat dels assistents. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -362,7 +355,6 @@ SEGON.- Els pagaments s’efectuaran per ordre de l’alcaldia, procedint-se, a 
 TERCER.- Comunicar-ho a Intervenció i a Tresoreria, a l'efecte de registrar les corresponents anotacions comptables, i per tal que porti a terme les actuacions adients de conformitat amb la normativa aplicable. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -395,7 +387,6 @@ Hi ha la necessitat de reconèixer les obligacions relacionades a l’annex 1 pr
 4. L’article 60.1 del RD 500/1990 de 20 d’abril, pel qual desenvolupa el capítol primer del Títol sisè de la Llei 39/1988, de 28 de desembre, reguladora de les Hisendes locals, en matèria de pressupostos disposa que correspon a l’alcalde el reconeixement i la liquidació d’obligacions derivades dels compromisos de despesa legalment adquirits. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -428,7 +419,6 @@ S'aprova per unanimitat dels assistents.
 2. L'alcaldia ha presentat el pressupost de Mr. Biet Puells Computers per l'execució del contracte per un import de 109,00 €, IVA exclòs i 22,89 € d'IVA . 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -469,7 +459,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJA
 **Segon.** Autoritzar la despesa per import de 131,89 €, IVA inclòs, amb el desglossament següent: 109,00 €, pressupost net, i 22,89 € en concepte d’Impost sobre el valor (IVA) afegit al tipus del 21%, amb càrrec a l'aplicació pressupostària 920/22799 del pressupost vigent, i, si 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -508,7 +497,6 @@ S'aprova per unanimitat dels assistents.
 - L'art. 131 de la Llei 9/2017, de 8 de novembre, que aprova la Llei de contractes del sector públic (en endavant LCSP) preveu que els contractes menors es poden adjudicar 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -549,7 +537,6 @@ directament a qualsevol empresari amb capacitat d’obrar i que disposi de l’h
 **Cinquè.** Publicar l'extracte de les dades bàsiques del present contracte al Portal de transparència i al perfil del contractant. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -592,7 +579,6 @@ S'aprova per unanimitat dels assistents.
 **9. EGARSAT, SLU, Lot 6** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -629,7 +615,6 @@ L’Acord en qüestió i els seus contractes basats tenen caràcter administrati
 **Primer.-** Disposar l’adhesió del municipi de la Palma d'Ebre a l’Acord marc de subministrament d’aparells desfibril·ladors (DEA) i els seus serveis associats de manteniment i formació (Exp. 2021.01) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -666,7 +651,6 @@ A la vista de les característiques del contracte que es pretén adjudicar així
 #### **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -704,7 +688,6 @@ Vist quant antecedeix, es considera que l'expedient ha seguit la tramitació est
 **SETÈ.** Designar als membres de la mesa de contractació i publicar la seva composició en el perfil de contractant: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -743,7 +726,6 @@ S'aprova per unanimitat dels assistents.
 - L'art. 131 de la Llei 9/2017, de 8 de novembre, que aprova la Llei de contractes del sector públic (en endavant LCSP) preveu que els contractes menors es poden adjudicar directament a qualsevol empresari amb capacitat d’obrar i que disposi de l’habilitació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -787,7 +769,6 @@ professional necessària per fer la prestació, complint les normes que establei
 **Cinquè.** Publicar l'extracte de les dades bàsiques del present contracte al Portal de transparència i al perfil del contractant. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -818,7 +799,6 @@ La Legislació aplicable a l'assumpte és la següent:
 — El Reial decret 817/2009, de 8 de maig, pel qual es desenvolupa parcialment la Llei 30/2007, de 30 d'octubre, de Contractes del Sector Públic. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -856,7 +836,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -867,14 +846,12 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJA
 Secretària interventora Alcaldessa Sara Alcoverro Rel Marina Rojals del Àlamo 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
 <!-- pàgina 24 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -932,7 +909,6 @@ _En data 12 de gener de 2021, la tècnica municipal ha redactat informe en el qu
 - _Un document d'acceptació que sigui signat per un gestor de residus autoritzat per tal de garantir la correcta destinació dels residus separats per tipus. En aquest document hi ha de constar el codi de gestor, el domicili de l'obra i l'import rebut en concepte de dipòsit per a la posterior gestió._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ROSA MARIA POYO PERELLO  - DNI ** SaraAlcoverro Rel - DNI** (SIG)el dia 2016/01/2023 a les 2013:2756:2032 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -983,7 +959,6 @@ _Amb el moment que tinguem tot el Desplegament definit, aportarem tot el que ens
    - Classificació del sòl: urbà. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ROSA MARIA POYO PERELLO  - DNI ** SaraAlcoverro Rel - DNI** (SIG)el dia 2016/01/2023 a les 2013:2756:2032 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -1038,7 +1013,6 @@ _b) Un estudi d'impacte paisatgístic._
 _c) Un estudi arqueològic i un informe del Departament competent en matèria de cultura, si l'actuació afecta restes arqueològiques d'interès declarat._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ROSA MARIA POYO PERELLO  - DNI ** SaraAlcoverro Rel - DNI** (SIG)el dia 2016/01/2023 a les 2013:2756:2032 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -1069,7 +1043,6 @@ _b) Quan siguin previstes pel planejament territorial o urbanístic sense establ
 _2. En relació amb les actuacions a què fa referència l'apartat 1, correspon al Departament competent en matèria d'urbanisme la instrucció íntegra del procediment d'aprovació del projecte en una sola fase, quan l'actuació afecti terrenys de més d'un terme municipal. En aquest supòsit és preceptiu sol·licitar a les administracions municipals afectades que informin sobre l'actuació interessada. Quan l'actuació faci referència a la implantació d'un parc eòlic o una planta solar fotovoltaica en els termes regulats al capítol 4 del Decret llei de 26 de novembre de 2019, de mesures urgents per a l'emergència climàtica i l'impuls a les energies renovables, l'aprovació del projecte es tramitarà d'acord amb aquest Decret llei._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ROSA MARIA POYO PERELLO  - DNI ** SaraAlcoverro Rel - DNI** (SIG)el dia 2016/01/2023 a les 201313:275656:2032 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -1116,7 +1089,6 @@ _[...]_
 _5. Els operadors han de fer ús de les canalitzacions subterrànies o a l’interior de les edificacions que permetin el desplegament i l’explotació de xarxes públiques de comunicacions electròniques._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ROSA MARIA POYO PERELLO  - DNI ** SaraAlcoverro Rel - DNI** (SIG)el dia 2016/01/2023 a les 2013:2756:2032 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -1149,7 +1121,6 @@ _La presentació de la declaració responsable, amb el consegüent efecte d’ha
 _La inexactitud, falsedat o omissió, de caràcter essencial, en qualsevol dada, manifestació o document que acompanyi o incorpori una declaració responsable, o la no-presentació de la declaració responsable, determina la impossibilitat d’explotar la instal·lació i, si s’escau,_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ROSA MARIA POYO PERELLO  - DNI ** SaraAlcoverro Rel - DNI** (SIG)el dia 2016/01/2023 a les 2013:2756:2032 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -1180,7 +1151,6 @@ _6. Les parts han de negociar lliurement els acords de l’accés a què es refe
 _7. Les administracions públiques titulars de les infraestructures a què es fa referència en aquest article tenen dret a establir les compensacions econòmiques que corresponguin per l’ús que en facin els operadors._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ROSA MARIA POYO PERELLO  - DNI ** SaraAlcoverro Rel - DNI** (SIG)el dia 2016/01/2023 a les 201313:275656:2032 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -1215,7 +1185,6 @@ La Palma d’Ebre, a la data de la signatura electrònica
 Signat. Rosa M. Poyo Perelló 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ROSA MARIA POYO PERELLO  - DNI ** SaraAlcoverro Rel - DNI** (SIG)el dia 2016/01/2023 a les 201313:275656:2032 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -1256,14 +1225,12 @@ Annex 1 del punt 5
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
 <!-- pàgina 34 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -1289,14 +1256,12 @@ Annex 1 del punt 6
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
 <!-- pàgina 36 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -1352,7 +1317,6 @@ Annex 1 del punt 10
 1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -1384,7 +1348,6 @@ Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJA
 **Correu: aj.palma@altanet.org                                                         C/ Major, 11 – 43370 La Palma d’Ebre Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -1429,7 +1392,6 @@ Aquest contracte es regeix per:
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 40 -->
@@ -1473,7 +1435,6 @@ El pressupost base de licitació de la contractació és de 64.787,84 IVA inclò
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 41 -->
@@ -1506,7 +1467,6 @@ El valor estimat del contracte s’estima en 53.543,67 € d’acord amb la valo
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 42 -->
@@ -1548,7 +1508,6 @@ També poden participar en aquesta licitació les unions d'empreses que es const
 **Correu: aj.palma@altanet.org                                                                         C/ Major, 11 – 43370 La Palma d’Ebre** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 43 -->
@@ -1586,7 +1545,6 @@ Requisits mínims: Disposar de, com a mínim, 3 (tres) certificats de bona execu
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 44 -->
@@ -1628,7 +1586,6 @@ Aquesta s'extingirà automàticament i serà retornada als licitadors immediatam
 **Correu: aj.palma@altanet.org                                                                         C/ Major, 11 – 43370 La Palma d’Ebre Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -1671,7 +1628,6 @@ En aquesta licitació no es contempla la possibilitat de presentar variants.
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 46 -->
@@ -1707,7 +1663,6 @@ Es considerarà efectuada la presentació de les proposicions amb la recepció, 
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 47 -->
@@ -1741,7 +1696,6 @@ Recordem que s'ha de disposar de Certificat Digital Reconegut en període de val
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -1789,7 +1743,6 @@ Les adreces electròniques que les empreses licitadores indiquin en el formulari
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 49 -->
@@ -1831,7 +1784,6 @@ En cas que es prevegi limitació al nombre de lots que es poden adjudicar a un m
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 50 -->
@@ -1869,7 +1821,6 @@ Menys d’una setmana després de signat el contracte d’adjudicació 10 punts 
 **Correu: aj.palma@altanet.org                                                                         C/ Major, 11 – 43370 La Palma d’Ebre Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 51 -->
@@ -1909,7 +1860,6 @@ Maria Mercè Garcia Pahul, i Rosa Maria Masot Florensa (suplent)
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 52 -->
@@ -1945,7 +1895,6 @@ En cas que algun document presentat per les empreses licitadores estigui malmès
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 53 -->
@@ -1985,7 +1934,6 @@ La proposició presentada per les persones naturals o jurídiques en l'adjudicac
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 54 -->
@@ -2033,7 +1981,6 @@ La determinació de les ofertes que presentin uns valors anormals s’ha de dur 
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -2072,7 +2019,6 @@ Les empreses que hagin concorregut amb oferta conjunta de licitació hauran de p
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 56 -->
@@ -2106,7 +2052,6 @@ Un cop presentada la documentació a que fa referència la clàusula 18, l’òr
 **Correu: aj.palma@altanet.org                                                                         C/ Major, 11 – 43370 La Palma d’Ebre Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 57 -->
@@ -2148,7 +2093,6 @@ El seu incompliment serà causa de resolució del contracte de conformitat amb l
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 58 -->
@@ -2186,7 +2130,6 @@ Les obres s’han d’executar amb estricta subjecció a les estipulacions que c
 **Correu: aj.palma@altanet.org                                                                         C/ Major, 11 – 43370 La Palma d’Ebre Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -2227,7 +2170,6 @@ Les penalitats previstes s'imposaran per acord de l'òrgan de contractació, ado
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 60 -->
@@ -2271,7 +2213,6 @@ Quan el contractista, per causes imputables a aquest, hagués incorregut en demo
 **Correu: aj.palma@altanet.org                                                                         C/ Major, 11 – 43370 La Palma d’Ebre Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -2310,7 +2251,6 @@ El director facultatiu de l'obra expedirà mensualment les certificacions que co
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 62 -->
@@ -2352,7 +2292,6 @@ En aquesta licitació, no es contempla la possibilitat de la revisió de preus.
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 63 -->
@@ -2386,7 +2325,6 @@ L’incompliment de les obligacions en matèria mediambiental, social o laboral 
 **Correu: aj.palma@altanet.org                                                                         C/ Major, 11 – 43370 La Palma d’Ebre** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Sara Alcoverro Rel - DNI ** (SIG) el dia 20/01/2023 a les 13:56:32 i MARINA ROJALS DEL ALAMO - DNI ** (SIG) el dia 23/01/2023 a les 10:55:42
 ```
 
@@ -2435,7 +2373,6 @@ Els licitadors i els contractistes assumeixen les obligacions següents:
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 65 -->
@@ -2475,7 +2412,6 @@ El contracte només es pot modificar per raons d’interès públic, en els caso
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 66 -->
@@ -2515,7 +2451,6 @@ Els drets i les obligacions que dimanen d’aquest contracte es podran cedir per
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 67 -->
@@ -2553,7 +2488,6 @@ La infracció de les condicions establertes en aquesta clàusula i en l’articl
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 68 -->
@@ -2587,7 +2521,6 @@ Un cop recepcionades les obres s’ha de procedir a l’amidament general amb l�
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 69 -->
@@ -2623,7 +2556,6 @@ Atès el caràcter exclusivament administratiu del contracte, totes les qüestio
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 70 -->
@@ -2643,7 +2575,6 @@ _La Instrucció 1/2016, de 26 de juliol, del Ple de la Junta Consultiva de Contr
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 71 -->
@@ -2669,13 +2600,11 @@ _En aquests plecs, d'acord amb la clàusula 14, proposem com a criteri econòmic
 **Tel.: 977 819 064 -  Fax: 977 819 253** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 72 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```

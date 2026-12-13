@@ -60,7 +60,6 @@ Comprovat que el quòrum dels assistents compleix allò que estableix l’articl
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 
 8. Punts d’urgència. 
@@ -91,7 +90,6 @@ Es va mantenir una reunió amb el cos de Mossos d’Esquadra i es va acordar que
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 Com a conseqüència d’aquesta adhesió aquest mes de juliol s’han cobrat 44.000 euros i queden pendents altres sumes, properes als 100.000 euros, que igualment vindran liquidades per raó de la subscripció d’aquest conveni. 
 
@@ -119,7 +117,6 @@ Es va acordar que es treballaria en aquestes 3 opcions i el Departament encarreg
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 Rotondes: Els presents a la reunió van ser informats de l’oposició veïnal i es va acordar, a petició de l’Ajuntament de les Preses, deixar la proposta damunt la taula i estudiar propostes alternatives com per exemple la creació d’un tercer carril a la zona de la Bòbila o la possibilitat de fer una nova regulació semafòrica, emprant semàfors que disposessin de sensors de velocitat això és, a més velocitat, semàfor vermell, sensibles al trànsit a les cruïlles de Can Central i C/ Marboleny (vermell si no hi ha cotxes i verd a la C152)  i que s’activés per cicles quan hi hagués cotxes. Aquesta senyalització semafòrica afectaria el semàfor que hi ha al nucli central del poble i també el semàfor que hi ha a la zona del Bosc de Tosca. 
 
@@ -143,7 +140,6 @@ Acte seguit es procedeix a donar compte dels Decrets d'Alcaldia (15 a 22).
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 **_Decret d’Alcaldia núm. 17/2016_** _, de data 7 de juny de 2016_ : D’aprovació d'una llicència d'ocupació de via pública al carrer del Teixos i al carrer de l'Estació pels dies 9 i 10 de juliol per l'organització de la Fira d'Herbes Remeieres. 
 
@@ -173,7 +169,6 @@ De conformitat amb l’article 177 Reial decret legislatiu 2/2004, de 5 de març
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 L’acord d’aprovació inicial ha d’exposar-se al públic per termini mínim de quinze dies hàbils, mitjançant anuncis al Butlletí Oficial de la Província i al tauler d’edictes de l’Ajuntament per tal que els veïns puguin examinar l’expedient i formular les reclamacions que estimin pertinents. 
 
@@ -215,7 +210,6 @@ _Primer.-_ Aprovar l’expedient de crèdit extraordinari i suplement de crèdit
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 |443|62400|REMOLC<br>|2.102,98 €|
 |---|---|---|---|
@@ -265,7 +259,6 @@ _AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 |**TRASPAS D**|**E PARTI**|**DES**||
 |---|---|---|---|
@@ -290,7 +283,6 @@ El regidor d’Hisenda exposa, en relació a l’increment d’ingressos provine
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 posterior i per tant alhora de fer el pressupost es parteix d’uns càlculs aproximats que es realitzen a partir de les liquidacions efectives corresponents a l’any anterior. 
 
@@ -320,7 +312,6 @@ Abans d’entrar al debat i votació l’alcalde exposa que hi ha uns errors, no
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 En aquest apartat la regidora Roser de Palol pregunta si no hi havia una cessió de molts anys i l’Alcalde respon que no, que es va anul·lar l’any 2010 o 2011. 
 
@@ -346,7 +337,6 @@ Debatuda i sotmesa a votació la proposta és aprovada per unanimitat.
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 Aquest punt ha estat avançat a informacions d’alcaldia i es passa al següent punt. 
 
@@ -380,7 +370,6 @@ Vist que en data 11 de juliol de 2016, la Sra. Roser de Palol Masó, en represen
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 Municipal i de règim local de Catalunya, procedeix la seva inclusió en l’ordre del dia, debat i votació, en els següents termes: 
 
@@ -408,7 +397,6 @@ _Aquesta iniciativa no ha estat ben rebuda per bona part dels veïns, sobretot p
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 - _7- La construcció de les rotondes podria endarrerir encara més el projecte i construcció de la carretera que unirà els túnels de Bracons amb Olot, fet que perjudica el nostre poble ._ 
 
@@ -436,7 +424,6 @@ De l’altra indica que l’equip de govern, a l’acte del juny, va explicar di
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 _provisionalment han de resoldre els problemes de trànsit fins a l’activació de la variant, ja que poden ser un problema per als vehicles articulats, sobretot la del Vertisol” , o: “..veig molt clara la necessitat d’executar la rotonda de l’escola la Bòbila però no tinc clara la de l’altra banda i em pregunto si es podria modificar-ne el traçat”._ Val a dir que en aquell ple també varen assistir veins algún dels quals també va manifestar el seu punt de vista en el sentit de veure clara i lògica la rotonda de la Bòbila però no l’altra, ja que al seu entendre seria més lògic de construir a l’alçada de la Ferreteria  Cal Oliver (Oliveras) o del Centre d’Empreses? _…  En el Ple de 29/3/16, El Sr. Ayats : “ com que sembla que es tirarà endavant les obres de les rotondes, demana si hi ha un estudi fet per solucionar el tema del trànsit”_ 
 
@@ -452,7 +439,6 @@ Pren la paraula la regidora Roser de Palol la qual exposa que en campanya electo
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 Acaba indicant que això demostra un posicionament clar del seu grup en contra de les rotondes i que aquestes els hi van ser exposades com a quelcom fet. A tal efecte assenyala que l’obra ja estava licitada. 
 
@@ -472,7 +458,6 @@ En segon lloc indica que l’equip de govern s’havia posicionat clarament a fa
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 Pel que respecte al moviment veïnal, no és cert que aquest s’hagi polititzat. Totes les iniciatives han sortit directament dels veïns sense intervenció del seu grup, fet que corrobora la regidora Mari González la qual diu que quan va assistir a aquestes reunions sempre es va presentar com a veïna afectada, mai va demanar cap signatura ni es va fer cap actuació en nom d’ERC-Les Preses, essent mancat de rigor afirmar que l’assumpte s’ha polititzat. 
 
@@ -496,7 +481,6 @@ Vist que en data 25 de juliol de 2016, més de 660 veïns de les Preses han pres
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 4. DONAR COMPTE DELS ACORDS DELS PUNTS 1r i 2n AL DEPARTAMENT DE TERRITORI I SOSTENIBILITAT DE LA GENERALITAT I ALS AJUNTAMENTS VEÏNS DE LA VALL D’EN BAS I OLOT. 
 
@@ -526,7 +510,6 @@ _Durant la legislatura 2011/2015 ja vàrem iniciar d’immediat els contactes am
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 _traçat. Cal dir que no es tracta de la variant de Les Preses, que també hi tindríem dret, sinó d’una nova carretera competència de la Generalitat, l’eix Vic-Olot inacabat._ 
 
@@ -550,7 +533,6 @@ _Per tant, a resultes de l’acte públic, de la proposta de moció veïnal i de
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 _les cruïlles principals (Petició feta ja a finals del 2011 al Dtor. dels Serveis Territorials d’Interior, responsable del cos de mossos)._ 
 
@@ -582,7 +564,6 @@ El regidor Lluis Guillaumes explica que no s’havia pres cap decisió abans d�
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 
 La regidora Roser de Palol demana que se’ls hi enviï còpia de les actes de les Juntes de Govern Local atès que són públiques i han de ser públiques per a tot el poble. Manifesta que les ha demanat en repetides ocasions i que no li han arribat. 
@@ -613,7 +594,6 @@ L’Alcalde li diu que els hi va indicar que plantegessin el model de cadira que
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 model, sense resultat positiu. L’Alcalde els hi va indicar que plantegessin el model que els hi agradés i l’Ajuntament les recolzaria en la seva elecció. 
 
@@ -639,7 +619,6 @@ Finalment pregunta per quin motiu no va ser el propi Ajuntament el qui encarregu
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: PLE PLE2016/5 de data 27 de juliol de 2016_ 
 
 
 Pren la paraula un veí per expressar la seva satisfacció per haver conclòs que tothom actuarà amb unanimitat en aquest afer i exposa que alguns tècnics estan recollint dades a les proximitats de carreteres. L’Alcalde indica que té no constància d’aquesta presa de dades però que se’n informarà. 

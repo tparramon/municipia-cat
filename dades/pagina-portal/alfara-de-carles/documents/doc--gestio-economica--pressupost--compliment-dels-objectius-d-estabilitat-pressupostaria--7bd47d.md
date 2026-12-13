@@ -76,7 +76,6 @@ C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.
 
 7. L’article 21 del RD 1463/2007, de 2 de novembre pel qual s’aprova el reglament de la Llei 18/2001, de 12 de desembre d’Estabilitat pressupostària preveu que no s’haurà d’elaborar el pla econòmic financer en les modificacions de crèdit finançades amb romanent de tresoreria per a despeses generals. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 3 -->
 
@@ -144,7 +143,6 @@ Es realitzen els ajustos SEC següents:
 
 Per a determinar la capacitat de finançament partim del superàvit/dèficit no financer al qual li hem aplicat els ajustos calculats en punt anterior i obtenim una capacitat/necessitat de finançament consolidada d'acord amb el següent detall: 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 4 -->
 
@@ -178,7 +176,6 @@ La despesa computable serà la no financera,  exclosos els interessos del deute,
 
 En el següent quadre es pot observar el detall dels càlculs a fi de comprovar si es compleix amb l'objectiu de la regla de la despesa. 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 5 -->
 
@@ -224,7 +221,6 @@ C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.
 |Marge de compliment|||119.121,77|
 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 
 <!-- pàgina 6 -->
 
@@ -264,5 +260,4 @@ El secretari interventor,
 
 Pere Sanmartí Millan 
 
-C. Nou, 4   43528 ALFARA DE CARLES    Tel. i Fax: 977455005    www.alfaracarles.cat
 

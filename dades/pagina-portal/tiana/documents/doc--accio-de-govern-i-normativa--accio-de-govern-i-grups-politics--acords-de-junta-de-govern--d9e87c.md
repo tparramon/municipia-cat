@@ -42,7 +42,6 @@ JGL061021
 
 <!-- pàgina 2 -->
 
-JGL061021 
 
 **<mark>---------------------</mark>** 
 
@@ -66,7 +65,6 @@ JGL061021
 
 <!-- pàgina 3 -->
 
-JGL061021 
 
 <mark>ASSOCIACIÓ DOGS IN BLUE amb CIF G67112912, pel Projecte Solidari amb animals a les escoles. (Exp.2551/21)</mark> 
 
@@ -88,7 +86,6 @@ JGL061021
 
 <!-- pàgina 4 -->
 
-JGL061021 
 
 <mark>1.061,78 euros, (IVA inclòs) a QUIBAC S.L mb CIF B08325482, per la revisió anual de diferents parallamps de les dependències municipals. (Exp.2589/21).</mark> 
 
@@ -112,7 +109,6 @@ JGL061021
 
 <!-- pàgina 5 -->
 
-JGL061021 
 
 <mark>obres és de 2.044,21 euros, s’aprova la següent liquidació:</mark> 
 
@@ -140,7 +136,6 @@ JGL061021
 
 <!-- pàgina 6 -->
 
-JGL061021 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -166,7 +161,6 @@ JGL061021
 
 <!-- pàgina 7 -->
 
-JGL061021 
 
 - <mark>74 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost).</mark> 
 
@@ -199,7 +193,6 @@ _<mark>S’haurà de deixar un pas lliure de 1,50 de l’ocupació virtual de la
 
 <!-- pàgina 8 -->
 
-JGL061021 
 
 _<mark>No es podrà situar cap tipus d’instal·lació elèctrica.</mark>_ 
 
@@ -228,7 +221,6 @@ _<mark>3.- Convocar la corresponent licitació.”=</mark>_
 
 <!-- pàgina 9 -->
 
-JGL061021 
 
 
 <mark>Atès que finalitzat el termini de licitació es van presentar les empreses següents:</mark> 
@@ -271,7 +263,6 @@ JGL061021
 
 <!-- pàgina 10 -->
 
-JGL061021 
 
 - Estudios y Contratas Silvicolas S.L.: 100 punts. 
 
@@ -309,7 +300,6 @@ JGL061021
 
 <!-- pàgina 11 -->
 
-JGL061021 
 
 # **<mark>6.- CONTRACTE MENOR CAMPANYA ESTALVI ENERGÈTIC.</mark>** 
 
@@ -331,7 +321,6 @@ JGL061021
 
 <!-- pàgina 12 -->
 
-JGL061021 
 
 <mark>impermeabilitzat del conjunt i clausura d'una finestra a la façana posterior de l'escenari, d’acord amb l’oferta presentada i l’informe  dels serveis tècnics que consta a l’expedient.</mark> 
 
@@ -383,7 +372,6 @@ JGL061021
 
 <!-- pàgina 14 -->
 
-JGL061021 
 
 <mark>gestió i explotació de la deixalleria municipal, contracte subjecte a regulació harmonitzada, de la manera següent:</mark> 
 
@@ -499,7 +487,6 @@ JGL061021
 
 <!-- pàgina 16 -->
 
-JGL061021 
 
 # **<mark>80 h anuals</mark>** 
 
@@ -529,7 +516,6 @@ JGL061021
 
 <!-- pàgina 17 -->
 
-JGL061021 
 
 <mark>Cas de no complir el requeriment en el termini assenyalat, s’entendrà que el licitador ha retirat la seva oferta, havent de procedir a exigir l’import del 3 per cent del pressupost base de licitació, IVA exclòs, en concepte de penalitat.</mark> 
 

@@ -73,7 +73,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 6 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 |4.1.|VARIAC|IONS EN EL CENS DELS ENS LOCALS I DELS SEUS ENS DEPENDENTS................. 93|
 |---|---|---|
@@ -102,7 +101,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 7 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 |4.7.|COMPTES GENERALS TRAMESOS DINS DE TERMINI AMB PRINCIPALS ESTATS AMB|
 |---|---|
@@ -120,7 +118,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 8 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **ABREVIACIONS** 
 
@@ -144,7 +141,6 @@ Els imports que es presenten als quadres d’aquest informe s’han arrodonit de
 
 <!-- pàgina 9 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **1. INTRODUCCIÓ** 
 
@@ -170,7 +166,6 @@ L’abast temporal, tant de l’exercici pressupostari com de l’exercici compt
 
 <!-- pàgina 10 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 L’àmbit objectiu de l’informe se circumscriu als comptes generals de les corporacions locals, que, d’acord amb la legislació aplicable per a l’exercici 2024, estan integrats pels comptes següents: 
 
@@ -204,7 +199,6 @@ Aquest informe es refereix, per tant, a un total de 1.717 unitats comptables: el
 
 <!-- pàgina 11 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **1.2. METODOLOGIA** 
 
@@ -230,7 +224,6 @@ En aquest sentit, el departament competent en matèria de cooperació amb l’Ad
 
 <!-- pàgina 12 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 El tractament del Compte general s’ha centrat en els comptes i estats comptables que s’indiquen a continuació segons el Pla que és aplicable a les diferents entitats locals: 
 
@@ -263,7 +256,6 @@ En qualsevol moment es pot fer el seguiment en temps real de l’estat de situac
 
 <!-- pàgina 13 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 Els condicionants i les limitacions més importants al treball efectuat quant a la presentació i tramesa de comptes i estats anuals es posen de manifest a l’apartat 2.1, Observacions, i fan referència als aspectes següents: 
 
@@ -295,7 +287,6 @@ La tendència dels darrers anys es manté i ha disminuït el nombre global d’e
 
 <!-- pàgina 14 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 #### 2) Inscripcions i adscripcions al Registre del sector públic local de Catalunya 
 
@@ -325,7 +316,6 @@ Les mancomunitats de municipis són els ens que més van incomplir l’obligaci�
 
 <!-- pàgina 15 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 cals, tot i que seria d’esperar un nivell de compliment molt superior atesa la seva condició d’ens prestadors d’assistència tècnica i jurídica als municipis (vegeu l’apartat 3.2.3.1). 
 
@@ -351,7 +341,6 @@ Pel que fa a la informació obligatòria que s’ha de lliurar, el grau de trame
 
 <!-- pàgina 16 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 #### 7) Memòries 
 
@@ -377,7 +366,6 @@ El 77,79% dels comptes anuals, sotmesos a la ICAL, enviats a la Sindicatura han 
 
 <!-- pàgina 17 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 Pel que respecta al resultat d’alguns dels estats formulats cal destacar que el 10,84% dels comptes anuals tramesos a la Sindicatura presentaven el resultat pressupostari negatiu un cop ajustat amb els crèdits finançats amb romanent de tresoreria i les desviacions de finançament, i el 2,21% van presentar el romanent de tresoreria per a despeses generals negatiu a final d’exercici (vegeu l’apartat 3.5). 
 
@@ -403,7 +391,6 @@ En el cas dels municipis, la despesa mitjana que van realitzar per habitant l’
 
 <!-- pàgina 18 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 #### 13) Finalitat de les despeses pressupostàries 
 
@@ -433,7 +420,6 @@ Els ens locals haurien de potenciar l’àrea de gestió economicofinancera, la 
 
 <!-- pàgina 19 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 saris. Aquesta actuació hauria d’anar orientada a assolir el màxim rigor en la gestió i a garantir la fiabilitat de la comptabilitat i l’estricte compliment de la normativa vigent. 
 
@@ -463,7 +449,6 @@ La Memòria del Compte general, a més de fer-se d’acord amb les normes d’el
 
 <!-- pàgina 20 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 seva comprensió, per permetre assolir de forma efectiva la finalitat per a la qual se n’exigeix la formulació. 
 
@@ -489,7 +474,6 @@ Els ens locals obligats a presentar comptes anuals consolidats haurien de prendr
 
 <!-- pàgina 21 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 #### 9) Romanent de tresoreria per a despeses generals negatiu 
 
@@ -515,7 +499,6 @@ Les corporacions locals, tant en el cas que els estatuts no ho recullin com si h
 
 <!-- pàgina 22 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 - 14) Inscripció al Registre del sector públic local de Catalunya dels ens inclosos en l’àmbit d’aplicació de la LOEPSF 
 
@@ -543,7 +526,6 @@ Caldria que la Direcció General d’Administració Local, responsable del RSPLC
 
 <!-- pàgina 23 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 dependència de les societats mercantils de participació minoritària i la de les entitats sense ànim de lucre en l’àmbit d’aplicació de la LOEPSF. 
 
@@ -571,7 +553,6 @@ En aquest apartat es presenta el resultat del treball efectuat amb la documentac
 
 <!-- pàgina 24 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 S’hi inclou també el treball efectuat per determinar el cens dels ens locals i les seves entitats dependents que conformaven el sector públic local català l’any 2024, i, per tant, obligats a trametre comptes a la Sindicatura. Així mateix, s’hi inclou el treball efectuat en relació amb l’anàlisi dels comptes i estats i l’agregació dels principals estats dels ens locals. Finalment i com a novetat per a aquest exercici s’hi inclou l’anàlisi d’alguns dels indicadors que les entitats locals han d’enviar en la Memòria. 
 
@@ -611,7 +592,6 @@ Al diagrama 1 es detalla la distribució del sector públic local, per tipus d�
 
 <!-- pàgina 25 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ##### **Diagrama 1. Sector públic local català. Exercici 2024** 
 
@@ -625,7 +605,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 26 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 Als apartats següents es detalla quina ha estat la variació del cens en relació amb el de l’any 2023 i la inscripció al RSPLC o no dels ens que conformen aquest cens. Algunes de les entitats dependents dels ens locals i tractades en el Compte general poden no constar inscrites al Registre esmentat, de la mateixa manera que no tots els consorcis inscrits al Registre consten adscrits a una corporació local.<sup>6</sup> 
 
@@ -659,7 +638,6 @@ El detall de les variacions en el cens per tipus d’ens dependent adscrit o vin
 
 <!-- pàgina 27 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 causa de les variacions en el cens respecte al de l’exercici anterior –tant pel que fa als ens locals com als ens dependents–, classificats pels tipus d’ens locals que s’han vist afectats. 
 
@@ -728,7 +706,6 @@ Els ajustos temporals són a causa del desfasament que es produeix quan es cance
 
 <!-- pàgina 29 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 #### **a) Entitats no considerades en el cens de la Sindicatura** 
 
@@ -768,7 +745,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 30 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 Quant a les entitats sense ànim de lucre incloses en l’àmbit d’aplicació de la LOEPSF, el cens del Compte general de l’exercici 2024 inclou 72 entitats, que representa 1 més que en l’exercici anterior. 
 
@@ -810,7 +786,6 @@ El grau de presentació del Compte general dels ens locals a 15 d’octubre del 
 
 <!-- pàgina 31 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Quadre 7. Grau de presentació del Compte general a 15 d’octubre del 2025. Exercici 2024** 
 
@@ -845,7 +820,6 @@ Pel que fa als ajuntaments, els resultats de la tramesa dels comptes generals de
 
 <!-- pàgina 32 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Quadre 8. Grau de tramesa dins de termini del Compte general dels municipis, per estrats de població** 
 
@@ -878,7 +852,6 @@ Al gràfic següent es mostra el nombre de comptes lliurats complets, incomplets
 
 <!-- pàgina 33 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Gràfic 1. Situació del lliurament del Compte general del 2024 dels municipis catalans per estrats de població dins de termini** 
 
@@ -902,7 +875,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 34 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 El percentatge de lliurament del Compte general dels municipis catalans a 15 d’octubre del 2025, agrupats per comarques, es mostra al mapa següent: 
 
@@ -922,7 +894,6 @@ Per altra banda, 5 comarques han situat el lliurament dels comptes dels seus mun
 
 <!-- pàgina 35 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 lliurament de comptes assolit l’exercici 2023, llevat del Berguedà, que l’ha incrementat en 3 punts percentuals. 
 
@@ -942,7 +913,6 @@ El detall dels resultats de la presentació del Compte general per municipi i co
 
 <!-- pàgina 36 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **3.2.2. Evolució en el lliurament** 
 
@@ -964,7 +934,6 @@ La Sindicatura ha continuat portant a terme una sèrie d’accions per promoure 
 
 <!-- pàgina 37 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ##### **Diagrama 2. Accions per promoure la tramesa del Compte general de l’exercici 2024** 
 
@@ -990,7 +959,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 38 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 En l’exercici 2024, el lliurament del compte general de les diputacions ha assolit el 100% i l’entitat metropolitana ha mantingut el mateix nivell de lliurament que els anys anteriors. La resta d’ens, excepte les mancomunitats de municipis, han reduït el nivell de lliurament del Compte general. 
 
@@ -1032,7 +1000,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 39 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 L’incompliment de lliurament del conjunt de municipis es va situar en un 30,10% (285/947). L’estrat de municipis d’entre 1.001 i 5.000 habitants va ser el més incomplidor en el lliurament del Compte general de l’exercici 2024: va superar el percentatge del 34% de comptes no lliurats. 
 
@@ -1113,7 +1080,6 @@ El 31 de desembre del 2025 encara restava pendent de lliurament el Compte genera
 
 <!-- pàgina 41 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **3.2.3.2.** **_Incompliment reiterat en el lliurament del Compte general_** 
 
@@ -1143,7 +1109,6 @@ Pel que fa a les mancomunitats de municipis, n’hi ha 8 que, el 31 de desembre 
 
 <!-- pàgina 42 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Mapa 4. Mancomunitats de municipis que no han enviat el Compte general dels exercicis 2022, 2023 i 2024** 
 
@@ -1159,7 +1124,6 @@ El detall dels exercicis dels comptes que no s’han lliurat a la Sindicatura es
 
 <!-- pàgina 43 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Quadre 12. Mancomunitats de municipis i comptes generals pendents de lliurar a la Sindicatura de Comptes a 31/12/2025** 
 
@@ -1189,7 +1153,6 @@ El Compte general s’ha de sotmetre al Ple de la corporació, perquè, si escau
 
 <!-- pàgina 44 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ##### **Diagrama 3. Procediment d’aprovació del Compte general de l’exercici 2024** 
 
@@ -1220,7 +1183,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 45 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 Tot i la millora experimentada, en quasi 15 punts percentuals, les mancomunitats de municipis són el grup que més ha incomplert el termini d’aprovació del Compte general de l’exercici 2024, en un 13,04% dels casos, seguit de les entitats municipals descentralitzades en un 12,50%, els consells comarcals en un 10,71% i els ajuntaments en un 8,31%. 
 
@@ -1240,7 +1202,6 @@ Al gràfic següent es mostren les dades acumulades dels comptes generals aprova
 
 <!-- pàgina 46 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Gràfic 4. Comparació entre la data d’aprovació i la data de lliurament. Exercici 2024** 
 
@@ -1271,7 +1232,6 @@ En tots els grups d’entitats ha augmentat el període entre l’aprovació i l
 
 <!-- pàgina 47 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 L’Ajuntament de Sant Hipòlit de Voltregà va ser el primer a lliurar el Compte general a la Sindicatura; el Compte va entrar al Registre general de la Sindicatura el 9 de maig del 2025, 4 dies després que el Ple l’hagués aprovat. Els primers comptes de l’exercici 2023 havien entrat el 7 de maig del 2024. 
 
@@ -1323,7 +1283,6 @@ Font: elaboració pròpia. Notes:
 
 <!-- pàgina 49 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 El 82,25% (630/766) dels ens locals sotmesos a la ICAL que han lliurat el Compte general dins de termini aplicaven el model normal. 
 
@@ -1360,7 +1319,6 @@ El 38,50% (72/187) dels ens locals sotmesos al Pla general de comptabilitat (PGC
 
 <!-- pàgina 50 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **3.3.2.2.** **_Comptes generals incomplets_** 
 
@@ -1395,7 +1353,6 @@ La distribució percentual de les causes que han fet que els comptes lliurats es
 
 <!-- pàgina 51 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Gràfic 5. Distribució percentual de les causes d’incompleció del Compte general. Exercici 2024** 
 
@@ -1425,7 +1382,6 @@ Per altra banda, tot i no comportar la incompleció del Compte general, en 25 ca
 
 <!-- pàgina 52 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 PDF, contenia algunes deficiències. Aquestes deficiències responien al fet que les memòries que contenien els fitxers en format PDF no eren completes, es referien a annexos no enviats a la Sindicatura, o no seguien correctament les normes i els models establerts pel Pla general de comptabilitat pública adaptat a l’Administració local. A tots els ens afectats se’ls va comunicar aquesta circumstància. 
 
@@ -1466,7 +1422,6 @@ En la revisió dels fitxers tramesos amb la informació de la Memòria ha quedat
 
 <!-- pàgina 53 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 A partir del Compte general de l’exercici 2017, a més, els municipis amb més de 50.000 habitants i els ens supramunicipals també havien d’incloure a la Memòria del Compte general la informació sobre el cost de les activitats (nota 26 del model normal de la Memòria) i els indicadors de gestió (nota 27 del model normal de la Memòria), almenys per als serveis i les activitats que es financin amb taxes o preus públics. 
 
@@ -1502,7 +1457,6 @@ A l’annex 4.6.1 es mostra la llista dels 16 ens locals que no han inclòs ni l
 
 <!-- pàgina 54 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 #### **b) Documentació de tresoreria** 
 
@@ -1545,7 +1499,6 @@ El grau de tramesa de la informació de tresoreria és el que presenta, globalme
 
 <!-- pàgina 55 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **3.3.2.3.** **_Altra documentació_** 
 
@@ -1581,7 +1534,6 @@ El lliurament d’ambdues memòries continua sent baix en el cas de les mancomun
 
 <!-- pàgina 56 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 Tanmateix, la memòria justificativa del cost i rendiment dels serveis públics de 2 ajuntaments i la de 3 consells comarcals i la memòria demostrativa del grau de compliment dels objectius programats que han enviat 2 ajuntaments i 2 consells comarcals no s’ajusten a l’enunciat que les descriu o no tenen un contingut informatiu mínim. 
 
@@ -1605,7 +1557,6 @@ Del conjunt de 39 ens locals que no havien enviat l’informe d’auditoria, hi 
 
 <!-- pàgina 57 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Quadre 22. Nombre d’entitats dependents sense l’informe d’auditoria dels seus comptes anuals** 
 
@@ -1650,7 +1601,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 58 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 A l’annex 4.6.3 es mostren els ens locals que no han inclòs en la tramesa del Compte general dins de termini l’auditoria dels comptes d’alguna de les entitats dependents o de totes amb indicació del nom de l’entitat dependent afectada. En el cas dels ajuntaments únicament es mostren els municipis amb més de 50.000 habitants. 
 
@@ -1674,7 +1624,6 @@ El 15 d’octubre del 2024, el percentatge de comptes anuals consolidats trameso
 
 <!-- pàgina 59 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Quadre 23. Grau de lliurament dels comptes anuals consolidats dels ens locals obligats a enviar-los a 15 d’octubre del 2025. Exercici 2024** 
 
@@ -1710,7 +1659,6 @@ Finalment, a l’annex 4.6.5 es mostra la relació dels ens locals que no han en
 
 <!-- pàgina 60 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **3.4. VALIDACIÓ DELS COMPTES ANUALS I DE LES DADES COMPTABLES** 
 
@@ -1746,7 +1694,6 @@ Si s’analitzen les validacions que es porten a terme en cada un dels estats, e
 
 <!-- pàgina 61 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 Segons la tipologia, el 67,92% de les validacions han estat orientades a analitzar la coherència interna de les dades comptables; el 17,63% són per detectar en els comptes i estats saldos amb signe contrari a la seva naturalesa, i el 14,45% restant analitzen la integritat de les dades o verifiquen l’incompliment de la normativa vigent. 
 
@@ -1787,7 +1734,6 @@ El nombre total d’incidències detectades en el procés de validació del cont
 
 <!-- pàgina 62 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 A tots els municipis de més de 20.000 habitants que han lliurat el Compte general dins de termini, se’ls ha comunicat alguna incidència en la validació dels seus comptes sotmesos a la ICAL per tal que les expliquin o justifiquin. La freqüència en el cas dels municipis es mostra al quadre següent, per estrats de població: 
 
@@ -1819,7 +1765,6 @@ S’ha analitzat la distribució del nombre d’incidències respecte a les dife
 
 <!-- pàgina 63 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Quadre 27. Anàlisi de les incidències, per aplicació informàtica** 
 
@@ -1860,7 +1805,6 @@ El resum de les entitats que han presentat el resultat pressupostari de l’exer
 
 <!-- pàgina 64 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Quadre 28. Entitats amb resultat pressupostari ajustat negatiu en l’exercici 2024, per tipus d’ens** 
 
@@ -1904,7 +1848,6 @@ Tots els ens esmentats haurien d’haver actuat tal com indica la normativa, i e
 
 <!-- pàgina 65 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 que aquestes mesures per cobrir tot el romanent negatiu per a despeses generals no s’haguessin adoptat, s’hauria d’haver aprovat el pressupost de l’exercici següent amb un superàvit inicial amb una quantia no inferior al dèficit esmentat. 
 
@@ -1941,7 +1884,6 @@ Imports en euros. Font: elaboració pròpia.
 
 <!-- pàgina 66 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 La Societat Urbanística Municipal de Tàrrega d’Habitatge Social, SL, i Viladecans Qualitat, SL, ja estaven en aquesta situació en l’exercici 2023. 
 
@@ -1978,7 +1920,6 @@ Les empreses La Cala Serveis Municipals, SL; Gestió de Serveis Municipals Cass�
 
 <!-- pàgina 67 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **3.6. ESTATS AGREGATS** 
 
@@ -2012,7 +1953,6 @@ El total de les xifres agregades de la liquidació del pressupost d’ingressos,
 
 <!-- pàgina 68 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Quadre 33. Agregat de la liquidació del pressupost d’ingressos dels ens locals, els organismes autònoms i els consorcis tramesos a 31 de desembre del 2025** 
 
@@ -2062,7 +2002,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 69 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 Als subapartats següents es mostra el resultat de l’agregació de l’Estat de liquidació del pressupost dels ens locals que l’han inclòs en el Compte general tramès a la Sindicatura fins al 31 de desembre del 2025, diferenciant la liquidació dels ingressos de la de les despeses. Les xifres resultants fan referència únicament als ens locals matriu. 
 
@@ -2100,7 +2039,6 @@ Els ajuntaments són el grup que presenta un índex d’execució pressupostàri
 
 <!-- pàgina 70 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Quadre 36. Índex d’execució del pressupost d’ingressos i de realització dels cobraments** 
 
@@ -2148,7 +2086,6 @@ Estrat 1: municipis de més de 500.000 habitants. Estrat 2: municipis de 100.001
 
 <!-- pàgina 71 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 El gràfic següent mostra el grau de dependència de les subvencions dels municipis per estrats de població; el grup de municipis més petits és el que mostra, en conjunt, un major grau de dependència. 
 
@@ -2170,7 +2107,6 @@ L’agregat de la liquidació del pressupost de despeses dels 956 ens que han tr
 
 <!-- pàgina 72 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Quadre 38. Agregat de la liquidació del pressupost de despeses dels comptes tramesos a 31 de desembre del 2025** 
 
@@ -2215,7 +2151,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 73 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 Respecte al pes que representen les diferents despeses en la liquidació del pressupost que presenten les entitats locals, les despeses en béns corrents i serveis són les que tenen un major pes relatiu pràcticament en tots els grups, a excepció de les diputacions i les entitats metropolitanes. El detall, per tipus d’ens, es mostra al quadre següent: 
 
@@ -2269,7 +2204,6 @@ Estrat 8: municipis de fins a 500 habitants.
 
 <!-- pàgina 74 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 En l’exercici 2024, la despesa total per habitant del conjunt de municipis va ser de 1.596,75 €, quasi 32 € més que l’any 2023. Aquesta despesa creix a mesura que disminueix la població, a excepció de l’estrat 1, corresponent a l’Ajuntament de Barcelona. En la majoria dels grups d’ajuntaments es produeix un increment respecte a l’any 2023; destaquen els municipis menors de 500 habitants, en què la despesa és de quasi 410 €. Al gràfic següent es mostra la despesa per habitant per cadascun dels estrats considerats. 
 
@@ -2291,7 +2225,6 @@ Pel que fa a la inversió, la despesa d’inversió per habitant del conjunt de 
 
 <!-- pàgina 75 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **3.6.1.3.** **_Resultat pressupostari ajustat_** 
 
@@ -2326,7 +2259,6 @@ En aquest apartat es mostra l’agregat de les despeses executades segons les fi
 
 <!-- pàgina 76 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 Àrea de despesa 1, Serveis públics bàsics. Inclou totes les despeses originades pels serveis públics bàsics que, amb caràcter obligatori, han de prestar els ens locals,<sup>15</sup> classificades en 4 polítiques de despesa: la de seguretat i mobilitat ciutadana, la d’habitatge i urbanisme, la de benestar comunitari i la de medi ambient. 
 
@@ -2350,7 +2282,6 @@ L’execució de la despesa de les 6 àrees descrites als paràgrafs anteriors e
 
 <!-- pàgina 77 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Quadre 43. Agregat de la liquidació del pressupost de despeses dels ens locals, per àrees, dels comptes tramesos a 31 de desembre del 2025** 
 
@@ -2387,7 +2318,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 78 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 Les despeses executades de cada àrea en relació amb les previstes i el percentatge d’execució es mostren al gràfic següent: 
 
@@ -2405,7 +2335,6 @@ El conjunt dels ajuntaments van destinar més recursos, el 13,81%, a les actuaci
 
 <!-- pàgina 79 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Gràfic 12. Distribució de la despesa executada, per política, en els ajuntaments. Exercici 2024** 
 
@@ -2448,7 +2377,6 @@ Estrat 1: municipis de més de 500.000 habitants. Estrat 2: municipis de 100.001
 
 <!-- pàgina 80 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 Als gràfics següents es mostra la distribució de les despeses executades, per àrees de despesa segons els 8 estrats de població definits. 
 
@@ -2462,7 +2390,6 @@ Estrat 1. Municipis de més  Estrat 2. Municipis de 100.001 a 500.000<br>de 500.
 
 <!-- pàgina 81 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 
 <!-- Start of picture text -->
@@ -2490,7 +2417,6 @@ L’Ajuntament de Barcelona dedica el 18,90% de les despeses executades a polít
 
 <!-- pàgina 82 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 dependents, les residències de gent gran o altres de naturalesa anàloga. L’indicador baixa a mesura que disminueix la població i, en conjunt, els municipis amb menys de 1.000 habitants són els que dediquen menys despeses executades a aquestes polítiques; no arriba al 3% de l’agregat dels seus pressupostos. 
 
@@ -2518,7 +2444,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 83 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Gràfic 16. Despesa total per habitant en la producció de béns públics de caràcter preferent dels municipis, per estrats de població (àrea 3)** 
 
@@ -2548,7 +2473,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 84 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **3.6.2. Romanent de tresoreria per a despeses generals** 
 
@@ -2584,7 +2508,6 @@ Al quadre següent es detallen els 813 municipis que tenien un romanent de treso
 
 <!-- pàgina 85 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Quadre 46. Agregat del romanent de tresoreria per a despeses generals positiu dels comptes tramesos pels ajuntaments a 31 de desembre del 2025, per estrats de població** 
 
@@ -2626,7 +2549,6 @@ Al quadre següent es detallen els 20 municipis que tenien un romanent de tresor
 
 <!-- pàgina 86 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Quadre 48. Agregat del romanent de tresoreria per a despeses generals negatiu dels comptes tramesos pels ajuntaments a 31 de desembre del 2025, per estrats de població** 
 
@@ -2673,7 +2595,6 @@ El resultat economicopatrimonial agregat de l’exercici 2024 dels ens locals mo
 
 <!-- pàgina 87 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **3.7. INDICADORS FINANCERS, PATRIMONIALS I PRESSUPOSTARIS** 
 
@@ -2711,7 +2632,6 @@ Si tenim en compte que un total de 19 ajuntaments no van incloure cap indicador 
 
 <!-- pàgina 88 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 Cal tenir en compte que la Sindicatura únicament ha analitzat comportaments en comparació amb la resta d’entitats a partir de les dades facilitades pels ens locals, sense valorar quin hauria de ser el valor esperat de l’indicador. 
 
@@ -2753,7 +2673,6 @@ La mitjana de l’endeutament es va situar en valors entre 0,07 i 0,20. Pel que 
 
 <!-- pàgina 89 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 La mitjana del flux de caixa mostra valors més elevats en els municipis més grans, que indicaria que aquest grup de municipis tenen una capacitat més elevada de generar recursos recurrents per afrontar les seves obligacions financeres. 
 
@@ -2795,7 +2714,6 @@ Estrat 1: municipis de més de 500.000 habitants. Estrat 2: municipis de 100.001
 
 <!-- pàgina 90 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 **Quadre 53. Mitjana dels indicadors pressupostaris del pressupost d’ingressos. Exercici 2024** 
 
@@ -2834,7 +2752,6 @@ Cal tenir en compte que 18 ajuntaments el 2023 i 15 el 2022 no van enviar la inf
 
 <!-- pàgina 91 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 considerats en el càlcul. Com s’ha fet per a l’exercici 2024, tampoc s’han considerat els indicadors de l’exercici 2022 enviats per 2 ajuntaments i els enviats per 1 ajuntament el 2023, atès que presentaven errades que en desvirtuaven el resultat. 
 
@@ -3006,7 +2923,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 96 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **4.2. CONCILIACIÓ DEL CENS AMB EL REGISTRE DEL SECTOR PÚBLIC LOCAL DE CATALUNYA (RSPLC)** 
 
@@ -3052,7 +2968,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 97 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 |Codi RSPLC|Nom del consorci|
 |---|---|
@@ -3096,7 +3011,6 @@ Font: Registre del sector públic local de Catalunya.
 
 <!-- pàgina 98 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **4.2.3. Consorcis no adscrits a una administració pública local. Exercici 2024** 
 
@@ -3145,7 +3059,6 @@ Font: Registre del sector públic local de Catalunya.
 
 <!-- pàgina 99 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **4.2.6. Entitats sense ànim de lucre no inscrites al Registre del sector públic local de Catalunya incloses en el cens del Compte general. Exercici 2024** 
 
@@ -3195,7 +3108,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 100 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3250,7 +3162,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 101 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3305,7 +3216,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 102 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3359,7 +3269,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 103 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3415,7 +3324,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 104 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3527,7 +3435,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 106 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3694,7 +3601,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 109 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3747,7 +3653,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 110 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3802,7 +3707,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 111 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3856,7 +3760,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 112 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -3910,7 +3813,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 113 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -4018,7 +3920,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 115 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -4073,7 +3974,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 116 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -4128,7 +4028,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 117 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -4183,7 +4082,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 118 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -4236,7 +4134,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 119 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -4343,7 +4240,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 121 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||||Compl|ets|Incomp|lets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -4398,7 +4294,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 122 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||||Compl|ets|Incompl|ets|No lliu|rats|
 |---|---|---|---|---|---|---|---|---|
@@ -4451,7 +4346,6 @@ Clau: C: comptes lliurats complets; I: comptes lliurats incomplets; N: comptes n
 
 <!-- pàgina 123 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 |Municipi|Municipi|Municipi|
 |---|---|---|
@@ -4500,7 +4394,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 124 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 |Consell comarcal|Consell comarcal|Consell comarcal|
 |---|---|---|
@@ -4562,7 +4455,6 @@ Intermunicipal per a la Gestió de Residus de l’Alt Urgell Meridional
 
 <!-- pàgina 125 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 |Mancomunitat de municipis|
 |---|
@@ -4594,7 +4486,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 126 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **4.6. CONTINGUT DEL COMPTE GENERAL** 
 
@@ -4636,7 +4527,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 127 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 |Ens|Població|Cost i rendiment<br>dels serveis públics|Grau de compliment<br>d’objectius programats|
 |---|---|---|---|
@@ -4684,7 +4574,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 128 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 |Ens|Població|Cost i rendiment<br>dels serveis públics|Grau de compliment<br>d’objectius programats|
 |---|---|---|---|
@@ -4724,7 +4613,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 129 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 |Ens|Població|Cost i rendiment<br>dels serveis públics|Grau de compliment<br>d’objectius programats|
 |---|---|---|---|
@@ -4773,7 +4661,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 130 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 |Ens|Població|
 |---|---|
@@ -4823,7 +4710,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 131 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 |Ens|Població|Motiu de la dispensa segons l’article<br>7 de l’Ordre 836/2021, de 9 de juliol*|
 |---|---|---|
@@ -4874,7 +4760,6 @@ Font: elaboració pròpia. Notes:
 
 <!-- pàgina 132 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **4.7. COMPTES GENERALS TRAMESOS DINS DE TERMINI AMB PRINCIPALS ESTATS AMB RESULTAT NEGATIU** 
 
@@ -4919,7 +4804,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 133 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 |Ens|Import del resultat<br>pressupostari ajustat|
 |---|---|
@@ -4964,7 +4848,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 134 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 |Ens|Import del resultat<br>pressupostari ajustat|
 |---|---|
@@ -5009,7 +4892,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 135 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ||Import del resultat<br>|
 |---|---|
@@ -5049,7 +4931,6 @@ Imports en euros. Font: elaboració pròpia.
 
 <!-- pàgina 136 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **4.7.2. Ens locals amb romanent de tresoreria per a despeses generals negatiu** 
 
@@ -5156,7 +5037,6 @@ Font: elaboració pròpia.
 
 <!-- pàgina 140 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 ### **4.9. ENS LOCALS QUE NO HAN INCLÒS LA INFORMACIÓ DELS INDICADORS FINANCERS, PATRIMONIALS O PRESSUPOSTARIS A LA MEMÒRIA** 
 
@@ -5201,7 +5081,6 @@ SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026
 
 <!-- pàgina 141 -->
 
-SINDICATURA DE COMPTES DE CATALUNYA — INFORME 13/2026 
 
 |Ens|Població|
 |---|---|

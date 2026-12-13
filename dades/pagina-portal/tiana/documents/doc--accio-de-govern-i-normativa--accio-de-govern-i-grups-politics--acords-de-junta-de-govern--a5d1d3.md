@@ -45,7 +45,6 @@ JGL070721
 
 <!-- pàgina 2 -->
 
-JGL070721 
 
 <mark>Aprovar, d’acord amb els informes que consten a l’expedient, la relació d’incidències del personal ( nocturnitat, perllongació jornada, serveis extraordinaris, quilometratges  i altres) per incloure a la nòmina del mes de juliol, que han estat autoritzades per un total de 1.990,98 euros. (Exp. 1981/21)</mark> 
 
@@ -65,7 +64,6 @@ JGL070721
 
 <!-- pàgina 3 -->
 
-JGL070721 
 
 <mark>(54.907.614J) per actuació musical dins les Nits de Música.  (Exp. 2009/21)</mark> 
 
@@ -85,7 +83,6 @@ JGL070721
 
 <!-- pàgina 4 -->
 
-JGL070721 
 
 # **<mark>Exp. 1963/21</mark>** 
 
@@ -113,7 +110,6 @@ A proposta de la Regidoria de Cultura s'acorda:
 
 <!-- pàgina 5 -->
 
-JGL070721 
 
 <mark>condicions per a la seva concessió i execució, publicat al BOP de 4 de juny de 2021, destinat a la Biblioteca Can Baratau i a la Sala Albeniz, per import total de 48.681,81 euros (2021: 29.027,97 euros; 2022: 19.653,84 euros). Codi 21/O/311259.</mark> 
 

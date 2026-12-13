@@ -93,7 +93,6 @@ La plantilla de personal per a l’exercici 2019 és la següent:
 ||**TOTALS**||**4**|**3**|
 
 
-Pàgina 2 de 4 
 
 Av. Catalunya, 16 – 08787 La Pobla de Claramunt – Tel. 930808 60 75 – Fax: 93 808 61 12 – CIF: P0816400F 
 
@@ -140,11 +139,8 @@ Av. Catalunya, 16 – 08787 La Pobla de Claramunt – Tel. 930808 60 75 – Fax:
 |Administració Especial|Infermer/a|A2|1|1|
 
 
-Pàgina 3 de 4 
 
-Av. Catalunya, 16 – 08787 La Pobla de Claramunt – Tel. 930808 60 75 – Fax: 93 808 61 12 – CIF: P0816400F 
 
-<u>claramunt@diba.cat</u> – <u>www.lapobladeclaramunt.cat</u>
 
 <!-- pàgina 4 -->
 
@@ -178,8 +174,5 @@ Santi Broch i Miquel
 
 La Pobla de Claramunt, 22 de febrer de 2019 
 
-Pàgina 4 de 4 
 
-Av. Catalunya, 16 – 08787 La Pobla de Claramunt – Tel. 930808 60 75 – Fax: 93 808 61 12 – CIF: P0816400F 
 
-<u>claramunt@diba.cat</u> – <u>www.lapobladeclaramunt.cat</u>

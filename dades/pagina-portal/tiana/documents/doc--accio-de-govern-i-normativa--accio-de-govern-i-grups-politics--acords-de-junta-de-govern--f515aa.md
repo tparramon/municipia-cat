@@ -44,7 +44,6 @@ JGL010323
 
 <!-- pàgina 2 -->
 
-JGL010323 
 
 # **<mark>D'INICIACIÓ AL RELAT.</mark>** 
 
@@ -76,7 +75,6 @@ JGL010323
 
 <!-- pàgina 3 -->
 
-JGL010323 
 
 # **<mark>3.- EXPEDIENT 533/2023. RELACIÓ DE FACTURES</mark>** 
 
@@ -130,7 +128,6 @@ JGL010323
 
 <!-- pàgina 5 -->
 
-JGL010323 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -158,7 +155,6 @@ JGL010323
 
 <!-- pàgina 6 -->
 
-JGL010323 
 
 <mark>M.C. : 1.200 euros.</mark> 
 
@@ -198,7 +194,6 @@ JGL010323
 
 <!-- pàgina 7 -->
 
-JGL010323 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -226,7 +221,6 @@ JGL010323
 
 <!-- pàgina 8 -->
 
-JGL010323 
 
 <mark>Tiana  de cara a la futura adjudicació del contracte de gestió i manteniment de la instal·lació”</mark> 
 
@@ -256,7 +250,6 @@ JGL010323
 
 <!-- pàgina 9 -->
 
-JGL010323 
 
 <mark>(Preu: 2.255 euros +  IVA:  473,55 euros), a favor de MANTENIMENTS MELSIÓ S.L., amb CIF B62803333, amb càrrec a l’aplicació pressupostària de despesa 3422-21200 “Manteniment d’Instal·lacions Esportives” de l’exercici 2023.</mark> 
 
@@ -316,7 +309,6 @@ JGL010323
 
 <!-- pàgina 11 -->
 
-JGL010323 
 
 <mark>l’informe emès per la Policia Local i els Serveis Tècnics Municipals, l'alta d'un gual permanent al Cr. Rafael Ballús,xx cantonada Cr. Santiago Rusiñol, d'entrada al garatge comunitari amb capacitat per a 18 vehicles, amb subjecció a les condicions indicades en l’esmentat informe que s’adjuntarà a la notificació del present acord.</mark> 
 
@@ -354,7 +346,6 @@ Sotmesa a votació la urgència dels temes següents,  aquesta és aprovada per 
 
 <!-- pàgina 12 -->
 
-JGL010323 
 
 <mark>Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 31 de gener de 2023.</mark> 
 
@@ -380,7 +371,6 @@ JGL010323
 
 <!-- pàgina 13 -->
 
-JGL010323 
 
 # **<mark>12.- EXPEDIENT 538/2023. DESPESA SERVEI DE SUPORT I GESTIÓ AL SISTEMA ESPORTIU MUNICIPAL.</mark>** 
 
@@ -412,7 +402,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 14 -->
 
-JGL010323 
 
 **Segon.** Autoritzar i disposar una despesa per import de 4.147,61 euros (Preu: 3.427,78 euros + 21% d’iva: 719,83 euros), a favor de KLOUSNER S.L. , amb CIF B6414550, amb càrrec a l’aplicació pressupostària de despesa  3410-22706 “Contracte prestació serveis esportius”  de l’exercici vigent. 
 

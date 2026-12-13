@@ -74,7 +74,6 @@ Això és a causa que els és d'aplicació l'apartat 1 del referit article 165 d
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 3 -->
 
@@ -109,7 +108,6 @@ El càlcul del deute financer igualment es realitzarà a efectes informatius, i 
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 4 -->
 
@@ -152,7 +150,6 @@ En compliment de l’article 193.4. de la Llei Reguladora de les Hisendes Locals
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 5 -->
 
@@ -195,7 +192,6 @@ Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 9382360
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 6 -->
 
@@ -232,7 +228,6 @@ En la despesa del cap. IV s’ha produït un estalvi de 54.525,77€, bàsicamen
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 7 -->
 
@@ -279,7 +274,6 @@ Aquest ajust correspon a la diferència entre el saldo del compte 413 – Despes
 ## **Ajuntament de La Pobla de Lillet** 
 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 8 -->
 
@@ -335,7 +329,6 @@ TAXA DE REFERÈNCIA DEL CREIXEMENT DEL PIB >= 100 X [(DESPESA
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 9 -->
 
@@ -384,7 +377,6 @@ COMPUTABLE ANY N / DESPESA COMPUTABLE ANY N-1) – 1]
 ## **Ajuntament de La Pobla de Lillet** 
 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 
 <!-- pàgina 10 -->
 
@@ -402,5 +394,4 @@ Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 9382360
 
 **Ajuntament de La Pobla de Lillet** 
 
-Plaça de l'Ajuntament, s/n, La Pobla de Lillet. 08696 (Barcelona). Tel. 938236011. Fax: 938236403
 

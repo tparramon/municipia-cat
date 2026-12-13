@@ -52,7 +52,6 @@ JGL070922
 
 <!-- pàgina 2 -->
 
-JGL070922 
 
 # **<mark>MANTENIMENT DELS JOCS INFANTILS DELS PARCS PÚBLICS DE TIANA</mark>** 
 
@@ -91,7 +90,6 @@ JGL070922
 
 <!-- pàgina 3 -->
 
-JGL070922 
 
 # **<mark>---------------------</mark>** 
 
@@ -117,7 +115,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 4 -->
 
-JGL070922 
 
 # **3.- DESPESES SERVEIS SOCIALS.** 
 
@@ -147,7 +144,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 5 -->
 
-JGL070922 
 
 # **<mark>Exp. 2009/2022</mark>** 
 
@@ -185,7 +181,6 @@ JGL070922
 
 <!-- pàgina 6 -->
 
-JGL070922 
 
 <mark>Vist l’interès de l'equip de govern en traure la màxima rendibilitat al bé immoble de titularitat municipal situat al número 1 del carrer Neus Català del municipi de Tiana.</mark> 
 
@@ -209,7 +204,6 @@ JGL070922
 
 <!-- pàgina 7 -->
 
-JGL070922 
 
 <mark>de clàusules administratives particulars.</mark> 
 
@@ -274,7 +268,6 @@ _<mark>10.1. Un cop extingides les autoritzacions, els/les titulars de parades i
 
 <!-- pàgina 9 -->
 
-JGL070922 
 
 <mark>Vista l'acta de la mesa de contractació sobre la reunió celebrada en data 3 d’agost de 2022, i que es pot consultar al següent enllaç.</mark> 
 
@@ -299,7 +292,6 @@ JGL070922
 
 <!-- pàgina 10 -->
 
-JGL070922 
 
 
 <mark>Condicionant les despeses posteriors a l'anualitat 2022 a l'existència de crèdit adequat i suficient per a finançar les obligacions derivades del contracte a l'exercici corresponent, de conformitat amb l'Ordre del Ministeri d’Hisenda 1357/2013, d’11 de juny.</mark> 
@@ -326,7 +318,6 @@ JGL070922
 
 <!-- pàgina 11 -->
 
-JGL070922 
 
 <mark>De conformitat amb els preceptes citats anteriorment i altres de procedent i general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -354,7 +345,6 @@ JGL070922
 
 <!-- pàgina 12 -->
 
-JGL070922 
 
 Vist l’informe d’inici d’expedient de data 25 de juliol de 2022   per la contractació del servei d’ambulàncies de Festa Major de Sant Cebrià 2022. 
 
@@ -386,7 +376,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 13 -->
 
-JGL070922 
 
 **Quart.** Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures: AD-2022-9128. 
 
@@ -420,7 +409,6 @@ ACORDA:
 
 <!-- pàgina 14 -->
 
-JGL070922 
 
 Primer. Adjudicar el contracte menor per la projecció pel·lícula del festival de Torelló a favor de DALL, per un import 1.015€ més iva, de conformitat amb l’oferta presentada per registre núm. E-RE-1702 en data 8 de Juliol de 2022. 
 
@@ -450,7 +438,6 @@ Vist el document comptable provisional emès per intervenció.
 
 <!-- pàgina 15 -->
 
-JGL070922 
 
 Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 30 d’agost de 2022. 
 
@@ -480,7 +467,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 16 -->
 
-JGL070922 
 
 <mark>S'acorda restar assabentats de la comunicació d'una activitat d'espectacle extraordinari, concert,  formulada pel Sr. LJMR, en representació de Casa Fàbregas de Dalt S.L., a la finca de Can Reón (Can Fàbregas) per al  dia 9 de setembre, segons documentació presentada, i l'informe de l'Enginyera Municipal que diu el següent:</mark> 
 
@@ -498,7 +484,6 @@ _<mark>"3.Totes les activitats a la via pública que utilitzin sistemes audiovis
 
 <!-- pàgina 17 -->
 
-JGL070922 
 
 _<mark>4. En els casos que es consideri oportú, l’Ajuntament pot exigir la instal·lació d’un limitador-enregistrador acústic, o altres mecanismes similars, d’acord amb l’establert a l’Annex 7, per garantir que no se superin els valors límit d’emissió i immissió establerts al punt 3. “</mark>_ 
 
@@ -540,7 +525,6 @@ _<mark>Donades les condicions de sequera extrema i la ubicació de Can Reon, no<
 
 <!-- pàgina 18 -->
 
-JGL070922 
 
 _<mark>es permetrà fumar durant l’activitat fora de àrees delimitades, que hauran de estar suficientment allunyades de la vegetació i del bosc, o qualsevol zona que sigui de perill.</mark>_ 
 
@@ -584,7 +568,6 @@ Per la present, de conformitat amb els preceptes citats anteriorment i altres de
 
 <!-- pàgina 20 -->
 
-JGL070922 
 
 # **ACORD** 
 
@@ -605,7 +588,6 @@ Condicionant les despeses posteriors a l'anualitat 2022 a l'existència de crèd
 
 <!-- pàgina 21 -->
 
-JGL070922 
 
 **Quart** . Designar com a responsable del present contracte al Tècnic de Medi Ambient, Sr. Antoni Tubau. 
 
@@ -642,7 +624,6 @@ JGL070922
 
 <!-- pàgina 22 -->
 
-JGL070922 
 
 <mark>de juliol.</mark> 
 
@@ -676,7 +657,6 @@ _<mark>Samarretes adults ...........................15 euros Samarretes infants.
 
 <!-- pàgina 23 -->
 
-JGL070922 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
 
@@ -706,7 +686,6 @@ JGL070922
 
 <!-- pàgina 24 -->
 
-JGL070922 
 
 # **<mark>19.- ESTABLIMENT DE PREU PÚBLIC PER A LA VENDA DE ENTRADES D’ESPECTACLES PROFESSIONALS</mark>** 
 
@@ -742,7 +721,6 @@ JGL070922
 
 <!-- pàgina 25 -->
 
-JGL070922 
 
 <mark>preus públics corresponents a tots els Serveis i activitats de la Regidoria de Cultura.</mark> 
 
@@ -779,7 +757,6 @@ JGL070922
 
 <!-- pàgina 26 -->
 
-JGL070922 
 
 Vist l’informe d’inici d’expedient de data 29/8/22 per al servei de so i llum dels actes del 15 i 16 de setembre per cobrir diverses activitats de Festa Major de Sant Cebrià 2022 
 
@@ -811,7 +788,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 27 -->
 
-JGL070922 
 
 **Quart.** Comunicar a l’interessat que haurà d’incloure la referència següent als albarans i factures: AD 9310. 
 
@@ -841,7 +817,6 @@ JGL070922
 
 <!-- pàgina 28 -->
 
-JGL070922 
 
 <mark>Vila i zona Marquès de Monistrol, a favor d’Ambitec Servicios ambientales SAU, per un import 2.130,10€ (2.577,42€ amb IVA), de conformitat amb l’oferta presentada en data 22 d'agost de 2022.</mark> 
 
@@ -901,7 +876,6 @@ El tema és retirat de l’ordre del dia per duplicitat amb un punt anterior.
 
 <!-- pàgina 30 -->
 
-JGL070922 
 
 <mark>Exp. 2340/22</mark> 
 
@@ -933,7 +907,6 @@ JGL070922
 
 <!-- pàgina 31 -->
 
-JGL070922 
 
 <mark>8.167,50 euros, de conformitat amb l’oferta presentada per registre en data 2022-E-RE-1778 a data 19/07/2022.</mark> 
 
@@ -995,7 +968,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 33 -->
 
-JGL070922 
 
 <mark>Antecedents de fet</mark> 
 
@@ -1025,7 +997,6 @@ JGL070922
 
 <!-- pàgina 34 -->
 
-JGL070922 
 
 <mark>Segon: Autoritzar i disposar una despesa per import de 1.675,85 euros (Preu: 1.385 + 290,85 euros), a favor de Repromabe SL, amb CIF B59587196, amb càrrec a l’aplicació pressupostària de despesa CICLE FESTIU / FESTIVALS ARTÍSTICS – 3380 22609 - de l’exercici 2022.</mark> 
 
@@ -1061,7 +1032,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.
 
 <!-- pàgina 35 -->
 
-JGL070922 
 
 <mark>Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -1087,7 +1057,6 @@ Vista la providència d’inici de l’expedient 1623/2022, amb referència cont
 
 <!-- pàgina 36 -->
 
-JGL070922 
 
 Vist l'informe de necessitats emès per l’arquitecta en data 28 de juny de 2022, mitjançant el qual es justifica la necessitat de la contractació del servei, la no divisió en lots, es determinen els criteris de valoració de les ofertes, la classificació del contractista, el termini d'execució dels treballs i els següents aspectes econòmics: 
 
@@ -1110,7 +1079,6 @@ Vista la Llei 9/2017, de 8 de novembre, de contractes del sector públic, per la
 
 <!-- pàgina 37 -->
 
-JGL070922 
 
 corporació, essent les seves prescripcions, d’acord amb la seva clàusula quarta, automàticament modificades per les modificacions legislatives posteriors; i demés disposicions concordants i de legal aplicació. 
 
@@ -1131,7 +1099,6 @@ considerant que la despesa corresponent a les anualitats posteriors al 2022 esta
 
 <!-- pàgina 38 -->
 
-JGL070922 
 
 la LCSP per a que en el termini de deu dies hàbils es presentin les proposicions que s'estimin pertinents en format electrònic mitjançant la plataforma electrònica de contractació pública de la Generalitat i l’aplicació Sobre Digital 2.0. 
 
@@ -1167,7 +1134,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 39 -->
 
-JGL070922 
 
 **Primer.** Adjudicar el contracte menor fer un concert pel Tiana Market a favor de IOAPPS MOBILE SOLUTIONS, per un import 650 € més iva, de conformitat amb l’oferta presentada per registre núm. 3602  en data 2 de setembre de 2022. 
 

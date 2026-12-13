@@ -62,9 +62,7 @@ https://www.gencat.cat/dogc
 
 2/8 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 9259 - 2.10.2024 
 
 CVE-DOGC-A-24262073-2024 
 
@@ -96,19 +94,14 @@ A la vista d'aquests antecedents, és d'interès d'ambdues parts, subscriure aqu
 
 Primera. Objecte del Conveni 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/8 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 9259 - 2.10.2024 
 
 CVE-DOGC-A-24262073-2024 
 
@@ -160,19 +153,14 @@ Si escau, el finançament de programa de sanejament de les finances municipals e
 
 2.6. La Diputació de Tarragona ha de comprovar l'adequació de les justificacions del conveni al Pla ImpulsDipta d'acord amb els articles 31 a 34 del Pla. La Diputació de Tarragona accepta les actuacions incloses en els diversos programes sempre que corresponguin a obres i serveis executats durant l'anualitat que es justifica o en anualitats anteriors que no hagin estat utilitzades per la justificació d'una anualitat prèvia. En tot cas, 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/8 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 9259 - 2.10.2024 
 
 CVE-DOGC-A-24262073-2024 
 
@@ -214,19 +202,14 @@ En el cas de sanejament de romanent de tresoreria per a despeses generals ajusta
 
 L'Ajuntament ha de justificar el sanejament d'acord amb el que preveu l'article 34 del Pla ImpulsDipta en la forma que estableix el tràmit previst a la seu electrònica de la Diputació de Tarragona. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/8 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 9259 - 2.10.2024 
 
 CVE-DOGC-A-24262073-2024 
 
@@ -268,19 +251,14 @@ Quan es consideri necessari comunicar amb més intensitat algunes de les actuaci
 
 3.10. L'Ajuntament ha de reintegrar els fons rebuts en els supòsits previstos en els articles 35, 37 i 38 del Pla ImpulsDipta. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 6 -->
 
 6/8 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 9259 - 2.10.2024 
 
 CVE-DOGC-A-24262073-2024 
 
@@ -322,19 +300,14 @@ c) Redistribuir l'import entre els programes de despesa corrent, d'amortització
 
 d) En el cas del sanejament del romanent de tresoreria ajustat negatiu els imports previstos en aquest programa no justificats es reincorporaran al conveni d'acord amb les regles de l'article 19 tenint en compte que 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 7 -->
 
 7/8 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 9259 - 2.10.2024 
 
 CVE-DOGC-A-24262073-2024 
 
@@ -372,19 +345,14 @@ La resolució donarà lloc a la liquidació del conveni amb l'objecte de determi
 
 Les actuacions d'aquest conveni està sotmès a comprovació i control financer d'acord amb els articles 40, 41 i 42 del Pla ImpulsDipta. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 8 -->
 
 8/8 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 9259 - 2.10.2024 
 
 CVE-DOGC-A-24262073-2024 
 
@@ -406,9 +374,6 @@ L'alcalde
 
 (24.262.073) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 

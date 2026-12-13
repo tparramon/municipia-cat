@@ -86,7 +86,6 @@ DataAss / Assentament Explicació Deure Haver per PO rer Referència pressupost�
 21/10/21: 14.001.725/1 — l BONANY COLL, JOAN-. Assistències al Ple del 21/10/2021 100,00 21000499/1/1/1/1 (RADOP)
 24/12/21 11.002.071/8 — JBONANY COLL, JOAN... Assistències al Ple del 23/12/2021 ) 100,00 100,00 21000583/1/1/1/1 (RADOP)
 24/12/21 14.002.072/1 — JBONANY COLL, JOAN.-, Assistències al Ple del 23/12/2021 i 100,00 21000583/1/1/1/1 (RADOP)
-Total Compte 800,00 800,00
 
 <!-- pàgina 4 -->
 
@@ -110,7 +109,6 @@ DataAss l Assentament Explicació Deure Haver Deure SALD9 Haver Referència pres
 21/10/21 81.001.721/1 BONANY PRIM, JOAN.-, Assistències al Ple del 21/10/2021 100,00 21000497/1/1/1/1 (RADOP)
 24/12/21 11.002.067/8 — I BONANY PRIM, JOAN.-, Assistències al Ple del 23/12/2021 100,00 100,00 21000581/1/1/1/1 (RADOP)
 24/12/21 11.002.068/ 1 BONANY PRIM, JOAN.-, Assistències al Ple del 23/12/2021 100,00 21000581/1/1/1/1 (RADOP)
-Total Compte 800,00 800,00
 
 <!-- pàgina 5 -->
 

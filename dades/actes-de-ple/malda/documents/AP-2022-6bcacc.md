@@ -98,7 +98,6 @@ Tenint en compte l'expedient de contractació tramitat:
 
 La mesa de contractació ha elevat a l’òrgan de contractació la relació classificada, per ordre de més a menys puntuació de les proposicions presentades, tal i com es detalla a continuació : 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 3 -->
 
@@ -137,7 +136,6 @@ Examinada la documentació que l'acompanya, vist l'informe de Secretaria, i de c
 
 L’obra de substitució de l’enllumenat públic de Maldà, està subvencionada pel Pla únic d’obres i serveis de Catalunya (PUOSC), amb una subvenció total de 120.782,85 €, que suposa un 95% del cost total. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 4 -->
 
@@ -165,4 +163,3 @@ L'Alcaldessa, La Secretària,
 
 ANNA MARIA SALLA XUCLÀ - DNI 43721724n (SIG) Signat digitalment per ANNA MARIA SALLA XUCLÀ - DNI 43721724n (SIG) Data: 2022.07.01 12:07:27 +02'00' Ester Armengol Rovira - DNI 39678621X (SIG) Signat digitalment per Ester Armengol Rovira - DNI 39678621X (SIG) Data: 2022.07.01 12:20:40 +02'00' Anna Maria Salla Xuclà Ester Armengol Rovira 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat

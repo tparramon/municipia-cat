@@ -95,9 +95,7 @@ Catalunya, com a nacionalitat, exerceix el seu autogovern constituïda en comuni
 
 <!-- pàgina 2 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2244 
 
@@ -169,9 +167,7 @@ La Generalitat, en els termes establerts per la llei, ha de fomentar els vincles
 
 <!-- pàgina 3 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2245 
 
@@ -263,9 +259,7 @@ Les persones grans tenen dret a viure amb dignitat, lliures d’explotació i de
 
 <!-- pàgina 4 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2246 
 
@@ -347,9 +341,7 @@ Totes les persones tenen dret a no ésser discriminades per raons lingüístique
 
 <!-- pàgina 5 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2247 
 
@@ -425,9 +417,7 @@ Els drets que reconeixen els articles 32 i 33 també vinculen l’Administració
 
 <!-- pàgina 6 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2248 
 
@@ -491,7 +481,6 @@ Divendres 21 juliol 2006
 
 <!-- pàgina 7 -->
 
-<u>Suplement núm. 16</u> 
 
 Divendres 
 
@@ -567,9 +556,7 @@ Els poders públics han de facilitar l’accés a l’habitatge mitjançant la g
 
 <!-- pàgina 8 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2250 
 
@@ -657,7 +644,6 @@ CAPÍTOL I
 
 <!-- pàgina 9 -->
 
-<u>Suplement núm. 16</u> 
 
 Divendres 
 
@@ -731,9 +717,7 @@ e) Interposar el recurs d’inconstitucionalitat i personarse davant el Tribunal
 
 <!-- pàgina 10 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2252 
 
@@ -821,9 +805,7 @@ El president o presidenta de la Generalitat per decret pot nomenar i separar un 
 
 <!-- pàgina 11 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2253 
 
@@ -915,9 +897,7 @@ d) L’adequació dels projectes i les proposicions de llei i dels projectes de 
 
 <!-- pàgina 12 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2254 
 
@@ -1013,9 +993,7 @@ n) La regulació, la gestió i la vigilància de les activitats i els usos que e
 
 <!-- pàgina 13 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2255 
 
@@ -1101,9 +1079,7 @@ Els altres ens locals supramunicipals es fonamenten en la voluntat de col·labor
 
 <!-- pàgina 14 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2256 
 
@@ -1181,7 +1157,6 @@ h) Presentar una memòria anual al Parlament sobre l’estat i el funcionament d
 
 <!-- pàgina 15 -->
 
-<u>Suplement núm. 16</u> 
 
 Divendres 
 
@@ -1301,9 +1276,7 @@ c) La configuració, la implantació i el manteniment de sistemes informàtics i
 
 <!-- pàgina 16 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2258 
 
@@ -1385,7 +1358,6 @@ La Generalitat exerceix, ultra les competències expressament atribuïdes per aq
 
 <!-- pàgina 17 -->
 
-<u>Suplement núm. 16</u> 
 
 Divendres 
 
@@ -1477,9 +1449,7 @@ a) La regulació de les modalitats de fundació, de la denominació de les funda
 
 <!-- pàgina 18 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2260 
 
@@ -1589,9 +1559,7 @@ b) La regulació i el foment de les associacions dels consumidors i els usuaris 
 
 <!-- pàgina 19 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2261 
 
@@ -1659,9 +1627,7 @@ Tercer. L’establiment del règim jurídic de les actuacions sobre béns mobles
 
 <!-- pàgina 20 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2262 
 
@@ -1743,9 +1709,7 @@ h) Els aspectes organitzatius dels ensenyaments en règim no presencial adreçat
 
 <!-- pàgina 21 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2263 
 
@@ -1817,9 +1781,7 @@ l) El desenvolupament de la recerca científica en matèria esportiva.
 
 <!-- pàgina 22 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2264 
 
@@ -1915,9 +1877,7 @@ d) La delimitació de la zona de serveis dels ports o els aeroports i la determi
 
 <!-- pàgina 23 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2265 
 
@@ -2005,9 +1965,7 @@ h) La regulació de l’ambient atmosfèric i de les diverses classes de contami
 
 <!-- pàgina 24 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2266 
 
@@ -2083,9 +2041,7 @@ d) El nomenament de notaris arxivers de protocols de districte i la guarda i cus
 
 <!-- pàgina 25 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2267 
 
@@ -2169,9 +2125,7 @@ c) La regulació de les mesures i els instruments per a la sensibilització sobr
 
 <!-- pàgina 26 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2268 
 
@@ -2253,7 +2207,6 @@ c) Les normes de procediment administratiu que derivin de les particularitats de
 
 <!-- pàgina 27 -->
 
-<u>Suplement núm. 16</u> 
 
 Divendres 
 
@@ -2349,9 +2302,7 @@ d) La coordinació dels serveis de seguretat i investigació privades amb la Pol
 
 <!-- pàgina 28 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2270 
 
@@ -2445,7 +2396,6 @@ e) La planificació i l’organització del treball remunerat de la població re
 
 <!-- pàgina 29 -->
 
-<u>Suplement núm. 16</u> 
 
 Divendres 
 
@@ -2559,9 +2509,7 @@ h) El règim retributiu del personal docent i investigador contractat de les uni
 
 <!-- pàgina 30 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2272 
 
@@ -2645,7 +2593,6 @@ Els senadors elegits a Catalunya i els que representen la Generalitat en el Sena
 
 <!-- pàgina 31 -->
 
-<u>Suplement núm. 16</u> 
 
 Divendres 
 
@@ -2737,7 +2684,6 @@ La Generalitat participa, en els termes que estableixen aquest Estatut i la legi
 
 <!-- pàgina 32 -->
 
-<u>Suplement núm. 16</u> 
 
 Divendres 
 
@@ -2831,7 +2777,6 @@ Correspon a la Generalitat la gestió dels fons europeus en matèries de la seva
 
 <!-- pàgina 33 -->
 
-<u>Suplement núm. 16</u> 
 
 Divendres 
 
@@ -2929,7 +2874,6 @@ Per a desplegar el que determina el paràgraf anterior, s’ha de constituir, en
 
 <!-- pàgina 34 -->
 
-<u>Suplement núm. 16</u> 
 
 Divendres 
 
@@ -3013,7 +2957,6 @@ en la distribució territorial dels fons estructurals europeus.
 
 <!-- pàgina 35 -->
 
-<u>Suplement núm. 16</u> 
 
 Divendres 
 
@@ -3101,9 +3044,7 @@ cions incondicionades estatals són percebuts per mitjà de la Generalitat, que 
 
 <!-- pàgina 36 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2278 
 
@@ -3179,7 +3120,6 @@ i) L’aprovació de la reforma per les Corts Generals per mitjà d’una llei o
 
 <!-- pàgina 37 -->
 
-<u>Suplement núm. 16</u> 
 
 Divendres 
 
@@ -3271,9 +3211,7 @@ Els fons propis de Catalunya situats a l’Arxiu de la Corona d’Aragó i a l�
 
 <!-- pàgina 38 -->
 
-<u>Suplement núm. 16</u> 
 
-Divendres 21 juliol 2006 
 
 2280 
 

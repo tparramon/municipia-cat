@@ -50,7 +50,6 @@ Camí Nou, 5 – 25752 BIOSCA Tel. i Fax 973 47 32 41 Correu electrònic: ajunta
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE BIOSCA 
 
 
 Elaborada la liquidació del pressupost de l'exercici 2020 a 31 de desembre del mateix exercici, s'obté el següent resultat: 
@@ -96,11 +95,9 @@ Elaborada la liquidació del pressupost de l'exercici 2020 a 31 de desembre del 
 |**DEUTORS PENDENTS**<br>**DE COBRAMENT**||**24.863,17**|
 
 
-Camí Nou, 5 – 25752 BIOSCA Tel. i Fax 973 47 32 41 Correu electrònic: ajuntament@biosca.ddl.net
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE BIOSCA 
 
 **€** 
 
@@ -143,11 +140,9 @@ AJUNTAMENT DE BIOSCA
 |**I. Romanent de tresoreria total (1 + 2 - 3 + 4)**||**350.907,55**|
 
 
-Camí Nou, 5 – 25752 BIOSCA Tel. i Fax 973 47 32 41 Correu electrònic: ajuntament@biosca.ddl.net
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE BIOSCA 
 
 
 **II. Saldos de cobrament dubtós 1.373,05 III. Excés de finançament afectat 0,00 IV. Romanent de tresoreria per a despeses generals (I - II 349.534,50 - III)** 
@@ -192,11 +187,9 @@ L'article 11.4 de la LOEPSF estableix que les corporacions locals han de manteni
 |Aportacions de capital|0,00|
 
 
-Camí Nou, 5 – 25752 BIOSCA Tel. i Fax 973 47 32 41 Correu electrònic: ajuntament@biosca.ddl.net
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE BIOSCA 
 
 
 |Ingressos ajustats|257.539,61|
@@ -232,11 +225,9 @@ L'avaluació del compliment de la regla de despesa amb motiu de liquidació del 
 |-Inversions realitzades per la Corporació local per<br>compte d'altres Administracions Públiques||0,00|
 
 
-Camí Nou, 5 – 25752 BIOSCA Tel. i Fax 973 47 32 41 Correu electrònic: ajuntament@biosca.ddl.net
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE BIOSCA 
 
 
 |Altres|244,40||
@@ -274,11 +265,9 @@ Així les coses, **l’Ajuntament de Biosca té deute viu a 31 de desembre de 20
 
 El volum de deute viu a 31 de desembre de 2020 en termes de percentatge sobre els ingressos corrents consolidats, llança el següent resultat: 
 
-Camí Nou, 5 – 25752 BIOSCA Tel. i Fax 973 47 32 41 Correu electrònic: ajuntament@biosca.ddl.net
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE BIOSCA 
 
 
 ||**2020**|
@@ -319,11 +308,9 @@ Per tot l’anterior i de conformitat amb l'article 191.3 del Text Refós de la 
 
 **SEGON.** Donar compte al Ple de la Corporació en la primera sessió que aquest celebri, d'acord amb quant estableixen els articles 193.4 del Text 
 
-Camí Nou, 5 – 25752 BIOSCA Tel. i Fax 973 47 32 41 Correu electrònic: ajuntament@biosca.ddl.net
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE BIOSCA 
 
 Refós de la Llei Reguladora de les Hisendes Locals aprovat per Reial decret Legislatiu 2/2004, de 5 de març, i 90.2 del Reial decret 500/1990, de 20 d'abril. 
 
@@ -333,4 +320,3 @@ Sense cap altre assumpte a tractar, el Sr. Alcalde dóna per finalitzada la sess
 
 Yasmina Masana Caston - DNI Vist i plau 47691184V (TCAT) L’alcalde, Josep Puig Rius Fecha: JOSEP PUIG Firmado 2021.07.23 RIUS - DNI digitalmente por JOSEP PUIG RIUS - 09:13:06 +02'00' 78150458T DNI 78150458T (SIG) Fecha: 2021.07.23 (SIG) 16:46:39 +02'00' 
 
-Camí Nou, 5 – 25752 BIOSCA Tel. i Fax 973 47 32 41 Correu electrònic: ajuntament@biosca.ddl.net

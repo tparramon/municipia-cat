@@ -52,7 +52,6 @@ Página **1** de **24**
 
 <!-- pàgina 2 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 nom dels senyors VG, per cessió de terreny per aparcament del Baixador de Codella signat en data 6 d'agost de 1999. 
 
@@ -84,11 +83,9 @@ nom dels senyors VG, per cessió de terreny per aparcament del Baixador de Codel
 
 19. Proposta d'aprovació d'una ocupació de via pública al carrer Murrià, 41, sol·licitada per l'empresa Construccions Pere Barcons, SLU 
 
-Página **2** de **24**
 
 <!-- pàgina 3 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 20. Proposta d'aprovació d'una llicència per tinença de gos perillós a nom de RMCG i CCS a l'Av. Constitució, 5. 
 
@@ -118,11 +115,9 @@ RE núm. 601- 23/03/17: Es comunica la presa de possessió de la Sra. Mercè Com
 
 RE núm. 613- 24/03/17 – S’ha comunicat a l’Ajuntament que les adjudicatàries de la concessió de la Piscina municipal (NITS A LA FRESCA) renuncien a la pròrroga autoritzada per aquest exercici. 
 
-Página **3** de **24**
 
 <!-- pàgina 4 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 RE núm. 614- 24/03/17 – S’ha presentat una proposta per gestionar l’espai de la Piscina municipal, pel Sr. Sergi Duran Molas al tenir constància de la renúncia a la pròrroga dels anteriors concessionaris. 
 
@@ -156,11 +151,9 @@ El tema de la reunió era en relació al Pla parcial de la Torre-Bellot, però e
 
 #### **<u>PAU les Tosques:</u>** 
 
-Página **4** de **24**
 
 <!-- pàgina 5 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 Reunió amb el representant legal de les Sres. Viñas pel tema del desenvolupament del PAU de les Tosques, però, també, va ser desconvocada per malaltia del representant legal. 
 
@@ -190,11 +183,9 @@ Vist el pacte, signat en data 6 d’agost de 1999, entre l’ajuntament  de les 
 
 Vist que en data 14 de febrer de 2017 (RS 2-2017-000162-1), es va enviar un requeriment del deute del rebut d’escombraries 1606001168. 
 
-Página **5** de **24**
 
 <!-- pàgina 6 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 Vist els objectes tributaris amb referència núm. 1463 i ARBIT000328, corresponents a les escombraries de l’habitatge ubicat a la Ctra. de la Pinya, 14. 
 
@@ -234,11 +225,9 @@ Vista la següent relació de baixes dels rebuts, per l’exercici 2017, elabora
 
 Vist que, des de l’Àrea de Recaptació d’aquest Ajuntament, s’ha proposat la liquidació d’un trimestre de l’IVTM 2017següent: 
 
-Página **6** de **24**
 
 <!-- pàgina 7 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 |**NOM:**|**CONCEPTE**|**NÚM. LIQUIDACIÓ**|**IMPORT**|
 |---|---|---|---|
@@ -285,11 +274,9 @@ Ateses les determinacions de l’article 14.1.a) del Reial Decret Legislatiu 2/2
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
-Página **7** de **24**
 
 <!-- pàgina 8 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 _Primer_ .- Aprovar els referits llistats de devolució d’ingressos indeguts, tot reconeixent el dret a la devolució d’ingressos indeguts pels conceptes tributaris descrits i procedint a la seva devolució al interessat. 
 
@@ -328,11 +315,9 @@ _Tercer_ .- Notificar el present acord a l’interessat.
 
 **9. Proposta d'aprovació d'una devolució de 3 trimestres de l'IVTM 2017, per baixa definitiva a trànsit en data 17 de febrer de 2017, del vehicle amb matrícula GI2550BM.** 
 
-Página **8** de **24**
 
 <!-- pàgina 9 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 Vist que es sol·licita la devolució de 3 trimestres corresponents a l’IVTM 2017, per la baixa definitiva del vehicle següent: 
 
@@ -373,11 +358,9 @@ Vist que, des de l’Àrea de Recaptació d’aquest Ajuntament, s’ha proposat
 |---|---|---|
 
 
-Página **9** de **24**
 
 <!-- pàgina 10 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 |AURA MOTOR, SL|IVTM 2017|1701000117|**64,40€**|
 |---|---|---|---|
@@ -413,11 +396,9 @@ En data 9 de febrer de 2017, (REN núm. 1-2017-000259-2), el titular va aportat 
 
 Els serveis tècnics del Consell Comarcal de la Garrotxa en data 6 de març de 2017 han avaluat i considerat suficient la documentació aportada i han emès informe favorable. 
 
-Página **10** de **24**
 
 <!-- pàgina 11 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 Alhora el Consorci de Medi Ambient i Salut Pública (SIGMA) en data 1 d’agost de 2016, va emetre informe favorable a l’empresa GRP, a l’autorització per abocar les aigües residuals al sistema de sanejament, per un període de 7 anys, amb les següents limitacions: 
 
@@ -443,11 +424,9 @@ _Quart.  -_ L’activitat ha d’estar inscrita al registre de productors de res
 
 _Cinquè.-_ El titular de l’establiment està obligat a garantir que l’activitat en tot moment compleixi les condicions de tranquil·litat, seguretat, salubritat i altres exigides per la normativa estatal, autonòmica, municipal i vigents. Així mateix, cal mantenir el compliment de la declaració responsable, del document tècnic i de les condicions que, si s’escau, figuren en l’acta de control. 
 
-Página **11** de **24**
 
 <!-- pàgina 12 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 _Sisè._ -  Aquesta comunicació prèvia s’accepta sens perjudici dels drets de tercers i de totes les obligacions, controls, inspeccions i permisos que siguin necessaris per exercir l’activitat d’acord amb les normatives que, en el seu cas, li siguin d’aplicació. En cap cas atorga facultats sobre el domini públic, el servei públic o els béns col·lectius. 
 
@@ -476,7 +455,6 @@ Vist l’estat de comptes en concepte de cànon d’aigua, de taxa de drets de c
 
 <!-- pàgina 13 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 Vist que, en data 10 de març de 2017, (REN núm. 1-2017-000434-1), el Sr. MCC, amb NIF núm. (...)567A, va sol·licitar  la bonificació de l’Impost de vehicles de tracció mecànica (IVTM) del vehicle SUZUKI GR 72A amb número de matrícula B5202HS, per tractar-se d’un vehicle històric amb 30 anys d’antiguitat, segons la data de primera matriculació del vehicle 21/11/1986. 
 
@@ -506,11 +484,9 @@ Vist que, des de l’Àrea de Recaptació d’aquest Ajuntament, s’ha presenta
 
 Vist que la petició de l’interessat s’ajusta a les anteriors determinacions. 
 
-Página **13** de **24**
 
 <!-- pàgina 14 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 A la vista de tot això, la JGL, per unanimitat, ACORDA: 
 
@@ -536,11 +512,9 @@ Atès que l’article 7 de l’Ordenança fiscal núm. 4, reguladora de l’impo
 
 _“D’acord amb el Reglament de Vehicles Històrics (aprovat per Reial Decret 1247/1995, s’estableix una bonificació sobre la quota de l’impost en els següents casos:_ 
 
-Página **14** de **24**
 
 <!-- pàgina 15 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 <u>Vehicles històrics amb una antiguitat mínima de 30 anys: 50% Vehicles històrics amb una antiguitat mínima de 35 anys: 100%</u> 
 
@@ -576,11 +550,9 @@ En data de 9 de març de 2017 l’arquitecte tècnic municipal Sr. Joaquim Bosch
 
 - _No han quedat afectats elements urbanístics ni equipament urbà._ 
 
-Página **15** de **24**
 
 <!-- pàgina 16 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 _- La nau reuneix les condicions i és apte per a l’ús a què es destina i per a ésser utilitzada_ . 
 
@@ -614,11 +586,9 @@ En data de 21 de març de 2017 l’arquitecte tècnic municipal Sr. Joaquim Bosc
 
 En data 28 de març de 2017 l’assessor jurídic municipal, a la vista de l’informe emès pel tècnic municipal informa favorablement l’assabentat relatiu a la comunicació de la 1ª ocupació de la nau ubicada a la Ctra. de la Parcel·lària, núm. 10 Sector Industrial núm. 3, T.M de les Preses. 
 
-Página **16** de **24**
 
 <!-- pàgina 17 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 En aquest informe posa de relleu que la llicència d’obres concedida en el seu dia ho era per a la construcció d’una nau industrial entre mitgeres per a lloguer o venda, i sense un ús definit i en conseqüència no s’informava sobre les condicions de seguretat en matèria d’incendis. Per aquest motiu i sens perjudici que d’acord amb l’informe emès pel tècnic municipal informa favorablement l’assabentat relatiu a la comunicació de la primera ocupació, qualsevol activitat que es desenvolupi a la nau s’haurà d’ajustar a la normativa sectorial que li sigui aplicable, incloent aquí la relativa a incendis. 
 
@@ -650,11 +620,9 @@ En data de 21 de març de 2017 l’arquitecte tècnic municipal Sr. Joaquim Bosc
 
 En data 28 de març de 2017 l’assessor jurídic municipal, a la vista de l’informe emès pel tècnic municipal informa favorablement l’assabentat relatiu a la comunicació de la 
 
-Página **17** de **24**
 
 <!-- pàgina 18 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 1ª ocupació de la nau ubicada a la Ctra. de la Parcel·lària, núm. 12 Sector Industrial núm. 3, T.M de les Preses. 
 
@@ -684,11 +652,9 @@ Terminis **:**
 
 Ajornament Fraccionament 
 
-Página **18** de **24**
 
 <!-- pàgina 19 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 - deutes entre 150,00 € i 3.000,00 €: 6 mesos 
 
@@ -730,11 +696,9 @@ Vist l’article 43.1 de l’ordenança fiscal general núm. 1 reguladora de la 
 
 “1. Com a regla general, el sol·licitant ha d'oferir una garantia de pagament en forma d'aval prestat per bancs, caixes d'estalvis, cooperatives de crèdit o societats de garantia recíproca autoritzats a operar en tot l'Estat, quan l’import del deute tributari per contribuent sigui superior a 3.000,00 € i el termini de pagament sigui superior a 8 mesos.” 
 
-Página **19** de **24**
 
 <!-- pàgina 20 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 Atès que un cop revisades les dades que consten a l’Ajuntament i la petició formulada per la senyora EMN es considera plenament justificada la seva sol·licitud i suficients els motius al·legats. 
 
@@ -772,11 +736,9 @@ Vista la següent ocupació de la via pública per a l’execució d’obres:
 
 Atès que l’Ordenança fiscal núm. 19, reguladora de les taxes per ocupació o aprofitament especial de la via pública estableix una tarifa per l’ocupació de la via pública o terrenys d’ús públic amb runes, bastides, tanques, puntals, materials de construcció, dipòsits per a la seva recollida i altres aprofitaments anàlegs per un import de 0,50 €/m2/dia. 
 
-Página **20** de **24**
 
 <!-- pàgina 21 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 Vista la taxa a abonar per la sol·licitant: 
 
@@ -808,11 +770,9 @@ Segon.- En compliment de les mesures de seguretat fixades per la normativa aplic
 
 Tercer.- Qualsevol variació en les dades que consten a la llicència així com en cas de venta, traspàs, donació, robatori, pèrdua o mort del gos, s’haurà de comunicar a l’ajuntament dins el termini màxim de quinze (15) dies. 
 
-Página **21** de **24**
 
 <!-- pàgina 22 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 Quart.- De conformitat amb l’apartat 3 de l’Article 3 del Real Decreto 287/2002, aquesta llicència tindrà una validesa de cinc anys, passats els quals l’interessat l’haurà de renovar seguint el procediment establert a tal efecte. 
 
@@ -843,11 +803,9 @@ A la vista de tot això, la JGL, per unanimitat, ACORDA:
 
 **Segon.-** Acceptar tots els termes del Conveni pel qual s’estableix el Pla extraordinari d’assistència financera local pel 2017, i sol·licitar a la Diputació de Girona un 
 
-Página **22** de **24**
 
 <!-- pàgina 23 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 pagament per un import total de 87.070,99 euros, per compte dels crèdits que l’Ajuntament té enfront la Generalitat de Catalunya. 
 
@@ -877,11 +835,9 @@ Atès que legislació aplicable és la següent:
 
 D’acord amb això exposat, emeto la següent proposta d’acord: 
 
-Página **23** de **24**
 
 <!-- pàgina 24 -->
 
-_AJUNTAMENT de LES PRESES: Junta de govern local JGL2017/6, de data 29/03/2017 19:30:00_ 
 
 Primer. Autoritzar la cessió del contracte de concessió demanial de l’espai destinar a Bar-Restaurant i punt d’informació turística del municipi a l’edifici de la carretera de Xenacs, s/n de les Preses, propietat de l’Ajuntament de les Preses, sol·licitada, que el cedent i el cessionari hauran de formalitzar en escriptura pública. A partir d'aquest moment el cessionari quedarà subrogat en tots els drets i obligacions que correspondrien al cedent. 
 
@@ -901,5 +857,4 @@ Pere Vila Frigola                                               Mercè Comamala 
 
 Les Preses, 30 de març de 2017. 
 
-Página **24** de **24**
 

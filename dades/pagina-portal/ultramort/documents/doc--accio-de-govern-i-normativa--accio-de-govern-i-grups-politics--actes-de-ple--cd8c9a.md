@@ -101,7 +101,6 @@ En relació al control financer, l’article 31 del RD 424/2017 estableix que an
 
 <!-- pàgina 3 -->
 
-EXPEDIENT X2024000016 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: cc67c017-2861-4054-9e8c-b896fe831639 Origen: Administració Identificador document original: ES_L01172039_2024_25605984 Data d'impressió: 13/06/2024 12:19:15 Pàgina 3 de 16 
 
@@ -161,7 +160,6 @@ Les característiques de les places estructurals vacants són:
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: cc67c017-2861-4054-9e8c-b896fe831639 Origen: Administració Identificador document original: ES_L01172039_2024_25605984 Data d'impressió: 13/06/2024 12:19:15 Pàgina 4 de 16 
 
-EXPEDIENT X2024000016 
 
 - ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2024000016 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 18/03/2024 13:12 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 19/03/2024 12:56 
 
@@ -261,7 +259,6 @@ Les sol·licituds s’adreçaran:
 
 <!-- pàgina 6 -->
 
-EXPEDIENT X2024000016 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: cc67c017-2861-4054-9e8c-b896fe831639 Origen: Administració Identificador document original: ES_L01172039_2024_25605984 Data d'impressió: 13/06/2024 12:19:15 Pàgina 6 de 16 
 
@@ -304,7 +301,6 @@ Amb la formalització i presentació d’instàncies, els/les aspirants donen el
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: cc67c017-2861-4054-9e8c-b896fe831639 Origen: Administració Identificador document original: ES_L01172039_2024_25605984 Data d'impressió: 13/06/2024 12:19:15 Pàgina 7 de 16 
 
-EXPEDIENT X2024000016 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 
 
@@ -345,7 +341,6 @@ El tribunal podrà disposar la incorporació a les seves tasques d’assessors e
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: cc67c017-2861-4054-9e8c-b896fe831639 Origen: Administració Identificador document original: ES_L01172039_2024_25605984 Data d'impressió: 13/06/2024 12:19:15 Pàgina 8 de 16 
 
-EXPEDIENT X2024000016 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -400,7 +395,6 @@ La durada màxima de desenvolupament d’aquesta prova serà de 30 minuts. El tr
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: cc67c017-2861-4054-9e8c-b896fe831639 Origen: Administració Identificador document original: ES_L01172039_2024_25605984 Data d'impressió: 13/06/2024 12:19:15 Pàgina 9 de 16 
 
-EXPEDIENT X2024000016 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2024000016 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 18/03/2024 13:12 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 19/03/2024 12:56 
 
@@ -520,7 +514,6 @@ Les dades o documents de les persones aspirants que ja estiguin en poder d’aqu
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: cc67c017-2861-4054-9e8c-b896fe831639 Origen: Administració Identificador document original: ES_L01172039_2024_25605984 Data d'impressió: 13/06/2024 12:19:15 Pàgina 11 de 16 
 
-EXPEDIENT X2024000016 
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2024000016 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 18/03/2024 13:12 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 19/03/2024 12:56 
 
@@ -555,7 +548,6 @@ Quan existeixi la necessitat de contractar una persona en borsa, aquesta haurà 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: cc67c017-2861-4054-9e8c-b896fe831639 Origen: Administració Identificador document original: ES_L01172039_2024_25605984 Data d'impressió: 13/06/2024 12:19:15 Pàgina 12 de 16 
 
-EXPEDIENT X2024000016 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ 
 
@@ -598,7 +590,6 @@ Contra els actes de tràmit del tribunal de selecció que decideixin directament
 
 DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2024000016 
 
 Codi Segur de Verificació: cc67c017-2861-4054-9e8c-b896fe831639 Origen: Administració Identificador document original: ES_L01172039_2024_25605984 Data d'impressió: 13/06/2024 12:19:15 Pàgina 13 de 16 
 
@@ -665,7 +656,6 @@ Nom i cognoms<br>DNI  Data de naixement<br>Nacionalitat<br>Adreça<br>telèfon  
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: cc67c017-2861-4054-9e8c-b896fe831639 Origen: Administració Identificador document original: ES_L01172039_2024_25605984 Data d'impressió: 13/06/2024 12:19:15 Pàgina 14 de 16 
 
-EXPEDIENT X2024000016 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 
 
@@ -712,7 +702,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: cc67c017-2861-4054-9e8c-b896fe8316
 
 ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2024000016 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 18/03/2024 13:12 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 19/03/2024 12:56 
 
-EXPEDIENT X2024000016 
 
 
 com la documentació adjunta, i que compleix amb els requisits d’aquestes bases. La falsedat de les dades declarades o de la documentació aportada per l’acreditació de les circumstàncies determinants dels criteris de valoració comportarà l’exclusió de la sol·licitud, sens perjudici de l’exigència de responsabilitats d’altre ordre que hagués pogut incórrer. 
@@ -763,7 +752,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: cc67c017-2861-4054-9e8c-b896fe8316
 
 - ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2024000016 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 18/03/2024 13:12 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 19/03/2024 12:56 
 
-EXPEDIENT X2024000016 
 
 
 <!-- Start of picture text -->

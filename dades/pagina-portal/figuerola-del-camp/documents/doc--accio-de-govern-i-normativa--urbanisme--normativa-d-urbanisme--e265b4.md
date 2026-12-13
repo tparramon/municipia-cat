@@ -41,7 +41,6 @@ Joan Vila Canela - DNI ** (SIG) el dia 26/09/2025 a les 14:45:09
 SIGNAT ELECTRÒNICAMENT PER: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Actuació Automatitzada Intervenció el dia 06/10/2025 a les 23:30:06
 ```
 
@@ -58,7 +57,6 @@ EXP 848.98 JUNY 2023
 Promotor: MSP PROMOCIONS I PROJECTES S.L. Arquitecte: Francesc Albin i Collet, ALBIN ARQUITECTES S.L.P. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ALBIN COLLET FRANCESC D'ASSIS - ** el dia 13/06/2023 a les 13:38:42
 Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentament 4305930008-1-2023-000474-2
 ```
@@ -90,9 +88,6 @@ Pla de Millora Urbana PMU‐3 de Vimbodí i Poblet.
 índex    1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBIN COLLET FRANCESC D'ASSIS - ** el dia 13/06/2023 a les 13:38:42
-Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentament 4305930008-1-2023-000474-2
 ```
 
 <!-- pàgina 4 -->
@@ -123,9 +118,6 @@ L’àmbit objecte es troba molt proper al casc antic.
 Projecte de divisió poligonal de la UA.1 de les Normes Subsidiàries de Figuerola del Camp                                                     1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBIN COLLET FRANCESC D'ASSIS - ** el dia 13/06/2023 a les 13:38:42
-Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentament 4305930008-1-2023-000474-2
 ```
 
 <!-- pàgina 5 -->
@@ -187,9 +179,6 @@ _(...)_
 Projecte de divisió poligonal de la UA.1 de les Normes Subsidiàries de Figuerola del Camp                                                     2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBIN COLLET FRANCESC D'ASSIS - ** el dia 13/06/2023 a les 13:38:42
-Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentament 4305930008-1-2023-000474-2
 ```
 
 <!-- pàgina 6 -->
@@ -234,9 +223,6 @@ Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentamen
 Projecte de divisió poligonal de la UA.1 de les Normes Subsidiàries de Figuerola del Camp                                                     3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBIN COLLET FRANCESC D'ASSIS - ** el dia 13/06/2023 a les 13:38:42
-Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentament 4305930008-1-2023-000474-2
 ```
 
 <!-- pàgina 7 -->
@@ -285,9 +271,6 @@ _(...)_
 Projecte de divisió poligonal de la UA.1 de les Normes Subsidiàries de Figuerola del Camp                                                     4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBIN COLLET FRANCESC D'ASSIS - ** el dia 13/06/2023 a les 13:38:42
-Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentament 4305930008-1-2023-000474-2
 ```
 
 <!-- pàgina 8 -->
@@ -335,9 +318,6 @@ Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentamen
 Projecte de divisió poligonal de la UA.1 de les Normes Subsidiàries de Figuerola del Camp                                                     5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBIN COLLET FRANCESC D'ASSIS - ** el dia 13/06/2023 a les 13:38:42
-Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentament 4305930008-1-2023-000474-2
 ```
 
 <!-- pàgina 9 -->
@@ -401,9 +381,6 @@ _1.‐Formen el sistema de parcs i jardins urbans tots els parcs, jardins, place
 Projecte de divisió poligonal de la UA.1 de les Normes Subsidiàries de Figuerola del Camp                                                     6 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBIN COLLET FRANCESC D'ASSIS - ** el dia 13/06/2023 a les 13:38:42
-Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentament 4305930008-1-2023-000474-2
 ```
 
 <!-- pàgina 10 -->
@@ -429,9 +406,6 @@ _4.‐Respecte a les instal.lacions de telecomunicacions es realitzaran conforme
 Projecte de divisió poligonal de la UA.1 de les Normes Subsidiàries de Figuerola del Camp                                                     7 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBIN COLLET FRANCESC D'ASSIS - ** el dia 13/06/2023 a les 13:38:42
-Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentament 4305930008-1-2023-000474-2
 ```
 
 <!-- pàgina 11 -->
@@ -442,9 +416,6 @@ Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentamen
 Projecte de divisió poligonal de la UA.1 de les Normes Subsidiàries de Figuerola del Camp                                                     8 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBIN COLLET FRANCESC D'ASSIS - ** el dia 13/06/2023 a les 13:38:42
-Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentament 4305930008-1-2023-000474-2
 ```
 
 <!-- pàgina 12 -->
@@ -452,9 +423,6 @@ Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentamen
 Projecte de divisió poligonal de la UA.1 de les Normes Subsidiàries de Figuerola del Camp                                                     9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBIN COLLET FRANCESC D'ASSIS - ** el dia 13/06/2023 a les 13:38:42
-Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentament 4305930008-1-2023-000474-2
 ```
 
 <!-- pàgina 13 -->
@@ -494,9 +462,6 @@ La proposta de divisió poligonal manté el sostre màxim i nombre màxim d’ha
 Projecte de divisió poligonal de la UA.1 de les Normes Subsidiàries de Figuerola del Camp                                                     10 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBIN COLLET FRANCESC D'ASSIS - ** el dia 13/06/2023 a les 13:38:42
-Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentament 4305930008-1-2023-000474-2
 ```
 
 <!-- pàgina 14 -->
@@ -549,9 +514,6 @@ Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentamen
 Projecte de divisió poligonal de la UA.1 de les Normes Subsidiàries de Figuerola del Camp                                                     11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBIN COLLET FRANCESC D'ASSIS - ** el dia 13/06/2023 a les 13:38:42
-Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentament 4305930008-1-2023-000474-2
 ```
 
 <!-- pàgina 15 -->
@@ -587,9 +549,6 @@ _1. Actuacions que suposin la implantació de nous usos residencials fins a un m
 Projecte de divisió poligonal de la UA.1 de les Normes Subsidiàries de Figuerola del Camp                                                     12 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBIN COLLET FRANCESC D'ASSIS - ** el dia 13/06/2023 a les 13:38:42
-Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentament 4305930008-1-2023-000474-2
 ```
 
 <!-- pàgina 16 -->
@@ -621,9 +580,6 @@ _c) En el cas que l'execució es produeixi pel sistema d'expropiació, les difer
 Projecte de divisió poligonal de la UA.1 de les Normes Subsidiàries de Figuerola del Camp                                                     13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBIN COLLET FRANCESC D'ASSIS - ** el dia 13/06/2023 a les 13:38:42
-Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentament 4305930008-1-2023-000474-2
 ```
 
 <!-- pàgina 17 -->
@@ -662,9 +618,6 @@ El present Projecte de divisió poligonal compleix aquestes determinacions. Els 
 Projecte de divisió poligonal de la UA.1 de les Normes Subsidiàries de Figuerola del Camp                                                     14 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBIN COLLET FRANCESC D'ASSIS - ** el dia 13/06/2023 a les 13:38:42
-Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentament 4305930008-1-2023-000474-2
 ```
 
 <!-- pàgina 18 -->
@@ -723,9 +676,6 @@ Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentamen
 Projecte de divisió poligonal de la UA.1 de les Normes Subsidiàries de Figuerola del Camp                                                     15 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBIN COLLET FRANCESC D'ASSIS - ** el dia 13/06/2023 a les 13:38:42
-Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentament 4305930008-1-2023-000474-2
 ```
 
 <!-- pàgina 19 -->
@@ -762,9 +712,6 @@ Francesc Albin i Collet, ALBIN ARQUITECTES SLP
 Projecte de divisió poligonal de la UA.1 de les Normes Subsidiàries de Figuerola del Camp                                                     16 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-ALBIN COLLET FRANCESC D'ASSIS - ** el dia 13/06/2023 a les 13:38:42
-Registrat d'entrada el dia 05/07/2023 a les 18:16:22 amb el número d'assentament 4305930008-1-2023-000474-2
 ```
 
 <!-- pàgina 20 -->

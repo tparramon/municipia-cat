@@ -64,9 +64,7 @@ https://www.gencat.cat/dogc
 
 2/6 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8895 - 14.4.2023 
 
 CVE-DOGC-A-23095119-2023 
 
@@ -98,19 +96,14 @@ Annex I. Codi de conducta dels alts càrrecs de l'ajuntament de La Torre de Clar
 
 4. Principis ètics i de bon govern 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 3 -->
 
 3/6 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8895 - 14.4.2023 
 
 CVE-DOGC-A-23095119-2023 
 
@@ -168,19 +161,14 @@ Les persones subjectes a l'àmbit d'aplicació d'aquest codi han d'actuar, en l'
 
 - Transparència i rendició de comptes: treballar per garantir la transparència de les actuacions i decisions dels 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 4 -->
 
 4/6 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8895 - 14.4.2023 
 
 CVE-DOGC-A-23095119-2023 
 
@@ -222,19 +210,14 @@ Davant d'aquestes situacions, les persones subjectes a l'àmbit d'aplicació d'a
 
 - No acceptar invitacions per a àpats ni per a esdeveniments que no estiguin relacionats amb el seu paper institucional. En tot cas, es publicaran al portal de la transparència les assistències que realitzin en representació de l'entitat, amb especificació del dia i l'objecte de l'acte i l'entitat que lliura la invitació. 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 5 -->
 
 5/6 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8895 - 14.4.2023 
 
 CVE-DOGC-A-23095119-2023 
 
@@ -280,19 +263,14 @@ El règim sancionador aplicable als alts càrrecs, en cas d'incompliment de les 
 
 8. Aprovació, vigència i revisió del codi 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 
 <!-- pàgina 6 -->
 
 6/6 
 
-Diari Oficial de la Generalitat de Catalunya 
 
-Núm. 8895 - 14.4.2023 
 
 CVE-DOGC-A-23095119-2023 
 
@@ -306,9 +284,6 @@ Secretària interventora
 
 (23.095.119) 
 
-ISSN 1988-298X 
 
-DL B 38014-2007 
 
-https://www.gencat.cat/dogc
 

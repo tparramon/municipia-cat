@@ -56,7 +56,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL131120 
 
 Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és aprovat per unanimitat. 
 
@@ -85,7 +84,6 @@ Oficina de Drets Civils i Polítics de la Vicepresidència de la Generalitat inf
 
 <!-- pàgina 3 -->
 
-JGL131120 
 
 - Autoritzar a càrrec de l’aplicació pressupostària 2310-48011 “Ajuts Socials Habitatge”, una despesa de 182,85 euros per l'ajut de subministraments. (Exp. 2535/20) 
 
@@ -109,7 +107,6 @@ JGL131120
 
 <!-- pàgina 4 -->
 
-JGL131120 
 
 objecte el desenvolupament d'un programa del teixit comercial urbà i gestió de dinamització comercial. (Exp. 1637/20) 
 
@@ -143,7 +140,6 @@ Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjan
 
 <!-- pàgina 5 -->
 
-JGL131120 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -176,7 +172,6 @@ Condicions de la llicència:
 
 <!-- pàgina 6 -->
 
-JGL131120 
 
 
 Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegada finalitzades les obres, presenti als Serveis Tècnics Municipals el comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
@@ -207,7 +202,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 7 -->
 
-JGL131120 
 
 - 401 euros per l'impost de construccions, instal·lacions i obres (4% del pressupost). 
 
@@ -236,7 +230,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 8 -->
 
-JGL131120 
 
 constituïda en el seu dia en concepte de gestió de residus, per respondre de les obres realitzades al Cr. Castellar, xxx (Exp. 1201/18). 
 
@@ -269,7 +262,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 9 -->
 
-JGL131120 
 
 - 19,90 euros per l'import de la taxa per l'expedició de llicències d'obres (tarifa mínima). 
 
@@ -299,7 +291,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 10 -->
 
-JGL131120 
 
 - 19,90 euros per l'import de la taxa per l'expedició de llicències d'obres (tarifa mínima). 
 
@@ -330,7 +321,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 11 -->
 
-JGL131120 
 
 - **Exp. 2445/20.-** Autoritzar a l'empresa xxx., per realitzar a la finca sita a la Riera de Tiana, xx, treballs consistents en la connexió al clavegueram. 
 
@@ -361,7 +351,6 @@ Atès que els serveis tècnics municipals informen, que el pressupost de les obr
 
 <!-- pàgina 12 -->
 
-JGL131120 
 
 Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta. 
 
@@ -393,7 +382,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 13 -->
 
-JGL131120 
 
 - **Exp. 2302/20.-** Autoritzar a la Sra. xxx, per realitzar a la finca sita al Cr. Can Gaietà, xxx treballs consistents en la reforma de dos banys. 
 
@@ -424,7 +412,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 14 -->
 
-JGL131120 
 
 **- Exp. 2330/20.-** Autoritzar a xxx, per realitzar a la finca sita al Cr. Gosch, xx treballs consistents en la obertura de finestres en façana, segons projecte presentat. 
 
@@ -456,7 +443,6 @@ Caldrà que el sol·licitant, en aplicació de la legislació vigent i una vegad
 
 <!-- pàgina 15 -->
 
-JGL131120 
 
 comprovant que les runes derivades dels treballs realitzats han estat dipositades en un abocador autoritzat. 
 
@@ -482,7 +468,6 @@ Vista la instància presentada per Duet Tiana en data 2 de novembre de 2020, sol
 
 <!-- pàgina 16 -->
 
-JGL131120 
 
 1.- Comunicar a Duet Tiana S.A. que l’execució del contracte que formalitza la concessió administrativa en virtut de la qual exerceix la gestió i explotació d’equipaments esportius (piscina municipal coberta i instal·lacions annexes) a la zona esportiva municipal (Carrer Eduard Fontserè) ha estat afectada per la resolució de Departament de Salut SLT/2700/2020 de 29 d’octubre, per la qual es prorroguen i es modifiquen les mesures en matèria de salut pública per a la contenció del brot epidèmic de la pandèmia de COVID19 al territori de Catalunya, on es disposa a l’apartat 9.3  “se suspèn l’obertura al públic de les instal·lacions i els equipaments esportius” pel període comprès entre el 30 d’octubre i durant els quinze dies següents. 
 
@@ -508,7 +493,6 @@ A proposta de l’Àrea d’Educació s’acorda:
 
 <!-- pàgina 17 -->
 
-JGL131120 
 
 obligatori sense obtenir el títol de graduat/ada en educació secundària obligatòria, segons text tramès pel Departament i que consta a l’expedient. 
 
@@ -544,7 +528,6 @@ Per als no domiciliats: Del 3 de maig al 5 de juliol Per als domiciliats: primer
 
 <!-- pàgina 18 -->
 
-JGL131120 
 
 - Impost sobre Béns Immobles (naturalesa rústica): De l’1 de setembre al 5 de novembre. 
 
@@ -572,7 +555,6 @@ Atès que segon resulta de l’informe tècnic de l’àrea que consta a l’exp
 
 <!-- pàgina 19 -->
 
-JGL131120 
 
 **11.- AUTORITZACIÓ A “RESIDENCIA MADRE CARMEN” UTILITZACIÓ INSTAL·LACIONS DEL PIJ.** 
 

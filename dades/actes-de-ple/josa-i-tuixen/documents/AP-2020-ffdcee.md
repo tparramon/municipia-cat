@@ -121,7 +121,6 @@ Sotmesa la proposta a votació, per unanimitat dels membres presents, s’ **ACO
 
 #### AJUNTAMENT 
 
-DE JOSA I TUIXÉN 
 
 1.3. En data 17 de setembre de 2020, es publica l’anunci de licitació a través de l’eina Sobre Digital de la Plataforma de Serveis de Contractació Pública de Catalunya, finalitzant el termini de presentació d’ofertes data 27 d’octubre de 2020 a les 23:59, havent-se rebut en aquesta data 4 ofertes dels següents licitadors: 
 
@@ -166,7 +165,6 @@ a) Llei 9/2017, de 8 de novembre, de contractes del sector públic, per la qual 
 
 AJUNTAMENT 
 
-DE JOSA I TUIXÉN 
 
 b) Decret Llei 3/2016, de 31 de maig, de mesures urgents en matèria de contractació pública. 
 
@@ -199,7 +197,6 @@ Per tot l’exposat, sotmèsa deliberació la proposta d’adjudicació, el Ple 
 
 AJUNTAMENT 
 
-DE JOSA I TUIXÉN 
 
 ### **5.- CONTRACTE ADMINISTRATIU D’ARRENDAMENT DE SÒLS PATRIMONIALS AMB ACTIVITAT VINCULADA A LA PRÀCTICA DE L’ESQUÍ** 
 
@@ -219,7 +216,6 @@ Per tot l’exposat, l’Alcaldia sotmet a deliberació al Ple la proposta i per
 
 AJUNTAMENT 
 
-DE JOSA I TUIXÉN 
 
 **Primer.-** CEDIR en arrendament les finques on s’emplacen els terrenys que ocupa l’estació d’Esquí Nòrdic de “Tuixent - La Vansa”, associats a la pràctica de l’esquí, propietat de l’Ajuntament de Josa i Tuixén, a  la societat RECURSOS I INICIATIVES TUIXENT, S.A. (RITSA), amb CIF A-25220401. La renda o lloguer a satisfer, cada segon trimestre de l’any, per la societat municipal RECURSOS I INICIATIVES TUIXENT, S.A. (RITSA) que s’estipula té caràcter mixt: 
 
@@ -249,7 +245,6 @@ Aquest conveni té per objecte l’assessoria jurídica per a temes diversos i e
 
 AJUNTAMENT 
 
-DE JOSA I TUIXÉN 
 
 que li vulguin ésser consultats per  les Alcaldies, les Secretaries i Serveis Tècnics municipals dels ajuntaments adherits. 
 
@@ -307,7 +302,6 @@ Per tot l’exposat, el Ple de l’Ajuntament, per unanimitat dels membres prese
 
 AJUNTAMENT 
 
-DE JOSA I TUIXÉN 
 
 1.4. Atès que l’empresa adjudicatària **ONGRUB Mediambient, SL** va comunicar que a partir de 17 de gener de 2020 realitzava un canvi de denominació a **IRRIAGA WATER SOLUTIONS, SL** mantenint el CIF B25323809. 
 
@@ -335,7 +329,6 @@ Per tot l’exposat, el Ple de l’Ajuntament, per unanimitat dels membres prese
 
 AJUNTAMENT 
 
-DE JOSA I TUIXÉN 
 
 1.6. Vista la tercera i última certificació presentada a 30 de novembre de 2020 i vista la factura presentada per l’empresa adjudicatària per un import de 6.216,77 euros. 
 
@@ -398,7 +391,6 @@ Per tot l’exposat, el Ple de l’Ajuntament per unanimitat dels membres presen
 
 AJUNTAMENT 
 
-DE JOSA I TUIXÉN 
 
 LOT P/04/L84/2015, a EXPLOTACIONS FORESTALS J. CUNILL, S.L. amb CIF B- 58485848 i va sol·licitar una fiança per un import 502,50 euros. 
 
@@ -446,7 +438,6 @@ A continuació l’alcaldessa dóna compte dels Decrets d’Alcaldia dictats que
 
 #### AJUNTAMENT 
 
-DE JOSA I TUIXÉN 
 
 - Decret 46/2020, de 30 d’octubre, de convocatòria de Ple extraordinari pel dia 5 de novembre de 2020. 
 
@@ -480,7 +471,6 @@ Per tot l’exposat, el Ple de l’Ajuntament, per unanimitat dels membres prese
 
 AJUNTAMENT 
 
-DE JOSA I TUIXÉN 
 
 ### **13.- APROVACIÓ DE FACTURES** 
 
@@ -530,7 +520,6 @@ Vista la següent relació de factures:
 
 #### AJUNTAMENT 
 
-DE JOSA I TUIXÉN 
 
 |Laboratori Roiser|706|Anàlisis|58,32 €|
 |---|---|---|---|
@@ -576,7 +565,6 @@ DE JOSA I TUIXÉN
 
 AJUNTAMENT 
 
-DE JOSA I TUIXÉN 
 
 Per tot l’exposat, el Ple de l’Ajuntament per unanimitat dels membres presents **ACORDA** : 
 

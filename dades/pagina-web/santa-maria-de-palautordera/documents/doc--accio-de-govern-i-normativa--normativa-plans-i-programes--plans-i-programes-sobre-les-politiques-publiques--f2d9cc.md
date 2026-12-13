@@ -271,7 +271,6 @@ El terme municipal de Santa Maria de Palautordera té una superfície de 16,9 km
 
 <!-- pàgina 10 -->
 
-PEE Santa Maria de Palautordera 
 
 2.Anàlisi 
 
@@ -308,7 +307,6 @@ A continuació es presenta la previsió de creixement de la població de Santa M
 
 <!-- pàgina 11 -->
 
-PEE Santa Maria de Palautordera 
 
 2.Anàlisi 
 
@@ -350,7 +348,6 @@ El context de crisi econòmica que es viu a l’actualitat ha fet incrementar le
 
 <!-- pàgina 13 -->
 
-PEE Santa Maria de Palautordera 
 
 2.Anàlisi 
 
@@ -451,7 +448,6 @@ Les zones on trobem equipaments esportius són:
 
 <!-- pàgina 16 -->
 
-PEE Santa Maria de Palautordera 
 
 2.Anàlisi 
 
@@ -489,7 +485,6 @@ Font: Elaboració pròpia; a partir de Google Earth, 2011.
 
 <!-- pàgina 17 -->
 
-PEE Santa Maria de Palautordera 
 
 2.Anàlisi 
 
@@ -528,7 +523,6 @@ El nucli urbà i la resta de barriades acullen altres espais verds d’esbarjo, 
 
 <!-- pàgina 18 -->
 
-PEE Santa Maria de Palautordera 
 
 2.Anàlisi 
 
@@ -557,7 +551,6 @@ Des de l’Ajuntament de Santa Maria de Palautordera es va impulsar la creació 
 
 <!-- pàgina 19 -->
 
-PEE Santa Maria de Palautordera 
 
 2.Anàlisi 
 
@@ -586,7 +579,6 @@ Actualment, no s’ofereix cap oferta esportiva de manera continuada a nivell mu
 
 <!-- pàgina 20 -->
 
-PEE Santa Maria de Palautordera 
 
 2.Anàlisi 
 
@@ -621,7 +613,6 @@ A mode de resum, es pot concloure que la política esportiva adoptada per l’aj
 
 <!-- pàgina 21 -->
 
-PEE Santa Maria de Palautordera 
 
 2.Anàlisi 
 
@@ -714,7 +705,6 @@ Del total de clubs, el **Club de Tennis Fontmartina compta amb un equipament esp
 
 <!-- pàgina 23 -->
 
-PEE Santa Maria de Palautordera 
 
 2.Anàlisi 
 
@@ -737,7 +727,6 @@ Pel que fa al **turisme esportiu** , dins del terme municipal s’emplaça **La 
 
 <!-- pàgina 24 -->
 
-PEE Santa Maria de Palautordera 
 
 2.Anàlisi 
 
@@ -810,7 +799,6 @@ Els centres educatius compten amb espais esportius, algun d’ells utilitzats ex
 
 <!-- pàgina 27 -->
 
-PEE Santa Maria de Palautordera 
 
 2.Anàlisi 
 
@@ -840,7 +828,6 @@ A continuació es mostra la llegenda de les sigles dels espais esportius:
 
 <!-- pàgina 28 -->
 
-PEE Santa Maria de Palautordera 
 
 2.Anàlisi 
 
@@ -880,7 +867,6 @@ La Xarxa Complementària està destinada a atendre les necessitats específiques
 
 <!-- pàgina 29 -->
 
-PEE Santa Maria de Palautordera 
 
 2.Anàlisi 
 
@@ -905,7 +891,6 @@ institut de secundària del municipi.
 
 <!-- pàgina 30 -->
 
-PEE Santa Maria de Palautordera 
 
 2.Anàlisi 
 
@@ -929,7 +914,6 @@ A continuació es presenten dos taules resums, una primera taula fa referència 
 
 <!-- pàgina 31 -->
 
-PEE Santa Maria de Palautordera 
 
 2.Anàlisi 
 
@@ -983,7 +967,6 @@ Font: elaboració pròpia, 2011.
 
 <!-- pàgina 32 -->
 
-PEE Santa Maria de Palautordera 
 
 2.Anàlisi 
 
@@ -1018,7 +1001,6 @@ Font: Diputació de Barcelona, 2006 _._
 
 <!-- pàgina 33 -->
 
-PEE Santa Maria de Palautordera 
 
 2.Anàlisi 
 
@@ -1117,7 +1099,6 @@ Per tant, als equipaments esportius de Santa Maria de Palautordera predominen el
 
 <!-- pàgina 37 -->
 
-PEE Santa Maria de Palautordera 
 
 3.Diagnosi 
 
@@ -1191,7 +1172,6 @@ Tots els espais esportius municipals de Xarxa Bàsica de Santa Maria de Palautor
 
 <!-- pàgina 40 -->
 
-PEE Santa Maria de Palautordera 
 
 3.Diagnosi 
 
@@ -1229,7 +1209,6 @@ Els dèficits de Xarxa Bàsica del present Pla d’Equipaments Esportius són co
 
 <!-- pàgina 41 -->
 
-PEE Santa Maria de Palautordera 
 
 3.Diagnosi 
 
@@ -1250,7 +1229,6 @@ La taula que es mostra a continuació (taula 16) recull els equipaments esportiu
 
 <!-- pàgina 42 -->
 
-PEE Santa Maria de Palautordera 
 
 3.Diagnosi 
 
@@ -1430,7 +1408,6 @@ Un cop exposada l’anàlisi i diagnosi del present Pla d’Equipaments Esportiu
 
 <!-- pàgina 48 -->
 
-PEE Santa Maria de Palautordera 
 
 #### 3.Diagnosi 
 
@@ -1858,7 +1835,6 @@ A continuació es citen aspectes d’importància a tenir en compte per obrir el
 
 <!-- pàgina 68 -->
 
-PEE Santa Maria de Palautordera 
 
 4.Propostes i programa d’actuació 
 
@@ -2209,7 +2185,6 @@ Font: elaboració pròpia, 2011.
 
 <!-- pàgina 79 -->
 
-PEE Santa Maria de Palautordera
 
 6. Document d'informació bàsica
 
@@ -2430,7 +2405,6 @@ PEE Santa Maria de Palautordera 6. Document d’informació bàsica
 
 <!-- pàgina 83 -->
 
-PEE Santa Maria de Palautordera 
 
 7. Annex 
 
@@ -2459,7 +2433,6 @@ Plànol 15: Plànol general. Localització de propostes
 
 <!-- pàgina 84 -->
 
-PEE Santa Maria de Palautordera 
 
 7. Annex 
 
@@ -2489,7 +2462,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 85 -->
 
-PEE Santa Maria de Palautordera 
 
 7. Annex 
 
@@ -2516,7 +2488,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 86 -->
 
-PEE Santa Maria de Palautordera 
 
 7. Annex 
 
@@ -2542,7 +2513,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 87 -->
 
-PEE Santa Maria de Palautordera 
 
 7. Annex 
 
@@ -2570,7 +2540,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 88 -->
 
-PEE Santa Maria de Palautordera 
 
 7. Annex 
 
@@ -2596,7 +2565,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 89 -->
 
-PEE Santa Maria de Palautordera 
 
 7. Annex 
 
@@ -2636,7 +2604,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 90 -->
 
-PEE Santa Maria de Palautordera 
 
 7. Annex 
 
@@ -2663,7 +2630,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 91 -->
 
-PEE Santa Maria de Palautordera 
 
 7. Annex 
 
@@ -2690,7 +2656,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 92 -->
 
-PEE Santa Maria de Palautordera 
 
 7. Annex 
 
@@ -2718,7 +2683,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 93 -->
 
-PEE Santa Maria de Palautordera 
 
 7. Annex 
 
@@ -2745,7 +2709,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 94 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -2772,7 +2735,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 95 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -2804,7 +2766,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 96 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -2831,7 +2792,6 @@ CLUB HANDBOL PALAUTORDERA - HORARIS TEMPORADA 10-11<br>Hora Dilluns Dimarts Dime
 
 <!-- pàgina 97 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -2844,7 +2804,6 @@ Sala pavelló poliesportiu municipal (original)<br>SALA D´ESCALFAMENT PAVELLÓ 
 
 <!-- pàgina 98 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -2861,7 +2820,6 @@ Espais complementaris<br>3 Magatzems esportius 23m 2<br>1 Grades 600 seients<br>
 
 <!-- pàgina 99 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -2872,7 +2830,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 100 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -2919,7 +2876,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 101 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -2947,7 +2903,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 102 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -2964,7 +2919,6 @@ Espai esportiu 2 1 Rocòdrom<br>Xarxa Complementària Mòdul ROC<br>Mides 6,4m 2
 
 <!-- pàgina 103 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -2993,7 +2947,6 @@ No disposa d’espais complementaris.
 
 <!-- pàgina 104 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3010,7 +2963,6 @@ Espai esportiu 2 1 Pista poliesportiva<br>Xarxa Complementària Mòdul POL-1<br>
 
 <!-- pàgina 105 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3023,7 +2975,6 @@ Espai esportiu 3 2 Pistes tennis<br>Xarxa Complementària Mòdul TEN<br>Mides 36
 
 <!-- pàgina 106 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3040,7 +2991,6 @@ Espais complementaris<br>-<br>1 Sala magatzem i maquinària<br>4 Vestidors col·
 
 <!-- pàgina 107 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3068,7 +3018,6 @@ Xarxa Complementària Nom 6. Piscines municipals<br>Any construcció 1980<br>Adr
 
 <!-- pàgina 108 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3083,7 +3032,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 109 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3098,7 +3046,6 @@ Xarxa Bàsica Nom 7. Pista Poliesportiva “Can Bosch”<br>-<br>Any inauguraci�
 
 <!-- pàgina 110 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3111,7 +3058,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 111 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3141,7 +3087,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 112 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3176,7 +3121,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 113 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3213,7 +3157,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 114 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3231,7 +3174,6 @@ Xarxa Escolar Nom 11. Escola Fontmarina<br>Any construcció 1975<br>Adreça Pg. 
 
 <!-- pàgina 115 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3266,7 +3208,6 @@ Espai esportiu 2 1 Pista triple poliesportiva<br>Xarxa Bàsica Mòdul POL-2<br>M
 
 <!-- pàgina 116 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3297,7 +3238,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 117 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3325,7 +3265,6 @@ Xarxa Bàsica-Escolar Nom 13. Escola La Tordera<br>Any construcció 2005<br>Adre
 
 <!-- pàgina 118 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3346,7 +3285,6 @@ Espai esportiu 3 1 Sala psicomotricitat<br>Xarxa Complementària Mòdul SAL<br>M
 
 <!-- pàgina 119 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3359,7 +3297,6 @@ Xarxa Bàsica-Escolar Nom 14. Escola del Pont Trencat – ZER Baix Montseny<br>A
 
 <!-- pàgina 120 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3405,7 +3342,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 121 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3420,7 +3356,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 122 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3437,7 +3372,6 @@ Espai esportiu 2 2 pistes pàdel<br>Xarxa Complementària Mòdul PAD<br>Mides<br
 
 <!-- pàgina 123 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3477,7 +3411,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 124 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3522,7 +3455,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 125 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3549,7 +3481,6 @@ Xarxa Complementària Nom 17. Gym Palau<br>-<br>Any inauguració<br>Adreça C/ M
 
 <!-- pàgina 126 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3566,7 +3497,6 @@ Espai esportiu 4 1 Pista d’esquaix<br>Xarxa Complementària Mòdul SQU<br>Mide
 
 <!-- pàgina 127 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3586,7 +3516,6 @@ Espai esportiu 5 1 Piscina coberta<br>Xarxa Complementària Mòdul PCO<br>Mides 
 
 <!-- pàgina 128 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3637,7 +3566,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 129 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3694,7 +3622,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 130 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3728,7 +3655,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 131 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3767,7 +3693,6 @@ Espai esportiu 2 1 Pista doma, picador<br>Xarxa Complementària Mòdul SIN<br>Mi
 
 <!-- pàgina 132 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3784,7 +3709,6 @@ Espai esportiu 4 6 Pistes bàsiques poliesportives<br>Xarxa Complementària Mòd
 
 <!-- pàgina 133 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3812,7 +3736,6 @@ Espai esportiu 5 1 Altres pistes petites<br>Xarxa Complementària Mòdul ALT<br>
 
 <!-- pàgina 134 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3829,7 +3752,6 @@ Espai esportiu 8 1 Rocòdrom<br>Xarxa Complementària Mòdul ROC<br>Mides 5’2m
 
 <!-- pàgina 135 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3861,7 +3783,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 136 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3878,7 +3799,6 @@ Espai esportiu 2 2 Pistes tennis<br>Xarxa Complementària Mòdul TEN<br>Mides<br
 
 <!-- pàgina 137 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3906,7 +3826,6 @@ Espai esportiu 3 1 Pista frontó<br>Xarxa Complementària Mòdul FRO<br>Mides<br
 
 <!-- pàgina 138 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3933,7 +3852,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 139 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -3984,7 +3902,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 140 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -4024,7 +3941,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 141 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -4050,7 +3966,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 142 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -4063,7 +3978,6 @@ Xarxa Complementària Nom 22. GR 97 de la Tordera al Llobregat Santa Maria de Pa
 
 <!-- pàgina 143 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -4078,7 +3992,6 @@ Xarxa Complementària Nom 23. Itinerari 1: Palau – Estació – Palau pels Bru
 
 <!-- pàgina 144 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -4091,7 +4004,6 @@ Xarxa Complementària Nom 24. Itinerari 2: Clar de Lluna<br>Mòdul AAT<br>Distà
 
 <!-- pàgina 145 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -4104,7 +4016,6 @@ Xarxa Complementària Nom 25. Itinerari 3: Les Fàbriques de Palau<br>Mòdul AAT
 
 <!-- pàgina 146 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -4117,7 +4028,6 @@ Xarxa Complementària Nom 26. Itinerari 4: Els molins de Palau<br>Mòdul AAT<br>
 
 <!-- pàgina 147 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -4130,7 +4040,6 @@ PEE Santa Maria de Palautordera
 
 <!-- pàgina 148 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -4143,7 +4052,6 @@ Xarxa Complementària Nom 28. Itinerari 6: Palau-Estació-Vilamajor-Palau<br>Mò
 
 <!-- pàgina 149 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -4156,7 +4064,6 @@ Xarxa Complementària Nom 29. Itinerari 7: Palau-Els Bruguers-Can Barceló<br>M�
 
 <!-- pàgina 150 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -4169,7 +4076,6 @@ Xarxa Complementària Nom 30. Itinerari 8: Del Reguissol a la Tordera<br>Mòdul 
 
 <!-- pàgina 151 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -4182,7 +4088,6 @@ Xarxa Complementària Nom 31. Itinerari 9: Palau-El Virgili-Palau<br>Mòdul AAT<
 
 <!-- pàgina 152 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 
@@ -4195,7 +4100,6 @@ Xarxa Complementària Nom 32. Ruta bici blava<br>Mòdul AAT<br>Distància 25.000
 
 <!-- pàgina 153 -->
 
-PEE Santa Maria de Palautordera 
 
 7.Annex 
 

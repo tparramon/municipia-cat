@@ -81,8 +81,6 @@ TERCER.- Comunicar-ho a Intervenció i a Tresoreria, a l'efecte de registrar les
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 3 -->
@@ -118,8 +116,6 @@ S'aprova per unanimitat dels membres assistents a la present Junta de Govern Loc
 **Primer.-** Executar el contracte d'instal·lació d'un temporitzador electrònic a l'Estació de transferència, punt de subministre, amb Francesc Argilaga Pellisé, atesa la necessitat d'instal·lar una escomesa elèctrica per l'alimentació d'un punt de subministrament per omplir els dipòsits agrícoles, amb temporitzador activat amb fitxes, vist que no s'han vulnerat les regles de contractació fraccionant l'objecte d'aquest, de conformitat amb les següents condicions: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 4 -->
@@ -159,8 +155,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 ## **4.** ADJUDICACIÓ DEL CONTRACTE: PRODUCTES DIPÒSIT AIGUA POTABLE 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 5 -->
@@ -202,8 +196,6 @@ S'aprova per unanimitat dels membres assistents a la present Junta de Govern Loc
 - El pagament es realitzarà un cop presentada la factura al registre electrònic de factures de conformitat amb l'art. 198 de la LCSP. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 6 -->
@@ -239,8 +231,6 @@ S'aprova per unanimitat dels membres assistents a la present Junta de Govern Loc
 1. Justificada la necessitat de contractar l’obra de rehabilitació funcional de la coberta de l'habitatge situat al C/ de les Eres, 5 d’acord amb la documentació que consta en l’expedient de referència. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 7 -->
@@ -278,8 +268,6 @@ SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Roja
 **Segon.** Autoritzar la despesa per import de 12.905,42 €, IVA inclòs, amb el desglossament següent: 10.665,64 €, pressupost, i 2.239,78 € en concepte d’Impost sobre el valor (IVA) afegit al tipus del 21%, amb càrrec a l'aplicació pressupostària 920/623.00 del pressupost vigent. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 8 -->
@@ -315,8 +303,6 @@ S'aprova per unanimitat dels membres assistents a la present Junta de Govern Loc
 - L’art. 29.8 de la LCSP, regula la durada dels contractes menors. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 9 -->
@@ -356,8 +342,6 @@ SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Roja
 **Sisè** . Traslladar l'extracte de les dades bàsiques del present contracte al Registre Públic de Contractes de la Generalitat de Catalunya. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 10 -->
@@ -395,8 +379,6 @@ S'aprova per unanimitat dels membres assistents a la present Junta de Govern Loc
 **Primer.-** Executar el contracte de de col·laboració i prestació de serveis de cobertura informativa, difusió de l'agenda cultural amb Televisió Teveon Ebre, S.L., atesa la necessitat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 11 -->
@@ -434,8 +416,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 12 -->
@@ -481,8 +461,6 @@ L'art. 346 de la LCSP requereix la comunicació de les dades bàsiques del contr
 **Primer.-** Executar les obres per la rehabilitació d'un habitatge situat al C/ del Porxs, 4 (La Palma d'Ebre), atesa la necessitat advertida en l'informe de necessitats adjunt en el present 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 13 -->
@@ -522,8 +500,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 S'aprova per unanimitat dels membres assistents a la present Junta de Govern Local. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 14 -->
@@ -559,8 +535,6 @@ SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Roja
 - El contracte s'entén complert pel contractista quan aquest hagi realitzat a satisfacció de l'Ajuntament la totalitat de la prestació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 15 -->
@@ -594,8 +568,6 @@ S'aprova per unanimitat dels membres assistents a la present Junta de Govern Loc
 1. Justificada la necessitat de contractar el servei de control d'aus urbanes pels motius de d'acord amb l'establert en l'expedient de referència. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 16 -->
@@ -637,8 +609,6 @@ SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Roja
 **Segon.** Autoritzar la despesa per import de 4.356,00 €, IVA inclòs, amb el desglossament següent: 3.600,00 €, pressupost net, i 756,00 € en concepte d’Impost sobre el valor (IVA) afegit al tipus del 21%, amb càrrec a l'aplicació pressupostària 920/22799 del pressupost vigent, i, si 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 17 -->
@@ -674,8 +644,6 @@ S'aprova per unanimitat dels membres assistents a la present Junta de Govern Loc
 ## **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 18 -->
@@ -713,8 +681,6 @@ SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Roja
 **Tercer.** Nomenar responsable del contracte a Marina Rojals del Alamo. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 19 -->
@@ -750,8 +716,6 @@ S'aprova per unanimitat dels membres assistents a la present Junta de Govern Loc
 - L’art. 29.8 de la LCSP, regula la durada dels contractes menors. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 20 -->
@@ -791,8 +755,6 @@ SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Roja
 **Sisè** . Traslladar l'extracte de les dades bàsiques del present contracte al Registre Públic de Contractes de la Generalitat de Catalunya. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 21 -->
@@ -828,8 +790,6 @@ Article 109. Revocació d'actes i rectificació d'errors.
 Primer.- Que es procedeixi a esmenar l'acord de junta de govern local de data 7 de febrer substituint tota referència de la durada del contracte mensual per establir una durada única i improrrogable anual, atès l'establert en l'art. 118 LCSP i d'acord amb l'error material humà detectat. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 22 -->
@@ -867,8 +827,6 @@ S'aprova per unanimitat dels membres assistents a la present Junta de Govern Loc
 5.    FAIN ASCENSORES SA 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 23 -->
@@ -954,8 +912,6 @@ SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Roja
 3.    ZARDOYA OTIS SA 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 24 -->
@@ -1007,8 +963,6 @@ SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Roja
 **5.-** En data 25 d’abril de 2022, la Comissió de Presidència de l’ACM, va aprovar definitivament la modificació de l’Acord marc de serveis de manteniment d’aparells elevadors i subministrament d’elements substitutius (Exp.  2020.02), per a successió d’empresa en motiu d’ una fusió per absorció, en virtut de la qual l’empresa KONE ELEVADORES SA es subroga, per una banda, en tots els drets i obligacions dimanants del citat Acord marc i dels contractes basats corresponents en els lots 1, 3, 5, 6, 9 i 11 , així com les seves pròrrogues, acord marc formalitzat inicialment en data 20 de setembre de 2021 amb l’empresa CITYLIFT SA, i per una altra banda, en tots els drets i obligacions dimanants del citat Acord marc i dels contractes basats corresponents en els lots 3, 6,7, 8, 9 i 11, així com les seves pròrrogues, Acord marc formalitzat inicialment en data 20 de setembre de 2021 amb l’empresa MARVI ASCENSORES SL. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 25 -->
@@ -1038,8 +992,6 @@ Per efecte d’aquesta subrogació l’empresa KONE ELEVADORES SA, operarà amb 
 ## **Servei d’inspecció tècnica reglamentària** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 26 -->
@@ -1078,8 +1030,6 @@ S'aprova per unanimitat dels membres assistents a la present Junta de Govern Loc
 - L'art. 131 de la Llei 9/2017, de 8 de novembre, que aprova la Llei de contractes del sector públic (en endavant LCSP) preveu que els contractes menors es poden adjudicar directament a qualsevol empresari amb capacitat d’obrar i que disposi de l’habilitació 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 27 -->
@@ -1121,8 +1071,6 @@ professional necessària per fer la prestació, complint les normes que establei
 **Cinquè.** Publicar l'extracte de les dades bàsiques del present contracte al Portal de transparència i al perfil del contractant. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 28 -->
@@ -1160,8 +1108,6 @@ S'aprova per unanimitat dels membres assistents a la present Junta de Govern Loc
 - L'art. 346 de la LCSP requereix la comunicació de les dades bàsiques del contracte al Registre de Contractes del Sector Públic. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 29 -->
@@ -1199,8 +1145,6 @@ SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Roja
 Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 30 -->
@@ -1236,8 +1180,6 @@ L'art. 346 de la LCSP requereix la comunicació de les dades bàsiques del contr
 **Segon.** Autoritzar la despesa per import de 1.360,00 € i 285,60 € d'IVA al 21 %, resultant en un pressupost base de licitació total de 1.645,60 € amb càrrec a l'aplicació pressupostària 334/226. 09 del pressupost vigent, i, si escau, comprometre el crèdit necessari en el pressupost posterior 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 31 -->
@@ -1278,8 +1220,6 @@ En data 25 de febrer, l'arquitecta municipal ha emès informe i ha valorat l'imp
 ## **Fonaments de dret** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 32 -->
@@ -1321,8 +1261,6 @@ b) Les obres s’executaran amb estricta subjecció al projecte i documentació 
 c) No es permetrà el dipòsit de materials a la via pública i la instal·lació de qualsevol element relacionat amb l’execució de l’obra, sense disposar de l’oportuna llicència municipal. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 33 -->
@@ -1363,8 +1301,6 @@ Transcorregut el termini de pagament voluntari sense que s’hagi efectuat el pa
 - Recursos: De conformitat amb el que disposen els articles 14 i 77 del RD Legislatiu 2/2004, de 5 de març, que aprova el text refós de la Llei d’Hisendes Locals, contra els actes de gestió liquidadora i recaptatòria pot interposar recurs de reposició previ al contenciós administratiu davant la presidència de BASE_Gestió d’Ingressos, en el termini d’un mes a comptar des de la recepció de la present notificació. No obstant això, podrà interposar qualsevol altre recurs que consideri oportú en defensa dels seus drets. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 34 -->
@@ -1405,8 +1341,6 @@ En data 25 de febrer, l'arquitecta municipal ha emès informe i ha valorat l'imp
 Text refós de la Llei d'urbanisme, aprovat pel Decret legislatiu 1/2010, del 3 d'agost (TRLU). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 35 -->
@@ -1448,8 +1382,6 @@ d) La gestió de les runes haurà d’efectuar-se, de conformitat amb l’establ
 e) Finalitzades les obres, el titular estarà obligat a, 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 36 -->
@@ -1490,8 +1422,6 @@ Transcorregut el termini de pagament voluntari sense que s’hagi efectuat el pa
 - Recursos: De conformitat amb el que disposen els articles 14 i 77 del RD Legislatiu 2/2004, de 5 de març, que aprova el text refós de la Llei d’Hisendes Locals, contra els actes de gestió liquidadora i recaptatòria pot interposar recurs de reposició previ al contenciós administratiu davant la presidència de BASE_Gestió d’Ingressos, en el termini d’un mes a comptar des de la recepció de la present notificació. No obstant això, podrà interposar qualsevol altre recurs que consideri oportú en defensa dels seus drets. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 37 -->
@@ -1525,8 +1455,6 @@ Amb la sol·licitud s'ha acompanyat el corresponent projecte tècnic i la resta 
 El/La tècnic/a municipal, en data 28 de febrer, ha emès informe FAVORABLE amb les consideracions següents: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 38 -->
@@ -1578,8 +1506,6 @@ La remissió ha d’entendre’s feta al Decret legislatiu 1/2010, del 3 d’ago
 - g.  L’acumulació de residus i el dipòsit de materials que alterin les característiques del paisatge. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 39 -->
@@ -1621,8 +1547,6 @@ Primer. Els moviments de terra, l’explanació de terrenys, l’obertura, la pa
 4. L’art. 188.3 TRLU, i, en el mateix sentit, l'article 13.3 RPLU, estableixen que l’expedient per a atorgar la llicència urbanística ha d’incorporar els informes de caràcter tècnic i jurídic. L’informe previ del secretari/ària de l’ajuntament és preceptiu sempre que els informes anteriors siguin 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 40 -->
@@ -1646,8 +1570,6 @@ La persona titular de la llicència urbanística per a l’execució d’obres h
 PRIMER. Concedir la llicència urbanística, salvat el dret de propietat i sens perjudici de tercer, a E Distribució Redes Digitales S.L.U. per realitzar l'estesa de línia subterrània de baixa tensió per nou subministrament, a carrer Major, 24, d’acord amb el projecte tècnic presentat. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 41 -->
@@ -1686,8 +1608,6 @@ Liquidació prèvia: 58,18 € **PENDENT A INGRESSAR: 0,00 €**
 ## **Notificació tributària** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 42 -->
@@ -1717,8 +1637,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 S'aprova per unanimitat dels membres assistents a la present Junta de Govern Local. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 43 -->
@@ -1786,8 +1704,6 @@ SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Roja
 3.    FAIN ASCENSORES SA 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 44 -->
@@ -1869,8 +1785,6 @@ SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Roja
 3.    TUV RHEINLAND IBERICA ICT SA 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 45 -->
@@ -1894,8 +1808,6 @@ Per efecte d’aquesta subrogació l’empresa KONE ELEVADORES SA, operarà amb 
 — Els articles 36.1, 218 a 222, 227 i 228 i les Disposicions Addicionals Segona, Tercera i Quinzena de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, per la qual es 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 46 -->
@@ -1933,8 +1845,6 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 47 -->
@@ -1974,8 +1884,6 @@ La tècnic/a municipal, en data 6 de març, ha emès informe FAVORABLE amb les c
 - f.  Llei 7/1985, de 2 d'abril, reguladora de les bases de règim local (LBRL) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 48 -->
@@ -2029,8 +1937,6 @@ D'acord amb l'apartat 2 del mateix article 187 TRLU també estan subjectes a la 
 - b.  Els usos i les obres provisionals. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 49 -->
@@ -2062,8 +1968,6 @@ Tal i com estableix l’art. 188.2 del Decret legislatiu 1/2010, del 3 d’agost
 7. Totes les llicències per executar obres han de fixar un termini per començar-les i un altre per acabar-les. Si no es fixa l'esmentat termini, aquest serà d'un any per iniciar-les i de tres anys per acabar-les, tal i com determini l'article 189.1 de Decret legislatiu 1/2010 (TRLU) i, en el mateix sentit, l'article 37.1 del Decret 64/2014 (RPLU). Un cop transcorregut el termini per 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 50 -->
@@ -2091,8 +1995,6 @@ En tot cas, les obres han d’iniciar-se en un termini màxim d'un any, comptat 
 El titular de la llicència ha de lliurar a l’Ajuntament una còpia de l’acta d’inici d’obres estesa per la direcció facultativa de les obres i, posteriorment, una còpia del certificat final d’obres expedit 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 51 -->
@@ -2131,8 +2033,6 @@ Transcorregut el termini de pagament voluntari sense que s’hagi efectuat el pa
 - Advertències: El procediment iniciat només se suspendrà en els casos i condicions de l’article 14.2.i. del RD Legislatiu 2/2004, de 5 de març, que aprova el text refós de la Llei d’Hisendes 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 52 -->
@@ -2152,8 +2052,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 Secretaria interventora Alcaldessa Sara Alcoverro Rel Marina Rojals Del Àlamo 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 53 -->
@@ -2205,15 +2103,11 @@ Annex 1 del punt 2
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 54 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 55 -->
@@ -2251,8 +2145,6 @@ S'aprova per unanimitat dels membres assistents en la present sessió ordinària
 **En conseqüència, S'ACORDA:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 56 -->
@@ -2290,22 +2182,16 @@ Si es vol impugnar la present resolució, que posa fi a la via administrativa, p
 Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 57 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 58 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 59 -->
@@ -2345,8 +2231,6 @@ Per tot això, ambdues parts, de comú acord, i reconeixent-se mútuament la ple
 1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 60 -->
@@ -2392,8 +2276,6 @@ L’Acadèmia assumeix, en virtut del present Contracte, les següents obligacio
 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 61 -->
@@ -2431,8 +2313,6 @@ Per la seva part, l’Ajuntament assumeix, en virtut del present Contracte, les 
 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 62 -->
@@ -2476,8 +2356,6 @@ Les comunicacions que s'adrecin les parts derivades de l'execució del present C
 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 63 -->
@@ -2509,8 +2387,6 @@ _________________________________ Nom i Cognoms _____________________________Lai
 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 
 <!-- pàgina 64 -->
@@ -2518,7 +2394,5 @@ SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Roja
 6 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-SARA ALCOVERRO REL - DNI ** (SIG) el dia 07/03/2025 a les 14:18:36 i Marina Rojals - DNI ** (TCAT) el dia 10/03/2025 a les 12:06:20
 ```
 

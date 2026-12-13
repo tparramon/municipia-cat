@@ -101,7 +101,6 @@ DOCUMENTACIÓ GRÀFICA. PLÀNOLS
 |C3|PROPOSTA D’ORDENACIÓ_DEFINICIÓ GEOMÈTRICA||
 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 2
 
@@ -123,7 +122,6 @@ Ricard Torres Montagut, arqte, núm. col·legiat  32665/8 C. Sant Miquel 32, 4t,
 
 - 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 3
 
@@ -143,7 +141,6 @@ No obstant, les NNSS de planejament de 1996 no permeten usos públics a la zona 
 
 La finca es situa a l’inici del nucli de can Bou del municipi d’Orpí. La superfície total de l’àmbit és de **1.941,42 m2 -1,94 ha-.** 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 4
 
@@ -173,7 +170,6 @@ _Situació respecte a la riera de Carme i població propera de Carme_
 
 _Situació respecte el propi nucli de Can Bou._ 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 5
 
@@ -209,7 +205,6 @@ _L’ús com a equipament es pot complementar amb tres alternatives diferents:_
 # **_Opció C_** 
 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 6
 
@@ -276,7 +271,6 @@ _Com a criteris de la intervenció, es defineixen els següents:_
 
 _Accessibilitat universal, amb connexió accessible als diferents nivells de l’equipament – casa-._ 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 7
 
@@ -339,7 +333,6 @@ _Com a criteris de la intervenció, es defineixen els següents:_
 
 - Qualificar com a equipament públic l’edifici actual i els espais oberts al nord i oest per destinar-los a equipament públic polivalent, fent possible el manteniment de l’espai de joc esportiu de la pista esportiva actual. 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 8
 
@@ -390,7 +383,6 @@ _dins del **nucli de Can Bou** , és només la finca de l’Ajuntament (01) que 
 
 _Arbo%C3%A7/?center=41.36109%2C1.69584&base=5_ 3 _https://patrimonicultural.diba.cat/element/can-bou-1_ 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 9
 
@@ -418,7 +410,6 @@ Terrenys qualificats com a zona verda costat oest nucli (03)<br><!-- End of pict
 
 _A la dreta de la carretera BV-2141, pastilla de sòl qualificada com a zona verda (05)_ 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 10
 
@@ -447,7 +438,6 @@ _ **al nucli de Santa Càndia** , a partir de la modificació puntual de les NNS
 
 _Conjunt de Santa Càndia des del Castell d’Orpí. Identificació del cobert qualificat com a equipament –privat-._ 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 11
 
@@ -475,7 +465,6 @@ La pròpia finca de ca l’Octavi, esta ordenada a partir de terrasses al voltan
 
 _Anivellament del terreny amb terrasses al voltant de la casa_ 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 12
 
@@ -496,7 +485,6 @@ Cal destacar també la diferència de cota existent entre la plataforma de la pi
 
 _Visualització de les tres plataformes que envolten la casa pel costat nord-est: pista poliesportiva, terrassa posterior i nivell de la piscina, des d’on s’ha realitzat la imatge._ 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 13
 
@@ -535,7 +523,6 @@ _Àmbit de l’objectiu de modificació puntual amb identificació de les 2  fin
 
 _Base del Cadastre. Identificació de la situació de la finca._ 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 14
 
@@ -578,7 +565,6 @@ Imatge del jardí des d ela façana de la casa
 
 _Vista del jardí des de l’extrem del caminet d’accés des del carrer a la casa._ 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 15
 
@@ -609,7 +595,6 @@ _Pista. Vista vers el sud-est_
 
 _Pista. Vista vers el nord-oest_ 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 16
 
@@ -645,7 +630,6 @@ _Façana nord-est_
 
 _Façana sud-est_ 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 17
 
@@ -696,7 +680,6 @@ _Les condicions d’edificació queden definides a través de la regulació dels
 |_Planta baixa o del semisoterrani_|_350 m_|_450 m_|
 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 18
 
@@ -792,7 +775,6 @@ _El canvi d'ús dels equipaments s'ha de fer mitjançant un Pla Especial._
 
 _1) Els equipaments i dotacions que en el moment de l'aprovació d'aquestes Normes Subsidiàries fossin de domini privat continuaran en aquest mateix règim, mentre desempenyorin la seva actual funció i destí._ 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 19
 
@@ -900,7 +882,6 @@ _Els jardins públics a preveure mitjançant els instruments de planejament que 
 
 **7.2. Aprofitament vigent de la finca de ca l’Octavi** D’acord amb els paràmetres  d’ordenació de la zona 3b, la finca actual de ca l’Octavi, té les següents característiques: 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 20
 
@@ -943,7 +924,6 @@ _Plànol C1. Proposta d’ordenació_Zonificació i topografia_
 
 Es proposa l’ajust de les alineacions al carrer Catalunya de forma que el sistema viari arribi fins al front del terrat de l’habitatge, i seguint aquesta alineació fins al camí superior. Així mateix, com ja s’ha comentat, per a la resta dels límits amb el sistema viari, es manté el previst al planejament vigent, en aquest cas, extret del MUC, i que afecta a la finca actual, considerant que aquesta afectació no comporta cap perjudici atès que la propietat ara és totalment pública i perfectament compatible amb els projectes del PUOSC a desenvolupar. En aquest sentit, en el plànol C3 es fixen les alineacions dels nous sistemes públics. 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 21
 
@@ -980,7 +960,6 @@ D’acord amb la proposta de zonificació i amb les condicions fixades, la taula
 
 D’acord els objectius inicials de destí de l’equipament i per l’existència ja d’una edificació que es pretén amortitzar per a usos públics, es considera que els usos previstos a l’art. 201bis són coherents. No obstant, de totes les alternatives plantejades d’acord l’exposat a l’apartat dels antecedents, es considera oportú recollir de forma explícita la possibilitat de poder destinar la zona d’equipament a **habitatge dotacional** d’acord amb la legislació vigent en matèria d’habitatge, possibilitant que el municipi tingui possibilitats d’exercir polítiques públiques d0habitatge si fos el cas. En aquest sentit, s’afegeix l’ús d’habitatge dotacional públic a l’art. 201bis, i consegüentment, es defineix aquest ús a l’art. 30 referent a l’ús d’habitatge, com a nou ús possible d’habitatge, -nou apartat c)- _c) Habitatge dotacional. Referent als allotjaments definits d’acord amb la legislació vigent en matèria d’habitatge, destinat a satisfer les necessitats temporals de persones amb dificultats d'emancipació o que requereixen acolliment o assistència residencial, com ara els joves, la gent gran, les dones víctimes de la violència de gènere, les persones migrades, les persones separades o divorciades que hagin perdut el dret a l'ús de l'habitatge compartit, les persones pendents de reallotjament per operacions públiques de substitució d'habitatges o per actuacions d'execució del planejament urbanístic o les persones sense llar. Poden ésser considerats habitatges dotacionals públics els destinats a estades de curta durada de persones amb necessitat d'acompanyament per a assegurar‐ne la inserció social, amb tipologies i dissenys que en permetin l'ús compartit per persones sense llaços familiars_ 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 22
 
@@ -1026,7 +1005,6 @@ D’acord però amb les NNSS de planejament de 1996 no permeten usos públics a 
 
 És doncs amb aquesta finalitat, que queda **plenament justificada la present modificació puntual de les NNSS de planejament per l’adequació urbanística com a sistemes públics de la finca de Ca l’Octavi i habilitar-la com a zona de sistemes d’equipaments i espais lliures públics.** 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 23
 
@@ -1076,7 +1054,6 @@ La proposta de MP de les NNSS de planejament d’Orpí ha tingut en compte la pe
 
 2. La proposta d’ordenació indicativa plantejada en el si dels documents precedents i presentats al PUOSC 2026-2030, planteja uns  espais lliures de l’edificació destinats a usos públics oberts, i sense tancaments vers l’espai públic existent de l’Avda. Catalunya i resta de sistemes viaris, fet que ha d’incrementar la percepció de seguretat d’aquests espais. 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 24
 
@@ -1096,7 +1073,6 @@ Els aspectes principals tinguts en compte en la present modificació puntual del
 
 - Esdevé una amortització de l’ocupació del sòl, destinant un sòl potencialment ocupat per màxim de dues famílies, i que esdevé ara, potencialment utilitzat com a sistemes públics a l’abast de tota la població, i sense la necessitat de futur de generar noves reserves de sistemes públics, més enllà que aquestes reserves requerissin potencialment la requalificació de sòl no urbanitzable atès l’escassa disponibilitat de sòl per destinar-la a nous sistemes públics. 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 25
 
@@ -1168,7 +1144,6 @@ Article 30. _Ús d'habitatge_
 
 L'habitatge és l'edifici o part d'un edifici destinat a l'allotjament o residència familiar. S'estableixen les següents categories d'ús d'habitatge. a) Unifamiliar. Referent als allotjaments corresponents a una sola unitat familiar, amb accés independent, total o parcialment. Es situa en una parcel·la 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 26
 
@@ -1210,7 +1185,6 @@ PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBL
 |d'equipaments, i la seva modificació o canvi|d'equipaments, i la seva modificació o canvi||Ab-, en coherència amb la zona 3 limítrofa i els|
 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 27
 
@@ -1348,7 +1322,6 @@ Article 197. _Equipaments existents_
 
 2) Podran ser admeses propostes de modificació o canvi en l'ús i destí dels 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 28
 
@@ -1432,7 +1405,6 @@ Excepcionalment podrà es podrà tractar amb coberta plana si queda justificat a
 
 - [...] 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 29
 
@@ -1441,7 +1413,6 @@ PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBL
 ...................................................................................................................................................... **taula de dades** 
 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 30
 
@@ -1455,7 +1426,6 @@ Per al desenvolupament global de les determinacions de la present MP de les NNSS
 
 _4 anys pel desenvolupament dels projectes del PUOSC que adequaran la finca de Ca l’Octavi a usos públics. 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 31
 
@@ -1502,7 +1472,6 @@ D’acord amb els ajuts, la part a finançar per l’Ajuntament és de 59.962,04
 La modificació proposada polanteja un incrrement del sòl públic al municipi, en 1.941,42 m2, dels quals, 664,52 corresponen a espais lliures i 20,12 a vials. 
 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 32
 
@@ -1528,7 +1497,6 @@ PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBL
 |C3|PROPOSTA D’ORDENACIÓ_DEFINICIÓ GEOMÈTRICA||
 
 
-PUNTUAL DE LES NNSS DE PLANEJAMENT AL NUCLI DE CAN BOU D’ORPÍ. SISTEMES PÚBLICS DE CA L’OCTAVI 
 
 33
 

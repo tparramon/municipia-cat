@@ -76,7 +76,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 Aprovar, a petició de la Regidoria de Drets Socials, la liquidació corresponent a la prestació del servei de SAD del mes de SETEMBRE de 2026, concepte d'ingrés 31102 "Taxa prestació de serveis d’ajut a la llar", per un import de MIL QUATRE CENTS SIS EUROS AMB SEIXANTA CÈNTIMS, (1.406,60 euros) d'acord amb l’informe tècnic que consta a l’expedient. (RD-26-2600). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 2
 
@@ -90,7 +89,6 @@ Segon.  Notificar la present resolució als interessats.
 
 Tercer. Segon. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **4.- EXPEDIENT 2400/2026. CONVENIS AMB LA COLLA GEGANTERA I GRALLERA DE TIANA 2026** 
 
@@ -100,7 +98,6 @@ Segon. Autoritzar i disposar la despesa per import de 2.000 euros a favor de la 
 
 Tercer. Publicar el conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **5.- EXPEDIENT 2180/2020. ADDENDA AL CONVENI DE COL·LABORACIÓ ENTRE L’ÀREA METROPOLITANA DE BARCELONA I L’AJUNTAMENT** 
 
@@ -112,7 +109,6 @@ Primer. Aprovar l’addenda al conveni de col·laboració entre l’Àrea Metrop
 
 Segon. Publicar l’addenda al conveni al Registre de convenis de col·laboració i cooperació de la Generalitat de Catalunya i al Portal de la Transparència de l’Ajuntament, de conformitat amb els articles 9 i 14 de la Llei 19/2014 de transparència, accés a la informació pública i bon govern. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **6.EXPEDIENT 3884/2026.ORGT TRAMET RELACIÓ DE CRÈDITS INCOBRABLES .- FALLITS .- ANY 2026** 
 
@@ -136,7 +132,6 @@ Tercer.- Notificar la present resolució a l’interessat.
 
 <!-- pàgina 5 -->
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **7.- EXPEDIENT 3260/2026. AJUTS INDIVIDUALS DE MENJADOR ESCOLAR DE SEGON CICLE D’EDUCACIÓ INFANTIL I EDUCACIÓ PRIMÀRIA 2026-2027** 
 
@@ -159,7 +154,6 @@ Quart. Notificar a les famílies beneficiàries el percentatge d’ajut concedit
 
 Cinquè. Donar trasllat dels presents acords als serveis municipals corresponents als efectes de la seva tramitació. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **8.- EXPEDIENT 2569/2025. APROVACIÓ DEL PAGAMENT DELS AJUTS D’ESCOLARITZACIÓ DE PRIMÀRIA I/O SECUNDÀRIA DEL CURS 2025-2026** 
 
@@ -181,7 +175,6 @@ Segon. Aprovar la disposició, obligació i el pagament dels ajuts amb càrrec a
 
 Tercer. Notificar, si escau, aquest acord a les persones beneficiàries i donar trasllat dels acords adoptats als serveis municipals corresponents als efectes de la seva tramitació i pagament. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **9.- EXPEDIENT 4186/2026. SOL·LICITUD SUBVENCIÓ PER A L’ESCOLA MUNICIPAL DE DANSA CURS 2024-2025** 
 
@@ -197,7 +190,6 @@ Segon.- Autoritzar el Sr. Alcalde President, Isaac Salvatierra Pujol, per signar
 
 Tercer. Notificar l’acord a la Generalitat de Catalunya. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **10.- EXPEDIENT 165/2026. DESPESA. PRESTACIÓ DEL SERVEI DE TALLER DE MEMÒRIA PER A LES PERSONES USUÀRIES DE LA LLAR DE LES PERSONES GRANS DE TIANA** 
 
@@ -219,7 +211,6 @@ Tercer. Designar l’administrativa de contractació responsable del contracte.
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026_9346. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **11.- EXPEDIENT 4024/2026. DESPESA. RELACIÓ DE FACTURES** 
 
@@ -231,7 +222,6 @@ Sotmesa la proposta a votació, aquesta és aprovada per unanimitat.
 
 - Aprovar la relació comptable de factures F-2026-86 comprensiva de 5 fulls per un import de 8.441,61 euros, que correspon a factures de IBERDROLA CLIENTES SAU, en els termes que consten a l’informe d’intervenció. (Exp. 4024/2026). 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **12.- EXPEDIENT 3912/2026. LLICÈNCIA URBANÍSTICA A L'AV. ONZE DE SETEMBRE, XX** 
 
@@ -259,7 +249,6 @@ Ordenança Fiscal 5 ICIO (4%): 20,00€.
 
 Ordenança Fiscal 23 Taxa de llicència urbanística (tarifa mínima): 19,90€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **13.- EXPEDIENT 2974/2026. LLICÈNCIA URBANÍSTICA AL CARRER EDITH LLAURADOR XX** 
 
@@ -295,7 +284,6 @@ Ordenança Fiscal 23 Taxa de llicència urbanística: 489,87€.
 
 Fiances art.16 OME Aval elements urbanístics públics malmesos: 734,81€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **14.- EXPEDIENT 2953/2025. LLICÈNCIA URBANÍSTICA A L'AV. CREU DE TERME, XX** 
 
@@ -335,7 +323,6 @@ Ordenança Fiscal 5 ICIO (4%): 2€.
 
 Ordenança Fiscal 23 Taxa de llicència urbanística (tarifa mínima): 19,90€. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **16.- EXPEDIENT 4118/2026. LLICÈNCIA D'OCUPACIÓ PER A UNA PARADA INFORMATIVA DE JUNTS PER CATALUNYA** 
 
@@ -355,7 +342,6 @@ Emplaçament 2: Av. President Lluís Companys.
 
 Segon. Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **17.- EXPEDIENT 4177/2026. LLICÈNCIA D'OCUPACIÓ PER A UNA PARADA INFORMATIVA D'ALIANÇA CATALANA** 
 
@@ -363,7 +349,6 @@ Primer. Autoritzar al partit Aliança Catalana per instal·lar una parada inform
 
 Segon. Notificar la present resolució als interessats. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **18.- EXPEDIENT 4211/2026. AUTORITZACIÓ RESERVA D'APARCAMENT PER A PERSONES AMB DISCAPACITAT AL C. JOAQUIMA DE VEDRUNA, XX** 
 
@@ -403,7 +388,6 @@ Previ informe del departament de Serveis Socials de l’Ajuntament que dictamini
 
 Vuitè.- Notificar a la persona interessada la present Resolució d'acord amb allò que s'ha fixat en l'article 40 de la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 **19.EXPEDIENT 4172/2026. DESPESA. OBRES DE CONSERVACIÓ I MANTENIMENT PER A LA REHABILITACIÓ DE LA FAÇANA I L’ACTUALITZACIÓ DE L’ESCOMESA ELÈCTRICA TRIFÀSICA DE L’EDIFICI CAN RIERA** 
 
@@ -419,7 +403,6 @@ Tercer. Designar Daniel Farrés Maresch, arquitecte municipal, responsable del c
 
 Quart. Comunicar a l’adjudicatari que ha d’incloure la següent referència als albarans i factures que presenti en execució del present contracte: AD 2026_9458. 
 
-Sotmesa la proposta a votació, aquesta és aprovada per unanimitat. 
 
 # **20- TEMES SOBREVINGUTS** 
 

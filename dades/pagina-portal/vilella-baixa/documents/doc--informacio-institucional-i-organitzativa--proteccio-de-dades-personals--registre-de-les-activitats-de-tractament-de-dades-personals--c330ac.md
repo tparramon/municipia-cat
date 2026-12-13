@@ -34,7 +34,6 @@ Página **1** de **103**
 
 Registre d’Activitats de Tractament Data: 13/04/2026 
 
-Edició: 1 
 
 Ajuntament de Vilella Baixa 
 
@@ -77,9 +76,7 @@ Ajuntament de Vilella Baixa
 |**34. LLICÈNCIES / COMUNICACIONS URBANÍSTIQUES ................................................................................79**|
 
 
-Model Versió : 32 
 
-Página **2** de **103**
 
 <!-- pàgina 3 -->
 
@@ -99,17 +96,12 @@ Página **2** de **103**
 |**46. ALARMA AMB PRESA D’IMATGES .................................................**|**.................................**|**......................... 103**|
 
 
-Model Versió : 32 
 
-Página **3** de **103**
 
 <!-- pàgina 4 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -129,17 +121,12 @@ Protecció de Dades i Transparència
 
 Telèfon: 977-29-66-99 
 
-Model Versió : 32 
 
-Página **4** de **103**
 
 <!-- pàgina 5 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -195,17 +182,12 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 No es preveuen 
 
-Model Versió : 32 
 
-Página **5** de **103**
 
 <!-- pàgina 6 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -223,17 +205,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **6** de **103**
 
 <!-- pàgina 7 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -295,17 +272,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 <u>Cercador de Taules d’Avaluació i Accés Documental</u> 
 
-Model Versió : 32 
 
-Página **7** de **103**
 
 <!-- pàgina 8 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -313,17 +285,12 @@ Ajuntament de Vilella Baixa
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **8** de **103**
 
 <!-- pàgina 9 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -377,17 +344,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Es conservaran durant el temps necessari per complir amb la finalitat per a la qual es van demanar i per determinar les possibles responsabilitats que es puguin derivar d'aquesta 
 
-Model Versió : 32 
 
-Página **9** de **103**
 
 <!-- pàgina 10 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -401,17 +363,12 @@ finalitat i del tractament de les dades. És aplicable el que disposa la normati
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **10** de **103**
 
 <!-- pàgina 11 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -485,17 +442,12 @@ Dades tractades:
 
 - Dades bancàries 
 
-Model Versió : 32 
 
-Página **11** de **103**
 
 <!-- pàgina 12 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -539,17 +491,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **12** de **103**
 
 <!-- pàgina 13 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -607,17 +554,12 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 32 
 
-Página **13** de **103**
 
 <!-- pàgina 14 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -637,17 +579,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **14** de **103**
 
 <!-- pàgina 15 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -707,17 +644,12 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 32 
 
-Página **15** de **103**
 
 <!-- pàgina 16 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -743,17 +675,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **16** de **103**
 
 <!-- pàgina 17 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -809,15 +736,12 @@ Dades tractades:
 
 Jutjats 
 
-Model Versió : 32 
 
-Página **17** de **103**
 
 <!-- pàgina 18 -->
 
 Registre d’Activitats de Tractament Data: 13/04/2026 
 
-Edició: 1 
 
 Ajuntament de Vilella Baixa 
 
@@ -847,17 +771,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **18** de **103**
 
 <!-- pàgina 19 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -919,9 +838,7 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 32 
 
-Página **19** de **103**
 
 <!-- pàgina 20 -->
 
@@ -1015,11 +932,8 @@ Model Versió : 32 Pàgina 21 de 103
 
 <!-- pàgina 22 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -1075,17 +989,12 @@ k) Signatura
 
 ### **Categories de persones destinatàries** 
 
-Model Versió : 32 
 
-Página **22** de **103**
 
 <!-- pàgina 23 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -1119,17 +1028,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **23** de **103**
 
 <!-- pàgina 24 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -1187,17 +1091,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 32 
 
-Página **24** de **103**
 
 <!-- pàgina 25 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -1217,17 +1116,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **25** de **103**
 
 <!-- pàgina 26 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -1295,17 +1189,12 @@ Dades tractades:
 
 ### **Categories de persones destinatàries** 
 
-Model Versió : 32 
 
-Página **26** de **103**
 
 <!-- pàgina 27 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -1337,17 +1226,12 @@ Termini: deu anys per a tota la documentació aportada pel licitador que resulti
 
 ● **Codi TAAD 638** Operacions de crèdit per a inversions. **Resolució:** Destrucció total en el termini de sis anys des de la data de remissió del Compte General de l’exercici de cancel·lació del crèdit a la Sindicatura de Comptes 
 
-Model Versió : 32 
 
-Página **27** de **103**
 
 <!-- pàgina 28 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -1371,17 +1255,12 @@ Termini: quinze anys des de l'extinció de l'explotació de la concessió de les
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **28** de **103**
 
 <!-- pàgina 29 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -1433,17 +1312,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l’article 6 del R
 
 No es preveuen 
 
-Model Versió : 32 
 
-Página **29** de **103**
 
 <!-- pàgina 30 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -1463,17 +1337,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **30** de **103**
 
 <!-- pàgina 31 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -1529,17 +1398,12 @@ Dades tractades:
 
 No es comunicaran les dades, tret que hi hagi una obligació legal. 
 
-Model Versió : 32 
 
-Página **31** de **103**
 
 <!-- pàgina 32 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -1561,17 +1425,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **32** de **103**
 
 <!-- pàgina 33 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -1629,15 +1488,11 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 32 
 
-Página **33** de **103**
 
 <!-- pàgina 34 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
 Ajuntament de Vilella Baixa Registre d’Activitats de Tractament 
 
@@ -1653,17 +1508,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **34** de **103**
 
 <!-- pàgina 35 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -1719,17 +1569,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. 
 
-Model Versió : 32 
 
-Página **35** de **103**
 
 <!-- pàgina 36 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -1759,17 +1604,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **36** de **103**
 
 <!-- pàgina 37 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -1827,17 +1667,12 @@ Dades tractades:
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 32 
 
-Página **37** de **103**
 
 <!-- pàgina 38 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -1867,17 +1702,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **38** de **103**
 
 <!-- pàgina 39 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -1941,9 +1771,7 @@ Circumstància aplicable: RGPD 9.2.f) Tractament necessari per a la formulació,
 
 - Als Jutjats que correspongui 
 
-Model Versió : 32 
 
-Página **39** de **103**
 
 <!-- pàgina 40 -->
 
@@ -2010,11 +1838,8 @@ Model Versió : 32 Pàgina 40 de 103
 
 <!-- pàgina 41 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -2074,17 +1899,12 @@ Dades tractades:
 
 **Categories especials de dades** : No 
 
-Model Versió : 32 
 
-Página **41** de **103**
 
 <!-- pàgina 42 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -2114,17 +1934,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **42** de **103**
 
 <!-- pàgina 43 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -2186,17 +2001,12 @@ Gestió dels processos de selecció  i provisió del personal de l'Ajuntament Us
 
 -Circumstància aplicable: RGPD: 9.2.b) Tractament necessari per complir obligacions i per exercir els drets específics del responsable del tractament o l’interessat, en l’àmbit del dret laboral i de la seguretat i la protecció social 
 
-Model Versió : 32 
 
-Página **43** de **103**
 
 <!-- pàgina 44 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -2232,17 +2042,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **44** de **103**
 
 <!-- pàgina 45 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -2300,17 +2105,12 @@ Dades tractades:
 
 - Telèfon 
 
-Model Versió : 32 
 
-Página **45** de **103**
 
 <!-- pàgina 46 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -2378,17 +2178,12 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 En la tramitació d’expedients  per assetjament, No es cedeixen dades a tercers. Accés restringit de les dades a les persones que gestionen la prevenció i tractament de 
 
-Model Versió : 32 
 
-Página **46** de **103**
 
 <!-- pàgina 47 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -2424,17 +2219,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Termini: 10 anys des de la data de jubilació o defunció del treballador o treballadora 
 
-Model Versió : 32 
 
-Página **47** de **103**
 
 <!-- pàgina 48 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -2468,15 +2258,12 @@ Ajuntament de Vilella Baixa
 
 **Codi TAAD 801: Expedients d’inspecció de treball** . Avaluació: Disposició: eliminació total. Termini: deu anys. 
 
-Model Versió : 32 
 
-Página **48** de **103**
 
 <!-- pàgina 49 -->
 
 Registre d’Activitats de Tractament Data: 13/04/2026 
 
-Edició: 1 
 
 Ajuntament de Vilella Baixa 
 
@@ -2502,17 +2289,12 @@ Ajuntament de Vilella Baixa
 
 **Codi TAAD 1006: Negociació col·lectiva de les condicions de treball dels empleats públics.** Avaluació: Disposició: conservació permanent de les actes i eliminació total de la resta de documentació. Termini: quatre anys des de la signatura de l’acta 
 
-Model Versió : 32 
 
-Página **49** de **103**
 
 <!-- pàgina 50 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -2534,17 +2316,12 @@ Ajuntament de Vilella Baixa
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **50** de **103**
 
 <!-- pàgina 51 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -2612,17 +2389,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 32 
 
-Página **51** de **103**
 
 <!-- pàgina 52 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -2654,17 +2426,12 @@ Pel que fa als terminis de conservació s’aplicaran els que es corresponen a l
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **52** de **103**
 
 <!-- pàgina 53 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -2716,17 +2483,12 @@ Tramitació, modificació i gestió del pressupost. Realitzar el registre d'oper
 
 Sindicatura de Comptes de la Generalitat de Catalunya, Tribunal de Comptes, Ministeri d’Hisenda, Entitats  bancàries. 
 
-Model Versió : 32 
 
-Página **53** de **103**
 
 <!-- pàgina 54 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -2762,17 +2524,12 @@ Pel que fa als terminis de conservació s’aplicaran els que es corresponen a l
 
 **Codi TAAD 587: Càrrecs domiciliats a entitats bancàries.** Resolució: Destrucció total en el termini d’un any 
 
-Model Versió : 32 
 
-Página **54** de **103**
 
 <!-- pàgina 55 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -2804,17 +2561,12 @@ Ajuntament de Vilella Baixa
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **55** de **103**
 
 <!-- pàgina 56 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -2874,17 +2626,12 @@ Direcció General Cadastre.
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 32 
 
-Página **56** de **103**
 
 <!-- pàgina 57 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -2916,17 +2663,12 @@ Pel que fa als terminis de conservació s’aplicaran els que es corresponen a l
 
 **Codi TAAD 600: Expedients de liquidació de l’impost sobre l’increment del valor dels terrenys urbans.** Avaluació: Disposició: eliminació total. Termini: sis anys, comptats des de la remissió dels comptes anuals a la Sindicatura de Comptes o òrgans de control extern. 
 
-Model Versió : 32 
 
-Página **57** de **103**
 
 <!-- pàgina 58 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -2956,17 +2698,12 @@ Ajuntament de Vilella Baixa
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **58** de **103**
 
 <!-- pàgina 59 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -3026,17 +2763,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 32 
 
-Página **59** de **103**
 
 <!-- pàgina 60 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -3054,17 +2786,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **60** de **103**
 
 <!-- pàgina 61 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -3122,17 +2849,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 32 
 
-Página **61** de **103**
 
 <!-- pàgina 62 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -3158,17 +2880,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **62** de **103**
 
 <!-- pàgina 63 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -3224,9 +2941,7 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 32 
 
-Página **63** de **103**
 
 <!-- pàgina 64 -->
 
@@ -3257,11 +2972,8 @@ Model Versió : 32 Pàgina 64 de 103
 
 <!-- pàgina 65 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -3317,17 +3029,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 32 
 
-Página **65** de **103**
 
 <!-- pàgina 66 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -3345,17 +3052,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **66** de **103**
 
 <!-- pàgina 67 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -3419,17 +3121,12 @@ Usos també amb fins històrics, estadístics i científics
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
 
-Model Versió : 32 
 
-Página **67** de **103**
 
 <!-- pàgina 68 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -3449,17 +3146,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **68** de **103**
 
 <!-- pàgina 69 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -3521,17 +3213,12 @@ No es preveuen
 
 Es conservaran durant el temps necessari per complir amb la finalitat per a la qual es van demanar i per determinar les possibles responsabilitats que es puguin derivar d'aquesta finalitat i del tractament de les dades. És aplicable el que disposa la normativa d'arxius i documentació 
 
-Model Versió : 32 
 
-Página **69** de **103**
 
 <!-- pàgina 70 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -3543,17 +3230,12 @@ Ajuntament de Vilella Baixa
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **70** de **103**
 
 <!-- pàgina 71 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -3611,17 +3293,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 32 
 
-Página **71** de **103**
 
 <!-- pàgina 72 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -3649,17 +3326,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **72** de **103**
 
 <!-- pàgina 73 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -3717,17 +3389,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 32 
 
-Página **73** de **103**
 
 <!-- pàgina 74 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -3763,17 +3430,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **74** de **103**
 
 <!-- pàgina 75 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -3831,17 +3493,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 32 
 
-Página **75** de **103**
 
 <!-- pàgina 76 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -3863,17 +3520,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **76** de **103**
 
 <!-- pàgina 77 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -3925,9 +3577,7 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 32 
 
-Página **77** de **103**
 
 <!-- pàgina 78 -->
 
@@ -3970,11 +3620,8 @@ Model Versió : 32 Pàgina 78 de 103
 
 <!-- pàgina 79 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4030,17 +3677,12 @@ Departament de Territori i Sostenibilitat.
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
-Model Versió : 32 
 
-Página **79** de **103**
 
 <!-- pàgina 80 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4086,17 +3728,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **80** de **103**
 
 <!-- pàgina 81 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4158,17 +3795,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 32 
 
-Página **81** de **103**
 
 <!-- pàgina 82 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4206,17 +3838,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **82** de **103**
 
 <!-- pàgina 83 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4280,17 +3907,12 @@ Registre d’activitats. Registre d’activitats sanitàries.  Consultes i gesti
 
 ### **Categories de persones destinatàries** 
 
-Model Versió : 32 
 
-Página **83** de **103**
 
 <!-- pàgina 84 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4330,17 +3952,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **84** de **103**
 
 <!-- pàgina 85 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4402,17 +4019,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 ### **Enllaç a la informació:** 
 
-Model Versió : 32 
 
-Página **85** de **103**
 
 <!-- pàgina 86 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4422,17 +4034,12 @@ Ajuntament de Vilella Baixa
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **86** de **103**
 
 <!-- pàgina 87 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4498,17 +4105,12 @@ Departament de Benestar Social i Família de la Generalitat de Catalunya, quan p
 
 Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat 
 
-Model Versió : 32 
 
-Página **87** de **103**
 
 <!-- pàgina 88 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4530,17 +4132,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **88** de **103**
 
 <!-- pàgina 89 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4604,17 +4201,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 No es preveuen 
 
-Model Versió : 32 
 
-Página **89** de **103**
 
 <!-- pàgina 90 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4656,17 +4248,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **90** de **103**
 
 <!-- pàgina 91 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4726,17 +4313,12 @@ Usos també amb fins històrics, estadístics i científics
 
 ### **Categories de persones destinatàries** 
 
-Model Versió : 32 
 
-Página **91** de **103**
 
 <!-- pàgina 92 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4764,17 +4346,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **92** de **103**
 
 <!-- pàgina 93 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4830,17 +4407,12 @@ Usos també amb fins històrics, estadístics i científics
 
 En el supòsit de publicacions a xarxes socials es realitza cessió de les dades publicades als titulars de les esmentades xarxes. 
 
-Model Versió : 32 
 
-Página **93** de **103**
 
 <!-- pàgina 94 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4862,17 +4434,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **94** de **103**
 
 <!-- pàgina 95 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4918,17 +4485,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 ### **Transferències internacionals** No es preveuen 
 
-Model Versió : 32 
 
-Página **95** de **103**
 
 <!-- pàgina 96 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4948,17 +4510,12 @@ Es conservaran durant el temps necessari per complir amb la finalitat per a la q
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **96** de **103**
 
 <!-- pàgina 97 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -4996,17 +4553,12 @@ Després de la petició de supressió, les dades podran quedar bloquejades duran
 
 Quan hagin transcorregut 3 mesos a partir que es rep la denúncia, sense iniciar actuacions d’investigació (tret que la finalitat de la conservació sigui deixar en evidència el 
 
-Model Versió : 32 
 
-Página **97** de **103**
 
 <!-- pàgina 98 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -5022,17 +4574,12 @@ En cap cas es podran conservar per un temps superior a 10 anys.
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **98** de **103**
 
 <!-- pàgina 99 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -5076,17 +4623,12 @@ Les dades no es comuniquen a tercers excepte a l'autoritat administrativa o judi
 
 Les dades es conserven en la UE. 
 
-Model Versió : 32 
 
-Página **99** de **103**
 
 <!-- pàgina 100 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -5104,17 +4646,12 @@ L’Ajuntament conservarà les dades aplicant el termini definit a les taules  d
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'Avaluació d’Impacte en Protecció de Dades del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **100** de **103**
 
 <!-- pàgina 101 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -5176,17 +4713,12 @@ Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGP
 
 Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern 
 
-Model Versió : 32 
 
-Página **101** de **103**
 
 <!-- pàgina 102 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -5214,17 +4746,12 @@ Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a 
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **102** de **103**
 
 <!-- pàgina 103 -->
 
-Data: 13/04/2026 
 
-Edició: 1 
 
-Registre d’Activitats de Tractament 
 
 Ajuntament de Vilella Baixa 
 
@@ -5278,7 +4805,5 @@ Es conserven com a màxim un mes, excepte comunicació a Forces i Cossos de segu
 
 Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
 
-Model Versió : 32 
 
-Página **103** de **103**
 

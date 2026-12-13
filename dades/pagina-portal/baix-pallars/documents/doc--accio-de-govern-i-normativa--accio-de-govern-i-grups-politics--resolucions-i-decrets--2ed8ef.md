@@ -131,7 +131,6 @@ Ajuntament de Baix Pallars
 
 30/05/2017 lALCALDE
 
-Josep Maria Semino Laguia
 
 Signatura 2 de 2
 
@@ -218,11 +217,9 @@ Per descarregar una còpia d'aq
 
 uest document pot consultar la segiient url:
 
-Codi Segur de Validació
 
 39541479293C4d452183d4160f7138D2001
 
-Uri de validació
 
 https://simplifica. diputaciolleida.caVABSIS/absDatos/186/AS P/verificadorfirma. asp
 
@@ -230,7 +227,6 @@ https://simplifica. diputaciolleida.caVABSIS/absDatos/186/AS P/verificadorfirma.
 
 (30/05/2017 l ALCALDE
 
-Josep Maria Semino Laguia
 
 Signatura 2 de 2
 
@@ -297,11 +293,9 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 Per descarregar una còpia d'aquest document pot consultar la segúent url:
 
-Codi Segur de Validació
 
 3954147929304d452183d4160f7f38h0001
 
-Uri de validació
 
 htips://simplifica.diputaciolleida. caVABSIS/absDatos/186/A SP/verificadorfirma.asp
 
@@ -313,7 +307,6 @@ Ajuntament de Baix Pallars
 
 30/05/2017 I ALCALDE
 
-Josep Maria Semino Laguia
 
 Signatura 2 de 2
 
@@ -353,7 +346,6 @@ Per descarregar una còpia d'aq
 
 Juest document pot consultar la seguent url:
 
-Codi Segur de Validació
 
 39541479293C4d€452183d4160f7138b2001
 

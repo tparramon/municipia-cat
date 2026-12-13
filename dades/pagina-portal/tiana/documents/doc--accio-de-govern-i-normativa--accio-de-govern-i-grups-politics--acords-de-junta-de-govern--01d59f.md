@@ -46,7 +46,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL010420 
 
 Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és aprovat per unanimitat. 
 
@@ -70,7 +69,6 @@ Es dona compte de l’esborrany de l’acta de la darrera sessió, el qual és a
 
 <!-- pàgina 3 -->
 
-JGL010420 
 
 per un imports de **881,12€ i 2.321,10** en els termes que consten a l’informe d’intervenció. (Exp. 852/2020). 
 
@@ -98,7 +96,6 @@ Autoritzar a XXXX en representació de la Comunitat de Propietaris, de conformit
 
 <!-- pàgina 4 -->
 
-JGL010420 
 
 # **5.- MOSTRA LITERÀRIA 2020** 
 
@@ -139,7 +136,6 @@ Per aquests motius, s’acorda:
 
 <!-- pàgina 5 -->
 
-JGL010420 
 
 |Agrupació|||||
 |---|---|---|---|---|
@@ -179,7 +175,6 @@ L’ Ajuntament es fa càrrec de l’ import  total de les quotes d’ escolarit
 
 <!-- pàgina 6 -->
 
-JGL010420 
 
 # **8.- ACORDS SOBRE MESURES ADOPTADES EN LA PRESTACIÓ DE DIVERSOS CONTRACTES DE SERVEIS A L’ AJUNTAMENT.** 
 
@@ -204,7 +199,6 @@ Atès el referit informe, són adoptats els següents acords:
 
 <!-- pàgina 7 -->
 
-JGL010420 
 
 Aquests serveis mínims són efectius des del 17 de març. 
 
@@ -232,7 +226,6 @@ Atès que hi ha 2 vehicles al servei, es fan rotacions de 2 persones a diari per
 
 <!-- pàgina 8 -->
 
-JGL010420 
 
 Seguint els criteris establerts a la Xarxa de Parcs de l’AMB el servei es redueix a la realització de les següents tasques: 
 

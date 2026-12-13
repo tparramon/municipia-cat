@@ -60,7 +60,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL151123 
 
 **<mark>16.-EXPEDIENT 2884/2023. PRÒRROGA LLICÈNCIA D'OBRES. 17.-EXPEDIENT 2555/2021. URBANISME - LLICÈNCIA D'ENDERROC (PRÒRROGA) 18.-EXPEDIENT 1927/2023. LLICÈNCIA URBANÍSTICA 19.-EXPEDIENT 1768/2023. PRÒRROGA LLICÈNCIA D'OBRES 20.-EXPEDIENT 2371/2023. MEDI AMBIENT - SOL·LICITUD DE LLICÈNCIA TALA D’ARBRE EN ZONA URBANA</mark>** 
 
@@ -94,7 +93,6 @@ JGL151123
 
 <!-- pàgina 3 -->
 
-JGL151123 
 
 # **<mark>4.- EXPEDIENT 2998/2023. DESPESA FUSTA DE PI PER A TANCAMENTS.</mark>** 
 
@@ -132,7 +130,6 @@ JGL151123
 
 <!-- pàgina 4 -->
 
-JGL151123 
 
 <mark>albarans i factures: 220230010182.</mark> 
 
@@ -170,7 +167,6 @@ JGL151123
 
 <!-- pàgina 5 -->
 
-JGL151123 
 
 <mark>Tercer. Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -210,7 +206,6 @@ JGL151123
 
 <!-- pàgina 6 -->
 
-JGL151123 
 
 <mark>1.638,00€ euros + 21% d’IVA: 343,98 euros), a favor de ZORELOR, S.A., amb CIF A01049725, amb càrrec a l’aplicació pressupostària de despesa 1522-21000 CONSERVACIÓ DEPENDÈNCIES SERVEIS GENERALS de l’exercici vigent.</mark> 
 
@@ -248,7 +243,6 @@ JGL151123
 
 <!-- pàgina 7 -->
 
-JGL151123 
 
 <mark>la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -288,7 +282,6 @@ JGL151123
 
 <!-- pàgina 8 -->
 
-JGL151123 
 
 <mark>Notificada aquesta resolució i atenent el calendari indicat per la Diputació , la subvenció s’ha d’acceptar abans del dia 30 de novembre.</mark> 
 
@@ -317,7 +310,6 @@ JGL151123
 
 <!-- pàgina 9 -->
 
-JGL151123 
 
 ## TOTAL AJUTS MENJADOR PRIMÀRIA 
 
@@ -364,7 +356,6 @@ _<mark>Clau 15 ZONA CONSERVACIÓ DEL ‘ESTRUCTURA URBANA I EDIFICATÒRIA</mark>
 
 <!-- pàgina 10 -->
 
-JGL151123 
 
 _<mark>Normativa aplicable: NNUU PGM</mark>_ 
 
@@ -406,7 +397,6 @@ _<mark>PREVI A L’INICI DE LES OBRES CALDRÀ PRESENTAR DAVANT L'AJUNTAMENT, JUN
 
 <!-- pàgina 11 -->
 
-JGL151123 
 
 _<mark>GESTOR DE RESIDUS AUTORITZAT PER A GARANTIR EL CORRECTE DESTÍ DELS RESIDUS SEPARATS PER TIPUS. EN AQUEST DOCUMENT CONSTARÀ EL CODI DE GESTOR, EL DOMICILI DE L'OBRA I L'IMPORT REBUT EN CONCEPTE DE DIPÒSIT PER A LA POSTERIOR GESTIÓ.</mark>_ 
 
@@ -448,7 +438,6 @@ _<mark>Identificació planejament: PGM</mark>_
 
 <!-- pàgina 12 -->
 
-JGL151123 
 
 _<mark>Classificació del sòl: Urbà</mark>_ 
 
@@ -492,7 +481,6 @@ _<mark>NO HI HA CONDICIONS "=</mark>_
 
 <!-- pàgina 13 -->
 
-JGL151123 
 
 # **<mark>14.- EXPEDIENT 2627/2023. MEDI AMBIENT - SOL·LICITUD DE LLICÈNCIA TALA D’ARBRE EN ZONA URBANA</mark>** 
 
@@ -530,7 +518,6 @@ JGL151123
 
 <!-- pàgina 14 -->
 
-JGL151123 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
 
@@ -574,7 +561,6 @@ _<mark>La finca SI pertany a un dels conjunts urbans identificats en el PEPCPAA 
 
 <!-- pàgina 15 -->
 
-JGL151123 
 
 _<mark>Ordenança de Paisatge Urbà ES DONA COMPLIMENT</mark>_ 
 
@@ -612,7 +598,6 @@ _<mark>3. Assumeix DE DIRECCIÓ D’APARELLADOR VISAT</mark>_
 
 <!-- pàgina 16 -->
 
-JGL151123 
 
 _<mark>4. Estudi de seguretat i salut</mark>_ 
 
@@ -643,7 +628,6 @@ _<mark>3.- PREVI AL INICI DE LES OBRES CALDRÀ PRESENTAR EL PROJECTE D’EXECUCI
 
 <!-- pàgina 17 -->
 
-JGL151123 
 
 
 # **<mark>20.- EXPEDIENT 2371/2023. MEDI AMBIENT - SOL·LICITUD DE LLICÈNCIA TALA D’ARBRE EN ZONA URBANA</mark>** 
@@ -680,7 +664,6 @@ _<mark>Descripció de les obres: REPARACIÓ I NOVA IMPERMEABILITZACIÓ (PARCIAL)
 
 <!-- pàgina 18 -->
 
-JGL151123 
 
 _<mark>PRESSUPOST: 4.475,00€</mark>_ 
 
@@ -730,7 +713,6 @@ _<mark>2. Aquest document NO autoritza el muntatge de BASTIDA.</mark>_
 
 <!-- pàgina 19 -->
 
-JGL151123 
 
 - _<mark>5.- CONDICIONS DE LA LLICÈNCIA</mark>_ 
 
@@ -770,7 +752,6 @@ _<mark>=" Promotor: EDISTRIBUCION REDES DIGITALES, S.L.U.</mark>_
 
 <!-- pàgina 20 -->
 
-JGL151123 
 
 _<mark>Emplaçament de l’obra: CARRER CASTELLAR, 2</mark>_ 
 
@@ -800,7 +781,6 @@ _<mark>5)El sol·licitant haurà de disposar d'una persona responsable, de forma
 
 <!-- pàgina 21 -->
 
-JGL151123 
 
 _<mark>d'eines de treball per poder arranjar qualsevol anomalia eventual de forma immediata.</mark>_ 
 
@@ -834,7 +814,6 @@ _<mark>9)En tot moment s'haurà de garantir el pas de vianants en les voreres i 
 
 <!-- pàgina 22 -->
 
-JGL151123 
 
 <mark>Vist l’informe d’inici d’expedient de data 6 de novembre pel lloguer dels llums de nadal dels carrers del centre de la vila.</mark> 
 
@@ -868,7 +847,6 @@ JGL151123
 
 <!-- pàgina 23 -->
 
-JGL151123 
 
 **<mark>25.- EXPEDIENT 3011/2023. APROVACIÓ DEL CALENDARI FISCAL 2024.</mark>** 
 
@@ -887,7 +865,6 @@ JGL151123
 
 <!-- pàgina 24 -->
 
-JGL151123 
 
 <mark>de l’aplicació del calendari indicat.</mark> 
 

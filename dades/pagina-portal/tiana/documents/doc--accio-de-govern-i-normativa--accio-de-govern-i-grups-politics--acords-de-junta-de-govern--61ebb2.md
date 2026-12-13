@@ -46,7 +46,6 @@ JGL220921
 
 <!-- pàgina 2 -->
 
-JGL220921 
 
 # **<mark>2.- DESPESES, PAGAMENTS I EXACCIONS.</mark>** 
 
@@ -87,7 +86,6 @@ JGL220921
 
 <!-- pàgina 4 -->
 
-JGL220921 
 
 <mark>- 31,50 euros per l'import de la taxa per l'expedició de llicències d'obres (1% del pressupost).</mark> 
 
@@ -111,7 +109,6 @@ JGL220921
 
 <!-- pàgina 5 -->
 
-JGL220921 
 
 <mark>2.- Donar trasllat d’aquesta renúncia a l’IACEN de a Generalitat de Catalunya</mark> 
 
@@ -141,7 +138,6 @@ JGL220921
 
 <!-- pàgina 6 -->
 
-JGL220921 
 
 <mark>sol·licituds.”</mark> 
 
@@ -173,7 +169,6 @@ JGL220921
 
 <!-- pàgina 7 -->
 
-JGL220921 
 
 <mark>a. Un terç ha de ser integrat per membres o persones funcionàries de la mateixa corporació.</mark> 
 
@@ -205,7 +200,6 @@ JGL220921
 
 <!-- pàgina 8 -->
 
-JGL220921 
 
 <mark>resolució que declara aprovada la llista d’admissió i exclusió al procés selectiu.</mark> 
 
@@ -225,7 +219,6 @@ JGL220921
 
 <!-- pàgina 9 -->
 
-JGL220921 
 
 <mark>En virtut de tot això, es proposa a la Junta de Govern Local l’adopció dels següents:</mark> 
 
@@ -255,7 +248,6 @@ JGL220921
 
 <!-- pàgina 10 -->
 
-JGL220921 
 
 # <mark>“CINQUENA. TRIBUNAL QUALIFICADOR</mark> 
 
@@ -281,7 +273,6 @@ JGL220921
 
 <!-- pàgina 11 -->
 
-JGL220921 
 
 <mark>Segon.- Esmenar les bases per les quals es regirà la referida convocatòria.</mark> 
 
@@ -332,7 +323,6 @@ Atès que finalitzat el termini de presentació d’ofertes es van presentar les
 
 <!-- pàgina 13 -->
 
-JGL220921 
 
 - EMPRESA 2. Raons Públiques SCCL 
 
@@ -372,7 +362,6 @@ Fundació Pia Autònoma “Institut Pere Tarrés d’educació en l’esplai” 
 
 <!-- pàgina 14 -->
 
-JGL220921 
 
 4.- Autoritzar la Sra. Alcaldessa Presidenta, Marta Martorell Camps, per signar quants documents siguin necessaris per a l’efectiu compliment dels anteriors acords.”= 
 

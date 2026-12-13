@@ -140,7 +140,6 @@ N
 
 Documento en blanco 
 
-MEDI AMBIENT 
 
 Ò G N 
 
@@ -158,7 +157,6 @@ Data d'impressió: 25/05/2021 12:38:37 Pàgina 3 de 5
 
 4.- CPISR <mark>-</mark> 
 
-5.- TCAT P Joan Carles Rodríguez Casadevall, 21/04/2021 09:03
 
 <!-- pàgina 4 -->
 
@@ -166,7 +164,6 @@ N 1374-000022-2020
 
 Documento en blanco Codi Segur de Verificació: <mark>b</mark> 
 
-MEDI AMBIENT 
 
 Ò G N 
 
@@ -176,11 +173,9 @@ S S
 
 2.- BEATRIZ CAYUELA HERNANDEZ, 04/03/2021 09:43 
 
-Data d'impressió: 25/05/2021 12:38:37 Pàgina 4 de 5 
 
 3.- Carles Banús Puigivila (SIG), 04/03/2021 11:17 4.- CPISR <mark>-</mark> 
 
-5.- TCAT P Joan Carles Rodríguez Casadevall, 21/04/2021 09:03
 
 <!-- pàgina 5 -->
 
@@ -188,12 +183,9 @@ N 1374-000022-2020
 
 Documento en blanco Codi Segur de Verificació: <mark>b</mark> 
 
-MEDI AMBIENT 
 
 Ò G N 
 
-Data d'impressió: 25/05/2021 12:38:37 Pàgina 5 de 5 
 
 S S 1.- CPISR-1 2.- BEATRIZ CAYUELA HERNANDEZ, 04/03/2021 09:43 3.- Carles Banús Puigivila (SIG), 04/03/2021 11:17 4.- CPISR <mark>-</mark> 
 
-5.- TCAT P Joan Carles Rodríguez Casadevall, 21/04/2021 09:03

@@ -110,7 +110,6 @@ fiscalització externa de la Sindicatura de Comptes de Catalunya.
 
 <!-- pàgina 3 -->
 
-Ajuntament de Copons
 
 n) Remetre un exemplar de l'esmentat Compte a la Sindicatura de Comptes de
 Catalunya, en compliment del que disposen els articles 212-5 i 223-2 i 4 del TRLRHL,
@@ -203,7 +202,6 @@ tindrà lloc el dia 13 d'octubre i que en aquesta propera sessió es presentarà
 
 <!-- pàgina 5 -->
 
-Ajuntament de Copons
 
 pressupost per a l'exercici 2014 i les línies generals del pressupost per a l'exercici 2015
 i la revisió de les ordenances fiscals per a 2015 amb intenció de no pujar-les però

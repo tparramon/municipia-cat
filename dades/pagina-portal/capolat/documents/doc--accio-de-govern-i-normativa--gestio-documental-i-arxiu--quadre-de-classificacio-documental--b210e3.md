@@ -112,7 +112,6 @@ La finalitat de les sessions del Ple de la corporació local és desenvolupar i 
 
 La finalitat dels llibres de decrets d'alcaldia és reflectir les decisions/ resolucions de l'alcalde sobre determinats temes, és una acte administratiu i no una norma reglamentària. 
 
-29 abril de 2021 
 
 2
 
@@ -160,7 +159,6 @@ La finalitat de les actes de Comissions, Juntes, Consells i Ponències és recol
 
 La finalitat dels expedients de les comissions, juntes i consells és la gestió d'aquestes institució que tenen  unes atribucions de caràcter normatiu, resolutiu i fiscalitzador, encarregat de fer efectiva la participació de la comunitat local. 
 
-29 abril de 2021 
 
 3
 
@@ -202,7 +200,6 @@ La finalitat de les queixes, suggeriments i propostes és donar resposta a la ci
 
 La finalitat del registre d'entitats i associacions del municipi és permetre a l'Ajuntament el coneixement del nombre d'entitats, associacions sense ànim de lucre que tinguin per objecte la defensa, el foment o la millora dels interessos generals o sectorials dels ciutadans i ciutadanes del municipi, a l'efecte de permetre una correcta política municipal de foment de l'associacionisme ciutadà. 
 
-29 abril de 2021 
 
 4
 
@@ -254,7 +251,6 @@ La finalitat dels reglaments de la corporació local és establir amb caràcter 
 
 La finalitat del calendari fiscal és fixar en el temps els períodes de pagament dels diferents tributs per part del contribuent 
 
-29 abril de 2021 
 
 5
 
@@ -306,7 +302,6 @@ La finalitat de les celebracions de cerimònia de casament civil és poder exerc
 
 La finalitat dels fills predilectes i adoptius és organitzar i donar assistència als actes destinats a fer memòria o reconeixement d'una persona. 
 
-29 abril de 2021 
 
 6
 
@@ -356,7 +351,6 @@ La finalitat de la gestió dels estands a fires, congressos i jornades és organ
 
 ### **1269 Organització d'exposicions** 
 
-29 abril de 2021 
 
 7
 
@@ -408,7 +402,6 @@ La finalitat de la creació i normalització dels documents administratius és r
 
 La finalitat dels indicadors, informes i estadístiques del municipi és recollir i conèixer de dades alfanumèriques que serveixen com a eina de valoració a l'Ajuntament 
 
-29 abril de 2021 
 
 8
 
@@ -458,7 +451,6 @@ La finalitat del quadre de classificació és identificar i estructurar les  sè
 
 La finalitat del registre de transferències de documentació és deixar constància de les diferents trameses de documentació a l'arxiu per part dels diferents òrgans del consistori. 
 
-29 abril de 2021 
 
 9
 
@@ -552,7 +544,6 @@ La finalitat de la gestió de les xarxes telefònica i informàtica és distribu
 
 ### **05. Gestió de les aplicacions TIC** 
 
-29 abril de 2021 
 
 11
 
@@ -600,7 +591,6 @@ La finalitat dels recursos administratius a resolucions i dictàmens d'altres ad
 
 **1364 Requeriments per danys a béns de propietat municipal** 
 
-29 abril de 2021 
 
 12
 
@@ -646,7 +636,6 @@ La finalitat dels contractes d’obres és aquell que té per objecte la realitz
 
 La finalitat dels contractes de concessió d’obres és la contractació administrativa que té per objecte que el concessionari dugui a terme algunes de les prestacions del contracte d'obres, incloses les de restauració i reparació de construccions existents, així com la conservació i el manteniment dels elements construïts, i en el qual la contraprestació a favor d’aquell consisteix o bé únicament en el dret a explotar l’obra, o bé en aquest dret acompanyat del de percebre un preu. 
 
-29 abril de 2021 
 
 13
 
@@ -686,7 +675,6 @@ La finalitat dels arrendaments d'ús de béns de tercers és arrendar béns patr
 
 La finalitat de l'assistència tècnica, jurídica i econòmica a entitats locals és oferir als ens locals (comarques, mancomunitats, consorcis, etc.) el suport i la cooperació tècnica, jurídica i econòmica, especialment als ens que tinguin menys capacitat econòmica i de gestió. 
 
-29 abril de 2021 
 
 14
 
@@ -730,7 +718,6 @@ La finalitat de les autoritzacions de comissió de serveis és concedir, si proc
 
 La finalitat de les contractacions de personal laboral és realitzar un contracte de treball, en qualsevol de les modalitats de contractació de personal que preveu la legislació laboral, que presta serveis retribuïts per a l'Ajuntament 
 
-29 abril de 2021 
 
 15
 
@@ -782,7 +769,6 @@ La finalitat de les llistes de control horari és controlar el compliment de l'h
 
 La finalitat de la jornada i/o horari laboral és establir la jornada i/ l'horari laboral, així com els canvis de jornada i horaris, per part dels treballadors 
 
-29 abril de 2021 
 
 16
 
@@ -828,7 +814,6 @@ La finalitat dels expedients de nòmina és la gestió dels pagaments mensuals a
 
 La finalitat dels fulls de nòmines és testimoniar i agrupar els comprovants dels pagaments, deduccions i retencions econòmiques que fa l'ajuntament als treballadors per la prestació dels seus serveis laborals. 
 
-29 abril de 2021 
 
 17
 
@@ -878,7 +863,6 @@ La finalitat de la formació del personal és gestionar la formació del persona
 
 La finalitat de l' avaluacions de riscos laborals i propostes de millora és avaluar la situació laboral dels treballadors en matèria de seguretat d'ubicació física i de salut. 
 
-29 abril de 2021 
 
 18
 
@@ -932,7 +916,6 @@ La finalitat de dels Inventaris generals de béns és relacionar  tot el patrimo
 
 La finalitat de les rectificacions anuals de l'inventari general de béns és deixar constància de les modificacions periòdiques de les incidències en els béns dels ens locals 
 
-29 abril de 2021 
 
 19
 
@@ -980,7 +963,6 @@ La finalitat de les utilitzacions de béns de domini públic és  l'autoritzaci�
 
 Pot formar un expedient acumulatiu si només hi ha la sol·licitud. . Vegeu <u>Què són els expedients acumulatius i quan s'han de fer?</u> 
 
-29 abril de 2021 
 
 20
 
@@ -1030,7 +1012,6 @@ La finalitat de l' alienacions de béns per venda és l'acte pel qual l'Ajuntame
 
 La finalitat de les permutes de béns és l'intercanvi de béns de l'Ajuntament amb un altres ens per motius d'utilitat pública. 
 
-29 abril de 2021 
 
 21
 
@@ -1078,7 +1059,6 @@ La finalitat dels suplements de crèdit del pressupost general és confeccionar 
 
 La finalitat del compte general de recaptació és examinar i fiscalitzar  la gestió recaptatòria per un període determinat. 
 
-29 abril de 2021 
 
 22
 
@@ -1130,7 +1110,6 @@ La finalitat del registre de recaptació és llistar, amb les dades corresponent
 
 La finalitat de les actes d'arqueig és recollir els documents que tenen com objectiu la comprovació formal del tancament de les caixes de l'arqueig anterior, amb els cobraments i els pagaments fets. 
 
-29 abril de 2021 
 
 23
 
@@ -1178,7 +1157,6 @@ La finalitat de les liquidacions del cànon de l'aigua i d'infraestructures hidr
 
 La finalitat de les liquidacions del cànon de residus municipals és gestionar aquesta obligació financera destinada al finançament de les infraestructures necessàries per una gestió eficient dels residus. 
 
-29 abril de 2021 
 
 24
 
@@ -1228,7 +1206,6 @@ La finalitat de l'impost sobre construccions, instal·lació i obres (ICIO) és 
 
 La finalitat de l'impost sobre l'increment de valor dels terrenys de naturalesa urbana (plusvàlua) és gestionar aquest tribut directe, que està destinat a gravar l'increment de valor que experimentin els terrenys i es posi de manifest a conseqüència de la transmissió de la propietat. 
 
-29 abril de 2021 
 
 25
 
@@ -1324,7 +1301,6 @@ La finalitat de les comunicacions de recaptació de tributs i sancions és infor
 
 La finalitat de les devolucions d'ingressos indeguts és el retorn a les persones obligades tributàries que hagin realitzat un ingrés en el tresor públic indegudament, amb ocasió del compliment de les seves obligacions tributàries o del pagament de sancions 
 
-29 abril de 2021 
 
 27
 
@@ -1374,7 +1350,6 @@ La finalitat dels fallits de recaptació és enregistrar les quotes tributàries
 
 La finalitat dels procediments de constrenyiment és ser l'instrument de recaptació coercitiva, en període executiu, sobre el patrimoni de l'obligat que no hagi complert l'obligació al seu càrrec en període voluntari. 
 
-29 abril de 2021 
 
 28
 
@@ -1418,7 +1393,6 @@ La finalitat dels projectes de delimitació de sòl urbà (PDSU) és donar respo
 
 La finalitat dels plans especials urbanístics és l'instrument d'ordenació urbanística que té per objecte desenvolupar el planejament territorial i general en matèries com l’ordenació de recintes y conjunts artístics, recuperació i millora del paisatge urbà, protecció d’espais fluvials, del paisatge 
 
-29 abril de 2021 
 
 29
 
@@ -1466,7 +1440,6 @@ La finalitat de les modificacions dels projectes de reparcel·lació i compensac
 
 **2301 Reparcel·lacions urbanístiques i compensació** 
 
-29 abril de 2021 
 
 30
 
@@ -1554,7 +1527,6 @@ La finalitat de les llicències de guals i contraguals és la gestió de l'ús r
 
 ### **2361 Reserves d'estacionament** 
 
-29 abril de 2021 
 
 32
 
@@ -1602,7 +1574,6 @@ La finalitat de les autoritzacions d'obres i usos provisionals és permetre les 
 
 La finalitat dels certificats d'antiguitat i legalitat urbanística és poder acreditar el règim urbanístic aplicable a una finca o sector per elevar a escriptura pública la declaració d'obra nova referida a un edifici antic, amb la finalitat d'inscriure en el Registre de la Propietat qualsevol tipus de béns immobles que no constin donats d'alta en aquell Registre. 
 
-29 abril de 2021 
 
 33
 
@@ -1646,7 +1617,6 @@ La finalitat de les ordres d'execució  fer complir el deure legal de conservaci
 
 **2443 Ordres d'execució ambientals** 
 
-29 abril de 2021 
 
 34
 
@@ -1692,7 +1662,6 @@ La finalitat dels assabentats d'obres mínimes és la realització d'obres a l'i
 
 La finalitat de les llicències per instal·lació d'infraestructures de serveis és atorgar a les diferents 
 
-29 abril de 2021 
 
 35
 
@@ -1736,7 +1705,6 @@ La finalitat de les concessions d'autorització d'ús privatiu d'horts urbans é
 
 La finalitat de la neteja de lleres de rius és retirar les restes orgàniques o sòlides del curs dels rius amb l'objectiu d'evitar possibles inundacions en cas d'un augment sobtat del cabal. 
 
-29 abril de 2021 
 
 36
 
@@ -1784,7 +1752,6 @@ La finalitat de les clausures d'abocadors incontrolats de residus és tancar els
 
 La finalitat dels comunicats de recollida i trasllat de residus és agrupar les notificacions emeses pels operadors dels trasllats i desplaçaments dels residus del terme municipal. 
 
-29 abril de 2021 
 
 37
 
@@ -1830,7 +1797,6 @@ La finalitat dels permisos de connexió d'aigües residuals a un sistema de sane
 
 La finalitat de les actes d'inspecció  és deixar constància del control i la vigilància d'establiments i serveis relacionats amb activitats alimentàries a fi i efecte de protegir la salut dels ciutadans. 
 
-29 abril de 2021 
 
 38
 
@@ -1928,7 +1894,6 @@ La finalitat de les comunicacions prèvies de modificació no substancial d'una 
 
 La finalitat de les llicències i comunicacions prèvies d'activitats amb incidència ambiental és concedir els permisos de realitzar l'obertura d'establiments i l'autorització d'activitats que puguin produir un deteriorament greu als recursos naturals renovables o al medi ambient, verificant que les instal·lacions projectades s'adapten als principis i la normativa vigent. 
 
-29 abril de 2021 
 
 40
 
@@ -2020,7 +1985,6 @@ La finalitat de la gestió de fires i/o parades és organitzar les fires comerci
 
 La finalitat dels expedients sancionadors en matèria de mercats ambulants és perseguir les 
 
-29 abril de 2021 
 
 42
 
@@ -2068,7 +2032,6 @@ La finalitat de la gestió de les ofertes de treball és dinamitzar les demandes
 
 **2662 Queixes i reclamacions sobre consum** 
 
-29 abril de 2021 
 
 43
 
@@ -2168,7 +2131,6 @@ La finalitat de les eleccions municipals és gestionar les activitats i tramitac
 
 La finalitat dels plans de Joventut és planificar, gestionar, administrar i seguir les accions en matèria de joventut al municipi. 
 
-29 abril de 2021 
 
 45
 
@@ -2218,7 +2180,6 @@ La finalitat de les declaracions de béns culturals d'interès local (BCIL) és 
 
 ### **2775 Excavacions arqueològiques** 
 
-29 abril de 2021 
 
 46
 
@@ -2268,7 +2229,6 @@ La finalitat dels consells escolars de centres educatius propis és la participa
 
 **2816 Equips directius de centres educatius** 
 
-29 abril de 2021 
 
 47
 
@@ -2316,7 +2276,6 @@ La finalitat de les targeta d'aparcament de vehicles per a persones amb mobilita
 
 ### **2862 Ajuts al menjador** 
 
-29 abril de 2021 
 
 48
 
@@ -2362,7 +2321,6 @@ La finalitat dels informes per al reagrupament familiar és acreditar de l'adequ
 
 La finalitat de les prestacions econòmiques d'urgència social és oferir prestacions socials de caràcter econòmic per urgència social i que tenen la finalitat d'atendre situacions de necessitats puntuals, urgents i bàsiques, de subsistència. 
 
-29 abril de 2021 
 
 49
 
@@ -2404,7 +2362,6 @@ La finalitat del registre de sol·licituds d'habitatges amb protecció oficial  
 
 La finalitat de les cèdules d'habitabilitat de segona ocupació és acreditar que un habitatge compleix les condicions mínimes d'habitabilitat que preveu la normativa vigent i és apte per a ser destinat a la residència de persones. La cèdula s'anomena de segona ocupació si es refereix a habitatges usats o preexistents. 
 
-29 abril de 2021 
 
 50
 
@@ -2452,7 +2409,6 @@ La finalitat dels plans de protecció civil municipal / comarcal és planificar 
 
 ### **2942 Atestats de trànsit de la policia local** 
 
-29 abril de 2021 
 
 51
 
@@ -2504,7 +2460,6 @@ La finalitat del registre d'atestats de la policia local és fer constar els ate
 
 La finalitat del registre del dipòsit de vehicles i altres béns és fer constar els vehicles i altres béns dipositats en magatzem municipals. 
 
-29 abril de 2021 
 
 52
 
@@ -2530,7 +2485,6 @@ La finalitat dels permisos d'armes és autoritzar al titular a dur i utilitzar l
 
 La finalitat del registre d'armes és fer constar les armes i els propietaris d'aquestes existents al municipi. 
 
-29 abril de 2021 
 
 53
 

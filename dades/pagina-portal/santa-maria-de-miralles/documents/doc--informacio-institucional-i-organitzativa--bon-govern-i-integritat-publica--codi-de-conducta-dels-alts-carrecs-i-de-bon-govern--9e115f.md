@@ -61,7 +61,6 @@ Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **CERT_PLE_PUNT 3 _20092022** (versión 2) 
 
@@ -88,7 +87,6 @@ Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **CERT_PLE_PUNT 3 _20092022** (versión 2) 
 
@@ -109,13 +107,11 @@ Codi per a validació: **JPYY0-9VSY8-L0FI0** Data d'emissió: **20 de Setembre d
 
 # **Codi de conducta dels alts càrrecs de l’Ajuntament de Santa Maria de Miralles** 
 
-CODI DE L’EXPEDIENT: 241  NOM DE L’EXPEDIENT: 2022_241_PLE ORDINARI 19 09 22 
 
 Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba.cat www.santamariademiralles.cat Telèfon 93 808 03 01
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -153,13 +149,11 @@ Codi per a validació: **JPYY0-9VSY8-L0FI0** Data d'emissió: **20 de Setembre d
 |8.|Aprovació, vigència i revisió del codi .......................................................................5|
 
 
-CODI DE L’EXPEDIENT: 241  NOM DE L’EXPEDIENT: 2022_241_PLE ORDINARI 19 09 22 
 
 Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba.cat www.santamariademiralles.cat Telèfon 93 808 03 01
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -210,13 +204,11 @@ El present codi és aplicable als **alts càrrecs dels ens locals** . Als efecte
 
 ## **4. Principis ètics i de bon govern** 
 
-CODI DE L’EXPEDIENT: 241  NOM DE L’EXPEDIENT: 2022_241_PLE ORDINARI 19 09 22 
 
 Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba.cat www.santamariademiralles.cat Telèfon 93 808 03 01
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **CERT_PLE_PUNT 3 _20092022** (versión 2) 
 
@@ -261,13 +253,11 @@ Les persones subjectes a l’àmbit d’aplicació d’aquest codi han d’actua
 
 - **Participació:** facilitar mecanismes de participació amb tots els sectors socials del municipi, i tenir en consideració les seves aportacions en l’adopció i la presa de decisions, així com en la introducció de mecanismes d’avaluació dels serveis i les polítiques públiques. 
 
-CODI DE L’EXPEDIENT: 241  NOM DE L’EXPEDIENT: 2022_241_PLE ORDINARI 19 09 22 
 
 Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba.cat www.santamariademiralles.cat Telèfon 93 808 03 01
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -310,13 +300,11 @@ El document ha estat signat per :
 
 - Exercir les funcions encomanades amb **objectivitat i veracitat** . No difondre falsedats ni utilitzar-ne com a fonament de la pròpia actuació. 
 
-CODI DE L’EXPEDIENT: 241  NOM DE L’EXPEDIENT: 2022_241_PLE ORDINARI 19 09 22 
 
 Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba.cat www.santamariademiralles.cat Telèfon 93 808 03 01
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **CERT_PLE_PUNT 3 _20092022** (versión 2) 
 
@@ -355,13 +343,11 @@ Davant d’aquestes situacions, les persones subjectes a l’àmbit d’aplicaci
 
 - **No acceptar invitacions per a àpats ni per a esdeveniments** que no estiguin relacionats amb el seu paper institucional. En tot cas, es publicaran al portal de la transparència les assistències que realitzin en representació de l’entitat, amb especificació del dia i l’objecte de l’acte i l’entitat que lliura la invitació. 
 
-CODI DE L’EXPEDIENT: 241  NOM DE L’EXPEDIENT: 2022_241_PLE ORDINARI 19 09 22 
 
 Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba.cat www.santamariademiralles.cat Telèfon 93 808 03 01
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -396,13 +382,11 @@ El document ha estat signat per :
 
 - **Mantenir la confidencialitat** i reserva respecte de la informació obtinguda per raó del càrrec, sens perjudici de les obligacions derivades de la normativa de transparència, i, en tot cas, sense obtenir cap avantatge propi ni aliè. 
 
-CODI DE L’EXPEDIENT: 241  NOM DE L’EXPEDIENT: 2022_241_PLE ORDINARI 19 09 22 
 
 Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba.cat www.santamariademiralles.cat Telèfon 93 808 03 01
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
@@ -441,7 +425,6 @@ I perquè així consti, als efectes oportuns, lliuro el present certificat amb e
 
 ### **Signat electrònicament per qui s’indica.** 
 
-CODI DE L’EXPEDIENT: 241  NOM DE L’EXPEDIENT: 2022_241_PLE ORDINARI 19 09 22 
 
 Ctra. d’Igualada a Valls, s/n 08787 SANTA MARIA DE MIRALLES st.m.miralles@diba.cat www.santamariademiralles.cat Telèfon 93 808 03 01
 

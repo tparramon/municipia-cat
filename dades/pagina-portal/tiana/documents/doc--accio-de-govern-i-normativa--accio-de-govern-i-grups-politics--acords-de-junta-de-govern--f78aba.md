@@ -44,7 +44,6 @@ La sessió està presidida per la Sra. Alcaldessa Presidenta, Marta Martorell Ca
 
 <!-- pàgina 2 -->
 
-JGL030620 
 
 **8.- PRÒRROGA CONVENI AMB GENERALITAT PLACES CONCERTADES RESIDÈNCIA I CENTRE DE DIA. 9.- ACCEPTACIÓ SUBVENCIÓ DIPUTACIÓ. PROMOCIÓ DE LA SALUT.** 
 
@@ -74,7 +73,6 @@ Diputació comunica la concessió del recurs tècnic consistent en suport en la 
 
 <!-- pàgina 3 -->
 
-JGL030620 
 
 Comunicació de la Cap del Servei de Programes de Qualificació i Iniciació Professional del Departament d’Educació de la Generalitat, sobre els programes PFI-PTT que es desenvolupen en instal·lacions municipals dins del pla d’obertura de centres educatius en la fase 2 de desescalada en la finalització del curs 2020-2021. (re- 1928). 
 
@@ -96,7 +94,6 @@ Comunicació de la Cap del Servei de Programes de Qualificació i Iniciació Pro
 
 <!-- pàgina 4 -->
 
-JGL030620 
 
 - A proposta de l’Àrea de Medi Ambient i de conformitat amb el seu informe, s’acorda autoritzar una despesa de 7.503,21 euros iva inclòs, a imputar un 50% a l’exercici de 2020 i un altre 50% a l’exercici de 2021, per atendre les despeses de dotze tractaments a l’any  del servei de desratització, desinsectació i desinfecció mitjançant el control de lluita integrada , a executar per IBERTRAC, ( NIF B08737512) , a càrrec de l’aplicació pressupostària 3113-22700 “Control de plagues”  (Exp. 800/20) 
 
@@ -116,7 +113,6 @@ JGL030620
 
 <!-- pàgina 5 -->
 
-JGL030620 
 
 **- Exp. 1030/20.-** Autoritzar a XXXX, per realitzar a la finca sita al Cr. Gosch, XXX treballs consistents en reparar i pintar la façana. 
 
@@ -145,7 +141,6 @@ Abans de l’inici de les obres caldrà avisar als Tècnics Municipals per l’a
 
 <!-- pàgina 6 -->
 
-JGL030620 
 
 S’hauran de complir les condicions per obertura de rases en la via pública en paviments de formigó i asfalt. 
 
@@ -173,7 +168,6 @@ A proposta de l’Àrea de Promoció Econòmica i atès que la majoria de parade
 
 <!-- pàgina 7 -->
 
-JGL030620 
 
 A proposta de l’Àrea de Medi Ambient s’acorda aprovar les bases generals del procés selectiu per a l’accés a un lloc de treball laboral amb caràcter temporal de tècnic/a de medi ambient per desenvolupar el programa temporal de suport i assistència tècnica a l’àrea de medi ambient i constitució d’una borsa de treball, segons text que consta a l’expedient i acordar la convocatòria de l’esmentat procés. 
 
@@ -199,7 +193,6 @@ Atès que el Ple de l’Ajuntament a la sessió celebrada el 5 de maig de 2015 v
 
 <!-- pàgina 8 -->
 
-JGL030620 
 
 Atès que aquest conveni ha estat objecte de successives pròrrogues, la darrera fins al 31 de desembre de 2020, sol·licitada mitjançant acord plenari de 5 de novembre de 2019 que va ratificar el Decret de l’Alcaldia 235/19 de 23 d’octubre. 
 
@@ -231,7 +224,6 @@ Atesa la urgència en sol·licitar la pròrroga per a l’any 2021, s’acorda:
 
 <!-- pàgina 9 -->
 
-JGL030620 
 
 1.- Acceptar totalment l’ajut de la Diputació de Barcelona per a l’actuació “Beques Esportives extraescolars”, d’import 6.150,80 euros, concedida dins del Catàleg de la Xarxa de Governs Locals 2020 (Codi 20/Y/286641), així com les condicions per a la seva concessió i execució. 
 
@@ -265,7 +257,6 @@ JGL030620
 
 <!-- pàgina 10 -->
 
-JGL030620 
 
 A l’emparament de les Bases específiques reguladores de l’atorgament de subvencions sobre l’Impost de Béns Immobles per a persones en situació econòmica desfavorida i amb càrregues familiars, de conformitat amb l’establert a la base onzena, sobre gestió i tramitació, s’acorda: 
 
@@ -295,7 +286,6 @@ A l’emparament de les Bases específiques reguladores de l’atorgament de sub
 
 <!-- pàgina 11 -->
 
-JGL030620 
 
 4.- Donar trasllat a la Diputació a través del Portal de Tràmits. 
 

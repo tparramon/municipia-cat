@@ -54,11 +54,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **556. 2025 Certificat ACORD PLE APROVACIÓ MODIFICACIO OOFF 12 TAXA RECOLLIDA ANIMALS** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -103,11 +101,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **556. 2025 Certificat ACORD PLE APROVACIÓ MODIFICACIO OOFF 12 TAXA RECOLLIDA ANIMALS** 
 
-SIGNATURES 
 
 ESTAT 
 
@@ -170,11 +166,9 @@ Ajuntament de La Torre de Claramunt, Plaça de l’Ajuntament, 1 CP 08789 Telèf
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** CERTIFICAT PLE (TD11-013): **556. 2025 Certificat ACORD PLE APROVACIÓ MODIFICACIO OOFF 12 TAXA RECOLLIDA ANIMALS** 
 
-SIGNATURES 
 
 ESTAT 
 

@@ -62,9 +62,7 @@ Codi Segur de Verificació: fe2997b3-6b51-463f-a446-bed5e8aa579c Origen: Adminis
 
 <!-- pàgina 2 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000003-2026 
 
 Codi Segur de Verificació: fe2997b3-6b51-463f-a446-bed5e8aa579c Origen: Administració Identificador document: ES_L01081000_2026_27195369 Data d'impressió: 20/04/2026 13:08:11 Pàgina 2 de 16 
 
@@ -119,7 +117,6 @@ Vista la proposta efectuada per la biblioteca municipal El Drac i el puntjove Fl
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: fe2997b3-6b51-463f-a446-bed5e8aa579c Origen: Administració Identificador document: ES_L01081000_2026_27195369 Data d'impressió: 20/04/2026 13:08:11 Pàgina 3 de 16 
 
-EXPEDIENT 1046-000003-2026 
 
 
 5. Si es detecta un plagi, s’exclourà l’autor/a del concurs. 
@@ -166,9 +163,7 @@ Per tot això, la Junta de Govern Local acorda per unanimitat l’adopció del s
 
 <!-- pàgina 4 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000003-2026 
 
 Codi Segur de Verificació: fe2997b3-6b51-463f-a446-bed5e8aa579c Origen: Administració Identificador document: ES_L01081000_2026_27195369 Data d'impressió: 20/04/2026 13:08:11 Pàgina 4 de 16 
 
@@ -203,9 +198,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 5 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000003-2026 
 
 Codi Segur de Verificació: fe2997b3-6b51-463f-a446-bed5e8aa579c Origen: Administració Identificador document: ES_L01081000_2026_27195369 Data d'impressió: 20/04/2026 13:08:11 Pàgina 5 de 16 
 
@@ -252,9 +245,7 @@ Analitzada la documentació aportada i realitzades les comprovacions necessàrie
 
 <!-- pàgina 6 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000003-2026 
 
 Codi Segur de Verificació: fe2997b3-6b51-463f-a446-bed5e8aa579c Origen: Administració Identificador document: ES_L01081000_2026_27195369 Data d'impressió: 20/04/2026 13:08:11 Pàgina 6 de 16 
 
@@ -295,9 +286,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000003-2026 
 
 Codi Segur de Verificació: fe2997b3-6b51-463f-a446-bed5e8aa579c Origen: Administració Identificador document: ES_L01081000_2026_27195369 Data d'impressió: 20/04/2026 13:08:11 Pàgina 7 de 16 
 
@@ -367,9 +356,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 8 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000003-2026 
 
 Codi Segur de Verificació: fe2997b3-6b51-463f-a446-bed5e8aa579c Origen: Administració Identificador document: ES_L01081000_2026_27195369 Data d'impressió: 20/04/2026 13:08:11 Pàgina 8 de 16 
 
@@ -408,9 +395,7 @@ Practicada visita d’inspecció a dia 13 d’octubre de 2025, conforme a la sol
 
 <!-- pàgina 9 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000003-2026 
 
 Codi Segur de Verificació: fe2997b3-6b51-463f-a446-bed5e8aa579c Origen: Administració Identificador document: ES_L01081000_2026_27195369 Data d'impressió: 20/04/2026 13:08:11 Pàgina 9 de 16 
 
@@ -447,9 +432,7 @@ Un cop efectuada la declaració d’urgència a què es refereix l’article 83 
 
 <!-- pàgina 10 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000003-2026 
 
 Codi Segur de Verificació: fe2997b3-6b51-463f-a446-bed5e8aa579c Origen: Administració Identificador document: ES_L01081000_2026_27195369 Data d'impressió: 20/04/2026 13:08:11 Pàgina 10 de 16 
 
@@ -488,9 +471,7 @@ Primer.- Donar-se per assabentat de la comunicació de primera ocupació, presen
 
 <!-- pàgina 11 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000003-2026 
 
 Codi Segur de Verificació: fe2997b3-6b51-463f-a446-bed5e8aa579c Origen: Administració Identificador document: ES_L01081000_2026_27195369 Data d'impressió: 20/04/2026 13:08:11 Pàgina 11 de 16 
 
@@ -552,9 +533,7 @@ S’haurà de complir amb el que estableixen la Llei 31/1995, de 8 de novembre, 
 
 <!-- pàgina 13 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000003-2026 
 
 Codi Segur de Verificació: fe2997b3-6b51-463f-a446-bed5e8aa579c Origen: Administració Identificador document: ES_L01081000_2026_27195369 Data d'impressió: 20/04/2026 13:08:11 Pàgina 13 de 16 
 
@@ -585,9 +564,7 @@ Caldrà disposar a l’obra d’un exemplar del projecte aprovat, del plànol d�
 
 <!-- pàgina 14 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000003-2026 
 
 Codi Segur de Verificació: fe2997b3-6b51-463f-a446-bed5e8aa579c Origen: Administració Identificador document: ES_L01081000_2026_27195369 Data d'impressió: 20/04/2026 13:08:11 Pàgina 14 de 16 
 
@@ -624,9 +601,7 @@ Un cop efectuada la declaració d’urgència a què es refereix l’article 83 
 
 <!-- pàgina 15 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000003-2026 
 
 SERVEIS DE SUPORT A SECRETARIA 
 
@@ -651,9 +626,7 @@ Número de registre Import factura O P E Descripció aplicació Tercer Doc. Terc
 
 <!-- pàgina 16 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000003-2026 
 
 Codi Segur de Verificació: fe2997b3-6b51-463f-a446-bed5e8aa579c Origen: Administració Identificador document: ES_L01081000_2026_27195369 Data d'impressió: 20/04/2026 13:08:11 Pàgina 16 de 16 
 

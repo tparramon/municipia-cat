@@ -58,7 +58,6 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 <u>DECRET NÚM. 102 de 29 de novembre de 2016. Mitjançant el qual es resol aprovar la</u> relació de factures 420 a 428 de 2016. 
@@ -95,7 +94,6 @@ RESOLC:
 
 <!-- pàgina 3 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 
 Primer. Acordar l’amortització de 20.000,00€ del préstec esmentat per tal de reduir CAPITAL. 
@@ -274,7 +272,6 @@ I obeeix al següent desglòs:
 
 <!-- pàgina 6 -->
 
-_<u>AJUNTAMENT DE FORADADA</u>_ 
 
 ||**Despesa no**<br>**financera**|
 |---|---|

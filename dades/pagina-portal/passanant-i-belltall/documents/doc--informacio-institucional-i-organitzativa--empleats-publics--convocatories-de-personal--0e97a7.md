@@ -47,7 +47,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
@@ -76,13 +75,10 @@ El termini per a la presentació de sol·licituds es de vint (20) dies hàbils i
 
 S'adjunten les bases que regiran la convocatòria: 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 3 -->
@@ -111,13 +107,10 @@ Categoria: Administratiu/iva Grup professional: C1
 
 Titulació exigible: Títol de Batxiller o Tècnic o equivalent. Habilitació: DA 6a Llei 20/2021 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 4 -->
@@ -154,13 +147,10 @@ Funcions: Realitzarà les funcions pròpies del lloc de treball:
 
 - Assistir i participar en reunions o grups de treball als quals sigui designat assumint el rol que li sigui requerit. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 5 -->
@@ -194,8 +184,6 @@ Funcions: Realitzarà les funcions pròpies del lloc de treball:
 SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 6 -->
@@ -224,13 +212,10 @@ Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 
 - Preparar el material necessari per a l'execució de les tasques del seu lloc de treball. Realitzar trasllats de materials. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 7 -->
@@ -261,13 +246,10 @@ Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 
 - I, en general, totes aquelles funcions de caràcter general que li siguin atribuïdes en el seu àmbit de gestió. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 8 -->
@@ -301,8 +283,6 @@ Funcions: Realitzarà les funcions pròpies del lloc de treball:
 SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 9 -->
@@ -333,13 +313,10 @@ Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 
 - I, en general, totes aquelles funcions de caràcter similar que li siguin atribuïdes en el seu àmbit de gestió. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 10 -->
@@ -375,8 +352,6 @@ Funcions: Realitzarà les funcions pròpies del lloc de treball:
 SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 11 -->
@@ -407,13 +382,10 @@ La resta de publicacions del procés selectiu es realitzarà a la seu electròni
 
 S’ha tingut en compte l’establert en la disposició addicional quarta de la Llei 20/2021, del 28 de desembre, per la qual cosa es procurarà la reducció de terminis, l’acumulació en el mateix dia de les proves de català i castellà i la utilització de mitjans informàtics i telemàtics disponibles per agilitzar i digitalitzar, si escau, els processos selectius. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 12 -->
@@ -430,13 +402,10 @@ Les previsions anteriors seran d’aplicació, qualsevol que sigui la seva nacio
 
 L’accés a l’ocupació pública, s’estendrà igualment a les persones incloses en l’àmbit d’aplicació dels Tractats internacionals celebrats per la Unió Europea i ratificats per Espanya en els que sigui d’aplicació la lliure circulació de treballadors, en els termes establerts en la normativa. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 13 -->
@@ -457,13 +426,10 @@ La prova, si escau, s’ha de qualificar d’apte/a o no apte/a, i és necessari
 
 El requisit del coneixement de català es pot complir i s'ha d'acreditar, com a màxim, fins al moment d'inici de la prova de català esmentada en el paràgraf anterior. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 14 -->
@@ -484,13 +450,10 @@ La prova, si escau, s’ha de qualificar d’apte/a o no apte/a, sent necessari 
 
 Restaran exemptes de la realització d’aquesta prova les persones aspirants que aportin amb la presentació de la sol·licitud algun dels següents documents: 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 15 -->
@@ -517,13 +480,10 @@ Preferentment les instàncies es presentaran Electrònicament: al registre elect
 
 Serà suficient amb l’aportació de la documentació adjunta en còpia simple, però si la persona aspirant presenta amb la sol·licitud còpies electròniques autèntiques, no serà necessària l’aportació posterior de la documentació original. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 16 -->
@@ -548,13 +508,10 @@ Justificant del pagament de la taxa de drets d’examen, si és el cas.
 
 Còpia simple del dictamen actualitzat emès per l’Equip de Valoració i Orientació Laboral en els termes indicats en aquestes Bases, si és el cas. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 17 -->
@@ -577,13 +534,10 @@ La presentació de la sol·licitud implicarà la declaració responsable que la 
 
 Totes les persones aspirants podran ser excloses motivadament en qualsevol moment si no compleixen els requisits. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 18 -->
@@ -608,13 +562,10 @@ En l’esmentada resolució s’han d’indicar els llocs en què es troben expo
 
 Si el Tribunal així ho estima convenient, com a mesura d’agilització del procés selectiu, es podrà disposar la realització en el mateix dia de la prova de llengua catalana i de la prova de llengua castellana i/o de les entrevistes i/o d’altres mèrits que requereixin la presència de les persones participants. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 19 -->
@@ -639,13 +590,10 @@ VOCALS: 2 vocals designats per l’Ens (titulars i suplents).
 
 SECRETARI/ÀRIA, l’actuació del qual/de la qual és de fedatari/ària. Tindrà veu i vot quan alhora sigui membre del Tribunal qualificador (titulars i suplents). 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 20 -->
@@ -664,13 +612,10 @@ La participació en els Tribunals qualificadors pot donar lloc a la indemnitzaci
 
 Els membres dels Tribunals qualificadors es poden abstenir i les persones aspirants poden recusar-los si concorre algun dels motius de l’article 23 de la Llei 40/2015, d’1 d’octubre de règim jurídic del sector públic, en el termini de 10 dies comptats a partir de l’endemà de la publicació a la Seu electrònica de l’Ens de la resolució per la qual es nomenen els membres del Tribunal qualificador. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 21 -->
@@ -687,13 +632,10 @@ De cada sessió s’aixecarà Acta per la secretaria que especificarà les perso
 
 Durant la realització de les proves de català i castellà, o en el seu cas, durant la realització d’entrevistes o d’altres mèrits que requereixin de presencialitat, en qualsevol moment les persones membres dels Tribunals qualificadors poden requerir a les persones aspirants l’acreditació de la seva identitat mitjançant la presentació de qualsevol document oficial identificatiu. Els Tribunals qualificadors adoptaran les mesures necessàries per tal que les persones aspirants discapacitades gaudeixin d’igualtat d’oportunitats que la resta de persones aspirants. Els Tribunals qualificadors decidiran sobre les peticions d’adaptacions que s’efectuïn a la vista dels dictàmens emesos pels Equips de Valoració i tindran en consideració que no comportin una despesa excessiva. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 22 -->
@@ -720,13 +662,10 @@ Consisteix en la realització d'una prova de coneixements de llengua catalana, q
 
 Primera part. S’hi avaluaran el domini de l’expressió escrita, per mitjà de la redacció d’un text i els coneixements pràctics de llengua, mitjançant preguntes sobre aspectes lingüístics. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 23 -->
@@ -753,13 +692,10 @@ El sistema selectiu serà el concurs de valoració de mèrits.
 
 La puntuació final de la fase de concurs serà la suma de tots els punts obtinguts pels mèrits al·legats i acreditats documentalment segons el barem de mèrits que per a cada plaça es preveu en l’Annex 3 d’aquestes Bases. L’auto-baremació de mèrits efectuada per la persona aspirant en cap cas és vinculant, i només es tindran en compte els mèrits degudament acreditats en els termes indicats en aquestes Bases. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 24 -->
@@ -794,13 +730,10 @@ El període concret de prestació dels serveis.
 
 Als efectes del còmput dels mèrits professionals es computa un mes com a 30 dies naturals. No es tindran en compte les fraccions inferiors a un mes. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 25 -->
@@ -823,13 +756,10 @@ Tota la documentació que es presenti en llengua estrangera ha d’anar acompany
 
 Sens perjudici del dret a interposar el corresponent recurs d’alçada, una vegada publicats els resultats corresponents, les persones aspirants podran sol·licitar en el termini de tres dies hàbils per escrit la revisió de la valoració dels mèrits mitjançant sol·licitud presentada al Registre. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 26 -->
@@ -850,13 +780,10 @@ En cas d’empat, en el resultat final de la valoració dels mèrits, se selecci
 
 En cap cas, el tribunal podrà proposar la contractació d’un nombre d’aspirants seleccionats superior al de les places convocades. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 27 -->
@@ -877,13 +804,10 @@ En aquest sentit, a més dels originals o còpies compulsades o autèntiques de 
 
 2n. La capacitat funcional s’haurà d’acreditar mitjançant la presentació de Certificat mèdic oficial acreditatiu de no patir cap malaltia ni defecte físic o psíquic que impossibiliti el desenvolupament de les tasques pròpies dels llocs a cobrir, expedit dins els tres mesos anteriors a la seva presentació. Les persones aspirants discapacitades proposades hauran d'aportar un informe de l’equip de valoració multiprofessional competent que acrediti el tipus i grau de discapacitat que 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 28 -->
@@ -902,13 +826,10 @@ _“El senyor/La senyora (nom i cognoms), amb domicili a (població, carrer, nú
 
 5è. La resta de documentació que sigui necessària per tal d’acreditar els requisits concrets prevists per a cada plaça a l’Annex 2. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 29 -->
@@ -927,13 +848,10 @@ L’alcaldia de la corporació, a petició pròpia o a proposta de la presidènc
 
 Mentre estigui constituït, el Tribunal qualificador està facultat per resoldre els dubtes que sorgeixin en l'aplicació d'aquestes bases i podrà adoptar els acords que corresponguin en tots els supòsits no previstos en elles, per tal de facilitar el desenvolupament normal del procés selectiu, els quals podran ser objecte de recurs d'alçada davant de l'alcaldia/presidència, en el termini màxim d'un mes a comptar des de l'endemà a la data de la seva publicació. Abans de la constitució del Tribunal qualificador i després que aquest hagi efectuat la seva proposta aquesta facultat correspondrà a l'alcaldia/presidència. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 30 -->
@@ -958,13 +876,10 @@ En el cas que la persona aspirant no superi satisfactòriament el període de pr
 
 La contractació contindrà també l’adscripció al lloc de treball, provisional o definitiu, segons el nombre i les condicions de treball de les destinacions. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 31 -->
@@ -997,13 +912,10 @@ Reial decret legislatiu 781/1986, de 18 d’abril, pel qual s’aprova el text r
 
 Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 32 -->
@@ -1022,13 +934,10 @@ Si es vol impugnar la resolució d’aprovació d’aquestes bases, així com, l
 
 Contra els actes i resolucions del Tribunal qualificador, en tant que es tracta d’òrgans col·legiats dependents de la presidència de la corporació els actes dels quals no exhaureixen la via administrativa, es pot interposar recurs d’alçada davant l'alcaldia/presidència en el termini i amb els efectes que estableixen els articles 121 i 122 de la Llei 39/2015, d’1 d’octubre. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 33 -->
@@ -1054,13 +963,10 @@ DADES DE LA PERSONA SOL·LICITANT*:
 ||Temps<br>Mitjans<br>(especifiqueu-les): .........................|
 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 34 -->
@@ -1099,13 +1005,10 @@ Codi convocatòria: ....
 
 Any convocatòria: ... 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 35 -->
@@ -1136,13 +1039,10 @@ Dono el consentiment per tal que l’Ens consulti les meves dades
 
 No dono el consentiment per tal que l’Ens consulti les meves dades 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 36 -->
@@ -1155,13 +1055,10 @@ Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 |Informació<br>addicional|Si voleu consultar la informació complerta sobre protecció de<br>dades podeu accedir-hi des del  catàleg de serveis|
 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 37 -->
@@ -1185,8 +1082,6 @@ DECLARO que totes les dades consignades en aquest escrit són certes i acompanyo
 SIGNAT ELECTRÒNICAMENT PER: Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 38 -->
@@ -1217,13 +1112,10 @@ MÈRITS ACADÈMICS O ALTRES MÈRITS (MÀXIM 15 PUNTS)
 |L’ORDRE ESTABLERT A LES<br>BASES|SEGONS<br>BASES|LES|(a emplenar por<br>l’Ens convocant)|
 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 39 -->
@@ -1235,13 +1127,10 @@ AUTO-BAREMACIÓ DELS MÈRITS DALT INDICATS: (només 3 decimals en el total de la
 |PUNTUACIÓ<br>MÈRITS<br>PROFESSIONAL<br>S|PUNTUACIÓ<br>MÈRITS<br>ACADÈMICS O<br>ALTRES<br>MÈRITS|PUNTUACIÓ<br>(SUMATORI<br>TOTAL)|(a emplenar por<br>l’Ens convocant)|
 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 40 -->
@@ -1276,13 +1165,10 @@ PLAÇA “AGUTZIL”
 
 -Carnet d'aplicador i manipulador de productes fitosanitaris 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 41 -->
@@ -1297,13 +1183,10 @@ Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 
 - -Titulació exigible: No s’exigeix cap titulació prevista al sistema educatiu 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 42 -->
@@ -1334,11 +1217,8 @@ Per la possessió de titulacions acadèmiques o professionals oficials de nivell
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 43 -->
@@ -1358,13 +1238,10 @@ En el cas que no consti la durada del curs, NO ES VALORARÀ
 
 En cas que s’acreditin diversos certificats de la mateixa activitat formativa només es valorarà el de l’última edició. En qualsevol cas, és criteri del Tribunal qualificador determinar la formació rebuda que es valorarà en el cas que sigui repetitiva. 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 44 -->
@@ -1395,13 +1272,10 @@ Nom i cognoms, DNI i signatura
 
 Les persones aspirants han de lliurar aquest document signat al Tribunal qualificador el dia que es requereixi la presencialitat (prova català, castellà, etc.,) 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 
 <!-- pàgina 45 -->
@@ -1410,12 +1284,9 @@ Passanant i Belltall, a la data de la signatura electrònica.
 
 Adolf Barceló Penas Secretari-interventor 
 
-SIGNAT ELECTRÒNICAMENT PER: 
 
 Adolf Barceló Penas - DNI ** (TCAT) el dia 15/12/2022 a les 12:05:28 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Butlletí Oficial de la Província de Tarragona el dia 21/12/2022 a les 12:37:22
 ```
 

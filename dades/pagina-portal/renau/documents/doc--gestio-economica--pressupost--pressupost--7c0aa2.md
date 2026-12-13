@@ -46,7 +46,6 @@ b) Els programes anuals d’actuació, inversions i finançament de les societat
 
 <!-- pàgina 2 -->
 
-Ajuntament de Renau 
 
 c) L’estat de consolidació del pressupost de la pròpia entitat local amb el de tots els pressupostos i estats de previsió dels seus organismes autònoms i societats mercantils. 
 
@@ -78,7 +77,6 @@ Dels plans i programes d’inversió i finançament es donarà compte, en tot ca
 
 <!-- pàgina 3 -->
 
-Ajuntament de Renau 
 
 reconeguts en exercicis anteriors, així com l’aplicació pressupostària en la qual es recullen, i la referència a què aquests convenis inclouen la clàusula de retenció de recursos del sistema de finançament al qual es refereix l’article 57 bis de la Llei 7/1985, de 2 d’abril, regulador de les bases del règim local. 
 
@@ -100,7 +98,6 @@ L’apartat tercer preveu que el pressupost definitivament aprovat serà inserit
 
 <!-- pàgina 4 -->
 
-Ajuntament de Renau 
 
 L’apartat quart enuncia que es remetrà còpia a l’Administració de l’Estat i a la Comunitat Autònoma del pressupost definitivament aprovat. 
 

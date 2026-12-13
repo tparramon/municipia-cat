@@ -59,9 +59,7 @@ El presente recurso contencioso administrativo tiene por objeto la pretensión a
 La parte actora expone unos antecedentes que brevemente extractados indican que la finca del actor se encuentra en la urbanización “Pinedes del Armengol”, calle Empúries parcela 1044, calificada como suelo urbano consolidado. Dispone de aceras, pavimento y agua corriente domiciliaria con todos los servicios salvo el alcantarillado, fue cedida al Ayuntamiento en el año 1982 por el promotor y desde entonces el Ayuntamiento no ha realizado ninguna actuación de mantenimiento o de reparación . El Pleno de 21/06/17 aprobó inicialmente el expediente de contribuciones especiales para las obras de infraestructuras de calle Empuries por un importe provisional de 120.000 €. El 09/07/18 se notificó la notificación de imposición de liquidación provisional para las obras de pavimentación y formación de acera, por un importe de 5964,35 €. Se presentó recurso de reposición que fue desestimado por la resolución de 05/10/18. La obra realmente ejecutada ha sido el derribo de pavimento y aceras existentes y nueva pavimentación y formación de aceras; extracción de tubería de agua potable domiciliaria instalación de otra nueva; construcción de red de alcantarillado sin conexión a red municipal. Como fundamentos de derecho alega la nulidad por infracción del artículo 28 RDL 2/2004, ya que no se trata de obras de mejora sino originadas por falta de mantenimiento y conservación de forma general y en cuanto a la red de alcantarillado es un mero futurible puesto que no está conectada a la red de saneamiento municipal. Las obras implican un perjuicio por haberse levantado la ruta de calle y actividad frente a la vivienda formando un peldaño que impide la entrada del vehículo el interior de la finca. Nulidad por infracción del artículo 34 TRLHL por haberse acordado las contribuciones especiales para financiación de infraestructura sin más concreción, y si no emitirse ningún proyecto de obra concreto. Caducidad del expediente ya que el acuerdo de aprobación inicial es de 21/06/17 y pero la resolución de 02/07/18 no se produjo hasta 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 2 de 8
 
 <!-- pàgina 3 -->
 
@@ -78,9 +76,7 @@ La administración demandada se opone a la pretensión del actor y alega en prim
 **SEGUNDO.-** El acto administrativo recurrido es la resolución de 05/10/18 que 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 3 de 8
 
 <!-- pàgina 4 -->
 
@@ -107,9 +103,7 @@ _Los acuerdos establecimiento, supresión y ordenación de tributos locales, as�
 El artículo 33 RDL  2/2004 de 5 de marzo dice:  indica: 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 4 de 8
 
 <!-- pàgina 5 -->
 
@@ -120,9 +114,7 @@ Sobre la necesidad de publicación de las normas fiscales la STSJ Castilla y Le�
 _La publicidad de las normas es un principio tan esencial que muy poco puede decir nuevo esta Sala sobre ello. La Ordenanza Fiscal, en tanto norma reglamentaria que le atribuye el ordenamiento - artículos 4.1. a ) y b ) , 103 y 106 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases de Régimen Local , 55 del Real Decreto Legislativo 781/1986, de 18 de abril , por el que se aprueba el Texto Refundido de las Disposiciones Legales Vigentes en materia de Régimen Local, 41. a) y b) del Real Decreto 2568/1986, de 28 de noviembre, por el que se aprueba el Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales y 7 del decreto de 17 de junio de 1955, por el que se aprueba el Reglamento de Servicios de las Corporaciones Locales-, requiere de su publicación en el Boletín Oficial de la Provincia para su entrada en vigor, según lo recogido, entre otros, en los artículos 9.3 de la Constitución Española de 27 de diciembre de 1978 , 111 de la Ley Reguladora de las Bases de Régimen Local , 52.1 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común , 2.1 del Código Civil , 10.1 de la Ley 58/2003, de 17 de diciembre, General Tributaria , y 17.4 del Texto Refundido de la Ley Reguladora de las Haciendas Locales . Habiendo especificado el Tribunal Constitucional, STC 3/2003, de 16 enero , fj 10, sobre la trascendencia de la publicación de las normas, que, «Esta situación es contraria al principio de seguridad jurídica y también al de publicidad, como elemento inherente en aquélla (por todas, SSTC 104/2000, de 13 de abril, FJ 7 ; y235/2000, de 5 de octubre FJ 8). Principio éste básico del Ordenamiento jurídico que implica la exigencia de que las normas sean dadas a conocer públicamente mediante su inclusión en los boletines oficiales correspondientes..-En este sentido, hemos dicho que "esta garantía aparece como consecuencia ineluctable de la proclamación de España como un Estado de Derecho, y se encuentra en íntima relación con el principio de seguridad jurídica consagrado en el mismoart. 9.3 CE pues sólo podrán asegurarse las posiciones jurídicas de los ciudadanos, la posibilidad de éstos de ejercer y defender sus derechos, y la efectiva sujeción de los ciudadanos y los poderes públicos al ordenamiento jurídico, si los destinatarios de las normas tienen una efectiva oportunidad de conocerlas en cuanto tales normas, mediante un instrumento de difusión general que de fe de su existencia y contenido, por lo que resultarán evidentemente contrarias al principio de publicidad aquellas normas que fueran de imposible o muy difícil conocimiento" ( STC 179/1989, de 2 de noviembre , FJ 3).Esta garantía de publicidad aparece reflejada en la_ 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 5 de 8
 
 <!-- pàgina 6 -->
 
@@ -137,9 +129,7 @@ Así pues, la vista de estas normas y el completo y exhaustivo análisis que rea
 Por lo expuesto, 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 6 de 8
 
 <!-- pàgina 7 -->
 
@@ -164,9 +154,7 @@ Los interesados quedan informados de que sus datos personales han sido incorpora
 Quedan informados de que los datos contenidos en estos documentos son reservados o confidenciales, 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 7 de 8
 
 <!-- pàgina 8 -->
 
@@ -183,7 +171,5 @@ _En aplicación del Real Decreto-ley 16/2020 y de la Orden JUS/394/2020, dictado
 - _Los usuarios que accedan al edificio judicial con cita previa, deberán disponer y usar mascarillas propias y utilizar el gel desinfectante en las manos._ 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 8 de 8
 

@@ -100,7 +100,6 @@ Epígraf Tercer. Documents relatius a serveis d’urbanisme.
 
 1. Per tramitació d’expedient de reclamació de ruïna física d’edificis. 200€ 2. Per cada certificació que s’expedeixi de dotació de serveis urbanístics, sol·licitada a instància de part. 95€ 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 3 -->
 
@@ -154,7 +153,6 @@ Epígraf Quart. Expedients administratius
 
 1. Expedient de fraccionament o ajornament de pagament. 5€ 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 4 -->
 
@@ -194,7 +192,6 @@ No es concedirà cap bonificació dels imports de les quotes tributàries que s�
 
 2. Els escrits rebuts pels conductes a que fa referència l’Article 71 de la Llei de Règim Jurídic i del Procediment Administratiu Comú, que no arribin degudament 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 
 <!-- pàgina 5 -->
 
@@ -222,5 +219,4 @@ Aquesta ordenança fiscal, aprovada provisionalment pel Ple de la Corporació em
 
 BOP DE TARRAGONA núm.292 divendres, 19/12/2008 
 
-Av. Catalunya 2, Els Garidells. 43153 (Tarragona). Tel. 977625230 ajuntament@elsgaridells.cat
 

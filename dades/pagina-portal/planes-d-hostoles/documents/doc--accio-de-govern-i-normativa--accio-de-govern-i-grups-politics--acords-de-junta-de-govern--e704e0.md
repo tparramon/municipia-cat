@@ -56,7 +56,6 @@ Oberta la sessió per la presidència, una vegada comprovada l’existència de 
 
 <!-- pàgina 2 -->
 
-Document anonimitzat 
 
 # **ORDRE DEL DIA** 
 
@@ -102,7 +101,6 @@ Vist que l’Ajuntament de les Planes d’Hostoles ha de realitzar diverses cont
 
 <!-- pàgina 3 -->
 
-Document anonimitzat 
 
 Atès que actualment existeix consignació suficient a les patides del Pressupost municipal vigent, per fer front a les despeses indicades. 
 
@@ -132,7 +130,6 @@ En data 31 d’agost de 2022 el Consell Comarcal de la Garrotxa va aprovar el Co
 
 <!-- pàgina 4 -->
 
-Document anonimitzat 
 
 El Consell Comarcal de la Garrotxa per tant disposa de competència en virtut del contracte programa subscrit amb la Generalitat de Catalunya i del Programa d’Actuació Comarcal (PAC). 
 
@@ -156,7 +153,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 5 -->
 
-Document anonimitzat 
 
 **4.CONVENIS** **<mark>CONVENI ENTRE EL DEPARTAMENT D’INTERIOR DE LA GENERALITAT DE CATALUNYA I L’AJUNTAMENT DE LES PLANES D’HOSTOLES PER A L’ADHESIÓ DE L’AJUNTAMENT DE LES PLANES D’HOSTOLES A LA XARXA DE RADIOCOMUNICACIONS D’EMERGÈNCIES I SEGURETAT DE CATALUNYA (RESCAT)</mark> EN L’ÀMBIT DE L’ASSOCIACIÓ DE VOLUNTARIS DE PROTECCIÓ CIVIL** 
 
@@ -183,7 +179,6 @@ Transcorregut el termini establert mitjançant la notificació de l’ acord de 
 
 <!-- pàgina 6 -->
 
-Document anonimitzat 
 
 Segons visita girada pel cap de la brigada on s’ha posat de manifest que el titular del vehicle ha incomplit el que ha estat ordenat. 
 
@@ -215,7 +210,6 @@ _2._ de conformitat amb l’article 29 del Decret 64/2014, de 13 de maig , pel q
 
 <!-- pàgina 7 -->
 
-Document anonimitzat 
 
 una còpia certificada de les fitxes de les finques resultants ( punt MD5 de la memòria ) i del plànol parcel·lari número 7 . “ 
 
@@ -259,7 +253,6 @@ Vist l’informe favorable de l’arquitecte de data 27 de setembre  de 2023 i d
 
 <!-- pàgina 8 -->
 
-Document anonimitzat 
 
 1. L’article 25 del Decret 64/2014, pel qual s’aprova el Reglament sobre protecció de la legalitat urbanística estableix que el present cas de divisió està sotmès a la fiscalització prèvia municipal. 
 
@@ -299,7 +292,6 @@ Un cop passat aquest període sense haver satisfet l’import es procedirà al s
 
 <!-- pàgina 9 -->
 
-Document anonimitzat 
 
 L’ingrés s’ha d’efectuar en el número de compte corrent de l’entitat “La Caixa”: 
 
@@ -336,7 +328,6 @@ Posat a debat, s’aprova per **unanimitat.**
 
 <!-- pàgina 10 -->
 
-Document anonimitzat 
 
 |**9.-**<br>**REL**|**ACIÓ DE DES**|**PESES**|||
 |---|---|---|---|---|
@@ -380,7 +371,6 @@ Document anonimitzat
 
 <!-- pàgina 11 -->
 
-Document anonimitzat 
 
 |F/2023/1229|04/10/2023|202301O174684|BASSOLS ENERGIA COMERCIAL<br>S.L|366,05|
 |---|---|---|---|---|
@@ -432,7 +422,6 @@ Document anonimitzat
 
 <!-- pàgina 12 -->
 
-Document anonimitzat 
 
 |F/2023/1265|09/10/2023|202301R000907|BASSOLS ENERGIA COMERCIAL<br>S.L|3.159,13|
 |---|---|---|---|---|
@@ -481,7 +470,6 @@ Document anonimitzat
 
 <!-- pàgina 13 -->
 
-Document anonimitzat 
 
 |F/2023/1295|11/10/2023|202301O177360|BASSOLS ENERGIA COMERCIAL<br>S.L|79,80|
 |---|---|---|---|---|

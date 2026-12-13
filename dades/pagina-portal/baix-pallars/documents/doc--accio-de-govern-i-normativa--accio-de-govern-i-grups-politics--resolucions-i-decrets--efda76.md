@@ -93,9 +93,7 @@ Aiuntament de Baix Pallars
 
 (02/07/2020 l ALCALDIA
 
-Anna Sentinella Amengual
 
-Signatura 1 de 1
 
 crèdits en el supòsit establert a l'article 182.3 del mateix text refós.
 
@@ -159,17 +157,13 @@ Uri de validació
 
 https://simplifica.diputaciolleida.es/validador/verificadorfirma.asp 2NodeAbsisini-186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 3 -->
 
 102/07/2020 Í ALCALDIA
 
-Anna Sentinella Amengual
 
-Signatura 1 de 1
 
 Aiuntament de Baix Pallars
 
@@ -235,17 +229,13 @@ Uri de validació
 
 https://simplifica. diputaciolleida.es/validador/verificadorfirma. asp 2NodeAbsisini-:186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 4 -->
 
 (02/07/2020 lALCALDIA
 
-Signatura 1 de 1
 
-Anna Sentinella Amengual
 
 Aiuntament de Baix Pallars
 
@@ -309,9 +299,7 @@ Url de validació
 
 https://simplitica. diputaciolleida es/validador/verificadorfirma, asp 2NodeAbsisini- 186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 5 -->
 
@@ -320,7 +308,6 @@ Aiuntament de Baix Pallars
 Gerri de la Sal, 2 de juliol de 2020.
 
 L'Alcaldessa
-Anna Sentinella Amengual
 
 Document signat electrònicament
 

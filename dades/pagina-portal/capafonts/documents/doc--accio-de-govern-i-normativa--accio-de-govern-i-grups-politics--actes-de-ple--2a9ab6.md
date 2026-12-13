@@ -91,7 +91,6 @@ Data decret 15/10/2020  Adhesió
 Data decret 20/10/2020 Inici expte modificació pressupostària Data decret 20/10/2020 Convocatòria de 'Ple 231020' 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -142,7 +141,6 @@ e) Taxa de serveis piscina municipal
 -Establiment de bonificacions per famílies monoparentals i persones amb una discapacitat de més del 33% (50%)  així com per unitats familiars(20%). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -182,7 +180,6 @@ _Si un mateix titular o cotitular de les famílies nombroses fos subjecte passiu
 _Si un titular o cotitular de família nombrosa no és subjecte passiu de l’impost per l’existència de titulars de drets superiors, d’acord amb l’establert en els apartats 1 i 2 de l’article 61 del Text refós de la llei reguladora de les hisendes locals, aprovat pel Reial decret legislatiu 2/2004, de 5 de març, no tindrà dret a gaudir de l’esmentat benefici fiscal._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -207,7 +204,6 @@ _La bonificació tindrà una vigència de 5 anys posteriors a aquell en que es r
 _La documentació justificativa a adjuntar serà:_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -236,7 +232,6 @@ _A aquests efectes tindrà la consideració d’immoble desocupat amb caràcter 
 _D’acord amb l’article 3.d) de la Llei 18/2007, de 28 de desembre, del dret a l’habitatge de la Generalitat de Catalunya, no tindran la condició d’habitatge desocupat sense causa justificada: a) els immobles desocupats per trasllat per raons laborals; b) el canvi de domicili per una situació de dependència; c) l'abandonament de l'habitatge en una zona rural en procés de pèrdua de població; d) el fet que la propietat de l'habitatge sigui objecte d'un litigi judicial pendent de resolució; e) que l'habitatge hagi de ser rehabilitat conforme a l'article 3.g) de la Llei 18/2007 i d'acord amb el que disposa l'article 8.b) de la Llei 14/2015; f) que, estant l'habitatge hipotecat, hi hagi clàusules contractuals que impossibiliten o facin inviable destinar-lo a un ús diferent del previst inicialment, quan es va atorgar el finançament des d'abans d'aprovar la present ordenança, considerant-ne que, en cap cas, el subjecte passiu i el creditor hipotecari poden formar part del mateix grup empresarial; g) que l'habitatge estigui ocupat il·legalment i consti degudament acreditat; h) que l'habitatge formi part d'un edifici adquirit íntegrament per a la seva rehabilitació, dins dels últims cinc anys, tingui una antiguitat superior a quaranta-cinc anys i contingui habitatges ocupats que facin inviable tècnicament l'inici de les obres de rehabilitació; i) que l'habitatge es destini a allotjament, pensió, hostal o similars; j) que l'habitatge hagi estat adquirit per herència i no_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -274,7 +269,6 @@ _EDIFICACIÓ. Edificacions de nova planta i addicions i obres de reforma i rehab
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -317,7 +311,6 @@ Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -357,7 +350,6 @@ Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -398,7 +390,6 @@ Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -441,7 +432,6 @@ Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -492,7 +482,6 @@ Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
@@ -524,7 +513,6 @@ _Per a poder gaudir de les bonificacions previstes en aquest article els interes
 _Aquesta modificació de l’ordenança fiscal, aprovada pel Ple en sessió celebrada a 23 d’octubre de 2020 comença a regir el dia 1 de gener de 2021, i continua vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats, resten vigents._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -565,7 +553,6 @@ _Si un mateix titular o cotitular de les famílies nombroses fos subjecte passiu
 _Si un titular o cotitular de família nombrosa no és subjecte passiu per l’existència de titulars de drets superiors, d’acord amb l’establert en els apartats 1 i 2 de l’article 61 del Text refós de la llei reguladora de les hisendes locals, aprovat pel Reial decret legislatiu 2/2004, de 5 de març, no tindrà dret a gaudir de l’esmentat benefici fiscal._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -578,7 +565,6 @@ _En els supòsits de custodia compartida entre titulars de família nombrosa que
 _Aquesta modificació de l’ordenança fiscal, aprovada pel Ple en sessió celebrada a 23 d’octubre de 2020 comença a regir el dia 1 de gener de 2021, i continua vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats, resten vigents._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -619,7 +605,6 @@ _Si un titular o cotitular de família nombrosa no és subjecte passiu per l’e
 _En els supòsits de custodia compartida entre titulars de família nombrosa que no convisquin comunament en el mateix domicili, tant sols tindrà dret a gaudir del benefici fiscal el titular que acrediti l’empadronament dels fills en el mateix immoble._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -632,7 +617,6 @@ _Els beneficis fiscals tenen caràcter pregat, per la qual cosa caldrà sol·lic
 _Aquesta modificació de l’ordenança fiscal, aprovada pel Ple en sessió celebrada a 23 d’octubre de 2020 comença a regir el dia 1 de gener de 2021, i continua vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats, resten vigents._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -671,7 +655,6 @@ L’Alcaldessa dóna compte de la proposta que integra el present punt de l’or
 Pren la paraula el regidor Eloi Borràs Fort per explicar les seves característiques principals, i en destaca: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -702,7 +685,6 @@ _La Llei 16/2017, d’11 d’agost, de canvi climàtic reconeix a l’article 3.
 _Aquesta Ordenança estableix una regulació municipal que incentiva la implantació de les instal·lacions d’autoconsum amb energia solar fotovoltaica en l’àmbit municipal i permet el desenvolupament de la generació elèctrica distribuïda en tot el territori, tot transformant a la_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -739,7 +721,6 @@ _3. En relació a les instal·lacions d’autoconsum amb energia solar fotovolta
 _4. En els casos definits en els apartats 2) i 3) del present article la llicència urbanística s’atorgarà de conformitat amb les disposicions contingudes a la normativa urbanística vigent, així com al planejament urbanístic i a les ordenances municipals._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -782,7 +763,6 @@ _2. Així mateix, la resolució de l’Ajuntament que declari aquestes circumst�
 _Article 8. Impost sobre Béns Immobles_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -819,7 +799,6 @@ _2. Aquesta bonificació s’aplicarà només sobre la part del Pressupost d’E
 _3. Aquesta bonificació s’aplicarà en el moment del pagament de l’Impost, prèvia comprovació per part de l’ajuntament que les obres es corresponen amb les d’una instal·lació d’autoconsum amb energia solar fotovoltaica. 1 Imprès a definir per cada ajuntament._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -846,14 +825,12 @@ _Queden derogades totes les disposicions municipals que s’oposin, contradiguin
 # **_Annex 1. Model normalitzat de comunicació prèvia_** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
 <!-- pàgina 24 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -885,7 +862,6 @@ _Emplaçament de la instal·lació i dades generals:_
 - _Orientació_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -942,7 +918,6 @@ Els membres corporatius aproven per unanimitat les esmentades propostes d’acor
 2. Per poder atendre el pagament de les obligacions que es detallen a continuació, per a les quals és insuficient la partida pressupostària existent, s’ha de tramitar expedient de suplement de crèdit que es finançarà mitjançant romanent de tresoreria general, amb subjecció a les disposicions vigents 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -982,7 +957,6 @@ Per tant,  es proposa al Ple l'adopció dels següents acords:
 Els membres corporatius aproven per unanimitat les esmentades propostes d’acord. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -1021,7 +995,6 @@ _I de l'altra, la senyora Judit Giró Corts, alcaldessa de l'Ajuntament de Capaf
 _El/La primer/a, en representació del Servei Català de Trànsit, organisme autònom de caràcter administratiu, adscrit al Departament d'Interior de la Generalitat de Catalunya, per autorització de signatura de ... de ... de 20 ... , ratificada per la Resolució de ... de ... de 20 ... (Ordre ... , de ... de ... , BOE núm .... i DOGC núm .... )._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -1046,7 +1019,6 @@ _En desenvolupament d'aquesta previsió es confereix al director o directora del
 _Quart.- En virtut d'allò que preveu l'article 12.1.cinquè i sisè de la Llei 10/1994, d'11 de juliol, de la Policia de la Generalitat – Mossos d'Esquadra , en relació amb la disposició transitòria única de la Llei orgànica 6/1997, de 15 de desembre, aquest cos policial pot assumir l'exercici de funcions de denúncia de les infraccions de les normes vigents en matèria de trànsit en les vies urbanes sempre que s'estableixi en el corresponent conveni, gaudint aquesta denúncia, d'acord amb )'article 87.1 de la LSV, del caràcter d'obligatòria quan es formuli en l'exercici de les funcions de vigilància del trànsit._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -1089,7 +1061,6 @@ _La persona que ocupa la direcció del Servei Català de Trànsit resoldrà l'ex
 _El Servei Català de Trànsit gestionarà i ingressarà el cobrament de les sancions derivades dels expedients sancionadors a què fan referència els apartats anteriors._ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -1142,7 +1113,6 @@ _“Fets_
 _En data 10 de desembre de 2019, la Junta de Govern del Consell Comarcal del Baix Camp va aprovar el pròrroga Pla comarcal de Polítiques de Dones 2016- 2019, per al període_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -1169,7 +1139,6 @@ _3. COMUNICAR aquesta adhesió al Consell Comarcal del Baix Camp als efectes pro
 L’Alcaldessa proposa la ratificació de l’esmentada adhesió, extrem que és aprovat per unanimitat dels membres corporatius. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -1194,7 +1163,6 @@ Per tot això, els MIR, juntament amb el sindicat Metges de Catalunya (MC), han 
 Atès que els ajuntaments som l’administració més propera a la ciutadania i, per tant, que qualsevol circumstància que els afecti en el moment actual o representi una amenaça de futur l’hem d’entomar, intervenir i resoldre, sigui o no sigui una competència pròpia, els portaveus de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -1219,7 +1187,6 @@ El projecte de BCN World ha tingut diferents traves des dels seus inicis. Exacta
 Les presumptes irregularitats comeses pel Govern de la Generalitat de Catalunya, en concret els Departaments d’Economia i Hisenda i el de Territori i Sostenibilitat, en l’autorització de la llicència de joc a Hard Rock i en l’operació de compravenda dels terrenys de la Caixa són tan preocupants que a la plataforma “Aturem BCN World” i el GEPEC-EdC van presentar una denúncia a la Fiscalia Provincial de Tarragona . En aquest sentit el subgrup parlamentari de la 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -1248,7 +1215,6 @@ El GM de la CUP-AMUNT proposa al Ple municipal de l’Ajuntament de Capafonts l�
 **Tercer.-** Traslladar aquests acords al Govern de la Generalitat, als departament de Territori encapçalat pel Conseller Damià Calvet i al departament d’Economia encapçalat pel vicepresident Pere Aragonès, als diferents grups parlamentaris del Parlament de Catalunya, als ens locals que formen part del CRT Vilaseca i Salou, a la plataforma “Aturem BCN World i al GEPEC-EdC. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 
@@ -1275,7 +1241,6 @@ Secretari-Interventor
 Alcaldessa 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Judit Giró Corts - DNI ** (SIG) el dia 28/01/2021 a les 18:27:07 i JOSEP ANTONI LOPEZ ALAÑA - DNI ** (AUT) el dia 31/01/2021 a les 16:05:17
 ```
 

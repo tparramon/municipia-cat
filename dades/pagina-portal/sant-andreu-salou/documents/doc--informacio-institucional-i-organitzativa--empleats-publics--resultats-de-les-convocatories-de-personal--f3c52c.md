@@ -43,7 +43,6 @@ Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 3
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DE SANT ANDREU SALOU 
 
 
 # **<u>Admeses</u>** 
@@ -72,11 +71,9 @@ AJUNTAMENT DE SANT ANDREU SALOU
 |E2025000642|LLORENÇ RAMOS LLORENS|****7318*|
 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DE SANT ANDREU SALOU 
 
 
 # **<u>Provisionalment Excloses</u>** 
@@ -109,11 +106,9 @@ Sra. Cristina Grau Besalú, administrativa del Consell Comarcal del Gironès. **
 
 **Titular:** Sra. Montserrat Pérez Garcia, Secretaria de la Corporació. **Suplent:** Sr. Lluis Valero Cano, Secretaria Interventora del SASI de la Diputació de Girona. 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DE SANT ANDREU SALOU 
 
 - **Assessora de llengua catalana** , nomenada pel Consorci de Normalització Lingüística de Catalunya: 
 
@@ -145,7 +140,6 @@ Sra. Maria Salut Coll Ribas
 
 > • Certificat d'aptitud en espanyol per a estrangers expedit per les escoles oficials d'idiomes. Les persones aspirants que no acreditin documentalment els coneixements de llengua castellana hauran de superar una prova específica de coneixements de llengua castellana de nivell avançat o nivell C1, amb caràcter obligatori i eliminatori, la qual es qualificarà d’apte o no apte. 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 
 <!-- pàgina 5 -->
 
@@ -165,5 +159,4 @@ Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 3
 
 Document signat electrònicament 
 
-Plaça de l'Església s/n · 17454 · Telèfon: 972 46 30 37 · Fax: 972 46 30 37 · ajuntament@santandreusalou.cat
 

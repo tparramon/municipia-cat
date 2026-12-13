@@ -92,7 +92,6 @@ Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 2 -->
 
-Aiuntament de Baix Pallars
 
 Obligacions reconegudes pendents de pagament al final de l'exercici
 
@@ -152,13 +151,10 @@ Codi Segur de Validació
 
 Db24c567C5227454222d1f63f084290b0001
 
-Uri de validació
 
 https://simplifica. diputaciolleida. es/validador/verificadorfirma, asp 2NodeAbsisini-186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 3 -->
 
@@ -168,7 +164,6 @@ Anna Sentinella Amengual
 
 Signatura 1 de 1
 
-Aiuntament de Baix Pallars
 
 finançats amb romanent
 de — tresoreria per a
@@ -287,19 +282,15 @@ Url de validació
 
 https://simplitica. diputaciolleida.es/validador/verificadorfirma.asp 2NodeAbsisini-186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 83.234,16
 
 <!-- pàgina 4 -->
 
-Aiuntament de Baix Pallars
 
 (02/07/2020 lALCALDIA
 
-Anna Sentinella Amengual
 
 Signatura 1 de 1
 
@@ -364,25 +355,20 @@ Codi Segur de Validació
 
 b24C567C5227454222d1f63f284290b2001
 
-Uri de validació
 
 https://simplifica.diputaciolleida.es/validador/verificadorfirma. asp2NodeAbsisini- 186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 
 <!-- pàgina 5 -->
 
 l 02/07/2020 lALCALDIA
 
-Anna Sentinella Amengual
 
 Signatura 1 de 1
 
 ES
 
-Aiuntament de Baix Pallars
 
 S'ha complert el que estableixen els articles 92 a 105 del RD 500/1990, de 20
 d'abril, segons el qual es desenvolupa la Llei d'hisendes locals, en matèria de
@@ -412,7 +398,6 @@ Així ho mano i signo,
 Gerri de la Sal, 2 de juliol de 2020.
 
 L'Alcaldessa
-Anna Sentinella Amengual
 
 Document signat electrònicament
 
@@ -430,11 +415,8 @@ Codi Segur de Validació
 
 Db24c567C05227454222d1f63f084290b2001
 
-Uri de validació
 
 https://simplifica.diputaciolleida.es/validador/venificadorfirna. asp 2NodeAbsisini-186
 
-Metadades
 
-Origen: Origen administració Estat d'elaboració: Original
 

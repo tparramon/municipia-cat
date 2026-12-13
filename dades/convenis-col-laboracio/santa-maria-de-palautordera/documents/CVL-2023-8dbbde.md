@@ -53,7 +53,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Administració Identificador document original: ES_L01081000_2023_2203740 Data d'impressió: 01/03/2023 10:12 06 Pàgina 2 de 17 
 
-REGISTRE D'ENTRADA E2023002389 
 
 ÒRGAN SECRETARIA SIGNATURES 1.- Jordi Xena Ibañez (TCAT) (alcalde), 15/02/2023 18:31 2.- Joan Ignasi Elena Garcia (SIG), 24/02/2023 16 23 3.- SERVEIS AOC, 28/02/2023 09:33 
 
@@ -72,7 +71,6 @@ Així, d’acord amb els articles 5 i 6 del Decret 27/2001, de 23 de gener, pel 
 
 8. Que d’acord amb la Llei 4/1997, de 20 de maig, i el Decret 27/2001, de 23 de gener, esmentats, les associacions del voluntariat de protecció civil, 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 2
 
@@ -80,7 +78,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Administració Identificador document original: ES_L01081000_2023_2203740 Data d'impressió: 01/03/2023 10:12 06 Pàgina 3 de 17 
 
-REGISTRE D'ENTRADA E2023002389 
 
 ÒRGAN SECRETARIA SIGNATURES 1.- Jordi Xena Ibañez (TCAT) (alcalde), 15/02/2023 18:31 2.- Joan Ignasi Elena Garcia (SIG), 24/02/2023 16 23 3.- SERVEIS AOC, 28/02/2023 09:33 
 
@@ -107,7 +104,6 @@ El Departament d’Interior s’obliga a:
 
 - Autoritzar a l’AVPC l’ús de les comunicacions de la xarxa Rescat amb el CECAT per a la coordinació operativa descrita en el present conveni, 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 3
 
@@ -115,7 +111,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Administració Identificador document original: ES_L01081000_2023_2203740 Data d'impressió: 01/03/2023 10:12 06 Pàgina 4 de 17 
 
-REGISTRE D'ENTRADA E2023002389 
 
 ÒRGAN SECRETARIA SIGNATURES 1.- Jordi Xena Ibañez (TCAT) (alcalde), 15/02/2023 18:31 2.- Joan Ignasi Elena Garcia (SIG), 24/02/2023 16 23 3.- SERVEIS AOC, 28/02/2023 09:33 
 
@@ -146,7 +141,6 @@ L’Ajuntament s’obliga a:
 
 - Vetllar perquè l’AVPC faci un ús correcte dels terminals de la xarxa Rescat i de les comunicacions d’acord amb les previsions i l’objecte del conveni i, 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 4
 
@@ -154,7 +148,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Administració Identificador document original: ES_L01081000_2023_2203740 Data d'impressió: 01/03/2023 10:12 06 Pàgina 5 de 17 
 
-REGISTRE D'ENTRADA E2023002389 
 
 ÒRGAN SECRETARIA SIGNATURES 1.- Jordi Xena Ibañez (TCAT) (alcalde), 15/02/2023 18:31 2.- Joan Ignasi Elena Garcia (SIG), 24/02/2023 16 23 3.- SERVEIS AOC, 28/02/2023 09:33 
 
@@ -177,7 +170,6 @@ específicament, amb el protocol de comunicacions annex, i no permetre la utilit
 
 - En el cas que sigui necessari adquirir nous terminals per part del municipi o de l’AVPC, cal que estiguin homologats per la xarxa Rescat, per tal de garantir la compatibilitat dels equips amb els estàndards de la tecnologia 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 5
 
@@ -185,7 +177,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Administració Identificador document original: ES_L01081000_2023_2203740 Data d'impressió: 01/03/2023 10:12 06 Pàgina 6 de 17 
 
-REGISTRE D'ENTRADA E2023002389 
 
 ÒRGAN SECRETARIA SIGNATURES 1.- Jordi Xena Ibañez (TCAT) (alcalde), 15/02/2023 18:31 2.- Joan Ignasi Elena Garcia (SIG), 24/02/2023 16 23 3.- SERVEIS AOC, 28/02/2023 09:33 
 
@@ -212,7 +203,6 @@ Els nous terminals adquirits s’incorporaran a l’annex II del conveni, “Rel
 
 Formen part del conveni els annexos següents: 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 6
 
@@ -220,7 +210,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Administració Identificador document original: ES_L01081000_2023_2203740 Data d'impressió: 01/03/2023 10:12 06 Pàgina 7 de 17 
 
-REGISTRE D'ENTRADA E2023002389 
 
 ÒRGAN SECRETARIA SIGNATURES 1.- Jordi Xena Ibañez (TCAT) (alcalde), 15/02/2023 18:31 2.- Joan Ignasi Elena Garcia (SIG), 24/02/2023 16 23 3.- SERVEIS AOC, 28/02/2023 09:33 
 
@@ -249,7 +238,6 @@ La duració del conveni serà de quatre anys des de la data de la signatura. En 
 
 El present conveni s’extingirà per alguna de les causes de resolució que s’especifiquen a continuació: 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 7
 
@@ -257,7 +245,6 @@ Diputació, 355 08009 Barcelona Tel. 93 551 20 00
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Administració Identificador document original: ES_L01081000_2023_2203740 Data d'impressió: 01/03/2023 10:12 06 Pàgina 8 de 17 
 
-REGISTRE D'ENTRADA E2023002389 
 
 ÒRGAN SECRETARIA SIGNATURES 1.- Jordi Xena Ibañez (TCAT) (alcalde), 15/02/2023 18:31 2.- Joan Ignasi Elena Garcia (SIG), 24/02/2023 16 23 3.- SERVEIS AOC, 28/02/2023 09:33 
 
@@ -288,13 +275,11 @@ L’Ajuntament estarà representat en el Consell Rector de la Xarxa Rescat a tra
 
 Les parts sotmetran a la consideració del Consell Rector de la Xarxa Rescat els conflictes que puguin sorgir de la interpretació, el compliment, l’extinció, la resolució i els efectes del conveni. En tot cas, per raó de la naturalesa jurídica 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 8
 
 <!-- pàgina 9 -->
 
-REGISTRE D'ENTRADA E2023002389 
 
 DOCUMENT CONV Codi Segur de Verificació: Origen: Administració Identificador document original: ES_L01081000_2023_2203740 Data d'impressió: 01/03/2023 10:12 06 Pàgina 9 de 17 
 
@@ -307,6 +292,5 @@ I, com a prova de conformitat amb tot el que s’exposa i s’acorda, les parts 
 
 Joan Ignasi Elena i Garcia Jordi Xena i Ibàñez Conseller d’Interior Alcalde de Santa Maria de Palautordera 
 
-Diputació, 355 08009 Barcelona Tel. 93 551 20 00 
 
 9

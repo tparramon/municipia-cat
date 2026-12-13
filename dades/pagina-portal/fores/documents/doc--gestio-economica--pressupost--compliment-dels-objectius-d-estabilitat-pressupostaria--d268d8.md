@@ -149,7 +149,6 @@ lèfon/Fax: 977-892762
 3b: vmy.fores.cat
 
 reu electrònic:secretariaQfores.cat
-125 FORÈS (Conca de Barberà)
 
 <!-- pàgina 4 -->
 
@@ -273,5 +272,4 @@ Joan Ponsi
 "elèfon/Fax: 977-892762
 Veb: vvmyv.fores.cat 4
 Jorreu electrònic:secretariaQfores.cat
-13425 FORÈS (Conca de Barberà)
 

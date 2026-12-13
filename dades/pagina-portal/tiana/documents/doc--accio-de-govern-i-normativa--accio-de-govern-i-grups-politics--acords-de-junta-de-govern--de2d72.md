@@ -50,7 +50,6 @@ JGL171121
 
 <!-- pàgina 2 -->
 
-JGL171121 
 
 **<mark>13.CONTRACTE MENOR TREBALLS CONSOLIDACIÓ TALUSSOS DEL CARRER ESCALFAPÉ I ZONA HORTS MUNICIPALS.</mark>** 
 
@@ -76,7 +75,6 @@ JGL171121
 
 <!-- pàgina 3 -->
 
-JGL171121 
 
 <mark>- Aprovar la factura núm. 211080 a favor d’Usis Guirao S.L. per import de 2.154,72 euros per subministrament escuts antidisturbis d’alta resistència per a la policia local. (Exp. 3049/21).</mark> 
 
@@ -98,7 +96,6 @@ JGL171121
 
 <!-- pàgina 4 -->
 
-JGL171121 
 
 - <mark>Autoritzar i disposar a càrrec de l’aplicació pressupostària 2310-48010 “Ajuts Socials”, una despesa de 75,00 euros per l'ajut d'intervenció educativa a la llar (jul a des 2021). (Exp.2032/21).</mark> 
 
@@ -123,7 +120,6 @@ JGL171121
 
 <!-- pàgina 5 -->
 
-JGL171121 
 
 <mark>subministrament de llum.(Exp. 2920/21).</mark> 
 
@@ -143,7 +139,6 @@ Autoritzar i disposar, a petició de la Regidoria de Benestar Social, la liquida
 
 <!-- pàgina 6 -->
 
-JGL171121 
 
 <mark>presentada.</mark> 
 
@@ -171,7 +166,6 @@ JGL171121
 
 <!-- pàgina 7 -->
 
-JGL171121 
 
 <mark>Quantitats que haurà d'ingressar dins dels terminis legalment establerts mitjançant la liquidació adjunta.</mark> 
 
@@ -197,7 +191,6 @@ JGL171121
 
 <!-- pàgina 8 -->
 
-JGL171121 
 
 - <mark>Caldrà presentar projecte executiu visat.</mark> 
 
@@ -223,7 +216,6 @@ JGL171121
 
 <!-- pàgina 9 -->
 
-JGL171121 
 
 <mark>obres.</mark> 
 
@@ -251,7 +243,6 @@ JGL171121
 
 <!-- pàgina 10 -->
 
-JGL171121 
 
 <mark>9.967,35 euros iva inclòs,  a càrrec de l’aplicació pressupostària 155063900 “Actuacions en l’espai pública que millorin la seguretat del ciutadà”.</mark> 
 
@@ -279,7 +270,6 @@ JGL171121
 
 <!-- pàgina 11 -->
 
-JGL171121 
 
 <mark>inclòs,  a càrrec de l’aplicació pressupostària 1650-22702 “Contractació il·luminació Nadal”.</mark> 
 
@@ -311,7 +301,6 @@ JGL171121
 
 <!-- pàgina 12 -->
 
-JGL171121 
 
 <mark>obrint-se la corresponent convocatòria.</mark> 
 
@@ -333,7 +322,6 @@ La competència per a l’adopció dels acords a què es contrau aquest expedien
 
 <!-- pàgina 13 -->
 
-JGL171121 
 
 Per això, proposo a la Junta de Govern Local, l’adopció dels següents ACORDS: 
 
@@ -359,7 +347,6 @@ La Junta de Govern Local en sessió del dia 21 de juliol de 2021 adoptà l’aco
 
 <!-- pàgina 14 -->
 
-JGL171121 
 
 contractes del sector públic (LCSP), l’expedient de contractació, per procediment obert, per a l’adjudicació del projecte executiu de les obres d’urbanització del carrer Sant Bru. 
 
@@ -387,7 +374,6 @@ ISEOVA  S.L.: 88,06 punts. Oferta econòmica 51.309,77 euros iva inclòs INFRAES
 
 <!-- pàgina 15 -->
 
-JGL171121 
 
 Segon.- Requerir a l’empresa ESTAYC S.L. per tal que en el termini de deu dies hàbils, a comptar des de la recepció de la notificació d’aquest acord, constitueixi la garantia definitiva equivalent al 5% de l’import d’adjudicació, sense iva. 
 
@@ -412,7 +398,6 @@ Atès que pel Departament d'Educació de la Generalitat s'ha publicat el 12 de n
 
 <!-- pàgina 16 -->
 
-JGL171121 
 
 # **<mark>Exp. 2713/2021</mark>** 
 
@@ -435,7 +420,6 @@ JGL171121
 
 <!-- pàgina 17 -->
 
-JGL171121 
 
 <mark>edifici Casal d’Avis”.</mark> 
 
@@ -460,7 +444,6 @@ JGL171121
 
 <!-- pàgina 18 -->
 
-JGL171121 
 
 <mark>l’expedient.</mark> 
 

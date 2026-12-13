@@ -50,7 +50,6 @@ Obert l’acte per la Presidència, es procedeix a tractar els temes inclosos  a
 
 <!-- pàgina 2 -->
 
-JGL170719 
 
 Restar assabentats dels assumptes de tràmit següents: 
 
@@ -74,7 +73,6 @@ Aprovar, a proposta de l’Àrea de Promoció Econòmica, un preu públic de 7 e
 
 <!-- pàgina 3 -->
 
-JGL170719 
 
 Autoritzar a càrrec de l'aplicació pressupostària 9200-22706 Honoraris jurídics/tècnics i altres professionals, una despesa per import de mil vuit-cents quinze euros (1.815,00 euros) iva inclòs, per a la realització d'un estudi topogràfic a la zona de l'aparcament de l’Església, Cr. Verge del Carme i el seu entorn, a realitzar per Jordi Falgueras Bosch, amb DNI núm. 40.305.812Z. (Exp. 1477/19) 
 
@@ -96,7 +94,6 @@ Caldrà, previ a l'inici de l'obra, comunicar als Serveis Tècnics de l'Ajuntame
 
 <!-- pàgina 4 -->
 
-JGL170719 
 
 **- Exp. 1401/19.-** Autoritzar a FRP, per realitzar a la finca sita al Cr. XXXXX, treballs consistents en reformar la cuina. 
 
@@ -118,7 +115,6 @@ JGL170719
 
 <!-- pàgina 5 -->
 
-JGL170719 
 
 **- Exp. 1345/19.-** Autoritzar a MFP, per realitzar a la finca sita al Cr. XXXXX, treballs consistents en la rehabilitació de la coberta. 
 
@@ -140,7 +136,6 @@ JGL170719
 
 <!-- pàgina 6 -->
 
-JGL170719 
 
 **- Exp. 1361/19.-** Autoritzar a AV, per realitzar a la finca sita al Cr. XXXX, treballs consistents en la col·locació de parquet i canviar rajoles de cuina. 
 
@@ -164,7 +159,6 @@ Atès que segons resulta de l’informe dels serveis tècnics municipals que con
 
 <!-- pàgina 7 -->
 
-JGL170719 
 
 # **6.CONCESSIÓ SUBVENCIONS A L'IMPOST DE BÉNS IMMOBLES 2019** . 
 
@@ -188,7 +182,6 @@ Finalitzat el termini de presentació de sol·licituds, la comissió tècnica de
 
 <!-- pàgina 8 -->
 
-JGL170719 
 
 2.- Adoptar el compromís d’executar l’actuació Foment de la reutilització de recursos (actuació C) en cas d’obtenir la subvenció. 
 
@@ -212,7 +205,6 @@ JGL170719
 
 <!-- pàgina 9 -->
 
-JGL170719 
 
 3.- Adoptar el compromís de finançar la part del pressupost que no cobreixi la subvenció atorgada, en cas de resultar beneficiari de la subvenció. 
 
@@ -240,7 +232,6 @@ Per tot això s’acorda:
 
 <!-- pàgina 10 -->
 
-JGL170719 
 
 - Quota mensual d’arrendament: 2.538,87 euros més iva. 
 

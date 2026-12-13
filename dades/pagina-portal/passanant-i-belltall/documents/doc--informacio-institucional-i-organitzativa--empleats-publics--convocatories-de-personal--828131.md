@@ -70,8 +70,6 @@ La legislació i normativa aplicable és:
 ## **En conseqüència, RESOLC:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 3 -->
@@ -95,8 +93,6 @@ S'annexen les Bases a la present Resolució.
 ## **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 4 -->
@@ -110,8 +106,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 ## **L'Alcalde Magí Ninot i Aloy** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 5 -->
@@ -139,8 +133,6 @@ Règim jurídic: laboral Àrea/Unitat: secretaria-intervenció Codi plantilla: 2
 Acompanyem proposta segons lloc tipus. Reviseu i feu les adaptacions escaients: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 6 -->
@@ -182,8 +174,6 @@ Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 Règim jurídic: laboral Àrea/Unitat: brigada Codi plantilla: 2.3 Categoria: Agutzil Grup professional: AP Titulació exigible: No s’exigeix cap titulació prevista al sistema educatiu Habilitació: DA 6a Llei 20/2021 Torn reserva discapacitats: No Jornada: Ordinària Funcions: Realitzarà les funcions pròpies del lloc de treball: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 7 -->
@@ -233,8 +223,6 @@ Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 § Executar els treballs vinculats a la neteja de les vies i espais públics i del mobiliari urbà. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 8 -->
@@ -276,8 +264,6 @@ Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 Règim jurídic: laboral Àrea/Unitat: brigada Codi plantilla: 2.4 Categoria: Peó Grup professional: AP Titulació exigible: No s’exigeix cap titulació prevista al sistema educatiu Habilitació: DA 6a Llei 20/2021 Torn reserva discapacitats: No Jornada: Ordinària Funcions: Realitzarà les funcions pròpies del lloc de treball: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 9 -->
@@ -325,8 +311,6 @@ Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 - I, en general, totes aquelles funcions de caràcter similar que li siguin atribuïdes en el seu àmbit de gestió. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 10 -->
@@ -372,8 +356,6 @@ Acompanyem proposta segons lloc tipus. Reviseu i feu les adaptacions escaients:
 - Assistir i participar en reunions o grups de treball als quals sigui designat assumint el rol que li sigui requerit. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 11 -->
@@ -401,8 +383,6 @@ Les persones nacionals d’altres estats membres de la Unió Europea podran acce
 Les previsions anteriors seran d’aplicació, qualsevol que sigui la seva nacionalitat, al/a la cònjuge de les persones espanyoles i nacionals d’altres estats membres de la Unió Europea, sempre que no estiguin separades de dret i als/a les seus/seves descendents i als/a les del/de la seu/va cònjuge sempre que no estiguin separades de dret, siguin menors de vint-i-un anys o majors d’aquesta edat dependents. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 12 -->
@@ -428,8 +408,6 @@ La prova, si escau, s’ha de qualificar d’apte/a o no apte/a, i és necessari
 El requisit del coneixement de català es pot complir i s'ha d'acreditar, com a màxim, fins al moment d'inici de la prova de català esmentada en el paràgraf anterior. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 13 -->
@@ -459,8 +437,6 @@ Restaran exemptes de la realització d’aquesta prova les persones aspirants qu
 - Diploma de nivell intermedi o superior d’espanyol, segons el nivell establert en l’Annex 2, del Reial decret 1137/2002, de 31 d’octubre, o equivalent, o certificació acadèmica que acrediti haver superat totes les proves adreçades a la seva obtenció. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 14 -->
@@ -492,8 +468,6 @@ Serà suficient amb l’aportació de la documentació adjunta en còpia simple,
 Les instàncies també es podran presentar en qualsevol de les formes admeses per l’article 16.4 de la Llei 39/2015, d’1 d’octubre, de procediment administratiu comú de les Administracions Públiques. En cas de presentar-se a través d’una oficina d’assistència en matèria de registres d’una altra administració pública o a les oficines de correus, cal tenir en compte que la instància haurà de ser registrada amb el dia i hora en què s’ha fet la presentació. Per assegurar la gestió de les sol·licituds presentades per aquesta via, cal avisar dins del termini de dos dies naturals posteriors 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 15 -->
@@ -537,8 +511,6 @@ Sens perjudici de l’establert en l’article 28 de la Llei 39/2015, d’1 d’
 Les persones amb discapacitat podran demanar en la sol·licitud de participació́ l’adaptació́ del lloc o llocs de treball sol·licitats sempre que aquesta no impliqui una modificació́ exorbitant en el context de l’organització́ o sigui incompatible amb el 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 16 -->
@@ -572,8 +544,6 @@ La llista de persones aspirants admeses i excloses es publicarà a la Seu electr
 En l’esmentada resolució s’han d’indicar els llocs en què es troben exposades al públic les llistes completes certificades de les persones aspirants admeses i excloses, així com, si correspon, la data, l’hora i el lloc de començament de les proves de llengua 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 17 -->
@@ -607,8 +577,6 @@ Els Tribunals qualificadors han de tenir la següent composició:
 - SECRETARI/ÀRIA, l’actuació del qual/de la qual és de fedatari/ària. Tindrà veu i vot quan alhora sigui membre del Tribunal qualificador (titulars i suplents). 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 18 -->
@@ -636,8 +604,6 @@ De les sessions que facin els Tribunals qualificador s’ha d’estendre l’act
 En tot cas, el funcionament dels Tribunals qualificadors s’ha d’adequar a les normes pròpies dels òrgans col·legiats contingudes a la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 19 -->
@@ -661,8 +627,6 @@ El sistema de selecció serà per concurs de valoració de mèrits, amb la fase 
 La presencialitat de les persones aspirants durant el desenvolupament del procés selectiu requerirà que aportin degudament emplenada i signada “Declaració responsable – COVID-19”  segons el model que consta com a Annex 4_Model Declaració. Això sens perjudici de l’obligació de les persones aspirants de complir en 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 20 -->
@@ -692,8 +656,6 @@ La durada màxima d’aquesta prova serà determinada pel Tribunal qualificador.
 Resten exemptes de la realització d’aquesta prova les persones aspirants que acreditin documentalment, fins el moment de la realització d’aquesta prova, estar en possessió del certificat de nivell requerit segons l’establert en aquestes bases i es consideraran com a aptes. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 21 -->
@@ -731,8 +693,6 @@ Es computen els serveis efectius prestats en els termes de l’Annex 3 tenint en
 Seran també objecte de valoració els serveis prestats com a personal indefinit no fix i els prestats amb contractes formatius de treball regulats en l’article 11 del Text refós de la Llei de l’Estatut dels treballadors, aprovat pel Reial decret legislatiu 2/2015, de 23 d’octubre. No seran objecte de valoració altres tipus de prestacions com la dels becaris. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 22 -->
@@ -770,8 +730,6 @@ Sens perjudici de l’establert en l’Annex 3 cal tenir en compte que:
 - **FORMACIÓ:** Les persones interessades han d’aportar, a més de la corresponent certificació, documentació que acrediti els següents extrems: denominació del centre emissor, data d’emissió, nombre d’hores, programa formatiu, assistència o, en el seu cas, aprofitament. En cas que s’acreditin diversos certificats de la mateixa activitat 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 23 -->
@@ -801,8 +759,6 @@ Un cop finalitzada la valoració del concurs de mèrits s’ha de fer pública a
 El Tribunal de selecció proposarà a la presidència de la Corporació la contractació de la persona aspirant que hagi obtingut la puntuació més alta i consti en primer lloc per a cada plaça, sempre i quan la puntuació sigui, com a mínim de 7,5 punts, en l’apartat de mèrits professionals. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 24 -->
@@ -830,8 +786,6 @@ En aquest sentit, a més dels originals o còpies compulsades o autèntiques de 
 2n. La capacitat funcional s’haurà d’acreditar mitjançant la presentació de Certificat mèdic oficial acreditatiu de no patir cap malaltia ni defecte físic o psíquic que impossibiliti el desenvolupament de les tasques pròpies dels llocs a cobrir, expedit dins 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 25 -->
@@ -857,8 +811,6 @@ Les persones aspirants que dintre del termini indicat no presentin la documentac
 En aquest cas, la presidència ha de dur a terme la contractació de les persones que havent superat el procés selectiu compleixin tots els requisits indicats i tinguin la 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 26 -->
@@ -890,8 +842,6 @@ El període de prova es realitzarà sota la supervisió del cap de la unitat adm
 Aquest període no s'aplicarà si la persona candidata seleccionada ja hagués realitzat les mateixes funcions amb anterioritat a l’Ens, amb una durada mínima de la indicada en aquestes bases. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 27 -->
@@ -927,8 +877,6 @@ Primera **.** En tot allò no previst en aquestes bases s’ha d’aplicar la no
 - Reial decret 896/1991, de 7 de juny, que aprova les regles bàsiques i programes mínims a que ha d’ajustar-se el procediment de selecció, excepció feta dels articles 8 i 9. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 28 -->
@@ -960,8 +908,6 @@ Si es vol impugnar la resolució d’aprovació d’aquestes bases, així com, l
 Contra els actes i resolucions del Tribunal qualificador, en tant que es tracta d’òrgans col·legiats dependents de la presidència de la corporació els actes dels quals no exhaureixen la via administrativa, es pot interposar recurs d’alçada davant l'alcaldia/presidència en el termini i amb els efectes que estableixen els articles 121 i 122 de la Llei 39/2015, d’1 d’octubre. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 29 -->
@@ -1017,8 +963,6 @@ La notificació electrònica es practicarà mitjançant compareixença a la Seu 
 ### **EXPOSO** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 30 -->
@@ -1056,8 +1000,6 @@ En relació amb les categories especials de dades (emplenar en cas de dades de s
 Dono el consentiment per tal que l’Ens consulti les meves dades No dono el consentiment per tal que l’Ens consulti les meves dades 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 31 -->
@@ -1075,8 +1017,6 @@ Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 32 -->
@@ -1119,8 +1059,6 @@ DECLARO que totes les dades consignades en aquest escrit són certes i acompanyo
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 33 -->
@@ -1143,8 +1081,6 @@ Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 34 -->
@@ -1198,8 +1134,6 @@ Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 La puntuació màxima és de 50 punts. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 35 -->
@@ -1228,8 +1162,6 @@ Per **la possessió de titulacions** acadèmiques o professionals oficials de ni
 Pels **cursos de formació rebuts o impartits** , en el marc de l'Acord de Formació per a l'ocupació o dels Plans per a la Formació Contínua del Personal de les administracions públiques (AFEDAP) o similars, els cursos rebuts o impartits de formació universitària de postgrau, que estiguin orientats a l'acompliment de funcions en l’escala o en la categoria professional a la qual es desitja accedir. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 36 -->
@@ -1250,8 +1182,6 @@ En el cas que no consti la durada del curs, NO ES VALORARÀ
 En cas que s’acreditin diversos certificats de la mateixa activitat formativa només es valorarà el de l’última edició. En qualsevol cas, és criteri del Tribunal qualificador determinar la formació rebuda que es valorarà en el cas que sigui repetitiva. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 
 <!-- pàgina 37 -->
@@ -1285,7 +1215,5 @@ Nom i cognoms, DNI i signatura
 _Les persones aspirants han de lliurar aquest document signat al Tribunal qualificador el dia que es requereixi la presencialitat (prova català, castellà, etc.,)_ 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-Magí Ninot Aloy - DNI ** (SIG) el dia 13/12/2022 a les 17:46:18
 ```
 

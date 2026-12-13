@@ -48,7 +48,6 @@ Vist que cal una aportació local per a poder gestionar correctament els ajuts L
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -76,7 +75,6 @@ El Sr. BERNAT SANZ I FERNÀNDEZ, alcalde de BEUDA amb NIF P1702400A i domicili s
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -102,7 +100,6 @@ El Sr. AGUSTÍ LLOP I MIARONS, alcalde de RIUDAURA amb NIF P1715800G i domicili 
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -128,7 +125,6 @@ El Sr. JOSEP REIG I CANALS, alcalde de TORTELLÀ amb NIF P1721300J i domicili so
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -154,7 +150,6 @@ IV.- Que en els Estatuts d’ADRINOC aprovats segons l’última modificació de
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -190,7 +185,6 @@ _11. Impulsar les accions que siguin necessàries per l’aplicació d’un turi
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -216,7 +210,6 @@ s'assignarà a cada GAL una dotació financera, que s'ha de concretar en el conv
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -234,7 +227,6 @@ VIII.- L’àmbit d’actuació d’ADRINOC inclou els 21 municipis de la comarc
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -258,7 +250,6 @@ El Consell Comarcal de la Garrotxa, com a representant dels 21 municipis de la G
 
 # **Ajuntament de les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -294,7 +285,6 @@ Així doncs, pel que fa als municipis de la Garrotxa que formen part de l’àmb
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -329,7 +319,6 @@ Les parts, de mutu acord, podran modificar per escrit els pactes que estableix a
 
 # **Ajuntament de les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa 
 
@@ -371,7 +360,6 @@ Vall d’Hostoles La Garrotxa
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa
 
@@ -381,7 +369,6 @@ La Garrotxa
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa
 
@@ -391,7 +378,6 @@ La Garrotxa
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa
 
@@ -401,7 +387,6 @@ La Garrotxa
 
 # **les Planes d’Hostoles** 
 
-Vall d’Hostoles 
 
 La Garrotxa
 

@@ -96,7 +96,6 @@ Consta en l’expedient l’informe d’Intervenció de projecte de pressupost d
 Consta en l’expedient l’Informe d’Intervenció sobre el compliment dels objectius d’estabilitat, regla de la despesa i deute públic de conformitat amb l’art. 16.2 del RD 1463/2007, de 2 de 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Guinovart Mallafre - DNI ** (SIG) el dia 28/08/2025 a les 20:17:24 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 28/08/2025 a les 21:02:26
 ```
 
@@ -133,7 +132,6 @@ g) Un informe econòmic-financer, en el qual s'exposin les bases utilitzades per
 5. L’article 166 del RD 2/2004, de 5 de març, pel qual s’aprova el TRLRHL relaciona els annexos que caldrà unir al pressupost general: 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Guinovart Mallafre - DNI ** (SIG) el dia 28/08/2025 a les 20:17:24 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 28/08/2025 a les 21:02:26
 ```
 
@@ -168,7 +166,6 @@ L’art. 25 del Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglame
 L’òrgan competent per l’aprovació del pressupost, així com l’aprovació de la Plantilla és el Ple de la Corporació de conformitat amb l’art. 22..1.e) i i) de la Llei 7/85, de 2 d’abril, de bases de règim local, requerint-se l’acord majoria simple d’acord amb l’art. 47 de l’esmentada Llei. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Guinovart Mallafre - DNI ** (SIG) el dia 28/08/2025 a les 20:17:24 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 28/08/2025 a les 21:02:26
 ```
 
@@ -207,7 +204,6 @@ Contra l’acord definitiu d’aprovació del pressupost es podrà interposar re
 Si no es presenten reclamacions, aquest acord d’aprovació inicial esdevindrà definitiu. Una vegada esdevingui definitiu l’acord, publicar íntegrament la plantilla conjuntament amb el resum del pressupost, en el Butlletí Oficial de la Província de Tarragona i en el Diari Oficial de la Generalitat de Catalunya i trametre’n còpia a l’Administració de l’Estat i al Departament de Governació de la Generalitat. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Guinovart Mallafre - DNI ** (SIG) el dia 28/08/2025 a les 20:17:24 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 28/08/2025 a les 21:02:26
 ```
 
@@ -246,7 +242,6 @@ Atès que examinat el llibre d’actes de les sessions plenàries s’ha constat
 Aquesta corporació no disposa de Reglament Orgànic Municipal que reguli la periodicitat de les sessions del ple. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Guinovart Mallafre - DNI ** (SIG) el dia 28/08/2025 a les 20:17:24 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 28/08/2025 a les 21:02:26
 ```
 
@@ -283,7 +278,6 @@ En cas que la data preestablerta, s’escaigui en dia festiu o vigília de festi
 De conformitat amb l’article 90 del Reial decret 2568/1986, de 28 de novembre, no existís el quòrum necessari, d’un terç del nombre legal dels membres de la corporació, que mai podrà ser inferior a tres, la sessió restarà convocada automàticament a la mateixa hora dos dies després. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Guinovart Mallafre - DNI ** (SIG) el dia 28/08/2025 a les 20:17:24 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 28/08/2025 a les 21:02:26
 ```
 
@@ -314,7 +308,6 @@ El desafiament de la crisi climàtica només es pot abordar amb un plantejament 
 L'Ajuntament de Margalef es va adherir al Pacte d’Alcaldes i Alcaldesses en data 18 de novembre de 2024. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Guinovart Mallafre - DNI ** (SIG) el dia 28/08/2025 a les 20:17:24 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 28/08/2025 a les 21:02:26
 ```
 
@@ -343,7 +336,6 @@ Llei 19/2014, de 29 de desembre, de transparència, accés a la informació púb
 ## **Règim de recursos:** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Guinovart Mallafre - DNI ** (SIG) el dia 28/08/2025 a les 20:17:24 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 28/08/2025 a les 21:02:26
 ```
 
@@ -372,7 +364,6 @@ Vist que l’art. 20.1 de la Llei 4/1997, de 20 de maig , de Protecció Civil de
 Vist que l’estructura del Document Únic de Protecció Civil Municipal i del Pla d’Actuació Municipal en Emergència Nuclear, han de seguir les directrius que s’estableixen al Decret 155 /2014, de 25 de novembre, pel qual s’aprova el contingut mínim per a l’elaboració i 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Guinovart Mallafre - DNI ** (SIG) el dia 28/08/2025 a les 20:17:24 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 28/08/2025 a les 21:02:26
 ```
 
@@ -401,7 +392,6 @@ Decret 155/2014, de 25 de novembre, pel qual s’aprova el contingut mínim per 
 **Quart.-** Facultar al Sr. Alcalde perquè subscrigui tots els documents que fossin necessaris per a l’efectivitat des precedents acords. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Guinovart Mallafre - DNI ** (SIG) el dia 28/08/2025 a les 20:17:24 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 28/08/2025 a les 21:02:26
 ```
 
@@ -416,7 +406,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 Secretari Interventor Alcalde Josep Guinovart Mallafre Alex Vilà Molina 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 Jose Guinovart Mallafre - DNI ** (SIG) el dia 28/08/2025 a les 20:17:24 i ALEX VILÀ MOLINA - DNI ** (TCAT) el dia 28/08/2025 a les 21:02:26
 ```
 

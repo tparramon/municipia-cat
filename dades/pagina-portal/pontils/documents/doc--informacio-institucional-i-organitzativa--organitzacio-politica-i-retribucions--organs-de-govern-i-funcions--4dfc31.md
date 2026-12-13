@@ -56,7 +56,6 @@ l) La iniciativa per proposar al Ple la declaració de lesivitat en matèries de
 
 <!-- pàgina 2 -->
 
-Ajuntament de Pontils 
 
 m) Adoptar personalment, i sota la seva responsabilitat, en cas de catàstrofe o d'infortunis públics o greu risc dels mateixos, les mesures necessàries i adequades donant compte immediatament al Ple. 
 
@@ -96,7 +95,6 @@ m) La concertació de les operacions de crèdit la quantia acumulada del qual, d
 
 <!-- pàgina 3 -->
 
-Ajuntament de Pontils 
 
 p) Aquelles altres que hagin de correspondre al Ple per exigir la seva aprovació una majoria especial. q) Les altres que expressament li confereixin les lleis. 
 
@@ -115,7 +113,6 @@ El Ple pot delegar l'exercici de les seves atribucions en l'Alcalde i en la Junt
 
 <!-- pàgina 4 -->
 
-Ajuntament de Pontils 
 
 Els **Tinents d'Alcalde** substitueixen, per l'ordre del seu nomenament i en els casos de vacant, absència o malaltia, a l'Alcalde, sent lliurement designats i remoguts per aquest d'entre els membres de la Junta de Govern Local i, on aquesta no existeixi, d'entre els Regidors. 
 

@@ -60,7 +60,6 @@ No es poden exigir Preus Públics per a cap dels serveis o activitats següents:
 **Vigència:** 25/10/2012 **Última modificació:** 26/03/2026 
 
 
-Pàgina **2** de **7** 
 
 # **Article 4t. Naixement de l’obligació** 
 
@@ -99,7 +98,6 @@ Quan es tracti de prestacions de serveis de tracte successiu, el venciment serà
 **Vigència:** 25/10/2012 **Última modificació:** 26/03/2026 
 
 
-Pàgina **3** de **7** 
 
 sol·licitades, quan obstaculitzin les comprovacions, o quan no satisfacin les quotes vençudes, sense perjudici d’exigir el pagament dels preus acreditats. 
 
@@ -133,7 +131,6 @@ En tot allò no previst en aquesta ordenança, s’estarà al que el respecte de
 
 **Vigència:** 25/10/2012 **Última modificació:** 26/03/2026 
 
-Pàgina **4** de **7** 
 
 
 # **Disposició addicional.  Modificació dels preceptes de l’ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors** 
@@ -148,7 +145,6 @@ La present Ordenança fiscal ha estat aprovada pel Ple de la Corporació en sess
 
 **Vigència:** 25/10/2012 **Última modificació:** 26/03/2026 
 
-Pàgina **5** de **7** 
 
 
 # **<u>ANNEX</u>** 
@@ -211,7 +207,6 @@ Preus per a grups que es porten el dinar:
 **Vigència:** 25/10/2012 **Última modificació:** 26/03/2026 
 
 
-Pàgina **6** de **7** 
 
 |Amanides|de 3,00€ a 8,00€|
 |---|---|
@@ -264,7 +259,6 @@ Pàgina **6** de **7**
 **Vigència:** 25/10/2012 **Última modificació:** 26/03/2026 
 
 
-Pàgina **7** de **7** 
 
 # **<u>6)  Substitució de panys de les bústies i entrega de noves claus</u>** 
 

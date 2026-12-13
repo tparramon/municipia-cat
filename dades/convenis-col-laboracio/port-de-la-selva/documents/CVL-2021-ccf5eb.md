@@ -124,10 +124,7 @@ Els contenidors s'ubicaran a les zones a continuació especificades:
 2. Carrer de l'Illa 5
 3. Ctra. Gi-6121, Rm 1
 
-2 de 6
 
-Codi Validació: 7N2S94SRNY4MLP9Y G2SRCRTTY / Verificació: https://elportdelaselva.eadministracio.cat/
-Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 2 de 6
 
 <!-- pàgina 3 -->
 
@@ -190,10 +187,7 @@ dada rellevant.
 
 Article 4: Gratuitat del conveni
 
-3 de 6
 
-Codi Validació: 7N2S94SRNY4MLP9Y G2SRCRTTY / Verificació: https://elportdelaselva.eadministracio.cat/
-Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 3 de 6
 
 <!-- pàgina 4 -->
 
@@ -248,10 +242,7 @@ i als articles 47 a 53 de la Llei 40/2015, d'1 d'octubre, de règim del sector p
 
 Per a la solució de qualsevol questió litigiosa derivada del present conveni o dels acords
 específics de col-laboració , que no es pugui resoldre de mutu acord entre les Parts, es
-4 de 6
 
-Codi Validació: 7N2S94SRNY4MLP9Y G2SRCRTTY / Verificació: https://elportdelaselva.eadministracio.cat/
-Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 4 de 6
 
 <!-- pàgina 5 -->
 
@@ -296,10 +287,7 @@ Activitats a desenvolupar en el marc del Conveni de Col-laboració per al foment
 
 reciclatge:
 
-5 de 6
 
-Codi Validació: 7N2S94SRNY4MLP9Y G2SRCRTTY / Verificació: https://elportdelaselva.eadministracio.cat/
-Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 5 de 6
 
 <!-- pàgina 6 -->
 
@@ -334,7 +322,4 @@ entre 35.000 i 50.000 30
 entre 50.000 i 100.000 35
 més de 100.000 40
 
-6 de 6
 
-Codi Validació: 7N2S94SRNY4MLP9Y G2SRCRTTY / Verificació: https://elportdelaselva.eadministracio.cat/
-Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 6 de 6

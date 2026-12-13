@@ -91,7 +91,6 @@ Boscos, passant pel paratge de la Solana del Fuster
 
 Plaça Major, I
 
-Tel/Fax (972) 136089 — 136037
 17869 Setcases (Girona)
 
 P-1720400-I
@@ -186,7 +185,6 @@ Ajuntament de Setcases
 
 Plaça Major, 1
 
-Tel/Fax (972) 136089 — 136037
 17869 Setcases (Girona)
 P-1720400-I
 
@@ -327,7 +325,6 @@ Quart.- Ratificar aquest decret a la propera sessió del ple que se celebri.
 
 gÈy Plaça Major, 1
 
-Tel/Fax (972) 136089 — 136037
 
 AR 17869 Setcases (Girona)
 sa
@@ -387,7 +384,6 @@ Per això, es proposa al ple l'adopció dels acords segiúents:
 <!-- pàgina 6 -->
 
 giy Plaça Major, 1
-Tel/Fax (972) 136089 — 136037
 
 ré 17869 Setcases (Girona)
 Ajuntament de Setcases El amODA
@@ -451,7 +447,6 @@ presents.
 
 Plaça Major, 1
 
-Tel/Fax (972) 136089 — 136037
 CD é 17869 Setcases (Girona)
 és Ajuntament de Setcases da
 - IvI1yIy. setcases.cat
@@ -508,7 +503,6 @@ pertanyen a l'àmbit de l'Alt Pirineu, Aran i Solsonès. Així mateix les condic
 <!-- pàgina 8 -->
 
 ès Plaça Major, 1
-Tel/Fax (972) 136089 — 136037
 
 17869 Setcases (Girona)
 
@@ -568,7 +562,6 @@ unanimitat dels membres assistents:
 
 Plaça Major, 1
 
-Tel/Fax (972) 136089 — 136037
 
 . 17869 Setcases (Girona)
 Ajuntament de Setcases Pa
@@ -627,7 +620,6 @@ veure afectada la seguretat de l'alumnat.
 <!-- pàgina 10 -->
 
 Plaça Major, 1
-Tel/Fax (972) 136089 — 136037
 
 Ajunta £ de Set es 17869 a Ó
 
@@ -685,7 +677,6 @@ Per tot això l'Ajuntament de Setcases ACORDA:
 
 Plaça Major, 1
 
-Tel/Fax (972) 136089 — 136037
 
 é 17869 Setcases (Girona)
 juntament de Setcases ma
@@ -741,7 +732,6 @@ utilització i gestió de l'energia, o el maneig sostenible dels sistemes forest
 
 Plaça Major, I
 
-Tel/Fax (972) 136089 — 136037
 
 b 17869 Setcases (Girona)
 Ajuntament de Setcases Ed
@@ -853,7 +843,6 @@ Sindicatura de Comptes el Compte General per mitjans telemàtics.
 
 Plaça Major, 1
 
-Tel/Fax (972) 136089 — 136037
 
 hd 17869 Setcases (Girona)
 Ajuntament de Setcases Fam
@@ -916,7 +905,6 @@ expliquen tot el procediment i les actuacions que realitzaran.
 <!-- pàgina 15 -->
 
 ig Plaça Major, I
-Tel/Fax (972) 136089 — 136037
 
 17869 Setcases (Girona)
 
@@ -940,7 +928,6 @@ Dionis Fajula Gou Amer
 <!-- pàgina 16 -->
 
 Plaça Major, I
-Tel/Fax (972) 136089 — 136037
 
 Ajuntament de Setcases ROS ra0400a
 
@@ -1017,7 +1004,6 @@ II. Aprovació del Compte General 2013
 
 Plaça Major, 1
 
-Tel/Fax (972) 136089 — 136037
 
 e 17869 Setcases (Girona)
 juntament de Setcases raa0ni
@@ -1077,7 +1063,6 @@ pel diàleg, per la defensa ferma d'uns objectius polítics clars, i que respon 
 
 Plaça Major, I
 
-Tel/Fax (972) 136089 — 136037
 
 . 17869 Setcases (Girona)
 Ajuntament de Setcases EL'non

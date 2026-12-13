@@ -49,7 +49,6 @@ Vist que l’informe tècnic justifica i motiva la concessió de la subvenció s
 _«PRIMER. Concedir de forma directa una subvenció nominativa a favor de l’Agrupació de Defensa Forestal (ADF) de Beuda, amb NIF núm. G17301185, d’import VINT MIL EUROS (20.000,00 €), per dur a terme actuacions de manteniment i millora dels camins inclosos en el Pla municipal de prevenció d’incendis forestals del municipi de Beuda, com a mesura de prevenció de riscos_ 
 
 ```
-3f431375-517a-4c30-881d-57acac139d7b
 ```
 
 <!-- pàgina 3 -->
@@ -76,7 +75,6 @@ _QUART. Ordenar el pagament anticipat del 100% de la subvenció (fase P), d’im
 4. L’article 22.1 de la LGS estableix que el procediment ordinari de concessió de subvencions es tramitarà en règim de concurrència competitiva. No obstant, l’apartat 2.a) del mateix article 22 disposa que es podran concedir de forma directa les subvencions previstes nominativament en els pressupostos de les entitats locals, en els termes recollits en els convenis i en la normativa reguladora d’aquestes subvencions. 
 
 ```
-3f431375-517a-4c30-881d-57acac139d7b
 ```
 
 <!-- pàgina 4 -->
@@ -109,7 +107,6 @@ En aquesta reunió hi haurà representants de l’ADF i de l’Ajuntament, entre
 El termini d’execució de l’actuació s’estableix, com a màxim, el 30 de juny de 2024. 
 
 ```
-3f431375-517a-4c30-881d-57acac139d7b
 ```
 
 <!-- pàgina 5 -->
@@ -150,7 +147,6 @@ L’Ajuntament de Beuda procedirà al reintegrament de la subvenció en els sup�
 El procediment per exigir el reintegrament serà el previst en el capítol II, del títol II, de la Llei 38/2003, de 17 de novembre, general de subvencions. Les quantitats a reintegrar tindran la consideració d’ingressos de dret públic, i seran el resultat d’aplicació per al cobrament d’allò establert al Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el text refós de la Llei reguladora de les hisendes locals, i normativa concordant, així com les Bases d’execució del pressupost municipal. Respecte la possibilitat de modificació o anul·lació de la subvenció, s’estarà al que disposa el Reial decret 887/2006, de 21 de juliol, pel qual s’aprova el Reglament de la Llei 38/2003, de 17 de novembre, de subvencions, i la normativa concordant. 
 
 ```
-3f431375-517a-4c30-881d-57acac139d7b
 ```
 
 <!-- pàgina 6 -->
@@ -185,7 +181,6 @@ El període de vigència d’aquest conveni s’estén des de la data de la seva
 **DESENA: MODIFICACIÓ I FINALITZACIÓ ANTICIPADA.** 
 
 ```
-3f431375-517a-4c30-881d-57acac139d7b
 ```
 
 <!-- pàgina 7 -->
@@ -218,7 +213,6 @@ Aquest conveni de col·laboració té naturalesa administrativa de conformitat a
 Mitjançant la signatura d’aquest conveni, les parts es comprometen a resoldre de comú acord les incidències que puguin sorgir. Les qüestions litigioses que sorgeixin entre les parts durant la seva execució se sotmetran a la jurisdicció contenciosa administrativa, conforme a allò que disposa la Llei 29/1998, de 13 de juliol, reguladora de la jurisdicció contenciosa administrativa. 
 
 ```
-3f431375-517a-4c30-881d-57acac139d7b
 ```
 
 <!-- pàgina 8 -->
@@ -229,6 +223,5 @@ DOCUMENT ÒRGAN EXPEDIENT CONV OFICINA ATENCIÓ CIUTADANA X2025000197 Codi Segur
 I perquè consti als efectes oportuns les parts signen electrònicament aquest conveni. **AJUNTAMENT DE BEUDA                        AGRUPACIÓ DE DEFENSA FORESTAL DE BEUDA** L’alcaldessa                                                                        El president Ester Torres Miralles                                                          Javier Maria Vicens Pedret 35112714V Digitally signed by JAVIER MARIA 35112714V JAVIER MARIA VICENS (R: G17301185) VICENS (R: Date: 2025.11.18 21:39:12 G17301185) +01'00' La secretària interventora                                                   El secretari Maria Puigdemont i Viñals                                                  Blai Garriga Plana GARRIGA Firmado digitalmente por GARRIGA PLANA PLANA BLAI - BLAI - 38870199S Fecha: 2025.11.18 38870199S 21:58:34 +01'00' 
 
 ```
-3f431375-517a-4c30-881d-57acac139d7b
 ```
 

@@ -41,7 +41,6 @@ Carrer Major, 5  -  25576 LLADORRE  -  Tel. 973623000  Fax. 973623052  -  ajunta
 |7. Aprovació, vigència i revisió del codi .................................................................................... 6|
 
 
-Carrer Major, 5  -  25576 LLADORRE  -  Tel. 973623000  Fax. 973623052  -  ajuntament@lladorre.ddl.net
 
 <!-- pàgina 3 -->
 
@@ -78,7 +77,6 @@ El present codi, en la seva condició d'instrument inspirador de l'actuació de 
 
 Les persones subjectes a l’àmbit d’aplicació d’aquest codi han d’actuar, en l’exercici de les seves funcions, d’acord amb els principis ètics següents: 
 
-Carrer Major, 5  -  25576 LLADORRE  -  Tel. 973623000  Fax. 973623052  -  ajuntament@lladorre.ddl.net
 
 <!-- pàgina 4 -->
 
@@ -117,7 +115,6 @@ Carrer Major, 5  -  25576 LLADORRE  -  Tel. 973623000  Fax. 973623052  -  ajunta
 
 - Desenvolupament d’una **cultura ètica** en l’organització de l’ens local, que incorpori el vessant ètic en el 
 
-Carrer Major, 5  -  25576 LLADORRE  -  Tel. 973623000  Fax. 973623052  -  ajuntament@lladorre.ddl.net
 
 <!-- pàgina 5 -->
 
@@ -147,7 +144,6 @@ Existeix **conflicte d’interessos** quan concorren interessos públics i priva
 
 - Acceptar només el **pagament de viatges,** desplaçaments i allotjaments per part d’altres administracions 
 
-Carrer Major, 5  -  25576 LLADORRE  -  Tel. 973623000  Fax. 973623052  -  ajuntament@lladorre.ddl.net
 
 <!-- pàgina 6 -->
 
@@ -176,7 +172,6 @@ públiques o d’entitats públiques dependents d’aquestes, universitats o ent
 
 El règim sancionador aplicable als alts càrrecs, en cas d’incompliment de les normes d’aquest codi, és el que 
 
-Carrer Major, 5  -  25576 LLADORRE  -  Tel. 973623000  Fax. 973623052  -  ajuntament@lladorre.ddl.net
 
 <!-- pàgina 7 -->
 
@@ -190,5 +185,4 @@ Aquest codi s’ha aprovat pel ple municipal i es mantindrà vigent mentre no se
 
 Lladorre, 28 de juliol de 2017. 
 
-Carrer Major, 5  -  25576 LLADORRE  -  Tel. 973623000  Fax. 973623052  -  ajuntament@lladorre.ddl.net
 

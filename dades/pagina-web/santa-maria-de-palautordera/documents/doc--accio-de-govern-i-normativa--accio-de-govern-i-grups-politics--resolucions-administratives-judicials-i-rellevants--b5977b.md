@@ -56,7 +56,6 @@ Pàgina 1 de 6
 
 <!-- pàgina 2 -->
 
-EXPEDIENT X2021001510 
 
 DOCUMENT SENTENC Codi Segur de Verificació: 45c1db25-502c-4670-b8a9-fb21b69e2099 Origen: Administració Identificador document original: ES_L01081000_2023_2423456 Data d'impressió: 03/11/2023 13:36:09 Pàgina 2 de 6 
 
@@ -85,9 +84,7 @@ c) La imputabilidad a la Administración demandada de la actividad, entendiéndo
 Doc. electrònic garantit amb signatura-e. Adreça web per verificar: Codi Segur de Verificació: https://ejcat.justicia.gencat.cat/IAP/consultaCSV.html P5X9IBO8UEB5O7GVSQ4D3ET6E1S9X66 Data i hora Signat per Raga Marimon, Montserrat; 04/10/2023 13:46 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 2 de 6
 
 <!-- pàgina 3 -->
 
@@ -95,7 +92,6 @@ Pàgina 2 de 6
 
 DOCUMENT SENTENC Codi Segur de Verificació: 45c1db25-502c-4670-b8a9-fb21b69e2099 Origen: Administració Identificador document original: ES_L01081000_2023_2423456 Data d'impressió: 03/11/2023 13:36:09 Pàgina 3 de 6 
 
-EXPEDIENT X2021001510 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -112,9 +108,7 @@ Afegint d´acord amb la sentencia de la mateixa Secció de 21 de juliol de 2006 
 Doc. electrònic garantit amb signatura-e. Adreça web per verificar: Codi Segur de Verificació: https://ejcat.justicia.gencat.cat/IAP/consultaCSV.html P5X9IBO8UEB5O7GVSQ4D3ET6E1S9X66 Data i hora Signat per Raga Marimon, Montserrat; 04/10/2023 13:46 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 3 de 6
 
 <!-- pàgina 4 -->
 
@@ -122,7 +116,6 @@ Pàgina 3 de 6
 
 DOCUMENT SENTENC Codi Segur de Verificació: 45c1db25-502c-4670-b8a9-fb21b69e2099 Origen: Administració Identificador document original: ES_L01081000_2023_2423456 Data d'impressió: 03/11/2023 13:36:09 Pàgina 4 de 6 
 
-EXPEDIENT X2021001510 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -145,15 +138,12 @@ Respecte als danys els mateixos queden acreditats amb la documentació aportada 
 Doc. electrònic garantit amb signatura-e. Adreça web per verificar: Codi Segur de Verificació: https://ejcat.justicia.gencat.cat/IAP/consultaCSV.html P5X9IBO8UEB5O7GVSQ4D3ET6E1S9X66 Data i hora Signat per Raga Marimon, Montserrat; 04/10/2023 13:46 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 4 de 6
 
 <!-- pàgina 5 -->
 
 DOCUMENT SENTENC Codi Segur de Verificació: 45c1db25-502c-4670-b8a9-fb21b69e2099 Origen: Administració Identificador document original: ES_L01081000_2023_2423456 Data d'impressió: 03/11/2023 13:36:09 Pàgina 5 de 6 
 
-EXPEDIENT X2021001510 
 
 ÒRGAN SECRETARIA SIGNATURES Cap signatura aplicada 
 
@@ -174,9 +164,7 @@ Notifiqueu aquesta resolució a les parts, i feu-los saber que contra la mateixa
 Doc. electrònic garantit amb signatura-e. Adreça web per verificar: Codi Segur de Verificació: https://ejcat.justicia.gencat.cat/IAP/consultaCSV.html P5X9IBO8UEB5O7GVSQ4D3ET6E1S9X66 Data i hora Signat per Raga Marimon, Montserrat; 04/10/2023 13:46 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 5 de 6
 
 <!-- pàgina 6 -->
 
@@ -184,7 +172,6 @@ Pàgina 5 de 6
 
 DOCUMENT SENTENC Codi Segur de Verificació: 45c1db25-502c-4670-b8a9-fb21b69e2099 Origen: Administració Identificador document original: ES_L01081000_2023_2423456 Data d'impressió: 03/11/2023 13:36:09 Pàgina 6 de 6 
 
-EXPEDIENT X2021001510 
 
 SIGNATURES Cap signatura aplicada 
 
@@ -192,7 +179,5 @@ SIGNATURES Cap signatura aplicada
 Doc. electrònic garantit amb signatura-e. Adreça web per verificar: Codi Segur de Verificació: https://ejcat.justicia.gencat.cat/IAP/consultaCSV.html P5X9IBO8UEB5O7GVSQ4D3ET6E1S9X66 Data i hora Signat per Raga Marimon, Montserrat; 04/10/2023 13:46 
 
 
-Administració de justícia a Catalunya **·** Administración de Justicia en Cataluña 
 
-Pàgina 6 de 6
 

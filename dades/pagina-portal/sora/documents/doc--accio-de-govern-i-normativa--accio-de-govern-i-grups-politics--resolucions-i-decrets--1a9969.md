@@ -71,11 +71,9 @@ Sora, a la data i hora que queden enregistrades a la diligència de signatura el
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS Núm.: **2025/108** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/108_Decret aprovació nòmina de maig de 2025_23052025** 
 
 ESTAT 
 
@@ -89,7 +87,6 @@ SIGNATURES
 
 - 1.- Bonell Lopez, Arnau, Secretari/a-Interventor/a, de Ajuntament de Sora. Signat 23/05/2025 10:58 
 
-2.- Isern Casaramona, Josep Maria, Alcalde/essa, de Ajuntament de Sora. Signat 23/05/2025 20:29 
 
 
 **Ajuntament de Sora** 
@@ -99,11 +96,9 @@ SIGNATURES
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS Núm.: **2025/108** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/108_Decret aprovació nòmina de maig de 2025_23052025** 
 
 ESTAT 
 
@@ -117,7 +112,6 @@ SIGNATURES
 
 - 1.- Bonell Lopez, Arnau, Secretari/a-Interventor/a, de Ajuntament de Sora. Signat 23/05/2025 10:58 
 
-2.- Isern Casaramona, Josep Maria, Alcalde/essa, de Ajuntament de Sora. Signat 23/05/2025 20:29 
 
 
 **Ajuntament de Sora** 
@@ -127,11 +121,9 @@ SIGNATURES
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS Núm.: **2025/108** 
 
 **DOCUMENT** 
 
-DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2025/108_Decret aprovació nòmina de maig de 2025_23052025** 
 
 ESTAT 
 
@@ -145,7 +137,6 @@ SIGNATURES
 
 - 1.- Bonell Lopez, Arnau, Secretari/a-Interventor/a, de Ajuntament de Sora. Signat 23/05/2025 10:58 
 
-2.- Isern Casaramona, Josep Maria, Alcalde/essa, de Ajuntament de Sora. Signat 23/05/2025 20:29 
 
 
 **Ajuntament de Sora** 

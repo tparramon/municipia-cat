@@ -91,9 +91,7 @@ _Pàg.:_
 
 **Ajuntament de Centelles** 
 
-_Data obtenció:_ 12 / 08 / 2020 
 
-Període des d 01/01/2019 
 
 fins 
 
@@ -163,9 +161,7 @@ _Pàg.:_ 2
 
 **Ajuntament de Centelles** 
 
-_Data obtenció:_ 12 / 08 / 2020 
 
-Període des d 01/01/2019 
 
 fins 
 
@@ -229,7 +225,6 @@ Exercici **2019**
 |B64769110|LIQUID DISSENY I CONSTRUCCIÓ DE PISCINES, S.L.|D|20.412,47|
 
 
-_Pàg.:_ 
 
 3
 
@@ -237,9 +232,7 @@ _Pàg.:_
 
 **Ajuntament de Centelles** 
 
-_Data obtenció:_ 12 / 08 / 2020 
 
-Període des d 01/01/2019 
 
 fins 
 
@@ -305,13 +298,10 @@ Exercici **2019**
 
 4 
 
-_Pàg.:_
 
 <!-- pàgina 5 -->
 
-_Data obtenció:_ 12 / 08 / 2020 
 
-Període des d 01/01/2019 
 
 fins 31/12/2019 
 

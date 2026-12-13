@@ -85,7 +85,6 @@ MESA :U   CASERES
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 3 -->
 
@@ -123,7 +122,6 @@ Comunicar aquest acord a la Junta Electoral de Zona, mitjançant certificat acre
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 4 -->
 
@@ -153,7 +151,6 @@ La jurisprudència del Tribunal Suprem ha entès que esdevé també indefinit no
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 5 -->
 
@@ -187,7 +184,6 @@ La Disposició addicional 15a del Reial Decret Legislatiu 1/1995, de 24 de març
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 6 -->
 
@@ -221,7 +217,6 @@ Els seus contractes laborals temporals s'han anat concatenant, per aquest motiu 
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 7 -->
 
@@ -255,7 +250,6 @@ Es dona compte del decret d’alcaldia núm. 14/2016 d’11 de març aprovant la
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 8 -->
 
@@ -303,7 +297,6 @@ TOTAL DE CREDITORS<sup>6</sup> PENDENTS DE PAGAMENT: 146.600,21
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 9 -->
 
@@ -339,7 +332,6 @@ TOTAL DE DEUTORS<sup>7</sup> PENDENTS DE COBRAMENT: 166.574,33
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 10 -->
 
@@ -389,7 +381,6 @@ L'article 11.4 de la LOEPSF estableix que les corporacions locals han de manteni
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 11 -->
 
@@ -438,7 +429,6 @@ A fi de determinar si l'entitat local, en termes consolidats, compleix amb la Re
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 12 -->
 
@@ -473,7 +463,6 @@ Aquest resultat el compararem amb l'obtingut en la liquidació del 2014 a la qua
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 13 -->
 
@@ -512,7 +501,6 @@ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887   
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 14 -->
 
@@ -554,7 +542,6 @@ El PMP del tercer trimestre informat al MINHAP ha estat de –24,61 dies. El del
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 15 -->
 
@@ -584,7 +571,6 @@ RESOLC:
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 16 -->
 
@@ -618,7 +604,6 @@ Vist que es va requerir al licitador que va presentar l'oferta econòmicament m�
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 17 -->
 
@@ -652,7 +637,6 @@ Atès que durant la licitació es van presentar les proposicions que consten en 
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 18 -->
 
@@ -680,7 +664,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 19 -->
 
@@ -712,7 +695,6 @@ TERCER. Notificar i requerir al Sr. S.V. P. amb DNI.... 008P  licitador que ha p
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 20 -->
 
@@ -750,7 +732,6 @@ Alternativament i de forma potestativa, es pot interposar recurs de reposició d
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 21 -->
 
@@ -784,7 +765,6 @@ De conformitat amb l’article 21.1.h) de la Llei 7/1985, de 2 d’abril, de bas
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 22 -->
 
@@ -818,7 +798,6 @@ El termini de la concessió serà un període de 20 anys prorrogables fins a 50 
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 23 -->
 
@@ -866,7 +845,6 @@ Cinquè.- En el supòsit que en el termini atorgat no es presentin al·legacions
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 24 -->
 
@@ -902,7 +880,6 @@ Es proposa i s’acorda :
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 25 -->
 
@@ -950,7 +927,6 @@ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887   
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 26 -->
 
@@ -1001,7 +977,6 @@ El passat dia 12 de maig de 2016, es va publicar al DOGC (núm. 7119), RESOLUCI�
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 27 -->
 
@@ -1039,7 +1014,6 @@ Per tots aquest motius, el grup TSC-AM proposa els següents:
 
 _____________________________________________________________________ Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 28 -->
 
@@ -1071,7 +1045,6 @@ Antecedents:
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)
 
 <!-- pàgina 29 -->
 
@@ -1103,4 +1076,3 @@ Firmado digitalmente por CPISR-1 C Joan CPISR-1 C Manel Palau González Nombre d
 
 Pl. d’Espanya, 4             Tel. 977 431 909               Fax 977 431 887       aj.caseres@altanet.org 
 
-43787 – CASERES (Terra Alta)

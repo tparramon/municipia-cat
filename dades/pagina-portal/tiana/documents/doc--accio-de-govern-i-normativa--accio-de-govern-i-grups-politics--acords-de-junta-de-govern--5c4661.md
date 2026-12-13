@@ -40,7 +40,6 @@ JGL010223
 
 <!-- pàgina 2 -->
 
-JGL010223 
 
 **<mark>L'AJUT DE LA DIPUTACIÓ DE BARCELONA CONSISTENT EN L'ESTUDI DE DEFINICIÓ ESTRATÈGICA DE CONNECTIVITAT DE LA XARXA DE VIDEOVIGILÀNCIA.</mark>** 
 
@@ -75,7 +74,6 @@ JGL010223
 
 <!-- pàgina 3 -->
 
-JGL010223 
 
 # **<mark>Antecedents de fet</mark>** 
 
@@ -107,7 +105,6 @@ JGL010223
 
 <!-- pàgina 4 -->
 
-JGL010223 
 
 <mark>292,56 euros + 21% d’IVA: 61,44 euros), a favor de Peres Sports SL, amb CIF B61721643, amb càrrec a l’aplicació pressupostària de despesa 132016200  “Formació policia local “, del vigent pressupost.</mark> 
 
@@ -136,7 +133,6 @@ JGL010223
 
 <!-- pàgina 5 -->
 
-JGL010223 
 
 <mark>3.- Donar trasllat d’aquest acord a l’Organisme de Gestió Tributària.</mark> 
 
@@ -164,7 +160,6 @@ JGL010223
 
 <!-- pàgina 6 -->
 
-JGL010223 
 
 <mark>Vist l'acord de Junta de Govern Local de data 15 de desembre de 2021 d'acceptació de l'Ajut de la Diputació de Barcelona consistent en la realització de l'estudi de definició estratègica de connectivitat de la Xarxa de Videovigilància.</mark> 
 
@@ -186,7 +181,6 @@ JGL010223
 
 <!-- pàgina 7 -->
 
-JGL010223 
 
 # **<mark>7.- EXPEDIENT 207/2023. DESPESA ESPECTACLE BAMBOLINES MES DE FEBRER.</mark>** 
 
@@ -218,7 +212,6 @@ JGL010223
 
 <!-- pàgina 8 -->
 
-JGL010223 
 
 <mark>en data 25 de gener de 2023 amb referència 2023-E-RC-436.</mark> 
 
@@ -254,7 +247,6 @@ JGL010223
 
 <!-- pàgina 9 -->
 
-JGL010223 
 
 <mark>general aplicació, i en exercici de les atribucions delegades per decret d’alcaldia 155/2022, de 25 d’abril, que  atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -282,7 +274,6 @@ JGL010223
 
 <!-- pàgina 10 -->
 
-JGL010223 
 
 <mark>Vist l’informe d’adjudicació de contractació menor de data 27/01/23, obrant a l’expedient.</mark> 
 
@@ -308,7 +299,6 @@ JGL010223
 
 <!-- pàgina 11 -->
 
-JGL010223 
 
 **<mark>Tercer.</mark>** <mark>Notificar a l’interessat amb el peu de recurs que correspongui.</mark> 
 
@@ -338,7 +328,6 @@ JGL010223
 
 <!-- pàgina 12 -->
 
-JGL010223 
 
 <mark>En conseqüència, la Junta de Govern Local</mark> 
 

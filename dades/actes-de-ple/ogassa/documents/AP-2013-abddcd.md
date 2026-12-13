@@ -79,7 +79,6 @@ N.LF. P17.11900 -1
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Ripotès)
 
 8.Proposta d'aprovació del Conveni entre la Diputació de Girona i l'Ajuntament
@@ -127,14 +126,12 @@ per increment de les tasques habituals.
 e Decret de data 4-07-13 de baixa temporal del padró d'un rebut
 corresponent a un nínxol.
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassaàddgi.cal
 
 N.LF. P17.11900 - I
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Ripotès)
 
 Decret de data 10-07-13 d'atorgament d'una llicència de primera Ocupació
@@ -176,13 +173,11 @@ Festa de Santa Bàrbara.
 Decret de data 26-08-13 d'autorització d'instal-lació d'una atracció per la
 Trobada de Boletaires.
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassadddgi.cat
 N.LF. P17,11900 - 1
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Ripolès)
 
 Decret de data 2-09-13 d'autorització de devolució d'un aval corresponent
@@ -228,14 +223,12 @@ DL
 
 DECRET DE L'ALCALDIA
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassaòddgi.cat
 
 N.LF. P17,11900 -I
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Ripollès)
 
 Atès que cal dur a terme les obres de condicionament de la Font Gran, degut al
@@ -285,7 +278,6 @@ N.LF. P17.11800 - 1
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Ripolès)
 
 és 93
@@ -332,14 +324,12 @@ d'Acció d'Energia Sostenible (PAES) del municipi d'Ogassa.
 Es sotmet la proposta a votació i s'aprova per quatre vots a favor, que
 representen la unanimitat dels membres presents-
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassa(dddgi.cat
 
 N.LF. P17.11900 - 1
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Ripollès)
 
 3.3. DECRET DE 22/08/13 DE SOL:-LICITUD A LA DIPUTACIÓ DE
@@ -385,13 +375,11 @@ celebri.
 
 Es proposa al Ple,
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassaèddgi.cat
 N.LF. P17.11900 -1
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Riporès)
 
 Primer.- Ratificar el Decret de data 22/08/13 de sol-licitud de subvenció a la
@@ -436,13 +424,11 @@ Segon.- Sol'licitar al Departament de Benestar Social i Família una subvenció 
 2.000 € de l'import del Projecte d'Activitats 2013, redactat pel tècnic compartit
 de joventut, el senyor Eudald Hueso i Guimerà.
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassadddgi.cat
 N.LF. P17.11900 -Í
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT
 17861 D OGASSA (Ripollès)
 
 Tercer.- Ratificar el present Decret en la propera sessió que el Ple celebri.
@@ -487,14 +473,12 @@ EXERCICI 2014
 
 Es congelen de moment a l'espera de l'IBI.
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassaGòddgi.cat
 
 N.LF. P17.11900 - 1
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Ripolès)
 
 Es sotmet la proposta a votació i s'aprova per quatre vots a favor, que
@@ -533,14 +517,12 @@ A. OPERACIONS CORRENTS
 1 REMUNERACIONS DEL PERSONAL 95.000,00
 2 COMPRA DE BÉNS CORRENTS I SERVEIS 158.800,00
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassa(dddgi.cat
 
 NF. P17,11900 - I
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Ripollès)
 
 3 INTERESSOS 10.900,00
@@ -576,14 +558,12 @@ A. OPERACIONS CORRENTS
 3 INTERESSOS 5.000,00
 4 TRANSFERÈNCIES CORRENTS 0,00
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 
 E.mail: ogassabddgi.cat
 N.LF. P17.11900 -1
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Ripolès)
 
 : B. OPERACIONS DE CAPITAL
@@ -619,14 +599,12 @@ I REMUNERACIONS DEL PERSONAL 95.000,00
 3 INTERESSOS 15.900,00
 4 TRANSFERÈNCIES CORRENTS 37.000,00
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassaoddgi.cat
 
 NF. P17.11900 - I
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT
 17661 D'OGASSA (Ripollès)
 
 : B. OPERACIONS DE CAPITAL
@@ -653,14 +631,12 @@ PLACES S
 - PERSONAL MANTENIMENT — OFICIAL 2A. 2 0 C2
 - PERSONAL NETEJA l l E
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 
 E.mail: ogassa(dddgi.cat
 N.LF. P17.11900 -1
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Ripolès)
 
 - TOTAL —Ò— PLANTILLA — PERSONAL 4 2
@@ -697,14 +673,12 @@ DEL POLÍGON 1 DEL CADASTRE DE FINQUES RÚSTIQUES DEL
 MUNICIPI D'OGASSA, PER A LA CONSTITUCIÓ D'UNA RESERVA
 FORESTAL
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassabddgi.cat
 
 NF, P17.11900 - 1
 
 <!-- pàgina 15 -->
 
-AJUNTAMENT
 17861 D'OGASSA (pipotès)
 
 Atès que l'Ajuntament d'Ogassa és propietari de la finca "Comuns d'Ogassa",
@@ -748,14 +722,12 @@ Atès que l'Ajuntament d'Ogassa és propietari de la finca "Comuns d'Ogassa" en
 la que té previst realitzar un aprofitament silvícola autoritzat o ordenat d'acord
 amb el que disposa l'instrument d'ordenació forestal de la finca,
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassadddgi.cat
 
 N.LF. P17,11900 -I
 
 <!-- pàgina 16 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Ripotès
 
 Atès que l'Ajuntament d'Ogassa té concedida una subvenció per la Diputació de
@@ -800,14 +772,12 @@ província de Girona i de la pertinença d'aquest municipi,
 
 Es proposa al Ple l'adopció dels segients acords:
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassaCoddgi.cat
 
 N.LF. P17.11900 - Í
 
 <!-- pàgina 17 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Ripollès)
 
 Primer.- Aprovar els Plecs de Condicions tècniques i de condicions
@@ -850,14 +820,12 @@ publicació d'anunci sobre l'aprovació definitiva del PAES d'Ogassa.
 Tercer.- Comunicar la present resolució a la Diputació de Girona, pel seu
 coneixement i als efectes adients.
 
-Av. de les Mines, 183 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassadddgi.cat
 
 N.LF P17,11900 -1
 
 <!-- pàgina 18 -->
 
-AJUNTAMENT
 17861 D'OGASSA (fipotès)
 
 Es sotmet la proposta a votació i s'aprova per quatre vots a favor, que
@@ -900,13 +868,11 @@ necessitat de prendre cap altre acord exprés.
 Tercer.- Notificar els presents acords als interessats, als efectes previstos a
 l'apartat anterior.
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassadddgi.cat
 N.LF. Pi7.11900 -1
 
 <!-- pàgina 19 -->
 
-AJUNTAMENT
 17061 D'OGASSA (Ripollès)
 
 Es sotmet la proposta a votació i s'aprova per quatre vots a favor, que
@@ -950,13 +916,11 @@ reunions periòdiques amb l'ajuntament per tenir-ne coneixement de la situació.
 En data 24 de setembre de 2013 l'educadora social i la treballadora social
 elaboren un informe on deixen constància dels esmentats fets i proposen a
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassaQdddgi.cat
 N.LE P17.11900 -1
 
 <!-- pàgina 20 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Ripollès)
 
 l'ajuntament que cedeixi un pis en arrendament al senyor A.C.I., condicionat a
@@ -1003,13 +967,11 @@ Es sotmet la proposta a votació i s'aprova per quatre vots a favor, que
 representen la unanimitat dels membres presents i la majoria absoluta dels
 membres de dret de la Corporació.
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassaòddgi.cat
 N.LF. P17,11900-1
 
 <!-- pàgina 21 -->
 
-AJUNTAMENT
 17861 D 'OG ASSA (Ripollès)
 
 I4.ACORD DE NO CELEBRACIÓ DE LA SESSIÓ PLENÀRIA
@@ -1053,14 +1015,12 @@ ascendeixen a uns 12.000 € i les del carrer a uns 9.000 €. S'haurà d'estudi
 possibles contribucions especials de la part del carrer que es podran exigir als
 veins.
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassalòddgi.cat
 
 N.LF. P17.11900 -1
 
 <!-- pàgina 22 -->
 
-AJUNTAMENT
 17861 D'OGASSA (Riporès)
 
 15.4.Caldera: el senyor alcalde informa que ha vingut una empresa especialitzada
@@ -1091,6 +1051,5 @@ dd
 
 Míriam Garea i Gil
 
-Av. de les Mines, 13 - Telèfon 972 72 03 80 - Fax 972 72 13 15 - 17861 OGASSA
 E.mail: ogassaQoddgi.cat
 N.LF. P17.11900 - I

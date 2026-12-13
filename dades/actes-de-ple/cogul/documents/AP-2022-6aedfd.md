@@ -47,7 +47,6 @@ Plaça de la Vila, 4 · 25152 El Cogul (Les Garrigues) · tel. 973 12 03 67 · a
 
 <!-- pàgina 2 -->
 
-AJUNTAMENT DEL COGUL 
 
 l’ordre del dia, l’Alcaldessa es dirigeix als presents exposant la necessitat d’incloure els següents punts d’urgència: 
 
@@ -75,11 +74,9 @@ Un cop comprovada l’assistència del nombre suficient de membres per a la vàl
 
 Per providència  de l’Alcaldia de 10 de juny de 2022 s’inicia l’expedient per a l’aprovació de la modificació de crèdit mitjançant  crèdit extraordinari, finançat amb nous ingressos recaptats sobre els totals previstos en el pressupost corrent i utilització del romanent de tresoreria per a despeses generals per a poder atendre les despeses que es detallen a continuació, per a les quals la consignació és insuficient o no n’hi ha en el pressupost ordinari actual, amb subjecció a les disposicions vigents. 
 
-Plaça de la Vila, 4 · 25152 El Cogul (Les Garrigues) · tel. 973 12 03 67 · ajuntament@cogul.cat
 
 <!-- pàgina 3 -->
 
-AJUNTAMENT DEL COGUL 
 
 # 2/ Crèdit extraordinari 
 
@@ -118,11 +115,9 @@ Atès la certificació emesa per la tècnic Aurora Santallusia Fontova correspon
 
 - Import de l’actuació: 29.105,88  euros 
 
-Plaça de la Vila, 4 · 25152 El Cogul (Les Garrigues) · tel. 973 12 03 67 · ajuntament@cogul.cat
 
 <!-- pàgina 4 -->
 
-AJUNTAMENT DEL COGUL 
 
 - Import de la certificació: 29.105,88  euros 
 
@@ -160,11 +155,9 @@ _1.5 Elaborada la liquidació del pressupost de l'exercici 2021 a 31 de desembre
 
 ## **_1.5.1. Pressupost de despeses:_** 
 
-Plaça de la Vila, 4 · 25152 El Cogul (Les Garrigues) · tel. 973 12 03 67 · ajuntament@cogul.cat
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DEL COGUL 
 
 |**1. Exercici en curs:**||
 |---|---|
@@ -187,11 +180,9 @@ AJUNTAMENT DEL COGUL
 
 ## **_1.5.2. Pressupost d’ingressos:_** 
 
-Plaça de la Vila, 4 · 25152 El Cogul (Les Garrigues) · tel. 973 12 03 67 · ajuntament@cogul.cat
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DEL COGUL 
 
 |**1. Exercici en curs:**||
 |---|---|
@@ -232,11 +223,9 @@ AJUNTAMENT DEL COGUL
 
 ## **_1.5.4. Romanent de tresoreria:_** 
 
-Plaça de la Vila, 4 · 25152 El Cogul (Les Garrigues) · tel. 973 12 03 67 · ajuntament@cogul.cat
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DEL COGUL 
 
 Exercici Comptable: 2021 
 
@@ -282,11 +271,9 @@ _Aquests crèdits d’incorporació voluntària s’incorporaran, si existeixen 
 |_-Anualitat teòrica_|_12.000,00_|
 
 
-Plaça de la Vila, 4 · 25152 El Cogul (Les Garrigues) · tel. 973 12 03 67 · ajuntament@cogul.cat
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DEL COGUL 
 
 ## **_ESTALVI NET_** 
 
@@ -326,11 +313,9 @@ _A fi de determinar si l'entitat local, en termes consolidats, compleix amb la R
 
 _La despesa computable de l'exercici 2020 serà la no financera,  exclosos els interessos del deute, la part de la despesa finançada amb fons finalistes procedents d’Administracions Públiques i transferències vinculades als sistemes de finançament de les Corporacions Locals, les inversions financerament sostenibles finançades amb superàvit de la liquidació del 2020 i, si escau, aplicarem els ajustos que estableix la tercera edició de la “Guia per la determinació de la Regla de la despesa de l’article 12 de la Llei 2/2012 Orgànica d’estabilitat pressupostària i sostenibilitat financera per a les Corporacions Locals”, de la IGAE._ 
 
-Plaça de la Vila, 4 · 25152 El Cogul (Les Garrigues) · tel. 973 12 03 67 · ajuntament@cogul.cat
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DEL COGUL 
 
 _Aquest resultat el compararem amb l' obtingut en la liquidació del 2020, d’ acord amb l’ acord del congrés dels Diputats de 20/10/2020, s’ han suspès els objectius d’ estabilitat 2021-2023 que es van aprovar el Govern el 11/02/2020, ja que aquests queden absolutament desvirtuats a causa de l’ impacte de l’ emergència sanitària provoca pel COVID-19. Pel principi de prudència_ _<u>es parteix d’ una taxa de creixement del PIB del 0,00 %.</u>_ 
 
@@ -370,11 +355,9 @@ _Aquest resultat el compararem amb l' obtingut en la liquidació del 2020, d’ 
 |**_a) LÍMIT DE LA REGLA DE LA DESPESA (EX. n-1) (4)_**|**_174.468,20_**||
 
 
-Plaça de la Vila, 4 · 25152 El Cogul (Les Garrigues) · tel. 973 12 03 67 · ajuntament@cogul.cat
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DEL COGUL 
 
 |**_b) TOTAL DESPESA COMPUTABLE  (Exercici n) (5)_**|**_193.069,82_**|
 |---|---|
@@ -420,11 +403,9 @@ _Els drets pendents de cobrament i les obligacions pendents de pagament el 31 de
 
 _El resultat pressupostari de l’exercici_ 
 
-Plaça de la Vila, 4 · 25152 El Cogul (Les Garrigues) · tel. 973 12 03 67 · ajuntament@cogul.cat
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DEL COGUL 
 
 ## _Els romanents de crèdit_ 
 
@@ -450,11 +431,9 @@ _<u>Segon- Donar compte al Ple de l’aprovació de la liquidació en la primera
 
 _<u>Tercer-</u> Trametre la liquidació al Departament de Governació de la Generalitat de Catalunya i al Ministeri d’Hisenda i Administracions Públiques._ 
 
-Plaça de la Vila, 4 · 25152 El Cogul (Les Garrigues) · tel. 973 12 03 67 · ajuntament@cogul.cat
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT DEL COGUL 
 
 El ple és dona per assabentat. 
 
@@ -462,4 +441,3 @@ No havent-hi més intervencions i sense més assumptes a tractar, l’alcalde ai
 
 La secretària-interventora, Vist i plau L’alcaldessa, Digitally signed by Ester Sonia Lorenzo Ester Sonia Lorenzo 46132936L ANNA Digitally signed by Bermejo - DNI TORRES 46132936L ANNA Bermejo - DNI FERNANDEZ (R: TORRES FERNANDEZ 43741050H (SIG) 43741050H (SIG) P2509100J) (R: P2509100J) Ester Sonia Lorenzo Bermejo Anna Torres Fernández 
 
-Plaça de la Vila, 4 · 25152 El Cogul (Les Garrigues) · tel. 973 12 03 67 · ajuntament@cogul.cat

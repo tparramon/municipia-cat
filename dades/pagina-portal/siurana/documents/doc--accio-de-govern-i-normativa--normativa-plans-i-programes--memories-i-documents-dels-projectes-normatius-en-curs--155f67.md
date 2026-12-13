@@ -49,7 +49,6 @@ Mitjançant la instància genèrica que es troba a la Seu Electrònica de la web
 
 DOCUMENT ANUNCI Codi Segur de Verificació: 34a4590e-d3ba-432d-bdb8-4029d1326956 Origen: Administració Identificador document original: ES_L01170524_2025_29738407 Data d'impressió: 12/02/2025 09:00:38 Pàgina 2 de 4 
 
-EXPEDIENT X2023000258 
 
 ÒRGAN SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- Pere Costa Juanola (TCAT) (Alcalde), 12/02/2025 08:09 
 
@@ -80,7 +79,6 @@ Regular la contraprestació que els subjectes passius hauran de satisfer pel ser
 
 <!-- pàgina 3 -->
 
-EXPEDIENT X2023000258 
 
 DOCUMENT ÒRGAN ANUNCI SECRETARIA GENERAL I INTERVENCIÓ Codi Segur de Verificació: 34a4590e-d3ba-432d-bdb8-4029d1326956 SIGNATURES Origen: Administració 1.- Pere Costa Juanola (TCAT) (Alcalde), 12/02/2025 08:09 Identificador document original: ES_L01170524_2025_29738407 Data d'impressió: 12/02/2025 09:00:38 Pàgina 3 de 4 
 

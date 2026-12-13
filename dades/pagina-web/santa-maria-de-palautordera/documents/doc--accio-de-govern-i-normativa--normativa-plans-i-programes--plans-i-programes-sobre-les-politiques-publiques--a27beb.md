@@ -35,7 +35,6 @@ Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 3 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **INDEX (Volum I)** 
 
@@ -79,13 +78,11 @@ Pla director d’equipaments de Santa Maria de Palautordera
 
 #### ANNEX 5. FITXES DE L’INVENTARI D’EQUIPAMENTS, SOLARS I RESERVES 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 2
 
 <!-- pàgina 4 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **OBJECTIUS I METOLOGIA DEL TREBALL** 
 
@@ -107,13 +104,11 @@ A partir de les diferents variables que incideixen en el treball com són les pr
 
 En una tercera fase es definiran les propostes i la priorització temporal, tenint en compte el model de municipi, l’estructura territorial, els criteris propis de les diferents tipologies d’equipaments, la disponibilitat de sòl o edificis i les possibilitats d’inversió i gestió municipal. Una vegada plantejades les diferents alternatives i definit el pla d’actuació, es traslladaran les repercussions econòmiques derivades de les actuacions i el seu impacte al pla d’inversió que ha de planificar les inversions per als propers 10 anys. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 3
 
 <!-- pàgina 5 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **I. ANÀLISI I DIAGNOSI** 
 
@@ -130,13 +125,11 @@ Una de les particularitats principals de Santa Maria de Palautordera és la gran
 
 Pel que fa a les infraestructures de comunicacions trobem, en direcció est-oest l’autopista AP-7 i la carretera de Granollers a Girona C-35 al límit sud del terme municipal i la línia de ferrocarril que creua el terme també en direcció est-oest. En direcció nord-sud trobem la carretera BV-5301 d’accés a Palautordera que segueix fins al Montseny i la carretera local que va de Palautordera a Sant Celoni. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 4
 
 <!-- pàgina 6 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Els diferents nuclis es poden veure a la imatge de la pàgina següent i presenten unes característiques diferenciades. 
 
@@ -147,13 +140,11 @@ Els diferents nuclis es poden veure a la imatge de la pàgina següent i present
 
 **Pla d’en Sala:** Es localitza al sud-oest del nucli de Santa Maria a l’esquerra de la carretera d’accés i es va originar a principis del segle XX amb la construcció de 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 5
 
 <!-- pàgina 7 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 cases d’estiueig, cap als anys 70 es va començar a urbanitzar i després de diverses fases de creixement a hores d’ara està consolidat com un nucli residencial. 
 
@@ -175,13 +166,11 @@ El municipi va patir a inicis del segle XX un increment notable de la població,
 
 A banda dels nuclis descrits anteriorment, existeixen també altres nuclis més petits que són Can Barceló, Can Ram i Trentapasses. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 6
 
 <!-- pàgina 8 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 La tipologia d’habitatges al municipi és majoritàriament unifamiliar de baixa densitat amb una distribució en el territori molt extensiva. Pel que fa a la distribució de llars, segons dades del cens del 2001, dos terços del parc eren habitatges principals mentre que gairebé un terç eren habitatges secundaris o vacants. Aquesta proporció ha variat significativament els darrers anys com a conseqüència de la conversió de segones residències a llar habitual. El proper cens del 2011, actualment en fase d’elaboració, permetrà obtenir aquesta informació detallada. 
 
@@ -199,13 +188,11 @@ Pel que fa a les **estratègies urbanes,** el PTMB assigna a Santa Maria l’est
 
 Per a la definició d’aquestes estratègies de creixement, el Pla distingeix entre les estratègies pels continus urbans intermunicipals de Sant Esteve i Santa Maria de Palautordera (creixement moderat) i les estratègies per als nuclis i àrees residencials especialitzades, que són aquelles que no es troben significativament incloses en continus urbans (reducció). 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 7
 
 <!-- pàgina 9 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 <!-- Start of picture text -->
@@ -221,13 +208,11 @@ El Pla estructura aquest model territorial en base a les capacitats d’articula
 
 El municipi de Santa Maria de Palautordera ha aprovat definitivament el Pla d’Ordenació Urbanística en data 27 de gener de 2011, aquest planejament revisa l’anterior Pla General d’Ordenació Urbana aprovat el juliol de 1981 i resta pendent segons l’informe de la Comissió Territorial d’Urbanisme de Barcelona la redacció del text refós que incorpori les prescripcions del citat informe. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 8
 
 <!-- pàgina 10 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 De l’anàlisi del planejament vigent se’n desprèn que, les línies estratègiques del nou POUM s’orienten cap a un creixement compacte que eviti l’ocupació extensiva de sòl, amb un total de sòl urbanitzable que suposa el 9,47% respecte del sòl urbà actual i que se situa principalment a l’entorn del nucli de Santa Maria i del nucli de Moixerigues. 
 
@@ -268,13 +253,11 @@ Font: Elaboració pròpia a partir de les dades del POUM
 
 El Pla opta per un creixement moderat en sintonia amb les determinacions del Pla Territorial Metropolità de Barcelona i planteja un seguit de línies estratègiques amb l’objectiu d’aconseguir un municipi amb un model de creixement que regeneri els teixits interns actuals, compacti els creixements proposats, diversifiqui els usos i les activitats, interrelacioni el municipi amb el paisatge rural, aprofiti la situació de Santa Maria de Palautordera dins la comarca, potenciï el completament dels sectors industrials i activi polítiques públiques de gestió del sòl i de l’habitatge. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 9
 
 <!-- pàgina 11 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ##### **Creixements residencials i noves reserves d’equipaments previstes al POUM** 
 
@@ -283,13 +266,11 @@ Pel que fa al sistema d’equipaments públics, el POUM detecta una menor quanti
 
 Les línies estratègiques que tenen relació amb la planificació dels equipaments del municipi, incideixen fonamentalment en la voluntat de consolidar les zones d’atracció del nucli de Santa Maria de Palautordera – Pla d’en Sala i el Parc del Reguissol, conservar el patrimoni arquitectònic, natural i cultural del municipi i crear una xarxa d’equipaments que es relacioni amb el sistema d’espais lliures alhora que s’adapti a les necessitats socials de la població. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 10
 
 <!-- pàgina 12 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 El nou POUM diferencia els següents usos per al sistema d’equipaments comunitaris: 
 
@@ -319,13 +300,11 @@ En relació amb el PMU del nucli antic, el pla defineix els principals eixos cí
 
 Per altra banda, el Pla especial de béns d’interès arquitectònic, natural i cultural que s’ha aprovat recentment, estableix diferents nivells de protecció als edificis considerats de valor arquitectònic per tal de regular la preservació i manteniment del patrimoni del municipi. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 11
 
 <!-- pàgina 13 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 <!-- Start of picture text -->
@@ -345,13 +324,11 @@ Santa Maria de Palautordera tenia l’any 1991, 4.979 habitants, el 2001 6.561, 
 |Font: Idescat|||||||||||
 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 12
 
 <!-- pàgina 14 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Entre el període 2001-2010 el creixement poblacional ha estat, de mitjana, de 273 habitants per any, això és un 2,7% anual. Cal destacar, però, que aquest creixement no ha estat constant sinó que ha experimentat oscil·lacions importants entre els diferents anys, amb un repunt màxim el 2002-2003 i, tot i que més moderat, el 2007-2008. Ambtot, des del 2001 el ritme de creixement ha anat disminuint paulatinament, tant en el municipi com també a la resta de la comarca del Vallès Oriental i en el conjunt de l’àmbit metropolità. Tot i així, i a diferència dels dos àmbits territorials mencionats en què els últims dos anys (2009 i 2010) el ritme de creixement ha baixat fins al voltant del 0,5%, a Santa Maria de Palautordera el creixement poblacional s’ha mantingut estable al voltant del 3%, sent per tant significativament elevat. 
 
@@ -365,13 +342,11 @@ Els principals components del creixement poblacional del municipi han estat el p
 
 A partir del 2007 es produeix un canvi de tendència pel que fa el moviment migratori el qual comença a disminuir, factor directament associat al context socioeconòmic actual; mentre que el creixement natural es manté i fins i tot mostra un lleuger augment. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 13
 
 <!-- pàgina 15 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ##### **Creixement segons components de població, Santa Maria de Palautordera** 
 
@@ -391,13 +366,11 @@ Tanmateix, cal tenir present que la població d’origen estranger ha estat un d
 <!-- Start of picture text -->
 140<br>120<br>100<br>80<br>60<br>40<br>20<br>0<br>2001 2002 2003 2004 2005 2006 2007 2008 2009<br>Naixements Defuncions<br><!-- End of picture text -->
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 14
 
 <!-- pàgina 16 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ##### **Evolució del saldo migratori intern, 2001-2010** 
 
@@ -441,13 +414,11 @@ UE<br>2,2%<br>21,2% Resta d'Europa<br>31,4%<br>Àfrica<br>1,5%<br>Amèrica Nord 
 
 Font: Idescat 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 15
 
 <!-- pàgina 17 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Pel que fa l’estructura de la població, la piràmide d’edats del darrer decenni (any 2001 i 2010) presenta un important augment de la franja d’edat infantil compresa entre els 0 i els 14 anys alhora que també ha incrementat la població de 30 a 50 anys. 
 
@@ -490,13 +461,11 @@ Font: Idescat
 <!-- Start of picture text -->
 Edat<br>homes  dones<br>De 80 a 84<br>De 70 a 74<br>De 60 a 64<br>De 50 a 54<br>De 40 a 44<br>De 30 a 34<br>De 20 a 24<br>De 10 a 14<br>De 0 a 4<br>500 300 100 100 300 500<br>2001 2010<br><!-- End of picture text -->
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 16
 
 <!-- pàgina 18 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Tal i com hem mencionat, de l’evolució de la població al municipi veiem que hi ha un augment tant de la població infantil com de la població més gran. Aquest increment es tradueix amb un lleuger creixement de l’índex de dependència global que ha passat de ser del 45 al 47. 
 
@@ -532,13 +501,11 @@ Pel que fa el nombre de llars, les darreres dades disponibles són les del cens 
 
 Font: Idescat 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 17
 
 <!-- pàgina 19 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 En quant a la seva composició, tal i com s’observa en la taula següent, crida l’atenció d’una banda el fet que entre el 1991 i el 2001 el percentatge de llars unipersonals ha passat de representar l’11% del total al 20%, qüestió relacionada d’una banda amb l’esmentat envelliment de la població i d’altra banda amb un canvi en les pautes de comportament i emancipació de la població. Tot i així, l’estructura de llars està composta principalment per llars familiars formades per un sol nucli amb una parelles i un o dos fills, i els habitatges on hi resideixen 5 o més persones són poc significatius. 
 
@@ -560,13 +527,11 @@ Per determinar l’estructura d’edats i l’evolució del creixement de la pob
 
 Derivat d’aquests criteris es van plantejar 3 possibles escenaris demogràfics. L’escenari que, conjuntament amb l’equip de govern municipal, s’ha considerat més versemblant pels propers anys és l’escenari mig, el qual és assimilable amb 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 18
 
 <!-- pàgina 20 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 l’escenari mig-baix de les projeccions de població de Pla d’ordenació urbanística municipal (POUM) redactat recentment. 
 
@@ -620,13 +585,11 @@ Projeccions <u>de població a Santa Maria de Palautordera</u>
 |**TOTAL**|9.595|9.696|9.802|9.911|10.023|
 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 19
 
 <!-- pàgina 21 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ##### **Estimació de l’evolució de la piràmide d’edats, 2011-2020** 
 
@@ -644,13 +607,11 @@ Així doncs, a partir del creuament de dades es pretén determinar aspectes rela
 
 L’anàlisi dels equipaments existents s’ha estructurat en base a les tipologies establertes al nou POUM però, donat que molts dels solars previstos en el planejament tenen la clau E genèrica del sistema d’equipaments, el resultat de la classificació no sempre es correspon a la clau urbanística del solar. Ens trobem també amb el cas d’alguns serveis de caràcter privat, que s’han considerat com a equipaments en el present treball però que no estan en el sòl previst per a aquesta finalitat. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 20
 
 <!-- pàgina 22 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Per altra banda s’han inclòs al llistat d’equipaments els principals serveis tècnics municipals, que estan descrits a l’anàlisi però que no formen part de l’abast del Pla director d’equipaments. 
 
@@ -684,13 +645,11 @@ Aquests valors de referència s’utilitzen com a instrument per a garantir l’
 
 Aquests estàndards serviran per a establir nivells d'equipaments, expressats com índex numèric desitjable, l'aplicació dels quals determinarà la coherència de les dotacions actuals i de les reserves de sòl existents i previstes. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 21
 
 <!-- pàgina 23 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Pla Territorial General de Catalunya** 
 
@@ -732,13 +691,11 @@ Per tal de complementar les dades globals establerts en el PTGC, cal tenir prese
 
 - Pla de qualitat dels Serveis Socials de Catalunya 2010-2013 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 22
 
 <!-- pàgina 24 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Pel que fa a la planificació municipal, actualment s’està actualitzant en paral·lel al Pla director d’equipaments el Mapa d’instal·lacions esportives municipals (MIEM), els resultats del qual s’incorporaran a la diagnosi del present document. 
 
@@ -784,13 +741,11 @@ _o) La participació en la programació de l'ensenyament i la cooperació amb l'
 
 Pel que fa als serveis mínims que ha de prestar un municipi de més de 5.000 habitants i menys de 20.000: 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 23
 
 <!-- pàgina 25 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **_article 67_** 
 
@@ -828,13 +783,11 @@ Santa Maria de Palautordera té actualment un total de 46 equipaments, 10 dels q
 
 A banda de la xarxa actual, hem d’afegir les reserves de sòl d’equipament existents en el sòl urbà i les reserves pendents de desenvolupar en sòl urbà no consolidat i en sòl urbanitzable, que representen un 35% del total. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 24
 
 <!-- pàgina 26 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ##### **Distribució del potencial de sòl per a equipaments** 
 
@@ -856,13 +809,11 @@ Pel que fa a la resta de tipologies, ens trobem amb una distribució que està e
 
 Font: elaboració pròpia a partir del llistat d’equipaments del PDE 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 25
 
 <!-- pàgina 27 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Llistat d’equipaments de Santa Maria de Palautordera** 
 
@@ -928,13 +879,11 @@ Pla director d’equipaments de Santa Maria de Palautordera
 |E.50 Abocador<br>E.51 Estació Renfe|T4<br>F|Municipal<br>ADIF|CEPSA<br>ADIF|240.578<br>-|-<br>401|
 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 26
 
 <!-- pàgina 28 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **5.1  EQUIPAMENTS EXISTENTS** 
 
@@ -971,13 +920,11 @@ Llar d’infants Escola d’infantil i primària Institut de secundària i batxi
 
 - Decret 282/2006, de 4 de juliol, pel qual es regulen el primer cicle de l'educació infantil i els requisits dels centres. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 27
 
 <!-- pàgina 29 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - Decret 75/1992, de 9 de març, d’ordenació dels ensenyaments Infantil, Primària i Secundària Obligatòria a Catalunya. 
 
@@ -1015,13 +962,11 @@ Ensenyament secundari obligatori un màxim de 30 alumnes per aula
 
 Batxillerat un màxim de 35 alumnes per aula 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 28
 
 <!-- pàgina 30 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ||**e**<br>**font**|**stàndard de**<br>**sòl**<br>**m2 sl/hab**|**referència**<br>**sostre**<br>**m2 st/hab**|**Santa M**<br>**Palaut**<br>**gener**<br>**sòl**<br>**m2 sl/hab**|**aria de**<br>**ordera**<br>**2011**<br>**sostre**<br>**m2 st/hab**|**Santa M**<br>**Palaut**<br>**gener**<br>**sòl**<br>**m2 sl/hab**|**aria de**<br>**ordera**<br>**2020**<br>**sostre**<br>**m2 st/hab**|
 |---|---|---|---|---|---|---|---|
@@ -1051,13 +996,11 @@ L’escola del Pont Trencat és una escola rural construïda molt recentment que
 
 L’escola Fontmartina és l’escola més antiga, està situada al nucli de població principal i actualment acull a demés de les dues línies d’ensenyament infantil i primària, el Centre de formació d’adults Ferran Soldevila i l’escola municipal de música. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 29
 
 <!-- pàgina 31 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### <u>ENSENYAMENT EN ETAPA DE SECUNDÀRIA I BATXILLERAT</u> 
 
@@ -1111,13 +1054,11 @@ Font: centre escolar
 
 Font: centre escolar 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 30
 
 <!-- pàgina 32 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### <u>CENTRE DE FORMACIÓ DE PERSONES ADULTES</u> 
 
@@ -1164,13 +1105,11 @@ Per altra banda, existeixen al municipi altres reserves de sòl amb qualificaci�
 |Escola1línia|5.000–6.000|2.102|
 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 31
 
 <!-- pàgina 33 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 |Institut2 línies|5.500–6.000|3.696|
 |---|---|---|
@@ -1211,13 +1150,11 @@ Pel que fa a l’oferta en centres d’ensenyament infantil i primària, tal com
 
 Pel que fa a l’oferta de places de secundària i batxillerat, ens trobem amb una situació més ajustada i tenint en compte que el nombre de joves de 12 a 17 anys tendeix a augmentar pot comportar una oferta insuficient per al 2020. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 32
 
 <!-- pàgina 34 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Així doncs, l’oferta educativa per als nois i noies a partir dels 16 anys, tot i que no és un ensenyament obligatori, és limitada. Els alumnes poden cursar els batxillerats humanístic-social i científic-tecnològic, però per a la resta d‘especialitats s’han de desplaçar als centres educatius de Sant Celoni. Això implica que, segons dades de matriculació del curs 2010/11, només 65 joves del municipi d’entre 16 i 17 anys estudien a l’institut de Santa Maria de Palautordera. 
 
@@ -1247,13 +1184,11 @@ Segons les dades del present estudi, la situació dels equipaments docents de Sa
 
 Segons les projeccions demogràfiques estimades, veiem que el nombre d’infants de 0-3 anys tendeix a reduir-se lleugerament en els propers 10 anys. Per tant, amb la oferta actual de places en llars d’infants, que en aquests moments és 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 33
 
 <!-- pàgina 35 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 superior a la demanda, es pot garantir una escolarització d’aproximadament el 50% dels infants per als propers anys. 
 
@@ -1286,13 +1221,11 @@ Cal tenir en compte que actualment l’escola de la Tordera, està mancomunada a
 
 **Batxillerat:** Per altra banda, pel que fa a l’oferta educativa no obligatòria per a nois i noies de 16 i 17 anys, el municipi disposa actualment de 2 línies de batxillerat a l’institut Reguissol i no hi ha previst un augment de places. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 34
 
 <!-- pàgina 36 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 **Dades referents a les places escolars per a joves de 16 i 17 anys** 
 
@@ -1316,13 +1249,11 @@ Pel que fa al sòl, segons els estàndards per a equipaments docents del Departa
 
 Centre d’Assistència Primària 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 35
 
 <!-- pàgina 37 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ||**nucli**|**gestió**|**superfície sòl**|**sostre**|
 |---|---|---|---|---|
@@ -1356,13 +1287,11 @@ Amb caràcter general l’Àrea bàsica de salut comptarà amb un únic CAP. Mal
 
 Per altra banda, l’estàndard corresponent a un Centre d’Assistència Primària és de 0,10 m²st/hbtn segons les directrius que estableix el Departament de Salut de la Generalitat de Catalunya. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 36
 
 <!-- pàgina 38 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 |||**estàndard de**<br>**sòl**<br>**m2sl/hab**|**referència**<br>**sostre**<br>**m2st/hab**|**Santa M**<br>**Palaut**<br>**gener**<br>**sòl**<br>**m2**<br>**sl/hab**|**aria de**<br>**ordera**<br>**2011**<br>**sostre**<br>**m2**<br>**st/hab**|**Sant**<br>**Pala**<br>**gen**<br>**sòl**<br>**m2**<br>**sl/hab**|**a Maria de**<br>**utordera**<br>**er 2020**<br>**sostre**<br>**m2**<br>**st/hab**|
 |---|---|---|---|---|---|---|---|
@@ -1389,13 +1318,11 @@ El planejament general del municipi no preveu cap altre sòl qualificat per a eq
 
 - De l’anàlisi dels estàndards de sostre d’equipament sanitari per habitant, es desprèn que les instal·lacions actuals del CAP de Santa Maria de Palautordera estan notablement per sota de la superfície estimada com a òptima. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 37
 
 <!-- pàgina 39 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ##### **Compliment dels estàndards d’equipaments sanitaris** 
 
@@ -1418,13 +1345,11 @@ Per tant, es considera que s’hauria de dotar al municipi d’unes instal·laci
 
 - El Govern territorial de salut del Baix Montseny, abasta un àmbit similar a l’ABS i té per objectiu la gestió del sistema sanitari des de l’àmbit més local pel que fa a l'atenció primària, l'hospitalària i la sociosanitària. És en el marc d’aquest consorci que s’hauran de coordinar els serveis i establir les actuacions prioritàries en l’àmbit sanitari. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 38
 
 <!-- pàgina 40 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **5.1.3  EQUIPAMENTS ADMINISTRATIUS I PROVEIMENT** 
 
@@ -1453,13 +1378,11 @@ Escorxador Parc de bombers Equipaments administratius
 
 - Decret 197/2007, de 10 de setembre, d'estructuració de la Secretaria de Relacions amb l'Administració de Justícia. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 39
 
 <!-- pàgina 41 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Legislació sobre el sistema policial:** 
 
@@ -1503,13 +1426,11 @@ Pla director d’equipaments de Santa Maria de Palautordera
 
 L’edifici històric de l’ **Ajuntament** de Santa Maria de Palautordera està ubicat a la plaça de la Vila, és un edifici de principis del SXX que està inclòs al catàleg de béns d’interès arquitectònic, natural i cultural del municipi. Actualment en aquest 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 40
 
 <!-- pàgina 42 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 edifici s’estan portant a terme les obres de rehabilitació i ampliació que renovaran l’equipament i permetran que aculli l’Ajuntament i l’Arxiu municipal a mitjans del 2012. 
 
@@ -1529,13 +1450,11 @@ El conjunt ha estat objecte de diversos estudis per a la valoració del seu esta
 
 L’estat del conjunt requereix d’una intervenció de rehabilitació integral en el moment que aquest tingui una destinació definitiva. Pel moment ha estat objecte de petites intervencions que n’han habilitat una part. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 41
 
 <!-- pàgina 43 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 L’equipament del **Parc de bombers** es troba situat al polígon industrial de la Serra des de que es va traslladar del nucli de Santa Maria de Palautordera. La seva situació en un entorn industrial és millor que l’anterior, però l’edifici no té les característiques òptimes per complir amb els requeriments. 
 
@@ -1557,13 +1476,11 @@ Pel que fa a altres reserves de sòl, hem de tenir en compte que hi ha diversos 
 
 - Per a l’anàlisi dels estàndards de referència per a equipaments administratius, s’ha tingut en compte la superfície que es posarà al servei del ciutadà una vegada s’hagin restablert les dependències de l’antic Ajuntament. Per tant, es considera que els edificis administratius es concretaran en la Casa consistorial de la plaça de la Vila i les instal·lacions del Parc de bombers. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 42
 
 <!-- pàgina 44 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ##### **Compliment dels estàndards d’equipaments administratius** 
 
@@ -1588,13 +1505,11 @@ Tanmateix, es detecta que el trasllat de les dependències de la policia al nou 
 
 Val a dir que l’equipament està limitat pel que fa a possibles ampliacions i les reformes que es podrien realitzar per resoldre alguna de les mancances resultarien insuficients. Amb la qual cosa, es considera que a mitjà termini seria una millor opció la construcció d’un nou Parc de bombers en un altre solar municipal. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 43
 
 <!-- pàgina 45 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Requeriments de servei necessaris pel creixement futur:** 
 
@@ -1625,13 +1540,11 @@ Equipaments culturals Equipaments socials Equipaments religiosos
 |Local social a la zona esportiva del Pont Trencat|El Pont Trencat-Moixerigues|social||86|
 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 44
 
 <!-- pàgina 46 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **<u>EQUIPAMENTS CULTURALS</u>** 
 
@@ -1675,13 +1588,11 @@ g) equipaments de nova generació a l’entorn de temàtiques com: l’ecologia 
 
 A la taula següent extreta del Pla d’equipaments culturals de Catalunya es pot observar un resum de l’assignació d’equipaments culturals per trams de població. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 45
 
 <!-- pàgina 47 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 Font: PECCAT 
@@ -1709,13 +1620,11 @@ En base a les superfícies recomanades per als diferents tipus d’equipaments i
 ||**PTGC**||**0,30**|**0,45**||**0,41**|
 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 46
 
 <!-- pàgina 48 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Tot i la concreció de les necessitats i dels dèficits detectats per els llindars de població, el PECCAT implica als governs locals a la confecció de projectes culturals que siguin viables i amb continguts, prèviament a la construcció d’espais que es puguin quedar buits. 
 
@@ -1745,13 +1654,11 @@ La biblioteca funciona com un equipament dinamitzador de la vida cultural i soci
 
 Per altra banda, s’ha previst la construcció de l **’Arxiu municipal** a la planta soterrani de la Casa Consistorial de la Plaça de la Vila que tindrà una superfície 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 47
 
 <!-- pàgina 49 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 de 172,80 m<sup>2</sup> i que albergarà l’arxiu que actualment està a la Torre Sant Josep i l’arxiu municipal, el servei d’arxiu es complementa amb el despatx destinat a consulta i manteniment del fons situat al primer pis. 
 
@@ -1773,13 +1680,11 @@ Molt proper al Parc del Reguissol es troba el **Teatre del Patronat parroquial**
 
 Els espais escènics de què es disposa actualment, ja que el teatre del Patronat parroquial no està en funcionament, són els que apareixen a la taula següent: 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 48
 
 <!-- pàgina 50 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 |**espai**|**descripció**|**aforament**|**equipament**|
 |---|---|---|---|
@@ -1813,13 +1718,11 @@ El municipi també compta amb l’emissora de ràdio municipal **ràdio Vitamèn
 
 Tanmateix, i ens referim al Mapa de lectura de Catalunya, l’anàlisi realitzada en el context comarcal del Vallès Oriental determina textualment que el municipi de Santa Maria de Palautordera té una biblioteca local adequada per al servei que ofereix. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 49
 
 <!-- pàgina 51 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - Pel que fa a la superfície recomanada per a un arxiu municipal, el PECCAT assigna als municipis entre 10.000 i 30.000 habitants un arxiu d’aproximadament 450 m2. En el cas de Santa Maria de Palautordera, es preveu que l’any 2020 arribi aproximadament als 10.000 habitants, s’ha previst la construcció d’un arxiu al soterrani de la Casa consistorial més el despatx de la persona encarregada de gestionar l’arxiu que es troba situat a la planta primera, la superfície total que s’hi destina és lleugerament inferior a la recomanada. 
 
@@ -1843,13 +1746,11 @@ Per altra banda, es detecta que durant els mesos que durin les obres de l’Ajun
 
 - Pel que fa a la biblioteca, com hem comentat anteriorment l’equipament actual és de dimensions inferiors a les recomanades per la Xarxa de biblioteques de la Diputació de Barcelona. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 50
 
 <!-- pàgina 52 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### • **<u>EQUIPAMENTS SOCIALS</u>** 
 
@@ -1884,13 +1785,11 @@ Pla director d’equipaments de Santa Maria de Palautordera
 
 L’ **Àrea de Serveis Socials** de l’Ajuntament de Santa Maria de Palautordera, actualment està ubicada a la Torre Sant Josep mentre es realitzen les obres de rehabilitació i ampliació de l’Ajuntament. En el moment que el nou equipament estigui enllestit, els serveis socials es reubicaran a la planta baixa de les noves dependències de la plaça de la Vila. La distribució dels espais al futur emplaçament es corresponen a les necessitats del municipi i a la plantilla del servei. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 51
 
 <!-- pàgina 53 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 L’ocupació territorial dispersa que ha sofert el municipi ha generat una distribució també dispersa i repetitiva d’espais comunitaris (socials i esportius) per donar servei a nivell de veïnat. En aquest sentit, hem de fer referència als **locals socials** per a les associacions de veïns que es distribueixen en els diferents nuclis de població vinculats als equipaments esportius de barri i que funcionen puntualment com a col·legi electoral, espais de reunió amb els veïns, etc. 
 
@@ -1918,13 +1817,11 @@ Pel que fa a prestació de serveis municipal, el marc legal català estableix pe
 
 Així doncs, tot i tenir competències en aquest tipus de serveis, l’Àrea Bàsica de Serveis Socials s’estableix per a unitats territorials amb una població superior a 20.000 habitants. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 52
 
 <!-- pàgina 54 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Requeriments de servei necessaris pel creixement futur:** 
 
@@ -1964,13 +1861,11 @@ Tanmateix, el reglament sectorial no estableix un estàndard de referència en f
 
 L’ **Església parroquial de Santa Maria** al casc antic, juntament amb l’ **Ermita de la Mare de Déu del Remei** situada al límit nord del terme, conformen els serveis 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 53
 
 <!-- pàgina 55 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 religiosos actuals al municipi. Són equipaments que acullen les celebracions i activitats de la religió catòlica i que gestionen el propi funcionament. 
 
@@ -1994,25 +1889,21 @@ De l’anàlisi dels solars disponibles al municipi observem que existeix al Pla
 
 Es detecta que a l’equipament socio-cultural de la Cova li resta edificabilitat i que per la seva bona ubicació en relació als eixos cívics principals i a la resta d’equipaments es considera com una opció que podria tenir un potencial per al desenvolupament futur. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 54
 
 <!-- pàgina 56 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **5.1.5 EQUIPAMENTS ESPORTIUS I RECREATIUS** 
 
 L’anàlisi i diagnosi dels equipaments esportius del municipi es troba detallada en el Pla d’equipaments esportius de Santa Maria de Palautordera, redactat per la consultora Itik i l’àrea d’esports de la Diputació de Barcelona amb data d’abril de 2011. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 55
 
 <!-- pàgina 57 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **5.1.6 EQUIPAMENTS FUNERARIS** 
 
@@ -2035,13 +1926,11 @@ Cementiri
 |Cementiri|0,50 -1,00||0,26|0,24||
 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 56
 
 <!-- pàgina 58 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 La capacitat que ha de tenir un cementiri s'ha de determinar en funció de la mitjana del nombre de defuncions ocorregudes en el terme municipal durant els darrers 20 anys. Cada cementiri ha de disposar d'un nombre de sepultures que possibiliti fer-se càrrec dels enterraments que es prevegin per els 10 anys següents a la seva construcció, i de terrenys suficient per poder incrementar aquest nombre de sepultures segons les necessitats previstes per als propers 25 anys. (Art. 45 Decret 297/1997) 
 
@@ -2071,13 +1960,11 @@ El nou POUM ja ha previst el dèficit i contempla una ampliació de sòl que com
 
 Tenint en compte el nombre de places lliures en aquest moment al cementiri (101 places), més la rotació de places que hi pugui haver, la construcció de nínxols ja prevista i la mitjana anual de defuncions dels darrers 20 anys, es pot concloure que el cementiri garanteix una oferta suficient per als propers 3 anys. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 57
 
 <!-- pàgina 59 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Posteriorment, amb l’ampliació del recinte es donarà resposta als requeriments futurs. 
 
@@ -2104,13 +1991,11 @@ Pel que fa als equipaments que es troben actualment en desús, ens hem de referi
 
 Per altra banda, ens trobem l’edifici del **Patronat parroquial** que està situat al Passeig Vitamènia, molt a la vora de la plaça de Santa Maria i de la plaça Major. Aquest equipament és de propietat privada i necessita de rehabilitació per al seu funcionament. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 58
 
 <!-- pàgina 60 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 L’edifici no té una organització funcional pròpia per a un teatre d’aquest aforament, ja que no disposa de vestíbul i els seus camerinos no disposen de serveis i l’equipament no està climatitzat. En canvi però la sala d’espectadors té pendent i és correcta, l’escenari és adequat per a funcions tradicionals i l’edifici està envoltat per jardins i disposa de sortides d’emergència. 
 
@@ -2130,13 +2015,11 @@ Santa Maria de Palautordera compta amb dues **estacions depuradores d’aigües 
 
 Pel que fa als serveis de recollida selectiva de residus, el municipi disposa d’una **deixalleria** que va iniciar la seva activitat el 1993 i que, per la seva situació relativament a prop del nucli de població principal, té una afluència de població notable. Per altra banda existeix al municipi el **dipòsit controlat de residus les Valls** que funciona com a planta de triatge d’envasos lleugers i gestió de residus industrials. Aquest equipament que ocupa una superfície aproximada de 24 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 59
 
 <!-- pàgina 61 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 hectàrees està situat al fons de la vall entre la serra de cal Gaig i la de can Batalla, va iniciar la seva activitat el 1993 on ja hi havia l’antic abocador municipal des del 1982 i té un calendari previst de restauració amb una última fase per l’any 2015. 
 
@@ -2169,13 +2052,11 @@ També és destacable l’existència d’un solar de 5.000 m<sup>2</sup> destin
 
 En relació a les reserves de sòl d’equipament de titularitat privada, existeixen 3 solars amb una superfície total de 20.458 m<sup>2</sup> . 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 60
 
 <!-- pàgina 62 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 El cas més singular és l’antiga fàbrica de paper Can Guarro que es troba a la llera de la Tordera i té la volumetria dels tres edificis principals protegida. La implantació d’un equipament en aquest indret suposaria la urbanització de l’entorn immediat i de la carretera d’accés, així com la dotació dels serveis necessaris a demés de les obres d’edificació. 
 
@@ -2213,13 +2094,11 @@ De l’anàlisi de les reserves de sòl d’equipament del planejament, destaca 
 
 Així doncs, el municipi disposa d’unes reserves de sòl d’equipament que es desenvoluparan els propers anys i que estaran vinculades al creixement residencial. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 61
 
 <!-- pàgina 63 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 En aquests moments de crisi econòmica, es fa difícil preveure el seu desenvolupament i tal com s’indica a l’agenda del POUM, no s’estima que es pugui disposar d’aquest sòl fins al segon i tercer quadrienni. 
 
@@ -2255,13 +2134,11 @@ Amb la finalitat de conèixer i avaluar la capacitat econòmica i financera de l
 |**Superàvit o dèficit de l'exercici**|**-**|**-100%**|**2.684**|**10231%**|**26**|**-99%**|**1.777**|
 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 62
 
 <!-- pàgina 64 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ||**Executat**||**Executat**||**Executat**|
 |---|---|---|---|---|---|
@@ -2287,13 +2164,11 @@ En base a aquesta informació es poden destacar els següents aspectes de la sit
 
 En relació a la situació a 31 de desembre de 2010 cal esmentar que del romanent de tresoreria per a despeses generals per un import de 5.972 milers d’euros, una part està associada a compromisos d’inversió pendents (el pressupost d’inversió de l’exercici 2010 només s’ha executat en un 36%). 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 63
 
 <!-- pàgina 65 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Per altra banda el pressupost aprovat per el 2011 incorpora una reducció del superàvit corrent o d’explotació de l’Ajuntament, derivat principalment de la reducció del ingressos propis previstos (per la raó abans esmentada), així com dels ingressos procedents de l’Estat. En aquest sentit, segons informació rebuda de l’Ajuntament, l’estat d’execució del pressupost 2011 presenta una situació de dèficit corrent que només es pot compensar per una disminució de la despesa corrent municipal en un mínim del 10%. 
 
@@ -2305,13 +2180,11 @@ A continuació es pot veure la relació d’estàndards per les diferents tipolo
 
 Aquesta relació de valors de referència s’han tingut en compte a la diagnosi de les diferents tipologies realitzada a l’apartat anterior. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 64
 
 <!-- pàgina 66 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ||**estànda**|**rd de referèn**|**cia**|**S**<br>**9.**<br>**Palaut**|**anta M**<br>**126 ha**<br>**ordera**|**aria d**<br>**bitant**<br>**gene**|**e**<br>**s**<br>**r 2011**|**S**<br>**Palaut**<br>**10**|**anta M**<br>**order**<br>**.023 h**|**aria d**<br>**a gene**<br>**abitan**|**e**<br>**r 2020**<br>**ts**|
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -2358,13 +2231,11 @@ Pla director d’equipaments de Santa Maria de Palautordera
 
 A grans trets, es pot concloure que la situació actual dels equipaments existents a Santa Maria de Palautordera no presenta dèficits importants que requereixin de la construcció immediata de nous equipaments. Si bé, es detecten mancances per poder afrontar el creixement demogràfic i les necessitats futures, sobretot a l’àmbit 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 65
 
 <!-- pàgina 67 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 sanitari-assistencial. I d’altres deficiències que requeriran probablement d’una ampliació o reubicació. 
 
@@ -2394,13 +2265,11 @@ En el cas de la Masia de Can Rahull ja està previst el trasllat del Punt juveni
 
 Així doncs, en aquest àmbit una disfunció que es detecta és la necessitat de planificar l’ús dels equipaments municipals que quedaran lliures, ja que els serveis de l’Ajuntament seran reubicats a l’edifici històric. Aquest fet però, no ha de 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 66
 
 <!-- pàgina 68 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 suposar una dispersió excessiva dels serveis ja que això comportaria un malbaratament dels recursos. 
 
@@ -2430,13 +2299,11 @@ El cementiri actual de Santa Maria de Palautordera necessitarà d’una ampliaci
 
 Respecte el total de sòl d’equipament existent no es detecten dèficits quantitatius, a continuació es detalla la distribució del sòl destinat al sistema d’equipaments comunitaris segons el nou POUM: 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 67
 
 <!-- pàgina 69 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 - el sòl corresponent als equipaments existents en sòl urbà, és de 215.369 m², 144.770 m² dels quals tenen actualment algun ús d’equipament. 
 
@@ -2458,13 +2325,11 @@ Les deficiències detectades en aquest sentit, es concreten principalment en els
 
 Per altra banda, existeixen mancances de senyalització en els accessos als equipaments a l’aire lliure i també en el recorregut fins a la zona esportiva de Can Balmes i Ca n’Auleda. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 68
 
 <!-- pàgina 70 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 **Estudi de mobilitat generada POUM: Xarxa viaria proposada** 
 
@@ -2475,13 +2340,11 @@ Pla director d’equipaments de Santa Maria de Palautordera
 <!-- Start of picture text -->
 Estudi de mobilitat generada POUM: Xarxa bàsica de bicicletes proposada<br><!-- End of picture text -->
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 69
 
 <!-- pàgina 71 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ## **II. PROPOSTES** 
 
@@ -2497,13 +2360,11 @@ Val a dir que, concretament per a cada tipologia s’ha considerat aquell criter
 
 En el cas dels equipaments esportius, s’ha procurat la concentració en un determinat punt del nucli principal sense perdre en consideració la permanència de petits espais polivalents per a la pràctica esportiva en cadascun dels nuclis, adequats a la dimensió d’aquests per tal que siguin suficientment viables. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 70
 
 <!-- pàgina 72 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Pel que fa el CAP o la biblioteca, que són serveis més especialitzats i concrets, és creu adient la seva localització en el nucli principal on permet donar una major cobertura a les necessitats de la població. De la mateixa manera, les dependències i diverses àrees del Consistori es distribueixen segons un criteri territorial amb una ubicació central al nucli principal de població, però a la vegada també segons un criteri funcional, és a dir, algunes de les àrees i serveis de l’Ajuntament s’ha prioritzat la seva localització dins el nucli aglutinador i generador de sinergies (és el cas, per exemple, de l’àrea de cultura dins la masia de Can Rahull). 
 
@@ -2525,26 +2386,22 @@ L’estratègia d’ordenació proposa crear un anell perimetral de centralitzac
 
 Les diferents estratègies van encaminades a estructurar i cohesionar el territori i els seus habitants, a conservar i potenciar el patrimoni arquitectònic, natural i cultural del municipi i crear una xarxa d’equipaments que es relacioni amb el sistema d’espais lliures alhora que s’adapti a les necessitats socials de la població. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 71
 
 <!-- pàgina 73 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Tanmateix, l’estructura urbana dispersa del municipi comporta incidir en la descentralització i distribució d’alguns equipaments i serveis en els nuclis poblacionals per assegurar l’equilibri i l’articulació territorial i alhora donar resposta a les necessitats més bàsiques de la població. 
 
 **Resum de l’estratègia d’ordenació** 
 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 72
 
 <!-- pàgina 74 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Conseqüentment, es plantegen les següents **estratègies** i actuacions especifiques pels propers deu anys, les quals estan interelacionades i creen sinergies les unes amb les altres i van encaminades a la millora la qualitat de vida dels residents i a afavorir un impacte positiu en la dinamització del municipi. 
 
@@ -2563,13 +2420,11 @@ Es proposa optimitzar i donar ús a les infraestructures existents i per tal de 
 Es planteja fomentar els espais i l’entorn del parc del Reguissol i l’Arboretum i dotar-los d’una major funcionalitat i a la vegada valoritzar i potenciar els seus valors naturals i culturals. L’obertura de l’espai al municipi i el disseny d’un àmbit amb multiplicitat d’usos i funcions contribuiran a millorar la qualitat de vida dels residents i a generar un pol d’atracció. 
 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 73
 
 <!-- pàgina 75 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### - **Nucli esportiu** 
 
@@ -2586,13 +2441,11 @@ El conjunt d’actuacions que es detallen a continuació s’han d’entendre co
 
 S’han planificat les accions diferenciant-les en 3 grups, les actuacions a curt termini 2011-12, a mitjà termini 2012-16 i a més llarg termini 2017-2020. Tot i que aquesta és una calendarització que es pot veure alterada en el cas que les prioritats i la disponibilitat de recursos econòmics de les Administracions canviïn. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 74
 
 <!-- pàgina 76 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **RESUM D’ACTUACIONS PER TIPOLOGIA** 
 
@@ -2650,13 +2503,11 @@ Pla director d’equipaments de Santa Maria de Palautordera
 
 - (4) no està valorat ja que dependrà del tipus de conveni 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 75
 
 <!-- pàgina 77 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **RESUM D’ACTUACIONS SEGONS PROPOSTA DE CALENDARI** 
 
@@ -2702,13 +2553,11 @@ Pla director d’equipaments de Santa Maria de Palautordera
 
 - (4) no està valorat ja que dependrà del tipus de conveni 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 76
 
 <!-- pàgina 78 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **8.3  PLA D’INVERSIÓ** 
 
@@ -2746,13 +2595,11 @@ El detall d’aquesta proposta d’actuacions, que figura a l’apartat anterior
 
 - <u>(4) Algunes actuacions estan distribuïdes en més d’un període</u> 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 77
 
 <!-- pàgina 79 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **8.3.2 CONTEXT ECONÒMIC** 
 
@@ -2766,13 +2613,11 @@ Recapitulant, tot i que l’Ajuntament presenta una situació sanejada respecte 
 
 Finalment cal fer esment que al mes d’abril del 2011 s’ha aprovat definitivament el Text refós del Pla d’Ordenació Urbanística Municipal. En aquest sentit les úniques càrregues que preveu el nou POUM per al pressupost de l’Ajuntament de Santa Maria de Palautordera són les derivades dels equipaments locals previstos i que mitjançant aquest Pla d’equipaments es concreten i complementen pel seu període de vigència, tal i com es recomana en el mateix POUM. Cal dir que d’acord amb l’informe de sostenibilitat econòmica del POUM tant les inversions en equipaments previstes en aquell com els ingressos i despeses associats a la seva explotació són perfectament assumibles i sostenibles econòmicament, tant per l’Ajuntament com per les altres administracions, no derivant-se conseqüències que puguin en el futur afectar negativament la hisenda municipal. En tot cas i atesa la situació descrita de l’Ajuntament sempre caldrà atendre a les indicacions del paràgraf anterior. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 78
 
 <!-- pàgina 80 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **8.3.3  APROXIMACIÓ A LA CAPACITAT FINANCERA MUNICIPAL PER ASSUMIR LES INVERSIONS PROPOSADES** 
 
@@ -2805,13 +2650,11 @@ Pel que respecte a la construcció d’una nau per l’ADF i Brigada per un tota
 
 La resta d’inversions previstes per aquest bienni correspon a la tercera part del pressupost de millores en l’accessibilitat del equipaments municipals (53 milers d’euros) i a l’adequació d’un espai per a l’atenció ciutadana al Temple (4 milers d’euros). 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 79
 
 <!-- pàgina 81 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **<u>Període 2013-2016</u>** 
 
@@ -2844,13 +2687,11 @@ La resta de les actuacions són a càrrec de l’Ajuntament per un import total 
 
 A efectes informatius el romanent lliure de tresoreria de l’Ajuntament a 31 de desembre de 2010 era proper als 6 milions d’euros (el 85% del pressupost d’ingressos de tot un any). Per altra banda l’endeutament bancari només era d’un import total d’1,4 milions d’euros. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 80
 
 <!-- pàgina 82 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **<u>Període 2017-2020</u>** 
 
@@ -2873,25 +2714,21 @@ En relació al pla d’equipaments esportius la despesa anual prevista de 130 mi
 
 Finalment recordar que en cap cas s’hauria d’endegar cap actuació si abans no s’hagués assegurat el seu finançament, ja sigui del tercer o per consignació al pressupost municipal, i que sempre cal implementar mesures per al control dels ingressos/despeses corrents que es puguin derivar del funcionament dels equipaments, així com avaluar, prèviament a l’inici de l’actuació, la viabilitat del seu funcionament. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 81
 
 <!-- pàgina 83 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **8.4 VIGÈNCIA I REVISIÓ DEL PLA** 
 
 El present Pla director d’equipaments és un document tècnic de planificació amb una vigència prevista de 10 anys. Les actuacions proposades així com les corresponents planificacions temporals i econòmiques  podran ser sotmeses a revisió en el cas que les variables estratègiques, demogràfiques, socials o econòmiques del municipi variïn. 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 82
 
 <!-- pàgina 84 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **8.5  SÍNTESI GENERAL** 
 
@@ -2940,13 +2777,11 @@ A continuació s’exposa el quadre d’estàndards tenint en compte l’ampliac
 ||**PTGC**|**0,30**||**22.625 **|**2,48**|||**22.625 **|**2,26**|||
 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 83
 
 <!-- pàgina 85 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **ANNEXES** 
 
@@ -2988,13 +2823,11 @@ Quadre d’estimació de places escolars
 
 - 11c. Plànol de situació de les actuacions a llarg termini 
 
-Pla director d’equipaments de Santa Maria de Palautordera 
 
 84
 
 <!-- pàgina 86 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Annex 1. QUADRE D’ESTIMACIÓ DE PLACES ESCOLARS** 
 
@@ -3045,7 +2878,6 @@ Santa Maria de Palautordera 2011-2020
 |||||||||||**234**||
 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 87 -->
 
@@ -3132,15 +2964,12 @@ Pla director d'equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 89 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Annex 3. FITXES DE LES ACTUACIONS PROPOSADES** 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 90 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A1** 
 
@@ -3170,11 +2999,9 @@ Construcció i seguiment de les obres d’un institut de 2 línies per a ensenya
 
 Superfície aproximada: 2.200 m<sup>2</sup> Mòdul: 1.400 €/m<sup>2</sup> Promotor: Generalitat Futur gestor: Departament d’Ensenyament 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 91 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 
 ### **Actuació A2** 
@@ -3207,11 +3034,9 @@ Superfície aproximada: Mòdul: Cost estimat: Promotor: Futur gestor:
 
 Planta dels edificis annexes 1 i 2 del conjunt de la Torre de Sant Josep (alternatives) 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 92 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A3** 
 
@@ -3238,11 +3063,9 @@ Cost estimat:
 
 Actuacions complementàries del Pla d’accessibilitat:        6.220 € 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 93 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ###### 
 
@@ -3269,11 +3092,9 @@ Superfície aproximada: Cost estimat: Promotor:
 
 300 m<sup>2</sup> 308.700 € Ajuntament de Santa Maria de Palautordera i altres administracions 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 94 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A5** 
 
@@ -3302,11 +3123,9 @@ Ampliació de l’equipament actual del CAP per al compliment dels estàndards d
 
 Superfície de l’ampliacióaprox.: 600 m<sup>2</sup> Mòdul: 1.400 €/m<sup>2</sup> Promotor: Generalitat Futur gestor: Institut Català de la Salut 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 95 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A6** 
 
@@ -3333,11 +3152,9 @@ L’inici de les obres s’ha fet al març de 2011 i tenen una durada prevista d
 
 Superfície aproximada: 1.693 m<sup>2</sup> Mòdul: 1.400 €/m<sup>2</sup> Pressupost d’execució PEC: 2.399.656 € Promotor:                                         Ajuntament de Santa Maria de Palautordera Futur gestor: Ajuntament de Santa Maria de Palautordera 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 96 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A7** 
 
@@ -3362,11 +3179,9 @@ Cost estimat:
 
 40.000 € 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 97 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A8** 
 
@@ -3388,11 +3203,9 @@ Rehabilitació de la masia que comporta obres d’enderroc, reconstrucció i con
 
 Superfície aproximada: 783 m<sup>2</sup> Mòdul: 315 €/m<sup>2</sup> Pressupost d’execució PEC: 247.109 € Promotor:                                         Ajuntament de Santa Maria de Palautordera Futur gestor:                                    Ajuntament de Santa Maria de Palautordera, Consorci o altres entitats 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 98 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A9** 
 
@@ -3417,11 +3230,9 @@ Actuacions prèvies condicionants:  Rehabilitació estructural de la masia Ca n�
 
 Cost estimat:                                    7.000 € Promotor:                                         Ajuntament de Santa Maria de Palautordera Futur gestor: Ajuntament de Santa Maria de Palautordera, Consorci o altres entitats 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 99 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A10 Construcció d’una nau per l’ADF i brigada** 
 
@@ -3449,11 +3260,9 @@ El nou espai acollirà la brigada i el personal de l’Agrupació de defensa for
 
 Superfície aproximada: Mòdul: Cost estimat: Promotor: Futur gestor: 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 100 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A11** 
 
@@ -3481,11 +3290,9 @@ Superfície aproximada: Pressupost d’execució PEC: Promotor: Futur gestor:
 
 4.000€ Ajuntament de Santa Maria de Palautordera Ajuntament de Santa Maria de Palautordera 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 101 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A12** 
 
@@ -3513,11 +3320,9 @@ Superfície aproximada: Pressupost d’execució PEC: Promotor: Futur gestor:
 
 514.500€ Ajuntament de Santa Maria de Palautordera Ajuntament de Santa Maria de Palautordera 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 102 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A13** 
 
@@ -3541,11 +3346,9 @@ Superfície aproximada: Pressupost d’execució PEC: Promotor: Futur gestor:
 
 24.000 € Ajuntament de Santa Maria de Palautordera Ajuntament de Santa Maria de Palautordera 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 103 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A14** 
 
@@ -3573,11 +3376,9 @@ Pressupost d’execució PEC: Promotor: Futur gestor:
 
 533.367€ Ajuntament de Santa Maria de Palautordera Ajuntament de Santa Maria de Palautordera i entitat 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 104 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A15** 
 
@@ -3602,11 +3403,9 @@ Cost estimat de l’estudi de programació:        7.000 € Promotor:          
 
 Futur gestor:                                                   Tercer agent mitjançant concessió administrativa Actuacions complementàries del Pla d’accessibilitat:     15.368 € 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 105 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A16** 
 
@@ -3629,11 +3428,9 @@ Actuacions prèvies condicionants:              Trasllat dels serveis de l’Aju
 
 Superfície aproximada: 800 m<sup>2</sup> Cost estimat: 58.000 € Actuacions complementàries del Pla d’accessibilitat:    18.585 € Promotor:                                                                        Ajuntament de Santa Maria de Palautordera Futur gestor: Ajuntament de Santa Maria de Palautordera 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 106 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A17** 
 
@@ -3656,11 +3453,9 @@ Actuacions prèvies condicionants:   Trasllat dels serveis de l’Ajuntament a l
 
 Superfície aproximada: 80 m<sup>2</sup> Cost estimat: 18.000 € Promotor:                                         Ajuntament de Santa Maria de Palautordera Futur gestor: Ajuntament de Santa Maria de Palautordera 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 107 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A18** 
 
@@ -3687,11 +3482,9 @@ Actuacions prèvies condicionants:              Trasllat dels serveis de l’Aju
 
 Superfície aproximada: 100 m<sup>2</sup> Cost estimat: 6.000 € 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 108 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A19** 
 
@@ -3722,11 +3515,9 @@ possibilitat d’ampliar amb residència Alternativa 2:      Torre Sant Josep Nu
 
 Superfície aproximada: 600 m<sup>2</sup> Mòdul: 1.400 €/m2 Promotor:                                            Tercer agent Futur gestor: Tercer agent mitjançant concessió administrativa 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 109 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A20** 
 
@@ -3757,11 +3548,9 @@ Superfície aproximada: 955 m<sup>2</sup> Mòdul: 500 €/m2 Cost estimat: 701.9
 
 Actuacions complementàries del Pla d’accessibilitat:      9.960 € 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 110 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A21** 
 
@@ -3789,11 +3578,9 @@ Bibliografia relacionada:
 Equipaments escènics: l’acord entre ajuntaments i entitats. Document elaborat per ICC Consultors per encàrrec del Centre d’estudis i recursos culturals de <u>http://www.diba.es/cerc/fitxers/e2008_equipamentsesce nics.pdf</u> 
 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 111 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A22** 
 
@@ -3812,11 +3599,9 @@ Cost estimat: 12.000 €
 Actuacions complementàries del Pla d’accessibilitat:  312 € 
 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 112 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A23** 
 
@@ -3842,11 +3627,9 @@ Cost estimat:
 
 Actuacions complementàries del Pla d’accessibilitat:        1.796 € 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 113 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A24** 
 
@@ -3871,11 +3654,9 @@ Ampliació de la biblioteca existent per adaptar-la als estàndards de referènc
 
 Superfície aproximada: 550 m<sup>2</sup> Mòdul: 1.400 € Cost estimat: 1.131.900 € Promotor:                                        Ajuntament de Santa Maria de Palautordera /altres administracions Futur gestor: Ajuntament de Santa Maria de Palautordera / Diputació de Barcelona 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 114 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A25** 
 
@@ -3901,11 +3682,9 @@ Actuacions relacionades:
 
 Les actuacions relacionades són les que tenen a veure amb els equipaments que se situïn a la masia de Can Rahull i a la Torre de Sant Josep. 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 115 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A26 Ampliació del recinte del cementiri** 
 
@@ -3943,11 +3722,9 @@ Conceptes inclosos: Redacció de projecte d’expropiació, expropiació i const
 
 Actuacions complementàries del Pla d’accessibilitat:        16.888 € 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 116 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A27** 
 
@@ -3971,11 +3748,9 @@ Construcció de nínxols i cineraris, si és necessari es pot executar en 2 fase
 
 Actuacions prèvies condicionants:              Ampliació del recinte del cementiri Cost estimat: 180.000 € 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 117 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A28 Construcció d'un Tanatori adjacent al cementiri** 
 
@@ -3997,11 +3772,9 @@ Actuacions prèvies condicionants:          Ampliació del recinte del cementiri
 
 Superfície aproximada: 350 m<sup>2</sup> Mòdul: 1.400 €/m<sup>2</sup> Cost estimat: 720.300 € Promotor:                                        Ajuntament de Santa Maria de Palautordera /altres administracions Futur gestor: Concessió administrativa 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 118 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A29** 
 
@@ -4027,11 +3800,9 @@ Adequació de l’espai exterior del punt d’informació turística per a l’a
 
 Cost estimat: 27.000 € Promotor:                                        Ajuntament de Santa Maria de Palautordera Futur gestor: Ajuntament de Santa Maria de Palautordera 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 119 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A30** 
 
@@ -4058,11 +3829,9 @@ Superfície aproximada: 400 m<sup>2</sup> Promotor:                             
 
 Actuacions complementàries del Pla d’accessibilitat:   2.978 € 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 120 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Actuació A31** 
 
@@ -4099,20 +3868,16 @@ Cost estimat:
 
 ##### 159.828 € 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 121 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 Paral·lelament a les actuacions previstes en el present Pla, el Pla director d’equipaments esportius previst per a un termini de 2011-2026 fa unes propostes que es poden veure a continuació: 
 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 
 <!-- pàgina 122 -->
 
-Àrea de Territori i Sostenibilitat **Servei d’Equipaments i Espai Públic** 
 
 ### **Annex 4. DOCUMENTACIÓ GRÀFICA** 
 
@@ -4126,5 +3891,4 @@ Pla director d’equipaments de Santa Maria de Palautordera
 
 - 11b. Plànol de situació de les actuacions a mig termini 11c. Plànol de situació de les actuacions a llarg termini 
 
-Pla director d’equipaments de Santa Maria de Palautordera
 

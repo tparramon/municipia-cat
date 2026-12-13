@@ -120,9 +120,7 @@ https://serviciostelematicosext,hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 <!-- pàgina 2 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2019 Page 1 of 2
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2019
 
 Entidad Local: i09-08-286-AA-0001 (Torre de Claramunt (La) 1103235 J v.10.10-
 
@@ -187,7 +185,6 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 <!-- pàgina 3 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2019 Page 2 of 2
 0,00) 0,00 0,00) 0,00
 Endeudamienta a efectos de la aplicación del régimen de
 autorización recogido en el artículo 53 TRLRHL y DF 312 LPGE
@@ -222,11 +219,9 @@ https://serviciostelematicosext.hacienda. gob.es/sgeief/trimestrales20 19/aspx/A
 
 <!-- pàgina 4 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2019 Page 1 of 2
 
 El
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2019
 
 Entidad Local: (09-08-286-A4-000/ (Torre de Claramunt (La) (1285 J vs.0.10-
 
@@ -308,7 +303,6 @@ hitps://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/F1 
 
 <!-- pàgina 5 -->
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2019 Page 2 of 2
 
 Entidades no dependientes 0,00) 0,00 0,00) 0,00 0,00 0,00) 0,00) 0,00 0,00) 0,00
 Riesgo deducido de los

@@ -68,7 +68,6 @@ Es considera part integrant de l’obra tota instal·lació que hi doni servei e
 
 <!-- pàgina 2 -->
 
-Dilluns, 8 d'octubre de 2012 
 
 
 bituminoses, tallers de fabricació d’encofrats, tallers d’elaboració de ferralla, magatzems de materials i magatzems de residus de l’obra mateixa i plantes de tractament dels residus de construcció i demolició de l’obra. 
@@ -160,7 +159,6 @@ L’omissió de qualsevol d’aquests requisits comportarà la consideració del
 
 <!-- pàgina 4 -->
 
-Dilluns, 8 d'octubre de 2012 
 
 
 disposició del contingut a càrrec, solidàriament, del responsable del sac o contenidor, del transportista i de l’usuari, amb independència de la sanció que pugui correspondre. 
@@ -214,7 +212,6 @@ L’objecte de la fiança ha de ser garantir que els residus de la construcció 
 
 <!-- pàgina 5 -->
 
-Dilluns, 8 d'octubre de 2012 
 
 
 Article 13è. Determinació de l’import de la fiança. 

@@ -85,8 +85,6 @@ Es dóna compte, en compliment de l'article 62 del Reglament d'organització, fu
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 3 -->
@@ -121,8 +119,6 @@ En el ple d' ordinari de data 20/02/2018 es va aprovar inicialment el projecte p
 Per part de la unitat gestora s' ha posat de manifest  la necessitat d' iniciar els tràmits corresponents per procedir a la contractació de les obres de pavimentació del camí de Sant Salvador  justificades al tractar-se d’un camí municipal que dóna accés a les explotacions agràries, a l’Ermita de Sant Salvador i al peu del Montsant on existeix tràfic de veïns i gran afluència de turisme. De tot queda constància en l´informe de idoneïtat que consta com a anex. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 4 -->
@@ -162,8 +158,6 @@ CINQUÈ-. Designar com a custodis de les claus d' accés dels sobres digitals:
 SISÈ-. Publicar al perfil del contractant tota la documentació integrant de l' expedient de contractació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 5 -->
@@ -187,8 +181,6 @@ Aprovat per majoria de vot dels assistents
 2.L’article 213 del TRLRHL estableix que les funcions de control intern s’exerciran en les entitats locals amb l’extensió i efectes que es determinen en els articles següents de la llei, respecte de la seva gestió econòmica, dels organismes autònoms i de les societats mercantils d’elles dependents, en les seves modalitats de funció interventora, funció de control financer, inclosa l’auditoria de comptes de les entitats locals que es determinin reglamentàriament i funció de control de l’eficàcia 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 6 -->
@@ -212,8 +204,6 @@ Concretament, l’apartat 4 d’aquest article 6, estableix que els òrgans inte
 3. Previ informe de l'òrgan interventor i a proposta del President, el Ple de l'Entitat Local podrà acordar el règim de fiscalització i intervenció limitada prèvia, segons l'article 219.2 del Text Refós de la Llei Reguladora de les Hisendes Locals aprovat pel Reial decret Legislatiu 2/2004, de 5 de març en relació amb el 13.1 del Reial decret 424/2017, de 28 d'abril, pel qual es regula el règim jurídic del control intern en les entitats del Sector Públic Local. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 7 -->
@@ -237,8 +227,6 @@ L’article 40 del RD 424/2017 estableix que les entitats acollides al règim de
 L’exercici d’aquesta funció interventora es realitzarà en els mateixos termes a totes les entitats locals, independentment de que el règim de control aplicat sigui el simplificat o el general; no obstant, en l’exposició de motius del RD 424/2017, el legislador considera raonable, sobretot pel que fa a les entitats locals que optin pel règim de control simplificat, l’ aplicació de la fiscalització prèvia limitada, sempre i quan el ple adopti els acords oportuns de conformitat amb els articles 219.2 del TRLRHL i 13 del RD 424/2017. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 8 -->
@@ -264,8 +252,6 @@ Pel que fa referència al procediment per a l’exercici de la funció intervent
 Per a la determinació dels requisits considerats bàsics cal atendre a aquells que assegurin l’ objectivitat, la transparència, la no discriminació i la igualtat de tracte en les actuacions públiques, i resultaran d’aplicació en tot cas els requisits bàsics recollits en l’Acord del 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 9 -->
@@ -291,8 +277,6 @@ S’entén que el crèdit és adequat quan financi obligacions a contreure o nas
 7. En relació a aquest règim de fiscalització i intervenció limitada prèvia de requisits bàsics respecte de despeses i obligacions, l’article 13 RD 424/2017, de 28 d’abril, preveu que, addicionalment, el Ple de la corporació pugui aprovar altres extrems addicionals que tindran la consideració de requisits o tràmits essencials. Aquests extrems haurien de tenir com a finalitat assegurar l’objectivitat, la transparència, la no discriminació i la igualtat de tracte en les actuacions públiques. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 10 -->
@@ -316,8 +300,6 @@ No obstant, encara que l’Entitat no hi acordi d’addicionals essencials, els 
 **Cinquè .-** Deixar sense efecte tot allò que reguli l’exercici del control intern a l’ Ajuntament  que contradigui la normativa vigent en matèria de control intern, a partir de 1 de juliol de 2018. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 11 -->
@@ -335,15 +317,11 @@ No hi han precs ni preguntes
 Secretari Interventor Alcalde Helena Masegosa Marin Joaquin Vila Gisbert 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 12 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 13 -->
@@ -431,15 +409,11 @@ Pl. Sant Miquel, 15, 43371 - **MARGALEF** (Tarragona)
 Tel. 977819167 Fax 977819360 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 16 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 17 -->
@@ -498,8 +472,6 @@ Annex 2 del punt 3
 1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 18 -->
@@ -519,8 +491,6 @@ CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOA
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 19 -->
@@ -562,8 +532,6 @@ Aquest contracte es regeix per:
 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 20 -->
@@ -606,8 +574,6 @@ Aquest és el preu màxim que poden oferir les empreses que concorrin a la licit
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 21 -->
@@ -647,8 +613,6 @@ El termini de durada del contracte és de tres mesos. El termini total i els ter
 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 22 -->
@@ -681,8 +645,6 @@ D’acord amb allò establert a l’ art. 159.6 b) de la LCSP s’eximeix als li
 6 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 23 -->
@@ -727,8 +689,6 @@ Les empreses licitadores han de presentar la documentació exigible i les seves 
 7 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 24 -->
@@ -765,8 +725,6 @@ Inclourà:
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 25 -->
@@ -797,8 +755,6 @@ Quan s’ hagi establert com a únic criteri d’ adjudicació el preu, s’ ent
 9 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 26 -->
@@ -837,8 +793,6 @@ Els terminis a comptar des de la notificació es computaran des de la data d’ 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 27 -->
@@ -873,8 +827,6 @@ En cas de persistir l’ empat un cop aplicats els criteris de desempat l’ adj
 11 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 28 -->
@@ -901,8 +853,6 @@ Si la mesa de contractació rep la informació i la documentació justificativa 
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 29 -->
@@ -937,8 +887,6 @@ Un cop formalitzat el contracte, es comunicarà al Registre Públic de Contracte
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 30 -->
@@ -973,8 +921,6 @@ El director facultatiu de l’obra serà la persona responsable del contracte qu
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 31 -->
@@ -1004,8 +950,6 @@ L’empresa contractista està obligada a complir el termini total d’execució
 15 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 32 -->
@@ -1039,8 +983,6 @@ Les  penalitats  previstes  s'imposaran  per  acord  de  l'òrgan  de  contracta
 16 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 33 -->
@@ -1078,8 +1020,6 @@ Són obligacions del contractista:
 17 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 34 -->
@@ -1115,8 +1055,6 @@ A  més,  ha  de  tenir  cura  de  la  conservació  i  manteniment  dels  carte
 18 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 35 -->
@@ -1148,8 +1086,6 @@ Aquestes obligacions tenen la consideració de condicions especials d’execuci�
 19 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 36 -->
@@ -1171,8 +1107,6 @@ Tot el personal que executi les prestacions dependrà únicament de l’adjudica
 20 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 37 -->
@@ -1200,8 +1134,6 @@ Els òrgans de contractació que haguessin modificat un contracte durant la seva
 21 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 38 -->
@@ -1233,8 +1165,6 @@ No es podrà autoritzar la cessió a una tercera persona quan la cessió suposi 
 22 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 39 -->
@@ -1260,8 +1190,6 @@ Les empreses subcontractistes queden obligades només davant l’empresa contrac
 23 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 40 -->
@@ -1293,8 +1221,6 @@ Si  transcorregut  aquest termini  el contractista no ha esmenat els defectes, s
 24 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 41 -->
@@ -1332,8 +1258,6 @@ Contra els actes que adopti l’òrgan de contractació en relació amb els efec
 25 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 42 -->
@@ -1354,8 +1278,6 @@ especial en matèria de contractació,  procedirà  la  interposició  del  recu
 Atès el   caràcter exclusivament   administratiu del   contracte, totes les qüestions i divergències que sorgeixin hauran de resoldre’s per la via administrativa o per la jurisdicció contenciosa-administrativa. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 43 -->
@@ -1389,8 +1311,6 @@ I,  perquè  consti,  a  efectes  de  poder  contractar  amb  l'Ajuntament  de M
 27 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 44 -->
@@ -1420,8 +1340,6 @@ ANNEX 2 -MODEL DE PROPOSICIÓ ECONÒMICA
 (Lloc i data)(Nom i cognoms –Segell) 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 45 -->
@@ -1448,15 +1366,11 @@ Pl. Sant Miquel, 15, 43371 - **MARGALEF** (Tarragona)
 Tel. 977819167 Fax 977819360 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 46 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 47 -->
@@ -1669,15 +1583,11 @@ www.margalef.org aj.margalef@altanet.org
 Pl. Sant Miquel, 15, Tel. 977819167 43371 - **MARGALEF** (Tarragona) Fax 977819360 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 54 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 55 -->
@@ -1714,8 +1624,6 @@ Pl. Sant Miquel, 15, Tel. 977819167 www.margalef.org `SIGNAT ELECTRÒNICAMENT PE
 <!-- pàgina 56 -->
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 57 -->
@@ -1730,8 +1638,6 @@ Annex 6 del punt 3
 Margalef, juliol 2017 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 58 -->
@@ -1739,8 +1645,6 @@ CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOA
 **MEMÒRIA** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 59 -->
@@ -1774,8 +1678,6 @@ Per aquest motiu l’Ajuntament de Margalef ha sol·licitat la redacció del pre
 La urgència, necessitat, conveniència de les obres d’adequació de la pista de Sant Salvador queden justificades al tractar-se d’un camí municipal que dóna accés a les explotacions agràries, a l’Ermita de Sant Salvador i al peu del Montsant. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 60 -->
@@ -1790,8 +1692,6 @@ La Pista de Sant Salvador presenta una topografia irregular, amb poc pendent pel
 L’obra a realitzar no presenta servituds aparents vers les finques veïnes. S’actuarà mantenint els paràmetres i ordenances vigents en el planejament urbanístic del municipi. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 61 -->
@@ -1815,8 +1715,6 @@ Les propostes que conté la present documentació tècnica MEMÒRIA VALORADA PER
 La vida útil mitjana dels paviments de formigó és 40 anys. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 62 -->
@@ -1846,8 +1744,6 @@ Llorenç Víctor Rofes Anguera, arquitecte Nº de col·legiat 55046-9
 Demarcació de Tarragona del Col·legi d’Arquitectes de Catalunya 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 63 -->
@@ -1855,8 +1751,6 @@ CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOA
 **AMIDAMENTS I PRESSUPOST** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 64 -->
@@ -1884,8 +1778,6 @@ CAMÍ DE SANT SALVADOR
 Pàgina 1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 65 -->
@@ -1913,8 +1805,6 @@ CAMÍ DE SANT SALVADOR
 Pàgina 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 66 -->
@@ -1926,8 +1816,6 @@ CAMÍ DE SANT SALVADOR
 Pàgina 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 67 -->
@@ -1949,8 +1837,6 @@ CAMÍ DE SANT SALVADOR
 Pàgina 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 68 -->
@@ -1976,8 +1862,6 @@ CAMÍ DE SANT SALVADOR
 Pàgina 1 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 69 -->
@@ -2007,8 +1891,6 @@ CAMÍ DE SANT SALVADOR
 Pàgina 2 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 70 -->
@@ -2025,8 +1907,6 @@ CAMÍ DE SANT SALVADOR
 Pàgina 3 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 71 -->
@@ -2043,8 +1923,6 @@ CAMÍ DE SANT SALVADOR
 Pàgina 4 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 72 -->
@@ -2070,8 +1948,6 @@ CAMÍ DE SANT SALVADOR
 Pàgina 5 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 73 -->
@@ -2109,8 +1985,6 @@ Llorenç Víctor Rofes i Anguera
 ```
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 74 -->
@@ -2118,8 +1992,6 @@ CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOA
 **QUADRES DE PREUS** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 75 -->
@@ -2140,8 +2012,6 @@ Pàgina 1
 ```
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 76 -->
@@ -2167,8 +2037,6 @@ Pàgina 2
 ```
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 77 -->
@@ -2197,8 +2065,6 @@ Pàgina 3
 ```
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 78 -->
@@ -2221,8 +2087,6 @@ Pàgina 4
 ```
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 79 -->
@@ -2245,8 +2109,6 @@ Pàgina 1
 ```
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 80 -->
@@ -2272,8 +2134,6 @@ Pàgina 2
 ```
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 81 -->
@@ -2299,8 +2159,6 @@ Pàgina 3
 ```
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 82 -->
@@ -2324,8 +2182,6 @@ Pàgina 4
 ```
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 83 -->
@@ -2356,8 +2212,6 @@ Pàgina 1
 ```
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 84 -->
@@ -2388,8 +2242,6 @@ Pàgina 1
 ```
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 85 -->
@@ -2414,8 +2266,6 @@ Pàgina 1
 ```
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 86 -->
@@ -2437,8 +2287,6 @@ Pàgina 1
 ```
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 87 -->
@@ -2446,8 +2294,6 @@ CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOA
 **PLEC DE CONDICIONS TÈCNIQUES GENERALS I PARTICULARS** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 88 -->
@@ -2487,8 +2333,6 @@ CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOA
 **SISTEMA ENVOLVENT SISTEMA COMPARTIMENTACIÓ INTERIOR/ACABATS SISTEMA CONDICIONAMENT AMBIENTAL I INSTAL.LACIONS SISTEMA EQUIPAMENTS I D'ALTRES** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 89 -->
@@ -2560,8 +2404,6 @@ _A l’obra acabada, bé sobre l’edifici en el seu conjunt, o bé sobre les se
 El Decret 462/71 del _Ministerio de la Vivienda_ (BOE: 24/3/71): _"Normas sobre redacción de proyectos y dirección de obras de edificación"_ , estableix que a la memòria i al plec de prescripcions tècniques particulars de qualsevol projecte d'edificació es faci constar expressament l’observança de les _normes_ sobre la construcció. Així doncs, en el present plec s'inclourà una relació de les normes vigents aplicables sobre construcció i es remarcarà que en l'execució de l'obra s'observaran les mateixes. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 90 -->
@@ -2587,8 +2429,6 @@ A més, els productes de la construcció duran el marcatge CE. En aquest sentit,
 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 91 -->
@@ -2614,8 +2454,6 @@ Retirada i transport de materials. L'evacuació d'enderrocs es pot realitzar de 
 Arrencada de sostres, revestiments i paviments. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 92 -->
@@ -2661,8 +2499,6 @@ Condicions prèviesLa seva execució inclou les operacions d’excavació i reti
 _Retirada dels materials objecte de l’esbrossada._ Tots els subproductes forestals, excepte la llenya de valor comercial, seran gestionats per un agent autoritzat en aquest tipus de residus, d'acord amb el que, sobre el particular, ordeni la D. F. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 93 -->
@@ -2718,8 +2554,6 @@ En tots els casos, els buits que quedin entre les excavacions i les fàbriques, 
 Quan les excavacions arribin a la rasant definida, els treballs que s'executaran per a deixar l'esplanada refinada, compactada i totalment preparada per a iniciar les obres, estaran inclosos en el preu unitari de l'excavació. Si l'esplanada no compleix les condicions de capacitat portant necessàries, la D.F., podrà ordenar una excavació addicional, que serà amidada i abonada mitjançant el mateix preu definit per a totes les excavacions. Les excavacions es consideraran no classificades i es defineixen amb el preu únic per a qualsevol tipus de terreny. L'excavació especial de talussos en roca, s'abonarà al preu únic definit d'excavació. En cas de trobar-se fonaments enterrats o altres construccions, es considerarà que s'inclouen en el concepte d'excavació tot tipus de terreny. **3 REBLERTS I TERRAPLENS** Reblerts i terraplens són les masses de terra o d'altres materials amb els quals s'omplen i compacten forats i talussos, s'anivellen terrenys o es porten a terme obres similars. Les diferents capes o zones que els componen són: Fonament, zona que està per sota de la superfície neta del terreny. Nucli, zona que comprèn des del fonament fins a la coronació. 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 94 -->
@@ -2753,8 +2587,6 @@ El fonament del reblert es prepararà de forma adequada per a suprimir les super
 ###### **<u>SISTEMA ENVOLVENT</u>** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 95 -->
@@ -2772,8 +2604,6 @@ CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOA
 ###### **Signatura** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 96 -->
@@ -2781,11 +2611,9 @@ CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOA
 **ESTUDI BÀSIC DE SEGURETAT I SALUT** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 ```
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 97 -->
@@ -2820,8 +2648,6 @@ Llorenç Víctor Rofes Anguera arquitecte
 1/10 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 98 -->
@@ -2851,8 +2677,6 @@ CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOA
 2/10 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 99 -->
@@ -2896,8 +2720,6 @@ L'article 10 del RD 1627/1997 estableix que s'aplicaran els principis d'acció p
 3/13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 100 -->
@@ -2949,8 +2771,6 @@ S'haurà de tenir especial cura en els riscos més usuals a les obres, com ara s
 4/13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 101 -->
@@ -3030,8 +2850,6 @@ Tanmateix, els riscos relacionats s'hauran de tenir en compte pels previsibles t
 5/13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 102 -->
@@ -3115,8 +2933,6 @@ CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOA
 6/13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 103 -->
@@ -3198,8 +3014,6 @@ CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOA
 7/13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 104 -->
@@ -3265,8 +3079,6 @@ Tanmateix, les mesures relacionades s'hauran de tenir en compte pe als previsibl
 8/13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 105 -->
@@ -3336,8 +3148,6 @@ S'informarà a l'inici de l'obra, de la situació dels diferents centres mèdics
 9/13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 106 -->
@@ -3347,8 +3157,6 @@ possibles accidentats.
 10/13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 107 -->
@@ -3374,8 +3182,6 @@ CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOA
 11/13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 108 -->
@@ -3398,8 +3204,6 @@ CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOA
 12/13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 109 -->
@@ -3426,8 +3230,6 @@ CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOA
 13/13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 110 -->
@@ -3435,8 +3237,6 @@ CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOA
 14/13 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 111 -->
@@ -3444,8 +3244,6 @@ CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOA
 ###### **DOCUMENTACIÓ GRÀFICA** 
 
 ```
-SIGNAT ELECTRÒNICAMENT PER:
-CPISR-1 C Helena Masegosa Marin el dia 05/07/2018 a les 14:56:24 i CPISR-1 C JOAQUIN VILÀ GIBERT el dia 05/07/2018 a les 15:04:34
 ```
 
 <!-- pàgina 112 -->

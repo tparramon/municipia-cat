@@ -60,7 +60,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
 
 4.- Aprovació de Conveni entre el Museu de de la Ciència i de la Tècnica de
 Catalunya i l'Ajuntament de Baix Pallars.
@@ -126,7 +125,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-Ajuntament de Baix Pallars
 
 PRIMER.- APROVACIÓ, SI S'ESCAU, DE L'ACTA DE LA SESSIÓ ANTERIOR.
 
@@ -185,7 +183,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-Ajuntament de Baix Pallars
 
 . Decret 13/2015, de data 18 de febrer de 2015, ae qual es ratifica la suspensió de
 les obres que es realitzen pel Sr. MAS i la finca BERERS, col
@@ -248,7 +245,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-Ajuntament de Baix Pallars
 
 D'una banda, el senyor Jaume Perarnau i Llorens, director del Museu de la Ciència i de la
 Tècnica de Catalunya.
@@ -319,7 +315,6 @@ Puede ejercer sus derechos de ecceso, rectificació, cancelación y oposición, 
 
 <!-- pàgina 6 -->
 
-Ajuntament de Baix Pallars
 
 . Decret 23/2015, de data 10 de març de 2015, pel qual s'aproven factures de
 despeses del mes de gener per import total de 20.321,56 € i del mes de febrer per
@@ -377,7 +372,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-Ajuntament de Baix Pallars
 
 A) Participar en les comissions i els grups de treball que estableixi el Sistema Territorial
 del Museu de la Ciència i de la Tècnica de Catalunya per tal d'organitzar el treball
@@ -448,7 +442,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-Ajuntament de Baix Pallars
 
 l'inici de la deliberació i presa de decisió pels membres de l'òrgan de govern del Museu de (a
 Ciència i de la Tècnica de Catalunya.
@@ -510,7 +503,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-Ajuntament de Baix Pallars
 
 Primer.- Adherir-se a l'Associació de Museus i Equipaments Patrimonials de l'Alt
 Pirineu i Aran i aprovar els seus Estatuts que figuren en els antecedents.
@@ -572,7 +564,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-Ajuntament de Baix Pallars
 
 ARTICLE 2, FET IMPOSABLE,
 
@@ -636,7 +627,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-Ajuntament de Baix Pallars
 
 5.4.- s'estabelix la seguent bonificació: Ruta Pirineus 2x1 i Fent País 2X1.
 ARTICLE 6. OBLIGACIÓ I FORMA DE PAGAMENT.
@@ -693,7 +683,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 <!-- pàgina 12 -->
 
-Ajuntament de Baix Pallars
 
 dins dels qual els interessats podran examinar-lo i plantejar les reclamacions que
 estimin oportunes.
@@ -752,7 +741,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancefación y oposición,
 
 <!-- pàgina 13 -->
 
-Ajuntament de Baix Pallars
 
 Són subjectes passius de la taxa, en concepte de contribuents, les persones
 físiques o jurídiques que es beneficiin, utilitzin o aprofitin les sales de l'Alfoli de la
@@ -816,7 +804,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 14 -->
 
-Ajuntament de Baix Pallars
 
 Article 8è. Responsabilitat d'us
 
@@ -880,7 +867,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 15 -->
 
-Ajuntament de Baix Pallars
 
 El Ple de la Corporació, per majoria dels membres presents, cinc dels set membres
 que integren la Corporació, els regidors Srs. Josep M. Semino Laguia, Albert Font
@@ -999,7 +985,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 17 -->
 
-Ajuntament de Baix Pallars
 
 Vist que en data 18 de juliol de 2014 s'ens va comunicar la sentència dictada pel
 Tribunal Superior de Justicia de Catalunya, Sala de la Contenciós - Administratiu,
@@ -1064,7 +1049,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 18 -->
 
-Ajuntament de Baix Pallars
 
 Primer.- Donar compliment a la sentència dictada pel Tribunal Superior de Justicia
 de Catalunya, Sala de la Contenciós — Administratiu, Secció Cinquena, del Recurs
@@ -1128,7 +1112,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 19 -->
 
-Ajuntament de Baix Pallars
 
 Vist l'informe de valoració dels serveis tècnics municipal, de data 18 de març de
 2015, que consta a l'expedient.
@@ -1188,7 +1171,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 20 -->
 
-Ajuntament de Baix Pallars
 
 temps immemorial al poble d'Ancs, ara integrat al municipi de Baix Pallars, com a
 finques comunals o del comú de veins d'Ancs.
@@ -1259,7 +1241,6 @@ Puede ejercer sus derechos de acceso, rectificació, cancelación y oposición, 
 
 <!-- pàgina 21 -->
 
-Ajuntament de Baix Pallars
 
 Col-legi de Notaris de Catalunya, i l'escriptura de ratificació, de data 5 d'abril
 de 2011, davant del Sr. Vicente Daudi Arnal, Notari de l'Hl-lustre Col-legi de
@@ -1320,7 +1301,6 @@ Puede gjercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 22 -->
 
-Ajuntament de Baix Pallars
 
 Segon.- Demanar a la Societat de Caçadors de Gerri de la Sal que identifiqui i censi
 els animals a les oficines municipals, d'acord amb el que preveu el Decret

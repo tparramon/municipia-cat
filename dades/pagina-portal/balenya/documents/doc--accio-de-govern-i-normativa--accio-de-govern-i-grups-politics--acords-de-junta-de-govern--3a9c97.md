@@ -56,7 +56,6 @@ DOCUMENT ACTA_JGL Codi Segur de Verificació: 37450099-4577-4ca8-a0ac-aba46f3559
 
 DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000015-2025 
 
 Codi Segur de Verificació: 37450099-4577-4ca8-a0ac-aba46f355973 Origen: Administració Identificador documento: ES_L01081000_2025_24877151 Data d'impressió: 22/12/2025 10:54:59 Pàgina 2 de 5 
 
@@ -95,9 +94,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 3 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000015-2025 
 
 Codi Segur de Verificació: 37450099-4577-4ca8-a0ac-aba46f355973 Origen: Administració Identificador documento: ES_L01081000_2025_24877151 Data d'impressió: 22/12/2025 10:54:59 Pàgina 3 de 5 
 
@@ -132,9 +129,7 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 <!-- pàgina 4 -->
 
-DOCUMENT ACTA_JGL 
 
-EXPEDIENT 1046-000015-2025 
 
 Codi Segur de Verificació: 37450099-4577-4ca8-a0ac-aba46f355973 Origen: Administració Identificador documento: ES_L01081000_2025_24877151 Data d'impressió: 22/12/2025 10:54:59 Pàgina 4 de 5 
 
@@ -163,7 +158,6 @@ Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Go
 
 DOCUMENT ACTA_JGL Codi Segur de Verificació: 37450099-4577-4ca8-a0ac-aba46f355973 Origen: Administració Identificador documento: ES_L01081000_2025_24877151 Data d'impressió: 22/12/2025 10:54:59 Pàgina 5 de 5 
 
-EXPEDIENT 1046-000015-2025 
 
 
 |**Número de registr**<br>|**e Data registre   **<br><br>|**Número de document**<br>|**Data document I **<br>|**mport factura O **<br>|**P**<br>**E**<br>**Descripció aplicació**<br>|**Tercer**<br>|**Doc. Tercer**<br>|

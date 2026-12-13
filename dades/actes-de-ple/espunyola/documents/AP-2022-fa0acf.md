@@ -97,7 +97,6 @@ Atès que en data 26 d’abril de 2022, per acord de Ple ordinari, es va aprovar
 
 Atès que es va publicar anunci de licitació per termini de vint dies en el Perfil de contractant de l’òrgan de contractació i en la pàgina web municipal, a fi que els interessats presentessin les seves proposicions. 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat
 
 <!-- pàgina 4 -->
 
@@ -120,7 +119,6 @@ Atès que es va requerir a l’empresa AÏLLAMENTS I INSTAL·LACIONS RIAL, S.L. 
 
 Atès que l’empresa AÏLLAMENTS I INSTAL·LACIONS RIAL, S.L. va presentar justificació de la informació i documentació que considerés adient per tal de justificar i desglossar detalladament la baixa en el preu o costos de l’oferta econòmica presentada, segons registre d’entrada 495, de data 4 d’agost de 2022. 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat
 
 <!-- pàgina 5 -->
 
@@ -149,7 +147,6 @@ Tenint en compte la Legislació aplicable a l'assumpte, que és la següent:
 
 Atès quant antecedeix, es considera que l'expedient ha seguit la tramitació establerta en la Legislació aplicable procedint la seva aprovació pel Ple de conformitat amb la Disposició Addicional Segona i l'article 117 de la Llei 9/2017, de Contractes del Sector Públic, de 8 de novembre. 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat
 
 <!-- pàgina 6 -->
 
@@ -168,7 +165,6 @@ Si no es formalitzés el contracte en el termini establert, per causa imputable 
 
 **QUART** . Formalitzat el contracte s’haurà de presentar pel contractista el Pla de Seguretat i Salut de l’ Obra ajustat a l’ Estudi de Seguretat i Salut [o Estudi Bàsic de Seguretat] del Projecte per la seva aprovació per l’ Ajuntament previ informe del Coordinador de Seguretat i Salut [o Director Facultatiu de les Obres] i la seva posterior comunicació a l’ autoritat laboral. Efectuat aquest tràmit es procedirà a l’ acta de replanteig i inici de l’ obra. 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat
 
 <!-- pàgina 7 -->
 
@@ -189,7 +185,6 @@ Des de la “ _Secretaria de Estado de Igualdad_ ” s’ha resolt el finançame
 
 Per tot això, es formalitza el corresponent Conveni entre el Consell Comarcal del Berguedà i l’Ajuntament de l’Espunyola, per tal de dur a terme accions relacionades amb les violències masclistes, dirigides específicament a la població jove de la comarca, emmarcades en allò que disposa la resolució de la _“Secretaria de Estado de Igualdad”_ , referent al _“Real Decreto-ley 9/2018”_ , de 3 d’agost, de mesures urgents pel desenvolupament del Pacte d’Estat contra la violència masclista. 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat
 
 <!-- pàgina 8 -->
 
@@ -216,7 +211,6 @@ Malgrat tot, rere cinc anys complexes i difícils i encara sota l’actual conte
 
 També en aquests cinc anys, els més destacats organismes internacionals de defensa dels drets humans, múltiples instàncies judicials europees i fins al Consell d’Europa han constatat l’anomalia democràtica que vivim. L’excepcionalitat jurídica, penal, penitenciària i policial viscuda ens situa com una excepció. El catàleg desplegat ha estat tristament extens – de la guerra 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat
 
 <!-- pàgina 9 -->
 
@@ -249,7 +243,6 @@ Atès que cal fer el nomenament formal de la persona idònia que ocupa la plaça
 
 Per tot l’anterior, i per unanimitat dels membres del Ple, s’acorda: 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat
 
 <!-- pàgina 10 -->
 
@@ -278,7 +271,6 @@ Per tot l’anterior, i per unanimitat del Ple s’acorda:
 
 **<u>Quart</u>** <u>.- Publicar la seva aprovació definitiva al BOPB i al DOGC, als efectes</u> convenients. 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat
 
 <!-- pàgina 11 -->
 
@@ -305,7 +297,6 @@ Per unanimitat del Ple s’acorda:
 
 **<u>Segon</u>** <u>: Notificar el present acord a l’Associació pel Desenvolupament Rural de</u> la Catalunya Central. 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat
 
 <!-- pàgina 12 -->
 
@@ -355,7 +346,6 @@ Es dóna compte que, des de la darrera sessió plenària, s’han adoptat els se
 
 # **<u>9.- ASSUMPTES SOBREVINGUTS.</u>** 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat
 
 <!-- pàgina 13 -->
 
@@ -382,7 +372,6 @@ Per tot l’anterior, i per unanimitat del Ple s’acorda:
 
 **<u>Cinquè</u>** <u>.- Facultar àmpliament al Sr. Alcalde per a l’execució dels presents</u> acords. 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat
 
 <!-- pàgina 14 -->
 
@@ -407,7 +396,6 @@ Per tot l’anterior, i per unanimitat del Ple s’acorda:
 
 **<u>Cinquè</u>** <u>.- Facultar àmpliament al Sr. Alcalde per a l’execució dels presents</u> acords. 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat
 
 <!-- pàgina 15 -->
 
@@ -428,7 +416,6 @@ Considerant la proposta de Relació de Llocs de treball emesa per la Gerència d
 
 Considerant que, de conformitat amb la provisió d’alcaldia de data 8 de setembre de 2022, va ser emès informe de secretaria intervenció referent al procediment a seguir i legislació aplicable en el procediment d’aprovació de la Relació de Llocs de Treball de l’Ajuntament de l’Espunyola, en data 8 de setembre de 2022, que queda incorporat a l’expedient de referència. 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat
 
 <!-- pàgina 16 -->
 
@@ -459,7 +446,6 @@ Per unanimitat del Ple s’acorda:
 
 **<u>Tercer</u>** <u>.- Una vegada aprovada definitivament, la Relació de Llocs de Treball de</u> l’Ajuntament de l’Espunyola es publicarà íntegrament en el BOPB i el DOGC, remetent-se una còpia de la mateixa a l’administració de l’Estat i al Departament de Governació de la Generalitat de Catalunya, en el termini de trenta dies. 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat
 
 <!-- pàgina 17 -->
 
@@ -500,7 +486,6 @@ D’acord amb el que disposa l’Ordre HAP/1782/2013 per la qual s’aprova la I
 
 Vist l’informe emès per la secretària-interventora. 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat
 
 <!-- pàgina 18 -->
 
@@ -536,7 +521,6 @@ Per unanimitat del Ple es ratifica el Decret anterior corresponent a l’aprovac
 
 # **<u>9.5.- PROPOSTA D’APROVACIÓ D’APROVACIÓ DE L’ACTUALITZACIÓ DE L’ENCOMANDA DE GESTIÓ I DEL CONVENI-TIPUS SOBRE L’ASSUMPCIÓ DE LES FUNCIONS D’ASSISTÈNCIA EN LA GESTIÓ ECONÒMICA LOCAL (ASGEL) PER LA DIPUTACIÓ DE BARCELONA.</u>** 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat
 
 <!-- pàgina 19 -->
 
@@ -563,7 +547,6 @@ _2) Comunicar a la Diputació de Barcelona l’avantdita conformitat._
 
 _c) Actuacions posteriors:_ 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat
 
 <!-- pàgina 20 -->
 
@@ -588,7 +571,6 @@ Pel que fa la ple del mes d’abril del 2021, atès que l’anterior secretari i
 
 Per unanimitat del Ple s’acorda percebre aquestes retribucions pendents tant aviat com es pugui enllestir el corresponent expedient, inclòs el Ple del mes d’abril del 2022. 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat
 
 <!-- pàgina 21 -->
 
@@ -600,4 +582,3 @@ La Sra. Gemma Comella comenta que aquesta actuació està prevista en el marc de
 
 I sense més assumptes a tractar, s’aixeca la sessió essent les 21:45 hores, del que jo secretària certifico. 
 
-Carretera de Solsona s/n –08614 L’SPUNYOLA –Tel. 93 823 10 55 –espunyola@diba.cat

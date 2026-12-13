@@ -89,11 +89,9 @@ dvserveis@agronoms.cat
 
 <!-- pàgina 3 -->
 
-DV serveis tècnics 
 
 # DV 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -131,9 +129,7 @@ El Projecte present pretén:
 
 <!-- pàgina 4 -->
 
-DV serveis tècnics 
 
-<u>Tec nologia al servei del medi</u> 
 
 
 <!-- Start of picture text -->
@@ -158,11 +154,9 @@ El terme municipal de Beuda es caracteritza per estar reclòs entre el massís d
 
 <!-- pàgina 5 -->
 
-DV serveis tècnics 
 
 # DV 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -176,13 +170,11 @@ El relleu del municipi presenta uns pendents superiors al 20% al sector oest coi
 
 <!-- pàgina 6 -->
 
-DV serveis tècnics 
 
 
 <!-- Start of picture text -->
 DV<br>serve is_tè cnics<br>DV<br><!-- End of picture text -->
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella n 
 
@@ -209,11 +201,9 @@ En el marc de la Directiva 43/92/CEE, d’hàbitats, es defineix un primer nivel
 
 <!-- pàgina 7 -->
 
-DV serveis tècnics 
 
 # DV 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -232,9 +222,7 @@ El “Pla Tècnic de Gestió i Millora Forestal” (PTGMF) i “El Pla Simple de
 
 <!-- pàgina 8 -->
 
-DV serveis tècnics 
 
-<u>Tec nologia al servei del medi</u> 
 
 
 <!-- Start of picture text -->
@@ -269,11 +257,9 @@ L’edat dels materials avarca des del Paleozoic al Quaternari, pocs del Secunda
 
 <!-- pàgina 9 -->
 
-DV serveis tècnics 
 
 # DV 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n 
 
@@ -315,7 +301,6 @@ Observant amb detall l’estació meteorològica de Castellfollit de la roca pod
 
 <!-- pàgina 10 -->
 
-DV serveis tècnics 
 
 
 <!-- Start of picture text -->
@@ -347,13 +332,11 @@ El vent és un factor rellevant i condiciona molts aspectes del medi natural. A 
 
 <!-- pàgina 11 -->
 
-DV serveis tècnics 
 
 
 <!-- Start of picture text -->
 DV<br>serve is_tè cnics<br>DV<br><!-- End of picture text -->
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -390,13 +373,11 @@ Dins del municipi neix a la zona del cingles d’Espinau, a la part  nord-oest d
 
 <!-- pàgina 12 -->
 
-DV serveis tècnics 
 
 
 <!-- Start of picture text -->
 DV<br>serve is_tè cnics<br>DV<br><!-- End of picture text -->
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -416,13 +397,11 @@ El municipi s’inclou dins de la divisió fitogeogràfica de la província medi
 
 <!-- pàgina 13 -->
 
-DV serveis tècnics 
 
 
 <!-- Start of picture text -->
 DV<br>serve is_tè cnics<br>DV<br><!-- End of picture text -->
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -443,11 +422,9 @@ El territori es troba dins el Pla de recuperació del trencalòs ( _Gypaetus bar
 
 <!-- pàgina 14 -->
 
-DV serveis tècnics 
 
 # DV 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -467,7 +444,6 @@ Unitat rural: Correspon a zones formades per terrenys agrícoles i/o forestals f
 
 <!-- pàgina 15 -->
 
-DV serveis tècnics 
 
 
 <!-- Start of picture text -->
@@ -496,11 +472,9 @@ Fora de la zona urbana no hi ha urbanitzacions, però sí una altra forma singul
 
 <!-- pàgina 16 -->
 
-DV serveis tècnics 
 
 DV 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -546,11 +520,9 @@ La xarxa viària existent, s’estructura de manera jeràrquica amb diferents ni
 
 <!-- pàgina 17 -->
 
-DV serveis tècnics 
 
 # DV 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -588,11 +560,9 @@ Xarxa de camins que donen continuïtat a les carreteres generals, són vies estr
 
 <!-- pàgina 18 -->
 
-DV serveis tècnics 
 
 # DV 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -635,11 +605,9 @@ Són camins que donen accés a l’interior dels diferents àrees, normalment pa
 
 <!-- pàgina 19 -->
 
-DV serveis tècnics 
 
 # DV 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -687,9 +655,7 @@ En aquest nivell s’inclouen els camins que poden ser útils en una extinció, 
 
 <!-- pàgina 20 -->
 
-DV serveis tècnics 
 
-<u>Tec nologia al servei del medi</u> 
 
 # DV 
 
@@ -735,11 +701,9 @@ Als efectes de classificació operativa es distingeixen diferents categories, en
 
 <!-- pàgina 21 -->
 
-DV serveis tècnics 
 
 # DV 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n 
 
@@ -781,13 +745,11 @@ Hi ha vàries línies elèctriques però no hi ha dades precises sobre les líni
 
 <!-- pàgina 22 -->
 
-DV serveis tècnics 
 
 
 <!-- Start of picture text -->
 DV<br>serve is_tè cnics<br>DV<br><!-- End of picture text -->
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -801,9 +763,7 @@ La dotació de mitjans que han d’actuar en cas d’incendi forestal al municip
 
 <!-- pàgina 23 -->
 
-DV serveis tècnics 
 
-<u>Tec nologia al servei del medi</u> 
 
 
 <!-- Start of picture text -->
@@ -850,13 +810,11 @@ Amb aquestes dades disponibles podem constatar que el nombre d’incendis a la c
 
 <!-- pàgina 25 -->
 
-DV serveis tècnics 
 
 
 <!-- Start of picture text -->
 DV<br>serve is_tè cnics<br>DV<br><!-- End of picture text -->
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -873,11 +831,9 @@ Donades les característiques del municipi s’ha fet un únic sector.
 
 <!-- pàgina 26 -->
 
-DV serveis tècnics 
 
 DV 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -921,11 +877,9 @@ Per la determinació de la xarxa viària estratègica s’ha partit de les bases
 
 <!-- pàgina 27 -->
 
-DV serveis tècnics 
 
 # DV 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -947,9 +901,7 @@ La classificació s’ha realitzat en funció de la facilitat de pas dels camion
 
 <!-- pàgina 28 -->
 
-DV serveis tècnics 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 
 
@@ -984,9 +936,7 @@ Aquest és el llistat de la xarxa viaria primària que es preveu realitzar-hi el
 
 <!-- pàgina 29 -->
 
-DV serveis tècnics 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -1035,9 +985,7 @@ En aquest nivell s’inclouen els vials terciaris sobre els que s’actuarà, se
 
 <!-- pàgina 30 -->
 
-DV serveis tècnics 
 
-<u>Tec nologia al servei del medi</u> 
 
 Te l./Fax 972 47 2 4 67 
 
@@ -1094,9 +1042,7 @@ dvserveis@agronoms.cat
 
 <!-- pàgina 31 -->
 
-DV serveis tècnics 
 
-<u>Tec nologia al servei del medi</u> 
 
 # DV 
 
@@ -1147,13 +1093,11 @@ Un cop caracteritzada i analitzada la xarxa de punts d’aigua existents al terr
 
 <!-- pàgina 32 -->
 
-DV serveis tècnics 
 
 
 <!-- Start of picture text -->
 DV<br>serve is_tè cnics<br>DV<br><!-- End of picture text -->
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -1193,11 +1137,9 @@ L’amplada de la franja serà variable, adaptada a les característiques del te
 
 <!-- pàgina 33 -->
 
-DV serveis tècnics 
 
 # DV 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -1223,11 +1165,9 @@ Les actuacions forestals en aquestes zones, les realitzarà el propietari d’ac
 
 <!-- pàgina 34 -->
 
-DV serveis tècnics 
 
 DV 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -1245,11 +1185,9 @@ El cost dels diferents tipus d’actuacions es repartiran entre les diferents ad
 
 <!-- pàgina 35 -->
 
-DV serveis tècnics 
 
 # DV 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 
@@ -1303,11 +1241,9 @@ DV serveis tècnics
 
 <!-- pàgina 36 -->
 
-DV serveis tècnics 
 
 # <u><mark>DV</mark></u> 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n 
 
@@ -1361,11 +1297,9 @@ dvserveis@agronoms.cat
 
 <!-- pàgina 37 -->
 
-DV serveis tècnics 
 
 # <u>DV</u> 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n 
 
@@ -1407,11 +1341,9 @@ Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat
 
 <!-- pàgina 38 -->
 
-DV serveis tècnics 
 
 # <u><mark>DV</mark></u> 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n 
 
@@ -1459,7 +1391,6 @@ dvserveis@agronoms.cat
 
 ###### DV serveis tècnics 
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n 
 
@@ -1492,13 +1423,11 @@ Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat
 
 <!-- pàgina 40 -->
 
-DV serveis tècnics 
 
 
 <!-- Start of picture text -->
 DV<br>serve is_tè cnics<br>DV<br><!-- End of picture text -->
 
-<u>Tec nologia al servei del medi</u> 
 
 17455 Calde s d e Ma lavella C/ Dr. Furest, 22  2 A  n Te l./Fax 972 47 2 4 67 dvserveis@agronoms.cat 
 

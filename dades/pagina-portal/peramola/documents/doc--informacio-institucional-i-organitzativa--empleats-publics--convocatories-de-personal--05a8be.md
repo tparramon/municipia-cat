@@ -160,7 +160,6 @@ Les persones aspirants han de manifestar en la sol·licitud que compleixen tots 
 
 <!-- pàgina 5 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 per a la presentació de les sol·licituds, i sens perjudici de la posterior acreditació de tots els requisits mitjançant l’aportació dels originals. 
 
@@ -190,7 +189,6 @@ Un cop finalitzat el termini de presentació de sol·licituds, l’Ajuntament di
 
 <!-- pàgina 6 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 Les possibles reclamacions s’han de resoldre en els 30 dies següents a la finalització del termini per a la seva presentació. Transcorregut aquest termini sense que s’hagi dictat resolució, les reclamacions s’entenen desestimades. La llista de persones aspirants admeses i excloses es publicarà a la seu electrònica de l’Ajuntament de Peramola i al BOP de Lleida . 
 
@@ -222,7 +220,6 @@ La designació nominal dels membres del Tribunal qualificador, que ha d’inclou
 
 <!-- pàgina 7 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 respectius suplents, correspon a la Presidència de la corporació i s’ha de fer en la resolució per la qual s’aprova la llista de persones admeses i excloses. 
 
@@ -246,7 +243,6 @@ En relació amb les sessions que siguin totalment o parcialment a distància, el
 
 <!-- pàgina 8 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 intercomunicació a temps real i la disponibilitat dels mitjans durant tota la sessió. Es consideren mitjans vàlids el correu electrònic, les audioconferències i les videoconferències. 
 
@@ -276,7 +272,6 @@ Segona part: S’hi avaluarà l’expressió oral amb la lectura en veu alta d�
 
 <!-- pàgina 9 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 La durada màxima d’aquesta prova serà determinada pel Tribunal qualificador. El resultat de l’exercici serà d’APTE/A o de NO APTE/A, i caldrà obtenir la qualificació d’APTE/A per a participar en el procés selectiu. 
 
@@ -314,7 +309,6 @@ El certificat de serveis prestats de la resta d’Administracions o ens del sect
 
 <!-- pàgina 10 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 - El règim jurídic amb indicació de la vinculació amb l’Administració o ens del sector públic (laboral temporal/ laboral fix/ funcionarial interí/ funcionarial de carrera). 
 
@@ -348,7 +342,6 @@ Per acreditar els treballs realitzat en l’empresa privada caldrà aportar com 
 
 <!-- pàgina 11 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 Reglada (màxim 1 punt) FP 1 o FPGM: 1 punt 
 
@@ -379,7 +372,6 @@ El Tribunal desestimarà les simples declaracions i justificants que donin lloc 
 
 <!-- pàgina 12 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 l’autenticitat dels mèrits o sobre la seva equivalència o prevalença respecte dels requerits, així com els documents que no continguin informació suficient per valorar adequadament els mèrits. 
 
@@ -411,7 +403,6 @@ En aquest sentit, a més dels originals o còpies compulsades o autèntiques de 
 
 <!-- pàgina 13 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 concurrència dels requisits establerts en l’article 57 del Reial decret legislatiu 5/2015, de 30 d’octubre, pel que s’aprova el text refós de la Llei de l’Estatut bàsic de l’empleat públic mitjançant l’aportació de documentació suficient expedida per les autoritats competents. 
 
@@ -433,7 +424,6 @@ Els qui tinguin la condició de personal de l’Ajuntament de Peramola resten ex
 
 <!-- pàgina 14 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 les condicions i els requisits ja acreditats i que no requereixen actualització; i únicament han d’acreditar les circumstàncies de les quals no hi hagi constància. 
 
@@ -465,7 +455,6 @@ En el cas de personal que presti serveis de forma estacional o de temporada, el 
 
 <!-- pàgina 15 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 produirà comunicant-li l’extinció de la relació de serveis amb l’Ajuntament de Peramola. 
 
@@ -499,7 +488,6 @@ Quart. En el cas que sorgeixi una nova substitució o vacant a l’Ajuntament qu
 
 <!-- pàgina 16 -->
 
-AJUNTAMENT DE PERAMOLA 
 
 la nova contractació, respectant l’ordre de puntuació. En el cas que la refusés, el candidat o candidata mantindrà la seva  posició a la borsa per ulteriors necessitats i es contactarà amb la persona següent de la llista. 
 

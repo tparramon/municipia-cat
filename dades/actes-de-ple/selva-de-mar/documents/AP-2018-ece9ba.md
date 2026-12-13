@@ -95,7 +95,6 @@ Posada a votació la proposta, voten a favor de la mateixa la totalitat dels sen
 
 Tot seguit, l’Alcalde de la Corporació posa de manifest al senyors presents, que amb caràcter d’urgència caldria incloure en l’ordre del dia de la sessió ordinària del dia d’avui els següents punts: 
 
-Plaça Camp de l’Obra, 2  17489 – La Selva de Mar   telf. i fax: 972 387 228 Correu electrònic: ajuntament@selvamar.cat – NIF P1720000G
 
 <!-- pàgina 3 -->
 
@@ -139,7 +138,6 @@ Prog. Econ.
 
 - 2018/11, de transferència de crèdits entre aplicacions de diferents capítols i àrees de despesa. 
 
-Plaça Camp de l’Obra, 2  17489 – La Selva de Mar   telf. i fax: 972 387 228 Correu electrònic: ajuntament@selvamar.cat – NIF P1720000G
 
 <!-- pàgina 4 -->
 
@@ -177,4 +175,3 @@ diligència.- per a fer constar que aquesta acta de la sessió ordinària del Pl
 
 El Secretari. 
 
-Plaça Camp de l’Obra, 2  17489 – La Selva de Mar   telf. i fax: 972 387 228 Correu electrònic: ajuntament@selvamar.cat – NIF P1720000G

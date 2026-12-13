@@ -52,7 +52,6 @@ _Pàg._
 
 <!-- pàgina 2 -->
 
-_Data obtenció 02/06/2020 5:04:55P_ 
 
 **Ajuntament de Tiana** 
 
@@ -91,7 +90,6 @@ _Pàg._
 
 <!-- pàgina 3 -->
 
-_Data obtenció 02/06/2020 5:04:55P_ 
 
 **Ajuntament de Tiana** 
 
@@ -130,7 +128,6 @@ _Pàg._
 
 <!-- pàgina 4 -->
 
-_Data obtenció 02/06/2020 5:04:55P_ 
 
 **Ajuntament de Tiana** 
 
@@ -169,7 +166,6 @@ _Pàg._
 
 <!-- pàgina 5 -->
 
-_Data obtenció 02/06/2020 5:04:55P_ 
 
 **Ajuntament de Tiana** 
 
@@ -208,7 +204,6 @@ _Pàg._
 
 <!-- pàgina 6 -->
 
-_Data obtenció 02/06/2020 5:04:55P_ 
 
 **Ajuntament de Tiana** 
 
@@ -247,7 +242,6 @@ _Pàg._
 
 <!-- pàgina 7 -->
 
-_Data obtenció 02/06/2020 5:04:55P_ 
 
 **Ajuntament de Tiana** 
 
@@ -287,7 +281,6 @@ _Pàg._
 
 <!-- pàgina 8 -->
 
-_Data obtenció 02/06/2020 5:04:55P_ 
 
 **Ajuntament de Tiana** 
 
@@ -323,7 +316,6 @@ _Pàg._
 
 <!-- pàgina 9 -->
 
-_Data obtenció 02/06/2020 5:04:55P_ 
 
 **Ajuntament de Tiana** 
 
@@ -361,7 +353,6 @@ _Pàg._
 
 <!-- pàgina 10 -->
 
-_Data obtenció 02/06/2020 5:04:55P_ 
 
 **Ajuntament de Tiana** 
 

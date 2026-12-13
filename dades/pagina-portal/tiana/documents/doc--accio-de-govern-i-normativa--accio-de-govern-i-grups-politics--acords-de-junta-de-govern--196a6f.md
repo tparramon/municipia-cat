@@ -48,7 +48,6 @@ JGL200722
 
 <!-- pàgina 2 -->
 
-JGL200722 
 
 **<mark>XICS" DINS DELS ACTES DE FESTA MAJOR 2022.</mark>** 
 
@@ -88,7 +87,6 @@ JGL200722
 
 <!-- pàgina 3 -->
 
-JGL200722 
 
 - Aprovar la relació comptable de factures **F/2022/50** comprensiva de **7** fulls, per un import de **79.061,53€** en els termes que consten a l’informe d’intervenció. (Exp. 2061/2022). 
 
@@ -118,7 +116,6 @@ Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48011 "Ajut
 
 <!-- pàgina 4 -->
 
-JGL200722 
 
 Autoritzar i disposar a càrrec de l'aplicació pressupostària 2310-48010 "Ajuts socials" del pressupost 2022, prorrogat de 2021 , una despesa de 196,86 euros per ajut per a  llibres curs 2022-23". (EXP 2017/2022) 
 
@@ -148,7 +145,6 @@ De conformitat amb els informes tècnics que consten a l'expedient, s'acorda:
 
 <!-- pàgina 5 -->
 
-JGL200722 
 
 # **<mark>6.CONTRACTACIÓ ESPECTACLE “BUFFALO BILL A BARCELONA” DINS ELS ACTES DE LA FESTA MAJOR.</mark>** 
 
@@ -182,7 +178,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 6 -->
 
-JGL200722 
 
 = 4.598, 00 euros , de conformitat amb l’oferta presentada per registre en data 2022-E-RE-1671 de 8 de juliol de 2022. 
 
@@ -220,7 +215,6 @@ De conformitat amb els preceptes citats anteriorment i altres de procedent i gen
 
 <!-- pàgina 7 -->
 
-JGL200722 
 
 d’alcaldia 155/2022, de 25 d’abril, que atribueix a la Junta de Govern Local la competència com a òrgan de contractació de les contractacions d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -250,7 +244,6 @@ En aquest moment de la sessió s’incorpora la Regidora Sra. Cristina Comas.
 
 <!-- pàgina 8 -->
 
-JGL200722 
 
 Vist l’informe d’inici d’expedient de data 4 de juliol de 2022 per contractació concert The Penguins "Reagae per Xics"  dins dels actes de Festa Major 2022. 
 
@@ -280,7 +273,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 9 -->
 
-JGL200722 
 
 pressupostària de despesa 3380 22609  “Cicle Festiu/Festivals Artístics” de l’exercici 2022, prorrogat del 2021. 
 
@@ -316,7 +308,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat.
 
 <!-- pàgina 10 -->
 
-JGL200722 
 
 <mark>10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -349,7 +340,6 @@ Vista la proposta presentada per ARTS MANAGERS S.L. obrant a l’expedient.
 
 <!-- pàgina 11 -->
 
-JGL200722 
 
 Vist l’informe d’adjudicació de contractació menor de data 12 de juliol, obrant a l’expedient. 
 
@@ -381,7 +371,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat.
 
 <!-- pàgina 12 -->
 
-JGL200722 
 
 # **<mark>11.- CONTRACTACIÓ ESPECTACLE DE CARRER FESTA MAJOR.</mark>** 
 
@@ -415,7 +404,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 13 -->
 
-JGL200722 
 
 Segon. Autoritzar i disposar una despesa per import de 1.815,00 € (Preu: 1.500€ + 21% d’IVA: 315,00€ ), a favor de XIP XAP, S.L., amb CIF B25221953, amb càrrec a l’aplicació pressupostària CICLE FESTIU /FESTIVALS ARTÍSTICS – 3380 22609 – de l’exercici 2022, prorrogat del 2021. 
 
@@ -451,7 +439,6 @@ De conformitat amb els preceptes citats anteriorment i altres de procedent i gen
 
 <!-- pàgina 14 -->
 
-JGL200722 
 
 administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -481,7 +468,6 @@ Vist que durant el termini de presentació d’ofertes han presentat proposta el
 
 <!-- pàgina 15 -->
 
-JGL200722 
 
 
 Vista l’acta de la mesa de contractació sobre la reunió celebrada en data 20 de juny de 2022, i que es pot consultar al següent enllaç. 
@@ -503,7 +489,6 @@ De conformitat amb els preceptes citats anteriorment i altres de procedent i gen
 
 <!-- pàgina 16 -->
 
-JGL200722 
 
 **Segon** . Autoritzar una despesa addicional per a l’anualitat 2024 per import de 698,41 euros amb càrrec a l’aplicació pressupostària de despesa 1621 277.06 condicionada a l’existència de crèdit adequat i suficient per a finançar les obligacions derivades del contracte a l’exercici corresponent, de conformitat amb l’Ordre del Ministeri d’Hisenda 1357/2013, d’11 de juny. 
 
@@ -526,7 +511,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat.
 
 <!-- pàgina 17 -->
 
-JGL200722 
 
 Aprovar, de conformitat amb els informes tècnics favorables que consten a l’expedient, la devolució sol·licitada  per l’empresa  FIRTEC SAU (NIF A60493582)  de la fiança constituïda en data 07/02/2019, per respondre de les obres de “Treballs de remodelació del Carrer Cruspinera”, per import de 10.601,56 euros. (Exp. 2134/2018) 
 
@@ -552,7 +536,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat.
 
 <!-- pàgina 18 -->
 
-JGL200722 
 
 Vist l’informe d’inici d’expedient de data 12 de juliol de 2022 per a gravació i edició vídeo guia de recursos 
 
@@ -584,7 +567,6 @@ En conseqüència, la Junta de Govern Local
 
 <!-- pàgina 19 -->
 
-JGL200722 
 
 **Quart.** Comunicar a l’interessar que haurà d’incloure la referència següent als albarans i factures: 220220007871 
 
@@ -614,7 +596,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat.
 
 <!-- pàgina 20 -->
 
-JGL200722 
 
 Sotmesa la proposta a votació, és aprovada per unanimitat. 
 
@@ -650,7 +631,6 @@ De conformitat amb els preceptes citats anteriorment i altres de procedent i gen
 
 <!-- pàgina 21 -->
 
-JGL200722 
 
 d’obres, subministraments, serveis, gestió de serveis públics, contractes administratius especials i contractes privats quan el seu import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys. 
 
@@ -688,7 +668,6 @@ Vist el document comptable provisional emès per intervenció.
 
 <!-- pàgina 22 -->
 
-JGL200722 
 
 Bases d´execució del pressupost aprovades per acord del Ple de l´Ajuntament de Tiana de data 4 de maig de 2021. 
 
@@ -718,7 +697,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat.
 
 <!-- pàgina 23 -->
 
-JGL200722 
 
 # **<mark>21.- CONCESSIÓ AJUTS EXTRAESCOLARS CURS 2021-2022.</mark>** 
 
@@ -749,7 +727,6 @@ Sotmesa la proposta a votació, és aprovada per unanimitat.
 
 <!-- pàgina 24 -->
 
-JGL200722 
 
 <mark>i quaranta  minuts, i s’estén la present acta que jo, la Secretària , certifico.</mark> 
 

@@ -61,7 +61,6 @@ Pàg. 1
 
 <!-- pàgina 2 -->
 
-Contractes menors - any 2014 
 
 |**_EMPRESA_**|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -97,11 +96,9 @@ Contractes menors - any 2014
 ||||115,20 €|663,75 €|14/05/2014|
 
 
-Pàg. 2
 
 <!-- pàgina 3 -->
 
-Contractes menors - any 2014 
 
 |**_EMPRESA_**|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -136,11 +133,9 @@ Contractes menors - any 2014
 |CONSTRUCCIONS DEUMAL SA|menor|49.586,76 €|10.413,22 €|59.999,98 €|24/09/2014|
 
 
-Pàg. 3
 
 <!-- pàgina 4 -->
 
-Contractes menors - any 2014 
 
 |**_EMPRESA_**|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -169,11 +164,9 @@ Contractes menors - any 2014
 |MATERIALS SOLER SCP|Festa Major de l'Aplec del Remei||630,00 €|3.630,00 €|08/10/2014|
 
 
-Pàg. 4
 
 <!-- pàgina 5 -->
 
-Contractes menors - any 2014 
 
 |**_EMPRESA_**|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -207,11 +200,9 @@ Contractes menors - any 2014
 |CREAJAG, SL/ COMAT&VALCO|Bancsicadires|4.075,17€|855,79 €|4.930,96 €|03/12/2014|
 
 
-Pàg. 5
 
 <!-- pàgina 6 -->
 
-Contractes menors - any 2014 
 
 |**_EMPRESA_**|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -249,11 +240,9 @@ Contractes menors - any 2014
 |COBLA CIUTAT DE GRANOLLERS|Concert de sardanes Cobla Ciutat de Granollers|850,00 €|178,50 €|1.028,50 €|16/12/2014|
 
 
-Pàg. 6
 
 <!-- pàgina 7 -->
 
-Contractes menors - any 2014 
 
 |**_EMPRESA_**<br>|**_Descripció_**|**_Import_**|**_IVA_**|**_TOTAL_**|**_Data aprovació_**|
 |---|---|---|---|---|---|
@@ -264,5 +253,4 @@ Contractes menors - any 2014
 |ARES SPORT EVENTS S.L.|Scalextric Gegant|560,00 €|117,60 €|677,60 €|16/12/2014|
 
 
-Pàg. 7
 

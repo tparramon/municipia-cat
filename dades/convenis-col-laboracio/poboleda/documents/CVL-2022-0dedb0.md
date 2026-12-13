@@ -73,7 +73,6 @@ _2. Tots els padrons municipals es gestionaran per mitjans informàtics. Les Com
 
 SIGNAT ELECTRÒNICAMENT PER: 
 
-a - DNI ** (SIG) el dia 10/02/2022 a les 12:05:30, ** JOSEP MARIA DIAZ (R: P4311400H) el dia 10/02/2022 a les 12:47:07, 
 
 Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:47:26 i 
 
@@ -111,7 +110,6 @@ Les raons que justifiquen l’encàrrec de gestió són les següents:
 
 SIGNAT ELECTRÒNICAMENT PER: 
 
-a - DNI ** (SIG) el dia 10/02/2022 a les 12:05:30, ** JOSEP MARIA DIAZ (R: P4311400H) el dia 10/02/2022 a les 12:47:07, 
 
 Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:47:26 i 
 
@@ -155,7 +153,6 @@ Amb motiu de l’encàrrec de la gestió informatitzada del Padró d’habitants
 
 SIGNAT ELECTRÒNICAMENT PER: Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:47:26 i 
 
-a - DNI ** (SIG) el dia 10/02/2022 a les 12:05:30, ** JOSEP MARIA DIAZ (R: P4311400H) el dia 10/02/2022 a les 12:47:07, 
 
 ** (SIG) el dia 11/02/2022 a les 10:52:14
 
@@ -229,7 +226,6 @@ La categoria de persones interessades afectades és la dels veïns del municipi 
 
 SIGNAT ELECTRÒNICAMENT PER: Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:47:26 i 
 
-a - DNI ** (SIG) el dia 10/02/2022 a les 12:05:30, ** JOSEP MARIA DIAZ (R: P4311400H) el dia 10/02/2022 a les 12:47:07, 
 
 ** (SIG) el dia 11/02/2022 a les 10:52:14
 
@@ -261,7 +257,6 @@ El contractista, que també té la condició d'encarregat del tractament, està 
 
 SIGNAT ELECTRÒNICAMENT PER: Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:47:26 i 
 
-a - DNI ** (SIG) el dia 10/02/2022 a les 12:05:30, ** JOSEP MARIA DIAZ (R: P4311400H) el dia 10/02/2022 a les 12:47:07, 
 
 ** (SIG) el dia 11/02/2022 a les 10:52:14
 
@@ -301,7 +296,6 @@ Si se’n disposa, cal facilitar, com a mínim, la informació següent:
 
 SIGNAT ELECTRÒNICAMENT PER: 
 
-a - DNI ** (SIG) el dia 10/02/2022 a les 12:05:30, ** JOSEP MARIA DIAZ (R: P4311400H) el dia 10/02/2022 a les 12:47:07, 
 
 Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:47:26 i 
 
@@ -345,7 +339,6 @@ La comunicació s’ha de fer en un llenguatge clar i senzill i, com a mínim, c
 
 SIGNAT ELECTRÒNICAMENT PER: Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:47:26 i 
 
-a - DNI ** (SIG) el dia 10/02/2022 a les 12:05:30, ** JOSEP MARIA DIAZ (R: P4311400H) el dia 10/02/2022 a les 12:47:07, 
 
 ** (SIG) el dia 11/02/2022 a les 10:52:14
 
@@ -391,7 +384,6 @@ Això no obstant, si la Diputació de Tarragona establís un preu públic per la
 
 SIGNAT ELECTRÒNICAMENT PER: 
 
-a - DNI ** (SIG) el dia 10/02/2022 a les 12:05:30, ** JOSEP MARIA DIAZ (R: P4311400H) el dia 10/02/2022 a les 12:47:07, 
 
 Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:47:26 i 
 
@@ -435,7 +427,6 @@ La naturalesa jurídica d’aquest Conveni és administrativa, i en el supòsit 
 
 SIGNAT ELECTRÒNICAMENT PER: Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:47:26 i 
 
-a - DNI ** (SIG) el dia 10/02/2022 a les 12:05:30, ** JOSEP MARIA DIAZ (R: P4311400H) el dia 10/02/2022 a les 12:47:07, 
 
 ** (SIG) el dia 11/02/2022 a les 10:52:14
 
@@ -447,6 +438,5 @@ Per la Diputació de Tarragona Per l’Ajuntament La presidenta, L’alcalde Noe
 
 SIGNAT ELECTRÒNICAMENT PER: Noemí Llauradó i Sans (R:P4300000I) el dia 10/02/2022 a les 20:47:26 i 
 
-a - DNI ** (SIG) el dia 10/02/2022 a les 12:05:30, ** JOSEP MARIA DIAZ (R: P4311400H) el dia 10/02/2022 a les 12:47:07, 
 
 ** (SIG) el dia 11/02/2022 a les 10:52:14

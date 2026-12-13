@@ -64,11 +64,9 @@ Plaça de l'Ajuntament, s/n. 08559 El Brull. Tel. 938 840 041. Fax 938 841 054. 
 
 <!-- pàgina 2 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_3_IMVTM _19112021** 
 
 ESTAT 
 
@@ -110,15 +108,12 @@ Per poder gaudir de l’exempció a què es refereix l’apartat anterior, els i
 Caldrà justificar la destinació del vehicle, per a la qual cosa s’adjuntarà a la sol·licitud una manifestació signada pel titular del vehicle on s’especifiqui si aquest serà conduït per ell mateix o bé es destinarà al seu transport. 
 
 
-Plaça de l'Ajuntament, s/n. 08559 El Brull. Tel. 938 840 041. Fax 938 841 054. brull@elbrull.cat. www.elbrull.cat. NIF: P0802600G
 
 <!-- pàgina 3 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_3_IMVTM _19112021** 
 
 SIGNATURES 
 
@@ -158,15 +153,12 @@ El caràcter històric del vehicle s’acreditarà aportant la certificació de 
 - b) S’estableix una bonificació del 50% als vehicles que tinguin una antiguitat superior als 25 anys. 
 
 
-Plaça de l'Ajuntament, s/n. 08559 El Brull. Tel. 938 840 041. Fax 938 841 054. brull@elbrull.cat. www.elbrull.cat. NIF: P0802600G
 
 <!-- pàgina 4 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_3_IMVTM _19112021** 
 
 ESTAT 
 
@@ -208,15 +200,12 @@ En cap cas les bonificacions establertes en aquest punt seran acumulables.
 |2 De 8 fins a 11,99 cavalls fiscals|47,34|
 
 
-Plaça de l'Ajuntament, s/n. 08559 El Brull. Tel. 938 840 041. Fax 938 841 054. brull@elbrull.cat. www.elbrull.cat. NIF: P0802600G
 
 <!-- pàgina 5 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_3_IMVTM _19112021** 
 
 SIGNATURES 
 
@@ -269,15 +258,12 @@ La potència fiscal expressada en cavalls fiscals és l’establerta d’acord a
 Llevat de determinació legal en contra, per a la determinació de les diverses classes de vehicles s’estarà al que es disposa en el Reglament general de vehicles. 
 
 
-Plaça de l'Ajuntament, s/n. 08559 El Brull. Tel. 938 840 041. Fax 938 841 054. brull@elbrull.cat. www.elbrull.cat. NIF: P0802600G
 
 <!-- pàgina 6 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_3_IMVTM _19112021** 
 
 ESTAT 
 
@@ -317,15 +303,12 @@ Quan l’adquisició tingui lloc en un altre exercici, correspondrà a l’adqui
 ## **Article 8.- Règims de declaració i d’ingrés** 
 
 
-Plaça de l'Ajuntament, s/n. 08559 El Brull. Tel. 938 840 041. Fax 938 841 054. brull@elbrull.cat. www.elbrull.cat. NIF: P0802600G
 
 <!-- pàgina 7 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_3_IMVTM _19112021** 
 
 SIGNATURES 
 
@@ -359,15 +342,12 @@ En tot cas, amb caràcter previ a la matriculació del vehicle, l’oficina gest
 2. En el supòsit regulat en l’apartat anterior, la recaptació de les quotes corresponents es realitzarà mitjançant el sistema de padró anual. 
 
 
-Plaça de l'Ajuntament, s/n. 08559 El Brull. Tel. 938 840 041. Fax 938 841 054. brull@elbrull.cat. www.elbrull.cat. NIF: P0802600G
 
 <!-- pàgina 8 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_3_IMVTM _19112021** 
 
 ESTAT 
 
@@ -403,15 +383,12 @@ En cas de no aportar dins el termini assenyalat la documentació indicada, l'ORG
 a) En el cas que el deute satisfet fos inferior a l’import correcte, l’ORGT practicarà una liquidació complementària. 
 
 
-Plaça de l'Ajuntament, s/n. 08559 El Brull. Tel. 938 840 041. Fax 938 841 054. brull@elbrull.cat. www.elbrull.cat. NIF: P0802600G
 
 <!-- pàgina 9 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_3_IMVTM _19112021** 
 
 SIGNATURES 
 
@@ -451,15 +428,12 @@ b) Presentació telemàtica d'autoliquidacions, declaracions, comunicacions i al
 3. Per a l’efectivitat de la col·laboració social a què es refereixen els apartats anteriors, caldrà subscriure el corresponent conveni. 
 
 
-Plaça de l'Ajuntament, s/n. 08559 El Brull. Tel. 938 840 041. Fax 938 841 054. brull@elbrull.cat. www.elbrull.cat. NIF: P0802600G
 
 <!-- pàgina 10 -->
 
-IDENTIFICADORS 
 
 **DOCUMENT** 
 
-ORDENANÇA (TD01-013): **ORDEN_OF_3_IMVTM _19112021** 
 
 SIGNATURES 
 
@@ -489,5 +463,4 @@ Així mateix, la quantia i l’abast del benefici fiscal seran, per a cada exerc
 Les modificacions produïdes per Llei de Pressupostos Generals de l’Estat o altra norma de rang legal que afectin a qualsevol element d’aquest impost seran d’aplicació automàtica dins l’àmbit d’aquesta Ordenança. 
 
 
-Plaça de l'Ajuntament, s/n. 08559 El Brull. Tel. 938 840 041. Fax 938 841 054. brull@elbrull.cat. www.elbrull.cat. NIF: P0802600G
 

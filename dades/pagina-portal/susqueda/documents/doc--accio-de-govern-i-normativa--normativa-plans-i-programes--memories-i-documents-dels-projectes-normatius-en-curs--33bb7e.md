@@ -39,7 +39,6 @@ Amb l’objectiu d’adaptar el servei a la normativa vigent, d’assolir un niv
 
 **Vigència:** 26/03/2026 **Última modificació:** 26/03/2026 
 
-Pàgina **2** de **10** 
 
 
 administratives innecessàries o accessòries i, mitjançant la seva aplicació, racionalitzar la gestió de recursos públics. 
@@ -72,7 +71,6 @@ L’Ajuntament conserva les funcions no delegables que impliquen l’exercici de
 
 **Vigència:** 26/03/2026 **Última modificació:** 26/03/2026 
 
-Pàgina **3** de **10** 
 
 
 - _b)_ La disponibilitat, cura, neteja, manteniment, conservació i condicionament del cementiri. 
@@ -119,7 +117,6 @@ L’Ajuntament ha de garantir la prestació adequada del servei, mitjançant una
 
 **Vigència:** 26/03/2026 **Última modificació:** 26/03/2026 
 
-Pàgina **4** de **10** 
 
 
 3. L’ossera general és el lloc on, de manera ordenada i individualitzada, es dipositen les restes provinents de les exhumacions. Aquestes restes han d’estar identificades amb la data i la sepultura d’on provenen. 
@@ -158,7 +155,6 @@ Pot atorgar-se una concessió de caràcter provisional:
 
 **Vigència:** 26/03/2026 **Última modificació:** 26/03/2026 
 
-Pàgina **5** de **10** 
 
 
 termini, i sense causes que en justifiquin la pròrroga, s’ha de traslladar el cadàver a la primera sepultura. 
@@ -191,7 +187,6 @@ El dret funerari està exclòs de tota transacció mercantil i disponibilitat a 
 
 **Vigència:** 26/03/2026 **Última modificació:** 26/03/2026 
 
-Pàgina **6** de **10** 
 
 
 # **Article 14. Requisits personals per a la transmissió** 
@@ -230,7 +225,6 @@ _d_ ) Per renúncia expressa de la persona que n’és titular, formulada per es
 
 **Vigència:** 26/03/2026 **Última modificació:** 26/03/2026 
 
-Pàgina **7** de **10** 
 
 
 2. L’extinció del dret funerari motivada per qualsevol supòsit diferents del de ruïna comporta la reversió de la sepultura a favor de l’Ajuntament, que podrà concedir noves concessions sobre aquesta, previ pagament de les taxes i drets corresponents. En el cas que hi hagi restes en la sepultura, s’han de traslladar segons el que determina aquest Reglament. 
@@ -273,7 +267,6 @@ Les inhumacions realitzades fora del cementiri, en llocs prèviament autoritzats
 
 **Vigència:** 26/03/2026 **Última modificació:** 26/03/2026 
 
-Pàgina **8** de **10** 
 
 
    3. Si la persona que s’ha d’inhumar és la titular que consta als registres esmentats en el paràgraf anterior, ja queda suficientment acreditat. 
@@ -316,7 +309,6 @@ Per a la pràctica d’aquestes exhumacions es requereix la presència del titul
 
 **Vigència:** 26/03/2026 **Última modificació:** 26/03/2026 
 
-Pàgina **9** de **10** 
 
 
 3. L’Ajuntament pot disposar sempre de sepultures considerades de beneficència per a noves inhumacions, encara que això impliqui el buidatge de les restes cadavèriques que hi hagi per dipositar-les a la fossa comuna. S’han de respectar, però, els terminis reglamentaris que esmenta l’article 19.2 d’aquest Reglament. 
@@ -353,7 +345,6 @@ Les mateixes normes s’aplicaran en aquells casos en que no se sàpiga la data 
 
 **Vigència:** 26/03/2026 **Última modificació:** 26/03/2026 
 
-Pàgina **10** de **10** 
 
 
 **Tercera.-** En cas que es desconegui la data d’expedició del títol, a l’efecte del transcurs de la durada de la concessió es tindrà en compte l’última data coneguda en la qual s’hagi practicat una inhumació a la sepultura. En cas que aquesta data també es desconegui, s’haurà de considerar l’última data que consti de realització de qualsevol actuació en la sepultura. 

@@ -76,9 +76,7 @@ La Bisbal de Falset a 1 de febrer de 2016
 
 aj.bisbalfalsetCaltanet.org
 
-Tel. 977 81 90 12 - Fax 977 81 91 50
 
-43372 LA BISBAL DE FALSET (Tarragona)
 
 c/ La Palma, 4
 
@@ -135,9 +133,7 @@ Despeses que cal finançar:
 
 aj. bisbalfalsetGaltanet.org
 
-Tel. 977 81 90 12 - Fax 977 81 91 50
 
-43372 LA BISBAL DE FALSET (Tarragona)
 
 c/ La Palma, 4
 
@@ -193,9 +189,7 @@ ampliable, el president ha d'ordenar la incoació de l'expedient de concessió d
 
 aj.bisbalfalsetCoaltanet.org
 
-Tel. 977 81 90 12 - Fax 977 81 91 50
 
-43372 LA BISBAL DE FALSET (Tarragona)
 
 e/ La Palma, 4
 
@@ -250,9 +244,7 @@ Detall del corresponent finançament:
 
 aj. bisbalfalsetGaltanet.org
 
-Tel. 977 81 90 12 - Fax 977 81 91 50
 
-43372 LA BISBAL DE FALSET (Tarragona)
 
 c/ La Palma, 4
 

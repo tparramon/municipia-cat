@@ -100,7 +100,6 @@ Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 �
 |Article  2. Fet imposable. ......................................................................................... 40|
 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 3 -->
 
@@ -146,7 +145,6 @@ Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 �
 |Article 8. .............................................................................................................. 54|
 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 4 -->
 
@@ -237,7 +235,6 @@ ajuntament@malda.cat
 |Article 20.............................................................................................................. 74|
 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 6 -->
 
@@ -251,7 +248,6 @@ Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 �
 |**Disposició final**...................................................................................................... 75|
 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 7 -->
 
@@ -282,7 +278,6 @@ Article 2. Subjectes passius
 
 2. Els subjectes passius estaran obligats a declarar un domicili fiscal. Quan un subjecte passiu canviï el seu domicili, estarà obligat a comunicar-ho a l’Administració encarregada de la gestió tributària, mitjançant declaració expressa a aquest efecte, 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 8 -->
 
@@ -311,7 +306,6 @@ Es podran transmetre els deutes acreditats  en la data d’extinció de la perso
 
 4. Les obligacions tributàries pendents de les fundacions o entitats a què es refereix l’art. 35.4 de la Llei general tributària, en cas de dissolució d’aquestes, es transmetran als destinataris  dels béns i drets de les fundacions, o als partícips o cotitulars de les dites entitats. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 9 -->
 
@@ -338,7 +332,6 @@ Article 4. Exempcions i bonificacions
 
 1. Estaran exempts d'aquest impost: 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 10 -->
 
@@ -366,7 +359,6 @@ A l’efecte de poder gaudir de l’exempció a que es refereix l’apartat ante
 
 2. Igualment s’haurà de justificar la destinació del vehicle, el seu ús exclusiu  i el no gaudiment d’altra exempció d’aquest tipus per cap altre vehicle. Aquesta justificació es realitzarà mitjançant manifestació signada pel titular del vehicle. La falsedat en aquesta manifestació constituirà infracció greu, d’acord amb l’establert a l’article 194 de la Llei 58/2003, General Tributària. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 11 -->
 
@@ -400,7 +392,6 @@ Els vehicles que tinguin una antiguitat mínima de 25 anys comptats a partir de 
 
 <u>ambient.</u> 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 12 -->
 
@@ -430,7 +421,6 @@ Article 6. Quota tributària
 
 1. A les quotes del quadre de tarifes de l'impost fixat en l'article 95 de la Llei  reguladora de les hisendes locals, se’ls aplicarà un coeficient d’1,25. Aquest coeficient s’aplicarà fins i tot en el supòsit en què l’esmentat quadre sigui modificat per la Llei de pressupostos generals de l’Estat. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 13 -->
 
@@ -458,7 +448,6 @@ Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 �
 |- De menys de 16 cavalls fiscals|17,67|1,30|22,97||
 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 14 -->
 
@@ -485,7 +474,6 @@ Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 �
 
 - Cal establir la potència fiscal expressada en cavalls fiscals, d'acord amb allò que disposa l’Annex V del Reial decret 2822/98, de 23 de desembre, pel qual s’aprova el Reglament general de vehicles. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 15 -->
 
@@ -513,7 +501,6 @@ Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 �
 
 Article 7. Període impositiu i acreditació de l'impost 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 16 -->
 
@@ -539,7 +526,6 @@ Si el vehicle s’adquireix en el mateix exercici en què fou entregat a la comp
 
 Quan l’adquisició tingui lloc en un altre exercici, correspondrà a l’adquirent pagar la quota de l’impost segons el previst al punt 3 d’aquest article. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 17 -->
 
@@ -585,7 +571,6 @@ Article 10. Gestió per delegació
 
 3. Totes les actuacions de gestió i recaptació que dugui a terme l'Organisme s'ajustaran al que preveu la normativa vigent i a la seva Ordenança general de gestió, inspecció i recaptació, aplicable als processos de gestió dels ingressos locals, la titularitat dels 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 19 -->
 
@@ -611,14 +596,12 @@ Així mateix, la quantia i l’abast del benefici fiscal serà, per a cada exerc
 
 El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Entrada en vigor el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 20 -->
 
 **20** 
 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 21 -->
 
@@ -644,7 +627,6 @@ c) Recollida, transport i tractament dels residus generats en comerços i servei
 
 2. Es consideren també residus domèstics: els que es generen en les llars d’aparells elèctrics i electrònics; roba; piles; acumuladors; mobles i estris; els residus i runes 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 22 -->
 
@@ -676,7 +658,6 @@ Article 5è. Quota Tributària
 
 - Per establiment: 90,20 €/ any 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 23 -->
 
@@ -700,7 +681,6 @@ Article 7è. Règim de declaració i ingrés
 
 El cobrament de les quotes s'efectuarà semestralment, en el període que aprovi i anunciï l’Ajuntament, el qual no serà inferior a dos mesos. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 24 -->
 
@@ -724,7 +704,6 @@ Disposició Addicional.- Modificació dels preceptes de l'ordenança i de les re
 
 Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 25 -->
 
@@ -736,7 +715,6 @@ El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provi
 <!-- Start of picture text -->
 25<br><!-- End of picture text -->
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 26 -->
 
@@ -802,7 +780,6 @@ Article 7. Meritació
 
 - a) En la data de presentació de la corresponent sol·licitud de la llicència de connexió, si el subjecte passiu la formula expressament. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 28 -->
 
@@ -838,7 +815,6 @@ Contra el present acord, es podrà interposar recurs contenciós-administratiu, 
 
 **29** 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 30 -->
 
@@ -862,7 +838,6 @@ Article 3r.- Subjecte passiu
 
 Article 4t.- Responsables 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 31 -->
 
@@ -890,7 +865,6 @@ La quota a satisfer per aquesta taxa s’obté de l’aplicació de les tarifes 
 |Ocupació o reserva especial de la via pública o terrenys d'ús públic<br>que facin els industrials amb materials o productes de la indústria o<br>comerç a què dediquen la seva activitat, inclosos els vagons o<br>vagonetes metàl·liques anomenats “containers”; amb runes,<br>materials de construcció (palets,...)etc||
 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 32 -->
 
@@ -918,7 +892,6 @@ Article 7è.- Normes de gestió
 
 1. Les quotes tributàries es liquidaran per cada aprofitament sol·licitat o realitzat i no es podran reduir pels períodes naturals de temps assenyalats en el epígrafs respectius. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 33 -->
 
@@ -946,7 +919,6 @@ Article 10è.- Règim de declaració i d’ingrés
 
 2. La taxa s’exigirà en règim d’autoliquidació quan els procediments s’iniciïn a instància del subjecte passiu. A aquests efectes, quan es presenti la sol·licitud que iniciï l’actuació o l’expedient es complimentarà també degudament l’imprès d’autoliquidació. L’interessat haurà d’adjuntar a la sol·licitud l’acreditació d’haver efectuat el pagament de la taxa. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 34 -->
 
@@ -962,7 +934,6 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a la
 
 El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Començarà a regir el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 35 -->
 
@@ -998,7 +969,6 @@ Estaran exempts del pagament de la taxa els següents serveis:
 
 1. Els enterraments dels asilats procedents de beneficència, sempre que la 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 36 -->
 
@@ -1056,7 +1026,6 @@ Disposició Final
 
 El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Començarà a regir el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 38 -->
 
@@ -1088,7 +1057,6 @@ Quota tributària del servei de residència assistida :
 |Quota mensual per resident, alta dependència    ( Grau III)|1.850€|
 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 39 -->
 
@@ -1133,7 +1101,6 @@ Quota tributària del servei de bugaderia:
 
 El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Començarà a regir el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 40 -->
 
@@ -1159,7 +1126,6 @@ Article 4. Subjectes passius.
 
 Són subjectes passius en concepte de contribuents, les persones físiques o jurídiques, així com les entitats a que es refereix l’Article 33 de la Llei General Tributària, que sol·liciten o resulten beneficiades pels serveis assenyalats en aquesta Ordenança. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 41 -->
 
@@ -1202,7 +1168,6 @@ Excepcionalment es poden fer abonaments per mesos i la taxa s’aplicaria propor
 |Cal presentar el carnet de família nombrosa o llibre de família||
 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 42 -->
 
@@ -1234,7 +1199,6 @@ Article 10. Infraccions i sancions.
 
 Es considerarà infractors els que sense la corresponent autorització municipal i conseqüent pagament dels drets, portin a terme les utilitzacions o aprofitaments que 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 43 -->
 
@@ -1251,7 +1215,6 @@ En tot el no previst en la present Ordenança s'estarà al que es disposa en el 
 
 El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Entrada en vigor el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 44 -->
 
@@ -1273,7 +1236,6 @@ Art. 3. Subjectes passius
 
 2. Pel que fa a la comunicació prèvia d’obres menors no subjectes a llicència urbanística, els subjectes passius seran els contribuents, persona física o jurídica que siguin propietaris o posseïdors o si s’escau arrendataris dels immobles on es realitzi el fet imposable. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 45 -->
 
@@ -1310,7 +1272,6 @@ A) Expedients referents a obres o llicències urbanístiques en general
 |B|Llicència d’obres que no requereixen projecte tècnic|60,00 €|
 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 46 -->
 
@@ -1352,7 +1313,6 @@ Quadre de tarifes
 |A|Declaració de ruïna a instància de tercers de finques urbanes|400,00 €|
 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 47 -->
 
@@ -1389,7 +1349,6 @@ D) Expedients referents a la disciplina urbanística
 
 2. S’atorgarà una bonificació equivalent al 95 % de l’import de la taxa per a obres d’adequació d’accés i supressió de barreres arquitectòniques. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 48 -->
 
@@ -1417,7 +1376,6 @@ A aquests efectes, s’entendrà iniciada aquesta activitat en la data de presen
 
 3. Totes les liquidacions que es practiquin es notificaran al subjecte passiu que substitueix el contribuent per al seu ingrés directe en les arques municipal utilitzant els mitjans de pagament i els terminis que assenyala el Reglament General de Recaptació. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 49 -->
 
@@ -1431,7 +1389,6 @@ Article 10. Infraccions i sancions.
 
 El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Començarà a regir el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 50 -->
 
@@ -1461,7 +1418,6 @@ Pressupost d’execució material
 
 ### **<u>El tipus d’actuacions que es poden acollir a aquesta comunicació estan regulades a l’article 187bis</u> - Actes subjectes a comunicació prèvia -  del Text Refós de la llei** **<u>d’urbanisme (TRLU)</u>** 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 51 -->
 
@@ -1505,7 +1461,6 @@ Obres situades a l’interior d’habitatges i locals consistents en:
 
 - Instal·lació de persianes, reixes, portes i finestres sense modificar les obertures 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 52 -->
 
@@ -1537,7 +1492,6 @@ L’Ajuntament garanteix la confidencialitat del tractament de les dades de car�
 
 **<mark>Reglament (UE) 2016/679 del Parlament i del Consell, de 27 d'abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d'aquestes dades</mark>** 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 53 -->
 
@@ -1571,7 +1525,6 @@ Article 4.
 
 No estan obligades al pagament de preus públics les administracions públiques per als aprofitaments inherents als serveis públics de comunicacions que exploten directament i per a tots els que immediatament interessen la seguretat ciutadana. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 54 -->
 
@@ -1611,7 +1564,6 @@ Per al pagament del preu públic, l’Ajuntament pot establir períodes de venci
 
 Si hom no ho hagués establert explícitament, en cas que es tracti de prestació de serveis de tracte successiu, el venciment serà l’últim dia del trimestre natural; en qualsevol altre supòsit, si el cobrament s’ha d’efectuar per ingrés directe, el venciment es produeix en el moment de la notificació, en altres casos, en el moment del requeriment del pagament. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 55 -->
 
@@ -1639,7 +1591,6 @@ Article 12.
 
 L’administració municipal pot suspendre, salvat que existeixi normes especifiques que ho prohibeixin, la prestació del servei , la realització de l’ activitat o l’aprofitament especial quan els qui estan obligats al pagament incompleixin l’obligació d’aportar les declaracions o les dades sol·licitades, quan obstaculitzin les comprovacions, o quan no satisfacin les quotes vençudes, sense perjudici d’exigir el pagament dels preus acreditats. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 56 -->
 
@@ -1677,7 +1628,6 @@ En els altres casos d’aprofitament especials, el preu ha de ser igual o superi
 
 Salvat que en el corresponent estudi econòmic no es justifiqui una altra cosa, es partirà de l’aplicació del tipus d’interès legal en el valor de mercat del terreny de domini públic que s’ocupi. Aquest valor no ha de ser necessàriament el que figuri en l’inventari municipal i pot ser el valor cadastral de la zona, el que s’ha pagat per expropiacions en 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 57 -->
 
@@ -1723,7 +1673,6 @@ f) Ensenyament en els nivells d’educació pre-escolar i educació general bàs
 
 El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 58 -->
 
@@ -1733,7 +1682,6 @@ de 2023. Entrada en vigor el dia 1 de gener de 2024, i es mantindrà vigent fins
 <!-- Start of picture text -->
 58<br><!-- End of picture text -->
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 59 -->
 
@@ -1768,7 +1716,6 @@ ANNEX A L’ORDENANÇA REGULADORA DE PREUS PÚBLICS
 
 - Dipositar una fiança de 200,00 € 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 60 -->
 
@@ -1805,7 +1752,6 @@ En tots els casos, cal fer la petició mitjançant instància genèrica adreçad
 
 - d) La pantalla del cinema no es pot retirar sense permís de l’Ajuntament de Maldà, el qual establirà les condicions per a fer-ho, en cas de sol·licitar-ho. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 61 -->
 
@@ -1815,14 +1761,12 @@ Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 �
 
 **61** 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 62 -->
 
 **62** 
 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 63 -->
 
@@ -1850,7 +1794,6 @@ Constitueix el fet imposable de la taxa, l’aprofitament especial que té lloc 
 
 1. Juntament amb el subjecte passiu, respondran solidàriament de les obligacions tributàries, les persones físiques o jurídiques a què es refereixen els article 38.1 i 39 de la Llei General Tributària. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 64 -->
 
@@ -1888,7 +1831,6 @@ Les plaques de guals estaran a llocs visibles i les facilitarà l'Ajuntament.
 
 4. Les utilitzacions ja autoritzades es meritaran l’1 de gener de cada any natural. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 65 -->
 
@@ -1922,7 +1864,6 @@ Article 10. Notificacions de les taxes
 
 En el supòsit d'aprofitaments especials continuats, la taxa que té caràcter periòdic, es notificarà personalment al sol·licitant l'alta en el registre de contribuents o padró corresponent. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 66 -->
 
@@ -1940,7 +1881,6 @@ La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació
 
 Contra el present acord, es podrà interposar recurs contenciós-administratiu, davant la Sala Contenciosa Administrativa del Tribunal Superior de Justícia de Catalunya, en el termini de dos mesos a comptar des de l'endemà a la publicació del present anunci, de conformitat amb l'article 46 de la Llei 29/1998, de 13 de juliol, de la Jurisdicció Contenciosa Administrativa. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 67 -->
 
@@ -1970,7 +1910,6 @@ ORDENANÇA FISCAL NÚM. 20 ORDENANÇA REGULADORA DE LA TAXA PER PARADES, BARRAQU
 
 <mark>No s'aplicarà bonificacions ni reduccions per a la determinació del deute.</mark> 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 68 -->
 
@@ -2004,7 +1943,6 @@ Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 �
 
 <mark>1. Quan l’ocupació de les vies públiques mitjançant els elements referits a l’article 1 hagi de durar menys d’un any, el període impositiu coincidirà amb aquell determinat en la</mark> llicència municipal. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 69 -->
 
@@ -2024,7 +1962,6 @@ Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 �
 
 <mark>El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Entrada en vigor el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents.</mark> 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 70 -->
 
@@ -2060,7 +1997,6 @@ No estan obligades al pagament de preus públics les administracions públiques 
 
 Article 5. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 71 -->
 
@@ -2098,7 +2034,6 @@ Per al pagament del preu públic, l’Ajuntament pot establir períodes de venci
 
 Si hom no ho hagués establert explícitament, en cas que es tracti de prestació de serveis de tracte successiu, el venciment serà l’últim dia del trimestre natural; en qualsevol altre supòsit, si el cobrament s’ha d’efectuar per ingrés directe, el venciment es produeix en el moment de la notificació, en altres casos, en el moment del requeriment del pagament. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 72 -->
 
@@ -2126,7 +2061,6 @@ Article 12.
 
 L’administració municipal pot suspendre, salvat que existeixi normes especifiques que ho prohibeixin, la prestació del servei , la realització de l’ activitat o l’aprofitament especial quan els qui estan obligats al pagament incompleixin l’obligació d’aportar les declaracions o les dades sol·licitades, quan obstaculitzin les comprovacions, o quan no satisfacin les quotes vençudes, sense perjudici d’exigir el pagament dels preus acreditats. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 73 -->
 
@@ -2162,7 +2096,6 @@ Salvat que en el corresponent estudi econòmic no es justifiqui una altra cosa, 
 
 Article 18. 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 74 -->
 
@@ -2214,7 +2147,6 @@ ANNEX A L’ORDENANÇA REGULADORA DE PREUS PÚBLICS
 
 **2. Preu públic per servei d’activitats (hipopresius, torneig pàdel, entre altres activitats que siguin organitzades per l’ajuntament)** 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 
 <!-- pàgina 75 -->
 
@@ -2240,5 +2172,4 @@ L’Alcalde,
 
 Josep Batlle Martorell 
 
-Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 – Fax 973 33 11 11 ajuntament@malda.cat
 

@@ -64,8 +64,6 @@ Pendents de pagament 63.125,60
 
 <!-- pàgina 2 -->
 
-Ajuntament
-de Centelles
 
 B) Estat d'execució, pressupost d'ingressos
 
@@ -136,9 +134,7 @@ II. Saldos de dubtós cobrament
 
 <!-- pàgina 3 -->
 
-Ajuntament
 
-de Centelles
 
 IH. Excés de finançament afectat 444.349,79
 
@@ -193,8 +189,6 @@ Estalvi net 1.221.302,88
 
 <!-- pàgina 4 -->
 
-Ajuntament
-de Centelles
 
 Ràtio legal d'endeutament
 D'acord amb l'art 53 del Text refós de la Llei reguladora de les hisendes locals

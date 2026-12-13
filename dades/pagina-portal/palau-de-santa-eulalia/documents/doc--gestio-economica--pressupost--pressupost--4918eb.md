@@ -58,7 +58,6 @@ C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeula
 
 <!-- pàgina 2 -->
 
-ÒRGAN EXPEDIENT SERVEIS ECONÒMICS I TRESORERIA X2025000229 SIGNATURES 1.- FRANCESC XAVIER BALDRICH FABREGA (Alcalde), 21/11/2025 09:30:48 
 
 DOCUMENT MEM Codi Segur de Verificació: 32ee3f8a-5eb4-4872-967b-41c1df7e39da Origen: Administració Identificador documento: ES_L01171194_2025_33350433 Data d'impressió: 02/02/2026 11:51:14 Pàgina 2 de 4 
 
@@ -79,15 +78,12 @@ El gràfic següent, permet observar les variacions d’un exercici a l’altre:
 
 # **2.2. Estat de despeses** 
 
-C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.cat
 
 <!-- pàgina 3 -->
 
-DOCUMENT MEM 
 
 Codi Segur de Verificació: 32ee3f8a-5eb4-4872-967b-41c1df7e39da Origen: Administració Identificador documento: ES_L01171194_2025_33350433 Data d'impressió: 02/02/2026 11:51:14 Pàgina 3 de 4 
 
-ÒRGAN EXPEDIENT SERVEIS ECONÒMICS I TRESORERIA X2025000229 SIGNATURES 1.- FRANCESC XAVIER BALDRICH FABREGA (Alcalde), 21/11/2025 09:30:48 
 
 
 Els principals canvis en l’Estat de despeses són. 
@@ -105,18 +101,14 @@ La taula següent mostra la variació respecte l’exercici anterior per capíto
 
 El gràfic següent, permet observar les variacions d’un exercici a l’altre: 
 
-C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.cat
 
 <!-- pàgina 4 -->
 
-DOCUMENT MEM 
 
 Codi Segur de Verificació: 32ee3f8a-5eb4-4872-967b-41c1df7e39da Origen: Administració Identificador documento: ES_L01171194_2025_33350433 Data d'impressió: 02/02/2026 11:51:14 Pàgina 4 de 4 
 
-ÒRGAN EXPEDIENT SERVEIS ECONÒMICS I TRESORERIA X2025000229 SIGNATURES 1.- FRANCESC XAVIER BALDRICH FABREGA (Alcalde), 21/11/2025 09:30:48 
 
 
 _L’alcalde, Document signat electrònicament_ 
 
-C/Nou,7  – 17476 Palau de Santa Eulàlia. Tel 972568078. info@palaudesantaeulalia.cat
 

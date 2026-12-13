@@ -44,7 +44,6 @@ La sessió està presidida per l’alcalde president, Sr. Isaac Salvatierra Pujo
 
 <!-- pàgina 2 -->
 
-JGL191023 
 
 # **<mark>GARANTIA PER TALA D'ARBRES 14.- EXPEDIENT 2617/2023. DIES TANCAMENT AL PÚBLIC BIBLIOTECA CAN BARATAU.</mark>** 
 
@@ -81,7 +80,6 @@ JGL191023
 
 <!-- pàgina 3 -->
 
-JGL191023 
 
 # **<mark>5.- EXPEDIENT 2637/2023. PRESTACIONS ECONÒMIQUES DE SERVEIS SOCIALS</mark>** 
 
@@ -119,7 +117,6 @@ JGL191023
 
 <!-- pàgina 4 -->
 
-JGL191023 
 
 <mark>import no superi el 10% dels recursos ordinaris del pressupost ni, en qualsevol cas, la quantia de sis milions d’euros, inclosos els de caràcter plurianual quan la seva durada no sigui superior a quatre anys.</mark> 
 
@@ -157,7 +154,6 @@ JGL191023
 
 <!-- pàgina 5 -->
 
-JGL191023 
 
 <mark>Llei 9/2017, de 8 de novembre de Contractes del Sector Públic.</mark> 
 
@@ -189,7 +185,6 @@ JGL191023
 
 <!-- pàgina 6 -->
 
-JGL191023 
 
 
 <mark>Vist el document comptable provisional emès per intervenció.</mark> 
@@ -222,7 +217,6 @@ JGL191023
 
 <!-- pàgina 7 -->
 
-JGL191023 
 
 # **<mark>Antecedents de fet</mark>** 
 
@@ -258,7 +252,6 @@ JGL191023
 
 <!-- pàgina 8 -->
 
-JGL191023 
 
 
 <mark>Sotmesa la proposta a votació, és aprovada per unanimitat dels assistents.</mark> 
@@ -295,7 +288,6 @@ JGL191023
 
 <!-- pàgina 9 -->
 
-JGL191023 
 
 <mark>CARRANZA, S.L., amb CIF B60703824, amb càrrec a l’aplicació pressupostària de despesa 1532-21000 reparacions a la via pública de l’exercici vigent.</mark> 
 
@@ -333,7 +325,6 @@ JGL191023
 
 <!-- pàgina 10 -->
 
-JGL191023 
 
 
 # **<mark>TEMES SOBREVINGUTS</mark>** 

@@ -62,11 +62,8 @@ Es proposa al Ple
 
 <!-- pàgina 2 -->
 
-ÒRGAN CONTRACTACIÓ 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 Codi Segur de Verificació: ba595f31-b0da-4ea7-849d-e53d3ea2cc39 Origen: Administració Identificador document original: ES_L01081000_2022_19534207 Data d'impressió: 08/11/2022 13:35:29 Pàgina 2 de 22 
 
@@ -119,11 +116,8 @@ Referència cadastral Localització
 
 <!-- pàgina 3 -->
 
-ÒRGAN CONTRACTACIÓ 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 Codi Segur de Verificació: ba595f31-b0da-4ea7-849d-e53d3ea2cc39 Origen: Administració Identificador document original: ES_L01081000_2022_19534207 Data d'impressió: 08/11/2022 13:35:29 Pàgina 3 de 22 
 
@@ -170,11 +164,8 @@ _L’ Agència de Residus de Catalunya esmenta entre altres qüestions que el pr
 
 <!-- pàgina 4 -->
 
-ÒRGAN CONTRACTACIÓ 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 Codi Segur de Verificació: ba595f31-b0da-4ea7-849d-e53d3ea2cc39 Origen: Administració Identificador document original: ES_L01081000_2022_19534207 Data d'impressió: 08/11/2022 13:35:29 Pàgina 4 de 22 
 
@@ -215,11 +206,8 @@ Tenint en compte que aquesta Alcaldia ha elaborat les línies fonamentals del pr
 
 <!-- pàgina 5 -->
 
-ÒRGAN CONTRACTACIÓ 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 Codi Segur de Verificació: ba595f31-b0da-4ea7-849d-e53d3ea2cc39 Origen: Administració Identificador document original: ES_L01081000_2022_19534207 Data d'impressió: 08/11/2022 13:35:29 Pàgina 5 de 22 
 
@@ -256,9 +244,7 @@ Per tot això, **RESOLC:**
 
 <!-- pàgina 6 -->
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 CONTRACTACIÓ 
 
@@ -298,9 +284,7 @@ En virtut de les competències que l’article 22 de la LBRL 7/1985 atorga al pl
 
 ÒRGAN EXPEDIENT CONTRACTACIÓ X2022000260 SIGNATURES 1.-  ANDREU LLIMOS (R: P1710300C) (Alcalde), 07/11/2022 23:05 2.- Núria Charques Grifol (TCAT) (Secretària - Interventora), 08/11/2022 08:51 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 Codi Segur de Verificació: ba595f31-b0da-4ea7-849d-e53d3ea2cc39 Origen: Administració Identificador document original: ES_L01081000_2022_19534207 Data d'impressió: 08/11/2022 13:35:29 Pàgina 7 de 22 
 
@@ -331,11 +315,8 @@ Ambdues parts tenen i es reconeixen plenament i mútua la capacitat legal sufici
 
 <!-- pàgina 8 -->
 
-ÒRGAN CONTRACTACIÓ 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 Codi Segur de Verificació: ba595f31-b0da-4ea7-849d-e53d3ea2cc39 Origen: Administració Identificador document original: ES_L01081000_2022_19534207 Data d'impressió: 08/11/2022 13:35:29 Pàgina 8 de 22 
 
@@ -372,11 +353,8 @@ l’Ajuntament es compromet a:
 
 <!-- pàgina 9 -->
 
-ÒRGAN CONTRACTACIÓ 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 Codi Segur de Verificació: ba595f31-b0da-4ea7-849d-e53d3ea2cc39 Origen: Administració Identificador document original: ES_L01081000_2022_19534207 Data d'impressió: 08/11/2022 13:35:29 Pàgina 9 de 22 
 
@@ -415,9 +393,7 @@ En aquest sentit, les parts es comprometen a buscar els mecanismes necessaris pe
 
 <!-- pàgina 10 -->
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 CONTRACTACIÓ 
 
@@ -474,9 +450,7 @@ En cas de discrepàncies sobre la interpretació, modificació, execució, resol
 
 <!-- pàgina 11 -->
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 Codi Segur de Verificació: ba595f31-b0da-4ea7-849d-e53d3ea2cc39 Origen: Administració Identificador document original: ES_L01081000_2022_19534207 Data d'impressió: 08/11/2022 13:35:29 Pàgina 11 de 22 
 
@@ -501,11 +475,8 @@ I, com a prova de conformitat, ambdues parts signen aquest Conveni juntament amb
 
 <!-- pàgina 12 -->
 
-ÒRGAN CONTRACTACIÓ 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 Codi Segur de Verificació: ba595f31-b0da-4ea7-849d-e53d3ea2cc39 Origen: Administració Identificador document original: ES_L01081000_2022_19534207 Data d'impressió: 08/11/2022 13:35:29 Pàgina 12 de 22 
 
@@ -527,11 +498,8 @@ Aprovat per 3 vots a favor (Andreu Llimós Parcerisa, Marina Puigcorbé Sabata, 
 
 <!-- pàgina 13 -->
 
-ÒRGAN CONTRACTACIÓ 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 Codi Segur de Verificació: ba595f31-b0da-4ea7-849d-e53d3ea2cc39 Origen: Administració Identificador document original: ES_L01081000_2022_19534207 Data d'impressió: 08/11/2022 13:35:29 Pàgina 13 de 22 
 
@@ -574,11 +542,8 @@ L’obtenció de la subvenció exigeix l’obertura d’un compte corrent bancar
 
 <!-- pàgina 14 -->
 
-ÒRGAN CONTRACTACIÓ 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 Codi Segur de Verificació: ba595f31-b0da-4ea7-849d-e53d3ea2cc39 Origen: Administració Identificador document original: ES_L01081000_2022_19534207 Data d'impressió: 08/11/2022 13:35:29 Pàgina 14 de 22 
 
@@ -621,11 +586,8 @@ A7. “El Ripollès, viu la teva història al Pirineu”: promoció i màrquetin
 
 <!-- pàgina 15 -->
 
-ÒRGAN CONTRACTACIÓ 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 Codi Segur de Verificació: ba595f31-b0da-4ea7-849d-e53d3ea2cc39 Origen: Administració Identificador document original: ES_L01081000_2022_19534207 Data d'impressió: 08/11/2022 13:35:29 Pàgina 15 de 22 
 
@@ -682,9 +644,7 @@ dispositiva d’aquest acord.
 
 <!-- pàgina 16 -->
 
-ÒRGAN CONTRACTACIÓ 
 
-EXPEDIENT X2022000260 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: ba595f31-b0da-4ea7-849d-e53d3ea2cc39 Origen: Administració Identificador document original: ES_L01081000_2022_19534207 Data d'impressió: 08/11/2022 13:35:29 Pàgina 16 de 22 
 
@@ -703,9 +663,7 @@ b) A més, els ajuntaments que tenen dins del Projecte una actuació d’inversi
 
 <!-- pàgina 17 -->
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 CONTRACTACIÓ 
 
@@ -742,9 +700,7 @@ Campdevànol 592,68 € 414,87 € 237,07 € Campelles 37,28 € 26,10 € 14,9
 
 <!-- pàgina 18 -->
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 Codi Segur de Verificació: ba595f31-b0da-4ea7-849d-e53d3ea2cc39 Origen: Administració Identificador document original: ES_L01081000_2022_19534207 Data d'impressió: 08/11/2022 13:35:29 Pàgina 18 de 22 
 
@@ -785,11 +741,8 @@ Queralbs 407,25 € 369,97 € 332,69 € 1.109,90 €
 
 <!-- pàgina 19 -->
 
-ÒRGAN CONTRACTACIÓ 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 Codi Segur de Verificació: ba595f31-b0da-4ea7-849d-e53d3ea2cc39 Origen: Administració Identificador document original: ES_L01081000_2022_19534207 Data d'impressió: 08/11/2022 13:35:29 Pàgina 19 de 22 
 
@@ -838,11 +791,8 @@ Atès que  la dissolució suposa la distribució de les accions d’ERSA, que es
 
 <!-- pàgina 20 -->
 
-ÒRGAN CONTRACTACIÓ 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 Codi Segur de Verificació: ba595f31-b0da-4ea7-849d-e53d3ea2cc39 Origen: Administració Identificador document original: ES_L01081000_2022_19534207 Data d'impressió: 08/11/2022 13:35:29 Pàgina 20 de 22 
 
@@ -887,11 +837,8 @@ Els jutges/jutgesses de pau són escollits/des pel plenari dels ajuntaments a pa
 
 <!-- pàgina 21 -->
 
-ÒRGAN CONTRACTACIÓ 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 Codi Segur de Verificació: ba595f31-b0da-4ea7-849d-e53d3ea2cc39 Origen: Administració Identificador document original: ES_L01081000_2022_19534207 Data d'impressió: 08/11/2022 13:35:29 Pàgina 21 de 22 
 
@@ -930,11 +877,8 @@ Tercer.-  Donar trasllat dels presents acord i al Consell Comarcal del Ripollès
 
 <!-- pàgina 22 -->
 
-ÒRGAN CONTRACTACIÓ 
 
-DOCUMENT ACTA_PLE 
 
-EXPEDIENT X2022000260 
 
 Codi Segur de Verificació: ba595f31-b0da-4ea7-849d-e53d3ea2cc39 Origen: Administració Identificador document original: ES_L01081000_2022_19534207 Data d'impressió: 08/11/2022 13:35:29 Pàgina 22 de 22 
 

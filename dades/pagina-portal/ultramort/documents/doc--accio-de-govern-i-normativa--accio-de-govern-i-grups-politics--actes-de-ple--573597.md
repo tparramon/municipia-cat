@@ -103,7 +103,6 @@ Amb la finalitat de donar compliment al requerit pels articles 213 i 220.4 del R
 
 <!-- pàgina 3 -->
 
-EXPEDIENT X2024000050 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b36 Origen: Administració Identificador document original: ES_L01172039_2024_26458206 Data d'impressió: 13/06/2024 12:20:39 Pàgina 3 de 42 
 
@@ -201,7 +200,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 ÒRGAN 
 
-EXPEDIENT X2024000050 
 
 OFICINA ATENCIÓ CIUTADANA SIGNATURES 
 
@@ -245,7 +243,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 ÒRGAN OFICINA ATENCIÓ CIUTADANA SIGNATURES 
 
-EXPEDIENT X2024000050 
 
 - 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 28/05/2024 11:34 
 
@@ -280,7 +277,6 @@ EXPEDIENT X2024000050
 
 <!-- pàgina 7 -->
 
-EXPEDIENT X2024000050 
 
 OFICINA ATENCIÓ CIUTADANA SIGNATURES 
 
@@ -330,7 +326,6 @@ Com a resultat dels treballs realitzats, es considera que, excepte pels resultat
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b36 Origen: Administració Identificador document original: ES_L01172039_2024_26458206 Data d'impressió: 13/06/2024 12:20:39 Pàgina 8 de 42 
 
-EXPEDIENT X2024000050 
 
 SIGNATURES 
 
@@ -375,7 +370,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 ÒRGAN 
 
-EXPEDIENT X2024000050 
 
 OFICINA ATENCIÓ CIUTADANA SIGNATURES 
 
@@ -415,7 +409,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 ÒRGAN EXPEDIENT OFICINA ATENCIÓ CIUTADANA X2024000050 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 
 
-EXPEDIENT X2024000050 
 
 - 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 28/05/2024 11:34 
 
@@ -459,7 +452,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 ÒRGAN EXPEDIENT OFICINA ATENCIÓ CIUTADANA X2024000050 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 28/05/2024 11:34 
 
-EXPEDIENT X2024000050 
 
 
 ||**Núm.**<br> <br>**Descripció**<br>**de**<br>**Responsable**<br>**de**<br>**Import**<br>|**Inter**|**essos reclamats (si**<br>|
@@ -492,7 +484,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 ÒRGAN EXPEDIENT OFICINA ATENCIÓ CIUTADANA X2024000050 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 28/05/2024 11:34 
 
-EXPEDIENT X2024000050 
 
 
 **Actuació:** AUDITORIA DEL REGISTRE COMPTABLE DE FACTURES **Entitat:** Ajuntament d’Ultramort **PACF:** 2023 **Exercici:** 2022 
@@ -533,7 +524,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 ÒRGAN OFICINA ATENCIÓ CIUTADANA SIGNATURES 
 
-EXPEDIENT X2024000050 
 
 - 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 
 
@@ -582,7 +572,6 @@ OFICINA ATENCIÓ CIUTADANA
 
 ÒRGAN 
 
-EXPEDIENT X2024000050 
 
 SIGNATURES 
 
@@ -643,7 +632,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 ÒRGAN 
 
-EXPEDIENT X2024000050 
 
 - OFICINA ATENCIÓ CIUTADANA X2024000050 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 28/05/2024 11:34 
 
@@ -696,7 +684,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 ÒRGAN 
 
-EXPEDIENT X2024000050 
 
 - OFICINA ATENCIÓ CIUTADANA X2024000050 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 28/05/2024 11:34 
 
@@ -743,7 +730,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 ÒRGAN EXPEDIENT OFICINA ATENCIÓ CIUTADANA X2024000050 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 28/05/2024 11:34 
 
-EXPEDIENT X2024000050 
 
 
 Es poden consultar les dades i taules generats pel programa ARCF per realitzar la mesura d’aquestes proves. En concret per a aquest punt s’aporten les següents taules: 
@@ -788,7 +774,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 - ÒRGAN EXPEDIENT OFICINA ATENCIÓ CIUTADANA X2024000050 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 28/05/2024 11:34 
 
-EXPEDIENT X2024000050 
 
 
 b) Que el RCF de l'Ajuntament compleix amb les mesures de seguretat del Reial Decret 1720/2007 per a la protecció de dades de caràcter personal. 
@@ -825,7 +810,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 ÒRGAN EXPEDIENT OFICINA ATENCIÓ CIUTADANA X2024000050 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 28/05/2024 11:34 
 
-EXPEDIENT X2024000050 
 
 
 El resultat de les comprovacions resultà **favorable.** 
@@ -871,7 +855,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 ÒRGAN EXPEDIENT OFICINA ATENCIÓ CIUTADANA X2024000050 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 28/05/2024 11:34 
 
-EXPEDIENT X2024000050 
 
 
 <!-- Start of picture text -->
@@ -912,7 +895,6 @@ OC-OG-UT AMB UN VOLUM MÉS GRAN DE FACTURES EN PAPER SUSCEPTIBLES D’INCOMPLIR 
 
 ÒRGAN OFICINA ATENCIÓ CIUTADANA 
 
-EXPEDIENT X2024000050 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b36 Origen: Administració Identificador document original: ES_L01172039_2024_26458206 Data d'impressió: 13/06/2024 12:20:39 Pàgina 21 de 42 
 
@@ -956,7 +938,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 ÒRGAN EXPEDIENT OFICINA ATENCIÓ CIUTADANA X2024000050 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 28/05/2024 11:34 
 
-EXPEDIENT X2024000050 
 
 
 |**N. Factura**|**NIF Emissor**|**Raó Social**|**Detall**|**Temps**|**Ofi.**|**Òrg.**|**Uni.**|
@@ -1021,7 +1002,6 @@ SOL·LICITUDS D’ANUL·LACIÓ.
 
 <!-- pàgina 24 -->
 
-EXPEDIENT X2024000050 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b36 Origen: Administració Identificador document original: ES_L01172039_2024_26458206 Data d'impressió: 13/06/2024 12:20:39 Pàgina 24 de 42 
 
@@ -1065,7 +1045,6 @@ A més, l’article 28.2 del RCIL estableix que els informes d’omissió de la 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b36 Origen: Administració Identificador document original: ES_L01172039_2024_26458206 Data d'impressió: 13/06/2024 12:20:39 Pàgina 25 de 42 
 
-EXPEDIENT X2024000050 
 
 ÒRGAN OFICINA ATENCIÓ CIUTADANA SIGNATURES 
 
@@ -1152,7 +1131,6 @@ Per tot això, l’Alcalde/President proposa al ple de la corporació l’adopci
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b36 Origen: Administració Identificador document original: ES_L01172039_2024_26458206 Data d'impressió: 13/06/2024 12:20:39 Pàgina 27 de 42 
 
-EXPEDIENT X2024000050 
 
 ÒRGAN OFICINA ATENCIÓ CIUTADANA SIGNATURES 
 
@@ -1204,7 +1182,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b36 Origen: Administració Identificador document original: ES_L01172039_2024_26458206 Data d'impressió: 13/06/2024 12:20:39 Pàgina 29 de 42 
 
-EXPEDIENT X2024000050 
 
 - SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 
 
@@ -1246,7 +1223,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b36 Origen: Administració Identificador document original: ES_L01172039_2024_26458206 Data d'impressió: 13/06/2024 12:20:39 Pàgina 31 de 42 
 
-EXPEDIENT X2024000050 
 
 ÒRGAN EXPEDIENT OFICINA ATENCIÓ CIUTADANA X2024000050 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 28/05/2024 11:34 
 
@@ -1255,7 +1231,6 @@ EXPEDIENT X2024000050
 
 <!-- pàgina 32 -->
 
-EXPEDIENT X2024000050 
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b36 Origen: Administració Identificador document original: ES_L01172039_2024_26458206 Data d'impressió: 13/06/2024 12:20:39 Pàgina 32 de 42 
 
@@ -1284,7 +1259,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 - ÒRGAN EXPEDIENT OFICINA ATENCIÓ CIUTADANA X2024000050 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 28/05/2024 11:34 
 
-EXPEDIENT X2024000050 
 
 
 així com la sol·licitud de l’informe previ a la resolució de discrepàncies i la remissió d’informació comptable i informes d’auditoria de comptes anuals de les entitats del sector públic local. 
@@ -1317,7 +1291,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 - ÒRGAN EXPEDIENT OFICINA ATENCIÓ CIUTADANA X2024000050 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 28/05/2024 11:34 
 
-EXPEDIENT X2024000050 
 
 
 de bona gestió financera, comprovant que la gestió dels recursos públics es troba orientada per l'eficàcia, l'eficiència, l'economia, la qualitat i la transparència, i pels principis d'estabilitat pressupostària i sostenibilitat financera. El control financer, així definit, comprèn les modalitats de control permanent i d'auditoria pública, incloent, en ambdues, el control d'eficàcia referit en l'article 213 del RDL 2/2004. 
@@ -1368,7 +1341,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 ÒRGAN 
 
-EXPEDIENT X2024000050 
 
 OFICINA ATENCIÓ CIUTADANA SIGNATURES 
 
@@ -1423,7 +1395,6 @@ Tal i com estableix l’article 16.2 del Reial decret 1463/2007, de 2 de novembr
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b36 Origen: Administració Identificador document original: ES_L01172039_2024_26458206 Data d'impressió: 13/06/2024 12:20:39 Pàgina 36 de 42 
 
-EXPEDIENT X2024000050 
 
 SIGNATURES 
 
@@ -1472,7 +1443,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 ÒRGAN 
 
-EXPEDIENT X2024000050 
 
 OFICINA ATENCIÓ CIUTADANA SIGNATURES 
 
@@ -1507,7 +1477,6 @@ OFICINA ATENCIÓ CIUTADANA SIGNATURES
 
 ÒRGAN 
 
-EXPEDIENT X2024000050 
 
 - 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 
 
@@ -1556,7 +1525,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 ÒRGAN EXPEDIENT OFICINA ATENCIÓ CIUTADANA X2024000050 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 28/05/2024 11:34 
 
-EXPEDIENT X2024000050 
 
 
 **10.0.- Proposta de l’Alcaldia de modificació de l’Ordenança fiscal núm. 11, reguladora de la taxa pel subministrament d’aigua.** 
@@ -1599,7 +1567,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 ÒRGAN EXPEDIENT OFICINA ATENCIÓ CIUTADANA X2024000050 SIGNATURES 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 28/05/2024 11:34 
 
-EXPEDIENT X2024000050 
 
 
 Transcorregut el període indicat sense haver-se’n formulat cap, els acords adoptats restaran aprovats definitivament. 
@@ -1638,7 +1605,6 @@ _Sotmesa la proposta a votació, és aprovada per  4 Vots A Favor (Miquel Palles
 
 DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b36 Origen: Administració Identificador document original: ES_L01172039_2024_26458206 Data d'impressió: 13/06/2024 12:20:39 Pàgina 41 de 42 
 
-EXPEDIENT X2024000050 
 
 ÒRGAN OFICINA ATENCIÓ CIUTADANA SIGNATURES 
 
@@ -1667,7 +1633,6 @@ DOCUMENT ACTA_PLE Codi Segur de Verificació: 3d2da32c-ad00-40cc-ab15-88ebe9b78b
 
 ÒRGAN OFICINA ATENCIÓ CIUTADANA SIGNATURES 
 
-EXPEDIENT X2024000050 
 
 - 1.- Carlos Cerdán García (TCAT) (Secretari - Interventor), 28/05/2024 09:40 2.- MIQUEL PALLÉS BLANCO (TCAT) (Alcalde), 28/05/2024 11:34 
 

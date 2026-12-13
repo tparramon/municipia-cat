@@ -82,7 +82,6 @@ Exp. 2022/04 OFI
 
 2 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 3 -->
 
@@ -94,7 +93,6 @@ D’acord  amb  els  antecedents  i  fonaments  de  dret  indicats,  es  proposa
 
 3 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 4 -->
 
@@ -111,7 +109,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 4 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 5 -->
 
@@ -126,7 +123,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 5 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 6 -->
 
@@ -142,7 +138,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 6 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 7 -->
 
@@ -151,7 +146,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 7 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 8 -->
 
@@ -187,7 +181,6 @@ D’acord  amb  els  antecedents  i  fonaments  de  dret  indicats,  es  proposa
 
 **Únic.-** Aprovar el reconeixement extrajudicial de crèdit de les següents obligacions: 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 9 -->
 
@@ -203,7 +196,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |2021/2067|03/06/2021|<sup>SERVEIS DE COMUNICACIÓ MES DE</sup><br>MAIGDE 2021|<br>920000-22799|SUNYER<br>BALCELLS,|556,60 €|0,00|556,60 €|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 10 -->
 
@@ -219,7 +211,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |TA6S50024891|19/11/2021 Fra. Fax ajuntament novembre 2021|920000-22200|TELEFÓNICA<br>DE ESPAÑA, SA|73,40 €|0,00|73,40 €|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 11 -->
 
@@ -230,7 +221,6 @@ Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 |||||**TOTAL**|**6.894,78 €**||**6.894,78 €**|
 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 12 -->
 
@@ -268,7 +258,6 @@ Descripció de la proposta que es sotmet a aprovació:
 
 12 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 13 -->
 
@@ -308,7 +297,6 @@ Atès tot l’exposat, es proposa al ple de la corporació , l’adopció dels s
 
 13 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 14 -->
 
@@ -344,7 +332,6 @@ La Sra. Mercè VALLS i QUEROL diu que suposa que aviat se sabrà com està el te
 
 14 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 15 -->
 
@@ -370,7 +357,6 @@ Aquest pla ha estat redactat per les tècniques de joventut del Consell Comarcal
 
 15 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 16 -->
 
@@ -408,7 +394,6 @@ La Sra.  M. Angeles LOUZAN i VÁZQUEZ , diu que sí, que és un bon pla, i el qu
 
 16 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 17 -->
 
@@ -433,7 +418,6 @@ Pel que fa al cànon de residus industrials s’han recaptat, durant el període
 
 17 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 18 -->
 
@@ -459,7 +443,6 @@ Per tots aquests motius, el grup municipal d’Esquerra Republicana-AM a l’Aju
 
 18 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
 <!-- pàgina 19 -->
 
@@ -483,5 +466,4 @@ Essent les 22:10 h  es donen per finalitzades les intervencions dels regidors/es
 
 19 
 
-Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597
 
